@@ -105,7 +105,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>The 3 times table counts groups of 3; one array gives two × facts and two ÷ facts, and known facts build new ones: “___ groups of 3 = ___ × 3 = ___.”</p>
 <div class="dnm"><b>Do not miss:</b> count in 3s from a group, read the array both ways, and use × to find ÷ (6 × 3 = 18, so 18 ÷ 3 = 6). Use 10 × 3 to find bigger facts.</div>
 <h4>Key model</h4><p>Equal groups of 3, arrays of 3s, the 3s track and the 1 to 30 square.</p>
-<h4>Avoid</h4><p>Chanting the table with no picture behind it. Dividing the wrong way round (3 ÷ 18).</p>""",
+<h4>Avoid</h4><p>Chanting the table with no picture behind it. Dividing the wrong way around (3 ÷ 18).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: time, money, length, word problems.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 3s from 12.</li><li>Recall 5 × 3.</li><li>Count groups of 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 3s is not secure, the table has no anchor. Run the instructional assistant pre-teach first: count in 3s on a track and build towers of 3.</div>""",
@@ -119,7 +119,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is 7 × 3 21 or 24?” Then count in 3s to check.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the 3s track and counters visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 3s, groups of 3 to the × fact, and the linked ÷ fact. Leave the ★★★ stickers and 12 × 3 problems until the core facts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 groups of 3: 6 × 3 = 18 and 18 ÷ 3 = 6. Shows: links groups of 3 to × and ÷.</li><li>14 × 3 = 36 + 6 = 42. Shows: derives a fact from a known fact.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 groups of 3: 6 × 3 = 18 and 18 ÷ 3 = 6. Shows: links groups of 3 to × and ÷.</li></ul>
 <h4>Show call</h4><p>Show 19 × 3. “Use a fact you know to work it out.” Share two ways: 10 × 3 + 9 × 3 = 30 + 27, or 20 × 3 − 3 = 60 − 3. Both give 57.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 3 = ___ × 3 = ___.” “___ × 3 = ___, so ___ ÷ 3 = ___.”</p><h4>Support</h4><p>Counters and a 3s track on the tables.</p>""",
@@ -237,7 +237,7 @@ for p, g in zip(L["youdo"], [
         tell="“All four facts use the same three numbers. ÷ facts start with the total.”",
         ell="Point to rows and columns. Frame: “15 shared into groups of 3 is ___.”",
         tier2="Give a fact family triangle with 15, 3, 5. Cover one number to find each fact.",
-        watch="Only one or two facts. Response: “Turn it round. Now start with 15.”",
+        watch="Only one or two facts. Response: “Turn it around. Now start with 15.”",
         reveals="Whether the student sees both × facts (commutative) and the inverse ÷ facts."),
     _gd(intro="In this problem we find the missing numbers. One fact has a 0.",
         steps=["___ ÷ 3 = 5: 5 groups of 3 is 15.", "3 × ___ = 24: count in 3s to 24.", "Count the groups: 8.", "___ × 3 = 0: 0 groups of 3 is 0."],

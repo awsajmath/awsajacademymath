@@ -1,0 +1,2391 @@
+{
+ "id": "G1_Count_on_to_120",
+ "module": "g1_count_on_to_120",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(prompt=\"Start at 109. Count on 7. Write where you land.\", svg=trk([109, None, None, None, None, None, None, None], cell=50, h=50, fs=22),\n             work=eq(\"I land on {B}.\"), a=\"116\",\n             notes=\"Partners: count on, one finger up for each number: 110, 111 ... 116. ASK: 'Do we count 109?' (no, we start there).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 109, &quot;to&quot;: 116, &quot;hide&quot;: [110, 111, 112, 113, 114, 115, 116], &quot;marker&quot;: 109}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 109, &quot;to&quot;: 116, &quot;labels&quot;: [109], &quot;marks&quot;: [109, {&quot;at&quot;: 116, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 116}]\"></div><h4>Introduce</h4><p>In this problem we start at 109. We count on 7.</p><h4>Teaching point</h4><p>Count on 7 means 7 jumps of 1 from 109: each jump is 1 more, so we land on 116.</p><h4>How to do it</h4><ol><li>Start at 109.</li><li>Count on 7, one finger for each number.</li><li>Say 110, 111, 112, 113, 114, 115, 116.</li><li>So 109 + 7 = 116.</li></ol><h4>Teacher words</h4><p>“Start at 109. Do not count 109.”</p><h4>Students say</h4><p>“Count on 7 is 7 jumps of 1. Do not count 109. 110, 111, 112, 113, 114, 115, 116.”</p><h4>ELL access</h4><p>Students say: “*Count on 7* / is 7 jumps of 1. / Do not count 109. | 110, 111, 112, 113, / 114, 115, [116].”</p><h4>Tier 2-3 access</h4><p>Smaller: start at 5 and count on 3. Then start at 109 and count on 7.</p><h4>Watch for</h4><p>Writing 115 (counting 109). Response: “The first jump is to 110.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count on from a number, not from 1. Finger on 109; the first count is 110.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 109, &quot;to&quot;: 116, &quot;hide&quot;: [110, 111, 112, 113, 114, 115, 116], &quot;marker&quot;: 109}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 109, &quot;to&quot;: 116, &quot;labels&quot;: [109], &quot;jumps&quot;: [[109, 110, &quot;1&quot;], [110, 111, &quot;2&quot;], [111, 112, &quot;3&quot;], [112, 113, &quot;4&quot;], [113, 114, &quot;5&quot;], [114, 115, &quot;6&quot;], [115, 116, &quot;7&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 109 on your desk number track.</li><li>Move it 7 times.</li><li>Raise a finger each move.</li><li>Say the number you stop on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 109, &quot;to&quot;: 116, &quot;hide&quot;: [110, 111, 112, 113, 114, 115, 116], &quot;marker&quot;: 109}]\"></div><h5>Visual</h5><ol><li>Draw a number line from 109.</li><li>Draw 7 jumps of 1.</li><li>Write the number at the end.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 109, &quot;to&quot;: 116, &quot;labels&quot;: [109], &quot;marks&quot;: [{&quot;at&quot;: 116, &quot;show&quot;: &quot;?&quot;}], &quot;jumps&quot;: [[109, 110, &quot;1&quot;], [110, 111, &quot;2&quot;], [111, 112, &quot;3&quot;], [112, 113, &quot;4&quot;], [113, 114, &quot;5&quot;], [114, 115, &quot;6&quot;], [115, 116, &quot;7&quot;]]}]\"></div><h5>Teacher words</h5><p>“We start on 109. The first jump lands on 110.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;shade&quot;: [109]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 109, &quot;to&quot;: 116, &quot;labels&quot;: [109], &quot;marks&quot;: [109, {&quot;at&quot;: 116, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 116}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 9}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Start at 109 and count on 7: show where you land with your number cards.&quot;, &quot;choices&quot;: [115, 116, 117], &quot;answer&quot;: 116, &quot;correct_when&quot;: &quot;Shows 116 (the number cards): 116&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;shade&quot;: [109]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: where we land when we start at 109 and count on 7.",
+    "steps": [
+     "Start at 109. Do not count 109.",
+     "Count on 7 means 7 jumps of 1.",
+     "The first jump lands on 110.",
+     "So we say 110, 111, 112, 113, 114, 115, 116. I land on 116."
+    ],
+    "why": "7 jumps of 1 from 109 land on 116.",
+    "say": [
+     "Count on 7: 7 jumps of 1.",
+     "Do not count 109.",
+     "110, 111, 112, 113, 114, 115, 116."
+    ],
+    "answer": "I land on 116.",
+    "pic": {
+     "fp": "1p5co8c",
+     "make": [
+      [
+       "Make a floor track. Stand on 109.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          6,
+          46,
+          46
+         ]
+        ],
+        "crop": [
+         0,
+         -42,
+         408,
+         102
+        ]
+       }
+      ],
+      [
+       "Take 1 step. Raise 1 finger. Say 110.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M33.0 2Q54.0 -24 75.0 2",
+          "r"
+         ],
+         [
+          "t",
+          54,
+          -24,
+          "1",
+          "r",
+          19
+         ],
+         [
+          "ring",
+          56,
+          6,
+          46,
+          46
+         ]
+        ],
+        "crop": [
+         0,
+         -42,
+         408,
+         102
+        ]
+       }
+      ],
+      [
+       "Take 7 steps in all. Say 1 number each step.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M33.0 2Q54.0 -24 75.0 2",
+          "r"
+         ],
+         [
+          "t",
+          54,
+          -24,
+          "1",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M83.0 2Q104.0 -24 125.0 2",
+          "r"
+         ],
+         [
+          "t",
+          104,
+          -24,
+          "2",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M133.0 2Q154.0 -24 175.0 2",
+          "r"
+         ],
+         [
+          "t",
+          154,
+          -24,
+          "3",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M183.0 2Q204.0 -24 225.0 2",
+          "r"
+         ],
+         [
+          "t",
+          204,
+          -24,
+          "4",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M233.0 2Q254.0 -24 275.0 2",
+          "r"
+         ],
+         [
+          "t",
+          254,
+          -24,
+          "5",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M283.0 2Q304.0 -24 325.0 2",
+          "r"
+         ],
+         [
+          "t",
+          304,
+          -24,
+          "6",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M333.0 2Q354.0 -24 375.0 2",
+          "r"
+         ],
+         [
+          "t",
+          354,
+          -24,
+          "7",
+          "r",
+          19
+         ],
+         [
+          "ring",
+          356,
+          6,
+          46,
+          46
+         ],
+         [
+          "t",
+          379,
+          29,
+          "?",
+          "o",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -42,
+         408,
+         102
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to 109. We start here.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          6,
+          46,
+          46
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 1 from 109. It makes a new ten: 110.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M33.0 2Q54.0 -24 75.0 2",
+           "r"
+          ],
+          [
+           "t",
+           54,
+           -24,
+           "1",
+           "r",
+           19
+          ],
+          [
+           "t",
+           79,
+           29,
+           "110",
+           "b",
+           20
+          ]
+         ],
+         "crop": [
+          0,
+          -42,
+          408,
+          102
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           10,
+           9,
+           {
+            "lab": "109 + 1",
+            "a": [
+             0,
+             0,
+             1
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Make 7 jumps. Count the jumps: 1 to 7.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M33.0 2Q54.0 -24 75.0 2",
+          "r"
+         ],
+         [
+          "t",
+          54,
+          -24,
+          "1",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M83.0 2Q104.0 -24 125.0 2",
+          "r"
+         ],
+         [
+          "t",
+          104,
+          -24,
+          "2",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M133.0 2Q154.0 -24 175.0 2",
+          "r"
+         ],
+         [
+          "t",
+          154,
+          -24,
+          "3",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M183.0 2Q204.0 -24 225.0 2",
+          "r"
+         ],
+         [
+          "t",
+          204,
+          -24,
+          "4",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M233.0 2Q254.0 -24 275.0 2",
+          "r"
+         ],
+         [
+          "t",
+          254,
+          -24,
+          "5",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M283.0 2Q304.0 -24 325.0 2",
+          "r"
+         ],
+         [
+          "t",
+          304,
+          -24,
+          "6",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M333.0 2Q354.0 -24 375.0 2",
+          "r"
+         ],
+         [
+          "t",
+          354,
+          -24,
+          "7",
+          "r",
+          19
+         ],
+         [
+          "t",
+          379,
+          29,
+          "?",
+          "o",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -42,
+         408,
+         102
+        ]
+       }
+      ],
+      [
+       "So count on in each box. Write where you land.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M33.0 2Q54.0 -24 75.0 2",
+          "r"
+         ],
+         [
+          "t",
+          54,
+          -24,
+          "1",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M83.0 2Q104.0 -24 125.0 2",
+          "r"
+         ],
+         [
+          "t",
+          104,
+          -24,
+          "2",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M133.0 2Q154.0 -24 175.0 2",
+          "r"
+         ],
+         [
+          "t",
+          154,
+          -24,
+          "3",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M183.0 2Q204.0 -24 225.0 2",
+          "r"
+         ],
+         [
+          "t",
+          204,
+          -24,
+          "4",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M233.0 2Q254.0 -24 275.0 2",
+          "r"
+         ],
+         [
+          "t",
+          254,
+          -24,
+          "5",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M283.0 2Q304.0 -24 325.0 2",
+          "r"
+         ],
+         [
+          "t",
+          304,
+          -24,
+          "6",
+          "r",
+          19
+         ],
+         [
+          "path",
+          "M333.0 2Q354.0 -24 375.0 2",
+          "r"
+         ],
+         [
+          "t",
+          354,
+          -24,
+          "7",
+          "r",
+          19
+         ],
+         [
+          "t",
+          79,
+          29,
+          "110",
+          "b",
+          20
+         ],
+         [
+          "t",
+          129,
+          29,
+          "111",
+          "b",
+          20
+         ],
+         [
+          "t",
+          179,
+          29,
+          "112",
+          "b",
+          20
+         ],
+         [
+          "t",
+          379,
+          29,
+          "?",
+          "o",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -42,
+         408,
+         102
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         6,
+         6,
+         46,
+         46
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M33.0 2Q54.0 -24 75.0 2",
+         "r"
+        ],
+        [
+         "t",
+         54,
+         -24,
+         "1",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M83.0 2Q104.0 -24 125.0 2",
+         "r"
+        ],
+        [
+         "t",
+         104,
+         -24,
+         "2",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M133.0 2Q154.0 -24 175.0 2",
+         "r"
+        ],
+        [
+         "t",
+         154,
+         -24,
+         "3",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M183.0 2Q204.0 -24 225.0 2",
+         "r"
+        ],
+        [
+         "t",
+         204,
+         -24,
+         "4",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M233.0 2Q254.0 -24 275.0 2",
+         "r"
+        ],
+        [
+         "t",
+         254,
+         -24,
+         "5",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M283.0 2Q304.0 -24 325.0 2",
+         "r"
+        ],
+        [
+         "t",
+         304,
+         -24,
+         "6",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M333.0 2Q354.0 -24 375.0 2",
+         "r"
+        ],
+        [
+         "t",
+         354,
+         -24,
+         "7",
+         "r",
+         19
+        ],
+        [
+         "t",
+         379,
+         29,
+         "?",
+         "o",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -42,
+        408,
+        102
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M33.0 2Q54.0 -24 75.0 2",
+         "r"
+        ],
+        [
+         "t",
+         54,
+         -24,
+         "1",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M83.0 2Q104.0 -24 125.0 2",
+         "r"
+        ],
+        [
+         "t",
+         104,
+         -24,
+         "2",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M133.0 2Q154.0 -24 175.0 2",
+         "r"
+        ],
+        [
+         "t",
+         154,
+         -24,
+         "3",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M183.0 2Q204.0 -24 225.0 2",
+         "r"
+        ],
+        [
+         "t",
+         204,
+         -24,
+         "4",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M233.0 2Q254.0 -24 275.0 2",
+         "r"
+        ],
+        [
+         "t",
+         254,
+         -24,
+         "5",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M283.0 2Q304.0 -24 325.0 2",
+         "r"
+        ],
+        [
+         "t",
+         304,
+         -24,
+         "6",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M333.0 2Q354.0 -24 375.0 2",
+         "r"
+        ],
+        [
+         "t",
+         354,
+         -24,
+         "7",
+         "r",
+         19
+        ],
+        [
+         "t",
+         79,
+         29,
+         "110",
+         "b",
+         20
+        ],
+        [
+         "t",
+         379,
+         29,
+         "?",
+         "o",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -42,
+        408,
+        102
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M33.0 2Q54.0 -24 75.0 2",
+         "r"
+        ],
+        [
+         "t",
+         54,
+         -24,
+         "1",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M83.0 2Q104.0 -24 125.0 2",
+         "r"
+        ],
+        [
+         "t",
+         104,
+         -24,
+         "2",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M133.0 2Q154.0 -24 175.0 2",
+         "r"
+        ],
+        [
+         "t",
+         154,
+         -24,
+         "3",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M183.0 2Q204.0 -24 225.0 2",
+         "r"
+        ],
+        [
+         "t",
+         204,
+         -24,
+         "4",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M233.0 2Q254.0 -24 275.0 2",
+         "r"
+        ],
+        [
+         "t",
+         254,
+         -24,
+         "5",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M283.0 2Q304.0 -24 325.0 2",
+         "r"
+        ],
+        [
+         "t",
+         304,
+         -24,
+         "6",
+         "r",
+         19
+        ],
+        [
+         "path",
+         "M333.0 2Q354.0 -24 375.0 2",
+         "r"
+        ],
+        [
+         "t",
+         354,
+         -24,
+         "7",
+         "r",
+         19
+        ],
+        [
+         "t",
+         79,
+         29,
+         "110",
+         "b",
+         20
+        ],
+        [
+         "t",
+         129,
+         29,
+         "111",
+         "b",
+         20
+        ],
+        [
+         "t",
+         179,
+         29,
+         "112",
+         "b",
+         20
+        ],
+        [
+         "t",
+         229,
+         29,
+         "113",
+         "b",
+         20
+        ],
+        [
+         "t",
+         279,
+         29,
+         "114",
+         "b",
+         20
+        ],
+        [
+         "t",
+         329,
+         29,
+         "115",
+         "b",
+         20
+        ],
+        [
+         "t",
+         379,
+         29,
+         "116",
+         "b",
+         20
+        ]
+       ],
+       "crop": [
+        0,
+        -42,
+        408,
+        102
+       ]
+      }
+     ]
+    },
+    "ask": "Start at 109. Count on 7. Write where you land. // I land on [116]."
+   },
+   "g3": {
+    "say": "Start at 109, but do not count 109.",
+    "ask": "Where do we land after 7 jumps from 109?",
+    "right": "116",
+    "mistake": "Counts 109 as the first jump and writes 115."
+   },
+   "materials": "1 number track, 1 counter"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Circle “one hundred nine”.\", work=choices([1009, 190, 109]), a=\"109\",\n             notes=\"SAY: 'One hundred: write 1 and 0 ... nine ones: 109.' ASK: 'What is 190?' (one hundred ninety, too big).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 9}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [101, 120]}]\"></div><h4>Introduce</h4><p>In this problem we find one hundred nine: 109.</p><h4>Teaching point</h4><p>“One hundred nine” is 100 and 9 more, so we write 1 hundred, 0 tens, 9 ones: 109.</p><h4>How to do it</h4><ol><li>Say: one hundred is 1, 0.</li><li>9 ones go in the ones place.</li><li>Circle 109.</li></ol><h4>Teacher words</h4><p>“One hundred: 1, 0. Nine ones: 109.”</p><h4>Students say</h4><p>“One hundred nine is 100 and 9. 0 tens, 9 ones. I circle 109, not 190.”</p><h4>ELL access</h4><p>Students say: “One hundred nine / is *100 and 9*. / 0 tens, 9 ones. | I circle [109], / not 190.” Say each choice aloud.</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only 109 and 190. Say: 100 and 9 more.</p><h4>Watch for</h4><p>Circling 1009. Response: “109 has 3 digits.”</p><h4>If stuck</h4><p>Reteach the prerequisite: read and write 3-digit numbers. Build 109 with 10 bundles and 9 straws, then put digit cards 1, 0, 9 under them.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 9}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [101, 110], &quot;hide&quot;: []}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Show 10 bundles and 9 straws.</li><li>Say the number.</li><li>Put digit cards under the hundred, tens and ones.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 9}]\"></div><h5>Visual</h5><ol><li>Draw 10 tens sticks and 9 dots.</li><li>Write the number under them.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 9}]\"></div><h5>Teacher words</h5><p>“No loose tens, so the tens digit is 0: 109.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [101, 120]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 100, &quot;to&quot;: 120, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 109, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the right number.&quot;, &quot;choices&quot;: [190, 109, 1009], &quot;answer&quot;: 109, &quot;correct_when&quot;: &quot;Points to or taps 109: 109&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [101, 120]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which number is “one hundred nine”?",
+    "steps": [
+     "One hundred is 1 hundred. Write 1.",
+     "There are no tens. Write 0.",
+     "Nine is 9 ones. Write 9.",
+     "190 has 9 tens. 1009 has 4 digits. They do not match.",
+     "So one hundred nine is 109. Circle 109."
+    ],
+    "why": "One hundred nine is 100 and 9 more: 109.",
+    "say": [
+     "One hundred nine is 100 and 9.",
+     "0 tens, 9 ones.",
+     "I circle 109, not 190."
+    ],
+    "answer": "One hundred nine is 109.",
+    "ask": "Circle “one hundred nine”. {1009|190|*109}",
+    "pic": {
+     "fp": "1wkxln3",
+     "first": true,
+     "make": [
+      [
+       "Take 1 big square. It is 1 hundred.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          1,
+          0,
+          0,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 9 ones next to it. This is one hundred nine.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          1,
+          0,
+          9,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a digit card under the hundred, the tens and the ones.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          1,
+          0,
+          9,
+          {}
+         ],
+         [
+          "pv",
+          [
+           "Hundreds",
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "?",
+            "?",
+            "?"
+           ]
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the words: one hundred nine. Look at the 3 numbers.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "1009",
+           "190",
+           "109"
+          ],
+          {
+           "z": 40
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "The picture shows 1 hundred and 9 ones.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          1,
+          0,
+          9,
+          {}
+         ],
+         [
+          "opt",
+          [
+           "1009",
+           "190",
+           "109"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Are there any tens? Look at the tens place.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          1,
+          0,
+          9,
+          {}
+         ],
+         [
+          "pv",
+          [
+           "Hundreds",
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "1",
+            "?",
+            "9"
+           ]
+          ],
+          {
+           "hl": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the number that matches the picture.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          1,
+          0,
+          9,
+          {}
+         ],
+         [
+          "opt",
+          [
+           "1009",
+           "190",
+           "109"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         1,
+         0,
+         9,
+         {}
+        ],
+        [
+         "pv",
+         [
+          "Hundreds",
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "1",
+           "",
+           ""
+          ]
+         ],
+         {
+          "hl": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         1,
+         0,
+         9,
+         {}
+        ],
+        [
+         "pv",
+         [
+          "Hundreds",
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "1",
+           "0",
+           ""
+          ]
+         ],
+         {
+          "hl": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         1,
+         0,
+         9,
+         {}
+        ],
+        [
+         "pv",
+         [
+          "Hundreds",
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "1",
+           "0",
+           "9"
+          ]
+         ],
+         {
+          "hl": 2
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         1,
+         0,
+         9,
+         {}
+        ],
+        [
+         "pv",
+         [
+          "Hundreds",
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "1",
+           "0",
+           "9"
+          ]
+         ],
+         {}
+        ],
+        [
+         "opt",
+         [
+          [
+           "1009",
+           "dim"
+          ],
+          [
+           "190",
+           "dim"
+          ],
+          "109"
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         1,
+         0,
+         9,
+         {}
+        ],
+        [
+         "pv",
+         [
+          "Hundreds",
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "1",
+           "0",
+           "9"
+          ]
+         ],
+         {}
+        ],
+        [
+         "opt",
+         [
+          "1009",
+          "190",
+          "109"
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Read each number out loud, then find one hundred nine.",
+    "ask": "How do we write one hundred nine?",
+    "right": "109",
+    "mistake": "Circles 1009, writing 100 and 9 side by side."
+   },
+   "materials": "109 straws (10 bundles of 10 and 9), 1 set of number cards"
+  },
+  {
+   "for": "wedo-2",
+   "k": 8,
+   "item": "dict(prompt=\"Count on. Fill in the missing numbers.\", svg=trk([98, 99, None, None, 102, None], **T), a=\"100, 101, 103\",\n             notes=\"ASK: 'What comes after 99?' Say it slowly: 'one hundred.' Then 'one hundred one.' Then keep going.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 98, &quot;to&quot;: 103, &quot;hide&quot;: [100, 101, 103], &quot;marker&quot;: 98}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [91, 110], &quot;hide&quot;: [100, 101, 103]}]\"></div><h4>Introduce</h4><p>In this problem we count on from 98, past 100.</p><h4>Teaching point</h4><p>After 99 comes 100. Then the ones count 1 to 9 again: 101, 102, 103, just like 1, 2, 3.</p><h4>How to do it</h4><ol><li>Start at 98. Touch 99.</li><li>Say: “After 99 comes 100.”</li><li>Count on: 101. Then 102.</li><li>Write 100, 101, 103.</li></ol><h4>Teacher words</h4><p>“What comes after 99?”</p><h4>Students say</h4><p>“After 100, the ones go 1, 2, 3 again. 98, 99, 100, 101, 102, 103.”</p><h4>ELL access</h4><p>Students say: “After 100, / the *ones* go 1, 2, 3 again. | 98, 99, [100], [101], / 102, [103].”</p><h4>Tier 2-3 access</h4><p>Pair it: 1, 2, 3, 4, then 101, 102, 103, 104. Ask, what is the same?</p><h4>Watch for</h4><p>Writing 1001. Response: “101 has 3 digits: 1 hundred, 0 tens, 1 one.”</p><h4>If stuck</h4><p>Reteach the prerequisite: after 100 the ones go 1, 2, 3 again. Read 101 to 110 on the 120 chart together.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 9}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 98, &quot;to&quot;: 103, &quot;hide&quot;: [100, 101, 103], &quot;marker&quot;: 98}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Show 9 bundles and 9 straws: 99.</li><li>Add 1 straw. Make a new bundle: 100. Add 1 straw at a time.</li><li>Say each number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 9}]\"></div><h5>Visual</h5><ol><li>Point to 98, 99 and 102 on the track.</li><li>Jump 1 box at a time.</li><li>Write the number in each empty box.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 98, &quot;to&quot;: 103, &quot;hide&quot;: [100, 101, 103], &quot;marker&quot;: 98}]\"></div><h5>Teacher words</h5><p>“After 100 the ones go 1, 2, 3 again.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [91, 110], &quot;hide&quot;: [100, 101, 103]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 90, &quot;to&quot;: 110, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [100, 101, 103]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 101, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [100, 101, 102], &quot;answer&quot;: 101, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 2nd missing number.&quot;, &quot;choices&quot;: [101, 102, 103], &quot;answer&quot;: 102, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [103, 104, 105], &quot;answer&quot;: 104, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 100, 101 and 103 (or holds up the cards): 100, 101, 103&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [91, 110], &quot;hide&quot;: [100, 101, 103]}, &quot;choices&quot;: [99, 100, 101], &quot;answer&quot;: 100, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers when we count on from 98.",
+    "steps": [
+     "Read 98, 99.",
+     "Each box is 1 more. Jump +1 from 99, two times.",
+     "Read 102. Then jump +1 again.",
+     "So the missing numbers are 100, 101 and 103."
+    ],
+    "why": "After 99 comes 100. Then the ones go 1, 2, 3 again.",
+    "say": [
+     "After 99 comes 100.",
+     "Then 101, 102, 103.",
+     "Each box is 1 more."
+    ],
+    "answer": "The missing numbers are 100, 101 and 103.",
+    "pic": {
+     "fp": "1vu534l",
+     "make": [
+      [
+       "Build 99: 9 rods and 9 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          9,
+          9,
+          {
+           "lab": "99"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 1 more cube. Say the number.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          9,
+          9,
+          {
+           "lab": "99 + 1",
+           "a": [
+            0,
+            0,
+            1
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now it is 10 rods. Put 1 more cube. Say the number. Then keep going.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          10,
+          0,
+          {
+           "lab": "?",
+           "a": [
+            0,
+            0,
+            1
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to 98 and 99. Read them.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          6,
+          124,
+          52
+         ]
+        ]
+       }
+      ],
+      [
+       "Each box is 1 more. Look at the jump.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M41.0 2Q68.0 -24 95.0 2",
+          "r"
+         ],
+         [
+          "t",
+          68.0,
+          -23,
+          "+1",
+          "r",
+          17
+         ]
+        ],
+        "crop": [
+         0,
+         -42,
+         392,
+         108
+        ]
+       }
+      ],
+      [
+       "99 and 1 more. Look at the rods and the cubes.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M105.0 2Q132.0 -24 159.0 2",
+           "r"
+          ],
+          [
+           "t",
+           132.0,
+           -23,
+           "+1",
+           "r",
+           17
+          ],
+          [
+           "t",
+           164.0,
+           32,
+           "?",
+           "o",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          -42,
+          392,
+          108
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           9,
+           9,
+           {
+            "lab": "99 + 1",
+            "a": [
+             0,
+             0,
+             1
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So jump 1 more each time. Write the missing numbers.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M41.0 2Q68.0 -24 95.0 2",
+          "r"
+         ],
+         [
+          "t",
+          68.0,
+          -23,
+          "+1",
+          "r",
+          17
+         ],
+         [
+          "path",
+          "M105.0 2Q132.0 -24 159.0 2",
+          "r"
+         ],
+         [
+          "t",
+          132.0,
+          -23,
+          "+1",
+          "r",
+          17
+         ],
+         [
+          "path",
+          "M169.0 2Q196.0 -24 223.0 2",
+          "r"
+         ],
+         [
+          "t",
+          196.0,
+          -23,
+          "+1",
+          "r",
+          17
+         ],
+         [
+          "path",
+          "M233.0 2Q260.0 -24 287.0 2",
+          "r"
+         ],
+         [
+          "t",
+          260.0,
+          -23,
+          "+1",
+          "r",
+          17
+         ],
+         [
+          "path",
+          "M297.0 2Q324.0 -24 351.0 2",
+          "r"
+         ],
+         [
+          "t",
+          324.0,
+          -23,
+          "+1",
+          "r",
+          17
+         ],
+         [
+          "t",
+          164.0,
+          32,
+          "?",
+          "o",
+          24
+         ],
+         [
+          "t",
+          228.0,
+          32,
+          "?",
+          "o",
+          24
+         ],
+         [
+          "t",
+          356.0,
+          32,
+          "?",
+          "o",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         -42,
+         392,
+         108
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         6,
+         6,
+         124,
+         52
+        ],
+        [
+         "t",
+         164.0,
+         32,
+         "?",
+         "o",
+         24
+        ],
+        [
+         "t",
+         228.0,
+         32,
+         "?",
+         "o",
+         24
+        ],
+        [
+         "t",
+         356.0,
+         32,
+         "?",
+         "o",
+         24
+        ]
+       ],
+       "crop": [
+        0,
+        -42,
+        392,
+        108
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M105.0 2Q132.0 -24 159.0 2",
+         "r"
+        ],
+        [
+         "t",
+         132.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "path",
+         "M169.0 2Q196.0 -24 223.0 2",
+         "r"
+        ],
+        [
+         "t",
+         196.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "t",
+         164.0,
+         32,
+         "?",
+         "o",
+         24
+        ],
+        [
+         "t",
+         228.0,
+         32,
+         "?",
+         "o",
+         24
+        ],
+        [
+         "t",
+         356.0,
+         32,
+         "?",
+         "o",
+         24
+        ]
+       ],
+       "crop": [
+        0,
+        -42,
+        392,
+        108
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M297.0 2Q324.0 -24 351.0 2",
+         "r"
+        ],
+        [
+         "t",
+         324.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "t",
+         164.0,
+         32,
+         "?",
+         "o",
+         24
+        ],
+        [
+         "t",
+         228.0,
+         32,
+         "?",
+         "o",
+         24
+        ],
+        [
+         "t",
+         356.0,
+         32,
+         "?",
+         "o",
+         24
+        ]
+       ],
+       "crop": [
+        0,
+        -42,
+        392,
+        108
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M41.0 2Q68.0 -24 95.0 2",
+         "r"
+        ],
+        [
+         "t",
+         68.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "path",
+         "M105.0 2Q132.0 -24 159.0 2",
+         "r"
+        ],
+        [
+         "t",
+         132.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "path",
+         "M169.0 2Q196.0 -24 223.0 2",
+         "r"
+        ],
+        [
+         "t",
+         196.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "path",
+         "M233.0 2Q260.0 -24 287.0 2",
+         "r"
+        ],
+        [
+         "t",
+         260.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "path",
+         "M297.0 2Q324.0 -24 351.0 2",
+         "r"
+        ],
+        [
+         "t",
+         324.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "t",
+         164,
+         32,
+         "100",
+         "b",
+         22
+        ],
+        [
+         "t",
+         228,
+         32,
+         "101",
+         "b",
+         22
+        ],
+        [
+         "t",
+         356,
+         32,
+         "103",
+         "b",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -42,
+        392,
+        108
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Think about what comes after 99.",
+    "ask": "What comes after 99? What comes after 100?",
+    "right": "100, 101, 103",
+    "mistake": "Writes 1001 after 100."
+   },
+   "materials": "103 straws (10 bundles of 10 and 3)"
+  },
+  {
+   "for": "wedo-1",
+   "k": 9,
+   "item": "dict(prompt=\"Fill in the 120 chart.\", svg=hwin(95, rows=2, cols=5, blanks=(96, 99, 105, 108), cell=58, fs=24), a=\"96, 99 · 105, 108\",\n             notes=\"Choral: read along each row. Partners: A points, B writes. ASK: 'What is under 96? 10 more: 106.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [91, 110], &quot;hide&quot;: [96, 99, 105, 108]}]\"></div><h4>Introduce</h4><p>In this problem we fill the gaps in the 120 chart.</p><h4>Teaching point</h4><p>Across a row each number is 1 more; down a column each number is 10 more.</p><h4>How to do it</h4><ol><li>Read along each row: count on 1.</li><li>Fill 96 and 99.</li><li>Look up: 105 is under 95.</li><li>Fill 105 and 108.</li></ol><h4>Teacher words</h4><p>“What is under 96? 10 more.”</p><h4>Students say</h4><p>“Across is 1 more. Down is 10 more. 96, 99, 105, 108.”</p><h4>ELL access</h4><p>Students say: “Across is 1 more. / Down is *10 more*. | [96], [99], / [105], [108].” Read along each row together.</p><h4>Tier 2-3 access</h4><p>Fewer: fill the top row only (96, 99). Then the bottom row.</p><h4>Watch for</h4><p>Writing 1005 for 105. Response: “One hundred five: 105.”</p><h4>If stuck</h4><p>Reteach the prerequisite: down a column on the 120 chart is 10 more. Count 95, 105 with bundles.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [91, 110], &quot;hide&quot;: [96, 99, 105, 108]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use a printed 120 chart.</li><li>Cover the numbers that are blank on the slide.</li><li>Say each row.</li><li>Name each covered number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [91, 110], &quot;hide&quot;: [96, 99, 105, 108]}]\"></div><h5>Visual</h5><ol><li>Point to 95 on the slide chart.</li><li>Say the number 10 more for the box below it.</li><li>Count on in 1s across each row.</li><li>Write each missing number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;end&quot;: 120, &quot;hide&quot;: [96, 99, 105, 108], &quot;k&quot;: &quot;hundred&quot;, &quot;shade&quot;: [95], &quot;window&quot;: [91, 110]}]\"></div><h5>Teacher words</h5><p>“Along a row is 1 more. Down is 10 more.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [91, 110], &quot;hide&quot;: [96, 99, 105, 108]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 90, &quot;to&quot;: 110, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [96, 99, 105, 108]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 96, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [103, 104, 105], &quot;answer&quot;: 104, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 2nd missing number.&quot;, &quot;choices&quot;: [106, 107, 108], &quot;answer&quot;: 107, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [112, 113, 114], &quot;answer&quot;: 113, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 4th missing number.&quot;, &quot;choices&quot;: [115, 116, 117], &quot;answer&quot;: 116, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 96, 99, 105 and 108 (or holds up the cards): 96, 99 \\u00b7 105, 108&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 120, &quot;window&quot;: [91, 110], &quot;hide&quot;: [96, 99, 105, 108]}, &quot;choices&quot;: [95, 96, 97], &quot;answer&quot;: 96, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers in the 120 chart.",
+    "steps": [
+     "Across a row is 1 more. Down is 10 more.",
+     "Top row: 1 more than 95, and 1 more than 98.",
+     "Bottom row: 10 more than 95, and 1 more than 107.",
+     "So the missing numbers are 96, 99, 105 and 108."
+    ],
+    "why": "Each row counts on by 1. 105 is 10 more than 95.",
+    "say": [
+     "Across is 1 more.",
+     "Down is 10 more.",
+     "96, 99, 105, 108."
+    ],
+    "answer": "The missing numbers are 96, 99, 105 and 108.",
+    "pic": {
+     "fp": "1jtd8t4",
+     "make": [
+      [
+       "Lay out the number cards. Leave a space for each gap.",
+       {
+        "k": "cards",
+        "items": [
+         "95",
+         "?",
+         "97",
+         "98",
+         "?",
+         "?",
+         "106",
+         "107",
+         "?",
+         "109"
+        ],
+        "w": 5
+       }
+      ],
+      [
+       "Read the top row. What comes after 95? Write a card.",
+       {
+        "k": "cards",
+        "items": [
+         "95",
+         "?",
+         "97",
+         "98",
+         "?",
+         "?",
+         "106",
+         "107",
+         "?",
+         "109"
+        ],
+        "w": 5,
+        "now": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "Look at 95. Under it is 10 more. Write a card.",
+       {
+        "k": "cards",
+        "items": [
+         "95",
+         "?",
+         "97",
+         "98",
+         "?",
+         "?",
+         "106",
+         "107",
+         "?",
+         "109"
+        ],
+        "w": 5,
+        "now": [
+         0,
+         5
+        ]
+       }
+      ],
+      [
+       "Read the bottom row. What comes after 107? Write a card.",
+       {
+        "k": "cards",
+        "items": [
+         "95",
+         "?",
+         "97",
+         "98",
+         "?",
+         "?",
+         "106",
+         "107",
+         "?",
+         "109"
+        ],
+        "w": 5,
+        "now": [
+         7,
+         8
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the chart. Point to the empty boxes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          91,
+          33,
+          "?",
+          "o",
+          26
+         ],
+         [
+          "t",
+          265,
+          33,
+          "?",
+          "o",
+          26
+         ],
+         [
+          "t",
+          33,
+          91,
+          "?",
+          "o",
+          26
+         ],
+         [
+          "t",
+          207,
+          91,
+          "?",
+          "o",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Go across: 97, 98. It is 1 more.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M154 2Q178.0 -22 202 2",
+          "r"
+         ],
+         [
+          "t",
+          178.0,
+          -23,
+          "+1",
+          "r",
+          17
+         ]
+        ],
+        "crop": [
+         -52,
+         -38,
+         402,
+         166
+        ]
+       }
+      ],
+      [
+       "Go across to find the top gaps.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M38 2Q62.0 -22 86 2",
+          "r"
+         ],
+         [
+          "t",
+          62.0,
+          -23,
+          "+1",
+          "r",
+          17
+         ],
+         [
+          "path",
+          "M212 2Q236.0 -22 260 2",
+          "r"
+         ],
+         [
+          "t",
+          236.0,
+          -23,
+          "+1",
+          "r",
+          17
+         ],
+         [
+          "t",
+          91,
+          33,
+          "?",
+          "o",
+          26
+         ],
+         [
+          "t",
+          265,
+          33,
+          "?",
+          "o",
+          26
+         ]
+        ],
+        "crop": [
+         -52,
+         -38,
+         402,
+         166
+        ]
+       }
+      ],
+      [
+       "Go down from 95: 10 more. Go across from 107: 1 more.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4 33Q-22 62.0 4 91",
+          "b"
+         ],
+         [
+          "t",
+          -26,
+          62.0,
+          "+10",
+          "b",
+          17
+         ],
+         [
+          "t",
+          33,
+          91,
+          "?",
+          "o",
+          26
+         ],
+         [
+          "t",
+          207,
+          91,
+          "?",
+          "o",
+          26
+         ],
+         [
+          "path",
+          "M154 122Q178.0 146 202 122",
+          "r"
+         ],
+         [
+          "t",
+          178,
+          153,
+          "+1",
+          "r",
+          17
+         ]
+        ],
+        "crop": [
+         -52,
+         -4,
+         402,
+         174
+        ]
+       }
+      ],
+      [
+       "So write the 4 missing numbers.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          91,
+          33,
+          "?",
+          "o",
+          26
+         ],
+         [
+          "t",
+          265,
+          33,
+          "?",
+          "o",
+          26
+         ],
+         [
+          "t",
+          33,
+          91,
+          "?",
+          "o",
+          26
+         ],
+         [
+          "t",
+          207,
+          91,
+          "?",
+          "o",
+          26
+         ]
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M154 2Q178.0 -22 202 2",
+         "r"
+        ],
+        [
+         "t",
+         178.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "arrow",
+         149,
+         47,
+         149,
+         79,
+         "b"
+        ],
+        [
+         "t",
+         182,
+         62,
+         "+10",
+         "b",
+         17
+        ]
+       ],
+       "crop": [
+        -52,
+        -38,
+        402,
+        166
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M38 2Q62.0 -22 86 2",
+         "r"
+        ],
+        [
+         "t",
+         62.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "path",
+         "M212 2Q236.0 -22 260 2",
+         "r"
+        ],
+        [
+         "t",
+         236.0,
+         -23,
+         "+1",
+         "r",
+         17
+        ],
+        [
+         "t",
+         91,
+         33,
+         "?",
+         "o",
+         26
+        ],
+        [
+         "t",
+         265,
+         33,
+         "?",
+         "o",
+         26
+        ]
+       ],
+       "crop": [
+        -52,
+        -38,
+        402,
+        166
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4 33Q-22 62.0 4 91",
+         "b"
+        ],
+        [
+         "t",
+         -26,
+         62.0,
+         "+10",
+         "b",
+         17
+        ],
+        [
+         "t",
+         33,
+         91,
+         "?",
+         "o",
+         26
+        ],
+        [
+         "t",
+         207,
+         91,
+         "?",
+         "o",
+         26
+        ],
+        [
+         "path",
+         "M154 122Q178.0 146 202 122",
+         "r"
+        ],
+        [
+         "t",
+         178,
+         153,
+         "+1",
+         "r",
+         17
+        ]
+       ],
+       "crop": [
+        -52,
+        -4,
+        402,
+        174
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         91,
+         33,
+         "96",
+         "b",
+         24
+        ],
+        [
+         "t",
+         265,
+         33,
+         "99",
+         "b",
+         24
+        ],
+        [
+         "t",
+         33,
+         91,
+         "105",
+         "b",
+         24
+        ],
+        [
+         "t",
+         207,
+         91,
+         "108",
+         "b",
+         24
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "The number under 96 is 10 more.",
+    "ask": "What is 10 more than 96?",
+    "right": "96, 99 · 105, 108",
+    "mistake": "Writes 97 under 96, adding 1."
+   },
+   "materials": "1 number chart (1 to 120), 4 counters"
+  }
+ ]
+}

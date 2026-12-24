@@ -12,14 +12,14 @@
   "374768f891": "Smaller: how many fourths in 1 first (4). Then in 3.",
   "883206accf": "Smaller: how many thirds in 1 first. Then in 2.",
   "295fd2893a": "Smaller: fourths in 1 first, then in 2, then in 3.",
-  "a028ba0299": "Smaller: count the hops from 0 to 1 first. Then on to 2.",
+  "22591df9b6": "Smaller: count the jumps from 0 to 1 first. Then on to 2.",
   "c45b8e24ed": "Smaller: halves in 2 first, then in 4.",
   "09aa21be0d": "Smaller: thirds in 1 first, then 2, then 3.",
   "ba98872aa8": "Smaller: how many people from 1 cup first. Then 2 cups.",
   "0e51fa95aa": "Give the first step: 5 ÷ 1 half = 10 is written. Student says the check.",
   "d7740a481e": "Prerequisite first: 4 fourths make 1 whole. Then fifths.",
   "426b2b1419": "Smaller: fourths in 1 first. Then in 2.",
-  "f90b3a380c": "Smaller: hops from 0 to 1 first, then to 2. Then to 4.",
+  "1815003cd7": "Smaller: jumps from 0 to 1 first, then to 2. Then to 4.",
   "4aa0d8bfc2": "Smaller: cups from 1 liter first, then 2 liters. Then 4.",
   "696d027a57": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "d746868e62": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
@@ -27,7 +27,9 @@
   "7de7f9d839": "Smaller: halves in 3 first, then in 6.",
   "09c83474f8": "Smaller: pieces in 1 meter first. Then 3 meters.",
   "71ce6672f6": "Smaller: 1 ÷ 1 half and 1 ÷ 1 third first. Ask, which is greater?",
-  "02d147f3cf": "Smaller: hops from 0 to 1 first. Then on to 2.",
-  "6317edcaa6": "Smaller: bowls from 1 cup first, then 2 cups. Then 6."
+  "8f6f24a8b1": "Smaller: jumps from 0 to 1 first. Then on to 2.",
+  "6317edcaa6": "Smaller: bowls from 1 cup first, then 2 cups. Then 6.",
+  "726566bb33": "Smaller: how many people from 1 cup first. Then 4 cups.",
+  "2be0e2f585": "Give the first step: 5 ÷ 1 fourth = 20 is written. Student says the check."
  }
 }

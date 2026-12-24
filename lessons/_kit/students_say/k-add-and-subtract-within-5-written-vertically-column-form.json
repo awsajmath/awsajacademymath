@@ -7,7 +7,7 @@
   "c0948ff02c": "After 49 / we start *a new ten*. | 47, 48, 49, [50].",
   "56d7de87ca": "*Add* makes it more. | 2 add 1 / is [3].",
   "b04a524add": "*Take away* makes it less. | 4 take away 1 / is [3].",
-  "044675eafb": "+ means *add*. / − means *take away*. | The take away sign / is [−].",
+  "044675eafb": "+ means *add*. / [−] means *take away*. | The take away sign / is [−].",
   "24294cd34e": "A sum can go / across or *down*. / The answer goes under the line. | 2 + 1 = [3].",
   "623ef9051a": "*Add* makes it more. / The answer goes / under the line. | 2 add 1 / is [3].",
   "6e7e37f6dd": "*Take away* makes it less. / The answer goes / under the line. | 4 take away 1 / is [3].",
@@ -24,7 +24,8 @@
   "3cdeab5e70": "0 means *none*. | 0 add 4 / is [4].",
   "e6e477c679": "*Add* makes it more. | 3 add 1 / is [4].",
   "e3c30cecf5": "I *count on* / from 2 to 5. | 2 add [3] / is 5.",
-  "c45473e137": "*Take away* makes it less. | 4 take away 1 / is [3], not 5. / Dalal is [not right].",
-  "e7dbb0999a": "*Take away* makes it less. | 5 take away 3 / is [2]."
+  "c45473e137": "*Take away* makes it less. | 4 take away 1 / is [3], [not] 5. / Dalal is [not right].",
+  "e7dbb0999a": "*Take away* makes it less. | 5 take away 3 / is [2].",
+  "b7339c7fdd": "*Add* makes it more. | 4 add 1 / is [5]."
  }
 }

@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Accepts 21 or 29 as 30:</b> “Are all the tens full? Any left over?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and tens rods on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: group into tens, count the tens, name 20, 30, 40 and 50. Leave the picture sort (★★) and the dates and find-the-mistake problems (★★★) until counting tens is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 tens in 40: counts the tens and names the number.</li><li>1 more ten than 4 tens is 50.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 tens in 40: counts the tens and names the number.</li></ul>
 <h4>Show call</h4><p>Show 2 bundles of 10 straws and 7 loose straws next to 3 bundles. “Which shows 30? How do you know?” (3 bundles: 3 full tens.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ ones in ___.” “There are ___ tens in ___.” “10 ones is equal to 1 ten.”</p><h4>Support</h4><p>Ten frames, counters and tens rods on the tables.</p>""",
@@ -292,7 +292,7 @@ add_support(L, {
         S(["Give Ali 2 rods.", "Add 1 more rod for Noor: 3 rods.", "Count: 10, 20, 30."], ["Draw 2 rods for Ali.", "Draw 3 rods for Noor. Count in tens."],
           "“1 more ten is a whole rod, so Noor has 3 tens: 30.”", [BU(3), NL10(30, (20, 30))]),
         S(["Put a rod on each box of the track.", "Count the rods in tens as you go: 10, 20, 30, 40, 50."],
-          ["Draw the track 10, ___, 30, ___, 50.", "Draw a +10 hop between each box."], "“Each box is 1 more ten: 10 more.”",
+          ["Draw the track 10, ___, 30, ___, 50.", "Draw a +10 jump between each box."], "“Each box is 1 more ten: 10 more.”",
           [{"k": "numbertrack", "from": 10, "to": 50, "hide": [20, 40]}, NL10(50, (10, 30, 50))]),
         S(["Build each picture with rods, cubes or ten frames.", "Count the tens. Look for ones left over.", "Keep only exactly 4 full tens."],
           ["Ring each full ten.", "Cross out 4 loose cubes and 39."], "“40 is exactly 4 full tens. 4 cubes is only 4.”", [BU(4), TF(40), BU(3, 9)]),
@@ -328,15 +328,15 @@ L["warm4_guides"] = [
         point="Counting back, each number is 1 less: 10, 9, 8, 7.", ell="Frame: “10, 9, 8, 7.”",
         tier2="Hold up 10 fingers. Put 1 down each time.", watch="Writing 9. Response: “Count back past 8.”",
         tools=[{"k": "numbertrack", "from": 10, "to": 7, "hide": [7]}],
-        support=S(["Build cube towers of 10, 9 and 8.", "Lift 1 cube off 8: 7."], ["Draw the track 10, 9, 8, ___.", "Hop back 1 box: 7."],
+        support=S(["Build cube towers of 10, 9 and 8.", "Lift 1 cube off 8: 7."], ["Draw the track 10, 9, 8, ___.", "Jump back 1 box: 7."],
                   "“Back 1 is 1 less: 7.”", [{"k": "numbertrack", "from": 10, "to": 7, "hide": [7]}, {"k": "fingers", "n": 7, "hide": True}])),
     _gd(intro="In this box we read a number line.", steps=["Find 10 at the start.", "Count on along the ticks: 11, 12 ... 17.", "Write 17."],
         point="Each tick is 1 more. We count the ticks from 10 to the arrow.", ell="Frame: “The arrow is on 17.”",
-        tier2="Put a finger on 10 and hop along the ticks.", watch="Writing 16 or 18. Response: “Count each tick once.”",
+        tier2="Put a finger on 10 and jump along the ticks.", watch="Writing 16 or 18. Response: “Count each tick once.”",
         tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 17, "show": "?"}], "answer": 17}],
-        support=S(["Make a floor line 10 to 20 with tape.", "Start on 10. Hop and count: 11, 12 ... 17."],
-                  ["Draw a line 10 to 20 with ticks.", "Hop from 10 to the arrow, counting each tick."],
-                  "“Each tick is 1 more. 7 hops after 10 is 17.”",
+        support=S(["Make a floor line 10 to 20 with tape.", "Start on 10. Jump and count: 11, 12 ... 17."],
+                  ["Draw a line 10 to 20 with ticks.", "Jump from 10 to the arrow, counting each tick."],
+                  "“Each tick is 1 more. 7 jumps after 10 is 17.”",
                   [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 17, "show": "?"}], "answer": 17},
                    {"k": "tenframe", "count": 17, "frames": 2}])),
 ]

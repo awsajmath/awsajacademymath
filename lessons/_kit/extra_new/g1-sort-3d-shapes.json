@@ -1,0 +1,907 @@
+{
+ "id": "G1_Sort_3D_shapes",
+ "module": "g1_sort_3d_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Tick the shape that can go in the group.\", svg=svg.side_by_side(shoops([\"has a curved surface\"], [[\"cone\", \"sphere\"]], w=280, h=200, write=False), vsolids([\"prism\", \"cuboid\", \"cylinder\"], 80, [\"red\", \"yellow\", \"blue\"]), gap=30), work=choices([\"A\", \"B\", \"C\"]), a=\"C, the cylinder\", notes=\"ASK: 'What is the rule for this group?' A curved surface. Feel each shape: the prism and the cuboid have flat faces only. The cylinder has a curved surface, so it goes in the group.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cylinder&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find a shape for the curved surface group.</p><h4>Teaching point</h4><p>Check each shape against the rule.</p><h4>How to do it</h4><ol><li>Read the rule.</li><li>Feel A, B and C.</li><li>Which one has a curved surface?</li><li>Circle C.</li></ol><h4>Teacher words</h4><p>“What is the rule for this group?”</p><h4>Students say</h4><p>“I check each shape against the rule. C, the cylinder, has a curved surface.”</p><h4>ELL access</h4><p>Students say: “I check each shape / against the *rule*. | [C], the cylinder, / has a curved surface.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only C and one flat shape. Ask, which is curved?</p><h4>Watch for</h4><p>Choosing the prism because it is long like a cylinder. Response: “Feel it. Is any part curved?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cylinder&quot;], &quot;show&quot;: [&quot;vertices&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Hold a cone and a ball: both have a curved surface.</li><li>Feel a triangular prism, a cuboid and a cylinder.</li><li>Find the one with a curved surface.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cylinder&quot;], &quot;show&quot;: [&quot;faces&quot;], &quot;hideNames&quot;: true}]\"></div><h5>Visual</h5><ol><li>Point to the cone and the ball in the group.</li><li>Trace any curved surface on A, B and C.</li><li>Put a check mark on the shape with a curved surface.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cylinder&quot;], &quot;hideNames&quot;: true}]\"></div><h5>Teacher words</h5><p>“Find the rule first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cylinder&quot;]}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cylinder&quot;], &quot;groups&quot;: [&quot;curved surface&quot;, &quot;only flat faces&quot;]}, {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 1, &quot;b&quot;: 3, &quot;kind_a&quot;: &quot;counter&quot;, &quot;kind_b&quot;: &quot;counter&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;find&quot;, &quot;one&quot;: &quot;word curved surface&quot;, &quot;of&quot;: [&quot;word triangular prism&quot;, &quot;word cuboid&quot;, &quot;cylinder&quot;], &quot;i&quot;: 2, &quot;names&quot;: [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;], &quot;ask&quot;: &quot;The group has a [curved surface]. Check each shape.&quot;, &quot;no&quot;: [&quot;only flat faces&quot;, &quot;only flat faces&quot;], &quot;yes&quot;: &quot;A cylinder bends round&quot;, &quot;fin&quot;: &quot;Tick this one&quot;, &quot;wh&quot;: &quot;The side of a cylinder is curved.&quot;, &quot;echo&quot;: &quot;The &lt;b&gt;cylinder&lt;/b&gt; can go in the group.&quot;, &quot;eq&quot;: &quot;Goes in the group:&quot;, &quot;res&quot;: &quot;C, the cylinder&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape that can go in the group.&quot;, &quot;at&quot;: 2, &quot;correct_when&quot;: &quot;Points to C, the cylinder&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cylinder&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the shape that can go in the group.",
+    "steps": [
+     "The rule is: has a curved surface.",
+     "A has only flat faces.",
+     "B has only flat faces.",
+     "So C, the cylinder, has a curved surface. Tick C."
+    ],
+    "why": "A shape goes in the group only if it follows the rule.",
+    "say": [
+     "Read the rule.",
+     "A and B are flat.",
+     "The cylinder is curved."
+    ],
+    "answer": "C, the cylinder, can go in the group.",
+    "pic": {
+     "make": [
+      [
+       "Put out a cone and a ball like these. This is the group.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         0,
+         316,
+         244
+        ]
+       }
+      ],
+      [
+       "Feel both shapes. What is the same?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M108.6 114.0L81.1 169.7A27.5 8.8 0 0 0 136.1 169.7Z",
+          "r"
+         ],
+         [
+          "path",
+          "M154.6 146.3A32.7 32.7 0 1 1 220.0 146.3A32.7 32.7 0 1 1 154.6 146.3Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         -6,
+         0,
+         316,
+         244
+        ]
+       }
+      ],
+      [
+       "Both have a curved surface.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M108.6 114.0L81.1 169.7A27.5 8.8 0 0 0 136.1 169.7Z",
+          "r"
+         ],
+         [
+          "path",
+          "M154.6 146.3A32.7 32.7 0 1 1 220.0 146.3A32.7 32.7 0 1 1 154.6 146.3Z",
+          "r"
+         ],
+         [
+          "t",
+          142,
+          203,
+          "curved",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         -6,
+         0,
+         316,
+         244
+        ]
+       }
+      ],
+      [
+       "Now hold shapes like A, B and C. Feel each side. Is it curved or flat?",
+       {
+        "k": "own",
+        "crop": [
+         326,
+         -4,
+         444,
+         156
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the label: has a curved surface. Look at A, B and C.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Trace the cone and the ball. Both have a curved surface.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M108.6 114.0L81.1 169.7A27.5 8.8 0 0 0 136.1 169.7Z",
+          "r"
+         ],
+         [
+          "path",
+          "M154.6 146.3A32.7 32.7 0 1 1 220.0 146.3A32.7 32.7 0 1 1 154.6 146.3Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now trace the faces of A. Are they curved or flat?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M360 118.6L399 135L379.5 90.4Z",
+          "b"
+         ],
+         [
+          "path",
+          "M399 135L379.5 90.4L420.5 66L440 110.6Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "All the faces of A are flat. A does not fit.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M360 118.6L399 135L379.5 90.4Z",
+          "b"
+         ],
+         [
+          "path",
+          "M399 135L379.5 90.4L420.5 66L440 110.6Z",
+          "b"
+         ],
+         [
+          "t",
+          400,
+          152,
+          "flat",
+          "b",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at B and C. Is one of them curved?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          400,
+          152,
+          "flat",
+          "b",
+          22
+         ],
+         [
+          "ring",
+          484,
+          60,
+          130,
+          90
+         ],
+         [
+          "ring",
+          638,
+          40,
+          116,
+          110
+         ]
+        ]
+       }
+      ],
+      [
+       "So tick the shape with a curved surface.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          400,
+          152,
+          "flat",
+          "b",
+          22
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M108.6 114.0L81.1 169.7A27.5 8.8 0 0 0 136.1 169.7Z",
+         "r"
+        ],
+        [
+         "path",
+         "M154.6 146.3A32.7 32.7 0 1 1 220.0 146.3A32.7 32.7 0 1 1 154.6 146.3Z",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         400,
+         158,
+         "flat",
+         "b",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         400,
+         158,
+         "flat",
+         "b",
+         24
+        ],
+        [
+         "t",
+         548,
+         158,
+         "flat",
+         "b",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         400,
+         158,
+         "flat",
+         "b",
+         24
+        ],
+        [
+         "t",
+         548,
+         158,
+         "flat",
+         "b",
+         24
+        ],
+        [
+         "t",
+         696,
+         158,
+         "curved",
+         "r",
+         24
+        ],
+        [
+         "path",
+         "M674 200L691 219L722 180",
+         "g"
+        ]
+       ]
+      }
+     ],
+     "fp": "154i7ey"
+    }
+   },
+   "g3": {
+    "say": "Find the rule for this group.",
+    "ask": "Does a cylinder have a curved surface?",
+    "right": "C, the cylinder",
+    "mistake": "Ticks A, the prism: it is long like the cylinder."
+   },
+   "materials": "5 3D shapes (cone, ball, triangular prism, cuboid, cylinder)"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(prompt=\"Sort: fewer than 6 faces or 6 faces.\", wide=True, svg=mh(__import__(\"defs.g1_count_vertices_on_3d_shapes\", fromlist=[\"W\"]).W(svg.side_by_side(svg.stack(vsolids([\"cube\", \"tetra\", \"tall\"], 125, COLS[:3], gap=22, start=0, cw_min=145), vsolids([\"cuboid\", \"pyramid\"], 125, COLS[3:5], gap=22, start=3, cw_min=145), gap=6), shoops([\"fewer than 6 faces\", \"6 faces\"], None, w=250, h=270, gap=24, write=False), gap=30)), 58), a=\"fewer than 6 faces: B, E · 6 faces: A, C, D\", notes=\"Count the faces of each shape with a real one: cube 6, triangle-based pyramid 4, tall cuboid 6, cuboid 6, square-based pyramid 5. ASK: 'Why are the cube and the 2 cuboids in the same group?' They all have 6 faces, 12 edges and 8 vertices.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;triangular pyramid&quot;, &quot;cuboid&quot;, &quot;cuboid&quot;, &quot;square pyramid&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we sort shapes by faces.</p><h4>Teaching point</h4><p>Sort by counting faces; the cube and the 2 cuboids all have 6.</p><h4>How to do it</h4><ol><li>Count the faces of each shape.</li><li>Is it 6? Write it in 6 faces.</li><li>Fewer? Write it in fewer than 6 faces.</li></ol><h4>Teacher words</h4><p>“Why are the cube and the cuboids together?”</p><h4>Students say</h4><p>“I count the faces. A cube and a cuboid both have 6. 6 faces: A, C, D. Fewer than 6: B, E.”</p><h4>ELL access</h4><p>Students say: “I count the *faces*. / A cube and a cuboid / both have 6. | 6 faces: [A], [C], [D]. / Fewer than 6: [B], [E].”</p><h4>Tier 2-3 access</h4><p>Fewer: sort A and B only. Count the faces of each first.</p><h4>Watch for</h4><p>Putting shape E in 6 faces. Response: “Count: 4 triangles and 1 square. 5.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;triangular pyramid&quot;, &quot;cuboid&quot;, &quot;cuboid&quot;, &quot;square pyramid&quot;], &quot;show&quot;: [&quot;faces&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out real solid shapes.</li><li>Test each one: put a sticky note on each face and count.</li><li>Put it in a hoop: fewer than 6 faces or 6 faces.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;triangular pyramid&quot;, &quot;cuboid&quot;, &quot;cuboid&quot;, &quot;square pyramid&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to shapes A to E.</li><li>Count the faces of each shape.</li><li>Write each letter in its hoop.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;triangular pyramid&quot;, &quot;cuboid&quot;, &quot;cuboid&quot;, &quot;square pyramid&quot;]}]\"></div><h5>Teacher words</h5><p>“Test it. Then sort it: fewer than 6 faces or 6 faces.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;triangular pyramid&quot;, &quot;cuboid&quot;, &quot;cuboid&quot;, &quot;square pyramid&quot;]}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;cube&quot;, &quot;triangular pyramid&quot;, &quot;cuboid&quot;, &quot;cuboid&quot;, &quot;square pyramid&quot;], &quot;groups&quot;: [&quot;fewer than 6 faces&quot;, &quot;6 faces&quot;]}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;A cube&quot;, &quot;B tri. pyramid&quot;, &quot;C cuboid&quot;, &quot;D cuboid&quot;, &quot;E pyramid&quot;], &quot;vals&quot;: [6, 4, 6, 6, 5], &quot;step&quot;: 2, &quot;max&quot;: 8, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;A cube&quot;, [[6, &quot;o&quot;, 0, 6]]], [&quot;B tri. pyramid&quot;, [[4, &quot;g&quot;, 1, 4]]], [&quot;C cuboid&quot;, [[6, &quot;o&quot;, 0, 6]]], [&quot;D cuboid&quot;, [[6, &quot;o&quot;, 0, 6]]], [&quot;E pyramid&quot;, [[5, &quot;g&quot;, 1, 5]]]], &quot;max&quot;: 8, &quot;step&quot;: 2, &quot;say&quot;: [&quot;Make 1 bar for each shape: {the number of faces}. A, C and D reach 6.&quot;, &quot;B and E are |shorter than 6|: 4 and 5.&quot;, &quot;Fewer than 6 faces: [B, E]. 6 faces: [A, C, D]. // A bar below 6 means fewer than 6 faces. // *B* and *E* have fewer than 6.&quot;], &quot;eq&quot;: [&quot;Fewer than 6:&quot;, &quot;B, E&quot;]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;sort&quot;, &quot;prompt&quot;: &quot;Sort the shapes into the groups.&quot;, &quot;groups&quot;: {&quot;fewer than 6 faces&quot;: [&quot;B&quot;, &quot;D&quot;, &quot;E&quot;], &quot;6 faces&quot;: [&quot;A&quot;, &quot;C&quot;]}, &quot;correct_when&quot;: &quot;Sorts: fewer than 6 faces: B, E \\u00b7 6 faces: A, C, D&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;triangular pyramid&quot;, &quot;cuboid&quot;, &quot;cuboid&quot;, &quot;square pyramid&quot;]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: which shapes have 6 faces.",
+    "steps": [
+     "A, C and D have 6 faces.",
+     "B has 4 triangle faces.",
+     "C is a tall cuboid. It has 6 faces, the same as D.",
+     "E has 5 faces: 4 triangles and 1 square.",
+     "So fewer than 6 faces: B, E. 6 faces: A, C, D."
+    ],
+    "why": "The cube and the 2 cuboids all have 6 faces.",
+    "say": [
+     "Count every face.",
+     "A, C and D have 6 faces.",
+     "B and E have fewer."
+    ],
+    "answer": "Fewer than 6 faces: B and E. 6 faces: A, C and D.",
+    "pic": {
+     "make": [
+      [
+       "Put out real shapes like these.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         529,
+         387.0
+        ]
+       }
+      ],
+      [
+       "Put a sticky note on each face of A that you can see.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          63.7,
+          126.25,
+          "1",
+          "r",
+          26
+         ],
+         [
+          "t",
+          123.35,
+          121.1,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          86.65,
+          72.35,
+          "3",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         529,
+         387.0
+        ]
+       }
+      ],
+      [
+       "Turn A around. Find the faces at the back, left and bottom. How many faces in all?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           63.7,
+           126.25,
+           "1",
+           "r",
+           26
+          ],
+          [
+           "t",
+           123.35,
+           121.1,
+           "2",
+           "r",
+           26
+          ],
+          [
+           "t",
+           86.65,
+           72.35,
+           "3",
+           "r",
+           26
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          529,
+          387.0
+         ],
+         "h": 260
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 + 3 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "A has 6 faces.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           63.7,
+           126.25,
+           "1",
+           "r",
+           26
+          ],
+          [
+           "t",
+           123.35,
+           121.1,
+           "2",
+           "r",
+           26
+          ],
+          [
+           "t",
+           86.65,
+           72.35,
+           "3",
+           "r",
+           26
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          529,
+          387.0
+         ],
+         "h": 260
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 + 3 = 6"
+         ]
+        }
+       ]
+      ],
+      [
+       "Do the same with B, C, D and E. Make 2 piles.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          0,
+          529,
+          387.0
+         ],
+         "h": 260
+        },
+        {
+         "k": "cards",
+         "items": [
+          "fewer than 6 faces",
+          "6 faces"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read the 2 labels. Look at the 5 shapes.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count the faces of A. You see 3. The same number hide behind.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           63.7,
+           126.25,
+           "1",
+           "r",
+           26
+          ],
+          [
+           "t",
+           123.35,
+           121.1,
+           "2",
+           "r",
+           26
+          ],
+          [
+           "t",
+           86.65,
+           72.35,
+           "3",
+           "r",
+           26
+          ]
+         ],
+         "h": 200
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 + 3 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "A has 6 faces. Write A in 6 faces.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          63.7,
+          126.25,
+          "1",
+          "r",
+          26
+         ],
+         [
+          "t",
+          123.35,
+          121.1,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          86.65,
+          72.35,
+          "3",
+          "r",
+          26
+         ],
+         [
+          "t",
+          894.0,
+          130,
+          "A",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at B. It has 3 triangle faces around the sides and 1 at the bottom. How many faces?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M204.5 153.3L304.7 175.0L274.7 50.0Z",
+           "r"
+          ],
+          [
+           "path",
+           "M304.7 175.0L314.8 137.6L274.7 50.0Z",
+           "r"
+          ],
+          [
+           "t",
+           894.0,
+           130,
+           "A",
+           "b",
+           30
+          ]
+         ],
+         "h": 200
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 + 1 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "B has 4 faces. 4 is fewer than 6. Write B in that group.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M204.5 153.3L304.7 175.0L274.7 50.0Z",
+          "r"
+         ],
+         [
+          "path",
+          "M304.7 175.0L314.8 137.6L274.7 50.0Z",
+          "r"
+         ],
+         [
+          "t",
+          894.0,
+          130,
+          "A",
+          "b",
+          30
+         ],
+         [
+          "t",
+          651.0,
+          130,
+          "B",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So count the faces of C, D and E. Write each letter.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          894.0,
+          130,
+          "A",
+          "b",
+          30
+         ],
+         [
+          "t",
+          651.0,
+          130,
+          "B",
+          "b",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         168,
+         192
+        ],
+        [
+         "ring",
+         348,
+         2,
+         168,
+         192
+        ],
+        [
+         "ring",
+         6,
+         206,
+         168,
+         176.0
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         176,
+         2,
+         168,
+         192
+        ],
+        [
+         "t",
+         894.0,
+         130,
+         "A",
+         "b",
+         30
+        ],
+        [
+         "t",
+         956.0,
+         130,
+         "C",
+         "b",
+         30
+        ],
+        [
+         "t",
+         1018.0,
+         130,
+         "D",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         348,
+         2,
+         168,
+         192
+        ],
+        [
+         "ring",
+         6,
+         206,
+         168,
+         176.0
+        ],
+        [
+         "t",
+         894.0,
+         130,
+         "A",
+         "b",
+         30
+        ],
+        [
+         "t",
+         956.0,
+         130,
+         "C",
+         "b",
+         30
+        ],
+        [
+         "t",
+         1018.0,
+         130,
+         "D",
+         "b",
+         30
+        ],
+        [
+         "t",
+         651.0,
+         130,
+         "B",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         184,
+         206,
+         168,
+         176.0
+        ],
+        [
+         "t",
+         894.0,
+         130,
+         "A",
+         "b",
+         30
+        ],
+        [
+         "t",
+         956.0,
+         130,
+         "C",
+         "b",
+         30
+        ],
+        [
+         "t",
+         1018.0,
+         130,
+         "D",
+         "b",
+         30
+        ],
+        [
+         "t",
+         651.0,
+         130,
+         "B",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         894.0,
+         130,
+         "A",
+         "b",
+         30
+        ],
+        [
+         "t",
+         956.0,
+         130,
+         "C",
+         "b",
+         30
+        ],
+        [
+         "t",
+         1018.0,
+         130,
+         "D",
+         "b",
+         30
+        ],
+        [
+         "t",
+         651.0,
+         130,
+         "B",
+         "b",
+         30
+        ],
+        [
+         "t",
+         713.0,
+         130,
+         "E",
+         "b",
+         30
+        ]
+       ]
+      }
+     ],
+     "fp": "1ciy9dm"
+    }
+   },
+   "g3": {
+    "say": "Count the faces.",
+    "ask": "How many faces does a cuboid have?",
+    "right": "fewer than 6 faces: B, E · 6 faces: A, C, D",
+    "mistake": "Puts the cuboid in fewer than 6 faces: counts only the faces it can see."
+   }
+  }
+ ]
+}

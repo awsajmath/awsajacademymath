@@ -51,7 +51,7 @@
   "goal": "We find: how many groups of 4 in 20.",
   "steps": [
    "Circle 4 at a time: 4, 8, 12, 16, 20.",
-   "Count the circles: 5.",
+   "Count the circles.",
    "So 20 ÷ 4 = 5. There are 5 groups."
   ],
   "why": "5 × 4 = 20.",
@@ -60,14 +60,15 @@
    "There are 5 groups."
   ],
   "answer": "20 ÷ 4 = 5. There are 5 groups.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 72, 72], ["ring", 78, 2, 72, 72], ["ring", 154, 2, 72, 72], ["ring", 230, 2, 72, 72], ["ring", 306, 2, 72, 72], ["t", 38, 96, "4", "k", 37], ["t", 114, 96, "8", "k", 37], ["t", 190, 96, "12", "k", 37], ["t", 266, 96, "16", "k", 37], ["t", 342, 96, "20", "k", 37]], "crop": [-8, -8, 404, 128]}, {"k": "own", "marks": [["ring", 2, 2, 72, 72], ["ring", 78, 2, 72, 72], ["ring", 154, 2, 72, 72], ["ring", 230, 2, 72, 72], ["ring", 306, 2, 72, 72], ["t", 38, 96, "1", "k", 37], ["t", 114, 96, "2", "k", 37], ["t", 190, 96, "3", "k", 37], ["t", 266, 96, "4", "k", 37], ["t", 342, 96, "?", "k", 37]], "crop": [-8, -8, 404, 128]}, [{"k": "own", "marks": [["ring", 2, 2, 72, 72], ["ring", 78, 2, 72, 72], ["ring", 154, 2, 72, 72], ["ring", 230, 2, 72, 72], ["ring", 306, 2, 72, 72], ["t", 38, 96, "1", "b", 37], ["t", 114, 96, "2", "b", 37], ["t", 190, 96, "3", "b", 37], ["t", 266, 96, "4", "b", 37], ["t", 342, 96, "5", "b", 37]], "crop": [-8, -8, 404, 128]}, {"k": "gk", "p": [["eq", "20 ÷ 4 = {b:5}", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: how many candies in each bag. 15 candies shared equally into 3 bags.",
   "steps": [
    "There are 15 candies and 3 bags.",
-   "Share: deal 1 into each bag, round and round.",
-   "Stop when none are left. Count 1 bag: 5.",
+   "Share: put 1 in each bag, around and around.",
+   "Stop when none are left. Count the candies in 1 bag.",
    "So 15 ÷ 3 = 5. There are 5 candies in each bag."
   ],
   "why": "5 + 5 + 5 = 15.",
@@ -76,7 +77,8 @@
    "5 candies in each bag."
   ],
   "answer": "15 ÷ 3 = 5. There are 5 candies in each bag.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "gk", "p": [["cu", [[15, "r"]], {"per": 15}]]}, {"k": "grp", "n": 3, "each": 5, "as": "dot", "done": 0}], [{"k": "grp", "n": 3, "each": 1, "as": "dot"}, {"k": "gk", "p": [["cu", [[12, "r"]], {"per": 15}]]}, {"k": "gk", "p": [["t", "1 in each bag, 12 left to share", "k", 26]]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "ring": [0], "names": ["?", " ", " "]}, {"k": "eq", "rows": ["15 ÷ 3 = ?"]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "names": ["5", "5", "5"]}, {"k": "gk", "p": [["eq", "15 ÷ 3 = {b:5}", 34]]}]]
  },
  "wedo-0": {
   "goal": "We find: 12 counters shared equally into 3 groups.",
@@ -189,17 +191,15 @@
  "ido-0": {
   "goal": "We find: 15 counters shared into 5 groups, and the division.",
   "steps": [
-   "Draw a bar for 15. Split it into 5 equal parts.",
-   "There are 15 altogether. There are 5 groups.",
-   "Deal 1 at a time. Each part is 3.",
-   "Check: 3 + 3 + 3 + 3 + 3 = 15.",
-   "So 15 altogether, 5 groups, 3 in each group. 15 ÷ 5 = 3."
+   "Draw 5 circles for the 5 groups. Draw 15 dots.",
+   "Deal 1 dot into each group. Keep going until all 15 dots are dealt.",
+   "Count the dots in 1 group.",
+   "So there are 15 altogether, 5 groups and 3 in each group. 15 ÷ 5 = 3."
   ],
-  "why": "We know the number of groups, so we share to find how many in each.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "I know there are 5 groups.",
-   "I deal 1 at a time.",
-   "3 in each group.",
+   "Deal 1 at a time.",
+   "Count 1 group.",
    "15 ÷ 5 = 3."
   ],
   "answer": "15 altogether, 5 groups, 3 in each group. 15 ÷ 5 = 3."
@@ -207,70 +207,225 @@
  "ido-1": {
   "goal": "We find: 15 counters in groups of 5, and the division.",
   "steps": [
-   "Draw a bar for 15. Mark off parts of 5: 5, 10, 15.",
-   "There are 15 altogether. There are 5 in each group.",
-   "Count the parts: 3 groups.",
-   "Check: 5 + 5 + 5 = 15.",
-   "So 15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3."
+   "Draw 15 dots.",
+   "Circle 5 dots. Then circle 5 more, until every dot is in a ring.",
+   "Count the rings.",
+   "So there are 15 altogether, 3 groups and 5 in each group. 15 ÷ 5 = 3."
   ],
-  "why": "We know the size of each group, so we count how many groups.",
+  "why": "Each ring holds 5. The rings are the groups.",
   "say": [
-   "I know each group has 5.",
-   "I take 5 at a time.",
-   "3 groups of 5.",
+   "Each ring has 5.",
+   "Count the rings.",
    "15 ÷ 5 = 3."
   ],
-  "answer": "15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3."
+  "answer": "15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3.",
+  "keep": [{"k": "arr", "r": 3, "c": 5, "hr": []}, {"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, [{"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["3 groups of 5", "15 ÷ 5 = 3"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 3, "c": 5, "hr": [0]}, {"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, [{"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["15 ÷ 5 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 3, "c": 5, "hr": [0]}, {"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}]
  },
  "youdo-1": {
-  "goal": "We find: how many groups of 6.",
+  "goal": "We find: how many groups of 6 in 30.",
   "steps": [
    "Count the cubes: 30.",
    "Circle 6 cubes. Then circle 6 more, until every one is in a ring.",
-   "Count in 6s: 6, 12, 18, 24, 30.",
-   "Count the rings: 5.",
+   "Count the rings.",
    "So there are 5 groups of 6."
   ],
-  "why": "Each ring has 6, so the rings tell us how many groups.",
+  "why": "Each ring holds 6. The rings are the groups.",
   "say": [
-   "Each group has 6.",
-   "6, 12, 18, 24, 30.",
-   "There are 5 groups."
+   "Each ring has 6.",
+   "Count the rings.",
+   "5 groups of 6."
   ],
   "answer": "5 groups.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
-  "goal": "We find: how many groups of 5 can be made from 35.",
+  "goal": "We find: how many groups of 5 in 35.",
   "steps": [
-   "Draw a bar for 35.",
-   "Mark off parts of 5: 5, 10, 15, 20, 25, 30, 35.",
-   "Count the parts: 7.",
-   "35 ÷ 5 = 7.",
-   "So 7 groups of 5 can be made from 35."
+   "Draw 35 dots.",
+   "Circle 5 dots. Then circle 5 more, until every dot is in a ring.",
+   "Count the rings.",
+   "So there are 7 groups of 5."
   ],
-  "why": "We know 5 go in each group, so we count how many 5s make 35.",
+  "why": "Each ring holds 5. The rings are the groups.",
   "say": [
-   "I count in 5s to 35.",
-   "There are 7 fives.",
-   "35 ÷ 5 = 7."
+   "Each ring has 5.",
+   "Count the rings.",
+   "7 groups of 5."
   ],
-  "answer": "7 groups."
+  "answer": "7 groups.",
+  "keep": [{"k": "arr", "r": 7, "c": 5, "hr": []}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["7 groups of 5", "35 ÷ 5 = 7"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["35 ÷ 5 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}]
  },
  "youdo-6": {
-  "goal": "We find: how many stickers each person gets.",
+  "goal": "We find: how many stickers each person gets, and the division.",
   "steps": [
-   "Dana and 1 friend: that is 2 people.",
-   "Draw a bar for 16. Split it into 2 equal parts.",
-   "Each part is 8. Check: 8 + 8 = 16.",
-   "So 16 ÷ 2 = 8. Each person gets 8 stickers."
+   "Read the story two times.",
+   "Circle 16 and 1.",
+   "Dana and 1 friend: draw 1 plate for each. Draw 16 dots.",
+   "Deal 1 dot onto each plate. Keep going until all 16 dots are dealt.",
+   "Count the dots on 1 plate.",
+   "So each person gets 8 stickers: 16 ÷ 2 = 8."
   ],
-  "why": "Dana gets stickers too, so we share 16 into 2 equal parts.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "Dana and 1 friend.",
-   "That is 2 people.",
+   "Deal 1 at a time.",
+   "Count 1 plate.",
    "16 ÷ 2 = 8."
   ],
   "answer": "16 ÷ 2 = 8. Each person gets 8 stickers."
+ },
+ "warm-1": {
+  "goal": "We find: 15, ?, 25",
+  "steps": [
+   "The rule is: count in 5s.",
+   "Each number is 5 more than the one before.",
+   "15 and 5 more is 20.",
+   "So the missing number is 20."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "15, 20, 25."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "youdo-4": {
+  "goal": "We find: how many boxes of 10 for 40 cakes.",
+  "steps": [
+   "Each box holds 10 cakes.",
+   "Count in 10s to 40: 10, 20, 30, 40.",
+   "Count the jumps of 10. That is 40 ÷ 10.",
+   "So circle 4. We need 4 boxes."
+  ],
+  "why": "4 tens make 40.",
+  "say": [
+   "10, 20, 30, 40.",
+   "That is 4 tens.",
+   "4 boxes."
+  ],
+  "answer": "There are 4 boxes.",
+  "keep": [{"k": "gk", "p": [["opt", ["4", "10", "30", "50"], {}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "box 1", 1]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "box 1", 1], [10, 20, "box 2", 1], [20, 30, "box 3", 1], [30, 40, "box 4", 1]], "m": {"40": "r"}, "l": 1}]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "box 1", 1], [10, 20, "box 2", 1], [20, 30, "box 3", 1], [30, 40, "box 4", 1]], "m": {"40": "r"}, "l": 1}], ["eq", "40 ÷ 10 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 50, 10, {"j": [[0, 10, "box 1", 0], [10, 20, "box 2", 0], [20, 30, "box 3", 0], [30, 40, "box 4", 0]], "m": {"40": "r"}, "l": 1}], ["eq", "40 ÷ 10 = {b:4}", 38], ["opt", ["4", "10", "30", "50"], {}]]}]
+ },
+ "youdo-5": {
+  "goal": "We decide: is 12 shared into 4 groups 3 in each?",
+  "steps": [
+   "Share 12 into 4 equal groups: 12 ÷ 4 = 3.",
+   "Check: 3 + 3 + 3 + 3 = 12.",
+   "So circle True. There are 3 in each group."
+  ],
+  "why": "4 groups of 3 make 12.",
+  "say": [
+   "12 shared into 4 groups.",
+   "3 in each group.",
+   "It is true."
+  ],
+  "answer": "True. 12 ÷ 4 = 3.",
+  "keep": [0, 1, {"k": "gk", "p": [["grp", 4, 3, {"lab": "3"}], ["eq", "12 ÷ 4 = {b:3}", 38], ["opt", ["True", "False"], {}]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: 3 ways to put 12 into equal groups.",
+  "steps": [
+   "2 groups: 6 in each. 12 ÷ 2 = 6.",
+   "3 groups: 4 in each. 12 ÷ 3 = 4.",
+   "4 groups: 3 in each. 12 ÷ 4 = 3.",
+   "6 groups, 1 group and 12 groups work too.",
+   "So 3 ways are 12 ÷ 2 = 6, 12 ÷ 3 = 4 and 12 ÷ 4 = 3."
+  ],
+  "why": "Equal groups have the same number and none left over.",
+  "say": [
+   "12 ÷ 2 = 6.",
+   "12 ÷ 3 = 4.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "3 ways are 12 ÷ 2 = 6, 12 ÷ 3 = 4 and 12 ÷ 4 = 3.",
+  "keep": [0, 1, 3, {"k": "gk", "p": [["grp", 6, 2, {}], ["eq", "12 ÷ 6 = 2", 38]]}, {"k": "gk", "p": [["row", ["grp", 2, 6, {}], ["eq", "12 ÷ 2 = {b:6}", 34], {"gap": 24}], ["row", ["grp", 3, 4, {}], ["eq", "12 ÷ 3 = {b:4}", 34], {"gap": 24}], ["row", ["grp", 4, 3, {}], ["eq", "12 ÷ 4 = {b:3}", 34], {"gap": 24}]]}]
+ },
+ "warm-2": {
+  "goal": "We find: how many groups, and how many in each group.",
+  "steps": [
+   "Each big ring is 1 group. Count the rings.",
+   "Count the dots in 1 ring.",
+   "Check that every ring has the same number of dots.",
+   "So there are 4 groups. There are 3 in each group."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count the groups.",
+   "Count the dots in 1 group.",
+   "4 groups of 3."
+  ],
+  "answer": "There are 4 groups, with 3 in each group.",
+  "pic": {
+   "fp": "r8wpnr",
+   "see": [
+    ["Look at the picture. Each big ring is 1 group.", {"k": "own", "marks": [["ring", 2, 2, 96, 96]]}],
+    ["Touch each big ring. Count the groups.", {"k": "own", "marks": [["t", 50, 116, "1", "b", 26], ["t", 154, 116, "2", "b", 26], ["t", 258, 116, "?", "r", 26], ["t", 362, 116, "?", "r", 26]], "crop": [0, 0, 412, 134]}],
+    ["Now look inside 1 ring. Count the dots.", {"k": "own", "marks": [["ring", 2, 2, 96, 96]]}],
+    ["So write how many groups. Then write how many in each group.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["? groups", "? in each group"]}]]
+   ]
+  },
+  "fill": ["4", "3"]
+ },
+ "pre-1": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Count the dots in each group: 3, 3 and 2.",
+   "Equal groups have the same number in each group.",
+   "The last group has only 2 dots.",
+   "So the groups are not equal."
+  ],
+  "why": "Every group must have the same number to be equal.",
+  "say": [
+   "3, 3 and 2.",
+   "2 is not the same as 3.",
+   "The groups are not equal."
+  ],
+  "answer": "The groups are not equal.",
+  "pic": {
+   "fp": "1jr2s4v",
+   "see": [
+    ["Look at the 3 groups. Equal groups have the same number in each.", {"k": "own"}],
+    ["Count the dots in each group.", {"k": "own", "marks": [["t", 50, 116, "?", "r", 26], ["t", 160, 116, "?", "r", 26], ["t", 270, 116, "?", "r", 26]], "crop": [0, 0, 320, 134]}],
+    ["The groups have 3, 3 and 2 dots. Now line up the dots in rows.", [{"k": "own", "marks": [["t", 50, 116, "3", "b", 26], ["t", 160, 116, "3", "b", 26], ["t", 270, 116, "2", "b", 26]], "crop": [0, 0, 320, 134], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]]]}]],
+    ["So look at the ends of the rows. Circle equal or not equal.", [{"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]]]}, {"k": "cards", "items": ["equal", "not equal"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the number in each part.",
+  "steps": [
+   "The whole is 28. There are 4 equal parts.",
+   "Think: ? × 4 = 28.",
+   "7 × 4 = 28.",
+   "So 28 ÷ 4 = 7. Write 7 in each part."
+  ],
+  "why": "4 parts of 7 make 28.",
+  "say": [
+   "7 × 4 = 28.",
+   "So 28 ÷ 4 = 7.",
+   "7 in each part."
+  ],
+  "answer": "28 ÷ 4 = 7.",
+  "ask": "Use the bar model. Write the number in each part. // 28 ÷ 4 = [7]",
+  "pic": {"fp": "nd0114", "first": true, "make": [["Take 28 counters. Share them into 4 equal groups.", {"k": "grp", "n": 4, "each": 7, "done": 0}], ["Give 1 to each group, again and again. How many are in each group?", {"k": "grp", "n": 4, "each": 7, "names": ["?", "?", "?", "?"]}]], "see": [["Look at the bar. The whole is 28.", {"k": "own"}], ["Count the equal parts.", {"k": "own", "marks": [["t", 44, 78, "1", "n", 30], ["t", 124, 78, "2", "n", 30], ["t", 204, 78, "3", "n", 30], ["t", 284, 78, "4", "n", 30]]}], ["4 equal parts make 28. ? × 4 = 28", [{"k": "own", "marks": [["t", 44, 78, "?", "b", 36], ["t", 124, 78, "?", "b", 36], ["t", 204, 78, "?", "b", 36], ["t", 284, 78, "?", "b", 36]]}, {"k": "eq", "rows": ["? × 4 = 28"]}]], ["So find the number. Write it in each part.", [{"k": "own", "marks": [["t", 44, 78, "?", "b", 36], ["t", 124, 78, "?", "b", 36], ["t", 204, 78, "?", "b", 36], ["t", 284, 78, "?", "b", 36]]}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}]]], "write": [{"k": "own"}, [{"k": "own", "marks": [["t", 44, 78, "?", "b", 36], ["t", 124, 78, "?", "b", 36], ["t", 204, 78, "?", "b", 36], ["t", 284, 78, "?", "b", 36]]}, {"k": "eq", "rows": ["? × 4 = 28"]}], [{"k": "own", "marks": [["t", 44, 78, "7", "b", 36], ["t", 124, 78, "7", "b", 36], ["t", 204, 78, "7", "b", 36], ["t", 284, 78, "7", "b", 36]]}, {"k": "eq", "rows": ["7 × 4 = 28"]}], [{"k": "own", "marks": [["t", 44, 78, "7", "b", 36], ["t", 124, 78, "7", "b", 36], ["t", 204, 78, "7", "b", 36], ["t", 284, 78, "7", "b", 36]]}, {"k": "eq", "rows": ["28 ÷ 4 = 7"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: how many teams of 3 from 18 children. Is it sharing or grouping?",
+  "steps": [
+   "We know each team has 3. We make groups of 3: grouping.",
+   "Count in 3s to 18: 3, 6, 9, 12, 15, 18.",
+   "Count the groups: 6.",
+   "So 18 ÷ 3 = 6 teams. It is grouping."
+  ],
+  "why": "6 × 3 = 18.",
+  "say": [
+   "3, 6, 9, 12, 15, 18.",
+   "6 teams.",
+   "It is grouping."
+  ],
+  "answer": "18 ÷ 3 = 6 teams. It is grouping."
  }
 }

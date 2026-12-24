@@ -35,7 +35,7 @@ L = dict(
     intro=dict(
         vocab=[("tens", "groups of 10: 20 is 2 tens"), ("increase", "go up: 342 + 20 = 362"), ("decrease", "go down: 275 − 30 = 245")],
         svg=pvs(3, 4, 2, kind="b", add=(0, 2, 0)),
-        rule="Add or subtract 10s: only the tens digit changes. The hundreds and the ones stay the same.",
+        rule="Add or subtract 10s: the tens digit changes. The ones digit stays the same.",
         stem="___ tens plus ___ tens is ___ tens.",
     ),
     ido=[
@@ -103,7 +103,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Drop to 2 digits on the chart (45 + 20), then go back to the 3-digit number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a place value chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add and subtract 10s with base 10 (★ and ★★ Khawla). Leave the missing numbers, 0 tens and the two-step money problem until the model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>523 + 40 = 563 and 368 − 50 = 318. Shows: adds and subtracts 10s; only the tens change.</li><li>694 − 70 = 624; the hundreds and ones stay the same. Shows: names the place that changes.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>523 + 40 = 563 and 368 − 50 = 318. Shows: adds and subtracts 10s; only the tens change.</li></ul>
 <h4>Show call</h4><p>Show 153 − 50 with Tariq's “13”. “Is Tariq right? Show me on the chart. What did Tariq do wrong?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tens plus ___ tens is ___ tens.” “The tens digit will increase / decrease by ___.” “The hundreds and ones stay the same.”</p><h4>Support</h4><p>Base 10, 100 / 10 / 1 counters and a place value chart on the tables.</p>""",
@@ -325,8 +325,8 @@ close_gaps(L, {
     dict(intro="In this box we read half past.", steps=["The long hand is on 6: half past.", "The short hand is past 3.", "Write 3:30."],
          point="The long hand on 6 means 30 minutes: half past.", ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.",
          watch="Writing 4:30. Response: “The short hand has not reached 4 yet.”", tools=[CLK("3:30")],
-         support=S(["Set a clock to 3:00. Move the long hand half way round.", "The short hand moves half way to 4."], ["Draw a clock. Shade the half the long hand moved."],
-                   "“Half way round is 30 minutes.”", [CLK("3:30")])),
+         support=S(["Set a clock to 3:00. Move the long hand half way around.", "The short hand moves half way to 4."], ["Draw a clock. Shade the half the long hand moved."],
+                   "“Half way around is 30 minutes.”", [CLK("3:30")])),
     dict(intro="In this box we find 4 groups of 3.", steps=["4 groups. 3 in each group.", "Count in 3s: 3, 6, 9, 12.", "Write 12."],
          point="4 × 3 means 4 groups of 3.", ell="Frame: “4 groups of 3 is ___.”", tier2="Make 4 groups of 3 cubes.",
          watch="Writing 7 (adds). Response: “4 groups. Count all the counters.”", tools=[EQG(4, 3)],

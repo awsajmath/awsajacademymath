@@ -182,7 +182,8 @@
    "368 − 50 = 318."
   ],
   "answer": "523 + 40 = 563 and 368 − 50 = 318.",
-  "note": "Exit answer key is empty; 563 and 318 are from the guide."
+  "note": "Exit answer key is empty; 563 and 318 are from the guide.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "2", "3"], ["", "4", "0"], ["?", "6", "?"]], {"hl": 1, "names": ["523", "+ 40", "="]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "2", "3"], ["", "4", "0"], ["5", "6", "3"]], {"hl": [0, 2], "names": ["523", "+ 40", "="]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "6", "8"], ["", "5", "0"], ["?", "1", "?"]], {"hl": 1, "names": ["368", "− 50", "="]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "6", "8"], ["", "5", "0"], ["3", "1", "8"]], {"hl": [0, 2], "names": ["368", "− 50", "="]}]]}, {"k": "gk", "p": [["row", ["pv", ["Hundreds", "Tens", "Ones"], [["5", "2", "3"], ["5", "6", "3"]], {"hl": 1, "names": ["523", "+ 40"]}], ["pv", ["Hundreds", "Tens", "Ones"], [["3", "6", "8"], ["3", "1", "8"]], {"hl": 1, "names": ["368", "− 50"]}]], ["eq", "523 + 40 = {b:563}", 36], ["eq", "368 − 50 = {b:318}", 36]]}]
  },
  "youdo-1": {
   "goal": "We find: 412 + 40 and 412 − 10.",
@@ -215,24 +216,39 @@
    "463 − 40 = 423."
   ],
   "answer": "463 − 40 = 423.",
-  "note": "Eman's number (463) is in the picture, not the card text; it comes from the guide."
+  "note": "Eman's number (463) is in the picture, not the card text; it comes from the guide.",
+  "pic": {
+   "fp": "4uz8cs",
+   "make": [
+    ["Build Eman's number: 4 flats, 6 rods and 3 cubes.", {"k": "gk", "p": [["b10", 4, 6, 3]]}],
+    ["40 is 4 tens. Take away 1 rod first. That is 10.", {"k": "gk", "p": [["b10", 4, 6, 3, {"x": [0, 1, 0]}]]}],
+    ["Take away 3 more rods. Count what is left.", {"k": "gk", "p": [["b10", 4, 6, 3, {"x": [0, 1, 0]}]]}]
+   ],
+   "see": [
+    ["Look at Eman's number. Count the hundreds, the tens and the ones.", {"k": "own"}],
+    ["Write the number in the chart: 4 hundreds, 6 tens, 3 ones.", [{"k": "own", "h": 170}, {"k": "pv", "cols": "H T O", "rows": ["463"]}]],
+    ["Take away 40. It is 4 tens and 0 ones. Look at the tens.", [{"k": "own", "h": 170, "marks": [["ring", 109, 40, 100, 190]]}, {"k": "pv", "cols": "H T O", "rows": ["463", "40"], "hl": ["T"]}]],
+    ["So take 4 tens from 6 tens. The hundreds and ones stay. Write the answer.", [{"k": "own", "h": 170, "marks": [["ring", 109, 40, 100, 190]]}, {"k": "pv", "cols": "H T O", "rows": ["463", "40", "4?3"], "hl": ["T"]}]]
+   ]
+  },
+  "fill": ["2"]
  },
  "youdo-4": {
   "goal": "We find: the missing numbers in ? − 40 = 255 and 487 − ? = 417.",
   "steps": [
-   "? − 40 = 255: add back 4 tens to 255.",
-   "Check: 295 − 40 = 255.",
-   "487 − ? = 417: the tens go from 8 to 1.",
-   "8 − 1 = 7, so we take 7 tens.",
+   "Put the 2 parts together to find the whole: 255 + 40.",
+   "Start at 417. Jump on in tens to 487. Count the jumps.",
+   "How much is 255 + 40? How much is 7 jumps of 10?",
    "So 295 − 40 = 255 and 487 − 70 = 417."
   ],
-  "why": "Add undoes subtract, and only the tens digit changes.",
+  "why": "The 2 parts make the whole, and 7 jumps of 10 is 70.",
   "say": [
-   "Add undoes subtract.",
+   "255 + 40 is the whole.",
    "295 − 40 = 255.",
    "487 − 70 = 417."
   ],
-  "answer": "The missing numbers are 295 and 70."
+  "answer": "The missing numbers are 295 and 70.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "255 + 40 = [?]", 34], ["eq", "7 jumps of 10 = [?]", 34]]}, {"k": "gk", "p": [["eq", "[295] − 40 = 255", 34], ["eq", "487 − [70] = 417", 34]]}]
  },
  "youdo-7": {
   "goal": "We find: how many riyals Mona has now.",
@@ -359,5 +375,45 @@
    "It is 3:30."
   ],
   "answer": "The time is 3:30 (half past 3)."
+ },
+ "pre-2": {
+  "goal": "We find: how many tens are in 342.",
+  "steps": [
+   "3 flats are 3 hundreds. 2 cubes are 2 ones.",
+   "1 rod is 1 ten. Count the rods.",
+   "So there are 4 rods. 342 has 4 tens."
+  ],
+  "why": "The middle digit of 342 tells the tens.",
+  "say": [
+   "Rods are tens.",
+   "I count 4 rods.",
+   "342 has 4 tens."
+  ],
+  "answer": "342 has 4 tens.",
+  "pic": {
+   "fp": "h9xbme",
+   "see": [
+    ["Look at 342. Find the flats, the rods and the cubes.", {"k": "own", "marks": [["t", 87, 78, "hundreds", "n", 22], ["t", 198, 78, "tens", "n", 22], ["t", 251, 78, "ones", "n", 22]], "crop": [-4, -8, 288, 102]}],
+    ["1 rod is 1 ten. Look only at the rods.", {"k": "own", "marks": [["path", "M180,-3 H229 V61 H180 Z", "r"], ["t", 198, 78, "tens", "n", 22]], "crop": [-4, -8, 288, 102]}],
+    ["So count the rods. Write how many tens.", {"+": 1}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: 863 + 30 and 863 − 40.",
+  "steps": [
+   "863 + 30: 30 is 3 tens. Add 3 ten counters.",
+   "6 tens + 3 tens = 9 tens.",
+   "863 − 40: 40 is 4 tens. Take 4 ten counters.",
+   "6 tens − 4 tens = 2 tens.",
+   "So 863 + 30 = 893 and 863 − 40 = 823."
+  ],
+  "why": "Only the tens digit changes. The 8 hundreds and 3 ones stay.",
+  "say": [
+   "Only the tens digit changes.",
+   "863 + 30 = 893.",
+   "863 − 40 = 823."
+  ],
+  "answer": "863 + 30 = 893 and 863 − 40 = 823."
  }
 }

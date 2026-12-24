@@ -153,7 +153,7 @@ attach(L, {
           "Real cubes: 4 and 1.", "Circling the crayon. Response: “Which has more cubes?”", tools=[TW("pear", 4, "crayon", 1)]),
         N("In this problem we find how much heavier.", "The book has 9 cubes, the ball 3: the extra cubes are the difference, 9 − 3 = 6.",
           ["Book 9, ball 3.", "Line up the towers.", "Count the extra: 6.", "9 − 3 = 6."], "Frame: “The book is 6 cubes heavier.”",
-          "Towers of 9 and 3; cover the matching cubes.", "Adding: 12. Response: “How much heavier is the extra cubes.”",
+          "Towers of 9 and 3; cover the matching cubes.", "Adding: 12. Response: “The extra cubes show how much heavier.”",
           tools=[CMP(9, 3, "book", "ball")]),
     ],
     "wedo": [

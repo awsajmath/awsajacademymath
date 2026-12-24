@@ -181,7 +181,7 @@ def tens_ones(tens, ones, s=17, gap=10):
 
 
 def pencil_packs(tens, ones, s=1.0):
-    """packs of 10 pencils (a band round each pack, labeled 10) and loose pencils."""
+    """packs of 10 pencils (a band around each pack, labeled 10) and loose pencils."""
     body, x = "", 4
     for t in range(tens):
         for i in range(10):
@@ -234,7 +234,7 @@ def wtrack(lead, vals, ans, strand="Counting", when="last month"):
 
 
 def wtens(n):
-    return dict(q=f'Count the tens.{vis(rods(n, s=15, gap=7))}{big("{B}")}', a=str(n * 10), slide=f"Count the tens: {n} rods of 10.",
+    return dict(q=f'Count in tens. How many cubes?{vis(rods(n, s=15, gap=7))}{big("{B}")}', a=str(n * 10), slide="Count in tens. How many cubes?",
                 strand="Place value", when="last week")
 
 

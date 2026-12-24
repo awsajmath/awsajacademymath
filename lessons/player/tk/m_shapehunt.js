@@ -51,7 +51,7 @@
       if (dim !== '3d' || lc(o.name) !== 'box') return;
       const taken = objs.filter(x => x !== o && x.want >= 0).map(x => shapes[x.want].key);
       const k = BOXPREF.find(b => has(b) >= 0 && !taken.includes(b)) || BOXPREF.find(b => has(b) >= 0 && b !== 'cube') || 'cuboid';
-      o.kind = k; o.want = has(k);
+      o.kind = k; o.want = has(k); if (/pyramid/.test(k)) o.name = 'tent';
     });
     let ask = cfg.ask ? shapes.findIndex(sh => sh.key === (dim === '3d' ? key3(cfg.ask) : key2(cfg.ask))) : -1;
     if (ask < 0 && shapes.length === 1 && objs.length) ask = 0;
@@ -97,7 +97,7 @@
     if (n === 'cereal box') return solidAt('cuboid', cx, cy, sz * 0.92, '#f5c518');
     if (n === 'book' && o.dim !== '2d') return solidAt('cuboid', cx, cy, sz * 0.92, '#4a90e2');
     if (n === 'brick') return solidAt('cuboid', cx, cy, sz * 0.92, '#c0504d');
-    if (n === 'tent') return solidAt('triangular prism', cx, cy, sz * 0.92, '#3fae5a');
+    if (n === 'tent') return solidAt(o.kind || 'triangular prism', cx, cy, sz * 0.92, '#3fae5a');
     const ICON = {
       tin: `<path d="M20 22 V 82 A 30 9 0 0 0 80 82 V 22" fill="#b8c2cc" ${SW}/><path d="M20 40 H 80 V 66 H 20 Z" fill="#e53935" stroke="none"/><path d="M20 40 H 80 M20 66 H 80" stroke="${INK}" stroke-width="2"/><ellipse cx="50" cy="22" rx="30" ry="9" fill="#dfe5ea" ${SW}/>`,
       can: null,
@@ -136,11 +136,11 @@
 
   /* ---------------- geometry */
   function geo(s) {
-    const no = s.objs.length, ns = s.shapes.length, W = Math.max(600, Math.min(980, Math.max(no * 190, ns * 270) + 60));
+    const no = s.fin && s.ask < 0 && s.objs.every(o => o.at >= 0) ? 0 : s.objs.length, ns = s.shapes.length, W = Math.max(600, Math.min(980, Math.max(no * 190, ns * 270) + 60));
     const ow = no ? Math.min(160, (W - 40) / no - 18) : 0, og = no ? (W - no * ow) / (no + 1) : 0;
     const top = 16, oh = ow + 34, sy = no ? top + oh + 50 : 30;
     const sw = Math.min(no ? 230 : 260, (W - 40) / ns - 20), sg = (W - ns * sw) / (ns + 1), sh = sw + 40;
-    const tray = no && !(s.ask >= 0) ? 92 : 0;
+    const tray = s.objs.length && !(s.ask >= 0) ? 92 : 0;
     return { W, H: sy + sh + tray + 20, no, ns, ow, oh, top, sy, sw, sh, tray,
       obj: i => [og + i * (ow + og), top], shp: j => [sg + j * (sw + sg), sy], slot: (j, k) => [sg + j * (sw + sg) + 10 + k * 78, sy + sh + 6] };
   }
@@ -161,7 +161,7 @@
       return out;
     },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0) : null; },
+    demo(ctx, P) { const s0 = JSON.parse(ctx.start || 'null'), p = s0 ? plan(s0, P) : null, SM = window.AwsajSM; if (!p || !SM) return p; const d = SM.demo(ctx, Object.assign(p, { kind: s0.ask >= 0 ? 'find' : 'match' })); return d && Object.assign(d, { hidden: true }); },
     draw(ctx) {
       const s = ctx.s, G = geo(s); let g = '';
       s.objs.forEach(o => { o.dim = s.dim; });
@@ -178,7 +178,7 @@
       s.objs.forEach((o, i) => {
         const [ox, oy] = G.obj(i), placed = o.at >= 0;
         if (placed) {
-          g += `<rect x="${ox}" y="${oy}" width="${G.ow}" height="${G.oh}" rx="16" fill="none" stroke="#d5dae1" stroke-width="2" stroke-dasharray="7 6"/>`;
+          if (G.no) g += `<rect x="${ox}" y="${oy}" width="${G.ow}" height="${G.oh}" rx="16" fill="none" stroke="#d5dae1" stroke-width="2" stroke-dasharray="7 6"/>`;
           const k = cnt[o.at]++, [sx, sy] = G.slot(o.at, k), z = 72;
           g += `<g data-o="${i}"><rect class="w2-hit" x="${sx}" y="${sy}" width="${z}" height="${z}" rx="10" fill="#fff" stroke="${s.fin ? BLUE : C_OB}" stroke-width="${s.fin ? 4 : 3}"/>${objSVG(o, sx + z / 2, sy + z / 2, z - 10)}</g>`;
           return;
@@ -239,9 +239,49 @@
   const facesOf = (k, obj) => k === 'cone' && /hat/.test(lc(obj)) ? 'a point and a curved surface' : FACES[k] || (/triangle/.test(k) ? FACES.triangle : 'the same faces');
   const why = (k, obj, many) => k === 'sphere' ? (many ? 'They are round all over.' : 'It is round all over.') : `${many ? 'They have' : 'It has'} ${facesOf(k, obj)}.`;
   const EQ = TK.EQ;
+  const uniq = a => a.length > 1 && a.every(x => x === a[0]) ? [`${a.length} ${plural(a[0])}`] : a;
   const names = a => a.length === 1 ? `the ${a[0]}` : a.slice(0, -1).map(x => `the ${x}`).join(', ') + ` and the ${a[a.length - 1]}`;
   const plural = w => /s$/.test(w) ? w : w + 's';
-  function plan(s) {
+  /* the problem's own question: one shape by name ("Circle the cone"), a property ("Which one rolls?"), true or false, the odd one */
+  const CURVED = ['sphere', 'cylinder', 'cone', 'circle'], shN = k => US(k);
+  function askOf(s, q) {
+    if (s.ask >= 0 || !/circle|which|find|colou?r|draw a ring|what shape/.test(q) || /match|sort|odd one|name of each|curved|roll|stack|faces|corners|2d or 3d/.test(q)) return -1;
+    const L = s.shapes.map((sh, j) => ({ j, n: [lc(sh.name), sh.key, US(sh.key)] })).filter(x => x.n.some(w => new RegExp('\\b' + w + 's?\\b').test(q.replace(/circle (?=the|all|yes|it)/g, ''))));
+    return L.length === 1 ? L[0].j : -1;
+  }
+  // what the last step must say so that it answers the question: { t, why, echo } | null (nothing to add) | 'no' (this set-up cannot answer it)
+  function tail(s, I) {
+    const q = I.low, keys = [...new Set(s.objs.filter(o => o.want >= 0).map(o => s.shapes[o.want].key))], one = keys.length === 1 ? keys[0] : null, Q = x => SP('a', x), T = (t, why, echo, e) => ({ t, why, echo, e });
+    if (/odd one out/.test(q)) { const c = {}; s.objs.forEach(o => { if (o.want >= 0) c[s.shapes[o.want].key] = (c[s.shapes[o.want].key] || 0) + 1; }); const od = Object.keys(c).filter(k => c[k] === 1), k = od[0]; if (od.length !== 1 || s.objs.length < 3 || !(window.AwsajSM.agrees(I, k) || window.AwsajSM.agrees(I, shN(k)))) return 'no';
+      return T(`The odd one out is the ${Q(shN(k))}.`, CURVED.includes(k) ? 'It has a curved surface.' : 'It has no curved surface.', `The ${B(shN(k))} is the odd one out.`); }
+    const all = s.dim === '3d' && s.ask < 0 ? keys : [];
+    if (all.length > 1 && /\brolls?\b|curved surface/.test(q) && !/roll or stack/.test(q)) { const y = all.filter(k => CURVED.includes(k)); if (!y.length || y.length === all.length && all.length < 3) return null; const L = y.map(k => 'the ' + Q(shN(k))), ls = L.length > 1 ? L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1] : L[0], r = /roll/.test(q);
+      return T(`${cap(ls)} ${r ? (y.length > 1 ? 'roll' : 'rolls') : (y.length > 1 ? 'have' : 'has') + ' a curved surface'}.`, r ? 'A curved surface can roll.' : 'We can feel the curved part.', r ? 'Curved surfaces roll. Flat faces do not.' : `${y.map(k => B(shN(k))).join(', ')}: curved.`); }
+    if (all.length > 1 && /roll or stack/.test(q)) { const l = L => L.map(k => 'the ' + Q(shN(k))).join(' and '), r = all.filter(k => k === 'sphere'), f = all.filter(k => !CURVED.includes(k)); if (!r.length || !f.length || r.length + f.length !== all.length) return null; return T(`${cap(l(r))} rolls. ${cap(l(f))} ${f.length > 1 ? 'stack' : 'stacks'}.`, 'Curved surfaces roll. Flat faces stack.', 'Curved surfaces roll. Flat faces stack.'); }
+    if (all.length > 1 && /\bstacks?\b/.test(q) && keys.includes('cube')) return T(`The ${Q('cube')} stacks.`, 'It has flat faces.', 'Flat faces stack.');
+    if (all.length > 1 && /square faces/.test(q) && keys.includes('cube')) return T(`The ${Q('cube')} has square faces.`, 'All 6 faces are squares.', 'A cube has 6 square faces.');
+    if (one === 'cube' && /this is a square/.test(q)) return T(`${Q('No')}. It is a ${Q('cube')}, a 3D shape.`, 'A square is flat. A cube is solid.', 'A square is flat. A cube is solid.', `A square? ${Q('No')}, a ${Q('cube')}`);
+    if (one === 'cube' && /a cube is a 3d shape/.test(q)) return T(`It is solid, not flat. A cube is a 3D shape: ${Q('True')}.`, '3D shapes are solid.', 'A cube is a 3D shape.', `A cube is a 3D shape: ${Q('True')}`);
+    if (one === 'cube' && /2d or 3d/.test(q)) return T(`The cube is solid: ${Q('3D')}. Its square face is flat: ${Q('2D')}.`, 'A flat shape is 2D. A solid shape is 3D.', 'Flat is 2D. Solid is 3D.', `Square: ${Q('2D')} Cube: ${Q('3D')}`);
+    if (one === 'cylinder' && /circle the 3d shape/.test(q)) return T(`The tin is a ${Q('cylinder')}. It is solid, so it is 3D.`, '3D shapes are solid, not flat.', 'A cylinder is a 3D shape.', `The ${Q('cylinder')} is 3D`);
+    if (s.ask >= 0 && s.shapes[s.ask].key === 'sphere') {
+      if (/at least 1 vertex/.test(q)) return T(`A sphere has no vertices. So the answer is ${Q('False')}.`, 'It is round all over. It has no corners.', 'A sphere has 0 vertices.', `All have a vertex: ${Q('False')}`);
+      if (/how many edges/.test(q)) return T(`A sphere has ${Q('0')} edges and ${Q('0')} vertices.`, 'It is round all over.', 'A sphere has 0 edges and 0 vertices.');
+      if (/roll/.test(q)) return T(`A ${Q('sphere')} rolls.`, 'It has a curved surface.', 'A sphere rolls.');
+    }
+    if (/which print goes/.test(q)) { if (!keys.includes('cylinder') || !keys.includes('cuboid')) return null; return T(`The tin prints a ${Q('circle')}. The box prints a ${Q('rectangle')}.`, 'The print is the shape of the face.', 'The flat face makes the print.'); }
+    return null;
+  }
+  function plan(s, P) {
+    const SM = window.AwsajSM, I = SM && P && P.text ? SM.info(P) : null; if (!I) return plan0(s);
+    const j = askOf(s, I.low); if (j >= 0 && s.objs.some(o => o.want === j)) s.ask = j;
+    const t = tail(s, I); if (t === 'no') return null; const p = plan0(s); if (!p) return null;
+    if (j >= 0) { const f = p.steps[0].run; p.steps[0].run = S => { S.ask = j; f(S); }; }
+    if (t) { const L = p.steps[p.steps.length - 1], head = L.say.split('<span class="dm-whyl"')[0]; L.say = (/^It is|^The tin is/.test(t.t) || /tin prints/.test(t.t) || s.ask >= 0 ? '' : '') + (/^The tin (is|prints)/.test(t.t) ? '' : head + ' ') + t.t + EQ.end(t.why, t.echo);
+      p.eq = d => `<span class="eq-op">${esc((t.e || t.t.replace(/\.$/, '')).replace(/<[^>]*>/g, m => /class="dm-a"/.test(m) ? '\u0001' : '\u0002')).replace(/\u0001[^\u0002]*\u0002/g, m => '</span>' + EQ.a(m.slice(1, -1), d) + '<span class="eq-op">')}</span>`; }
+    return p;
+  }
+  function plan0(s) {
     if (!s.objs.length || !s.objs.some(o => o.want >= 0)) return null;
     // one shape (or an ask): which things are it?
     if (s.ask >= 0) {
@@ -254,9 +294,9 @@
             { say: `Draw the shape over it. ${esc(cap(facesOf(k, first)))}.`, run: S => { S.ov[0] = true; S.litS = [s.ask]; } },
             { say: `The ${esc(first)} is ${/^[aeiou]/i.test(K) ? 'an' : 'a'} ${SP('a', K)}.` + EQ.end(why(k, first), `The ${esc(first)} is ${B(aan(K))}.`), run: S => { S.look = -1; S.litS = []; S.picked[0] = true; S.fin = true; } }] };
       }
-      const hs = hn.map(x => `the ${SP('a', x)}`), last = hn.length === 1 ? `The ${SP('a', first)} is ${aan(esc(K))}.` : `${cap(hs.length > 2 ? hs.slice(0, -1).join(', ') + ' and ' + hs[hs.length - 1] : hs.join(' and '))} are ${esc(plural(K))}.`;
-      const echo = hn.length === 1 ? `The ${esc(first)} is ${B(aan(K))}.` : `${esc(cap(names(hn)))} are ${B(plural(K))}.`;
-      return { eq: d => `<span class="eq-op">Which ${hn.length > 1 ? 'ones are' : 'one is'} ${esc(hn.length > 1 ? plural(K) : aan(K))}?</span>${EQ.a(hn.join(', '), d)}`, hidden: true, hint: 'Tap each thing that is the shape.',
+      const hs = uniq(hn).map(x => `the ${SP('a', x)}`), last = hn.length === 1 ? `The ${SP('a', first)} is ${aan(esc(K))}.` : `${cap(hs.length > 2 ? hs.slice(0, -1).join(', ') + ' and ' + hs[hs.length - 1] : hs.join(' and '))} are ${esc(plural(K))}.`;
+      const echo = hn.length === 1 ? `The ${esc(first)} is ${B(aan(K))}.` : `${esc(cap(names(uniq(hn))))} are ${B(plural(K))}.`;
+      return { eq: d => `<span class="eq-op">Which ${hn.length > 1 ? 'ones are' : 'one is'} ${esc(hn.length > 1 ? plural(K) : aan(K))}?</span>${EQ.a(uniq(hn).join(', '), d)}`, hidden: true, hint: 'Tap each thing that is the shape.',
         steps: [{ say: `Look at each thing. Find ${esc(aan(K))}: ${esc(facesOf(k, first))}.`, run: S => { S.lit = S.objs.map((_, i) => i); S.litS = [s.ask]; } },
           { say: `Draw ${esc(aan(K))} over each one. Which ones fit?`, run: S => { S.lit = []; S.objs.forEach((_, i) => { S.ov[i] = true; }); } },
           { say: last + EQ.end(why(k, first, hn.length > 1), echo), run: S => { S.litS = []; hit.forEach(i => { S.picked[i] = true; }); S.fin = true; } }] };
@@ -269,11 +309,21 @@
       const say = grp.map(i => { const o = s.objs[i], K = US(s.shapes[o.want].key); return lastG && i === grp[grp.length - 1] ? `The ${esc(o.name)} is ${aan(esc(K)).replace(esc(K), SP('a', K))}.` : `The ${esc(o.name)} is ${esc(aan(K))}.`; }).join(' ');
       const o0 = s.objs[M[M.length - 1]];
       steps.push({ say: say + (lastG ? EQ.end(why(s.shapes[o0.want].key, o0.name), M.map(i => `${esc(cap(s.objs[i].name))}: ${B(US(s.shapes[s.objs[i].want].key))}.`).slice(0, 3).join(' ')) : ''),
-        run: S => { S.lit = []; grp.forEach(i => { S.objs[i].at = S.objs[i].want; }); if (lastG) S.fin = true; } });
+        run: S => { S.lit = []; grp.forEach(i => { S.objs[i].at = S.objs[i].want; }); if (lastG) S.fin = true; },
+        // the thing goes from its place on top down to its shape
+        mo: (q, svg, c) => { const G = geo(c.s); grp.forEach(i => { const el = svg.querySelector(`[data-o="${i}"]`), r = el && el.querySelector('rect'); if (!r) return; const x = +r.getAttribute('x'), y = +r.getAttribute('y'), o = G.no ? G.obj(i) : [x, 0]; q.move(el, { dx: o[0] + (G.no ? G.ow / 2 - 36 : 0) - x, dy: (G.no ? o[1] + 40 : -20) - y }); }); } });
     }
     return { eq: () => `<span class="eq-op">Match each thing to its shape.</span>`, steps, hint: 'Drag each thing onto its shape.', hidden: true };
   }
 
+  // Try it by hand (tk/shapes2d.js): touch the things that are the shape; matching is a choice for each thing
+  function handOf(p, X) {
+    const s = JSON.parse(X.ctx.start || 'null'), st = p.steps, last = st[st.length - 1]; if (!s) return;
+    const ask = s.ask >= 0 ? s.ask : -1, hit = s.objs.map((o, i) => i).filter(i => s.objs[i].want === ask);
+    if (ask >= 0 && s.objs.length > 1 && hit.length && hit.length < s.objs.length) { const K = US(s.shapes[ask].key); last.try = X.move({ t: 'pick', one: hit.length < 2, ask: hit.length > 1 ? `Tap all the things that are ${esc(plural(K))}.` : `Tap the thing that is ${esc(aan(K))}.`, places: c => s.objs.map((o, i) => { const e = X.els(c.v.box, `[data-o="${i}"] rect`)[0], r = e && X.boxOf(e); return r && Object.assign(r, { ok: hit.includes(i), l: o.name }); }).filter(Boolean) }); }
+    else if (ask < 0) { const K = s.shapes.map(z => aan(US(z.key))).filter((v, i, a) => a.indexOf(v) === i); if (K.length > 1 && K.length < 6) st.forEach(q => { const L = s.objs.filter(o => o.want >= 0 && new RegExp(`\\bThe ${o.name} is `).test(X.text(q.say))); if (L.length) q.try = { ask: L.map(o => `The ${esc(o.name)} is [[${K.join('|')}:${aan(US(s.shapes[o.want].key))}]].`).join(' ') }; }); }
+  }
+  if (window.AwsajTap) window.AwsajTap.wrap(def, handOf);
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { shapehunt: ['🔎 Shape hunt', c => TK.open('shapehunt', c)] });
 })();

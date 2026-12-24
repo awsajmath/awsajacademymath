@@ -47,8 +47,7 @@
   "goal": "We find: the value of the 4 in 2,048,300.",
   "steps": [
    "Write 2,048,300 in a place value chart.",
-   "The 4 is in the ten thousands place.",
-   "4 ten thousands is 40,000.",
+   "Ring the 4. It is in the ten thousands place.",
    "So the 4 is worth 40,000."
   ],
   "why": "The 4 is in the ten thousands place, so it is worth 4 ten thousands.",
@@ -58,5 +57,722 @@
    "It is worth 40,000."
   ],
   "answer": "The 4 in 2,048,300 is worth 40,000."
+ },
+ "exit-1": {
+  "goal": "We find: how many boxes are needed for all the cookies.",
+  "steps": [
+   "50 tens hold two 18s. 50 − 36 = 14 tens left.",
+   "Bring down the 0: 140. 7 × 18 = 126. 140 − 126 = 14.",
+   "500 ÷ 18 = 27 r 14. 14 cookies need a box too.",
+   "So 27 + 1 = 28. The baker needs 28 boxes."
+  ],
+  "why": "All the cookies need a box. The cookies left over need 1 more box.",
+  "say": [
+   "27 boxes are full.",
+   "14 cookies are left.",
+   "We need 1 more box."
+  ],
+  "answer": "28 boxes are needed.",
+  "pic": {
+   "fp": "1sonbch",
+   "make": [
+    ["Make 500 cookies with counters. Exchange 1 hundred for 10 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 10}]}],
+    ["20 boxes hold 20 × 18 = 360 cookies. Take 360 away. 140 are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 10}], "gone": {"H": 3, "T": 6}}],
+    ["Exchange again. 7 boxes hold 7 × 18 = 126. Take 126 away.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 13, "O": 10}], "gone": {"T": 12, "O": 6}}],
+    ["14 cookies are left. Put them in a new box with 18 spaces. Is it full? Do we still need it?", {"k": "arr", "r": 3, "c": 6, "on": 14}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 500 cookies and 18 cookies.", {"k": "story", "nums": ["500 cookies", "18 cookies"], "q": "How many boxes are needed for all the cookies?"}],
+    ["Draw a bar for 500. 20 boxes hold 360. 140 cookies are left.", {"k": "bar", "rows": [{"top": "500", "parts": [[360, "20 boxes: 360", "o"], [140, "140", "w"]]}]}],
+    ["Zoom in on 140. 7 more boxes hold 126. 14 are left.", {"k": "bar", "rows": [{"top": "500", "parts": [[360, "20 boxes: 360", "o"], [140, "140", "w"]]}, {"parts": [[126, "7 boxes: 126", "g"], [14, "14", "y"]]}], "fit": 1}],
+    ["27 boxes are full. Look at the 14 cookies. They do not fill a box.", {"k": "arr", "r": 3, "c": 6, "on": 14, "top": "14 of 18 spaces"}],
+    ["So count the full boxes and the box for the last cookies. Write the number.", {"k": "eq", "rows": ["27 full boxes + ? for the 14 left"]}]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "pre-2": {
+  "goal": "We find: about how much 834 ÷ 18 is.",
+  "steps": [
+   "834 is about 800. 18 is about 20.",
+   "800 is 80 tens. 20 is 2 tens.",
+   "So 80 ÷ 2 = 40. 800 ÷ 20 = 40, and 834 ÷ 18 is about 40."
+  ],
+  "why": "We round to numbers that are easy to divide.",
+  "say": [
+   "834 is about 800.",
+   "18 is about 20.",
+   "The answer is about 40."
+  ],
+  "answer": "800 ÷ 20 = 40.",
+  "pic": {
+   "fp": "1rulpb",
+   "see": [
+    ["834 is between 800 and 900. It is closer to 800.", {"k": "line", "lo": 800, "hi": 900, "step": 10, "lab": 50, "pts": [[834, "834"]], "half": 850}],
+    ["18 is between 10 and 20. It is closer to 20.", {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[18, "18"]], "half": 15}],
+    ["So find how many 20s are in 800. Use 80 tens ÷ 2 tens.", {"k": "bar", "rows": [{"top": "800", "parts": [[800, "? groups of 20", "o"]]}]}]
+   ]
+  },
+  "fill": ["40"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is 835 ÷ 17 = 48 r 19?",
+  "steps": [
+   "A remainder must be less than 17.",
+   "19 is greater than 17. 1 more group of 17 fits.",
+   "Make 1 more group. Take 17 from the 19.",
+   "So 48 + 1 = 49 and 19 − 17 = 2. It is False. 835 ÷ 17 = 49 r 2."
+  ],
+  "why": "If the remainder is as big as a group, we can make 1 more group.",
+  "say": [
+   "19 is greater than 17.",
+   "One more group fits.",
+   "It is 49 remainder 2."
+  ],
+  "answer": "False: 19 is greater than 17. 835 ÷ 17 = 49 r 2.",
+  "pic": {
+   "fp": "rc8hyx",
+   "make": [
+    ["Reem has 19 left over. Take 19 cubes.", {"k": "arr", "r": 1, "c": 19, "as": "cube"}],
+    ["1 group is 17 cubes. Put 17 cubes in a row under the 19.", [{"k": "arr", "r": 1, "c": 19, "as": "cube"}, {"k": "arr", "r": 1, "c": 19, "on": 17, "c1": "g", "as": "cube"}]],
+    ["Try to take 1 more group of 17 out of the 19. Is it possible?", {"k": "arr", "r": 1, "c": 19, "cuts": [17], "as": "cube"}]
+   ],
+   "see": [
+    ["Draw Reem's work: 48 groups of 17 is 816. The thin part is 19 left over.", {"k": "bar", "rows": [{"top": "835", "parts": [[816, "48 × 17 = 816", "o"], [19, "", "y"]]}]}],
+    ["Zoom in on the 19. Draw 1 group of 17 under it. Which is longer?", {"k": "bar", "rows": [{"lab": "left over", "parts": [[19, "19", "y"]]}, {"lab": "1 group", "parts": [[17, "17", "o"]]}]}],
+    ["A remainder is smaller than 1 group. For ÷ 17 it can be 0 to 16. Look at 19.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 17], "shade": [[0, 16, "y"]], "pts": [[19, "19"]]}],
+    ["So circle greater or less. Circle True or False. Write the right answer.", {"k": "eq", "rows": ["835 ÷ 17 = ? r ?"]}]
+   ]
+  },
+  "fill": ["49", "2"]
+ },
+ "wedo-2": {
+  "goal": "We decide: how many boxes are needed for all the cupcakes.",
+  "steps": [
+   "38 tens hold two 15s. 38 − 30 = 8 tens left.",
+   "Bring down the 0: 80. 5 × 15 = 75. 80 − 75 = 5.",
+   "380 ÷ 15 = 25 r 5. 5 cupcakes need a box too.",
+   "So 25 + 1 = 26. Circle c) 26."
+  ],
+  "why": "Every cupcake needs a box. The 5 left over need 1 more box.",
+  "say": [
+   "25 boxes are full.",
+   "5 cupcakes are left.",
+   "We need 1 more box."
+  ],
+  "answer": "c) 26 boxes are needed.",
+  "pic": {
+   "fp": "1wej6rm",
+   "make": [
+    ["Make 380 cupcakes with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 8}]}],
+    ["20 boxes hold 20 × 15 = 300. Take 300 away. 80 are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 8}], "gone": {"H": 3}}],
+    ["Exchange 1 ten for 10 ones. 5 boxes hold 5 × 15 = 75. Take 75 away.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 7, "O": 10}], "gone": {"T": 7, "O": 5}}],
+    ["5 cupcakes are left. Put them in a new box with 15 spaces. Is it full? Do we still need it?", {"k": "arr", "r": 3, "c": 5, "on": 5}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 380 cupcakes and 15.", {"k": "story", "nums": ["380 cupcakes", "15 in 1 box"], "q": "How many boxes are needed for all the cupcakes?"}],
+    ["Draw a bar for 380. 20 boxes hold 300. 80 cupcakes are left.", {"k": "bar", "rows": [{"top": "380", "parts": [[300, "20 boxes: 300", "o"], [80, "80", "w"]]}]}],
+    ["Zoom in on 80. 5 more boxes hold 75. 5 cupcakes are left.", {"k": "bar", "rows": [{"top": "380", "parts": [[300, "20 boxes: 300", "o"], [80, "80", "w"]]}, {"parts": [[75, "5 boxes: 75", "g"], [5, "5", "y"]]}], "fit": 1}],
+    ["25 boxes are full. Look at the 5 cupcakes. They do not fill a box.", {"k": "arr", "r": 3, "c": 5, "on": 5, "top": "5 of 15 spaces"}],
+    ["So count the full boxes and the box for the last cupcakes. Circle a), b) or c).", {"k": "cards", "items": ["a) 25", "b) 25 r 5", "c) 26"]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: which remainders are possible when we divide by 12?",
+  "steps": [
+   "A remainder must be less than 12.",
+   "5 is less than 12. Yes. 11 is less than 12. Yes.",
+   "12 makes 1 full group. No. 15 makes 1 group and 3 left. No.",
+   "So circle a) 5 and b) 11."
+  ],
+  "why": "If 12 or more are left, we can make 1 more group.",
+  "say": [
+   "A remainder is less than 12.",
+   "5 and 11 are possible."
+  ],
+  "answer": "The possible remainders are a) 5 and b) 11.",
+  "pic": {
+   "fp": "g5h7o9",
+   "make": [
+    ["1 group is 12. Make a row with 12 places. Fill it with 12 counters.", {"k": "arr", "r": 1, "c": 12}],
+    ["Take 5 counters. Then take 11 counters. Can you fill a row?", [{"k": "arr", "r": 1, "c": 12, "on": 5}, {"k": "arr", "r": 1, "c": 12, "on": 11}]],
+    ["Take 12 counters. Then take 15 counters. Can you fill a row now?", [{"k": "arr", "r": 1, "c": 12, "on": 12}, {"k": "arr", "r": 2, "c": 12, "on": 15}]]
+   ],
+   "see": [
+    ["Draw a number line to 24. Every 12 makes 1 full group.", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": 12, "jumps": [[0, 12, "1 group of 12", "b"], [12, 24, "1 group of 12", "b"]]}],
+    ["Mark 5 and 11. Are they before the first full group?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": 12, "pts": [[5, "5"], [11, "11"]], "jumps": [[0, 12, "1 group of 12", "b"]]}],
+    ["Mark 12 and 15. Do they have a full group in them?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": 12, "pts": [[12, "12"], [15, "15"]], "jumps": [[0, 12, "1 group of 12", "b"]]}],
+    ["So circle each number that is too small to make a group of 12.", {"k": "cards", "items": ["a) 5", "b) 11", "c) 12", "d) 15"]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many tables are needed.",
+  "steps": [
+   "All the people: 380 + 24 = 404.",
+   "30 × 12 = 360. 404 − 360 = 44.",
+   "3 × 12 = 36. 44 − 36 = 8. 404 ÷ 12 = 33 r 8.",
+   "8 people need a table too.",
+   "So 33 + 1 = 34. 34 tables are needed."
+  ],
+  "why": "Everyone needs a seat. The 8 people left over need 1 more table.",
+  "say": [
+   "404 people come.",
+   "33 tables are full.",
+   "We need 1 more table."
+  ],
+  "answer": "34 tables are needed.",
+  "pic": {
+   "fp": "bk1wzl",
+   "make": [
+    ["Make 380 students and 24 teachers with counters. All of them need a seat.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 8}, {"T": 2, "O": 4}]}],
+    ["Put them together: 404 people. 30 tables seat 360. Take 360 away. 44 are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 10, "O": 4}], "gone": {"H": 3, "T": 6}}],
+    ["Exchange 1 ten for 10 ones. 3 tables seat 36. Take 36 away.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3, "O": 14}], "gone": {"T": 3, "O": 6}}],
+    ["8 people are left. Put them at a new table with 12 seats. Is it full? Do we still need it?", {"k": "arr", "r": 2, "c": 6, "on": 8}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 380 students, 24 teachers and 12 people.", {"k": "story", "nums": ["380 students", "24 teachers", "12 people"], "q": "How many tables are needed?"}],
+    ["Add all the people first: 380 + 24 = 404.", {"k": "bar", "rows": [{"top": "404", "parts": [[380, "380 students", "o"], [24, "24", "g"]]}]}],
+    ["30 tables seat 360. Zoom in on 44. 3 tables seat 36. 8 are left.", {"k": "bar", "rows": [{"top": "404", "parts": [[360, "30 tables: 360", "o"], [44, "44", "w"]]}, {"parts": [[36, "3 tables: 36", "g"], [8, "8", "y"]]}], "fit": 1}],
+    ["33 tables are full. Look at the 8 people. They do not fill a table.", {"k": "arr", "r": 2, "c": 6, "on": 8, "top": "8 of 12 seats"}],
+    ["So count the full tables and the table for the last people. Write the number.", {"k": "eq", "rows": ["33 full tables + ? for the 8 left"]}]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "youdo-5": {
+  "goal": "We find: how many full bags the shop can make.",
+  "steps": [
+   "65 tens hold two 24s. 65 − 48 = 17 tens left.",
+   "Bring down the 0: 170. 7 × 24 = 168. 170 − 168 = 2.",
+   "2 balloons do not fill a bag. Do not count them.",
+   "So 650 ÷ 24 = 27 r 2. The shop can make 27 full bags."
+  ],
+  "why": "The question asks for full bags. The 2 balloons left over do not make a full bag.",
+  "say": [
+   "2 balloons are left.",
+   "They do not fill a bag.",
+   "27 full bags."
+  ],
+  "answer": "The shop can make 27 full bags.",
+  "pic": {
+   "fp": "1i6wdsy",
+   "make": [
+    ["Make 650 balloons with counters. Exchange 1 hundred for 10 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 15}]}],
+    ["20 bags hold 20 × 24 = 480. Take 480 away. 170 are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 15}], "gone": {"H": 4, "T": 8}}],
+    ["Exchange again. 7 bags hold 7 × 24 = 168. Take 168 away.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 16, "O": 10}], "gone": {"T": 16, "O": 8}}],
+    ["2 balloons are left. Put them in a bag for 24. Is this bag full?", {"k": "arr", "r": 3, "c": 8, "on": 2}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 650 balloons and 24 balloons.", {"k": "story", "nums": ["650 balloons", "24 balloons"], "q": "How many full bags can it make?"}],
+    ["Draw a bar for 650. 20 bags hold 480. 170 balloons are left.", {"k": "bar", "rows": [{"top": "650", "parts": [[480, "20 bags: 480", "o"], [170, "170", "w"]]}]}],
+    ["Zoom in on 170. 7 more bags hold 168. The thin part is 2 balloons.", {"k": "bar", "rows": [{"top": "650", "parts": [[480, "20 bags: 480", "o"], [170, "170", "w"]]}, {"parts": [[168, "7 bags: 168", "g"], [2, "", "r"]]}], "fit": 1}],
+    ["Look at the 2 balloons. A full bag has 24. This bag is not full.", {"k": "arr", "r": 3, "c": 8, "on": 2, "top": "2 of 24 balloons"}],
+    ["So count only the full bags. Write the number.", {"k": "eq", "rows": ["20 bags + 7 bags = ?"]}]
+   ]
+  },
+  "fill": ["27"]
+ },
+ "youdo-6": {
+  "goal": "We find: how much Mona pays.",
+  "steps": [
+   "Packs: 650 ÷ 15 = 43 r 5.",
+   "43 packs are 5 balloons short. Mona buys 44 packs.",
+   "1 pack costs QR 12. 40 × 12 = 480 and 4 × 12 = 48.",
+   "So 44 × 12 = 528. Mona pays QR 528."
+  ],
+  "why": "Mona cannot buy part of a pack. The last 5 balloons need 1 more whole pack.",
+  "say": [
+   "43 packs are not enough.",
+   "Mona buys 44 packs.",
+   "Mona pays 528 riyals."
+  ],
+  "answer": "Mona pays QR 528.",
+  "pic": {
+   "fp": "cf6d9n",
+   "make": [
+    ["Make 650 balloons with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 5}]}],
+    ["40 packs hold 40 × 15 = 600. Take 600 away. 50 are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 5}], "gone": {"H": 6}}],
+    ["Exchange 1 ten for 10 ones. 3 packs hold 45. Take 45 away. Mona needs 5 more.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 4, "O": 10}], "gone": {"T": 4, "O": 5}}],
+    ["Mona buys 1 more pack to get 5 balloons. Pay QR 12 for every pack.", [{"k": "arr", "r": 3, "c": 5, "on": 5}, {"k": "money", "items": ["QR 10", "QR 1", "QR 1"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 15, QR 12 and 650 balloons.", {"k": "story", "nums": ["packs of 15", "QR 12", "650 balloons"], "q": "How much does Mona pay?"}],
+    ["Draw a bar for 650. 40 packs hold 600. 50 balloons are left.", {"k": "bar", "rows": [{"top": "650", "parts": [[600, "40 packs: 600", "o"], [50, "50", "w"]]}]}],
+    ["Zoom in on 50. 3 more packs hold 45. Mona still needs 5.", {"k": "bar", "rows": [{"top": "650", "parts": [[600, "40 packs: 600", "o"], [50, "50", "w"]]}, {"parts": [[45, "3 packs: 45", "g"], [5, "5", "y"]]}], "fit": 1}],
+    ["43 packs are not enough. Mona buys 1 more: 44 packs. Each pack is QR 12.", {"k": "area", "w": [40, 4], "h": [12], "wl": ["40 packs", "4 packs"], "hl": ["QR 12"], "cells": [["480", "48"]]}],
+    ["So add the 2 parts. Write how much Mona pays.", {"k": "area", "w": [40, 4], "h": [12], "wl": ["40 packs", "4 packs"], "hl": ["QR 12"], "hi": [[0, 0], [0, 1]], "cells": [["480", "48"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the value of ★.",
+  "steps": [
+   "Take away the remainder: 1,571 − 3 = 1,568.",
+   "1,568 is 49 equal groups of ★.",
+   "49 × 30 = 1,470. 1,568 − 1,470 = 98. 49 × 2 = 98.",
+   "So 30 + 2 = 32. ★ = 32."
+  ],
+  "why": "Without the remainder, the number makes equal groups. Then we can divide.",
+  "say": [
+   "First take away the remainder.",
+   "1,568 is 49 equal groups.",
+   "The star is 32."
+  ],
+  "answer": "★ = 32.",
+  "pic": {
+   "fp": "r08ava",
+   "make": [
+    ["Make 1,571 with counters. Exchange 1 ten. Take away the 3 left over: 1,568.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 5, "T": 6, "O": 11}], "gone": {"O": 3}}],
+    ["1,568 is 49 equal groups. Put 30 in each group: 49 × 30 = 1,470. Exchange, then take it away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 4, "T": 16, "O": 8}], "gone": {"Th": 1, "H": 4, "T": 7}}],
+    ["98 is left. Share it by the 49 groups. How many more in each group?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 9, "O": 8}]}]
+   ],
+   "see": [
+    ["Draw a bar for 1,571: 49 equal groups. The very thin end is the remainder, 3.", [{"k": "bar", "rows": [{"top": "1,571", "parts": [[1568, "49 groups of ?", "o"], [3, "", "r"]]}]}, {"k": "eq", "rows": ["1,571 = 49 × ? + 3"]}]],
+    ["Take away the remainder: 1,571 − 3 = 1,568. This part is 49 equal groups.", {"k": "bar", "rows": [{"top": "1,568", "parts": [[1568, "49 groups of ?", "o"]]}]}],
+    ["49 × 30 = 1,470. Cut off 1,470. 98 is left.", {"k": "bar", "rows": [{"top": "1,568", "parts": [[1470, "49 × 30 = 1,470", "o"], [98, "98", "w"]]}]}],
+    ["So find how many 49s make 98. Add them to 30. Write the value of the star.", {"k": "bar", "rows": [{"top": "1,568", "parts": [[1470, "1,470", "o"], [98, "98", "g"]], "under": [[0, 0, "49 × 30"], [1, 1, "49 × ?"]]}]}]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "pre-0": {
+  "goal": "We find: the next 6 multiples of 16.",
+  "steps": [
+   "32 + 16 = 48.",
+   "48 + 16 = 64.",
+   "64 + 16 = 80.",
+   "80 + 16 = 96.",
+   "96 + 16 = 112.",
+   "So 112 + 16 = 128. Write 48, 64, 80, 96, 112, 128."
+  ],
+  "why": "Multiples of 16 go up by 16 each time. Add 10, then 6.",
+  "say": [
+   "Add 16 each time.",
+   "Add 10, then add 6."
+  ],
+  "answer": "48, 64, 80, 96, 112, 128.",
+  "pic": {
+   "fp": "129yaro",
+   "see": [
+    ["Look at the first 2 numbers: 16, 32. How much more is 32 than 16?", {"k": "own", "marks": [["ring", 6, 6, 144, 62]]}],
+    ["It is 16 more. We add 16 each time. Find the next number: 32 + 16.", [{"k": "own", "marks": [["t", 188.5, 37, "?", "r", 32]], "h": 150}, {"k": "open", "stops": ["0", "16", "32", "?"], "jumps": [[0, 1, "+ 16"], [1, 2, "+ 16"], [2, 3, "+ 16"]]}]],
+    ["Add 16 in two parts: 10, then 6. 32 + 10 = ?", [{"k": "own", "marks": [["t", 188.5, 37, "?", "r", 32]], "h": 150}, {"k": "open", "stops": ["32", "?", "?"], "at": [0, 10, 16], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 6"]]}]],
+    ["32 + 10 = 42. Now add 6.", [{"k": "own", "marks": [["t", 188.5, 37, "?", "r", 32]], "h": 150}, {"k": "open", "stops": ["32", "42", "?"], "at": [0, 10, 16], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 6"]]}]],
+    ["So write 42 + 6 in the box. Keep adding 16. Fill all 6 boxes.", {"k": "own", "marks": [["t", 188.5, 37, "?", "r", 32], ["t", 262.3, 37, "?", "r", 32], ["t", 40.9, 117, "?", "r", 32], ["t", 114.7, 117, "?", "r", 32], ["t", 188.5, 117, "?", "r", 32], ["t", 262.3, 117, "?", "r", 32]]}]
+   ]
+  },
+  "fill": ["48", "64", "80", "96", "112", "128"]
+ },
+ "pre-1": {
+  "goal": "We find: how many groups of 4 are in 13, and how many are left.",
+  "steps": [
+   "Count the full groups of 4. There are 3 groups.",
+   "3 × 4 = 12. The groups use 12 counters.",
+   "So 13 − 12 = 1. 13 ÷ 4 = 3 r 1."
+  ],
+  "why": "The remainder is what is left. It is too small to make another group.",
+  "say": [
+   "3 full groups.",
+   "1 is left over.",
+   "3 remainder 1."
+  ],
+  "answer": "13 ÷ 4 = 3 r 1.",
+  "pic": {
+   "fp": "1iby615",
+   "see": [
+    ["Look at the 13 counters. Some are in boxes. Count the red counters in 1 box.", {"k": "own", "marks": []}],
+    ["There are 4 in each box. We ask: how many groups of 4 are in 13?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["13 ÷ 4 = ? r ?"]}]],
+    ["Look at the blue counter. Can it make a group of 4?", [{"k": "own", "marks": [["ring", 538, 7, 42, 42]]}, {"k": "eq", "rows": ["13 ÷ 4 = ? r ?"]}]],
+    ["No. It is left over. “r” means left over.", [{"k": "own", "marks": [["ring", 538, 7, 42, 42]]}, {"k": "eq", "rows": ["13 ÷ 4 = ? r ?"]}]],
+    ["So count the full groups. Then count what is left over.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["13 ÷ 4 = ? r ?"]}]]
+   ]
+  },
+  "fill": ["3", "1"]
+ },
+ "ido-0": {
+  "goal": "We find: 359 ÷ 16.",
+  "steps": [
+   "2 × 16 = 32. Write 2 in the tens place.",
+   "35 − 32 = 3.",
+   "Bring down the 9. Now we have 39.",
+   "2 × 16 = 32. Write 2 in the ones place.",
+   "So 39 − 32 = 7. 359 ÷ 16 = 22 r 7."
+  ],
+  "why": "The remainder 7 is less than 16. It cannot make another group.",
+  "say": [
+   "22 groups of 16.",
+   "7 is left over."
+  ],
+  "answer": "359 ÷ 16 = 22 r 7.",
+  "pic": {
+   "fp": "1heh0vx",
+   "make": [
+    ["Show 359 with place value counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 5, "O": 9}]}],
+    ["Take away 20 groups of 16. 16 × 20 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 5, "O": 9}]}, {"k": "eq", "rows": ["16 × 20 = ?"]}]],
+    ["16 × 20 = 320. Take away 3 hundreds and 2 tens. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 5, "O": 9}], "gone": {"H": 3, "T": 2}}, {"k": "eq", "rows": ["359 − 320 = ?"]}]],
+    ["39 is left. How many more groups of 16 can you make? Will some be left over?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 3, "O": 9}]}, {"k": "eq", "rows": ["39 ÷ 16 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the division. 3 is less than 16. We start with 35.", {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "?", "r", 34], ["t", 238, 106.6, "?", "r", 34], ["ring", 110, 136.6, 100, 48]], "crop": [0, 0, 398, 297]}],
+    ["How many 16s fit in 35? Look for the biggest multiple that is not more than 35.", {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "?", "r", 34], ["t", 238, 106.6, "?", "r", 34], ["ring", 110, 136.6, 100, 48], ["ring", 3, 2, 392, 58]], "crop": [0, 0, 398, 297]}],
+    ["32 fits. 2 × 16 = 32. Write 2 on top, in the tens place.", {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "2", "b", 34], ["t", 238, 106.6, "?", "r", 34], ["ring", 110, 136.6, 100, 48], ["ring", 71, 6, 61, 51]], "crop": [0, 0, 398, 297]}],
+    ["Take 32 away. 35 − 32 = ?", {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "2", "b", 34], ["t", 238, 106.6, "?", "r", 34], ["t", 134, 210.6, "3", "r", 34], ["t", 186, 210.6, "2", "r", 34], ["t", 82, 210.6, "−", "n", 34], ["t", 186, 262.6, "?", "r", 34], ["line", 108, 236.6, 212, 236.6, "n"]], "crop": [0, 0, 398, 297]}],
+    ["35 − 32 = 3. Bring down the 9. Now we have 39.", {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "2", "b", 34], ["t", 238, 106.6, "?", "r", 34], ["t", 134, 210.6, "3", "r", 34], ["t", 186, 210.6, "2", "r", 34], ["t", 82, 210.6, "−", "n", 34], ["t", 186, 262.6, "3", "n", 34], ["t", 238, 262.6, "9", "n", 34], ["line", 108, 236.6, 212, 236.6, "n"], ["arrow", 256, 182.6, 256, 240.6, "b"]], "crop": [0, 0, 398, 297]}],
+    ["So find how many 16s fit in 39. Write that number and what is left.", {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "2", "b", 34], ["t", 238, 106.6, "?", "r", 34], ["t", 134, 210.6, "3", "r", 34], ["t", 186, 210.6, "2", "r", 34], ["t", 82, 210.6, "−", "n", 34], ["t", 186, 262.6, "3", "n", 34], ["t", 238, 262.6, "9", "n", 34], ["line", 108, 236.6, 212, 236.6, "n"], ["arrow", 256, 182.6, 256, 240.6, "b"], ["ring", 3, 2, 392, 58]], "crop": [0, 0, 398, 297]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "2", "b", 34], ["t", 238, 106.6, "?", "r", 34], ["ring", 110, 136.6, 100, 48], ["ring", 71, 6, 61, 51]], "crop": [0, 0, 398, 297]},
+    {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "2", "b", 34], ["t", 238, 106.6, "?", "r", 34], ["t", 134, 210.6, "3", "r", 34], ["t", 186, 210.6, "2", "r", 34], ["t", 82, 210.6, "−", "n", 34], ["t", 186, 262.6, "?", "r", 34], ["line", 108, 236.6, 212, 236.6, "n"]], "crop": [0, 0, 398, 297]},
+    {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "2", "b", 34], ["t", 238, 106.6, "?", "r", 34], ["t", 134, 210.6, "3", "r", 34], ["t", 186, 210.6, "2", "r", 34], ["t", 82, 210.6, "−", "n", 34], ["t", 186, 262.6, "3", "n", 34], ["t", 238, 262.6, "9", "n", 34], ["line", 108, 236.6, 212, 236.6, "n"], ["arrow", 256, 182.6, 256, 240.6, "b"]], "crop": [0, 0, 398, 297]},
+    {"k": "own", "marks": [["fill", 162, 82.6, 48, 47, "w"], ["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 2, 185.1, 370, 215, "w"], ["fill", 246, 172.6, 20, 15, "w"], ["t", 186, 106.6, "2", "b", 34], ["t", 238, 106.6, "?", "r", 34], ["t", 134, 210.6, "3", "r", 34], ["t", 186, 210.6, "2", "r", 34], ["t", 82, 210.6, "−", "n", 34], ["t", 186, 262.6, "3", "n", 34], ["t", 238, 262.6, "9", "n", 34], ["line", 108, 236.6, 212, 236.6, "n"], ["arrow", 256, 182.6, 256, 240.6, "b"]], "crop": [0, 0, 398, 297]},
+    {"k": "own", "marks": [["fill", 214, 82.6, 48, 47, "w"], ["fill", 318, 82.6, 48, 47, "w"], ["fill", 214, 342, 48, 50, "w"], ["t", 238, 106.6, "2", "b", 34], ["t", 342, 106.6, "7", "b", 34], ["t", 238, 366.6, "7", "b", 34]], "crop": [0, 0, 398, 397]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: 764 ÷ 14.",
+  "steps": [
+   "5 × 14 = 70. Write 5 in the tens place.",
+   "76 − 70 = 6.",
+   "Bring down the 4. Now we have 64.",
+   "4 × 14 = 56. Write 4 in the ones place.",
+   "So 64 − 56 = 8. 764 ÷ 14 = 54 r 8."
+  ],
+  "why": "The remainder 8 is less than 14. It cannot make another group.",
+  "say": [
+   "54 groups of 14.",
+   "8 is left over."
+  ],
+  "answer": "764 ÷ 14 = 54 r 8.",
+  "pic": {
+   "fp": "lg6gc3",
+   "make": [
+    ["Show 764 with place value counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 6, "O": 4}]}],
+    ["Take away 50 groups of 14. 14 × 50 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 6, "O": 4}]}, {"k": "eq", "rows": ["14 × 50 = ?"]}]],
+    ["14 × 50 = 700. Take away 7 hundreds. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 6, "O": 4}], "gone": {"H": 7}}, {"k": "eq", "rows": ["764 − 700 = ?"]}]],
+    ["64 is left. How many more groups of 14 can you make? Will some be left over?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 6, "O": 4}]}, {"k": "eq", "rows": ["64 ÷ 14 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the division. 7 is less than 14. We start with 76.", {"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]]}],
+    ["How many 14s fit in 76? Look for the biggest multiple that is not more than 76.", [{"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true}]],
+    ["70 fits. 5 × 14 = 70. Write 5 on top, in the tens place.", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true, "ring": [[0, 5]]}]],
+    ["Take 70 away. 76 − 70 = ?", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true, "ring": [[0, 5]]}]],
+    ["76 − 70 = 6. Bring down the 4. Now we have 64.", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "4", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true}]],
+    ["So find how many 14s fit in 64. Write that number and what is left.", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "4", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true, "ring": [[0, 5]]}],
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true, "ring": [[0, 5]]}],
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "4", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "4", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "4", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"], ["t", 238, 30, "4", "b", 34], ["t", 186, 238, "5", "r", 34], ["t", 238, 238, "6", "r", 34], ["t", 82, 238, "−", "n", 34], ["line", 160, 264, 264, 264, "n"], ["t", 238, 290, "8", "n", 34], ["t", 342, 30, "8", "b", 34]]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "14", "28", "42", "56", "70", "84"]], "first": true, "ring": [[0, 4]]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 760 ÷ 15.",
+  "steps": [
+   "5 × 15 = 75. Write 5 in the tens place.",
+   "76 − 75 = 1.",
+   "Bring down the 0. Now we have 10.",
+   "10 is less than 15. No group fits. Write 0 in the ones place.",
+   "So 10 is left. 760 ÷ 15 = 50 r 10."
+  ],
+  "why": "10 is less than 15, and no group of 15 fits. We write 0 in the ones place to keep 5 in the tens place.",
+  "say": [
+   "50 groups of 15.",
+   "10 is left over."
+  ],
+  "answer": "760 ÷ 15 = 50 r 10.",
+  "pic": {
+   "fp": "1exqto0",
+   "make": [
+    ["Show 760 with place value counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 6}]}],
+    ["Take away 50 groups of 15. 15 × 50 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 6}]}, {"k": "eq", "rows": ["15 × 50 = ?"]}]],
+    ["15 × 50 = 750. Take away 7 hundreds and 5 tens. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 6}], "gone": {"H": 7, "T": 5}}, {"k": "eq", "rows": ["760 − 750 = ?"]}]],
+    ["10 is left. How many more groups of 15 can you make? Will some be left over?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 1}]}, {"k": "eq", "rows": ["10 ÷ 15 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the division. 7 is less than 15. We start with 76.", {"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]]}],
+    ["How many 15s fit in 76? Look for the biggest multiple that is not more than 76.", [{"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true}]],
+    ["75 fits. 5 × 15 = 75. Write 5 on top, in the tens place.", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true, "ring": [[0, 5]]}]],
+    ["Take 75 away. 76 − 75 = ?", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true, "ring": [[0, 5]]}]],
+    ["76 − 75 = 1. Bring down the 0. Now we have 10.", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "1", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true}]],
+    ["So find how many 15s fit in 10. Write that number and what is left.", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "1", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true, "ring": [[0, 5]]}],
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true, "ring": [[0, 5]]}],
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "1", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "1", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "1", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"], ["t", 238, 30, "0", "b", 34], ["t", 342, 30, "10", "b", 34]]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "15", "30", "45", "60", "75"]], "first": true}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: 946 ÷ 15.",
+  "steps": [
+   "6 × 15 = 90. Write 6 in the tens place.",
+   "94 − 90 = 4.",
+   "Bring down the 6. Now we have 46.",
+   "3 × 15 = 45. Write 3 in the ones place.",
+   "So 46 − 45 = 1. 946 ÷ 15 = 63 r 1."
+  ],
+  "why": "The remainder 1 is less than 15. It cannot make another group.",
+  "say": [
+   "63 groups of 15.",
+   "1 is left over."
+  ],
+  "answer": "946 ÷ 15 = 63 r 1.",
+  "pic": {
+   "fp": "lb7o0d",
+   "make": [
+    ["Show 946 with place value counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 9, "T": 4, "O": 6}]}],
+    ["Take away 60 groups of 15. 15 × 60 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 9, "T": 4, "O": 6}]}, {"k": "eq", "rows": ["15 × 60 = ?"]}]],
+    ["15 × 60 = 900. Take away 9 hundreds. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 9, "T": 4, "O": 6}], "gone": {"H": 9}}, {"k": "eq", "rows": ["946 − 900 = ?"]}]],
+    ["46 is left. How many more groups of 15 can you make? Will some be left over?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 4, "O": 6}]}, {"k": "eq", "rows": ["46 ÷ 15 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the division. 9 is less than 15. We start with 94.", {"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]]}],
+    ["How many 15s fit in 94? Look for the biggest multiple that is not more than 94.", [{"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true}]],
+    ["90 fits. 6 × 15 = 90. Write 6 on top, in the tens place.", [{"k": "own", "marks": [["t", 186, 30, "6", "b", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true, "ring": [[0, 6]]}]],
+    ["Take 90 away. 94 − 90 = ?", [{"k": "own", "marks": [["t", 186, 30, "6", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "9", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true, "ring": [[0, 6]]}]],
+    ["94 − 90 = 4. Bring down the 6. Now we have 46.", [{"k": "own", "marks": [["t", 186, 30, "6", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "9", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "4", "n", 34], ["t", 238, 186, "6", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true}]],
+    ["So find how many 15s fit in 46. Write that number and what is left.", [{"k": "own", "marks": [["t", 186, 30, "6", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "9", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "4", "n", 34], ["t", 238, 186, "6", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 186, 30, "6", "b", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true, "ring": [[0, 6]]}],
+    [{"k": "own", "marks": [["t", 186, 30, "6", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "9", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true, "ring": [[0, 6]]}],
+    [{"k": "own", "marks": [["t", 186, 30, "6", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "9", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "4", "n", 34], ["t", 238, 186, "6", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "6", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "9", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "4", "n", 34], ["t", 238, 186, "6", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "6", "b", 34], ["t", 134, 134, "9", "r", 34], ["t", 186, 134, "0", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "4", "n", 34], ["t", 238, 186, "6", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"], ["t", 238, 30, "3", "b", 34], ["t", 186, 238, "4", "r", 34], ["t", 238, 238, "5", "r", 34], ["t", 82, 238, "−", "n", 34], ["line", 160, 264, 264, 264, "n"], ["t", 238, 290, "1", "n", 34], ["t", 342, 30, "1", "b", 34]]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6"], "rows": [["Total", "15", "30", "45", "60", "75", "90"]], "first": true, "ring": [[0, 3]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 2,924 ÷ 68.",
+  "steps": [
+   "4 × 68 = 272. Write 4 in the tens place.",
+   "292 − 272 = 20.",
+   "Bring down the 4. Now we have 204.",
+   "3 × 68 = 204. Write 3 in the ones place.",
+   "So 204 − 204 = 0. 2,924 ÷ 68 = 43. Nothing is left over."
+  ],
+  "why": "68 × 43 = 2,924. Nothing is left over: 68 divides 2,924 exactly.",
+  "say": [
+   "43 groups of 68.",
+   "Nothing is left over."
+  ],
+  "answer": "2,924 ÷ 68 = 43. It divides exactly (r 0).",
+  "pic": {
+   "fp": "1gvcbt7",
+   "make": [
+    ["Show 2,924 with place value counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 9, "T": 2, "O": 4}]}],
+    ["Take away 40 groups of 68. 68 × 40 = ?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 9, "T": 2, "O": 4}]}, {"k": "eq", "rows": ["68 × 40 = ?"]}]],
+    ["68 × 40 = 2,720. Take away 2 thousands, 7 hundreds and 2 tens. What is left?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 9, "T": 2, "O": 4}], "gone": {"Th": 2, "H": 7, "T": 2}}, {"k": "eq", "rows": ["2,924 − 2,720 = ?"]}]],
+    ["204 is left. How many more groups of 68 can you make? Will some be left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 2, "O": 4}]}, {"k": "eq", "rows": ["204 ÷ 68 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the division. 29 is less than 68. We start with 292.", {"k": "own", "marks": [["t", 238, 30, "?", "r", 34], ["t", 290, 30, "?", "r", 34], ["ring", 110, 60, 152, 48]]}],
+    ["How many 68s fit in 292? Look for the biggest multiple that is not more than 292.", [{"k": "own", "marks": [["t", 238, 30, "?", "r", 34], ["t", 290, 30, "?", "r", 34], ["ring", 110, 60, 152, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true}]],
+    ["272 fits. 4 × 68 = 272. Write 4 on top, in the tens place.", [{"k": "own", "marks": [["t", 238, 30, "4", "b", 34], ["t", 290, 30, "?", "r", 34], ["ring", 110, 60, 152, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true, "ring": [[0, 4]]}]],
+    ["Take 272 away. 292 − 272 = ?", [{"k": "own", "marks": [["t", 238, 30, "4", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "2", "r", 34], ["t", 186, 134, "7", "r", 34], ["t", 238, 134, "2", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 238, 186, "?", "r", 34], ["line", 108, 160, 264, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true, "ring": [[0, 4]]}]],
+    ["292 − 272 = 20. Bring down the 4. Now we have 204.", [{"k": "own", "marks": [["t", 238, 30, "4", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "2", "r", 34], ["t", 186, 134, "7", "r", 34], ["t", 238, 134, "2", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "2", "n", 34], ["t", 238, 186, "0", "n", 34], ["t", 290, 186, "4", "n", 34], ["line", 108, 160, 264, 160, "n"], ["arrow", 308, 106, 308, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true}]],
+    ["So find 204 in the multiples of 68. Write how many 68s fit. Is anything left?", [{"k": "own", "marks": [["t", 238, 30, "4", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "2", "r", 34], ["t", 186, 134, "7", "r", 34], ["t", 238, 134, "2", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "2", "n", 34], ["t", 238, 186, "0", "n", 34], ["t", 290, 186, "4", "n", 34], ["line", 108, 160, 264, 160, "n"], ["arrow", 308, 106, 308, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 238, 30, "4", "b", 34], ["t", 290, 30, "?", "r", 34], ["ring", 110, 60, 152, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true, "ring": [[0, 4]]}],
+    [{"k": "own", "marks": [["t", 238, 30, "4", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "2", "r", 34], ["t", 186, 134, "7", "r", 34], ["t", 238, 134, "2", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 238, 186, "?", "r", 34], ["line", 108, 160, 264, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true, "ring": [[0, 4]]}],
+    [{"k": "own", "marks": [["t", 238, 30, "4", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "2", "r", 34], ["t", 186, 134, "7", "r", 34], ["t", 238, 134, "2", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "2", "n", 34], ["t", 238, 186, "0", "n", 34], ["t", 290, 186, "4", "n", 34], ["line", 108, 160, 264, 160, "n"], ["arrow", 308, 106, 308, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true}],
+    [{"k": "own", "marks": [["t", 238, 30, "4", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "2", "r", 34], ["t", 186, 134, "7", "r", 34], ["t", 238, 134, "2", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "2", "n", 34], ["t", 238, 186, "0", "n", 34], ["t", 290, 186, "4", "n", 34], ["line", 108, 160, 264, 160, "n"], ["arrow", 308, 106, 308, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true}],
+    [{"k": "own", "marks": [["t", 238, 30, "4", "b", 34], ["t", 134, 134, "2", "r", 34], ["t", 186, 134, "7", "r", 34], ["t", 238, 134, "2", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "2", "n", 34], ["t", 238, 186, "0", "n", 34], ["t", 290, 186, "4", "n", 34], ["line", 108, 160, 264, 160, "n"], ["arrow", 308, 106, 308, 164, "b"], ["t", 290, 30, "3", "b", 34], ["t", 186, 238, "2", "r", 34], ["t", 238, 238, "0", "r", 34], ["t", 290, 238, "4", "r", 34], ["t", 82, 238, "−", "n", 34], ["line", 160, 264, 316, 264, "n"], ["t", 290, 290, "0", "n", 34], ["t", 394, 30, "0", "b", 34]]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "68", "136", "204", "272", "340"]], "first": true, "ring": [[0, 3]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many tables 215 people need.",
+  "steps": [
+   "1 × 14 = 14. Write 1 in the tens place.",
+   "21 − 14 = 7. Bring down the 5. Now we have 75.",
+   "5 × 14 = 70. Write 5 in the ones place.",
+   "75 − 70 = 5. 15 tables are full. 5 people have no seat.",
+   "So 15 + 1 = 16. 16 tables are needed."
+  ],
+  "why": "Everyone needs a seat. The 5 people who are left need 1 more table.",
+  "say": [
+   "15 tables are full.",
+   "5 people are left.",
+   "They need 1 more table."
+  ],
+  "answer": "215 ÷ 14 = 15 r 5. 16 tables are needed.",
+  "pic": {
+   "fp": "1w7hnu2",
+   "make": [
+    ["Use counters for the 215 people.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 1, "O": 5}]}],
+    ["Exchange 1 hundred for 10 tens. How many tens now?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 11, "O": 5}], "add": {"T": 10}}],
+    ["Now there are 11 tens. Take away 10 groups of 14. 14 × 10 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 11, "O": 5}]}, {"k": "eq", "rows": ["14 × 10 = ?"]}]],
+    ["14 × 10 = 140. Take away 1 hundred and 4 tens. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 11, "O": 5}], "gone": {"H": 1, "T": 4}}, {"k": "eq", "rows": ["215 − 140 = ?"]}]],
+    ["75 people are left. Fill more tables of 14. Does everyone need a seat?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 7, "O": 5}]}, {"k": "eq", "rows": ["75 ÷ 14 = ?"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 215 and 14.", [{"k": "story", "nums": ["215 people", "14 people"], "q": "How many tables are needed?"}, {"k": "gk", "p": [["col", ["t", "1 table: 14 seats", "n", 24], ["cu", [[14, "b"], [0, "e"]], {"per": 15}]]]}]],
+    ["Find how many 14s are in 215. First, how many 14s fit in 21?", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 196, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true}]],
+    ["1 × 14 = 14. Write 1 on top, in the tens place. 21 − 14 = ?", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 196, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true, "ring": [[0, 1]]}]],
+    ["21 − 14 = 7. Bring down the 5. Now we have 75. How many 14s fit in 75?", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "7", "n", 34], ["t", 238, 186, "5", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 196, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true}]],
+    ["5 × 14 = 70. Write 5. Take 70 away. 75 − 70 = ?", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "5", "b", 34], ["t", 342, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "7", "n", 34], ["t", 238, 186, "5", "n", 34], ["t", 186, 238, "7", "r", 34], ["t", 238, 238, "0", "r", 34], ["t", 82, 238, "−", "n", 34], ["t", 238, 290, "?", "r", 34], ["line", 108, 160, 212, 160, "n"], ["line", 160, 264, 264, 264, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true, "ring": [[0, 5]]}]],
+    ["75 − 70 = 5. 15 tables are full. 5 people have no seat.", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "5", "b", 34], ["t", 342, 30, "5", "b", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "7", "n", 34], ["t", 238, 186, "5", "n", 34], ["t", 186, 238, "7", "r", 34], ["t", 238, 238, "0", "r", 34], ["t", 82, 238, "−", "n", 34], ["t", 238, 290, "5", "n", 34], ["line", 108, 160, 212, 160, "n"], ["line", 160, 264, 264, 264, "n"]], "h": 290}, {"k": "gk", "p": [["col", ["t", "5 people, no seat", "n", 24], ["cu", [[5, "b"]], {"per": 11}]]]}]],
+    ["So do these 5 people need a table too? Write how many tables are needed.", [{"k": "eq", "rows": ["15 full tables, and 5 people"]}, {"k": "gk", "p": [["col", ["t", "1 table: 14 seats", "n", 24], ["cu", [[5, "b"], [9, "e"]], {"per": 15}]]]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: how many full bags of 14 they can make from 200 stickers.",
+  "steps": [
+   "1 × 14 = 14. Write 1 in the tens place.",
+   "20 − 14 = 6. Bring down the 0. Now we have 60.",
+   "4 × 14 = 56. Write 4 in the ones place.",
+   "60 − 56 = 4. 4 stickers are left. They do not fill a bag.",
+   "So 200 ÷ 14 = 14 r 4. They can make 14 full bags."
+  ],
+  "why": "The question asks for full bags. 4 stickers are not enough for a bag of 14.",
+  "say": [
+   "14 full bags.",
+   "4 stickers are left.",
+   "4 do not fill a bag."
+  ],
+  "answer": "200 ÷ 14 = 14 r 4. They can make 14 full bags.",
+  "pic": {
+   "fp": "1jlmpko",
+   "make": [
+    ["Use counters for the 200 stickers.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}]}],
+    ["Exchange 1 hundred for 10 tens. How many tens now?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 10}], "add": {"T": 10}}],
+    ["Now there are 10 tens. Take away 10 groups of 14. 14 × 10 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 10}]}, {"k": "eq", "rows": ["14 × 10 = ?"]}]],
+    ["14 × 10 = 140. Take away 1 hundred and 4 tens. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 10}], "gone": {"H": 1, "T": 4}}, {"k": "eq", "rows": ["200 − 140 = ?"]}]],
+    ["60 stickers are left. How many more full bags of 14 can you make?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 6}]}, {"k": "eq", "rows": ["60 ÷ 14 = ?"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 200 and 14.", [{"k": "story", "nums": ["200 stickers", "14 stickers"], "q": "How many full bags can they make?"}, {"k": "gk", "p": [["col", ["t", "1 full bag: 14 stickers", "n", 24], ["cu", [[14, "g"]], {"per": 15}]]]}]],
+    ["Find how many 14s are in 200. First, how many 14s fit in 20?", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 230, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true}]],
+    ["1 × 14 = 14. Write 1 on top, in the tens place. 20 − 14 = ?", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 230, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true, "ring": [[0, 1]]}]],
+    ["20 − 14 = 6. Bring down the 0. Now we have 60.", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 230, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true}]],
+    ["A full bag has 14 stickers. If fewer than 14 are left, is that a full bag?", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 230, "crop": [0, 0, 372, 216]}, {"k": "gk", "p": [["col", ["t", "1 full bag: 14 stickers", "n", 24], ["cu", [[14, "g"]], {"per": 15}]]]}]],
+    ["So find how many 14s fit in 60. Count only the full bags.", [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 230, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 230, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true, "ring": [[0, 1]]}],
+    [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 230, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true}],
+    [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 230, "crop": [0, 0, 372, 216]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true}],
+    [{"k": "own", "marks": [["fill", 162, 6, 48, 47, "w"], ["fill", 214, 6, 48, 47, "w"], ["fill", 318, 6, 48, 47, "w"], ["fill", 2, 108.5, 370, 215, "w"], ["fill", 246, 96, 20, 15, "w"], ["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "4", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "6", "n", 34], ["t", 238, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 230, "crop": [0, 0, 372, 216]}, {"k": "gk", "p": [["col", ["t", "1 full bag: 14 stickers", "n", 24], ["cu", [[14, "g"]], {"per": 15}]]]}],
+    [{"k": "own", "marks": []}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "14", "28", "42", "56", "70"]], "first": true, "ring": [[0, 4]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 1,840 ÷ 18.",
+  "steps": [
+   "1 × 18 = 18. Write 1 in the hundreds place.",
+   "18 − 18 = 0. Bring down the 4.",
+   "4 is less than 18. Write 0 in the tens place.",
+   "Bring down the 0. Now we have 40.",
+   "2 × 18 = 36. Write 2 in the ones place.",
+   "So 40 − 36 = 4. 1,840 ÷ 18 = 102 r 4."
+  ],
+  "why": "The 0 in the tens place is important. Without it, 102 becomes 12.",
+  "say": [
+   "No 18s fit in 4.",
+   "Write 0 in the tens place.",
+   "102 remainder 4."
+  ],
+  "answer": "1,840 ÷ 18 = 102 r 4.",
+  "pic": {
+   "fp": "1e8lldx",
+   "make": [
+    ["Show 1,840 with place value counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 8, "T": 4}]}],
+    ["Take away 100 groups of 18. 18 × 100 = ?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 8, "T": 4}]}, {"k": "eq", "rows": ["18 × 100 = ?"]}]],
+    ["18 × 100 = 1,800. Take away 1 thousand and 8 hundreds. What is left?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 8, "T": 4}], "gone": {"Th": 1, "H": 8}}, {"k": "eq", "rows": ["1,840 − 1,800 = ?"]}]],
+    ["40 is left. That is 4 tens. Can you make 10 more groups of 18?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4}]}, {"k": "eq", "rows": ["18 × 10 = ?"]}]],
+    ["18 × 10 = 180. That is too many. Exchange 4 tens for 40 ones. How many groups of 18?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"O": 40}]}, {"k": "eq", "rows": ["40 ÷ 18 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the division. 1 is less than 18. We start with 18 hundreds.", {"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["t", 290, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]]}],
+    ["How many 18s fit in 18? Look at the multiples of 18.", [{"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["t", 290, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true}]],
+    ["1 × 18 = 18. Write 1 on top, in the hundreds place. 18 − 18 = ?", [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true, "ring": [[0, 1]]}]],
+    ["18 − 18 = 0. Bring down the 4. How many 18s fit in 4?", [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "0", "n", 34], ["t", 238, 186, "4", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true}]],
+    ["None. Write 0 on top, in the tens place. Then bring down the 0.", [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "0", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "0", "n", 34], ["t", 238, 186, "4", "n", 34], ["t", 290, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 308, 106, 308, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true}]],
+    ["So now we have 40. Find how many 18s fit in 40. Write that number and what is left.", [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "0", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "0", "n", 34], ["t", 238, 186, "4", "n", 34], ["t", 290, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["ring", 214, 163, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "?", "r", 34], ["line", 108, 160, 212, 160, "n"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true, "ring": [[0, 1]]}],
+    [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "0", "n", 34], ["t", 238, 186, "4", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "0", "n", 34], ["t", 238, 186, "4", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "0", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "0", "n", 34], ["t", 238, 186, "4", "n", 34], ["t", 290, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 308, 106, 308, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "0", "b", 34], ["t", 290, 30, "?", "r", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "0", "n", 34], ["t", 238, 186, "4", "n", 34], ["t", 290, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["arrow", 308, 106, 308, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true}],
+    [{"k": "own", "marks": [["t", 186, 30, "1", "b", 34], ["t", 238, 30, "0", "b", 34], ["t", 134, 134, "1", "r", 34], ["t", 186, 134, "8", "r", 34], ["t", 82, 134, "−", "n", 34], ["t", 186, 186, "0", "n", 34], ["t", 238, 186, "4", "n", 34], ["t", 290, 186, "0", "n", 34], ["line", 108, 160, 212, 160, "n"], ["t", 290, 30, "2", "b", 34], ["t", 238, 238, "3", "r", 34], ["t", 290, 238, "6", "r", 34], ["t", 82, 238, "−", "n", 34], ["line", 212, 264, 316, 264, "n"], ["t", 290, 290, "4", "n", 34], ["t", 394, 30, "4", "b", 34]]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "18", "36", "54", "72", "90"]], "first": true, "ring": [[0, 2]]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: 834 ÷ 18 with long division.",
+  "steps": [
+   "Write 18 outside and 834 inside.",
+   "18 does not go into 8. Use 83: 18 × 4 = 72. Write 4 over the 3.",
+   "Subtract: 83 − 72 = 11. Bring down the 4: 114.",
+   "How many 18s in 114? 18 × 6 = 108. Write 6 over the 4.",
+   "So 114 − 108 = 6 left. 834 ÷ 18 = 46 r 6."
+  ],
+  "why": "6 is less than 18, so it is the remainder. Check: 18 × 46 + 6 = 834.",
+  "say": [
+   "Divide, multiply, subtract, bring down.",
+   "18 × 4, then 18 × 6.",
+   "46 r 6."
+  ],
+  "answer": "834 ÷ 18 = 46 r 6",
+  "keep": [{"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "", ""], ["18 )", "8", "3", "4"]], "first": true}, {"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "4", ""], ["18 )", "8", "3", "4"], ["− 18 × 4", "7", "2", ""]], "first": true, "hc": [1, 2]}, {"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "4", ""], ["18 )", "8", "3", "4"], ["− 18 × 4", "7", "2", ""], ["", "1", "1", "4"]], "first": true}, {"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "4", "6"], ["18 )", "8", "3", "4"], ["− 18 × 4", "7", "2", ""], ["", "1", "1", "4"], ["− 18 × 6", "1", "0", "8"]], "first": true}, [{"k": "tab", "head": ["", "H", "T", "O"], "rows": [["answer", "", "4", "6 r 6"], ["18 )", "8", "3", "4"], ["− 18 × 4", "7", "2", ""], ["", "1", "1", "4"], ["− 18 × 6", "1", "0", "8"], ["left", "", "", "6"]], "first": true}, {"k": "gk", "p": [["eq", "834 ÷ 18 = {b:46 r 6}", 36]]}]],
+  "pic": {"fp": "o6ktsl", "make": [
+    ["Show 834 with place value counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 3, "O": 4}]}],
+    ["Take away 40 groups of 18. 18 × 40 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 3, "O": 4}]}, {"k": "eq", "rows": ["18 × 40 = ?"]}]],
+    ["18 × 40 = 720. Take 7 hundreds and 2 tens away. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 3, "O": 4}], "gone": {"H": 7, "T": 2}}, {"k": "eq", "rows": ["834 − 720 = ?"]}]],
+    ["114 is left. How many more groups of 18? Are some left over?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 1, "O": 4}]}, {"k": "eq", "rows": ["114 ÷ 18 = ?"]}]]], "see": [
+    ["8 is less than 18. Use 83 tens. How many 18s fit in 83?", [{"k": "own", "marks": [["ring", 110, 60, 100, 46], ["t", 186, 30, "?", "r", 34]], "h": 260}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6", "7", "8"], "rows": [["Total", "18", "36", "54", "72", "90", "108", "126", "144"]], "first": true}]],
+    ["72 fits: 4 × 18 = 72. Write 4 in the tens place. 83 − 72 = ?", [{"k": "own", "marks": [["t", 186, 30, "4", "b", 34], ["t", 82, 134, "−", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "2", "r", 34], ["line", 108, 160, 212, 160, "n"], ["t", 160, 186, "?", "n", 34]], "h": 260}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6", "7", "8"], "rows": [["Total", "18", "36", "54", "72", "90", "108", "126", "144"]], "first": true, "ring": [[0, 4]]}]],
+    ["83 − 72 = 11. Bring down the 4. Now we have 114.", [{"k": "own", "marks": [["t", 186, 30, "4", "b", 34], ["t", 82, 134, "−", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "2", "r", 34], ["line", 108, 160, 212, 160, "n"], ["t", 134, 186, "1", "n", 34], ["t", 186, 186, "1", "n", 34], ["t", 238, 186, "4", "n", 34], ["arrow", 256, 104, 256, 164, "b"]], "h": 260}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6", "7", "8"], "rows": [["Total", "18", "36", "54", "72", "90", "108", "126", "144"]], "first": true}]],
+    ["40 groups of 18 are gone. How many 18s fit in 114?", [{"k": "bar", "rows": [{"top": "834", "parts": [[720, "720", "o"], [114, "114", "g"]], "under": [[0, 0, "40 groups of 18"]]}]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6", "7", "8"], "rows": [["Total", "18", "36", "54", "72", "90", "108", "126", "144"]], "first": true}]],
+    ["So write how many 18s fit. Then write what is left over.", [{"k": "own", "marks": [["t", 186, 30, "4", "b", 34], ["t", 82, 134, "−", "r", 34], ["t", 134, 134, "7", "r", 34], ["t", 186, 134, "2", "r", 34], ["line", 108, 160, 212, 160, "n"], ["t", 134, 186, "1", "n", 34], ["t", 186, 186, "1", "n", 34], ["t", 238, 186, "4", "n", 34], ["t", 238, 30, "?", "r", 34], ["t", 342, 30, "?", "r", 34]], "h": 260}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5", "6", "7", "8"], "rows": [["Total", "18", "36", "54", "72", "90", "108", "126", "144"]], "first": true}]]]}
+ },
+ "youdo-8": {
+  "goal": "We find: 680 ÷ 13.",
+  "steps": [
+   "5 × 13 = 65. Write 5 in the tens place.",
+   "68 − 65 = 3.",
+   "Bring down the 0. Now we have 30.",
+   "2 × 13 = 26. Write 2 in the ones place.",
+   "So 30 − 26 = 4. 680 ÷ 13 = 52 r 4."
+  ],
+  "why": "The remainder 4 is less than 13. It cannot make another group.",
+  "say": [
+   "52 groups of 13.",
+   "4 is left over."
+  ],
+  "answer": "680 ÷ 13 = 52 r 4.",
+  "pic": {"make": [["Show 680 with place value counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 8}]}], ["50 groups of 13 are 650. Take away 6 hundreds and 5 tens. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 8}], "gone": {"H": 6, "T": 5}}, {"k": "eq", "rows": ["680 − 650 = ?"]}]], ["30 is left. Exchange 1 ten for 10 ones. How many more groups of 13 can you make?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 10}]}, {"k": "eq", "rows": ["30 ÷ 13 = ?"]}]]], "first": true, "see": [["Look at the division. 6 is less than 13. We start with 68.", [{"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}]], ["How many 13s fit in 68? Look for the biggest multiple that is not more than 68.", [{"k": "own", "marks": [["t", 186, 30, "?", "r", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true}]], ["65 fits. 5 × 13 = 65. Write 5 on top, in the tens place.", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true, "ring": [[0, 5]]}]], ["Take 65 away. 68 − 65 = ?", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "6", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["line", 108, 160, 212, 160, "n"], ["t", 186, 186, "?", "r", 34]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true, "ring": [[0, 5]]}]], ["68 − 65 = 3. Bring down the 0. Now we have 30.", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "6", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["line", 108, 160, 212, 160, "n"], ["t", 186, 186, "3", "n", 34], ["t", 238, 186, "0", "n", 34], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true}]], ["So find how many 13s fit in 30. Write that number and what is left.", [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "6", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["line", 108, 160, 212, 160, "n"], ["t", 186, 186, "3", "n", 34], ["t", 238, 186, "0", "n", 34], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true}]]], "write": [[{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["ring", 110, 60, 100, 48]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true, "ring": [[0, 5]]}], [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "6", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["line", 108, 160, 212, 160, "n"], ["t", 186, 186, "?", "r", 34]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true, "ring": [[0, 5]]}], [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "6", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["line", 108, 160, 212, 160, "n"], ["t", 186, 186, "3", "n", 34], ["t", 238, 186, "0", "n", 34], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true}], [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 238, 30, "?", "r", 34], ["t", 134, 134, "6", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["line", 108, 160, 212, 160, "n"], ["t", 186, 186, "3", "n", 34], ["t", 238, 186, "0", "n", 34], ["arrow", 256, 106, 256, 164, "b"]], "h": 290}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true}], [{"k": "own", "marks": [["t", 186, 30, "5", "b", 34], ["t", 134, 134, "6", "r", 34], ["t", 186, 134, "5", "r", 34], ["t", 82, 134, "−", "n", 34], ["line", 108, 160, 212, 160, "n"], ["t", 186, 186, "3", "n", 34], ["t", 238, 186, "0", "n", 34], ["arrow", 256, 106, 256, 164, "b"], ["t", 238, 30, "2", "b", 34], ["t", 186, 238, "2", "r", 34], ["t", 238, 238, "6", "r", 34], ["t", 82, 238, "−", "n", 34], ["line", 160, 264, 264, 264, "n"], ["t", 238, 290, "4", "n", 34], ["t", 342, 30, "4", "b", 34]]}, {"k": "tab", "head": ["Groups", "1", "2", "3", "4", "5"], "rows": [["Total", "13", "26", "39", "52", "65"]], "first": true, "ring": [[0, 2]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: how many full packs the shop can make.",
+  "steps": [
+   "43 tens hold two 16s. 43 − 32 = 11 tens left.",
+   "Bring down the 0: 110. 6 × 16 = 96. 110 − 96 = 14.",
+   "430 ÷ 16 = 26 r 14. 14 pencils do not fill a pack.",
+   "So the shop can make 26 full packs."
+  ],
+  "why": "A full pack has 16 pencils. The 14 pencils left over are not a full pack.",
+  "say": [
+   "26 packs are full.",
+   "14 pencils are left.",
+   "They do not fill a pack."
+  ],
+  "answer": "The shop can make 26 full packs.",
+  "pic": {"first": true, "make": [["Make 430 pencils with counters. Exchange 1 hundred for 10 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 13}]}], ["20 packs hold 20 × 16 = 320 pencils. Take 320 away. 110 are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 13}], "gone": {"H": 3, "T": 2}}], ["Exchange again. 6 packs hold 6 × 16 = 96. Take 96 away.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 10, "O": 10}], "gone": {"T": 9, "O": 6}}], ["14 pencils are left. Put them in a pack with 16 spaces. Is it full?", {"k": "arr", "r": 2, "c": 8, "on": 14}]], "see": [["Read the story two times. Circle 430 pencils, 16 pencils and full packs.", {"k": "story", "nums": ["430 pencils", "16 pencils in each pack"], "q": "How many full packs can it make?"}], ["Draw a bar for 430. 20 packs hold 320. 110 pencils are left.", {"k": "bar", "rows": [{"top": "430", "parts": [[320, "20 packs: 320", "o"], [110, "110", "w"]]}]}], ["Zoom in on 110. 6 more packs hold 96. 14 are left.", {"k": "bar", "rows": [{"top": "430", "parts": [[320, "20 packs: 320", "o"], [110, "110", "w"]]}, {"parts": [[96, "6 packs: 96", "g"], [14, "14", "y"]]}], "fit": 1}], ["So count only the full packs. Write the number.", [{"k": "arr", "r": 2, "c": 8, "on": 14, "top": "14 of 16 spaces"}, {"k": "eq", "rows": ["20 + 6 = ?"]}]]]}
  }
 }

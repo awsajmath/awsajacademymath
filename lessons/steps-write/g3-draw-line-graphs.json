@@ -2,13 +2,13 @@
  "warm-1": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The long hand goes around once in 1 hour.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -41,7 +41,8 @@
    "Share them into 2 groups.",
    "50 in each."
   ],
-  "answer": "100 ÷ 2 = 50."
+  "answer": "100 ÷ 2 = 50.",
+  "keep": [-1, -1, {"k": "gk", "p": [["bar", [["", [[1, "5 tens", "b"], [1, "5 tens", "b"]]]], {"top": "10 tens"}], ["eq", "100 ÷ 2 = {b:50}", 38]]}]
  },
  "warm-2": {
   "goal": "We find: 50 dh + 30 dh = ?",
@@ -75,5 +76,407 @@
    "618 − 245 = 373."
   ],
   "answer": "618 − 245 = 373."
+ },
+ "pre-0": {
+  "goal": "We find: 10, 20, ?, 40",
+  "steps": [
+   "10 to 20 is 10 more.",
+   "Every number goes up 10.",
+   "20 and 10 more is 30.",
+   "So the missing number is 30."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The missing number is 30."
+ },
+ "pre-1": {
+  "goal": "We find: 0, 5, 10, ?",
+  "steps": [
+   "0 to 5 is 5 more.",
+   "Every number goes up 5.",
+   "10 and 5 more is 15.",
+   "So the missing number is 15."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "0, 5, 10, 15."
+  ],
+  "answer": "The missing number is 15."
+ },
+ "ido-0": {
+  "goal": "We find: the best scale for 0 to 70 km.",
+  "steps": [
+   "Try 1s. They need 70 jumps. That is too many.",
+   "Try 10s. They need 7 jumps. 70 lands on a mark.",
+   "Try 100s. The first jump goes past 70.",
+   "So circle b) 10s."
+  ],
+  "why": "A good scale reaches the greatest number in a few equal jumps.",
+  "say": [
+   "The greatest is 70.",
+   "10s fit in 7 jumps.",
+   "Circle 10s."
+  ],
+  "answer": "The best scale is b) 10s.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["opt", ["a) 1s", ["b) 10s", "now"], "c) 100s"]], ["nl", 0, 70, 10, {"m": {"70": "r"}}]]}]
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers in 30, □, 50, □, 70.",
+  "steps": [
+   "The scale goes up in 10s.",
+   "30 + 10 = 40.",
+   "50 + 10 = 60.",
+   "So the scale is 30, 40, 50, 60, 70."
+  ],
+  "why": "Every jump on a scale is the same size.",
+  "say": [
+   "Jump 10 each time.",
+   "30, 40, 50.",
+   "60, 70."
+  ],
+  "answer": "The missing numbers are 40 and 60."
+ },
+ "wedo-2": {
+  "goal": "We find: the best scale for 2, 6, 8 and 12.",
+  "steps": [
+   "Try 1s. They need 12 jumps. That is a lot.",
+   "Try 2s. They need 6 jumps. 2, 6, 8 and 12 are all on marks.",
+   "Try 10s. 2, 6, 8 and 12 miss the marks.",
+   "Try 100s. 12 is too near 0. It misses the marks.",
+   "So circle b) 2s."
+  ],
+  "why": "All the numbers are in the 2s count, and 2s need only 6 jumps.",
+  "say": [
+   "The greatest is 12.",
+   "Count in 2s to 12.",
+   "Circle 2s."
+  ],
+  "answer": "The best scale is b) 2s.",
+  "keep": [-1, 0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 1s", ["b) 2s", "now"], "c) 10s", "d) 100s"]], ["nl", 0, 12, 2, {"m": {"2": "r", "6": "r", "8": "r", "12": "r"}}]]}]
+ },
+ "wedo-3": {
+  "goal": "We find: what the cyclist did from hour 3 to hour 4.",
+  "steps": [
+   "At hour 3 the distance is 30 km.",
+   "At hour 4 the distance is still 30 km.",
+   "The distance did not change.",
+   "So the cyclist stopped. Circle a)."
+  ],
+  "why": "A flat line means the distance stays the same.",
+  "say": [
+   "The line is flat.",
+   "30 km and 30 km.",
+   "The cyclist stopped."
+  ],
+  "answer": "The cyclist a) stopped."
+ },
+ "youdo-0": {
+  "goal": "We find: 0, 5, 10, □, □, 25.",
+  "steps": [
+   "The jumps are 5.",
+   "10 + 5 = 15.",
+   "15 + 5 = 20.",
+   "So the scale is 0, 5, 10, 15, 20, 25."
+  ],
+  "why": "20 + 5 = 25, and 25 is the next number on the scale.",
+  "say": [
+   "Jump 5 each time.",
+   "5, 10, 15.",
+   "20, 25."
+  ],
+  "answer": "The missing numbers are 15 and 20."
+ },
+ "youdo-2": {
+  "goal": "We find: the axis for time.",
+  "steps": [
+   "A graph has an axis across and an axis up.",
+   "The hours 1, 2, 3, 4 are written along the bottom.",
+   "So time goes across. Circle a)."
+  ],
+  "why": "Time goes on the horizontal axis, and that axis goes across.",
+  "say": [
+   "Find the hours.",
+   "They go along the bottom.",
+   "Time goes across."
+  ],
+  "answer": "Time goes on the axis a) across."
+ },
+ "youdo-3": {
+  "goal": "We find: the best scale for 100, 300, 400 and 500.",
+  "steps": [
+   "The greatest number is 500. The scale must reach it.",
+   "Try 10s. They need 50 jumps. That is too many. 1s need 500 jumps.",
+   "Try 100s. They need 5 jumps. Every number is on a mark.",
+   "So circle c) 100s."
+  ],
+  "why": "100s reach 500 in only 5 equal jumps.",
+  "say": [
+   "The greatest is 500.",
+   "100s fit in 5 jumps.",
+   "Circle 100s."
+  ],
+  "answer": "The best scale is c) 100s.",
+  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["opt", ["a) 1s", "b) 10s", ["c) 100s", "now"]]], ["nl", 0, 500, 100, {"m": {"100": "r", "300": "r", "400": "r", "500": "r"}}]]}]
+ },
+ "youdo-4": {
+  "goal": "We find: the number Ali missed.",
+  "steps": [
+   "The jumps are 2: 0, 2, 4.",
+   "From 4 to 8 is a jump of 4. That is not equal.",
+   "4 + 2 = 6.",
+   "So Ali missed 6. All the jumps must be 2."
+  ],
+  "why": "A scale must have equal jumps.",
+  "say": [
+   "Count in 2s.",
+   "0, 2, 4, 6, 8, 10.",
+   "Ali missed 6."
+  ],
+  "answer": "Ali missed 6. The jumps must all be 2.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 0, 10, 2, {"j": [[0, 2, "+2", 0], [2, 4, "+2", 0], [4, 6, "+2", 0], [6, 8, "+2", 0], [8, 10, "+2", 0]], "m": {"6": "b"}}], ["t", "Ali missed 6.", "b"]]}]
+ },
+ "youdo-5": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "Look at the hours. Time goes across. Across means horizontal.",
+   "A ruler makes neat, straight lines between the points.",
+   "Look at the jumps from 0 to 20: 5, then 5, then 10. They are not equal.",
+   "So circle True, True, False."
+  ],
+  "why": "A scale needs equal jumps, and 10 to 20 is a bigger jump.",
+  "say": [
+   "Time goes across.",
+   "Join points with a ruler.",
+   "A scale has equal jumps."
+  ],
+  "answer": "True, True, False.",
+  "keep": [0, 1, {"k": "gk", "p": [["trk", ["0", "5", "10", "20"], {"j": ["+5", "+5", "+10"]}]]}, {"k": "gk", "p": [["tbl", [["Time goes on the horizontal axis.", "True"], ["Join the points with a ruler.", "True"], ["A scale can go 0, 5, 10, 20.", "False"]]]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: the cakes after 3 hours and after 5 hours.",
+  "steps": [
+   "10 cakes each hour.",
+   "3 hours: 10 + 10 + 10 = 30.",
+   "5 hours: 5 × 10 = 50.",
+   "So it is 30 cakes after 3 hours and 50 cakes after 5 hours."
+  ],
+  "why": "Each hour adds 1 more group of 10 cakes.",
+  "say": [
+   "10, 20, 30.",
+   "5 groups of 10 is 50.",
+   "30 cakes, then 50 cakes."
+  ],
+  "answer": "30 cakes after 3 hours. 50 cakes after 5 hours.",
+  "keep": [{"k": "gk", "p": [["bar", [["1 hour", [[10, "10", "r"]]]]], ["t", "10 cakes in 1 hour"]]}, {"k": "gk", "p": [["bar", [["3 hours", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]]]], ["eq", "10 + 10 + 10 = {r:30}"]]}, {"k": "gk", "p": [["bar", [["3 hours", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["5 hours", [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]]]], ["eq", "5 × 10 = {b:50}"]]}, {"k": "tab", "head": ["after", "cakes"], "rows": [["3 hours", "30"], ["5 hours", "50"]]}]
+ },
+ "ido-1": {
+  "goal": "We find: the points for the cyclist's line graph.",
+  "steps": [
+   "Hour 3: go across to 3 and up to 30.",
+   "Hour 4: go across to 4 and up to 30.",
+   "Hour 5: go up to 50. Hour 6: go up to 70.",
+   "So join all the points in order with a ruler, from (0, 0) to (6, 70)."
+  ],
+  "why": "Each row of the table is one point. The line is flat when the distance stays the same.",
+  "say": [
+   "Across to the hour.",
+   "Up to the km.",
+   "Join with a ruler."
+  ],
+  "answer": "Points (0, 0), (1, 10), (2, 20), (3, 30), (4, 30), (5, 50) and (6, 70), joined with a ruler.",
+  "pic": {
+   "fp": "9rguct",
+   "make": [
+    ["Put a counter on hour 3 on the bottom line.", {"k": "own", "marks": [["ring", 4, 206, 160, 46], ["dot", 528.15, 298.8, "o"]]}],
+    ["Hour 3 is 30 km. Slide the counter up to 30.", {"k": "own", "marks": [["ring", 4, 206, 160, 46], ["arrow", 528.15, 298.8, 528.15, 203.14285714285717, "o"], ["dot", 528.15, 191.14285714285717, "o"]]}],
+    ["Hour 4 is 30 km too. Put a counter on 4. Slide it up to 30.", {"k": "own", "marks": [["ring", 4, 256, 160, 46], ["dot", 528.15, 191.14285714285717, "o"], ["arrow", 603.7, 298.8, 603.7, 203.14285714285717, "o"], ["dot", 603.7, 191.14285714285717, "o"]]}],
+    ["Put a ruler from counter to counter. Look: the line is flat from hour 3 to hour 4.", {"k": "own", "marks": [["line", 452.6, 227.02857142857144, 528.15, 191.14285714285717, "g"], ["line", 528.15, 191.14285714285717, 603.7, 191.14285714285717, "g"], ["dot", 528.15, 191.14285714285717, "o"], ["dot", 603.7, 191.14285714285717, "o"]]}]
+   ],
+   "see": [
+    ["Read one row of the table. The hour tells how far across. The km tells how far up.", {"k": "own", "marks": [["ring", 4, 206, 160, 46]]}],
+    ["Hour 3: go across to 3, then up to 30. Mark a cross.", {"k": "own", "marks": [["ring", 4, 206, 160, 46], ["arrow", 301.5, 298.8, 528.15, 298.8, "o"], ["arrow", 528.15, 298.8, 528.15, 203.14285714285717, "o"], ["x", 519.15, 182.14285714285717, 18, 18]]}],
+    ["Hour 4: go across to 4, then up to 30. Mark a cross.", {"k": "own", "marks": [["ring", 4, 256, 160, 46], ["arrow", 301.5, 298.8, 603.7, 298.8, "o"], ["arrow", 603.7, 298.8, 603.7, 203.14285714285717, "o"], ["x", 519.15, 182.14285714285717, 18, 18], ["x", 594.7, 182.14285714285717, 18, 18]]}],
+    ["Join the points in order with a ruler.", {"k": "own", "marks": [["line", 452.6, 227.02857142857144, 528.15, 191.14285714285717, "g"], ["line", 528.15, 191.14285714285717, 603.7, 191.14285714285717, "g"], ["x", 519.15, 182.14285714285717, 18, 18], ["x", 594.7, 182.14285714285717, 18, 18]]}],
+    ["So mark hour 5 and hour 6 in the same way. Then join them.", {"k": "own", "marks": [["ring", 4, 306, 160, 46], ["ring", 4, 356, 160, 46], ["line", 452.6, 227.02857142857144, 528.15, 191.14285714285717, "g"], ["line", 528.15, 191.14285714285717, 603.7, 191.14285714285717, "g"], ["x", 519.15, 182.14285714285717, 18, 18], ["x", 594.7, 182.14285714285717, 18, 18]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 4, 206, 160, 46], ["x", 519.1, 182.1, 18, 18]]},
+    {"k": "own", "marks": [["ring", 4, 256, 160, 46], ["x", 519.1, 182.1, 18, 18], ["x", 594.7, 182.1, 18, 18]]},
+    {"k": "own", "marks": [["ring", 4, 306, 160, 46], ["ring", 4, 356, 160, 46], ["x", 519.1, 182.1, 18, 18], ["x", 594.7, 182.1, 18, 18], ["x", 670.2, 110.4, 18, 18], ["x", 745.8, 38.6, 18, 18]]},
+    {"k": "own", "marks": [["line", 301.5, 298.8, 377.1, 262.9, "g"], ["line", 377.1, 262.9, 452.6, 227.0, "g"], ["line", 452.6, 227.0, 528.1, 191.1, "g"], ["line", 528.1, 191.1, 603.7, 191.1, "g"], ["line", 603.7, 191.1, 679.2, 119.4, "g"], ["line", 679.2, 119.4, 754.8, 47.6, "g"], ["x", 519.1, 182.1, 18, 18], ["x", 594.7, 182.1, 18, 18], ["x", 670.2, 110.4, 18, 18], ["x", 745.8, 38.6, 18, 18]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the points for the temperature line graph.",
+  "steps": [
+   "Hour 1: up to 20. Hour 2: up to 25, halfway between 20 and 30.",
+   "Hour 3: up to 30.",
+   "Hour 4: up to 35, halfway between 30 and 40.",
+   "Hour 5: up to 30.",
+   "So join the 5 points in order with a ruler."
+  ],
+  "why": "Each row of the table is one point. 25 is on the line between 20 and 30.",
+  "say": [
+   "Across to the hour.",
+   "Up to the temperature.",
+   "Join with a ruler."
+  ],
+  "answer": "Points (1, 20), (2, 25), (3, 30), (4, 35) and (5, 30), joined with a ruler.",
+  "pic": {
+   "fp": "1irm7a7",
+   "make": [
+    ["Put a counter on hour 1. Slide it up to 20.", {"k": "own", "marks": [["ring", 4, 88, 160, 48], ["arrow", 392.15999999999997, 284.8, 392.15999999999997, 171.20000000000002, "o"], ["dot", 392.15999999999997, 159.20000000000002, "o"]]}],
+    ["Put a counter on hour 2. The table says 25. Find 20 and 30 at the side.", {"k": "own", "marks": [["ring", 4, 140, 160, 48], ["ring", 255.5, 81.4, 40, 30], ["ring", 255.5, 144.20000000000002, 40, 30], ["dot", 392.15999999999997, 159.20000000000002, "o"], ["dot", 482.82, 284.8, "o"]]}],
+    ["25 is halfway between 20 and 30. Slide the counter up to the line in the middle.", {"k": "own", "marks": [["ring", 4, 140, 160, 48], ["line", 301.5, 127.80000000000001, 482.82, 127.80000000000001, "r"], ["arrow", 482.82, 284.8, 482.82, 139.8, "o"], ["dot", 392.15999999999997, 159.20000000000002, "o"], ["dot", 482.82, 127.80000000000001, "o"]]}],
+    ["Put a ruler from counter to counter. Draw the line.", {"k": "own", "marks": [["line", 392.15999999999997, 159.20000000000002, 482.82, 127.80000000000001, "g"], ["dot", 392.15999999999997, 159.20000000000002, "o"], ["dot", 482.82, 127.80000000000001, "o"]]}]
+   ],
+   "see": [
+    ["Read the first row: hour 1, 20 °C. Go across to 1, then up to 20. Mark a cross.", {"k": "own", "marks": [["ring", 4, 88, 160, 48], ["arrow", 301.5, 284.8, 392.15999999999997, 284.8, "o"], ["arrow", 392.15999999999997, 284.8, 392.15999999999997, 171.20000000000002, "o"], ["x", 383.15999999999997, 150.20000000000002, 18, 18]]}],
+    ["Hour 2 is 25 °C. Find the line halfway between 20 and 30. Mark a cross.", {"k": "own", "marks": [["ring", 4, 140, 160, 48], ["line", 301.5, 127.80000000000001, 482.82, 127.80000000000001, "r"], ["arrow", 482.82, 284.8, 482.82, 139.8, "o"], ["x", 383.15999999999997, 150.20000000000002, 18, 18], ["x", 473.82, 118.80000000000001, 18, 18]]}],
+    ["Hour 3 is 30 °C. Go across to 3, then up to 30. Mark a cross.", {"k": "own", "marks": [["ring", 4, 192, 160, 48], ["arrow", 301.5, 284.8, 573.48, 284.8, "o"], ["arrow", 573.48, 284.8, 573.48, 108.4, "o"], ["x", 383.15999999999997, 150.20000000000002, 18, 18], ["x", 473.82, 118.80000000000001, 18, 18], ["x", 564.48, 87.4, 18, 18]]}],
+    ["Join the points in order with a ruler.", {"k": "own", "marks": [["line", 392.15999999999997, 159.20000000000002, 482.82, 127.80000000000001, "g"], ["line", 482.82, 127.80000000000001, 573.48, 96.4, "g"], ["x", 383.15999999999997, 150.20000000000002, 18, 18], ["x", 473.82, 118.80000000000001, 18, 18], ["x", 564.48, 87.4, 18, 18]]}],
+    ["So mark hour 4 and hour 5 in the same way. Then join them.", {"k": "own", "marks": [["ring", 4, 244, 160, 48], ["ring", 4, 296, 160, 48], ["line", 392.15999999999997, 159.20000000000002, 482.82, 127.80000000000001, "g"], ["line", 482.82, 127.80000000000001, 573.48, 96.4, "g"], ["x", 383.15999999999997, 150.20000000000002, 18, 18], ["x", 473.82, 118.80000000000001, 18, 18], ["x", 564.48, 87.4, 18, 18]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 4, 88, 160, 48], ["ring", 4, 140, 160, 48], ["x", 383.2, 150.2, 18, 18], ["x", 473.8, 118.8, 18, 18]]},
+    {"k": "own", "marks": [["ring", 4, 192, 160, 48], ["x", 383.2, 150.2, 18, 18], ["x", 473.8, 118.8, 18, 18], ["x", 564.5, 87.4, 18, 18]]},
+    {"k": "own", "marks": [["ring", 4, 244, 160, 48], ["x", 383.2, 150.2, 18, 18], ["x", 473.8, 118.8, 18, 18], ["x", 564.5, 87.4, 18, 18], ["x", 655.1, 56.0, 18, 18]]},
+    {"k": "own", "marks": [["ring", 4, 296, 160, 48], ["x", 383.2, 150.2, 18, 18], ["x", 473.8, 118.8, 18, 18], ["x", 564.5, 87.4, 18, 18], ["x", 655.1, 56.0, 18, 18], ["x", 745.8, 87.4, 18, 18]]},
+    {"k": "own", "marks": [["line", 392.2, 159.2, 482.8, 127.8, "g"], ["line", 482.8, 127.8, 573.5, 96.4, "g"], ["line", 573.5, 96.4, 664.1, 65.0, "g"], ["line", 664.1, 65.0, 754.8, 96.4, "g"], ["x", 383.2, 150.2, 18, 18], ["x", 473.8, 118.8, 18, 18], ["x", 564.5, 87.4, 18, 18], ["x", 655.1, 56.0, 18, 18], ["x", 745.8, 87.4, 18, 18]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the points for the plant's line graph.",
+  "steps": [
+   "The first point is done: day 0, 2 cm.",
+   "Day 1: up to 4. Day 2: up to 6.",
+   "Day 3: up to 8. Day 4: up to 10.",
+   "So join the 5 points in order with a ruler. The line goes up."
+  ],
+  "why": "Each row of the table is one point. The plant grows 2 cm each day.",
+  "say": [
+   "Across to the day.",
+   "Up to the height.",
+   "Join with a ruler."
+  ],
+  "answer": "Points (0, 2), (1, 4), (2, 6), (3, 8) and (4, 10), joined with a ruler.",
+  "pic": {
+   "fp": "dgkhox",
+   "make": [
+    ["Look at the scale at the side. It goes up in 2s: 0, 2, 4, 6.", {"k": "own", "marks": [["ring", 240.5, 143.20000000000005, 42, 157.59999999999997]]}],
+    ["Put a counter on day 1. Slide it up to 4.", {"k": "own", "marks": [["ring", 4, 140, 145, 48], ["arrow", 399.825, 284.8, 399.825, 213.06666666666666, "o"], ["dot", 399.825, 201.06666666666666, "o"]]}],
+    ["Put a counter on day 2. Slide it up to 6.", {"k": "own", "marks": [["ring", 4, 192, 145, 48], ["arrow", 513.15, 284.8, 513.15, 171.20000000000005, "o"], ["dot", 399.825, 201.06666666666666, "o"], ["dot", 513.15, 159.20000000000005, "o"]]}],
+    ["Put a ruler from counter to counter. Draw the line.", {"k": "own", "marks": [["line", 286.5, 242.93333333333334, 399.825, 201.06666666666666, "g"], ["line", 399.825, 201.06666666666666, 513.15, 159.20000000000005, "g"], ["dot", 399.825, 201.06666666666666, "o"], ["dot", 513.15, 159.20000000000005, "o"]]}]
+   ],
+   "see": [
+    ["The first point is done: day 0, 2 cm. Find it on the graph.", {"k": "own", "marks": [["ring", 4, 88, 145, 48], ["ring", 269.5, 225.93333333333334, 34, 34]]}],
+    ["Day 1 is 4 cm. Go across to 1, then up to 4. Mark a cross.", {"k": "own", "marks": [["ring", 4, 140, 145, 48], ["arrow", 286.5, 284.8, 399.825, 284.8, "o"], ["arrow", 399.825, 284.8, 399.825, 213.06666666666666, "o"], ["x", 390.825, 192.06666666666666, 18, 18]]}],
+    ["Day 2 is 6 cm. Go across to 2, then up to 6. Mark a cross.", {"k": "own", "marks": [["ring", 4, 192, 145, 48], ["arrow", 286.5, 284.8, 513.15, 284.8, "o"], ["arrow", 513.15, 284.8, 513.15, 171.20000000000005, "o"], ["x", 390.825, 192.06666666666666, 18, 18], ["x", 504.15, 150.20000000000005, 18, 18]]}],
+    ["Join the points in order with a ruler.", {"k": "own", "marks": [["line", 286.5, 242.93333333333334, 399.825, 201.06666666666666, "g"], ["line", 399.825, 201.06666666666666, 513.15, 159.20000000000005, "g"], ["x", 390.825, 192.06666666666666, 18, 18], ["x", 504.15, 150.20000000000005, 18, 18]]}],
+    ["So mark day 3 and day 4 in the same way. Then join them.", {"k": "own", "marks": [["ring", 4, 244, 145, 48], ["ring", 4, 296, 145, 48], ["line", 286.5, 242.93333333333334, 399.825, 201.06666666666666, "g"], ["line", 399.825, 201.06666666666666, 513.15, 159.20000000000005, "g"], ["x", 390.825, 192.06666666666666, 18, 18], ["x", 504.15, 150.20000000000005, 18, 18]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 4, 88, 145, 48], ["ring", 269.5, 225.93333333333334, 34, 34]]},
+    {"k": "own", "marks": [["ring", 4, 140, 145, 48], ["ring", 4, 192, 145, 48], ["x", 390.8, 192.1, 18, 18], ["x", 504.1, 150.2, 18, 18]]},
+    {"k": "own", "marks": [["ring", 4, 244, 145, 48], ["ring", 4, 296, 145, 48], ["x", 390.8, 192.1, 18, 18], ["x", 504.1, 150.2, 18, 18], ["x", 617.5, 108.3, 18, 18], ["x", 730.8, 66.5, 18, 18]]},
+    {"k": "own", "marks": [["line", 286.5, 242.9, 399.8, 201.1, "g"], ["line", 399.8, 201.1, 513.1, 159.2, "g"], ["line", 513.1, 159.2, 626.5, 117.3, "g"], ["line", 626.5, 117.3, 739.8, 75.5, "g"], ["x", 390.8, 192.1, 18, 18], ["x", 504.1, 150.2, 18, 18], ["x", 617.5, 108.3, 18, 18], ["x", 730.8, 66.5, 18, 18]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the points for the water tank line graph.",
+  "steps": [
+   "Write the scale in 5s: 0, 5, 10, 15, 20, 25.",
+   "Hour 0: up to 25. Hour 1: up to 20.",
+   "Hour 2: up to 15. Hour 3: up to 10. Hour 4: up to 5.",
+   "So join the 5 points in order with a ruler. The line goes down."
+  ],
+  "why": "Each row of the table is one point. The water goes down 5 liters each hour.",
+  "say": [
+   "Write the scale in 5s.",
+   "Across, then up.",
+   "The line goes down."
+  ],
+  "answer": "Scale 0, 5, 10, 15, 20, 25. Points (0, 25), (1, 20), (2, 15), (3, 10) and (4, 5), joined with a ruler.",
+  "pic": {
+   "fp": "1sg4x3i",
+   "make": [
+    ["Put number cards at the side of the graph. Count in 5s: 0, 5, 10.", {"k": "own", "marks": [["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22]]}],
+    ["Keep counting in 5s to the top line. The most water is 25 liters.", {"k": "own", "marks": [["ring", 4, 88, 198, 48], ["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22]]}],
+    ["Put a counter on hour 0. Slide it up to 25.", {"k": "own", "marks": [["ring", 4, 88, 198, 48], ["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22], ["arrow", 339.5, 284.8, 339.5, 45.60000000000002, "o"], ["dot", 339.5, 33.60000000000002, "o"]]}],
+    ["Put a counter on hour 1. Slide it up to 20. There is less water now.", {"k": "own", "marks": [["ring", 4, 140, 198, 48], ["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22], ["arrow", 452.825, 284.8, 452.825, 95.84, "o"], ["dot", 339.5, 33.60000000000002, "o"], ["dot", 452.825, 83.84, "o"]]}]
+   ],
+   "see": [
+    ["Write the scale first. Start at 0. Go up in 5s to 25.", {"k": "own", "marks": [["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22]]}],
+    ["Hour 0 is 25 liters. Stay at 0. Go up to 25. Mark a cross.", {"k": "own", "marks": [["ring", 4, 88, 198, 48], ["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22], ["arrow", 339.5, 284.8, 339.5, 45.60000000000002, "o"], ["x", 330.5, 24.600000000000023, 18, 18]]}],
+    ["Hour 1 is 20 liters. Go across to 1, then up to 20. Mark a cross.", {"k": "own", "marks": [["ring", 4, 140, 198, 48], ["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22], ["arrow", 339.5, 284.8, 452.825, 284.8, "o"], ["arrow", 452.825, 284.8, 452.825, 95.84, "o"], ["x", 330.5, 24.600000000000023, 18, 18], ["x", 443.825, 74.84, 18, 18]]}],
+    ["Join the points with a ruler. Does the line go up or down?", {"k": "own", "marks": [["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22], ["line", 339.5, 33.60000000000002, 452.825, 83.84, "g"], ["x", 330.5, 24.600000000000023, 18, 18], ["x", 443.825, 74.84, 18, 18]]}],
+    ["So mark hours 2, 3 and 4 in the same way. Join all the points.", {"k": "own", "marks": [["ring", 4, 192, 198, 48], ["ring", 4, 244, 198, 48], ["ring", 4, 296, 198, 48], ["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22], ["line", 339.5, 33.60000000000002, 452.825, 83.84, "g"], ["x", 330.5, 24.600000000000023, 18, 18], ["x", 443.825, 74.84, 18, 18]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22]]},
+    {"k": "own", "marks": [["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22], ["ring", 4, 88, 198, 48], ["ring", 4, 140, 198, 48], ["x", 330.5, 24.6, 18, 18], ["x", 443.8, 74.8, 18, 18]]},
+    {"k": "own", "marks": [["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22], ["ring", 4, 192, 198, 48], ["ring", 4, 244, 198, 48], ["ring", 4, 296, 198, 48], ["x", 330.5, 24.6, 18, 18], ["x", 443.8, 74.8, 18, 18], ["x", 557.1, 125.1, 18, 18], ["x", 670.5, 175.3, 18, 18], ["x", 783.8, 225.6, 18, 18]]},
+    {"k": "own", "marks": [["t", 309.5, 284.8, "0", "b", 22], ["t", 309.5, 234.56, "5", "b", 22], ["t", 309.5, 184.32, "10", "b", 22], ["t", 309.5, 134.08, "15", "b", 22], ["t", 309.5, 83.84, "20", "b", 22], ["t", 309.5, 33.60000000000002, "25", "b", 22], ["line", 339.5, 33.6, 452.8, 83.8, "g"], ["line", 452.8, 83.8, 566.1, 134.1, "g"], ["line", 566.1, 134.1, 679.5, 184.3, "g"], ["line", 679.5, 184.3, 792.8, 234.6, "g"], ["x", 330.5, 24.6, 18, 18], ["x", 443.8, 74.8, 18, 18], ["x", 557.1, 125.1, 18, 18], ["x", 670.5, 175.3, 18, 18], ["x", 783.8, 225.6, 18, 18]]}
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the points for the cars line graph.",
+  "steps": [
+   "Hour 1: up to 3. Hour 2: up to 5.",
+   "Hour 3: up to 4. Hour 4: up to 8.",
+   "So join the 4 points in order with a ruler."
+  ],
+  "why": "Each row of the table is one point: the hour across, the cars up.",
+  "say": [
+   "Across to the hour.",
+   "Up to the cars.",
+   "Join with a ruler."
+  ],
+  "answer": "Points (1, 3), (2, 5), (3, 4) and (4, 8), joined with a ruler.",
+  "pic": {
+   "fp": "18u6uc5",
+   "make": [
+    ["Put a counter on hour 1. Slide it up to 3.", {"k": "own", "marks": [["ring", 4, 114, 170, 48], ["arrow", 424.825, 284.8, 424.825, 221.44000000000003, "o"], ["dot", 424.825, 209.44000000000003, "o"]]}],
+    ["Put a counter on hour 2. Slide it up to 5.", {"k": "own", "marks": [["ring", 4, 166, 170, 48], ["arrow", 538.15, 284.8, 538.15, 171.20000000000002, "o"], ["dot", 424.825, 209.44000000000003, "o"], ["dot", 538.15, 159.20000000000002, "o"]]}],
+    ["Put a ruler from counter to counter. Draw the line.", {"k": "own", "marks": [["line", 424.825, 209.44000000000003, 538.15, 159.20000000000002, "g"], ["dot", 424.825, 209.44000000000003, "o"], ["dot", 538.15, 159.20000000000002, "o"]]}]
+   ],
+   "see": [
+    ["Read the first row: hour 1, 3 cars. Go across to 1, then up to 3. Mark a cross.", {"k": "own", "marks": [["ring", 4, 114, 170, 48], ["arrow", 311.5, 284.8, 424.825, 284.8, "o"], ["arrow", 424.825, 284.8, 424.825, 221.44000000000003, "o"], ["x", 415.825, 200.44000000000003, 18, 18]]}],
+    ["Hour 2 is 5 cars. Go across to 2, then up to 5. Mark a cross.", {"k": "own", "marks": [["ring", 4, 166, 170, 48], ["arrow", 311.5, 284.8, 538.15, 284.8, "o"], ["arrow", 538.15, 284.8, 538.15, 171.20000000000002, "o"], ["x", 415.825, 200.44000000000003, 18, 18], ["x", 529.15, 150.20000000000002, 18, 18]]}],
+    ["Join the points with a ruler.", {"k": "own", "marks": [["line", 424.825, 209.44000000000003, 538.15, 159.20000000000002, "g"], ["x", 415.825, 200.44000000000003, 18, 18], ["x", 529.15, 150.20000000000002, 18, 18]]}],
+    ["So mark hour 3 and hour 4 in the same way. Then join them.", {"k": "own", "marks": [["ring", 4, 218, 170, 48], ["ring", 4, 270, 170, 48], ["line", 424.825, 209.44000000000003, 538.15, 159.20000000000002, "g"], ["x", 415.825, 200.44000000000003, 18, 18], ["x", 529.15, 150.20000000000002, 18, 18]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 4, 114, 170, 48], ["ring", 4, 166, 170, 48], ["x", 415.8, 200.4, 18, 18], ["x", 529.1, 150.2, 18, 18]]},
+    {"k": "own", "marks": [["ring", 4, 218, 170, 48], ["ring", 4, 270, 170, 48], ["x", 415.8, 200.4, 18, 18], ["x", 529.1, 150.2, 18, 18], ["x", 642.5, 175.3, 18, 18], ["x", 755.8, 74.8, 18, 18]]},
+    {"k": "own", "marks": [["line", 424.8, 209.4, 538.1, 159.2, "g"], ["line", 538.1, 159.2, 651.5, 184.3, "g"], ["line", 651.5, 184.3, 764.8, 83.8, "g"], ["x", 415.8, 200.4, 18, 18], ["x", 529.1, 150.2, 18, 18], ["x", 642.5, 175.3, 18, 18], ["x", 755.8, 74.8, 18, 18]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: the best scale for the data.",
+  "steps": [
+   "Find the greatest number: 60. The scale must go up to 60.",
+   "Try 1s: 60 is 60 steps. That is too many steps.",
+   "Try 100s: all the data is inside 1 step. It is hard to read.",
+   "Try 10s: 60 is only 6 steps. Each number is on a mark.",
+   "So circle b) 10s."
+  ],
+  "why": "10, 30, 50 and 60 are all in the 10s count.",
+  "say": [
+   "The greatest number is 60.",
+   "Every number is on a mark.",
+   "The best scale is 10s."
+  ],
+  "answer": "The best scale is b) 10s.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 1s", "b) 10s", "c) 100s"], {"per": 4}]]}, {"k": "cards", "items": ["10", "30", "50", "60"], "now": [3]}, [{"k": "line", "lo": 0, "hi": 60, "step": 1, "lab": 10}, {"k": "gk", "p": [["t", "1s: 60 steps", "k", 28]]}], [{"k": "line", "lo": 0, "hi": 100, "step": 100, "lab": 1, "pts": [[10, ""], [30, ""], [50, ""], [60, ""]]}, {"k": "gk", "p": [["t", "100s: less than 1 step", "k", 28]]}], [{"k": "line", "lo": 0, "hi": 60, "step": 10, "lab": 1, "pts": [[10, ""], [30, ""], [50, ""], [60, ""]]}, {"k": "gk", "p": [["t", "10s: 6 steps", "k", 28]]}], [{"k": "line", "lo": 0, "hi": 60, "step": 10, "lab": 1, "pts": [[10, ""], [30, ""], [50, ""], [60, ""]]}, {"k": "gk", "p": [["opt", ["a) 1s", ["b) 10s", "now"], "c) 100s"], {"per": 4}]]}]]
  }
 }

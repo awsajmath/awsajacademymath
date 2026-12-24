@@ -18,19 +18,21 @@
  "warm-1": {
   "goal": "We find: the total of QR 250 and QR 125.",
   "steps": [
-   "Draw a bar model. The parts are QR 250 and QR 125.",
-   "The whole is the total.",
-   "Add the hundreds: 200 + 100 = 300.",
-   "Add the rest: 50 + 25 = 75.",
+   "Write 250 and 125 in columns. Line up the places.",
+   "Ones: 0 + 5 = 5.",
+   "Tens: 5 + 2 = 7.",
+   "Hundreds: 2 + 1.",
    "So the total is QR 375. 250 + 125 = 375."
   ],
-  "why": "Adding the hundreds and then the rest gives the same total, in smaller steps.",
+  "why": "We add ones to ones, tens to tens and hundreds to hundreds.",
   "say": [
-   "Add the hundreds.",
-   "Then add the rest.",
+   "0 + 5 = 5 ones.",
+   "5 + 2 = 7 tens.",
+   "2 + 1 = 3 hundreds.",
    "The total is 375."
   ],
-  "answer": "QR 375"
+  "answer": "QR 375",
+  "keep": [0, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "0"], ["1", "2", "5"], ["?", "?", "5"]], {"names": ["", "+", "="], "hl": 2}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "0"], ["1", "2", "5"], ["?", "7", "5"]], {"names": ["", "+", "="], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "0"], ["1", "2", "5"], ["?", "7", "5"]], {"names": ["", "+", "="], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "5", "0"], ["1", "2", "5"], ["3", "7", "5"]], {"names": ["QR 250", "+ QR 125", "="]}], ["eq", "QR 250 + QR 125 = {b:QR 375}", 30]]}]
  },
  "warm-3": {
   "goal": "We find: 456 + 378 = .",
@@ -54,49 +56,56 @@
  "exit-0": {
   "goal": "We find: the squares to shade to make the pattern symmetrical.",
   "steps": [
-   "Take one blue square. Count the squares straight across to the line.",
-   "On the other side, count the same in the same row. Shade that square.",
-   "Do this for all 4 blue squares.",
-   "So shade 4 more squares, each the same distance from the line."
+   "Take 1 blue square. Count to the line: count every square, the blue one too.",
+   "Go past the line in the same row. Count the same number. Shade that square.",
+   "A square next to the line gets a partner next to the line.",
+   "Do the same for each blue square.",
+   "So shade 4 more squares. Each is the same distance from the line as its partner."
   ],
   "why": "Each square and its partner are the same distance from the mirror line.",
   "say": [
-   "Each partner is",
-   "the same distance from the line.",
+   "I count to the line.",
+   "I count the same past it.",
    "I shade 4 more squares."
   ],
   "answer": "Shade 4 more squares on the other side, each the same distance from the line.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 52, 96, 44, 44], ["t", 74, 118, "3", "k", 28], ["t", 118, 118, "2", "k", 28], ["t", 162, 118, "1", "k", 28]]}, {"k": "own", "marks": [["ring", 52, 96, 44, 44], ["fill", 272, 96, 44, 44, "g"], ["t", 74, 118, "3", "k", 28], ["t", 118, 118, "2", "k", 28], ["t", 162, 118, "1", "k", 28], ["t", 206, 118, "1", "k", 28], ["t", 250, 118, "2", "k", 28], ["t", 294, 118, "3", "k", 28]]}, {"k": "own", "marks": [["fill", 272, 96, 44, 44, "g"], ["fill", 184, 8, 44, 44, "g"], ["fill", 184, 140, 44, 44, "g"], ["t", 162, 30, "1", "k", 28], ["t", 206, 30, "1", "k", 28], ["t", 162, 162, "1", "k", 28], ["t", 206, 162, "1", "k", 28]]}, {"k": "own", "marks": [["fill", 272, 96, 44, 44, "g"], ["fill", 184, 8, 44, 44, "g"], ["fill", 184, 140, 44, 44, "g"], ["fill", 228, 52, 44, 44, "g"], ["t", 118, 74, "2", "k", 28], ["t", 162, 74, "1", "k", 28], ["t", 206, 74, "1", "k", 28], ["t", 250, 74, "2", "k", 28]]}, {"k": "own", "marks": [["fill", 272, 96, 44, 44, "g"], ["fill", 184, 8, 44, 44, "g"], ["fill", 184, 140, 44, 44, "g"], ["fill", 228, 52, 44, 44, "g"]]}]
  },
  "exit-1": {
   "goal": "We find: the whole shape and its name.",
   "steps": [
-   "Each vertex is 2 squares left of the line.",
-   "Mark each new vertex 2 squares right of the line.",
-   "Join the vertices. 2 + 2 = 4 squares wide. It is 4 tall.",
-   "So all 4 sides are equal. It is a square."
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Take 1 other vertex. Count the squares across to the line.",
+   "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.",
+   "Join the new vertices with a ruler.",
+   "Look at the sides and corners of the whole shape.",
+   "So it is a square: 4 equal sides and 4 square corners."
   ],
   "why": "Each new vertex is the same distance from the line, so the shape is 4 by 4.",
   "say": [
-   "2 left becomes 2 right.",
-   "4 equal sides.",
+   "I count 2 squares each side.",
+   "It has 4 equal sides.",
    "It is a square."
   ],
   "answer": "It is a square.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 228.0, "o"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24], ["arrow", 184, 52.0, 272.0, 52.0], ["t", 206.0, 33.5, "1", "k", 24], ["t", 250.0, 33.5, "2", "k", 24], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 228.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,228.0 L184.0,228.0", "r"], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 228.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,228.0 L184.0,228.0", "r"], ["dot", 96.0, 52.0, "r"], ["dot", 96.0, 228.0, "r"], ["dot", 272.0, 228.0, "r"], ["dot", 272.0, 52.0, "r"], ["t", 184.0, 140.0, "?", "r", 34]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,228.0 L184.0,228.0", "r"], ["dot", 96.0, 52.0, "r"], ["dot", 96.0, 228.0, "r"], ["dot", 272.0, 228.0, "r"], ["dot", 272.0, 52.0, "r"], ["t", 184.0, 306.7, "square", "b", 30]], "crop": [-8.0, -8.0, 384.0, 333.4]}],
+  "seePics": [{"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 228.0, "o"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["t", 217.0, 33.5, "stays", "b", 22], ["t", 217.0, 209.5, "stays", "b", 22]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24], ["arrow", 184, 52.0, 272.0, 52.0], ["t", 206.0, 33.5, "?", "r", 24], ["t", 250.0, 33.5, "?", "r", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24], ["arrow", 184, 52.0, 272.0, 52.0], ["t", 206.0, 33.5, "1", "k", 24], ["t", 250.0, 33.5, "2", "k", 24], ["dot", 272.0, 52.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["dot", 96.0, 52.0, "o"], ["dot", 96.0, 228.0, "o"], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 228.0, "r"], ["arrow", 96.0, 52.0, 272.0, 52.0], ["arrow", 96.0, 228.0, 272.0, 228.0]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,228.0", "r"], ["t", 228.0, 228.0, "?", "r", 30], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 228.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,228.0", "r"], ["t", 228.0, 228.0, "?", "r", 30], ["t", 184.0, 140.0, "?", "b", 30], ["dot", 96.0, 52.0, "r"], ["dot", 96.0, 228.0, "r"], ["dot", 272.0, 228.0, "r"], ["dot", 272.0, 52.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,228.0", "r"], ["t", 228.0, 228.0, "?", "r", 30], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 228.0, "r"], ["t", 184.0, 306.7, "It is a ?", "r", 30]], "crop": [-8.0, -8.0, 384.0, 333.4]}]
  },
  "ido-0": {
   "goal": "We find: the squares to shade to make the pattern symmetrical.",
   "steps": [
-   "Take one blue square. Count the squares straight across to the line.",
-   "On the other side, count the same in the same row. Shade that square.",
-   "Do this for all 3 blue squares.",
-   "So shade 3 squares on the right, each the same distance from the line."
+   "Take 1 blue square. Count to the line: count every square, the blue one too.",
+   "Go past the line in the same row. Count the same number. Shade that square.",
+   "A square next to the line gets a partner next to the line.",
+   "Do the same for each blue square.",
+   "So shade 3 squares on the right. Each is the same distance from the line as its partner."
   ],
   "why": "Each square's partner is the same number of squares from the line, on the other side.",
   "say": [
-   "Flip it, do not slide it.",
-   "Same distance from the line.",
+   "I count to the line.",
+   "I count the same past it.",
    "I shade 3 squares."
   ],
   "answer": "Shade 3 squares on the right: (4, 1), (6, 2), (5, 3) counted from the left, top row 0, the same distance from the line.",
@@ -105,49 +114,57 @@
  "ido-1": {
   "goal": "We find: the whole shape and its name.",
   "steps": [
-   "Each gold vertex is 2 squares left of the line.",
-   "Mark each new vertex 2 squares right of the line.",
-   "Join the vertices in order, around the shape.",
-   "So the shape has 4 square corners. It is a rectangle."
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Take 1 other vertex. Count the squares across to the line.",
+   "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.",
+   "Join the new vertices with a ruler.",
+   "Look at the sides and corners of the whole shape.",
+   "So it is a rectangle: 4 square corners, and the sides are not all equal."
   ],
   "why": "Each new vertex is the same distance from the line as its partner.",
   "say": [
-   "2 squares left of the line.",
-   "2 squares right of the line.",
+   "I count 2 squares each side.",
+   "It has 4 square corners.",
    "It is a rectangle."
   ],
   "answer": "It is a rectangle.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24], ["arrow", 184, 52.0, 272.0, 52.0], ["t", 206.0, 33.5, "1", "k", 24], ["t", 250.0, 33.5, "2", "k", 24], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,184.0 L184.0,184.0", "r"], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,184.0 L184.0,184.0", "r"], ["dot", 96.0, 52.0, "r"], ["dot", 96.0, 184.0, "r"], ["dot", 272.0, 184.0, "r"], ["dot", 272.0, 52.0, "r"], ["t", 184.0, 118.0, "?", "r", 34]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,184.0 L184.0,184.0", "r"], ["dot", 96.0, 52.0, "r"], ["dot", 96.0, 184.0, "r"], ["dot", 272.0, 184.0, "r"], ["dot", 272.0, 52.0, "r"], ["t", 184.0, 306.7, "rectangle", "b", 30]], "crop": [-8.0, -8.0, 384.0, 333.4]}],
+  "seePics": [{"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["t", 217.0, 33.5, "stays", "b", 22], ["t", 217.0, 165.5, "stays", "b", 22]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24], ["arrow", 184, 52.0, 272.0, 52.0], ["t", 206.0, 33.5, "?", "r", 24], ["t", 250.0, 33.5, "?", "r", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 52.0, 184, 52.0], ["t", 118.0, 33.5, "1", "k", 24], ["t", 162.0, 33.5, "2", "k", 24], ["arrow", 184, 52.0, 272.0, 52.0], ["t", 206.0, 33.5, "1", "k", 24], ["t", 250.0, 33.5, "2", "k", 24], ["dot", 272.0, 52.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["dot", 96.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"], ["arrow", 96.0, 52.0, 272.0, 52.0], ["arrow", 96.0, 184.0, 272.0, 184.0]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,184.0", "r"], ["t", 228.0, 184.0, "?", "r", 30], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,184.0", "r"], ["t", 228.0, 184.0, "?", "r", 30], ["t", 184.0, 118.0, "?", "b", 30], ["dot", 96.0, 52.0, "r"], ["dot", 96.0, 184.0, "r"], ["dot", 272.0, 184.0, "r"], ["dot", 272.0, 52.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,52.0 L272.0,184.0", "r"], ["t", 228.0, 184.0, "?", "r", 30], ["dot", 272.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"], ["t", 184.0, 306.7, "It is a ?", "r", 30]], "crop": [-8.0, -8.0, 384.0, 333.4]}]
  },
  "ido-2": {
   "goal": "We find: the whole shape and its name.",
   "steps": [
-   "The line goes straight across.",
-   "The 2 vertices on the line stay where they are.",
-   "The top vertex is 2 squares above the line. Mark 2 squares below.",
-   "So join the 4 vertices. It is a rhombus."
+   "The line goes straight across. The 2 vertices on the line stay.",
+   "Count the squares from the top vertex down to the line.",
+   "Go past the line. Count the same number on the other side. Mark the new vertex.",
+   "Join the new vertex to the half with a ruler.",
+   "Look at the sides and corners of the whole shape.",
+   "So it is a rhombus: 4 equal sides."
   ],
-  "why": "A vertex on the line is 0 squares away, so it stays; the others flip across.",
+  "why": "A vertex on the line is 0 squares away. It stays. The top vertex gets a partner below the line.",
   "say": [
-   "The top vertex is 2 above.",
-   "Its reflection is 2 below.",
+   "A vertex on the line stays.",
+   "I count 2 above, 2 below.",
    "It is a rhombus."
   ],
   "answer": "It is a rhombus.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["path", "M79.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M79.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["arrow", 140.0, 52.0, 140.0, 140], ["t", 121.5, 74.0, "1", "k", 24], ["t", 121.5, 118.0, "2", "k", 24]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M79.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["arrow", 140.0, 52.0, 140.0, 140], ["t", 121.5, 74.0, "1", "k", 24], ["t", 121.5, 118.0, "2", "k", 24], ["arrow", 140.0, 140, 140.0, 228.0], ["t", 121.5, 162.0, "1", "k", 24], ["t", 121.5, 206.0, "2", "k", 24], ["dot", 140.0, 228.0, "r"]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M96.0,140.0 L140.0,228.0 L184.0,140.0", "r"], ["dot", 140.0, 228.0, "r"]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M96.0,140.0 L140.0,228.0 L184.0,140.0", "r"], ["dot", 140.0, 52.0, "r"], ["dot", 184.0, 140.0, "r"], ["dot", 140.0, 228.0, "r"], ["dot", 96.0, 140.0, "r"], ["t", 140.0, 140.0, "?", "r", 34]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M96.0,140.0 L140.0,228.0 L184.0,140.0", "r"], ["dot", 140.0, 52.0, "r"], ["dot", 184.0, 140.0, "r"], ["dot", 140.0, 228.0, "r"], ["dot", 96.0, 140.0, "r"], ["t", 140.0, 306.7, "rhombus", "b", 30]], "crop": [-8.0, -8.0, 296.0, 333.4]}],
+  "seePics": [{"k": "own", "marks": [["path", "M79.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M79.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["t", 96.0, 166.4, "stays", "b", 22], ["t", 184.0, 166.4, "stays", "b", 22]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M79.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["arrow", 140.0, 52.0, 140.0, 140], ["t", 121.5, 74.0, "1", "k", 24], ["t", 121.5, 118.0, "2", "k", 24]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M79.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["arrow", 140.0, 52.0, 140.0, 140], ["t", 121.5, 74.0, "1", "k", 24], ["t", 121.5, 118.0, "2", "k", 24], ["arrow", 140.0, 140, 140.0, 228.0], ["t", 121.5, 162.0, "?", "r", 24], ["t", 121.5, 206.0, "?", "r", 24]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M79.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["arrow", 140.0, 52.0, 140.0, 140], ["t", 121.5, 74.0, "1", "k", 24], ["t", 121.5, 118.0, "2", "k", 24], ["arrow", 140.0, 140, 140.0, 228.0], ["t", 121.5, 162.0, "1", "k", 24], ["t", 121.5, 206.0, "2", "k", 24], ["dot", 140.0, 228.0, "r"]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M96.0,140.0 L140.0,228.0", "r"], ["t", 162.0, 184.0, "?", "r", 30], ["dot", 140.0, 228.0, "r"]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M96.0,140.0 L140.0,228.0", "r"], ["t", 162.0, 184.0, "?", "r", 30], ["t", 140.0, 140.0, "?", "b", 30], ["dot", 140.0, 52.0, "r"], ["dot", 184.0, 140.0, "r"], ["dot", 140.0, 228.0, "r"], ["dot", 96.0, 140.0, "r"]], "crop": [-8.0, -8.0, 296.0, 296.0]}, {"k": "own", "marks": [["path", "M96.0,140.0 L140.0,228.0", "r"], ["t", 162.0, 184.0, "?", "r", 30], ["dot", 140.0, 228.0, "r"], ["t", 140.0, 306.7, "It is a ?", "r", 30]], "crop": [-8.0, -8.0, 296.0, 333.4]}]
  },
  "pre-0": {
   "goal": "We decide: is the dashed line a line of symmetry.",
   "steps": [
    "Fold the rectangle on the dashed line in your mind.",
-   "Check each corner. The 2 parts fit exactly.",
+   "Check each corner. Do the 2 parts fit exactly?",
    "So yes, it is a line of symmetry."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that match.",
   "say": [
    "I fold on the line.",
    "The halves match.",
-   "I circle Yes."
+   "It is a line of symmetry."
   ],
   "answer": "Yes"
  },
@@ -155,82 +172,93 @@
   "goal": "We find: how many squares from the dot to the line.",
   "steps": [
    "Start at the dot.",
-   "Count the squares straight across: 1, 2, 3. Stop at the line.",
+   "Count the squares straight across. Stop at the line.",
    "So the dot is 3 squares from the line."
   ],
-  "why": "We count squares, not lines, and stop at the mirror line.",
+  "why": "We count the squares, not the lines. We stop at the mirror line.",
   "say": [
    "I count each square.",
    "I stop at the line.",
    "It is 3 squares."
   ],
   "answer": "3 squares",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["ring", 36.16, 36.16, 31.68, 31.68]], "crop": [-4.0, -4.0, 288.0, 112.0]}, {"k": "own", "marks": [["path", "M54.0,48.0 Q74.0,28.6 94.0,48.0 M92.0,40.3 L94.0,48.0 L86.3,46.3", "o"], ["t", 74.0, 67.8, "1", "k", 26], ["path", "M98.0,48.0 Q118.0,28.6 138.0,48.0 M136.0,40.3 L138.0,48.0 L130.3,46.3", "o"], ["t", 118.0, 67.8, "2", "k", 26], ["path", "M142.0,48.0 Q162.0,28.6 182.0,48.0 M180.0,40.3 L182.0,48.0 L174.3,46.3", "o"], ["t", 162.0, 67.8, "3", "k", 26]], "crop": [-4.0, -4.0, 288.0, 112.0]}, {"k": "own", "marks": [["path", "M54.0,48.0 Q74.0,28.6 94.0,48.0 M92.0,40.3 L94.0,48.0 L86.3,46.3", "o"], ["t", 74.0, 67.8, "1", "k", 26], ["path", "M98.0,48.0 Q118.0,28.6 138.0,48.0 M136.0,40.3 L138.0,48.0 L130.3,46.3", "o"], ["t", 118.0, 67.8, "2", "k", 26], ["path", "M142.0,48.0 Q162.0,28.6 182.0,48.0 M180.0,40.3 L182.0,48.0 L174.3,46.3", "o"], ["t", 162.0, 67.8, "3", "k", 26], ["t", 140.0, 119.1, "3 squares", "b", 30]], "crop": [-4.0, -4.0, 288.0, 134.2]}]
  },
  "wedo-0": {
   "goal": "We find: the squares to shade to make the pattern symmetrical.",
   "steps": [
-   "The line goes straight across.",
-   "Take one blue square. Count the squares straight down to the line.",
-   "Below the line, count the same in the same column. Shade that square.",
-   "Do this for all 4 blue squares. 3 rows above becomes 3 rows below.",
-   "So shade 4 more squares below the line, the mirror image."
+   "Take 1 blue square. Count to the line: count every square, the blue one too.",
+   "Go past the line in the same column. Count the same number. Shade that square.",
+   "A square next to the line gets a partner next to the line.",
+   "Do the same for each blue square.",
+   "So shade 4 more squares below the line: the mirror image."
   ],
   "why": "Each partner is the same number of rows from the line, on the other side.",
   "say": [
-   "The line goes across.",
-   "Same distance below the line.",
-   "I shade 4 squares."
+   "I count down to the line.",
+   "I count the same below it.",
+   "I shade 4 more squares."
   ],
   "answer": "The mirror image below the line: 4 more squares (rows 5, 4, 4 and 3).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["ring", 51, 7, 46, 46], ["t", 38, 30, "1", "k", 24], ["t", 38, 74, "2", "k", 24], ["t", 38, 118, "3", "k", 24]], "crop": [-34.0, -4.0, 348.0, 288.0]}, {"k": "own", "marks": [["ring", 51, 7, 46, 46], ["t", 38, 30, "1", "k", 24], ["t", 38, 74, "2", "k", 24], ["t", 38, 118, "3", "k", 24], ["t", 38, 162, "1", "k", 24], ["t", 38, 206, "2", "k", 24], ["t", 38, 250, "3", "k", 24], ["fill", 52, 228, 44, 44, "b"]], "crop": [-34.0, -4.0, 348.0, 288.0]}, {"k": "own", "marks": [["fill", 52, 228, 44, 44, "b"], ["fill", 140, 140, 44, 44, "b"], ["ring", 139, 95, 46, 46], ["ring", 139, 139, 46, 46]], "crop": [-34.0, -4.0, 348.0, 288.0]}, {"k": "own", "marks": [["fill", 52, 228, 44, 44, "b"], ["fill", 96, 184, 44, 44, "b"], ["fill", 140, 140, 44, 44, "b"], ["t", 206, 206, "?", "r", 32]], "crop": [-34.0, -4.0, 348.0, 288.0]}, {"k": "own", "marks": [["fill", 52, 228, 44, 44, "b"], ["fill", 96, 184, 44, 44, "b"], ["fill", 140, 140, 44, 44, "b"], ["fill", 184, 184, 44, 44, "b"]], "crop": [-34.0, -4.0, 348.0, 288.0]}]
  },
  "wedo-1": {
   "goal": "We find: the whole shape and its name.",
   "steps": [
-   "The top vertex is 1 square from the line. Mark 1 square across.",
-   "The bottom vertex is 2 squares from the line. Mark 2 squares across.",
-   "Join the vertices. The top is 2 squares and the bottom is 4.",
-   "So the top and bottom are parallel but not equal. It is a trapezoid."
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Take 1 other vertex. Count the squares across to the line.",
+   "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.",
+   "Join the new vertices with a ruler.",
+   "Look at the sides and corners of the whole shape.",
+   "So it is a trapezoid: the top and bottom are parallel but not equal."
   ],
   "why": "Each new vertex is the same distance from the line as its partner.",
   "say": [
-   "1 square becomes 1 square.",
-   "2 squares become 2.",
+   "Each vertex has its own count.",
+   "The top and bottom are parallel.",
    "It is a trapezoid."
   ],
   "answer": "It is a trapezoid.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 184.0, 184, 184.0], ["t", 118.0, 165.5, "1", "k", 24], ["t", 162.0, 165.5, "2", "k", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 184.0, 184, 184.0], ["t", 118.0, 165.5, "1", "k", 24], ["t", 162.0, 165.5, "2", "k", 24], ["arrow", 184, 184.0, 272.0, 184.0], ["t", 206.0, 165.5, "1", "k", 24], ["t", 250.0, 165.5, "2", "k", 24], ["dot", 228.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L228.0,52.0 L272.0,184.0 L184.0,184.0", "r"], ["dot", 228.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L228.0,52.0 L272.0,184.0 L184.0,184.0", "r"], ["dot", 140.0, 52.0, "r"], ["dot", 96.0, 184.0, "r"], ["dot", 272.0, 184.0, "r"], ["dot", 228.0, 52.0, "r"], ["t", 184.0, 118.0, "?", "r", 34]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L228.0,52.0 L272.0,184.0 L184.0,184.0", "r"], ["dot", 140.0, 52.0, "r"], ["dot", 96.0, 184.0, "r"], ["dot", 272.0, 184.0, "r"], ["dot", 228.0, 52.0, "r"], ["t", 184.0, 306.7, "trapezoid", "b", 30]], "crop": [-8.0, -8.0, 384.0, 333.4]}],
+  "seePics": [{"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["t", 217.0, 33.5, "stays", "b", 22], ["t", 217.0, 165.5, "stays", "b", 22]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 184.0, 184, 184.0], ["t", 118.0, 165.5, "1", "k", 24], ["t", 162.0, 165.5, "2", "k", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 184.0, 184, 184.0], ["t", 118.0, 165.5, "1", "k", 24], ["t", 162.0, 165.5, "2", "k", 24], ["arrow", 184, 184.0, 272.0, 184.0], ["t", 206.0, 165.5, "?", "r", 24], ["t", 250.0, 165.5, "?", "r", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,184.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["arrow", 96.0, 184.0, 184, 184.0], ["t", 118.0, 165.5, "1", "k", 24], ["t", 162.0, 165.5, "2", "k", 24], ["arrow", 184, 184.0, 272.0, 184.0], ["t", 206.0, 165.5, "1", "k", 24], ["t", 250.0, 165.5, "2", "k", 24], ["dot", 272.0, 184.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["dot", 140.0, 52.0, "o"], ["dot", 96.0, 184.0, "o"], ["dot", 228.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"], ["arrow", 140.0, 52.0, 228.0, 52.0], ["arrow", 96.0, 184.0, 272.0, 184.0]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L228.0,52.0 L272.0,184.0", "r"], ["t", 228.0, 184.0, "?", "r", 30], ["dot", 228.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L228.0,52.0 L272.0,184.0", "r"], ["t", 228.0, 184.0, "?", "r", 30], ["t", 184.0, 118.0, "?", "b", 30], ["dot", 140.0, 52.0, "r"], ["dot", 96.0, 184.0, "r"], ["dot", 272.0, 184.0, "r"], ["dot", 228.0, 52.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L228.0,52.0 L272.0,184.0", "r"], ["t", 228.0, 184.0, "?", "r", 30], ["dot", 228.0, 52.0, "r"], ["dot", 272.0, 184.0, "r"], ["t", 184.0, 306.7, "It is a ?", "r", 30]], "crop": [-8.0, -8.0, 384.0, 333.4]}]
  },
  "wedo-3": {
   "goal": "We find: the whole shape, and how far A and its reflection are from the line.",
   "steps": [
-   "Count from A straight across to the line: 1, 2, 3.",
-   "Count 3 squares on the other side. Mark the new vertex.",
-   "Do the other vertices the same way. Join them: 6 vertices.",
-   "So A is 3 squares from the line. Its reflection is 3 squares from the line."
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Count the squares from A across to the line.",
+   "Count the same number on the other side. Mark the new vertex.",
+   "Do the same for the other vertices. Join them with a ruler.",
+   "Count from the reflection of A to the line.",
+   "So A is 3 squares from the mirror line. Its reflection is 3 squares from the line."
   ],
   "why": "A point and its reflection are the same distance from the mirror line.",
   "say": [
-   "A is 3 squares away.",
-   "Its reflection is 3 squares.",
-   "It is a hexagon."
+   "I count from A.",
+   "Its reflection is the same distance.",
+   "Both are 3 squares away."
   ],
   "answer": "A is 3 squares from the mirror line. Its reflection is 3 squares from the line. The shape is a hexagon.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["path", "M211.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M211.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 140.0, "o"], ["dot", 140.0, 228.0, "o"]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M211.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M211.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 140.0, "o"], ["dot", 140.0, 228.0, "o"], ["arrow", 96.0, 140.0, 228, 140.0], ["t", 118.0, 121.5, "1", "k", 24], ["t", 162.0, 121.5, "2", "k", 24], ["t", 206.0, 121.5, "3", "k", 24]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M211.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M211.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 140.0, "o"], ["dot", 140.0, 228.0, "o"], ["arrow", 96.0, 140.0, 228, 140.0], ["t", 118.0, 121.5, "1", "k", 24], ["t", 162.0, 121.5, "2", "k", 24], ["t", 206.0, 121.5, "3", "k", 24], ["arrow", 228, 140.0, 360.0, 140.0], ["t", 250.0, 121.5, "1", "k", 24], ["t", 294.0, 121.5, "2", "k", 24], ["t", 338.0, 121.5, "3", "k", 24], ["dot", 360.0, 140.0, "r"]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M228.0,52.0 L316.0,52.0 L360.0,140.0 L316.0,228.0 L228.0,228.0", "r"], ["dot", 316.0, 52.0, "r"], ["dot", 360.0, 140.0, "r"], ["dot", 316.0, 228.0, "r"]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M228.0,52.0 L316.0,52.0 L360.0,140.0 L316.0,228.0 L228.0,228.0", "r"], ["arrow", 96.0, 140.0, 228, 140.0], ["t", 118.0, 121.5, "1", "k", 24], ["t", 162.0, 121.5, "2", "k", 24], ["t", 206.0, 121.5, "3", "k", 24], ["arrow", 360.0, 140.0, 228, 140.0], ["t", 338.0, 121.5, "?", "r", 24], ["t", 294.0, 121.5, "?", "r", 24], ["t", 250.0, 121.5, "?", "r", 24], ["dot", 360.0, 140.0, "r"]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M228.0,52.0 L316.0,52.0 L360.0,140.0 L316.0,228.0 L228.0,228.0", "r"], ["arrow", 96.0, 140.0, 228, 140.0], ["t", 118.0, 121.5, "1", "k", 24], ["t", 162.0, 121.5, "2", "k", 24], ["t", 206.0, 121.5, "3", "k", 24], ["arrow", 360.0, 140.0, 228, 140.0], ["t", 338.0, 121.5, "1", "k", 24], ["t", 294.0, 121.5, "2", "k", 24], ["t", 250.0, 121.5, "3", "k", 24], ["dot", 360.0, 140.0, "r"], ["t", 228.0, 306.7, "3 squares and 3 squares", "b", 30]], "crop": [-8.0, -8.0, 472.0, 333.4]}],
+  "seePics": [{"k": "own", "marks": [["path", "M211.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M211.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 140.0, "o"], ["dot", 140.0, 228.0, "o"]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M211.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M211.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["t", 261.0, 33.5, "stays", "b", 22], ["t", 261.0, 209.5, "stays", "b", 22]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M211.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M211.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 140.0, "o"], ["dot", 140.0, 228.0, "o"], ["arrow", 96.0, 140.0, 228, 140.0], ["t", 118.0, 121.5, "1", "k", 24], ["t", 162.0, 121.5, "2", "k", 24], ["t", 206.0, 121.5, "3", "k", 24]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M211.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M211.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 140.0, "o"], ["dot", 140.0, 228.0, "o"], ["arrow", 96.0, 140.0, 228, 140.0], ["t", 118.0, 121.5, "1", "k", 24], ["t", 162.0, 121.5, "2", "k", 24], ["t", 206.0, 121.5, "3", "k", 24], ["arrow", 228, 140.0, 360.0, 140.0], ["t", 250.0, 121.5, "?", "r", 24], ["t", 294.0, 121.5, "?", "r", 24], ["t", 338.0, 121.5, "?", "r", 24]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M211.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M211.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 140.0, 52.0, "o"], ["dot", 96.0, 140.0, "o"], ["dot", 140.0, 228.0, "o"], ["arrow", 96.0, 140.0, 228, 140.0], ["t", 118.0, 121.5, "1", "k", 24], ["t", 162.0, 121.5, "2", "k", 24], ["t", 206.0, 121.5, "3", "k", 24], ["arrow", 228, 140.0, 360.0, 140.0], ["t", 250.0, 121.5, "1", "k", 24], ["t", 294.0, 121.5, "2", "k", 24], ["t", 338.0, 121.5, "3", "k", 24], ["dot", 360.0, 140.0, "r"]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["dot", 140.0, 52.0, "o"], ["dot", 96.0, 140.0, "o"], ["dot", 140.0, 228.0, "o"], ["dot", 316.0, 52.0, "r"], ["dot", 360.0, 140.0, "r"], ["dot", 316.0, 228.0, "r"], ["arrow", 140.0, 52.0, 316.0, 52.0], ["arrow", 96.0, 140.0, 360.0, 140.0], ["arrow", 140.0, 228.0, 316.0, 228.0]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M228.0,52.0 L316.0,52.0 L360.0,140.0 L316.0,228.0", "r"], ["t", 272.0, 228.0, "?", "r", 30], ["dot", 316.0, 52.0, "r"], ["dot", 360.0, 140.0, "r"], ["dot", 316.0, 228.0, "r"]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M228.0,52.0 L316.0,52.0 L360.0,140.0 L316.0,228.0", "r"], ["t", 272.0, 228.0, "?", "r", 30], ["dot", 360.0, 140.0, "r"], ["arrow", 96.0, 140.0, 228, 140.0], ["t", 118.0, 121.5, "?", "r", 24], ["t", 162.0, 121.5, "?", "r", 24], ["t", 206.0, 121.5, "?", "r", 24], ["arrow", 360.0, 140.0, 228, 140.0], ["t", 338.0, 121.5, "?", "r", 24], ["t", 294.0, 121.5, "?", "r", 24], ["t", 250.0, 121.5, "?", "r", 24]], "crop": [-8.0, -8.0, 472.0, 296.0]}, {"k": "own", "marks": [["path", "M228.0,52.0 L316.0,52.0 L360.0,140.0 L316.0,228.0", "r"], ["t", 272.0, 228.0, "?", "r", 30], ["dot", 316.0, 52.0, "r"], ["dot", 360.0, 140.0, "r"], ["dot", 316.0, 228.0, "r"], ["t", 228.0, 306.7, "? squares and ? squares", "r", 30]], "crop": [-8.0, -8.0, 472.0, 333.4]}]
  },
  "youdo-0": {
   "goal": "We find: the squares to shade to make the pattern symmetrical.",
   "steps": [
-   "Take one blue square. Count the squares straight across to the line.",
-   "On the right, count the same in the same row. Shade that square.",
-   "Do this for all 3 blue squares. Next to the line stays next to it.",
-   "So shade 3 more squares, the mirror image on the right."
+   "Take 1 blue square. Count to the line: count every square, the blue one too.",
+   "Go past the line in the same row. Count the same number. Shade that square.",
+   "A square next to the line gets a partner next to the line.",
+   "Do the same for each blue square.",
+   "So shade 3 more squares: the mirror image on the right."
   ],
   "why": "Each square's partner is the same distance from the line, on the other side.",
   "say": [
-   "Count from the line.",
-   "Same distance on the right.",
+   "I count to the line.",
+   "I count the same past it.",
    "I shade 3 more squares."
   ],
   "answer": "The mirror image on the right: 3 more squares.",
@@ -239,53 +267,251 @@
  "youdo-1": {
   "goal": "We find: the whole shape and its name.",
   "steps": [
-   "Each gold vertex is 2 squares left of the line.",
-   "Mark each new vertex 2 squares right of the line.",
-   "Join the vertices. 2 + 2 = 4 squares wide. It is 2 tall.",
-   "So the sides are not all equal. It is a rectangle."
+   "Find each vertex of the half. A vertex on the line stays.",
+   "Take 1 other vertex. Count the squares across to the line.",
+   "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.",
+   "Join the new vertices with a ruler.",
+   "Look at the sides and corners of the whole shape.",
+   "So it is a rectangle: 4 square corners, and the sides are not all equal."
   ],
   "why": "Each new vertex is the same distance from the line as its partner.",
   "say": [
-   "2 squares left.",
-   "So 2 squares right.",
+   "I count 2 squares each side.",
+   "It has 4 square corners.",
    "It is a rectangle."
   ],
   "answer": "It is a rectangle.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["path", "M123.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M123.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 52.0, 52.0, "o"], ["dot", 52.0, 140.0, "o"]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M123.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M123.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 52.0, 52.0, "o"], ["dot", 52.0, 140.0, "o"], ["arrow", 52.0, 52.0, 140, 52.0], ["t", 74.0, 33.5, "1", "k", 24], ["t", 118.0, 33.5, "2", "k", 24]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M123.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M123.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 52.0, 52.0, "o"], ["dot", 52.0, 140.0, "o"], ["arrow", 52.0, 52.0, 140, 52.0], ["t", 74.0, 33.5, "1", "k", 24], ["t", 118.0, 33.5, "2", "k", 24], ["arrow", 140, 52.0, 228.0, 52.0], ["t", 162.0, 33.5, "1", "k", 24], ["t", 206.0, 33.5, "2", "k", 24], ["dot", 228.0, 52.0, "r"], ["dot", 228.0, 140.0, "r"]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M140.0,52.0 L228.0,52.0 L228.0,140.0 L140.0,140.0", "r"], ["dot", 228.0, 52.0, "r"], ["dot", 228.0, 140.0, "r"]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M140.0,52.0 L228.0,52.0 L228.0,140.0 L140.0,140.0", "r"], ["dot", 52.0, 52.0, "r"], ["dot", 52.0, 140.0, "r"], ["dot", 228.0, 140.0, "r"], ["dot", 228.0, 52.0, "r"], ["t", 140.0, 96.0, "?", "r", 34]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M140.0,52.0 L228.0,52.0 L228.0,140.0 L140.0,140.0", "r"], ["dot", 52.0, 52.0, "r"], ["dot", 52.0, 140.0, "r"], ["dot", 228.0, 140.0, "r"], ["dot", 228.0, 52.0, "r"], ["t", 140.0, 213.1, "rectangle", "b", 30]], "crop": [-8.0, -8.0, 296.0, 234.3]}],
+  "seePics": [{"k": "own", "marks": [["path", "M123.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M123.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 52.0, 52.0, "o"], ["dot", 52.0, 140.0, "o"]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M123.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M123.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["t", 173.0, 33.5, "stays", "b", 22], ["t", 173.0, 121.5, "stays", "b", 22]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M123.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M123.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 52.0, 52.0, "o"], ["dot", 52.0, 140.0, "o"], ["arrow", 52.0, 52.0, 140, 52.0], ["t", 74.0, 33.5, "1", "k", 24], ["t", 118.0, 33.5, "2", "k", 24]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M123.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M123.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 52.0, 52.0, "o"], ["dot", 52.0, 140.0, "o"], ["arrow", 52.0, 52.0, 140, 52.0], ["t", 74.0, 33.5, "1", "k", 24], ["t", 118.0, 33.5, "2", "k", 24], ["arrow", 140, 52.0, 228.0, 52.0], ["t", 162.0, 33.5, "?", "r", 24], ["t", 206.0, 33.5, "?", "r", 24]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M123.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M123.3,140.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 52.0, 52.0, "o"], ["dot", 52.0, 140.0, "o"], ["arrow", 52.0, 52.0, 140, 52.0], ["t", 74.0, 33.5, "1", "k", 24], ["t", 118.0, 33.5, "2", "k", 24], ["arrow", 140, 52.0, 228.0, 52.0], ["t", 162.0, 33.5, "1", "k", 24], ["t", 206.0, 33.5, "2", "k", 24], ["dot", 228.0, 52.0, "r"]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["dot", 52.0, 52.0, "o"], ["dot", 52.0, 140.0, "o"], ["dot", 228.0, 52.0, "r"], ["dot", 228.0, 140.0, "r"], ["arrow", 52.0, 52.0, 228.0, 52.0], ["arrow", 52.0, 140.0, 228.0, 140.0]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M140.0,52.0 L228.0,52.0 L228.0,140.0", "r"], ["t", 184.0, 140.0, "?", "r", 30], ["dot", 228.0, 52.0, "r"], ["dot", 228.0, 140.0, "r"]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M140.0,52.0 L228.0,52.0 L228.0,140.0", "r"], ["t", 184.0, 140.0, "?", "r", 30], ["t", 140.0, 96.0, "?", "b", 30], ["dot", 52.0, 52.0, "r"], ["dot", 52.0, 140.0, "r"], ["dot", 228.0, 140.0, "r"], ["dot", 228.0, 52.0, "r"]], "crop": [-8.0, -8.0, 296.0, 208.0]}, {"k": "own", "marks": [["path", "M140.0,52.0 L228.0,52.0 L228.0,140.0", "r"], ["t", 184.0, 140.0, "?", "r", 30], ["dot", 228.0, 52.0, "r"], ["dot", 228.0, 140.0, "r"], ["t", 140.0, 213.1, "It is a ?", "r", 30]], "crop": [-8.0, -8.0, 296.0, 234.3]}]
  },
  "youdo-2": {
   "goal": "We find: the whole shape and its name.",
   "steps": [
    "The top vertex is on the line. It stays.",
-   "The bottom vertex is 2 squares left. Mark 2 squares right.",
+   "Count the squares from the bottom left vertex across to the line.",
+   "Count the same number on the other side. Mark the new vertex.",
    "Join the new vertex to the top vertex.",
-   "So the shape has 3 sides. It is a triangle."
+   "Look at the sides and corners of the whole shape.",
+   "So it is a triangle: 3 sides."
   ],
-  "why": "A vertex on the mirror line is its own partner, so it stays.",
+  "why": "A vertex on the mirror line is its own partner. It stays.",
   "say": [
    "A vertex on the line stays.",
-   "2 left becomes 2 right.",
+   "I count 2 squares each side.",
    "It is a triangle."
   ],
   "answer": "It is a triangle.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 228.0, "o"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 228.0, 184, 228.0], ["t", 118.0, 209.5, "1", "k", 24], ["t", 162.0, 209.5, "2", "k", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 228.0, 184, 228.0], ["t", 118.0, 209.5, "1", "k", 24], ["t", 162.0, 209.5, "2", "k", 24], ["arrow", 184, 228.0, 272.0, 228.0], ["t", 206.0, 209.5, "1", "k", 24], ["t", 250.0, 209.5, "2", "k", 24], ["dot", 272.0, 228.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,228.0 L184.0,228.0", "r"], ["dot", 272.0, 228.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,228.0 L184.0,228.0", "r"], ["dot", 96.0, 228.0, "r"], ["dot", 272.0, 228.0, "r"], ["dot", 184.0, 52.0, "r"], ["t", 184.0, 169.3, "?", "r", 34]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,228.0 L184.0,228.0", "r"], ["dot", 96.0, 228.0, "r"], ["dot", 272.0, 228.0, "r"], ["dot", 184.0, 52.0, "r"], ["t", 184.0, 306.7, "triangle", "b", 30]], "crop": [-8.0, -8.0, 384.0, 333.4]}],
+  "seePics": [{"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 228.0, "o"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["t", 217.0, 33.5, "stays", "b", 22], ["t", 217.0, 209.5, "stays", "b", 22]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 228.0, 184, 228.0], ["t", 118.0, 209.5, "1", "k", 24], ["t", 162.0, 209.5, "2", "k", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 228.0, 184, 228.0], ["t", 118.0, 209.5, "1", "k", 24], ["t", 162.0, 209.5, "2", "k", 24], ["arrow", 184, 228.0, 272.0, 228.0], ["t", 206.0, 209.5, "?", "r", 24], ["t", 250.0, 209.5, "?", "r", 24]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M167.3,52.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["path", "M167.3,228.0 a16.7,16.7 0 1 0 33.4,0 a16.7,16.7 0 1 0 -33.4,0", "b"], ["dot", 96.0, 228.0, "o"], ["arrow", 96.0, 228.0, 184, 228.0], ["t", 118.0, 209.5, "1", "k", 24], ["t", 162.0, 209.5, "2", "k", 24], ["arrow", 184, 228.0, 272.0, 228.0], ["t", 206.0, 209.5, "1", "k", 24], ["t", 250.0, 209.5, "2", "k", 24], ["dot", 272.0, 228.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,228.0", "r"], ["t", 228.0, 228.0, "?", "r", 30], ["dot", 272.0, 228.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,228.0", "r"], ["t", 228.0, 228.0, "?", "r", 30], ["t", 184.0, 169.3, "?", "b", 30], ["dot", 96.0, 228.0, "r"], ["dot", 272.0, 228.0, "r"], ["dot", 184.0, 52.0, "r"]], "crop": [-8.0, -8.0, 384.0, 296.0]}, {"k": "own", "marks": [["path", "M184.0,52.0 L272.0,228.0", "r"], ["t", 228.0, 228.0, "?", "r", 30], ["dot", 272.0, 228.0, "r"], ["t", 184.0, 306.7, "It is a ?", "r", 30]], "crop": [-8.0, -8.0, 384.0, 333.4]}]
  },
  "youdo-3": {
   "goal": "We find: the squares to shade to make the pattern symmetrical.",
   "steps": [
-   "The line goes straight across.",
-   "Take one blue square. Count the squares straight down to the line.",
-   "Below the line, count the same in the same column. Shade that square.",
-   "Do this for all 5 blue squares. Count from the line.",
-   "So shade 5 more squares, the mirror image below the line."
+   "Take 1 blue square. Count to the line: count every square, the blue one too.",
+   "Go past the line in the same column. Count the same number. Shade that square.",
+   "A square next to the line gets a partner next to the line.",
+   "Do the same for each blue square.",
+   "So shade 5 more squares: the mirror image below the line."
   ],
   "why": "Rows above the line match rows the same distance below it.",
   "say": [
-   "I count rows to the line.",
-   "Then the same below.",
+   "I count down to the line.",
+   "I count the same below it.",
    "I shade 5 more squares."
   ],
   "answer": "The mirror image below the line: 5 more squares.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["ring", 95, 7, 46, 46], ["t", 82, 30, "1", "k", 24], ["t", 82, 74, "2", "k", 24], ["t", 82, 118, "3", "k", 24]], "crop": [-34.0, -4.0, 392.0, 288.0]}, {"k": "own", "marks": [["ring", 95, 7, 46, 46], ["t", 82, 30, "1", "k", 24], ["t", 82, 74, "2", "k", 24], ["t", 82, 118, "3", "k", 24], ["t", 82, 162, "1", "k", 24], ["t", 82, 206, "2", "k", 24], ["t", 82, 250, "3", "k", 24], ["fill", 96, 228, 44, 44, "b"]], "crop": [-34.0, -4.0, 392.0, 288.0]}, {"k": "own", "marks": [["fill", 96, 228, 44, 44, "b"], ["fill", 140, 140, 44, 44, "b"], ["ring", 139, 95, 46, 46], ["ring", 139, 139, 46, 46]], "crop": [-34.0, -4.0, 392.0, 288.0]}, {"k": "own", "marks": [["fill", 8, 140, 44, 44, "b"], ["fill", 52, 184, 44, 44, "b"], ["fill", 96, 228, 44, 44, "b"], ["fill", 140, 140, 44, 44, "b"], ["t", 250, 206, "?", "r", 32]], "crop": [-34.0, -4.0, 392.0, 288.0]}, {"k": "own", "marks": [["fill", 8, 140, 44, 44, "b"], ["fill", 52, 184, 44, 44, "b"], ["fill", 96, 228, 44, 44, "b"], ["fill", 140, 140, 44, 44, "b"], ["fill", 228, 184, 44, 44, "b"]], "crop": [-34.0, -4.0, 392.0, 288.0]}]
+ },
+ "warm-2": {
+  "goal": "We find: 25 minutes after 3:40.",
+  "steps": [
+   "Start at 3:40.",
+   "Count on 20 minutes to 4:00.",
+   "5 minutes are left. Count on 5 more.",
+   "So 25 minutes after 3:40 is 4:05."
+  ],
+  "why": "25 is 20 and 5. First go to the new hour.",
+  "say": [
+   "20 minutes to 4:00.",
+   "5 more minutes.",
+   "Now it is 4:05."
+  ],
+  "answer": "25 minutes after 3:40 is 4:05."
+ },
+ "pre-2": {
+  "goal": "We find: the name of a shape with 4 equal sides and 4 right angles.",
+  "steps": [
+   "A shape with 4 sides and 4 right angles is a rectangle.",
+   "When its 4 sides are all equal, it has a special name.",
+   "So the shape is a square."
+  ],
+  "why": "A square has 4 equal sides and 4 right angles.",
+  "say": [
+   "4 equal sides.",
+   "4 right angles.",
+   "It is a square."
+  ],
+  "answer": "The shape is a square.",
+  "keep": [1, 0, {"k": "gk", "p": [["sh", "square", {"n": 1, "lab": "4 equal sides, 4 right angles", "z": 170}], ["eq", "{b:square}", 36]]}]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Ali right about the reflection?",
+  "steps": [
+   "The vertex is 2 squares from the mirror line.",
+   "A reflection is the same distance from the line, on the other side.",
+   "The reflection is 2 squares from the line, not 4.",
+   "So circle False. The reflection is 2 squares from the line."
+  ],
+  "why": "Fold on the line: the vertex and its reflection meet.",
+  "say": [
+   "Same distance, other side.",
+   "2 squares and 2 squares.",
+   "Ali is not right."
+  ],
+  "answer": "False. The reflection is 2 squares from the line.",
+  "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {}]]}, 0, 1, 2, {"k": "gk", "p": [["grid", 10, 4, {"m": 5, "d": [[3, 2], [7, 2]], "a": [[3, 2, 5, 2], [5, 2, 7, 2]]}], ["row", ["t", "2 squares", "b", 24], ["t", "2 squares", "b", 24], {"gap": 60}], ["opt", ["True", "False"], {}]]}]
+ },
+ "wedo-2": {
+  "goal": "We decide: did Talal reflect the pattern?",
+  "steps": [
+   "Top row: 1 empty square to the line on both sides.",
+   "Next row: 2 empty squares on the left, but 1 on the right.",
+   "The distances are not the same. This is not a reflection.",
+   "So circle False. Talal slid the pattern."
+  ],
+  "why": "In a reflection, each square and its partner are the same distance from the line.",
+  "say": [
+   "Count to the line on each side.",
+   "2 squares and 1 square.",
+   "Talal slid the pattern."
+  ],
+  "answer": "False. Talal slid the pattern: the squares are not the same distance from the line on both sides.",
+  "pic": {
+   "fp": "16mjx9p",
+   "make": [
+    ["Copy Talal's blue squares on the left. Put a tile on each one.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [1, 2, "b"]], "m": 4}]]}],
+    ["Put a mirror on the line. The orange tiles show what you see in the mirror.", {"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [1, 2, "b"], [5, 1, "o"], [6, 1, "o"], [6, 2, "o"]], "m": 4}]]}],
+    ["Look at the right side of Talal's pattern. Is it the same as the mirror picture?", [{"k": "own", "marks": [["ring", 226, 50, 92, 92]], "h": 150}, {"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [1, 2, "b"], [5, 1, "o"], [6, 1, "o"], [6, 2, "o"]], "m": 4}]]}]]
+   ],
+   "see": [
+    ["Look at Talal's pattern. The red dashed line is the mirror line.", {"k": "own"}],
+    ["Look at the top blue squares. Count the empty squares to the line on each side.", {"k": "own", "marks": [["t", 162, 74, "1", "r", 24], ["t", 206, 74, "1", "r", 24]]}],
+    ["Look at the next row. Count the empty squares to the line on each side again.", {"k": "own", "marks": [["t", 162, 118, "1", "r", 24], ["t", 118, 118, "2", "r", 24], ["t", 206, 118, "1", "r", 24], ["ring", 5, 93, 358, 50]]}],
+    ["Look at this other shape. See how a flip and a slide look different.", [{"k": "gk", "p": [["grid", 9, 3, {"f": [[1, 0, "g"], [1, 1, "g"], [1, 2, "g"], [2, 2, "g"], [7, 0, "g"], [7, 1, "g"], [7, 2, "g"], [6, 2, "g"]], "m": 4.5}]]}, {"k": "gk", "p": [["grid", 9, 3, {"f": [[1, 0, "p"], [1, 1, "p"], [1, 2, "p"], [2, 2, "p"], [6, 0, "p"], [6, 1, "p"], [6, 2, "p"], [7, 2, "p"]], "a": [[3.2, 1.5, 5.8, 1.5]]}]]}]],
+    ["So circle True or False. Then circle flipped or slid.", [{"k": "own"}, {"k": "cards", "items": ["True", "False", "flipped", "slid"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the 4 partner squares on the other side of the diagonal line.",
+  "steps": [
+   "Row 2, first square: 2 across to the line, then 2 down. Shade it.",
+   "Row 1: 2 across, then 2 down.",
+   "Row 2, last square: 4 across, then 4 down.",
+   "Row 4: 1 across, then 1 down.",
+   "So shade 4 squares: column 1 row 3, column 2 row 4, column 2 row 6 and column 4 row 5."
+  ],
+  "why": "Each square and its partner are the same distance from the mirror line.",
+  "say": [
+   "Count across to the line.",
+   "Count the same number down.",
+   "Shade the partner square."
+  ],
+  "answer": "Shade 4 squares: column 1 row 3, column 2 row 4, column 2 row 6 and column 4 row 5.",
+  "pic": {
+   "fp": "qlq6xu",
+   "make": [
+    ["Put a counter on each blue square.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"]]}],
+    ["Fold the paper on the diagonal line. The top part comes down on the bottom part.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"], ["arrow", 206, 74, 74, 206, "r"]]}],
+    ["Push a pencil through the paper at this counter. Open the paper. Find the hole.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"], ["dot", 74, 162, "r"], ["ring", 142, 54, 40, 40]]}],
+    ["Do this for the other 3 counters. Mark each hole.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"], ["dot", 74, 162, "r"]]}]
+   ],
+   "see": [
+    ["Look at the grid. The mirror line goes from corner to corner.", {"k": "own"}],
+    ["Start at this square. Go 2 squares across to the line. Then go 2 squares down.", {"k": "own", "marks": [["ring", 142, 54, 40, 40], ["arrow", 162, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 156, "r"]]}],
+    ["Shade the square where you stop. This is the partner square.", {"k": "own", "marks": [["ring", 142, 54, 40, 40], ["fill", 52, 140, 44, 44, "o"], ["arrow", 162, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 156, "r"]]}],
+    ["Do the top square. Go 2 across to the line. How many squares do you go down?", {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["ring", 98, 10, 40, 40], ["arrow", 118, 30, 34, 30, "r"], ["t", 30, 82, "?", "r", 24]]}],
+    ["So do the same for each blue square. Shade 4 partner squares in all.", {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 142, 54, 40, 40], ["arrow", 162, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 148, "r"], ["t", 74, 165, "?", "r", 24]]},
+    {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["ring", 98, 10, 40, 40], ["arrow", 118, 30, 34, 30, "r"], ["arrow", 30, 34, 30, 104, "r"], ["t", 30, 121, "?", "r", 24]]},
+    {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["fill", 8, 96, 44, 44, "o"], ["ring", 230, 54, 40, 40], ["arrow", 250, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 236, "r"], ["t", 74, 253, "?", "r", 24]]},
+    {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["fill", 8, 96, 44, 44, "o"], ["fill", 52, 228, 44, 44, "o"], ["ring", 186, 142, 40, 40], ["arrow", 206, 162, 166, 162, "r"], ["arrow", 162, 166, 162, 186, "r"], ["t", 162, 209, "?", "r", 24]]},
+    {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["fill", 8, 96, 44, 44, "o"], ["fill", 52, 228, 44, 44, "o"], ["fill", 140, 184, 44, 44, "o"]]}
+   ]
+  },
+  "note": "Count columns from the left and rows from the top, starting at 1."
+ },
+ "youdo-4": {
+  "goal": "We find: the name of the whole shape.",
+  "steps": [
+   "2 corners are on the line. They stay.",
+   "2 corners are above the line. Draw 2 partners below the line.",
+   "Count the corners: 2 + 2 + 2.",
+   "So 2 + 2 + 2 = 6. A shape with 6 corners is a hexagon. Circle b)."
+  ],
+  "why": "The mirror line makes a partner for each corner that is not on the line.",
+  "say": [
+   "2 corners are on the line.",
+   "2 are above and 2 are below.",
+   "6 corners make a hexagon."
+  ],
+  "answer": "b) hexagon: the whole shape has 6 corners.",
+  "pic": {
+   "fp": "1frnoye",
+   "make": [
+    ["Put a counter on each corner of the shape.", {"k": "own", "marks": [["dot", 52, 140, "o"], ["dot", 96, 52, "o"], ["dot", 228, 52, "o"], ["dot", 272, 140, "o"]]}],
+    ["2 counters are on the mirror line. They stay. Count from each top counter to the line.", {"k": "own", "marks": [["dot", 52, 140, "o"], ["dot", 96, 52, "o"], ["dot", 228, 52, "o"], ["dot", 272, 140, "o"], ["arrow", 96, 60, 96, 134, "r"], ["arrow", 228, 60, 228, 134, "r"], ["t", 112, 96, "2", "r", 24], ["t", 212, 96, "2", "r", 24]]}],
+    ["Put a partner counter 2 squares below the line. Do the same for the other top counter.", {"k": "own", "marks": [["dot", 52, 140, "o"], ["dot", 96, 52, "o"], ["dot", 228, 52, "o"], ["dot", 272, 140, "o"], ["dot", 96, 228, "r"], ["arrow", 96, 146, 96, 220, "r"], ["t", 112, 184, "2", "r", 24], ["t", 228, 228, "?", "r", 24]]}]
+   ],
+   "see": [
+    ["Look at half of the shape. The red dashed line is the mirror line.", {"k": "own"}],
+    ["Each top corner is 2 squares above the line.", {"k": "own", "marks": [["arrow", 96, 60, 96, 134, "r"], ["arrow", 228, 60, 228, 134, "r"], ["t", 112, 96, "2", "r", 24], ["t", 212, 96, "2", "r", 24]]}],
+    ["Draw a dot 2 squares below the line. Where is the other dot?", {"k": "own", "marks": [["arrow", 96, 60, 96, 134, "r"], ["arrow", 228, 60, 228, 134, "r"], ["t", 112, 96, "2", "r", 24], ["t", 212, 96, "2", "r", 24], ["dot", 96, 228, "r"], ["arrow", 96, 146, 96, 220, "r"], ["t", 112, 184, "2", "r", 24], ["t", 228, 228, "?", "r", 24]]}],
+    ["Look at the names. The name tells how many corners a shape has.", [{"k": "own", "h": 160}, {"k": "tab", "head": ["Name", "pentagon", "hexagon", "octagon", "rhombus"], "rows": [["Corners", "5", "6", "8", "4"]], "first": true}]],
+    ["So join the dots. Count the corners of the whole shape. Circle its name.", [{"k": "own", "marks": [["dot", 96, 228, "r"], ["t", 228, 228, "?", "r", 24]], "h": 220}, {"k": "cards", "items": ["a) pentagon", "b) hexagon", "c) octagon", "d) rhombus"], "w": 2}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 34, 122, 36, 36], ["ring", 254, 122, 36, 36]]},
+    {"k": "own", "marks": [["arrow", 96, 60, 96, 134, "r"], ["arrow", 228, 60, 228, 134, "r"], ["t", 112, 96, "2", "r", 24], ["t", 212, 96, "2", "r", 24], ["dot", 96, 228, "r"], ["arrow", 96, 146, 96, 220, "r"], ["t", 112, 184, "2", "r", 24], ["dot", 228, 228, "r"], ["arrow", 228, 146, 228, 220, "r"], ["t", 212, 184, "2", "r", 24]]},
+    [{"k": "own", "marks": [["ring", 34, 122, 36, 36], ["ring", 254, 122, 36, 36], ["dot", 96, 228, "r"], ["dot", 228, 228, "r"]], "h": 250}, {"k": "eq", "rows": ["2 + 2 + 2 = ?"]}],
+    [{"k": "own", "marks": [["line", 52, 140, 96, 228, "r"], ["line", 96, 228, 228, 228, "r"], ["line", 228, 228, 272, 140, "r"], ["dot", 96, 228, "r"], ["dot", 228, 228, "r"], ["t", 96, 30, "1", "b", 26], ["t", 228, 30, "2", "b", 26], ["t", 296, 122, "3", "b", 26], ["t", 228, 254, "4", "b", 26], ["t", 96, 254, "5", "b", 26], ["t", 28, 122, "6", "b", 26]], "h": 250}, {"k": "cards", "items": ["a) pentagon", "b) hexagon", "c) octagon", "d) rhombus"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which patterns are reflected correctly?",
+  "steps": [
+   "A: top row 1 and 1. Next row 0 and 0. The sides match.",
+   "B: top row 1 and 1. Next row 0 and 2. The sides do not match.",
+   "C: middle row 1 and 1. Bottom row 2 and 2. The sides match.",
+   "So circle A and C. B is slid, not reflected."
+  ],
+  "why": "In a reflection, both sides have the same number of empty squares to the line.",
+  "say": [
+   "Count to the line.",
+   "The 2 sides must match.",
+   "A and C match."
+  ],
+  "answer": "A and C are reflected correctly. B is slid, not reflected.",
+  "pic": {
+   "fp": "ik8fg",
+   "make": [
+    ["Copy the left side of A with tiles. Put a mirror on the line. Compare with card A.", [{"k": "own", "crop": [-2, -2, 244, 204], "h": 150}, {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 0, "b"], [2, 1, "b"], [4, 0, "o"], [3, 1, "o"]], "m": 3}]]}]],
+    ["Now copy the left side of B. The orange tiles show the mirror picture. Compare.", [{"k": "own", "crop": [270, -2, 244, 204], "h": 150}, {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 0, "b"], [2, 1, "b"], [4, 0, "o"], [3, 1, "o"]], "m": 3}]]}]],
+    ["Now copy the left side of C. Compare the mirror picture with card C.", [{"k": "own", "crop": [542, -2, 244, 204], "h": 150}, {"k": "gk", "p": [["grid", 6, 3, {"f": [[1, 1, "b"], [0, 2, "b"], [4, 1, "o"], [5, 2, "o"]], "m": 3}]]}]]
+   ],
+   "see": [
+    ["Look at the 3 patterns. The red dashed line is the mirror line.", {"k": "own"}],
+    ["Look at A. Count the empty squares to the line in the top row. The next row has none.", {"k": "own", "marks": [["t", 102, 30, "1", "r", 22], ["t", 138, 30, "1", "r", 22]], "crop": [-2, -2, 244, 204], "h": 260}],
+    ["Look at B. Check the top row. Then check the next row.", {"k": "own", "marks": [["t", 374, 30, "1", "r", 22], ["t", 410, 30, "1", "r", 22], ["t", 410, 66, "1", "r", 22], ["t", 446, 66, "2", "r", 22]], "crop": [270, -2, 244, 204], "h": 260}],
+    ["Look at C. Check each row in the same way.", {"k": "own", "marks": [["t", 646, 66, "1", "r", 22], ["t", 682, 66, "1", "r", 22], ["t", 646, 102, "1", "r", 22], ["t", 610, 102, "2", "r", 22], ["t", 682, 102, "1", "r", 22], ["t", 718, 102, "2", "r", 22]], "crop": [542, -2, 244, 204], "h": 260}],
+    ["So circle each pattern where the 2 sides match in every row.", [{"k": "own"}, {"k": "cards", "items": ["A", "B", "C"]}]]
+   ]
+  }
  }
 }

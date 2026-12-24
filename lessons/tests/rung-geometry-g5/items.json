@@ -29,26 +29,6 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G5_The_first_quadrant",
-     "title": "The first quadrant",
-     "week": "W00",
-     "codes": [
-      "5.G.A.1",
-      "5.G.A.2"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Measure_and_classify_angles",
-     "title": "Measure and classify angles",
-     "week": "W00",
-     "codes": [
-      "4.MD.C.5",
-      "4.MD.C.6"
-     ],
-     "tested": true
-    },
-    {
      "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
      "title": "Classify two-dimensional figures in a hierarchy",
      "week": "W00",
@@ -57,143 +37,120 @@
       "5.G.B.4"
      ],
      "tested": true
+    },
+    {
+     "id": "G3_Describe_position_using_coordinates",
+     "title": "Describe position using coordinates",
+     "week": "W00",
+     "codes": [
+      "5.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_The_first_quadrant",
+     "title": "The first quadrant",
+     "week": "W00",
+     "codes": [
+      "5.G.A.1",
+      "5.G.A.2"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 22,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G5 Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_The_first_quadrant as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step pre 3",
-      "rule": "ccss",
-      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step pre 3",
-      "rule": "ccss",
-      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step pre 4",
-      "rule": "ccss",
-      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step pre 4",
-      "rule": "ccss",
-      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_The_first_quadrant as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step post 3",
-      "rule": "ccss",
-      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step post 3",
-      "rule": "ccss",
-      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step post 4",
-      "rule": "ccss",
-      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step post 4",
-      "rule": "ccss",
-      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_The_first_quadrant as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step postb 3",
-      "rule": "ccss",
-      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step postb 3",
-      "rule": "ccss",
-      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step postb 4",
-      "rule": "ccss",
-      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step postb 4",
-      "rule": "ccss",
-      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G5 Step postb 5",
+      "where": "RUNG.geometry.G5 Step pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G5 Step postb 6",
-      "rule": "ccss",
-      "msg": "4.G.A.2 is below G5 (the lesson has no G5 code)"
+      "where": "RUNG.geometry.G5 Step pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 9 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step pre 3",
+      "rule": "alignment",
+      "msg": "G3_Describe_position_using_coordinates is a G3 lesson, not G5 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step pre 4",
+      "rule": "alignment",
+      "msg": "G3_Describe_position_using_coordinates is a G3 lesson, not G5 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_The_first_quadrant as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step post 3",
+      "rule": "alignment",
+      "msg": "G3_Describe_position_using_coordinates is a G3 lesson, not G5 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step post 4",
+      "rule": "alignment",
+      "msg": "G3_Describe_position_using_coordinates is a G3 lesson, not G5 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_The_first_quadrant as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step postb 3",
+      "rule": "alignment",
+      "msg": "G3_Describe_position_using_coordinates is a G3 lesson, not G5 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G5 Step postb 4",
+      "rule": "alignment",
+      "msg": "G3_Describe_position_using_coordinates is a G3 lesson, not G5 (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G5 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_The_first_quadrant as the lesson has it"
      }
     ]
    },
@@ -208,6 +165,187 @@
       {
        "id": "RUNG_geometry_G5-rung-pre-1",
        "n": 1,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
+       "prompt": "Circle. A square is a rhombus because it has ___.",
+       "form_prompt": "Circle. A square is a rhombus because it has ___.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "4 right angles",
+        "4 equal sides"
+       ],
+       "answer": "4 equal sides",
+       "accept": [
+        "4 equal sides"
+       ],
+       "paper_answer": "4 equal sides",
+       "answer_full": "4 equal sides",
+       "points": 1,
+       "help": "Say: \"Circle. A square is a rhombus because it has ___.\" Point to the picture. Read the choices: \"4 right angles\", \"4 equal sides\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle. A square is a rhombus because it has ___.\" Point to the picture. Read the choices: \"4 right angles\", \"4 equal sides\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 right angles 4 equal sides",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
+       "prompt": "I have 4 equal sides. I have no right angles. Circle my best name.",
+       "form_prompt": "I have 4 equal sides. I have no right angles. Circle my best name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "rectangle",
+        "square",
+        "rhombus",
+        "parallelogram"
+       ],
+       "answer": "rhombus",
+       "accept": [
+        "rhombus"
+       ],
+       "paper_answer": "rhombus",
+       "answer_full": "rhombus (a parallelogram too, but rhombus is the best name)",
+       "points": 1,
+       "help": "Say: \"I have 4 equal sides. I have no right angles. Circle my best name.\" Read the choices: \"rectangle\", \"square\", \"rhombus\", \"parallelogram\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"I have 4 equal sides. I have no right angles. Circle my best name.\" Read the choices: \"rectangle\", \"square\", \"rhombus\", \"parallelogram\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "rectangle square rhombus parallelogram",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W00",
+        "problem": "You Do 9",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Circle the right word. In (7, 3) the first number is the …",
+       "form_prompt": "Circle the right word. In (7, 3) the first number is the …",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "x-coordinate",
+        "y-coordinate"
+       ],
+       "answer": "x-coordinate",
+       "accept": [
+        "x-coordinate"
+       ],
+       "paper_answer": "x-coordinate",
+       "answer_full": "x-coordinate (7 across)",
+       "points": 1,
+       "help": "Say: \"Circle the right word. In (7, 3) the first number is the …\" Point to the picture. Read the choices: \"x-coordinate\", \"y-coordinate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the right word. In (7, 3) the first number is the …\" Point to the picture. Read the choices: \"x-coordinate\", \"y-coordinate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "x-coordinate y-coordinate",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Describe_position_using_coordinates",
+        "title": "Describe position using coordinates",
+        "url": "/lessons/g3-describe-position-using-coordinates/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "7"
+       },
+       "skill": 2,
+       "step": "g3-describe-position-using-coordinates"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Write the coordinates of G and H.",
+       "form_prompt": "Write the coordinates of G and H.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 7); (6, 0)",
+       "accept": [
+        "(0, 7); (6, 0)",
+        "(0, 7), (6, 0)"
+       ],
+       "paper_answer": "(0, 7); (6, 0)",
+       "answer_full": "G (0, 7), H (6, 0)",
+       "points": 1,
+       "help": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Describe_position_using_coordinates",
+        "title": "Describe position using coordinates",
+        "url": "/lessons/g3-describe-position-using-coordinates/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "hstack"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "5": "7",
+        "6": "8"
+       },
+       "skill": 2,
+       "step": "g3-describe-position-using-coordinates"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-pre-5",
+       "n": 5,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -236,7 +374,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-1.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -250,140 +388,63 @@
         "2": "3",
         "5": "7"
        },
-       "skill": 1,
+       "skill": 3,
        "step": "g5-the-first-quadrant"
       },
       {
-       "id": "RUNG_geometry_G5-rung-pre-2",
-       "n": 2,
+       "id": "RUNG_geometry_G5-rung-pre-6",
+       "n": 6,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
        ],
        "review": false,
        "ccss_label": "5.G.A.1 · 5.G.A.2",
-       "prompt": "Write the coordinates of A and B.",
-       "form_prompt": "Write the coordinates of A and B. A ( (a) ___ , (b) ___ ) B ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
+       "prompt": "These points are on an axis. Write their coordinates.",
+       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "(4, 7); (8, 2)",
+       "answer": "(0, 7); (5, 0)",
        "accept": [
-        "(4, 7); (8, 2)",
-        "(4, 7), (8, 2)"
+        "(0, 7); (5, 0)",
+        "(0, 7), (5, 0)"
        ],
-       "paper_answer": "(4, 7); (8, 2)",
-       "answer_full": "A (4, 7); B (8, 2)",
+       "paper_answer": "(0, 7); (5, 0)",
+       "answer_full": "D (0, 7); E (5, 0)",
        "points": 1,
-       "help": "Say: \"Write the coordinates of A and B.\" Point to the picture. Read the answer line: \"A ( blank , blank ) B ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of A and B.\" Point to the picture. Read the answer line: \"A ( blank , blank ) B ( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A ( ___ , ___ ) B ( ___ , ___ )",
+       "answer_line": "D ( ___ , ___ ) E ( ___ , ___ )",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "RG"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 3,
        "step": "g5-the-first-quadrant"
-      },
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-geometry-g5/rung-post.pdf",
+     "key": "rung-geometry-g5/rung-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
       {
-       "id": "RUNG_geometry_G5-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": true,
-       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. ___ °",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "50",
-       "accept": [
-        "50"
-       ],
-       "paper_answer": "50",
-       "answer_full": "50",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G5_Measure_and_classify_angles",
-        "title": "Measure and classify angles",
-        "url": "/lessons/g5-measure-and-classify-angles/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "big_pic"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "60": "50"
-       },
-       "skill": 2,
-       "step": "g5-measure-and-classify-angles"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": true,
-       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. ___ °",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "130",
-       "accept": [
-        "130"
-       ],
-       "paper_answer": "130",
-       "answer_full": "130",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-4.png",
-       "source_lesson": {
-        "id": "G5_Measure_and_classify_angles",
-        "title": "Measure and classify angles",
-        "url": "/lessons/g5-measure-and-classify-angles/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "big_pic"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "150": "130"
-       },
-       "skill": 2,
-       "step": "g5-measure-and-classify-angles"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-pre-5",
-       "n": 5,
+       "id": "RUNG_geometry_G5-rung-post-1",
+       "n": 1,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -411,7 +472,7 @@
        "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -425,12 +486,12 @@
        "mistakes": {
         "False": "thinks the right angles stop a square being a rhombus"
        },
-       "skill": 3,
+       "skill": 1,
        "step": "g5-classify-two-dimensional-figures-in-a-hierarchy"
       },
       {
-       "id": "RUNG_geometry_G5-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_geometry_G5-rung-post-2",
+       "n": 2,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -458,7 +519,7 @@
        "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-6.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-2.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -472,21 +533,103 @@
        "mistakes": {
         "False": "thinks a rhombus is not a parallelogram because its sides slant"
        },
-       "skill": 3,
+       "skill": 1,
        "step": "g5-classify-two-dimensional-figures-in-a-hierarchy"
-      }
-     ]
-    },
-    "post": {
-     "name": "After · Form A",
-     "paper": "rung-geometry-g5/rung-post.pdf",
-     "key": "rung-geometry-g5/rung-post-key.pdf",
-     "pages": 2,
-     "minutes": 6,
-     "items": [
+      },
       {
-       "id": "RUNG_geometry_G5-rung-post-1",
-       "n": 1,
+       "id": "RUNG_geometry_G5-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Circle the right word. In (4, 3) the first number is the …",
+       "form_prompt": "Circle the right word. In (4, 3) the first number is the …",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "x-coordinate",
+        "y-coordinate"
+       ],
+       "answer": "x-coordinate",
+       "accept": [
+        "x-coordinate"
+       ],
+       "paper_answer": "x-coordinate",
+       "answer_full": "x-coordinate (4 across)",
+       "points": 1,
+       "help": "Say: \"Circle the right word. In (4, 3) the first number is the …\" Point to the picture. Read the choices: \"x-coordinate\", \"y-coordinate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the right word. In (4, 3) the first number is the …\" Point to the picture. Read the choices: \"x-coordinate\", \"y-coordinate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "x-coordinate y-coordinate",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-3.png",
+       "source_lesson": {
+        "id": "G3_Describe_position_using_coordinates",
+        "title": "Describe position using coordinates",
+        "url": "/lessons/g3-describe-position-using-coordinates/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "4"
+       },
+       "skill": 2,
+       "step": "g3-describe-position-using-coordinates"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Write the coordinates of G and H.",
+       "form_prompt": "Write the coordinates of G and H.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 3); (2, 0)",
+       "accept": [
+        "(0, 3); (2, 0)",
+        "(0, 3), (2, 0)"
+       ],
+       "paper_answer": "(0, 3); (2, 0)",
+       "answer_full": "G (0, 3), H (2, 0)",
+       "points": 1,
+       "help": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-4.png",
+       "source_lesson": {
+        "id": "G3_Describe_position_using_coordinates",
+        "title": "Describe position using coordinates",
+        "url": "/lessons/g3-describe-position-using-coordinates/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "hstack"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "5": "3",
+        "6": "4"
+       },
+       "skill": 2,
+       "step": "g3-describe-position-using-coordinates"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-post-5",
+       "n": 5,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -515,7 +658,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-1.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -529,139 +672,63 @@
         "2": "3",
         "5": "6"
        },
-       "skill": 1,
+       "skill": 3,
        "step": "g5-the-first-quadrant"
       },
       {
-       "id": "RUNG_geometry_G5-rung-post-2",
-       "n": 2,
+       "id": "RUNG_geometry_G5-rung-post-6",
+       "n": 6,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
        ],
        "review": false,
        "ccss_label": "5.G.A.1 · 5.G.A.2",
-       "prompt": "Plot and label P (3, 8), Q (6, 2) and R (5, 5).",
-       "form_prompt": "Plot and label P (3, 8), Q (6, 2) and R (5, 5). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write the coordinates of A and B.",
+       "form_prompt": "Write the coordinates of A and B. A ( (a) ___ , (b) ___ ) B ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "(4, 7); (8, 2)",
        "accept": [
-        "1"
+        "(4, 7); (8, 2)",
+        "(4, 7), (8, 2)"
        ],
-       "paper_answer": "P: across 3, up 8",
-       "answer_full": "P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5.",
+       "paper_answer": "(4, 7); (8, 2)",
+       "answer_full": "A (4, 7); B (8, 2)",
        "points": 1,
-       "help": "Say: \"Plot and label P (3, 8), Q (6, 2) and R (5, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot and label P (3, 8), Q (6, 2) and R (5, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the coordinates of A and B.\" Point to the picture. Read the answer line: \"A ( blank , blank ) B ( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of A and B.\" Point to the picture. Read the answer line: \"A ( blank , blank ) B ( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
+       "answer_line": "A ( ___ , ___ ) B ( ___ , ___ )",
+       "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-6.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "RG"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 3,
        "step": "g5-the-first-quadrant"
-      },
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-geometry-g5/rung-postb.pdf",
+     "key": "rung-geometry-g5/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
       {
-       "id": "RUNG_geometry_G5-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": true,
-       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. ___ °",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "30",
-       "accept": [
-        "30"
-       ],
-       "paper_answer": "30",
-       "answer_full": "30",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-3.png",
-       "source_lesson": {
-        "id": "G5_Measure_and_classify_angles",
-        "title": "Measure and classify angles",
-        "url": "/lessons/g5-measure-and-classify-angles/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "big_pic"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "60": "30"
-       },
-       "skill": 2,
-       "step": "g5-measure-and-classify-angles"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": true,
-       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. ___ °",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "120",
-       "accept": [
-        "120"
-       ],
-       "paper_answer": "120",
-       "answer_full": "120",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-4.png",
-       "source_lesson": {
-        "id": "G5_Measure_and_classify_angles",
-        "title": "Measure and classify angles",
-        "url": "/lessons/g5-measure-and-classify-angles/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "big_pic"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "150": "120"
-       },
-       "skill": 2,
-       "step": "g5-measure-and-classify-angles"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-post-5",
-       "n": 5,
+       "id": "RUNG_geometry_G5-rung-postb-1",
+       "n": 1,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -676,10 +743,10 @@
         "True",
         "False"
        ],
-       "answer": "False: a parallelogram does not always have right angles",
+       "answer": "False",
        "accept": [
-        "False: a parallelogram does not always have right angles",
-        "false: a parallelogram does not always have right angles"
+        "False",
+        "false"
        ],
        "paper_answer": "False: a parallelogram does not always have right angles",
        "answer_full": "False: a parallelogram does not always have right angles.",
@@ -690,7 +757,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-1.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -701,12 +768,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 1,
        "step": "g5-classify-two-dimensional-figures-in-a-hierarchy"
       },
       {
-       "id": "RUNG_geometry_G5-rung-post-6",
-       "n": 6,
+       "id": "RUNG_geometry_G5-rung-postb-2",
+       "n": 2,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -724,10 +791,11 @@
         "D",
         "E"
        ],
-       "answer": "A, C and E",
+       "answer": "A; C; E",
        "accept": [
-        "A, C and E",
-        "a, c and e"
+        "A",
+        "C",
+        "E"
        ],
        "paper_answer": "A, C and E",
        "answer_full": "A, C and E (square, rhombus, rectangle)",
@@ -738,7 +806,7 @@
        "answer_line": "A B C D E",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-2.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -749,21 +817,104 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-classify-two-dimensional-figures-in-a-hierarchy"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-geometry-g5/rung-postb.pdf",
-     "key": "rung-geometry-g5/rung-postb-key.pdf",
-     "pages": 2,
-     "minutes": 6,
-     "items": [
+       "skill": 1,
+       "step": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+       "multi": true
+      },
       {
-       "id": "RUNG_geometry_G5-rung-postb-1",
-       "n": 1,
+       "id": "RUNG_geometry_G5-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Circle the right word. In (6, 3) the first number is the …",
+       "form_prompt": "Circle the right word. In (6, 3) the first number is the …",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "x-coordinate",
+        "y-coordinate"
+       ],
+       "answer": "x-coordinate",
+       "accept": [
+        "x-coordinate"
+       ],
+       "paper_answer": "x-coordinate",
+       "answer_full": "x-coordinate (6 across)",
+       "points": 1,
+       "help": "Say: \"Circle the right word. In (6, 3) the first number is the …\" Point to the picture. Read the choices: \"x-coordinate\", \"y-coordinate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the right word. In (6, 3) the first number is the …\" Point to the picture. Read the choices: \"x-coordinate\", \"y-coordinate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "x-coordinate y-coordinate",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G3_Describe_position_using_coordinates",
+        "title": "Describe position using coordinates",
+        "url": "/lessons/g3-describe-position-using-coordinates/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "6"
+       },
+       "skill": 2,
+       "step": "g3-describe-position-using-coordinates"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Write the coordinates of G and H.",
+       "form_prompt": "Write the coordinates of G and H.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 6); (5, 0)",
+       "accept": [
+        "(0, 6); (5, 0)",
+        "(0, 6), (5, 0)"
+       ],
+       "paper_answer": "(0, 6); (5, 0)",
+       "answer_full": "G (0, 6), H (5, 0)",
+       "points": 1,
+       "help": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G3_Describe_position_using_coordinates",
+        "title": "Describe position using coordinates",
+        "url": "/lessons/g3-describe-position-using-coordinates/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "hstack"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "5": "6",
+        "6": "7"
+       },
+       "skill": 2,
+       "step": "g3-describe-position-using-coordinates"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-postb-5",
+       "n": 5,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -792,7 +943,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-1.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-5.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -806,220 +957,49 @@
         "2": "4",
         "5": "6"
        },
-       "skill": 1,
+       "skill": 3,
        "step": "g5-the-first-quadrant"
       },
       {
-       "id": "RUNG_geometry_G5-rung-postb-2",
-       "n": 2,
+       "id": "RUNG_geometry_G5-rung-postb-6",
+       "n": 6,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
        ],
        "review": false,
        "ccss_label": "5.G.A.1 · 5.G.A.2",
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "(0, 7); (5, 0)",
-       "accept": [
-        "(0, 7); (5, 0)",
-        "(0, 7), (5, 0)"
-       ],
-       "paper_answer": "(0, 7); (5, 0)",
-       "answer_full": "D (0, 7); E (5, 0)",
-       "points": 1,
-       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "D ( ___ , ___ ) E ( ___ , ___ )",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-2.png",
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-the-first-quadrant"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": true,
-       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. ___ °",
-       "form": "as on paper",
+       "prompt": "Plot and label P (3, 8), Q (6, 2) and R (5, 5).",
+       "form_prompt": "Plot and label P (3, 8), Q (6, 2) and R (5, 5). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "70",
+       "answer": "1",
        "accept": [
-        "70"
+        "1"
        ],
-       "paper_answer": "70",
-       "answer_full": "70",
+       "paper_answer": "P: across 3, up 8",
+       "answer_full": "P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5.",
        "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-3.png",
-       "source_lesson": {
-        "id": "G5_Measure_and_classify_angles",
-        "title": "Measure and classify angles",
-        "url": "/lessons/g5-measure-and-classify-angles/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "big_pic"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "60": "70"
-       },
-       "skill": 2,
-       "step": "g5-measure-and-classify-angles"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": true,
-       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. ___ °",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "160",
-       "accept": [
-        "160"
-       ],
-       "paper_answer": "160",
-       "answer_full": "160",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-4.png",
-       "source_lesson": {
-        "id": "G5_Measure_and_classify_angles",
-        "title": "Measure and classify angles",
-        "url": "/lessons/g5-measure-and-classify-angles/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "big_pic"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "150": "160"
-       },
-       "skill": 2,
-       "step": "g5-measure-and-classify-angles"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-postb-5",
-       "n": 5,
-       "ccss": [
-        "5.G.B.3",
-        "5.G.B.4"
-       ],
-       "review": false,
-       "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle. A square is a rhombus because it has ___.",
-       "form_prompt": "Circle. A square is a rhombus because it has ___.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "4 right angles",
-        "4 equal sides"
-       ],
-       "answer": "4 equal sides",
-       "accept": [
-        "4 equal sides"
-       ],
-       "paper_answer": "4 equal sides",
-       "answer_full": "4 equal sides",
-       "points": 1,
-       "help": "Say: \"Circle. A square is a rhombus because it has ___.\" Point to the picture. Read the choices: \"4 right angles\", \"4 equal sides\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle. A square is a rhombus because it has ___.\" Point to the picture. Read the choices: \"4 right angles\", \"4 equal sides\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 right angles 4 equal sides",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-        "title": "Classify two-dimensional figures in a hierarchy",
-        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "quad"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-classify-two-dimensional-figures-in-a-hierarchy"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "4.G.A.2"
-       ],
-       "review": true,
-       "ccss_label": "Review · 4.G.A.2",
-       "prompt": "Count the right angles in the rectangle.",
-       "form_prompt": "Count the right angles in the rectangle.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 right angles",
-       "answer_full": "4 right angles",
-       "points": 1,
-       "help": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Plot and label P (3, 8), Q (6, 2) and R (5, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot and label P (3, 8), Q (6, 2) and R (5, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-6.png",
        "source_lesson": {
-        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-        "title": "Classify two-dimensional figures in a hierarchy",
-        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "quad"
+        "problem": "You Do 2",
+        "helper": "RG"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+       "step": "g5-the-first-quadrant"
       }
      ]
     }
@@ -1037,26 +1017,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g5-the-first-quadrant",
-   "title": "The first quadrant",
-   "ccss": "5.G.A.1, 5.G.A.2",
-   "role": "key skill",
-   "lessons": [
-    "G5_The_first_quadrant"
-   ]
-  },
-  {
-   "skill": 2,
-   "step": "g5-measure-and-classify-angles",
-   "title": "Measure and classify angles",
-   "ccss": "4.MD.C.5, 4.MD.C.6",
-   "role": "core step",
-   "lessons": [
-    "G5_Measure_and_classify_angles"
-   ]
-  },
-  {
-   "skill": 3,
    "step": "g5-classify-two-dimensional-figures-in-a-hierarchy",
    "title": "Classify two-dimensional figures in a hierarchy",
    "ccss": "5.G.B.3, 5.G.B.4",
@@ -1064,16 +1024,28 @@
    "lessons": [
     "G5_Classify_two_dimensional_figures_in_a_hierarchy"
    ]
-  }
- ],
- "not_used": [
+  },
   {
-   "step": "g5-calculate-angles",
+   "skill": 2,
+   "step": "g3-describe-position-using-coordinates",
+   "title": "Describe position using coordinates",
+   "ccss": "5.G.A.1",
    "role": "core step",
-   "why": "only one problem makes an item"
+   "lessons": [
+    "G3_Describe_position_using_coordinates"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "g5-the-first-quadrant",
+   "title": "The first quadrant",
+   "ccss": "5.G.A.1, 5.G.A.2",
+   "role": "key skill",
+   "lessons": [
+    "G5_The_first_quadrant"
+   ]
   }
  ],
- "dropped": {
-  "G5_Calculate_angles You Do 1": "parallel"
- }
+ "not_used": [],
+ "dropped": {}
 }

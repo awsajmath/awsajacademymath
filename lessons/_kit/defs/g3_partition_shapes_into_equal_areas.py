@@ -104,7 +104,7 @@ L = dict(
         dict(stars=3, prompt="The squares are the same size. Amira and Omar each shaded 1/4. Who shaded more?",
              svg=row(lab(sqdiag(s=130, shade={0}), "Amira"), lab(rparts([0.25, 0.5, 0.75], w=130, h=130, vertical=False, shade={0}), "Omar"), gap=50),
              work=choices(["Amira", "Omar", "The same"]), a="The same. Both are 1/4 of the same square."),
-        dict(stars=3, prompt="Split the rectangle into 3 equal parts. Make the parts different shapes.", svg=gshape([rect_cells(2, 6)], s=44, write=True),
+        dict(stars=3, prompt="Split the rectangle into 3 equal parts. Make at least 2 different shapes.", svg=gshape([rect_cells(2, 6)], s=44, write=True),
              a="Each part has 4 squares, e.g. a 2 by 2 square, an L shape and another L shape."),
     ],
     exit=[
@@ -116,7 +116,7 @@ L = dict(
 )
 
 # ---------- Guide D (custom, 3.G.A.2), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.G.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.G.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A shape can be split into parts with equal areas, and each part is a unit fraction of the whole: “The shape is split into ___ equal parts. Each part is """ + U1 + """ of the area.”</p>
@@ -218,7 +218,7 @@ for p, g in zip(L["youdo"], [
         watch="Choosing Amira (the triangle looks bigger). Response: “Each is 1 of 4 equal parts of the same square.”",
         reveals="Equal area does not mean the same shape. Skip if overloaded."),
     _gd(point="★★★ Make equal parts that are different shapes.",
-        steps="1. 12 squares in all. 2. 3 parts: 4 squares each. 3. Draw different shapes. 4. Count to check.",
+        steps="1. 12 squares in all. 2. 3 parts: 4 squares each. 3. Draw at least 2 different shapes. 4. Count to check.",
         tell="“Every part needs 4 squares. The shapes can be different.”", ell="Frame: “Each part has ___ squares.”",
         tier2="Give 3 sets of 4 paper squares to arrange.", watch="Parts of 3 and 5 squares. Response: “Count each part.”",
         reveals="Can design equal areas, not just copy strips."),
@@ -247,7 +247,7 @@ INTROS = {
     "youdo": [("Name the shaded part of the rectangle.", FB(6, 1)), ("Name the shaded part of the circle.", FC(8)),
               ("Find the shapes with equal parts.", [{"k": "shapes2d", "shapes": ["square", "rectangle", "circle", "triangle"]}] + FC(2)),
               ("Count squares to test the parts.", GT(3, 4)), ("Split the rectangle into 4 equal parts.", GT(2, 8)), ("Check Rashid's thirds.", GT(2, 4)),
-              ("Compare Amira's and Omar's shading.", GT(4, 4) + FB(4, 1)), ("Make 3 equal parts with different shapes.", GT(2, 6))],
+              ("Compare Amira's and Omar's shading.", GT(4, 4) + FB(4, 1)), ("Make 3 equal parts with at least 2 different shapes.", GT(2, 6))],
     "exit": [("Name each part of the rectangle.", FB(3, 1)), ("Count squares to test the parts.", GT(3, 3))],
 }
 for sec, lst in INTROS.items():
@@ -284,7 +284,7 @@ _SUP = {
         _SQ([1, 2, 2, 3], False, GT(2, 4)),
     ],
     "wedo": [
-        S(["Take 18 square tiles in a 3 by 6 rectangle.", "Share them into 3 groups: 6 in each.", "Draw lines round each group of 6. Shade 1 group."],
+        S(["Take 18 square tiles in a 3 by 6 rectangle.", "Share them into 3 groups: 6 in each.", "Draw lines around each group of 6. Shade 1 group."],
           ["Draw 2 lines down the rectangle, 2 columns apart.", "Count 6 squares in each part."], "“3 equal parts: each part has 6 squares. 1 part is 1 third.”",
           "Share 18 cubes into 3 cups first.", GT(3, 6)),
         S(["Cover a hexagon pattern block with 6 green triangles.", "Take 1 triangle away: that is 1 sixth."], ["Count the triangles: 6.", "Check they match."],
@@ -299,13 +299,13 @@ _SUP = {
         S(["Use paper copies of the 4 shapes.", "Fold each along its lines: do the parts match?"], ["Trace 1 part and lay it on the other parts."],
           "“Equal parts are the same size.”", "Check one shape at a time.", FC(2)),
         _SQ([4, 4, 4], True, GT(3, 4)),
-        S(["Take 16 square tiles in a 2 by 8 rectangle.", "Share them into 4 groups of 4.", "Draw lines round each group. Shade 1 group."],
+        S(["Take 16 square tiles in a 2 by 8 rectangle.", "Share them into 4 groups of 4.", "Draw lines around each group. Shade 1 group."],
           ["Draw lines every 2 columns.", "Count 4 squares in each part."], "“4 equal parts: 4 squares in each. 1 part is 1 fourth.”", "Share 16 cubes into 4 cups first.", GT(2, 8)),
         _SQ([2, 2, 4], False, GT(2, 4)),
         S(["Cut 2 paper squares the same size.", "Fold one along both diagonals, the other into 4 strips.", "Cut out 1 triangle and 1 strip. Cut and rearrange to compare."],
           ["Both squares are split into 4 equal parts.", "1 part of the same whole is the same area."], "“The same whole and 1 fourth each: the same area.”",
           "Cover each shaded part with the same number of small squares.", GT(4, 4) + FB(4, 1)),
-        S(["Take 12 square tiles in a 2 by 6 rectangle.", "Make 3 groups of 4 tiles.", "Make each group a different shape."],
+        S(["Take 12 square tiles in a 2 by 6 rectangle.", "Make 3 groups of 4 tiles.", "Make at least 2 different shapes."],
           ["Draw a 2 by 2 square.", "Draw 2 L shapes of 4 squares.", "Count 4 in each part."], "“Every part needs 4 squares. The shapes can be different.”",
           "Start with 3 equal strips, then change 2 of them.", GT(2, 6)),
     ],

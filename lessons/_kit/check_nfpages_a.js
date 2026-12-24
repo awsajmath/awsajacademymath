@@ -17,8 +17,9 @@ const TYPES = ['sprint', 'eight', 'ladder20', 'hwhalf'];
 const DIR = path.join(__dirname, '../player/fluency');
 
 /* ---------------------------------------------------------------- the math check */
-const N = s => +String(s).replace(/(\d),(?=\d)/g, '$1');
-const ev = s => { const e = s.replace(/(\d),(?=\d)/g, '$1').replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-').replace(/QR/g, '').trim(); if (!/^[\d.+\-*/ ()]+$/.test(e)) return NaN; return Function('return (' + e + ')')(); };
+const N = s => { const x = String(s).replace(/(\d),(?=\d)/g, '$1').trim(); return /^\d+( \d+)?\/\d+$/.test(x) ? ev(x) : +x; };   // fractions and mixed numbers (Grade 5) too
+// ev reads mixed numbers too (3 1/6, Grade 5)
+const ev = s => { const e = s.replace(/(\d),(?=\d)/g, '$1').replace(/(\d+)\/(\d+)/g, '($1/$2)').replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-').replace(/QR/g, '').trim().replace(/(\d+) \((\d+)\/(\d+)\)/g, '($1+$2/$3)'); if (!/^[\d.+\-*/ ()]+$/.test(e)) return NaN; return Function('return (' + e + ')')(); };
 const near = (a, b) => Math.abs(a - b) < 1e-9;
 const UNIT = { mm: 0.001, cm: 0.01, m: 1, km: 1000, g: 1, kg: 1000, mL: 1, L: 1000, seconds: 1 / 60, second: 1 / 60, minutes: 1, minute: 1, hours: 60, hour: 60, day: 1440, days: 1440, week: 10080, weeks: 10080 };
 function right(f) {   // true, false, or null when this check cannot read the fact
@@ -32,7 +33,7 @@ function right(f) {   // true, false, or null when this check cannot read the fa
   if ((m = /^(?:Half of|½ of) (\S+)$/.exec(t))) return near(N(m[1]) / 2, N(a));
   if ((m = /^(\S+) more than (\S+)$/.exec(t))) return near(N(m[2]) + N(m[1]), N(a));
   if ((m = /^(\S+) less than (\S+)$/.exec(t))) return near(N(m[2]) - N(m[1]), N(a));
-  if ((m = /^Round (\S+) to the nearest (whole number|\S+)$/.exec(t))) { const u = m[2] === 'whole number' ? 1 : N(m[2]); return near(Math.round(N(m[1]) / u) * u, N(a)); }
+  if ((m = /^Round (\S+) to the nearest (whole number|\S+)$/.exec(t))) { const u = { 'whole number': 1, tenth: 0.1, hundredth: 0.01 }[m[2]] || N(m[2]); return near(Math.round(N(m[1]) / u + 1e-6) * u, N(a)); }
   if ((m = /^From (\d+):(\d+) to (\d+):(\d+) is □ minutes$/.exec(t))) return (+m[3] * 60 + +m[4]) - (+m[1] * 60 + +m[2]) === N(a);
   if ((m = /^Pay QR ([\d,.]+) for QR ([\d,.]+?)\.? Change: QR □$/.exec(t))) return near(N(m[1]) - N(m[2]), N(a));
   if ((m = /^(A quarter of an hour|Half an hour|Half a day|[\d.,]+ \w+) = □ (\w+)$/.exec(t))) {
@@ -94,7 +95,7 @@ function measure(arg) {
         const NP = window.AwsajNFPrint, pl = NP.plan(type, picks, opt);
         if (!pl.ok) return { ok: false, why: pl.why };
         const D = NP.doc(type, picks, Object.assign({ key: true, code, fonts: fonts }, opt));
-        return D ? { ok: true, html: D.html, items: D.items, n: D.n, pages: D.pages, pn: pl.n } : { ok: false, why: 'doc null' };
+        return D ? { ok: true, html: D.html, items: D.items, n: D.n, pages: D.pages, pn: pl.n, short: !!pl.short } : { ok: false, why: 'doc null' };
       }, [type, picks, opt, 1000 + s * 37 + picks.length, BASE + 'fonts/']);
       const label = `${g} ${type} [${picks.map(p => p.name).join(' + ').slice(0, 60)}] seed ${s}`;
       if (!res.ok) { stats.notOk[type] = (stats.notOk[type] || 0) + 1; if (!res.why || /—/.test(res.why) || /Grade/.test(res.why)) fail(label, 'bad why', res.why); continue; }
@@ -103,13 +104,15 @@ function measure(arg) {
       if (/—/.test(H)) fail(label, 'em dash');
       if (/Grade|Kindergarten/.test(H)) fail(label, 'grade text');
       if (res.items.length !== (opt.sets || 1)) fail(label, 'sets', res.items.length);
-      const want = { sprint: null, eight: 8, ladder20: 20 }[type];
+      // Tim 20 Dec: no fact more than twice on a sheet, so a pick with few facts makes a short sheet (plan says short)
+      const want = { sprint: null, eight: 8, ladder20: 20 }[type] && (res.short ? res.pn : { eight: 8, ladder20: 20 }[type]);
       res.items.forEach((it, si) => {
         if (want && it.list.length !== want) fail(label, 'count', it.list.length);
-        if (type === 'hwhalf' && ![10, 12].includes(it.list.length)) fail(label, 'hw count', it.list.length);
-        if (type === 'sprint' && (it.list.length !== res.pn || (opt.count !== 'fit' && it.list.length > opt.count) || it.list.length < 20)) fail(label, 'sprint count', it.list.length, opt.count);
+        if (type === 'hwhalf' && (res.short ? it.list.length !== res.pn : ![10, 12].includes(it.list.length))) fail(label, 'hw count', it.list.length);
+        // facts that name the form of the answer ("Decimal: 7/100") are wide: 2 columns, so 16 fill the page
+        if (type === 'sprint' && (it.list.length !== res.pn || (opt.count !== 'fit' && it.list.length > opt.count) || (it.list.length < (it.list.some(f => /^(Decimal|Mixed number): /.test(f.t)) ? 16 : 20) && !res.short))) fail(label, 'sprint count', it.list.length, opt.count);
         it.list.forEach(f => { stats.facts++; const ok = right(f); if (ok === null) stats.mathSkipped++; else { stats.mathChecked++; if (!ok) fail(label, 'wrong answer', f.t, f.a); } });
-        if (si === 1) { const a = res.items[0].list.map(f => f.k || 0), b = it.list.map(f => f.k || 0); if (a.join() !== b.join()) fail(label, 'twin set skills differ'); }
+        if (si === 1) { const a = res.items[0].list.map(f => f.k || 0), b = it.list.map(f => f.k || 0); if (type === 'ladder20') { a.sort(); b.sort(); }   /* a ladder climbs in every set, so only the mix of skills is the same */ if (a.join() !== b.join() && !res.short) fail(label, 'twin set skills differ'); }
       });
       await view.setContent(H, { waitUntil: 'load' });
       await view.evaluate(() => document.fonts.ready);

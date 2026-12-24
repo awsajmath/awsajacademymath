@@ -57,7 +57,7 @@
     if (o.deco === 'tap') front += `<rect x="${x1}" y="${y1 - h * 0.2}" width="${Math.max(14, w * 0.09)}" height="${Math.max(12, h * 0.07)}" rx="3" fill="#9aa5b1" stroke="${st}" stroke-width="3"/>`;
     const wy = y1 - o.lv * h, wy0 = y1 - (o.lv0 == null ? o.lv : o.lv0) * h, an = Math.abs(wy - wy0) > 0.5;
     const A = (att, a, b) => an ? `<animate attributeName="${att}" from="${a}" to="${b}" dur="0.7s" fill="freeze"/>` : '';
-    let g = back + `<path d="${body}Z" fill="${o.lit ? '#fff6d6' : GLASS}"/>`;
+    let g = back + (o.lit ? `<path d="${body}" fill="none" stroke="#f2c14b" stroke-width="${sw + 14}" stroke-linejoin="round"/>` : '') + `<path d="${body}Z" fill="${GLASS}"/>`;
     g += `<clipPath id="${id}"><path d="${body}Z"/></clipPath><g clip-path="url(#${id})">`;
     if (o.lv > 0 || an) g += `<rect x="${x0}" y="${wy}" width="${w}" height="${y1 - wy + 2}" fill="${WATER}">${A('y', wy0, wy)}${A('height', y1 - wy0 + 2, y1 - wy + 2)}</rect>` +
       `<rect x="${x0}" y="${wy - 2}" width="${w}" height="4" fill="${SURF}">${A('y', wy0 - 2, wy - 2)}</rect>`;
@@ -93,7 +93,7 @@
     return { mode: scoops ? 'scoops' : 'pour', C, ask: lc(c.ask), scoop, liquid: isLiquid(scoop), pick: -1, tgt: 0, lit: [], arrow: null };
   }
   const POS = n => n === 2 ? ['left', 'right'] : ['left', 'middle', 'right'];
-  const lab = (s, i) => { const n = s.C[i].name, same = s.C.filter(c => c.name === n).length > 1; return same ? POS(s.C.length)[i] + ' ' + n : n; };
+  const lab = (s, i) => { if (s.C[i].t) return s.C[i].t; const n = s.C[i].name, same = s.C.filter(c => c.name === n).length > 1; return same ? POS(s.C.length)[i] + ' ' + n : n; };
   const allSame = s => s.C.every(c => c.name === s.C[0].name);
   const word = v => v >= 0.97 ? 'full' : v <= 0.03 ? 'empty' : null;
 
@@ -101,7 +101,7 @@
   function layout(s) {
     const n = s.C.length, items = [];
     if (s.mode === 'pour') {
-      const R = s.C.map(c => { const [, , w, h, deco] = shp(c.name); return { w, h, deco }; });
+      const R = s.C.map(c => { const [, , w, h, deco] = shp(c.name); return { w, h: s.even ? 150 : h, deco }; });
       const tot = R.reduce((t, r) => t + r.w * (1 + (EXT[r.deco] || [0, 0])[0] + (EXT[r.deco] || [0, 0])[1]), 0) + 70 * (n - 1);
       const k = Math.min(n === 1 ? 1.6 : 1.5, 680 / tot, 300 / Math.max(...R.map(r => r.h * (r.deco === 'neck' ? 1.4 : r.deco === 'bail' ? 1.3 : 1)))), W = Math.max(460, tot * k + 80);
       let x = (W - tot * k) / 2;
@@ -143,7 +143,7 @@
       C.forEach((c, i) => steps.push({ say: `Fill the ${esc(lab(s0, i))}. Count the ${esc(plw(U))}: ${SP('y', c.holds)}.`, run: S => { S.C[i].n = c.holds; S.lit = [i]; } }));
       const other = hs.filter((_, i) => i !== ai), cmpS = n === 2 ? `${mx} is ${lo ? 'less' : 'more'} than ${other[0]}.` : `${mx} is the ${lo ? 'least' : 'most'}.`;
       steps.push({ say: `${cmpS} The ${SP('a', A)} holds ${most}.` + EQ.end(lo ? `Fewer ${esc(plw(U))} fill the ${esc(A)}.` : `More ${esc(plw(U))} go in the ${esc(A)}.`, hs.map(h => `${B(h)} ${esc(pl(U, h))}.`).join(' ') + ` The ${B(A)} holds ${most}.`), run: S => { S.lit = []; } });
-      return { eq: d => `<span class="eq-op">Which holds ${most}?</span>${EQ.a(A, d)}`, steps, hint: `Tap a container. Then tap the ${U}.`, hidden: true };
+      return { eq: d => `<span class="eq-op">Holds ${most}:</span>${EQ.a(A, d)}`, steps, hint: `Tap a container. Then tap the ${U}.`, hidden: true };
     }
     const L = layout(s0), ask = s0.ask;
     // no ask, two different containers, one full and one empty: pour one into the other (which holds more?)
@@ -160,11 +160,11 @@
       steps.push({ say: `The ${esc(An)} is full. The ${esc(Bn)} is empty.`, run: S => { S.lit = [a]; } });
       steps.push({ say: `Pour the ${esc(An)} into the ${esc(Bn)}.`, run: S => { pourAB(S, a, b); S.lit = []; S.arrow = [a, b]; } });
       if (lo) {
-        if (cb > ca) steps.push({ say: `The ${esc(Bn)} is not full. The ${SP('a', An)} holds less.` + EQ.end(`All the ${esc(An)}'s water fits, with room left over.`, `Room left in the ${esc(Bn)}. The ${B(An)} holds less.`), run: S => { S.arrow = null; } });
-        else steps.push({ say: `The ${esc(Bn)} is full. Water is left in the ${esc(An)}. The ${SP('a', Bn)} holds less.` + EQ.end(`Not all the water fits in the ${esc(Bn)}.`, `Water is left over. The ${B(Bn)} holds less.`), run: S => { S.arrow = null; } });
-      } else if (cb > ca) steps.push({ say: `The ${esc(Bn)} is not full. The ${SP('a', Bn)} holds more.` + EQ.end(`The ${esc(An)}'s water fits. The ${esc(Bn)} still has room.`, `Room left in the ${esc(Bn)}. The ${B(Bn)} holds more.`), run: S => { S.arrow = null; } });
-      else steps.push({ say: `The ${esc(Bn)} is full. Water is left in the ${esc(An)}. The ${SP('a', An)} holds more.` + EQ.end(`Not all the water fits in the ${esc(Bn)}.`, `Water is left over. The ${B(An)} holds more.`), run: S => { S.arrow = null; } });
-      return { eq: d => `<span class="eq-op">Which holds ${lo ? 'less' : 'more'}?</span>${EQ.a(big, d)}`, steps, hint: 'Drag one container onto the other to pour.', hidden: true };
+        if (cb > ca) steps.push({ say: `The ${esc(Bn)} is not full. The ${SP('a', An)} holds less.` + EQ.end(`All the ${esc(An)}'s water fits, with room left over.`, `The ${B(An)} holds less.`), run: S => { S.arrow = null; } });
+        else steps.push({ say: `The ${esc(Bn)} is full. Water is left in the ${esc(An)}. The ${SP('a', Bn)} holds less.` + EQ.end(`Not all the water fits in the ${esc(Bn)}.`, `The ${B(Bn)} holds less.`), run: S => { S.arrow = null; } });
+      } else if (cb > ca) steps.push({ say: `The ${esc(Bn)} is not full. The ${SP('a', Bn)} holds more.` + EQ.end(`The ${esc(An)}'s water fits. The ${esc(Bn)} still has room.`, `The ${B(Bn)} holds more.`), run: S => { S.arrow = null; } });
+      else steps.push({ say: `The ${esc(Bn)} is full. Water is left in the ${esc(An)}. The ${SP('a', An)} holds more.` + EQ.end(`Not all the water fits in the ${esc(Bn)}.`, `The ${B(An)} holds more.`), run: S => { S.arrow = null; } });
+      return { eq: d => `<span class="eq-op">Holds ${lo ? 'less' : 'more'}:</span>${EQ.a(big, d)}`, steps, hint: 'Drag one container onto the other to pour.', hidden: true };
     }
     if (ask === 'full' || ask === 'empty') {
       if (n === 1) {
@@ -191,6 +191,77 @@
     return { eq: d => `<span class="eq-op">Which ${esc(N)} has ${more} water?</span>${EQ.a(A, d)}`, steps, hint: 'Drag one onto another to pour. Tap the one you pick.', hidden: true };
   }
   const cap1 = w => w.charAt(0).toUpperCase() + w.slice(1);
+  /* ---------------- Show me in the problem's own words (Tim, 22 Dec): the letters A, B, C of the slide, the word more or
+     less, <, > or =, an order, nearly full, a claim. The plan above asked "Which glass has more water?" on all of them.
+     Null when the set-up's containers cannot give the problem's answer. */
+  const SM = window.AwsajSM;
+  function fitPlan(s0, I) {
+    const T = I.text.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/\s+/g, ' '), Q = ` ${SM.lower(T)} `, all = SM.lower(I.answer + ' ' + I.how.join(' ')), A = SM.lower(I.exact ? I.answer : I.how.join(' ')), { y, o, g, a } = SM;
+    let C = s0.C, n = C.length; const lt = /(^|[^A-Za-z])A ?B/.test(T) || /(glass|bottle|jug) [ab]\b|a is nearly/.test(Q), nL = /(^|[^A-Za-z])ABCD/.test(T) ? 4 : /(^|[^A-Za-z])ABC/.test(T) ? 3 : lt ? 2 : n;
+    if (lt) C.forEach((c, i) => { c.t = 'ABC'[i]; });
+    const nmQ = (/\b(glass|cup|bottle|jug)\b/.exec(Q) || [])[1], N = i => lt ? 'ABC'[i] : lab(s0, i), th = nmQ || C[0].name, ths = plw(th), lv = C.map(c => c.lv), scoop = s0.mode === 'scoops';
+    const okI = xs => { const p = [...(I.exact ? A : Q).matchAll(/\b(left|middle|right)\b/g)].map(m => m[1]); if (p.length && !/left (over|in)/.test(A)) return p.every(z => xs.includes({ left: 0, middle: n === 3 ? 1 : -1, right: n - 1 }[z])); const L = I.exact ? [...I.answer.split('(')[0].matchAll(/(^|[^A-Za-z])([ABCD])(?![A-Za-z'])/g)].map(m => m[2]) : (/(?:circle|write) ([ABCD])\b/i.exec(I.how.join(' ')) || []).slice(1).map(z => z.toUpperCase()); return !lt || !L.length || L.length === xs.length && xs.every(i => L.includes('ABC'[i])); };
+    const st = (say, f) => ({ say, run: S => { S.C.forEach((c, i) => { if (lt && !c.t) c.t = 'ABC'[i]; }); S.lit = []; S.tops = 0; S.line = null; S.win = null; S.re = 0; f && f(S); } }), all0 = S => S.C.map((_, i) => i), hdr = (h, r) => d => `<span class="eq-op">${esc(h)}</span>${EQ.a(r, d)}`;
+    const look = st(`Look at the ${y('water')}${n > 1 ? ` in each ${esc(th)}` : ''}.`, S => { S.lit = all0(S); }), top = st(`Look at the ${o('top')} of the water.`, S => { S.tops = 1; }), P = (h, r, steps, k) => ({ kind: k || 'water', eq: hdr(h, r), steps, hint: n > 1 ? 'Drag one onto another to pour. Tap the one you pick.' : 'Tap it.', hidden: true });
+    const fin = (say, why, echo, xs) => st(say + EQ.end(why, echo), S => { S.tops = 1; S.win = xs || []; });
+    const wd = v => v >= 0.97 ? 'full' : v <= 0.03 ? 'empty' : Math.abs(v - 0.5) < 0.08 ? 'half full' : v > 0.7 ? 'nearly full' : v < 0.3 ? 'nearly empty' : '', WH = { full: 'The water is at the top.', empty: 'There is no water in it.', 'half full': 'The water is halfway up.', 'nearly full': 'The water is close to the top.', 'nearly empty': 'There is only a little water.' };
+    const TF = /true ?false|true or false/.test(Q), isF = /\bfalse\b/.test(all) && !/\btrue\b/.test(all); let m;
+    if (/real cup/.test(Q)) return null;
+    // how can we check: pour
+    if (/how can \w+ check/.test(Q)) { if (n !== 2 || !/pour one into the other/.test(A)) return null; return { kind: 'check', eq: hdr('Check:', 'pour one into the other'), hidden: true, hint: 'Drag one onto the other to pour.', steps: [st(`The 2 containers are ${y('not')} the same shape. Looking is not enough.`, S => { S.lit = [0, 1]; }), st(`${o('Pour')} one into the other.`, S => { S.C[0].lv = S.C[0].lv || 0.6; S.C[1].lv = 0; pourAB(S, 0, 1); S.arrow = [0, 1]; }), st(`See where the water stops. To check, ${a('pour one into the other')}.` + EQ.end('The water shows which one has more or holds more.', `${B('Pour')} to check.`), S => { S.arrow = null; })] }; }
+    if (scoop) {
+      const H = C.map(c => c.holds), U = s0.scoop;
+      if ((m = /is the (\w+) full\?/.exec(Q))) { const h = H[0]; if (n !== 1 || h < 3 || !/\bno\b/.test(A)) return null; return { kind: 'full', eq: hdr('Is it full?', 'No'), hidden: true, hint: `Tap the ${U}.`, steps: [st(`Look in the ${y(m[1])}.`, S => { S.C[0].n = h - 2; }), st(`Look at the ${o('top')}. There is room.`, S => { S.C[0].n = h - 2; S.line = 1; }), st(`${a('No')}. It is not full. More ${esc(plw(U))} can go in.` + EQ.end('Full means up to the top.', `There is room, so it is ${B('not full')}.`), S => { S.C[0].n = h - 2; S.line = 1; })] }; }
+      // count the cups, then <, > or =
+      if (/write <, > or =/.test(Q) && n === 2) { const r = H[0] < H[1] ? '<' : H[0] > H[1] ? '>' : '='; if (!all.includes(r)) return null; return { kind: 'compare', eq: d => `${EQ.g('A')}${EQ.a(r, d)}${EQ.g('B')}`, hidden: true, hint: `Tap a container. Then tap the ${U}.`, steps: [0, 1].map(i => st(`Fill ${'AB'[i]}. Count the ${esc(plw(U))}: ${(i ? g : o)(H[i])}.`, S => { S.C[i].n = H[i]; S.lit = [i]; })).concat(st(`${H[0]} is ${r === '=' ? 'equal to' : r === '<' ? 'less than' : 'more than'} ${H[1]}. Write ${a(`${H[0]} ${r} ${H[1]}`)}.` + EQ.end(r === '=' ? 'The same number of cups is the same capacity.' : 'More cups means more capacity.', `${B(H[0])} is ${r === '=' ? 'equal to' : r === '<' ? 'less than' : 'more than'} ${B(H[1])}.`), S => { S.win = r === '=' ? [0, 1] : [r === '<' ? 1 : 0]; })) }; }
+      if (/in order/.test(Q)) { const O = H.map((_, i) => i).sort((p, q) => H[p] - H[q]), r = O.map(N).join(', '); if (n < 3 || new Set(H).size < n || !O.every((i, j) => !j || all.indexOf(lc(C[O[j - 1]].name)) < all.indexOf(lc(C[i].name)))) return null; return { kind: 'order', eq: hdr('In order:', r), hidden: true, hint: `Tap a container. Then tap the ${U}.`, steps: C.map((c, i) => st(`Fill the ${esc(N(i))}. Count the ${esc(plw(U))}: ${y(H[i])}.`, S => { S.C[i].n = H[i]; S.lit = [i]; })).concat(st(`${O.map(i => H[i]).join(', ')}. The least comes first: ${a(r)}.` + EQ.end('Fewer cups means it holds less.', O.map(i => B(N(i))).join(', ') + '.'), S => { const X = S.C.slice(); S.C = O.map(i => X[i]); S.re = 1; S.win = []; })) }; }
+      if ((m = /how many \w+(?: \w+)?(?: of water)? fill the ((?:\w+ )?\w+)\?/.exec(Q)) && n > 1) { const i = C.findIndex(c => c.name === m[1]); if (i < 0) return null; const Z = JSON.parse(JSON.stringify(s0)); Z.C = [Z.C[i]]; const p = plan(Z), f = p.steps[0].run; p.steps[0].run = S => { S.C = [S.C[i]]; S.tgt = 0; f(S); }; return p; }
+      if (/greatest capacity|biggest/.test(Q) && n < 3) return null;
+      const p = plan(s0); if (!p) return null; const mx = /smaller|less/.test(Q) || LESS(s0.ask) ? Math.min(...H) : Math.max(...H); if (n > 1 && !okI([H.indexOf(mx)])) return null; if (n > 1 && !lt && I.exact && !/pour|fill/.test(Q) && !A.includes(lc(C[H.indexOf(mx)].name).split(' ')[0])) return null;
+      const last = p.steps[p.steps.length - 1]; if (/b holds the same as a/.test(Q)) { last.say = last.say.replace('<div', ` So draw ${SM.a(`${H[0]} cups`)} for B. <div`); if (!last.say.includes('for B')) last.say = `A holds ${H[0]} cups. B holds the same. Draw ${a(`${H[0]} cups`)} for B.` + EQ.end('The same capacity means the same number of cups.', `${B(H[0])} cups for A. ${B(H[0])} cups for B.`); p.eq = hdr('B holds', `${H[0]} cups`); }
+      if (/tall one always/.test(Q)) { if (!isF || H[1] <= H[0]) return null; last.say = `${H[1]} is more than ${H[0]}. B is shorter, but B holds more. ${a('False')}.` + EQ.end('Count the cups. Do not look only at how tall it is.', `The tall one does ${B('not')} always hold more.`); p.eq = hdr('Tall always holds more:', 'False'); const f = last.run; last.run = S => { f(S); S.win = [1]; }; }
+      return p;
+    }
+    // more or less, <, >, = with 2 the same
+    if (n === 2 && allSame(s0)) {
+      m = /\b([ab]) has (?:more |less )?water than (?:\w+ )?([ab])\b/.exec(Q) || /volume in ([ab]) is more less than/.exec(Q);
+      if (m && /draw the water in glass ([ab])/.test(Q)) { const t = 'ab'.indexOf(/draw the water in glass ([ab])/.exec(Q)[1]), k = 1 - t, low = lv[t] < lv[k], r = `${low ? 'lower' : 'higher'} than ${N(k)}`; if (!A.includes(low ? 'lower' : 'higher')) return null; return P(`Water in ${N(t)}:`, r, [st(`Look at the water in ${y(N(k))}.`, S => { S.C[t].lv = 0; S.lit = [k]; }), st(`${N(k)} has ${low ? 'more' : 'less'} water. So ${N(t)} has ${o(low ? 'less' : 'more')}.`, S => { S.C[t].lv = 0; S.line = lv[k]; }), st(`Draw the water in ${N(t)} ${a(low ? 'lower' : 'higher')} than in ${N(k)}.` + EQ.end(`${low ? 'Lower' : 'Higher'} water is ${low ? 'less' : 'more'} water.`, `${N(t)} has ${B(low ? 'less' : 'more')} water.`), S => { S.C[t].lv = lv[t]; S.line = lv[k]; S.win = [t]; })], 'draw'); }
+      if (m) { const p = 'ab'.indexOf(m[1]), w = lv[p] > lv[1 - p] ? 'more' : 'less'; if (!new RegExp(`\\b${w}\\b`).test(A)) return null; return P(`${N(p)} has`, w, [look, top, fin(`The water in ${N(p)} is ${w === 'more' ? 'higher' : 'lower'}. ${N(p)} has ${a(w)} water than ${N(1 - p)}.`, `The ${ths} are the same size, so higher water is more.`, `${N(p)} has ${B(w)} water than ${N(1 - p)}.`, [p])], 'compare'); }
+      if (/write <, > or =/.test(Q)) { const r = lv[0] < lv[1] ? '<' : lv[0] > lv[1] ? '>' : '='; if (!all.includes(r)) return null; const Z = S => S.C.forEach((c, i) => { c.t = 'AB'[i]; }), X = [look, top, fin(`The water in A is ${r === '=' ? 'at the same height as in' : r === '<' ? 'lower than in' : 'higher than in'} B. Write ${a(`A ${r} B`)}.`, r === '=' ? 'The same height is the same amount.' : 'Higher water is more water.', `A ${r === '=' ? 'is equal to' : r === '<' ? 'is less than' : 'is more than'} B.`, r === '=' ? [0, 1] : [r === '<' ? 1 : 0])].map(x => ({ say: x.say, run: S => { Z(S); x.run(S); } })); const p = P('', '', X, 'compare'); p.eq = d => `${EQ.g('A')}${EQ.a(r, d)}${EQ.g('B')}`; return p; }
+    }
+    if (n === 2 && !allSame(s0)) {
+      if ((m = /([ab]) is wider/.exec(all)) && /same water/.test(Q)) { const w = 'ab'.indexOf(m[1]); if (!isF || !/wide/.test(C[w].name) || lv[0] !== lv[1]) return null; const eqH = S => { S.even = 1; }; return P('The same water:', 'False', [st(`Look at the ${o('top')} of the water. It is at the same height.`, S => { eqH(S); S.tops = 1; }), st(`Now look at how wide each one is. ${g(N(w))} is ${g('wider')}.`, S => { eqH(S); S.lit = [w]; }), st(`${N(w)} is wider, so ${a(N(w))} has more water. ${a('False')}.` + EQ.end('Look at how high and how wide.', `${B(N(w))} has more water.`), S => { eqH(S); S.win = [w]; })], 'claim'); }
+      if (/cannot both be nearly full/.test(Q)) { if (!isF || lv.some(v => wd(v) !== 'nearly full')) return null; return P('Cannot both be nearly full:', 'False', [look, top, fin(`The water in both is close to the top. Both are ${a('nearly full')}. ${a('False')}.`, 'We look at the water, not at the shape.', `Both are ${B('nearly full')}.`, [0, 1])], 'claim'); }
+      if (/bigger, so it has more water/.test(Q)) { if (!isF || lv[0] || !lv[1]) return null; const gl = S => { S.C[1].t = lt ? 'B: glass' : 'glass'; if (lt) S.C[0].t = 'A: jug'; }; return P('The jug has more:', 'False', [st(`The jug is ${y('bigger')}. But look at the water.`, S => { gl(S); S.lit = [0, 1]; }), st(`The jug is ${o('empty')}. It has no water.`, S => { gl(S); S.lit = [0]; }), st(`The ${a('glass')} has water, so it has more. ${a('False')}.` + EQ.end('A big container can be empty.', `The ${B('glass')} has more water.`), S => { gl(S); S.win = [1]; })], 'claim'); }
+      if (/is the \w+ full\?|glass is full/.test(Q)) return null;
+    }
+    // 1 container: the word, or draw the water
+    if (n === 1) {
+      const t = S => { S.C[0].t = th; }, v = lv[0]; m = /make the glass (nearly full|nearly empty|half full)|(to the top)/.exec(Q);
+      if (m) { const w = m[2] ? 'full' : m[1], to = { full: 1, 'nearly full': 0.85, 'nearly empty': 0.15, 'half full': 0.5 }[w], tx = { full: 'to the top', 'nearly full': 'close to the top', 'nearly empty': 'close to the bottom', 'half full': 'halfway up' }[w]; return P(`${cap1(w)}:`, tx, [st(`The ${esc(th)} is ${y('empty')}.`, S => { t(S); S.C[0].lv = 0; }), st(`Find the ${o(w === 'nearly empty' ? 'bottom' : w === 'half full' ? 'middle' : 'top')} of the ${esc(th)}.`, S => { t(S); S.C[0].lv = 0; S.line = w === 'nearly empty' ? 0.02 : w === 'half full' ? 0.5 : 0.99; }), st(`${/color/.test(Q) ? 'Color' : 'Draw'} the water ${a(tx)}. Now it is ${a(w)}.` + EQ.end(w === 'full' ? 'Full means no room at the top.' : w === 'nearly full' ? 'Leave a little room at the top.' : w === 'half full' ? 'Halfway is the middle.' : 'Only a little water.', `The ${esc(th)} is ${B(w)}.`), S => { t(S); S.C[0].lv = to; S.win = [0]; })], 'draw'); }
+      const w = wd(v); if (!w || !all.includes(w) || /nearly|half/.test(A) !== /nearly|half/.test(w)) return null;
+      return P(`The ${th} is`, w, [st(look.say, S => { t(S); S.lit = [0]; }), /nearly|half/.test(w) ? st(`Find the ${o('middle')}. Is the water at, above or below it?`, S => { t(S); S.line = 0.5; }) : st(top.say, S => { t(S); S.tops = 1; }), st(`${WH[w]} The ${esc(th)} is ${a(w)}.` + EQ.end(w === 'full' ? 'Full means no room at the top.' : w === 'empty' ? 'Empty means no water at all.' : w === 'half full' ? 'The water and the space are the same.' : w === 'nearly full' ? 'Nearly full is close to full.' : 'Nearly empty is close to empty.', `The ${esc(th)} is ${B(w)}.`), S => { t(S); S.win = [0]; })]);
+    }
+    if (n === 3 && allSame(s0) && (m = /a (<|>|=) b true ?false a (<|>|=) c/.exec(Q))) { const f = (p, r, q) => r === '<' ? p < q : r === '>' ? p > q : p === q, x = f(lv[0], m[1], lv[1]), z = f(lv[0], m[2], lv[2]), t = v => v ? 'True' : 'False', hh = (p, q) => p < q ? 'lower' : p > q ? 'higher' : 'at the same height'; if (!new RegExp(`a ${m[1]} b ${t(x)}\\. a ${m[2]} c ${t(z)}`, 'i').test(A)) return null; return P('1st, 2nd:', `${t(x)}, ${t(z)}`, [top, st(`Look at A and B. The water in A is ${o(hh(lv[0], lv[1]))}.`, S => { S.tops = 1; S.lit = [0, 1]; }), st(`Look at A and C. The water in A is ${g(hh(lv[0], lv[2]))}.`, S => { S.tops = 1; S.lit = [0, 2]; }), fin(`A ${m[1]} B is ${a(t(x))}. A ${m[2]} C is ${a(t(z))}.`, 'Higher water is more. The same height is equal.', `The 1st is ${B(t(x))}. The 2nd is ${B(t(z))}.`, null)], 'claim'); }
+    if (n === 3 && allSame(s0) && /order from least/.test(Q)) { const O = [0, 1, 2].sort((p, q) => lv[p] - lv[q]), r = O.map(N).join(', '); if (!(I.answer + I.how.join(' ')).includes(r)) return null; return P('In order:', r, [look, top, st(`Put the lowest water first: ${a(r)}.` + EQ.end('Lower water is less water.', `${B(N(O[0]))} has the least.`), S => { const X = S.C.slice(); S.C = O.map(i => X[i]); S.re = 1; S.win = []; S.tops = 1; })], 'order'); }
+    if (nL > n) return null;
+    // the most, the least, more juice, nearly full, full, empty
+    if (allSame(s0)) { const lo = /least water/.test(Q), W = /most water|least water|more juice|has more\?/.test(Q), k = W ? null : (/(nearly empty|nearly full|half full|\bempty\b|\bfull\b)/.exec(Q) || [])[1];
+      if (/full\?.*empty\?/.test(Q)) { const p = lv.findIndex(v => wd(v) === 'full'), q = lv.findIndex(v => wd(v) === 'empty'); if (n !== 2 || p < 0 || q < 0) return null; return P('Full, empty:', `${lt ? N(p) : POS(2)[p]}, ${lt ? N(q) : POS(2)[q]}`, [look, top, fin(`The ${a(N(p))} has water to the top. It is ${a('full')}. The ${a(N(q))} has no water. It is ${a('empty')}.`, 'Full is up to the top. Empty is no water.', `One is ${B('full')}. One is ${B('empty')}.`, [p, q])]); }
+      if (W) { const z = lo ? Math.min(...lv) : Math.max(...lv), xs = lv.map((_, i) => i).filter(i => lv[i] === z), w = lo ? 'the least' : n > 2 ? 'the most' : 'more', j = /juice/.test(Q) ? 'juice' : 'water', r = lt ? `${cap1(th)} ${a(N(xs[0]))}` : `The ${a(N(xs[0]))}`; if (xs.length > 1 || !okI(xs)) return null; return P(`${cap1(w.replace('the ', ''))} ${j}:`, N(xs[0]), [look, top, fin(`${r} has the ${n > 2 ? (lo ? 'lowest' : 'highest') : 'higher'} ${j}. It has ${a(w)} ${j}.`, lo ? 'Lower water is less water.' : `Higher ${j} is more ${j}.`, `${B(N(xs[0]))} has ${w}.`, xs)], 'compare'); }
+      if (k) { const xs = lv.map((_, i) => i).filter(i => wd(lv[i]) === k); if (!xs.length || xs.length > 1 && !/all/.test(Q) || !okI(xs)) return null; const r = xs.map(N).join(' and '); return P(`${cap1(k)}:`, r, [look, top, fin(`${WH[k]} ${lt ? `${cap1(xs.length > 1 ? ths : th)} ` : 'The '}${a(r)} ${xs.length > 1 ? 'are' : 'is'} ${a(k)}.`, `We look at the water, not at the ${esc(th)}.`, `${lt ? '' : 'The '}${B(r)} ${xs.length > 1 ? 'are' : 'is'} ${k}.`, xs)]); } }
+    const p = plan(s0); if (!p) return null; const w = ansOf(s0, p); if (w >= 0 && !okI([w]) || s0.ask === 'full' && !allSame(s0)) return null; return p;
+  }
+  const ansOf = (s, p) => { const m = p.steps[p.steps.length - 1].say.match(/<span class="dm-a">([^<]*)<\/span>/); return m ? s.C.findIndex((_, i) => esc(lab(s, i)) === m[1]) : -1; };
+  // "the A" reads wrong: A
+  const noThe = p => { p.steps.forEach(x => { x.say = x.say.replace(/\b[Tt]he ((?:<[^>]+>)?[ABC](?=[ .,<'’]))/g, '$1'); }); return p; };
+  // the things that a step shows move: numbered cups come in one by one, the top of the water is drawn, the answer lights up
+  function moMove(q, svg, ctx) {
+    const s = ctx.s, F = t => [...svg.querySelectorAll(t)], li = s.lit || [];
+    if (s.arrow) return q.draw(F('[data-pa]'), { ms: 900 }); if (s.line != null && !s.win) return q.draw(F('[data-ln]'), { ms: 900 }); if (s.win && s.win.length) return q.light(F('[data-c]').filter(e => s.win.includes(+e.dataset.c)));
+    if (s.mode === 'scoops' && (li.length === 1 || s.C.length === 1)) { const b = F(`[data-c="${li.length ? li[0] : 0}"] [data-bd]`); return q.appear(s.C.length === 1 && b.length > 1 ? b.slice(1) : b, { gap: 350 }); }
+    if (s.tops) return q.draw(F('[data-top]'), { ms: 700 }); return q.light(li.length ? F('[data-c]').filter(e => li.includes(+e.dataset.c)) : F('[data-c]'));
+  }
   // the answer container (from the set-up as it opened): its index, or -1
   const ansIdx = ctx => {
     if (ctx._aiK === ctx.start) return ctx._ai;
@@ -200,10 +271,28 @@
     const t = m[1]; ctx._ai = s.C.findIndex((_, i) => esc(lab(s, i)) === t); return ctx._ai;
   };
 
+  /* Try it: pour 1 cup at a time until it is full, tap the one that holds more or has more water, tap them in order. The
+     pictures are the states of the steps, run one after the other from the start */
+  const KEEP = ['C', 'lit', 'tops', 'line', 'win', 'arrow', 're', 'even'];
+  function drawSt(ctx, D) { const cm = ctx.s.cm; KEEP.forEach(k => { delete ctx.s[k]; }); Object.assign(ctx.s, JSON.parse(JSON.stringify(D))); ctx.s.cm = null; ctx._tp = 1; try { def.draw(ctx); } finally { ctx._tp = 0; ctx.s.cm = cm; } }
+  function tryOf(s0, pl, Y) {
+    const S = JSON.parse(JSON.stringify(s0)), snap = () => { const o = {}; KEEP.forEach(k => { if (S[k] !== undefined) o[k] = JSON.parse(JSON.stringify(S[k])); }); return o; }, Z = pl.steps.map(x => { x.run(S); return snap(); }), bare = h => h.replace(/<[^>]+>/g, ''), nmW = z => z.toLowerCase().replace(/^the /, '').trim(); let filled = 0;
+    return pl.steps.map((x, i) => { const B = Z[i], A = i ? Z[i - 1] : JSON.parse(JSON.stringify({ C: s0.C })), h = window.AwsajCount.ends(x.say), say = bare(h), U = s0.scoop;
+      if (s0.mode === 'scoops' && B.C.length === A.C.length) { const k = B.C.findIndex((c, q) => c.n > (A.C[q].n || 0)), c = B.C[k]; if (k >= 0 && c.n === c.holds && c.n > 1 && c.n <= 12 && /Count|Keep|Fill/.test(say)) { if (filled++) return { ask: `${say.split(/\. /)[0].replace(/\.$/, '')}. Count the ${pl2(U)}. How many? [[${c.n}]]` };
+        return Y.step({ ask: `${B.C.length > 1 ? say.split(/\. /)[0].replace(/\.$/, '') + ' to the top' : `Keep ${s0.liquid ? 'pouring' : 'going'}. Stop when ${/^[A-D]$/.test(c.t || c.name) ? '' : 'the '}${c.t || c.name} is full`}. Tap + for each ${U}.`, want: c.n, from: A.C[k].n || 0, max: c.n, low: 'It is not full yet.', plusL: `1 more ${U}`, minusL: `Take 1 ${U} back`, D: v => { const o = JSON.parse(JSON.stringify(B)); o.C[k].n = v; return o; } }); } }
+      if (B.re && !A.re && A.C.length > 2 && s0.mode === 'pour') { const W = B.C.map(c => A.C.findIndex(q => q.name === c.name && q.t === c.t && q.lv === c.lv)); if (W.every(q => q >= 0) && new Set(W).size === W.length) return Y.pick({ ask: `Tap them in order. ${/highest/.test(say) ? 'The most' : 'The least'} water goes first.`, at: '[data-c]', key: 'c', seq: 1, want: W, D: { ...A, lit: [] }, hint: 'Look at the top of the water.' }); }
+      const an = [...h.matchAll(/<span class="dm-a">([^<]*)<\/span>/g)].map(m => nmW(m[1])), W = (B.win && B.win.length ? B.win : B.C.map((c, k) => an.some(a => a && (a === nmW(c.name || '') || a === nmW(c.t || '') || a === 'abcd'[k])) ? k : -1).filter(k => k >= 0));
+      if (i && W.length && W.length < B.C.length && !(A.win || []).length && !B.re && !/claim|draw/.test(pl.kind || '') && !/[<>=]/.test(say)) { const q = Y.which(x.say, W.length); if (q) return Y.pick({ ask: q, at: '[data-c]', key: 'c', want: W, D: { ...A, lit: [], arrow: null }, hint: s0.mode === 'scoops' ? `Look at how many ${pl2(U)} go in.` : A.arrow ? 'Was there still room?' : 'Look at the top of the water.' }); }
+      return undefined; });
+  }
+  const pl2 = u => pl(u, 2);
   const def = {
     key: 'pour', title: 'Pour and compare', icon: '🫗', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-pour', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.55, 900),
-    init(cfg) { return parse(cfg); },
+    init(cfg) {
+      const s = parse(cfg); try { const t = String(TK.textOf(TK.probEl()) || '').replace(/([a-z])([A-Z])/g, '$1 $2'); if (/(^|[^A-Za-z])A ?B|[Gg]lass A\b|[Bb]ottle A\b|[Jj]ug [AB]\b/.test(t)) s.C.forEach((c, i) => { c.t = 'ABC'[i]; }); } catch (e) { /* no problem on screen */ }
+      return s;
+    },
     fix(ctx) { const s = ctx.s; s.lit = s.lit || []; if (s.pick == null) s.pick = -1; s.tgt = s.tgt || 0; },
     hideAnswer(cfg) { return Object.assign({}, cfg); },
     read() { return []; },
@@ -217,16 +306,22 @@
       return out;
     },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0) : null; },
+    demo(ctx, Pb) {
+      const s0 = JSON.parse(ctx.start || 'null'); if (!s0) return null; if (!SM || !SM.demo || !Pb || !(Pb.text || Pb.answer || Pb.note)) return plan(s0);
+      let p = null; try { p = fitPlan(s0, SM.info(Pb)); } catch (e) { p = null; } if (!p) return null; if (!p.kind) p.kind = s0.mode !== 'scoops' ? 'pour to compare' : s0.C.length > 1 && /holds (?:the )?(?:more|most|less|least)|>B holds/i.test(p.eq(false)) ? 'holds more' : 'count the cups'; const L = s0.C.map(c => c.t || null);
+      p = noThe(p); p.steps = p.steps.filter(Boolean); const pl = SM.demo(ctx, Object.assign(p, { steps: p.steps.map(x => ({ say: x.say, run: S => { S.C.forEach((c, i) => { if (L[i] && S.C.length === L.length && !c.t) c.t = L[i]; }); x.run && x.run(S); }, mo: moMove })) })), Y = window.AwsajTry;
+      if (!pl || !Y) return pl; let T = []; try { T = tryOf(s0, pl, Y); } catch (e) { console.warn('try', e); } return Y.on(ctx, pl, { kind: p.kind, steps: pl.steps.map(x => ({ say: x.say })) }, T, { names: s0.C.map(c => c.name) });
+    },
     draw(ctx) {
-      const s = ctx.s, L = layout(s), W = L.W, show = ctx.mode === 'show', prev = ctx._lv, now = [];
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawSt)) return;      // Try it: the student's turn
+      const s = ctx.s, L = layout(s), W = L.W, show = ctx.mode === 'show' || ctx._tp, prev = ctx._lv, now = [];
       const ai = s.all ? ansIdx(ctx) : -1, wordAns = s.all && s.mode === 'pour' && s.C.length === 1;
       const top = Math.min(...L.items.map(it => it.base - it.h * (it.deco === 'neck' ? 1.4 : it.deco === 'bail' ? 1.32 : 1.08))) - 20;
       const Y0 = Math.max(0, Math.min(200, top - (s.arrow || ctx._arrow ? 70 : 0))), Y1 = BASE + 56, H = Y1 - Y0;
       let g = `<rect x="0" y="${Y0}" width="${W}" height="${H}" fill="#fff"/><line x1="16" y1="${BASE}" x2="${W - 16}" y2="${BASE}" stroke="#c9b48f" stroke-width="6" stroke-linecap="round"/>`;
       L.items.forEach((it, i) => {
         const c = s.C[i], lv = s.mode === 'scoops' ? c.n / c.holds : c.lv; now.push(lv);
-        const isA = ai === i || wordAns, pk = !show && s.pick === i, tg = !show && s.mode === 'scoops' && s.C.length > 1 && s.tgt === i;
+        const isA = s.win ? s.win.includes(i) : ai === i || wordAns, pk = !show && s.pick === i, tg = !show && s.mode === 'scoops' && s.C.length > 1 && s.tgt === i;
         const pkOk = pk && ansIdx(ctx) === i;
         let inner = '', marks = [];
         if (s.mode === 'scoops') {
@@ -236,21 +331,22 @@
             const isz = Math.min(bh * 1.3, it.w * 0.62); if (!s.liquid) inner += scoopPic(s.scoop, it.cx + it.w * 0.1 - isz / 2, ycen - isz * 0.6, isz, '#f5c9a0');
             else if (k < c.n) marks.push(k / c.holds);
             const rr = Math.min(15, bh * 0.42);
-            inner += `<circle cx="${x0 + rr + 8}" cy="${ycen}" r="${rr}" fill="${last ? '#fff' : C_O}" stroke="${last ? BLUE : C_OB}" stroke-width="${last ? 4 : 2.5}"/><text x="${x0 + rr + 8}" y="${ycen + rr * 0.38}" text-anchor="middle" font-size="${rr * 1.1}" font-weight="800" fill="${last ? BLUE : INK}">${k}</text>`;
+            inner += `<g data-bd="${k}"><circle cx="${x0 + rr + 8}" cy="${ycen}" r="${rr}" fill="${last ? '#fff' : C_O}" stroke="${last ? BLUE : C_OB}" stroke-width="${last ? 4 : 2.5}"/><text x="${x0 + rr + 8}" y="${ycen + rr * 0.38}" text-anchor="middle" font-size="${rr * 1.1}" font-weight="800" fill="${last ? BLUE : INK}">${k}</text></g>`;
           }
         }
         g += `<g data-c="${i}"><rect x="${it.cx - it.w / 2 - 24}" y="${it.base - it.h - 30}" width="${it.w + 48}" height="${it.h + 74}" fill="transparent"/>`;
         if (tg) g += `<rect x="${it.cx - it.w / 2 - 18}" y="${it.base - it.h - 18}" width="${it.w + 36}" height="${it.h + 30}" rx="16" fill="none" stroke="${C_OB}" stroke-width="3" stroke-dasharray="10 7"/>`;
         if (pk) g += `<rect x="${it.cx - it.w / 2 - 18}" y="${it.base - it.h - 18}" width="${it.w + 36}" height="${it.h + 30}" rx="16" fill="none" stroke="${pkOk ? BLUE : INK}" stroke-width="4" stroke-dasharray="${pkOk ? '' : '10 7'}"/>`;
-        g += cont(Object.assign({}, it, { lv: s.mode === 'scoops' && !s.liquid ? 0 : lv, lv0: prev && prev[i] != null && prev.length === s.C.length ? (s.mode === 'scoops' && !s.liquid ? 0 : prev[i]) : null, st: isA ? BLUE : INK, sw: isA ? 7 : 5, lit: (s.lit || []).includes(i), marks, inner }));
-        g += `<text x="${it.cx}" y="${BASE + 38}" text-anchor="middle" font-size="28" font-weight="800" fill="${isA && !wordAns ? BLUE : INK}">${esc(c.name)}</text></g>`;
+        g += cont(Object.assign({}, it, { lv: s.mode === 'scoops' && !s.liquid ? 0 : lv, lv0: prev && !s.re && prev[i] != null && prev.length === s.C.length ? (s.mode === 'scoops' && !s.liquid ? 0 : prev[i]) : null, st: isA ? BLUE : INK, sw: isA ? 7 : 5, lit: (s.lit || []).includes(i), marks, inner }));
+        g += `<text x="${it.cx}" y="${BASE + 38}" text-anchor="middle" font-size="28" font-weight="800" fill="${isA && !wordAns ? BLUE : INK}">${esc(c.t || c.name)}</text>${s.tops ? `<line data-top="${i}" x1="${it.cx - it.w / 2 - 14}" y1="${it.base - lv * it.h}" x2="${it.cx + it.w / 2 + 14}" y2="${it.base - lv * it.h}" stroke="${C_OB}" stroke-width="7"/>` : ''}</g>`;
       });
+      if (s.line != null) { const it = L.items[0], yy = it.base - s.line * it.h; g += `<line data-ln="1" x1="${L.items[0].cx - it.w / 2 - 30}" y1="${yy}" x2="${L.items[L.items.length - 1].cx + it.w / 2 + 30}" y2="${yy}" stroke="#1e8a4c" stroke-width="7" stroke-dasharray="16 10"/>`; }
       // the pour: an orange arrow from one container to the other (a Show me step, or just after a drag)
       const ar = s.arrow || ctx._arrow;
       if (ar && L.items[ar[0]] && L.items[ar[1]]) {
         const A = L.items[ar[0]], Bi = L.items[ar[1]], ya = A.base - A.h - 14, yb = Bi.base - Bi.h - 14, ym = Math.min(ya, yb) - 60, dir = Bi.cx > A.cx ? 1 : -1;
         const fade = !s.arrow ? `<animate attributeName="opacity" values="1;1;0" keyTimes="0;.6;1" dur="1.6s" fill="freeze"/>` : '';
-        g += `<g pointer-events="none">${fade}<path d="M${A.cx} ${ya} Q${(A.cx + Bi.cx) / 2} ${ym} ${Bi.cx - dir * 10} ${yb - 6}" fill="none" stroke="${C_OB}" stroke-width="7" stroke-linecap="round"/>` +
+        g += `<g pointer-events="none">${fade}<path data-pa="1" d="M${A.cx} ${ya} Q${(A.cx + Bi.cx) / 2} ${ym} ${Bi.cx - dir * 10} ${yb - 6}" fill="none" stroke="${C_OB}" stroke-width="7" stroke-linecap="round"/>` +
           `<path d="M${Bi.cx} ${yb + 4} l${-dir * 6 - 12} -20 l${dir * 26} 2z" fill="${C_OB}"/></g>`;
       }
       ctx._arrow = null;
@@ -313,6 +409,13 @@
     coach: [HELPBTN],
     parse, plan,
   };
-  TK.define(def);
+  TK.define(def); if (window.AwsajTask) window.AwsajTask.hook(def);   // the set-up's own task (tk/scale.js)
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { pour: ['🫗 Pour and compare', c => TK.open('pour', c)] });
+})();
+/* picture cards by name (match and compare, sort circles): a thing that only the scale draws (melon, can, bucket, bag, balloon) shows its
+   picture, not a word card */
+(function () {
+  'use strict';
+  const T = window.AwsajThing, A = window.AwsajThings; if (!T || !A || T._things) return; T._things = 1; const f0 = T.svg;
+  T.svg = function (n, x, y, z) { const h = f0(n, x, y, z), g = /<text/.test(h) && A[String(n).toLowerCase()]; if (!g) return h; if (typeof g === 'string') return `<svg x="${x - z / 2}" y="${y - z / 2}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${g}</svg>`; const q = z / Math.max(g[0], g[1]); return `<g transform="translate(${x - g[0] * q / 2} ${y - g[1] * q / 2}) scale(${q})">${g[2]}</g>`; };
 })();

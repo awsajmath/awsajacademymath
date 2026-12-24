@@ -201,6 +201,24 @@
   },
   {
    "n": 23,
+   "say": "Count the cubes in 1 layer. Then count the layers.",
+   "ask": "How many cubes are in 1 layer?",
+   "look_for": {
+    "right": "8 × 3 = 24 cm³",
+    "mistake": "Counts only the cubes on the outside."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Some cubes are hidden. Find the volume.",
+   "ask": "What is under the top layer?",
+   "look_for": {
+    "right": "9 + 6 = 15 cubic units",
+    "mistake": "Writes 9: does not count the hidden cubes and the top layer together."
+   }
+  },
+  {
+   "n": 25,
    "say": "Find 3 numbers that multiply to 24.",
    "ask": "What is 4 × 3 × 2?",
    "look_for": {

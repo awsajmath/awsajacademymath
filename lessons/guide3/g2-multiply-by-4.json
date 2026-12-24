@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we multiply by 4 using equal groups and doubling.", "ask": "What is 3 × 4?", "look_for": {"right": "12", "mistake": "Says 6: doubles 3 only once."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 20?", "look_for": {"right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides", "mistake": "Writing 38: adding 2 ones."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many sides does the shape have?", "look_for": {"right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides", "mistake": "Writes 7 for box 4: misses a side when counting round."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many sides does the shape have?", "look_for": {"right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides", "mistake": "Writes 7 for box 4: misses a side when counting around."}},
   {"n": 4, "say": "Look at our path: today we multiply by 4.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count in 3s and use the 3 times table to multiply and divide.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is double 6?", "look_for": {"right": "5: 16 · 6: 12 · 7: 3", "mistake": "Writing 8: adding 2."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many groups of 4 are there?", "look_for": {"right": "5: 16 · 6: 12 · 7: 3", "mistake": "Answering 12: the total."}},
@@ -19,7 +19,7 @@
   {"n": 17, "say": "Try Rashid's way with 5 × 4.", "ask": "Is Rashid correct?", "look_for": {"right": "Yes. 5 → 10 → 20, and 5 × 4 = 20", "mistake": "Says No: doubles 5 only once and gets 10."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Is Rashid right about doubling twice?", "look_for": {"right": "1: 5 · 4 · 20 · 2: 12 · 12 · 3: 7 × 4 = 28 · 4: Yes. 5 → 10 → 20, and 5 × 4 = 20", "mistake": "Says No: doubles 5 only once and gets 10, not 20."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What two facts match the array?", "look_for": {"right": "4 × 5 = 20, 5 × 4 = 20", "mistake": "Writing the same fact twice."}},
-  {"n": 20, "say": "Find how many pencils in 8 sets, then compare with 29.", "ask": "Are there enough pencils?", "look_for": {"right": "8 × 4 = 32. Yes, 32 is more than 29", "mistake": "Stopping at 32 and not answering yes or no."}},
+  {"n": 20, "say": "Find how many markers in 9 sets, then compare with 34.", "ask": "Are there enough markers?", "look_for": {"right": "9 × 4 = 36. Yes, 36 is more than 34", "mistake": "Stopping at 36 and not answering yes or no."}},
   {"n": 21, "say": "Double 11, then double the answer again.", "ask": "What is 11 × 4?", "look_for": {"right": "22, 44. 11 × 4 = 44", "mistake": "Writes 22: doubles 11 only once."}},
   {"n": 22, "say": "Find how many liters in 7 bottles, then compare with 30.", "ask": "Are 7 bottles enough?", "look_for": {"right": "7 × 4 = 28. No, 28 is less than 30", "mistake": "Saying yes because 28 is close to 30."}},
   {"n": 23, "say": "Double 6, then double the answer again.", "ask": "What is 6 × 4?", "look_for": {"right": "6 → 12 → 24. 6 × 4 = 24", "mistake": "Writes 12: doubles 6 only once."}}

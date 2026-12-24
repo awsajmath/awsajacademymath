@@ -83,7 +83,7 @@ L = dict(
 )
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.C.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>In a growing shape pattern, find what is added each step, then add it again to draw or work out the next step: “Each step adds ___ squares. Step ___ has ___ squares.”</p>
@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Build the steps with square tiles or counters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Square tiles and grid paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw the next step and complete a table. Leave the ★★★ problems until + 2 and + 3 patterns are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 8, 11. Shows: finds + 3 and draws the next step.</li><li>3, 5, 7, 9, 11. Shows: uses a rule to predict step 5.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 8, 11. Shows: finds + 3 and draws the next step.</li></ul>
 <h4>Show call</h4><p>Faisal's step 10: “How many squares really?” (20.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Each step adds ___ squares. Step ___ has ___ squares.”</p><h4>Support</h4><p>Square tiles, grid paper and colored pencils.</p>""",
@@ -121,7 +121,7 @@ for p, g in zip(L["prereq"], [
         watch="Counting the corner twice (6). Response: “Touch each square once.”",
         stuck="Gate: if counting is not accurate, build the figure with tiles first."),
     _gd(point="Extend an add rule.", say="“5, 7, 9: what is added?”",
-        ell="Frame: “It adds ___.”", tier2="Hop on a number line.",
+        ell="Frame: “It adds ___.”", tier2="Jump on a number line.",
         watch="Writing 10. Response: “It adds 2 each time.”"),
     _gd(point="Continue a repeating pattern.", say="“Say it: circle, triangle…”",
         ell="Chorus the pattern with a clap.", tier2="Use real shapes to continue.",
@@ -152,7 +152,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “It adds ___, then ___.”", tier2="Build each staircase with tiles.",
         watch="Writing 9 (adding 3 again). Response: “Count the new row: 4.”"),
     _gd(point="Use a table to extend.", say="“What is added each step?”", student="“17, then 21.”",
-        ell="Frame: “13 plus 4 is ___.”", tier2="Hop in 4s on a number line.",
+        ell="Frame: “13 plus 4 is ___.”", tier2="Jump in 4s on a number line.",
         watch="Writing 15. Response: “Add 4, not 2.”"),
     _gd(point="A step number is not a square count (Faisal).", say="“How many rows? How many in each row?”", student="“No. Step 10 has 2 rows of 10: 20.”",
         ell="Frame: “Step 10 has ___ squares.”", tier2="Extend the table to step 10.",
@@ -178,7 +178,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Odd numbers grow by 2.",
         steps="1. 1, 3, 5: adds 2. 2. 7, 9.",
         tell="“What do you notice about these numbers?” (All odd.)", ell="Frame: “It adds ___ each time.”",
-        tier2="Hop on a number line.", watch="Writing 6. Response: “Add 2 to 5.”"),
+        tier2="Jump on a number line.", watch="Writing 6. Response: “Add 2 to 5.”"),
     _gd(point="★★ T shapes: + 3.",
         steps="1. Count the orange squares: 3. 2. 10 + 3 = 13.",
         tell="“One new square on each end and one at the bottom.”", ell="Frame: “Step 4 has ___.”",
@@ -266,18 +266,18 @@ def TILES(rule, steps, n):
 
 SUPP = {
     "prereq": [SP(["Build the L with 5 tiles.", "Move each tile to a line as you count."], ["Number each square in the picture 1 to 5."], "“Touch each square once.”", [GR]),
-               SP(["Hop a counter on a number track: 5, 7, 9.", "Hop 2 more: 11."], ["Draw jumps of + 2 on a number line."], "“It adds 2 each time.”", [{"k": "numberline", "from": 0, "to": 12, "jumps": [[5, 7, "+ 2"], [7, 9, "+ 2"], [9, 11, "+ 2"]]}]),
+               SP(["Jump a counter on a number track: 5, 7, 9.", "Jump 2 more: 11."], ["Draw jumps of + 2 on a number line."], "“It adds 2 each time.”", [{"k": "numberline", "from": 0, "to": 12, "jumps": [[5, 7, "+ 2"], [7, 9, "+ 2"], [9, 11, "+ 2"]]}]),
                SP(["Lay real shapes: circle, triangle, circle, triangle.", "Say the pattern and put the next one."], ["Ring each circle, triangle pair."], "“The unit circle, triangle repeats.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1}])],
     "ido": [SP(TILES("Add 1 tile on top and 1 on the right.", 4, 9), ["Color the new squares orange in each step.", "Table: 3, 5, 7, 9."], "“The same L, 1 more up and 1 more right.”", [RT("× 2 + 1"), GR]),
             SP(TILES("Add a new column of 2.", 5, 10), ["Ring each column of 2.", "Count in 2s: 2, 4, 6, 8, 10."], "“Each step adds a column of 2.”", [RT("× 2", (1, 2, 3, 4, 5)), GR]),
             SP(TILES("Add 1 tile to the end of each of the 4 arms.", 4, 17), ["Color the 4 new squares orange.", "13 + 4 = 17."], "“4 arms, 1 new square on each.”", [RT("× 4 + 1"), GR])],
     "wedo": [SP(TILES("Add 1 tile to the row.", 4, 5), ["Draw step 4: a row of 5."], "“Each step adds 1.”", [RT("+ 1"), GR]),
              SP(TILES("Add a new column, 1 taller each time.", 4, 10), ["Write the jumps under the table: + 2, + 3, + 4."], "“The amount added grows by 1.”", [{"k": "numberline", "from": 0, "to": 10, "jumps": [[1, 3, "+ 2"], [3, 6, "+ 3"], [6, 10, "+ 4"]]}, GR]),
-             SP(["Build the plus with tiles: 5, 9, 13.", "Add 4 tiles, then 4 more."], ["Hop in 4s on a number line: 13, 17, 21."], "“Add 4 each step.”", [{"k": "numberline", "from": 5, "to": 21, "step": 1, "jumps": [[13, 17, "+ 4"], [17, 21, "+ 4"]]}]),
+             SP(["Build the plus with tiles: 5, 9, 13.", "Add 4 tiles, then 4 more."], ["Jump in 4s on a number line: 13, 17, 21."], "“Add 4 each step.”", [{"k": "numberline", "from": 5, "to": 21, "step": 1, "jumps": [[13, 17, "+ 4"], [17, 21, "+ 4"]]}]),
              SP(["Build steps 1 to 3 with 2 rows of cubes.", "Step 10: 2 rows of 10 cubes."], ["Draw step 10 as 2 rows of 10.", "Count in 2s or 10s: 20."], "“Step 10 has 2 rows of 10: 20.”", [RT("× 2", (1, 2, 3, 10)), {"k": "array", "rows": 2, "cols": 10, "showTotal": True}])],
     "youdo": [SP(TILES("Add 2 tiles to the row.", 4, 7), ["Draw a row of 7 squares."], "“Each step adds 2.”", [RT("× 2 - 1"), GR]),
               SP(["Build steps 1 to 5 with 2 rows of cubes.", "Count each: 2, 4, 6, 8, 10."], ["Write the table to step 5.", "Check each sentence with the table."], "“Adding 2 to an even number gives an even number.”", [RT("× 2", (1, 2, 3, 4, 5)), GR]),
-              SP(TILES("Add 4 tiles to the row.", 4, 16), ["Hop in 4s: 4, 8, 12, 16."], "“Each step adds 4.”", [RT("× 4"), GR]),
+              SP(TILES("Add 4 tiles to the row.", 4, 16), ["Jump in 4s: 4, 8, 12, 16."], "“Each step adds 4.”", [RT("× 4"), GR]),
               SP(["Build 3 rows of cubes: 3, 6.", "Add a column of 3 each time: 9, 12, 15."], ["Count in 3s on a number line."], "“Each step adds a column of 3.”", [RT("× 3", (1, 2, 3, 4, 5)), GR]),
               SP(["Start with 4 counters.", "Add 3 counters 3 times: 7, 10, 13."], ["Number line: start at 4, 3 jumps of 3."], "“Step 1 to step 4 is 3 jumps.”", [{"k": "numberline", "from": 0, "to": 16, "jumps": [[4, 7, "+ 3"], [7, 10, "+ 3"], [10, 13, "+ 3"]]}]),
               SP(TILES("Add 1 tile to each end of the top and 1 at the bottom.", 4, 13), ["Color the 3 new squares orange.", "10 + 3 = 13."], "“3 new squares each step.”", [RT("× 3 + 1"), GR]),

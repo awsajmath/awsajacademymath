@@ -23,7 +23,7 @@
   {"n": 21, "say": "Saad and Mo have 10 candies in all.", "ask": "How many candies does Mo have?", "look_for": {"right": "6 candies. 4 + 6 = 10", "mistake": "Writes 4: gives Saad's part."}},
   {"n": 22, "say": "Let's check Nasser.", "ask": "Is Nasser right?", "look_for": {"right": "No. The frame is not full. 5 + 5 = 10", "mistake": "Says Yes: does not see the empty square."}},
   {"n": 23, "say": "Let's check this sentence.", "ask": "Do 8 and 2 make 10?", "look_for": {"right": "True. 8 + 2 = 10, the frame is full", "mistake": "Circles False: miscounts the 8 red."}},
-  {"n": 24, "say": "Let's find the empty swings.", "ask": "How many swings are empty?", "look_for": {"right": "5 swings. 5 + 5 = 10", "mistake": "Writes 10: counts all the swings."}},
-  {"n": 25, "say": "Let's check 10 red and 0 yellow.", "ask": "Is it a bond to 10?", "look_for": {"right": "Yes. 10 + 0 = 10", "mistake": "Says No: thinks 0 is not a part."}},
+  {"n": 24, "say": "Let's find the empty seats.", "ask": "How many seats are empty?", "look_for": {"right": "3 seats. 7 + 3 = 10", "mistake": "Writes 10: counts all the seats."}},
+  {"n": 25, "say": "Let's check 0 red and 10 yellow.", "ask": "Is it a bond to 10?", "look_for": {"right": "Yes. 0 + 10 = 10", "mistake": "Says No: thinks 0 is not a part."}},
   {"n": 26, "say": "Let's make 2 bonds to 10 of our own.", "ask": "What 2 ways make 10?", "look_for": {"right": "Any 2 bonds, for example 3 + 7 = 10 and 5 + 5 = 10", "mistake": "Leaves an empty square, or makes the same bond twice."}}
  ]}

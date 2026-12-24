@@ -77,115 +77,115 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.G3 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Number_line_to_1000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step pre 2",
-      "rule": "ccss",
-      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step pre 2",
-      "rule": "ccss",
-      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Number_line_to_1000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Round_to_the_nearest_100 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step post 1",
-      "rule": "ccss",
-      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step post 1",
-      "rule": "ccss",
-      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Number_line_to_1000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step post 2",
-      "rule": "ccss",
-      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step post 2",
-      "rule": "ccss",
-      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Number_line_to_1000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Round_to_the_nearest_100 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step postb 1",
-      "rule": "ccss",
-      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step postb 1",
-      "rule": "ccss",
-      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step postb 1",
-      "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Number_line_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step postb 2",
+      "where": "RUNG.counting-place-value.G3 Step pre 2",
       "rule": "ccss",
       "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step postb 2",
+      "where": "RUNG.counting-place-value.G3 Step pre 2",
       "rule": "ccss",
       "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step postb 2",
+      "where": "RUNG.counting-place-value.G3 Step pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G3_Number_line_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G3 Step postb 6",
+      "where": "RUNG.counting-place-value.G3 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Round_to_the_nearest_100 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step post 1",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step post 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Number_line_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step post 2",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step post 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Number_line_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Round_to_the_nearest_100 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step postb 1",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step postb 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Number_line_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step postb 2",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step postb 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Number_line_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Round_to_the_nearest_100 as the lesson has it"
      }
     ]
    },
@@ -206,32 +206,32 @@
        ],
        "review": true,
        "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow.",
+       "prompt": "Find the midpoint of 800 and 900.",
+       "form_prompt": "Find the midpoint of 800 and 900. The midpoint is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "800",
+       "answer": "850",
        "accept": [
-        "800"
+        "850"
        ],
-       "paper_answer": "800",
-       "answer_full": "800 (each interval is 100)",
+       "paper_answer": "850",
+       "answer_full": "850 (900 − 800 = 100, 100 ÷ 2 = 50, 800 + 50 = 850)",
        "points": 1,
-       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the midpoint of 800 and 900.\" Read the answer line: \"The midpoint is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the midpoint of 800 and 900.\" Read the answer line: \"The midpoint is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "The midpoint is ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g3-number-line-to-1000/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "nline"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -247,23 +247,22 @@
        ],
        "review": true,
        "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. How many do you complete? Type the number. Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Each interval is 250. Find B.",
+       "form_prompt": "Each interval is 250. Find B. B = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "200; 300",
+       "answer": "250",
        "accept": [
-        "200; 300",
-        "200, 300"
+        "250"
        ],
-       "paper_answer": "200",
-       "answer_full": "200 · 300",
+       "paper_answer": "B = 250",
+       "answer_full": "B = 250 (the midpoint of 0 and 500)",
        "points": 1,
-       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Each interval is 250. Find B.\" Point to the picture. Read the answer line: \"B = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each interval is 250. Find B.\" Point to the picture. Read the answer line: \"B = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "B = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-pre-2.png",
@@ -272,7 +271,7 @@
         "title": "Number line to 1,000",
         "url": "/lessons/g3-number-line-to-1000/",
         "week": "W00",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "nline"
        },
        "how": "as in the lesson, no number to change",
@@ -429,32 +428,33 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.1",
-       "prompt": "Round 230 to the nearest 100.",
-       "form_prompt": "Round 230 to the nearest 100. 230 rounds to ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Round 44 and 250 to the nearest 100.",
+       "form_prompt": "Round 44 and 250 to the nearest 100. 44 rounds to (a) ___ 250 rounds to (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "200",
+       "answer": "0; 300",
        "accept": [
-        "200"
+        "0; 300",
+        "0, 300"
        ],
-       "paper_answer": "200",
-       "answer_full": "200",
+       "paper_answer": "300",
+       "answer_full": "0 · 300",
        "points": 1,
-       "help": "Say: \"Round 230 to the nearest 100.\" Point to the picture. Read the answer line: \"230 rounds to blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 230 to the nearest 100.\" Point to the picture. Read the answer line: \"230 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 44 and 250 to the nearest 100.\" Read the answer line: \"44 rounds to blank 250 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 44 and 250 to the nearest 100.\" Read the answer line: \"44 rounds to blank 250 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "230 rounds to ___",
+       "answer_line": "44 rounds to ___ 250 rounds to ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
         "url": "/lessons/g3-round-to-the-nearest-100/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "half"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -479,21 +479,20 @@
        ],
        "review": true,
        "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Write the numbers the arrows point to.",
-       "form_prompt": "Write the numbers the arrows point to. Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Write the number at the arrow.",
+       "form_prompt": "Write the number at the arrow.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "200; 400",
+       "answer": "800",
        "accept": [
-        "200; 400",
-        "200, 400"
+        "800"
        ],
-       "paper_answer": "200",
-       "answer_full": "200 · 400 (each interval is 100)",
+       "paper_answer": "800",
+       "answer_full": "800 (each interval is 100)",
        "points": 1,
-       "help": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -504,7 +503,7 @@
         "title": "Number line to 1,000",
         "url": "/lessons/g3-number-line-to-1000/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "nline"
        },
        "how": "as in the lesson, no number to change",
@@ -521,21 +520,21 @@
        ],
        "review": true,
        "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Write the numbers the arrows point to.",
-       "form_prompt": "Write the numbers the arrows point to. Type the 2 answers in order, with a ; between them.",
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. 0, 100, (a) ___, (b) ___, 400, 500. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "600; 900",
+       "answer": "200; 300",
        "accept": [
-        "600; 900",
-        "600, 900"
+        "200; 300",
+        "200, 300"
        ],
-       "paper_answer": "600",
-       "answer_full": "600 · 900 (each interval is 100)",
+       "paper_answer": "200",
+       "answer_full": "200 · 300",
        "points": 1,
-       "help": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -546,7 +545,7 @@
         "title": "Number line to 1,000",
         "url": "/lessons/g3-number-line-to-1000/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "nline"
        },
        "how": "as in the lesson, no number to change",
@@ -701,22 +700,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.1",
-       "prompt": "Round 750 to the nearest 100.",
-       "form_prompt": "Round 750 to the nearest 100. 750 rounds to ___",
+       "prompt": "Round 230 to the nearest 100.",
+       "form_prompt": "Round 230 to the nearest 100. 230 rounds to ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "800",
+       "answer": "200",
        "accept": [
-        "800"
+        "200"
        ],
-       "paper_answer": "800",
-       "answer_full": "800 (halfway goes to the next hundred)",
+       "paper_answer": "200",
+       "answer_full": "200",
        "points": 1,
-       "help": "Say: \"Round 750 to the nearest 100.\" Point to the picture. Read the answer line: \"750 rounds to blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 750 to the nearest 100.\" Point to the picture. Read the answer line: \"750 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 230 to the nearest 100.\" Point to the picture. Read the answer line: \"230 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 230 to the nearest 100.\" Point to the picture. Read the answer line: \"230 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "750 rounds to ___",
+       "answer_line": "230 rounds to ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-post-6.png",
@@ -725,7 +724,7 @@
         "title": "Round to the nearest 100",
         "url": "/lessons/g3-round-to-the-nearest-100/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "half"
        },
        "how": "as in the lesson, no number to change",
@@ -751,32 +750,33 @@
        ],
        "review": true,
        "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Find the midpoint of 800 and 900.",
-       "form_prompt": "Find the midpoint of 800 and 900. The midpoint is ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the numbers the arrows point to.",
+       "form_prompt": "Write the numbers the arrows point to. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "850",
+       "answer": "200; 400",
        "accept": [
-        "850"
+        "200; 400",
+        "200, 400"
        ],
-       "paper_answer": "850",
-       "answer_full": "850 (900 − 800 = 100, 100 ÷ 2 = 50, 800 + 50 = 850)",
+       "paper_answer": "200",
+       "answer_full": "200 · 400 (each interval is 100)",
        "points": 1,
-       "help": "Say: \"Find the midpoint of 800 and 900.\" Read the answer line: \"The midpoint is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the midpoint of 800 and 900.\" Read the answer line: \"The midpoint is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The midpoint is ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-postb-1.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g3-number-line-to-1000/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "nline"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -792,22 +792,23 @@
        ],
        "review": true,
        "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Each interval is 250. Find B.",
-       "form_prompt": "Each interval is 250. Find B. B = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the numbers the arrows point to.",
+       "form_prompt": "Write the numbers the arrows point to. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "250",
+       "answer": "600; 900",
        "accept": [
-        "250"
+        "600; 900",
+        "600, 900"
        ],
-       "paper_answer": "B = 250",
-       "answer_full": "B = 250 (the midpoint of 0 and 500)",
+       "paper_answer": "600",
+       "answer_full": "600 · 900 (each interval is 100)",
        "points": 1,
-       "help": "Say: \"Each interval is 250. Find B.\" Point to the picture. Read the answer line: \"B = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each interval is 250. Find B.\" Point to the picture. Read the answer line: \"B = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "B = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-postb-2.png",
@@ -816,7 +817,7 @@
         "title": "Number line to 1,000",
         "url": "/lessons/g3-number-line-to-1000/",
         "week": "W00",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": "nline"
        },
        "how": "as in the lesson, no number to change",
@@ -971,33 +972,32 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.1",
-       "prompt": "Round 44 and 250 to the nearest 100.",
-       "form_prompt": "Round 44 and 250 to the nearest 100. 44 rounds to (a) ___ 250 rounds to (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Round 750 to the nearest 100.",
+       "form_prompt": "Round 750 to the nearest 100. 750 rounds to ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "0; 300",
+       "answer": "800",
        "accept": [
-        "0; 300",
-        "0, 300"
+        "800"
        ],
-       "paper_answer": "300",
-       "answer_full": "0 · 300",
+       "paper_answer": "800",
+       "answer_full": "800 (halfway goes to the next hundred)",
        "points": 1,
-       "help": "Say: \"Round 44 and 250 to the nearest 100.\" Read the answer line: \"44 rounds to blank 250 rounds to blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 44 and 250 to the nearest 100.\" Read the answer line: \"44 rounds to blank 250 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 750 to the nearest 100.\" Point to the picture. Read the answer line: \"750 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 750 to the nearest 100.\" Point to the picture. Read the answer line: \"750 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "44 rounds to ___ 250 rounds to ___",
+       "answer_line": "750 rounds to ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-postb-6.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
         "url": "/lessons/g3-round-to-the-nearest-100/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "half"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1049,12 +1049,6 @@
    ]
   }
  ],
- "not_used": [
-  {
-   "step": "g3-round-to-the-nearest-10-100-or-1000",
-   "role": "prerequisite",
-   "why": "G3_Round_to_nearest_10_100_or_1000: no problem makes a parallel item"
-  }
- ],
+ "not_used": [],
  "dropped": {}
 }

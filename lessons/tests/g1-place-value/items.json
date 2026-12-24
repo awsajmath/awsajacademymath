@@ -554,46 +554,41 @@
        "id": "G1_NBT_1-standard-pre-8",
        "n": 8,
        "ccss": [
-        "1.NBT.A.1"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
        "review": false,
-       "ccss_label": "1.NBT.A.1",
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "85; 90",
+       "answer": "15",
        "accept": [
-        "85; 90",
-        "85, 90"
+        "15"
        ],
-       "paper_answer": "85, 90",
-       "answer_full": "85, 90",
+       "paper_answer": "15",
+       "answer_full": "15",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "70, 75, 80, ___ , ___ , 95",
+       "answer_line": "There are ___ cubes.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-8.png",
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+        "week": "W01",
+        "problem": "You Do 4",
+        "helper": "cube_rows"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "60": "70",
-        "85": "95",
-        "65": "75",
-        "70": "80",
-        "75": "85",
-        "80": "90"
+        "35": "15"
        }
       }
      ],
@@ -906,42 +901,36 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "65; 70",
+       "answer": "26",
        "accept": [
-        "65; 70",
-        "65, 70"
+        "26"
        ],
-       "paper_answer": "65, 70",
-       "answer_full": "65, 70",
+       "paper_answer": "26 cubes",
+       "answer_full": "26 cubes",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "50, 55, 60, ___ , ___ , 75",
+       "answer_line": "___ cubes",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-8.png",
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G1_Write_numbers_to_100_in_words",
+        "title": "Write numbers to 100 in words",
+        "url": "/lessons/g1-write-numbers-to-100-in-words/",
+        "week": "W02",
+        "problem": "You Do 5",
+        "helper": "cubes"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "60": "50",
-        "85": "75",
-        "65": "55",
-        "70": "60",
-        "75": "65",
-        "80": "70"
+        "36": "26"
        }
       }
      ]
@@ -1461,46 +1450,41 @@
        "id": "G1_NBT_1-priority-pre-8",
        "n": 8,
        "ccss": [
-        "1.NBT.A.1"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
        "review": false,
-       "ccss_label": "1.NBT.A.1",
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "85; 90",
+       "answer": "76",
        "accept": [
-        "85; 90",
-        "85, 90"
+        "76"
        ],
-       "paper_answer": "85, 90",
-       "answer_full": "85, 90",
+       "paper_answer": "76",
+       "answer_full": "76",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "70, 75, 80, ___ , ___ , 95",
+       "answer_line": "There are ___ cubes.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-8.png",
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+        "week": "W01",
+        "problem": "Exit ticket 2",
+        "helper": "cube_rows"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "60": "70",
-        "85": "95",
-        "65": "75",
-        "70": "80",
-        "75": "85",
-        "80": "90"
+        "46": "76"
        }
       }
      ],
@@ -1813,42 +1797,36 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "65; 70",
+       "answer": "16",
        "accept": [
-        "65; 70",
-        "65, 70"
+        "16"
        ],
-       "paper_answer": "65, 70",
-       "answer_full": "65, 70",
+       "paper_answer": "16 cubes",
+       "answer_full": "16 cubes",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "50, 55, 60, ___ , ___ , 75",
+       "answer_line": "___ cubes",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-8.png",
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G1_Write_numbers_to_100_in_words",
+        "title": "Write numbers to 100 in words",
+        "url": "/lessons/g1-write-numbers-to-100-in-words/",
+        "week": "W02",
+        "problem": "You Do 5",
+        "helper": "cubes"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "60": "50",
-        "85": "75",
-        "65": "55",
-        "70": "60",
-        "75": "65",
-        "80": "70"
+        "36": "16"
        }
       }
      ]
@@ -2118,43 +2096,36 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
+       "prompt": "Count back.",
+       "form_prompt": "Count back. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "85; 90",
+       "answer": "118; 117; 116",
        "accept": [
-        "85; 90",
-        "85, 90"
+        "118; 117; 116",
+        "118, 117, 116"
        ],
-       "paper_answer": "85, 90",
-       "answer_full": "85, 90",
+       "paper_answer": "118, 117, 116",
+       "answer_full": "118, 117, 116",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count back.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count back.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "70, 75, 80, ___ , ___ , 95",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-5.png",
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W02",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "week": "W03",
+        "problem": "You Do 5",
+        "helper": "trk"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "60": "70",
-        "85": "95",
-        "65": "75",
-        "70": "80",
-        "75": "85",
-        "80": "90"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_NBT_1-essential-pre-6",
@@ -2380,43 +2351,36 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.A.1",
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them.",
+       "prompt": "Count on to 120.",
+       "form_prompt": "Count on to 120. Type the 4 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "65; 70",
+       "answer": "117; 118; 119; 120",
        "accept": [
-        "65; 70",
-        "65, 70"
+        "117; 118; 119; 120",
+        "117, 118, 119, 120"
        ],
-       "paper_answer": "65, 70",
-       "answer_full": "65, 70",
+       "paper_answer": "117, 118, 119, 120",
+       "answer_full": "117, 118, 119, 120",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "50, 55, 60, ___ , ___ , 75",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-5.png",
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W02",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "week": "W03",
+        "problem": "You Do 2",
+        "helper": "trk"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "60": "50",
-        "85": "75",
-        "65": "55",
-        "70": "60",
-        "75": "65",
-        "80": "70"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_NBT_1-essential-post-6",
@@ -2485,7 +2449,7 @@
      "PK": {
       "slug": "pk-build-numbers-beyond-10-10-13",
       "lesson": "PK_Build_numbers_beyond_10_10_13",
-      "title": "Build numbers beyond 10 (10 -13)"
+      "title": "Build numbers beyond 10 (10-13)"
      },
      "K": {
       "slug": "k-understand-11-12-and-13",
@@ -2605,7 +2569,7 @@
     "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-part1-PK-1.png",
     "source_lesson": {
      "id": "PK_Build_numbers_beyond_10_10_13",
-     "title": "Build numbers beyond 10 (10 -13)",
+     "title": "Build numbers beyond 10 (10-13)",
      "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
      "week": "W00",
      "problem": "Exit ticket 1",
@@ -2627,13 +2591,22 @@
     "review": false,
     "ccss_label": "K.CC.B.4 · K.CC.B.5",
     "prompt": "1. Count the strawberries. 2. Find the picture with 10.",
-    "form_prompt": "1. Count the strawberries. 2. Find the picture with 10.",
+    "form_prompt": "1. Count the strawberries: (a) ___ 2. Find the picture with 10. Type frame or hands: (b) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "9 strawberries",
+    "answer": "9; frame",
     "accept": [
-     "9 strawberries"
+     "9; frame",
+     "9, frame",
+     "9; ten frame",
+     "9, ten frame",
+     "9; the ten frame",
+     "9, the ten frame",
+     "9; the frame",
+     "9, the frame",
+     "9 strawberries; frame",
+     "9 strawberries, frame"
     ],
     "paper_answer": "9 strawberries",
     "answer_full": "9 strawberries (“nine”); the full ten frame shows 10",
@@ -2797,12 +2770,14 @@
     "prompt": "Who made the greater number? Circle the name.",
     "form_prompt": "Who made the greater number? Circle the name.",
     "form": "as on paper",
-    "kind": "text",
-    "choices": [],
-    "answer": "Ali 11, Noor 18",
+    "kind": "choice",
+    "choices": [
+     "Ali",
+     "Noor"
+    ],
+    "answer": "Noor",
     "accept": [
-     "Ali 11, Noor 18",
-     "ali 11, noor 18"
+     "Noor"
     ],
     "paper_answer": "Ali 11, Noor 18",
     "answer_full": "Ali 11, Noor 18. Noor made the greater number.",

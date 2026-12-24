@@ -1,5 +1,5 @@
 {
- "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
+ "about": "Strand assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Measurement",
  "slug": "measurement",
  "pass_mark": 2,
@@ -199,9 +199,9 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "How long is the crayon?",
-       "form_prompt": "How long is the crayon?",
-       "help": "Look at the ruler. How long is the crayon in centimeters?",
+       "prompt": "How long is the pencil?",
+       "form_prompt": "How long is the pencil? ___ cm",
+       "help": "Look at the ruler. How long is the pencil in centimeters?",
        "kind": "measure",
        "choices": [],
        "answer": "9 cm",
@@ -213,10 +213,11 @@
         "nine",
         "nine centimeters"
        ],
-       "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
+       "read_aloud": "Look at the ruler. How long is the pencil in centimeters?",
        "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 9",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G1-A1.png",
-       "source_lesson": "g1-compare-lengths-and-heights"
+       "source_lesson": "g1-compare-lengths-and-heights",
+       "scoring": "auto"
       },
       {
        "id": "MEA-G1-A2",
@@ -248,9 +249,9 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Order the towers, starting with the tallest.",
-       "form_prompt": "Order the towers, starting with the tallest.",
-       "help": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
+       "prompt": "Order the lengths. Start with the longest.",
+       "form_prompt": "Order the lengths. Start with the longest.",
+       "help": "Look at the belt, the rope and the string. Write the letters in order. Start with the longest.",
        "kind": "text",
        "choices": [],
        "answer": "B, C, A",
@@ -263,10 +264,10 @@
         "b c a",
         "bca"
        ],
-       "read_aloud": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
-       "picture": "towers([5, 9, 7]): three cube towers A, B and C on one line (5, 9 and 7 cubes); 3 letter boxes",
+       "read_aloud": "Look at the belt, the rope and the string. Write the letters in order. Start with the longest.",
+       "picture": "A belt (4 long), B rope (8), C string (6), all from the same start, a dashed line from the end of the string; 3 letter boxes",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G1-A3.png",
-       "source_lesson": "g1-order-lengths-and-heights"
+       "source_lesson": "g1-compare-lengths-with-a-string"
       }
      ]
     },
@@ -804,9 +805,9 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "How long is the crayon?",
-       "form_prompt": "How long is the crayon?",
-       "help": "Look at the ruler. How long is the crayon in centimeters?",
+       "prompt": "How long is the pencil?",
+       "form_prompt": "How long is the pencil? ___ cm",
+       "help": "Look at the ruler. How long is the pencil in centimeters?",
        "kind": "measure",
        "choices": [],
        "answer": "8 cm",
@@ -818,10 +819,11 @@
         "eight",
         "eight centimeters"
        ],
-       "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
+       "read_aloud": "Look at the ruler. How long is the pencil in centimeters?",
        "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 8",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G1-B1.png",
-       "source_lesson": "g1-compare-lengths-and-heights"
+       "source_lesson": "g1-compare-lengths-and-heights",
+       "scoring": "auto"
       },
       {
        "id": "MEA-G1-B2",
@@ -853,9 +855,9 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Order the towers, starting with the tallest.",
-       "form_prompt": "Order the towers, starting with the tallest.",
-       "help": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
+       "prompt": "Order the lengths. Start with the longest.",
+       "form_prompt": "Order the lengths. Start with the longest.",
+       "help": "Look at the scarf, the pen and the string. Write the letters in order. Start with the longest.",
        "kind": "text",
        "choices": [],
        "answer": "A, C, B",
@@ -868,10 +870,10 @@
         "a c b",
         "acb"
        ],
-       "read_aloud": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
-       "picture": "towers([8, 4, 6]): three cube towers A, B and C on one line (8, 4 and 6 cubes); 3 letter boxes",
+       "read_aloud": "Look at the scarf, the pen and the string. Write the letters in order. Start with the longest.",
+       "picture": "A scarf (8 long), B pen (3), C string (5), all from the same start, a dashed line from the end of the string; 3 letter boxes",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G1-B3.png",
-       "source_lesson": "g1-order-lengths-and-heights"
+       "source_lesson": "g1-compare-lengths-with-a-string"
       }
      ]
     },
@@ -1240,5 +1242,5 @@
   }
  },
  "title": "Strand placement test: Measurement",
- "restored": "Tim 16 Dec: the hand-made strand tests of 28 Nov, word for word; only the name (Strand placement test) and CCSS codes on each problem changed. render_strand_test.py skips this strand."
+ "restored": "Tim 16 Dec: the hand-made strand tests of 28 Nov, word for word; only the name (Strand placement test) and CCSS codes on each problem changed. render_strand_test.py skips this strand. 23 Dec: Grade 1 question 9 (order 3 towers) is now order 3 lengths with a string, from a new lesson (Tim)."
 }

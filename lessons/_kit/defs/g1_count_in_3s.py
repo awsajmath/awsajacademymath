@@ -64,7 +64,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count the counters in 3s.", svg=groups(5, 3), work=f'<div class="vis">{trk([3, None, None, None, None], **T)}</div>', a="6, 9, 12, 15"),
         dict(stars=1, prompt="Count in 3s. Fill in the missing numbers.", work=f'<div class="vis">{trk([0, 3, None, None, 12, None, None, 21], **T)}</div>', a="6, 9, 15, 18"),
-        dict(stars=1, wide=True, prompt="Circle the numbers you say when you count in 3s from 0.", svg=nl(0, 16, 16, labels="all", draw=True, W=660, fs=21), a="3, 6, 9, 12, 15"),
+        dict(stars=1, wide=True, prompt="Circle the numbers you say when you count in 3s from 0.", svg=nl(0, 16, 16, labels="all", draw=True, W=660, fs=21), a="3, 6, 9, 12, 15 (0 is right too)"),
         dict(stars=2, prompt="Count back in 3s. Fill in the missing numbers.", work=f'<div class="vis">{trk([60, 57, None, None, None, 45], **T)}</div>', a="54, 51, 48"),
         dict(stars=2, prompt="Count in 3s. Fill in the missing numbers.", work=f'<div class="vis">{trk([18, 21, None, None, None, None], **T)}</div>', a="24, 27, 30, 33"),
         dict(stars=2, prompt="Count in 3s from 0. Do you say these numbers?", work=f'<p class="frame">9: {YN}</p><p class="frame">11: {YN}</p>', a="9: Yes · 11: No"),
@@ -97,7 +97,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partners take turns: A says one number, B checks with 3 fingers and says the next.</p>
 <h4>Watch for</h4><ul><li><b>Says 34 counting back from 36:</b> “Take away 3, not 2.”</li><li><b>Agrees that 30 fits:</b> “What is 28 add 3?”</li></ul>
 <p>We Do 1 is partly worked: the towers are counted to 15. Students count the last tower and write 18.</p>
-<h4>If stuck</h4><p>Hop on a hundred square, 3 squares each time.</p>""",
+<h4>If stuck</h4><p>Jump on a hundred square, 3 squares each time.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a hundred square, counters and plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count forward in 3s from 0. Leave counting back and from other numbers (★★) and the reasoning (★★★) until the forward count is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>72, 75. Shows: counts in 3s from a larger number.</li><li>87, 84, 81. Shows: counts back in 3s.</li></ul>
@@ -116,7 +116,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: count in 3s, patter
                        tier2="Use real plates of 3 counters before the track.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count in 2s.", say="“Add 2 each time.”", ell="Clap on each number.",
-        tier2="Hop on a hundred square.", watch="Writing 7. Response: “Add 2, not 1.”",
+        tier2="Jump on a hundred square.", watch="Writing 7. Response: “Add 2, not 1.”",
         stuck="Gate: if students cannot count in 2s, practice with pairs of cubes first."),
     _gd(point="Add 3 to a number.", say="“Start at 6, count on 3.”", ell="Count on with 3 fingers.",
         tier2="Use a number line.", watch="Writing 8. Response: “Count on 3: 7, 8, 9.”"),
@@ -136,10 +136,10 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Count in 3s to 27.", say="“What do we add each time?”", student="“9, 12, 15, 18, 21, 24.”",
-        ell="Clap 3 times between numbers.", tier2="Hop on a hundred square.",
+        ell="Clap 3 times between numbers.", tier2="Jump on a hundred square.",
         watch="Writing 14. Response: “12 add 3. Count on 3 fingers.”"),
     _gd(point="Count back in 3s.", say="“Take away 3 each time.”", student="“33, 30, 27, 24, 21, 18.”",
-        ell="Point down for “back”.", tier2="Hop back on a hundred square.",
+        ell="Point down for “back”.", tier2="Jump back on a hundred square.",
         watch="Writing 34. Response: “Take away 3, not 2.”"),
     _gd(point="Find a missing 3 on a hundred square.", say="“Count in 3s and touch each one.”", student="“Dalal misses 18.”",
         ell="Frame: “Dalal misses ___.”", tier2="Count aloud with a finger on each square.",
@@ -153,13 +153,13 @@ for p, g in zip(L["youdo"], [
         tell="“Add 3 each time.”", ell="Frame: “I count in 3s.”", tier2="Use real counters on plates.",
         watch="Counting every counter in 1s. Response: “Say only the plate totals.”"),
     _gd(point="Fill gaps counting in 3s.", steps="1. Read 0, 3. 2. Add 3: 6, then 9. 3. 12 is given. 4. Add 3: 15, 18.",
-        tell="“Check: the next given number must fit.”", ell="Say the count aloud.", tier2="Hop on a hundred square.",
+        tell="“Check: the next given number must fit.”", ell="Say the count aloud.", tier2="Jump on a hundred square.",
         watch="Writing 5, 7. Response: “Add 3, not 2.”"),
     _gd(point="Find the 3s on a number line.", steps="1. Start at 0. 2. Jump 3: circle 3. 3. Jump 3 again: circle 6. 4. Keep going to 15.",
         tell="“Count 3 marks each jump.”", ell="Frame: “I circle ___.”", tier2="Draw the jumps first.",
         watch="Circling 2, 4, 6. Response: “Jump 3, not 2.”"),
     _gd(point="★★ Count back in 3s.", steps="1. Read 60, 57. 2. Take away 3: 54. 3. Then 51, 48. 4. Check: 48 take away 3 is 45.",
-        tell="“Back means smaller.”", ell="Point down for “back”.", tier2="Hop back on a hundred square.",
+        tell="“Back means smaller.”", ell="Point down for “back”.", tier2="Jump back on a hundred square.",
         watch="Writing 55. Response: “Take away 3, not 2.”"),
     _gd(point="★★ Count in 3s past 30.", steps="1. Read 18, 21. 2. Add 3: 24. 3. Then 27, 30. 4. Then 33.",
         tell="“Count on 3 fingers each time.”", ell="Frame: “___ add 3 is ___.”", tier2="Use a hundred square.",
@@ -267,9 +267,9 @@ add_support(L, {
     "ido": [
         S(["Build towers of 3, 6, 9, 12, 15 cubes.", "Add 3 cubes to make each new tower.", "Build 2 more: 18, 21."], ["Draw the towers as bars.", "Write the totals under them."],
           "“Each tower is 3 more. 15, 18, 21.”", [{"k": "counters", "n": 21, "rows": 3}]),
-        S(["Put a counter on 0 on a number track.", "Hop 3 squares each time.", "Say where it lands."], ["Draw a number line 0 to 15.", "Draw jumps of 3."],
+        S(["Put a counter on 0 on a number track.", "Jump 3 squares each time.", "Say where it lands."], ["Draw a number line 0 to 15.", "Draw jumps of 3."],
           "“Each jump is 3. 6 add 3 is 9.”", [J3(0, 5)]),
-        S(["Put a counter on 36 on a 100 square.", "Hop 3 squares: 39, 42, 45."], ["Draw jumps of 3 from 30 to 45.", "Write the landing numbers."],
+        S(["Put a counter on 36 on a 100 square.", "Jump 3 squares: 39, 42, 45."], ["Draw jumps of 3 from 30 to 45.", "Write the landing numbers."],
           "“36 and 3 more is 39. Add 3 again: 42.”", [J3(30, 5)]),
     ],
     "wedo": [
@@ -279,25 +279,25 @@ add_support(L, {
           "“Take away 3 each time: 36, 33, 30.”", [J3(39, 8, back=True)]),
         S(["Put counters on the 3s on a 100 square.", "Count in 3s and touch each counter.", "Which 3s number has no color?"], ["Color the 3s from 3 to 30.", "Find the gap after 15."],
           "“15 and 3 more is 18. 18 is missing.”", [H3(30)]),
-        S(["Put counters on 22, 25, 28 on a 100 square.", "Hop 3 from 28.", "It lands on 31, not 30."], ["Draw jumps of 3 from 22.", "Write 25, 28, 31, 34, 37."],
+        S(["Put counters on 22, 25, 28 on a 100 square.", "Jump 3 from 28.", "It lands on 31, not 30."], ["Draw jumps of 3 from 22.", "Write 25, 28, 31, 34, 37."],
           "“28 add 3 is 31. 30 is wrong.”", [J3(22, 5)]),
     ],
     "youdo": [
         S(["Put 3 counters on each of 5 plates.", "Touch each plate: 3, 6, 9, 12, 15."], ["Draw 5 plates of 3 dots.", "Write the count under each."], "“Each plate adds 3. 15.”", [PL(5)]),
-        S(["Hop a counter in 3s on a number track from 0 to 21."], ["Draw jumps of 3 from 0 to 21.", "Write 6, 9, 15, 18."], "“3 more than 3 is 6. 3 more than 12 is 15.”", [J3(0, 7)]),
-        S(["Put a counter on 0 on a number track.", "Hop 3 each time to 15.", "Put a cube on each landing number."], ["Draw jumps of 3 on the line.", "Circle the landing numbers."],
+        S(["Jump a counter in 3s on a number track from 0 to 21."], ["Draw jumps of 3 from 0 to 21.", "Write 6, 9, 15, 18."], "“3 more than 3 is 6. 3 more than 12 is 15.”", [J3(0, 7)]),
+        S(["Put a counter on 0 on a number track.", "Jump 3 each time to 15.", "Put a cube on each landing number."], ["Draw jumps of 3 on the line.", "Circle the landing numbers."],
           "“3, 6, 9, 12, 15. Each jump is 3.”", [J3(0, 5)]),
         S(["Make 20 plates of 3 (60).", "Take away 1 plate each time."], ["Draw jumps of 3 back from 60 to 45."], "“60 take away 3 is 57. Then 54, 51, 48.”", [J3(60, 5, back=True)]),
-        S(["Put a counter on 18 on a 100 square.", "Hop 3 squares each time."], ["Draw jumps of 3 from 18 to 33."], "“21, then 24, 27, 30, 33.”", [J3(18, 5)]),
-        S(["Hop in 3s on a 100 square from 0.", "Does the counter land on 9? On 11?"], ["Color the 3s to 15.", "Is 11 colored?"], "“9 is in the 3s. 11 is between 9 and 12.”", [H3(30)]),
+        S(["Put a counter on 18 on a 100 square.", "Jump 3 squares each time."], ["Draw jumps of 3 from 18 to 33."], "“21, then 24, 27, 30, 33.”", [J3(18, 5)]),
+        S(["Jump in 3s on a 100 square from 0.", "Does the counter land on 9? On 11?"], ["Color the 3s to 15.", "Is 11 colored?"], "“9 is in the 3s. 11 is between 9 and 12.”", [H3(30)]),
         S(["Put 12 counters for Khalid's stickers.", "Add 3 counters for each day, 4 times.", "Count: 24."], ["Draw a number line from 12.", "Draw 4 jumps of 3."],
           "“12, then 15, 18, 21, 24. One jump for each day.”", [J3(12, 4)]),
         S(["On a 100 square, put red counters on the 2s to 20.", "Put yellow counters on the 3s to 18.", "Find squares with both colors."], ["Color the 2s and ring the 3s.", "List the numbers with both: 6, 12, 18."],
           "“6, 12 and 18 are in both counts.”", [{"k": "hundred", "window": [1, 20], "multiples": 2, "shade": [3, 6, 9, 12, 15, 18]}]),
     ],
     "exit": [
-        S(["Hop in 3s on a 100 square from 63."], ["Draw jumps of 3 from 63 to 78."], "“69 add 3 is 72. Then 75, 78.”", [J3(63, 5)]),
-        S(["Hop back in 3s on a 100 square from 90."], ["Draw jumps of 3 back from 90."], "“90 take away 3 is 87. Then 84, 81.”", [J3(90, 3, back=True)]),
+        S(["Jump in 3s on a 100 square from 63."], ["Draw jumps of 3 from 63 to 78."], "“69 add 3 is 72. Then 75, 78.”", [J3(63, 5)]),
+        S(["Jump back in 3s on a 100 square from 90."], ["Draw jumps of 3 back from 90."], "“90 take away 3 is 87. Then 84, 81.”", [J3(90, 3, back=True)]),
     ],
 })
 
@@ -436,7 +436,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'Show the 2nd missing number.', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}, {'prompt': 'Show the 3rd missing number.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 6, 9, 12 and 15 (or holds up the cards): 6, 9, 12, 15', tool={'k': 'equalgroups', 'groups': 5, 'each': 3, 'total': 15}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'Show the 2nd missing number.', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}, {'prompt': 'Show the 3rd missing number.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}], correct_when='Says 6, 9, 15 and 18 (or holds up the cards): 6, 9, 15, 18', tool={'k': 'numberline', 'from': 0, 'to': 21, 'jumps': [[0, 3, '+3'], [3, 6, '+3'], [6, 9, '+3'], [9, 12, '+3'], [12, 15, '+3'], [15, 18, '+3'], [18, 21, '+3']]}),
-        dict(mode='point', prompt='Point to the numbers you say when you count in 3s from 0.', correct_when='Points to 3, 6, 9, 12, 15', tool={'k': 'numberline', 'from': 0, 'to': 15, 'jumps': [[0, 3, '+3'], [3, 6, '+3'], [6, 9, '+3'], [9, 12, '+3'], [12, 15, '+3']]}),
+        dict(mode='point', prompt='Point to the numbers you say when you count in 3s from 0.', correct_when='Points to 3, 6, 9, 12, 15 (0 is right too)', tool={'k': 'numberline', 'from': 0, 'to': 15, 'jumps': [[0, 3, '+3'], [3, 6, '+3'], [6, 9, '+3'], [9, 12, '+3'], [12, 15, '+3']]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [53, 54, 55], 'answer': 54, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [50, 51, 52], 'answer': 51, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [47, 48, 49], 'answer': 48, 'card': 'number'}], correct_when='Says 54, 51 and 48 (or holds up the cards): 54, 51, 48', tool={'k': 'numberline', 'from': 45, 'to': 60, 'jumps': [[60, 57, '−3'], [57, 54, '−3'], [54, 51, '−3'], [51, 48, '−3'], [48, 45, '−3']]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [23, 24, 25], 'answer': 24, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [26, 27, 28], 'answer': 27, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [32, 33, 34], 'answer': 33, 'card': 'number'}], correct_when='Says 24, 27, 30 and 33 (or holds up the cards): 24, 27, 30, 33', tool={'k': 'numberline', 'from': 18, 'to': 33, 'jumps': [[18, 21, '+3'], [21, 24, '+3'], [24, 27, '+3'], [27, 30, '+3'], [30, 33, '+3']]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___: Yes.', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}, {'prompt': '___: No.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}], correct_when='Says 9 and 11 (or holds up the cards): 9: Yes · 11: No', tool={'k': 'numberline', 'from': 0, 'to': 30, 'step': 1, 'labels': 'ends'}),

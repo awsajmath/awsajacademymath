@@ -114,7 +114,8 @@
    "Find the first different column."
   ],
   "answer": "2.7 > 2.55 and 46.30 = 46.3.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [[{"k": "pv", "cols": "T O . t h", "rows": ["2.7", "2.55"]}, {"k": "pv", "cols": "T O . t h", "rows": ["46.30", "46.3"]}], {"k": "pv", "cols": "T O . t h", "rows": ["2.70", "2.55"], "hl": ["t"]}, {"k": "pv", "cols": "T O . t h", "rows": ["46.30", "46.30"]}, {"k": "eq", "rows": ["2.7 > 2.55", "46.30 = 46.3"], "size": 48}]
  },
  "exit-1": {
   "goal": "We find: 0.45, 0.654, 0.546 and 0.405 in order, smallest first.",
@@ -132,7 +133,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 0.405, 0.45, 0.546, 0.654.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["0.45", "0.654", "0.546", "0.405"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.450", "0.654", "0.546", "0.405"], "ring": [[0, "th"]]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.450", "0.654", "0.546", "0.405"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.450", "0.654", "0.546", "0.405"], "hl": ["h"], "ring": [[0, "h"], [3, "h"]]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.405", "0.450", "0.546", "0.654"]}, {"k": "eq", "rows": ["0.405 < 0.45 < 0.546 < 0.654"], "size": 30}]]
  },
  "youdo-4": {
   "goal": "We find: the number less than 0.7.",
@@ -243,7 +245,23 @@
    "2 tenths is more.",
    "Rashid is not right."
   ],
-  "answer": "No. 0.2 > 0.13: 2 tenths are more than 1 tenth."
+  "answer": "No. 0.2 > 0.13: 2 tenths are more than 1 tenth.",
+  "pic": {
+   "fp": "1zi293",
+   "make": [
+    ["Take a hundred square. Color 2 tenths. That is 2 full columns. It shows 0.2.", {"k": "sq100", "n": [20], "names": ["0.2"]}],
+    ["Take a new square. Color 13 hundredths. It shows 0.13.", {"k": "sq100", "n": [20, 13], "names": ["0.2", "0.13"]}],
+    ["Count the full columns. How many tenths are in each number?", {"+": 1}],
+    ["0.2 has 2 full columns. 0.13 has 1. Which square has more color?", {"+": 1, "names": ["2 tenths", "1 tenth"]}]
+   ],
+   "see": [
+    ["Read what Rashid says. Point to 0.13 and 0.2.", {"k": "own", "marks": []}],
+    ["Write the 2 numbers in a chart. Look at the tenths. How many in each?", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": ["0.2", "0.13"], "hl": ["t"]}]],
+    ["0.2 has 2 tenths. 0.13 has 1 tenth. Now find them on a line.", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 0, "hi": 0.3, "step": 0.01, "lab": 0.1, "fmt": "d1", "pts": [[0.2, "0.2", "o"], [0.13, "0.13", "g"]]}]],
+    ["0.2 has 1 digit after the point. 0.13 has 2. Does more digits mean greater?", [{"k": "own", "marks": [], "h": 130}, {"k": "sq100", "n": [20, 13], "names": ["0.2", "0.13"]}]],
+    ["So circle Yes or No. Then write < or > in 0.2 ? 0.13.", [{"k": "cards", "items": [["Yes", "Rashid is right"], ["No", "Rashid is not right"]]}, {"k": "eq", "rows": ["0.2 ? 0.13"]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 0.32 with 3 decimal places, then < or > for 0.32 and 0.302.",
@@ -260,7 +278,26 @@
    "2 hundredths is more.",
    "0.32 > 0.302."
   ],
-  "answer": "0.32 = 0.320, and 0.32 > 0.302."
+  "answer": "0.32 = 0.320, and 0.32 > 0.302.",
+  "pic": {
+   "fp": "14h892c",
+   "make": [
+    ["Make 0.32 with counters.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 3, "h": 2}]}],
+    ["Look at the thousandths. How many counters are there?", {"+": 1, "hl": ["th"]}],
+    ["There are none. Now make 0.302 in the row under it.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 3, "h": 2}, {"t": 3, "th": 2}]}],
+    ["Compare the tenths. Are they the same?", {"+": 1, "hl": ["t"]}],
+    ["Yes, 3 and 3. Now compare the hundredths. Which row has more?", {"+": 1, "hl": ["h"]}]
+   ],
+   "see": [
+    ["Write 0.32 in a chart. The thousandths place is empty.", {"k": "pv", "cols": "O . t h th", "rows": ["0.32"], "ring": [[0, "th"]]}],
+    ["Which digit can you write there so the value stays the same?", {"k": "pv", "cols": "O . t h th", "rows": ["0.32?"]}],
+    ["Now write 0.302 under it. Compare the tenths first.", {"k": "pv", "cols": "O . t h th", "rows": ["0.32?", "0.302"], "hl": ["t"]}],
+    ["The tenths are the same. Go to the next place. Compare the hundredths.", {"+": 1, "hl": ["h"]}],
+    ["Look at the 2 numbers on a line. Which one is further right?", {"k": "line", "lo": 0.3, "hi": 0.33, "step": 0.001, "lab": 0.01, "fmt": "d2", "pts": [[0.32, "0.32", "o"], [0.302, "0.302", "g"]]}],
+    ["So write 0.32 with 3 decimal places. Then write < or >.", [{"k": "pv", "cols": "O . t h th", "rows": ["0.32?", "0.302"], "hl": ["h"]}, {"k": "cards", "items": ["<", ">"]}]]
+   ]
+  },
+  "fill": ["0"]
  },
  "wedo-2": {
   "goal": "We find: the heights in order, smallest first.",
@@ -278,7 +315,32 @@
    "Smallest first."
   ],
   "answer": "Smallest first: 1.405 m, 1.45 m, 1.5 m, 1.54 m.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "1dmg3jw",
+   "make": [
+    ["Cut a paper strip 1.5 m long.", {"k": "bar", "rows": [{"lab": "1.5 m", "parts": [[1.5, "", "o"]]}]}],
+    ["Cut strips for 1.45 m, 1.405 m and 1.54 m. Start them all at the same line.", {"k": "bar", "rows": [{"lab": "1.5 m", "parts": [[1.5, "", "o"]]}, {"lab": "1.45 m", "parts": [[1.45, "", "g"]]}, {"lab": "1.405 m", "parts": [[1.405, "", "p"]]}, {"lab": "1.54 m", "parts": [[1.54, "", "b"]]}]}],
+    ["Look at the ends. Find the shortest strip. Put it on top.", {"+": 1}],
+    ["Put the next longer strip under it. Do it again until all 4 are in order.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the 4 heights. All have 1 meter.", {"k": "own", "marks": []}],
+    ["Write them in a chart. 1.5 and 1.45 have empty places. What do we write there?", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.5"], ["1.45 m", "1.45"], ["1.405 m", "1.405"], ["1.54 m", "1.54"]]}]],
+    ["Write 0 in the empty places. The value stays the same. Now compare the tenths.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "hl": ["t"]}]],
+    ["2 numbers have 4 tenths. 2 numbers have 5 tenths. Which pair is smaller?", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "ring": [[1, "t"], [2, "t"]]}]],
+    ["The pair with 4 tenths is smaller. Compare their hundredths: 5 and 0.", [{"k": "own", "marks": [["ring", 140, 2, 141.6, 68], ["ring", 295.6, 2, 160.2, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "ring": [[1, "h"], [2, "h"]]}]],
+    ["Now the pair with 5 tenths. Compare their hundredths: 0 and 4.", [{"k": "own", "marks": [["ring", 3, 2, 123, 68], ["ring", 469.8, 2, 141.6, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "ring": [[0, "h"], [3, "h"]]}]],
+    ["So write the 4 heights. Start with the smallest.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [["ring", 140, 2, 141.6, 68], ["ring", 295.6, 2, 160.2, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "ring": [[1, "h"], [2, "h"]]}],
+    [{"k": "own", "marks": [["ring", 3, 2, 123, 68], ["ring", 469.8, 2, 141.6, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "ring": [[0, "h"], [3, "h"]]}],
+    [{"k": "cards", "items": [["1.405 m", "1st"], ["1.45 m", "2nd"], ["1.5 m", "3rd"], ["1.54 m", "4th"]], "w": 4}, {"k": "pv", "cols": "O . t h th", "rows": [["1.405 m", "1.405"], ["1.45 m", "1.450"], ["1.5 m", "1.500"], ["1.54 m", "1.540"]]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: all the numbers equal to 2.5.",
@@ -296,7 +358,30 @@
    "2.05 is not equal."
   ],
   "answer": "2.50, 2.500 and 2 and 5 tenths are equal to 2.5.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "pic": {
+   "fp": "94cj0r",
+   "make": [
+    ["Make 2.5 with counters: 2 ones and 5 tenths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "t": 5}]}],
+    ["Make 2.50 under it. 0 hundredths means no hundredth counters. Does it look the same?", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "t": 5}, {"O": 2, "t": 5}]}],
+    ["Now make 2.05 under 2.5. Does it look the same?", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "t": 5}, {"O": 2, "h": 5}]}],
+    ["Make 2.005 under 2.5. Does it look the same?", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "t": 5}, {"O": 2, "th": 5}]}]
+   ],
+   "see": [
+    ["Write 2.5 in the chart: 2 ones and 5 tenths.", {"k": "pv", "cols": "O . t h th", "rows": ["2.5"], "hl": ["t"]}],
+    ["Write 2.50 and 2.500 under it. Look at the 5. The end zeros add nothing.", {"k": "pv", "cols": "O . t h th", "rows": ["2.5", "2.50", "2.500"], "hl": ["t"]}],
+    ["Write 2.05 and 2.005. Look at the 5 again. Now it is in a new place.", {"k": "pv", "cols": "O . t h th", "rows": ["2.5", "2.50", "2.500", "2.05", "2.005"], "hl": ["t"]}],
+    ["2 and 5 tenths in words: 2 ones and 5 tenths. Compare it with 2.5.", {"k": "pv", "cols": "O . t", "rows": [["2.5", "2.5"], ["2 and 5 tenths", "2.5"]], "hl": ["t"]}],
+    ["So circle every number with 2 ones and 5 tenths, and nothing more.", {"k": "cards", "items": ["2.50", "2.05", "2.500", "2.005", "2 and 5 tenths"], "w": 3}]
+   ],
+   "write": [
+    {"k": "pv", "cols": "O . t h th", "rows": ["2.5"], "hl": ["t"]},
+    {"k": "pv", "cols": "O . t h th", "rows": ["2.5", "2.50", "2.500"], "hl": ["t"]},
+    {"k": "pv", "cols": "O . t h th", "rows": ["2.5", "2.50", "2.500", "2.05", "2.005"], "hl": ["t"]},
+    {"k": "pv", "cols": "O . t", "rows": [["2.5", "2.5"], ["2 and 5 tenths", "2.5"]], "hl": ["t"]},
+    {"k": "cards", "items": ["2.50", "2.05", "2.500", "2.005", "2 and 5 tenths"], "w": 3, "now": [0, 2, 4]}
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the masses in order, smallest first.",
@@ -314,7 +399,32 @@
    "Smallest first."
   ],
   "answer": "Smallest first: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "rk545h",
+   "make": [
+    ["Make 3.2 with counters. Make 3.02 in the row under it.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 3, "t": 2}, {"O": 3, "h": 2}]}],
+    ["Now make 3.202 and 3.022 in the next rows.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 3, "t": 2}, {"O": 3, "h": 2}, {"O": 3, "t": 2, "th": 2}, {"O": 3, "h": 2, "th": 2}]}],
+    ["Look at the tenths. Which 2 rows have no tenths?", {"+": 1, "hl": ["t"]}],
+    ["Rows 2 and 4 have no tenths. They are smaller. Now compare their thousandths.", {"+": 1, "hl": ["th"]}]
+   ],
+   "see": [
+    ["Look at the 4 masses. All have 3 kilograms.", {"k": "own", "marks": []}],
+    ["Write them in a chart. Some places at the end are empty. What do we write there?", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.2"], ["3.02 kg", "3.02"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]]}]],
+    ["Write 0 in the empty places. The value stays the same. Now compare the tenths.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "hl": ["t"]}]],
+    ["2 numbers have 0 tenths. 2 numbers have 2 tenths. Which pair is smaller?", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[1, "t"], [3, "t"]]}]],
+    ["The pair with 0 tenths is smaller. Their hundredths are the same. Compare the thousandths.", [{"k": "own", "marks": [["ring", 158.6, 2, 160.2, 68], ["ring", 525.6, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[1, "th"], [3, "th"]]}]],
+    ["Now the pair with 2 tenths. Compare the thousandths again.", [{"k": "own", "marks": [["ring", 3, 2, 141.6, 68], ["ring", 332.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[0, "th"], [2, "th"]]}]],
+    ["So write the 4 masses. Start with the smallest.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[1, "t"], [3, "t"]]}],
+    [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[1, "t"], [3, "t"]]}],
+    [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[1, "t"], [3, "t"]]}],
+    [{"k": "cards", "items": [["3.02 kg", "1st"], ["3.022 kg", "2nd"], ["3.2 kg", "3rd"], ["3.202 kg", "4th"]], "w": 4}, {"k": "pv", "cols": "O . t h th", "rows": [["3.02 kg", "3.020"], ["3.022 kg", "3.022"], ["3.2 kg", "3.200"], ["3.202 kg", "3.202"]]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: a number greater than 0.4 and less than 0.41.",
@@ -330,7 +440,23 @@
    "Count on in thousandths.",
    "Pick one."
   ],
-  "answer": "Any number from 0.401 to 0.409, for example 0.4 < 0.405 < 0.41."
+  "answer": "Any number from 0.401 to 0.409, for example 0.4 < 0.405 < 0.41.",
+  "note": "Many answers are possible: any number from 0.401 to 0.409, and longer decimals such as 0.4055.",
+  "pic": {
+   "fp": "l0xslf",
+   "make": [
+    ["Make 0.4 and 0.41 with counters. 0.41 has 1 more hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}, {"t": 4, "h": 1}]}],
+    ["Exchange the 1 hundredth for 10 thousandths. It is still 0.41.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}, {"t": 4, "th": 10}]}],
+    ["Take some thousandths away, but not all. Read your number. It is between 0.4 and 0.41.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}, {"t": 4, "th": 10}], "hl": ["th"]}]
+   ],
+   "see": [
+    ["Write both numbers with 3 places. 0.4 = 0.400 and 0.41 = 0.410.", {"k": "pv", "cols": "O . t h th", "rows": ["0.400", "0.410"]}],
+    ["Put them at the ends of a line. There are 10 equal jumps. Each jump is 0.001.", {"k": "line", "lo": 0.4, "hi": 0.41, "step": 0.001, "lab": "ends", "fmt": "d3"}],
+    ["The numbers between are greater than 0.400 and less than 0.410.", {"k": "line", "lo": 0.4, "hi": 0.41, "step": 0.001, "lab": "ends", "fmt": "d3", "shade": [[0.4, 0.41]]}],
+    ["So pick one mark inside the line. Count the jumps from 0.400 and write it.", [{"k": "line", "lo": 0.4, "hi": 0.41, "step": 0.001, "lab": "ends", "fmt": "d3", "shade": [[0.4, 0.41]]}, {"k": "eq", "rows": ["0.4 < ? < 0.41"]}]]
+   ]
+  },
+  "fill": ["0.405"]
  },
  "youdo-7": {
   "goal": "We decide: is Noor right that 0.8 is less than 0.75?",
@@ -346,7 +472,22 @@
    "8 tenths is more.",
    "Noor is not right."
   ],
-  "answer": "No. 0.8 = 0.80. 8 tenths are more than 7 tenths, so 0.8 > 0.75."
+  "answer": "No. 0.8 = 0.80. 8 tenths are more than 7 tenths, so 0.8 > 0.75.",
+  "pic": {
+   "fp": "y9jx9k",
+   "make": [
+    ["Take a hundred square. For 0.8, shade 8 columns.", {"k": "sq100", "n": [80], "names": ["0.8"]}],
+    ["Take one more. For 0.75, shade 7 columns and 5 small squares.", {"k": "sq100", "n": [80, 75], "names": ["0.8", "0.75"]}],
+    ["Count the full columns on each square. Which number covers more?", [{"k": "sq100", "n": [80, 75], "names": ["0.8", "0.75"]}, {"k": "cards", "items": ["8 columns", "7 columns and 5 squares"]}]]
+   ],
+   "see": [
+    ["Write 0.8 and 0.75 in the chart. Each digit goes in its own place.", {"k": "pv", "cols": "O . t h", "rows": ["0.8", "0.75"]}],
+    ["Write 0.8 as 0.80. The end zero adds nothing.", {"k": "pv", "cols": "O . t h", "rows": ["0.80", "0.75"]}],
+    ["Compare the tenths first. Noor compares 8 and 75, but the 8 is 8 tenths.", {"k": "pv", "cols": "O . t h", "rows": ["0.80", "0.75"], "hl": ["t"]}],
+    ["Put both numbers on a line. Which one is farther right?", {"k": "line", "lo": 0.7, "hi": 0.85, "step": 0.01, "lab": 0.05, "fmt": "d2", "pts": [[0.8, "0.8"], [0.75, "0.75", "b"]]}],
+    ["So decide: is 0.8 less than 0.75? Circle Yes or No. Explain with tenths.", [{"k": "pv", "cols": "O . t h", "rows": ["0.80", "0.75"], "hl": ["t"]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 503 − 276 = .",
@@ -365,5 +506,28 @@
    "503 − 276 = 227."
   ],
   "answer": "503 − 276 = 227."
+ },
+ "warm-2": {
+  "goal": "We find: 1 fourth of 24.",
+  "steps": [
+   "1 fourth is 1 of 4 equal parts.",
+   "Share 24 into 4 equal parts.",
+   "So 24 ÷ 4 = 6. 1 fourth of 24 is 6."
+  ],
+  "why": "To find 1 fourth, divide by 4.",
+  "say": [
+   "Share 24 into 4 equal parts.",
+   "1 fourth of 24 is 6."
+  ],
+  "answer": "1 fourth of 24 is 6.",
+  "pic": {
+   "fp": "9ivmjo",
+   "see": [
+    ["Draw a bar for 24. Cut it into 4 equal parts. Each part is 1/4.", {"k": "bar", "rows": [{"n": [4, 6, "1/4", "w"], "top": "24"}]}],
+    ["Shade 1 part. This is 1 fourth of 24.", {"k": "bar", "rows": [{"n": [4, 6, "", "o"], "shade": 1, "top": "24", "under": [[0, 0, "?"]]}]}],
+    ["So share 24 into the 4 parts. Write how much is in 1 part.", [{"k": "bar", "rows": [{"n": [4, 6, "", "o"], "shade": 1, "top": "24", "under": [[0, 0, "?"]]}]}, {"k": "eq", "rows": ["24 ÷ 4 = ?"]}]]
+   ]
+  },
+  "fill": ["6", "6"]
  }
 }

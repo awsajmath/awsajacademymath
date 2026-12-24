@@ -519,9 +519,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "10; 10",
        "accept": [
-        "10"
+        "10; 10",
+        "10, 10"
        ],
        "paper_answer": "10",
        "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
@@ -530,7 +531,7 @@
        "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
        "model_boxes": true,
        "answer_line": "Each interval is worth ___ It counts up in ___ s.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-7.png",
        "source_lesson": {
@@ -861,16 +862,22 @@
        "answer": "70; 80",
        "accept": [
         "70; 80",
-        "70, 80"
+        "80; 70",
+        "60; 80",
+        "80; 60",
+        "70, 80",
+        "80, 70",
+        "60, 80",
+        "80, 60"
        ],
-       "paper_answer": "Halfway between 70 and 80",
-       "answer_full": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
+       "paper_answer": "Arrow halfway between 70 and 80. 75 is between 70 and 80 (60 and 80 is also right). It is an estimate because 75 is not on a mark.",
+       "answer_full": "Arrow halfway between 70 and 80. 75 is between 70 and 80 (60 and 80 is also right). It is an estimate because 75 is not on a mark.",
        "points": 1,
        "help": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "75 is between ___ and ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-7.png",
        "source_lesson": {
@@ -1165,7 +1172,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 600, 30 and 8. What is the whole? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1337,9 +1344,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "10; 10",
        "accept": [
-        "10"
+        "10; 10",
+        "10, 10"
        ],
        "paper_answer": "10",
        "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
@@ -1348,7 +1356,7 @@
        "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
        "model_boxes": true,
        "answer_line": "Each interval is worth ___ It counts up in ___ s.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-6.png",
        "source_lesson": {
@@ -1510,7 +1518,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 700, 30 and 5. What is the whole? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1684,16 +1692,22 @@
        "answer": "70; 80",
        "accept": [
         "70; 80",
-        "70, 80"
+        "80; 70",
+        "60; 80",
+        "80; 60",
+        "70, 80",
+        "80, 70",
+        "60, 80",
+        "80, 60"
        ],
-       "paper_answer": "Halfway between 70 and 80",
-       "answer_full": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
+       "paper_answer": "Arrow halfway between 70 and 80. 75 is between 70 and 80 (60 and 80 is also right). It is an estimate because 75 is not on a mark.",
+       "answer_full": "Arrow halfway between 70 and 80. 75 is between 70 and 80 (60 and 80 is also right). It is an estimate because 75 is not on a mark.",
        "points": 1,
        "help": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "75 is between ___ and ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-6.png",
        "source_lesson": {
@@ -2038,7 +2052,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 600, 30 and 8. What is the whole? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2383,7 +2397,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 700, 30 and 5. What is the whole? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2656,7 +2670,7 @@
      "PK": {
       "slug": "pk-build-numbers-beyond-10-10-13",
       "lesson": "PK_Build_numbers_beyond_10_10_13",
-      "title": "Build numbers beyond 10 (10 -13)"
+      "title": "Build numbers beyond 10 (10-13)"
      },
      "K": {
       "slug": "k-understand-10",
@@ -2823,7 +2837,7 @@
     "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-PK-1.png",
     "source_lesson": {
      "id": "PK_Build_numbers_beyond_10_10_13",
-     "title": "Build numbers beyond 10 (10 -13)",
+     "title": "Build numbers beyond 10 (10-13)",
      "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
      "week": "W00",
      "problem": "You Do 1",
@@ -3063,12 +3077,14 @@
     "prompt": "Who made the greater number? Circle the name.",
     "form_prompt": "Who made the greater number? Circle the name.",
     "form": "as on paper",
-    "kind": "text",
-    "choices": [],
-    "answer": "Ali 11, Noor 18",
+    "kind": "choice",
+    "choices": [
+     "Ali",
+     "Noor"
+    ],
+    "answer": "Noor",
     "accept": [
-     "Ali 11, Noor 18",
-     "ali 11, noor 18"
+     "Noor"
     ],
     "paper_answer": "Ali 11, Noor 18",
     "answer_full": "Ali 11, Noor 18. Noor made the greater number.",

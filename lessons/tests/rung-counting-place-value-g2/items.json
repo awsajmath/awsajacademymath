@@ -39,20 +39,20 @@
      "tested": true
     },
     {
-     "id": "G2_Read_write_numbers_to_1000",
-     "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
-     "week": "W00",
-     "codes": [
-      "2.NBT.A.3"
-     ],
-     "tested": true
-    },
-    {
      "id": "G2_Partition_numbers_to_1000",
      "title": "Partition numbers to 1,000",
      "week": "W00",
      "codes": [
       "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Read_write_numbers_to_1000",
+     "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+     "week": "W00",
+     "codes": [
       "2.NBT.A.3"
      ],
      "tested": true
@@ -67,21 +67,21 @@
      "tested": true
     },
     {
-     "id": "G2_Compare_numbers_to_1000",
-     "title": "Compare numbers to 1,000",
-     "week": "W00",
-     "codes": [
-      "2.NBT.A.4"
-     ],
-     "tested": true
-    },
-    {
      "id": "G2_Number_line_to_1000",
      "title": "Number line to 1,000",
      "week": "W00",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Compare_numbers_to_1000",
+     "title": "Compare numbers to 1,000",
+     "week": "W00",
+     "codes": [
+      "2.NBT.A.4"
      ],
      "tested": true
     }
@@ -92,21 +92,21 @@
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G2 Step pre 5",
+      "where": "RUNG.counting-place-value.G2 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G2 Step pre 6",
+      "where": "RUNG.counting-place-value.G2 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Partition_numbers_to_1000 as the lesson has it"
+      "msg": "no number to change: You Do 5 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G2 Step pre 12",
+      "where": "RUNG.counting-place-value.G2 Step pre 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Number_line_to_1000 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Number_line_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -116,39 +116,39 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G2 Step post 5",
+      "where": "RUNG.counting-place-value.G2 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G2 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Partition_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G2 Step post 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Number_line_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G2 Step postb 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G2 Step post 6",
+      "where": "RUNG.counting-place-value.G2 Step postb 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G2 Step post 12",
+      "where": "RUNG.counting-place-value.G2 Step postb 10",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Number_line_to_1000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G2 Step postb 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Partition_numbers_to_1000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G2 Step postb 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Partition_numbers_to_1000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G2 Step postb 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Number_line_to_1000 as the lesson has it"
      }
     ]
    },
@@ -170,7 +170,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 700, 10 and 9. What is the whole?",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -216,7 +216,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 600, 10 and 8. What is the whole?",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -256,6 +256,93 @@
        "id": "RUNG_counting-place-value_G2-rung-pre-3",
        "n": 3,
        "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Circle the value of the 3 in 390.",
+       "form_prompt": "Circle the value of the 3 in 390.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "3",
+        "30",
+        "300"
+       ],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "300",
+       "points": 1,
+       "help": "Say: \"Circle the value of the 3 in 390.\" Read the choices: \"3\", \"30\", \"300\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the value of the 3 in 390.\" Read the choices: \"3\", \"30\", \"300\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 30 300",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-partition-numbers-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Partition 206.",
+       "form_prompt": "Partition 206. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "200; 6",
+       "accept": [
+        "200; 6",
+        "200, 6"
+       ],
+       "paper_answer": "200 and 6",
+       "answer_full": "200 and 6",
+       "points": 1,
+       "help": "Say: \"Partition 206.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 206.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-partition-numbers-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-pre-5",
+       "n": 5,
+       "ccss": [
         "2.NBT.A.3"
        ],
        "review": false,
@@ -294,12 +381,12 @@
         "900": "600",
         "947": "625"
        },
-       "skill": 2,
+       "skill": 3,
        "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
       },
       {
-       "id": "RUNG_counting-place-value_G2-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_G2-rung-pre-6",
+       "n": 6,
        "ccss": [
         "2.NBT.A.3"
        ],
@@ -339,91 +426,8 @@
         "900": "700",
         "947": "716"
        },
-       "skill": 2,
+       "skill": 3,
        "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Partition 518.",
-       "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "500; 10; 8",
-       "accept": [
-        "500; 10; 8",
-        "500, 10, 8"
-       ],
-       "paper_answer": "518 = 500 + 10 + 8",
-       "answer_full": "518 = 500 + 10 + 8",
-       "points": 1,
-       "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "518 = ___ + ___ + ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
-        "url": "/lessons/g2-partition-numbers-to-1000/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "base10_hto"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-partition-numbers-to-1000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "50 and 7",
-       "answer_full": "50 and 7",
-       "points": 1,
-       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
-        "url": "/lessons/g2-partition-numbers-to-1000/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "pw"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-partition-numbers-to-1000"
       },
       {
        "id": "RUNG_counting-place-value_G2-rung-pre-7",
@@ -515,92 +519,6 @@
        "id": "RUNG_counting-place-value_G2-rung-pre-9",
        "n": 9,
        "ccss": [
-        "2.NBT.A.4"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "195 < 572",
-       "answer_full": "195 < 572",
-       "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-9.png",
-       "source_lesson": {
-        "id": "G2_Compare_numbers_to_1000",
-        "title": "Compare numbers to 1,000",
-        "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "pvt2"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "295": "195",
-        "372": "572"
-       },
-       "skill": 5,
-       "step": "g2-compare-numbers-to-1000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-pre-10",
-       "n": 10,
-       "ccss": [
-        "2.NBT.A.4"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 548 ___ 563",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "548 < 563",
-       "answer_full": "548 < 563",
-       "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 563\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 563\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "548 ___ 563",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-10.png",
-       "source_lesson": {
-        "id": "G2_Compare_numbers_to_1000",
-        "title": "Compare numbers to 1,000",
-        "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "538": "548",
-        "583": "563"
-       },
-       "skill": 5,
-       "step": "g2-compare-numbers-to-1000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-pre-11",
-       "n": 11,
-       "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
@@ -624,7 +542,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-11.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-9.png",
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -639,49 +557,136 @@
         "350": "150",
         "400": "200"
        },
-       "skill": 6,
+       "skill": 5,
        "step": "g2-number-line-to-1000"
       },
       {
-       "id": "RUNG_counting-place-value_G2-rung-pre-12",
-       "n": 12,
+       "id": "RUNG_counting-place-value_G2-rung-pre-10",
+       "n": 10,
        "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
        "review": false,
        "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. Each interval is ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the missing numbers.",
+       "form_prompt": "Write the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "100",
+       "answer": "200; 500; 800",
        "accept": [
-        "100"
+        "200; 500; 800",
+        "200, 500, 800"
        ],
-       "paper_answer": "100",
-       "answer_full": "100",
+       "paper_answer": "200, 500, 800",
+       "answer_full": "200, 500, 800",
        "points": 1,
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"Each interval is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"Each interval is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Each interval is ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-12.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-10.png",
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
         "week": "W00",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 6,
+       "skill": 5,
        "step": "g2-number-line-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-pre-11",
+       "n": 11,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "195 < 572",
+       "answer_full": "195 < 572",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-11.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pvt2"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "295": "195",
+        "372": "572"
+       },
+       "skill": 6,
+       "step": "g2-compare-numbers-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-pre-12",
+       "n": 12,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 548 ___ 563",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "548 < 563",
+       "answer_full": "548 < 563",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 563\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 563\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "548 ___ 563",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-12.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "538": "548",
+        "583": "563"
+       },
+       "skill": 6,
+       "step": "g2-compare-numbers-to-1000"
       }
      ]
     },
@@ -689,7 +694,7 @@
      "name": "After · Form A",
      "paper": "rung-counting-place-value-g2/rung-post.pdf",
      "key": "rung-counting-place-value-g2/rung-post-key.pdf",
-     "pages": 4,
+     "pages": 3,
      "minutes": 12,
      "items": [
       {
@@ -702,7 +707,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 700, 10 and 5. What is the whole?",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -748,7 +753,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 600, 40 and 6. What is the whole?",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -788,6 +793,89 @@
        "id": "RUNG_counting-place-value_G2-rung-post-3",
        "n": 3,
        "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Partition 518.",
+       "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "500; 10; 8",
+       "accept": [
+        "500; 10; 8",
+        "500, 10, 8"
+       ],
+       "paper_answer": "518 = 500 + 10 + 8",
+       "answer_full": "518 = 500 + 10 + 8",
+       "points": 1,
+       "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "518 = ___ + ___ + ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-3.png",
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-partition-numbers-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "50 and 7",
+       "answer_full": "50 and 7",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-4.png",
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-partition-numbers-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-post-5",
+       "n": 5,
+       "ccss": [
         "2.NBT.A.3"
        ],
        "review": false,
@@ -826,12 +914,12 @@
         "900": "600",
         "947": "615"
        },
-       "skill": 2,
+       "skill": 3,
        "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
       },
       {
-       "id": "RUNG_counting-place-value_G2-rung-post-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_G2-rung-post-6",
+       "n": 6,
        "ccss": [
         "2.NBT.A.3"
        ],
@@ -871,91 +959,8 @@
         "900": "800",
         "947": "839"
        },
-       "skill": 2,
+       "skill": 3,
        "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "What is the number? Complete the part-whole model.",
-       "form_prompt": "What is the number? Complete the part-whole model.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "315",
-       "accept": [
-        "315"
-       ],
-       "paper_answer": "315",
-       "answer_full": "315 · 300, 10 and 5",
-       "points": 1,
-       "help": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-5.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
-        "url": "/lessons/g2-partition-numbers-to-1000/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "hto_chart"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-partition-numbers-to-1000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Partition 234. Complete the part-whole model.",
-       "form_prompt": "Partition 234. Complete the part-whole model. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "200; 30; 4",
-       "accept": [
-        "200; 30; 4",
-        "200, 30, 4"
-       ],
-       "paper_answer": "200, 30 and 4",
-       "answer_full": "200, 30 and 4",
-       "points": 1,
-       "help": "Say: \"Partition 234. Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Partition 234. Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-6.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
-        "url": "/lessons/g2-partition-numbers-to-1000/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "base10_hto"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-partition-numbers-to-1000"
       },
       {
        "id": "RUNG_counting-place-value_G2-rung-post-7",
@@ -1047,92 +1052,6 @@
        "id": "RUNG_counting-place-value_G2-rung-post-9",
        "n": 9,
        "ccss": [
-        "2.NBT.A.4"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "265 < 342",
-       "answer_full": "265 < 342",
-       "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-9.png",
-       "source_lesson": {
-        "id": "G2_Compare_numbers_to_1000",
-        "title": "Compare numbers to 1,000",
-        "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "pvt2"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "295": "265",
-        "372": "342"
-       },
-       "skill": 5,
-       "step": "g2-compare-numbers-to-1000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-post-10",
-       "n": 10,
-       "ccss": [
-        "2.NBT.A.4"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 568 ___ 593",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "568 < 593",
-       "answer_full": "568 < 593",
-       "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"568 blank 593\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"568 blank 593\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "568 ___ 593",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-10.png",
-       "source_lesson": {
-        "id": "G2_Compare_numbers_to_1000",
-        "title": "Compare numbers to 1,000",
-        "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "538": "568",
-        "583": "593"
-       },
-       "skill": 5,
-       "step": "g2-compare-numbers-to-1000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-post-11",
-       "n": 11,
-       "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
@@ -1156,7 +1075,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-11.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-9.png",
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -1171,49 +1090,135 @@
         "350": "450",
         "400": "500"
        },
-       "skill": 6,
+       "skill": 5,
        "step": "g2-number-line-to-1000"
       },
       {
-       "id": "RUNG_counting-place-value_G2-rung-post-12",
-       "n": 12,
+       "id": "RUNG_counting-place-value_G2-rung-post-10",
+       "n": 10,
        "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
        "review": false,
        "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number.",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. Each interval is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "300",
+       "answer": "100",
        "accept": [
-        "300"
+        "100"
        ],
-       "paper_answer": "300",
-       "answer_full": "300",
+       "paper_answer": "100",
+       "answer_full": "100",
        "points": 1,
-       "help": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"Each interval is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"Each interval is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Each interval is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-12.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-10.png",
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
         "week": "W00",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 6,
+       "skill": 5,
        "step": "g2-number-line-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-post-11",
+       "n": 11,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "265 < 342",
+       "answer_full": "265 < 342",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-11.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pvt2"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "295": "265",
+        "372": "342"
+       },
+       "skill": 6,
+       "step": "g2-compare-numbers-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-post-12",
+       "n": 12,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 568 ___ 593",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "568 < 593",
+       "answer_full": "568 < 593",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"568 blank 593\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"568 blank 593\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "568 ___ 593",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-12.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "538": "568",
+        "583": "593"
+       },
+       "skill": 6,
+       "step": "g2-compare-numbers-to-1000"
       }
      ]
     },
@@ -1221,7 +1226,7 @@
      "name": "After · Form B",
      "paper": "rung-counting-place-value-g2/rung-postb.pdf",
      "key": "rung-counting-place-value-g2/rung-postb-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 12,
      "items": [
       {
@@ -1234,7 +1239,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 800, 30 and 6. What is the whole?",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1280,7 +1285,7 @@
        "review": false,
        "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The parts are 700, 40 and 5. What is the whole?",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1320,6 +1325,89 @@
        "id": "RUNG_counting-place-value_G2-rung-postb-3",
        "n": 3,
        "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "What is the number? Complete the part-whole model.",
+       "form_prompt": "What is the number? Complete the part-whole model.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "315",
+       "accept": [
+        "315"
+       ],
+       "paper_answer": "315",
+       "answer_full": "315 · 300, 10 and 5",
+       "points": 1,
+       "help": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "hto_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-partition-numbers-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Partition 234. Complete the part-whole model.",
+       "form_prompt": "Partition 234. Complete the part-whole model. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "200; 30; 4",
+       "accept": [
+        "200; 30; 4",
+        "200, 30, 4"
+       ],
+       "paper_answer": "200, 30 and 4",
+       "answer_full": "200, 30 and 4",
+       "points": 1,
+       "help": "Say: \"Partition 234. Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 234. Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-partition-numbers-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-postb-5",
+       "n": 5,
+       "ccss": [
         "2.NBT.A.3"
        ],
        "review": false,
@@ -1358,12 +1446,12 @@
         "900": "700",
         "947": "715"
        },
-       "skill": 2,
+       "skill": 3,
        "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
       },
       {
-       "id": "RUNG_counting-place-value_G2-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_G2-rung-postb-6",
+       "n": 6,
        "ccss": [
         "2.NBT.A.3"
        ],
@@ -1403,95 +1491,8 @@
         "900": "800",
         "947": "838"
        },
-       "skill": 2,
+       "skill": 3,
        "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-postb-5",
-       "n": 5,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Circle the value of the 3 in 390.",
-       "form_prompt": "Circle the value of the 3 in 390.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "3",
-        "30",
-        "300"
-       ],
-       "answer": "300",
-       "accept": [
-        "300"
-       ],
-       "paper_answer": "300",
-       "answer_full": "300",
-       "points": 1,
-       "help": "Say: \"Circle the value of the 3 in 390.\" Read the choices: \"3\", \"30\", \"300\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the value of the 3 in 390.\" Read the choices: \"3\", \"30\", \"300\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 30 300",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
-        "url": "/lessons/g2-partition-numbers-to-1000/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-partition-numbers-to-1000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Partition 206.",
-       "form_prompt": "Partition 206. Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "200; 6",
-       "accept": [
-        "200; 6",
-        "200, 6"
-       ],
-       "paper_answer": "200 and 6",
-       "answer_full": "200 and 6",
-       "points": 1,
-       "help": "Say: \"Partition 206.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Partition 206.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-6.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
-        "url": "/lessons/g2-partition-numbers-to-1000/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "pw"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-partition-numbers-to-1000"
       },
       {
        "id": "RUNG_counting-place-value_G2-rung-postb-7",
@@ -1583,92 +1584,6 @@
        "id": "RUNG_counting-place-value_G2-rung-postb-9",
        "n": 9,
        "ccss": [
-        "2.NBT.A.4"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "275 < 362",
-       "answer_full": "275 < 362",
-       "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-9.png",
-       "source_lesson": {
-        "id": "G2_Compare_numbers_to_1000",
-        "title": "Compare numbers to 1,000",
-        "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "pvt2"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "295": "275",
-        "372": "362"
-       },
-       "skill": 5,
-       "step": "g2-compare-numbers-to-1000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-postb-10",
-       "n": 10,
-       "ccss": [
-        "2.NBT.A.4"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 548 ___ 593",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "548 < 593",
-       "answer_full": "548 < 593",
-       "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 593\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 593\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "548 ___ 593",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-10.png",
-       "source_lesson": {
-        "id": "G2_Compare_numbers_to_1000",
-        "title": "Compare numbers to 1,000",
-        "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "538": "548",
-        "583": "593"
-       },
-       "skill": 5,
-       "step": "g2-compare-numbers-to-1000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G2-rung-postb-11",
-       "n": 11,
-       "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
@@ -1692,7 +1607,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-11.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-9.png",
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -1707,50 +1622,135 @@
         "350": "250",
         "400": "300"
        },
-       "skill": 6,
+       "skill": 5,
        "step": "g2-number-line-to-1000"
       },
       {
-       "id": "RUNG_counting-place-value_G2-rung-postb-12",
-       "n": 12,
+       "id": "RUNG_counting-place-value_G2-rung-postb-10",
+       "n": 10,
        "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
        "review": false,
        "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "200; 500; 800",
+       "answer": "300",
        "accept": [
-        "200; 500; 800",
-        "200, 500, 800"
+        "300"
        ],
-       "paper_answer": "200, 500, 800",
-       "answer_full": "200, 500, 800",
+       "paper_answer": "300",
+       "answer_full": "300",
        "points": 1,
-       "help": "Say: \"Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-12.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-10.png",
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 2",
         "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 6,
+       "skill": 5,
        "step": "g2-number-line-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-postb-11",
+       "n": 11,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "275 < 362",
+       "answer_full": "275 < 362",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-11.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pvt2"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "295": "275",
+        "372": "362"
+       },
+       "skill": 6,
+       "step": "g2-compare-numbers-to-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G2-rung-postb-12",
+       "n": 12,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 548 ___ 593",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "548 < 593",
+       "answer_full": "548 < 593",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 593\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 593\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "548 ___ 593",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-postb-12.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "538": "548",
+        "583": "593"
+       },
+       "skill": 6,
+       "step": "g2-compare-numbers-to-1000"
       }
      ]
     }
@@ -1778,22 +1778,22 @@
   },
   {
    "skill": 2,
-   "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-   "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
-   "ccss": "2.NBT.A.3",
-   "role": "key skill",
-   "lessons": [
-    "G2_Read_write_numbers_to_1000"
-   ]
-  },
-  {
-   "skill": 3,
    "step": "g2-partition-numbers-to-1000",
    "title": "Partition numbers to 1,000",
    "ccss": "2.NBT.A.1, 2.NBT.A.3",
    "role": "key skill",
    "lessons": [
     "G2_Partition_numbers_to_1000"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+   "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+   "ccss": "2.NBT.A.3",
+   "role": "key skill",
+   "lessons": [
+    "G2_Read_write_numbers_to_1000"
    ]
   },
   {
@@ -1808,22 +1808,22 @@
   },
   {
    "skill": 5,
-   "step": "g2-compare-numbers-to-1000",
-   "title": "Compare numbers to 1,000",
-   "ccss": "2.NBT.A.4",
-   "role": "key skill",
-   "lessons": [
-    "G2_Compare_numbers_to_1000"
-   ]
-  },
-  {
-   "skill": 6,
    "step": "g2-number-line-to-1000",
    "title": "Number line to 1,000",
    "ccss": "2.MD.B.6, 2.NBT.A.1",
    "role": "key skill",
    "lessons": [
     "G2_Number_line_to_1000"
+   ]
+  },
+  {
+   "skill": 6,
+   "step": "g2-compare-numbers-to-1000",
+   "title": "Compare numbers to 1,000",
+   "ccss": "2.NBT.A.4",
+   "role": "key skill",
+   "lessons": [
+    "G2_Compare_numbers_to_1000"
    ]
   }
  ],

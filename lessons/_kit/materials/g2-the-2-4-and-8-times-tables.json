@@ -7,20 +7,22 @@
   "cubes",
   "hundred_chart",
   "mult_chart",
-  "coins_notes"
+  "paper_to_fold",
+  "coins_notes",
+  "angle_tools"
  ],
  "materials": [
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "50 cubes per student (550 for the class with the teacher set)",
+   "amount": "30 cubes per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count out 48 cubes. Split them into 2 equal piles: 24.",
+   "example": "Count out 30 cubes.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
@@ -28,9 +30,9 @@
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "... 14 more"
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 5 more"
    ]
   },
   {
@@ -64,6 +66,21 @@
    ]
   },
   {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper corner to make a right angle checker.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
    "amount": "10 coins and notes per student (110 for the class with the teacher set)",
@@ -73,9 +90,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay out the coins, biggest first.",
+   "example": "Lay out play coins: 25, 25, 10 and 5 dh.",
    "sources": [
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "angle_tools",
+   "item": "Right-angle checker or protractor",
+   "amount": "1 tool per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fold a paper corner to make a right angle checker.",
+   "sources": [
+    "Warm-up 3"
    ]
   }
  ],

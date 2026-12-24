@@ -226,7 +226,8 @@
    "518 = 500 + 10 + 8."
   ],
   "answer": "518 = 500 + 10 + 8.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["518"]}, [{"k": "gk", "p": [["b10", 5, 1, 8]]}, {"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["5", "1", "8"]]}], {"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["5", "1", "8"], ["500", "10", "8"]], "hr": [1]}, [{"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["5", "1", "8"], ["500", "10", "8"]]}, {"k": "gk", "p": [["eq", "518 = {b:500} + {b:10} + {b:8}", 34]]}]]
  },
  "youdo-3": {
   "goal": "We find: the missing part in 673 = 600 + ? + 3.",
@@ -311,13 +312,13 @@
  "warm-1": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 3 and 4. It has gone past 3.",
    "3 o’clock: no. The long hand is not on 12.",
    "Half past 3: yes.",
    "So circle half past 3."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 3.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -328,9 +329,10 @@
  "youdo-6": {
   "goal": "We decide: is 538 = 500 + 3 + 8 true or false?",
   "steps": [
-   "538 is 5 hundreds, 3 tens, 8 ones.",
-   "The 3 is in the tens: it is worth 30, not 3.",
-   "So circle False: 538 = 500 + 30 + 8."
+   "538 is 5 hundreds, 3 tens and 8 ones.",
+   "The 3 is in the tens column. How much is 3 tens worth?",
+   "The card says 500 + 3 + 8. That has 3 ones, not 3 tens.",
+   "So circle False. 538 = 500 + 30 + 8."
   ],
   "why": "Each digit is worth its place.",
   "say": [
@@ -338,6 +340,63 @@
    "It is worth 30.",
    "Circle False."
   ],
-  "answer": "False · 538 = 500 + 30 + 8"
+  "answer": "False · 538 = 500 + 30 + 8",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["b10", 5, 3, 8], ["eq", "538 = [500] + [30] + [8]", 34], ["opt", ["True", ["False", "now"]]]]}]
+ },
+ "warm-3": {
+  "goal": "We find: 46 − 20 = ?",
+  "steps": [
+   "Take away the tens: 4 − 2 = 2 tens.",
+   "The ones stay the same: 6.",
+   "So 46 − 20 = 26."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "46 − 20 = 26."
+  ],
+  "answer": "46 − 20 = 26.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "4 tens − 2 tens = {b:2} tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "2 tens and {r:6} ones", 30]]}, {"k": "gk", "p": [["nl", 20, 50, 10, {"j": [[46, 36, "−10"], [36, 26, "−10"]], "m": {"46": "r", "26": "b"}, "l": [20, 40]}], ["eq", "46 − 20 = {b:26}", 38]]}]
+ },
+ "pre-1": {
+  "goal": "We find: what the 3 is worth in 38.",
+  "steps": [
+   "The 3 is in the tens place.",
+   "3 tens: 10, 20, 30.",
+   "So the 3 is worth 30."
+  ],
+  "why": "A digit gets its value from its place.",
+  "say": [
+   "The 3 is in the tens.",
+   "3 tens is 30."
+  ],
+  "answer": "The 3 in 38 is worth 30."
+ },
+ "warm-2": {
+  "goal": "We find: how many dirhams altogether.",
+  "steps": [
+   "Start with the coin worth the most: 25.",
+   "25 + 10 = 35.",
+   "Now count on 5.",
+   "So 35 + 5 = 40. There are 40 dirhams."
+  ],
+  "why": "Start with the coin worth the most. Then we count on less.",
+  "say": [
+   "Start with the biggest value.",
+   "25, 35, 40.",
+   "40 dirhams."
+  ],
+  "answer": "There are 40 dirhams.",
+  "pic": {
+   "fp": "1czu8vk",
+   "see": [
+    ["Read the value of each coin. The 25 dh coin is worth the most.", {"k": "own", "crop": [0, 0, 210, 104]}],
+    ["Start at 25. Count on 10 for the next coin. 25 + 10 = ?", {"k": "own", "marks": [["t", 36, 86, "25", "b", 24], ["t", 108, 86, "?", "r", 24]], "crop": [0, 0, 210, 104]}],
+    ["25 + 10 = 35. Write 35 under the coin.", {"k": "own", "marks": [["t", 36, 86, "25", "b", 24], ["t", 108, 86, "35", "b", 24]], "crop": [0, 0, 210, 104]}],
+    ["So count on 5 more. Write how many dirhams there are.", {"k": "own", "marks": [["t", 36, 86, "25", "b", 24], ["t", 108, 86, "35", "b", 24], ["t", 177, 86, "?", "r", 24]], "crop": [0, 0, 210, 104]}]
+   ]
+  },
+  "fill": ["40"]
  }
 }

@@ -4,10 +4,10 @@
   "ac54e2c776": "The *last number* / tells how many. | There are [8] balls.",
   "48f7fdbcb4": "Line up the ends. / The line that goes *further* / is longer. | The [bottom line] / is longer.",
   "874b923fde": "Counting back is / *1 less* each time. | 8, 7, 6, [5].",
-  "3098a03707": "7 comes *after* 4 / when we count. | [7] is greater / than 4.",
+  "3098a03707": "[7] comes *after* 4 / when we count. | [7] is greater / than 4.",
   "64ab08c87d": "I touch each cube *once*. | There are [4] cubes.",
   "015e1a7bac": "5 and 3 / are the *parts*. / I find the whole. | 5 + 3 = [8]. / The whole is [8].",
-  "743f61ab48": "I start at 7, / the *greater* part. | 8, 9, 10. / 3 + 7 = [10].",
+  "743f61ab48": "I start at 7, / the *greater* part. | 8, 9, [10]. / 3 + 7 = [10].",
   "982f4f02ce": "2 parts make a whole: / a *number bond*. | Part means / [some of it].",
   "a86e0b658e": "3 and 1 are / a *number bond*. | 3 + 1 = [4].",
   "36c03f46a1": "*0* can be a part. / 0 adds nothing. | 8 + 0 = [8].",
@@ -22,6 +22,7 @@
   "e9c3730188": "Is the *whole* 6? / I check each one. | [0 + 6] makes 6. / [5 + 1] makes 6.",
   "ff022d4fdf": "Is the *whole* 9? / I check each one. | [2 + 7], [7 + 2], / [0 + 9], [9 + 0] / make 9.",
   "f020a7ad70": "One part is *all* 7. / Nothing is left. | 7 + [0] = 7. / The other part is [0].",
-  "4a2af05e4a": "I check the *whole*. | 5 + 1 = [6], not 5. / I circle [No]."
+  "4a2af05e4a": "I check the *whole*. | 5 + 1 = [6], [not] 5. / I circle [No].",
+  "98adf7e83a": "Is the *whole* 7? / I check each one. | [2 + 5] makes 7. / [5 + 2] makes 7."
  }
 }

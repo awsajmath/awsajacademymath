@@ -63,13 +63,13 @@
  "pre-1": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 2 and 3. It has gone past 2.",
    "2 o’clock: no. The long hand is not on 12.",
    "Half past 2: yes.",
    "So circle half past 2."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 2.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 2.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -95,13 +95,13 @@
  "wedo-3": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to VI (6). It has gone half way round: half past.",
+   "The long hand points to VI (6). It has gone half way around: half past.",
    "The short hand is halfway between VII (7) and VIII (8). It has gone past VII (7).",
    "7 o’clock: no. The long hand is not on 12.",
    "Half past 7: yes.",
    "So circle half past 7."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 7.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -127,13 +127,13 @@
  "youdo-5": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to VI (6). It has gone half way round: half past.",
+   "The long hand points to VI (6). It has gone half way around: half past.",
    "The short hand is halfway between XI (11) and XII (12). It has gone past XI (11).",
    "Half past 11: yes.",
    "Half past 12: no. The short hand has gone past 11, not 12.",
    "So circle half past 11."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 11.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 11.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -144,7 +144,7 @@
  "youdo-7": {
   "goal": "We find: where the hands go for half past 4.",
   "steps": [
-   "Half past: the long hand goes half way round from 12.",
+   "Half past: the long hand goes half way around from 12.",
    "The short hand moves half way to the next number.",
    "So draw both hands: the long hand points to VI (6), and the short hand is halfway between IV (4) and V (5)."
   ],
@@ -173,76 +173,85 @@
   "answer": "56 + 37 = 93."
  },
  "exit-0": {
-  "goal": "We find: IX = ? and XI.",
+  "goal": "We find: IX and XI.",
   "steps": [
-   "IX: I is before X, so take away: 10 − 1 = 9.",
-   "XI: split into X and I. I is after X: 10 + 1 = 11.",
+   "IX: I is before X. Take away: 10 − 1.",
+   "XI: I is after X. Add: 10 + 1.",
+   "Work out each one.",
    "So IX = 9 and XI = 11."
   ],
-  "why": "A smaller one before a bigger one takes away; after, it adds.",
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
   "say": [
    "Before takes away.",
    "After adds.",
    "IX is 9. XI is 11."
   ],
   "answer": "IX = 9. XI = 11.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "rom", "s": "IX", "vals": true}, {"k": "eq", "rows": ["10 − 1"]}], [{"k": "rom", "s": "XI", "vals": true}, {"k": "eq", "rows": ["10 + 1"]}], {"k": "eq", "rows": ["IX = 10 − 1 = ?", "XI = 10 + 1 = ?"]}, [{"k": "eq", "rows": ["10 − 1 = 9", "10 + 1 = 11"]}, {"k": "gk", "p": [["eq", "IX = {b:9}     XI = {b:11}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: 4 and 6 in Roman numerals.",
   "steps": [
-   "4 is 5 − 1: I before V. 4 is IV.",
-   "6 is 5 + 1: I after V. 6 is VI.",
+   "4 is 5 − 1. To take away, write the smaller letter first.",
+   "6 is 5 + 1. To add, write the smaller letter after.",
+   "Find the letters on the key.",
    "So 4 = IV and 6 = VI."
   ],
-  "why": "I before V takes 1 away; I after V adds 1.",
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
   "say": [
    "Before takes away.",
    "After adds.",
    "4 is IV. 6 is VI."
   ],
-  "answer": "4 = IV. 6 = VI."
+  "answer": "4 = IV. 6 = VI.",
+  "keep": [{"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "", ""]], "head": ["number", "values", "order"], "hr": [0]}, {"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "5 + 1", "smaller after"]], "head": ["number", "values", "order"], "hr": [1]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "?"], ["6", "5 + 1", "V and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "IV"], ["6", "5 + 1", "V and I", "VI"]], "head": ["number", "values", "letters", "numeral"]}],
+  "seePics": [-1, -1, -1, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "?"], ["6", "5 + 1", "V and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["4", "?"], ["6", "?"]], "head": ["number", "numeral"]}]
  },
  "ido-1": {
-  "goal": "We find: IV = ? and VI.",
+  "goal": "We find: IV and VI.",
   "steps": [
-   "IV: the I is before the V. 5 − 1 = 4.",
-   "VI: the I is after the V. 5 + 1 = 6.",
+   "IV: I is before V. Take away: 5 − 1.",
+   "VI: I is after V. Add: 5 + 1.",
+   "Work out each one.",
    "So IV = 4 and VI = 6."
   ],
-  "why": "The place of the I changes the value: before takes away, after adds.",
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
   "say": [
-   "The place of the I",
-   "changes the value.",
+   "The place of the I matters.",
    "IV is 4. VI is 6."
   ],
-  "answer": "IV = 4. VI = 6."
+  "answer": "IV = 4. VI = 6.",
+  "keep": [{"k": "tab", "rows": [["IV", "5 − 1", "?"], ["VI", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0]}, {"k": "tab", "rows": [["IV", "5 − 1", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"], "hr": [1]}, {"k": "tab", "rows": [["IV", "5 − 1", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["IV", "5 − 1", "4"], ["VI", "5 + 1", "6"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, {"k": "tab", "rows": [["IV", "5 − 1", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["IV", "VI"], ["?", "?"]]}]
  },
  "youdo-1": {
   "goal": "We find: VIII.",
   "steps": [
    "V is 5. Each I is 1.",
-   "The 3 I's are after the V, so add.",
-   "VIII is 5 + 1 + 1 + 1 = 8.",
+   "The I's are after V. Add: 5 + 1 + 1 + 1.",
    "So VIII = 8."
   ],
-  "why": "Smaller numerals after a bigger one add on.",
+  "why": "Smaller letters after a bigger one add.",
   "say": [
-   "After adds.",
    "V is 5.",
+   "After adds.",
    "VIII is 8."
   ],
-  "answer": "VIII = 8."
+  "answer": "VIII = 8.",
+  "keep": [{"k": "rom", "s": "VIII", "vals": true}, 0, {"k": "eq", "rows": ["5 + 1 + 1 + 1 = 8", "VIII = 8"]}],
+  "seePics": [-1, {"k": "eq", "rows": ["5 + 1 + 1 + 1 = ?"]}, {"k": "eq", "rows": ["VIII = ?"]}]
  },
  "youdo-3": {
   "goal": "We find: 4, 6 and 11 in Roman numerals.",
   "steps": [
-   "4 is 5 − 1: I before V. 4 is IV.",
-   "6 is 5 + 1: I after V. 6 is VI.",
-   "11 is 10 + 1: X and I. 11 is XI.",
+   "4 is 5 − 1. To take away, write the smaller letter first.",
+   "6 is 5 + 1. To add, write the smaller letter after.",
+   "11 is 10 + 1. To add, write the smaller letter after.",
+   "Find the letters on the key.",
    "So 4 = IV, 6 = VI and 11 = XI."
   ],
-  "why": "Before takes away and after adds, so we never write 4 I's in a row.",
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
   "say": [
    "Before takes away.",
    "After adds.",
@@ -250,6 +259,194 @@
    "11 is XI."
   ],
   "answer": "4 = IV, 6 = VI, 11 = XI.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "", ""], ["11", "", ""]], "head": ["number", "values", "order"], "hr": [0]}, {"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "5 + 1", "smaller after"], ["11", "", ""]], "head": ["number", "values", "order"], "hr": [1]}, {"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "5 + 1", "smaller after"], ["11", "10 + 1", "smaller after"]], "head": ["number", "values", "order"], "hr": [2]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "?"], ["6", "5 + 1", "V and I", "?"], ["11", "10 + 1", "X and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "IV"], ["6", "5 + 1", "V and I", "VI"], ["11", "10 + 1", "X and I", "XI"]], "head": ["number", "values", "letters", "numeral"]}],
+  "seePics": [-1, -1, -1, -1, {"k": "tab", "rows": [["4", "5 − 1", "V and I"], ["6", "5 + 1", "V and I"], ["11", "10 + 1", "X and I"]], "head": ["number", "values", "letters"]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "?"], ["6", "5 + 1", "V and I", "?"], ["11", "10 + 1", "X and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["4", "?"], ["6", "?"], ["11", "?"]], "head": ["number", "numeral"]}]
+ },
+ "ido-0": {
+  "goal": "We find: the numbers for I, II, III, IV, V and VI.",
+  "steps": [
+   "I and V: use the key.",
+   "II is 1 + 1. III is 1 + 1 + 1.",
+   "IV: I is before V. Take away: 5 − 1.",
+   "VI: I is after V. Add: 5 + 1.",
+   "So I = 1, II = 2, III = 3, IV = 4, V = 5 and VI = 6."
+  ],
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
+  "say": [
+   "Before takes away.",
+   "After adds.",
+   "IV is 4. VI is 6."
+  ],
+  "answer": "1, 2, 3, 4, 5, 6.",
+  "note": "The numerals are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "tab", "rows": [["I", "1", "?"], ["II", "", "?"], ["III", "", "?"], ["IV", "", "?"], ["V", "5", "?"], ["VI", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0, 4]}, {"k": "tab", "rows": [["I", "1", "?"], ["II", "1 + 1", "?"], ["III", "1 + 1 + 1", "?"], ["IV", "", "?"], ["V", "5", "?"], ["VI", "", "?"]], "head": ["Roman", "values", "number"], "hr": [1, 2]}, {"k": "tab", "rows": [["I", "1", "?"], ["II", "1 + 1", "?"], ["III", "1 + 1 + 1", "?"], ["IV", "5 − 1", "?"], ["V", "5", "?"], ["VI", "", "?"]], "head": ["Roman", "values", "number"], "hr": [3]}, {"k": "tab", "rows": [["I", "1", "?"], ["II", "1 + 1", "?"], ["III", "1 + 1 + 1", "?"], ["IV", "5 − 1", "?"], ["V", "5", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"], "hr": [5]}, {"k": "tab", "rows": [["I", "1", "1"], ["II", "1 + 1", "2"], ["III", "1 + 1 + 1", "3"], ["IV", "5 − 1", "4"], ["V", "5", "5"], ["VI", "5 + 1", "6"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, -1, {"k": "tab", "rows": [["I", "1", "?"], ["II", "1 + 1", "?"], ["III", "1 + 1 + 1", "?"], ["IV", "5 − 1", "?"], ["V", "5", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["I", "II", "III", "IV", "V", "VI"], ["?", "?", "?", "?", "?", "?"]]}]
+ },
+ "wedo-0": {
+  "goal": "We find: the numbers for VII, VIII, IX, X, XI and XII.",
+  "steps": [
+   "X: use the key.",
+   "VII is 5 + 1 + 1. VIII is 5 + 1 + 1 + 1.",
+   "IX: I is before X. Take away: 10 − 1.",
+   "XI is 10 + 1. XII is 10 + 1 + 1.",
+   "Work out each one.",
+   "So VII = 7, VIII = 8, IX = 9, X = 10, XI = 11 and XII = 12."
+  ],
+  "why": "A smaller letter before a bigger one takes away. A smaller letter after adds.",
+  "say": [
+   "Before takes away.",
+   "After adds.",
+   "IX is 9. XI is 11."
+  ],
+  "answer": "7, 8, 9, 10, 11, 12.",
+  "note": "The numerals are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "tab", "rows": [["VII", "", "?"], ["VIII", "", "?"], ["IX", "", "?"], ["X", "10", "?"], ["XI", "", "?"], ["XII", "", "?"]], "head": ["Roman", "values", "number"], "hr": [3]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "", "?"], ["X", "10", "?"], ["XI", "", "?"], ["XII", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0, 1]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "10 − 1", "?"], ["X", "10", "?"], ["XI", "", "?"], ["XII", "", "?"]], "head": ["Roman", "values", "number"], "hr": [2]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "10 − 1", "?"], ["X", "10", "?"], ["XI", "10 + 1", "?"], ["XII", "10 + 1 + 1", "?"]], "head": ["Roman", "values", "number"], "hr": [4, 5]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "10 − 1", "?"], ["X", "10", "?"], ["XI", "10 + 1", "?"], ["XII", "10 + 1 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "7"], ["VIII", "5 + 1 + 1 + 1", "8"], ["IX", "10 − 1", "9"], ["X", "10", "10"], ["XI", "10 + 1", "11"], ["XII", "10 + 1 + 1", "12"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, -1, -1, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "10 − 1", "?"], ["X", "10", "?"], ["XI", "10 + 1", "?"], ["XII", "10 + 1 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["VII", "VIII", "IX", "X", "XI", "XII"], ["?", "?", "?", "?", "?", "?"]]}]
+ },
+ "wedo-1": {
+  "goal": "We find: 2, 3 and 10 in Roman numerals.",
+  "steps": [
+   "2 is 1 + 1.",
+   "3 is 1 + 1 + 1.",
+   "10: find it on the key.",
+   "So 2 = II, 3 = III and 10 = X."
+  ],
+  "why": "Each I is 1. X is 10.",
+  "say": [
+   "2 is II.",
+   "3 is III.",
+   "10 is X."
+  ],
+  "answer": "2 = II. 3 = III. 10 = X.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the numbers for II, V and X.",
+  "steps": [
+   "II: count the letters.",
+   "V and X: use the key.",
+   "So II = 2, V = 5 and X = 10."
+  ],
+  "why": "Each I is 1. The key gives V and X.",
+  "say": [
+   "II is 2.",
+   "V is 5.",
+   "X is 10."
+  ],
+  "answer": "II = 2. V = 5. X = 10.",
+  "note": "The numerals are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the Roman numeral for 9.",
+  "steps": [
+   "X is 10. I is 1.",
+   "I after X means 10 + 1 = 11. That is XI.",
+   "I before X means 10 − 1 = 9. That is IX.",
+   "So circle IX."
+  ],
+  "why": "9 is 1 less than 10, and I before X takes 1 away.",
+  "say": [
+   "X is 10.",
+   "I before X takes 1 away.",
+   "IX is 9."
+  ],
+  "answer": "The Roman numeral for 9 is IX.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["opt", ["IX", "XI"], {}], ["eq", "IX = 10 − 1 = {b:9}", 30]]}]
+ },
+ "youdo-6": {
+  "goal": "We decide: is IIII the way to write 4?",
+  "steps": [
+   "I can repeat only 3 times: I, II, III.",
+   "IIII has 4 I’s. That breaks the rule.",
+   "4 is 1 less than 5. V is 5.",
+   "Put I before V to take 1 away: IV.",
+   "So circle False. 4 = IV."
+  ],
+  "why": "I never repeats 4 times, and 4 is 1 before 5.",
+  "say": [
+   "I repeats only 3 times.",
+   "V is 5.",
+   "I before V is 4.",
+   "4 is IV."
+  ],
+  "answer": "False. 4 is IV."
+ },
+ "warm-1": {
+  "goal": "We find: how much money the 3 coins make.",
+  "steps": [
+   "Start with the biggest coin: 50 dirhams.",
+   "Count on 25: 50 + 25 = 75.",
+   "Now count on the 10 dh coin.",
+   "So 75 + 10 = 85. There are 85 dirhams."
+  ],
+  "why": "When we start with the biggest coin, we count on less.",
+  "say": [
+   "Start with 50.",
+   "50 and 25 is 75.",
+   "75 and 10 is 85."
+  ],
+  "answer": "There are 85 dirhams.",
+  "pic": {
+   "fp": "4d0o14",
+   "see": [
+    ["Look at the 3 coins. Find the biggest one. Start with 50.", {"k": "own", "marks": [["ring", 3, 0, 70, 70]]}],
+    ["Now count on 25 more. 50 + 25 = ?", [{"k": "own", "marks": [["ring", 81, 1, 66, 68]], "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50], "jumps": [[0, 50, "50"], [50, 75, "25"]], "ask": [75]}]],
+    ["50 + 25 = 75. The 10 dh coin is still left.", [{"k": "own", "marks": [["ring", 155, 4, 62, 62]], "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "jumps": [[0, 50, "50"], [50, 75, "25"]]}]],
+    ["So count on 10 more from 75. Write how many dirhams.", [{"k": "own", "marks": [["ring", 155, 4, 62, 62]], "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "jumps": [[0, 50, "50"], [50, 75, "25"], [75, 85, "10"]], "ask": [85]}]]
+   ]
+  },
+  "fill": ["85"]
+ },
+ "youdo-4": {
+  "goal": "We find: the missing Roman numerals.",
+  "steps": [
+   "Count the boxes in order. The empty boxes are 4 and 6.",
+   "V is 5. 4 is 1 less, and 6 is 1 more.",
+   "Put I before V to take 1 away. Put I after V to add 1.",
+   "So 4 is IV and 6 is VI. Write IV and VI."
+  ],
+  "why": "I before V takes 1 away. I after V adds 1.",
+  "say": [
+   "V is 5.",
+   "I before V is 4.",
+   "I after V is 6."
+  ],
+  "answer": "The missing Roman numerals are IV and VI.",
+  "pic": {
+   "fp": "1x6f42",
+   "make": [
+    ["Lay the numeral cards in a row. Leave 2 gaps.", {"k": "cards", "items": ["I", "II", "III", " ", "V", " ", "VII"], "w": 7}],
+    ["Count each place: 1, 2, 3 ... Which numbers are the 2 gaps?", {"k": "cards", "items": [["I", "1"], ["II", "2"], ["III", "3"], [" ", "?"], ["V", "5"], [" ", "?"], ["VII", "7"]], "w": 7}],
+    ["The gaps are 4 and 6. Make I and V with straws.", {"k": "cards", "items": [["I", "1"], ["V", "5"]]}],
+    ["Move the I to the left of V, then to the right. Which one makes 4? Which one makes 6?", [{"k": "cards", "items": [["I", "1"]]}, {"k": "cards", "items": [["?", "left"], ["V", "5"], ["?", "right"]]}]]
+   ],
+   "see": [
+    ["Read the numerals in order. Point to the 2 empty boxes.", {"k": "own", "marks": [["ring", 300, 0, 94, 72], ["ring", 500, 0, 94, 72]]}],
+    ["Count the boxes: 1, 2, 3 ... Which numbers are the empty boxes?", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "?", "r", 30], ["t", 547, 92, "?", "r", 30]], "crop": [0, 0, 694, 120]}],
+    ["The empty boxes are 4 and 6. V is 5.", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "4", "b", 30], ["t", 447, 92, "5", "b", 30], ["t", 547, 92, "6", "b", 30], ["t", 647, 92, "7", "b", 30], ["ring", 400, 0, 94, 72]], "crop": [0, 0, 694, 112]}],
+    ["4 is 1 less than 5. A small I before V takes 1 away.", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "4", "b", 30], ["t", 447, 92, "5", "b", 30], ["t", 547, 92, "6", "b", 30], ["t", 647, 92, "7", "b", 30], ["path", "M447,0 Q399.5,-48 352,0", "r"], ["path", "M363.0,-9 L352,0 L350.0,-13", "r"], ["t", 399.5, -38, "1 less", "r", 20], ["t", 347, 36, "?", "r", 34]], "crop": [0, -62, 694, 174]}],
+    ["6 is 1 more than 5. A small I after V adds 1.", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "4", "b", 30], ["t", 447, 92, "5", "b", 30], ["t", 547, 92, "6", "b", 30], ["t", 647, 92, "7", "b", 30], ["path", "M447,0 Q494.5,-48 542,0", "r"], ["path", "M531.0,-9 L542,0 L544.0,-13", "r"], ["t", 494.5, -38, "1 more", "r", 20], ["t", 547, 36, "?", "r", 34]], "crop": [0, -62, 694, 174]}],
+    ["So use I and V. Write the numeral for 4 and the numeral for 6.", {"k": "own", "marks": [["t", 47, 92, "1", "b", 30], ["t", 147, 92, "2", "b", 30], ["t", 247, 92, "3", "b", 30], ["t", 347, 92, "4", "b", 30], ["t", 447, 92, "5", "b", 30], ["t", 547, 92, "6", "b", 30], ["t", 647, 92, "7", "b", 30], ["t", 347, 36, "?", "r", 34], ["t", 547, 36, "?", "r", 34]], "crop": [0, 0, 694, 112]}]
+   ]
+  },
+  "fill": ["IV", "VI"]
+ },
+ "youdo-8": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to VI (6). It has gone half way round: half past.",
+   "The short hand is halfway between X (10) and XI (11). It has gone past X (10).",
+   "10 o’clock: no. The long hand is not on 12.",
+   "Half past 10: yes.",
+   "So circle half past 10."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 10.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 10."
+  ],
+  "answer": "The time is half past 10. Circle half past 10."
  }
 }

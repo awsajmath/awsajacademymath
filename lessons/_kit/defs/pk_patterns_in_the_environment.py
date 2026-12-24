@@ -49,7 +49,7 @@ L = dict(
              notes="Walk to real floor tiles if you have them. Point and say each color together: 'blue, yellow, blue, yellow.' "
                    "ASK: 'What comes next?' A child colors or points. All say: 'Blue comes next in the pattern.'"),
         dict(prompt="Find the part that repeats on the woven band.", svg=sadu([RED, "#222", "white"], 9, s=66),
-             a="red, black, white (then it repeats)",
+             a="the colors red, black, white (then they repeat)",
              notes="SAY: 'This is Al Sadu weaving.' Children point and say: 'red, black, white, red, black, white.' A child loops one red, black, white part with a finger. "
                    "ASK: 'Where else do we see patterns?' (rugs, clothes, the classroom)"),
         dict(prompt="Continue the pattern around the plate.", svg=ringplate([RED, YEL], 10, blanks=4, R=130, bs=46),
@@ -238,8 +238,8 @@ _add26(L, {
            ["Point to each tile and say the color.", "At the gap say: blue, then yellow."], "“Blue, yellow repeats. Next comes blue, then yellow.”", [PM("AB", "colors", 3, 2)]),
         _S(["Put a red, a black and a white counter in a row.", "Put the same 3 again under the band.", "Loop the 3 with your finger."],
            ["Point to each triangle: red, black, white.", "Find red again. Ring red, black, white."], "“Red, black, white is the part that repeats.”", [PM("ABC", "colors", 3, 0)]),
-        _S(["Put red and yellow counters round a paper plate.", "Say each color as you put it down.", "Check the last one next to the first one."],
-           ["Point to each bead round the plate.", "Say the color for each gap: red, yellow, red, yellow."], "“Red, yellow all the way round. Yellow is next to red at the end, so it fits.”",
+        _S(["Put red and yellow counters around a paper plate.", "Say each color as you put it down.", "Check the last one next to the first one."],
+           ["Point to each bead around the plate.", "Say the color for each gap: red, yellow, red, yellow."], "“Red, yellow all the way around. Yellow is next to red at the end, so it fits.”",
            [{"k": "counters", "n": 10, "color": "red"}, PM("AB", "colors", 3, 4)]),
         _S(["Print a star, then a heart, on long paper.", "Print star, heart again.", "Keep going to the end."],
            ["Point and say: star, heart, star, heart.", "Draw what comes next: star, then heart."], "“Star, heart repeats. Same order each time.”", [PM("AB", "shapes", 2, 4)]),
@@ -251,8 +251,8 @@ _add26(L, {
            ["Point to each stripe and say the color.", "The last stripe is blue. Say what comes next."], "“Blue, yellow repeats. After blue comes yellow.”", [PM("AB", "colors", 3, 2)]),
         _S(["Put red and green counters on the tiles.", "Say red, green as you go.", "Keep going on the next row."],
            ["Point to each tile and say the color.", "At the gap say the next 3: green, red, green."], "“The pattern keeps going on the next row: green, red, green.”", [PM("AB", "colors", 4, 3)]),
-        _S(["Put blue, blue, yellow counters round a paper plate.", "Say: blue, blue, yellow.", "Fill the gaps: blue, blue, yellow."],
-           ["Point to each bead round the plate.", "Say the color for each gap. Check the end and the start."], "“2 blues, then 1 yellow. Blue, blue, yellow repeats.”",
+        _S(["Put blue, blue, yellow counters around a paper plate.", "Say: blue, blue, yellow.", "Fill the gaps: blue, blue, yellow."],
+           ["Point to each bead around the plate.", "Say the color for each gap. Check the end and the start."], "“2 blues, then 1 yellow. Blue, blue, yellow repeats.”",
            [PM("ABB", "colors", 2, 3), {"k": "counters", "n": 9, "color": "yellow"}]),
     ],
     "exit": [
@@ -289,7 +289,7 @@ L["warm4_guides"] = [
 
 # ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
 # concrete and visual tools. Patterns around us: patternmaker (built: this scarf, tile or band with "?" next), the same
-# rule in cubes, counters round a plate (ring), and actionpattern (planned: clap / stamp the rule, then letters).
+# rule in cubes, counters around a plate (ring), and actionpattern (planned: clap / stamp the rule, then letters).
 from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
 import defs._bestpkb as bt  # noqa: E402
 o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
@@ -335,7 +335,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the floor tiles at school.', correct_when='Points to blue, then yellow', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'repeats': 3, 'blanks': 2}),
-        dict(mode='point', prompt='Point to the part that repeats on the woven band.', correct_when='Points to red, black, white (then it repeats)', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'colors', 'repeats': 3, 'blanks': 0}),
+        dict(mode='point', prompt='Point to the part that repeats on the woven band.', correct_when='Points to the colors red, black, white (then they repeat)', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'colors', 'repeats': 3, 'blanks': 0}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to red, yellow, red, yellow', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'repeats': 3, 'blanks': 4}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to star, heart, star, heart', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'repeats': 2, 'blanks': 4}),
     ],

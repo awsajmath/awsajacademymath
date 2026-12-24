@@ -7,6 +7,7 @@
   "base10_rods",
   "base10_units",
   "cubes",
+  "straws",
   "digit_cards",
   "counters",
   "ten_frames",
@@ -34,20 +35,20 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 22 more"
+    "... 20 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "15 units per student (165 for the class with the teacher set)",
+   "amount": "20 units per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 38 and 83 with rods and cubes.",
+   "example": "Build 57 and 59 with rods and cubes.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -57,7 +58,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 19 more"
+    "... 20 more"
    ]
   },
   {
@@ -70,17 +71,29 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Same tens? Compare the cubes (ones).",
+   "example": "Count in 10s, then count on the cubes.",
    "sources": [
+    "Check 7",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 13)",
     "We Do (slide 15)",
-    "Exit 1",
-    "You Do (slide 21)",
-    "You Do (slide 22)",
-    "You Do (slide 23)",
-    "... 3 more"
+    "You Do (slide 26)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Build each number with bundles of 10 straws.",
+   "sources": [
+    "We Do (slide 14)",
+    "You Do (slide 27)"
    ]
   },
   {
@@ -111,7 +124,8 @@
    "example": "Put 8 counters on a ten frame.",
    "sources": [
     "Warm-up 1",
-    "Warm-up 3"
+    "Warm-up 3",
+    "Warm-up 4"
    ]
   },
   {
@@ -140,7 +154,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make a floor number line: 0, 10, 20 ... 100.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 100.",
    "sources": [
     "Warm-up 4",
     "Support line (Student sheet note)"

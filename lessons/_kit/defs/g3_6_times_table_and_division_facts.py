@@ -83,7 +83,7 @@ L["guide"] = guide(
     one="Recall the 6s by counting in 6s and doubling the 3s; every × fact gives 2 ÷ facts: “6 × 7 = 42, so 42 ÷ 6 = 7 and 42 ÷ 7 = 6.”",
     dnm="every multiple of 6 is even; ÷ is the inverse of ×; find the missing number in any place (3 × ___ = 18, ___ ÷ 7 = 10).",
     model="A number track and a hundred square in 6s, a 3s and 6s table (double), arrays for fact families.",
-    avoid="Chanting only; ÷ written the wrong way round (6 ÷ 42); facts beyond 12 × 6.",
+    avoid="Chanting only; ÷ written the wrong way around (6 ÷ 42); facts beyond 12 × 6.",
     strands=["multiply (fluency)", "place value (last week)", "subtract (last term)", "fractions (last month)"],
     checks=["6 × 3 = 18.", "Double 12 = 24.", "5 × 6 = 30."],
     gate="if the 3s or doubling are not secure, practice them first: the 6s are built from them.",
@@ -125,7 +125,7 @@ _NOTES = {
     "ido": [
         N("In this problem we count in 6s on a hundred square.", "Counting in 6s jumps 6 each time. Every shaded number is even because 6 is even.",
           ["Start at 6.", "Count on 6: 12.", "Shade each one to 60.", "Look at the ones digits: 0, 2, 4, 6, 8."], "Pre-teach “even”, “odd”. Frame: “They are all ___.”",
-          "Count on with a counter, 6 hops each time.", "Shading 13 (adding 7). Response: “Count on 6 from 6: 7, 8, 9, 10, 11, 12.”",
+          "Count on with a counter, 6 jumps each time.", "Shading 13 (adding 7). Response: “Count on 6 from 6: 7, 8, 9, 10, 11, 12.”",
           say="“6 is even, so all the multiples of 6 are even.”", tools=[HSQ6]),
         N("In this problem we double the 3s.", "6 is double 3, so each 6s fact is double the 3s fact. The dashed line splits each row of 6 into 2 groups of 3.",
           ["Read the 3s fact: 4 × 3 = 12.", "Double it: 24.", "Write 4 × 6 = 24."], "Point to each half: “3 and 3 make 6.”", "Cover one half of the array: 4 × 3. Then show both.",
@@ -190,7 +190,7 @@ _SUP = {
     "ido": [
         S(["Put a counter on 6 on a hundred square.", "Count on 6 squares. Put a counter on 12.", "Keep going to 60.", "Look at the ones digits."],
           ["Draw a number line from 0 to 60.", "Draw jumps of 6.", "Circle the numbers you land on."],
-          "“6 is even. Even + even is even, so every jump of 6 lands on an even number.”", "Partner act it out: one hops 6, one says the number.", [HSQ6, NL_T(0, 60, 6)]),
+          "“6 is even. Even + even is even, so every jump of 6 lands on an even number.”", "Partner act it out: one jumps 6, one says the number.", [HSQ6, NL_T(0, 60, 6)]),
         S(["Make 4 rows of 3 red counters.", "Make 4 rows of 3 yellow counters next to them.", "Count all: 24."],
           ["Draw 4 rows of 3 dots.", "Draw 4 more rows of 3 dots beside them.", "Ring each row of 6."],
           "“6 is 3 + 3. So 4 sixes is 4 threes and 4 threes again.”", "Start with 2 × 3 = 6 and 2 × 6 = 12.", [SPLIT(4, 6, 3)]),

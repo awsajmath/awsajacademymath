@@ -33,27 +33,31 @@
  "ido-0": {
   "goal": "We find: how many more cars were sold in March than in January.",
   "steps": [
-   "Read March: up, then across. It is 2,500.",
-   "Read January: up, then across. It is 1,000.",
-   "How many more means subtract: 2,500 − 1,000 = 1,500.",
-   "So 1,500 more cars were sold in March."
+   "Find March. Go up to the line, then across. It is 2,500.",
+   "Do the same for January. It is 1,000.",
+   "March is higher on the graph. Find the gap between the 2 numbers.",
+   "Write the bigger number first: 2,500 − 1,000.",
+   "So 2,500 − 1,000 = 1,500. 1,500 more cars were sold in March than in January."
   ],
-  "why": "The difference between the 2 readings tells how many more.",
+  "why": "The gap between the 2 points on the graph shows how many more.",
   "say": [
-   "I read off each month.",
-   "Then I subtract.",
+   "March is 2,500.",
+   "January is 1,000.",
+   "I find the gap.",
    "2,500 − 1,000 = 1,500."
   ],
   "answer": "2,500 − 1,000 = 1,500 more cars were sold in March.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 330, "marks": [["ring", 344.3, 274.4, 63.1, 37.6], ["line", 375.9, 271.9, 375.9, 100.2, "o"], ["arrow", 375.9, 100.2, 149.2, 100.2], ["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25]]}, {"k": "own", "h": 330, "marks": [["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25], ["ring", 116.6, 274.4, 63.1, 37.6], ["line", 148.2, 271.9, 148.2, 203.2, "o"], ["arrow", 148.2, 203.2, 149.2, 203.2], ["dot", 148.2, 203.2, "r"], ["t", 205.0, 227.4, "1,000", "k", 25]]}, {"k": "own", "h": 330, "marks": [["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25], ["dot", 148.2, 203.2, "r"], ["t", 205.0, 227.4, "1,000", "k", 25], ["line", 148.2, 203.2, 375.9, 203.2, "b"], ["line", 375.9, 203.2, 375.9, 100.2, "r"], ["dot", 148.2, 203.2, "r"], ["dot", 375.9, 100.2, "r"], ["t", 417.0, 151.7, "?", "r", 30]]}, [{"k": "own", "h": 330, "marks": [["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25], ["dot", 148.2, 203.2, "r"], ["t", 205.0, 227.4, "1,000", "k", 25], ["line", 148.2, 203.2, 375.9, 203.2, "b"], ["line", 375.9, 203.2, 375.9, 100.2, "r"], ["dot", 148.2, 203.2, "r"], ["dot", 375.9, 100.2, "r"], ["t", 417.0, 151.7, "?", "r", 30]]}, {"k": "eq", "rows": ["2,500 − 1,000 = ?"]}], [{"k": "own", "h": 330, "marks": [["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25], ["dot", 148.2, 203.2, "r"], ["t", 205.0, 227.4, "1,000", "k", 25], ["line", 148.2, 203.2, 375.9, 203.2, "b"], ["line", 375.9, 203.2, 375.9, 100.2, "r"], ["dot", 148.2, 203.2, "r"], ["dot", 375.9, 100.2, "r"], ["t", 431.4, 151.7, "1,500", "r", 30]]}, {"k": "eq", "rows": ["2,500 − 1,000 = 1,500"]}]],
+  "seePics": [{"k": "own", "h": 330, "marks": [["ring", 344.3, 274.4, 63.1, 37.6], ["line", 375.9, 271.9, 375.9, 100.2, "o"], ["arrow", 375.9, 100.2, 149.2, 100.2], ["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25]]}, {"k": "own", "h": 330, "marks": [["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25], ["ring", 116.6, 274.4, 63.1, 37.6], ["line", 148.2, 271.9, 148.2, 203.2, "o"], ["arrow", 148.2, 203.2, 149.2, 203.2], ["dot", 148.2, 203.2, "r"], ["t", 205.0, 227.4, "1,000", "k", 25]]}, [{"k": "own", "h": 330, "marks": [["ring", 344.3, 274.4, 63.1, 37.6], ["line", 375.9, 271.9, 375.9, 100.2, "o"], ["arrow", 375.9, 100.2, 149.2, 100.2], ["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25], ["ring", 116.6, 274.4, 63.1, 37.6], ["line", 148.2, 271.9, 148.2, 203.2, "o"], ["arrow", 148.2, 203.2, 149.2, 203.2], ["dot", 148.2, 203.2, "r"], ["t", 205.0, 227.4, "1,000", "k", 25]]}, {"k": "eq", "rows": ["2,500 − 1,000"]}], [{"k": "own", "h": 330, "marks": [["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25], ["dot", 148.2, 203.2, "r"], ["t", 205.0, 227.4, "1,000", "k", 25], ["line", 148.2, 203.2, 375.9, 203.2, "b"], ["line", 375.9, 203.2, 375.9, 100.2, "r"], ["dot", 148.2, 203.2, "r"], ["dot", 375.9, 100.2, "r"], ["t", 417.0, 151.7, "?", "r", 30]]}, {"k": "eq", "rows": ["2,500 − 1,000 = ?"]}], [{"k": "own", "h": 330, "marks": [["dot", 375.9, 100.2, "r"], ["t", 380.7, 72.4, "2,500", "k", 25], ["dot", 148.2, 203.2, "r"], ["t", 205.0, 227.4, "1,000", "k", 25], ["line", 148.2, 203.2, 375.9, 203.2, "b"], ["line", 375.9, 203.2, 375.9, 100.2, "r"], ["dot", 148.2, 203.2, "r"], ["dot", 375.9, 100.2, "r"], ["t", 417.0, 151.7, "?", "r", 30]]}, {"k": "eq", "rows": ["2,500 − 1,000 = ?"]}]]
  },
  "ido-1": {
   "goal": "We find: about what the heart rate is at 2 and a half minutes.",
   "steps": [
-   "Find halfway between 2 and 3 minutes at the bottom.",
-   "There is no point there, so we estimate.",
-   "Go up to the line, then across to the scale.",
-   "It is between 75 and 85.",
+   "Find 2 and a half minutes. It is halfway between 2 and 3.",
+   "There is no point there. We estimate.",
+   "Go up to the line, between the points at 75 and 85.",
+   "Go across to the side. Read about how much it is.",
    "So the heart rate is about 80."
   ],
   "why": "The line between 2 points shows a good guess for times in between.",
@@ -69,14 +73,13 @@
   "goal": "We find: the height at week 3.",
   "steps": [
    "Find week 3 at the bottom. Go up to the line.",
-   "Go across to the scale. Each line is 20.",
-   "It reads 60.",
+   "Go across to the side. It is right on a number. Read it.",
    "So the height at week 3 is 60 cm."
   ],
   "why": "Up from the time, then across, reads the height at that time.",
   "say": [
-   "Up from week 3 to the line.",
-   "Then across.",
+   "Up from week 3.",
+   "Then across to the side.",
    "The height is 60 cm."
   ],
   "answer": "The height at week 3 is 60 cm.",
@@ -85,44 +88,50 @@
  "wedo-0": {
   "goal": "We find: how much the heart rate went up from minute 0 to minute 1.",
   "steps": [
-   "Read minute 0: up, then across. It is 60.",
-   "Read minute 1: each small line is 5. Count from 60: 65, 70.",
-   "Went up means subtract: 70 − 60 = 10.",
-   "So the heart rate went up by 10."
+   "Find minute 0. Go up to the line, then across. It is 60.",
+   "Do the same for minute 1. It is between 60 and 80.",
+   "Each small step is 5. Count up 2 steps from 60: 65, 70.",
+   "The line goes up from 60 to 70. Find how far it goes up: 70 − 60.",
+   "So 70 − 60 = 10. The heart rate went up by 10."
   ],
-  "why": "The difference between the 2 readings is how much it went up.",
+  "why": "The line goes up. The gap between the 2 heights is how much the heart rate went up.",
   "say": [
-   "I read off each minute.",
-   "Then I subtract.",
-   "70 − 60 = 10."
+   "Minute 0 is 60.",
+   "Minute 1 is 70.",
+   "The gap is 70 − 60 = 10."
   ],
   "answer": "70 − 60 = 10. The heart rate went up by 10.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 350, "marks": [["ring", 99.8, 275.7, 32.3, 35.1], ["line", 116.0, 271.9, 116.0, 151.7, "o"], ["arrow", 116.0, 151.7, 117.0, 151.7], ["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25]], "crop": [-58.0, 0.0, 513.3, 360.0]}, {"k": "own", "h": 350, "marks": [["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25], ["ring", 144.5, 275.7, 32.3, 35.1], ["line", 160.7, 271.9, 160.7, 131.7, "o"], ["arrow", 160.7, 131.7, 117.0, 131.7], ["dot", 160.7, 131.7, "r"], ["ring", 72.4, 139.1, 37.6, 25.3], ["ring", 72.4, 99.0, 37.6, 25.3]], "crop": [-58.0, 0.0, 513.3, 360.0]}, [{"k": "own", "h": 350, "marks": [["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25], ["ring", 144.5, 275.7, 32.3, 35.1], ["line", 160.7, 271.9, 160.7, 131.7, "o"], ["arrow", 160.7, 131.7, 117.0, 131.7], ["dot", 160.7, 131.7, "r"], ["ring", 72.4, 139.1, 37.6, 25.3], ["dot", 117.0, 141.7, "r"], ["dot", 117.0, 131.7, "r"]], "crop": [-58.0, 0.0, 513.3, 360.0]}, {"k": "eq", "rows": ["60, 65, 70"]}], [{"k": "own", "h": 350, "marks": [["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25], ["dot", 160.7, 131.7, "r"], ["t", 164.8, 108.0, "70", "k", 25], ["line", 116.0, 151.7, 160.7, 151.7, "b"], ["line", 160.7, 151.7, 160.7, 131.7, "r"], ["dot", 116.0, 151.7, "r"], ["dot", 160.7, 131.7, "r"], ["t", 195.7, 141.7, "?", "r", 30]], "crop": [-58.0, 0.0, 513.3, 360.0]}, {"k": "eq", "rows": ["70 − 60 = ?"]}], [{"k": "own", "h": 350, "marks": [["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25], ["dot", 160.7, 131.7, "r"], ["t", 164.8, 108.0, "70", "k", 25], ["line", 116.0, 151.7, 160.7, 151.7, "b"], ["line", 160.7, 151.7, 160.7, 131.7, "r"], ["dot", 116.0, 151.7, "r"], ["dot", 160.7, 131.7, "r"], ["t", 195.7, 141.7, "10", "r", 30]], "crop": [-58.0, 0.0, 513.3, 360.0]}, {"k": "eq", "rows": ["70 − 60 = 10"]}]],
+  "seePics": [{"k": "own", "h": 350, "marks": [["ring", 99.8, 275.7, 32.3, 35.1], ["line", 116.0, 271.9, 116.0, 151.7, "o"], ["arrow", 116.0, 151.7, 117.0, 151.7], ["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25]], "crop": [-58.0, 0.0, 513.3, 360.0]}, {"k": "own", "h": 350, "marks": [["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25], ["ring", 144.5, 275.7, 32.3, 35.1], ["line", 160.7, 271.9, 160.7, 131.7, "o"], ["arrow", 160.7, 131.7, 117.0, 131.7], ["dot", 160.7, 131.7, "r"]], "crop": [-58.0, 0.0, 513.3, 360.0]}, {"k": "own", "h": 350, "marks": [["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25], ["ring", 144.5, 275.7, 32.3, 35.1], ["line", 160.7, 271.9, 160.7, 131.7, "o"], ["arrow", 160.7, 131.7, 117.0, 131.7], ["dot", 160.7, 131.7, "r"], ["ring", 72.4, 139.1, 37.6, 25.3], ["ring", 72.4, 99.0, 37.6, 25.3]], "crop": [-58.0, 0.0, 513.3, 360.0]}, [{"k": "own", "h": 350, "marks": [["ring", 99.8, 275.7, 32.3, 35.1], ["line", 116.0, 271.9, 116.0, 151.7, "o"], ["arrow", 116.0, 151.7, 117.0, 151.7], ["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25], ["ring", 144.5, 275.7, 32.3, 35.1], ["line", 160.7, 271.9, 160.7, 131.7, "o"], ["arrow", 160.7, 131.7, 117.0, 131.7], ["dot", 160.7, 131.7, "r"], ["t", 164.8, 108.0, "70", "k", 25]], "crop": [-58.0, 0.0, 513.3, 360.0]}, {"k": "eq", "rows": ["70 − 60"]}], [{"k": "own", "h": 350, "marks": [["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25], ["dot", 160.7, 131.7, "r"], ["t", 164.8, 108.0, "70", "k", 25], ["line", 116.0, 151.7, 160.7, 151.7, "b"], ["line", 160.7, 151.7, 160.7, 131.7, "r"], ["dot", 116.0, 151.7, "r"], ["dot", 160.7, 131.7, "r"], ["t", 195.7, 141.7, "?", "r", 30]], "crop": [-58.0, 0.0, 513.3, 360.0]}, {"k": "eq", "rows": ["70 − 60 = ?"]}], [{"k": "own", "h": 350, "marks": [["dot", 116.0, 151.7, "r"], ["t", 142.7, 172.3, "60", "k", 25], ["dot", 160.7, 131.7, "r"], ["t", 164.8, 108.0, "70", "k", 25], ["line", 116.0, 151.7, 160.7, 151.7, "b"], ["line", 160.7, 151.7, 160.7, 131.7, "r"], ["dot", 116.0, 151.7, "r"], ["dot", 160.7, 131.7, "r"], ["t", 195.7, 141.7, "?", "r", 30]], "crop": [-58.0, 0.0, 513.3, 360.0]}, {"k": "eq", "rows": ["70 − 60 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: how much warmer Doha is than London in April.",
   "steps": [
-   "Find April at the bottom.",
-   "Go up to the Doha line, then across: 30 °C.",
-   "Go up to the London line, then across: 10 °C.",
-   "How much warmer means subtract: 30 − 10 = 20.",
-   "So Doha is 20 °C warmer than London in April."
+   "The Doha line is red. The London line is blue.",
+   "Find April. Go up to the Doha line, then across. It is 30 °C.",
+   "Go up to the London line, then across. It is 10 °C.",
+   "The Doha line is above the London line. Find the gap: 30 − 10.",
+   "So 30 − 10 = 20. Doha is 20 °C warmer than London in April."
   ],
-  "why": "The difference between the 2 lines at April tells how much warmer.",
+  "why": "The gap between the 2 lines at April shows how much warmer Doha is.",
   "say": [
-   "I read April on each line.",
-   "Doha 30, London 10.",
-   "30 − 10 = 20 °C."
+   "Doha is 30.",
+   "London is 10.",
+   "The gap is 30 − 10 = 20.",
+   "Doha is 20 °C warmer."
   ],
   "answer": "30 − 10 = 20. Doha is 20 °C warmer than London in April.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 330, "marks": [["ring", 529.6, 22.7, 78.0, 31.0], ["ring", 499.6, 143.0, 108.0, 31.0]]}, {"k": "own", "h": 330, "marks": [["ring", 370.5, 274.4, 63.2, 37.7], ["line", 402.1, 271.9, 402.1, 91.6, "o"], ["arrow", 402.1, 91.6, 100.8, 91.6], ["dot", 402.1, 91.6, "r"], ["t", 407.0, 63.7, "30", "k", 25]]}, {"k": "own", "h": 330, "marks": [["dot", 402.1, 91.6, "r"], ["t", 407.0, 63.7, "30", "k", 25], ["ring", 370.5, 274.4, 63.2, 37.7], ["line", 402.1, 271.9, 402.1, 211.8, "o"], ["arrow", 402.1, 211.8, 100.8, 211.8], ["dot", 402.1, 211.8, "r"], ["t", 370.6, 233.7, "10", "k", 25]]}, [{"k": "own", "h": 330, "marks": [["dot", 402.1, 91.6, "r"], ["t", 407.0, 63.7, "30", "k", 25], ["dot", 402.1, 211.8, "r"], ["t", 370.6, 233.7, "10", "k", 25], ["line", 402.1, 211.8, 402.1, 91.6, "r"], ["dot", 402.1, 211.8, "r"], ["dot", 402.1, 91.6, "r"], ["t", 443.3, 151.7, "?", "r", 30]]}, {"k": "eq", "rows": ["30 − 10 = ?"]}], [{"k": "own", "h": 330, "marks": [["dot", 402.1, 91.6, "r"], ["t", 407.0, 63.7, "30", "k", 25], ["dot", 402.1, 211.8, "r"], ["t", 370.6, 233.7, "10", "k", 25], ["line", 402.1, 211.8, 402.1, 91.6, "r"], ["dot", 402.1, 211.8, "r"], ["dot", 402.1, 91.6, "r"], ["t", 443.3, 151.7, "20", "r", 30]]}, {"k": "eq", "rows": ["30 − 10 = 20"]}]],
+  "seePics": [{"k": "own", "h": 330, "marks": [["ring", 529.6, 22.7, 78.0, 31.0], ["ring", 499.6, 143.0, 108.0, 31.0]]}, {"k": "own", "h": 330, "marks": [["ring", 370.5, 274.4, 63.2, 37.7], ["line", 402.1, 271.9, 402.1, 91.6, "o"], ["arrow", 402.1, 91.6, 100.8, 91.6], ["dot", 402.1, 91.6, "r"], ["t", 407.0, 63.7, "30", "k", 25]]}, {"k": "own", "h": 330, "marks": [["dot", 402.1, 91.6, "r"], ["t", 407.0, 63.7, "30", "k", 25], ["ring", 370.5, 274.4, 63.2, 37.7], ["line", 402.1, 271.9, 402.1, 211.8, "o"], ["arrow", 402.1, 211.8, 100.8, 211.8], ["dot", 402.1, 211.8, "r"], ["t", 370.6, 233.7, "10", "k", 25]]}, [{"k": "own", "h": 330, "marks": [["ring", 370.5, 274.4, 63.2, 37.7], ["line", 402.1, 271.9, 402.1, 91.6, "o"], ["arrow", 402.1, 91.6, 100.8, 91.6], ["dot", 402.1, 91.6, "r"], ["t", 407.0, 63.7, "30", "k", 25], ["ring", 370.5, 274.4, 63.2, 37.7], ["line", 402.1, 271.9, 402.1, 211.8, "o"], ["arrow", 402.1, 211.8, 100.8, 211.8], ["dot", 402.1, 211.8, "r"], ["t", 370.6, 233.7, "10", "k", 25]]}, {"k": "eq", "rows": ["30 − 10"]}], [{"k": "own", "h": 330, "marks": [["dot", 402.1, 91.6, "r"], ["t", 407.0, 63.7, "30", "k", 25], ["dot", 402.1, 211.8, "r"], ["t", 370.6, 233.7, "10", "k", 25], ["line", 402.1, 211.8, 402.1, 91.6, "r"], ["dot", 402.1, 211.8, "r"], ["dot", 402.1, 91.6, "r"], ["t", 443.3, 151.7, "?", "r", 30]]}, {"k": "eq", "rows": ["30 − 10 = ?"]}], [{"k": "own", "h": 330, "marks": [["dot", 402.1, 91.6, "r"], ["t", 407.0, 63.7, "30", "k", 25], ["dot", 402.1, 211.8, "r"], ["t", 370.6, 233.7, "10", "k", 25], ["line", 402.1, 211.8, 402.1, 91.6, "r"], ["dot", 402.1, 211.8, "r"], ["dot", 402.1, 91.6, "r"], ["t", 443.3, 151.7, "?", "r", 30]]}, {"k": "eq", "rows": ["30 − 10 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: the height at week 5.",
   "steps": [
    "Find week 5 at the bottom. Go up to the line.",
-   "Go across to the scale on the side.",
-   "It is right on the 80 line.",
+   "Go across to the numbers on the side.",
+   "It is right on a number. Read it.",
    "So the height at week 5 is 80 cm."
   ],
   "why": "Up from the time, then across, reads the height at that time.",
@@ -138,15 +147,15 @@
   "goal": "We find: how many cars were sold in April.",
   "steps": [
    "Find April at the bottom. Go up to the line.",
-   "Go across to the scale. It goes up in 500s.",
-   "It is right on the 3,000 line.",
+   "Go across to the numbers on the side.",
+   "The scale goes up in 500s. It is right on a number. Read it.",
    "So 3,000 cars were sold in April."
   ],
   "why": "Up from the month, then across, reads the cars sold that month.",
   "say": [
    "Up from April.",
    "Then across.",
-   "It reads 3,000."
+   "3,000 cars were sold."
   ],
   "answer": "3,000 cars were sold in April.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -154,18 +163,422 @@
  "youdo-3": {
   "goal": "We find: how much the heart rate went up from minute 3 to minute 4.",
   "steps": [
-   "Read minute 3: each small line is 5. Count from 80: 85.",
-   "Read minute 4: up, then across. It is 100.",
-   "Went up means subtract: 100 − 85 = 15.",
-   "So the heart rate went up by 15."
+   "Find minute 3. Go up to the line, then across. It is between 80 and 100.",
+   "Each small step is 5. Count up 1 step from 80: 85.",
+   "Do the same for minute 4. It is right on 100.",
+   "The line goes up from 85 to 100. Find how far it goes up: 100 − 85.",
+   "So 100 − 85 = 15. The heart rate went up by 15."
   ],
-  "why": "The difference between the 2 readings is how much it went up.",
+  "why": "The line goes up. The gap between the 2 heights is how much the heart rate went up.",
   "say": [
-   "I read off each minute.",
-   "Then I subtract.",
-   "100 − 85 = 15."
+   "Minute 3 is 85.",
+   "Minute 4 is 100.",
+   "The gap is 100 − 85 = 15."
   ],
   "answer": "100 − 85 = 15. The heart rate went up by 15.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 350, "marks": [["ring", 234.1, 275.7, 32.3, 35.1], ["line", 250.3, 271.9, 250.3, 101.6, "o"], ["arrow", 250.3, 101.6, 117.0, 101.6], ["dot", 250.3, 101.6, "r"], ["ring", 72.4, 99.0, 37.6, 25.3], ["ring", 58.6, 58.9, 51.4, 25.3]], "crop": [-61.5, 0.0, 516.8, 360.0]}, {"k": "own", "h": 350, "marks": [["ring", 234.1, 275.7, 32.3, 35.1], ["line", 250.3, 271.9, 250.3, 101.6, "o"], ["arrow", 250.3, 101.6, 117.0, 101.6], ["dot", 250.3, 101.6, "r"], ["ring", 72.4, 99.0, 37.6, 25.3], ["dot", 117.0, 101.6, "r"], ["t", 143.7, 101.6, "85", "r", 22]], "crop": [-61.5, 0.0, 516.8, 360.0]}, {"k": "own", "h": 350, "marks": [["dot", 250.3, 101.6, "r"], ["t", 277.0, 122.2, "85", "k", 25], ["ring", 278.8, 275.7, 32.3, 35.1], ["line", 295.0, 271.9, 295.0, 71.6, "o"], ["arrow", 295.0, 71.6, 117.0, 71.6], ["dot", 295.0, 71.6, "r"], ["t", 299.1, 47.9, "100", "k", 25]], "crop": [-61.5, 0.0, 516.8, 360.0]}, [{"k": "own", "h": 350, "marks": [["dot", 250.3, 101.6, "r"], ["t", 277.0, 122.2, "85", "k", 25], ["dot", 295.0, 71.6, "r"], ["t", 299.1, 47.9, "100", "k", 25], ["line", 250.3, 101.6, 295.0, 101.6, "b"], ["line", 295.0, 101.6, 295.0, 71.6, "r"], ["dot", 250.3, 101.6, "r"], ["dot", 295.0, 71.6, "r"], ["t", 330.0, 86.6, "?", "r", 30]], "crop": [-61.5, 0.0, 516.8, 360.0]}, {"k": "eq", "rows": ["100 − 85 = ?"]}], [{"k": "own", "h": 350, "marks": [["dot", 250.3, 101.6, "r"], ["t", 277.0, 122.2, "85", "k", 25], ["dot", 295.0, 71.6, "r"], ["t", 299.1, 47.9, "100", "k", 25], ["line", 250.3, 101.6, 295.0, 101.6, "b"], ["line", 295.0, 101.6, 295.0, 71.6, "r"], ["dot", 250.3, 101.6, "r"], ["dot", 295.0, 71.6, "r"], ["t", 330.0, 86.6, "15", "r", 30]], "crop": [-61.5, 0.0, 516.8, 360.0]}, {"k": "eq", "rows": ["100 − 85 = 15"]}]],
+  "seePics": [{"k": "own", "h": 350, "marks": [["ring", 234.1, 275.7, 32.3, 35.1], ["line", 250.3, 271.9, 250.3, 101.6, "o"], ["arrow", 250.3, 101.6, 117.0, 101.6], ["dot", 250.3, 101.6, "r"]], "crop": [-61.5, 0.0, 516.8, 360.0]}, {"k": "own", "h": 350, "marks": [["ring", 234.1, 275.7, 32.3, 35.1], ["line", 250.3, 271.9, 250.3, 101.6, "o"], ["arrow", 250.3, 101.6, 117.0, 101.6], ["dot", 250.3, 101.6, "r"], ["ring", 72.4, 99.0, 37.6, 25.3], ["dot", 117.0, 101.6, "r"], ["t", 143.7, 101.6, "85", "r", 22]], "crop": [-61.5, 0.0, 516.8, 360.0]}, {"k": "own", "h": 350, "marks": [["dot", 250.3, 101.6, "r"], ["t", 277.0, 122.2, "85", "k", 25], ["ring", 278.8, 275.7, 32.3, 35.1], ["line", 295.0, 271.9, 295.0, 71.6, "o"], ["arrow", 295.0, 71.6, 117.0, 71.6], ["dot", 295.0, 71.6, "r"], ["t", 299.1, 47.9, "100", "k", 25]], "crop": [-61.5, 0.0, 516.8, 360.0]}, [{"k": "own", "h": 350, "marks": [["ring", 234.1, 275.7, 32.3, 35.1], ["line", 250.3, 271.9, 250.3, 101.6, "o"], ["arrow", 250.3, 101.6, 117.0, 101.6], ["dot", 250.3, 101.6, "r"], ["t", 277.0, 122.2, "85", "k", 25], ["ring", 278.8, 275.7, 32.3, 35.1], ["line", 295.0, 271.9, 295.0, 71.6, "o"], ["arrow", 295.0, 71.6, 117.0, 71.6], ["dot", 295.0, 71.6, "r"], ["t", 299.1, 47.9, "100", "k", 25]], "crop": [-61.5, 0.0, 516.8, 360.0]}, {"k": "eq", "rows": ["100 − 85"]}], [{"k": "own", "h": 350, "marks": [["dot", 250.3, 101.6, "r"], ["t", 277.0, 122.2, "85", "k", 25], ["dot", 295.0, 71.6, "r"], ["t", 299.1, 47.9, "100", "k", 25], ["line", 250.3, 101.6, 295.0, 101.6, "b"], ["line", 295.0, 101.6, 295.0, 71.6, "r"], ["dot", 250.3, 101.6, "r"], ["dot", 295.0, 71.6, "r"], ["t", 330.0, 86.6, "?", "r", 30]], "crop": [-61.5, 0.0, 516.8, 360.0]}, {"k": "eq", "rows": ["100 − 85 = ?"]}], [{"k": "own", "h": 350, "marks": [["dot", 250.3, 101.6, "r"], ["t", 277.0, 122.2, "85", "k", 25], ["dot", 295.0, 71.6, "r"], ["t", 299.1, 47.9, "100", "k", 25], ["line", 250.3, 101.6, 295.0, 101.6, "b"], ["line", 295.0, 101.6, 295.0, 71.6, "r"], ["dot", 250.3, 101.6, "r"], ["dot", 295.0, 71.6, "r"], ["t", 330.0, 86.6, "?", "r", 30]], "crop": [-61.5, 0.0, 516.8, 360.0]}, {"k": "eq", "rows": ["100 − 85 = ?"]}]]
+ },
+ "pre-0": {
+  "goal": "We find: the next 2 numbers in 500s.",
+  "steps": [
+   "Each jump is 500.",
+   "Add 500 to 1,000. Then add 500 again.",
+   "So 1,000 + 500 = 1,500 and 1,500 + 500 = 2,000. Write 1,500, 2,000."
+  ],
+  "why": "A scale goes up in equal jumps. Here each jump is 500.",
+  "say": [
+   "Count in 500s.",
+   "Every jump is the same."
+  ],
+  "answer": "The next numbers are 1,500 and 2,000.",
+  "pic": {
+   "fp": "19zxa9i",
+   "see": [
+    ["Draw the numbers on a line: 0, 500, 1,000. What is each jump?", {"k": "line", "lo": 0, "hi": 2500, "step": 500, "ask": [], "jumps": [[0, 500, "+ 500"], [500, 1000, "+ 500"]], "lab": [0, 500, 1000, 2500]}],
+    ["Each jump is 500. Jump 500 more, two times.", {"k": "line", "lo": 0, "hi": 2500, "step": 500, "ask": [1500, 2000], "jumps": [[0, 500, "+ 500"], [500, 1000, "+ 500"], [1000, 1500, "+ 500"], [1500, 2000, "+ 500"]], "lab": [0, 500, 1000, 2500]}],
+    ["So add 500, and add 500 again. Write the 2 numbers.", [{"k": "line", "lo": 0, "hi": 2500, "step": 500, "ask": [1500, 2000], "jumps": [[0, 500, "+ 500"], [500, 1000, "+ 500"], [1000, 1500, "+ 500"], [1500, 2000, "+ 500"]], "lab": [0, 500, 1000, 2500]}, {"k": "eq", "rows": ["1,000 + 500 = ?", "? + 500 = ?"]}]]
+   ]
+  },
+  "fill": ["1,500", "2,000", "1,500", "1,500", "2,000"]
+ },
+ "pre-1": {
+  "goal": "We find: 2,500 − 1,000.",
+  "steps": [
+   "2,500 is 2 thousands and 5 hundreds.",
+   "Take 1 thousand from the 2 thousands. The 5 hundreds stay.",
+   "So 2,500 − 1,000 = 1,500."
+  ],
+  "why": "Only the thousands change. The hundreds stay the same.",
+  "say": [
+   "Take away 1 thousand.",
+   "The 5 hundreds stay."
+  ],
+  "answer": "2,500 − 1,000 = 1,500.",
+  "pic": {
+   "fp": "17jcq9",
+   "see": [
+    ["Draw 2,500: 2 thousands and 5 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 5}]}],
+    ["Take away 1,000. Cross out 1 thousand.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 5}], "gone": {"Th": 1}}],
+    ["So count what is left. Write the number.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 5}], "gone": {"Th": 1}}, {"k": "eq", "rows": ["2,500 − 1,000 = ?"]}]]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We decide: the best scale for 20, 40, 65 and 80.",
+  "steps": [
+   "The biggest number is 80.",
+   "1s: 80 jumps. That is too many.",
+   "100s: the first jump goes past 80. That is too big.",
+   "So 10s are best. 80 ÷ 10 = 8 jumps."
+  ],
+  "why": "A good scale reaches the biggest number in a few equal jumps.",
+  "say": [
+   "The biggest number is 80.",
+   "1s are too many.",
+   "100s are too big."
+  ],
+  "answer": "10s is the best scale.",
+  "pic": {
+   "fp": "zd22hv",
+   "see": [
+    ["Try 1s. You need 80 jumps. Try 100s. The first jump goes past 80.", [{"k": "line", "lo": 0, "hi": 80, "step": 1, "pts": [[20, ""], [40, ""], [65, ""], [80, ""]], "lab": "ends"}, {"k": "line", "lo": 0, "hi": 100, "step": 100, "pts": [[20, ""], [40, ""], [65, ""], [80, ""]], "lab": [0, 100]}]],
+    ["Try 10s. Can you count the jumps? Can you read the points?", {"k": "line", "lo": 0, "hi": 80, "step": 10, "pts": [[20, ""], [40, ""], [65, ""], [80, ""]], "lab": 10}],
+    ["So write the scale that reaches 80 and is easy to read.", [{"k": "line", "lo": 0, "hi": 80, "step": 10, "pts": [[20, ""], [40, ""], [65, ""], [80, ""]], "lab": 10}, {"k": "cards", "items": ["1s", "10s", "100s"]}]]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the next number in the pattern.",
+  "steps": [
+   "8 to 14 is 6 more. 14 to 20 is 6 more.",
+   "The jump is 6. Add 6 to 20.",
+   "So 20 + 6 = 26. Write 26."
+  ],
+  "why": "The pattern goes up by the same jump each time.",
+  "say": [
+   "Find the jump.",
+   "Each jump is 6."
+  ],
+  "answer": "The next number is 26.",
+  "pic": {
+   "fp": "ud2u7e",
+   "see": [
+    ["Draw 8, 14 and 20. Find the jumps: 14 − 8 = 6 and 20 − 14 = 6.", {"k": "line", "lo": 8, "hi": 32, "step": 6, "ask": [], "jumps": [[8, 14, "+ 6"], [14, 20, "+ 6"]], "lab": [8, 14, 20]}],
+    ["The jump is always 6. Jump 6 more from 20.", {"k": "line", "lo": 8, "hi": 32, "step": 6, "ask": [26], "jumps": [[8, 14, "+ 6"], [14, 20, "+ 6"], [20, 26, "+ 6"]], "lab": [8, 14, 20]}],
+    ["So add 6 to 20. Write the number.", [{"k": "line", "lo": 8, "hi": 32, "step": 6, "ask": [26], "jumps": [[8, 14, "+ 6"], [14, 20, "+ 6"], [20, 26, "+ 6"]], "lab": [8, 14, 20]}, {"k": "eq", "rows": ["20 + 6 = ?"]}]]
+   ]
+  },
+  "fill": ["26", "26"]
+ },
+ "youdo-7": {
+  "goal": "We find: the total for March, April and June.",
+  "steps": [
+   "June is half of April: 3,000 ÷ 2 = 1,500.",
+   "March and April: 2,500 + 3,000 = 5,500.",
+   "Now add June.",
+   "So 5,500 + 1,500 = 7,000. The total is 7,000 cars."
+  ],
+  "why": "We must find June first. Then we can add all 3 months.",
+  "say": [
+   "June is half of April.",
+   "Find June first.",
+   "Then add 3 months."
+  ],
+  "answer": "The total is 7,000 cars.",
+  "pic": {
+   "fp": "xb8p2l",
+   "make": [
+    ["Make strips from blocks of 500 cars. March: 5 blocks. April: 6 blocks.", {"k": "bar", "rows": [{"lab": "March", "parts": [[500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"]]}, {"lab": "April", "parts": [[500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"]]}]}],
+    ["Fold April in half. Half is 3 blocks. Make June with 3 blocks.", {"k": "bar", "rows": [{"lab": "March", "parts": [[500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"]]}, {"lab": "April", "parts": [[500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"]], "under": [[0, 2, "half"], [3, 5, "half"]]}, {"lab": "June", "parts": [[500, "500", "p"], [500, "500", "p"], [500, "500", "p"]]}]}],
+    ["Put the 3 strips end to end. Count the blocks in 500s.", {"k": "bar", "rows": [{"top": "?", "parts": [[500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "p"], [500, "500", "p"], [500, "500", "p"]], "under": [[0, 4, "March"], [5, 10, "April"], [11, 13, "June"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2,500, 3,000 and half of April.", {"k": "story", "nums": ["March 2,500", "April 3,000", "June: half of April"], "q": "What is the total for March, April and June?"}],
+    ["Draw a bar for March and a bar for April.", {"k": "bar", "rows": [{"lab": "March", "parts": [[2500, "2,500", "o"]]}, {"lab": "April", "parts": [[3000, "3,000", "g"]]}]}],
+    ["June is half of April: 3,000 ÷ 2 = 1,500. Draw June.", {"k": "bar", "rows": [{"lab": "March", "parts": [[2500, "2,500", "o"]]}, {"lab": "April", "n": [2, 1500, "1,500", "g"]}, {"lab": "June", "parts": [[1500, "1,500", "p"]]}]}],
+    ["Put the 3 bars in 1 row. Add March and April: 2,500 + 3,000 = 5,500.", {"k": "bar", "rows": [{"top": "?", "parts": [[2500, "2,500", "o"], [3000, "3,000", "g"], [1500, "1,500", "p"]], "under": [[0, 1, "5,500"]]}]}],
+    ["So add June to 5,500. Write the total.", [{"k": "bar", "rows": [{"top": "?", "parts": [[2500, "2,500", "o"], [3000, "3,000", "g"], [1500, "1,500", "p"]], "under": [[0, 1, "5,500"]]}]}, {"k": "eq", "rows": ["5,500 + 1,500 = ?"]}]]
+   ]
+  },
+  "fill": ["7,000", "7,000"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is the sunflower 75 cm at week 4?",
+  "steps": [
+   "Find week 4. Go up to the point.",
+   "Each small space on the scale is 10 ÷ 2 = 5 cm.",
+   "Go across to the scale. Compare it with 75.",
+   "So the answer is No. At week 4 the sunflower is 70 cm, not 75 cm."
+  ],
+  "why": "The point tells the week and the height together. We go up, then across.",
+  "say": [
+   "Go up from week 4.",
+   "Go across to the scale.",
+   "It is 70 centimeters."
+  ],
+  "answer": "No. At week 4 the sunflower is 70 cm.",
+  "pic": {
+   "fp": "1y441xo",
+   "make": [
+    ["Put a long paper tape on the floor. Mark it from 0 to 90 cm, like the scale.", {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line"}],
+    ["Put a card for Wafa at 75 cm.", {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line", "pts": [[75, "Wafa", "r"]]}],
+    ["Go up from week 4 on the graph. Put a second card at that height. Is it on Wafa's card?", [{"k": "own", "marks": [["ring", 337.68, 300, 36, 34], ["line", 355.7, 291.6, 355.7, 89.1, "r"], ["ring", 339.68, 73.09000000000003, 32, 32]], "h": 170}, {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line", "pts": [[75, "Wafa", "r"]]}]]
+   ],
+   "see": [
+    ["Look at the sunflower graph. Find week 4. Go up to the point.", {"k": "own", "marks": [["ring", 337.68, 300, 36, 34], ["line", 355.7, 291.6, 355.7, 89.1, "r"], ["ring", 339.68, 73.09000000000003, 32, 32]]}],
+    ["The big numbers go up by 10. There are 2 small spaces in each 10. 10 ÷ 2 = ?", {"k": "own", "marks": [["ring", 40, 46.160000000000025, 56, 56.93000000000001], ["line", 99.8, 74.6, 483.6, 74.6, "o"]]}],
+    ["10 ÷ 2 = 5. Each small space is 5 cm.", {"k": "own", "marks": [["ring", 40, 46.160000000000025, 56, 56.93000000000001], ["line", 99.8, 74.6, 483.6, 74.6, "o"], ["t", 144.6, 52.9, "5 cm", "o", 22]]}],
+    ["Wafa says 75 cm. This line is at 75. Is the week 4 point on it?", {"k": "own", "marks": [["line", 99.8, 74.6, 483.6, 74.6, "o"], ["t", 138.2, 54.4, "75", "o", 24], ["ring", 339.68, 73.09000000000003, 32, 32]]}],
+    ["So go across from the week 4 point. Read the height. Circle Yes or No.", [{"k": "own", "marks": [["ring", 337.68, 300, 36, 34], ["line", 355.7, 291.6, 355.7, 89.1, "r"], ["line", 355.7, 89.1, 99.8, 89.1, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: about how tall the sunflower is at 4 and a half weeks.",
+  "steps": [
+   "Week 4 is 70 cm. Week 5 is 80 cm.",
+   "From 70 to 80 is 80 − 70 = 10 cm.",
+   "Half of 10 cm is 10 ÷ 2 = 5 cm.",
+   "So 70 + 5 = 75. It is about 75 cm. It is an estimate because there is no point at 4 and a half weeks."
+  ],
+  "why": "Between 2 points we do not have a measurement, so we estimate.",
+  "say": [
+   "Look between week 4 and week 5.",
+   "Halfway is about 75 centimeters.",
+   "No point there, so we estimate."
+  ],
+  "answer": "About 75 cm. There is no reading at 4 and a half weeks, only at week 4 and week 5.",
+  "pic": {
+   "fp": "1ue3izf",
+   "make": [
+    ["Put your finger halfway between week 4 and week 5. Is there a point on the graph there?", {"k": "own", "marks": [["ring", 341.68, 298, 91.97000000000003, 38], ["ring", 339.68, 40.37400000000005, 95.97000000000003, 70]]}],
+    ["Take a paper strip. Mark week 4, 70 cm, at one end. Mark week 5, 80 cm, at the other.", {"k": "line", "lo": 70, "hi": 80, "step": 10, "lab": [70, 80], "pts": [[70, "week 4", "r"], [80, "week 5", "r"]]}],
+    ["Fold the strip in half. Open it. Look at the fold.", {"k": "line", "lo": 70, "hi": 80, "step": 5, "lab": [70, 80], "half": 75, "ask": [75], "pts": [[70, "week 4", "r"], [80, "week 5", "r"]]}]
+   ],
+   "see": [
+    ["Look at the graph. Find 4 and a half. It is halfway between week 4 and week 5.", {"k": "own", "marks": [["ring", 341.68, 298, 91.97000000000003, 38], ["line", 387.7, 291.6, 387.7, 74.6, "r"]]}],
+    ["Read the heights at week 4 and week 5: ? cm and ? cm.", {"k": "own", "marks": [["line", 355.7, 291.6, 355.7, 89.1, "r"], ["line", 419.7, 291.6, 419.7, 60.2, "r"], ["ring", 339.68, 73.09000000000003, 32, 32], ["ring", 403.65000000000003, 44.160000000000025, 32, 32], ["t", 379.7, 129.6, "?", "r", 30], ["t", 441.7, 129.6, "?", "r", 30]]}],
+    ["Week 4 is 70 cm. Week 5 is 80 cm.", {"k": "own", "marks": [["line", 355.7, 291.6, 355.7, 89.1, "r"], ["line", 419.7, 291.6, 419.7, 60.2, "r"], ["ring", 339.68, 73.09000000000003, 32, 32], ["ring", 403.65000000000003, 44.160000000000025, 32, 32], ["t", 379.7, 129.6, "70", "r", 26], ["t", 443.7, 129.6, "80", "r", 26]]}],
+    ["The height at 4 and a half is about halfway between 70 and 80.", [{"k": "own", "marks": [["line", 387.7, 291.6, 387.7, 74.6, "r"], ["ring", 339.68, 73.09000000000003, 32, 32], ["ring", 403.65000000000003, 44.160000000000025, 32, 32]], "h": 170}, {"k": "line", "lo": 70, "hi": 80, "step": 5, "lab": [70, 80], "half": 75, "ask": [75], "pts": [[70, "week 4", "r"], [80, "week 5", "r"]]}]],
+    ["Look between the 2 points. Nobody measured the sunflower there.", {"k": "own", "marks": [["ring", 365.68, 48.62500000000003, 43.97000000000003, 52], ["line", 387.7, 291.6, 387.7, 74.6, "r"]]}],
+    ["So write the number halfway. Say why it is an estimate.", [{"k": "own", "marks": [["line", 387.7, 291.6, 387.7, 74.6, "r"]], "h": 170}, {"k": "line", "lo": 70, "hi": 80, "step": 5, "lab": [70, 80], "half": 75, "ask": [75]}]]
+   ]
+  },
+  "fill": ["75"]
+ },
+ "wedo-3": {
+  "goal": "We decide: which sentences are true for the graph?",
+  "steps": [
+   "a) The line goes up every week. True.",
+   "b) 60 − 35 = 25. This is the biggest growth. True.",
+   "c) At week 6 it is 85 cm, not 90 cm. False.",
+   "d) 85 − 80 = 5. True.",
+   "So circle a), b) and d)."
+  ],
+  "why": "When the line goes up more, the plant grows more.",
+  "say": [
+   "Read each point.",
+   "Look for the biggest jump.",
+   "Check each sentence."
+  ],
+  "answer": "a), b) and d) are true.",
+  "pic": {
+   "fp": "fujnik",
+   "make": [
+    ["Cut a paper strip for each week, as tall as its point.", {"k": "own", "marks": [["fill", 168.1, 198.1995, 18, 33.400499999999994, "y"], ["fill", 245.39999999999998, 153.6655, 18, 77.93449999999999, "y"], ["fill", 322.7, 97.99799999999999, 18, 133.602, "y"], ["fill", 400.0, 75.731, 18, 155.869, "y"], ["fill", 477.3, 53.46399999999997, 18, 178.13600000000002, "y"], ["fill", 554.5999999999999, 42.33049999999997, 18, 189.26950000000002, "y"]]}],
+    ["Stand the strips in a line. a) Is each strip taller than the one before?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm"}],
+    ["b) Look at the extra piece from strip 2 to strip 3. Are the other extra pieces smaller?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [2, 3]}],
+    ["d) Look at strips 5 and 6. Is the extra piece 5 cm?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [5, 6]}],
+    ["c) Hold a thread at 90. Does the week 6 strip touch it?", {"k": "own", "marks": [["fill", 554.5999999999999, 42.33049999999997, 18, 189.26950000000002, "y"], ["line", 99.8, 31.2, 573.6, 31.2, "r"]]}]
+   ],
+   "see": [
+    ["Look at the sunflower graph. Each small space on the scale is 5 cm.", {"k": "own", "marks": [["ring", 38, 195.333, 58, 50.266999999999996]]}],
+    ["Read the height at each point. Write it in the table.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "?", "?", "?", "?", "?", "?"]], "first": true}]],
+    ["Now the table shows the height for every week.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true}]],
+    ["How much does it grow each week? Subtract: 15 − 0 = ?, 35 − 15 = ?, and so on.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "?"], [2, 3, "?"], [3, 4, "?"], [4, 5, "?"], [5, 6, "?"], [6, 7, "?"]]}]],
+    ["Now we see the growth each week. Check a), b) and d) with it.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "+ 15"], [2, 3, "+ 20"], [3, 4, "+ 25"], [4, 5, "+ 10"], [5, 6, "+ 10"], [6, 7, "+ 5"]]}]],
+    ["c) says 90 cm at week 6. Check week 6 in the table.", [{"k": "own", "marks": [["ring", 547.5999999999999, 26.330499999999972, 32, 32], ["ring", 545.5999999999999, 240, 36, 34]], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "hc": [7]}]],
+    ["So check each sentence. Circle all that are true.", {"k": "cards", "items": ["a) It grows every week.", "b) Week 2 to 3 is the biggest growth.", "c) It is 90 cm at week 6.", "d) Week 5 to 6 it grows 5 cm."], "w": 1}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the month with the fewest car sales.",
+  "steps": [
+   "Fewest means the smallest number: the lowest point.",
+   "Feb is 2,000. May is 2,000.",
+   "Look for a point lower than these.",
+   "So the lowest point is Jan: 1,000. Circle a) Jan."
+  ],
+  "why": "The lower the point, the smaller the number.",
+  "say": [
+   "Fewest is the lowest point.",
+   "The lowest point is Jan."
+  ],
+  "answer": "a) Jan has the fewest car sales: 1,000.",
+  "pic": {
+   "fp": "1yjnvdh",
+   "make": [
+    ["Use counters. 1 counter is 500 cars. How many counters for Feb, 2,000 cars?", [{"k": "own", "marks": [["ring", 226.04999999999998, 118.22800000000004, 32, 32], ["ring", 212.04999999999998, 281, 60, 32]], "h": 170}, {"k": "gk", "p": [["row", ["cu", [[1, "b"]], {"per": 11}], ["t", "= 500 cars", "n", 26]]]}]],
+    ["Feb needs 4 counters. 500, 1,000, 1,500, 2,000.", [{"k": "own", "marks": [["ring", 226.04999999999998, 118.22800000000004, 32, 32], ["ring", 212.04999999999998, 281, 60, 32]], "h": 170}, {"k": "gk", "p": [["row", ["t", "Feb", "n", 24], ["cu", [[4, "b"]], {"per": 11}]]]}]],
+    ["May is at the same height as Feb. Put 4 counters for May too.", [{"k": "own", "marks": [["ring", 507.5999999999999, 118.22800000000004, 32, 32], ["ring", 493.5999999999999, 281, 60, 32]], "h": 170}, {"k": "gk", "p": [["row", ["t", "Feb", "n", 24], ["cu", [[4, "b"]], {"per": 11}]], ["row", ["t", "May", "n", 24], ["cu", [[4, "b"]], {"per": 11}]]]}]],
+    ["Now put counters for Jan. Which month has the fewest?", [{"k": "own", "marks": [["ring", 132.2, 186.91400000000004, 32, 32], ["ring", 118.19999999999999, 281, 60, 32]], "h": 170}, {"k": "gk", "p": [["row", ["t", "Feb", "n", 24], ["cu", [[4, "b"]], {"per": 11}]], ["row", ["t", "May", "n", 24], ["cu", [[4, "b"]], {"per": 11}]], ["t", "Jan  ?", "n", 24]]}]]
+   ],
+   "see": [
+    ["Look at the graph. A high point is many cars. A low point is few cars.", {"k": "own", "marks": []}],
+    ["Find Feb and May. Go across to the scale. How many cars?", {"k": "own", "marks": [["ring", 212.04999999999998, 281, 60, 32], ["ring", 493.5999999999999, 281, 60, 32], ["ring", 226.04999999999998, 118.22800000000004, 32, 32], ["ring", 507.5999999999999, 118.22800000000004, 32, 32], ["line", 148.2, 134.2, 523.6, 134.2, "r"]]}],
+    ["Feb is 2,000 cars. May is 2,000 cars.", [{"k": "own", "marks": [["ring", 212.04999999999998, 281, 60, 32], ["ring", 493.5999999999999, 281, 60, 32], ["ring", 226.04999999999998, 118.22800000000004, 32, 32], ["ring", 507.5999999999999, 118.22800000000004, 32, 32], ["line", 148.2, 134.2, 523.6, 134.2, "r"]], "h": 170}, {"k": "tab", "head": ["Month", "Cars"], "rows": [["Jan", "?"], ["Feb", "2,000"], ["May", "2,000"]], "first": true}]],
+    ["Now find Jan. Go across to the scale. Is it higher or lower than Feb and May?", [{"k": "own", "marks": [["ring", 118.19999999999999, 281, 60, 32], ["ring", 132.2, 186.91400000000004, 32, 32]], "h": 170}, {"k": "tab", "head": ["Month", "Cars"], "rows": [["Jan", "?"], ["Feb", "2,000"], ["May", "2,000"]], "first": true, "hr": [0]}]],
+    ["So circle the month with the lowest point.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["a) Jan", "b) Feb", "c) May"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many months Doha is above 25 °C.",
+  "steps": [
+   "Jan and Feb are 20 °C. Mar is 25 °C. They are not above 25.",
+   "Apr is 30 °C. May is 35 °C. Jun is 35 °C. They are above 25.",
+   "So count Apr, May and Jun: 3 months."
+  ],
+  "why": "Above 25 means more than 25. A month on 25 does not count.",
+  "say": [
+   "Draw a line at 25.",
+   "Count the red points above it.",
+   "3 months are above 25."
+  ],
+  "answer": "3 months: Apr, May and Jun.",
+  "pic": {
+   "fp": "1p6d285",
+   "make": [
+    ["Lay a paper strip across the graph. Its top edge is on 25 °C.", {"k": "own", "marks": [["fill", 70, 121.35000000000002, 560, 20, "y"]]}],
+    ["Point to each red Doha point below the strip's top edge or on it. These are not above 25.", {"k": "own", "marks": [["fill", 70, 121.35000000000002, 560, 20, "y"], ["ring", 83.8, 135.40000000000003, 32, 32], ["ring", 184.56, 135.40000000000003, 32, 32], ["ring", 285.32, 105.35000000000002, 32, 32]]}],
+    ["Put a counter on each red point above the strip. The first one is Apr. Keep going.", {"k": "own", "marks": [["fill", 70, 121.35000000000002, 560, 20, "y"], ["dot", 402.08000000000004, 91.30000000000004, "g"], ["ring", 372.08000000000004, 281, 60, 32]]}]
+   ],
+   "see": [
+    ["Look at the 2 lines. The red line is Doha.", {"k": "own", "marks": [["ring", 516, 10, 100, 42]]}],
+    ["Find 25 on the scale. Draw a line across at 25.", {"k": "own", "marks": [["ring", 516, 10, 100, 42], ["line", 99.8, 121.4, 603.6, 121.4, "o"], ["ring", 50, 105.35000000000002, 42, 32]]}],
+    ["Look at the Mar point. Is it above 25, or on 25?", {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["ring", 285.32, 105.35000000000002, 32, 32], ["ring", 271.32, 281, 60, 32]]}],
+    ["Mar is on the line. It is 25, not above 25. Do not count it.", {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["x", 288.32, 108.35000000000002, 26, 26], ["ring", 271.32, 281, 60, 32]]}],
+    ["Look at Apr. The point is above the line. Count it: 1.", {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["x", 288.32, 108.35000000000002, 26, 26], ["ring", 386.08000000000004, 75.30000000000004, 32, 32], ["ring", 372.08000000000004, 281, 60, 32], ["t", 370.1, 79.3, "1", "g", 28]]}],
+    ["So keep counting the red points above the line. Write how many months.", {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["x", 288.32, 108.35000000000002, 26, 26], ["t", 370.1, 79.3, "1", "g", 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["ring", 285.32, 105.35000000000002, 32, 32], ["ring", 271.32, 281, 60, 32]]},
+    {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["x", 288.32, 108.35, 26, 26], ["ring", 386.08, 75.3, 32, 32], ["ring", 486.84, 45.3, 32, 32], ["ring", 587.6, 45.3, 32, 32]]},
+    {"k": "own", "marks": [["line", 99.8, 121.4, 603.6, 121.4, "o"], ["x", 288.32, 108.35, 26, 26], ["ring", 386.08, 75.3, 32, 32], ["ring", 486.84, 45.3, 32, 32], ["ring", 587.6, 45.3, 32, 32], ["t", 394.08, 57.3, "1", "b", 28], ["t", 502.84, 95.3, "2", "b", 28], ["t", 603.6, 95.3, "3", "b", 28]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "In March London is 10 °C and Doha is 25 °C. London is colder. False.",
+   "In June the Doha point is on 35 °C. True.",
+   "From Jan to Feb the Doha line is flat. False.",
+   "So the answers are False, True, False."
+  ],
+  "why": "A higher point is warmer. A flat line means no change.",
+  "say": [
+   "Read both points in March.",
+   "Check Doha in June.",
+   "Look for flat parts."
+  ],
+  "answer": "False. True. False.",
+  "pic": {
+   "fp": "wnlb3w",
+   "make": [
+    ["Trace the Doha line with a red pencil. Trace the London line with a blue pencil.", {"k": "own", "marks": [["path", "M99.8,151.4 L200.6,151.4 L301.3,121.4 L402.1,91.3 L502.8,61.3 L603.6,61.3", "r"], ["path", "M99.8,241.6 L200.6,241.6 L301.3,211.5 L402.1,211.5 L502.8,181.5 L603.6,181.5", "b"]]}],
+    ["Lay a paper strip up from Mar. Which city's point is higher on the strip?", {"k": "own", "marks": [["fill", 290.32, 43.22000000000003, 22, 228.38, "y"], ["ring", 271.32, 281, 60, 32], ["ring", 285.32, 105.35000000000002, 32, 32], ["ring", 285.32, 195.50000000000003, 32, 32]]}],
+    ["Lay a paper strip across from the Doha point in Jun. Read the scale.", {"k": "own", "marks": [["fill", 99.8, 54.25000000000003, 503.8, 14, "y"], ["ring", 573.6, 281, 60, 32], ["ring", 587.6, 45.25000000000003, 32, 32]]}],
+    ["Move a counter along the Doha line from Jan to Feb. Does it go up?", {"k": "own", "marks": [["dot", 99.8, 151.40000000000003, "g"], ["dot", 200.56, 151.40000000000003, "g"], ["ring", 69.8, 281, 60, 32], ["ring", 170.56, 281, 60, 32], ["arrow", 113.8, 133.4, 190.6, 133.4, "g"]]}]
+   ],
+   "see": [
+    ["Look at the 2 lines. Red is Doha. Blue is London.", {"k": "own", "marks": [["ring", 516, 10, 100, 42], ["ring", 490, 132, 120, 42]]}],
+    ["Sentence 1 is about Mar. Read the London point and the Doha point.", {"k": "own", "marks": [["ring", 271.32, 281, 60, 32], ["ring", 285.32, 195.50000000000003, 32, 32], ["ring", 285.32, 105.35000000000002, 32, 32], ["t", 347.3, 232.5, "?", "b", 28], ["t", 347.3, 148.4, "?", "r", 28]]}],
+    ["London is 10 °C. Doha is 25 °C. Which one is warmer?", {"k": "own", "marks": [["ring", 271.32, 281, 60, 32], ["ring", 285.32, 195.50000000000003, 32, 32], ["ring", 285.32, 105.35000000000002, 32, 32], ["t", 347.3, 232.5, "10", "b", 28], ["t", 347.3, 148.4, "25", "r", 28]]}],
+    ["Sentence 2: go from the Doha point in Jun across to the scale. Is it 35?", {"k": "own", "marks": [["ring", 573.6, 281, 60, 32], ["ring", 587.6, 45.25000000000003, 32, 32], ["line", 603.6, 61.3, 99.8, 61.3, "r"]]}],
+    ["Sentence 3: look at Doha from Jan to Feb. Does this part go up?", {"k": "own", "marks": [["ring", 91.8, 131.40000000000003, 122.76, 40], ["ring", 69.8, 281, 60, 32], ["ring", 170.56, 281, 60, 32]]}],
+    ["So circle True or False for each sentence.", {"k": "tab", "head": ["Sentence", "Circle"], "rows": [["London is warmer than Doha in March.", "True   False"], ["Doha is 35 °C in June.", "True   False"], ["Both lines go up every month.", "True   False"]]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how much the heart rate falls.",
+  "steps": [
+   "Read the 2 heart rates: 100 at minute 8 and 95 at minute 9.",
+   "Mark 100 and 95 on a number line. 95 is less, so the heart rate falls.",
+   "Subtract to find how much it falls: 100 − 95.",
+   "So 100 − 95 = 5. The heart rate falls by 5."
+  ],
+  "why": "The difference between the 2 numbers tells how much it falls.",
+  "say": [
+   "100 at minute 8.",
+   "95 at minute 9.",
+   "100 − 95 = 5."
+  ],
+  "answer": "100 − 95 = 5.",
+  "keep": [{"k": "tab", "head": ["minute", "heart rate"], "rows": [["8", "100"], ["9", "95"]]}, {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]]}, [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "?"]]}, {"k": "eq", "rows": ["100 − 95 = ?"]}], [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "− 5"]]}, {"k": "eq", "rows": ["100 − 95 = 5"]}]],
+  "pic": {"fp": "1ug812j", "make": [
+    ["Each cube is 5 beats. Make 100 for minute 8: 20 cubes.", {"k": "bar", "rows": [{"n": [20, 5, "5", "o"], "lab": "minute 8", "top": "100"}]}],
+    ["Make 95 for minute 9: 19 cubes.", {"k": "bar", "rows": [{"n": [20, 5, "5", "o"], "lab": "minute 8", "top": "100"}, {"n": [19, 5, "5", "g"], "lab": "minute 9", "top": "95"}]}],
+    ["Line up the 2 rows. How much longer is minute 8?", {"k": "bar", "rows": [{"n": [20, 5, "5", "o"], "lab": "minute 8", "top": "100"}, {"parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "", "w", "d"]], "lab": "minute 9", "under": [[19, 19, "?"]]}]}]], "see": [
+    ["Read the 2 heart rates.", {"k": "tab", "rows": [["8", "100"], ["9", "95"]], "head": ["minute", "heart rate"]}],
+    ["Mark 100 on a number line. Where is 95?", {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 100], "pts": [[100, "minute 8", "r"]], "ask": [95]}],
+    ["95 is less than 100, so the heart rate falls. Jump back.", {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]], "jumps": [[100, 95, "?", "b"]]}],
+    ["So subtract. Write how much it falls.", [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]], "jumps": [[100, 95, "?", "b"]]}, {"k": "eq", "rows": ["100 − 95 = ?"]}]]]}
+ },
+ "exit-1": {
+  "goal": "We decide: can we read the exact heart rate at 2 and a half minutes?",
+  "steps": [
+   "Look at the heart rate graph. There is a point at each full minute.",
+   "Find the points at 2 minutes and at 3 minutes.",
+   "2 and a half minutes is between them. There is no point there.",
+   "So circle No. There is no point at 2 and a half minutes. We can only estimate."
+  ],
+  "why": "The line between 2 points only shows about how it changed.",
+  "say": [
+   "There is a point at each minute.",
+   "No point at 2 and a half.",
+   "We can only estimate."
+  ],
+  "answer": "No. There is no point there, so we can only estimate.",
+  "keep": [{"k": "cards", "items": ["Yes", "No"]}, {"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110]}, {"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110], "hl": [2, 3]}, [{"k": "line", "lo": 2, "hi": 3, "step": 0.5, "lab": [2, 3], "pts": [[2, "point", "b"], [3, "point", "b"]], "ask": [2.5]}], [{"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110], "hl": [2, 3], "h": 230}, {"k": "cards", "items": ["Yes", "No"], "now": [1], "dim": [0]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: is the sunflower 40 cm at week 2?",
+  "steps": [
+   "Find week 2. Go up to the point.",
+   "Each small space on the scale is 10 ÷ 2 = 5 cm.",
+   "Go across to the scale. Compare it with 40.",
+   "So the answer is No. At week 2 the sunflower is 35 cm, not 40 cm."
+  ],
+  "why": "The point tells the week and the height together. We go up, then across.",
+  "say": [
+   "Go up from week 2.",
+   "Go across to the scale.",
+   "It is 35 centimeters."
+  ],
+  "answer": "No. At week 2 the sunflower is 35 cm.",
+  "pic": {"fp": "10jj7ae", "make": [["Put a long paper tape on the floor. Mark it from 0 to 90 cm, like the scale.", {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line"}], ["Put a card for Khalid at 40 cm.", {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line", "pts": [[40, "Khalid", "r"]]}], ["Go up from week 2 on the graph. Put a second card at that height. Is it on Khalid's card?", [{"k": "own", "marks": [["ring", 209.78, 300, 36, 34], ["line", 227.8, 291.6, 227.8, 190.3, "r"], ["ring", 211.78, 174.3, 32, 32]], "h": 170}, {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line", "pts": [[40, "Khalid", "r"]]}]]], "see": [["Look at the sunflower graph. Find week 2. Go up to the point.", {"k": "own", "marks": [["ring", 209.78, 300, 36, 34], ["line", 227.8, 291.6, 227.8, 190.3, "r"], ["ring", 211.78, 174.3, 32, 32]]}], ["The big numbers go up by 10. There are 2 small spaces in each 10. 10 ÷ 2 = ?", {"k": "own", "marks": [["ring", 40, 161.9, 56, 57], ["line", 99.8, 190.3, 483.6, 190.3, "o"]]}], ["10 ÷ 2 = 5. Each small space is 5 cm.", {"k": "own", "marks": [["ring", 40, 161.9, 56, 57], ["line", 99.8, 190.3, 483.6, 190.3, "o"], ["t", 144.6, 168.6, "5 cm", "o", 22]]}], ["Khalid says 40 cm. This line is at 40. Is the week 2 point on it?", {"k": "own", "marks": [["line", 99.8, 175.9, 483.6, 175.9, "o"], ["t", 138.2, 155.9, "40", "o", 24], ["ring", 211.78, 174.3, 32, 32]]}], ["So go across from the week 2 point. Read the height. Circle Yes or No.", [{"k": "own", "marks": [["ring", 209.78, 300, 36, 34], ["line", 227.8, 291.6, 227.8, 190.3, "r"], ["line", 227.8, 190.3, 99.8, 190.3, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: which sentences are true for the graph?",
+  "steps": [
+   "a) 35 − 15 = 20. True.",
+   "b) At week 4 it is 70 cm, not 60 cm. False.",
+   "c) 80 − 70 = 10. True.",
+   "d) 85 − 80 = 5. This is the smallest growth. True.",
+   "So circle a), c) and d)."
+  ],
+  "why": "When the line goes up more, the plant grows more.",
+  "say": [
+   "Read each point.",
+   "Subtract to find the growth.",
+   "Check each sentence."
+  ],
+  "answer": "a), c) and d) are true.",
+  "pic": {"fp": "1wyk3e4", "make": [["Cut a paper strip for each week, as tall as its point.", {"k": "own", "marks": [["fill", 168.1, 198.1995, 18, 33.400499999999994, "y"], ["fill", 245.39999999999998, 153.6655, 18, 77.93449999999999, "y"], ["fill", 322.7, 97.99799999999999, 18, 133.602, "y"], ["fill", 400.0, 75.731, 18, 155.869, "y"], ["fill", 477.3, 53.46399999999997, 18, 178.13600000000002, "y"], ["fill", 554.5999999999999, 42.33049999999997, 18, 189.26950000000002, "y"]]}], ["Stand the strips in a line. How much taller is each strip than the one before?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm"}], ["a) Look at the extra piece from strip 1 to strip 2. Is it 20 cm?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [1, 2]}], ["c) and d) Look at strips 3, 4, 5 and 6. Is the extra piece on strip 5 equal to 10 cm? Which extra piece is the smallest?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [3, 4, 5, 6]}], ["b) Hold a thread at 60. Is the week 4 strip as tall as the thread?", {"k": "own", "marks": [["fill", 400.0, 75.731, 18, 155.869, "y"], ["line", 99.8, 98.0, 573.6, 98.0, "r"]]}]], "see": [["Look at the sunflower graph. Each small space on the scale is 5 cm.", {"k": "own", "marks": [["ring", 38, 195.333, 58, 50.266999999999996]]}], ["Read the height at each point. Write it in the table.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "?", "?", "?", "?", "?", "?"]], "first": true}]], ["Now the table shows the height for every week.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true}]], ["How much does it grow each week? Subtract: 15 − 0 = ?, 35 − 15 = ?, and so on.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "?"], [2, 3, "?"], [3, 4, "?"], [4, 5, "?"], [5, 6, "?"], [6, 7, "?"]]}]], ["Now we see the growth each week. Check a), c) and d) with it.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "+ 15"], [2, 3, "+ 20"], [3, 4, "+ 25"], [4, 5, "+ 10"], [5, 6, "+ 10"], [6, 7, "+ 5"]]}]], ["b) says 60 cm at week 4. Check week 4 in the table.", [{"k": "own", "marks": [["ring", 393.0, 59.73, 32, 32], ["ring", 391.0, 240, 36, 34]], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "hc": [5]}]], ["So check each sentence. Circle all that are true.", {"k": "cards", "items": ["a) Week 1 to 2 it grows 20 cm.", "b) It is 60 cm at week 4.", "c) Week 4 to 5 it grows 10 cm.", "d) It grows least in week 5 to 6."], "w": 1}]]}
  }
 }

@@ -85,7 +85,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will read and write numbers to 1,000 in numerals, words and expanded form."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.NBT.A.3"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.NBT.A.3"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>One number, three ways: numeral (345), number word (three hundred forty-five) and expanded form (300 + 40 + 5): “___ hundreds, ___ tens and ___ ones is ___.”</p>
@@ -263,8 +263,8 @@ warm(L, [
     W("In this box we read the time.", ["The long hand points to 6: half past.", "The short hand is past 7.", "Half past 7."],
       "When the long hand points to 6, it is half past.", "Frame: “It is half past ___.”", "Use a real clock.",
       "Saying half past 8. Response: “The short hand has just passed 7.”", [CLK("7:30", digital=False, hands=True)],
-      S(["Set a toy clock to 7 o’clock.", "Move the long hand half way round, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
-        "“Half way round is half past.”", [CLK("7:30", digital=False, hands=True)])),
+      S(["Set a toy clock to 7 o’clock.", "Move the long hand half way around, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
+        "“Half way around is half past.”", [CLK("7:30", digital=False, hands=True)])),
     W("In this box we find 2 equal parts.", ["Look at each shape.", "Are the 2 parts the same size?", "Circle the equal one."],
       "Halves are 2 equal parts.", "Frame: “The parts are equal. It shows halves.”", "Fold a paper square in half. Check the parts match.",
       "Circling 2 parts that are not equal. Response: “Fold it. Do the parts match?”", [FB(2, 1)],

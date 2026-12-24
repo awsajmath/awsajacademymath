@@ -79,7 +79,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will solve problems with more than 1 step. We plan the steps first."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="A multi-step problem is solved by planning the steps and doing 1 at a time: “First I find ___. Then I find ___. My answer is ___.”",
@@ -121,7 +121,7 @@ attach(L, {
         N("In this problem we recall a conversion.", "Kilo means 1,000: 1 kg = 1,000 g.", ["Say “kilo means 1,000”.", "Write 1,000."], "Frame: “1 kg = 1,000 g.”",
           "Show a 1 kg bag.", "Writing 100. Response: “Kilo means 1,000.”", tools=[{"k": "convert", "pair": "kg-g"}]),
         N("In this problem we find a perimeter.", "Perimeter is the distance around: 5 + 3 + 5 + 3 = 16 cm.", ["Add all 4 sides.", "5 + 3 + 5 + 3 = 16."],
-          "Frame: “The perimeter is 16 cm.”", "Trace round the rectangle with a finger.", "Writing 15 (5 × 3, the area). Response: “Perimeter is around, not inside.”", tools=[{"k": "grid", "cols": 7, "rows": 5}]),
+          "Frame: “The perimeter is 16 cm.”", "Trace around the rectangle with a finger.", "Writing 15 (5 × 3, the area). Response: “Perimeter is around, not inside.”", tools=[{"k": "grid", "cols": 7, "rows": 5}]),
     ],
     "ido": [
         N("In this problem we find change.", "2 steps: the cost of 3 books (3 × 12.50 = 37.50), then the change (50 − 37.50 = 12.50).",

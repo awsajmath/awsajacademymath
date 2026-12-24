@@ -47,16 +47,17 @@
  "warm-2": {
   "goal": "We find: 6,482 rounded to the nearest 100.",
   "steps": [
-   "6,482 is between 6,400 and 6,500.",
-   "Mark halfway: 6,450.",
-   "6,482 is after halfway.",
-   "6,482 is nearer 6,500 than 6,400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 6,482 rounds to 6,500."
   ],
   "why": "6,482 is after halfway, 6,450, so it is nearer 6,500.",
   "say": [
-   "6,482 is between 6,400 and 6,500.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "6,482 rounds to 6,500."
   ],
   "answer": "6,482 rounds to 6,500."
@@ -64,15 +65,17 @@
  "pre-1": {
   "goal": "We find: the angle shown on the protractor.",
   "steps": [
-   "The arm sits on the 0 on the right. Use that scale.",
-   "Count up in 10s: 10, 20, 30, 40, 50.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "So the angle is 50°, not 130°."
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
+   "So the angle is 50°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute means the number is less than 90.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Find the 0 on the arm.",
-   "Count up that scale.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 50°."
   ],
   "answer": "The angle is 50°."
@@ -80,35 +83,36 @@
  "ido-1": {
   "goal": "We find: how to draw the triangle from its base and 2 angles.",
   "steps": [
-   "Use a ruler. Draw the base from 0 to 8 cm.",
-   "At the left end, mark 30° with the protractor. Draw a long line.",
-   "At the right end, mark 80° the same way. Draw a long line.",
+   "Draw the base with a ruler, from 0 to 8 cm.",
+   "At the left end, mark 30° with the protractor. Draw a long line through the mark.",
+   "At the right end, mark 80° the same way. Draw a long line through the mark.",
    "The 2 long lines cross: that is the top corner.",
-   "So join the base ends to the top corner: that is the triangle."
+   "Erase the extra lines above the top corner.",
+   "So the triangle has an 8 cm base, a 30° angle and an 80° angle."
   ],
-  "why": "The base gives each angle a vertex and a line to measure from; the 2 arms meet at the 3rd corner.",
+  "why": "The base gives each angle a vertex and a line to measure from. The 2 long lines meet at the top corner.",
   "say": [
-   "Draw the base first.",
-   "30° at one end.",
-   "80° at the other."
+   "I draw the base first.",
+   "I mark 30° at one end.",
+   "I mark 80° at the other."
   ],
   "answer": "A triangle with an 8 cm base, 30° at one end and 80° at the other."
  },
  "wedo-2": {
   "goal": "We find: the 3rd angle of the triangle.",
   "steps": [
-   "Use a ruler. Draw the base from 0 to 6 cm.",
-   "At the left end, mark 50° with the protractor. Draw a long line.",
-   "At the right end, mark 60° the same way. Draw a long line.",
-   "The 2 lines cross at the top corner. Measure it with the protractor.",
-   "Check: the 3 angles add to 180°. 180 − 50 − 60 = 70.",
-   "So the 3rd angle is 70°."
+   "Draw the base with a ruler, from 0 to 6 cm.",
+   "At the left end, mark 50° with the protractor. Draw a long line through the mark.",
+   "At the right end, mark 60° the same way. Draw a long line through the mark.",
+   "The 2 long lines cross at the top corner. Measure the angle there with the protractor.",
+   "Check: the 3 angles of a triangle add to 180°. Work out 180 − 50 − 60.",
+   "So 180 − 50 − 60 = 70. The 3rd angle is 70°."
   ],
   "why": "The 3 angles of a triangle add to 180°, so the measured angle must fit 180 − 50 − 60.",
   "say": [
-   "Base first.",
-   "Mark 50° and 60°.",
-   "The angles add to 180°.",
+   "I draw the base first.",
+   "I mark 50° and 60°.",
+   "The 3 angles add to 180°.",
    "The 3rd angle is 70°."
   ],
   "answer": "The 3rd angle is 70° (180 − 50 − 60 = 70)."
@@ -116,18 +120,18 @@
  "youdo-3": {
   "goal": "We find: the 3rd angle of the triangle.",
   "steps": [
-   "Use a ruler. Draw the base from 0 to 7 cm.",
-   "At the left end, mark 40° with the protractor. Draw a long line.",
-   "At the right end, mark 60° the same way. Draw a long line.",
-   "The 2 lines cross at the top corner. Measure it with the protractor.",
-   "Check: the 3 angles add to 180°. 180 − 40 − 60 = 80.",
-   "So the 3rd angle is 80°."
+   "Draw the base with a ruler, from 0 to 7 cm.",
+   "At the left end, mark 40° with the protractor. Draw a long line through the mark.",
+   "At the right end, mark 60° the same way. Draw a long line through the mark.",
+   "The 2 long lines cross at the top corner. Measure the angle there with the protractor.",
+   "Check: the 3 angles of a triangle add to 180°. Work out 180 − 40 − 60.",
+   "So 180 − 40 − 60 = 80. The 3rd angle is 80°."
   ],
   "why": "The 3 angles of a triangle add to 180°, so the measured angle must fit 180 − 40 − 60.",
   "say": [
-   "Base first.",
-   "Mark 40° and 60°.",
-   "The angles add to 180°.",
+   "I draw the base first.",
+   "I mark 40° and 60°.",
+   "The 3 angles add to 180°.",
    "The 3rd angle is 80°."
   ],
   "answer": "The 3rd angle is 80° (180 − 40 − 60 = 80)."
@@ -135,38 +139,484 @@
  "exit-0": {
   "goal": "We find: the 3rd angle of the triangle.",
   "steps": [
-   "Use a ruler. Draw the base from 0 to 5 cm.",
-   "At the left end, mark 45° with the protractor. Draw a long line.",
-   "At the right end, mark 70° the same way. Draw a long line.",
-   "The 2 lines cross at the top corner. Measure it with the protractor.",
-   "Check: the 3 angles add to 180°. 180 − 45 − 70 = 65.",
-   "So the 3rd angle is 65°."
+   "Draw the base with a ruler, from 0 to 5 cm.",
+   "At the left end, mark 45° with the protractor. Draw a long line through the mark.",
+   "At the right end, mark 70° the same way. Draw a long line through the mark.",
+   "The 2 long lines cross at the top corner. Measure the angle there with the protractor.",
+   "Check: the 3 angles of a triangle add to 180°. Work out 180 − 45 − 70.",
+   "So 180 − 45 − 70 = 65. The 3rd angle is 65°."
   ],
   "why": "The 3 angles of a triangle add to 180°, so the measured angle must fit 180 − 45 − 70.",
   "say": [
-   "Base first.",
-   "Mark 45° and 70°.",
-   "The angles add to 180°.",
+   "I draw the base first.",
+   "I mark 45° and 70°.",
+   "The 3 angles add to 180°.",
    "The 3rd angle is 65°."
   ],
   "answer": "The 3rd angle is 65° (180 − 45 − 70 = 65).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "rule", "hi": 6, "unit": "cm", "obj": [0, 5, "5 cm"]}, {"k": "angle", "from": 0, "parts": [[45, "45°", "b"]], "prot": true}, {"k": "angle", "from": 110, "parts": [[70, "70°", "g"]], "prot": "l"}, {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3.666, 3.666]], "sides": ["5 cm", "", ""], "ang": ["45°", "70°", "?"]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3.666, 3.666]], "sides": ["5 cm", "", ""], "ang": ["45°", "70°", "?"]}]}, {"k": "gk", "p": [["eq", "180 − 45 − 70 = [?]", 38]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3.666, 3.666]], "sides": ["5 cm", "", ""], "ang": ["45°", "70°", "65°"]}]}, {"k": "gk", "p": [["eq", "180 − 45 − 70 = {b:65}", 38]]}]]
  },
  "youdo-2": {
   "goal": "We find: how to draw a 7 cm line with a 70° angle at one end.",
   "steps": [
    "Put the 0 of the ruler at the start. Draw a line to 7 cm.",
-   "Put the protractor's middle on the left end, its 0 line along the line.",
-   "Use the 0 on the right. Count up in 10s to 70. Mark it.",
-   "70° is less than 90°: smaller than a square corner.",
-   "So join the left end to the mark: a 7 cm line with a 70° angle."
+   "Mark a dot at the left end. Put the protractor's middle on it. Lay the 0 line along the line.",
+   "Use the scale that starts at the 0 on the right. Count up in 10s to 70. Mark 70.",
+   "Take the protractor away. Join the dot to the mark with a ruler.",
+   "Check: 70° is less than 90°. It is smaller than a square corner: acute.",
+   "So the drawing has a 7 cm line and a 70° angle at one end."
   ],
-  "why": "A drawing is accurate when each length and the angle match: ruler from 0, then protractor from 0.",
+  "why": "The drawing is accurate when each length and the angle match. We measure from 0 on the ruler and from 0 on the protractor.",
   "say": [
-   "Ruler from 0: 7 cm.",
-   "Middle on the end.",
-   "Mark 70, then join."
+   "The line is 7 cm.",
+   "I mark 70 on the protractor.",
+   "I join the dot to it."
   ],
-  "answer": "A 7 cm line with a 70° angle at one end (mark 70 from the 0 on the line, then join)."
+  "answer": "A 7 cm line with a 70° angle at one end (mark 70 from the 0 on the line, then join).",
+  "keep": [0, 3, 5, 7, {"k": "angle", "angles": [{"parts": [[70, "70°"]], "t": "70°: acute"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "own", "marks": [["fill", 0, 0, 560, 300, "w"], ["line", 120, 240, 470, 240, "k"], ["line", 120, 240, 178.1, 80.3, "k"], ["path", "M160.0,240.0 A40,40 0 0 0 133.7,202.4", "o"], ["dot", 120, 240, "r"], ["t", 192, 212, "70°", "b", 30], ["t", 295.0, 264, "7 cm", "k", 28]], "crop": [80, 60.3, 430, 229.7]}],
+  "seePics": [-1, -1, -1, -1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[70, "70°"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, -1]
+ },
+ "youdo-6": {
+  "goal": "We find: the top angle of the isosceles triangle.",
+  "steps": [
+   "Draw the base with a ruler, from 0 to 6 cm.",
+   "At the left end, mark 65° with the protractor. Draw a long line through the mark.",
+   "At the right end, mark 65° the same way. Draw a long line through the mark.",
+   "The 2 long lines cross at the top corner. Measure the angle there with the protractor.",
+   "Check: the 3 angles of a triangle add to 180°. Work out 180 − 65 − 65.",
+   "So 180 − 65 − 65 = 50. The top angle is 50°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°, so the measured angle must fit 180 − 65 − 65.",
+  "say": [
+   "Both base angles are 65°.",
+   "The 3 angles add to 180°.",
+   "The top angle is 50°."
+  ],
+  "answer": "The top angle is 50° (180 − 65 − 65 = 50)."
+ },
+ "ido-2": {
+  "goal": "We find: the 3rd angle of the triangle. Then we check the drawing.",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "Take away the first angle: 180 − 30 = 150.",
+   "Take away the second angle.",
+   "So 150 − 80 = 70. The 3rd angle should measure about 70°."
+  ],
+  "why": "The 3 corners of a triangle fill a straight line.",
+  "say": [
+   "3 angles make 180 degrees.",
+   "I take away 30 and 80.",
+   "I measure to check."
+  ],
+  "answer": "The 3rd angle is 70°.",
+  "pic": {
+   "fp": "17hf2v6",
+   "make": [
+    ["Cut out your paper triangle. It has angles of 30° and 80°. Mark the 3 corners.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [5.445622407287714, 3.144031562752619]], "c": "y", "ang": ["30°", "80°", "?"]}]}],
+    ["Put a protractor on the top corner. Read the size of the 3rd angle.", {"k": "angle", "parts": [[70, "?", "p"]], "prot": true}],
+    ["Now check. Tear off the 3 corners. Put them side by side.", {"k": "angle", "parts": [[30, "30°", "o"], [80, "80°", "g"], [70, "?", "p"]]}],
+    ["They fill a straight line: 180°. If there is a gap, measure and draw again.", {"k": "angle", "parts": [[30, "30°", "o"], [80, "80°", "g"], [70, "?", "p"]], "turn": 180}]
+   ],
+   "see": [
+    ["Draw your triangle. Write the 2 angles you know: 30° and 80°.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [5.445622407287714, 3.144031562752619]], "c": "y", "ang": ["30°", "80°", "?"]}]}],
+    ["The 3 angles make 180°. Draw a bar for 180° and mark 30°. 180 − 30 = 150 is left.", {"k": "bar", "rows": [{"top": "180°", "parts": [[30, "30°", "o"], [150, "150°", "w"]]}]}],
+    ["Mark 80° next. The last part of the bar is the 3rd angle.", {"k": "bar", "rows": [{"top": "180°", "parts": [[30, "30°", "o"], [80, "80°", "g"], [70, "?", "p"]]}]}],
+    ["So take 80 away from 150. Then measure the top angle. Is it the same number?", "="]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 180 − 30 − 80.",
+  "steps": [
+   "Take away 30 first: 180 − 30 = 150.",
+   "Then take away 80.",
+   "So 150 − 80 = 70. 180 − 30 − 80 = 70."
+  ],
+  "why": "We take away one number at a time, from left to right.",
+  "say": [
+   "180 minus 30 is 150.",
+   "Then I take away 80."
+  ],
+  "answer": "180 − 30 − 80 = 70.",
+  "pic": {
+   "fp": "jd5yoj",
+   "see": [
+    ["Draw a bar for 180.", {"k": "bar", "rows": [{"top": "180", "parts": [[180, "", "w"]]}]}],
+    ["Take away 30. 180 − 30 = 150 is left.", {"k": "bar", "rows": [{"top": "180", "parts": [[30, "30", "o", "x"], [150, "150", "w"]]}]}],
+    ["So take away 80 from 150. Write how much is left.", {"k": "bar", "rows": [{"top": "180", "parts": [[30, "30", "o", "x"], [80, "80", "g", "x"], [70, "?", "y"]]}]}]
+   ]
+  },
+  "fill": ["70"]
+ },
+ "wedo-3": {
+  "goal": "We decide: can a triangle have angles of 100° and 90°?",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "2 of the angles: 100 + 90 = 190.",
+   "190 is more than 180. There is no space for a 3rd angle.",
+   "So Khawla cannot draw this triangle. Circle False."
+  ],
+  "why": "When 2 angles make 180° or more, the sides never meet.",
+  "say": [
+   "3 angles make 180 degrees.",
+   "100 plus 90 is 190.",
+   "190 is too much."
+  ],
+  "answer": "False: 100 + 90 = 190, and the angles in a triangle add to 180°.",
+  "pic": {
+   "fp": "rz81av",
+   "make": [
+    ["Put a straw on the table for the base. Open the angle tool to 100° at the left end.", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 6], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [3.132, 4.924]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "100°"}], "pts": [[4, 0, "", "o"]]}],
+    ["Put a second straw along that side. Now make 90° at the right end.", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 6], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [3.132, 4.924]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "100°"}, {"p": [[10, 0], [10.0, 5.0]], "c": "g"}, {"p": [[9.05, 0.55], [9.05, 0.55]], "c": "g", "t": "90°"}], "pts": [[4, 0, "", "o"], [10, 0, "", "g"]]}],
+    ["Make both sides longer. Do they get closer or farther apart?", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 9], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [2.611, 7.878]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "100°"}, {"p": [[10, 0], [10.0, 8.0]], "c": "g"}, {"p": [[9.05, 0.55], [9.05, 0.55]], "c": "g", "t": "90°"}], "pts": [[4, 0, "", "o"], [10, 0, "", "g"]]}]
+   ],
+   "see": [
+    ["The 3 angles of a triangle make 180°. Draw a bar for 180°.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}]}],
+    ["Draw 100° under it. There is space for 80° more.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Khawla", "parts": [[100, "100°", "o"], [80, "80° left", "w", "d"]]}]}],
+    ["Now draw 90° next to 100°. 100 + 90 = 190. Look at the end of the bar.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Khawla", "parts": [[100, "100°", "o"], [90, "90°", "g"]]}]}],
+    ["So decide: is there space for a 3rd angle? Circle True or False.", "="]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the triangle that we can draw.",
+  "steps": [
+   "The 3 angles of a triangle add to 180°. 2 angles must make less than 180°.",
+   "a) 90 + 95 = 185. No, it is too much.",
+   "b) 60 + 60 = 120. Yes, 60° is left.",
+   "c) 120 + 70 = 190. No, it is too much.",
+   "So circle b) angles 60° and 60°."
+  ],
+  "why": "There must be some of the 180° left for the 3rd angle.",
+  "say": [
+   "I add the 2 angles.",
+   "Is it less than 180?",
+   "I need space for angle 3."
+  ],
+  "answer": "We can draw b) angles 60° and 60°.",
+  "pic": {
+   "fp": "126rzl1",
+   "make": [
+    ["Make a) with an angle tool. Put 90° at one end of a straw and 95° at the other end.", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 6], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [4.0, 5.0]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "90°"}, {"p": [[10, 0], [10.436, 4.981]], "c": "g"}, {"p": [[9.05, 0.55], [9.05, 0.55]], "c": "g", "t": "95°"}], "pts": [[4, 0, "", "o"], [10, 0, "", "g"]]}],
+    ["Make b): 60° at both ends. Do the sides lean in or out?", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [3.0, 5.19615242270663]], "c": "y", "ang": ["60°", "60°", "?"]}]}],
+    ["Make c): 120° and 70°. Make the sides longer. Will they meet?", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 6], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [1.5, 4.33]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "120°"}, {"p": [[10, 0], [8.29, 4.698]], "c": "g"}, {"p": [[9.05, 0.55], [9.05, 0.55]], "c": "g", "t": "70°"}], "pts": [[4, 0, "", "o"], [10, 0, "", "g"]]}]
+   ],
+   "see": [
+    ["The 3 angles of a triangle make 180°. Draw a) under the 180° bar: 90 + 95 = 185.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "a)", "parts": [[90, "90°", "o"], [95, "95°", "g"]]}]}],
+    ["Draw b): 60 + 60 = 120.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "a)", "parts": [[90, "90°", "o"], [95, "95°", "g"]]}, {"lab": "b)", "parts": [[60, "60°", "o"], [60, "60°", "g"]]}]}],
+    ["Draw c): 120 + 70 = 190.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "a)", "parts": [[90, "90°", "o"], [95, "95°", "g"]]}, {"lab": "b)", "parts": [[60, "60°", "o"], [60, "60°", "g"]]}, {"lab": "c)", "parts": [[120, "120°", "o"], [70, "70°", "g"]]}]}],
+    ["So circle the pair that leaves space for a 3rd angle.", "="]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why Mo's drawing is not accurate.",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "Mo's angles: 30 + 80 + 80 = 190. That is too much.",
+   "Take away the first angle: 180 − 30 = 150.",
+   "So 150 − 80 = 70. The 3rd angle should be 70°, not 80°. Mo drew or measured an angle wrong."
+  ],
+  "why": "The 3 angles must make 180° exactly.",
+  "say": [
+   "3 angles make 180 degrees.",
+   "Mo's angles make 190 degrees.",
+   "That is too much."
+  ],
+  "answer": "180 − 30 − 80 = 70. The 3rd angle should be 70°, not 80°.",
+  "pic": {
+   "fp": "2nywyf",
+   "make": [
+    ["Use a protractor. Draw a triangle with base angles of 30° and 80°. Cut it out.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [5.445622407287714, 3.144031562752619]], "c": "y", "ang": ["30°", "80°", "?"]}]}],
+    ["Tear off the 3 corners. Put them side by side. They fill a straight line: 180°.", {"k": "angle", "parts": [[30, "30°", "o"], [80, "80°", "g"], [70, "?", "p"]]}],
+    ["Now try Mo's angles: 30°, 80° and 80°. Do they fit on the straight line?", {"k": "angle", "parts": [[30, "30°", "o"], [80, "80°", "g"], [80, "80°", "r"]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 30°, 80° and 80°.", {"k": "story", "nums": ["30°", "80°", "3rd angle: 80°"], "q": "Why is Mo's drawing not accurate?"}],
+    ["The 3 angles of a triangle must make 180°. Draw a bar for 180°.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}]}],
+    ["Draw Mo's 3 angles under it: 30 + 80 + 80 = 190. Look at the end.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Mo", "parts": [[30, "30°", "o"], [80, "80°", "g"], [80, "80°", "r"]]}]}],
+    ["Now draw the correct angles: 30°, 80° and the part that is left.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Mo", "parts": [[30, "30°", "o"], [80, "80°", "g"], [80, "80°", "r"]]}, {"lab": "correct", "parts": [[30, "30°", "o"], [80, "80°", "g"], [70, "?", "p"]]}]}],
+    ["So find 180 − 30 − 80. Then tell why Mo's 3rd angle cannot be 80°.", "="]
+   ]
+  },
+  "fill": ["70°"]
+ },
+ "pre-0": {
+  "goal": "We find: how long the pencil is in cm.",
+  "steps": [
+   "The pencil starts at 0.",
+   "Look at the tip and go down to the ruler.",
+   "So the tip is at 7. The pencil is 7 cm long."
+  ],
+  "why": "When the pencil starts at 0, the number at the tip is the length.",
+  "say": [
+   "The pencil starts at 0.",
+   "I read the number at the tip."
+  ],
+  "answer": "The pencil is 7 cm.",
+  "pic": {
+   "fp": "txfqa8",
+   "see": [
+    ["Look at the pencil on the ruler. One end is at 0. That is the start.", {"k": "own", "marks": [["ring", 8, 20, 34, 128]]}],
+    ["Each big space is 1 cm. Count the spaces from 0: 1, 2, 3, ...", {"k": "own", "marks": [["arrow", 24, 72, 70, 72, "r"], ["arrow", 70, 72, 116, 72, "r"], ["arrow", 116, 72, 162, 72, "r"]]}],
+    ["So look at the tip. Go down to the ruler. Read the number and write it.", {"k": "own", "marks": [["ring", 326, 26, 34, 42], ["arrow", 346, 68, 346, 100, "r"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how to draw a rectangle 6 squares long and 4 squares wide.",
+  "steps": [
+   "Put a dot where 2 grid lines cross.",
+   "Count 6 squares along. Draw the side.",
+   "Count 4 squares up from the first corner. Draw the side.",
+   "So draw the other 2 sides: 6 squares and 4 squares. All 4 corners are right angles."
+  ],
+  "why": "The grid lines meet at right angles, so the corners are right angles.",
+  "say": [
+   "Count 6 along.",
+   "Count 4 up.",
+   "Follow the grid lines."
+  ],
+  "answer": "A rectangle 6 squares long and 4 squares wide, with 4 right angles.",
+  "pic": {
+   "fp": "1vqb716",
+   "make": [
+    ["Fold a paper two times to make a square corner. Check it: 90°.", {"k": "angle", "parts": [[90, "90°", "y"]], "prot": true}],
+    ["Put 6 square tiles in a row. This is the long side.", {"k": "arr", "r": 1, "c": 6, "as": "sq", "top": "6"}],
+    ["Put more rows of 6 under it until there are 4 rows. Check the corners with your paper corner.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "c": "b", "grid": true, "sides": ["6", "", "", "4"]}, {"p": [[0, 0], [1.5, 0], [1.5, 1.5], [0, 1.5]], "c": "w", "right": [0], "t": "paper corner"}]}]
+   ],
+   "see": [
+    ["Look at the squared paper. Put a dot where 2 lines cross. This is the first corner.", {"k": "own", "marks": [["dot", 114, 258, "r"]]}],
+    ["Count 6 squares along the line. Put a dot. Join the dots with a ruler.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 330, 258, "r"], ["dot", 330, 258, "r"], ["t", 222.0, 276.0, "6", "r", 26]]}],
+    ["Go back to the first corner. Count 4 squares up. Put a dot. Join the dots.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 330, 258, "r"], ["dot", 330, 258, "r"], ["t", 222.0, 276.0, "6", "r", 26], ["line", 114, 258, 114, 114, "r"], ["dot", 114, 114, "r"], ["t", 94.2, 186.0, "4", "r", 26]]}],
+    ["So draw the last 2 sides. Follow the grid lines. Check: the opposite sides are the same.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 330, 258, "r"], ["dot", 330, 258, "r"], ["t", 222.0, 276.0, "6", "r", 26], ["line", 114, 258, 114, 114, "r"], ["dot", 114, 114, "r"], ["t", 94.2, 186.0, "4", "r", 26], ["ring", 316, 100, 28, 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 114, 258, "r"]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 330, 258, "r"], ["dot", 330, 258, "r"], ["t", 222.0, 276.0, "6", "r", 26]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 330, 258, "r"], ["dot", 330, 258, "r"], ["t", 222.0, 276.0, "6", "r", 26], ["line", 114, 258, 114, 114, "r"], ["dot", 114, 114, "r"], ["t", 94.2, 186.0, "4", "r", 26]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 330, 258, "r"], ["dot", 330, 258, "r"], ["t", 222.0, 276.0, "6", "r", 26], ["line", 114, 258, 114, 114, "r"], ["dot", 114, 114, "r"], ["t", 94.2, 186.0, "4", "r", 26], ["line", 114, 114, 330, 114, "b"], ["line", 330, 258, 330, 114, "b"], ["dot", 330, 114, "b"], ["t", 222.0, 96, "6", "b", 26], ["t", 350, 186.0, "4", "b", 26], ["path", "M114 243h15v15", "g"], ["path", "M330 243h-15v15", "g"], ["path", "M114 129h15v-15", "g"], ["path", "M330 129h-15v-15", "g"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how to draw a square with sides of 5 squares.",
+  "steps": [
+   "Put a dot where 2 grid lines cross.",
+   "Count 5 squares along. Draw the side.",
+   "Count 5 squares up from the first corner. Draw the side.",
+   "So draw the other 2 sides: 5 squares each. All 4 sides are the same."
+  ],
+  "why": "A square has 4 equal sides and 4 right angles. The grid gives the right angles.",
+  "say": [
+   "Count 5 along.",
+   "Count 5 up.",
+   "All 4 sides are the same."
+  ],
+  "answer": "A square with 4 sides of 5 squares and 4 right angles.",
+  "pic": {
+   "fp": "x6x4bk",
+   "make": [
+    ["Fold a paper two times to make a square corner. Check it: 90°.", {"k": "angle", "parts": [[90, "90°", "y"]], "prot": true}],
+    ["Put 5 square tiles in a row. This is one side.", {"k": "arr", "r": 1, "c": 5, "as": "sq", "top": "5"}],
+    ["Put more rows of 5 under it until there are 5 rows. Check the corners with your paper corner.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "c": "b", "grid": true, "sides": ["5", "", "", "5"]}, {"p": [[0, 0], [1.5, 0], [1.5, 1.5], [0, 1.5]], "c": "w", "right": [0], "t": "paper corner"}]}]
+   ],
+   "see": [
+    ["Look at the squared paper. Put a dot where 2 lines cross. This is the first corner.", {"k": "own", "marks": [["dot", 114, 258, "r"]]}],
+    ["Count 5 squares along the line. Put a dot. Join the dots with a ruler.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26]]}],
+    ["Go back to the first corner. Count 5 squares up. Put a dot. Join the dots.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26], ["line", 114, 258, 114, 78, "r"], ["dot", 114, 78, "r"], ["t", 94.2, 168.0, "5", "r", 26]]}],
+    ["So draw the last 2 sides. Follow the grid lines. Check: all 4 sides are 5 squares.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26], ["line", 114, 258, 114, 78, "r"], ["dot", 114, 78, "r"], ["t", 94.2, 168.0, "5", "r", 26], ["ring", 280, 64, 28, 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 114, 258, "r"]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26], ["line", 114, 258, 114, 78, "r"], ["dot", 114, 78, "r"], ["t", 94.2, 168.0, "5", "r", 26]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26], ["line", 114, 258, 114, 78, "r"], ["dot", 114, 78, "r"], ["t", 94.2, 168.0, "5", "r", 26], ["line", 114, 78, 294, 78, "b"], ["line", 294, 258, 294, 78, "b"], ["dot", 294, 78, "b"], ["t", 204.0, 60, "5", "b", 26], ["t", 314, 168.0, "5", "b", 26], ["path", "M114 243h15v15", "g"], ["path", "M294 243h-15v15", "g"], ["path", "M114 93h15v-15", "g"], ["path", "M294 93h-15v-15", "g"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how to draw a right-angled triangle with short sides of 5 and 3 squares.",
+  "steps": [
+   "Put a dot where 2 grid lines cross. This is the right angle.",
+   "Count 5 squares along. Draw the side.",
+   "Count 3 squares up from the same dot. Draw the side.",
+   "So join the 2 ends. The triangle has short sides of 5 and 3 squares and a right angle."
+  ],
+  "why": "The 2 short sides meet at the right angle. The grid lines make this right angle.",
+  "say": [
+   "Count 5 along.",
+   "Count 3 up from the same dot.",
+   "Join the 2 ends."
+  ],
+  "answer": "A right-angled triangle with short sides of 5 squares and 3 squares.",
+  "pic": {
+   "fp": "nhepjj",
+   "make": [
+    ["Cut a paper rectangle 5 squares by 3 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "y", "grid": true, "sides": ["5", "", "", "3"]}]}],
+    ["Fold a paper two times to make a square corner. Check one corner of the rectangle with it.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "y", "grid": true, "sides": ["5", "", "", "3"], "right": [0]}, {"p": [[0, 0], [1.5, 0], [1.5, 1.5], [0, 1.5]], "c": "w", "right": [0], "t": "paper corner"}]}],
+    ["Draw a line from corner to corner. Cut on it. Which piece has the square corner you checked?", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "y", "grid": true, "sides": ["5", "", "", "3"], "right": [0], "cut": [[1, 3]]}]}]
+   ],
+   "see": [
+    ["Look at the squared paper. Put a dot where 2 lines cross. The right angle goes here.", {"k": "own", "marks": [["dot", 114, 258, "r"]]}],
+    ["Count 5 squares along the line. Put a dot. Join the dots with a ruler.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26]]}],
+    ["Go back to the first dot. Count 3 squares up. Put a dot. Join the dots.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26], ["line", 114, 258, 114, 150, "r"], ["dot", 114, 150, "r"], ["t", 94.2, 204.0, "3", "r", 26]]}],
+    ["Look at the first corner. The grid lines meet at a right angle: 90°.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26], ["line", 114, 258, 114, 150, "r"], ["dot", 114, 150, "r"], ["t", 94.2, 204.0, "3", "r", 26], ["path", "M114 243h15v15", "g"]]}],
+    ["So use a ruler. Join the 2 end dots to make the third side.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26], ["line", 114, 258, 114, 150, "r"], ["dot", 114, 150, "r"], ["t", 94.2, 204.0, "3", "r", 26], ["path", "M114 243h15v15", "g"], ["ring", 281, 245, 26, 26], ["ring", 101, 137, 26, 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 114, 258, "r"]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26], ["line", 114, 258, 114, 150, "r"], ["dot", 114, 150, "r"], ["t", 94.2, 204.0, "3", "r", 26]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 294, 258, "r"], ["dot", 294, 258, "r"], ["t", 204.0, 276.0, "5", "r", 26], ["line", 114, 258, 114, 150, "r"], ["dot", 114, 150, "r"], ["t", 94.2, 204.0, "3", "r", 26], ["path", "M114 243h15v15", "g"], ["line", 294, 258, 114, 150, "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how to draw a right-angled triangle with short sides of 4 and 6 squares.",
+  "steps": [
+   "Put a dot where 2 grid lines cross. This is the right angle.",
+   "Count 4 squares along. Draw the side.",
+   "Count 6 squares up from the same dot. Draw the side.",
+   "So join the 2 ends. The triangle has short sides of 4 and 6 squares and a right angle."
+  ],
+  "why": "The 2 short sides meet at the right angle. The grid lines make this right angle.",
+  "say": [
+   "Count 4 along.",
+   "Count 6 up from the same dot.",
+   "Join the 2 ends."
+  ],
+  "answer": "A right-angled triangle with short sides of 4 squares and 6 squares.",
+  "pic": {
+   "fp": "1pjxgs3",
+   "make": [
+    ["Cut a paper rectangle 4 squares by 6 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 6], [0, 6]], "c": "y", "grid": true, "sides": ["4", "", "", "6"]}]}],
+    ["Fold a paper two times to make a square corner. Check one corner of the rectangle with it.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 6], [0, 6]], "c": "y", "grid": true, "sides": ["4", "", "", "6"], "right": [0]}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "w", "right": [0], "t": "paper corner"}]}],
+    ["Draw a line from corner to corner. Cut on it. Which piece has the square corner you checked?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 6], [0, 6]], "c": "y", "grid": true, "sides": ["4", "", "", "6"], "right": [0], "cut": [[1, 3]]}]}]
+   ],
+   "see": [
+    ["Look at the squared paper. Put a dot where 2 lines cross. The right angle goes here.", {"k": "own", "marks": [["dot", 114, 258, "r"]]}],
+    ["Count 4 squares along the line. Put a dot. Join the dots with a ruler.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 258, 258, "r"], ["dot", 258, 258, "r"], ["t", 186.0, 276.0, "4", "r", 26]]}],
+    ["Go back to the first dot. Count 6 squares up. Put a dot. Join the dots.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 258, 258, "r"], ["dot", 258, 258, "r"], ["t", 186.0, 276.0, "4", "r", 26], ["line", 114, 258, 114, 42, "r"], ["dot", 114, 42, "r"], ["t", 94.2, 150.0, "6", "r", 26]]}],
+    ["Look at the first corner. The grid lines meet at a right angle: 90°.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 258, 258, "r"], ["dot", 258, 258, "r"], ["t", 186.0, 276.0, "4", "r", 26], ["line", 114, 258, 114, 42, "r"], ["dot", 114, 42, "r"], ["t", 94.2, 150.0, "6", "r", 26], ["path", "M114 243h15v15", "g"]]}],
+    ["So use a ruler. Join the 2 end dots to make the third side.", {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 258, 258, "r"], ["dot", 258, 258, "r"], ["t", 186.0, 276.0, "4", "r", 26], ["line", 114, 258, 114, 42, "r"], ["dot", 114, 42, "r"], ["t", 94.2, 150.0, "6", "r", 26], ["path", "M114 243h15v15", "g"], ["ring", 245, 245, 26, 26], ["ring", 101, 29, 26, 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 114, 258, "r"]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 258, 258, "r"], ["dot", 258, 258, "r"], ["t", 186.0, 276.0, "4", "r", 26]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 258, 258, "r"], ["dot", 258, 258, "r"], ["t", 186.0, 276.0, "4", "r", 26], ["line", 114, 258, 114, 42, "r"], ["dot", 114, 42, "r"], ["t", 94.2, 150.0, "6", "r", 26]]},
+    {"k": "own", "marks": [["dot", 114, 258, "r"], ["line", 114, 258, 258, 258, "r"], ["dot", 258, 258, "r"], ["t", 186.0, 276.0, "4", "r", 26], ["line", 114, 258, 114, 42, "r"], ["dot", 114, 42, "r"], ["t", 94.2, 150.0, "6", "r", 26], ["path", "M114 243h15v15", "g"], ["line", 258, 258, 114, 42, "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: what do we draw first?",
+  "steps": [
+   "The 50° angle needs a line to sit on. Not a).",
+   "The 60° angle needs the same line.",
+   "We do not know how long the 3rd side is. Not c).",
+   "So draw the 6 cm base first. Circle b)."
+  ],
+  "why": "Both angles sit on the base. We need the base before we can measure them.",
+  "say": [
+   "Angles need a line.",
+   "Both angles use the same line.",
+   "Draw the 6 cm base first."
+  ],
+  "answer": "b) the 6 cm base.",
+  "pic": {
+   "fp": "u8alyx",
+   "make": [
+    ["Take a protractor. Draw a 50° angle. What must be under the protractor first?", {"k": "angle", "parts": [[50, "50°", "o"]], "prot": true}],
+    ["Take a straw. Cut it 6 cm long. Put it flat on the table.", {"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "straw"]}],
+    ["Cut out paper angles of 50° and 60°. Put one at each end of the straw. What do they sit on?", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [3.555, 4.236]], "sides": ["6 cm", "", ""], "ang": ["50°", "60°", ""], "c": "y"}]}]
+   ],
+   "see": [
+    ["Look at the triangle. We know 2 angles and 1 side.", {"k": "own", "marks": [["ring", 178, 166, 94, 56], ["ring", 348, 164, 98, 56], ["ring", 246, 240, 130, 52]]}],
+    ["Test a): the 50° angle. Its flat side lies on a line. Which line?", {"k": "own", "marks": [["ring", 178, 166, 94, 56], ["arrow", 225, 292, 225, 242, "r"]]}],
+    ["Look at the 60° angle too. It uses the same line.", {"k": "own", "marks": [["ring", 178, 166, 94, 56], ["ring", 348, 164, 98, 56], ["arrow", 225, 292, 225, 242, "r"], ["arrow", 410, 292, 410, 242, "r"]]}],
+    ["Test c): the 3rd side. We do not know its length. The 2 angles show where it goes.", {"k": "own", "marks": [["path", "M471.8 233.9L341.4 8", "r"], ["t", 438, 105, "? cm", "r", 26]]}],
+    ["So think: which part must be there before the others? Circle a), b) or c).", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["a) the 50° angle", "b) the 6 cm base", "c) the 3rd side"], "w": 3}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: a rectangle with area 12 squares and perimeter 14 squares.",
+  "steps": [
+   "12 × 1 = 12. Perimeter: 12 + 1 + 12 + 1 = 26. No.",
+   "6 × 2 = 12. Perimeter: 6 + 2 + 6 + 2 = 16. No.",
+   "4 × 3 = 12. This is the last pair to test.",
+   "So 4 + 3 + 4 + 3 = 14. Yes. Draw a rectangle 4 squares long and 3 squares wide."
+  ],
+  "why": "Rectangles with the same area can have different perimeters. Test each pair.",
+  "say": [
+   "The area is 12.",
+   "I test each pair.",
+   "4 by 3 is right."
+  ],
+  "answer": "A 4 by 3 rectangle: 4 × 3 = 12 and 4 + 3 + 4 + 3 = 14.",
+  "pic": {
+   "fp": "1mo9up4",
+   "make": [
+    ["Take 12 square tiles. The area is 12. Make 1 row of 12.", {"k": "arr", "r": 1, "c": 12, "as": "sq", "top": "12", "side": "1"}],
+    ["Count the edge all the way around: 12 + 1 + 12 + 1 = ?", [{"k": "arr", "r": 1, "c": 12, "as": "sq", "top": "12", "side": "1"}, {"k": "eq", "rows": ["12 + 1 + 12 + 1 = ?"], "size": 32}]],
+    ["12 + 1 + 12 + 1 = 26. We need 14. 26 is too long.", [{"k": "arr", "r": 1, "c": 12, "as": "sq", "top": "12", "side": "1"}, {"k": "eq", "rows": ["12 + 1 + 12 + 1 = 26"], "size": 32}]],
+    ["Use the same tiles. Make 2 rows of 6. The edge: 6 + 2 + 6 + 2 = ?", [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6", "side": "2"}, {"k": "eq", "rows": ["6 + 2 + 6 + 2 = ?"], "size": 32}]],
+    ["6 + 2 + 6 + 2 = 16. It is still too long.", [{"k": "arr", "r": 2, "c": 6, "as": "sq", "top": "6", "side": "2"}, {"k": "eq", "rows": ["6 + 2 + 6 + 2 = 16"], "size": 32}]],
+    ["Now make 3 equal rows with the 12 tiles. Count the edge. Is it 14?", {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 4, "top": "?", "side": "3"}]
+   ],
+   "see": [
+    ["Look at the squared paper. Area is the squares inside. Perimeter is the length around the edge.", {"k": "own", "marks": [["fill", 114, 114, 108, 72, "y"], ["path", "M114 114h108v72h-108z", "r"], ["t", 168.0, 150, "area", "n", 24], ["t", 168.0, 204.0, "perimeter", "r", 24]]}],
+    ["Try 12 by 1. The area is 12. Add the 4 sides: 12 + 1 + 12 + 1 = ?", [{"k": "own", "marks": [["path", "M6 114h432v36h-432z", "r"], ["t", 222, 179.60000000000002, "12", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "?"]]}]],
+    ["The perimeter is 26. We need 14. It is too long.", [{"k": "own", "marks": [["path", "M6 114h432v36h-432z", "r"], ["t", 222, 179.60000000000002, "12", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"]]}]],
+    ["Try 6 by 2. The area is 12. Add the 4 sides: 6 + 2 + 6 + 2 = ?", [{"k": "own", "marks": [["path", "M114 114h216v72h-216z", "r"], ["t", 222, 215.60000000000002, "6", "r", 26], ["t", 90.0, 150, "2", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"], ["6 by 2", "12", "?"]]}]],
+    ["The perimeter is 16. We are closer to 14.", [{"k": "own", "marks": [["path", "M114 114h216v72h-216z", "r"], ["t", 222, 215.60000000000002, "6", "r", 26], ["t", 90.0, 150, "2", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"], ["6 by 2", "12", "16"]]}]],
+    ["Try 4 by 3. The area is 12. Add the 4 sides to find the perimeter.", [{"k": "own", "marks": [["line", 150, 222, 294, 222, "r"], ["line", 150, 222, 150, 114, "r"], ["t", 222, 251.6, "4", "r", 26], ["t", 126.0, 168.0, "3", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"], ["6 by 2", "12", "16"], ["4 by 3", "12", "?"]]}]],
+    ["So choose the rectangle with a perimeter of 14. Draw it on the squared paper.", [{"k": "own", "marks": [], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"], ["6 by 2", "12", "16"], ["4 by 3", "12", "?"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M6 114h432v36h-432z", "r"], ["t", 222, 179.60000000000002, "12", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"]]}],
+    [{"k": "own", "marks": [["path", "M114 114h216v72h-216z", "r"], ["t", 222, 215.60000000000002, "6", "r", 26], ["t", 90.0, 150, "2", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"], ["6 by 2", "12", "16"]]}],
+    [{"k": "own", "marks": [["line", 150, 222, 294, 222, "r"], ["line", 150, 222, 150, 114, "r"], ["t", 222, 251.6, "4", "r", 26], ["t", 126.0, 168.0, "3", "r", 26]], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"], ["6 by 2", "12", "16"], ["4 by 3", "12", "?"]]}],
+    [{"k": "own", "marks": [["fill", 150, 114, 144, 108, "b"], ["path", "M150 114h144v108h-144z", "r"], ["t", 222, 250, "4", "r", 28], ["t", 130, 168, "3", "r", 28]], "h": 200}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"], ["6 by 2", "12", "16"], ["4 by 3", "12", "14"]], "hr": [2]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: which tool draws a 45° angle?",
+  "steps": [
+   "We want to draw a 45° angle. We need a tool that shows degrees.",
+   "A ruler shows cm. It draws straight lines.",
+   "Squared paper shows squares. It does not show degrees.",
+   "A protractor shows degrees, from 0 to 180.",
+   "So circle b) a protractor."
+  ],
+  "why": "Angles are measured in degrees, and a protractor shows degrees.",
+  "say": [
+   "A ruler is for length.",
+   "A protractor is for angles.",
+   "I circle b."
+  ],
+  "answer": "b) a protractor",
+  "keep": [{"k": "gk", "p": [["opt", ["a) a ruler", "b) a protractor", "c) squared paper"], {"per": 3, "z": 26}]]}, {"k": "angle", "from": 0, "parts": [[45, "45°", "b"]]}, {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 6, "6 cm"]}, {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [6, 1], [6, 4], [1, 4]], "c": "g"}]}, {"k": "angle", "from": 0, "parts": [[45, "45°", "b"]], "prot": true}, [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"]], "prot": true}, {"k": "gk", "p": [["opt", ["a) a ruler", ["b) a protractor", "now"], "c) squared paper"], {"per": 3, "z": 26}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: can a triangle have angles of 110° and 85°?",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "2 of the angles: 110 + 85 = 195.",
+   "195 is more than 180. There is no space for a 3rd angle.",
+   "So Hamad cannot draw this triangle. Circle False."
+  ],
+  "why": "When 2 angles make 180° or more, the sides never meet.",
+  "say": [
+   "3 angles make 180 degrees.",
+   "110 plus 85 is 195.",
+   "195 is too much."
+  ],
+  "answer": "False: 110 + 85 = 195, and the angles in a triangle add to 180°.",
+  "pic": {"fp": "aykun7", "make": [["Put a straw on the table for the base. Open the angle tool to 110° at the left end.", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 6], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [2.29, 4.698]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "110°"}], "pts": [[4, 0, "", "o"]]}], ["Put a second straw along that side. Now make 85° at the right end.", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 6], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [2.29, 4.698]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "110°"}, {"p": [[10, 0], [9.564, 4.981]], "c": "g"}, {"p": [[8.95, 0.55], [8.95, 0.55]], "c": "g", "t": "85°"}], "pts": [[4, 0, "", "o"], [10, 0, "", "g"]]}], ["Make both sides longer. Do they get closer or farther apart?", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 9], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [1.264, 7.518]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "110°"}, {"p": [[10, 0], [9.303, 7.97]], "c": "g"}, {"p": [[8.95, 0.55], [8.95, 0.55]], "c": "g", "t": "85°"}], "pts": [[4, 0, "", "o"], [10, 0, "", "g"]]}]], "see": [["The 3 angles of a triangle make 180°. Draw a bar for 180°.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}]}], ["Draw 110° under it. There is space for 70° more.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [70, "70° left", "w", "d"]]}]}], ["Now draw 85° next to 110°. 110 + 85 = 195. Look at the end of the bar.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [85, "85°", "g"]]}]}], ["So decide: is there space for a 3rd angle? Circle True or False.", "="]], "write": [{"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}]}, {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [85, "85°", "g"]]}]}, {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [85, "85°", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [85, "85°", "g"]]}]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]},
+  "ask": "Hamad says: “I can draw a triangle with angles of 110° and 85°.” Circle True or False. {True|*False}"
  }
 }

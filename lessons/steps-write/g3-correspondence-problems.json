@@ -75,7 +75,8 @@
    "Aisha has more."
   ],
   "answer": "Aisha has more: 15 combinations. Khadija has 12.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "arr", "r": 3, "c": 5, "top": "Aisha: 5 clips", "side": "3", "h": 170}, {"k": "eq", "rows": ["3 × 5 = 15"]}], [{"k": "arr", "r": 2, "c": 6, "top": "Khadija: 6 clips", "side": "2", "h": 140}, {"k": "eq", "rows": ["2 × 6 = 12"]}], {"k": "bar", "rows": [{"lab": "Aisha", "parts": [[15, "15", "b"]]}, {"lab": "Khadija", "parts": [[12, "12", "g"]]}], "h": 210}, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[15, "15", "b"]]}, {"lab": "Khadija", "parts": [[12, "12", "g"]]}], "h": 210}, {"k": "eq", "rows": ["15 [>] 12", ["Aisha: 15", "has more"]]}]]
  },
  "ido-0": {
   "goal": "We find: all the combinations of 1 shirt and 1 cap.",
@@ -329,7 +330,8 @@
    "4 × 5 = 20."
   ],
   "answer": "4 × 5 = 20. There are 20 sandwiches.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["", "fill 1", "fill 2", "fill 3", "fill 4", "fill 5"], "rows": [["bread 1", "", "", "", "", ""], ["bread 2", "", "", "", "", ""], ["bread 3", "", "", "", "", ""], ["bread 4", "", "", "", "", ""]], "first": true}, {"k": "tab", "head": ["", "fill 1", "fill 2", "fill 3", "fill 4", "fill 5"], "rows": [["bread 1", "1 way", "1 way", "1 way", "1 way", "1 way"], ["bread 2", "", "", "", "", ""], ["bread 3", "", "", "", "", ""], ["bread 4", "", "", "", "", ""]], "first": true, "hr": [0]}, {"k": "tab", "head": ["", "fill 1", "fill 2", "fill 3", "fill 4", "fill 5", "count"], "rows": [["bread 1", "1 way", "1 way", "1 way", "1 way", "1 way", "5"], ["bread 2", "1 way", "1 way", "1 way", "1 way", "1 way", "10"], ["bread 3", "1 way", "1 way", "1 way", "1 way", "1 way", "15"], ["bread 4", "1 way", "1 way", "1 way", "1 way", "1 way", "20"]], "first": true}, [{"k": "tab", "head": ["", "fill 1", "fill 2", "fill 3", "fill 4", "fill 5", "count"], "rows": [["bread 1", "1 way", "1 way", "1 way", "1 way", "1 way", "5"], ["bread 2", "1 way", "1 way", "1 way", "1 way", "1 way", "10"], ["bread 3", "1 way", "1 way", "1 way", "1 way", "1 way", "15"], ["bread 4", "1 way", "1 way", "1 way", "1 way", "1 way", "20"]], "first": true, "ring": [[3, 6]], "h": 230}, {"k": "eq", "rows": ["4 × 5 = 20"]}]]
  },
  "wedo-3": {
   "goal": "We find: how many outfits.",
@@ -385,8 +387,8 @@
    "There are 10 ways in all.",
    "Each one of the drinks gives 5 ways.",
    "Count up in 5s to 10: 5, 10.",
-   "That is 2 jumps.",
-   "So 5 × 2 = 10. There are 2 drinks."
+   "Count the jumps. 1 jump is 1 drink.",
+   "So there are 2 jumps. 5 × 2 = 10. There are 2 drinks."
   ],
   "why": "Each jump of 5 is 1 more of the drinks.",
   "say": [
@@ -394,7 +396,9 @@
    "5, 10.",
    "5 × 2 = 10."
   ],
-  "answer": "5 × 2 = 10. There are 2 drinks. The missing number is 2."
+  "answer": "5 × 2 = 10. There are 2 drinks. The missing number is 2.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 10], "jumps": [], "ring": [10]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 10], "jumps": [[0, 5, "+5"]], "ring": [10]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 10], "jumps": [[0, 5, "+5"], [5, 10, "+5"]], "ring": [10]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 10], "jumps": [[0, 5, "1"], [5, 10, "?"]], "ring": [10]}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 10], "jumps": [[0, 5, "1"], [5, 10, "2"]], "ring": [10]}, {"k": "eq", "rows": ["5 × 2 = 10"]}]],
+  "seePics": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 10], "jumps": [[0, 5, "+5"], [5, 10, "+5"]], "ring": [10]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 10], "jumps": [[0, 5, "1"], [5, 10, "?"]], "ring": [10]}]
  },
  "youdo-4": {
   "goal": "We find: the missing number in 4 × ? = 12.",
@@ -402,8 +406,8 @@
    "There are 12 ways in all.",
    "Each one of the caps gives 4 ways.",
    "Count up in 4s to 12: 4, 8, 12.",
-   "That is 3 jumps.",
-   "So 4 × 3 = 12. There are 3 caps."
+   "Count the jumps. 1 jump is 1 cap.",
+   "So there are 3 jumps. 4 × 3 = 12. There are 3 caps."
   ],
   "why": "Each jump of 4 is 1 more of the caps.",
   "say": [
@@ -411,6 +415,40 @@
    "4, 8, 12.",
    "4 × 3 = 12."
   ],
-  "answer": "4 × 3 = 12. There are 3 caps. The missing number is 3."
+  "answer": "4 × 3 = 12. There are 3 caps. The missing number is 3.",
+  "keep": [{"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 12], "jumps": [], "ring": [12]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 12], "jumps": [[0, 4, "+4"]], "ring": [12]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 4, 8, 12], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"]], "ring": [12]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 4, 8, 12], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "?"]], "ring": [12]}, [{"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 4, 8, 12], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"]], "ring": [12]}, {"k": "eq", "rows": ["4 × 3 = 12"]}]],
+  "seePics": [{"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 4, 8, 12], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"]], "ring": [12]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 4, 8, 12], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "?"]], "ring": [12]}]
+ },
+ "youdo-5": {
+  "goal": "We find: how many ice creams we can make.",
+  "steps": [
+   "Each cone can have 6 flavors.",
+   "There are 3 cones: 3 equal groups of 6.",
+   "Multiply: 3 × 6 = 18.",
+   "So we can make 18 ice creams."
+  ],
+  "why": "6 + 6 + 6 = 18.",
+  "say": [
+   "3 groups of 6.",
+   "3 × 6 = 18.",
+   "18 ice creams."
+  ],
+  "answer": "3 × 6 = 18. We can make 18 ice creams."
+ },
+ "youdo-7": {
+  "goal": "We decide: are the 2 combinations the same?",
+  "steps": [
+   "First: the filling is cheese and the bread is white.",
+   "Second: the bread is white and the filling is cheese.",
+   "The filling and the bread match. Only the order changes.",
+   "So circle same."
+  ],
+  "why": "A new order does not make a new combination.",
+  "say": [
+   "Same filling. Same bread.",
+   "Only the order changes.",
+   "It is the same combination."
+  ],
+  "answer": "They are the same combination."
  }
 }

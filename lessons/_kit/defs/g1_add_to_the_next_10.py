@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Wrong ten (84 + 6 = 100):</b> “8 tens, the next ten is 9 tens: 90.”</li><li><b>Box first confuses them:</b> “It still asks what goes with 26 to make 30.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, base 10 and bond strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: ten frames, base 10 and ___ + ___ = next 10. Leave the reasoning (★★★) until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>67 + 3 = 70. Shows: ones, bond, next ten.</li><li>7 + 53 = 60, bond for 3 is 7. Shows: missing number in a different place.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>67 + 3 = 70. Shows: ones, bond, next ten.</li></ul>
 <h4>Show call</h4><p>Show 22 + ___ = 30, 23 + ___ = 30, 24 + ___ = 30, 25 + ___ = 30. “What do you notice? Why does the missing number go down by 1?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The bond to 10 for ___ is ___. I need to add ___ to get to the next 10.”</p><h4>Support</h4><p>Ten frames, base 10, a 0 to 100 line and a bonds to 10 strip.</p>""",

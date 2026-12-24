@@ -1,0 +1,629 @@
+{
+ "id": "K_Measure_length_in_centimetres",
+ "module": "k_measure_length_in_centimetres",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Maryam's line is longer than 8 cm. It is shorter than 11 cm. Circle how long it could be.\", svg=two(8, 11, n=12), work=choices([7, 12, 9]), a=\"9 cm\", notes=\"ASK: 'Longer than 8: bigger than 8. Shorter than 11: smaller than 11.' Test each card. SAY: '9 cm or 10 cm can both be right.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;marks&quot;: [8, 11]}]\"></div><h4>Introduce</h4><p>In this problem we find how long Maryam's line could be.</p><h4>Teaching point</h4><p>Longer than 8 and shorter than 11: 9 or 10.</p><h4>How to do it</h4><ol><li>Longer than 8: more than 8.</li><li>Shorter than 11: less than 11.</li><li>Test 7, 12, 9.</li><li>Circle 9.</li></ol><h4>Teacher words</h4><p>“Is 7 longer than 8?”</p><h4>Students say</h4><p>“Longer than 8, shorter than 11. It could be 9 cm.”</p><h4>ELL access</h4><p>Students say: “*Longer* than 8, / *shorter* than 11. | It could be [9] cm.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: put a finger on 8 and on 11. Ask, which numbers are between? Then test 7, 12, 9.</p><h4>Watch for</h4><p>Circling 12. Response: “Is 12 shorter than 11?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;marks&quot;: [8, 11]}, {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15, &quot;start&quot;: 0, &quot;end&quot;: 9, &quot;object&quot;: &quot;ribbon&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut strips of 7, 12 and 9 cm.</li><li>Lay each next to the 8 cm and 11 cm lines.</li><li>Find the strip longer than 8 cm and shorter than 11 cm.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;green&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;green&quot;}, {&quot;name&quot;: &quot;red&quot;, &quot;len&quot;: 11, &quot;color&quot;: &quot;red&quot;}], &quot;units&quot;: true}]\"></div><h5>Visual</h5><ol><li>Point to the end of the green line: 8.</li><li>Point to the end of the red line: 11.</li><li>Find 7, 12 and 9 on the number line.</li><li>Circle the number between 8 and 11.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;marks&quot;: [7, 8, 9, 11, 12]}]\"></div><h5>Teacher words</h5><p>“Longer than 8 and shorter than 11: 9 cm.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;marks&quot;: [8, 11, {&quot;at&quot;: 9, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 9}]}, {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15, &quot;start&quot;: 0, &quot;end&quot;: 9, &quot;object&quot;: &quot;ribbon&quot;}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;8 cm&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;11 cm&quot;, &quot;len&quot;: 11, &quot;color&quot;: &quot;blue&quot;}, {&quot;name&quot;: &quot;Maryam&#x27;s line&quot;, &quot;len&quot;: 2, &quot;color&quot;: &quot;purple&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;job&quot;: {&quot;t&quot;: &quot;between&quot;, &quot;lo&quot;: 8, &quot;hi&quot;: 11, &quot;v&quot;: 9, &quot;picks&quot;: [7, 12, 9], &quot;u&quot;: &quot;cm&quot;, &quot;me&quot;: &quot;Maryam&#x27;s line&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [8, 9, 10], &quot;answer&quot;: 9, &quot;correct_when&quot;: &quot;Shows 9 (fingers or the 9 card): 9 cm&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;marks&quot;: [8, 11, {&quot;at&quot;: 9, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 9}]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how long Maryam's line could be.",
+    "steps": [
+     "7 is not longer than 8.",
+     "12 is not shorter than 11.",
+     "9 is longer than 8 and shorter than 11.",
+     "So the line could be 9 cm. Circle 9."
+    ],
+    "why": "The line is longer than 8 cm and shorter than 11 cm.",
+    "say": [
+     "Longer than 8.",
+     "Shorter than 11.",
+     "9 fits between."
+    ],
+    "answer": "Maryam's line could be 9 cm.",
+    "pic": {
+     "fp": "gqx40y",
+     "make": [
+      [
+       "Cut an 8 cm strip and an 11 cm strip.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -50,
+          -100,
+          900,
+          600,
+          "w"
+         ],
+         [
+          "fill",
+          20,
+          6,
+          360,
+          34,
+          "g"
+         ],
+         [
+          "fill",
+          20,
+          6,
+          360,
+          34,
+          "g"
+         ],
+         [
+          "path",
+          "M20,6 h360 v34 h-360 Z",
+          "k"
+         ],
+         [
+          "t",
+          200.0,
+          23,
+          "8 cm",
+          "k",
+          24
+         ],
+         [
+          "fill",
+          20,
+          168,
+          495,
+          34,
+          "r"
+         ],
+         [
+          "fill",
+          20,
+          168,
+          495,
+          34,
+          "r"
+         ],
+         [
+          "path",
+          "M20,168 h495 v34 h-495 Z",
+          "k"
+         ],
+         [
+          "t",
+          267.5,
+          185,
+          "11 cm",
+          "k",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         600,
+         212
+        ]
+       }
+      ],
+      [
+       "Cut strips of 7 cm, 12 cm and 9 cm.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -50,
+          -100,
+          900,
+          600,
+          "w"
+         ],
+         [
+          "fill",
+          20,
+          6,
+          315,
+          34,
+          "y"
+         ],
+         [
+          "fill",
+          20,
+          6,
+          315,
+          34,
+          "y"
+         ],
+         [
+          "path",
+          "M20,6 h315 v34 h-315 Z",
+          "k"
+         ],
+         [
+          "t",
+          177.5,
+          23,
+          "7 cm",
+          "k",
+          24
+         ],
+         [
+          "fill",
+          20,
+          60,
+          540,
+          34,
+          "y"
+         ],
+         [
+          "fill",
+          20,
+          60,
+          540,
+          34,
+          "y"
+         ],
+         [
+          "path",
+          "M20,60 h540 v34 h-540 Z",
+          "k"
+         ],
+         [
+          "t",
+          290.0,
+          77,
+          "12 cm",
+          "k",
+          24
+         ],
+         [
+          "fill",
+          20,
+          114,
+          405,
+          34,
+          "y"
+         ],
+         [
+          "fill",
+          20,
+          114,
+          405,
+          34,
+          "y"
+         ],
+         [
+          "path",
+          "M20,114 h405 v34 h-405 Z",
+          "k"
+         ],
+         [
+          "t",
+          222.5,
+          131,
+          "9 cm",
+          "k",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         600,
+         160
+        ]
+       }
+      ],
+      [
+       "Put the yellow strips between green and red. Which one fits?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              8,
+              "8 cm",
+              "g"
+             ]
+            ]
+           ],
+           [
+            "",
+            [
+             [
+              7,
+              "7 cm",
+              "y"
+             ]
+            ]
+           ],
+           [
+            "",
+            [
+             [
+              12,
+              "12 cm",
+              "y"
+             ]
+            ]
+           ],
+           [
+            "",
+            [
+             [
+              9,
+              "9 cm",
+              "y"
+             ]
+            ]
+           ],
+           [
+            "",
+            [
+             [
+              11,
+              "11 cm",
+              "r"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the green 8 cm. Point to the red 11 cm.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          146,
+          23,
+          "8 cm",
+          "k",
+          24
+         ],
+         [
+          "t",
+          194,
+          135,
+          "11 cm",
+          "k",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Maryam's line ends between the 2 lines.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          274,
+          -46,
+          274,
+          71,
+          "g"
+         ],
+         [
+          "line",
+          370,
+          -46,
+          370,
+          71,
+          "r"
+         ],
+         [
+          "line",
+          370,
+          114,
+          370,
+          184,
+          "r"
+         ],
+         [
+          "arrow",
+          278,
+          -26,
+          366,
+          -26,
+          "k"
+         ],
+         [
+          "arrow",
+          366,
+          -26,
+          278,
+          -26,
+          "k"
+         ]
+        ],
+        "crop": [
+         0,
+         -52,
+         450,
+         270
+        ]
+       }
+      ],
+      [
+       "Test 7 cm. Is it longer than green?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          274,
+          -46,
+          274,
+          71,
+          "g"
+         ],
+         [
+          "line",
+          370,
+          -46,
+          370,
+          71,
+          "r"
+         ],
+         [
+          "line",
+          370,
+          114,
+          370,
+          184,
+          "r"
+         ],
+         [
+          "fill",
+          18,
+          -40,
+          224,
+          30,
+          "y"
+         ],
+         [
+          "fill",
+          18,
+          -40,
+          224,
+          30,
+          "y"
+         ],
+         [
+          "path",
+          "M18,-40 h224 v30 h-224 Z",
+          "k"
+         ],
+         [
+          "t",
+          130,
+          -25,
+          "7 cm",
+          "k",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         -52,
+         450,
+         270
+        ]
+       }
+      ],
+      [
+       "Test 12 cm. Is it shorter than red?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          274,
+          -46,
+          274,
+          71,
+          "g"
+         ],
+         [
+          "line",
+          370,
+          -46,
+          370,
+          71,
+          "r"
+         ],
+         [
+          "line",
+          370,
+          114,
+          370,
+          184,
+          "r"
+         ],
+         [
+          "fill",
+          18,
+          -40,
+          384,
+          30,
+          "y"
+         ],
+         [
+          "fill",
+          18,
+          -40,
+          384,
+          30,
+          "y"
+         ],
+         [
+          "path",
+          "M18,-40 h384 v30 h-384 Z",
+          "k"
+         ],
+         [
+          "t",
+          210,
+          -25,
+          "12 cm",
+          "k",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         -52,
+         450,
+         270
+        ]
+       }
+      ],
+      [
+       "Test 9 cm. Longer than green? Shorter than red?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          274,
+          -46,
+          274,
+          71,
+          "g"
+         ],
+         [
+          "line",
+          370,
+          -46,
+          370,
+          71,
+          "r"
+         ],
+         [
+          "line",
+          370,
+          114,
+          370,
+          184,
+          "r"
+         ],
+         [
+          "fill",
+          18,
+          -40,
+          288,
+          30,
+          "y"
+         ],
+         [
+          "fill",
+          18,
+          -40,
+          288,
+          30,
+          "y"
+         ],
+         [
+          "path",
+          "M18,-40 h288 v30 h-288 Z",
+          "k"
+         ],
+         [
+          "t",
+          162,
+          -25,
+          "9 cm",
+          "k",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         -52,
+         450,
+         270
+        ]
+       }
+      ],
+      [
+       "So circle the length that fits.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "line",
+           274,
+           -46,
+           274,
+           71,
+           "g"
+          ],
+          [
+           "line",
+           370,
+           -46,
+           370,
+           71,
+           "r"
+          ],
+          [
+           "line",
+           370,
+           114,
+           370,
+           184,
+           "r"
+          ]
+         ],
+         "crop": [
+          0,
+          -52,
+          450,
+          270
+         ],
+         "h": 230
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "7",
+            "12",
+            "9"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true
+    },
+    "note": "10 cm is right too, but it is not a choice."
+   },
+   "g3": {
+    "say": "Let's find how long Maryam's line could be.",
+    "ask": "Which length could it be?",
+    "right": "9 cm",
+    "mistake": "Circles 12: checks longer than 8 cm only."
+   },
+   "materials": "3 paper strips, 1 ruler"
+  }
+ ]
+}

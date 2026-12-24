@@ -5,7 +5,7 @@
    "Start at 8:45.",
    "Jump on 1 hour to 9:45.",
    "Jump on 15 minutes to 10:00.",
-   "Jump on 10 more minutes to 10:10.",
+   "Jump on 10 more minutes. Where do you land?",
    "So the bus arrives at 10:10."
   ],
   "why": "From 8:45 to 10:10 is 1 hour and 25 minutes.",
@@ -14,7 +14,9 @@
    "Jump the hours first.",
    "It ends at 10:10."
   ],
-  "answer": "The bus arrives at 10:10."
+  "answer": "The bus arrives at 10:10.",
+  "keep": [{"k": "open", "stops": ["8:45", "", "", "?"], "at": [0.0, 59.5, 79.8, 100.0]}, {"k": "open", "stops": ["8:45", "9:45", "", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "10:10"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}],
+  "makePics": [-1, -1, -1, {"k": "clock", "times": ["10:10"], "shade": [0, 10]}]
  },
  "pre-0": {
   "goal": "We find: 1 kg = ? g.",
@@ -75,7 +77,9 @@
    "Add each side once.",
    "The perimeter is 28 cm."
   ],
-  "answer": "The perimeter is 28 cm."
+  "answer": "The perimeter is 28 cm.",
+  "keep": [0, [{"k": "line", "lo": 0, "hi": 48, "step": 8, "lab": 8, "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"]]}, {"k": "eq", "rows": ["8 × ? = 48"], "size": 36}], [{"k": "line", "lo": 0, "hi": 48, "step": 8, "lab": 8, "jumps": [[0, 8, "1"], [8, 16, "2"], [16, 24, "3"], [24, 32, "4"], [32, 40, "5"], [40, 48, "6"]]}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "6 cm", "8 cm", "6 cm"], "trace": [0, 1, 2], "in": "48 cm²"}]}, {"k": "eq", "rows": ["8 + 6 = 14      14 + 8 = 22"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "6 cm", "8 cm", "6 cm"], "trace": [0, 1, 2, 3], "in": "48 cm²"}]}, {"k": "eq", "rows": ["22 + 6 = 28      Perimeter = 28 cm"], "size": 30}]],
+  "makePics": [{"k": "arr", "r": 6, "c": 8, "as": "sq"}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "?"}, {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "?", "8 cm", "?"], "trace": [0, 1, 2, 3]}]}]
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
@@ -105,7 +109,9 @@
    "Then notes to QR 20.",
    "QR 15.25 is left."
   ],
-  "answer": "QR 15.25"
+  "answer": "QR 15.25",
+  "keep": [{"k": "open", "stops": ["QR 4.75", "QR 20"], "jumps": []}, {"k": "open", "stops": ["QR 4.75", "QR 5", "QR 20"], "jumps": [[0, 1, "25 dh"]]}, {"k": "open", "stops": ["QR 4.75", "QR 5", "QR 20"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 15"]]}, {"k": "open", "stops": ["QR 4.75", "QR 5", "QR 20"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 15"], [0, 2, "QR 15.25", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 4.75", "QR 20"], "jumps": []}, {"k": "gk", "p": [["mon", ["c25"], {}], ["t", "QR 4.75 → QR 5", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n10", "n5"], {}], ["t", "QR 4.75 → QR 20", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n10", "n5"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-1": {
   "goal": "We find: how much ribbon is left in cm.",
@@ -124,23 +130,24 @@
    "165 cm is left."
   ],
   "answer": "2 m = 200 cm. 200 − 35 = 165 cm.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["2 m = 200 cm"]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "35 cm", "r"], [165, "?", "w"]], "top": "200 cm"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "35 cm", "r"], [165, "165 cm", "b"]], "top": "200 cm"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[35, "35 cm", "r"], [165, "165 cm", "b"]], "top": "200 cm"}]}, {"k": "eq", "rows": ["35 + 165 = 200 ✓"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[35, "cut off", "r"], [165, "165 cm", "b"]], "top": "200 cm"}]}, {"k": "gk", "p": [["eq", "{b:165 cm} is left", 36]]}]]
  },
  "warm-3": {
   "goal": "We find: 3,600 + 2,750.",
   "steps": [
-   "Write 3,600 and 2,750 in a chart, ones under ones.",
-   "Ones: 0 + 0 = 0.",
-   "Tens: 0 + 5 = 5.",
-   "Hundreds: 6 + 7 = 13. Write 3, exchange 10 hundreds for 1 thousand.",
-   "Thousands: 3 + 2 + the exchanged 1 = 6.",
+   "Write 3,600 and 2,750 in columns, ones under ones.",
+   "Ones: 0 + 0 = 0. Write 0.",
+   "Tens: 0 + 5 = 5. Write 5.",
+   "Hundreds: 6 + 7 = 13. Write 3. Exchange 10 hundreds for 1 thousand: a small 1 under the thousands.",
+   "Thousands: 3 + 2 + the exchanged 1 = 6. Write 6.",
    "So 3,600 + 2,750 = 6,350."
   ],
-  "why": "10 hundreds make 1 thousand, so the exchange keeps the total the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 hundreds make 1 thousand.",
-   "I exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "3,600 + 2,750 = 6,350."
   ],
   "answer": "3,600 + 2,750 = 6,350."
@@ -149,16 +156,13 @@
   "goal": "We find: 5.00 − 1.75.",
   "steps": [
    "Write 5.00 over 1.75. Line up the decimal points.",
-   "Hundredths: 0 is less than 5, and there are no tenths.",
-   "Exchange 1 one for 10 tenths, then 1 tenth for 10 hundredths.",
-   "Now 4 ones, 9 tenths, 10 hundredths. 10 − 5 = 5.",
-   "Tenths: 9 − 7 = 2. Ones: 4 − 1 = 3.",
+   "Take away in each column, from the hundredths. Exchange when you need to.",
    "So 5.00 − 1.75 = 3.25."
   ],
-  "why": "There are no tenths, so we exchange from the ones first. The number keeps its value.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
-   "No tenths? Exchange a one first.",
-   "Then exchange 1 tenth.",
+   "Points under points.",
+   "Not enough here: I exchange.",
    "5.00 − 1.75 = 3.25."
   ],
   "answer": "5.00 − 1.75 = 3.25."
@@ -166,17 +170,18 @@
  "youdo-6": {
   "goal": "We find: how much water is in the tank now.",
   "steps": [
-   "The whole is 3.5 liters. Take away 1.75 liters.",
-   "3.5 is 3.50. 3.50 − 1.75 = 1.75.",
-   "Then put 0.8 liters with what is left.",
-   "0.8 is 0.80. 1.75 + 0.80 = 2.55.",
-   "So there are 2.55 liters in the tank now."
+   "Read the story two times.",
+   "Circle 3.5, 1.75 and 0.8.",
+   "Draw a bar model. The whole is 3.5 liters. Mark 1.75 liters on it.",
+   "First work out 3.5 − 1.75. That is what is left.",
+   "Then add the 0.8 liters to what is left.",
+   "So 3.5 − 1.75 = 1.75, and 1.75 + 0.8 = 2.55. There are 2.55 liters in the tank now."
   ],
-  "why": "Water used is taken away, and water added is put back, one step at a time.",
+  "why": "The bar shows the part used. Then the new part goes on what is left.",
   "say": [
-   "Take away 1.75 first.",
-   "3.5 − 1.75 = 1.75.",
-   "1.75 + 0.8 = 2.55."
+   "Some is used, then some added.",
+   "First work out what is left.",
+   "The answer is 2.55 liters."
   ],
   "answer": "2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)"
  },
@@ -184,31 +189,32 @@
   "goal": "We find: the volume of a 2 by 2 by 2 cube.",
   "steps": [
    "1 layer: 2 × 2 = 4 cubes.",
-   "There are 2 layers.",
-   "4 × 2 = 8.",
-   "So the volume is 8 cm³."
+   "There are 2 layers. Multiply by 2: 4 × 2.",
+   "So 4 × 2 = 8. The volume is 8 cubes."
   ],
-  "why": "Volume counts the unit cubes: 1 layer, times the number of layers.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Volume counts the unit cubes.",
+   "1 layer, times the layers.",
    "2 × 2 = 4.",
-   "4 × 2 = 8 cm³."
+   "4 × 2 = 8 cubes."
   ],
-  "answer": "The volume is 8 cm³."
+  "answer": "The volume is 8 cubes.",
+  "keep": [[{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["2 × 2 = 4"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = ?"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 34}]]
  },
  "youdo-2": {
   "goal": "We find: the mean of 6, 8 and 10.",
   "steps": [
    "Add all the numbers: 6 + 8 + 10 = 24.",
    "There are 3 numbers.",
-   "Share the total equally: 24 ÷ 3 = 8.",
-   "So the mean is 8."
+   "Share the total equally into 3 parts: 24 ÷ 3.",
+   "So 24 ÷ 3 = 8. The mean is 8."
   ],
   "why": "The mean shares the total equally, like level towers.",
   "say": [
    "The mean shares the total.",
-   "6 + 8 + 10 = 24.",
-   "24 ÷ 3 = 8."
+   "The total is 24.",
+   "24 ÷ 3 = 8.",
+   "The mean is 8."
   ],
   "answer": "The mean is 8 (24 ÷ 3 = 8)."
  },
@@ -228,7 +234,9 @@
    "Count up to QR 50.",
    "The change is QR 12.50."
   ],
-  "answer": "QR 12.50"
+  "answer": "QR 12.50",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[1, "QR 12", "b"], [1, "QR 12", "b"], [1, "QR 12", "b"]], "top": "QR 36"}, {"parts": [[1, "50 dh", "g"], [1, "50 dh", "g"], [1, "50 dh", "g"]], "top": "150 dh"}], "fit": true}, [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "g"], [50, "50 dh", "b"]], "top": "150 dh"}, {"parts": [[100, "QR 1", "y"], [50, "50 dh", "b"]]}]}, {"k": "eq", "rows": ["QR 36 + QR 1 + 50 dh = QR 37.50"]}], {"k": "open", "stops": ["QR 37.50", "QR 38", "QR 50"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["QR 37.50", "QR 38", "QR 50"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 12"]]}, {"k": "open", "stops": ["QR 37.50", "QR 38", "QR 50"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 12"], [0, 2, "QR 12.50", "b"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["c50", "c50", "c50"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "c50"], {}], ["t", "100 dh → QR 1", "g", 30]]}, {"k": "open", "stops": ["QR 37.50", "QR 50"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50"], {}], ["t", "QR 37.50 → QR 38", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "n10", "n1", "n1"], {}], ["t", "QR 37.50 → QR 50", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "n10", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-3": {
   "goal": "We find: QR 50 ÷ 4 = ?",
@@ -245,7 +253,10 @@
    "Exchange QR 2 for 200 dh.",
    "QR 12.50 each."
   ],
-  "answer": "QR 12.50"
+  "answer": "QR 12.50",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[52, "QR 50", "b"]]}, {"parts": [[12, "QR 12", "r"], [12, "QR 12", "r"], [12, "QR 12", "r"], [12, "QR 12", "r"], [4, "QR 2", "y"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "y"], [1, "QR 1", "y"]], "top": "QR 2"}, {"parts": [[1, "100 dh", "g"], [1, "100 dh", "g"]], "under": [[0, 1, "200 dh"]]}]}, {"k": "bar", "rows": [{"parts": [[50, "50 dh", "g"], [50, "50 dh", "g"], [50, "50 dh", "g"], [50, "50 dh", "g"]], "top": "200 dh"}]}, {"k": "bar", "rows": [{"parts": [[1, "QR 12.50", "r"], [1, "QR 12.50", "r"], [1, "QR 12.50", "r"], [1, "QR 12.50", "r"]], "top": "QR 50"}]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[52, "QR 50", "b"]]}, {"parts": [[12, "?", "r"], [12, "?", "r"], [12, "?", "r"], [12, "?", "r"], [4, "QR 2", "y"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "y"], [1, "QR 1", "y"]], "top": "QR 2"}, {"parts": [[1, "100 dh", "g"], [1, "100 dh", "g"]], "under": [[0, 1, "200 dh"]]}]}, {"k": "bar", "rows": [{"parts": [[50, "?", "g"], [50, "?", "g"], [50, "?", "g"], [50, "?", "g"]], "top": "200 dh"}]}],
+  "makePics": [-1, [{"k": "gk", "p": [["mon", ["n50"], {}]]}, {"k": "tab", "head": ["Pile 1", "Pile 2", "Pile 3", "Pile 4"], "rows": [["", "", "", ""]]}], {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, [{"k": "tab", "head": ["Pile 1", "Pile 2", "Pile 3", "Pile 4"], "rows": [["10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1"]]}, {"k": "gk", "p": [["mon", ["n1", "n1"], {}], ["t", "left over", "k", 26]]}], {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10"], {}]]}, {"k": "tab", "head": ["Pile 1", "Pile 2", "Pile 3", "Pile 4"], "rows": [["10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1"], ["5 coins", "5 coins", "5 coins", "5 coins"]]}, {"k": "gk", "p": [["mon", ["n10", "n1", "n1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-0": {
   "goal": "We find: 3 × QR 7.50 = ?",
@@ -263,6 +274,299 @@
    "QR 22.50."
   ],
   "answer": "QR 22.50",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 ticket", "7", "50"], ["3 tickets", "21", "?"]], "first": true, "hc": [1]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 ticket", "7", "50"], ["3 tickets", "21", "150"]], "first": true, "hc": [2]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["150 dh = QR 1 and 50 dh", "QR 21 + QR 1 = ?"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "QR 22.50"}]}, {"k": "gk", "p": [["eq", "3 × QR 7.50 = {b:QR 22.50}", 36]]}]]
+ },
+ "wedo-2": {
+  "goal": "We decide: which choice is the volume of the box.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 5, 4 and 3.",
+   "1 layer is 5 by 4: 5 × 4 = 20 cubes.",
+   "There are 3 layers. Multiply: 20 × 3.",
+   "Find your answer in the list.",
+   "So 20 × 3 = 60. Circle b) 60 cm³."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "say": [
+   "1 layer is 5 by 4.",
+   "Times 3 layers.",
+   "Circle b) 60 cm³."
+  ],
+  "answer": "b) 60 cm³ (5 × 4 × 3 = 60).",
+  "keep": [{"k": "eq", "rows": ["5 cm long", "4 cm wide", "3 cm tall"], "size": 32}, {"k": "story", "nums": ["5", "4", "3"], "q": "What is the volume of the box?"}, [{"k": "box", "l": 5, "w": 4, "h": 1, "labs": ["5 cm", "4 cm"], "cubes": true}, {"k": "eq", "rows": ["5 × 4 = 20"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = ?"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "cards", "items": ["a) 12 cm³", "b) 60 cm³", "c) 47 cm³", "d) 20 cm³"], "w": 2}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = 60"]}, {"k": "cards", "items": ["a) 12 cm³", "b) 60 cm³", "c) 47 cm³", "d) 20 cm³"], "w": 2, "now": [1]}]],
+  "seePics": [{"k": "eq", "rows": ["5 cm long", "4 cm wide", "3 cm tall"], "size": 32}, {"k": "story", "nums": ["5", "4", "3"], "q": "What is the volume of the box?"}, -1, -1, [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "cards", "items": ["a) 12 cm³", "b) 60 cm³", "c) 47 cm³", "d) 20 cm³"], "w": 2}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "eq", "rows": ["5 × 4 × 3 = ?"]}, {"k": "cards", "items": ["a) 12 cm³", "b) 60 cm³", "c) 47 cm³", "d) 20 cm³"], "w": 2}]]
+ },
+ "ido-2": {
+  "goal": "We find: how many cups can be filled.",
+  "steps": [
+   "Make the units the same: 2 liters = 2,000 ml.",
+   "1 cup is 250 ml.",
+   "4 cups fill 1 liter: 4 × 250 = 1,000.",
+   "So 2,000 ÷ 250 = 8. 8 cups can be filled."
+  ],
+  "why": "We can divide only when both amounts have the same unit.",
+  "say": [
+   "2 liters is 2,000 milliliters.",
+   "How many 250s in 2,000?"
+  ],
+  "answer": "8 cups can be filled.",
+  "pic": {
+   "fp": "fmrgtg",
+   "make": [
+    ["Fill a jug to 2 liters. 2 liters = 2,000 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 2000, "unit": "ml"}]}],
+    ["Pour 1 cup of 250 ml. The water goes down 1 mark, to 1,750 ml.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1750, "unit": "ml"}]}],
+    ["Pour 3 more cups. 4 cups take 1,000 ml. Half of the water is left.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 1000, "unit": "ml"}]}],
+    ["Keep pouring until the jug is empty. Count all the cups.", {"k": "jug", "jugs": [{"max": 2000, "step": 250, "lab": 500, "lev": 0, "unit": "ml"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2 liters and 250 ml.", {"k": "story", "nums": ["2 liters", "250 ml"], "q": "How many cups can be filled?"}],
+    ["The units are different. Change liters to milliliters: 2 liters = 2,000 ml.", {"k": "bar", "rows": [{"top": "2,000 ml", "n": [2, 1000, "1 liter", "o"]}]}],
+    ["1 cup is 250 ml. 4 cups make 1 liter: 4 × 250 = 1,000.", {"k": "bar", "rows": [{"top": "2,000 ml", "parts": [[250, "250", "o"], [250, "250", "o"], [250, "250", "o"], [250, "250", "o"], [1000, "1 liter", "w"]], "under": [[0, 3, "1 liter"]]}]}],
+    ["Cut the other liter the same way.", {"k": "bar", "rows": [{"top": "2,000 ml", "n": [8, 250, "250", "o"], "under": [[0, 3, "1 liter"], [4, 7, "1 liter"]]}]}],
+    ["So count the cups. Write 2,000 ÷ 250.", [{"k": "bar", "rows": [{"top": "2,000 ml", "n": [8, 250, "250", "o"]}]}, {"k": "eq", "rows": ["2,000 ÷ 250 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many students do not walk.",
+  "steps": [
+   "1/5 of 30: 30 ÷ 5 = 6.",
+   "2/5 walk: 2 × 6 = 12.",
+   "Take the students who walk away from all the students.",
+   "So 30 − 12 = 18. 18 students do not walk."
+  ],
+  "why": "5 fifths make the whole class. 2 fifths walk and 3 fifths do not.",
+  "say": [
+   "1 fifth of 30 is 6.",
+   "12 students walk.",
+   "The rest do not walk."
+  ],
+  "answer": "18 students do not walk.",
+  "pic": {
+   "fp": "bxx9jw",
+   "make": [
+    ["Take 30 counters. 1 counter is 1 student.", {"k": "arr", "r": 3, "c": 10}],
+    ["Share them into 5 equal groups. Each group has 6.", {"k": "grp", "n": 5, "each": 6, "names": "1/5"}],
+    ["2 groups walk. That is 12 students.", {"+": 1, "ring": [0, 1], "names": ["walk", "walk", "", "", ""]}],
+    ["The other groups do not walk. Count them.", {"+": 1, "ring": [2, 3, 4], "names": ["walk", "walk", "not walk", "not walk", "not walk"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 30 students, 2/5 and \"do not walk\".", {"k": "story", "nums": ["30 students", "2/5", "do not walk"], "q": "How many do not walk?"}],
+    ["Draw a bar for 30 students. Cut it into 5 equal parts.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "", "w"]}]}],
+    ["30 ÷ 5 = 6. Write 6 in each part.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "6", "w"]}]}],
+    ["2 parts walk: 2 × 6 = 12.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "6", "o"], "shade": 2, "under": [[0, 1, "12 walk"]]}]}],
+    ["So find the parts that do not walk. Write how many students.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "6", "o"], "shade": 2, "under": [[0, 1, "12 walk"], [2, 4, "?"]]}]}]
+   ]
+  },
+  "fill": ["18"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is half of 30 more than 2/5 of 30?",
+  "steps": [
+   "Half of 30: 30 ÷ 2 = 15.",
+   "1/5 of 30: 30 ÷ 5 = 6.",
+   "2/5 of 30: 2 × 6 = 12.",
+   "So 15 is more than 12. Circle True."
+  ],
+  "why": "Both are parts of the same 30, and we compare the amounts.",
+  "say": [
+   "Half of 30 is 15.",
+   "2 fifths of 30 is 12.",
+   "15 is more than 12."
+  ],
+  "answer": "True. Half of 30 is 15, and 2/5 of 30 is 12.",
+  "pic": {
+   "fp": "zazju5",
+   "make": [
+    ["Take 30 counters. Share them into 2 equal groups. Half is 15.", {"k": "grp", "n": 2, "each": 15, "names": "1/2", "ring": [0]}],
+    ["Now share the 30 counters into 5 equal groups of 6. 2 groups are 2/5.", {"k": "grp", "n": 5, "each": 6, "names": "1/5", "ring": [0, 1]}],
+    ["Put the 2 amounts in rows. Which row is longer?", {"k": "bar", "rows": [{"lab": "1/2", "n": [15, 1, "", "o"]}, {"lab": "2/5", "n": [12, 1, "", "g"]}]}]
+   ],
+   "see": [
+    ["Draw a bar for 30. Cut it in half. Shade 1 half: 15.", {"k": "bar", "rows": [{"lab": "1/2", "n": [2, 15, "15", "o"], "shade": 1, "top": "30"}]}],
+    ["Draw the same bar again. Cut it into 5 equal parts of 6.", {"k": "bar", "rows": [{"lab": "1/2", "n": [2, 15, "15", "o"], "shade": 1, "top": "30"}, {"lab": "2/5", "n": [5, 6, "6", "g"], "shade": 0}]}],
+    ["Shade 2 parts for 2/5. 2 × 6 = 12.", {"k": "bar", "rows": [{"lab": "1/2", "n": [2, 15, "15", "o"], "shade": 1, "top": "30"}, {"lab": "2/5", "n": [5, 6, "6", "g"], "shade": 2, "under": [[0, 1, "12"]]}]}],
+    ["So look at the shaded parts. Circle True or False.", {"k": "bar", "rows": [{"lab": "1/2", "n": [2, 15, "15", "o"], "shade": 1, "top": "30"}, {"lab": "2/5", "n": [5, 6, "6", "g"], "shade": 2, "under": [[0, 1, "12"]]}]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how long each piece is in cm.",
+  "steps": [
+   "Change meters to centimeters: 3 m = 300 cm.",
+   "The rope has 6 equal pieces.",
+   "Divide the length by 6.",
+   "So 300 ÷ 6 = 50. Each piece is 50 cm long."
+  ],
+  "why": "6 equal pieces share the 300 cm.",
+  "say": [
+   "1 meter is 100 centimeters.",
+   "3 meters is 300 centimeters."
+  ],
+  "answer": "Each piece is 50 cm long.",
+  "pic": {
+   "fp": "kggcnm",
+   "make": [
+    ["Lay 3 meter sticks end to end. Each one is 100 cm.", {"k": "bar", "rows": [{"n": [3, 100, "100 cm", "y"]}]}],
+    ["Cut a string as long as the 3 sticks. It is 300 cm.", {"k": "bar", "rows": [{"n": [3, 100, "100 cm", "y"]}, {"parts": [[300, "string: 300 cm", "o"]]}]}],
+    ["Fold and cut the string into 6 equal pieces. Measure 1 piece.", {"k": "bar", "rows": [{"n": [3, 100, "100 cm", "y"]}, {"n": [6, 50, ["?", "", "", "", "", ""], "o"]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3 m, 6 equal pieces and cm.", {"k": "story", "nums": ["3 m", "6 equal pieces", "cm"], "q": "How long is each piece in cm?"}],
+    ["The answer must be in cm. Change the unit: 3 m = 300 cm.", {"k": "bar", "rows": [{"top": "3 m = 300 cm", "n": [3, 100, "100 cm", "o"]}]}],
+    ["Cut the rope into 6 equal pieces.", {"k": "bar", "rows": [{"top": "300 cm", "n": [6, 50, "", "o"]}]}],
+    ["So divide 300 into the 6 pieces. Write how long 1 piece is.", [{"k": "bar", "rows": [{"top": "300 cm", "n": [6, 50, ["?", "", "", "", "", ""], "o"]}]}, {"k": "eq", "rows": ["300 ÷ 6 = ? cm"]}]]
+   ]
+  },
+  "fill": ["50", "50"]
+ },
+ "youdo-5": {
+  "goal": "We find: how many juices the shop sells in 2 weeks.",
+  "steps": [
+   "Change weeks to days: 2 × 7 = 14 days.",
+   "10 days: 125 × 10 = 1,250.",
+   "4 days: 125 × 4 = 500.",
+   "So 1,250 + 500 = 1,750. The shop sells 1,750 juices."
+  ],
+  "why": "The shop sells 125 juices on every one of the 14 days.",
+  "say": [
+   "2 weeks is 14 days.",
+   "125 juices for each day."
+  ],
+  "answer": "The shop sells 1,750 juices in 2 weeks.",
+  "pic": {
+   "fp": "3354q5",
+   "make": [
+    ["Count the days in 2 weeks on a calendar: 7 + 7 = 14 days.", {"k": "tab", "first": true, "head": ["week", "S", "M", "T", "W", "T", "F", "S"], "rows": [["1", "1", "2", "3", "4", "5", "6", "7"], ["2", "8", "9", "10", "11", "12", "13", "14"]]}],
+    ["Make 125 with counters. That is 1 day.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 1, "T": 2, "O": 5}]}],
+    ["10 days is 10 times as much. Make 1,250.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2, "T": 5}]}],
+    ["4 more days are 4 × 125 = 500. Put 500 under it. Count all the counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 2, "T": 5}, {"H": 5}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 125 juices each day and 2 weeks.", {"k": "story", "nums": ["125 each day", "2 weeks"], "q": "How many juices does it sell in 2 weeks?"}],
+    ["Change weeks to days. 2 × 7 = 14 days.", {"k": "bar", "rows": [{"top": "14 days", "n": [2, 7, "7 days", "o"]}]}],
+    ["125 for each of 14 days is 125 × 14. Split 125 and 14.", {"k": "area", "w": [100, 20, 5], "h": [10, 4], "cells": [["", "", ""], ["", "", ""]]}],
+    ["10 days: 1,000 + 200 + 50 = 1,250.", {"+": 1, "cells": [["1,000", "200", "50"], ["", "", ""]], "hi": [[0, 0], [0, 1], [0, 2]]}],
+    ["4 days: 400 + 80 + 20 = 500.", {"+": 1, "cells": [["1,000", "200", "50"], ["400", "80", "20"]], "hi": [[1, 0], [1, 1], [1, 2]]}],
+    ["So add 10 days and 4 days. Write how many juices.", [{"k": "area", "w": [100, 20, 5], "h": [10, 4], "cells": [["1,000", "200", "50"], ["400", "80", "20"]]}, {"k": "eq", "rows": ["1,250 + 500 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many Grade 5 students play football.",
+  "steps": [
+   "1/4 are in Grade 5: 240 ÷ 4 = 60.",
+   "1/3 of the 60 play football.",
+   "Divide 60 into 3 equal parts.",
+   "So 60 ÷ 3 = 20. 20 students play football."
+  ],
+  "why": "The second fraction is a part of Grade 5, not of the whole school.",
+  "say": [
+   "First find Grade 5: 60.",
+   "Then find 1 third of 60."
+  ],
+  "answer": "20 students play football.",
+  "pic": {
+   "fp": "yabzjz",
+   "make": [
+    ["Take 24 cubes. 1 cube is 10 students. That is 240 students.", {"k": "arr", "r": 2, "c": 12, "as": "cube"}],
+    ["Share the cubes into 4 equal groups. 1 group is Grade 5: 6 tens = 60.", {"k": "grp", "n": 4, "each": 6, "as": "cube", "names": ["Grade 5", "", "", ""], "ring": [0]}],
+    ["Take only the Grade 5 group. Share its 6 cubes into 3 equal groups.", {"k": "grp", "n": 3, "each": 2, "as": "cube", "names": "1/3"}],
+    ["1 group plays football. Each cube is 10 students. Count the students.", {"+": 1, "ring": [0], "names": ["football", "1/3", "1/3"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 240, 1/4 and 1/3 of Grade 5.", {"k": "story", "nums": ["240 students", "1/4 in Grade 5", "1/3 of Grade 5"], "q": "How many play football?"}],
+    ["Draw a bar for 240. Cut it into 4 equal parts. 1 part is Grade 5.", {"k": "bar", "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "", "o"], "shade": 1}]}],
+    ["240 ÷ 4 = 60. Grade 5 has 60 students.", {"k": "bar", "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}]}],
+    ["Draw a new bar for the 60 in Grade 5. Cut it into 3 equal parts.", {"k": "bar", "fit": true, "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}, {"lab": "Grade 5", "top": "60 students", "n": [3, 20, "", "g"], "shade": 0}]}],
+    ["So shade 1 part for football. Write 60 ÷ 3.", {"k": "bar", "fit": true, "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}, {"lab": "Grade 5", "top": "60 students", "n": [3, 20, ["?", "", ""], "g"], "shade": 1}]}]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "ido-1": {
+  "goal": "We find: the area and the perimeter of the garden.",
+  "steps": [
+   "Area is length × width: 8 × 5 = 40.",
+   "Perimeter is all 4 sides. 2 sides: 8 + 5 = 13.",
+   "The other 2 sides are 13 m too.",
+   "So 13 + 13 = 26. The area is 40 m² and the perimeter is 26 m."
+  ],
+  "why": "Area is the space inside. Perimeter is the distance around.",
+  "say": [
+   "Area is inside.",
+   "Perimeter is around.",
+   "Write the units."
+  ],
+  "answer": "Area = 40 m². Perimeter = 26 m.",
+  "pic": {
+   "fp": "1c62vfe",
+   "make": [
+    ["Put 8 square tiles in a row. Each tile is 1 m². How many rows make 5 m?", {"k": "arr", "r": 5, "c": 8, "as": "sq", "on": 8, "top": "8 m", "side": "5 m"}],
+    ["5 rows make 5 m. Put down 5 rows of 8. The tiles cover the inside: this is the area.", {"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}],
+    ["Now put string around the outside. Use 2 long pieces and 2 short pieces. This is the perimeter.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [0, 1, 2, 3], "grid": true}]}]
+   ],
+   "see": [
+    ["Look at the garden. It is 8 m long and 5 m wide.", {"k": "own", "marks": []}],
+    ["Area is the space inside. 1 row has 8 squares. How many rows are there?", [{"k": "own", "marks": [], "h": 150}, {"k": "arr", "r": 5, "c": 8, "as": "sq", "on": 8, "top": "8 m", "side": "5 m"}]],
+    ["There are 5 rows of 8 squares. Area = 8 × 5 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}]],
+    ["Perimeter is the distance around. Start with the 2 red sides. 8 + 5 = ?", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [0, 1]}]}],
+    ["8 + 5 = 13. The other 2 sides are 8 m and 5 m too.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [2, 3]}]}],
+    ["So write the area in m² and the perimeter in m.", [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["Area = 8 × 5 = ? m²", "Perimeter = 13 + 13 = ? m"], "size": 32}]]
+   ]
+  },
+  "fill": ["40", "26"]
+ },
+ "youdo-8": {
+  "goal": "We find: how much Noor pays.",
+  "steps": [
+   "Read the story two times.",
+   "2 notebooks: 2 × QR 6.25 = QR 12.50.",
+   "Then add the bag: QR 34.",
+   "So 12.50 + 34 = 46.50. Noor pays QR 46.50."
+  ],
+  "why": "Noor buys 3 things. First we find the cost of the notebooks. Then we add the bag.",
+  "say": [
+   "2 notebooks cost QR 12.50.",
+   "Then add the bag.",
+   "Noor pays QR 46.50."
+  ],
+  "answer": "Noor pays QR 46.50.",
+  "pic": {"make": [["Make QR 6.25 with play money. This is 1 notebook.", {"k": "gk", "p": [["mon", ["n5", "n1", "c25"], {}], ["t", "QR 6.25", "b", 30]]}], ["Make QR 6.25 again. 2 notebooks cost QR 12.50.", {"k": "gk", "p": [["mon", ["n5", "n1", "c25", "n5", "n1", "c25"], {}], ["t", "2 × QR 6.25 = QR 12.50", "b", 30]]}], ["Put QR 34 for the bag next to it. Count all the money.", {"k": "gk", "p": [["mon", ["n10", "n1", "n1", "c50"], {}], ["mon", ["n10", "n10", "n10", "n1", "n1", "n1", "n1"], {}], ["t", "QR 12.50 + QR 34 = ?", "r", 30]]}]], "see": [["Read the story two times. Circle 2 notebooks, QR 6.25 and QR 34.", {"k": "story", "nums": ["2 notebooks", "QR 6.25", "QR 34"], "q": "How much does Noor pay?"}], ["Draw a bar with 3 parts: 2 notebooks and 1 bag. The whole is ?.", {"k": "bar", "rows": [{"parts": [[10, "6.25", "o"], [10, "6.25", "o"], [34, "34", "g"]], "top": "QR ?", "under": [[0, 1, "notebooks"], [2, 2, "bag"]]}]}], ["2 notebooks: 2 × 6.25 = 12.50.", [{"k": "bar", "rows": [{"parts": [[10, "6.25", "o"], [10, "6.25", "o"], [34, "34", "g"]], "top": "QR ?", "under": [[0, 1, "12.50"], [2, 2, "bag"]]}]}, {"k": "eq", "rows": ["2 × 6.25 = 12.50"]}]], ["So add the bag. Line up the decimal points. Write how much Noor pays.", [{"k": "bar", "rows": [{"parts": [[20, "12.50", "o"], [34, "34", "g"]], "top": "QR ?", "under": [[0, 0, "notebooks"], [1, 1, "bag"]]}]}, {"k": "col", "op": "+", "rows": ["12.50", "34.00"], "ans": "?"}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the area of the grass in m².",
+  "steps": [
+   "Area of the garden: 12 × 7 = 84 m².",
+   "1/4 of 84: 84 ÷ 4 = 21.",
+   "3/4 is 3 of these parts.",
+   "So 3 × 21 = 63. The grass is 63 m²."
+  ],
+  "why": "The grass is 3 of the 4 equal parts of the garden.",
+  "say": [
+   "The garden is 84 square meters.",
+   "1 fourth is 21.",
+   "3 fourths is 63."
+  ],
+  "answer": "The grass is 63 m².",
+  "pic": {"make": [["Make the garden with square tiles: 7 rows of 12. 1 tile is 1 m².", {"k": "arr", "r": 7, "c": 12, "as": "sq"}], ["Share the garden into 4 equal parts. Each part has 3 columns of 7. That is 21 tiles.", {"k": "arr", "r": 7, "c": 12, "as": "sq", "cuts": [3, 6, 9]}], ["The grass is 3 of the 4 parts. Count the tiles in 3 parts.", {"k": "bar", "rows": [{"n": [4, 21, "21", "g"], "shade": 3, "under": [[0, 2, "grass"]]}]}]], "see": [["Read the story two times. Circle 12 m, 7 m and 3/4.", {"k": "story", "nums": ["12 m long", "7 m wide", "3/4 is grass"], "q": "Find the area of the grass."}], ["The area of the garden is 12 × 7 = 84 m².", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["12 × 7 = 84"]}]], ["Draw a bar for 84. Cut it into 4 equal parts. 84 ÷ 4 = 21.", {"k": "bar", "rows": [{"top": "84 m²", "n": [4, 21, "21", "w"]}]}], ["So the grass is 3 parts. Write 3 × 21.", [{"k": "bar", "rows": [{"top": "84 m²", "n": [4, 21, "21", "g"], "shade": 3, "under": [[0, 2, "? m²"]]}]}, {"k": "eq", "rows": ["3 × 21 = ?"]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: how many grams of rice are left.",
+  "steps": [
+   "Make the units the same: 5 kg = 5,000 g.",
+   "Find the rice used: 6 × 450 = 2,700 g.",
+   "Take the rice used away from 5,000 g.",
+   "So 5,000 − 2,700 = 2,300. 2,300 g of rice are left."
+  ],
+  "why": "The cook uses 450 g on every one of the 6 days. We take all of it away from 5,000 g.",
+  "say": [
+   "5 kilograms is 5,000 grams.",
+   "6 days use 2,700 grams.",
+   "2,300 grams are left."
+  ],
+  "answer": "2,300 g of rice are left.",
+  "pic": {"make": [["Make 5 kg with counters: 5 thousands. 5 kg = 5,000 g.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}]}], ["Exchange 1 thousand for 10 hundreds. Now you can take hundreds away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 10}]}], ["6 days use 2,700 g. Take away 2 thousands and 7 hundreds. Count what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3}]}]], "see": [["Read the story two times. Circle 5 kg, 450 g and 6 days.", {"k": "story", "nums": ["5 kg", "450 g each day", "6 days"], "q": "How many grams of rice are left?"}], ["The units are different. Change kg to g: 5 kg = 5,000 g.", {"k": "bar", "rows": [{"top": "5,000 g", "n": [5, 1000, "1 kg", "w"]}]}], ["Find the rice used in 6 days: 6 × 450 = 2,700 g.", [{"k": "bar", "rows": [{"top": "2,700 g", "n": [6, 450, "450", "o"]}]}, {"k": "eq", "rows": ["6 × 450 = 2,700"]}]], ["So take 2,700 away from 5,000. Write how many grams are left.", [{"k": "bar", "rows": [{"top": "5,000 g", "parts": [[2700, "2,700 used", "o"], [2300, "?", "g"]]}]}, {"k": "eq", "rows": ["5,000 − 2,700 = ?"]}]]]}
  }
 }

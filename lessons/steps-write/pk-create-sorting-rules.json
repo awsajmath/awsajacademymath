@@ -1,0 +1,467 @@
+{
+ "warm-0": {
+  "goal": "We find: the blue car.",
+  "steps": [
+   "Look at the 3 cars.",
+   "Say each color. Which car is blue?",
+   "So the car on the left is blue. Circle it."
+  ],
+  "why": "We look only at the color.",
+  "say": [
+   "Blue, red, green.",
+   "This car is blue."
+  ],
+  "answer": "The car on the left is blue.",
+  "pic": {
+   "fp": "xv0d85",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 534, 122]},
+    {"k": "own", "crop": [-6, -6, 534, 122], "marks": [["path", "M72 24h64a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["path", "M253.5 24h64a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["path", "M434.5 24h64a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 534, 122], "marks": [["path", "M61 -2h86a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-86a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 2 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2.",
+   "2 dots."
+  ],
+  "answer": "There are 2 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 146, 146]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 36], ["t", 105.4, 105.4, "?", "k", 36]]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 36], ["t", 105.4, 105.4, "2", "b", 44]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the one that is the same.",
+  "steps": [
+   "Look at the top. It is a teddy.",
+   "Which one below is the same?",
+   "So the teddy is the same. Circle it."
+  ],
+  "why": "The same means it looks just like it.",
+  "say": [
+   "Look at the top one.",
+   "This teddy is the same."
+  ],
+  "answer": "The teddy on the right is the same.",
+  "pic": {
+   "fp": "zsw7bq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 510, 268], "marks": [["path", "M201 -4h96a18 18 0 0 1 18 18v96a18 18 0 0 1 -18 18h-96a18 18 0 0 1 -18 -18v-96a18 18 0 0 1 18 -18Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 510, 268], "marks": [["path", "M59.3 148h80a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "y"], ["path", "M232.6 148h80a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "y"], ["path", "M405.8 148h80a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 510, 268], "marks": [["path", "M405.8 148h80a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger. Count. How many?",
+   "So 4 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 fingers."
+  ],
+  "answer": "There are 4 fingers up.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -26, 137, 172]},
+    {"k": "own", "crop": [-14, -26, 137, 172], "marks": [["t", 21, 14, "1", "k", 30], ["t", 40, -1, "2", "k", 30], ["t", 62, -7, "3", "k", 30], ["t", 86, 1, "?", "k", 30]]},
+    {"k": "own", "crop": [-14, -26, 137, 172], "marks": [["t", 21, 14, "1", "k", 30], ["t", 40, -1, "2", "k", 30], ["t", 62, -7, "3", "k", 30], ["t", 86, 1, "4", "b", 38]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: what is the same about the buttons.",
+  "steps": [
+   "Look at the 3 buttons.",
+   "Touch each button. What color is it?",
+   "So the buttons are all red."
+  ],
+  "why": "The shapes are different, but the color is the same.",
+  "say": [
+   "Red, red, red.",
+   "They are all red."
+  ],
+  "answer": "They are all red.",
+  "pic": {
+   "fp": "1yy5rcu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 346, 140]},
+    {"k": "own", "crop": [-4, -4, 346, 140], "marks": [["t", 49, 112, "?", "k", 32], ["t", 169, 112, "?", "k", 32], ["t", 289, 112, "?", "k", 32]]},
+    {"k": "own", "crop": [-4, -4, 346, 140], "marks": [["t", 49, 112, "red", "b", 32], ["t", 169, 112, "red", "b", 32], ["t", 289, 112, "red", "b", 32]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: a new way to sort the buttons.",
+  "steps": [
+   "Look at the 4 buttons.",
+   "Put big with big, small with small.",
+   "Mix them up. Now look at the color.",
+   "So here is 1 more way: by color."
+  ],
+  "why": "We can sort the same things in more than 1 way.",
+  "say": [
+   "First we sort by size.",
+   "Now we sort by color."
+  ],
+  "answer": "We can sort by size. We can also sort by color.",
+  "pic": {
+   "fp": "1mlywcu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 410, 112]},
+    {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["oval", 10, 3008, 290, 150, "p"], ["oval", 324, 3008, 290, 150, "p"], ["paint", "M49 3082a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z", "r", 1], ["paint", "M76.6 3070.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M99.6 3070.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M76.6 3093.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M99.6 3093.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M164 3082a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z", "b", 1], ["paint", "M191.6 3070.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M214.6 3070.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M191.6 3093.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M214.6 3093.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M385 3082a27 27 0 1 0 54 0a27 27 0 1 0 -54 0Z", "b", 1], ["paint", "M401.2 3082a4.05 4.05 0 1 0 8.1 0a4.05 4.05 0 1 0 -8.1 0Z", "w", 1], ["paint", "M414.7 3082a4.05 4.05 0 1 0 8.1 0a4.05 4.05 0 1 0 -8.1 0Z", "w", 1], ["paint", "M500 3082a27 27 0 1 0 54 0a27 27 0 1 0 -54 0Z", "r", 1], ["paint", "M516.2 3082a4.05 4.05 0 1 0 8.1 0a4.05 4.05 0 1 0 -8.1 0Z", "w", 1], ["paint", "M529.7 3082a4.05 4.05 0 1 0 8.1 0a4.05 4.05 0 1 0 -8.1 0Z", "w", 1], ["t", 155, 3180, "big", "k", 30], ["t", 469, 3180, "small", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 410, 112], "marks": [["oval", 8, 8, 88, 88], ["oval", 342, 44, 56, 56]]},
+    {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["oval", 10, 3008, 290, 150, "p"], ["oval", 324, 3008, 290, 150, "p"], ["paint", "M49 3082a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z", "r", 1], ["paint", "M76.6 3070.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M99.6 3070.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M76.6 3093.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M99.6 3093.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M183 3082a27 27 0 1 0 54 0a27 27 0 1 0 -54 0Z", "r", 1], ["paint", "M199.2 3082a4.05 4.05 0 1 0 8.1 0a4.05 4.05 0 1 0 -8.1 0Z", "w", 1], ["paint", "M212.7 3082a4.05 4.05 0 1 0 8.1 0a4.05 4.05 0 1 0 -8.1 0Z", "w", 1], ["paint", "M385 3082a27 27 0 1 0 54 0a27 27 0 1 0 -54 0Z", "b", 1], ["paint", "M401.2 3082a4.05 4.05 0 1 0 8.1 0a4.05 4.05 0 1 0 -8.1 0Z", "w", 1], ["paint", "M414.7 3082a4.05 4.05 0 1 0 8.1 0a4.05 4.05 0 1 0 -8.1 0Z", "w", 1], ["paint", "M481 3082a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z", "b", 1], ["paint", "M508.6 3070.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M531.6 3070.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M508.6 3093.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["paint", "M531.6 3093.5a6.8999999999999995 6.8999999999999995 0 1 0 13.799999999999999 0a6.8999999999999995 6.8999999999999995 0 1 0 -13.799999999999999 0Z", "w", 1], ["t", 155, 3180, "red", "k", 30], ["t", 469, 3180, "blue", "k", 30]]}
+   ]
+  },
+  "note": "Other answers are right too, for example by the number of holes (4 holes and 2 holes)."
+ },
+ "ido-0": {
+  "goal": "We find: the rule for this set.",
+  "steps": [
+   "Look at all the buttons in the set.",
+   "The shapes are different. What is the same?",
+   "So the rule is: all the buttons are red."
+  ],
+  "why": "The rule must be true for every button.",
+  "say": [
+   "Red, red, red, red.",
+   "My rule is: all red."
+  ],
+  "answer": "My rule is: all the buttons are red.",
+  "pic": {
+   "fp": "1qkq9u4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 352, 202]},
+    {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["t", 60, 144, "?", "k", 32], ["t", 135, 144, "?", "k", 32], ["t", 213, 144, "?", "k", 32], ["t", 288, 144, "?", "k", 32]]},
+    {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["t", 60, 144, "red", "b", 32], ["t", 135, 144, "red", "b", 32], ["t", 213, 144, "red", "b", 32], ["t", 288, 144, "red", "b", 32]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the rule for this set.",
+  "steps": [
+   "Look at all the buttons in the set.",
+   "Count the holes in each button. How many?",
+   "So the rule is: all have 2 holes."
+  ],
+  "why": "The colors are different, but each button has 2 holes.",
+  "say": [
+   "1, 2. Two holes.",
+   "My rule is: all have 2 holes."
+  ],
+  "answer": "My rule is: all the buttons have 2 holes.",
+  "pic": {
+   "fp": "1qkq9u4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 352, 202]},
+    {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["oval", 31, 88, 34, 22], ["oval", 115, 88, 34, 22], ["oval", 199, 86, 34, 22], ["oval", 283, 88, 34, 22], ["t", 60, 144, "?", "k", 32], ["t", 135, 144, "?", "k", 32], ["t", 213, 144, "?", "k", 32], ["t", 288, 144, "?", "k", 32]]},
+    {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["t", 60, 144, "2", "b", 38], ["t", 135, 144, "2", "b", 38], ["t", 213, 144, "2", "b", 38], ["t", 288, 144, "2", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the rule for this set.",
+  "steps": [
+   "Look at the 4 buttons in the set.",
+   "The blue button is out. Why?",
+   "So the rule is: all the buttons are yellow."
+  ],
+  "why": "The blue button does not fit the rule. It is not yellow.",
+  "say": [
+   "Yellow, yellow, yellow, yellow.",
+   "Blue is not yellow.",
+   "My rule is: all yellow."
+  ],
+  "answer": "My rule is: all the buttons are yellow. The blue button does not belong.",
+  "pic": {
+   "fp": "1qkq9u4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -4, 526, 196]},
+    {"k": "own", "crop": [-2, -4, 526, 196], "marks": [["oval", 411, 62, 64, 64], ["t", 163, 146, "?", "k", 40]]},
+    {"k": "own", "crop": [-2, -4, 526, 196], "marks": [["t", 163, 146, "yellow", "b", 40]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the rule for this set.",
+  "steps": [
+   "Look at all the buttons in the set.",
+   "Trace each button. What shape is it?",
+   "So the rule is: all the buttons are round."
+  ],
+  "why": "The colors are different, but each button is round.",
+  "say": [
+   "Trace around. No corners.",
+   "My rule is: all are round."
+  ],
+  "answer": "My rule is: all the buttons are round.",
+  "pic": {
+   "fp": "1qkq9u4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 352, 202]},
+    {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["oval", 16, 67, 64, 64], ["oval", 100, 67, 64, 64], ["oval", 184, 67, 64, 64], ["oval", 268, 67, 64, 64], ["t", 62, 144, "?", "k", 32], ["t", 136, 144, "?", "k", 32], ["t", 212, 144, "?", "k", 32], ["t", 286, 144, "?", "k", 32]]},
+    {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["t", 62, 144, "round", "b", 28], ["t", 136, 144, "round", "b", 28], ["t", 212, 144, "round", "b", 28], ["t", 286, 144, "round", "b", 28]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the one that does not belong.",
+  "steps": [
+   "Look at the 4 things. Say each name.",
+   "Is it a fruit? Touch each one.",
+   "So the car is not a fruit. Circle it."
+  ],
+  "why": "The other 3 are fruit. We can eat them.",
+  "say": [
+   "Fruit, fruit, fruit.",
+   "The car is not a fruit."
+  ],
+  "answer": "The car does not belong. It is not a fruit.",
+  "pic": {
+   "fp": "11kvv0t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 570, 176]},
+    {"k": "own", "crop": [-6, -6, 570, 176], "marks": [["t", 60, 144, "?", "k", 32], ["t", 206, 144, "?", "k", 32], ["t", 352, 144, "?", "k", 32], ["t", 498, 144, "?", "k", 32]]},
+    {"k": "own", "crop": [-6, -6, 570, 176], "marks": [["t", 60, 144, "fruit", "k", 30], ["t", 206, 144, "fruit", "k", 30], ["t", 352, 144, "fruit", "k", 30], ["path", "M449 -2h98a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the button that can go in the set.",
+  "steps": [
+   "Look at the set. All are square.",
+   "Look below. Which button is square?",
+   "So the square button can go in. Circle it."
+  ],
+  "why": "The rule is: all square. The color does not matter.",
+  "say": [
+   "The rule is: all square.",
+   "This button is square."
+  ],
+  "answer": "The square purple button can go in the set. My rule is: all square.",
+  "pic": {
+   "fp": "g2in7b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 336, 284], "marks": [["ring", 56, 49, 60, 60], ["ring", 134, 49, 60, 60], ["ring", 212, 49, 60, 60]]},
+    {"k": "own", "crop": [-4, -4, 336, 284], "marks": [["path", "M18 188h52a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"], ["path", "M140 190h48a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"], ["path", "M254 182h58a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 336, 284], "marks": [["path", "M139 189h50a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: a rule to sort the pens and pencils.",
+  "steps": [
+   "Look at the pens and the pencils.",
+   "Pick a rule: all pencils. Find them.",
+   "So here is 1 way: all pencils."
+  ],
+  "why": "Everything in the set must fit the rule.",
+  "say": [
+   "I pick a rule.",
+   "My rule is: all pencils."
+  ],
+  "answer": "My rule is: all pencils.",
+  "pic": {
+   "fp": "1r42ltr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 586, 110]},
+    {"k": "own", "crop": [-4, -6, 586, 110], "marks": [["path", "M41 -1h16a10 10 0 0 1 10 10v80a10 10 0 0 1 -10 10h-16a10 10 0 0 1 -10 -10v-80a10 10 0 0 1 10 -10Z", "y"], ["path", "M281 -1h16a10 10 0 0 1 10 10v80a10 10 0 0 1 -10 10h-16a10 10 0 0 1 -10 -10v-80a10 10 0 0 1 10 -10Z", "y"], ["path", "M521 -1h16a10 10 0 0 1 10 10v80a10 10 0 0 1 -10 10h-16a10 10 0 0 1 -10 -10v-80a10 10 0 0 1 10 -10Z", "y"]]},
+    [{"k": "own", "crop": [-4, -6, 586, 110]}, {"k": "own", "crop": [0, 3000, 624, 214], "marks": [["oval", 112, 3004, 400, 206, "b"], ["paint", "M208.5 3077.5h27.0v84.0h-27.0Z", "b", 1], ["paint", "M208.5 3077.5L222 3040L235.5 3077.5Z", "o"], ["line", 222, 3044.5, 222, 3047.5, "k"], ["paint", "M208.5 3161.5h27.0v13.5h-27.0Z", "r"], ["paint", "M298.5 3077.5h27.0v84.0h-27.0Z", "b", 1], ["paint", "M298.5 3077.5L312 3040L325.5 3077.5Z", "o"], ["line", 312, 3044.5, 312, 3047.5, "k"], ["paint", "M298.5 3161.5h27.0v13.5h-27.0Z", "r"], ["paint", "M388.5 3077.5h27.0v84.0h-27.0Z", "b", 1], ["paint", "M388.5 3077.5L402 3040L415.5 3077.5Z", "o"], ["line", 402, 3044.5, 402, 3047.5, "k"], ["paint", "M388.5 3161.5h27.0v13.5h-27.0Z", "r"]]}]
+   ]
+  },
+  "note": "Other answers are right too, for example: all pens, or all things we write with."
+ },
+ "youdo-0": {
+  "goal": "We find: the one that does not belong.",
+  "steps": [
+   "Look at the 4 pictures. Say each name.",
+   "Is it a duck? Touch each one.",
+   "So the ball is not a duck. Circle it."
+  ],
+  "why": "The other 3 are ducks.",
+  "say": [
+   "Duck, duck, duck.",
+   "The ball is not a duck."
+  ],
+  "answer": "The ball does not belong. It is not a duck.",
+  "pic": {
+   "fp": "t0j5e",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 274, 274]},
+    {"k": "own", "crop": [-6, -6, 274, 274], "marks": [["t", 23, 21, "?", "k", 28], ["t", 165, 21, "?", "k", 28], ["t", 23, 163, "?", "k", 28], ["t", 165, 163, "?", "k", 28]]},
+    {"k": "own", "crop": [-6, -6, 274, 274], "marks": [["t", 60, 105, "duck", "k", 26], ["t", 202, 105, "duck", "k", 26], ["t", 202, 248, "duck", "k", 26], ["path", "M12 140h96a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the one that does not belong.",
+  "steps": [
+   "Look at the 4 pictures. Say each name.",
+   "Is it a car? Touch each one.",
+   "So the apple is not a car. Circle it."
+  ],
+  "why": "The other 3 are cars.",
+  "say": [
+   "Car, car, car.",
+   "The apple is not a car."
+  ],
+  "answer": "The apple does not belong. It is not a car.",
+  "pic": {
+   "fp": "t0j5e",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 274, 274]},
+    {"k": "own", "crop": [-6, -6, 274, 274], "marks": [["t", 23, 21, "?", "k", 32], ["t", 165, 21, "?", "k", 32], ["t", 23, 163, "?", "k", 32], ["t", 165, 163, "?", "k", 32]]},
+    {"k": "own", "crop": [-6, -6, 274, 274], "marks": [["t", 60, 105, "car", "k", 26], ["t", 202, 105, "car", "k", 26], ["t", 202, 248, "car", "k", 26], ["path", "M12 140h96a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the button that does not belong.",
+  "steps": [
+   "Look at the 4 buttons.",
+   "Is it a star? Touch each one.",
+   "So the rule is: all stars. Circle the round button."
+  ],
+  "why": "The round button does not fit the rule. It is not a star.",
+  "say": [
+   "Star, star, star.",
+   "The round button is not.",
+   "My rule is: all stars."
+  ],
+  "answer": "The round blue button does not belong. My rule is: all the buttons are stars.",
+  "pic": {
+   "fp": "mzcl9l",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 540, 146]},
+    {"k": "own", "crop": [-6, -6, 540, 146], "marks": [["t", 54, 122, "?", "k", 32], ["t", 194, 122, "?", "k", 32], ["t", 334, 122, "?", "k", 32], ["t", 474, 122, "?", "k", 32]]},
+    {"k": "own", "crop": [-6, -6, 540, 146], "marks": [["t", 54, 122, "star", "k", 30], ["t", 194, 122, "star", "k", 30], ["t", 474, 122, "star", "k", 30], ["oval", 287, 7, 94, 94, "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the button that does not belong.",
+  "steps": [
+   "The rule is: all red. Look.",
+   "Is it red? Touch each button.",
+   "So the blue button does not belong. Circle it."
+  ],
+  "why": "The blue button does not fit the rule: all red.",
+  "say": [
+   "The rule is: all red.",
+   "Blue is not red."
+  ],
+  "answer": "The blue button does not belong. It is not red.",
+  "pic": {
+   "fp": "rls2ej",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 462, 138]},
+    {"k": "own", "crop": [-6, -6, 462, 138], "marks": [["t", 48, 108, "?", "k", 32], ["t", 166, 108, "?", "k", 32], ["t", 284, 108, "?", "k", 32], ["t", 402, 108, "?", "k", 32]]},
+    {"k": "own", "crop": [-6, -6, 462, 138], "marks": [["t", 48, 108, "red", "k", 30], ["t", 166, 108, "red", "k", 30], ["t", 402, 108, "red", "k", 30], ["oval", 242, 6, 84, 84, "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the button that belongs in the set.",
+  "steps": [
+   "Look at the set. All are round.",
+   "Look below. Which button is round?",
+   "So the round button belongs. Circle it."
+  ],
+  "why": "The rule is: all are round. The color does not matter.",
+  "say": [
+   "The rule is: all are round.",
+   "This button is round."
+  ],
+  "answer": "The round red button belongs in the set.",
+  "pic": {
+   "fp": "9bp1of",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 348, 264], "marks": [["oval", 70, 41, 56, 56], ["oval", 142, 41, 56, 56], ["oval", 214, 41, 56, 56]]},
+    {"k": "own", "crop": [-4, -4, 348, 264], "marks": [["path", "M21 169h50a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "y"], ["path", "M140 162h60a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-60a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M267 167h54a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 348, 264], "marks": [["oval", 253, 167, 82, 82, "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how to draw 1 more button for the set.",
+  "steps": [
+   "Count the holes in each button. How many?",
+   "Each has 4 holes. Draw 1 more button.",
+   "So draw 4 holes in the new button."
+  ],
+  "why": "Each button in the set must have 4 holes.",
+  "say": [
+   "The rule is: 4 holes.",
+   "1, 2, 3, 4 holes."
+  ],
+  "answer": "The new button has 4 holes, so it fits the rule.",
+  "pic": {
+   "fp": "11okk70",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 392, 222], "marks": [["t", 112, 154, "?", "k", 32], ["t", 194, 154, "?", "k", 32], ["t", 276, 154, "?", "k", 32]]},
+    {"k": "own", "crop": [-2, -2, 392, 222], "marks": [["t", 112, 154, "4", "k", 32], ["t", 194, 154, "4", "k", 32], ["t", 276, 154, "4", "k", 32], ["paint", "M318 109a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "g", 1]]},
+    {"k": "own", "crop": [-2, -2, 392, 222], "marks": [["t", 112, 154, "4", "k", 32], ["t", 194, 154, "4", "k", 32], ["t", 276, 154, "4", "k", 32], ["paint", "M318 109a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "g", 1], ["paint", "M331.5 102a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0Z", "w", 1], ["paint", "M331.5 116a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0Z", "w", 1], ["paint", "M345.5 102a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0Z", "w", 1], ["paint", "M345.5 116a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0Z", "w", 1], ["t", 341, 152, "4", "b", 38]]}
+   ]
+  },
+  "note": "The new button can be any color and any shape. It must have 4 holes."
+ }
+}

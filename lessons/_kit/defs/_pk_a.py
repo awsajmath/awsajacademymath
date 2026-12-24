@@ -344,7 +344,7 @@ def feely(s=200, label="?"):
 
 
 def loop_around(inner, pad=16, col=BLU):
-    """a group with a loop drawn round it (altogether)."""
+    """a group with a loop drawn around it (altogether)."""
     w, h = _size(inner)
     body = _place(inner, pad, pad) + f'<rect x="4" y="4" width="{w+2*pad-8}" height="{h+2*pad-8}" rx="{(h+2*pad)/2-4}" fill="none" stroke="{col}" stroke-width="4"/>'
     return svg._svg(w + 2 * pad, h + 2 * pad, body)

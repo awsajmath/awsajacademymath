@@ -1,13 +1,13 @@
 {
  "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
  "scripts": {
-  "770fb12029": "I count the *10s* first, / then count on the 5s. | 10, 20, 25, 30. / It is [30] dirhams.",
+  "770fb12029": "I count the *10s* first, / then count on the 5s. | 10, 20, 25, [30]. / It is [30] dirhams.",
   "95d1ccd8d1": "I count each side *once*. | A pentagon has [5] sides.",
-  "e7768961be": "5 × 6 is / 6 *groups of 5*. | 5, 10, 15, 20, 25, 30. / 5 × 6 = [30].",
-  "0b5661c7f8": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 4 − 2 = [2] tens. / 52 − 28 = [24].",
+  "e7768961be": "5 × 6 is / 6 *groups of 5*. | 5, 10, 15, 20, 25, [30]. / 5 × 6 = [30].",
+  "0b5661c7f8": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / [4] − 2 = [2] tens. / 52 − 28 = [24].",
   "430ea86923": "I start at *0*. / The end number / is the length. | The pencil is [4] inches.",
   "e4a69e8cca": "The arrow is between 3 and 4. / I find the *closer* number. | It is closer to [3].",
-  "d9608d1b79": "Same unit: / the *greater* number / is longer. | 8 is greater than 5. / [8 inches] is longer.",
+  "d9608d1b79": "Same unit: / the *greater* number / is longer. | 8 is [greater] than 5. / [8 inches] is longer.",
   "a98979e004": "I start at *0*. / I find the *closest* / whole number. | The end is closer to [5]. / It is about [5] inches.",
   "cd53381f11": "The end is between 5 and 6. / I find the *closer* number. | It is closer to [5]. / It is about [5] inches.",
   "e94212f8a7": "The end is between 7 and 8. / I find the *closer* number. | It is closer to [8]. / It is about [8] centimeters.",
@@ -25,6 +25,7 @@
   "96fd31cf41": "The end is just past 6, / before the *middle*. | It is closer to [6]. / It is about [6] inches.",
   "b07a1827fd": "The end is between 8 and 9, / past the *middle*. | It is closer to [9]. / It is about [9] centimeters.",
   "a8b5ad7fb2": "Each object *starts at 0*. / I follow its own line. | A is about [3], / B is about [9], / C is about [7] centimeters.",
-  "4fd5abab10": "The *greatest* number / is the longest. | A is [4], B is [4], / C is [5] inches. / [C] is the longest."
+  "4fd5abab10": "The *greatest* number / is the longest. | A is [4], B is [4], / C is [5] inches. / [C] is the longest.",
+  "cc7d843399": "The end is between 9 and 10, / past the *middle*. | It is closer to [10]. / It is about [10] centimeters."
  }
 }

@@ -103,8 +103,9 @@
       const l = lessonOf(x), nn = nOfN(j), un = unitName(x);
       const head = nn ? 'Lesson ' + nn.n + ' of ' + nn.N : SEQ.kind === 'grade' && x.y ? x.y + ' lesson' : 'Lesson';
       const where = SEQ.kind === 'grade' ? [un && !x.o ? 'Unit: ' + un : (x.y && un ? x.y + ' of Unit: ' + un : ''), l[2]] : [rungName(x.p), un ? 'Unit: ' + un : '', l[2]];
+      const pc = placeOf(j), wkw = pc ? (pc.wk ? wkName(pc.wk) + ' · lesson ' + pc.i + ' of ' + pc.n : '') : window.AwsajWhen ? '' : wkName(x.w);   // re-audit 20 Dec: the school calendar's week
       return `<b>${esc(head + (st === 'today' ? ' · this lesson' : stw))}</b><span class="t">${esc(l[1])}</span><small>${esc(where.filter(Boolean).join(' · '))}</small>` +
-        `<small>${esc([x.og ? gname(x.og) + ' lesson' : '', SEQ.kind === 'grade' ? [gr, wkName(x.w)].filter(Boolean).join(', ') : ''].filter(Boolean).join(' · '))}${l[0] ? '' : ' Not built yet.'}</small>`;
+        `<small>${esc([x.og ? gname(x.og) + ' lesson' : '', SEQ.kind === 'grade' ? [gr, wkw].filter(Boolean).join(', ') : ''].filter(Boolean).join(' · '))}${l[0] ? '' : ' Not built yet.'}</small>`;
     }
     const un = unitName(x), when = SEQ.kind === 'grade' ? [gr, wkName(x.w)].filter(Boolean).join(', ') : '';
     const nb = x.h ? '' : '<small>Coming: not on the site yet.</small>';
@@ -117,7 +118,7 @@
     if (x.k === 'post') return SEQ.kind === 'grade'
       ? `<b>Unit post-assessment · STOP${esc(stw)}</b><span class="t">End of Unit: ${esc(un)} (${esc(SEQ.pace)})</span><small>Last day of the unit (${esc(when)}). Give it before the next unit.</small>${nb}`
       : `<b>Rung post-assessment · STOP${esc(stw)}</b><span class="t">End of the ${esc(rungName(x.p))}</span><small>Last day of the rung. Give it before the next rung.</small>${nb}`;
-    if (x.k === 'x') return `<b>CCSS assessment (domain exam)${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>At the end of the domain (${esc(when)}), after the unit post-assessment.</small>${nb}`;
+    if (x.k === 'x') return `<b>Domain assessment${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>At the end of the domain (${esc(when)}), after the unit post-assessment.</small>${nb}`;
     return '';
   }
   function label(j) { const x = SEQ.items[j].it; if (x.k === 'l') return lessonOf(x)[1];
@@ -294,22 +295,95 @@
     const A = window.AwsajAplus;
     if (!(A && A.ready && typeof A.frame === 'function') && tries++ < 200) return setTimeout(wait, 60);
     if (!(A && typeof A.frame === 'function')) return;
+    const calP = calReady();   // re-audit 20 Dec: the school calendar (home/when.js + home/calendar.js), as Home and My Teaching count
     SEQ = await load();
+    await calP;
     hook();
     new MutationObserver(() => { if (document.querySelector('#apSet .cols') && !document.querySelector('#apSet [data-sqset]')) injectSettings(); }).observe(document.body, { childList: true, subtree: true });
     if (!SEQ) { S.ready = true; S.none = true; return; }
     build(); frame();
     S.ready = true;
+    if (SEQ.kind === 'intervention') {
+      // "ENRICHMENT · BEYOND CCSS" is about the grade level calendar: a strand's own lesson does not show it
+      document.querySelectorAll('#stage .enrbadge').forEach(e => { e.hidden = true; e.style.display = 'none'; });
+      whereWeAre().catch(() => { });
+    }
   })();
-  // where this lesson is, in words (the one-top-bar layout: "Back to Grade 3 · Week 5", the kicker, the Unit button)
+  /* Intervention pathway (Tim, 22 Dec: the audit): the "Where we are" slide is made with the grade level order. A teacher who
+     came from a strand gets that strand's own last and next lessons on it, with the teacher's words for it (notes, Guide).
+     Each card is the neighbour lesson's own Today card (its picture, title and "we" words), read from that lesson's page. */
+  async function whereWeAre() {
+    const sec = document.querySelector('#stage > section[data-sec="Where we are"]'), path = sec && sec.querySelector('.wwa-path'), today = path && path.querySelector('.wwa-card.today');
+    if (!today) return;
+    const near = d => { for (let j = SEQ.cur + d; SEQ.items[j]; j += d) if (SEQ.items[j].it.k === 'l' && lessonOf(SEQ.items[j].it)[0]) return lessonOf(SEQ.items[j].it)[0]; return ''; };
+    const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+    const read = async p => { if (!p) return null;
+      const url = new URL(p.replace(/\/?$/, '/index.html'), SITE).href, r = await fetch(url); if (!r.ok) throw new Error('no page');
+      const t = await r.text(), d = new DOMParser().parseFromString(t, 'text/html'), c = d.querySelector('section[data-sec="Where we are"] .wwa-card.today'), o = OWN[p.replace(/^.*\/(?=[^/]+\/?$)|\/$/g, '')]; if (!c && o) return { pic: o[2], title: o[0], words: esc(o[1]), n: o[1].length, say: o[1] }; if (!c) throw new Error('no card');
+      c.querySelectorAll('img[src]').forEach(i => i.setAttribute('src', new URL(i.getAttribute('src'), url).href));
+      const full = (t.match(/STUDENTS: (?:Last lesson we learned to .*?\. )?This lesson we will explore how to (.*?)\.(?: This will help us understand how to |\\n)/) || [])[1];
+      const b = c.querySelector('.wwa-txt b'), txt = document.createElement('textarea'); txt.innerHTML = full ? JSON.parse('"' + full + '"') : esc(b.textContent);
+      return { pic: c.querySelector('.wwa-pic').innerHTML, title: c.querySelector('.wwa-ttl').textContent, words: b.innerHTML, n: b.textContent.length, say: txt.value }; };
+    // four lessons have no "Where we are" slide of their own, so their card is written here: title, "we" words, picture
+    const pic = s => `<svg viewBox="0 0 200 120" width="200" height="120" stroke="#222" stroke-width="3" font-family="inherit">${s}</svg>`;
+    const boxes = (n, x, y, w, h, f) => Array.from({ length: n }, (_, i) => `<rect x="${x + i * w}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`).join('');
+    const words = (x, y, s, n) => `<text x="${x}" y="${y}" font-size="${n || 24}" font-weight="700" text-anchor="middle" fill="#222" stroke="none">${s}</text>`;
+    const OWN = {
+      'k-equal-parts': ['Equal parts', 'check if the parts are the same size', pic(boxes(2, 40, 20, 60, 80, '#8fc1ea'))],
+      'g3-one-step-multiplication-and-division-word-problems': ['One-step multiplication and division word problems', 'draw a bar to solve a word problem', pic(boxes(4, 20, 38, 40, 44, '#8fc1ea') + [40, 80, 120, 160].map(x => words(x, 68, '3')).join(''))],
+      'g3-draw-scaled-picture-and-bar-graphs': ['Draw scaled picture and bar graphs', 'draw a picture graph and a bar graph with a key of 2, 5 or 10', pic('<path d="M30 10V105H180" fill="none"/><rect x="50" y="65" width="28" height="40" fill="#8fc1ea"/><rect x="95" y="25" width="28" height="80" fill="#f2b84b"/><rect x="140" y="45" width="28" height="60" fill="#8cc98f"/>')],
+      'g5-convert-customary-units-of-weight-and-capacity': ['Convert customary units of weight and capacity', 'convert pounds, ounces, gallons, quarts, pints and cups', pic('<rect x="8" y="35" width="184" height="50" rx="10" fill="#fff"/>' + words(100, 68, '1 lb = 16 oz'))]
+    };
+    const [a, z] = await Promise.all([read(near(-1)), read(near(1))]);
+    const size = (n, x, y) => (n > y ? ' xlong' : n > x ? ' long' : '');
+    const card = (k, lab, frame, x) => { const pre = 'wwp' + k[0] + '-', ids = [...x.pic.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]).sort((p, q) => q.length - p.length);
+      let pic = x.pic; ids.forEach(i => { pic = pic.split(`id="${i}"`).join(`id="${pre + i}"`).split(`url(#${i})`).join(`url(#${pre + i})`).split(`href="#${i}"`).join(`href="#${pre + i}"`); });
+      return `<div class="wwa-card ${k}"><div class="wwa-lab">${lab}</div><div class="wwa-pic">${pic}</div><div class="wwa-ttl${size(x.title.length, 24, 44)}">${esc(x.title)}</div>` +
+        `<div class="wwa-txt${size(frame.length + 1 + x.n, 74, 100)}">${frame} <b>${x.words}</b>.</div></div>`; };
+    const arr = '<div class="wwa-arr">➜</div>';
+    path.querySelectorAll('.wwa-card.last, .wwa-card.next, .wwa-arr').forEach(e => e.remove());
+    if (a) today.insertAdjacentHTML('beforebegin', card('last', 'Last lesson', 'Last lesson we learned to', a) + arr);
+    if (z) today.insertAdjacentHTML('afterend', arr + card('next', 'Next', 'This will help us understand how to', z));
+    // the words: the note and the Guide, sentence by sentence
+    const i = [...document.querySelectorAll('#stage > section')].indexOf(sec), me = selfWords() || '';
+    const stu = (a ? `Last lesson we learned to ${a.say}. ` : '') + `This lesson we will explore how to ${me}.` + (z ? ` This will help us understand how to ${z.say}.` : '');
+    const spoken = ['Look at our path.', a && `Last lesson we learned to ${a.say}.`, `Today we ${me}.`, z && `Next we will learn to ${z.say}.`, 'Point to the star: we are here.'].filter(Boolean).join(' ');
+    const ask = a ? 'What did we learn last lesson?' : 'What will we learn today?';
+    const act = 'Point to each card as you read it: ' + [a && 'Last lesson', 'Today (the star)', z && 'Next'].filter(Boolean).join(', ') + '. Students point and repeat.';
+    if (me && L.notes && L.notes[i]) L.notes[i] = `STUDENTS: ${esc(stu)}\nSAY: "${esc(spoken)}"\nASK: "${ask}"\nDO: ${act}`;
+    if (me && L.guideSlides && L.guideSlides[i]) L.guideSlides[i] = `<h4>Introduce</h4><p>${esc(stu)}</p><h4>Teacher words</h4><p>“${esc(spoken)}”</p><h4>How to do it</h4><ol><li>${act}</li><li>Ask: “${ask}”</li></ol>`;
+    if (me && window.awsajGuide3Line) window.awsajGuide3Line(i + 1, e => { e.say = `Look at our path: today we ${me}.`; e.ask = ask;
+      e.look_for = { right: `We ${a ? 'learned' : 'will learn'} to ${a ? a.say : me}.`, mistake: a ? 'Names today’s lesson, not last lesson.' : 'Talks about the warm-up, not today’s lesson.' }; });
+    sec.dataset.wwaPath = SEQ.strand;
+    function selfWords() { const m = String((L.notes || [])[i] || '').match(/This lesson we will explore how to (.*?)\.(?: This will help us understand how to |\n)/); if (!m) return ''; const x = document.createElement('textarea'); x.innerHTML = m[1]; return x.value; }
+  }
+  /* re-audit 20 Dec (R01): the week and the lesson numbers come from the ONE school calendar (home/when.js AwsajWhen.lessonAt over
+     home/calendar.js, made from My Teaching's calendar) for the teacher's grade and pacing, so the player says what Home, My
+     Teaching and the grade page say: "Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 4". A lesson that is not on
+     that calendar shows only its place in its unit (no week). */
+  function calReady() {
+    const add = f => new Promise(res => { const sc = document.createElement('script'); sc.src = new URL(f, SITE).href; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); });
+    return (window.AwsajWhen ? Promise.resolve() : add('home/when.js')).then(() => (window.AWSAJ_CAL ? null : add('home/calendar.js')));
+  }
+  const slugOf = p => (String(p || '').match(/lessons\/([a-z0-9][a-z0-9-]*)\/?$/) || [])[1] || '';
+  function placeOf(j) {   // the calendar place of item j (a lesson on the grade level pathway), or null
+    const W = window.AwsajWhen; if (!SEQ || SEQ.kind !== 'grade' || !W || !SEQ.items[j]) return null;
+    const x = SEQ.items[j].it; if (x.k !== 'l' || !x.g) return null;
+    return W.lessonAt(slugOf(lessonOf(x)[0]), x.g, W.paceFor(x.g));
+  }
+  // where this lesson is, in words (the one-top-bar layout: "Back to Grade 3 · Week 15", the kicker, the Unit button)
   function where() {
     if (!SEQ) return null;
-    const x = SEQ.items[SEQ.cur].it, nn = x.k === 'l' ? nOfN(SEQ.cur) : null;
-    return { kind: SEQ.kind, grade: x.g ? gname(x.g) : '', week: SEQ.kind === 'grade' ? wkName(x.w) : '', unit: unitName(x),
-      strand: SEQ.kind === 'intervention' ? SEQ.name : '', rung: SEQ.kind === 'intervention' ? rungName(x.p) : '', n: nn ? nn.n : null, N: nn ? nn.N : null };
+    const x = SEQ.items[SEQ.cur].it, nn = x.k === 'l' ? nOfN(SEQ.cur) : null, c = placeOf(SEQ.cur), W = window.AwsajWhen;
+    const n = c && c.ui ? c.ui : nn ? nn.n : null, N = c && c.ui ? c.un : nn ? nn.N : null, unit = (c && c.unit) || unitName(x);
+    const o = { kind: SEQ.kind, grade: x.g ? gname(x.g) : '', week: SEQ.kind === 'grade' ? (c ? (c.wk ? 'Week ' + parseInt(c.wk.slice(1), 10) : '') : (W ? '' : wkName(x.w))) : '', unit,
+      strand: SEQ.kind === 'intervention' ? SEQ.name : '', rung: SEQ.kind === 'intervention' ? rungName(x.p) : '', n, N, cal: c };
+    o.di = c ? c.i : null; o.dn = c ? c.n : null;
+    o.line = W ? W.lessonLine({ wk: c ? c.wk : '', i: o.di, n: o.dn, unit, ui: n, un: N }) : '';
+    return o;
   }
   Object.assign(S, {
-    seq: () => SEQ, where, on: isOn, set: setOn, go, href, tip: j => tipHtml(j),
+    seq: () => SEQ, where, placeOf, on: isOn, set: setOn, go, href, tip: j => tipHtml(j),
     prev: () => (SEQ ? step(-1) : -1), next: () => (SEQ ? step(1) : -1), relayout: () => layout(false)
   });
 })();

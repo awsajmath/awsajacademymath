@@ -18,11 +18,14 @@
   const B = x => `<b>${esc(x)}</b>`;
   const lc = w => String(w == null ? '' : w).trim().toLowerCase();
   const cap = w => String(w).charAt(0).toUpperCase() + String(w).slice(1);
-  const the = w => /^[A-Z]/.test(String(w)) ? String(w) : 'the ' + w;
+  const nm = w => ({ palms: 'palm trees', forest: 'trees', palm: 'palm tree', grandma: "Grandma's house", teddy: 'Teddy' })[lc(w)] || String(w);
+  const the = w => /^[A-Z]/.test(nm(w)) ? nm(w) : 'the ' + nm(w);
+  const is = w => /^(children|trees|forest|palms|ducks|apples|bananas|plums|pears|strawberries|bushes|cones)$/.test(lc(w)) ? 'are' : 'is';
 
   /* ---------------- pictures in a 100 x 100 box (the kit's own first: tools2 ICON, p1 MORE) */
   const OWN = {
     circle: c => `<circle cx="50" cy="54" r="38" fill="${c}" ${SW}/>`,
+    'red cube': () => OWN.square('#e53935'), 'blue cube': () => OWN.square('#3b82f6'), 'green cube': () => OWN.square('#3fae5a'), 'yellow cube': () => OWN.square('#f5c518'),
     square: c => `<rect x="14" y="18" width="72" height="72" rx="4" fill="${c}" ${SW}/>`,
     rectangle: c => `<rect x="6" y="34" width="88" height="56" rx="4" fill="${c}" ${SW}/>`,
     triangle: c => `<path d="M50 12 L90 88 H10z" fill="${c}" ${SW}/>`,
@@ -52,13 +55,14 @@
     sun: () => `<circle cx="50" cy="50" r="22" fill="#ffc21a" stroke="#f28c28" stroke-width="3"/>` + Array.from({ length: 8 }, (_, i) => `<path d="M50 14 v-10" stroke="#ffc21a" stroke-width="6" stroke-linecap="round" transform="rotate(${i * 45} 50 50)"/>`).join(''),
   };
   const COL = { ball: '#3b82f6', teddy: '#9c6b3f', cat: '#f28c28', dog: '#c98a4a', duck: '#f5c518', frog: '#3fae5a', car: '#e53935', bird: '#4a90e2', square: '#3b82f6', circle: '#f5c518', triangle: '#e53935', cube: '#e53935', star: '#f5c518', apple: '#e53935' };
-  const ALIAS = { trees: 'forest', palm: 'palms', grandma: 'grandma', children: 'child', bananas: 'banana', apples: 'apple', strawberries: 'strawberry', plums: 'apple', pears: 'apple' };
+  const ALIAS = { trees: 'forest', palm: 'palms', children: 'child', 'palm tree': 'palms', 'palm trees': 'palms', playground: 'slide' };
   function pic(kind, x, y, s) {
     const k0 = lc(kind), k = ALIAS[k0] || k0, T2 = (window.AwsajTools2 || {}).ICON || {};
     const c = COL[k] || (P1 ? P1.kindCol(k) : '#e53935');
     let body = OWN[k] ? OWN[k](c) : T2[k] ? T2[k](c) : null;
     if (body) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${body}</svg>`;
     if (P1 && P1.hasKind(k)) return P1.pic(k, c, x, y, s);
+    const mp = window.AwsajMapPics && window.AwsajMapPics(k); if (mp) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${mp()}</svg>`;
     // a sign with the word (a place the kit has no picture of)
     return `<g><rect x="${x + s * 0.06}" y="${y + s * 0.3}" width="${s * 0.88}" height="${s * 0.4}" rx="10" fill="#fff" ${SW}/><text x="${x + s / 2}" y="${y + s * 0.58}" text-anchor="middle" font-size="${Math.min(26, s * 0.8 / Math.max(3, k.length) * 1.6)}" font-weight="800" fill="${INK}">${esc(kind)}</text></g>`;
   }
@@ -69,7 +73,7 @@
     cone: { w: 130, top: 300, pic: 'cone' }, bush: { w: 220, top: 300, pic: 'bush' }, tree: { w: 220, top: 200, pic: 'tree' },
     table: { w: 320, top: 290, under: true }, chair: { w: 170, top: 330, under: true, back: true }, bench: { w: 300, top: 360, under: true },
     box: { w: 220, top: 340 }, school: { w: 300, top: 220, pic: 'school' }, bus: { w: 340, top: 300, pic: 'bus' }, swing: { w: 220, top: 230, pic: 'swing', under: true },
-    slide: { w: 240, top: 260, pic: 'slide' }, pond: { w: 300, top: 430, pic: 'pond' }, door: { w: 150, top: 200 }, cup: { w: 120, top: 380 },
+    slide: { w: 240, top: 260, pic: 'slide' }, pond: { w: 340, top: 392, pic: 'pond' }, door: { w: 150, top: 200 }, cup: { w: 120, top: 380 }, fence: { w: 330, top: 385, pic: 'fence' }, hay: { w: 230, top: 340, s: 240, pad: 29 }, log: { w: 230, top: 372, s: 240, pad: 38 },
   };
   const SING = { cones: 'cone', trees: 'tree', boxes: 'box', chairs: 'chair', bushes: 'bush' };
   function refOf(name, cx = W / 2, sc = 1) {
@@ -80,17 +84,27 @@
   function refsOf(s) { const n = s.refs.length, sc = s.split ? (n > 2 ? 0.8 : 0.95) : n > 1 ? 0.62 : 1; return s.refs.map((r, j) => refOf(r, W * (j + 0.5) / n, sc)); }
   function spotXY(R, w, n) {
     const k = R.sc, o = (q) => Object.assign(q, { s: q.s * k });
+    const own = /^(table|chair|bench|box|swing|slide|bus|door)$/.test(R.k), z = R.s ? R.s * k : Math.min(R.w, R.floor - R.top + 20);   // z: how big the picture of the reference thing is
     switch (w) {
       case 'on': return o({ x: R.cx, y: R.top, s: 1 });
       case 'under': case 'below': return R.under ? o({ x: R.cx, y: R.floor, s: 0.85 }) : o({ x: R.cx, y: R.floor + 70 * k, s: 0.85, low: true });
-      case 'in': return o({ x: R.cx, y: R.top + 36 * k, s: 0.9, inside: true });
+      case 'in': if (R.k === 'fence') return o({ x: R.cx, y: R.floor - 8, s: 1.35, back: true }); if (R.k !== 'box') return o({ x: R.cx, y: R.k === 'pond' ? R.floor - 12 * k : R.floor - z * 0.42, s: 0.8 });
+        return o({ x: R.cx, y: R.top + 36 * k, s: 0.9, inside: true });
       case 'next to': return o({ x: R.x1 + 100 * k, y: R.floor, s: 1 });
       case 'in front of': return o({ x: R.cx + 30 * k, y: R.floor + 70 * k, s: 1.15 });
-      case 'behind': return o({ x: R.cx - 40 * k, y: R.top + 30 * k, s: 0.75, back: true });
+      case 'behind': if (!own) return o({ x: R.cx - z * (R.k === 'tree' ? 0.2 : 0.36), y: R.floor - 12, s: 0.95, back: true });
+        return o({ x: R.cx - 40 * k, y: R.top + 30 * k, s: 0.75, back: true });
       case 'above': return o({ x: R.cx, y: R.top - 150 * k, s: 0.9 });
       case 'between': return o({ x: R.cx, y: R.floor, s: 1 });
       default: return o({ x: R.x0 - 100 * k, y: R.floor, s: 1 });
     }
+  }
+  // Show me: the picture is cut to the things in it, so they are big (the same cut on every step)
+  function cropOf(s) {
+    const B = [W, H, 0, 0], add = (x0, y0, x1, y1) => { B[0] = Math.min(B[0], x0); B[1] = Math.min(B[1], y0); B[2] = Math.max(B[2], x1); B[3] = Math.max(B[3], y1); }, RS = refsOf(s);
+    RS.forEach(R => add(R.x0 - 30 - (R.two ? 170 * R.sc : 0), R.top - (R.k === 'chair' ? 160 : R.k === 'bench' ? 90 : R.k === 'box' ? 50 : 30), R.x1 + 30 + (R.two ? 170 * R.sc : 0), R.floor + 24));
+    s.things.forEach(t => { const q = spotXY(RS[t.r], t.w), z = 130 * q.s, x = Math.min(W - 90, Math.max(90, q.x)); add(Math.min(q.x - z / 2 - 16, x - 90), q.y - z - 18, Math.max(q.x + z / 2 + 16, x + 90), Math.min(H, q.y + 56)); });
+    let x0 = Math.max(0, B[0]), x1 = Math.min(W, B[2]), y0 = Math.max(0, B[1]), y1 = Math.min(H, B[3]); const w = Math.max(x1 - x0, (y1 - y0) * 1.25); x0 = Math.max(0, (x0 + x1) / 2 - w / 2); x1 = Math.min(W, x0 + w); return [x0, y0, x1 - x0, y1 - y0].map(v => +v.toFixed(1));
   }
   const WORDS = ['on', 'under', 'in', 'next to', 'in front of', 'behind', 'above'];
 
@@ -105,9 +119,11 @@
     if (R.k === 'swing') return `<path d="M${R.x0} ${R.floor} L${R.x0 + 30} ${R.top - 40} H${R.x1 - 30} L${R.x1} ${R.floor}" fill="none" stroke="#3b82f6" stroke-width="10"/><path d="M${R.cx - 40} ${R.top - 40} V${R.top + 60} M${R.cx + 40} ${R.top - 40} V${R.top + 60}" stroke="${INK}" stroke-width="3"/><rect x="${R.cx - 50}" y="${R.top + 60}" width="100" height="14" rx="4" fill="#e53935" ${SW}/>`;
     if (R.k === 'slide') return `<path d="M${R.x0 + 40} ${R.floor} V${R.top - 20} M${R.x0 + 80} ${R.floor} V${R.top - 20}" stroke="${INK}" stroke-width="5"/><path d="M${R.x0 + 80} ${R.top - 10} L${R.x1} ${R.floor - 10}" stroke="#e53935" stroke-width="18" stroke-linecap="round"/>`;
     if (R.k === 'bus') return `<rect x="${R.x0}" y="${R.top}" width="${R.w}" height="${R.floor - R.top - 30}" rx="24" fill="#ffd23f" ${SW}/>` + [0, 1, 2, 3].map(i => `<rect x="${R.x0 + 24 + i * 76}" y="${R.top + 20}" width="56" height="44" rx="8" fill="#dff1ff" ${SW}/>`).join('') + `<circle cx="${R.x0 + 70}" cy="${R.floor - 26}" r="24" fill="#333"/><circle cx="${R.x1 - 70}" cy="${R.floor - 26}" r="24" fill="#333"/>`;
+    if (R.k === 'fence') { const n = 7, d = (R.w - 30) / (n - 1); return [28, 58].map(y => `<rect x="${R.x0}" y="${R.top + y * R.sc}" width="${R.w}" height="11" fill="#c98a4b" ${SW}/>`).join('') + Array.from({ length: n }, (_, i) => { const x = R.x0 + 4 + i * d; return `<path d="M${x} ${R.floor} V${R.top + 16} l11 -14 l11 14 V${R.floor} Z" fill="#e3b078" ${SW}/>`; }).join(''); }
+    if (R.k === 'pond') return `<ellipse cx="${R.cx}" cy="${R.floor - 34 * R.sc}" rx="${R.w / 2}" ry="${44 * R.sc}" fill="#5bb8e8" ${SW}/>`;
     if (R.k === 'door') return `<rect x="${R.x0}" y="${R.top}" width="${R.w}" height="${R.floor - R.top}" fill="#8a5a2b" ${SW}/><circle cx="${R.x1 - 24}" cy="${(R.top + R.floor) / 2}" r="8" fill="#f5c518"/>`;
-    const s = Math.min(R.w, R.floor - R.top + 20);
-    return pic(R.pic || R.k, R.cx - s / 2, R.floor - s, s);
+    const s = R.s ? R.s * R.sc : Math.min(R.w, R.floor - R.top + 20);
+    return pic(R.pic || R.k, R.cx - s / 2, R.floor - s + (R.pad || 0) * R.sc, s);
   }
 
   /* ---------------- the set-up */
@@ -153,11 +169,16 @@
     },
     shows(ctx) { const s = ctx.s, out = []; if (s.m === 'lr') { if (s.seen[s.ti] || !s.hide || s.all) out.push(s.w); return out; } if (s.m === 'spot') s.things.forEach((t, i) => { if (s.seen[i] || !s.hide || (s.all && s.ans.includes(i))) out.push(t.w); }); return out; },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 && PLAN[s0.m] ? PLAN[s0.m](s0) : null; },
+    demo(ctx, P) {
+      const s0 = JSON.parse(ctx.start || 'null'), SM = window.AwsajSM; if (!s0 || !PLAN[s0.m]) return null;
+      if (s0.m === 'path' && !s0.ask && SM && P && P.text) { const Q = SM.info(P).low; if (/going|leads|end of/.test(Q)) s0.ask = 'end'; else if (/way (from|to)|then (the )?(school|grandma)/.test(Q)) s0.ask = 'way'; const L = s0.places[s0.places.length - 1], A = SM.info(P).answer.toLowerCase(); if (s0.ask === 'end' && A && !A.includes(lc(L))) return null; }
+      const p = PLAN[s0.m](s0); if (!p || !SM) return p;
+      const d = SM.demo(ctx, Object.assign({ kind: s0.m === 'spot' ? 'where is it' : s0.m === 'lr' ? (s0.w === 'between' ? 'between' : 'left or right') : 'along the road' }, p)); return d && Object.assign(d, { hidden: true });
+    },
     draw(ctx) {
-      const s = ctx.s, g = DRAW[s.m](ctx, s), h = s.m === 'path' ? 420 : H;
-      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${h}" xmlns="${NS}" role="img" aria-label="Position scene">${g}</svg>`;
-      size(ctx, W, h);
+      const s = ctx.s, g = DRAW[s.m](ctx, s), h = s.m === 'path' ? 420 : H, bx = s.m === 'spot' && ctx.mode === 'show' ? cropOf(s) : [0, 0, W, h];
+      ctx.v.box.innerHTML = `<svg viewBox="${bx.join(' ')}" xmlns="${NS}" style="overflow:hidden" role="img" aria-label="Position scene">${g}</svg>`;
+      size(ctx, bx[2], bx[3]);
     },
     parts: '[data-th], [data-sp], [data-pl]',
     partLabel: (ctx, el) => el.dataset.sp != null ? 'A place' : el.dataset.pl != null ? 'A place on the road' : 'A thing',
@@ -198,15 +219,15 @@
       const show = ctx.mode === 'show', on = s.seen[s.ti] || !s.hide || s.all;
       s.row.forEach((k, i) => {
         const x = 60 + i * (z + gap), y = TOP - z - 4, lit = s.lit.includes(i), me = i === s.ti, A = me && (s.all || (show && s.seen[i]));
-        g += `<g data-th="${i}"><rect class="w2-hit" x="${x - 8}" y="${y - 8}" width="${z + 16}" height="${z + 16}" rx="18" fill="${lit ? C_Y : 'transparent'}" stroke="${A ? BLUE : lit ? C_YB : 'none'}" stroke-width="${A ? 6 : 3}"/>${pic(k, x, y, z)}</g>`;
-        g += `<text x="${x + z / 2}" y="${TOP + 56}" text-anchor="middle" font-size="24" font-weight="800" fill="${INK}" pointer-events="none">${esc(k)}</text>`;
+        g += `<g data-th="${i}"><rect class="w2-hit" x="${x - 8}" y="${y - 8}" width="${z + 16}" height="${z + 16}" rx="18" fill="${lit ? C_Y : 'transparent'}" stroke="${A ? BLUE : lit ? C_YB : 'none'}" stroke-width="${A ? 7 : 6}"/>${pic(k, x, y, z)}</g>`;
+        g += `<text x="${x + z / 2}" y="${TOP + 56}" text-anchor="middle" font-size="28" font-weight="800" fill="${INK}" pointer-events="none">${esc(k)}</text>`;
       });
       // left and right arrows under the table (the class's left), the left hand in the corner
       const ly = FLOOR + 56, lw = s.w === 'left' && on, rw = s.w === 'right' && on;
-      const arr = (x0, x1, c, t) => `<path d="M${x0} ${ly} H${x1} m0 0 ${x1 < x0 ? 'l18 -14 m-18 14 l18 14' : 'l-18 -14 m18 14 l-18 14'}" stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="${(x0 + x1) / 2}" y="${ly - 14}" text-anchor="middle" font-size="28" font-weight="800" fill="${c}">${t}</text>`;
+      const arr = (x0, x1, c, t) => `<path data-ar="${t}" d="M${x0} ${ly} H${x1} m0 0 ${x1 < x0 ? 'l18 -14 m-18 14 l18 14' : 'l-18 -14 m18 14 l-18 14'}" stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="${(x0 + x1) / 2}" y="${ly - 14}" text-anchor="middle" font-size="28" font-weight="800" fill="${c}">${t}</text>`;
       if (s.w !== 'between') g += `<g pointer-events="none">${arr(W / 2 - 30, 140, lw ? BLUE : GREY, 'left')}${arr(W / 2 + 30, W - 140, rw ? BLUE : GREY, 'right')}</g>`;
-      if (s.w !== 'between' && (s.lit.includes('hand') || on)) g += `<g pointer-events="none"><text x="22" y="70" font-size="54">✋</text><text x="18" y="102" font-size="20" font-weight="800" fill="${INK}">your left hand</text></g>`;
-      if (on) { const x = 60 + s.ti * (z + gap) + z / 2; g += `<g pointer-events="none"><rect x="${x - 80}" y="${TOP - z - 66}" width="160" height="44" rx="12" fill="#fff" stroke="${s.all || show ? BLUE : '#b9c2cc'}" stroke-width="${s.all || show ? 4 : 2.5}"/><text x="${x}" y="${TOP - z - 34}" text-anchor="middle" font-size="26" font-weight="800" fill="${s.all || show ? BLUE : INK}">${esc(s.w)}</text></g>`; }
+      if (s.w !== 'between' && s.lit.includes('hand')) g += `<g pointer-events="none"><path data-hand="1" d="M26 84 V52 Q26 44 32 44 V18 Q32 12 38 12 Q43 12 43 18 V40 V12 Q43 6 49 6 Q55 6 55 12 V40 V14 Q55 8 61 8 Q66 8 66 14 V42 V22 Q66 17 71 17 Q76 17 76 22 V56 H96 Q103 56 103 63 Q103 69 96 69 H80 Q76 84 66 84 Z" fill="#f1c9a0" ${SW}/><text x="18" y="112" font-size="22" font-weight="800" fill="${INK}">your left hand</text></g>`;
+      if (on) { const x = 60 + s.ti * (z + gap) + z / 2; g += `<g data-wd="0" pointer-events="none"><rect x="${x - 80}" y="${TOP - z - 66}" width="160" height="44" rx="12" fill="#fff" stroke="${s.all || show ? BLUE : '#b9c2cc'}" stroke-width="${s.all || show ? 4 : 2.5}"/><text x="${x}" y="${TOP - z - 34}" text-anchor="middle" font-size="26" font-weight="800" fill="${s.all || show ? BLUE : INK}">${esc(s.w)}</text></g>`; }
       return g;
     },
     spot(ctx, s) {
@@ -217,7 +238,7 @@
       const isAns = i => s.all && s.ans.includes(i);
       const thing = (t, i) => {
         const q = spotXY(Rof(t), t.w), z = 130 * q.s, x = q.x - z / 2, y = q.y - z, lit = s.lit.includes(i), ans = isAns(i) || (s.seen[i] && s.ans.includes(i) && ctx.mode === 'show'), pk = s.pick === i;
-        return `<g data-th="${i}"><rect class="w2-hit" x="${x - 8}" y="${y - 8}" width="${z + 16}" height="${z + 16}" rx="18" fill="${lit ? C_O : 'transparent'}" stroke="${ans || pk ? BLUE : lit ? C_OB : 'none'}" stroke-width="${ans || pk ? 6 : 3}"/>${pic(t.k, x, y, z)}</g>`;
+        return `<g data-th="${i}"><rect class="w2-hit" x="${x - 8}" y="${y - 8}" width="${z + 16}" height="${z + 16}" rx="18" fill="${lit ? C_O : 'transparent'}" stroke="${ans || pk ? BLUE : lit ? C_OB : 'none'}" stroke-width="${ans || pk ? 7 : 6}"/>${pic(t.k, x, y, z)}</g>`;
       };
       const L = s.things.map((t, i) => [t, i]), at = ([t]) => spotXY(Rof(t), t.w);
       RS.forEach((R, j) => {
@@ -233,7 +254,7 @@
         const q = spotXY(Rof(t), t.w), on = s.seen[i] || !s.hide || isAns(i);
         if (!on) return;
         const x = Math.min(W - 90, Math.max(90, q.x)), y = Math.min(H - 8, q.y + 40), A = isAns(i) || (s.ans.includes(i) && ctx.mode === 'show');
-        g += `<g pointer-events="none"><rect x="${x - 80}" y="${y - 34}" width="160" height="42" rx="12" fill="#fff" stroke="${A ? BLUE : '#b9c2cc'}" stroke-width="${A ? 4 : 2.5}"/><text x="${x}" y="${y - 5}" text-anchor="middle" font-size="26" font-weight="800" fill="${A ? BLUE : INK}">${esc(t.w)}</text></g>`;
+        g += `<g data-wd="${i}" pointer-events="none"><rect x="${x - 80}" y="${y - 34}" width="160" height="42" rx="12" fill="#fff" stroke="${A ? BLUE : '#b9c2cc'}" stroke-width="${A ? 4 : 2.5}"/><text x="${x}" y="${y - 5}" text-anchor="middle" font-size="26" font-weight="800" fill="${A ? BLUE : INK}">${esc(t.w)}</text></g>`;
       });
       return g;
     },
@@ -245,14 +266,14 @@
         : `<rect x="10" y="${ry - 20}" width="${W - 20}" height="40" rx="20" fill="#b9b2a5"/><path d="M30 ${ry} H${W - 30}" stroke="#fff" stroke-width="4" stroke-dasharray="14 12"/>`;
       const yAt = x => s.above ? (() => { const t = (x - 20) / (W - 40); return ry + (1 - t) ** 3 * 0 + 3 * (1 - t) ** 2 * t * -60 + 3 * (1 - t) * t * t * 60; })() : ry;
       s.places.forEach((p, i) => {
-        const x = x0 + i * step, y = yAt(x), z = Math.min(110, step * 0.8 || 110), up = i % 2 === 0 || !s.above, py = up ? y - 34 - z : y + 34;
+        const x = x0 + i * step, y = yAt(x), z = Math.min(118, step * 0.84 || 118), up = i % 2 === 0 || !s.above, py = up ? y - 72 - z : y + 34;
         const lit = s.lit.includes(i), isA = s.all && s.ans === i;
-        g += `<g data-pl="${i}"><rect class="w2-hit" x="${x - z / 2 - 6}" y="${py - 6}" width="${z + 12}" height="${z + 44}" rx="14" fill="${lit ? C_Y : 'transparent'}" stroke="${isA ? BLUE : lit ? C_YB : 'none'}" stroke-width="${isA ? 6 : 3}"/>${pic(p, x - z / 2, py, z)}` +
-          `<text x="${x}" y="${py + z + 28}" text-anchor="middle" font-size="22" font-weight="800" fill="${isA ? BLUE : INK}" pointer-events="none">${esc(p)}</text></g>`;
+        g += `<g data-pl="${i}"><rect class="w2-hit" x="${x - z / 2 - 6}" y="${py - 6}" width="${z + 12}" height="${z + 44}" rx="14" fill="${lit ? C_Y : 'transparent'}" stroke="${isA ? BLUE : lit ? C_YB : 'none'}" stroke-width="${isA ? 7 : 6}"/>${pic(p, x - z / 2, py, z)}` +
+          `<text x="${x}" y="${py + z + 28}" text-anchor="middle" font-size="${n > 4 ? 22 : 26}" font-weight="800" fill="${isA ? BLUE : INK}" pointer-events="none">${esc(lc(p) === 'grandma' ? 'Grandma' : nm(p))}</text></g>`;
       });
       // the walker (a child) on the road at its place
       const wx = x0 + s.at * step, wy = yAt(wx);
-      g += `<g class="ps-walk" pointer-events="none">${pic('child', wx - 28, wy - 50, 56)}</g>`;
+      g += `<g class="ps-walk" pointer-events="none">${pic('child', wx - 27, wy - 36, 54)}</g>`;
       g += `<text x="16" y="${ry + 52}" font-size="20" font-weight="800" fill="${GREY}">start</text>`;
       return g;
     },
@@ -267,47 +288,86 @@
   /* ---------------- Show me plans */
   const EQ = TK.EQ;
   const WHY = { between: 'It is in the middle of them.', on: 'It sits on the top.', under: 'It is lower, below the top.', below: 'It is lower down.', in: 'It is inside.', 'next to': 'It is beside it.', 'in front of': 'It is closer to us.', behind: 'It is at the back, half hidden.', above: 'It is higher up, not touching.' };
+  const EACH = { under: { dx: 190 }, below: { dx: 190 }, on: { dy: -110 }, in: { dy: -120 }, 'next to': { dx: 150 }, 'in front of': { dy: 60, s: 0.6 }, behind: { dx: 130 }, above: { dy: 130 }, between: { dy: -160 } };   // the thing moves into its place: what the word means
+  const all = (svg, a) => [...svg.querySelectorAll(a)];
   const PLAN = {
     lr(s) {
       if (s.ans < 0) return null;
-      const t = s.t, w = s.w, ref = w === 'between' ? `${the(s.refs[0])} and ${the(s.refs[1])}` : the(s.refs[0]), ph = w === 'between' ? 'between' : `on the ${w} of`;
-      const steps = [{ say: `Find ${ref}.`, run: S => { S.lit = S.row.map((_, i) => i).filter(i => i !== S.ti); } }];
-      steps.push(w === 'between' ? { say: `Look at ${the(t)}. There is one thing on each side.`, run: S => { S.lit = [S.ti]; } }
-        : { say: `Hold up your left hand. It makes an L. That side is left.`, run: S => { S.lit = ['hand']; } });
-      const why = w === 'between' ? 'It is in the middle of them.' : w === 'left' ? `${cap(the(t))} is on the same side as your left hand.` : `${cap(the(t))} is on the side of your right hand.`;
-      steps.push({ say: `${cap(the(t))} is ${w === 'between' ? SP('a', 'between') : `on the ${SP('a', w)} of`} ${ref}.` + EQ.end(why, `${cap(the(t))} is ${w === 'between' ? B('between') : `on the ${B(w)} of`} ${ref}.`), run: S => { S.lit = []; S.seen = {}; S.seen[S.ti] = true; } });
-      const eq = d => `<span class="eq-op">${esc(cap(the(t)))} is${w === 'between' ? '' : ' on the'}</span>${EQ.a(w, d)}<span class="eq-op">${w === 'between' ? '' : 'of '}${esc(ref)}.</span>`;
+      const t = s.t, w = s.w, ref = w === 'between' ? `${the(s.refs[0])} and ${the(s.refs[1])}` : the(s.refs[0]), v = is(t);
+      const steps = [{ say: `Find ${ref}.`, run: S => { S.lit = S.row.map((_, i) => i).filter(i => i !== S.ti); }, mo: (q, svg) => q.ring(s.row.map((_, i) => i).filter(i => i !== s.ti).map(i => svg.querySelector(`[data-th="${i}"]`))) }];
+      steps.push(w === 'between' ? { say: `Look at ${the(t)}. There is 1 thing on each side.`, run: S => { S.lit = [S.ti]; }, mo: (q, svg) => q.ring([0, 2, 1].map(i => svg.querySelector(`[data-th="${i}"]`))) }
+        : { say: 'Hold up your left hand. This side is left.', run: S => { S.lit = ['hand']; }, mo: (q, svg) => { q.fade(svg.querySelector('[data-hand]').parentNode); q.draw(svg.querySelector('[data-ar="left"]'), { ms: 900 }); } });
+      const why = w === 'between' ? 'It is in the middle of them.' : w === 'left' ? 'It is on the side of your left hand.' : 'It is on the side of your right hand.';
+      steps.push({ say: `${cap(the(t))} ${v} ${w === 'between' ? SP('a', 'between') : `to the ${SP('a', w)} of`} ${ref}.` + EQ.end(why, `${cap(the(t))} ${v} ${w === 'between' ? B('between') : `to the ${B(w)} of`} ${ref}.`), run: S => { S.lit = []; S.seen = {}; S.seen[S.ti] = true; }, mo: (q, svg) => { if (w !== 'between') q.draw(svg.querySelector(`[data-ar="${w}"]`), { ms: 900 }); q.ring(svg.querySelector(`[data-th="${s.ti}"]`)); q.appear(all(svg, '[data-wd]')); } });
+      const eq = d => `<span class="eq-op">${esc(cap(the(t)))} ${v}${w === 'between' ? '' : ' to the'}</span>${EQ.a(w, d)}<span class="eq-op">${w === 'between' ? '' : 'of '}${esc(ref)}.</span>`;
       return { eq, steps, hint: 'Tap a thing to see the word.', hidden: true };
     },
     spot(s) {
       if (!s.ans.length) return null;
-      const many = s.things.length > 1, ref = t => s.refs[t.r], A = s.ans.map(i => s.things[i]);
-      const t0 = A[0], steps = [{ say: `Find ${s.refs.map(r => the(r)).join(' and ')}.`, run: S => { S.lit = S.refs.map((_, j) => 'ref' + j); } }];
+      const many = s.things.length > 1, ref = t => s.refs[t.r], A = s.ans.map(i => s.things[i]), t0 = A[0], v = is(t0.k), uniq = [...new Set(s.refs.map(r => the(r)))];
+      const same = s.things.every(x => lc(x.k) === lc(t0.k)), into = (q, svg, i) => { q.move(svg.querySelector(`[data-th="${i}"]`), Object.assign({ ms: 1100 }, EACH[s.things[i].w] || { dx: 150 })); q.appear(all(svg, `[data-wd="${i}"]`)); };
+      const steps = [{ say: `Find ${uniq.join(' and ')}.`, run: S => { S.lit = S.refs.map((_, j) => 'ref' + j); }, mo: (q, svg) => q.ring(all(svg, '[data-ref]')) }];
       if (A.length === 1) {
-        const w = t0.w;
-        steps.push(many ? { say: `Look at each ${t0.k}. Which one is ${w} ${the(ref(t0))}?`, run: S => { S.lit = S.things.map((_, i) => i); } } : { say: `Find ${the(t0.k)}.`, run: S => { S.lit = [s.ans[0]]; } });
-        steps.push({ say: `${cap(the(t0.k))} is ${SP('a', w)} ${the(ref(t0))}.` + EQ.end(WHY[w] || 'Look where it is.', `${cap(the(t0.k))} is ${B(w)} ${the(ref(t0))}.`), run: S => { S.lit = []; S.seen = {}; S.seen[s.ans[0]] = true; } });
+        const w = t0.w, i0 = s.ans[0];
+        steps.push(many && same ? { say: `${v === 'are' ? `Look at all the ${t0.k}. Which are` : `Look at each ${t0.k}. Which one is`} ${w} ${the(ref(t0))}?`, run: S => { S.lit = S.things.map((_, i) => i); }, mo: (q, svg) => q.ring(all(svg, '[data-th]').sort((a, b) => a.dataset.th - b.dataset.th)) } : { say: `Now find ${the(t0.k)}.`, run: S => { S.lit = [i0]; }, mo: (q, svg) => q.ring(svg.querySelector(`[data-th="${i0}"]`)) });
+        steps.push({ say: `${many && same ? (v === 'are' ? 'These ' : 'This ') + t0.k : cap(the(t0.k))} ${v} ${SP('a', w)} ${the(ref(t0))}.` + EQ.end(v === 'are' ? (WHY[w] || 'Look where they are.').replace(/^It is/, 'They are').replace(/^It sits/, 'They sit').replace(/ it\.$/, ' it.') : WHY[w] || 'Look where it is.', `${cap(the(t0.k))} ${v} ${B(w)} ${the(ref(t0))}.`), run: S => { S.lit = []; S.seen = {}; S.seen[i0] = true; }, mo: (q, svg) => into(q, svg, i0) });
       } else {
         A.forEach((t, k) => { const i = s.ans[k], last = k === A.length - 1;
-          steps.push({ say: `This ${t.k} is ${SP('a', t.w)} ${the(ref(t))}.` + (last ? EQ.end('Each word tells where it is.', A.map(x => `${B(x.w)} ${the(ref(x))}`).join(', ') + '.') : ''), run: S => { S.lit = [i]; S.seen[i] = true; } }); });
+          steps.push({ say: `This ${t.k} is ${SP('a', t.w)} ${the(ref(t))}.` + (last ? EQ.end('Each word tells where it is.', A.map(x => `${B(x.w)} ${the(ref(x))}`).join(', ') + '.') : ''), run: S => { S.lit = [i]; S.seen[i] = true; }, mo: (q, svg) => into(q, svg, i) }); });
       }
-      const eq = d => A.length > 1 ? `<span class="eq-op">Where is ${esc(the(t0.k))}?</span>${EQ.a(A.map(t => t.w).join(', '), d)}` : many ? `<span class="eq-op">Which ${esc(t0.k)} is ${esc(t0.w)} ${esc(the(ref(t0)))}?</span>` : `<span class="eq-op">${esc(cap(the(t0.k)))} is</span>${EQ.a(t0.w, d)}<span class="eq-op">${esc(the(ref(t0)))}.</span>`;
+      const eq = d => A.length > 1 ? `<span class="eq-op">Where is ${esc(the(t0.k))}?</span>${EQ.a(A.map(t => t.w).join(', '), d)}` : many && same ? `<span class="eq-op">Which ${esc(t0.k)} ${v} ${esc(t0.w)} ${esc(the(ref(t0)))}?</span>` : `<span class="eq-op">${esc(cap(the(t0.k)))} ${v}</span>${EQ.a(t0.w, d)}<span class="eq-op">${esc(the(ref(t0)))}.</span>`;
       return { eq, steps, hint: 'Drag it to a place. Tap it to see the word.', hidden: true };
     },
     path(s) {
-      const P = s.places, n = P.length; let ans = -1, q = '';
+      const P = s.places, n = P.length, step = n > 1 ? (W - 140) / (n - 1) : 0; let ans = -1, q = '';
+      const walk = (from, to) => (z, svg) => { if (from !== to) z.move(svg.querySelector('.ps-walk'), { dx: (from - to) * step, ms: 700 + 500 * Math.abs(to - from) }); z.ring(svg.querySelector(`[data-pl="${to}"]`)); };
+      const S0 = { say: `Start at ${the(P[0])}.`, run: S => { S.at = 0; S.lit = [0]; }, mo: walk(0, 0) }, go = (a, b, x) => ({ say: x || `Walk along the ${s.road} to ${the(P[b])}.`, run: S => { S.at = b; S.lit = [b]; }, mo: walk(a, b) });
+      if ((s.ask === 'way' || s.ask === 'end') && n > 1) {
+        const L = n - 1, mid = []; for (let i = 1; i < L; i++) mid.push(i); if (mid.length > 4) return null;
+        const end = s.ask === 'end', st = [S0]; if (end) { if (L > 1) st.push(go(0, L - 1, `Follow the ${s.road}. Go past each place.`)); } else mid.forEach(i => st.push(go(i - 1, i, `${i === 1 ? 'First' : 'Next'} walk to ${the(P[i])}.`)));
+        st.push({ say: `${end ? `The ${s.road} ends at` : 'Then walk to'} ${SP('a', the(P[L]))}.` + EQ.end(end ? `The last place on the ${s.road} is the end.` : `Follow the ${s.road} from the start to the end.`, `From ${the(P[0])} to ${B(the(P[L]))}.`), run: S => { S.at = L; S.lit = []; S.ans = L; }, mo: walk(L - 1, L) });
+        return { eq: d => `<span class="eq-op">${end ? `The end of the ${s.road}` : `From ${esc(the(P[0]))} to`}</span>${EQ.a(the(P[L]), d || !end)}`, steps: st, hint: 'Tap a place: the child walks there.', hidden: true };
+      }
       if (s.ask === 'first') { ans = Math.min(1, n - 1); q = `What do we pass first?`; }
-      else if (/^after /.test(s.ask)) { const k = P.findIndex(p => lc(p) === s.ask.slice(6)); if (k >= 0 && k < n - 1) { ans = k + 1; q = `What comes after ${P[k]}?`; } }
-      else if (/^before /.test(s.ask)) { const k = P.findIndex(p => lc(p) === s.ask.slice(7)); if (k > 0) { ans = k - 1; q = `What comes before ${P[k]}?`; } }
+      else if (/^after /.test(s.ask)) { const k = P.findIndex(p => lc(p) === s.ask.slice(6)); if (k >= 0 && k < n - 1) { ans = k + 1; q = `What comes after ${the(P[k])}?`; } }
+      else if (/^before /.test(s.ask)) { const k = P.findIndex(p => lc(p) === s.ask.slice(7)); if (k > 0) { ans = k - 1; q = `What comes before ${the(P[k])}?`; } }
       if (ans < 0) return null;
-      const from = s.ask === 'first' ? 0 : ans - 1;
-      const steps = [{ say: `Start at ${the(P[0])}.`, run: S => { S.at = 0; S.lit = [0]; } }];
-      if (from > 0) steps.push({ say: `Go along the ${s.road} to ${the(P[from])}.`, run: S => { S.at = from; S.lit = [from]; } });
-      steps.push({ say: `The next place is ${SP('a', P[ans])}.` + EQ.end(`${cap(P[ans])} comes next on the ${s.road}.`, `${cap(the(P[from]))}, then ${B(P[ans])}.`), run: S => { S.at = ans; S.lit = []; S.ans = ans; } });
-      return { eq: d => `<span class="eq-op">${esc(q)}</span>${EQ.a(P[ans], d)}`, steps, hint: 'Tap a place: the child walks there.', hidden: true };
+      const first = s.ask === 'first', bef = /^before/.test(s.ask), from = first ? 0 : bef ? ans + 1 : ans - 1, steps = [S0];
+      if (from > 0) steps.push(go(0, from));
+      steps.push({ say: `${first ? 'The first place we pass is' : bef ? 'The place before it is' : 'The next place is'} ${SP('a', the(P[ans]))}.` + EQ.end(first ? 'We pass it before the other places.' : `The ${s.road} shows the order.`, bef ? `${B(the(P[ans]))} is before ${the(P[from])}.` : `${cap(the(P[from]))}, then ${B(the(P[ans]))}.`), run: S => { S.at = ans; S.lit = []; S.ans = ans; }, mo: walk(from, ans) });
+      return { eq: d => `<span class="eq-op">${esc(q)}</span>${EQ.a(nm(P[ans]), d)}`, steps, hint: 'Tap a place: the child walks there.', hidden: true };
     },
   };
 
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the one that is in the box, tap the next place on the road; the place word is a choice.
+     Dragging the thing about stays for a scene with no steps. */
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    if (c.s.work) { const q = window.AwsajDataTap.words(c.html); return q ? { ask: q } : null; }
+    const AT = window.AwsajDataTap, { say, i, n, s } = c, last = i === n - 1, low = x => String(x).toLowerCase().trim();
+    if (s.m === 'path') {
+      const P = s.places.map(the), cand = P.map((_, k) => ({ id: k, q: `[data-pl="${k}"]` })), m = /^(The first place we pass is|The place before it is|The next place is|The (?:road|path) ends at|First walk to|Next walk to|Then walk to) (.*)\.$/.exec(say); if (!m) return null;
+      const k = P.findIndex(p => low(p) === low(m[2])); if (k < 0) return null; const ways = /walk to$/.test(m[1]);
+      const ask = ways ? `${m[1].startsWith('First') ? 'Where do we walk first?' : 'Where do we walk next?'}` : /first/.test(m[1]) ? 'Which place do we pass first?' : /before/.test(m[1]) ? 'Which place comes before it?' : /next/.test(m[1]) ? 'Which place comes next?' : 'Where does it end?';
+      const oth = P.filter((_, j) => j !== k), three = AT.rnd([P[k], ...oth.slice(-2)]);
+      return { ask: `${ask} Tap it.`, cand, ans: [k], hint: ways || /first|next/.test(m[1]) ? 'Look at the child. Go along the road.' : 'Look along the road.', alt: three.length > 1 ? `${ask} [[${three.map(AT.esc).join('|')}:${AT.esc(P[k])}]]` : null };
+    }
+    if (s.m === 'spot') {
+      const q = /^Look at (?:each|all the) .*? Which (one is|are) (.*)\?$/.exec(say); if (q && s.ans.length === 1) return { ask: `${say.replace(/^.*?\. /, '')} Tap it.`.replace(/^(Which are.*) Tap it\.$/, '$1 Tap them.'), cand: s.things.map((_, k) => ({ id: k, q: `[data-th="${k}"]` })), ans: s.ans.slice(), hint: 'Look at each one again.' };
+      if (last && i && /^Look at (each|all)/.test(c.all[i - 1])) return false;
+      const W = { on: ['on', 'under', 'next to'], under: ['on', 'under', 'next to'], in: ['in', 'on', 'next to'], 'next to': ['next to', 'on', 'under'], behind: ['behind', 'in front of', 'on'], 'in front of': ['in front of', 'behind', 'on'], above: ['above', 'below', 'next to'], below: ['above', 'below', 'next to'], between: ['between', 'on', 'under'] };
+      const z = s.ans.length > 1 && i > 0 && s.ans[i - 1], T = z !== false && s.things[z];
+      if (T) {
+        const same = s.things.map((x, k) => k).filter(k => low(s.things[k].w) === low(T.w)), kids = s.things.every(x => low(x.k) === low(T.k)), r = the(s.refs[T.r]);
+        const L = W[low(T.w)], alt = L ? `Look at the ${last ? 'last' : 'next'} ${AT.esc(T.k)}. It is [[${L.join('|')}:${AT.esc(T.w)}]] ${AT.esc(r)}.` : null;
+        if (same.length === 1 && kids) return { ask: `Which ${AT.esc(T.k)} is ${AT.esc(T.w)} ${AT.esc(r)}? Tap it.`, cand: s.things.map((_, k) => ({ id: k, q: `[data-th="${k}"]` })), ans: [z], hint: 'Look at each one again.', alt };
+        return alt ? { ask: alt } : null;
+      }
+      const w = AT.words(c.html, (x, a) => a && W[low(x)] ? W[low(x)] : null); return w ? { ask: w, hint: 'Look at the picture again.' } : null;
+    }
+    const w = AT.words(c.html, (x, a) => a ? (/^(left|right)$/.test(low(x)) ? ['left', 'right'] : low(x) === 'between' ? ['between', 'next to', 'under'] : null) : null); return w ? { ask: w, hint: /left|right/.test(s.w) ? 'Hold up your left hand. That side is left.' : 'Look at both sides.' } : null;
+  });
+/*END TRY*/
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { placescene: ['🧭 Position scene', c => TK.open('placescene', c)] });
 })();

@@ -49,7 +49,10 @@
    "Write 0 in the ones.",
    "10 × 0.07 = 0.7."
   ],
-  "answer": "10 × 0.07 = 0.7."
+  "answer": "10 × 0.07 = 0.7.",
+  "keep": [{"k": "eq", "rows": ["10 × 0.07 = 0.07 × 10"]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.07"], ["× 10", ""]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.07"], ["× 10", "_.?"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.07"], ["× 10", "_.7"]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.07"], ["× 10", "?.7"]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.07"], ["× 10", "0.7"]], "ring": [[1, "O"], [1, "t"]]}],
+  "seePics": [{"k": "pv", "cols": "O . t h", "rows": [["", "0.07"], ["× 10", ""]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.07"], ["× 10", "_.?"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.07"], ["× 10", "_.7"]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.07"], ["× 10", "?.7"]]}],
+  "makePics": [{"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {}]}, {"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 1}], "gone": {"h": 1}}, {"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 7}], "gone": {"h": 7}, "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"t": 7}], "rows": ["?.?"]}]
  },
  "youdo-1": {
   "goal": "We find: 10 × 40.",
@@ -67,7 +70,10 @@
    "Write 0 in the ones.",
    "10 × 40 = 400."
   ],
-  "answer": "10 × 40 = 400."
+  "answer": "10 × 40 = 400.",
+  "keep": [{"k": "eq", "rows": ["10 × 40 = 40 × 10"]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "4__"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "4??"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "400"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "40_"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "40"], ["× 10", "40?"]]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {"H": 1}], "gone": {"T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {"H": 4}], "gone": {"T": 4}, "hl": ["H"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4}], "rows": ["???"]}]
  },
  "pre-0": {
   "goal": "We find: the value of the 4 in 3,456.",
@@ -112,5 +118,593 @@
    "6 × 9 = 54."
   ],
   "answer": "6 × 9 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: the fraction equal to 1/2.",
+  "steps": [
+   "1/2 is half of the whole.",
+   "1/3 is less than half. 3/4 is more than half.",
+   "So 2 of 4 equal parts is half: 2/4 = 1/2. Circle 2/4."
+  ],
+  "why": "Equal fractions cover the same amount of the whole.",
+  "say": [
+   "Compare each one with half.",
+   "2 fourths make 1 half."
+  ],
+  "answer": "2/4 is equal to 1/2.",
+  "pic": {
+   "fp": "x6ag5l",
+   "see": [
+    ["Shade 1/2 of a bar.", {"k": "frac", "items": [[1, 2, "1/2"]]}],
+    ["Draw bars of the same length. Shade 2/4, 1/3 and 3/4.", {"k": "frac", "items": [[1, 2, "1/2"], [2, 4, "2/4", "g"], [1, 3, "1/3", "g"], [3, 4, "3/4", "g"]]}],
+    ["So circle the fraction that covers the same length as 1/2.", [{"k": "frac", "items": [[1, 2, "1/2"], [2, 4, "2/4", "g"], [1, 3, "1/3", "g"], [3, 4, "3/4", "g"]]}, {"k": "eq", "rows": ["1/2 = ?"]}]]
+   ]
+  },
+  "fill": ["2/4"]
+ },
+ "youdo-3": {
+  "goal": "We find: a 5 worth 10 times the 5 in 345.29.",
+  "steps": [
+   "The 5 in 345.29 is in the ones. It is worth 5.",
+   "10 × 5 = 50. We need a 5 in the tens place.",
+   "a) 5 ones. c) 5 thousands. d) 5 tenths. No.",
+   "So the 5 in 851.36 is worth 50. Circle b)."
+  ],
+  "why": "Each place is worth 10 times the place to its right.",
+  "say": [
+   "This 5 is worth 5.",
+   "10 times 5 is 50.",
+   "Find a 5 in the tens."
+  ],
+  "answer": "b) 851.36: its 5 is worth 50, and 50 is 10 times 5.",
+  "pic": {
+   "fp": "xn5d74",
+   "make": [
+    ["Put 345.29 on a chart with number cards. Find the 5: 5 ones.", {"k": "pv", "cols": "H T O . t h", "rows": ["345.29"], "hl": ["O"], "ring": [[0, "O"]]}],
+    ["Take 5 ones counters. Exchange each 1 for a 10. Now it is 10 times as much.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"O": 5}, {"T": 5}]}],
+    ["Put the 4 choices on the table. Find the 5 on each card.", {"k": "cards", "items": ["4,645.71", "851.36", "5,102.4", "93.58"], "w": 2}]
+   ],
+   "see": [
+    ["Find the 5 in 345.29. It is in the ones: it is worth 5.", {"k": "pv", "cols": "Th H T O . t h", "rows": ["345.29"], "hl": ["O"], "ring": [[0, "O"]]}],
+    ["10 times 5 is 50. That is 1 place to the left: the tens.", {"k": "pv", "cols": "Th H T O . t h", "rows": ["5", "50"], "move": [0, 1], "hl": ["T"]}],
+    ["Write each choice in the chart. Line up the decimal points.", {"k": "pv", "cols": "Th H T O . t h", "rows": [["a)", "4,645.71"], ["b)", "851.36"], ["c)", "5,102.4"], ["d)", "93.58"]]}],
+    ["Find the 5 in each number. Read the name of its column.", {"+": 1, "ring": [[0, "O"], [1, "T"], [2, "Th"], [3, "t"]]}],
+    ["So circle the number with a 5 worth 50.", {"+": 1, "ring": []}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 1/10 of 600.",
+  "steps": [
+   "1/10 is 1 of 10 equal parts. Divide by 10.",
+   "÷ 10: each digit moves 1 place right.",
+   "6 hundreds become 6 tens.",
+   "So 600 ÷ 10 = 60. 1/10 of 600 is 60."
+  ],
+  "why": "1/10 of 1 hundred is 1 ten.",
+  "say": [
+   "1/10 means divide by 10.",
+   "Digits move 1 place right.",
+   "1/10 of 600 is 60."
+  ],
+  "answer": "1/10 of 600 = 60.",
+  "pic": {
+   "fp": "c3v71d",
+   "make": [
+    ["Build 600 with 6 hundreds counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6}]}],
+    ["Take 1 hundred. Exchange it for 10 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1}, {"T": 10}]}],
+    ["Share the 10 tens into 10 equal groups. Each group gets 1 ten.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "10"}],
+    ["Do this for all 6 hundreds. How many tens are in 1 group?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 6}]}, {"k": "eq", "rows": ["1/10 of 6 hundreds = ? tens"]}]]
+   ],
+   "see": [
+    ["Draw a bar for 600.", {"k": "bar", "rows": [{"top": "600", "parts": [[600, "", "o"]]}]}],
+    ["1/10 means 1 of 10 equal parts. Cut the bar into 10.", {"k": "bar", "rows": [{"top": "600", "n": [10, 60, "", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}],
+    ["Finding 1/10 is dividing by 10. The 6 moves 1 place right, from H to T.", {"k": "pv", "cols": "H T O", "rows": [["600", "600"], ["÷ 10", "?0"]], "hl": ["T"], "ring": [[0, "H"]]}],
+    ["So write how much is in 1 part.", [{"k": "bar", "rows": [{"top": "600", "n": [10, 60, "", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}, {"k": "eq", "rows": ["600 ÷ 10 = ?"]}]]
+   ]
+  },
+  "fill": ["60", "60"]
+ },
+ "youdo-6": {
+  "goal": "We find: 1/10 of 0.5.",
+  "steps": [
+   "1/10 is 1 of 10 equal parts. Divide by 10.",
+   "÷ 10: each digit moves 1 place right.",
+   "5 tenths become 5 hundredths.",
+   "So 0.5 ÷ 10 = 0.05. 1/10 of 0.5 is 0.05."
+  ],
+  "why": "1/10 of 1 tenth is 1 hundredth.",
+  "say": [
+   "1/10 means divide by 10.",
+   "5 tenths become 5 hundredths.",
+   "1/10 of 0.5 is 0.05."
+  ],
+  "answer": "1/10 of 0.5 = 0.05.",
+  "pic": {
+   "fp": "2ip2az",
+   "make": [
+    ["Build 0.5 with 5 tenths counters.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 5}]}],
+    ["Take 1 tenth. Exchange it for 10 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 1}, {"h": 10}]}],
+    ["Share the 10 hundredths into 10 equal groups. Each group gets 1 hundredth.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "0.01"}],
+    ["Do this for all 5 tenths. How many hundredths are in 1 group?", [{"k": "pv", "cols": "O . t h", "cnt": [{"t": 5}]}, {"k": "eq", "rows": ["1/10 of 5 tenths = ? hundredths"]}]]
+   ],
+   "see": [
+    ["This hundred square is 1 whole. Shade 0.5: 50 small squares.", {"k": "sq100", "n": 50, "names": ["0.5"]}],
+    ["Look at only the 50 shaded squares. They are 50 hundredths.", {"k": "arr", "r": 5, "c": 10, "c1": "o", "as": "sq", "top": "0.5 = 50 hundredths"}],
+    ["Cut them into 10 equal columns. 1 column is 1/10 of 0.5.", {"+": 1, "hc": [0]}],
+    ["1/10 is ÷ 10: the 5 moves 1 place right, from tenths to hundredths.", {"k": "pv", "cols": "O . t h", "rows": [["", "0.5"], ["÷ 10", "0.0?"]], "hl": ["h"], "ring": [[0, "t"]]}],
+    ["So write how much 1 column is.", [{"k": "arr", "r": 5, "c": 10, "c1": "o", "as": "sq", "hc": [0]}, {"k": "eq", "rows": ["1/10 of 0.5 = ?"]}]]
+   ]
+  },
+  "fill": ["0.05"]
+ },
+ "youdo-7": {
+  "goal": "We find: a 6 worth 1/10 of the 6 in 236.45.",
+  "steps": [
+   "The 6 in 236.45 is in the ones. It is worth 6.",
+   "1/10 of 6 is 6 ÷ 10 = 0.6. We need 6 tenths.",
+   "The 6 in 6.14 is 6 ones. No.",
+   "So the 6 in 41.67 is worth 0.6. Circle 41.67."
+  ],
+  "why": "Each place is worth 1/10 of the place to its left.",
+  "say": [
+   "This 6 is worth 6.",
+   "1/10 of 6 is 0.6.",
+   "Find a 6 in the tenths."
+  ],
+  "answer": "41.67: its 6 is worth 0.6, and 0.6 is 1/10 of 6.",
+  "pic": {
+   "fp": "p6chj0",
+   "make": [
+    ["Put 236.45 on a chart with number cards. Find the 6: 6 ones.", {"k": "pv", "cols": "H T O . t h", "rows": ["236.45"], "hl": ["O"], "ring": [[0, "O"]]}],
+    ["Take 1 one. Exchange it for 10 tenths. 1/10 of 1 is 1 tenth.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 1}, {"t": 10}]}],
+    ["Take 6 ones. 1/10 of each one is 1 tenth. That makes 6 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6}, {"t": 6}]}],
+    ["Put the 2 choices on the table. Touch the 6 on each card.", {"k": "cards", "items": ["41.67", "6.14"]}]
+   ],
+   "see": [
+    ["Find the 6 in 236.45. It is in the ones: it is worth 6.", {"k": "pv", "cols": "H T O . t h", "rows": ["236.45"], "hl": ["O"], "ring": [[0, "O"]]}],
+    ["1/10 of 6 is 6 ÷ 10 = 0.6. That is 1 place to the right: the tenths.", {"k": "pv", "cols": "H T O . t h", "rows": ["6", "0.6"], "move": [0, 1], "hl": ["t"]}],
+    ["Write each choice in the chart. Ring its 6. Read the name of the column.", {"k": "pv", "cols": "H T O . t h", "rows": ["41.67", "6.14"], "ring": [[0, "t"], [1, "O"]]}],
+    ["So circle the number with a 6 worth 0.6.", {"+": 1, "ring": []}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "A right angle is 90°.",
+   "One part is 35°. Take it away from 90°.",
+   "So 90° − 35° = 55°. The missing angle is 55°."
+  ],
+  "why": "The 2 parts fill the right angle. Together they make 90°.",
+  "say": [
+   "A right angle is 90 degrees.",
+   "90 take away 35 is 55.",
+   "The angle is 55 degrees."
+  ],
+  "answer": "The missing angle is 55°, because 35° + 55° = 90°.",
+  "pic": {
+   "fp": "mdjdaw",
+   "see": [
+    ["Look at the small square in the corner. It means a right angle: 90°.", {"k": "own", "marks": [["ring", 14, 144, 28, 28]], "crop": [-4, -4, 190, 182]}],
+    ["The line cuts the 90° into 2 parts. One part is 35°. The other part is ?", [{"k": "own", "marks": [["ring", 86.7, 123, 44, 28], ["ring", 48.9, 66, 28, 30]], "crop": [-4, -4, 190, 182], "h": 210}, {"k": "bar", "rows": [{"parts": [[35, "35°", "o"], [55, "?", "w"]], "top": "90°"}]}]],
+    ["So take 35° away from 90° to find the missing angle.", [{"k": "own", "marks": [["ring", 48.9, 66, 28, 30]], "crop": [-4, -4, 190, 182], "h": 210}, {"k": "eq", "rows": ["90° − 35° = ?"]}]]
+   ]
+  },
+  "fill": ["55", "55"]
+ },
+ "ido-0": {
+  "goal": "We find: how many times 3 the left 3 is worth.",
+  "steps": [
+   "The left 3 is in the tens place: 3 tens.",
+   "The right 3 is in the ones place: 3 ones.",
+   "The tens place is 1 place to the left of the ones place.",
+   "So 30 = 10 × 3."
+  ],
+  "why": "The place tells how much a digit is worth. Each place is 10 times the place on its right.",
+  "say": [
+   "3 tens are 30.",
+   "3 ones are 3.",
+   "30 is 10 times 3."
+  ],
+  "answer": "30 = 10 × 3. The left 3 is worth 10 times the right 3.",
+  "pic": {
+   "fp": "mbn09p",
+   "make": [
+    ["Build 33 with counters: 3 tens and 3 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 3}]}],
+    ["Take 1 ten. Put ones under it until they are the same. How many ones?", {"k": "bar", "rows": [{"parts": [[10, "1 ten", "o"]]}, {"parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [7, "? more", "w", "d"]]}]}],
+    ["Now take all 3 tens. Put groups of 3 ones under them. How many groups?", {"k": "bar", "rows": [{"parts": [[10, "3 tens", "o"]]}, {"parts": [[1, "3", "g"], [1, "3", "g"], [1, "3", "g"], [7, "? groups of 3", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the left 3. It is in the tens place. It means 3 tens.", {"k": "own", "marks": [["ring", 28, 52, 56, 46]], "crop": [-4, 0, 224, 116]}],
+    ["Look at the right 3. It is in the ones place. It means 3 ones.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 224, 116]}],
+    ["Draw a bar for 3 tens. Put groups of 3 under it. How many groups fill it?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 224, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[10, "3 tens", "o"]]}, {"parts": [[1, "3", "g"], [1, "3", "g"], [1, "3", "g"], [7, "? groups of 3", "w", "d"]]}]}]],
+    ["So write the value of the left 3, and how many times 3 it is.", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 224, 162], "h": 165}, {"k": "eq", "rows": ["? = ? × 3"]}]]
+   ]
+  },
+  "fill": ["10", "30", "10"]
+ },
+ "ido-1": {
+  "goal": "We find: how the two 4s in 0.44 compare.",
+  "steps": [
+   "The first 4 is in the tenths place. It is worth 0.4.",
+   "The next 4 is in the hundredths place. It is worth 0.04.",
+   "The tenths place is 1 place to the left of the hundredths place.",
+   "So 0.4 is 10 times 0.04, and 0.04 is 1/10 of 0.4."
+  ],
+  "why": "1 tenth is the same as 10 hundredths. The place on the left is always worth 10 times as much.",
+  "say": [
+   "4 tenths are 0.4.",
+   "0.4 is 10 times 0.04.",
+   "0.04 is 1 tenth of 0.4."
+  ],
+  "answer": "0.4 is 10 times 0.04. 0.04 is 1/10 of 0.4.",
+  "pic": {
+   "fp": "1jg5z9a",
+   "make": [
+    ["Build 0.44 with counters: 4 tenths and 4 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 4, "h": 4}]}],
+    ["Take a paper square of 100 small squares: 1 whole. Color 4 tenths. Color 4 hundredths on another.", {"k": "sq100", "n": [40, 4], "names": ["4 tenths", "4 hundredths"]}],
+    ["Put strips of 4 small squares on the 4 tenths. How many strips do you need?", {"k": "bar", "rows": [{"parts": [[10, "4 tenths", "o"]]}, {"parts": [[1, "4", "g"], [1, "4", "g"], [1, "4", "g"], [7, "? strips of 4", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 4 in the tenths. It is worth 0.4.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Look at the 4 in the hundredths. It is worth 0.04.", {"k": "own", "marks": [["ring", 236, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Color both on hundred squares. How many times does 0.04 fit into 0.4?", [{"k": "own", "marks": [["ring", 132, 52, 56, 46], ["ring", 236, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 120}, {"k": "sq100", "n": [40, 4], "names": ["0.4", "0.04"]}]],
+    ["Now go the other way. 0.04 is 1/10 of which number?", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 212.0, -40, "1/10 of", "r", 24]], "crop": [-4, -66, 328, 182], "h": 165}, {"k": "bar", "rows": [{"parts": [[10, "?", "o"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [7, "? parts of 0.04", "w", "d"]], "under": [[0, 0, "0.04"]]}]}]],
+    ["So write how many times 0.04 the 0.4 is. Then finish the 1/10 sentence.", [{"k": "own", "marks": [["line", 264, 4, 264, -12, "r"], ["line", 264, -12, 160, -12, "r"], ["arrow", 160, -12, 160, 4, "r"], ["t", 212.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 328, 162], "h": 165}, {"k": "eq", "rows": ["0.4 is ? times 0.04", "0.04 is 1/10 of ?"]}]]
+   ]
+  },
+  "fill": ["10", "10", "0.4"]
+ },
+ "ido-2": {
+  "goal": "We find: how many times 50 the 500 is.",
+  "steps": [
+   "The left 5 is in the hundreds place. It is worth 500.",
+   "The next 5 is in the tens place. It is worth 50.",
+   "The hundreds place is 1 place to the left of the tens place.",
+   "So 500 is 10 times 50."
+  ],
+  "why": "The place tells how much a digit is worth. Each place is 10 times the place on its right.",
+  "say": [
+   "5 hundreds are 500.",
+   "5 tens are 50.",
+   "500 is 10 times 50."
+  ],
+  "answer": "500 is 10 times 50.",
+  "pic": {
+   "fp": "p449al",
+   "make": [
+    ["Make 550 riyals: one QR 500 note and one QR 50 note.", {"k": "money", "items": ["QR 500", "QR 50"]}],
+    ["Exchange the QR 500 note for QR 50 notes. Put them in a line. Count until you have 500.", [{"k": "money", "items": ["QR 500"]}, {"k": "bar", "rows": [{"parts": [[500, "QR 500", "o"]]}, {"parts": [[50, "50", "g"], [50, "50", "g"], [50, "50", "g"], [350, "? more notes", "w", "d"]]}]}]],
+    ["Say it: \"QR 500 is ? times QR 50.\"", [{"k": "money", "items": ["QR 500", "QR 50"]}, {"k": "eq", "rows": ["500 = ? × 50"]}]]
+   ],
+   "see": [
+    ["Look at the left 5. It is in the hundreds place. It is worth 500.", {"k": "own", "marks": [["ring", 28, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Look at the next 5. It is in the tens place. It is worth 50.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Draw a bar for 500. Put 50s under it. How many 50s fill 500?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[10, "500", "o"]]}, {"parts": [[1, "50", "g"], [1, "50", "g"], [1, "50", "g"], [7, "? groups of 50", "w", "d"]]}]}]],
+    ["So write how many times 50 the 500 is.", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 328, 162], "h": 165}, {"k": "eq", "rows": ["500 is ? times 50"]}]]
+   ]
+  },
+  "fill": ["10", "10"]
+ },
+ "wedo-0": {
+  "goal": "We find: how many times 20 the 200 is.",
+  "steps": [
+   "The 2 in the hundreds place is worth 200.",
+   "The 2 in the tens place is worth 20.",
+   "The hundreds place is 1 place to the left of the tens place.",
+   "So 200 is 10 times 20: 200 = 10 × 20."
+  ],
+  "why": "The place tells how much a digit is worth. Each place is 10 times the place on its right.",
+  "say": [
+   "2 hundreds are 200.",
+   "2 tens are 20.",
+   "200 is 10 times 20."
+  ],
+  "answer": "200 is 10 times 20. 200 = 10 × 20.",
+  "pic": {
+   "fp": "2mlz3p",
+   "make": [
+    ["Make 222 riyals: one QR 200 note, two QR 10 notes and two QR 1 notes.", {"k": "money", "items": ["QR 200", "QR 10", "QR 10", "QR 1", "QR 1"]}],
+    ["Look at the 200 and the 20. The two QR 10 notes make QR 20.", {"k": "money", "items": ["QR 200", "QR 10", "QR 10"]}],
+    ["Put groups of QR 20 under the QR 200. How many groups do you need?", [{"k": "money", "items": ["QR 200"]}, {"k": "bar", "rows": [{"parts": [[10, "QR 200", "o"]]}, {"parts": [[1, "20", "g"], [1, "20", "g"], [1, "20", "g"], [7, "? groups of 20", "w", "d"]]}]}]]
+   ],
+   "see": [
+    ["Look at the 2 in the hundreds place. It is worth 200.", {"k": "own", "marks": [["ring", 28, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Look at the 2 in the tens place. It is worth 20.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Draw a bar for 200. Put 20s under it. How many 20s fill 200?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[10, "200", "o"]]}, {"parts": [[1, "20", "g"], [1, "20", "g"], [1, "20", "g"], [7, "? groups of 20", "w", "d"]]}]}]],
+    ["So write the same number in both boxes: how many times 20 is 200?", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 328, 162], "h": 170}, {"k": "eq", "rows": ["200 = ? × 20"]}]]
+   ]
+  },
+  "fill": ["10", "10"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is 0.6 10 times 6, or 1/10 of 6?",
+  "steps": [
+   "The 6 in the ones place is worth 6.",
+   "The 6 in the tenths place is worth 0.6.",
+   "The tenths place is 1 place to the right of the ones place. It is worth less.",
+   "So 0.6 is 1/10 of 6. Circle 1/10 of 6."
+  ],
+  "why": "Going 1 place to the right makes a digit worth 1/10 as much.",
+  "say": [
+   "6 ones are 6.",
+   "6 tenths are 0.6.",
+   "0.6 is 1 tenth of 6."
+  ],
+  "answer": "0.6 is 1/10 of 6.",
+  "pic": {
+   "fp": "1wcn2ov",
+   "make": [
+    ["Build 6 and 0.6 with counters: 6 ones and 6 tenths.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 6, "t": 6}]}],
+    ["Take 1 whole strip. Fold it into tenths. Color 1 tenth. Is it more or less than 1?", {"k": "frac", "items": [[10, 10, "1"], [1, 10, "1/10", "g"]]}],
+    ["Do this for 6 strips. Color 1 tenth of each strip. How much of the 6 is colored?", {"k": "frac", "items": [[1, 10, "", "g"], [1, 10, "", "g"], [1, 10, "", "g"], [1, 10, "", "g"], [1, 10, "", "g"], [1, 10, "", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 6 in the ones place. It is worth 6.", {"k": "own", "marks": [["ring", 28, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Look at the 6 in the tenths place. It is worth 0.6.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Draw both on a number line from 0. Is 0.6 more or less than 6?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "line", "lo": 0, "hi": 7, "step": 0.2, "lab": 1, "pts": [[0.6, "0.6", "g"], [6, "6", "o"]]}]],
+    ["Cut the line from 0 to 6 into 10 equal jumps. Look at the first jump: 0.6.", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "line", "lo": 0, "hi": 6, "step": 0.6, "lab": [0, 0.6, 6], "jumps": [[0, 0.6, ""], [0.6, 1.2, ""], [1.2, 1.8, ""], [1.8, 2.4, ""], [2.4, 3.0, ""], [3.0, 3.6, ""], [3.6, 4.2, ""], [4.2, 4.8, ""], [4.8, 5.4, ""], [5.4, 6.0, ""]]}]],
+    ["So circle the words that finish the sentence: 0.6 is ...", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "cards", "items": ["10 times 6", "1/10 of 6"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the value of each 7, and how they compare.",
+  "steps": [
+   "In A, the 7 is in the thousands place: 7 thousands.",
+   "In B, the 7 is in the hundreds place: 7 hundreds.",
+   "The thousands place is 1 place to the left of the hundreds place.",
+   "So A: 7,000. B: 700. 7,000 is 10 times 700."
+  ],
+  "why": "The place tells how much a digit is worth. Each place is 10 times the place on its right.",
+  "say": [
+   "7 thousands are 7,000.",
+   "7 hundreds are 700.",
+   "7,000 is 10 times 700."
+  ],
+  "answer": "A: 7,000. B: 700. 7,000 is 10 times 700.",
+  "pic": {
+   "fp": "1avn9g4",
+   "make": [
+    ["Build A, 7,342, with counters. Point to the 7 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 3, "T": 4, "O": 2}], "hl": ["Th"]}],
+    ["Build B, 2,734, with counters. Point to the 7 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 7, "T": 3, "O": 4}], "hl": ["H"]}],
+    ["Take 1 thousand from A. Put hundreds under it until they are the same. How many?", {"k": "bar", "rows": [{"parts": [[10, "1 thousand", "o"]]}, {"parts": [[1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [7, "? more", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at A. Find the 7. It is in the thousands place.", {"k": "own", "marks": [["ring", 66, 44, 52, 46]], "crop": [-2, -2, 436, 154]}],
+    ["Look at B. Find the 7. It is in the hundreds place.", {"k": "own", "marks": [["ring", 162, 98, 52, 46]], "crop": [-2, -2, 436, 154]}],
+    ["Write the value of each 7. Put 0s in the places after it.", [{"k": "own", "marks": [["ring", 66, 44, 52, 46], ["ring", 162, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "pv", "cols": "Th H T O", "rows": [["A", "7???"], ["B", "7??"]]}]],
+    ["Compare the 7s. How many bars of 7 hundreds fill 7 thousands?", [{"k": "own", "marks": [["ring", 66, 44, 52, 46], ["ring", 162, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "bar", "rows": [{"parts": [[10, "A: 7 thousands", "o"]]}, {"parts": [[1, "B", "g"], [1, "B", "g"], [1, "B", "g"], [7, "? times B", "w", "d"]]}]}]],
+    ["So write the value of each 7. Then write how many times B the value of A is.", [{"k": "own", "marks": [["ring", 66, 44, 52, 46], ["ring", 162, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "eq", "rows": ["A: ?     B: ?", "A is ? times B"]}]]
+   ]
+  },
+  "fill": ["7,000", "700", "10"]
+ },
+ "youdo-0": {
+  "goal": "We find: the value of each 5 in 55.",
+  "steps": [
+   "The left 5 is in the tens place: 5 tens.",
+   "The right 5 is in the ones place: 5 ones.",
+   "So the left 5 is worth 50 and the right 5 is worth 5."
+  ],
+  "why": "The digit is the same, but the place gives it a different value.",
+  "say": [
+   "5 tens are 50.",
+   "5 ones are 5."
+  ],
+  "answer": "Tens: 50. Ones: 5.",
+  "pic": {
+   "fp": "1lcjf3t",
+   "make": [
+    ["Build 55 with tens rods and ones cubes: 5 rods and 5 cubes.", {"k": "gk", "p": [["b10", 0, 5, 5]]}],
+    ["Touch each rod. Count in tens. Stop at the last rod.", {"k": "gk", "p": [["b10", 0, 5, 0]]}],
+    ["Touch each cube. Count in ones.", {"k": "gk", "p": [["b10", 0, 0, 5]]}]
+   ],
+   "see": [
+    ["Look at the chart. There is a 5 in the tens and a 5 in the ones.", {"k": "own", "marks": [], "crop": [-2, 0, 312, 146]}],
+    ["Look at the left 5. It means 5 tens. Count: 10, 20, 30 ...", [{"k": "own", "marks": [["ring", 47, 66, 64, 62]], "h": 150, "crop": [-2, 0, 312, 146]}, {"k": "bar", "rows": [{"n": [5, 10, "10"], "top": "?"}]}]],
+    ["Look at the right 5. It means 5 ones. Count: 1, 2, 3 ...", [{"k": "own", "marks": [["ring", 197, 66, 64, 62]], "h": 150, "crop": [-2, 0, 312, 146]}, {"k": "bar", "rows": [{"n": [5, 1, "1"], "top": "?"}]}]],
+    ["So write the value of each 5 in the chart.", {"k": "own", "marks": [["t", 79, 60, "value: ?", "r", 20], ["t", 229, 60, "value: ?", "r", 20]], "crop": [-2, 0, 312, 146]}]
+   ]
+  },
+  "fill": ["50", "5"]
+ },
+ "youdo-8": {
+  "goal": "We find: the number with a 3 worth 10 times the 3 in 527.31.",
+  "steps": [
+   "The 3 in 527.31 is in the tenths place. It is worth 0.3.",
+   "10 times 0.3 is 3. We need a 3 in the ones place.",
+   "In 82.03, the 3 is in the hundredths place: 0.03. No.",
+   "In 4,613.82, the 3 is in the ones place: 3. Yes.",
+   "So circle 4,613.82."
+  ],
+  "why": "10 times as much means 1 place to the left.",
+  "say": [
+   "This 3 is worth 0.3.",
+   "10 times 0.3 is 3.",
+   "We need a 3 in the ones."
+  ],
+  "answer": "4,613.82. Its 3 is worth 3, and 3 is 10 times 0.3.",
+  "pic": {
+   "fp": "izgkwv",
+   "make": [
+    ["Build 527.31 in a chart with number cards. Point to the 3.", {"k": "pv", "cols": "Th H T O . t h", "ring": [[0, "t"]], "rows": ["527.31"]}],
+    ["Put 4,613.82 and 82.03 under it. Keep the decimal points in one line.", {"k": "pv", "cols": "Th H T O . t h", "rows": ["527.31", "4,613.82", "82.03"]}],
+    ["Find the 3 in each number. Which 3 is in the place just left of the tenths?", {"k": "pv", "cols": "Th H T O . t h", "ring": [[0, "t"], [1, "O"], [2, "h"]], "rows": ["527.31", "4,613.82", "82.03"]}]
+   ],
+   "see": [
+    ["Look at 527.31. Find the 3. It is in the tenths. It is worth 0.3.", {"k": "own", "marks": [["ring", 340, 52, 56, 46]], "crop": [-4, 0, 536, 116]}],
+    ["10 times as much is 1 place to the left. 10 times 0.3 is 3.", {"k": "own", "marks": [["ring", 340, 52, 56, 46], ["line", 368, 4, 368, -12, "r"], ["line", 368, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 316.0, -28, "× 10", "r", 24]], "crop": [-4, -46, 536, 162]}],
+    ["Find the 3 in 4,613.82. Which place is it in?", [{"k": "own", "marks": [["ring", 340, 52, 56, 46], ["line", 368, 4, 368, -12, "r"], ["line", 368, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 316.0, -28, "× 10", "r", 24]], "crop": [-4, -46, 536, 162], "h": 140}, {"k": "pv", "cols": "Th H T O . t h", "ring": [[0, "O"]], "rows": ["4,613.82"]}]],
+    ["Find the 3 in 82.03. Which place is it in?", [{"k": "own", "marks": [["ring", 340, 52, 56, 46], ["line", 368, 4, 368, -12, "r"], ["line", 368, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 316.0, -28, "× 10", "r", 24]], "crop": [-4, -46, 536, 162], "h": 140}, {"k": "pv", "cols": "Th H T O . t h", "ring": [[0, "h"]], "rows": ["82.03"]}]],
+    ["So circle the number with a 3 worth 10 times 0.3.", [{"k": "own", "marks": [["ring", 340, 52, 56, 46], ["line", 368, 4, 368, -12, "r"], ["line", 368, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 316.0, -28, "× 10", "r", 24]], "crop": [-4, -46, 536, 162], "h": 140}, {"k": "cards", "items": ["4,613.82", "82.03"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: is 800 10 times 80, or 1/10 of 80?",
+  "steps": [
+   "The left 8 is in the hundreds place. It is worth 800.",
+   "The next 8 is in the tens place. It is worth 80.",
+   "800 is greater than 80; it cannot be 1/10 of 80.",
+   "So 800 is 10 times 80. Circle 10 times 80."
+  ],
+  "why": "The place tells how much a digit is worth. Each place is 10 times the place on its right.",
+  "say": [
+   "8 hundreds are 800.",
+   "8 tens are 80.",
+   "800 is 10 times 80."
+  ],
+  "answer": "800 is 10 times 80.",
+  "pic": {
+   "fp": "1ijizk2",
+   "make": [
+    ["Build 880 with counters: 8 hundreds and 8 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 8}]}],
+    ["Take 1 hundred. Put tens under it until they are the same. Is 1 hundred more than 1 ten?", {"k": "bar", "rows": [{"parts": [[10, "1 hundred", "o"]]}, {"parts": [[1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [7, "? more", "w", "d"]]}]}],
+    ["Now take all 8 hundreds. Put groups of 8 tens under them. Does 1 group fill it, or many?", {"k": "bar", "rows": [{"parts": [[10, "8 hundreds", "o"]]}, {"parts": [[1, "80", "g"], [1, "80", "g"], [1, "80", "g"], [7, "? groups of 80", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the left 8. It is in the hundreds place. It is worth 800.", {"k": "own", "marks": [["ring", 28, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Look at the next 8. It is in the tens place. It is worth 80.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116]}],
+    ["Draw a bar for 800 and a bar for 80. Which is longer?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[800, "800", "o"]]}, {"parts": [[80, "80", "g"]]}]}]],
+    ["1/10 of 80 is smaller than 80. 10 times 80 is bigger than 80. Which one is 800?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "bar", "rows": [{"lab": "800", "parts": [[800, "800", "o"]]}, {"lab": "80", "parts": [[80, "80", "g"]]}, {"lab": "1/10 of 80", "parts": [[8, "", "p"]]}]}]],
+    ["So circle the words that finish the sentence: 800 is ...", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "cards", "items": ["10 times 80", "1/10 of 80"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the value of each 3, and how they compare.",
+  "steps": [
+   "The first 3 is in the tenths place: 3 tenths.",
+   "The next 3 is in the hundredths place: 3 hundredths.",
+   "The tenths place is 1 place to the left of the hundredths place.",
+   "So the values are 0.3 and 0.03, and 0.3 is 10 times 0.03."
+  ],
+  "why": "1 tenth is the same as 10 hundredths. 3 tenths is the same as 30 hundredths.",
+  "say": [
+   "3 tenths are 0.3.",
+   "3 hundredths are 0.03.",
+   "0.3 is 10 times 0.03."
+  ],
+  "answer": "Tenths: 0.3. Hundredths: 0.03. 0.3 is 10 times 0.03.",
+  "pic": {
+   "fp": "1p5k11h",
+   "make": [
+    ["Build 0.33 with counters: 3 tenths and 3 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 3, "h": 3}]}],
+    ["Take 2 paper squares of 100 small squares. Color 3 tenths on one. Color 3 hundredths on the other.", {"k": "sq100", "n": [30, 3], "names": ["3 tenths", "3 hundredths"]}],
+    ["Put strips of 3 small squares on the 3 tenths. How many strips do you need?", {"k": "bar", "rows": [{"parts": [[10, "3 tenths", "o"]]}, {"parts": [[1, "3", "g"], [1, "3", "g"], [1, "3", "g"], [7, "? strips of 3", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 2 digits 3. One is in the tenths. One is in the hundredths.", {"k": "own", "marks": [["ring", 197, 66, 64, 62], ["ring", 347, 66, 64, 62]], "crop": [-2, 0, 462, 146]}],
+    ["Look at the tenths. 3 columns of the square are colored. Write this as a decimal.", [{"k": "own", "marks": [["ring", 197, 66, 64, 62]], "h": 140, "crop": [-2, 0, 462, 146]}, {"k": "sq100", "n": 30, "names": ["3 tenths = ?"]}]],
+    ["Look at the hundredths. 3 small squares are colored. Write this as a decimal.", [{"k": "own", "marks": [["ring", 347, 66, 64, 62]], "h": 140, "crop": [-2, 0, 462, 146]}, {"k": "sq100", "n": 3, "names": ["3 hundredths = ?"]}]],
+    ["Compare them. How many groups of 3 hundredths fill 3 tenths?", [{"k": "own", "marks": [["ring", 197, 66, 64, 62], ["ring", 347, 66, 64, 62]], "h": 140, "crop": [-2, 0, 462, 146]}, {"k": "bar", "rows": [{"parts": [[10, "3 tenths", "o"]]}, {"parts": [[1, "3", "g"], [1, "3", "g"], [1, "3", "g"], [7, "? groups of 3 hundredths", "w", "d"]]}]}]],
+    ["So write the 2 values. Then write how many times the right one fits in the left one.", {"k": "own", "marks": [["t", 229, 60, "value: ?", "r", 20], ["t", 379, 60, "value: ?", "r", 20], ["line", 379, 4, 379, -12, "r"], ["line", 379, -12, 229, -12, "r"], ["arrow", 229, -12, 229, 4, "r"], ["t", 304, -28, "× ?", "r", 24]], "crop": [-2, -46, 462, 192]}]
+   ]
+  },
+  "fill": ["0.3", "0.03", "10"]
+ },
+ "youdo-9": {
+  "goal": "We decide: is Sami right or wrong?",
+  "steps": [
+   "The 7 in the ones place is worth 7.",
+   "The 7 in the tenths place is worth 0.7. It is less than 7.",
+   "Sami looks the wrong way. The ones place is on the left. It is worth more.",
+   "So Sami is wrong. 7 is 10 times 0.7."
+  ],
+  "why": "Each place is worth 10 times the place on its right. 0.7 is only 1/10 of 7.",
+  "say": [
+   "7 ones are 7.",
+   "7 tenths are 0.7.",
+   "7 is 10 times 0.7."
+  ],
+  "answer": "Sami is wrong. 7 is 10 times 0.7.",
+  "pic": {
+   "fp": "427otd",
+   "make": [
+    ["Build 7.7 with counters: 7 ones and 7 tenths.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 7, "t": 7}]}],
+    ["Take 1 one. Put tenths under it until they are the same. Which is worth more, 1 or 0.1?", {"k": "bar", "rows": [{"parts": [[10, "1 one", "o"]]}, {"parts": [[1, "0.1", "g"], [1, "0.1", "g"], [1, "0.1", "g"], [7, "? more", "w", "d"]]}]}],
+    ["Now take all 7 ones. Put groups of 7 tenths under them. How many groups?", {"k": "bar", "rows": [{"parts": [[10, "7 ones", "o"]]}, {"parts": [[1, "0.7", "g"], [1, "0.7", "g"], [1, "0.7", "g"], [7, "? groups of 0.7", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 7 in the ones place. It is worth 7.", {"k": "own", "marks": [["ring", 28, 52, 56, 46]], "crop": [-4, 0, 224, 116]}],
+    ["Look at the 7 in the tenths place. It is worth 0.7. Sami says this 7 is worth more.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 224, 116]}],
+    ["Draw a bar for 7 and a bar for 0.7. Which is longer?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 224, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[7, "7", "o"]]}, {"parts": [[0.7, "0.7", "g"]]}]}]],
+    ["Put more 0.7s under the 7. How many 0.7s fill 7?", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 224, 162], "h": 140}, {"k": "bar", "rows": [{"parts": [[10, "7", "o"]]}, {"parts": [[1, "0.7", "g"], [1, "0.7", "g"], [1, "0.7", "g"], [7, "? groups of 0.7", "w", "d"]]}]}]],
+    ["So circle right or wrong. Then complete the sentence.", [{"k": "cards", "items": ["Sami is right.", "Sami is wrong."]}, {"k": "eq", "rows": ["7 = ? × 0.7"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: how many times 0.4 the 4 is.",
+  "steps": [
+   "The 4 in the ones place is worth 4.",
+   "The 4 in the tenths place is worth 0.4.",
+   "The ones place is 1 place to the left of the tenths place.",
+   "So 4 = 10 × 0.4."
+  ],
+  "why": "1 one is the same as 10 tenths. The place on the left is always worth 10 times as much.",
+  "say": [
+   "4 ones are 4.",
+   "4 tenths are 0.4.",
+   "4 is 10 times 0.4."
+  ],
+  "answer": "4 = 10 × 0.4. 4 is 10 times 0.4.",
+  "pic": {
+   "fp": "1ng2hl9",
+   "make": [
+    ["Build 4.4 with counters: 4 ones and 4 tenths.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 4}]}],
+    ["Take 1 one. Put tenths under it until they are the same. How many tenths?", {"k": "bar", "rows": [{"parts": [[10, "1 one", "o"]]}, {"parts": [[1, "0.1", "g"], [1, "0.1", "g"], [1, "0.1", "g"], [7, "? more", "w", "d"]]}]}],
+    ["Now take all 4 ones. Put groups of 4 tenths under them. How many groups?", {"k": "bar", "rows": [{"parts": [[10, "4 ones", "o"]]}, {"parts": [[1, "0.4", "g"], [1, "0.4", "g"], [1, "0.4", "g"], [7, "? groups of 0.4", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 4 in the ones place. It is worth 4.", {"k": "own", "marks": [["ring", 28, 52, 56, 46]], "crop": [-4, 0, 224, 116]}],
+    ["Look at the 4 in the tenths place. It is worth 0.4.", {"k": "own", "marks": [["ring", 132, 52, 56, 46]], "crop": [-4, 0, 224, 116]}],
+    ["Draw a bar for 4. Put 0.4s under it. How many 0.4s fill 4?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 224, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[10, "4", "o"]]}, {"parts": [[1, "0.4", "g"], [1, "0.4", "g"], [1, "0.4", "g"], [7, "? groups of 0.4", "w", "d"]]}]}]],
+    ["So write how many times 0.4 the 4 is.", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 224, 162], "h": 165}, {"k": "eq", "rows": ["4 = ? × 0.4"]}]]
+   ]
+  },
+  "fill": ["10", "10"]
+ },
+ "exit-0": {
+  "goal": "We find: the number with an 8 worth 1/10 of the 8 in 157.82.",
+  "steps": [
+   "The 8 in 157.82 is in the tenths. It is worth 0.8.",
+   "1/10 of 0.8 is 0.08. We need an 8 in the hundredths.",
+   "Write the 4 choices in a chart. Look down the hundredths.",
+   "So circle b) 3.08. Its 8 is worth 0.08."
+  ],
+  "why": "Each place is worth 1/10 of the place to its left.",
+  "say": [
+   "This 8 is worth 0.8.",
+   "1/10 of 0.8 is 0.08.",
+   "3.08 has 8 hundredths."
+  ],
+  "answer": "b) 3.08",
+  "keep": [-1, {"k": "pv", "cols": "H T O . t h", "rows": ["157.82"], "ring": [[0, "t"]]}, [{"k": "eq", "rows": ["1/10 of 0.8 = 0.08"]}, {"k": "pv", "cols": "H T O . t h", "rows": ["0.08"], "hl": ["h"]}], {"k": "pv", "cols": "H T O . t h", "rows": [["a)", "82.4"], ["b)", "3.08"], ["c)", "618.5"], ["d)", "0.8"]], "hl": ["h"]}, {"k": "pv", "cols": "H T O . t h", "rows": [["a)", "82.4"], ["b)", "3.08"], ["c)", "618.5"], ["d)", "0.8"]], "hl": ["h"], "ring": [[1, "h"]]}]
+ },
+ "youdo-10": {
+  "goal": "We find: the value of each 6, and how they compare.",
+  "steps": [
+   "In A, the 6 is in the hundreds place: 6 hundreds.",
+   "In B, the 6 is in the tens place: 6 tens.",
+   "The hundreds place is 1 place to the left of the tens place.",
+   "So A: 600. B: 60. 600 is 10 times 60."
+  ],
+  "why": "The place tells how much a digit is worth. Each place is 10 times the place on its right.",
+  "say": [
+   "6 hundreds are 600.",
+   "6 tens are 60.",
+   "600 is 10 times 60."
+  ],
+  "answer": "A: 600. B: 60. 600 is 10 times 60.",
+  "pic": {"fp": "1kdylr", "make": [["Build A, 8,651, with counters. Point to the 6 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8, "H": 6, "T": 5, "O": 1}], "hl": ["H"]}], ["Build B, 3,862, with counters. Point to the 6 tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 6, "O": 2}], "hl": ["T"]}], ["Take 1 hundred from A. Put tens under it until they are the same. How many?", {"k": "bar", "rows": [{"parts": [[10, "1 hundred", "o"]]}, {"parts": [[1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [7, "? more", "w", "d"]]}]}]], "see": [["Look at A. Find the 6. It is in the hundreds place.", {"k": "own", "marks": [["ring", 162, 44, 52, 46]], "crop": [-2, -2, 436, 154]}], ["Look at B. Find the 6. It is in the tens place.", {"k": "own", "marks": [["ring", 258, 98, 52, 46]], "crop": [-2, -2, 436, 154]}], ["Write the value of each 6. Put 0s in the places after it.", [{"k": "own", "marks": [["ring", 162, 44, 52, 46], ["ring", 258, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "pv", "cols": "Th H T O", "rows": [["A", "6??"], ["B", "6?"]]}]], ["Compare the 6s. How many bars of 6 tens fill 6 hundreds?", [{"k": "own", "marks": [["ring", 162, 44, 52, 46], ["ring", 258, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "bar", "rows": [{"parts": [[10, "A: 6 hundreds", "o"]]}, {"parts": [[1, "B", "g"], [1, "B", "g"], [1, "B", "g"], [7, "? times B", "w", "d"]]}]}]], ["So write the value of each 6. Then write how many times B the value of A is.", [{"k": "own", "marks": [["ring", 162, 44, 52, 46], ["ring", 258, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "eq", "rows": ["A: ?     B: ?", "A is ? times B"]}]]]},
+  "fill": [
+   "600",
+   "60",
+   "10"
+  ],
+  "ask": "Find the value of the 6 in each number. Compare. // A: [600], B: [60], A is [10] times B."
  }
 }

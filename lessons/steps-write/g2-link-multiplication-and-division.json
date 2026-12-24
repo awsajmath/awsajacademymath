@@ -160,5 +160,248 @@
    "36 + 23 = 59."
   ],
   "answer": "36 + 23 = 59."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 2 = ?",
+  "steps": [
+   "8 × 2 is 8 groups of 2.",
+   "Count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "So 8 × 2 = 16."
+  ],
+  "why": "8 groups of 2 make 16.",
+  "say": [
+   "8 groups of 2.",
+   "8 × 2 = 16."
+  ],
+  "answer": "8 × 2 = 16."
+ },
+ "wedo-1": {
+  "goal": "We find: 60 ÷ 3 = ?",
+  "steps": [
+   "Use the fact: 6 ÷ 3 = 2.",
+   "60 is 6 tens.",
+   "6 tens ÷ 3 = 2 tens.",
+   "So 60 ÷ 3 = 20."
+  ],
+  "why": "The fact is the same, but we share tens, not ones.",
+  "say": [
+   "6 ÷ 3 = 2.",
+   "6 tens ÷ 3 = 2 tens.",
+   "60 ÷ 3 = 20."
+  ],
+  "answer": "6 tens ÷ 3 = 2 tens. 60 ÷ 3 = 20."
+ },
+ "youdo-2": {
+  "goal": "We find: 90 ÷ 3 = ?",
+  "steps": [
+   "Use the fact: 9 ÷ 3 = 3.",
+   "90 is 9 tens.",
+   "9 tens ÷ 3 = 3 tens.",
+   "So 90 ÷ 3 = 30."
+  ],
+  "why": "The fact is the same, but we share tens, not ones.",
+  "say": [
+   "9 ÷ 3 = 3.",
+   "9 tens ÷ 3 = 3 tens.",
+   "90 ÷ 3 = 30."
+  ],
+  "answer": "90 ÷ 3 = 30."
+ },
+ "youdo-4": {
+  "goal": "We find: 80 ÷ 4 = ?",
+  "steps": [
+   "Use the fact: 8 ÷ 4 = 2.",
+   "80 is 8 tens.",
+   "8 tens ÷ 4 = 2 tens.",
+   "So 80 ÷ 4 = 20: circle b) 20."
+  ],
+  "why": "The fact is the same, but we share tens, not ones.",
+  "say": [
+   "8 ÷ 4 = 2.",
+   "8 tens ÷ 4 = 2 tens.",
+   "80 ÷ 4 = 20."
+  ],
+  "answer": "80 ÷ 4 = b) 20.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], {"gap": 30}], ["eq", "8 tens ÷ 4 = 2 tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], {"gap": 30}], ["eq", "80 ÷ 4 = {b:20}", 38], ["opt", ["a) 2", "b) 20", "c) 200", "d) 320"], {}]]}]
+ },
+ "wedo-2": {
+  "goal": "We decide: is 240 ÷ 80 = 30?",
+  "steps": [
+   "24 ÷ 8 = 3.",
+   "240 is 24 tens. 80 is 8 tens.",
+   "24 tens has 3 groups of 8 tens: 80, 160, 240.",
+   "So circle False. 240 ÷ 80 = 3, not 30."
+  ],
+  "why": "Both numbers are tens, and the number of groups stays the same.",
+  "say": [
+   "24 ÷ 8 = 3.",
+   "24 tens ÷ 8 tens = 3.",
+   "240 ÷ 80 = 3."
+  ],
+  "answer": "False. 24 ÷ 8 = 3 and 240 ÷ 80 = 3.",
+  "keep": [{"k": "gk", "p": [["grp", 3, 8, {"k": "ring"}], ["eq", "24 ÷ 8 = 3", 38]]}, 1, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "80"}], ["b10", 0, 8, 0, {"lab": "160"}], ["b10", 0, 8, 0, {"lab": "240"}], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "80"}], ["b10", 0, 8, 0, {"lab": "80"}], ["b10", 0, 8, 0, {"lab": "80"}], {"gap": 30}], ["eq", "240 ÷ 80 = {b:3}", 38], ["opt", ["True", "False"], {}]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: 5 × 40 = ? and 50 × 4 = ?",
+  "steps": [
+   "Use the fact: 5 × 4 = 20.",
+   "5 × 4 tens = 20 tens.",
+   "5 tens × 4 = 20 tens.",
+   "So 5 × 40 = 200 and 50 × 4 = 200."
+  ],
+  "why": "One number is 10 times as big, and the answer is 10 times as big.",
+  "say": [
+   "5 × 4 = 20.",
+   "5 × 4 tens = 20 tens.",
+   "20 tens is 200."
+  ],
+  "answer": "5 × 40 = 200 and 50 × 4 = 200.",
+  "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 30}], ["eq", "5 × 4 tens = 20 tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 5, 0, {"lab": "50"}], {"gap": 30}], ["eq", "5 tens × 4 = 20 tens", 32]]}, {"k": "gk", "p": [["b10", 2, 0, 0, {"lab": "20 tens = 200"}], ["eq", "5 × 40 = {b:200}", 38], ["eq", "50 × 4 = {b:200}", 38]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: ? × 4 = 80 and 60 ÷ ? = 20",
+  "steps": [
+   "80 is 8 tens. 2 × 4 = 8, and 2 tens × 4 = 8 tens.",
+   "2 tens is 20.",
+   "60 is 6 tens. 20 is 2 tens. 6 ÷ 3 = 2.",
+   "So 20 × 4 = 80 and 60 ÷ 3 = 20."
+  ],
+  "why": "We use facts we know with tens.",
+  "say": [
+   "2 tens × 4 = 8 tens.",
+   "20 × 4 = 80.",
+   "60 ÷ 3 = 20."
+  ],
+  "answer": "20 × 4 = 80 and 60 ÷ 3 = 20.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], {"gap": 30}], ["eq", "2 tens × 4 = 8 tens", 32]]}, {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "2 tens = 20"}]]}, {"k": "gk", "p": [["grp", 3, 2, {"t": "2 tens", "k": "box"}], ["eq", "6 tens ÷ 3 = 2 tens", 32]]}, {"k": "gk", "p": [["bar", [["", [[20, "20", "b"], [20, "20", "b"], [20, "20", "b"], [20, "20", "b"]]]], {"top": "80"}], ["eq", "{b:20} × 4 = 80", 38], ["bar", [["", [[20, "20", "y"], [20, "20", "y"], [20, "20", "y"]]]], {"top": "60"}], ["eq", "60 ÷ {b:3} = 20", 38]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: 150 ÷ 5 = ?",
+  "steps": [
+   "150 is 15 tens.",
+   "15 ÷ 5 = 3.",
+   "15 tens ÷ 5 = 3 tens.",
+   "So 150 ÷ 5 = 30: 30 pencils in 1 box."
+  ],
+  "why": "The fact is the same, but we share tens, not ones.",
+  "say": [
+   "15 ÷ 5 = 3.",
+   "15 tens ÷ 5 = 3 tens.",
+   "30 pencils in 1 box."
+  ],
+  "answer": "15 ÷ 5 = 3 and 150 ÷ 5 = 30. There are 30 pencils in 1 box.",
+  "keep": [2, {"k": "gk", "p": [["grp", 5, 3, {"k": "ring"}], ["eq", "15 ÷ 5 = 3", 38]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "1 box"}], ["b10", 0, 3, 0, {"lab": "1 box"}], ["b10", 0, 3, 0, {"lab": "1 box"}], ["b10", 0, 3, 0, {"lab": "1 box"}], ["b10", 0, 3, 0, {"lab": "1 box"}], {"gap": 30}], ["eq", "15 tens ÷ 5 = 3 tens", 32]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [30, "30", "b"], [30, "30", "b"], [30, "30", "b"], [30, "30", "b"]]]], {"top": "150 pencils"}], ["eq", "15 ÷ 5 = {b:3}", 38], ["eq", "150 ÷ 5 = {b:30}", 38], ["t", "30 pencils in 1 box", "b", 26]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: 40 × 3 = ? and 40 × 30 = ?",
+  "steps": [
+   "4 × 3 = 12.",
+   "40 × 3 is 12 tens: 120.",
+   "40 × 30 is 10 times as big as 40 × 3.",
+   "Amir made both numbers 10 times as big, but gave the total for only one.",
+   "So 40 × 3 = 120 and 40 × 30 = 1,200. Amir is wrong."
+  ],
+  "why": "Two numbers 10 times as big make the total 100 times as big.",
+  "say": [
+   "40 × 3 = 120.",
+   "40 × 30 is 10 times 120.",
+   "40 × 30 = 1,200."
+  ],
+  "answer": "40 × 3 = 120. 40 × 30 = 1,200, not 120.",
+  "keep": [{"k": "gk", "p": [["arr", 4, 3, {}], ["eq", "4 × 3 = 12", 38]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 30}], ["eq", "40 × 3 = 120", 38]]}, 2, 3, {"k": "gk", "p": [["eq", "40 × 3 = {b:120}", 38], ["eq", "40 × 30 = {b:1,200}", 38], ["t", "Amir’s 120 is only 40 × 3.", "k", 26]]}]
+ },
+ "ido-1": {
+  "goal": "We find: 3 × 40 and 120 ÷ 3.",
+  "steps": [
+   "1 row is 4 tens. That is 40.",
+   "3 rows: 40, 80, 120. 3 × 40 = 120.",
+   "Share 12 tens into 3 rows. Each row has 4 tens.",
+   "So 3 × 40 = 120 and 120 ÷ 3 = 40."
+  ],
+  "why": "Division undoes multiplication. The same 12 tens show both facts.",
+  "say": [
+   "3 groups of 40 is 120.",
+   "120 ÷ 3 = 40.",
+   "12 tens in 3 rows."
+  ],
+  "answer": "3 × 40 = 120 and 120 ÷ 3 = 40.",
+  "pic": {
+   "fp": "zg6jsa",
+   "make": [
+    ["Take ten rods. Put down 1 row of 4 rods. 4 tens is 40.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 60}]]}],
+    ["Make 3 rows of 4 rods. This is 3 × 40. Count on in 40s: 40, 80, and one more row.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 60}], ["row", ["b10", 0, 4, 0, {"lab": "80"}], {"gap": 60}], ["row", ["b10", 0, 4, 0, {"lab": "?"}], {"gap": 60}]]}],
+    ["Push all 12 rods together. Now share them into 3 equal groups. Put 1 rod in each group.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 1, 0, {"lab": "group 1"}], ["b10", 0, 1, 0, {"lab": "group 2"}], ["b10", 0, 1, 0, {"lab": "group 3"}]]]}],
+    ["Put 1 more rod in each group. Go on until all the rods are gone. How many are in each group?", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}]]]}]
+   ],
+   "see": [
+    ["Look at the counters. Each counter is 10. There are 3 rows.", {"k": "own"}],
+    ["Look at 1 row: 10, 20, 30, 40. 1 row is 40.", {"k": "own", "marks": [["path", "M40,38 H182 V76 H40 Z", "r"], ["t", 384, 57, "40", "n", 24]], "crop": [0, 0, 430, 170]}],
+    ["3 × 40 is 3 rows. Count on in 40s: 40, 80, and one more row.", {"k": "own", "marks": [["path", "M40,38 H182 V76 H40 Z", "r"], ["path", "M40,82 H182 V120 H40 Z", "r"], ["path", "M40,126 H182 V164 H40 Z", "r"], ["t", 384, 57, "40", "n", 24], ["t", 384, 101, "80", "n", 24], ["t", 384, 145, "?", "n", 24]], "crop": [0, 0, 430, 170]}],
+    ["120 ÷ 3 shares the same counters into 3 rows. Look at 1 row again.", {"k": "own", "marks": [["path", "M40,38 H182 V76 H40 Z", "g"], ["t", 384, 57, "?", "n", 24]], "crop": [0, 0, 430, 170]}],
+    ["So write the two answers. The same picture shows both facts.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["3 × 40 = ?", "120 ÷ 3 = ?"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 120 ÷ 4 = 3 true or false?",
+  "steps": [
+   "Use a fact you know: 12 ÷ 4 = 3.",
+   "120 is 12 tens. 12 tens ÷ 4 = 3 tens.",
+   "3 tens is 30, not 3.",
+   "So 120 ÷ 4 = 30. Circle False."
+  ],
+  "why": "We share 12 tens, not 12 ones. Each group gets 3 tens, not 3 ones.",
+  "say": [
+   "12 ÷ 4 = 3.",
+   "12 tens ÷ 4 = 3 tens.",
+   "3 tens is 30. False."
+  ],
+  "answer": "False. 120 ÷ 4 = 30.",
+  "pic": {
+   "fp": "6cbdgg",
+   "first": true,
+   "make": [
+    ["Take 12 ten rods. 12 tens is 120.", {"k": "gk", "p": [["b10", 0, 12, 0, {"lab": "120"}]]}],
+    ["Share the rods into 4 equal groups. Put 1 rod in each group.", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 1, 0, {"lab": "group 1"}], ["b10", 0, 1, 0, {"lab": "group 2"}], ["b10", 0, 1, 0, {"lab": "group 3"}], ["b10", 0, 1, 0, {"lab": "group 4"}]]]}],
+    ["Put 1 more rod in each group. Go on until all the rods are gone. How much is in 1 group?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], ["b10", 0, 2, 0, {"lab": "group 4"}]]]}]
+   ],
+   "see": [
+    ["Use a fact you know: 12 ÷ 4 = 3.", {"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 3, "lab": "3"}], ["cu", [[3, "r"]], {"per": 3, "lab": "3"}], ["cu", [[3, "r"]], {"per": 3, "lab": "3"}], ["cu", [[3, "r"]], {"per": 3, "lab": "3"}]], ["eq", "12 ÷ 4 = 3", 36]]}],
+    ["Now each counter is a ten. 12 tens ÷ 4 = 3 tens. How much is 3 tens?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}]], ["eq", "12 tens ÷ 4 = 3 tens", 32]]}],
+    ["So look at the number after =. Is it the same as 1 group of rods?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "1 group"}], ["eq", "120 ÷ 4 = 3", 40]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: 80 ÷ 2 and 80 ÷ 4.",
+  "steps": [
+   "Read the fact: 8 ÷ 2 = 4. Then 8 ÷ 4 = 2.",
+   "80 is 8 tens. Share 8 tens into 2 groups: 4 tens in each group.",
+   "Share 8 tens into 4 groups: 2 tens in each group.",
+   "So 80 ÷ 2 = 40 and 80 ÷ 4 = 20."
+  ],
+  "why": "8 tens work like 8 ones. The answer is in tens.",
+  "say": [
+   "8 ÷ 2 = 4.",
+   "80 is 8 tens.",
+   "Now say it in tens."
+  ],
+  "answer": "80 ÷ 2 = 40 and 80 ÷ 4 = 20.",
+  "keep": [[{"k": "grp", "n": 2, "each": 4}, {"k": "eq", "rows": ["8 ÷ 2 = 4", "8 ÷ 4 = 2"]}], [{"k": "grp", "n": 2, "each": 0, "as": "txt", "t": "4 tens"}, {"k": "eq", "rows": ["8 tens ÷ 2 = 4 tens"]}], [{"k": "grp", "n": 4, "each": 0, "as": "txt", "t": "2 tens"}, {"k": "eq", "rows": ["8 tens ÷ 4 = 2 tens"]}], [{"k": "bar", "rows": [{"n": [2, 40, "40", "r"], "top": "80"}, {"n": [4, 20, "20", "b"]}]}, {"k": "eq", "rows": ["80 ÷ 2 = 40", "80 ÷ 4 = 20"]}]],
+  "pic": {"fp": "mab0g6", "make": [
+    ["Put 8 cubes in 2 equal groups: 4 in each group.", [{"k": "grp", "n": 2, "each": 4, "as": "cube"}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}]],
+    ["Change each cube to a ten rod. How many in each group?", [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "?"}], ["b10", 0, 4, 0, {"lab": "?"}], {"gap": 90}]]}, {"k": "eq", "rows": ["80 ÷ 2 = ?"]}]],
+    ["Now put 8 cubes in 4 equal groups: 2 in each group.", [{"k": "grp", "n": 4, "each": 2, "as": "cube"}, {"k": "eq", "rows": ["8 ÷ 4 = 2"]}]],
+    ["Change each cube to a ten rod. How many in each group?", [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}], {"gap": 70}]]}, {"k": "eq", "rows": ["80 ÷ 4 = ?"]}]]], "see": [
+    ["We know 8 ÷ 2 = 4. Now draw 80. It is 8 tens.", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}]}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}]],
+    ["Cut 80 into 2 equal parts. How many tens in each part?", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "? tens", "r"]}]}, {"k": "eq", "rows": ["8 tens ÷ 2 = ? tens"]}]],
+    ["Now cut 80 into 4 equal parts. How many tens in each?", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "4 tens", "r"]}, {"n": [4, 20, "? tens", "b"]}]}, {"k": "eq", "rows": ["8 tens ÷ 4 = ? tens"]}]],
+    ["So change the tens to numbers. Write the 2 answers.", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "4 tens", "r"]}, {"n": [4, 20, "2 tens", "b"]}]}, {"k": "eq", "rows": ["80 ÷ 2 = ?", "80 ÷ 4 = ?"]}]]]}
  }
 }

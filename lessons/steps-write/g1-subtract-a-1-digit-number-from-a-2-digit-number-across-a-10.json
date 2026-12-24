@@ -5,10 +5,10 @@
    "Look at each shape.",
    "Run your finger along each side.",
    "Feel for a corner (vertex), where 2 sides meet.",
-   "The circle is curved all the way round. No corners.",
+   "The circle is curved all the way around. No corners.",
    "So circle the circle."
   ],
-  "why": "A circle is curved all the way round, so it has no corners.",
+  "why": "A circle is curved all the way around, so it has no corners.",
   "say": [
    "A circle is curved.",
    "It has no corners.",
@@ -67,44 +67,64 @@
  "ido-0": {
   "goal": "We find: 45 − 8 = ?",
   "steps": [
-   "From 45, jump back 5 to reach 40.",
-   "Split 8: 5 and 3.",
-   "45 − 5 = 40.",
-   "40 − 3 = 37.",
-   "So 8 is 5 and 3, 45 − 5 = 40, and 40 − 3 = 37."
+   "8 is 5 and 3.",
+   "Start at 45. Jump back 5 to the ten.",
+   "Jump back 3 more.",
+   "So 45 − 5 = 40 and 40 − 3 = 37. 45 − 8 = 37."
   ],
-  "why": "We took 5 to get to 40. Then 3 more. 5 and 3 make 8.",
+  "why": "We get to the ten first. Then we take away the rest.",
   "say": [
    "8 is 5 and 3.",
-   "45 − 5 = 40.",
-   "40 − 3 = 37."
+   "Jump back 5 to 40.",
+   "45 − 8 = 37."
   ],
-  "answer": "8 is 5 and 3. 45 − 5 = 40. 40 − 3 = 37, so 45 − 8 = 37."
+  "answer": "8 is 5 and 3. 45 − 5 = 40. 40 − 3 = 37. 45 − 8 = 37.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 36, 46, 1, {"j": [[45, 40, "−5", 0], [40, 37, "−3", 1]], "m": {"45": "r", "40": "k", "37": "?"}}]]}, {"k": "gk", "p": [["nl", 36, 46, 1, {"j": [[45, 40, "−5", 0], [40, 37, "−3", 1]], "m": {"45": "r", "40": "k", "37": "b"}}], ["eq", "{r:45} − {b:8} = [37]", 40]]}]
  },
  "ido-1": {
   "goal": "We find: 23 − 7 = ?",
   "steps": [
-   "23 is 2 tens and 3 ones.",
-   "3 ones: not enough to take 7.",
-   "Exchange 1 ten for 10 ones: 1 ten and 13 ones.",
-   "13 − 7 = 6. 1 ten and 6 ones is 16.",
-   "So 23 − 7 = 16."
+   "23 is 2 tens and 3 ones. 3 ones are not enough.",
+   "Exchange 1 ten for 10 ones.",
+   "Now there is 1 ten and 13 ones.",
+   "13 − 7 = 6. 6 ones are left.",
+   "So 1 ten and 6 ones is 16. 23 − 7 = 16."
   ],
-  "why": "The number is still 23 after the exchange. Check on the number line: 23 − 3 = 20, 20 − 4 = 16.",
+  "why": "The number is still 23 after the exchange. 1 ten and 13 ones make 23.",
   "say": [
    "Not enough ones.",
    "Exchange 1 ten for 10 ones.",
    "13 − 7 = 6.",
    "23 − 7 = 16."
   ],
-  "answer": "Exchange 1 ten for 10 ones: 13 − 7 = 6, so 23 − 7 = 16."
+  "answer": "Exchange 1 ten for 10 ones: 13 − 7 = 6. Then 23 − 7 = 16.",
+  "pic": {
+   "fp": "1abo6rm",
+   "make": [
+    ["Build 23: 2 rods and 3 cubes.", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}]]}],
+    ["We need to take 7 cubes. Do we have 7?", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"lab": "23"}], ["t", "take 7?", "r", 28], {"gap": 60}]]}],
+    ["No, only 3. Exchange 1 rod for 10 cubes. How many cubes now?", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"x": [0, 1, 0]}], ["eq", "3 + 10 = [?]", 32], {"gap": 50}]]}],
+    ["Now there is 1 rod and 13 cubes. It is still 23.", {"k": "gk", "p": [["b10", 0, 1, 13, {"lab": "1 ten and 13 ones"}]]}],
+    ["Take 7 cubes away. Count the cubes that are left.", {"k": "gk", "p": [["row", ["b10", 0, 1, 13, {}], ["eq", "13 − 7 = [?]", 32], {"gap": 50}]]}]
+   ],
+   "see": [
+    ["Talal has 23. Point to the 2 tens. Point to the 3 ones.", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}]]}],
+    ["Look at the ones. Can Talal take 7 from 3?", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}], ["t", "take away 7?", "r", 30]]}],
+    ["Not enough ones. Exchange 1 ten for 10 ones. How many ones now?", {"k": "gk", "p": [["b10", 0, 2, 3, {"x": [0, 1, 0]}], ["eq", "3 + 10 = [?]", 36]]}],
+    ["Now there is 1 ten and 13 ones.", {"k": "gk", "p": [["b10", 0, 1, 13, {}], ["eq", "3 + 10 = 13", 36]]}],
+    ["Look at Talal's drawing. 7 ones are crossed out. How many are left?", [{"k": "own", "marks": [["fill", 159, 31, 136, 29, "w"], ["fill", 159, 59, 30, 27, "w"], ["t", 226, 45, "?", "o", 34]], "h": 250}, {"k": "eq", "rows": ["13 − 7 = ?"]}]],
+    ["So write 1 ten and the ones that are left.", [{"k": "own", "marks": [["fill", 159, 31, 136, 29, "w"], ["fill", 159, 59, 30, 27, "w"], ["t", 226, 45, "?", "o", 34]], "h": 250}, {"k": "eq", "rows": ["23 − 7 = ?"]}]]
+   ]
+  },
+  "fill": ["6", "16"],
+  "mid": {"4": ["6", null]}
  },
  "youdo-4": {
   "goal": "We decide: is Amna correct that 34 − 7 = 33?",
   "steps": [
    "7 is 4 and 3.",
    "Take 4 first to reach 30: 34 − 4 = 30.",
-   "Take 3 more: 30 − 3 = 27.",
+   "Take 3 more: 30 − 3.",
    "So circle No. 34 − 7 = 27. Amna took 4 from 7."
   ],
   "why": "We take 7 away from 34, not 4 from 7.",
@@ -113,7 +133,8 @@
    "Then take 3 more.",
    "34 − 7 = 27."
   ],
-  "answer": "No. 34 − 7 = 27."
+  "answer": "No. 34 − 7 = 27.",
+  "keep": [{"k": "gk", "p": [["eq", "34 − 7 = [?]", 38], ["pw", "7", ["4", "3"]]]}, 1, 2, {"k": "gk", "p": [["nl", 25, 35, 1, {"j": [[34, 30, "−4", 0], [30, 27, "−3", 0]], "m": {"34": "r", "33": "p", "27": "b"}, "l": 1}], ["eq", "34 − 7 = {b:27}, not 33", 38], ["opt", ["Yes", "No"], {}]]}]
  },
  "warm-2": {
   "goal": "We find: 25 dh + 5 dh = ?",
@@ -181,22 +202,161 @@
    "Then take away the rest.",
    "24, 55, 24 and 65."
   ],
-  "answer": "31 − 7 = 24. 64 − 9 = 55. 32 − 8 = 24. 74 − 9 = 65."
+  "answer": "31 − 7 = 24. 64 − 9 = 55. 32 − 8 = 24. 74 − 9 = 65.",
+  "keep": [1, {"k": "line", "lo": 20, "hi": 40, "step": 1, "lab": 10, "jumps": [[31, 30, "−1"], [30, 24, "−6"]], "ask": [24], "pts": [[31, "31"]]}, {"k": "line", "lo": 50, "hi": 70, "step": 1, "lab": 10, "jumps": [[64, 60, "−4"], [60, 55, "−5"]], "ask": [55], "pts": [[64, "64"]]}, {"k": "line", "lo": 20, "hi": 40, "step": 1, "lab": 10, "jumps": [[32, 30, "−2"], [30, 24, "−6"]], "ask": [24], "pts": [[32, "32"]]}, {"k": "line", "lo": 60, "hi": 80, "step": 1, "lab": 10, "jumps": [[74, 70, "−4"], [70, 65, "−5"]], "ask": [65], "pts": [[74, "74"]]}, {"k": "eq", "rows": ["31 − 7 = 24", "64 − 9 = 55", "32 − 8 = 24", "74 − 9 = 65"]}]
  },
  "wedo-1": {
-  "goal": "We find: 32 − 2 = ? and 32 − 5.",
+  "goal": "We find: 32 − 2 and 32 − 5.",
   "steps": [
-   "32 − 2: start at 32. Jump back 2 to the ten: 30.",
-   "32 − 5: 5 is 2 and 3. Jump back 2 to 30.",
-   "Then jump back 3 more: 30 − 3 = 27.",
+   "32 − 2: start at 32. Jump back 2 to the ten.",
+   "32 − 5: 5 is 2 and 3. Jump back 2 to the ten.",
+   "Then jump back 3 more.",
    "So 32 − 2 = 30 and 32 − 5 = 27."
   ],
-  "why": "We jump back to the ten first, then take away the rest.",
+  "why": "We get to the ten first. Then we take away the rest.",
   "say": [
-   "I jump back to the ten.",
    "5 is 2 and 3.",
-   "30 − 3 = 27."
+   "32 − 2 = 30.",
+   "32 − 5 = 27."
   ],
-  "answer": "32 − 2 = 30. 32 − 5 = 27."
+  "answer": "32 − 2 = 30. 32 − 5 = 27.",
+  "keep": [0, {"k": "gk", "p": [["row", ["pw", "5", ["2", "3"]], ["t", "32 − 5", "k", 30]], ["nl", 26, 33, 1, {"j": [[32, 30, "−2", 1]], "m": {"32": "r", "30": "?"}}]]}, 1, {"k": "gk", "p": [["col", ["row", ["t", "32 − 2", "k", 28], ["nl", 26, 33, 1, {"j": [[32, 30, "−2", 1]], "m": {"32": "r", "30": "b"}, "w": 500}]], ["row", ["t", "32 − 5", "k", 28], ["nl", 26, 33, 1, {"j": [[32, 30, "−2", 0], [30, 27, "−3", 1]], "m": {"32": "r", "30": "k", "27": "b"}, "w": 500}]]]]}]
+ },
+ "pre-0": {
+  "goal": "We find: 40 − 6. Then we circle 34, 36 or 46.",
+  "steps": [
+   "Start at 40. Jump back 6.",
+   "Find the number you land on: 34, 36 or 46.",
+   "So 40 − 6 = 34. Circle 34."
+  ],
+  "why": "The bond to 10 gives the ones: 6 and 4 make 10. There is 1 ten fewer.",
+  "say": [
+   "Start at 40.",
+   "Jump back 6.",
+   "40 − 6 = 34."
+  ],
+  "answer": "40 − 6 = 34. Circle 34."
+ },
+ "exit-1": {
+  "goal": "We find: 46 − 9 = ?",
+  "steps": [
+   "9 is 6 and 3.",
+   "46 − 6 = 40.",
+   "40 − 3 = 37.",
+   "So 46 − 9 = 37. Circle your method and say why."
+  ],
+  "why": "We go back to 40 first, then take the rest.",
+  "say": [
+   "46 − 6 = 40.",
+   "40 − 3 = 37.",
+   "46 − 9 = 37."
+  ],
+  "answer": "46 − 9 = 37. You can use base 10 or a number line."
+ },
+ "youdo-0": {
+  "goal": "We find: 22 − 2 = ? and 22 − 7 = ?",
+  "steps": [
+   "22 − 2 = 20.",
+   "7 is 2 and 5.",
+   "20 − 5 = 15.",
+   "So 22 − 2 = 20 and 22 − 7 = 15."
+  ],
+  "why": "We go back to 20 first, then take the rest.",
+  "say": [
+   "22 − 2 = 20.",
+   "20 − 5 = 15.",
+   "22 − 7 = 15."
+  ],
+  "answer": "22 − 2 = 20 and 22 − 7 = 15.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 13, 23, 1, {"l": 1, "j": [[22, 20, "−2", 0], [20, 15, "−5", 0]], "m": {"22": "r", "20": "b", "15": "b"}}], ["eq", "22 − 2 = {b:20}", 38], ["eq", "22 − 7 = {b:15}", 38]]}]
+ },
+ "pre-1": {
+  "goal": "We find: 8 is 6 and ?",
+  "steps": [
+   "The whole is 8. One part is 6.",
+   "Count on from 6 to 8: 7, 8.",
+   "So that is 2 jumps. 8 is 6 and 2."
+  ],
+  "why": "The 2 parts make the whole: 6 + 2 = 8.",
+  "say": [
+   "The whole is 8.",
+   "One part is 6.",
+   "8 is 6 and 2."
+  ],
+  "answer": "8 is 6 and 2.",
+  "pic": {
+   "fp": "1nuef7a",
+   "see": [
+    ["8 is the whole. 6 is one part.", {"k": "own"}],
+    ["Draw a bar for 8. One part is 6. How big is the other part?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "8", "parts": [[6, "6", "r"], [2, "?", "w"]]}]}]],
+    ["Start at 6. Jump 1 to 7. Are you at 8?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 1]], "m": {"6": "r", "8": "b"}}]]}]],
+    ["So keep going to 8. Write how many jumps.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 0], [7, 8, "?", 1]], "m": {"6": "r", "8": "b"}}]]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 0], [7, 8, "?", 1]], "m": {"6": "r", "8": "b"}}]]}],
+    [{"k": "own", "marks": [["t", 100, 97.6, "2", "b", 26]], "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 0], [7, 8, "2", 1]], "m": {"6": "r", "8": "b"}}]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: 12 − 9 = ?",
+  "steps": [
+   "Split 9 into 2 and 7.",
+   "12 − 2 = 10.",
+   "Now take away the other part, 7.",
+   "So 10 − 7 = 3. 12 − 9 = 3."
+  ],
+  "why": "We take away 2 to land on 10. Then we take away the rest.",
+  "say": [
+   "9 is 2 and 7.",
+   "12 − 2 = 10.",
+   "10 − 7 = 3."
+  ],
+  "answer": "9 is 2 and 7. 12 − 2 = 10 and 10 − 7 = 3, so 12 − 9 = 3.",
+  "pic": {
+   "fp": "1dmgbyc",
+   "make": [
+    ["Put 12 counters on ten frames.", {"k": "gk", "p": [["tf", 12, 0]]}],
+    ["Make a tower of 9 cubes. Break off 2. How many are in the other part?", {"k": "arr", "r": 1, "c": 9, "as": "cube", "cuts": [2]}],
+    ["9 is 2 and 7. Take away the 2 first.", {"k": "gk", "p": [["tf", 12, 0, {"x": 2}]]}],
+    ["10 counters are left. Now take away 7 more. Count what is left.", {"k": "gk", "p": [["tf", 10, 0], ["eq", "10 − 7 = [?]", 36]]}]
+   ],
+   "see": [
+    ["Look at 9. One part is 2.", {"k": "own"}],
+    ["Draw a bar for 9. How long is the other part?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "9", "parts": [[2, "2", "r"], [7, "?", "w"]]}]}]],
+    ["9 is 2 and 7. Write 7.", [{"k": "own", "marks": [["t", 128, 126, "7", "b", 22]], "h": 150}, {"k": "bar", "rows": [{"top": "9", "parts": [[2, "2", "r"], [7, "7", "b"]]}]}]],
+    ["Start at 12. Jump back 2 to 10.", [{"k": "own", "marks": [["t", 128, 126, "7", "b", 22]], "h": 150}, {"k": "gk", "p": [["nl", 0, 13, 1, {"j": [[12, 10, "−2", 1]], "m": {"12": "r", "10": "b"}}]]}]],
+    ["Now jump back the other part, 7. Where do you land?", [{"k": "own", "marks": [["t", 128, 126, "7", "b", 22]], "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "jumps": [[12, 10, "−2"], [10, 3, "−7"]], "ask": [3]}]],
+    ["So write the 2 missing numbers.", [{"k": "own", "marks": [["t", 128, 126, "7", "b", 22]], "h": 150}, {"k": "eq", "rows": ["12 − 2 = 10", "10 − ? = ?"], "size": 32}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: 36 − 8.",
+  "steps": [
+   "From 36 back to 30 is 6. Split 8 into 6 and 2.",
+   "Start at 36. Jump back 6 to 30.",
+   "Jump back 2 more from 30.",
+   "So 36 − 6 = 30 and 30 − 2 = 28. 36 − 8 = 28."
+  ],
+  "why": "8 is 6 and 2. We go to 30 first, then 2 more.",
+  "say": [
+   "Get to 30 first.",
+   "8 is 6 and 2.",
+   "36 − 8 = 28."
+  ],
+  "answer": "8 = 6 and 2. 36 − 6 = 30. 30 − 2 = 28.",
+  "keep": [{"k": "gk", "p": [["nl", 27, 37, 1, {"j": [], "m": {"36": "r", "30": "y"}, "l": 1}], ["pw", "8", ["6", "2"]]]}, [{"k": "gk", "p": [["nl", 27, 37, 1, {"j": [[36, 30, "−6"]], "m": {"36": "r", "30": "y"}, "l": 1}]]}, {"k": "gk", "p": [["eq", "36 − 6 = 30", 38]]}], [{"k": "gk", "p": [["nl", 27, 37, 1, {"j": [[36, 30, "−6", 0], [30, 28, "−2"]], "m": {"36": "r", "30": "y", "28": "?"}, "l": 1}]]}, {"k": "gk", "p": [["eq", "30 − 2 = ?", 38]]}], [{"k": "gk", "p": [["nl", 27, 37, 1, {"j": [[36, 30, "−6", 0], [30, 28, "−2", 0]], "m": {"36": "r", "30": "y", "28": "b"}, "l": 1}]]}, {"k": "gk", "p": [["eq", "36 − 8 = {b:28}", 38]]}]],
+  "pic": {"fp": "leiktx", "make": [
+    ["Build 36: 3 rods and 6 cubes.", {"k": "gk", "p": [["b10", 0, 3, 6]]}],
+    ["Take away 6 cubes. That leaves 30. 8 is 6 and ?", [{"k": "gk", "p": [["b10", 0, 3, 6, {"x": [0, 0, 6]}]]}, {"k": "eq", "rows": ["8 = 6 and ?"]}]],
+    ["We need to take away 2 more. Exchange 1 rod for 10 cubes.", [{"k": "gk", "p": [["b10", 0, 2, 10]]}, {"k": "eq", "rows": ["8 = 6 and 2"]}]],
+    ["Take away 2 cubes. How many are left?", [{"k": "gk", "p": [["b10", 0, 2, 10, {"x": [0, 0, 2]}]]}, {"k": "eq", "rows": ["30 − 2 = ?"]}]]], "see": [
+    ["Start at 36. Jump back 8. First stop at 30.", {"k": "own", "marks": [["dot", 378, 92, "r"]], "crop": [0, 2, 436, 142]}],
+    ["Jump from 36 to 30. How many is that?", {"k": "own", "marks": [["dot", 378, 92, "r"], ["path", "M378 88Q258 14 146 84", "r"], ["path", "M150 71L144 85L160 86", "r"], ["t", 258, 32, "?", "b", 32]], "crop": [0, 2, 436, 142]}],
+    ["That is 6. Split 8 into 6 and what?", [{"k": "own", "marks": [["dot", 378, 92, "r"], ["path", "M378 88Q258 14 146 84", "r"], ["path", "M150 71L144 85L160 86", "r"], ["t", 258, 32, "−6", "r", 32]], "crop": [0, 2, 436, 142], "h": 200}, {"k": "gk", "p": [["pw", "8", ["6", "?"]]]}]],
+    ["8 is 6 and 2. Jump back 2 more. Where do you land?", {"k": "own", "marks": [["dot", 378, 92, "r"], ["path", "M378 88Q258 14 146 84", "r"], ["path", "M150 71L144 85L160 86", "r"], ["t", 258, 32, "−6", "r", 32], ["path", "M138 88Q98 40 63 84", "b"], ["path", "M65 71L61 86L76 83", "b"], ["t", 98, 46, "−2", "b", 32], ["t", 58, 122, "?", "b", 32]], "crop": [0, 2, 436, 142]}],
+    ["So write the 2 steps.", [{"k": "own", "marks": [["dot", 378, 92, "r"], ["path", "M378 88Q258 14 146 84", "r"], ["path", "M150 71L144 85L160 86", "r"], ["t", 258, 32, "−6", "r", 32], ["path", "M138 88Q98 40 63 84", "b"], ["path", "M65 71L61 86L76 83", "b"], ["t", 98, 46, "−2", "b", 32], ["t", 58, 122, "?", "b", 32]], "crop": [0, 2, 436, 142], "h": 200}, {"k": "eq", "rows": ["36 − 6 = 30", "30 − 2 = ?"]}]]]}
  }
 }

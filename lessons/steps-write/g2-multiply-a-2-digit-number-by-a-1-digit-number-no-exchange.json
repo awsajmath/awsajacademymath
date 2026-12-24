@@ -96,8 +96,8 @@
   "steps": [
    "Partition 23: 20 + 3.",
    "2 × 20 = 40. 2 × 3 = 6.",
-   "40 + 6 = 46.",
-   "So 23 × 2 = 46."
+   "Add the parts: 40 + 6.",
+   "So 40 + 6 = 46, and 23 × 2 = 46."
   ],
   "why": "Multiplying each part by 2 and adding gives the same as multiplying all of 23.",
   "say": [
@@ -106,15 +106,16 @@
    "Add the parts: 46."
   ],
   "answer": "2 × 20 = 40. 2 × 3 = 6. 23 × 2 = 46.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}], ["eq", "23 = {b:20} + {r:3}", 34]]}, [{"k": "gk", "p": [["col", ["b10", 0, 2, 3], ["b10", 0, 2, 3]]]}, {"k": "gk", "p": [["eq", "2 × {b:20} = 40     2 × {r:3} = 6", 30]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 3], ["b10", 0, 2, 3]]]}, {"k": "gk", "p": [["eq", "40 + 6 = ?", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 3], ["b10", 0, 2, 3]]]}, {"k": "gk", "p": [["eq", "40 + 6 = {b:46}", 32], ["eq", "23 × 2 = {b:46}", 32]]}]]
  },
  "exit-1": {
   "goal": "We find: 14 × 2 = .",
   "steps": [
    "Partition 14: 10 + 4.",
    "4 × 2 = 8. 10 × 2 = 20.",
-   "8 + 20 = 28.",
-   "So 14 × 2 = 28."
+   "Add the parts: 20 + 8.",
+   "So 20 + 8 = 28, and 14 × 2 = 28."
   ],
   "why": "Multiplying each part by 2 and adding gives the same as multiplying all of 14.",
   "say": [
@@ -123,7 +124,8 @@
    "Add the parts: 28."
   ],
   "answer": "14 × 2 = 28.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 1, 4, {"lab": "14"}], ["eq", "14 = {b:10} + {r:4}", 34]]}, [{"k": "gk", "p": [["col", ["b10", 0, 1, 4], ["b10", 0, 1, 4]]]}, {"k": "gk", "p": [["eq", "{r:4} × 2 = 8     {b:10} × 2 = 20", 30]]}], [{"k": "gk", "p": [["col", ["b10", 0, 1, 4], ["b10", 0, 1, 4]]]}, {"k": "gk", "p": [["eq", "20 + 8 = ?", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 1, 4], ["b10", 0, 1, 4]]]}, {"k": "gk", "p": [["eq", "20 + 8 = {b:28}", 32], ["eq", "14 × 2 = {b:28}", 32]]}]]
  },
  "ido-1": {
   "goal": "We find: 24 × 2 = .",
@@ -227,17 +229,138 @@
  "warm-2": {
   "goal": "We find: XI.",
   "steps": [
-   "Split XI into parts: X and I.",
+   "Split XI: X and I.",
    "X is 10. I is 1.",
-   "I is after X, so add: 10 + 1 = 11.",
+   "I is after X. Add: 10 + 1.",
    "So XI = 11."
   ],
-  "why": "A smaller numeral after a bigger one adds on.",
+  "why": "A smaller letter after a bigger one adds.",
   "say": [
-   "A smaller numeral",
-   "after a bigger one adds on.",
+   "I after X adds 1.",
    "XI is 11."
   ],
   "answer": "XI = 11."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 30 = ?",
+  "steps": [
+   "30 is 3 tens.",
+   "3 × 3 = 9. That is 9 tens.",
+   "So 3 × 30 = 90."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "3 groups of 30.",
+   "3 × 30 = 90."
+  ],
+  "answer": "3 × 30 = 90."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 34 × 2 = 14?",
+  "steps": [
+   "Ones: 4 × 2 = 8.",
+   "The 3 is 3 tens: 30 × 2 = 60.",
+   "Add: 60 + 8 = 68.",
+   "68 is not 14.",
+   "So circle False. 34 × 2 = 68."
+  ],
+  "why": "The 3 in 34 is worth 30, not 3.",
+  "say": [
+   "4 × 2 = 8.",
+   "30 × 2 = 60.",
+   "60 + 8 = 68."
+  ],
+  "answer": "False. 4 × 2 = 8, 30 × 2 = 60 and 34 × 2 = 68.",
+  "keep": [{"k": "gk", "p": [["col", ["b10", 0, 0, 4, {}], ["b10", 0, 0, 4, {}]], ["eq", "4 × 2 = {b:8}", 38]]}, {"k": "gk", "p": [["col", ["b10", 0, 3, 0, {}], ["b10", 0, 3, 0, {}]], ["eq", "30 × 2 = {b:60}", 38]]}, {"k": "gk", "p": [["col", ["b10", 0, 3, 4, {}], ["b10", 0, 3, 4, {}]], ["eq", "60 + 8 = {b:68}", 38]]}, {"k": "gk", "p": [["col", ["b10", 0, 3, 4, {}], ["b10", 0, 3, 4, {}]], ["eq", "68 is not {r:14}", 38]]}, {"k": "gk", "p": [["col", ["b10", 0, 3, 4, {}], ["b10", 0, 3, 4, {}]], ["eq", "34 × 2 = {b:68}", 38], ["opt", ["True", "False"], {}]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: 33 × 3 = ?",
+  "steps": [
+   "33 is 3 tens and 3 ones.",
+   "Ones: 3 × 3 = 9.",
+   "Tens: 30 × 3 = 90.",
+   "Add: 90 + 9 = 99.",
+   "So circle b) 99."
+  ],
+  "why": "We multiply the ones and the tens, then add.",
+  "say": [
+   "3 × 3 = 9.",
+   "30 × 3 = 90.",
+   "90 + 9 = 99."
+  ],
+  "answer": "33 × 3 = 99. Circle b)."
+ },
+ "youdo-5": {
+  "goal": "We find: 13 × 3 − 9 = ?",
+  "steps": [
+   "3 boxes of 13 pens.",
+   "3 × 3 = 9 and 10 × 3 = 30: 13 × 3 = 39.",
+   "Mr. Ali gives away 9. Take 9 from 39.",
+   "So 39 − 9 = 30. There are 30 pens now."
+  ],
+  "why": "First we find all the pens. Then we take away 9.",
+  "say": [
+   "13 × 3 = 39.",
+   "39 − 9 = 30."
+  ],
+  "answer": "Mr. Ali has 30 pens now.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]]]], {"top": "? pens"}]]}, {"k": "gk", "p": [["bar", [["", [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]]]], {"top": "39 pens"}], ["eq", "13 × 3 = {b:39}", 38]]}, {"k": "gk", "p": [["bar", [["", [[30, "?", "e"], [9, "gives 9", "o"]]]], {"top": "39 pens"}], ["eq", "39 − 9 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [9, "gives 9", "o"]]]], {"top": "39 pens"}], ["eq", "39 − 9 = {b:30}", 38]]}]
+ },
+ "pre-1": {
+  "goal": "We find: the tens part and the ones part of 24.",
+  "steps": [
+   "24 has 2 tens and 4 ones.",
+   "2 tens make one part. 4 ones make the other part.",
+   "So 24 = 20 + 4. The parts are 20 and 4."
+  ],
+  "why": "We split a number into tens and ones. The two parts together make the whole.",
+  "say": [
+   "2 tens is 20.",
+   "4 ones is 4.",
+   "24 = 20 + 4."
+  ],
+  "answer": "24 = 20 + 4.",
+  "pic": {
+   "fp": "3hmuj",
+   "see": [
+    ["Look at the picture. The whole is 24. We need the 2 parts.", {"k": "own", "marks": [["ring", 66, 2, 92, 92]], "h": 300}],
+    ["Look at the rods and cubes for 24. How many tens? How many ones?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "? tens, ? ones"}]]}]],
+    ["24 is 2 tens and 4 ones.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "2 tens, 4 ones"}]]}]],
+    ["So write the tens as a number in one circle. Write the ones in the other circle.", {"k": "own", "marks": [["t", 48, 162, "?", "b", 20], ["t", 176, 162, "?", "b", 20]], "h": 300}]
+   ]
+  },
+  "fill": ["20", "4"]
+ },
+ "ido-0": {
+  "goal": "We find: how many students are in 3 classes of 30.",
+  "steps": [
+   "30 is 3 tens.",
+   "3 × 3 = 9.",
+   "3 groups of 3 tens is 9 tens.",
+   "So 3 × 30 = 90. There are 90 students."
+  ],
+  "why": "3 × 3 helps us: 3 × 3 tens is 9 tens.",
+  "say": [
+   "3 times 3 is 9.",
+   "3 times 3 tens is 9 tens.",
+   "9 tens is 90."
+  ],
+  "answer": "3 × 30 = 90. There are 90 students.",
+  "pic": {
+   "fp": "12hyyyx",
+   "make": [
+    ["Build 1 class: 3 rods. 3 tens is 30 students.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "1 class: 30"}]]}],
+    ["Build 3 classes. 3 groups of 3 rods. How many rods? 3 × 3 = ?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 0, {"lab": "30"}]], ["t", "3 × 3 = ? rods", "n", 26]]}],
+    ["3 × 3 = 9. There are 9 rods.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 0, {"lab": "30"}]], ["t", "3 × 3 = 9 rods", "n", 26]]}],
+    ["Each rod is 10. Count the 9 rods in tens: 10, 20, 30 ... Where do you stop?", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "9 tens = ?"}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the chart. Each row is 1 class of 30 students.", {"k": "own", "marks": [["ring", 37, 37, 148, 40], ["t", 405, 57, "1 class: 30", "b", 26], ["t", 405, 101, "1 class: 30", "b", 26], ["t", 405, 145, "1 class: 30", "b", 26]], "crop": [-3, -3, 470, 176]}],
+    ["There are 3 rows of 3 tens. How many tens? 3 × 3 = ?", [{"k": "own", "marks": [["ring", 37, 37, 148, 40], ["ring", 37, 81, 148, 40], ["ring", 37, 125, 148, 40]], "crop": [-3, -3, 470, 176], "h": 190}, {"k": "eq", "rows": ["3 × 3 tens = ? tens"]}]],
+    ["3 × 3 = 9. There are 9 tens.", [{"k": "own", "marks": [["ring", 37, 37, 148, 40], ["ring", 37, 81, 148, 40], ["ring", 37, 125, 148, 40]], "crop": [-3, -3, 470, 176], "h": 190}, {"k": "eq", "rows": ["3 × 3 tens = 9 tens"]}]],
+    ["So write 9 tens as a number. This is how many students there are.", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["9 tens = ?", "3 × 30 = ?"]}]]
+   ]
+  },
+  "fill": ["90", "90"]
  }
 }

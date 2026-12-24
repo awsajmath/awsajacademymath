@@ -358,7 +358,7 @@ attach(L, {
           "Point to each step on a DMSB card.", "Forgetting to subtract. Response: “D, M, then S. Subtract first.”", tools=[COL(741, 13)]),
         N("In this problem we divide 578 by 34.", "57 ÷ 34 = 1, 23 left. Bring down 8: 238. 34 × 7 = 238. 578 ÷ 34 = 17.",
           ["List: 34, 68, 102, 136, 170 ... 238.", "D, M, S: 57 − 34 = 23.", "B: 238.", "238 ÷ 34 = 7."], "Frame: “There is 0 left, so it divides exactly.”",
-          "Extend the multiples list together to 34 × 7.", "Choosing 34 × 6 = 204. Response: “What is left? 34. Is it bigger than 34? Use 1 more.”",
+          "Extend the multiples list together to 34 × 7.", "Choosing 34 × 6 = 204. Response: “What is left? 34. Does 34 fit once more? Yes: use 1 more.”",
           tools=[COL(578, 34)]),
         N("In this problem we circle all the cards with the same answer.", "Divide each: 2,730 ÷ 35 = 78, 2,088 ÷ 24 = 87, 2,418 ÷ 31 = 78. So a) and c).",
           ["Divide each card.", "Compare the answers.", "Circle all with the same answer."], "Frame: “___ and ___ both make ___.”",

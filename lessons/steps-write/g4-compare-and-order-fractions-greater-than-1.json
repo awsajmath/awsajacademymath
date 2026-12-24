@@ -94,7 +94,8 @@
    "5/2 is greater than 9/4."
   ],
   "answer": "5/2 > 9/4 (5/2 = 10/4, and 10/4 > 9/4).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "5/2", "parts": [[2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "9/4", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"lab": "5/2", "parts": [[2, "1/2", "b"], [2, "1/2", "b"], [2, "1/2", "b"], [2, "1/2", "b"], [2, "1/2", "b"], [2, "", "w"]]}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"lab": "5/2", "parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "", "w"], [1, "", "w"]]}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"lab": "5/2", "parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "", "w"], [1, "", "w"]]}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "gk", "p": [["eq", "5/2 = 10/4", 34]]}], [{"k": "bar", "rows": [{"lab": "5/2", "parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "", "w"], [1, "", "w"]], "top": "10 fourths"}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "9 fourths"}]}, {"k": "gk", "p": [["eq", "10/4  ?  9/4", 34]]}], [{"k": "bar", "rows": [{"lab": "5/2", "parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "", "w"], [1, "", "w"]], "top": "10 fourths"}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "9 fourths"}]}, {"k": "gk", "p": [["eq", "5/2 {b:>} 9/4", 34]]}]]
  },
  "exit-1": {
   "goal": "We decide: <, > or = to compare 2 3/7 and 2 9/14.",
@@ -180,7 +181,8 @@
    "More parts is greater.",
    "9/7 is less than 11/7."
   ],
-  "answer": "9/7 < 11/7 (9/7 is less than 11/7)."
+  "answer": "9/7 < 11/7 (9/7 is less than 11/7).",
+  "keep": [{"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 0}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 0, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, {"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 9}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 11, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, {"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 9}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 11, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, {"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 9}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 11, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, [{"k": "bar", "rows": [{"lab": "9/7", "n": [14, 1, null, "o"], "shade": 9}, {"lab": "11/7", "n": [14, 1, null, "g"], "shade": 11, "under": [[0, 6, "1 whole"], [7, 13, "1 whole"]]}]}, {"k": "eq", "rows": ["9/7 < 11/7"]}]]
  },
  "wedo-0": {
   "goal": "We decide: <, > or = to compare 7/4 and 9/4.",
@@ -289,16 +291,251 @@
  "pre-1": {
   "goal": "We find: how many wholes are in 9/4.",
   "steps": [
-   "9 fourths: 4 fourths make 1 whole.",
-   "2 wholes use 8 fourths; 1 fourth is left.",
-   "So there are 2 wholes in 9/4 (9/4 = 2 1/4)."
+   "9/4 is 9 fourths. 4 fourths make 1 whole.",
+   "Shade 9 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the full bars.",
+   "So 2 full bars. There are 2 wholes in 9/4."
   ],
-  "why": "4 fourths make 1 whole, so we count the full groups of 4 fourths.",
+  "why": "4 fourths make 1 whole. Each full bar is 1 whole.",
   "say": [
    "4 fourths make 1 whole.",
-   "8 fourths make 2 wholes.",
-   "There are 2 wholes."
+   "Count the full bars.",
+   "2 wholes."
   ],
-  "answer": "2 wholes (9/4 = 2 1/4)."
+  "answer": "2 wholes (9/4 = 2 1/4).",
+  "keep": [{"k": "frac", "items": [[4, 4, "?"], [0, 4, "?"], [0, 4, "?"]]}, {"k": "frac", "items": [[4, 4, "?"], [4, 4, "?"], [1, 4, "?"]]}, {"k": "frac", "items": [[4, 4, "?"], [4, 4, "?"], [1, 4, "?"]], "ring": [0, 1]}, {"k": "frac", "items": [[4, 4, "1"], [4, 4, "2"], [1, 4, "1/4"]], "ring": [0, 1]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Sara right that 12/8 = 12/5?",
+  "steps": [
+   "Both fractions have 12 parts.",
+   "Compare 1 part: 1/5 is bigger than 1/8.",
+   "12 bigger parts make more than 12 smaller parts.",
+   "So the answer is No. 12/5 > 12/8."
+  ],
+  "why": "The numerators are the same. The fraction with the bigger parts is greater.",
+  "say": [
+   "Both have 12 parts.",
+   "Fifths are bigger than eighths.",
+   "12 fifths is greater."
+  ],
+  "answer": "No. Fifths are bigger than eighths, so 12/5 > 12/8.",
+  "pic": {
+   "fp": "1u2q457",
+   "make": [
+    ["Take one 1/8 piece and one 1/5 piece. Line up the left ends. Which is longer?", {"k": "bar", "rows": [{"lab": "1/8", "parts": [[5, "1/8", "o"]]}, {"lab": "1/5", "parts": [[8, "1/5", "g"]]}, {"lab": "1", "parts": [[40, "1 whole", "y"]]}]}],
+    ["Put down 12 eighths in a row. 8 eighths make 1 whole.", {"k": "bar", "rows": [{"parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "lab": "12/8", "under": [[0, 7, "1 whole"], [8, 15, "1 whole"], [16, 23, "1 whole"]]}]}],
+    ["Put down 12 fifths under it. Start at the same edge. Do the rows end together?", {"k": "bar", "rows": [{"parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "lab": "12/8", "under": []}, {"parts": [[8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "w"], [8, "", "w"], [8, "", "w"]], "lab": "12/5", "under": [[0, 4, "1 whole"], [5, 9, "1 whole"], [10, 14, "1 whole"]]}]}]
+   ],
+   "see": [
+    ["Sara says 12/8 = 12/5. Both fractions have 12 parts.", {"k": "own", "marks": [["path", "M160,38 H352 V134 H160 Z", "g"]]}],
+    ["Look at 1 part in each row. Are the parts the same size?", {"k": "own", "marks": [["ring", 68, 216, 23, 42], ["ring", 68, 296, 34, 42]]}],
+    ["Put a finger at the end of the colored parts in each row.", {"k": "own", "marks": [["line", 293.7, 208, 293.7, 268, "r"], ["line", 431.7, 288, 431.7, 348, "r"]]}],
+    ["So do 12/8 and 12/5 end at the same place? Circle Yes or No for Sara.", [{"k": "own", "marks": [["line", 293.7, 208, 293.7, 268, "r"], ["line", 431.7, 288, 431.7, 348, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: who has more juice, Ali or Omar?",
+  "steps": [
+   "Ali has 2 5/8 bottles. Omar has 3 1/8 bottles.",
+   "Compare the wholes first: 2 and 3.",
+   "5/8 is less than 1 whole. Ali has less than 3 bottles.",
+   "So 3 1/8 > 2 5/8. Omar has more because 3 wholes is more than 2 wholes."
+  ],
+  "why": "The wholes decide first. 5/8 is not enough to make 1 more bottle.",
+  "say": [
+   "Look at the wholes first.",
+   "3 wholes is more than 2 wholes.",
+   "Omar has more juice."
+  ],
+  "answer": "Omar has more juice because 3 wholes is more than 2 wholes.",
+  "pic": {
+   "fp": "1frr6mq",
+   "make": [
+    ["Show Ali's juice: 2 whole strips and 5 eighths.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[8, "1", "y"], [8, "1", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Show Omar's juice under it: 3 whole strips and 1 eighth. Start at the same edge.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[8, "1", "y"], [8, "1", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "Omar", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Can Ali's 5 eighths fill 1 more whole strip? Look at the 2 rows.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[8, "1", "y"], [8, "1", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "Omar", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Ali has 2 5/8 bottles. Omar has 3 1/8.", {"k": "own"}],
+    ["Draw a line from 0 to 4. Mark Ali's 2 5/8. It is between 2 and 3.", {"k": "line", "lo": 0, "hi": 4.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0, 3.0, 4.0], "jumps": [], "pts": [[2.625, "Ali 2 5/8", "o"]]}],
+    ["Mark Omar's 3 1/8. It is between 3 and 4.", {"k": "line", "lo": 0, "hi": 4.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0, 3.0, 4.0], "jumps": [], "pts": [[2.625, "Ali 2 5/8", "o"], [3.125, "Omar 3 1/8", "g"]]}],
+    ["So compare the wholes first. Write the name and the reason.", [{"k": "own", "marks": [["ring", 4, 34, 46, 60], ["ring", 199, 34, 46, 60]]}, {"k": "cards", "items": ["Ali has more", "Omar has more"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 4, 34, 46, 60], ["ring", 199, 34, 46, 60]]},
+    {"k": "line", "lo": 0, "hi": 4, "step": 0.125, "fmt": "f8", "lab": [0, 1, 2, 3, 4], "jumps": [], "pts": [[2.625, "Ali 2 5/8", "o"]]},
+    [{"k": "own", "marks": [["ring", 4, 34, 46, 60], ["ring", 199, 34, 46, 60], ["t", 155.7, 63.8, "<", "b", 76]]}, {"k": "cards", "items": ["Ali has more", "Omar has more"], "now": [1]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the order of the 4 fractions, greatest first.",
+  "steps": [
+   "Change all to sixths. 5/6 and 15/6 are ready.",
+   "7/3 = 14/6.",
+   "1 1/3 = 6/6 + 2/6 = 8/6.",
+   "Now compare the numerators: 5, 15, 14 and 8.",
+   "So the order is 15/6 > 7/3 > 1 1/3 > 5/6."
+  ],
+  "why": "When all the parts are sixths, we can compare the numerators.",
+  "say": [
+   "Change all to sixths.",
+   "Greatest first.",
+   "15 sixths is the greatest."
+  ],
+  "answer": "15/6, 7/3, 1 1/3, 5/6.",
+  "pic": {
+   "fp": "1vtjwgu",
+   "make": [
+    ["Put the 4 cards on the table. Two cards are in sixths already: 5/6 and 15/6.", [{"k": "own", "marks": [["ring", 114, 1, 76, 76], ["ring", 201, 1, 81, 76]], "crop": [0, -4, 423, 86]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "5/6", "under": []}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "15/6", "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]]}]}]],
+    ["Build 7/3. Put 2 sixths under each third. How many sixths?", {"k": "bar", "rows": [{"lab": "7/3", "parts": [[2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [4, "", "w"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "?/6", "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]]}]}],
+    ["7 thirds is 14 sixths.", {"k": "bar", "rows": [{"lab": "7/3", "parts": [[2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [2, "1/3", "p"], [4, "", "w"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "14/6", "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]]}]}],
+    ["Build 1 1/3 in sixths too. Line up all 4 rows. Then find the longest row.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "5/6", "under": []}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "15/6", "under": []}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "7/3", "under": []}, {"lab": "1 1/3", "parts": [[18, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 4 cards. The parts are thirds and sixths. We can change them all to sixths.", {"k": "own"}],
+    ["Draw a line from 0 to 3. Each whole has 6 parts. Mark 5/6 and 15/6.", {"k": "line", "lo": 0, "hi": 3.0, "step": 0.16666666666666666, "fmt": "f6", "lab": [0.0, 1.0, 2.0, 3.0], "jumps": [], "pts": [[0.8333333333333334, "5/6", "o"], [2.5, "15/6", "g"]]}],
+    ["Mark 7/3. Change it to sixths: 1/3 is 2/6. 7 × 2 = ?", {"k": "line", "lo": 0, "hi": 3.0, "step": 0.16666666666666666, "fmt": "f6", "lab": [0.0, 1.0, 2.0, 3.0], "jumps": [], "pts": [[0.8333333333333334, "5/6", "o"], [2.3333333333333335, "7/3", "p"], [2.5, "15/6", "g"]]}],
+    ["7 × 2 = 14. 7/3 is the same as 14/6.", {"k": "line", "lo": 0, "hi": 3.0, "step": 0.16666666666666666, "fmt": "f6", "lab": [0.0, 1.0, 2.0, 3.0], "jumps": [], "pts": [[0.8333333333333334, "5/6", "o"], [2.3333333333333335, "14/6", "p"], [2.5, "15/6", "g"]]}],
+    ["Change 1 1/3 to sixths. 1 whole is 6/6. Add 2/6 more. Count the sixths.", {"k": "bar", "rows": [{"lab": "1 1/3", "parts": [[6, "1 whole", "y"], [2, "1/3", "o"]]}, {"lab": "?/6", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["So mark 1 1/3 on the line. Read from right to left: greatest to smallest.", [{"k": "own", "marks": [["ring", 292.5, 1, 104, 76]], "crop": [0, -4, 423, 86]}, {"k": "line", "lo": 0, "hi": 3.0, "step": 0.16666666666666666, "fmt": "f6", "lab": [0.0, 1.0, 2.0, 3.0], "jumps": [], "pts": [[0.8333333333333334, "5/6", "o"], [2.3333333333333335, "7/3", "p"], [2.5, "15/6", "g"]]}]]
+   ],
+   "write": [
+    {"k": "cards", "items": [["7/3", "= ?/6"], ["5/6", "= 5/6"], ["15/6", "= 15/6"], ["1 1/3", "= ?/6"]], "now": [1, 2]},
+    {"k": "cards", "items": [["7/3", "= 14/6"], ["5/6", "= 5/6"], ["15/6", "= 15/6"], ["1 1/3", "= ?/6"]], "now": [0]},
+    {"k": "cards", "items": [["7/3", "= 14/6"], ["5/6", "= 5/6"], ["15/6", "= 15/6"], ["1 1/3", "= 8/6"]], "now": [3]},
+    {"k": "cards", "items": [["7/3", "= 14/6"], ["5/6", "= 5/6"], ["15/6", "= 15/6"], ["1 1/3", "= 8/6"]], "now": []},
+    [{"k": "line", "lo": 0, "hi": 3, "step": 0.16666666666666666, "fmt": "f6", "lab": [0, 1, 2, 3], "jumps": [], "pts": [[0.8333333333333334, "5/6", "o"], [1.3333333333333333, "1 1/3", "b"], [2.3333333333333335, "7/3", "p"], [2.5, "15/6", "g"]]}, {"k": "gk", "p": [["eq", "{b:15/6 > 7/3 > 1 1/3 > 5/6}", 38]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: why 7/4 m and 7/8 m are not the same length.",
+  "steps": [
+   "Both ribbons have 7 parts.",
+   "1 fourth is the same as 2 eighths.",
+   "Change fourths to eighths: 7 × 2 = 14 and 4 × 2 = 8.",
+   "So 7/4 = 14/8. 14/8 m > 7/8 m. Mona is wrong: fourths are bigger than eighths."
+  ],
+  "why": "The same number of parts is not enough. The size of the parts counts too.",
+  "say": [
+   "Both have 7 parts.",
+   "Fourths are bigger than eighths.",
+   "7 fourths is longer."
+  ],
+  "answer": "Mona is wrong. Fourths are bigger than eighths: 7/4 = 14/8, so 7/4 m > 7/8 m.",
+  "pic": {
+   "fp": "17yo5p2",
+   "make": [
+    ["Take one 1/4 piece. Put 1/8 pieces under it. How many eighths are as long as 1 fourth?", {"k": "bar", "rows": [{"lab": "1/4", "parts": [[2, "1/4", "o"]]}, {"lab": "1/8", "parts": [[1, "1/8", "g"]]}, {"lab": "1", "parts": [[8, "1 whole", "y"]]}]}],
+    ["Put down 7 fourths in a row. This is Mona's ribbon.", {"k": "bar", "rows": [{"parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"]], "lab": "7/4", "under": [[0, 3, "1 m"], [4, 7, "1 m"]]}]}],
+    ["Put down 7 eighths under it. This is Ali's ribbon. Look at the 2 ends.", {"k": "bar", "rows": [{"parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"]], "lab": "7/4", "under": []}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "7/8", "under": [[0, 7, "1 m"], [8, 15, "1 m"]]}]}]
+   ],
+   "see": [
+    ["Look at 7/4 and 7/8. The 7 is the same. The 4 and the 8 are different.", {"k": "own", "marks": [["ring", 35, 44, 40, 42], ["ring", 179, 44, 40, 42]]}],
+    ["Draw both ribbons. Start at the same edge. Each ribbon has 7 parts.", {"k": "bar", "rows": [{"parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"]], "lab": "Mona", "under": []}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "Ali", "under": [[0, 7, "1 m"], [8, 15, "1 m"]]}]}],
+    ["Cut each fourth into 2 parts. Now Mona's parts are eighths too. Count them.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]], "lab": "Mona ?/8", "under": []}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "Ali 7/8", "under": [[0, 7, "1 m"], [8, 15, "1 m"]]}]}],
+    ["So write why they are not the same length. Use the words fourths and eighths.", [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]], "lab": "Mona ?/8", "under": []}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "Ali 7/8", "under": [[0, 7, "1 m"], [8, 15, "1 m"]]}]}, {"k": "cards", "items": [["1/4", "1 fourth"], ["1/8", "1 eighth"]]}]]
+   ]
+  },
+  "fill": ["14"]
+ },
+ "youdo-5": {
+  "goal": "We find: the order of the 4 fractions, smallest first.",
+  "steps": [
+   "Change all to eighths. 1 3/8 = 11/8.",
+   "9/4 = 18/8.",
+   "2 1/2 = 20/8.",
+   "3/2 = 12/8.",
+   "So the order is 1 3/8 < 3/2 < 9/4 < 2 1/2."
+  ],
+  "why": "When all the parts are eighths, we can compare the numerators.",
+  "say": [
+   "Change all to eighths.",
+   "Smallest first.",
+   "11 eighths is the smallest."
+  ],
+  "answer": "1 3/8, 3/2, 9/4, 2 1/2.",
+  "pic": {
+   "fp": "rjrre9",
+   "make": [
+    ["Put the 4 cards on the table. Build 1 3/8: 8 eighths make 1 whole. Add 3 eighths.", [{"k": "own", "marks": [["ring", 102.5, 1, 104, 76]], "crop": [0, -4, 423, 86]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "1 3/8", "under": [[0, 7, "1 whole"], [8, 15, "1 whole"], [16, 23, "1 whole"]]}]}]],
+    ["Build 9/4. Put 2 eighths under each fourth. How many eighths?", {"k": "bar", "rows": [{"lab": "9/4", "parts": [[2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [6, "", "w"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "?/8", "under": [[0, 7, "1 whole"], [8, 15, "1 whole"], [16, 23, "1 whole"]]}]}],
+    ["9 fourths is 18 eighths.", {"k": "bar", "rows": [{"lab": "9/4", "parts": [[2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [2, "1/4", "p"], [6, "", "w"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "18/8", "under": [[0, 7, "1 whole"], [8, 15, "1 whole"], [16, 23, "1 whole"]]}]}],
+    ["Build 2 1/2 in eighths too. 1/2 is 4 eighths.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "1 3/8", "under": []}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "9/4", "under": []}, {"lab": "2 1/2", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"], [16, 23, "1 whole"]]}]}],
+    ["Build 3/2 the same way. Line up all 4 rows. Then find the shortest row.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "1 3/8", "under": []}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "9/4", "under": []}, {"lab": "2 1/2", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "3/2", "parts": [[24, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the 4 cards. The parts are halves, fourths and eighths. We can change them all to eighths.", {"k": "own"}],
+    ["Each whole has 8 parts. Mark 1 3/8. Then mark 2 1/2: 2 wholes and 4 eighths.", {"k": "line", "lo": 0, "hi": 3.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0, 3.0], "jumps": [], "pts": [[1.375, "1 3/8", "o"], [2.5, "2 1/2", "g"]]}],
+    ["Mark 9/4. Change it to eighths: 1/4 is 2/8. 9 × 2 = ?", {"k": "line", "lo": 0, "hi": 3.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0, 3.0], "jumps": [], "pts": [[1.375, "1 3/8", "o"], [2.25, "9/4", "p"], [2.5, "2 1/2", "g"]]}],
+    ["9 × 2 = 18. 9/4 is the same as 18/8.", {"k": "line", "lo": 0, "hi": 3.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0, 3.0], "jumps": [], "pts": [[1.375, "1 3/8", "o"], [2.25, "18/8", "p"], [2.5, "2 1/2", "g"]]}],
+    ["Change 3/2 to eighths. How many eighths are as long as 1 half?", {"k": "bar", "rows": [{"lab": "3/2", "parts": [[4, "1/2", "o"], [4, "1/2", "o"], [4, "1/2", "o"]]}, {"lab": "?/8", "parts": [[1, "1/8", "g"], [1, "1/8", "g"], [10, "?", "w", "d"]]}]}],
+    ["So mark 3/2 on the line. Read from left to right: smallest to greatest.", [{"k": "own", "marks": [["ring", 217, 1, 76, 76]], "crop": [0, -4, 423, 86]}, {"k": "line", "lo": 0, "hi": 3.0, "step": 0.125, "fmt": "f8", "lab": [0.0, 1.0, 2.0, 3.0], "jumps": [], "pts": [[1.375, "1 3/8", "o"], [2.25, "9/4", "p"], [2.5, "2 1/2", "g"]]}]]
+   ],
+   "write": [
+    {"k": "cards", "items": [["9/4", "= ?/8"], ["1 3/8", "= 11/8"], ["3/2", "= ?/8"], ["2 1/2", "= ?/8"]], "now": [1]},
+    {"k": "cards", "items": [["9/4", "= 18/8"], ["1 3/8", "= 11/8"], ["3/2", "= ?/8"], ["2 1/2", "= ?/8"]], "now": [0]},
+    {"k": "cards", "items": [["9/4", "= 18/8"], ["1 3/8", "= 11/8"], ["3/2", "= ?/8"], ["2 1/2", "= 20/8"]], "now": [3]},
+    {"k": "cards", "items": [["9/4", "= 18/8"], ["1 3/8", "= 11/8"], ["3/2", "= 12/8"], ["2 1/2", "= 20/8"]], "now": [2]},
+    [{"k": "line", "lo": 0, "hi": 3, "step": 0.125, "fmt": "f8", "lab": [0, 1, 2, 3], "jumps": [], "pts": [[1.375, "1 3/8", "o"], [1.5, "3/2", "b"], [2.25, "9/4", "p"], [2.5, "2 1/2", "g"]]}, {"k": "gk", "p": [["eq", "{b:1 3/8 < 3/2 < 9/4 < 2 1/2}", 38]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: an example that shows Omar is wrong.",
+  "steps": [
+   "9/8 = 8/8 + 1/8 = 1 1/8.",
+   "5/3 = 3/3 + 2/3 = 1 2/3.",
+   "The wholes are the same. Compare 1/8 and 2/3.",
+   "So 1/8 < 2/3 and 9/8 < 5/3. 9 is greater than 5, but 9/8 is smaller. Omar is wrong."
+  ],
+  "why": "The numerator tells how many parts. The denominator tells the size of the parts.",
+  "say": [
+   "Look at the size of the parts.",
+   "Thirds are bigger than eighths.",
+   "9 eighths is less than 5 thirds."
+  ],
+  "answer": "9/8 = 1 1/8 and 5/3 = 1 2/3, so 9/8 < 5/3 even though 9 > 5. Omar is wrong.",
+  "pic": {
+   "fp": "3mtlx6",
+   "make": [
+    ["Put down 9 eighths in a row. 8 eighths make 1 whole.", {"k": "bar", "rows": [{"parts": [[3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"]], "lab": "9/8", "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]]}]}],
+    ["Put down 5 thirds under it. Start at the same edge.", {"k": "bar", "rows": [{"parts": [[3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"]], "lab": "9/8", "under": []}, {"parts": [[8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "w"]], "lab": "5/3", "under": [[0, 2, "1 whole"], [3, 5, "1 whole"]]}]}],
+    ["Which row has more parts? Which row is longer? Is it the same row?", {"k": "bar", "rows": [{"parts": [[3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "o"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"], [3, "", "w"]], "lab": "9/8", "under": []}, {"parts": [[8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "w"]], "lab": "5/3", "under": [[0, 2, "1 whole"], [3, 5, "1 whole"]]}]}]
+   ],
+   "see": [
+    ["Look at the numerators, 9 and 5. Omar thinks 9 makes the greater fraction.", {"k": "own", "marks": [["ring", 146, 14, 44, 43], ["ring", 292, 14, 44, 43]]}],
+    ["Draw 9/8. Color 1 whole yellow. How many eighths are left?", {"k": "bar", "rows": [{"lab": "9/8", "parts": [[8, "8/8", "y"], [1, "", "o"], [7, "", "w"]], "under": [[0, 0, "1 whole"], [1, 1, "?/8"]]}]}],
+    ["Draw 5/3 under it. Color 1 whole yellow. How many thirds are left?", {"k": "bar", "rows": [{"lab": "9/8", "parts": [[1, "8/8", "y"], [0.125, "", "o"], [0.875, "", "w"]], "under": [[1, 1, "?/8"]]}, {"lab": "5/3", "parts": [[1, "3/3", "y"], [0.3333333333333333, "", "g"], [0.3333333333333333, "", "g"], [0.3333333333333333, "", "w"]], "under": [[0, 0, "1 whole"], [1, 2, "? thirds"]]}]}],
+    ["So write the 2 mixed numbers. Compare the parts after the whole. Write the sign.", [{"k": "own", "marks": [["ring", 206, 28, 69, 69]]}, {"k": "cards", "items": ["<", ">", "="]}]]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"lab": "9/8", "parts": [[8, "8/8", "y"], [1, "", "o"], [7, "", "w"]], "under": [[0, 0, "1 whole"], [1, 1, "1/8"]]}]},
+    {"k": "bar", "rows": [{"lab": "9/8", "parts": [[1, "8/8", "y"], [0.125, "", "o"], [0.875, "", "w"]], "under": [[1, 1, "1/8"]]}, {"lab": "5/3", "parts": [[1, "3/3", "y"], [0.3333333333333333, "", "g"], [0.3333333333333333, "", "g"], [0.3333333333333333, "", "w"]], "under": [[0, 0, "1 whole"], [1, 2, "2/3"]]}]},
+    {"k": "bar", "rows": [{"lab": "9/8", "parts": [[1, "8/8", "y"], [0.125, "", "o"], [0.875, "", "w"]], "under": [[1, 1, "1/8"]]}, {"lab": "5/3", "parts": [[1, "3/3", "y"], [0.3333333333333333, "", "g"], [0.3333333333333333, "", "g"], [0.3333333333333333, "", "w"]], "under": [[0, 0, "1 whole"], [1, 2, "2/3"]]}]},
+    {"k": "own", "marks": [["t", 240.1, 61.2, "<", "b", 54], ["t", 122, 179.6, "1", "b", 42], ["t", 174.6, 157.8, "1", "b", 34], ["t", 395.6, 179.6, "1", "b", 42], ["t", 448.2, 157.8, "2", "b", 34]]}
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Dana right that 11/6 = 11/4?",
+  "steps": [
+   "Both fractions have 11 parts.",
+   "Compare 1 part: 1/4 is bigger than 1/6.",
+   "11 bigger parts make more than 11 smaller parts.",
+   "So the answer is No. 11/4 > 11/6."
+  ],
+  "why": "The numerators are the same. The fraction with the bigger parts is greater.",
+  "say": [
+   "Both have 11 parts.",
+   "Fourths are bigger than sixths.",
+   "11 fourths is greater."
+  ],
+  "answer": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
+  "pic": {"fp": "hxfa0q", "make": [["Take one 1/6 piece and one 1/4 piece. Line up the left ends. Which is longer?", {"k": "bar", "rows": [{"lab": "1/6", "parts": [[10, "1/6", "o"]]}, {"lab": "1/4", "parts": [[15, "1/4", "g"]]}, {"lab": "1", "parts": [[60, "1 whole", "y"]]}]}], ["Put down 11 sixths in a row. 6 sixths make 1 whole.", {"k": "bar", "rows": [{"parts": [[10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"]], "lab": "11/6", "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]]}]}], ["Put down 11 fourths under it. Start at the same edge. Do the rows end together?", {"k": "bar", "rows": [{"parts": [[10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"]], "lab": "11/6", "under": []}, {"parts": [[15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "w"]], "lab": "11/4", "under": [[0, 3, "1 whole"], [4, 7, "1 whole"], [8, 11, "1 whole"]]}]}]], "see": [["Dana says 11/6 = 11/4. Both fractions have 11 parts.", {"k": "own", "marks": [["path", "M160,38 H352 V134 H160 Z", "g"]]}], ["Look at 1 part in each row. Are the parts the same size?", {"k": "own", "marks": [["ring", 68, 216, 29, 42], ["ring", 68, 296, 41, 42]]}], ["Put a finger at the end of the colored parts in each row.", {"k": "own", "marks": [["line", 336.7, 208, 336.7, 268, "r"], ["line", 477.0, 288, 477.0, 348, "r"]]}], ["So do 11/6 and 11/4 end at the same place? Circle Yes or No for Dana.", [{"k": "own", "marks": [["line", 336.7, 208, 336.7, 268, "r"], ["line", 477.0, 288, 477.0, 348, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  }
 }

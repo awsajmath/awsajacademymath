@@ -104,8 +104,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide in Guide D format (5.OA.A.1), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.A.1"
+# ---------- Our custom guide in Guide D format (5.OA.A.1), keyed to problem types ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 5.OA.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Grouping symbols tell us what to do first: work from the inside out, ( ) then [ ] then { }, using × ÷ before + − inside each layer, and write one step in each box.</p>
@@ -134,10 +134,10 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choos
 for p, g in zip(L["prereq"], [
     _gd(point="× before + (yesterday's order of operations).", say="“× or + first?”",
         ell="Point to × and say “times first”. Frame: “First I do ___, then ___.”",
-        tier2="Draw a ring round 4 × 2 before working. Counters: 4 × 2 as 2 rows of 4, then add 3.",
+        tier2="Draw a ring around 4 × 2 before working. Counters: 4 × 2 as 2 rows of 4, then add 3.",
         watch="3 + 4 = 7, × 2 = 14. Say: “Which goes first, × or +?”"),
     _gd(point="Parentheses first.", say="“What is inside the parentheses?”",
-        ell="Pre-teach “parentheses” with a gesture: cup two hands round the 3 + 4.",
+        ell="Pre-teach “parentheses” with a gesture: cup two hands around the 3 + 4.",
         tier2="Counters: (3 + 4) × 2 as 2 rows of 7.",
         watch="Writing 11 (doing × first). Say: “Parentheses beat ×. What is inside?”",
         stuck="Gate: if this is not secure, stay with one layer today."),

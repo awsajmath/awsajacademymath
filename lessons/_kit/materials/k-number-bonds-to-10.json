@@ -9,6 +9,7 @@
   "base10_units",
   "cubes",
   "ten_frames",
+  "paper_to_fold",
   "straws",
   "part_whole_mat"
  ],
@@ -33,7 +34,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 13 more"
+    "... 15 more"
    ]
   },
   {
@@ -46,7 +47,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 cubes beside a ten rod.",
+   "example": "Put 6 cubes in a row beside a ten rod.",
    "sources": [
     "You Do (slide 20)"
    ]
@@ -61,7 +62,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 cubes beside a ten rod.",
+   "example": "Put 6 cubes in a row beside a ten rod.",
    "sources": [
     "You Do (slide 20)"
    ]
@@ -80,6 +81,7 @@
    "sources": [
     "Warm-up 2",
     "I Do (slide 8)",
+    "You Do (slide 20)",
     "Support line (Student sheet note)"
    ]
   },
@@ -104,6 +106,22 @@
     "You Do (slide 14)",
     "You Do (slide 15)",
     "... 10 more"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "10 pieces per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 10 paper squares in a row. They are the swings.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 24)"
    ]
   },
   {

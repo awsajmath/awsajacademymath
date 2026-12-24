@@ -271,7 +271,8 @@
    "3, 2 and 1 missing."
   ],
   "answer": "3 hundreds, 2 tens and 1 one are missing.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "tab", "head": ["", "Hundreds", "Tens", "Ones"], "rows": [["needs", "6", "3", "4"]], "first": true}, {"k": "gk", "p": [["pvc", [100, 10, 1], [6, 3, 4], {}]]}], [{"k": "tab", "head": ["", "Hundreds", "Tens", "Ones"], "rows": [["needs", "6", "3", "4"], ["has", "3", "1", "3"]], "first": true}, {"k": "gk", "p": [["pvc", [100, 10, 1], [3, 1, 3], {}]]}], [{"k": "tab", "head": ["", "Hundreds", "Tens", "Ones"], "rows": [["needs", "6", "3", "4"], ["has", "3", "1", "3"], ["missing", "3", "2", "1"]], "first": true}], [{"k": "own", "marks": [["t", 34, 27, "3", "b", 35], ["t", 270, 27, "2", "b", 35], ["t", 434, 27, "1", "b", 35]]}, {"k": "gk", "p": [["pvc", [100, 10, 1], [3, 2, 1], {}]]}]]
  },
  "ido-0": {
   "goal": "We find: how many candies there are.",
@@ -288,75 +289,145 @@
    "364 candies."
   ],
   "answer": "3 hundreds, 6 tens, 4 ones. 364 candies.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "6oht0o",
+   "make": [
+    ["Look at the big jars. Each big jar has 100 candies. Put down a 100 counter for each big jar.", [{"k": "own", "marks": [["path", "M0 0 h214 v76 h-214 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3}]}]],
+    ["Now the small jars. Each small jar has 10 candies. Put down a 10 counter for each small jar.", [{"k": "own", "marks": [["path", "M0 82 h298 v58 h-298 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6}]}]],
+    ["Now the loose candies. Put down a 1 counter for each candy. Keep going to the last candy.", [{"k": "own", "marks": [["path", "M4 147 h168 v34 h-168 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6, "O": 1}]}]]
+   ],
+   "see": [
+    ["Look at the candies. There are big jars and small jars. There are loose candies too.", {"k": "own", "crop": [-3, -3, 312, 190]}],
+    ["Count the big jars. How many hundreds?", [{"k": "own", "marks": [["path", "M0 0 h214 v76 h-214 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["???"], "hl": ["H"]}]],
+    ["There are 3 big jars. That is 3 hundreds.", [{"k": "own", "marks": [["path", "M0 0 h214 v76 h-214 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["3??"], "hl": ["H"]}]],
+    ["Count the small jars. How many tens?", [{"k": "own", "marks": [["path", "M0 82 h298 v58 h-298 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["3??"], "hl": ["T"]}]],
+    ["There are 6 small jars. That is 6 tens.", [{"k": "own", "marks": [["path", "M0 82 h298 v58 h-298 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["36?"], "hl": ["T"]}]],
+    ["So count the loose candies. Write the number.", [{"k": "own", "marks": [["path", "M4 147 h168 v34 h-168 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["36?"], "hl": ["O"]}]]
+   ]
+  },
+  "fill": ["4"]
  },
  "wedo-2": {
   "goal": "We find: how many candies there are.",
   "steps": [
-   "6 jars of 100: 6 hundreds.",
-   "5 bags of 10: 5 tens.",
-   "No loose candies: 0 ones.",
-   "So there are 650 candies."
+   "Count the big jars: 6 hundreds.",
+   "Count the small jars: 5 tens.",
+   "There are no loose candies: 0 ones.",
+   "So 600 + 50 = 650. There are 650 candies."
   ],
-  "why": "The 0 holds the ones place.",
+  "why": "There are no ones. The 0 holds the ones place.",
   "say": [
-   "Jars, then bags.",
-   "No loose: write 0.",
+   "6 big jars make 600.",
+   "5 small jars make 50.",
    "650 candies."
   ],
-  "answer": "6 hundreds, 5 tens, 0 ones. 650.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "There are 6 hundreds, 5 tens and 0 ones. There are 650 candies.",
+  "pic": {
+   "fp": "6oht0o",
+   "make": [
+    ["Look at the big jars. Each big jar has 100 candies. Put down a 100 counter for each big jar.", [{"k": "own", "marks": [["path", "M0 0 h430 v76 h-430 Z", "r"]], "crop": [-3, -3, 444, 158], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 6}]}]],
+    ["Now the small jars. Each small jar has 10 candies. Put down a 10 counter for each small jar.", [{"k": "own", "marks": [["path", "M0 82 h248 v58 h-248 Z", "r"]], "crop": [-3, -3, 444, 158], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 5}]}]],
+    ["Look for loose candies. What goes in the ones column?", [{"k": "own", "crop": [-3, -3, 444, 158], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 5}], "hl": ["O"]}]]
+   ],
+   "see": [
+    ["Look at the candies. There are big jars and small jars.", {"k": "own", "crop": [-3, -3, 444, 158]}],
+    ["Count the big jars. How many hundreds?", [{"k": "own", "marks": [["path", "M0 0 h430 v76 h-430 Z", "r"]], "crop": [-3, -3, 444, 158], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["???"], "hl": ["H"]}]],
+    ["There are 6 big jars. That is 6 hundreds.", [{"k": "own", "marks": [["path", "M0 0 h430 v76 h-430 Z", "r"]], "crop": [-3, -3, 444, 158], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["6??"], "hl": ["H"]}]],
+    ["Count the small jars. How many tens?", [{"k": "own", "marks": [["path", "M0 82 h248 v58 h-248 Z", "r"]], "crop": [-3, -3, 444, 158], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["6??"], "hl": ["T"]}]],
+    ["There are 5 small jars. That is 5 tens.", [{"k": "own", "marks": [["path", "M0 82 h248 v58 h-248 Z", "r"]], "crop": [-3, -3, 444, 158], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["65?"], "hl": ["T"]}]],
+    ["So look for loose candies. Write a digit for the ones. Write the number.", [{"k": "own", "crop": [-3, -3, 444, 158], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["65?"], "hl": ["O"]}]]
+   ]
+  },
+  "fill": ["0"]
  },
  "youdo-0": {
   "goal": "We find: how many candies there are.",
   "steps": [
-   "Count the jars of 100: 100, 200.",
-   "Count on the jars of 10: 210 ... 240.",
-   "Count on the loose candies: 241 ... 243.",
-   "So there are 243 candies."
+   "Count the big jars: 2 hundreds.",
+   "Count the small jars: 4 tens.",
+   "Count the loose candies: 3 ones.",
+   "So 200 + 40 + 3 = 243. There are 243 candies."
   ],
-  "why": "Count the biggest jars first, then count on.",
+  "why": "Each big jar is worth 100. Each small jar is worth 10. Each loose candy is worth 1.",
   "say": [
-   "Jars of 100 first.",
-   "Count on 10s, then ones.",
+   "2 big jars make 200.",
+   "4 small jars make 40.",
    "243 candies."
   ],
-  "answer": "243",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "There are 243 candies.",
+  "pic": {
+   "fp": "6oht0o",
+   "make": [
+    ["Look at the big jars. Each big jar has 100 candies. Put down a 100 counter for each big jar.", [{"k": "own", "marks": [["path", "M0 0 h142 v76 h-142 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}]}]],
+    ["Now the small jars. Each small jar has 10 candies. Put down a 10 counter for each small jar.", [{"k": "own", "marks": [["path", "M0 82 h198 v58 h-198 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4}]}]],
+    ["Now the loose candies. Put down a 1 counter for each candy. Keep going to the last candy.", [{"k": "own", "marks": [["path", "M4 147 h126 v34 h-126 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4, "O": 1}]}]]
+   ],
+   "see": [
+    ["Look at the candies. There are big jars and small jars. There are loose candies too.", {"k": "own", "crop": [-3, -3, 212, 190]}],
+    ["Count the big jars. How many hundreds?", [{"k": "own", "marks": [["path", "M0 0 h142 v76 h-142 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["???"], "hl": ["H"]}]],
+    ["There are 2 big jars. That is 2 hundreds.", [{"k": "own", "marks": [["path", "M0 0 h142 v76 h-142 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["2??"], "hl": ["H"]}]],
+    ["Count the small jars. How many tens?", [{"k": "own", "marks": [["path", "M0 82 h198 v58 h-198 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["2??"], "hl": ["T"]}]],
+    ["There are 4 small jars. That is 4 tens.", [{"k": "own", "marks": [["path", "M0 82 h198 v58 h-198 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["24?"], "hl": ["T"]}]],
+    ["So count the loose candies. Write the number.", [{"k": "own", "marks": [["path", "M4 147 h126 v34 h-126 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["24?"], "hl": ["O"]}]]
+   ]
+  },
+  "fill": ["3"]
  },
  "youdo-1": {
   "goal": "We find: how many candies there are.",
   "steps": [
-   "Count the jars of 100: 100.",
-   "Count on the jars of 10: 110 ... 150.",
-   "Count on the loose candies: 151, 152.",
-   "So there are 152 candies."
+   "Count the big jars: 1 hundred.",
+   "Count the small jars: 5 tens.",
+   "Count the loose candies: 2 ones.",
+   "So 100 + 50 + 2 = 152. There are 152 candies."
   ],
-  "why": "Count the biggest jars first, then count on.",
+  "why": "Each big jar is worth 100. Each small jar is worth 10. Each loose candy is worth 1.",
   "say": [
-   "Jars of 100 first.",
-   "Count on 10s, then ones.",
+   "1 big jar is 100.",
+   "5 small jars make 50.",
    "152 candies."
   ],
-  "answer": "152",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "There are 152 candies.",
+  "pic": {
+   "fp": "6oht0o",
+   "make": [
+    ["Look at the big jars. Each big jar has 100 candies. Put down a 100 counter for each big jar.", [{"k": "own", "marks": [["path", "M0 0 h70 v76 h-70 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1}]}]],
+    ["Now the small jars. Each small jar has 10 candies. Put down a 10 counter for each small jar.", [{"k": "own", "marks": [["path", "M0 82 h248 v58 h-248 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 5}]}]],
+    ["Now the loose candies. Put down a 1 counter for each candy. Keep going to the last candy.", [{"k": "own", "marks": [["path", "M4 147 h84 v34 h-84 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 5, "O": 1}]}]]
+   ],
+   "see": [
+    ["Look at the candies. There are big jars and small jars. There are loose candies too.", {"k": "own", "crop": [-3, -3, 262, 190]}],
+    ["Count the big jars. How many hundreds?", [{"k": "own", "marks": [["path", "M0 0 h70 v76 h-70 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["???"], "hl": ["H"]}]],
+    ["There is 1 big jar. That is 1 hundred.", [{"k": "own", "marks": [["path", "M0 0 h70 v76 h-70 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["1??"], "hl": ["H"]}]],
+    ["Count the small jars. How many tens?", [{"k": "own", "marks": [["path", "M0 82 h248 v58 h-248 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["1??"], "hl": ["T"]}]],
+    ["There are 5 small jars. That is 5 tens.", [{"k": "own", "marks": [["path", "M0 82 h248 v58 h-248 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["15?"], "hl": ["T"]}]],
+    ["So count the loose candies. Write the number.", [{"k": "own", "marks": [["path", "M4 147 h84 v34 h-84 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["15?"], "hl": ["O"]}]]
+   ]
+  },
+  "fill": ["2"]
  },
  "youdo-2": {
-  "goal": "We find: how many candies there are.",
+  "goal": "We find: the counters Aisha still needs to make 452.",
   "steps": [
-   "Count the jars of 100: 100 ... 300.",
-   "Count on the jars of 10: 310, 320.",
-   "Count on the loose candies: 321 ... 327.",
-   "So there are 327 candies."
+   "452 needs 4 hundreds, 5 tens and 2 ones.",
+   "Aisha has 2 hundreds, 5 tens and 1 one.",
+   "Subtract in each place.",
+   "So 4 − 2 = 2, 5 − 5 = 0 and 2 − 1 = 1. 2 hundreds, 0 tens and 1 one are missing."
   ],
-  "why": "Count the biggest jars first, then count on.",
+  "why": "What is missing is what we need take away what we have.",
   "say": [
-   "Jars of 100 first.",
-   "Count on 10s, then ones.",
-   "327 candies."
+   "452 needs 4, 5 and 2.",
+   "Aisha has 2, 5 and 1.",
+   "2 hundreds and 1 one are missing."
   ],
-  "answer": "327",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "2 hundreds, 0 tens and 1 one are missing.",
+  "pic": {"fp": "gb78lg", "make": [["Take Aisha's counters. Put them on a mat.", [{"k": "own", "crop": [-4, -4, 224, 142], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5, "O": 1}]}]], ["Make 452 on a second mat. Put it under the first mat.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5, "O": 1}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 5, "O": 2}]}]], ["Compare the 2 mats, one column at a time. Where do you need more counters?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5, "O": 1}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 5, "O": 2}], "hl": ["H"]}]]], "see": [["Look at Aisha's counters. Aisha wants to make 452.", {"k": "own", "crop": [-4, -4, 224, 142]}], ["452 needs 4 hundreds, 5 tens and 2 ones. How many of each does Aisha have?", [{"k": "own", "marks": [["path", "M1 1 h44 v132 h-44 Z", "r"], ["path", "M61 1 h88 v132 h-88 Z", "r"], ["path", "M165 1 h44 v132 h-44 Z", "r"]], "crop": [-4, -4, 224, 142], "h": 180}, {"k": "pv", "cols": "H T O", "rows": [["Needs", "452"], ["Has", "???"]], "hl": []}]], ["Aisha has 2 hundreds, 5 tens and 1 one.", [{"k": "own", "marks": [["path", "M1 1 h44 v132 h-44 Z", "r"], ["path", "M61 1 h88 v132 h-88 Z", "r"], ["path", "M165 1 h44 v132 h-44 Z", "r"]], "crop": [-4, -4, 224, 142], "h": 180}, {"k": "pv", "cols": "H T O", "rows": [["Needs", "452"], ["Has", "251"]]}]], ["Look at the hundreds. Aisha has 2. 452 needs 4. How many more?", [{"k": "own", "marks": [["path", "M1 1 h44 v132 h-44 Z", "r"]], "crop": [-4, -4, 224, 142], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["Needs", "452"], ["Has", "251"], ["Missing", "???"]], "hl": ["H"]}]], ["Look at the tens. Aisha has 5. 452 needs 5. Are any missing?", [{"k": "own", "marks": [["path", "M61 1 h88 v132 h-88 Z", "r"]], "crop": [-4, -4, 224, 142], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["Needs", "452"], ["Has", "251"], ["Missing", "???"]], "hl": ["T"]}]], ["So look at the ones too. Write how many of each counter are missing.", [{"k": "own", "marks": [["path", "M165 1 h44 v132 h-44 Z", "r"]], "crop": [-4, -4, 224, 142], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["Needs", "452"], ["Has", "251"], ["Missing", "???"]], "hl": ["O"]}]]]},
+  "fill": [
+   "1",
+   "0",
+   "2"
+  ]
  },
  "youdo-8": {
   "goal": "We decide: who is right, Mona (64), Amir (406) or Noor (460)?",
@@ -373,23 +444,128 @@
    "Amir is right."
   ],
   "answer": "Amir. 4 hundreds, 0 tens, 6 ones = 406.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "36x7mr",
+   "make": [
+    ["Take the green 100 counters. Put them in the hundreds column.", [{"k": "own", "marks": [["path", "M1 1 h88 v132 h-88 Z", "r"]], "crop": [-4, -4, 208, 142], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4}]}]],
+    ["Take the red 1 counters. Put them in the ones column.", [{"k": "own", "marks": [["path", "M105 1 h90 v132 h-90 Z", "r"]], "crop": [-4, -4, 208, 142], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "O": 6}]}]],
+    ["Look at the tens column. It is empty. Which number card goes under it?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "O": 6}], "hl": ["T"]}, {"k": "cards", "items": ["4", "?", "6"]}]]
+   ],
+   "see": [
+    ["Look at the counters. Mona, Amir and Noor each read them.", [{"k": "own", "crop": [-4, -4, 208, 142], "h": 200}, {"k": "cards", "items": [["64", "Mona"], ["406", "Amir"], ["460", "Noor"]]}]],
+    ["How many hundreds are there? How many ones?", [{"k": "own", "marks": [["path", "M1 1 h88 v132 h-88 Z", "r"], ["path", "M105 1 h90 v132 h-90 Z", "r"]], "crop": [-4, -4, 208, 142], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["???"], "hl": ["H", "O"]}]],
+    ["There are 4 hundreds and 6 ones.", [{"k": "own", "marks": [["path", "M1 1 h88 v132 h-88 Z", "r"], ["path", "M105 1 h90 v132 h-90 Z", "r"]], "crop": [-4, -4, 208, 142], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["4?6"], "hl": ["H", "O"]}]],
+    ["Put the 3 answers in the chart too. Look at the hundreds. Who has no hundreds?", [{"k": "own", "crop": [-4, -4, 208, 142], "h": 140}, {"k": "pv", "cols": "H T O", "rows": [["Counters", "4?6"], ["Mona", "64"], ["Amir", "406"], ["Noor", "460"]], "hl": ["H"]}]],
+    ["Mona has no hundreds. 64 does not fit. Now look at the ones.", [{"k": "own", "crop": [-4, -4, 208, 142], "h": 140}, {"k": "pv", "cols": "H T O", "rows": [["Counters", "4?6"], ["Mona", "64"], ["Amir", "406"], ["Noor", "460"]], "hl": ["O"], "ring": [[1, "H"]]}]],
+    ["So who has 4 hundreds and 6 ones? Circle the name.", [{"k": "own", "crop": [-4, -4, 208, 142], "h": 140}, {"k": "pv", "cols": "H T O", "rows": [["Counters", "4?6"], ["Mona", "64"], ["Amir", "406"], ["Noor", "460"]]}]]
+   ]
+  },
+  "fill": ["0"]
  },
  "youdo-9": {
-  "goal": "We find: the counters Aisha still needs to make 452.",
+  "goal": "We find: how many candies there are.",
   "steps": [
-   "452 needs 4 hundreds, 5 tens, 2 ones.",
-   "Aisha has 2 hundreds, 5 tens, 1 one.",
-   "Take away in each column: 2 hundreds, 0 tens, 1 one.",
-   "So 2 hundreds, 0 tens and 1 one are missing."
+   "Count the big jars: 3 hundreds.",
+   "Count the small jars: 2 tens.",
+   "Count the loose candies: 7 ones.",
+   "So 300 + 20 + 7 = 327. There are 327 candies."
   ],
-  "why": "Missing = needed − has, in each place.",
+  "why": "Each big jar is worth 100. Each small jar is worth 10. Each loose candy is worth 1.",
   "say": [
-   "452 needs 4, 5, 2.",
-   "Aisha has 2, 5, 1.",
-   "2, 0 and 1 missing."
+   "3 big jars make 300.",
+   "2 small jars make 20.",
+   "327 candies."
   ],
-  "answer": "2 hundreds, 0 tens, 1 one are missing.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "There are 327 candies.",
+  "pic": {"fp": "6oht0o", "make": [["Look at the big jars. Each big jar has 100 candies. Put down a 100 counter for each big jar.", [{"k": "own", "marks": [["path", "M0 0 h214 v76 h-214 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3}]}]], ["Now the small jars. Each small jar has 10 candies. Put down a 10 counter for each small jar.", [{"k": "own", "marks": [["path", "M0 82 h98 v58 h-98 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 2}]}]], ["Now the loose candies. Put down a 1 counter for each candy. Keep going to the last candy.", [{"k": "own", "marks": [["path", "M4 147 h294 v34 h-294 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 170}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 2, "O": 1}]}]]], "see": [["Look at the candies. There are big jars and small jars. There are loose candies too.", {"k": "own", "crop": [-3, -3, 318, 190]}], ["Count the big jars. How many hundreds?", [{"k": "own", "marks": [["path", "M0 0 h214 v76 h-214 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["???"], "hl": ["H"]}]], ["There are 3 big jars. That is 3 hundreds.", [{"k": "own", "marks": [["path", "M0 0 h214 v76 h-214 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["3??"], "hl": ["H"]}]], ["Count the small jars. How many tens?", [{"k": "own", "marks": [["path", "M0 82 h98 v58 h-98 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["3??"], "hl": ["T"]}]], ["There are 2 small jars. That is 2 tens.", [{"k": "own", "marks": [["path", "M0 82 h98 v58 h-98 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["32?"], "hl": ["T"]}]], ["So count the loose candies. Write the number.", [{"k": "own", "marks": [["path", "M4 147 h294 v34 h-294 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["32?"], "hl": ["O"]}]]]},
+  "fill": [
+   "7"
+  ]
+ },
+ "warm-0": {
+  "goal": "We find: 48 + 35 = ?",
+  "steps": [
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 8 + 5 = 13.",
+   "Put them together: 70 + 13 = 83.",
+   "So 48 + 35 = 83."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "48 + 35 = 83."
+  ],
+  "answer": "48 + 35 = 83."
+ },
+ "warm-1": {
+  "goal": "We find: 35, 40, 45, ?",
+  "steps": [
+   "35 to 40 is 5 more.",
+   "Every number goes up 5.",
+   "45 and 5 more is 50.",
+   "So the missing number is 50."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "35, 40, 45, 50."
+  ],
+  "answer": "The missing number is 50."
+ },
+ "pre-0": {
+  "goal": "We find: what one flat is worth.",
+  "steps": [
+   "One row has 10 small cubes.",
+   "The flat has 10 rows. Count in tens to the last row.",
+   "So 10 tens = 100. One flat is worth 100."
+  ],
+  "why": "A flat is 10 rows of 10.",
+  "say": [
+   "One row is 10.",
+   "I count 10 rows.",
+   "One flat is 100."
+  ],
+  "answer": "One flat is worth 100.",
+  "pic": {
+   "fp": "1e4u35j",
+   "see": [
+    ["Look at the flat. It is made of small cubes.", {"k": "own"}],
+    ["Look at one row. How many small cubes are in it?", {"k": "own", "marks": [["path", "M4 4 h60 v6 h-60 Z", "r"], ["t", 76, 7, "?", "r", 8]], "crop": [-2, -4, 92, 76]}],
+    ["There are 10 small cubes in one row.", {"k": "own", "marks": [["path", "M4 4 h60 v6 h-60 Z", "r"], ["t", 76, 7, "10", "r", 19]], "crop": [-2, -4, 92, 76]}],
+    ["Count the rows in tens: 10, 20, 30. Keep going down.", {"k": "own", "marks": [["path", "M4 4 h60 v18 h-60 Z", "r"], ["t", 76, 7, "10", "r", 19], ["t", 76, 13, "20", "r", 19], ["t", 76, 19, "30", "r", 19], ["t", 76, 27, "?", "r", 6]], "crop": [-2, -4, 92, 76]}],
+    ["So count all the rows in tens. Circle 10 or 100.", [{"k": "own", "marks": [["path", "M4 4 h60 v18 h-60 Z", "r"], ["t", 76, 7, "10", "r", 19], ["t", 76, 13, "20", "r", 19], ["t", 76, 19, "30", "r", 19], ["t", 76, 27, "?", "r", 6]], "crop": [-2, -4, 92, 76], "h": 310}, {"k": "cards", "items": ["10", "100"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M4 4 h60 v6 h-60 Z", "r"], ["t", 76, 7, "10", "r", 23]], "crop": [-2, -4, 92, 76]},
+    {"k": "own", "marks": [["path", "M4 4 h60 v60 h-60 Z", "r"], ["t", 76, 7, "10", "r", 23], ["t", 76, 13, "20", "r", 23], ["t", 76, 19, "30", "r", 23], ["t", 76, 25, "40", "r", 23], ["t", 76, 31, "50", "r", 23], ["t", 76, 37, "60", "r", 23], ["t", 76, 43, "70", "r", 23], ["t", 76, 49, "80", "r", 23], ["t", 76, 55, "90", "r", 23], ["t", 76, 61, "?", "r", 6]], "crop": [-2, -4, 92, 76]},
+    [{"k": "own", "marks": [["path", "M4 4 h60 v60 h-60 Z", "r"], ["t", 76, 7, "10", "r", 23], ["t", 76, 13, "20", "r", 23], ["t", 76, 19, "30", "r", 23], ["t", 76, 25, "40", "r", 23], ["t", 76, 31, "50", "r", 23], ["t", 76, 37, "60", "r", 23], ["t", 76, 43, "70", "r", 23], ["t", 76, 49, "80", "r", 23], ["t", 76, 55, "90", "r", 23], ["t", 76, 61, "100", "b", 23]], "crop": [-2, -4, 92, 76], "h": 310}, {"k": "gk", "p": [["opt", ["10", ["100", "now"]]]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: what number the counters show.",
+  "steps": [
+   "Count the tens: 10, 20, 30. That is 3 tens.",
+   "Count the red counters: 5 ones.",
+   "So 30 + 5 = 35. The number is 35."
+  ],
+  "why": "Each yellow counter is worth 10. Each red counter is worth 1.",
+  "say": [
+   "3 tens is 30.",
+   "5 ones is 5.",
+   "The number is 35."
+  ],
+  "answer": "The number is 35.",
+  "pic": {
+   "fp": "1fa8h9u",
+   "see": [
+    ["Look at the counters. A yellow counter is 10. A red counter is 1.", {"k": "own"}],
+    ["Now the yellow counters. How many tens are there?", [{"k": "own", "marks": [["path", "M1 1 h34 v102 h-34 Z", "r"]], "h": 190, "crop": [-2, -2, 130, 108]}, {"k": "pv", "cols": "T O", "rows": ["??"], "hl": ["T"]}]],
+    ["There are 3 tens. Count them: 10, 20, 30.", [{"k": "own", "marks": [["path", "M1 1 h34 v102 h-34 Z", "r"]], "h": 190, "crop": [-2, -2, 130, 108]}, {"k": "pv", "cols": "T O", "rows": ["3?"], "hl": ["T"]}]],
+    ["So count on the red counters: 31, 32. Keep going. Write the number.", [{"k": "own", "marks": [["path", "M51 1 h68 v102 h-68 Z", "r"]], "h": 190, "crop": [-2, -2, 130, 108]}, {"k": "pv", "cols": "T O", "rows": ["3?"], "hl": ["O"]}]]
+   ]
+  },
+  "fill": ["5"]
  }
 }

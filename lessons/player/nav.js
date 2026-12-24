@@ -25,12 +25,14 @@
   const barOf = s => ((s.querySelector('.bar span') || {}).textContent || '').trim();
   const XP0 = slides.findIndex(s => /Extra Practice/i.test(barOf(s)));
   const isXpSlide = i => XP0 >= 0 && i >= XP0 && /Extra Practice/i.test(barOf(slides[i]));
+  // Mastery Practice (mastery.js): its slides and its exit ticket, after Extra Practice
+  const isMsSlide = i => !!(slides[i] && slides[i].dataset.ms);
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
   const GP = L.guideProblems || {}, SMAP = L.sheetMap || [];
   // a page that is not a lesson (the paper player, lessons/paper/) names its own parts; ONE: parts with one problem per slide
   const PARTS = L.parts || [['Warm-up', 'Warm-up', 'warm'], ['Where we are', 'Where we are', 'where'], ['Check', 'Check', 'pre'], ['Learn', 'Learn', 'learn'], ['I Do', 'I Do', 'ido'],
     ['We Do', 'We Do', 'wedo'], ['You Do', 'You Do', 'youdo'], ['Exit', 'Exit ticket', 'exit']];
-  const COLORS = { 'Warm-up': '#D9731A', 'Where we are': '#1F4E8C', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E' };
+  const COLORS = { 'Warm-up': '#D9731A', 'Where we are': '#1F4E8C', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E', HW: '#1E6B2E' };
   const isXpLabel = l => /^Extra Practice/i.test(l || '');
   const num = k => +((k.match(/-(\d+)$/) || [])[1] || 0);
   const cleanText = el => { if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('.badge, .aval, .a, svg, img').forEach(x => x.remove());
@@ -40,10 +42,12 @@
   const colorOf = (name, idx) => { const s = slides[idx]; const b = s && s.querySelector('.bar'); return (b && b.style.background) || COLORS[name] || '#455'; };
   const smapOf = q => SMAP.find(m => m.q === q) || null;
 
+  // Homework (homework.js): its slides, the lesson's last part
+  const isHwSlide = i => !!(slides[i] && slides[i].dataset.sec === 'Homework');
   function build() {
     const toc = [];
     PARTS.forEach(([sec, title, pfx]) => {
-      const idx = slides.map((s, i) => i).filter(i => slides[i].dataset.sec === sec && !isXpSlide(i));
+      const idx = slides.map((s, i) => i).filter(i => slides[i].dataset.sec === sec && !isXpSlide(i) && !isMsSlide(i));
       const probSlide = idx.find(i => slides[i].querySelectorAll(PROB_SEL).length);
       const keys = Object.keys(GP).filter(k => k.startsWith(pfx + '-') && !isXpLabel(GP[k].label)).sort((a, b) => num(a) - num(b));
       const items = [];
@@ -77,6 +81,19 @@
       for (let k = 0; k < n; k++) { const key = xk[k];
         items.push({ label: key ? GP[key].label : `Extra Practice ${k + 1}`, key, slide: xs[k] != null ? xs[k] : xs[0], xp: true, text: xs[k] != null ? slideText(xs[k]) : '' }); }
       toc.push({ sec: 'XP', title: 'Extra Practice', pfx: 'xp', color: xs.length ? colorOf('XP', xs[0]) : COLORS.XP, slide: xs.length ? xs[0] : null, slides: xs, items, xp: true });
+    }
+    // Mastery Practice: one entry per problem; its place in the PDF view is known once its pages are loaded there
+    const ms = slides.map((s, i) => i).filter(isMsSlide);
+    if (ms.length) {
+      const items = ms.map(i => { const d = slides[i].dataset, key = d.msq || d.msc;
+        return { label: d.msc ? 'Anchor chart ' + key.slice(7) : (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: slideText(i) }; });
+      toc.push({ sec: 'MP', title: 'Mastery Practice', pfx: 'mastery', color: colorOf('MP', ms[0]), slide: ms[0], slides: ms, items, get sheet() { return items[0].sheet; }, ms: true });
+    }
+    const hs = slides.map((s, i) => i).filter(isHwSlide);
+    if (hs.length) {
+      const items = hs.map(i => { const key = slides[i].dataset.q;
+        return { label: (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: cleanText(slides[i].querySelector('.pp-pr')) }; });
+      toc.push({ sec: 'HW', title: 'Homework', pfx: 'hw', color: COLORS.HW, slide: hs[0], slides: hs, items, get sheet() { return items[0].sheet; }, hw: true });
     }
     return toc;
   }
@@ -124,7 +141,7 @@
         `<span class="dot"></span>${esc(p.title)}${p.xp && v === 'sheet' ? ' <small>(opens the Extra Practice PDF)</small>' : ''}${here ? ' <small class="you">◀ you are here</small>' : ''}</button>`;
       if (p.items.length) html += '<div class="ntis">' + p.items.map((it, ii) => {
         const ok = v === 'slides' ? it.slide != null : (p.xp ? !!extraUrl : !!it.sheet);
-        const lab = it.label.replace(/^(Warm-up|Check|I Do|We Do|You Do|Exit|Extra Practice) /, '');
+        const lab = it.label.replace(/^(Warm-up|Check|I Do|We Do|You Do|Exit|Extra Practice|Homework) /, '');
         return `<button class="nti${h.item === it ? ' here' : ''}" data-p="${pi}" data-i="${ii}" ${ok ? '' : 'disabled'} title="${esc(it.label + (it.text ? ': ' + it.text : ''))}">${esc(lab)}</button>`;
       }).join('') + '</div>';
       html += '</div>';
@@ -244,6 +261,16 @@
         (menu && ok && rowOpen[k] ? `<div class="pm-sub">${body()}</div>` : ''); };
     const sw = (k, t) => `<label class="pm-chip"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span>${t}</span></label>`;
     let h = `<div class="nph"><b>${LU('printer')} Print</b><button class="npx" data-x="1" title="Close (Esc)" aria-label="Close">${LU('x')}</button></div><div class="npb">`;
+    // Number Fluency is on the screen: its own sheets come first, the lesson's papers under them (Tim 24 Dec)
+    const NF = window.AwsajNF, np = NF && NF.prints && NF.prints();
+    if (np) {
+      const nb = ([k, t, s]) => `<button class="pm-nfb" data-nfp="${k}">${LU('printer')}<span><b>${esc(t)}</b><small>${esc(np.days > 1 && k !== 'ans' ? 'A new page each day' : s)}</small></span></button>`;
+      h += `<div class="pm-nf" role="group" aria-label="Number Fluency sheets"><div class="pm-nfh">${LU('zap')}<span><b>Number Fluency</b><small>${esc(np.title)} · new problems of the same kind</small></span></div>` +
+        (np.main.length ? `<div class="pm-nfg">${np.main.map(nb).join('')}</div>` : '<div class="npnote">Loading the sheets…</div>') +
+        `<div class="pm-nfo"><span>Days</span><span class="pm-nfd" role="group" aria-label="How many days">${[1, 2, 3, 4, 5, 10].map(v => `<button data-nfd="${v}" class="${v === np.days ? 'on' : ''}" aria-pressed="${v === np.days}">${v}</button>`).join('')}</span><button class="pm-nfk${np.key ? ' on' : ''}" data-nfk="1" aria-pressed="${np.key}">${LU(np.key ? 'check' : 'x', 'lu-s')} Answer key</button></div>` +
+        (np.more.length ? `<button class="pm-nfm" data-dd="nf" aria-expanded="${!!ddOpen.nf}">More kinds of sheet ${LU(ddOpen.nf ? 'chevron-up' : 'chevron-down', 'lu-s')}</button>${ddOpen.nf ? `<div class="pm-nfg">${np.more.map(nb).join('')}</div>` : ''}` : '') +
+        `</div><div class="pm-mh">This lesson’s papers</div>`;
+    }
     // the Short lesson (short.js): when it is on, its set comes first (teaching slides, assistant pages, student sheets)
     const SH = window.AwsajShort; if (SH && (SH.on() || (SH.menu && SH.menu())) && SH.printRows) h += SH.printRows();
     h += dd('stu', 'users', 'For students', 'Sheets, practice, cards');
@@ -255,6 +282,11 @@
       // the builder (regenbtns.js): a new sheet from this lesson's problem types, each at its own level
       const RG = window.AwsajRegen;
       if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
+      // Mastery Practice (mastery.js): its pages open in a new tab, to print there; the answer key is at the foot of the panel
+      if (L.masteryHtml) h += `<a class="pm-build" style="text-decoration:none" href="${esc(L.masteryHtml)}" target="_blank" rel="noopener">${LU('file-text')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a>`;
+      // Homework (homework.js): the paper opens in a new tab, to print there
+      const HW = window.AwsajHomework, hw = HW && HW.print;
+      if (hw) h += `<a class="pm-build" style="text-decoration:none" href="${esc(hw)}" target="_blank" rel="noopener">${LU('house')}<span><b>Homework</b><small>The homework paper, to send home</small></span>${LU('external-link', 'lu-s')}</a>`;
       const mps = MP() ? MP().forLesson(L) : [];
       h += row('cards', 'hand', 'Cards and manipulatives', [L.cards ? 'Answer cards' : '', mps.length ? mps.slice(0, 2).map(m => m.name.toLowerCase()).join(', ') : '', 'materials list'].filter(Boolean).join(', '), 'Choose',
         () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}` +
@@ -270,8 +302,12 @@
       h += row('mats', 'list', 'Materials list', 'What to get ready: manipulatives and how many', '', null);
     }
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
-    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? 'Opens in a new tab: print or save as PDF there' : 'Tick at least one row'}</small></button>`;
+    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? (POP ? 'See the pages, then print or save as PDF' : 'Opens in a new tab: print or save as PDF there') : 'Tick at least one row'}</small></button>`;
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
+    // the warm-up and exit ticket as papers of their own (partbar.js finds them); the lesson's own are in the Student sheet's Parts
+    if (L.warmPaper || L.exitPaper) h += `<div class="pp-more">On their own: ${[open(L.warmPaper, 'Quick facts warm-up'), open(L.exitPaper, 'Exit ticket')].filter(Boolean).join(' · ')}</div>`;
+    if (L.masteryHtml) h += `<div class="pp-more">For the teacher: ${open(L.masteryHtml + '&key', 'Mastery Practice answer key')}</div>`;
+    { const HW = window.AwsajHomework; if (HW && HW.print) h += `<div class="pp-more">Homework: ${HW.support ? open(HW.support, 'Support level') + ' · ' : ''}${open(HW.printKey, 'Answer key')}</div>`; }
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
@@ -286,7 +322,9 @@
   printBox.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
-    if (b.dataset.x) return closeAll();
+    if (b.dataset.x) return POP ? POP.close() : closeAll();
+    if (b.dataset.nfp) { closeAll(); return window.AwsajNF.print(b.dataset.nfp); }
+    if (b.dataset.nfd || b.dataset.nfk) { window.AwsajNF.printSet(b.dataset.nfd ? 'days' : 'key', b.dataset.nfd); return renderPrint(); }
     if (b.dataset.shortgo) { closeAll(); return window.AwsajShort.print(b.dataset.shortgo); }
     if (b.dataset.shortset) { closeAll(); return window.AwsajShort.open(); }
     if (b.dataset.build) { closeAll(); return window.AwsajRegen && window.AwsajRegen.xpBuilder(); }
@@ -297,6 +335,27 @@
     const a = b.dataset.a; closeAll();
     if (a === 'marked') $('printBtn').click();
   });
+
+  /* ---------- the Print menu on its own, on the site's own page (?printpop=1, home/printpop.js; Tim 24 Dec) ----------
+     A lesson row's Print opens this lesson in a frame over the lessons page: only the Print menu shows, and the document
+     to print opens in the same frame, with a Back button. POP is the site page's side of it. */
+  const POP = /[?&]printpop=1/.test(location.search) && window.parent !== window ? (() => { try { return window.parent.AwsajPrintPop || null; } catch (e) { return null; } })() : null;
+  const popDoc = on => { const d = $('ppDoc'); if (d) d.remove(); if (POP) POP.doc(!!on); };
+  if (POP) {
+    document.documentElement.classList.add('printpop');
+    POP.back = () => popDoc(false);
+    const tabOpen = window.open.bind(window);
+    // an iPad or iPhone prints the whole page and not the frame, so there the document keeps its own tab
+    const ios = /iPad|iPhone/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
+    window.open = function (u, ...a) {               // every print document (here, regenbtns.js, short.js) starts as an empty new tab
+      if (u || ios) return tabOpen(u, ...a);
+      popDoc(true);
+      const f = document.createElement('iframe'); f.id = 'ppDoc'; f.title = 'The pages to print'; document.body.appendChild(f);
+      const w = f.contentWindow; w.close = () => popDoc(false);
+      f.addEventListener('load', () => w.addEventListener('keydown', POP.key, true));   // after the pages are written: writing them clears the window's listeners
+      return w;
+    };
+  }
 
   /* ---------- one document from the ticked parts ---------- */
   const lessonBase = () => new URL('.', location.href).href;
@@ -361,6 +420,18 @@
     });
     return out.join('\n');
   }
+  // a page the browser lays out taller than its paper is made smaller to fit (as in sheetkey.js), or its last problem would be cut
+  async function fitPages(d) {
+    await new Promise(r => setTimeout(r, 50)); if (d.body) d.body.getBoundingClientRect();   // the fonts are listed after the first layout
+    if (d.fonts) await Promise.all([...d.fonts].map(f => f.load().catch(() => {})));
+    // a teacher card longer than one page would leave its last lines alone on the next: a little smaller, so it stays whole
+    d.querySelectorAll('.twgrid').forEach(g => [...g.querySelectorAll('.card')].forEach((c, i) => { const room = (i < 2 ? 254 : 268) * 96 / 25.4;
+      g.style.alignItems = 'start'; for (let z = .97; z > .78 && c.getBoundingClientRect().height > room; z -= .03) c.style.zoom = z; g.style.alignItems = ''; }));
+    d.querySelectorAll('.pbody').forEach(pb => { const bl = [...pb.querySelectorAll('.blk')], hs = bl.map(b => Math.min(parseFloat(b.style.height) || 0, pb.clientHeight));
+      const tall = () => pb.scrollHeight > pb.clientHeight + 2;
+      const over = () => tall() || [...pb.querySelectorAll('.row')].some(r => { const e = r.getBoundingClientRect().bottom + 3; return [...r.children].some(c => c.getBoundingClientRect().bottom > e || (!c.matches('.calcA') && Math.max(...[...c.children].map(x => x.getBoundingClientRect().bottom)) > c.getBoundingClientRect().bottom - 6)); });
+      if (tall()) for (let z = .97; z > .6 && over(); z -= .03) bl.forEach((b, i) => { b.style.zoom = z; if (hs[i]) b.style.height = hs[i] / z + 'px'; }); });
+  }
   async function openCombined(sel, layout) {
     const w = window.open('', '_blank');
     if (!w) { toast('Allow pop-ups for this site to open the print document.'); return; }
@@ -411,7 +482,7 @@
     const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${esc(lessonBase())}"><title>${esc(head)} · Print</title>
 <style>${css}</style>
 <style>
-@page twport{size:A4 portrait;margin:12mm 12mm 14mm}@page twland{size:A4 landscape;margin:10mm 10mm 12mm}
+@page{size:A4;margin:0}@page twport{size:A4 portrait;margin:12mm 12mm 14mm}@page twland{size:A4 landscape;margin:10mm 10mm 12mm}
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-400.woff) format('woff');font-weight:400}
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-700.woff) format('woff');font-weight:700}
 .imgpage{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden}.imgpage img{width:100%;height:100%;object-fit:contain;display:block}
@@ -424,7 +495,7 @@
 @media print{#ppbar{display:none}body{background:#fff}}
 </style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">${LU('printer').replace('class="lu"', 'class="lu" width="20" height="20" style="vertical-align:-4px;margin-right:6px"')}Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
 ${main}${tw}</body></html>`;
-    try { w.document.open(); w.document.write(html); w.document.close(); }
+    try { w.document.open(); w.document.write(html); w.document.close(); fitPages(w.document).catch(() => {}); }
     catch (e) { toast('The print document could not open: ' + e.message); }
   }
   // a PDF prints through a hidden frame (Chrome and Edge print the PDF itself); if that is blocked, it opens in a new tab
@@ -448,7 +519,7 @@ ${main}${tw}</body></html>`;
   // ELL access, Tier 2 access, Watch for ...). The player shapes them into colored blocks (.gblk.k-*); parts() reads either.
   const GKIND = [
     ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
-    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
+    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'The Essential Point'],
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
@@ -510,7 +581,7 @@ ${main}${tw}</body></html>`;
   }
   // the parts of one shaped note: { stu, point, steps, say, student, watch, ell, tier2, other: [{label, html}], tools }
   function parts(host) {
-    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null, best: null };
+    const P = { stu: [], point: [], steps: [], say: [], student: [], tell: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null, best: null };
     const inner = gbl => { const c = gbl.cloneNode(true); const s = c.querySelector('.gsub'); const sub = s ? s.textContent.replace(/:\s*$/, '').trim() : '';
       if (s) s.remove(); let h = c.innerHTML.trim(); const m = h.match(/^<p>([\s\S]*)<\/p>$/); if (m && !/<p>/.test(m[1])) h = m[1].trim(); return { sub, h }; };
     const stepsOf = h => { const box = document.createElement('div'); box.innerHTML = h;
@@ -535,7 +606,7 @@ ${main}${tw}</body></html>`;
         if (kind === 'stu') P.stu.push(h);
         else if (kind === 'pt') P.point.push(sub ? `<b>${esc(sub)}:</b> ${h}` : h);
         else if (kind === 'do') { if (sub) P.other.push({ label: sub, html: h }); else P.steps.push(...stepsOf(h)); }
-        else if (kind === 'say') { if (/students/i.test(sub)) P.student.push(h); else P.say.push(h); }
+        else if (kind === 'say') { if (/^tell students/i.test(sub)) P.tell.push(h); else if (/students/i.test(sub)) P.student.push(h); else P.say.push(h); }
         else if (kind === 'watch') P.watch.push(h);
         else if (kind === 'acc') { if (/tier|sped/i.test(sub)) P.tier2.push(/sped/i.test(sub) ? `<b>SPED:</b> ${h}` : h); else P.ell.push(h); }
         else P.other.push({ label: sub || label, html: h });
@@ -543,7 +614,7 @@ ${main}${tw}</body></html>`;
     });
     return P;
   }
-  const hasParts = P => P.stu.length + P.steps.length + P.say.length + P.student.length + P.watch.length + P.ell.length + P.tier2.length + P.point.length > 0;
+  const hasParts = P => P.stu.length + P.steps.length + P.say.length + P.student.length + P.tell.length + P.watch.length + P.ell.length + P.tier2.length + P.point.length > 0;
   const unq = h => h.replace(/<b class="kw">“([\s\S]*?)”<\/b>/g, '“$1”');   // the Say line is bold already
   const watchHtml = h => h.replace(/\s*Response:\s*/i, '<br><b class="rs">Say:</b> ');
 
@@ -563,8 +634,10 @@ ${main}${tw}</body></html>`;
   const STEPS_SHOWN = 3;
   function scriptHtml(P) {
     let h = '';
-    if (P.point.length) h += `<div class="tws-pt"><b class="tws-pl">Point:</b> ${P.point.join(' ')}</div>`;
+    if (P.point.length) h += `<div class="tws-pt"><b class="tws-pl">The Essential Point:</b> ${P.point.join(' ')}</div>`;
     P.say.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-sayic">💬</span><span class="tws-say">${unq(s)}</span></div>`; });
+    // Tell students = the teacher's words to the class (final audit, 23 Dec: "Use a ruler." was shown as what students say)
+    P.tell.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-sayic">💬</span><span class="tws-st tws-tell">Tell students: <b>${unq(s)}</b></span></div>`; });
     P.student.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-stic">🙋</span><span class="tws-st">Students say: <b>${unq(s)}</b></span></div>`; });
     const fold = P.steps.length > STEPS_SHOWN + 1;
     P.steps.forEach((s, i) => {
@@ -756,10 +829,10 @@ ${main}${tw}</body></html>`;
     P.stu.forEach(s => { h += `<div class="stu">${s}</div>`; });
     if (e.learn) h += keyWordsHtml();
     if (e.same) return h + `<div class="same">Same notes as ${esc(e.same)}.</div></div>`;
-    if (P.point.length) h += `<h5 class="pt">Point</h5><p>${P.point.join(' ')}</p>`;
+    if (P.point.length) h += `<h5 class="pt">The Essential Point</h5><p>${P.point.join(' ')}</p>`;
     if (P.steps.length) h += `<h5 class="do">Do</h5>${li(P.steps)}`;
     twOther(P).forEach(o => { h += (o.nw ? '<div class="tw-nowrite">' : '') + `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>` + (o.nw ? '</div>' : ''); });
-    if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
+    if (P.say.length || P.tell.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.concat(P.tell).map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length || P.tell.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
     const acc = twAcc(P); if (acc.length) h += `<h5 class="ell">Additional supports: ELL access / Tier 2-3 access</h5><p>${acc.join('<br>')}</p>`;
     const bt = twOn('toolnotes') && bestText(P); if (bt) h += `<div class="tl bt tw-toolnotes"><b>Best tools:</b> ${bt}</div>`;
@@ -771,11 +844,11 @@ ${main}${tw}</body></html>`;
     const P = e.P;
     let c1 = `<b class="t">${esc(e.label)}</b>` + (e.q ? `<span class="q">${esc(e.q)}</span>` : '') + P.stu.map(s => `<div class="stu">${s}</div>`).join('');
     if (e.learn) c1 += keyWordsHtml();
-    if (P.point.length && !e.same) c1 += `<div class="ptl"><b class="pt">Point:</b> ${P.point.join(' ')}</div>`;
+    if (P.point.length && !e.same) c1 += `<div class="ptl"><b class="pt">The Essential Point:</b> ${P.point.join(' ')}</div>`;
     if (e.same) return `<tr><td>${c1}</td><td colspan="4" class="same">Same notes as ${esc(e.same)}.</td></tr>`;
     const tn = twOn('toolnotes');
     const c2 = li(P.steps) + twOther(P).map(o => `<p${o.nw ? ' class="tw-nowrite"' : ''}><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (tn && bestText(P) ? `<p class="tl bt tw-toolnotes"><b>Best tools:</b> ${bestText(P)}</p>` : '') + (tn && toolsText(P) ? `<p class="tl tw-toolnotes"><b>Tools:</b> ${toolsText(P)}</p>` : '');
-    const c3 = P.say.map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
+    const c3 = P.say.concat(P.tell).map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
     const c4 = P.watch.map(watchHtml).join('<br>');
     const c5 = twAcc(P).join('<br>');
     const s = supportHtml(P);
@@ -787,7 +860,7 @@ ${main}${tw}</body></html>`;
   function teacherParts(which, layout, opt) {
     which = which || 'lesson'; layout = layout === 'table' ? 'table' : 'cards'; opt = opt || {};
     twCur = opt.tw && typeof opt.tw === 'object' ? opt.tw : null;     // the print panel's switches (default: everything on)
-    const parts_ = TOC.filter(p => (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
+    const parts_ = TOC.filter(p => !p.ms && !p.hw && (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
     const what = which === 'xp' ? 'Extra Practice' : which === 'both' ? 'Lesson and Extra Practice' : 'Lesson';
     let body = '';
     const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL access / Tier 2-3 access</th></tr></thead>';
@@ -835,7 +908,7 @@ td{vertical-align:top;padding:2mm;border-bottom:1px solid #ccc}tr{break-inside:a
 .sup p,.sup ol{margin:0 0 1mm}.sup ol{padding-left:5mm}.sup b.sh{color:#1f6b4a}tr.suprow td{border-bottom:1px solid #ccc}td.suph{font:700 9pt Lexend,sans-serif;color:#1f6b4a;text-align:right}td.sup{border-radius:0;margin:0}
 td:first-child{width:23%}td b.t{font:700 10.5pt Lexend,sans-serif;color:#1f4e8c;display:block}
 td .q{font-style:italic;color:#444;font-size:9pt;font-family:Andika,Lexend,sans-serif}.ptl{font-size:9pt;margin-top:1mm}
-tr.sec td{background:var(--pc,#1f4e8c);color:#fff;font:700 10pt Lexend,sans-serif;padding:1.3mm 2mm}
+tr.sec{break-after:avoid}tr.sec td{background:var(--pc,#1f4e8c);color:#fff;font:700 10pt Lexend,sans-serif;padding:1.3mm 2mm}
 .none{font:11pt Lexend,sans-serif;color:#666;margin-top:20px}
 `;
     const bodyHtml = `<div class="hd"><h1>${esc(L.title || '')}</h1><span>${esc([L.gradeName || L.grade, 'Teacher wording', what].filter(Boolean).join(' · '))}${L.ccss ? ' · ' + esc(L.ccss) : ''}</span></div>
@@ -845,7 +918,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   }
 
   /* ---------- open / close, where am I ---------- */
-  function closeAll() { tocBox.classList.remove('open'); printBox.classList.remove('open'); $('navToc').classList.remove('on'); $('navPrint').classList.remove('on'); }
+  function closeAll() { if (POP) return; tocBox.classList.remove('open'); printBox.classList.remove('open'); $('navToc').classList.remove('on'); $('navPrint').classList.remove('on'); }
   function toggle(which) {
     // the new layout (A+, aplus.js) has Contents as a tab of its side deck
     if (which === 'toc' && window.AwsajAplus && window.AwsajAplus.ready) { closeAll(); window.AwsajAplus.activate('contents'); return; }
@@ -871,6 +944,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   window.addEventListener('keydown', e => {
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
     if ($('fbm') && $('fbm').classList.contains('open')) return;
+    if (POP) return;                                 // home/printpop.js has the Escape key
     if (e.key === 'Escape' && (tocBox.classList.contains('open') || printBox.classList.contains('open'))) { e.stopImmediatePropagation(); e.preventDefault(); closeAll(); return; }
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'c' || e.key === 'C') { e.preventDefault(); e.stopImmediatePropagation(); toggle('toc'); }
@@ -894,7 +968,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   const n = nav(); if (n && n.fit) n.fit(); else window.dispatchEvent(new Event('resize'));
 
   // lessons/<slug>/#print (the site's READY popup: 🖨 Print) opens the print checklist
-  if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => toggle('print'), 400);
+  if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => { toggle('print'); if (POP) POP.ready(); }, 400);
   // lessons/<slug>/#extra (the site's Extra Practice link) opens the lesson at its first Extra Practice slide, in the presentation
   if (/(^#|&)extra\b/.test(location.hash)) setTimeout(() => { const n = nav(); if (XP0 >= 0 && n) n.go(XP0, -1); else if (extraUrl) location.replace(extraUrl); }, 300);
   // the Extra Practice page's own problems (extra.html) for the builder's "also add" (regenbtns.js): scoped CSS + pages

@@ -188,7 +188,8 @@
    "The perimeter is 25 cm."
   ],
   "answer": "The perimeter is 25 cm.",
-  "note": "The answer key is empty. The answer (25 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (25 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, {"k": "eq", "rows": ["5 × 5 = ?"]}], {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]], "ask": [25]}, [{"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}, {"k": "eq", "rows": ["5 × 5 = 25"]}]]
  },
  "youdo-5": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -237,17 +238,32 @@
  "pre-2": {
   "goal": "We find: 90 ÷ 5.",
   "steps": [
-   "Tens: 9 ÷ 5 = 1 r 4. Exchange 4 tens for 40 ones.",
-   "Ones: 40 ÷ 5 = 8.",
-   "So 90 ÷ 5 = 18."
+   "Cut 90 into 50 and 40.",
+   "50 ÷ 5 = 10.",
+   "40 ÷ 5 = 8.",
+   "So 10 + 8 = 18. 90 ÷ 5 = 18."
   ],
-  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "why": "50 and 40 are easy to divide by 5. Then we add the 2 answers.",
   "say": [
-   "Start at the left.",
-   "Exchange what is left over.",
-   "Write each answer on top."
+   "Cut 90 into 50 and 40.",
+   "Divide each part by 5.",
+   "Add 10 and 8."
   ],
-  "answer": "90 ÷ 5 = 18."
+  "answer": "90 ÷ 5 = 18.",
+  "pic": {
+   "fp": "3763sz",
+   "see": [
+    ["Draw a bar for 90. Split it into 50 and 40. Both are easy to divide by 5.", {"k": "bar", "rows": [{"top": "90", "parts": [[50, "50", "o"], [40, "40", "g"]]}]}],
+    ["Draw 5 equal rows. Put the 50 in first. 50 ÷ 5 = 10 in each row.", {"k": "area", "w": [10, 8], "h": [5], "wl": ["10", ""], "cells": [["50", "40"]], "hi": [[0, 0]]}],
+    ["So find 40 ÷ 5. Add it to 10. Write how many are in each row.", {"+": 1, "wl": ["10", "?"], "hi": [[0, 1]]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "90", "parts": [[50, "50", "o"], [40, "40", "g"]]}]},
+    {"k": "area", "w": [10, 8], "h": [5], "wl": ["10", ""], "cells": [["50", "40"]], "hi": [[0, 0]]},
+    {"k": "area", "w": [10, 8], "h": [5], "wl": ["10", "?"], "cells": [["50", "40"]], "hi": [[0, 1]]},
+    [{"k": "area", "w": [10, 8], "h": [5], "wl": ["10", "8"], "cells": [["50", "40"]], "hi": []}, {"k": "eq", "rows": ["10 + 8 = ?"]}]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 500 − 125 = .",
@@ -285,5 +301,142 @@
    "250 + 350 = 600."
   ],
   "answer": "250 + 350 = 600."
+ },
+ "warm-1": {
+  "goal": "We find: how many lines of symmetry a square has.",
+  "steps": [
+   "Picture a square. Fold it straight down, then straight across. Do the halves fit?",
+   "Fold it corner to corner, both ways. Do the halves fit?",
+   "Count each fold that fits.",
+   "So a square has 4 lines of symmetry."
+  ],
+  "why": "Each fold where the 2 halves fit exactly is a line of symmetry.",
+  "say": [
+   "I fold straight down and across.",
+   "I fold corner to corner.",
+   "A square has 4 lines."
+  ],
+  "answer": "A square has 4 lines of symmetry."
+ },
+ "pre-1": {
+  "goal": "We decide: is the hexagon regular?",
+  "steps": [
+   "Every side has the same mark. The 6 sides are equal.",
+   "The 6 corners look the same too.",
+   "So the hexagon is regular."
+  ],
+  "why": "In a regular shape, all sides and all angles are equal.",
+  "say": [
+   "The sides are equal.",
+   "The angles are equal.",
+   "It is regular."
+  ],
+  "answer": "The hexagon is regular.",
+  "pic": {
+   "fp": "l4bntn",
+   "see": [
+    ["Look at the hexagon. Count its sides.", {"k": "own", "marks": []}],
+    ["It has 6 sides. Look for the small mark on each side. Do all the sides have the same mark?", {"k": "own", "marks": [["ring", 66, 2, 24, 28]]}],
+    ["The same mark means the same length. Now look at the 6 corners. Do they look the same size?", {"k": "own", "marks": [["dot", 108, 18, "r"], ["dot", 138, 70, "r"], ["dot", 108, 122, "r"], ["dot", 48, 122, "r"], ["dot", 18, 70, "r"], ["dot", 48, 18, "r"]]}],
+    ["So circle the right word. Regular means same sides and same angles.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["regular", "irregular"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the shapes where 1 side × the number of sides works.",
+  "steps": [
+   "This works only when all the sides are equal.",
+   "A: 4 equal sides. Yes. B: 2 long and 2 short sides. No.",
+   "C: 6 equal sides. Yes. D: no equal marks. No.",
+   "E: 5 equal sides. Yes. F: 4 equal sides. Yes.",
+   "So circle A, C, E and F."
+  ],
+  "why": "Multiplying is adding the same number again and again. The sides must be equal.",
+  "say": [
+   "Look at the marks.",
+   "All sides equal: multiply.",
+   "Sides not equal: add."
+  ],
+  "answer": "A, C, E and F have all sides equal.",
+  "pic": {
+   "fp": "v8pe5f",
+   "make": [
+    ["Look at shape A. Cut a paper strip as long as 1 side.", {"k": "own", "marks": [["line", 53, 33, 137, 33, "r"]], "crop": [-10, -6, 210, 206]}],
+    ["Turn the strip to every side of A. Does it fit each side?", {"k": "own", "marks": [["line", 53, 33, 137, 33, "r"], ["line", 137, 33, 137, 117, "r"]], "crop": [-10, -6, 210, 206]}],
+    ["Cut a strip as long as the top of B. Turn it to the short side. Does it fit?", {"k": "own", "marks": [["line", 218, 40, 351, 40, "r"], ["line", 351, 40, 351, 173, "r"]], "crop": [184, -6, 210, 206]}],
+    ["Do the same with C, D, E and F. Which shapes have all sides the same?", {"k": "own", "marks": [], "crop": [380, -6, 764, 200]}]
+   ],
+   "see": [
+    ["Look at the 6 shapes. Small marks show equal sides.", {"k": "own", "marks": [], "crop": [-4, -4, 1148, 200]}],
+    ["We can multiply when every side is the same length. Look at A and B. Compare the marks.", {"k": "own", "marks": [], "crop": [-2, -6, 384, 200]}],
+    ["Look at C and D. Does every side have the same mark?", {"k": "own", "marks": [], "crop": [378, -6, 384, 200]}],
+    ["Look at E and F. F leans, but look only at the marks on its sides.", {"k": "own", "marks": [], "crop": [758, -6, 384, 200]}],
+    ["So circle each shape with the same mark on every side.", {"k": "own", "marks": [], "crop": [-4, -4, 1148, 200]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is the perimeter 40 cm?",
+  "steps": [
+   "2 squares apart have 8 sides: 8 × 5 = 40.",
+   "Now 2 sides are inside. They are not in the perimeter.",
+   "The outside sides are 10 cm, 5 cm, 10 cm and 5 cm.",
+   "So 10 + 5 + 10 + 5 = 30. The perimeter is 30 cm. Circle False."
+  ],
+  "why": "Perimeter is the distance around the outside. Inside sides do not count.",
+  "say": [
+   "2 sides are inside.",
+   "Add only the outside.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "False. The perimeter is 30 cm.",
+  "pic": {
+   "fp": "12qykmi",
+   "make": [
+    ["Cut 2 paper squares. Each side is 5 cm. How many sides do you see in all?", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"], "c": "b", "t": ""}, {"p": [[10, 0], [15, 0], [15, 5], [10, 5]], "sides": ["5 cm", "5 cm", "5 cm", ""], "c": "g", "t": ""}]}],
+    ["There are 8 sides. 8 × 5 = ?", [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"], "c": "b", "t": ""}, {"p": [[10, 0], [15, 0], [15, 5], [10, 5]], "sides": ["5 cm", "5 cm", "5 cm", ""], "c": "g", "t": ""}]}, {"k": "eq", "rows": ["8 × 5 = ?"]}]],
+    ["8 × 5 = 40. This is Badr's number. It is for 2 squares that do not touch.", [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"], "c": "b", "t": ""}, {"p": [[10, 0], [15, 0], [15, 5], [10, 5]], "sides": ["5 cm", "5 cm", "5 cm", ""], "c": "g", "t": ""}]}, {"k": "eq", "rows": ["8 × 5 = 40"]}]],
+    ["Join the squares. Go around the outside with a finger. Which sides can you not touch?", {"k": "own", "marks": [["line", 276.9, 85.4, 276.9, 195.4, "r"]]}]
+   ],
+   "see": [
+    ["Look at the 2 squares. They are joined now.", {"k": "own", "marks": []}],
+    ["Look at the red line. How many sides of the squares meet here?", {"k": "own", "marks": [["line", 276.9, 85.4, 276.9, 195.4, "r"]]}],
+    ["2 sides meet here, 1 from each square. They are inside the shape now.", {"k": "own", "marks": [["line", 276.9, 85.4, 276.9, 195.4, "r"], ["t", 236, 140, "1 side", "r", 20], ["t", 318, 140, "1 side", "r", 20]]}],
+    ["Trace the outside. Perimeter is only the outside.", {"k": "own", "marks": [["path", "M166.9,85.4 L386.9,85.4 L386.9,195.4 L166.9,195.4 Z", "r"]]}],
+    ["So add the 4 outside sides. Is it 40 cm? Circle True or False.", [{"k": "own", "marks": [["path", "M166.9,85.4 L386.9,85.4 L386.9,195.4 L166.9,195.4 Z", "r"]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the perimeter of the octagon.",
+  "steps": [
+   "3 equal sides are 21 cm. Find 1 side: 21 ÷ 3 = 7.",
+   "1 side is 7 cm. An octagon has 8 equal sides.",
+   "So 7 × 8 = 56. The perimeter is 56 cm."
+  ],
+  "why": "In a regular shape all sides are equal. Find 1 side, then multiply.",
+  "say": [
+   "1 side is 7 cm.",
+   "There are 8 sides.",
+   "7 times 8 is 56."
+  ],
+  "answer": "The perimeter of the octagon is 56 cm.",
+  "pic": {
+   "fp": "18nmrp3",
+   "make": [
+    ["Cut a string of 21 cm. This is 3 sides of the octagon.", {"k": "rule", "hi": 21, "unit": "cm", "obj": [0, 21, "21 cm"]}],
+    ["Fold the string into 3 equal parts. How long is 1 part?", {"k": "bar", "rows": [{"top": "21 cm", "parts": [[7, "?", "o"], [7, "?", "o"], [7, "?", "o"]]}]}],
+    ["1 part is 7 cm. Cut the 3 parts.", {"k": "bar", "rows": [{"top": "21 cm", "parts": [[7, "7 cm", "o"], [7, "7 cm", "o"], [7, "7 cm", "o"]]}]}],
+    ["Put 1 piece on each side of the octagon. Cut more pieces for the other sides.", {"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"]]}]
+   ],
+   "see": [
+    ["Look at the octagon. Count its sides.", {"k": "own", "marks": []}],
+    ["It has 8 equal sides. The 3 red sides are 21 cm in all.", {"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170]}],
+    ["Share 21 cm between the 3 sides. 21 ÷ 3 = ?", [{"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170], "h": 170}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "?", "o"], [7, "?", "o"], [7, "?", "o"]], "top": "21 cm"}]}]],
+    ["21 ÷ 3 = 7. Each side is 7 cm.", [{"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170], "h": 170}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "7 cm", "o"], [7, "7 cm", "o"], [7, "7 cm", "o"]], "top": "21 cm"}]}]],
+    ["So go around all 8 sides. Multiply 7 by the number of sides.", [{"k": "own", "marks": [["path", "M96.4,18 L128.9,50.5 L128.9,96.4 L96.4,128.9 L50.5,128.9 L18,96.4 L18,50.5 L50.5,18 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"]], "top": "21 cm"}, {"lab": "8 sides", "parts": [[7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"]], "under": [[0, 7, "? cm"]]}]}]]
+   ]
+  },
+  "fill": ["56"]
  }
 }

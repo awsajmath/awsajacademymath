@@ -3,6 +3,7 @@ Sources: WRM Y4 Autumn Block 2 (Addition and subtraction) Step 5 teaching slides
 its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a Th | H | T | O chart with ONLY the greater number as
 place value counters (the counters taken away are crossed out), the column method on squared paper (place headings,
 digits lined up, write-in squares), a part-whole model and a comparison bar model. Helpers: defs/_yb27.py."""
+import re
 import svg
 from lessons import BOX, SBOX, choices, lines, _gd, money_svg
 from defs._cc_b2 import finish
@@ -12,6 +13,14 @@ from defs.g3_add_up_to_two_4_digit_numbers_no_exchange import colsum, side
 from defs._yb27 import cstack, pvsub, cmpbars, SUBT, PVT, CMPT
 
 S = lambda a, b, **k: colsum(a, b, op="−", **k)
+
+
+def noans(s):
+    """a column picture without its answer row: a wrong layout that cannot be solved."""
+    s = re.sub(r'<rect [^>]*stroke-width="2.2"/>', "", s).replace(' data-write="1"', "")
+    return s.replace('viewBox="0 0 231 181" width="231" height="181"', 'viewBox="0 0 231 134" width="231" height="134"')
+
+
 
 L = dict(
     id="G3_Subtract_two_4_digit_numbers_no_exchange", warm_h=30, check_h=48,
@@ -55,7 +64,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Subtract 2,154 − 1,021. Make only 2,154. Cross out 1,021.", svg=cstack(pvsub(2154, 1021, cw=130, r=11), S(2154, 1021, sq=46)),
              a="1,133"),
-        dict(prompt="Khadija writes 2,815 − 514 like this. Is Khadija correct? Explain why.", svg=S(2815, 514, shift_b=1, ans=None),
+        dict(prompt="Khadija writes 2,815 − 514 like this. Is Khadija correct? Explain why.", svg=noans(S(2815, 514, shift_b=1, ans=None)),
              work=choices(["Yes", "No"]) + fr(f"2,815 − 514 = {BOX}"),
              a="No. 514 has no thousands: the 4 goes under the ones. 2,815 − 514 = 2,301."),
         dict(prompt="True or false? Circle one.", work=big("6,293 − 190 = 6,103") + TF,
@@ -311,7 +320,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we read a clock.", steps=["The short hand is just before 4.", "The long hand is on 9: 45 minutes.", "Write 3:45."],
         point="The hour hand has not reached 4, so it is 3 o'clock and 45 minutes.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock to move.",
         watch="Writing 4:45 or 9:15. Response: “The short hand shows the hour. Has it reached 4?”", tools=[{"k": "clock", "time": "3:45"}],
-        support=Sp(["Set a clock to 3:00. Move the long hand round to 9.", "Count in 5s: 45."], ["Count the 5s from 12 to 9."], "“The long hand on 9 means 45 minutes past.”",
+        support=Sp(["Set a clock to 3:00. Move the long hand around to 9.", "Count in 5s: 45."], ["Count the 5s from 12 to 9."], "“The long hand on 9 means 45 minutes past.”",
                    "It is also quarter to 4.", [{"k": "clock", "time": "3:45"}])),
     _gd(intro="In this box we count money.", steps=["Count the notes: QR 10 + QR 5 = QR 15.", "Count the coins: 50 dh + 25 dh = 75 dh.", "Write QR 15 and 75 dh."],
         point="Count the riyals, then the dirhams. 100 dh make QR 1.", ell="Frame: “It is QR ___ and ___ dh.”", tier2="Give play notes and coins.",

@@ -152,7 +152,7 @@
     },
     {
      "id": "K_Subtraction_take_away_cross_out",
-     "title": "Subtraction - take away cross out (How many left )",
+     "title": "Subtraction - take away cross out (How many left)",
      "week": "W25",
      "codes": [
       "K.OA.A.1"
@@ -161,7 +161,7 @@
     },
     {
      "id": "K_Subtraction_take_away_How_many_left",
-     "title": "Subtraction - take away (How many left )",
+     "title": "Subtraction - take away (How many left)",
      "week": "W26",
      "codes": [
       "K.OA.A.2"
@@ -249,7 +249,7 @@
       "level": "WARN",
       "where": "K.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W25) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction - take away cross out (How many left)\" (K_Subtraction_take_away_cross_out, W25) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -283,7 +283,11 @@
        "answer": "2; 5; 7",
        "accept": [
         "2; 5; 7",
-        "2, 5, 7"
+        "2, 5, 7",
+        "5; 2; 7",
+        "5, 2, 7",
+        "2 + 5 = 7",
+        "5 + 2 = 7"
        ],
        "paper_answer": "2 + 5 = 7",
        "answer_full": "2 + 5 = 7 (or 5 + 2 = 7)",
@@ -357,14 +361,13 @@
        "review": false,
        "ccss_label": "K.OA.A.4",
        "prompt": "The whole is 10. One part is 2. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 10",
+       "answer": "8",
        "accept": [
-        "8; 10",
-        "8, 10"
+        "8"
        ],
        "paper_answer": "8",
        "answer_full": "8. 2 + 8 = 10",
@@ -545,7 +548,7 @@
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W26",
         "problem": "You Do 1",
@@ -626,7 +629,9 @@
        "answer": "2; 3; 5",
        "accept": [
         "2; 3; 5",
-        "2, 3, 5"
+        "3; 2; 5",
+        "2, 3, 5",
+        "3, 2, 5"
        ],
        "paper_answer": "2 + 3 = 5",
        "answer_full": "2 + 3 = 5 (or 3 + 2 = 5)",
@@ -667,10 +672,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 6; 1; and 7; 1; 6",
+       "answer": "7; 6; 1; 7; 1; 6",
        "accept": [
-        "7; 6; 1; and 7; 1; 6",
-        "7, 6, 1, and 7, 1, 6"
+        "7; 6; 1; 7; 1; 6",
+        "7; 1; 6; 7; 6; 1",
+        "7, 6, 1, 7, 1, 6",
+        "7, 1, 6, 7, 6, 1"
        ],
        "paper_answer": "7 = 6 + 1 and 7 = 1 + 6",
        "answer_full": "7 = 6 + 1 and 7 = 1 + 6",
@@ -702,14 +709,13 @@
        "review": false,
        "ccss_label": "K.OA.A.4",
        "prompt": "The whole is 10. One part is 4. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 4. Find the other part. 4 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "The whole is 10. One part is 4. Find the other part. 4 + ___ = 10",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 10",
+       "answer": "6",
        "accept": [
-        "6; 10",
-        "6, 10"
+        "6"
        ],
        "paper_answer": "6",
        "answer_full": "6. 4 + 6 = 10",
@@ -890,7 +896,7 @@
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W26",
         "problem": "You Do 1",
@@ -1075,7 +1081,7 @@
     },
     {
      "id": "K_Subtraction_take_away_cross_out",
-     "title": "Subtraction - take away cross out (How many left )",
+     "title": "Subtraction - take away cross out (How many left)",
      "week": "W26",
      "codes": [
       "K.OA.A.1"
@@ -1084,7 +1090,7 @@
     },
     {
      "id": "K_Subtraction_take_away_How_many_left",
-     "title": "Subtraction - take away (How many left )",
+     "title": "Subtraction - take away (How many left)",
      "week": "W26",
      "codes": [
       "K.OA.A.2"
@@ -1172,7 +1178,7 @@
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W26) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction - take away cross out (How many left)\" (K_Subtraction_take_away_cross_out, W26) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1206,7 +1212,11 @@
        "answer": "2; 5; 7",
        "accept": [
         "2; 5; 7",
-        "2, 5, 7"
+        "2, 5, 7",
+        "5; 2; 7",
+        "5, 2, 7",
+        "2 + 5 = 7",
+        "5 + 2 = 7"
        ],
        "paper_answer": "2 + 5 = 7",
        "answer_full": "2 + 5 = 7 (or 5 + 2 = 7)",
@@ -1280,14 +1290,13 @@
        "review": false,
        "ccss_label": "K.OA.A.4",
        "prompt": "The whole is 10. One part is 2. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 10",
+       "answer": "8",
        "accept": [
-        "8; 10",
-        "8, 10"
+        "8"
        ],
        "paper_answer": "8",
        "answer_full": "8. 2 + 8 = 10",
@@ -1468,7 +1477,7 @@
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W26",
         "problem": "You Do 1",
@@ -1549,7 +1558,9 @@
        "answer": "2; 3; 5",
        "accept": [
         "2; 3; 5",
-        "2, 3, 5"
+        "3; 2; 5",
+        "2, 3, 5",
+        "3, 2, 5"
        ],
        "paper_answer": "2 + 3 = 5",
        "answer_full": "2 + 3 = 5 (or 3 + 2 = 5)",
@@ -1590,10 +1601,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 6; 1; and 7; 1; 6",
+       "answer": "7; 6; 1; 7; 1; 6",
        "accept": [
-        "7; 6; 1; and 7; 1; 6",
-        "7, 6, 1, and 7, 1, 6"
+        "7; 6; 1; 7; 1; 6",
+        "7; 1; 6; 7; 6; 1",
+        "7, 6, 1, 7, 1, 6",
+        "7, 1, 6, 7, 6, 1"
        ],
        "paper_answer": "7 = 6 + 1 and 7 = 1 + 6",
        "answer_full": "7 = 6 + 1 and 7 = 1 + 6",
@@ -1625,14 +1638,13 @@
        "review": false,
        "ccss_label": "K.OA.A.4",
        "prompt": "The whole is 10. One part is 4. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 4. Find the other part. 4 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "The whole is 10. One part is 4. Find the other part. 4 + ___ = 10",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 10",
+       "answer": "6",
        "accept": [
-        "6; 10",
-        "6, 10"
+        "6"
        ],
        "paper_answer": "6",
        "answer_full": "6. 4 + 6 = 10",
@@ -1813,7 +1825,7 @@
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W26",
         "problem": "You Do 1",
@@ -1989,7 +2001,7 @@
     },
     {
      "id": "K_Subtraction_take_away_cross_out",
-     "title": "Subtraction - take away cross out (How many left )",
+     "title": "Subtraction - take away cross out (How many left)",
      "week": "W27",
      "codes": [
       "K.OA.A.1"
@@ -2056,7 +2068,7 @@
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W27) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtraction - take away cross out (How many left)\" (K_Subtraction_take_away_cross_out, W27) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -2157,14 +2169,13 @@
        "review": false,
        "ccss_label": "K.OA.A.4",
        "prompt": "The whole is 10. One part is 2. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 10",
+       "answer": "8",
        "accept": [
-        "8; 10",
-        "8, 10"
+        "8"
        ],
        "paper_answer": "8",
        "answer_full": "8. 2 + 8 = 10",
@@ -2422,10 +2433,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 6; 1; and 7; 1; 6",
+       "answer": "7; 6; 1; 7; 1; 6",
        "accept": [
-        "7; 6; 1; and 7; 1; 6",
-        "7, 6, 1, and 7, 1, 6"
+        "7; 6; 1; 7; 1; 6",
+        "7; 1; 6; 7; 6; 1",
+        "7, 6, 1, 7, 1, 6",
+        "7, 1, 6, 7, 6, 1"
        ],
        "paper_answer": "7 = 6 + 1 and 7 = 1 + 6",
        "answer_full": "7 = 6 + 1 and 7 = 1 + 6",
@@ -2457,14 +2470,13 @@
        "review": false,
        "ccss_label": "K.OA.A.3",
        "prompt": "The whole is 7. One part is 4. Find the other part.",
-       "form_prompt": "The whole is 7. One part is 4. Find the other part. 4 + ___ = 7 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "The whole is 7. One part is 4. Find the other part. 4 + ___ = 7",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 7",
+       "answer": "3",
        "accept": [
-        "3; 7",
-        "3, 7"
+        "3"
        ],
        "paper_answer": "3",
        "answer_full": "3. 4 + 3 = 7",
@@ -2500,14 +2512,13 @@
        "review": false,
        "ccss_label": "K.OA.A.4",
        "prompt": "The whole is 10. One part is 4. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 4. Find the other part. 4 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "The whole is 10. One part is 4. Find the other part. 4 + ___ = 10",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 10",
+       "answer": "6",
        "accept": [
-        "6; 10",
-        "6, 10"
+        "6"
        ],
        "paper_answer": "6",
        "answer_full": "6. 4 + 6 = 10",
@@ -2856,16 +2867,23 @@
     "review": false,
     "ccss_label": "K.OA.A.3",
     "prompt": "Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”",
-    "form_prompt": "Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”",
+    "form_prompt": "Find 2 plates that make 8. The whole is 8. I see (a) ___ and (b) ___ . Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "3 and 5",
+    "answer": "3; 5",
     "accept": [
-     "3 and 5"
+     "3; 5",
+     "3, 5",
+     "5; 3",
+     "5, 3",
+     "3 and 5",
+     "5 and 3",
+     "3 + 5",
+     "5 + 3"
     ],
     "paper_answer": "3 and 5",
-    "answer_full": "3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)",
+    "answer_full": "3 and 5",
     "points": 1,
     "help": "Say: \"Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
     "read_aloud": "Say: \"Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -2944,14 +2962,15 @@
     "review": false,
     "ccss_label": "K.OA.A.1 · K.OA.A.2",
     "prompt": "Start with 4. Add 3 more. Circle how many now.",
-    "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+    "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "7: “First there were 4",
+    "answer": "7",
     "accept": [
-     "7: “First there were 4",
-     "7: “first there were 4"
+     "7",
+     "seven",
+     "7 in all"
     ],
     "paper_answer": "7: “First there were 4",
     "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
@@ -2986,13 +3005,13 @@
     "review": false,
     "ccss_label": "K.CC.B.4",
     "prompt": "Cross out 1 balloon.",
-    "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-    "form": "rephrased",
-    "kind": "text",
+    "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "left",
+    "answer": "1",
     "accept": [
-     "left"
+     "1"
     ],
     "paper_answer": "1 balloon crossed out; 2 balloons left",
     "answer_full": "1 balloon crossed out; 2 balloons left",

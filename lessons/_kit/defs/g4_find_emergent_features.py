@@ -98,7 +98,7 @@ L = dict(
 )
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.C.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>When we extend a pattern, we can spot features the rule does not say, such as odd and even taking turns or a units digit cycle: “I notice the numbers ___. The rule does not say this.”</p>
@@ -139,7 +139,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to the place value chart: ones.", tier2="Cover the hundreds and tens.",
         watch="Writing 2. Response: “The units digit is on the right.”"),
     _gd(point="Extend an add rule.", say="“7 + 3.”",
-        ell="Frame: “7 plus 3 is ___.”", tier2="Hop on a number line.",
+        ell="Frame: “7 plus 3 is ___.”", tier2="Jump on a number line.",
         watch="Writing 9. Response: “The rule is add 3.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
@@ -167,7 +167,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “The units digits go ___.”", tier2="Write units digits on a circle card.",
         watch="Writing O for 22. Response: “22 ends in 2: even.”"),
     _gd(point="Add 5 from 7: units 7, 2, 7, 2.", say="“Odd or even each time?”", student="“The units digits go 7, 2, 7, 2. Odd and even alternate.”",
-        ell="Frame: “I notice ___.”", tier2="Hop on a number line.",
+        ell="Frame: “I notice ___.”", tier2="Jump on a number line.",
         watch="Writing 22 + 5 = 28. Response: “2 + 5 = 7: 27.”"),
     _gd(point="Use a feature to predict (Amal).", say="“Which numbers are even: 1st, 2nd, 3rd…?”", student="“Yes. Every 2nd number is even, so the 8th is even.”",
         ell="Frame: “The 8th number is ___ because ___.”", tier2="Point and count the positions.",
@@ -288,14 +288,14 @@ def OEP(start, step, n, extra=""):
     """odd / even support: pair counters for each number on a number line."""
     nums = [start + step * i for i in range(n)]
     return SP([f"Make each number with counters: {', '.join(map(str, nums[:4]))} …", "Put the counters in pairs.", "1 left over: odd. None left over: even."],
-              [f"Hop + {step} on a number line from {start}.", "Write O or E under each landing number." + extra],
+              [f"Jump + {step} on a number line from {start}.", "Write O or E under each landing number." + extra],
               f"“Adding {step} {'keeps odd or even the same' if step % 2 == 0 else 'swaps odd and even'}, because {step} is {'even' if step % 2 == 0 else 'odd'}.”",
               [JL(start, step, n - 1), {"k": "counters", "n": start, "rows": 2}])
 
 
 def UNITS(start, step, n):
     nums = [start + step * i for i in range(n)]
-    return SP(["Hop a counter along a 100 square, + " + str(step) + " each time.", "Read only the ones digit of each square you land on."],
+    return SP(["Jump a counter along a 100 square, + " + str(step) + " each time.", "Read only the ones digit of each square you land on."],
               [f"Shade {', '.join(map(str, nums))} on a 100 square.", "Look down the columns: the same columns come back."],
               "“The units digit repeats because adding " + str(step) + " moves the same way along each row of 10.”",
               [HS(shade=nums, window=[1, (max(nums) // 10 + 1) * 10]), JL(start, step, n - 1)])
@@ -304,16 +304,16 @@ def UNITS(start, step, n):
 SUPP = {
     "prereq": [SP(["Make 36 with counters in pairs.", "None left over: even."], ["Look at the last digit: 6 is even."], "“Only the ones digit tells odd or even.”", [{"k": "counters", "n": 36, "rows": 2}]),
                SP(["Build 274 with place value counters.", "The ones column has 4."], ["Write 274 in a chart. Circle the ones digit."], "“The units digit is the ones digit.”", [{"k": "pvchart", "digits": "274"}]),
-               SP(["Hop a counter on a number track: 1, 4, 7.", "Hop 3 more: 10."], ["Draw jumps of + 3 on a number line."], "“Add 3 each time.”", [JL(1, 3, 3, 12)])],
+               SP(["Jump a counter on a number track: 1, 4, 7.", "Jump 3 more: 10."], ["Draw jumps of + 3 on a number line."], "“Add 3 each time.”", [JL(1, 3, 3, 12)])],
     "ido": [OEP(1, 3, 6), UNITS(2, 4, 7), UNITS(5, 5, 6)],
     "wedo": [OEP(3, 2, 6), UNITS(4, 6, 6), UNITS(7, 5, 6),
              SP(["Make the pattern with counters: 1, 4, 7 …", "Put a red counter on every even number: 2nd, 4th, 6th."], ["Write O E O E O E O E under the 8 boxes.", "The 8th is E: 22."], "“Every 2nd number is even, so the 8th is even.”", [JL(1, 3, 7, 24), HS(shade=[4, 10, 16, 22], window=[1, 30])])],
     "youdo": [OEP(2, 2, 5),
-              SP(["Hop a counter on a 100 square: 3, 8, 13, 18, 23.", "Put a cube on each one."], ["Write the units digits: 3, 8, 3, 8, 3.", "15 and 20 end in 5 and 0: not in."], "“The units digit is always 3 or 8.”", [JL(3, 5, 4), HS(shade=[3, 8, 13, 18, 23], window=[1, 30])]),
-              SP(["Hop + 10 on a 100 square from 4.", "You go straight down the same column."], ["Shade 4, 14, 24, 34, 44. One column."], "“Adding 10 changes the tens, not the ones.”", [HS(shade=[4, 14, 24, 34, 44], window=[1, 50]), {"k": "pvchart", "digits": "44"}]),
+              SP(["Jump a counter on a 100 square: 3, 8, 13, 18, 23.", "Put a cube on each one."], ["Write the units digits: 3, 8, 3, 8, 3.", "15 and 20 end in 5 and 0: not in."], "“The units digit is always 3 or 8.”", [JL(3, 5, 4), HS(shade=[3, 8, 13, 18, 23], window=[1, 30])]),
+              SP(["Jump + 10 on a 100 square from 4.", "You go straight down the same column."], ["Shade 4, 14, 24, 34, 44. One column."], "“Adding 10 changes the tens, not the ones.”", [HS(shade=[4, 14, 24, 34, 44], window=[1, 50]), {"k": "pvchart", "digits": "44"}]),
               OEP(1, 4, 6), OEP(3, 3, 6), UNITS(6, 4, 7),
-              SP(["Hop + 4 on a 100 square from 2.", "You only land on even numbers."], ["Shade the pattern to 50. Is 47 shaded?", "All units digits are 2, 6, 0, 4, 8."], "“Even + 4 is always even, so odd 47 never comes.”", [HS(shade=[2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42, 46, 50], window=[1, 50])]),
-              SP(["Hop + 10 on a 100 square from 5.", "Same column every time: ends in 5."], ["Shade 5, 15, 25, 35, 45, 55."], "“Adding 10 never changes the 5, so every number is odd.”", [HS(shade=[5, 15, 25, 35, 45, 55], window=[1, 60])])],
+              SP(["Jump + 4 on a 100 square from 2.", "You only land on even numbers."], ["Shade the pattern to 50. Is 47 shaded?", "All units digits are 2, 6, 0, 4, 8."], "“Even + 4 is always even, so odd 47 never comes.”", [HS(shade=[2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42, 46, 50], window=[1, 50])]),
+              SP(["Jump + 10 on a 100 square from 5.", "Same column every time: ends in 5."], ["Shade 5, 15, 25, 35, 45, 55."], "“Adding 10 never changes the 5, so every number is odd.”", [HS(shade=[5, 15, 25, 35, 45, 55], window=[1, 60])])],
     "exit": [OEP(2, 3, 5), UNITS(4, 4, 5)],
 }
 for sec, cards in SUPP.items():
@@ -337,7 +337,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the perimeter of a 7 cm by 5 cm rectangle.", steps=["Sides: 7, 5, 7, 5.", "7 + 5 = 12. 12 + 12 = 24 cm."], point="Perimeter is the distance all the way around: add all 4 sides.",
         ell="Frame: “The perimeter is ___ cm.”", tier2="Trace the sides with a finger.", watch="Writing 35 (area) or 12 (2 sides). Response: “Go all the way around.”",
         tools=[{"k": "grid", "cols": 7, "rows": 5}],
-        support=SP(["Make the rectangle with 7 cm and 5 cm strips.", "Walk a finger round: 7, 5, 7, 5."], ["Draw it on squared paper. Label all 4 sides."], "“Around the outside: 7 + 5 + 7 + 5 = 24.”", [{"k": "grid", "cols": 7, "rows": 5}])),
+        support=SP(["Make the rectangle with 7 cm and 5 cm strips.", "Walk a finger around: 7, 5, 7, 5."], ["Draw it on squared paper. Label all 4 sides."], "“Around the outside: 7 + 5 + 7 + 5 = 24.”", [{"k": "grid", "cols": 7, "rows": 5}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]):
     w["guide"] = g

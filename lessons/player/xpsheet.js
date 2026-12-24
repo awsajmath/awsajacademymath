@@ -105,7 +105,7 @@
     }
     var same = fits.filter(function (f) { return f.model === ownModel; });
     if (same.length >= 2) fits = same;
-    if (!(Rg.TYPES[g.type] || {}).formLadder) fits.sort(function (a, b) { return (a.size - b.size) || (a.tier - b.tier); });
+    if (!(Rg.TYPES[g.type] || {}).formLadder && !(Rg.TYPES[g.type] || {}).ownOrder) fits.sort(function (a, b) { return (a.size - b.size) || (a.tier - b.tier); });
     var at = -1;
     fits.forEach(function (f, j) { if (f.tier === own.params.tier) at = j; });
     if (at < 0 && fits.length) {
@@ -354,7 +354,7 @@
           var h = fixedRow(r) ? rowH(r) : ROWH[r.k] * Math.max(SQUEEZE, Math.min(grow, 1.3));
           return '<div class="xps-row xps-' + r.k + '" style="height:' + h.toFixed(1) + 'mm">' + r.ps.map(function (p) { return cellHTML(p, key, r.ps.length === 1); }).join('') + '</div>';
         }).join('') + '</div>' +
-        '<div class="xps-foot"><span>' + (key ? 'Answer key · ' : '') + esc(meta.levelName) + ' · ' + meta.count + ' problems, easy to hard · version ' + esc(meta.code) + '</span><span>Awsaj Academy</span></div></div>';
+        '<div class="xps-foot"><span>' + (key ? 'Answer key · ' : '') + esc(meta.levelName) + ' · ' + meta.count + ' problems, easy to hard · version ' + esc(meta.code) + '</span></div></div>';
     });
   }
   var CSS = [
@@ -394,7 +394,8 @@
     '.xps-q .rg-n.rg-wp-n{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;width:11mm!important;height:11mm!important;font:700 22px Lexend,Andika,sans-serif!important;background:#1f4e8c!important;border:0}',
     '.xps-q .rg-wp{gap:2.5mm}.xps-q .rg-wp-story{font-size:19px;line-height:1.3}.xps-q .rg-wp-do{font-size:16px}.xps-q .rg-wp-tag{font-size:14px;width:60px}',
     '.xps-q .rg-wp-grid{gap:3mm 6mm}.xps-q .rg-wp-bar{min-height:30mm}',
-    '.xps-foot{position:absolute;left:11mm;right:11mm;bottom:3.5mm;font-size:11px;color:#777;display:flex;justify-content:space-between}'
+    '.xps-foot{position:absolute;left:11mm;right:11mm;bottom:3.5mm;font-size:11px;color:#777;display:flex;justify-content:space-between}',
+    '.xps-page::after{content:"\u00a9 2027 Cultivating the Digital";position:absolute;left:0;right:0;bottom:1.2mm;text-align:center;font:6pt Arial,"Liberation Sans",sans-serif;color:#666;pointer-events:none}'
   ].join('\n');
   var cssP = null;
   function css() {

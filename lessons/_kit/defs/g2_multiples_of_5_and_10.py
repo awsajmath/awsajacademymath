@@ -112,7 +112,7 @@ L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 4 · Multiples 
 L["guide_url"] = "https://drive.google.com/file/d/1cUldrSAxEGXsTSgxxdVGGijH4Bx6Cb_c/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A multiple of 5 ends in 5 or 0, a multiple of 10 ends in 0, and every multiple of 10 is also a multiple of 5: “A multiple of 5 has a 5 or 0 in the ones place; a multiple of 10 has a 0.”</p>
-<div class="dnm"><b>Do not miss:</b> the ones digit tells you. 5 or 0: a multiple of 5. Only 0: a multiple of 10. All 10s are 5s, not the other way round.</div>
+<div class="dnm"><b>Do not miss:</b> the ones digit tells you. 5 or 0: a multiple of 5. Only 0: a multiple of 10. All 10s are 5s, not the other way around.</div>
 <h4>Key model</h4><p>Number lines counting in 5s and in 10s, lined up; then the 1 to 50 square.</p>
 <h4>Avoid</h4><p>“Ends in 5 or 0” as a trick with no counting model behind it. Saying multiples of 5 are even.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, shapes, length, fractions.</p>""",
@@ -128,7 +128,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “5, 0, or other?” before explaining. Stay under 50 on the square.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the number lines and the 1 to 50 square on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 5s and 10s, the ones-digit rule, and the overlap (all 10s are 5s). Leave the ★★★ sort and the 65 pairs, and 3-digit numbers, until the 2-digit rule is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>90 is a multiple of 5 and of 10: the ones digit is 0. Shows: uses the ones-digit rule.</li><li>Circle 45 and 70. Shows: applies “ends in 5 or 0”.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>90 is a multiple of 5 and of 10: the ones digit is 0. Shows: uses the ones-digit rule.</li></ul>
 <h4>Show call</h4><p>Show 85 and 40. “Is 85 a multiple of 10? Is 40 a multiple of 5? How do you know?” (85: no, the ones digit is 5. 40: yes, it ends in 0, and every multiple of 10 is a multiple of 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“A multiple of 5 has a 5 or a 0 in the ones place.” “A multiple of 10 has a 0 in the ones place.” “I know ___ is a multiple of ___ because…”</p><h4>Support</h4><p>Hundred square and 5 dh and 10 dh coins on the tables.</p>""",

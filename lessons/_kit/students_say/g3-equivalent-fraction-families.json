@@ -1,7 +1,7 @@
 {
  "slug": "g3-equivalent-fraction-families",
  "scripts": {
-  "ec792d1ecb": "*Divide undoes multiply*. | 4 × 9 = 36. / So 36 ÷ 4 = [9].",
+  "ec792d1ecb": "*Divide undoes multiply*. | 4 × [9] = 36. / So 36 ÷ 4 = [9].",
   "ae05b757fb": "The long hand / counts in *5s*. | 3 fives is [15]. / It is [6:15].",
   "d4a336de7b": "0 tens: / I *exchange* a hundred first, / then a ten. | 14 − 8 = [6]. / 604 − 258 = [346].",
   "849fd2fdef": "The digit's *place* / gives its value. | 5 hundreds, 2 tens, / 4 ones is [524].",
@@ -25,6 +25,8 @@
   "0c0e93300e": "I split *every part* / equally. / The same amount is shaded. | 1 fourth = [2] eighths.",
   "8b97488145": "A *family* / reads straight down / the wall. | 1 fifth = [2] tenths / = [3] fifteenths.",
   "cf04770c9f": "I split *every part* / equally. / The same amount is shaded. | 2 fifths = [4] tenths / = [6] fifteenths.",
-  "4871da3b0a": "I can split / into 2, *3*, 4 or more. | 1 third = [3] ninths: / each part split into 3. / Amir is [not right]."
+  "4871da3b0a": "I can split / into 2, *3*, 4 or more. | 1 third = [3] ninths: / each part split into [3]. / Amir is [not right].",
+  "cd25af4f04": "*Equivalent* means / the same amount. | 1 half [=] 2 fourths. / [Yes], the same amount.",
+  "620585f455": "Sixths are *smaller* than fourths. | 3 sixths is [less] / than 3 fourths. / Yousef is [not right]."
  }
 }

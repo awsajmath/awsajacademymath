@@ -46,11 +46,11 @@
  "exit-0": {
   "goal": "We find: 207,045 in expanded form and in words.",
   "steps": [
-   "207,045 = 200,000 + 7,000 + 40 + 5.",
-   "Split 207,045 at the comma: 207 and 045.",
+   "Write 207,045 in a place value chart. Split it at the comma: 207 and 045.",
    "207 is two hundred seven: say thousand.",
    "045 is forty-five.",
-   "So 207,045 is two hundred seven thousand, forty-five."
+   "4 digits are not 0. What is each one worth?",
+   "So 207,045 is two hundred seven thousand, forty-five. 207,045 = 200,000 + 7,000 + 40 + 5."
   ],
   "why": "Read each group of 3, then say its name.",
   "say": [
@@ -58,15 +58,16 @@
    "Read each group.",
    "Say thousand."
   ],
-  "answer": "200,000 + 7,000 + 40 + 5. two hundred seven thousand, forty-five",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "two hundred seven thousand, forty-five. 207,045 = 200,000 + 7,000 + 40 + 5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"], "hl": ["HTh", "TTh", "Th"]}, {"k": "gk", "p": [["t", "two hundred seven thousand", "k", 26]]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"], "hl": ["H", "T", "O"]}, {"k": "gk", "p": [["t", "forty-five", "k", 26]]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"], "ring": [[0, "HTh"], [0, "Th"], [0, "T"], [0, "O"]]}, {"k": "eq", "rows": ["207,045 = ? + ? + ? + ?"], "size": 30}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"]}, {"k": "eq", "rows": ["200,000 + 7,000 + 40 + 5"], "size": 30}, {"k": "gk", "p": [["t", "two hundred seven thousand, forty-five", "b", 26]]}]]
  },
  "exit-1": {
   "goal": "We find: three hundred six thousand, fifteen in standard form.",
   "steps": [
-   "Three hundred six thousand: 306 before the comma.",
-   "Fifteen needs 3 digits after the comma: 0, 1, 5.",
-   "So the number is 306,015."
+   "Three hundred six thousand: write 306 before the comma.",
+   "Fifteen is 1 ten and 5 ones. There must be 3 digits after the comma. What goes in the hundreds?",
+   "So write 0 in the hundreds. The number is 306,015."
   ],
   "why": "After the comma there are always 3 digits; 0 holds the hundreds.",
   "say": [
@@ -75,7 +76,8 @@
    "306,015."
   ],
   "answer": "306,015",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "tab", "head": ["before the comma", "after the comma"], "rows": [["three hundred six thousand", "fifteen"]]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["306,???"], "hl": ["HTh", "TTh", "Th"]}], {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["306,?15"], "hl": ["H", "T", "O"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["306,015"]}, {"k": "tab", "head": ["three hundred six thousand", "fifteen"], "rows": [["306", "015"]]}]]
  },
  "ido-0": {
   "goal": "We find: 481,384 in words.",
@@ -96,11 +98,11 @@
  "ido-1": {
   "goal": "We find: 506,101 in words and the missing part of 506,101 = 500,000 + ? + 100 + 1.",
   "steps": [
-   "The 6 is in the thousands: the missing part is 6,000.",
    "Split 506,101 at the comma: 506 and 101.",
    "506 is five hundred six: say thousand.",
    "101 is one hundred one.",
-   "So 506,101 is five hundred six thousand, one hundred one."
+   "The missing part is the 6. It is in the thousands place.",
+   "So 506,101 is five hundred six thousand, one hundred one. The missing part is 6,000."
   ],
   "why": "Read each group of 3, then say its name.",
   "say": [
@@ -157,7 +159,9 @@
    "82,163."
   ],
   "answer": "82,163",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["82163"]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["82163"]}, {"k": "eq", "rows": ["_ _ , _ _ _"]}], [{"k": "pv", "cols": "TTh Th H T O", "rows": ["82163"]}, {"k": "eq", "rows": ["82,163"]}]],
+  "seePics": [-1, {"k": "pv", "cols": "TTh Th H T O", "rows": ["8216?"]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["8216?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
  },
  "wedo-3": {
   "goal": "We find: seventeen thousand in standard form.",
@@ -172,7 +176,26 @@
    "000 after it.",
    "17,000."
   ],
-  "answer": "17,000"
+  "answer": "17,000",
+  "pic": {
+   "fp": "8t15oz",
+   "make": [
+    ["Build Dhiyab's number, 70,000. It is 7 ten thousands: seventy thousand.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7}], "rows": ["70,000"]}],
+    ["Now build seventeen thousand. Seventeen is 1 ten and 7 ones, so use 1 ten thousand and 7 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 7}]}],
+    ["Read your chart. Put a 0 card in each empty column. Is it Dhiyab's number?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 7}], "rows": ["??,???"]}]
+   ],
+   "see": [
+    ["Find Dhiyab's 70,000 on the line. It is seventy thousand.", {"k": "line", "lo": 0, "hi": 80000, "step": 10000, "pts": [[70000, "Dhiyab"]], "lab": 20000}],
+    ["Seventeen is more than 10 and less than 20. Seventeen thousand is in the yellow part.", {"+": 1, "shade": [[10000, 20000, "y"]]}],
+    ["Write seventeen in the thousands. There is nothing in the ones part.", {"k": "tab", "head": ["thousands", "ones"], "rows": [["seventeen", "nothing"], ["17", "?"]]}],
+    ["So fill the 3 places after the comma. Write seventeen thousand.", {"k": "eq", "rows": ["seventeen thousand = 17,[___]"]}]
+   ],
+   "write": [
+    {"k": "line", "lo": 0, "hi": 80000, "step": 10000, "pts": [[70000, "Dhiyab"]], "lab": 20000},
+    {"k": "eq", "rows": ["seventeen thousand = 17,[___]"]},
+    {"k": "eq", "rows": ["seventeen thousand = [17,000]"]}
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We find: three hundred seventeen thousand, four hundred thirteen in standard form.",
@@ -223,20 +246,21 @@
   "answer": "seven hundred thirty-five thousand, one hundred forty-eight"
  },
  "youdo-2": {
-  "goal": "We find: 219,563 in words.",
+  "goal": "We decide: which is seven hundred thousand, eleven?",
   "steps": [
-   "Split 219,563 at the comma: 219 and 563.",
-   "219 is two hundred nineteen: say thousand.",
-   "563 is five hundred sixty-three.",
-   "So 219,563 is two hundred nineteen thousand, five hundred sixty-three."
+   "Seven hundred thousand: 700 before the comma.",
+   "Eleven needs 3 digits after the comma: 011.",
+   "So circle b) 700,011."
   ],
-  "why": "Read each group of 3, then say its name.",
+  "why": "After the comma there are always 3 digits.",
   "say": [
-   "Split at the comma.",
-   "Read each group.",
-   "Say thousand."
+   "700 before the comma.",
+   "011 after it.",
+   "Circle b)."
   ],
-  "answer": "two hundred nineteen thousand, five hundred sixty-three"
+  "answer": "b) 700,011",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "pic": {"fp": "1s1j9ox", "make": [["Build seven hundred thousand: 7 counters in the HTh column.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 7}]}], ["Add eleven: 1 ten and 1 one.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 7, "T": 1, "O": 1}], "add": {"T": 1, "O": 1}}], ["Read the chart. An empty column is a 0. Find your number in the list.", [{"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 7, "T": 1, "O": 1}]}, {"k": "cards", "items": ["a) 711,000", "b) 700,011", "c) 70,011", "d) 700,110"], "w": 2}]]], "see": [["Split the words at the comma: the thousands part, then the ones part.", {"k": "tab", "head": ["thousands", "ones"], "rows": [["seven hundred", "eleven"]]}], ["Write the thousands part: 700. The ones part needs 3 digits for eleven.", {"k": "tab", "head": ["thousands", "ones"], "rows": [["seven hundred", "eleven"], ["700", "?"]]}], ["Write the choices in a chart. Which ones have 7 hundred thousands?", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["a)", "711,000"], ["b)", "700,011"], ["c)", "70,011"], ["d)", "700,110"]], "hl": ["HTh"]}], ["Now look at the ones part. Eleven is 0 hundreds, 1 ten and 1 one.", {"+": 1, "hl": ["H", "T", "O"]}], ["So circle the choice where both parts fit.", {"+": 1, "hl": []}]]}
  },
  "youdo-3": {
   "goal": "We find: the standard form of the parts shown.",
@@ -252,7 +276,9 @@
    "253,471."
   ],
   "answer": "253,471",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["253471"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["253471"]}, {"k": "eq", "rows": ["_ _ _ , _ _ _"]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["253471"]}, {"k": "eq", "rows": ["253,471"]}]],
+  "seePics": [-1, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["25347?"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["25347?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
  },
  "youdo-4": {
   "goal": "We find: 362,519 in parts by place.",
@@ -272,20 +298,20 @@
   "answer": "362,519 = 300,000 + 60,000 + 2,000 + 500 + 10 + 9."
  },
  "youdo-5": {
-  "goal": "We decide: which is seven hundred thousand, eleven?",
+  "goal": "We find: 219,563 in words.",
   "steps": [
-   "Seven hundred thousand: 700 before the comma.",
-   "Eleven needs 3 digits after the comma: 011.",
-   "So circle b) 700,011."
+   "Split 219,563 at the comma: 219 and 563.",
+   "219 is two hundred nineteen: say thousand.",
+   "563 is five hundred sixty-three.",
+   "So 219,563 is two hundred nineteen thousand, five hundred sixty-three."
   ],
-  "why": "After the comma there are always 3 digits.",
+  "why": "Read each group of 3, then say its name.",
   "say": [
-   "700 before the comma.",
-   "011 after it.",
-   "Circle b)."
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
   ],
-  "answer": "b) 700,011",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "two hundred nineteen thousand, five hundred sixty-three"
  },
  "youdo-6": {
   "goal": "We decide: which ways show 45,060?",
@@ -303,7 +329,23 @@
    "4,560 is not."
   ],
   "answer": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "pic": {
+   "fp": "4041pw",
+   "make": [
+    ["Build 45,060 with counters. H and O are empty.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 5, "T": 6}]}],
+    ["Under it, build card 1: 40,000 + 5,000 + 60. Then read card 2: forty-five thousand, sixty.", {"+": 1, "cnt": [{"TTh": 4, "Th": 5, "T": 6}, {"TTh": 4, "Th": 5, "T": 6}]}],
+    ["Now build card 3: 4,000 + 500 + 60. Do the rows match?", {"+": 1, "cnt": [{"TTh": 4, "Th": 5, "T": 6}, {"Th": 4, "H": 5, "T": 6}]}],
+    ["Now build card 4: 45 thousands, 6 tens. Exchange 40 thousands for 4 ten thousands.", {"+": 1, "cnt": [{"TTh": 4, "Th": 5, "T": 6}, {"TTh": 4, "Th": 5, "T": 6}]}]
+   ],
+   "see": [
+    ["Write 45,060. Card 1 is 40,000 + 5,000 + 60. Put each part in its place.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["number", "45,060"], ["card 1", "45,060"]]}],
+    ["Card 2 is forty-five thousand, sixty. Forty-five goes before the comma.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["number", "45,060"], ["card 1", "45,060"], ["card 2", "45,060"]]}],
+    ["Card 3 is 4,000 + 500 + 60. The 4 is in the thousands.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["number", "45,060"], ["card 1", "45,060"], ["card 2", "45,060"], ["card 3", "4,560"]]}],
+    ["Card 4 is 45 thousands, 6 tens. 6 tens is 60.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["number", "45,060"], ["card 1", "45,060"], ["card 2", "45,060"], ["card 3", "4,560"], ["card 4", "45,060"]]}],
+    ["So circle every card that makes the same number as 45,060.", "="]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: 608,030 in words.",
@@ -334,23 +376,53 @@
    "Write 0 in empty places.",
    "904,006: circle False."
   ],
-  "answer": "False. There are no hundreds or tens: 904,006."
+  "answer": "False. There are no hundreds or tens: 904,006.",
+  "pic": {
+   "fp": "mazwjy",
+   "make": [
+    ["Put 900,000 on the chart: 9 hundred thousands.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 9}]}],
+    ["Add 4,000: 4 thousands.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 9, "Th": 4}], "add": {"Th": 4}}],
+    ["Add 6: 6 ones. Which columns are empty? Read your number.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 9, "Th": 4, "O": 6}], "add": {"O": 6}}]
+   ],
+   "see": [
+    ["Write the card's number, 904,600, in the chart.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["card", "904,600"]]}],
+    ["Write the 3 parts under it. Put each digit in its place.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["card", "904,600"], ["part 1", "900,000"], ["part 2", "4,000"], ["part 3", "6"]]}],
+    ["Look at the 6. In 904,600 it is 6 hundreds. In part 3 it is 6 ones.", {"+": 1, "ring": [[0, "H"], [3, "O"]]}],
+    ["So decide if the 3 parts make 904,600. Circle True or False and write the sum.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["card", "904,600"], ["part 1", "900,000"], ["part 2", "4,000"], ["part 3", "6"]], "ring": [[0, "H"], [3, "O"]]}, {"k": "eq", "rows": ["900,000 + 4,000 + 6 = ?"]}]]
+   ]
+  },
+  "fill": ["904,006"]
  },
  "youdo-9": {
-  "goal": "We decide: how does the comma help you read 213,640?",
+  "goal": "We find: how the comma helps you read 213,640.",
   "steps": [
    "Find the comma.",
-   "Before the comma is 213: two hundred thirteen thousand.",
-   "After it is 640: six hundred forty.",
-   "So the comma splits the thousands from the ones."
+   "The 3 digits before it count thousands.",
+   "The 3 digits after it count hundreds, tens and ones.",
+   "So the comma splits the thousands from the ones. Before the comma is 213 thousand, then 640."
   ],
-  "why": "Read each group of 3, then say its name.",
+  "why": "We read 2 small numbers and say thousand between them.",
   "say": [
    "Find the comma.",
-   "213 thousand.",
-   "Then 640."
+   "Before it: the thousands.",
+   "After it: the ones."
   ],
-  "answer": "213. The comma splits the thousands from the ones: two hundred thirteen thousand, six hundred forty."
+  "answer": "Before the comma is 213 thousand. The comma splits the thousands from the ones: two hundred thirteen thousand, six hundred forty.",
+  "pic": {
+   "fp": "ei8pz0",
+   "make": [
+    ["Build 213,640 with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 2, "TTh": 1, "Th": 3, "H": 6, "T": 4}]}],
+    ["Lay a pencil between Th and H. This is the comma. The yellow part counts thousands.", {"+": 1, "hl": ["HTh", "TTh", "Th"]}],
+    ["Now look at the part after the pencil. It counts hundreds, tens and ones.", {"+": 1, "hl": ["H", "T", "O"]}]
+   ],
+   "see": [
+    ["Find the comma in 213,640. Ring it.", {"k": "eq", "rows": ["213 [,] 640"], "size": 60}],
+    ["The comma makes 2 small parts. Each part has 3 digits.", {"k": "tab", "head": ["thousands part", "ones part"], "rows": [["2  1  3", "6  4  0"]]}],
+    ["Read each part like a 3-digit number. Say “thousand” at the comma.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["213,640"], "hl": ["HTh", "TTh", "Th"]}],
+    ["So write the part before the comma. Explain how the comma helps.", {"k": "eq", "rows": ["? thousand, 640"]}]
+   ]
+  },
+  "fill": ["213"]
  },
  "warm-1": {
   "goal": "We find: QR 20 − QR 7 = ?",
@@ -366,6 +438,89 @@
    "Then count up to 20.",
    "QR 13."
   ],
-  "answer": "QR 13"
+  "answer": "QR 13",
+  "keep": [{"k": "open", "stops": ["QR 7", "QR 20"], "jumps": []}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"], [0, 2, "QR 13", "b"]]}]
+ },
+ "pre-0": {
+  "goal": "We find: 384 in words.",
+  "steps": [
+   "384 is 3 hundreds, 8 tens and 4 ones.",
+   "300 is three hundred.",
+   "80 is eighty, and 4 is four. Join them with a hyphen.",
+   "So 384 is three hundred eighty-four."
+  ],
+  "why": "Say the hundreds first. Then say the tens and ones together.",
+  "say": [
+   "Say the hundreds.",
+   "Say the tens and ones.",
+   "Put a hyphen between them."
+  ],
+  "answer": "384 in words is three hundred eighty-four.",
+  "pic": {
+   "fp": "127svvs",
+   "see": [
+    ["Write 384 in the chart. Look at each digit's place.", {"k": "pv", "cols": "H T O", "rows": ["384"]}],
+    ["Split 384 by place: 300, 80 and 4.", {"k": "tab", "head": ["H", "T", "O"], "rows": [["3 hundreds", "8 tens", "4 ones"], ["300", "80", "4"]]}],
+    ["So say each part in words. Put a hyphen between the tens word and the ones word.", {"k": "tab", "head": ["H", "T", "O"], "rows": [["3 hundreds", "8 tens", "4 ones"], ["300", "80", "4"], ["?", "?", "?"]]}]
+   ]
+  },
+  "fill": ["three hundred", "eighty", "four"]
+ },
+ "pre-1": {
+  "goal": "We find: how much the first 2 in 214,254 is worth.",
+  "steps": [
+   "214,254 has two 2s. Look at the first one.",
+   "It is in the HTh column. HTh is hundred thousands.",
+   "The first 2 is 2 hundred thousands.",
+   "So 2 × 100,000 = 200,000. The 2 is worth 200,000."
+  ],
+  "why": "The place of a digit tells how much it is worth.",
+  "say": [
+   "Find the first 2.",
+   "It is in the hundred thousands.",
+   "It is worth 200,000."
+  ],
+  "answer": "The first 2 in 214,254 is worth 200,000.",
+  "pic": {
+   "fp": "1f0y1s9",
+   "see": [
+    ["Write 214,254 in the chart. There are two 2s. Look at the first one.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["214,254"], "ring": [[0, "HTh"]]}],
+    ["Read the top of its column: HTh, hundred thousands.", {"+": 1, "hl": ["HTh"]}],
+    ["So write how much 2 hundred thousands are worth.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["214,254"], "ring": [[0, "HTh"]], "hl": ["HTh"]}, {"k": "eq", "rows": ["2 hundred thousands = ?"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
+   ]
+  },
+  "note": "214,254 has two 2s. The card asks for the first one (200,000). The other 2 is worth 200.",
+  "fill": ["200,000"]
+ },
+ "warm-3": {
+  "goal": "We find: the fraction that is 1 whole.",
+  "steps": [
+   "The bottom number is 4. The whole has 4 equal parts.",
+   "3/4: 3 parts of 4. No.",
+   "1/4: 1 part of 4. No.",
+   "4/4: all 4 parts. Yes.",
+   "So circle 4/4. It is 1 whole."
+  ],
+  "why": "When the top and bottom numbers are the same, all the parts are there.",
+  "say": [
+   "4 parts make the whole.",
+   "Look for all the parts.",
+   "No part is empty."
+  ],
+  "answer": "4/4 is 1 whole.",
+  "pic": {
+   "fp": "yom34u",
+   "see": [
+    ["The bottom number is 4. Each whole bar is cut into 4 equal parts.", {"k": "frac", "items": [[0, 4, "3/4"], [0, 4, "4/4"], [0, 4, "1/4"]]}],
+    ["The top number tells how many parts to shade. Shade each bar.", {"k": "frac", "items": [[3, 4, "3/4"], [4, 4, "4/4"], [1, 4, "1/4"]]}],
+    ["So circle the fraction with all its parts shaded, no part empty.", "="]
+   ]
+  }
  }
 }

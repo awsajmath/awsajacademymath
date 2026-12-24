@@ -4,10 +4,11 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "cubes",
   "number_line",
   "plates",
-  "counters",
+  "stickers",
   "base10_rods",
   "base10_units",
   "straws",
@@ -15,6 +16,24 @@
   "paper_to_fold"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 6 and 5 counters on two ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Check 6",
+    "We Do (slide 11)",
+    "Support line (Student sheet note)"
+   ]
+  },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
@@ -48,7 +67,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a floor number line.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 16.",
    "sources": [
     "We Do (slide 11)",
     "Support line (Student sheet note)"
@@ -70,20 +89,19 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "id": "stickers",
+   "item": "Stickers or sticky notes",
+   "amount": "5 stickers per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
    "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 8 counters in rings of 2.",
+   "used_in": "lesson",
+   "example": "Put out 8 cubes for Omar's stickers.",
    "sources": [
-    "Warm-up 1",
-    "Check 6",
-    "Support line (Student sheet note)"
+    "You Do (slide 16)",
+    "3 · ★★★"
    ]
   },
   {

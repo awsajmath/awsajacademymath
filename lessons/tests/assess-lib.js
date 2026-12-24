@@ -21,6 +21,8 @@
   const W2 = n => 'W' + String(n).padStart(2, '0');
   const gname = g => (GR.find(x => x[0] === g) || [])[2] || g;
   const plural = (n, a) => n + ' ' + a + (n === 1 ? '' : 's');
+  // re-audit 20 Dec (R03): the one rule line, the same on every page (home/when.js)
+  const rule = () => (window.AwsajWhen ? '<div class="al-rule">' + window.AwsajWhen.ruleHtml() + '</div>' : '');
 
   // the assessments of one grade and pacing, grouped by domain block in teaching order
   function gradeData(d, g, pace) {
@@ -65,7 +67,7 @@
     const AA = A(), blocks = gradeData(d, g, pace);
     const counts = PACE.map(([p, lab]) => { const B = gradeData(d, g, p), ex = B.filter(b => b.exam).length, u = B.reduce((n, b) => n + b.units.length, 0), q = B.reduce((n, b) => n + b.quizzes.length, 0);
       return `<button type="button" class="al-pace${p === pace ? ' al-on' : ''}" data-al-pace="${p}"><b>${lab}</b><span>${ex ? plural(ex, 'domain assessment') + ' · ' : ''}${plural(u, 'unit')} · ${plural(q, 'weekly quiz').replace('quizs', 'quizzes')}</span></button>`; }).join('');
-    let h = `<div class="al-lbl">${esc(gname(g).toUpperCase())} · PACING</div><div class="al-seg">${counts}</div>` +
+    let h = rule() + `<div class="al-lbl">${esc(gname(g).toUpperCase())} · PACING</div><div class="al-seg">${counts}</div>` +
       AA.namesKey();
     blocks.forEach(b => {
       const col = (DOM[b.dom] || [0, '#E5DED1'])[1], e = b.exam;
@@ -88,7 +90,7 @@
   function strandHtml(d, slug) {
     const AA = A(), T = d.T || {}, W = d.W || {}, s = ST.find(x => x[0] === slug) || [slug, slug, '#E5DED1', '#F1EDE4'];
     const f = AA.placement(T, slug);
-    let h = AA.namesKey() + `<section class="al-blk al-place"><div class="al-bh"><span class="al-bt">Strand assessment</span><span class="al-bw">Once per strand, at the start · it shows which step each student starts on</span></div>` +
+    let h = rule() + AA.namesKey() + `<section class="al-blk al-place"><div class="al-bh"><span class="al-bt">Strand assessment</span><span class="al-bw">Before the strand is first taught · it shows which step each student starts on</span></div>` +
       `<div class="al-row al-c-violet"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('strand')}<span class="al-rt">Strand assessment: ${esc(s[1])}</span><span class="al-rs">Form A or Form B</span></div>${AA.block3([['Form A', f.A, f.AKey], ['Form B', f.B, f.BKey]])}</div></div></section>`;
     GR.forEach(([g]) => {
       const parts = AA.stepChecks(T, slug, g), pq = AA.pathQuizzes(W, slug, g);
@@ -109,9 +111,9 @@
 
   function homeHtml(d) {
     const T = d.T || {}, W = d.W || {};
-    let h = A().namesKey() + `<div class="al-lbl al-sec">GRADE LEVEL PATHWAY · ONE PAGE PER GRADE</div><div class="al-cards">`;
+    let h = rule() + A().namesKey() + `<div class="al-lbl al-sec">GRADE LEVEL PATHWAY · ONE PAGE PER GRADE</div><div class="al-cards">`;
     GR.forEach(([g, l, n, c, t]) => { const B = gradeData(d, g, 'standard'), ex = B.filter(b => b.exam).length, u = B.reduce((m, b) => m + b.units.length, 0), q = B.reduce((m, b) => m + b.quizzes.length, 0);
-      h += `<button type="button" class="al-gc" data-al-grade="${g}" style="background:${c};color:${t}"><span class="al-gn">${esc(l)}</span><span class="al-gnm">${esc(n)}</span><span class="al-gsm">${ex ? plural(ex, 'domain assessment') + ' · ' : ''}${plural(u, 'unit assessment')} · ${q} weekly quizzes</span></button>`; });
+      h += `<button type="button" class="al-gc" data-al-grade="${g}" style="background:${c};color:#1A1614"><span class="al-gn">${esc(l)}</span><span class="al-gnm">${esc(n)}</span><span class="al-gsm">${ex ? plural(ex, 'domain assessment') + ' · ' : ''}${plural(u, 'unit assessment')} · ${q} weekly quizzes</span></button>`; });
     h += `<div class="al-gc al-gnote"><span class="al-gnm">Each grade page</span><span class="al-gsm">has three tabs: Standard, Priority and Essential. Pick the one your class or group follows.</span></div></div>`;
     h += `<div class="al-lbl al-sec">INTERVENTION PATHWAY · ONE PAGE PER STRAND</div><div class="al-cards">`;
     ST.forEach(([s, n, c]) => { const R = (((T.rung_tests || {}).rungs) || []).filter(r => r.strand === s), gs = GR.map(x => x[0]).filter(g => R.some(r => r.grade === g));

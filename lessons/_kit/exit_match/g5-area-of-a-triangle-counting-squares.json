@@ -1,0 +1,107 @@
+{
+ "id": "G5_Area_of_a_triangle_counting_squares",
+ "module": "g5_area_of_a_triangle_counting_squares",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count the squares. Find the area.\", svg=GB(12, 6, peak(1, 0, 5), \"y\"), work=FH, a=\"20 full and 10 half squares. 25 square cm.\")",
+   "num": {
+    "6": "20",
+    "4": "10",
+    "8": "25"
+   },
+   "fix": [
+    [
+     "make [2]",
+     "make [5]"
+    ],
+    [
+     "\"cols\": 20, \"rows\": 5",
+     "\"cols\": 10, \"rows\": 5"
+    ],
+    [
+     "&quot;cols&quot;: 20, &quot;rows&quot;: 5",
+     "&quot;cols&quot;: 10, &quot;rows&quot;: 5"
+    ],
+    [
+     "\"den\": 2, \"shaded\": 10, \"bars\": 2",
+     "\"den\": 2, \"shaded\": 10, \"bars\": 5"
+    ],
+    [
+     "&quot;den&quot;: 2, &quot;shaded&quot;: 10, &quot;bars&quot;: 2",
+     "&quot;den&quot;: 2, &quot;shaded&quot;: 10, &quot;bars&quot;: 5"
+    ],
+    [
+     "+ [2] =",
+     "+ [5] ="
+    ],
+    [
+     "in pairs: 2 squares",
+     "in pairs: 5 squares"
+    ],
+    [
+     "20 + 2 = 25",
+     "20 + 5 = 25"
+    ],
+    [
+     "make 2 full squares",
+     "make 5 full squares"
+    ],
+    [
+     "squares make 2.",
+     "squares make 5."
+    ],
+    [
+     "half of a 10 by 10 rectangle: 16 ÷ 2 = 25",
+     "half of a 10 by 5 rectangle: 50 ÷ 2 = 25"
+    ],
+    [
+     "Writing 10",
+     "Writing 30"
+    ],
+    [
+     "\"size\": 5, \"shapes\": [[[0, 10], [10, 10], [0, 0]]]",
+     "\"size\": 11, \"shapes\": [[[0, 5], [10, 5], [5, 0]]]"
+    ],
+    [
+     "&quot;size&quot;: 5, &quot;shapes&quot;: [[[0, 10], [10, 10], [0, 0]]]",
+     "&quot;size&quot;: 11, &quot;shapes&quot;: [[[0, 5], [10, 5], [5, 0]]]"
+    ],
+    [
+     "\"cols\": 10, \"rows\": 10",
+     "\"cols\": 10, \"rows\": 5"
+    ],
+    [
+     "&quot;cols&quot;: 10, &quot;rows&quot;: 10",
+     "&quot;cols&quot;: 10, &quot;rows&quot;: 5"
+    ]
+   ],
+   "g3": {
+    "ask": "What is the area?",
+    "right": "20 full and 10 half squares. 25 square cm.",
+    "mistake": "Writing 30, counting halves as wholes."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "own"
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 ÷ 2 = 5"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "20 + 5 = 25"
+     ]
+    }
+   ],
+   "line": "20 full and 10 half squares: 25 square cm.",
+   "materials": "20 paper squares, 10 paper half squares"
+  }
+ }
+}

@@ -61,20 +61,22 @@
    "The book, the ball, the can.",
    "Circle book and can."
   ],
-  "answer": "The ball is between the book and the can. Circle book and can."
+  "answer": "The ball is between the book and the can. Circle book and can.",
+  "keep": [{"k": "own", "marks": [["ring", 108, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["arrow", 190, -16, 260, -16]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["ring", -2, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 190, -16, 260, -16], ["ring", 218, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["ring", -2, 4, 96, 122.0], ["ring", 218, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}],
+  "seePics": [{"k": "own", "marks": [["ring", 108, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["arrow", 190, -16, 260, -16]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["arrow", 190, -16, 260, -16], ["t", 156.0, 146.5, "? and ?", "r", 30]], "crop": [-6.0, -40, 324.0, 198.9]}]
  },
  "ido-0": {
-  "goal": "We find: the shape to the left of the square.",
+  "goal": "We find: the shape just to the left of the square.",
   "steps": [
    "Put your finger on the square.",
    "Hold up your left hand. The L is for left.",
-   "Look at the shape on that side of the square: the triangle.",
+   "Look at the shape next to the square on that side: the triangle.",
    "So circle B, the triangle."
   ],
-  "why": "Left is the side of your left hand, and the triangle is there.",
+  "why": "Left is the side of your left hand, and the triangle is next to the square there.",
   "say": [
    "Left is the L hand side.",
-   "The triangle is left of the square.",
+   "The triangle is just to the left.",
    "Circle B."
   ],
   "answer": "B, the triangle."
@@ -110,7 +112,10 @@
    "The cup, the car, the bucket.",
    "Circle cup and bucket."
   ],
-  "answer": "The car is between the cup and the bucket. Circle cup and bucket."
+  "answer": "The car is between the cup and the bucket. Circle cup and bucket.",
+  "keep": [{"k": "own", "marks": [["ring", 117, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["arrow", 199, -16, 275, -16]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["ring", 1, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 199, -16, 275, -16], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}],
+  "seePics": [{"k": "own", "marks": [["ring", 117, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["arrow", 199, -16, 275, -16]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["arrow", 199, -16, 275, -16], ["t", 165.0, 153.2, "? and ?", "r", 30]], "crop": [-6.0, -40, 342.0, 206.3]}],
+  "makePics": [{"k": "own", "marks": [], "crop": [0.0, 0.0, 330.0, 136.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["arrow", 199, -16, 275, -16]], "crop": [-6.0, -40, 342.0, 180.0]}]
  },
  "pre-1": {
   "goal": "We decide: is the cat on or under the table.",
@@ -190,7 +195,9 @@
    "The apple is left of the ball.",
    "Circle the apple."
   ],
-  "answer": "the apple"
+  "answer": "the apple",
+  "keep": [[{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["t", "↑ your finger", "k", 26]]}], [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["t", "← left", "b", 28]]}], [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["t", "← left of the ball: apple", "b", 28]]}], [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["opt", [["apple", "now"], "car"], {"per": 2}]]}]],
+  "seePics": [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["t", "← left of the ball: ?", "b", 28]]}], [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["opt", ["apple", "car"], {"per": 2}]]}]]
  },
  "youdo-2": {
   "goal": "We find: the animal between the cat and the frog.",
@@ -206,7 +213,9 @@
    "Cat, bird, frog.",
    "Circle the bird."
   ],
-  "answer": "the bird"
+  "answer": "the bird",
+  "keep": [{"k": "own", "marks": [["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0], ["t", 165, -20, "in the middle", "b", 26]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 165, -36, 165, 4], ["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["ring", 117, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}],
+  "seePics": [{"k": "own", "marks": [["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 165, -36, 165, 4], ["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 165, -36, 165, 4], ["t", 165.0, 153.2, "the ?", "r", 30]], "crop": [-6.0, -40, 342.0, 206.3]}]
  },
  "youdo-4": {
   "goal": "We decide: is the cat below or behind the table.",
@@ -255,5 +264,176 @@
    "C fits both. Circle C."
   ],
   "answer": "C (the square)."
+ },
+ "youdo-1": {
+  "goal": "We decide: is the cat above or below the dog?",
+  "steps": [
+   "The cat is on the top shelf.",
+   "The dog is on the shelf under it.",
+   "Go up from the dog to the cat.",
+   "So circle above. The cat is above the dog."
+  ],
+  "why": "Above means higher up, and the cat is higher.",
+  "say": [
+   "Above means higher.",
+   "The cat is higher.",
+   "The cat is above the dog."
+  ],
+  "answer": "The cat is above the dog.",
+  "keep": [{"k": "gk", "p": [["em", "🐱", "top shelf", 84], ["em", "🐶", null, 84]]}, {"k": "gk", "p": [["em", "🐱", "top shelf", 84], ["em", "🐶", "the shelf under it", 84]]}, {"k": "gk", "p": [["row", ["col", ["em", "🐱", null, 84], ["em", "🐶", null, 84]], ["em", "⬆️", "go up", 90], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["em", "🐱", null, 84], ["em", "🐶", null, 84]], ["t", "The cat is above the dog.", "b", 24], {"gap": 30}], ["opt", ["above", "below"], {}]]}]
+ },
+ "youdo-3": {
+  "goal": "We decide: is the circle to the left of the square?",
+  "steps": [
+   "Start at the square.",
+   "Point to the circle. You point right.",
+   "Tamim says left. Right is not left.",
+   "So circle False. The circle is to the right of the square."
+  ],
+  "why": "We start at the square, and the circle is on its right side.",
+  "say": [
+   "Start at the square.",
+   "The circle is on the right.",
+   "It is not on the left."
+  ],
+  "answer": "False. The circle is to the right of the square.",
+  "keep": [{"k": "gk", "p": [["row", ["col", ["sh", "square", {"z": 110, "c": "b"}], ["t", "start here", "b"]], ["sh", "circle", {"z": 110, "c": "y"}]]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["t", "you point right"]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["row", ["col", ["t", "←", "b", 50], ["t", "Tamim: left"]], ["col", ["t", "→", "r", 50], ["t", "you: right"]]]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["opt", ["True", ["False", "now"]]]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["t", "start at the square, point to the circle"]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["row", ["t", "Tamim: left"], ["t", "←", "b", 50]]]}, -1]
+ },
+ "youdo-6": {
+  "goal": "We find: the color of each box.",
+  "steps": [
+   "Green is at the bottom.",
+   "Yellow is on top.",
+   "Red is below yellow. Go down from yellow.",
+   "Blue is between green and red. So blue is next to green.",
+   "So from top to bottom: yellow, red, blue, green."
+  ],
+  "why": "Blue must be between green and red, and red must be below yellow.",
+  "say": [
+   "Green is at the bottom.",
+   "Yellow is on top.",
+   "Blue is between green and red."
+  ],
+  "answer": "From top to bottom: yellow, red, blue, green.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["grid", 1, 4, {"f": [[0, 0, "y"], [0, 2, "b"], [0, 3, "g"]]}], ["tbl", [["yellow"], ["?"], ["blue"], ["green"]]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["grid", 1, 4, {"f": [[0, 0, "y"], [0, 1, "r"], [0, 2, "b"], [0, 3, "g"]]}], ["tbl", [["yellow"], ["red"], ["blue"], ["green"]]], {"gap": 30}]]}]
+ },
+ "warm-2": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "A side is a straight edge.",
+   "Start at 1 side. Count each side 1 time: 1, 2, 3, 4, 5.",
+   "Count the last side.",
+   "So 5 + 1 = 6. A hexagon has 6 sides."
+  ],
+  "why": "Count each straight side 1 time.",
+  "say": [
+   "Count each side.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides.",
+  "pic": {
+   "fp": "1kw8s5e",
+   "see": [
+    ["Look at the hexagon. A side is a straight edge.", {"k": "own", "crop": [-22, -10, 194, 166]}],
+    ["Trace 1 side. Count: 1.", {"k": "own", "marks": [["line", 75, 8, 140, 45, "r"], ["t", 120, 14, "1", "r", 22]], "crop": [-22, -10, 194, 166]}],
+    ["Go around. Count each side 1 time.", {"k": "own", "marks": [["line", 75, 8, 140, 45, "r"], ["line", 140, 45, 140, 110, "r"], ["line", 140, 110, 75, 135, "r"], ["t", 120, 14, "1", "r", 22], ["t", 156, 78, "2", "r", 22], ["t", 116, 136, "3", "r", 22]], "crop": [-22, -10, 194, 166]}],
+    ["So count on to the last side. Write how many.", {"k": "own", "marks": [["line", 75, 8, 140, 45, "r"], ["line", 140, 45, 140, 110, "r"], ["line", 140, 110, 75, 135, "r"], ["t", 120, 14, "1", "r", 22], ["t", 156, 78, "2", "r", 22], ["t", 116, 136, "3", "r", 22], ["t", 34, 136, "?", "b", 20], ["t", -6, 78, "?", "b", 20], ["t", 30, 14, "?", "b", 20]], "crop": [-22, -10, 194, 166]}]
+   ]
+  },
+  "fill": ["4", "5", "6"]
+ },
+ "pre-0": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "A triangle has 3 straight sides.",
+   "A has no straight sides. No.",
+   "C has 4 straight sides. No.",
+   "So B has 3 straight sides. B is the triangle."
+  ],
+  "why": "We name a shape by its sides.",
+  "say": [
+   "Count the sides.",
+   "3 sides: a triangle."
+  ],
+  "answer": "B is the triangle.",
+  "pic": {
+   "fp": "1fuxkd7",
+   "see": [
+    ["Look at the 3 shapes: A, B and C.", {"k": "own"}],
+    ["A triangle has 3 straight sides. Look at A. Are there straight sides?", {"k": "own", "marks": [["path", "M45 7.5A33.5 33.5 0 1 1 44.9 7.5Z", "r"]]}],
+    ["Look at C. Trace the sides. How many?", {"k": "own", "marks": [["path", "M227.2 11.2H286.7V70.7H227.2Z", "r"]]}],
+    ["C has 4 straight sides. Now trace B. How many sides?", {"k": "own", "marks": [["path", "M151 9.5L186 69L116 69Z", "r"]]}],
+    ["So which shape has 3 sides? Circle.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: which one is in the middle.",
+  "steps": [
+   "The ball is at one end.",
+   "The cat is at the other end.",
+   "So the car, B, is in the middle."
+  ],
+  "why": "The middle one has 1 thing on each side.",
+  "say": [
+   "Find the 2 ends.",
+   "The car is in the middle."
+  ],
+  "answer": "B, the car, is in the middle.",
+  "pic": {
+   "fp": "1wx4hrk",
+   "see": [
+    ["Look at the row: ball, car, cat.", {"k": "own"}],
+    ["Point to the 2 ends of the row.", {"k": "own", "marks": [["path", "M4 6H78V78H4Z", "r"], ["path", "M188 6H260V78H188Z", "r"]]}],
+    ["The middle has 1 thing on each side of it.", {"k": "own", "marks": [["t", 40, -14, "end", "r", 20], ["t", 224, -14, "end", "r", 20]], "crop": [0, -32, 264, 146]}],
+    ["So circle the one in the middle.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is the pear to the right of the ball?",
+  "steps": [
+   "Start at the ball. Go to the pear.",
+   "This is the way to the left hand.",
+   "So the pear is to the left of the ball. False."
+  ],
+  "why": "The left hand makes an L with the palms down.",
+  "say": [
+   "Start at the ball.",
+   "The pear is on the left."
+  ],
+  "answer": "False. The pear is to the left of the ball.",
+  "pic": {
+   "fp": "kh62ta",
+   "make": [
+    ["Put a pear and a ball in a row.", {"k": "own"}],
+    ["Put out your hands, palms down. The left hand makes an L.", {"k": "own", "marks": [["fill", -10, -10, 242, 160, "w"], ["path", "M16 100V40Q22 32 27 40V60V28Q33 20 39 28V60V24Q45 16 51 24V60V30Q57 22 63 30V72L92 70Q100 77 92 84L63 88V100Z", "n"], ["path", "M206 100V40Q200 32 195 40V60V28Q189 20 183 28V60V24Q177 16 171 24V60V30Q165 22 159 30V72L130 70Q122 77 130 84L159 88V100Z", "n"], ["t", 42, 122, "left", "r", 22], ["t", 180, 122, "right", "b", 22]], "crop": [0, 0, 222, 140]}],
+    ["Trace the L: pointing finger and thumb. This is your left.", {"k": "own", "marks": [["fill", -10, -10, 242, 160, "w"], ["path", "M16 100V40Q22 32 27 40V60V28Q33 20 39 28V60V24Q45 16 51 24V60V30Q57 22 63 30V72L92 70Q100 77 92 84L63 88V100Z", "n"], ["path", "M206 100V40Q200 32 195 40V60V28Q189 20 183 28V60V24Q177 16 171 24V60V30Q165 22 159 30V72L130 70Q122 77 130 84L159 88V100Z", "n"], ["t", 42, 122, "left", "r", 22], ["t", 180, 122, "right", "b", 22], ["path", "M57 28V78H93", "r"]], "crop": [0, 0, 222, 140]}],
+    ["Start at the ball. Point to the pear. Left or right?", [{"k": "own", "marks": [["arrow", 134, 58, 82, 58, "r"]]}, {"k": "own", "marks": [["fill", -10, -10, 242, 160, "w"], ["path", "M16 100V40Q22 32 27 40V60V28Q33 20 39 28V60V24Q45 16 51 24V60V30Q57 22 63 30V72L92 70Q100 77 92 84L63 88V100Z", "n"], ["path", "M206 100V40Q200 32 195 40V60V28Q189 20 183 28V60V24Q177 16 171 24V60V30Q165 22 159 30V72L130 70Q122 77 130 84L159 88V100Z", "n"], ["t", 42, 122, "left", "r", 22], ["t", 180, 122, "right", "b", 22], ["path", "M57 28V78H93", "r"]], "crop": [0, 0, 222, 140], "h": 170}]]
+   ],
+   "see": [
+    ["Look at the pear and the ball.", {"k": "own"}],
+    ["We start at the ball. Put a finger on it.", {"k": "own", "marks": [["ring", 134, 16, 74, 76]]}],
+    ["Draw an arrow from the ball to the pear.", {"k": "own", "marks": [["arrow", 134, 58, 82, 58, "r"]]}],
+    ["Look at your hands. Does the arrow go left or right?", [{"k": "own", "marks": [["arrow", 134, 58, 82, 58, "r"]], "h": 170}, {"k": "own", "marks": [["fill", -10, -10, 242, 160, "w"], ["path", "M16 100V40Q22 32 27 40V60V28Q33 20 39 28V60V24Q45 16 51 24V60V30Q57 22 63 30V72L92 70Q100 77 92 84L63 88V100Z", "n"], ["path", "M206 100V40Q200 32 195 40V60V28Q189 20 183 28V60V24Q177 16 171 24V60V30Q165 22 159 30V72L130 70Q122 77 130 84L159 88V100Z", "n"], ["t", 42, 122, "left", "r", 22], ["t", 180, 122, "right", "b", 22]], "crop": [0, 0, 222, 140], "h": 170}]],
+    ["So is the pear to the right of the ball? Circle.", [{"k": "own", "marks": [["arrow", 134, 58, 82, 58, "r"]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: is the apple to the right of the banana?",
+  "steps": [
+   "Find the apple and the banana.",
+   "The apple is on the left. The banana is on the right.",
+   "So circle False. The apple is to the left of the banana."
+  ],
+  "why": "The apple is on the left side.",
+  "say": [
+   "The apple is to the left",
+   "of the banana."
+  ],
+  "answer": "False. The apple is to the left of the banana.",
+  "keep": [{"k": "own", "crop": [0, -34, 248, 188], "marks": [["ring", 4, 8, 104, 142], ["ring", 130, 8, 112, 142]]}, {"k": "own", "crop": [0, -34, 248, 188], "marks": [["t", 56, -16, "left", "b", 36], ["t", 186, -16, "right", "b", 36]]}, [{"k": "own", "h": 280, "crop": [0, -34, 248, 188], "marks": [["t", 56, -16, "left", "b", 34], ["t", 186, -16, "right", "b", 34]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
  }
 }

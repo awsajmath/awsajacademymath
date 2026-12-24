@@ -4,7 +4,7 @@
   "steps": [
    "1 minute is 60 seconds.",
    "Draw 3 bars of 60.",
-   "3 groups of 60: 3 × 60 = 180.",
+   "Count in 60s: 3 groups of 60 is 3 × 60.",
    "So 3 minutes = 180 seconds."
   ],
   "why": "Each minute is 60 seconds, so 3 minutes is 3 groups of 60.",
@@ -13,7 +13,8 @@
    "3 × 60 = 180.",
    "It is 180 seconds."
   ],
-  "answer": "3 minutes = 180 seconds."
+  "answer": "3 minutes = 180 seconds.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 minute", "b"]]}, {"parts": [[1, "60 seconds", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 seconds"}]}]
  },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",
@@ -65,103 +66,109 @@
   "goal": "We find: the volume of the cuboid in cm³.",
   "steps": [
    "1 layer is 9 cubes.",
-   "There are 2 layers.",
-   "Multiply: 9 × 2 = 18.",
-   "So the volume is 18 cm³."
+   "There are 2 layers. Multiply: 9 × 2.",
+   "So 9 × 2 = 18. The volume is 18 cm³."
   ],
-  "why": "Every layer is the same, so we multiply the cubes in 1 layer by the layers.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
    "Cubes in 1 layer.",
    "Times the layers.",
    "9 × 2 = 18 cm³."
   ],
   "answer": "The volume is 18 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "box", "l": 3, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 9 cubes"}, [{"k": "box", "l": 3, "w": 3, "h": 2, "cubes": true, "t": "2 layers of 9 cubes"}, {"k": "eq", "rows": ["9 × 2 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 3, "h": 2, "cubes": true}, {"k": "gk", "p": [["eq", "9 × 2 = {b:18} cm³", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers. Now the hidden cube shows.",
-   "Bottom layer: 4 cubes. Middle layer: 2 cubes.",
-   "Top layer: 1 cube.",
-   "Add the layers: 4 + 2 + 1 = 7.",
-   "So the volume is 7 cm³."
+   "Look at the solid. It has 2 layers. 1 cube is hidden at the back.",
+   "Take the layers apart. Put them side by side.",
+   "Bottom layer: 4 cubes. The hidden cube is here.",
+   "Top layer: 3 cubes.",
+   "Add the layers: 4 + 3.",
+   "So 4 + 3 = 7. The volume is 7 cm³."
   ],
-  "why": "The hidden cube holds up the top ones, so it counts.",
+  "why": "Each cube is counted once, layer by layer. The hidden cubes hold up the top ones. They count too.",
   "say": [
-   "Hidden cubes count too.",
-   "I count level by level.",
+   "I count layer by layer.",
    "4 + 2 + 1 = 7.",
    "The volume is 7 cm³."
   ],
   "answer": "The volume is 7 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer", "k", 22]], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer: 4", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer", "k", 22]], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer: 4", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer: 3", "k", 22]], {"gap": 60}]]}, [{"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer: 4", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer: 3", "k", 22]], {"gap": 60}]]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 + 3 = 7"]}]]
  },
  "ido-0": {
   "goal": "We find: the volume of the cuboid in cm³.",
   "steps": [
-   "Look at the top layer: 2 rows of 3 cubes. That is 6.",
-   "There are 3 layers. Every layer is the same.",
-   "Multiply: 6 × 3 = 18.",
-   "So 6 × 3 = 18 cm³."
+   "Look at the top layer: 2 rows of 3 cubes.",
+   "1 layer: 3 × 2 = 6 cubes.",
+   "Count the layers: 3. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 3: 6 × 3.",
+   "So 6 × 3 = 18. The volume is 18 cm³."
   ],
-  "why": "Every layer has 6 cubes, so 3 layers is 6 × 3.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Cubes in 1 layer.",
-   "Times the layers.",
+   "I count 1 layer.",
+   "Then I count the layers.",
    "6 × 3 = 18 cm³."
   ],
   "answer": "6 × 3 = 18 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 3"}], [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = 6"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 6 cubes"}], [{"k": "box", "l": 3, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["6 × 3 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["6 × 3 = 18"], "size": 34}]]
  },
  "ido-1": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers. Now the hidden cubes show.",
+   "Take the solid apart into layers. Put them side by side. Now the hidden cubes show.",
    "Bottom layer: 3 by 2. That is 6 cubes.",
    "Middle layer: 2 by 2. That is 4 cubes.",
    "Top layer: 2 cubes.",
-   "Add the layers: 6 + 4 + 2 = 12.",
-   "So 6 + 4 + 2 = 12 cm³."
+   "Add the layers: 6 + 4 + 2.",
+   "So 6 + 4 + 2 = 12. The volume is 12 cm³."
   ],
-  "why": "The bottom cubes hold up the top ones, so the hidden cubes count.",
+  "why": "Each cube is counted once, layer by layer. The hidden cubes hold up the top ones. They count too.",
   "say": [
-   "Hidden cubes count too.",
-   "I count level by level.",
+   "I count layer by layer.",
    "6 + 4 + 2 = 12.",
    "The volume is 12 cm³."
   ],
   "answer": "Bottom 6 + middle 4 + top 2 = 12 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 0, 2, 2]
  },
  "ido-2": {
   "goal": "We find: the volume of the solid in cubic inches.",
   "steps": [
-   "Look at the top layer: 3 rows of 4 cubes. That is 12.",
-   "There are 2 layers. Every layer is the same.",
-   "Multiply: 12 × 2 = 24.",
-   "So 12 × 2 = 24 cubic inches."
+   "Look at the top layer: 3 rows of 4 cubes.",
+   "1 layer: 4 × 3 = 12 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2: 12 × 2.",
+   "So 12 × 2 = 24. The volume is 24 cubic inches."
   ],
-  "why": "Each cube is 1 cubic inch, so we count cubes and write cubic inches.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Cubes in 1 layer.",
-   "Times the layers.",
+   "I count 1 layer.",
+   "Then I count the layers.",
    "12 × 2 = 24 cubic inches."
   ],
   "answer": "12 × 2 = 24 cubic inches",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 3 rows of 4"}], [{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "t": "2 layers of 12 cubes"}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "pre-0": {
   "goal": "We find: how many cubes there are.",
   "steps": [
    "Take the solid apart into layers. Put them side by side.",
-   "Bottom layer: 3 cubes. Top layer: 3 cubes.",
-   "Add: 3 + 3 = 6.",
-   "So there are 6 cubes."
+   "Bottom layer: 3 cubes.",
+   "Top layer: 3 cubes.",
+   "Add the layers: 3 + 3.",
+   "So 3 + 3 = 6. There are 6 cubes."
   ],
-  "why": "Counting layer by layer counts each cube once.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
-   "I count each row.",
+   "I count layer by layer.",
    "3 + 3 = 6.",
    "There are 6 cubes."
   ],
@@ -171,122 +178,347 @@
  "wedo-0": {
   "goal": "We find: the volume of the cuboid in cm³.",
   "steps": [
-   "Look at the top layer: 2 rows of 5 cubes. That is 10.",
-   "There are 2 layers. Every layer is the same.",
-   "Multiply: 10 × 2 = 20.",
-   "So 10 × 2 = 20 cm³."
+   "Look at the top layer: 2 rows of 5 cubes.",
+   "1 layer: 5 × 2 = 10 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2: 10 × 2.",
+   "So 10 × 2 = 20. The volume is 20 cm³."
   ],
-  "why": "Every layer has 10 cubes, so 2 layers is 10 × 2.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Cubes in 1 layer.",
-   "Times the layers.",
+   "I count 1 layer.",
+   "Then I count the layers.",
    "10 × 2 = 20 cm³."
   ],
   "answer": "10 × 2 = 20 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 5"}], [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 2, "cubes": true, "t": "2 layers of 10 cubes"}], [{"k": "box", "l": 5, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["10 × 2 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["10 × 2 = 20"], "size": 34}]]
  },
  "wedo-1": {
   "goal": "We find: the volume of the solid in cubic units.",
   "steps": [
-   "Take the solid apart into layers. Now the hidden cubes show.",
+   "Take the solid apart into layers. Put them side by side. Now the hidden cubes show.",
    "Bottom layer: 3 by 2. That is 6 cubes.",
-   "Next layer: 6 cubes. Top: 2 cubes.",
-   "Add the layers: 6 + 6 + 2 = 14.",
-   "So the volume is 14 cubic units."
+   "Next layer: 3 by 2. That is 6 cubes.",
+   "Top layer: 2 cubes.",
+   "Add the layers: 6 + 6 + 2.",
+   "So 6 + 6 + 2 = 14. The volume is 14 cubic units."
   ],
-  "why": "Hidden cubes hold up the top ones, so they count.",
+  "why": "Each cube is counted once, layer by layer. The hidden cubes hold up the top ones. They count too.",
   "say": [
-   "I count the big part.",
-   "2 layers of 6 is 12.",
-   "12 + 2 = 14 cubic units."
+   "I count layer by layer.",
+   "6 + 6 + 2 = 14.",
+   "The volume is 14 cubic units."
   ],
   "answer": "2 layers of 6 = 12, and 2 on top: 14 cubic units.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 0, 2, 2]
  },
  "youdo-0": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Touch each cube once as you count it.",
-   "Front row: 4 cubes. Back row: 4 cubes.",
-   "Add: 4 + 4 = 8.",
-   "So the volume is 8 cm³."
+   "Touch each cube once as you count it. Count the back row too.",
+   "Say one number for each cube.",
+   "So 1, 2, 3, 4, 5, 6, 7, 8. The volume is 8 cm³."
   ],
-  "why": "Each cube is 1 cm³, and the back row counts too.",
+  "why": "Each cube gets one number. Then every cube is counted one time.",
   "say": [
-   "I count each row.",
-   "Hidden cubes count too.",
-   "4 + 4 = 8 cm³."
+   "I touch each cube once.",
+   "One number for each cube.",
+   "The volume is 8 cm³."
   ],
   "answer": "The volume is 8 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["1, 2, 3, ..."]}], [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["1, 2, 3, 4, 5, 6, 7, 8", "8 cm³"], "size": 34}]]
  },
  "youdo-1": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Look at the top layer: 2 rows of 2 cubes. That is 4.",
-   "There are 3 layers. Every layer is the same.",
-   "Multiply: 4 × 3 = 12.",
-   "So 4 × 3 = 12 cm³."
+   "Look at the top layer: 2 rows of 2 cubes.",
+   "1 layer: 2 × 2 = 4 cubes.",
+   "Count the layers: 3. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 3: 4 × 3.",
+   "So 4 × 3 = 12. The volume is 12 cm³."
   ],
-  "why": "Every layer has 4 cubes, so 3 layers is 4 × 3.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Cubes in 1 layer.",
-   "Times the layers.",
+   "I count 1 layer.",
+   "Then I count the layers.",
    "4 × 3 = 12 cm³."
   ],
   "answer": "4 × 3 = 12 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 2"}], [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["2 × 2 = 4"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 4 cubes"}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = ?"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 34}]]
  },
  "youdo-3": {
   "goal": "We find: the volume of the solid in cubic inches.",
   "steps": [
-   "Look at the top layer: 2 rows of 5 cubes. That is 10.",
-   "There are 3 layers. Every layer is the same.",
-   "Multiply: 10 × 3 = 30.",
-   "So the volume is 30 cubic inches."
+   "Look at the top layer: 2 rows of 5 cubes.",
+   "1 layer: 5 × 2 = 10 cubes.",
+   "Count the layers: 3. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 3: 10 × 3.",
+   "So 10 × 3 = 30. The volume is 30 cubic inches."
   ],
-  "why": "Each cube is 1 cubic inch, and every layer has 10 cubes.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Cubes in 1 layer.",
-   "Times the layers.",
+   "I count 1 layer.",
+   "Then I count the layers.",
    "10 × 3 = 30 cubic inches."
   ],
   "answer": "10 in each layer × 3 layers = 30 cubic inches.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 5"}], [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 10 cubes"}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = 30"], "size": 34}]]
  },
  "youdo-4": {
   "goal": "We find: the volume of the solid in cubic units.",
   "steps": [
-   "Take the solid apart into layers. Now the hidden cubes show.",
+   "Take the solid apart into layers. Put them side by side. Now the hidden cubes show.",
    "Bottom layer: 4 by 2. That is 8 cubes.",
    "Middle layer: 2 by 2. That is 4 cubes.",
    "Top layer: 1 cube.",
-   "Add the layers: 8 + 4 + 1 = 13.",
-   "So 8 + 4 + 1 = 13 cubic units."
+   "Add the layers: 8 + 4 + 1.",
+   "So 8 + 4 + 1 = 13. The volume is 13 cubic units."
   ],
-  "why": "Hidden cubes hold up the top ones, so they count.",
+  "why": "Each cube is counted once, layer by layer. The hidden cubes hold up the top ones. They count too.",
   "say": [
-   "Hidden cubes count too.",
-   "I count level by level.",
-   "8 + 4 + 1 = 13."
+   "I count layer by layer.",
+   "8 + 4 + 1 = 13.",
+   "The volume is 13 cubic units."
   ],
   "answer": "8 + 4 + 1 = 13 cubic units",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 0, 2, 2]
  },
  "youdo-6": {
   "goal": "We find: how many cubes fill the box.",
   "steps": [
-   "1 layer has 4 rows of 5 cubes.",
-   "1 layer: 4 × 5 = 20.",
-   "There are 3 layers. Multiply: 20 × 3 = 60.",
-   "So 60 cubes fill the box."
+   "Read the story two times.",
+   "Circle 3, 4 and 5.",
+   "1 layer has 4 rows of 5 cubes: 4 × 5 = 20.",
+   "There are 3 layers. Multiply the cubes in 1 layer by 3: 20 × 3.",
+   "So 20 × 3 = 60. 60 cubes fill the box."
   ],
-  "why": "Every layer is the same, so we multiply 1 layer by the 3 layers.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
    "1 layer is 4 rows of 5.",
    "4 × 5 = 20.",
    "20 × 3 = 60 cubes."
   ],
-  "answer": "1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes."
+  "answer": "1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes.",
+  "keep": [{"k": "eq", "rows": ["3 layers", "4 rows in each layer", "5 cubes in each row"], "size": 32}, {"k": "story", "nums": ["3", "4", "5"], "q": "How many cubes fill the box?"}, [{"k": "box", "l": 5, "w": 4, "h": 1, "labs": ["5", "4"], "cubes": true}, {"k": "eq", "rows": ["4 × 5 = 20"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = ?"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = 60"]}]],
+  "seePics": [{"k": "eq", "rows": ["3 layers", "4 rows in each layer", "5 cubes in each row"], "size": 32}, {"k": "story", "nums": ["3", "4", "5"], "q": "How many cubes fill the box?"}, -1, -1, [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["4 × 5 × 3 = ?"]}]]
+ },
+ "warm-2": {
+  "goal": "We find: 3/4 of 12.",
+  "steps": [
+   "Share 12 into 4 equal parts: 12 ÷ 4 = 3.",
+   "1/4 of 12 is 3. We want 3 of these parts.",
+   "So 3 × 3 = 9. 3/4 of 12 is 9."
+  ],
+  "why": "4 tells how many equal parts. 3 tells how many parts we take.",
+  "say": [
+   "One fourth of 12 is 3.",
+   "Take 3 of the parts."
+  ],
+  "answer": "3 fourths of 12 is 9.",
+  "pic": {
+   "fp": "hvo5po",
+   "see": [
+    ["Draw a bar of 12. Cut it into 4 equal parts, because we want fourths.", {"k": "bar", "rows": [{"top": "12", "n": [4, 3, "", "w"]}]}],
+    ["Share 12 into the 4 parts: 12 ÷ 4 = 3 in each part.", {"k": "bar", "rows": [{"top": "12", "n": [4, 3, "3", "w"]}]}],
+    ["So shade 3 parts and count them all. Write how many.", {"k": "bar", "rows": [{"top": "12", "n": [4, 3, "3", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}]
+   ]
+  },
+  "fill": ["9"]
+ },
+ "youdo-5": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "Sentence 1: 1 layer is 3 × 2 = 6. 2 layers: 2 × 6 = 12. True.",
+   "Sentence 2: hidden cubes fill space too. We count them. False.",
+   "Sentence 3: 4 layers of 5: 4 × 5 = 20 cm³. True.",
+   "So circle True, False, True."
+  ],
+  "why": "Volume counts every cube, also the ones we cannot see.",
+  "say": [
+   "Count one layer.",
+   "Multiply by the layers.",
+   "Hidden cubes count too."
+  ],
+  "answer": "True. False. True. Hidden cubes fill space too.",
+  "pic": {
+   "fp": "12eqqdw",
+   "make": [
+    ["Build the bottom layer: 3 long and 2 wide. Count 6 cubes.", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}],
+    ["Put 1 more layer on top. Now it is 2 tall. Count: 6, then 6 more.", {"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}],
+    ["Lift off the top layer. The 2 blue cubes at the back were hidden.", {"k": "arr", "r": 2, "c": 3, "as": "cube", "on": 2, "top": "bottom layer, from above", "side": "back"}],
+    ["Now build a layer of 5 cubes. Stack 4 of these layers. Each cube is 1 cm³.", {"k": "box", "l": 5, "w": 1, "h": 4, "cubes": true}]
+   ],
+   "see": [
+    ["Look at sentence 1. Draw the 2 layers. Each layer is 3 × 2 = 6 cubes.", {"k": "arr", "r": 4, "c": 3, "as": "cube", "rcuts": [2]}],
+    ["Look at sentence 2. From here you see 10 cubes. 2 cubes hide at the back.", {"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}],
+    ["The 2 blue cubes are hidden. Do they fill space? Look at the bottom layer from above.", {"k": "arr", "r": 2, "c": 3, "as": "cube", "on": 2, "side": "back"}],
+    ["Look at sentence 3. Draw 4 layers with 5 cubes in each. 1 cube is 1 cm³.", {"k": "arr", "r": 4, "c": 5, "as": "cube", "rcuts": [1, 2, 3]}],
+    ["So circle True or False for each sentence.", {"k": "cards", "items": [["1", "3 × 2 × 2 is 12?"], ["2", "hidden: not counted?"], ["3", "4 layers of 5 is 20?"]]}]
+   ]
+  },
+  "fill": [" ✓", " ✗", " ✓"]
+ },
+ "youdo-7": {
+  "goal": "We find: a length, width and height that make 24.",
+  "steps": [
+   "Choose one layer: 4 long and 3 wide.",
+   "1 layer has 4 × 3 = 12 cubes.",
+   "Find how many layers of 12 make 24.",
+   "So 24 ÷ 12 = 2 layers. Write 4 × 3 × 2 = 24."
+  ],
+  "why": "Cubes in 1 layer times the number of layers makes all the cubes.",
+  "say": [
+   "Make one layer.",
+   "Stack equal layers.",
+   "Use all 24 cubes."
+  ],
+  "answer": "One answer is 4 × 3 × 2 = 24.",
+  "pic": {
+   "fp": "1lk1mxw",
+   "make": [
+    ["Take 24 cubes.", {"k": "arr", "r": 2, "c": 12, "as": "cube"}],
+    ["Build one flat layer. For example, 4 long and 3 wide. It uses 12 cubes.", {"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "labs": ["4", "3", ""]}],
+    ["Build the same layer again on top. Stop when all 24 cubes are used.", {"k": "grp", "n": 2, "each": 12, "as": "cube", "names": ["layer", "on top?"], "done": 1, "c": "b"}]
+   ],
+   "see": [
+    ["Draw 1 layer from above: 4 long and 3 wide. 4 × 3 = 12 cubes.", {"k": "arr", "r": 3, "c": 4, "as": "cube", "top": "4", "side": "3"}],
+    ["Draw a bar for all 24 cubes. How many layers of 12 fill it?", {"k": "bar", "rows": [{"top": "24 cubes", "parts": [[12, "12", "b"], [12, "?", "w", "d"]], "under": [[0, 0, "1 layer"]]}]}],
+    ["Other first layers work too. How many layers make 24 each time?", {"k": "tab", "head": ["long", "wide", "1 layer", "layers"], "rows": [["4", "3", "12", "?"], ["6", "2", "12", "?"], ["2", "2", "4", "?"]]}],
+    ["So choose your layer. Write long × wide × tall that makes 24.", {"k": "eq", "rows": ["_ × _ × _ = 24"]}]
+   ]
+  },
+  "note": "Many answers: any 3 whole numbers that multiply to 24, for example 6 × 2 × 2, 2 × 2 × 6 or 8 × 3 × 1.",
+  "box": ["4", "3", "2"]
+ },
+ "pre-1": {
+  "goal": "We find: how many squares there are.",
+  "steps": [
+   "1 row has 4 squares.",
+   "There are 3 rows.",
+   "So 4 × 3 = 12. There are 12 squares."
+  ],
+  "why": "Every row has the same number, so we multiply.",
+  "say": [
+   "4 in a row.",
+   "3 rows.",
+   "4 times 3 is 12."
+  ],
+  "answer": "There are 12 squares.",
+  "pic": {
+   "fp": "1y331vk",
+   "see": [
+    ["Look at the squares. They are in rows.", {"k": "own", "crop": [-34, -4, 206, 132]}],
+    ["Point to the top row. It has 4 squares.", {"k": "own", "crop": [-34, -4, 206, 132], "marks": [["path", "M8,8H152V44H8Z", "r"]]}],
+    ["Point to each row, top to bottom: 1, 2, 3.", {"k": "own", "crop": [-34, -4, 206, 132], "marks": [["path", "M8,8H152V44H8Z", "r"], ["t", -14, 26, "1", "b", 30], ["t", -14, 62, "2", "b", 30], ["t", -14, 98, "3", "b", 30]]}],
+    ["So work out 3 groups of 4. Write how many squares.", [{"k": "own", "crop": [-34, -4, 206, 132], "h": 230, "marks": [["path", "M8,8H152V44H8Z", "r"], ["t", -14, 26, "1", "b", 30], ["t", -14, 62, "2", "b", 30], ["t", -14, 98, "3", "b", 30]]}, {"k": "eq", "rows": ["4 × 3 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is the volume 11 cm³?",
+  "steps": [
+   "1 layer has 3 rows of 3 cubes: 3 × 3 = 9.",
+   "There are 2 layers. Reem added: 9 + 2 = 11.",
+   "Each layer has 9 cubes. We need 2 groups of 9.",
+   "So 9 × 2 = 18. The volume is 18 cm³, not 11 cm³. Circle No."
+  ],
+  "why": "Every layer has 9 cubes, so multiply the cubes in 1 layer by the layers.",
+  "say": [
+   "9 cubes in 1 layer.",
+   "2 layers.",
+   "9 times 2 is 18.",
+   "Reem is not right."
+  ],
+  "answer": "No. The volume is 9 × 2 = 18 cm³.",
+  "pic": {
+   "fp": "1g9apac",
+   "make": [
+    ["Take cubes. Make 1 layer: 3 rows with 3 cubes in each row. Count the cubes.", {"k": "box", "l": 3, "w": 3, "h": 1, "cubes": true}],
+    ["There are 9 cubes in 1 layer. Now put the same layer on top.", {"k": "box", "l": 3, "w": 3, "h": 2, "cubes": true, "t": "1 layer = 9 cubes"}],
+    ["Reem says 11 cubes. Take 9 cubes and only 2 more. Is this the same as your 2 layers?", [{"k": "box", "l": 3, "w": 3, "h": 2, "cubes": true, "t": "2 layers"}, {"k": "arr", "r": 1, "c": 11, "as": "cube", "cuts": [9]}]]
+   ],
+   "see": [
+    ["Look at the solid. Each cube is 1 cm³. Reem says the volume is 11 cm³.", {"k": "own", "crop": [-30, 0, 221, 139]}],
+    ["Look at the top layer. It has 3 rows of 3 cubes. 3 × 3 = ?", {"k": "own", "crop": [-30, 0, 221, 139], "marks": [["path", "M14.0,56.8L65.0,14.0H167.0L116.0,56.8Z", "r"], ["t", 90.5, 35.4, "?", "k", 34]]}],
+    ["3 × 3 = 9. There are 9 cubes in 1 layer. Now count the layers.", {"k": "own", "crop": [-30, 0, 221, 139], "marks": [["path", "M14.0,56.8L65.0,14.0H167.0L116.0,56.8Z", "r"], ["t", 90.5, 35.4, "9", "k", 44]]}],
+    ["There are 2 layers.", {"k": "own", "crop": [-30, 0, 221, 139], "marks": [["path", "M14.0,56.8H116.0L167.0,14.0v34L116.0,90.8H14.0Z", "r"], ["path", "M14.0,90.8H116.0L167.0,48.0v34L116.0,124.8H14.0Z", "g"], ["t", -10, 73.8, "1", "r", 30], ["t", -10, 107.8, "2", "g", 30]]}],
+    ["Each layer has 9 cubes. Draw a bar for the 2 layers. Draw a bar for Reem's 9 + 2.", [{"k": "own", "crop": [-30, 0, 221, 139], "h": 170, "marks": [["path", "M14.0,56.8H116.0L167.0,14.0v34L116.0,90.8H14.0Z", "r"], ["path", "M14.0,90.8H116.0L167.0,48.0v34L116.0,124.8H14.0Z", "g"], ["t", -10, 73.8, "1", "r", 30], ["t", -10, 107.8, "2", "g", 30]]}, {"k": "bar", "rows": [{"parts": [[9, "9", "o"], [9, "9", "g"]], "lab": "2 layers"}, {"parts": [[9, "9", "o"], [2, "2", "p"]], "lab": "Reem"}]}]],
+    ["So is the volume 11 cm³? Circle Yes or No. Say why.", [{"k": "own", "crop": [-30, 0, 221, 139], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the shape with a volume of 12 cm³.",
+  "steps": [
+   "B: 4 cubes in a layer, 2 layers. 4 × 2 = 8. No.",
+   "C: 6 cubes in a layer, 1 layer. 6 × 1 = 6. No.",
+   "A: 3 × 2 = 6 cubes in a layer. There are 2 layers.",
+   "So 6 × 2 = 12. A is 12 cm³. Circle A."
+  ],
+  "why": "Volume is the number of cubes: cubes in 1 layer × layers.",
+  "say": [
+   "6 cubes in a layer.",
+   "2 layers.",
+   "6 times 2 is 12.",
+   "Circle A."
+  ],
+  "answer": "A has a volume of 12 cm³.",
+  "pic": {
+   "fp": "1x14cor",
+   "make": [
+    ["Each cube is 1 cm³. Take 12 cubes.", {"k": "arr", "r": 2, "c": 6, "as": "cube"}],
+    ["Build A. Make 1 layer: 2 rows of 3. Then put the same layer on top. Are any of your cubes left?", {"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true, "t": "A"}],
+    ["Take the 12 cubes again. Build B. Are any of your cubes left?", {"k": "box", "l": 4, "w": 1, "h": 2, "cubes": true, "t": "B"}],
+    ["Take the 12 cubes again. Build C. Are any of your cubes left?", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "C"}]
+   ],
+   "see": [
+    ["Look at the 3 shapes. Each small cube is 1 cm³. We want 12 cm³.", {"k": "own"}],
+    ["Look at the top layer of A. It has 2 rows of 3 cubes. 3 × 2 = ?", {"k": "own", "crop": [-36.0, -6, 212.0, 160], "marks": [["path", "M14.0,37.5L42.0,14.0H126.0L98.0,37.5Z", "r"]]}],
+    ["3 × 2 = 6. A has 6 cubes in a layer. It has 2 layers.", [{"k": "own", "crop": [-36.0, -6, 212.0, 160], "h": 250, "marks": [["path", "M14.0,37.5H98.0L126.0,14.0v28L98.0,65.5H14.0Z", "r"], ["path", "M14.0,65.5H98.0L126.0,42.0v28L98.0,93.5H14.0Z", "g"], ["t", -6.0, 51.5, "1", "r", 30], ["t", -6.0, 79.5, "2", "g", 30]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "g"]], "top": "A = ?"}]}]],
+    ["Look at B. The top layer is 1 row. Count the cubes in it. Count the layers.", {"k": "own", "crop": [138.0, -6, 226.0, 160], "marks": [["path", "M188.0,31.8L202.0,20.0H314.0L300.0,31.8Z", "r"]]}],
+    ["B has 4 cubes in a layer. It has 2 layers.", [{"k": "own", "crop": [138.0, -6, 226.0, 160], "h": 250, "marks": [["path", "M188.0,31.8H300.0L314.0,20.0v28L300.0,59.8H188.0Z", "r"], ["path", "M188.0,59.8H300.0L314.0,48.0v28L300.0,87.8H188.0Z", "g"], ["t", 168.0, 45.8, "1", "r", 30], ["t", 168.0, 73.8, "2", "g", 30]]}, {"k": "bar", "rows": [{"parts": [[4, "4", "o"], [4, "4", "g"]], "top": "B = ?"}]}]],
+    ["Look at C. It has the same top layer as A, but only 1 layer.", {"k": "own", "crop": [326.0, -6, 212.0, 160], "marks": [["path", "M376.0,51.5H460.0L488.0,28.0v28L460.0,79.5H376.0Z", "r"], ["path", "M376.0,51.5L404.0,28.0H488.0L460.0,51.5Z", "r"], ["t", 356.0, 65.5, "1", "r", 30]]}],
+    ["So find how many cubes are in each shape. Circle the shape with 12.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the volume in cm³.",
+  "steps": [
+   "Look at the top layer: 2 rows of 4 cubes. That is 8 cubes.",
+   "Count the layers: 3.",
+   "So 8 × 3 = 24. The volume is 24 cm³."
+  ],
+  "why": "Every layer has the same number of cubes. The volume is all the cubes.",
+  "say": [
+   "1 layer has 8 cubes.",
+   "There are 3 layers.",
+   "The volume is 24 cubic centimeters."
+  ],
+  "answer": "8 × 3 = 24 cm³.",
+  "pic": {"first": true, "make": [["Build 1 layer: 2 rows of 4 cubes.", {"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}], ["Build 2 more layers on top. Every layer is the same.", {"k": "box", "l": 4, "w": 2, "h": 3, "cubes": true}], ["Count the cubes layer by layer.", [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true, "t": "layer 1"}, {"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true, "t": "layer 2"}, {"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true, "t": "layer 3"}]]], "see": [["Look at the top layer. Draw it from above: 2 rows of 4.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "1 layer", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}]], ["Count the layers. Draw one drawing for each layer.", {"k": "gk", "p": [["row", ["col", ["t", "layer 1", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 2", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 3", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}], ["So multiply the cubes in 1 layer by the number of layers. Write the volume.", [{"k": "gk", "p": [["row", ["col", ["t", "layer 1", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 2", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 3", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}, {"k": "eq", "rows": ["8 × 3 = ?"]}]]], "write": [[{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "1 layer", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}], {"k": "gk", "p": [["row", ["col", ["t", "layer 1", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 2", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 3", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}, [{"k": "gk", "p": [["row", ["col", ["t", "layer 1", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 2", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 3", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}, {"k": "eq", "rows": ["8 × 3 = ?"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the volume of the shape in cubic units.",
+  "steps": [
+   "Bottom layer: 3 rows of 3 = 9 cubes. 6 of them are under the top layer.",
+   "Top layer: 2 rows of 3 = 6 cubes.",
+   "Add the layers: 9 + 6.",
+   "So 9 + 6 = 15. The volume is 15 cubic units."
+  ],
+  "why": "The hidden cubes hold up the top layer. They count too.",
+  "say": [
+   "The bottom layer has 9 cubes.",
+   "The top layer has 6 cubes.",
+   "The volume is 15 cubic units."
+  ],
+  "answer": "9 + 6 = 15 cubic units.",
+  "pic": {"first": true, "make": [["Build the bottom layer: 3 rows of 3 cubes.", {"k": "box", "l": 3, "w": 3, "h": 1, "cubes": true}], ["Put 2 rows of 3 on top, at the back. It looks like the picture.", {"k": "own", "marks": []}], ["Lift the top layer. Look under it. Count all the cubes.", [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 3, "w": 3, "h": 1, "cubes": true, "t": "bottom layer"}]]], "see": [["Draw the bottom layer from above: 3 rows of 3. The orange cubes are under the top layer.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "o"], [0, 1, "o"], [0, 2, "y"], [1, 0, "o"], [1, 1, "o"], [1, 2, "y"], [2, 0, "o"], [2, 1, "o"], [2, 2, "y"]]}]]]]}]], ["Draw the top layer: 2 rows of 3.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}]], ["So count the squares in both layers. Write the volume.", [{"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}, {"k": "eq", "rows": ["9 + 6 = ?"]}]]], "write": [[{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]]]]}], [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}], {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}, [{"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}, {"k": "eq", "rows": ["9 + 6 = ?"]}]]}
  }
 }

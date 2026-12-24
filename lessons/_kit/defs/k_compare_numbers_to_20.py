@@ -1,7 +1,7 @@
 """Kindergarten · Compare numbers to 20.
 Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 11 teaching slides, worksheet, answers, true or false,
 instructional assistant pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: named ten-frame panels to 20,
-a 0 to 20 number line with ringed numbers, big write-in comparison circles and jars of sweets."""
+a 0 to 20 number line with ringed numbers, big write-in comparison circles and jars of candies."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wtowers
 from lessons import SBOX, choices, yes_no
@@ -323,10 +323,10 @@ L["warm4_guides"] = [
                   [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 5, "to": 10, "marker": 9, "hide": [8]}])),
     _gd(intro="In this box we read a number line.", steps=["Find 10 at the start.", "Count the ticks: 11 to 16.", "Write 16."],
         point="Each tick is 1 more. We count on from 10 to the arrow.", ell="Frame: “The arrow is on 16.”",
-        tier2="Put a finger on 10 and hop along the ticks.", watch="Writing 15 or 17. Response: “Count each tick once.”",
+        tier2="Put a finger on 10 and jump along the ticks.", watch="Writing 15 or 17. Response: “Count each tick once.”",
         tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 16, "show": "?"}], "answer": 16}],
-        support=S(["Make a floor line 10 to 20 with tape.", "Stand on 10. Hop and count: 11 to 16."], ["Draw a line 10 to 20 with ticks.", "Hop from 10 to the arrow, counting each tick."],
-                  "“6 hops after 10 is 16.”", [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 16, "show": "?"}], "answer": 16}, TF20(16)])),
+        support=S(["Make a floor line 10 to 20 with tape.", "Stand on 10. Jump and count: 11 to 16."], ["Draw a line 10 to 20 with ticks.", "Jump from 10 to the arrow, counting each tick."],
+                  "“6 jumps after 10 is 16.”", [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 16, "show": "?"}], "answer": 16}, TF20(16)])),
 ]
 
 # ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------

@@ -1,0 +1,774 @@
+{
+ "id": "G4_Read_and_interpret_line_graphs",
+ "module": "g4_read_and_interpret_line_graphs",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Khalid says: “The sunflower is 40 cm at week 2.” Circle Yes or No. Explain why.\", svg=G(sunflower()),\n             work=f'<p class=\"frame\">{pick(\"Yes\", \"No\")}</p>' + lines(1), a=\"No. At week 2 it is 35 cm.\")",
+   "guide": "<div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;linegraph&quot;, &quot;job&quot;: &quot;grid&quot;, &quot;x1&quot;: 6, &quot;y1&quot;: 90, &quot;ys&quot;: 10, &quot;yn&quot;: 10, &quot;xt&quot;: &quot;week&quot;, &quot;yt&quot;: &quot;height (cm)&quot;, &quot;lines&quot;: [{&quot;v&quot;: [0, 15, 35, 60, 70, 80, 85], &quot;c&quot;: &quot;b&quot;}], &quot;steps&quot;: [[&quot;Khalid says {40 cm} at {week 2}. Find week 2.&quot;, [&quot;rg&quot;, &quot;r&quot;, 2, -6, 0.7, 12, &quot;y&quot;]], [&quot;Go |up| to the point.&quot;, [&quot;go&quot;, &quot;u&quot;, 2, 0, 2, 35, &quot;o&quot;], [&quot;pt&quot;, &quot;p&quot;, 2, 35, &quot;&quot;, &quot;o&quot;]], [&quot;Go ~across~ to the scale. It is halfway between ~30~ and ~40~.&quot;, [&quot;go&quot;, &quot;v&quot;, 2, 35, 0, 35, &quot;g&quot;]], [&quot;[No]. At week 2 it is [35 cm], not 40 cm. // Halfway between 30 and 40 is 35. // At week 2: *35* centimeters.&quot;, [&quot;tx&quot;, &quot;t&quot;, 0.9, 42, &quot;35 cm&quot;, &quot;b&quot;]]], &quot;eq&quot;: [&quot;Is Khalid right?&quot;, &quot;No&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Week&quot;, &quot;cols&quot;: [&quot;Height (cm)&quot;], &quot;rows&quot;: [&quot;1&quot;, &quot;2&quot;, &quot;3&quot;], &quot;data&quot;: [[&quot;15&quot;], [&quot;?&quot;], [&quot;60&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Week&quot;, &quot;Height (cm)&quot;], &quot;rows&quot;: [[&quot;1&quot;, &quot;15&quot;], [&quot;2&quot;, &quot;35@1&quot;], [&quot;3&quot;, &quot;60&quot;]], &quot;say&quot;: [&quot;Khalid says {40 cm} at {week 2}.&quot;, &quot;Read across from week 2: |35|.&quot;, &quot;40 is ~between~ week 2 and week 3.&quot;, &quot;[No]. At week 2 it is [35 cm]. // 1 row is 1 point on the graph. // At week 2: *35* centimeters.&quot;], &quot;eq&quot;: [&quot;Is Khalid right?&quot;, &quot;No&quot;], &quot;hl&quot;: [1, 1, [1, 2], 1]}}]\" data-meta=\"{&quot;linegraph&quot;: {&quot;name&quot;: &quot;Line graph&quot;, &quot;why&quot;: &quot;Plot points of change over time and join them; read between points.&quot;, &quot;planned&quot;: true}}\"></div><h4>Introduce</h4><p>In this problem we check what Khalid says.</p><h4>Teaching point</h4><p>Each small line is 5 cm. The week 2 point is on 35, not 40.</p><h4>How to do it</h4><ol><li>Read week 2.</li><li>It is 35.</li><li>Khalid is not right.</li></ol><h4>ELL access</h4><p>Students say: “I *read off* week 2: / up, then across. | At week 2 it is [35] cm, / not 40. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 35 or 40. Student points to week 2 on the graph.</p><h4>Watch for</h4><p>Agreeing with Khalid. Response: “Is the point on 40?”</p><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;title&quot;: &quot;Sunflower height (cm)&quot;, &quot;cols&quot;: [&quot;0&quot;, &quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;5&quot;, &quot;6&quot;], &quot;rows&quot;: [&quot;height&quot;], &quot;data&quot;: [[0, 15, 35, 60, 70, 80, 85]]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 50, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [35, 40]}]\"></div><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;title&quot;: &quot;Sunflower height (cm)&quot;, &quot;cols&quot;: [&quot;0&quot;, &quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;5&quot;, &quot;6&quot;], &quot;rows&quot;: [&quot;height&quot;], &quot;data&quot;: [[0, 15, 35, 60, 70, 80, 85]]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 50, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [35, 40]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a ruler up from the axis to the line.</li><li>Turn the ruler across to the scale.</li><li>Read the number. Write it.</li><li>Compare with Khalid: 35 is not 40.</li></ol><h5>Visual</h5><ol><li>Draw a dashed line up from week 2 to the point.</li><li>Draw a dashed line across to the scale.</li><li>Count up the scale in its steps to 35: 10, 20, 30, then 1 small space of 5.</li></ol><h5>Teacher words</h5><p>“Go up from week 2 to the line, then across: 35.” The point is a pair: a time and an amount.</p></details>",
+   "steps": {
+    "goal": "We decide: is the sunflower 40 cm at week 2?",
+    "steps": [
+     "Find week 2. Go up to the point.",
+     "Each small space on the scale is 10 ÷ 2 = 5 cm.",
+     "Go across to the scale. Compare it with 40.",
+     "So the answer is No. At week 2 the sunflower is 35 cm, not 40 cm."
+    ],
+    "why": "The point tells the week and the height together. We go up, then across.",
+    "say": [
+     "Go up from week 2.",
+     "Go across to the scale.",
+     "It is 35 centimeters."
+    ],
+    "answer": "No. At week 2 the sunflower is 35 cm.",
+    "pic": {
+     "make": [
+      [
+       "Put a long paper tape on the floor. Mark it from 0 to 90 cm, like the scale.",
+       {
+        "lo": 0,
+        "hi": 90,
+        "step": 5,
+        "lab": 10,
+        "k": "line"
+       }
+      ],
+      [
+       "Put a card for Khalid at 40 cm.",
+       {
+        "lo": 0,
+        "hi": 90,
+        "step": 5,
+        "lab": 10,
+        "k": "line",
+        "pts": [
+         [
+          40,
+          "Khalid",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Go up from week 2 on the graph. Put a second card at that height. Is it on Khalid's card?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           209.78,
+           300,
+           36,
+           34
+          ],
+          [
+           "line",
+           227.8,
+           291.6,
+           227.8,
+           190.3,
+           "r"
+          ],
+          [
+           "ring",
+           211.78,
+           174.3,
+           32,
+           32
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "lo": 0,
+         "hi": 90,
+         "step": 5,
+         "lab": 10,
+         "k": "line",
+         "pts": [
+          [
+           40,
+           "Khalid",
+           "r"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the sunflower graph. Find week 2. Go up to the point.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          209.78,
+          300,
+          36,
+          34
+         ],
+         [
+          "line",
+          227.8,
+          291.6,
+          227.8,
+          190.3,
+          "r"
+         ],
+         [
+          "ring",
+          211.78,
+          174.3,
+          32,
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "The big numbers go up by 10. There are 2 small spaces in each 10. 10 ÷ 2 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          40,
+          161.9,
+          56,
+          57
+         ],
+         [
+          "line",
+          99.8,
+          190.3,
+          483.6,
+          190.3,
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "10 ÷ 2 = 5. Each small space is 5 cm.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          40,
+          161.9,
+          56,
+          57
+         ],
+         [
+          "line",
+          99.8,
+          190.3,
+          483.6,
+          190.3,
+          "o"
+         ],
+         [
+          "t",
+          144.6,
+          168.6,
+          "5 cm",
+          "o",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Khalid says 40 cm. This line is at 40. Is the week 2 point on it?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          99.8,
+          175.9,
+          483.6,
+          175.9,
+          "o"
+         ],
+         [
+          "t",
+          138.2,
+          155.9,
+          "40",
+          "o",
+          24
+         ],
+         [
+          "ring",
+          211.78,
+          174.3,
+          32,
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "So go across from the week 2 point. Read the height. Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           209.78,
+           300,
+           36,
+           34
+          ],
+          [
+           "line",
+           227.8,
+           291.6,
+           227.8,
+           190.3,
+           "r"
+          ],
+          [
+           "line",
+           227.8,
+           190.3,
+           99.8,
+           190.3,
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "10jj7ae"
+    }
+   },
+   "g3": {
+    "say": "Go up from week 2 to the line, then across to the scale.",
+    "ask": "What height is the line at week 2?",
+    "right": "No. At week 2 it is 35 cm.",
+    "mistake": "Says Yes: reads the big line above the point, which is 40 cm."
+   },
+   "materials": "1 ruler"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"Look at the sunflower graph. Circle all that are true.\", svg=G(sunflower(w=600, h=320), 4.5),\n             work=mc([\"Week 1 to 2 it grows 20 cm.\", \"It is 60 cm at week 4.\", \"Week 4 to 5 it grows 10 cm.\", \"It grows least in week 5 to 6.\"]),\n             a=\"a), c) and d)\")",
+   "guide": "<div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;linegraph&quot;, &quot;job&quot;: &quot;grid&quot;, &quot;x1&quot;: 6, &quot;y1&quot;: 90, &quot;ys&quot;: 10, &quot;yn&quot;: 10, &quot;xt&quot;: &quot;week&quot;, &quot;yt&quot;: &quot;height (cm)&quot;, &quot;lines&quot;: [{&quot;v&quot;: [0, 15, 35, 60, 70, 80, 85], &quot;c&quot;: &quot;b&quot;}], &quot;steps&quot;: [[&quot;There are {4 sentences}. Check each one on the graph.&quot;], [&quot;a) Week 1 is 15. Week 2 is 35. 35 \\u2212 15 = |20 cm|. ~True~.&quot;, [&quot;jn&quot;, &quot;k&quot;, [[1, 15], [2, 35]], &quot;o&quot;], [&quot;pt&quot;, &quot;a&quot;, 1, 15, &quot;15&quot;, &quot;o&quot;, &quot;l&quot;], [&quot;pt&quot;, &quot;b&quot;, 2, 35, &quot;35&quot;, &quot;o&quot;, &quot;l&quot;]], [&quot;b) Go up from week 4. It is ~70~, not 60. ~False~.&quot;, [&quot;-&quot;, &quot;k&quot;, &quot;a&quot;, &quot;b&quot;], [&quot;go&quot;, &quot;u&quot;, 4, 0, 4, 70, &quot;g&quot;], [&quot;pt&quot;, &quot;c&quot;, 4, 70, &quot;70&quot;, &quot;g&quot;, &quot;l&quot;]], [&quot;c) 80 \\u2212 70 = ~10 cm~. ~True~. d) 85 \\u2212 80 = ~5~. It is the smallest growth. ~True~.&quot;, [&quot;-&quot;, &quot;u&quot;], [&quot;pt&quot;, &quot;c&quot;, 4, 70, &quot;70&quot;, &quot;g&quot;, &quot;u&quot;], [&quot;pt&quot;, &quot;e&quot;, 5, 80, &quot;80&quot;, &quot;g&quot;, &quot;u&quot;], [&quot;pt&quot;, &quot;f&quot;, 6, 85, &quot;85&quot;, &quot;g&quot;, &quot;u&quot;], [&quot;jn&quot;, &quot;k&quot;, [[4, 70], [5, 80], [6, 85]], &quot;g&quot;]], [&quot;Circle [a)], [c)] and [d)]. // We check each sentence on the graph. // Read it. *Check it* on the graph.&quot;]], &quot;eq&quot;: [&quot;True:&quot;, &quot;a), c), d)&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Sentence&quot;, &quot;cols&quot;: [&quot;The graph shows&quot;, &quot;True?&quot;], &quot;rows&quot;: [&quot;a) week 1 to 2&quot;, &quot;b) week 4&quot;, &quot;c) week 4 to 5&quot;, &quot;d) week 5 to 6&quot;], &quot;data&quot;: [[&quot;20 cm&quot;, &quot;?&quot;], [&quot;70 cm&quot;, &quot;?&quot;], [&quot;10 cm&quot;, &quot;?&quot;], [&quot;5 cm&quot;, &quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Sentence&quot;, &quot;The graph shows&quot;, &quot;True?&quot;], &quot;rows&quot;: [[&quot;a) week 1 to 2&quot;, &quot;20 cm&quot;, &quot;True@1&quot;], [&quot;b) week 4&quot;, &quot;70 cm&quot;, &quot;False@2&quot;], [&quot;c) week 4 to 5&quot;, &quot;10 cm&quot;, &quot;True@3&quot;], [&quot;d) week 5 to 6&quot;, &quot;5 cm&quot;, &quot;True@3&quot;]], &quot;say&quot;: [&quot;There are {4 sentences}. Check each one on the graph.&quot;, &quot;a) 35 \\u2212 15 = |20 cm|. ~True~.&quot;, &quot;b) At week 4 it is ~70 cm~, not 60. ~False~.&quot;, &quot;c) 80 \\u2212 70 = ~10 cm~. ~True~. d) ~5 cm~ is the smallest growth. ~True~.&quot;, &quot;Circle [a)], [c)] and [d)]. // We check each sentence on the graph. // Read it. *Check it* on the graph.&quot;], &quot;eq&quot;: [&quot;True:&quot;, &quot;a), c), d)&quot;], &quot;hl&quot;: [-1, 0, 1, [2, 3], [0, 2, 3]]}}]\" data-meta=\"{&quot;linegraph&quot;: {&quot;name&quot;: &quot;Line graph&quot;, &quot;why&quot;: &quot;Plot points of change over time and join them; read between points.&quot;, &quot;planned&quot;: true}}\"></div><h4>Introduce</h4><p>In this problem we check 4 sentences.</p><h4>Teaching point</h4><p>Week 1 to 2 is 15 to 35: 20 cm; week 4 is 70, not 60; week 4 to 5 is 70 to 80: 10 cm; week 5 to 6 is 80 to 85: 5 cm, the smallest.</p><h4>How to do it</h4><ol><li>Read 1 sentence.</li><li>Check it on the graph.</li><li>Circle every true one.</li></ol><h4>ELL access</h4><p>Students say: “I check each sentence / on the *graph*. | Week 4 is 70, not 60. / [a], [c] and [d] / are true.”</p><h4>Tier 2-3 access</h4><p>Fewer: check a) and b) only.</p><h4>Watch for</h4><p>Circling only 1. Response: “Circle all that are true.”</p><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;title&quot;: &quot;Sunflower height (cm)&quot;, &quot;cols&quot;: [&quot;0&quot;, &quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;5&quot;, &quot;6&quot;], &quot;rows&quot;: [&quot;height&quot;], &quot;data&quot;: [[0, 15, 35, 60, 70, 80, 85]]}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;wk 1&quot;, &quot;wk 2&quot;, &quot;wk 3&quot;, &quot;wk 4&quot;, &quot;wk 5&quot;, &quot;wk 6&quot;], &quot;vals&quot;: [15, 20, 25, 10, 10, 5], &quot;title&quot;: &quot;Growth each week (cm)&quot;, &quot;step&quot;: 5}]\"></div><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;title&quot;: &quot;Sunflower height (cm)&quot;, &quot;cols&quot;: [&quot;0&quot;, &quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;5&quot;, &quot;6&quot;], &quot;rows&quot;: [&quot;height&quot;], &quot;data&quot;: [[0, 15, 35, 60, 70, 80, 85]]}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;wk 1&quot;, &quot;wk 2&quot;, &quot;wk 3&quot;, &quot;wk 4&quot;, &quot;wk 5&quot;, &quot;wk 6&quot;], &quot;vals&quot;: [15, 20, 25, 10, 10, 5], &quot;title&quot;: &quot;Growth each week (cm)&quot;, &quot;step&quot;: 5}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Read each week with a ruler: 0, 15, 35, 60, 70, 80, 85.</li><li>Find the growth each week: 15, 20, 25, 10, 10, 5.</li><li>Check each sentence with these numbers.</li></ol><h5>Visual</h5><ol><li>Make a table of the readings.</li><li>The flattest part of the line is the smallest growth: week 5 to 6.</li></ol><h5>Teacher words</h5><p>“A steeper line means more growth in that week.”</p></details>",
+   "steps": {
+    "goal": "We decide: which sentences are true for the graph?",
+    "steps": [
+     "a) 35 − 15 = 20. True.",
+     "b) At week 4 it is 70 cm, not 60 cm. False.",
+     "c) 80 − 70 = 10. True.",
+     "d) 85 − 80 = 5. This is the smallest growth. True.",
+     "So circle a), c) and d)."
+    ],
+    "why": "When the line goes up more, the plant grows more.",
+    "say": [
+     "Read each point.",
+     "Subtract to find the growth.",
+     "Check each sentence."
+    ],
+    "answer": "a), c) and d) are true.",
+    "pic": {
+     "make": [
+      [
+       "Cut a paper strip for each week, as tall as its point.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          168.1,
+          198.1995,
+          18,
+          33.400499999999994,
+          "y"
+         ],
+         [
+          "fill",
+          245.39999999999998,
+          153.6655,
+          18,
+          77.93449999999999,
+          "y"
+         ],
+         [
+          "fill",
+          322.7,
+          97.99799999999999,
+          18,
+          133.602,
+          "y"
+         ],
+         [
+          "fill",
+          400.0,
+          75.731,
+          18,
+          155.869,
+          "y"
+         ],
+         [
+          "fill",
+          477.3,
+          53.46399999999997,
+          18,
+          178.13600000000002,
+          "y"
+         ],
+         [
+          "fill",
+          554.5999999999999,
+          42.33049999999997,
+          18,
+          189.26950000000002,
+          "y"
+         ]
+        ]
+       }
+      ],
+      [
+       "Stand the strips in a line. How much taller is each strip than the one before?",
+       {
+        "k": "chart",
+        "as": "bar",
+        "cats": [
+         "0",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5",
+         "6"
+        ],
+        "vals": [
+         0,
+         15,
+         35,
+         60,
+         70,
+         80,
+         85
+        ],
+        "max": 90,
+        "step": 10,
+        "xl": "week",
+        "yl": "cm"
+       }
+      ],
+      [
+       "a) Look at the extra piece from strip 1 to strip 2. Is it 20 cm?",
+       {
+        "k": "chart",
+        "as": "bar",
+        "cats": [
+         "0",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5",
+         "6"
+        ],
+        "vals": [
+         0,
+         15,
+         35,
+         60,
+         70,
+         80,
+         85
+        ],
+        "max": 90,
+        "step": 10,
+        "xl": "week",
+        "yl": "cm",
+        "hl": [
+         1,
+         2
+        ]
+       }
+      ],
+      [
+       "c) and d) Look at strips 3, 4, 5 and 6. Is the extra piece on strip 5 equal to 10 cm? Which extra piece is the smallest?",
+       {
+        "k": "chart",
+        "as": "bar",
+        "cats": [
+         "0",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5",
+         "6"
+        ],
+        "vals": [
+         0,
+         15,
+         35,
+         60,
+         70,
+         80,
+         85
+        ],
+        "max": 90,
+        "step": 10,
+        "xl": "week",
+        "yl": "cm",
+        "hl": [
+         3,
+         4,
+         5,
+         6
+        ]
+       }
+      ],
+      [
+       "b) Hold a thread at 60. Is the week 4 strip as tall as the thread?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          400.0,
+          75.731,
+          18,
+          155.869,
+          "y"
+         ],
+         [
+          "line",
+          99.8,
+          98.0,
+          573.6,
+          98.0,
+          "r"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the sunflower graph. Each small space on the scale is 5 cm.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          38,
+          195.333,
+          58,
+          50.266999999999996
+         ]
+        ]
+       }
+      ],
+      [
+       "Read the height at each point. Write it in the table.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 170
+        },
+        {
+         "k": "tab",
+         "head": [
+          "Week",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+         ],
+         "rows": [
+          [
+           "cm",
+           "0",
+           "?",
+           "?",
+           "?",
+           "?",
+           "?",
+           "?"
+          ]
+         ],
+         "first": true
+        }
+       ]
+      ],
+      [
+       "Now the table shows the height for every week.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 170
+        },
+        {
+         "k": "tab",
+         "head": [
+          "Week",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+         ],
+         "rows": [
+          [
+           "cm",
+           "0",
+           "15",
+           "35",
+           "60",
+           "70",
+           "80",
+           "85"
+          ]
+         ],
+         "first": true
+        }
+       ]
+      ],
+      [
+       "How much does it grow each week? Subtract: 15 − 0 = ?, 35 − 15 = ?, and so on.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 150
+        },
+        {
+         "k": "tab",
+         "head": [
+          "Week",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+         ],
+         "rows": [
+          [
+           "cm",
+           "0",
+           "15",
+           "35",
+           "60",
+           "70",
+           "80",
+           "85"
+          ]
+         ],
+         "first": true,
+         "top": [
+          [
+           1,
+           2,
+           "?"
+          ],
+          [
+           2,
+           3,
+           "?"
+          ],
+          [
+           3,
+           4,
+           "?"
+          ],
+          [
+           4,
+           5,
+           "?"
+          ],
+          [
+           5,
+           6,
+           "?"
+          ],
+          [
+           6,
+           7,
+           "?"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now we see the growth each week. Check a), c) and d) with it.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 150
+        },
+        {
+         "k": "tab",
+         "head": [
+          "Week",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+         ],
+         "rows": [
+          [
+           "cm",
+           "0",
+           "15",
+           "35",
+           "60",
+           "70",
+           "80",
+           "85"
+          ]
+         ],
+         "first": true,
+         "top": [
+          [
+           1,
+           2,
+           "+ 15"
+          ],
+          [
+           2,
+           3,
+           "+ 20"
+          ],
+          [
+           3,
+           4,
+           "+ 25"
+          ],
+          [
+           4,
+           5,
+           "+ 10"
+          ],
+          [
+           5,
+           6,
+           "+ 10"
+          ],
+          [
+           6,
+           7,
+           "+ 5"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "b) says 60 cm at week 4. Check week 4 in the table.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           393.0,
+           59.73,
+           32,
+           32
+          ],
+          [
+           "ring",
+           391.0,
+           240,
+           36,
+           34
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "tab",
+         "head": [
+          "Week",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+         ],
+         "rows": [
+          [
+           "cm",
+           "0",
+           "15",
+           "35",
+           "60",
+           "70",
+           "80",
+           "85"
+          ]
+         ],
+         "first": true,
+         "hc": [
+          5
+         ]
+        }
+       ]
+      ],
+      [
+       "So check each sentence. Circle all that are true.",
+       {
+        "k": "cards",
+        "items": [
+         "a) Week 1 to 2 it grows 20 cm.",
+         "b) It is 60 cm at week 4.",
+         "c) Week 4 to 5 it grows 10 cm.",
+         "d) It grows least in week 5 to 6."
+        ],
+        "w": 1
+       }
+      ]
+     ],
+     "fp": "1wyk3e4"
+    }
+   },
+   "g3": {
+    "say": "Check each sentence on the graph.",
+    "ask": "Which sentences are true?",
+    "right": "a), c) and d)",
+    "mistake": "Circles b): reads week 3 (60 cm), not week 4 (70 cm)."
+   }
+  }
+ ]
+}

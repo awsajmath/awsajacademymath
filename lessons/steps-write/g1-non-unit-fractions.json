@@ -30,7 +30,8 @@
    "Four fifths is shaded."
   ],
   "answer": "The fraction is 4/5 (four fifths).",
-  "note": "The answer key is empty; the answer 4/5 is from the guide."
+  "note": "The answer key is empty; the answer 4/5 is from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26], ["t", 256, 49, "5", "k", 26]]}, [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26], ["t", 256, 49, "5", "k", 26]]}, {"k": "gk", "p": [["eq", "?/5", 60]]}], [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26]]}, {"k": "gk", "p": [["eq", "?/5", 60]]}], [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26]]}, {"k": "gk", "p": [["eq", "4/5", 60]]}], [{"k": "own"}, {"k": "gk", "p": [["eq", "{b:4/5}", 60]]}, {"k": "gk", "p": [["t", "four fifths", "b", 28]]}]]
  },
  "exit-1": {
   "goal": "We find: the non-unit fraction.",
@@ -49,7 +50,22 @@
    "I circle 2/3."
   ],
   "answer": "The non-unit fraction is 2/3 (two thirds).",
-  "note": "The card text does not list the choices; 1/3, 2/3 and 1/2 are taken from the guide."
+  "note": "The card text does not list the choices; 1/3, 2/3 and 1/2 are taken from the guide.",
+  "pic": {
+   "fp": "1u8ay6c",
+   "make": [
+    ["Build 1/3 with a paper strip.", {"k": "frac", "items": [[1, 3, "1/3"]]}],
+    ["Build 2/3 and 1/2 under it.", {"k": "frac", "items": [[1, 3, "1/3"], [2, 3, "2/3"], [1, 2, "1/2"]]}],
+    ["Count the colored parts in each strip. Which has more than 1?", "="]
+   ],
+   "see": [
+    ["Look at the 3 fractions. Say each one.", {"k": "own"}],
+    ["Find the top number of each fraction.", {"k": "own", "marks": [["path", "M20 16H52V50H20Z", "r"], ["path", "M102 16H134V50H102Z", "r"], ["path", "M184 16H216V50H184Z", "r"]]}],
+    ["The top number tells how many parts we color.", [{"k": "own", "marks": [["path", "M20 16H52V50H20Z", "r"], ["path", "M102 16H134V50H102Z", "r"], ["path", "M184 16H216V50H184Z", "r"]], "h": 130}, {"k": "frac", "items": [[1, 3, "1/3"], [2, 3, "2/3"], [1, 2, "1/2"]]}]],
+    ["A unit fraction has 1 on top. A non-unit fraction has more than 1.", [{"k": "own", "marks": [["path", "M20 16H52V50H20Z", "r"], ["path", "M102 16H134V50H102Z", "r"], ["path", "M184 16H216V50H184Z", "r"]], "h": 130}, {"k": "cards", "items": [["1/4", "unit"], ["3/4", "non-unit"]]}]],
+    ["So circle the non-unit fraction.", {"k": "own"}]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: the shaded fraction of the triangle.",
@@ -100,7 +116,23 @@
    "Two thirds is not.",
    "B is a non-unit fraction."
   ],
-  "answer": "B (2/3) is the non-unit fraction, and A (1/3) is a unit fraction."
+  "answer": "B (2/3) is the non-unit fraction, and A (1/3) is a unit fraction.",
+  "pic": {
+   "fp": "5vcnag",
+   "make": [
+    ["Fold 2 paper strips into 3 equal parts.", {"k": "frac", "items": [[0, 3, "A"], [0, 3, "B"]]}],
+    ["Color 1 part of A. Color 2 parts of B.", {"k": "frac", "items": [[1, 3, "A"], [2, 3, "B"]]}],
+    ["A unit fraction has 1 part colored. Which strip has more than 1?", "="]
+   ],
+   "see": [
+    ["Look at A and B. How many equal parts in each?", {"k": "own"}],
+    ["3 equal parts in each. 3 goes on the bottom.", {"k": "own", "marks": [["t", 35, 106, "?/3", "b", 26], ["t", 425, 106, "?/3", "b", 26]], "crop": [0, 0, 474, 132]}],
+    ["Now count the shaded parts in A. Then in B.", {"k": "own", "marks": [["path", "M8 4H75V84H8Z", "r"], ["path", "M266 4H399V84H266Z", "r"], ["t", 35, 106, "?/3", "b", 26], ["t", 425, 106, "?/3", "b", 26]], "crop": [0, 0, 474, 132]}],
+    ["A has 1 shaded part. B has 2 shaded parts.", {"k": "own", "marks": [["path", "M8 4H75V84H8Z", "r"], ["path", "M266 4H399V84H266Z", "r"], ["t", 35, 106, "1/3", "b", 26], ["t", 425, 106, "2/3", "b", 26]], "crop": [0, 0, 474, 132]}],
+    ["A unit fraction has 1 on top. A non-unit fraction has more than 1.", {"k": "own", "marks": [["t", 35, 106, "1/3", "b", 26], ["t", 425, 106, "2/3", "b", 26]], "crop": [0, 0, 474, 132]}],
+    ["So circle the non-unit fraction: A or B.", {"k": "own"}]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: how many equal parts.",
@@ -160,7 +192,22 @@
    "2 are circled.",
    "Two thirds is circled."
   ],
-  "answer": "3 equal parts, 2 circled: 2/3 is circled."
+  "answer": "3 equal parts, 2 circled: 2/3 is circled.",
+  "pic": {
+   "fp": "1yktoh6",
+   "make": [
+    ["Fold a paper strip into 3 equal parts: 1 part for each ball.", [{"k": "own", "h": 120}, {"k": "frac", "items": [[0, 3]]}]],
+    ["Color 1 part for each ball with a ring.", [{"k": "own", "h": 120}, {"k": "frac", "items": [[2, 3]]}]],
+    ["Colored parts go on top. All the parts go on the bottom. What fraction?", [{"k": "own", "h": 120}, {"k": "frac", "items": [[2, 3, "?/?"]]}]]
+   ],
+   "see": [
+    ["Look at the balls. How many in all?", {"k": "own"}],
+    ["3 balls in all. 3 goes on the bottom.", [{"k": "own"}, {"k": "eq", "rows": ["?/3"]}]],
+    ["Now count the balls with a ring.", [{"k": "own", "marks": [["path", "M23 76H51", "r"], ["path", "M95 76H123", "r"]], "crop": [0, 0, 218, 84]}, {"k": "eq", "rows": ["?/3"]}]],
+    ["So write the top number: how many have a ring?", [{"k": "own"}, {"k": "eq", "rows": ["?/3"]}]]
+   ]
+  },
+  "fill": ["2"]
  },
  "wedo-1": {
   "goal": "We find: the shaded fraction.",
@@ -195,7 +242,24 @@
    "C is three fifths.",
    "B is one fourth."
   ],
-  "answer": "A (2/4) and C (3/5) are non-unit fractions; B is 1/4."
+  "answer": "A (2/4) and C (3/5) are non-unit fractions; B is 1/4.",
+  "pic": {
+   "fp": "1ionor1",
+   "make": [
+    ["Build A with a paper strip: 2 fourths.", {"k": "frac", "items": [[2, 4, "A"]]}],
+    ["Build B: 1 fourth.", {"k": "frac", "items": [[2, 4, "A"], [1, 4, "B"]]}],
+    ["Build C: 3 fifths.", {"k": "frac", "items": [[2, 4, "A"], [1, 4, "B"], [3, 5, "C"]]}],
+    ["Look at A, B and C. Which have more than 1 part colored?", {"k": "frac", "items": [[2, 4, "A"], [1, 4, "B"], [3, 5, "C"]]}]
+   ],
+   "see": [
+    ["Look at A, B and C. Each has equal parts.", {"k": "own"}],
+    ["Count the shaded parts in A. Then count all the parts.", {"k": "own", "marks": [["path", "M1 -2H117V150H1Z", "r"], ["t", 134, 100, "?/?", "b", 28]], "crop": [0, -6, 494, 166]}],
+    ["A is 2 fourths. Now count the shaded parts and all the parts in B.", {"k": "own", "marks": [["path", "M153 -2H269V150H153Z", "r"], ["t", 134, 100, "2/4", "b", 28], ["t", 286, 100, "?/?", "b", 28]], "crop": [0, -6, 494, 166]}],
+    ["B is 1 fourth. Now count the shaded parts and all the parts in C.", {"k": "own", "marks": [["path", "M305 32H489V156H305Z", "r"], ["t", 134, 100, "2/4", "b", 28], ["t", 286, 100, "1/4", "b", 28], ["t", 452, 136, "?/?", "b", 28]], "crop": [0, -6, 494, 166]}],
+    ["C is 3 fifths. A non-unit fraction has more than 1 on top.", {"k": "own", "marks": [["t", 134, 100, "2/4", "b", 28], ["t", 286, 100, "1/4", "b", 28], ["t", 452, 136, "3/5", "b", 28]], "crop": [0, -6, 494, 166]}],
+    ["So circle the non-unit fractions.", {"k": "own", "marks": [["t", 134, 100, "2/4", "b", 28], ["t", 286, 100, "1/4", "b", 28], ["t", 452, 136, "3/5", "b", 28]], "crop": [0, -6, 494, 166]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: how to shade 3/4 of the square.",
@@ -282,7 +346,8 @@
    "greater than 1."
   ],
   "answer": "The non-unit fractions are 3/4, 2/3 and 4/5.",
-  "note": "The card text does not list the fraction cards; 1/2 and 1/5 as the unit fractions are taken from the guide's watch-for line."
+  "note": "The card text does not list the fraction cards; 1/2 and 1/5 as the unit fractions are taken from the guide's watch-for line.",
+  "keep": [{"k": "gk", "p": [["opt", ["1/2", "3/4", "2/3", "1/5", "4/5"], {}]]}, {"k": "gk", "p": [["opt", ["1/2", ["3/4", "now"], "2/3", "1/5", "4/5"], {}], ["fr", [[3, 4, "3/4", "o"]]]]}, {"k": "gk", "p": [["opt", ["1/2", "3/4", ["2/3", "now"], "1/5", "4/5"], {}], ["fr", [[2, 3, "2/3", "o"]]]]}, {"k": "gk", "p": [["opt", ["1/2", "3/4", "2/3", "1/5", ["4/5", "now"]], {}], ["fr", [[4, 5, "4/5", "o"]]]]}, {"k": "gk", "p": [["opt", [["1/2", "now"], "3/4", "2/3", ["1/5", "now"], "4/5"], {}], ["fr", [[1, 2, "1/2", "o"], [1, 5, "1/5", "g"]]]]}, {"k": "gk", "p": [["opt", [["1/2", "dim"], ["3/4", "now"], ["2/3", "now"], ["1/5", "dim"], ["4/5", "now"]], {}], ["fr", [[3, 4, "3/4"], [2, 3, "2/3"], [4, 5, "4/5"]]]]}]
  },
  "youdo-4": {
   "goal": "We find: the circled fraction.",
@@ -299,7 +364,22 @@
    "3 are circled.",
    "Three fourths is circled."
   ],
-  "answer": "3/4 (three fourths) is circled."
+  "answer": "3/4 (three fourths) is circled.",
+  "pic": {
+   "fp": "1yktoh6",
+   "make": [
+    ["Fold a paper strip into 4 equal parts: 1 part for each apple.", [{"k": "own", "h": 120}, {"k": "frac", "items": [[0, 4]]}]],
+    ["Color 1 part for each apple with a ring.", [{"k": "own", "h": 120}, {"k": "frac", "items": [[3, 4]]}]],
+    ["Colored parts go on top. All the parts go on the bottom. What fraction?", [{"k": "own", "h": 120}, {"k": "frac", "items": [[3, 4, "?/?"]]}]]
+   ],
+   "see": [
+    ["Look at the apples. How many in all?", {"k": "own"}],
+    ["4 apples in all. 4 goes on the bottom.", [{"k": "own"}, {"k": "eq", "rows": ["?/4"]}]],
+    ["Now count the apples with a ring.", [{"k": "own", "marks": [["path", "M21 72H49", "r"], ["path", "M83 72H111", "r"], ["path", "M145 72H173", "r"]], "crop": [0, 0, 256, 80]}, {"k": "eq", "rows": ["?/4"]}]],
+    ["So write the top number: how many have a ring?", [{"k": "own"}, {"k": "eq", "rows": ["?/4"]}]]
+   ]
+  },
+  "fill": ["3"]
  },
  "youdo-5": {
   "goal": "We find: how to shade 2/5 of the bar.",
@@ -334,7 +414,8 @@
    "3 of 3 equal parts.",
    "I circle False."
   ],
-  "answer": "False: 3/3 is a fraction, 3 of 3 equal parts, the whole."
+  "answer": "False: 3/3 is a fraction, 3 of 3 equal parts, the whole.",
+  "keep": [0, {"k": "gk", "p": [["pie", [[3, 3]]], ["eq", "{r:3} of {r:3} parts", 38]]}, {"k": "gk", "p": [["fr", [[3, 3, "3/3"]]], ["t", "the whole", "k", 26]]}, 2, {"k": "gk", "p": [["pie", [[3, 3, "3/3"]]], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-7": {
   "goal": "We find: the shape that shows 2/4.",
@@ -384,5 +465,69 @@
    "15 dh."
   ],
   "answer": "15 dh"
+ },
+ "warm-2": {
+  "goal": "We find: the order of 45, 54 and 40, smallest first.",
+  "steps": [
+   "54 has 5 tens. It is the biggest.",
+   "45 and 40 have 4 tens. Look at the ones.",
+   "0 ones is less than 5 ones. 40 is less than 45.",
+   "So the order is 40, 45, 54."
+  ],
+  "why": "We look at the tens first, then at the ones.",
+  "say": [
+   "54 has the most tens.",
+   "40 is less than 45.",
+   "40, 45, 54."
+  ],
+  "answer": "40, 45, 54.",
+  "pic": {
+   "fp": "z3wn2o",
+   "see": [
+    ["Read the 3 numbers: 45, 54, 40.", {"k": "own"}],
+    ["Look at the tens. Which number has the most tens?", [{"k": "own", "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 5, 4, {"lab": "54"}], ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 40}]]}]],
+    ["54 has 5 tens. The other 2 have 4 tens.", [{"k": "own", "marks": [["path", "M103 5H181V63H103Z", "r"]], "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 5, 4, {"lab": "54"}], ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 40}]]}]],
+    ["Now look at the ones in 45 and 40. Which has fewer ones?", [{"k": "own", "marks": [["path", "M5 5H83V63H5Z", "r"], ["path", "M201 5H279V63H201Z", "r"]], "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 60}]]}]],
+    ["So write the 3 numbers in order. Smallest first.", [{"k": "own", "h": 90}, {"k": "eq", "rows": ["_ , _ , _"]}]]
+   ]
+  },
+  "box": ["40", "45", "54"]
+ },
+ "youdo-8": {
+  "goal": "We find: the non-unit fractions.",
+  "steps": [
+   "A non-unit fraction has more than 1 part shaded.",
+   "A: 1 of 3 parts shaded, 1/3. Unit.",
+   "B: 3 of 4 parts shaded, 3/4. Non-unit.",
+   "C: 2 of 5 parts shaded, 2/5. Non-unit.",
+   "So circle B (3/4) and C (2/5). Do not circle A (1/3)."
+  ],
+  "why": "B and C each have more than 1 part shaded; A has only 1.",
+  "say": [
+   "Non-unit: more than 1 shaded.",
+   "A is one third.",
+   "B is three fourths.",
+   "C is two fifths."
+  ],
+  "answer": "B (3/4) and C (2/5) are non-unit fractions; A is 1/3.",
+  "pic": {"fp": "1ionor1", "make": [["Build A with a paper strip: 1 third.", {"k": "frac", "items": [[1, 3, "A"]]}], ["Build B: 3 fourths.", {"k": "frac", "items": [[1, 3, "A"], [3, 4, "B"]]}], ["Build C: 2 fifths.", {"k": "frac", "items": [[1, 3, "A"], [3, 4, "B"], [2, 5, "C"]]}], ["Look at A, B and C. Which have more than 1 part colored?", {"k": "frac", "items": [[1, 3, "A"], [3, 4, "B"], [2, 5, "C"]]}]], "see": [["Look at A, B and C. Each has equal parts.", {"k": "own"}], ["Count the shaded parts in A. Then count all the parts.", {"k": "own", "marks": [["path", "M1 -2H117V150H1Z", "r"], ["t", 134, 100, "?/?", "b", 28]], "crop": [0, -6, 494, 166]}], ["A is 1 third. Now count the shaded parts and all the parts in B.", {"k": "own", "marks": [["path", "M153 -2H269V150H153Z", "r"], ["t", 134, 100, "1/3", "b", 28], ["t", 286, 100, "?/?", "b", 28]], "crop": [0, -6, 494, 166]}], ["B is 3 fourths. Now count the shaded parts and all the parts in C.", {"k": "own", "marks": [["path", "M305 32H489V156H305Z", "r"], ["t", 134, 100, "1/3", "b", 28], ["t", 286, 100, "3/4", "b", 28], ["t", 452, 136, "?/?", "b", 28]], "crop": [0, -6, 494, 166]}], ["C is 2 fifths. A non-unit fraction has more than 1 on top.", {"k": "own", "marks": [["t", 134, 100, "1/3", "b", 28], ["t", 286, 100, "3/4", "b", 28], ["t", 452, 136, "2/5", "b", 28]], "crop": [0, -6, 494, 166]}], ["So circle the non-unit fractions.", {"k": "own", "marks": [["t", 134, 100, "1/3", "b", 28], ["t", 286, 100, "3/4", "b", 28], ["t", 452, 136, "2/5", "b", 28]], "crop": [0, -6, 494, 166]}]], "first": true, "write": [{"k": "own"}, {"k": "own", "marks": [["path", "M1 -2H117V150H1Z", "r"], ["t", 134, 100, "1/3", "b", 28]], "crop": [0, -6, 494, 166]}, {"k": "own", "marks": [["path", "M153 -2H269V150H153Z", "r"], ["t", 134, 100, "1/3", "b", 28], ["t", 286, 100, "3/4", "b", 28]], "crop": [0, -6, 494, 166]}, {"k": "own", "marks": [["path", "M305 32H489V156H305Z", "r"], ["t", 134, 100, "1/3", "b", 28], ["t", 286, 100, "3/4", "b", 28], ["t", 452, 136, "2/5", "b", 28]], "crop": [0, -6, 494, 166]}, {"k": "own", "marks": [["path", "M153 -2H269V150H153Z", "b"], ["path", "M305 32H489V156H305Z", "b"], ["t", 134, 100, "1/3", "b", 28], ["t", 286, 100, "3/4", "b", 28], ["t", 452, 136, "2/5", "b", 28]], "crop": [0, -6, 494, 166]}]},
+  "ask": "Circle the non-unit fractions. {A|*B|*C}"
+ },
+ "youdo-9": {
+  "goal": "We find: how to shade 2/3 of the rectangle.",
+  "steps": [
+   "The bottom number 3 is the equal parts.",
+   "Count the equal parts of the rectangle: 3.",
+   "The top number 2 is how many to shade.",
+   "Shade 2 parts: 1, 2.",
+   "So 2 of the 3 equal parts are shaded: 2/3."
+  ],
+  "why": "2/3 means 2 of 3 equal parts, so 2 parts are shaded and 1 is not.",
+  "say": [
+   "The bottom 3 is the equal parts.",
+   "The top 2 is to shade.",
+   "Two thirds is shaded."
+  ],
+  "answer": "Any 2 of the 3 equal parts are shaded."
  }
 }

@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
+   "say": "The triangle is half of a rectangle. Double the area first.",
    "ask": "What is the height?",
    "look_for": {
-    "right": "The rectangle is 24 square cm",
-    "mistake": "Guesses without looking at the picture."
+    "right": "The rectangle is 42 square cm. 7 × 6 = 42, so the height is 6 cm.",
+    "mistake": "Writes 3 cm: does 21 ÷ 7 and forgets to double the area."
    }
   },
   {

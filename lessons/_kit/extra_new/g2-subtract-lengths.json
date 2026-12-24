@@ -1,0 +1,665 @@
+{
+ "id": "G2_Subtract_lengths",
+ "module": "g2_subtract_lengths",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Subtract in columns. The lengths are in cm.\", svg=colc(\"94\", \"38\", \"−\", n=2), work=fr(\"94 cm − 38 cm = {B} cm\"), a=\"56 cm\", notes=\"Partners: A says “enough or not enough?”, B writes. 4 − 8? Exchange: 14 − 8 = 6. 8 − 3 = 5. 56 cm.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 94, &quot;b&quot;: 38, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem we subtract 2 lengths in columns.</p><h4>Teaching point</h4><p>Line up ones and tens. 4 − 8: exchange. 14 − 8 = 6. 8 − 3 = 5. 56 cm.</p><h4>How to do it</h4><ol><li>Line up ones and tens.</li><li>Ones: 4 − 8? Exchange 1 ten: 14 − 8 = 6.</li><li>Tens: 8 − 3 = 5.</li><li>94 cm − 38 cm = 56 cm.</li></ol><h4>ELL access</h4><p>Students say: “4 − 8: not enough. / I *exchange* 1 ten / for 10 ones. | 14 − 8 = [6]. / 8 − 3 = [5]. / 94 − 38 = [56] cm.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 14 − 8 = 6. Then 94 − 38, the ones first.</p><h4>Watch for</h4><p>Writing 64 (8 − 4). Response: “Always top take away bottom.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 94, &quot;b&quot;: 38, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 94: 9 rods and 4 cubes.</li><li>Exchange 1 rod for 10 cubes.</li><li>Take away 3 rods and 8 cubes.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 94, &quot;b&quot;: 38, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;-&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 9 sticks and 4 dots.</li><li>Break 1 stick into 10 dots.</li><li>Cross out 3 sticks and 8 dots.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 4}]\"></div><h5>Teacher words</h5><p>“4 − 8? Not enough. Exchange 1 ten.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 94, &quot;b&quot;: 38, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 94, &quot;parts&quot;: [38, &quot;?&quot;], &quot;answer&quot;: 56}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [50, 56, 64, 94, 100], &quot;jumps&quot;: [[94, 64, &quot;\\u221230&quot;], [64, 56, &quot;\\u22128&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 94 cm \\u2212 38 cm with your number cards.&quot;, &quot;choices&quot;: [55, 56, 57], &quot;answer&quot;: 56, &quot;correct_when&quot;: &quot;Shows 56 cm (the number cards): 56 cm&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 94, &quot;parts&quot;: [38, &quot;?&quot;], &quot;answer&quot;: 56}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 94 cm − 38 cm = ? cm",
+    "steps": [
+     "Draw a bar. The whole is 94 cm. One part is 38 cm.",
+     "Write the numbers in columns, ones under ones.",
+     "Ones: 4 − 8? Not enough. Exchange 1 ten for 10 ones.",
+     "Ones: 14 − 8 = 6.",
+     "Tens: 8 − 3 = 5.",
+     "So 94 cm − 38 cm = 56 cm."
+    ],
+    "why": "Exchanging 1 ten for 10 ones does not change the number.",
+    "say": [
+     "Exchange 1 ten.",
+     "14 − 8 = 6.",
+     "8 − 3 = 5.",
+     "It is 56 cm."
+    ],
+    "answer": "94 cm − 38 cm = 56 cm.",
+    "ask": "Subtract in columns. The lengths are in cm. // 94 cm − 38 cm = [56] cm",
+    "pic": {
+     "fp": "1ab0pj5",
+     "first": true,
+     "make": [
+      [
+       "Cut a paper strip 94 cm long.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            94,
+            "94 cm",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Measure 38 cm. Cut it off.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            56,
+            "",
+            "o"
+           ],
+           [
+            38,
+            "38 cm",
+            "o",
+            "x"
+           ]
+          ],
+          "top": "94 cm"
+         }
+        ]
+       }
+      ],
+      [
+       "Measure the strip that is left. How long is it?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            56,
+            "?",
+            "y"
+           ],
+           [
+            38,
+            "38 cm",
+            "o",
+            "x"
+           ]
+          ],
+          "top": "94 cm"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the columns. The tens are together. The ones are together.",
+       {
+        "k": "own",
+        "h": 330
+       }
+      ],
+      [
+       "Draw a bar. The whole is 94 cm. One part is 38 cm. Find the other part.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            38,
+            "38 cm",
+            "b"
+           ],
+           [
+            56,
+            "?",
+            "w",
+            "d"
+           ]
+          ],
+          "top": "94 cm"
+         }
+        ]
+       }
+      ],
+      [
+       "Start with the ones: 4 − 8. Are there enough ones?",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "94",
+         "38"
+        ],
+        "heads": true,
+        "hi": [
+         0
+        ],
+        "ans": "?"
+       }
+      ],
+      [
+       "Not enough. Exchange 1 ten for 10 ones. Now there are 8 tens and 14 ones.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "94",
+         "38"
+        ],
+        "heads": true,
+        "hi": [
+         0,
+         1
+        ],
+        "ex": {
+         "0": "14",
+         "1": "8"
+        },
+        "ans": "?"
+       }
+      ],
+      [
+       "So take away the ones, then the tens. Write what is left in cm.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "94",
+         "38"
+        ],
+        "heads": true,
+        "ex": {
+         "0": "14",
+         "1": "8"
+        },
+        "ans": "?"
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           38,
+           "38 cm",
+           "b"
+          ],
+          [
+           56,
+           "?",
+           "w",
+           "d"
+          ]
+         ],
+         "top": "94 cm"
+        }
+       ]
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "94",
+        "38"
+       ],
+       "heads": true,
+       "ans": "?"
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "94",
+        "38"
+       ],
+       "heads": true,
+       "hi": [
+        0
+       ],
+       "ex": {
+        "0": "14",
+        "1": "8"
+       },
+       "ans": "?"
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "94",
+        "38"
+       ],
+       "heads": true,
+       "hi": [
+        0
+       ],
+       "ex": {
+        "0": "14",
+        "1": "8"
+       },
+       "ans": "_6"
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "94",
+        "38"
+       ],
+       "heads": true,
+       "hi": [
+        1
+       ],
+       "ex": {
+        "0": "14",
+        "1": "8"
+       },
+       "ans": "56"
+      },
+      [
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "94",
+         "38"
+        ],
+        "heads": true,
+        "ex": {
+         "0": "14",
+         "1": "8"
+        },
+        "ans": "56"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "94 cm − 38 cm = 56 cm"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "4 − 8 is not enough, so exchange a ten.",
+    "ask": "What is 94 cm − 38 cm?",
+    "right": "56 cm",
+    "mistake": "Writing 64: doing 8 − 4."
+   },
+   "materials": "9 base 10 rods, 14 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Circle True or False for each one.\", work=tf_rows(\"7 cm − 40 mm = 3 mm\", \"1 m − 60 cm = 40 cm\"), a=\"False (40 mm = 4 cm, so 3 cm). True (100 − 60 = 40).\", notes=\"ASK: “Same units?” Row 1: convert 40 mm to 4 cm: 3 cm, not 3 mm. False. Row 2: 1 m = 100 cm. 100 − 60 = 40. True.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1]}]\"></div><h4>Introduce</h4><p>In this problem we check if each sentence is true.</p><h4>Teaching point</h4><p>Row 1 is false: 3 cm, not 3 mm. Row 2 is true: 100 − 60 = 40.</p><h4>How to do it</h4><ol><li>Row 1: 40 mm = 4 cm. 7 cm − 4 cm = 3 cm, not 3 mm. False.</li><li>Row 2: 1 m = 100 cm.</li><li>100 cm − 60 cm = 40 cm. So row 1 is false and row 2 is true.</li></ol><h4>ELL access</h4><p>Students say: “*Convert* first. / 40 mm is 4 cm. / 1 m is 100 cm. | 7 − 4 = 3 cm, / not 3 mm: [false]. / 100 − 60 = 40: [true].” Teach: True = right. False = not right.</p><h4>Tier 2-3 access</h4><p>Fewer: do the first row only. Give the fact: 40 mm = 4 cm.</p><h4>Watch for</h4><p>Calling row 1 true. Response: “Is the unit right? Convert first.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;cm-mm&quot;, &quot;rows&quot;: [1, 4]}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a 7 cm strip on a ruler.</li><li>Cut off 40 mm.</li><li>Cut 60 cm off a 1 m string.</li><li>Measure each piece that is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;start&quot;: 0, &quot;end&quot;: 7, &quot;mm&quot;: true, &quot;length&quot;: 10}]\"></div><h5>Visual</h5><ol><li>Draw a 7 cm bar and a 1 m bar.</li><li>Cross out 40 mm on the 7 cm bar.</li><li>Cross out 60 cm on the 1 m bar.</li><li>Compare what is left with each sentence.</li></ol><h5>Teacher words</h5><p>“Same unit? Then check the answer and its unit.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 1, &quot;label&quot;: &quot;m&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 100, &quot;label&quot;: &quot;cm&quot;}, &quot;pairs&quot;: [[1, 100]]}, {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 0, &quot;end&quot;: 7}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False (40 mm = 4 cm, so 3 cm). True (100 \\u2212 60 = 40).&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is each row true or false?",
+    "steps": [
+     "Row 1: change 40 mm to cm. 40 mm = 4 cm.",
+     "7 cm − 4 cm = 3 cm. The card has 3 mm.",
+     "Row 2: 1 m = 100 cm. Take away 60 cm.",
+     "100 cm − 60 cm = 40 cm. The card is the same.",
+     "So circle False, then True. Row 1 is 3 cm, not 3 mm."
+    ],
+    "why": "We change to the same unit first, and we check the unit in the answer.",
+    "say": [
+     "40 mm is 4 cm.",
+     "3 cm is not 3 mm."
+    ],
+    "answer": "Row 1 is false. Row 2 is true.",
+    "ask": "Circle True or False for each one. // 7 cm − 40 mm = 3 mm {True|*False} // 1 m − 60 cm = 40 cm {*True|False}",
+    "pic": {
+     "fp": "612yuj",
+     "first": true,
+     "make": [
+      [
+       "Put a 7 cm strip on a ruler.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "o": [
+            0,
+            7,
+            "7 cm"
+           ],
+           "mm": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Cut off 40 mm. That is 4 long parts of the ruler. How much is left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "o": [
+            [
+             0,
+             3,
+             "?"
+            ],
+            [
+             3,
+             7,
+             "40 mm"
+            ]
+           ],
+           "mm": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take a string of 1 m. It is 100 cm long. Cut off 60 cm. How much is left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            40,
+            "?",
+            "y"
+           ],
+           [
+            60,
+            "60 cm",
+            "b",
+            "x"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Row 1: draw a 7 cm bar. We take away 40 mm. How many cm is that?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             3,
+             "",
+             "y"
+            ],
+            [
+             4,
+             "40 mm",
+             "o",
+             "x"
+            ]
+           ],
+           "top": "7 cm"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "40 mm = ? cm"
+         ]
+        }
+       ]
+      ],
+      [
+       "40 mm is 4 cm. Look at what is left. Is it 3 mm or 3 cm?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             3,
+             "?",
+             "y"
+            ],
+            [
+             4,
+             "40 mm = 4 cm",
+             "o",
+             "x"
+            ]
+           ],
+           "top": "7 cm"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "7 cm − 40 mm = 3 mm"
+         ]
+        }
+       ]
+      ],
+      [
+       "Row 2: draw a 1 m bar. It is 100 cm. Take away 60 cm. Is 40 cm left?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             40,
+             "?",
+             "y"
+            ],
+            [
+             60,
+             "60 cm",
+             "b",
+             "x"
+            ]
+           ],
+           "top": "1 m = 100 cm"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "1 m − 60 cm = 40 cm"
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle True or False for each row. Check the units.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tbl",
+          [
+           [
+            "7 cm − 40 mm = 3 mm",
+            "?"
+           ],
+           [
+            "1 m − 60 cm = 40 cm",
+            "?"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            3,
+            "",
+            "y"
+           ],
+           [
+            4,
+            "40 mm",
+            "o",
+            "x"
+           ]
+          ],
+          "top": "7 cm"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "40 mm = 4 cm"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            3,
+            "3 cm",
+            "y"
+           ],
+           [
+            4,
+            "4 cm",
+            "o",
+            "x"
+           ]
+          ],
+          "top": "7 cm"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "7 cm − 4 cm = 3 cm"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            40,
+            "?",
+            "y"
+           ],
+           [
+            60,
+            "60 cm",
+            "b",
+            "x"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "100 cm − 60 cm = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            40,
+            "40 cm",
+            "y"
+           ],
+           [
+            60,
+            "60 cm",
+            "b",
+            "x"
+           ]
+          ],
+          "top": "1 m = 100 cm"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "100 cm − 60 cm = 40 cm"
+        ]
+       }
+      ],
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tbl",
+         [
+          [
+           "7 cm − 40 mm = 3 cm",
+           "not 3 mm"
+          ],
+          [
+           "1 m − 60 cm = 40 cm",
+           "yes"
+          ]
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "40 mm is 4 cm, and 1 m is 100 cm.",
+    "ask": "Is 7 cm − 40 mm = 3 mm true?",
+    "right": "False (40 mm = 4 cm, so 3 cm). True (100 − 60 = 40).",
+    "mistake": "Circles True for row 1: takes 4 from 7 but keeps mm as the unit."
+   },
+   "materials": "1 ruler, 1 paper strip, 1 piece of string, 1 meter stick per group"
+  }
+ ]
+}

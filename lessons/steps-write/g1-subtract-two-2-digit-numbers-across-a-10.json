@@ -31,20 +31,20 @@
   "answer": "1 ten = 10 ones."
  },
  "pre-2": {
-  "goal": "We find: 15 − 6 = ? Circle 9, 11 or 21.",
+  "goal": "We find: 15 − 6. Then we circle 9, 11 or 21.",
   "steps": [
    "6 is 5 and 1.",
-   "15 − 5 = 10.",
-   "10 − 1 = 9.",
+   "Start at 15. Jump back 5 to 10.",
+   "Then jump back 1 more.",
    "So 15 − 6 = 9. Circle 9."
   ],
-  "why": "We took 5 to get to 10. Then 1 more. Check: 9 + 6 = 15.",
+  "why": "We get to the ten first. Then we take away the rest. Check: 9 + 6 = 15.",
   "say": [
    "6 is 5 and 1.",
-   "15 − 5 = 10.",
-   "10 − 1 = 9."
+   "Jump back 5 to 10.",
+   "15 − 6 = 9."
   ],
-  "answer": "15 − 6 = 9."
+  "answer": "15 − 6 = 9. Circle 9."
  },
  "warm-1": {
   "goal": "We find: the greatest number, 58, 85 or 80.",
@@ -93,7 +93,119 @@
    "56 − 29 = 27.",
    "27 counters are orange."
   ],
-  "answer": "56 − 29 = 27. 27 counters are orange."
+  "answer": "56 − 29 = 27. 27 counters are orange.",
+  "seePics": [
+   {
+    "k": "gk",
+    "p": [
+     "t",
+     "Find how many counters are orange.",
+     "k",
+     26
+    ]
+   },
+   {
+    "k": "story",
+    "nums": [
+     "56",
+     "29"
+    ],
+    "q": "Find how many counters are orange."
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        29,
+        "29",
+        "b"
+       ],
+       [
+        27,
+        "?",
+        "o",
+        "d"
+       ]
+      ],
+      "top": "56"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         29,
+         "29",
+         "b"
+        ],
+        [
+         27,
+         "?",
+         "o",
+         "d"
+        ]
+       ],
+       "top": "56"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "56 − 29 = ?"
+     ]
+    }
+   ],
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "56",
+     "29"
+    ],
+    "ans": "?",
+    "heads": true,
+    "ex": {
+     "1": "4",
+     "0": "16"
+    }
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         29,
+         "29",
+         "b"
+        ],
+        [
+         27,
+         "?",
+         "o",
+         "d"
+        ]
+       ],
+       "top": "56"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "56 − 29 = ?"
+     ]
+    }
+   ]
+  ]
  },
  "ido-0": {
   "goal": "We find: 34 − 5.",
@@ -246,5 +358,1442 @@
    "94 − 37 = 57."
   ],
   "answer": "94 − 37 = 57."
+ },
+ "warm-3": {
+  "goal": "We find: 74 − 10 = ?",
+  "steps": [
+   "Start at 74 on the number line.",
+   "Jump back 1 ten. The ones digit stays 4.",
+   "So 74 − 10 = 64."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Jump back 1 ten.",
+   "The ones stay the same.",
+   "74 − 10 = 64."
+  ],
+  "answer": "74 − 10 = 64.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      54,
+      84,
+      10,
+      {
+       "m": {
+        "74": "r"
+       }
+      }
+     ],
+     [
+      "eq",
+      "74 − 10 = [?]",
+      34
+     ]
+    ]
+   },
+   0,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      54,
+      84,
+      10,
+      {
+       "m": {
+        "74": "r",
+        "64": "b"
+       },
+       "j": [
+        [
+         74,
+         64,
+         "−10",
+         1
+        ]
+       ]
+      }
+     ],
+     [
+      "eq",
+      "74 − 10 = [64]",
+      34
+     ]
+    ]
+   }
+  ]
+ },
+ "exit-1": {
+  "goal": "We find: Joud’s mistake and 65 − 29.",
+  "steps": [
+   "5 ones are not enough to take away 9.",
+   "Exchange 1 ten: 5 tens and 15 ones.",
+   "Ones: 15 − 9 = 6.",
+   "Tens: 5 − 2 = 3.",
+   "So 65 − 29 = 36. Joud did 9 − 5, not 15 − 9."
+  ],
+  "why": "We take 9 away, so we need more ones first.",
+  "say": [
+   "Not enough ones: exchange.",
+   "15 − 9 = 6.",
+   "65 − 29 = 36."
+  ],
+  "answer": "Joud did 9 − 5. We must exchange first. 65 − 29 = 36."
+ },
+ "pre-0": {
+  "goal": "We find: 13 − 3 = ?",
+  "steps": [
+   "13 is 10 and 3.",
+   "Take away the 3 ones.",
+   "So 13 − 3 = 10."
+  ],
+  "why": "Take the 3 ones and the full ten stays.",
+  "say": [
+   "13 is 10 and 3.",
+   "13 − 3 = 10."
+  ],
+  "answer": "13 − 3 = 10.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      13
+     ]
+    ]
+   },
+   0,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      13,
+      0,
+      {
+       "x": 3
+      }
+     ],
+     [
+      "eq",
+      "13 − 3 = [10]",
+      34
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-0": {
+  "goal": "We decide: do we need an exchange?",
+  "steps": [
+   "56 − 32: 6 ones take away 2 ones. There are enough.",
+   "56 − 38: 6 ones take away 8 ones. Not enough.",
+   "Not enough ones means we exchange 1 ten.",
+   "So 56 − 32 is No and 56 − 38 is Yes."
+  ],
+  "why": "Only the ones decide if we exchange.",
+  "say": [
+   "Look at the ones.",
+   "6 take away 2: enough.",
+   "6 take away 8: exchange."
+  ],
+  "answer": "56 − 32: No. 56 − 38: Yes.",
+  "keep": [
+   0,
+   1,
+   2,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "col",
+       [
+        "pv",
+        [
+         "Tens",
+         "Ones"
+        ],
+        [
+         [
+          "5",
+          "6"
+         ],
+         [
+          "3",
+          "2"
+         ]
+        ],
+        {
+         "hl": 1,
+         "names": [
+          "have",
+          "take away"
+         ]
+        }
+       ],
+       [
+        "t",
+        "56 − 32: No"
+       ]
+      ],
+      [
+       "col",
+       [
+        "pv",
+        [
+         "Tens",
+         "Ones"
+        ],
+        [
+         [
+          "5",
+          "6"
+         ],
+         [
+          "3",
+          "8"
+         ]
+        ],
+        {
+         "hl": 1,
+         "names": [
+          "have",
+          "take away"
+         ]
+        }
+       ],
+       [
+        "t",
+        "56 − 38: Yes"
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-5": {
+  "goal": "We find: how many altogether, and how many more Mo has.",
+  "steps": [
+   "Altogether: 30 + 10 = 40 and 3 + 9 = 12.",
+   "40 + 12 = 52.",
+   "How many more: 33 − 19. Exchange: 13 − 9 = 4 ones.",
+   "2 tens − 1 ten = 1 ten.",
+   "So there are 52 altogether, and Mo has 14 more."
+  ],
+  "why": "Altogether joins the parts. More is the gap.",
+  "say": [
+   "33 + 19 = 52.",
+   "33 − 19 = 14.",
+   "Mo has 14 more."
+  ],
+  "answer": "There are 52 bricks altogether. Mo has 14 more.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      3,
+      3,
+      {
+       "a": [
+        0,
+        1,
+        9
+       ]
+      }
+     ],
+     [
+      "eq",
+      "30 + 10 = 40",
+      38
+     ],
+     [
+      "eq",
+      "3 + 9 = 12",
+      38
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          33,
+          "33",
+          "r"
+         ],
+         [
+          19,
+          "19",
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "52"
+      }
+     ],
+     [
+      "eq",
+      "40 + 12 = 52",
+      38
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      2,
+      13,
+      {
+       "x": [
+        0,
+        0,
+        9
+       ]
+      }
+     ],
+     [
+      "eq",
+      "13 ones − 9 ones = 4 ones",
+      30
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      2,
+      13,
+      {
+       "x": [
+        0,
+        1,
+        9
+       ]
+      }
+     ],
+     [
+      "eq",
+      "2 tens − 1 ten = 1 ten",
+      30
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          33,
+          "33",
+          "r"
+         ],
+         [
+          19,
+          "19",
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "52"
+      }
+     ],
+     [
+      "bar",
+      [
+       [
+        "Mo",
+        [
+         [
+          33,
+          "33",
+          "r"
+         ]
+        ]
+       ],
+       [
+        "Khadija",
+        [
+         [
+          19,
+          "19",
+          "b"
+         ],
+         [
+          14,
+          "14",
+          "g"
+         ]
+        ]
+       ]
+      ],
+      {}
+     ],
+     [
+      "eq",
+      "33 + 19 = {b:52}",
+      32
+     ],
+     [
+      "eq",
+      "33 − 19 = {b:14}",
+      32
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-7": {
+  "goal": "We find: 3 more facts with 74, 28 and 46.",
+  "steps": [
+   "The whole is 74. The parts are 28 and 46.",
+   "Put the parts together: 28 + 46.",
+   "Start with the other part: 46 + 28.",
+   "Take away the other part: 74 − 46.",
+   "So the facts are 28 + 46 = 74, 46 + 28 = 74, 74 − 46 = 28."
+  ],
+  "why": "All the facts use the same whole and parts.",
+  "say": [
+   "28 + 46 = 74.",
+   "46 + 28 = 74.",
+   "74 − 46 = 28."
+  ],
+  "answer": "28 + 46 = 74, 46 + 28 = 74 and 74 − 46 = 28.",
+  "keep": [
+   0,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          28,
+          "28",
+          "r"
+         ],
+         [
+          46,
+          "46",
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "74"
+      }
+     ],
+     [
+      "eq",
+      "{r:28} + {b:46} = [?]",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          28,
+          "28",
+          "r"
+         ],
+         [
+          46,
+          "46",
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "74"
+      }
+     ],
+     [
+      "eq",
+      "{b:46} + {r:28} = [?]",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          28,
+          "28",
+          "r"
+         ],
+         [
+          46,
+          "46",
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "74"
+      }
+     ],
+     [
+      "eq",
+      "74 − {b:46} = [?]",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          28,
+          "28",
+          "r"
+         ],
+         [
+          46,
+          "46",
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "74"
+      }
+     ],
+     [
+      "eq",
+      "{r:28} + {b:46} = 74",
+      34
+     ],
+     [
+      "eq",
+      "{b:46} + {r:28} = 74",
+      34
+     ],
+     [
+      "eq",
+      "74 − {b:46} = {r:28}",
+      34
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the 2 numbers, and what we notice.",
+  "steps": [
+   "Top: 3 tens and 1 one is 30 + 1.",
+   "Bottom: 2 tens and 11 ones is 20 + 11.",
+   "1 ten was exchanged for 10 ones.",
+   "So both pictures show 31. The number is the same."
+  ],
+  "why": "1 ten is the same as 10 ones. An exchange does not change the number.",
+  "say": [
+   "1 ten is 10 ones.",
+   "Both numbers are 31.",
+   "They are the same."
+  ],
+  "answer": "31 and 31. It is the same number. 1 ten was exchanged for 10 ones.",
+  "pic": {
+   "fp": "1dejtdt",
+   "make": [
+    [
+     "Build 3 rods and 1 cube.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        3,
+        1,
+        {}
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 1 rod. Count its small squares. How many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         1,
+         0,
+         {
+          "lab": "1 rod"
+         }
+        ],
+        [
+         "t",
+         "= ? cubes",
+         "b",
+         26
+        ],
+        {
+         "gap": 30
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "10 cubes. Exchange the rod for 10 cubes.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         1,
+         0,
+         {
+          "lab": "1 rod"
+         }
+        ],
+        [
+         "t",
+         "=",
+         "b",
+         26
+        ],
+        [
+         "b10",
+         0,
+         0,
+         10,
+         {
+          "lab": "10 cubes"
+         }
+        ],
+        {
+         "gap": 30
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now you have 2 rods and more cubes. Did the number change?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        2,
+        11,
+        {}
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 pictures: top and bottom.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the top. How many tens? How many ones?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M2 1H294V95H2Z",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "3 tens and 1 one.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M2 1H294V95H2Z",
+        "o"
+       ],
+       [
+        "t",
+        224,
+        75,
+        "3 tens 1 one",
+        "b",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the bottom. 1 ten is crossed out. Count the tens and ones.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M2 112H294V225H2Z",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "2 tens and 11 ones.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M2 112H294V225H2Z",
+        "o"
+       ],
+       [
+        "t",
+        80,
+        213,
+        "2 tens 11 ones",
+        "b",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Where did 1 ten go? It is now 10 ones.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M10 181H152V201H10Z",
+        "b"
+       ],
+       [
+        "path",
+        "M162 144H288V195H162Z",
+        "b"
+       ],
+       [
+        "t",
+        80,
+        213,
+        "1 ten",
+        "b",
+        26
+       ],
+       [
+        "t",
+        240,
+        207,
+        "= 10 ones",
+        "b",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the 2 numbers. Say what you notice.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 tens 1 one = ?",
+        "2 tens 11 ones = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  "fill": [
+   "31",
+   "31"
+  ]
+ },
+ "youdo-8": {
+  "goal": "We find: how many beads are yellow.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 71 and 34.",
+   "Draw a Take away bar. The whole is 71. One part is 34. The other part is the ? box.",
+   "Take the part from the whole: 71 − 34.",
+   "Exchange 1 ten for 10 ones first. Take away the ones. Then take away the tens.",
+   "So 71 − 34 = 37. 37 beads are yellow."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 34 + 37 = 71.",
+  "say": [
+   "A part is missing.",
+   "71 − 34 = 37.",
+   "37 beads are yellow."
+  ],
+  "answer": "71 − 34 = 37. 37 beads are yellow.",
+  "seePics": [
+   {
+    "k": "gk",
+    "p": [
+     "t",
+     "Find how many beads are yellow.",
+     "k",
+     26
+    ]
+   },
+   {
+    "k": "story",
+    "nums": [
+     "71",
+     "34"
+    ],
+    "q": "Find how many beads are yellow."
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        34,
+        "34",
+        "r"
+       ],
+       [
+        37,
+        "?",
+        "o",
+        "d"
+       ]
+      ],
+      "top": "71"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         34,
+         "34",
+         "r"
+        ],
+        [
+         37,
+         "?",
+         "o",
+         "d"
+        ]
+       ],
+       "top": "71"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "71 − 34 = ?"
+     ]
+    }
+   ],
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "71",
+     "34"
+    ],
+    "ans": "?",
+    "heads": true,
+    "ex": {
+     "1": "6",
+     "0": "11"
+    }
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         34,
+         "34",
+         "r"
+        ],
+        [
+         37,
+         "?",
+         "o",
+         "d"
+        ]
+       ],
+       "top": "71"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "71 − 34 = ?"
+     ]
+    }
+   ]
+  ]
+ },
+ "exit-0": {
+  "goal": "We find: 43 − 25 = ?",
+  "steps": [
+   "Look at the ones: 3 is less than 5. We need to exchange.",
+   "Exchange 1 ten for 10 ones. Now 43 is 3 tens and 13 ones.",
+   "Ones: 13 − 5 = 8.",
+   "Tens: 3 − 2 = 1.",
+   "So circle Yes. 1 ten and 8 ones: 43 − 25 = 18."
+  ],
+  "why": "3 ones are not enough to take 5 ones, so we open 1 ten. It is still 43.",
+  "say": [
+   "3 ones are not enough.",
+   "Exchange 1 ten for 10 ones.",
+   "43 − 25 = 18."
+  ],
+  "answer": "Yes, exchange. 43 − 25 = 18.",
+  "pic": {
+   "fp": "1d27dbr",
+   "make": [
+    [
+     "Build 43: 4 rods and 3 cubes.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        4,
+        3,
+        {
+         "lab": "43"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "We must take away 5 ones. Are 3 cubes enough?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         4,
+         3,
+         {
+          "lab": "43"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 ones − 5 ones"
+       ]
+      }
+     ]
+    ],
+    [
+     "Exchange 1 rod for 10 cubes. It is still 43.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        3,
+        13,
+        {
+         "lab": "43"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 5 cubes. Take away 2 rods. How many are left?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         3,
+         13,
+         {
+          "x": [
+           0,
+           2,
+           5
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "43 − 25 = ?"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "This is 43. We take away 25.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the ones. Can we take 5 ones from 3 ones?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         170,
+         33,
+         88,
+         30
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 ones − 5 ones"
+       ]
+      }
+     ]
+    ],
+    [
+     "Exchange 1 ten for 10 ones. Now there are 13 ones.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M68 92L102 110M102 92L68 110",
+         "k"
+        ],
+        [
+         "paint",
+         "M254 37L276 37L276 59L254 59Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M280 37L302 37L302 59L280 59Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176 63L198 63L198 85L176 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M202 63L224 63L224 85L202 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M228 63L250 63L250 85L228 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M254 63L276 63L276 85L254 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M280 63L302 63L302 85L280 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176 89L198 89L198 111L176 111Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M202 89L224 89L224 111L202 111Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M228 89L250 89L250 111L228 111Z",
+         "r",
+         1
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "43 = 3 tens and 13 ones"
+       ]
+      }
+     ]
+    ],
+    [
+     "Cross out 5 ones. Then cross out 2 tens. What is left?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         12,
+         91,
+         146,
+         20,
+         "w"
+        ],
+        [
+         "paint",
+         "M254 37L276 37L276 59L254 59Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M280 37L302 37L302 59L280 59Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176 63L198 63L198 85L176 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M202 63L224 63L224 85L202 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M228 63L250 63L250 85L228 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M254 63L276 63L276 85L254 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M280 63L302 63L302 85L280 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176 89L198 89L198 111L176 111Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M202 89L224 89L224 111L202 111Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M228 89L250 89L250 111L228 111Z",
+         "r",
+         1
+        ],
+        [
+         "path",
+         "M256 65L274 83M274 65L256 83",
+         "k"
+        ],
+        [
+         "path",
+         "M282 65L300 83M300 65L282 83",
+         "k"
+        ],
+        [
+         "path",
+         "M178 91L196 109M196 91L178 109",
+         "k"
+        ],
+        [
+         "path",
+         "M204 91L222 109M222 91L204 109",
+         "k"
+        ],
+        [
+         "path",
+         "M230 91L248 109M248 91L230 109",
+         "k"
+        ],
+        [
+         "path",
+         "M68 35L102 53M102 35L68 53",
+         "k"
+        ],
+        [
+         "path",
+         "M68 54L102 72M102 54L68 72",
+         "k"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "43 − 25 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle Yes or No. Then write how many are left.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         12,
+         91,
+         146,
+         20,
+         "w"
+        ],
+        [
+         "paint",
+         "M254 37L276 37L276 59L254 59Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M280 37L302 37L302 59L280 59Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176 63L198 63L198 85L176 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M202 63L224 63L224 85L202 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M228 63L250 63L250 85L228 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M254 63L276 63L276 85L254 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M280 63L302 63L302 85L280 85Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M176 89L198 89L198 111L176 111Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M202 89L224 89L224 111L202 111Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M228 89L250 89L250 111L228 111Z",
+         "r",
+         1
+        ],
+        [
+         "path",
+         "M256 65L274 83M274 65L256 83",
+         "k"
+        ],
+        [
+         "path",
+         "M282 65L300 83M300 65L282 83",
+         "k"
+        ],
+        [
+         "path",
+         "M178 91L196 109M196 91L178 109",
+         "k"
+        ],
+        [
+         "path",
+         "M204 91L222 109M222 91L204 109",
+         "k"
+        ],
+        [
+         "path",
+         "M230 91L248 109M248 91L230 109",
+         "k"
+        ],
+        [
+         "path",
+         "M68 35L102 53M102 35L68 53",
+         "k"
+        ],
+        [
+         "path",
+         "M68 54L102 72M102 54L68 72",
+         "k"
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "t",
+          "Exchange?",
+          "k",
+          26
+         ],
+         [
+          "opt",
+          [
+           "Yes",
+           "No"
+          ]
+         ]
+        ],
+        [
+         "eq",
+         "43 − 25 = [?]",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

@@ -135,7 +135,8 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm.",
-  "note": "The answer key is empty. The answer (16 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (16 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["path", "M74.2,44.0 L194.2,44.0 L194.2,164.0 L74.2,164.0", "r"], ["dot", 74.2, 44, "r"], ["t", 134.2, 104.0, "4 + 4 + 4 = 12", "b", 15]]}, {"k": "own", "marks": [["path", "M74.2,44.0 L194.2,44.0 L194.2,164.0 L74.2,164.0 L74.2,44.0", "r"], ["dot", 74.2, 44, "r"], ["t", 134.2, 104.0, "12 + 4 = 16", "b", 15]]}]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",
@@ -191,7 +192,6 @@
    "30 is 3 tens.",
    "Double 3 is 6.",
    "Double 3 tens is 6 tens.",
-   "6 tens is 60.",
    "So double 30 is 60."
   ],
   "why": "Double 3 is 6, so double 3 tens is 6 tens.",
@@ -200,15 +200,16 @@
    "Double 3 tens is 6 tens.",
    "Double 30 is 60."
   ],
-  "answer": "Double 30 is 60."
+  "answer": "Double 30 is 60.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 = 3 tens"}]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 3, 0], "lab": "6 tens"}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 3, 0]}], ["eq", "{r:30} + {b:30} = [60]", 44]]}]
  },
  "warm-2": {
   "goal": "We decide: is 47 odd or even.",
   "steps": [
-   "Look at the ones digit of 47. It is 7.",
+   "Look at the ones digit of 47: 7.",
    "The tens are always in pairs.",
-   "Draw 7 dots in pairs: 3 pairs. 1 dot is left over.",
-   "So 7 is odd, and 47 is odd."
+   "Put 7 dots in pairs. 1 dot is left over.",
+   "So 47 is odd."
   ],
   "why": "The tens always make pairs, so only the ones digit tells odd or even.",
   "say": [
@@ -216,6 +217,264 @@
    "The ones digit is 7.",
    "47 is odd."
   ],
-  "answer": "47 is odd."
+  "answer": "47 is odd.",
+  "keep": [0, {"k": "gk", "p": [["tf", 10, 0], ["t", "1 ten = 5 pairs", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [1, "y"], [3, "b"]], {"per": 4}], ["t", "1 left over", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [1, "y"], [3, "b"]], {"per": 4}], ["t", "47 is odd", "b", 30]]}]
+ },
+ "warm-0": {
+  "goal": "We find: 5 + 5 + 5 + 5 = ?",
+  "steps": [
+   "There are 4 groups of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So 5 + 5 + 5 + 5 = 20."
+  ],
+  "why": "All the groups are equal, and we can count in jumps.",
+  "say": [
+   "4 groups of 5.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "5 + 5 + 5 + 5 = 20."
+ },
+ "exit-1": {
+  "goal": "We find: why does an open shape have no perimeter?",
+  "steps": [
+   "Perimeter is the length all around a shape.",
+   "Trace the open shape. The line stops.",
+   "Look between the 2 dots. There is no line there. You cannot get back to the start.",
+   "So an open shape has a gap. You cannot go all the way around."
+  ],
+  "why": "To have a perimeter, the edge must go all the way around.",
+  "say": [
+   "An open shape has a gap.",
+   "I cannot go all around.",
+   "It has no perimeter."
+  ],
+  "answer": "An open shape has a gap. You cannot go all the way around.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["grid", 7, 5, {"a": [[1, 2, 1, 1], [1, 1, 6, 1], [6, 1, 6, 4], [6, 4, 1, 4]], "d": [[1, 2], [1, 4]], "f": [[0, 2, "y"], [0, 3, "y"], [1, 2, "y"], [1, 3, "y"]]}], ["t", "gap", "k", 24]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["grid", 7, 5, {"a": [[1, 2, 1, 1], [1, 1, 6, 1], [6, 1, 6, 4], [6, 4, 1, 4]], "d": [[1, 2], [1, 4]], "f": [[0, 2, "y"], [0, 3, "y"], [1, 2, "y"], [1, 3, "y"]]}]]}, {"k": "gk", "p": [["grid", 7, 5, {"a": [[1, 2, 1, 1], [1, 1, 6, 1], [6, 1, 6, 4], [6, 4, 1, 4]], "d": [[1, 2], [1, 4]]}], ["eq", "An open shape has a [?]", 30]]}]
+ },
+ "pre-1": {
+  "goal": "We find: how many sides does a rectangle have?",
+  "steps": [
+   "Start at one side of the rectangle.",
+   "Touch each side once and count.",
+   "Count: 1, 2, 3, 4.",
+   "So a rectangle has 4 sides."
+  ],
+  "why": "There are 4 straight lines, one after the other, around the rectangle.",
+  "say": [
+   "Count: 1, 2, 3, 4.",
+   "A rectangle has 4 sides."
+  ],
+  "answer": "A rectangle has 4 sides."
+ },
+ "pre-2": {
+  "goal": "We find: how many sides does a pentagon have?",
+  "steps": [
+   "Start at one side of the pentagon.",
+   "Touch each side once and count.",
+   "Count: 1, 2, 3, 4, 5.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "There are 5 straight lines, one after the other, around the pentagon.",
+  "say": [
+   "Count: 1, 2, 3, 4, 5.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
+ },
+ "ido-0": {
+  "goal": "We decide: which shape has a perimeter?",
+  "steps": [
+   "Trace A. There is a gap.",
+   "Trace B. We get back to the start.",
+   "A shape with no gap is closed.",
+   "So circle B. B is closed, and it has a perimeter."
+  ],
+  "why": "A perimeter goes all the way around a closed shape.",
+  "say": [
+   "A has a gap.",
+   "B is closed.",
+   "B has a perimeter."
+  ],
+  "answer": "B has a perimeter because it is closed. A has a gap.",
+  "pic": {
+   "fp": "1yaxofe",
+   "make": [
+    ["Make shape A and shape B with string on the table.", {"k": "own", "crop": [-6, -4, 364, 194]}],
+    ["Put a red counter on string A. Push it along the string. Can it get back to the start?", {"k": "own", "marks": [["dot", 14, 84, "r"], ["arrow", 28, 92, 28, 116, "r"]], "crop": [-6, -4, 364, 194]}],
+    ["The counter comes to a gap. It cannot get back to the start.", {"k": "own", "marks": [["path", "M14,84.4 V130 H134 V10 H14 V55.6", "r"], ["dot", 14, 84, "r"], ["ring", 0, 52, 30, 36]], "crop": [-6, -4, 364, 194]}],
+    ["Now push the counter around string B. Does it get back to the start?", {"k": "own", "marks": [["dot", 216, 10, "r"], ["arrow", 236, 26, 276, 26, "r"]], "crop": [-6, -4, 364, 194]}]
+   ],
+   "see": [
+    ["A perimeter goes all the way around a shape. Look at shapes A and B.", {"k": "own", "crop": [-6, -4, 364, 194]}],
+    ["Put a finger on the dot on A. Trace the edge. Can you get back to the dot?", {"k": "own", "marks": [["dot", 14, 84, "r"], ["arrow", 28, 92, 28, 116, "r"]], "crop": [-6, -4, 364, 194]}],
+    ["Shape A has a gap. You cannot go all the way around.", {"k": "own", "marks": [["path", "M14,84.4 V130 H134 V10 H14 V55.6", "r"], ["dot", 14, 84, "r"], ["ring", 0, 52, 30, 36]], "crop": [-6, -4, 364, 194]}],
+    ["Now trace shape B. Start at the dot. Do you find a gap?", {"k": "own", "marks": [["dot", 216, 10, "r"], ["arrow", 236, 26, 276, 26, "r"]], "crop": [-6, -4, 364, 194]}],
+    ["So circle the shape you can trace all the way around.", [{"k": "own", "crop": [-6, -4, 364, 194]}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: which shapes have a perimeter?",
+  "steps": [
+   "A has no gap. It is closed.",
+   "B has a gap.",
+   "C has no gap. It is closed.",
+   "D has a gap.",
+   "So circle A and C."
+  ],
+  "why": "Only a closed shape has a perimeter. You can go all the way around it.",
+  "say": [
+   "B and D have gaps.",
+   "A and C are closed.",
+   "Circle A and C."
+  ],
+  "answer": "A and C have a perimeter because they are closed.",
+  "pic": {
+   "fp": "x57a7e",
+   "make": [
+    ["Make the 4 shapes with string on the table.", {"k": "own", "crop": [-6, -8, 626, 182]}],
+    ["Walk a finger around B. Start at the red dot. Can you get back to the dot?", {"k": "own", "marks": [["path", "M164,-4 h124 v174 h-124 Z", "y"], ["dot", 176, 72, "r"]], "crop": [-6, -8, 626, 182]}],
+    ["B has a gap. You cannot get back to the dot. Put a counter on the gap.", {"k": "own", "marks": [["path", "M164,-4 h124 v174 h-124 Z", "y"], ["path", "M176,72 V110 H276 V10 H176 V48", "r"], ["dot", 176, 60, "b"]], "crop": [-6, -8, 626, 182]}],
+    ["Walk a finger around A, C and D. Put a counter on each gap you find.", {"k": "own", "marks": [["dot", 176, 60, "b"], ["dot", 64, 10, "r"], ["dot", 388, 20, "r"], ["dot", 517, 72, "r"]], "crop": [-6, -8, 626, 182]}]
+   ],
+   "see": [
+    ["A perimeter goes all the way around a closed shape. Look at the 4 shapes.", {"k": "own", "crop": [-6, -8, 626, 182]}],
+    ["Trace A. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["dot", 64, 10, "r"]], "crop": [-6, -8, 626, 182]}],
+    ["Trace B. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M164,-4 h124 v174 h-124 Z", "y"], ["dot", 176, 72, "r"]], "crop": [-6, -8, 626, 182]}],
+    ["Trace C. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M326,-4 h124 v174 h-124 Z", "y"], ["dot", 388, 20, "r"]], "crop": [-6, -8, 626, 182]}],
+    ["Trace D. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M486,-4 h124 v174 h-124 Z", "y"], ["dot", 517, 72, "r"]], "crop": [-6, -8, 626, 182]}],
+    ["So put a cross on each gap. Circle all the shapes with no gap.", [{"k": "own", "crop": [-6, -8, 626, 182]}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: which shape is closed?",
+  "steps": [
+   "Trace A. There is a gap.",
+   "Trace B. We get back to the start.",
+   "Trace C. There is a gap.",
+   "So circle B. It has no gap."
+  ],
+  "why": "In a closed shape, the edge goes all the way around with no gap.",
+  "say": [
+   "A and C have gaps.",
+   "B has no gap.",
+   "B is closed."
+  ],
+  "answer": "B is the closed shape.",
+  "pic": {
+   "fp": "euis2t",
+   "make": [
+    ["Make the 3 shapes with string on the table.", {"k": "own", "crop": [-6, -8, 484, 182]}],
+    ["Walk a finger around A. Start at the red dot. Can you get back to the dot?", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["dot", 46, 33, "r"]], "crop": [-6, -8, 484, 182]}],
+    ["A has a gap. You cannot get back to the dot. A is not closed.", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["path", "M45.9,33.1 L64,20 L111.6,54.5 L93.4,110.5 L34.6,110.5 L16.4,54.5 L34.5,41.4", "r"], ["dot", 40, 37, "b"]], "crop": [-6, -8, 484, 182]}],
+    ["Walk a finger around B and C. Put a counter on each gap you find.", {"k": "own", "marks": [["dot", 40, 37, "b"], ["dot", 184, 10, "r"], ["dot", 375, 72, "r"]], "crop": [-6, -8, 484, 182]}]
+   ],
+   "see": [
+    ["A closed shape has no gap. Look at the 3 shapes.", {"k": "own", "crop": [-6, -8, 484, 182]}],
+    ["Trace A. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["dot", 46, 33, "r"]], "crop": [-6, -8, 484, 182]}],
+    ["Trace B. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M172,-4 h124 v174 h-124 Z", "y"], ["dot", 184, 10, "r"]], "crop": [-6, -8, 484, 182]}],
+    ["Trace C. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M344,-4 h124 v174 h-124 Z", "y"], ["dot", 375, 72, "r"]], "crop": [-6, -8, 484, 182]}],
+    ["So put a cross on each gap. Circle the shape with no gap.", [{"k": "own", "crop": [-6, -8, 484, 182]}, {"k": "cards", "items": ["A", "B", "C"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is Majid right?",
+  "steps": [
+   "Majid counted 6 squares inside the shape.",
+   "The perimeter is the edge, not the inside.",
+   "Count the 4 sides of the edge: 3, 2, 3 and 2.",
+   "So circle No. 3 + 2 + 3 + 2 = 10. The perimeter is 10 cm."
+  ],
+  "why": "The perimeter is the length all the way around the edge.",
+  "say": [
+   "6 is the inside.",
+   "Count the edge.",
+   "The perimeter is 10 cm."
+  ],
+  "answer": "No, Majid is not right. Majid counted the inside. The perimeter is 10 cm.",
+  "pic": {
+   "fp": "wnxphd",
+   "make": [
+    ["Build this shape with 6 square tiles. The red line shows 1 cm.", {"k": "own"}],
+    ["Majid counted the tiles: 6. Walk a finger around the edge. Is this the same as counting tiles?", {"k": "own", "marks": [["t", 90, 90, "1", "b", 26], ["t", 146, 90, "2", "b", 26], ["t", 202, 90, "3", "b", 26], ["t", 90, 146, "4", "b", 26], ["t", 146, 146, "5", "b", 26], ["t", 202, 146, "6", "b", 26], ["path", "M62,62 H230 V174 H62 Z", "r"]]}],
+    ["Put 1 straw on each 1 cm of the top edge. How many straws?", {"k": "own", "marks": [["path", "M62,62 H230", "r"]]}],
+    ["There are 3 straws on the top edge.", {"k": "own", "marks": [["path", "M66,62 h48", "r"], ["path", "M122,62 h48", "r"], ["path", "M178,62 h48", "r"], ["t", 90, 42, "1", "r", 24], ["t", 146, 42, "2", "r", 24], ["t", 202, 42, "3", "r", 24]]}],
+    ["Put straws on all the other sides. Go back to the start. How many straws are there?", {"k": "own", "marks": [["path", "M66,62 h48", "r"], ["path", "M122,62 h48", "r"], ["path", "M178,62 h48", "r"], ["t", 90, 42, "1", "r", 24], ["t", 146, 42, "2", "r", 24], ["t", 202, 42, "3", "r", 24], ["arrow", 246, 70, 246, 112, "r"]]}]
+   ],
+   "see": [
+    ["Look at the shape. The red line shows 1 cm.", {"k": "own"}],
+    ["Majid counted the 6 squares inside. But the perimeter is the edge. Trace the edge.", {"k": "own", "marks": [["t", 90, 90, "1", "b", 26], ["t", 146, 90, "2", "b", 26], ["t", 202, 90, "3", "b", 26], ["t", 90, 146, "4", "b", 26], ["t", 146, 146, "5", "b", 26], ["t", 202, 146, "6", "b", 26], ["path", "M62,62 H230 V174 H62 Z", "r"]]}],
+    ["Count the top edge first. How many cm is it?", {"k": "own", "marks": [["path", "M62,62 H230", "r"]]}],
+    ["The top edge is 3 cm.", {"k": "own", "marks": [["path", "M66,62 h48", "r"], ["path", "M122,62 h48", "r"], ["path", "M178,62 h48", "r"], ["t", 90, 42, "1", "r", 24], ["t", 146, 42, "2", "r", 24], ["t", 202, 42, "3", "r", 24]]}],
+    ["Go around the corner. Count on from 3. What numbers do you say on the right side?", {"k": "own", "marks": [["path", "M66,62 h48", "r"], ["path", "M122,62 h48", "r"], ["path", "M178,62 h48", "r"], ["t", 90, 42, "1", "r", 24], ["t", 146, 42, "2", "r", 24], ["t", 202, 42, "3", "r", 24], ["path", "M230,66 v48", "r"], ["path", "M230,122 v48", "r"]]}],
+    ["You say 4 and 5.", {"k": "own", "marks": [["path", "M66,62 h48", "r"], ["path", "M122,62 h48", "r"], ["path", "M178,62 h48", "r"], ["t", 90, 42, "1", "r", 24], ["t", 146, 42, "2", "r", 24], ["t", 202, 42, "3", "r", 24], ["path", "M230,66 v48", "r"], ["path", "M230,122 v48", "r"], ["t", 250, 90, "4", "r", 24], ["t", 250, 146, "5", "r", 24]]}],
+    ["So count on to the start. Write the perimeter. Circle Yes or No.", [{"k": "own", "marks": [["path", "M66,62 h48", "r"], ["path", "M122,62 h48", "r"], ["path", "M178,62 h48", "r"], ["t", 90, 42, "1", "r", 24], ["t", 146, 42, "2", "r", 24], ["t", 202, 42, "3", "r", 24], ["path", "M230,66 v48", "r"], ["path", "M230,122 v48", "r"], ["t", 250, 90, "4", "r", 24], ["t", 250, 146, "5", "r", 24]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "Perimeter = [?] cm", 34]]}]]
+   ]
+  },
+  "fill": ["10"]
+ },
+ "youdo-7": {
+  "goal": "We find: a different shape with a perimeter of 8 cm.",
+  "steps": [
+   "Start with a top edge of 2 cm.",
+   "Draw 2 cm down the right side.",
+   "Draw 2 cm for the bottom edge.",
+   "Draw 2 cm up to close the shape.",
+   "So 2 + 2 + 2 + 2 = 8. A 2 by 2 square has a perimeter of 8 cm."
+  ],
+  "why": "Different shapes can have the same perimeter.",
+  "say": [
+   "The edge must be 8 cm.",
+   "4 sides of 2 cm make 8.",
+   "The shape is different."
+  ],
+  "answer": "One answer is a square with sides of 2 cm. Its perimeter is 8 cm.",
+  "note": "Other answers are right too, for example an L shape made of 3 squares. Check: the shape is closed and its edge is 8 cm.",
+  "pic": {
+   "fp": "1lhrzv",
+   "make": [
+    ["Take 8 sticks. Each stick is 1 cm. Put them around the edge of this shape.", {"k": "own", "marks": [["path", "M47,44 h32", "r"], ["path", "M85,44 h32", "r"], ["path", "M123,44 h32", "r"], ["path", "M158,47 v32", "r"], ["path", "M47,82 h32", "r"], ["path", "M85,82 h32", "r"], ["path", "M123,82 h32", "r"], ["path", "M44,47 v32", "r"]]}],
+    ["Pick up the 8 sticks. Put 2 sticks in a line. How many are left? 8 − 2 = ?", [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M150,161 v34", "r"], ["path", "M176,161 v34", "r"], ["path", "M202,161 v34", "r"], ["path", "M228,161 v34", "r"], ["path", "M254,161 v34", "r"], ["path", "M280,161 v34", "r"]], "crop": [0, 0, 316, 204]}, {"k": "eq", "rows": ["8 − 2 = ?"]}]],
+    ["8 − 2 = 6. 6 sticks are left.", [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M150,161 v34", "r"], ["path", "M176,161 v34", "r"], ["path", "M202,161 v34", "r"], ["path", "M228,161 v34", "r"], ["path", "M254,161 v34", "r"], ["path", "M280,161 v34", "r"]], "crop": [0, 0, 316, 204]}, {"k": "eq", "rows": ["8 − 2 = 6"]}]],
+    ["Use the 6 sticks to make a new closed shape. Is it different from the first shape?", {"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M150,161 v34", "r"], ["path", "M176,161 v34", "r"], ["path", "M202,161 v34", "r"], ["path", "M228,161 v34", "r"], ["path", "M254,161 v34", "r"], ["path", "M280,161 v34", "r"]], "crop": [0, 0, 316, 204]}]
+   ],
+   "see": [
+    ["This shape has a perimeter of 8 cm. Count the edge: 3, 1, 3 and 1.", {"k": "own", "marks": [["t", 101, 26, "3", "r", 22], ["t", 172, 63, "1", "r", 22], ["t", 101, 100, "3", "r", 22], ["t", 30, 63, "1", "r", 22]]}],
+    ["Start a new shape. Draw a top edge of 2 cm. How many cm are left? 8 − 2 = ?", [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"]]}, {"k": "eq", "rows": ["8 − 2 = ?"]}]],
+    ["8 − 2 = 6. 6 cm are left.", [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"]]}, {"k": "eq", "rows": ["8 − 2 = 6"]}]],
+    ["Draw 2 cm down. How many cm are left now? 6 − 2 = ?", [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"]]}, {"k": "eq", "rows": ["6 − 2 = ?"]}]],
+    ["6 − 2 = 4. 4 cm are left.", [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"]]}, {"k": "eq", "rows": ["6 − 2 = 4"]}]],
+    ["So use the last 4 cm to close your shape. Count the edge to check: 8 cm.", {"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2", 34]]}],
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2 + 2", 34]]}],
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"], ["path", "M237,120 h32", "r"], ["path", "M199,120 h32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2 + 2 + 2", 34]]}],
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"], ["path", "M237,120 h32", "r"], ["path", "M199,120 h32", "r"], ["path", "M196,85 v32", "r"], ["path", "M196,47 v32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2 + 2 + 2 + 2", 34]]}],
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"], ["path", "M237,120 h32", "r"], ["path", "M199,120 h32", "r"], ["path", "M196,85 v32", "r"], ["path", "M196,47 v32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2 + 2 + 2 + 2 = {b:8}", 34]]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: which shapes have a perimeter?",
+  "steps": [
+   "A has a gap.",
+   "B has no gap. It is closed.",
+   "C has no gap. It is closed.",
+   "D has a gap.",
+   "So circle B and C."
+  ],
+  "why": "Only a closed shape has a perimeter. You can go all the way around it.",
+  "say": [
+   "A and D have gaps.",
+   "B and C are closed.",
+   "Circle B and C."
+  ],
+  "answer": "B and C have a perimeter because they are closed.",
+  "pic": {"fp": "x57a7e", "first": true, "make": [["Make the 4 shapes with string on the table.", {"k": "own", "crop": [-6, -8, 626, 182]}], ["Walk a finger around A. Start at the red dot. Can you get back to the dot?", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["dot", 34.5, 41.4, "r"]], "crop": [-6, -8, 626, 182]}], ["A has a gap. You cannot get back to the dot. Put a counter on the gap.", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["path", "M34.5,41.4 L16.4,54.5 L34.6,110.5 L93.4,110.5 L111.6,54.5 L64,20 L45.9,33.1", "r"], ["dot", 40.2, 37.3, "b"]], "crop": [-6, -8, 626, 182]}], ["Walk a finger around B, C and D. Put a counter on each gap you find.", {"k": "own", "marks": [["dot", 40.2, 37.3, "b"], ["dot", 174, 10, "r"], ["dot", 386, 10, "r"], ["dot", 498, 72, "r"]], "crop": [-6, -8, 626, 182]}]], "see": [["A perimeter goes all the way around. Trace A from the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["dot", 34.5, 41.4, "r"]], "crop": [-6, -8, 626, 182]}], ["Trace B. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M163,-4 h124 v174 h-124 Z", "y"], ["dot", 174, 10, "r"]], "crop": [-6, -8, 626, 182]}], ["Trace C. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M325,-4 h124 v174 h-124 Z", "y"], ["dot", 386, 10, "r"]], "crop": [-6, -8, 626, 182]}], ["Trace D. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M486,-4 h124 v174 h-124 Z", "y"], ["dot", 498, 72, "r"]], "crop": [-6, -8, 626, 182]}], ["So put a cross on each gap. Circle all the shapes with no gap.", [{"k": "own", "crop": [-6, -8, 626, 182]}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]], "write": [{"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["dot", 34.5, 41.4, "r"]], "crop": [-6, -8, 626, 182]}, {"k": "own", "marks": [["path", "M163,-4 h124 v174 h-124 Z", "y"], ["dot", 174, 10, "r"]], "crop": [-6, -8, 626, 182]}, {"k": "own", "marks": [["path", "M325,-4 h124 v174 h-124 Z", "y"], ["dot", 386, 10, "r"]], "crop": [-6, -8, 626, 182]}, {"k": "own", "marks": [["path", "M486,-4 h124 v174 h-124 Z", "y"], ["dot", 498, 72, "r"]], "crop": [-6, -8, 626, 182]}, {"k": "own", "marks": [["ring", 163, -4, 124, 174, "b"], ["ring", 325, -4, 124, 174, "b"]], "crop": [-6, -8, 626, 182]}]},
+  "ask": "Which shapes have a perimeter? Circle all of them. {A|*B|*C|D}"
  }
 }

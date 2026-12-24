@@ -1,4 +1,4 @@
-/* Awsaj Math: "Print today's pack" / "Print this week's pack" (home page Today card).
+/* Elementary Math: "Print today's pack" / "Print this week's pack" (home page Today card).
    window.AwsajPack = { parts, getParts(), setParts(ids), build(lessons, parts, opts), mountPicker(el, onChange) }
 
    build() makes ONE PDF in the browser (pdf-lib, vendored in home/vendor/, loaded only when building) and opens it
@@ -64,7 +64,7 @@
   }
   async function getSheetMap(dir) {       // the lesson player's sheet map: [{ q, p, t, b, l, r }] (page index, fractions from the top)
     try { const r = await fetch(dir + 'index.html'); if (!r.ok) return null;
-      const m = (await r.text()).match(/"sheetMap":\s*(\[[^\]]*\])/); return m ? JSON.parse(m[1]) : null;
+      const L = window.awsajLessonOf && window.awsajLessonOf(await r.text()); return (L && L.sheetMap) || null;
     } catch (e) { return null; }
   }
 
@@ -170,7 +170,7 @@
       const { PDFDocument, rgb } = await loadLib();
       const out = await PDFDocument.create();
       out.setTitle(lessons.length > 1 ? 'Week pack' : 'Lesson pack: ' + (lessons[0].title || ''));
-      out.setCreator('Awsaj Math');
+      out.setCreator('Elementary Math');
       const addPages = async (src, idx) => { const ps = await out.copyPages(src, idx); ps.forEach(p => out.addPage(p)); return ps; };
 
       for (const L of lessons) {

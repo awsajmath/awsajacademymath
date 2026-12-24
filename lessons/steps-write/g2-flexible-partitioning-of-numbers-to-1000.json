@@ -193,7 +193,8 @@
    "The whole stays 345."
   ],
   "answer": "The missing part is 240. 345 = 100 + 240 + 5.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["b10", 3, 4, 5, {"lab": "345"}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 2, 4, 0, {"lab": "?"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}, {"k": "gk", "p": [["row", ["b10", 2, 0, 0, {"lab": "2 hundreds"}], ["t", "=", "k", 40], ["b10", 0, 20, 0, {"lab": "20 tens"}], {"gap": 36}]]}, {"k": "gk", "p": [["b10", 0, 20, 0, {"a": [0, 4, 0]}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 0, 24, 0, {"lab": "240"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing part in 243 = 100 + ? + 3.",
@@ -243,7 +244,8 @@
    "Circle True."
   ],
   "answer": "True. Both sides are 454.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "gk", "p": [["b10", 4, 5, 4]]}, {"k": "eq", "rows": ["400 + 50 + 4 = 454"]}], [{"k": "gk", "p": [["b10", 3, 15, 4]]}, {"k": "eq", "rows": ["300 + 150 + 4 = 454"]}], [{"k": "eq", "rows": ["400 + 50 + 4 = 454", "300 + 150 + 4 = 454"]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
  },
  "ido-2": {
   "goal": "We find: the value of 18 tens.",
@@ -275,7 +277,26 @@
    "The number is 223."
   ],
   "answer": "The number is 223.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "srrmm6",
+   "make": [
+    ["Build the number: 1 flat, 12 rods and 3 cubes.", {"k": "gk", "p": [["b10", 1, 12, 3]]}],
+    ["Count 10 rods. Take them away. 10 rods make 1 flat.", {"k": "gk", "p": [["b10", 1, 12, 3, {"x": [0, 10, 0]}]]}],
+    ["Exchange the 10 rods for 1 new flat. How many flats, rods and cubes do you have now?", [{"k": "gk", "p": [["b10", 1, 12, 3, {"x": [0, 10, 0]}]]}, {"k": "gk", "p": [["row", ["t", "10 rods = 1 new flat", 28], ["b10", 1, 0, 0]]]}]]
+   ],
+   "see": [
+    ["Look at the blocks. The big flat is 100.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20]], "crop": [-6, -6, 268, 104]}],
+    ["Count the rods.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H221 V68 H76 Z", "r"], ["t", 148.5, 84, "?", "r", 20]], "crop": [-6, -6, 268, 104]}],
+    ["There are 12 rods.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H221 V68 H76 Z", "r"], ["t", 148.5, 84, "12 rods", "r", 20]], "crop": [-6, -6, 268, 104]}],
+    ["Put a line around 10 rods. 10 tens = ?", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "?", "r", 20]], "crop": [-6, -6, 268, 104]}],
+    ["10 tens = 100.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20]], "crop": [-6, -6, 268, 104]}],
+    ["2 rods are outside the line. 2 tens = ?", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20], ["path", "M199.5,0 H221 V68 H199.5 Z", "g"], ["t", 210.0, 84, "?", "g", 20]], "crop": [-6, -6, 268, 104]}],
+    ["2 tens = 20.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20], ["path", "M199.5,0 H221 V68 H199.5 Z", "g"], ["t", 210.0, 84, "20", "g", 20]], "crop": [-6, -6, 268, 104]}],
+    ["So count the cubes. Then add all the parts. Write the number.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["t", 137, 84, "100", "r", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["path", "M199.5,0 H221 V68 H199.5 Z", "g"], ["t", 210.0, 84, "20", "g", 20], ["t", 240.5, 84, "?", "r", 20]], "crop": [-6, -6, 268, 104]}]
+   ]
+  },
+  "fill": ["3"]
  },
  "wedo-3": {
   "goal": "We decide: which 2 make 315?",
@@ -292,7 +313,8 @@
    "Circle those 2."
   ],
   "answer": "300 + 10 + 5 and 200 + 110 + 5 make 315.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "300 + 10 + 5 = {b:315}", 32], ["eq", "200 + 110 + 5 = {b:315}", 32], ["eq", "200 + 10 + 5 = 215", 32], ["opt", ["300 + 10 + 5", "200 + 110 + 5", "200 + 10 + 5"], {"z": 25}]]}]
  },
  "youdo-4": {
   "goal": "We find: the number shown by 1 flat, 15 rods and 7 cubes.",
@@ -309,7 +331,26 @@
    "The number is 257."
   ],
   "answer": "The number is 257.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "srrmm6",
+   "make": [
+    ["Build the number: 1 flat, 15 rods and 7 cubes.", {"k": "gk", "p": [["b10", 1, 15, 7]]}],
+    ["Count 10 rods. Take them away. 10 rods make 1 flat.", {"k": "gk", "p": [["b10", 1, 15, 7, {"x": [0, 10, 0]}]]}],
+    ["Exchange the 10 rods for 1 new flat. How many flats, rods and cubes do you have now?", [{"k": "gk", "p": [["b10", 1, 15, 7, {"x": [0, 10, 0]}]]}, {"k": "gk", "p": [["row", ["t", "10 rods = 1 new flat", 28], ["b10", 1, 0, 0]]]}]]
+   ],
+   "see": [
+    ["Look at the blocks. The big flat is 100.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20]], "crop": [-6, -6, 304, 104]}],
+    ["Count the rods.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H257 V68 H76 Z", "r"], ["t", 166.5, 84, "?", "r", 20]], "crop": [-6, -6, 304, 104]}],
+    ["There are 15 rods.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H257 V68 H76 Z", "r"], ["t", 166.5, 84, "15 rods", "r", 20]], "crop": [-6, -6, 304, 104]}],
+    ["Put a line around 10 rods. 10 tens = ?", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "?", "r", 20]], "crop": [-6, -6, 304, 104]}],
+    ["10 tens = 100.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20]], "crop": [-6, -6, 304, 104]}],
+    ["5 rods are outside the line. 5 tens = ?", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20], ["path", "M199.5,0 H257 V68 H199.5 Z", "g"], ["t", 228.0, 84, "?", "g", 20]], "crop": [-6, -6, 304, 104]}],
+    ["5 tens = 50.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["t", 137, 84, "100", "r", 20], ["path", "M199.5,0 H257 V68 H199.5 Z", "g"], ["t", 228.0, 84, "50", "g", 20]], "crop": [-6, -6, 304, 104]}],
+    ["So count the cubes. Then add all the parts. Write the number.", {"k": "own", "marks": [["t", 34, 84, "100", "g", 20], ["t", 137, 84, "100", "r", 20], ["path", "M76,0 H198 V68 H76 Z", "r"], ["path", "M199.5,0 H257 V68 H199.5 Z", "g"], ["t", 228.0, 84, "50", "g", 20], ["t", 276.5, 84, "?", "r", 20]], "crop": [-6, -6, 304, 104]}]
+   ]
+  },
+  "fill": ["7"]
  },
  "youdo-6": {
   "goal": "We find: the value of 25 tens.",
@@ -345,8 +386,8 @@
   "goal": "We find: 2 new ways to partition 352.",
   "steps": [
    "Start: 352 = 300 + 50 + 2.",
-   "Exchange 1 hundred for 10 tens: 200 + 150 + 2.",
-   "Or exchange 1 ten for 10 ones: 300 + 40 + 12.",
+   "Exchange 1 hundred for 10 tens. How much is each part?",
+   "Start again. Exchange 1 ten for 10 ones. How much is each part?",
    "So 352 = 200 + 150 + 2 and 352 = 300 + 40 + 12."
   ],
   "why": "An exchange moves value to a smaller place; the whole stays 352.",
@@ -355,6 +396,62 @@
    "Or exchange 1 ten.",
    "Both still make 352."
   ],
-  "answer": "For example 200 + 150 + 2 · 300 + 40 + 12"
+  "answer": "For example 200 + 150 + 2 · 300 + 40 + 12",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "352 = 200 + 150 + 2", 34], ["eq", "352 = 300 + 40 + 12", 34]]}]
+ },
+ "warm-3": {
+  "goal": "We find: 75 − 40 = ?",
+  "steps": [
+   "Take away the tens: 7 − 4 = 3 tens.",
+   "The ones stay the same: 5.",
+   "So 75 − 40 = 35."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "75 − 40 = 35."
+  ],
+  "answer": "75 − 40 = 35.",
+  "keep": [0, 0, {"k": "gk", "p": [["nl", 25, 85, 10, {"j": [[75, 65, "−10", 0], [65, 55, "−10", 0], [55, 45, "−10", 0], [45, 35, "−10", 0]], "m": {"75": "r", "35": "b"}, "l": []}], ["eq", "75 − 40 = {b:35}", 38]]}]
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten = ? ones",
+  "steps": [
+   "1 ten is 1 rod.",
+   "Count the small cubes in the rod: 1, 2, 3 ... 10.",
+   "So circle 10 ones. 1 ten is the same as 10 ones."
+  ],
+  "why": "A ten rod is 10 ones snapped together.",
+  "say": [
+   "1 ten is 1 rod.",
+   "1 ten is 10 ones."
+  ],
+  "answer": "1 ten is the same as 10 ones.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 ten"}]]}, 0, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 ten"}], ["b10", 0, 0, 10, {"lab": "10 ones"}], {"gap": 60}], ["eq", "1 ten = {b:10} ones", 32], ["opt", ["1 one", "10 ones", "100 ones"], {}]]}]
+ },
+ "warm-2": {
+  "goal": "We find: how many dirhams there are.",
+  "steps": [
+   "10 + 10 = 20.",
+   "20 + 5 = 25.",
+   "So 25 + 1 + 1 = 27. There are 27 dirhams."
+  ],
+  "why": "We count the biggest coins first, then count on the small ones.",
+  "say": [
+   "10, 20.",
+   "25.",
+   "26, 27 dirhams."
+  ],
+  "answer": "There are 27 dirhams.",
+  "pic": {
+   "fp": "1k5nkmv",
+   "see": [
+    ["Look at the 5 coins. Read the value on each coin.", {"k": "own"}],
+    ["Count the big coins first: 10, 20. Then count on 5. This is 25.", {"k": "own", "marks": [["t", 34, 86, "10", "g", 26], ["t", 104, 86, "20", "g", 26], ["t", 173, 86, "25", "g", 26]], "crop": [-6, -8, 346, 112]}],
+    ["So count on 1 and 1 more. Write how many dirhams.", {"k": "own", "marks": [["t", 34, 86, "10", "g", 26], ["t", 104, 86, "20", "g", 26], ["t", 173, 86, "25", "g", 26], ["t", 271, 86, "?", "r", 26], ["path", "M210,6 H332 V66 H210 Z", "r"]], "crop": [-6, -8, 346, 112]}]
+   ]
+  },
+  "fill": ["27"]
  }
 }

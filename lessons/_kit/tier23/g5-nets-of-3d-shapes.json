@@ -26,6 +26,8 @@
   "af02dce2e9": "Choice of 2: show only a) cube and b) cuboid. Ask, are all the faces squares?",
   "e90555534b": "Prerequisite first: hold a triangular prism; count the rectangles, then the triangle ends.",
   "3ba57c536a": "Choice of 2: show only B and one prism. Ask, which has a point?",
-  "6175f2581e": "Partly done: 4 squares in a row are drawn. Student adds 1 above and 1 below."
+  "6175f2581e": "Partly done: 4 squares in a row are drawn. Student adds 1 above and 1 below.",
+  "fef3f40299": "Choice of 2: show only a) square-based pyramid and d) triangular-based pyramid. Ask, is there a square?",
+  "d91dd111d4": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

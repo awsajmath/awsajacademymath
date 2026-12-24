@@ -1,0 +1,1366 @@
+{
+ "id": "G5_Nets_of_3D_shapes",
+ "module": "g5_nets_of_3d_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"A net has 4 triangles and no other faces. Which 3D shape does it make? Circle.\",\n work=mc([\"square-based pyramid\", \"triangular prism\", \"cube\", \"triangular-based pyramid\"]), a=\"d) triangular-based pyramid\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular pyramid&quot;, &quot;show&quot;: [&quot;faces2d&quot;]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular pyramid&quot;, &quot;show&quot;: [&quot;net&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Squares&quot;, &quot;Rectangles&quot;, &quot;Triangles&quot;], &quot;rows&quot;: [&quot;square-based pyramid&quot;, &quot;triangular prism&quot;, &quot;cube&quot;, &quot;triangular-based pyramid&quot;], &quot;data&quot;: [[&quot;1&quot;, &quot;0&quot;, &quot;4&quot;], [&quot;0&quot;, &quot;3&quot;, &quot;2&quot;], [&quot;6&quot;, &quot;0&quot;, &quot;0&quot;], [&quot;0&quot;, &quot;0&quot;, &quot;4&quot;]], &quot;corner&quot;: &quot;3D shape&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;3D shape&quot;, &quot;Squares&quot;, &quot;Rectangles&quot;, &quot;Triangles&quot;], &quot;rows&quot;: [[&quot;square-based pyramid&quot;, &quot;1&quot;, &quot;0&quot;, &quot;4&quot;], [&quot;triangular prism&quot;, &quot;0&quot;, &quot;3&quot;, &quot;2&quot;], [&quot;cube&quot;, &quot;6&quot;, &quot;0&quot;, &quot;0&quot;], [&quot;triangular-based pyramid&quot;, &quot;0&quot;, &quot;0&quot;, &quot;4&quot;]], &quot;hl&quot;: [-1, -1, [0, 1, 2], 3], &quot;say&quot;: [&quot;The net has {4 triangles} and {no other faces}.&quot;, &quot;Look at the faces of each shape in the table. Find the same numbers.&quot;, &quot;A square-based pyramid has 1 square. A triangular prism has 3 rectangles. A cube has 6 squares. They |do not match|.&quot;, &quot;The net makes [a triangular-based pyramid]. // It has 4 faces, and all of them are triangles. // *4* triangles, *0* squares: a triangular-based pyramid.&quot;], &quot;eq&quot;: [&quot;The net makes:&quot;, &quot;a triangular-based pyramid&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem we go from faces to the shape.</p><h4>Teaching point</h4><p>4 faces: 4 triangles and no square. That is a triangular-based pyramid: d).</p><h4>How to do it</h4><ol><li>Count the faces: 4.</li><li>No square.</li><li>Circle d).</li></ol><h4>ELL access</h4><p>Students say: “4 faces, / *all triangles*: / a [triangular-based pyramid]. | It makes a [triangular-based pyramid]. / I circle [d].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only a) square-based pyramid and d) triangular-based pyramid. Ask, is there a square?</p><h4>Watch for</h4><p>Circling a). Response: “A square-based pyramid has 1 square too.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular pyramid&quot;, &quot;show&quot;: [&quot;net&quot;]}, {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular pyramid&quot;, &quot;show&quot;: [&quot;faces2d&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Hold a real triangular-based pyramid. Touch and count each face: 4 triangles.</li><li>Cut out the net (squared paper). Fold it up around the pyramid.</li><li>Check: every face is covered once, no overlap, no gap.</li></ol><h5>Visual</h5><ol><li>Draw the net. Color all the faces the same color (4 triangles).</li><li>Mark with an arrow which way each face folds.</li></ol><h5>Teacher words</h5><p>“Each shape in the net becomes one face of the pyramid.”</p></details>",
+   "steps": {
+    "goal": "We find: the 3D shape that the net makes.",
+    "steps": [
+     "The net has 4 triangles. That is 4 faces.",
+     "A cube has 6 squares. A triangular prism has 3 rectangles. No.",
+     "A square-based pyramid has 4 triangles, but it has 1 square too. No.",
+     "A triangular-based pyramid has 4 faces, and all of them are triangles. Yes.",
+     "So the net makes d) a triangular-based pyramid."
+    ],
+    "why": "A net shows every face of the shape, flat. We match the faces.",
+    "say": [
+     "Count the faces.",
+     "Look at the shape of each face."
+    ],
+    "answer": "d) triangular-based pyramid",
+    "pic": {
+     "fp": "1mqvtps",
+     "make": [
+      [
+       "Cut out 4 triangles the same size, with equal sides. Put 1 triangle in the middle.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         12
+        ],
+        "y": [
+         0,
+         8
+        ],
+        "noax": true,
+        "polys": [
+         {
+          "p": [
+           [
+            6,
+            0.5
+           ],
+           [
+            8,
+            3.96
+           ],
+           [
+            4,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "1"
+         }
+        ]
+       }
+      ],
+      [
+       "Tape the other 3 triangles to the 3 sides of triangle 1.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         12
+        ],
+        "y": [
+         0,
+         8
+        ],
+        "noax": true,
+        "polys": [
+         {
+          "p": [
+           [
+            6,
+            0.5
+           ],
+           [
+            8,
+            3.96
+           ],
+           [
+            4,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "1"
+         },
+         {
+          "p": [
+           [
+            2,
+            0.5
+           ],
+           [
+            6,
+            0.5
+           ],
+           [
+            4,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "2"
+         },
+         {
+          "p": [
+           [
+            6,
+            0.5
+           ],
+           [
+            10,
+            0.5
+           ],
+           [
+            8,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "3"
+         },
+         {
+          "p": [
+           [
+            4,
+            3.96
+           ],
+           [
+            8,
+            3.96
+           ],
+           [
+            6,
+            7.43
+           ]
+          ],
+          "c": "p",
+          "t": "4"
+         }
+        ]
+       }
+      ],
+      [
+       "Fold up the 3 triangles. The 3 points meet at the top. Touch every face.",
+       {
+        "+": 1
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw the net. Count the faces: 4 triangles. That is 4 faces.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         12
+        ],
+        "y": [
+         0,
+         8
+        ],
+        "noax": true,
+        "polys": [
+         {
+          "p": [
+           [
+            6,
+            0.5
+           ],
+           [
+            8,
+            3.96
+           ],
+           [
+            4,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "1"
+         },
+         {
+          "p": [
+           [
+            2,
+            0.5
+           ],
+           [
+            6,
+            0.5
+           ],
+           [
+            4,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "2"
+         },
+         {
+          "p": [
+           [
+            6,
+            0.5
+           ],
+           [
+            10,
+            0.5
+           ],
+           [
+            8,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "3"
+         },
+         {
+          "p": [
+           [
+            4,
+            3.96
+           ],
+           [
+            8,
+            3.96
+           ],
+           [
+            6,
+            7.43
+           ]
+          ],
+          "c": "p",
+          "t": "4"
+         }
+        ]
+       }
+      ],
+      [
+       "Look at a) and c). Top row: the faces of a square-based pyramid. Under it: the faces of a cube.",
+       [
+        {
+         "k": "shape",
+         "shapes": [
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             2
+            ],
+            [
+             0,
+             2
+            ]
+           ],
+           "c": "g"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          }
+         ]
+        },
+        {
+         "k": "shape",
+         "shapes": [
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             2
+            ],
+            [
+             0,
+             2
+            ]
+           ],
+           "c": "g"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             2
+            ],
+            [
+             0,
+             2
+            ]
+           ],
+           "c": "g"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             2
+            ],
+            [
+             0,
+             2
+            ]
+           ],
+           "c": "g"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             2
+            ],
+            [
+             0,
+             2
+            ]
+           ],
+           "c": "g"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             2
+            ],
+            [
+             0,
+             2
+            ]
+           ],
+           "c": "g"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             2
+            ],
+            [
+             0,
+             2
+            ]
+           ],
+           "c": "g"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at b) and d). Top row: the faces of a triangular prism. Under it: the faces of a triangular-based pyramid.",
+       [
+        {
+         "k": "shape",
+         "shapes": [
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             4
+            ],
+            [
+             0,
+             4
+            ]
+           ],
+           "c": "o"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             4
+            ],
+            [
+             0,
+             4
+            ]
+           ],
+           "c": "o"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             4
+            ],
+            [
+             0,
+             4
+            ]
+           ],
+           "c": "o"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          }
+         ]
+        },
+        {
+         "k": "shape",
+         "shapes": [
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          },
+          {
+           "p": [
+            [
+             0,
+             0
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             1,
+             1.73
+            ]
+           ],
+           "c": "p"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Write the faces of each shape in a table.",
+       {
+        "k": "tab",
+        "head": [
+         "shape",
+         "faces"
+        ],
+        "first": true,
+        "rows": [
+         [
+          "a) square-based pyramid",
+          "1 square, 4 triangles"
+         ],
+         [
+          "b) triangular prism",
+          "3 rectangles, 2 triangles"
+         ],
+         [
+          "c) cube",
+          "6 squares"
+         ],
+         [
+          "d) triangular-based pyramid",
+          "4 triangles"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the shape with the same faces as the net.",
+       {
+        "k": "grid",
+        "x": [
+         -4,
+         16
+        ],
+        "y": [
+         0,
+         8
+        ],
+        "noax": true,
+        "polys": [
+         {
+          "p": [
+           [
+            6,
+            0.5
+           ],
+           [
+            8,
+            3.96
+           ],
+           [
+            4,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "1"
+         },
+         {
+          "p": [
+           [
+            2,
+            0.5
+           ],
+           [
+            6,
+            0.5
+           ],
+           [
+            4,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "2"
+         },
+         {
+          "p": [
+           [
+            6,
+            0.5
+           ],
+           [
+            10,
+            0.5
+           ],
+           [
+            8,
+            3.96
+           ]
+          ],
+          "c": "p",
+          "t": "3"
+         },
+         {
+          "p": [
+           [
+            4,
+            3.96
+           ],
+           [
+            8,
+            3.96
+           ],
+           [
+            6,
+            7.43
+           ]
+          ],
+          "c": "p",
+          "t": "4"
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        12
+       ],
+       "y": [
+        0,
+        8
+       ],
+       "noax": true,
+       "polys": [
+        {
+         "p": [
+          [
+           6,
+           0.5
+          ],
+          [
+           8,
+           3.96
+          ],
+          [
+           4,
+           3.96
+          ]
+         ],
+         "c": "p",
+         "t": "1"
+        },
+        {
+         "p": [
+          [
+           2,
+           0.5
+          ],
+          [
+           6,
+           0.5
+          ],
+          [
+           4,
+           3.96
+          ]
+         ],
+         "c": "p",
+         "t": "2"
+        },
+        {
+         "p": [
+          [
+           6,
+           0.5
+          ],
+          [
+           10,
+           0.5
+          ],
+          [
+           8,
+           3.96
+          ]
+         ],
+         "c": "p",
+         "t": "3"
+        },
+        {
+         "p": [
+          [
+           4,
+           3.96
+          ],
+          [
+           8,
+           3.96
+          ],
+          [
+           6,
+           7.43
+          ]
+         ],
+         "c": "p",
+         "t": "4"
+        }
+       ]
+      },
+      [
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            2
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "c": "g"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            2
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "c": "g"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            2
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "c": "g"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            2
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "c": "g"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            2
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "c": "g"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            2
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "c": "g"
+         }
+        ]
+       },
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            4
+           ],
+           [
+            0,
+            4
+           ]
+          ],
+          "c": "o"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            4
+           ],
+           [
+            0,
+            4
+           ]
+          ],
+          "c": "o"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            2,
+            4
+           ],
+           [
+            0,
+            4
+           ]
+          ],
+          "c": "o"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            1,
+            1.73
+           ]
+          ],
+          "c": "p"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            1,
+            1.73
+           ]
+          ],
+          "c": "p"
+         }
+        ]
+       }
+      ],
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           2,
+           2
+          ],
+          [
+           0,
+           2
+          ]
+         ],
+         "c": "g"
+        },
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           1,
+           1.73
+          ]
+         ],
+         "c": "p"
+        },
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           1,
+           1.73
+          ]
+         ],
+         "c": "p"
+        },
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           1,
+           1.73
+          ]
+         ],
+         "c": "p"
+        },
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           1,
+           1.73
+          ]
+         ],
+         "c": "p"
+        }
+       ]
+      },
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           1,
+           1.73
+          ]
+         ],
+         "c": "p"
+        },
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           1,
+           1.73
+          ]
+         ],
+         "c": "p"
+        },
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           1,
+           1.73
+          ]
+         ],
+         "c": "p"
+        },
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           1,
+           1.73
+          ]
+         ],
+         "c": "p"
+        }
+       ]
+      },
+      {
+       "k": "grid",
+       "x": [
+        -4,
+        16
+       ],
+       "y": [
+        0,
+        8
+       ],
+       "noax": true,
+       "polys": [
+        {
+         "p": [
+          [
+           6,
+           0.5
+          ],
+          [
+           8,
+           3.96
+          ],
+          [
+           4,
+           3.96
+          ]
+         ],
+         "c": "p",
+         "t": "1"
+        },
+        {
+         "p": [
+          [
+           2,
+           0.5
+          ],
+          [
+           6,
+           0.5
+          ],
+          [
+           4,
+           3.96
+          ]
+         ],
+         "c": "p",
+         "t": "2"
+        },
+        {
+         "p": [
+          [
+           6,
+           0.5
+          ],
+          [
+           10,
+           0.5
+          ],
+          [
+           8,
+           3.96
+          ]
+         ],
+         "c": "p",
+         "t": "3"
+        },
+        {
+         "p": [
+          [
+           4,
+           3.96
+          ],
+          [
+           8,
+           3.96
+          ],
+          [
+           6,
+           7.43
+          ]
+         ],
+         "c": "p",
+         "t": "4"
+        }
+       ]
+      }
+     ]
+    },
+    "ask": "A net has 4 triangles and no other faces. Which 3D shape does it make? Circle. // {a) square-based pyramid|b) triangular prism|c) cube|*d) triangular-based pyramid}"
+   },
+   "g3": {
+    "say": "All 4 faces are triangles.",
+    "ask": "What shape does it make?",
+    "right": "d) triangular-based pyramid",
+    "mistake": "Chooses square-based pyramid: sees the 4 triangles and forgets it has a square too."
+   },
+   "materials": "1 triangular-based pyramid per group, 1 sheet of grid paper"
+  }
+ ]
+}

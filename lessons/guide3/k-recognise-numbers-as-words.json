@@ -27,5 +27,5 @@
   {"n": 25, "say": "Let's check Rashid.", "ask": "Is Rashid right?", "look_for": {"right": "False. 7 is less than 10.", "mistake": "Circles True: thinks a long word means a big number."}},
   {"n": 26, "say": "Let's put the number words in order.", "ask": "What are the numerals in order?", "look_for": {"right": "1, 2, 3", "mistake": "Writes 3, 1, 2 (copying the order)."}},
   {"n": 27, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "five", "mistake": "Guesses without looking at the picture."}},
-  {"n": 28, "say": "Let's check Maha.", "ask": "Is Maha right?", "look_for": {"right": "False. The word is five.", "mistake": "Circles True: mixes up four and five (both start with f)."}}
+  {"n": 28, "say": "Let's check Dana.", "ask": "Is Dana right?", "look_for": {"right": "False. The word is seven.", "mistake": "Circles True: mixes up six and seven (both start with s)."}}
  ]}

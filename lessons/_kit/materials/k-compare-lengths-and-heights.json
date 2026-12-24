@@ -7,6 +7,7 @@
   "cubes",
   "string",
   "containers",
+  "objects",
   "counters"
  ],
  "materials": [
@@ -20,7 +21,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Stand 2 cube towers of 4 and 6 for the flowers.",
+   "example": "Build a train of 3 cubes and a train of 5 cubes.",
    "sources": [
     "Warm-up 3",
     "Check 5",
@@ -60,10 +61,27 @@
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "Stand a bottle up: “tall”.",
+   "example": "Stand a bottle up.",
    "sources": [
     "Check 7",
     "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Hold a teddy in one hand and a leaf in the other.",
+   "sources": [
+    "You Do (slide 16)",
+    "3 · ★★",
+    "Exit 1"
    ]
   },
   {

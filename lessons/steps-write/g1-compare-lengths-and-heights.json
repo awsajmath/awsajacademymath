@@ -249,17 +249,18 @@
   "steps": [
    "Eman compares 15 and 2, but the units are not the same.",
    "1 m = 100 cm.",
-   "15 cm is less than 100 cm, so it is less than 1 m.",
-   "2 m is more than 1 m.",
+   "15 cm is less than 100 cm. The pencil is less than 1 m.",
+   "The tree is 2 m. That is more than 1 m.",
    "So circle False. 2 m is longer than 15 cm."
   ],
   "why": "Look at the units first. A meter is much longer than a centimeter.",
   "say": [
-   "Look at the unit.",
-   "A meter is much longer",
-   "than a centimeter."
+   "Look at the units first.",
+   "A meter is longer than a centimeter.",
+   "2 m is longer than 15 cm."
   ],
-  "answer": "False. 2 m is longer than 15 cm."
+  "answer": "False. 2 m is longer than 15 cm.",
+  "keep": [0, 1, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "bar", "rows": [{"lab": "tree 2 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "gk", "p": [["bar", [["tree 2 m", [[200, "200 cm", "g"]]], ["pencil", [[15, "15", "r"]]]]], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We decide: which word fits?",
@@ -275,7 +276,8 @@
    "Less length is shorter."
   ],
   "answer": "A is shorter than B.",
-  "note": "The card text shows only \"Circle the word.\"; the lengths (6 cm and 11 cm) and the sentence are in the picture, taken from the guide. The answer \"shorter\" is from the key."
+  "note": "The card text shows only \"Circle the word.\"; the lengths (6 cm and 11 cm) and the sentence are in the picture, taken from the guide. The answer \"shorter\" is from the key.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["A", [[6, "6 cm", "o"]]], ["B", [[11, "11 cm", "g"]]]]], ["eq", "6 cm < 11 cm", 32]]}, 2]
  },
  "youdo-3": {
   "goal": "We find: <, > or = for the two lengths.",
@@ -298,16 +300,18 @@
   "steps": [
    "Jaber compares 8 and 10, but the units are not the same.",
    "1 m = 100 cm. A meter is longer than a centimeter.",
-   "10 cm is less than 100 cm, so it is less than 1 m.",
+   "10 cm is less than 100 cm. It is less than 1 m.",
    "8 m is more than 1 m.",
    "So write longer, then longer: 8 m is longer than 10 cm."
   ],
   "why": "Look at the units first. A meter is much longer than a centimeter.",
   "say": [
-   "A meter is much longer",
-   "than a centimeter."
+   "Look at the units first.",
+   "A meter is longer than a centimeter.",
+   "8 m is longer than 10 cm."
   ],
-  "answer": "A meter is longer than a centimeter. So 8 m is longer than 10 cm."
+  "answer": "A meter is longer than a centimeter. So 8 m is longer than 10 cm.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["1 m", [[100, "100 cm", "g"]]], ["10 cm", [[10, "", "r"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[8, "8 m", "g"]]], ["1 m", [[1, "1 m", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[800, "8 m", "g"]]], ["10 cm", [[10, "", "r"]]]]], ["eq", "A meter is {b:longer} than a centimeter.", 26], ["eq", "8 m is {b:longer} than 10 cm.", 26]]}]
  },
  "warm-2": {
   "goal": "We find: < or > for 41 and 19.",
@@ -338,6 +342,74 @@
    "It is 6 cm long."
   ],
   "answer": "The pencil is 6 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
+ },
+ "pre-1": {
+  "goal": "We decide: which is more, 9 or 6?",
+  "steps": [
+   "Count up: 6, 7, 8, 9.",
+   "9 comes after 6.",
+   "So 9 > 6."
+  ],
+  "why": "9 is greater than 6.",
+  "say": [
+   "Which number is more?",
+   "9 is greater than 6."
+  ],
+  "answer": "9 > 6.",
+  "keep": [{"k": "gk", "p": [["trk", ["6", "7", "8", "9"], {"j": "+1"}]]}, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [], "m": {"6": "b", "9": "r"}, "l": 1}]]}, {"k": "gk", "p": [["col", ["cu", [[9, "r"]]], ["cu", [[6, "b"]]]], ["cmp", "9", "6"]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: the lengths in order, shortest first.",
+  "steps": [
+   "They start at the same line.",
+   "Read the length of A, B and C on the card.",
+   "A is the least. B is the greatest.",
+   "So the order is A, C, B."
+  ],
+  "why": "Same unit: order the numbers from least to greatest.",
+  "say": [
+   "I find the shortest first.",
+   "The order is A, C, B."
+  ],
+  "answer": "The order is A, C, B.",
+  "note": "The lengths are only in the picture, and the guide's teaching point is cut off at a \"<\" sign. The order A, C, B is from the key.",
+  "ask": "Order the lengths. Start with the shortest. [A] [C] [B]"
+ },
+ "youdo-9": {
+  "goal": "We decide: is Khalid right that the pen is longer?",
+  "steps": [
+   "Khalid compares 14 and 3, but the units are not the same.",
+   "1 m = 100 cm.",
+   "14 cm is less than 100 cm. The pen is less than 1 m.",
+   "The car is 3 m. That is more than 1 m.",
+   "So circle False. 3 m is longer than 14 cm."
+  ],
+  "why": "Look at the units first. A meter is much longer than a centimeter.",
+  "say": [
+   "Look at the units first.",
+   "A meter is longer than a centimeter.",
+   "3 m is longer than 14 cm."
+  ],
+  "answer": "False. 3 m is longer than 14 cm.",
+  "pic": {"fp": "1v4w073", "first": true, "write": [{"k": "cards", "items": [["3 m", "car"], ["14 cm", "pen"]], "now": [0, 1]}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}]}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}, {"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]], "see": [["Read the 2 lengths. Are the units the same?", {"k": "cards", "items": [["3 m", "car"], ["14 cm", "pen"]], "now": [0, 1]}], ["Draw 1 m and the pen. Is the pen longer than 1 m?", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}], ["Draw 3 m for the car. Which bar is longer?", {"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}], ["So is Khalid right? Circle True or False.", [{"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "make": [["Get a meter stick. 1 m is 100 cm.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}]}], ["Put a pen next to it. The pen is 14 cm.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}], ["Put 3 meter sticks in a line. This is the car.", {"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}]]},
+  "ask": "Khalid says: “The car is 3 m. The pen is 14 cm. The pen is longer because 14 > 3.” // Circle True or False. {True|*False}"
+ },
+ "pre-0": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "Put one end of the crayon at 0.",
+   "Look at the other end.",
+   "It stops at 5.",
+   "So the crayon is 5 cm long."
+  ],
+  "why": "We start at 0. The number at the end tells how long.",
+  "say": [
+   "Start at 0.",
+   "Read the end.",
+   "The crayon is 5 cm long."
+  ],
+  "answer": "The crayon is 5 cm long."
  }
 }

@@ -243,7 +243,7 @@ L["warm4_guides"] = [
         point="1 less is the number just before: 59, 60.", ell="Frame: “1 less than 60 is 59.”", tier2="Count back on a hundred square: 60, 59.",
         watch="Writing 61 or 50. Say: “1 less: one step back.”", tools=[{"k": "numbertrack", "from": 57, "to": 62, "marker": 60}],
         support=dict(concrete=["Build 60: 6 rods.", "Take 1 away: swap a rod for 10 cubes and take 1 cube.", "Count: 5 rods and 9 cubes is 59."],
-                     visual=["Draw a track 57 to 62. Ring 60.", "Hop 1 left: 59."], say="“1 less than 60 is 59. It comes just before 60.”",
+                     visual=["Draw a track 57 to 62. Ring 60.", "Jump 1 left: 59."], say="“1 less than 60 is 59. It comes just before 60.”",
                      tools=[{"k": "hundred", "shade": [59, 60]}, BU(60)])),
     _gd(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides: 3.", "Circle the triangle."],
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
@@ -369,7 +369,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='19 is ___ 41.', correct_when='Says it: 19 < 41 (19 is less than 41)', tool={'k': 'compare', 'a': 19, 'b': 41}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='It is ___.', correct_when='Says it: 75 68', tool={'k': 'compare', 'a': 75, 'b': 68}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tamim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Compare the tens first: 1 ten < 4 tens, so 19 < 41.', tool={'k': 'compare', 'a': 19, 'b': 41}),
-        dict(mode='point', prompt='Point to the is that true.', correct_when='Points to b) 51 > 24', tool={'k': 'compare', 'a': 51, 'b': 24}),
+        dict(mode='point', prompt='Point to the true one.', correct_when='Points to b) 51 > 24', tool={'k': 'compare', 'a': 51, 'b': 24}),
     ],
     "youdo": [
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='30 is ___ 60.', correct_when='Says it: 30 < 60 (30 is less than 60)', tool={'k': 'compare', 'a': 30, 'b': 60}),

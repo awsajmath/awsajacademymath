@@ -151,10 +151,8 @@
  "ido-0": {
   "goal": "We find: the capacity and the volume of the jug.",
   "steps": [
-   "Capacity is the top mark of the jug.",
-   "The top mark is 1,000 mL.",
-   "Volume is the water line.",
-   "The water line is at 600 mL.",
+   "Capacity is how much the jug can hold. Read the top mark.",
+   "Volume is the water in the jug now. Read the mark at the top of the water.",
    "So the capacity is 1,000 mL. The volume is 600 mL."
   ],
   "why": "The capacity is the most the jug holds. The volume is the water in it now.",
@@ -163,7 +161,20 @@
    "Volume is the water line."
   ],
   "answer": "The capacity is 1,000 mL and the volume is 600 mL.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "pic": {
+   "fp": "1hapi32",
+   "make": [
+    ["Take an empty jug. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
+    ["Point to the top mark. The jug can hold this much. This is the capacity.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
+    ["Pour some water into the jug. The amount of water is the volume.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 600, "unit": "mL", "lab": 200, "t": ""}]}]
+   ],
+   "see": [
+    ["Look at the jug. The numbers show mL.", {"k": "own"}],
+    ["Capacity is how much the jug can hold. Look at the top mark.", {"k": "own", "marks": [["ring", -6, 30, 118, 38]], "crop": [-24, 0, 360, 340]}],
+    ["Volume is how much water is in the jug now. Look at the top of the water.", {"k": "own", "marks": [["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}],
+    ["So read the 2 marks. Write the capacity and the volume.", {"k": "own", "marks": [["ring", -6, 30, 118, 38], ["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the volume of water.",
@@ -195,7 +206,8 @@
    "Same units first.",
    "1 L is 1,000 mL."
   ],
-  "answer": "False. 1 L = 1,000 mL, so 1 L is more."
+  "answer": "False. 1 L = 1,000 mL, so 1 L is more.",
+  "keep": [-1, 0, 1, {"k": "gk", "p": [["bar", [["500 mL", [[500, "500 mL", "r"]]], ["1 L", [[1000, "1,000 mL", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["500 mL", [[500, "500 mL", "r"]]], ["1 L", [[1000, "1,000 mL", "b"]]]]], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We find: the volume of water.",
@@ -225,7 +237,8 @@
    "Half a liter is 500 mL.",
    "Half a liter < 600 mL."
   ],
-  "answer": "Half a liter < 600 mL, because half a liter is 500 mL."
+  "answer": "Half a liter < 600 mL, because half a liter is 500 mL.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[1, "1,000 mL", "b"]]]], {"top": "1 L"}]]}, {"k": "gk", "p": [["bar", [["", [[1, "500 mL", "r"], [1, "500 mL", "k"]]]], {"top": "1 L = 1,000 mL"}], ["t", "half a liter = 500 mL", "k", 24]]}, {"k": "gk", "p": [["bar", [["half a liter", [[500, "500 mL", "r"]]], ["600 mL", [[600, "600 mL", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["half a liter", [[500, "500 mL", "r"]]], ["600 mL", [[600, "600 mL", "b"]]]], {}], ["cmp", "half a liter", "600 mL"]]}]
  },
  "exit-1": {
   "goal": "We decide: which is more, half a liter or 400 mL?",
@@ -241,7 +254,8 @@
    "Half a liter is more."
   ],
   "answer": "Half a liter is more, because half a liter is 500 mL.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L = 1,000 mL"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}]}, [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 400, "unit": "mL", "t": "400 mL"}]}, {"k": "pv", "cols": "H T O", "rows": [["half a liter", "500"], ["400 mL", "400"]], "hl": ["H"]}], [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 400, "unit": "mL", "t": "400 mL"}]}, {"k": "gk", "p": [["opt", [["half a liter", "now"], "400 mL"], {"per": 4}]]}, {"k": "eq", "rows": ["half a liter = 500 mL"]}]]
  },
  "youdo-2": {
   "goal": "We find: the capacity of the jug.",
@@ -256,7 +270,21 @@
    "The capacity is 500 mL."
   ],
   "answer": "The capacity is 500 mL.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "8y6iyn",
+   "make": [
+    ["Take an empty jug. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 0, "unit": "mL", "lab": 100, "t": ""}]}],
+    ["Pour water up to 300. This is the volume: the water in the jug now.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 300, "unit": "mL", "lab": 100, "t": ""}]}],
+    ["Can the jug hold more water? Point to the highest mark.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 300, "unit": "mL", "lab": 100, "t": ""}]}]
+   ],
+   "see": [
+    ["Look at the jug. The numbers show mL.", {"k": "own"}],
+    ["The water is at 300 mL. This is the volume. It is not the capacity.", {"k": "own", "marks": [["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}],
+    ["The capacity is how much the jug can hold when it is full. Go up to the top mark.", {"k": "own", "marks": [["arrow", 171, 140, 171, 58, "r"], ["line", 80, 50, 262, 50, "r"]]}],
+    ["So read the number at the top mark. Write the capacity.", {"k": "own", "marks": [["ring", -6, 30, 118, 38]], "crop": [-24, 0, 360, 340]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is each sentence true or false?",
@@ -271,7 +299,8 @@
    "Same units first.",
    "1 L is 1,000 mL."
   ],
-  "answer": "2 L = 2,000 mL is true. 4 L < 400 mL is false, because 4 L = 4,000 mL."
+  "answer": "2 L = 2,000 mL is true. 4 L < 400 mL is false, because 4 L = 4,000 mL.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[1000, "1,000 mL", "b"]]]], {"top": "1 L"}]]}, {"k": "gk", "p": [["bar", [["", [[1000, "1,000 mL", "b"], [1000, "1,000 mL", "b"]]]], {"top": "2 L"}], ["eq", "2 L = 2,000 mL", 32]]}, {"k": "gk", "p": [["bar", [["4 L", [[1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"]]], ["400 mL", [[400, "400", "r"]]]], {}], ["eq", "4,000 mL > 400 mL", 32]]}, {"k": "gk", "p": [["col", ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "2 L = 2,000 mL", 34], {"gap": 40}], ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "4 L < 400 mL", 34], {"gap": 40}]], ["eq", "4 L = {b:4,000} mL", 30]]}]
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -335,5 +364,35 @@
    "56 + 32 = 88."
   ],
   "answer": "56 + 32 = 88."
+ },
+ "pre-0": {
+  "goal": "We decide: which is more, 350 or 400?",
+  "steps": [
+   "Start with the greatest place.",
+   "Look at the hundreds: 3 and 4. 4 is more.",
+   "So 350 < 400."
+  ],
+  "why": "350 is less than 400.",
+  "say": [
+   "Start with the greatest place.",
+   "350 is less than 400."
+  ],
+  "answer": "350 < 400.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "0"], ["4", "0", "0"]], {}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "0"], ["4", "0", "0"]], {"hl": 0}], ["cmp", "350", "400"]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "0"], ["4", "0", "0"]], {"hl": 0}], ["cmp", "350", "400"]]}]
+ },
+ "warm-3": {
+  "goal": "We find: how many inches are in 1 foot.",
+  "steps": [
+   "A foot ruler is 1 foot long.",
+   "Count the inches on the ruler.",
+   "So circle 12 inches. 1 foot = 12 inches."
+  ],
+  "why": "A foot ruler has 12 inches.",
+  "say": [
+   "Count the inches: 12.",
+   "1 foot is 12 inches."
+  ],
+  "answer": "1 foot is the same as 12 inches.",
+  "keep": [{"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}]]}, 0, {"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}], ["eq", "1 foot = {b:12} inches", 32], ["opt", ["10 inches", "12 inches"], {}]]}]
  }
 }

@@ -1,0 +1,141 @@
+{
+ "id": "G3_Round_to_nearest_10_100_or_1000",
+ "module": "g3_round_to_nearest_10_100_1000",
+ "items": [
+  {
+   "for": "wedo-1",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Round 4,735 to the nearest 100.\", svg=__import__(\"re\").sub(r'viewBox=\"0 0 ([\\d.]+) ([\\d.]+)\" width=\"([\\d.]+)\"', lambda m: f'viewBox=\"-6 0 {float(m[1])+12:g} {m[2]}\" width=\"{float(m[3])+12:g}\"', rline(4700, 4800, 10, value=4735, end_boxes=True, labels=[4750]), count=1), work=RF(4735),\n             a=\"4,735 is between 4,700 and 4,800. It is closer to 4,700.\",\n             notes=\"ASK: 'Which two hundreds?' Partners write 4,700 and 4,800. 'Before or after 4,750?' (before). Watch for 4,800 (looking at the ones digit 5). 'Nearest 100: check the tens: 3.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4700, &quot;to&quot;: 4800, &quot;step&quot;: 10, &quot;labels&quot;: [4700, 4750, 4800], &quot;marks&quot;: [4735]}]\"></div><h4>Introduce</h4><p>In this problem we round 4,735 to the nearest 100.</p><h4>Teaching point</h4><p>4,735 to the nearest 100 is 4,700: check the tens (3).</p><h4>How to do it</h4><ol><li>Find the 2 multiples of 100.</li><li>Check the tens digit: 0 to 4 back, 5 to 9 on.</li><li>Write the closer multiple.</li></ol><h4>Teacher words</h4><p>“Before or after 4,750?”</p><h4>ELL access</h4><p>Students say: “Nearest 100: / I check the *tens*. / 3 is less than 5. | 4,735 rounds to [4,700].” Partners say the stem together, then one alone.</p><h4>Tier 2-3 access</h4><p>Give the first step: 4,735 is between 4,700 and 4,800 is written. Student says which is closer.</p><h4>Watch for</h4><p>Answering 4,800 (looked at the 5 ones). Response: “Nearest 100: check the tens.”</p><h4>If stuck</h4><p>Reteach the prerequisite: the column to check. Write the number in a Th | H | T | O chart and put a finger on the column after the place you round to.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4700, &quot;to&quot;: 4800, &quot;step&quot;: 10, &quot;labels&quot;: [4700, 4750, 4800], &quot;marks&quot;: [4735]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 4735}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 4,735 with place value counters: 4 thousands, 7 hundreds, 3 tens, 5 ones.</li><li>Cover the tens and ones.</li><li>Read the hundred you see.</li><li>Look at the tens digit. 5 or more rounds up.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 4735}]\"></div><h5>Visual</h5><ol><li>Point to the orange arrow at 4,735.</li><li>Write the hundred before and the hundred after in the end boxes.</li><li>Point to the red halfway mark, 4,750.</li><li>Circle the closer hundred.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 4700, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [4750], &quot;marks&quot;: [4735], &quot;step&quot;: 10, &quot;to&quot;: 4800}]\"></div><h5>Teacher words</h5><p>“Nearest 100: check the tens. 3 tens is less than 5 tens.”</p><h5>More ideas</h5><p>Forced choice: 4,700 or 4,800?</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4700, &quot;to&quot;: 4800, &quot;step&quot;: 10, &quot;labels&quot;: [4700, 4750, 4800], &quot;marks&quot;: [4735]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 4735, &quot;from&quot;: 4700, &quot;to&quot;: 4800, &quot;showHalf&quot;: true}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 4735}]\"></div>",
+   "steps": {
+    "goal": "We find: 4,735 rounded to the nearest 100.",
+    "steps": [
+     "4,735 is between 4,700 and 4,800.",
+     "Mark halfway: 4,750.",
+     "4,735 is before halfway.",
+     "4,735 is closer to 4,700 than 4,800.",
+     "So 4,735 is between 4,700 and 4,800. It rounds to 4,700."
+    ],
+    "why": "4,735 is before halfway, 4,750, so it is closer to 4,700.",
+    "say": [
+     "4,735 is between 4,700 and 4,800.",
+     "It is before halfway.",
+     "4,735 rounds to 4,700."
+    ],
+    "answer": "4,735 is between 4,700 and 4,800. It rounds to 4,700.",
+    "ask": "Round 4,735 to the nearest 100. // 4,735 is between [4,700] and [4,800]. 4,735 rounds to [4,700]."
+   },
+   "g3": {
+    "say": "Let's find the two hundreds around 4,735.",
+    "ask": "Is 4,735 before or after 4,750?",
+    "right": "4,735 rounds to 4,700.",
+    "mistake": "Writes 4,800: sees the 5 and rounds up."
+   },
+   "materials": "19 place value counters"
+  },
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"Round 6,573 to the nearest 10, 100 and 1,000.\", work=R3(6573), a=\"6,570 · 6,600 · 7,000\",\n             notes=\"ASK each time: 'Which column do we check?' (ones, tens, hundreds). Partners say: 'I look at the tens column because I am rounding to the nearest 100.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 6573}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6000, &quot;to&quot;: 7000, &quot;step&quot;: 100, &quot;labels&quot;: [6000, 6500, 7000], &quot;marks&quot;: [6573]}]\"></div><h4>Introduce</h4><p>In this problem we round 6,573 three ways.</p><h4>Teaching point</h4><p>Which column? 10 → ones, 100 → tens, 1,000 → hundreds.</p><h4>How to do it</h4><ol><li>Nearest 10: check the ones.</li><li>Nearest 100: check the tens.</li><li>Nearest 1,000: check the hundreds.</li><li>Write each answer.</li></ol><h4>Teacher words</h4><p>“Which column do we check for the nearest 100?”</p><h4>Students say</h4><p>“10: check ones. 100: check tens. 1,000: check hundreds. 6,570, 6,600, 7,000.”</p><h4>ELL access</h4><p>Students say: “10: check ones. / 100: check tens. / 1,000: check *hundreds*. | [6,570], [6,600], / [7,000].” Partner A says the column, partner B rounds.</p><h4>Tier 2-3 access</h4><p>Fewer: round to the nearest 10 and 100 only. Say the column to check first.</p><h4>Watch for</h4><p>Checking the same column each time. Response: “Check the column after the one you round to.”</p><h4>If stuck</h4><p>Reteach the prerequisite: the column to check. Write the number in a Th | H | T | O chart and put a finger on the column after the place you round to.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 6573}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6500, &quot;to&quot;: 6600, &quot;step&quot;: 10, &quot;labels&quot;: [6500, 6550, 6600], &quot;marks&quot;: [6573]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 6,573 with place value counters.</li><li>Put a finger on the column after the place you round to.</li><li>5 or more rounds up. Less than 5 stays.</li><li>Round 3 times: to 10, 100 and 1,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 6573}]\"></div><h5>Visual</h5><ol><li>Draw 3 lines: 6,570 to 6,580, 6,500 to 6,600, 6,000 to 7,000.</li><li>Mark 6,573 on each.</li><li>Circle the closer end on each line.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6000, &quot;to&quot;: 7000, &quot;step&quot;: 100, &quot;labels&quot;: [6000, 6500, 7000], &quot;marks&quot;: [6573]}]\"></div><h5>Teacher words</h5><p>“Each place has its own line. Check the column after the one you round to.”</p><h5>More ideas</h5><p>Partner A says the column, partner B rounds.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 6573}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6000, &quot;to&quot;: 7000, &quot;step&quot;: 100, &quot;labels&quot;: [6000, 6500, 7000], &quot;marks&quot;: [6573]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 6573, &quot;from&quot;: 6000, &quot;to&quot;: 7000, &quot;showHalf&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: 6,573 rounded to the nearest 10, 100 and 1,000.",
+    "steps": [
+     "Nearest 10: 6,573 is between 6,570 and 6,580, before 6,575. It is nearer 6,570.",
+     "Nearest 100: 6,573 is between 6,500 and 6,600, after 6,550. It is nearer 6,600.",
+     "Nearest 1,000: 6,573 is between 6,000 and 7,000, after 6,500. It is nearer 7,000.",
+     "So 6,573 rounds to 6,570, 6,600 and 7,000."
+    ],
+    "why": "6,573 is before halfway for the nearest 10; after halfway for the nearest 100 and 1,000.",
+    "say": [
+     "Find the numbers before and after.",
+     "Mark halfway.",
+     "Go to the nearer one."
+    ],
+    "answer": "6,570, 6,600 and 7,000.",
+    "keep": [
+     -1,
+     -1,
+     -1,
+     {
+      "k": "eq",
+      "rows": [
+       "nearest 10: 6,570",
+       "nearest 100: 6,600",
+       "nearest 1,000: 7,000"
+      ]
+     }
+    ],
+    "ask": "Round 6,573 to the nearest 10, 100 and 1,000. // nearest 10: [6,570] , nearest 100: [6,600] , nearest 1,000: [7,000]"
+   },
+   "g3": {
+    "say": "Let's round 6,573 three ways.",
+    "ask": "Which digit do we check for each?",
+    "right": "6,570 · 6,600 · 7,000",
+    "mistake": "Writes 6,500 to the nearest 100: keeps the hundreds digit."
+   },
+   "materials": "21 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Round 9,540 to the nearest 1,000.\", svg=half(9000, 10000, 9540), work=RS(9540), a=\"10,000\",\n             notes=\"ASK: 'Which thousands?' (9,000 and 10,000). 'Before or after 9,500?' (after). '9,540 rounded to the nearest 1,000 is 10,000.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 9000, &quot;to&quot;: 10000, &quot;step&quot;: 100, &quot;labels&quot;: [9000, 9500, 10000], &quot;marks&quot;: [9540]}]\"></div><h4>Introduce</h4><p>In this problem we round 9,540 to the nearest 1,000.</p><h4>Teaching point</h4><p>9,540 to the nearest 1,000 is 10,000.</p><h4>How to do it</h4><ol><li>Find the 2 multiples of 1,000.</li><li>Check the hundreds digit: 0 to 4 back, 5 to 9 on.</li><li>Write the closer multiple.</li></ol><h4>Teacher words</h4><p>“9,000 or 10,000? Halfway is 9,500.”</p><h4>ELL access</h4><p>Students say: “Nearest 1,000: / I check the *hundreds*. / 5 is 5 or more. | 9,540 rounds to [10,000].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 9,000 or 10,000. Prerequisite first: say 10 thousands make 10,000.</p><h4>Watch for</h4><p>Writing 9,1000 or 1,000. Response: “The next thousand after 9,000 is 10,000.”</p><h4>If stuck</h4><p>Reteach the prerequisite: the two multiples either side. Count on a line in 10s, 100s or 1,000s and stop before and after the number.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 9000, &quot;to&quot;: 10000, &quot;step&quot;: 100, &quot;labels&quot;: [9000, 9500, 10000], &quot;marks&quot;: [9540]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 9540}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 9,540 with place value counters.</li><li>Look at the hundreds digit.</li><li>5 or more rounds up. Less than 5 stays.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 9540}]\"></div><h5>Visual</h5><ol><li>Point to the orange arrow at 9,540 on the line.</li><li>Point to the red halfway mark, 9,500.</li><li>Point to the red halfway mark, 9,500: 9,540 is just past it.</li><li>Circle the closer thousand.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 9000, &quot;to&quot;: 10000, &quot;step&quot;: 100, &quot;labels&quot;: [9000, 9500, 10000], &quot;marks&quot;: [9540]}]\"></div><h5>Teacher words</h5><p>“5 hundreds is halfway or more, so the next thousand: 10,000.”</p><h5>More ideas</h5><p>Count in thousands: 8,000, 9,000, 10,000.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 9000, &quot;to&quot;: 10000, &quot;step&quot;: 100, &quot;labels&quot;: [9000, 9500, 10000], &quot;marks&quot;: [9540]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 9540, &quot;from&quot;: 9000, &quot;to&quot;: 10000, &quot;showHalf&quot;: true}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 9540}]\"></div>",
+   "steps": {
+    "goal": "We find: 9,540 rounded to the nearest 1,000.",
+    "steps": [
+     "9,540 is between 9,000 and 10,000.",
+     "Mark halfway: 9,500.",
+     "9,540 is after halfway.",
+     "9,540 is nearer 10,000 than 9,000.",
+     "So 9,540 rounds to 10,000."
+    ],
+    "why": "9,540 is after halfway, 9,500, so it is nearer 10,000.",
+    "say": [
+     "9,540 is between 9,000 and 10,000.",
+     "It is after halfway.",
+     "9,540 rounds to 10,000."
+    ],
+    "answer": "9,540 rounds to 10,000."
+   },
+   "g3": {
+    "say": "Let's find the two thousands around 9,540.",
+    "ask": "Is 9,540 before or after 9,500?",
+    "right": "10,000",
+    "mistake": "Writes 9,000: does not see 9,540 is after halfway."
+   },
+   "materials": "18 place value counters"
+  },
+  {
+   "for": "wedo-2",
+   "k": 8,
+   "item": "dict(prompt=\"Round 6,285 to the nearest 10.\", svg=half(6280, 6290, 6285), work=RS(6285), a=\"6,290 (exactly halfway goes to the next 10)\",\n             notes=\"ASK: 'Where is 6,285?' (on halfway). 'Halfway goes to the next multiple: 6,290.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6280, &quot;to&quot;: 6290, &quot;step&quot;: 1, &quot;labels&quot;: [6280, 6285, 6290], &quot;marks&quot;: [6285]}]\"></div><h4>Introduce</h4><p>In this problem we round 6,285 to the nearest 10.</p><h4>Teaching point</h4><p>6,285 to the nearest 10: exactly halfway, so 6,290.</p><h4>How to do it</h4><ol><li>Find the 2 multiples of 10.</li><li>Check the ones digit: 0 to 4 back, 5 to 9 on.</li><li>Write the closer multiple.</li></ol><h4>Teacher words</h4><p>“Where is 6,285 on the line?”</p><h4>ELL access</h4><p>Students say: “6,285 is *halfway*. / A 5 rounds up / to the next ten. | 6,285 rounds to [6,290].”</p><h4>Tier 2-3 access</h4><p>Say it first: a 5 rounds up to the next ten. Then 85 rounds to 90, then 6,285.</p><h4>Watch for</h4><p>Answering 6,280. Response: “Halfway goes to the next 10.”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway. On a 0 to 10 line, 5 is in the middle. Halfway goes to the next multiple.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6280, &quot;to&quot;: 6290, &quot;step&quot;: 1, &quot;labels&quot;: [6280, 6285, 6290], &quot;marks&quot;: [6285]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 6,285 on your desk number line, 6,280 to 6,290.</li><li>It is exactly on halfway.</li><li>Slide it to the ten that halfway rounds up to.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6280, &quot;to&quot;: 6290, &quot;step&quot;: 1, &quot;labels&quot;: [6280, 6285, 6290], &quot;marks&quot;: [6285]}]\"></div><h5>Visual</h5><ol><li>Point to the orange arrow on the red halfway mark, 6,285.</li><li>Circle the ten that halfway rounds up to.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6280, &quot;to&quot;: 6290, &quot;step&quot;: 1, &quot;labels&quot;: [6280, 6285, 6290], &quot;marks&quot;: [6285]}]\"></div><h5>Teacher words</h5><p>“5 ones is halfway. Halfway rounds to the next multiple.”</p><h5>More ideas</h5><p>Try 45 to the nearest 10 first.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6280, &quot;to&quot;: 6290, &quot;step&quot;: 1, &quot;labels&quot;: [6280, 6285, 6290], &quot;marks&quot;: [6285]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 6285, &quot;from&quot;: 6280, &quot;to&quot;: 6290, &quot;showHalf&quot;: true}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 6285}]\"></div>",
+   "steps": {
+    "goal": "We find: 6,285 rounded to the nearest 10.",
+    "steps": [
+     "6,285 is between 6,280 and 6,290.",
+     "Mark halfway: 6,285.",
+     "6,285 is exactly halfway.",
+     "Halfway rounds up to 6,290.",
+     "So 6,285 rounds to 6,290."
+    ],
+    "why": "6,285 is exactly halfway between 6,280 and 6,290, and halfway rounds up.",
+    "say": [
+     "6,285 is between 6,280 and 6,290.",
+     "It is exactly halfway.",
+     "Halfway rounds up.",
+     "6,285 rounds to 6,290."
+    ],
+    "answer": "6,285 rounds to 6,290."
+   },
+   "g3": {
+    "say": "6,285 is exactly halfway between 6,280 and 6,290.",
+    "ask": "Which way does halfway go?",
+    "right": "6,290 (halfway goes to the next 10)",
+    "mistake": "Writes 6,280: rounds halfway down."
+   },
+   "materials": "1 counter, 1 desk number line"
+  }
+ ]
+}

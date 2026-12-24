@@ -16,16 +16,17 @@
  "warm-3": {
   "goal": "We find: 682 rounded to the nearest 100.",
   "steps": [
-   "682 is between 600 and 700.",
-   "Mark halfway: 650.",
-   "682 is after halfway.",
-   "682 is nearer 700 than 600.",
+   "Circle the hundreds digit: 6.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "6 hundreds and 1 more is how many? || 7 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 682 rounds to 700."
   ],
   "why": "682 is after halfway, 650, so it is nearer 700.",
   "say": [
-   "682 is between 600 and 700.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "682 rounds to 700."
   ],
   "answer": "682 rounds to 700."
@@ -44,7 +45,8 @@
    "Across 5, up 2."
   ],
   "answer": "P is at (5, 2): 5 across the x-axis, 2 up.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["arrow", 61.6, 284.8, 261.6, 284.8, "b"]]}, {"k": "own", "marks": [["arrow", 61.6, 284.8, 261.6, 284.8, "b"], ["arrow", 261.6, 284.8, 261.6, 204.8, "r"]]}, {"k": "own", "marks": [["arrow", 61.6, 284.8, 261.6, 284.8, "b"], ["arrow", 261.6, 284.8, 261.6, 204.8, "r"], ["line", 251.60000000000002, 194.8, 271.6, 214.8, "b"], ["line", 251.60000000000002, 214.8, 271.6, 194.8, "b"], ["t", 287.6, 184.8, "P", "b", 36]]}]
  },
  "exit-1": {
   "goal": "We find: where to plot (0, 3).",
@@ -60,7 +62,8 @@
    "Then 3 up."
   ],
   "answer": "Q is on the y-axis at 3: 0 across, 3 up.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 48.6, 271.8, 26, 26]]}, {"k": "own", "marks": [["ring", 48.6, 271.8, 26, 26], ["arrow", 61.6, 284.8, 61.6, 164.8, "r"]]}, {"k": "own", "marks": [["ring", 48.6, 271.8, 26, 26], ["arrow", 61.6, 284.8, 61.6, 164.8, "r"], ["line", 51.6, 154.8, 71.6, 174.8, "b"], ["line", 51.6, 174.8, 71.6, 154.8, "b"], ["t", 87.6, 144.8, "Q", "b", 36]]}]
  },
  "ido-0": {
   "goal": "We find: where to plot (3, 7).",
@@ -283,5 +286,354 @@
    "83 − 27 = 56."
   ],
   "answer": "83 − 27 = 56."
+ },
+ "pre-0": {
+  "goal": "We decide: where the x-axis is.",
+  "steps": [
+   "The x number says how far to go across.",
+   "We go across along the bottom line.",
+   "So the x-axis is across the bottom."
+  ],
+  "why": "The y-axis goes up the side.",
+  "say": [
+   "x: go across.",
+   "The x-axis is the bottom line."
+  ],
+  "answer": "The x-axis is across the bottom.",
+  "keep": [1, 2, {"k": "gk", "p": [["row", ["t", "y-axis", "k", 24], ["col", ["grid", 6, 5, {"a": [[0, 5, 6, 5], [0, 5, 0, 0]]}], ["t", "x-axis: across the bottom", "b", 26]], {"gap": 14}]]}]
+ },
+ "warm-1": {
+  "goal": "We find: the x-coordinate of (3, 5).",
+  "steps": [
+   "A pair is (across, up).",
+   "The x-coordinate tells how far across.",
+   "So the first number is 3. x = 3."
+  ],
+  "why": "The x-axis goes across. The first number in the pair goes with it.",
+  "say": [
+   "First number: across.",
+   "The x-coordinate is 3."
+  ],
+  "answer": "The x-coordinate of (3, 5) is 3.",
+  "pic": {
+   "fp": "exhlcx",
+   "see": [
+    ["Look at the box. We need the x-coordinate of (3, 5).", [{"k": "own"}, {"k": "eq", "rows": ["(3, 5)"]}]],
+    ["A pair has 2 numbers. They tell how far across, then how far up.", [{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 5, "", "r"]], "arrows": [[0, 0, 3, 0, "across"], [3, 0, 3, 5, "up"]]}]],
+    ["The x-axis goes across. Which number in (3, 5) tells how far across?", {"k": "tab", "head": ["", "1st number", "2nd number"], "rows": [["(3, 5)", "across", "up"], ["axis", "x", "y"]], "first": true}],
+    ["So write the \"across\" number in the box.", [{"k": "own"}, {"k": "eq", "rows": ["(3, 5)"]}]]
+   ]
+  },
+  "box": ["3"]
+ },
+ "pre-1": {
+  "goal": "We find: the coordinates of point A.",
+  "steps": [
+   "Go across first. A is 1 across.",
+   "Then go up. A is 2 up.",
+   "So write across first, then up: (1, 2)."
+  ],
+  "why": "The first number is always across. The second number is always up.",
+  "say": [
+   "Across first, then up.",
+   "A is at (1, 2)."
+  ],
+  "answer": "The coordinates of A are (1, 2).",
+  "pic": {
+   "fp": "1pind7x",
+   "see": [
+    ["Look at the 2 boxes. The blue box is for across. The red box is for up.", {"k": "own", "marks": [["t", 106, 34, "across", "b", 20], ["t", 218, 34, "up", "r", 20]]}],
+    ["Start at 0. Go 1 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "arrows": [[0, 0, 1, 0, "1"]]}],
+    ["Then go 2 up. Put a dot and write A.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 2, "A", "r"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 2, "2"]]}],
+    ["So write the across number first. Then write the up number.", [{"k": "own", "marks": [["t", 106, 34, "across", "b", 20], ["t", 218, 34, "up", "r", 20]], "h": 110}, {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 2, "A", "r"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 2, "2"]]}]]
+   ],
+   "write": [
+    {"k": "grid", "x": [0, 6], "y": [0, 6], "arrows": [[0, 0, 1, 0, "1"]]},
+    {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 2, "A", "r"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 2, "2"]]},
+    [{"k": "own", "marks": [["t", 106, 34, "1", "b", 34], ["t", 218, 34, "2", "r", 34]], "h": 110}, {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 2, "A", "r"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 2, "2"]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the coordinates of point B.",
+  "steps": [
+   "Go across first. B is 3 across.",
+   "Then go up. B is 1 up.",
+   "So write across first, then up: (3, 1)."
+  ],
+  "why": "The first number is always across. The second number is always up.",
+  "say": [
+   "Across first, then up.",
+   "B is at (3, 1)."
+  ],
+  "answer": "The coordinates of B are (3, 1).",
+  "pic": {
+   "fp": "trih9a",
+   "see": [
+    ["Look at the 2 boxes. The blue box is for across. The red box is for up.", {"k": "own", "marks": [["t", 106, 34, "across", "b", 20], ["t", 218, 34, "up", "r", 20]]}],
+    ["Start at 0. Go 3 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "arrows": [[0, 0, 3, 0, "3 across"]]}],
+    ["Then go 1 up. Put a dot and write B.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 1, "B", "r"]], "arrows": [[0, 0, 3, 0, "3 across"], [3, 0, 3, 1, "1 up"]]}],
+    ["So write the across number first. Then write the up number.", [{"k": "own", "marks": [["t", 106, 34, "across", "b", 20], ["t", 218, 34, "up", "r", 20]], "h": 110}, {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 1, "B", "r"]], "arrows": [[0, 0, 3, 0, "3 across"], [3, 0, 3, 1, "1 up"]]}]]
+   ],
+   "write": [
+    {"k": "grid", "x": [0, 6], "y": [0, 6], "arrows": [[0, 0, 3, 0, "3 across"]]},
+    {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 1, "B", "r"]], "arrows": [[0, 0, 3, 0, "3 across"], [3, 0, 3, 1, "1 up"]]},
+    [{"k": "own", "marks": [["t", 106, 34, "3", "b", 34], ["t", 218, 34, "1", "r", 34]], "h": 110}, {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 1, "B", "r"]], "arrows": [[0, 0, 3, 0, "3 across"], [3, 0, 3, 1, "1 up"]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: is Rania right?",
+  "steps": [
+   "Read the cross. It is 3 across and 4 up.",
+   "The cross is at (3, 4).",
+   "(4, 3) means 4 across, then 3 up. Rania went up 4 first.",
+   "So the cross is not at (4, 3). Write No."
+  ],
+  "why": "The order matters. The first number is across and the second number is up.",
+  "say": [
+   "The cross is at (3, 4).",
+   "(4, 3) is 4 across, 3 up.",
+   "Rania is not right."
+  ],
+  "answer": "No. Rania went up 4 first. (4, 3) is 4 across, 3 up.",
+  "pic": {
+   "fp": "1vjozz0",
+   "make": [
+    ["Make a floor grid with tape. Stand at 0.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[0, 0, "start", "r"]]}],
+    ["Walk (4, 3). The first number is across. Walk 4 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[4, 0, "", "r"]], "arrows": [[0, 0, 4, 0, "4 across"]]}],
+    ["The second number is up. Walk 3 up. Put a green counter there.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[4, 3, "", "g"]], "arrows": [[0, 0, 4, 0, "4 across"], [4, 0, 4, 3, "3 up"]]}],
+    ["Put a red counter at Rania's cross. Are the 2 counters at the same place?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[4, 3, "", "g"], [3, 4, "Rania", "r"]]}]
+   ],
+   "see": [
+    ["Look at Rania's cross. Rania says: \"This is (4, 3).\"", {"k": "own", "marks": [["ring", 157, 100, 48, 48]]}],
+    ["Start at 0. How far across is the cross?", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "? across", "g", 20]]}],
+    ["The cross is 3 across.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20]]}],
+    ["Now go up to the cross. How far up is it?", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "g"], ["t", 213.6, 204.8, "? up", "g", 20]]}],
+    ["The cross is 4 up.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "g"], ["t", 213.6, 204.8, "4 up", "g", 20]]}],
+    ["So compare with (4, 3): 4 across, 3 up. Write Yes or No.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "g"], ["t", 121.6, 267.8, "3 across", "g", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "g"], ["t", 213.6, 204.8, "4 up", "g", 20], ["ring", 404, 81, 284, 74]]}]
+   ]
+  },
+  "box": ["No"]
+ },
+ "wedo-2": {
+  "goal": "We decide: who is right, Sara or Omar?",
+  "steps": [
+   "The x-coordinate tells how far across.",
+   "Go straight down from P. The number on the x-axis is 1.",
+   "Sara says 4. That is how far up. It is the y-coordinate.",
+   "So the x-coordinate is 1. Omar is right."
+  ],
+  "why": "We read the x-coordinate on the x-axis, the line that goes across.",
+  "say": [
+   "P is 1 across, 4 up.",
+   "The x-coordinate is 1.",
+   "Omar is right."
+  ],
+  "answer": "Omar is right. P is (1, 4): 1 across.",
+  "pic": {
+   "fp": "oj9m9o",
+   "make": [
+    ["Put a counter on point P on a floor grid.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 4, "P", "b"]]}],
+    ["Slide the counter across to the y-axis. Which number is it on?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 4, "P", "b"]], "arrows": [[1, 4, 0, 4]]}],
+    ["It is on 4. This is how far up. It is the y-coordinate.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[0, 4, "4 up", "b"]]}],
+    ["Put it back on P. Slide it down to the x-axis. Which number is it on?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 4, "P", "b"]], "arrows": [[1, 4, 1, 0, "?"]]}]
+   ],
+   "see": [
+    ["Look at point P. Read what Sara says and what Omar says.", {"k": "own", "marks": [["ring", 80, 104, 64, 54]]}],
+    ["The x-coordinate tells how far across. Find the blue x-axis.", {"k": "own", "marks": [["path", "M44 307 L322 307 L322 348 L44 348 Z", "g"]]}],
+    ["Go straight down from P. Stop at the x-axis.", {"k": "own", "marks": [["arrow", 101.6, 136.4, 101.6, 296.4, "g"]]}],
+    ["Look at the number under the arrow. Is it Sara's number or Omar's number?", {"k": "own", "marks": [["arrow", 101.6, 136.4, 101.6, 296.4, "g"], ["ring", 84, 306, 35, 36], ["ring", 381, 30, 382, 74], ["ring", 381, 166, 382, 74]]}],
+    ["So write the name of the person who is right.", {"k": "own", "marks": [["arrow", 101.6, 136.4, 101.6, 296.4, "g"], ["ring", 412, 268, 143, 99]]}]
+   ]
+  },
+  "box": ["Omar"]
+ },
+ "wedo-3": {
+  "goal": "We decide: are (3, 4) and (4, 3) the same point?",
+  "steps": [
+   "(3, 4) is 3 across, then 4 up. Plot it.",
+   "(4, 3) is 4 across, then 3 up. Plot it.",
+   "The 2 dots are at different places.",
+   "So write No. (3, 4) and (4, 3) are different points."
+  ],
+  "why": "The first number is across and the second is up. The order matters.",
+  "say": [
+   "3 across, 4 up.",
+   "4 across, 3 up.",
+   "They are different points."
+  ],
+  "answer": "No. The order matters: (3, 4) and (4, 3) are different points.",
+  "pic": {
+   "fp": "jvc5gl",
+   "make": [
+    ["Stand at 0 on a floor grid. Walk (3, 4): 3 across, then 4 up. Put an orange counter.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 4, "", "o"]], "arrows": [[0, 0, 3, 0, "3 across"], [3, 0, 3, 4, "4 up"]]}],
+    ["Go back to 0. Walk (4, 3): 4 across, then 3 up. Put a green counter.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 4, "", "o"], [4, 3, "", "g"]], "arrows": [[0, 0, 4, 0, "4 across"], [4, 0, 4, 3, "3 up"]]}],
+    ["Look at the 2 counters. Are they at the same place?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 4, "(3, 4)", "o"], [4, 3, "(4, 3)", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 2 pairs. They have the same numbers in a different order.", {"k": "own", "marks": [["ring", 404, 46, 128, 70], ["ring", 404, 116, 128, 70]]}],
+    ["(3, 4): go 3 across. Then go 4 up. Put a dot.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "o"], ["t", 121.6, 267.8, "3 across", "o", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "o"], ["t", 146, 184, "4 up", "o", 20], ["dot", 181.6, 124.8, "o"]]}],
+    ["(4, 3): go 4 across. Then go 3 up. Put a dot.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 221.6, 284.8, "g"], ["t", 118, 268, "4 across", "g", 20], ["arrow", 221.6, 284.8, 221.6, 164.8, "g"], ["t", 253.6, 224.8, "3 up", "g", 20], ["dot", 181.6, 124.8, "o"], ["dot", 221.6, 164.8, "g"]]}],
+    ["So look at the 2 dots. Are they the same point? Write Yes or No.", {"k": "own", "marks": [["dot", 181.6, 124.8, "o"], ["dot", 221.6, 164.8, "g"], ["ring", 484, 192, 140, 98]]}]
+   ]
+  },
+  "box": ["No"]
+ },
+ "youdo-5": {
+  "goal": "We find: Tariq's mistake, and the right place for (4, 3).",
+  "steps": [
+   "Read Tariq's cross. It is 3 across and 4 up.",
+   "Tariq used the 4 for up. The first number is for across.",
+   "(4, 3): go across 4 first, then go up 3.",
+   "So Tariq went up 4 first. The right point is 4 across, 3 up."
+  ],
+  "why": "The first number is across. The second number is up.",
+  "say": [
+   "Tariq went up 4 first.",
+   "Go 4 across, then 3 up."
+  ],
+  "answer": "Tariq went up 4 first. The right point is 4 across, 3 up.",
+  "pic": {
+   "fp": "n51nzm",
+   "make": [
+    ["Make a floor grid. Put a red counter at Tariq's cross.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 4, "Tariq", "r"]]}],
+    ["Stand at 0. Walk (4, 3) the right way. Walk 4 across first.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 4, "Tariq", "r"]], "arrows": [[0, 0, 4, 0, "4 across"]]}],
+    ["Now read the second number. How far up do you walk?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[3, 4, "Tariq", "r"]], "arrows": [[0, 0, 4, 0, "4 across"], [4, 0, 4, 1, "?"]]}]
+   ],
+   "see": [
+    ["Look at Tariq's cross. Tariq says: \"This is (4, 3).\"", {"k": "own", "marks": [["ring", 157, 100, 48, 48]]}],
+    ["Read the cross. How far across is it? How far up is it?", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "o"], ["t", 121.6, 267.8, "? across", "o", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "o"], ["t", 213.6, 204.8, "? up", "o", 20]]}],
+    ["The cross is 3 across and 4 up.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "o"], ["t", 121.6, 267.8, "3 across", "o", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "o"], ["t", 213.6, 204.8, "4 up", "o", 20]]}],
+    ["Read (4, 3) again. The first number is across. Go 4 across.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 221.6, 284.8, "g"], ["t", 141.6, 267.8, "4 across", "g", 20], ["ring", 379, 137, 284, 74]]}],
+    ["So go up from here and plot (4, 3). Write what Tariq did wrong.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 221.6, 284.8, "g"], ["t", 141.6, 267.8, "4 across", "g", 20], ["arrow", 221.6, 284.8, 221.6, 244.8, "g"], ["t", 250, 258, "?", "g", 20]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "o"], ["t", 121.6, 267.8, "3 across", "o", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "o"], ["t", 213.6, 204.8, "4 up", "o", 20]]},
+    {"k": "own", "marks": [["arrow", 61.6, 284.8, 181.6, 284.8, "o"], ["t", 121.6, 267.8, "3 across", "o", 20], ["arrow", 181.6, 284.8, 181.6, 124.8, "o"], ["t", 213.6, 204.8, "4 up", "o", 20]]},
+    {"k": "own", "marks": [["arrow", 61.6, 284.8, 221.6, 284.8, "g"], ["t", 141.6, 267.8, "4 across", "g", 20], ["arrow", 221.6, 284.8, 221.6, 166, "g"], ["t", 254, 225, "3 up", "g", 20]]},
+    {"k": "own", "marks": [["arrow", 61.6, 284.8, 221.6, 284.8, "g"], ["t", 141.6, 267.8, "4 across", "g", 20], ["arrow", 221.6, 284.8, 221.6, 166, "g"], ["t", 254, 225, "3 up", "g", 20], ["dot", 221.6, 164.8, "b"], ["t", 258, 150, "(4, 3)", "b", 22]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: a line next to the first line, and 2 points on it.",
+  "steps": [
+   "Plot (1, 1) and (1, 5). Join them. The line goes straight up.",
+   "All its points are 1 across.",
+   "Choose a new number across, for example 3. Draw a line straight up from 3.",
+   "Two points on it have the same number across.",
+   "So 2 points on my line are (3, 1) and (3, 5)."
+  ],
+  "why": "On a line that goes straight up, the x-coordinate stays the same.",
+  "say": [
+   "The line goes straight up.",
+   "The x-coordinate stays the same."
+  ],
+  "answer": "For example, (3, 1) and (3, 5): the x-coordinate stays the same.",
+  "note": "Many answers are possible. Accept any line straight up at 2, 3, 4, 5 or 6 across, with 2 points on it.",
+  "pic": {
+   "fp": "1n8uta4",
+   "make": [
+    ["Put counters at (1, 1) and (1, 5) on a floor grid.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 1, "(1, 1)", "o"], [1, 5, "(1, 5)", "o"]]}],
+    ["Lay a string from one counter to the other. It goes straight up.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 1, "", "o"], [1, 5, "", "o"]], "arrows": [[1, 1, 1, 5, "string"]]}],
+    ["Take another string. Move it across. Keep it straight up, like the first one.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 1, "", "o"], [1, 5, "", "o"]], "arrows": [[1, 1, 1, 5], [1, 3, 2, 3, "?"]]}],
+    ["Put 2 counters on your new string. Read each one: across first, then up.", [{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 1, "", "o"], [1, 5, "", "o"]], "arrows": [[1, 1, 1, 5], [4, 0, 4, 6, "new"]]}, {"k": "cards", "items": ["(?, ?)", "(?, ?)"]}]]
+   ],
+   "see": [
+    ["Look at the grid. Blue tells how far across. Red tells how far up.", {"k": "own", "marks": [["path", "M44 295 L322 295 L322 336 L44 336 Z", "b"], ["path", "M27 34 L57 34 L57 268 L27 268 Z", "r"]]}],
+    ["Plot (1, 1): 1 across, 1 up. Plot (1, 5): 1 across, 5 up.", {"k": "own", "marks": [["dot", 101.6, 244.8, "o"], ["t", 145.6, 244.8, "(1, 1)", "o", 19], ["dot", 101.6, 84.8, "o"], ["t", 145.6, 84.8, "(1, 5)", "o", 19]]}],
+    ["Join the 2 points. The line goes straight up.", {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.80000000000001, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"]]}],
+    ["Go up the line. Which number stays the same: across or up?", {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.80000000000001, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"], ["dot", 101.6, 244.8, "o"], ["t", 145.6, 244.8, "(1, 1)", "o", 19], ["dot", 101.6, 164.8, "o"], ["t", 145.6, 164.8, "(1, 3)", "o", 19], ["dot", 101.6, 84.8, "o"], ["t", 145.6, 84.8, "(1, 5)", "o", 19]]}],
+    ["The across number stays 1. The line goes straight up from 1.", {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.80000000000001, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"], ["ring", 84, 298, 35, 38]]}],
+    ["Now choose a new number across. You can use 2, 3, 4, 5 or 6.", {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.80000000000001, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"], ["path", "M124 296 L318 296 L318 334 L124 334 Z", "g"]]}],
+    ["So draw a line straight up from your number. Write 2 points on it.", {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.80000000000001, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"], ["t", 221.6, 165, "?", "g", 24], ["ring", 398, 64, 304, 102], ["ring", 398, 170, 304, 102]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.80000000000001, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"]]},
+    {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.80000000000001, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"], ["ring", 84, 298, 35, 38]]},
+    {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.8, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"], ["line", 181.6, 284.8, 181.6, 44.8, "b"], ["ring", 164, 298, 35, 38]]},
+    {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.8, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"], ["line", 181.6, 284.8, 181.6, 44.8, "b"], ["t", 221.6, 165, "?", "g", 24], ["ring", 398, 64, 304, 102], ["ring", 398, 170, 304, 102]]},
+    {"k": "own", "marks": [["line", 101.6, 244.8, 101.6, 84.8, "o"], ["dot", 101.6, 244.8, "o"], ["dot", 101.6, 84.8, "o"], ["line", 181.6, 244.8, 181.6, 84.8, "b"], ["dot", 181.6, 244.8, "b"], ["dot", 181.6, 84.8, "b"], ["t", 228, 244.8, "(3, 1)", "b", 19], ["t", 228, 84.8, "(3, 5)", "b", 19], ["t", 482, 115, "3", "b", 30], ["t", 620, 115, "1", "b", 30], ["t", 482, 221, "3", "b", 30], ["t", 620, 221, "5", "b", 30]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 3 points with the x-coordinate 2.",
+  "steps": [
+   "The x-coordinate tells how far across. Go 2 across each time.",
+   "Choose 3 numbers for up, for example 1, 3 and 5.",
+   "Plot each point.",
+   "So 3 points are (2, 1), (2, 3) and (2, 5)."
+  ],
+  "why": "All points that are 2 across make a line straight up.",
+  "say": [
+   "I go 2 across each time.",
+   "I choose how far up.",
+   "The points make a vertical line."
+  ],
+  "answer": "For example, (2, 1), (2, 3) and (2, 5): they make a vertical line.",
+  "note": "Many answers are possible. Accept any 3 different points with 2 as the first number.",
+  "pic": {
+   "fp": "n35fsq",
+   "make": [
+    ["Make a floor grid. Stand at 0. Walk 2 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[2, 0, "", "r"]], "arrows": [[0, 0, 2, 0, "2 across"]]}],
+    ["Lay a string straight up from 2. All points on it are 2 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "arrows": [[2, 0, 2, 6, "string"]]}],
+    ["Put a counter on the string. Read it: 2 across, 1 up. This is (2, 1).", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[2, 1, "(2, 1)", "g"]], "arrows": [[2, 0, 2, 6]]}],
+    ["Put 2 more counters on the string. Read each one: (2, ?).", [{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[2, 1, "(2, 1)", "g"]], "arrows": [[2, 0, 2, 6]]}, {"k": "cards", "items": ["(2, 1)", "(2, ?)", "(2, ?)"]}]]
+   ],
+   "see": [
+    ["Look at the grid and the 3 pairs to fill. The blue box is x, across.", {"k": "own", "marks": [["path", "M385 38 L671 38 L671 304 L385 304 Z", "g"]]}],
+    ["The x-coordinate is 2. Go 2 across.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 141.6, 284.8, "g"], ["t", 101.6, 267.8, "2 across", "g", 20]]}],
+    ["Go straight up from 2. Every point on this line has the x-coordinate 2.", {"k": "own", "marks": [["line", 141.6, 284.8, 141.6, 272.8, "g"], ["line", 141.6, 264.8, 141.6, 252.8, "g"], ["line", 141.6, 244.8, 141.6, 232.8, "g"], ["line", 141.6, 224.8, 141.6, 212.8, "g"], ["line", 141.6, 204.8, 141.6, 192.8, "g"], ["line", 141.6, 184.8, 141.6, 172.8, "g"], ["line", 141.6, 164.8, 141.6, 152.8, "g"], ["line", 141.6, 144.8, 141.6, 132.8, "g"], ["line", 141.6, 124.8, 141.6, 112.8, "g"], ["line", 141.6, 104.8, 141.6, 92.8, "g"], ["line", 141.6, 84.8, 141.6, 72.8, "g"], ["line", 141.6, 64.8, 141.6, 52.8, "g"], ["ring", 124, 298, 35, 38]]}],
+    ["Choose any number up. This point is 1 up: (2, 1).", {"k": "own", "marks": [["line", 141.6, 284.8, 141.6, 272.8, "g"], ["line", 141.6, 264.8, 141.6, 252.8, "g"], ["line", 141.6, 244.8, 141.6, 232.8, "g"], ["line", 141.6, 224.8, 141.6, 212.8, "g"], ["line", 141.6, 204.8, 141.6, 192.8, "g"], ["line", 141.6, 184.8, 141.6, 172.8, "g"], ["line", 141.6, 164.8, 141.6, 152.8, "g"], ["line", 141.6, 144.8, 141.6, 132.8, "g"], ["line", 141.6, 124.8, 141.6, 112.8, "g"], ["line", 141.6, 104.8, 141.6, 92.8, "g"], ["line", 141.6, 84.8, 141.6, 72.8, "g"], ["line", 141.6, 64.8, 141.6, 52.8, "g"], ["dot", 141.6, 244.8, "o"], ["t", 179.6, 244.8, "(2, 1)", "o", 19]]}],
+    ["So plot 2 more points on the line. Write the 3 pairs.", {"k": "own", "marks": [["line", 141.6, 284.8, 141.6, 272.8, "g"], ["line", 141.6, 264.8, 141.6, 252.8, "g"], ["line", 141.6, 244.8, 141.6, 232.8, "g"], ["line", 141.6, 224.8, 141.6, 212.8, "g"], ["line", 141.6, 204.8, 141.6, 192.8, "g"], ["line", 141.6, 184.8, 141.6, 172.8, "g"], ["line", 141.6, 164.8, 141.6, 152.8, "g"], ["line", 141.6, 144.8, 141.6, 132.8, "g"], ["line", 141.6, 124.8, 141.6, 112.8, "g"], ["line", 141.6, 104.8, 141.6, 92.8, "g"], ["line", 141.6, 84.8, 141.6, 72.8, "g"], ["line", 141.6, 64.8, 141.6, 52.8, "g"], ["dot", 141.6, 244.8, "o"], ["t", 179.6, 244.8, "(2, 1)", "o", 19], ["path", "M385 130 L671 130 L671 212 L385 212 Z", "g"], ["path", "M385 222 L671 222 L671 304 L385 304 Z", "g"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["arrow", 61.6, 284.8, 141.6, 284.8, "g"], ["t", 101.6, 267.8, "2 across", "g", 20]]},
+    {"k": "own", "marks": [["line", 141.6, 284.8, 141.6, 272.8, "g"], ["line", 141.6, 264.8, 141.6, 252.8, "g"], ["line", 141.6, 244.8, 141.6, 232.8, "g"], ["line", 141.6, 224.8, 141.6, 212.8, "g"], ["line", 141.6, 204.8, 141.6, 192.8, "g"], ["line", 141.6, 184.8, 141.6, 172.8, "g"], ["line", 141.6, 164.8, 141.6, 152.8, "g"], ["line", 141.6, 144.8, 141.6, 132.8, "g"], ["line", 141.6, 124.8, 141.6, 112.8, "g"], ["line", 141.6, 104.8, 141.6, 92.8, "g"], ["line", 141.6, 84.8, 141.6, 72.8, "g"], ["line", 141.6, 64.8, 141.6, 52.8, "g"], ["dot", 141.6, 244.8, "o"], ["t", 179.6, 244.8, "(2, 1)", "o", 19]]},
+    {"k": "own", "marks": [["line", 141.6, 284.8, 141.6, 272.8, "g"], ["line", 141.6, 264.8, 141.6, 252.8, "g"], ["line", 141.6, 244.8, 141.6, 232.8, "g"], ["line", 141.6, 224.8, 141.6, 212.8, "g"], ["line", 141.6, 204.8, 141.6, 192.8, "g"], ["line", 141.6, 184.8, 141.6, 172.8, "g"], ["line", 141.6, 164.8, 141.6, 152.8, "g"], ["line", 141.6, 144.8, 141.6, 132.8, "g"], ["line", 141.6, 124.8, 141.6, 112.8, "g"], ["line", 141.6, 104.8, 141.6, 92.8, "g"], ["line", 141.6, 84.8, 141.6, 72.8, "g"], ["line", 141.6, 64.8, 141.6, 52.8, "g"], ["dot", 141.6, 244.8, "o"], ["t", 179.6, 244.8, "(2, 1)", "o", 19]]},
+    {"k": "own", "marks": [["line", 141.6, 284.8, 141.6, 272.8, "g"], ["line", 141.6, 264.8, 141.6, 252.8, "g"], ["line", 141.6, 244.8, 141.6, 232.8, "g"], ["line", 141.6, 224.8, 141.6, 212.8, "g"], ["line", 141.6, 204.8, 141.6, 192.8, "g"], ["line", 141.6, 184.8, 141.6, 172.8, "g"], ["line", 141.6, 164.8, 141.6, 152.8, "g"], ["line", 141.6, 144.8, 141.6, 132.8, "g"], ["line", 141.6, 124.8, 141.6, 112.8, "g"], ["line", 141.6, 104.8, 141.6, 92.8, "g"], ["line", 141.6, 84.8, 141.6, 72.8, "g"], ["line", 141.6, 64.8, 141.6, 52.8, "g"], ["dot", 141.6, 244.8, "o"], ["t", 184, 244.8, "(2, 1)", "o", 22], ["dot", 141.6, 164.8, "o"], ["t", 184, 164.8, "(2, 3)", "o", 22], ["dot", 141.6, 84.80000000000001, "o"], ["t", 184, 84.80000000000001, "(2, 5)", "o", 22], ["t", 463, 78.4, "2", "b", 44], ["t", 590, 78.4, "1", "b", 44], ["t", 463, 170.4, "2", "b", 44], ["t", 590, 170.4, "3", "b", 44], ["t", 463, 262.4, "2", "b", 44], ["t", 590, 262.4, "5", "b", 44]]}
+   ]
+  }
+ },
+ "youdo-12": {
+  "goal": "We find: 3 points with the y-coordinate 4.",
+  "steps": [
+   "The y-coordinate tells how far up. Go 4 up each time.",
+   "Choose 3 numbers for across, for example 1, 3 and 5.",
+   "Plot each point.",
+   "So 3 points are (1, 4), (3, 4) and (5, 4)."
+  ],
+  "why": "All points that are 4 up make a line straight across.",
+  "say": [
+   "I go 4 up each time.",
+   "I choose how far across.",
+   "The points make a horizontal line."
+  ],
+  "answer": "For example, (1, 4), (3, 4) and (5, 4): they make a horizontal line.",
+  "note": "Many answers are possible. Accept any 3 different points with 4 as the second number.",
+  "pic": {
+   "fp": "1ghjd5l",
+   "make": [
+    ["Make a floor grid. Stand at 0. Walk 4 up.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[0, 4, "", "r"]], "arrows": [[0, 0, 0, 4, "4 up"]]}],
+    ["Lay a string straight across from 4. All points on it are 4 up.", {"k": "grid", "x": [0, 6], "y": [0, 6], "arrows": [[0, 4, 6, 4, "string"]]}],
+    ["Put a counter on the string. Read it: 1 across, 4 up. This is (1, 4).", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 4, "(1, 4)", "g"]], "arrows": [[0, 4, 6, 4]]}],
+    ["Put 2 more counters on the string. Read each one: (?, 4).", [{"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 4, "(1, 4)", "g"]], "arrows": [[0, 4, 6, 4]]}, {"k": "cards", "items": ["(1, 4)", "(?, 4)", "(?, 4)"]}]]
+   ],
+   "see": [
+    ["Look at the grid and the 3 pairs to fill. The red box is y, up.", {"k": "own", "marks": [["path", "M385 38 L671 38 L671 304 L385 304 Z", "g"]]}],
+    ["The y-coordinate is 4. Go 4 up.", {"k": "own", "marks": [["arrow", 61.6, 284.8, 61.6, 124.8, "g"], ["t", 93.6, 204.8, "4 up", "g", 20]]}],
+    ["Go straight across from 4. Every point on this line has the y-coordinate 4.", {"k": "own", "marks": [["line", 61.6, 124.8, 73.6, 124.8, "g"], ["line", 81.6, 124.8, 93.6, 124.8, "g"], ["line", 101.6, 124.8, 113.6, 124.8, "g"], ["line", 121.6, 124.8, 133.6, 124.8, "g"], ["line", 141.6, 124.8, 153.6, 124.8, "g"], ["line", 161.6, 124.8, 173.6, 124.8, "g"], ["line", 181.6, 124.8, 193.6, 124.8, "g"], ["line", 201.6, 124.8, 213.6, 124.8, "g"], ["line", 221.6, 124.8, 233.6, 124.8, "g"], ["line", 241.6, 124.8, 253.6, 124.8, "g"], ["line", 261.6, 124.8, 273.6, 124.8, "g"], ["line", 281.6, 124.8, 293.6, 124.8, "g"], ["ring", 32, 107, 34, 36]]}],
+    ["Choose any number across. This point is 1 across: (1, 4).", {"k": "own", "marks": [["line", 61.6, 124.8, 73.6, 124.8, "g"], ["line", 81.6, 124.8, 93.6, 124.8, "g"], ["line", 101.6, 124.8, 113.6, 124.8, "g"], ["line", 121.6, 124.8, 133.6, 124.8, "g"], ["line", 141.6, 124.8, 153.6, 124.8, "g"], ["line", 161.6, 124.8, 173.6, 124.8, "g"], ["line", 181.6, 124.8, 193.6, 124.8, "g"], ["line", 201.6, 124.8, 213.6, 124.8, "g"], ["line", 221.6, 124.8, 233.6, 124.8, "g"], ["line", 241.6, 124.8, 253.6, 124.8, "g"], ["line", 261.6, 124.8, 273.6, 124.8, "g"], ["line", 281.6, 124.8, 293.6, 124.8, "g"], ["dot", 101.6, 124.8, "o"], ["t", 101.6, 148.8, "(1, 4)", "o", 19]]}],
+    ["So plot 2 more points on the line. Write the 3 pairs.", {"k": "own", "marks": [["line", 61.6, 124.8, 73.6, 124.8, "g"], ["line", 81.6, 124.8, 93.6, 124.8, "g"], ["line", 101.6, 124.8, 113.6, 124.8, "g"], ["line", 121.6, 124.8, 133.6, 124.8, "g"], ["line", 141.6, 124.8, 153.6, 124.8, "g"], ["line", 161.6, 124.8, 173.6, 124.8, "g"], ["line", 181.6, 124.8, 193.6, 124.8, "g"], ["line", 201.6, 124.8, 213.6, 124.8, "g"], ["line", 221.6, 124.8, 233.6, 124.8, "g"], ["line", 241.6, 124.8, 253.6, 124.8, "g"], ["line", 261.6, 124.8, 273.6, 124.8, "g"], ["line", 281.6, 124.8, 293.6, 124.8, "g"], ["dot", 101.6, 124.8, "o"], ["t", 101.6, 148.8, "(1, 4)", "o", 19], ["path", "M385 130 L671 130 L671 212 L385 212 Z", "g"], ["path", "M385 222 L671 222 L671 304 L385 304 Z", "g"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["arrow", 61.6, 284.8, 61.6, 124.8, "g"], ["t", 93.6, 204.8, "4 up", "g", 20]]},
+    {"k": "own", "marks": [["line", 61.6, 124.8, 73.6, 124.8, "g"], ["line", 81.6, 124.8, 93.6, 124.8, "g"], ["line", 101.6, 124.8, 113.6, 124.8, "g"], ["line", 121.6, 124.8, 133.6, 124.8, "g"], ["line", 141.6, 124.8, 153.6, 124.8, "g"], ["line", 161.6, 124.8, 173.6, 124.8, "g"], ["line", 181.6, 124.8, 193.6, 124.8, "g"], ["line", 201.6, 124.8, 213.6, 124.8, "g"], ["line", 221.6, 124.8, 233.6, 124.8, "g"], ["line", 241.6, 124.8, 253.6, 124.8, "g"], ["line", 261.6, 124.8, 273.6, 124.8, "g"], ["line", 281.6, 124.8, 293.6, 124.8, "g"], ["t", 463, 79, "1", "b", 34], ["t", 463, 171, "3", "b", 34], ["t", 463, 263, "5", "b", 34]]},
+    {"k": "own", "marks": [["line", 61.6, 124.8, 73.6, 124.8, "g"], ["line", 81.6, 124.8, 93.6, 124.8, "g"], ["line", 101.6, 124.8, 113.6, 124.8, "g"], ["line", 121.6, 124.8, 133.6, 124.8, "g"], ["line", 141.6, 124.8, 153.6, 124.8, "g"], ["line", 161.6, 124.8, 173.6, 124.8, "g"], ["line", 181.6, 124.8, 193.6, 124.8, "g"], ["line", 201.6, 124.8, 213.6, 124.8, "g"], ["line", 221.6, 124.8, 233.6, 124.8, "g"], ["line", 241.6, 124.8, 253.6, 124.8, "g"], ["line", 261.6, 124.8, 273.6, 124.8, "g"], ["line", 281.6, 124.8, 293.6, 124.8, "g"], ["dot", 101.6, 124.8, "o"], ["dot", 181.6, 124.8, "o"], ["dot", 261.6, 124.8, "o"], ["t", 463, 79, "1", "b", 34], ["t", 463, 171, "3", "b", 34], ["t", 463, 263, "5", "b", 34]]},
+    {"k": "own", "marks": [["line", 61.6, 124.8, 73.6, 124.8, "g"], ["line", 81.6, 124.8, 93.6, 124.8, "g"], ["line", 101.6, 124.8, 113.6, 124.8, "g"], ["line", 121.6, 124.8, 133.6, 124.8, "g"], ["line", 141.6, 124.8, 153.6, 124.8, "g"], ["line", 161.6, 124.8, 173.6, 124.8, "g"], ["line", 181.6, 124.8, 193.6, 124.8, "g"], ["line", 201.6, 124.8, 213.6, 124.8, "g"], ["line", 221.6, 124.8, 233.6, 124.8, "g"], ["line", 241.6, 124.8, 253.6, 124.8, "g"], ["line", 261.6, 124.8, 273.6, 124.8, "g"], ["line", 281.6, 124.8, 293.6, 124.8, "g"], ["dot", 101.6, 124.8, "o"], ["dot", 181.6, 124.8, "o"], ["dot", 261.6, 124.8, "o"], ["t", 101.6, 149, "(1, 4)", "o", 19], ["t", 181.6, 149, "(3, 4)", "o", 19], ["t", 261.6, 149, "(5, 4)", "o", 19], ["t", 463, 79, "1", "b", 34], ["t", 463, 171, "3", "b", 34], ["t", 463, 263, "5", "b", 34], ["t", 590, 79, "4", "r", 34], ["t", 590, 171, "4", "r", 34], ["t", 590, 263, "4", "r", 34]]}
+   ]
+  }
  }
 }

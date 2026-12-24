@@ -90,5 +90,2543 @@
    "The missing part is 20."
   ],
   "answer": "120 = 100 + 20."
+ },
+ "youdo-4": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "500 + ? = 900: 5 + 4 = 9. We need 4 hundreds.",
+   "? − 300 = 400: 7 hundreds is 3 hundreds and 4 hundreds.",
+   "So 500 + 400 = 900 and 700 − 300 = 400."
+  ],
+  "why": "The whole is 400 and 300 together.",
+  "say": [
+   "500 + 400 = 900.",
+   "700 − 300 = 400."
+  ],
+  "answer": "500 + 400 = 900, 700 − 300 = 400.",
+  "keep": [
+   0,
+   1,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          500,
+          "500",
+          "r"
+         ],
+         [
+          400,
+          "400",
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "900"
+      }
+     ],
+     [
+      "eq",
+      "500 + {b:400} = 900",
+      38
+     ],
+     [
+      "bar",
+      [
+       [
+        "",
+        [
+         [
+          400,
+          "400",
+          "r"
+         ],
+         [
+          300,
+          "300",
+          "b"
+         ]
+        ]
+       ]
+      ],
+      {
+       "top": "700"
+      }
+     ],
+     [
+      "eq",
+      "{b:700} − 300 = 400",
+      38
+     ]
+    ]
+   }
+  ]
+ },
+ "exit-1": {
+  "goal": "We find: 130 − 60 = ?",
+  "steps": [
+   "Use the fact: 13 − 6 = 7.",
+   "130 is 13 tens. 60 is 6 tens.",
+   "13 tens − 6 tens = 7 tens.",
+   "So 130 − 60 = 70."
+  ],
+  "why": "The fact is the same, but we take away tens, not ones.",
+  "say": [
+   "13 − 6 = 7.",
+   "13 tens − 6 tens = 7 tens.",
+   "130 − 60 = 70."
+  ],
+  "answer": "130 − 60 = 70, because 13 tens − 6 tens = 7 tens."
+ },
+ "youdo-2": {
+  "goal": "We find: 150 − 80 = ?",
+  "steps": [
+   "Use the fact: 15 − 8 = 7.",
+   "150 is 15 tens. 80 is 8 tens.",
+   "15 tens − 8 tens = 7 tens.",
+   "So 150 − 80 = 70."
+  ],
+  "why": "The fact is the same, but we take away tens, not ones.",
+  "say": [
+   "15 − 8 = 7.",
+   "15 tens − 8 tens = 7 tens.",
+   "150 − 80 = 70."
+  ],
+  "answer": "150 − 80 = 70, because 15 tens − 8 tens = 7 tens."
+ },
+ "ido-2": {
+  "goal": "We find: 830 − 50 = ?",
+  "steps": [
+   "Use the fact: 83 − 5 = 78.",
+   "830 is 83 tens. 50 is 5 tens.",
+   "83 tens − 5 tens = 78 tens.",
+   "So 830 − 50 = 780."
+  ],
+  "why": "The fact is the same, but we take away tens, not ones.",
+  "say": [
+   "83 − 5 = 78.",
+   "83 tens − 5 tens = 78 tens.",
+   "78 tens is 780."
+  ],
+  "answer": "830 − 50 = 780."
+ },
+ "warm-3": {
+  "goal": "We find: 150 + 50 = ?",
+  "steps": [
+   "Count in 50s: 50, 100, 150.",
+   "The next number is 50 more.",
+   "5 tens + 5 tens = 10 tens. That is 1 more hundred.",
+   "So 150 + 50 = 200."
+  ],
+  "why": "2 fifties make 1 hundred.",
+  "say": [
+   "50, 100, 150, 200.",
+   "150 + 50 = 200."
+  ],
+  "answer": "200 comes after 150."
+ },
+ "wedo-0": {
+  "goal": "We find: 70 + 20 = ? and 700 + 200 = ?",
+  "steps": [
+   "Use the fact: 7 + 2 = 9.",
+   "7 tens + 2 tens: how many tens?",
+   "7 hundreds + 2 hundreds: how many hundreds?",
+   "So 70 + 20 = 90 and 700 + 200 = 900."
+  ],
+  "why": "The fact is the same. Only the unit changes: ones, tens, hundreds.",
+  "say": [
+   "7 + 2 = 9.",
+   "9 tens is 90.",
+   "9 hundreds is 900."
+  ],
+  "answer": "70 + 20 = 90 and 700 + 200 = 900.",
+  "keep": [
+   0,
+   1,
+   2,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "eq",
+      "70 + 20 = [90]",
+      34
+     ],
+     [
+      "eq",
+      "700 + 200 = [900]",
+      34
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 20 + 70 = ? and 200 + 700 = ?",
+  "steps": [
+   "Use the fact: 2 + 7 = 9.",
+   "2 tens + 7 tens: how many tens?",
+   "2 hundreds + 7 hundreds: how many hundreds?",
+   "So 20 + 70 = 90 and 200 + 700 = 900."
+  ],
+  "why": "The fact is the same. Only the unit changes: ones, tens, hundreds.",
+  "say": [
+   "2 + 7 = 9.",
+   "9 tens is 90.",
+   "9 hundreds is 900."
+  ],
+  "answer": "20 + 70 = 90 and 200 + 700 = 900.",
+  "keep": [
+   0,
+   1,
+   2,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "eq",
+      "20 + 70 = [90]",
+      34
+     ],
+     [
+      "eq",
+      "200 + 700 = [900]",
+      34
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We decide: which of the 3 facts are true?",
+  "steps": [
+   "5 tens + 6 tens = 11 tens. That is 110, not 111.",
+   "7 tens − 3 tens = 4 tens. That is 40.",
+   "9 hundreds − 4 hundreds = 5 hundreds. That is 500.",
+   "So circle False, True, True."
+  ],
+  "why": "Tens and tens make tens, with 0 ones.",
+  "say": [
+   "11 tens is 110, not 111.",
+   "4 tens is 40.",
+   "5 hundreds is 500."
+  ],
+  "answer": "50 + 60 = 111 is false. The other 2 are true.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      5,
+      0,
+      {
+       "a": [
+        0,
+        6,
+        0
+       ]
+      }
+     ],
+     [
+      "eq",
+      "5 tens + 6 tens = 11 tens",
+      28
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      7,
+      0,
+      {
+       "x": [
+        0,
+        3,
+        0
+       ]
+      }
+     ],
+     [
+      "eq",
+      "7 tens − 3 tens = 4 tens",
+      28
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      9,
+      0,
+      0,
+      {
+       "x": [
+        4,
+        0,
+        0
+       ]
+      }
+     ],
+     [
+      "eq",
+      "9 hundreds − 4 hundreds = 5 hundreds",
+      24
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "50 + 60 = 111",
+        "False"
+       ],
+       [
+        "70 − 30 = 40",
+        "True"
+       ],
+       [
+        "900 − 400 = 500",
+        "True"
+       ]
+      ],
+      {
+       "hl": []
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 8 tens + 5 tens = ?",
+  "steps": [
+   "8 + 5 = 13.",
+   "8 tens + 5 tens = 13 tens.",
+   "10 tens make 1 hundred. Some tens are left.",
+   "So 13 tens is 130: circle b) 130."
+  ],
+  "why": "10 tens make 1 hundred, and 3 tens are left.",
+  "say": [
+   "8 + 5 = 13.",
+   "13 tens is 130."
+  ],
+  "answer": "8 tens + 5 tens = b) 130.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        8,
+        "r"
+       ],
+       [
+        5,
+        "b"
+       ]
+      ],
+      {
+       "per": 10
+      }
+     ],
+     [
+      "eq",
+      "{r:8} + {b:5} = 13",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      8,
+      0,
+      {
+       "a": [
+        0,
+        5,
+        0
+       ]
+      }
+     ],
+     [
+      "eq",
+      "{r:8 tens} + {b:5 tens} = 13 tens",
+      28
+     ]
+    ]
+   },
+   1,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pv",
+      [
+       "Hundreds",
+       "Tens",
+       "Ones"
+      ],
+      [
+       [
+        "1",
+        "3",
+        "0"
+       ]
+      ],
+      {}
+     ],
+     [
+      "opt",
+      [
+       "a) 13",
+       [
+        "b) 130",
+        "now"
+       ],
+       "c) 1,300",
+       "d) 85"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-6": {
+  "goal": "We decide: is 60 + 50 = 1,100?",
+  "steps": [
+   "6 + 5 = 11.",
+   "6 tens + 5 tens = 11 tens.",
+   "11 tens is 1 hundred and 1 ten: 110.",
+   "1,100 is 11 hundreds, not 11 tens.",
+   "So circle No. 60 + 50 = 110."
+  ],
+  "why": "11 tens is 110. 11 hundreds is 1,100.",
+  "say": [
+   "6 tens + 5 tens = 11 tens.",
+   "11 tens is 110.",
+   "Asma is not right."
+  ],
+  "answer": "No. 60 + 50 = 110."
+ },
+ "ido-0": {
+  "goal": "We find: 50 + 30 and 500 + 300.",
+  "steps": [
+   "We know 5 + 3 = 8.",
+   "50 + 30 is 5 tens and 3 tens. That is 8 tens.",
+   "500 + 300 is 5 hundreds and 3 hundreds. That is 8 hundreds.",
+   "So 50 + 30 = 80 and 500 + 300 = 800."
+  ],
+  "why": "The digits 5, 3 and 8 are the same. Only the place changes.",
+  "say": [
+   "5 + 3 = 8.",
+   "8 tens is 80.",
+   "8 hundreds is 800."
+  ],
+  "answer": "50 + 30 = 80 (8 tens). 500 + 300 = 800 (8 hundreds).",
+  "pic": {
+   "fp": "1k3t0st",
+   "make": [
+    [
+     "Take 5 cubes and 3 cubes. Put them together: 8 ones.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          0,
+          0,
+          5,
+          {
+           "lab": "5"
+          }
+         ],
+         [
+          "b10",
+          0,
+          0,
+          3,
+          {
+           "lab": "3"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 + 3 = 8"
+       ]
+      }
+     ]
+    ],
+    [
+     "Now use rods. Take 5 rods and 3 rods. How many tens?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         5,
+         0,
+         {
+          "lab": "50"
+         }
+        ],
+        [
+         "b10",
+         0,
+         3,
+         0,
+         {
+          "lab": "30"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Now use flats. Take 5 flats and 3 flats. How many hundreds?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         5,
+         0,
+         0,
+         {
+          "lab": "500"
+         }
+        ],
+        [
+         "b10",
+         3,
+         0,
+         0,
+         {
+          "lab": "300"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the rods. 5 rods is 50. 3 rods is 30.",
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "50 + 30 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "We know 5 + 3 = 8. This is 5 ones and 3 ones.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          0,
+          0,
+          5,
+          {
+           "lab": "5"
+          }
+         ],
+         [
+          "b10",
+          0,
+          0,
+          3,
+          {
+           "lab": "3"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "",
+         "5"
+        ],
+        [
+         "+",
+         "3"
+        ],
+        [
+         "=",
+         "8"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "50 is 5 tens. 30 is 3 tens. The same digits are now in the tens.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "",
+         "50"
+        ],
+        [
+         "+",
+         "30"
+        ],
+        [
+         "=",
+         "?0"
+        ]
+       ],
+       "hl": [
+        "T"
+       ]
+      }
+     ]
+    ],
+    [
+     "500 is 5 hundreds. 300 is 3 hundreds. The same digits are now in the hundreds.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          5,
+          0,
+          0,
+          {
+           "lab": "500"
+          }
+         ],
+         [
+          "b10",
+          3,
+          0,
+          0,
+          {
+           "lab": "300"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        [
+         "",
+         "500"
+        ],
+        [
+         "+",
+         "300"
+        ],
+        [
+         "=",
+         "?00"
+        ]
+       ],
+       "hl": [
+        "H"
+       ]
+      }
+     ]
+    ],
+    [
+     "So write how many tens and how many hundreds. Write the two numbers.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "50 + 30 = ? tens = ?",
+        "500 + 300 = ? hundreds = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  "fill": [
+   "8",
+   "80",
+   "8",
+   "800"
+  ]
+ },
+ "ido-1": {
+  "goal": "We find: 2 facts for the bar model.",
+  "steps": [
+   "The parts are 500 and 400.",
+   "5 hundreds and 4 hundreds make 9 hundreds. 500 + 400 = 900.",
+   "Take 5 hundreds away from 9 hundreds. 4 hundreds stay.",
+   "So 500 + 400 = 900 and 900 − 500 = 400."
+  ],
+  "why": "Add the parts to get the whole. Take one part away to get the other part.",
+  "say": [
+   "500 + 400 = 900.",
+   "900 − 500 = 400.",
+   "The whole is 900."
+  ],
+  "answer": "500 + 400 = 900 and 900 − 500 = 400.",
+  "pic": {
+   "fp": "mfqpw5",
+   "make": [
+    [
+     "Take 5 flats for 500 and 4 flats for 400.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         5,
+         0,
+         0,
+         {
+          "lab": "500"
+         }
+        ],
+        [
+         "b10",
+         4,
+         0,
+         0,
+         {
+          "lab": "400"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put all the flats together. Count the hundreds.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        5,
+        0,
+        0,
+        {
+         "a": [
+          4,
+          0,
+          0
+         ],
+         "lab": "500 + 400 = ?"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now start with all 9 flats. Take 5 flats away. How many hundreds stay?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        9,
+        0,
+        0,
+        {
+         "x": [
+          5,
+          0,
+          0
+         ],
+         "lab": "900 − 500 = ?"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar model. The long bar is the whole. The two short bars are the parts.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "The parts are 500 and 400. Put them together to make the whole.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6,70 H161 V126 H6 Z",
+         "r"
+        ],
+        [
+         "path",
+         "M162,70 H286 V126 H162 Z",
+         "r"
+        ]
+       ],
+       "h": 180
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "part + part = whole"
+       ]
+      }
+     ]
+    ],
+    [
+     "Take the part 500 away from the whole. The other part stays.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M10.0,73.0 L58.0,89.2 M10.0,123.0 L58.0,106.8 M158.0,73.0 L110.0,89.2 M158.0,123.0 L110.0,106.8",
+         "o"
+        ]
+       ],
+       "h": 180
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "whole − part = other part"
+       ]
+      }
+     ]
+    ],
+    [
+     "So complete the 2 facts. Use the numbers in the bar model.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "500 + 400 = ?",
+        "900 − 500 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 350 + 240.",
+  "steps": [
+   "Ones: 0 + 0 = 0.",
+   "Tens: 5 + 4 = 9.",
+   "Hundreds: 3 + 2 = 5.",
+   "So 350 + 240 = 590. It is 59 tens."
+  ],
+  "why": "35 + 24 = 59, so 35 tens and 24 tens make 59 tens.",
+  "say": [
+   "35 + 24 = 59.",
+   "59 tens is 590.",
+   "350 + 240 = 590."
+  ],
+  "answer": "350 + 240 = 590.",
+  "pic": {
+   "fp": "1i44vhv",
+   "make": [
+    [
+     "Build 350: 3 flats and 5 rods. Build 240: 2 flats and 4 rods.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         3,
+         5,
+         0,
+         {
+          "lab": "350"
+         }
+        ]
+       ],
+       [
+        "row",
+        [
+         "b10",
+         2,
+         4,
+         0,
+         {
+          "lab": "240"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the rods together: 5 rods and 4 rods. How many rods now?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         3,
+         0,
+         0,
+         {
+          "lab": "300"
+         }
+        ],
+        [
+         "b10",
+         2,
+         0,
+         0,
+         {
+          "lab": "200"
+         }
+        ],
+        [
+         "b10",
+         0,
+         5,
+         0,
+         {
+          "a": [
+           0,
+           4,
+           0
+          ],
+          "lab": "?"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "There are 9 rods. That is 90.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         3,
+         0,
+         0,
+         {
+          "lab": "300"
+         }
+        ],
+        [
+         "b10",
+         2,
+         0,
+         0,
+         {
+          "lab": "200"
+         }
+        ],
+        [
+         "b10",
+         0,
+         5,
+         0,
+         {
+          "a": [
+           0,
+           4,
+           0
+          ],
+          "lab": "90"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the flats together too. How many flats? Read the number.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          3,
+          0,
+          0,
+          {
+           "lab": "300"
+          }
+         ],
+         [
+          "b10",
+          2,
+          0,
+          0,
+          {
+           "lab": "200"
+          }
+         ],
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "a": [
+            0,
+            4,
+            0
+           ],
+           "lab": "90"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "350 + 240 = ?"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Look at the columns. 350 is 35 tens. 240 is 24 tens.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "35 and 350 have the same digits. The digits move one place. 24 and 240 do the same.",
+     [
+      {
+       "k": "own",
+       "h": 200
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "35",
+        "350"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      }
+     ]
+    ],
+    [
+     "Add the ones: 0 + 0 = ?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M162,35 H216 V147 H162 Z",
+        "r"
+       ],
+       [
+        "t",
+        189,
+        174,
+        "?",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "0 + 0 = 0. Write 0.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M162,35 H216 V147 H162 Z",
+        "r"
+       ],
+       [
+        "t",
+        189,
+        174,
+        "0",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "Add the tens: 5 + 4 = ?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M108,35 H162 V147 H108 Z",
+        "r"
+       ],
+       [
+        "t",
+        189,
+        174,
+        "0",
+        "b",
+        40
+       ],
+       [
+        "t",
+        135,
+        174,
+        "?",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "5 + 4 = 9. Write 9.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M108,35 H162 V147 H108 Z",
+        "r"
+       ],
+       [
+        "t",
+        189,
+        174,
+        "0",
+        "b",
+        40
+       ],
+       [
+        "t",
+        135,
+        174,
+        "9",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the hundreds. Then check with the fact you know: 35 + 24 = 59.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M54,35 H108 V147 H54 Z",
+         "r"
+        ],
+        [
+         "t",
+         189,
+         174,
+         "0",
+         "b",
+         40
+        ],
+        [
+         "t",
+         135,
+         174,
+         "9",
+         "b",
+         40
+        ],
+        [
+         "t",
+         81,
+         174,
+         "?",
+         "r",
+         40
+        ]
+       ],
+       "h": 290
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "35 + 24 = 59"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  "fill": [
+   "5"
+  ]
+ },
+ "youdo-5": {
+  "goal": "We find: why 325 = 300 + 20 + 5.",
+  "steps": [
+   "3 hundreds is 300.",
+   "2 tens is 20.",
+   "5 ones is 5.",
+   "So 325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number."
+  ],
+  "why": "Each digit has a value. All the values together make the number.",
+  "say": [
+   "3 hundreds, 2 tens, 5 ones.",
+   "300 + 20 + 5.",
+   "It is the same number."
+  ],
+  "answer": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number.",
+  "pic": {
+   "fp": "3t50g0",
+   "make": [
+    [
+     "Build 325. Take 3 flats. Each flat is 100.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         3,
+         0,
+         0,
+         {
+          "lab": "300"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 2 rods. Each rod is 10. Take 5 cubes. Each cube is 1.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         3,
+         0,
+         0,
+         {
+          "lab": "300"
+         }
+        ],
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {
+          "lab": "20"
+         }
+        ],
+        [
+         "b10",
+         0,
+         0,
+         5,
+         {
+          "lab": "5"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Push them all together. Did you add or take away any blocks?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         3,
+         2,
+         5
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "300 + 20 + 5"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Look at the blocks. They show 325.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "The big squares are hundreds. Count in 100s. This is the 3 in 325.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M0,0 H264 V88 H0 Z",
+         "r"
+        ]
+       ],
+       "h": 130,
+       "crop": [
+        -4,
+        -4,
+        348,
+        96
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "325"
+       ],
+       "hl": [
+        "H"
+       ]
+      }
+     ]
+    ],
+    [
+     "The rods are tens. Count in 10s. This is the 2 in 325.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M271,0 H303 V88 H271 Z",
+         "r"
+        ]
+       ],
+       "h": 130,
+       "crop": [
+        -4,
+        -4,
+        348,
+        96
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "325"
+       ],
+       "hl": [
+        "T"
+       ]
+      }
+     ]
+    ],
+    [
+     "The small cubes are ones. This is the 5 in 325.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M303,0 H341 V88 H303 Z",
+         "r"
+        ]
+       ],
+       "h": 130,
+       "crop": [
+        -4,
+        -4,
+        348,
+        96
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "325"
+       ],
+       "hl": [
+        "O"
+       ]
+      }
+     ]
+    ],
+    [
+     "So write how many hundreds, tens and ones. Then finish the last sentence.",
+     [
+      {
+       "k": "own",
+       "h": 130
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "325 = ? hundreds, ? tens, ? ones",
+        "300 + 20 + 5 shows the same ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  "fill": [
+   "3",
+   "2",
+   "5",
+   "number"
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 2 subtraction facts for the bar model.",
+  "steps": [
+   "The whole is 70. The parts are 40 and 30.",
+   "Take 40 away from 70. The other part stays.",
+   "Take 30 away from 70. The other part stays.",
+   "So 70 − 40 = 30 and 70 − 30 = 40."
+  ],
+  "why": "The whole take away one part gives the other part.",
+  "say": [
+   "The whole is 70.",
+   "70 − 40 = 30.",
+   "70 − 30 = 40."
+  ],
+  "answer": "70 − 40 = 30 and 70 − 30 = 40.",
+  "pic": {
+   "fp": "dvac97",
+   "make": [
+    [
+     "Take 7 rods for 70. Put them in 2 groups: 4 rods and 3 rods.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "lab": "40"
+         }
+        ],
+        [
+         "b10",
+         0,
+         3,
+         0,
+         {
+          "lab": "30"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Take the group of 4 rods away. How many tens stay?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "x": [
+           0,
+           4,
+           0
+          ],
+          "lab": "− 40"
+         }
+        ],
+        [
+         "b10",
+         0,
+         3,
+         0,
+         {
+          "lab": "?"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put them back. Take the group of 3 rods away. How many tens stay?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "lab": "?"
+         }
+        ],
+        [
+         "b10",
+         0,
+         3,
+         0,
+         {
+          "x": [
+           0,
+           3,
+           0
+          ],
+          "lab": "− 30"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar model. The whole is 70. The parts are 40 and 30.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Take the part 40 away from 70. Look at the part that stays.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M10.0,73.0 L77.5,91.0 M10.0,123.0 L77.5,105.0 M197.0,73.0 L129.5,91.0 M197.0,123.0 L129.5,105.0",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now take the part 30 away from 70. Look at the part that stays.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M204.0,73.0 L247.5,88.6 M204.0,123.0 L247.5,107.4 M343.0,73.0 L299.5,88.6 M343.0,123.0 L299.5,107.4",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the part that stays in each fact.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "70 − 40 = ?",
+        "70 − 30 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: 60 + 40 and 600 + 400.",
+  "steps": [
+   "We know 6 + 4 = 10.",
+   "60 is 6 tens and 40 is 4 tens. 6 tens + 4 tens = 10 tens.",
+   "600 is 6 hundreds and 400 is 4 hundreds. 6 hundreds + 4 hundreds = 10 hundreds.",
+   "So 10 tens is 100: 60 + 40 = 100. 10 hundreds is 1,000: 600 + 400 = 1,000."
+  ],
+  "why": "The fact 6 + 4 = 10 works for ones, tens and hundreds.",
+  "say": [
+   "6 + 4 = 10.",
+   "6 tens + 4 tens = 10 tens.",
+   "6 hundreds + 4 hundreds = 10 hundreds."
+  ],
+  "answer": "60 + 40 = 100. 600 + 400 = 1,000.",
+  "keep": [
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       6,
+       4
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 4 = 10"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "b10",
+        0,
+        6,
+        0,
+        {
+         "lab": "60"
+        }
+       ],
+       [
+        "b10",
+        0,
+        4,
+        0,
+        {
+         "lab": "40"
+        }
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 tens + 4 tens = 10 tens"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       6,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       4,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "t",
+       "600 and 400",
+       "k",
+       30
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 hundreds + 4 hundreds = 10 hundreds"
+     ],
+     "size": 26
+    }
+   ],
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "t",
+       "10 tens = 100     10 hundreds = 1,000",
+       "k",
+       26
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "60 + 40 = {b:100}",
+       36
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "600 + 400 = {b:1,000}",
+       36
+      ]
+     ]
+    }
+   ]
+  ],
+  "pic": {
+   "fp": "18uj47k",
+   "make": [
+    [
+     "Put 6 ones and 4 more ones. That is 10 ones.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         0,
+         6,
+         {
+          "a": [
+           0,
+           0,
+           4
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 + 4 = 10"
+       ]
+      }
+     ]
+    ],
+    [
+     "Put 6 rods and 4 more rods. How many tens?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         6,
+         0,
+         {
+          "a": [
+           0,
+           4,
+           0
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 tens + 4 tens = ? tens"
+       ]
+      }
+     ]
+    ],
+    [
+     "Put 6 hundreds and 4 more hundreds. How many hundreds?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         6,
+         0,
+         0,
+         {
+          "lab": "6 hundreds"
+         }
+        ],
+        [
+         "b10",
+         0,
+         0,
+         0,
+         {
+          "a": [
+           4,
+           0,
+           0
+          ],
+          "lab": "4 hundreds"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 hundreds + 4 hundreds = ? hundreds"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "We know 6 + 4 = 10. Jump 6, then jump 4.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        0,
+        6,
+        "+6"
+       ],
+       [
+        6,
+        10,
+        "+4"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now each jump is in tens. Where do you land?",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 10,
+       "step": 1,
+       "lab": 1,
+       "jumps": [
+        [
+         0,
+         6,
+         "+6"
+        ],
+        [
+         6,
+         10,
+         "+4"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100,
+       "step": 10,
+       "lab": 10,
+       "jumps": [
+        [
+         0,
+         60,
+         "+60"
+        ],
+        [
+         60,
+         100,
+         "+40"
+        ]
+       ],
+       "ask": [
+        100
+       ]
+      }
+     ]
+    ],
+    [
+     "Now each jump is in hundreds. Where do you land?",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100,
+       "step": 10,
+       "lab": 10,
+       "jumps": [
+        [
+         0,
+         60,
+         "+60"
+        ],
+        [
+         60,
+         100,
+         "+40"
+        ]
+       ],
+       "ask": [
+        100
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 1000,
+       "step": 100,
+       "lab": [
+        0,
+        200,
+        400,
+        600,
+        800
+       ],
+       "jumps": [
+        [
+         0,
+         600,
+         "+600"
+        ],
+        [
+         600,
+         1000,
+         "+400"
+        ]
+       ],
+       "ask": [
+        1000
+       ]
+      }
+     ]
+    ],
+    [
+     "So use 6 + 4 = 10. Write the 2 answers.",
+     {
+      "k": "eq",
+      "rows": [
+       "6 + 4 = 10",
+       "60 + 40 = ?",
+       "600 + 400 = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 430 + 250.",
+  "steps": [
+   "Ones: 0 + 0 = 0.",
+   "Tens: 3 + 5 = 8.",
+   "Hundreds: 4 + 2 = 6.",
+   "So 430 + 250 = 680. It is 68 tens."
+  ],
+  "why": "43 + 25 = 68, so 43 tens and 25 tens make 68 tens.",
+  "say": [
+   "43 + 25 = 68.",
+   "68 tens is 680.",
+   "430 + 250 = 680."
+  ],
+  "answer": "430 + 250 = 680.",
+  "pic": {
+   "fp": "14yh84q",
+   "make": [
+    [
+     "Build 430: 4 flats and 3 rods. Build 250: 2 flats and 5 rods.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         4,
+         3,
+         0,
+         {
+          "lab": "430"
+         }
+        ]
+       ],
+       [
+        "row",
+        [
+         "b10",
+         2,
+         5,
+         0,
+         {
+          "lab": "250"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the rods together: 3 rods and 5 rods. How many rods now?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         4,
+         0,
+         0,
+         {
+          "lab": "400"
+         }
+        ],
+        [
+         "b10",
+         2,
+         0,
+         0,
+         {
+          "lab": "200"
+         }
+        ],
+        [
+         "b10",
+         0,
+         3,
+         0,
+         {
+          "a": [
+           0,
+           5,
+           0
+          ],
+          "lab": "?"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "There are 8 rods. That is 80.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         4,
+         0,
+         0,
+         {
+          "lab": "400"
+         }
+        ],
+        [
+         "b10",
+         2,
+         0,
+         0,
+         {
+          "lab": "200"
+         }
+        ],
+        [
+         "b10",
+         0,
+         3,
+         0,
+         {
+          "a": [
+           0,
+           5,
+           0
+          ],
+          "lab": "80"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the flats together too. How many flats? Read the number.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          4,
+          0,
+          0,
+          {
+           "lab": "400"
+          }
+         ],
+         [
+          "b10",
+          2,
+          0,
+          0,
+          {
+           "lab": "200"
+          }
+         ],
+         [
+          "b10",
+          0,
+          3,
+          0,
+          {
+           "a": [
+            0,
+            5,
+            0
+           ],
+           "lab": "80"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "430 + 250 = ?"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Look at the columns. 430 is 43 tens. 250 is 25 tens.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "43 and 430 have the same digits. The digits move one place. 25 and 250 do the same.",
+     [
+      {
+       "k": "own",
+       "h": 200
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "43",
+        "430"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      }
+     ]
+    ],
+    [
+     "Add the ones: 0 + 0 = ?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M162,43 H216 V147 H162 Z",
+        "r"
+       ],
+       [
+        "t",
+        189,
+        174,
+        "?",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "0 + 0 = 0. Write 0.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M162,43 H216 V147 H162 Z",
+        "r"
+       ],
+       [
+        "t",
+        189,
+        174,
+        "0",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "Add the tens: 3 + 5 = ?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M108,43 H162 V147 H108 Z",
+        "r"
+       ],
+       [
+        "t",
+        189,
+        174,
+        "0",
+        "b",
+        40
+       ],
+       [
+        "t",
+        135,
+        174,
+        "?",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "3 + 5 = 8. Write 8.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M108,43 H162 V147 H108 Z",
+        "r"
+       ],
+       [
+        "t",
+        189,
+        174,
+        "0",
+        "b",
+        40
+       ],
+       [
+        "t",
+        135,
+        174,
+        "8",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the hundreds. Then check with the fact you know: 43 + 25 = 68.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M54,43 H108 V147 H54 Z",
+         "r"
+        ],
+        [
+         "t",
+         189,
+         174,
+         "0",
+         "b",
+         40
+        ],
+        [
+         "t",
+         135,
+         174,
+         "8",
+         "b",
+         40
+        ],
+        [
+         "t",
+         81,
+         174,
+         "?",
+         "r",
+         40
+        ]
+       ],
+       "h": 290
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "43 + 25 = 68"
+       ]
+      }
+     ]
+    ]
+   ],
+   "first": true,
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M162,43 H216 V147 H162 Z",
+       "r"
+      ],
+      [
+       "t",
+       189,
+       174,
+       "?",
+       "b",
+       40
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M108,43 H162 V147 H108 Z",
+       "r"
+      ],
+      [
+       "t",
+       189,
+       174,
+       "0",
+       "b",
+       40
+      ],
+      [
+       "t",
+       135,
+       174,
+       "?",
+       "b",
+       40
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M54,43 H108 V147 H54 Z",
+       "r"
+      ],
+      [
+       "t",
+       189,
+       174,
+       "0",
+       "b",
+       40
+      ],
+      [
+       "t",
+       135,
+       174,
+       "8",
+       "b",
+       40
+      ],
+      [
+       "t",
+       81,
+       174,
+       "?",
+       "b",
+       40
+      ]
+     ]
+    },
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        189,
+        174,
+        "0",
+        "b",
+        40
+       ],
+       [
+        "t",
+        135,
+        174,
+        "8",
+        "b",
+        40
+       ],
+       [
+        "t",
+        81,
+        174,
+        "6",
+        "b",
+        40
+       ]
+      ],
+      "h": 290
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "43 + 25 = 68"
+      ]
+     }
+    ]
+   ]
+  },
+  "mid": {
+   "1": [
+    "0"
+   ],
+   "2": [
+    "8"
+   ],
+   "3": [
+    "6"
+   ]
+  },
+  "ask": "43 + 25 = 68. Use it. Add in columns. // 430 + 250 = [680]"
  }
 }

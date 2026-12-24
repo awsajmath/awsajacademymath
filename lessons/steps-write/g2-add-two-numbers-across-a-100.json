@@ -94,7 +94,9 @@
    "371 + 263 = 634.",
    "They score 634 points altogether."
   ],
-  "answer": "371 + 263 = 634 points altogether."
+  "answer": "371 + 263 = 634 points altogether.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many points Omar and Mariam score altogether.", "k", 26]}, {"k": "story", "nums": ["371", "263"], "q": "Find how many points Omar and Mariam score altogether."}, {"k": "bar", "rows": [{"parts": [[371, "371", "r"], [263, "263", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[371, "371", "r"], [263, "263", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["371 + 263 = ?"]}], {"k": "col", "op": "+", "rows": ["371", "263"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[371, "371", "r"], [263, "263", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["371 + 263 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 3, 7, 1, {}], ["b10", 0, 0, 0, {"a": [2, 6, 3]}]]}, {"k": "gk", "p": [["b10", 3, 7, 1, {"a": [2, 6, 3]}]]}, [{"k": "gk", "p": [["b10", 3, 7, 1, {"a": [2, 6, 3]}]]}, {"k": "eq", "rows": ["371 + 263 = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many stickers Omar and Mariam have altogether.",
@@ -112,7 +114,8 @@
    "248 + 390 = 638.",
    "They have 638 stickers altogether."
   ],
-  "answer": "248 + 390 = 638 stickers altogether."
+  "answer": "248 + 390 = 638 stickers altogether.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Omar and Mariam have altogether.", "k", 26]}, {"k": "story", "nums": ["248", "390"], "q": "Find how many stickers Omar and Mariam have altogether."}, {"k": "bar", "rows": [{"parts": [[248, "248", "r"], [390, "390", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[248, "248", "r"], [390, "390", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["248 + 390 = ?"]}], {"k": "col", "op": "+", "rows": ["248", "390"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[248, "248", "r"], [390, "390", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["248 + 390 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 284 + 135 = .",
@@ -222,5 +225,391 @@
    "392 + 144 = 536."
   ],
   "answer": "392 + 144 = 536."
+ },
+ "exit-1": {
+  "goal": "We decide: does 245 + 356 have no exchange in the tens?",
+  "steps": [
+   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 5 + 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 3 + 1 = 6.",
+   "So it is False. 245 + 356 = 601."
+  ],
+  "why": "The new ten from the ones makes 10 tens.",
+  "say": [
+   "11 ones: exchange.",
+   "10 tens: exchange.",
+   "245 + 356 = 601."
+  ],
+  "answer": "False. There is an exchange in the tens. 245 + 356 = 601."
+ },
+ "pre-0": {
+  "goal": "We find: 7 tens + 6 tens = ? tens",
+  "steps": [
+   "We know 7 + 6 = 13.",
+   "Tens add in the same way as ones.",
+   "So 7 tens + 6 tens = 13 tens."
+  ],
+  "why": "We count tens like we count ones.",
+  "say": [
+   "7 + 6 = 13.",
+   "13 tens."
+  ],
+  "answer": "7 tens + 6 tens = 13 tens.",
+  "keep": [{"k": "gk", "p": [["tf", 7, 3], ["eq", "{r:7} + {b:3} = 10", 34]]}, {"k": "gk", "p": [["tf", 7, 4], ["eq", "{r:7} + {b:4} = 11", 34]]}, {"k": "gk", "p": [["tf", 7, 5], ["eq", "{r:7} + {b:5} = 12", 34]]}, {"k": "gk", "p": [["tf", 7, 6], ["eq", "{r:7} + {b:6} = 13", 34]]}, {"k": "gk", "p": [["b10", 0, 7, 0, {"a": [0, 6, 0]}], ["eq", "{r:7} tens + {b:6} tens = [13] tens", 30]]}]
+ },
+ "youdo-4": {
+  "goal": "We decide: is there only an exchange in the ones?",
+  "steps": [
+   "Ones: 5 + 8 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 5 + 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + 1 = 6.",
+   "So No. There are 2 exchanges. 345 + 258 = 603."
+  ],
+  "why": "The new ten from the ones makes 10 tens.",
+  "say": [
+   "13 ones: exchange.",
+   "10 tens: exchange.",
+   "345 + 258 = 603."
+  ],
+  "answer": "No. There are 2 exchanges. 345 + 258 = 603."
+ },
+ "youdo-7": {
+  "goal": "We find: how many points Noora scores in total.",
+  "steps": [
+   "Step 1: turn 2 is 277 + 114 = 391.",
+   "Step 2: add both turns: 277 + 391.",
+   "Add the ones: 7 + 1 = 8. Add the tens: 7 + 9 = 16. Write 6. 10 tens make 1 new hundred.",
+   "Add the hundreds: 2 + 3 + 1 = 6.",
+   "So Noora scores 668 points in total."
+  ],
+  "why": "The total is turn 1 and turn 2 together.",
+  "say": [
+   "277 + 114 = 391.",
+   "277 + 391 = 668.",
+   "668 points in total."
+  ],
+  "answer": "Turn 2 is 391. Noora scores 668 points in total.",
+  "keep": [{"k": "gk", "p": [["bar", [["turn 1", [[277, "277", "r"]]], ["turn 2", [[277, "277", "r"], [114, "114", "b"]]]], {}], ["eq", "277 + 114 = {b:391}", 32]]}, {"k": "gk", "p": [["bar", [["", [[277, "turn 1: 277", "r"], [391, "turn 2: 391", "g"]]]], {"top": "?"}], ["eq", "277 + 391 = [?]", 32]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "", ""], ["2", "7", "7"], ["3", "9", "1"], ["", "6", "8"]], {"names": ["new", "277", "+ 391", "="], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "", ""], ["2", "7", "7"], ["3", "9", "1"], ["6", "6", "8"]], {"names": ["new", "277", "+ 391", "="], "hl": 0}]]}, {"k": "gk", "p": [["bar", [["", [[277, "turn 1: 277", "r"], [391, "turn 2: 391", "g"]]]], {"top": "668 points"}], ["eq", "277 + 391 = {b:668}", 38]]}]
+ },
+ "wedo-1": {
+  "goal": "We decide: where is the exchange?",
+  "steps": [
+   "365 + 172: 7 ones, 13 tens. Across a 100.",
+   "438 + 245: 13 ones, 7 tens. Across a 10.",
+   "281 + 446: 7 ones, 12 tens. Across a 100.",
+   "527 + 216: 13 ones, 3 tens. Across a 10.",
+   "So write 438 + 245 and 527 + 216 in Across a 10. Write 365 + 172 and 281 + 446 in Across a 100."
+  ],
+  "why": "We exchange in the column that has 10 or more.",
+  "say": [
+   "10 ones? Across a 10.",
+   "10 tens? Across a 100."
+  ],
+  "answer": "Across a 10: 438 + 245 and 527 + 216. Across a 100: 365 + 172 and 281 + 446.",
+  "pic": {
+   "fp": "1iysq9r",
+   "make": [
+    ["365 + 172: build both numbers. Count the ones. Count the tens. Which has 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6, "O": 5}, {"H": 1, "T": 7, "O": 2}]}],
+    ["438 + 245: build both numbers. Count the ones. Count the tens. Which has 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 3, "O": 8}, {"H": 2, "T": 4, "O": 5}]}],
+    ["281 + 446: build both numbers. Count the ones. Count the tens. Which has 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 8, "O": 1}, {"H": 4, "T": 4, "O": 6}]}],
+    ["527 + 216: build both numbers. Count the ones. Count the tens. Which has 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 7}, {"H": 2, "T": 1, "O": 6}]}]
+   ],
+   "see": [
+    ["Add only the ones in each addition.", {"k": "own", "marks": [["t", 72, -14, "7 ones", "r", 22], ["t", 222, -14, "13 ones", "r", 22], ["t", 372, -14, "7 ones", "r", 22], ["t", 522, -14, "13 ones", "r", 22]], "crop": [0, -64, 594, 260]}],
+    ["Now add only the tens in each addition.", {"k": "own", "marks": [["t", 72, -14, "7 ones", "r", 22], ["t", 222, -14, "13 ones", "r", 22], ["t", 372, -14, "7 ones", "r", 22], ["t", 522, -14, "13 ones", "r", 22], ["t", 72, -42, "13 tens", "g", 22], ["t", 222, -42, "7 tens", "g", 22], ["t", 372, -42, "12 tens", "g", 22], ["t", 522, -42, "3 tens", "g", 22]], "crop": [0, -64, 594, 260]}],
+    ["10 ones make 1 ten: across a 10. 10 tens make 1 hundred: across a 100.", [{"k": "own", "marks": [["t", 72, -14, "7 ones", "r", 22], ["t", 222, -14, "13 ones", "r", 22], ["t", 372, -14, "7 ones", "r", 22], ["t", 522, -14, "13 ones", "r", 22], ["t", 72, -42, "13 tens", "g", 22], ["t", 222, -42, "7 tens", "g", 22], ["t", 372, -42, "12 tens", "g", 22], ["t", 522, -42, "3 tens", "g", 22]], "crop": [0, -64, 594, 260]}, {"k": "eq", "rows": ["10 ones = 1 ten", "10 tens = 1 hundred"], "size": 26}]],
+    ["So find where each addition has 10 or more. Write it in that row.", {"k": "own", "marks": [["t", 72, -14, "7 ones", "r", 22], ["t", 222, -14, "13 ones", "r", 22], ["t", 372, -14, "7 ones", "r", 22], ["t", 522, -14, "13 ones", "r", 22], ["t", 72, -42, "13 tens", "g", 22], ["t", 222, -42, "7 tens", "g", 22], ["t", 372, -42, "12 tens", "g", 22], ["t", 522, -42, "3 tens", "g", 22], ["t", 328, 99, "?", "r", 28], ["t", 328, 157, "?", "r", 28]], "crop": [0, -64, 594, 260]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 72, -14, "7 ones", "r", 22], ["t", 222, -14, "13 ones", "r", 22], ["t", 372, -14, "7 ones", "r", 22], ["t", 522, -14, "13 ones", "r", 22], ["t", 72, -42, "13 tens", "g", 22], ["t", 222, -42, "7 tens", "g", 22], ["t", 372, -42, "12 tens", "g", 22], ["t", 522, -42, "3 tens", "g", 22]], "crop": [0, -64, 594, 260]},
+    {"k": "own", "marks": [["t", 72, -14, "7 ones", "r", 22], ["t", 222, -14, "13 ones", "r", 22], ["t", 372, -14, "7 ones", "r", 22], ["t", 522, -14, "13 ones", "r", 22], ["t", 72, -42, "13 tens", "g", 22], ["t", 222, -42, "7 tens", "g", 22], ["t", 372, -42, "12 tens", "g", 22], ["t", 522, -42, "3 tens", "g", 22]], "crop": [0, -64, 594, 260]},
+    [{"k": "own", "marks": [["t", 72, -14, "7 ones", "r", 22], ["t", 222, -14, "13 ones", "r", 22], ["t", 372, -14, "7 ones", "r", 22], ["t", 522, -14, "13 ones", "r", 22], ["t", 72, -42, "13 tens", "g", 22], ["t", 222, -42, "7 tens", "g", 22], ["t", 372, -42, "12 tens", "g", 22], ["t", 522, -42, "3 tens", "g", 22]], "crop": [0, -64, 594, 260]}, {"k": "eq", "rows": ["10 ones = 1 ten", "10 tens = 1 hundred"], "size": 26}],
+    [{"k": "own", "marks": [["t", 72, -14, "7 ones", "r", 22], ["t", 222, -14, "13 ones", "r", 22], ["t", 372, -14, "7 ones", "r", 22], ["t", 522, -14, "13 ones", "r", 22], ["t", 72, -42, "13 tens", "g", 22], ["t", 222, -42, "7 tens", "g", 22], ["t", 372, -42, "12 tens", "g", 22], ["t", 522, -42, "3 tens", "g", 22]], "crop": [0, -64, 594, 260]}, {"k": "eq", "rows": ["10 ones = 1 ten", "10 tens = 1 hundred"], "size": 26}],
+    {"k": "own", "marks": [["t", 72, -14, "7 ones", "r", 22], ["t", 222, -14, "13 ones", "r", 22], ["t", 372, -14, "7 ones", "r", 22], ["t", 522, -14, "13 ones", "r", 22], ["t", 72, -42, "13 tens", "g", 22], ["t", 222, -42, "7 tens", "g", 22], ["t", 372, -42, "12 tens", "g", 22], ["t", 522, -42, "3 tens", "g", 22], ["t", 328, 99, "438 + 245,  527 + 216", "b", 25], ["t", 328, 157, "365 + 172,  281 + 446", "b", 25]], "crop": [0, -64, 594, 260]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: where is the exchange?",
+  "steps": [
+   "134 + 209: 13 ones, 3 tens. Across a 10.",
+   "482 + 283: 5 ones, 16 tens. Across a 100.",
+   "375 + 215: 10 ones, 8 tens. Across a 10.",
+   "794 + 114: 8 ones, 10 tens. Across a 100.",
+   "So write 134 + 209 and 375 + 215 in Across a 10. Write 482 + 283 and 794 + 114 in Across a 100."
+  ],
+  "why": "We exchange in the column that has 10 or more.",
+  "say": [
+   "10 ones? Across a 10.",
+   "10 tens? Across a 100."
+  ],
+  "answer": "Across a 10: 134 + 209 and 375 + 215. Across a 100: 482 + 283 and 794 + 114.",
+  "pic": {
+   "fp": "1iysq9r",
+   "make": [
+    ["134 + 209: build both numbers. Count the ones. Count the tens. Which has 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3, "O": 4}, {"H": 2, "O": 9}]}],
+    ["482 + 283: build both numbers. Count the ones. Count the tens. Which has 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 8, "O": 2}, {"H": 2, "T": 8, "O": 3}]}],
+    ["375 + 215: build both numbers. Count the ones. Count the tens. Which has 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 7, "O": 5}, {"H": 2, "T": 1, "O": 5}]}],
+    ["794 + 114: build both numbers. Count the ones. Count the tens. Which has 10 or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 9, "O": 4}, {"H": 1, "T": 1, "O": 4}]}]
+   ],
+   "see": [
+    ["Add only the ones in each addition.", {"k": "own", "marks": [["t", 72, -14, "13 ones", "r", 22], ["t", 222, -14, "5 ones", "r", 22], ["t", 372, -14, "10 ones", "r", 22], ["t", 522, -14, "8 ones", "r", 22]], "crop": [0, -64, 594, 260]}],
+    ["Now add only the tens in each addition.", {"k": "own", "marks": [["t", 72, -14, "13 ones", "r", 22], ["t", 222, -14, "5 ones", "r", 22], ["t", 372, -14, "10 ones", "r", 22], ["t", 522, -14, "8 ones", "r", 22], ["t", 72, -42, "3 tens", "g", 22], ["t", 222, -42, "16 tens", "g", 22], ["t", 372, -42, "8 tens", "g", 22], ["t", 522, -42, "10 tens", "g", 22]], "crop": [0, -64, 594, 260]}],
+    ["10 ones make 1 ten: across a 10. 10 tens make 1 hundred: across a 100.", [{"k": "own", "marks": [["t", 72, -14, "13 ones", "r", 22], ["t", 222, -14, "5 ones", "r", 22], ["t", 372, -14, "10 ones", "r", 22], ["t", 522, -14, "8 ones", "r", 22], ["t", 72, -42, "3 tens", "g", 22], ["t", 222, -42, "16 tens", "g", 22], ["t", 372, -42, "8 tens", "g", 22], ["t", 522, -42, "10 tens", "g", 22]], "crop": [0, -64, 594, 260]}, {"k": "eq", "rows": ["10 ones = 1 ten", "10 tens = 1 hundred"], "size": 26}]],
+    ["So find where each addition has 10 or more. Write it in that row.", {"k": "own", "marks": [["t", 72, -14, "13 ones", "r", 22], ["t", 222, -14, "5 ones", "r", 22], ["t", 372, -14, "10 ones", "r", 22], ["t", 522, -14, "8 ones", "r", 22], ["t", 72, -42, "3 tens", "g", 22], ["t", 222, -42, "16 tens", "g", 22], ["t", 372, -42, "8 tens", "g", 22], ["t", 522, -42, "10 tens", "g", 22], ["t", 328, 99, "?", "r", 28], ["t", 328, 157, "?", "r", 28]], "crop": [0, -64, 594, 260]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 72, -14, "13 ones", "r", 22], ["t", 222, -14, "5 ones", "r", 22], ["t", 372, -14, "10 ones", "r", 22], ["t", 522, -14, "8 ones", "r", 22], ["t", 72, -42, "3 tens", "g", 22], ["t", 222, -42, "16 tens", "g", 22], ["t", 372, -42, "8 tens", "g", 22], ["t", 522, -42, "10 tens", "g", 22]], "crop": [0, -64, 594, 260]},
+    {"k": "own", "marks": [["t", 72, -14, "13 ones", "r", 22], ["t", 222, -14, "5 ones", "r", 22], ["t", 372, -14, "10 ones", "r", 22], ["t", 522, -14, "8 ones", "r", 22], ["t", 72, -42, "3 tens", "g", 22], ["t", 222, -42, "16 tens", "g", 22], ["t", 372, -42, "8 tens", "g", 22], ["t", 522, -42, "10 tens", "g", 22]], "crop": [0, -64, 594, 260]},
+    [{"k": "own", "marks": [["t", 72, -14, "13 ones", "r", 22], ["t", 222, -14, "5 ones", "r", 22], ["t", 372, -14, "10 ones", "r", 22], ["t", 522, -14, "8 ones", "r", 22], ["t", 72, -42, "3 tens", "g", 22], ["t", 222, -42, "16 tens", "g", 22], ["t", 372, -42, "8 tens", "g", 22], ["t", 522, -42, "10 tens", "g", 22]], "crop": [0, -64, 594, 260]}, {"k": "eq", "rows": ["10 ones = 1 ten", "10 tens = 1 hundred"], "size": 26}],
+    [{"k": "own", "marks": [["t", 72, -14, "13 ones", "r", 22], ["t", 222, -14, "5 ones", "r", 22], ["t", 372, -14, "10 ones", "r", 22], ["t", 522, -14, "8 ones", "r", 22], ["t", 72, -42, "3 tens", "g", 22], ["t", 222, -42, "16 tens", "g", 22], ["t", 372, -42, "8 tens", "g", 22], ["t", 522, -42, "10 tens", "g", 22]], "crop": [0, -64, 594, 260]}, {"k": "eq", "rows": ["10 ones = 1 ten", "10 tens = 1 hundred"], "size": 26}],
+    {"k": "own", "marks": [["t", 72, -14, "13 ones", "r", 22], ["t", 222, -14, "5 ones", "r", 22], ["t", 372, -14, "10 ones", "r", 22], ["t", 522, -14, "8 ones", "r", 22], ["t", 72, -42, "3 tens", "g", 22], ["t", 222, -42, "16 tens", "g", 22], ["t", 372, -42, "8 tens", "g", 22], ["t", 522, -42, "10 tens", "g", 22], ["t", 328, 99, "134 + 209,  375 + 215", "b", 25], ["t", 328, 157, "482 + 283,  794 + 114", "b", 25]], "crop": [0, -64, 594, 260]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 637 + 295, and how many exchanges.",
+  "steps": [
+   "Ones: 7 + 5 = 12. Write 2. Exchange 10 ones for 1 ten.",
+   "Tens: 3 + 9 + 1 = 13. Write 3. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 6 + 2 + 1 = 9.",
+   "So there are 2 exchanges. 637 + 295 = 932."
+  ],
+  "why": "We exchange each time a column has 10 or more.",
+  "say": [
+   "12 ones: exchange.",
+   "13 tens: exchange again.",
+   "The total is 932."
+  ],
+  "answer": "There are 2 exchanges. 637 + 295 = 932.",
+  "pic": {
+   "fp": "tyoazi",
+   "make": [
+    ["Build 637 with counters. Build 295 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 3, "O": 7}, {"H": 2, "T": 9, "O": 5}]}],
+    ["Push the ones together. How many now?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 3, "O": 12}, {"H": 2, "T": 9}]}, {"k": "eq", "rows": ["7 + 5 = ?"]}]],
+    ["There are 12 ones. Take 10 away. Exchange them for 1 ten.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 3, "O": 12}, {"H": 2, "T": 9}], "gone": {"O": 10}}, {"k": "eq", "rows": ["7 + 5 = 12", "10 ones = 1 ten"]}]],
+    ["Add the new ten. Push the tens together. How many now?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 13, "O": 2}, {"H": 2}], "add": {"T": 1}}, {"k": "eq", "rows": ["3 + 9 + 1 = ? tens"]}]],
+    ["There are 13 tens.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 13, "O": 2}, {"H": 2}], "add": {"T": 1}}, {"k": "eq", "rows": ["3 + 9 + 1 = 13 tens"]}]],
+    ["Take 10 tens away. Exchange them for 1 hundred. How many exchanges did you make?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 13, "O": 2}, {"H": 2}], "gone": {"T": 10}}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]]
+   ],
+   "see": [
+    ["Ones: 7 + 5 = ?", [{"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"]]}, {"k": "eq", "rows": ["7 + 5 = ?"]}]],
+    ["Ones: 7 + 5 = 12. Write 2. Write a small 1 in the tens.", [{"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"], ["t", 175, 168, "2", "b", 32], ["t", 121, 208, "1", "r", 22]]}, {"k": "eq", "rows": ["7 + 5 = 12"]}]],
+    ["Tens: 3 + 9 + 1 = ?", [{"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 175, 168, "2", "b", 32], ["t", 121, 208, "1", "r", 22]]}, {"k": "eq", "rows": ["3 + 9 + 1 = ?"]}]],
+    ["Tens: 3 + 9 + 1 = 13. Write 3. Write a small 1 in the hundreds.", [{"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 121, 168, "3", "b", 32], ["t", 175, 168, "2", "b", 32], ["t", 67, 208, "1", "r", 22], ["t", 121, 208, "1", "r", 22]]}, {"k": "eq", "rows": ["3 + 9 + 1 = 13"]}]],
+    ["Each small 1 is an exchange. Look at the small 1s.", {"k": "own", "marks": [["t", 121, 168, "3", "b", 32], ["t", 175, 168, "2", "b", 32], ["t", 67, 208, "1", "r", 22], ["t", 121, 208, "1", "r", 22], ["ring", 52, 195, 30, 27], ["ring", 106, 195, 30, 27]]}],
+    ["So count the exchanges. Circle 1 or 2. Then add the hundreds and the small 1.", [{"k": "own", "marks": [["t", 67, 168, "?", "r", 28], ["t", 121, 168, "3", "b", 32], ["t", 175, 168, "2", "b", 32], ["t", 67, 208, "1", "r", 22], ["t", 121, 208, "1", "r", 22]]}, {"k": "cards", "items": ["1", "2"]}]]
+   ]
+  },
+  "fill": ["9"]
+ },
+ "wedo-3": {
+  "goal": "We find: the missing digits.",
+  "steps": [
+   "Ones: 6 + 1 = 7.",
+   "Tens: 4 + 8 = 12. That is 12 tens.",
+   "10 tens make 1 hundred. Write a small 1 under H. 3 + 2 + 1 = 6.",
+   "So the missing digits are 4 and 1. 346 + 281 = 627."
+  ],
+  "why": "We work back from the total, one column at a time.",
+  "say": [
+   "6 and 1 make 7.",
+   "4 and 8 make 12 tens.",
+   "346 + 281 = 627."
+  ],
+  "answer": "6 + 1 = 7 ones. 4 + 8 = 12 tens. 346 + 281 = 627.",
+  "pic": {
+   "fp": "mjmd1w",
+   "make": [
+    ["Ones: take 6 cubes. Add cubes until you have 7. Count what you add.", {"k": "gk", "p": [["row", ["b10", 0, 0, 6], ["t", "+  ?  =", "n", 30], ["b10", 0, 0, 7]]]}],
+    ["Tens: take 8 rods. The total is 12 tens. This is 1 hundred and 2 tens.", {"k": "gk", "p": [["row", ["b10", 0, 8, 0], ["t", "+  ?  =", "n", 30], ["b10", 1, 2, 0]]]}],
+    ["Add rods to the 8 until you have 12 rods. Count the rods you add.", [{"k": "gk", "p": [["row", ["b10", 0, 8, 0], ["t", "+  ?  =", "n", 30], ["b10", 0, 12, 0]]]}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]]
+   ],
+   "see": [
+    ["Look at the ones: 6 + ? = 7.", [{"k": "own", "marks": [["path", "M148,33 H202 V195 H148 Z", "r"], ["t", 175, 114, "?", "r", 28]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "7", "parts": [[6, "6", "o"], [1, "?", "w"]]}]}]],
+    ["Look at the tens: ? + 8 ends in 2. 2 is less than 8. The total must be 12 tens.", [{"k": "own", "marks": [["path", "M94,33 H148 V195 H94 Z", "r"], ["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "12", "parts": [[8, "8", "o"], [4, "?", "w"]]}]}]],
+    ["10 of the 12 tens make 1 hundred. The small 1 goes under the hundreds: 3 + 2 + 1 = 6.", {"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}],
+    ["So write the 2 missing digits. Then add again to check.", {"k": "own", "marks": [["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "fill": ["4", "1"]
+ },
+ "youdo-6": {
+  "goal": "We find: the missing digits.",
+  "steps": [
+   "Ones: 6 + 3 = 9.",
+   "Tens: 6 + 5 = 11. That is 11 tens.",
+   "10 tens make 1 hundred. Write a small 1 under H. 4 + 2 + 1 = 7.",
+   "So the missing digits are 6, 5 and 7. 466 + 253 = 719."
+  ],
+  "why": "We work back from the total, one column at a time.",
+  "say": [
+   "6 and 3 make 9.",
+   "6 and 5 make 11 tens.",
+   "466 + 253 = 719."
+  ],
+  "answer": "The missing digits are 6, 5 and 7. 466 + 253 = 719.",
+  "pic": {
+   "fp": "15axtk7",
+   "make": [
+    ["Ones: take 3 cubes. Add cubes until you have 9. Count what you add.", {"k": "gk", "p": [["row", ["b10", 0, 0, 3], ["t", "+  ?  =", "n", 30], ["b10", 0, 0, 9]]]}],
+    ["Tens: take 6 rods. The total is 11 tens. This is 1 hundred and 1 ten.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0], ["t", "+  ?  =", "n", 30], ["b10", 1, 1, 0]]]}],
+    ["Add rods to the 6 until you have 11 rods. Count the rods you add.", [{"k": "gk", "p": [["row", ["b10", 0, 6, 0], ["t", "+  ?  =", "n", 30], ["b10", 0, 11, 0]]]}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]],
+    ["Hundreds: take 4 flats and 2 flats. Add the new flat. Count them.", {"k": "gk", "p": [["b10", 4, 0, 0], ["row", ["t", "+", "n", 38], ["b10", 2, 0, 0]], ["row", ["t", "+", "n", 38], ["b10", 1, 0, 0], ["t", "=  ?", "n", 38]]]}]
+   ],
+   "see": [
+    ["Look at the ones: ? + 3 = 9.", [{"k": "own", "marks": [["path", "M148,33 H202 V195 H148 Z", "r"], ["t", 175, 60, "?", "r", 28]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "9", "parts": [[3, "3", "o"], [6, "?", "w"]]}]}]],
+    ["Look at the tens: 6 + ? ends in 1. 1 is less than 6. The total must be 11 tens.", [{"k": "own", "marks": [["path", "M94,33 H148 V195 H94 Z", "r"], ["t", 175, 60, "?", "r", 28], ["t", 121, 114, "?", "r", 28]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "11", "parts": [[6, "6", "o"], [5, "?", "w"]]}]}]],
+    ["10 of the 11 tens make 1 hundred. Put a small 1 under the hundreds. Add 4, 2 and 1.", {"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 175, 60, "?", "r", 28], ["t", 121, 114, "?", "r", 28], ["t", 67, 168, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}],
+    ["So write the 3 missing digits. Then add again to check.", {"k": "own", "marks": [["t", 175, 60, "?", "r", 28], ["t", 121, 114, "?", "r", 28], ["t", 67, 168, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "fill": ["6", "5", "7"],
+  "mid": {"3": ["7", "7", "7"]}
+ },
+ "wedo-4": {
+  "goal": "We decide: is Majid correct?",
+  "steps": [
+   "Ones: 7 + 1 = 8.",
+   "Tens: 5 + 6 = 11. Write 1. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 1 + 1 = 4. Majid did not add the new hundred.",
+   "So circle No. 257 + 161 = 418, not 318."
+  ],
+  "why": "If we do not add the new hundred, the total is 100 too small.",
+  "say": [
+   "5 and 6 make 11 tens.",
+   "Add the new hundred.",
+   "The total is 418."
+  ],
+  "answer": "No. Majid did not add the new hundred. 257 + 161 = 418.",
+  "pic": {
+   "fp": "1iqyz6c",
+   "make": [
+    ["Build 257 with counters. Build 161 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5, "O": 7}, {"H": 1, "T": 6, "O": 1}]}],
+    ["Push the tens together. How many now?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 11, "O": 7}, {"H": 1, "O": 1}]}, {"k": "eq", "rows": ["5 + 6 = ? tens"]}]],
+    ["There are 11 tens.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 11, "O": 7}, {"H": 1, "O": 1}]}, {"k": "eq", "rows": ["5 + 6 = 11 tens"]}]],
+    ["Take 10 tens away. Exchange them for 1 hundred.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 11, "O": 7}, {"H": 1, "O": 1}], "gone": {"T": 10}}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]],
+    ["Put the new hundred with the hundreds. Count them. Does Majid have the same?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 1, "O": 7}, {"H": 1, "O": 1}], "add": {"H": 1}}]
+   ],
+   "see": [
+    ["Majid says 318. Work it out in the columns. Ones: 7 + 1 = ?", {"k": "own", "marks": [["path", "M3,3 H262 V81 H3 Z", "y"], ["path", "M447,33 H501 V141 H447 Z", "r"], ["t", 474, 168, "?", "b", 32]]}],
+    ["7 + 1 = 8. Write 8.", {"k": "own", "marks": [["path", "M3,3 H262 V81 H3 Z", "y"], ["path", "M447,33 H501 V141 H447 Z", "r"], ["t", 474, 168, "8", "b", 32]]}],
+    ["Tens: 5 + 6 = ?", [{"k": "own", "marks": [["path", "M393,33 H447 V141 H393 Z", "r"], ["t", 474, 168, "8", "b", 32]]}, {"k": "eq", "rows": ["5 + 6 = ? tens"]}]],
+    ["5 + 6 = 11 tens. Write 1. Exchange 10 tens for 1 hundred: a small 1.", [{"k": "own", "marks": [["path", "M393,33 H447 V141 H393 Z", "r"], ["t", 420, 168, "1", "b", 32], ["t", 474, 168, "8", "b", 32], ["t", 366, 208, "1", "r", 22]]}, {"k": "eq", "rows": ["5 + 6 = 11 tens"]}]],
+    ["Look at the hundreds. Add 2, 1 and the small 1. Majid wrote 3.", {"k": "own", "marks": [["path", "M339,33 H393 V141 H339 Z", "r"], ["t", 366, 168, "?", "r", 28], ["t", 420, 168, "1", "b", 32], ["t", 474, 168, "8", "b", 32], ["t", 366, 208, "1", "r", 22]]}],
+    ["So write the hundreds. Compare with Majid's 318. Circle Yes or No.", [{"k": "own", "marks": [["t", 366, 168, "?", "r", 28], ["t", 420, 168, "1", "b", 32], ["t", 474, 168, "8", "b", 32], ["t", 366, 208, "1", "r", 22]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["4"],
+  "mid": {"3": ["4"]}
+ },
+ "youdo-0": {
+  "goal": "We find: 281 + 436.",
+  "steps": [
+   "Ones: 1 + 6 = 7.",
+   "Tens: 8 + 3 = 11. Write 1. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 4 + 1 = 7.",
+   "So 281 + 436 = 717."
+  ],
+  "why": "10 tens make 1 new hundred. We add it with the hundreds.",
+  "say": [
+   "8 and 3 make 11 tens.",
+   "Exchange 10 tens for 1 hundred.",
+   "The total is 717."
+  ],
+  "answer": "281 + 436 = 717.",
+  "pic": {
+   "fp": "i7oir5",
+   "make": [
+    ["Build 281 with counters. Build 436 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 8, "O": 1}, {"H": 4, "T": 3, "O": 6}]}],
+    ["Push the tens together. How many now?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 11, "O": 1}, {"H": 4, "O": 6}]}, {"k": "eq", "rows": ["8 + 3 = ? tens"]}]],
+    ["There are 11 tens.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 11, "O": 1}, {"H": 4, "O": 6}]}, {"k": "eq", "rows": ["8 + 3 = 11 tens"]}]],
+    ["Take 10 tens away. Exchange them for 1 hundred.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 11, "O": 1}, {"H": 4, "O": 6}], "gone": {"T": 10}}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]],
+    ["Put the new hundred in the hundreds column. Count each column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 1, "O": 1}, {"H": 4, "O": 6}], "add": {"H": 1}}]
+   ],
+   "see": [
+    ["Start with the ones: 1 + 6 = ?", {"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"], ["t", 175, 168, "?", "b", 32]]}],
+    ["1 + 6 = 7. Write 7.", {"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"], ["t", 175, 168, "7", "b", 32]]}],
+    ["Look at the tens: 8 + 3 = ? tens.", [{"k": "own", "h": 170, "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 175, 168, "7", "b", 32]], "crop": [0, 0, 210, 190]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0], ["t", "+", "n", 30], ["b10", 0, 3, 0]], ["eq", "8 + 3 = [?] tens"]]}]],
+    ["8 + 3 = 11 tens.", [{"k": "own", "h": 170, "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 175, 168, "7", "b", 32]], "crop": [0, 0, 210, 190]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0], ["t", "+", "n", 30], ["b10", 0, 3, 0]], ["eq", "8 + 3 = 11 tens"]]}]],
+    ["11 tens are 1 hundred and 1 ten. Write 1. Write a small 1 in the hundreds.", {"k": "own", "marks": [["t", 121, 168, "1", "b", 32], ["t", 175, 168, "7", "b", 32], ["t", 67, 208, "1", "r", 22]]}],
+    ["So add the hundreds and the small 1. Write the total.", {"k": "own", "marks": [["path", "M40,33 H94 V141 H40 Z", "r"], ["t", 67, 168, "?", "r", 28], ["t", 121, 168, "1", "b", 32], ["t", 175, 168, "7", "b", 32], ["t", 67, 208, "1", "r", 22]]}]
+   ]
+  },
+  "fill": ["7"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is Khalid correct?",
+  "steps": [
+   "Ones: 8 + 1 = 9.",
+   "Tens: 4 + 7 = 11 tens.",
+   "Write 1. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + 1 = 6.",
+   "Khalid wrote 5 hundreds. Khalid did not add the new hundred.",
+   "So circle No. 348 + 271 = 619, not 519."
+  ],
+  "why": "If we do not add the new hundred, the total is 100 too small.",
+  "say": [
+   "4 and 7 make 11 tens.",
+   "Add the new hundred.",
+   "The total is 619."
+  ],
+  "answer": "No. 348 + 271 = 619.",
+  "pic": {"fp": "3s2dqt", "first": true, "make": [["Push the tens together. How many now?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 11, "O": 8}, {"H": 2, "O": 1}]}, {"k": "eq", "rows": ["4 + 7 = ? tens"]}]], ["There are 11 tens.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 11, "O": 8}, {"H": 2, "O": 1}]}, {"k": "eq", "rows": ["4 + 7 = 11 tens"]}]], ["Take 10 tens away. Exchange them for 1 hundred.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 11, "O": 8}, {"H": 2, "O": 1}], "gone": {"T": 10}}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]], ["Put the new hundred with the hundreds. Count them. Does Khalid have the same?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 1, "O": 8}, {"H": 2, "O": 1}], "add": {"H": 1}}]], "see": [["Khalid says 519. Work it out in the columns. Ones: 8 + 1 = ?", {"k": "own", "marks": [["path", "M3,3 H262 V81 H3 Z", "y"], ["path", "M447,33 H501 V141 H447 Z", "r"], ["t", 474, 168, "?", "b", 32]]}], ["8 + 1 = 9. Write 9.", {"k": "own", "marks": [["path", "M3,3 H262 V81 H3 Z", "y"], ["path", "M447,33 H501 V141 H447 Z", "r"], ["t", 474, 168, "9", "b", 32]]}], ["Tens: 4 + 7 = ?", [{"k": "own", "marks": [["path", "M393,33 H447 V141 H393 Z", "r"], ["t", 474, 168, "9", "b", 32]]}, {"k": "eq", "rows": ["4 + 7 = ? tens"]}]], ["4 + 7 = 11 tens. Write 1. Exchange 10 tens for 1 hundred: a small 1.", [{"k": "own", "marks": [["path", "M393,33 H447 V141 H393 Z", "r"], ["t", 420, 168, "1", "b", 32], ["t", 474, 168, "9", "b", 32], ["t", 366, 208, "1", "r", 22]]}, {"k": "eq", "rows": ["4 + 7 = 11 tens"]}]], ["So write the hundreds. Compare with Khalid's 519. Circle Yes or No.", [{"k": "own", "marks": [["t", 366, 168, "?", "r", 28], ["t", 420, 168, "1", "b", 32], ["t", 474, 168, "9", "b", 32], ["t", 366, 208, "1", "r", 22]]}, {"k": "cards", "items": ["Yes", "No"]}]]], "write": [{"k": "own", "marks": [["t", 474, 168, "?", "r", 28], ["ring", 449, 35, 50, 104]]}, [{"k": "own", "h": 270, "marks": [["t", 474, 168, "9", "b", 28], ["ring", 395, 35, 50, 104]]}, {"k": "eq", "rows": ["4 + 7 = 11 tens"]}], {"k": "own", "marks": [["t", 474, 168, "9", "b", 28], ["t", 420, 168, "1", "b", 28], ["t", 366, 208, "1", "r", 26], ["ring", 395, 35, 50, 104]]}, {"k": "own", "marks": [["t", 474, 168, "9", "b", 28], ["t", 420, 168, "1", "b", 28], ["t", 366, 168, "6", "b", 28], ["t", 366, 208, "1", "r", 26], ["ring", 341, 35, 50, 104], ["ring", 353, 195, 26, 26]]}, {"k": "own", "marks": [["t", 474, 168, "9", "b", 28], ["t", 420, 168, "1", "b", 28], ["t", 366, 168, "6", "b", 28], ["t", 366, 208, "1", "r", 26], ["ring", 341, 35, 50, 104], ["ring", 353, 195, 26, 26], ["path", "M3,3 H262 V81 H3 Z", "y"]]}, {"k": "own", "marks": [["t", 474, 168, "9", "b", 28], ["t", 420, 168, "1", "b", 28], ["t", 366, 168, "6", "b", 28], ["t", 366, 208, "1", "r", 26]]}]},
+  "mid": {"1": ["9"]},
+  "ask": "Khalid says 348 + 271 = 519. Is Khalid correct? {Yes|*No} // 348 + 271 = [619]"
+ },
+ "youdo-9": {
+  "goal": "We find: the missing digits.",
+  "steps": [
+   "Ones: 3 + 6 = 9.",
+   "Tens: 4 + 9 = 13. That is 13 tens.",
+   "10 tens make 1 hundred. Write a small 1 under H. 5 + 2 + 1 = 8.",
+   "So the missing digits are 4 and 6. 543 + 296 = 839."
+  ],
+  "why": "We work back from the total, one column at a time.",
+  "say": [
+   "3 and 6 make 9.",
+   "4 and 9 make 13 tens.",
+   "543 + 296 = 839."
+  ],
+  "answer": "3 + 6 = 9 ones. 4 + 9 = 13 tens. 543 + 296 = 839.",
+  "pic": {"fp": "1gowgxa", "make": [["Ones: take 3 cubes. Add cubes until you have 9. Count what you add.", {"k": "gk", "p": [["row", ["b10", 0, 0, 3], ["t", "+  ?  =", "n", 30], ["b10", 0, 0, 9]]]}], ["Tens: take 9 rods. The total is 13 tens. This is 1 hundred and 3 tens.", {"k": "gk", "p": [["row", ["b10", 0, 9, 0], ["t", "+  ?  =", "n", 30], ["b10", 1, 3, 0]]]}], ["Add rods to the 9 until you have 13 rods. Count the rods you add.", [{"k": "gk", "p": [["row", ["b10", 0, 9, 0], ["t", "+  ?  =", "n", 30], ["b10", 0, 13, 0]]]}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]]], "see": [["Look at the ones: 3 + ? = 9.", [{"k": "own", "marks": [["path", "M148,33 H202 V195 H148 Z", "r"], ["t", 175, 114, "?", "r", 28]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "9", "parts": [[3, "3", "o"], [6, "?", "w"]]}]}]], ["Look at the tens: ? + 9 ends in 3. 3 is less than 9. The total must be 13 tens.", [{"k": "own", "marks": [["path", "M94,33 H148 V195 H94 Z", "r"], ["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "13", "parts": [[9, "9", "o"], [4, "?", "w"]]}]}]], ["10 of the 13 tens make 1 hundred. The small 1 goes under the hundreds: 5 + 2 + 1 = 8.", {"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}], ["So write the 2 missing digits. Then add again to check.", {"k": "own", "marks": [["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}]], "w": [0, 1, 2, 3]},
+  "fill": [
+   "4",
+   "6"
+  ]
+ },
+ "youdo-10": {
+  "goal": "We find: 458 + 376, and how many exchanges.",
+  "steps": [
+   "Ones: 8 + 6 = 14.",
+   "Write 4. Exchange 10 ones for 1 ten.",
+   "Tens: 5 + 7 + 1 = 13.",
+   "Write 3. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 3 + 1 = 8.",
+   "So 458 + 376 = 834. Count the small 1s: 2 exchanges. Circle 2."
+  ],
+  "why": "We exchange each time a column has 10 or more.",
+  "say": [
+   "14 ones: exchange.",
+   "13 tens: exchange again.",
+   "The total is 834."
+  ],
+  "answer": "There are 2 exchanges. 458 + 376 = 834.",
+  "pic": {"fp": "h8g02z", "first": true, "make": [["Build 458 with counters. Build 376 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 5, "O": 8}, {"H": 3, "T": 7, "O": 6}]}], ["Push the ones together. How many now?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 5, "O": 14}, {"H": 3, "T": 7}]}, {"k": "eq", "rows": ["8 + 6 = ?"]}]], ["There are 14 ones. Take 10 away. Exchange them for 1 ten.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 5, "O": 14}, {"H": 3, "T": 7}], "gone": {"O": 10}}, {"k": "eq", "rows": ["8 + 6 = 14", "10 ones = 1 ten"]}]], ["Add the new ten. Are there 10 tens or more? Exchange again.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 13, "O": 4}, {"H": 3}], "add": {"T": 1}}, {"k": "eq", "rows": ["5 + 7 + 1 = ? tens"]}]]], "see": [["Ones: 8 + 6 = ?", [{"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"]]}, {"k": "eq", "rows": ["8 + 6 = ?"]}]], ["Ones: 8 + 6 = 14. Write 4. Write a small 1 in the tens.", [{"k": "own", "marks": [["path", "M148,33 H202 V141 H148 Z", "r"], ["t", 175, 168, "4", "b", 32], ["t", 121, 208, "1", "r", 22]]}, {"k": "eq", "rows": ["8 + 6 = 14"]}]], ["Tens: 5 + 7 + 1 = ?", [{"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 175, 168, "4", "b", 32], ["t", 121, 208, "1", "r", 22]]}, {"k": "eq", "rows": ["5 + 7 + 1 = ?"]}]], ["Tens: 5 + 7 + 1 = 13. Write 3. Write a small 1 in the hundreds.", [{"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 121, 168, "3", "b", 32], ["t", 175, 168, "4", "b", 32], ["t", 67, 208, "1", "r", 22], ["t", 121, 208, "1", "r", 22]]}, {"k": "eq", "rows": ["5 + 7 + 1 = 13"]}]], ["So count the exchanges. Circle 1 or 2. Then add the hundreds and the small 1.", [{"k": "own", "marks": [["t", 67, 168, "?", "r", 28], ["t", 121, 168, "3", "b", 32], ["t", 175, 168, "4", "b", 32], ["t", 67, 208, "1", "r", 22], ["t", 121, 208, "1", "r", 22]]}, {"k": "cards", "items": ["1", "2"]}]]], "write": [[{"k": "own", "h": 270, "marks": [["ring", 150, 35, 50, 104]]}, {"k": "eq", "rows": ["8 + 6 = 14"]}], {"k": "own", "marks": [["t", 175, 168, "4", "b", 28], ["t", 121, 208, "1", "r", 26], ["ring", 150, 35, 50, 104]]}, [{"k": "own", "h": 270, "marks": [["t", 175, 168, "4", "b", 28], ["t", 121, 208, "1", "r", 26], ["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26]]}, {"k": "eq", "rows": ["5 + 7 + 1 = 13"]}], {"k": "own", "marks": [["t", 175, 168, "4", "b", 28], ["t", 121, 168, "3", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26], ["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "4", "b", 28], ["t", 121, 168, "3", "b", 28], ["t", 67, 168, "8", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26], ["ring", 42, 35, 50, 104], ["ring", 54, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "4", "b", 28], ["t", 121, 168, "3", "b", 28], ["t", 67, 168, "8", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26], ["ring", 52, 195, 30, 27], ["ring", 106, 195, 30, 27]]}]},
+  "ask": "Work out 458 + 376. How many exchanges? {1|*2} // 458 + 376 = [834]"
  }
 }

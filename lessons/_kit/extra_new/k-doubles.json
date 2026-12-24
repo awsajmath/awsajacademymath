@@ -1,0 +1,91 @@
+{
+ "id": "K_Doubles",
+ "module": "k_doubles",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Draw 4 counters on top. Draw 4 below.\", svg=EMPTY, work=DS(4), a=\"Double 4 is 8.\", notes=\"4 on top, 4 below: the same. Count all: 8.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}]\"></div><h4>Introduce</h4><p>In this problem we draw double 4.</p><h4>Teaching point</h4><p>Draw the same on each row to make a double.</p><h4>How to do it</h4><ol><li>Draw 4 counters on the top row.</li><li>Draw 4 on the bottom row.</li><li>Count all: 8.</li><li>Write 8.</li></ol><h4>Teacher words</h4><p>“4 on top. The same below.”</p><h4>ELL access</h4><p>Students say: “I draw the *same* / on each row. | Double 4 is [8]. / 4 + 4 = [8].”</p><h4>Tier 2-3 access</h4><p>Partly done: the top row of 4 is drawn. Student draws 4 below, then counts all.</p><h4>Watch for</h4><p>Drawing 5 below. Response: “Is it the same as the top?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 8, &quot;rows&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 4 counters on the top row.</li><li>Put the same, 4, on the bottom row.</li><li>Count them all.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;kind&quot;: &quot;counter&quot;, &quot;layout&quot;: &quot;array&quot;, &quot;n&quot;: 8}]\"></div><h5>Visual</h5><ol><li>Draw 4 counters in the top row of the frame.</li><li>Draw 4 counters in the row below.</li><li>Count them all.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;count&quot;: 4, &quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Teacher words</h5><p>“The same on each row is a double. Double 4 is 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 8, &quot;layout&quot;: &quot;frame&quot;}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 8}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters on the ten frame to show 4 below.&quot;, &quot;correct_when&quot;: &quot;Builds it: Double 4 is 8.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: double 4.",
+    "steps": [
+     "Double 4 means 4 and 4 more.",
+     "Draw a ten frame. Draw 4 dots on top and 4 below.",
+     "Count the top row: 4. Then count on along the bottom row.",
+     "So double 4 is 8."
+    ],
+    "why": "Double means the same again: 4 and 4 more.",
+    "say": [
+     "4 on top, 4 below.",
+     "I count on from 4.",
+     "Double 4 is 8."
+    ],
+    "answer": "Double 4 is 8.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          4,
+          "r"
+         ],
+         [
+          4,
+          "b"
+         ]
+        ],
+        {
+         "per": 4
+        }
+       ],
+       [
+        "eq",
+        "{r:4} + {b:4}",
+        44
+       ]
+      ]
+     },
+     1,
+     2,
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          4,
+          "r"
+         ],
+         [
+          4,
+          "b"
+         ]
+        ],
+        {
+         "per": 4
+        }
+       ],
+       [
+        "eq",
+        "{r:4} + {b:4} = [8]",
+        44
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Let's draw double 4.",
+    "ask": "What is double 4?",
+    "right": "Double 4 is 8.",
+    "mistake": "Draws 5 below."
+   },
+   "materials": "8 counters"
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "id": "K_Measure_mass",
+ "module": "k_measure_mass",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(wide=True, prompt=\"Circle the heavier one.\", svg=labeled([lv(\"car\", 5, s=70, Wd=300), lv(\"apple\", 3, s=70, Wd=300)], gap=30), work=choices([\"car\", \"apple\"]), a=\"the car (5 cubes is more than 3 cubes)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;car&quot;], &quot;right&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we compare 2 masses.</p><h4>Teaching point</h4><p>The car is 5 cubes, the apple 3 cubes: 5 is more, so the car is heavier.</p><h4>How to do it</h4><ol><li>Read each mass.</li><li>Which is more cubes?</li><li>Circle the car.</li></ol><h4>ELL access</h4><p>Students say: “*More cubes* / means heavier. | 5 cubes is more / than 3 cubes. / The [car] is heavier.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: which is more, 5 or 3? Then circle the heavier one.</p><h4>Watch for</h4><p>Circling the apple. Response: “Which needs more cubes?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;car&quot;], &quot;right&quot;: [&quot;apple&quot;]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 5, &quot;b&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a tower of 5 cubes for the car.</li><li>Build a tower of 3 cubes for the apple.</li><li>Stand them side by side.</li><li>Compare the towers.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 3]}]\"></div><h5>Visual</h5><ol><li>Count the cubes on scale A.</li><li>Count the cubes on scale B.</li><li>Circle the one with more cubes.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 5, &quot;b&quot;: 3}]\"></div><h5>Teacher words</h5><p>“More cubes means more mass. 5 cubes is more than 3 cubes, so the car is heavier.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 3]}, {&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;apple&quot;], &quot;right&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 5, &quot;b&quot;: 3}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the heavier one.&quot;, &quot;correct_when&quot;: &quot;Points to the car (5 cubes is more than 3 cubes)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 3]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which is heavier?",
+    "steps": [
+     "The car is 5 cubes.",
+     "The apple is 3 cubes.",
+     "5 is more than 3.",
+     "So circle car. It is heavier."
+    ],
+    "why": "More cubes means heavier. Fewer cubes means lighter.",
+    "say": [
+     "More cubes means heavier.",
+     "5 is more than 3."
+    ],
+    "answer": "The car is heavier.",
+    "note": "The numbers are only in the picture; they are taken from the guide and key.",
+    "pic": {
+     "fp": "iwduyr",
+     "first": true,
+     "make": [
+      [
+       "Put the car on a balance. Add cubes until it is level.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         66,
+         316,
+         200
+        ],
+        "h": 300
+       }
+      ],
+      [
+       "Do the same with the apple.",
+       {
+        "k": "own",
+        "crop": [
+         326,
+         66,
+         312,
+         200
+        ],
+        "h": 300
+       }
+      ],
+      [
+       "Look at the 2 sets of cubes. Which has more?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         66,
+         638,
+         200
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 balances. Each one is level.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         66,
+         638,
+         200
+        ]
+       }
+      ],
+      [
+       "Count the cubes that balance the car.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         66,
+         638,
+         200
+        ],
+        "marks": [
+         [
+          "t",
+          222.8,
+          139.6,
+          "1",
+          "k",
+          17
+         ],
+         [
+          "t",
+          246.6,
+          139.6,
+          "2",
+          "k",
+          17
+         ],
+         [
+          "t",
+          270.4,
+          139.6,
+          "3",
+          "k",
+          17
+         ],
+         [
+          "t",
+          222.8,
+          115.8,
+          "4",
+          "k",
+          17
+         ],
+         [
+          "t",
+          246.6,
+          88,
+          "? cubes",
+          "b",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the cubes that balance the apple.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         66,
+         638,
+         200
+        ],
+        "marks": [
+         [
+          "t",
+          222.8,
+          139.6,
+          "1",
+          "k",
+          17
+         ],
+         [
+          "t",
+          246.6,
+          139.6,
+          "2",
+          "k",
+          17
+         ],
+         [
+          "t",
+          270.4,
+          139.6,
+          "3",
+          "k",
+          17
+         ],
+         [
+          "t",
+          222.8,
+          115.8,
+          "4",
+          "k",
+          17
+         ],
+         [
+          "t",
+          246.6,
+          88,
+          "? cubes",
+          "b",
+          26
+         ],
+         [
+          "t",
+          552.8,
+          139.6,
+          "1",
+          "k",
+          17
+         ],
+         [
+          "t",
+          576.6,
+          139.6,
+          "2",
+          "k",
+          17
+         ],
+         [
+          "t",
+          576.6,
+          88,
+          "? cubes",
+          "b",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the heavier one. More cubes means heavier.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          66,
+          638,
+          200
+         ],
+         "marks": [
+          [
+           "t",
+           246.6,
+           88,
+           "? cubes",
+           "b",
+           26
+          ],
+          [
+           "t",
+           576.6,
+           88,
+           "? cubes",
+           "b",
+           26
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "car",
+            "apple"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        66,
+        638,
+        200
+       ],
+       "marks": [
+        [
+         "t",
+         222.8,
+         139.6,
+         "1",
+         "k",
+         17
+        ],
+        [
+         "t",
+         246.6,
+         139.6,
+         "2",
+         "k",
+         17
+        ],
+        [
+         "t",
+         270.4,
+         139.6,
+         "3",
+         "k",
+         17
+        ],
+        [
+         "t",
+         222.8,
+         115.8,
+         "4",
+         "k",
+         17
+        ],
+        [
+         "t",
+         246.6,
+         115.8,
+         "5",
+         "k",
+         17
+        ],
+        [
+         "t",
+         246.6,
+         88,
+         "5 cubes",
+         "b",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        66,
+        638,
+        200
+       ],
+       "marks": [
+        [
+         "t",
+         222.8,
+         139.6,
+         "1",
+         "k",
+         17
+        ],
+        [
+         "t",
+         246.6,
+         139.6,
+         "2",
+         "k",
+         17
+        ],
+        [
+         "t",
+         270.4,
+         139.6,
+         "3",
+         "k",
+         17
+        ],
+        [
+         "t",
+         222.8,
+         115.8,
+         "4",
+         "k",
+         17
+        ],
+        [
+         "t",
+         246.6,
+         115.8,
+         "5",
+         "k",
+         17
+        ],
+        [
+         "t",
+         246.6,
+         88,
+         "5 cubes",
+         "b",
+         26
+        ],
+        [
+         "t",
+         552.8,
+         139.6,
+         "1",
+         "k",
+         17
+        ],
+        [
+         "t",
+         576.6,
+         139.6,
+         "2",
+         "k",
+         17
+        ],
+        [
+         "t",
+         600.4,
+         139.6,
+         "3",
+         "k",
+         17
+        ],
+        [
+         "t",
+         576.6,
+         88,
+         "3 cubes",
+         "b",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        66,
+        638,
+        200
+       ],
+       "marks": [
+        [
+         "t",
+         246.6,
+         88,
+         "5 cubes",
+         "b",
+         26
+        ],
+        [
+         "t",
+         576.6,
+         88,
+         "3 cubes",
+         "b",
+         26
+        ],
+        [
+         "ring",
+         206,
+         100,
+         81,
+         56
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         66,
+         638,
+         200
+        ],
+        "marks": [
+         [
+          "t",
+          246.6,
+          88,
+          "5 cubes",
+          "b",
+          26
+         ],
+         [
+          "t",
+          576.6,
+          88,
+          "3 cubes",
+          "b",
+          26
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "car",
+            "now"
+           ],
+           "apple"
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's compare 2 masses.",
+    "ask": "Which is heavier: the car or the apple?",
+    "right": "the car (5 cubes is more than 3 cubes)",
+    "mistake": "Circles the apple: picks the one with fewer cubes."
+   },
+   "materials": "8 linking cubes"
+  }
+ ]
+}

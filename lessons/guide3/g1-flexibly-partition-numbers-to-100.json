@@ -25,7 +25,7 @@
   {"n": 23, "say": "Count it, do not just write the digits.", "ask": "What is 20 + 15?", "look_for": {"right": "b) 35", "mistake": "Circles 215, writing the digits side by side."}},
   {"n": 24, "say": "Count back in tens.", "ask": "What goes with 21 to make 81?", "look_for": {"right": "60", "mistake": "Writes 102, adding 81 and 21."}},
   {"n": 25, "say": "Count it all.", "ask": "What is 20 + 13?", "look_for": {"right": "False. It is 33.", "mistake": "Says True: writes the 2 and the 13 side by side to get 213."}},
-  {"n": 26, "say": "Build 40 and 6 and check.", "ask": "Is 40 + 6 the same as 56?", "look_for": {"right": "False. It is 16.", "mistake": "Says True without building it."}},
-  {"n": 27, "say": "64 has 6 tens, and we use 5 tens.", "ask": "Where is the 6th ten?", "look_for": {"right": "14", "mistake": "Writes 4, forgetting the other ten."}},
-  {"n": 28, "say": "Count every cube.", "ask": "How many ones are there?", "look_for": {"right": "12", "mistake": "Writes 2, counting only the loose ones."}}
+  {"n": 26, "say": "Build 60 and 3 and check.", "ask": "Is 60 + 3 the same as 73?", "look_for": {"right": "False. It is 13.", "mistake": "Says True without building it."}},
+  {"n": 27, "say": "85 has 8 tens, and we use 7 tens.", "ask": "Where is the 8th ten?", "look_for": {"right": "15", "mistake": "Writes 5, forgetting the other ten."}},
+  {"n": 28, "say": "Count every cube.", "ask": "How many ones are there?", "look_for": {"right": "14", "mistake": "Writes 4, counting only the loose ones."}}
  ]}

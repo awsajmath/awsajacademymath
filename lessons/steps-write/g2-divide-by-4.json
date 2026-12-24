@@ -17,27 +17,25 @@
   "answer": "6 × 5 = 30."
  },
  "warm-1": {
-  "goal": "We find: 10 shared into 2 groups. How many in each?",
+  "goal": "We find: how many in each group when we share 10 into 2.",
   "steps": [
-   "10 things. 2 groups.",
-   "Deal 1 to each group, round and round.",
-   "Stop when all 10 are dealt.",
-   "Count 1 group: 5.",
+   "Deal 10 counters into 2 groups, 1 at a time.",
+   "Count the counters in 1 group.",
    "So there are 5 in each group."
   ],
-  "why": "5 and 5 make 10. 2 × 5 = 10.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "Share means the same in each group.",
-   "5 and 5 make 10.",
+   "Deal 1 at a time.",
+   "Count 1 group.",
    "5 in each group."
   ],
-  "answer": "There are 5 in each group."
+  "answer": "5 in each group."
  },
  "warm-2": {
   "goal": "We find: half of 16 = ?",
   "steps": [
    "Half means 2 equal parts.",
-   "Deal 16 into 2 parts, 1 to each, round and round.",
+   "Deal 16 into 2 parts, 1 to each, around and around.",
    "Count 1 part: 8.",
    "So half of 16 = 8."
   ],
@@ -83,26 +81,34 @@
   "answer": "5 × 4 = 20."
  },
  "pre-1": {
-  "goal": "We find: count in 4s: 4, 8, 12, ?",
+  "goal": "We find: the next number when we count in 4s.",
   "steps": [
-   "Each number is 4 more.",
-   "Check: 4 + 4 = 8. 8 + 4 = 12.",
-   "12 + 4 = 16.",
-   "So the numbers are 4, 8, 12, 16."
+   "4 + 4 = 8. 8 + 4 = 12.",
+   "Each number is 4 more. Jump 4 more from 12.",
+   "So 12 + 4 = 16. The next number is 16."
   ],
-  "why": "One more jump of 4 from 12 lands on 16.",
+  "why": "When we count in 4s, we add 4 each time.",
   "say": [
    "Count in 4s.",
-   "Add 4 each time.",
-   "4, 8, 12, 16."
+   "4, 8, 12, 16.",
+   "12 and 4 more is 16."
   ],
-  "answer": "The numbers are 4, 8, 12, 16."
+  "answer": "The next number is 16.",
+  "pic": {
+   "fp": "hjd5ss",
+   "see": [
+    ["Read the boxes: 4, 8, 12. The last box is empty.", {"k": "own"}],
+    ["Go from 4 to 8. It is 4 more. Each jump is 4 more.", [{"k": "own", "marks": [["path", "M35,-2 Q62.0,-42 89,-2", "g"], ["path", "M78.0,-11 L89,-2 L91.0,-15", "g"], ["t", 62.0, -35, "+4", "g", 20]], "crop": [-4, -50, 244.0, 112]}, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 21, "lab": "4 + 4 = 8"}]]}]],
+    ["So jump 4 more each time. Write the next number.", {"k": "own", "marks": [["path", "M35,-2 Q62.0,-42 89,-2", "g"], ["path", "M78.0,-11 L89,-2 L91.0,-15", "g"], ["t", 62.0, -35, "+4", "g", 20], ["path", "M93,-2 Q120.0,-42 147,-2", "g"], ["path", "M136.0,-11 L147,-2 L149.0,-15", "g"], ["t", 120.0, -35, "+4", "g", 20], ["path", "M151,-2 Q178.0,-42 205,-2", "g"], ["path", "M194.0,-11 L205,-2 L207.0,-15", "g"], ["t", 178.0, -35, "+4", "g", 20], ["t", 207, 30.0, "?", "r", 28]], "crop": [-4, -50, 244.0, 112]}]
+   ]
+  },
+  "fill": ["16"]
  },
  "pre-2": {
   "goal": "We find: 12 ÷ 2 = ? (half of 12)",
   "steps": [
    "12 ÷ 2 means 12 shared into 2 equal groups.",
-   "Deal 1 to each group, round and round.",
+   "Deal 1 to each group, around and around.",
    "Count 1 group: 6.",
    "So 12 ÷ 2 = 6. Half of 12 is 6."
   ],
@@ -118,7 +124,7 @@
   "goal": "We find: share 12 cakes onto 4 plates. How many on each plate?",
   "steps": [
    "12 cakes. 4 plates.",
-   "Deal 1 cake to each plate, round and round.",
+   "Deal 1 cake to each plate, around and around.",
    "Stop when all 12 are dealt.",
    "Count 1 plate: 3.",
    "So each plate has 3 cakes. 12 ÷ 4 = 3."
@@ -168,7 +174,7 @@
   "goal": "We find: 24 apples go into 4 bags equally. How many in each bag?",
   "steps": [
    "24 apples. 4 bags.",
-   "Deal 1 apple to each bag, round and round.",
+   "Deal 1 apple to each bag, around and around.",
    "Stop when all 24 are dealt.",
    "Count 1 bag: 6.",
    "So there are 6 apples in each bag. 24 ÷ 4 = 6."
@@ -250,7 +256,7 @@
   "goal": "We find: share 8 dots onto 4 plates. How many on each plate?",
   "steps": [
    "8 dots. 4 plates.",
-   "Draw 1 dot on each plate, round and round.",
+   "Draw 1 dot on each plate, around and around.",
    "Stop when you have drawn 8.",
    "Count 1 plate: 2.",
    "So there are 2 dots on each plate. 8 ÷ 4 = 2."
@@ -268,7 +274,7 @@
   "steps": [
    "The whole bar is 28.",
    "It has 4 equal parts.",
-   "Deal 1 to each part, round and round.",
+   "Deal 1 to each part, around and around.",
    "Stop when all 28 are dealt. Count 1 part: 7.",
    "So each part is 7. 28 ÷ 4 = 7."
   ],
@@ -298,28 +304,29 @@
   "answer": "36 ÷ 4 = 9."
  },
  "youdo-4": {
-  "goal": "We decide: how many groups of 4 can you make from 28? Circle a, b or c.",
+  "goal": "We find: how many groups of 4 in 28, then circle it.",
   "steps": [
-   "Count up in 4s to 28: 4, 8, 12, 16, 20, 24, 28.",
-   "That is 7 jumps.",
-   "a) 4? No. 4 groups of 4 is 16.",
-   "b) 7? Yes. 7 groups of 4 is 28.",
-   "c) 24? No. 24 groups of 4 is too many.",
-   "So you can make 7 groups of 4. Circle b) 7."
+   "Draw 28 dots.",
+   "Circle 4 dots. Then circle 4 more, until every dot is in a ring.",
+   "Count the rings.",
+   "So 28 dots make 7 groups of 4. Circle b)."
   ],
-  "why": "7 jumps of 4 land on 28. 7 × 4 = 28.",
+  "why": "Each ring holds 4. The rings are the groups.",
   "say": [
-   "Count in 4s to 28.",
-   "7 groups of 4.",
-   "Circle b."
+   "Each ring has 4.",
+   "Count the rings.",
+   "7 groups of 4."
   ],
-  "answer": "You can make 7 groups of 4, so the answer is b) 7."
+  "answer": "b) 7",
+  "keep": [-1, {"k": "arr", "r": 7, "c": 4, "hr": []}, {"k": "arr", "r": 7, "c": 4, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 4, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 4"]}], [{"k": "arr", "r": 7, "c": 4, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "cards", "items": ["a) 4", "b) 7", "c) 24"], "now": [1]}]],
+  "seePics": [{"k": "arr", "r": 7, "c": 4, "hr": [0]}, {"k": "arr", "r": 7, "c": 4, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 4, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 4"]}], [{"k": "arr", "r": 7, "c": 4, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "cards", "items": ["a) 4", "b) 7", "c) 24"]}]],
+  "makePics": [-1, {"k": "arr", "r": 7, "c": 4, "hr": [0]}, {"k": "arr", "r": 7, "c": 4, "hr": [0, 1, 2, 3, 4, 5, 6]}]
  },
  "youdo-5": {
   "goal": "We find: 40 pencils go into 4 pots equally. How many in each pot?",
   "steps": [
    "40 pencils. 4 pots.",
-   "Deal 1 pencil to each pot, round and round.",
+   "Deal 1 pencil to each pot, around and around.",
    "Stop when all 40 are dealt.",
    "Count 1 pot: 10.",
    "So there are 10 pencils in each pot. 40 ÷ 4 = 10."
@@ -351,12 +358,11 @@
  "youdo-7": {
   "goal": "We find: how many stickers are in each row?",
   "steps": [
-   "Sara has 20 stickers. She buys 12 more.",
+   "Sara has 20 stickers and buys 12 more. There are 4 equal rows.",
    "First find all the stickers: 20 + 12 = 32.",
    "4 equal rows: share 32 into 4.",
-   "Deal 1 sticker to each row, round and round.",
-   "Count 1 row: 8. 32 ÷ 4 = 8.",
-   "So there are 8 stickers in each row."
+   "Put 1 sticker in each row, around and around. Stop at 32.",
+   "So 32 ÷ 4 = 8. There are 8 stickers in each row."
   ],
   "why": "4 rows of 8 make 32. 8 × 4 = 32.",
   "say": [
@@ -365,15 +371,16 @@
    "32 ÷ 4 = 8.",
    "8 stickers in each row."
   ],
-  "answer": "There are 8 stickers in each row."
+  "answer": "There are 8 stickers in each row.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["", [[20, "20", "r"], [12, "12", "b"]]]], {"top": "32"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "?", "e"], [8, "?", "e"], [8, "?", "e"], [8, "?", "e"]]]], {"top": "32"}]]}, {"k": "gk", "p": [["arr", 4, 3], ["t", "12 so far. Go on to 32."]]}, {"k": "gk", "p": [["arr", 4, 8], ["eq", "32 ÷ 4 = [8]", 34]]}]
  },
  "exit-0": {
   "goal": "We find: 44 shared into 4 equal groups is ?, and how many groups of 4 are in 44.",
   "steps": [
    "44 is 4 tens and 4 ones.",
-   "Share into 4: each group gets 1 ten and 1 one. That is 11.",
+   "Share into 4 groups: each group gets 1 ten and 1 one.",
    "Count up in 4s to 44: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44.",
-   "That is 11 jumps of 4.",
+   "Each jump is 1 group of 4. Count the jumps.",
    "So 44 shared into 4 equal groups is 11. There are 11 groups of 4 in 44."
   ],
   "why": "11 × 4 = 44, so both answers are 11.",
@@ -382,7 +389,8 @@
    "11 in each group.",
    "11 groups of 4."
   ],
-  "answer": "44 shared into 4 equal groups is 11, and there are 11 groups of 4 in 44."
+  "answer": "44 shared into 4 equal groups is 11, and there are 11 groups of 4 in 44.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 4, {"lab": "44"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 1], ["b10", 0, 1, 1], ["b10", 0, 1, 1], ["b10", 0, 1, 1], {"gap": 36}]]}, {"k": "line", "lo": 0, "hi": 44, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 44, "4"]]}, {"k": "line", "lo": 0, "hi": 44, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 44, "4"], [0, 4, "1", "b"]]}, {"k": "line", "lo": 0, "hi": 44, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 44, "4"], [0, 4, "1", "b"], [4, 8, "2", "b"], [8, 12, "3", "b"], [12, 16, "4", "b"], [16, 20, "5", "b"], [20, 24, "6", "b"], [24, 28, "7", "b"], [28, 32, "8", "b"], [32, 36, "9", "b"], [36, 40, "10", "b"], [40, 44, "11", "b"]]}]
  },
  "exit-1": {
   "goal": "We find: use halving to find 32 ÷ 4.",
@@ -400,5 +408,23 @@
    "32 ÷ 4 = 8."
   ],
   "answer": "32 ÷ 2 = 16, 16 ÷ 2 = 8, and 32 ÷ 4 = 8."
+ },
+ "youdo-8": {
+  "goal": "We decide: can we put any even number of counters in equal groups of 4? We try 14.",
+  "steps": [
+   "14 is an even number.",
+   "Make groups of 4 from 14: 4, 8, 12.",
+   "That is 3 groups. 2 are left over.",
+   "So circle No. 14 makes 3 groups of 4 and 2 left over."
+  ],
+  "why": "14 makes 3 groups of 4 with 2 left over.",
+  "say": [
+   "Make groups of 4 from 14.",
+   "3 groups, 2 left over.",
+   "Mo is not right."
+  ],
+  "answer": "No. 14 makes 3 groups of 4 and 2 left over.",
+  "ask": "Mo says: “I can put any even number of counters in equal groups of 4.” // Is Mo right? {Yes|*No}   Explain with 14 counters.",
+  "pic": {"fp": "1h6xvx4", "first": true, "make": [["Count out 14 counters.", {"k": "gk", "p": [["cu", [[14, "r"]], {}]]}], ["Put 4 counters in a group. Then make another group of 4.", {"k": "gk", "p": [["row", ["grp", 2, 4, {"k": "ring"}], ["cu", [[6, "b"]], {"per": 5}], {"gap": 30}]]}], ["Can you make 1 more group of 4? How many are left over?", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}]], "see": [["14 is an even number: it makes pairs.", {"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}], ["Circle a group of 4. Look at the ones left.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[10, "b"]], {"per": 5}], {"gap": 30}]]}], ["Circle 2 more groups of 4.", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}], ["So look at the counters left over. Is Mo right? Circle Yes or No.", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "[?] left over", 36]]}]], "write": [{"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring", "lab": ["4", "8", "12"]}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "3 groups, 2 left over", 32]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "14 = 3 groups of 4 and 2 left over", 28]]}]}
  }
 }

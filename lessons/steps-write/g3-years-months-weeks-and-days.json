@@ -50,8 +50,8 @@
   "goal": "We decide: is 2024 a leap year?",
   "steps": [
    "A leap year comes every 4 years.",
-   "Start at 2020. Count on 4 years: 2021, 2022, 2023, 2024.",
-   "2020 + 4 = 2024.",
+   "Start at 2020. Count on 4 years: 2021, 2022, 2023, and 1 more.",
+   "Add 4 years: 2020 + 4.",
    "So 2020 + 4 = 2024. Circle Yes."
   ],
   "why": "2024 is 4 years after the leap year 2020.",
@@ -60,7 +60,9 @@
    "2020 + 4 = 2024.",
    "2024 is a leap year."
   ],
-  "answer": "2020 + 4 = 2024. Yes, 2024 is a leap year."
+  "answer": "2020 + 4 = 2024. Yes, 2024 is a leap year.",
+  "keep": [0, {"k": "gk", "p": [["trk", ["2020", "2021", "2022", "2023", "?"], {"j": "+1"}]]}, 1, [{"k": "gk", "p": [["trk", ["2020", "2021", "2022", "2023", "2024"], {"j": "+1"}]]}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]],
+  "seePics": [-1, -1, [{"k": "open", "stops": ["2020", "?"], "jumps": [[0, 1, "+4 years"]]}, {"k": "eq", "rows": ["Is ? = 2024"]}], [{"k": "eq", "rows": ["2020 + 4 = _"]}, {"k": "cards", "items": ["Yes", "No"]}]]
  },
  "wedo-0": {
   "goal": "We decide: <, > or = for 2 pairs of times.",
@@ -75,7 +77,8 @@
    "1 week < 8 days.",
    "12 months = 1 year."
   ],
-  "answer": "1 week < 8 days. 12 months = 1 year."
+  "answer": "1 week < 8 days. 12 months = 1 year.",
+  "keep": [{"k": "gk", "p": [["cmp", "7 days", "8 days"], ["col", ["cu", [[7, "r"]]], ["cu", [[8, "b"]]]]]}, {"k": "gk", "p": [["cmp", "12 months", "12 months"], ["col", ["cu", [[12, "r"]], {"per": 12}], ["cu", [[12, "b"]], {"per": 12}]]]}, {"k": "gk", "p": [["eq", "1 week {b:<} 8 days", 38], ["t", "7 days is less than 8 days", "n", 24], ["eq", "12 months {b:=} 1 year", 38], ["t", "1 year is 12 months", "n", 24]]}]
  },
  "wedo-1": {
   "goal": "We find: the date of the third Friday in September.",
@@ -92,7 +95,29 @@
    "It is September 19."
   ],
   "answer": "Jassim’s birthday is September 19.",
-  "note": "Card text has no calendar; the date 19 is from the key."
+  "note": "Card text has no calendar; the date 19 is from the key.",
+  "pic": {
+   "fp": "enm65l",
+   "make": [
+    ["Put a finger on Fri at the top of the calendar. Fri means Friday.", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"]]}],
+    ["Slide your finger down 1 box. What is the date of the first Friday?", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]}],
+    ["The first Friday is 5. Put a counter on it. Go down 1 box. What date is this?", {"k": "own", "marks": [["dot", 408, 110, "r"], ["arrow", 406, 122, 406, 168, "r"]]}],
+    ["The second Friday is 12. Put a counter on it. Go down 1 more box.", {"k": "own", "marks": [["dot", 408, 110, "r"], ["dot", 408, 158, "r"], ["arrow", 406, 168, 406, 216, "r"]]}]
+   ],
+   "see": [
+    ["Read the story two times. The birthday is the third Friday. Look at the calendar for September.", {"k": "own"}],
+    ["Find Fri at the top. Look at the first date in this column. What is it?", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]}],
+    ["The 1st Friday is 5. Go down 1 box. What is the date of the 2nd Friday?", {"k": "own", "marks": [["path", "M394,96 h78 v48 h-78 Z", "r"], ["t", 458, 106, "1st", "b", 13], ["arrow", 406, 122, 406, 168, "r"]]}],
+    ["The 2nd Friday is 12.", {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["path", "M394,144 h78 v48 h-78 Z", "r"]]}],
+    ["So go down 1 more box to the 3rd Friday. Write the date.", {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["arrow", 406, 168, 406, 216, "r"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]},
+    {"k": "own", "marks": [["path", "M394,96 h78 v48 h-78 Z", "r"], ["t", 458, 106, "1st", "b", 13], ["arrow", 406, 122, 406, 168, "r"]]},
+    {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["arrow", 406, 168, 406, 216, "r"]]},
+    {"k": "own", "marks": [["t", 588, 120, "1st", "b", 30], ["t", 588, 168, "2nd", "b", 30], ["t", 588, 216, "3rd", "b", 30], ["path", "M394,192 h78 v48 h-78 Z", "b"]], "crop": [0, 0, 628, 340]}
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: which months have 31 days.",
@@ -108,7 +133,8 @@
    "Months have different days.",
    "May and July have 31."
   ],
-  "answer": "May and July have 31 days."
+  "answer": "May and July have 31 days.",
+  "keep": [{"k": "gk", "p": [["tbl", [["April", "May", "June", "July"], ["30 days", "?", "?", "?"]], {"hl": [[1, 0]]}]]}, {"k": "gk", "p": [["tbl", [["April", "May", "June", "July"], ["30 days", "31 days", "?", "?"]], {"hl": [[1, 1]]}]]}, {"k": "gk", "p": [["tbl", [["April", "May", "June", "July"], ["30 days", "31 days", "30 days", "?"]], {"hl": [[1, 2]]}]]}, {"k": "gk", "p": [["tbl", [["April", "May", "June", "July"], ["30 days", "31 days", "30 days", "31 days"]], {"hl": [[1, 3]]}]]}, {"k": "gk", "p": [["t", "30 days: April, June", "n", 28], ["t", "31 days: May, July", "b", 28], ["opt", ["April", "May", "June", "July"], {"per": 4}]]}]
  },
  "wedo-3": {
   "goal": "We find: 2 weeks and 3 days in days.",
@@ -147,18 +173,37 @@
  "youdo-1": {
   "goal": "We find: the days in March and in November.",
   "steps": [
-   "Find March on the months chart: 31 days.",
-   "Find November on the months chart: 30 days.",
+   "Say the months on your fist. Knuckle months have 31 days. Gap months have 30 days, but not February.",
+   "March is on a knuckle.",
+   "November is in a gap.",
    "So March has 31 days. November has 30 days."
   ],
-  "why": "The months chart and the knuckles show 31 for March and 30 for November.",
+  "why": "The months do not all have the same number of days. The knuckles help us remember.",
   "say": [
-   "Months have different days.",
-   "March has 31 days.",
-   "November has 30 days."
+   "March is on a knuckle.",
+   "November is in a gap.",
+   "31 days and 30 days."
   ],
   "answer": "March has 31 days. November has 30 days.",
-  "note": "Card text shows only 'Write the days'; March and November are from the guide."
+  "pic": {
+   "fp": "nh7d6b",
+   "make": [
+    ["Make a fist. Touch the first knuckle. Say \"January\". Touch the gap. Say \"February\".", {"k": "own", "marks": [["fill", -20, -20, 700, 320, "w"], ["path", "M30,180 V95 Q32,45 70,45 Q108,45 110,95 Q144,118 178,95 Q180,45 218,45 Q256,45 258,95 Q292,118 326,95 Q328,45 366,45 Q404,45 406,95 Q440,118 474,95 Q476,45 514,45 Q552,45 554,95 V180", "n"], ["t", 70, 72, "Jan", "r", 22], ["dot", 70, 46, "r"], ["t", 144, 128, "Feb", "b", 22], ["dot", 144, 106, "b"]], "crop": [-10, 0, 580, 190]}],
+    ["A month on a knuckle has 31 days. A month in a gap has 30 days. Only February is different.", {"k": "own", "marks": [["fill", -20, -20, 700, 320, "w"], ["path", "M30,180 V95 Q32,45 70,45 Q108,45 110,95 Q144,118 178,95 Q180,45 218,45 Q256,45 258,95 Q292,118 326,95 Q328,45 366,45 Q404,45 406,95 Q440,118 474,95 Q476,45 514,45 Q552,45 554,95 V180", "n"], ["t", 70, 72, "Jan", "r", 22], ["dot", 70, 46, "r"], ["t", 144, 128, "Feb", "b", 22], ["dot", 144, 106, "b"], ["t", 165, 165, "knuckle: 31 days", "r", 22], ["t", 400, 165, "gap: 30 days", "b", 22]], "crop": [-10, 0, 580, 190]}],
+    ["Say the next month: March. Is it on a knuckle or in a gap?", {"k": "own", "marks": [["fill", -20, -20, 700, 320, "w"], ["path", "M30,180 V95 Q32,45 70,45 Q108,45 110,95 Q144,118 178,95 Q180,45 218,45 Q256,45 258,95 Q292,118 326,95 Q328,45 366,45 Q404,45 406,95 Q440,118 474,95 Q476,45 514,45 Q552,45 554,95 V180", "n"], ["t", 70, 72, "Jan", "r", 22], ["dot", 70, 46, "r"], ["t", 144, 128, "Feb", "b", 22], ["dot", 144, 106, "b"], ["t", 218, 72, "Mar", "r", 22], ["dot", 218, 46, "r"], ["ring", 184, 56, 68, 32], ["t", 165, 165, "knuckle: 31 days", "r", 22], ["t", 400, 165, "gap: 30 days", "b", 22]], "crop": [-10, 0, 580, 190]}],
+    ["Go on to July. Then start again on the first knuckle with August.", {"k": "own", "marks": [["fill", -20, -20, 700, 320, "w"], ["path", "M30,180 V95 Q32,45 70,45 Q108,45 110,95 Q144,118 178,95 Q180,45 218,45 Q256,45 258,95 Q292,118 326,95 Q328,45 366,45 Q404,45 406,95 Q440,118 474,95 Q476,45 514,45 Q552,45 554,95 V180", "n"], ["t", 70, 72, "Jan", "r", 22], ["dot", 70, 46, "r"], ["t", 144, 128, "Feb", "b", 22], ["dot", 144, 106, "b"], ["t", 218, 72, "Mar", "r", 22], ["dot", 218, 46, "r"], ["t", 292, 128, "Apr", "b", 22], ["dot", 292, 106, "b"], ["t", 366, 72, "May", "r", 22], ["dot", 366, 46, "r"], ["t", 440, 128, "Jun", "b", 22], ["dot", 440, 106, "b"], ["t", 514, 72, "Jul", "r", 22], ["dot", 514, 46, "r"], ["t", 165, 165, "knuckle: 31 days", "r", 22], ["t", 400, 165, "gap: 30 days", "b", 22]], "crop": [-10, 0, 580, 190]}],
+    ["August, September, October, November. Is November on a knuckle or in a gap?", {"k": "own", "marks": [["fill", -20, -20, 700, 320, "w"], ["path", "M30,180 V95 Q32,45 70,45 Q108,45 110,95 Q144,118 178,95 Q180,45 218,45 Q256,45 258,95 Q292,118 326,95 Q328,45 366,45 Q404,45 406,95 Q440,118 474,95 Q476,45 514,45 Q552,45 554,95 V180", "n"], ["t", 70, 72, "Aug", "r", 22], ["dot", 70, 46, "r"], ["t", 144, 128, "Sep", "b", 22], ["dot", 144, 106, "b"], ["t", 218, 72, "Oct", "r", 22], ["dot", 218, 46, "r"], ["t", 292, 128, "Nov", "b", 22], ["dot", 292, 106, "b"], ["ring", 258, 112, 68, 32], ["t", 165, 165, "knuckle: 31 days", "r", 22], ["t", 400, 165, "gap: 30 days", "b", 22]], "crop": [-10, 0, 580, 190]}]
+   ],
+   "see": [
+    ["Look at the table. The days for March and November are missing.", {"k": "own", "marks": [["path", "M192,114 h130 v56 h-130 Z", "r"], ["path", "M192,226 h130 v56 h-130 Z", "r"]], "crop": [-6, -4, 336, 292]}],
+    ["Look at January and June in the table. Now find them on the fist.", [{"k": "own", "marks": [["path", "M2,58 h320 v56 h-320 Z", "r"], ["path", "M2,170 h320 v56 h-320 Z", "r"]], "crop": [-6, -4, 336, 292], "h": 170}, {"k": "own", "marks": [["fill", -20, -20, 700, 320, "w"], ["path", "M30,180 V95 Q32,45 70,45 Q108,45 110,95 Q144,118 178,95 Q180,45 218,45 Q256,45 258,95 Q292,118 326,95 Q328,45 366,45 Q404,45 406,95 Q440,118 474,95 Q476,45 514,45 Q552,45 554,95 V180", "n"], ["t", 70, 72, "Jan", "r", 22], ["dot", 70, 46, "r"], ["t", 144, 128, "Feb", "b", 22], ["dot", 144, 106, "b"], ["t", 218, 72, "Mar", "r", 22], ["dot", 218, 46, "r"], ["t", 292, 128, "Apr", "b", 22], ["dot", 292, 106, "b"], ["t", 366, 72, "May", "r", 22], ["dot", 366, 46, "r"], ["t", 440, 128, "Jun", "b", 22], ["dot", 440, 106, "b"], ["t", 514, 72, "Jul", "r", 22], ["dot", 514, 46, "r"]], "crop": [-10, 0, 580, 190]}]],
+    ["January is on a knuckle: 31 days. June is in a gap: 30 days.", [{"k": "own", "marks": [["path", "M2,58 h320 v56 h-320 Z", "r"], ["path", "M2,170 h320 v56 h-320 Z", "r"]], "crop": [-6, -4, 336, 292], "h": 170}, {"k": "own", "marks": [["fill", -20, -20, 700, 320, "w"], ["path", "M30,180 V95 Q32,45 70,45 Q108,45 110,95 Q144,118 178,95 Q180,45 218,45 Q256,45 258,95 Q292,118 326,95 Q328,45 366,45 Q404,45 406,95 Q440,118 474,95 Q476,45 514,45 Q552,45 554,95 V180", "n"], ["t", 70, 72, "Jan", "r", 22], ["dot", 70, 46, "r"], ["t", 144, 128, "Feb", "b", 22], ["dot", 144, 106, "b"], ["t", 218, 72, "Mar", "r", 22], ["dot", 218, 46, "r"], ["t", 292, 128, "Apr", "b", 22], ["dot", 292, 106, "b"], ["t", 366, 72, "May", "r", 22], ["dot", 366, 46, "r"], ["t", 440, 128, "Jun", "b", 22], ["dot", 440, 106, "b"], ["t", 514, 72, "Jul", "r", 22], ["dot", 514, 46, "r"], ["t", 165, 165, "knuckle: 31 days", "r", 22], ["t", 400, 165, "gap: 30 days", "b", 22]], "crop": [-10, 0, 580, 190]}]],
+    ["Find March on the fist. Is it on a knuckle or in a gap?", [{"k": "own", "marks": [["path", "M192,114 h130 v56 h-130 Z", "r"]], "crop": [-6, -4, 336, 292], "h": 170}, {"k": "own", "marks": [["fill", -20, -20, 700, 320, "w"], ["path", "M30,180 V95 Q32,45 70,45 Q108,45 110,95 Q144,118 178,95 Q180,45 218,45 Q256,45 258,95 Q292,118 326,95 Q328,45 366,45 Q404,45 406,95 Q440,118 474,95 Q476,45 514,45 Q552,45 554,95 V180", "n"], ["t", 70, 72, "Jan", "r", 22], ["dot", 70, 46, "r"], ["t", 144, 128, "Feb", "b", 22], ["dot", 144, 106, "b"], ["t", 218, 72, "Mar", "r", 22], ["dot", 218, 46, "r"], ["t", 292, 128, "Apr", "b", 22], ["dot", 292, 106, "b"], ["t", 366, 72, "May", "r", 22], ["dot", 366, 46, "r"], ["t", 440, 128, "Jun", "b", 22], ["dot", 440, 106, "b"], ["t", 514, 72, "Jul", "r", 22], ["dot", 514, 46, "r"], ["ring", 184, 56, 68, 32], ["t", 165, 165, "knuckle: 31 days", "r", 22], ["t", 400, 165, "gap: 30 days", "b", 22]], "crop": [-10, 0, 580, 190]}]],
+    ["Start again with August. Find November. Is it on a knuckle or in a gap?", [{"k": "own", "marks": [["path", "M192,226 h130 v56 h-130 Z", "r"]], "crop": [-6, -4, 336, 292], "h": 170}, {"k": "own", "marks": [["fill", -20, -20, 700, 320, "w"], ["path", "M30,180 V95 Q32,45 70,45 Q108,45 110,95 Q144,118 178,95 Q180,45 218,45 Q256,45 258,95 Q292,118 326,95 Q328,45 366,45 Q404,45 406,95 Q440,118 474,95 Q476,45 514,45 Q552,45 554,95 V180", "n"], ["t", 70, 72, "Aug", "r", 22], ["dot", 70, 46, "r"], ["t", 144, 128, "Sep", "b", 22], ["dot", 144, 106, "b"], ["t", 218, 72, "Oct", "r", 22], ["dot", 218, 46, "r"], ["t", 292, 128, "Nov", "b", 22], ["dot", 292, 106, "b"], ["ring", 258, 112, 68, 32], ["t", 165, 165, "knuckle: 31 days", "r", 22], ["t", 400, 165, "gap: 30 days", "b", 22]], "crop": [-10, 0, 580, 190]}]],
+    ["So write the days for March and November.", {"k": "own", "marks": [["t", 257, 142, "?", "r", 30], ["t", 257, 254, "?", "r", 30]], "crop": [-6, -4, 336, 292], "h": 300}]
+   ]
+  },
+  "fill": ["31", "30"]
  },
  "youdo-2": {
   "goal": "We decide: is a month always 4 weeks?",
@@ -192,7 +237,32 @@
    "6 weeks = 42 days."
   ],
   "answer": "2 weeks = 14 days, 4 weeks = 28 days, 6 weeks = 42 days.",
-  "note": "Card text shows only 'Complete the table'; the weeks 2, 4, 6 are from the guide."
+  "note": "Card text shows only 'Complete the table'; the weeks 2, 4, 6 are from the guide.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Take 1 week strip. Point to each day. How many days?", {"k": "gk", "p": [["trk", ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], {"per": 7}]]}],
+    ["1 week is 7 days. Put 2 week strips in a line. Count in 7s.", {"k": "bar", "rows": [{"parts": [[7, "7 days", "o"], [7, "7 days", "g"]], "top": "2 weeks = ? days"}]}],
+    ["Put 2 more strips in the line. Now there are 4 weeks. Count in 7s.", {"k": "bar", "rows": [{"parts": [[7, "7 days", "o"], [7, "7 days", "g"], [7, "7 days", "o"], [7, "7 days", "g"]], "top": "4 weeks = ? days"}]}],
+    ["Put 2 more strips in the line. Now there are 6 weeks. Count in 7s.", {"k": "bar", "rows": [{"parts": [[7, "7 days", "o"], [7, "7 days", "g"], [7, "7 days", "o"], [7, "7 days", "g"], [7, "7 days", "o"], [7, "7 days", "g"]], "top": "6 weeks = ? days"}]}]
+   ],
+   "see": [
+    ["Look at the table. It shows 2, 4 and 6 weeks. The days are missing.", {"k": "own", "crop": [-6, -4, 316, 252], "h": 300}],
+    ["First look at 1 week. How many days are in 1 week?", [{"k": "own", "crop": [-6, -4, 316, 252], "h": 150}, {"k": "gk", "p": [["trk", ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], {"per": 7}]]}]],
+    ["1 week is 7 days. Each jump on this line is 1 week.", [{"k": "own", "crop": [-6, -4, 316, 252], "h": 150}, {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": [0, 7], "jumps": [[0, 7, "1 week"]], "ask": []}]],
+    ["Look at the first row. 2 weeks are 2 jumps of 7. 2 × 7 = ?", [{"k": "own", "marks": [["path", "M2,62 h300 v60 h-300 Z", "r"]], "crop": [-6, -4, 316, 252], "h": 150}, {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": [0, 7], "jumps": [[0, 7, "1 week"], [7, 14, "1 week"]], "ask": [14]}]],
+    ["Look at the next row. 4 weeks are 4 jumps of 7. 4 × 7 = ?", [{"k": "own", "marks": [["path", "M2,122 h300 v60 h-300 Z", "r"]], "crop": [-6, -4, 316, 252], "h": 150}, {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": [0, 7], "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"]], "ask": [28]}]],
+    ["Look at the last row. 6 weeks are 6 jumps of 7. 6 × 7 = ?", [{"k": "own", "marks": [["path", "M2,182 h300 v60 h-300 Z", "r"]], "crop": [-6, -4, 316, 252], "h": 150}, {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": [0, 7], "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"], [35, 42, "1 week"]], "ask": [42]}]],
+    ["So write the days for each row.", [{"k": "own", "crop": [-6, -4, 316, 252], "h": 220}, {"k": "eq", "rows": ["2 × 7 = ?", "4 × 7 = ?", "6 × 7 = ?"]}]]
+   ],
+   "write": [
+    [{"k": "own", "crop": [-6, -4, 316, 252], "h": 150}, {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": [0, 7], "jumps": [[0, 7, "1 week"]], "ask": []}],
+    [{"k": "own", "marks": [["path", "M2,62 h300 v60 h-300 Z", "r"], ["t", 227, 92, "14", "b", 30]], "crop": [-6, -4, 316, 252], "h": 150}, {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": [0, 7, 14], "jumps": [[0, 7, "1 week"], [7, 14, "1 week"]], "ask": []}],
+    [{"k": "own", "marks": [["path", "M2,122 h300 v60 h-300 Z", "r"], ["t", 227, 92, "14", "b", 30], ["t", 227, 152, "28", "b", 30]], "crop": [-6, -4, 316, 252], "h": 150}, {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": [0, 7, 28], "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"]], "ask": []}],
+    [{"k": "own", "marks": [["path", "M2,182 h300 v60 h-300 Z", "r"], ["t", 227, 92, "14", "b", 30], ["t", 227, 152, "28", "b", 30], ["t", 227, 212, "42", "b", 30]], "crop": [-6, -4, 316, 252], "h": 150}, {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": [0, 7, 42], "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"], [35, 42, "1 week"]], "ask": []}],
+    [{"k": "own", "marks": [["t", 227, 92, "14", "b", 42], ["t", 227, 152, "28", "b", 42], ["t", 227, 212, "42", "b", 42]], "crop": [-6, -4, 316, 252], "h": 240}, {"k": "gk", "p": [["eq", "2 × 7 = {b:14}", 30], ["eq", "4 × 7 = {b:28}", 30], ["eq", "6 × 7 = {b:42}", 30]]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: is 2032 a leap year?",
@@ -224,7 +294,8 @@
    "42 days and 5 years."
   ],
   "answer": "6 weeks = 42 days. 60 months = 5 years.",
-  "note": "Exit answer key is empty; 42 and 5 are from the guide."
+  "note": "Exit answer key is empty; 42 and 5 are from the guide.",
+  "keep": [[{"k": "line", "lo": 0, "hi": 42, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"], [0, 7, "1", "b"], [7, 14, "2", "b"], [14, 21, "3", "b"], [21, 28, "4", "b"], [28, 35, "5", "b"], [35, 42, "6", "b"]]}, {"k": "eq", "rows": ["6 × 7 = 42 days"]}], [{"k": "line", "lo": 0, "hi": 60, "step": 12, "jumps": [[0, 12, "+12"], [12, 24, "+12"], [24, 36, "+12"], [36, 48, "+12"], [48, 60, "+12"], [0, 12, "1", "b"], [12, 24, "2", "b"], [24, 36, "3", "b"], [36, 48, "4", "b"], [48, 60, "5", "b"]]}, {"k": "eq", "rows": ["60 ÷ 12 = 5 years"]}], [{"k": "line", "lo": 0, "hi": 42, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"]]}, {"k": "eq", "rows": ["6 weeks = 42 days"]}, {"k": "line", "lo": 0, "hi": 60, "step": 12, "jumps": [[0, 12, "+12"], [12, 24, "+12"], [24, 36, "+12"], [36, 48, "+12"], [48, 60, "+12"]]}, {"k": "eq", "rows": ["60 months = 5 years"]}]]
  },
  "exit-1": {
   "goal": "We decide: is 2040 a leap year?",
@@ -241,7 +312,8 @@
    "It is a leap year."
   ],
   "answer": "Yes. The gap is 24 years, and 24 ÷ 4 = 6.",
-  "note": "Exit answer key is empty; the answer is from the guide."
+  "note": "Exit answer key is empty; the answer is from the guide.",
+  "keep": [{"k": "open", "stops": ["2016", "2020", "2024", "2028", "2032", "2036", "2040"], "jumps": [[0, 1, "+4"], [1, 2, "+4"]]}, [{"k": "open", "stops": ["2016", "2020", "2024", "2028", "2032", "2036", "2040"], "jumps": [[0, 6, "24"]]}, {"k": "eq", "rows": ["2040 − 2016 = 24"]}], [{"k": "open", "stops": ["2016", "2020", "2024", "2028", "2032", "2036", "2040"], "jumps": [[0, 1, "+4"], [1, 2, "+4"], [2, 3, "+4"], [3, 4, "+4"], [4, 5, "+4"], [5, 6, "+4"], [0, 1, "1", "b"], [1, 2, "2", "b"], [2, 3, "3", "b"], [3, 4, "4", "b"], [4, 5, "5", "b"], [5, 6, "6", "b"]]}, {"k": "eq", "rows": ["24 ÷ 4 = 6"]}], [{"k": "open", "stops": ["2016", "2020", "2024", "2028", "2032", "2036", "2040"], "jumps": [[0, 6, "24 years"]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 2}]]}]]
  },
  "youdo-4": {
   "goal": "We find: 56 days in weeks.",
@@ -290,7 +362,8 @@
    "31 + 31 = 62.",
    "It is sometimes true."
   ],
-  "answer": "B) sometimes true. 31 days + 30 days = 61 days."
+  "answer": "b) sometimes true. For example, 31 days + 30 days = 61 days.",
+  "keep": [0, [{"k": "bar", "rows": [{"parts": [[31, "March 31", "r"], [30, "April 30", "b"]]}]}, {"k": "eq", "rows": ["31 + 30 = 61"]}], [{"k": "bar", "rows": [{"parts": [[31, "July 31", "r"], [31, "August 31", "b"]]}]}, {"k": "eq", "rows": ["31 + 31 = 62"]}], [{"k": "cards", "items": ["a) always true", "b) sometimes true", "c) never true"], "now": [1], "w": 2}, {"k": "eq", "rows": ["31 days + 30 days = 61 days"], "size": 28}]]
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -370,5 +443,18 @@
    "54 − 28 = 26."
   ],
   "answer": "54 − 28 = 26."
+ },
+ "pre-0": {
+  "goal": "We find: the month between February and April.",
+  "steps": [
+   "Say the months: January, February, March, April.",
+   "So the missing month is March."
+  ],
+  "why": "The months always come in the same order.",
+  "say": [
+   "January, February,",
+   "March, April."
+  ],
+  "answer": "The missing month is March."
  }
 }

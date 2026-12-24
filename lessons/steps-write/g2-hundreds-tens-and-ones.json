@@ -278,8 +278,9 @@
  "exit-1": {
   "goal": "We decide: are 2 tens, 6 ones and 3 hundreds the number 263?",
   "steps": [
-   "Put each count in its place: hundreds 3, tens 2, ones 6.",
-   "The biggest place goes on the left.",
+   "Nouf's number is 263. It has 2 hundreds.",
+   "The counters show 3 hundreds, 2 tens and 6 ones.",
+   "3 hundreds is not the same as 2 hundreds.",
    "So Nouf is not right: circle No. The number is 326."
   ],
   "why": "Each digit goes in its own place, whatever order the counts are said in.",
@@ -288,29 +289,67 @@
    "Then tens, then ones.",
    "The number is 326."
   ],
-  "answer": "No. The number is 326"
+  "answer": "No. The number is 326",
+  "pic": {
+   "fp": "12wsjiq",
+   "make": [
+    ["Put 2 tens counters in the tens column.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2}]}],
+    ["Put 6 ones counters in the ones column.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 6}]}],
+    ["Put 3 hundreds counters in the hundreds column. Read the chart from the left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 2, "O": 6}]}]
+   ],
+   "see": [
+    ["Read what Nouf says two times. Find the tens, the ones and the hundreds.", {"k": "own"}],
+    ["Write Nouf’s number, 263, in the chart. It has 2 hundreds.", [{"k": "own"}, {"k": "pv", "cols": "H T O", "rows": [["Nouf", "263"]], "hl": ["H"]}]],
+    ["Draw the counters: 3 hundreds, 2 tens, 6 ones. Compare the hundreds.", [{"k": "pv", "cols": "H T O", "rows": [["Nouf", "263"]], "hl": ["H"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 2, "O": 6}], "hl": ["H"]}]],
+    ["So circle Yes or No. Write how many hundreds, tens and ones.", [{"k": "own", "marks": [["path", "M110,62 H180 V98 H110 Z", "n"], ["t", 145.0, 80.0, "Yes", "n", 20], ["path", "M200,62 H270 V98 H200 Z", "n"], ["t", 235.0, 80.0, "No", "n", 20]], "crop": [0, 0, 386, 102]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 2, "O": 6}]}]]
+   ],
+   "w": [
+    1,
+    2,
+    2,
+    3
+   ]
+  }
  },
  "wedo-3": {
-  "goal": "We find: a number Sara can make with 7 counters, 4 of them hundreds.",
+  "goal": "We find: a number Sara can make with 7 counters.",
   "steps": [
    "4 hundreds is 400.",
-   "7 − 4 = 3 more counters, tens or ones.",
-   "Try 3 tens: 430. Try 2 tens, 1 one: 421.",
-   "So Sara can make 430, 421, 412 or 403."
+   "7 − 4 = 3. There are 3 more counters.",
+   "Put each one in the tens or the ones.",
+   "So with 3 tens it is 430. Sara can also make 421, 412 or 403."
   ],
-  "why": "Any 3 counters split between tens and ones work.",
+  "why": "Any way to put 3 counters in the tens and ones works. An empty column gets a 0.",
   "say": [
    "4 hundreds is 400.",
    "3 counters are left.",
    "430 is one answer."
   ],
-  "answer": "430, 421, 412 or 403."
+  "answer": "Sara can make 430, 421, 412 or 403.",
+  "pic": {
+   "fp": "yuibz3",
+   "make": [
+    ["Take 7 counters. 4 of them are hundreds. Put 4 in the hundreds column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4}]}],
+    ["How many other counters are there? 7 − 4 = ?", {"k": "gk", "p": [["cu", [[4, "b"]], {"per": 11}], ["eq", "7 − 4 = [?]", 40]]}],
+    ["7 − 4 = 3. You have 3 more counters.", {"k": "gk", "p": [["cu", [[4, "b"], [3, "e"]], {"per": 11}], ["eq", "7 − 4 = 3", 40]]}],
+    ["Put each of the 3 counters in the tens or in the ones. You choose.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 4}]}, {"k": "gk", "p": [["cu", [[3, "e"]], {"per": 10}]]}]]
+   ],
+   "see": [
+    ["Read the story two times. Sara has 7 counters. Look at the 4 hundreds.", {"k": "own"}],
+    ["There are 7 counters in all. 4 are hundreds. How many more?", [{"k": "own", "h": 120, "crop": [0, 0, 398, 74]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [3, "?", "w"]], "top": "7 counters", "under": [[0, 3, "4 hundreds"], [4, 4, "tens or ones"]]}]}]],
+    ["Draw 3 more. Each new counter is 1 ten or 1 one.", [{"k": "own", "h": 120, "marks": [["path", "M230,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 252, 28, "?", "r", 24], ["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24]], "crop": [0, 0, 398, 74]}, {"k": "bar", "rows": [{"n": [7, 1, ""], "shade": 4, "top": "7 counters", "under": [[0, 3, "4 hundreds"], [4, 6, "tens or ones"]]}]}]],
+    ["Write 4 in the hundreds column. The tens digit and the ones digit must make 3.", [{"k": "own", "h": 120, "marks": [["path", "M230,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 252, 28, "?", "r", 24], ["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24]], "crop": [0, 0, 398, 74]}, {"k": "pv", "cols": "H T O", "rows": ["4??"]}]],
+    ["So choose how many tens and how many ones. Write your number.", [{"k": "own", "h": 120, "marks": [["path", "M230,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 252, 28, "?", "r", 24], ["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24]], "crop": [0, 0, 398, 74]}, {"k": "pv", "cols": "H T O", "rows": ["4??"]}]]
+   ]
+  },
+  "note": "Many answers: 430, 421, 412 or 403.",
+  "fill": ["10", "10", "10", "0", "3"]
  },
  "youdo-4": {
   "goal": "We find: the tens in 832 and the hundreds in 457.",
   "steps": [
-   "832: the tens digit is 3.",
-   "457: the hundreds digit is 4.",
+   "Write 832 in a chart. Look at the tens digit.",
+   "Write 457 in a chart. Look at the hundreds digit.",
    "So 832 has 3 tens and 457 has 4 hundreds."
   ],
   "why": "Tens is the 2nd place from the right; hundreds is the 3rd.",
@@ -319,13 +358,14 @@
    "Read its digit.",
    "3 tens, 4 hundreds."
   ],
-  "answer": "832 has 3 tens. 457 has 4 hundreds."
+  "answer": "832 has 3 tens. 457 has 4 hundreds.",
+  "keep": [1, 3, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["8", "3", "2"], ["4", "5", "7"]], {"names": ["832", "457"]}], ["eq", "832 has [3] tens", 28], ["eq", "457 has [4] hundreds", 28]]}]
  },
  "youdo-5": {
   "goal": "We find: the tens in 209 and the hundreds in 73.",
   "steps": [
-   "209: the tens digit is 0.",
-   "73 has only 2 digits: no hundreds.",
+   "Write 209 in a chart. Look at the tens digit.",
+   "Write 73 in a chart. The hundreds column is empty.",
    "So 209 has 0 tens and 73 has 0 hundreds."
   ],
   "why": "An empty place has 0 of that place.",
@@ -334,7 +374,8 @@
    "No digit means 0.",
    "0 tens, 0 hundreds."
   ],
-  "answer": "209 has 0 tens. 73 has 0 hundreds."
+  "answer": "209 has 0 tens. 73 has 0 hundreds.",
+  "keep": [1, 3, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "0", "9"], ["", "7", "3"]], {"names": ["209", "73"]}], ["eq", "209 has [0] tens", 28], ["eq", "73 has [0] hundreds", 28]]}]
  },
  "youdo-6": {
   "goal": "We decide: is Hamad’s number 51?",
@@ -351,23 +392,59 @@
    "The number is 501."
   ],
   "answer": "No. The 100 counters are in the tens column. The number is 501.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1nx6sse",
+   "make": [
+    ["Put out the counters like Hamad: 5 counters of 100 and 1 counter of 1.", {"k": "own"}],
+    ["Read the number on each counter. Move every 100 to the hundreds column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}]}],
+    ["Look at the tens column now. How many counters are there?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}], "hl": ["T"]}]
+   ],
+   "see": [
+    ["Look at Hamad’s chart. The tens column has counters that say 100.", {"k": "own", "marks": [["ring", 155, 41, 144, 200]]}],
+    ["Hamad says 51. Draw 51: 5 tens and 1 one.", [{"k": "own", "h": 170, "marks": [["ring", 155, 41, 144, 200]]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 1}]}]],
+    ["Now draw Hamad’s counters in the right column: 5 hundreds and 1 one.", [{"k": "own", "h": 170, "marks": [["ring", 155, 41, 144, 200]]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}]}]],
+    ["So circle Yes or No. Write how many hundreds, tens and ones.", [{"k": "own", "h": 170, "marks": [["path", "M480,75 H590 V135 H480 Z", "n"], ["t", 535.0, 105.0, "Yes", "n", 34], ["path", "M480,160 H590 V220 H480 Z", "n"], ["t", 535.0, 190.0, "No", "n", 34]]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 155, 41, 144, 200]]},
+    [{"k": "own", "h": 170, "marks": [["ring", 155, 41, 144, 200]]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 1}]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 155, 41, 144, 200]]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}]}],
+    [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}]}, {"k": "eq", "rows": ["500 + 0 + 1 = 501"], "size": 32}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
+   ]
+  }
  },
  "youdo-8": {
-  "goal": "We find: 2 numbers Mo can make with 6 counters, 3 of them hundreds.",
+  "goal": "We find: 2 numbers Mo can make with 6 counters.",
   "steps": [
    "3 hundreds is 300.",
-   "6 − 3 = 3 more counters, tens or ones.",
-   "Try 3 tens: 330. Try 2 tens, 1 one: 321.",
-   "So two numbers are 330 and 321 (312 and 303 work too)."
+   "6 − 3 = 3. There are 3 more counters.",
+   "Put each one in the tens or the ones. Do it 2 ways.",
+   "So 2 numbers are 330 and 321. 312 and 303 are right too."
   ],
-  "why": "Any 3 counters split between tens and ones work.",
+  "why": "Any way to put 3 counters in the tens and ones works. An empty column gets a 0.",
   "say": [
    "3 hundreds is 300.",
    "3 counters are left.",
-   "330 and 321."
+   "330 and 321 are 2 answers."
   ],
-  "answer": "Any 2 of 330, 321, 312, 303"
+  "answer": "Mo can make any 2 of 330, 321, 312 and 303.",
+  "pic": {
+   "fp": "qu9wcn",
+   "make": [
+    ["Take 6 counters. 3 of them are hundreds. Put 3 in the hundreds column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3}]}],
+    ["Look at the other counters. 6 − 3 = 3. You have 3 more counters.", {"k": "gk", "p": [["cu", [[3, "b"], [3, "e"]], {"per": 11}]]}],
+    ["Put each of the 3 counters in the tens or in the ones. You choose.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3}]}, {"k": "gk", "p": [["cu", [[3, "e"]], {"per": 10}]]}]]
+   ],
+   "see": [
+    ["Read the story two times. Mo has 6 counters. Look at the 3 hundreds.", {"k": "own"}],
+    ["6 counters in all: draw 3 more. Each new counter is 1 ten or 1 one.", [{"k": "own", "h": 120, "marks": [["path", "M174,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 196, 35, "?", "r", 24], ["path", "M230,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 252, 28, "?", "r", 24], ["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24]], "crop": [0, 0, 342, 74]}, {"k": "bar", "rows": [{"n": [6, 1, ""], "shade": 3, "top": "6 counters", "under": [[0, 2, "3 hundreds"], [3, 5, "tens or ones"]]}]}]],
+    ["Write 3 in the hundreds column. The tens digit and the ones digit must make 3.", [{"k": "own", "h": 120, "marks": [["path", "M174,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 196, 35, "?", "r", 24], ["path", "M230,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 252, 28, "?", "r", 24], ["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24]], "crop": [0, 0, 342, 74]}, {"k": "pv", "cols": "H T O", "rows": ["3??"]}]],
+    ["So choose the tens and the ones. Write 1 number. Then choose again.", [{"k": "own", "h": 120, "marks": [["path", "M174,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 196, 35, "?", "r", 24], ["path", "M230,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 252, 28, "?", "r", 24], ["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24]], "crop": [0, 0, 342, 74]}, {"k": "pv", "cols": "H T O", "rows": ["3??"]}]]
+   ]
+  },
+  "note": "Many answers: any 2 of 330, 321, 312, 303.",
+  "fill": ["10", "10", "10", "0", "3"]
  },
  "warm-3": {
   "goal": "We find: how many cards Ali has now.",
@@ -399,6 +476,48 @@
    "It is 6 cm long."
   ],
   "answer": "The crayon is 6 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: Dana's number from 7 tens, 2 ones and 5 hundreds.",
+  "steps": [
+   "Start with the biggest place: 5 hundreds.",
+   "Hundreds: 5. Tens: 7. Ones: 2.",
+   "Read the digits from the left. Check: 500 + 70 + 2.",
+   "So Dana's number is 572."
+  ],
+  "why": "Each count goes in its own column, in any order: 5 hundreds, 7 tens, 2 ones is 572.",
+  "say": [
+   "Biggest place first.",
+   "5 hundreds, 7 tens, 2 ones.",
+   "Dana's number is 572."
+  ],
+  "answer": "Dana's number is 572."
+ },
+ "youdo-10": {
+  "goal": "We find: a number Ali can make with 8 counters.",
+  "steps": [
+   "5 hundreds is 500.",
+   "8 − 5 = 3. There are 3 more counters.",
+   "Put each one in the tens or the ones.",
+   "So with 3 tens it is 530. Ali can also make 521, 512 or 503."
+  ],
+  "why": "Any way to put 3 counters in the tens and ones works. An empty column gets a 0.",
+  "say": [
+   "5 hundreds is 500.",
+   "3 counters are left.",
+   "530 is one answer."
+  ],
+  "answer": "Ali can make 530, 521, 512 or 503.",
+  "pic": {"fp": "17hjoy3", "make": [["Take 8 counters. 5 of them are hundreds. Put 5 in the hundreds column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5}]}], ["How many other counters are there? 8 − 5 = ?", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11}], ["eq", "8 − 5 = [?]", 40]]}], ["8 − 5 = 3. You have 3 more counters.", {"k": "gk", "p": [["cu", [[5, "b"], [3, "e"]], {"per": 11}], ["eq", "8 − 5 = 3", 40]]}], ["Put each of the 3 counters in the tens or in the ones. You choose.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5}]}, {"k": "gk", "p": [["cu", [[3, "e"]], {"per": 10}]]}]]], "see": [["Read the story two times. Ali has 8 counters. Look at the 5 hundreds.", {"k": "own"}], ["There are 8 counters in all. 5 are hundreds. How many more?", [{"k": "own", "h": 120, "crop": [0, 0, 454, 74]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [3, "?", "w"]], "top": "8 counters", "under": [[0, 4, "5 hundreds"], [5, 5, "tens or ones"]]}]}]], ["Draw 3 more. Each new counter is 1 ten or 1 one.", [{"k": "own", "h": 120, "marks": [["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24], ["path", "M398,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 420, 35, "?", "r", 24]], "crop": [0, 0, 454, 74]}, {"k": "bar", "rows": [{"n": [8, 1, ""], "shade": 5, "top": "8 counters", "under": [[0, 4, "5 hundreds"], [5, 7, "tens or ones"]]}]}]], ["Write 5 in the hundreds column. The tens digit and the ones digit must make 3.", [{"k": "own", "h": 120, "marks": [["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24], ["path", "M398,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 420, 35, "?", "r", 24]], "crop": [0, 0, 454, 74]}, {"k": "pv", "cols": "H T O", "rows": ["5??"]}]], ["So choose how many tens and how many ones. Write your number.", [{"k": "own", "h": 120, "marks": [["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24], ["path", "M398,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 420, 35, "?", "r", 24]], "crop": [0, 0, 454, 74]}, {"k": "pv", "cols": "H T O", "rows": ["5??"]}]]]},
+  "note": "Many answers: 530, 521, 512 or 503.",
+  "fill": [
+   "10",
+   "10",
+   "10",
+   "0",
+   "3"
+  ]
  }
 }

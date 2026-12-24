@@ -1,0 +1,324 @@
+{
+ "id": "K_Compare_numbers_to_20",
+ "module": "k_compare_numbers_to_20",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Jar B has more candies than jar A. Jar B has fewer candies than jar C. How many candies are in jar B? Write 1 number.\",\n             svg=jars([13, \"?\", 18]), work=fr(\"Jar B has {B} candies.\"), a=\"14, 15, 16 or 17 (any one)\",\n             notes=\"ASK: 'More than 13 and fewer than 18: what numbers are between?' Find 13 and 18 on the line. Point to 14, 15, 16, 17. Any one is right.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [13, 18]}]\"></div><h4>Introduce</h4><p>In this problem we find a number between 13 and 18.</p><h4>Teaching point</h4><p>Jar B has more than 13 and fewer than 18, so its number is between 13 and 18 on the line.</p><h4>How to do it</h4><ol><li>Find 13 and 18 on the line.</li><li>Read the numbers between: 14, 15, 16, 17.</li><li>Write one of them.</li></ol><h4>Teacher words</h4><p>“More than 13 and fewer than 18. What numbers are between?”</p><h4>Students say</h4><p>“Between means more than 13 and fewer than 18. For example, Jar B has 15.”</p><h4>ELL access</h4><p>Students say: “*Between* means / more than 13 / and fewer than 18. | For example, / Jar B has [15].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 15 or 19? Which is between 13 and 18 on the line?</p><h4>Watch for</h4><p>Writing 13 or 18. Response: “Is 18 fewer than 18?”</p><h4>If stuck</h4><p>Reteach the prerequisite: numbers between. Find 13 and 18 on a track and point to the numbers between.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [13, 18]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put counters on 13 and 18 on your desk number line, 10 to 20.</li><li>Put a third counter on a number between them.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;marks&quot;: [13, 18]}]\"></div><h5>Visual</h5><ol><li>Point to jar A: 13.</li><li>Point to jar C: 18.</li><li>Circle 13 and 18 on a printed number line, 10 to 20.</li><li>Color the numbers between them.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;marks&quot;: [13, 18]}]\"></div><h5>Teacher words</h5><p>“More than 13 and fewer than 18 is a number between them.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [13, 18]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marker&quot;: 13}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 13}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me how many candies are in jar B.&quot;, &quot;frame&quot;: &quot;13, 14, 15 or ___&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 14, 15, 16 or 17 (any one)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [13, 18]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: a number between 13 and 18.",
+    "steps": [
+     "Jar B has more than 13.",
+     "Jar B has fewer than 18.",
+     "Look between 13 and 18 on the line.",
+     "So jar B can have 14, 15, 16 or 17 candies. Write 1 number."
+    ],
+    "why": "Between means more than 13 and fewer than 18.",
+    "say": [
+     "More than 13.",
+     "Fewer than 18.",
+     "14 is between 13 and 18."
+    ],
+    "answer": "Jar B has 14, 15, 16 or 17 candies.",
+    "pic": {
+     "fp": "18cxzu4",
+     "make": [
+      [
+       "Make a floor line from 10 to 20.",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 20,
+        "step": 1
+       }
+      ],
+      [
+       "Put card A on 13. Put card C on 18.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 10,
+         "hi": 20,
+         "step": 1,
+         "pts": [
+          [
+           13,
+           "A",
+           "r"
+          ],
+          [
+           18,
+           "C",
+           "r"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Stand between A and C. Say your number.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 10,
+         "hi": 20,
+         "step": 1,
+         "pts": [
+          [
+           13,
+           "A",
+           "r"
+          ],
+          [
+           18,
+           "C",
+           "r"
+          ]
+         ],
+         "jumps": [
+          [
+           13,
+           18,
+           "B ?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Jar B has more than jar A. Point to 13.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M16,56 h76 v52 h-76 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Jar B has fewer than jar C. Point to 18.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M16,56 h76 v52 h-76 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M276,56 h76 v52 h-76 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Find 13 and 18 on the line. B is between.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 10,
+         "hi": 20,
+         "step": 1,
+         "pts": [
+          [
+           13,
+           "A",
+           "r"
+          ],
+          [
+           18,
+           "C",
+           "r"
+          ]
+         ],
+         "jumps": [
+          [
+           13,
+           18,
+           "B ?"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So choose 1 number between. Write it.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 10,
+         "hi": 20,
+         "step": 1,
+         "pts": [
+          [
+           13,
+           "A",
+           "r"
+          ],
+          [
+           18,
+           "C",
+           "r"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M16,56 h76 v52 h-76 Z",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M16,56 h76 v52 h-76 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M276,56 h76 v52 h-76 Z",
+         "b"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 130
+       },
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 20,
+        "step": 1,
+        "pts": [
+         [
+          13,
+          "A",
+          "r"
+         ],
+         [
+          18,
+          "C",
+          "r"
+         ]
+        ],
+        "jumps": [
+         [
+          13,
+          18,
+          "B ?"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          152,
+          61,
+          64,
+          42,
+          "w"
+         ],
+         [
+          "t",
+          184,
+          82,
+          "14",
+          "b",
+          34
+         ]
+        ],
+        "h": 170
+       },
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 20,
+        "step": 1,
+        "ring": [
+         14,
+         15,
+         16,
+         17
+        ],
+        "pts": [
+         [
+          13,
+          "A",
+          "r"
+         ],
+         [
+          14,
+          "B",
+          "b"
+         ],
+         [
+          18,
+          "C",
+          "r"
+         ]
+        ]
+       }
+      ]
+     ],
+     "first": true
+    },
+    "note": "Any one of 14, 15, 16 and 17 is right.",
+    "ask": "Jar B has more candies than jar A. Jar B has fewer candies than jar C. How many candies are in jar B? Write 1 number. // Jar B has [14] candies."
+   },
+   "g3": {
+    "say": "Let's find a number between 13 and 18.",
+    "ask": "How many candies are in jar B?",
+    "right": "14, 15, 16 or 17 (any one)",
+    "mistake": "Writes 18: misses that B has fewer than C."
+   },
+   "materials": "3 counters, 1 number line (10 to 20)"
+  }
+ ]
+}

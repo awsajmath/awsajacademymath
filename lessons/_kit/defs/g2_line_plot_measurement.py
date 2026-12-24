@@ -27,7 +27,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'How long is the pencil?<div class="vis">{table(["Object", "Length (in)"], [["pencil", 6], ["crayon", 3]], w=(100, 140))}</div><p class="big">{SBOX} in</p>', a="6 inches", slide="Read the table. How long is the pencil?"),
-        dict(q=f'Write the number at the arrow.<div class="vis">{nl_arrow(2, 7, 1, 5, unit=44)}</div><p class="big">{SBOX}</p>', a="5", slide="Which number is the arrow at?"),
+        dict(q=f'Write the number at the arrow.<div class="vis">{nl_arrow(2, 7, 1, 5, unit=44)}</div><p class="big">{SBOX}</p>', a="5"),
         dict(q=f'Count the 4s.<p class="big">4, 6, 4, 5, 4</p><p class="big">{SBOX}</p>', a="3", slide="How many 4s? 4, 6, 4, 5, 4"),
     ],
     intro=dict(
@@ -80,7 +80,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.D.9"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.MD.D.9"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A line plot shows each length as one X above its number; stack the Xs and count them: “___ objects are ___ inches long.”</p>
@@ -254,7 +254,7 @@ sup(L, {
               S(["Put a cube for each X on a floor line.", "Count the cubes on 7: 3. On 5: 1.", "Line up the 2 stacks: 2 more on 7."],
                 ["Count the Xs above 7 and above 5.", "3 − 1 = 2."], "“How many more: find the difference.”", [LPLOT(4, 8, [5, 6, 7, 7, 7, 8])]),
               S(["Put a cube for each X on a floor line from 3 to 8.", "Cover 5 and the numbers before it.", "Count the cubes you can see: 4."],
-                ["Draw a box round the Xs after 5. Count them: 6, 7, 7, 8."], "“Longer than 5: only the numbers after 5.”", [LPLOT(3, 8, [4, 5, 5, 6, 7, 7, 8])])],
+                ["Draw a box around the Xs after 5. Count them: 6, 7, 7, 8."], "“Longer than 5: only the numbers after 5.”", [LPLOT(3, 8, [4, 5, 5, 6, 7, 7, 8])])],
     "exit": [_draw(2, 6, [3, 5, 4, 5, 5], "brushes"), _count(5, 9, [6, 7, 7, 8], 7, "spoons")],
 })
 

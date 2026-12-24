@@ -3,6 +3,7 @@ Sources: WRM Y2 Summer Block 1 (Fractions) Step 10 teaching slides, worksheet, a
 TA worksheet, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: shapes split into equal parts with
 1 part shaded, a tower of cubes, groups with 1 group circled, fraction cards and blank shapes to split, big and
 uncluttered for SPED / ELL Grade 1 students. Year build yb18 (24 Nov)."""
+import re
 import svg
 from defs._yb18 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pick, wq, Wm, calc, nc, W, towers, labeled,
                         rect_parts, square_grid, circle_parts, tri4, tri_unequal, kite2, blank, frac_cards, cbar, plates, unit_slots, nl100, INK, SHADE, F)
@@ -36,7 +37,7 @@ def cube_tower(n, shaded=(0,), s=44):
 
 
 def ring_row(kind, n, ring=(0,), s=50, gap=22):
-    """n pictures in a row; the ones in `ring` have a circle drawn round them."""
+    """n pictures in a row; the ones in `ring` have a circle drawn around them."""
     b = ""
     for i in range(n):
         cx = 6 + s / 2 + i * (s + gap) + 6
@@ -54,6 +55,8 @@ def ring_plates(groups, kind="ball", per=1, s=36, ring=0):
     x = 4 + ring * (pw + 16)
     ell = (f'<ellipse cx="{x+pw/2}" cy="{4+ph/2}" rx="{pw/2+3}" ry="{ph/2+3}" fill="none" stroke="{INK}" '
            f'stroke-width="5" data-cell="0"/>')
+    # 4 units of room on every side, or the edge cuts the ring
+    pic = re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', lambda m: f'viewBox="-4 -4 {float(m[1]) + 8:g} {float(m[2]) + 8:g}"', pic, count=1)
     return pic.replace("</svg>", ell + "</svg>", 1)
 
 
@@ -305,7 +308,7 @@ for _p, _s in zip(L["ido"], [
 ]):
     _sup(_p, *_s)
 for _p, _s in zip(L["wedo"], [
-    (["Put 3 balls (or counters) in a row.", "Put a hoop round 1 ball.", "Count all: 3. Count in the hoop: 1."],
+    (["Put 3 balls (or counters) in a row.", "Put a hoop around 1 ball.", "Count all: 3. Count in the hoop: 1."],
      ["Draw 3 circles.", "Ring 1 circle.", "Write 1 over 3."],
      "“3 balls are 3 equal parts. 1 is circled: 1/3.”", [{"k": "counters", "n": 3}, FB(3)]),
     (["Fold a paper circle into 4 equal parts.", "Shade 2 parts.", "Count the shaded parts: 2. Is it 1?"],
@@ -323,7 +326,7 @@ for _p, _s in zip(L["youdo"], [
     (["Fold a paper kite down the middle.", "The 2 halves match: equal parts.", "Shade 1 part."],
      ["Draw a bar of 2 parts.", "Shade 1.", "Write 1 over 2."],
      "“2 equal parts. 1 shaded. 1/2.”", [FB(2)]),
-    (["Put 4 counters in a row.", "Put a ring round 1.", "Count all: 4. In the ring: 1."],
+    (["Put 4 counters in a row.", "Put a ring around 1.", "Count all: 4. In the ring: 1."],
      ["Draw 4 circles.", "Ring 1.", "Write 1 over 4."],
      "“4 apples are 4 equal parts. 1 is circled: 1/4.”", [{"k": "counters", "n": 4}, FB(4)]),
     (["Make a strip of 5 cubes: 1 red, 4 white.", "Count all: 5.", "Count red: 1."],
@@ -335,7 +338,7 @@ for _p, _s in zip(L["youdo"], [
     (["Make fraction cards with paper strips: 1/2, 2/3, 3/4, 1/4, 1/3.", "Count the shaded parts on each.", "1 shaded: a unit fraction."],
      ["Draw a bar for each card.", "Shade the top number of parts.", "Circle the bars with 1 part shaded."],
      "“A unit fraction has 1 on top: 1 equal part.”", [FB(2, 1), FB(3, 2), FB(4, 3), FB(4, 1), FB(3, 1)]),
-    (["Put 2 counters on each of 3 plates.", "Put a hoop round 1 plate.", "Count the plates: 3. In the hoop: 1 plate."],
+    (["Put 2 counters on each of 3 plates.", "Put a hoop around 1 plate.", "Count the plates: 3. In the hoop: 1 plate."],
      ["Draw 3 circles with 2 dots each.", "Ring 1 circle.", "Write 1 over 3."],
      "“We count the groups, not the balls. 3 equal groups. 1 group is 1/3.”", [{"k": "equalgroups", "groups": 3, "each": 2, "item": "balls"}, FB(3)]),
     (["Fold a paper square in half, then in half again.", "Open it: 4 equal parts.", "Shade 1 part."],
@@ -365,7 +368,7 @@ L["warm4_guides"] = [
                      visual=["Draw a number line 0 to 20.", "Jump 7 to 7, then 3 to 10, then 4 to 14."],
                      say="“Double 7: 7 and 7. Make 10, then 4 more.”",
                      tools=[{"k": "tenframe", "count": 7, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 7, "+7"], [7, 10, "+3"], [10, 14, "+4"]]}])),
-    _gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on 1 side.", "Count each side once, going round.", "Write 6."],
+    _gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on 1 side.", "Count each side once, going around.", "Write 6."],
         point="A side is a straight edge. Mark where you start so you count each side once.", ell="Frame: “It has 6 sides.”", tier2="Trace a paper hexagon with a finger.",
         watch="Counting a side twice (7). Response: “Mark the first side with a dot.”",
         tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],

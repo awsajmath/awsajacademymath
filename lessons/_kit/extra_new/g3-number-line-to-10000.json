@@ -1,0 +1,64 @@
+{
+ "id": "G3_Number_line_to_10000",
+ "module": "g3_number_line_to_10000",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Draw arrows to 4,000 and 9,000.\", svg=nline(0, 10000, 10, labels=[0, 10000], W=380, fs=22),\n             work=\"\", a=\"4,000: the 4th mark after 0 · 9,000: the 9th mark\",\n             notes=\"ASK: 'What is each interval?' (10,000 ÷ 10 = 1,000). Students count the jumps from 0 with a finger: 1,000, 2,000, 3,000, 4,000, and draw the arrow. Same for 9,000. Show a partner.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;ends&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;ends&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 1000, &quot;ask&quot;: [4, 9]}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;strip&quot;, &quot;len&quot;: 10, &quot;color&quot;: &quot;yellow&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;job&quot;: {&quot;t&quot;: &quot;spaces&quot;, &quot;a&quot;: 0, &quot;b&quot;: 10000, &quot;n&quot;: 10, &quot;at&quot;: [4, 9]}}]\"></div><h4>Introduce</h4><p>In this problem we draw arrows to 4,000 and 9,000.</p><h4>Teaching point</h4><p>Place numbers: count the intervals from 0.</p><h4>How to do it</h4><ol><li>Each interval: 10,000 ÷ 10 = 1,000.</li><li>Count 4 jumps from 0: 4,000.</li><li>Count 9 jumps from 0: 9,000.</li></ol><h4>Teacher words</h4><p>“Each interval is 1,000. Count the jumps: 1,000, 2,000, 3,000, 4,000.”</p><h4>ELL access</h4><p>Students say: “Each *interval* is worth 1,000. / I jump from 0. | 4,000 is [4] jumps. / 9,000 is [9] jumps.” Students say each number as they touch each mark.</p><h4>Tier 2-3 access</h4><p>Fewer: place 4,000 only. Count 4 jumps from 0.</p><h4>Watch for</h4><p>Putting 4,000 on the 5th mark (counting 0 as one). Response: “Start at 0. Jump.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [4000, 9000]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 10000, &quot;groups&quot;: 10, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 1000}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Count the 10 gaps on your desk number line, 0 to 10,000.</li><li>Jump a counter from 0, 1 gap at a time.</li><li>Stop at 4,000 and at 9,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Visual</h5><ol><li>Draw jump arcs over the 10 gaps.</li><li>Write 1,000 on each jump.</li><li>Count on from the start.</li></ol><h5>Teacher words</h5><p>“Each jump is 1,000. Count 4 jumps, then 9 jumps.”</p><h5>More ideas</h5><p>Walk the jumps on a floor line.</p></details>",
+   "steps": {
+    "goal": "We decide: where 4,000 and 9,000 go on the number line.",
+    "steps": [
+     "There are 10 intervals from 0 to 10,000.",
+     "10,000 ÷ 10 = 1,000. Each interval is 1,000.",
+     "Count on in 1,000s from 0 to 4,000: 4 intervals.",
+     "Count on in 1,000s from 0 to 9,000: 9 intervals.",
+     "So draw arrows on the 4th and 9th marks after 0."
+    ],
+    "why": "Each interval is 1,000, so 4,000 is 4 intervals after 0.",
+    "say": [
+     "Each interval is 1,000.",
+     "Count on from 0.",
+     "Draw the arrows."
+    ],
+    "answer": "Draw arrows on the 4th and 9th marks after 0."
+   },
+   "g3": {
+    "say": "In this problem we draw arrows to 4,000 and 9,000.",
+    "ask": "What do you do first?",
+    "right": "4,000: the 4th mark after 0 · 9,000: the 9th mark",
+    "mistake": "Puts 4,000 on the 5th mark (counting 0 as one)."
+   },
+   "materials": "1 counter, 1 desk number line"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"What is the midpoint of 7,000 and 8,000?\", svg=nline(7000, 8000, 2, labels=[7000, 8000], arrows=[(7500, None)], W=380, fs=22),\n             work=f'<p class=\"frame\">1,000 ÷ 2 = {BOX}</p><p class=\"frame\">The midpoint is {BOX}</p>', a=\"7,500\",\n             notes=\"ASK: 'What is the difference?' (1,000). 'Half of 1,000?' (500). 'So the midpoint is 7,000 + 500.' Cold call the stem: 'Halfway between 7,000 and 8,000 is 7,500.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7000, &quot;to&quot;: 8000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7000, &quot;to&quot;: 8000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 1000, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 500}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;strip&quot;, &quot;len&quot;: 10, &quot;color&quot;: &quot;yellow&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;job&quot;: {&quot;t&quot;: &quot;mid&quot;, &quot;a&quot;: 7000, &quot;b&quot;: 8000, &quot;n&quot;: 10, &quot;th&quot;: &quot;The midpoint is&quot;, &quot;head&quot;: &quot;Midpoint&quot;}}]\"></div><h4>Introduce</h4><p>In this problem we find the midpoint of 7,000 and 8,000.</p><h4>Teaching point</h4><p>Midpoint of 7,000 and 8,000: half of the difference, 7,500.</p><h4>How to do it</h4><ol><li>The difference is 1,000.</li><li>Half of 1,000 is 500.</li><li>7,000 + 500 = 7,500.</li></ol><h4>Teacher words</h4><p>“Difference 1,000. Half is 500. 7,000 + 500.”</p><h4>ELL access</h4><p>Students say: “The *midpoint* is halfway. / The difference is 1,000. | 1,000 ÷ 2 = [500]. / 7,000 + [500] = [7,500].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: half of 1,000 is 500. Then 7,000 + 500.</p><h4>Watch for</h4><p>Answering 7,000 + 1,000 = 8,000 or 750. Response: “Half of one interval.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7000, &quot;to&quot;: 8000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [7500]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Label a paper strip 7,000 and 8,000.</li><li>Fold it in half.</li><li>Write the number at the fold.</li></ol><h5>Visual</h5><ol><li>Point to the arrow in the middle of 7,000 and 8,000.</li><li>Write half of 1,000 over each half.</li><li>Count on that much from 7,000.</li></ol><h5>Teacher words</h5><p>“Half of 1,000 is 500. 7,000 + 500 = 7,500.”</p><h5>More ideas</h5><p>Find halfway between 7 and 8 tens first: 75.</p></details>",
+   "steps": {
+    "goal": "We find: the midpoint of 7,000 and 8,000.",
+    "steps": [
+     "The difference is 8,000 − 7,000 = 1,000.",
+     "Half of 1,000 is 1,000 ÷ 2 = 500.",
+     "So the midpoint is 7,000 + 500 = 7,500."
+    ],
+    "why": "The midpoint is half the difference past the start.",
+    "say": [
+     "The midpoint is halfway.",
+     "Half of 1,000 is 500."
+    ],
+    "answer": "The midpoint is 7,000 + 500 = 7,500.",
+    "ask": "What is the midpoint of 7,000 and 8,000? // 1,000 ÷ 2 = [500] , The midpoint is [7,500]"
+   },
+   "g3": {
+    "say": "In this problem we find the midpoint of 7,000 and 8,000.",
+    "ask": "What is the midpoint of 7,000 and 8,000?",
+    "right": "7,500",
+    "mistake": "Answering 7,000 + 1,000 = 8,000 or 750."
+   },
+   "materials": "1 paper strip"
+  }
+ ]
+}

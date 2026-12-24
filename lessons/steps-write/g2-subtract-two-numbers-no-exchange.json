@@ -78,7 +78,9 @@
    "Step 2: 361 − 140 = 221.",
    "221 books are left."
   ],
-  "answer": "486 − 125 = 361, 361 − 140 = 221. 221 books are left."
+  "answer": "486 − 125 = 361, 361 − 140 = 221. 221 books are left.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[125, "125", "r", "x"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486", "under": [[1, 2, "361"]]}]}, {"k": "eq", "rows": ["486 − 125 = 361"]}], [{"k": "bar", "rows": [{"parts": [[125, "125", "r", "x"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486", "under": [[1, 2, "361"]]}]}, {"k": "eq", "rows": ["361 − 140 = ?"]}], [{"k": "bar", "rows": [{"parts": [[125, "125", "r", "x"], [140, "140", "b"], [221, "221", "g"]], "top": "486", "under": [[1, 2, "361"]]}]}, {"k": "eq", "rows": ["361 − 140 = 221"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books are left.", "k", 26]}, {"k": "story", "nums": ["486", "125", "140"], "q": "Find how many books are left."}, {"k": "bar", "rows": [{"parts": [[125, "125", "r"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486"}]}, {"k": "col", "op": "−", "rows": ["486", "125"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[125, "125", "r"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486"}]}, {"k": "eq", "rows": ["486 − 125 = ?"]}], [{"k": "bar", "rows": [{"parts": [[125, "125", "r", "x"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ − 140 = ?"]}], [{"k": "bar", "rows": [{"parts": [[125, "125", "r"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486"}]}, {"k": "eq", "rows": ["486 − 125 = ?", "_ − 140 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 678 − 345 = .",
@@ -230,6 +232,247 @@
    "386 − 154 = 232.",
    "The rope is 232 cm."
   ],
-  "answer": "386 − 154 = 232 cm."
+  "answer": "386 − 154 = 232 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[154, "154 cm", "b"], [232, "", "y", "d"]], "top": "386 cm"}]}, {"k": "col", "op": "−", "rows": ["386", "154"], "ans": "??2", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["386", "154"], "ans": "?32", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["386", "154"], "ans": "?32", "heads": true, "hi": [2]}, {"k": "bar", "rows": [{"parts": [[154, "154 cm", "b"], [232, "232 cm", "y"]], "top": "386 cm"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[154, "154 cm", "b"], [232, "?", "y", "d"]], "top": "386 cm"}]}, {"k": "col", "op": "−", "rows": ["386", "154"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["386 cm − 154 cm = ? cm"]}],
+  "makePics": [{"k": "gk", "p": [["b10", 3, 8, 6, {"lab": "386"}]]}, {"k": "gk", "p": [["b10", 3, 8, 6, {"x": [1, 5, 4]}]]}, {"k": "gk", "p": [["b10", 2, 3, 2, {"lab": "?"}]]}]
+ },
+ "pre-0": {
+  "goal": "We find: the tens in 769.",
+  "steps": [
+   "Write 769 in a place value chart.",
+   "Read each column: 7 hundreds, 6 tens, 9 ones.",
+   "So 769 has 6 tens."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the tens column.",
+   "769 has 6 tens."
+  ],
+  "answer": "769 has 6 tens."
+ },
+ "exit-1": {
+  "goal": "We find: why there is no exchange, and 579 − 236.",
+  "steps": [
+   "Ones: 9 is more than 6. 9 − 6 = 3.",
+   "Tens: 7 is more than 3. 7 − 3 = 4.",
+   "Hundreds: 5 is more than 2. 5 − 2 = 3.",
+   "So there is no exchange, and 579 − 236 = 343."
+  ],
+  "why": "Each top digit is bigger than the digit under it.",
+  "say": [
+   "Every top digit is big enough.",
+   "No exchange.",
+   "579 − 236 = 343."
+  ],
+  "answer": "Each top digit is bigger than the digit under it. 579 − 236 = 343."
+ },
+ "youdo-3": {
+  "goal": "We decide: is 849 − 36 = 813?",
+  "steps": [
+   "Ones: 9 − 6 = 3.",
+   "Tens: 4 − 3 = 1.",
+   "Hundreds: 8 stay.",
+   "849 − 36 = 813. It matches.",
+   "So circle True."
+  ],
+  "why": "36 has only tens and ones, and the 8 hundreds stay.",
+  "say": [
+   "9 − 6 = 3.",
+   "4 − 3 = 1.",
+   "8 hundreds stay. 813. True."
+  ],
+  "answer": "True. 849 − 36 = 813."
+ },
+ "youdo-4": {
+  "goal": "We find: all that need no exchange.",
+  "steps": [
+   "685 − 432: 5 and 2, 8 and 3, 6 and 4. All big enough.",
+   "571 − 238: 1 is less than 8. It needs an exchange.",
+   "394 − 160: 4 and 0, 9 and 6, 3 and 1. All big enough.",
+   "462 − 147: 2 is less than 7. It needs an exchange.",
+   "So circle 685 − 432 and 394 − 160."
+  ],
+  "why": "There is no exchange when every top digit is big enough.",
+  "say": [
+   "Check the ones.",
+   "Check the tens.",
+   "Big enough? No exchange."
+  ],
+  "answer": "685 − 432 and 394 − 160 need no exchange.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["685 − 432", "now"], "571 − 238", ["394 − 160", "now"], "462 − 147"], {"per": 2}]]}]
+ },
+ "wedo-1": {
+  "goal": "We decide: is Maha right that 476 − 52 is 956?",
+  "steps": [
+   "Maha put 52 under the hundreds and tens, and added.",
+   "52 is 5 tens and 2 ones. Line it up again.",
+   "Ones: 6 − 2 = 4.",
+   "Tens: 7 − 5 = 2.",
+   "Hundreds: the 4 stays.",
+   "So Maha is not right. Circle No. 476 − 52 = 424."
+  ],
+  "why": "When we take away, the answer is less than the top number.",
+  "say": [
+   "52 is 5 tens and 2 ones.",
+   "Line up the ones first.",
+   "476 − 52 = 424."
+  ],
+  "answer": "No. 52 goes under the tens and ones. 476 − 52 = 424.",
+  "pic": {
+   "fp": "u96l5k",
+   "make": [
+    ["Build 476: 4 hundreds, 7 tens, 6 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 6}]}],
+    ["52 is 5 tens and 2 ones. Take the 2 ones. How many ones are left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 6}], "gone": {"O": 2}}],
+    ["4 ones are left. Now take 5 tens, not 5 hundreds. How many tens are left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 4}], "gone": {"T": 5}}],
+    ["2 tens are left. The hundreds stay. Is it Maha's 956?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 2, "O": 4}]}]
+   ],
+   "see": [
+    ["Read Maha's work. Maha takes 52 from 476 and writes 956.", {"k": "own"}],
+    ["We take away. Is 956 more than 476 or less than 476?", {"k": "own", "marks": [["path", "M42,143 h158 v50 h-158 Z", "o"], ["path", "M42,35 h158 v50 h-158 Z", "r"]]}],
+    ["It is more. Look at the 5 in Maha's 52. Which column is it in?", {"k": "own", "marks": [["ring", 47, 94, 40, 40]]}],
+    ["It is in the hundreds. But 52 is 5 tens and 2 ones.", [{"k": "own", "marks": [["ring", 47, 94, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 0, 5, 2, {"lab": "52"}]]}]],
+    ["Write 52 again: 5 under the tens, 2 under the ones. Ones: 6 − 2 = ?", [{"k": "own", "h": 170}, {"k": "col", "op": "−", "rows": ["476", "52"], "ans": "__?", "heads": true, "hi": [0]}]],
+    ["6 − 2 = 4. Maha wrote 6 ones.", [{"k": "own", "marks": [["ring", 155, 148, 40, 40]], "h": 170}, {"k": "col", "op": "−", "rows": ["476", "52"], "ans": "__4", "heads": true, "hi": [0]}]],
+    ["So is Maha right? Circle Yes or No. Then finish the subtraction.", [{"k": "own", "marks": [["path", "M224,84 h66 v40 h-66 Z", "n"], ["t", 257, 104, "Yes", "n", 24], ["path", "M302,84 h66 v40 h-66 Z", "n"], ["t", 335, 104, "No", "n", 24]], "crop": [0, -4, 380, 207], "h": 170}, {"k": "col", "op": "−", "rows": ["476", "52"], "ans": "??4", "heads": true}]]
+   ]
+  },
+  "fill": ["2", "4"]
+ },
+ "wedo-2": {
+  "goal": "We find: the 2 missing digits.",
+  "steps": [
+   "Hundreds: 7 − 4 = 3. This is right.",
+   "Ones: 8 − 3 = 5. The bottom ones digit is 3.",
+   "Tens: 5 − 3 = 2. The top tens digit is 5.",
+   "So the digits are 5 and 3: 758 − 433 = 325."
+  ],
+  "why": "Work on one column at a time. Add back to find a top digit.",
+  "say": [
+   "8 − 3 = 5.",
+   "5 − 3 = 2.",
+   "The digits are 5 and 3."
+  ],
+  "answer": "The missing digits are 5 and 3: 758 − 433 = 325.",
+  "pic": {
+   "fp": "39wv4m",
+   "make": [
+    ["Look at the ones. Put down 8 counters. 5 must be left.", [{"k": "own", "marks": [["ring", 155, 40, 40, 40], ["ring", 155, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}]],
+    ["Take counters until 5 are left. How many did you take?", [{"k": "own", "marks": [["ring", 155, 94, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11, "lab": "8 − ? = 5"}]]}]],
+    ["Now the tens. 2 rods are left. Put back the 3 that were taken. How many tens?", [{"k": "own", "marks": [["ring", 101, 94, 40, 40], ["ring", 101, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "left"}], ["b10", 0, 3, 0, {"lab": "put back"}]]]}]]
+   ],
+   "see": [
+    ["Look at the chart. 2 digits are missing.", {"k": "own", "marks": [["ring", 101, 40, 40, 40], ["ring", 155, 94, 40, 40]], "crop": [0, -4, 380, 207]}],
+    ["Ones: 8 take away something leaves 5. Think: 8 is 5 and what?", {"k": "own", "marks": [["path", "M150,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "8 − ? = 5", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["Tens: something take away 3 leaves 2. Think: 2 and 3 more.", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "? − 3 = 2", "n", 34], ["t", 292, 114, "2 + 3 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["Hundreds: 7 take away 4. Is the 3 in the answer right?", {"k": "own", "marks": [["path", "M42,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "7 − 4 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["7 − 4 = 3. Yes, the hundreds are right.", {"k": "own", "marks": [["path", "M42,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "7 − 4 = 3", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["So write the 2 missing digits. Add to check.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 175, 114, "?", "r", 26]], "h": 180}, {"k": "eq", "rows": ["325 + 43? = 7?8"]}]]
+   ]
+  },
+  "fill": ["5", "3", "3", "5"]
+ },
+ "youdo-0": {
+  "goal": "We find: 764 − 231.",
+  "steps": [
+   "Ones: 4 − 1 = 3.",
+   "Tens: 6 − 3 = 3.",
+   "Hundreds: 7 − 2 = 5.",
+   "So 764 − 231 = 533."
+  ],
+  "why": "There are enough ones and enough tens. No exchange.",
+  "say": [
+   "4 − 1 = 3.",
+   "6 − 3 = 3.",
+   "7 − 2 = 5.",
+   "The answer is 533."
+  ],
+  "answer": "764 − 231 = 533.",
+  "pic": {
+   "fp": "1yclsc6",
+   "make": [
+    ["Build 764: 7 hundreds, 6 tens, 4 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 6, "O": 4}]}],
+    ["Take 231. First take 1 one. How many ones are left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 6, "O": 4}], "gone": {"O": 1}}],
+    ["3 ones are left. Take 3 tens. How many tens are left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 6, "O": 3}], "gone": {"T": 3}}],
+    ["3 tens are left. Now take 2 hundreds. What number will be left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 3, "O": 3}]}]
+   ],
+   "see": [
+    ["Look at the chart. We take 231 from 764. Start with the ones.", {"k": "own", "marks": [["path", "M150,34 h50 v189 h-50 Z", "o"]], "crop": [0, -4, 380, 237]}],
+    ["Ones: 4 − 1 = ?", {"k": "own", "marks": [["path", "M150,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "?", "r", 26], ["t", 292, 93, "4 − 1 = ?", "n", 34]], "crop": [0, -4, 380, 237]}],
+    ["4 − 1 = 3. Write 3 in the ones. Tens: 6 − 3 = ?", {"k": "own", "marks": [["path", "M96,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "3", "b", 30], ["t", 121, 198, "?", "r", 26], ["t", 292, 93, "6 − 3 = ?", "n", 34]], "crop": [0, -4, 380, 237]}],
+    ["6 − 3 = 3. Write 3 in the tens.", {"k": "own", "marks": [["path", "M96,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "3", "b", 30], ["t", 121, 198, "3", "b", 30], ["t", 292, 93, "6 − 3 = 3", "n", 34]], "crop": [0, -4, 380, 237]}],
+    ["So take 2 hundreds from 7 hundreds. Write the answer.", {"k": "own", "marks": [["path", "M42,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "3", "b", 30], ["t", 121, 198, "3", "b", 30], ["t", 67, 198, "?", "r", 26], ["t", 292, 93, "7 − 2 = ?", "n", 34]], "crop": [0, -4, 380, 237]}]
+   ]
+  },
+  "fill": ["5", "5"],
+  "mid": {"3": ["5", null]}
+ },
+ "youdo-2": {
+  "goal": "We find: 975 − 605.",
+  "steps": [
+   "Ones: 5 − 5 = 0. Write 0.",
+   "Tens: 7 − 0 = 7.",
+   "Hundreds: 9 − 6 = 3.",
+   "So 975 − 605 = 370."
+  ],
+  "why": "Take away 0 and the digit stays the same. We write 0 to keep the ones place.",
+  "say": [
+   "5 − 5 = 0.",
+   "7 − 0 = 7.",
+   "9 − 6 = 3.",
+   "The answer is 370."
+  ],
+  "answer": "975 − 605 = 370.",
+  "pic": {
+   "fp": "1yclsc6",
+   "make": [
+    ["Build 975: 9 hundreds, 7 tens, 5 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 9, "T": 7, "O": 5}]}],
+    ["Take 605. First take 5 ones. How many ones are left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 9, "T": 7, "O": 5}], "gone": {"O": 5}}],
+    ["0 ones are left. 605 has 0 tens. How many tens do you take?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 9, "T": 7}]}],
+    ["Take no tens. 7 tens stay. Now take 6 hundreds. What number will be left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 9, "T": 7}]}]
+   ],
+   "see": [
+    ["Look at the chart. We take 605 from 975. Start with the ones.", {"k": "own", "marks": [["path", "M150,34 h50 v189 h-50 Z", "o"]], "crop": [0, -4, 380, 237]}],
+    ["Ones: 5 − 5 = ?", {"k": "own", "marks": [["path", "M150,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "?", "r", 26], ["t", 292, 93, "5 − 5 = ?", "n", 34]], "crop": [0, -4, 380, 237]}],
+    ["5 − 5 = 0. Write 0 in the ones. Tens: 7 − 0 = ?", {"k": "own", "marks": [["path", "M96,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "0", "b", 30], ["t", 121, 198, "?", "r", 26], ["t", 292, 93, "7 − 0 = ?", "n", 34]], "crop": [0, -4, 380, 237]}],
+    ["7 − 0 = 7. No tens to take. The 7 stays.", {"k": "own", "marks": [["path", "M96,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "0", "b", 30], ["t", 121, 198, "7", "b", 30], ["t", 292, 93, "7 − 0 = 7", "n", 34]], "crop": [0, -4, 380, 237]}],
+    ["So take 6 hundreds from 9 hundreds. Write the answer.", {"k": "own", "marks": [["path", "M42,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "0", "b", 30], ["t", 121, 198, "7", "b", 30], ["t", 67, 198, "?", "r", 26], ["t", 292, 93, "9 − 6 = ?", "n", 34]], "crop": [0, -4, 380, 237]}]
+   ]
+  },
+  "fill": ["3", "3"],
+  "mid": {"3": ["3", null]}
+ },
+ "youdo-6": {
+  "goal": "We find: the 2 missing digits, and check with addition.",
+  "steps": [
+   "Hundreds: 8 − 3 = 5. This is right.",
+   "Ones: 7 − 4 = 3. The bottom ones digit is 4.",
+   "Tens: 6 − 2 = 4. The top tens digit is 6.",
+   "So the digits are 6 and 4: 867 − 324 = 543. Check: 543 + 324 = 867."
+  ],
+  "why": "Adding undoes taking away, and we get the top number again.",
+  "say": [
+   "7 − 4 = 3.",
+   "6 − 2 = 4.",
+   "543 + 324 = 867."
+  ],
+  "answer": "The missing digits are 6 and 4. 867 − 324 = 543 and 543 + 324 = 867.",
+  "pic": {
+   "fp": "axk8at",
+   "make": [
+    ["Look at the ones. Put down 7 counters. 3 must be left.", [{"k": "own", "marks": [["ring", 155, 40, 40, 40], ["ring", 155, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}]],
+    ["Take counters until 3 are left. How many did you take?", [{"k": "own", "marks": [["ring", 155, 94, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11, "lab": "7 − ? = 3"}]]}]],
+    ["Now the tens. 4 rods are left. Put back the 2 that were taken. How many tens?", [{"k": "own", "marks": [["ring", 101, 94, 40, 40], ["ring", 101, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "left"}], ["b10", 0, 2, 0, {"lab": "put back"}]]]}]]
+   ],
+   "see": [
+    ["Look at the chart. 2 digits are missing.", {"k": "own", "marks": [["ring", 101, 40, 40, 40], ["ring", 155, 94, 40, 40]], "crop": [0, -4, 380, 207]}],
+    ["Hundreds: 8 take away 3. Is the 5 in the answer right?", {"k": "own", "marks": [["path", "M42,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "8 − 3 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["8 − 3 = 5. Yes. Now the ones: 7 take away something leaves 3.", {"k": "own", "marks": [["path", "M150,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "8 − 3 = 5", "n", 34], ["t", 292, 114, "7 − ? = 3", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["Tens: something take away 2 leaves 4. Think: 4 and 2 more.", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "? − 2 = 4", "n", 34], ["t", 292, 114, "4 + 2 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["Write the 2 missing digits. Now check: add the answer and the bottom number.", {"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 175, 114, "?", "r", 26], ["path", "M42,142 h158 v52 h-158 Z", "o"], ["path", "M42,88 h158 v52 h-158 Z", "r"]], "crop": [0, -4, 380, 207]}],
+    ["So fill in the addition. It must give the top number.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 175, 114, "?", "r", 26]], "h": 180}, {"k": "eq", "rows": ["543 + 32? = 8?7"]}]]
+   ]
+  },
+  "fill": ["6", "4", "4", "6"]
  }
 }

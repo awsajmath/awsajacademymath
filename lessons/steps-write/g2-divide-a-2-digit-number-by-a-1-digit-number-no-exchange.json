@@ -186,7 +186,8 @@
    "64 ÷ 2 = 32."
   ],
   "answer": "64 ÷ 2 = 32.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["ring", 51.0, 78.0, 64, 64], ["ring", 171.0, 78.0, 64, 64]]}, [{"k": "own", "marks": [["t", 83, 196, "?", "b", 30]]}, {"k": "gk", "p": [["trk", ["2 tens", "4 tens", "6 tens"], {"per": 8}]]}], [{"k": "own", "marks": [["t", 83, 196, "30", "b", 30], ["t", 203, 196, "?", "b", 30]]}, {"k": "gk", "p": [["trk", ["2", "4"], {"per": 8}]]}], {"k": "own", "marks": [["t", 83, 196, "30", "b", 30], ["t", 203, 196, "2", "b", 30], ["t", 33, 261, "30", "b", 30], ["t", 125, 261, "2", "b", 30], ["t", 235, 261, "32", "b", 30]]}]
  },
  "youdo-2": {
   "goal": "We find: 86 ÷ 2 = ?",
@@ -314,5 +315,69 @@
    "Three of them are 11."
   ],
   "answer": "a) 22 ÷ 2, b) 55 ÷ 5 and d) 88 ÷ 8 are 11."
+ },
+ "warm-2": {
+  "goal": "We find: 40 + ? = 100",
+  "steps": [
+   "40 is 4 tens. 100 is 10 tens.",
+   "4 + 6 = 10. We need 6 tens.",
+   "So 40 + 60 = 100."
+  ],
+  "why": "40 and 60 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 60.",
+   "40 + 60 = 100."
+  ],
+  "answer": "40 + 60 = 100."
+ },
+ "exit-1": {
+  "goal": "We decide: do we divide the tens or the ones first?",
+  "steps": [
+   "When we share tens, a ten may be left.",
+   "We exchange that ten for 10 ones.",
+   "Then we share all the ones together, 1 time.",
+   "So circle a) the tens."
+  ],
+  "why": "A ten that is left goes to the ones. Tens first means we share the ones only 1 time.",
+  "say": [
+   "Share the tens first.",
+   "Then share the ones."
+  ],
+  "answer": "We divide the tens first.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 1, 2, {"lab": "to share"}], {"gap": 60}], ["t", "52 ÷ 2", "k", 24]]}, 2, 3, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "2"]], {"hl": 0}], ["eq", "1st: tens       2nd: ones", 28], ["opt", ["a) the tens", "b) the ones"], {}]]}]
+ },
+ "wedo-3": {
+  "goal": "We find: the fact that helps with 60 ÷ 3.",
+  "steps": [
+   "60 is 6 tens.",
+   "60 ÷ 3 means share 6 tens into 3 groups.",
+   "6 ÷ 3 = 2, and 6 tens ÷ 3 = 2 tens.",
+   "So circle b). 60 ÷ 3 = 20."
+  ],
+  "why": "6 ÷ 3 = 2 tells us 6 tens ÷ 3 = 2 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "6 ÷ 3 = 2.",
+   "6 tens ÷ 3 = 2 tens."
+  ],
+  "answer": "b) 6 ÷ 3 = 2. It gives 60 ÷ 3 = 20.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], {"gap": 40}], ["eq", "6 tens ÷ 3 = 2 tens", 30]]}, {"k": "gk", "p": [["opt", ["a) 6 + 3 = 9", "b) 6 ÷ 3 = 2", "c) 60 − 3 = 57"], {"z": 24, "w": 640}], ["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], {"gap": 40}], ["eq", "60 ÷ 3 = {b:20}", 34]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: <, > or = for 88 ÷ 4 and 66 ÷ 3.",
+  "steps": [
+   "8 tens ÷ 4 = 2 tens. 8 ones ÷ 4 = 2 ones. 88 ÷ 4 = 22.",
+   "6 tens ÷ 3 = 2 tens. 6 ones ÷ 3 = 2 ones. 66 ÷ 3 = 22.",
+   "Compare 22 and 22: the same.",
+   "So 88 ÷ 4 = 66 ÷ 3."
+  ],
+  "why": "Both answers are 22.",
+  "say": [
+   "88 ÷ 4 is 22.",
+   "66 ÷ 3 is 22.",
+   "They are equal."
+  ],
+  "answer": "88 ÷ 4 = 66 ÷ 3. Both are 22.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["88 ÷ 4", [[22, "22", "r"], [22, "22", "r"], [22, "22", "r"], [22, "22", "r"]]], ["66 ÷ 3", [[22, "22", "b"], [22, "22", "b"], [22, "22", "b"]]]]], ["eq", "{r:88 ÷ 4} = {b:66 ÷ 3}", 40]]}]
  }
 }

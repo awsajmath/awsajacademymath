@@ -1,0 +1,228 @@
+{
+ "id": "G4_Compare_and_order_numbers_to_100000",
+ "module": "g4_compare_and_order_numbers_to_100000",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Khalid says: “8,612 is greater than 27,430 because 8 is greater than 2.” Circle True or False. Explain.\", work=TF + fr(\"because\") + lines(1),\n a=\"False. 27,430 has 5 digits, 8,612 has 4. 27,430 is greater.\",\n notes=\"Line them up: 27,430 has 2 ten thousands, 8,612 has 0. Compare columns, not first digits.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;27430&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid.</p><h4>Teaching point</h4><p>Line them up: 8,612 has 0 ten thousands; 27,430 has 2. Khalid compared the first digits, not the columns.</p><h4>How to do it</h4><ol><li>Line up the ones.</li><li>TTh: 0 and 2.</li><li>Circle False.</li><li>Explain.</li></ol><h4>Teacher words</h4><p>“Is Khalid right? Line up the ones. How many digits?”</p><h4>ELL access</h4><p>Students say: “I line up / the *ones*. / More digits means greater. | 27,430 is [greater]. / Khalid is [not right]. / I circle [False].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: count the digits: 4 and 5. Then line them up in a chart.</p><h4>Watch for</h4><p>Agreeing with Khalid. Response: “How many digits in each number?”</p><h4>If stuck</h4><p>Reteach the prerequisite: line up the ones. Write both numbers in a chart, one under the other, ones under ones.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;8,612&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;27,430&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5000, &quot;to&quot;: 30000, &quot;step&quot;: 5000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 8,612 with place value counters in a chart.</li><li>Build 27,430 in the row below. Line up the ones.</li><li>Start at the left. Move right while the counters match.</li><li>The first column with more counters is the greater number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;8,612&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a number line from 5,000 to 30,000.</li><li>Mark 8,612 and 27,430.</li><li>The one further right is greater.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5000, &quot;to&quot;: 30000, &quot;step&quot;: 5000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“The first column that is different decides.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;27430&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5000, &quot;to&quot;: 30000, &quot;step&quot;: 5000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 27430, &quot;split&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Khalid right that 8,612 is greater than 27,430?",
+    "steps": [
+     "Line up the ones, not the first digits.",
+     "Ten thousands: 0 and 2.",
+     "8,612 has 4 digits. 27,430 has 5 digits.",
+     "So circle False. 27,430 is greater."
+    ],
+    "why": "Khalid compared the first digits, not the columns. 27,430 has more digits.",
+    "say": [
+     "Line up the ones.",
+     "27,430 has 5 digits.",
+     "It is False."
+    ],
+    "answer": "False. 27,430 has 5 digits and 8,612 has 4, so 27,430 is greater.",
+    "pic": {
+     "make": [
+      [
+       "Build 8,612 with counters.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "Th": 8,
+          "H": 6,
+          "T": 1,
+          "O": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Build 27,430 under it. Put ones under ones.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "Th": 8,
+          "H": 6,
+          "T": 1,
+          "O": 2
+         },
+         {
+          "TTh": 2,
+          "Th": 7,
+          "H": 4,
+          "T": 3,
+          "O": 0
+         }
+        ]
+       }
+      ],
+      [
+       "Look at the ten thousands. 1 ten thousand counter is worth more than 8 thousands. Which row has them?",
+       {
+        "+": 1,
+        "hl": [
+         "TTh"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Khalid lined up the first digits, 8 and 2. That is the mistake: these columns do not match.",
+       {
+        "k": "tab",
+        "rows": [
+         [
+          "8",
+          "6",
+          "1",
+          "2",
+          ""
+         ],
+         [
+          "2",
+          "7",
+          "4",
+          "3",
+          "0"
+         ]
+        ],
+        "ring": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Line up the ones. Now the 8 is in the thousands.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "8,612",
+         "27,430"
+        ],
+        "ring": [
+         [
+          0,
+          "Th"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at the greatest place. 27,430 has 2 ten thousands. 8,612 has none.",
+       {
+        "+": 1,
+        "ring": [],
+        "hl": [
+         "TTh"
+        ]
+       }
+      ],
+      [
+       "Check on a number line. Which number is further right?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40000,
+        "step": 5000,
+        "lab": 10000,
+        "pts": [
+         [
+          8612,
+          "8,612"
+         ],
+         [
+          27430,
+          "27,430",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Write how many digits each number has.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 40000,
+         "step": 5000,
+         "lab": 10000,
+         "pts": [
+          [
+           8612,
+           "8,612"
+          ],
+          [
+           27430,
+           "27,430",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "uivpgg"
+    }
+   },
+   "g3": {
+    "say": "Line up the ones and count the digits.",
+    "ask": "Is 8,612 greater than 27,430?",
+    "right": "False. 27,430 has 5 digits, 8,612 has 4. 27,430 is greater.",
+    "mistake": "Agrees with Khalid: compares 8 and 2."
+   },
+   "materials": "33 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-4",
+   "k": 1,
+   "item": "dict(wide=True, prompt=\"Which is greater? Circle it.\", svg=nl(60000, 70000, 10, labels=\"ends\", arrows=(68400, 61950), arrow_labels=(\"A\", \"B\")),\n work=mc([\"A: 68,400\", \"B: 61,950\"]), a=\"a) A: 68,400\", notes=\"On a number line, the number further right is greater.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we use a number line.</p><h4>Teaching point</h4><p>Numbers get greater to the right. A is further right: 68,400.</p><h4>How to do it</h4><ol><li>Find A and B.</li><li>Which is further right?</li><li>Circle a).</li></ol><h4>Teacher words</h4><p>“Which way do numbers get greater?”</p><h4>ELL access</h4><p>Students say: “Numbers get greater / to the *right*. | A is further right. / [68,400] is greater. / I circle [a].”</p><h4>Tier 2-3 access</h4><p>Point: student points to A and B. Ask, which is further right?</p><h4>Watch for</h4><p>Circling B. Response: “Which way do numbers get greater?”</p><h4>If stuck</h4><p>Reteach the prerequisite: on a number line, numbers get greater to the right. Walk along a floor line.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a floor number line 60,000 to 70,000 in 1,000s.</li><li>Stand on about 61,950 and about 68,400.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Visual</h5><ol><li>Draw the line. Mark A and B.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Further right on the line is greater.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 68400}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 68400, &quot;split&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: the greater number, 68,400 or 61,950.",
+    "steps": [
+     "Line up the digits. Start at the left.",
+     "The ten thousands are the same.",
+     "Compare the thousands: 8 and 1.",
+     "8 is greater than 1.",
+     "So 68,400 is greater. Circle A: 68,400."
+    ],
+    "why": "The first different column decides: 8 thousands is more than 1 thousand.",
+    "say": [
+     "Start at the left.",
+     "First different column: the thousands.",
+     "68,400 is greater."
+    ],
+    "answer": "68,400 is the greater number."
+   },
+   "g3": {
+    "say": "Numbers get greater to the right on the number line.",
+    "ask": "Which number is greater?",
+    "right": "a) A: 68,400",
+    "mistake": "Circles B: reads the number line the wrong way."
+   },
+   "materials": "1 floor number line for the class"
+  }
+ ]
+}

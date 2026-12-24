@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Adds 10 to both parts (14 + 16 = 20):</b> “Add 10 to one part only: 4 + 6 = 10, so 14 + 6 = 20.”</li><li><b>Writes only 1 or 2 facts:</b> “3 numbers, 4 facts. Which is missing?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and a part-whole mat on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: part-whole model, 2 add facts, 2 subtract facts. Leave the number cards and the bar model family until one family is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>9 + 8 = 17, 8 + 9 = 17, 17 − 9 = 8, 17 − 8 = 9. Shows: builds all 4 facts.</li><li>13 + 2 = 15 and 15 − 2 = 13. Shows: finds a missing part in a family.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>9 + 8 = 17, 8 + 9 = 17, 17 − 9 = 8, 17 − 8 = 9. Shows: builds all 4 facts.</li></ul>
 <h4>Show call</h4><p>Show a family with “5 − 12 = 7” in it. “What mistake is here?” (The whole, 12, comes first: 12 − 5 = 7.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is ___. The parts are ___ and ___.” “part + part = whole.” “whole − part = part.”</p><h4>Support</h4><p>Two ten frames, red and yellow counters, a part-whole mat.</p>""",
@@ -355,7 +355,7 @@ L["warm4_guides"] = [
         tools=[{"k": "compare", "a": 47, "b": 74}],
         support=dict(concrete=["Build 47: 4 rods, 7 cubes. Build 74: 7 rods, 4 cubes.", "Line up the rods: 7 rods is longer."], visual=["Mark 47 and 74 on a 0 to 100 line.", "The one further right is greater."],
                      say="“More tens means a greater number.”", tools=[{"k": "compare", "a": 47, "b": 74}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [47, 74]}])),
-    _gd(intro="In this box we count the sides of a triangle.", steps=["Put a finger on one side.", "Go round: 1, 2, 3.", "Write 3."], point="A side is a straight edge; a triangle has 3.",
+    _gd(intro="In this box we count the sides of a triangle.", steps=["Put a finger on one side.", "Go around: 1, 2, 3.", "Write 3."], point="A side is a straight edge; a triangle has 3.",
         ell="Frame: “A triangle has 3 sides.”", tier2="Trace each side of a triangle tile.", watch="Counting a side twice. Response: “Stop at your start.”",
         tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}],
         support=dict(concrete=["Hold a triangle tile.", "Run a finger along each side: 1, 2, 3."], visual=["Tick each side of the drawing.", "Count the ticks."],

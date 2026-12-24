@@ -20,7 +20,7 @@
   {"n": 18, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "lighter", "mistake": "Guesses without looking at the picture."}},
   {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the apple · 2: the crayon · 3: 7 · 4: lighter", "mistake": "Circles heavier for 2: thinks 3 cubes is more than 6."}},
   {"n": 20, "say": "Show me what you learned today.", "ask": "Is the ball heavier or lighter?", "look_for": {"right": "lighter", "mistake": "Circles heavier: thinks 4 cubes is more than 8."}},
-  {"n": 21, "say": "Let's draw cubes for the ball.", "ask": "How many cubes can the ball have?", "look_for": {"right": "5 or more cubes (more than 4)", "mistake": "Draws 4 or fewer: forgets heavier means more cubes."}},
+  {"n": 21, "say": "Let's draw cubes for the melon.", "ask": "How many cubes can the melon have?", "look_for": {"right": "6 or more cubes (more than 5)", "mistake": "Draws 5 or fewer: forgets heavier means more cubes."}},
   {"n": 22, "say": "Let's find how much heavier.", "ask": "How much heavier is the melon?", "look_for": {"right": "5", "mistake": "Says 9: adds 7 + 2, not takes away."}},
   {"n": 23, "say": "Khawla thinks bigger is heavier.", "ask": "Is Khawla right?", "look_for": {"right": "False. The balloon is 1 cube; the ball is 4 cubes.", "mistake": "Circles True: thinks bigger means heavier."}},
   {"n": 24, "say": "Let's draw cubes for the pear.", "ask": "How many cubes can the pear have?", "look_for": {"right": "1 to 5 cubes (fewer than 6)", "mistake": "Draws 6 or more: forgets lighter means fewer cubes."}},

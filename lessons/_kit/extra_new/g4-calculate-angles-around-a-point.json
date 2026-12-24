@@ -1,0 +1,509 @@
+{
+ "id": "G4_Calculate_angles_around_a_point",
+ "module": "g4_calculate_angles_around_a_point",
+ "more": true,
+ "h": [
+  0.31,
+  0.33,
+  0.36
+ ],
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"Find angle d.\", svg=around([125, 235], [125, \"d\"]), work=fr(\"d = {B}°\"), a=\"235\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 360, &quot;parts&quot;: [125, &quot;?&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find 1 missing angle around a point.</p><h4>Teaching point</h4><p>The 2 angles make a full turn, 360°. 360 − 125 = 235, so d = 235°.</p><h4>How to do it</h4><ol><li>A full turn is 360°.</li><li>360 − 125 = 235.</li><li>d = 235°.</li></ol><h4>ELL access</h4><p>Students say: “All the angles / make a *full turn*. | 360° − 125° = [235]°. / Angle d is [235]°.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 360 − 125 is written. Student takes away.</p><h4>Watch for</h4><p>Writing 55 (180 − 125). Response: “Is it a straight line or a full turn?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 360, &quot;parts&quot;: [125, &quot;?&quot;], &quot;unit&quot;: &quot;\\u00b0&quot;, &quot;answer&quot;: 235}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give a paper circle and a protractor.</li><li>Mark 125° from the center. Color it.</li><li>Cut out the part that is left: this is angle d.</li></ol><h5>Visual</h5><ol><li>Draw a bar for 360. Mark 125. The rest is d.</li></ol><h5>Teacher words</h5><p>“All the way around is 360°. Take away the part we know.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 125}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 360, &quot;parts&quot;: [125, &quot;?&quot;], &quot;unit&quot;: &quot;\\u00b0&quot;, &quot;answer&quot;: 235}, {&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 125}]\"></div>",
+   "steps": {
+    "goal": "We find: angle d.",
+    "steps": [
+     "All the angles make a full turn, 360°.",
+     "Take away the angle we know: 360 − 125.",
+     "So 360 − 125 = 235. d = 235°."
+    ],
+    "why": "The 2 angles fill the full turn. Take away the part we know.",
+    "say": [
+     "A full turn is 360 degrees.",
+     "Take away 125.",
+     "Angle d is 235 degrees."
+    ],
+    "answer": "d = 235°.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take a paper circle. It is a full turn: 360°.",
+       {
+        "k": "angle",
+        "parts": [
+         [
+          360,
+          "360°",
+          "w"
+         ]
+        ],
+        "turn": 360
+       }
+      ],
+      [
+       "Mark 125°. Color it.",
+       {
+        "k": "angle",
+        "parts": [
+         [
+          125,
+          "125°",
+          "o"
+         ],
+         [
+          235,
+          "d",
+          "w"
+         ]
+        ],
+        "turn": 360
+       }
+      ],
+      [
+       "Cut out the white part. It is angle d. How big is it?",
+       {
+        "k": "angle",
+        "parts": [
+         [
+          125,
+          "125°",
+          "o"
+         ],
+         [
+          235,
+          "d",
+          "w"
+         ]
+        ],
+        "turn": 360
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the picture. 125° and d make a full turn.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Draw a bar for the full turn, 360°. Mark 125°. The rest is d.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            125,
+            "125°",
+            "o"
+           ],
+           [
+            235,
+            "d",
+            "w"
+           ]
+          ],
+          "top": "360°"
+         }
+        ]
+       }
+      ],
+      [
+       "So take 125 away from 360. Write angle d.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             125,
+             "125°",
+             "o"
+            ],
+            [
+             235,
+             "d",
+             "w"
+            ]
+           ],
+           "top": "360°"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "360 − 125 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": []
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            125,
+            "125°",
+            "o"
+           ],
+           [
+            235,
+            "d",
+            "w"
+           ]
+          ],
+          "top": "360°"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "360 − 125 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            125,
+            "125°",
+            "o"
+           ],
+           [
+            235,
+            "d",
+            "w"
+           ]
+          ],
+          "top": "360°"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "360 − 125 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find angle d.",
+    "ask": "How many degrees are in a full turn?",
+    "right": "235",
+    "mistake": "Writes 55: uses 180°, a straight line."
+   },
+   "materials": "1 paper circle, 1 protractor"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"Find angle m.\", svg=around([85, 110, 165], [85, 110, \"m\"]), work=fr(\"m = {B}°\"), a=\"165 (85 + 110 = 195; 360 − 195 = 165)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 360, &quot;parts&quot;: [85, 110, &quot;?&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we know 2 of the 3 angles.</p><h4>Teaching point</h4><p>Add the angles we know: 85 + 110 = 195. Then 360 − 195 = 165, so m = 165°.</p><h4>How to do it</h4><ol><li>85 + 110 = 195.</li><li>360 − 195 = 165.</li><li>m = 165°.</li></ol><h4>ELL access</h4><p>Students say: “First I *add* / the angles I know. | 85° + 110° = [195]°. / 360° − [195]° = [165]°.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 85 + 110 = 195 is written. Student takes it away from 360.</p><h4>Watch for</h4><p>Writing 250 (360 − 110). Response: “Which other angle do we know? Take it away too.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 360, &quot;parts&quot;: [85, 110, &quot;?&quot;], &quot;unit&quot;: &quot;\\u00b0&quot;, &quot;answer&quot;: 165}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give a paper circle and a protractor.</li><li>Mark 85° and 110° side by side. Color them.</li><li>Cut out the part that is left: this is angle m.</li></ol><h5>Visual</h5><ol><li>Draw a bar for 360. Mark 85 and 110. The rest is m.</li></ol><h5>Teacher words</h5><p>“Add the angles you know. Then take the total from 360°.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 110}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 360, &quot;parts&quot;: [85, 110, &quot;?&quot;], &quot;unit&quot;: &quot;\\u00b0&quot;, &quot;answer&quot;: 165}, {&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 110}]\"></div>",
+   "steps": {
+    "goal": "We find: angle m.",
+    "steps": [
+     "All the angles make a full turn, 360°.",
+     "Add the angles we know: 85 + 110 = 195.",
+     "Take 195 away from 360.",
+     "So 360 − 195 = 165. m = 165°."
+    ],
+    "why": "The 3 angles fill the full turn. The part that is left is m.",
+    "say": [
+     "Add the angles we know.",
+     "85 + 110 = 195.",
+     "Angle m is 165 degrees."
+    ],
+    "answer": "m = 165°.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take a paper circle. Mark 85°. Color it.",
+       {
+        "k": "angle",
+        "parts": [
+         [
+          85,
+          "85°",
+          "o"
+         ],
+         [
+          275,
+          "",
+          "w"
+         ]
+        ],
+        "turn": 360
+       }
+      ],
+      [
+       "Mark 110° next to it. Color it.",
+       {
+        "k": "angle",
+        "parts": [
+         [
+          85,
+          "85°",
+          "o"
+         ],
+         [
+          110,
+          "110°",
+          "g"
+         ],
+         [
+          165,
+          "m",
+          "w"
+         ]
+        ],
+        "turn": 360
+       }
+      ],
+      [
+       "The white part is angle m. Take away the 2 colored parts to find it.",
+       {
+        "k": "angle",
+        "parts": [
+         [
+          85,
+          "85°",
+          "o"
+         ],
+         [
+          110,
+          "110°",
+          "g"
+         ],
+         [
+          165,
+          "m",
+          "w"
+         ]
+        ],
+        "turn": 360
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the picture. 85°, 110° and m make a full turn.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Draw a bar for 360°. Mark 85° and 110°.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            85,
+            "85°",
+            "o"
+           ],
+           [
+            110,
+            "110°",
+            "g"
+           ],
+           [
+            165,
+            "m",
+            "w"
+           ]
+          ],
+          "top": "360°"
+         }
+        ]
+       }
+      ],
+      [
+       "Join the parts we know. 85 + 110 = 195.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             195,
+             "195°",
+             "o"
+            ],
+            [
+             165,
+             "m",
+             "w"
+            ]
+           ],
+           "top": "360°"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "85 + 110 = 195"
+         ]
+        }
+       ]
+      ],
+      [
+       "So take 195 away from 360. Write angle m.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             195,
+             "195°",
+             "o"
+            ],
+            [
+             165,
+             "m",
+             "w"
+            ]
+           ],
+           "top": "360°"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "360 − 195 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           85,
+           "85°",
+           "o"
+          ],
+          [
+           110,
+           "110°",
+           "g"
+          ],
+          [
+           165,
+           "m",
+           "w"
+          ]
+         ],
+         "top": "360°"
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            195,
+            "195°",
+            "o"
+           ],
+           [
+            165,
+            "m",
+            "w"
+           ]
+          ],
+          "top": "360°"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "360 − 195 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            195,
+            "195°",
+            "o"
+           ],
+           [
+            165,
+            "m",
+            "w"
+           ]
+          ],
+          "top": "360°"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "360 − 195 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "2 angles are known. Find angle m.",
+    "ask": "What do we do with 85 and 110 first?",
+    "right": "165 (85 + 110 = 195; 360 − 195 = 165)",
+    "mistake": "Writes 250: takes away only 1 known angle."
+   },
+   "materials": "1 paper circle, 1 protractor"
+  }
+ ]
+}

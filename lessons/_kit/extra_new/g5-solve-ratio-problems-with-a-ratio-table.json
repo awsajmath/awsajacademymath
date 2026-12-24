@@ -1,0 +1,847 @@
+{
+ "id": "G5_Solve_ratio_problems_with_a_ratio_table",
+ "module": "g5_solve_ratio_problems_with_a_ratio_table",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "P(R(4, 3, (\"cups of oats\", \"cups of milk\"), 15, row=1, unit=\"cups of oats\"), upto=0)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 4, &quot;total&quot;: 20, &quot;item&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4}]\"></div><h4>Introduce</h4><p>We solve a ratio problem with a ratio table: 4 to 3.</p><h4>Teaching point</h4><p>For every 4 cups of oats, there are 3 cups of milk. 3 × 5 = 15, so the other row is × 5 too: 4 × 5 = 20.</p><h4>How to do it</h4><ol><li>Write the ratio in the first column: 4 cups of oats, 3 cups of milk.</li><li>Write 15 cups of milk in the next column.</li><li>3 × 5 = 15. The arrow is × 5.</li><li>Do the same to the other row: 4 × 5 = 20.</li><li>So 20 cups of oats.</li></ol><h4>ELL access</h4><p>Students say: “For every 4 cups of oats, / there are 3 cups of milk. / *Same × both rows*. | 3 × [5] = 15. / 4 × [5] = [20].”</p><h4>Tier 2-3 access</h4><p>Give the first step: the × is written (3 × 5 = 15). Student does the same to the other row.</p><h4>Watch for</h4><p>Adding instead of multiplying (4 + 12 = 16). Response: “What did we do to 3? Times 5. Do the same to 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 4, &quot;total&quot;: 20, &quot;item&quot;: &quot;counters&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make one group: 4 blue cubes and 3 orange cubes.</li><li>Make more of the same group until one color shows 15: 5 groups.</li><li>Count the other color: 20.</li></ol><h5>Visual</h5><ol><li>Draw 5 groups of 4 and 3 squares.</li><li>Write the table: one column per group, or jump with × straight away.</li><li>Count by 4s: 5 times.</li></ol><h5>Teacher words</h5><p>“Do the same to both rows.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 4, &quot;total&quot;: 20, &quot;item&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 4}]\"></div>",
+   "steps": {
+    "goal": "We find: the cups of oats for 15 cups of milk.",
+    "steps": [
+     "The first column of the table: 4 cups of oats go with 3 cups of milk.",
+     "15 cups of milk in the next column: 3 × 5 = 15. The arrow is × 5.",
+     "Do the same to the other row: × 5.",
+     "So there are 4 × 5 = 20 cups of oats."
+    ],
+    "why": "Each group keeps the same ratio. Both rows change in the same way.",
+    "say": [
+     "For every 4 oats, 3 milk.",
+     "3 to 15 is × 5.",
+     "20 cups of oats."
+    ],
+    "answer": "20 cups of oats",
+    "ask": "For every 4 cups of oats, there are 3 cups of milk. How many cups of oats go with 15 cups of milk? // [20] cups of oats",
+    "pic": {
+     "fp": "qx4mgn",
+     "first": true,
+     "make": [
+      [
+       "Take 4 blue cubes for the oats and 3 orange cubes for the milk. This is 1 group.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "grid",
+            1,
+            7,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "o"
+              ],
+              [
+               0,
+               5,
+               "o"
+              ],
+              [
+               0,
+               6,
+               "o"
+              ]
+             ]
+            }
+           ]
+          ],
+          {
+           "gap": 26
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Make more groups. Stop when there are 15 orange cubes. How many groups are there?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "grid",
+            1,
+            7,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "o"
+              ],
+              [
+               0,
+               5,
+               "o"
+              ],
+              [
+               0,
+               6,
+               "o"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            7,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "o"
+              ],
+              [
+               0,
+               5,
+               "o"
+              ],
+              [
+               0,
+               6,
+               "o"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            7,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "o"
+              ],
+              [
+               0,
+               5,
+               "o"
+              ],
+              [
+               0,
+               6,
+               "o"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            7,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "o"
+              ],
+              [
+               0,
+               5,
+               "o"
+              ],
+              [
+               0,
+               6,
+               "o"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "grid",
+            1,
+            7,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "b"
+              ],
+              [
+               0,
+               1,
+               "b"
+              ],
+              [
+               0,
+               2,
+               "b"
+              ],
+              [
+               0,
+               3,
+               "b"
+              ],
+              [
+               0,
+               4,
+               "o"
+              ],
+              [
+               0,
+               5,
+               "o"
+              ],
+              [
+               0,
+               6,
+               "o"
+              ]
+             ]
+            }
+           ]
+          ],
+          {
+           "gap": 26
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the blue cubes. How many cups of oats are there?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "col",
+            [
+             "grid",
+             1,
+             7,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "b"
+               ],
+               [
+                0,
+                1,
+                "b"
+               ],
+               [
+                0,
+                2,
+                "b"
+               ],
+               [
+                0,
+                3,
+                "b"
+               ],
+               [
+                0,
+                4,
+                "o"
+               ],
+               [
+                0,
+                5,
+                "o"
+               ],
+               [
+                0,
+                6,
+                "o"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "grid",
+             1,
+             7,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "b"
+               ],
+               [
+                0,
+                1,
+                "b"
+               ],
+               [
+                0,
+                2,
+                "b"
+               ],
+               [
+                0,
+                3,
+                "b"
+               ],
+               [
+                0,
+                4,
+                "o"
+               ],
+               [
+                0,
+                5,
+                "o"
+               ],
+               [
+                0,
+                6,
+                "o"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "grid",
+             1,
+             7,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "b"
+               ],
+               [
+                0,
+                1,
+                "b"
+               ],
+               [
+                0,
+                2,
+                "b"
+               ],
+               [
+                0,
+                3,
+                "b"
+               ],
+               [
+                0,
+                4,
+                "o"
+               ],
+               [
+                0,
+                5,
+                "o"
+               ],
+               [
+                0,
+                6,
+                "o"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "grid",
+             1,
+             7,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "b"
+               ],
+               [
+                0,
+                1,
+                "b"
+               ],
+               [
+                0,
+                2,
+                "b"
+               ],
+               [
+                0,
+                3,
+                "b"
+               ],
+               [
+                0,
+                4,
+                "o"
+               ],
+               [
+                0,
+                5,
+                "o"
+               ],
+               [
+                0,
+                6,
+                "o"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "grid",
+             1,
+             7,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "b"
+               ],
+               [
+                0,
+                1,
+                "b"
+               ],
+               [
+                0,
+                2,
+                "b"
+               ],
+               [
+                0,
+                3,
+                "b"
+               ],
+               [
+                0,
+                4,
+                "o"
+               ],
+               [
+                0,
+                5,
+                "o"
+               ],
+               [
+                0,
+                6,
+                "o"
+               ]
+              ]
+             }
+            ]
+           ],
+           {
+            "gap": 26
+           }
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? cups of oats"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the first column: 4 cups of oats go with 3 cups of milk.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          528,
+          86,
+          122,
+          160
+         ]
+        ]
+       }
+      ],
+      [
+       "Find the row for milk. It goes from 3 to 15. What do we multiply by?",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 × ? = 15"
+         ]
+        }
+       ]
+      ],
+      [
+       "3 × 5 = 15, so the milk is × 5. Do the same to the oats.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          656,
+          8,
+          58,
+          36,
+          "w"
+         ],
+         [
+          "t",
+          684,
+          28,
+          "5",
+          "b",
+          32
+         ],
+         [
+          "fill",
+          656,
+          274,
+          58,
+          43,
+          "w"
+         ],
+         [
+          "t",
+          684,
+          298,
+          "5",
+          "b",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "So multiply the 4 cups of oats by 5. Write the number.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          656,
+          8,
+          58,
+          36,
+          "w"
+         ],
+         [
+          "t",
+          684,
+          28,
+          "5",
+          "b",
+          32
+         ],
+         [
+          "fill",
+          656,
+          274,
+          58,
+          43,
+          "w"
+         ],
+         [
+          "t",
+          684,
+          298,
+          "5",
+          "b",
+          32
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         528,
+         86,
+         122,
+         160
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         656,
+         274,
+         58,
+         43,
+         "w"
+        ],
+        [
+         "t",
+         684,
+         298,
+         "5",
+         "b",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         656,
+         8,
+         58,
+         36,
+         "w"
+        ],
+        [
+         "t",
+         684,
+         28,
+         "5",
+         "b",
+         32
+        ],
+        [
+         "fill",
+         656,
+         274,
+         58,
+         43,
+         "w"
+        ],
+        [
+         "t",
+         684,
+         298,
+         "5",
+         "b",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         656,
+         8,
+         58,
+         36,
+         "w"
+        ],
+        [
+         "t",
+         684,
+         28,
+         "5",
+         "b",
+         32
+        ],
+        [
+         "fill",
+         656,
+         274,
+         58,
+         43,
+         "w"
+        ],
+        [
+         "t",
+         684,
+         298,
+         "5",
+         "b",
+         32
+        ],
+        [
+         "fill",
+         708,
+         92,
+         38,
+         66,
+         "w"
+        ],
+        [
+         "t",
+         725,
+         125,
+         "20",
+         "b",
+         44
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Use the ratio table on your own.",
+    "ask": "What did we do to 3 to get 15?",
+    "right": "20 cups of oats (× 5)",
+    "mistake": "Adds 12 to 4: writes 16."
+   },
+   "materials": "35 linking cubes"
+  }
+ ]
+}

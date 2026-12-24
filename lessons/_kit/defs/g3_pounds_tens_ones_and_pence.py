@@ -1,4 +1,4 @@
-"""Grade 3 · Pounds, tens, ones and pence (site title "Riyals, tens, ones and dirhams"; the WRM step is "Write money
+"""Grade 3 · Riyals, tens, ones and dirhams (site title "Riyals, tens, ones and dirhams"; the WRM step is "Write money
 using decimals").
 Sources: WRM Y4 Summer Block 2 (Money) Step 1 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). Money is Qatari, not UK or US (Tim, 24 Nov): plain QR notes and plain
@@ -165,7 +165,7 @@ L = dict(
     id="G3_Pounds_tens_ones_and_pence", warm_h=30, check_h=46,
     tools=["coins", "pvchart", "column", "numberline"],
     grade="Grade 3",
-    title="Pounds, tens, ones and pence (US: dollars & cents)",
+    title="Riyals, tens, ones and dirhams",
     ican="I can write an amount of money in riyals and dirhams.",
     ccss="2.MD.C.8",
     wrm="WRM Year 4 · Summer Block 2 · Step 1",
@@ -360,7 +360,7 @@ done(L, warm=[
       "Writing 3/5 (shaded over white). Response: “Count ALL the parts for the bottom.”", [FB(8, 3)],
       S(["Fold a strip into 8 parts. Shade 3.", "3 out of 8 parts."], ["Draw the bar. Write 1 to 8 in the parts.", "Circle the shaded ones: 3."], "“3 out of 8 equal parts is 3 eighths.”", [FB(8, 3)])),
     W("In this box we find the perimeter of a square with sides of 6 cm.", ["A square has 4 equal sides.", "6 + 6 + 6 + 6.", "24 cm."],
-      "Perimeter is all the way round. A square has 4 equal sides.", "Frame: “The perimeter is ___ cm.”", "Make a square with 4 straws of 6 cm.",
+      "Perimeter is all the way around. A square has 4 equal sides.", "Frame: “The perimeter is ___ cm.”", "Make a square with 4 straws of 6 cm.",
       "Writing 6 or 36. Response: “How many sides? Add them all.”", [SH("square"), GRID(6, 6)],
       S(["Make a square with 4 straws of 6 cm.", "Lay them end to end: 24 cm."], ["Draw the square. Write 6 on every side.", "4 × 6 = 24."], "“4 equal sides.”", [GRID(6, 6)])),
     W("In this box we round 4,362 to the nearest 100.", ["4,362 is between 4,300 and 4,400.", "The tens digit is 6: 5 or more rounds up.", "4,400."],

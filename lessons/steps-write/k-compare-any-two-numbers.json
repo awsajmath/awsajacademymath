@@ -314,7 +314,8 @@
    "1 ten is less than 4 tens.",
    "It is False."
   ],
-  "answer": "False. 1 ten is less than 4 tens, so 19 < 41."
+  "answer": "False. 1 ten is less than 4 tens, so 19 < 41.",
+  "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "4 tens"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "4 tens"}], {"gap": 60}], ["eq", "1 ten < 4 tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 9, {"a": [0, 0, 0], "lab": "19"}], ["b10", 0, 4, 1, {"a": [0, 0, 0], "lab": "41"}], {"gap": 60}], ["eq", "19 {b:<} 41", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-0": {
   "goal": "We find: <, > or = for each pair.",
@@ -331,7 +332,8 @@
    "Then write the sign."
   ],
   "answer": "9 tens > 2 tens and 70 < 80.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "gk", "p": [["row", ["col", ["b10", 0, 9, 0], ["t", "9 tens", "k", 24]], ["col", ["b10", 0, 2, 0], ["t", "2 tens", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 7, 0], ["t", "70", "k", 24]], ["col", ["b10", 0, 8, 0], ["t", "80", "k", 24]], {"gap": 70}]]}], {"k": "gk", "p": [["row", ["col", ["b10", 0, 9, 0], ["t", "9 tens", "k", 24]], ["col", ["b10", 0, 2, 0], ["t", "2 tens", "k", 24]], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 7, 0], ["t", "70: 7 tens", "k", 24]], ["col", ["b10", 0, 8, 0], ["t", "80: 8 tens", "k", 24]], {"gap": 70}]]}, {"k": "eq", "rows": ["9 tens > 2 tens", "70 < 80"], "size": 48}]
  },
  "youdo-6": {
   "goal": "We find: a number greater than 50 made with the cards 2 and 6.",
@@ -347,12 +349,28 @@
    "6 tens is more than 5 tens.",
    "62 is greater than 50."
   ],
-  "answer": "62 is greater than 50."
+  "answer": "62 is greater than 50.",
+  "pic": {
+   "fp": "1h9vr0r",
+   "make": [
+    ["Take the number cards 2 and 6.", {"k": "own"}],
+    ["Put 2 first. Build 26 with rods.", {"k": "gk", "p": [["b10", 0, 2, 6, {"lab": "26"}]]}],
+    ["Turn it around. Put 6 first. Build 62.", {"k": "gk", "p": [["row", ["b10", 0, 2, 6, {"lab": "26"}], ["b10", 0, 6, 2, {"lab": "62"}]]]}],
+    ["Build 50. Which number has more rods than 50?", {"k": "gk", "p": [["row", ["b10", 0, 2, 6, {"lab": "26"}], ["b10", 0, 6, 2, {"lab": "62"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]
+   ],
+   "see": [
+    ["Look at the cards 2 and 6. Write the 2 numbers you can make.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["26", "62"]}]],
+    ["Find 50 on the number line.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "50", "g"]]}]],
+    ["Put a dot on 26. Is it past 50?", [{"k": "cards", "items": ["26", "62"], "now": [0]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "50", "g"], [26, "26", "r"]]}]],
+    ["Put a dot on 62. Is it past 50?", [{"k": "cards", "items": ["26", "62"], "now": [1]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "50", "g"], [26, "26", "r"], [62, "62", "b"]]}]],
+    ["So write the number greater than 50.", [{"k": "cards", "items": ["26", "62"]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "50", "g"], [26, "26", "r"], [62, "62", "b"]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: a number greater than 48 and less than 61.",
   "steps": [
-   "Find 48 and 61 on a hundred square.",
+   "Find 48 and 61 on a number line.",
    "The numbers after 48 and before 61 fit.",
    "So any number from 49 to 60 works, for example 55."
   ],
@@ -362,6 +380,37 @@
    "Stop before 61.",
    "Pick a number between."
   ],
-  "answer": "Any number from 49 to 60 works, for example 48 < 55 < 61."
+  "answer": "Any number from 49 to 60 works, for example 48 < 55 < 61.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 45, 65, 1, {"j": [], "m": {"48": "r", "55": "b", "61": "r"}, "l": 5}], ["eq", "48 < {b:55} < 61", 38]]}]
+ },
+ "pre-2": {
+  "goal": "We decide: which is more, 8 or 3?",
+  "steps": [
+   "Count up: 3, 4, 5, 6, 7, 8.",
+   "8 comes after 3.",
+   "So 8 > 3."
+  ],
+  "why": "8 is greater than 3.",
+  "say": [
+   "Which number is more?",
+   "8 is greater than 3."
+  ],
+  "answer": "8 > 3."
+ },
+ "youdo-8": {
+  "goal": "We decide: which one is true?",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 2 and 7.",
+   "2 is less than 7.",
+   "So 29 < 73 is true. Circle it."
+  ],
+  "why": "The first different column decides: 2 tens is less than 7 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "29 is less than 73."
+  ],
+  "answer": "29 < 73 is true."
  }
 }

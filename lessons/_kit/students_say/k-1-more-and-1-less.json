@@ -1,7 +1,7 @@
 {
  "slug": "k-1-more-and-1-less",
  "scripts": {
-  "f13783312c": "5 in a row, / then I *count on*. | 5, 6, 7, 8. / There are [8].",
+  "f13783312c": "5 in a row, / then I *count on*. | 5, 6, 7, [8]. / There are [8].",
   "cc4267f419": "A *circle* is round. / It has no corners. | The circle is / [in the middle].",
   "dfcdc5f8d3": "A number that comes *after* / is bigger. | [17] is bigger / than 12.",
   "10cd4f2193": "The parts *make* / the whole. | 5 and 3 / make [8].",
@@ -29,6 +29,7 @@
   "99801b938a": "*1 less* is before. / *1 more* is after. | 1 less than 15 is [14]. / 1 more is [16].",
   "0afee5d809": "*1 less* is / 1 step left. | 1 less than 20 / is [19].",
   "119ac59ae6": "10 and 7 is 17. / *1 more* is the next number. | 1 more than 17 / is [18].",
-  "5e42dc3fed": "The numbers are / *2 apart*. | 1 less than [12] / is 1 more / than [10]."
+  "5e42dc3fed": "The numbers are / *2 apart*. | 1 less than [12] / is 1 more / than [10].",
+  "3038588e89": "12 is *1 more* / than Sara's number. / So I go back 1. | Sara's number / is [11]."
  }
 }

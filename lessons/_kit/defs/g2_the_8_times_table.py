@@ -41,7 +41,7 @@ L = dict(
         dict(wide=True, prompt="Count in 8s. Complete the track.", svg=ctrack([0, 8, 16, 24, None, None, None, None, None]), a="32, 40, 48, 56, 64",
              notes="Add 8 each time. Check with double the 4s: 4 × 4 = 16, so 4 × 8 = 32."),
         dict(prompt="Write 2 × and 2 ÷ facts.", svg=array(3, 8, r=12, gap=9), work=frs("3 × 8 = {B}", "8 × 3 = {B}", "24 ÷ 8 = {B}", "24 ÷ 3 = {B}"),
-             a="24. 24. 3. 8.", notes="3 rows of 8 is 24. Turn it round: 8 × 3. Divide: 24 ÷ 8 = 3 rows, 24 ÷ 3 = 8 in each row."),
+             a="24. 24. 3. 8.", notes="3 rows of 8 is 24. Turn it around: 8 × 3. Divide: 24 ÷ 8 = 3 rows, 24 ÷ 3 = 8 in each row."),
         dict(prompt="Use a fact you know.", work=frs("5 × 8 = 40", "7 × 8 = {B}"), a="56", notes="7 × 8 is 2 more 8s than 5 × 8: 40 + 8 + 8 = 56."),
     ],
     wedo=[
@@ -124,7 +124,7 @@ attach(L, {
           ["Start at 0.", "Add 8 each time.", "Check: 4 × 8 = double 16 = 32."], "Chorus the 8s with a clap.", "Add a cube tower of 8 each time.",
           "24 + 8 = 31. Response: “Make 10: 24 + 6 = 30, then 2 more.”", say="“Count in 8s from 0.”", tools=[NL(8)]),
         N("In this problem we find a fact family.", "3 rows of 8 is 24, so 3 × 8, 8 × 3, 24 ÷ 8 and 24 ÷ 3 all use the same 3 numbers.",
-          ["Count the rows: 3.", "8 in each row: 24.", "Turn it round: 8 × 3.", "Divide: 24 ÷ 8 = 3, 24 ÷ 3 = 8."], "Frame: “3, 8 and 24 make a fact family.”",
+          ["Count the rows: 3.", "8 in each row: 24.", "Turn it around: 8 × 3.", "Divide: 24 ÷ 8 = 3, 24 ÷ 3 = 8."], "Frame: “3, 8 and 24 make a fact family.”",
           "Turn the array paper round.", "Writing 24 ÷ 8 = 8. Response: “How many rows of 8?”", say="“What division goes with it?”", tools=[AR(3)]),
         N("In this problem we use a fact we know.", "7 × 8 is 2 more 8s than 5 × 8: 40 + 16 = 56.", ["Start at 5 × 8 = 40.", "2 more 8s: 16.", "40 + 16 = 56."],
           "Frame: “I know 5 × 8 = 40, so 7 × 8 = 56.”", "5 towers, add 2 more.", "Adding 2, not 2 eights. Response: “2 more GROUPS of 8.”", tools=[AR(7)]),

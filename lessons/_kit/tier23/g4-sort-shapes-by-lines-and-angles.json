@@ -1,0 +1,31 @@
+{
+ "slug": "g4-sort-shapes-by-lines-and-angles",
+ "lines": {
+  "963525fe83": "Give the first step: 5 × 8 = 40 is written. Student adds 2 × 8.",
+  "da59405a68": "Prerequisite first: show a right angle. Ask, is this angle smaller or bigger?",
+  "45758bc21a": "Smaller: 1/2 = □/4 first. Then 3/4 = □/8.",
+  "0d93f51be6": "Smaller: 600 − 245 first. Then 6,000 − 2,450.",
+  "18d2eeeaf9": "Prerequisite first: show train tracks and a V. Ask, which lines never meet?",
+  "5f7c7716fe": "Choice of 2: right angle or not a right angle. Check 1 corner of a book first.",
+  "fc410cad70": "Prerequisite first: draw a plus sign. Its lines are perpendicular. Then compare this one with it.",
+  "d989b8452f": "Fewer: teach only parallel sides first. Teach perpendicular sides after 2 examples.",
+  "a6bc8265b0": "Fewer: do only the sides first. Then do only the right angles.",
+  "4525ee3218": "Fewer: compare only A and C first. Then check B and D.",
+  "0f46d58989": "Prerequisite first: show a right triangle that is not turned. Then turn it.",
+  "981396cd07": "Fewer: sort only A and D first. Then add C, B and E.",
+  "45b48c713b": "Fewer: check A and B first. Then check the turned one.",
+  "4626aca304": "Smaller: count the parallel pairs in a rectangle first. Then the hexagon.",
+  "657d76cca8": "Prerequisite first: ask, can lines that meet be parallel? Then look at the triangle.",
+  "47a24c8ebd": "Fewer: count only the right angles first. Then find the parallel pairs.",
+  "ec2b349ee2": "Fewer: check only A and B first. Then C and D.",
+  "4ebbb69f9f": "Give the first step: 2 pairs of parallel sides is written. Student checks the corners.",
+  "4bc899e53c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2d987c4f2d": "Fewer: choose between A and B first. Then check C.",
+  "8feeac57c1": "Fewer: choose between B and C first. Then check A.",
+  "e18ad5c67a": "Fewer: find the shapes with 1 pair of parallel sides first. Then check their corners.",
+  "82a723c319": "Fewer: check only A and B first. Then C and D.",
+  "8fa794f804": "Give the start: 1 side and 2 right angles are drawn. Student finishes the shape.",
+  "bc2d033449": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "aba95e927d": "Prerequisite first: ask, can lines that meet be parallel? Then look at the triangle."
+ }
+}

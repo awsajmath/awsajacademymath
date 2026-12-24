@@ -19,22 +19,24 @@
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "amount": "7 flats per student (77 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 7,
+   "class_total": 77,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count: 3 flats, 6 rods, 2 cubes: 362.",
+   "example": "Build 742: 7 flats, 4 rods, 2 cubes.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
-    "1 · ★",
-    "You Do (slide 25)"
+    "You Do (slide 15)",
+    "... 6 more"
    ]
   },
   {
@@ -47,8 +49,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 504: no rods. Add 9 rods.",
+   "example": "Add 9 rods.",
    "sources": [
+    "Check 5",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
@@ -56,8 +59,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 13)",
-    "... 13 more"
+    "... 15 more"
    ]
   },
   {
@@ -70,17 +72,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 45: 4 rods, 5 cubes.",
+   "example": "Build 687: 6 flats, 8 rods, 7 cubes.",
    "sources": [
     "Check 6",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
-    "... 12 more"
+    "... 10 more"
    ]
   },
   {
@@ -116,17 +118,16 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "40 cubes per student (440 for the class with the teacher set)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count out 40 cubes. Snap them into towers of 10.",
+   "example": "Put 3 cubes on each of 4 plates.",
    "sources": [
-    "Warm-up 4",
-    "Check 5"
+    "Warm-up 4"
    ]
   },
   {
@@ -184,7 +185,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a clock to 3:00. Move the long hand half way round.",
+   "example": "Set a clock to 3:00. Move the long hand half way around.",
    "sources": [
     "Warm-up 3"
    ]

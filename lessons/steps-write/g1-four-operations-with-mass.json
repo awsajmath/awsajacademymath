@@ -81,7 +81,7 @@
    "Draw a bar model. The parts are 40 g and 50 g.",
    "The whole is the total.",
    "Think in tens: 4 tens and 5 tens.",
-   "4 + 5 = 9. 9 tens is 90.",
+   "Add the tens: 4 + 5 = 9. That is 9 tens.",
    "So 40 g + 50 g = 90 g."
   ],
   "why": "Total means both together, so we add the parts.",
@@ -91,7 +91,8 @@
    "The total is 90 g."
   ],
   "answer": "40 g + 50 g = 90 g. The total mass is 90 g.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[40, "car 40 g", "r"], [50, "bus 50 g", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["", [[40, "car 40 g", "r"], [50, "bus 50 g", "b"]]]], {"top": "?"}]]}, [{"k": "gk", "p": [["bar", [["", [[40, "4 tens", "r"], [50, "5 tens", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["b10", 0, 5, 0], {"gap": 60}]]}], [{"k": "gk", "p": [["bar", [["", [[40, "4 tens", "r"], [50, "5 tens", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["eq", "4 tens + 5 tens = 9 tens", 36]]}], [{"k": "gk", "p": [["bar", [["", [[40, "car 40 g", "r"], [50, "bus 50 g", "b"]]]], {"top": "90 g"}]]}, {"k": "gk", "p": [["eq", "40 g + 50 g = {b:90 g}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the total mass of the bags.",
@@ -108,7 +109,8 @@
    "The total is 12 kg."
   ],
   "answer": "6 × 2 = 12. The total mass is 12 kg.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"]]}]}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]]}, {"k": "bar", "rows": [{"parts": [[2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"]], "top": "6 × 2"}]}, {"k": "bar", "rows": [{"parts": [[2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"]], "top": "12 kg"}]}]
  },
  "ido-0": {
   "goal": "We find: the total mass of the car and the eraser.",
@@ -116,7 +118,7 @@
    "Draw a bar model. The parts are 40 g and 20 g.",
    "The whole is the total.",
    "Think in tens: 4 tens and 2 tens.",
-   "4 + 2 = 6. 6 tens is 60.",
+   "Add the tens: 4 tens + 2 tens = 6 tens.",
    "So 40 g + 20 g = 60 g."
   ],
   "why": "Total means both together, so we add the parts.",
@@ -125,7 +127,10 @@
    "40 + 20 = 60.",
    "The total is 60 g."
   ],
-  "answer": "40 g + 20 g = 60 g. The total mass is 60 g."
+  "answer": "40 g + 20 g = 60 g. The total mass is 60 g.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[40, "40 g", "r"], [20, "20 g", "b"]]}]}, 0, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 2, 0], "lab": "4 tens and 2 tens"}]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 2, 0], "lab": "4 tens + 2 tens = 6 tens"}]]}, {"k": "bar", "rows": [{"parts": [[40, "40 g", "r"], [20, "20 g", "b"]], "top": "60 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[40, "40 g", "r"], [20, "20 g", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 2, 0], "lab": "4 tens and 2 tens"}]]}, {"k": "eq", "rows": ["40 g + 20 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 4, 1, {"k": "box", "t": "10 g"}], ["t", "40 g", "r", 28]], ["row", ["grp", 2, 1, {"k": "box", "t": "10 g"}], ["t", "20 g", "b", 28]]]}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "t": "40 g and 20 g together"}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "val": 60, "t": "?"}]
  },
  "ido-1": {
   "goal": "We find: how much heavier the car is than the eraser.",
@@ -149,8 +154,8 @@
   "goal": "We find: the next number and the total mass.",
   "steps": [
    "Draw a bar with 4 equal parts. Each part is 5 kg.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "Or find 4 × 5 = 20.",
+   "Count in 5s: 5, 10, 15. Then 5 more.",
+   "Or find 4 × 5.",
    "So the next number is 20, and the total is 20 kg."
   ],
   "why": "The bags are equal, so 4 groups of 5 kg make 4 × 5.",
@@ -160,7 +165,9 @@
    "5, 10, 15, 20.",
    "The total is 20 kg."
   ],
-  "answer": "5, 10, 15, 20. Total: 20 kg."
+  "answer": "5, 10, 15, 20. Total: 20 kg.",
+  "keep": [0, 1, {"k": "eq", "rows": ["4 × 5 = ?"]}, {"k": "open", "stops": ["0", "5", "10", "15", "20"], "jumps": [[0, 1, "5"], [1, 2, "5"], [2, 3, "5"], [3, 4, "5"], [0, 4, "20 kg", "b"]]}],
+  "seePics": [{"k": "bar", "rows": [{"n": [4, 5, "5 kg", "b"], "top": "?"}]}, {"k": "open", "stops": ["0", "5", "10", "15", "?"], "jumps": [[0, 1, "5"], [1, 2, "5"], [2, 3, "5"], [3, 4, "5"]]}, {"k": "eq", "rows": ["4 × 5 kg = ? kg"]}]
  },
  "wedo-0": {
   "goal": "We find: the total mass of the spoon and the cup.",
@@ -168,7 +175,7 @@
    "Draw a bar model. The parts are 30 g and 50 g.",
    "The whole is the total.",
    "Think in tens: 3 tens and 5 tens.",
-   "3 + 5 = 8. 8 tens is 80.",
+   "Add the tens: 3 tens + 5 tens = 8 tens.",
    "So 30 g + 50 g = 80 g."
   ],
   "why": "Total means both together, so we add the parts.",
@@ -177,15 +184,17 @@
    "30 + 50 = 80.",
    "The total is 80 g."
   ],
-  "answer": "30 g + 50 g = 80 g. The total mass is 80 g."
+  "answer": "30 g + 50 g = 80 g. The total mass is 80 g.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[30, "30 g", "r"], [50, "50 g", "b"]]}]}, 0, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0], "lab": "3 tens and 5 tens"}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0], "lab": "3 tens + 5 tens = 8 tens"}]]}, {"k": "bar", "rows": [{"parts": [[30, "30 g", "r"], [50, "50 g", "b"]], "top": "80 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[30, "30 g", "r"], [50, "50 g", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 5, 0], "lab": "3 tens and 5 tens"}]]}, {"k": "eq", "rows": ["30 g + 50 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 3, 1, {"k": "box", "t": "10 g"}], ["t", "30 g", "r", 28]], ["row", ["grp", 5, 1, {"k": "box", "t": "10 g"}], ["t", "50 g", "b", 28]]]}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "t": "30 g and 50 g together"}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "val": 80, "t": "?"}]
  },
  "wedo-1": {
   "goal": "We find: how much lighter the spoon is than the cup.",
   "steps": [
    "Draw 2 bars from the same start: 50 g and 30 g.",
    "The extra part of the longer bar is the difference.",
-   "Think in tens: 5 − 3 = 2.",
-   "2 tens is 20.",
+   "Think in tens: 5 tens − 3 tens = 2 tens.",
    "So 50 g − 30 g = 20 g."
   ],
   "why": "The difference is the extra part, so we take the smaller from the bigger.",
@@ -195,7 +204,10 @@
    "50 − 30 = 20.",
    "It is 20 g lighter."
   ],
-  "answer": "50 g − 30 g = 20 g. The spoon is 20 g lighter."
+  "answer": "50 g − 30 g = 20 g. The spoon is 20 g lighter.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "cup"}, {"parts": [[30, "30 g", "b"]], "lab": "spoon"}]}, 0, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 3, 0], "lab": "5 tens − 3 tens = 2 tens"}]]}, {"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "cup"}, {"parts": [[30, "30 g", "b"], [20, "20 g", "y"]], "lab": "spoon"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "cup"}, {"parts": [[30, "30 g", "b"], [20, "?", "y", "d"]], "lab": "spoon"}]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 3, 0], "lab": "5 tens − 3 tens"}]]}, {"k": "eq", "rows": ["50 g − 30 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 5, 1, {"k": "box", "t": "10 g"}], ["t", "50 g", "r", 28]], ["row", ["grp", 3, 1, {"k": "box", "t": "10 g"}], ["t", "30 g", "b", 28]]]}, {"k": "gk", "p": [["bal", "50 g", "30 g", -1]]}, {"k": "gk", "p": [["bal", "50 g", "30 g + ?", 0]]}]
  },
  "wedo-3": {
   "goal": "We find: how many grams of dates are left.",
@@ -214,7 +226,10 @@
    "64 − 23 = 41.",
    "41 g are left."
   ],
-  "answer": "64 g − 23 g = 41 g. 41 g of dates are left."
+  "answer": "64 g − 23 g = 41 g. 41 g of dates are left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[23, "23 g", "b"], [41, "", "y", "d"]], "top": "64 g"}]}, 0, {"k": "col", "op": "−", "rows": ["64", "23"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["64", "23"], "ans": "?1", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["64", "23"], "ans": "?1", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[23, "23 g", "b"], [41, "41 g", "y"]], "top": "64 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[23, "23 g", "b"], [41, "?", "y", "d"]], "top": "64 g"}]}, {"k": "col", "op": "−", "rows": ["64", "23"], "ans": "??", "heads": true}, {"k": "eq", "rows": ["64 g − 23 g = ? g"]}],
+  "makePics": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "eq", "rows": ["60 g + 4 g = 64 g"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "10 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "10 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}]}, {"k": "eq", "rows": ["take off 20 g + 3 g = 23 g"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "10 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "10 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}]}, {"k": "eq", "rows": ["left: ? g"]}]]
  },
  "youdo-0": {
   "goal": "We find: the total mass.",
@@ -222,7 +237,7 @@
    "Draw a bar model. The parts are 10 g and 70 g.",
    "The whole is the total.",
    "Think in tens: 1 ten and 7 tens.",
-   "1 + 7 = 8. 8 tens is 80.",
+   "Add the tens: 1 ten + 7 tens = 8 tens.",
    "So 10 g + 70 g = 80 g."
   ],
   "why": "Total means both together, so we add the parts.",
@@ -231,15 +246,17 @@
    "10 + 70 = 80.",
    "The total is 80 g."
   ],
-  "answer": "10 g + 70 g = 80 g. The total mass is 80 g."
+  "answer": "10 g + 70 g = 80 g. The total mass is 80 g.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[10, "10 g", "r"], [70, "70 g", "b"]]}]}, 0, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 7, 0], "lab": "1 ten and 7 tens"}]]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 7, 0], "lab": "1 ten + 7 tens = 8 tens"}]]}, {"k": "bar", "rows": [{"parts": [[10, "10 g", "r"], [70, "70 g", "b"]], "top": "80 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[10, "10 g", "r"], [70, "70 g", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 7, 0], "lab": "1 ten and 7 tens"}]]}, {"k": "eq", "rows": ["10 g + 70 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 1, 1, {"k": "box", "t": "10 g"}], ["t", "10 g", "r", 28]], ["row", ["grp", 7, 1, {"k": "box", "t": "10 g"}], ["t", "70 g", "b", 28]]]}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "t": "10 g and 70 g together"}, {"k": "dial", "max": 100, "step": 5, "lab": 10, "unit": "g", "val": 80, "t": "?"}]
  },
  "youdo-1": {
   "goal": "We find: how much heavier the car is than the spoon.",
   "steps": [
    "Draw 2 bars from the same start: 50 g and 20 g.",
    "The extra part of the longer bar is the difference.",
-   "Think in tens: 5 − 2 = 3.",
-   "3 tens is 30.",
+   "Think in tens: 5 tens − 2 tens = 3 tens.",
    "So 50 g − 20 g = 30 g."
   ],
   "why": "The difference is the extra part, so we take the smaller from the bigger.",
@@ -249,7 +266,10 @@
    "50 − 20 = 30.",
    "It is 30 g heavier."
   ],
-  "answer": "50 g − 20 g = 30 g. The car is 30 g heavier."
+  "answer": "50 g − 20 g = 30 g. The car is 30 g heavier.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "car"}, {"parts": [[20, "20 g", "b"]], "lab": "spoon"}]}, 0, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 2, 0], "lab": "5 tens − 2 tens = 3 tens"}]]}, {"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "car"}, {"parts": [[20, "20 g", "b"], [30, "30 g", "y"]], "lab": "spoon"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[50, "50 g", "r"]], "lab": "car"}, {"parts": [[20, "20 g", "b"], [30, "?", "y", "d"]], "lab": "spoon"}]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 2, 0], "lab": "5 tens − 2 tens"}]]}, {"k": "eq", "rows": ["50 g − 20 g = ? g"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["grp", 5, 1, {"k": "box", "t": "10 g"}], ["t", "50 g", "r", 28]], ["row", ["grp", 2, 1, {"k": "box", "t": "10 g"}], ["t", "20 g", "b", 28]]]}, {"k": "gk", "p": [["bal", "50 g", "20 g", -1]]}, {"k": "gk", "p": [["bal", "50 g", "20 g + ?", 0]]}]
  },
  "youdo-2": {
   "goal": "We find: the total mass of the bags.",
@@ -283,7 +303,10 @@
    "45 + 32 = 77.",
    "The total is 77 kg."
   ],
-  "answer": "45 kg + 32 kg = 77 kg. The total mass is 77 kg."
+  "answer": "45 kg + 32 kg = 77 kg. The total mass is 77 kg.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[45, "45 kg", "r"], [32, "32 kg", "b"]]}]}, 0, {"k": "col", "op": "+", "rows": ["45", "32"], "ans": "?7", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["45", "32"], "ans": "?7", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[45, "45 kg", "r"], [32, "32 kg", "b"]], "top": "77 kg"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[45, "45 kg", "r"], [32, "32 kg", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["45", "32"], "ans": "??", "heads": true}, {"k": "eq", "rows": ["45 kg + 32 kg = ? kg"]}],
+  "makePics": [{"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 3, 2, {"lab": "32"}]]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 2]}]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 2], "lab": "?"}]]}]
  },
  "pre-2": {
   "goal": "We find: 24 + 12 = .",
@@ -300,22 +323,185 @@
    "2 + 1 = 3 tens.",
    "24 + 12 = 36."
   ],
-  "answer": "24 + 12 = 36."
+  "answer": "24 + 12 = 36.",
+  "keep": [{"k": "col", "op": "+", "rows": ["24", "12"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["24", "12"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["24", "12"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["24", "12"], "ans": "36", "heads": true}]
  },
  "warm-1": {
-  "goal": "We find: how many in each group when we share 10 onto 2.",
+  "goal": "We find: how many in each group when we share 10 into 2.",
   "steps": [
-   "Deal 10 counters onto 2 plates, 1 at a time.",
-   "Each plate has 5.",
-   "Check: 5 + 5 = 10. The groups are equal.",
-   "So 10 shared into 2 equal groups is 5 in each."
+   "Deal 10 counters into 2 groups, 1 at a time.",
+   "Count the counters in 1 group.",
+   "So there are 5 in each group."
   ],
-  "why": "Dealing 1 at a time gives every group the same number.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "1 for each group.",
-   "Again until none are left.",
+   "Deal 1 at a time.",
+   "Count 1 group.",
    "5 in each group."
   ],
   "answer": "5 in each group."
+ },
+ "youdo-4": {
+  "goal": "We find: 12 + 5 = ?",
+  "steps": [
+   "The second bag is 5 kg more than 12 kg.",
+   "Start at 12. Count on 5.",
+   "So the second bag is 17 kg. Circle b."
+  ],
+  "why": "5 kg heavier means 5 kg more, and 12 + 5 = 17.",
+  "say": [
+   "Heavier means more.",
+   "Start at 12. Count on 5.",
+   "12 + 5 = 17."
+  ],
+  "answer": "The second bag is b) 17 kg.",
+  "keep": [-1, 2, 3, {"k": "gk", "p": [["nl", 10, 20, 1, {"j": [[12, 17, "+5"]], "m": {"12": "r", "17": "b"}, "l": [10, 20]}], ["opt", [["a) 7 kg", "dim"], ["b) 17 kg", "now"], ["c) 60 kg", "dim"]]]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: the oranges, then the total.",
+  "steps": [
+   "The oranges are 3 kg less than 8 kg.",
+   "Step 1: 8 − 3 = 5. The oranges are 5 kg.",
+   "Step 2: Put the 2 bags together: 8 + 5.",
+   "So the total is 13 kg."
+  ],
+  "why": "The oranges are 5 kg, and 8 + 5 = 13.",
+  "say": [
+   "Lighter means less.",
+   "8 − 3 = 5.",
+   "8 + 5 = 13."
+  ],
+  "answer": "The oranges are 5 kg. The total is 13 kg.",
+  "keep": [2, {"k": "gk", "p": [["bar", [["apples", [[8, "8 kg", "r"]]], ["oranges", [[5, "5 kg", "b"], [3, "3 less", "k"]]]], {}], ["eq", "8 − 3 = {b:5}", 32]]}, {"k": "gk", "p": [["bar", [["", [[8, "apples 8 kg", "r"], [5, "oranges 5 kg", "b"]]]], {"top": "?"}], ["eq", "8 + 5 = [?]", 32]]}, {"k": "gk", "p": [["bar", [["", [[8, "apples 8 kg", "r"], [5, "oranges 5 kg", "b"]]]], {"top": "13 kg"}], ["eq", "8 + 5 = {b:13} kg", 32]]}]
+ },
+ "youdo-7": {
+  "goal": "We decide: does 1 more 5 kg bag make it balance?",
+  "steps": [
+   "One side: 12 + 8 = 20 kg.",
+   "1 more bag makes 4 bags of 5 kg.",
+   "Count in 5s: 5, 10, 15, 20. That is 20 kg.",
+   "So both sides are 20 kg. Circle True."
+  ],
+  "why": "Both sides have the same mass, 20 kg, and the balance is level.",
+  "say": [
+   "12 + 8 = 20.",
+   "4 bags of 5 is 20.",
+   "Both sides are the same."
+  ],
+  "answer": "True. 12 kg + 8 kg = 20 kg and 4 bags of 5 kg = 20 kg.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[12, "12 kg", "b"], [8, "8 kg", "g"]]]], {"top": "20 kg"}]]}, {"k": "gk", "p": [["grp", 4, 1, {"t": "5 kg", "k": "box", "c": ["r", "r", "r", "b"], "lab": ["", "", "", "1 more"]}]]}, {"k": "gk", "p": [["nl", 0, 22, 1, {"j": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]], "m": {"20": "b"}, "l": 5}]]}, {"k": "gk", "p": [["bal", "4 bags: 20 kg", "12 + 8 = 20 kg", 0], ["opt", ["True", "False"], {}]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: the mass of 1 part of the cube.",
+  "steps": [
+   "The whole cube is 30 g.",
+   "It is cut into 5 equal parts. We share 30 into 5.",
+   "Try 5, 5 times: 5, 10, 15, 20, 25. Not enough.",
+   "So try 6: 6, 12, 18, 24, 30. 30 ÷ 5 = 6. Each part is 6 g."
+  ],
+  "why": "5 equal parts of 6 g make 30 g.",
+  "say": [
+   "30 g in 5 equal parts.",
+   "30 ÷ 5 = 6.",
+   "Each part is 6 g."
+  ],
+  "answer": "Each part is 6 g.",
+  "pic": {
+   "fp": "2r97xr",
+   "make": [
+    ["Take 30 counters. 1 counter is 1 g.", {"k": "gk", "p": [["cu", [[30, "r"]], {}]]}],
+    ["Take 5 plates. Put 1 counter on each. Do it again.", {"k": "grp", "n": 5, "each": 2, "left": 20}],
+    ["Go on until all 30 are shared. Count 1 plate.", {"k": "grp", "n": 5, "each": 4, "left": 10}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to 30 g.", {"k": "own", "marks": [["ring", 226, 14, 120, 54]]}],
+    ["The cube is cut into 5 equal parts. Count the parts.", {"k": "own", "marks": [["t", 62, 180, "1", "r", 26], ["t", 174, 180, "2", "r", 26], ["t", 286, 180, "3", "r", 26], ["t", 398, 180, "4", "r", 26], ["t", 510, 180, "5", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["Try 5 g in each part. Is it 30 g?", {"k": "own", "marks": [["t", 62, 121, "5", "b", 30], ["t", 174, 121, "5", "b", 30], ["t", 286, 121, "5", "b", 30], ["t", 398, 121, "5", "b", 30], ["t", 510, 121, "5", "b", 30], ["t", 62, 180, "5", "r", 26], ["t", 174, 180, "10", "r", 26], ["t", 286, 180, "15", "r", 26], ["t", 398, 180, "20", "r", 26], ["t", 510, 180, "25 g", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["25 g is not enough. Each part needs more than 5 g.", {"k": "own", "marks": [["t", 62, 121, "5", "b", 30], ["t", 174, 121, "5", "b", 30], ["t", 286, 121, "5", "b", 30], ["t", 398, 121, "5", "b", 30], ["t", 510, 121, "5", "b", 30], ["t", 62, 180, "5", "r", 26], ["t", 174, 180, "10", "r", 26], ["t", 286, 180, "15", "r", 26], ["t", 398, 180, "20", "r", 26], ["t", 510, 180, "25 g", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["So write the mass of 1 part.", [{"k": "own", "marks": [["t", 62, 121, "?", "b", 30]], "h": 170}, {"k": "eq", "rows": ["30 g ÷ 5 = ? g"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 226, 14, 120, 54]]},
+    {"k": "own", "marks": [["t", 62, 180, "1", "r", 26], ["t", 174, 180, "2", "r", 26], ["t", 286, 180, "3", "r", 26], ["t", 398, 180, "4", "r", 26], ["t", 510, 180, "5", "r", 26]], "crop": [0, 0, 572, 200]},
+    {"k": "own", "marks": [["t", 62, 121, "5", "b", 30], ["t", 174, 121, "5", "b", 30], ["t", 286, 121, "5", "b", 30], ["t", 398, 121, "5", "b", 30], ["t", 510, 121, "5", "b", 30], ["t", 62, 180, "5", "r", 26], ["t", 174, 180, "10", "r", 26], ["t", 286, 180, "15", "r", 26], ["t", 398, 180, "20", "r", 26], ["t", 510, 180, "25 g", "r", 26]], "crop": [0, 0, 572, 200]},
+    [{"k": "own", "marks": [["t", 62, 121, "6", "b", 30], ["t", 174, 121, "6", "b", 30], ["t", 286, 121, "6", "b", 30], ["t", 398, 121, "6", "b", 30], ["t", 510, 121, "6", "b", 30], ["t", 62, 180, "6", "r", 26], ["t", 174, 180, "12", "r", 26], ["t", 286, 180, "18", "r", 26], ["t", 398, 180, "24", "r", 26], ["t", 510, 180, "30 g", "r", 26]], "crop": [0, 0, 572, 200], "h": 200}, {"k": "gk", "p": [["eq", "30 g ÷ 5 = {b:6 g}", 36]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the mass of 1 part of the bar.",
+  "steps": [
+   "The whole bar is 40 g.",
+   "It is cut into 4 equal parts. We share 40 into 4.",
+   "Try 5, 4 times: 5, 10, 15, 20. Not enough.",
+   "So try 10: 10, 20, 30, 40. 40 ÷ 4 = 10. Each part is 10 g."
+  ],
+  "why": "4 equal parts of 10 g make 40 g.",
+  "say": [
+   "40 g in 4 equal parts.",
+   "40 ÷ 4 = 10.",
+   "Each part is 10 g."
+  ],
+  "answer": "Each part is 10 g.",
+  "pic": {
+   "fp": "i562fv",
+   "make": [
+    ["Take 40 counters. 1 counter is 1 g.", {"k": "gk", "p": [["cu", [[40, "r"]], {}]]}],
+    ["Take 4 plates. Put 1 counter on each. Do it again.", {"k": "grp", "n": 4, "each": 2, "left": 32}],
+    ["Go on until all 40 are shared. Count 1 plate.", {"k": "grp", "n": 4, "each": 7, "left": 12}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to 40 g.", {"k": "own", "marks": [["ring", 226, 14, 120, 54]]}],
+    ["The bar is cut into 4 equal parts. Count the parts.", {"k": "own", "marks": [["t", 76, 180, "1", "r", 26], ["t", 216, 180, "2", "r", 26], ["t", 356, 180, "3", "r", 26], ["t", 496, 180, "4", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["Try 5 g in each part. Is it 40 g?", {"k": "own", "marks": [["t", 76, 121, "5", "b", 30], ["t", 216, 121, "5", "b", 30], ["t", 356, 121, "5", "b", 30], ["t", 496, 121, "5", "b", 30], ["t", 76, 180, "5", "r", 26], ["t", 216, 180, "10", "r", 26], ["t", 356, 180, "15", "r", 26], ["t", 496, 180, "20 g", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["20 g is not enough. Each part needs more than 5 g.", {"k": "own", "marks": [["t", 76, 121, "5", "b", 30], ["t", 216, 121, "5", "b", 30], ["t", 356, 121, "5", "b", 30], ["t", 496, 121, "5", "b", 30], ["t", 76, 180, "5", "r", 26], ["t", 216, 180, "10", "r", 26], ["t", 356, 180, "15", "r", 26], ["t", 496, 180, "20 g", "r", 26]], "crop": [0, 0, 572, 200]}],
+    ["So write the mass of 1 part.", [{"k": "own", "marks": [["t", 76, 121, "?", "b", 30]], "h": 170}, {"k": "eq", "rows": ["40 g ÷ 4 = ? g"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 226, 14, 120, 54]]},
+    {"k": "own", "marks": [["t", 76, 180, "1", "r", 26], ["t", 216, 180, "2", "r", 26], ["t", 356, 180, "3", "r", 26], ["t", 496, 180, "4", "r", 26]], "crop": [0, 0, 572, 200]},
+    {"k": "own", "marks": [["t", 76, 121, "5", "b", 30], ["t", 216, 121, "5", "b", 30], ["t", 356, 121, "5", "b", 30], ["t", 496, 121, "5", "b", 30], ["t", 76, 180, "5", "r", 26], ["t", 216, 180, "10", "r", 26], ["t", 356, 180, "15", "r", 26], ["t", 496, 180, "20 g", "r", 26]], "crop": [0, 0, 572, 200]},
+    [{"k": "own", "marks": [["t", 76, 121, "10", "b", 30], ["t", 216, 121, "10", "b", 30], ["t", 356, 121, "10", "b", 30], ["t", 496, 121, "10", "b", 30], ["t", 76, 180, "10", "r", 26], ["t", 216, 180, "20", "r", 26], ["t", 356, 180, "30", "r", 26], ["t", 496, 180, "40 g", "r", 26]], "crop": [0, 0, 572, 200], "h": 200}, {"k": "gk", "p": [["eq", "40 g ÷ 4 = {b:10 g}", 36]]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the mass of 1 part of the cube.",
+  "steps": [
+   "The whole cube is 35 g.",
+   "It is cut into 5 equal parts. We share 35 into 5.",
+   "Try 6, 5 times: 6, 12, 18, 24, 30. Not enough.",
+   "So try 7: 7, 14, 21, 28, 35. 35 ÷ 5 = 7. Each part is 7 g."
+  ],
+  "why": "5 equal parts of 7 g make 35 g.",
+  "say": [
+   "35 g in 5 equal parts.",
+   "35 ÷ 5 = 7.",
+   "Each part is 7 g."
+  ],
+  "answer": "Each part is 7 g.",
+  "pic": {"fp": "gi3r6", "make": [["Take 35 counters. 1 counter is 1 g.", {"k": "gk", "p": [["cu", [[35, "r"]], {}]]}], ["Take 5 plates. Put 1 counter on each. Do it again.", {"k": "grp", "n": 5, "each": 2, "left": 25}], ["Go on until all 35 are shared. Count 1 plate.", {"k": "grp", "n": 5, "each": 4, "left": 15}]], "see": [["Read it two times. Teacher reads, class says it back. Point to 35 g.", {"k": "own", "marks": [["ring", 226, 14, 120, 54]]}], ["The cube is cut into 5 equal parts. Count the parts.", {"k": "own", "marks": [["t", 62, 180, "1", "r", 26], ["t", 174, 180, "2", "r", 26], ["t", 286, 180, "3", "r", 26], ["t", 398, 180, "4", "r", 26], ["t", 510, 180, "5", "r", 26]], "crop": [0, 0, 572, 200]}], ["Try 6 g in each part. Is it 35 g?", {"k": "own", "marks": [["t", 62, 121, "6", "b", 30], ["t", 174, 121, "6", "b", 30], ["t", 286, 121, "6", "b", 30], ["t", 398, 121, "6", "b", 30], ["t", 510, 121, "6", "b", 30], ["t", 62, 180, "6", "r", 26], ["t", 174, 180, "12", "r", 26], ["t", 286, 180, "18", "r", 26], ["t", 398, 180, "24", "r", 26], ["t", 510, 180, "30 g", "r", 26]], "crop": [0, 0, 572, 200]}], ["30 g is not enough. Each part needs more than 6 g.", {"k": "own", "marks": [["t", 62, 121, "6", "b", 30], ["t", 174, 121, "6", "b", 30], ["t", 286, 121, "6", "b", 30], ["t", 398, 121, "6", "b", 30], ["t", 510, 121, "6", "b", 30], ["t", 62, 180, "6", "r", 26], ["t", 174, 180, "12", "r", 26], ["t", 286, 180, "18", "r", 26], ["t", 398, 180, "24", "r", 26], ["t", 510, 180, "30 g", "r", 26]], "crop": [0, 0, 572, 200]}], ["So write the mass of 1 part.", [{"k": "own", "marks": [["t", 62, 121, "?", "b", 30]], "h": 170}, {"k": "eq", "rows": ["35 g ÷ 5 = ? g"]}]]], "write": [{"k": "own", "marks": [["ring", 226, 14, 120, 54]]}, {"k": "own", "marks": [["t", 62, 180, "1", "r", 26], ["t", 174, 180, "2", "r", 26], ["t", 286, 180, "3", "r", 26], ["t", 398, 180, "4", "r", 26], ["t", 510, 180, "5", "r", 26]], "crop": [0, 0, 572, 200]}, {"k": "own", "marks": [["t", 62, 121, "6", "b", 30], ["t", 174, 121, "6", "b", 30], ["t", 286, 121, "6", "b", 30], ["t", 398, 121, "6", "b", 30], ["t", 510, 121, "6", "b", 30], ["t", 62, 180, "6", "r", 26], ["t", 174, 180, "12", "r", 26], ["t", 286, 180, "18", "r", 26], ["t", 398, 180, "24", "r", 26], ["t", 510, 180, "30 g", "r", 26]], "crop": [0, 0, 572, 200]}, [{"k": "own", "marks": [["t", 62, 121, "7", "b", 30], ["t", 174, 121, "7", "b", 30], ["t", 286, 121, "7", "b", 30], ["t", 398, 121, "7", "b", 30], ["t", 510, 121, "7", "b", 30], ["t", 62, 180, "7", "r", 26], ["t", 174, 180, "14", "r", 26], ["t", 286, 180, "21", "r", 26], ["t", 398, 180, "28", "r", 26], ["t", 510, 180, "35 g", "r", 26]], "crop": [0, 0, 572, 200], "h": 200}, {"k": "gk", "p": [["eq", "35 g ÷ 5 = {b:7 g}", 36]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: how many grams of dates are left.",
+  "steps": [
+   "Draw a bar model. The whole is 46 g. One part is 14 g.",
+   "The other part is what is left.",
+   "Write 46 and 14 in columns, ones under ones.",
+   "Ones: 6 − 4 = 2.",
+   "Tens: 4 − 1 = 3.",
+   "So 46 g − 14 g = 32 g."
+  ],
+  "why": "She eats a part of the whole, so we take it away to find the part left.",
+  "say": [
+   "Left means take away.",
+   "Ones, then tens.",
+   "46 − 14 = 32.",
+   "32 g are left."
+  ],
+  "answer": "46 g − 14 g = 32 g. 32 g of dates are left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[14, "14 g", "b"], [32, "", "y", "d"]], "top": "46 g"}]}, 0, {"k": "col", "op": "−", "rows": ["46", "14"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["46", "14"], "ans": "?2", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["46", "14"], "ans": "?2", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[14, "14 g", "b"], [32, "32 g", "y"]], "top": "46 g"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[14, "14 g", "b"], [32, "?", "y", "d"]], "top": "46 g"}]}, {"k": "col", "op": "−", "rows": ["46", "14"], "ans": "??", "heads": true}, {"k": "eq", "rows": ["46 g − 14 g = ? g"]}],
+  "makePics": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "eq", "rows": ["40 g + 6 g = 46 g"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "10 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}]}, {"k": "eq", "rows": ["take off 10 g + 4 g = 14 g"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "10 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}]}, {"k": "eq", "rows": ["left: ? g"]}]]
  }
 }

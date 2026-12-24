@@ -113,7 +113,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 50 number line on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: find halfway, decide left or right, place and say why. Leave Saad's 20 to 40 line and the three arrows (★★★) until placing with halfway is secure.</p>
 <h4>Accept close estimates</h4><p>Each answer gives the range to accept (for example, about 37: accept 36, 37 or 38).</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>38 goes right of 35: uses halfway.</li><li>About 41, closer to 40: estimates an arrow and says why (accept 41 or 42).</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>38 goes right of 35: uses halfway.</li></ul>
 <h4>Show call</h4><p>Show a 20 to 30 line with an arrow a little left of halfway. “Reem says the arrow could be 26. True or false?” (False: halfway is 25 and the arrow is left of it, so it is less than 25.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Halfway is ___.” “___ is to the left / right of halfway.” “___ is closer to ___, so it goes here.”</p><h4>Support</h4><p>A 0 to 10 line, a 0 to 50 line and number cards on the tables. Accept close estimates.</p>""",
@@ -293,7 +293,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find 1 more than 19.", steps=["Say 19.", "Say the next number.", "Write 20."], point="1 more is the next number: 19 and 1 more make 2 full tens: 20.",
         ell="Frame: “1 more than 19 is 20.”", tier2="Count along a number track from 15.", watch="Writing 110 or 10. Response: “Say it: nineteen, twenty.”",
         tools=[{"k": "numbertrack", "from": 16, "to": 21, "marker": 19}],
-        support=dict(concrete=["Show 1 full ten frame and 9 counters: 19.", "Add 1 counter.", "Now 2 full frames: 20."], visual=["Ring 19 on a track.", "Hop 1 box right: 20."],
+        support=dict(concrete=["Show 1 full ten frame and 9 counters: 19.", "Add 1 counter.", "Now 2 full frames: 20."], visual=["Ring 19 on a track.", "Jump 1 box right: 20."],
                      say="“19 and 1 more make 2 tens: 20.”", tools=[{"k": "tenframe", "count": 10, "count2": 9, "frames": 2}, {"k": "numbertrack", "from": 16, "to": 21, "marker": 19}])),
 ]
 

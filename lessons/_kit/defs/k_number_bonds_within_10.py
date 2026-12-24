@@ -121,7 +121,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use 4 double-sided counters: turn some over each time.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, ten frames and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: see 2 parts, write the bond, find more than one way. Leave the coloring grid and the ★★★ questions until bonds to 6 are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Whole 8, one part 6: the other part is 2, 6 + 2 = 8. Shows: finds a missing part and writes the bond.</li><li>Joud: 5 + 1 is a bond to 5? No, 5 + 1 = 6. Shows: checks the whole and explains.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Whole 8, one part 6: the other part is 2, 6 + 2 = 8. Shows: finds a missing part and writes the bond.</li></ul>
 <h4>Show call</h4><p>Show a part-whole model with whole 5: “Have we found all the bonds to 5? How do you know?” (0 + 5, 1 + 4, 2 + 3, 3 + 2, 4 + 1, 5 + 0)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.” “___ and ___ are a number bond to ___.”</p><h4>Support</h4><p>Double-sided counters, ten frames and cubes on the tables. Students can put counters on the printed circles.</p>""",
@@ -150,7 +150,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: part, whole, number
                        tier2="Model before procedure: 4 counters all one color, turn some over. Name the 2 parts each time.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we see 2 parts in the dots.", steps=['Count the dots in box 1: 2.', 'Count the dots in box 2: 3.', 'The whole is 5.', 'Write 2 + 3 = 5.'], tools=[{"k": "dotcards", "n": 5, "parts": [2, 3]}, {"k": "partwhole", "whole": 5, "parts": [2, 3]}],
-        point="See a whole as 2 parts in a picture.", say="“What numbers can you see?”", student="“2 is a part. 3 is a part. The whole is 5.”", ell="Trace round each box with a finger, say the number.",
+        point="See a whole as 2 parts in a picture.", say="“What numbers can you see?”", student="“2 is a part. 3 is a part. The whole is 5.”", ell="Trace around each box with a finger, say the number.",
         tier2="Students put a counter on each dot, then push all 5 counters together.", watch="Counting all 5 and not naming the parts. Response: “Yes, 5 is the whole. What are the 2 parts?”"),
     _gd(intro="In this problem we read a cube tower: 3 red, 1 yellow.", steps=['Count the red: 3.', 'Count the yellow: 1.', 'Write 3 + 1 = 4.', 'Say: “3 and 1 are a number bond to 4.”'], tools=[{"k": "partwhole", "whole": 4, "parts": [3, 1]}],
         point="Name the pair of parts: a number bond.", say="“3 and 1 are a number bond to 4.”", student="“3 and 1 are a number bond to 4.”", tier2="Build the tower with real cubes and snap it into 2 parts.",
@@ -312,7 +312,7 @@ L["warm4_guides"] = [
          [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 4}, {"name": "B", "len": 7}], "units": True}])),
     WG("In this box we count back.", ["Say 8, 7, 6.", "Say the next number: 5.", "Write 5."], "Counting back is 1 less each time: 6, then 5.",
        "Frame: “8, 7, 6, 5.”", "Point along a number track, going back.", "Writing 7. Response: “Back means smaller.”", [{"k": "numbertrack", "from": 8, "to": 4, "hide": [5]}],
-       S(["Build a tower of 8 cubes.", "Take 1 off at a time: 7, 6, 5."], ["Draw the track 8, 7, 6, ___.", "Hop back 1 box: 5."], "“1 less each time.”", [{"k": "objects", "kind": "cube", "n": 8}])),
+       S(["Build a tower of 8 cubes.", "Take 1 off at a time: 7, 6, 5."], ["Draw the track 8, 7, 6, ___.", "Jump back 1 box: 5."], "“1 less each time.”", [{"k": "objects", "kind": "cube", "n": 8}])),
     WG("In this box we find the greater number.", ["Build 4 cubes and 7 cubes.", "Which tower is taller?", "Circle 7."], "7 is greater than 4: 7 cubes make a taller tower.",
        "Frame: “7 is greater than 4.”", "Build the two cube towers.", "Circling 4. Response: “Which has more cubes?”", [{"k": "compare", "a": 4, "b": 7}],
        S(["Build towers of 4 and 7 cubes.", "Stand them side by side."], ["Draw 4 dots and 7 dots in rows.", "Match them. 7 has more."], "“7 is greater than 4.”", [{"k": "compare", "a": 4, "b": 7}])),

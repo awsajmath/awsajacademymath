@@ -256,7 +256,8 @@
    "63 ÷ 3 = 21."
   ],
   "answer": "63 ÷ 3 = 21.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34]]}, [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["ring", 44, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 3, "each": 2, "as": "txt", "t": "10"}], [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["t", 83, 196, "20", "k", 34], ["ring", 164, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1"}], {"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["t", 83, 196, "20", "k", 34], ["t", 203, 196, "1", "k", 34], ["t", 33, 261, "20", "b", 34], ["t", 125, 261, "1", "b", 34], ["t", 235, 261, "21", "b", 34]]}]
  },
  "youdo-5": {
   "goal": "We find: how many beads each friend gets.",
@@ -322,5 +323,106 @@
    "The denominator stays 5."
   ],
   "answer": "3/5"
+ },
+ "warm-0": {
+  "goal": "We find: 46 + 38 = ?",
+  "steps": [
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 6 + 8 = 14.",
+   "Put them together: 70 + 14 = 84.",
+   "So 46 + 38 = 84."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "46 + 38 = 84."
+  ],
+  "answer": "46 + 38 = 84."
+ },
+ "youdo-6": {
+  "goal": "We decide: which is more, 90 ÷ 6 or 64 ÷ 4?",
+  "steps": [
+   "90 is 60 and 30. 60 ÷ 6 = 10. 30 ÷ 6 = 5. 10 + 5 = 15.",
+   "64 is 40 and 24. 40 ÷ 4 = 10. 24 ÷ 4 = 6. 10 + 6 = 16.",
+   "15 is less than 16.",
+   "So 90 ÷ 6 < 64 ÷ 4."
+  ],
+  "why": "Work out both sides, then compare 15 and 16.",
+  "say": [
+   "90 ÷ 6 = 15.",
+   "64 ÷ 4 = 16.",
+   "15 is less than 16."
+  ],
+  "answer": "90 ÷ 6 = 15 and 64 ÷ 4 = 16. 90 ÷ 6 < 64 ÷ 4.",
+  "keep": [{"k": "gk", "p": [["pw", "90", ["60", "30"]], ["row", ["eq", "60 ÷ 6 = {b:10}", 28], ["eq", "30 ÷ 6 = {b:5}", 28], {"gap": 40}], ["eq", "10 + 5 = {b:15}", 32]]}, {"k": "gk", "p": [["pw", "64", ["40", "24"]], ["row", ["eq", "40 ÷ 4 = {b:10}", 28], ["eq", "24 ÷ 4 = {b:6}", 28], {"gap": 40}], ["eq", "10 + 6 = {b:16}", 32]]}, {"k": "gk", "p": [["bar", [["90 ÷ 6", [[15, "15", "r"]]], ["64 ÷ 4", [[16, "16", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["90 ÷ 6", [[15, "15", "r"]]], ["64 ÷ 4", [[16, "16", "b"]]]]], ["row", ["eq", "90 ÷ 6 = 15", 30], ["eq", "64 ÷ 4 = 16", 30], {"gap": 40}], ["eq", "90 ÷ 6 {b:<} 64 ÷ 4", 42]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: the easier partition, and 78 ÷ 6.",
+  "steps": [
+   "Check 70 and 8. Count in 6s. You do not land on 70.",
+   "Check 60 and 18. Count in 6s. You land on 18 and on 60.",
+   "Divide each part by 6: 60 ÷ 6 = 10 and 18 ÷ 6 = 3.",
+   "Add the 2 answers: 10 + 3.",
+   "So circle 60 and 18. 78 ÷ 6 = 13."
+  ],
+  "why": "Both parts share into 6 with nothing left. Check: 13 × 6 = 78.",
+  "say": [
+   "60 and 18 are easier.",
+   "10 + 3 = 13.",
+   "78 ÷ 6 = 13."
+  ],
+  "answer": "60 and 18 is easier. 78 ÷ 6 = 13.",
+  "keep": [0, 1, {"k": "gk", "p": [["pw", "78", ["60", "18"]], ["eq", "60 ÷ 6 = [10]", 34], ["eq", "18 ÷ 6 = [3]", 34]]}, {"k": "gk", "p": [["eq", "{r:10} + {b:3} = [?]", 44]]}, {"k": "gk", "p": [["opt", ["70 and 8", ["60 and 18", "now"]]], ["eq", "78 ÷ 6 = [13]", 40]]}]
+ },
+ "wedo-1": {
+  "goal": "We decide: can we do 52 ÷ 4?",
+  "steps": [
+   "1 ten and 2 ones are left: 10 + 2 = 12.",
+   "Split 52 into 40 and 12.",
+   "Share 40 into 4 parts: 40 ÷ 4 = 10.",
+   "Share 12 into 4 parts: 12 ÷ 4 = 3. Nothing is left over.",
+   "So 52 ÷ 4 = 10 + 3 = 13. Disagree with Ali."
+  ],
+  "why": "The 12 that is left can be shared too. Then nothing is left over.",
+  "say": [
+   "1 ten and 2 ones is 12.",
+   "Share 40. Then share 12.",
+   "52 ÷ 4 = 13."
+  ],
+  "answer": "Disagree. Share the 12 that is left, too. 52 ÷ 4 = 13.",
+  "pic": {
+   "fp": "r1u6r1",
+   "make": [
+    ["Build 52: 5 tens and 2 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 2}]}],
+    ["Share the tens into 4 rows: 1 ten in each row. 1 ten and 2 ones are left.", {"k": "own"}],
+    ["Exchange the ten for 10 ones. How many ones now?", [{"k": "pv", "cols": "T O", "cnt": [{"O": 12}], "add": {"O": 10}}, {"k": "eq", "rows": ["10 + 2 = ?"]}]],
+    ["Now you have 12 ones.", [{"k": "pv", "cols": "T O", "cnt": [{"O": 12}], "add": {"O": 10}}, {"k": "eq", "rows": ["10 + 2 = 12"]}]],
+    ["Share the 12 ones into the 4 rows. Each row has 1 ten. How many ones go in each row?", [{"k": "pv", "cols": "T O", "cnt": [{"O": 12}]}, {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "10 + ?"}]]
+   ],
+   "see": [
+    ["Look at Ali's counters. 1 ten and 2 ones are left. How much is that?", {"k": "own", "marks": [["ring", 1, 41, 108, 36], ["t", 55, 104, "?", "r", 28]]}],
+    ["1 ten and 2 ones is 12.", {"k": "own", "marks": [["ring", 1, 41, 108, 36], ["t", 55, 104, "12", "r", 28]]}],
+    ["Draw a bar for 52. Split it into 40 and 12.", [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182], ["ring", 1, 41, 108, 36]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}]}]],
+    ["Share 40 into 4 parts first. 40 ÷ 4 = ?", [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "?", "y"], [10, "?", "y"], [10, "?", "y"], [10, "?", "y"], [12, "12", "r"]]}]}]],
+    ["40 ÷ 4 = 10. Each part gets 10.", [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [12, "12", "r"]]}]}]],
+    ["Now share 12 into 4 parts. Nothing is left over.", [{"k": "own", "h": 170, "marks": [["ring", 1, 41, 108, 36]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [3, "?", "r"], [3, "?", "r"], [3, "?", "r"], [3, "?", "r"]]}]}]],
+    ["So add 10 and the ones in one part. Write 52 ÷ 4. Circle Agree or Disagree.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "52", "parts": [[10, "10", "y"], [3, "?", "r"], [10, "10", "y"], [3, "?", "r"], [10, "10", "y"], [3, "?", "r"], [10, "10", "y"], [3, "?", "r"]], "under": [[0, 1, "?"], [2, 3, "?"], [4, 5, "?"], [6, 7, "?"]]}]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    5,
+    6
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 1, 41, 108, 36], ["t", 55, 104, "?", "r", 28]]},
+    [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182], ["ring", 1, 41, 108, 36]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 168, 43, 58, 182]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "?", "y"], [10, "?", "y"], [10, "?", "y"], [10, "?", "y"], [12, "12", "r"]]}]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 1, 41, 108, 36]]}, {"k": "bar", "rows": [{"top": "52", "parts": [[40, "40", "y"], [12, "12", "r"]]}, {"parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [3, "?", "r"], [3, "?", "r"], [3, "?", "r"], [3, "?", "r"]]}]}],
+    [{"k": "own", "marks": [["x", 1, 41, 108, 36], ["path", "M270 65a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M266 65a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M303 65a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M299 65a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M336 65a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M332 65a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M270 111a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M266 111a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M303 111a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M299 111a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M336 111a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M332 111a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M270 157a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M266 157a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M303 157a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M299 157a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M336 157a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M332 157a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M270 203a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M266 203a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M303 203a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M299 203a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"], ["path", "M336 203a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", "r"], ["path", "M332 203a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "r"]], "h": 170}, {"k": "bar", "rows": [{"top": "52", "parts": [[10, "10", "y"], [3, "3", "r"], [10, "10", "y"], [3, "3", "r"], [10, "10", "y"], [3, "3", "r"], [10, "10", "y"], [3, "3", "r"]], "under": [[0, 1, "13"], [2, 3, "13"], [4, 5, "13"], [6, 7, "13"]]}]}]
+   ]
+  },
+  "mid": {"3": ["10", "10", "10", "10"]}
  }
 }

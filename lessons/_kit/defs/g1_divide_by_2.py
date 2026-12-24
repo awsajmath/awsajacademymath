@@ -141,7 +141,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we count jumps of 2.", "Each jump is a group of 2. 6 jumps reach 12, so 12 ÷ 2 = 6.", ["Start at 0.", "Touch each jump: 1, 2 ... 6.", "12 ÷ 2 = 6."],
-          "Frame: “There are 6 jumps of 2.”", "Hop a finger along the line.", "Counting the numbers 2, 4, 6. Response: “Count the jumps, not the numbers.”", tools=[NL(12)]),
+          "Frame: “There are 6 jumps of 2.”", "Jump a finger along the line.", "Counting the numbers 2, 4, 6. Response: “Count the jumps, not the numbers.”", tools=[NL(12)]),
         N("In this problem we circle groups of 2.", "14 in groups of 2 makes 7 groups.", ["Circle 2 counters.", "Circle 2 more.", "Count the circles: 7."],
           "Frame: “There are 7 groups of 2.”", "Move real counters into pairs.", "Missing a counter. Response: “Cross out each one you circle.”", tools=[GRP(14)]),
         N("In this problem we use an array.", "2 rows of 5 is 10, so 10 split into 2 rows is 5 in each row: ÷ 2 undoes × 2.",
@@ -212,7 +212,7 @@ add_support(L, {
         _share(6, "children (counters)", "teams", say="“6 shared into 2 teams: 3 in each.”"),
     ],
     "wedo": [
-        S(["Make a floor number line.", "Hop 2 at a time from 0 to 12.", "Count the hops: 6."], ["Draw jumps of 2 from 0 to 12.", "Count the jumps."], "“6 jumps of 2 make 12.”", [_J2(12), EQG(6, 2, total=12)]),
+        S(["Make a floor number line.", "Jump 2 at a time from 0 to 12.", "Count the hops: 6."], ["Draw jumps of 2 from 0 to 12.", "Count the jumps."], "“6 jumps of 2 make 12.”", [_J2(12), EQG(6, 2, total=12)]),
         _pairs(14),
         S(["Make 2 rows of 5 counters.", "2 × 5 = 10.", "10 in 2 rows: 5 in each row."], ["Draw the array: 2 rows of 5.", "Count 1 row: 5."], "“2 × 5 = 10, so 10 ÷ 2 = 5.”", [ARR(2, 5), _SHR(10)]),
     ],
@@ -221,7 +221,7 @@ add_support(L, {
         _share(10),
         _pairs(6),
         S(["Make 2 rows of 8 counters.", "Count all: 16.", "1 row has 8."], ["Draw the array: 2 rows of 8.", "Count 1 row: 8."], "“8 × 2 = 16, so 16 ÷ 2 = 8.”", [ARR(2, 8), _SHR(16)]),
-        S(["Make a floor number line.", "Hop 2 at a time from 0 to 18.", "Count the hops: 9."], ["Draw jumps of 2 from 0 to 18.", "Count the jumps."], "“9 jumps of 2 make 18.”", [_J2(18), EQG(9, 2, total=18)]),
+        S(["Make a floor number line.", "Jump 2 at a time from 0 to 18.", "Count the hops: 9."], ["Draw jumps of 2 from 0 to 18.", "Count the jumps."], "“9 jumps of 2 make 18.”", [_J2(18), EQG(9, 2, total=18)]),
         S(["Share 10 counters into 2 groups: 5.", "Share 14: 7, not 6.", "Share 20: 10."], ["Draw 2 circles for each.", "Deal dots 1 at a time. Count 1 circle."], "“Share it out to check each one.”",
           [_SHR(14), EQG(2, 7, total=14), _SHR(20)]),
         S(["Make 9 pairs of cubes: 18.", "Now put 18 cubes back in pairs: 9 pairs."], ["Draw an array: 2 rows of 9.", "Read it both ways: 9 × 2 = 18 and 18 ÷ 2 = 9."],

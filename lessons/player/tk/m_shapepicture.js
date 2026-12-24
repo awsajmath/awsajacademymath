@@ -190,7 +190,7 @@
   function geo(s) {
     const two = ['spot', 'missing', 'copy'].includes(s.m) || (s.m === 'outline' && s.colors);
     const [bw, bh] = s.box, CS = two ? 400 : 500, k = Math.min(CS / bw, CS / bh, two ? 1.2 : 1.4), pw = bw * k, ph = bh * k;
-    const tray = s.m === 'copy' || s.m === 'missing' || s.m === 'place';
+    const tray = !s.fin && (s.m === 'copy' || s.m === 'missing' || s.m === 'place');
     const W = two ? Math.max(900, 2 * pw + 120) : Math.max(700, pw + 80), top = 40;
     const L = two ? [W / 2 - 30 - pw, top] : [(W - pw) / 2, top], R = two ? [W / 2 + 30, top] : null;
     const tn = tray ? s.tray.length : 0, ts = tn > 6 ? 72 : 96, tg = 16, tw = tn * ts + (tn - 1) * tg, ty = top + ph + 54;
@@ -215,18 +215,18 @@
       return out;
     },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0) : null; },
+    demo(ctx, P) { const s0 = JSON.parse(ctx.start || 'null'), p = s0 ? plan(s0, P) : null, SM = window.AwsajSM; if (!p || !SM) return p; const d = SM.demo(ctx, Object.assign(p, { kind: s0.m })); return d && Object.assign(d, { hidden: true }); },
     draw(ctx) {
       const s = ctx.s, G = geo(s); let g = '';
       const frame = (o, col, w) => `<rect x="${o[0] - 14}" y="${o[1] - 14}" width="${G.pw + 28}" height="${G.ph + 28}" rx="18" fill="${col === C_YB ? '#fffbea' : '#fafbfc'}" stroke="${col}" stroke-width="${w}"/>`;
       const label = (G0, o, p, t, col, badge) => {
-        const [x, y] = toSvg(G0, o, p), fs = 22, w = t.length * fs * 0.6 + 22;
-        return `<g pointer-events="none"><rect x="${x - w / 2}" y="${y - 18}" width="${w}" height="34" rx="12" fill="#fff" stroke="${col}" stroke-width="2.5" opacity=".95"/><text x="${x}" y="${y + 7}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${col}">${esc(t)}</text>` +
+        const [x, y] = toSvg(G0, o, p), fs = 30, w = t.length * fs * 0.6 + 22;
+        return `<g pointer-events="none"><rect x="${x - w / 2}" y="${y - 21}" width="${w}" height="42" rx="12" fill="#fff" stroke="${col}" stroke-width="2.5" opacity=".95"/><text x="${x}" y="${y + 10}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${col}">${esc(t)}</text>` +
           (badge ? `<circle cx="${x + w / 2}" cy="${y - 18}" r="15" fill="#fff" stroke="${col}" stroke-width="2.5"/><text x="${x + w / 2}" y="${y - 11}" text-anchor="middle" font-size="19" font-weight="800" fill="${col}">${badge}</text>` : '') + '</g>';
       };
       // a label next to a shape (above it, else beside it, else below), so it never hides the shape
       const labelNear = (G0, o, p, t, col) => {
-        const [x, y] = toSvg(G0, o, p), fs = 22, w = t.length * fs * 0.6 + 22, a = (p.rot || 0) * Math.PI / 180;
+        const [x, y] = toSvg(G0, o, p), fs = 30, w = t.length * fs * 0.6 + 22, a = (p.rot || 0) * Math.PI / 180;
         const hw = (Math.abs(p.w * Math.cos(a)) + Math.abs(p.h * Math.sin(a))) / 2 * G.k, hh = (Math.abs(p.w * Math.sin(a)) + Math.abs(p.h * Math.cos(a))) / 2 * G.k;
         const x0 = o[0] + 4, x1 = o[0] + G.pw - 4, y0 = o[1] + 4, y1 = o[1] + G.ph - 4;
         let lx = x, ly = y - hh - 26;
@@ -259,13 +259,13 @@
         const ansI = s.fin && s.q ? (s.q.kind === 'shape' ? [s.q.ans] : s.q.idx || []) : [];
         if (s.m === 'place' && s.fin) ansI.push(s.parts.length);
         g += pic(G.L, parts, { attr: 'data-p', ans: ansI, lit: s.lit.concat(s.ref), outline: s.m === 'outline', filled: s.tick, lift: s.lift });
-        if (s.m === 'describe' || s.m === 'outline') s.seen.forEach(i => { const p = s.parts[i], n = s.seen.filter(j => s.parts[j].n === p.n).indexOf(i) + 1, A = ansI.includes(i); g += n === 1 || s.m !== 'describe' ? label(G, G.L, p, p.n, A ? BLUE : INK, s.m === 'describe' ? n : 0) : badgeAt(G, G.L, p, n, A ? BLUE : INK); });
+        if (s.m === 'describe' || s.m === 'outline') s.seen.forEach(i => { const p = s.parts[i], n = s.seen.filter(j => s.parts[j].n === p.n).indexOf(i) + 1, A = ansI.includes(i); g += (n === 1 || s.m !== 'describe') && (ctx.mode !== 'show' || s.grid || p.n.length * 18 + 22 < p.w * G.k) ? label(G, G.L, p, p.n, A ? BLUE : INK, s.m === 'describe' ? n : 0) : badgeAt(G, G.L, p, n, A ? BLUE : INK); });
         if (s.fin && s.q && s.q.kind === 'shape') { const p = s.parts[s.q.ans]; if (!s.seen.includes(s.q.ans)) g += label(G, G.L, p, p.n, BLUE, 0); }
         if (s.m === 'place' && s.placed.w) g += label(G, G.L, s.want, s.want.n, s.fin ? BLUE : INK, 0);
       } else {
         g += frame(G.L, C_YB, 4) + frame(G.R, '#b9c2cc', 2.5);
-        g += `<text x="${G.L[0] + G.pw / 2}" y="${G.L[1] - 20}" text-anchor="middle" font-size="20" font-weight="800" fill="${C_YB}">${s.m === 'copy' || s.m === 'outline' ? 'Model' : 'Start'}</text>` +
-          `<text x="${G.R[0] + G.pw / 2}" y="${G.R[1] - 20}" text-anchor="middle" font-size="20" font-weight="800" fill="${GREY}">${s.m === 'copy' ? 'Build it here' : s.m === 'outline' ? 'Outline' : 'Copy'}</text>`;
+        g += `<text x="${G.L[0] + G.pw / 2}" y="${G.L[1] - 20}" text-anchor="middle" font-size="28" font-weight="800" fill="#8a6500">${s.m === 'copy' || s.m === 'outline' ? 'Model' : 'Start'}</text>` +
+          `<text x="${G.R[0] + G.pw / 2}" y="${G.R[1] - 20}" text-anchor="middle" font-size="28" font-weight="800" fill="${GREY}">${s.m === 'copy' ? 'Build it here' : s.m === 'outline' ? 'Outline' : 'Copy'}</text>`;
         g += pic(G.L, s.parts, { lit: s.lit.filter(x => typeof x === 'number'), litC: C_YB, ans: (s.fin || s.found) && s.diff && s.diff.kind === 'swapped' ? [s.diff.i] : [] });
         if (s.m === 'outline') g += pic(G.R, s.parts, { attr: 'data-p', outline: true, filled: s.tick, lift: s.lift });
         else if (s.m === 'copy') {
@@ -287,7 +287,7 @@
         }
       }
       // the tray of loose shapes
-      if (s.tray) {
+      if (s.tray && !s.fin) {
         g += `<rect x="${(G.W - G.tw) / 2 - 16}" y="${G.ty - 14}" width="${G.tw + 32}" height="${G.ts + 28}" rx="18" fill="#eef1f5"/>`;
         s.tray.forEach((t, j) => {
           const p = s.m === 'copy' ? s.parts[t] : t, gone = s.m === 'copy' ? s.placed[t] : (s.m === 'missing' || s.m === 'place') && s.placed.w && p.n === (s.m === 'place' ? s.want : s.parts[s.diff.i]).n;
@@ -368,7 +368,37 @@
     return '';
   }
   function hl(t, w, last) { const k = last ? t.lastIndexOf(w) : t.indexOf(w); return k < 0 ? esc(t) : esc(t.slice(0, k)) + SP('a', w) + esc(t.slice(k + w.length)); }
-  function plan(s) {
+  // build it: one kind of shape a step, the biggest first; then the two are the same (or: these shapes make the picture)
+  function buildPlan(s, I) {
+    const kinds = [...new Set(s.parts.map((p, i) => i).sort((a, b) => s.parts[b].w * s.parts[b].h - s.parts[a].w * s.parts[a].h).map(i => s.parts[i].n))], W1 = s.pic ? PICWORD[s.pic][0] : 'picture';
+    if (!kinds.length || kinds.length > 4) return null; const of = n => s.parts.map((p, i) => i).filter(i => s.parts[i].n === n), key = s.m === 'copy' ? 'placed' : 'tick';
+    const make = I && /shapes that make the (\w+)/.exec(I.low), the = n => of(n).length > 1 ? `${of(n).length} ${n}s` : n, all = kinds.map(n => `the ${the(n)}`), join = L => L.length > 1 ? L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1] : L[0];
+    const mo = ids => (q, svg, c) => { const G = geo(c.s); if (s.m !== 'copy') { q.appear(ids.map(i => svg.querySelector(`[data-p="${i}"]`)).filter(Boolean), { gap: 260 }); return; } ids.forEach(i => { const el = svg.querySelector(`[data-pl="${i}"]`); if (!el) return; const j = s.tray.indexOf(i), [tx, ty] = G.tray(j), [cx, cy] = toSvg(G, G.R, s.parts[i]); q.move(el, { dx: (tx + G.ts / 2 - cx) / G.k, dy: (ty + G.ts / 2 - cy) / G.k, s: Math.min(1, (G.ts - 16) / Math.max(s.parts[i].w, s.parts[i].h) / G.k) }); }); };
+    const steps = [{ say: make ? `Look at the ${esc(make[1])}. What shapes can you see?` : `Look at the ${esc(W1)}. Name each shape: ${esc(join(all))}.`, run: S => { S.lit = S.m === 'copy' ? S.parts.map((_, i) => i) : []; } }];
+    kinds.forEach((n, k) => { const ids = of(n), L = k === kinds.length - 1, w = ids.length > 1 ? `the ${ids.length} ${n}s` : `the ${n}`, plc = ids.length > 1 ? 'their places' : 'its place';
+      steps.push({ say: `${k ? (L ? 'Then' : 'Next') : 'First'} ${s.colors ? `color ${esc(w)}` : `put ${esc(w)} in ${plc}`}.${L ? ' ' + (make ? `${cap(join(kinds.map(x => 'the ' + SP('a', x))))} make the ${esc(make[1])}.` : `The copy is the ${SP('a', 'same')}.`) : ''}` + (L ? EQ.end(make ? (kinds.includes('triangle') && kinds.includes('square') ? 'The roof is a triangle. The wall is a square.' : 'These are its shapes.') : 'Same shapes, same places, same turns.', make ? `${esc(cap(join(kinds.map(x => `the ${x}`))))} make the ${B(make[1])}.` : `${B('Same shapes')}. ${B('Same places')}.`) : ''), run: S => { S.lit = []; ids.forEach(i => { S[key][i] = true; }); if (L) S.fin = true; }, mo: mo(ids) }); });
+    return { eq: d => make ? `<span class="eq-op">Shapes that make the ${esc(make[1])}:</span>${EQ.a(kinds.join(' and '), d)}` : `<span class="eq-op">Is the copy the same?</span>${EQ.a('Yes', d)}`, hidden: true, hint: s.m === 'copy' ? 'Drag each shape to its place.' : 'Tap each shape to color it.', steps };
+  }
+  // "What shapes can you see?": every kind of shape in the picture, one kind a step
+  function namePlan(s) {
+    const kinds = [...new Set(s.parts.map(p => p.n))], of = n => s.parts.map((p, i) => i).filter(i => s.parts[i].n === n).sort((a, b) => s.parts[a].x - s.parts[b].x); if (kinds.length < 2 || kinds.length > 4) return null; const W1 = PICWORD[s.pic][0], t = kinds.map(n => plural(of(n).length, n));
+    const part = n => { const L = [...new Set(of(n).map(i => s.parts[i].part))].map(w => of(n).filter(i => s.parts[i].part === w).length > 1 ? w.replace(/f$/, 'ves').replace(/([^s])$/, '$1s') : w); return L.length > 1 ? L.slice(0, -1).join(', the ') + ' and the ' + L[L.length - 1] : L[0]; };
+    const steps = kinds.map((n, k) => { const L = k === kinds.length - 1; return { say: `${k ? 'Now find' : 'Find'} each ${esc(n)}: the ${esc(part(n))}. That is ${L ? SP('a', plural(of(n).length, n)) : B(plural(of(n).length, n))}.` + (L ? EQ.end('We look at the sides and corners of each shape.', `I see ${t.map(x => B(x)).join(', ')}.`) : ''), run: S => { S.lit = of(n).slice(); S.seen = (S.seen || []).concat(of(n)); if (L) { S.lit = []; S.fin = true; S.q = Object.assign({}, S.q, { idx: S.parts.map((_, i) => i) }); } } }; });
+    return { eq: d => `<span class="eq-op">I see</span>${t.map(x => EQ.a(x, d)).join('')}`, hidden: true, hint: 'Tap each shape to name and count it.', steps };
+  }
+  function plan(s, P) {
+    const SM = window.AwsajSM, I = SM && P && P.text ? SM.info(P) : null, q = I ? I.low : '';
+    if (s.m === 'copy' || s.m === 'outline') return buildPlan(s, I);
+    if (I && s.m === 'describe' && s.pic && /what shapes can you see/.test(q)) return namePlan(s) || plan0(s);
+    if (I && s.m === 'describe' && s.grid && !s.q) { const m = q.match(/(above|below|next to) the (?:\w+ )?(triangle|square|circle|rectangle)/) || q.match(/between the 2 (circle|square|triangle)s/), a = m ? (m[2] ? `${m[1]} the ${m[2]}` : `between the ${m[1]}s`) : '', k = a ? askOf(s.parts, a) : null; if (!k) return null;
+      s.q = k; s.ask = a; const p = plan0(s); if (p) { const f = p.steps[0].run; p.steps[0].run = S => { S.q = k; S.ask = a; f(S); }; } return p; }
+    // "Draw the 2 missing shapes" with 1 shape gone, or the named part is not the one that changed: not this set-up
+    if (I && s.diff) { const m = q.match(/(\d) missing shapes/), w = /with the window/.test(q) ? 'window' : null; if ((m && +m[1] !== 1) || (w && s.parts[s.diff.i].part !== w)) return null; }
+    const p = plan0(s);
+    if (p && s.diff && /copy that is the same/.test(q)) { const L = p.steps[p.steps.length - 1], k = L.say.indexOf('<span class="dm-whyl"'); L.say = `${L.say.slice(0, k)} This copy is ${SP('a', 'not the same')}. Circle the one with no change.` + L.say.slice(k); }
+    return p;
+  }
+  function plan0(s) {
     const W1 = s.pic ? PICWORD[s.pic][0] : 'picture', Ws = s.pic ? PICWORD[s.pic][1] : 'pictures';
     if (s.m === 'describe' && s.q && !s.grid) {
       const q = s.q;
@@ -417,6 +447,25 @@
     return null;
   }
 
+  // Try it by hand (tk/shapes2d.js): touch the places of each kind of shape
+  function handOf(p, X) {
+    const s = JSON.parse(X.ctx.start || 'null'); if (!s) return; const st = p.steps, L = st[st.length - 1], at = (c, k, a) => { const e = X.els(c.v.box, `[data-p="${k}"]`)[0], r = e && X.boxOf(e); return r && Object.assign(r, a); };
+    // find each kind of shape: touch them all
+    if (s.m === 'describe') {
+      const ks = {}; s.parts.forEach((z, k) => (ks[z.n] = ks[z.n] || []).push(k)); let n = 0;
+      st.forEach((q, i) => { const S = { lit: [], seen: [], ref: [], tick: {}, placed: {}, parts: s.parts }, m = X.text(q.say).match(/[Ff]ind each (\w+)\b/), I = m && ks[m[1]]; void S; if (!I || n > 1 || I.length === s.parts.length) return; n++; q.try = X.move({ t: 'pick', ask: `Find ${I.length > 1 ? 'each' : 'the'} ${m[1]}. Tap ${I.length > 1 ? 'them all' : 'it'}.`, hint: `Look at the sides and corners. Find ${I.length > 1 ? 'every' : 'the'} ${m[1]}.`, places: c => s.parts.map((_, k) => at(c, k, { ok: I.includes(k), l: 'A shape' })).filter(Boolean) }); });
+      if (s.q && s.q.count && st.length === 3 && !n) L.try = undefined;
+      // where is it: tap the shape that is there
+      const S = {}; try { st.forEach(q => { Object.assign(S, { lit: [], seen: [], ref: [], tick: {}, placed: {} }); q.run(S); }); } catch (e) { return; }
+      const Q = S.q || s.q; if (s.grid && Q && Q.kind === 'shape' && Q.q && !Q.pre) L.try = X.move({ t: 'pick', one: true, ask: `${esc(Q.q)} Tap it.`, hint: 'Find the other shape first. Then look again.', places: c => s.parts.map((_, k) => at(c, k, { ok: k === Q.ans, l: 'A shape' })).filter(Boolean) });
+      return;
+    }
+    if (s.m !== 'copy' && s.m !== 'outline') return; const q = s.m === 'copy' ? 'data-ghost' : 'data-p', done = []; let n = 0;
+    p.steps.forEach((st, i) => { const S = { lit: [], placed: {}, tick: {}, m: s.m, parts: s.parts }; try { st.run(S); } catch (e) { return; } const ids = Object.keys(s.m === 'copy' ? S.placed : S.tick).map(Number); if (!ids.length) return; const free = s.parts.map((_, k) => k).filter(k => !done.includes(k)); ids.forEach(k => done.push(k)); if (n > 1 || free.length === ids.length && ids.length < 2) return; n++;
+      const m = X.text(st.say).match(/^(?:First|Next|Then) ((?:put|color) .*?)( in (?:its|their) places?)?\./), nm = s.parts[ids[0]].n, all = free.length === ids.length;
+      st.try = X.move({ t: all ? 'each' : 'pick', round: all ? 1 : 0, ask: `${m ? m[1].replace(/^./, c => c.toUpperCase()) + (m[2] || '') : 'Find the ' + nm + (ids.length > 1 ? 's' : '')}. Tap ${ids.length > 1 ? 'the places' : 'the place'}.`, hint: 'Look at the shape of each place.', places: c => free.map(k => { const e = X.els(c.v.box, `[${q}="${k}"]`)[0], r = e && X.boxOf(e); return r && Object.assign(r, { ok: ids.includes(k), l: 'A place' }); }).filter(Boolean) }); });
+  }
+  if (window.AwsajTap) window.AwsajTap.wrap(def, handOf);
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { shapepicture: ['🏠 Shape picture', c => TK.open('shapepicture', c)] });
 })();

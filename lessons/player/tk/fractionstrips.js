@@ -113,7 +113,8 @@
     return { sh: true, shp, cs, LAB, QH, H, W: GW, cell, partsOf, RH: 88, Lw: SL / span, span, TW, trayY: H - 116, ry: s.rows.map((r, i) => cell(i).y) };
   }
   const def = {
-    key: 'fractionstrips', title: 'Fraction wall', icon: '🟦', place: 'band', kit: 'Fractions', ctrlAt: 'under', headH: 0, winId: 'p-fractionstrips', fsTool: true,
+    key: 'fractionstrips', title: 'Fraction wall', icon: '🟦', place: 'band', kit: 'Fractions', ctrlAt: 'under', headH: 0, winId: 'p-fractionstrips', fsTool: true, fitAt: 0.75,      // the whole wall shows on a small laptop: its text a little smaller, never a strip cut off
+   
     winW: (ctx, AW) => Math.min(AW * 0.94, 1240),
     init(cfg, ctx) {
       if (ctx && cfg.show && ctx._fsView == null && FS.VIEWS.some(v => v[0] === cfg.show)) ctx._fsView = cfg.show;
@@ -126,7 +127,7 @@
       // a problem that compares, adds or subtracts 2 or more fractions loads ALL of them (M18, the fraction bar's rule, Tim
       // 8 Dec): one strip per fraction, the same whole, lined up at the left, each shaded to its fraction (3/7 and 6/7 get
       // a strip each). A set-up's own compare list comes first, else the problem's own fractions
-      const all = Array.isArray(cfg.compare) ? { fr: cfg.compare.map(frac).filter(Boolean), cmp: true } : Object.keys(cfg).some(k => k !== 'k') ? def.allFracs() : null;
+      const all = Array.isArray(cfg.compare) ? { fr: cfg.compare.map(frac).filter(Boolean), cmp: true } : Object.keys(cfg).some(k => k !== 'k') && !/^(missing|make-whole|took|shade)$/.test(((TK.FracShow && TK.FracShow.now(cfg, 'fractionstrips')) || {}).kind) ? def.allFracs() : null;
       if (all && all.fr.length >= 2) {
         const used = new Set();
         s.cmp = all.cmp ? [] : null;
@@ -156,6 +157,21 @@
       if (s.line != null) { s.line = Math.min(s.line, s.W); if (!aligned(s, s.line).length && L) { const g = gcd(L.n, L.d), d = L.d / g; if (d <= 100 && s.rows.length < 8) addRow(s, d); } }
       s.shp0 = FS.norm(cfg.shape);
       return s;
+    },
+    // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js). A wall without the problem's fractions, or with its
+    // answer shaded, opens with the problem's own strips
+    demo: ctx => (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    fromProb(cfg) {
+      const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractionstrips'); if (!p || !p.tr || !p.tr.length) return null;
+      const s = def.init(c0), G = p.tr.filter(t => !t.q), dens = s.rows.map(r => r.d), told = s.rows.some(r => shN(r) && X.tells(p, shN(r) / r.d));
+      if (p.kind === 'shade') return s.rows.some(r => shN(r)) || !s.rows.some(r => r.d === G[0].d) ? { k: c0.k, dens: [1, G[0].d], shade: {}, _c0: c0 } : null;   // the children shade it
+      const has = G.every(t => s.rows.some(r => r.d === t.d && (!t.n || !shN(r) || shN(r) === t.n)));
+      if (has && !told) return null;
+      const c = Object.assign({}, c0, { _c0: c0 }), ds = G.map(t => t.d), uni = ds.filter((d, i) => ds.indexOf(d) === i);
+      if (ds.some(d => d > 100)) return null;
+      delete c.compare; delete c.pieces; delete c.line;
+      c.dens = [1].concat(uni.filter(d => d > 1)); if (has) c.dens = dens.filter((d, i) => dens.indexOf(d) === i); c.shade = {}; G.forEach(t => { if (t.n && !c.shade[t.d]) c.shade[t.d] = t.n; });
+      return c;
     },
     fix(ctx) { const s = ctx.s; s.rows = s.rows || []; s.tray = s.tray || []; },
     // the problem's own fractions, when it compares (greater, less, order, <, >) or adds / subtracts 2 or more of them
@@ -294,6 +310,7 @@
     summary: ctx => { const s = ctx.s; return { W: s.W, rows: s.rows.map(r => [r.d, shN(r)]), line: s.line, aligned: s.line != null ? aligned(s, s.line).map(r => r.d) : [], tray: s.tray.map(p => p.d), lab: s.lab, coloured: Object.keys(s.col).length, ink: s.ink.length, shape: shapeOf(ctx), drawn: drawnShape(ctx), view: viewOf(ctx) }; },
     fluid: 'both',                 // drawn again when its room changes (the label size and the parts' height follow the room)
     draw(ctx) {
+      if (TK.FracShow && TK.FracShow.draw(ctx, { kinds: SHAPES })) return;
       const { s, v } = ctx, sel = ctx.sel || {}, al = s.line != null ? aligned(s, s.line) : [], eqR = this.eqRows(s), shp = drawnShape(ctx), vw = viewOf(ctx);
       FS.head(ctx, { kinds: SHAPES, shape: shapeOf(ctx), view: canView(s) ? vw || '' : null, hide: v.host.clientHeight < 250 });
       ctx._fsDrawn = shp;

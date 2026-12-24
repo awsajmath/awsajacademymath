@@ -62,7 +62,7 @@ L = dict(
              a="4 × 6 = 24. 24 − 5 = 19 chairs.",
              notes="Partners: Step 1 (all the chairs) 4 × 6 = 24. Step 2 (take the empty ones) 24 − 5 = 19. Check: 19 + 5 = 24."),
         dict(prompt="18 students go on a trip. 3 more come. 3 sit in each car. Find how many cars.",
-             svg=bar([(3, "3")] * 7, whole="18 + 3", w=230, h=60), work=STEP(f'18 + 3 = {BOX}', f'{BOX} ÷ 3 = {BOX}'),
+             svg=bar([(3, "3"), (3, "3"), (15, "…", "#fff")], whole="18 + 3", w=230, h=60), work=STEP(f'18 + 3 = {BOX}', f'{BOX} ÷ 3 = {BOX}'),
              a="18 + 3 = 21. 21 ÷ 3 = 7 cars.",
              notes="ASK: 'How many students in all?' (21.) 'How many groups of 3 in 21?' (7.) SAY: 'First I added. Then I divided.'"),
         dict(prompt="Mona reads 12 pages on Sunday and 15 pages on Monday. The book has 40 pages. Find how many pages are left.",
@@ -81,7 +81,7 @@ L = dict(
         dict(stars=1, prompt="A box has 10 pens. Ahmed buys 3 boxes. He gives away 8 pens. Find how many pens he has now.",
              svg=bar([(22, "n"), (8, "8", G)], whole="3 × 10", w=230, h=60), work=STEP(f'3 × 10 = {BOX}', f'{BOX} − 8 = {BOX}'), a="3 × 10 = 30. 30 − 8 = 22 pens."),
         dict(stars=1, prompt="16 boys and 12 girls make teams of 4. Find how many teams there are.",
-             svg=bar([(4, "4")] * 7, whole="16 + 12", w=230, h=60), work=STEP(f'16 + 12 = {BOX}', f'{BOX} ÷ 4 = {BOX}'), a="16 + 12 = 28. 28 ÷ 4 = 7 teams."),
+             svg=bar([(4, "4"), (4, "4"), (20, "…", "#fff")], whole="16 + 12", w=230, h=60), work=STEP(f'16 + 12 = {BOX}', f'{BOX} ÷ 4 = {BOX}'), a="16 + 12 = 28. 28 ÷ 4 = 7 teams."),
         dict(stars=2, prompt="Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left.",
              svg=bar([(8, "8"), (8, "8"), (8, "8"), (16, "n", G)], whole="QR 40", w=230, h=60),
              work=STEP(f'3 × 8 = {BOX}', f'40 − {BOX} = {BOX}'), a="3 × 8 = 24. 40 − 24 = 16. n = QR 16."),
@@ -108,7 +108,7 @@ L = dict(
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 
 # ---------- custom guide (Guide D format), 3.OA.D.8 / EE.3.OA.7, keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.OA.D.8"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.OA.D.8"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A two-step problem needs 2 calculations: find the hidden number first, then answer the question: “First I ___. Then I ___. The answer is ___.”</p>

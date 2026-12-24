@@ -1,0 +1,428 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 5 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5.",
+   "5 dots."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-3, -3, 144, 144]},
+    {"k": "own", "crop": [-3, -3, 144, 144], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 30], ["t", 105.4, 32.6, "2", "k", 30], ["t", 69, 69, "3", "k", 30], ["t", 32.6, 105.4, "4", "k", 30], ["t", 105.4, 105.4, "?", "k", 20]]},
+    {"k": "own", "crop": [-3, -3, 144, 144], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 30], ["t", 105.4, 32.6, "2", "k", 30], ["t", 69, 69, "3", "k", 30], ["t", 32.6, 105.4, "4", "k", 30], ["t", 105.4, 105.4, "5", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many stars there are.",
+  "steps": [
+   "Count the top row. How many stars?",
+   "4 on top. Keep counting. How many?",
+   "So there are 7 stars. Circle 7."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4.",
+   "5, 6, 7.",
+   "7 stars."
+  ],
+  "answer": "There are 7 stars.",
+  "pic": {
+   "fp": "3lvmf0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 282, 246], "marks": [["t", 32, 33, "1", "k", 26], ["t", 102, 33, "2", "k", 26], ["t", 172, 33, "3", "k", 26], ["t", 242, 33, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -2, 282, 246], "marks": [["t", 32, 33, "1", "k", 26], ["t", 102, 33, "2", "k", 26], ["t", 172, 33, "3", "k", 26], ["t", 242, 33, "4", "k", 26], ["t", 32, 103, "5", "k", 26], ["t", 102, 103, "6", "k", 26], ["t", 172, 103, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -2, 282, 246], "marks": [["t", 32, 33, "1", "k", 26], ["t", 102, 33, "2", "k", 26], ["t", 172, 33, "3", "k", 26], ["t", 242, 33, "4", "k", 26], ["t", 32, 103, "5", "k", 26], ["t", 102, 103, "6", "k", 26], ["t", 172, 103, "7", "b", 34], ["path", "M111 148h52a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the teddy and the feather.",
+   "The heavier side goes down. Which is down?",
+   "So the teddy is heavier. Circle it."
+  ],
+  "why": "The heavier side of a balance goes down.",
+  "say": [
+   "The teddy goes down.",
+   "The teddy is heavier."
+  ],
+  "answer": "The teddy is heavier. Its side is down.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 14, 372, 196]},
+    {"k": "own", "crop": [-4, 14, 372, 196], "marks": [["arrow", 20, 100, 20, 150, "k"], ["arrow", 228, 96, 228, 46, "k"]]},
+    {"k": "own", "crop": [-4, 14, 372, 196], "marks": [["path", "M13 54h120a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-120a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Point and say: apple, banana.",
+   "Apple, banana goes again.",
+   "What comes after the apple? Look.",
+   "So the banana comes next. Circle it."
+  ],
+  "why": "The part that goes again is: apple, banana.",
+  "say": [
+   "Apple, banana.",
+   "After the apple comes the banana."
+  ],
+  "answer": "The banana comes next. It is picture B.",
+  "pic": {
+   "fp": "d5dta9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 356, 190]},
+    {"k": "own", "crop": [-4, -4, 356, 190], "marks": [["ring", 3, -1, 110, 60], ["ring", 119, -1, 110, 60]]},
+    {"k": "own", "crop": [-4, -4, 356, 190], "marks": [["oval", 6, 1, 50, 56], ["oval", 122, 1, 50, 56], ["oval", 238, 1, 50, 56]]},
+    {"k": "own", "crop": [-4, -4, 356, 190], "marks": [["fill", 299, 9, 40, 40, "w"], ["paint", "M298.4 44.4C298.4 43.3 299.3 42.4 300.3 42.4H301.8C302.9 42.4 303.7 43.3 303.7 44.4C303.7 45.4 302.9 46.3 301.8 46.3H300.3C299.3 46.3 298.4 45.4 298.4 44.4Z", "o"], ["paint", "M324.6 32.0H338.5C339.5 32.0 340.0 30.7 339.3 29.9L336.1 26.6C333.6 23.9 329.5 23.9 327.0 26.6L323.8 29.9C323.0 30.7 323.6 32.0 324.6 32.0Z", "y", 1], ["paint", "M302.5 32.0H316.4C317.4 32.0 317.9 30.7 317.2 29.9L314.0 26.6C311.5 23.9 307.4 23.9 304.9 26.6L301.7 29.9C300.9 30.7 301.5 32.0 302.5 32.0Z", "y", 1], ["paint", "M320.0 8.4C327.3 7.4 331.8 26.0 328.5 33.5C325.2 41.0 318.2 42.6 310.7 45.5C309.9 45.9 309.0 46.0 308.2 46.0C305.4 46.0 303.8 48.3 302.8 45.5C301.4 41.7 303.2 37.5 306.8 36.1C310.8 34.6 312.9 31.6 314.5 27.6C316.1 23.4 316.2 21.7 316.2 17.3C316.2 13.7 315.9 9.0 320.0 8.4Z", "w"], ["paint", "M328.5 33.5L314.6 27.1C313.0 30.7 310.1 33.6 306.4 35.0C302.2 36.7 299.3 41.2 301.7 45.9C306.3 55.2 328.5 45.8 328.5 33.5Z", "y", 1], ["paint", "M329.7 44.4L314.7 27.1H327.9C331.0 27.2 333.5 29.9 333.5 33.1V44.2C333.5 46.2 331.7 46.8 329.7 44.4Z", "y"], ["path", "M247 70h86a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-86a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: what we pass first.",
+  "steps": [
+   "Put your finger on the house.",
+   "Go along the road. What is first?",
+   "So you pass the shop first. Circle it."
+  ],
+  "why": "First means the one we get to before the others.",
+  "say": [
+   "Start at the house.",
+   "Go along the road.",
+   "First is the shop."
+  ],
+  "answer": "We pass the shop first.",
+  "pic": {
+   "fp": "yc8hnx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 424, 284], "marks": [["path", "M37 29h62a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-2, -2, 424, 284], "marks": [["path", "M66 140L150 140M144.6 134.9L152 140L144.6 145.1", "r"]]},
+    {"k": "own", "crop": [-2, -2, 424, 284], "marks": [["path", "M66 140L150 140M144.6 134.9L152 140L144.6 145.1", "r"], ["path", "M132 177h61a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-61a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: what comes first.",
+  "steps": [
+   "Look at the egg and the chick.",
+   "Where does the chick come from?",
+   "So the egg comes first. Circle it."
+  ],
+  "why": "The chick comes out of the egg.",
+  "say": [
+   "First the egg.",
+   "Then the chick."
+  ],
+  "answer": "The egg comes first. Then the chick comes out.",
+  "pic": {
+   "fp": "pp5vm0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 168, 342]},
+    {"k": "own", "crop": [-6, -6, 168, 342], "marks": [["ring", 22, 192, 116, 126]]},
+    {"k": "own", "crop": [-6, -6, 168, 342], "marks": [["path", "M42 17h72a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: where Red Riding Hood is going.",
+  "steps": [
+   "Find Red Riding Hood.",
+   "Follow the path. Where does it end?",
+   "So the path ends at Grandma's house."
+  ],
+  "why": "The end of the path is where we are going.",
+  "say": [
+   "Start here.",
+   "Follow the path.",
+   "It ends at Grandma's house."
+  ],
+  "answer": "Red Riding Hood is going to Grandma's house.",
+  "pic": {
+   "fp": "jlcdd5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["ring", 64, 172, 60, 80]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["path", "M126 192Q155 175.4 185 134.4Q257.5 99.4 330 198.4Q402.5 233.4 475 134.4Q505 119 528 126M522.3 117.8L530 127L518.6 130.9", "r"]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["path", "M126 192Q155 175.4 185 134.4Q257.5 99.4 330 198.4Q402.5 233.4 475 134.4Q505 119 528 126M522.3 117.8L530 127L518.6 130.9", "r"], ["path", "M546 65h94a14 14 0 0 1 14 14v85a14 14 0 0 1 -14 14h-94a14 14 0 0 1 -14 -14v-85a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the order on the path.",
+  "steps": [
+   "Put your finger on Red Riding Hood.",
+   "Follow the path. What is first?",
+   "Trees. Then ducks. What is next?",
+   "So it is trees, ducks, wolf, Grandma's house."
+  ],
+  "why": "The path shows what comes first, next and last.",
+  "say": [
+   "First the trees.",
+   "Then the ducks and the wolf.",
+   "Last is Grandma's house."
+  ],
+  "answer": "The order is trees, ducks, wolf, Grandma's house.",
+  "pic": {
+   "fp": "tl4jbm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["ring", 64, 172, 60, 80]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 185, 262, "?", "k", 30]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 185, 262, "1", "k", 30], ["t", 330, 75, "2", "k", 30], ["t", 476, 278, "?", "k", 30]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 185, 262, "1", "b", 34], ["t", 330, 75, "2", "b", 34], ["t", 476, 278, "3", "b", 34], ["t", 594, 192, "4", "b", 34]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: what comes after the ducks.",
+  "steps": [
+   "Find the ducks on the map.",
+   "Follow the path. What comes next?",
+   "So the wolf comes next. Circle it."
+  ],
+  "why": "After means the next thing on the path.",
+  "say": [
+   "First the ducks.",
+   "Then the wolf."
+  ],
+  "answer": "The wolf comes after the ducks.",
+  "pic": {
+   "fp": "1eqxqfq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["oval", 262, 83, 136, 82]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["oval", 262, 83, 136, 82], ["path", "M336 203Q402.5 233.4 426 200M416.6 200.7L428 197L427.3 209.0", "r"]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["path", "M336 203Q402.5 233.4 426 200M416.6 200.7L428 197L427.3 209.0", "r"], ["path", "M431 149h88a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: where to draw the park.",
+  "steps": [
+   "Follow the path to the end.",
+   "What is missing? It is the park.",
+   "So draw the park in the box."
+  ],
+  "why": "The park is at the end of the path.",
+  "say": [
+   "The path ends here.",
+   "The park goes here."
+  ],
+  "answer": "The park is in the box at the end of the path.",
+  "pic": {
+   "fp": "4kfj3e",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["path", "M126 192Q155 175.4 185 134.4Q257.5 99.4 330 198.4Q402.5 233.4 475 134.4Q505 119 528 126M522.3 117.8L530 127L518.6 130.9", "r"]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 594, 125, "?", "k", 30]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["paint", "M542.08 134.0a51.919999999999995 31.86 0 1 0 103.83999999999999 0a51.919999999999995 31.86 0 1 0 -103.83999999999999 0Z", "g"], ["line", 549.2, 141.3, 559.8, 88.2, "r"], ["line", 591.6, 141.3, 581.0, 88.2, "r"], ["line", 559.8, 88.2, 581.0, 88.2, "r"], ["line", 570.4, 90.6, 570.4, 117.7, "k"], ["line", 564.5, 120.1, 576.3, 120.1, "k"], ["line", 607.0, 94.1, 607.0, 142.5, "b"], ["path", "M607.0 94.1Q623.5 101.2 640.0 142.5", "b"]]}
+   ]
+  },
+  "note": "Any drawing of a park is right: a swing, a slide or trees."
+ },
+ "wedo-2": {
+  "goal": "We find: where the bear hunt ends.",
+  "steps": [
+   "Start at the grass.",
+   "Follow the path. Where does it end?",
+   "So the path ends at the cave."
+  ],
+  "why": "The end of the path is the last place.",
+  "say": [
+   "Start at the grass.",
+   "Follow the path.",
+   "It led me to the cave."
+  ],
+  "answer": "The map ends at the cave.",
+  "pic": {
+   "fp": "1gckrie",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["ring", 4, 86, 122, 82]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["path", "M46 201Q112.5 233.4 185 134.4Q257.5 99.4 330 198.4Q402.5 233.4 475 134.4Q505 119 524 124M518.3 115.8L526 125L514.6 128.9", "r"]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["path", "M46 201Q112.5 233.4 185 134.4Q257.5 99.4 330 198.4Q402.5 233.4 475 134.4Q505 119 524 124M518.3 115.8L526 125L514.6 128.9", "r"], ["path", "M544 72h97a14 14 0 0 1 14 14v67a14 14 0 0 1 -14 14h-97a14 14 0 0 1 -14 -14v-67a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the way on the story map.",
+  "steps": [
+   "Start at the house.",
+   "Follow the path. What is first?",
+   "A cow. Then ducks. What is next?",
+   "So 1 way is: cow, ducks, sheep, school."
+  ],
+  "why": "A story map shows what comes first, next and last.",
+  "say": [
+   "First the cow.",
+   "Then the ducks and the sheep.",
+   "Last is the school."
+  ],
+  "answer": "We go past the cow, the ducks and the sheep to the school.",
+  "pic": {
+   "fp": "6tac5i",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["ring", 10, 66, 112, 112]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 185, 276, "?", "k", 30]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 185, 276, "1", "k", 30], ["t", 330, 75, "2", "k", 30], ["t", 476, 272, "?", "k", 30]]},
+    {"k": "own", "crop": [-2, -2, 664, 324], "marks": [["t", 185, 276, "1", "b", 34], ["t", 330, 75, "2", "b", 34], ["t", 476, 272, "3", "b", 34], ["t", 594, 192, "4", "b", 34]]}
+   ]
+  },
+  "note": "This is 1 way. With their own toys, children choose the places and the order. Any path they can tell is right."
+ },
+ "youdo-0": {
+  "goal": "We find: the way to Grandma's house.",
+  "steps": [
+   "Find Red Riding Hood.",
+   "Draw on the path. Go around.",
+   "So draw to the end. Grandma's house!"
+  ],
+  "why": "The path goes from Red Riding Hood to Grandma's house.",
+  "say": [
+   "Start here.",
+   "Stay on the path.",
+   "Stop at Grandma's house."
+  ],
+  "answer": "The line goes along the path to Grandma's house.",
+  "pic": {
+   "fp": "1b8tzqj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["ring", 24, 122, 54, 68]]},
+    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["path", "M80 151.2L346 151.2Q402 151.2 402 214.2M407.1 208.6L402 216L396.9 208.6", "b"]]},
+    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["path", "M80 151.2L346 151.2Q402 151.2 402 214.2Q402 277.2 346 277.2L104 277.2L104 294M109.1 288.6L104 296L98.9 288.6", "b"], ["path", "M62 297h75a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-75a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: what comes after the river.",
+  "steps": [
+   "Find the river.",
+   "Follow the path. What comes next?",
+   "So the mud comes next. Circle it."
+  ],
+  "why": "After means the next thing on the path.",
+  "say": [
+   "First the river.",
+   "Then the mud."
+  ],
+  "answer": "The mud comes after the river.",
+  "pic": {
+   "fp": "1xg6i1m",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["ring", 178, 26, 58, 110]]},
+    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["ring", 178, 26, 58, 110], ["path", "M196 151.2L296 151.2M290.6 146.1L298 151.2L290.6 156.3", "r"]]},
+    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["path", "M196 151.2L296 151.2M290.6 146.1L298 151.2L290.6 156.3", "r"], ["path", "M276 45h82a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the end of the path.",
+  "steps": [
+   "Put your finger on the green dot.",
+   "Follow the path. Where does it end?",
+   "So the path ends at the park."
+  ],
+  "why": "The end of the path is the last place.",
+  "say": [
+   "Start at the green dot.",
+   "Follow the path.",
+   "It led me to the park."
+  ],
+  "answer": "The path ends at the park.",
+  "pic": {
+   "fp": "97e5at",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 564, 254], "marks": [["ring", 22, 137, 70, 36]]},
+    {"k": "own", "crop": [-2, -2, 564, 254], "marks": [["path", "M92 163Q127 151.75 160 105Q220 70 280 155Q340 190 400 105Q427 89.25 450 96M446.3 90.0L452 97L443.4 99.7", "r"]]},
+    {"k": "own", "crop": [-2, -2, 564, 254], "marks": [["path", "M92 163Q127 151.75 160 105Q220 70 280 155Q340 190 400 105Q427 89.25 450 96M446.3 90.0L452 97L443.4 99.7", "r"], ["path", "M470 60h71a14 14 0 0 1 14 14v57a14 14 0 0 1 -14 14h-71a14 14 0 0 1 -14 -14v-57a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: where the map leads.",
+  "steps": [
+   "Put your finger on the green dot.",
+   "Follow the path. Where does it end?",
+   "So it leads to the cave. Circle A."
+  ],
+  "why": "The end of the path is where the map leads.",
+  "say": [
+   "Start at the green dot.",
+   "Follow the path.",
+   "It led me to the cave."
+  ],
+  "answer": "The map leads to the cave. It is picture A.",
+  "pic": {
+   "fp": "18uggpu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 558, 520], "marks": [["ring", 88, 117, 74, 40]]},
+    {"k": "own", "crop": [-4, -2, 558, 520], "marks": [["path", "M150 136.8L410.7 136.8Q466.7 136.8 466.7 193.8Q466.7 250.8 410.7 250.8L166 250.8L166 272M172.8 265.1L166 275L159.2 265.1", "r"]]},
+    {"k": "own", "crop": [-4, -2, 558, 520], "marks": [["path", "M150 136.8L410.7 136.8Q466.7 136.8 466.7 193.8Q466.7 250.8 410.7 250.8L166 250.8L166 272M172.8 265.1L166 275L159.2 265.1", "r"], ["path", "M61 392h96a14 14 0 0 1 14 14v95a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-95a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: where the route ends.",
+  "steps": [
+   "Follow the path to the end.",
+   "What place is here? You choose.",
+   "So here is 1 way: a park."
+  ],
+  "why": "The route ends at the place you draw.",
+  "say": [
+   "Follow the path.",
+   "It led me to the park."
+  ],
+  "answer": "My route ends at the park.",
+  "pic": {
+   "fp": "ps3jzm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["path", "M82 151.2L346 151.2Q402 151.2 402 214.2Q402 277.2 346 277.2L127 277.2M132.4 282.3L125 277.2L132.4 272.1", "r"]]},
+    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["t", 127, 358, "?", "k", 30]]},
+    {"k": "own", "crop": [-2, -2, 424, 424], "marks": [["paint", "M76.4 365.8a50.599999999999994 31.049999999999997 0 1 0 101.19999999999999 0a50.599999999999994 31.049999999999997 0 1 0 -101.19999999999999 0Z", "g"], ["line", 83.3, 372.9, 93.7, 321.2, "r"], ["line", 124.7, 372.9, 114.3, 321.2, "r"], ["line", 93.7, 321.2, 114.3, 321.2, "r"], ["line", 104.0, 323.5, 104.0, 349.9, "k"], ["line", 98.2, 352.2, 109.8, 352.2, "k"], ["line", 139.7, 326.9, 139.7, 374.1, "b"], ["path", "M139.7 326.9Q155.8 333.9 171.8 374.1", "b"]]}
+   ]
+  },
+  "note": "Any place at the end of the path is right. The child says: It led me to ..."
+ }
+}

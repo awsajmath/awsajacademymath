@@ -125,7 +125,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Real square tiles on the picture: move each one off as you count.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and square tiles on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: count squares to find an area and the shaded shape on the grid (★★). Leave Talal (★★★) until counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Area 8 square units: counts squares.</li><li>A (10) is greater than B (9): compares by counting, not by looks.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Area 8 square units: counts squares.</li></ul>
 <h4>Show call</h4><p>Show Khadija's counters. “Is 20 the exact area? How do you know?” (No: gaps.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The area of the shape is ___ square units.” “Shape ___ has the greater area because ___.”</p><h4>Support</h4><p>Square tiles, squared paper, a pencil to dot each square.</p>""",
@@ -139,7 +139,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: area, unit square a
                        watch="Counting the lines or the edge. Response: “We count the squares inside, not the sides.”")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we name a shape.", point="4 equal sides and 4 square corners make a square.",
-        say="“Count the sides. Are they the same length?”", ell="Frame: “It is a square.”", tier2="Run a finger round the 4 sides.",
+        say="“Count the sides. Are they the same length?”", ell="Frame: “It is a square.”", tier2="Run a finger around the 4 sides.",
         watch="Calling it a rectangle only. Response: “A square is a special rectangle: all 4 sides are equal.”", tools=[{"k": "shapes2d"}]),
     _gd(intro="In this problem we compare 2 numbers.", point="15 is more than 12, so 15 &gt; 12. The open side faces the greater number.",
         say="“Which number is greater?”", ell="Frame: “15 is greater than 12.”", tier2="Show 15 and 12 on a number line.",

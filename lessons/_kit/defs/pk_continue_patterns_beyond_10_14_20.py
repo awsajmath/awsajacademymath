@@ -55,7 +55,7 @@ L = dict(
              a="14, 15, 16, 17 (shortest first)",
              notes="Jumble 4 towers. Children put them in order, shortest first. Count each tower: '14 has 10 and 4.' "
                    "ASK: 'Is each one 1 more?' Point along: '14, 15, 16, 17.'"),
-        dict(prompt="Which birthday card is missing?", svg=ntrack(14, 18, s=96, hide=(16,)),
+        dict(prompt="Which birthday card is missing? Say it.", svg=ntrack(14, 18, s=96, hide=(16,)),
              a="16 is missing: 15, 16, 17",
              notes="Peg birthday cards 14 to 18 on a washing line. Take one away. ASK: 'Which card is missing? How do you know?' "
                    "Count along to the gap. Frame: '16 comes after 15 and before 17.'"),
@@ -72,7 +72,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Find the missing tower. Say: “___ comes after ___.”", svg=stairs(11, 15, missing=(13,), s=20, gap=60), work="", multistep=False,
-             a="13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15"),
+             a="13: “13 comes after 12 and before 14.”"),
     ],
 )
 

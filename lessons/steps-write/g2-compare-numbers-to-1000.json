@@ -171,21 +171,22 @@
   "answer": "757 > 747."
  },
  "youdo-2": {
-  "goal": "We find: <, > or = for 614 and 641.",
+  "goal": "We find: all the numbers less than 718.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "The hundreds are the same.",
-   "Compare the tens: 1 and 4.",
-   "1 is less than 4.",
-   "So write <: 614 < 641."
+   "Line up each number under 718. Start at the left.",
+   "634: hundreds 6 and 7. Less. 800: hundreds 8 and 7. Greater.",
+   "715: ones 5 and 8. Less. 720: tens 2 and 1. Greater.",
+   "66: no hundreds. Less. 1,000: 718 has no thousands. Greater.",
+   "So circle 634, 715 and 66."
   ],
-  "why": "The first different column decides: 4 tens is more than 1 ten.",
+  "why": "Compare each number with 718, from the left. The first different column decides.",
   "say": [
+   "Line up under 718.",
    "Start at the left.",
-   "First different column: the tens.",
-   "641 is greater than 614."
+   "Circle each one less than 718."
   ],
-  "answer": "614 < 641."
+  "answer": "634, 715 and 66.",
+  "note": "Some numbers are only in the card picture or choice chips."
  },
  "exit-0": {
   "goal": "We find: <, > or = for 538 and 583.",
@@ -222,25 +223,25 @@
    "Circle each one greater than 450."
   ],
   "answer": "540 and 454.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers. Some numbers are only in the card picture or choice chips."
+  "note": "Answer key is empty; the answer is worked out from the card numbers. Some numbers are only in the card picture or choice chips.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["450", "405", "540", "454", "445"]}, [{"k": "pv", "cols": "H T O", "rows": ["450", "405"], "hl": ["T"]}, {"k": "eq", "rows": ["405 < 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "540"], "hl": ["H"]}, {"k": "eq", "rows": ["540 > 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "454"], "hl": ["O"]}, {"k": "eq", "rows": ["454 > 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "445"], "hl": ["T"]}, {"k": "eq", "rows": ["445 < 450"]}], [{"k": "own", "marks": [["ring", 138, 8, 78, 54], ["ring", 265, 8, 78, 54]]}, {"k": "eq", "rows": ["540 > 450", "454 > 450"]}]]
  },
  "youdo-4": {
-  "goal": "We find: all the numbers less than 718.",
+  "goal": "We find: <, > or = for 614 and 641.",
   "steps": [
-   "Line up each number under 718. Start at the left.",
-   "634: hundreds 6 and 7. Less. 800: hundreds 8 and 7. Greater.",
-   "715: ones 5 and 8. Less. 720: tens 2 and 1. Greater.",
-   "66: no hundreds. Less. 1,000: 718 has no thousands. Greater.",
-   "So circle 634, 715 and 66."
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 1 and 4.",
+   "1 is less than 4.",
+   "So write <: 614 < 641."
   ],
-  "why": "Compare each number with 718, from the left. The first different column decides.",
+  "why": "The first different column decides: 4 tens is more than 1 ten.",
   "say": [
-   "Line up under 718.",
    "Start at the left.",
-   "Circle each one less than 718."
+   "First different column: the tens.",
+   "641 is greater than 614."
   ],
-  "answer": "634, 715 and 66.",
-  "note": "Some numbers are only in the card picture or choice chips."
+  "answer": "614 < 641."
  },
  "youdo-6": {
   "goal": "We find: the greatest number, 489, 498, 849 or 839.",
@@ -303,7 +304,21 @@
    "324 > 267."
   ],
   "answer": "A. 324 is greater than 267.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "ihfwrn",
+   "make": [
+    ["Build A: 3 flats, 2 rods and 4 cubes.", {"k": "gk", "p": [["b10", 3, 2, 4, {"lab": "A: 324"}]]}],
+    ["Build B: 2 flats, 6 rods and 7 cubes.", {"k": "gk", "p": [["col", ["b10", 3, 2, 4, {"lab": "A: 324"}], ["b10", 2, 6, 7, {"lab": "B: 267"}]]]}],
+    ["Look only at the flats. A flat is 100. Which number has more flats?", {"k": "gk", "p": [["col", ["b10", 3, 0, 0, {"lab": "A"}], ["b10", 2, 0, 0, {"lab": "B"}]]]}]
+   ],
+   "see": [
+    ["Look at the 2 charts. Read A: 324. Read B: 267.", {"k": "own"}],
+    ["A hundred is worth the most. Compare the hundreds first: 3 and 2.", {"k": "own", "marks": [["path", "M54,37 h172 v42 h-172 Z", "r"], ["path", "M54,127 h172 v72 h-172 Z", "r"]]}],
+    ["B has more tens and more ones. But 6 tens and 7 ones are less than 1 hundred.", {"k": "own", "marks": [["path", "M226,37 h172 v42 h-172 Z", "r"], ["path", "M226,127 h172 v72 h-172 Z", "r"], ["path", "M398,37 h172 v42 h-172 Z", "r"], ["path", "M398,127 h172 v72 h-172 Z", "r"]]}],
+    ["So use the hundreds. Circle A or B.", [{"k": "own", "marks": [["path", "M54,37 h172 v42 h-172 Z", "r"], ["path", "M54,127 h172 v72 h-172 Z", "r"]], "h": 170}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the greater number, A or B.",
@@ -319,7 +334,21 @@
    "203 > 198."
   ],
   "answer": "A. 203 > 198.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "ihfwrn",
+   "make": [
+    ["Build A: 2 flats and 3 cubes. There are no rods.", {"k": "gk", "p": [["b10", 2, 0, 3, {"lab": "A: 203"}]]}],
+    ["Build B: 1 flat, 9 rods and 8 cubes.", {"k": "gk", "p": [["col", ["b10", 2, 0, 3, {"lab": "A: 203"}], ["b10", 1, 9, 8, {"lab": "B: 198"}]]]}],
+    ["Look at the 9 rods in B. Do they make a full flat? You need 10 rods.", {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "9 rods"}], ["b10", 1, 0, 0, {"lab": "1 flat"}]]]}]
+   ],
+   "see": [
+    ["Look at the 2 charts. Count A: 203. Count B: 198.", {"k": "own"}],
+    ["Start with the hundreds. A has 2 hundreds. B has 1 hundred.", {"k": "own", "marks": [["path", "M54,37 h172 v42 h-172 Z", "r"], ["path", "M54,127 h172 v72 h-172 Z", "r"]]}],
+    ["B has 9 tens and A has none. But 9 tens and 8 ones are less than 1 hundred.", {"k": "own", "marks": [["path", "M226,37 h172 v42 h-172 Z", "r"], ["path", "M226,127 h172 v72 h-172 Z", "r"], ["path", "M398,37 h172 v42 h-172 Z", "r"], ["path", "M398,127 h172 v72 h-172 Z", "r"]]}],
+    ["So use the hundreds. Circle A or B.", [{"k": "own", "marks": [["path", "M54,37 h172 v42 h-172 Z", "r"], ["path", "M54,127 h172 v72 h-172 Z", "r"]], "h": 170}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: <, > or = for 392 and 300 + 90 + 2.",
@@ -334,7 +363,8 @@
    "300 + 90 + 2 is 392.",
    "392 = 392."
   ],
-  "answer": "392 = 300 + 90 + 2."
+  "answer": "392 = 300 + 90 + 2.",
+  "keep": [0, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "9", "2"], ["3", "9", "2"]], {"names": ["392", "parts"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "9", "2"], ["3", "9", "2"]], {"names": ["392", "parts"]}], ["eq", "{r:392} = {b:300 + 90 + 2}", 40]]}]
  },
  "youdo-7": {
   "goal": "We find: which film is longer.",
@@ -349,7 +379,8 @@
    "2 hundreds is more.",
    "Film A is longer."
   ],
-  "answer": "Film A is longer: 200 > 185."
+  "answer": "Film A is longer: 200 > 185.",
+  "keep": [1, 3, {"k": "gk", "p": [["bar", [["Film A", [[200, "200 minutes", "r"]]], ["Film B", [[185, "185 minutes", "b"]]]], {}], ["eq", "200 {b:>} 185", 38], ["eq", "Film {b:A} is longer.", 30]]}]
  },
  "youdo-8": {
   "goal": "We find: a digit that makes 621 > 6?4 true.",
@@ -367,5 +398,50 @@
    "Write 0 or 1."
   ],
   "answer": "The digit is 0 or 1: 621 > 604 and 621 > 614."
+ },
+ "warm-0": {
+  "goal": "We find: 45 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 + 3 = 7 tens.",
+   "The ones stay the same: 5.",
+   "So 45 + 30 = 75."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "45 + 30 = 75."
+  ],
+  "answer": "45 + 30 = 75."
+ },
+ "warm-3": {
+  "goal": "We find: 10 more than 46.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "4 tens and 1 more is 5 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 46 is 56."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 46 + 10.",
+   "10 more than 46 is 56."
+  ],
+  "answer": "10 more than 46 is 56."
+ },
+ "warm-2": {
+  "goal": "We find: 50 more than 150.",
+  "steps": [
+   "150 is 1 hundred and 50.",
+   "50 and 50 more make 100.",
+   "So 50 more than 150 is 200."
+  ],
+  "why": "Two 50s make 1 hundred.",
+  "say": [
+   "Start at 150.",
+   "Jump on 50.",
+   "50 more than 150 is 200."
+  ],
+  "answer": "50 more than 150 is 200."
  }
 }

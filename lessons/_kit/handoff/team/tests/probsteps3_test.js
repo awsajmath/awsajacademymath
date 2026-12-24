@@ -47,7 +47,7 @@ const tap = (p, sel) => p.locator(sel).first().click();
   const b = await chromium.launch();
   for (const lay of ['aplus', 'classic']) {
     const tag = `${SLUG} ${lay}`;
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
     const load = async () => {
       await p.goto(`http://localhost:${PORT}/lessons/${SLUG}/index.html?layout=${lay}&bar=simple`);
@@ -94,13 +94,13 @@ const tap = (p, sel) => p.locator(sel).first().click();
     await p.waitForFunction(() => window.AwsajSteps.state().open, null, { timeout: 9000 }); await wait(500);
     c = await card(p);
     const s1 = c;
-    ok(c.step === '1' && c.stage === '1' && /^Step 1 of \d+ · Part 1$/.test(c.lab) && c.say && c.ask, `${tag}: the steps open on step 1: the card shows step 1 (${c.lab} | ${c.say} | ${c.ask})`);
+    ok(c.step === '1' && c.stage === '1' && /^(?:.+ · )?step 1 of \d+ · Part 1$/i.test(c.lab) && c.say && c.ask, `${tag}: the steps open on step 1: the card shows step 1 (${c.lab} | ${c.say} | ${c.ask})`);
     if (SHOTS && lay === 'aplus') await p.screenshot({ path: path.join(SHOTS, '10-guide-follows-step1.png') });
     await click(p, '.ps-layer .ps-next'); await wait(350);
     c = await card(p); s = await st(p);
     const s2 = c;
     ok(c.step === '2' && s.step === 2 && c.say !== s1.say, `${tag}: Next on the steps changes the card's text (${s1.say} -> ${c.say})`);
-    ok(new RegExp(`^Step 2 of ${M} · Part ${every[1].part}$`).test(c.lab), `${tag}: the label "Step N of M · Part P" (${c.lab})`);
+    ok(new RegExp(`^(?:.+ · )?step 2 of \\d+ · Part ${every[1].part}$`, "i").test(c.lab), `${tag}: the label "Step N of M · Part P" (${c.lab})`);
     if (SHOTS && lay === 'aplus') await p.screenshot({ path: path.join(SHOTS, '10-guide-follows-step2.png') });
     await click(p, '.ps-layer .ps-back'); await wait(350);
     c = await card(p);

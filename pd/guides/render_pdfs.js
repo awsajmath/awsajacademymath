@@ -31,7 +31,7 @@ const pages = buf => (buf.toString('latin1').match(/\/Type\s*\/Page(?!s)/g) || [
   await p.setContent(`<!DOCTYPE html><html><head><link rel="stylesheet" href="file://${DIR}/guides.css"><style>
     ol{list-style:none;padding:0;columns:2;column-gap:8mm}li{display:flex;gap:4mm;align-items:center;margin:0 0 5mm;break-inside:avoid;font-size:12pt}
     small{color:#6B6158;font-size:10pt}</style></head><body><main class="sheet">
-    <div class="hero" style="--gc:#F6C96A;padding:8mm"><span class="disc" style="background:#1A1614;color:#F6C96A">A</span><div><p class="kick">Awsaj Academy Math · December 2026</p><h1 style="font-size:28pt">Reference guides</h1><p class="sub">Ten guides, one page each. Start with 1 and 2: the lesson and the pathways.</p></div></div>
+    <div class="hero" style="--gc:#F6C96A;padding:8mm"><span class="disc" style="background:#1A1614;color:#F6C96A">E</span><div><p class="kick">Elementary Math · December 2026</p><h1 style="font-size:28pt">Reference guides</h1><p class="sub">Ten guides, one page each. Start with 1 and 2: the lesson and the pathways.</p></div></div>
     <ol>${rows}</ol>
     <div class="tips"><b>Online.</b> Every guide is also a web page, linked from the PD page on the site.</div></main></body></html>`, { waitUntil: 'load' });
   await p.evaluate(() => document.fonts.ready);

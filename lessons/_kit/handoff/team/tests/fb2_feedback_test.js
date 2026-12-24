@@ -127,7 +127,7 @@ function common(it, L, tag, msg) {
     // with ⚙ New tools (beta) on (the default), counters open as a kit mat window whose title bar has its own 💬
     const kit = await p.evaluate(() => !!(window.AwsajTK && window.AwsajTK.beta && window.AwsajTK.beta()));
     if (kit) {
-      const w = await p.evaluate(() => { const b = [...document.querySelectorAll('.panel .ph .pfb, .panel .wyfb')].find(x => x.getBoundingClientRect().width > 0); return { fb: !!b }; });
+      const w = await p.evaluate(() => { const b = [...document.querySelectorAll('.panel .ph .pfb, .panel .wyfb, .wy [data-dm="fb"]')].find(x => x.getBoundingClientRect().width > 0); return { fb: !!b }; });
       ok(w.fb, `${slug}: counters (kit window) has a visible 💬 ${JSON.stringify(w)}`);
       // the old on-slide pieces (⚙ New tools (beta) off) keep their own 💬 ✕ chip: test them too
       await p.evaluate(() => { document.querySelectorAll('.panel').forEach(x => x.remove()); window.AwsajTK.setBeta(false); window.AwsajPlayer.TOOLS.counters[1]({ k: 'counters', n: 6, rows: 3 }); });
@@ -175,10 +175,10 @@ function common(it, L, tag, msg) {
     await p.click('#fbBtn'); await p.waitForTimeout(150);
     await p.click('#fbScope button[data-s="general"]');
     d = await dlg(p);
-    ok(d.scope === 'general' && d.tags.includes('Idea') && d.tags.includes('Bug'), `${slug}: general scope ${JSON.stringify(d)}`);
+    ok(d.scope === 'general' && d.tags.includes('Idea to improve') && d.tags.includes('Bug'), `${slug}: general scope ${JSON.stringify(d)}`);
     await p.screenshot({ path: path.join(OUT, `${slug}_general_dialog.png`) });
-    it = await send(p, rec, 'Idea');
-    common(it, L, 'Idea', `${slug} general`);
+    it = await send(p, rec, 'Idea to improve');
+    common(it, L, 'Idea to improve', `${slug} general`);
     ok(it && it.type === 'general' && /General feedback/.test(it.note), `${slug}: general payload`);
 
     // 6. student sheet: 💬 by each problem number
@@ -256,14 +256,14 @@ function common(it, L, tag, msg) {
     await p.screenshot({ path: path.join(OUT, 'home_button.png') });
     await p.click('#sfbBtn'); await p.waitForTimeout(150);
     await p.screenshot({ path: path.join(OUT, 'home_dialog.png') });
-    await p.click('#sfbM .tags button[data-t="Idea"]'); await p.fill('#sfbText', 'fb2 test: home idea'); await p.fill('#sfbName', 'Test');
+    await p.click('#sfbM .tags button[data-t="Idea to improve"]'); await p.fill('#sfbText', 'fb2 test: home idea'); await p.fill('#sfbName', 'Test');
     await p.click('#sfbSend'); await p.waitForTimeout(400);
     const it = rec.posts.find(x => x.lesson === 'site');
-    ok(it && it.type === 'general' && it.view === 'home' && it.tags[0] === 'Idea' && it.text === 'fb2 test: home idea' && it.teacher === 'Test' && !('name' in it) && /^site /.test(it.version) && it.ua && it.cid && it.url,
+    ok(it && it.type === 'general' && it.view === 'home' && it.tags[0] === 'Idea to improve' && it.text === 'fb2 test: home idea' && it.teacher === 'Test' && !('name' in it) && /^site /.test(it.version) && it.ua && it.cid && it.url,
       `home: general payload ${JSON.stringify(it)}`);
     ok(await p.evaluate(() => getComputedStyle(document.querySelector('#sfbBtn .ct')).display === 'none'), 'home: no waiting count when nothing waits');
     hmock.fb = 'missing';                       // the route missing: the note waits here, and the pill shows the count
-    await p.click('#sfbBtn'); await p.click('#sfbM .tags button[data-t="Bug"]'); await p.click('#sfbSend'); await p.waitForTimeout(400);
+    await p.click('#sfbBtn'); await p.click('#sfbM .tags button[data-t="Other"]'); await p.click('#sfbSend'); await p.waitForTimeout(400);
     ok(await p.evaluate(() => document.querySelector('#sfbBtn .ct').textContent === '1' && getComputedStyle(document.querySelector('#sfbBtn .ct')).display !== 'none'
       && JSON.parse(localStorage.getItem('awsaj_feedback_queue')).length === 1), 'home: offline note waits, count shown');
     ok(!rec.errs.length, `home: errors ${rec.errs.join(' | ')}`);

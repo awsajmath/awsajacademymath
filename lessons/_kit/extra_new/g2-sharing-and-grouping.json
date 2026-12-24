@@ -1,0 +1,378 @@
+{
+ "id": "G2_Sharing_and_grouping",
+ "module": "g2_sharing_and_grouping",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Use the bar model. Write the number in each part.\", svg=cbar(4, whole=28, bw=80, write=True), work=DIV(28, 4), a=\"7\", notes=\"The whole 28 is shared into 4 equal parts. 7 × 4 = 28, so 7 in each part.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 28, &quot;groups&quot;: 4, &quot;each&quot;: 7}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 28, &quot;groups&quot;: 4, &quot;each&quot;: 7}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 7, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 28}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem we use a bar model.</p><h4>Teaching point</h4><p>The whole is 28, split into 4 equal parts. 4 × 7 = 28, so 7 in each part.</p><h4>How to do it</h4><ol><li>The whole is 28.</li><li>There are 4 parts.</li><li>Think: ___ × 4 = 28. 7 × 4 = 28.</li><li>7 in each part.</li></ol><h4>ELL access</h4><p>Students say: “The whole is 28. / *4 equal parts*. / Divide undoes multiply. | [7] × 4 = 28, / so 28 ÷ 4 = [7]. / [7] in each part.”</p><h4>Tier 2-3 access</h4><p>Give the fact: 7 × 4 = 28 is written. Student writes the number in each part.</p><h4>Watch for</h4><p>Writing 24 (28 − 4). Response: “Equal parts that make 28.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 28, &quot;groups&quot;: 4, &quot;each&quot;: 7}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 28}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 28 counters and 4 paper circles.</li><li>Deal 1 counter into each circle, again and again.</li><li>Stop when none are left.</li><li>Count 1 circle.</li></ol><h5>Visual</h5><ol><li>Point to 28 above the bar.</li><li>Count the 4 equal parts.</li><li>Find the number for each part so the 4 parts make 28.</li></ol><h5>Teacher words</h5><p>“We know the number of groups (4). Sharing finds how many in each: 28 ÷ 4 = 7.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer to 28 \\u00f7 4 on your fingers or a card.&quot;, &quot;choices&quot;: [6, 7, 8], &quot;answer&quot;: 7, &quot;correct_when&quot;: &quot;Shows 7 (fingers or the 7 card): 7&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 28, &quot;groups&quot;: 4, &quot;each&quot;: 7}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the number in each part.",
+    "steps": [
+     "The whole is 28. There are 4 equal parts.",
+     "Think: ? × 4 = 28.",
+     "7 × 4 = 28.",
+     "So 28 ÷ 4 = 7. Write 7 in each part."
+    ],
+    "why": "4 parts of 7 make 28.",
+    "say": [
+     "7 × 4 = 28.",
+     "So 28 ÷ 4 = 7.",
+     "7 in each part."
+    ],
+    "answer": "28 ÷ 4 = 7.",
+    "ask": "Use the bar model. Write the number in each part. // 28 ÷ 4 = [7]",
+    "pic": {
+     "fp": "nd0114",
+     "first": true,
+     "make": [
+      [
+       "Take 28 counters. Share them into 4 equal groups.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 7,
+        "done": 0
+       }
+      ],
+      [
+       "Give 1 to each group, again and again. How many are in each group?",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 7,
+        "names": [
+         "?",
+         "?",
+         "?",
+         "?"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bar. The whole is 28.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count the equal parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          44,
+          78,
+          "1",
+          "n",
+          30
+         ],
+         [
+          "t",
+          124,
+          78,
+          "2",
+          "n",
+          30
+         ],
+         [
+          "t",
+          204,
+          78,
+          "3",
+          "n",
+          30
+         ],
+         [
+          "t",
+          284,
+          78,
+          "4",
+          "n",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "4 equal parts make 28. ? × 4 = 28",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           44,
+           78,
+           "?",
+           "b",
+           36
+          ],
+          [
+           "t",
+           124,
+           78,
+           "?",
+           "b",
+           36
+          ],
+          [
+           "t",
+           204,
+           78,
+           "?",
+           "b",
+           36
+          ],
+          [
+           "t",
+           284,
+           78,
+           "?",
+           "b",
+           36
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? × 4 = 28"
+         ]
+        }
+       ]
+      ],
+      [
+       "So find the number. Write it in each part.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           44,
+           78,
+           "?",
+           "b",
+           36
+          ],
+          [
+           "t",
+           124,
+           78,
+           "?",
+           "b",
+           36
+          ],
+          [
+           "t",
+           204,
+           78,
+           "?",
+           "b",
+           36
+          ],
+          [
+           "t",
+           284,
+           78,
+           "?",
+           "b",
+           36
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "28 ÷ 4 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own"
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          44,
+          78,
+          "?",
+          "b",
+          36
+         ],
+         [
+          "t",
+          124,
+          78,
+          "?",
+          "b",
+          36
+         ],
+         [
+          "t",
+          204,
+          78,
+          "?",
+          "b",
+          36
+         ],
+         [
+          "t",
+          284,
+          78,
+          "?",
+          "b",
+          36
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "? × 4 = 28"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          44,
+          78,
+          "7",
+          "b",
+          36
+         ],
+         [
+          "t",
+          124,
+          78,
+          "7",
+          "b",
+          36
+         ],
+         [
+          "t",
+          204,
+          78,
+          "7",
+          "b",
+          36
+         ],
+         [
+          "t",
+          284,
+          78,
+          "7",
+          "b",
+          36
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "7 × 4 = 28"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          44,
+          78,
+          "7",
+          "b",
+          36
+         ],
+         [
+          "t",
+          124,
+          78,
+          "7",
+          "b",
+          36
+         ],
+         [
+          "t",
+          204,
+          78,
+          "7",
+          "b",
+          36
+         ],
+         [
+          "t",
+          284,
+          78,
+          "7",
+          "b",
+          36
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "28 ÷ 4 = 7"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "28 split into 4 equal parts.",
+    "ask": "What is 28 ÷ 4?",
+    "right": "7",
+    "mistake": "Writing 24: 28 − 4."
+   },
+   "materials": "28 counters, 4 paper rings"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"18 children make teams of 3. How many teams? Is it sharing or grouping?\", work=DIV(18, 3) + fr(pick(\"sharing\", \"grouping\")), a=\"6 teams. Grouping.\", notes=\"We know the size of each team (3), so it is grouping. Count in 3s to 18: 6 teams.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 18, &quot;each&quot;: 3, &quot;groups&quot;: 6}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 18, &quot;each&quot;: 3, &quot;groups&quot;: 6}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 3, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 18}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we decide: sharing or grouping.</p><h4>Teaching point</h4><p>We know each team has 3: grouping. Count in 3s to 18: 6 teams.</p><h4>How to do it</h4><ol><li>Read: teams of 3.</li><li>We know the size: grouping.</li><li>3, 6, 9, 12, 15, 18: 6 teams.</li></ol><h4>ELL access</h4><p>Students say: “Teams of 3: / I know the *size*. | 3, 6, 9, 12, 15, 18. / 18 ÷ 3 = [6] teams. / It is [grouping].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: sharing or grouping. Ask, do we know the number of teams or the size of a team?</p><h4>Watch for</h4><p>Writing 3 teams. Response: “3 is the size. Count the teams.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 18, &quot;each&quot;: 3, &quot;groups&quot;: 6}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 18, &quot;step&quot;: 3, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 3, &quot;3&quot;], [3, 6, &quot;3&quot;], [6, 9, &quot;3&quot;], [9, 12, &quot;3&quot;], [12, 15, &quot;3&quot;], [15, 18, &quot;3&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 18 counters for the children.</li><li>Move 3 counters at a time onto a paper circle.</li><li>Count the circles.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 18.</li><li>Jump 3 at a time from 0 to 18.</li><li>Count the jumps.</li></ol><h5>Teacher words</h5><p>“We know the size of each group (3). Grouping finds how many groups: 18 ÷ 3 = 6.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer to 18 \\u00f7 3 on your fingers or a card.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;correct_when&quot;: &quot;Shows 6 (fingers or the 6 card): 6 teams. Grouping.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 18, &quot;each&quot;: 3, &quot;groups&quot;: 6}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many teams of 3 from 18 children. Is it sharing or grouping?",
+    "steps": [
+     "We know each team has 3. We make groups of 3: grouping.",
+     "Count in 3s to 18: 3, 6, 9, 12, 15, 18.",
+     "Count the groups: 6.",
+     "So 18 ÷ 3 = 6 teams. It is grouping."
+    ],
+    "why": "6 × 3 = 18.",
+    "say": [
+     "3, 6, 9, 12, 15, 18.",
+     "6 teams.",
+     "It is grouping."
+    ],
+    "answer": "18 ÷ 3 = 6 teams. It is grouping."
+   },
+   "g3": {
+    "say": "Decide if we know the team size or the number of teams.",
+    "ask": "How many teams are there?",
+    "right": "6 teams. Grouping.",
+    "mistake": "Writes 3 teams: mixes up the team size and the number of teams."
+   },
+   "materials": "18 counters, 6 paper rings"
+  }
+ ]
+}

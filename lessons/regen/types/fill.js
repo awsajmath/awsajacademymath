@@ -118,7 +118,7 @@
         st('Find the rule: ' + how + '.', how, back ? 'The numbers go down.' : 'The numbers go up.'),
         st('Fill each empty box.', ans.join(', '), 'Say the numbers as you write them.')];
       if (sayAns) steps.push(st('Say the sentence.', ans.join(', ') + '; ' + sayAns, 'The answer is ' + sayAns + '.'));
-      var cross = step === 1 && !back ? vals.find(function (x, i) { return pat[i] === '_' && x % 10 === 0 && x < 100; }) : null;
+      var cross = step === 1 && !back ? vals.find(function (x, i) { return pat[i] === '_' && i > 0 && x % 10 === 0 && x > 10 && x < 100; }) : null;
       var mistake = step === 10 ? 'Counting in ones (' + fmt(vals[0] + (back ? -1 : 1)) + ' after ' + fmt(vals[0]) + '): count in tens.' :
         back ? 'Writing the numbers going up: this track goes down by 1 each time.' :
         cross ? fmt(cross - 10) + ' = wrote ' + fmt(cross - 10) + ' after ' + fmt(cross - 1) + '; after ' + fmt(cross - 1) + ' comes the next ten, ' + fmt(cross) + '.' : 'Skipping a number: write every number, 1 more each time.';
@@ -628,6 +628,7 @@
   // 'as' (Write fifty-eight as a numeral. fifty-eight = []), 'colon' (Write the number. one hundred twelve: []),
   // 'read' (Read the word. Write the number. seven = []); params.lines.
   var WDT = [{ lo: 1, hi: 9 }, { lo: 11, hi: 19 }, { lo: 20, hi: 90, dec: 1 }, { lo: 21, hi: 99 }, { lo: 100, hi: 120 }];
+  function unitsN(n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); }
   reg('fl_words', {
     label: 'Number words to numerals', grades: ['K', 'G1'], defaults: {},
     tiers: function (P) { return copy(WDT.filter(function (t) { return t.hi <= GMAX[P.grade]; })).map(function (t) { t.simple = 1; return t; }); },
@@ -646,11 +647,11 @@
       var form = P.form || 'eq', W = v.ns.map(K.words), ans = v.ns.map(String), sep = form === 'colon' ? ': []' : ' = []';
       var prompt = form === 'as' ? 'Write ' + W[0] + ' as a numeral.' : form === 'read' ? 'Read the word. Write the number.' : form === 'colon' ? 'Write the number.' : v.ns.length > 1 ? 'Write the numbers in numerals.' : 'Write the number in numerals.';
       var n0 = v.ns[0], t0 = Math.floor(n0 / 10) * 10, o0 = n0 % 10;
-      var mistake = n0 >= 100 ? '100' + (n0 - 100) + ' = wrote one hundred as 100, then ' + (n0 - 100) + '. ' + W[0] + ' is ' + n0 + '.'
-        : n0 > 20 && o0 ? t0 + '' + o0 + ' = wrote ' + t0 + ' and then ' + o0 + '. ' + W[0] + ' is ' + t0 / 10 + ' tens and ' + o0 + ' ones.'
+      var mistake = n0 > 100 ? fmt(Number('100' + (n0 - 100))) + ' = wrote one hundred as 100, then ' + (n0 - 100) + '. ' + W[0] + ' is ' + n0 + '.'
+        : n0 > 20 && o0 ? t0 + '' + o0 + ' = wrote ' + t0 + ' and then ' + o0 + '. ' + W[0] + ' is ' + t0 / 10 + ' tens and ' + o0 + (o0 === 1 ? ' one.' : ' ones.')
         : n0 > 12 && n0 < 20 && o0 ? o0 + '1 = wrote the ' + o0 + ' first. ' + W[0] + ' is 1 ten and ' + o0 + ' ones.' : 'Writing a number that sounds like the word: read every letter.';
       var steps = [st('Read the word.', W[0], 'Say the word out loud.'),
-        st(n0 >= 20 ? 'Find the tens, then the ones.' : 'Think of the number it names.', n0 >= 100 ? '1 hundred, ' + Math.floor((n0 % 100) / 10) + ' tens, ' + o0 + ' ones' : n0 >= 10 ? Math.floor(n0 / 10) + ' tens, ' + o0 + ' ones' : String(n0), 'Each word is a part of the number.'),
+        st(n0 >= 20 ? 'Find the tens, then the ones.' : 'Think of the number it names.', n0 >= 100 ? '1 hundred, ' + unitsN(Math.floor((n0 % 100) / 10), 'ten') + ', ' + unitsN(o0, 'one') : n0 >= 10 ? unitsN(Math.floor(n0 / 10), 'ten') + ', ' + unitsN(o0, 'one') : String(n0), 'Each word is a part of the number.'),
         st('Write the numeral' + (ans.length > 1 ? 's.' : '.'), ans.join(', '), 'Check: read your number back.')];
       return { prompt: prompt, frame: W.map(function (w) { return w + sep; }).join('\n'), picture: '', ans: ans, join: ', ', steps: steps, mistake: mistake, meta: { max: Math.max.apply(null, v.ns) } };
     },

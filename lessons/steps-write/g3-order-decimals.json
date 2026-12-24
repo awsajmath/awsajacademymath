@@ -157,7 +157,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 3.56, 3.65, 5.63, 6.53.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: 0.82, 0.28 and 0.8 in order, greatest first.",
@@ -175,7 +176,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 0.82, 0.8, 0.28.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["0.82", "0.28", "0.8"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.82", "0.28", "0.80"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.82", "0.28", "0.80"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.82", "0.80"], "hl": ["h"]}, {"k": "cards", "items": ["0.82", "0.8", "0.28"], "w": 3}]
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -221,24 +223,66 @@
    "Smallest first."
   ],
   "answer": "From smallest to greatest: 0.3, 0.8, 1.1, 1.4.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "1yt18wy",
+   "make": [
+    ["Make a floor number line from 0 to 2. Each small step is 1 tenth. Put card A on its mark.", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 1, 2], "pts": [[0.3, "A", "r"]]}],
+    ["Start at 0. Walk to A. How many tenths do you count?", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 1, 2], "pts": [[0.3, "A", "r"]], "jumps": [[0, 0.3, "? tenths"]]}],
+    ["You count 3 tenths. A is 0.3.", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 0.3, 1, 2], "pts": [[0.3, "A", "r"]], "jumps": [[0, 0.3, "3 tenths"]]}],
+    ["Put cards B, C and D on their marks. Walk to each one. Which card is first on the left?", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "lab": [0, 1, 2], "pts": [[0.3, "A", "r"], [1.4, "B", "r"], [0.8, "C", "r"], [1.1, "D", "r"]]}]
+   ],
+   "see": [
+    ["Look at A, B, C and D on the line. Ascending order means smallest first.", {"k": "own"}],
+    ["Look at C. It is 2 tenths before 1. What number is C?", {"k": "own", "marks": [["ring", 271, 20, 34, 72], ["t", 288, 0, "?", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["C is 0.8.", {"k": "own", "marks": [["ring", 271, 20, 34, 72], ["t", 288, 0, "0.8", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["Look at D. It is 1 tenth after 1. What number is D?", {"k": "own", "marks": [["ring", 364, 20, 34, 72], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "?", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["D is 1.1.", {"k": "own", "marks": [["ring", 364, 20, 34, 72], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "1.1", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["Read A and B the same way. Count the tenths after 0 and after 1.", {"k": "own", "marks": [["ring", 116, 20, 34, 72], ["ring", 457, 20, 34, 72], ["t", 133, 0, "?", "r", 22], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "1.1", "r", 22], ["t", 474, 0, "?", "r", 22]], "crop": [0, -22, 700, 154]}],
+    ["So start at the left. Write the 4 numbers in order, smallest first.", {"k": "own", "marks": [["arrow", 60, 128, 640, 128, "b"], ["t", 133, 0, "?", "r", 22], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "1.1", "r", 22], ["t", 474, 0, "?", "r", 22]], "crop": [0, -22, 700, 164]}]
+   ]
+  },
+  "fill": ["0.3", "1.4"]
  },
  "wedo-1": {
   "goal": "We decide: is Nouf's ascending order right?",
   "steps": [
    "Compare the ones first: only 1.56 has 1 one.",
-   "1.56 is the greatest, so it goes last.",
-   "Tenths of the rest: 0, 3 and 9.",
-   "So No. The order is 0.07, 0.36, 0.98, 1.56."
+   "1.56 is the greatest number. It goes last.",
+   "Look at the tenths of the other numbers: 0, 3 and 9.",
+   "So circle No. The order is 0.07, 0.36, 0.98, 1.56."
   ],
-  "why": "Nouf forgot the ones. 1.56 has 1 one, so it is the greatest.",
+  "why": "Nouf did not compare the ones. 1.56 has 1 one, so it is the greatest.",
   "say": [
    "Compare the ones first.",
    "1.56 goes last.",
    "Nouf is not right."
   ],
   "answer": "No. The correct order is 0.07, 0.36, 0.98, 1.56.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "pic": {
+   "fp": "vqae5a",
+   "make": [
+    ["Build Nouf's 4 numbers with counters. Keep Nouf's order: 0.07, 0.36, 1.56, 0.98.", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 3, "h": 6}, {"O": 1, "t": 5, "h": 6}, {"t": 9, "h": 8}]}],
+    ["Look at the ones counters. Which number has a one?", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 3, "h": 6}, {"O": 1, "t": 5, "h": 6}, {"t": 9, "h": 8}], "hl": ["O"]}],
+    ["Only 1.56 has 1 one. It is the greatest number.", [{"k": "pv", "cols": "O . t h", "cnt": [{"h": 7}, {"t": 3, "h": 6}, {"O": 1, "t": 5, "h": 6}, {"t": 9, "h": 8}], "hl": ["O"]}, {"k": "cards", "items": ["0.07", "0.36", "1.56", "0.98"], "now": [2]}]],
+    ["Is the greatest number at the end? Put the 4 cards in ascending order.", {"k": "cards", "items": ["0.07", "0.36", "1.56", "0.98"], "now": [2]}]
+   ],
+   "see": [
+    ["Read Nouf's numbers. Ascending order means smallest first.", {"k": "own"}],
+    ["Write the numbers in a chart. Look at the ones. Which number is the greatest?", {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "1.56", "0.98"], "hl": ["O"]}],
+    ["1.56 has 1 one. The others have 0 ones. 1.56 is the greatest.", {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "1.56", "0.98"], "hl": ["O"], "ring": [[2, "O"]]}],
+    ["Look at the other 3 numbers. Compare the tenths. Which number is the smallest?", {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "0.98"], "hl": ["t"]}],
+    ["0 tenths is less than 3 tenths and 9 tenths. 0.07 is the smallest.", {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "0.98"], "hl": ["t"], "ring": [[0, "t"]]}],
+    ["Look at Nouf's order again. Where is 1.56? Where should the greatest number go?", {"k": "own", "marks": [["ring", 11, 48, 42, 20]]}],
+    ["So circle Yes or No. Then write the 4 numbers, smallest first.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "1.56", "0.98"], "hl": ["O"], "ring": [[2, "O"]]},
+    {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "1.56", "0.98"], "hl": ["O"], "ring": [[2, "O"]]},
+    {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "0.98"], "hl": ["t"], "ring": [[0, "t"]]},
+    [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}, {"k": "gk", "p": [["eq", "{b:0.07}, {b:0.36}, {b:0.98}, {b:1.56}", 34]]}]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: < or > between 3.2, 3.8 and 3.9, and the order.",
@@ -289,7 +333,8 @@
    "Circle 1.62 and 1.9."
   ],
   "answer": "1.62 and 1.9 are between 1.5 and 2.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [{"k": "gk", "p": [["nl", 1, 2.2, 0.1, {"j": [], "m": {"1.5": "r", "2": "r"}, "l": [1]}], ["t", "between 1.5 and 2", "k", 24]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "5", " "], ["1", "0", "5"], ["1", "4", "8"]], {"names": ["1.5", "1.05", "1.48"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["2", " ", " "], ["2", "1", " "]], {"names": ["2", "2.1"], "pt": 0, "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "5", " "], ["1", "6", "2"], ["1", "9", " "]], {"names": ["1.5", "1.62", "1.9"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["nl", 1.4, 2.1, 0.1, {"j": [], "m": {"1.5": "r", "2": "r", "1.62": "b", "1.9": "b"}, "l": []}], ["opt", [["1.05", "dim"], ["1.62", "now"], ["2.1", "dim"], ["1.9", "now"], ["1.48", "dim"]], {}]]}]
  },
  "youdo-6": {
   "goal": "We find: the names in order from fastest to slowest.",
@@ -305,7 +350,8 @@
    "Tenths, then hundredths.",
    "Amir, Omar, Huda, Sara."
   ],
-  "answer": "Fastest to slowest: Amir, Omar, Huda, Sara."
+  "answer": "Fastest to slowest: Amir, Omar, Huda, Sara.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["1st", "2nd", "3rd", "4th"], ["Amir", "Omar", "Huda", "Sara"], ["12.07", "12.17", "12.70", "12.71"]], {"hl": [[1, 0], [1, 1], [1, 2], [1, 3]]}], ["row", ["t", "fastest", "k", 24], ["t", "→", "k", 34], ["t", "slowest", "k", 24], {"gap": 70}]]}]
  },
  "youdo-5": {
   "goal": "We decide: is 0.9, 0.45, 0.3 in descending order?",
@@ -327,7 +373,7 @@
   "steps": [
    "The number must be greater than 1.25.",
    "It must be less than 1.4.",
-   "Try 1.3: 3 tenths is more than 2 and less than 4.",
+   "Look at the tenths. The number can have more than 2 tenths and less than 4 tenths.",
    "So write 1.3. Any number from 1.26 to 1.39 works."
   ],
   "why": "1.3 is greater than 1.25 and less than 1.4.",
@@ -336,7 +382,25 @@
    "Pick a number in between.",
    "Check both."
   ],
-  "answer": "Any number from 1.26 to 1.39, for example 1.3."
+  "answer": "Any number from 1.26 to 1.39, for example 1.3.",
+  "pic": {
+   "fp": "1po2ocg",
+   "first": true,
+   "see": [
+    ["Ascending means smallest first. Look at the numbers next to the box.", {"k": "gk", "p": [["opt", ["1.25", ["?", "now"], "1.4", "1.62"], {}]]}],
+    ["Your number is greater than 1.25. It is less than 1.4. Mark both on a line.", {"k": "gk", "p": [["nl", 1.2, 1.5, 0.01, {"m": {"1.25": "r", "1.4": "b"}, "l": [1.2, 1.5]}]]}],
+    ["Choose any mark between them. Read its number.", {"k": "gk", "p": [["nl", 1.2, 1.5, 0.01, {"m": {"1.25": "r", "1.4": "b"}, "l": [1.2, 1.5]}]]}],
+    ["Check it. Is it more than 1.25? Is it less than 1.4?", {"k": "gk", "p": [["eq", "{r:1.25} < [?] < {b:1.4}", 44]]}],
+    ["So write your number. Then tell how you know.", {"k": "gk", "p": [["opt", ["1.25", ["?", "now"], "1.4", "1.62"], {}]]}]
+   ],
+   "write": [
+    {"k": "gk", "p": [["trk", ["1.25", "?", "1.4", "1.62"], {"now": 0}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r"}, "l": [1.2, 1.5]}]]},
+    {"k": "gk", "p": [["trk", ["1.25", "?", "1.4", "1.62"], {"now": 2}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r", "1.4": "r"}, "l": [1.2, 1.5]}]]},
+    {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "2", "5"], ["1", "?", ""], ["1", "4", ""]], {"names": ["1.25", "?", "1.4"], "pt": 0, "hl": 1}]]},
+    {"k": "gk", "p": [["trk", ["1.25", "1.3", "1.4", "1.62"], {"now": 1}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r", "1.4": "r", "1.3": "b"}, "l": [1.2, 1.5]}], ["eq", "1.25 < {b:1.3} < 1.4", 32]]}
+   ]
+  },
+  "keep": [{"k": "gk", "p": [["trk", ["1.25", "?", "1.4", "1.62"], {"now": 0}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r"}, "l": [1.2, 1.5]}]]}, {"k": "gk", "p": [["trk", ["1.25", "?", "1.4", "1.62"], {"now": 2}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r", "1.4": "r"}, "l": [1.2, 1.5]}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "2", "5"], ["1", "?", ""], ["1", "4", ""]], {"names": ["1.25", "?", "1.4"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["trk", ["1.25", "1.3", "1.4", "1.62"], {"now": 1}], ["nl", 1.2, 1.5, 0.01, {"j": [], "m": {"1.25": "r", "1.4": "r", "1.3": "b"}, "l": [1.2, 1.5]}], ["eq", "1.25 < {b:1.3} < 1.4", 32]]}]
  },
  "warm-3": {
   "goal": "We find: 602 − 245 = .",

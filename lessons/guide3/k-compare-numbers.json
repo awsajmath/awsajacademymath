@@ -20,7 +20,7 @@
   {"n": 18, "say": "Now try this one on your own.", "ask": "Which sign: <, > or =?", "look_for": {"right": "2 < 6", "mistake": "Guesses without looking at the picture."}},
   {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 5 < 9 · 2: 8 > 3 · 3: 2 < 6", "mistake": "Writes 5 > 9: points the open side at 5."}},
   {"n": 20, "say": "Show me what you learned today.", "ask": "Which sign: <, > or =?", "look_for": {"right": "3 < 8 · 7 = 7", "mistake": "Writes > for 3 ○ 8."}},
-  {"n": 21, "say": "Let's find a number less than 4.", "ask": "What number makes 4 > ___ true?", "look_for": {"right": "3, 2, 1 or 0 (any one)", "mistake": "Writes 5 or 6: picks a number greater than 4."}},
+  {"n": 21, "say": "Let's find a number less than 6.", "ask": "What number makes 6 > ___ true?", "look_for": {"right": "5, 4, 3, 2, 1 or 0 (any one)", "mistake": "Writes 7 or 8: picks a number greater than 6."}},
   {"n": 22, "say": "Let's compare 4 and 5.", "ask": "Which words fit: greater than or less than?", "look_for": {"right": "4 is less than 5.", "mistake": "Circles greater than."}},
   {"n": 23, "say": "Let's compare 7 and 7.", "ask": "Which sign: <, > or =?", "look_for": {"right": "7 = 7", "mistake": "Writes < or >: thinks one side must be bigger."}},
   {"n": 24, "say": "Let's compare 6 and 0.", "ask": "Which sign: <, > or =?", "look_for": {"right": "6 > 0", "mistake": "Writes < (stuck on 0)."}},

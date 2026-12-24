@@ -147,20 +147,20 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the number?",
+   "say": "Find the 6 and name its place.",
+   "ask": "What is the value of the 6 in 6,051,327?",
    "look_for": {
-    "right": "8,046,390",
-    "mistake": "Guesses without looking at the picture."
+    "right": "d) 6,000,000",
+    "mistake": "Circles c) 600,000: counts one place too few from the right."
    }
   },
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the third number?",
+   "ask": "What is the 6 worth in 6,051,327?",
    "look_for": {
-    "right": "1: 3,125,406 · 2: 5,203,617 · 3: 8,046,390",
-    "mistake": "Writes 846,390 for 3: leaves out the 0 in the hundred thousands place."
+    "right": "1: 3,125,406 · 2: 5,203,617 · 3: d) 6,000,000",
+    "mistake": "Circles 600,000 for 3: does not see that the 6 is in the millions place."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Find the 6 and name its place.",
-   "ask": "What is the value of the 6 in 6,051,327?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the number?",
    "look_for": {
-    "right": "d) 6,000,000",
-    "mistake": "Circles c) 600,000: counts one place too few from the right."
+    "right": "8,046,390",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Find the 3 in the ten thousands place.",
    "ask": "Which numbers have a 3 worth 30,000?",
    "look_for": {
-    "right": "2,437,105 and 5,031,284",
+    "right": "2,437,105, 5,031,284 and 8,130,562",
     "mistake": "Circles 3,300,000: those 3s are worth 3,000,000 and 300,000."
    }
   },

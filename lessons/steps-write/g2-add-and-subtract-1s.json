@@ -159,7 +159,22 @@
    "243 + 5 = 248."
   ],
   "answer": "243 + 5 = 248.",
-  "note": "Card text shows only the instruction; the sum 243 + 5 comes from the guide."
+  "note": "Card text shows only the instruction; the sum 243 + 5 comes from the guide.",
+  "pic": {
+   "fp": "g1eyfg",
+   "make": [
+    ["Build 243 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4, "O": 3}]}],
+    ["Build 5 under it. 5 is 5 ones. Put 5 counters under O.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4, "O": 3}, {"O": 5}]}],
+    ["Push the ones together and count them. Do the hundreds and tens change?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 4, "O": 3}, {"O": 5}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Look at the columns. The 5 is under the 3. Both are ones.", {"k": "own", "marks": [["ring", 180, 44, 56, 118]]}],
+    ["Add the ones first. Start at 3 and jump on 5.", [{"k": "own", "h": 170, "marks": [["ring", 180, 44, 56, 118]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[3, 8, "+5"]]}]],
+    ["There are no tens or hundreds in 5. Write 4 tens and 2 hundreds.", {"k": "own", "marks": [["t", 144, 201, "4", "b", 32], ["t", 80, 201, "2", "b", 32], ["t", 208, 201, "?", "r", 30]]}],
+    ["So write the ones digit. Read the whole number.", {"k": "own", "marks": [["t", 144, 201, "4", "b", 32], ["t", 80, 201, "2", "b", 32], ["t", 208, 201, "?", "r", 30], ["ring", 180, 172, 56, 60]]}]
+   ]
+  },
+  "fill": ["8"]
  },
  "wedo-3": {
   "goal": "We find: the missing numbers in 645 − ? = 641 and 143 + ? = 148.",
@@ -257,7 +272,8 @@
    "857 − 5 = 852."
   ],
   "answer": "632 + 4 = 636 and 857 − 5 = 852.",
-  "note": "Exit answer key is empty; 636 and 852 are from the guide."
+  "note": "Exit answer key is empty; 636 and 852 are from the guide.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["6", "3", "2"], ["", "", "4"], ["?", "?", "6"]], {"hl": 2, "names": ["632", "+ 4", "="]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["8", "5", "7"], ["", "", "5"], ["?", "?", "2"]], {"hl": 2, "names": ["857", "− 5", "="]}]]}, {"k": "gk", "p": [["row", ["pv", ["Hundreds", "Tens", "Ones"], [["6", "3", "2"], ["", "", "4"], ["6", "3", "6"]], {"hl": [0, 1], "names": ["632", "+ 4", "="]}], ["pv", ["Hundreds", "Tens", "Ones"], [["8", "5", "7"], ["", "", "5"], ["8", "5", "2"]], {"hl": [0, 1], "names": ["857", "− 5", "="]}]]]}, {"k": "gk", "p": [["row", ["pv", ["Hundreds", "Tens", "Ones"], [["6", "3", "2"], ["", "", "4"], ["6", "3", "6"]], {"hl": 2, "names": ["632", "+ 4", "="]}], ["pv", ["Hundreds", "Tens", "Ones"], [["8", "5", "7"], ["", "", "5"], ["8", "5", "2"]], {"hl": 2, "names": ["857", "− 5", "="]}]], ["eq", "632 + 4 = {b:636}", 36], ["eq", "857 − 5 = {b:852}", 36]]}]
  },
  "youdo-2": {
   "goal": "We find: 589 − 6 with the column method.",
@@ -274,7 +290,22 @@
    "589 − 6 = 583."
   ],
   "answer": "589 − 6 = 583.",
-  "note": "Card text shows only the instruction; the sum 589 − 6 comes from the guide."
+  "note": "Card text shows only the instruction; the sum 589 − 6 comes from the guide.",
+  "pic": {
+   "fp": "1jc0d63",
+   "make": [
+    ["Build 589 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}]}],
+    ["We take away 6 ones. Take 1 away first.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}], "gone": {"O": 1}}],
+    ["Take 5 more ones away. Count the ones that are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}], "gone": {"O": 1}}]
+   ],
+   "see": [
+    ["Look at the columns. The 6 is under the 9. Both are ones.", {"k": "own", "marks": [["ring", 180, 44, 56, 118]]}],
+    ["Subtract the ones first. Start at 9 and jump back 6.", [{"k": "own", "h": 170, "marks": [["ring", 180, 44, 56, 118]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 6, 7, 8, 9, 10], "jumps": [[9, 3, "−6"]]}]],
+    ["There are no tens or hundreds in 6. Write 8 tens and 5 hundreds.", {"k": "own", "marks": [["t", 144, 201, "8", "b", 32], ["t", 80, 201, "5", "b", 32], ["t", 208, 201, "?", "r", 30]]}],
+    ["So write the ones digit. Read the whole number.", {"k": "own", "marks": [["t", 144, 201, "8", "b", 32], ["t", 80, 201, "5", "b", 32], ["t", 208, 201, "?", "r", 30], ["ring", 180, 172, 56, 60]]}]
+   ]
+  },
+  "fill": ["3"]
  },
  "youdo-4": {
   "goal": "We find: where we end if we start at 486 and count back 5.",
@@ -315,8 +346,8 @@
    "Omar adds 5. The answer ends in 5.",
    "Work back: 5 − 5 = 0.",
    "Omar's number ends in 0.",
-   "A number that ends in 0 is even.",
-   "So Omar's number was even."
+   "Look for 0 in the 2 rows: even and odd.",
+   "So circle even. Omar's number ends in 0."
   ],
   "why": "0 + 5 = 5, so the number ended in 0, and numbers that end in 0 are even.",
   "say": [
@@ -325,7 +356,8 @@
    "It ends in 0.",
    "It is even."
   ],
-  "answer": "Omar's number was even. It ends in 0."
+  "answer": "Omar's number was even. It ends in 0.",
+  "keep": [0, {"k": "gk", "p": [["nl", 0, 5, 1, {"j": [[5, 0, "−5"]], "m": {"5": "r", "0": "b"}}], ["eq", "5 − 5 = {b:0}", 38]]}, {"k": "gk", "p": [["eq", "{b:0} + 5 = 5", 38], ["tbl", [["even ends in", "0", "2", "4", "6", "8"], ["odd ends in", "1", "3", "5", "7", "9"]], {}]]}, {"k": "gk", "p": [["tbl", [["even ends in", "0", "2", "4", "6", "8"], ["odd ends in", "1", "3", "5", "7", "9"]], {"hl": [[0, 1]]}]]}, {"k": "gk", "p": [["tbl", [["even ends in", "0", "2", "4", "6", "8"], ["odd ends in", "1", "3", "5", "7", "9"]], {"hl": [[0, 1]]}], ["opt", ["odd", "even"], {}]]}]
  },
  "exit-1": {
   "goal": "We find: 461 − 1. Circle the answer.",
@@ -341,7 +373,8 @@
    "0 holds the ones place.",
    "461 − 1 = 460."
   ],
-  "answer": "461 − 1 = 460. Circle b."
+  "answer": "461 − 1 = 460. Circle b.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "6", "1"], ["4", "6", "0"]], {"hl": 2, "names": ["461", "461 − 1"]}], ["opt", ["a) 46", ["b) 460", "now"], "c) 406"], {"per": 4}]]}]
  },
  "warm-0": {
   "goal": "We find: 6 + 3 = ?",
@@ -386,5 +419,23 @@
    "The number is 526."
   ],
   "answer": "The number is 526."
+ },
+ "youdo-8": {
+  "goal": "We find: the missing numbers in 759 − ? = 753 and 231 + ? = 238.",
+  "steps": [
+   "Only the ones digits change. Look at them.",
+   "Jump back 6 from 759. You land on 753.",
+   "Jump on 7 from 231. You land on 238.",
+   "So 759 − 6 = 753 and 231 + 7 = 238."
+  ],
+  "why": "Only the ones digits change, so the missing numbers are ones.",
+  "say": [
+   "Look at the ones digits.",
+   "759 − 6 = 753.",
+   "231 + 7 = 238."
+  ],
+  "answer": "The missing numbers are 6 and 7.",
+  "ask": "Find the missing numbers. // 759 − [6] = 753     231 + [7] = 238",
+  "pic": {"fp": "1ii8ju0", "first": true, "make": [["Put down 9 counters. These are the ones in 759.", {"k": "gk", "p": [["cu", [[9, "r"]], {}]]}], ["Take away ones until 3 are left. How many did you take away?", {"k": "gk", "p": [["cu", [[9, "r"]], {"x": 6}]]}], ["Now put down 1 counter. Add more until you have 8. How many did you add?", {"k": "gk", "p": [["cu", [[1, "r"], [7, "b"]], {}]]}]], "see": [["Start at 759. We want to land on 753.", {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [], "m": {"759": "r", "753": "b"}}]]}], ["Jump back in 1s. Count the jumps.", {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [[759, 758, "1", 1], [758, 757, "2", 1], [757, 756, "?", 1], [756, 755, "?", 1], [755, 754, "?", 1], [754, 753, "?", 1]], "m": {"759": "r", "753": "b"}}], ["eq", "759 − [?] = 753", 36]]}], ["Start at 231. We want to land on 238.", {"k": "gk", "p": [["nl", 230, 240, 1, {"l": 1, "j": [], "m": {"231": "r", "238": "b"}}]]}], ["So jump on in 1s. Count the jumps. Write both numbers.", {"k": "gk", "p": [["nl", 230, 240, 1, {"l": 1, "j": [[231, 232, "1", 1], [232, 233, "2", 1], [233, 234, "?", 1], [234, 235, "?", 1], [235, 236, "?", 1], [236, 237, "?", 1], [237, 238, "?", 1]], "m": {"231": "r", "238": "b"}}], ["eq", "231 + [?] = 238", 36]]}]], "write": [{"k": "gk", "p": [["row", ["pv", ["H", "T", "O"], [["7", "5", "9"], ["7", "5", "3"]], {"hl": 2}], ["pv", ["H", "T", "O"], [["2", "3", "1"], ["2", "3", "8"]], {"hl": 2}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [[759, 758, "1", 1], [758, 757, "2", 1], [757, 756, "3", 1], [756, 755, "4", 1], [755, 754, "5", 1], [754, 753, "6", 1]], "m": {"759": "r", "753": "b"}}], ["eq", "759 − [6] = 753", 36]]}, {"k": "gk", "p": [["nl", 230, 240, 1, {"l": 1, "j": [[231, 232, "1", 1], [232, 233, "2", 1], [233, 234, "3", 1], [234, 235, "4", 1], [235, 236, "5", 1], [236, 237, "6", 1], [237, 238, "7", 1]], "m": {"231": "r", "238": "b"}}], ["eq", "231 + [7] = 238", 36]]}, {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [[759, 753, "−6", 0]], "m": {"759": "r", "753": "b"}}], ["nl", 230, 240, 1, {"l": 1, "j": [[231, 238, "+7", 0]], "m": {"231": "r", "238": "b"}}]]}]}
  }
 }

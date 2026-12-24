@@ -114,7 +114,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Reads IX as 11:</b> “The I is before the X. Take away: 9.”</li><li><b>Half past: hour hand on the number:</b> “At half past, the hour hand is halfway to the next number.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the Roman clock face and the table on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: I = 1, V = 5, X = 10, the before / after rule, reading I to XII. Leave the clock problems until the numerals are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>IX = 9, XI = 11. Shows: reads position (before: take away, after: add).</li><li>4 = IV, 6 = VI. Shows: writes with the rule.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>IX = 9, XI = 11. Shows: reads position (before: take away, after: add).</li></ul>
 <h4>Show call</h4><p>Show “If I = 1, then IIII must equal 4.” True or false? (False: 4 is IV, 1 before 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The Roman numeral ___ represents the number ___.” “IV is 1 before 5, so it is 4.” “VI is 1 after 5, so it is 6.”</p><h4>Support</h4><p>Numeral cards I to XII and a clock with Roman numerals.</p>""",
@@ -196,7 +196,7 @@ STRAW = lambda n, how: [f"Build {ROMAN[n]} with straws: {how}.", f"Find {ROMAN[n
 LINE = lambda *ns: ["Draw a number line 1 to 12.", "Write the Roman numeral under each number.", "Find " + ", ".join(ROMAN[n] for n in ns) + "."]
 for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (["Set a clock to 4 o'clock.", "Long hand on 12, short hand on 4."], ["Draw a clock.", "Color the short hand red: it points to 4."], "“The long hand on 12 means o'clock.”", [CLK("4:00")]),
-    (["Set a clock to 2:30.", "Move the long hand from 12 to 6: half way round."], ["Draw a clock.", "Shade the half from 12 to 6."], "“The long hand on 6 means half past.”", [CLK("2:30")]),
+    (["Set a clock to 2:30.", "Move the long hand from 12 to 6: half way around."], ["Draw a clock.", "Shade the half from 12 to 6."], "“The long hand on 6 means half past.”", [CLK("2:30")]),
     (["Hold up 10 fingers.", "Fold down 1: 9 fingers."], ["Number track 1 to 12.", "Start on 10. Step back 1: 9."], "“1 less than 10 is 9.”", [TRKM(10)]),
     (["Build I, II, III with 1, 2, 3 straws.", "Make V with 2 straws: 5.", "Put 1 straw before V (IV) and after V (VI)."], LINE(1, 2, 3, 4, 5, 6), "“Before V: take away. After V: add.”", [TRKM(1), CLK("6:00")]),
     (["Make V with straws.", "Put 1 straw on the left: IV. 5 − 1 = 4.", "Move it to the right: VI. 5 + 1 = 6."], ["Draw V.", "Write IV under 4 and VI under 6 on a number line."], "“Same letters, different places.”", [TRKM(4), TRKM(6)]),

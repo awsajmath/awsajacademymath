@@ -15,7 +15,25 @@
   const x0 = () => PAD;
   const total = s => s.n === 2 ? s.v[0] + s.v[1] : s.v[0];
   const PIPS = () => (W4.T2().PIPS || {});
+  // Show me: the dots on the dice, counted; a sum with a number above 6 is done with the kit's counters
+  const DICEG = { plain: true, fs: D => D.lay === 'free' ? 29 : 0, pic: (c, t, D) => `<circle r="${D.lay === 'free' ? S * 0.1 : 38}" fill="${c || '#1d2733'}"/>` };
   const def = {
+    demo(ctx, P) {
+      const C = window.AwsajCount, s = ctx.start ? JSON.parse(ctx.start) : ctx.s, OWN = s.n === 2 ? { a: s.v[0], b: s.v[1] } : { n: s.v[0] }, J = C.jobs(P, OWN)[0], SP = C.SP, PP = PIPS(); if (!J) return null;
+      const n2 = J.kind === 'sum' && J.op === '+' || J.kind === 'double' || J.kind === 'one' && J.w === 'more' || J.kind === 'match' && J.dl, a = J.kind === 'count' ? J.n : J.kind === 'one' ? J.n : J.a, b = J.kind === 'one' ? 1 : J.kind === 'double' ? J.a : J.b;
+      const vs = J.kind === 'count' ? (s.n === 2 && s.v[0] + s.v[1] === J.n ? s.v.slice(0, 2) : s.v[0] === J.n ? [J.n] : null) : n2 ? [a, b] : null;
+      if (!vs || J.role === 'a' || J.same || J.tf != null || vs.some(x => !PP[x] || x < 1 || x > 6)) return C.things(ctx, P, ['dot', 'dots'], null, { set: OWN });
+      const pts = [], w = []; vs.forEach((x, i) => PP[x].forEach(([cc, rr]) => { pts.push([PAD + i * (S + GAP) + S * (0.24 + cc * 0.26), Y + S * (0.24 + rr * 0.26)]); w.push(i); })); const W = vs.length * S + (vs.length - 1) * GAP + PAD * 2;
+      const bg = vs.map((x, i) => `<rect class="w4-die" x="${PAD + i * (S + GAP)}" y="${Y}" width="${S}" height="${S}" rx="${S * 0.16}"/>`).join('') + (vs.length === 2 && J.kind !== 'match' ? `<text class="w4-t" x="${W / 2}" y="${Y + S / 2 + 4}" font-size="72" text-anchor="middle" dominant-baseline="middle">+</text>` : '');
+      const mk = f => ({ lay: 'free', W, H, pts, bg, it: pts.map((q, i) => Object.assign({ id: i, at: i, c: '' }, f && f(i, w[i]))) }), t = vs.reduce((x, y) => x + y, 0), so = J.kind === 'sum' ? `<br>${C.so(J)}` : '';
+      if (vs.length === 1) return C.fromScenes(J, [{ say: 'Look at the dots. Touch each dot once.', D: mk() }, { say: `Count: ${C.upto(1, t, 1)}.`, D: mk(i => ({ c: 'o', n: i + 1 })) }, { say: `There ${t === 1 ? 'is' : 'are'} ${SP('a', t)}.`, D: mk(i => ({ c: 'o', n: i + 1 })) }]);
+      if (J.kind === 'match') return C.fromScenes(J, [{ say: `The first die has ${SP('o', vs[0])}.`, q: `How many orange dots? [[${vs[0]}]]`, D: mk((i, d) => ({ c: d ? '' : 'o' })) }, { say: `The second die has ${SP('g', vs[1])}.`, q: `How many green dots? [[${vs[1]}]]`, D: mk((i, d) => ({ c: d ? 'g' : 'o' })) }, { ask: `${vs[0]} and ${vs[1]}. Is it a double? [[Yes|No:${J.yes ? 'Yes' : 'No'}]]`, say: J.yes ? `They are the same. It is a ${SP('a', 'double')}.` : `They are not the same. It is ${SP('a', 'not a double')}.`, D: mk((i, d) => ({ c: d ? 'g' : 'o', n: (d ? i - vs[0] : i) + 1 })) }]);
+      if (J.role === 'b') return C.fromScenes(J, [{ say: `This die has ${SP('o', a)}.`, D: Object.assign(mk((i, d) => ({ c: 'o' })), { it: mk((i, d) => ({ c: 'o' })).it.filter((x, i) => !w[i]) }) }, { say: `Put in more to make ${SP('y', J.r)}.`, D: mk((i, d) => ({ c: d ? 'g' : 'o' })) }, { say: `Count the green: ${C.upto(1, b, 1, 1)}.${so}`, D: mk((i, d) => ({ c: d ? 'g' : 'o', n: d ? i - a + 1 : 0 })) }]);
+      return C.fromScenes(J, [{ say: `The first die has ${SP('o', vs[0])}.`, q: `How many orange dots? [[${vs[0]}]]`, D: mk((i, d) => ({ c: d ? '' : 'o' })) }, { say: `The second die has ${SP('g', vs[1])}.`, q: `How many green dots? [[${vs[1]}]]`, D: mk((i, d) => ({ c: d ? 'g' : 'o' })) },
+        { say: `Count on from ${vs[0]}: ${C.upto(vs[0] + 1, t, 1, 1)}.${so}`, D: mk((i, d) => ({ c: d ? 'g' : 'o', n: d ? i + 1 : 0 })) }]);
+    },
+    fromProb(c, P) { const C = window.AwsajCount, J = C && C.jobs(P)[0]; if (!J || J.role === 'a' || J.role === 'b' || !(J.kind === 'double' || J.kind === 'sum' && J.op === '+' && !J.same)) return null; const a = J.a, b = J.kind === 'double' ? J.a : J.b, vs = W4.list(c.values).map(x => int(x, NaN));
+      return a < 1 || b < 1 || a > 6 || b > 6 || (vs[0] === a && vs[1] === b) ? null : { n: 2, values: [a, b], numerals: c.numerals }; },
     key: 'dice', title: 'Dice', icon: '🎲', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-dice',
     winW: (ctx, AW) => Math.min(AW * 0.5, 640),
     init(cfg) {
@@ -71,9 +89,10 @@
       return [{ say: `Start with the bigger number: ${big}. So far: ${big}.`, run: () => { }, hi: die(bi) },
         { say: (sm ? `Count on ${sm}: ${seq(big + 1, big + sm)}.` : 'Add 0: it stays the same.') + ` ${a} + ${b} = ${a + b}.${a === b ? ' A double!' : ''}`, run: S => { S.rev.t = true; }, hi: die(1 - bi) }];
     },
-    note(ctx) { const s = ctx.s; return s.n === 2 && s.v[0] === s.v[1] && ctx.shown('t') ? '<span class="w2-big">Double!</span>' : ''; },
+    note(ctx) { if (ctx.mode === 'show') return ''; const s = ctx.s; return s.n === 2 && s.v[0] === s.v[1] && ctx.shown('t') ? '<span class="w2-big">Double!</span>' : ''; },
     summary: ctx => { const s = ctx.s; return { n: s.n, sides: s.sides, v: s.v.slice(0, s.n), total: total(s), dbl: s.dbl, numer: s.numer, rolls: s.rolls, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (window.AwsajCount && window.AwsajCount.scene(ctx, DICEG)) return;
       const { s, v } = ctx, sel = ctx.sel || {}, P = PIPS(), roll = ctx._roll || [];
       const W = Wd(s);
       let g = `<rect class="w4-mat${sel.bg ? ' hi' : ''}" data-bg="1" x="4" y="4" width="${W - 8}" height="${H - 8}" rx="22"/>`;

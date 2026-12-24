@@ -100,7 +100,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Hop a counter on a number track: 5, 7, 9.",
+   "example": "Jump a counter on a number track: 5, 7, 9.",
    "sources": [
     "Check 6"
    ]

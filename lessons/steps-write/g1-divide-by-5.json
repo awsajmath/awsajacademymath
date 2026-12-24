@@ -46,35 +46,52 @@
   "answer": "The 3 coins make 30 dirhams."
  },
  "warm-3": {
-  "goal": "We find: the missing number in 40, 50, 60, ?",
+  "goal": "We find: the missing number when we count in 10s.",
   "steps": [
+   "Read 40, 50, 60.",
    "Each number is 10 more.",
-   "60 + 10 = 70.",
-   "So the missing number is 70."
+   "Add 10 to 60.",
+   "So 60 + 10 = 70. The missing number is 70."
   ],
-  "why": "70 is 10 more than 60.",
+  "why": "Counting in 10s adds 10 each time.",
   "say": [
    "Each number is 10 more.",
-   "60 + 10 = 70.",
-   "The missing number is 70."
+   "60 and 10 more is 70."
   ],
-  "answer": "The missing number is 70."
+  "answer": "The missing number is 70.",
+  "pic": {
+   "fp": "1htndet",
+   "see": [
+    ["Point to each number. Read: 40, 50, 60.", {"k": "own"}],
+    ["How big is each jump?", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+10", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+10", "r", 17]], "crop": [0, -42, 288, 112]}],
+    ["So jump 10 more. Write the missing number.", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+10", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+10", "r", 17], ["path", "M184.0 2Q214.0 -24 244.0 2", "r"], ["t", 214.0, -23, "+10", "r", 17], ["t", 249.0, 36, "?", "o", 24]], "crop": [0, -42, 288, 112]}]
+   ]
+  },
+  "fill": ["70"]
  },
  "pre-0": {
-  "goal": "We find: the missing number in 5, 10, 15, ?, 25.",
+  "goal": "We find: the missing number when we count in 5s.",
   "steps": [
+   "Read 5, 10, 15.",
    "Each number is 5 more.",
-   "15 + 5 = 20.",
-   "Check: 20 + 5 = 25. It fits.",
-   "So the missing number is 20."
+   "Add 5 to 15. Check that 5 more is 25.",
+   "So 15 + 5 = 20. The missing number is 20."
   ],
-  "why": "20 is 5 more than 15 and 5 less than 25.",
+  "why": "Counting in 5s adds 5 each time.",
   "say": [
    "Each number is 5 more.",
-   "15 + 5 = 20.",
-   "5, 10, 15, 20, 25."
+   "15 and 5 more is 20."
   ],
-  "answer": "The missing number is 20."
+  "answer": "The missing number is 20.",
+  "pic": {
+   "fp": "t8je47",
+   "see": [
+    ["Point to each number. Read: 5, 10, 15.", {"k": "own"}],
+    ["How big is each jump?", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+5", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+5", "r", 17]], "crop": [0, -42, 358, 112]}],
+    ["So jump 5 more. Write the missing number.", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+5", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+5", "r", 17], ["path", "M184.0 2Q214.0 -24 244.0 2", "r"], ["t", 214.0, -23, "+5", "r", 17], ["t", 249.0, 36, "?", "o", 24]], "crop": [0, -42, 358, 112]}]
+   ]
+  },
+  "fill": ["20"]
  },
  "pre-1": {
   "goal": "We find: 4 × 5 = ?",
@@ -93,19 +110,29 @@
   "answer": "4 × 5 = 20."
  },
  "pre-2": {
-  "goal": "We find: how many groups of 5?",
+  "goal": "We find: how many groups of 5.",
   "steps": [
-   "Each plate has 5.",
-   "Count the plates: 1, 2, 3.",
-   "So there are 3 groups of 5."
+   "Look at one plate. It has 5 counters.",
+   "Each plate is 1 group of 5.",
+   "Touch each plate and count.",
+   "So 1, 2, 3. There are 3 groups of 5."
   ],
-  "why": "There are 3 plates, with 5 on each plate.",
+  "why": "Each plate is 1 group. We count the plates.",
   "say": [
    "Each plate has 5.",
-   "Count the plates: 1, 2, 3.",
+   "1, 2, 3 plates.",
    "There are 3 groups of 5."
   ],
-  "answer": "There are 3 groups of 5."
+  "answer": "There are 3 groups of 5.",
+  "pic": {
+   "fp": "1fta5h8",
+   "see": [
+    ["Look at one plate. Count the counters: 1, 2, 3, 4, 5.", {"k": "own", "marks": [["ring", 1, 1, 87, 87]], "crop": [-4, -4, 287, 97]}],
+    ["Each plate is 1 group of 5. Touch each plate and count.", {"k": "own", "marks": [["t", 44.5, 106, "1", "b", 24], ["t", 139.5, 106, "?", "o", 22], ["t", 234.5, 106, "?", "o", 22]], "crop": [-4, -4, 287, 128]}],
+    ["So write how many plates. That is how many groups of 5.", [{"k": "own"}, {"k": "eq", "rows": ["? groups of 5"]}]]
+   ]
+  },
+  "fill": ["3"]
  },
  "ido-0": {
   "goal": "We find: 15 ÷ 5 = ? We make groups of 5.",
@@ -128,7 +155,7 @@
   "goal": "We find: how many in each group when we share 10 into 5.",
   "steps": [
    "Draw 5 groups.",
-   "Deal 1 to each group, round and round.",
+   "Deal 1 to each group, around and around.",
    "Stop at 10. Count 1 group: 2.",
    "So there are 2 in each group. 10 ÷ 5 = 2."
   ],
@@ -263,7 +290,7 @@
   "steps": [
    "We know: 50 riyals. 5 children share equally.",
    "Share, so we deal onto 5 children.",
-   "Deal 1 riyal to each child, round and round.",
+   "Deal 1 riyal to each child, around and around.",
    "Stop at 50. Count 1 child: 10.",
    "So each child gets 10 riyals."
   ],
@@ -273,7 +300,8 @@
    "Deal 1 to each child.",
    "Each child gets 10 riyals."
   ],
-  "answer": "Each child gets 10 riyals."
+  "answer": "Each child gets 10 riyals.",
+  "keep": [1, 0, {"k": "gk", "p": [["grp", 5, 1, {"lab": "child"}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], {"gap": 30}]]}, {"k": "gk", "p": [["grp", 5, 10, {"t": "10", "c": ["b"], "lab": "child"}], ["eq", "50 ÷ 5 = {b:10}", 38]]}]
  },
  "youdo-4": {
   "goal": "We find: 6 × 5 = ? and 30 ÷ 5 = ?",
@@ -313,9 +341,9 @@
   "goal": "We find: how many stickers each child has now.",
   "steps": [
    "We know: 25 stickers. 5 children share equally.",
-   "Deal 1 to each child, round and round.",
-   "Stop at 25. Count 1 child: 5.",
-   "Each child gives 2 away: 5 − 2 = 3.",
+   "Cut 25 into 5 equal parts. How many in each part?",
+   "25 ÷ 5 = 5. 1 child has 5 stickers.",
+   "Each child gives 2 away: 5 − 2.",
    "So each child has 3 stickers now."
   ],
   "why": "25 ÷ 5 = 5 each, and 5 − 2 = 3.",
@@ -325,7 +353,8 @@
    "Then 5 − 2 = 3.",
    "Each child has 3 stickers."
   ],
-  "answer": "Each child has 3 stickers now."
+  "answer": "Each child has 3 stickers now.",
+  "keep": [0, 2, {"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "r"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]], "top": "25"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[3, "?", "e", "d"], [2, "2 away", "w"]], "top": "1 child: 5"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[3, "3", "r"], [2, "2 away", "w"]], "top": "1 child: 5"}]}]
  },
  "youdo-7": {
   "goal": "We decide: which facts are true.",
@@ -348,28 +377,29 @@
  "exit-0": {
   "goal": "We find: how many groups of 5 birds.",
   "steps": [
-   "We know: 20 birds. Groups of 5.",
+   "We know: 35 birds. Groups of 5.",
    "Groups of 5, so we ring 5 at a time.",
-   "Count in 5s to 20: 5, 10, 15, 20.",
-   "Count the groups: 4.",
-   "So there are 4 groups. 20 ÷ 5 = 4."
+   "Count in 5s to 35: 5, 10, 15, 20, 25, 30, 35.",
+   "Count the groups.",
+   "So there are 7 groups. 35 ÷ 5 = 7."
   ],
-  "why": "4 × 5 = 20, so 20 birds make 4 groups of 5.",
+  "why": "7 × 5 = 35, so 35 birds make 7 groups of 5.",
   "say": [
-   "20 birds in groups of 5.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "That is 4 groups.",
-   "20 ÷ 5 = 4."
+   "35 birds in groups of 5.",
+   "Count in 5s: 5, 10, 15, 20, 25, 30, 35.",
+   "That is 7 groups.",
+   "35 ÷ 5 = 7."
   ],
-  "answer": "There are 4 groups. 20 ÷ 5 = 4."
+  "answer": "There are 7 groups. 35 ÷ 5 = 7.",
+  "keep": [{"k": "gk", "p": [["cu", [[35, "r"]]], ["t", "35 birds", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["cu", [[30, "r"]], {"per": 5}], {"gap": 40}]]}, {"k": "gk", "p": [["grp", 7, 5, {"k": "ring", "lab": ["5", "10", "15", "35"]}]]}, [{"k": "gk", "p": [["grp", 7, 5, {"k": "ring"}]]}, {"k": "gk", "p": [["eq", "35 ÷ 5 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 7, 5, {"k": "ring", "lab": ["1", "2", "3", "7"]}]]}, {"k": "gk", "p": [["eq", "35 ÷ 5 = {b:7}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: how many pencils each child gets.",
   "steps": [
    "We know: 40 pencils. 5 children share them.",
    "Shared, so we deal onto 5 children.",
-   "Deal 1 pencil to each child, round and round.",
-   "Stop at 40. Count 1 child: 8.",
+   "Deal 1 pencil to each child, around and around.",
+   "Stop when all 40 are used. Count the pencils of 1 child.",
    "So each child gets 8 pencils. 40 ÷ 5 = 8."
   ],
   "why": "8 × 5 = 40, so 40 shared into 5 is 8.",
@@ -379,6 +409,7 @@
    "Each child gets 8.",
    "40 ÷ 5 = 8."
   ],
-  "answer": "Each child gets 8 pencils. 40 ÷ 5 = 8."
+  "answer": "Each child gets 8 pencils. 40 ÷ 5 = 8.",
+  "keep": [{"k": "story", "nums": ["40 pencils", "5 children"], "q": "How many pencils does each child get?"}, {"k": "gk", "p": [["grp", 5, 0, {"k": "box", "lab": ["1", "2", "3", "4", "5"]}], ["t", "5 children", "k", 26]]}, {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "lab": ["1", "2", "3", "4", "5"]}], ["t", "5 used, 35 left", "k", 26]]}, [{"k": "gk", "p": [["grp", 5, 8, {"k": "box", "lab": ["?", "", "", "", ""]}]]}, {"k": "gk", "p": [["eq", "40 ÷ 5 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 5, 8, {"k": "box", "lab": ["8", "8", "8", "8", "8"]}]]}, {"k": "gk", "p": [["eq", "40 ÷ 5 = {b:8}", 36]]}]]
  }
 }

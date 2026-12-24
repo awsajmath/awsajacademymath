@@ -2129,6 +2129,27 @@
    "confidence": "high"
   },
   {
+   "slug": "g4-sort-shapes-by-lines-and-angles",
+   "grade": "G4",
+   "skills": [
+    "lines",
+    "classify"
+   ],
+   "requires": [
+    "g2-parallel-and-perpendicular",
+    "g4-regular-and-irregular-polygons"
+   ],
+   "ladder": [
+    "k-sort-2d-shapes",
+    "g1-draw-2d-shapes",
+    "g2-right-angles",
+    "g2-parallel-and-perpendicular",
+    "g3-quadrilaterals"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
    "slug": "g4-understand-and-use-degrees",
    "grade": "G4",
    "skills": [

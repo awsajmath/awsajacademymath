@@ -65,7 +65,7 @@ L = dict(
              work=frs("4 km = {B} m", "{B} km = 8,000 m"), a="4,000 m; 8 km"),
         dict(prompt="Write 3,500 m in km and m.", svg=bar_parts("3,500 m", ["1,000 m", "1,000 m", "1,000 m", "500 m"]),
              work=fr("3,500 m = {B} km {B} m"), a="3 km 500 m"),
-        dict(prompt="1 km is split into 4 equal parts. Find 1 part.", svg=bar_parts("1 km = 1,000 m", ["250 m", "250 m", "?", "250 m"], blank=2),
+        dict(prompt="1 km is split into 4 equal parts. Find 1 part.", svg=bar_parts("1 km = 1,000 m", ["?", "", "", ""], blank=0),
              work=fr("{B} m"), a="250 m"),
     ],
     youdo=[
@@ -254,7 +254,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we find the area of a rectangle.", steps=["The rectangle is 8 cm by 3 cm.", "3 rows of 8 squares.", "3 × 8 = 24 square cm."], point="Area counts the squares inside: rows × squares in a row.",
        ell="Frame: “The area is ___ square cm.”", tier2="Grid paper.", watch="Writing 22 (perimeter). Response: “Area is inside: count the squares.”", tools=[{"k": "array", "rows": 3, "cols": 8, "showTotal": True}],
        support=dict(concrete=["Cover an 8 by 3 rectangle with square tiles.", "Count the tiles: 24."], visual=["Draw 3 rows of 8 squares.", "Count in 8s: 8, 16, 24."], say="“Area is how many squares cover it.”",
-                    ideas="Compare with the perimeter: walk round the edge.", tools=[{"k": "areatiles", "cols": 8, "rows": 3}])),
+                    ideas="Compare with the perimeter: walk around the edge.", tools=[{"k": "areatiles", "cols": 8, "rows": 3}])),
     gd(intro="In this box we divide 36 by 4.", steps=["Read 36 ÷ 4.", "Think 4 × ? = 36.", "4 × 9 = 36: write 9."], point="Division undoes multiplication: 4 × 9 = 36, so 36 ÷ 4 = 9.",
        ell="Frame: “36 ÷ 4 = ___.”", tier2="36 counters to share.", watch="Writing 32 (subtracts). Response: “Share 36 into 4 equal groups.”", tools=[{"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}, {"k": "multchart", "col": 4}],
        support=dict(concrete=["Take 36 counters.", "Share them into 4 cups, 1 at a time.", "Count 1 cup: 9."], visual=["Draw a bar of 36 in 4 equal parts.", "Count in 4s to 36: 9 jumps."], say="“Share into 4 equal groups.”",

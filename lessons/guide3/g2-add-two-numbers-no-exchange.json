@@ -24,6 +24,6 @@
   {"n": 22, "say": "Add the ones, then the tens, then the hundreds.", "ask": "What is the total?", "look_for": {"right": "789", "mistake": "Writing 0 in the ones for 0 + 9."}},
   {"n": 23, "say": "Work out both additions and compare.", "ask": "Are the totals the same?", "look_for": {"right": "647 · 647 · Yes: the same ones, tens and hundreds are added.", "mistake": "Saying no because the numbers swap places."}},
   {"n": 24, "say": "Look at each column to see if any sum is 10 or more.", "ask": "What is 524 + 373?", "look_for": {"right": "897 · No: every column is less than 10", "mistake": "Circling Yes for exchange."}},
-  {"n": 25, "say": "Add each column to find the missing digits.", "ask": "What are the missing digits?", "look_for": {"right": "Ones: 2 + 3 = 5 · Tens: 5 + 3 = 8 · Hundreds: 6 + 3 = 9 · 652 + 333 = 985", "mistake": "Writing 7 in the ones: adding 2 + 5."}},
-  {"n": 26, "say": "Add 2 bricks side by side to find the brick above.", "ask": "What is the top brick?", "look_for": {"right": "314 + 121 = 435 · 121 + 420 = 541 · 435 + 541 = 976", "mistake": "Writes 734: adds 314 + 420, not 2 bricks side by side."}}
+  {"n": 25, "say": "Add each column to find the missing digits.", "ask": "What are the missing digits?", "look_for": {"right": "Ones: 2 + 4 = 6 · Tens: 6 + 3 = 9 · Hundreds: 5 + 2 = 7 · 562 + 234 = 796", "mistake": "Writing 8 in the ones: adding 2 + 6."}},
+  {"n": 26, "say": "Add 2 bricks side by side to find the brick above.", "ask": "What is the top brick?", "look_for": {"right": "213 + 132 = 345 · 132 + 421 = 553 · 345 + 553 = 898", "mistake": "Writes 634: adds 213 + 421, not 2 bricks side by side."}}
  ]}

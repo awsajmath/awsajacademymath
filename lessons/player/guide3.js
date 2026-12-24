@@ -2,7 +2,7 @@
    "No writing access switch"; pictures handoff/simplify/02-guide*.png, handoff/simplify/supports/C.png).
    The guide panel, top to bottom:
      1. the best TOOL buttons (.gbest-top, one tap opens the tool; player.js bestTop builds them)
-     2. SAY       one sentence the teacher says (the note's teacher words, else the Point, first sentence)
+     2. SAY       one sentence the teacher says (the note's teacher words, else The Essential Point, first sentence)
         ASK       one question (a "?" sentence from Say / Watch for Say, else the slide's question; else made from the
                   slide: "What is 6,058 + 30?", "<the task> How do you know?", "What do we do first?")
         LOOK FOR  ✓ the answer (.aval, .answer, the answers slide) and / or what students say, else No writing access
@@ -26,13 +26,13 @@
   if (window.AwsajGuide3) return;
   const P = window.AwsajPlayer || {}, $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-  // text of an element; a fraction (.sfrac: .fn over .fd) reads "4/7"
+  // text of an element; a fraction (.sfrac: .fn over .fd; on a paper's slides .frac: i over u) reads "4/7"
   const txt = el => { if (!el) return ''; let e = el;
-    if (e.querySelector && e.querySelector('.sfrac')) { e = el.cloneNode(true);
-      e.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = ' ' + n.textContent.trim() + '/' + d.textContent.trim() + ' '; }); }
+    if (e.querySelector && e.querySelector('.sfrac, .frac')) { e = el.cloneNode(true);
+      e.querySelectorAll('.sfrac, .frac').forEach(f => { const n = f.querySelector('.fn, i'), d = f.querySelector('.fd, u'); if (n && d) f.textContent = ' ' + n.textContent.trim() + '/' + d.textContent.trim() + ' '; }); }
     return e.textContent.replace(/\s+/g, ' ').replace(/\s+([,.;:?!)])/g, '$1').replace(/\(\s+/g, '(').trim(); };
   // house wording: no em dashes, never "test" (the word in a note: "check")
-  const tidy = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/[★☆]+\s*/g, '').replace(/\s*[—–]\s*/g, ', ').replace(/\bTest\b/g, 'Check').replace(/\btest\b/g, 'check').replace(/\s+/g, ' ').trim();
+  const tidy = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\b(start (?:at|with|from)) [★☆]+/gi, '$1 the star').replace(/[★☆]+\s*/g, '').replace(/\s*[—–]\s*/g, ', ').replace(/\bTest\b/g, 'Check').replace(/\btest\b/g, 'check').replace(/\s+/g, ' ').trim();
   // a line's html: its fractions (4/7, the mixed number 3 3/4 as 3 beside 3/4) stacked like the slide (Tim, 10 Dec)
   const frHtml = s => esc(s).replace(/(^|[^\d/.,])(\d+)\s*\/\s*(\d+)(?![\d/])/g, (m, a, n, d) => `${a}<span class="g3fr" aria-label="${n}/${d}"><span class="g3fn">${n}</span><span class="g3fd">${d}</span></span>`);
   // SAY is spoken: a decimal is read with its place value (4.62 "4 and 62 hundredths", 0.6 "6 tenths"); money as written
@@ -91,11 +91,12 @@
   }
   const own = (host, sel) => [...host.querySelectorAll(sel)].filter(x => !x.closest('.gsplit, .gsupport, .gpart, .g3') && (!host.matches('.gq') || x.closest('.gq') === host));
   function noteParts(host) {
-    const D = { point: '', say: [], student: [], steps: [], watch: [], stu: '' };
+    const D = { point: '', say: [], tell: [], student: [], steps: [], watch: [], stu: '' };
     if (host.querySelector('.tws')) {
-      D.point = own(host, '.tws-pt').map(e => txt(e).replace(/^Point:\s*/i, '')).join(' ');
+      D.point = own(host, '.tws-pt').map(e => txt(e).replace(/^(The Essential )?Point:\s*/i, '')).join(' ');
       D.say = own(host, '.tws-say').map(txt);
-      D.student = own(host, '.tws-st').map(e => txt(e).replace(/^Students say:\s*/i, ''));
+      D.tell = own(host, '.tws-tell').map(e => txt(e).replace(/^Tell students:\s*/i, ''));
+      D.student = own(host, '.tws-st:not(.tws-tell)').map(e => txt(e).replace(/^Students say:\s*/i, ''));
       D.steps = own(host, '.tws-step').map(txt);
       D.watch = own(host, '.tws-wt').map(e => { const t = txt(e).replace(/^Watch for:\s*/i, ''), m = t.split(/\s*\bSay:\s*/);
         return { mis: m[0].trim(), say: (m[1] || '').trim() }; });
@@ -108,7 +109,7 @@
         const sub = txt(g.querySelector('.gsub')).replace(/:\s*$/, ''), c = g.cloneNode(true); c.querySelectorAll('.gsub').forEach(x => x.remove());
         const t = txt(c), lis = [...c.querySelectorAll('li')].map(txt);
         if (k === 'pt') D.point += (D.point ? ' ' : '') + t;
-        else if (k === 'say') (/students/i.test(sub) ? D.student : D.say).push(t);
+        else if (k === 'say') (/^tell students/i.test(sub) ? D.tell : /students/i.test(sub) ? D.student : D.say).push(t);
         else if (k === 'do' && !sub) D.steps.push(...(lis.length ? lis : [t]));
         else if (k === 'watch') (lis.length ? lis : [t]).forEach(w => { const m = w.split(/\s*(?:Response:|\bSay:)\s*/i);
           if (m.length > 1) D.watch.push({ mis: m[0].trim(), say: m.slice(1).join(' ').trim() });
@@ -138,7 +139,7 @@
     // the number sentences come from the words only: a picture's labels (an area model's 30, 1, 10, 2) read as text made
     // "What is 31 x 12. x 30110231 x 12?" (S4, Tim 10 Dec)
     // and the answer boxes' digits; each part of the slide is read apart ("31 × 12." then the boxes, never "12.300")
-    const w = c.cloneNode(true); w.querySelectorAll('svg, canvas, img, figure, .vis, .pic, .pvis').forEach(x => x.remove());
+    const w = c.cloneNode(true); w.querySelectorAll('svg, canvas, img, figure, .vis, .pic, .pvis, .ymini, .ylist .a, li > .a').forEach(x => x.remove());
     w.querySelectorAll('.jbox, .kd.ans, .box').forEach(x => { x.textContent = ' □ '; });
     w.querySelectorAll('div, p, li, br').forEach(x => x.after(' '));
     const wt = txt(w).replace(/[−–]/g, '-'), EX = '\\d[\\d,.]*\\s*(?:[+\\-×÷x*]\\s*\\d[\\d,.]*\\s*)+';
@@ -159,13 +160,53 @@
     const cw = host.querySelector('.np-cw'); return cw ? txt(cw).replace(/^Correct when:\s*/i, '') : '';
   }
 
+  /* ---------- a slide with several problems, one picked (final audit, 23 Dec) ----------
+     The written lines are one set for the whole slide ("What comes after 20 when we count in 10s?", "5: 30 · 6: ... · 7: 16",
+     "Box 4: says 14"), so with Check 7 on screen the Guide asked Check 5's question. Now the picked problem gets its own part:
+     its answer and its mistake by their number, and the question only when it fits this problem best; else the lines made from
+     this problem's own note (already in L) stay. SAY is for the whole slide ("Let's check each box together.") and stays. */
+  const STOP = new Set('what which many much how the are you does did have has can with from this that there they number answer when where'.split(' '));
+  const bagOf = t => { const o = String(t || '').toLowerCase().replace(/(\d),(?=\d{3})/g, '$1');
+    return new Set([...(o.match(/\d+(?:\.\d+)?/g) || []), ...(o.match(/[a-z]{3,}/g) || []).filter(w => !STOP.has(w)).map(w => w.replace(/s$/, ''))]); };
+  const EXPR = /\d[\d,.]*(?:\s*[+\-−–×÷x*]\s*\d[\d,.]*)+/g, exOf = t => (String(t || '').match(EXPR) || []).map(e => e.replace(/[−–]/g, '-').replace(/[x*]/g, '×').replace(/[\s,]|[.,]$/g, ''));
+  // the one problem the question is about, -1 when none or more than one fits best. The same sum counts most, then its numbers, then its words
+  function askOwner(ask, cells) {
+    const A = [...bagOf(ask)], E = exOf(ask); if (!A.length || cells.length < 2) return -1;
+    const sc = cells.map(c0 => { const c = c0.cloneNode(true); c.querySelectorAll('.answer, .aval, .kd, .badge, style, script').forEach(x => x.remove());
+      const t = txt(c), B = bagOf(t), X = exOf(t);
+      return A.reduce((n, w) => n + (B.has(w) ? (/\d/.test(w) ? 2 : 1) : 0), 0) + (E.some(e => X.includes(e)) ? 6 : 0); });
+    const m = Math.max(...sc); return m >= 2 && sc.filter(x => x === m).length === 1 ? sc.indexOf(m) : -1;
+  }
+  function mineOnly(L, H, k, D) {
+    const cell = (P.probs ? P.probs() : [])[k], num = cell ? (txt(cell.querySelector('.badge, .num')).match(/\d+/) || [])[0] || String(k + 1) : String(k + 1);
+    const lf = H.look_for || {}, part = String(lf.right || '').split(/\s+·\s+(?=(?:Box |Problem )?\d+:\s)/i).find(x => new RegExp('^(?:Box |Problem )?' + num + ':\\s', 'i').test(x));
+    if (H.say) L.say = H.say;
+    // this slide's question, else the one written for the same problems on the answers slide (or the slide before it)
+    const cells = P.probs ? P.probs() : [], cur = N().cur(), sec = i => ((P.slides || [])[i] || { dataset: {} }).dataset.sec;
+    const near = [cur + 1, cur - 1].filter(i => sec(i) === sec(cur) && P.slides[i].querySelectorAll('.badge').length === P.slides[cur].querySelectorAll('.badge').length).map(i => HAND[i + 1]);
+    const mine = [H, ...near].find(e => e && e.ask && askOwner(e.ask, cells) === k);
+    if (mine) { L.ask = mine.ask; L.askFrom = 'hand'; }
+    L.ask = L.ask.replace(/(\d) - (?=\d)/g, '$1 − ');
+    if (part) { L.ok = part.replace(/^[^:]*:\s*/, ''); L.ok2 = ''; L.okFrom = 'hand'; }
+    else if (!L.ok && lf.right) { L.ok = lf.right; L.okFrom = 'hand'; }
+    const m = String(lf.mistake || '').match(/^(?:Box |Problem |For )?(\d+)(?: stars?)?[:,]\s*(.+)$/i);
+    if (m && m[1] === num && !/star/i.test(lf.mistake.slice(0, 14))) L.no = m[2].charAt(0).toUpperCase() + m[2].slice(1);
+    else if (!m && !L.no && lf.mistake) L.no = lf.mistake;
+    L.hand = true;
+  }
+
   /* ---------- the three lines ---------- */
+  const CHECKING = /^(mark your (own )?work|check your answers|check each box|let.s check (our|your|each)|tick each answer you got)/i;
+  const NO_FILL = /^(guesses without looking at the picture|answers without counting or checking|skips a step: read, circle, draw, write, solve)\.?$/i, ASK_FILL = /^what (is (the|your) answer( to problem \d+)?|do (you|we) do first)\?$/i;
+  const answersSlide = sl => /\banswers\b/i.test(txt(sl.querySelector('.bar > span, .bar, h1, h2'))) || !!sl.querySelector('.acell, .ylist .a');
   function lines(h, made) {           // made: the lines made from the lesson's data only (no guide3 file), for the coverage counts
     const D = noteParts(h.host), S = slideBits(h.multi ? h.k : -1);
     const L = { say: '', ask: '', askFrom: '', ok: '', ok2: '', okFrom: '', no: '' };
-    // SAY: the teacher words (a sentence that is not a question), else the Point, first sentence
+    // SAY: the teacher words (a sentence that is not a question), else The Essential Point, first sentence
     const sayS = D.say.flatMap(sentences).filter(s => !isQ(s));
-    L.say = sayS[0] || sentences(D.point)[0] || '';
+    // no teacher words: what the note tells students; on a problem they do alone never the Point ("15 groups of 0 = 0." is the answer)
+    const sl0 = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null, alone = !!sl0 && /^(You Do|Exit|Extra|Homework)/.test(sl0.dataset.sec || '') && !answersSlide(sl0);
+    L.say = sayS[0] || D.tell.filter(s => s.length < 110)[0] || D.tell.flatMap(sentences)[0] || (alone ? 'Now try this one on your own.' : sentences(D.point)[0]) || '';
     // ASK: a question in the teacher words, the Watch for Say, the slide's question
     const qs = [...D.say, ...D.watch.map(w => w.say)].flatMap(sentences).filter(isQ);
     const sq = sentences(S.q).filter(isQ);
@@ -186,8 +227,22 @@
     else if (full) { L.ok = '“' + full + '”'; L.okFrom = 'students'; }
     else { const cw = correctWhen(h.host); if (cw) { L.ok = cw; L.okFrom = 'np'; } else if (stu.length) { L.ok = '“' + stu[0] + '”'; L.okFrom = 'frame'; } }
     L.no = sentences((D.watch.find(w => w.mis) || {}).mis || '')[0] || '';
-    const H = !made && slideMode() && N().cur ? HAND[N().cur() + 1] : null;       // the guide3 entry for this slide
-    if (H) { const lf = H.look_for || {};
+    let H = !made && slideMode() && N().cur ? HAND[N().cur() + 1] : null;       // the guide3 entry for this slide
+    if (H && alone && CHECKING.test(H.say || '')) H = null;                   // lines of the answers slide on a problem not done yet
+    if (H) {                                                                  // a line that says nothing gives way to the note's own
+      const lf = Object.assign({}, H.look_for); H = Object.assign({}, H, { look_for: lf });
+      // a line written for another problem ("3: agrees with Bilal", "Which one is the line in problem 1?") on a slide with one problem
+      const nb = !h.multi && sl0 && sl0.querySelectorAll('.badge').length === 1 ? (txt(sl0.querySelector('.badge')).match(/\d+/) || [])[0] : '';
+      const other = x => { const m = /^(?:box |problem )?(\d+): (?!\d)|\b(?:in|for|to) (?:box |problem )?(\d+)(?=[:,?]|$)|\bproblem (\d+)\b/i.exec(x || ''), k = m && (m[1] || (/problem|box/i.test(m[0]) ? m[2] : '') || m[3]); return !!nb && !!k && k !== nb; };
+      if (L.no && (NO_FILL.test(lf.mistake || '') || other(lf.mistake))) lf.mistake = '';
+      if (L.askFrom && other(H.ask)) H.ask = '';
+      // the slide has more boxes than the line names ("QR 8" for QR 8; QR 0.08; QR 7.92): the slide's whole answer
+      if (lf.right && !h.multi && L.okFrom === 'answer' && L.ok.length > lf.right.length + 1 && L.ok.startsWith(lf.right) && /^\s*[;·,]/.test(L.ok.slice(lf.right.length))) lf.right = '';
+      if (/^(note|slide|made)$/.test(L.askFrom) && ASK_FILL.test(H.ask || '')) H.ask = '';
+    }
+    if (sl0 && answersSlide(sl0) && L.askFrom === 'steps' && h.multi) { L.ask = 'What did you get? How do you know?'; L.askFrom = 'made'; }
+    if (H && h.multi && h.picked) mineOnly(L, H, h.k, D);
+    else if (H) { const lf = H.look_for || {};
       if (H.say) L.say = H.say; if (H.ask) { L.ask = H.ask; L.askFrom = 'hand'; }
       if (lf.right) { L.ok = lf.right; L.ok2 = ''; L.okFrom = 'hand'; } if (lf.mistake) L.no = lf.mistake; L.hand = true; }
     ['say', 'ask', 'ok', 'ok2', 'no'].forEach(k => { L[k] = tidy(L[k]); });
@@ -208,7 +263,7 @@
      the panel back to it. With the steps closed, the panel's dots step through the problem's lines only. */
   const LINK_K = 'awsajPlayer:stepsLink';
   const linked = () => LS.get(LINK_K, 'on') !== 'off';
-  const SG = { q: null, info: null, k: -1, stage: -1, cache: {} };
+  const SG = { q: null, info: null, k: -1, stage: -1, live: null, cache: {} };   // live: the step on screen (Make it, See it, Write it, Know it)
   const ICN = { link: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
     unlink: '<path d="m18.84 12.25 1.72-1.71h-.02a5.004 5.004 0 0 0-.12-7.07 5.006 5.006 0 0 0-6.95 0l-1.72 1.71"/><path d="m5.17 11.75-1.71 1.71a5.004 5.004 0 0 0 .12 7.07 5.006 5.006 0 0 0 6.95 0l1.71-1.71"/><line x1="8" x2="8" y1="2" y2="5"/><line x1="2" x2="5" y1="8" y2="8"/><line x1="16" x2="16" y1="19" y2="22"/><line x1="19" x2="22" y1="16" y2="16"/>',
     'chevron-left': '<path d="m15 18-6-6 6-6"/>', 'chevron-right': '<path d="m9 18 6-6-6-6"/>' };
@@ -223,9 +278,9 @@
   // the problem's step lines (loaded once per problem; the engine works in a worker)
   function stepsSync() {
     const q = stepsQ();
-    if (q !== SG.q) { SG.q = q; SG.k = -1; SG.info = null; }
+    if (q !== SG.q) { SG.q = q; SG.k = -1; SG.info = null; SG.live = null; }
     const A = stepsApi(), s = A ? A.state() : { open: false };
-    SG.stage = s && s.open && s.problem === q ? s.step - 1 : -1;
+    SG.stage = s && s.open && s.problem === q && (s.stage || 'write') === 'write' ? s.step - 1 : -1;
     if (!q) return;
     if (q in SG.cache) { SG.info = SG.cache[q] || null; return; }
     SG.cache[q] = null;
@@ -234,16 +289,22 @@
   window.addEventListener('probsteps:step', e => {
     const d = e.detail || {};
     if (d.problem !== SG.q) { SG.q = d.problem; SG.k = -1; SG.info = SG.cache[d.problem] || null; }
-    SG.stage = d.step - 1;
-    if (linked()) SG.k = d.step - 1;              // linked: the panel follows the steps on screen
+    // the problem's lines (SG.info) are the Write it steps; Make it, See it and Know it take theirs from the step on screen
+    const w = !d.stage || d.stage === 'write'; SG.live = d.of ? d : null;
+    SG.stage = w ? d.step - 1 : -1;
+    if (linked()) SG.k = SG.stage;              // linked: the panel follows the steps on screen
     if (!(d.problem in SG.cache)) stepsSync();
     sched();
   });
-  window.addEventListener('probsteps:close', () => { SG.stage = -1; SG.k = -1; sched(); });     // the slide's own lines again
+  window.addEventListener('probsteps:close', () => { SG.stage = -1; SG.k = -1; SG.live = null; sched(); });     // the slide's own lines again
   window.addEventListener('probsteps:ready', () => sched());
+  // linked, with the steps open: the step on screen
+  const walk = () => linked() && SG.live && SG.live.problem === SG.q && stepsApi() && stepsApi().goAt ? SG.live : null;
+  const STG = { make: ['Make it', '#2E7D32'], see: ['See it', '#6A1B9A'], write: ['Write it', '#1565C0'], know: ['Know it', '#A66F00'] };
   // the panel's own move: linked and the steps open on this problem, the steps move too (and their event moves the panel)
   function panelGo(k) {
-    const I = SG.info; if (!I) return;
+    const I = SG.info, W = walk(); if (W) { const n = W.at - W.stAt + k + 1; if (n >= 1 && n <= W.of) stepsApi().goAt(n); return; }   // over the stages too
+    if (!I) return;
     k = Math.max(-1, Math.min(I.total - 1, k));
     const A = stepsApi();
     if (linked() && SG.stage >= 0 && A && k >= 0) { A.go(k + 1); return; }
@@ -251,33 +312,33 @@
   }
   function setLinked(on) {
     LS.set(LINK_K, on ? null : 'off');
-    if (on && SG.stage >= 0) SG.k = SG.stage;      // linking again: the panel joins the step on screen
+    if (on && (SG.stage >= 0 || SG.live)) SG.k = SG.stage;      // linking again: the panel joins the step on screen
     render();
   }
   function stepBar() {
     const I = SG.info; if (!I || !I.steps || !I.steps.length) return '';
-    const k = SG.k, lk = linked(), M = I.total;
+    const W = walk(), k = W ? W.stAt - 1 : SG.k, lk = linked(), M = W ? W.stOf : I.total, sg = W && STG[W.stage];
     let dots = '', g = -1;
-    I.steps.forEach((st, i) => {
-      if (st.part - 1 !== g) { if (g >= 0) dots += '</span>'; g = st.part - 1; dots += `<span class="g3dg" data-part="${st.part}" style="--pc:${I.colors[g] || '#1565C0'}">`; }
+    (W && W.stage !== 'write' ? Array.from({ length: M }, () => ({ part: 1 })) : I.steps).forEach((st, i) => {
+      if (st.part - 1 !== g) { if (g >= 0) dots += '</span>'; g = st.part - 1; dots += `<span class="g3dg" data-part="${st.part}" style="--pc:${(W && W.stage !== 'write' && sg[1]) || I.colors[g] || '#1565C0'}">`; }
       const cls = i === k ? ' on' : i < k ? ' done' : '';
-      dots += `<button type="button" class="g3dot${cls}" data-k="${i}" aria-label="Step ${i + 1} of ${M}${I.parts > 1 ? ', ' + esc(I.names[g]) : ''}"${i === k ? ' aria-current="step"' : ''}><i aria-hidden="true"></i></button>`;
+      dots += `<button type="button" class="g3dot${cls}" data-k="${i}" aria-label="${sg ? sg[0] + ', step' : 'Step'} ${i + 1} of ${M}${I.parts > 1 && (!W || W.stage === 'write') ? ', ' + esc(I.names[g]) : ''}"${i === k ? ' aria-current="step"' : ''}><i aria-hidden="true"></i></button>`;
     });
     dots += '</span>';
-    const prevOff = k < 0 || (k === 0 && lk && SG.stage >= 0), nextOff = k >= M - 1;
+    const prevOff = W ? W.at <= 1 : k < 0, nextOff = W ? W.at >= W.of : k >= M - 1;
     let h = `<div class="g3steps${lk ? '' : ' g3unl'}" role="group" aria-label="Steps of this problem in the Guide">` +
       `<button type="button" class="g3sb g3sprev" aria-label="Guide: back a step"${prevOff ? ' disabled' : ''}>${ico('chevron-left')}</button>` +
       `<div class="g3dots">${dots}</div>` +
       `<button type="button" class="g3sb g3snext" aria-label="Guide: next step"${nextOff ? ' disabled' : ''}>${ico('chevron-right')}</button>` +
-      `<span class="g3sof">${k >= 0 ? `Step ${k + 1} of ${M}` : `${M} steps`}</span>` +
+      `<span class="g3sof">${sg ? `${sg[0]}: ${k + 1} of ${M}` : k >= 0 ? `Step ${k + 1} of ${M}` : `${M} steps`}</span>` +
       `<button type="button" class="g3link" aria-pressed="${lk}" aria-label="${lk ? 'Linked: the Guide and the steps on screen move together. Tap to unlink' : 'Unlinked: the Guide moves on its own. Tap to link'}" title="${lk ? 'Linked: the Guide and the steps move together' : 'Unlinked: the Guide moves on its own'}">${ico(lk ? 'link' : 'unlink')}</button><!--opt--></div>`;
     if (!lk && SG.stage >= 0 && SG.k !== SG.stage) h += `<button type="button" class="g3sync">Back to the step on screen <b>(Step ${SG.stage + 1})</b></button>`;
     return h;
   }
   function wireBar(card) {
     const bar = card.querySelector('.g3steps'); if (!bar) return;
-    bar.querySelector('.g3sprev').onclick = e => { e.stopPropagation(); panelGo(SG.k - 1); };
-    bar.querySelector('.g3snext').onclick = e => { e.stopPropagation(); panelGo(SG.k + 1); };
+    bar.querySelector('.g3sprev').onclick = e => { e.stopPropagation(); panelGo((walk() ? walk().stAt - 1 : SG.k) - 1); };
+    bar.querySelector('.g3snext').onclick = e => { e.stopPropagation(); panelGo((walk() ? walk().stAt - 1 : SG.k) + 1); };
     bar.querySelectorAll('.g3dot').forEach(b => b.onclick = e => { e.stopPropagation(); panelGo(+b.dataset.k); });
     bar.querySelector('.g3link').onclick = e => { e.stopPropagation(); setLinked(!linked()); };
     const sy = card.querySelector('.g3sync'); if (sy) sy.onclick = e => { e.stopPropagation(); SG.k = SG.stage; render(); };
@@ -289,9 +350,26 @@
     if (window.ResizeObserver) { let w0 = 0; const ro = new ResizeObserver(() => { if (!bar.isConnected) { ro.disconnect(); return; } const w = (bar.parentElement || bar).clientWidth; if (w !== w0) { w0 = w; fitBar(); } }); ro.observe(bar.parentElement || bar); }
   }
   // step k's lines over the slide's lines: SAY, ASK (start of a part), LOOK FOR (once per part); none: the slide's lines
+  // a question for a Make it or See it step, from what the step does
+  const ASKS = [[/\bexchange/i, 'What do we exchange? Does the total change?'], [/not the same size|same size/i, 'Are the parts the same size?'], [/equal groups|same number in each|in each (group|row|box|plate|bag)/i, 'Is there the same number in each group?'],
+    [/\b(take away|cross out|takes? off)\b/i, 'How many do we take away?'], [/\bcount\b/i, 'How many do you count?'], [/\bjump/i, 'Where do we start? Which way do we jump?'], [/\b(shade|color)\b/i, 'What does the shaded part show?'],
+    [/\b(add|put (them|it) together|join)\b/i, 'Will we have more or less?'], [/\b(multiply|divide|subtract)\b/i, (t, m) => `Why do we ${m[0].toLowerCase()}?`], [/\b(look|read|find)\b/i, 'What do you see?']];
+  const askEq = t => { const m = /((?:[\d$][\d,.\/$]*(?: \d+\/\d+)?\s*[+−×÷-]\s*)+[\d$][\d,.\/$]*(?: \d+\/\d+)?)\s*=\s*\?/.exec(t); const f = m ? null : /(\d+\/\d+|[A-Za-z ]+)\s*=\s*\?/.exec(t); return m ? `What is ${m[1].trim()}?` : f && /\//.test(f[1]) ? `What is ${f[1]} equal to?` : 'What number goes in place of the question mark?'; };
+  function liveLines(W, L) {
+    const t = String(W.ask || W.text || '').replace(/\u00a0/g, ' ').trim(), sg = STG[W.stage], lab = `${sg[0]} · step ${W.at} of ${W.of}`;
+    const R = { ask: '', askFrom: 'step', ok: '', ok2: '', okFrom: 'step', no: '', stepLab: lab, step: true };
+    if (W.stage === 'know') return Object.assign(R, { say: 'Say it with me.', ask: 'How do you know?', ok: tidy(W.why || '') });
+    let a = ''; if (W.ask) a = askEq(t); else for (const [re, q] of ASKS) { const m = /\bnot (it |them )?count\b/i.test(t) && /count/.test(re) ? null : re.exec(t); if (m) { a = typeof q === 'string' ? q : q(t, m); break; } }
+    return Object.assign(R, { say: tidy(t), ask: a || (W.stage === 'make' ? 'What does this show in our problem?' : 'How does the picture help us?') });
+  }
   function stepLines(L) {
-    const I = SG.info, st = I && SG.k >= 0 ? I.steps[SG.k] : null; if (!st) return L;
-    const lab = `Step ${SG.k + 1} of ${I.total}` + (I.parts > 1 ? ` · ${I.names[st.part - 1] || 'Part ' + st.part}` : '');
+    const W = walk(); if (W && (W.stage !== 'write' || W.ask)) return liveLines(W, L);   // an asked step: the answer waits here too
+    const I = SG.info; let st = I && SG.k >= 0 ? I.steps[SG.k] : null; if (!st) return L;
+    const lab = (W ? `Write it · step ${W.at} of ${W.of}` : `Step ${SG.k + 1} of ${I.total}`) + (I.parts > 1 ? ` · ${I.names[st.part - 1] || 'Part ' + st.part}` : '');
+    // on the walk the ✓ (the part's answer) waits for the last step of its part
+    const nx = I.steps[SG.k + 1], endP = !nx || nx.part !== st.part;
+    if (W) { const f = I.steps.find(x => x.part === st.part) || {}, r = (st.look || {}).right || '', fr = (f.look || {}).right || '';
+      st = Object.assign({}, st, { look: Object.assign({}, st.look, { right: endP ? r || fr : /\d/.test(r) ? '' : r }) }); }
     if (!st.say && !st.ask && !st.look) return Object.assign({}, L, { stepLab: lab });
     const lk = st.look || {}, lastLook = I.steps.map(x => !!x.look).lastIndexOf(true) === SG.k;   // the slide's mistake: on the last LOOK FOR without its own
     const R = { say: tidy(st.say), ask: tidy(st.ask), askFrom: 'step', ok: tidy(lk.right), ok2: '', okFrom: 'step', no: tidy(lk.mistake || (st.look && lastLook ? L.no : '')), stepLab: lab, step: true };
@@ -314,7 +392,7 @@
   // [key, name, group]
   const SECS = [
     ['best', 'Best tools', 'cls'],
-    ['point', 'Point', 'teach'], ['say', 'Teacher words', 'teach'], ['steps', 'Steps', 'teach'], ['students', 'Students say', 'teach'],
+    ['point', 'The Essential Point', 'teach'], ['say', 'Teacher words', 'teach'], ['steps', 'Steps', 'teach'], ['students', 'Students say', 'teach'],
     ['watch', 'Watch for', 'check'], ['stuck', 'If stuck', 'check'],
     ['ell', 'ELL access', 'access'], ['tier2', 'Tier 2-3 access', 'access'], ['np', 'No writing access', 'access'], ['cv', 'Concrete/visual', 'access'],
     ['stu', 'For the class', 'cls'], ['tools', 'Tools', 'cls']];
@@ -402,7 +480,7 @@
         if (x.matches('.tws-stu')) return add('stu', [x], tag);
         if (x.matches('.tws-pan')) return add('stu', [x], tag, { unhide: true });
         if (x.matches('.tws-line')) {
-          const k = x.querySelector('.tws-say') ? 'say' : x.querySelector('.tws-st') ? 'students' : x.querySelector('.tws-do') ? 'steps' : x.matches('.tws-wl') ? 'watch' : 'stu';
+          const k = x.querySelector('.tws-say, .tws-tell') ? 'say' : x.querySelector('.tws-st') ? 'students' : x.querySelector('.tws-do') ? 'steps' : x.matches('.tws-wl') ? 'watch' : 'stu';
           return add(k, [x], tag);
         }
         if (txt(x)) add('stu', [x], tag);
@@ -441,7 +519,7 @@
   }
   const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const bestTop = () => document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
-  const bestNames = () => { const t = bestTop(); return t ? [...t.querySelectorAll('.gbb:not(.gbecho)')].map(b => txt(b.querySelector('.gbt') || b).replace(/^\d+\s*/, '')).filter(Boolean) : []; };
+  const bestNames = () => { const t = bestTop(); return t ? [...t.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(b => txt(b.querySelector('.gbt') || b).replace(/^\d+\s*/, '')).filter(Boolean) : []; };
 
   /* ---------- Your groups (ELL, Tier 2-3): which group lines go up with "Always show" ---------- */
   const GROUPS = [['ell', 'ELL', 'ELL access'], ['tier23', 'Tier 2-3', 'Tier 2-3 access']];
@@ -484,6 +562,17 @@
       (up && k !== 'best' ? `<span class="g3gtag">${esc(g[1])}</span>` : '') + (k === 'best' ? '' : swHtml(k, up)) + '</div><div class="g3secb"></div>';
     return s;
   }
+  // The ELL box shows the Class echo script the way the strip does (Tim, 22 Dec: the box printed the raw script, "I draw [4]
+  // worms"): the key idea line, then the answer line, answers always filled in, bold blue. The note's own line stays in the
+  // page (hidden), so stems.js and the Teacher words still read it. null: a line with no script (a teacher tip)
+  function echoLine(e) {
+    const SS = window.AwsajStems; if (!SS || !SS.sayOf || !SS.sayHtml) return null;
+    const m = txt(e).match(/^(?:ELL access:?\s*)?(?:Students say|Frame):\s*[“"]([^”"]+)[”"]\s*([\s\S]*)$/); if (!m) return null;
+    const [idea, ans] = SS.sayHtml(m[1], true).split('<br>'), c = document.createElement('div'); c.className = 'g3echo';
+    c.innerHTML = `<b class="g3echo-k">Class echo</b><p>${idea}</p>` + (ans ? `<p>${ans}</p>` : '') +
+      (m[2].trim() ? `<p class="g3echo-t"><b>Teacher:</b> ${esc(m[2].trim())}</p>` : '');
+    return c;
+  }
   // put a section's items in its body; false when it has nothing to show
   function fill(k, body, items, best) {
     const seenT = new Set();                       // nothing listed twice: a line the section already holds is left out
@@ -499,6 +588,7 @@
         if (it.unhide) unhide(e);
         if (it.hideHead && e.tagName === 'H5') addCls(e, 'g3hid');
         if (it.hideSub) e.querySelectorAll('.gsub').forEach(x => addCls(x, 'g3hid'));
+        if (k === 'ell') { const c = echoLine(e); if (c) { addCls(e, 'g3hid'); wrap.appendChild(c); } }
         if (it.pre) { const b = e.querySelector(':scope > b:first-child'); if (b && /^tier 2-3 access:?$/i.test(txt(b))) addCls(b, 'g3hid'); }
       });
     });
@@ -540,10 +630,10 @@
   }
 
   /* ---------- A+: one Teach it box (Tim, 15 Dec; mockups /mnt/project-files/teach-it/mockups/, option B) ----------
-     Guide, top to bottom: Best tools, More tools (tools not in Best tools), Materials, then Teach it, always open and with
-     no switches: This problem + Point, Say (+ Teacher words, Students say), Ask, Steps, Look for · Watch for (a Watch for
+     Guide, top to bottom: Best tools (with the tools that are not in it after Class echo), Materials, then Teach it, always open and with
+     no switches: This problem + The Essential Point, Say (+ Teacher words, Students say), Ask, Steps, Look for · Watch for (a Watch for
      mistake that repeats the Look for mistake shows once, its Say under the ✗), Class echo. Class and tools is split up:
-     This problem goes to Teach it, Tools to More tools, Prerequisite check to Support (Access, Ready check), the lesson's
+     This problem goes to Teach it, Tools to the Best tools row, Prerequisite check to Support (Access, Ready check), the lesson's
      notes (Teaching route, Student sheet, ...) to This lesson under Teach it. No wording is left out. */
   const PRE = /prerequisite/i;
   const words = t => norm2(t).split(' ').filter(w => w.length > 1);
@@ -553,16 +643,42 @@
     const [S, Lg] = A.length <= B.length ? [A, new Set(B)] : [B, new Set(A)]; return S.every(w => Lg.has(w)); };
   function sub(name, cls) { const d = document.createElement('div'); d.className = 'g3tsub' + (cls ? ' ' + cls : '');
     d.innerHTML = `<small class="g3tsh">${esc(name)}</small><div class="g3secb"></div>`; return d; }
+  // the other tools as buttons after Class echo, numbered on; each tap is the tool's own button (kept, hidden, in `more`)
+  function joinTools(top, more) {
+    const row = top.querySelector('.gbrow'); if (!row) return false;
+    const src = [...more.querySelectorAll('.gtb, .gbb')].filter(b => !b.closest('.g3hid')); if (!src.length) return false;
+    const np = row.querySelector('.gbnp');
+    src.forEach(b => {
+      const c = document.createElement('button'), role = (b.closest('.gstool') || { dataset: {} }).dataset.role, off = b.classList.contains('planned');
+      const name = b.querySelector('.gbt') || b, copy = name.cloneNode(true); copy.querySelectorAll('.gbsub, .gbn, .gbs').forEach(x => x.remove());
+      const hand = role ? (role === 'visual' ? ['👁', 'Visual tool'] : ['✋', 'Concrete tool']) : null;
+      c.type = 'button'; c.className = 'g3own gbb g3xt' + (off ? ' planned' : ''); if (b.dataset.k) c.dataset.k = b.dataset.k;
+      c.innerHTML = '<span class="gbn"></span>' + (hand ? `<span class="g3xh" role="img" aria-label="${hand[1]}">${hand[0]}</span>` : '') + `<span class="gbt">${esc(txt(copy))}</span>` + (off ? '<span class="gbs">coming soon</span>' : '');
+      if (b.title) c.title = b.title;
+      c.onclick = e => { e.preventDefault(); e.stopPropagation();
+        const old = top.querySelector('.gbpop'); if (old) { old.remove(); if (off && old.dataset.k === c.dataset.k) return; }
+        b.click(); const pop = more.querySelector('.gbpop'); if (pop) top.appendChild(pop); };       // "coming soon" note: under the row
+      np ? row.insertBefore(c, np) : row.appendChild(c);
+    });
+    const S = window.AwsajStems; if (S && S.numTools) S.numTools(row);
+    return true;
+  }
   function teachFill(card, C, best, top, bestUp, matH, L) {
     const q = x => card.querySelector(x);
-    // This problem (from For the class) and Point
+    // This problem (from For the class) and The Essential Point
     const idea = q('.g3idea'), probStu = C.stu.filter(it => it.tag === PROB);
-    [['This problem', probStu, 'stu'], ['Point', C.point, 'point']].forEach(([n, items, k]) => {
+    [['This problem', probStu, 'stu'], ['The Essential Point', C.point, 'point']].forEach(([n, items, k]) => {
       const d = sub(n, 'g3t-' + k); if (fill(k, d.lastChild, items, best)) idea.appendChild(d); });
     if (!idea.children.length) idea.remove();
     // Say + Teacher words + Students say (one box, Say big on top)
     let say = q('.g3-say');
-    [['Teacher words', C.say, 'say'], ['Students say', C.students, 'students']].forEach(([n, items, k]) => {
+    // on the exit ticket the teacher words hold the answer: they are for after the tickets are in
+    const sl = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null, exit = !!sl && sl.dataset.sec === 'Exit' && !answersSlide(sl);
+    // a support card often repeats the note's own teacher words: the same line shows once (23 Dec)
+    const said = new Set([txt(say && say.querySelector(':scope > p')).replace(/\s+/g, ' ').trim()].filter(Boolean)), once = C.say.filter(it => {
+      const t = it.els.filter(e => e.tagName !== 'H5').map(txt).join(' ').replace(/\s+/g, ' ').replace(/^[^\w“"]*(?:tell students:\s*)?/i, '').trim(); if (!t) return true;   // (without the 💬 or "Tell students:")
+      if (said.has(t)) return false; said.add(t); return true; });
+    [[exit ? 'After the exit ticket' : 'Teacher words', once, 'say'], ['Students say', C.students, 'students']].forEach(([n, items, k]) => {
       if (!items.length) return;
       if (!say) { say = document.createElement('div'); say.className = 'g3l g3-say'; say.innerHTML = '<span class="g3k">Say</span>'; idea.isConnected ? idea.after(say) : q('.g3th').after(say); }
       const d = sub(n, 'g3t-' + k); if (fill(k, d.lastChild, items, best)) say.appendChild(d); });
@@ -590,11 +706,12 @@
     const k = look.querySelector('.g3k');
     if (k) k.textContent = hasLook && look.querySelector('.g3tsub, .g3fix') ? 'Look for · Watch for' : hasLook ? 'Look for' : 'Watch for';
     if (!look.querySelector('.g3ok, .g3no, .g3tsub, .g3fix')) look.remove();
-    // More tools (Tools not in Best tools) under Best tools; Best tools switched off: its buttons wait here too
+    // Tools not in Best tools join the Best tools row (one box only, Tim 22 Dec); with no row on top they keep a box of their own
     const more = document.createElement('div'); more.className = 'g3own g3moretools';
     more.innerHTML = '<b class="g3mth">More tools:</b><div class="g3secb"></div>';
     const okT = fill('tools', more.lastChild, C.tools, best), okB = !bestUp && bestCopy(more.lastChild);
     if (okT || okB) { more.firstChild.textContent = okB && !okT ? 'Best tools:' : top ? 'More tools:' : 'Tools:'; card.before(more); }
+    if (okT && bestUp && joinTools(top, more)) more.classList.add('g3joined');
     if (matH) { const m = document.createElement('div'); m.className = 'g3own g3matw'; m.innerHTML = matH; card.before(m); }
     // This lesson (Tim, 15 Dec): the part's notes (Teaching route, Student sheet, Partner talk, ...) under Teach it
     const les = C.stu.filter(it => it.tag !== PROB && !PRE.test(it.tag));
@@ -644,7 +761,23 @@
   }
   let lastWhere = '';
   const shapeTries = new WeakMap();
+  // The card is built again on every step, and the panel is short for a moment: without this it jumps up (Tim, 24 Dec).
+  // On the same problem the step arrows stay where they were on the screen, else (no arrows in view) the panel keeps its scroll.
+  let held = null;
+  const barTop = gb => { const b = gb.querySelector('.g3steps'); if (!b) return null;
+    const r = b.getBoundingClientRect(), g = gb.getBoundingClientRect(); return r.height && r.bottom > g.top && r.top < g.bottom ? r.top - g.top : null; };
   function render() {
+    const gb = $('guideBody'); if (!gb) return;
+    const was = held || { top: gb.scrollTop, bar: barTop(gb), where: lastWhere }; held = null;
+    draw();
+    if (!gb.querySelector(':scope > .g3')) { if (gb.querySelector('.gblk')) held = was; return; }      // not shaped yet: the next draw puts it back
+    if (was.where !== lastWhere) return;
+    gb.scrollTop = was.top;
+    const b = was.bar === null ? null : gb.querySelector('.g3steps');
+    if (b) { const k = gb.offsetHeight ? gb.getBoundingClientRect().height / gb.offsetHeight || 1 : 1;       // the page zoom
+      gb.scrollTop += (b.getBoundingClientRect().top - gb.getBoundingClientRect().top - was.bar) / k; }
+  }
+  function draw() {
     const gb = $('guideBody'), guide = $('guide'); if (!gb || !guide) return;
     const fk = document.activeElement && document.activeElement.closest && document.activeElement.closest('#guide .g3as') ? document.activeElement.dataset.sec : '';
     restore();
@@ -667,7 +800,7 @@
     // the whole guide, the title slide, a note with nothing to show in the three lines: the guide as before
     if (!L || !(L.say || L.ask || L.ok || L.no || bar) || !guide.classList.contains('open')) { supEmpty(h); if (mo) mo.takeRecords(); return; }
     gb.classList.add('g3on'); guide.classList.add('g3act');
-    const where = (N().cur ? N().cur() : '') + ':' + (P.pick ? P.pick() : '') + ':' + (N().mode ? N().mode() : '');
+    const where = (N().cur ? N().cur() : '') + ':' + (P.pick ? P.pick() : '') + ':' + (N().mode ? N().mode() : '') + ':' + (SG.q || '');
     if (where !== lastWhere) { lastWhere = where; gb.scrollTop = 0; }       // a new slide or problem: the lines from the top
     const card = document.createElement('div'); card.className = 'g3';
     const label = h.multi ? txt(h.host.querySelector('.gqh')).replace(/💬/g, '').trim() : '';
@@ -697,7 +830,6 @@
       const q = SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
       if (q) { ssShown = q;
         html += `<div class="g3l g3-ss">${tag('Class echo')}` + (sh ? `<p>${sh}</p>` : '') +
-          (!shown ? `<small>${sh ? 'Answers fill in with Show answer.' : 'Shows with Show answer.'}</small>` : '') +
           `<button type="button" class="g3-ss-sw" role="switch" aria-checked="false" onclick="window.AwsajStems.toggleSay()"><i></i>Show on the slides</button></div>`; }
     }
     if (AP) card.classList.add('g3teach', 'g3grpbox', 'g3c-teach');
@@ -722,6 +854,9 @@
     if (bestUp) { const bh = secEl('best', true); bh.classList.add('g3own', 'g3besth'); bh.querySelector('.g3secb').remove(); top.before(bh); addCls(top, 'g3bestb'); }
     if (top && top.parentElement === gb) top.after(card); else if (gHead.parentElement === gb) gHead.after(card); else gb.insertBefore(card, gb.firstChild);
     const SUP = supHost();
+    // the Tell students line that is the SAY already shows once (put back on the next render)
+    C.say = C.say.map(it => { const els = it.els.filter(e => { const x = e.querySelector && e.querySelector('.tws-tell'), hide = x && norm2(txt(x)).replace(/^tell students /, '') === norm2(L.say);
+      if (hide) mv(e, document.createElement('div')); return !hide; }); return els.length ? Object.assign({}, it, { els }) : null; }).filter(Boolean);
     if (AP) { teachFill(card, C, best, top, bestUp, matH, L); supFill(SUP, C, best, label); finish(gb, card, top, guide, SUP, fk); return; }
     // the Guide part: Your groups, then each section switched on
     const up = document.createElement('div'); up.className = 'g3own g3up';
@@ -789,6 +924,8 @@
   }
   new MutationObserver(() => { if ((document.querySelector('#apSet .cols') && !document.querySelector('#apSet [data-g3sec]')) || (document.getElementById('dockMenu') && !document.querySelector('#dockMenu [data-g3sec]'))) injectSettings(); })
     .observe(document.body, { childList: true, subtree: true });
+  // seqbar.js: the Where we are lines follow the Intervention strand (n: the 1-based slide, f changes its entry)
+  window.awsajGuide3Line = (n, f) => { let t = 0; (function go() { if (!handDone && t++ < 100) return setTimeout(go, 100); if (HAND[n]) { f(HAND[n]); sched(); } })(); };
   let queued = false;
   function sched() { if (queued) return; queued = true; Promise.resolve().then(() => { queued = false; try { render(); } catch (e) { console.warn('guide3', e); } }); }
   // the guide moved (side, top, bottom) or the window changed: the best tools strip may have moved away from its heading

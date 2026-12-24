@@ -47,16 +47,17 @@
  "warm-3": {
   "goal": "We find: 34,567 rounded to the nearest 1,000.",
   "steps": [
-   "34,567 is between 34,000 and 35,000.",
-   "Mark halfway: 34,500.",
-   "34,567 is after halfway.",
-   "34,567 is nearer 35,000 than 34,000.",
+   "Circle the thousands digit: 4.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "4 thousands and 1 more is how many? || 5 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 34,567 rounds to 35,000."
   ],
   "why": "34,567 is after halfway, 34,500, so it is nearer 35,000.",
   "say": [
-   "34,567 is between 34,000 and 35,000.",
-   "It is after halfway.",
+   "5 is 5 or more.",
+   "Up the score.",
    "34,567 rounds to 35,000."
   ],
   "answer": "34,567 rounds to 35,000."
@@ -83,14 +84,15 @@
  "pre-2": {
   "goal": "We find: 6/5 as a mixed number.",
   "steps": [
-   "6 fifths: 5 fifths make 1 whole.",
-   "6 − 5 = 1. 1 fifth is left.",
-   "So 6/5 = 1 1/5."
+   "6/5 is 6 fifths. 5 fifths make 1 whole.",
+   "Shade 6 fifths on bars of 5 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fifths left over.",
+   "So 1 full bar and 1 fifth left over. 6/5 = 1 1/5."
   ],
-  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "5 fifths make 1 whole. The full bars are the wholes. The fifths left over are the fraction.",
   "say": [
    "5 fifths make 1 whole.",
-   "1 whole, 1 left.",
+   "Ring the wholes, count the rest.",
    "6/5 = 1 1/5."
   ],
   "answer": "6/5 = 1 1/5."
@@ -99,51 +101,54 @@
   "goal": "We find: 1 1/7 × 3.",
   "steps": [
    "Partition 1 1/7 into 1 and 1/7.",
+   "1 1/7 × 3 is 3 groups of 1 1/7.",
    "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 1 seventh × 3 = 3 sevenths.",
-   "So 1 1/7 × 3 is 3 3/7."
+   "Multiply the fraction: 1/7 × 3 = 3/7.",
+   "Add the wholes and the sevenths: 3 + 3/7.",
+   "So 3 + 3/7 = 3 3/7. 1 1/7 × 3 = 3 3/7."
   ],
-  "why": "3 groups of 1 1/7 is 3 groups of 1 and 3 groups of 1/7.",
+  "why": "1 1/7 is 1 and 1/7. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "1 × 3 = 3.",
-   "1 seventh × 3 = 3 sevenths.",
-   "So 3 3/7."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "3 3/7",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "frac", "items": [[8, 7, "1 1/7", "b"]]}, {"k": "eq", "rows": ["1 1/7 = 1 + 1/7"]}], {"k": "frac", "items": [[8, 7, "1 1/7"], [8, 7, "1 1/7"], [8, 7, "1 1/7"]]}, {"k": "tab", "head": ["group", "wholes", "sevenths"], "rows": [["1", "1", "1/7"], ["2", "1", "1/7"], ["3", "1", "1/7"], ["total", "3", "?"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["group", "wholes", "sevenths"], "rows": [["1", "1", "1/7"], ["2", "1", "1/7"], ["3", "1", "1/7"], ["total", "3", "3/7"]], "first": true, "hc": [2]}, [{"k": "frac", "items": [[7, 7, "1"], [7, 7, "1"], [7, 7, "1"], [3, 7, "3/7", "g"]]}, {"k": "eq", "rows": ["3 + 3/7 = ?"]}], [{"k": "frac", "items": [[7, 7, "1"], [7, 7, "1"], [7, 7, "1"], [3, 7, "3/7", "g"]]}, {"k": "eq", "rows": ["1 1/7 × 3 = 3 3/7"]}]]
  },
  "ido-0": {
   "goal": "We find: 2 1/5 × 3.",
   "steps": [
    "Partition 2 1/5 into 2 and 1/5.",
+   "2 1/5 × 3 is 3 groups of 2 1/5.",
    "Multiply the wholes: 2 × 3 = 6.",
-   "Multiply the fraction: 1 fifth × 3 = 3 fifths.",
-   "So 2 1/5 × 3 is 6 3/5."
+   "Multiply the fraction: 1/5 × 3 = 3/5.",
+   "Add the wholes and the fifths: 6 + 3/5.",
+   "So 6 + 3/5 = 6 3/5. 2 1/5 × 3 = 6 3/5."
   ],
-  "why": "3 groups of 2 1/5 is 3 groups of 2 and 3 groups of 1/5.",
+  "why": "2 1/5 is 2 and 1/5. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "2 × 3 = 6.",
-   "1 fifth × 3 = 3 fifths.",
-   "So 6 3/5."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "6 3/5"
  },
  "ido-2": {
   "goal": "We find: 1 1/4 × 3.",
   "steps": [
-   "Partition 1 1/4 into 1 and 1/4.",
-   "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 1 fourth × 3 = 3 fourths.",
-   "So 1 1/4 × 3 is 3 3/4."
+   "1 1/4 × 3 is 3 groups of 1 1/4.",
+   "1 1/4 is 5 fourths. Each color is 1 group of 1 1/4.",
+   "4 fourths make 1 whole. Ring each full bar.",
+   "Count the full bars and the fourths left.",
+   "So 5 × 3 = 15 fourths: 3 full bars and 3 fourths left. 1 1/4 × 3 = 3 3/4."
   ],
-  "why": "3 groups of 1 1/4 is 3 groups of 1 and 3 groups of 1/4.",
+  "why": "Each group is 5 fourths. 4 fourths fill 1 bar.",
   "say": [
-   "Multiply both parts.",
-   "1 × 3 = 3.",
-   "1 fourth × 3 = 3 fourths.",
-   "So 3 3/4."
+   "3 groups of 1 1/4.",
+   "Ring the full bars.",
+   "Count the parts left."
   ],
   "answer": "3 3/4"
  },
@@ -151,50 +156,57 @@
   "goal": "We find: 1 2/7 × 3.",
   "steps": [
    "Partition 1 2/7 into 1 and 2/7.",
+   "1 2/7 × 3 is 3 groups of 1 2/7.",
    "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 2 sevenths × 3 = 6 sevenths.",
-   "So 1 2/7 × 3 is 3 6/7."
+   "Multiply the fraction: 2/7 × 3 = 6/7.",
+   "Add the wholes and the sevenths: 3 + 6/7.",
+   "So 3 + 6/7 = 3 6/7. 1 2/7 × 3 = 3 6/7."
   ],
-  "why": "3 groups of 1 2/7 is 3 groups of 1 and 3 groups of 2/7.",
+  "why": "1 2/7 is 1 and 2/7. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "1 × 3 = 3.",
-   "2 sevenths × 3 = 6 sevenths.",
-   "So 3 6/7."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
-  "answer": "3 6/7"
+  "answer": "3 6/7",
+  "keep": [0, 1, 2, 3, 4, [{"k": "frac", "items": [[3, 1, "3"], [6, 7, "6/7", "g"]]}, {"k": "eq", "rows": ["1 2/7 × 3 = 3 6/7"]}]],
+  "seePics": [-1, -1, -1, -1, {"k": "frac", "items": [[3, 1], [6, 7, null, "g"]]}, [{"k": "frac", "items": [[3, 1], [6, 7, null, "g"]]}, {"k": "eq", "rows": ["1 2/7 × 3 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: 2 3/4 × 2.",
   "steps": [
-   "Partition 2 3/4 into 2 and 3/4.",
+   "Partition 2 3/4 into 2 and 3/4. 2 3/4 × 2 is 2 groups of 2 3/4.",
    "Multiply the wholes: 2 × 2 = 4.",
-   "Multiply the fraction: 3 fourths × 2 = 6 fourths.",
-   "4 fourths make 1 whole: 6/4 = 1 2/4.",
-   "So 2 3/4 × 2 is 4 and 1 2/4: 5 2/4."
+   "Multiply the fraction: 3/4 × 2 = 6/4.",
+   "4 fourths make 1 whole. Ring each full bar: 6/4 = 1 2/4.",
+   "Add the wholes and the fourths: 4 + 1 2/4.",
+   "So 4 + 1 2/4 = 5 2/4. 2 3/4 × 2 = 5 2/4."
   ],
-  "why": "2 groups of 2 3/4 is 2 groups of 2 and 2 groups of 3/4.",
+  "why": "2 3/4 is 2 and 3/4. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "6 fourths is 1 2/4.",
-   "Total: 5 2/4."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
-  "answer": "5 2/4"
+  "answer": "5 2/4",
+  "keep": [1, 2, 3, 4, 5, [{"k": "frac", "items": [[4, 1, "4"], [4, 4, "1", "g"], [2, 4, "2/4", "g"]], "ring": [1]}, {"k": "eq", "rows": ["2 3/4 × 2 = 5 2/4"]}]],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "frac", "items": [[4, 1], [4, 4, null, "g"], [2, 4, null, "g"]], "ring": [1]}, [{"k": "frac", "items": [[4, 1], [4, 4, null, "g"], [2, 4, null, "g"]], "ring": [1]}, {"k": "eq", "rows": ["2 3/4 × 2 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: 1 1/6 × 4.",
   "steps": [
    "Partition 1 1/6 into 1 and 1/6.",
+   "1 1/6 × 4 is 4 groups of 1 1/6.",
    "Multiply the wholes: 1 × 4 = 4.",
-   "Multiply the fraction: 1 sixth × 4 = 4 sixths.",
-   "So 1 1/6 × 4 is 4 4/6."
+   "Multiply the fraction: 1/6 × 4 = 4/6.",
+   "Add the wholes and the sixths: 4 + 4/6.",
+   "So 4 + 4/6 = 4 4/6. 1 1/6 × 4 = 4 4/6."
   ],
-  "why": "4 groups of 1 1/6 is 4 groups of 1 and 4 groups of 1/6.",
+  "why": "1 1/6 is 1 and 1/6. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "1 × 4 = 4.",
-   "1 sixth × 4 = 4 sixths.",
-   "So 4 4/6."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "4 4/6"
  },
@@ -202,117 +214,325 @@
   "goal": "We find: 2 1/9 × 3.",
   "steps": [
    "Partition 2 1/9 into 2 and 1/9.",
+   "2 1/9 × 3 is 3 groups of 2 1/9.",
    "Multiply the wholes: 2 × 3 = 6.",
-   "Multiply the fraction: 1 ninth × 3 = 3 ninths.",
-   "So 2 1/9 × 3 is 6 3/9."
+   "Multiply the fraction: 1/9 × 3 = 3/9.",
+   "Add the wholes and the ninths: 6 + 3/9.",
+   "So 6 + 3/9 = 6 3/9. 2 1/9 × 3 = 6 3/9."
   ],
-  "why": "3 groups of 2 1/9 is 3 groups of 2 and 3 groups of 1/9.",
+  "why": "2 1/9 is 2 and 1/9. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "2 × 3 = 6.",
-   "1 ninth × 3 = 3 ninths.",
-   "So 6 3/9."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
-  "answer": "6 3/9"
+  "answer": "6 3/9",
+  "keep": [0, 1, 2, 3, 4, [{"k": "frac", "items": [[3, 1, "6"], [3, 1, " "], [3, 9, "3/9", "g"]]}, {"k": "eq", "rows": ["2 1/9 × 3 = 6 3/9"]}]],
+  "seePics": [-1, -1, -1, -1, {"k": "frac", "items": [[3, 1], [3, 1], [3, 9, null, "g"]]}, [{"k": "frac", "items": [[3, 1], [3, 1], [3, 9, null, "g"]]}, {"k": "eq", "rows": ["2 1/9 × 3 = ?"]}]]
  },
  "youdo-2": {
   "goal": "We find: 1 1/2 × 3.",
   "steps": [
-   "Partition 1 1/2 into 1 and 1/2.",
-   "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 1 half × 3 = 3 halves.",
-   "2 halves make 1 whole: 3/2 = 1 1/2.",
-   "So 1 1/2 × 3 is 3 and 1 1/2: 4 1/2."
+   "1 1/2 × 3 is 3 groups of 1 1/2.",
+   "1 1/2 is 3 halves. Each color is 1 group of 1 1/2.",
+   "2 halves make 1 whole. Ring each full bar.",
+   "Count the full bars and the halves left.",
+   "So 3 × 3 = 9 halves: 4 full bars and 1 half left. 1 1/2 × 3 = 4 1/2."
   ],
-  "why": "3 groups of 1 1/2 is 3 groups of 1 and 3 groups of 1/2.",
+  "why": "Each group is 3 halves. 2 halves fill 1 bar.",
   "say": [
-   "Multiply both parts.",
-   "3 halves is 1 1/2.",
-   "Total: 4 1/2."
+   "3 groups of 1 1/2.",
+   "Ring the full bars.",
+   "Count the parts left."
   ],
   "answer": "4 1/2"
  },
  "youdo-4": {
   "goal": "We find: 1 3/4 × 3.",
   "steps": [
-   "Partition 1 3/4 into 1 and 3/4.",
+   "Partition 1 3/4 into 1 and 3/4. 1 3/4 × 3 is 3 groups of 1 3/4.",
    "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 3 fourths × 3 = 9 fourths.",
-   "4 fourths make 1 whole: 9/4 = 2 1/4.",
-   "So 1 3/4 × 3 is 3 and 2 1/4: 5 1/4."
+   "Multiply the fraction: 3/4 × 3 = 9/4.",
+   "4 fourths make 1 whole. Ring each full bar: 9/4 = 2 1/4.",
+   "Add the wholes and the fourths: 3 + 2 1/4.",
+   "So 3 + 2 1/4 = 5 1/4. 1 3/4 × 3 = 5 1/4."
   ],
-  "why": "3 groups of 1 3/4 is 3 groups of 1 and 3 groups of 3/4.",
+  "why": "1 3/4 is 1 and 3/4. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "9 fourths is 2 1/4.",
-   "Total: 5 1/4."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
-  "answer": "5 1/4"
+  "answer": "5 1/4",
+  "keep": [1, 2, 3, 4, 5, [{"k": "frac", "items": [[3, 1, "3"], [8, 4, "2", "g"], [1, 4, "1/4", "g"]], "ring": [1]}, {"k": "eq", "rows": ["1 3/4 × 3 = 5 1/4"]}]],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "frac", "items": [[3, 1], [8, 4, null, "g"], [1, 4, null, "g"]], "ring": [1]}, [{"k": "frac", "items": [[3, 1], [8, 4, null, "g"], [1, 4, null, "g"]], "ring": [1]}, {"k": "eq", "rows": ["1 3/4 × 3 = ?"]}]]
  },
  "exit-1": {
-  "goal": "We find: 3 × 2 2/5 as a mixed number.",
+  "goal": "We find: 3 × 2 2/5.",
   "steps": [
-   "Partition 2 2/5 into 2 and 2/5.",
+   "Partition 2 2/5 into 2 and 2/5. 3 × 2 2/5 is 3 groups of 2 2/5.",
    "Multiply the wholes: 2 × 3 = 6.",
-   "Multiply the fraction: 2 fifths × 3 = 6 fifths.",
-   "5 fifths make 1 whole: 6/5 = 1 1/5.",
-   "So 3 × 2 2/5 is 6 and 1 1/5: 7 1/5."
+   "Multiply the fraction: 2/5 × 3 = 6/5.",
+   "5 fifths make 1 whole. Ring each full bar: 6/5 = 1 1/5.",
+   "Add the wholes and the fifths: 6 + 1 1/5.",
+   "So 6 + 1 1/5 = 7 1/5. 3 × 2 2/5 = 7 1/5."
   ],
-  "why": "3 groups of 2 2/5 is 3 groups of 2 and 3 groups of 2/5.",
+  "why": "2 2/5 is 2 and 2/5. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "6 fifths is 1 1/5.",
-   "Total: 7 1/5."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
-  "answer": "7 1/5"
+  "answer": "7 1/5",
+  "keep": [1, 2, 3, 4, 5, [{"k": "frac", "items": [[3, 1, "6"], [3, 1, " "], [5, 5, "1", "g"], [1, 5, "1/5", "g"]], "ring": [2]}, {"k": "eq", "rows": ["3 × 2 2/5 = 7 1/5"]}]],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "frac", "items": [[3, 1], [3, 1], [5, 5, null, "g"], [1, 5, null, "g"]], "ring": [2]}, [{"k": "frac", "items": [[3, 1], [3, 1], [5, 5, null, "g"], [1, 5, null, "g"]], "ring": [2]}, {"k": "eq", "rows": ["3 × 2 2/5 = ?"]}]],
+  "makePics": [-1, {"k": "frac", "items": [[3, 1, null, "b"], [3, 1, null, "b"], [6, 5]]}, {"k": "frac", "items": [[3, 1, "?", "b"], [3, 1, " ", "b"], [6, 5, "?"]]}]
  },
  "ido-1": {
-  "goal": "We find: 4/5 × 4 and 1 4/5 × 4.",
+  "goal": "We find: 1 4/5 × 4.",
   "steps": [
-   "Partition 1 4/5 into 1 and 4/5.",
-   "Multiply the wholes: 1 × 4 = 4.",
-   "Multiply the fraction: 4 fifths × 4 = 16 fifths. That is 16/5.",
-   "5 fifths make 1 whole: 16/5 = 3 1/5.",
-   "So 1 4/5 × 4 is 4 and 3 1/5: 7 1/5."
+   "Partition 1 4/5 into 1 and 4/5. 1 4/5 × 4 is 4 groups of 1 4/5.",
+   "Multiply the wholes: 1 × 4.",
+   "Multiply the fraction: 4/5 × 4. Put the fifths together, bar after bar.",
+   "5 fifths make 1 whole. Ring each full bar: it is 1 more whole.",
+   "Add the wholes, the full bars and the fifths left.",
+   "So 1 × 4 = 4 and 4/5 × 4 = 16/5 = 3 1/5. 4 + 3 1/5 = 7 1/5. 1 4/5 × 4 = 7 1/5."
   ],
-  "why": "4 groups of 1 4/5 is 4 groups of 1 and 4 groups of 4/5.",
+  "why": "1 4/5 is 1 and 4/5. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "16 fifths is 3 1/5.",
-   "Total: 7 1/5."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
-  "answer": "4/5 × 4 is 16/5 = 3 1/5. 1 4/5 × 4 is 7 1/5."
+  "answer": "4/5 × 4 is 16/5 = 3 1/5. 1 4/5 × 4 is 7 1/5.",
+  "keep": [1, 2, 3, 4, 5, [{"k": "frac", "items": [[4, 1, "4"], [15, 5, "3", "g"], [1, 5, "1/5", "g"]], "ring": [1]}, {"k": "eq", "rows": ["1 4/5 × 4 = 7 1/5"]}]],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "frac", "items": [[4, 1], [15, 5, null, "g"], [1, 5, null, "g"]], "ring": [1]}, [{"k": "frac", "items": [[4, 1], [15, 5, null, "g"], [1, 5, null, "g"]], "ring": [1]}, {"k": "eq", "rows": ["1 4/5 × 4 = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many meters of ribbon Fatima needs.",
   "steps": [
-   "4 ribbons of 2 2/5 m: 2 2/5 × 4. Partition into 2 and 2/5.",
-   "Multiply the wholes: 2 × 4 = 8.",
-   "Multiply the fraction: 2 fifths × 4 = 8 fifths.",
-   "5 fifths make 1 whole: 8/5 = 1 3/5.",
-   "So 2 2/5 × 4 is 8 and 1 3/5: 9 3/5 m."
+   "Read the story two times.",
+   "Circle 2 2/5 and 4.",
+   "Partition 2 2/5 into 2 and 2/5. Multiply each part by 4.",
+   "Wholes: 2 × 4. Fifths: 2/5 × 4.",
+   "5 fifths make 1 whole. Add the wholes and the fifths.",
+   "So 2 × 4 = 8 and 2/5 × 4 = 8/5 = 1 3/5. 8 + 1 3/5 = 9 3/5. Fatima needs 9 3/5 m of ribbon."
   ],
-  "why": "4 groups of 2 2/5 is 4 groups of 2 and 4 groups of 2/5.",
+  "why": "2 2/5 is 2 and 2/5. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "8 fifths is 1 3/5.",
-   "Total: 9 3/5 m."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
-  "answer": "Fatima needs 9 3/5 m of ribbon."
+  "answer": "Fatima needs 9 3/5 m of ribbon.",
+  "keep": [{"k": "gk", "p": [["t", "A ribbon is 2 2/5 m long. Fatima needs 4 ribbons. Find how many meters of ribbon Fatima needs.", "k", 26]]}, {"k": "story", "nums": ["2 2/5 m", "4"], "q": "How many meters of ribbon does Fatima need?"}, 3, {"k": "frac", "items": [[4, 1], [4, 1], [8, 5, null, "g"]]}, {"k": "frac", "items": [[4, 1], [4, 1], [5, 5, null, "g"], [3, 5, null, "g"]], "ring": [2]}, [{"k": "frac", "items": [[4, 1, "8"], [4, 1, " "], [5, 5, "1", "g"], [3, 5, "3/5", "g"]], "ring": [2]}, {"k": "eq", "rows": ["2 2/5 × 4 = 9 3/5"]}]],
+  "seePics": [-1, -1, -1, -1, -1, -1, -1, {"k": "frac", "items": [[4, 1], [4, 1], [5, 5, null, "g"], [3, 5, null, "g"]], "ring": [2]}, [{"k": "frac", "items": [[4, 1], [4, 1], [5, 5, null, "g"], [3, 5, null, "g"]], "ring": [2]}, {"k": "eq", "rows": ["2 2/5 × 4 = ?"]}]],
+  "makePics": [-1, {"k": "frac", "items": [[4, 1, null, "b"], [4, 1, null, "b"], [8, 5]]}, {"k": "frac", "items": [[4, 1, "?", "b"], [4, 1, " ", "b"], [8, 5, "?"]]}]
  },
  "pre-0": {
   "goal": "We find: 2/5 × 3.",
   "steps": [
    "2/5 × 3 is 3 groups of 2/5.",
-   "Multiply the numerator: 2 × 3 = 6. The denominator stays 5.",
-   "So 2/5 × 3 is 6/5."
+   "Multiply the numerator: 2 × 3. The denominator stays 5.",
+   "So 2 × 3 = 6. 2/5 × 3 = 6/5."
   ],
-  "why": "Every group is fifths, so we count fifths: 3 groups of 2 make 6.",
+  "why": "Each group is 2 fifths. The parts stay fifths, and only the count of parts changes.",
   "say": [
    "3 groups of 2/5.",
-   "2 × 3 = 6.",
-   "The answer is 6/5."
+   "Multiply the numerator.",
+   "The denominator stays 5."
   ],
   "answer": "6/5"
+ },
+ "wedo-2": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "Line 1: 2 × 1 = 2 and 2 × 1/3 = 2/3. That is 2 2/3: true.",
+   "Line 2: 3 × 2 = 6 and 3 × 1/4 = 3/4. That is 6 3/4, not 6 1/4: false.",
+   "So 1 1/3 × 2 = 2 2/3 is True. 2 1/4 × 3 = 6 1/4 is False."
+  ],
+  "why": "Multiply the wholes and the fraction. In line 2 the fraction was not multiplied.",
+  "say": [
+   "Multiply the wholes.",
+   "Multiply the fraction too."
+  ],
+  "answer": "1 1/3 × 2 = 2 2/3: True. 2 1/4 × 3 = 6 1/4: False (it is 6 3/4).",
+  "pic": {
+   "fp": "1iatnp1",
+   "make": [
+    ["Line 1: build 1 1/3 with strips. Build it 2 times.", {"k": "frac", "items": [[4, 3, "1 1/3"], [4, 3, "1 1/3"]]}],
+    ["Put the whole strips together. Put the thirds together. Count both. Is it 2 2/3?", {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"]]}]}],
+    ["Line 2: build 2 1/4 with strips. Build it 3 times.", {"k": "frac", "items": [[9, 4, "2 1/4"], [9, 4, "2 1/4"], [9, 4, "2 1/4"]]}],
+    ["Put the whole strips together. Put the fourths together. Count both. Is it 6 1/4?", {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"]]}]}]
+   ],
+   "see": [
+    ["Line 1: 1 1/3 is 1 whole and 1/3. Draw it 2 times.", {"k": "bar", "rows": [{"lab": "1 1/3", "parts": [[3, "1", "o"], [1, "1/3", "g"]]}, {"lab": "1 1/3", "parts": [[3, "1", "o"], [1, "1/3", "g"]]}]}],
+    ["Multiply both parts by 2. Wholes: 2 × 1. Thirds: 2 × 1/3. Compare with 2 2/3.", {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"]], "under": [[0, 1, "2 × 1"], [2, 3, "2 × 1/3"]]}]}],
+    ["Line 2: 2 1/4 is 2 wholes and 1/4. Draw it 3 times. Count the fourths: 1, 2, 3.", {"k": "bar", "rows": [{"lab": "2 1/4", "parts": [[4, "1", "o"], [4, "1", "o"], [1, "1/4", "g"]]}, {"lab": "2 1/4", "parts": [[4, "1", "o"], [4, "1", "o"], [1, "1/4", "g"]]}, {"lab": "2 1/4", "parts": [[4, "1", "o"], [4, "1", "o"], [1, "1/4", "g"]]}]}],
+    ["Multiply both parts by 3. Wholes: 3 × 2. Fourths: 3 × 1/4. Compare with 6 1/4.", {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [4, "1", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"]], "under": [[0, 5, "3 × 2"], [6, 8, "3 × 1/4"]]}]}],
+    ["So circle True or False for each line. Check the wholes and the fraction.", {"k": "tab", "head": ["line", "wholes", "fraction"], "rows": [["1 1/3 × 2", "2 × 1", "2 × 1/3"], ["card: 2 2/3", "2", "2/3"], ["2 1/4 × 3", "3 × 2", "3 × 1/4"], ["card: 6 1/4", "6", "1/4"]], "hr": [1, 3]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 3 × 1 3/8.",
+  "steps": [
+   "Multiply the wholes: 3 × 1 = 3.",
+   "Multiply the fraction: 3 × 3/8 = 9/8.",
+   "9/8 is 8/8 and 1/8: 1 whole and 1/8.",
+   "So 3 + 1 1/8 = 4 1/8. Circle b)."
+  ],
+  "why": "8 eighths make 1 whole. We exchange them for 1 whole.",
+  "say": [
+   "3 wholes and 9 eighths.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "3 × 1 3/8 = 4 1/8. The answer is b).",
+  "pic": {
+   "fp": "1975m02",
+   "make": [
+    ["Build 1 3/8 with strips: 1 whole and 3 eighths. Build it 3 times.", {"k": "frac", "items": [[11, 8, "1 3/8"], [11, 8, "1 3/8"], [11, 8, "1 3/8"]]}],
+    ["Put the 3 wholes together. Put the eighths together: 3 + 3 + 3 = 9 eighths.", {"k": "frac", "items": [[24, 8, "3"], [9, 8, "9/8", "g"]]}],
+    ["8 eighths make 1 whole. Count all the wholes. How many eighths are left over?", {"+": 1, "ring": [1]}]
+   ],
+   "see": [
+    ["1 3/8 is 1 whole and 3/8. Draw it 3 times.", {"k": "bar", "rows": [{"lab": "1 3/8", "parts": [[8, "1", "o"], [3, "3/8", "g"]]}, {"lab": "1 3/8", "parts": [[8, "1", "o"], [3, "3/8", "g"]]}, {"lab": "1 3/8", "parts": [[8, "1", "o"], [3, "3/8", "g"]]}]}],
+    ["Multiply both parts by 3: 3 × 1 = 3 and 3 × 3/8 = 9/8.", {"k": "bar", "rows": [{"parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 2, "3 × 1"], [3, 11, "9/8"]]}]}],
+    ["9/8 is more than 1 whole. 8 eighths make 1 whole, and 1 eighth is left.", {"k": "bar", "rows": [{"parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 2, "3 × 1"], [3, 10, "8/8"]]}]}],
+    ["So put the wholes and the eighth together. Circle that mixed number.", {"k": "bar", "rows": [{"parts": [[8, "1", "o"], [8, "1", "o"], [8, "1", "o"], [8, "8/8", "g"], [1, "", "g"]], "top": "?", "under": [[4, 4, "1/8"]]}]}]
+   ]
+  },
+  "fill": ["4 1/8"]
+ },
+ "youdo-5": {
+  "goal": "We find: 4 × 1 2/3.",
+  "steps": [
+   "Multiply the wholes: 4 × 1 = 4.",
+   "Multiply the fraction: 4 × 2/3 = 8/3.",
+   "3 thirds make 1 whole: 8/3 = 2 2/3.",
+   "So 4 + 2 2/3 = 6 2/3. Circle c)."
+  ],
+  "why": "Multiply the wholes and the fraction. Then make new wholes from the thirds.",
+  "say": [
+   "4 groups of 1 is 4.",
+   "4 groups of 2/3 is 8/3.",
+   "8/3 is 2 and 2/3."
+  ],
+  "answer": "c) 4 × 1 2/3 = 6 2/3.",
+  "pic": {
+   "fp": "y7vvy1",
+   "make": [
+    ["Take 1 whole circle and 2 thirds. This is 1 2/3.", {"k": "frac", "items": [[5, 3, "1 2/3"]], "as": "circle"}],
+    ["Make 4 groups of 1 2/3.", {"k": "frac", "items": [[5, 3, "1 2/3"], [5, 3, "1 2/3"], [5, 3, "1 2/3"], [5, 3, "1 2/3"]], "as": "circle"}],
+    ["Put the 4 wholes in a row. Fill new circles with the 8 thirds. 3 thirds make 1 whole.", {"k": "frac", "items": [[12, 3, "4 wholes"], [8, 3, "8 thirds", "g"]], "as": "circle"}],
+    ["Count the full circles. Then count the thirds in the last circle.", {"k": "frac", "items": [[12, 3, "4 wholes"], [8, 3, "?", "g"]], "as": "circle"}]
+   ],
+   "see": [
+    ["4 × 1 2/3 means 4 groups of 1 2/3. Each group is 1 and 2/3.", {"k": "bar", "rows": [{"lab": "group 1", "parts": [[3, "1", "o"], [2, "2/3", "g"]]}, {"lab": "group 2", "parts": [[3, "1", "o"], [2, "2/3", "g"]]}, {"lab": "group 3", "parts": [[3, "1", "o"], [2, "2/3", "g"]]}, {"lab": "group 4", "parts": [[3, "1", "o"], [2, "2/3", "g"]]}]}],
+    ["Put the wholes together: 4 × 1 = 4.", {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [2, "2/3", "g"], [2, "2/3", "g"], [2, "2/3", "g"], [2, "2/3", "g"]], "under": [[0, 3, "4"]]}]}],
+    ["Put the thirds together: 4 × 2/3 = 8/3.", {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"]], "under": [[0, 3, "4"], [4, 11, "8/3"]]}]}],
+    ["3 thirds make 1 whole. 8/3 is 2 wholes and 2/3.", {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"]], "under": [[0, 3, "4"], [4, 6, "1"], [7, 9, "1"], [10, 11, "2/3"]]}]}],
+    ["So add all the wholes and the thirds. Circle the answer that matches.", [{"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"], [1, "1/3", "g"]], "under": [[0, 3, "4"], [4, 6, "1"], [7, 9, "1"], [10, 11, "2/3"]]}]}, {"k": "eq", "rows": ["4 + 2 2/3 = ?"]}]]
+   ]
+  },
+  "fill": ["6 2/3"]
+ },
+ "youdo-6": {
+  "goal": "We decide: is 6 9/5 finished?",
+  "steps": [
+   "2 × 3 = 6 and 3/5 × 3 = 9/5. Talal has 6 9/5.",
+   "9/5 is more than 1 whole: 5/5 = 1.",
+   "Make a new whole: 9/5 = 1 4/5.",
+   "Add it to the 6 wholes.",
+   "So 6 + 1 4/5 = 7 4/5. Circle No. The finished answer is 7 4/5."
+  ],
+  "why": "In a finished mixed number, the fraction is less than 1.",
+  "say": [
+   "9/5 is more than 1.",
+   "9/5 is 1 and 4/5.",
+   "Add the new whole to 6."
+  ],
+  "answer": "No. 9/5 is more than 1, so the finished answer is 7 4/5.",
+  "pic": {
+   "fp": "ybbtcu",
+   "make": [
+    ["Take 2 whole circles and 3 fifths. This is 2 3/5.", {"k": "frac", "items": [[13, 5, "2 3/5"]], "as": "circle"}],
+    ["Make 3 groups. Count: 6 wholes, and 3 + 3 + 3 = 9 fifths.", {"k": "frac", "items": [[13, 5, "2 3/5"], [13, 5, "2 3/5"], [13, 5, "2 3/5"]], "as": "circle"}],
+    ["Take the 9 fifths. Fill a whole circle first. Is there more than 1 whole?", {"k": "frac", "items": [[9, 5, "9/5", "g"]], "as": "circle"}]
+   ],
+   "see": [
+    ["Draw Talal's answer: 6 wholes and 9 fifths.", {"k": "bar", "rows": [{"parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 5, "6"], [6, 14, "9/5"]]}]}],
+    ["Put 9/5 beside 1 whole. Which is longer?", {"k": "frac", "items": [[5, 5, "1", "o"], [9, 5, "9/5", "g"]]}],
+    ["5 fifths make 1 new whole. 4 fifths are left: 9/5 = 1 4/5.", {"k": "bar", "rows": [{"parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 5, "6"], [6, 10, "1"], [11, 14, "4/5"]]}]}],
+    ["So decide: can we still make a new whole? Circle Yes or No. Then write the finished answer.", [{"k": "bar", "rows": [{"parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 5, "6"], [6, 10, "1"], [11, 14, "4/5"]]}]}, {"k": "eq", "rows": ["6 + 1 4/5 = ?"]}]]
+   ]
+  },
+  "fill": ["7 4/5"]
+ },
+ "youdo-7": {
+  "goal": "We find: the missing whole number.",
+  "steps": [
+   "Check the fourths: 1/4 × 3 = 3/4. They match.",
+   "Look at the wholes: 3 equal groups make 9.",
+   "Divide to find the wholes in 1 group.",
+   "So 9 ÷ 3 = 3. The missing number is 3."
+  ],
+  "why": "The wholes and the fraction are both multiplied by 3.",
+  "say": [
+   "The wholes make 9.",
+   "3 groups of 3 is 9."
+  ],
+  "answer": "The missing number is 3: 3 1/4 × 3 = 9 3/4.",
+  "pic": {
+   "fp": "1jm15x",
+   "make": [
+    ["Take 9 whole circles and 3 fourths. This is 9 3/4.", {"k": "frac", "items": [[9, 1], [3, 4]], "as": "circle"}],
+    ["× 3 means 3 equal groups. Share the 3 fourths: 1/4 in each group.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1/4"}],
+    ["Now share the 9 wholes into the 3 groups. Count the wholes in one group.", {"k": "grp", "n": 3, "each": 3, "names": "and 1/4", "c": "o"}]
+   ],
+   "see": [
+    ["Split 9 3/4 into 9 wholes and 3/4.", {"k": "bar", "rows": [{"lab": "9 3/4", "parts": [[9, "9", "o"], [0.75, "3/4", "g"]]}]}],
+    ["The same length is 3 equal groups. Each group is a missing whole number and 1/4.", {"k": "bar", "rows": [{"lab": "9 3/4", "parts": [[9, "9", "o"], [0.75, "3/4", "g"]]}, {"lab": "3 groups", "parts": [[3.25, "? and 1/4", "w"], [3.25, "? and 1/4", "w"], [3.25, "? and 1/4", "w"]]}]}],
+    ["Check the fourths: 1/4 × 3 = 3/4. They match.", {"k": "frac", "items": [[1, 4, "1/4", "g"], [3, 4, "1/4 × 3", "g"]]}],
+    ["Look at the wholes. 3 equal groups make 9.", {"k": "bar", "rows": [{"top": "9", "n": [3, 3, "?", "o"]}]}],
+    ["So write the whole number that is in each group.", {"k": "eq", "rows": ["? × 3 = 9"]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "Line 1: 2 groups of 3 1/3 are 6 2/3, not 6 1/3.",
+   "Line 2: 4 groups of 1 1/5 are 4 4/5.",
+   "So line 1 is False and line 2 is True."
+  ],
+  "why": "Multiply the wholes and the fraction. In line 1 the fraction was not multiplied.",
+  "say": [
+   "Multiply the wholes.",
+   "Multiply the fraction too."
+  ],
+  "answer": "Line 1: False. It is 6 2/3. Line 2: True.",
+  "pic": {"fp": "x689br", "make": [["Line 1: build 3 1/3 with strips. Build it 2 times.", {"k": "frac", "items": [[10, 3, "3 1/3"], [10, 3, "3 1/3"]]}], ["Put the whole strips together. Put the thirds together. Count both. Is it 6 1/3?", {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"]]}]}], ["Line 2: build 1 1/5 with strips. Build it 4 times.", {"k": "frac", "items": [[6, 5, "1 1/5"], [6, 5, "1 1/5"], [6, 5, "1 1/5"], [6, 5, "1 1/5"]]}], ["Put the whole strips together. Put the fifths together. Count both. Is it 4 4/5?", {"k": "bar", "rows": [{"parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]]}]}]], "see": [["Line 1: 3 1/3 is 3 wholes and 1/3. Draw it 2 times.", {"k": "bar", "rows": [{"lab": "3 1/3", "parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"]]}, {"lab": "3 1/3", "parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"]]}]}], ["Multiply both parts by 2. Wholes: 2 × 3. Thirds: 2 × 1/3. Compare with 6 1/3.", {"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"]], "under": [[0, 5, "2 × 3"], [6, 7, "2 × 1/3"]]}]}], ["Line 2: 1 1/5 is 1 whole and 1/5. Draw it 4 times. Count the fifths: 1, 2, 3, 4.", {"k": "bar", "rows": [{"lab": "1 1/5", "parts": [[5, "1", "o"], [1, "1/5", "g"]]}, {"lab": "1 1/5", "parts": [[5, "1", "o"], [1, "1/5", "g"]]}, {"lab": "1 1/5", "parts": [[5, "1", "o"], [1, "1/5", "g"]]}, {"lab": "1 1/5", "parts": [[5, "1", "o"], [1, "1/5", "g"]]}]}], ["Multiply both parts by 4. Wholes: 4 × 1. Fifths: 4 × 1/5. Compare with 4 4/5.", {"k": "bar", "rows": [{"parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]], "under": [[0, 3, "4 × 1"], [4, 7, "4 × 1/5"]]}]}], ["So circle True or False for each line. Check the wholes and the fraction.", {"k": "tab", "head": ["line", "wholes", "fraction"], "rows": [["3 1/3 × 2", "2 × 3", "2 × 1/3"], ["card: 6 1/3", "6", "1/3"], ["1 1/5 × 4", "4 × 1", "4 × 1/5"], ["card: 4 4/5", "4", "4/5"]], "hr": [1, 3]}]], "write": [{"k": "bar", "rows": [{"parts": [[3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [3, "1", "o"], [1, "1/3", "g"], [1, "1/3", "g"]], "under": [[0, 5, "2 × 3"], [6, 7, "2 × 1/3"]]}]}, {"k": "bar", "rows": [{"parts": [[5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [5, "1", "o"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"], [1, "1/5", "g"]], "under": [[0, 3, "4 × 1"], [4, 7, "4 × 1/5"]]}]}, {"k": "tab", "head": ["line", "wholes", "fraction"], "rows": [["3 1/3 × 2", "2 × 3", "2 × 1/3"], ["card: 6 1/3", "6", "1/3"], ["1 1/5 × 4", "4 × 1", "4 × 1/5"], ["card: 4 4/5", "4", "4/5"]], "hr": [1, 3]}]},
+  "ask": "Circle True or False for each one. // 3 1/3 × 2 = 6 1/3 {True|*False} // 1 1/5 × 4 = 4 4/5 {*True|False}"
+ },
+ "youdo-9": {
+  "goal": "We find: 4 × 1 2/7.",
+  "steps": [
+   "4 groups of 1 whole make 4 wholes.",
+   "Multiply the fraction: 4 × 2/7 = 8/7.",
+   "8/7 is 7/7 and 1/7: 1 whole and 1/7.",
+   "So 4 + 1 1/7 = 5 1/7. Circle d)."
+  ],
+  "why": "7 sevenths make 1 whole. We exchange them for 1 whole.",
+  "say": [
+   "4 wholes and 8 sevenths.",
+   "7 sevenths make 1 whole."
+  ],
+  "answer": "4 × 1 2/7 = 5 1/7. The answer is d).",
+  "pic": {"fp": "1kzh5jk", "make": [["Build 1 2/7 with strips: 1 whole and 2 sevenths. Build it 4 times.", {"k": "frac", "items": [[9, 7, "1 2/7"], [9, 7, "1 2/7"], [9, 7, "1 2/7"], [9, 7, "1 2/7"]]}], ["Put the 4 wholes together. Put the sevenths together: 2 + 2 + 2 + 2 = 8 sevenths.", {"k": "frac", "items": [[28, 7, "4"], [8, 7, "8/7", "g"]]}], ["7 sevenths make 1 whole. Count all the wholes. How many sevenths are left over?", {"+": 1, "ring": [1]}]], "see": [["1 2/7 is 1 whole and 2/7. Draw it 4 times.", {"k": "bar", "rows": [{"lab": "1 2/7", "parts": [[7, "1", "o"], [2, "2/7", "g"]]}, {"lab": "1 2/7", "parts": [[7, "1", "o"], [2, "2/7", "g"]]}, {"lab": "1 2/7", "parts": [[7, "1", "o"], [2, "2/7", "g"]]}, {"lab": "1 2/7", "parts": [[7, "1", "o"], [2, "2/7", "g"]]}]}], ["Multiply both parts by 4: 4 × 1 = 4 and 4 × 2/7 = 8/7.", {"k": "bar", "rows": [{"parts": [[7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 3, "4 × 1"], [4, 11, "8/7"]]}]}], ["8/7 is more than 1 whole. 7 sevenths make 1 whole, and 1 seventh is left.", {"k": "bar", "rows": [{"parts": [[7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 3, "4 × 1"], [4, 10, "7/7"]]}]}], ["So put the wholes and the seventh together. Circle that mixed number.", {"k": "bar", "rows": [{"parts": [[7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [7, "1", "o"], [7, "7/7", "g"], [1, "", "g"]], "top": "?", "under": [[5, 5, "1/7"]]}]}]]},
+  "fill": [
+   "5 1/7"
+  ],
+  "ask": "What is 4 × 1 2/7? Circle it. // {a) 4 8/28|b) 4 2/7|c) 5 8/7|*d) 5 1/7}"
  }
 }

@@ -32,8 +32,8 @@
   "goal": "We find: the new coordinates after the move.",
   "steps": [
    "Find (1, 4): 1 right, 4 up. The move starts here.",
-   "Right changes the x-coordinate: 1 + 3 = 4.",
-   "Down changes the y-coordinate: 4 − 6 = −2. Count down past 0.",
+   "Right changes the x-coordinate: 1 + 3.",
+   "Down changes the y-coordinate: 4 − 6. Count down past 0.",
    "So the new coordinates are (4, −2)."
   ],
   "why": "Right and left change only x; up and down change only y.",
@@ -43,13 +43,14 @@
    "The new point is (4, −2)."
   ],
   "answer": "(4, −2)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "grid", "x": [-1, 6], "y": [-3, 5], "pts": [[1, 4, "", "r"]], "polys": [{"p": [[1, 4.6], [1, 4.6], [1, 4.6]], "c": "r", "t": "(1, 4)"}], "arrows": []}, {"k": "grid", "x": [-1, 6], "y": [-3, 5], "pts": [[1, 4, "", "r"]], "polys": [{"p": [[1, 4.6], [1, 4.6], [1, 4.6]], "c": "r", "t": "(1, 4)"}], "arrows": [[1, 4, 4, 4, "3 right"]]}, {"k": "grid", "x": [-1, 6], "y": [-3, 5], "pts": [[1, 4, "", "r"], [4, -2, "?", "b"]], "polys": [{"p": [[1, 4.6], [1, 4.6], [1, 4.6]], "c": "r", "t": "(1, 4)"}], "arrows": [[1, 4, 4, 4, "3 right"], [4, 4, 4, -1.8, "6 down"]]}, [{"k": "grid", "x": [-1, 6], "y": [-3, 5], "pts": [[1, 4, "", "r"], [4, -2, "(4, −2)", "b"]], "polys": [{"p": [[1, 4.6], [1, 4.6], [1, 4.6]], "c": "r", "t": "(1, 4)"}], "arrows": [[1, 4, 4, 4, "3 right"], [4, 4, 4, -1.8, "6 down"]], "h": 300}, {"k": "gk", "p": [["eq", "(1 + 3, 4 − 6) = ({b:4}, {b:−2})", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: how many squares right and down from (−1, 2) to (3, −1).",
   "steps": [
-   "Right or left: count across the x-axis from −1 to 3. That is 4 right.",
-   "Up or down: count from 2 to −1. That is 3 down.",
+   "Right or left: x goes from −1 to 3. Count the squares across.",
+   "That is 4 right. Up or down: y goes from 2 to −1. Count the squares down.",
    "So the move is 4 squares right and 3 squares down."
   ],
   "why": "The change in x is the move across; the change in y is the move up or down.",
@@ -59,7 +60,8 @@
    "2 to −1 is down."
   ],
   "answer": "4 squares right and 3 squares down",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "grid", "x": [-2, 5], "y": [-3, 4], "pts": [[-1, 2, "", "r"], [3, -1, "(3, −1)", "b"]], "polys": [{"p": [[-1, 2.6], [-1, 2.6], [-1, 2.6]], "c": "r", "t": "(−1, 2)"}], "arrows": [[-1, 2, 3, 2, "?"]]}, {"k": "grid", "x": [-2, 5], "y": [-3, 4], "pts": [[-1, 2, "", "r"], [3, -1, "(3, −1)", "b"]], "polys": [{"p": [[-1, 2.6], [-1, 2.6], [-1, 2.6]], "c": "r", "t": "(−1, 2)"}], "arrows": [[-1, 2, 3, 2, "4 right"], [3, 2, 3, -0.8, "?"]]}, {"k": "grid", "x": [-2, 5], "y": [-3, 4], "pts": [[-1, 2, "", "r"], [3, -1, "(3, −1)", "b"]], "polys": [{"p": [[-1, 2.6], [-1, 2.6], [-1, 2.6]], "c": "r", "t": "(−1, 2)"}], "arrows": [[-1, 2, 3, 2, "4 right"], [3, 2, 3, -0.8, "3 down"]]}]
  },
  "ido-1": {
   "goal": "We find: the new vertices of the triangle.",
@@ -195,18 +197,18 @@
  "warm-3": {
   "goal": "We find: 4,750 + 2,368.",
   "steps": [
-   "Write 4,750 and 2,368 in a chart, ones under ones.",
-   "Ones: 0 + 8 = 8.",
-   "Tens: 5 + 6 = 11. Write 1, exchange 10 tens for 1 hundred.",
-   "Hundreds: 7 + 3 + the exchanged 1 = 11. Write 1, exchange 1 thousand.",
-   "Thousands: 4 + 2 + the exchanged 1 = 7.",
+   "Write 4,750 and 2,368 in columns, ones under ones.",
+   "Ones: 0 + 8 = 8. Write 8.",
+   "Tens: 5 + 6 = 11. Write 1. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 7 + 3 + the exchanged 1 = 11. Write 1. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 2 + the exchanged 1 = 7. Write 7.",
    "So 4,750 + 2,368 = 7,118."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 tens make 1 hundred.",
-   "I exchange two times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "4,750 + 2,368 = 7,118."
   ],
   "answer": "4,750 + 2,368 = 7,118."
@@ -226,5 +228,316 @@
   ],
   "answer": "5 squares right and 2 squares up",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We decide: is a translation a slide, a flip or a turn?",
+  "steps": [
+   "A flip turns the shape over.",
+   "A turn spins the shape around a point.",
+   "In a translation, every corner moves the same way. The shape does not flip or turn.",
+   "So a translation is a slide."
+  ],
+  "why": "In a translation, every point moves the same distance the same way.",
+  "say": [
+   "It does not turn.",
+   "It does not flip.",
+   "Every corner moves the same way."
+  ],
+  "answer": "A translation is a slide.",
+  "pic": {
+   "fp": "1bzj5or",
+   "see": [
+    ["The orange triangle is translated to the green one. Look at the 3 arrows. They are all the same.", {"k": "grid", "x": [0, 14], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [4, 1], [1, 3]], "c": "o"}, {"p": [[9, 2], [12, 2], [9, 4]], "c": "g"}], "arrows": [[1, 1, 9, 2], [4, 1, 12, 2], [1, 3, 9, 4]]}],
+    ["Now compare. The green triangle is a flip. The purple triangle is a turn. The square corner is in a new place.", {"k": "shape", "shapes": [{"p": [[1, 1], [4, 1], [1, 3]], "c": "o", "t": "start", "right": [0]}, {"p": [[8, 1], [8, 3], [5, 1]], "c": "g", "t": "flip", "right": [0]}, {"p": [[12, 1], [12, 4], [10, 1]], "c": "p", "t": "turn", "right": [0]}]}],
+    ["So look at the translation again. Does it point a new way, or only move? Write its name.", {"k": "grid", "x": [0, 14], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [4, 1], [1, 3]], "c": "o"}, {"p": [[9, 2], [12, 2], [9, 4]], "c": "g"}], "arrows": [[1, 1, 9, 2], [4, 1, 12, 2], [1, 3, 9, 4]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the new point after the translation.",
+  "steps": [
+   "Go 4 right: x changes. −1 + 4 = 3.",
+   "Go 3 down: y changes.",
+   "So the new y is 2 − 3 = −1. The new point is (3, −1): circle a)."
+  ],
+  "why": "Right and left change x. Up and down change y.",
+  "say": [
+   "Right changes x.",
+   "Down changes y."
+  ],
+  "answer": "The new point is a) (3, −1).",
+  "pic": {
+   "fp": "7vtja1",
+   "make": [
+    ["Put a counter on (−1, 2) on a grid mat.", {"k": "grid", "x": [-6, 8], "y": [-3, 5], "pts": [[-1, 2, "(−1, 2)"]]}],
+    ["Slide it 4 right. Count each square aloud. It stops at (3, 2).", {"k": "grid", "x": [-6, 8], "y": [-3, 5], "pts": [[-1, 2, "start"], [3, 2, "(3, 2)", "g"]], "arrows": [[-1, 2, 3, 2]], "polys": [{"p": [[1.0, 1.5]], "c": "y", "t": "4 right"}]}],
+    ["Slide it 3 down. Count each square. This is the new point.", {"k": "grid", "x": [-6, 8], "y": [-3, 5], "pts": [[-1, 2, "start"], [3, -1, "?"]], "arrows": [[-1, 2, 3, 2], [3, 2, 3, -0.65, "3 down"]], "polys": [{"p": [[1.0, 1.5]], "c": "y", "t": "4 right"}]}]
+   ],
+   "see": [
+    ["Look at the 2 moves. Right or left changes x. Up or down changes y.", {"k": "tab", "head": ["Move", "It changes"], "rows": [["4 right", "x"], ["3 down", "y"]]}],
+    ["Draw (−1, 2). Draw an arrow 4 right. x is now −1 + 4 = 3.", {"k": "grid", "x": [-6, 8], "y": [-3, 5], "pts": [[-1, 2, "(−1, 2)"]], "arrows": [[-1, 2, 3, 2]], "polys": [{"p": [[1.0, 1.5]], "c": "y", "t": "4 right"}]}],
+    ["From there, draw an arrow 3 down. The new y is 2 − 3.", {"k": "grid", "x": [-6, 8], "y": [-3, 5], "pts": [[-1, 2, "(−1, 2)"], [3, -1, "?"]], "arrows": [[-1, 2, 3, 2], [3, 2, 3, -0.65, "3 down"]], "polys": [{"p": [[1.0, 1.5]], "c": "y", "t": "4 right"}]}],
+    ["So read the new point in the ? box. Find it in the choices and circle it.", [{"k": "grid", "x": [-6, 8], "y": [-3, 5], "pts": [[-1, 2, "(−1, 2)"], [3, -1, "?"]], "arrows": [[-1, 2, 3, 2], [3, 2, 3, -0.65, "3 down"]], "polys": [{"p": [[1.0, 1.5]], "c": "y", "t": "4 right"}]}, {"k": "cards", "items": ["a) (3, −1)", "b) (−5, 5)", "c) (3, 5)", "d) (−1, −1)"]}]]
+   ],
+   "write": [
+    {"k": "grid", "x": [-6, 8], "y": [-3, 5], "pts": [[-1, 2, "(−1, 2)"]], "arrows": [[-1, 2, 3, 2]], "polys": [{"p": [[1.0, 1.5]], "c": "y", "t": "4 right"}]},
+    {"k": "grid", "x": [-6, 8], "y": [-3, 5], "pts": [[-1, 2, "(−1, 2)"], [3, -1, "?"]], "arrows": [[-1, 2, 3, 2], [3, 2, 3, -0.65, "3 down"]], "polys": [{"p": [[1.0, 1.5]], "c": "y", "t": "4 right"}]},
+    [{"k": "grid", "x": [-3, 6], "y": [-2, 3], "pts": [[-1, 2, "(−1, 2)"], [3, -1, "", "b"]], "arrows": [[-1, 2, 3, 2], [3, 2, 3, -0.85, "3 down"]], "polys": [{"p": [[1.0, 1.5]], "c": "y", "t": "4 right"}, {"p": [[4.1, -1.5]], "c": "b", "t": "(3, −1)"}]}, {"k": "cards", "items": ["a) (3, −1)", "b) (−5, 5)", "c) (3, 5)", "d) (−1, −1)"], "now": [0]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 180° − 90° − 35°.",
+  "steps": [
+   "First take away 90: 180 − 90 = 90.",
+   "Then take away 35.",
+   "So 90 − 35 = 55. The answer is 55°."
+  ],
+  "why": "The 3 angles of a triangle make 180°. Take away 2 angles to find the third.",
+  "say": [
+   "All 3 angles make 180°.",
+   "Take away one angle, then the next."
+  ],
+  "answer": "180° − 90° − 35° = 55°.",
+  "pic": {
+   "fp": "iwqs1p",
+   "see": [
+    ["These are the 3 angles of a right triangle. Together they make 180°.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [0, 7]], "ang": ["90°", "35°", "?"], "right": [0]}]}],
+    ["Draw a bar of 180. Take away 90: 180 − 90 = 90 is left.", {"k": "bar", "rows": [{"top": "180", "parts": [[90, "90", "o", "x"], [90, "90", "w"]]}]}],
+    ["So take 35 away from the 90. Write what is left.", {"k": "bar", "rows": [{"top": "180", "parts": [[90, "90", "o", "x"], [35, "35", "g", "x"], [55, "", "w"]], "under": [[2, 2, "?"]]}]}]
+   ]
+  },
+  "fill": ["55"]
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence True or False?",
+  "steps": [
+   "A translation only slides. It does not turn. False.",
+   "3 left: x is 2 − 3 = −1, and y stays 1. The point is (−1, 1). True.",
+   "Up and down change y, not x. False.",
+   "So the answers are False, True, False."
+  ],
+  "why": "A translation slides. Left and right change x, up and down change y.",
+  "say": [
+   "It slides. It does not turn.",
+   "Left changes x.",
+   "Up and down change y."
+  ],
+  "answer": "The answers are False, True, False.",
+  "pic": {
+   "fp": "130ch3j",
+   "make": [
+    ["Slide a paper triangle across a grid. Do not lift it. Does it turn?", {"k": "grid", "x": [0, 12], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [4, 1], [1, 3]], "c": "o"}, {"p": [[8, 2], [11, 2], [8, 4]], "c": "g"}], "arrows": [[1, 3, 8, 4], [4, 1, 11, 2]]}],
+    ["Put a counter on (2, 1). Slide it 3 squares left. Count each square and stop.", {"k": "grid", "x": [-3, 5], "y": [-2, 5], "pts": [[2, 1, "(2, 1)"]], "arrows": [[2, 1, -1, 1, "3 left"]]}],
+    ["Put the counter back on (2, 1). Slide it 3 up. Which number changes?", {"k": "grid", "x": [-3, 5], "y": [-2, 5], "pts": [[2, 1, "(2, 1)"], [2, 4, "(2, 4)", "g"]], "arrows": [[2, 1, 2, 3.8, "3 up"]]}]
+   ],
+   "see": [
+    ["Sentence 1: a translation turns a shape. Look: the triangle moves. Does it point a new way?", {"k": "grid", "x": [-3, 5], "y": [-2, 5], "polys": [{"p": [[-2, -1], [0, -1], [-2, 1]], "c": "o"}, {"p": [[2, 2], [4, 2], [2, 4]], "c": "g"}], "arrows": [[-2, 1, 2, 4], [0, -1, 4, 2]]}],
+    ["Sentence 2: (2, 1) moved 3 left. Left changes x. Work out 2 − 3 on a number line.", {"k": "line", "lo": -3, "hi": 5, "step": 1, "pts": [[2, "x = 2"]], "jumps": [[2, -1, "3 left", "b"]]}],
+    ["Check it on the grid. Where does the arrow end? Is it at (−1, 1)?", {"k": "grid", "x": [-3, 5], "y": [-2, 5], "pts": [[2, 1, "(2, 1)"]], "arrows": [[2, 1, -1, 1, "3 left"]]}],
+    ["Sentence 3: up and down change x. Move up and down from (2, 1). Read both numbers.", {"k": "grid", "x": [-3, 5], "y": [-2, 5], "pts": [[2, 1, "(2, 1)"], [2, 4, "(2, 4)", "g"], [2, -1, "(2, −1)", "p"]], "arrows": [[2, 1, 2, 3.8], [2, 1, 2, -0.8]]}],
+    ["So decide for each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["It turns a shape.", "?"], ["(2, 1), 3 left: (−1, 1)", "?"], ["Up, down: x changes", "?"]]}]
+   ]
+  },
+  "fill": ["False", "True", "False"]
+ },
+ "youdo-7": {
+  "goal": "We find: the point where the move started.",
+  "steps": [
+   "Work backwards. Undo 4 left: go 4 right. −1 + 4 = 3.",
+   "Undo 2 up: go 2 down.",
+   "So y is 3 − 2 = 1. The point started at (3, 1)."
+  ],
+  "why": "To go back to the start, do the opposite moves.",
+  "say": [
+   "Undo left: go right.",
+   "Undo up: go down."
+  ],
+  "answer": "The point started at (3, 1).",
+  "pic": {
+   "fp": "au4uuc",
+   "make": [
+    ["Put a counter on (−1, 3). This is the end of the move.", {"k": "grid", "x": [-4, 6], "y": [-1, 5], "pts": [[-1, 3, "(−1, 3)"]]}],
+    ["The move was 4 left. Undo it: slide the counter 4 right. Count across 0.", {"k": "grid", "x": [-4, 6], "y": [-1, 5], "pts": [[-1, 3, "(−1, 3)"], [3, 3, "(3, 3)", "g"]], "arrows": [[-1, 3, 2.7, 3]], "polys": [{"p": [[1.0, 2.5]], "c": "y", "t": "4 right"}]}],
+    ["The move was 2 up. Undo it: slide the counter 2 down. This is the start.", {"k": "grid", "x": [-4, 6], "y": [-1, 5], "pts": [[-1, 3, "(−1, 3)"], [3, 3, "(3, 3)", "g"], [3, 1, "?"]], "arrows": [[-1, 3, 2.7, 3], [3, 3, 3, 1.4, "2 down"]], "polys": [{"p": [[1.0, 2.5]], "c": "y", "t": "4 right"}]}]
+   ],
+   "see": [
+    ["We know the end, not the start. Go backwards: do the opposite of each move.", {"k": "tab", "head": ["The move", "Go back"], "rows": [["4 left", "4 right"], ["2 up", "2 down"]]}],
+    ["Go 4 right from x = −1. First 1 to get to 0, then 3 more.", {"k": "line", "lo": -4, "hi": 6, "step": 1, "pts": [[-1, "end"]], "jumps": [[-1, 0, "1", "b"], [0, 3, "3", "b"]]}],
+    ["Draw both back moves on the grid: 4 right, then 2 down.", {"k": "grid", "x": [-4, 6], "y": [-1, 5], "pts": [[-1, 3, "(−1, 3)"], [3, 1, "?"]], "arrows": [[-1, 3, 3, 3], [3, 3, 3, 1.4, "2 down"]], "polys": [{"p": [[1.0, 2.5]], "c": "y", "t": "4 right"}]}],
+    ["Check: from the ? box, go 4 left and 2 up. You must end at (−1, 3).", {"k": "grid", "x": [-4, 6], "y": [-1, 5], "pts": [[-1, 3, "(−1, 3)"], [3, 1, "?"]], "arrows": [[2.6, 1, -1, 1, "4 left"], [-1, 1, -1, 2.8, "2 up"]]}],
+    ["So read the point in the ? box. Write x first, then y.", {"k": "grid", "x": [-4, 6], "y": [-1, 5], "pts": [[-1, 3, "(−1, 3)"], [3, 1, "?"]]}]
+   ],
+   "write": [
+    {"k": "line", "lo": -4, "hi": 6, "step": 1, "pts": [[-1, "end"]], "jumps": [[-1, 0, "1", "b"], [0, 3, "3", "b"]]},
+    {"k": "grid", "x": [-4, 6], "y": [-1, 5], "pts": [[-1, 3, "(−1, 3)"], [3, 1, "?"]], "arrows": [[-1, 3, 3, 3], [3, 3, 3, 1.4, "2 down"]], "polys": [{"p": [[1.0, 2.5]], "c": "y", "t": "4 right"}]},
+    {"k": "grid", "x": [-4, 6], "y": [-1, 5], "pts": [[-1, 3, "(−1, 3)"], [3, 1, "(3, 1)", "b"]], "arrows": [[-1, 3, 3, 3], [3, 3, 3, 1.4, "2 down"]], "polys": [{"p": [[1.0, 2.5]], "c": "y", "t": "4 right"}]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the coordinates of P.",
+  "steps": [
+   "Start at 0. Go across first: 2 right.",
+   "Right of 0 the numbers are above 0. x is 2.",
+   "Then go 3 down. Below 0 the numbers have a minus sign.",
+   "So y is −3. P is (2, −3)."
+  ],
+  "why": "Right and up are above 0. Left and down are below 0.",
+  "say": [
+   "2 right: x is 2.",
+   "3 down: y is negative 3.",
+   "P is (2, −3)."
+  ],
+  "answer": "P is (2, −3).",
+  "pic": {
+   "fp": "ts2sfv",
+   "see": [
+    ["Look at point P. It is 2 right and 3 down. Put your finger on 0, the green dot.", {"k": "own", "marks": [["dot", 203.2, 196, "g"]], "crop": [-30, -8, 480, 400]}],
+    ["Go across first: 2 right. Is the number for across above 0 or below 0?", {"k": "own", "marks": [["arrow", 203.2, 196, 283.2, 196], ["t", 243.2, 172, "2 right", "r", 24]], "crop": [-30, -8, 480, 400]}],
+    ["Right of 0 is above 0. Now go 3 down. Are the numbers above 0 or below 0?", {"k": "own", "marks": [["arrow", 203.2, 196, 283.2, 196], ["arrow", 283.2, 196, 283.2, 310], ["t", 243.2, 172, "2 right", "r", 24], ["t", 341.2, 256.0, "3 down", "r", 24], ["ring", 163.2, 226, 38, 148]], "crop": [-30, -8, 480, 400]}],
+    ["Below 0, each number has a minus sign.", {"k": "own", "marks": [["arrow", 203.2, 196, 283.2, 196], ["arrow", 283.2, 196, 283.2, 310], ["t", 341.2, 256.0, "3 down", "r", 24], ["ring", 163.2, 226, 38, 148]], "crop": [-30, -8, 480, 400]}],
+    ["So write the pair for P: across first, then down.", [{"k": "own", "marks": [["arrow", 203.2, 196, 283.2, 196], ["arrow", 283.2, 196, 283.2, 310]], "crop": [-30, -8, 480, 400], "h": 280}, {"k": "eq", "rows": ["P ( ? , ? )"]}]]
+   ]
+  },
+  "fill": ["2", "−3"]
+ },
+ "pre-1": {
+  "goal": "We find: the number 2 left of 1.",
+  "steps": [
+   "Start at 1.",
+   "Jump 1 left. We are on 0.",
+   "Jump 1 more left. We go below 0.",
+   "So 2 left of 1 is −1."
+  ],
+  "why": "Left on the number line means the numbers get smaller. Left of 0 the numbers are negative.",
+  "say": [
+   "1 left of 1 is 0.",
+   "2 left of 1 is negative 1."
+  ],
+  "answer": "2 left of 1 is −1.",
+  "pic": {
+   "fp": "1994u9g",
+   "see": [
+    ["Look at the number line. The red dot is on 1.", {"k": "own", "marks": [["ring", 290, 12, 40, 72], ["fill", 140, 46, 58, 34, "w"], ["t", 170, 64, "?", "r", 28]], "crop": [-10, -52, 500, 140]}],
+    ["Left means go back. Jump 1 left from 1. Where do you land?", {"k": "own", "marks": [["path", "M310,16 Q275.0,-36 240,16", "o"], ["arrow", 248, 2, 240, 16], ["t", 275.0, -30, "1 left", "k", 22], ["fill", 140, 46, 58, 34, "w"], ["t", 170, 64, "?", "r", 28]], "crop": [-10, -52, 500, 140]}],
+    ["You land on 0. We need 2 left. How many more jumps?", {"k": "own", "marks": [["path", "M310,16 Q275.0,-36 240,16", "o"], ["arrow", 248, 2, 240, 16], ["t", 275.0, -30, "1 left", "k", 22], ["ring", 222, 46, 36, 38], ["fill", 140, 46, 58, 34, "w"], ["t", 170, 64, "?", "r", 28]], "crop": [-10, -52, 500, 140]}],
+    ["1 more jump. Go left, past 0.", {"k": "own", "marks": [["path", "M310,16 Q275.0,-36 240,16", "o"], ["arrow", 248, 2, 240, 16], ["t", 275.0, -30, "1 left", "k", 22], ["path", "M240,16 Q205.0,-36 170,16", "o"], ["arrow", 178, 2, 170, 16], ["t", 205.0, -30, "2 left", "k", 22], ["fill", 140, 46, 58, 34, "w"], ["t", 170, 64, "?", "r", 28]], "crop": [-10, -52, 500, 140]}],
+    ["So write the number you land on. Is it below 0? Then it needs a minus sign.", {"k": "own", "marks": [["path", "M310,16 Q275.0,-36 240,16", "o"], ["arrow", 248, 2, 240, 16], ["t", 275.0, -30, "1 left", "k", 22], ["path", "M240,16 Q205.0,-36 170,16", "o"], ["arrow", 178, 2, 170, 16], ["t", 205.0, -30, "2 left", "k", 22], ["fill", 140, 46, 58, 34, "w"], ["t", 170, 64, "?", "r", 28]], "crop": [-10, -52, 500, 140]}]
+   ]
+  },
+  "fill": ["−1"]
+ },
+ "wedo-0": {
+  "goal": "We decide: does A move 2 squares right and 2 squares up?",
+  "steps": [
+   "Saad counted the gap between the shapes.",
+   "Use the same corner on both shapes: bottom left to bottom left.",
+   "From −4 across to 0 is 4 squares right.",
+   "From −4 up to 0 is 4 squares up.",
+   "So circle No. A moves 4 squares right and 4 squares up."
+  ],
+  "why": "Every corner moves the same way. Count from a corner to the same corner on the new shape.",
+  "say": [
+   "Use the same corner.",
+   "4 squares right.",
+   "4 squares up.",
+   "Saad counted the gap."
+  ],
+  "answer": "No. Saad counted the gap. A moves 4 squares right and 4 squares up.",
+  "pic": {
+   "fp": "dp3rlv",
+   "make": [
+    ["Trace A on thin paper. Put a counter on its bottom left corner.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "polys": [{"p": [[-4, -4], [-2, -4], [-2, -2], [-4, -2]], "c": "b", "t": "A"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "o", "t": "B"}, {"p": [[-4, -4], [-2, -4], [-2, -2], [-4, -2]], "c": "r", "dash": 1}], "pts": [[-4, -4, "", "r"]]}],
+    ["Slide the paper right. Count each square the counter moves: 1, 2 ... Stop when it is under B.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "polys": [{"p": [[-4, -4], [-2, -4], [-2, -2], [-4, -2]], "c": "b", "t": "A"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "o", "t": "B"}, {"p": [[-2, -4], [0, -4], [0, -2], [-2, -2]], "c": "r", "dash": 1}], "pts": [[-2, -4, "", "r"]], "arrows": [[-4, -4, -2, -4]]}],
+    ["Then slide the paper up. Count each square. Stop when it fits on B.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "polys": [{"p": [[-4, -4], [-2, -4], [-2, -2], [-4, -2]], "c": "b", "t": "A"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "o", "t": "B"}, {"p": [[0, -3], [2, -3], [2, -1], [0, -1]], "c": "r", "dash": 1}], "pts": [[0, -3, "", "r"]], "arrows": [[0, -4, 0, -3]]}],
+    ["Look at your 2 counts. Did the counter move 2 right and 2 up?", [{"k": "grid", "x": [-5, 5], "y": [-5, 5], "polys": [{"p": [[-4, -4], [-2, -4], [-2, -2], [-4, -2]], "c": "b", "t": "A"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "o", "t": "B"}], "pts": [[-4, -4, "start", "r"], [0, 0, "end", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "see": [
+    ["Look at A and B. Saad says A moves 2 squares right and 2 squares up.", {"k": "own", "marks": [], "crop": [0, -6, 372, 342]}],
+    ["See what Saad counted. Saad started at the top right corner of A.", {"k": "own", "marks": [["arrow", 118.80000000000001, 234, 178.8, 234], ["arrow", 178.8, 234, 178.8, 174], ["dot", 118.80000000000001, 234, "g"], ["t", 148.8, 252, "2", "g", 24], ["t", 194.8, 204, "2", "g", 24]], "crop": [0, -6, 372, 342]}],
+    ["Saad stopped at the bottom left corner of B. Is that the same corner?", {"k": "own", "marks": [["arrow", 118.80000000000001, 234, 178.8, 234], ["arrow", 178.8, 234, 178.8, 174], ["dot", 118.80000000000001, 234, "g"], ["dot", 178.8, 174, "r"]], "crop": [0, -6, 372, 342]}],
+    ["They are 2 different corners. Use the same corner: bottom left of A, bottom left of B.", {"k": "own", "marks": [["dot", 58.80000000000001, 294, "r"], ["dot", 178.8, 174, "r"]], "crop": [0, -6, 372, 342]}],
+    ["Count the squares right, then the squares up. Start: 1, 2 ...", {"k": "own", "marks": [["dot", 58.80000000000001, 294, "r"], ["dot", 178.8, 174, "r"], ["arrow", 58.80000000000001, 294, 88.80000000000001, 294], ["arrow", 88.80000000000001, 294, 118.80000000000001, 294], ["t", 73.80000000000001, 312, "1", "r", 22], ["t", 103.80000000000001, 312, "2", "r", 22]], "crop": [0, -6, 372, 342]}],
+    ["So circle Yes or No. Write how many squares right and up A really moves.", [{"k": "own", "marks": [["dot", 58.80000000000001, 294, "r"], ["dot", 178.8, 174, "r"], ["arrow", 58.80000000000001, 294, 178.8, 294], ["arrow", 178.8, 294, 178.8, 174], ["t", 148.8, 312, "?", "r", 22], ["t", 198.8, 264, "?", "r", 22]], "crop": [0, -6, 372, 342], "h": 290}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["4", "4"]
+ },
+ "wedo-2": {
+  "goal": "We find: the places of A (0, 5) and B (3, 0) on a labeled grid.",
+  "steps": [
+   "Write x at the end of the line across. Write y at the top.",
+   "Write 0 where they meet. This is the origin.",
+   "Number each line 1 to 6.",
+   "A (0, 5): go 0 across, 5 up. A is on the y-axis.",
+   "So B (3, 0) is 3 across, 0 up. B is on the x-axis."
+  ],
+  "why": "0 across means the point is on the y-axis. 0 up means the point is on the x-axis.",
+  "say": [
+   "x goes across. y goes up.",
+   "A is on the y-axis.",
+   "B is on the x-axis."
+  ],
+  "answer": "The axes are x and y, 0 to 6. A is on the y-axis at 5. B is on the x-axis at 3.",
+  "pic": {
+   "fp": "1cc8oa3",
+   "make": [
+    ["Lay 2 rulers on squared paper: one across, one up. Put cards x and y at the ends.", {"k": "grid", "x": [0, 6], "y": [0, 6]}],
+    ["A is (0, 5). Put a counter on 0. The first number is 0. Do you go across?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[0, 0, "start", "g"]]}],
+    ["No, stay on the y ruler. Count up. How many up for A?", {"k": "grid", "x": [0, 6], "y": [0, 6], "arrows": [[0, 0, 0, 2]]}],
+    ["B is (3, 0). Start at 0. Move 3 across. The second number is 0. Do you go up?", {"k": "grid", "x": [0, 6], "y": [0, 6], "arrows": [[0, 0, 3, 0]]}]
+   ],
+   "see": [
+    ["Look at the grid. One line goes across. One line goes up. Which is x? Which is y?", {"k": "own", "marks": [["t", 352, 276, "?", "b", 26], ["t", 88, 18, "?", "r", 26]], "crop": [0, -14, 390, 356]}],
+    ["x goes across. y goes up. They meet at 0, the origin.", {"k": "own", "marks": [["ring", 25.200000000000003, 282.4, 52, 50], ["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26], ["t", 41.2, 317.4, "0", "k", 21]], "crop": [0, -14, 390, 356]}],
+    ["Number each line: 1, 2, 3 ... Write each number on a line, not in a square.", {"k": "own", "marks": [["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26], ["t", 41.2, 317.4, "0", "k", 21], ["t", 101.2, 318.4, "1", "k", 21], ["t", 145.2, 318.4, "2", "k", 21], ["t", 189.2, 318.4, "3", "k", 21], ["t", 40.2, 256.4, "1", "k", 21], ["t", 40.2, 212.39999999999998, "2", "k", 21], ["t", 40.2, 168.39999999999998, "3", "k", 21]], "crop": [0, -14, 390, 356]}],
+    ["Plot A (0, 5): go 0 across, 5 up. On which line is A?", {"k": "own", "marks": [["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26], ["t", 41.2, 317.4, "0", "k", 21], ["t", 101.2, 318.4, "1", "k", 21], ["t", 145.2, 318.4, "2", "k", 21], ["t", 189.2, 318.4, "3", "k", 21], ["t", 233.2, 318.4, "4", "k", 21], ["t", 277.2, 318.4, "5", "k", 21], ["t", 321.2, 318.4, "6", "k", 21], ["t", 40.2, 256.4, "1", "k", 21], ["t", 40.2, 212.39999999999998, "2", "k", 21], ["t", 40.2, 168.39999999999998, "3", "k", 21], ["t", 40.2, 124.39999999999998, "4", "k", 21], ["t", 40.2, 80.39999999999998, "5", "k", 21], ["t", 40.2, 36.39999999999998, "6", "k", 21], ["ring", 25.200000000000003, 63.39999999999998, 30, 34], ["arrow", 61.2, 300.4, 61.2, 168.39999999999998]], "crop": [0, -14, 390, 356]}],
+    ["0 across keeps A on the y line. Plot B (3, 0): go 3 across, 0 up. On which line is B?", {"k": "own", "marks": [["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26], ["t", 41.2, 317.4, "0", "k", 21], ["t", 101.2, 318.4, "1", "k", 21], ["t", 145.2, 318.4, "2", "k", 21], ["t", 189.2, 318.4, "3", "k", 21], ["t", 233.2, 318.4, "4", "k", 21], ["t", 277.2, 318.4, "5", "k", 21], ["t", 321.2, 318.4, "6", "k", 21], ["t", 40.2, 256.4, "1", "k", 21], ["t", 40.2, 212.39999999999998, "2", "k", 21], ["t", 40.2, 168.39999999999998, "3", "k", 21], ["t", 40.2, 124.39999999999998, "4", "k", 21], ["t", 40.2, 80.39999999999998, "5", "k", 21], ["t", 40.2, 36.39999999999998, "6", "k", 21], ["ring", 172.2, 303.4, 34, 32], ["arrow", 57.2, 296.4, 145.2, 296.4]], "crop": [0, -14, 390, 356]}],
+    ["So label and number your grid. Draw dot A and dot B.", [{"k": "own", "marks": [["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26], ["t", 41.2, 317.4, "0", "k", 21], ["t", 101.2, 318.4, "1", "k", 21], ["t", 145.2, 318.4, "2", "k", 21], ["t", 40.2, 256.4, "1", "k", 21], ["t", 40.2, 212.39999999999998, "2", "k", 21]], "crop": [0, -14, 390, 356], "h": 280}, {"k": "cards", "items": ["A (0, 5)", "B (3, 0)"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26]], "crop": [0, -14, 390, 356]},
+    {"k": "own", "marks": [["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26], ["t", 41.2, 317.4, "0", "k", 21], ["ring", 25.200000000000003, 282.4, 52, 50]], "crop": [0, -14, 390, 356]},
+    {"k": "own", "marks": [["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26], ["t", 41.2, 317.4, "0", "k", 21], ["t", 101.2, 318.4, "1", "k", 21], ["t", 145.2, 318.4, "2", "k", 21], ["t", 189.2, 318.4, "3", "k", 21], ["t", 233.2, 318.4, "4", "k", 21], ["t", 277.2, 318.4, "5", "k", 21], ["t", 321.2, 318.4, "6", "k", 21], ["t", 40.2, 256.4, "1", "k", 21], ["t", 40.2, 212.39999999999998, "2", "k", 21], ["t", 40.2, 168.39999999999998, "3", "k", 21], ["t", 40.2, 124.39999999999998, "4", "k", 21], ["t", 40.2, 80.39999999999998, "5", "k", 21], ["t", 40.2, 36.39999999999998, "6", "k", 21]], "crop": [0, -14, 390, 356]},
+    {"k": "own", "marks": [["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26], ["t", 41.2, 317.4, "0", "k", 21], ["t", 101.2, 318.4, "1", "k", 21], ["t", 145.2, 318.4, "2", "k", 21], ["t", 189.2, 318.4, "3", "k", 21], ["t", 233.2, 318.4, "4", "k", 21], ["t", 277.2, 318.4, "5", "k", 21], ["t", 321.2, 318.4, "6", "k", 21], ["t", 40.2, 256.4, "1", "k", 21], ["t", 40.2, 212.39999999999998, "2", "k", 21], ["t", 40.2, 168.39999999999998, "3", "k", 21], ["t", 40.2, 124.39999999999998, "4", "k", 21], ["t", 40.2, 80.39999999999998, "5", "k", 21], ["t", 40.2, 36.39999999999998, "6", "k", 21], ["arrow", 57.2, 300.4, 57.2, 91.39999999999998], ["dot", 57.2, 80.39999999999998, "b"], ["t", 125.2, 78.39999999999998, "A (0, 5)", "b", 26]], "crop": [0, -14, 390, 356]},
+    {"k": "own", "marks": [["t", 352, 322, "x", "b", 26], ["t", 80, 8, "y", "r", 26], ["t", 41.2, 317.4, "0", "k", 21], ["t", 101.2, 318.4, "1", "k", 21], ["t", 145.2, 318.4, "2", "k", 21], ["t", 189.2, 318.4, "3", "k", 21], ["t", 233.2, 318.4, "4", "k", 21], ["t", 277.2, 318.4, "5", "k", 21], ["t", 321.2, 318.4, "6", "k", 21], ["t", 40.2, 256.4, "1", "k", 21], ["t", 40.2, 212.39999999999998, "2", "k", 21], ["t", 40.2, 168.39999999999998, "3", "k", 21], ["t", 40.2, 124.39999999999998, "4", "k", 21], ["t", 40.2, 80.39999999999998, "5", "k", 21], ["t", 40.2, 36.39999999999998, "6", "k", 21], ["dot", 57.2, 80.39999999999998, "b"], ["t", 125.2, 78.39999999999998, "A (0, 5)", "b", 26], ["arrow", 57.2, 300.4, 178.2, 300.4], ["dot", 189.2, 300.4, "b"], ["t", 195.2, 276.4, "B (3, 0)", "b", 26]], "crop": [0, -14, 390, 356]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: which shapes are translations of A?",
+  "steps": [
+   "A has its square corner at the bottom. Its long side goes up.",
+   "B is the same way around as A. It is a slide.",
+   "C has its square corner at the top. Its long side goes down. It is flipped.",
+   "D is the same way around as A. It is a slide.",
+   "So circle B and D."
+  ],
+  "why": "A translation only slides. The shape keeps its size and the way it points.",
+  "say": [
+   "A translation is a slide.",
+   "B and D point like A.",
+   "C is flipped."
+  ],
+  "answer": "B and D are translations of A. C is flipped.",
+  "pic": {
+   "fp": "16iuihv",
+   "make": [
+    ["Trace A on thin paper. Do not turn or flip the paper. Only slide it.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "polys": [{"p": [[-4, 2], [-2, 2], [-4, 5]], "c": "b", "t": "A"}, {"p": [[1, 2], [3, 2], [1, 5]], "c": "o", "t": "B"}, {"p": [[-4, -2], [-2, -2], [-4, -5]], "c": "o", "t": "C"}, {"p": [[2, -4], [4, -4], [2, -1]], "c": "o", "t": "D"}, {"p": [[-4, 2], [-2, 2], [-4, 5]], "c": "r", "dash": 1}]}],
+    ["Slide the paper from A to B. Does it fit on B?", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "polys": [{"p": [[-4, 2], [-2, 2], [-4, 5]], "c": "b", "t": "A"}, {"p": [[1, 2], [3, 2], [1, 5]], "c": "o", "t": "B"}, {"p": [[-4, -2], [-2, -2], [-4, -5]], "c": "o", "t": "C"}, {"p": [[2, -4], [4, -4], [2, -1]], "c": "o", "t": "D"}, {"p": [[-1, 2], [1, 2], [-1, 5]], "c": "r", "dash": 1}], "arrows": [[-2.2, 3, -1.1, 3]]}],
+    ["Go back to A. Slide the paper to C. Look at both shapes. Does it fit on C?", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "polys": [{"p": [[-4, 2], [-2, 2], [-4, 5]], "c": "b", "t": "A"}, {"p": [[1, 2], [3, 2], [1, 5]], "c": "o", "t": "B"}, {"p": [[-4, -2], [-2, -2], [-4, -5]], "c": "o", "t": "C"}, {"p": [[2, -4], [4, -4], [2, -1]], "c": "o", "t": "D"}, {"p": [[-4, -2], [-2, -2], [-4, 1]], "c": "r", "dash": 1}], "arrows": [[-4.5, 3, -4.5, -1]]}],
+    ["Go back to A. Slide the paper to D. Does it fit on D?", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "polys": [{"p": [[-4, 2], [-2, 2], [-4, 5]], "c": "b", "t": "A"}, {"p": [[1, 2], [3, 2], [1, 5]], "c": "o", "t": "B"}, {"p": [[-4, -2], [-2, -2], [-4, -5]], "c": "o", "t": "C"}, {"p": [[2, -4], [4, -4], [2, -1]], "c": "o", "t": "D"}, {"p": [[-1, -1], [1, -1], [-1, 2]], "c": "r", "dash": 1}], "arrows": [[-2.5, 2, -1, 0]]}]
+   ],
+   "see": [
+    ["Look at shape A. Then find shapes B, C and D.", {"k": "own", "marks": [], "crop": [0, -6, 372, 342]}],
+    ["A translation is a slide. Mark the square corner of A. Which way does the long side go?", {"k": "own", "marks": [["path", "M71.80000000000001,114 v-13 h-13", "r"]], "crop": [0, -6, 372, 342]}],
+    ["The square corner of A is at the bottom. The long side goes up.", {"k": "own", "marks": [["path", "M71.80000000000001,114 v-13 h-13", "r"], ["arrow", 48.80000000000001, 114, 48.80000000000001, 24]], "crop": [0, -6, 372, 342]}],
+    ["Check B. Find its square corner. Does its long side go the same way as A?", {"k": "own", "marks": [["path", "M71.80000000000001,114 v-13 h-13", "r"], ["arrow", 48.80000000000001, 114, 48.80000000000001, 24], ["path", "M221.8,114 v-13 h-13", "r"]], "crop": [0, -6, 372, 342]}],
+    ["Check C. Find its square corner. Does its long side go the same way as A?", {"k": "own", "marks": [["path", "M71.80000000000001,114 v-13 h-13", "r"], ["arrow", 48.80000000000001, 114, 48.80000000000001, 24], ["path", "M71.80000000000001,234 v13 h-13", "r"]], "crop": [0, -6, 372, 342]}],
+    ["Check D. Find its square corner. Does its long side go the same way as A?", {"k": "own", "marks": [["path", "M71.80000000000001,114 v-13 h-13", "r"], ["arrow", 48.80000000000001, 114, 48.80000000000001, 24], ["path", "M251.8,294 v-13 h-13", "r"]], "crop": [0, -6, 372, 342]}],
+    ["So circle every shape that is only a slide of A.", [{"k": "own", "marks": [], "crop": [0, -6, 372, 342], "h": 290}, {"k": "cards", "items": ["B", "C", "D"]}]]
+   ]
+  }
  }
 }

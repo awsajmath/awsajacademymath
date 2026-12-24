@@ -373,7 +373,7 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | pk-doubles-to-10-find-a-double | Doubles to 10 (find a double) | PK.CC.6 | Counting and Place Value | K.OA.A.1 | site unit, calendar agrees |
 | pk-doubles-to-10-make-a-double | Doubles to 10 (make a double) | PK.CC.6 | Counting and Place Value | K.OA.A.1 | site unit, calendar agrees |
 | pk-explore-even-and-odd | Explore even and odd | PK.CC.6 | Counting and Place Value |  | site unit, calendar agrees |
-| pk-build-numbers-beyond-10-10-13 | Build numbers beyond 10 (10 -13) | PK.CC.7 | Counting and Place Value | K.CC.B.5, K.NBT.A.1 | site unit, calendar agrees |
+| pk-build-numbers-beyond-10-10-13 | Build numbers beyond 10 (10-13) | PK.CC.7 | Counting and Place Value | K.CC.B.5, K.NBT.A.1 | site unit, calendar agrees |
 | pk-build-numbers-beyond-10-14-20 | Build numbers beyond 10 (14-20) | PK.CC.7 | Counting and Place Value | K.CC.B.5, K.NBT.A.1 | site unit, calendar agrees |
 | pk-continue-patterns-beyond-10-10-13 | Continue patterns beyond 10 (10-13) | PK.CC.7 | Counting and Place Value | K.CC.A.2, K.CC.B.4 | site unit, calendar agrees |
 | pk-continue-patterns-beyond-10-14-20 | Continue patterns beyond 10 (14-20) | PK.CC.7 | Counting and Place Value | K.CC.A.2, K.CC.B.4 | site unit, calendar agrees |
@@ -522,8 +522,8 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | k-find-a-part | Find a part | K.OA.1 | Addition and Subtraction | K.OA.A.3 | site unit, calendar agrees |
 | k-subtraction-find-a-part | Subtraction - find a part | K.OA.1 | Addition and Subtraction | K.OA.A.1 | site unit, calendar agrees |
 | k-subtraction-on-a-number-line | Subtraction on a number line | K.OA.1 | Addition and Subtraction | K.OA.A.1 | site unit, calendar agrees |
-| k-subtraction-take-away-cross-out-how-many-left | Subtraction - take away cross out (How many left ) | K.OA.1 | Addition and Subtraction | K.OA.A.1 | site unit, calendar agrees |
-| k-subtraction-take-away-how-many-left | Subtraction - take away (How many left ) | K.OA.1 | Addition and Subtraction | K.OA.A.2 | site unit, calendar agrees |
+| k-subtraction-take-away-cross-out-how-many-left | Subtraction - take away cross out (How many left) | K.OA.1 | Addition and Subtraction | K.OA.A.1 | site unit, calendar agrees |
+| k-subtraction-take-away-how-many-left | Subtraction - take away (How many left) | K.OA.1 | Addition and Subtraction | K.OA.A.2 | site unit, calendar agrees |
 | k-add-or-subtract-1-or-2 | Add or subtract 1 or 2 | K.OA.1 | Addition and Subtraction | K.OA.A.5 | site unit, calendar agrees |
 | k-add-and-subtract-within-5-written-vertically-column-form | Add and subtract within 5 written vertically (column form) | K.OA.2 | Addition and Subtraction | K.OA.A.5 | site unit, calendar agrees |
 | k-add-by-counting-on-within-20 | Add by counting on within 10 | K.OA.2 | Addition and Subtraction | K.OA.A.2, K.OA.A.1, K.CC.A.2 | site unit, calendar agrees |

@@ -180,7 +180,8 @@
    "Do each vertex."
   ],
   "answer": "(1, 6), (3, 9), (5, 6)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"]], "arrows": [[0, 0, 1, 0, "across 1"], [1, 0, 1, 6, "up 6"]]}, {"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"], [3, 9, "(3, 9)", "r"]], "arrows": [[0, 0, 3, 0, "across 3"], [3, 0, 3, 9, "up 9"]]}, {"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"], [3, 9, "(3, 9)", "r"], [5, 6, "(5, 6)", "r"]], "arrows": [[0, 0, 5, 0, "across 5"], [5, 0, 5, 6, "up 6"]]}, {"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"], [3, 9, "(3, 9)", "r"], [5, 6, "(5, 6)", "r"]], "arrows": []}]
  },
  "warm-2": {
   "goal": "We decide: <, > or = to compare 1/3 and 1/5.",
@@ -188,7 +189,7 @@
    "Draw 2 bars the same length, in 3 and 5 equal parts.",
    "Shade 1 part on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Fifths are smaller parts than thirds. 1/3 is greater.",
+   "Fifths are smaller parts than thirds.",
    "So 1/3 > 1/5."
   ],
   "why": "Both have 1 part, and thirds are bigger parts than fifths, so 1/3 is greater.",
@@ -263,5 +264,215 @@
   ],
   "answer": "cross (2, 6), star (5, 4)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the horizontal line.",
+  "steps": [
+   "Horizontal means flat, like the floor.",
+   "Line B goes straight up. Line C leans.",
+   "So line A goes across, like the floor. Circle A."
+  ],
+  "why": "A horizontal line goes from side to side.",
+  "say": [
+   "Horizontal goes across.",
+   "Flat like the floor.",
+   "Line A is horizontal."
+  ],
+  "answer": "Line A is horizontal.",
+  "pic": {
+   "fp": "1127zal",
+   "see": [
+    ["Look at lines A, B and C. A horizontal line is flat, like the floor.", {"k": "own", "marks": [["line", 10, 142, 420, 142, "n"], ["t", 215, 160, "floor", "n", 28]], "crop": [-4, -4, 438, 180]}],
+    ["Follow each line. Does it go across, go up, or lean?", {"k": "own", "marks": [["line", 10, 142, 420, 142, "n"], ["t", 215, 160, "floor", "n", 28], ["arrow", 22, 54, 148, 54, "r"], ["arrow", 212, 118, 212, 12, "r"], ["arrow", 296, 112, 392, 11, "r"]], "crop": [-4, -4, 438, 180]}],
+    ["So circle the letter of the line that is flat like the floor.", {"k": "own", "marks": [["line", 10, 142, 420, 142, "n"], ["t", 215, 160, "floor", "n", 28]], "crop": [-4, -4, 438, 180]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the vertical line.",
+  "steps": [
+   "Vertical means straight up and down, like a wall.",
+   "Line A goes across. Line C leans.",
+   "So line B goes straight up. Circle B."
+  ],
+  "why": "A vertical line goes up and down. It does not lean.",
+  "say": [
+   "Vertical goes up and down.",
+   "Straight like a wall.",
+   "Line B is vertical."
+  ],
+  "answer": "Line B is vertical.",
+  "pic": {
+   "fp": "1ivfx8w",
+   "see": [
+    ["Look at lines A, B and C. A vertical line goes straight up, like a wall.", {"k": "own", "marks": [["line", -30, 8, -30, 122, "n"], ["t", -30, 142, "wall", "n", 28]], "crop": [-66, -4, 500, 162]}],
+    ["Follow each line. Does it go across, go straight up, or lean?", {"k": "own", "marks": [["line", -30, 8, -30, 122, "n"], ["t", -30, 142, "wall", "n", 28], ["arrow", 22, 54, 148, 54, "r"], ["arrow", 212, 118, 212, 12, "r"], ["arrow", 296, 112, 392, 11, "r"]], "crop": [-66, -4, 500, 162]}],
+    ["So circle the letter of the line that is straight up like the wall.", {"k": "own", "marks": [["line", -30, 8, -30, 122, "n"], ["t", -30, 142, "wall", "n", 28]], "crop": [-66, -4, 500, 162]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Start at 0. Each jump is 1.",
+   "Jump to the arrow: 1, 2, 3, 4, and 1 more.",
+   "So the arrow is at 5."
+  ],
+  "why": "Count the jumps from 0, not the marks.",
+  "say": [
+   "Start at 0.",
+   "Count the jumps.",
+   "The arrow is at 5."
+  ],
+  "answer": "The arrow is at 5.",
+  "pic": {
+   "fp": "fl8uqc",
+   "see": [
+    ["Look at the number line. Find the red arrow.", {"k": "own", "marks": [["ring", 202, 6, 32, 34]], "crop": [0, -10, 356, 92]}],
+    ["Start at 0. Jump 1 at a time to the arrow. Count each jump.", {"k": "own", "marks": [["path", "M18,36 Q38,4 58,36", "o"], ["t", 38, 8, "1", "n", 24], ["path", "M58,36 Q78,4 98,36", "o"], ["t", 78, 8, "2", "n", 24], ["path", "M98,36 Q118,4 138,36", "o"], ["t", 118, 8, "3", "n", 24], ["path", "M138,36 Q158,4 178,36", "o"], ["t", 158, 8, "4", "n", 24]], "crop": [0, -10, 356, 92]}],
+    ["So make the last jump to the arrow. Circle the number there.", {"k": "own", "marks": [["path", "M18,36 Q38,4 58,36", "o"], ["t", 38, 8, "1", "n", 24], ["path", "M58,36 Q78,4 98,36", "o"], ["t", 78, 8, "2", "n", 24], ["path", "M98,36 Q118,4 138,36", "o"], ["t", 118, 8, "3", "n", 24], ["path", "M138,36 Q158,4 178,36", "o"], ["t", 158, 8, "4", "n", 24], ["path", "M178,36 Q198,4 218,36", "o"], ["t", 190, 8, "?", "n", 24]], "crop": [0, -10, 356, 92]}]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "ido-1": {
+  "goal": "We find: 2 shapes with the same y-coordinate.",
+  "steps": [
+   "The y-coordinate tells how far up.",
+   "The square is 2 up. The triangle is 1 up.",
+   "The star is at (1, 4). It is 4 up.",
+   "So look for 4 up again. The hexagon (5, 4) matches the star."
+  ],
+  "why": "Shapes on the same horizontal line have the same y-coordinate.",
+  "say": [
+   "The y-coordinate tells how far up.",
+   "The star is 4 up.",
+   "The hexagon is 4 up too."
+  ],
+  "answer": "The star (1, 4) and the hexagon (5, 4) have the same y-coordinate.",
+  "pic": {
+   "fp": "1c0dxg1",
+   "make": [
+    ["Make a floor grid. Put a cone on the grid for each shape.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[1, 4, "star", "g"], [5, 4, "hexagon", "b"], [3, 2, "square", "o"], [6, 1, "triangle", "p"]]}],
+    ["Stand at the bottom under the square. Count the steps up to it. Do the same for the triangle.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[1, 4, "star", "g"], [5, 4, "hexagon", "b"], [3, 2, "square", "o"], [6, 1, "triangle", "p"]], "arrows": [[3, 0, 3, 2, "2 up"], [6, 0, 6, 1, "1 up"]]}],
+    ["Put a long stick flat across the grid. Move it up. Stop when it touches 2 shapes.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[1, 4, "star", "g"], [5, 4, "hexagon", "b"], [3, 2, "square", "o"], [6, 1, "triangle", "p"]], "arrows": [[0, 3, 8, 3, "stick"]]}]
+   ],
+   "see": [
+    ["Look at the 4 shapes. The y-coordinate tells how far up a shape is.", {"k": "own", "marks": [["ring", 27, 30, 28, 288]], "crop": [-4, -26, 400, 398]}],
+    ["Go from the square to the y-axis. Read 2. The square is 2 up.", {"k": "own", "marks": [["arrow", 147, 256, 59, 256, "r"], ["ring", 28, 238, 28, 34]], "crop": [-4, -26, 400, 398]}],
+    ["Go from the triangle to the y-axis. Read 1. The triangle is 1 up.", {"k": "own", "marks": [["arrow", 253, 292, 59, 292, "r"], ["ring", 28, 274, 28, 34]], "crop": [-4, -26, 400, 398]}],
+    ["Now find the y-coordinate of the star and of the hexagon.", {"k": "own", "marks": [["ring", 74, 167, 34, 34], ["ring", 215, 164, 40, 40]], "crop": [-4, -26, 400, 398]}],
+    ["So find 2 shapes with the same y-coordinate. Write their names.", {"k": "own"}]
+   ]
+  },
+  "box": ["star", "hexagon"]
+ },
+ "wedo-0": {
+  "goal": "We decide: who is right about the hexagon, Sara or Omar?",
+  "steps": [
+   "The first number tells how far across.",
+   "The second number tells how far up.",
+   "The hexagon is 2 across and 3 up.",
+   "So the hexagon is at (2, 3). Sara is right."
+  ],
+  "why": "Go across first, then up. (2, 3) and (3, 2) are different places.",
+  "say": [
+   "Across first, then up.",
+   "2 across, 3 up.",
+   "Sara is right."
+  ],
+  "answer": "Sara is right. The hexagon is at (2, 3).",
+  "pic": {
+   "fp": "1j1dmg0",
+   "make": [
+    ["Make a floor grid from 0 to 4. Put a cone where the hexagon is.", {"k": "grid", "x": [0, 4], "y": [0, 4], "pts": [[2, 3, "hexagon", "b"]]}],
+    ["Stand at 0. Walk Sara's way, (2, 3): 2 across, then 3 up. Where do you stop?", {"k": "grid", "x": [0, 4], "y": [0, 4], "pts": [[2, 3, "hexagon", "b"]], "arrows": [[0, 0, 2, 0, "2"], [2, 0, 2, 3, "3"]]}],
+    ["Go back to 0. Walk Omar's way, (3, 2): 3 across, then 2 up. Where do you stop?", {"k": "grid", "x": [0, 4], "y": [0, 4], "pts": [[2, 3, "hexagon", "b"]], "arrows": [[0, 0, 3, 0, "3"], [3, 0, 3, 2, "2"]]}]
+   ],
+   "see": [
+    ["Read what Sara and Omar say. They use the same numbers in a different order.", {"k": "own", "marks": [["line", 577, 92, 640, 92, "o"], ["line", 577, 228, 640, 228, "o"]]}],
+    ["The first number is across. Follow the blue line down from the hexagon. Read it.", {"k": "own", "marks": [["ring", 182, 306, 36, 46]]}],
+    ["The second number is up. Follow the red line from the hexagon. Read it.", {"k": "own", "marks": [["ring", 182, 306, 36, 46], ["ring", 40, 99, 40, 44]]}],
+    ["So put the across number first. Write the name of the person who is right.", {"k": "own", "marks": [["ring", 182, 306, 36, 46], ["ring", 40, 99, 40, 44]]}]
+   ]
+  },
+  "box": ["Sara"]
+ },
+ "youdo-6": {
+  "goal": "We decide: who is right about the star, Sara or Omar?",
+  "steps": [
+   "The first number tells how far across.",
+   "The second number tells how far up.",
+   "The star is 0 across and 8 up.",
+   "So the star is at (0, 8). Sara is right."
+  ],
+  "why": "A point on the y-axis is 0 across.",
+  "say": [
+   "Across first, then up.",
+   "0 across, 8 up.",
+   "Sara is right."
+  ],
+  "answer": "Sara is right. The star is at (0, 8).",
+  "pic": {
+   "fp": "1bm9uds",
+   "make": [
+    ["Make a floor grid from 0 to 8. Put a cone where the star is.", {"k": "grid", "x": [0, 8], "y": [0, 9], "pts": [[0, 8, "star", "g"]]}],
+    ["Stand at 0. Walk Sara's way, (0, 8): 0 across, then 8 up. Where do you stop?", {"k": "grid", "x": [0, 8], "y": [0, 9], "pts": [[0, 8, "star", "g"]], "arrows": [[0, 0, 0, 8, "8 up"]]}],
+    ["Go back to 0. Walk Omar's way, (8, 0): 8 across, then 0 up. Where do you stop?", {"k": "grid", "x": [0, 8], "y": [0, 9], "pts": [[0, 8, "star", "g"]], "arrows": [[0, 0, 8, 0, "8 across"]]}]
+   ],
+   "see": [
+    ["Read what Sara and Omar say. They use 0 and 8 in a different order.", {"k": "own", "marks": [["line", 542, 90, 608, 90, "o"], ["line", 542, 222, 608, 222, "o"]]}],
+    ["The first number is across. Go down from the star. Read the blue number.", {"k": "own", "marks": [["arrow", 50.6, 72, 50.6, 300, "r"], ["ring", 35, 316, 32, 34]]}],
+    ["The second number is up. Read the red number next to the star.", {"k": "own", "crop": [-10, -22, 706, 390], "marks": [["fill", 28, 33, 11, 24, "w"], ["t", 20, 45, "8", "r", 28], ["ring", 0, 26, 72, 40]]}],
+    ["So put the across number first. Write the name of the person who is right.", {"k": "own", "crop": [-10, -22, 706, 390], "marks": [["ring", 35, 316, 32, 34], ["fill", 28, 33, 11, 24, "w"], ["t", 20, 45, "8", "r", 28], ["ring", 0, 26, 72, 40]]}]
+   ]
+  },
+  "box": ["Sara"]
+ },
+ "youdo-2": {
+  "goal": "We find: the name of the first number in (5, 2).",
+  "steps": [
+   "The first number is 5. It tells how far across.",
+   "The axis that goes across is the x-axis.",
+   "So the first number, 5, is the x-coordinate."
+  ],
+  "why": "The first number is across, on the x-axis. The second number is up, on the y-axis.",
+  "say": [
+   "First number: across.",
+   "Across is the x-axis.",
+   "5 is the x-coordinate."
+  ],
+  "answer": "The first number is the x-coordinate.",
+  "pic": {
+   "fp": "1tv7hqx",
+   "make": [
+    ["Make a floor grid. Stand at 0. The x-axis goes across. The y-axis goes up.", {"k": "grid", "x": [0, 6], "y": [0, 3], "arrows": []}],
+    ["Read (5, 2). Use the first number. Walk 5 steps across.", {"k": "grid", "x": [0, 6], "y": [0, 3], "arrows": [[0, 0, 5, 0, "5 across"]]}],
+    ["Use the second number. Walk 2 steps up.", {"k": "grid", "x": [0, 6], "y": [0, 3], "arrows": [[0, 0, 5, 0, "5 across"], [5, 0, 5, 2, "2 up"]]}]
+   ],
+   "see": [
+    ["Look at (5, 2). Find the first number. It is blue.", {"k": "own", "marks": [["path", "M20,4 h60 v60 h-60 Z", "o"]], "crop": [-6, -6, 194, 82]}],
+    ["The first number takes you across. Look at the letter on the axis that goes across.", [{"k": "own", "marks": [["path", "M20,4 h60 v60 h-60 Z", "o"]], "crop": [-6, -6, 194, 82], "h": 130}, {"k": "grid", "x": [0, 6], "y": [0, 3], "arrows": [[0, 0, 5, 0, "5 across"]]}]],
+    ["The second number takes you up. Look at the letter on the axis that goes up.", [{"k": "own", "marks": [["path", "M100,4 h60 v60 h-60 Z", "o"]], "crop": [-6, -6, 194, 82], "h": 130}, {"k": "grid", "x": [0, 6], "y": [0, 3], "arrows": [[0, 0, 5, 0, "5 across"], [5, 0, 5, 2, "2 up"]]}]],
+    ["So match the first number to its axis. Circle the word.", [{"k": "own", "marks": [["path", "M20,4 h60 v60 h-60 Z", "o"]], "crop": [-6, -6, 194, 82], "h": 130}, {"k": "cards", "items": ["x-coordinate", "y-coordinate"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the point at (2, 4).",
+  "steps": [
+   "(2, 4): the first number is across, the second is up. Start at 0.",
+   "Go 2 across.",
+   "Go 4 up. Read the letter.",
+   "So the point at (2, 4) is B."
+  ],
+  "why": "We go across first, then up. A is at (4, 2), not (2, 4).",
+  "say": [
+   "Across first, then up.",
+   "2 across, 4 up.",
+   "The point is B."
+  ],
+  "answer": "The point at (2, 4) is B.",
+  "keep": [{"k": "own", "marks": [["dot", 46.2, 213.6, "y"], ["ring", 33.2, 200.6, 26, 26]], "crop": [20, -8, 262, 262]}, {"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"]], "crop": [20, -8, 262, 262]}, {"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"], ["arrow", 106.2, 213.6, 106.2, 183.6, "r"], ["arrow", 106.2, 183.6, 106.2, 153.6, "r"], ["arrow", 106.2, 153.6, 106.2, 123.6, "r"], ["arrow", 106.2, 123.6, 106.2, 93.6, "r"]], "crop": [20, -8, 262, 262]}, [{"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"], ["arrow", 106.2, 213.6, 106.2, 183.6, "r"], ["arrow", 106.2, 183.6, 106.2, 153.6, "r"], ["arrow", 106.2, 153.6, 106.2, 123.6, "r"], ["arrow", 106.2, 123.6, 106.2, 93.6, "r"], ["ring", 92.2, 65.6, 44, 42]], "h": 310, "crop": [20, -8, 262, 262]}, {"k": "gk", "p": [["eq", "(2, 4) is point {b:B}", 36]]}]]
  }
 }

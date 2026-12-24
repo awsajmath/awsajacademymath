@@ -39,14 +39,14 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "k-measure-length-using-objects",
+       "id": "K_Measure_length_using_objects",
+       "title": "Measure length using objects"
+      },
+      {
        "slug": "g1-measure-in-centimetres",
        "id": "G1_Measure_in_centimetres",
        "title": "Measure length with cubes"
-      },
-      {
-       "slug": "g1-compare-lengths-and-heights",
-       "id": "G1_Compare_lengths_and_heights",
-       "title": "Compare lengths and heights"
       },
       {
        "slug": "g1-order-lengths-and-heights",
@@ -56,25 +56,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-g1 W01 3",
+        "where": "quiz-path-measurement-g1 W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-g1 W01 4",
+        "where": "quiz-path-measurement-g1 W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-g1 W01 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -111,18 +105,114 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "1.MD.A.2"
+       ],
+       "prompt": "Count the cubes. How long is the crayon?",
+       "form_prompt": "Count the cubes. How long is the crayon? It is ___ cubes long.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Count the cubes. How long is the crayon?",
+       "read_aloud": "Count the cubes. How long is the crayon?",
+       "model_boxes": false,
+       "answer_line": "It is ___ cubes long.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g1/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Measure_length_using_objects",
+        "title": "Measure length using objects",
+        "url": "/lessons/k-measure-length-using-objects/",
+        "slug": "k-measure-length-using-objects",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "meas"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g1-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.A.2"
+       ],
+       "prompt": "Count the cubes. How long is the straw?",
+       "form_prompt": "Count the cubes. How long is the straw? It is ___ cubes long.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Count the cubes. How long is the straw?",
+       "read_aloud": "Count the cubes. How long is the straw?",
+       "model_boxes": false,
+       "answer_line": "It is ___ cubes long.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g1/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Measure_length_using_objects",
+        "title": "Measure length using objects",
+        "url": "/lessons/k-measure-length-using-objects/",
+        "slug": "k-measure-length-using-objects",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "meas"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g1-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "1.MD.A.2",
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 4 cubes",
+       "answer": "4; 5",
        "accept": [
-        "A: 4 cubes",
-        "a: 4 cubes"
+        "4; 5",
+        "4, 5"
        ],
        "paper_answer": "A: 4 cubes",
        "answer_full": "A: 4 cubes · B: 5 cubes",
@@ -136,7 +226,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g1/w01.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
@@ -159,8 +249,8 @@
        }
       },
       {
-       "id": "quiz-path-measurement-g1-w01-2",
-       "n": 2,
+       "id": "quiz-path-measurement-g1-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -168,14 +258,14 @@
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 2 cubes",
+       "answer": "2; 5",
        "accept": [
-        "A: 2 cubes",
-        "a: 2 cubes"
+        "2; 5",
+        "2, 5"
        ],
        "paper_answer": "A: 2 cubes",
        "answer_full": "A: 2 cubes · B: 5 cubes",
@@ -189,7 +279,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g1/w01.html",
-        "cell": "youdo-1"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
@@ -206,104 +296,6 @@
         "3": "2",
         "7": "5"
        },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g1-w01-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.NBT.B.3"
-       ],
-       "prompt": "Circle all the lengths longer than 10 cm.",
-       "form_prompt": "Circle all the lengths longer than 10 cm.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "8 cm",
-        "10 cm",
-        "12 cm",
-        "21 cm"
-       ],
-       "answer": "12 cm and 21 cm",
-       "accept": [
-        "12 cm and 21 cm"
-       ],
-       "paper_answer": "12 cm and 21 cm",
-       "answer_full": "12 cm and 21 cm",
-       "points": 1,
-       "help": "Circle all the lengths longer than 10 cm. Is it 8 cm, 10 cm, 12 cm or 21 cm?",
-       "read_aloud": "Circle all the lengths longer than 10 cm. Is it 8 cm, 10 cm, 12 cm or 21 cm?",
-       "model_boxes": false,
-       "answer_line": "8 cm 10 cm 12 cm 21 cm",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
-        "slug": "g1-compare-lengths-and-heights",
-        "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g1-w01-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.NBT.B.3"
-       ],
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "shorter",
-       "answer_full": "shorter",
-       "points": 1,
-       "help": "Circle the word.",
-       "read_aloud": "Circle the word.",
-       "model_boxes": false,
-       "answer_line": "A is longer shorter than B.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g1/w01.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
-        "slug": "g1-compare-lengths-and-heights",
-        "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "strips"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -421,21 +413,21 @@
      "key": "quiz-path-measurement-g1/w02-key.pdf",
      "html": "quiz-path-measurement-g1/w02.html",
      "key_html": "quiz-path-measurement-g1/w02-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g1-compare-mass",
-       "id": "G1_Compare_mass",
-       "title": "Compare mass"
+       "slug": "g1-compare-lengths-with-a-string",
+       "id": "G1_Compare_lengths_with_a_string",
+       "title": "Compare lengths with a string"
       },
       {
-       "slug": "g1-compare-volume-and-capacity",
-       "id": "G1_Compare_volume_and_capacity",
-       "title": "Compare volume and capacity"
+       "slug": "k-tell-the-time-to-the-hour",
+       "id": "K_Tell_the_time_to_the_hour",
+       "title": "Tell the time to the hour"
       },
       {
        "slug": "g1-o-clock-and-half-past",
@@ -445,8 +437,20 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g1 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g1 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
        {
         "level": "WARN",
         "where": "quiz-path-measurement-g1 W02 3",
@@ -473,7 +477,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -482,46 +486,43 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.MD.A.2"
+        "1.MD.A.1"
        ],
-       "prompt": "The apple balances 5 cubes. The melon balances 6 cubes. Circle the heavier.",
-       "form_prompt": "The apple balances 5 cubes. The melon balances 6 cubes. Circle the heavier.",
+       "prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form_prompt": "Which is shorter, the broom or the stick? Use the string.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "apple",
-        "melon"
-       ],
-       "answer": "melon",
+       "kind": "text",
+       "choices": [],
+       "answer": "stick",
        "accept": [
-        "melon"
+        "stick"
        ],
-       "paper_answer": "melon",
-       "answer_full": "melon (6 cubes is more than 5)",
+       "paper_answer": "stick",
+       "answer_full": "stick",
        "points": 1,
-       "help": "The apple balances 5 cubes. The melon balances 6 cubes. Circle the heavier. Is it apple or melon?",
-       "read_aloud": "The apple balances 5 cubes. The melon balances 6 cubes. Circle the heavier. Is it apple or melon?",
+       "help": "Which is shorter, the broom or the stick? Use the string.",
+       "read_aloud": "Which is shorter, the broom or the stick? Use the string.",
        "model_boxes": false,
-       "answer_line": "apple melon",
+       "answer_line": "broom stick",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g1/w02.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
-        "id": "G1_Compare_mass",
-        "title": "Compare mass",
-        "url": "/lessons/g1-compare-mass/",
-        "slug": "g1-compare-mass",
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "slug": "g1-compare-lengths-with-a-string",
         "week": "Week 2",
         "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "helper": "cmp"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "5",
-        "5": "6"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -533,46 +534,43 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.MD.A.2"
+        "1.MD.A.1"
        ],
-       "prompt": "The apple balances 2 cubes. The melon balances 6 cubes. Circle the heavier.",
-       "form_prompt": "The apple balances 2 cubes. The melon balances 6 cubes. Circle the heavier.",
+       "prompt": "The string is as long as the scarf. Which is shorter? Circle.",
+       "form_prompt": "The string is as long as the scarf. Which is shorter? Circle.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "apple",
-        "melon"
-       ],
-       "answer": "melon",
+       "kind": "text",
+       "choices": [],
+       "answer": "belt",
        "accept": [
-        "melon"
+        "belt"
        ],
-       "paper_answer": "melon",
-       "answer_full": "melon (6 cubes is more than 2)",
+       "paper_answer": "belt",
+       "answer_full": "belt",
        "points": 1,
-       "help": "The apple balances 2 cubes. The melon balances 6 cubes. Circle the heavier. Is it apple or melon?",
-       "read_aloud": "The apple balances 2 cubes. The melon balances 6 cubes. Circle the heavier. Is it apple or melon?",
+       "help": "The string is as long as the scarf. Which is shorter? Circle.",
+       "read_aloud": "The string is as long as the scarf. Which is shorter? Circle.",
        "model_boxes": false,
-       "answer_line": "apple melon",
+       "answer_line": "scarf belt",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g1/w02.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
-        "id": "G1_Compare_mass",
-        "title": "Compare mass",
-        "url": "/lessons/g1-compare-mass/",
-        "slug": "g1-compare-mass",
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "slug": "g1-compare-lengths-with-a-string",
         "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "problem": "You Do 2",
+        "helper": "cmp"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "2",
-        "5": "6"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -584,24 +582,27 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.MD.A.1"
+        "1.MD.B.3"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. A ___ B",
+       "prompt": "Circle the time.",
+       "form_prompt": "Circle the time.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
+       "kind": "choice",
+       "choices": [
+        "11 o’clock",
+        "12 o’clock"
        ],
-       "paper_answer": "A < B",
-       "answer_full": "A < B",
+       "answer": "11 o’clock",
+       "accept": [
+        "11 o’clock"
+       ],
+       "paper_answer": "11 o’clock",
+       "answer_full": "11 o’clock",
        "points": 1,
-       "help": "Write <, > or =.",
-       "read_aloud": "Write <, > or =.",
+       "help": "Circle the time.",
+       "read_aloud": "Circle the time.",
        "model_boxes": false,
-       "answer_line": "A ___ B",
+       "answer_line": "11 o’clock 12 o’clock",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -610,13 +611,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Compare_volume_and_capacity",
-        "title": "Compare volume and capacity",
-        "url": "/lessons/g1-compare-volume-and-capacity/",
-        "slug": "g1-compare-volume-and-capacity",
+        "id": "K_Tell_the_time_to_the_hour",
+        "title": "Tell the time to the hour",
+        "url": "/lessons/k-tell-the-time-to-the-hour/",
+        "slug": "k-tell-the-time-to-the-hour",
         "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "glasses"
+        "problem": "You Do 3",
+        "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -632,46 +633,42 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.MD.A.1"
+        "1.MD.B.3"
        ],
-       "prompt": "Circle the empty glass.",
-       "form_prompt": "Circle the empty glass.",
+       "prompt": "At 5 o’clock, where does the minute hand point? Circle.",
+       "form_prompt": "At 5 o’clock, where does the minute hand point? Circle.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "A",
-        "B",
-        "C"
+        "6",
+        "12",
+        "5"
        ],
-       "answer": "B",
+       "answer": "12",
        "accept": [
-        "B",
-        "b"
+        "12"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "12",
+       "answer_full": "12",
        "points": 1,
-       "help": "Circle the empty glass. Is it A, B or C?",
-       "read_aloud": "Circle the empty glass. Is it A, B or C?",
+       "help": "At 5 o’clock, where does the minute hand point? Circle. Is it 6, 12 or 5?",
+       "read_aloud": "At 5 o’clock, where does the minute hand point? Circle. Is it 6, 12 or 5?",
        "model_boxes": false,
-       "answer_line": "A B C",
+       "answer_line": "6 12 5",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g1/w02.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Compare_volume_and_capacity",
-        "title": "Compare volume and capacity",
-        "url": "/lessons/g1-compare-volume-and-capacity/",
-        "slug": "g1-compare-volume-and-capacity",
+        "id": "K_Tell_the_time_to_the_hour",
+        "title": "Tell the time to the hour",
+        "url": "/lessons/k-tell-the-time-to-the-hour/",
+        "slug": "k-tell-the-time-to-the-hour",
         "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "glasses"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -745,10 +742,10 @@
         "C",
         "D"
        ],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C",
@@ -779,7 +776,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     }
@@ -790,8 +788,9 @@
  "strand_name": "Measurement",
  "lessons_per_week": 3,
  "skipped_optional": [
+  "g1-compare-mass",
+  "g1-compare-volume-and-capacity",
   "g1-hours-in-a-day",
-  "g1-minutes-in-an-hour",
   "g1-temperature"
  ],
  "left_out": []

@@ -1,8 +1,9 @@
-"""Render each lesson as ONE self-contained HTML slide deck for the Awsaj site.
+"""Render each lesson as ONE self-contained HTML slide deck for the site.
 Same slides as the pptx, plus built-in writing, highlighting and math tools."""
 import math, os, re, sys, json, base64, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lessons import LESSONS, FRESH
+import fit_letter_boxes
 import grid_slides as GS
 
 B = os.path.dirname(os.path.abspath(__file__))
@@ -31,6 +32,64 @@ def outer_svg(s):
         depth += 1 if m.group() != "</svg>" else -1
         if depth == 0: return s[i:i + m.end()]
     return None
+
+def all_svgs(s):
+    """every complete top-level <svg>...</svg> in s, in order."""
+    out = []
+    while True:
+        o = outer_svg(s)
+        if not o: return out
+        out.append(o); i = s.find(o); s = s[i + len(o):]
+
+def _vb(v):
+    return [float(n) for n in re.search(r'<svg\b[^>]*viewBox="([^"]+)"', v).group(1).split()]
+
+def pics_side(svgs, W=1300, H=560, gap=24):
+    """True when the pictures of one problem print at least a third bigger side by side than under each other."""
+    ws, hs = [_vb(v)[2] for v in svgs], [_vb(v)[3] for v in svgs]; n = len(svgs) - 1
+    return min(W / (sum(ws) + 2 * gap * n), H / max(hs)) > min(W / max(ws), H / (sum(hs) + gap * n)) * 4 / 3
+
+def join_svgs(svgs, W=1300, H=560, gap=24):
+    """several pictures of one problem (the picture, then an answer line drawn as a picture: "Each interval is [ ]", an
+    empty table, a fraction with boxes) as ONE picture, so the page shows them all (Dec 23: it showed only the first).
+    For a paper; a slide uses more_pics. Under each other, or side by side when that prints at least a third bigger on the slide."""
+    if len(svgs) < 2: return svgs[0] if svgs else ""
+    parts = [(*_vb(v), v) for v in svgs]
+    side = pics_side(svgs, W, H, gap)
+    tw = sum(p[2] for p in parts) + 2 * gap * (len(parts) - 1) if side else max(p[2] for p in parts)
+    th = max(p[3] for p in parts) if side else sum(p[3] for p in parts) + gap * (len(parts) - 1)
+    f = lambda n: f"{n:.2f}".rstrip("0").rstrip(".")
+    at, body = 0, ""
+    for x, y, w, h, v in parts:
+        dx, dy = (at, (th - h) / 2) if side else ((tw - w) / 2, at)
+        head = re.match(r"<svg\b[^>]*>", v).group(0)
+        keep = re.sub(r'\s(?:x|y|width|height|xmlns)="[^"]*"', "", head[4:])
+        body += f'<svg x="{f(dx)}" y="{f(dy)}" width="{f(w)}" height="{f(h)}"{keep}{v[len(head):]}'
+        at += (w + 2 * gap) if side else (h + gap)
+    return (f'<svg data-pics="{len(parts)}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {f(tw)} {f(th)}" '
+            f'width="{f(tw)}" height="{f(th)}">{body}</svg>')
+
+def more_svgs(p, work):
+    """the pictures of a problem after its first one (a repeat of the svg is left out)."""
+    first = p.get("svg") or ""
+    rest = [v for v in all_svgs(work) if v != first]
+    if p.get("img"): return []
+    return rest if first else rest[1:]
+
+def whole_svg(p, work):
+    """a problem's picture for a paper: its svg and every picture in its work, joined."""
+    first = p.get("svg") or outer_svg(work) or ""
+    return first if p.get("img") else join_svgs([first] * bool(first) + more_svgs(p, work))
+
+def more_pics(p, work):
+    """<aw-more>: the other pictures of a slide's problem, after its first svg in the same .pvis / .evis. They stay in a
+    <template> that player.js shows in the element's own (shadow) tree, so the Steps, the tools and Same/Easier/Harder
+    still read one picture: the problem's own."""
+    rest = more_svgs(p, work)
+    if not rest: return ""
+    first = p.get("svg") or outer_svg(work)
+    side = " side" if pics_side([first] + rest) else ""
+    return "".join(f'<aw-more class="pmore{side}"><template>{v}</template></aw-more>' for v in rest)
 
 def strip_svgs(s):
     while True:
@@ -83,7 +142,7 @@ JBOX_CSS = (".jbox{display:inline-flex;vertical-align:middle;border:4px solid #1
             "justify-content:center;color:#c62828;font-weight:700}"
             # the Answer step fills the digits in red; the answer card goes when the boxes show the whole answer
             ".jbox .kd.ans{visibility:hidden}section:has(.answer:not([hidden])) .jbox .kd.ans{visibility:visible}"
-            ".answer.inbox{position:absolute!important;left:-9999px!important}")
+            ".answer.inbox{position:absolute!important;left:-9999px!important;right:auto!important}")
 MARK_RE = re.compile(r"\u27e6(!?)([\d,.:]+)\u27e7")          # "!": an answer slide, the digits in red
 
 
@@ -301,7 +360,7 @@ def box_letters(v, letters):
         return (f'<rect x="{x0:.1f}" y="{y - fs * 0.8 - 5:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{fs * 0.3:.1f}" fill="#fff" '
                 f'stroke="#9aa3ad" stroke-width="2.5"/>' + m.group(0))
     out = re.sub(r'<text([^>]*)>\s*([A-D])\s*</text>', rep, v)
-    return out if found == set(letters) else None
+    return re.sub(r'<svg\b.*</svg>', lambda m: fit_letter_boxes.fit(m.group(0)), out, flags=re.S) if found == set(letters) else None
 
 
 # Check and warm-up slide text (slide content fixes, Tim, 4 Dec; handoff/slide-size-audit/REPORT.md "Content problems"):
@@ -586,7 +645,7 @@ def exit_paper(L, slug):
     items = []
     for n, p in enumerate(L.get("exit", []), 1):
         w = _wk(p); g = guide_parts(p.get("guide", ""))
-        pic = p.get("svg") or outer_svg(w) or ""
+        pic = whole_svg(p, w)
         work = strip_svgs(w) if p.get("svg") or outer_svg(w) else w
         one = len(re.findall(r'class="box|_{3,}|\{B\}', work)) == 1 and not re.search(r'class="(pick|ch)"', work)
         num = num_of(p.get("a")) if one else None; prompt = plain(p["prompt"])
@@ -637,6 +696,8 @@ def slide(sec, inner, notes="", answer=""):
     # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
+    # "___, ___" at the start of the work line: the first space is a box too, not a line beside boxes (23 Dec)
+    inner = re.sub(r'(<div class="frame">)_{3,}(?=, *(?:<span class="sbox"|_{3,}))', lambda m: m.group(1) + SBOX, inner)
     dec = bool(re.search(r"\d\.\d", re.sub(r"<[^>]+>", " ", re.sub(r"<svg\b.*?</svg>|<style\b.*?</style>", " ", inner, flags=re.S))))
     inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1)), dec=dec), inner)
     if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
@@ -645,7 +706,7 @@ def slide(sec, inner, notes="", answer=""):
     try:                                      # given decimals: a bold point (Tim, 4 Dec), the chart point bigger
         import answer_boxes as _AB
         inner = _AB.given_points(inner)
-        if 'class="gdp"' in inner: inner = "<style>b.gdp{display:inline-block;font-weight:700;transform:scale(1.45);transform-origin:50% 78%}</style>" + inner
+        if 'class="gdp"' in inner: inner = "<style>b.gdp{display:inline;font-weight:700;font-size:1.45em;line-height:0;margin:0 -.055em}</style>" + inner
     except (ImportError, AttributeError):
         pass
     # the card goes when every number of the answer is in a joined box of the slide (the boxes then show it)
@@ -668,6 +729,42 @@ def enrich_badge(L):
     return (f'<div class="enrbadge" title="{esc(why)}" style="position:absolute;top:26px;right:30px;font:700 20px/1 system-ui,sans-serif;'
             f'letter-spacing:.08em;color:#5B2A86;background:#EFE6F8;border:2px solid #C6A9E3;border-radius:8px;padding:8px 14px">'
             f'ENRICHMENT · BEYOND CCSS</div>')
+
+
+def aval_eq(w):
+    """"= " before a warm-up answer: only for a number, or when the card itself ends with "= box" (never "= <" or "= yes")."""
+    a = str(w["a"]).strip()
+    if not re.match(r"[<>=A-Za-z]", a): return "= "
+    return "= " if re.search(r"=\s*(?:___|\{B\}|$)", str(w["slide"]).strip()) and not re.match(r"[<>=]|yes\b|no\b", a, re.I) else ""
+
+
+def pbody(p):
+    v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
+    if not v and outer_svg(_wk(p)): v = f'<div class="pvis">{outer_svg(_wk(p))}</div>'   # a picture inside the work
+    work = plain(mark_choices(_wk(p)))
+    lt = letters_only(_wk(p)) if v else None
+    if lt:
+        bv = box_letters(v, lt)
+        if bv: v, work = bv, ""
+    if v and more_pics(p, _wk(p)): v = v[:-len("</div>")] + more_pics(p, _wk(p)) + "</div>"   # the other pictures inside the work
+    if "\u27e6" in work or "___" in work:   # a sentence with answer boxes: one clause per line (Tim, 4 Dec)
+        work = re.sub(r"(\u27e7|_{3,})[ \t\u00a0]+([.,?!])", r"\1\2", work)
+        work = re.sub(r"(?<!\b0)([.?!])[ \t\u00a0]+(?=[A-Z0-9\u27e6_])", r"\1\n", work)   # never inside "0. ___"
+    if work.strip() == "___" and num_of(p.get("a")):
+        work = "\x05"                       # replaced by the joined box below (after escaping)
+    if p.get("big"):
+        return f'<div class="bignum">{esc(p["big"])}</div>'
+    jb = lambda t: t.replace("\x05", f"\u27e6{num_of(p.get('a'))}\u27e7")   # drawn by slide() (MARK_RE) as the joined box
+    if v:
+        return v + (f'<div class="frame">{jb(lines_html(work))}</div>' if work else "")
+    return f'<div class="frame huge">{jb(lines_html(work))}</div>' if work else ""
+
+
+def xp_slide(p, n, T, kind="youdo"):
+    """the Extra Practice slide of problem p, numbered n + 1 (T: the small title in the bar)"""
+    p = annotated(p); st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
+    return slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))}</div>', fitwrap(pbody(p))),
+                 teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"])
 
 
 def build(L, youdo=None, extra=None, exits=None):
@@ -706,7 +803,7 @@ def build(L, youdo=None, extra=None, exits=None):
     acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{fill_blanks(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True)}'
                      f'{slide_box_below(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True, strict=True)}</div>'
                      f'{warm_clock(visual(w, "avis"))}'
-                     f'<div class="aval">= {esc(w["a"])}</div></div>' for i, w in enumerate(W4))
+                     f'<div class="aval">{aval_eq(w)}{esc(w["a"])}</div></div>' for i, w in enumerate(W4))
     S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
                    notes_text(intro="Let's check the warm-up.", do="Students check each box. Work any missed problem out in its box.")))
     # Where we are (M15, Tim): Last lesson -> Today -> Next, right after the warm-up; the same slide where_we_are.py adds to
@@ -748,25 +845,6 @@ def build(L, youdo=None, extra=None, exits=None):
                    notes_text(L.get("student_intro", ""), say="Say each word; students repeat. Then the Arabic word, if it helps.",
                               do="Point to the picture as you say the rule.")))
     # problems
-    def pbody(p):
-        v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
-        if not v and outer_svg(_wk(p)): v = f'<div class="pvis">{outer_svg(_wk(p))}</div>'   # a picture inside the work
-        work = plain(mark_choices(_wk(p)))
-        lt = letters_only(_wk(p)) if v else None
-        if lt:
-            bv = box_letters(v, lt)
-            if bv: v, work = bv, ""
-        if "\u27e6" in work or "___" in work:   # a sentence with answer boxes: one clause per line (Tim, 4 Dec)
-            work = re.sub(r"(\u27e7|_{3,})[ \t\u00a0]+([.,?!])", r"\1\2", work)
-            work = re.sub(r"([.?!])[ \t\u00a0]+(?=[A-Z0-9\u27e6_])", r"\1\n", work)
-        if work.strip() == "___" and num_of(p.get("a")):
-            work = "\x05"                       # replaced by the joined box below (after escaping)
-        if p.get("big"):
-            return f'<div class="bignum">{esc(p["big"])}</div>'
-        jb = lambda t: t.replace("\x05", f"\u27e6{num_of(p.get('a'))}\u27e7")   # drawn by slide() (MARK_RE) as the joined box
-        if v:
-            return v + (f'<div class="frame">{jb(lines_html(work))}</div>' if work else "")
-        return f'<div class="frame huge">{jb(lines_html(work))}</div>' if work else ""
     def prob(sec, n, p, stars=0):
         p = annotated(p)                      # number answers print as joined digit boxes, like the paper
         st = "★" * stars + " " if stars else ""
@@ -780,7 +858,7 @@ def build(L, youdo=None, extra=None, exits=None):
         if p.get("big"): return f'<span class="yw">{esc(p["big"])}</span>'
         w = lines_html(plain(mark_choices(_wk(p)))).replace("<br>", " &nbsp; ")
         if w: return f'<span class="yw">{w}</span>'
-        v = visual(p, "ymini") if (p.get("img") or p.get("svg")) else ""
+        v = visual(p, "ymini") if (p.get("img") or p.get("svg")) else ""     # the first picture only: the row shows the answer
         if not v and outer_svg(_wk(p)): v = f'<div class="ymini">{outer_svg(_wk(p))}</div>'
         return v.replace('<div class="ymini">', '<span class="ymini">').replace("</div>", "</span>") if v.endswith("</div>") else v
     def _yc(r):                             # a picture row: tall pictures go under the prompt, wide ones beside it
@@ -808,6 +886,7 @@ def build(L, youdo=None, extra=None, exits=None):
         v = visual(p, "evis") if (p.get("img") or p.get("svg")) else ""
         o = outer_svg(_wk(p)) if not v else None
         if o: v = f'<div class="evis">{o}</div>'
+        if v and more_pics(p, _wk(p)): v = v[:-len("</div>")] + more_pics(p, _wk(p)) + "</div>"
         work = plain(mark_choices(_wk(p)))
         return v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
     ex = ""; xs = [L["exit"][i] for i in (range(len(L["exit"])) if exits is None else exits)]
@@ -819,9 +898,7 @@ def build(L, youdo=None, extra=None, exits=None):
     # Extra Practice: the You Do problems that did not fit on the sheet (they are on extra.pdf), one slide each
     for n, x in enumerate(extra or []):
         kind, i = ("youdo", x) if isinstance(x, int) else x
-        p = annotated(L[kind][i]); st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
-        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))}</div>', fitwrap(pbody(p))),
-                       teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"]))
+        S.append(xp_slide(L[kind][i], n, T, kind))
     return S
 
 TEMPLATE = open(os.path.join(B, "deck_template.html"), encoding="utf-8").read()

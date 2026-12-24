@@ -1,0 +1,913 @@
+{
+ "id": "G1_Temperature",
+ "module": "g1_temperature",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Which is warmer? Circle A or B.\", svg=hthermos([dict(hi=30, step=2, label_every=10, value=26), dict(hi=30, step=2, label_every=10, value=16)]), a=\"A (26 °C is warmer than 16 °C)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 2, &quot;marks&quot;: [16, 26]}]\"></div><h4>Introduce</h4><p>In this problem we compare 2 thermometers.</p><h4>Teaching point</h4><p>A reads 26 °C and B reads 16 °C. The longer red line is warmer: A.</p><h4>How to do it</h4><ol><li>Read A: 26.</li><li>Read B: 16.</li><li>Circle A.</li></ol><h4>ELL access</h4><p>Students say: “A *longer* red line / is *warmer*. | A is 26 °C. / B is 16 °C. / [A] is warmer.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: cover the numbers. Ask, which red line is longer?</p><h4>Watch for</h4><p>Circling B. Response: “Which red line is longer?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 2, &quot;marks&quot;: [16, 26]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 26, &quot;b&quot;: 16}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut a paper strip as long as the red line in A.</li><li>Cut a paper strip as long as the red line in B.</li><li>Line up the strips at one end.</li><li>Find the longer strip. It is warmer.</li></ol><h5>Visual</h5><ol><li>Read the end of the red line in A and in B.</li><li>Mark both numbers on a number line 0 to 30.</li><li>Find the one further along. It is warmer.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30}]\"></div><h5>Teacher words</h5><p>“A longer red line is a higher temperature.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;thermometer&quot;, &quot;min&quot;: 0, &quot;max&quot;: 30, &quot;step&quot;: 2, &quot;unit&quot;: &quot;\\u00b0C&quot;, &quot;value&quot;: 26}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 2, &quot;marks&quot;: [16, 26]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 26, &quot;b&quot;: 16}]\" data-meta=\"{&quot;thermometer&quot;: {&quot;name&quot;: &quot;Thermometer&quot;, &quot;why&quot;: &quot;A vertical number line thermometer (\\u00b0C) with intervals, negatives, and temperature change.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the warmer one.&quot;, &quot;at&quot;: 2, &quot;correct_when&quot;: &quot;Points to A (26 \\u00b0C is warmer than 16 \\u00b0C)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 2, &quot;marks&quot;: [16, 26]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which is warmer, A or B?",
+    "steps": [
+     "Each small mark is 2.",
+     "A: 24 + 2 = 26. A shows 26 °C.",
+     "B: 14 + 2 = 16. B shows 16 °C.",
+     "So 26 is more than 16. Circle A. A is warmer."
+    ],
+    "why": "A bigger number of degrees is warmer.",
+    "say": [
+     "A shows 26 °C.",
+     "B shows 16 °C.",
+     "A is warmer."
+    ],
+    "answer": "A is warmer. 26 °C is warmer than 16 °C.",
+    "pic": {
+     "fp": "xxpotw",
+     "first": true,
+     "make": [
+      [
+       "Cut a red paper strip as long as the line in A.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "A",
+          "parts": [
+           [
+            26,
+            "",
+            "r"
+           ]
+          ]
+         },
+         {
+          "lab": "B",
+          "parts": [
+           [
+            16,
+            "",
+            "w",
+            "d"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Cut a red strip as long as the line in B.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "A",
+          "parts": [
+           [
+            26,
+            "",
+            "r"
+           ]
+          ]
+         },
+         {
+          "lab": "B",
+          "parts": [
+           [
+            16,
+            "",
+            "r"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Lay each strip on a number line. Start at 0.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 30,
+         "step": 2,
+         "lab": 10,
+         "shade": [
+          [
+           0,
+           26,
+           "r"
+          ]
+         ],
+         "pts": [
+          [
+           26,
+           "A",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 30,
+         "step": 2,
+         "lab": 10,
+         "shade": [
+          [
+           0,
+           16,
+           "r"
+          ]
+         ],
+         "pts": [
+          [
+           16,
+           "B",
+           "r"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "More red means warmer. Which strip is longer?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 thermometers, A and B.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "5 small jumps make 10. Each small jump is 2.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          360.6,
+          14,
+          "A",
+          "n",
+          30
+         ],
+         [
+          "path",
+          "M393.3 44Q405.97 16 418.63 44",
+          "r"
+         ],
+         [
+          "t",
+          405.97,
+          21.85,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M418.63 44Q431.29 16 443.96 44",
+          "r"
+         ],
+         [
+          "t",
+          431.29,
+          21.85,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M443.96 44Q456.62 16 469.29 44",
+          "r"
+         ],
+         [
+          "t",
+          456.62,
+          21.85,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M469.29 44Q481.96 16 494.62 44",
+          "r"
+         ],
+         [
+          "t",
+          481.96,
+          21.85,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M494.62 44Q507.29 16 519.95 44",
+          "r"
+         ],
+         [
+          "t",
+          507.29,
+          21.85,
+          "2",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         344.6,
+         -6,
+         266,
+         152
+        ]
+       }
+      ],
+      [
+       "Count in 2s from 20. What does A show?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          360.6,
+          14,
+          "A",
+          "n",
+          30
+         ],
+         [
+          "path",
+          "M393.3 44Q405.97 16 418.63 44",
+          "r"
+         ],
+         [
+          "t",
+          418.63,
+          21.85,
+          "22",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M418.63 44Q431.29 16 443.96 44",
+          "r"
+         ],
+         [
+          "t",
+          443.96,
+          21.85,
+          "24",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M443.96 44Q456.62 16 469.29 44",
+          "r"
+         ],
+         [
+          "t",
+          469.29,
+          18.78,
+          "?",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         344.6,
+         -6,
+         266,
+         152
+        ]
+       }
+      ],
+      [
+       "Now B. Count in 2s from 10. What does B show?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          233.95,
+          193,
+          "B",
+          "n",
+          30
+         ],
+         [
+          "path",
+          "M266.65 223Q279.31 195 291.98 223",
+          "r"
+         ],
+         [
+          "t",
+          291.98,
+          200.85,
+          "12",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M291.98 223Q304.64 195 317.31 223",
+          "r"
+         ],
+         [
+          "t",
+          317.31,
+          200.85,
+          "14",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M317.31 223Q329.98 195 342.64 223",
+          "r"
+         ],
+         [
+          "t",
+          342.64,
+          197.78,
+          "?",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         217.95,
+         173,
+         266,
+         152
+        ]
+       }
+      ],
+      [
+       "So read B. Circle the warmer one, A or B.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          469.29,
+          22,
+          "26 °C",
+          "b",
+          26
+         ],
+         [
+          "t",
+          342.64,
+          200,
+          "?",
+          "b",
+          26
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         360.6,
+         14,
+         "A",
+         "n",
+         30
+        ],
+        [
+         "path",
+         "M393.3 44Q405.97 16 418.63 44",
+         "r"
+        ],
+        [
+         "t",
+         405.97,
+         21.85,
+         "2",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M418.63 44Q431.29 16 443.96 44",
+         "r"
+        ],
+        [
+         "t",
+         431.29,
+         21.85,
+         "2",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M443.96 44Q456.62 16 469.29 44",
+         "r"
+        ],
+        [
+         "t",
+         456.62,
+         21.85,
+         "2",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M469.29 44Q481.96 16 494.62 44",
+         "r"
+        ],
+        [
+         "t",
+         481.96,
+         21.85,
+         "2",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M494.62 44Q507.29 16 519.95 44",
+         "r"
+        ],
+        [
+         "t",
+         507.29,
+         21.85,
+         "2",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        344.6,
+        -6,
+        266,
+        152
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         360.6,
+         14,
+         "A",
+         "n",
+         30
+        ],
+        [
+         "path",
+         "M393.3 44Q405.97 16 418.63 44",
+         "r"
+        ],
+        [
+         "t",
+         418.63,
+         21.85,
+         "22",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M418.63 44Q431.29 16 443.96 44",
+         "r"
+        ],
+        [
+         "t",
+         443.96,
+         21.85,
+         "24",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M443.96 44Q456.62 16 469.29 44",
+         "r"
+        ],
+        [
+         "t",
+         469.29,
+         21.85,
+         "26",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        344.6,
+        -6,
+        266,
+        152
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         233.95,
+         193,
+         "B",
+         "n",
+         30
+        ],
+        [
+         "path",
+         "M266.65 223Q279.31 195 291.98 223",
+         "r"
+        ],
+        [
+         "t",
+         291.98,
+         200.85,
+         "12",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M291.98 223Q304.64 195 317.31 223",
+         "r"
+        ],
+        [
+         "t",
+         317.31,
+         200.85,
+         "14",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M317.31 223Q329.98 195 342.64 223",
+         "r"
+        ],
+        [
+         "t",
+         342.64,
+         200.85,
+         "16",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        217.95,
+        173,
+        266,
+        152
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         469.29,
+         22,
+         "26 °C",
+         "b",
+         26
+        ],
+        [
+         "t",
+         342.64,
+         200,
+         "16 °C",
+         "b",
+         26
+        ],
+        [
+         "oval",
+         -2,
+         36,
+         44,
+         50,
+         "b"
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Which is warmer? Circle A or B."
+   },
+   "g3": {
+    "say": "A longer red line is warmer.",
+    "ask": "Which is greater, 26 or 16?",
+    "right": "A (26 °C is warmer than 16 °C)",
+    "mistake": "Circles B, the colder one."
+   },
+   "materials": "2 red paper strips"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"It is 13 °C. It gets 6 °C warmer. Find the new temperature.\", work=fr(\"{B} °C\"), a=\"19 °C\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem it gets warmer.</p><h4>Teaching point</h4><p>Warmer means the temperature goes up: 13 + 6 = 19 °C.</p><h4>How to do it</h4><ol><li>Warmer: add.</li><li>13 + 6 = 19.</li></ol><h4>ELL access</h4><p>Students say: “*Warmer* means / the temperature goes up. / I add. | 13 + 6 = [19]. / It is [19] °C.”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 °C warmer first: 13 + 2. Then 13 + 6.</p><h4>Watch for</h4><p>Writing 7 (subtracted). Response: “Warmer goes up.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;jumps&quot;: [[13, 19, &quot;+6&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a finger on 13 on a number line.</li><li>Count up 6 jumps.</li><li>Read the number you land on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 10, &quot;k&quot;: &quot;numberline&quot;, &quot;marks&quot;: [13], &quot;to&quot;: 20}]\"></div><h5>Visual</h5><ol><li>Draw a number line 10 to 20.</li><li>Jump +6 from 13.</li><li>Read the number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 10, &quot;k&quot;: &quot;numberline&quot;, &quot;marks&quot;: [13], &quot;to&quot;: 20}]\"></div><h5>Teacher words</h5><p>“Warmer means the red line goes up. We add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;thermometer&quot;, &quot;min&quot;: 0, &quot;max&quot;: 20, &quot;step&quot;: 1, &quot;unit&quot;: &quot;\\u00b0C&quot;, &quot;value&quot;: 13, &quot;value2&quot;: 6}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20}]\" data-meta=\"{&quot;thermometer&quot;: {&quot;name&quot;: &quot;Thermometer&quot;, &quot;why&quot;: &quot;A vertical number line thermometer (\\u00b0C) with intervals, negatives, and temperature change.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [18, 19, 20], &quot;answer&quot;: 19, &quot;correct_when&quot;: &quot;Shows 19 (the number cards): 19 \\u00b0C&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the temperature after 13 °C gets 6 °C warmer.",
+    "steps": [
+     "Warmer means the number goes up. Start at 13.",
+     "Count on 6: 14, 15, 16, 17, 18, 19.",
+     "So 13 + 6 = 19. It is 19 °C."
+    ],
+    "why": "Up the thermometer is warmer.",
+    "say": [
+     "Warmer goes up.",
+     "13 + 6 = 19.",
+     "It is 19 °C."
+    ],
+    "answer": "The new temperature is 19 °C.",
+    "ask": "It is 13 °C. It gets 6 °C warmer. Find the new temperature. [19] °C",
+    "pic": {
+     "fp": "r6612o",
+     "first": true,
+     "make": [
+      [
+       "Make a paper thermometer. Color it red up to 13.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "thm",
+          10,
+          20,
+          1,
+          13,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "It gets 6 °C warmer. Color up 6 more marks.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "thm",
+          10,
+          20,
+          1,
+          13,
+          {
+           "to": 19
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Find 13 on the number line. Warmer means the number goes up.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          10,
+          20,
+          1,
+          {
+           "l": 1,
+           "j": [],
+           "m": {
+            "13": "r"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump on 6, one at a time. Count 1, 2, 3, 4, 5, 6.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          10,
+          20,
+          1,
+          {
+           "l": 1,
+           "j": [
+            [
+             13,
+             14,
+             "1",
+             1
+            ],
+            [
+             14,
+             15,
+             "2",
+             1
+            ],
+            [
+             15,
+             16,
+             "3",
+             1
+            ],
+            [
+             16,
+             17,
+             "4",
+             1
+            ],
+            [
+             17,
+             18,
+             "5",
+             1
+            ],
+            [
+             18,
+             19,
+             "6",
+             1
+            ]
+           ],
+           "m": {
+            "13": "r",
+            "19": "?"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the number where you land.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          10,
+          20,
+          1,
+          {
+           "l": 1,
+           "j": [
+            [
+             13,
+             19,
+             "+6",
+             1
+            ]
+           ],
+           "m": {
+            "13": "r",
+            "19": "?"
+           }
+          }
+         ],
+         [
+          "eq",
+          "13 + 6 = [?]",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         10,
+         20,
+         1,
+         {
+          "l": 1,
+          "j": [],
+          "m": {
+           "13": "r"
+          }
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         10,
+         20,
+         1,
+         {
+          "l": 1,
+          "j": [
+           [
+            13,
+            14,
+            "1",
+            1
+           ],
+           [
+            14,
+            15,
+            "2",
+            1
+           ],
+           [
+            15,
+            16,
+            "3",
+            1
+           ],
+           [
+            16,
+            17,
+            "4",
+            1
+           ],
+           [
+            17,
+            18,
+            "5",
+            1
+           ],
+           [
+            18,
+            19,
+            "6",
+            1
+           ]
+          ],
+          "m": {
+           "13": "r"
+          }
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         10,
+         20,
+         1,
+         {
+          "l": 1,
+          "j": [
+           [
+            13,
+            19,
+            "+6",
+            0
+           ]
+          ],
+          "m": {
+           "13": "r",
+           "19": "b"
+          }
+         }
+        ],
+        [
+         "eq",
+         "13 + 6 = [19] °C",
+         36
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Warmer means add.",
+    "ask": "What is 13 + 6?",
+    "right": "19 °C",
+    "mistake": "Writes 7 °C, taking away."
+   },
+   "materials": "1 number line"
+  }
+ ]
+}

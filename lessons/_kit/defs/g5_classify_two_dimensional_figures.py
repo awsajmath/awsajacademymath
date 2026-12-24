@@ -1,4 +1,4 @@
-"""G5 · Classify two-dimensional figures in a hierarchy. Custom CCSS lesson (Awsaj supplement, W29): 5.G.B.3, 5.G.B.4.
+"""G5 · Classify two-dimensional figures in a hierarchy. Custom CCSS lesson (Our supplement, W29): 5.G.B.3, 5.G.B.4.
 No White Rose step. Sources: the CCSS standards 5.G.B.3 ("Understand that attributes belonging to a category of
 two-dimensional figures also belong to all subcategories of that category. For example, all rectangles have four right
 angles and squares are rectangles, so all squares have four right angles") and 5.G.B.4 ("Classify two-dimensional
@@ -103,7 +103,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.G.B.3, 5.G.B.4"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.G.B.3, 5.G.B.4"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Quadrilaterals sit in a family tree: “A shape has all the properties of the shapes above it”, so one shape can have many names.</p>
@@ -260,6 +260,9 @@ L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]
 # ---- 27 Nov (QA qw7) ----
 # The exit held 2 "draw 3 quadrilaterals" problems (the old dot-grid one and the test-format one): the old one is dropped.
 L["exit"] = [L["exit"][0], L["exit"][2]]
+# 23 Dec (final audit, Tim's pick): the exit ticket checks the hierarchy itself (is every rhombus a square, and why), not drawing.
+L["exit"][0] = dict(wide=True, prompt="Circle True or False. All rhombuses are squares.", svg=quads_row(["rhombus", "square"], tags=False, labels=["rhombus", "square"]),
+                    work=TF + '<p class="frame">A square must have 4 <span class="box"></span> angles.</p>', a="False. A square must have 4 right angles.", guide='<div class="gtools" data-tools="[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]"></div><h4>Introduce</h4><p>Think: are all rhombuses squares?</p><h4>Teaching point</h4><p>False: a square needs 4 equal sides and 4 right angles. A rhombus needs only 4 equal sides.</p><h4>How to do it</h4><ol><li>A rhombus has 4 equal sides.</li><li>A square has 4 equal sides and 4 right angles.</li><li>Look at the corners of this rhombus: no right angles.</li><li>So a rhombus is not always a square. Circle False.</li></ol><h4>ELL access</h4><p>Read the 2 sentences aloud.</p><h4>Tier 2-3 access</h4><p>Read aloud. Point to the corners of both shapes.</p><h4>Watch for</h4><p>Circling True because both shapes have 4 equal sides. Note it; do not correct during the exit ticket.</p><h4>This shows</h4><p>Knows what a square must have: 4 equal sides and 4 right angles. Students who circle True need the family tree again.</p>')
 # exit_swap gave the moved parallelogram problem (now You Do 7) square-and-rhombus steps: its note is rebuilt for itself.
 L["youdo"][6]["guide"] = _gd(
     intro="We find every name for a parallelogram.", point="★★ quadrilateral, parallelogram: 2 pairs of parallel sides, but no right angles and the sides are not all equal.",

@@ -44,6 +44,7 @@ html, body { margin: 0; padding: 0; background: #fff; }
 .pfoot .pnslot { visibility: hidden; }
 .pbody { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
 .pfoot { flex: none; display: flex; justify-content: space-between; font: 7.5pt Andika, sans-serif; color: #777; padding-top: 1.5mm; }
+.page::after { content: "© 2027 Cultivating the Digital"; position: absolute; left: 0; right: 0; bottom: 3mm; text-align: center; font: 6pt Arial, "Liberation Sans", sans-serif; color: #666; pointer-events: none; }
 .blk { flex: none; }
 .fill .blk.grow { flex: 1 1 auto; }
 .blk.grow { display: flex; flex-direction: column; min-height: 0; }
@@ -213,7 +214,7 @@ function paginate(){
 """
 
 
-HEADRE = re.compile(r'(<span class="num">.*?</span>(?:<span class="stars">.*?</span>)?<span class="prompt">.*?</span>)', re.S)
+HEADRE = re.compile(r'(<span class="num">.*?</span>(?:<span class="stars">.*?</span>)?)(<span class="prompt">)', re.S)
 
 
 # a number with 2+ digits, or money and decimals such as $2.50 or 0.75
@@ -840,6 +841,8 @@ def _lettered(p_inner, bottom, width=None):
     width: the card's text width in mm (CELL_W): a list too wide for it gets a smaller type size (_lch_fit)."""
     items = [x for t, x in _top_spans(p_inner) if re.search(r'class="(?:ch|pick)\b', t)]
     if not items: return None
+    # the blue ring is the letter: a letter typed in the words goes ("C  c) 3 tenths" -> "C  3 tenths"; print audit, 23 Dec)
+    bare = [re.sub(r'^((?:<[^>]+>)*)\(?([A-Ha-h])[.)](?:\s|&nbsp;)*(?=\S)', lambda m, L=AB[k]: m.group(1) if m.group(2).upper() == L else m.group(0), x) for k, x in enumerate(items)]
     if not bottom:
         # in the middle of a problem ("41 is [less than] [greater than] 38", "Circle <, > or ="): the choices ARE the
         # question, so they are circled in place, bare and big, with no letters (DESIGN_RULES 2, Tim, 4 Dec)
@@ -854,6 +857,7 @@ def _lettered(p_inner, bottom, width=None):
     elif not bottom: cols = n                                           # in the middle of a problem: one row
     else: cols = 1 if n <= 4 else 2 if n <= 8 and longest <= 7 or n <= 4 else 3 if longest <= 3 else 2
     rows = -(-n // cols)
+    items = bare
     cells = ''.join(f'<span class="lc"><span class="L">{AB[k]}</span><span class="v">{x}</span></span>' for k, x in enumerate(items))
     cls = 'lch' + (' pic' if pic else '') + (' bot' if bottom else ' mid') + (f' cols{cols}' if bottom and not pic else '')
     st = '' if pic else _lch_style(_lch_fit(items, width, cols=cols))
@@ -900,8 +904,19 @@ def lettered_choices(html):
 
 
 def _head(html):
-    """Keep the number badge, stars and question on one line (cells are flex columns)."""
-    return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
+    """Keep the number badge, stars and question on one line (cells are flex columns). The question ends at its own
+    </span>: a fraction or mixed number in it has spans inside, and the words after it belong to the same line."""
+    m = HEADRE.search(html)
+    if not m: return html
+    depth = 0
+    for t in re.finditer(r'<(/?)span\b[^>]*>', html[m.start(2):]):
+        depth += -1 if t.group(1) else 1
+        if not depth:
+            end, close = m.start(2) + t.end(), m.start(2) + t.start()
+            p = re.search(r'<(?:p|div|svg)\b', html[m.start(2):close])      # an answer line written in the question goes under it
+            cut = m.start(2) + p.start() if p else close
+            return f'{html[:m.start()]}<div class="qh">{html[m.start():cut]}</span></div>{html[cut:close]}{html[end:]}'
+    return html
 
 
 BOXRE_ALL = re.compile(r'<span class="box[^"]*"[^>]*></span>')
@@ -1069,8 +1084,8 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
     head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
-            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]} · Awsaj Academy</small></div>')
-    foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", ""), "Awsaj Academy") if x and x.strip())}</span>'
+            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]}</small></div>')
+    foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", "")) if x and x.strip())}</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
@@ -1247,7 +1262,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     ys = L['youdo']
     keep = list(range(len(ys))) if youdo is None else list(youdo)
     section('<div class="bar sec-youdo">You Do<span class="hint">★ start here &nbsp; ★★ next &nbsp; ★★★ challenge</span></div>' + L.get('support_p3', ''),
-            [_tag(_cell(ys[i], n + 1, 'youdo', ys[i]['stars']), f'youdo-{i}') for n, i in enumerate(keep)],
+            [_tag(_cell(ys[i], n + 1, 'youdo', ys[i].get('stars', 1)), f'youdo-{i}') for n, i in enumerate(keep)],
             newpage={'learn', 'ido', 'wedo'} <= skip)                      # PK4: You Do starts page 2
     xs = list(range(len(L['exit']))) if exits is None else list(exits)
     ex = ''.join(_tag(_cell(L['exit'][i], n + 1, 'ex'), f'exit-{i}') for n, i in enumerate(xs))
@@ -1485,6 +1500,17 @@ def _one_answer(w, a, seen, new):
     return new[-1]
 
 
+def _asks_who(flat, a, an):
+    """True when a single box asks who or which one ("[ ] has more", "[ ] is greater", "Rule: add [ ]") and the number
+    found is only part of the explanation ("Noor has 42, Rami has 39. Noor has more." must not show 39 has more)."""
+    at = _text(a).strip()
+    if re.search(r'\x00\s*(?:has|have|is|are|scored)\s+(?:the\s+)?(?:more|most|fewer|fewest|less|least|greater|greatest|smaller|smallest|'
+                 r'longer|longest|shorter|shortest|taller|tallest|heavier|heaviest|lighter|lightest|older|oldest|younger|youngest|wrong|right)\b', flat, re.I):
+        return not at.startswith(an)
+    m = re.search(r'\brule\b.*?\b(add|subtract|multiply by|divide by)\s*\x00', flat, re.I | re.S)
+    return bool(m) and not re.search(re.escape(m.group(1)) + r'\s+' + re.escape(an) + r'(?![\d.])', at, re.I)
+
+
 def _line_answers(w, a):
     """several boxes: each line's words and numbers around its boxes, found in the answer ("7,000 − [ ] = [ ]" in
     "... 7,000 − 6,000 = 1,000 ..."; "Dexter: [ ]" in "Dexter 6,000 ..."). [] unless every box gets a number."""
@@ -1515,10 +1541,31 @@ def _line_answers(w, a):
     return ans if len(ans) == len(re.findall(r'<span class="box( sm| dgt)?"></span>', w)) else []
 
 
+def _sums_ok(w, ans):
+    """True when no number sentence of w is false with ans in its boxes ("1 + 7 = 7")."""
+    from fix_box_sums import false_sums, page_lines
+    it = iter(ans)
+    h = re.sub(r'<span class="box( sm| dgt)?"></span>', lambda m: f'<span class="box" data-an="{next(it)}"></span>', w)
+    return not any(false_sums(ln) for ln in page_lines(h))
+
+
+def _true_answers(w, a, ans):
+    """ans, when it makes every number sentence of w true. Else the numbers next to each other in the answer that do
+    ("6 + 1 = 7. 7 marbles." and three boxes: 6, 1, 7). Else [] and the boxes stay plain: a wrong number never shows."""
+    if _sums_ok(w, ans): return ans
+    toks, n = _an_tokens(a), len(ans)
+    tries = [_line_answers(w, a)] + [toks[i:i + n] for i in range(len(toks) - n + 1)]
+    if re.search(r'Answer:', w): tries += [[t] * n for t in reversed(toks)]          # "24 × 7 = [ ]  Answer: [ ] eggs"
+    for c in tries:
+        if len(c) == n and _sums_ok(w, c): return c
+    return []
+
+
 def annotate_answers(p):
     """Mark each answer box in p['work'] / p['q'] with its answer (data-an), read from p['a'] (numbers only; fractions,
     words and expressions are left as they are). One box: the real answer (_one_answer). Several boxes: only when the
-    answer has exactly one new number per box (in order)."""
+    answer has exactly one new number per box (in order). A number sentence is never filled so that it is false
+    (_true_answers)."""
     p = dict(p)
     for key in ('work', 'q'):                     # boxes the defs sized by hand are sized by the renderer (it can then see them)
         if isinstance(p.get(key), str) and 'class="box' in p[key]:
@@ -1536,6 +1583,8 @@ def annotate_answers(p):
     # a negative answer ("−2", "= −3 °C"): digit spaces cannot hold the sign, and the key would show "2" for −2 (G5 read,
     # g5-negative-numbers): keep the plain box
     if re.search(r'(?:^|[\s(=,:])[−-]\d', a): return p
+    # the answer is a sign, the numbers after it explain it ("< (same riyals, 20 < 27)", "= (40 dh and 40 dh)"): plain box
+    if re.match(r'\s*(?:[<>=]|&[lg]t;)\s*(?:\(|$)', a): return p
     out = dict(p)
     for key in ('work', 'q'):
         w = p.get(key)
@@ -1558,7 +1607,8 @@ def annotate_answers(p):
         if len(boxes) == 1: ans = [_one_answer(w, a, seen, new)] if new else []
         elif len(new) == len(boxes): ans = new
         else: ans = _line_answers(w, a)           # "7,000 − [ ] = [ ]": the answer's own "7,000 − 6,000 = 1,000"
-        if not ans: continue
+        ans = ans and _true_answers(w, a, ans)
+        if ans and len(boxes) == 1 and _asks_who(flat, a, ans[0]): continue
         if not ans: continue
         it = iter(ans)
         out[key] = re.sub(r'<span class="box( sm| dgt)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-an="{next(it)}"></span>', w)
@@ -1648,7 +1698,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                         for bx in re.findall(r'<span class="box[^"]*"[^>]*>', x))
                     cands = [m.start() for m in re.finditer(r' [=+\u2212×÷] ', u) if '<' not in u[m.start():m.start() + 3]]
                     cands = [c for c in cands if u[:c].count('<span') == u[:c].count('</span>')] or [u.rindex(' = ') if ' = ' in u else u.rindex('= ')]
-                    k = min(cands, key=lambda c: max(_w(u[:c]), _w(u[c:])))
+                    # an equals sign first, when both lines then fit: "52 ÷ 10³ = 52 ÷ [ ]" | "= [ ]", never "= 52" | "÷ [ ] = [ ]"
+                    eqs = [c for c in cands if u[c:c + 3] == ' = ' and 1.12 * max(_w(u[:c]), _w(u[c:])) * FD <= avail * .9]
+                    k = min(eqs or cands, key=lambda c: max(_w(u[:c]), _w(u[c:])))
                     left, right = u[:k].strip(), u[k:].strip()
                     if 1.12 * _w(left) * FD > avail * .9:   # even the sum (with its boxes) is too wide: break it at its signs
                         lw = re.sub(r'([+\u2212×÷])\s+', '\\1&nbsp;', left)

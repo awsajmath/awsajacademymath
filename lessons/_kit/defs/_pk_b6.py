@@ -354,7 +354,7 @@ def obj(kind, s=140):
     if kind == "brick":
         return solid("cuboid", s * 0.9, "red", hidden=False)
     if kind == "ball":
-        # a beach ball (picture fixes, 4 Dec): curved stripes from pole to pole, a shadow and a shine, so it looks round
+        # a beach ball (picture fixes, 4 Dec): curved stripes from pole to pole, a shadow and a shine, so it looks around
         # (a solid sphere), not a flat circle cut into 4 like a pie
         r = s * 0.38
         cx, cy = 4 + r, 4 + r

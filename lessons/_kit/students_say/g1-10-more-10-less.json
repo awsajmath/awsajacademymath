@@ -14,7 +14,7 @@
   "6ac3b57cfa": "1 rod less, / *1 rod more*. / The 9 ones stay. | 10 less than 29 is [19]. / 10 more than 29 is [39].",
   "4112c7cf86": "*Up and down* is 10. | 10 more is [43]. / 10 less is [23]. / Dana is [not right].",
   "db58a34978": "10 more: *tens go up* 1. / 10 less: *tens go down* 1. / Missing start? Think backward. | [33], [13], / [33], [83].",
-  "2ef8b5a5b1": "10 dh less / is *1 ten less*. / The ones stay. | [5] dh, [12] dh, / [25] dh, [76] dh.",
+  "2ef8b5a5b1": "10 dh less / is *1 ten less*. / The ones stay. | [8] dh, [14] dh, / [31] dh, [63] dh.",
   "db62a3886a": "10 less is *1 ten less*. / 10 more is *1 ten more*. | [14], 24, [34]. / [51], 61, [71].",
   "daeae2f110": "Ones first. / The *ones* stay. / 1 ten changes. | 15 + 10 = [25]. / 72 − 10 = [62].",
   "c3fc984a3d": "Start at *27*. / 10 more is 1 more ten. / 10 less is 1 less ten. | Khadija has [37] dh. / Joud has [17] dh.",
@@ -25,8 +25,9 @@
   "ebd8dff960": "*Add* 1 ten, / keep the 6 ones. | 10 more than 36 is [46]. / Talal is [not right].",
   "0737a2ae3c": "10 more or 10 less: / only the *tens* change. / The ones stay. | 10 more than 56 is [66]. / I circle [True].",
   "f145ebc9a5": "Find the *middle* number first. / Then 10 less and 10 more. | 38, [48], [58]. / [70], [80], 90.",
-  "9f6a761e61": "10 more or 10 less / moves *1 ten*. / The ones stay. | It is [true].",
+  "9f6a761e61": "10 more or 10 less / moves *1 ten*. / The ones [stay]. | It is [true].",
   "5fe164b9d4": "10 more is *1 more ten*. / 10 less is *1 less ten*. / The *ones stay* the same. | 10 more than 56 is [66]. / 10 less than 56 is [46].",
-  "aa85f113dc": "Start at *27*. / 10 more is 1 more ten. / 10 less is 1 less ten. | Khadija has [37] riyals. / Joud has [17] riyals."
+  "aa85f113dc": "Start at *27*. / 10 more is 1 more ten. / 10 less is 1 less ten. | Khadija has [37] riyals. / Joud has [17] riyals.",
+  "eab35022cc": "10 more: *tens go up* 1. / 10 less: *tens go down* 1. / Missing start? Think backward. | [64], [44], / [18], [71]."
  }
 }

@@ -15,17 +15,17 @@
   "answer": "There are 8 counters."
  },
  "warm-1": {
-  "goal": "We find: double 4 is ?",
+  "goal": "We find: double 4.",
   "steps": [
-   "Double means 2 groups the same.",
-   "Count 4 in one frame.",
-   "Count on 4 more: 5, 6, 7, 8.",
+   "Double 4 is 4 + 4.",
+   "Count 4 dots. Count on 4 more: 5, 6, 7, 8.",
    "So double 4 is 8."
   ],
   "why": "4 and 4 make 8.",
   "say": [
-   "Double means 2 groups the same.",
-   "4 and 4 make 8."
+   "Double 4 is 4 + 4.",
+   "4 and 4 more.",
+   "Double 4 is 8."
   ],
   "answer": "Double 4 is 8."
  },
@@ -109,19 +109,33 @@
  "ido-0": {
   "goal": "We find: 6 + 4 = ? and 16 + 4 = ?",
   "steps": [
-   "Look at 1 frame: 6 red and 4 yellow.",
-   "6 + 4 fills the frame: 10.",
-   "Add a full ten to the 6: 16.",
-   "16 + 4 fills 2 frames: 20.",
+   "6 red and 4 yellow fill 1 frame.",
+   "Add a full ten to the 6: 16 red.",
+   "16 red and 4 yellow fill 2 frames.",
    "So 6 + 4 = 10 and 16 + 4 = 20."
   ],
-  "why": "6 + 4 = 10. One more ten makes 20.",
+  "why": "1 full frame is 10. One more ten makes 20.",
   "say": [
    "6 + 4 fills 1 frame.",
    "I add a ten to 6.",
-   "So 16 + 4 = 20."
+   "16 + 4 fills 2 frames."
   ],
-  "answer": "6 + 4 = 10 and 16 + 4 = 20."
+  "answer": "6 + 4 = 10 and 16 + 4 = 20.",
+  "pic": {
+   "fp": "13wn0xa",
+   "make": [
+    ["Take 1 ten frame. Put in 6 red counters.", {"k": "own", "crop": [0, 106, 238, 100], "marks": [["fill", 54, 160, 38, 38, "w"], ["fill", 100, 160, 38, 38, "w"], ["fill", 146, 160, 38, 38, "w"], ["fill", 192, 160, 38, 38, "w"]]}],
+    ["Fill the empty boxes with 4 yellow counters.", {"k": "own", "crop": [0, 106, 238, 100]}],
+    ["Put a full red frame on top. Now 16 are red.", {"k": "own"}],
+    ["Look at the 4 yellow. Are both frames full?", {"k": "own", "crop": [-4, -2, 246, 212], "marks": [["path", "M51,157 h186 v48 h-186 Z", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 2 frames. Find red and yellow.", {"k": "own"}],
+    ["Look at 1 frame: 6 red and 4 yellow. Is it full?", {"k": "own", "crop": [-4, -2, 246, 212], "marks": [["path", "M1,107 h236 v98 h-236 Z", "g"]]}],
+    ["Now look at both. 1 ten and 6 is 16 red.", {"k": "own", "crop": [-4, -2, 246, 212], "marks": [["path", "M1,1 h236 v204 h-236 Z", "g"]]}],
+    ["So 4 yellow fill the frames. Write the 2 totals.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["6 + 4 = ?", "16 + 4 = ?"], "size": 32}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 13 and ? make 20",
@@ -174,18 +188,38 @@
  "wedo-2": {
   "goal": "We decide: Rania says 14 + 16 = 20. True or false?",
   "steps": [
-   "Build 14 on the frames.",
+   "Build 14 on 2 ten frames.",
    "Count the empty boxes: 6.",
-   "14 + 6 = 20. 16 is too many.",
-   "So it is false. 14 + 6 = 20."
+   "16 is more than 6. 16 is too many.",
+   "So circle False. 14 + 6 = 20."
   ],
-  "why": "Only 6 more fills the frames. 14 + 16 is 30.",
+  "why": "Only 6 more fills the 2 frames. 14 + 16 is 30.",
   "say": [
-   "Only 1 part gets the ten.",
-   "14 + 6 = 20.",
-   "It is false."
+   "6 boxes are empty.",
+   "16 is too many.",
+   "14 + 6 = 20."
   ],
-  "answer": "It is false. 14 + 6 = 20."
+  "answer": "False. 14 + 6 = 20.",
+  "pic": {
+   "fp": "wvw9zj",
+   "make": [
+    ["Put 14 red counters on 2 ten frames.", {"k": "own"}],
+    ["Take 16 blue counters.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[16, "b"]], {"per": 11}]]}]],
+    ["Put blue in the empty boxes. Will all 16 fit?", [{"k": "gk", "p": [["tf", 14, 2]]}, {"k": "gk", "p": [["cu", [[14, "b"]], {"per": 11}]]}]]
+   ],
+   "see": [
+    ["Read it two times. Look at the 14 red.", {"k": "own"}],
+    ["Count the empty boxes.", {"k": "own", "marks": [["t", 512, 30, "1", "b", 26], ["t", 304, 82, "2", "b", 26], ["t", 356, 82, "3", "b", 26], ["t", 408, 82, "4", "b", 26], ["t", 460, 82, "5", "b", 26], ["t", 512, 82, "6", "b", 26]]}],
+    ["Rania adds 16. Look: do 16 fit in the empty boxes?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[16, "b"]], {"per": 11}]]}]],
+    ["So circle True or False.", [{"k": "own", "h": 130}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 512, 30, "1", "b", 26], ["t", 304, 82, "2", "b", 26], ["t", 356, 82, "3", "b", 26], ["t", 408, 82, "4", "b", 26], ["t", 460, 82, "5", "b", 26], ["t", 512, 82, "6", "b", 26]]},
+    [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[16, "b"]], {"per": 11}]]}],
+    [{"k": "own", "marks": [["path", "M511.4,30 h1.2", "b"], ["path", "M512,29.4 v1.2", "b"], ["path", "M496,30 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M500,30 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M504,30 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M508,30 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M303.4,82 h1.2", "b"], ["path", "M304,81.4 v1.2", "b"], ["path", "M288,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M292,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M296,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M300,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M355.4,82 h1.2", "b"], ["path", "M356,81.4 v1.2", "b"], ["path", "M340,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M344,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M348,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M352,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M407.4,82 h1.2", "b"], ["path", "M408,81.4 v1.2", "b"], ["path", "M392,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M396,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M400,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M404,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M459.4,82 h1.2", "b"], ["path", "M460,81.4 v1.2", "b"], ["path", "M444,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M448,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M452,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M456,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M511.4,82 h1.2", "b"], ["path", "M512,81.4 v1.2", "b"], ["path", "M496,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M500,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M504,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M508,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"]], "h": 130}, {"k": "gk", "p": [["eq", "14 + {b:6} = 20", 36]]}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: 18 + 2 = 20, so 17 and ? make 20",
@@ -206,15 +240,15 @@
  "youdo-0": {
   "goal": "We find: 12 + 8 = ?",
   "steps": [
-   "Count the red: 12.",
-   "Count the yellow: 8.",
-   "2 and 8 make 10. Both frames are full.",
-   "So 12 + 8 = 20."
+   "12 is a full ten frame and 2 more. Count the yellow: 8.",
+   "Look at the ones: 2 + 8. They make 10.",
+   "The ones fill the second ten frame. Count the full frames in tens.",
+   "So 10, 20. 12 + 8 = 20."
   ],
-  "why": "2 + 8 = 10, so 12 + 8 = 20.",
+  "why": "2 + 8 = 10. The ones make a new ten. 1 ten and 1 more ten make 20.",
   "say": [
    "2 and 8 make 10.",
-   "12 and 8 fill 2 frames.",
+   "Count the full frames.",
    "12 + 8 = 20."
   ],
   "answer": "12 + 8 = 20."
@@ -265,22 +299,36 @@
   "answer": "5 + 5 = 10 and 5 + 15 = 20."
  },
  "youdo-4": {
-  "goal": "We find: ? and 4 make 20",
+  "goal": "We find: the part that goes with 4 to make 20.",
   "steps": [
-   "The whole is 20.",
-   "One part is 4.",
+   "The whole is 20. One part is 4.",
    "Think: 6 + 4 = 10.",
-   "Add a ten to the 6: 16.",
+   "20 is 1 ten more than 10. Add a ten to the 6.",
    "So 16 and 4 make 20."
   ],
-  "why": "6 + 4 = 10, so 16 + 4 = 20.",
+  "why": "6 + 4 = 10. One more ten makes 20.",
   "say": [
    "20 is the whole.",
    "4 is a part.",
    "6 + 4 = 10.",
-   "So 16 + 4 = 20."
+   "16 + 4 = 20."
   ],
-  "answer": "The missing part is 16."
+  "answer": "16 and 4 make 20.",
+  "pic": {
+   "fp": "1xdxjgp",
+   "make": [
+    ["Fill 1 ten frame: 6 red and 4 blue.", {"k": "gk", "p": [["tf", 6, 4]]}],
+    ["That is 10. We need 20. Take 1 more frame.", {"k": "gk", "p": [["tf", 0, 0], ["tf", 6, 4]]}],
+    ["Fill it with red. Now how many are red?", {"k": "gk", "p": [["tf", 2, 0], ["tf", 6, 4]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 20. A part is 4.", {"k": "own"}],
+    ["First think of 10: 6 and 4 make 10.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["tf", 6, 4]]}]],
+    ["We need 20. Put 1 more red ten in the empty frame.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["tf", 0, 0], ["tf", 6, 4]]}]],
+    ["So write the missing part in the bar.", {"k": "own", "marks": [["t", 112, 124, "?", "r", 40]]}]
+   ]
+  },
+  "fill": ["16"]
  },
  "youdo-5": {
   "goal": "We decide: which makes 20? Circle 1.",
@@ -305,7 +353,7 @@
    "Check 13 + 6: 3 + 6 = 9, so 19. No.",
    "Check 18 + 2: 8 + 2 = 10, so 20. Yes.",
    "Check 15 + 5: 5 + 5 = 10, so 20. Yes.",
-   "So 10 + 10 yes, 13 + 6 no, 18 + 2 yes, 15 + 5 yes."
+   "So circle 10 + 10, 18 + 2 and 15 + 5."
   ],
   "why": "10 + 10, 18 + 2 and 15 + 5 fill 2 tens. 13 + 6 is 19.",
   "say": [
@@ -314,7 +362,8 @@
    "15 + 5 makes 20.",
    "13 + 6 is 19."
   ],
-  "answer": "10 + 10, 18 + 2 and 15 + 5 make 20."
+  "answer": "10 + 10, 18 + 2 and 15 + 5 make 20.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["row", ["eq", "10 + 10 = {b:20}", 32], ["eq", "13 + 6 = 19", 32], {"gap": 50}], ["row", ["eq", "18 + 2 = {b:20}", 32], ["eq", "15 + 5 = {b:20}", 32], {"gap": 50}], ["opt", ["10 + 10", "13 + 6", "18 + 2", "15 + 5"], {"per": 4}]]}]
  },
  "youdo-7": {
   "goal": "We find: 20 = 19 + ? and 20 = 3 + ?",
@@ -333,18 +382,19 @@
   "answer": "The missing numbers are 1 and 17."
  },
  "exit-0": {
-  "goal": "We find: 15 and ? make 20",
+  "goal": "We find: 11 and ? make 20",
   "steps": [
-   "15 boxes are red.",
-   "Count the empty boxes: 1, 2, 3, 4, 5.",
-   "So 15 and 5 make 20."
+   "11 boxes are red.",
+   "Count the empty boxes.",
+   "So 11 and 9 make 20."
   ],
-  "why": "5 more fills both frames.",
+  "why": "9 more fills both frames.",
   "say": [
    "I count the empty boxes.",
-   "15 and 5 make 20."
+   "11 and 9 make 20."
   ],
-  "answer": "The missing number is 5."
+  "answer": "The missing number is 9.",
+  "keep": [{"k": "gk", "p": [["tf", 11, 0]]}, {"k": "gk", "p": [["tf", 11, 0, {"e": 1}], ["eq", "11 + [?] = 20", 38]]}, {"k": "gk", "p": [["tf", 11, 9], ["eq", "11 + {b:9} = 20", 38]]}]
  },
  "exit-1": {
   "goal": "We find: 8 and ? make 20",
@@ -362,5 +412,38 @@
    "8 + 12 = 20."
   ],
   "answer": "The missing part is 12."
+ },
+ "youdo-8": {
+  "goal": "We decide: Rania says 13 + 17 = 20. True or false?",
+  "steps": [
+   "Build 13 on 2 ten frames.",
+   "Count the empty boxes: 7.",
+   "17 is more than 7. 17 is too many.",
+   "So circle False. 13 + 7 = 20."
+  ],
+  "why": "Only 7 more fills the 2 frames. 13 + 17 is 30.",
+  "say": [
+   "7 boxes are empty.",
+   "17 is too many.",
+   "13 + 7 = 20."
+  ],
+  "answer": "False. 13 + 7 = 20.",
+  "pic": {"fp": "18tg19q", "make": [["Put 13 red counters on 2 ten frames.", {"k": "own"}], ["Take 17 blue counters.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[17, "b"]], {"per": 11}]]}]], ["Put blue in the empty boxes. Will all 17 fit?", [{"k": "gk", "p": [["tf", 13, 2]]}, {"k": "gk", "p": [["cu", [[15, "b"]], {"per": 11}]]}]]], "see": [["Read it two times. Look at the 13 red.", {"k": "own"}], ["Count the empty boxes.", {"k": "own", "marks": [["t", 460, 30, "1", "b", 26], ["t", 512, 30, "2", "b", 26], ["t", 304, 82, "3", "b", 26], ["t", 356, 82, "4", "b", 26], ["t", 408, 82, "5", "b", 26], ["t", 460, 82, "6", "b", 26], ["t", 512, 82, "7", "b", 26]]}], ["Rania adds 17. Look: do 17 fit in the empty boxes?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[17, "b"]], {"per": 11}]]}]], ["So circle True or False.", [{"k": "own", "h": 130}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own"}, {"k": "own", "marks": [["t", 460, 30, "1", "b", 26], ["t", 512, 30, "2", "b", 26], ["t", 304, 82, "3", "b", 26], ["t", 356, 82, "4", "b", 26], ["t", 408, 82, "5", "b", 26], ["t", 460, 82, "6", "b", 26], ["t", 512, 82, "7", "b", 26]]}, [{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[17, "b"]], {"per": 11}]]}], [{"k": "own", "marks": [["path", "M459.4,30 h1.2", "b"], ["path", "M460,29.4 v1.2", "b"], ["path", "M444,30 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M448,30 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M452,30 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M456,30 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M511.4,30 h1.2", "b"], ["path", "M512,29.4 v1.2", "b"], ["path", "M496,30 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M500,30 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M504,30 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M508,30 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M303.4,82 h1.2", "b"], ["path", "M304,81.4 v1.2", "b"], ["path", "M288,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M292,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M296,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M300,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M355.4,82 h1.2", "b"], ["path", "M356,81.4 v1.2", "b"], ["path", "M340,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M344,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M348,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M352,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M407.4,82 h1.2", "b"], ["path", "M408,81.4 v1.2", "b"], ["path", "M392,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M396,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M400,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M404,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M459.4,82 h1.2", "b"], ["path", "M460,81.4 v1.2", "b"], ["path", "M444,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M448,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M452,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M456,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"], ["path", "M511.4,82 h1.2", "b"], ["path", "M512,81.4 v1.2", "b"], ["path", "M496,82 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0", "b"], ["path", "M500,82 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0", "b"], ["path", "M504,82 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "b"], ["path", "M508,82 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0", "b"]], "h": 130}, {"k": "gk", "p": [["eq", "13 + {b:7} = 20", 36]]}, {"k": "cards", "items": ["True", "False"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: how many more than 11 make 20.",
+  "steps": [
+   "Read 12 + 8 = 20.",
+   "11 is 1 less than 12.",
+   "The other part is 1 more than 8: 9.",
+   "So 11 and 9 make 20."
+  ],
+  "why": "1 less red means 1 more yellow. 11 + 9 = 20.",
+  "say": [
+   "1 less red.",
+   "1 more yellow."
+  ],
+  "answer": "11 and 9 make 20.",
+  "ask": "The picture shows 11. How many more make 20? Use 12 + 8 = 20 to help. // 12 + 8 = 20 // 11 and [9] make 20."
  }
 }

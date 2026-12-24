@@ -47,35 +47,38 @@
  "ido-0": {
   "goal": "We find: 25 + 7 = ?",
   "steps": [
-   "25 is 2 tens and 5 ones.",
-   "25 needs 5 to make 30. 7 is 5 and 2.",
-   "25 + 5 = 30.",
-   "30 + 2 = 32.",
-   "So 25 + 5 = 30 and 25 + 7 = 32."
+   "25 needs 5 to make the next ten.",
+   "7 is 5 and 2.",
+   "Start at 25. Jump 5 to the next ten.",
+   "Jump 2 more.",
+   "So 25 + 5 = 30, 30 + 2 = 32 and 25 + 7 = 32."
   ],
-  "why": "The 5 ones and 5 new ones make a new ten, so 25 becomes 30. 2 more make 32.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "25 needs 5 to make 30.",
    "7 is 5 and 2.",
-   "30 + 2 = 32."
+   "25 + 7 = 32."
   ],
-  "answer": "25 + 5 = 30. 30 + 2 = 32. 25 + 7 = 32."
+  "answer": "25 + 5 = 30. 30 + 2 = 32. 25 + 7 = 32.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 2, 0], ["tf", 5, 0, {"e": 1}]], ["eq", "{r:25} + [5] = 30", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 24, 33, 1, {"j": [[25, 30, "+5", 0], [30, 32, "+2", 1]], "m": {"25": "r", "30": "k", "32": "?"}}]]}, {"k": "gk", "p": [["nl", 24, 33, 1, {"j": [[25, 30, "+5", 0], [30, 32, "+2", 1]], "m": {"25": "r", "30": "k", "32": "b"}}], ["eq", "{r:25} + {b:7} = [32]", 40]]}]
  },
  "wedo-0": {
   "goal": "We find: 36 + 8 = ?",
   "steps": [
-   "36 needs 4 to make 40. 8 is 4 and 4.",
-   "36 + 4 = 40.",
-   "40 + 4 = 44.",
-   "So 36 + 4 = 40 and 36 + 8 = 44."
+   "36 needs 4 to make the next ten.",
+   "8 is 4 and 4.",
+   "Start at 36. Jump 4 to the next ten.",
+   "Jump 4 more.",
+   "So 36 + 4 = 40 and 40 + 4 = 44. 36 + 8 = 44."
   ],
-  "why": "6 + 4 = 10 makes a new ten, so 36 + 4 = 40. 4 more make 44.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "36 needs 4 to make 40.",
    "8 is 4 and 4.",
-   "40 + 4 = 44."
+   "36 + 8 = 44."
   ],
-  "answer": "36 + 4 = 40. 40 + 4 = 44. 36 + 8 = 44."
+  "answer": "36 + 4 = 40. 40 + 4 = 44. 36 + 8 = 44.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["tf", 6, 0, {"e": 1}]], ["eq", "{r:36} + [4] = 40", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 35, 45, 1, {"j": [[36, 40, "+4", 0], [40, 44, "+4", 1]], "m": {"36": "r", "40": "k", "44": "?"}}]]}, {"k": "gk", "p": [["nl", 35, 45, 1, {"j": [[36, 40, "+4", 0], [40, 44, "+4", 1]], "m": {"36": "r", "40": "k", "44": "b"}}], ["eq", "{r:36} + {b:8} = [44]", 40]]}]
  },
  "warm-2": {
   "goal": "We find: 300 + 40 + 2 = ?",
@@ -97,7 +100,7 @@
    "Start at 348. The next ten is 350.",
    "Jump 1: 348 + 2 = 350.",
    "7 is 2 and 5, so 5 is left.",
-   "Jump 2: 350 + 5 = 355.",
+   "Jump 2: 5 more from 350.",
    "So 348 + 7 = 355."
   ],
   "why": "348 needs 2 to make 350, so we split 7 into 2 and 5.",
@@ -107,7 +110,8 @@
    "350 + 5 = 355."
   ],
   "answer": "+2 to 350, +5 to 355. 348 + 7 = 355.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 346, "hi": 356, "step": 1, "lab": [348, 350], "ring": [350], "pts": [[348, "start", "r"]]}, {"k": "line", "lo": 346, "hi": 356, "step": 1, "lab": [348, 350], "jumps": [[348, 350, "+2"]]}, {"k": "gk", "p": [["pw", "7", ["2", "5"]]]}, {"k": "line", "lo": 346, "hi": 356, "step": 1, "lab": [348, 350], "jumps": [[348, 350, "+2"], [350, 355, "+5"]], "ask": [355]}, {"k": "line", "lo": 346, "hi": 356, "step": 1, "lab": [348, 350, 355], "jumps": [[348, 350, "+2"], [350, 355, "+5"]]}]
  },
  "ido-1": {
   "goal": "We find: 418 + 7 with 2 jumps.",
@@ -178,36 +182,40 @@
   "answer": "+5 to 650, +2 to 652. 645 + 7 = 652."
  },
  "youdo-0": {
-  "goal": "We find: 47 + 6.",
+  "goal": "We find: 47 + 6 = ?",
   "steps": [
-   "Start at 47. 6 is 3 and 3.",
-   "Jump 3 to 50: 47 + 3 = 50.",
-   "Then jump 3 more: 50 + 3 = 53.",
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "Start at 47. Jump 3 to 50.",
+   "Jump 3 more.",
    "So 47 + 6 = 53."
   ],
-  "why": "We made the next ten first, then added the rest.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "47 needs 3 to make 50.",
    "6 is 3 and 3.",
-   "50 + 3 = 53."
+   "47 + 6 = 53."
   ],
-  "answer": "47 + 3 = 50; 50 + 3 = 53. So 47 + 6 = 53."
+  "answer": "47 + 3 = 50. 50 + 3 = 53. 47 + 6 = 53.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [3] = 50", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "b"}}], ["eq", "{r:47} + {b:6} = [53]", 40]]}]
  },
  "youdo-1": {
-  "goal": "We find: 58 + 2 = ? and 60 + 3.",
+  "goal": "We find: 58 + 5 = ?",
   "steps": [
-   "58 needs 2 to fill the ten. 5 is 2 and 3.",
-   "58 + 2: start at 58. Jump 2 to the next ten: 60.",
-   "60 + 3: jump 3 more: 63.",
-   "So 58 + 2 = 60 and 60 + 3 = 63."
-  ],
-  "why": "We filled the ten first, then added the 3 that were left.",
-  "say": [
-   "58 needs 2 to fill the ten.",
+   "58 needs 2 to make the next ten.",
    "5 is 2 and 3.",
-   "60 + 3 = 63."
+   "Start at 58. Jump 2 to the next ten.",
+   "Jump 3 more.",
+   "So 58 + 2 = 60 and 60 + 3 = 63. 58 + 5 = 63."
   ],
-  "answer": "58 + 2 = 60. 60 + 3 = 63. So 58 + 5 = 63."
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "58 needs 2 to make 60.",
+   "5 is 2 and 3.",
+   "58 + 5 = 63."
+  ],
+  "answer": "58 + 2 = 60. 60 + 3 = 63. 58 + 5 = 63.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 5, 0], ["tf", 8, 0, {"e": 1}]], ["eq", "{r:58} + [2] = 60", 38]]}, 0, {"k": "gk", "p": [["nl", 57, 64, 1, {"j": [[58, 60, "+2", 1]], "m": {"58": "r", "60": "k"}}]]}, {"k": "gk", "p": [["nl", 57, 64, 1, {"j": [[58, 60, "+2", 0], [60, 63, "+3", 1]], "m": {"58": "r", "60": "k", "63": "?"}}]]}, {"k": "gk", "p": [["nl", 57, 64, 1, {"j": [[58, 60, "+2", 0], [60, 63, "+3", 1]], "m": {"58": "r", "60": "k", "63": "b"}}], ["eq", "{r:58} + {b:5} = [63]", 40]]}]
  },
  "youdo-6": {
   "goal": "We find: 57 dh + 6 dh + 5 dh = ?",
@@ -223,6 +231,152 @@
    "Then add 5 dh.",
    "Amna has 68 dh."
   ],
-  "answer": "63 dh; 68 dh"
+  "answer": "63 dh; 68 dh",
+  "keep": [0, {"k": "open", "stops": ["57 dh", "?", "", ""], "jumps": [[0, 1, "3 dh"]], "at": [0, 3, 6, 11]}, {"k": "open", "stops": ["57 dh", "60 dh", "?", ""], "jumps": [[0, 1, "3 dh"], [1, 2, "3 dh"]], "at": [0, 3, 6, 11]}, {"k": "open", "stops": ["57 dh", "60 dh", "63 dh", "68 dh"], "jumps": [[0, 1, "3 dh"], [1, 2, "3 dh"], [2, 3, "5 dh"]], "at": [0, 3, 6, 11]}],
+  "seePics": [-1, {"k": "open", "stops": ["57 dh", "60 dh", "?", ""], "jumps": [[0, 1, "3 dh"], [1, 2, "3 dh"]], "at": [0, 3, 6, 11]}, {"k": "open", "stops": ["57 dh", "60 dh", "63 dh", "?"], "jumps": [[0, 1, "3 dh"], [1, 2, "3 dh"], [2, 3, "5 dh"]], "at": [0, 3, 6, 11]}]
+ },
+ "warm-1": {
+  "goal": "We find: 43 + 5 = ?",
+  "steps": [
+   "Start at 43. Count on 5.",
+   "43, 44, 45, 46, 47, 48.",
+   "So 43 + 5 = 48."
+  ],
+  "why": "48 is 5 more than 43.",
+  "say": [
+   "Start at 43.",
+   "43 + 5 = 48."
+  ],
+  "answer": "43 + 5 = 48."
+ },
+ "pre-0": {
+  "goal": "We find: 27 + ? = 30",
+  "steps": [
+   "Start at 27. Count up to 30.",
+   "27, 28, 29, 30. That is 3 jumps.",
+   "So 27 + 3 = 30."
+  ],
+  "why": "27 and 3 are the 2 parts of 30.",
+  "say": [
+   "The missing number is 3.",
+   "27 + 3 = 30."
+  ],
+  "answer": "27 + 3 = 30."
+ },
+ "pre-2": {
+  "goal": "We find: 40 + 6 = ?",
+  "steps": [
+   "40 is 4 tens. 6 is 6 ones.",
+   "Put the tens and the ones together.",
+   "So 40 + 6 = 46."
+  ],
+  "why": "40 fills the tens. 6 fills the ones.",
+  "say": [
+   "40 is 4 tens.",
+   "40 + 6 = 46."
+  ],
+  "answer": "40 + 6 = 46."
+ },
+ "exit-1": {
+  "goal": "We decide: True or False for each sum.",
+  "steps": [
+   "367 + 3 = 370. 370 + 2 = 372. That is True.",
+   "254 + 6 = 260. It is not 250. That is False.",
+   "So circle True, then False."
+  ],
+  "why": "When we add, the number gets bigger. 250 is less than 254.",
+  "say": [
+   "367 + 5 = 372. True.",
+   "254 + 6 = 260.",
+   "Not 250. False."
+  ],
+  "answer": "True. Then False, because 254 + 6 = 260.",
+  "keep": [{"k": "gk", "p": [["nl", 365, 375, 1, {"j": [[367, 370, "+3"], [370, 372, "+2"]], "m": {"367": "r", "372": "b"}, "l": [370]}], ["eq", "367 + 5 = 372", 34]]}, {"k": "gk", "p": [["nl", 249, 262, 1, {"j": [[254, 260, "+6"]], "m": {"254": "r", "260": "b"}, "l": [250]}], ["eq", "254 + 6 = 260", 34]]}, {"k": "gk", "p": [["col", ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "367 + 5 = 372", 34], {"gap": 40}], ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "254 + 6 = 250", 34], {"gap": 40}]], ["eq", "254 + 6 = {b:260}", 30]]}]
+ },
+ "wedo-2": {
+  "goal": "We decide: does only the ones digit change in 385 + 7?",
+  "steps": [
+   "385 + 5 = 390.",
+   "390 + 2 = 392.",
+   "The tens digit was 8. Now it is 9.",
+   "So No. 385 + 7 = 392. The tens digit changes too."
+  ],
+  "why": "5 ones and 7 ones make a new ten.",
+  "say": [
+   "385 + 5 = 390.",
+   "390 + 2 = 392.",
+   "The tens digit changes too."
+  ],
+  "answer": "No. 385 + 7 = 392. The tens digit changes too."
+ },
+ "youdo-4": {
+  "goal": "We find: 378 + 5. Circle the answer.",
+  "steps": [
+   "5 is 2 and 3.",
+   "378 + 2 = 380.",
+   "380 + 3 = 383.",
+   "So circle b) 383."
+  ],
+  "why": "We jump to the next ten first, then add what is left.",
+  "say": [
+   "378 + 2 = 380.",
+   "380 + 3 = 383.",
+   "Circle 383."
+  ],
+  "answer": "378 + 5 = 383. Circle b).",
+  "keep": [1, 0, 1, {"k": "gk", "p": [["nl", 376, 385, 1, {"j": [[378, 380, "+2", 0], [380, 383, "+3", 0]], "m": {"378": "r", "383": "b"}, "l": [380]}], ["eq", "378 + 5 = {b:383}", 36], ["opt", [["a) 373", "dim"], ["b) 383", "now"], ["c) 393", "dim"], ["d) 3,713", "dim"]]]]}]
+ },
+ "youdo-5": {
+  "goal": "We decide: which ones cross a 10?",
+  "steps": [
+   "a) 5 + 7 = 12. 10 or more: it crosses.",
+   "b) 2 + 3 = 5. Less than 10: it does not cross.",
+   "c) 8 + 6 = 14. It crosses.",
+   "d) 4 + 9 = 13. It crosses.",
+   "So circle a), c) and d)."
+  ],
+  "why": "The ones make a new ten when they add to 10 or more.",
+  "say": [
+   "Add the ones.",
+   "10 or more: it crosses.",
+   "Circle a), c) and d)."
+  ],
+  "answer": "a), c) and d) cross a 10. 62 + 3 does not.",
+  "keep": [0, 1, 2, 3, 4]
+ },
+ "youdo-7": {
+  "goal": "We find: 845 + 9, and why Luay is wrong.",
+  "steps": [
+   "845 + 5 = 850.",
+   "850 + 4 = 854.",
+   "The tens changed from 4 to 5. The hundreds stay 8.",
+   "So 845 + 9 = 854. Luay changed the hundreds, but they stay 8."
+  ],
+  "why": "9 more ones can make a new ten, but not a new hundred here.",
+  "say": [
+   "845 + 5 = 850.",
+   "850 + 4 = 854.",
+   "The hundreds stay 8."
+  ],
+  "answer": "850 and 854. 845 + 9 = 854, because the hundreds do not change."
+ },
+ "youdo-8": {
+  "goal": "We decide: does only the ones digit change in 467 + 8?",
+  "steps": [
+   "467 + 3 = 470.",
+   "470 + 5 = 475.",
+   "The tens digit was 6. Now it is 7.",
+   "So No. 467 + 8 = 475. The tens digit changes too."
+  ],
+  "why": "7 ones and 8 ones make a new ten.",
+  "say": [
+   "467 + 3 = 470.",
+   "470 + 5 = 475.",
+   "The tens digit changes too."
+  ],
+  "answer": "No. 467 + 8 = 475. The tens digit changes too.",
+  "mid": {"1": ["470"]},
+  "ask": "Noor says: “467 + 8. Only the ones digit changes.” // Is Noor correct? {Yes|*No}   467 + 8 = [475]   Explain.",
+  "pic": {"fp": "kz1uts", "first": true, "make": [["Build 467 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 7}]}], ["Add 8 ones. Are there 10 ones or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 15}], "add": {"O": 8}}], ["Exchange 10 ones for 1 ten.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 15}], "gone": {"O": 10}}], ["Put the new ten with the tens. Which digits changed?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 5}], "add": {"T": 1}}]], "see": [["Start at 467. Look at the tens digit: 6.", {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [], "m": {"467": "r"}}]]}], ["Jump 3 to the next ten.", {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 1]], "m": {"467": "r", "470": "k"}}]]}], ["8 is 3 and 5. Jump 5 more. Where do you land?", {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 0], [470, 475, "+5", 1]], "m": {"467": "r", "470": "k", "475": "?"}}]]}], ["So write the number. Did only the ones digit change?", {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 0], [470, 475, "+5", 0]], "m": {"467": "r", "470": "k", "475": "?"}}], ["eq", "467 + 8 = [?]", 36]]}]], "write": [{"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 1]], "m": {"467": "r", "470": "?"}}]]}, {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 0], [470, 475, "+5", 1]], "m": {"467": "r", "470": "k", "475": "b"}}]]}, {"k": "gk", "p": [["pv", ["H", "T", "O"], [["4", "6", "7"], ["4", "7", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 0], [470, 475, "+5", 0]], "m": {"467": "r", "470": "k", "475": "b"}}], ["eq", "467 + 8 = [475]", 36]]}]}
  }
 }

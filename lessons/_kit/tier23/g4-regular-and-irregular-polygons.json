@@ -2,7 +2,7 @@
  "slug": "g4-regular-and-irregular-polygons",
  "lines": {
   "00c08187fc": "Give the fact: 8 × 10 = 80 is written. Student takes away 8.",
-  "1e71737e91": "Pattern first: count in 5s to 30 (half an hour). Then on to 60.",
+  "d754650611": "Pattern first: count in 5s to 30 (half an hour). Then on to 60.",
   "d58be9884a": "Choice of 2: show only 2 fourths and 3 fourths, each next to 1 half. Ask, which matches?",
   "801372f1c8": "Give the first step: 4,600, 4,650 (halfway) and 4,700 are written. Student says which is closer.",
   "08d03b7b61": "Choice of 2: show only 2 fourths and 3 fourths, each next to 1 half. Ask, which matches?",
@@ -26,6 +26,7 @@
   "40cbb83ab8": "Choice of 2: show only a) and b). Ask, does a rhombus have equal sides? Is it regular?",
   "30bd21b4f6": "Give the first step: the sides are equal is written. Student checks the angles.",
   "6f33e51c42": "Prerequisite first: count the 8 sides. Then 8 × 4.",
-  "eda7634a50": "Pair it: a square, then push it to slant. Ask, are the sides still equal? Are the angles 90°?"
+  "eda7634a50": "Pair it: a square, then push it to slant. Ask, are the sides still equal? Are the angles 90°?",
+  "5ef10b7f22": "Give the first step: the sides are equal is written. Student checks the angles."
  }
 }

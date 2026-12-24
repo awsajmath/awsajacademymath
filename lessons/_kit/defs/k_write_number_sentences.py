@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give + and = cards: the student only places the numbers. Use 2 + 1 first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a part-whole mat on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a part-whole model, say the stem, write part + part = whole. Leave the whole-first sentence and the true or false ★★★ until the basic sentence is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 4: 3 + 4 = 7 (or 4 + 3 = 7). Shows: records part + part = whole.</li><li>9 = ___ + 2: 7. Shows: knows 9 is the whole and reads = as “is equal to”.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 4: 3 + 4 = 7 (or 4 + 3 = 7). Shows: records part + part = whole.</li></ul>
 <h4>Show call</h4><p>Show 3 + 5 = 8 with counters: “True or false? How do you know?” (True: 3 and 5 are the parts, 8 is the whole.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ plus ___ is equal to ___.” “___ is equal to ___ plus ___.”</p><h4>Support</h4><p>Double-sided counters, a part-whole mat and + / = cards on the tables.</p>""",
@@ -130,7 +130,7 @@ for p, g in zip(L["prereq"], [
         steps=["Count the red: 3.", "Keep counting the yellow: 4, 5.", "Write 5."],
         tools=[{"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}],
         point="Count 2 groups in all: the last number we say is how many.", say="“How many red? How many yellow? How many in all?”", watch="Counting only one color. Response: “Count the red, then keep counting the yellow.”",
-        ell="Sweep both hands round both colors for “in all”. Frame: “There are ___ in all.”", tier2="Touch each counter once; give real counters to copy the row."),
+        ell="Sweep both hands around both colors for “in all”. Frame: “There are ___ in all.”", tier2="Touch each counter once; give real counters to copy the row."),
     _gd(intro="In this problem we show that 4 counters is equal to the number 4.",
         steps=["Count the counters: 1, 2, 3, 4.", "Say: “4 counters is equal to 4.”", "Write 4."],
         tools=[{"k": "counters", "n": 4}, {"k": "fingers", "n": 4}],
@@ -321,7 +321,7 @@ L["warm4_guides"] = [
         tools=[{"k": "hundred", "window": [11, 60], "shade": [20, 30, 40]}],
         support=dict(concrete=["Put out 4 ten rods: 40.", "Add 1 more rod: 50."], visual=["Point down the 10s column: 20, 30, 40, 50."],
                      say="“20, 30, 40, 50.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}])),
-    _gd(intro="In this box we count the tens.", steps=["Each rod is 10.", "Count the rods in 10s: 10, 20 ... 60.", "Write 60."], point="Each rod is 1 ten, so we count in 10s: 6 rods is 60.",
+    _gd(intro="In this box we count in tens.", steps=["Each rod is 10.", "Count the rods in 10s: 10, 20 ... 60.", "Write 60."], point="Each rod is 1 ten, so we count in 10s: 6 rods is 60.",
         ell="Frame: “6 tens is 60.”", tier2="Slide a finger along each rod: “10.”", watch="Writing 6. Response: “Each rod is 10. Count in 10s.”",
         tools=[{"k": "bundles", "tens": 6, "ones": 0}],
         support=dict(concrete=["Put out 6 ten rods.", "Touch each rod and say 10, 20, 30, 40, 50, 60."], visual=["Write 10 on each rod.", "Count in 10s: 60."],

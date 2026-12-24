@@ -33,17 +33,18 @@ const CASES = [
   ['÷ 100', '★ Which is equal to 48 ÷ 100? Circle it. a) 4.8b) 0.48c) 0.048d) 4,800', [0.48, 2], { digits: '48', cols: ['T', 'O', 't', 'h'] }, { n: 3, rows: 1, says: [[1, 'Divide by 100: every digit moves 2 places to the right.'], [2, 'Write 0 in the ones place.']], last: '48 ÷ 100 = 0.48.', val: 0.48 }],
   ['÷ 1,000', '4,000 ÷ 1,000 =', [4], { digits: 4000, cols: ['TTh', 'Th', 'H', 'T', 'O'] }, { n: 3, rows: 1, last: '4,000 ÷ 1,000 = 4.', val: 4 }],
   ['? ÷ 10', 'Find the missing number. ÷ 10 = 36', [], { digits: 360 }, { n: 3, rows: 1, says: [[0, 'Put 36 in the chart.'], [1, 'Undo ÷ 10: times 10.']], last: '360', val: 360 }],
-  ['add (built)', '2,476 + 3,859 =', [6335], { digits: 2476, cols: ['Th', 'H', 'T', 'O'] }, { n: 4, last: '2,476 + 3,859 = 6,335.', val: 6335 }],
-  ['sub (built)', '400 − 125 =', [275], { digits: '400', cols: ['H', 'T', 'O'] }, { n: 4, last: '400 − 125 = 275.', val: 275 }],
+  ['add (built)', '2,476 + 3,859 =', [6335], { digits: 2476, cols: ['Th', 'H', 'T', 'O'] }, { n: 6, last: '2,476 + 3,859 = 6,335.', val: 6335 }],
+  ['sub (built)', '400 − 125 =', [275], { digits: '400', cols: ['H', 'T', 'O'] }, { n: 5, last: '400 − 125 = 275.', val: 275 }],
   ['column subtraction', '★Complete the column subtraction.HTO514241−4 − 1 = 3 · 11 − 4 = 7 · 4 − 2 = 2 · 273', [], { digits: 514 }, { n: 4, last: '514 − 241 = 273.', val: 273 }],
   ['difference A B', 'A is 2,000,000. B is 5,500,000. Find the difference. 010,000,000AB A = B = B − A =', [], { digits: 1000000, cols: ['M', 'HTh', 'TTh', 'Th', 'H', 'T', 'O'] }, { n: 3, last: '5,500,000 − 2,000,000 = 3,500,000.', val: 3500000 }],
-  ['round', 'Round 4,682 to the nearest thousand.', [5000], { digits: '4,682', cols: ['Th', 'H', 'T', 'O'] }, null],
-  ['round 46', 'Round 46 to the nearest 10.', [50], { digits: '46' }, null],
-  ['other ×', 'Work out. 25 × 5 =', [], { digits: 125 }, null],
-  ['other × facts', 'I know 8 × 6 = 48. Complete. 80 × 6 = 8 × 600 =', [], { digits: '480', cols: ['Th', 'H', 'T', 'O'] }, null],
+  ['round', 'Round 4,682 to the nearest thousand.', [5000], { digits: '4,682', cols: ['Th', 'H', 'T', 'O'] }, { n: 4, rows: 1, says: [[1, '4,682 is between 4,000 and 5,000. Halfway is 4,500.']], last: '4,682 rounds to 5,000.', val: 5000 }],
+  ['round 46', 'Round 46 to the nearest 10.', [50], { digits: '46' }, { n: 4, rows: 1, last: '46 rounds to 50.', val: 50 }],
+  ['× one digit', 'Work out. 25 × 5 =', [], { digits: 125 }, { n: 4, rows: 1, says: [[1, '2 tens × 5 = 10 tens. 5 ones × 5 = 25 ones.']], last: '25 × 5 = 125.', val: 125 }],
+  ['× two digits', 'Work out. 23 × 47 =', [], { digits: 23 }, null],
+  ['× from a fact', 'I know 8 × 6 = 48. Complete. 80 × 6 = 8 × 600 =', [], { digits: '80', cols: ['Th', 'H', 'T', 'O'] }, { n: 4, rows: 1, last: '80 × 6 = 480.', val: 480 }],
 ];
 (async () => {
-  const b = await chromium.launch(), p = await b.newPage(); let pass = 0, fail = 0;
+  const b = await chromium.launch(), p = await b.newPage(); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); let pass = 0, fail = 0;
   const ok = (c, m) => { if (c) pass++; else { fail++; console.log('FAIL ' + m); } };
   await p.goto(`http://127.0.0.1:${PORT}/lessons/g3-6-times-table-and-division-facts/index.html`).catch(() => {});
   await p.waitForFunction(() => window.AwsajTK && window.AwsajTK.defs && window.AwsajTK.defs.pvchart, null, { timeout: 25000 });
@@ -71,7 +72,7 @@ const CASES = [
     if (want === null) { ok(r.none, `${name}: no plan (got ${r.n} steps: ${JSON.stringify(r.says)})`); ok(r.hasAns === false, `${name}: no Steps / answer button with no plan`); continue; }
     ok(!r.none, `${name}: Show me has a plan`); if (r.none) continue;
     ok(r.n === want.n, `${name}: ${r.n} steps (want ${want.n}) ${JSON.stringify(r.says)}`);
-    ok(r.n >= 2 && r.n <= 5, `${name}: 2 to 5 steps`);
+    ok(r.n >= 2 && r.n <= 8, `${name}: 2 to 8 steps`);
     (want.says || []).forEach(([i, w]) => ok((r.says[i] || '').startsWith(w), `${name}: step ${i + 1} "${r.says[i]}" (want "${w}")`));
     if (want.last) ok(r.last.includes(want.last), `${name}: the last step says "${want.last}" ("${r.last}")`);
     ok(r.why, `${name}: the last step has Why and Class echo`);

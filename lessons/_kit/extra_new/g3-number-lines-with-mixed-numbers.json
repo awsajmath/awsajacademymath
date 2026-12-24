@@ -1,0 +1,578 @@
+{
+ "id": "G3_Number_lines_with_mixed_numbers",
+ "module": "g3_number_lines_with_mixed_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Hamad says the line is split into sevenths because there are 7 marks between 6 and 7. Is Hamad right?\", svg=mline(8, 6, 7, w=480, fs=26),\n             work=choices([\"Yes\", \"No\"]) + f'<p class=\"frame\">There are {BOX} intervals, so it shows {BOX}.</p>', a=\"No. 8 intervals: eighths.\",\n             notes=\"ASK: 'Count the marks or the intervals?' (Intervals.) Jump: 8. SAY: '7 marks make 8 intervals: eighths.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6, &quot;to&quot;: 7, &quot;den&quot;: 8}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6, &quot;to&quot;: 7, &quot;den&quot;: 8}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;labelParts&quot;: true}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 8, &quot;line&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad's idea.</p><h4>Teaching point</h4><p>Count intervals, not marks.</p><h4>How to do it</h4><ol><li>Count the marks between 6 and 7: 7.</li><li>Jump the intervals: 8.</li><li>8 intervals make eighths. Circle No.</li></ol><h4>Teacher words</h4><p>“7 marks make how many spaces?”</p><h4>Students say</h4><p>“I count intervals, not marks. 7 marks make 8 intervals. It shows eighths. Hamad is not right.”</p><h4>ELL access</h4><p>Students say: “I count *intervals*, / not marks. | 7 marks make [8] intervals. / It shows [eighths]. / Hamad is [not] right.” Thumbs up or down, then the stem.</p><h4>Tier 2-3 access</h4><p>Smaller: 1 mark between 6 and 7 first. Ask, how many intervals? Then 7 marks.</p><h4>Watch for</h4><p>Agreeing with Hamad. Response: “Jump the spaces.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6, &quot;to&quot;: 7, &quot;den&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a paper strip in half 3 times.</li><li>Open it.</li><li>Count the parts between the folds.</li><li>Write the fraction each part shows.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;folds&quot;: [&quot;half&quot;, &quot;half&quot;, &quot;half&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the line from 6 to 7.</li><li>Number the spaces.</li><li>Write the fraction the spaces show.</li></ol><h5>Teacher words</h5><p>“7 marks make 8 intervals: eighths.”</p><h5>More ideas</h5><p>Ask: how many spaces?</p></details>",
+   "steps": {
+    "goal": "We decide: is the line split into sevenths?",
+    "steps": [
+     "There are 7 marks between 6 and 7. Marks are not the parts.",
+     "Count the intervals, the spaces between the marks.",
+     "There is 1 more interval than marks between 6 and 7.",
+     "So circle No. There are 8 intervals. The line shows eighths."
+    ],
+    "why": "The number of equal intervals names the fraction, not the number of marks.",
+    "say": [
+     "Count intervals, not marks.",
+     "8 intervals make eighths."
+    ],
+    "answer": "No. There are 8 intervals, so the line shows eighths.",
+    "pic": {
+     "fp": "6rqf19",
+     "first": true,
+     "make": [
+      [
+       "Cut a paper strip as long as the line from 6 to 7.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          34,
+          -42,
+          480,
+          28,
+          "w"
+         ],
+         [
+          "path",
+          "M34 -42H514V-14H34Z",
+          "n"
+         ]
+        ],
+        "crop": [
+         0,
+         -50,
+         548,
+         186
+        ]
+       }
+      ],
+      [
+       "Fold the strip at each mark on the line. Open it. There are 7 folds.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          34,
+          -42,
+          480,
+          28,
+          "w"
+         ],
+         [
+          "path",
+          "M34 -42H514V-14H34ZM94 -42v28M154 -42v28M214 -42v28M274 -42v28M334 -42v28M394 -42v28M454 -42v28",
+          "n"
+         ]
+        ],
+        "crop": [
+         0,
+         -50,
+         548,
+         186
+        ]
+       }
+      ],
+      [
+       "Point to each part of the strip. Count the parts, not the folds.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          34,
+          -42,
+          480,
+          28,
+          "w"
+         ],
+         [
+          "path",
+          "M34 -42H514V-14H34ZM94 -42v28M154 -42v28M214 -42v28M274 -42v28M334 -42v28M394 -42v28M454 -42v28",
+          "n"
+         ],
+         [
+          "ring",
+          30,
+          -46,
+          68,
+          36
+         ]
+        ],
+        "crop": [
+         0,
+         -50,
+         548,
+         186
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. It goes from 6 to 7.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "There are 7 marks. Hamad counted these marks.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          94,
+          64,
+          "1",
+          "g",
+          26
+         ],
+         [
+          "t",
+          154,
+          64,
+          "2",
+          "g",
+          26
+         ],
+         [
+          "t",
+          214,
+          64,
+          "3",
+          "g",
+          26
+         ],
+         [
+          "t",
+          274,
+          64,
+          "4",
+          "g",
+          26
+         ],
+         [
+          "t",
+          334,
+          64,
+          "5",
+          "g",
+          26
+         ],
+         [
+          "t",
+          394,
+          64,
+          "6",
+          "g",
+          26
+         ],
+         [
+          "t",
+          454,
+          64,
+          "7",
+          "g",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at real sevenths. Sevenths are 7 equal parts. They have only 6 marks inside.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          34,
+          -42,
+          480,
+          28,
+          "w"
+         ],
+         [
+          "path",
+          "M34 -42H514V-14H34ZM102.6 -42v28M171.1 -42v28M239.7 -42v28M308.3 -42v28M376.9 -42v28M445.4 -42v28",
+          "n"
+         ]
+        ],
+        "crop": [
+         0,
+         -50,
+         548,
+         186
+        ]
+       }
+      ],
+      [
+       "We count intervals, the spaces between marks. Here is the first interval. Count them all.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M34 26Q64 -10 94 26",
+          "r"
+         ],
+         [
+          "t",
+          64,
+          -12,
+          "1",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -50,
+         548,
+         186
+        ]
+       }
+      ],
+      [
+       "So write how many intervals and what they show. Then circle Yes or No.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         94,
+         64,
+         "1",
+         "g",
+         26
+        ],
+        [
+         "t",
+         154,
+         64,
+         "2",
+         "g",
+         26
+        ],
+        [
+         "t",
+         214,
+         64,
+         "3",
+         "g",
+         26
+        ],
+        [
+         "t",
+         274,
+         64,
+         "4",
+         "g",
+         26
+        ],
+        [
+         "t",
+         334,
+         64,
+         "5",
+         "g",
+         26
+        ],
+        [
+         "t",
+         394,
+         64,
+         "6",
+         "g",
+         26
+        ],
+        [
+         "t",
+         454,
+         64,
+         "7",
+         "g",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M34 26Q64 -10 94 26",
+         "r"
+        ],
+        [
+         "t",
+         64,
+         -12,
+         "1",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -50,
+        548,
+        186
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M34 26Q64 -10 94 26",
+         "r"
+        ],
+        [
+         "t",
+         64,
+         -12,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M94 26Q124 -10 154 26",
+         "r"
+        ],
+        [
+         "t",
+         124,
+         -12,
+         "2",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M154 26Q184 -10 214 26",
+         "r"
+        ],
+        [
+         "t",
+         184,
+         -12,
+         "3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M214 26Q244 -10 274 26",
+         "r"
+        ],
+        [
+         "t",
+         244,
+         -12,
+         "4",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M274 26Q304 -10 334 26",
+         "r"
+        ],
+        [
+         "t",
+         304,
+         -12,
+         "5",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M334 26Q364 -10 394 26",
+         "r"
+        ],
+        [
+         "t",
+         364,
+         -12,
+         "6",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M394 26Q424 -10 454 26",
+         "r"
+        ],
+        [
+         "t",
+         424,
+         -12,
+         "7",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M454 26Q484 -10 514 26",
+         "r"
+        ],
+        [
+         "t",
+         484,
+         -12,
+         "8",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -50,
+        548,
+        186
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M34 26Q64 -10 94 26",
+         "r"
+        ],
+        [
+         "t",
+         64,
+         -12,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M94 26Q124 -10 154 26",
+         "r"
+        ],
+        [
+         "t",
+         124,
+         -12,
+         "2",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M154 26Q184 -10 214 26",
+         "r"
+        ],
+        [
+         "t",
+         184,
+         -12,
+         "3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M214 26Q244 -10 274 26",
+         "r"
+        ],
+        [
+         "t",
+         244,
+         -12,
+         "4",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M274 26Q304 -10 334 26",
+         "r"
+        ],
+        [
+         "t",
+         304,
+         -12,
+         "5",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M334 26Q364 -10 394 26",
+         "r"
+        ],
+        [
+         "t",
+         364,
+         -12,
+         "6",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M394 26Q424 -10 454 26",
+         "r"
+        ],
+        [
+         "t",
+         424,
+         -12,
+         "7",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M454 26Q484 -10 514 26",
+         "r"
+        ],
+        [
+         "t",
+         484,
+         -12,
+         "8",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -50,
+        548,
+        186
+       ]
+      }
+     ]
+    },
+    "ask": "Hamad says the line is split into sevenths because there are 7 marks between 6 and 7. Is Hamad right? {Yes|*No} // There are [8] intervals, so it shows [eighths]."
+   },
+   "g3": {
+    "say": "In this problem we check Hamad's idea.",
+    "ask": "Is Hamad right?",
+    "right": "No. 8 intervals: eighths.",
+    "mistake": "Agrees with Hamad."
+   },
+   "materials": "1 paper strip"
+  }
+ ]
+}

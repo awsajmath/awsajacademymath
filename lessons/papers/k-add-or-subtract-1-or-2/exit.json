@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Write the answer.",
    "kind": "text",
-   "answer_line": "2 + 1 = ___\n4 − 2 = ___\n3 − 3 = ___\n3 + 2 = ___",
+   "answer_line": "2 + 1 = ___\n4 − 2 = ___\n3 − 1 = ___\n3 + 2 = ___",
    "read_aloud": "Say: \"Write the answer.\"",
    "ccss": "K.OA.A.5",
    "source_lesson": {
@@ -31,9 +31,9 @@
     "url": "lessons/k-add-or-subtract-1-or-2/",
     "problem": "Exit 1"
    },
-   "answer": "2 + 1 = 3 · 4 − 2 = 2 · 3 − 3 = 0 · 3 + 2 = 5",
-   "answer_full": "2 + 1 = 3 · 4 − 2 = 2 · 3 − 3 = 0 · 3 + 2 = 5",
-   "work": "<p class=\"frame\">2 + 1 = <span class=\"box\"></span></p><p class=\"frame\">4 − 2 = <span class=\"box\"></span></p><p class=\"frame\">3 − 3 = <span class=\"box\"></span></p><p class=\"frame\">3 + 2 = <span class=\"box\"></span></p>",
+   "answer": "2 + 1 = 3 · 4 − 2 = 2 · 3 − 1 = 2 · 3 + 2 = 5",
+   "answer_full": "2 + 1 = 3 · 4 − 2 = 2 · 3 − 1 = 2 · 3 + 2 = 5",
+   "work": "<p class=\"frame\">2 + 1 = <span class=\"box\"></span></p><p class=\"frame\">4 − 2 = <span class=\"box\"></span></p><p class=\"frame\">3 − 1 = <span class=\"box\"></span></p><p class=\"frame\">3 + 2 = <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem we write quick facts with no pictures.",
     "ell": "Read the facts aloud once.",

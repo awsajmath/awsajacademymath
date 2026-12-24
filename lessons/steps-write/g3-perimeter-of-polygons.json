@@ -16,16 +16,16 @@
  "pre-0": {
   "goal": "We find: 6 + 7 + 4 = ?",
   "steps": [
-   "Find 2 numbers that make 10: 6 and 4.",
-   "6 + 4 = 10.",
-   "10 + 7 = 17.",
-   "So 6 + 7 + 4 = 17."
+   "6 and 4 make 10. Add them first.",
+   "Start on 6 on the number track. Jump 4 to 10.",
+   "Then jump 7 more from 10.",
+   "So 10 + 7 = 17. 6 + 7 + 4 = 17."
   ],
-  "why": "We added in an easy order. 6 and 4 make 10, and 10 and 7 make 17.",
+  "why": "We can add in any order. We make 10 first. Then we add 7 to 10.",
   "say": [
    "6 and 4 make 10.",
-   "10 + 7 = 17.",
-   "6 + 7 + 4 = 17."
+   "Then add 7.",
+   "10 + 7 = 17."
   ],
   "answer": "6 + 7 + 4 = 17."
  },
@@ -152,7 +152,8 @@
    "The perimeter is 22 cm."
   ],
   "answer": "The perimeter is 22 cm.",
-  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["path", "M134.6,12.0 L200.6,175.2 L68.6,175.2", "r"], ["dot", 134.6, 12, "r"], ["t", 134.6, 150, "8 + 6 = 14", "b", 16]]}, {"k": "own", "marks": [["path", "M134.6,12.0 L200.6,175.2 L68.6,175.2 L134.6,12.0", "r"], ["dot", 134.6, 12, "r"], ["t", 134.6, 150, "14 + 8 = 22", "b", 16]]}]
  },
  "exit-1": {
   "goal": "We find: the width of the rectangle.",
@@ -168,7 +169,8 @@
    "The width is 5 cm."
   ],
   "answer": "The width is 5 cm.",
-  "note": "The answer key is empty. The answer (5 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (5 cm) is worked out from the card's numbers.",
+  "keep": [-1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the regular pentagon.",
@@ -270,5 +272,166 @@
    "40 − 37 = 3."
   ],
   "answer": "40 − 37 = 3."
+ },
+ "pre-2": {
+  "goal": "We decide: what perimeter means.",
+  "steps": [
+   "Trace the edge of a shape, all the way around.",
+   "The length of that edge is the perimeter.",
+   "So circle the distance around."
+  ],
+  "why": "Perimeter is the length of the edge. Area is the space inside.",
+  "say": [
+   "Trace the edge.",
+   "Perimeter is the distance around."
+  ],
+  "answer": "Perimeter is the distance around.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[6, "6", "y"], [4, "4", "y"], [6, "6", "y"], [4, "4", "y"]]]], {"top": "perimeter"}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 8, 6, {"p": [[[[1, 1], [7, 1], [7, 5], [1, 5]], "m"]], "a": [[1, 1, 7, 1], [7, 1, 7, 5], [7, 5, 1, 5], [1, 5, 1, 1]]}], ["opt", [["the distance around", "now"]], {"z": 30}]], ["col", ["grid", 8, 6, {"f": [[1, 1, "b"], [1, 2, "b"], [1, 3, "b"], [1, 4, "b"], [2, 1, "b"], [2, 2, "b"], [2, 3, "b"], [2, 4, "b"], [3, 1, "b"], [3, 2, "b"], [3, 3, "b"], [3, 4, "b"], [4, 1, "b"], [4, 2, "b"], [4, 3, "b"], [4, 4, "b"], [5, 1, "b"], [5, 2, "b"], [5, 3, "b"], [5, 4, "b"], [6, 1, "b"], [6, 2, "b"], [6, 3, "b"], [6, 4, "b"]]}], ["opt", [["the space inside", "dim"]], {"z": 30}]], {"gap": 50}]]}]
+ },
+ "warm-2": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put the corner of the checker on the corner of the angle.",
+   "Turn the checker until 1 side is on a line.",
+   "The other side of the checker is on the other line.",
+   "So the checker fits. Yes, this is a right angle."
+  ],
+  "why": "A right angle stays a right angle when we turn it.",
+  "say": [
+   "Put the checker on the corner.",
+   "Both sides fit.",
+   "It is a right angle."
+  ],
+  "answer": "Yes. The right angle checker fits.",
+  "pic": {
+   "fp": "jzef7",
+   "see": [
+    ["Look at the angle. Put your finger on its corner.", {"k": "own", "marks": [["ring", 53, 125, 24, 24]]}],
+    ["Fold a paper 2 times to make a right angle checker. Find its square corner.", [{"k": "own", "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0], "t": "right angle checker"}]}]],
+    ["Put the corner of the checker on the corner of the angle.", {"k": "own", "marks": [["path", "M65.0,136.8 L123.0,136.8 L123.0,78.8 L65.0,78.8 Z", "p"]]}],
+    ["Turn the checker until 1 side is on a line. Look at the other line.", {"k": "own", "marks": [["path", "M65.0,136.8 L119.5,116.9 L99.7,62.4 L45.2,82.3 Z", "p"]]}],
+    ["So write Yes or No. Is this a right angle?", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M65.0,136.8 L123.0,136.8 L123.0,78.8 L65.0,78.8 Z", "p"]]},
+    {"k": "own", "marks": [["path", "M65.0,136.8 L119.5,116.9 L99.7,62.4 L45.2,82.3 Z", "p"]]},
+    {"k": "own", "marks": [["path", "M65.0,136.8 L119.5,116.9 L99.7,62.4 L45.2,82.3 Z", "p"]]},
+    [{"k": "own", "marks": [["path", "M65.0,136.8 L119.5,116.9 L99.7,62.4 L45.2,82.3 Z", "p"]]}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the regular polygon.",
+  "steps": [
+   "A regular polygon has equal sides and equal angles.",
+   "C has 2 short sides and 2 long sides. It is not regular.",
+   "A has 4 equal sides, but its angles are not equal. It is not regular.",
+   "So the regular polygon is B. It has 4 equal sides and 4 equal angles."
+  ],
+  "why": "Equal sides are not enough. The angles must be equal too.",
+  "say": [
+   "Check the sides.",
+   "Check the angles.",
+   "B is regular."
+  ],
+  "answer": "B, the square, is the regular polygon.",
+  "pic": {
+   "fp": "1e39z1f",
+   "make": [
+    ["Cut out the 3 shapes: A, B and C.", {"k": "shape", "shapes": [{"p": [[0, 3.46], [4, 3.46], [6, 0], [2, 0]], "t": "A"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "B"}, {"p": [[0, 2.8], [1.74, 4.2], [3.48, 2.8], [1.74, -0.35]], "t": "C"}]}],
+    ["Cut a paper strip as long as a top side of C. Put it on a bottom side. Are the sides equal?", {"k": "own", "crop": [134, 212, 190, 206], "marks": [["path", "M224.4,229.9 L292.4,284.3 L300.5,274.1 L232.5,219.7 Z", "p"], ["path", "M293.1,288.1 L250.8,364.2 L262.2,370.5 L304.5,294.4 Z", "p"]]}],
+    ["Take A. Put a paper square corner on 2 of its angles. Does it fit?", {"k": "own", "marks": [["path", "M12.0,12.0 L64.0,12.0 L64.0,64.0 L12.0,64.0 Z", "p"], ["path", "M168.4,12.0 L116.4,12.0 L116.4,64.0 L168.4,64.0 Z", "p"]], "crop": [-6, -6, 264, 176]}],
+    ["Do the same with B. Test all 4 angles.", {"k": "own", "marks": [["path", "M311.0,25.0 L363.0,25.0 L363.0,77.0 L311.0,77.0 Z", "p"], ["path", "M433.4,25.0 L381.4,25.0 L381.4,77.0 L433.4,77.0 Z", "p"]], "crop": [293, 0, 158, 172]}]
+   ],
+   "see": [
+    ["Look at the 3 shapes. A regular polygon has equal sides and equal angles.", {"k": "own"}],
+    ["Check the sides first. The same marks mean the same length. Which shapes have 4 equal sides?", {"k": "own", "marks": [["ring", 77.2, -1.0, 26, 26], ["ring", 194.5, 66.7, 26, 26], ["ring", 155.4, 134.4, 26, 26], ["ring", 38.1, 66.7, 26, 26], ["ring", 359.2, 12.0, 26, 26], ["ring", 420.4, 73.2, 26, 26], ["ring", 359.2, 134.4, 26, 26], ["ring", 298.0, 73.2, 26, 26], ["ring", 243.5, 246.39999999999998, 26, 26], ["ring", 243.5, 334.8, 26, 26], ["ring", 175.5, 334.8, 26, 26], ["ring", 175.5, 246.39999999999998, 26, 26]], "crop": [-8, -8, 463, 494]}],
+    ["A and B have 4 equal sides. C has 2 short and 2 long sides.", {"k": "own", "marks": [["x", 150, 228, 144, 186]]}],
+    ["Now check the angles of A. Compare a purple angle and a green angle. Are they equal?", {"k": "own", "marks": [["path", "M12.0,12.0 L31.0,44.9 A38,38 0 0 0 50.0,12.0 Z", "p"], ["path", "M168.4,12.0 L130.4,12.0 A38,38 0 0 0 187.4,44.9 Z", "g"], ["path", "M246.6,147.4 L227.6,114.5 A38,38 0 0 0 208.6,147.4 Z", "p"], ["path", "M90.2,147.4 L128.2,147.4 A38,38 0 0 0 71.2,114.5 Z", "g"]], "crop": [-6, -6, 264, 176]}],
+    ["The purple angles are smaller than the green angles. Now check the angles of B.", {"k": "own", "marks": [["path", "M311.0,25.0 L311.0,59.0 A34,34 0 0 0 345.0,25.0 Z", "g"], ["path", "M433.4,25.0 L399.4,25.0 A34,34 0 0 0 433.4,59.0 Z", "g"], ["path", "M433.4,147.4 L433.4,113.4 A34,34 0 0 0 399.4,147.4 Z", "g"], ["path", "M311.0,147.4 L345.0,147.4 A34,34 0 0 0 311.0,113.4 Z", "g"]], "crop": [293, 0, 158, 172]}],
+    ["So circle the shape with equal sides and equal angles.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the irregular polygon.",
+  "steps": [
+   "All the sides are equal in A, in B and in C.",
+   "A has 3 equal angles. C has 4 equal angles.",
+   "2 angles of B are smaller than the other 2.",
+   "So the irregular polygon is B. Its angles are not all equal."
+  ],
+  "why": "A regular polygon needs equal sides and equal angles. If one is missing, it is irregular.",
+  "say": [
+   "All the sides are equal.",
+   "The angles of B are not equal.",
+   "B is irregular."
+  ],
+  "answer": "B is irregular. Its angles are not all equal.",
+  "pic": {
+   "fp": "u418rv",
+   "make": [
+    ["Cut out A, B and C. Cut a paper strip for 1 side of each shape. Does it fit the other sides?", {"k": "own", "marks": [["path", "M168.4,150.4 L12.0,150.4 L12.0,163.4 L168.4,163.4 Z", "p"], ["path", "M466.6,150.4 L310.2,150.4 L310.2,163.4 L466.6,163.4 Z", "p"], ["path", "M300.9,357.6 L178.5,357.6 L178.5,370.6 L300.9,370.6 Z", "p"]]}],
+    ["All the sides are equal. Trace A on paper. Turn A so a new side is at the bottom. Does it fit?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 3.46]], "t": "A", "trace": [0]}, {"p": [[0, 0], [4, 0], [2, 3.46]], "t": "A turned", "trace": [1]}]}],
+    ["Trace B. Turn B so the next side is on top. Purple is B turned. Does it fit?", {"k": "own", "marks": [["fill", 140, -6, 40, 170, "w"], ["path", "M232.0,12.0 L388.4,12.0 L310.2,147.4 L153.8,147.4 Z", "p"]], "crop": [144, -6, 334, 166]}],
+    ["Trace C. Turn C so the next side is on top. Does it fit?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "C", "trace": [2]}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "C turned", "trace": [3]}]}]
+   ],
+   "see": [
+    ["Look at the 3 shapes. Irregular means the sides or the angles are not all equal.", {"k": "own"}],
+    ["Look at the marks on the sides. In each shape, are all the sides equal?", {"k": "own", "marks": [["ring", 116.30000000000001, 66.7, 26, 26], ["ring", 77.2, 134.4, 26, 26], ["ring", 38.1, 66.7, 26, 26], ["ring", 297.2, -1.0, 26, 26], ["ring", 414.5, 66.7, 26, 26], ["ring", 375.4, 134.4, 26, 26], ["ring", 258.1, 66.7, 26, 26], ["ring", 226.7, 219.2, 26, 26], ["ring", 287.9, 280.4, 26, 26], ["ring", 226.7, 341.6, 26, 26], ["ring", 165.5, 280.4, 26, 26]], "crop": [-8, -8, 495, 440]}],
+    ["In each shape, all the sides are equal. Now check the angles of A.", {"k": "own", "marks": [["path", "M90.2,12.0 L72.2,43.2 A36,36 0 0 0 108.2,43.2 Z", "g"], ["path", "M168.4,147.4 L150.4,116.2 A36,36 0 0 0 132.4,147.4 Z", "g"], ["path", "M12.0,147.4 L48.0,147.4 A36,36 0 0 0 30.0,116.2 Z", "g"]], "crop": [-6, -6, 192, 172]}],
+    ["Check the angles of B. Compare a purple angle and a green angle. Are they equal?", {"k": "own", "marks": [["path", "M232.0,12.0 L251.0,44.9 A38,38 0 0 0 270.0,12.0 Z", "p"], ["path", "M388.4,12.0 L350.4,12.0 A38,38 0 0 0 407.4,44.9 Z", "g"], ["path", "M466.6,147.4 L447.6,114.5 A38,38 0 0 0 428.6,147.4 Z", "p"], ["path", "M310.2,147.4 L348.2,147.4 A38,38 0 0 0 291.2,114.5 Z", "g"]], "crop": [214, -6, 264, 172]}],
+    ["Check the angles of C. Each one has a square corner mark.", {"k": "own", "marks": [["path", "M178.5,232.2 L178.5,266.2 A34,34 0 0 0 212.5,232.2 Z", "g"], ["path", "M300.9,232.2 L266.9,232.2 A34,34 0 0 0 300.9,266.2 Z", "g"], ["path", "M300.9,354.6 L300.9,320.6 A34,34 0 0 0 266.9,354.6 Z", "g"], ["path", "M178.5,354.6 L212.5,354.6 A34,34 0 0 0 178.5,320.6 Z", "g"]], "crop": [160, 214, 160, 150]}],
+    ["So circle the shape whose angles are not all equal.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is Laith's shape regular?",
+  "steps": [
+   "The marks show that all 4 sides are equal.",
+   "A regular shape needs equal angles too.",
+   "2 angles are small and 2 angles are big.",
+   "So the shape is not regular: circle False. The sides are equal, but the angles are not equal."
+  ],
+  "why": "Regular means equal sides and equal angles. We must check both.",
+  "say": [
+   "The sides are equal.",
+   "The angles are not equal.",
+   "The shape is not regular."
+  ],
+  "answer": "False. The sides are equal, but the angles are not equal.",
+  "pic": {
+   "fp": "tn75ub",
+   "make": [
+    ["Cut out a square and Laith's shape. Make every side 5 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"]}, {"p": [[0, 4.33], [5, 4.33], [7.5, 0], [2.5, 0]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"]}]}],
+    ["Put a corner of the square on a corner of Laith's shape. Does it fit?", {"k": "own", "marks": [["path", "M12.0,52.5 L72.0,52.5 L72.0,112.5 L12.0,112.5 Z", "p"]]}],
+    ["Now try the next corner. Does the square corner fit here?", {"k": "own", "marks": [["path", "M168.4,52.5 L108.4,52.5 L108.4,112.5 L168.4,112.5 Z", "p"]]}]
+   ],
+   "see": [
+    ["Read Laith's words. A regular shape has equal sides and equal angles.", {"k": "own"}],
+    ["Check the sides. Look at the marks. Are all 4 sides equal?", {"k": "own", "marks": [["ring", 80, 44, 20, 17], ["ring", 194.5, 107.2, 26, 26], ["ring", 155.4, 174.9, 26, 26], ["ring", 38.1, 107.2, 26, 26]], "crop": [-6, -2, 270, 212]}],
+    ["The marks are the same. All 4 sides are 5 cm. Now check the angles.", {"k": "own", "marks": [["t", 105, 170, "5 cm", "r"], ["t", 80, 120, "5 cm", "r"], ["t", 178, 120, "5 cm", "r"]]}],
+    ["Compare a purple angle and a green angle. Are they the same size?", {"k": "own", "marks": [["path", "M12.0,52.5 L30.0,83.7 A36,36 0 0 0 48.0,52.5 Z", "p"], ["path", "M168.4,52.5 L132.4,52.5 A36,36 0 0 0 186.4,83.7 Z", "g"], ["path", "M246.6,187.9 L228.6,156.7 A36,36 0 0 0 210.6,187.9 Z", "p"], ["path", "M90.2,187.9 L126.2,187.9 A36,36 0 0 0 72.2,156.7 Z", "g"]]}],
+    ["So circle True or False. Then write why.", [{"k": "own", "marks": [["path", "M12.0,52.5 L30.0,83.7 A36,36 0 0 0 48.0,52.5 Z", "p"], ["path", "M168.4,52.5 L132.4,52.5 A36,36 0 0 0 186.4,83.7 Z", "g"], ["path", "M246.6,187.9 L228.6,156.7 A36,36 0 0 0 210.6,187.9 Z", "p"], ["path", "M90.2,187.9 L126.2,187.9 A36,36 0 0 0 72.2,156.7 Z", "g"]], "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"]], ["t", "because ____________", 28]]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Sides with the same mark are equal. There are two 12 cm sides and two 4 cm sides.",
+   "The last side is 7 cm.",
+   "Add the equal sides: 12 + 12 = 24 and 4 + 4 = 8.",
+   "24 + 8 = 32. 32 + 7 = 39.",
+   "So the perimeter is 39 cm."
+  ],
+  "why": "The perimeter is all the way around, so we add all 5 sides.",
+  "say": [
+   "Find the equal sides.",
+   "Add all 5 sides.",
+   "The perimeter is 39 cm."
+  ],
+  "answer": "The perimeter is 39 cm."
  }
 }

@@ -1,7 +1,7 @@
 """Kindergarten · Make arrays.
 Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 6 teaching slides, worksheet, TA pre-teach,
 answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: counter arrays with
-the rows or the columns looped, object arrays (apples, sweets, stars), and empty boxes to draw an array in."""
+the rows or the columns looped, object arrays (apples, candies, stars), and empty boxes to draw an array in."""
 import svg
 from lessons import SBOX, BOX, choices, _gd
 from defs.k_number_bonds_to_10 import wshapes
@@ -186,9 +186,9 @@ def ar(r, c, by="rows", what="counters"):     # read an r x c array by rows or b
 
 
 for p, s in zip(L["prereq"], [
-    _S(["Make towers of 2 cubes: 2, 4, 6.", "Add 1 more tower of 2. Count: 8."], ["Number track 1 to 10: hop 2 boxes at a time from 0: 2, 4, 6, 8."],
+    _S(["Make towers of 2 cubes: 2, 4, 6.", "Add 1 more tower of 2. Count: 8."], ["Number track 1 to 10: jump 2 boxes at a time from 0: 2, 4, 6, 8."],
        "“Counting in 2s is 2 more each time: 6 and 2 more is 8.”", [{"k": "numbertrack", "from": 0, "to": 10, "hide": [8]}]),
-    _S(["Show 1 hand: 5. 2 hands: 10. 3 hands: 15.", "One more hand: 20."], ["Hundred square: hop in 5s, 5, 10, 15, 20."],
+    _S(["Show 1 hand: 5. 2 hands: 10. 3 hands: 15.", "One more hand: 20."], ["Hundred square: jump in 5s, 5, 10, 15, 20."],
        "“Counting in 5s is 5 more each time: 15 and 5 more is 20.”", [{"k": "hundred", "end": 100, "multiples": 5, "window": [1, 30]}, {"k": "fingers", "n": 5}]),
     ar(2, 3),
 ]): p["guide"] += _gd(support=s)

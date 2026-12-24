@@ -155,7 +155,7 @@ finish(L, {
              ell="Partners: A asks “Enough?”, B says the stem.", tier2="Counters on a printed chart.",
              watch="Forgetting the tens is now 5. Response: “You took 1 ten. Use the new digit.”", tools=[PV("461"), COLT("461", "278")]),
         dict(intro="In this problem we find the subtraction with 2 exchanges.", point="Check each column: is the top digit smaller? Count those columns.",
-             steps=["a) 5 − 4, 3 − 2, 4 − 1: 0 exchanges.", "b) 5 − 6 and 3 − 3 after the exchange: 2 exchanges.", "c) only 5 − 6: 1 exchange.", "Circle b."],
+             steps=["a) 5 − 4, 3 − 2, 4 − 1: 0 exchanges.", "b) 5 − 6, then 2 − 3 after the exchange: 2 exchanges.", "c) only 5 − 6: 1 exchange.", "Circle b."],
              ell="Read each subtraction aloud. Frame: “This needs ___ exchanges.”", tier2="Write each one in a column grid first.",
              watch="Counting only the ones. Response: “After the exchange, the tens has 2. Is 2 enough to take 3?”", tools=[COLT("435", "136")]),
         dict(intro="In this problem we check Tamim's answer.", point="Tamim took the smaller digit from the bigger one in each column. The top number is the whole.",
@@ -295,9 +295,9 @@ L["warm4_guides"] = [
         ell="Frame: “58 + 36 = ___.”", tier2="Base 10 blocks.", watch="Writing 814 (no exchange). Response: “14 ones: exchange 10 ones.”", tools=[{"k": "column", "op": "+", "a": 58, "b": 36}],
         support=dict(concrete=["Make 58 and 36 with base 10 blocks.", "Exchange 10 ones for 1 ten.", "Count: 9 tens, 4 ones."], visual=["Draw a number line.", "Jump 30 from 58 to 88, then 6 to 94."], say="“10 ones make 1 ten.”",
                      ideas="Round to check: 60 + 40 = 100, close.", tools=[{"k": "numberline", "from": 50, "to": 100, "step": 1, "labels": [50, 58, 88, 94, 100], "jumps": [[58, 88, "+30"], [88, 94, "+6"]]}])),
-    _gd(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "5 + 5 + 5 + 5 = 20.", "Write 20 cm."], point="Perimeter is the distance all the way round, so we add the 4 sides.",
-        ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square and label each side.", watch="Writing 25 (area). Response: “Perimeter goes round the edge.”", tools=[{"k": "grid", "cols": 7, "rows": 7}],
-        support=dict(concrete=["Make a square with 4 straws of 5 cm.", "Lay them in a line: 20 cm."], visual=["Draw the square.", "Write 5 on each side.", "Count on in 5s round it."], say="“Walk round the edge: 5, 10, 15, 20.”", ideas="Use 4 × 5 = 20.", tools=[{"k": "grid", "cols": 7, "rows": 7}])),
+    _gd(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "5 + 5 + 5 + 5 = 20.", "Write 20 cm."], point="Perimeter is the distance all the way around, so we add the 4 sides.",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square and label each side.", watch="Writing 25 (area). Response: “Perimeter goes around the edge.”", tools=[{"k": "grid", "cols": 7, "rows": 7}],
+        support=dict(concrete=["Make a square with 4 straws of 5 cm.", "Lay them in a line: 20 cm."], visual=["Draw the square.", "Write 5 on each side.", "Count on in 5s around it."], say="“Walk around the edge: 5, 10, 15, 20.”", ideas="Use 4 × 5 = 20.", tools=[{"k": "grid", "cols": 7, "rows": 7}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 

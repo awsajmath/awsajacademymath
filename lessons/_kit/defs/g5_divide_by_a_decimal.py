@@ -113,8 +113,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.B.7"
+# ---------- Our custom guide (Guide D format), keyed to problem types ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.B.7"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Dividing by a decimal asks “how many groups of the divisor fit?”; model it with tenths strips and hundredths grids, then make the divisor a whole number by multiplying both numbers by 10. “There are ___ groups of ___ in ___.”</p>

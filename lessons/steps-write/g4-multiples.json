@@ -4,7 +4,7 @@
   "steps": [
    "Start at 8:10.",
    "Count on in 5s to 8:45: 15, 20, 25, 30, 35, 40, 45.",
-   "That is 7 jumps of 5: 35 minutes.",
+   "Count the jumps: 7 jumps of 5.",
    "So from 8:10 to 8:45 is 35 minutes."
   ],
   "why": "From 8:10 to 8:45 the long hand moves 35 minutes.",
@@ -13,7 +13,8 @@
    "Count on in 5s.",
    "It is 35 minutes."
   ],
-  "answer": "From 8:10 to 8:45 is 35 minutes."
+  "answer": "From 8:10 to 8:45 is 35 minutes.",
+  "keep": [{"k": "gk", "p": [["nl", 490, 525, 5, {"j": [], "m": {"490": "r", "525": "k"}, "n": {"490": "8:10", "495": "15", "500": "20", "505": "25", "510": "30", "515": "35", "520": "40", "525": "8:45"}}]]}, {"k": "gk", "p": [["nl", 490, 525, 5, {"j": [[490, 495, "", 1], [495, 500, "", 1], [500, 505, "", 1], [505, 510, "", 1], [510, 515, "", 1], [515, 520, "", 1], [520, 525, "", 1]], "m": {"490": "r", "525": "k"}, "n": {"490": "8:10", "495": "15", "500": "20", "505": "25", "510": "30", "515": "35", "520": "40", "525": "8:45"}}]]}, {"k": "gk", "p": [["nl", 490, 525, 5, {"j": [[490, 495, "1", 1], [495, 500, "2", 1], [500, 505, "3", 1], [505, 510, "4", 1], [510, 515, "5", 1], [515, 520, "6", 1], [520, 525, "7", 1]], "m": {"490": "r", "525": "k"}, "n": {"490": "8:10", "495": "15", "500": "20", "505": "25", "510": "30", "515": "35", "520": "40", "525": "8:45"}}]]}, {"k": "gk", "p": [["nl", 490, 525, 35, {"j": [[490, 525, "35 min", 1]], "m": {"490": "r", "525": "k"}, "n": {"490": "8:10", "525": "8:45"}}]]}]
  },
  "ido-0": {
   "goal": "We find: the first 3 multiples of 3, and why 6 is a multiple of 3.",
@@ -46,40 +47,95 @@
    "is in the 7 times table.",
    "35, 70 and 84."
   ],
-  "answer": "35, 70 and 84 are in the 7 times table."
+  "answer": "35, 70 and 84 are in the 7 times table.",
+  "pic": {
+   "fp": "t1hx59",
+   "make": [
+    ["Make rows of 7 cubes. 5 full rows is 35.", {"k": "arr", "r": 5, "c": 7, "as": "cube"}],
+    ["Take 5 cubes. Can you fill a row of 7?", {"k": "arr", "r": 1, "c": 7, "on": 5, "as": "cube"}],
+    ["Take 15 cubes. Fill rows of 7. Is the last row full?", {"k": "arr", "r": 3, "c": 7, "on": 15, "as": "cube"}],
+    ["Try the other numbers. Are all the rows full, or are cubes left over?", {"k": "cards", "items": ["70", "84", "43", "79"]}]
+   ],
+   "see": [
+    ["Count in 7s on the number chart. Color 7, 14, 21, 28, 35.", {"k": "sq100", "nums": true, "upto": 90, "shade": [7, 14, 21, 28, 35]}],
+    ["Count on in 7s. Color every number you land on.", {"k": "sq100", "nums": true, "upto": 90, "shade": [7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84]}],
+    ["Find each number from the question. Look: is its square colored?", {"k": "sq100", "nums": true, "upto": 90, "shade": [7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84], "ring": [35, 84, 5, 70, 15, 43, 79]}],
+    ["So circle every multiple of 7.", {"k": "cards", "items": ["35", "84", "5", "70", "15", "43", "79"], "w": 7}]
+   ]
+  }
  },
  "wedo-0": {
-  "goal": "We find: the numbers the rows show, and what they are multiples of.",
+  "goal": "We find: the 4 numbers, and what they are multiples of.",
   "steps": [
-   "Count the counters in 1 row: 5.",
-   "Each row is 1 more group of 5.",
-   "Skip count down the rows: 5, 10, 15, 20.",
-   "So the numbers are 5, 10, 15, 20. They are all multiples of 5."
+   "The first picture has 1 row of 5.",
+   "Each picture has 1 more row of 5.",
+   "Add 1 more 5: 5 + 5 = 10.",
+   "So count on in 5s: 5, 10, 15, 20. They are all multiples of 5."
   ],
   "why": "5, 10, 15 and 20 are 5 × 1, 5 × 2, 5 × 3 and 5 × 4.",
   "say": [
-   "Each row is 1 more 5.",
+   "Each picture has 5 more.",
    "5, 10, 15, 20.",
    "These are multiples of 5."
   ],
-  "answer": "The numbers are 5, 10, 15 and 20. They are all multiples of 5."
+  "answer": "The numbers are 5, 10, 15 and 20. They are all multiples of 5.",
+  "pic": {
+   "fp": "1fqbvlj",
+   "make": [
+    ["Put down 1 row of 5 counters.", {"k": "arr", "r": 1, "c": 5, "as": "dot"}],
+    ["Put 1 more row of 5 under it. 5 + 5 = ?", [{"k": "arr", "r": 2, "c": 5, "as": "dot"}, {"k": "eq", "rows": ["5 + 5 = ?"]}]],
+    ["5 + 5 = 10. Now there are 10 counters.", [{"k": "arr", "r": 2, "c": 5, "as": "dot"}, {"k": "eq", "rows": ["5 + 5 = 10"]}]],
+    ["Put down 1 more row each time. Count on in 5s. Stop at 4 rows.", [{"k": "arr", "r": 4, "c": 5, "as": "dot", "on": 10}, {"k": "eq", "rows": ["5, 10, ?, ?"]}]]
+   ],
+   "see": [
+    ["Look at the 4 pictures. Each row of 5 is full.", {"k": "own", "marks": [], "crop": [0, 0, 460, 346]}],
+    ["Count the counters in the first picture.", {"k": "own", "marks": [["ring", -2, -2, 188, 80], ["t", 420, 38, "?", "b", 30]], "crop": [-6, -6, 466, 356]}],
+    ["There are 5. The next picture has 1 more row of 5. 5 + 5 = ?", {"k": "own", "marks": [["ring", -2, 88, 188, 80], ["t", 420, 38, "5", "b", 30], ["t", 420, 128, "?", "b", 30]], "crop": [-6, -6, 466, 356]}],
+    ["5 + 5 = 10. Each picture has 1 more row of 5.", {"k": "own", "marks": [["t", 420, 38, "5", "b", 30], ["t", 420, 128, "10", "b", 30]], "crop": [-6, -6, 466, 356]}],
+    ["So count on in 5s. Write the 4 numbers. Finish the sentence.", [{"k": "own", "marks": [["t", 420, 38, "5", "b", 30], ["t", 420, 128, "10", "b", 30], ["t", 420, 218, "?", "b", 30], ["t", 420, 308, "?", "b", 30]], "crop": [-6, -6, 466, 356]}, {"k": "eq", "rows": ["multiples of ?"]}]]
+   ]
+  },
+  "fill": ["15", "20", "5"]
  },
  "wedo-1": {
   "goal": "We find: the missing numbers in the track of 9s.",
   "steps": [
    "Find the step: 9 − 0 = 9.",
-   "Add 9 each time: 18, 27, 36.",
-   "Check: 36 + 9 = 45. 45 is in its box.",
-   "Keep adding 9: 54, 63, 72. Then 81, 90.",
+   "Add 9 each time: 9 + 9 = 18.",
+   "Go on: 18 + 9 = 27.",
+   "Keep adding 9. Check: you land on 45 and on 81.",
    "So the track is 0, 9, 18, 27, 36, 45, 54, 63, 72, 81, 90."
   ],
-  "why": "Each box is 9 more than the one before. 45 and 81 land in their boxes.",
+  "why": "Each box is 9 more than the one before.",
   "say": [
    "The step is 9.",
    "I add 9 each time.",
-   "18, 27, 36 ... 90."
+   "I check 45 and 81."
   ],
-  "answer": "The missing numbers are 18, 27, 36, 54, 63, 72 and 90."
+  "answer": "The missing numbers are 18, 27, 36, 54, 63, 72 and 90.",
+  "pic": {
+   "fp": "10szyas",
+   "make": [
+    ["Put down 1 row of 9 cubes. Then 1 more row. 9 + 9 = ?", [{"k": "arr", "r": 2, "c": 9, "as": "cube"}, {"k": "eq", "rows": ["9 + 9 = ?"]}]],
+    ["9 + 9 = 18. Write 18 on a card.", [{"k": "arr", "r": 2, "c": 9, "as": "cube"}, {"k": "eq", "rows": ["9 + 9 = 18"]}]],
+    ["Put down 1 more row of 9. How many cubes now?", [{"k": "arr", "r": 3, "c": 9, "as": "cube"}, {"k": "eq", "rows": ["18 + 9 = ?"]}]],
+    ["Each new row adds 9. Go on until you have 10 rows.", [{"k": "arr", "r": 10, "c": 9, "as": "cube", "on": 27}, {"k": "cards", "items": ["0", "9", "18", "?", "?"]}]]
+   ],
+   "see": [
+    ["Look at the number track. Read the 4 numbers.", {"k": "own", "marks": [], "crop": [0, -36, 422, 78]}],
+    ["Look at 0 and 9. How much is 1 step?", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "?", "r", 17]], "crop": [0, -36, 422, 78]}],
+    ["1 step is + 9. Now add 9 again. 9 + 9 = ?", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 9", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 9", "r", 17], ["t", 97, 19, "?", "b", 20]], "crop": [0, -36, 422, 78]}],
+    ["9 + 9 = 18. Write 18 in the box.", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 9", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 9", "r", 17], ["t", 97, 19, "18", "b", 20]], "crop": [0, -36, 422, 78]}],
+    ["So keep adding 9. Fill every box. Check: do you land on 45 and 81?", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 9", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 9", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 9", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 9", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 9", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 9", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 9", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 9", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 9", "r", 17], ["path", "M366,0 Q382,-26 398,0", "o"], ["t", 382, -24, "+ 9", "r", 17], ["t", 97, 19, "18", "b", 20], ["ring", 194, 4, 34, 30], ["ring", 346, 4, 34, 30]], "crop": [0, -36, 422, 78]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "?", "r", 17]], "crop": [0, -36, 422, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 9", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 9", "r", 17], ["t", 97, 19, "18", "b", 25]], "crop": [0, -36, 422, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 9", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 9", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 9", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 9", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 9", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 9", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 9", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 9", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 9", "r", 17], ["path", "M366,0 Q382,-26 398,0", "o"], ["t", 382, -24, "+ 9", "r", 17], ["ring", 194, 4, 34, 30], ["ring", 346, 4, 34, 30], ["t", 97, 19, "18", "b", 25], ["t", 135, 19, "27", "b", 25]], "crop": [0, -36, 422, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 9", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 9", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 9", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 9", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 9", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 9", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 9", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 9", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 9", "r", 17], ["path", "M366,0 Q382,-26 398,0", "o"], ["t", 382, -24, "+ 9", "r", 17], ["ring", 194, 4, 34, 30], ["ring", 346, 4, 34, 30], ["t", 97, 19, "18", "b", 25], ["t", 135, 19, "27", "b", 25], ["t", 173, 19, "36", "b", 25]], "crop": [0, -36, 422, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 9", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 9", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 9", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 9", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 9", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 9", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 9", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 9", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 9", "r", 17], ["path", "M366,0 Q382,-26 398,0", "o"], ["t", 382, -24, "+ 9", "r", 17], ["ring", 194, 4, 34, 30], ["ring", 346, 4, 34, 30], ["t", 97, 19, "18", "b", 25], ["t", 135, 19, "27", "b", 25], ["t", 173, 19, "36", "b", 25], ["t", 249, 19, "54", "b", 25], ["t", 287, 19, "63", "b", 25], ["t", 325, 19, "72", "b", 25], ["t", 401, 19, "90", "b", 25]], "crop": [0, -36, 422, 78]}
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the multiples of 2 up to 20.",
@@ -97,24 +153,29 @@
    "Each jump is 1 more 2.",
    "Stop at 20."
   ],
-  "answer": "The multiples of 2 up to 20 are 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20."
+  "answer": "The multiples of 2 up to 20 are 2, 4, 6, 8, 10, 12, 14, 16, 18 and 20.",
+  "keep": [{"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": [0], "jumps": []}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": [0, 2], "jumps": [[0, 2, "+2"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": [0, 2, 4, 6, 8, 10, 12], "jumps": [[0, 2, "+2"], [2, 4, null], [4, 6, null], [6, 8, null], [8, 10, null], [10, 12, null]]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20], "jumps": [[0, 2, "+2"], [2, 4, null], [4, 6, null], [6, 8, null], [8, 10, null], [10, 12, null], [12, 14, null], [14, 16, null], [16, 18, null], [18, 20, null]]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20], "jumps": [[0, 2, "1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"], [8, 10, "5"], [10, 12, "6"], [12, 14, "7"], [14, 16, "8"], [16, 18, "9"], [18, 20, "10"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20], "jumps": [[0, 2, "+2"], [2, 4, null], [4, 6, null], [6, 8, null], [8, 10, null], [10, 12, null], [12, 14, null], [14, 16, null], [16, 18, null], [18, 20, null]]}],
+  "makePics": [-1, -1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 2, {"f": [[0, 0, "r"], [0, 1, "r"]]}], ["t", "2", "k", 26]], ["col", ["grid", 1, 2, {"f": [[0, 0, "b"], [0, 1, "b"]]}], ["t", "4", "k", 26]], ["col", ["grid", 1, 2, {"f": [[0, 0, "r"], [0, 1, "r"]]}], ["t", "6", "k", 26]], ["col", ["grid", 1, 2, {"f": [[0, 0, "b"], [0, 1, "b"]]}], ["t", "8", "k", 26]], ["col", ["grid", 1, 2, {"f": [[0, 0, "r"], [0, 1, "r"]]}], ["t", "10", "k", 26]], ["col", ["grid", 1, 2, {"f": [[0, 0, "b"], [0, 1, "b"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 2, {"f": [[0, 0, "r"], [0, 1, "r"]]}], ["t", "14", "k", 26]], ["col", ["grid", 1, 2, {"f": [[0, 0, "b"], [0, 1, "b"]]}], ["t", "16", "k", 26]], ["col", ["grid", 1, 2, {"f": [[0, 0, "r"], [0, 1, "r"]]}], ["t", "18", "k", 26]], ["col", ["grid", 1, 2, {"f": [[0, 0, "b"], [0, 1, "b"]]}], ["t", "20", "k", 26]], {"gap": 14}]]}]
  },
  "wedo-3": {
   "goal": "We decide: which numbers are multiples of 3?",
   "steps": [
-   "Test each number: 3 × ☐ = ?",
-   "23 and 13 have a digit 3, but no 3 × fact. No.",
-   "6 = 3 × 2. Yes. 18 = 3 × 6. Yes.",
-   "21 = 3 × 7. Yes. 32 has no 3 × fact. No.",
+   "Count in 3s: 3, 6, 9 ... 33.",
+   "Check 6, 13 and 18. Do we land on them?",
+   "Check 21, 23 and 32. Do we land on them?",
+   "13, 23 and 32 are between 2 jumps. They are not multiples of 3.",
    "So circle 6, 18 and 21."
   ],
   "why": "6, 18 and 21 are in the 3 times table. A digit 3 does not make a multiple.",
   "say": [
-   "Multiples of 3 are in the 3s.",
-   "A digit 3 does not count.",
+   "I count in 3s.",
+   "We land on multiples of 3.",
    "6, 18 and 21."
   ],
-  "answer": "6, 18 and 21 are multiples of 3."
+  "answer": "6, 18 and 21 are multiples of 3.",
+  "keep": [{"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null]]}, [{"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null]], "pts": [[6, "6", "b"], [13, "13", "b"], [18, "18", "b"]]}, {"k": "cards", "items": ["23", "6", "13", "18", "21", "32"], "w": 6, "now": [1, 2, 3]}], [{"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null]], "pts": [[23, "23", "b"], [21, "21", "b"], [32, "32", "b"]]}, {"k": "cards", "items": ["23", "6", "13", "18", "21", "32"], "w": 6, "now": [0, 4, 5]}], [{"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null]], "pts": [[23, "23", "b"], [13, "13", "b"], [32, "32", "b"]]}, {"k": "cards", "items": ["23", "6", "13", "18", "21", "32"], "w": 6, "now": [0, 2, 5]}], [{"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null]], "pts": [[6, "6", "b"], [18, "18", "b"], [21, "21", "b"]]}, {"k": "cards", "items": ["23", "6", "13", "18", "21", "32"], "w": 6, "now": [1, 3, 4], "dim": [0, 2, 5]}]],
+  "seePics": [{"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null]]}, [{"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null]]}, {"k": "cards", "items": ["23", "6", "13", "18", "21", "32"], "w": 6}], {"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null]], "pts": [[23, "23", "b"], [6, "6", "b"], [13, "13", "b"], [18, "18", "b"], [21, "21", "b"], [32, "32", "b"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 3, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"]]}], ["t", "3", "k", 26]], ["col", ["grid", 1, 3, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"]]}], ["t", "6", "k", 26]], ["col", ["grid", 1, 3, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"]]}], ["t", "9", "k", 26]], ["col", ["grid", 1, 3, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 3, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"]]}], ["t", "15", "k", 26]], {"gap": 14}]]}, {"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0, 3, 6, 9, 12, 15], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null]]}, [{"k": "line", "lo": 0, "hi": 33, "step": 3, "lab": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33], "jumps": [[0, 3, "+3"], [3, 6, null], [6, 9, null], [9, 12, null], [12, 15, null], [15, 18, null], [18, 21, null], [21, 24, null], [24, 27, null], [27, 30, null], [30, 33, null]]}, {"k": "cards", "items": ["23", "6", "13", "18", "21", "32"], "w": 6}]]
  },
  "youdo-0": {
   "goal": "We find: the multiples of 4 up to 20.",
@@ -131,7 +192,9 @@
    "Each jump is 1 more 4.",
    "Stop at 20."
   ],
-  "answer": "The multiples of 4 up to 20 are 4, 8, 12, 16 and 20."
+  "answer": "The multiples of 4 up to 20 are 4, 8, 12, 16 and 20.",
+  "keep": [{"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0], "jumps": []}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0, 4], "jumps": [[0, 4, "+4"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]]}],
+  "makePics": [-1, -1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "4", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "8", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "16", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "20", "k", 26]], {"gap": 14}]]}]
  },
  "youdo-3": {
   "goal": "We decide: which numbers are multiples of 5?",
@@ -148,32 +211,61 @@
    "25, 40, 70 and 85."
   ],
   "answer": "25, 40, 70 and 85 are multiples of 5.",
-  "note": "The card's choice list runs together in the lesson text (122540537085). The numbers 12, 25, 40, 53, 70, 85 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (122540537085). The numbers 12, 25, 40, 53, 70, 85 are read from the guide and key.",
+  "pic": {
+   "fp": "1awqics",
+   "make": [
+    ["Make 2 rows of 5 cubes. 2 rows make 10.", {"k": "arr", "r": 2, "c": 5, "as": "cube"}],
+    ["Take 12 cubes. Fill rows of 5. Is the last row full?", {"k": "arr", "r": 3, "c": 5, "on": 12, "as": "cube"}],
+    ["Take 25 cubes. Fill rows of 5. Is the last row full?", {"k": "arr", "r": 5, "c": 5, "as": "cube"}]
+   ],
+   "see": [
+    ["Count in 5s on the number chart. Color each number you land on.", {"k": "sq100", "nums": true, "upto": 90, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90]}],
+    ["Look at the 2 colored columns. What is the ones digit in each column?", {"k": "sq100", "nums": true, "upto": 90, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90], "ring": [5, 10]}],
+    ["Find each number from the question. Look at its ones digit. Is it colored?", {"k": "sq100", "nums": true, "upto": 90, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90], "ring": [12, 25, 40, 53, 70, 85]}],
+    ["So circle every multiple of 5.", {"k": "cards", "items": ["12", "25", "40", "53", "70", "85"], "w": 6}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: all the multiples of 15 between 100 and 160.",
   "steps": [
-   "Start from a fact: 15 × 10 = 150.",
-   "Count back in 15s: 135, 120, 105.",
-   "105 − 15 = 90. 90 is less than 100. Stop.",
-   "Count on: 150 + 15 = 165. Too big.",
-   "So the multiples are 105, 120, 135 and 150."
+   "15 × 6 = 90. 90 is less than 100. It is too small.",
+   "Add 15 each time. Stay between 100 and 160.",
+   "15 × 11 = 165. 165 is more than 160. It is too big.",
+   "So 90 + 15 = 105, 105 + 15 = 120, 120 + 15 = 135 and 135 + 15 = 150. Write 105, 120, 135, 150."
   ],
-  "why": "105, 120, 135 and 150 are 15 × 7, 8, 9 and 10. All are between 100 and 160.",
+  "why": "Multiples of 15 go up in equal steps of 15.",
   "say": [
-   "15 × 10 = 150.",
-   "I count back in 15s.",
+   "15 × 6 = 90.",
+   "I add 15 each time.",
    "105, 120, 135, 150."
   ],
-  "answer": "The multiples of 15 between 100 and 160 are 105, 120, 135 and 150."
+  "answer": "The multiples of 15 between 100 and 160 are 105, 120, 135 and 150.",
+  "pic": {
+   "fp": "tb2863",
+   "make": [
+    ["Make 1 row of 15: 1 ten and 5 ones.", {"k": "arr", "r": 1, "c": 15, "cuts": [10], "as": "cube"}],
+    ["Make 6 rows of 15. That is 90. 90 is less than 100.", {"k": "arr", "r": 6, "c": 15, "cuts": [10], "top": "90", "as": "cube"}],
+    ["Add 1 row of 15. How many now? Is it between 100 and 160?", {"k": "arr", "r": 7, "c": 15, "cuts": [10], "top": "90 + 15 = ?", "as": "cube"}],
+    ["Add 1 more row each time. Write each total. Stop when it is more than 160.", {"k": "arr", "r": 8, "c": 15, "cuts": [10], "top": "1 more row: + 15", "as": "cube"}]
+   ],
+   "see": [
+    ["Draw a number line. Color the part from 100 to 160.", {"k": "line", "lo": 90, "hi": 165, "step": 5, "lab": [90, 100, 160], "shade": [[100, 160, "y"]]}],
+    ["15 × 6 = 90. Start at 90. It is too small. Jump 15.", {"k": "line", "lo": 90, "hi": 165, "step": 5, "lab": [90, 160], "shade": [[100, 160, "y"]], "ask": [105], "jumps": [[90, 105, "+ 15"]]}],
+    ["Keep jumping 15. The last jump goes past the colored part. Stop.", {"k": "line", "lo": 90, "hi": 165, "step": 5, "lab": [90], "shade": [[100, 160, "y"]], "ask": [105, 120, 135, 150], "jumps": [[90, 105, "+ 15"], [105, 120, "+ 15"], [120, 135, "+ 15"], [135, 150, "+ 15"], [150, 165, "+ 15"]]}],
+    ["So keep adding 15. Stop before 160. Write each number.", {"k": "eq", "rows": ["90 + 15 = ?", "? + 15 = ?", "? + 15 = ?", "? + 15 = ?"]}]
+   ]
+  },
+  "fill": ["105", "105", "120", "120", "135", "135", "150"]
  },
  "exit-0": {
   "goal": "We find: the first 5 multiples of 6.",
   "steps": [
-   "Draw a number line from 0. Jump in 6s.",
+   "Draw a number line from 0. We jump in 6s.",
    "The first jump lands on 6 × 1 = 6.",
-   "Keep jumping: 12, 18, 24, 30.",
-   "Stop after 5 jumps.",
+   "Keep jumping: 12, 18, 24.",
+   "Jump 1 more time. Stop after 5 jumps.",
    "So the first 5 multiples of 6 are 6, 12, 18, 24 and 30."
   ],
   "why": "Each multiple is 1 more group of 6: 6 × 1, 6 × 2, 6 × 3 ...",
@@ -183,14 +275,15 @@
    "Stop at 30."
   ],
   "answer": "The first 5 multiples of 6 are 6, 12, 18, 24 and 30.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 36, "step": 6, "lab": [0]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "lab": [0, 6], "jumps": [[0, 6, "+6"]]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "lab": [0, 6, 12, 18, 24], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"]]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "lab": [0, 6, 12, 18, 24], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]], "ask": [30]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]]}]
  },
  "exit-1": {
   "goal": "We decide: is 57 a multiple of 6?",
   "steps": [
-   "6 × 9 = 54. 6 × 10 = 60.",
+   "Count in 6s near 57. 6 × 9 = 54 and 6 × 10 = 60.",
    "57 is between them. We do not land on it.",
-   "Multiples of 6 are even. 57 is odd.",
+   "Check another way. Multiples of 6 are even. 57 is odd.",
    "So circle No. 57 is not a multiple of 6."
   ],
   "why": "Counting in 6s jumps from 54 to 60. It skips 57.",
@@ -200,41 +293,89 @@
    "57 is not a multiple of 6."
   ],
   "answer": "No, 57 is not a multiple of 6.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "line", "lo": 48, "hi": 66, "step": 1, "lab": [48, 54, 60, 66], "jumps": [[48, 54, "+ 6"], [54, 60, "+ 6"], [60, 66, "+ 6"]]}, {"k": "eq", "rows": ["6 × 9 = 54", "6 × 10 = 60"], "size": 30}], {"k": "line", "lo": 48, "hi": 66, "step": 1, "lab": [48, 54, 60, 66], "jumps": [[48, 54, "+ 6"], [54, 60, ""], [60, 66, "+ 6"]], "pts": [[57, "57", "r"]]}, {"k": "tab", "head": ["number", "last digit", "even or odd"], "rows": [["48", "8", "even"], ["54", "4", "even"], ["60", "0", "even"], ["57", "7", "odd"]], "hr": [3]}, [{"k": "line", "lo": 48, "hi": 66, "step": 1, "lab": [48, 54, 60, 66], "jumps": [[48, 54, "+ 6"], [54, 60, ""], [60, 66, "+ 6"]], "pts": [[57, "57", "r"]]}, {"k": "cards", "items": ["Yes", "No"], "now": [1], "dim": [0]}]]
  },
  "youdo-1": {
   "goal": "We find: the missing numbers in the track of 7s.",
   "steps": [
    "Find the step: 14 − 7 = 7.",
-   "Add 7 each time: 21 + 7 = 28. Then 35.",
-   "Check: 35 + 7 = 42. 42 is in its box.",
-   "Keep adding 7: 49 + 7 = 56. Then 63. Check: 70.",
+   "Add 7: 21 + 7 = 28.",
+   "Add 7 again. Check: you land on 42.",
+   "Go on from 49. Check: you land on 70.",
    "So the missing numbers are 28, 35, 56 and 63."
   ],
   "why": "Each box is 7 more than the one before. 42 and 70 land in their boxes.",
   "say": [
    "The step is 7.",
    "I add 7 each time.",
-   "28, 35, 56 and 63."
+   "I check 42 and 70."
   ],
-  "answer": "The missing numbers are 28, 35, 56 and 63."
+  "answer": "The missing numbers are 28, 35, 56 and 63.",
+  "pic": {
+   "fp": "19ckf20",
+   "make": [
+    ["Put down 3 rows of 7 cubes. This is 7, 14, 21.", [{"k": "arr", "r": 3, "c": 7, "as": "cube"}, {"k": "cards", "items": ["7", "14", "21"]}]],
+    ["Put down 1 more row of 7. 21 + 7 = ?", [{"k": "arr", "r": 4, "c": 7, "as": "cube"}, {"k": "eq", "rows": ["21 + 7 = ?"]}]],
+    ["21 + 7 = 28. Write 28 on a card.", [{"k": "arr", "r": 4, "c": 7, "as": "cube"}, {"k": "eq", "rows": ["21 + 7 = 28"]}]],
+    ["Each new row adds 7. Go on until you have 10 rows.", [{"k": "arr", "r": 10, "c": 7, "as": "cube", "on": 28}, {"k": "cards", "items": ["7", "14", "21", "28", "?", "?"]}]]
+   ],
+   "see": [
+    ["Look at the number track. Read the 6 numbers.", {"k": "own", "marks": [], "crop": [0, -36, 384, 78]}],
+    ["Look at 7 and 14. How much is 1 step?", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "?", "r", 17]], "crop": [0, -36, 384, 78]}],
+    ["1 step is + 7. Now add 7 to 21. 21 + 7 = ?", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 7", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 7", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 7", "r", 17], ["t", 135, 19, "?", "b", 20]], "crop": [0, -36, 384, 78]}],
+    ["21 + 7 = 28. Write 28 in the box.", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 7", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 7", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 7", "r", 17], ["t", 135, 19, "28", "b", 20]], "crop": [0, -36, 384, 78]}],
+    ["So keep adding 7. Fill every box. Check: do you land on 42 and 70?", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 7", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 7", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 7", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 7", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 7", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 7", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 7", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 7", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 7", "r", 17], ["t", 135, 19, "28", "b", 20], ["ring", 194, 4, 34, 30], ["ring", 346, 4, 34, 30]], "crop": [0, -36, 384, 78]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "?", "r", 17]], "crop": [0, -36, 384, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 7", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 7", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 7", "r", 17], ["t", 135, 19, "28", "b", 25]], "crop": [0, -36, 384, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 7", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 7", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 7", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 7", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 7", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 7", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 7", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 7", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 7", "r", 17], ["ring", 194, 4, 34, 30], ["ring", 346, 4, 34, 30], ["t", 135, 19, "28", "b", 25], ["t", 173, 19, "35", "b", 25]], "crop": [0, -36, 384, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 7", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 7", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 7", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 7", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 7", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 7", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 7", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 7", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 7", "r", 17], ["ring", 194, 4, 34, 30], ["ring", 346, 4, 34, 30], ["t", 135, 19, "28", "b", 25], ["t", 173, 19, "35", "b", 25], ["t", 287, 19, "56", "b", 25]], "crop": [0, -36, 384, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 7", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 7", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 7", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 7", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 7", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 7", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 7", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 7", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 7", "r", 17], ["ring", 194, 4, 34, 30], ["ring", 346, 4, 34, 30], ["t", 135, 19, "28", "b", 25], ["t", 173, 19, "35", "b", 25], ["t", 287, 19, "56", "b", 25], ["t", 325, 19, "63", "b", 25]], "crop": [0, -36, 384, 78]}
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the missing numbers in the track of 8s.",
   "steps": [
    "Find the step: 16 − 8 = 8.",
    "The box before 8: 8 − 8 = 0.",
-   "Add 8 after 16: 24, 32. Check: 40 is in its box.",
-   "Keep adding 8: 48, 56, 64, 72, 80.",
+   "Add 8 after 16: 16 + 8 = 24.",
+   "Go on. Check: you land on 40.",
    "So the missing numbers are 0, 24, 32, 48, 56, 64, 72 and 80."
   ],
   "why": "Each box is 8 more than the one before. 0 is 0 groups of 8.",
   "say": [
    "The step is 8.",
    "Before 8 comes 0.",
-   "0, 24, 32 ... 80."
+   "I add 8 each time."
   ],
-  "answer": "The missing numbers are 0, 24, 32, 48, 56, 64, 72 and 80."
+  "answer": "The missing numbers are 0, 24, 32, 48, 56, 64, 72 and 80.",
+  "pic": {
+   "fp": "t2x50w",
+   "make": [
+    ["Put down 1 row of 8 cubes. This is 8.", {"k": "arr", "r": 1, "c": 8, "as": "cube"}],
+    ["Now go back 1 step. Take the row of 8 away. 8 − 8 = ?", [{"k": "arr", "r": 1, "c": 8, "as": "cube", "xo": 8}, {"k": "eq", "rows": ["8 − 8 = ?"]}]],
+    ["8 − 8 = 0. No cubes are left.", [{"k": "arr", "r": 1, "c": 8, "as": "cube", "xo": 8}, {"k": "eq", "rows": ["8 − 8 = 0"]}]],
+    ["Put down 2 rows of 8. This is 16. Then 1 more row. 16 + 8 = ?", [{"k": "arr", "r": 3, "c": 8, "as": "cube"}, {"k": "eq", "rows": ["16 + 8 = ?"]}]],
+    ["Each new row adds 8. Go on until you have 10 rows.", [{"k": "arr", "r": 10, "c": 8, "as": "cube", "on": 24}, {"k": "cards", "items": ["0", "8", "16", "?", "?"]}]]
+   ],
+   "see": [
+    ["Look at the number track. Read the 3 numbers.", {"k": "own", "marks": [], "crop": [0, -36, 422, 78]}],
+    ["Look at 8 and 16. How much is 1 step?", {"k": "own", "marks": [["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "?", "r", 17]], "crop": [0, -36, 422, 78]}],
+    ["1 step is + 8. Go back 1 step from 8. 8 − 8 = ?", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 8", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 8", "r", 17], ["t", 21, 19, "?", "b", 20]], "crop": [0, -36, 422, 78]}],
+    ["8 − 8 = 0. The track starts at 0.", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 8", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 8", "r", 17], ["t", 21, 19, "0", "b", 20]], "crop": [0, -36, 422, 78]}],
+    ["So keep adding 8 after 16. Fill every box. Check: do you land on 40?", {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 8", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 8", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 8", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 8", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 8", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 8", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 8", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 8", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 8", "r", 17], ["path", "M366,0 Q382,-26 398,0", "o"], ["t", 382, -24, "+ 8", "r", 17], ["t", 21, 19, "0", "b", 20], ["ring", 194, 4, 34, 30]], "crop": [0, -36, 422, 78]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "?", "r", 17]], "crop": [0, -36, 422, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 8", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 8", "r", 17], ["t", 21, 19, "0", "b", 25]], "crop": [0, -36, 422, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 8", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 8", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 8", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 8", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 8", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 8", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 8", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 8", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 8", "r", 17], ["path", "M366,0 Q382,-26 398,0", "o"], ["t", 382, -24, "+ 8", "r", 17], ["ring", 194, 4, 34, 30], ["t", 21, 19, "0", "b", 25], ["t", 135, 19, "24", "b", 25]], "crop": [0, -36, 422, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 8", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 8", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 8", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 8", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 8", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 8", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 8", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 8", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 8", "r", 17], ["path", "M366,0 Q382,-26 398,0", "o"], ["t", 382, -24, "+ 8", "r", 17], ["ring", 194, 4, 34, 30], ["t", 21, 19, "0", "b", 25], ["t", 135, 19, "24", "b", 25], ["t", 173, 19, "32", "b", 25]], "crop": [0, -36, 422, 78]},
+    {"k": "own", "marks": [["path", "M24,0 Q40,-26 56,0", "o"], ["t", 40, -24, "+ 8", "r", 17], ["path", "M62,0 Q78,-26 94,0", "o"], ["t", 78, -24, "+ 8", "r", 17], ["path", "M100,0 Q116,-26 132,0", "o"], ["t", 116, -24, "+ 8", "r", 17], ["path", "M138,0 Q154,-26 170,0", "o"], ["t", 154, -24, "+ 8", "r", 17], ["path", "M176,0 Q192,-26 208,0", "o"], ["t", 192, -24, "+ 8", "r", 17], ["path", "M214,0 Q230,-26 246,0", "o"], ["t", 230, -24, "+ 8", "r", 17], ["path", "M252,0 Q268,-26 284,0", "o"], ["t", 268, -24, "+ 8", "r", 17], ["path", "M290,0 Q306,-26 322,0", "o"], ["t", 306, -24, "+ 8", "r", 17], ["path", "M328,0 Q344,-26 360,0", "o"], ["t", 344, -24, "+ 8", "r", 17], ["path", "M366,0 Q382,-26 398,0", "o"], ["t", 382, -24, "+ 8", "r", 17], ["ring", 194, 4, 34, 30], ["t", 21, 19, "0", "b", 25], ["t", 135, 19, "24", "b", 25], ["t", 173, 19, "32", "b", 25], ["t", 249, 19, "48", "b", 25], ["t", 287, 19, "56", "b", 25], ["t", 325, 19, "64", "b", 25], ["t", 363, 19, "72", "b", 25], ["t", 401, 19, "80", "b", 25]], "crop": [0, -36, 422, 78]}
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: is 47 a multiple of 4?",
@@ -250,7 +391,9 @@
    "4 × 12 = 48.",
    "47 is not a multiple of 4."
   ],
-  "answer": "No, 47 is not a multiple of 4."
+  "answer": "No, 47 is not a multiple of 4.",
+  "keep": [[{"k": "line", "lo": 36, "hi": 48, "step": 4, "lab": [36, 40, 44, 48], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]]}, {"k": "eq", "rows": ["4 × 11 = 44", "4 × 12 = 48"]}], {"k": "line", "lo": 36, "hi": 48, "step": 4, "lab": [36, 40, 44, 48], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]], "pts": [[47, "47", "r"]]}, {"k": "cards", "items": [["44", "even"], ["48", "even"], ["47", "odd"]], "now": [2]}, [{"k": "line", "lo": 36, "hi": 48, "step": 4, "lab": [36, 40, 44, 48], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]], "pts": [[47, "47", "r"]]}, {"k": "eq", "rows": ["47 is not a multiple of 4"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "4", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "8", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "16", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "20", "k", 26]], {"gap": 14}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "4", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "8", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "16", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "20", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "24", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "28", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "32", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "36", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "40", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "44", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "48", "k", 26]], {"gap": 14}]]}]
  },
  "youdo-5": {
   "goal": "We decide: which number is not a multiple of 8?",
@@ -267,25 +410,62 @@
    "6 is not a multiple of 8."
   ],
   "answer": "6 is not a multiple of 8.",
-  "note": "The card's choice list runs together in the lesson text (856616). The numbers 8, 56, 6, 16 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (856616). The numbers 8, 56, 6, 16 are read from the guide and key.",
+  "pic": {
+   "fp": "1e5zrnj",
+   "make": [
+    ["1 row is 8 cubes. Take 16 cubes. Fill rows of 8.", {"k": "arr", "r": 2, "c": 8, "as": "cube"}],
+    ["Take 56 cubes. Fill rows of 8. Is every row full?", {"k": "arr", "r": 7, "c": 8, "as": "cube"}],
+    ["Take 6 cubes. Can you fill 1 row of 8?", {"k": "arr", "r": 1, "c": 8, "on": 6, "as": "cube"}]
+   ],
+   "see": [
+    ["Jump in 8s from 0. Every place you land is a multiple of 8.", {"k": "line", "lo": 0, "hi": 56, "step": 2, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"], [40, 48, "8"], [48, 56, "8"]]}],
+    ["Find 8, 16 and 56. Do the jumps land on them?", {"k": "line", "lo": 0, "hi": 56, "step": 2, "lab": 8, "ring": [8, 16, 56], "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"], [40, 48, "8"], [48, 56, "8"]]}],
+    ["Find 6. Is it on a landing place?", {"k": "line", "lo": 0, "hi": 56, "step": 2, "lab": 8, "pts": [[6, "6"]], "jumps": [[0, 8, "8", "b"], [8, 16, "8", "b"], [16, 24, "8", "b"], [24, 32, "8", "b"], [32, 40, "8", "b"], [40, 48, "8", "b"], [48, 56, "8", "b"]]}],
+    ["So circle the number that is not a multiple of 8.", {"k": "cards", "items": ["8", "56", "6", "16"]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: could Reem and Jassim think of the same number?",
   "steps": [
    "The number must work for both clues.",
-   "List the multiples of 10: 10, 20, 30, 40 ...",
-   "Test each one for the other clues: 30 is in the 3s and the 5s.",
-   "30 works for Reem and for Jassim.",
-   "So circle Yes. They could both be thinking of 30."
+   "Jassim's numbers are 10, 20 and more tens. Test them for Reem.",
+   "10: 3 × 3 = 9, and 1 is left. 10 is not in the 3s.",
+   "20: 3 × 6 = 18, and 2 are left. 20 is not in the 3s.",
+   "So test 30: 3 × 10 = 30 and 5 × 6 = 30. Circle Yes. It could be 30."
   ],
-  "why": "30 = 3 × 10 = 5 × 6 = 10 × 3. 60 and 90 work too.",
+  "why": "30 is in the 2s, the 3s, the 5s and the 10s. 60 and 90 work too.",
   "say": [
    "A number can be in two tables.",
    "It must work for both.",
    "They could both think of 30."
   ],
   "answer": "Yes. They could both be thinking of 30.",
-  "note": "The children's clues are only in the picture; the steps follow the guide (multiples of 3, 5 and 10)."
+  "pic": {
+   "fp": "lyq0wo",
+   "make": [
+    ["Put out Jassim's cards. They are multiples of 10. Start with 10.", {"k": "cards", "items": ["10", "20", "30", "40", "50"], "now": [0]}],
+    ["Is 10 a multiple of 3? Take 10 cubes. Put them in groups of 3.", [{"k": "cards", "items": ["10", "20", "30", "40", "50"], "now": [0]}, {"k": "arr", "r": 1, "c": 10, "as": "cube"}]],
+    ["3 groups of 3, and 1 cube is left. 10 is not in the 3s.", [{"k": "cards", "items": ["10", "20", "30", "40", "50"], "dim": [0]}, {"k": "grp", "n": 3, "each": 3, "as": "cube", "left": 1}]],
+    ["Test 20 next. Go on. Look for a card that works for the 3s and the 5s.", [{"k": "cards", "items": ["10", "20", "30", "40", "50"], "dim": [0], "now": [1]}, {"k": "arr", "r": 2, "c": 10, "as": "cube"}]]
+   ],
+   "see": [
+    ["Read the clues. One number must work for both.", {"k": "tab", "head": ["", "My number is a multiple of"], "rows": [["Reem", "3 and 5"], ["Jassim", "2 and 10"]], "first": true}],
+    ["Jassim's numbers are multiples of 10. They are in the 2s too. Try 10 for Reem.", [{"k": "tab", "head": ["", "My number is a multiple of"], "rows": [["Reem", "3 and 5"], ["Jassim", "2 and 10"]], "first": true}, {"k": "cards", "items": ["10", "20", "30", "40", "50"], "now": [0]}]],
+    ["Is 10 a multiple of 3? Count in 3s from 0.", [{"k": "cards", "items": ["10", "20", "30", "40", "50"], "now": [0]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 1, "jumps": [], "ring": [10]}]],
+    ["The jumps land on 9 and 12. They miss 10. 10 does not work for Reem.", [{"k": "cards", "items": ["10", "20", "30", "40", "50"], "dim": [0]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 1, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"]], "ring": [10]}]],
+    ["So test the next cards. Is one in the 3s and the 5s? Circle Yes or No. Write a number.", [{"k": "cards", "items": ["10", "20", "30", "40", "50"], "dim": [0], "now": [1]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "tab", "head": ["", "My number is a multiple of"], "rows": [["Reem", "3 and 5"], ["Jassim", "2 and 10"]], "first": true},
+    [{"k": "tab", "head": ["", "My number is a multiple of"], "rows": [["Reem", "3 and 5"], ["Jassim", "2 and 10"]], "first": true}, {"k": "cards", "items": ["10", "20", "30", "40", "50"], "now": [0]}],
+    [{"k": "cards", "items": ["10", "20", "30", "40", "50"], "dim": [], "now": [0]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"]], "lab": 1, "ring": [10]}],
+    [{"k": "cards", "items": ["10", "20", "30", "40", "50"], "dim": [0], "now": [1]}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"]], "lab": [0, 3, 6, 9, 12, 15, 18, 20, 21], "ring": [20]}],
+    [{"k": "cards", "items": ["10", "20", "30", "40", "50"], "dim": [0, 1], "now": [2]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 30], "ring": [30], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"], [0, 5, "5", "b"], [5, 10, "5", "b"], [10, 15, "5", "b"], [15, 20, "5", "b"], [20, 25, "5", "b"], [25, 30, "5", "b"]]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  },
+  "note": "Many answers are possible: 30, 60, 90 and every multiple of 30."
  },
  "warm-2": {
   "goal": "We find: 36 ÷ 4 = ?",
@@ -320,16 +500,17 @@
  "warm-0": {
   "goal": "We find: 372 rounded to the nearest 100.",
   "steps": [
-   "372 is between 300 and 400.",
-   "Mark halfway: 350.",
-   "372 is after halfway.",
-   "372 is nearer 400 than 300.",
+   "Circle the hundreds digit: 3.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "3 hundreds and 1 more is how many? || 4 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 372 rounds to 400."
   ],
   "why": "372 is after halfway, 350, so it is nearer 400.",
   "say": [
-   "372 is between 300 and 400.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "372 rounds to 400."
   ],
   "answer": "372 rounds to 400."
@@ -351,5 +532,50 @@
    "506 − 248 = 258."
   ],
   "answer": "506 − 248 = 258."
+ },
+ "pre-0": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "The numbers go up by 5 each time.",
+   "The last number is 10. Add 5, then add 5 again.",
+   "So 10 + 5 = 15 and 15 + 5 = 20. Write 15, 20."
+  ],
+  "why": "Every jump is the same size: 5.",
+  "say": [
+   "I count in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next 2 numbers are 15, 20.",
+  "pic": {
+   "fp": "i6ktf8",
+   "see": [
+    ["Start at 0. Jump 5 each time: 5, 10.", {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10], "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"]]}],
+    ["Jump 5 more, two times. Where do the jumps land?", {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10], "ask": [15, 20], "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]]}],
+    ["So add 5 to 10. Then add 5 again. Write the 2 numbers.", {"k": "eq", "rows": ["0, 5, 10, ?, ?"]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is 30 in the 5 times table?",
+  "steps": [
+   "Count in 5s: 5, 10, 15, 20, 25, 30.",
+   "6 jumps of 5 land on 30.",
+   "So 5 × 6 = 30. Circle Yes."
+  ],
+  "why": "30 is 6 full groups of 5. Nothing is left over.",
+  "say": [
+   "I count in 5s.",
+   "5 × 6 = 30.",
+   "30 is in the 5s."
+  ],
+  "answer": "Yes, 30 is in the 5 times table.",
+  "pic": {
+   "fp": "6du3cd",
+   "see": [
+    ["Count in 5s from 0. Jump to 20.", {"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 30], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]]}],
+    ["Keep going in 5s. Do you land on 30, or do you jump over it?", {"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "ring": [30], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"]]}],
+    ["So look at 30 dots in rows of 5. Is any row not full? Circle Yes or No.", {"k": "arr", "r": 6, "c": 5}]
+   ]
+  }
  }
 }

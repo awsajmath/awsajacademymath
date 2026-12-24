@@ -69,7 +69,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.OA.B.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.OA.B.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Use what you know to find what you do not know: switch the factors (commutative), × 1 keeps the number (identity), split a factor and add the parts (distributive): “I know ___ × ___ = ___, so ___ × ___ = ___.”</p>

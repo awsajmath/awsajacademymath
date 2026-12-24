@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Look only at the 6 in each number. Which place is it in?",
+   "ask": "What is the 6 worth in A and in B? How many times?",
    "look_for": {
-    "right": "7,000",
-    "mistake": "Guesses without looking at the picture."
+    "right": "600; 60; 10 (600 is 10 times 60)",
+    "mistake": "Compares 8,651 and 3,862, not the 2 values of the 6."
    }
   },
   {

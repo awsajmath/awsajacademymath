@@ -23,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a pen on the table, then 7 cubes from a different start.",
+   "example": "Lay 7 cubes in a row.",
    "sources": [
     "Check 5",
     "Check 7",
@@ -46,7 +46,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Put a real straw on the table.",
+   "example": "Give a paper strip as long as the straw. It is the straw.",
    "sources": [
     "You Do (slide 15)",
     "2 · ★",
@@ -66,8 +66,14 @@
    "example": "Lay 2 paper strips like the ribbons.",
    "sources": [
     "Check 6",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 22)"
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 12 more"
    ]
   },
   {
@@ -80,7 +86,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a real ribbon on the table.",
+   "example": "Give a paper strip 4 cubes long. It is the ribbon.",
    "sources": [
     "We Do (slide 10)",
     "You Do (slide 16)",
@@ -98,7 +104,7 @@
    "type": "real",
    "print_instead": "paper clip strip cards",
    "used_in": "lesson",
-   "example": "Lay 3 paper clips and 3 cubes side by side from one start.",
+   "example": "Give a paper strip 3 paper clips long. It is the pencil.",
    "sources": [
     "I Do (slide 9)",
     "We Do (slide 11)",

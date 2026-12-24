@@ -150,7 +150,8 @@
    "A > B."
   ],
   "answer": "A > B (9 > 7).",
-  "note": "The answer key is empty. The answer (A > B (9 > 7)) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (A > B (9 > 7)) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 49, 19, "3", "k", 30], ["t", 49, 49, "6", "k", 30], ["t", 49, 79, "9", "k", 30]]}, {"k": "own", "marks": [["t", 49, 19, "3", "k", 30], ["t", 49, 49, "6", "k", 30], ["t", 49, 79, "9", "k", 30], ["t", 157, 19, "4", "k", 30], ["t", 157, 49, "3", "k", 30]]}, [{"k": "own", "h": 250}, {"k": "eq", "rows": ["9 [>] 7", "A [>] B"]}]]
  },
  "exit-1": {
   "goal": "We find: the shape with the greater area.",
@@ -166,7 +167,8 @@
    "I circle B."
   ],
   "answer": "Shape B has the greater area (9).",
-  "note": "The answer key is empty. The answer (B, 9 > 8) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (B, 9 > 8) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 15, 15, "1", "k", 20], ["t", 37, 15, "2", "k", 20], ["t", 59, 15, "3", "k", 20], ["t", 81, 15, "4", "k", 20], ["t", 103, 15, "5", "k", 20], ["t", 125, 15, "6", "k", 20], ["t", 147, 15, "7", "k", 20], ["t", 169, 15, "8", "k", 20]]}, {"k": "own", "marks": [["t", 15, 15, "1", "k", 20], ["t", 37, 15, "2", "k", 20], ["t", 59, 15, "3", "k", 20], ["t", 81, 15, "4", "k", 20], ["t", 103, 15, "5", "k", 20], ["t", 125, 15, "6", "k", 20], ["t", 147, 15, "7", "k", 20], ["t", 169, 15, "8", "k", 20], ["t", 261, 15, "3", "k", 22], ["t", 261, 37, "6", "k", 22], ["t", 261, 59, "9", "k", 22]]}, [{"k": "own", "h": 220, "marks": [["ring", 240, 80, 42, 36]]}, {"k": "eq", "rows": ["9 [>] 8"]}]]
  },
  "youdo-2": {
   "goal": "We find: each area, then <, > or =.",
@@ -261,5 +263,164 @@
    "325 + 487 = 812."
   ],
   "answer": "325 + 487 = 812."
+ },
+ "warm-1": {
+  "goal": "We find: 40 × 2 = ?",
+  "steps": [
+   "40 is 4 tens.",
+   "4 × 2 = 8. That is 8 tens.",
+   "So 40 × 2 = 80."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "4 tens times 2.",
+   "40 × 2 = 80."
+  ],
+  "answer": "40 × 2 = 80."
+ },
+ "pre-2": {
+  "goal": "We find: the order of 15, 9 and 12, smallest first.",
+  "steps": [
+   "Draw a bar for each number. The shortest bar is the smallest number.",
+   "Find the numbers on a number line. Read from left to right.",
+   "So the order is 9, 12, 15."
+  ],
+  "why": "9 < 12 and 12 < 15.",
+  "say": [
+   "Start with the smallest.",
+   "9, 12, 15."
+  ],
+  "answer": "The order is 9, 12, 15.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["9", [[9, "9", "b"]]], ["12", [[12, "12", "g"]]], ["15", [[15, "15", "r"]]]], {}]]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Rashid right that the longer shape has the greater area?",
+  "steps": [
+   "A is 1 row of 7. A covers 7 squares.",
+   "B is 3 rows of 3. B covers 9 squares.",
+   "9 is greater than 7.",
+   "So circle No. B has the greater area."
+  ],
+  "why": "Area is the number of squares inside. A long shape can cover fewer squares.",
+  "say": [
+   "A covers 7 squares.",
+   "B covers 9 squares.",
+   "Longer is not always greater area."
+  ],
+  "answer": "No. A covers 7 squares and B covers 9 squares, so B has the greater area.",
+  "pic": {
+   "fp": "wo8ybt",
+   "make": [
+    ["Make shape A. Put 7 tiles in a line.", {"k": "gk", "p": [["grid", 7, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}]]}],
+    ["Make shape B. Put 3 rows of 3 tiles.", {"k": "gk", "p": [["grid", 7, 5, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [0, 2, "o"], [1, 2, "o"], [2, 2, "o"], [0, 3, "o"], [1, 3, "o"], [2, 3, "o"], [0, 4, "o"], [1, 4, "o"], [2, 4, "o"]]}]]}],
+    ["Put A's 7 blue tiles on top of B. Do they cover all of B?", {"k": "gk", "p": [["grid", 3, 3, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [0, 2, "b"], [1, 2, "o"], [2, 2, "o"]]}]]}]
+   ],
+   "see": [
+    ["Look at A and B. A is longer. Area is how many squares a shape covers.", {"k": "own"}],
+    ["Count the squares in A.", {"k": "own", "marks": [["t", 19, 19, "1", "n", 18], ["t", 49, 19, "2", "n", 18], ["t", 79, 19, "3", "n", 18], ["t", 109, 19, "4", "n", 18], ["t", 139, 19, "5", "n", 18], ["t", 169, 19, "6", "n", 18], ["t", 199, 19, "7", "n", 18]]}],
+    ["Now count the squares in B. Which number is greater?", {"k": "own", "marks": [["t", 19, 19, "1", "n", 18], ["t", 49, 19, "2", "n", 18], ["t", 79, 19, "3", "n", 18], ["t", 109, 19, "4", "n", 18], ["t", 139, 19, "5", "n", 18], ["t", 169, 19, "6", "n", 18], ["t", 199, 19, "7", "n", 18], ["t", 277, 19, "1", "n", 18], ["t", 307, 19, "2", "n", 18], ["t", 337, 19, "3", "n", 18], ["t", 277, 49, "4", "n", 18], ["t", 307, 49, "5", "n", 18], ["t", 337, 49, "6", "n", 18], ["t", 277, 79, "7", "n", 18], ["t", 307, 79, "8", "n", 18], ["t", 337, 79, "9", "n", 18]]}],
+    ["So does the longer shape have the greater area? Circle Yes or No for Rashid.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the 2 playing fields and the difference.",
+  "steps": [
+   "Each school is 5 × 5 = 25 squares.",
+   "High Street: 25 − 3 = 22 square units.",
+   "Main Road: 25 − 6 = 19 square units.",
+   "So 22 − 19 = 3. The difference is 3 square units."
+  ],
+  "why": "The playing field is all the squares that are not garden.",
+  "say": [
+   "Take away the garden squares.",
+   "22 squares and 19 squares.",
+   "The difference is 3 squares."
+  ],
+  "answer": "High Street is 22 square units and Main Road is 19 square units. The difference is 3 square units.",
+  "pic": {
+   "fp": "1wssw5o",
+   "make": [
+    ["Make a school with 25 green tiles: 5 rows of 5.", {"k": "gk", "p": [["grid", 5, 5, {"f": [[0, 0, "g"], [1, 0, "g"], [2, 0, "g"], [3, 0, "g"], [4, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"], [4, 1, "g"], [0, 2, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"], [0, 3, "g"], [1, 3, "g"], [2, 3, "g"], [3, 3, "g"], [4, 3, "g"], [0, 4, "g"], [1, 4, "g"], [2, 4, "g"], [3, 4, "g"], [4, 4, "g"]]}]]}],
+    ["High Street has a garden of 3 squares. Use 3 orange tiles for it.", {"k": "gk", "p": [["grid", 5, 5, {"f": [[0, 0, "o"], [1, 0, "o"], [2, 0, "o"], [3, 0, "g"], [4, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"], [4, 1, "g"], [0, 2, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"], [0, 3, "g"], [1, 3, "g"], [2, 3, "g"], [3, 3, "g"], [4, 3, "g"], [0, 4, "g"], [1, 4, "g"], [2, 4, "g"], [3, 4, "g"], [4, 4, "g"]]}]]}],
+    ["Make Main Road the same way. Its garden has 6 orange tiles.", {"k": "gk", "p": [["grid", 11, 5, {"f": [[0, 0, "o"], [1, 0, "o"], [2, 0, "o"], [3, 0, "g"], [4, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"], [4, 1, "g"], [0, 2, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"], [0, 3, "g"], [1, 3, "g"], [2, 3, "g"], [3, 3, "g"], [4, 3, "g"], [0, 4, "g"], [1, 4, "g"], [2, 4, "g"], [3, 4, "g"], [4, 4, "g"], [6, 0, "g"], [7, 0, "g"], [8, 0, "g"], [9, 0, "g"], [10, 0, "g"], [6, 1, "g"], [7, 1, "g"], [8, 1, "g"], [9, 1, "g"], [10, 1, "g"], [6, 2, "g"], [7, 2, "g"], [8, 2, "g"], [9, 2, "o"], [10, 2, "o"], [6, 3, "g"], [7, 3, "g"], [8, 3, "g"], [9, 3, "o"], [10, 3, "o"], [6, 4, "g"], [7, 4, "g"], [8, 4, "g"], [9, 4, "o"], [10, 4, "o"]]}]]}],
+    ["Count the green tiles in each school. Find the difference.", {"k": "gk", "p": [["grid", 11, 5, {"f": [[0, 0, "o"], [1, 0, "o"], [2, 0, "o"], [3, 0, "g"], [4, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"], [4, 1, "g"], [0, 2, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"], [0, 3, "g"], [1, 3, "g"], [2, 3, "g"], [3, 3, "g"], [4, 3, "g"], [0, 4, "g"], [1, 4, "g"], [2, 4, "g"], [3, 4, "g"], [4, 4, "g"], [6, 0, "g"], [7, 0, "g"], [8, 0, "g"], [9, 0, "g"], [10, 0, "g"], [6, 1, "g"], [7, 1, "g"], [8, 1, "g"], [9, 1, "g"], [10, 1, "g"], [6, 2, "g"], [7, 2, "g"], [8, 2, "g"], [9, 2, "o"], [10, 2, "o"], [6, 3, "g"], [7, 3, "g"], [8, 3, "g"], [9, 3, "o"], [10, 3, "o"], [6, 4, "g"], [7, 4, "g"], [8, 4, "g"], [9, 4, "o"], [10, 4, "o"]]}]]}]
+   ],
+   "see": [
+    ["Look at the 2 schools. Brown is the garden. Green is the playing field.", {"k": "own"}],
+    ["High Street has 25 squares. The garden is 3 squares. The rest is the playing field.", [{"k": "own", "marks": [["ring", 2, 2, 88, 32]], "h": 150}, {"k": "bar", "rows": [{"lab": "High Street", "top": "25", "parts": [[3, "3", "n"], [22, "?", "g"]]}]}]],
+    ["Main Road has 25 squares. The garden is 6 squares. The rest is the playing field.", [{"k": "own", "marks": [["ring", 274, 58, 60, 88]], "h": 150}, {"k": "bar", "rows": [{"lab": "Main Road", "top": "25", "parts": [[6, "6", "n"], [19, "?", "g"]]}]}]],
+    ["Put the 2 playing fields side by side. The dashed part is the difference.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "High Street", "parts": [[22, "?", "g"]]}, {"lab": "Main Road", "parts": [[19, "?", "g"], [3, "?", "w", "d"]]}]}]],
+    ["So write the 2 playing fields. Then subtract to find the difference.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence about A and B true or false?",
+  "steps": [
+   "A has 6 squares. The first sentence is true.",
+   "B has 5 squares. 6 is greater than 5. A > B is true.",
+   "B has 5 squares, not 6. The last sentence is false.",
+   "So circle: True. True. False."
+  ],
+  "why": "The number of squares tells the area. Count, then read each sentence.",
+  "say": [
+   "A covers 6 squares.",
+   "B covers 5 squares.",
+   "6 is greater than 5."
+  ],
+  "answer": "True, True, False: A is 6 square units, B is 5 square units and 6 > 5.",
+  "pic": {
+   "fp": "1kqik9p",
+   "make": [
+    ["Make A with tiles. Put 1 tile for each square.", {"k": "gk", "p": [["grid", 6, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"]]}]]}],
+    ["Make B with tiles. Put 3 tiles, then 2 tiles.", {"k": "gk", "p": [["grid", 6, 4, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [0, 2, "o"], [1, 2, "o"], [2, 2, "o"], [0, 3, "o"], [1, 3, "o"]]}]]}],
+    ["Put B's tiles in a line under A. Which line has more tiles?", {"k": "gk", "p": [["grid", 6, 3, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [0, 2, "o"], [1, 2, "o"], [2, 2, "o"], [3, 2, "o"], [4, 2, "o"]]}]]}]
+   ],
+   "see": [
+    ["Look at shapes A and B. Area is how many squares a shape covers.", {"k": "own"}],
+    ["Read: A has an area of 6 square units. Count the squares in A to check.", {"k": "own", "marks": [["t", 24, 24, "1", "n", 20], ["t", 64, 24, "2", "n", 20], ["t", 104, 24, "3", "n", 20], ["t", 144, 24, "4", "n", 20], ["t", 184, 24, "5", "n", 20], ["t", 224, 24, "6", "n", 20]]}],
+    ["Read: A > B. The sign means A is greater than B. Count B too.", [{"k": "own", "marks": [["t", 24, 24, "1", "n", 20], ["t", 64, 24, "2", "n", 20], ["t", 104, 24, "3", "n", 20], ["t", 144, 24, "4", "n", 20], ["t", 184, 24, "5", "n", 20], ["t", 224, 24, "6", "n", 20], ["t", 332, 24, "1", "n", 20], ["t", 372, 24, "2", "n", 20], ["t", 412, 24, "3", "n", 20], ["t", 332, 64, "4", "n", 20], ["t", 372, 64, "5", "n", 20]]}, {"k": "cards", "items": ["A > B"]}]],
+    ["Read: B has an area of 6 square units. Look at the count for B.", {"k": "own", "marks": [["t", 332, 24, "1", "n", 20], ["t", 372, 24, "2", "n", 20], ["t", 412, 24, "3", "n", 20], ["t", 332, 64, "4", "n", 20], ["t", 372, 64, "5", "n", 20], ["ring", 302, -2, 132, 92]], "crop": [-6, -6, 448, 140]}],
+    ["So circle True or False for each sentence.", [{"k": "own"}, {"k": "tab", "head": ["Sentence", ""], "rows": [["A has an area of 6 square units.", "True   False"], ["A > B", "True   False"], ["B has an area of 6 square units.", "True   False"]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the area of A. Then we draw a shape 2 squares greater.",
+  "steps": [
+   "A has 3 rows: 4 + 4 + 3 = 11 square units.",
+   "My shape is 2 squares greater. Add 2.",
+   "Draw the squares side to side. Count to check.",
+   "So 11 + 2 = 13. Draw any shape of 13 joined squares."
+  ],
+  "why": "2 squares greater means the same number of squares and 2 more.",
+  "say": [
+   "A covers 11 squares.",
+   "11 and 2 more is 13.",
+   "I draw 13 joined squares."
+  ],
+  "answer": "A is 11 square units. My shape is 13 square units: any 13 squares joined side to side.",
+  "pic": {
+   "fp": "tttg3p",
+   "make": [
+    ["Make A with tiles: 4, then 4, then 3.", {"k": "gk", "p": [["grid", 8, 3, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [0, 2, "b"], [1, 2, "b"], [2, 2, "b"]]}]]}],
+    ["Take 2 more tiles.", {"k": "gk", "p": [["grid", 8, 3, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [0, 2, "b"], [1, 2, "b"], [2, 2, "b"], [5, 0, "o"], [7, 0, "o"]]}]]}],
+    ["Put 1 new tile side to side with A. Now put the last one where you like.", {"k": "gk", "p": [["grid", 8, 3, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [0, 1, "b"], [1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [0, 2, "b"], [1, 2, "b"], [2, 2, "b"], [3, 2, "o"], [6, 1, "o"]]}]]}]
+   ],
+   "see": [
+    ["Look at A. Count the squares in each row, then add.", {"k": "own", "marks": [["t", 142, 19, "4", "r", 22], ["t", 142, 49, "4", "r", 22], ["t", 142, 79, "3", "r", 22]], "crop": [-4, -4, 260, 136]}],
+    ["My shape needs 2 squares more than A.", [{"k": "own", "marks": [["t", 142, 19, "4", "r", 22], ["t", 142, 49, "4", "r", 22], ["t", 142, 79, "3", "r", 22]], "crop": [-4, -4, 260, 136], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[11, "4 + 4 + 3", "b"]]}, {"lab": "My shape", "parts": [[11, "same as A", "b"], [2, "2", "o"]], "under": [[0, 1, "?"]]}]}]],
+    ["Draw squares that touch side to side. Squares that touch only at a corner are not joined.", {"k": "own", "marks": [["fill", 34, 176, 30, 30, "g"], ["fill", 64, 176, 30, 30, "g"], ["fill", 184, 146, 30, 30, "r"], ["fill", 214, 176, 30, 30, "r"], ["x", 184, 146, 60, 60]], "crop": [-4, 138, 436, 136]}],
+    ["So write the area of A. Add 2. Draw that many squares on the grid.", {"k": "own"}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 142, 19, "4", "r", 22], ["t", 142, 49, "4", "r", 22], ["t", 142, 79, "3", "r", 22]], "crop": [-4, -4, 260, 136]},
+    [{"k": "own", "marks": [["t", 142, 19, "4", "r", 22], ["t", 142, 49, "4", "r", 22], ["t", 142, 79, "3", "r", 22]], "crop": [-4, -4, 260, 136], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[11, "4 + 4 + 3", "b"]]}, {"lab": "My shape", "parts": [[11, "same as A", "b"], [2, "2", "o"]], "under": [[0, 1, "?"]]}]}],
+    {"k": "own", "marks": [["fill", 34, 176, 30, 30, "g"], ["fill", 64, 176, 30, 30, "g"], ["fill", 184, 146, 30, 30, "r"], ["fill", 214, 176, 30, 30, "r"], ["x", 184, 146, 60, 60]], "crop": [-4, 138, 436, 136]},
+    {"k": "own", "marks": [["fill", 34, 146, 30, 30, "b"], ["fill", 64, 146, 30, 30, "b"], ["fill", 94, 146, 30, 30, "b"], ["fill", 124, 146, 30, 30, "b"], ["fill", 154, 146, 30, 30, "b"], ["fill", 34, 176, 30, 30, "b"], ["fill", 64, 176, 30, 30, "b"], ["fill", 94, 176, 30, 30, "b"], ["fill", 124, 176, 30, 30, "b"], ["fill", 154, 176, 30, 30, "b"], ["fill", 34, 206, 30, 30, "b"], ["fill", 64, 206, 30, 30, "b"], ["fill", 94, 206, 30, 30, "b"], ["t", 49, 161, "1", "b", 17], ["t", 79, 161, "2", "b", 17], ["t", 109, 161, "3", "b", 17], ["t", 139, 161, "4", "b", 17], ["t", 169, 161, "5", "b", 17], ["t", 49, 191, "6", "b", 17], ["t", 79, 191, "7", "b", 17], ["t", 109, 191, "8", "b", 17], ["t", 139, 191, "9", "b", 17], ["t", 169, 191, "10", "b", 17], ["t", 49, 221, "11", "b", 17], ["t", 79, 221, "12", "b", 17], ["t", 109, 221, "13", "b", 17]]}
+   ]
+  },
+  "note": "Many shapes are right. Count 13 squares joined side to side."
  }
 }

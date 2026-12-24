@@ -106,7 +106,7 @@ L = dict(
         dict(stars=3, prompt="Dana and Amir compare 3 2/5 and 1 4/5. Who is right?",
              work='<p class="frame"><b>Dana:</b> “4/5 is greater than 2/5, so 1 4/5 is greater.”</p><p class="frame"><b>Amir:</b> “3 is greater than 1, so 3 2/5 is greater.”</p>' + choices(["Dana", "Amir"]) + f'<p class="frame">because {SBOX}</p>', a="Amir. Compare the wholes first: 3 > 1."),
         dict(stars=3, prompt="Write a mixed number that makes this true.", svg=row(xeq([M(2, 3, 5), "&lt;"], fs=44), ord_boxes(1, cap=False, bw=110, bh=96), xeq(["&lt;", M(4, 1, 5)], fs=44), gap=4),
-             a="Any number between, e.g. 3, 3 1/5, 3 4/5, 2 4/5 or 4"),
+             a="Any mixed number between, e.g. 2 4/5, 3 1/5, 3 4/5 or 4 1/10"),
     ],
     exit=[
         dict(wide=True, work="", prompt="Write &lt; or &gt;.", svg=row(cmp(M(2, 3, 5), M(2, 4, 5), fs=44), cmp(M(4, 1, 2), M(2, 1, 2), fs=44), gap=60),
@@ -221,9 +221,9 @@ for p, g in zip(L["youdo"], [
         tell="“Who compared the wholes first?”", ell="Frame: “I agree with ___ because ___.”",
         tier2="Draw 3 bars and 1 bar.", watch="Choosing Dana. Response: “4/5 is less than 1 whole. 3 wholes is more.”",
         reveals="Whether the student puts the wholes before the fractions."),
-    _gd(point="★★★ Find a number between.", student="“3 1/5 is greater than 2 3/5 and less than 4 1/5.”",
-        steps="1. Look at both ends: 2 and 4 wholes. 2. Try 3 wholes. 3. Check both signs.",
-        tell="“Any number with 3 wholes works.”", ell="Frame: “___ is between ___ and ___.”",
+    _gd(point="★★★ Find a mixed number between.", student="“3 1/5 is greater than 2 3/5 and less than 4 1/5.”",
+        steps="1. Look at both ends: 2 and 4 wholes. 2. Try 3 wholes and a fraction. 3. Check both signs.",
+        tell="“Any mixed number with 3 wholes works.”", ell="Frame: “___ is between ___ and ___.”",
         tier2="Use a number line from 2 to 5.", watch="Writing 2 1/5 (too small). Response: “Is 2 1/5 greater than 2 3/5?”",
         reveals="Uses wholes first to reason about a range."),
 ]): p["guide"] = g
@@ -367,7 +367,7 @@ _SUP = {
         S(["Make 3 and 2 fifths and 1 and 4 fifths with strips.", "Line them up.", "Which row is longer?"], ["Draw 3 bars and a bit, and 1 bar and a bit.", "Circle the wholes."],
           "“4 fifths is less than 1 whole. 3 wholes is more than 1 whole and 4 fifths.”", "Read Amir's words aloud: do they compare the wholes?", [{"k": "fractionlines", "dens": [5], "to": 4, "marks": ["3 2/5", "1 4/5"]}]),
         S(["Make a floor number line from 2 to 5.", "Stand on 2 and 3 fifths, then on 4 and 1 fifth.", "Step anywhere between them: say the number."], ["Draw a number line from 2 to 5 in fifths.", "Mark both ends.", "Pick a point between."],
-          "“Any number with 3 wholes is between them.”", "Try 3 first.", [{"k": "numberline", "from": 2, "to": 5, "den": 5, "labels": "all", "marks": ["2 3/5", "4 1/5"]}]),
+          "“Any mixed number with 3 wholes is between them.”", "Try 3 and 1 fifth first.", [{"k": "numberline", "from": 2, "to": 5, "den": 5, "labels": "all", "marks": ["2 3/5", "4 1/5"]}]),
     ],
     "exit": [
         S(["Make each pair with fraction strips.", "Compare the wholes. Same wholes: compare the fractions."], ["Draw the pair as bars.", "Which row is longer?"],

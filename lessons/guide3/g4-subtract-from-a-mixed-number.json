@@ -166,19 +166,19 @@
   {
    "n": 19,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 3 4/5 − 2?",
+   "ask": "What is 5 3/8 − 3?",
    "look_for": {
-    "right": "1: 3 − 2 = 1; 1 4/5 · 2: 2/3 = 4/6 ; 4/6 − 1/6 = 3/6 ; 2 3/6",
-    "mistake": "Writes 3 2/5: takes 2 from the numerator."
+    "right": "1: 5 − 3 = 2; 2 3/8 · 2: 2/3 = 4/6 ; 4/6 − 1/6 = 3/6 ; 2 3/6",
+    "mistake": "Writes 5 0/8: takes 3 from the numerator."
    }
   },
   {
    "n": 20,
-   "say": "5/14 is more than 4/14, so keep the whole and subtract the fractions.",
-   "ask": "Can you take 4/14 from 5/14?",
+   "say": "7/12 is more than 2/12, so keep the whole and subtract the fractions.",
+   "ask": "Can you take 2/12 from 7/12?",
    "look_for": {
-    "right": "No. Keep the whole: 5/14 − 4/14 = 1/14 , so 2 1/14 .",
-    "mistake": "Says Yes: changes 2 5/14 to 33/14 when there is no need."
+    "right": "No. Keep the whole: 7/12 − 2/12 = 5/12, so 3 5/12.",
+    "mistake": "Says Yes: changes 3 7/12 to 43/12 when there is no need."
    }
   },
   {

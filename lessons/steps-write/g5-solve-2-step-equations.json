@@ -51,15 +51,13 @@
  "pre-0": {
   "goal": "We find: a in a + 4 = 20.",
   "steps": [
-   "Undo + 4: take 4 away from 20.",
-   "20 − 4 = 16.",
-   "Check: 16 + 4 = 20.",
+   "The inverse of + 4 is − 4: take 4 away from 20.",
    "So a = 16."
   ],
-  "why": "Subtracting undoes adding, so a is 20 − 4.",
+  "why": "Taking away undoes adding.",
   "say": [
-   "Subtract undoes add.",
-   "20 − 4 = 16.",
+   "Take it away from the total.",
+   "Work out what is left.",
    "a = 16."
   ],
   "answer": "a = 16."
@@ -67,15 +65,13 @@
  "pre-1": {
   "goal": "We find: a in 3a = 30.",
   "steps": [
-   "3a means 3 groups of a.",
-   "Undo × 3: share 30 into 3 equal parts.",
-   "30 ÷ 3 = 10. Check: 3 × 10 = 30.",
+   "The inverse of × 3 is ÷ 3: share 30 into 3 equal parts.",
    "So a = 10."
   ],
-  "why": "Dividing undoes multiplying, so a is 30 ÷ 3.",
+  "why": "Sharing into equal groups undoes multiplying.",
   "say": [
-   "Divide undoes multiply.",
-   "30 ÷ 3 = 10.",
+   "Share into equal groups.",
+   "1 group is the unknown.",
    "a = 10."
   ],
   "answer": "a = 10."
@@ -84,52 +80,56 @@
   "goal": "We find: 3b and b in 3b + 4 = 19.",
   "steps": [
    "The scale is level: 3b + 4 on one side, 19 on the other.",
-   "Undo + 4 first: 19 − 4 = 15. Now 3b = 15.",
-   "Undo × 3: share 15 into 3 equal parts. 15 ÷ 3 = 5.",
-   "Check: 3 × 5 + 4 = 19.",
+   "Undo + 4 first: take 4 off both sides. It is still level.",
+   "Draw a bar. 19 is the whole. The parts are 3 equal parts of b, and 4.",
+   "Work out 19 − 4.",
+   "Then undo × 3: share 3b into 3 equal parts. b is 1 part.",
    "So 3b = 15 and b = 5."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo + 4, then undo × 3.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the + 4 first.",
-   "3b = 15.",
-   "Share into 3: b = 5."
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "3b = 15, b = 5."
   ],
   "answer": "3b = 15, b = 5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bal", "l": ["b", "b", "b", "4"], "r": ["19"]}, {"k": "bal", "l": ["b", "b", "b"], "r": ["19", "− 4"]}, {"k": "bar", "rows": [{"parts": [[5, "b", "o"], [5, "b", "o"], [5, "b", "o"], [4, "4", "b"]], "top": "19"}]}, [{"k": "bar", "rows": [{"parts": [[5, "b", "o"], [5, "b", "o"], [5, "b", "o"], [4, "4", "b"]], "top": "19", "under": [[0, 2, "3b = ?"]]}]}, {"k": "eq", "rows": ["19 − 4 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[5, "?", "o"], [5, "?", "o"], [5, "?", "o"], [4, "4", "b"]], "top": "19", "under": [[0, 2, "3b = 15"]]}]}, {"k": "eq", "rows": ["15 ÷ 3 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [4, "4", "b"]], "top": "19", "under": [[0, 2, "15"]]}]}, {"k": "gk", "p": [["eq", "3b = 19 − 4 = {b:15}", 36], ["eq", "b = 15 ÷ 3 = {b:5}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 4b and b in 26 = 4b + 2.",
   "steps": [
    "Read it the other way: 4b + 2 = 26.",
    "The scale is level: 4b + 2 on one side, 26 on the other.",
-   "Undo + 2 first: 26 − 2 = 24. Now 4b = 24.",
-   "Undo × 4: share 24 into 4 equal parts. 24 ÷ 4 = 6.",
-   "Check: 4 × 6 + 2 = 26.",
-   "So 4b = 24 and b = 6."
+   "Undo + 2 first: take 2 off both sides. It is still level.",
+   "Work out 26 − 2.",
+   "Then undo × 4: share 4b into 4 equal parts. b is 1 part.",
+   "So 4b = 24 and b = 6. Check: 4 × 6 + 2 = 26."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo + 2, then undo × 4.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the + 2 first.",
-   "4b = 24.",
-   "Share into 4: b = 6."
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "4b = 24, b = 6."
   ],
-  "answer": "4b = 24, b = 6. Check: 4 × 6 + 2 = 26."
+  "answer": "4b = 24, b = 6. Check: 4 × 6 + 2 = 26.",
+  "keep": [0, 1, 2, 4, 5, [{"k": "bar", "rows": [{"parts": [[26, "26", "g"]]}, {"parts": [[6, "6", "y"], [6, "6", "y"], [6, "6", "y"], [6, "6", "y"], [2, "2", "b"]]}]}, {"k": "eq", "rows": ["4b = 24", "b = 6", "4 × 6 + 2 = 26"], "size": 30}]]
  },
  "ido-0": {
   "goal": "We find: 2s and s in 2s + 2 = 10.",
   "steps": [
    "The scale is level: 2s + 2 on one side, 10 on the other.",
-   "Undo + 2 first: 10 − 2 = 8. Now 2s = 8.",
-   "Undo × 2: share 8 into 2 equal parts. 8 ÷ 2 = 4.",
-   "Check: 2 × 4 + 2 = 10.",
+   "Undo + 2 first: take 2 off both sides. It is still level.",
+   "Draw a bar. 10 is the whole. The parts are 2 equal parts of s, and 2.",
+   "Work out 10 − 2.",
+   "Then undo × 2: share 2s into 2 equal parts. s is 1 part.",
    "So 2s = 8 and s = 4."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo + 2, then undo × 2.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the + 2 first.",
-   "2s = 8.",
-   "Share into 2: s = 4."
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "2s = 8, s = 4."
   ],
   "answer": "2s = 8, s = 4."
  },
@@ -137,84 +137,115 @@
   "goal": "We find: 3x and x in 3x + 3 = 21.",
   "steps": [
    "The scale is level: 3x + 3 on one side, 21 on the other.",
-   "Undo + 3 first: 21 − 3 = 18. Now 3x = 18.",
-   "Undo × 3: share 18 into 3 equal parts. 18 ÷ 3 = 6.",
-   "Check: 3 × 6 + 3 = 21.",
+   "Undo + 3 first: take 3 off both sides. It is still level.",
+   "Draw a bar. 21 is the whole. The parts are 3 equal parts of x, and 3.",
+   "Work out 21 − 3.",
+   "Then undo × 3: share 3x into 3 equal parts. x is 1 part.",
    "So 3x = 18 and x = 6."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo + 3, then undo × 3.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the + 3 first.",
-   "3x = 18.",
-   "Share into 3: x = 6."
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "3x = 18, x = 6."
   ],
   "answer": "3x = 18, x = 6."
  },
  "ido-2": {
   "goal": "We find: 4t and t in 4t − 4 = 36.",
   "steps": [
-   "Draw a bar. 4t is 4 equal parts. Take 4 away and 36 is left.",
-   "Undo − 4 first: 36 + 4 = 40. Now 4t = 40.",
-   "Undo × 4: share 40 into 4 equal parts. 40 ÷ 4 = 10.",
-   "Check: 4 × 10 − 4 = 36.",
+   "Draw a bar. 4t is 4 equal parts of t. Take 4 away and 36 is left.",
+   "The inverse of − 4 is + 4: put the 4 back.",
+   "Work out 36 + 4.",
+   "Then use the inverse of × 4: share 4t into 4 equal parts. t is 1 part.",
    "So 4t = 40 and t = 10."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo − 4, then undo × 4.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the − 4 first.",
-   "4t = 40.",
-   "Share into 4: t = 10."
+   "Put back what was taken.",
+   "Then share into equal parts.",
+   "4t = 40, t = 10."
   ],
-  "answer": "4t = 40, t = 10."
+  "answer": "4t = 40, t = 10.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"]], "top": "40"}]}, {"k": "eq", "rows": ["4t = 40", "t = 10"], "size": 32}]],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[10, "t", "w"], [10, "t", "w"], [10, "t", "w"], [10, "t", "w"]]}, {"parts": [[36, "36", "g"], [4, "4", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[10, "t", "w"], [10, "t", "w"], [10, "t", "w"], [10, "t", "w"]]}, {"parts": [[36, "36", "g"], [4, "+ 4", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[10, "t", "w"], [10, "t", "w"], [10, "t", "w"], [10, "t", "w"]]}, {"parts": [[36, "36", "g"], [4, "4", "y"]]}]}, {"k": "eq", "rows": ["4t = 36 + 4"]}], {"k": "bar", "rows": [{"parts": [[10, "t", "y"], [10, "t", "w"], [10, "t", "w"], [10, "t", "w"]], "top": "4t"}]}, [{"k": "bar", "rows": [{"parts": [[10, "?", "y"], [10, "t", "w"], [10, "t", "w"], [10, "t", "w"]], "top": "4t"}]}, {"k": "eq", "rows": ["4t = ?", "t = ?"], "size": 32}]]
  },
  "wedo-0": {
   "goal": "We find: 2y and y in 2y + 4 = 16.",
   "steps": [
-   "The scale is level: 2y + 4 on one side, 16 on the other.",
-   "Undo + 4 first: 16 − 4 = 12. Now 2y = 12.",
-   "Undo × 2: share 12 into 2 equal parts. 12 ÷ 2 = 6.",
-   "Check: 2 × 6 + 4 = 16.",
-   "So 2y = 12 and y = 6."
+   "2 boxes of y and 4 more make 16: 2y + 4 = 16.",
+   "Draw a bar. 16 is the whole. The parts are 2 equal parts of y, and 4.",
+   "Undo + 4 first. 16 − 4 = 12, so 2y = 12.",
+   "Then undo × 2: share 2y into 2 equal parts. y is 1 part.",
+   "So 12 ÷ 2 = 6. y = 6."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo + 4, then undo × 2.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the + 4 first.",
-   "2y = 12.",
-   "Share into 2: y = 6."
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "2y = 12, y = 6."
   ],
-  "answer": "2y = 12, y = 6."
+  "answer": "2y = 12, y = 6.",
+  "pic": {
+   "fp": "1ebsrx1",
+   "make": [
+    ["Take 2 boxes and 4 counters. The same number, y, is hidden in each box.", {"k": "own"}],
+    ["Put 2 boxes and 4 counters on a scale. 16 counters on the other side make it level.", {"k": "bal", "l": ["y", "y", "4"], "r": ["16"]}],
+    ["Take 4 counters off both sides. The scale stays level.", {"k": "bal", "l": ["y", "y"], "r": ["16 − 4"]}],
+    ["Share the counters that are left equally into the 2 boxes. How many in each?", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": "y"}]
+   ],
+   "see": [
+    ["Look at the 2 boxes. Each box holds y counters. There are 4 more counters.", {"k": "own"}],
+    ["2 boxes of y is 2y. With 4 more, the total is 16.", [{"k": "own", "h": 130, "marks": [["ring", 0, 3, 234, 113]]}, {"k": "eq", "rows": ["2y + 4 = 16"]}]],
+    ["Draw a bar for 16. The parts are 2 equal parts of y, and 4.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "16", "parts": [[6, "y", "b"], [6, "y", "b"], [4, "4", "y"]]}]}]],
+    ["Take away the 4 counters. What is left for the 2 boxes? 16 − 4 = ?", [{"k": "own", "h": 130, "marks": [["x", 258, 48, 48, 48], ["x", 322, 48, 48, 48], ["x", 386, 48, 48, 48], ["x", 450, 48, 48, 48]]}, {"k": "bar", "rows": [{"top": "16", "parts": [[6, "y", "b"], [6, "y", "b"], [4, "4", "y", "x"]], "under": [[0, 1, "2y = ?"]]}]}]],
+    ["The 2 boxes hold the same number. Share 2y into 2 equal parts.", [{"k": "own", "h": 130, "marks": [["x", 258, 48, 48, 48], ["x", 322, 48, 48, 48], ["x", 386, 48, 48, 48], ["x", 450, 48, 48, 48], ["ring", 0, 3, 112, 113]]}, {"k": "bar", "rows": [{"top": "16", "parts": [[6, "y", "b"], [6, "y", "b"], [4, "4", "y", "x"]], "under": [[0, 0, "y = ?"]]}]}]],
+    ["So write 2y first. Then divide by 2 and write y.", [{"k": "own", "h": 130, "marks": [["x", 258, 48, 48, 48], ["x", 322, 48, 48, 48], ["x", 386, 48, 48, 48], ["x", 450, 48, 48, 48]]}, {"k": "eq", "rows": ["2y = ?", "y = ?"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "fill": ["12", "6"]
  },
  "wedo-1": {
   "goal": "We find: 3b and b in 3b + 10 = 46.",
   "steps": [
    "The scale is level: 3b + 10 on one side, 46 on the other.",
-   "Undo + 10 first: 46 − 10 = 36. Now 3b = 36.",
-   "Undo × 3: share 36 into 3 equal parts. 36 ÷ 3 = 12.",
-   "Check: 3 × 12 + 10 = 46.",
+   "Undo + 10 first: take 10 off both sides. It is still level.",
+   "Draw a bar. 46 is the whole. The parts are 3 equal parts of b, and 10.",
+   "Work out 46 − 10.",
+   "Then undo × 3: share 3b into 3 equal parts. b is 1 part.",
    "So 3b = 36 and b = 12."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo + 10, then undo × 3.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the + 10 first.",
-   "3b = 36.",
-   "Share into 3: b = 12."
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "3b = 36, b = 12."
   ],
-  "answer": "3b = 36, b = 12."
+  "answer": "3b = 36, b = 12.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[46, "46", "g"]]}, {"parts": [[12, "12", "y"], [12, "12", "y"], [12, "12", "y"], [10, "10", "b"]]}]}, {"k": "eq", "rows": ["3b = 36", "b = 12"], "size": 32}]]
  },
  "youdo-0": {
   "goal": "We find: 3x and x in 3x + 2 = 14.",
   "steps": [
    "The scale is level: 3x + 2 on one side, 14 on the other.",
-   "Undo + 2 first: 14 − 2 = 12. Now 3x = 12.",
-   "Undo × 3: share 12 into 3 equal parts. 12 ÷ 3 = 4.",
-   "Check: 3 × 4 + 2 = 14.",
+   "Undo + 2 first: take 2 off both sides. It is still level.",
+   "Draw a bar. 14 is the whole. The parts are 3 equal parts of x, and 2.",
+   "Work out 14 − 2.",
+   "Then undo × 3: share 3x into 3 equal parts. x is 1 part.",
    "So 3x = 12 and x = 4."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo + 2, then undo × 3.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the + 2 first.",
-   "3x = 12.",
-   "Share into 3: x = 4."
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "3x = 12, x = 4."
   ],
   "answer": "3x = 12, x = 4."
  },
@@ -222,68 +253,301 @@
   "goal": "We find: 2a and a in 2a + 9 = 21.",
   "steps": [
    "The scale is level: 2a + 9 on one side, 21 on the other.",
-   "Undo + 9 first: 21 − 9 = 12. Now 2a = 12.",
-   "Undo × 2: share 12 into 2 equal parts. 12 ÷ 2 = 6.",
-   "Check: 2 × 6 + 9 = 21.",
+   "Undo + 9 first: take 9 off both sides. It is still level.",
+   "Draw a bar. 21 is the whole. The parts are 2 equal parts of a, and 9.",
+   "Work out 21 − 9.",
+   "Then undo × 2: share 2a into 2 equal parts. a is 1 part.",
    "So 2a = 12 and a = 6."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo + 9, then undo × 2.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the + 9 first.",
-   "2a = 12.",
-   "Share into 2: a = 6."
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "2a = 12, a = 6."
   ],
-  "answer": "2a = 12, a = 6."
+  "answer": "2a = 12, a = 6.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[21, "21", "g"]]}, {"parts": [[6, "6", "y"], [6, "6", "y"], [9, "9", "b"]]}]}, {"k": "eq", "rows": ["2a = 12", "a = 6"], "size": 32}]]
  },
  "youdo-2": {
   "goal": "We find: 3n and n in 3n + 2 = 17.",
   "steps": [
-   "The scale is level: 3n + 2 on one side, 17 on the other.",
-   "Undo + 2 first: 17 − 2 = 15. Now 3n = 15.",
-   "Undo × 3: share 15 into 3 equal parts. 15 ÷ 3 = 5.",
-   "Check: 3 × 5 + 2 = 17.",
-   "So 3n = 15 and n = 5."
+   "3 boxes of n and 2 more make 17: 3n + 2 = 17.",
+   "Draw a bar. 17 is the whole. The parts are 3 equal parts of n, and 2.",
+   "Undo + 2 first. 17 − 2 = 15, so 3n = 15.",
+   "Then undo × 3: share 3n into 3 equal parts. n is 1 part.",
+   "So 15 ÷ 3 = 5. n = 5."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo + 2, then undo × 3.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the + 2 first.",
-   "3n = 15.",
-   "Share into 3: n = 5."
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "3n = 15, n = 5."
   ],
-  "answer": "3n = 15, n = 5."
+  "answer": "3n = 15, n = 5.",
+  "pic": {
+   "fp": "q2ucko",
+   "make": [
+    ["Take 3 boxes and 2 counters. The same number, n, is hidden in each box.", {"k": "own"}],
+    ["Put 3 boxes and 2 counters on a scale. 17 counters on the other side make it level.", {"k": "bal", "l": ["n", "n", "n", "2"], "r": ["17"]}],
+    ["Take 2 counters off both sides. The scale stays level.", {"k": "bal", "l": ["n", "n", "n"], "r": ["17 − 2"]}],
+    ["Share the counters that are left equally into the 3 boxes. How many in each?", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "?", "names": "n"}]
+   ],
+   "see": [
+    ["Look at the 3 boxes. Each box holds n counters. There are 2 more counters.", {"k": "own"}],
+    ["3 boxes of n is 3n. With 2 more, the total is 17.", [{"k": "own", "h": 130, "marks": [["ring", 0, 3, 354, 113]]}, {"k": "eq", "rows": ["3n + 2 = 17"]}]],
+    ["Draw a bar for 17. The parts are 3 equal parts of n, and 2.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "17", "parts": [[5, "n", "b"], [5, "n", "b"], [5, "n", "b"], [2, "2", "y"]]}]}]],
+    ["Take away the 2 counters. What is left for the 3 boxes? 17 − 2 = ?", [{"k": "own", "h": 130, "marks": [["x", 378, 48, 48, 48], ["x", 442, 48, 48, 48]]}, {"k": "bar", "rows": [{"top": "17", "parts": [[5, "n", "b"], [5, "n", "b"], [5, "n", "b"], [2, "2", "y", "x"]], "under": [[0, 2, "3n = ?"]]}]}]],
+    ["The 3 boxes hold the same number. Share 3n into 3 equal parts.", [{"k": "own", "h": 130, "marks": [["x", 378, 48, 48, 48], ["x", 442, 48, 48, 48], ["ring", 0, 3, 112, 113]]}, {"k": "bar", "rows": [{"top": "17", "parts": [[5, "n", "b"], [5, "n", "b"], [5, "n", "b"], [2, "2", "y", "x"]], "under": [[0, 0, "n = ?"]]}]}]],
+    ["So write 3n first. Then divide by 3 and write n.", [{"k": "own", "h": 130, "marks": [["x", 378, 48, 48, 48], ["x", 442, 48, 48, 48]]}, {"k": "eq", "rows": ["3n = ?", "n = ?"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "fill": ["15", "5"]
  },
  "youdo-3": {
   "goal": "We find: 10g and g in 10g − 2 = 46.",
   "steps": [
-   "Draw a bar. 10g is 10 equal parts. Take 2 away and 46 is left.",
-   "Undo − 2 first: 46 + 2 = 48. Now 10g = 48.",
-   "Undo × 10: share 48 into 10 equal parts. Each part is 4.8.",
-   "Check: 10 × 4.8 is 48, and 48 − 2 = 46.",
+   "Draw a bar. 10g is 10 equal parts of g. Take 2 away and 46 is left.",
+   "Undo − 2 first: put the 2 back.",
+   "Work out 46 + 2.",
+   "Then undo × 10: share 10g into 10 equal parts. g is 1 part.",
    "So 10g = 48 and g = 4.8."
   ],
-  "why": "Doing the same to both sides keeps the scale level, so we undo − 2, then undo × 10.",
+  "why": "Undo the + or − first. Then undo the ×.",
   "say": [
-   "Undo the − 2 first.",
-   "10g = 48.",
-   "Share into 10: g = 4.8."
+   "Put back what was taken.",
+   "Then share into equal parts.",
+   "10g = 48, g = 4.8."
   ],
-  "answer": "10g = 48, g = 4.8."
+  "answer": "10g = 48, g = 4.8.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"]]}, {"parts": [[46, "46", "g"], [2, "2", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"]]}, {"parts": [[46, "46", "g"], [2, "2", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"]]}, {"parts": [[46, "46", "g"], [2, "2", "y"]]}]}, {"k": "eq", "rows": ["46 + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[4.8, "?", "y"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"]], "top": "10g"}]}, {"k": "eq", "rows": ["48 ÷ 10 = ?"]}], [{"k": "bar", "rows": [{"parts": [[4.8, "4.8", "y"], [4.8, "4.8", "w"], [4.8, "4.8", "w"], [4.8, "4.8", "w"], [4.8, "4.8", "w"], [4.8, "4.8", "w"], [4.8, "4.8", "w"], [4.8, "4.8", "w"], [4.8, "4.8", "w"], [4.8, "4.8", "w"]], "top": "48"}]}, {"k": "eq", "rows": ["10g = 48", "g = 4.8"], "size": 32}]],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"]]}, {"parts": [[46, "46", "g"], [2, "2", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"]]}, {"parts": [[46, "46", "g"], [2, "2", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"]]}, {"parts": [[46, "46", "g"], [2, "2", "y"]]}]}, {"k": "eq", "rows": ["10g = 46 + 2"]}], {"k": "bar", "rows": [{"parts": [[4.8, "?", "y"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"]], "top": "10g"}]}, [{"k": "bar", "rows": [{"parts": [[4.8, "?", "y"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"], [4.8, "g", "w"]], "top": "10g"}]}, {"k": "eq", "rows": ["10g = ?", "g = ?"], "size": 32}]]
  },
  "warm-1": {
   "goal": "We find: 3a + 2 when a = 5.",
   "steps": [
    "3a means 3 × a.",
-   "Put in the number: 3a + 2 becomes 3 × 5 + 2.",
+   "a is 5. 3a + 2 becomes 3 × 5 + 2.",
    "× first: 3 × 5 = 15.",
-   "Then 15 + 2 = 17.",
-   "So 3a + 2 = 17."
+   "Then add 15 and 2.",
+   "So 15 + 2 = 17. 3a + 2 = 17."
   ],
-  "why": "A number next to a letter means multiply, and × comes before +.",
+  "why": "A number next to a letter means multiply. × comes before +.",
   "say": [
    "3a means 3 × a.",
    "3 × 5 = 15.",
    "15 + 2 = 17."
   ],
   "answer": "3a + 2 = 17."
+ },
+ "wedo-2": {
+  "goal": "We find: x in 5x + 1 = 31, then circle it.",
+  "steps": [
+   "The scale is level: 5x + 1 on one side, 31 on the other.",
+   "Undo + 1 first: take 1 off both sides. It is still level.",
+   "Draw a bar. 31 is the whole. The parts are 5 equal parts of x, and 1.",
+   "Work out 31 − 1.",
+   "Then undo × 5: share 5x into 5 equal parts. x is 1 part.",
+   "So x = 6 and 5x = 30. Circle a)."
+  ],
+  "why": "Undo the + or − first. Then undo the ×.",
+  "say": [
+   "Take the extra off first.",
+   "Then share into equal parts.",
+   "x = 6, 5x = 30."
+  ],
+  "answer": "a) x = 6 (5x = 30).",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[31, "31", "g"]]}, {"parts": [[6, "6", "y"], [6, "6", "y"], [6, "6", "y"], [6, "6", "y"], [6, "6", "y"], [1, "1", "b"]]}]}, {"k": "cards", "items": ["a) x = 6", "b) x = 7", "c) x = 30", "d) x = 150"], "now": [0], "w": 4}]]
+ },
+ "pre-2": {
+  "goal": "We find: what undoes + 5.",
+  "steps": [
+   "Start at 10. 10 + 5 = 15.",
+   "Now go back from 15 to 10.",
+   "So take the same 5 away: 15 − 5 = 10. − 5 undoes + 5. Circle b)."
+  ],
+  "why": "Subtraction is the inverse of addition.",
+  "say": [
+   "Plus 5 goes up 5.",
+   "Minus 5 goes back 5."
+  ],
+  "answer": "b) − 5 undoes + 5.",
+  "pic": {
+   "fp": "1fhf98x",
+   "see": [
+    ["Start at 10. Jump + 5. You land on 15.", {"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[10, 15, "+ 5"]], "pts": [[10]]}],
+    ["Now go back to 10. Draw the jump back.", {"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[10, 15, "+ 5"], [15, 10, "?", "b"]], "pts": [[10]]}],
+    ["So write what you do to 15 to get back to 10.", [{"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[10, 15, "+ 5"], [15, 10, "?", "b"]], "pts": [[10]]}, {"k": "eq", "rows": ["10 + 5 = 15", "15 ? = 10"]}]]
+   ]
+  },
+  "fill": ["− 5", "− 5"]
+ },
+ "warm-2": {
+  "goal": "We find: 1/4 of 80.",
+  "steps": [
+   "1/4 means 1 of 4 equal parts.",
+   "Share 80 into 4 equal parts: 80 ÷ 4.",
+   "So 80 ÷ 4 = 20. 1/4 of 80 is 20."
+  ],
+  "why": "To find 1 fourth, divide by 4.",
+  "say": [
+   "1 fourth is 1 of 4 parts.",
+   "80 divided by 4 is 20."
+  ],
+  "answer": "1/4 of 80 is 20.",
+  "pic": {
+   "fp": "9ivmp2",
+   "see": [
+    ["Draw one bar for 80.", {"k": "bar", "rows": [{"parts": [[80, "", "w"]], "top": "80"}]}],
+    ["The bottom number of 1/4 is 4. Cut the bar into 4 equal parts. Color 1 part.", {"k": "bar", "rows": [{"n": [4, 20, ""], "shade": 1, "top": "80"}]}],
+    ["So share 80 into the 4 equal parts. Write how much is in 1 part.", {"k": "bar", "rows": [{"n": [4, 20, ["?", "", "", ""]], "shade": 1, "top": "80", "under": [[0, 0, "1/4"]]}]}]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "youdo-4": {
+  "goal": "We decide: which equations are true when x = 4?",
+  "steps": [
+   "2x + 1: 2 × 4 + 1 = 9. True.",
+   "3x − 2: 3 × 4 − 2 = 10. True.",
+   "5x + 4: 5 × 4 + 4 = 24, not 20. False.",
+   "4x − 6: 4 × 4 − 6 = 10. True.",
+   "So circle 2x + 1 = 9, 3x − 2 = 10 and 4x − 6 = 10."
+  ],
+  "why": "Put 4 in place of x. A true equation has the same value on both sides.",
+  "say": [
+   "Write 4 for x.",
+   "Multiply first.",
+   "Compare the 2 sides."
+  ],
+  "answer": "2x + 1 = 9, 3x − 2 = 10 and 4x − 6 = 10 are true.",
+  "pic": {
+   "fp": "107bsi7",
+   "make": [
+    ["x is 4: put 4 counters in each cup. 2x + 1: fill 2 cups. Add 1 more. Are there 9?", {"k": "grp", "n": 2, "left": 1, "each": 4}],
+    ["3x − 2: fill 3 cups. Take 2 counters out. Count the counters. Are there 10?", {"k": "grp", "n": 3, "each": [4, 4, 2]}],
+    ["5x + 4: fill 5 cups. Add 4 more counters. Count. Are there 20?", {"k": "grp", "n": 5, "left": 4, "each": 4}],
+    ["4x − 6: fill 4 cups. Take 6 counters out. Count. Are there 10?", {"k": "grp", "n": 4, "each": [4, 4, 2, 0]}]
+   ],
+   "see": [
+    ["Write 4 for x. Draw 2x + 1: two 4s and 1. Is it as long as 9?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [1, "1", "g"]], "lab": "2x + 1"}, {"parts": [[9, "9", "w"]], "lab": "9"}]}],
+    ["Draw 3x − 2: three 4s, then cross out 2. Is the part left as long as 10?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [2, "2"], [2, "2", "w", "x"]], "lab": "3x − 2"}, {"parts": [[10, "10", "w"]], "lab": "10"}]}],
+    ["Draw 5x + 4: five 4s and 4 more. Is it as long as 20?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"], [4, "4"], [4, "4"], [4, "4", "g"]], "lab": "5x + 4"}, {"parts": [[20, "20", "w"]], "lab": "20"}]}],
+    ["Draw 4x − 6: four 4s, then cross out 6. Is the part left as long as 10?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [2, "2"], [2, "2", "w", "x"], [4, "4", "w", "x"]], "lab": "4x − 6"}, {"parts": [[10, "10", "w"]], "lab": "10"}]}],
+    ["So circle every equation that is true when x = 4.", {"k": "cards", "items": ["2x + 1 = 9", "3x − 2 = 10", "5x + 4 = 20", "4x − 6 = 10"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the number n that Joud thinks of.",
+  "steps": [
+   "Doubled is 2n. Then add 3: 2n + 3 = 15.",
+   "Undo + 3: 15 − 3 = 12. This means 2n = 12.",
+   "Undo × 2: divide by 2.",
+   "So 12 ÷ 2 = 6. n = 6."
+  ],
+  "why": "Undo the last step first, then undo the step before it.",
+  "say": [
+   "2n plus 3 is 15.",
+   "2n is 12.",
+   "n is 6."
+  ],
+  "answer": "2n + 3 = 15, and n = 6.",
+  "pic": {
+   "fp": "15yhqhp",
+   "make": [
+    ["Joud gets 15. Put out 15 counters.", {"k": "arr", "r": 3, "c": 5, "top": "15"}],
+    ["Undo the last thing Joud did. Joud added 3. Take 3 counters away.", {"k": "arr", "r": 3, "c": 5, "xo": 3, "top": "15 − 3"}],
+    ["Undo the doubling. Share the 12 counters that are left into 2 equal cups. How many are in each cup?", {"k": "grp", "n": 2, "as": "txt", "t": "?", "names": "n", "each": 1}]
+   ],
+   "see": [
+    ["Read the story two times. Circle doubles, adds 3 and gets 15.", {"k": "story", "nums": ["doubles", "adds 3", "gets 15"], "q": "What number did Joud think of?"}],
+    ["One box is n. Double it: 2 boxes. Then add a box of 3.", {"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"], [3, "3", "g"]]}]}],
+    ["Joud gets 15. All the boxes together make 15. Write this as an equation.", {"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"], [3, "3", "g"]], "top": "15"}]}],
+    ["Take the 3 away: 15 − 3 = 12. The 2 boxes of n make 12.", {"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"], [3, "3", "g"]], "top": "15", "under": [[0, 1, "12"]]}]}],
+    ["So share 12 into 2 equal boxes. Write how much n is.", [{"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"]], "top": "12"}]}, {"k": "eq", "rows": ["n = ?"]}]]
+   ]
+  },
+  "fill": ["6"]
+ },
+ "youdo-7": {
+  "goal": "We find: how old Ahmed and Badr are.",
+  "steps": [
+   "Ahmed is y. Badr is y + 3. Together: y + y + 3 = 25.",
+   "Take away 3: 25 − 3 = 22. This means 2y = 22.",
+   "Share 22 into 2 equal parts for Ahmed. Add 3 for Badr.",
+   "So Ahmed is 22 ÷ 2 = 11 and Badr is 11 + 3 = 14."
+  ],
+  "why": "When the extra 3 is gone, the 2 parts are equal.",
+  "say": [
+   "Take away the extra 3.",
+   "Share 22 into 2 equal parts.",
+   "Add 3 for Badr."
+  ],
+  "answer": "Ahmed is 11 and Badr is 14.",
+  "pic": {
+   "fp": "ao2831",
+   "make": [
+    ["Take 25 cubes. They are the 2 ages together.", {"k": "arr", "r": 5, "c": 5, "as": "cube", "top": "25"}],
+    ["Badr is 3 years older. Put 3 cubes to one side. 22 cubes are left.", {"k": "arr", "r": 5, "c": 5, "as": "cube", "top": "25 − 3", "xo": 3}],
+    ["Share the 22 cubes into 2 equal towers. How many cubes are in each tower?", {"k": "grp", "n": 2, "as": "txt", "t": "?", "names": ["Ahmed", "Badr"], "each": 1}],
+    ["Put the 3 cubes back on Badr's tower. Count the cubes in each tower.", {"k": "grp", "n": 2, "as": "txt", "t": ["?", "? + 3"], "names": ["Ahmed", "Badr"], "ring": [1], "each": 1}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3 years older and 25.", {"k": "story", "nums": ["3 years older", "25"], "q": "How old is each?"}],
+    ["Draw y for Ahmed. Draw Badr's bar 3 longer.", {"k": "bar", "rows": [{"parts": [[11, "y"]], "lab": "Ahmed"}, {"parts": [[11, "y"], [3, "3", "g"]], "lab": "Badr"}]}],
+    ["Put the 2 bars end to end. Together they make 25.", {"k": "bar", "rows": [{"parts": [[11, "y"], [11, "y"], [3, "3", "g"]], "top": "25"}]}],
+    ["Take away the extra 3: 25 − 3 = 22. The 2 equal parts make 22.", {"k": "bar", "rows": [{"parts": [[11, "y"], [11, "y"], [3, "3", "g"]], "top": "25", "under": [[0, 1, "22"]]}]}],
+    ["So share 22 into 2 equal parts for Ahmed. Then add 3 for Badr.", {"k": "bar", "rows": [{"parts": [[11, "?"]], "lab": "Ahmed"}, {"parts": [[11, "?"], [3, "3", "g"]], "lab": "Badr"}]}]
+   ]
+  },
+  "fill": ["11", "11"]
+ },
+ "youdo-6": {
+  "goal": "We find: x, and the area of the rectangle.",
+  "steps": [
+   "The 2 short sides: 5 + 5 = 10.",
+   "The 2 long sides: 40 − 10 = 30.",
+   "1 long side: 30 ÷ 2 = 15, and 2x + 1 = 15.",
+   "15 − 1 = 14. This is 2x. x is half of it.",
+   "So 14 ÷ 2 = 7 and 15 × 5 = 75. x = 7 and the area is 75 cm²."
+  ],
+  "why": "The perimeter is all 4 sides. Take away the sides we know to find the long sides.",
+  "say": [
+   "Take away the short sides.",
+   "Half of 30 is 15.",
+   "Find x, then the area."
+  ],
+  "answer": "x = 7. The area is 75 cm².",
+  "pic": {
+   "fp": "4wapff",
+   "make": [
+    ["Put a string around the rectangle. The string is 40 cm long. Each short side is 5 cm.", {"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"], ["t", 286, 125, "string: 40 cm", "r", 28]]}],
+    ["Open the string. Cross out the 2 short sides. 40 − 5 − 5 = ?", {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [5, "5", "g", "x"], [15, "2x + 1", "o"], [5, "5", "g", "x"]], "top": "40 cm"}]}],
+    ["40 − 5 − 5 = 30. Fold the 30 cm string in half. How long is 1 half?", {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"]], "top": "30 cm"}]}],
+    ["1 half is 15 cm. It is 1 long side: x, x and 1 more. What is x?", {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm"}]}]
+   ],
+   "see": [
+    ["Look at the rectangle. The red line all around it is 40 cm. The long side is 2x + 1.", {"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]]}],
+    ["Put the 4 sides in 1 bar. First the 2 short sides: 5 + 5 = ?", [{"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [15, "2x + 1", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[2, 3, "?"]]}]}]],
+    ["5 + 5 = 10. The other part is the 2 long sides. 40 − 10 = ?", [{"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [15, "2x + 1", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "?"], [2, 3, "10"]]}]}]],
+    ["40 − 10 = 30. 1 long side is half of 30. 30 ÷ 2 = ?", [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "30"], [2, 3, "10"]]}]}]],
+    ["30 ÷ 2 = 15. The long side is x, x and 1. Take the 1 away. 15 − 1 = ?", [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}]],
+    ["So 2x is 14. Find x. Then multiply 15 by 5 to find the area.", [{"k": "own", "marks": [["t", 286, 125, "area = ?", "r", 34]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "14"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [15, "2x + 1", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[2, 3, "?"]]}]}],
+    [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "30"], [2, 3, "10"]]}]}],
+    [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}],
+    [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}],
+    [{"k": "own", "marks": [["t", 286, 125, "area = 75 cm²", "b", 34]], "h": 170}, {"k": "bar", "rows": [{"parts": [[7, "x = 7", "o"], [7, "x = 7", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "14"]]}]}, {"k": "gk", "p": [["eq", "14 ÷ 2 = {b:7}    15 × 5 = {b:75}", 30]]}]
+   ]
+  }
  }
 }

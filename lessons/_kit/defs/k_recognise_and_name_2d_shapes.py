@@ -149,7 +149,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Oval ticked as a circle:</b> “Is it round all the way, or stretched?”</li><li><b>House called a triangle:</b> “Count the sides: 5.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a named shape card of each shape on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: name circle, triangle, square, rectangle. Leave Laith and the cube face until the 4 names are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A turned square: 4 sides, square. Shows: names in any turn.</li><li>Triangles B and C, not the house. Shows: counts sides, does not guess.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A turned square: 4 sides, square. Shows: names in any turn.</li></ul>
 <h4>Show call</h4><p>Hold up a turned square and the house shape. “Which is a square? Which is not a triangle? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“This is a ___. It has ___ straight sides.”</p><h4>Support</h4><p>Real flat shape cards, a feely bag, a can and a box.</p>""",
@@ -252,7 +252,7 @@ _MIX = [("triangle", 1, 0), ("square", .7, 0), ("circle", .6, 0), ("rectangle", 
 _p = dict(stars=2, prompt="Color the shapes. Use the key.",
           svg=svg.stack(color_key(["triangle", "square", "rectangle", "circle"]), shape_mix(_MIX)),
           work=fr("Triangles red. Squares blue. Rectangles green. Circles yellow."),
-          a="Red: 3 triangles. Blue: 3 squares (1 turned). Green: 2 rectangles (1 standing up). Yellow: 2 circles.",
+          a="Red: 3 triangles. Blue: 3 squares (2 turned). Green: 2 rectangles (1 standing up). Yellow: 2 circles.",
           guide=_gd(intro="In this problem we color 10 shapes by a key. Some shapes are turned. Some are big and some are small.",
               point="★★ This is the assessment format: 4 kinds of shape, one color each. A shape keeps its name when it turns or changes size: "
                     "a turned square still has 4 equal sides; a rectangle standing up still has 2 long and 2 short sides.",
@@ -315,11 +315,11 @@ add_support(L, {
         FIND("triangle", "3 sticks: a triangle.", "A and C", [sh("triangle", "pentagon", {"name": "triangle", "rotate": 180})]),
         S(["Lay sticks on the sides of the house shape.", "Count the sticks: 5.", "A triangle needs only 3 sticks."], ["Draw the house.", "Number its sides: 1 to 5."],
           "“It has 5 sides, so it is not a triangle. Reem is wrong.”", [sh("pentagon", "triangle")]),
-        S(["Press the end of a real can in play dough.", "Look at the print: round and flat."], ["Draw round the end of a can on paper.", "Name it: circle."],
+        S(["Press the end of a real can in play dough.", "Look at the print: round and flat."], ["Draw around the end of a can on paper.", "Name it: circle."],
           "“The flat end of the can is a circle.”", [{"k": "shapes3d", "shapes": ["cylinder"], "show": ["faces2d"]}, sh("circle")]),
     ],
     "youdo": [
-        S(["Hold a paper circle.", "Run a finger round it: no corners, no straight sides."], ["Draw round a circle card.", "Write circle."], "“Round all the way: a circle.”", [sh("circle")]),
+        S(["Hold a paper circle.", "Run a finger around it: no corners, no straight sides."], ["Draw around a circle card.", "Write circle."], "“Round all the way: a circle.”", [sh("circle")]),
         S(["Lay 2 long and 2 short sticks on the shape.", "Count: 4 sides."], ["Draw the shape.", "Mark the 2 long sides and the 2 short sides."], "“4 sides, 2 long and 2 short: a rectangle.”", [sh("rectangle")]),
         FIND("triangle", "3 sticks: a triangle.", "A and C", [sh("triangle", "square", "right triangle", "circle")]),
         S(["Give cut-out shapes like the picture.", "Lay sticks on each one and count the sides.", "Put each one on its color in the key."], ["Draw the key: 4 shapes, 4 colors.", "Write the number of sides in each shape, then color."],
@@ -330,7 +330,7 @@ add_support(L, {
         dict(STICKS(3, "triangle", " It is long and on its side."), tools=[{"k": "shapes2d", "shapes": [{"name": "triangle", "regular": False, "rotate": 90}], "show": ["sides"]}]),
         S(["Hold a square card on its corner.", "Lay 4 equal sticks on it.", "Turn it back: still a square."], ["Draw the turned square.", "Mark each side the same."],
           "“Turning does not change the name. Laith is wrong.”", [{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}]),
-        S(["Press a face of a real cube in play dough.", "Count the sides of the print: 4, all the same."], ["Draw round a face of a cube.", "Write square."],
+        S(["Press a face of a real cube in play dough.", "Count the sides of the print: 4, all the same."], ["Draw around a face of a cube.", "Write square."],
           "“Each flat face of a cube is a square.”", [{"k": "shapes3d", "shapes": ["cube"], "show": ["faces2d"]}, sh("square")]),
     ],
     "exit": [
@@ -368,7 +368,7 @@ L["warm4_guides"] = [
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Naming 2D shapes by their sides and corners (not by how they are turned): the 2D shapes tool with the problem's shapes
-# (tap to number sides, turn them) first; the geoboard (planned: stretch a band round the shape, the virtual twin of
+# (tap to number sides, turn them) first; the geoboard (planned: stretch a band around the shape, the virtual twin of
 # laying sticks on each side) second; sorting the shapes into hoops by name (sorter) or pattern-block pieces third.
 # Faces of solids: the 3D shape with its flat faces shown as 2D shapes.
 from lessons import set_best, set_support_tools  # noqa: E402
@@ -467,7 +467,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to circle', tool={'k': 'shapes2d', 'shapes': ['circle'], 'show': ['sides', 'vertices']}),
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to rectangle', tool={'k': 'shapes2d', 'shapes': ['rectangle'], 'show': ['sides', 'vertices']}),
         dict(mode='point', prompt='Point to the triangles.', correct_when='Points to A and C', tool={'k': 'shapes2d', 'shapes': ['triangle', 'square', 'right triangle', 'circle'], 'show': ['sides', 'vertices']}),
-        dict(mode='point', prompt='Point to the shapes.', correct_when='Points to Red: 3 triangles. Blue: 3 squares (1 turned). Green: 2 rectangles (1 standing up). ...', tool={'k': 'shapes2d', 'shapes': ['triangle', 'square', 'rectangle', 'circle', {'name': 'square', 'rotate': 45}, {'name': 'rectangle', 'rotate': 90}], 'show': ['sides', 'vertices']}),
+        dict(mode='point', prompt='Point to the shapes.', correct_when='Points to Red: 3 triangles. Blue: 3 squares (2 turned). Green: 2 rectangles (1 standing up). ...', tool={'k': 'shapes2d', 'shapes': ['triangle', 'square', 'rectangle', 'circle', {'name': 'square', 'rotate': 45}, {'name': 'rectangle', 'rotate': 90}], 'show': ['sides', 'vertices']}),
         dict(mode='tap', card='word', prompt='Point to the squares.', choices=['A', 'B', 'C', 'D'], answers=['B', 'C'], correct_when='Points to B and C', tool={'k': 'shapes2d', 'shapes': [{'name': 'square', 'rotate': 20}, 'square', 'rectangle'], 'show': ['sides', 'vertices']}),
         dict(mode='point', prompt='Point to the shapes.', correct_when='Points to red: the 2 triangles · blue: the 2 squares (one turned) · green: the 2 rectangles (one ...', tool={'k': 'sorter', 'items': ['triangle', 'square', 'rectangle', 'circle', 'triangle', 'square', 'rectangle', 'circle'], 'groups': ['triangle', 'square', 'rectangle', 'circle']}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 sides · triangle', tool={'k': 'shapes2d', 'shapes': [{'name': 'triangle', 'regular': False, 'rotate': 90}], 'show': ['sides']}),

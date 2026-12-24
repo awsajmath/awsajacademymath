@@ -29,6 +29,8 @@
   "28301b0f83": "Choice of 2: (5 + 3) × 4 or 5 + (3 × 4)? Student finds which makes 32.",
   "a12647387b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "58280dbe97": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "93344a88e2": "Give the first step: 15 × 24 = 360 is written. Student does 360 − 196."
+  "93344a88e2": "Give the first step: 15 × 24 = 360 is written. Student does 360 − 196.",
+  "1eb5e59148": "Give the first step: 9 − 4 = 5 is written. Student multiplies by 6.",
+  "8bb8a97348": "Give the first row: 64 × 5 = 320 is written. Student finds 64 × 30 and adds."
  }
 }

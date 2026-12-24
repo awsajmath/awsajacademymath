@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Find n first, then divide by 6.",
-   "ask": "How many tables are needed?",
+   "say": "Find n first, then divide by 7.",
+   "ask": "How many benches are needed?",
    "look_for": {
-    "right": "n = 92. 92 ÷ 6 = 15 r 2. Round up: 16 tables.",
-    "mistake": "Writes 15 tables: drops the remainder."
+    "right": "n = 96. 96 ÷ 7 = 13 r 5. Round up: 14 benches.",
+    "mistake": "Writes 13 benches: drops the remainder."
    }
   },
   {
    "n": 27,
-   "say": "Find c first, then divide by 6.",
-   "ask": "How many pages can Saad fill?",
+   "say": "Find c first, then divide by 8.",
+   "ask": "How many pages can Aisha fill?",
    "look_for": {
-    "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
-    "mistake": "Writes 8: rounds up."
+    "right": "c = 76. 76 ÷ 8 = 9 r 4. Drop it: 9 full pages.",
+    "mistake": "Writes 10: rounds up."
    }
   }
  ]

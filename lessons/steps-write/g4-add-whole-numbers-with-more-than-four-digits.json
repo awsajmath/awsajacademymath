@@ -31,16 +31,17 @@
  "warm-2": {
   "goal": "We find: 46,382 rounded to the nearest 1,000.",
   "steps": [
-   "46,382 is between 46,000 and 47,000.",
-   "Mark halfway: 46,500.",
-   "46,382 is before halfway.",
-   "46,382 is nearer 46,000 than 47,000.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 6.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 46,382 rounds to 46,000."
   ],
   "why": "46,382 is before halfway, 46,500, so it is nearer 46,000.",
   "say": [
-   "46,382 is between 46,000 and 47,000.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "46,382 rounds to 46,000."
   ],
   "answer": "46,382 rounds to 46,000."
@@ -83,76 +84,77 @@
   "goal": "We find: 32,461 + 4,352.",
   "steps": [
    "Write 32,461 and 4,352 in columns, ones under ones.",
-   "Ones: 1 + 2 = 3.",
-   "Tens: 6 + 5 = 11. Exchange 10 tens for 1 hundred. Write 1.",
-   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
-   "Thousands: 2 + 4 = 6.",
-   "So ten thousands: 3, and 4,352 has none. 32,461 + 4,352 = 36,813."
+   "Ones: 1 + 2 = 3. Write 3.",
+   "Tens: 6 + 5 = 11. Write 1. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "Thousands: 2 + 4 = 6. Write 6. Ten thousands: only 32,461 has a digit. Write 3.",
+   "So 32,461 + 4,352 = 36,813."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "32,461 + 4,352 = 36,813."
   ],
   "answer": "32,461 + 4,352 = 36,813.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "carry": {}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "____3", "hi": [0], "carry": {}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "___13", "hi": [1], "carry": {"2": "1"}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "__813", "hi": [2], "carry": {"2": "1"}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "36,813", "hi": [3, 4], "carry": {"2": "1"}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "36,813", "carry": {"2": "1"}}]
  },
  "exit-1": {
   "goal": "We find: 54,937 + 23,592.",
   "steps": [
-   "Write 54,937 and 23,592 in columns, ones under ones.",
-   "Ones: 7 + 2 = 9.",
-   "Tens: 3 + 9 = 12. Exchange 10 tens for 1 hundred. Write 2.",
-   "Hundreds: 9 + 5 + 1 = 15. Exchange 10 hundreds for 1 thousand.",
-   "Thousands: 4 + 3 + the exchanged 1 = 8.",
-   "So ten thousands: 5 + 2 = 7. 54,937 + 23,592 = 78,529."
+   "Ones: 7 + 2 = 9. Write 9.",
+   "Tens: 3 + 9 = 12. Write 2. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 9 + 5 + the exchanged 1 = 15. Write 5. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "Ten thousands: 5 + 2 = 7. Write 7.",
+   "So 54,937 + 23,592 = 78,529."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "54,937 + 23,592 = 78,529."
   ],
   "answer": "54,937 + 23,592 = 78,529.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-1": {
-  "goal": "We find: 25,367 + 14,448 = ? Is there an exchange.",
+  "goal": "We find: 25,367 + 14,448.",
   "steps": [
-   "Write 25,367 and 14,448 in columns, ones under ones.",
-   "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten. Write 5.",
-   "Tens: 6 + 4 + 1 = 11. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 3 + 4 + the exchanged 1 = 8.",
-   "Thousands: 5 + 4 = 9.",
-   "So ten thousands: 2 + 1 = 3. 25,367 + 14,448 = 39,815."
+   "Ones: 7 + 8 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 6 + 4 + the exchanged 1 = 11. Write 1. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 4 + the exchanged 1 = 8. Write 8.",
+   "Thousands: 5 + 4 = 9. Write 9.",
+   "Ten thousands: 2 + 1 = 3. Write 3.",
+   "So 25,367 + 14,448 = 39,815."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "25,367 + 14,448 = 39,815."
   ],
-  "answer": "Yes, exchanges in the ones and tens. 25,367 + 14,448 = 39,815."
+  "answer": "25,367 + 14,448 = 39,815."
  },
  "ido-2": {
   "goal": "We find: 324,846 + 12,475.",
   "steps": [
-   "Ones under ones. Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten.",
-   "Tens: 4 + 7 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 8 + 4 + 1 = 13. Exchange 10 hundreds for 1 thousand.",
-   "Thousands: 4 + 2 + the exchanged 1 = 7.",
-   "Ten thousands: 2 + 1 = 3.",
-   "So hundred thousands: 3, and 12,475 has none. 324,846 + 12,475 = 337,321."
+   "Ones: 6 + 5 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 8 + 4 + the exchanged 1 = 13. Write 3. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 2 + the exchanged 1 = 7. Write 7.",
+   "Ten thousands: 2 + 1 = 3. Write 3. Hundred thousands: only 324,846 has a digit. Write 3.",
+   "So 324,846 + 12,475 = 337,321."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "3 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "324,846 + 12,475 = 337,321."
   ],
   "answer": "324,846 + 12,475 = 337,321."
@@ -161,16 +163,17 @@
   "goal": "We find: 4,714 + 4,561.",
   "steps": [
    "Write 4,714 and 4,561 in columns, ones under ones.",
-   "Ones: 4 + 1 = 5.",
-   "Tens: 1 + 6 = 7.",
-   "Hundreds: 7 + 5 = 12. Exchange 10 hundreds for 1 thousand. Write 2.",
-   "So thousands: 4 + 4 + the exchanged 1 = 9. 4,714 + 4,561 = 9,275."
+   "Ones: 4 + 1 = 5. Write 5.",
+   "Tens: 1 + 6 = 7. Write 7.",
+   "Hundreds: 7 + 5 = 12. Write 2. Exchange 10 hundreds for 1 thousand: a small 1 under the thousands.",
+   "Thousands: 4 + 4 + the exchanged 1 = 9. Write 9.",
+   "So 4,714 + 4,561 = 9,275."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "4,714 + 4,561 = 9,275."
   ],
   "answer": "4,714 + 4,561 = 9,275."
@@ -178,58 +181,56 @@
  "wedo-0": {
   "goal": "We find: 8,113 + 3,926.",
   "steps": [
-   "Write 8,113 and 3,926 in columns, ones under ones.",
-   "Ones: 3 + 6 = 9.",
-   "Tens: 1 + 2 = 3.",
-   "Hundreds: 1 + 9 = 10. Exchange 10 hundreds for 1 thousand. Write 0.",
-   "Thousands: 8 + 3 + 1 = 12. Exchange 10 thousands for 1 ten thousand.",
+   "Ones: 3 + 6 = 9. Write 9.",
+   "Tens: 1 + 2 = 3. Write 3.",
+   "Hundreds: 1 + 9 = 10. Write 0. Exchange 10 hundreds for 1 thousand: a small 1 under the thousands.",
+   "Thousands: 8 + 3 + the exchanged 1 = 12. Write 2. Exchange 10 thousands for 1 ten thousand.",
+   "Ten thousands: only the exchanged 1. Write 1.",
    "So 8,113 + 3,926 = 12,039."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "8,113 + 3,926 = 12,039."
   ],
-  "answer": "8,113 + 3,926 = 12,039.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "8,113 + 3,926 = 12,039."
  },
  "youdo-1": {
-  "goal": "We find: 36,458 + 21,327 = ? Is there an exchange.",
+  "goal": "We find: 36,458 + 21,327.",
   "steps": [
-   "Write 36,458 and 21,327 in columns, ones under ones.",
-   "Ones: 8 + 7 = 15. Exchange 10 ones for 1 ten. Write 5.",
-   "Tens: 5 + 2 + the exchanged 1 = 8.",
-   "Hundreds: 4 + 3 = 7.",
-   "Thousands: 6 + 1 = 7.",
-   "So ten thousands: 3 + 2 = 5. 36,458 + 21,327 = 57,785."
+   "Ones: 8 + 7 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 2 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 4 + 3 = 7. Write 7.",
+   "Thousands: 6 + 1 = 7. Write 7.",
+   "Ten thousands: 3 + 2 = 5. Write 5.",
+   "So 36,458 + 21,327 = 57,785."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "36,458 + 21,327 = 57,785."
   ],
-  "answer": "Yes, an exchange in the ones. 36,458 + 21,327 = 57,785.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "36,458 + 21,327 = 57,785."
  },
  "youdo-2": {
   "goal": "We find: 52,764 + 8,349.",
   "steps": [
-   "Write 52,764 and 8,349 in columns, ones under ones.",
-   "Ones: 4 + 9 = 13. Exchange 10 ones for 1 ten. Write 3.",
-   "Tens: 6 + 4 + 1 = 11. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 7 + 3 + 1 = 11. Exchange 10 hundreds for 1 thousand.",
-   "Thousands: 2 + 8 + 1 = 11. Exchange 10 thousands for 1 ten thousand.",
-   "So ten thousands: 5 + the exchanged 1 = 6. 52,764 + 8,349 = 61,113."
+   "Ones: 4 + 9 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 6 + 4 + the exchanged 1 = 11. Write 1. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 7 + 3 + the exchanged 1 = 11. Write 1. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 2 + 8 + the exchanged 1 = 11. Write 1. Exchange 10 thousands for 1 ten thousand.",
+   "Ten thousands: 5 + the exchanged 1 = 6. Write 6.",
+   "So 52,764 + 8,349 = 61,113."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "4 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "52,764 + 8,349 = 61,113."
   ],
   "answer": "52,764 + 8,349 = 61,113."
@@ -237,22 +238,21 @@
  "youdo-3": {
   "goal": "We find: 245,768 + 132,453.",
   "steps": [
-   "Ones: 8 + 3 = 11. Exchange 10 ones for 1 ten. Write 1.",
-   "Tens: 6 + 5 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 7 + 4 + 1 = 12. Exchange 10 hundreds for 1 thousand.",
-   "Thousands: 5 + 2 + the exchanged 1 = 8.",
-   "Ten thousands: 4 + 3 = 7.",
-   "So hundred thousands: 2 + 1 = 3. 245,768 + 132,453 = 378,221."
+   "Ones: 8 + 3 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 6 + 5 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 7 + 4 + the exchanged 1 = 12. Write 2. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 5 + 2 + the exchanged 1 = 8. Write 8.",
+   "Ten thousands: 4 + 3 = 7. Write 7. Hundred thousands: 2 + 1 = 3. Write 3.",
+   "So 245,768 + 132,453 = 378,221."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "3 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "245,768 + 132,453 = 378,221."
   ],
-  "answer": "245,768 + 132,453 = 378,221.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "245,768 + 132,453 = 378,221."
  },
  "wedo-3": {
   "goal": "We find: how many fans there are in total.",
@@ -270,6 +270,366 @@
    "53,640 + 12,930 = 66,570.",
    "There are 66,570 fans in total."
   ],
-  "answer": "66,570 fans."
+  "answer": "66,570 fans.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[53640, "53,640", "r"], [12930, "12,930", "b"]], "top": "66,570"}]}, {"k": "eq", "rows": ["53,640 + 12,930 = 66,570"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many fans there are in total.", "k", 26]}, {"k": "story", "nums": ["53,640", "12,930"], "q": "Find how many fans there are in total."}, {"k": "bar", "rows": [{"parts": [[53640, "53,640", "r"], [12930, "12,930", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[53640, "53,640", "r"], [12930, "12,930", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["53,640 + 12,930 = ?"]}], {"k": "col", "op": "+", "rows": ["53,640", "12,930"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[53640, "53,640", "r"], [12930, "12,930", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["53,640 + 12,930 = ?"]}]]
+ },
+ "pre-1": {
+  "goal": "We find: how many tens and ones are in 12 ones.",
+  "steps": [
+   "10 ones make 1 ten.",
+   "Take 10 ones out of 12. Count the ones that are left: 12 − 10.",
+   "So 12 ones = 1 ten and 2 ones."
+  ],
+  "why": "10 ones can be exchanged for 1 ten.",
+  "say": [
+   "10 ones make 1 ten.",
+   "2 ones are left."
+  ],
+  "answer": "12 ones = 1 ten and 2 ones.",
+  "pic": {
+   "fp": "he9n6b",
+   "see": [
+    ["Draw 12 ones. Put 10 in the first row.", {"k": "arr", "r": 2, "c": 10, "on": 12}],
+    ["Ring the full row of 10. 10 ones make 1 ten.", {"k": "arr", "r": 2, "c": 10, "on": 12, "hr": [0]}],
+    ["So write how many rows of ten there are and how many ones are left.", [{"k": "arr", "r": 2, "c": 10, "on": 12, "hr": [0]}, {"k": "eq", "rows": ["12 ones = ? ten and ? ones"]}]]
+   ]
+  },
+  "fill": ["1", "2"]
+ },
+ "warm-1": {
+  "goal": "We find: 1,000 more than 23,456.",
+  "steps": [
+   "The thousands digit is 3.",
+   "1,000 more is 1 more thousand: 3 + 1 = 4.",
+   "So 23,456 + 1,000 = 24,456."
+  ],
+  "why": "Adding 1,000 changes the thousands digit. Here the others stay the same.",
+  "say": [
+   "Find the thousands digit.",
+   "3 thousands and 1 more is 4."
+  ],
+  "answer": "1,000 more than 23,456 is 24,456.",
+  "pic": {
+   "fp": "1djkxmq",
+   "see": [
+    ["Write 23,456 in the chart.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["23,456"]}],
+    ["1,000 is 1 thousand. Find the thousands digit: 3.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["23,456"], "hl": ["Th"], "ring": [[0, "Th"]]}],
+    ["So write 1 more in the thousands. The other digits stay the same.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["23,456", "2?,456"], "hl": ["Th"]}]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "wedo-2": {
+  "goal": "We find: the number that goes with 5,368 to make 10,000.",
+  "steps": [
+   "5,368 + 2 = 5,370. 5,370 + 30 = 5,400.",
+   "5,400 + 600 = 6,000. 6,000 + 4,000 = 10,000.",
+   "Add the jumps to find the missing number.",
+   "So 2 + 30 + 600 + 4,000 = 4,632. Circle a)."
+  ],
+  "why": "Count up to the next ten, hundred and thousand. The jumps make the missing part.",
+  "say": [
+   "Count up to 10,000.",
+   "Add all the jumps."
+  ],
+  "answer": "a) 5,368 + 4,632 = 10,000.",
+  "pic": {
+   "fp": "13ga5wk",
+   "make": [
+    ["Make 5,368. Add 2 ones to make 10 ones. Exchange them for 1 ten.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 3, "T": 6, "O": 10}], "add": {"O": 2}}],
+    ["Now there are 7 tens. Add 3 tens to make 10 tens. Exchange them for 1 hundred.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 3, "T": 10}], "add": {"T": 3}}],
+    ["Now there are 4 hundreds. Add 6 hundreds to make 10. Exchange them for 1 thousand.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 10}], "add": {"H": 6}}],
+    ["Now there are 6 thousands. Add 4 thousands to make 10,000. How much did you add in all?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 10}], "add": {"Th": 4}}]
+   ],
+   "see": [
+    ["Start at 5,368. Jump 2 to the next ten: 5,370. Then jump 30 to 5,400.", {"k": "open", "stops": ["5,368", "5,370", "5,400", "", ""], "jumps": [[0, 1, "2"], [1, 2, "30"]]}],
+    ["Jump 600 to the next thousand: 6,000.", {"k": "open", "stops": ["5,368", "5,370", "5,400", "6,000", ""], "jumps": [[0, 1, "2"], [1, 2, "30"], [2, 3, "600"]]}],
+    ["Jump 4,000 to 10,000. Now you are there.", {"k": "open", "stops": ["5,368", "5,370", "5,400", "6,000", "10,000"], "jumps": [[0, 1, "2"], [1, 2, "30"], [2, 3, "600"], [3, 4, "4,000"]]}],
+    ["So add the 4 jumps. Circle the total.", [{"k": "open", "stops": ["5,368", "5,370", "5,400", "6,000", "10,000"], "jumps": [[0, 1, "2"], [1, 2, "30"], [2, 3, "600"], [3, 4, "4,000"]]}, {"k": "eq", "rows": ["2 + 30 + 600 + 4,000 = ?"]}]]
+   ]
+  },
+  "note": "The jumps on the line are not to scale. They are a sketch."
+ },
+ "youdo-4": {
+  "goal": "We decide: which sums are greater than 50,000?",
+  "steps": [
+   "a) 23,000 + 26,500 = 49,500. Less. No.",
+   "b) 31,250 + 19,800 = 51,050. Greater. Yes.",
+   "c) 40,009 + 9,991 = 50,000. Equal, not greater. No.",
+   "d) 28,600 + 22,500 = 51,100. Greater. Yes.",
+   "So circle b) and d)."
+  ],
+  "why": "Greater than 50,000 does not include 50,000.",
+  "say": [
+   "Add, then compare with 50,000.",
+   "Equal is not greater."
+  ],
+  "answer": "b) 51,050 and d) 51,100 are greater than 50,000.",
+  "pic": {
+   "fp": "1j32kis",
+   "make": [
+    ["Make a) 23,000 + 26,500. 50,000 is 5 ten thousands. Do you have 5 ten thousands?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "Th": 3}, {"TTh": 2, "Th": 6, "H": 5}]}],
+    ["Make b) 31,250 + 19,800. Exchange 10 thousands for 1 ten thousand. Is there more than 50,000?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 1, "H": 2, "T": 5}, {"TTh": 1, "Th": 9, "H": 8}]}],
+    ["Make c) 40,009 + 9,991. Start with the ones. Exchange every 10. Is there more than 50,000?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "O": 9}, {"Th": 9, "H": 9, "T": 9, "O": 1}]}],
+    ["Make d) 28,600 + 22,500. Exchange 10 thousands. Is there more than 50,000?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "Th": 8, "H": 6}, {"TTh": 2, "Th": 2, "H": 5}]}]
+   ],
+   "see": [
+    ["a) 23,000 + 26,500 = 49,500. Put it on the line. Which side of 50,000 is it?", {"k": "line", "lo": 49000, "hi": 52000, "step": 250, "lab": 1000, "ring": [50000], "pts": [[49500, "a"]]}],
+    ["b) 31,250 + 19,800 = 51,050. Which side of 50,000 is it?", {"k": "line", "lo": 49000, "hi": 52000, "step": 250, "lab": 1000, "ring": [50000], "pts": [[51050, "b"]]}],
+    ["c) 40,009 + 9,991 = 50,000. Look where it lands.", {"k": "line", "lo": 49000, "hi": 52000, "step": 250, "lab": 1000, "ring": [50000], "pts": [[50000, "c"]]}],
+    ["d) 28,600 + 22,500 = 51,100. Which side of 50,000 is it?", {"k": "line", "lo": 49000, "hi": 52000, "step": 250, "lab": 1000, "ring": [50000], "pts": [[51100, "d"]]}],
+    ["So circle every sum that is greater than 50,000.", {"k": "cards", "items": ["a) 23,000 + 26,500", "b) 31,250 + 19,800", "c) 40,009 + 9,991", "d) 28,600 + 22,500"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how much the school spends in total.",
+  "steps": [
+   "Ones: 0 + 5 = 5. Tens: 5 + 7 = 12. Write 2, exchange 10 tens.",
+   "Hundreds: 4 + 6 + 1 = 11. Write 1, exchange 10 hundreds.",
+   "Thousands: 3 + 8 + 1 = 12. Write 2, exchange 10 thousands.",
+   "So 23,450 + 8,675 = 32,125. The school spends QR 32,125."
+  ],
+  "why": "The laptops and the tablets are 2 parts of one total.",
+  "say": [
+   "Line up the ones.",
+   "Exchange 10 for 1.",
+   "Add the exchanged 1."
+  ],
+  "answer": "The school spends QR 32,125 in total.",
+  "pic": {
+   "fp": "l10h4e",
+   "make": [
+    ["Make 23,450 and 8,675 with counters, one row for each.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "Th": 3, "H": 4, "T": 5}, {"Th": 8, "H": 6, "T": 7, "O": 5}]}],
+    ["Push the rows together. There are 12 tens. Exchange 10 tens for 1 hundred.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "Th": 11, "H": 10, "T": 12, "O": 5}]}],
+    ["Now there are 11 hundreds. Exchange 10 hundreds for 1 thousand.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "Th": 11, "H": 11, "T": 2, "O": 5}], "add": {"H": 1}}],
+    ["Now there are 12 thousands. Exchange 10 of them for 1 ten thousand. Read the total.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "Th": 12, "H": 1, "T": 2, "O": 5}], "add": {"Th": 1}}]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 23,450 and QR 8,675.", {"k": "story", "nums": ["QR 23,450", "QR 8,675"], "q": "How much does the school spend in total?"}],
+    ["Draw the 2 parts in one bar. The total is the whole bar.", {"k": "bar", "rows": [{"parts": [[23450, "23,450"], [8675, "8,675", "g"]], "top": "?", "under": [[0, 0, "laptops"], [1, 1, "tablets"]]}]}],
+    ["Add in columns from the ones. 5 + 7 = 12 tens. Write 2 and exchange 10 tens for 1 hundred.", {"k": "col", "op": "+", "rows": ["23,450", "8,675"], "heads": true, "ans": "___25", "carry": {"2": "1"}, "hi": [1]}],
+    ["4 + 6 + 1 = 11 hundreds. Write 1 and exchange 10 hundreds for 1 thousand.", {"k": "col", "op": "+", "rows": ["23,450", "8,675"], "heads": true, "ans": "__125", "carry": {"2": "1", "3": "1"}, "hi": [2]}],
+    ["So add the thousands and the ten thousands. Write the total.", {"k": "col", "op": "+", "rows": ["23,450", "8,675"], "heads": true, "ans": "??125", "carry": {"2": "1", "3": "1"}, "hi": [3, 4]}]
+   ]
+  },
+  "fill": ["2", "3"]
+ },
+ "youdo-6": {
+  "goal": "We find: how many fans come in total.",
+  "steps": [
+   "Add match 1 and match 2: 35,480 + 32,490 = 67,970.",
+   "Then add match 3.",
+   "So 67,970 + 42,630 = 110,600. 110,600 fans come in total."
+  ],
+  "why": "Add 2 numbers first. Then add the third.",
+  "say": [
+   "Add match 1 and match 2.",
+   "Then add match 3."
+  ],
+  "answer": "110,600 fans come in total.",
+  "pic": {
+   "fp": "18tiqlh",
+   "make": [
+    ["Make match 1 and match 2 with counters: 35,480 and 32,490.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"TTh": 3, "Th": 5, "H": 4, "T": 8}, {"TTh": 3, "Th": 2, "H": 4, "T": 9}]}],
+    ["Push them together. Exchange 10 tens for 1 hundred. You have 67,970.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"TTh": 6, "Th": 7, "H": 9, "T": 7}]}],
+    ["Make match 3 under it: 42,630.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"TTh": 6, "Th": 7, "H": 9, "T": 7}, {"TTh": 4, "Th": 2, "H": 6, "T": 3}]}],
+    ["Push them together. Start with the tens. Exchange every 10 for 1. Read the total.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"TTh": 10, "Th": 9, "H": 15, "T": 10}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 35,480, 32,490 and 42,630.", {"k": "story", "nums": ["35,480", "32,490", "42,630"], "q": "How many fans come in total?"}],
+    ["Draw one bar with 3 parts, one for each match.", {"k": "bar", "rows": [{"parts": [[35480, "35,480"], [32490, "32,490", "g"], [42630, "42,630", "p"]], "top": "?", "under": [[0, 0, "match 1"], [1, 1, "match 2"], [2, 2, "match 3"]]}]}],
+    ["Add match 1 and match 2 first: 35,480 + 32,490 = 67,970.", [{"k": "bar", "rows": [{"parts": [[35480, "35,480"], [32490, "32,490", "g"], [42630, "42,630", "p"]], "top": "?", "under": [[0, 1, "67,970"]]}]}, {"k": "col", "op": "+", "rows": ["35,480", "32,490"], "ans": "67,970", "carry": {"2": "1"}}]],
+    ["So add match 3 to 67,970. Write the total.", [{"k": "bar", "rows": [{"parts": [[35480, "35,480"], [32490, "32,490", "g"], [42630, "42,630", "p"]], "top": "?", "under": [[0, 1, "67,970"]]}]}, {"k": "col", "op": "+", "rows": ["67,970", "42,630"], "ans": "?"}]]
+   ]
+  },
+  "fill": ["110,600", "110,600"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is it true that 17,654 + 2,935 = 47,004?",
+  "steps": [
+   "2,935 has 2 thousands. Fatima wrote the 2 in the ten thousands.",
+   "Line up the ones. 4 + 5 = 9 ones. 5 + 3 = 8 tens.",
+   "6 + 9 = 15 hundreds. Write 5. Exchange 10 hundreds for 1 thousand.",
+   "7 + 2 + 1 = 10 thousands. Write 0. Exchange for 1 ten thousand.",
+   "So 17,654 + 2,935 = 20,589, not 47,004. Circle False."
+  ],
+  "why": "We can add digits only when they have the same place value.",
+  "say": [
+   "Line up the ones.",
+   "2 is in the thousands.",
+   "The sum is 20,589."
+  ],
+  "answer": "False. Fatima did not line up the digits. 17,654 + 2,935 = 20,589.",
+  "pic": {
+   "fp": "8z6m8n",
+   "make": [
+    ["Build 17,654 with counters. Build 2,935 under it. Look: 2 counters go in the thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 7, "H": 6, "T": 5, "O": 4}, {"TTh": 0, "Th": 2, "H": 9, "T": 3, "O": 5}]}],
+    ["Push each column together. Look at the hundreds: 6 + 9 = ?", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 9, "H": 15, "T": 8, "O": 9}]}, {"k": "eq", "rows": ["6 + 9 = ?"]}]],
+    ["6 + 9 = 15. This is 10 or more hundreds.", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 9, "H": 15, "T": 8, "O": 9}]}, {"k": "eq", "rows": ["6 + 9 = 15"]}]],
+    ["Exchange 10 hundreds for 1 thousand. Now count the thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 10, "H": 5, "T": 8, "O": 9}], "add": {"Th": 1}}],
+    ["10 or more in a column again? Exchange again. Then read the total.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 10, "H": 5, "T": 8, "O": 9}]}]
+   ],
+   "see": [
+    ["Look at Fatima's work. The 2 of 2,935 is under the ten thousands.", {"k": "own", "marks": [["ring", 56, 150, 52, 56]]}],
+    ["Read 2,935: 2 thousands. Write the 2 in the thousands column. Line up the ones.", {"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["ring", 112, 86, 52, 122]]}],
+    ["Add the ones: 4 + 5 = ? Add the tens: 5 + 3 = ?", {"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["ring", 280, 86, 52, 186], ["ring", 224, 86, 52, 186], ["t", 306, 244, "?", "b", 34], ["t", 250, 244, "?", "b", 34]]}],
+    ["4 + 5 = 9 and 5 + 3 = 8. Write 9 ones and 8 tens.", {"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["ring", 280, 86, 52, 186], ["ring", 224, 86, 52, 186], ["t", 306, 244, "9", "b", 34], ["t", 250, 244, "8", "b", 34]]}],
+    ["Now add the hundreds: 6 + 9 = ?", {"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["ring", 168, 86, 52, 186], ["t", 306, 244, "9", "b", 34], ["t", 250, 244, "8", "b", 34], ["t", 194, 244, "?", "b", 34]]}],
+    ["6 + 9 = 15. Write 5. The small 1 is 1 new thousand.", {"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["t", 194, 244, "5", "b", 34], ["t", 250, 244, "8", "b", 34], ["t", 306, 244, "9", "b", 34], ["t", 121, 98, "1", "r", 18], ["ring", 168, 86, 52, 186]]}],
+    ["So add the 1 new thousand too and finish. Is the sum 47,004? Circle.", [{"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["t", 194, 244, "5", "b", 34], ["t", 250, 244, "8", "b", 34], ["t", 306, 244, "9", "b", 34], ["t", 121, 98, "1", "r", 18], ["ring", 56, 86, 52, 186], ["ring", 112, 86, 52, 186]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    0,
+    3,
+    5,
+    6,
+    6
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 56, 150, 52, 56]]},
+    {"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["ring", 280, 86, 52, 186], ["ring", 224, 86, 52, 186], ["t", 306, 244, "9", "b", 34], ["t", 250, 244, "8", "b", 34]]},
+    {"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["t", 194, 244, "5", "b", 34], ["t", 250, 244, "8", "b", 34], ["t", 306, 244, "9", "b", 34], ["t", 121, 98, "1", "r", 18], ["ring", 168, 86, 52, 186]]},
+    [{"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["t", 194, 244, "5", "b", 34], ["t", 250, 244, "8", "b", 34], ["t", 306, 244, "9", "b", 34], ["t", 121, 98, "1", "r", 18], ["ring", 56, 86, 52, 186], ["ring", 112, 86, 52, 186], ["t", 138, 244, "0", "b", 34], ["t", 65, 98, "1", "r", 18]]}, {"k": "cards", "items": ["True", "False"]}],
+    [{"k": "own", "marks": [["fill", 60, 4, 280, 42, "w"], ["t", 194, 26, "Lined up", "b", 26], ["fill", 56, 148, 52, 60, "w"], ["fill", 112, 148, 52, 60, "w"], ["fill", 168, 148, 52, 60, "w"], ["fill", 224, 148, 52, 60, "w"], ["fill", 280, 148, 52, 60, "w"], ["fill", 56, 212, 52, 60, "w"], ["fill", 112, 212, 52, 60, "w"], ["fill", 168, 212, 52, 60, "w"], ["fill", 224, 212, 52, 60, "w"], ["fill", 280, 212, 52, 60, "w"], ["t", 138, 180, "2", "n", 34], ["t", 194, 180, "9", "n", 34], ["t", 250, 180, "3", "n", 34], ["t", 306, 180, "5", "n", 34], ["t", 194, 244, "5", "b", 34], ["t", 250, 244, "8", "b", 34], ["t", 306, 244, "9", "b", 34], ["t", 121, 98, "1", "r", 18], ["t", 138, 244, "0", "b", 34], ["t", 65, 98, "1", "r", 18], ["t", 82, 244, "2", "b", 34]]}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is it true that 46,375 + 28,519 = 74,884?",
+  "steps": [
+   "Ones: 5 + 9 = 14. Write 4. Exchange 10 ones for 1 ten.",
+   "Tens: 7 + 1 + 1 = 9. Khadija wrote 8. The new ten is missing.",
+   "Hundreds: 3 + 5 = 8.",
+   "Thousands: 6 + 8 = 14. Write 4. Exchange. Ten thousands: 4 + 2 + 1 = 7.",
+   "So 46,375 + 28,519 = 74,894, not 74,884. Circle False."
+  ],
+  "why": "The exchanged ten is part of the number. We must add it.",
+  "say": [
+   "14 is 1 ten and 4 ones.",
+   "Add the new ten.",
+   "The sum is 74,894."
+  ],
+  "answer": "False. Khadija did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
+  "pic": {
+   "fp": "1o5unzl",
+   "make": [
+    ["Build 46,375 with counters. Build 28,519 under it. Line up the ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 6, "H": 3, "T": 7, "O": 5}, {"TTh": 2, "Th": 8, "H": 5, "T": 1, "O": 9}]}],
+    ["Push the ones together: 5 + 9 = ?", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 6, "H": 3, "T": 7, "O": 14}, {"TTh": 2, "Th": 8, "H": 5, "T": 1, "O": 0}]}, {"k": "eq", "rows": ["5 + 9 = ?"]}]],
+    ["5 + 9 = 14. This is more than 10.", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 6, "H": 3, "T": 7, "O": 14}, {"TTh": 2, "Th": 8, "H": 5, "T": 1, "O": 0}]}, {"k": "eq", "rows": ["5 + 9 = 14"]}]],
+    ["Exchange 10 ones for 1 ten. Put the new ten in the tens column.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 6, "H": 3, "T": 8, "O": 4}, {"TTh": 2, "Th": 8, "H": 5, "T": 1, "O": 0}], "add": {"T": 1}}],
+    ["Push the tens together. Do not forget the new ten. Khadija has 8 tens. Do you?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 6, "H": 3, "T": 9, "O": 4}, {"TTh": 2, "Th": 8, "H": 5, "T": 0, "O": 0}], "add": {"T": 1}}]
+   ],
+   "see": [
+    ["Add the ones: 5 + 9 = ?", {"k": "own", "marks": [["ring", 280, 40, 52, 186], ["t", 306, 196, "?", "b", 34]]}],
+    ["5 + 9 = 14. Write 4. Write the exchanged 1 ten over the tens.", {"k": "own", "marks": [["ring", 280, 40, 52, 186], ["t", 306, 196, "4", "b", 34], ["t", 233, 54, "1", "r", 18]]}],
+    ["Khadija's sum, 74,884, has 8 tens. 7 + 1 = ?", {"k": "own", "marks": [["ring", 224, 40, 52, 186], ["t", 306, 196, "4", "b", 34], ["t", 250, 196, "?", "r", 34], ["t", 233, 54, "1", "r", 18]]}],
+    ["7 + 1 = 8. Look at the small 1. Did Khadija add it?", {"k": "own", "marks": [["ring", 224, 40, 52, 186], ["t", 306, 196, "4", "b", 34], ["t", 250, 196, "8", "r", 34], ["t", 233, 54, "1", "r", 18]]}],
+    ["Add all 3 numbers in the tens column: 7 + 1 + 1.", {"k": "own", "marks": [["ring", 224, 40, 52, 186], ["t", 306, 196, "4", "b", 34], ["t", 250, 196, "?", "b", 34], ["t", 233, 54, "1", "r", 18]]}],
+    ["So decide: is 74,884 right? Circle. Then finish the sum.", [{"k": "own", "marks": [["ring", 224, 40, 52, 186], ["t", 306, 196, "4", "b", 34], ["t", 250, 196, "?", "b", 34], ["t", 233, 54, "1", "r", 18]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 280, 40, 52, 186], ["t", 233, 54, "1", "r", 18], ["t", 306, 196, "4", "b", 34]]},
+    {"k": "own", "marks": [["ring", 224, 40, 52, 186], ["t", 233, 54, "1", "r", 18], ["t", 306, 196, "4", "b", 34], ["t", 250, 196, "9", "b", 34]]},
+    {"k": "own", "marks": [["ring", 168, 40, 52, 186], ["t", 233, 54, "1", "r", 18], ["t", 306, 196, "4", "b", 34], ["t", 250, 196, "9", "b", 34], ["t", 194, 196, "8", "b", 34]]},
+    {"k": "own", "marks": [["ring", 112, 40, 52, 186], ["ring", 56, 40, 52, 186], ["t", 233, 54, "1", "r", 18], ["t", 65, 54, "1", "r", 18], ["t", 306, 196, "4", "b", 34], ["t", 250, 196, "9", "b", 34], ["t", 194, 196, "8", "b", 34], ["t", 138, 196, "4", "b", 34], ["t", 82, 196, "7", "b", 34]]},
+    [{"k": "own", "marks": [["ring", 224, 40, 52, 186], ["t", 233, 54, "1", "r", 18], ["t", 65, 54, "1", "r", 18], ["t", 306, 196, "4", "b", 34], ["t", 250, 196, "9", "b", 34], ["t", 194, 196, "8", "b", 34], ["t", 138, 196, "4", "b", 34], ["t", 82, 196, "7", "b", 34]]}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 43,215 + 25,432.",
+  "steps": [
+   "Ones: 5 + 2 = 7. Tens: 1 + 3 = 4.",
+   "Hundreds: 2 + 4 = 6.",
+   "Thousands: 3 + 5 = 8.",
+   "Ten thousands: 4 + 2 = 6.",
+   "So 43,215 + 25,432 = 68,647."
+  ],
+  "why": "We add digits with the same place value. No column makes 10.",
+  "say": [
+   "Start with the ones.",
+   "No exchange.",
+   "The total is 68,647."
+  ],
+  "answer": "43,215 + 25,432 = 68,647.",
+  "pic": {
+   "fp": "w7jo1l",
+   "make": [
+    ["Build 43,215 with counters. Build 25,432 under it. Line up the ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 3, "H": 2, "T": 1, "O": 5}, {"TTh": 2, "Th": 5, "H": 4, "T": 3, "O": 2}]}],
+    ["Push the ones together: 5 + 2 = ?", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 3, "H": 2, "T": 1, "O": 7}, {"TTh": 2, "Th": 5, "H": 4, "T": 3, "O": 0}]}, {"k": "eq", "rows": ["5 + 2 = ?"]}]],
+    ["5 + 2 = 7. This is less than 10. No exchange.", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 3, "H": 2, "T": 1, "O": 7}, {"TTh": 2, "Th": 5, "H": 4, "T": 3, "O": 0}]}, {"k": "eq", "rows": ["5 + 2 = 7"]}]],
+    ["Push the tens together: 1 + 3 = ?", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 3, "H": 2, "T": 4, "O": 7}, {"TTh": 2, "Th": 5, "H": 4, "T": 0, "O": 0}]}, {"k": "eq", "rows": ["1 + 3 = ?"]}]],
+    ["1 + 3 = 4. Go on with the other columns. Read the total.", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 3, "H": 2, "T": 4, "O": 7}, {"TTh": 2, "Th": 5, "H": 4, "T": 0, "O": 0}]}, {"k": "eq", "rows": ["1 + 3 = 4"]}]]
+   ],
+   "see": [
+    ["The digits are lined up. Start with the ones: 5 + 2 = ?", {"k": "own", "marks": [["ring", 280, 40, 52, 186], ["t", 306, 196, "?", "b", 34]]}],
+    ["5 + 2 = 7. Write 7 ones.", {"k": "own", "marks": [["ring", 280, 40, 52, 186], ["t", 306, 196, "7", "b", 34]]}],
+    ["Add the tens: 1 + 3 = ?", {"k": "own", "marks": [["ring", 224, 40, 52, 186], ["t", 306, 196, "7", "b", 34], ["t", 250, 196, "?", "b", 34]]}],
+    ["1 + 3 = 4. Write 4 tens.", {"k": "own", "marks": [["ring", 224, 40, 52, 186], ["t", 306, 196, "7", "b", 34], ["t", 250, 196, "4", "b", 34]]}],
+    ["Add the hundreds: 2 + 4 = ?", {"k": "own", "marks": [["ring", 168, 40, 52, 186], ["t", 306, 196, "7", "b", 34], ["t", 250, 196, "4", "b", 34], ["t", 194, 196, "?", "b", 34]]}],
+    ["2 + 4 = 6. Every sum is less than 10. No exchange.", {"k": "own", "marks": [["ring", 168, 40, 52, 186], ["t", 306, 196, "7", "b", 34], ["t", 250, 196, "4", "b", 34], ["t", 194, 196, "6", "b", 34]]}],
+    ["So add the thousands. Then add the ten thousands. Read the total.", {"k": "own", "marks": [["ring", 112, 40, 52, 186], ["ring", 56, 40, 52, 186], ["t", 306, 196, "7", "b", 34], ["t", 250, 196, "4", "b", 34], ["t", 194, 196, "6", "b", 34], ["t", 138, 196, "?", "b", 34], ["t", 82, 196, "?", "b", 34]]}]
+   ]
+  },
+  "fill": ["8", "6"],
+  "mid": {"4": ["6"]}
+ },
+ "youdo-8": {
+  "goal": "We find: 36,748 + 25,167.",
+  "steps": [
+   "Ones: 8 + 7 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 6 + the exchanged 1 = 11. Write 1. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 7 + 1 + the exchanged 1 = 9. Write 9.",
+   "Thousands: 6 + 5 = 11. Write 1. Exchange 10 thousands for 1 ten thousand.",
+   "Ten thousands: 3 + 2 + the exchanged 1 = 6. Write 6.",
+   "So 36,748 + 25,167 = 61,915."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "36,748 + 25,167 = 61,915."
+  ],
+  "answer": "36,748 + 25,167 = 61,915."
+ },
+ "youdo-9": {
+  "goal": "We find: 184,250 + 63,980.",
+  "steps": [
+   "Ones: 0 + 0 = 0. Write 0.",
+   "Tens: 5 + 8 = 13. Write 3. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 2 + 9 + the exchanged 1 = 12. Write 2. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "Ten thousands: 8 + 6 = 14. Write 4. Exchange 10 ten thousands for 1 hundred thousand.",
+   "Hundred thousands: 1 + the exchanged 1 = 2. Write 2.",
+   "So 184,250 + 63,980 = 248,230."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "184,250 + 63,980 = 248,230."
+  ],
+  "answer": "184,250 + 63,980 = 248,230."
+ },
+ "youdo-10": {
+  "goal": "We find: how many visitors come in total.",
+  "steps": [
+   "Read the story two times.",
+   "The parts are 47,385 and 38,940. The total is the whole.",
+   "Add the parts: write 47,385 + 38,940 in columns, ones under ones.",
+   "So 47,385 + 38,940 = 86,325. 86,325 visitors come in total."
+  ],
+  "why": "We join 2 parts to find the whole, so we add.",
+  "say": [
+   "Total means add the parts.",
+   "Line up the ones.",
+   "86,325 visitors come in total."
+  ],
+  "answer": "86,325 visitors come in total.",
+  "pic": {"make": [["Build 47,385 with counters. Build 38,940 under it. Line up the ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 7, "H": 3, "T": 8, "O": 5}, {"TTh": 3, "Th": 8, "H": 9, "T": 4, "O": 0}]}], ["Push each column together. Look for 10 or more: tens, hundreds and thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 15, "H": 12, "T": 12, "O": 5}]}], ["Exchange 10 tens for 1 hundred.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 15, "H": 13, "T": 2, "O": 5}], "add": {"H": 1}}], ["Exchange 10 hundreds. Then exchange 10 thousands. Read the total.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 15, "H": 13, "T": 2, "O": 5}]}]], "see": [["Read the story two times. Circle 47,385 and 38,940.", {"k": "story", "nums": ["47,385 in May", "38,940 in June"], "q": "How many visitors come in total?"}], ["Draw one bar with 2 parts: May and June. The whole is ?.", {"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}], ["Line up the ones. 5 + 0 = 5. 8 + 4 = 12: write 2 and exchange 10 tens for 1 hundred.", {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "25", "carry": {"2": "1"}, "heads": true}], ["So add the hundreds, the thousands and the ten thousands. Write the total.", [{"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}, {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "?"}]]], "write": [{"k": "story", "nums": ["47,385 in May", "38,940 in June"], "q": "How many visitors come in total?"}, {"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}, {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "?", "heads": true}, [{"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}, {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "?"}]]}
  }
 }

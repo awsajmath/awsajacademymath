@@ -1,0 +1,560 @@
+{
+ "id": "G1_Lines_of_symmetry_on_shapes",
+ "module": "g1_lines_of_symmetry_on_shapes",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Sara and Ali each drew a line of symmetry. Are both lines right? Circle Yes or No.\",\n svg=svg.side_by_side(paper(6, 6, 26, draw=[dict(p=[(3, 1), (5, 5), (1, 5)], fill=\"yellow\")], vline=3, write=False),\n paper(6, 6, 26, draw=[dict(p=[(0.5, 1.5), (5.5, 1.5), (5.5, 4.5), (0.5, 4.5)], fill=\"blue\")], vline=3, write=False), gap=30),\n work=yes_no(), a=\"Yes. Both lines are vertical and both sides are equal.\",\n notes=\"ASK: 'Each child drew a shape with a vertical line of symmetry. Are they both correct?' Count squares on each side of the line: the same. SAY: 'Both sides are equal, so both are correct.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;rectangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 9, &quot;shapes&quot;: [[[1, 0], [2, 2], [0, 2]], [[4, 0], [8, 0], [8, 2], [4, 2]]], &quot;show&quot;: [&quot;sides&quot;], &quot;label&quot;: &quot;Count the pegs on each side of the line&quot;}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;rectangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;], &quot;task&quot;: {&quot;t&quot;: &quot;fold&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;rectangle&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem we check the lines Sara and Ali drew.</p><h4>Teaching point</h4><p>Different shapes can both have a vertical line of symmetry; count the squares on each side.</p><h4>How to do it</h4><ol><li>I count the squares on each side.</li><li>Yes.</li><li>Both lines are vertical.</li><li>Both sides are equal.</li></ol><h4>Teacher words</h4><p>“Are both children correct? How do you know?”</p><h4>Students say</h4><p>“I count the squares on each side. Yes. Both lines are vertical. Both sides are equal.”</p><h4>ELL access</h4><p>Students say: “I *count the squares* / on each side. | [Yes]. Both lines are vertical. / Both sides are equal.”</p><h4>Tier 2-3 access</h4><p>Fewer: Sara's line only. Count the squares on each side, then Ali's.</p><h4>Watch for</h4><p>Thinking the triangle is wrong because it has a point at the top. Response: “Count each side. Equal?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;rectangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Copy both shapes on squared paper.</li><li>Count the squares left of the line and right of the line.</li><li>Check if each side has the same number.</li></ol><h5>Visual</h5><ol><li>Shade the squares on each side of each line.</li><li>Count them.</li><li>Compare the two sides.</li></ol><h5>Teacher words</h5><p>“Both sides are equal, so both lines are lines of symmetry.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: are both right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes: Yes. Both lines are vertical and both sides are equal.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;rectangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: are both lines right?",
+    "steps": [
+     "Both lines are vertical.",
+     "Yellow shape: the 2 sides match.",
+     "Blue shape: the 2 sides match.",
+     "So Yes, both lines are right."
+    ],
+    "why": "Different shapes can have a vertical line of symmetry.",
+    "say": [
+     "Both lines are vertical.",
+     "The 2 sides match.",
+     "Both are right."
+    ],
+    "answer": "Yes. Both lines are vertical and both sides are equal.",
+    "pic": {
+     "fp": "10egnq8",
+     "make": [
+      [
+       "Copy the yellow shape on squared paper. Cut it out.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         180,
+         180
+        ]
+       }
+      ],
+      [
+       "Fold it on the line. Do the 2 sides match?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          90,
+          6,
+          90,
+          174,
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         180,
+         180
+        ]
+       }
+      ],
+      [
+       "Copy the blue shape. Cut it out.",
+       {
+        "k": "own",
+        "crop": [
+         210,
+         0,
+         180,
+         180
+        ]
+       }
+      ],
+      [
+       "Fold it on the line. Do the 2 sides match?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          300,
+          6,
+          300,
+          174,
+          "r"
+         ]
+        ],
+        "crop": [
+         210,
+         0,
+         180,
+         180
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 shapes. Trace each line. Is it vertical?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          90,
+          6,
+          90,
+          174,
+          "r"
+         ],
+         [
+          "line",
+          300,
+          6,
+          300,
+          174,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Yellow shape: count the squares from the line to each bottom corner.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          90,
+          190,
+          38,
+          190,
+          "r"
+         ],
+         [
+          "arrow",
+          90,
+          190,
+          142,
+          190,
+          "r"
+         ],
+         [
+          "t",
+          60,
+          210,
+          "?",
+          "b",
+          22
+         ],
+         [
+          "t",
+          120,
+          210,
+          "?",
+          "b",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         390,
+         226
+        ]
+       }
+      ],
+      [
+       "It is 2 squares on the left and on the right.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          90,
+          190,
+          38,
+          190,
+          "r"
+         ],
+         [
+          "arrow",
+          90,
+          190,
+          142,
+          190,
+          "r"
+         ],
+         [
+          "t",
+          60,
+          210,
+          "2",
+          "r",
+          22
+         ],
+         [
+          "t",
+          120,
+          210,
+          "2",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         390,
+         226
+        ]
+       }
+      ],
+      [
+       "Blue shape: count the squares from the line to each side.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          300,
+          190,
+          235,
+          190,
+          "r"
+         ],
+         [
+          "arrow",
+          300,
+          190,
+          365,
+          190,
+          "r"
+         ],
+         [
+          "t",
+          266,
+          210,
+          "?",
+          "b",
+          22
+         ],
+         [
+          "t",
+          334,
+          210,
+          "?",
+          "b",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         390,
+         226
+        ]
+       }
+      ],
+      [
+       "It is 2 and a half squares on the left and on the right.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          300,
+          190,
+          235,
+          190,
+          "r"
+         ],
+         [
+          "arrow",
+          300,
+          190,
+          365,
+          190,
+          "r"
+         ],
+         [
+          "t",
+          300,
+          210,
+          "2 and a half each side",
+          "r",
+          15
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         390,
+         226
+        ]
+       }
+      ],
+      [
+       "So are both lines right? Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "h": 190
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Check both lines.",
+    "ask": "Are both lines in the middle?",
+    "right": "Yes. Both lines are vertical and both sides are equal.",
+    "mistake": "Says only one can be right."
+   },
+   "materials": "1 sheet of grid paper"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Rashid says this picture is symmetrical. Is Rashid right? Circle Yes or No.\",\n svg=pic(HEX, 210, \"grey\", dots=[(-0.38, -0.4, RED), (0.38, -0.4, RED), (-0.38, 0.4, \"#2f6fd1\"), (0.38, 0.4, \"#f2c418\")], vline=0, write=False),\n work=yes_no() + frame(f'The dots do not {GAPS}'), a=\"No. The hexagon shape is symmetrical, but the bottom dots do not match, so the picture is not.\",\n notes=\"SAY: 'Rashid knows a hexagon is symmetrical.' ASK: 'Fold on the line. Does blue land on blue?' (No, blue lands on yellow.) SAY: 'The outline matches, but the picture does not.' ASK: 'How could we make it symmetrical?' (Make the 2 bottom dots the same color.)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;hexagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;symmetry&quot;, &quot;shape&quot;: &quot;hexagon&quot;, &quot;line&quot;: &quot;vertical&quot;}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Left&quot;, &quot;Right&quot;, &quot;Match?&quot;], &quot;rows&quot;: [&quot;shape&quot;, &quot;top dot&quot;, &quot;bottom dot&quot;], &quot;data&quot;: [[&quot;half&quot;, &quot;half&quot;, &quot;?&quot;], [&quot;red&quot;, &quot;red&quot;, &quot;?&quot;], [&quot;blue&quot;, &quot;yellow&quot;, &quot;?&quot;]], &quot;corner&quot;: &quot;Part&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Part&quot;, &quot;Left&quot;, &quot;Right&quot;, &quot;Match?&quot;], &quot;rows&quot;: [[&quot;shape&quot;, &quot;half&quot;, &quot;half&quot;, &quot;yes@1&quot;], [&quot;top dot&quot;, &quot;red&quot;, &quot;red&quot;, &quot;yes@2&quot;], [&quot;bottom dot&quot;, &quot;blue&quot;, &quot;yellow&quot;, &quot;no@3&quot;]], &quot;hl&quot;: [-1, 0, 1, 2, -1], &quot;say&quot;: [&quot;Check {each part} of the picture on both sides of the line.&quot;, &quot;The 2 halves of the shape |match|.&quot;, &quot;The top dots are red and red. They |match|.&quot;, &quot;The bottom dots are blue and yellow. They ~do not match~.&quot;, &quot;[No]. Rashid is not right. The dots do not [match]. // Every part has to match. // Check the shape. Check the dots *too*.&quot;], &quot;eq&quot;: [&quot;Symmetrical?&quot;, &quot;No&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem we check if Rashid is right.</p><h4>Teaching point</h4><p>The outline can be symmetrical but the picture not: the dots must match too.</p><h4>How to do it</h4><ol><li>The dots must match too.</li><li>No.</li><li>The shape matches.</li><li>The bottom dots do not match.</li></ol><h4>Teacher words</h4><p>“Fold on the line. Does blue land on blue?”</p><h4>Students say</h4><p>“The dots must match too. No. The shape matches. The bottom dots do not match.”</p><h4>ELL access</h4><p>Students say: “The *dots* / must match too. | [No]. The shape matches. / The dots do [not] match.”</p><h4>Tier 2-3 access</h4><p>Pair it: the hexagon with no dots first (symmetrical). Then add the dots and ask again.</p><h4>Watch for</h4><p>“It is a hexagon so it is symmetrical” (Rashid). Response: “Check everything, not only the outline.”</p><h4>This shows</h4><p>Checks the whole image, not only the outline.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;hexagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Draw the hexagon on paper with 2 red dots at the top and a blue and a yellow dot at the bottom.</li><li>Fold on the line.</li><li>Check the colors that land on each other.</li></ol><h5>Visual</h5><ol><li>Draw an arrow from each dot across the line.</li><li>Check the color it lands on.</li></ol><h5>Teacher words</h5><p>“The outline matches, but the bottom dots do not, so the picture is not symmetrical.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Rashid right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. The hexagon shape is symmetrical, but the bottom dots do not match, so the picture is not.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;hexagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is the picture symmetrical?",
+    "steps": [
+     "The shape matches on both sides.",
+     "Red is across from red at the top. They match.",
+     "Blue is across from yellow at the bottom.",
+     "So circle No. The dots do not match."
+    ],
+    "why": "All of the picture must match, the shape and the colors.",
+    "say": [
+     "The shape matches.",
+     "The bottom dots do not match."
+    ],
+    "answer": "No. The shape is symmetrical, but the bottom dots do not match.",
+    "pic": {
+     "fp": "1d8x24h",
+     "make": [
+      [
+       "Draw the shape on paper. Color the 4 dots.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Fold the paper on the line. Do the edges match?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          135,
+          -3.5,
+          135,
+          245.3,
+          "r"
+         ],
+         [
+          "path",
+          "M187.5 30L240 120.9L187.5 211.9H82.5L30 120.9L82.5 30Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the top left dot. Which dot does it land on?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          112,
+          78.9,
+          158,
+          78.9,
+          "n"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the 2 bottom dots. Are they the same color?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          112,
+          162.9,
+          158,
+          162.9,
+          "n"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the picture. It has a shape and 4 dots.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Trace the shape. Do the left and right sides match?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M187.5 30L240 120.9L187.5 211.9H82.5L30 120.9L82.5 30Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at the top red dot on the left. Go across the line. What color?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          112,
+          78.9,
+          158,
+          78.9,
+          "n"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at the bottom blue dot. Go across. What color?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          112,
+          162.9,
+          158,
+          162.9,
+          "n"
+         ]
+        ]
+       }
+      ],
+      [
+       "So is the picture the same on both sides? Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "h": 240
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M187.5 30L240 120.9L187.5 211.9H82.5L30 120.9L82.5 30Z",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         112,
+         78.9,
+         158,
+         78.9,
+         "n"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         112,
+         162.9,
+         158,
+         162.9,
+         "n"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          112,
+          162.9,
+          158,
+          162.9,
+          "n"
+         ]
+        ],
+        "h": 240
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "Yes",
+           "No"
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Rashid says this picture is symmetrical. Is Rashid right? Circle Yes or No. {Yes|*No} // The dots do not [match]."
+   },
+   "g3": {
+    "say": "Fold on the line and check the dots.",
+    "ask": "Does blue land on blue?",
+    "right": "No. The hexagon is symmetrical, but the bottom dots do not match.",
+    "mistake": "Agrees with Rashid because a hexagon is symmetrical."
+   },
+   "materials": "1 sheet of paper"
+  }
+ ]
+}

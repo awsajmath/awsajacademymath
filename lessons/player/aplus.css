@@ -38,7 +38,7 @@ html.aplus .ap-ib{width:var(--tap);height:var(--tap);border-radius:14px;border:2
 html.aplus .ap-ib:hover{background:var(--c-hover)}
 html.aplus .ap-ib:active{transform:scale(.95)}
 html.aplus .ap-ib.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
-html.aplus .ap-ib small{position:absolute;bottom:1px;left:0;right:0;font-size:10px;font-weight:700;letter-spacing:.02em;color:var(--c-mute);text-align:center}
+html.aplus .ap-ib small{position:absolute;bottom:1px;left:0;right:0;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--c-mute);text-align:center}
 html.aplus .ap-btn{min-height:var(--tap);min-width:var(--tap);padding:0 16px;border-radius:14px;border:2px solid var(--c-line);background:var(--c-panel);
   font-weight:700;font-size:17px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .15s,border-color .15s;flex:none;white-space:nowrap}
 html.aplus .ap-btn:hover{background:var(--c-hover)}
@@ -90,7 +90,7 @@ html.aplus #apCam{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);w
 html.aplus #apCam.on{transform:none;opacity:1;pointer-events:auto}
 html.aplus #apCam .ap-ib{width:70px;height:60px;font-size:24px;padding-bottom:13px}
 html.aplus #apCam .ap-ib .ap-ic{width:26px;height:26px}
-html.aplus #apCam .ap-ib small{font-size:11px;bottom:3px;color:var(--c-ink);white-space:nowrap;letter-spacing:0}
+html.aplus #apCam .ap-ib small{font-size:12px;bottom:3px;color:var(--c-ink);white-space:nowrap;letter-spacing:0}
 html.aplus #apCam .ap-ib.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
 html.aplus #apCam .cellb{font-size:20px;font-weight:700}
 html.aplus #apCam .pg{font-size:13px;color:var(--c-mute);font-weight:700;text-align:center;line-height:1.2}
@@ -349,7 +349,7 @@ html.aplus .ap-tb .tn{display:flex;flex-direction:column;font-weight:700;font-si
 html.aplus .ap-tb .tn small{font-weight:400;font-size:12px;color:var(--c-mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html.aplus .ap-tb .tn b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html.aplus .ap-tb.planned{border-style:dashed;opacity:.8}
-html.aplus #apFbB .ct{position:absolute;top:2px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#e8720c;color:#fff;font-size:11px;line-height:18px}
+html.aplus #apFbB .ct{position:absolute;top:2px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#e8720c;color:#fff;font-size:12px;line-height:18px}
 html.aplus #apFbB .ct:empty{display:none}
 /* AA contrast for the guide's chips and block headings (the classic colours are a little light on white / on dark) */
 html.aplus #guide .c-ell,html.aplus #guide .c-tier2,html.aplus #guide .tws-pan.c-ell .tws-pl,html.aplus #guide .tws-pan.c-tier2 .tws-pl{color:#A84300}
@@ -405,6 +405,9 @@ html.aplus .panel.wyp{border-radius:14px}
 html.aplus .ap-host>.panel.wyp{container-type:inline-size;overflow:hidden;border-width:2px}
 html.aplus .ap-host>.panel.wyp .wyrz{display:none}
 html.aplus .panel.wyp .wyrz{right:2px;bottom:2px;width:44px;height:44px}   /* inside the window: never under the bottom bar */
+/* the resize handle stands in the window's corner: the last button there ends before it (More, Play steps, 22 Dec) */
+html.aplus .panel.wyp:not(.ap-host>*) .wyt .wy-bar{padding-right:52px}
+html.aplus .panel.wyp:not(.ap-host>*) .wyt .wy-dm .dm-play{margin-right:38px}
 html.aplus .panel.wyp .ph{min-height:52px;padding:2px 4px 2px 10px;border-radius:13px 13px 0 0;background:var(--win);color:var(--ink)}
 html.aplus body .panel.wyp .ph button{min-width:44px;height:44px;border-radius:12px;padding:0 6px;font-size:17px;color:var(--muted)}
 html.aplus body .panel.wyp .ph button.wyhelp{width:44px;font-size:22px;border-width:2px;color:var(--accent)}
@@ -444,7 +447,7 @@ html.aplus #sheet .sheetnote{display:none}
   html.aplus #apbar .ap-tb{flex-direction:column;gap:2px;min-height:62px;position:relative}
   html.aplus #apbar .ap-tb .tn{font-size:13px;max-width:92px;text-align:center}
   html.aplus #apbar .ap-tb .tn small{display:none}
-  html.aplus #apbar .ap-tb .rk{position:absolute;top:-3px;left:-3px;font-size:11px;padding:0 4px}
+  html.aplus #apbar .ap-tb .rk{position:absolute;top:-3px;left:-3px;font-size:12px;padding:0 4px}
   html.aplus #apbar .ap-tb{padding:4px 6px}
   html.aplus .ap-pos{min-width:96px;max-width:120px;font-size:15px}
   html.aplus #apbar{gap:6px;padding:0 6px}
@@ -542,7 +545,7 @@ html.aplus #guide details.gsplit{display:none!important}
 html.aplus #guide .tws-pt{font-size:16px}
 html.aplus .ap-tab{position:relative}
 html.aplus .ap-tab .tbadge{margin-left:4px;flex:none}
-html.aplus .ap-tab:not(.on) .tbadge{position:absolute;top:4px;right:4px;min-width:20px;height:20px;font-size:11.5px}
+html.aplus .ap-tab:not(.on) .tbadge{position:absolute;top:4px;right:4px;min-width:20px;height:20px;font-size:12px}
 html.aplus #apSupport .ap-sups{margin:6px 0 10px}
 html.aplus #apSupport .gsi{background:var(--c-panel2);font-size:16px;padding:8px 12px}
 html.aplus #apSupport .gsi .ap-sup{margin:0}
@@ -574,8 +577,27 @@ html.aplus .ap-rb .ap-ic{width:21px;height:21px}
 html.aplus .ap-rb.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
 html.aplus .ap-rb.open{border-color:var(--c-acc);box-shadow:0 0 0 2px var(--c-acc)}
 html.aplus .ap-rb .mini{position:absolute;right:3px;bottom:3px;width:10px;height:10px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px var(--c-line)}
-html.aplus .ap-fly{position:fixed;left:54px;z-index:48;background:var(--c-panel);border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--c-line);padding:10px 12px;display:flex;flex-direction:column;gap:9px;width:max-content}
+html.aplus .ap-fly{position:fixed;left:90px;z-index:48;background:var(--c-panel);border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--c-line);padding:10px 12px;display:flex;flex-direction:column;gap:9px;width:max-content}
 html.aplus .ap-fly[hidden]{display:none}
+/* the options tab of the pen that is on: its color and an arrow, beside its button (aplus.js .ap-opt) */
+html.aplus .ap-opt{position:fixed;left:48px;z-index:47;width:36px;box-sizing:border-box;padding:0 5px 0 6px;display:flex;align-items:center;justify-content:space-between;border:2px solid var(--c-acc);border-left:0;border-radius:0 10px 10px 0;background:var(--c-panel);color:var(--c-ink);box-shadow:2px 2px 6px rgba(0,0,0,.18);cursor:pointer}
+html.aplus .ap-opt i{width:13px;height:13px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px var(--c-line);flex:none}
+html.aplus .ap-opt svg{width:7px;height:13px;flex:none}
+html.aplus .ap-opt[aria-expanded=true] svg{transform:rotate(180deg)}
+html.aplus.ap-penR .ap-opt{left:auto;right:48px;flex-direction:row-reverse;border:2px solid var(--c-acc);border-right:0;border-radius:10px 0 0 10px;padding:0 6px 0 5px}
+html.aplus.ap-penR .ap-opt svg{transform:rotate(180deg)}
+html.aplus.ap-penR .ap-opt[aria-expanded=true] svg{transform:none}
+/* Arrange: the buttons can be dragged up and down */
+html.aplus #apPen.arr>[data-ri]{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline:2px dashed currentColor;outline-offset:-4px}
+html.aplus #apPen.arr>[data-ri] *{pointer-events:none}
+html.aplus #apPen>[data-ri].drag{cursor:grabbing;z-index:2;background:#FFF3D1;color:#1b1b1b;outline:3px solid var(--c-acc);box-shadow:0 6px 16px rgba(0,0,0,.35)}
+html.aplus .ap-arr{position:fixed;left:56px;top:calc(var(--ap-hdr) + 12px);z-index:48;width:270px;box-sizing:border-box;padding:14px 16px;border-radius:16px;background:var(--c-panel);color:var(--c-ink);border:1px solid var(--c-line);box-shadow:var(--shadow)}
+html.aplus .ap-arr b{font-size:17px}
+html.aplus .ap-arr p{margin:6px 0 12px;font-size:14.5px;line-height:1.35;color:var(--c-mute)}
+html.aplus .ap-arr div{display:flex;gap:8px}
+html.aplus .ap-arr .ap-btn{flex:1;min-width:0;padding:0 8px;min-height:44px;font-size:14.5px;white-space:nowrap}
+html.aplus .ap-arr .ap-btn:disabled{opacity:.45}
+html.aplus.ap-penR .ap-arr{left:auto;right:56px}
 html.aplus .ap-fh{font-size:13px;font-weight:700;color:var(--c-mute)}
 html.aplus .ap-fsw{display:grid;grid-template-columns:repeat(4,40px);gap:8px}
 html.aplus .ap-fly .ap-sls{padding:0;gap:4px}
@@ -600,14 +622,14 @@ html.aplus #apPen .ap-rfs{margin-top:3px;flex:none}
 html.aplus #apViews{display:none!important}
 html.aplus #apPen .ap-rviews{margin-top:auto;flex:none;display:flex;flex-direction:column;gap:2px;padding:2px;border-radius:12px;background:rgba(0,0,0,.06)}
 html.aplus[data-theme=dark] #apPen .ap-rviews{background:rgba(255,255,255,.07)}
-html.aplus #apPen .ap-rviews button{width:40px;height:38px;min-height:0;padding:0;border:0;border-radius:9px;background:transparent;color:var(--c-mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:700;font-size:10px;line-height:1}
+html.aplus #apPen .ap-rviews button{width:40px;height:38px;min-height:0;padding:0;border:0;border-radius:9px;background:transparent;color:var(--c-mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:700;font-size:12px;line-height:1}
 html.aplus #apPen .ap-rviews button .ap-ic{width:17px;height:17px}
 html.aplus #apPen .ap-rviews button.on{background:#FFC400;color:#1b1b1f;box-shadow:0 1px 4px rgba(0,0,0,.15)}
 html.aplus #apPen .ap-rviews button:disabled{opacity:.4}
 /* Sides (Tim 11 Dec, option A): Settings > Screen > Sides puts the pen rail and the Guide each on the left or the right.
    aplus.js sets html.ap-penR (rail on the right) and html.ap-deckL (Guide on the left); the stage fits between them. */
 html.aplus.ap-penR #apPen.ap-rail{left:auto;right:0;border-right:0;border-left:1px solid var(--c-line)}
-html.aplus.ap-penR .ap-fly{left:auto;right:54px}
+html.aplus.ap-penR .ap-fly{left:auto;right:90px}
 html.aplus.ap-penR #apdeck{right:48px}
 html.aplus.ap-deckL #apdeck{right:auto;left:48px;border-left:0;border-right:1px solid var(--c-line)}
 html.aplus.ap-deckL.ap-penR #apdeck{left:0}
@@ -633,3 +655,5 @@ html.aplus #apTszPop input[type=range]{display:block;flex:none;height:28px;margi
 /* short screens: the rail keeps every button, Slides | Sheet and Full screen in view (no scrolling) */
 @media (max-height:800px){html.aplus #apPen .ap-rb{height:41px}html.aplus #apPen hr{margin:1px 0}}
 @media (max-height:740px){html.aplus #apPen .ap-rb{height:38px}html.aplus #apPen .ap-rviews button{height:36px}}
+/* a tool's Show me / Try it: the chosen one keeps its white words on blue (the .ap-ui button rule above made them dark) */
+html.aplus .ap-ui .wy-mode button[aria-pressed="true"]{color:#fff}

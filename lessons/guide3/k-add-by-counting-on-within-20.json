@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's draw the jumps.", "ask": "What is 3 + 4?", "look_for": {"right": "7", "mistake": "Gets 6 or 8: draws 3 or 5 jumps."}},
   {"n": 13, "say": "Joud and Khadija start at different numbers.", "ask": "Who makes fewer jumps?", "look_for": {"right": "9. Khadija (2 jumps, not 7).", "mistake": "Thinks the answers are different."}},
   {"n": 14, "say": "Mo and Rashid count on.", "ask": "Who is correct?", "look_for": {"right": "Rashid. 5 + 4 = 9.", "mistake": "Chooses Mo: Mo counts the 5 again."}},
-  {"n": 15, "say": "Draw one jump for each more.", "ask": "How many children now?", "look_for": {"right": "8", "mistake": "Counts all from 1, not on from 6."}},
+  {"n": 15, "say": "First 6 children. Then 2 more get on.", "ask": "How many children now?", "look_for": {"right": "8", "mistake": "Counts all from 1, not on from 6."}},
   {"n": 16, "say": "Draw one jump for each more.", "ask": "Where do you land after 4 jumps?", "look_for": {"right": "8", "mistake": "Draws 5 jumps and lands on 9."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 8 · 2: 8", "mistake": "Counts all from 1."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "What is 7 + 3?", "look_for": {"right": "10", "mistake": "Writes 9 (counted 7)."}},
@@ -24,7 +24,7 @@
   {"n": 22, "say": "Let's start at the greater number.", "ask": "Which number do you count on from?", "look_for": {"right": "5. 2 + 5 = 7.", "mistake": "Circles 2: starts at the first number, not the greater."}},
   {"n": 23, "say": "Let's check Ali's counting.", "ask": "Is Ali correct?", "look_for": {"right": "No. Start on 6, then say 7, 8, 9. 6 + 3 = 9.", "mistake": "Thinks 6 + 3 = 8."}},
   {"n": 24, "say": "Let's find the missing number.", "ask": "What number is missing?", "look_for": {"right": "3", "mistake": "Writes 8: copies the total."}},
-  {"n": 25, "say": "First 2 birds, then 6 more come.", "ask": "Which number do you count on from?", "look_for": {"right": "6. 2 + 6 = 8.", "mistake": "Circles 2: starts at the first number, not the greater."}},
-  {"n": 26, "say": "Mo and Rashid count on.", "ask": "Who is correct?", "look_for": {"right": "Rashid. 5 + 4 = 9.", "mistake": "Chooses Mo: Mo counts the 5 again."}},
-  {"n": 27, "say": "Joud and Khadija start at different numbers.", "ask": "Who makes fewer jumps?", "look_for": {"right": "9. Khadija (2 jumps, not 7).", "mistake": "Thinks the answers are different."}}
+  {"n": 25, "say": "First 2 birds, then 6 more come.", "ask": "Which number is greater?", "look_for": {"right": "6. 2 + 6 = 8.", "mistake": "Circles 2: this is the smaller number."}},
+  {"n": 26, "say": "Ali and Maryam count on.", "ask": "Who is correct?", "look_for": {"right": "Maryam. 5 + 5 = 10.", "mistake": "Chooses Ali: Ali counts the 5 again."}},
+  {"n": 27, "say": "Yousef and Lulwa start at different numbers.", "ask": "Who makes fewer jumps?", "look_for": {"right": "10. Lulwa (2 jumps, not 8).", "mistake": "Thinks the answers are different."}}
  ]}

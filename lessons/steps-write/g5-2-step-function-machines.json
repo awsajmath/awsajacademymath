@@ -47,87 +47,89 @@
   "answer": "1,236 × 4 = 4,944."
  },
  "exit-0": {
-  "goal": "We find: the output when 3 goes in.",
+  "goal": "We find: the output for input 3, then × 5, then + 4.",
   "steps": [
-   "The input is 3.",
-   "First box: 3 × 5 = 15.",
-   "Last box: 15 + 4 = 19.",
-   "So the output is 19."
+   "The input is 3. It goes into the machine.",
+   "First box: × 5. Work out 3 × 5.",
+   "Last box: + 4. Do + 4 to the answer from the first box.",
+   "So 3 × 5 = 15. 15 + 4 = 19. 19 comes out."
   ],
-  "why": "We do the boxes in order, and each box uses the number from the box before.",
+  "why": "The boxes work in order. The answer from the first box goes into the last box.",
   "say": [
-   "First box, then next box.",
+   "First box, then last box.",
    "3 × 5 = 15.",
-   "15 + 4 = 19."
+   "19 comes out."
   ],
   "answer": "3 × 5 = 15, then 15 + 4 = 19. The output is 19.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "?", "mid": ["?"], "h": 210}, {"k": "eq", "rows": ["3 × 5 = ?"]}], [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "?", "mid": ["15"], "h": 210}, {"k": "eq", "rows": ["15 + 4 = ?"]}], [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "19", "mid": ["15"], "h": 210}, {"k": "eq", "rows": ["3 × 5 = 15", "15 + 4 = 19"]}]]
  },
  "exit-1": {
-  "goal": "We find: the input when 51 comes out.",
+  "goal": "We find: the input for × 5, then − 4, output 51.",
   "steps": [
    "The output is 51. Start at the output.",
-   "Undo the last box first. The opposite of − 4 is + 4.",
-   "51 + 4 = 55.",
-   "Undo × 5 with ÷ 5. 55 ÷ 5 = 11.",
-   "Check: 11 × 5 = 55. 55 − 4 = 51.",
-   "So the input is 11."
+   "Undo the last box first: the opposite of − 4 is + 4. Work out 51 + 4.",
+   "Then undo the first box: the opposite of × 5 is ÷ 5.",
+   "So 51 + 4 = 55. 55 ÷ 5 = 11. The input is 11. Check: 11 × 5 = 55. 55 − 4 = 51."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "51 + 4 = 55.",
-   "55 ÷ 5 = 11.",
    "The input is 11."
   ],
-  "answer": "51 + 4 = 55, 55 ÷ 5 = 11. The input is 11."
+  "answer": "51 + 4 = 55, 55 ÷ 5 = 11. The input is 11.",
+  "keep": [0, {"k": "mach", "in": "?", "ops": ["× 5", "− 4"], "out": "51", "mid": ["?"], "back": ["+ 4", "?"]}, {"k": "mach", "in": "?", "ops": ["× 5", "− 4"], "out": "51", "mid": ["55"], "back": ["+ 4", "÷ 5"]}, {"k": "mach", "in": "11", "ops": ["× 5", "− 4"], "out": "51", "mid": ["55"], "back": ["+ 4", "÷ 5"]}],
+  "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [5, 1], {"a": [0, 4]}]]}, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "10 + 1", "ring": [0]}, [{"k": "grp", "n": 1, "each": 1, "as": "txt", "t": "10 + 1", "ring": [0]}, {"k": "eq", "rows": ["?"]}]]
  },
  "ido-0": {
-  "goal": "We find: the output when 3 goes in.",
+  "goal": "We find: the output. We do the first box, then the next box.",
   "steps": [
-   "The input is 3.",
-   "First box: 3 × 2 = 6.",
-   "Last box: 6 + 1 = 7.",
-   "So the number after the first box is 6. The output is 7."
+   "The input is 3. It goes into the machine.",
+   "First box: × 2. Work out 3 × 2.",
+   "Last box: + 1. Do + 1 to the answer from the first box.",
+   "So 3 × 2 = 6. 6 + 1 = 7. 7 comes out."
   ],
-  "why": "We do the boxes in order, and each box uses the number from the box before.",
+  "why": "The boxes work in order. The answer from the first box goes into the last box.",
   "say": [
-   "First box, then next box.",
+   "First box, then last box.",
    "3 × 2 = 6.",
-   "6 + 1 = 7."
+   "7 comes out."
   ],
-  "answer": "6, then 7. The output is 7."
+  "answer": "3 × 2 = 6, then 6 + 1 = 7. The output is 7.",
+  "keep": [0, 1, {"k": "mach", "in": "3", "ops": ["× 2", "+ 1"], "out": "?", "mid": ["6"]}, {"k": "mach", "in": "3", "ops": ["× 2", "+ 1"], "out": "7", "mid": ["6"]}],
+  "makePics": [-1, {"k": "grp", "n": 2, "each": 3, "as": "cube"}, {"k": "grp", "n": 2, "each": 3, "as": "cube", "left": 1}, [{"k": "arr", "r": 1, "c": 7, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "ido-1": {
-  "goal": "We find: the input when 11 comes out.",
+  "goal": "We find: the input. We undo the last box first.",
   "steps": [
    "The output is 11. Start at the output.",
-   "Undo the last box first. The opposite of + 1 is − 1.",
-   "11 − 1 = 10.",
-   "Undo × 2 with ÷ 2. 10 ÷ 2 = 5.",
-   "Check: 5 × 2 = 10. 10 + 1 = 11.",
-   "So the number in the middle is 10. The input is 5."
+   "Undo the last box first: the opposite of + 1 is − 1. Work out 11 − 1.",
+   "Then undo the first box: the opposite of × 2 is ÷ 2.",
+   "So 11 − 1 = 10. 10 ÷ 2 = 5. The input is 5. Check: 5 × 2 = 10. 10 + 1 = 11."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "11 − 1 = 10.",
-   "10 ÷ 2 = 5.",
    "The input is 5."
   ],
-  "answer": "10, then 5. The input is 5."
+  "answer": "10, then 5. The input is 5.",
+  "keep": [0, {"k": "mach", "in": "?", "ops": ["× 2", "+ 1"], "out": "11", "mid": ["?"], "back": ["− 1", "?"]}, {"k": "mach", "in": "?", "ops": ["× 2", "+ 1"], "out": "11", "mid": ["10"], "back": ["− 1", "÷ 2"]}, {"k": "mach", "in": "5", "ops": ["× 2", "+ 1"], "out": "11", "mid": ["10"], "back": ["− 1", "÷ 2"]}],
+  "makePics": [[{"k": "arr", "r": 1, "c": 11, "as": "cube"}, {"k": "eq", "rows": ["Out: 11 cubes"]}], {"k": "arr", "r": 1, "c": 11, "as": "cube", "xo": 1}, {"k": "grp", "n": 2, "each": 5, "as": "cube", "ring": [0]}, [{"k": "arr", "r": 1, "c": 5, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "pre-0": {
-  "goal": "We find: what comes out when 5 goes into × 3.",
+  "goal": "We find: the output when 5 goes into × 3.",
   "steps": [
    "Put 5 into the machine.",
-   "The rule is × 3. 5 × 3 = 15.",
-   "So 15 comes out."
+   "Work out 5 × 3.",
+   "So 5 × 3 = 15. 15 comes out."
   ],
-  "why": "A machine does its rule to the input.",
+  "why": "The machine does × 3 to the input.",
   "say": [
-   "I do the rule.",
-   "5 × 3 = 15."
+   "Put 5 in.",
+   "Do × 3.",
+   "15 comes out."
   ],
   "answer": "5 × 3 = 15. The output is 15."
  },
@@ -135,143 +137,361 @@
   "goal": "We find: the input when − 8 gives 2.",
   "steps": [
    "Start at the output, 2.",
-   "The opposite of − 8 is + 8.",
-   "2 + 8 = 10.",
-   "Check: 10 − 8 = 2.",
-   "So the input is 10."
+   "The machine did − 8. The opposite is + 8.",
+   "So 2 + 8 = 10. The input is 10. Check: 10 − 8 = 2."
   ],
-  "why": "Add undoes subtract, so + 8 takes us back to the input.",
+  "why": "+ 8 undoes − 8.",
   "say": [
-   "Add undoes subtract.",
-   "2 + 8 = 10.",
+   "Start at the output.",
+   "Do the opposite.",
    "The input is 10."
   ],
   "answer": "The input is 10. 2 + 8 = 10."
  },
  "wedo-1": {
-  "goal": "We find: the outputs for inputs 1, 2, 3 and 10.",
+  "goal": "We find: the outputs in the table.",
   "steps": [
-   "The machine is × 5, then + 2.",
-   "1: 1 × 5 = 5. 5 + 2 = 7.",
-   "2: 2 × 5 = 10. 10 + 2 = 12.",
-   "3: 3 × 5 = 15. 15 + 2 = 17.",
-   "10: 10 × 5 = 50. 50 + 2 = 52.",
-   "So the outputs are 7, 12, 17 and 52."
+   "Every input goes through the same machine: × 5, then + 2.",
+   "Do × 5 first: 1 × 5, 2 × 5, 3 × 5 and 10 × 5.",
+   "Then do + 2 to each answer.",
+   "So 5 + 2 = 7, 10 + 2 = 12, 15 + 2 = 17 and 50 + 2 = 52."
   ],
-  "why": "The same machine works on every input, so we do × 5, then + 2 each time.",
+  "why": "Every input goes through both boxes, in order.",
   "say": [
-   "Same machine, every input.",
-   "I × 5, then + 2.",
+   "× 5 first.",
+   "Then + 2.",
    "7, 12, 17 and 52."
   ],
   "answer": "The outputs are 7, 12, 17 and 52."
  },
  "wedo-2": {
-  "goal": "We find: the input when 8 comes out.",
+  "goal": "We find: the input. We undo the last box first.",
   "steps": [
    "The output is 8. Start at the output.",
-   "Undo the last box first. The opposite of − 3 is + 3.",
-   "8 + 3 = 11.",
-   "Undo + 10 with − 10. 11 − 10 = 1.",
-   "Check: 1 + 10 = 11. 11 − 3 = 8.",
-   "So the number in the middle is 11. The input is 1."
+   "Undo the last box first: the opposite of − 3 is + 3. Work out 8 + 3.",
+   "Then undo the first box: the opposite of + 10 is − 10.",
+   "So 8 + 3 = 11. 11 − 10 = 1. The input is 1. Check: 1 + 10 = 11. 11 − 3 = 8."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "8 + 3 = 11.",
-   "11 − 10 = 1.",
    "The input is 1."
   ],
-  "answer": "11, then 1. The input is 1."
+  "answer": "11, then 1. The input is 1.",
+  "keep": [0, {"k": "mach", "in": "?", "ops": ["+ 10", "− 3"], "out": "8", "mid": ["?"], "back": ["+ 3", "?"]}, {"k": "mach", "in": "?", "ops": ["+ 10", "− 3"], "out": "8", "mid": ["11"], "back": ["+ 3", "− 10"]}, {"k": "mach", "in": "1", "ops": ["+ 10", "− 3"], "out": "8", "mid": ["11"], "back": ["+ 3", "− 10"]}],
+  "makePics": [[{"k": "arr", "r": 1, "c": 8, "as": "cube"}, {"k": "eq", "rows": ["Out: 8 cubes"]}], {"k": "gk", "p": [["grid", 11, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "b"], [8, 0, "g"], [9, 0, "g"], [10, 0, "g"]]}], ["t", "8 cubes and 3 more", "k", 30]]}, {"k": "arr", "r": 1, "c": 11, "as": "cube", "xo": 10}, [{"k": "grp", "n": 1, "each": 1, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-0": {
-  "goal": "We find: the output when 2 goes in.",
+  "goal": "We find: the output.",
   "steps": [
-   "The input is 2.",
-   "First box: 2 × 5 = 10.",
-   "Last box: 10 + 2 = 12.",
-   "So the number after the first box is 10. The output is 12."
+   "The input is 2. It goes into the machine.",
+   "First box: × 5. Work out 2 × 5.",
+   "Last box: + 2. Do + 2 to the answer from the first box.",
+   "So 2 × 5 = 10. 10 + 2 = 12. 12 comes out."
   ],
-  "why": "We do the boxes in order, and each box uses the number from the box before.",
+  "why": "The boxes work in order. The answer from the first box goes into the last box.",
   "say": [
-   "First box, then next box.",
+   "First box, then last box.",
    "2 × 5 = 10.",
-   "10 + 2 = 12."
+   "12 comes out."
   ],
-  "answer": "10, then 12. The output is 12."
+  "answer": "10, then 12. The output is 12.",
+  "keep": [0, 1, {"k": "mach", "in": "2", "ops": ["× 5", "+ 2"], "out": "?", "mid": ["10"]}, {"k": "mach", "in": "2", "ops": ["× 5", "+ 2"], "out": "12", "mid": ["10"]}],
+  "makePics": [-1, {"k": "grp", "n": 5, "each": 2, "as": "cube"}, {"k": "grp", "n": 5, "each": 2, "as": "cube", "left": 2}, [{"k": "arr", "r": 1, "c": 12, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-1": {
-  "goal": "We find: the output when 13 goes in.",
+  "goal": "We find: the output.",
   "steps": [
-   "The input is 13.",
-   "First box: 13 − 3 = 10.",
-   "Last box: 10 ÷ 2 = 5.",
-   "So the number after the first box is 10. The output is 5."
+   "The input is 13. It goes into the machine.",
+   "First box: − 3. Work out 13 − 3.",
+   "Last box: ÷ 2. Do ÷ 2 to the answer from the first box.",
+   "So 13 − 3 = 10. 10 ÷ 2 = 5. 5 comes out."
   ],
-  "why": "We do the boxes in order, and each box uses the number from the box before.",
+  "why": "The boxes work in order. The answer from the first box goes into the last box.",
   "say": [
-   "First box, then next box.",
+   "First box, then last box.",
    "13 − 3 = 10.",
-   "10 ÷ 2 = 5."
+   "5 comes out."
   ],
-  "answer": "10, then 5. The output is 5."
+  "answer": "10, then 5. The output is 5.",
+  "keep": [0, 1, {"k": "mach", "in": "13", "ops": ["− 3", "÷ 2"], "out": "?", "mid": ["10"]}, {"k": "mach", "in": "13", "ops": ["− 3", "÷ 2"], "out": "5", "mid": ["10"]}],
+  "makePics": [-1, {"k": "arr", "r": 1, "c": 13, "as": "cube", "xo": 3}, {"k": "grp", "n": 2, "each": 5, "as": "cube", "ring": [0]}, [{"k": "arr", "r": 1, "c": 5, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-2": {
-  "goal": "We find: each missing number in the table.",
+  "goal": "We find: the missing numbers in the table.",
   "steps": [
-   "The machine is × 5, then + 4.",
-   "1: 1 × 5 = 5. 5 + 4 = 9.",
-   "5: 5 × 5 = 25. 25 + 4 = 29.",
-   "8: 8 × 5 = 40. 40 + 4 = 44.",
-   "Output 39: 39 − 4 = 35. 35 ÷ 5 = 7.",
-   "So the missing numbers are 9, 29, 44 and 7."
+   "Every input goes through the same machine: × 5, then + 4.",
+   "For each input, do × 5, then + 4: 1, 5 and 8.",
+   "For the output 39, undo the last box first: 39 − 4 = 35. Then do ÷ 5.",
+   "So 5 + 4 = 9, 25 + 4 = 29 and 40 + 4 = 44. 35 ÷ 5 = 7."
   ],
-  "why": "The same machine works on every row; for a missing input we undo the boxes, last box first.",
+  "why": "Inputs go through both boxes in order. To go back, we undo the last box first.",
   "say": [
-   "Same machine, every row.",
-   "The last row goes backwards.",
-   "39 − 4 = 35.",
-   "35 ÷ 5 = 7."
+   "× 5, then + 4.",
+   "Undo the last box first.",
+   "9, 29, 44 and 7."
   ],
   "answer": "The outputs are 9, 29 and 44. The missing input is 7 (39 − 4 = 35, 35 ÷ 5 = 7)."
  },
  "youdo-3": {
-  "goal": "We find: the input when 19 comes out.",
+  "goal": "We find: the input. We undo the last box first.",
   "steps": [
    "The output is 19. Start at the output.",
-   "Undo the last box first. The opposite of + 4 is − 4.",
-   "19 − 4 = 15.",
-   "Undo × 3 with ÷ 3. 15 ÷ 3 = 5.",
-   "Check: 5 × 3 = 15. 15 + 4 = 19.",
-   "So the input is 5."
+   "Undo the last box first: the opposite of + 4 is − 4. Work out 19 − 4.",
+   "Then undo the first box: the opposite of × 3 is ÷ 3.",
+   "So 19 − 4 = 15. 15 ÷ 3 = 5. The input is 5. Check: 5 × 3 = 15. 15 + 4 = 19."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "19 − 4 = 15.",
-   "15 ÷ 3 = 5.",
    "The input is 5."
   ],
-  "answer": "19 − 4 = 15, 15 ÷ 3 = 5. The input is 5."
+  "answer": "19 − 4 = 15, 15 ÷ 3 = 5. The input is 5.",
+  "keep": [0, {"k": "mach", "in": "?", "ops": ["× 3", "+ 4"], "out": "19", "mid": ["?"], "back": ["− 4", "?"]}, {"k": "mach", "in": "?", "ops": ["× 3", "+ 4"], "out": "19", "mid": ["15"], "back": ["− 4", "÷ 3"]}, {"k": "mach", "in": "5", "ops": ["× 3", "+ 4"], "out": "19", "mid": ["15"], "back": ["− 4", "÷ 3"]}],
+  "makePics": [[{"k": "arr", "r": 1, "c": 19, "as": "cube"}, {"k": "eq", "rows": ["Out: 19 cubes"]}], {"k": "arr", "r": 1, "c": 19, "as": "cube", "xo": 4}, {"k": "grp", "n": 3, "each": 5, "as": "cube", "ring": [0]}, [{"k": "arr", "r": 1, "c": 5, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-4": {
-  "goal": "We find: the input when 40 comes out.",
+  "goal": "We find: the input. We undo the last box first.",
   "steps": [
    "The output is 40. Start at the output.",
-   "Undo the last box first. The opposite of × 4 is ÷ 4.",
-   "40 ÷ 4 = 10.",
-   "Undo − 3 with + 3. 10 + 3 = 13.",
-   "Check: 13 − 3 = 10. 10 × 4 = 40.",
-   "So the input is 13."
+   "Undo the last box first: the opposite of × 4 is ÷ 4. Work out 40 ÷ 4.",
+   "Then undo the first box: the opposite of − 3 is + 3.",
+   "So 40 ÷ 4 = 10. 10 + 3 = 13. The input is 13. Check: 13 − 3 = 10. 10 × 4 = 40."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "40 ÷ 4 = 10.",
-   "10 + 3 = 13.",
    "The input is 13."
   ],
-  "answer": "40 ÷ 4 = 10, 10 + 3 = 13. The input is 13."
+  "answer": "40 ÷ 4 = 10, 10 + 3 = 13. The input is 13.",
+  "keep": [0, {"k": "mach", "in": "?", "ops": ["− 3", "× 4"], "out": "40", "mid": ["?"], "back": ["÷ 4", "?"]}, {"k": "mach", "in": "?", "ops": ["− 3", "× 4"], "out": "40", "mid": ["10"], "back": ["÷ 4", "+ 3"]}, {"k": "mach", "in": "13", "ops": ["− 3", "× 4"], "out": "40", "mid": ["10"], "back": ["÷ 4", "+ 3"]}],
+  "makePics": [-1, {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "10", "ring": [0]}, {"k": "gk", "p": [["pvc", [10, 1], [1, 0], {"a": [0, 3]}]]}, [{"k": "gk", "p": [["pvc", [10, 1], [1, 3], {}]]}, {"k": "eq", "rows": ["?"]}]]
+ },
+ "pre-1": {
+  "goal": "We find: what undoes × 5.",
+  "steps": [
+   "Try 2: 2 × 5 = 10.",
+   "Now go back from 10 to 2.",
+   "Share 10 into 5 equal parts. Keep 1 part.",
+   "So 10 ÷ 5 = 2. We are back at 2: ÷ 5 undoes × 5."
+  ],
+  "why": "× makes 5 equal groups. ÷ goes back to 1 group.",
+  "say": [
+   "× 5 makes 5 equal groups.",
+   "÷ 5 goes back to 1 group."
+  ],
+  "answer": "÷ 5 undoes × 5.",
+  "pic": {
+   "fp": "1fhf98x",
+   "see": [
+    ["Start with 2. × 5 makes 5 equal parts of 2. That is 10.", {"k": "bar", "rows": [{"parts": [[2, "2", "o"]], "lab": "start"}, {"lab": "× 5", "n": [5, 2, "2", "o"], "top": "10"}]}],
+    ["Now go back. How do you get from 10 to just 1 of the 5 equal parts?", {"k": "bar", "rows": [{"parts": [[2, "2", "o"]], "lab": "start"}, {"lab": "go back", "n": [5, 2, "2", "o"], "shade": 1, "top": "10"}]}],
+    ["So write what takes 10 back to 2.", {"k": "mach", "ops": ["× 5"], "out": "10", "in": "2", "back": ["?"]}]
+   ]
+  },
+  "fill": ["÷ 5"]
+ },
+ "warm-3": {
+  "goal": "We find: 3.47 rounded to the nearest tenth.",
+  "steps": [
+   "Circle the tenths digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tenths and 1 more is how many? || 5 tenths.",
+   "The digit to the right of the tenths becomes 0, so we leave it off.",
+   "So 3.47 rounds to 3.5."
+  ],
+  "why": "3.47 is only 3 hundredths from 3.5. It is 7 hundredths from 3.4.",
+  "say": [
+   "7 is 5 or more.",
+   "Up the score.",
+   "It is closer to 3.5."
+  ],
+  "answer": "3.47 rounded to the nearest tenth is 3.5.",
+  "pic": {"fp": "16jdxuk", "see": [["3.47 is between 3.4 and 3.5. Mark it on the line. 3.0 is far away.", {"k": "line", "lo": 3.4, "hi": 3.5, "step": 0.01, "lab": "ends", "pts": [[3.47, "3.47"]], "fmt": "d1"}], ["Count the hundredths to each end: 7 back to 3.4 and 3 on to 3.5.", {"+": 1, "jumps": [[3.47, 3.4, "7 hundredths", "b"], [3.47, 3.5, "3 hundredths", "b"]]}], ["So write the end that is closer to 3.47.", {"+": 1, "half": 3.45}]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": "end"}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one step that does the same as two steps.",
+  "steps": [
+   "× 5 then × 2: input 1 gives 10. Input 2 gives 20.",
+   "+ 12 then − 2: input 1 gives 11. Input 2 gives 12.",
+   "× 8 then ÷ 2: input 1 gives 4. Input 2 gives 8.",
+   "Find one step that works for both inputs.",
+   "So the one steps are × 10, + 10 and × 4."
+  ],
+  "why": "5 groups of 2 are 10. 12 on and 2 back is 10 on. Half of 8 groups is 4 groups.",
+  "say": [
+   "Two steps can be one step.",
+   "Test it with two inputs."
+  ],
+  "answer": "The one steps are × 10, + 10 and × 4.",
+  "pic": {
+   "fp": "hzikic",
+   "make": [
+    ["Take 1 cube. × 5 makes 5 cubes. × 2 makes 2 groups of 5. Count the cubes.", {"k": "grp", "n": 2, "each": 5, "as": "cube"}],
+    ["Take 1 cube. Put 12 more, then take 2 away. How many more than 1 are there now?", {"k": "arr", "r": 1, "c": 13, "as": "cube", "cuts": [1], "xo": 2}],
+    ["Take 1 cube. × 8 makes 8 cubes. ÷ 2: share them into 2 groups and keep 1 group.", {"k": "grp", "n": 2, "each": 4, "as": "cube", "names": ["keep", ""], "ring": [0]}],
+    ["Now start with 2 cubes. Do the 2 steps, then your one step. Do both end the same?", [{"k": "mach", "ops": ["× 5", "× 2"], "out": "20", "in": "2", "mid": ["10"]}, {"k": "mach", "ops": ["?"], "out": "20", "in": "2"}]]
+   ],
+   "see": [
+    ["Put in 1. Do × 5, then × 2. What one step goes from 1 to 10?", [{"k": "mach", "ops": ["× 5", "× 2"], "out": "10", "in": "1", "mid": ["5"]}, {"k": "mach", "ops": ["?"], "out": "10", "in": "1"}]],
+    ["Put in 1. Jump 12 on, then 2 back. How far from 1 is the end?", {"k": "line", "lo": 0, "hi": 14, "step": 1, "jumps": [[1, 13, "+ 12"], [13, 11, "− 2", "b"]], "pts": [[1, ""], [11, ""]]}],
+    ["Put in 1. Do × 8, then ÷ 2. What one step goes from 1 to 4?", [{"k": "mach", "ops": ["× 8", "÷ 2"], "out": "4", "in": "1", "mid": ["8"]}, {"k": "mach", "ops": ["?"], "out": "4", "in": "1"}]],
+    ["Put in 2 as well. Your one step must work for 1 and for 2.", {"k": "tab", "head": ["Two steps", "input 1", "input 2"], "rows": [["× 5 then × 2", "10", "20"], ["+ 12 then − 2", "11", "12"], ["× 8 then ÷ 2", "4", "8"]], "first": true}],
+    ["So write one step for each line.", {"k": "eq", "rows": ["× 5 then × 2 = ?", "+ 12 then − 2 = ?", "× 8 then ÷ 2 = ?"], "size": 32}]
+   ]
+  },
+  "fill": ["× 10", "+ 10", "× 4"]
+ },
+ "wedo-0": {
+  "goal": "We decide: do the two machines give the same output?",
+  "steps": [
+   "Top machine: 1 × 2 = 2.",
+   "Then 2 + 1 = 3. The top output is 3.",
+   "Bottom machine: 1 + 1 = 2.",
+   "Then 2 × 2 = 4. The bottom output is 4.",
+   "So 3 and 4 are different. Circle No."
+  ],
+  "why": "In the bottom machine the extra 1 is multiplied by 2 too. The order changes the output.",
+  "say": [
+   "The top output is 3.",
+   "The bottom output is 4.",
+   "The order changes the output."
+  ],
+  "answer": "Top: 2, then 3. Bottom: 2, then 4. No, the outputs are not the same.",
+  "pic": {
+   "fp": "8nm9lp",
+   "make": [
+    ["Top machine: take 1 cube. Make 2 groups of 1. 1 × 2 = ?", {"k": "arr", "r": 1, "c": 2, "as": "cube", "top": "?"}],
+    ["1 × 2 = 2. There are 2 cubes.", {"k": "arr", "r": 1, "c": 2, "as": "cube", "top": "2"}],
+    ["Then + 1: put 1 more cube in the empty place. Count.", {"k": "arr", "r": 1, "c": 3, "as": "cube", "on": 2}],
+    ["Bottom machine: take 1 cube. Put 1 more. 1 + 1 = ?", {"k": "arr", "r": 1, "c": 2, "as": "cube", "cuts": [1], "top": "?"}],
+    ["1 + 1 = 2. There are 2 cubes.", {"k": "arr", "r": 1, "c": 2, "as": "cube", "cuts": [1], "top": "2"}],
+    ["Then × 2: make a second row the same. Count. Is it the same as the top?", {"k": "arr", "r": 2, "c": 2, "as": "cube", "on": 2}]
+   ],
+   "see": [
+    ["Top machine: 1 goes in. 1 × 2 = ?", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "?", "b", 28]]}],
+    ["1 × 2 = 2. Write 2 in the small box.", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "2", "b", 28]]}],
+    ["Next box: + 1. Start at 2 and count on 1.", {"k": "own", "marks": [["ring", 250, 48, 88, 76], ["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34]]}],
+    ["Bottom machine: 1 goes in. 1 + 1 = ?", {"k": "own", "marks": [["ring", 126, 202, 88, 76], ["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "?", "b", 28]]}],
+    ["1 + 1 = 2. Write 2 in the small box.", {"k": "own", "marks": [["ring", 126, 202, 88, 76], ["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "2", "b", 28]]}],
+    ["Next box: × 2. Make 2 groups of 2.", [{"k": "own", "marks": [["ring", 250, 202, 88, 76], ["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "2", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "bar", "rows": [{"n": [2, 2, "2"], "top": "?"}]}]],
+    ["So write both outputs. Are they the same? Circle Yes or No.", [{"k": "own", "marks": [["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "2", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["3", "4"],
+  "mid": {"4": ["4", "4", null]}
+ },
+ "youdo-5": {
+  "goal": "We decide: is Talal correct? Are the outputs the same?",
+  "steps": [
+   "Top machine: 1 × 5 = 5.",
+   "Then 5 + 2 = 7. The top output is 7.",
+   "Bottom machine: 1 + 2 = 3.",
+   "Then 3 × 5 = 15. The bottom output is 15.",
+   "So 7 and 15 are different. Talal is not correct. Circle No."
+  ],
+  "why": "In the bottom machine the extra 2 is multiplied by 5 too. The order changes the output.",
+  "say": [
+   "The top output is 7.",
+   "The bottom output is 15.",
+   "Talal is not correct."
+  ],
+  "answer": "No, Talal is not correct. The outputs are 7 and 15.",
+  "pic": {
+   "fp": "1qeq4o8",
+   "make": [
+    ["Top machine: take 1 cube. Make 5 groups of 1. 1 × 5 = ?", {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "?"}],
+    ["1 × 5 = 5. There are 5 cubes.", {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5"}],
+    ["Then + 2: put 2 more cubes in the empty places. Count.", {"k": "arr", "r": 1, "c": 7, "as": "cube", "on": 5}],
+    ["Bottom machine: take 1 cube. Put 2 more. 1 + 2 = ?", {"k": "arr", "r": 1, "c": 3, "as": "cube", "cuts": [1], "top": "?"}],
+    ["1 + 2 = 3. There are 3 cubes.", {"k": "arr", "r": 1, "c": 3, "as": "cube", "cuts": [1], "top": "3"}],
+    ["Then × 5: make 5 rows of 3. Count. Is it the same as the top?", {"k": "arr", "r": 5, "c": 3, "as": "cube", "on": 3}]
+   ],
+   "see": [
+    ["Top machine: 1 goes in. 1 × 5 = ?", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "?", "b", 28]]}],
+    ["1 × 5 = 5. Write 5 in the small box.", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "5", "b", 28]]}],
+    ["Next box: + 2. Start at 5 and count on 2.", {"k": "own", "marks": [["ring", 250, 48, 88, 76], ["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34]]}],
+    ["Bottom machine: 1 goes in. 1 + 2 = ?", {"k": "own", "marks": [["ring", 126, 202, 88, 76], ["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "?", "b", 28]]}],
+    ["1 + 2 = 3. Write 3 in the small box.", {"k": "own", "marks": [["ring", 126, 202, 88, 76], ["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "3", "b", 28]]}],
+    ["Next box: × 5. Make 5 groups of 3.", [{"k": "own", "marks": [["ring", 250, 202, 88, 76], ["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "3", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "bar", "rows": [{"n": [5, 3, "3"], "top": "?"}]}]],
+    ["So write both outputs. Is Talal correct? Circle Yes or No.", [{"k": "own", "marks": [["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "3", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["7", "15"],
+  "mid": {"4": ["15", "15", null]}
+ },
+ "wedo-3": {
+  "goal": "We find: both outputs, and one step that does the same.",
+  "steps": [
+   "Top machine: 2 × 4 = 8 and 8 × 6 = 48.",
+   "Bottom machine: 2 × 2 = 4 and 4 × 12 = 48.",
+   "Both outputs are 48. They are the same.",
+   "For one step, multiply the two boxes together.",
+   "So circle Yes. 4 × 6 = 24 and 2 × 12 = 24. The one step is × 24."
+  ],
+  "why": "When both boxes multiply, we can put them together: × 4 then × 6 is × 24.",
+  "say": [
+   "Both outputs are 48.",
+   "4 times 6 is 24.",
+   "2 times 12 is 24."
+  ],
+  "answer": "Top: 8, then 48. Bottom: 4, then 48. Yes, they are the same. One step: × 24.",
+  "pic": {
+   "fp": "15ov91v",
+   "make": [
+    ["Top machine: take 2 cubes. × 4 makes 4 rows of 2. 2 × 4 = ?", {"k": "arr", "r": 4, "c": 2, "as": "cube", "top": "?"}],
+    ["2 × 4 = 8. There are 8 cubes.", {"k": "arr", "r": 4, "c": 2, "as": "cube", "top": "8"}],
+    ["Then × 6: make 6 groups of 8. Here is the first group.", {"k": "grp", "n": 6, "each": 8, "as": "cube", "done": 1}],
+    ["Bottom machine: take 2 cubes. × 2 makes 2 rows of 2. 2 × 2 = ?", {"k": "arr", "r": 2, "c": 2, "as": "cube", "top": "?"}],
+    ["2 × 2 = 4. There are 4 cubes.", {"k": "arr", "r": 2, "c": 2, "as": "cube", "top": "4"}],
+    ["Then × 12: make 12 groups of 4. Count both sets of cubes. Compare.", {"k": "grp", "n": 12, "each": 4, "as": "cube", "done": 1}]
+   ],
+   "see": [
+    ["Top machine: 2 goes in. 2 × 4 = ?", {"k": "own", "marks": [["t", 232, 24, "?", "b", 28], ["ring", 126, 48, 88, 76], ["t", 418, 86, "?", "r", 34]]}],
+    ["2 × 4 = 8. Write 8 in the small box. Then find 8 × 6.", {"k": "own", "marks": [["t", 232, 24, "8", "b", 28], ["ring", 126, 48, 88, 76], ["t", 418, 86, "?", "r", 34]]}],
+    ["Bottom machine: 2 goes in. 2 × 2 = ?", {"k": "own", "marks": [["t", 232, 24, "8", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "?", "b", 28], ["ring", 126, 202, 88, 76], ["t", 418, 240, "?", "r", 34]]}],
+    ["2 × 2 = 4. Write 4 in the small box. Then find 4 × 12.", {"k": "own", "marks": [["t", 232, 24, "8", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "4", "b", 28], ["ring", 126, 202, 88, 76], ["t", 418, 240, "?", "r", 34]]}],
+    ["Top: each square is one group of 2. × 4 makes a row. × 6 makes 6 rows.", [{"k": "own", "h": 130, "marks": [["t", 232, 24, "8", "b", 28], ["t", 418, 86, "?", "r", 34]], "crop": [0, 0, 464, 128]}, {"k": "arr", "r": 6, "c": 4, "as": "sq", "top": "× 4", "side": "× 6", "on": 4}]],
+    ["Bottom: × 2 makes a row. × 12 makes 12 rows. Does it have as many squares?", [{"k": "own", "h": 130, "marks": [["t", 232, 178, "4", "b", 28], ["t", 418, 240, "?", "r", 34]], "crop": [0, 154, 464, 128]}, {"k": "arr", "r": 12, "c": 2, "as": "sq", "top": "× 2", "side": "× 12", "on": 2}]],
+    ["So write both outputs. Circle Yes or No. Write the one step.", [{"k": "own", "marks": [["t", 232, 24, "8", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "4", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No", "One step: × ?"]}]]
+   ]
+  },
+  "fill": ["24", "24", "24"]
+ },
+ "youdo-7": {
+  "goal": "We find: how much Ali pays for 4 tickets and delivery.",
+  "steps": [
+   "4 tickets cost QR 3 each: 4 × 3 = 12.",
+   "The delivery is QR 2. Ali pays it one time.",
+   "So 12 + 2 = 14. Ali pays QR 14."
+  ],
+  "why": "The price of a ticket repeats 4 times. The delivery is only one time.",
+  "say": [
+   "4 tickets cost 12 riyals.",
+   "Delivery is 2 riyals more.",
+   "Ali pays 14 riyals."
+  ],
+  "answer": "Ali pays QR 14.",
+  "pic": {
+   "fp": "19n83en",
+   "make": [
+    ["Take 4 ticket cards. Put QR 3 on each card.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "QR 3", "names": "ticket"}],
+    ["Pay for the delivery one time. Put QR 2 on the table.", [{"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "QR 3", "names": "ticket"}, {"k": "money", "items": ["QR 1", "QR 1"]}]],
+    ["Count the ticket money first. Then count on the delivery money.", "="]
+   ],
+   "see": [
+    ["Read the story two times. Look at the machine. 4 tickets go in.", {"k": "own", "marks": [["ring", 2, 48, 88, 76]]}],
+    ["Look at × 3: each ticket is QR 3. Draw 4 equal parts for the 4 tickets.", [{"k": "own", "h": 150, "marks": [["ring", 126, 48, 88, 76]]}, {"k": "bar", "rows": [{"n": [4, 3, "QR 3"], "under": [[0, 3, "4 tickets"]]}]}]],
+    ["Look at + 2: the delivery is QR 2, one time. Draw 1 small part.", [{"k": "own", "h": 150, "marks": [["ring", 250, 48, 88, 76]]}, {"k": "bar", "rows": [{"parts": [[3, "QR 3"], [3, "QR 3"], [3, "QR 3"], [3, "QR 3"], [2, "QR 2", "g"]], "under": [[0, 3, "4 tickets"], [4, 4, "delivery"]], "top": "?"}]}]],
+    ["Use the machine. The tickets are 4 × 3 = ?", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "?", "b", 28]]}],
+    ["4 × 3 = 12. Write 12 in the small box.", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "12", "b", 28]]}],
+    ["So add the delivery: + 2. Write how much Ali pays.", {"k": "own", "marks": [["ring", 250, 48, 88, 76], ["t", 232, 24, "12", "b", 28], ["t", 418, 86, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["14"]
  }
 }

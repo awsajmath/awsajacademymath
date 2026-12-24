@@ -5,23 +5,27 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "cubes",
   "number_track",
   "hundred_chart",
   "mult_chart",
-  "plates"
+  "plates",
+  "base10_flats",
+  "base10_units"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share 60 counters into 6 cups: 10 in each.",
+   "example": "Take 30 counters.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
@@ -29,9 +33,51 @@
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay 7 ten rods for 7 groups of 10.",
+   "sources": [
+    "Warm-up 2",
+    "Warm-up 3",
+    "Check 6",
+    "We Do (slide 12)",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 10 cube sticks of 6: 60.",
+   "sources": [
     "We Do (slide 10)",
-    "We Do (slide 11)",
-    "... 17 more"
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "2 · ★★",
+    "3 · ★★★",
+    "... 3 more"
    ]
   },
   {
@@ -44,8 +90,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A multiplication chart, a hundred square, counters, a number track in 6s.",
+   "example": "Jump it along a printed number track in 6s to 66.",
    "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 19)",
     "Support line (Student sheet note)"
    ]
   },
@@ -83,21 +131,47 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "9 plates per student (99 for the class with the teacher set)",
+   "amount": "6 plates per student (66 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 9,
-   "class_total": 99,
+   "per_amount": 6,
+   "class_total": 66,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share 54 counters into 9 cups: 6 in each.",
+   "example": "Share 6 ten rods into 6 cups: 10 in each.",
    "sources": [
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "You Do (slide 14)",
-    "1 · ★",
-    "Exit 2",
-    "You Do (slide 20)"
+    "We Do (slide 12)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "3 flats per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 340: 3 flats and 4 rods.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6"
    ]
   }
  ],

@@ -19,7 +19,7 @@
   {"n": 17, "say": "QR 1 is 100 dirhams.", "ask": "How much money is left?", "look_for": {"right": "QR 0.55", "mistake": "Writes QR 0.65: makes each digit up to 10."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "How much money does Joud have left?", "look_for": {"right": "1: 0.45 and 0.55 · 2: 25 · 0.25 · 3: 0.81 · 0.99 · 4: QR 0.55", "mistake": "Writes QR 0.65: 45 and 65 do not make 100."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What goes with 0.34 to make 1?", "look_for": {"right": "0.66 · 34 hundredths + 66 hundredths = 1", "mistake": "Writes 0.76: makes each digit up to 10."}},
-  {"n": 20, "say": "Joud cuts 36 cm and 22 cm from 100 cm of string.", "ask": "How much string is left?", "look_for": {"right": "42 cm = 0.42 m", "mistake": "Writes 58: gives the string cut, not the string left."}},
+  {"n": 20, "say": "Sara cuts 28 cm and 34 cm from 100 cm of string.", "ask": "How much string is left?", "look_for": {"right": "38 cm = 0.38 m", "mistake": "Writes 62: gives the string cut, not the string left."}},
   {"n": 21, "say": "In this problem we make 1 whole with fractions.", "ask": "What is 100 + 60100?", "look_for": {"right": "60", "mistake": "Writes 6."}},
   {"n": 22, "say": "Count the beads on each side.", "ask": "How many hundredths on each side?", "look_for": {"right": "0.52 + 0.48 = 1", "mistake": "Writes 0.5 + 0.5: counts rows, not beads."}},
   {"n": 23, "say": "Check that the hundredths in each bond make 100.", "ask": "Which 2 bonds make 1 whole?", "look_for": {"right": "0.4 + 0.6 and 0.37 + 0.63", "mistake": "Circles 0.04 + 0.6: that is only 64 hundredths."}},

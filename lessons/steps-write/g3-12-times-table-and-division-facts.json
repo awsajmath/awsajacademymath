@@ -31,19 +31,19 @@
   "answer": "10 more than 485 is 495."
  },
  "warm-2": {
-  "goal": "We find: 356 + 247 = ?",
+  "goal": "We find: 356 + 247.",
   "steps": [
-   "Line up the digits. Ones under ones.",
-   "Ones: 6 + 7 = 13. Write 3, exchange 1 ten.",
-   "Tens: 5 + 4 + 1 = 10. Write 0, exchange 1 hundred.",
-   "Hundreds: 3 + 2 + 1 = 6.",
+   "Write 356 and 247 in columns, ones under ones.",
+   "Ones: 6 + 7 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 4 + the exchanged 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6. Write 6.",
    "So 356 + 247 = 603."
   ],
-  "why": "We exchanged twice. Check: 603 − 247 = 356.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones make 13. Exchange 1 ten.",
-   "Tens make 10. Exchange 1 hundred.",
-   "Hundreds make 6.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "356 + 247 = 603."
   ],
   "answer": "356 + 247 = 603."
@@ -51,15 +51,17 @@
  "warm-3": {
   "goal": "We find: 467 rounded to the nearest 10.",
   "steps": [
-   "467 is between 460 and 470.",
-   "Look at the ones digit: 7.",
-   "7 is 5 or more, so round up.",
+   "Circle the tens digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 tens and 1 more is how many? || 7 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 467 rounds to 470."
   ],
   "why": "467 is 3 away from 470 and 7 away from 460.",
   "say": [
-   "467 is between 460 and 470.",
-   "7 ones. Round up.",
+   "7 is 5 or more.",
+   "Up the score.",
    "467 rounds to 470."
   ],
   "answer": "467 rounds to 470."
@@ -95,18 +97,19 @@
   "answer": "7 × 2 = 14."
  },
  "pre-2": {
-  "goal": "We find: double 18 = ?",
+  "goal": "We find: double 18.",
   "steps": [
-   "Double the tens: 10 + 10 = 20.",
-   "Double the ones: 8 + 8 = 16.",
-   "20 + 16 = 36.",
+   "18 is 10 and 8.",
+   "Double 10 is 20. Double 8 is 16.",
+   "Add the two doubles: 20 + 16.",
    "So double 18 = 36."
   ],
   "why": "18 + 18 = 36.",
   "say": [
+   "18 is 10 and 8.",
    "Double 10 is 20.",
    "Double 8 is 16.",
-   "20 + 16 = 36."
+   "Add the two doubles."
   ],
   "answer": "Double 18 = 36."
  },
@@ -201,16 +204,16 @@
   "goal": "We find: 48 ÷ 12 = ? (circle groups of 12)",
   "steps": [
    "48 is 4 tens and 8 ones.",
-   "Circle 1 ten and 2 ones. That is 1 group.",
-   "Keep circling until none are left.",
-   "Count the groups: 4.",
+   "Make a group of 12: 1 ten and 2 ones.",
+   "Make groups of 12 until none are left.",
+   "How many groups of 12 did you make?",
    "So 48 ÷ 12 = 4."
   ],
   "why": "4 groups of 12 make 48: 4 × 12 = 48.",
   "say": [
-   "Circle 1 ten and 2 ones.",
+   "1 ten and 2 ones make 12.",
    "That is 1 group.",
-   "Count the groups: 4.",
+   "4 groups of 12.",
    "48 ÷ 12 = 4."
   ],
   "answer": "48 ÷ 12 = 4."
@@ -268,22 +271,6 @@
   "answer": "4 × 10 = 40, 4 × 2 = 8, 4 × 12 = 48."
  },
  "youdo-2": {
-  "goal": "We find: how many boxes for 36 eggs?",
-  "steps": [
-   "We know: 36 eggs. 12 eggs in each box.",
-   "Make groups of 12: 36 ÷ 12.",
-   "Count in 12s: 12, 24, 36. That is 3 groups.",
-   "So we need 3 boxes."
-  ],
-  "why": "3 boxes of 12 make 36: 3 × 12 = 36.",
-  "say": [
-   "36 eggs. 12 in each box.",
-   "Count in 12s: 12, 24, 36.",
-   "We need 3 boxes."
-  ],
-  "answer": "We need 3 boxes."
- },
- "youdo-3": {
   "goal": "We find: all the facts that equal 96.",
   "steps": [
    "8 × 12 = 80 + 16 = 96. Circle it.",
@@ -299,6 +286,22 @@
    "Circle a and b."
   ],
   "answer": "We circle a) 8 × 12 and b) 12 × 8."
+ },
+ "youdo-3": {
+  "goal": "We find: how many boxes for 36 eggs?",
+  "steps": [
+   "We know: 36 eggs. 12 eggs in each box.",
+   "Make groups of 12: 36 ÷ 12.",
+   "Count in 12s: 12, 24, 36. That is 3 groups.",
+   "So we need 3 boxes."
+  ],
+  "why": "3 boxes of 12 make 36: 3 × 12 = 36.",
+  "say": [
+   "36 eggs. 12 in each box.",
+   "Count in 12s: 12, 24, 36.",
+   "We need 3 boxes."
+  ],
+  "answer": "We need 3 boxes."
  },
  "youdo-4": {
   "goal": "We find: 9 × 12 = 9 × 10 + 9 × 2 = ?",
@@ -324,8 +327,8 @@
    "We know: 6 packs, 12 pens in each. 20 go to Class A.",
    "Find all the pens: 6 × 12.",
    "6 × 10 = 60. 6 × 2 = 12. 60 + 12 = 72.",
-   "Take away the pens given: 72 − 20 = 52.",
-   "So there are 52 pens left."
+   "Take away the pens given: 72 − 20.",
+   "So there are 52 pens left. 72 − 20 = 52."
   ],
   "why": "6 packs of 12 is 72 pens, and 72 − 20 = 52.",
   "say": [
@@ -333,7 +336,8 @@
    "6 × 12 = 72.",
    "72 − 20 = 52."
   ],
-  "answer": "There are 52 pens left."
+  "answer": "There are 52 pens left.",
+  "keep": [1, 2, {"k": "gk", "p": [["bar", [["", [[12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"]]]], {"top": "72 pens"}], ["eq", "60 + 12 = {b:72}", 36]]}, {"k": "gk", "p": [["bar", [["", [[20, "20", "b"], [52, "?", "e"]]]], {"top": "72 pens"}], ["eq", "72 − 20 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["", [[20, "20 to Class A", "b"], [52, "52 left", "g"]]]], {"top": "72 pens"}], ["eq", "72 − 20 = {b:52}", 36]]}]
  },
  "youdo-6": {
   "goal": "We find: 13 × 12 = 13 × 10 + 13 × 2 = ?",
@@ -341,7 +345,7 @@
    "Use Luay's method: split 12 into 10 and 2.",
    "13 × 10 = 130.",
    "13 × 2 = 26.",
-   "130 + 26 = 156.",
+   "Add the 2 parts: 130 + 26.",
    "So 13 × 12 = 130 + 26 = 156."
   ],
   "why": "13 groups of 12 is 13 tens and 13 twos: 130 + 26 = 156.",
@@ -351,7 +355,8 @@
    "13 × 2 = 26.",
    "130 + 26 = 156."
   ],
-  "answer": "13 × 12 = 130 + 26 = 156."
+  "answer": "13 × 12 = 130 + 26 = 156.",
+  "keep": [0, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = [?]", 34]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = {b:26}", 34]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = {b:26}", 34], ["eq", "{r:130} + {b:26} = [?]", 34]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = {b:26}", 34], ["eq", "{r:130} + {b:26} = {b:156}", 34]], {"gap": 30}]]}]
  },
  "youdo-7": {
   "goal": "We find: 3 × QR 12, then the change from QR 50.",
@@ -369,7 +374,9 @@
    "Count up to QR 50.",
    "The change is QR 14."
   ],
-  "answer": "QR 14"
+  "answer": "QR 14",
+  "keep": [0, {"k": "open", "stops": ["0", "QR 12", "QR 24", "?"], "jumps": [[0, 1, "QR 12"], [1, 2, "QR 12"], [2, 3, "QR 12"]]}, {"k": "bar", "rows": [{"parts": [[36, "QR 36", "r"], [14, "?", "y", "d"]], "top": "QR 50"}]}, {"k": "open", "stops": ["QR 36", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 4"]]}, {"k": "open", "stops": ["QR 36", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 4"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 36", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 4"], [1, 2, "QR 10"], [0, 2, "QR 14", "b"]]}],
+  "makePics": [-1, -1, {"k": "open", "stops": ["QR 36", "QR 50"], "jumps": []}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"], {}], ["t", "QR 36 → QR 40", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n10"], {}], ["t", "QR 36 → QR 50", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n10"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-0": {
   "goal": "We find: 5 × 7, 24 ÷ 8, 12 × 10 and 90 ÷ 9.",
@@ -377,7 +384,7 @@
    "5 × 7: count in 7s: 7, 14, 21, 28, 35.",
    "24 ÷ 8: count up in 8s: 8, 16, 24. 3 jumps.",
    "12 × 10: 12 tens is 120.",
-   "90 ÷ 9: 9 × 10 = 90, so 10.",
+   "90 ÷ 9: count up in 9s to 90. Count the jumps.",
    "So 5 × 7 = 35, 24 ÷ 8 = 3, 12 × 10 = 120, 90 ÷ 9 = 10."
   ],
   "why": "5 jumps of 7 make 35. 8 × 3 = 24. 12 tens is 120. 9 × 10 = 90.",
@@ -387,7 +394,8 @@
    "12 × 10 = 120.",
    "90 ÷ 9 = 10."
   ],
-  "answer": "5 × 7 = 35, 24 ÷ 8 = 3, 12 × 10 = 120, 90 ÷ 9 = 10."
+  "answer": "5 × 7 = 35, 24 ÷ 8 = 3, 12 × 10 = 120, 90 ÷ 9 = 10.",
+  "keep": [{"k": "line", "lo": 0, "hi": 35, "step": 7, "lab": [0, 7, 14, 21, 28, 35], "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 8, "lab": [0, 8, 16, 24], "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [0, 8, "1", "b"], [8, 16, "2", "b"], [16, 24, "3", "b"]]}, {"k": "gk", "p": [["b10", 0, 12, 0, {"lab": "12 tens = 120"}]]}, {"k": "line", "lo": 0, "hi": 90, "step": 9, "lab": [0, 9, 18, 27, 36, 45, 54, 63, 72, 81, 90], "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"], [36, 45, "9"], [45, 54, "9"], [54, 63, "9"], [63, 72, "9"], [72, 81, "9"], [81, 90, "9"], [0, 9, "1", "b"]]}, {"k": "eq", "rows": ["5 × 7 = 35", "24 ÷ 8 = 3", "12 × 10 = 120", "90 ÷ 9 = 10"]}]
  },
  "exit-1": {
   "goal": "We find: 11 × 12 = 11 × 10 + 11 × 2 = ?",
@@ -405,6 +413,7 @@
    "11 × 2 = 22.",
    "110 + 22 = 132."
   ],
-  "answer": "11 × 12 = 110 + 22 = 132."
+  "answer": "11 × 12 = 110 + 22 = 132.",
+  "keep": [{"k": "area", "w": [10, 2], "h": [11], "cells": [["?", "?"]]}, {"k": "area", "w": [10, 2], "h": [11], "cells": [["110", "?"]]}, {"k": "area", "w": [10, 2], "h": [11], "cells": [["110", "22"]]}, [{"k": "area", "w": [10, 2], "h": [11], "cells": [["110", "22"]]}, {"k": "eq", "rows": ["110 + 22 = 132"]}], [{"k": "area", "w": [10, 2], "h": [11], "cells": [["110", "22"]]}, {"k": "eq", "rows": ["11 × 12 = 132"]}]]
  }
 }

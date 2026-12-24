@@ -79,7 +79,33 @@
    "Rods under Tens.",
    "Cubes under Ones."
   ],
-  "answer": "Draw 2 rods in Tens and 5 cubes in Ones."
+  "answer": "Draw 2 rods in Tens and 5 cubes in Ones.",
+  "pic": {
+   "fp": "1w4r7ly",
+   "make": [
+    ["Take rods, cubes and an empty chart.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "rod: 1 ten"}], ["t", "and"], ["b10", 0, 0, 1, {"lab": "cube: 1 one"}]]]}]],
+    ["We need 25. Put 1 rod under Tens. Say 10.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"]]}],
+    ["Put more rods. Stop before you pass 25.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]]}],
+    ["Put 1 cube under Ones. Keep counting.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"]]}],
+    ["Put more cubes. Stop when you say 25.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]]}]
+   ],
+   "see": [
+    ["Look at the chart. Find Tens. Find Ones.", {"k": "own", "marks": [["ring", 6, 6, 166, 46], ["ring", 176, 6, 166, 46]]}],
+    ["Look at 25. The first digit tells the tens.", [{"k": "own", "marks": [["ring", 6, 6, 166, 46]], "h": 190}, {"k": "eq", "rows": ["[2]5"], "size": 60}]],
+    ["Draw 1 rod for each ten. Here is the first rod.", [{"k": "own", "marks": [["ring", 6, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["[2]5"], "size": 60}]],
+    ["Now the last digit. It tells the ones.", [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["2[5]"], "size": 60}]],
+    ["Draw 1 cube for each one. Here is the first cube.", [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["2[5]"], "size": 60}]],
+    ["So draw the other rods and cubes.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 6, 6, 166, 46]], "h": 190}, {"k": "eq", "rows": ["[2]5"], "size": 60}],
+    [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["2[5]"], "size": 60}],
+    [{"k": "own", "marks": [["ring", 6, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["[2]5"], "size": 60}],
+    [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["2[5]"], "size": 60}],
+    {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["fill", 60, 90, 20, 196, "y"], ["fill", 60, 90, 20, 196, "y"], ["fill", 60, 90, 20, 196, "y"], ["path", "M60 90H80V286H60ZM60 109.6H80M60 129.2H80M60 148.8H80M60 168.4H80M60 188.0H80M60 207.6H80M60 227.2H80M60 246.8H80M60 266.4H80", "n"], ["fill", 200, 90, 28, 28, "r"], ["fill", 200, 90, 28, 28, "r"], ["path", "M200 90H228V118H200Z", "n"], ["fill", 242, 90, 28, 28, "r"], ["fill", 242, 90, 28, 28, "r"], ["path", "M242 90H270V118H242Z", "n"], ["fill", 284, 90, 28, 28, "r"], ["fill", 284, 90, 28, 28, "r"], ["path", "M284 90H312V118H284Z", "n"], ["fill", 200, 132, 28, 28, "r"], ["fill", 200, 132, 28, 28, "r"], ["path", "M200 132H228V160H200Z", "n"], ["fill", 242, 132, 28, 28, "r"], ["fill", 242, 132, 28, 28, "r"], ["path", "M242 132H270V160H242Z", "n"]]},
+    [{"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["fill", 60, 90, 20, 196, "y"], ["fill", 60, 90, 20, 196, "y"], ["fill", 60, 90, 20, 196, "y"], ["path", "M60 90H80V286H60ZM60 109.6H80M60 129.2H80M60 148.8H80M60 168.4H80M60 188.0H80M60 207.6H80M60 227.2H80M60 246.8H80M60 266.4H80", "n"], ["fill", 200, 90, 28, 28, "r"], ["fill", 200, 90, 28, 28, "r"], ["path", "M200 90H228V118H200Z", "n"], ["fill", 242, 90, 28, 28, "r"], ["fill", 242, 90, 28, 28, "r"], ["path", "M242 90H270V118H242Z", "n"], ["fill", 284, 90, 28, 28, "r"], ["fill", 284, 90, 28, 28, "r"], ["path", "M284 90H312V118H284Z", "n"], ["fill", 200, 132, 28, 28, "r"], ["fill", 200, 132, 28, 28, "r"], ["path", "M200 132H228V160H200Z", "n"], ["fill", 242, 132, 28, 28, "r"], ["fill", 242, 132, 28, 28, "r"], ["path", "M242 132H270V160H242Z", "n"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:2} tens and {b:5} ones", 36]]}]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: the digits in the chart and the number.",
@@ -96,7 +122,24 @@
    "The number is 40."
   ],
   "answer": "4 in Tens, 0 in Ones. The number is 40.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "c1ffky",
+   "make": [
+    ["Put rods on the desk, the same as the chart.", {"k": "gk", "p": [["b10", 0, 4, 0, {}]]}],
+    ["Count the rods. How many tens?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "? tens"}]]}],
+    ["There are 4 tens. Put the card 4 under Tens.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 tens"}], ["pv", ["Tens", "Ones"], [["4", ""]], {"hl": 0}]]}],
+    ["Look for single cubes. Which card goes under Ones?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 tens"}], ["pv", ["Tens", "Ones"], [["4", "?"]], {"hl": 1}]]}]
+   ],
+   "see": [
+    ["Look at the chart. The rods are under Tens.", {"k": "own"}],
+    ["Count the rods. How many tens?", {"k": "own", "marks": [["path", "M44 60H154V212H44Z", "o"], ["t", 99, 258, "?", "o", 44]]}],
+    ["There are 4 rods. Write 4 under Tens.", {"k": "own", "marks": [["path", "M44 60H154V212H44Z", "o"], ["t", 99, 258, "4", "b", 44]]}],
+    ["Now look under Ones. Do you see any cubes?", {"k": "own", "marks": [["path", "M200 60H378V218H200Z", "o"], ["t", 99, 258, "4", "b", 44]]}],
+    ["So write the ones digit. Then read the number.", {"k": "own", "marks": [["t", 99, 258, "4", "b", 44], ["t", 289, 258, "?", "o", 44]]}]
+   ]
+  },
+  "fill": ["0"]
  },
  "wedo-0": {
   "goal": "We find: the number with 3 tens and 8 ones.",
@@ -112,24 +155,63 @@
    "Tens digit first.",
    "The number is 38."
   ],
-  "answer": "3 tens and 8 ones. The number is 38."
+  "answer": "3 tens and 8 ones. The number is 38.",
+  "pic": {
+   "fp": "azambp",
+   "make": [
+    ["Put down 3 rods. These are 3 tens.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "3 tens"}]]}],
+    ["Put down 8 cubes. These are 8 ones.", {"k": "gk", "p": [["b10", 0, 3, 8, {"lab": "3 tens and 8 ones"}]]}],
+    ["Put the digit card 3 under Tens.", {"k": "gk", "p": [["b10", 0, 3, 8, {}], ["pv", ["Tens", "Ones"], [["3", ""]], {"hl": 0}]]}],
+    ["Which digit card goes under Ones? Read the number.", {"k": "gk", "p": [["b10", 0, 3, 8, {}], ["pv", ["Tens", "Ones"], [["3", "?"]], {"hl": 1}]]}]
+   ],
+   "see": [
+    ["Look at the chart. See 3 tens and 8 ones.", {"k": "own"}],
+    ["Count the rods in tens. What do 3 rods make?", [{"k": "own", "marks": [["path", "M60 60H138V212H60Z", "o"]], "h": 230}, {"k": "gk", "p": [["trk", ["10", "20", "?"], {}]]}]],
+    ["3 rods make 30.", [{"k": "own", "marks": [["path", "M60 60H138V212H60Z", "o"]], "h": 230}, {"k": "gk", "p": [["trk", ["10", "20", "30"], {}]]}]],
+    ["Now count on the 8 cubes. Start at 30.", [{"k": "own", "marks": [["path", "M240 62H338V160H240Z", "o"]], "h": 230}, {"k": "gk", "p": [["trk", ["30", "31", "32", "", "", "", "", "", ""], {"per": 9}]]}]],
+    ["So write the last number you say.", [{"k": "own", "marks": [["path", "M240 62H338V160H240Z", "o"]], "h": 230}, {"k": "gk", "p": [["trk", ["30", "31", "32", "", "", "", "", "", "?"], {"per": 9}]]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "marks": [["path", "M60 60H138V212H60Z", "o"]], "h": 200}, {"k": "pv", "cols": "T O", "rows": ["3?"], "hl": ["T"]}],
+    [{"k": "own", "marks": [["path", "M240 62H338V160H240Z", "o"]], "h": 200}, {"k": "pv", "cols": "T O", "rows": ["38"], "hl": ["O"]}],
+    [{"k": "own", "marks": [], "h": 200}, {"k": "gk", "p": [["eq", "3 tens and 8 ones = {b:38}", 34]]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: the tens, the ones and the number in the chart.",
   "steps": [
-   "Count the rods under Tens. Each rod is 1 ten.",
-   "Count the cubes under Ones. Each cube is 1 one.",
-   "Write the tens digit, then the ones digit.",
+   "Read the digit under Tens. It tells the tens.",
+   "Read the digit under Ones. It tells the ones.",
+   "Write the tens digit first, then the ones digit.",
    "So there are 3 tens and 2 ones. The number is 32."
   ],
-  "why": "The Tens column shows 3. The Ones column shows 2. 3 then 2 is 32.",
+  "why": "3 is under Tens. 2 is under Ones. 3 tens and 2 ones is 32.",
   "say": [
-   "Count the tens.",
-   "Count the ones.",
+   "Read the Tens digit.",
+   "Read the Ones digit.",
    "3 tens and 2 ones is 32."
   ],
   "answer": "There are 3 tens and 2 ones. The number is 32.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "pic": {
+   "fp": "1fyynw",
+   "make": [
+    ["Look at 3 under Tens. Put down 3 rods.", [{"k": "own", "marks": [["ring", 24, 64, 50, 52]], "h": 170}, {"k": "gk", "p": [["b10", 0, 3, 0, {}]]}]],
+    ["Look at 2 under Ones. Put down 2 cubes.", [{"k": "own", "marks": [["ring", 114, 64, 50, 52]], "h": 170}, {"k": "gk", "p": [["b10", 0, 3, 2, {}]]}]],
+    ["Count the rods in tens. What do 3 rods make?", [{"k": "gk", "p": [["b10", 0, 3, 2, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "?"], {}]]}]],
+    ["3 rods make 30.", [{"k": "gk", "p": [["b10", 0, 3, 2, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30"], {}]]}]],
+    ["Count on the cubes from 30. What number do you say last?", [{"k": "gk", "p": [["b10", 0, 3, 2, {}]]}, {"k": "gk", "p": [["trk", ["30", "31", "?"], {}]]}]]
+   ],
+   "see": [
+    ["Look at the chart. Read the 2 digits.", {"k": "own"}],
+    ["Point to the digit under Tens. How many tens?", [{"k": "own", "marks": [["ring", 24, 64, 50, 52]], "h": 230}, {"k": "eq", "rows": ["? tens and ? ones"]}]],
+    ["There are 3 tens. Write 3.", [{"k": "own", "marks": [["ring", 24, 64, 50, 52]], "h": 230}, {"k": "eq", "rows": ["3 tens and ? ones"]}]],
+    ["Point to the digit under Ones. How many ones?", [{"k": "own", "marks": [["ring", 114, 64, 50, 52]], "h": 230}, {"k": "eq", "rows": ["3 tens and ? ones"]}]],
+    ["So write the ones. Then write the number.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["3 tens and ? ones", "The number is ?"]}]]
+   ]
+  },
+  "fill": ["2", "32"]
  },
  "wedo-2": {
   "goal": "We find: how to draw 47 in a place value chart.",
@@ -146,14 +228,38 @@
    "Rods under Tens.",
    "Cubes under Ones."
   ],
-  "answer": "Draw 4 rods in Tens and 7 cubes in Ones."
+  "answer": "Draw 4 rods in Tens and 7 cubes in Ones.",
+  "pic": {
+   "fp": "1w4r7nu",
+   "make": [
+    ["Take rods, cubes and an empty chart.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "rod: 1 ten"}], ["t", "and"], ["b10", 0, 0, 1, {"lab": "cube: 1 one"}]]]}]],
+    ["We need 47. Put 1 rod under Tens. Say 10.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"]]}],
+    ["Put more rods. Stop before you pass 47.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]]}],
+    ["Put 1 cube under Ones. Keep counting.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"]]}],
+    ["Put more cubes. Stop when you say 47.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]]}]
+   ],
+   "see": [
+    ["Look at the chart. Find Tens. Find Ones.", {"k": "own", "marks": [["ring", 6, 6, 166, 46], ["ring", 176, 6, 166, 46]]}],
+    ["Look at 47. The first digit tells the tens.", [{"k": "own", "marks": [["ring", 6, 6, 166, 46]], "h": 190}, {"k": "eq", "rows": ["[4]7"], "size": 60}]],
+    ["Draw 1 rod for each ten. Here is the first rod.", [{"k": "own", "marks": [["ring", 6, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["[4]7"], "size": 60}]],
+    ["Now the last digit. It tells the ones.", [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["4[7]"], "size": 60}]],
+    ["Draw 1 cube for each one. Here is the first cube.", [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["4[7]"], "size": 60}]],
+    ["So draw the other rods and cubes.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 6, 6, 166, 46]], "h": 190}, {"k": "eq", "rows": ["[4]7"], "size": 60}],
+    [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["4[7]"], "size": 60}],
+    [{"k": "own", "marks": [["ring", 6, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["[4]7"], "size": 60}],
+    [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["4[7]"], "size": 60}],
+    [{"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["fill", 60, 90, 20, 196, "y"], ["fill", 60, 90, 20, 196, "y"], ["fill", 60, 90, 20, 196, "y"], ["path", "M60 90H80V286H60ZM60 109.6H80M60 129.2H80M60 148.8H80M60 168.4H80M60 188.0H80M60 207.6H80M60 227.2H80M60 246.8H80M60 266.4H80", "n"], ["fill", 96, 90, 20, 196, "y"], ["fill", 96, 90, 20, 196, "y"], ["fill", 96, 90, 20, 196, "y"], ["path", "M96 90H116V286H96ZM96 109.6H116M96 129.2H116M96 148.8H116M96 168.4H116M96 188.0H116M96 207.6H116M96 227.2H116M96 246.8H116M96 266.4H116", "n"], ["fill", 132, 90, 20, 196, "y"], ["fill", 132, 90, 20, 196, "y"], ["fill", 132, 90, 20, 196, "y"], ["path", "M132 90H152V286H132ZM132 109.6H152M132 129.2H152M132 148.8H152M132 168.4H152M132 188.0H152M132 207.6H152M132 227.2H152M132 246.8H152M132 266.4H152", "n"], ["fill", 200, 90, 28, 28, "r"], ["fill", 200, 90, 28, 28, "r"], ["path", "M200 90H228V118H200Z", "n"], ["fill", 242, 90, 28, 28, "r"], ["fill", 242, 90, 28, 28, "r"], ["path", "M242 90H270V118H242Z", "n"], ["fill", 284, 90, 28, 28, "r"], ["fill", 284, 90, 28, 28, "r"], ["path", "M284 90H312V118H284Z", "n"], ["fill", 200, 132, 28, 28, "r"], ["fill", 200, 132, 28, 28, "r"], ["path", "M200 132H228V160H200Z", "n"], ["fill", 242, 132, 28, 28, "r"], ["fill", 242, 132, 28, 28, "r"], ["path", "M242 132H270V160H242Z", "n"], ["fill", 284, 132, 28, 28, "r"], ["fill", 284, 132, 28, 28, "r"], ["path", "M284 132H312V160H284Z", "n"], ["fill", 200, 174, 28, 28, "r"], ["fill", 200, 174, 28, 28, "r"], ["path", "M200 174H228V202H200Z", "n"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:4} tens and {b:7} ones", 36]]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is Hamad correct to write 70 in the Tens column?",
   "steps": [
    "Count the rods: 7 rods. That is 7 tens.",
-   "In the chart, the Tens column takes one digit.",
-   "The 7 under Tens means 7 tens.",
+   "70 under Tens means 70 tens. There are only 7 rods.",
    "Count the cubes: 5 ones.",
    "So circle No. Write 7 in Tens, not 70. The number is 75."
   ],
@@ -164,7 +270,31 @@
    "The number is 75."
   ],
   "answer": "No. Write 7 in Tens, not 70. The number is 75.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "uh7975",
+   "make": [
+    ["Put down rods and cubes, the same as the chart.", {"k": "gk", "p": [["b10", 0, 7, 5, {}]]}],
+    ["Count the rods. How many tens?", {"k": "gk", "p": [["b10", 0, 7, 5, {"lab": "? tens"}]]}],
+    ["There are 7 tens.", {"k": "gk", "p": [["b10", 0, 7, 5, {"lab": "7 tens"}]]}],
+    ["Put the card 70 under Tens, like Hamad.", {"k": "gk", "p": [["b10", 0, 7, 5, {"lab": "7 tens"}], ["pv", ["Tens", "Ones"], [["70", "5"]], {"hl": 0}]]}],
+    ["Is there 1 digit in each column? Tell a friend.", {"k": "gk", "p": [["b10", 0, 7, 5, {"lab": "7 tens"}], ["pv", ["Tens", "Ones"], [["70", "5"]], {"hl": [0, 1]}]]}]
+   ],
+   "see": [
+    ["Look at the chart. Hamad writes 70 under Tens.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["70", ""]], {"hl": 0}]]}]],
+    ["Count the rods. How many tens?", [{"k": "own", "marks": [["path", "M20 60H178V212H20Z", "o"]], "h": 230}, {"k": "eq", "rows": ["? tens"]}]],
+    ["There are 7 rods. That is 7 tens.", [{"k": "own", "marks": [["path", "M20 60H178V212H20Z", "o"]], "h": 230}, {"k": "eq", "rows": ["7 tens"]}]],
+    ["70 under Tens means 70 tens. Do you see 70 rods?", [{"k": "own", "marks": [["path", "M20 60H178V212H20Z", "o"]], "h": 230}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["70", ""]], {"hl": 0}]]}]],
+    ["So circle Yes or No. Write the digits in the chart.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["pv", ["Tens", "Ones"], [["?", "?"]], {}]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  "fill": ["7", "5"]
  },
  "youdo-0": {
   "goal": "We find: the tens, the ones and the number in the chart.",
@@ -198,7 +328,7 @@
    "7 tens and 1 one is 71."
   ],
   "answer": "There are 7 tens and 1 one. The number is 71.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide. Card fault: the key and teaching point say \"1 ones\" and \"1 cubes\"; the entry says \"1 one\"."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide. Card fault: the key and teaching point say \"1 one\" and \"1 cube\"; the entry says \"1 one\"."
  },
  "youdo-2": {
   "goal": "We find: the tens, the ones and the number in the chart.",
@@ -237,36 +367,67 @@
  "youdo-3": {
   "goal": "We find: the number the chart shows.",
   "steps": [
-   "Read the digit under Tens.",
-   "Read the digit under Ones.",
+   "Count the rods. There are 2 tens.",
+   "Count the cubes under Ones.",
    "Write the tens digit, then the ones digit.",
-   "So the number is 26."
+   "So 2 tens and 6 ones is 26."
   ],
   "why": "2 tens and 6 ones is 26.",
   "say": [
-   "Read Tens.",
-   "Read Ones.",
+   "Count the rods: tens.",
+   "Count the cubes: ones.",
    "The number is 26."
   ],
   "answer": "The number is 26.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "pic": {
+   "fp": "1fa8h9u",
+   "make": [
+    ["Put down rods and cubes, the same as the chart.", {"k": "gk", "p": [["b10", 0, 2, 6, {}]]}],
+    ["Count the rods. How many tens?", {"k": "gk", "p": [["b10", 0, 2, 6, {}], ["pv", ["Tens", "Ones"], [["?", ""]], {"hl": 0}]]}],
+    ["There are 2 tens. Put the card 2 under Tens.", {"k": "gk", "p": [["b10", 0, 2, 6, {}], ["pv", ["Tens", "Ones"], [["2", ""]], {"hl": 0}]]}],
+    ["Count the cubes. Which card goes under Ones?", {"k": "gk", "p": [["b10", 0, 2, 6, {}], ["pv", ["Tens", "Ones"], [["2", "?"]], {"hl": 1}]]}]
+   ],
+   "see": [
+    ["Look at the chart. See the rods and the cubes.", {"k": "own"}],
+    ["Count the rods. How many tens?", {"k": "own", "marks": [["path", "M70 60H128V212H70Z", "o"], ["t", 99, 258, "?", "o", 44]]}],
+    ["There are 2 rods. Write 2 under Tens.", {"k": "own", "marks": [["path", "M70 60H128V212H70Z", "o"], ["t", 99, 258, "2", "b", 44]]}],
+    ["Now count the cubes. How many ones?", {"k": "own", "marks": [["path", "M240 62H338V130H240Z", "o"], ["t", 99, 258, "2", "b", 44], ["t", 289, 258, "?", "o", 44]]}],
+    ["So write the ones digit. Then read the number.", {"k": "own", "marks": [["t", 99, 258, "2", "b", 44], ["t", 289, 258, "?", "o", 44]]}]
+   ]
+  },
+  "fill": ["6"]
  },
  "youdo-4": {
   "goal": "We find: the tens, the ones and the number in the chart.",
   "steps": [
-   "Look under Tens. There are no rods: 0 tens.",
-   "Count the cubes under Ones.",
-   "0 tens means the number is only ones.",
+   "Read the digit under Tens. It is 0: no tens.",
+   "Read the digit under Ones.",
+   "With no tens, the number is only the ones.",
    "So there are 0 tens and 9 ones. The number is 9."
   ],
   "why": "With no tens, the number is just the ones: 9.",
   "say": [
-   "No rods: 0 tens.",
-   "Count the ones.",
+   "0 under Tens: no tens.",
+   "Read the ones.",
    "The number is 9."
   ],
   "answer": "There are 0 tens and 9 ones. The number is 9.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "pic": {
+   "fp": "1fyynw",
+   "make": [
+    ["Look at 0 under Tens. Put down no rods.", {"k": "own", "marks": [["ring", 24, 64, 50, 52]]}],
+    ["Look at 9 under Ones. Put down 9 cubes.", [{"k": "own", "marks": [["ring", 114, 64, 50, 52]], "h": 190}, {"k": "gk", "p": [["b10", 0, 0, 9, {}]]}]],
+    ["There are only cubes. Count them. What number is it?", [{"k": "own", "h": 190}, {"k": "gk", "p": [["b10", 0, 0, 9, {"lab": "?"}]]}]]
+   ],
+   "see": [
+    ["Look at the chart. Read the 2 digits.", {"k": "own"}],
+    ["Point to the digit under Tens. How many tens?", [{"k": "own", "marks": [["ring", 24, 64, 50, 52]], "h": 230}, {"k": "eq", "rows": ["? tens and ? ones"]}]],
+    ["There are 0 tens. Write 0.", [{"k": "own", "marks": [["ring", 24, 64, 50, 52]], "h": 230}, {"k": "eq", "rows": ["0 tens and ? ones"]}]],
+    ["Point to the digit under Ones. How many ones?", [{"k": "own", "marks": [["ring", 114, 64, 50, 52]], "h": 230}, {"k": "eq", "rows": ["0 tens and ? ones"]}]],
+    ["So write the ones. Then write the number.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["0 tens and ? ones", "The number is ?"]}]]
+   ]
+  },
+  "fill": ["9", "9"]
  },
  "youdo-5": {
   "goal": "We find: how to draw 36 in a place value chart.",
@@ -283,7 +444,32 @@
    "Rods under Tens.",
    "Cubes under Ones."
   ],
-  "answer": "Draw 3 rods in Tens and 6 cubes in Ones."
+  "answer": "Draw 3 rods in Tens and 6 cubes in Ones.",
+  "pic": {
+   "fp": "1w4r7mw",
+   "make": [
+    ["Take rods, cubes and an empty chart.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "rod: 1 ten"}], ["t", "and"], ["b10", 0, 0, 1, {"lab": "cube: 1 one"}]]]}]],
+    ["We need 36. Put 1 rod under Tens. Say 10.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"]]}],
+    ["Put more rods. Stop before you pass 36.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]]}],
+    ["Put 1 cube under Ones. Keep counting.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"]]}],
+    ["Put more cubes. Stop when you say 36.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]]}]
+   ],
+   "see": [
+    ["Look at the chart. Find Tens. Find Ones.", {"k": "own", "marks": [["ring", 6, 6, 166, 46], ["ring", 176, 6, 166, 46]]}],
+    ["Look at 36. The first digit tells the tens.", [{"k": "own", "marks": [["ring", 6, 6, 166, 46]], "h": 190}, {"k": "eq", "rows": ["[3]6"], "size": 60}]],
+    ["Draw 1 rod for each ten. Here is the first rod.", [{"k": "own", "marks": [["ring", 6, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["[3]6"], "size": 60}]],
+    ["Now the last digit. It tells the ones.", [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["3[6]"], "size": 60}]],
+    ["Draw 1 cube for each one. Here is the first cube.", [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["3[6]"], "size": 60}]],
+    ["So draw the other rods and cubes.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 6, 6, 166, 46]], "h": 190}, {"k": "eq", "rows": ["[3]6"], "size": 60}],
+    [{"k": "own", "marks": [["ring", 176, 6, 166, 46]], "h": 190}, {"k": "eq", "rows": ["3[6]"], "size": 60}],
+    [{"k": "own", "marks": [["ring", 6, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["[3]6"], "size": 60}],
+    [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 30, 90, 20, 196, "y"], ["fill", 30, 90, 20, 196, "y"], ["fill", 30, 90, 20, 196, "y"], ["path", "M30 90H50V286H30ZM30 109.6H50M30 129.2H50M30 148.8H50M30 168.4H50M30 188.0H50M30 207.6H50M30 227.2H50M30 246.8H50M30 266.4H50", "n"], ["fill", 78, 90, 20, 196, "y"], ["fill", 78, 90, 20, 196, "y"], ["fill", 78, 90, 20, 196, "y"], ["path", "M78 90H98V286H78ZM78 109.6H98M78 129.2H98M78 148.8H98M78 168.4H98M78 188.0H98M78 207.6H98M78 227.2H98M78 246.8H98M78 266.4H98", "n"], ["fill", 126, 90, 20, 196, "y"], ["fill", 126, 90, 20, 196, "y"], ["fill", 126, 90, 20, 196, "y"], ["path", "M126 90H146V286H126ZM126 109.6H146M126 129.2H146M126 148.8H146M126 168.4H146M126 188.0H146M126 207.6H146M126 227.2H146M126 246.8H146M126 266.4H146", "n"], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["3[6]"], "size": 60}],
+    {"k": "own", "marks": [["fill", 30, 90, 20, 196, "y"], ["fill", 30, 90, 20, 196, "y"], ["fill", 30, 90, 20, 196, "y"], ["path", "M30 90H50V286H30ZM30 109.6H50M30 129.2H50M30 148.8H50M30 168.4H50M30 188.0H50M30 207.6H50M30 227.2H50M30 246.8H50M30 266.4H50", "n"], ["fill", 78, 90, 20, 196, "y"], ["fill", 78, 90, 20, 196, "y"], ["fill", 78, 90, 20, 196, "y"], ["path", "M78 90H98V286H78ZM78 109.6H98M78 129.2H98M78 148.8H98M78 168.4H98M78 188.0H98M78 207.6H98M78 227.2H98M78 246.8H98M78 266.4H98", "n"], ["fill", 126, 90, 20, 196, "y"], ["fill", 126, 90, 20, 196, "y"], ["fill", 126, 90, 20, 196, "y"], ["path", "M126 90H146V286H126ZM126 109.6H146M126 129.2H146M126 148.8H146M126 168.4H146M126 188.0H146M126 207.6H146M126 227.2H146M126 246.8H146M126 266.4H146", "n"], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["fill", 244, 90, 28, 28, "r"], ["fill", 244, 90, 28, 28, "r"], ["path", "M244 90H272V118H244Z", "n"], ["fill", 292, 90, 28, 28, "r"], ["fill", 292, 90, 28, 28, "r"], ["path", "M292 90H320V118H292Z", "n"], ["fill", 196, 138, 28, 28, "r"], ["fill", 196, 138, 28, 28, "r"], ["path", "M196 138H224V166H196Z", "n"], ["fill", 244, 138, 28, 28, "r"], ["fill", 244, 138, 28, 28, "r"], ["path", "M244 138H272V166H244Z", "n"], ["fill", 292, 138, 28, 28, "r"], ["fill", 292, 138, 28, 28, "r"], ["path", "M292 138H320V166H292Z", "n"]]}
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the digits for 9 tens and 4 ones.",
@@ -299,14 +485,33 @@
    "Ones digit under Ones.",
    "The number is 94."
   ],
-  "answer": "9 in Tens, 4 in Ones. The number is 94."
+  "answer": "9 in Tens, 4 in Ones. The number is 94.",
+  "pic": {
+   "fp": "1u2tovw",
+   "make": [
+    ["Put down 9 rods. These are 9 tens.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "9 tens"}]]}],
+    ["Put down 4 cubes. These are 4 ones.", {"k": "gk", "p": [["b10", 0, 9, 4, {"lab": "9 tens and 4 ones"}]]}],
+    ["Count the rods in tens. What do 9 rods make?", [{"k": "gk", "p": [["b10", 0, 9, 4, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60", "70", "80", "?"], {}]]}]],
+    ["9 rods make 90.", [{"k": "gk", "p": [["b10", 0, 9, 4, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60", "70", "80", "90"], {}]]}]],
+    ["Count on the cubes from 90. What number do you say last?", [{"k": "gk", "p": [["b10", 0, 9, 4, {}]]}, {"k": "gk", "p": [["trk", ["90", "91", "", "", "?"], {}]]}]]
+   ],
+   "see": [
+    ["Read it. Then look at the empty chart.", [{"k": "eq", "rows": ["9 tens and 4 ones"]}, {"k": "own", "h": 230}]],
+    ["Point to Tens. Which digit goes here?", [{"k": "eq", "rows": ["[9 tens] and 4 ones"]}, {"k": "own", "marks": [["path", "M6 56H92V122H6Z", "o"], ["t", 49, 89, "?", "o", 40]], "h": 230}]],
+    ["It is 9 tens. Write 9 under Tens.", [{"k": "eq", "rows": ["[9 tens] and 4 ones"]}, {"k": "own", "marks": [["path", "M6 56H92V122H6Z", "o"], ["t", 49, 89, "9", "b", 40]], "h": 230}]],
+    ["Point to Ones. Which digit goes here?", [{"k": "eq", "rows": ["9 tens and [4 ones]"]}, {"k": "own", "marks": [["path", "M96 56H182V122H96Z", "o"], ["t", 49, 89, "9", "b", 40], ["t", 139, 89, "?", "o", 40]], "h": 230}]],
+    ["So write the ones digit. Then read the number.", [{"k": "eq", "rows": ["9 tens and 4 ones", "The number is ?"]}, {"k": "own", "marks": [["t", 49, 89, "9", "b", 40], ["t", 139, 89, "?", "o", 40]], "h": 230}]]
+   ]
+  },
+  "fill": ["94", "4"]
  },
  "youdo-7": {
   "goal": "We decide: which number has 8 tens and 1 one?",
   "steps": [
-   "The tens digit tells the tens. It must be 8.",
-   "The ones digit tells the ones. It must be 1.",
-   "18 has 1 ten. 80 has 0 ones.",
+   "Draw 8 tens and 1 one.",
+   "18 has 1 ten and 8 ones. It does not match.",
+   "Look at 81. How many tens? How many ones?",
+   "80 has 8 tens and 0 ones. It does not match.",
    "So circle b) 81."
   ],
   "why": "81 is 8 tens and 1 one. The tens digit comes first.",
@@ -315,14 +520,15 @@
    "Ones digit 1.",
    "Circle 81."
   ],
-  "answer": "Circle b) 81."
+  "answer": "Circle b) 81.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["b10", 0, 8, 1], ["opt", ["a) 18", ["b) 81", "now"], "c) 80"]]]}]
  },
  "youdo-8": {
   "goal": "We decide: True or False for each one.",
   "steps": [
-   "In 64, the 6 is the first digit: 6 tens. True.",
-   "In 40, the 0 is in the ones place: no ones. True.",
-   "3 tens and 5 ones: tens digit 3, ones digit 5. That is 35. False.",
+   "In 64, the 6 is in the tens place: 6 tens.",
+   "In 40, the 0 is in the ones place: no ones.",
+   "3 tens and 5 ones is 35. 53 is 5 tens and 3 ones.",
    "So True, True, False. 3 tens and 5 ones is 35."
   ],
   "why": "The tens digit comes first, then the ones digit.",
@@ -331,7 +537,8 @@
    "Then the ones digit.",
    "True, True, False."
   ],
-  "answer": "True, True, False. 3 tens and 5 ones is 35."
+  "answer": "True, True, False. 3 tens and 5 ones is 35.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["In 64, the 6 is 6 tens.", "True"], ["In 40, the 0 shows no ones.", "True"], ["3 tens and 5 ones is 53.", "False"]]]]}]
  },
  "youdo-9": {
   "goal": "We decide: is 3 ones and 6 tens 63?",
@@ -347,7 +554,25 @@
    "3 under Ones.",
    "The number is 63."
   ],
-  "answer": "Yes. 6 tens and 3 ones is 63."
+  "answer": "Yes. 6 tens and 3 ones is 63.",
+  "pic": {
+   "fp": "os10tf",
+   "make": [
+    ["Put down 3 cubes. These are 3 ones.", {"k": "gk", "p": [["b10", 0, 0, 3, {"lab": "3 ones"}]]}],
+    ["Put 6 rods on the left. These are 6 tens.", {"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "6 tens and 3 ones"}]]}],
+    ["Count the rods in tens. What do 6 rods make?", [{"k": "gk", "p": [["b10", 0, 6, 3, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "?"], {}]]}]],
+    ["6 rods make 60.", [{"k": "gk", "p": [["b10", 0, 6, 3, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60"], {}]]}]],
+    ["Count on the cubes from 60. Do you say 63?", [{"k": "gk", "p": [["b10", 0, 6, 3, {}]]}, {"k": "gk", "p": [["trk", ["60", "61", "", "?"], {}]]}]]
+   ],
+   "see": [
+    ["Read what Hamad has. Then look at the chart.", [{"k": "eq", "rows": ["3 ones and 6 tens"]}, {"k": "own", "h": 230}]],
+    ["Point to Tens. How many tens does Hamad have?", [{"k": "eq", "rows": ["3 ones and [6 tens]"]}, {"k": "own", "marks": [["path", "M6 56H92V122H6Z", "o"], ["t", 49, 89, "?", "o", 40]], "h": 230}]],
+    ["Hamad has 6 tens. Write 6 under Tens.", [{"k": "eq", "rows": ["3 ones and [6 tens]"]}, {"k": "own", "marks": [["path", "M6 56H92V122H6Z", "o"], ["t", 49, 89, "6", "b", 40]], "h": 230}]],
+    ["Point to Ones. How many ones does Hamad have?", [{"k": "eq", "rows": ["[3 ones] and 6 tens"]}, {"k": "own", "marks": [["path", "M96 56H182V122H96Z", "o"], ["t", 49, 89, "6", "b", 40], ["t", 139, 89, "?", "o", 40]], "h": 230}]],
+    ["So read your chart. Is it 63? Circle Yes or No.", [{"k": "own", "marks": [["t", 49, 89, "6", "b", 40], ["t", 139, 89, "?", "o", 40]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["3"]
  },
  "exit-1": {
   "goal": "We find: how to write 60 in the chart.",
@@ -363,7 +588,25 @@
    "No ones: 0.",
    "6 in Tens, 0 in Ones."
   ],
-  "answer": "6 in Tens, 0 in Ones."
+  "answer": "6 in Tens, 0 in Ones.",
+  "pic": {
+   "fp": "1fogszx",
+   "make": [
+    ["Take rods. Count in tens: 10, 20, 30.", [{"k": "gk", "p": [["b10", 0, 3, 0, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30"], {}]]}]],
+    ["Put down more rods. Stop at 60.", [{"k": "gk", "p": [["b10", 0, 6, 0, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60"], {}]]}]],
+    ["How many rods do you have?", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}], ["pv", ["Tens", "Ones"], [["?", ""]], {"hl": 0}]]}],
+    ["There are 6 rods. Put the card 6 under Tens.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}], ["pv", ["Tens", "Ones"], [["6", ""]], {"hl": 0}]]}],
+    ["Look for single cubes. Which card goes under Ones?", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}], ["pv", ["Tens", "Ones"], [["6", "?"]], {"hl": 1}]]}]
+   ],
+   "see": [
+    ["Look at the empty chart. Find Tens and Ones.", {"k": "own", "marks": [["ring", 6, 6, 86, 46], ["ring", 96, 6, 86, 46]]}],
+    ["Look at 60 in rods. How many tens?", [{"k": "own", "marks": [["path", "M6 56H92V122H6Z", "o"], ["t", 49, 89, "?", "o", 40]], "h": 220}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}]]}]],
+    ["There are 6 tens. Write 6 under Tens.", [{"k": "own", "marks": [["path", "M6 56H92V122H6Z", "o"], ["t", 49, 89, "6", "b", 40]], "h": 220}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}]]}]],
+    ["Now the ones. Do you see any single cubes?", [{"k": "own", "marks": [["path", "M96 56H182V122H96Z", "o"], ["t", 49, 89, "6", "b", 40]], "h": 220}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}]]}]],
+    ["So write the ones digit. Then read the number.", {"k": "own", "marks": [["t", 49, 89, "6", "b", 40], ["t", 139, 89, "?", "o", 40]]}]
+   ]
+  },
+  "fill": ["0"]
  },
  "pre-1": {
   "goal": "We find: 43 = ? tens and ? ones.",
@@ -380,5 +623,142 @@
    "43 is 4 tens, 3 ones."
   ],
   "answer": "43 is 4 tens and 3 ones."
+ },
+ "warm-2": {
+  "goal": "We find: 15 − 4 = ?",
+  "steps": [
+   "Ones: 5 − 4 = 1.",
+   "Tens: we take no tens away. 1 ten stays.",
+   "So 15 − 4 = 11."
+  ],
+  "why": "We take ones from ones. The ten stays.",
+  "say": [
+   "Take ones from ones.",
+   "The ten stays.",
+   "15 − 4 = 11."
+  ],
+  "answer": "15 − 4 = 11.",
+  "pic": {
+   "fp": "8fw49r",
+   "see": [
+    ["Read the problem: 15 − 4. Point to the ones.", {"k": "own", "marks": [["t", 101, -26, "ones", "o", 18], ["arrow", 101, -14, 101, 14, "r"]], "crop": [0, -40, 137, 279]}],
+    ["Take 4 ones from 5 ones. How many are left?", [{"k": "own", "marks": [["t", 101, -26, "ones", "o", 18], ["arrow", 101, -14, 101, 14, "r"]], "h": 190, "crop": [0, -40, 137, 279]}, {"k": "gk", "p": [["cu", [[5, "r"]], {"x": 4, "lab": "5 − 4 = ?"}]]}]],
+    ["5 − 4 = 1. Write 1 in the ones.", [{"k": "own", "marks": [["t", 101, -26, "ones", "o", 18], ["arrow", 101, -14, 101, 14, "r"], ["t", 104, 200, "1", "b", 32]], "h": 190, "crop": [0, -40, 137, 279]}, {"k": "gk", "p": [["cu", [[5, "r"]], {"x": 4, "lab": "5 − 4 = 1"}]]}]],
+    ["Point to the tens. Do we take any tens away?", {"k": "own", "marks": [["t", 67, -26, "tens", "o", 18], ["arrow", 67, -14, 67, 14, "r"], ["t", 112, 200, "1", "b", 38]], "crop": [0, -40, 137, 279]}],
+    ["So write the tens digit. Read the answer.", {"k": "own", "marks": [["t", 67, -26, "tens", "o", 18], ["arrow", 67, -14, 67, 14, "r"], ["t", 112, 200, "1", "b", 38], ["t", 86, 200, "?", "o", 14]], "crop": [0, -40, 137, 279]}]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "warm-3": {
+  "goal": "We find: the next number when we count in tens.",
+  "steps": [
+   "Say 10, 20, 30.",
+   "Each number is 10 more.",
+   "So 30 + 10 = 40. Write 40."
+  ],
+  "why": "Counting in tens adds 1 ten each time.",
+  "say": [
+   "Add 1 ten each time.",
+   "30 and 10 more is 40."
+  ],
+  "answer": "The next number is 40.",
+  "pic": {
+   "fp": "1hleuvh",
+   "see": [
+    ["Read the numbers: 10, 20, 30. One box is empty.", {"k": "own", "crop": [0, -46, 328, 136]}],
+    ["Look at the jump from box to box. How much more each time?", {"k": "own", "marks": [["path", "M50.0 0Q84.0 -30 118.0 0", "b"], ["t", 84.0, -28, "?", "b", 17], ["path", "M130.0 0Q164.0 -30 198.0 0", "b"], ["t", 164.0, -28, "?", "b", 17]], "crop": [0, -46, 328, 136]}],
+    ["It is 10 more each time.", {"k": "own", "marks": [["path", "M50.0 0Q84.0 -30 118.0 0", "b"], ["t", 84.0, -28, "+10", "b", 17], ["path", "M130.0 0Q164.0 -30 198.0 0", "b"], ["t", 164.0, -28, "+10", "b", 17]], "crop": [0, -46, 328, 136]}],
+    ["30 is 3 rods. 1 more ten is 1 more rod.", [{"k": "own", "marks": [["path", "M50.0 0Q84.0 -30 118.0 0", "b"], ["t", 84.0, -28, "+10", "b", 17], ["path", "M130.0 0Q164.0 -30 198.0 0", "b"], ["t", 164.0, -28, "+10", "b", 17], ["path", "M210.0 0Q244.0 -30 278.0 0", "b"], ["t", 244.0, -28, "+10", "b", 17]], "crop": [0, -46, 328, 136], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["t", "+", "n", 40], ["b10", 0, 1, 0, {"lab": "1 more ten"}]]]}]],
+    ["So add 10 to 30. Write the next number.", [{"k": "own", "marks": [["path", "M50.0 0Q84.0 -30 118.0 0", "b"], ["t", 84.0, -28, "+10", "b", 17], ["path", "M130.0 0Q164.0 -30 198.0 0", "b"], ["t", 164.0, -28, "+10", "b", 17], ["path", "M210.0 0Q244.0 -30 278.0 0", "b"], ["t", 244.0, -28, "+10", "b", 17], ["t", 284.0, 39.0, "?", "o", 30]], "crop": [0, -46, 328, 136]}, {"k": "eq", "rows": ["30 + 10 = ?"]}]]
+   ]
+  },
+  "fill": ["40", "40"]
+ },
+ "pre-2": {
+  "goal": "We find: the next number when we count in tens.",
+  "steps": [
+   "Say 50, 60.",
+   "Each number is 10 more.",
+   "So 60 + 10 = 70. Write 70."
+  ],
+  "why": "Counting in tens adds 1 ten each time.",
+  "say": [
+   "Add 1 ten each time.",
+   "60 and 10 more is 70."
+  ],
+  "answer": "The next number is 70.",
+  "pic": {
+   "fp": "jv4rb3",
+   "see": [
+    ["Read the numbers: 50, 60. One box is empty.", {"k": "own", "crop": [0, -46, 248, 136]}],
+    ["Look at the jump from box to box. How much more each time?", {"k": "own", "marks": [["path", "M50.0 0Q84.0 -30 118.0 0", "b"], ["t", 84.0, -28, "?", "b", 17]], "crop": [0, -46, 248, 136]}],
+    ["It is 10 more each time.", {"k": "own", "marks": [["path", "M50.0 0Q84.0 -30 118.0 0", "b"], ["t", 84.0, -28, "+10", "b", 17]], "crop": [0, -46, 248, 136]}],
+    ["60 is 6 rods. 1 more ten is 1 more rod.", [{"k": "own", "marks": [["path", "M50.0 0Q84.0 -30 118.0 0", "b"], ["t", 84.0, -28, "+10", "b", 17], ["path", "M130.0 0Q164.0 -30 198.0 0", "b"], ["t", 164.0, -28, "+10", "b", 17]], "crop": [0, -46, 248, 136], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["t", "+", "n", 40], ["b10", 0, 1, 0, {"lab": "1 more ten"}]]]}]],
+    ["So add 10 to 60. Write the next number.", [{"k": "own", "marks": [["path", "M50.0 0Q84.0 -30 118.0 0", "b"], ["t", 84.0, -28, "+10", "b", 17], ["path", "M130.0 0Q164.0 -30 198.0 0", "b"], ["t", 164.0, -28, "+10", "b", 17], ["t", 204.0, 39.0, "?", "o", 30]], "crop": [0, -46, 248, 136]}, {"k": "eq", "rows": ["60 + 10 = ?"]}]]
+   ]
+  },
+  "fill": ["70", "70"]
+ },
+ "youdo-10": {
+  "goal": "We decide: is Aisha correct to write 80 in the Tens column?",
+  "steps": [
+   "Count the rods: 8 rods. That is 8 tens.",
+   "80 under Tens means 80 tens. There are only 8 rods.",
+   "Count the cubes: 4 ones.",
+   "So circle No. Write 8 in Tens, not 80. The number is 84."
+  ],
+  "why": "A digit in the Tens column already means tens. Write one digit in each column.",
+  "say": [
+   "8 under Tens means 8 tens.",
+   "One digit in each column.",
+   "The number is 84."
+  ],
+  "answer": "No. Write 8 in Tens, not 80. The number is 84.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "jjrwgc", "make": [["Put down rods and cubes, the same as the chart.", {"k": "gk", "p": [["b10", 0, 8, 4, {}]]}], ["Count the rods. How many tens?", {"k": "gk", "p": [["b10", 0, 8, 4, {"lab": "? tens"}]]}], ["There are 8 tens.", {"k": "gk", "p": [["b10", 0, 8, 4, {"lab": "8 tens"}]]}], ["Put the card 80 under Tens, like Aisha.", {"k": "gk", "p": [["b10", 0, 8, 4, {"lab": "8 tens"}], ["pv", ["Tens", "Ones"], [["80", "4"]], {"hl": 0}]]}], ["Is there 1 digit in each column? Tell a friend.", {"k": "gk", "p": [["b10", 0, 8, 4, {"lab": "8 tens"}], ["pv", ["Tens", "Ones"], [["80", "4"]], {"hl": [0, 1]}]]}]], "see": [["Look at the chart. Aisha writes 80 under Tens.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["80", ""]], {"hl": 0}]]}]], ["Count the rods. How many tens?", [{"k": "own", "marks": [["path", "M12 60H186V212H12Z", "o"]], "h": 230}, {"k": "eq", "rows": ["? tens"]}]], ["There are 8 rods. That is 8 tens.", [{"k": "own", "marks": [["path", "M12 60H186V212H12Z", "o"]], "h": 230}, {"k": "eq", "rows": ["8 tens"]}]], ["80 under Tens means 80 tens. Do you see 80 rods?", [{"k": "own", "marks": [["path", "M12 60H186V212H12Z", "o"]], "h": 230}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["80", ""]], {"hl": 0}]]}]], ["So circle Yes or No. Write the digits in the chart.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["pv", ["Tens", "Ones"], [["?", "?"]], {}]]}]]], "w": [2, 3, 4, 4]},
+  "fill": [
+   "8",
+   "4"
+  ]
+ },
+ "youdo-11": {
+  "goal": "We find: how to draw 54 in a place value chart.",
+  "steps": [
+   "Say 54. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "Draw a rod under Tens for each ten.",
+   "Draw a cube under Ones for each one.",
+   "So draw 5 rods in Tens and 4 cubes in Ones."
+  ],
+  "why": "54 is 5 tens and 4 ones.",
+  "say": [
+   "54 is 5 tens, 4 ones.",
+   "Rods under Tens.",
+   "Cubes under Ones."
+  ],
+  "answer": "Draw 5 rods in Tens and 4 cubes in Ones.",
+  "pic": {"fp": "1w4r7oo", "make": [["Take rods, cubes and an empty chart.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "rod: 1 ten"}], ["t", "and"], ["b10", 0, 0, 1, {"lab": "cube: 1 one"}]]]}]], ["We need 54. Put 1 rod under Tens. Say 10.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"]]}], ["Put more rods. Stop before you pass 54.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]]}], ["Put 1 cube under Ones. Keep counting.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"]]}], ["Put more cubes. Stop when you say 54.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]]}]], "see": [["Look at the chart. Find Tens. Find Ones.", {"k": "own", "marks": [["ring", 6, 6, 166, 46], ["ring", 176, 6, 166, 46]]}], ["Look at 54. The first digit tells the tens.", [{"k": "own", "marks": [["ring", 6, 6, 166, 46]], "h": 190}, {"k": "eq", "rows": ["[5]4"], "size": 60}]], ["Draw 1 rod for each ten. Here is the first rod.", [{"k": "own", "marks": [["ring", 6, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["[5]4"], "size": 60}]], ["Now the last digit. It tells the ones.", [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["5[4]"], "size": 60}]], ["Draw 1 cube for each one. Here is the first cube.", [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["5[4]"], "size": 60}]], ["So draw the other rods and cubes.", {"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]]}]], "write": [[{"k": "own", "marks": [["ring", 6, 6, 166, 46]], "h": 190}, {"k": "eq", "rows": ["[5]4"], "size": 60}], [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["5[4]"], "size": 60}], [{"k": "own", "marks": [["ring", 6, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["[5]4"], "size": 60}], [{"k": "own", "marks": [["ring", 176, 6, 166, 46], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["t", 100, 190, "?", "o", 56], ["fill", 196, 90, 28, 28, "r"], ["fill", 196, 90, 28, 28, "r"], ["path", "M196 90H224V118H196Z", "n"], ["t", 272, 190, "?", "o", 56]], "h": 250}, {"k": "eq", "rows": ["5[4]"], "size": 60}], [{"k": "own", "marks": [["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["fill", 24, 90, 20, 196, "y"], ["path", "M24 90H44V286H24ZM24 109.6H44M24 129.2H44M24 148.8H44M24 168.4H44M24 188.0H44M24 207.6H44M24 227.2H44M24 246.8H44M24 266.4H44", "n"], ["fill", 54, 90, 20, 196, "y"], ["fill", 54, 90, 20, 196, "y"], ["fill", 54, 90, 20, 196, "y"], ["path", "M54 90H74V286H54ZM54 109.6H74M54 129.2H74M54 148.8H74M54 168.4H74M54 188.0H74M54 207.6H74M54 227.2H74M54 246.8H74M54 266.4H74", "n"], ["fill", 84, 90, 20, 196, "y"], ["fill", 84, 90, 20, 196, "y"], ["fill", 84, 90, 20, 196, "y"], ["path", "M84 90H104V286H84ZM84 109.6H104M84 129.2H104M84 148.8H104M84 168.4H104M84 188.0H104M84 207.6H104M84 227.2H104M84 246.8H104M84 266.4H104", "n"], ["fill", 114, 90, 20, 196, "y"], ["fill", 114, 90, 20, 196, "y"], ["fill", 114, 90, 20, 196, "y"], ["path", "M114 90H134V286H114ZM114 109.6H134M114 129.2H134M114 148.8H134M114 168.4H134M114 188.0H134M114 207.6H134M114 227.2H134M114 246.8H134M114 266.4H134", "n"], ["fill", 144, 90, 20, 196, "y"], ["fill", 144, 90, 20, 196, "y"], ["fill", 144, 90, 20, 196, "y"], ["path", "M144 90H164V286H144ZM144 109.6H164M144 129.2H164M144 148.8H164M144 168.4H164M144 188.0H164M144 207.6H164M144 227.2H164M144 246.8H164M144 266.4H164", "n"], ["fill", 200, 90, 28, 28, "r"], ["fill", 200, 90, 28, 28, "r"], ["path", "M200 90H228V118H200Z", "n"], ["fill", 242, 90, 28, 28, "r"], ["fill", 242, 90, 28, 28, "r"], ["path", "M242 90H270V118H242Z", "n"], ["fill", 284, 90, 28, 28, "r"], ["fill", 284, 90, 28, 28, "r"], ["path", "M284 90H312V118H284Z", "n"], ["fill", 200, 132, 28, 28, "r"], ["fill", 200, 132, 28, 28, "r"], ["path", "M200 132H228V160H200Z", "n"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:5} tens and {b:4} ones", 36]]}]]}
+ },
+ "youdo-12": {
+  "goal": "We find: the tens, the ones and the number in the chart.",
+  "steps": [
+   "Read the digit under Tens. It tells the tens.",
+   "Read the digit under Ones. It tells the ones.",
+   "Write the tens digit first, then the ones digit.",
+   "So there are 5 tens and 8 ones. The number is 58."
+  ],
+  "why": "5 is under Tens. 8 is under Ones. 5 tens and 8 ones is 58.",
+  "say": [
+   "Read the Tens digit.",
+   "Read the Ones digit.",
+   "5 tens and 8 ones is 58."
+  ],
+  "answer": "There are 5 tens and 8 ones. The number is 58.",
+  "pic": {"fp": "1fyynw", "make": [["Look at 5 under Tens. Put down 5 rods.", [{"k": "own", "marks": [["ring", 24, 64, 50, 52]], "h": 170}, {"k": "gk", "p": [["b10", 0, 5, 0, {}]]}]], ["Look at 8 under Ones. Put down 8 cubes.", [{"k": "own", "marks": [["ring", 114, 64, 50, 52]], "h": 170}, {"k": "gk", "p": [["b10", 0, 5, 8, {}]]}]], ["Count the rods in tens. What do 5 rods make?", [{"k": "gk", "p": [["b10", 0, 5, 8, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "?"], {}]]}]], ["5 rods make 50.", [{"k": "gk", "p": [["b10", 0, 5, 8, {}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50"], {}]]}]], ["Count on the cubes from 50. What number do you say last?", [{"k": "gk", "p": [["b10", 0, 5, 8, {}]]}, {"k": "gk", "p": [["trk", ["50", "51", "52", "53", "54", "55", "56", "57", "?"], {}]]}]]], "see": [["Look at the chart. Read the 2 digits.", {"k": "own"}], ["Point to the digit under Tens. How many tens?", [{"k": "own", "marks": [["ring", 24, 64, 50, 52]], "h": 230}, {"k": "eq", "rows": ["? tens and ? ones"]}]], ["There are 5 tens. Write 5.", [{"k": "own", "marks": [["ring", 24, 64, 50, 52]], "h": 230}, {"k": "eq", "rows": ["5 tens and ? ones"]}]], ["Point to the digit under Ones. How many ones?", [{"k": "own", "marks": [["ring", 114, 64, 50, 52]], "h": 230}, {"k": "eq", "rows": ["5 tens and ? ones"]}]], ["So write the ones. Then write the number.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["5 tens and ? ones", "The number is ?"]}]]]},
+  "fill": [
+   "8",
+   "58"
+  ]
  }
 }

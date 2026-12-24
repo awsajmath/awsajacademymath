@@ -73,7 +73,24 @@
    "4 equal parts.",
    "Each part is 25%."
   ],
-  "answer": "Each part is 25%."
+  "answer": "Each part is 25%.",
+  "pic": {
+   "fp": "jw1e9o",
+   "make": [
+    ["Take a paper strip 100 cm long. The whole strip is 100%.", {"k": "bar", "rows": [{"parts": [[100, "100%", "y"]], "top": "100 cm"}]}],
+    ["Fold it in half. How long is each half?", {"k": "bar", "rows": [{"parts": [[50, "?", "y"], [50, "?", "y"]], "top": "100 cm"}]}],
+    ["Each half is 50 cm. That is 50%. Fold it in half again.", {"k": "bar", "rows": [{"parts": [[50, "50%", "y"], [50, "50%", "y"]], "top": "100 cm"}]}],
+    ["Open the strip. Now there are 4 equal parts. Measure 1 part.", {"k": "bar", "rows": [{"n": [4, 25, "?", "y"], "top": "100 cm"}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 100%. It has 4 equal parts.", {"k": "own", "marks": [], "crop": [-4, 0, 628, 170]}],
+    ["Cut the bar in half first. 100% ÷ 2 = ?", {"k": "own", "marks": [["path", "M310,46 V120", "r"], ["path", "M10,120 v8 H308 v-8", "o"], ["t", 159.0, 150, "?", "r", 26], ["path", "M312,120 v8 H610 v-8", "o"], ["t", 461.0, 150, "?", "r", 26]], "crop": [-4, 0, 628, 170]}],
+    ["100% ÷ 2 = 50%. Each half is 50%.", {"k": "own", "marks": [["path", "M310,46 V120", "r"], ["path", "M10,120 v8 H308 v-8", "o"], ["t", 159.0, 150, "50%", "r", 26], ["path", "M312,120 v8 H610 v-8", "o"], ["t", 461.0, 150, "50%", "r", 26]], "crop": [-4, 0, 628, 170]}],
+    ["Each half has 2 equal parts. Share 50% into 2 parts.", {"k": "own", "marks": [["path", "M310,46 V120", "r"], ["path", "M10,120 v8 H308 v-8", "o"], ["t", 159.0, 150, "50%", "r", 26], ["path", "M312,120 v8 H610 v-8", "o"], ["t", 461.0, 150, "50%", "r", 26], ["t", 83.5, 83, "?", "r", 26], ["t", 234.5, 83, "?", "r", 26]], "crop": [-4, 0, 628, 170]}],
+    ["So write the percent for 1 part in every box. All 4 parts are equal.", {"k": "own", "marks": [["path", "M10,120 v8 H308 v-8", "o"], ["t", 159.0, 150, "50%", "r", 26], ["path", "M312,120 v8 H610 v-8", "o"], ["t", 461.0, 150, "50%", "r", 26], ["t", 83.5, 83, "?", "r", 26], ["t", 234.5, 83, "?", "r", 26], ["t", 385.5, 83, "?", "r", 26], ["t", 536.5, 83, "?", "r", 26]], "crop": [-4, 0, 628, 170]}]
+   ]
+  },
+  "fill": ["25%", "25%", "25%", "25%"]
  },
  "wedo-0": {
   "goal": "We decide: is Dana right that 6 parts is 6%?",
@@ -120,7 +137,23 @@
    "Each part is 20%.",
    "3 parts are 60%."
   ],
-  "answer": "d) 60% is shaded."
+  "answer": "d) 60% is shaded.",
+  "pic": {
+   "fp": "1fejyyu",
+   "make": [
+    ["Take a paper strip 100 cm long. It is 100%. Fold it into 5 equal parts.", {"k": "bar", "rows": [{"n": [5, 20, "", "y"], "top": "100% (100 cm)"}]}],
+    ["Measure 1 part. 100 ÷ 5 = ?", {"k": "bar", "rows": [{"n": [5, 20, "?", "y"], "top": "100% (100 cm)"}]}],
+    ["100 ÷ 5 = 20. Each part is 20 cm. Each part is 20%.", {"k": "bar", "rows": [{"n": [5, 20, "20%", "y"], "top": "100% (100 cm)"}]}],
+    ["Cut the strip. Lay 3 parts end to end. How many percent is that?", {"k": "bar", "rows": [{"n": [3, 20, "20%", "b"], "top": "?"}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 100%. 3 of the 5 parts are blue.", {"k": "own", "marks": []}],
+    ["5 equal parts make 100%. Find 1 part: 100% ÷ 5 = ?", {"k": "own", "marks": [["t", 68.4, 83, "?", "r", 26], ["ring", 8, 50, 121, 66]]}],
+    ["100% ÷ 5 = 20%. Write 20% in each part.", {"k": "own", "marks": [["t", 68.4, 83, "20%", "k", 26], ["t", 189.2, 83, "20%", "k", 26], ["t", 310.0, 83, "20%", "k", 26], ["t", 430.79999999999995, 83, "20%", "k", 26], ["t", 551.6, 83, "20%", "k", 26]]}],
+    ["Count the blue parts in 20s. Start: 20, 40 ...", {"k": "own", "marks": [["t", 68.4, 83, "20%", "k", 26], ["t", 189.2, 83, "20%", "k", 26], ["t", 310.0, 83, "20%", "k", 26], ["t", 430.79999999999995, 83, "20%", "k", 26], ["t", 551.6, 83, "20%", "k", 26], ["t", 68.4, 140, "20%", "r", 24], ["t", 189.2, 140, "40%", "r", 24], ["t", 310.0, 140, "?", "r", 24]], "crop": [-4, 0, 628, 162]}],
+    ["So circle the percent for all 3 blue parts.", [{"k": "own", "marks": [["path", "M10,54 H368 V112 H10 Z", "r"]]}, {"k": "cards", "items": ["a) 3%", "b) 20%", "c) 35%", "d) 60%"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is each one true or false?",
@@ -135,7 +168,23 @@
    "75% is 50% and 25%.",
    "75% is 3 × 25%."
   ],
-  "answer": "75% = 50% + 25% is true; 75% = 3 × 25% is true; 75% = 100% − 20% is false."
+  "answer": "75% = 50% + 25% is true; 75% = 3 × 25% is true; 75% = 100% − 20% is false.",
+  "pic": {
+   "fp": "1xqqo55",
+   "make": [
+    ["Take a paper strip. It is 100%. Fold it into 4 equal parts. Each part is 25%.", {"k": "bar", "rows": [{"n": [4, 25, "25%", "o"], "shade": 0, "top": "100%"}]}],
+    ["Color 3 parts: 25%, 50%, 75%. This is 75%.", {"k": "bar", "rows": [{"n": [4, 25, "25%", "o"], "shade": 3, "top": "100%", "under": [[0, 2, "75%"]]}]}],
+    ["Take a new strip of 100%. Cut off 20%. Put it under the 75%. Is it the same length?", {"k": "bar", "rows": [{"parts": [[75, "75%"]], "lab": "75%"}, {"parts": [[80, "", "g"], [20, "20%", "w", "x"]], "lab": "new"}]}]
+   ],
+   "see": [
+    ["Draw 75% of a bar. We compare every sentence with this bar.", {"k": "bar", "rows": [{"parts": [[75, "75%"], [25, "", "w"]], "top": "100%"}]}],
+    ["Look at 50% + 25%. Draw 50%, then 25% more. Compare it with 75%.", {"k": "bar", "rows": [{"parts": [[75, "75%"], [25, "", "w"]], "top": "100%"}, {"parts": [[50, "50%", "g"], [25, "25%", "g"]]}]}],
+    ["Look at 3 × 25%. Draw 3 parts of 25%. Compare it with 75%.", {"k": "bar", "rows": [{"parts": [[75, "75%"], [25, "", "w"]], "top": "100%"}, {"n": [3, 25, "25%", "g"]}]}],
+    ["Look at 100% − 20%. Cross out 20%. The part left is 80%. Compare it with 75%.", {"k": "bar", "rows": [{"parts": [[75, "75%"], [25, "", "w"]], "top": "100%"}, {"parts": [[80, "80%", "g"], [20, "20%", "w", "x"]]}]}],
+    ["So circle True or False for each sentence.", {"k": "tab", "head": ["", "True or false?"], "rows": [["75% = 50% + 25%", "?"], ["75% = 3 × 25%", "?"], ["75% = 100% − 20%", "?"]]}]
+   ]
+  },
+  "fill": [null, "True", "True", "False"]
  },
  "youdo-0": {
   "goal": "We find: the percent that is shaded.",
@@ -183,13 +232,30 @@
    "45% and 30% is 75%.",
    "The rest is 25%."
   ],
-  "answer": "25% come by car."
+  "answer": "25% come by car.",
+  "pic": {
+   "fp": "nh90sa",
+   "make": [
+    ["Take a hundred square. Each small square is 1 student, or 1% of the class.", {"k": "sq100", "n": 0, "names": ["100 students"]}],
+    ["Cover 45 squares for the students who walk.", {"k": "sq100", "n": 45, "names": ["45% walk"]}],
+    ["Use a new color. Cover 30 more squares for the bus.", {"k": "sq100", "n": 45, "n2": 30, "names": ["45% walk, 30% bus"]}],
+    ["The white squares are the students who come by car. Count them.", {"k": "sq100", "n": 45, "n2": 30, "names": ["white: car"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 100 students, 45% and 30%.", {"k": "story", "nums": ["100 students", "45% walk", "30% bus"], "q": "What percent come by car?"}],
+    ["Draw one bar for the whole class, 100%. Mark 45% for walk.", {"k": "bar", "rows": [{"parts": [[45, "walk 45%"], [55, "", "w"]], "top": "100%"}]}],
+    ["Mark 30% for the bus. The rest of the bar is car.", {"k": "bar", "rows": [{"parts": [[45, "walk 45%"], [30, "bus 30%", "g"], [25, "?", "w"]], "top": "100%", "under": [[2, 2, "car"]]}]}],
+    ["Put walk and bus together: 45% + 30% = 75%.", {"k": "bar", "rows": [{"parts": [[75, "walk and bus 75%", "o"], [25, "?", "w"]], "top": "100%", "under": [[1, 1, "car"]]}]}],
+    ["So count on from 75 to 100. Write the percent for car.", {"k": "line", "lo": 0, "hi": 100, "step": 25, "lab": [0, 75, 100], "jumps": [[0, 75, "75"], [75, 100, "?"]]}]
+   ]
+  },
+  "fill": ["25"]
  },
  "exit-0": {
   "goal": "We find: the percent shaded and not shaded.",
   "steps": [
    "Percent means out of 100.",
-   "54 of 100 squares are shaded: 54%.",
+   "54 of 100 squares are shaded. That is 54%.",
    "The whole is 100%. Take away the shaded part.",
    "So shaded 54% and not shaded 100% − 54% = 46%."
   ],
@@ -199,7 +265,8 @@
    "54% and 46% make 100%."
   ],
   "answer": "Shaded 54% and not shaded 46%.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 0, "names": ["100 squares"]}, {"k": "sq100", "n": 54, "names": ["54 of 100 shaded"]}, [{"k": "sq100", "n": 54}, {"k": "eq", "rows": ["100% − 54% = ?"], "size": 36}], [{"k": "sq100", "n": 54, "n2": 46}, {"k": "gk", "p": [["eq", "shaded {b:54%}", 32], ["eq", "not shaded 100% − 54% = {b:46%}", 32]]}]]
  },
  "exit-1": {
   "goal": "We find: the percent shaded when 2 of 5 equal parts are shaded.",
@@ -215,7 +282,8 @@
    "2 parts are 40%."
   ],
   "answer": "40% is shaded.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, [{"k": "bar", "rows": [{"parts": [[1, "20%", "b"], [1, "20%", "b"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["100% ÷ 5 = 20%"]}], [{"k": "bar", "rows": [{"parts": [[1, "20%", "b"], [1, "20%", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["20%, ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "20%", "b"], [1, "20%", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["20% + 20% = 40%"]}]]
  },
  "youdo-1": {
   "goal": "We find: the percent that is shaded.",
@@ -237,16 +305,41 @@
   "goal": "We find: how to shade 85% of the bar.",
   "steps": [
    "Each part is 10%.",
-   "Count parts in 10s up to 80%. 5% is half of a part.",
-   "Shade 8 parts, then half of the next part.",
-   "So 85% = 8 parts and a half part."
+   "The last ten before 85% is 80%.",
+   "85 − 80 = 5. We need 5% more.",
+   "5% is half of a 10% part.",
+   "So 80 ÷ 10 = 8. 85% = 8 parts and a half part."
   ],
-  "why": "8 parts are 80%, and half a part is 5%.",
+  "why": "8 parts are 80%. Half a part is 5%. Together they are 85%.",
   "say": [
    "Each part is 10%.",
+   "8 parts are 80%.",
    "Half a part is 5%."
   ],
-  "answer": "85% = 8 parts and a half part."
+  "answer": "85% = 8 parts and a half part.",
+  "pic": {
+   "fp": "mdr4tr",
+   "make": [
+    ["Cut a paper strip into 10 equal parts. Each part is 10%.", {"k": "bar", "rows": [{"n": [10, 10, "10%", "w"], "top": "100%"}]}],
+    ["Put down 10% parts. Count: 10, 20, 30 ... Get close to 85%, but do not go past it.", {"k": "bar", "rows": [{"n": [10, 10, "10%", "b"], "shade": 3, "under": [[0, 2, "30%"]]}]}],
+    ["You stop at 80%. You need 5% more. Fold a 10% part in half. What is half of 10%?", {"k": "bar", "rows": [{"parts": [[5, "?", "g"], [5, "?", "g"]], "top": "10%"}]}],
+    ["Half of 10% is 5%. Put it after the 80%. How many whole parts make 80%?", {"k": "bar", "rows": [{"parts": [[80, "80% = ? whole parts", "b"], [5, "", "g"], [15, "", "w", "d"]], "under": [[1, 1, "5%"]], "top": "100%"}]}]
+   ],
+   "see": [
+    ["Look at the bar. It has 10 equal parts. Each part is 10%.", {"k": "own", "marks": [], "crop": [-10, -4, 650, 122]}],
+    ["Count in tens along the lines: 10%, 20%, 30% ... Which ten comes just before 85%?", {"k": "own", "marks": [["t", 68.4, 94, "10%", "k", 20], ["t", 128.8, 94, "20%", "k", 20], ["t", 189.2, 94, "30%", "k", 20]], "crop": [-10, -4, 650, 122]}],
+    ["80% comes just before 85%. How much more do we need? 85 − 80 = ?", {"k": "own", "marks": [["t", 68.4, 94, "10%", "k", 20], ["t", 128.8, 94, "20%", "k", 20], ["t", 189.2, 94, "30%", "k", 20], ["t", 249.6, 94, "40%", "k", 20], ["t", 310.0, 94, "50%", "k", 20], ["t", 370.4, 94, "60%", "k", 20], ["t", 430.8, 94, "70%", "k", 20], ["t", 491.2, 94, "80%", "k", 20], ["t", 551.6, 94, "90%", "k", 20], ["t", 612.0, 94, "100%", "k", 20], ["ring", 466.2, 80, 50, 28]], "crop": [-10, -4, 650, 122]}],
+    ["85 − 80 = 5. We need 5% more. 1 part is 10%. How much of a part is 5%?", {"k": "own", "marks": [["t", 68.4, 94, "10%", "k", 20], ["t", 128.8, 94, "20%", "k", 20], ["t", 189.2, 94, "30%", "k", 20], ["t", 249.6, 94, "40%", "k", 20], ["t", 310.0, 94, "50%", "k", 20], ["t", 370.4, 94, "60%", "k", 20], ["t", 430.8, 94, "70%", "k", 20], ["t", 491.2, 94, "80%", "k", 20], ["t", 551.6, 94, "90%", "k", 20], ["t", 612.0, 94, "100%", "k", 20], ["ring", 466.2, 80, 50, 28], ["path", "M493.2,8 h57 v62 h-57 z", "g"]], "crop": [-10, -4, 650, 122]}],
+    ["So shade from 0 to 85%. Write how many whole parts and what part more.", [{"k": "own", "marks": [["t", 68.4, 94, "10%", "k", 20], ["t", 128.8, 94, "20%", "k", 20], ["t", 189.2, 94, "30%", "k", 20], ["t", 249.6, 94, "40%", "k", 20], ["t", 310.0, 94, "50%", "k", 20], ["t", 370.4, 94, "60%", "k", 20], ["t", 430.8, 94, "70%", "k", 20], ["t", 491.2, 94, "80%", "k", 20], ["t", 551.6, 94, "90%", "k", 20], ["t", 612.0, 94, "100%", "k", 20]], "crop": [-10, -4, 650, 122]}, {"k": "eq", "rows": ["85% = ? parts and a ? part"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [], "crop": [-10, -4, 650, 122]},
+    {"k": "own", "marks": [["t", 68.4, 94, "10%", "k", 20], ["t", 128.8, 94, "20%", "k", 20], ["t", 189.2, 94, "30%", "k", 20], ["t", 249.6, 94, "40%", "k", 20], ["t", 310.0, 94, "50%", "k", 20], ["t", 370.4, 94, "60%", "k", 20], ["t", 430.8, 94, "70%", "k", 20], ["t", 491.2, 94, "80%", "k", 20], ["t", 551.6, 94, "90%", "k", 20], ["t", 612.0, 94, "100%", "k", 20], ["ring", 466.2, 80, 50, 28]], "crop": [-10, -4, 650, 122]},
+    {"k": "own", "marks": [["t", 68.4, 94, "10%", "k", 20], ["t", 128.8, 94, "20%", "k", 20], ["t", 189.2, 94, "30%", "k", 20], ["t", 249.6, 94, "40%", "k", 20], ["t", 310.0, 94, "50%", "k", 20], ["t", 370.4, 94, "60%", "k", 20], ["t", 430.8, 94, "70%", "k", 20], ["t", 491.2, 94, "80%", "k", 20], ["t", 551.6, 94, "90%", "k", 20], ["t", 612.0, 94, "100%", "k", 20], ["ring", 466.2, 80, 50, 28]], "crop": [-10, -4, 650, 122]},
+    {"k": "own", "marks": [["t", 68.4, 94, "10%", "k", 20], ["t", 128.8, 94, "20%", "k", 20], ["t", 189.2, 94, "30%", "k", 20], ["t", 249.6, 94, "40%", "k", 20], ["t", 310.0, 94, "50%", "k", 20], ["t", 370.4, 94, "60%", "k", 20], ["t", 430.8, 94, "70%", "k", 20], ["t", 491.2, 94, "80%", "k", 20], ["t", 551.6, 94, "90%", "k", 20], ["t", 612.0, 94, "100%", "k", 20], ["ring", 466.2, 80, 50, 28], ["path", "M493.2,8 h57 v62 h-57 z", "g"]], "crop": [-10, -4, 650, 122]},
+    [{"k": "own", "marks": [["fill", 8, 8, 483.2, 62, "b"], ["fill", 491.2, 8, 30.2, 62, "b"], ["line", 521.4, 8, 521.4, 70, "b"], ["t", 68.4, 94, "10%", "k", 20], ["t", 128.8, 94, "20%", "k", 20], ["t", 189.2, 94, "30%", "k", 20], ["t", 249.6, 94, "40%", "k", 20], ["t", 310.0, 94, "50%", "k", 20], ["t", 370.4, 94, "60%", "k", 20], ["t", 430.8, 94, "70%", "k", 20], ["t", 491.2, 94, "80%", "k", 20], ["t", 551.6, 94, "90%", "k", 20], ["t", 612.0, 94, "100%", "k", 20], ["t", 38.2, 39, "1", "b", 28], ["t", 98.6, 39, "2", "b", 28], ["t", 159.0, 39, "3", "b", 28], ["t", 219.39999999999998, 39, "4", "b", 28], ["t", 279.8, 39, "5", "b", 28], ["t", 340.2, 39, "6", "b", 28], ["t", 400.59999999999997, 39, "7", "b", 28], ["t", 461.0, 39, "8", "b", 28], ["t", 506, 39, "1/2", "b", 22]], "crop": [-10, -4, 650, 122]}, {"k": "gk", "p": [["eq", "85% = {b:8} parts and a {b:half} part", 34]]}]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: is 1% of this bar shaded?",
@@ -262,7 +355,23 @@
    "1 part is 10%."
   ],
   "answer": "No. 1 part is 10% because the bar has 10 parts.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "52zkkg",
+   "make": [
+    ["Take a hundred square. The whole square is 100%. 1 small square is 1%.", {"k": "sq100", "n": 1, "names": ["1%"]}],
+    ["Cut it into 10 equal strips. Take 1 strip. Count its small squares.", {"k": "sq100", "n": 10, "names": ["1 strip = ?"]}],
+    ["Put them side by side. Is 1 strip the same as 1%?", {"k": "sq100", "n": [1, 10], "names": ["1%", "1 strip of 10"]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 100%. 1 part is blue.", {"k": "own", "marks": [], "crop": [-4, -4, 628, 100]}],
+    ["Count all the equal parts in the bar. How many?", {"k": "own", "marks": [["path", "M10,10 H610 V62 H10 Z", "r"], ["t", 38, 82, "1", "k", 22], ["t", 98.6, 82, "2", "k", 22], ["t", 159, 82, "3 ...", "k", 22]], "crop": [-4, -4, 628, 100]}],
+    ["There are 10 equal parts. Share 100% into 10 parts: 100% ÷ 10 = ?", {"k": "own", "marks": [["t", 38.2, 36, "?", "r", 26], ["t", 310, 84, "10 equal parts", "k", 22]], "crop": [-4, -4, 628, 100]}],
+    ["1% is 1 part out of 100 equal parts. Does our bar have 100 equal parts?", [{"k": "own", "marks": [], "h": 100}, {"k": "sq100", "n": 1, "names": ["1% = 1 out of 100"]}]],
+    ["So circle Yes or No. Write the percent for 1 part and how many parts there are.", [{"k": "own", "marks": [["t", 38.2, 36, "?", "r", 26]]}, {"k": "cards", "items": ["Yes", "No", "1 part is ? %"]}]]
+   ]
+  },
+  "fill": ["10%", "10"]
  },
  "youdo-5": {
   "goal": "We decide: which ways make 80%?",
@@ -296,7 +405,23 @@
    "100% take away 35%."
   ],
   "answer": "For example 65% = 50% + 15% and 65% = 100% − 35%.",
-  "note": "Answers vary, for example 60% + 5% or 75% − 10%."
+  "note": "Answers vary, for example 60% + 5% or 75% − 10%.",
+  "pic": {
+   "fp": "m11mdc",
+   "make": [
+    ["Cover 65 squares on a hundred square. This is 65%.", {"k": "sq100", "n": 65, "names": ["65%"]}],
+    ["Make 65 again with 2 colors. Cover 50 first. How many more do you need?", {"k": "sq100", "n": 50, "n2": 15, "names": ["50% and ?"]}],
+    ["Now cover all 100 squares. Take squares off until 65 are left. How many did you take?", {"k": "sq100", "n": [100, 65], "names": ["100%", "65%"]}]
+   ],
+   "see": [
+    ["Draw 65% of a bar. The whole bar is 100%.", {"k": "bar", "rows": [{"parts": [[65, "65%"], [35, "", "w"]], "top": "100%"}]}],
+    ["Way 1: add. Start with 50%. What is missing to make 65%?", {"k": "bar", "rows": [{"parts": [[65, "65%"], [35, "", "w"]], "top": "100%"}, {"parts": [[50, "50%", "g"], [15, "?", "g"]]}]}],
+    ["Way 2: take away. Start with 100%. How much do we take off to leave 65%?", {"k": "bar", "rows": [{"parts": [[65, "65%"], [35, "", "w"]], "top": "100%"}, {"parts": [[65, "65%", "g"], [35, "", "w", "x"]], "under": [[1, 1, "?"]]}]}],
+    ["There are more ways. Start with 40%. What is missing to make 65%?", {"k": "bar", "rows": [{"parts": [[65, "65%"], [35, "", "w"]], "top": "100%"}, {"parts": [[40, "40%", "g"], [25, "?", "g"]]}]}],
+    ["So choose 1 way to add and 1 way to take away. Write them.", {"k": "eq", "rows": ["65% = ? + ?", "65% = ? − ?"]}]
+   ]
+  },
+  "fill": ["50%", "15%", "100%", "35%"]
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
@@ -325,22 +450,61 @@
    "3 ones become 3 tens.",
    "3.6 × 10 = 36."
   ],
-  "answer": "3.6 × 10 = 36."
+  "answer": "3.6 × 10 = 36.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": ["3.6", ["× 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t", "rows": ["3.6", ["× 10", "3?"]], "ring": [[0, "O"], [1, "T"]]}, {"k": "pv", "cols": "T O . t", "rows": ["3.6", ["× 10", "36"]], "ring": [[0, "t"], [1, "O"]]}, [{"k": "pv", "cols": "T O . t", "rows": ["3.6", ["× 10", "36"]]}, {"k": "eq", "rows": ["3.6 × 10 = 36"]}]]
  },
  "warm-1": {
-  "goal": "We find: a in a + 15 = 42",
+  "goal": "We find: a in a + 15 = 42.",
   "steps": [
    "Undo + 15: take 15 away from 42.",
-   "42 − 15 = 27.",
-   "Check: 27 + 15 = 42.",
    "So a = 27."
   ],
-  "why": "Subtracting undoes adding, so a is 42 − 15.",
+  "why": "Taking away undoes adding.",
   "say": [
-   "Subtract undoes add.",
-   "42 − 15 = 27.",
-   "So a = 27."
+   "Take it away from the total.",
+   "Work out what is left.",
+   "a = 27."
   ],
-  "answer": "a = 27"
+  "answer": "a = 27."
+ },
+ "warm-2": {
+  "goal": "We find: 6 eighths with the smallest numbers.",
+  "steps": [
+   "6/8: 2 divides both 6 and 8.",
+   "Divide the top number by 2. Divide the bottom number by 2.",
+   "So 6 ÷ 2 = 3 and 8 ÷ 2 = 4. 6/8 = 3/4."
+  ],
+  "why": "2 eighths make 1 fourth. The shaded amount stays the same.",
+  "say": [
+   "Divide both numbers by 2.",
+   "6 eighths is 3 fourths."
+  ],
+  "answer": "6/8 = 3/4 (3 fourths).",
+  "pic": {
+   "fp": "1qpng63",
+   "see": [
+    ["Draw a bar with 8 equal parts. Shade 6 of them.", {"k": "bar", "rows": [{"n": [8, 1, "", "o"], "shade": 6}]}],
+    ["Put the parts in groups of 2. Now there are 4 bigger parts.", {"k": "bar", "rows": [{"n": [8, 1, "", "o"], "shade": 6, "under": [[0, 1, "1"], [2, 3, "2"], [4, 5, "3"], [6, 7, "4"]]}]}],
+    ["So count the bigger parts that are shaded. Write them out of all the bigger parts.", {"k": "frac", "items": [[6, 8, "6/8"], [3, 4, "?"]]}]
+   ]
+  },
+  "fill": ["3/4"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "50% + 10% = 60%. True.",
+   "100% − 30% = 70%, not 60%. False.",
+   "3 × 20% = 60%. True.",
+   "So circle True, False, True."
+  ],
+  "why": "50% + 10% and 3 × 20% make 60%; 100% − 30% is 70%.",
+  "say": [
+   "60% is 50% and 10%.",
+   "60% is 3 × 20%."
+  ],
+  "answer": "60% = 50% + 10% is true; 60% = 100% − 30% is false; 60% = 3 × 20% is true.",
+  "pic": {"fp": "gb5n8g", "make": [["Take a paper strip. It is 100%. Fold it into 10 equal parts. Each part is 10%.", {"k": "bar", "rows": [{"n": [10, 10, "10%", "o"], "top": "100%", "shade": 0}]}], ["Color 6 parts: 10%, 20%, 30%, 40%, 50%, 60%. This is 60%.", {"k": "bar", "rows": [{"n": [10, 10, "10%", "o"], "top": "100%", "shade": 6, "under": [[0, 5, "60%"]]}]}], ["Take a new strip of 100%. Cut off 30%. Put it under the 60%. Is it the same length?", {"k": "bar", "rows": [{"parts": [[60, "60%"]], "lab": "60%"}, {"parts": [[70, "", "g"], [30, "30%", "w", "x"]], "lab": "new"}]}]], "see": [["Draw 60% of a bar. We compare every sentence with this bar.", {"k": "bar", "rows": [{"parts": [[60, "60%"], [40, "", "w"]], "top": "100%"}]}], ["Look at 50% + 10%. Draw 50%, then 10% more. Compare it with 60%.", {"k": "bar", "rows": [{"parts": [[60, "60%"], [40, "", "w"]], "top": "100%"}, {"parts": [[50, "50%", "g"], [10, "10%", "g"]]}]}], ["Look at 100% − 30%. Cross out 30%. The part left is 70%. Compare it with 60%.", {"k": "bar", "rows": [{"parts": [[60, "60%"], [40, "", "w"]], "top": "100%"}, {"parts": [[70, "70%", "g"], [30, "30%", "w", "x"]]}]}], ["Look at 3 × 20%. Draw 3 parts of 20%. Compare it with 60%.", {"k": "bar", "rows": [{"parts": [[60, "60%"], [40, "", "w"]], "top": "100%"}, {"n": [3, 20, "20%", "g"]}]}], ["So circle True or False for each sentence.", {"k": "tab", "head": ["", "True or false?"], "rows": [["60% = 50% + 10%", "?"], ["60% = 100% − 30%", "?"], ["60% = 3 × 20%", "?"]]}]]},
+  "fill": [null, "True", "False", "True"]
  }
 }

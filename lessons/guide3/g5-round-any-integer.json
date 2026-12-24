@@ -166,28 +166,28 @@
   {
    "n": 19,
    "say": "Round one number to four different places.",
-   "ask": "What is 547,639 to the nearest 1,000?",
+   "ask": "What is 362,874 to the nearest 1,000?",
    "look_for": {
-    "right": "547,600; 548,000; 550,000; 500,000",
-    "mistake": "Writing 547,000 for the nearest 1,000."
+    "right": "362,900; 363,000; 360,000; 400,000",
+    "mistake": "Writing 362,000 for the nearest 1,000."
    }
   },
   {
    "n": 20,
-   "say": "Find the midpoints below and above 38,000.",
-   "ask": "Does 38,500 round to 38,000?",
+   "say": "Find the midpoints below and above 64,000.",
+   "ask": "Does 64,500 round to 64,000?",
    "look_for": {
-    "right": "37,500, 38,499 and 38,050",
-    "mistake": "Circles 38,500: forgets a midpoint rounds up, to 39,000."
+    "right": "63,500, 63,780 and 64,499",
+    "mistake": "Circles 64,500: forgets a midpoint rounds up, to 65,000."
    }
   },
   {
    "n": 21,
-   "say": "65,000 is right on the midpoint.",
+   "say": "45,000 is right on the midpoint.",
    "ask": "Which way does a midpoint round?",
    "look_for": {
-    "right": "b) 70,000",
-    "mistake": "Circles c) 65,000: leaves the number as it is."
+    "right": "c) 50,000",
+    "mistake": "Circles a) 45,000: leaves the number as it is."
    }
   },
   {

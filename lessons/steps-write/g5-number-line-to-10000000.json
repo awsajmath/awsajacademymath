@@ -4,7 +4,7 @@
   "steps": [
    "1 hour is 60 minutes.",
    "Draw 5 bars of 60.",
-   "5 groups of 60: 5 × 60 = 300.",
+   "Count in 60s: 5 groups of 60 is 5 × 60.",
    "So 5 hours = 300 minutes."
   ],
   "why": "Each hour is 60 minutes, so 5 hours is 5 groups of 60.",
@@ -13,7 +13,8 @@
    "5 × 60 = 300.",
    "It is 300 minutes."
   ],
-  "answer": "5 hours = 300 minutes."
+  "answer": "5 hours = 300 minutes.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 hour", "b"]]}, {"parts": [[1, "60 minutes", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "180", "240", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"], [3, 4, "+60"], [4, 5, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "300 minutes"}]}]
  },
  "ido-0": {
   "goal": "We find: what each interval is worth.",
@@ -114,35 +115,78 @@
  "wedo-3": {
   "goal": "We decide: is the midpoint 3,050,000?",
   "steps": [
-   "The difference is 4,000,000 − 3,000,000 = 1,000,000.",
-   "Half of 1,000,000 is 500,000.",
-   "3,000,000 + 500,000 = 3,500,000.",
-   "So circle False. The midpoint is 3,500,000."
+   "The line is 4,000,000 − 3,000,000 = 1,000,000 long.",
+   "Half of it is 1,000,000 ÷ 2 = 500,000.",
+   "The midpoint is 500,000 after 3,000,000.",
+   "So 3,000,000 + 500,000 = 3,500,000. Circle False."
   ],
-  "why": "Amna added 50,000, but half the difference is 500,000.",
+  "why": "Amna added 50,000. Half of the line is 500,000.",
   "say": [
    "The midpoint is halfway.",
    "Half is 500,000.",
-   "Circle False."
+   "Amna is not right."
   ],
-  "answer": "Circle False. The midpoint is 3,500,000."
+  "answer": "False. The midpoint is 3,500,000.",
+  "pic": {
+   "fp": "1rw5kq3",
+   "make": [
+    ["Take a paper strip for the jump from 3,000,000 to 4,000,000. How long is the jump?", [{"k": "eq", "rows": ["4,000,000 − 3,000,000 = ?"]}, {"k": "bar", "rows": [{"n": [1, 2, " ", "o"], "under": [[0, 0, "?"]]}]}]],
+    ["4,000,000 − 3,000,000 = 1,000,000. Now fold the strip in half. How much is 1 half?", {"k": "bar", "rows": [{"n": [2, 1, "?"], "top": "1,000,000"}]}],
+    ["1,000,000 ÷ 2 = 500,000. Start at 3,000,000. Is the fold only 50,000 away?", {"k": "bar", "rows": [{"n": [2, 1, "500,000"], "top": "1,000,000"}]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 3,000,000 to 4,000,000. Count the gaps.", {"k": "own", "marks": [], "crop": [0, -34, 700, 196]}],
+    ["There are 10 gaps. The whole line is 1,000,000. 1,000,000 ÷ 10 = ?", {"k": "own", "marks": [["path", "M76.8,64 Q104.12,-4 131.44,64", "o"], ["t", 104.12, 14, "?", "r", 30]], "crop": [0, -34, 700, 196]}],
+    ["1,000,000 ÷ 10 = 100,000. The first mark is 3,100,000.", {"k": "own", "marks": [["t", 131.44, 50, "3,100,000", "b", 18], ["line", 131.44, 62, 131.44, 70, "b"]], "crop": [0, -34, 700, 196]}],
+    ["Amna says 3,050,000. Is this before or after the first mark?", {"k": "own", "marks": [["t", 131.44, 50, "3,100,000", "b", 18], ["t", 500, 20, "Amna: 3,050,000", "r", 24]], "crop": [0, -34, 700, 196]}],
+    ["It is before the first mark. Amna's number is the red dot. Is it halfway along the line?", {"k": "own", "marks": [["dot", 104.12, 86, "r"], ["t", 104.12, 50, "Amna", "r", 20]], "crop": [0, -34, 700, 196]}],
+    ["So count 5 gaps from each end. Circle True or False, and write the midpoint.", [{"k": "own", "marks": [["dot", 104.12, 86, "r"], ["t", 104.12, 50, "Amna", "r", 20], ["arrow", 350, 28, 350, 66, "b"], ["t", 350, 8, "?", "b", 32]], "crop": [0, -34, 700, 196], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M76.8,64 Q350.0,-28 623.2,64", "o"], ["t", 350.0, -8, "1,000,000", "k", 26]], "crop": [0, -50, 700, 212]},
+    {"k": "own", "marks": [["path", "M76.8,64 Q213.4,-28 350,64", "o"], ["t", 213.4, -10, "500,000", "k", 26], ["path", "M350,64 Q486.6,-28 623.2,64", "o"], ["t", 486.6, -10, "500,000", "k", 26]], "crop": [0, -50, 700, 212]},
+    {"k": "own", "marks": [["path", "M76.8,64 Q213.4,-28 350,64", "o"], ["t", 213.4, -10, "+ 500,000", "k", 26], ["ring", 329, 64, 42, 44]], "crop": [0, -50, 700, 212]},
+    [{"k": "own", "marks": [["dot", 104.12, 86, "r"], ["t", 104.12, 50, "Amna", "r", 22], ["arrow", 350, 20, 350, 66, "b"], ["t", 350, -6, "3,500,000", "b", 32]], "crop": [0, -50, 700, 212], "h": 185}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We decide: is the arrow at 7,500,000?",
   "steps": [
-   "There are 5 intervals from 0 to 10,000,000.",
-   "10,000,000 ÷ 5 = 2,000,000. Each interval is 2,000,000.",
-   "The arrow is 4 intervals after 0.",
-   "4 × 2,000,000 = 8,000,000.",
-   "So circle b) No, 8,000,000."
+   "There are 5 equal gaps from 0 to 10,000,000.",
+   "1 gap: 10,000,000 ÷ 5 = 2,000,000.",
+   "The arrow is 4 gaps after 0.",
+   "So 4 × 2,000,000 = 8,000,000. Circle b)."
   ],
-  "why": "4 jumps of 2,000,000 land on 8,000,000.",
+  "why": "All the gaps are the same size. We count gaps to find the arrow.",
   "say": [
-   "Difference ÷ intervals.",
-   "Each is 2,000,000.",
-   "Count 4 jumps."
+   "Each gap is 2,000,000.",
+   "Count 4 gaps.",
+   "The arrow is at 8,000,000."
   ],
-  "answer": "Circle b) No, 8,000,000."
+  "answer": "b) No, 8,000,000.",
+  "pic": {
+   "fp": "1rdaq1z",
+   "make": [
+    ["Take a paper strip for 10,000,000. Fold it into 5 equal parts. How much is 1 part?", {"k": "bar", "rows": [{"n": [5, 1, "?"], "top": "10,000,000"}]}],
+    ["10,000,000 ÷ 5 = 2,000,000. Write 2 million on each part.", {"k": "bar", "rows": [{"n": [5, 1, "2 million"], "top": "10,000,000"}]}],
+    ["Find the red arrow on the card. It is 4 parts along. Count 4 parts in 2 millions.", [{"k": "own", "marks": [], "crop": [0, -34, 700, 196], "h": 150}, {"k": "bar", "rows": [{"n": [5, 1, "2 million"], "shade": 4, "top": "10,000,000", "under": [[0, 3, "?"]]}]}]]
+   ],
+   "see": [
+    ["Look at the line from 0 to 10,000,000. Find the red arrow.", {"k": "own", "marks": [], "crop": [0, -34, 700, 196]}],
+    ["Count the gaps, not the marks. How many equal gaps are there?", {"k": "own", "marks": [["path", "M84.0,82 Q137.2,50 190.4,82", "o"], ["path", "M190.4,82 Q243.60000000000002,50 296.8,82", "o"], ["path", "M296.8,82 Q350.0,50 403.20000000000005,82", "o"], ["path", "M403.20000000000005,82 Q456.40000000000003,50 509.6,82", "o"], ["path", "M509.6,82 Q562.8,50 616.0,82", "o"]], "crop": [0, -34, 700, 196]}],
+    ["There are 5 gaps. 10,000,000 ÷ 5 = ?", {"k": "own", "marks": [["path", "M84.0,64 Q137.2,-4 190.4,64", "o"], ["t", 137.2, 12, "?", "r", 30]], "crop": [0, -34, 700, 196]}],
+    ["10,000,000 ÷ 5 = 2,000,000. Write 2,000,000 at the first mark. What is the next mark?", {"k": "own", "marks": [["path", "M84.0,64 Q137.2,-4 190.4,64", "o"], ["t", 190.4, 130, "2,000,000", "b", 15], ["t", 296.8, 130, "?", "r", 30]], "crop": [0, -34, 700, 196]}],
+    ["The next mark is 4,000,000. Keep counting in 2,000,000s.", {"k": "own", "marks": [["path", "M84.0,64 Q137.2,-4 190.4,64", "o"], ["path", "M190.4,64 Q243.60000000000002,-4 296.8,64", "o"], ["t", 190.4, 130, "2,000,000", "b", 15], ["t", 296.8, 130, "4,000,000", "b", 15]], "crop": [0, -34, 700, 196]}],
+    ["So count on to the arrow. Circle a), b) or c).", [{"k": "own", "marks": [["path", "M84.0,64 Q137.2,-4 190.4,64", "o"], ["path", "M190.4,64 Q243.60000000000002,-4 296.8,64", "o"], ["t", 190.4, 130, "2,000,000", "b", 15], ["t", 296.8, 130, "4,000,000", "b", 15], ["t", 509.6, 130, "?", "r", 30]], "crop": [0, -34, 700, 196], "h": 170}, {"k": "cards", "items": ["a) Yes, 7,500,000", "b) No, 8,000,000", "c) No, 4,000,000"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M84.0,64 Q137.2,-4 190.4,64", "o"], ["t", 137.2, 12, "?", "r", 30]], "crop": [0, -34, 700, 196]},
+    {"k": "own", "marks": [["path", "M84.0,64 Q137.2,-4 190.4,64", "o"], ["t", 190.4, 130, "2,000,000", "b", 15], ["t", 296.8, 130, "?", "r", 30]], "crop": [0, -34, 700, 196]},
+    [{"k": "own", "marks": [["path", "M84.0,64 Q137.2,-4 190.4,64", "o"], ["path", "M190.4,64 Q243.60000000000002,-4 296.8,64", "o"], ["t", 190.4, 130, "2,000,000", "b", 15], ["t", 296.8, 130, "4,000,000", "b", 15], ["t", 509.6, 130, "?", "r", 30]], "crop": [0, -34, 700, 196], "h": 170}, {"k": "cards", "items": ["a) Yes, 7,500,000", "b) No, 8,000,000", "c) No, 4,000,000"]}],
+    [{"k": "own", "marks": [["path", "M84.0,64 Q137.2,-4 190.4,64", "o"], ["path", "M190.4,64 Q243.6,-4 296.8,64", "o"], ["path", "M296.8,64 Q350.0,-4 403.2,64", "o"], ["path", "M403.2,64 Q456.4,-4 509.6,64", "o"], ["t", 190.4, 130, "2,000,000", "b", 19], ["t", 296.8, 130, "4,000,000", "b", 19], ["t", 403.2, 130, "6,000,000", "b", 19], ["line", 509.6, 106, 509.6, 146, "b"], ["t", 509.6, 166, "8,000,000", "b", 26]], "crop": [0, -34, 700, 222], "h": 200}, {"k": "cards", "items": ["a) Yes, 7,500,000", "b) No, 8,000,000", "c) No, 4,000,000"]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the number the arrow points to.",
@@ -206,7 +250,8 @@
    "Each interval is 2,000,000."
   ],
   "answer": "Each interval is worth 10,000,000 ÷ 5 = 2,000,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 10000000]}, {"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 10000000], "jumps": [[0, 2000000, "1"], [2000000, 4000000, "2"], [4000000, 6000000, "3"], [6000000, 8000000, "4"], [8000000, 10000000, "5"]]}, [{"k": "line", "lo": 0, "hi": 10000000, "step": 2000000, "lab": [0, 10000000], "jumps": [[0, 2000000, "2,000,000"]]}, {"k": "eq", "rows": ["10,000,000 ÷ 5 = 2,000,000"], "size": 30}]]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers.",
@@ -261,33 +306,71 @@
  "youdo-6": {
   "goal": "We find: about what number the arrow points to.",
   "steps": [
-   "From 6,000,000 to 7,000,000 is 1,000,000. There are 10 intervals.",
-   "Each interval is 100,000.",
-   "The nearest mark to the arrow is 6,800,000.",
-   "So circle c) 6,800,000."
+   "1 gap: 1,000,000 ÷ 10 = 100,000.",
+   "The middle mark is 6,500,000. The arrow is after it.",
+   "The nearest mark is 3 gaps after the middle.",
+   "So 6,500,000 + 300,000 = 6,800,000. Circle c)."
   ],
-  "why": "The arrow is just past the 6,800,000 mark.",
+  "why": "The arrow is just past a mark. We use the nearest mark.",
   "say": [
-   "Each interval is 100,000.",
-   "Find the nearest mark."
+   "Each gap is 100,000.",
+   "Start at the middle.",
+   "Count on to the nearest mark."
   ],
-  "answer": "Circle c) 6,800,000."
+  "answer": "c) 6,800,000.",
+  "pic": {
+   "fp": "7rwbce",
+   "make": [
+    ["Take a paper strip for the 1,000,000 from 6,000,000 to 7,000,000. Fold it into 10 parts. How much is 1 part?", {"k": "bar", "rows": [{"n": [10, 1, "?"], "top": "1,000,000"}]}],
+    ["1,000,000 ÷ 10 = 100,000. Now put a red counter on the line under the arrow.", [{"k": "bar", "rows": [{"n": [10, 1, " "], "top": "1,000,000", "under": [[0, 0, "100,000"]]}]}, {"k": "own", "marks": [["dot", 524.8, 86, "r"]], "crop": [0, -34, 700, 196], "h": 150}]],
+    ["Find the mark nearest to the counter. Count the 100,000s up to that mark.", {"k": "own", "marks": [["dot", 524.8, 86, "r"], ["path", "M76.8,82 Q104.12,58 131.44,82", "o"], ["path", "M131.44,82 Q158.76,58 186.07999999999998,82", "o"], ["path", "M186.07999999999998,82 Q213.4,58 240.72000000000003,82", "o"]], "crop": [0, -34, 700, 196]}]
+   ],
+   "see": [
+    ["Look at the line from 6,000,000 to 7,000,000. Find the red arrow.", {"k": "own", "marks": [], "crop": [0, -34, 700, 196]}],
+    ["There are 10 equal gaps. 1,000,000 ÷ 10 = ?", {"k": "own", "marks": [["path", "M76.8,64 Q104.12,-4 131.44,64", "o"], ["t", 104.12, 12, "?", "r", 30]], "crop": [0, -34, 700, 196]}],
+    ["1,000,000 ÷ 10 = 100,000. The middle mark is 5 gaps along. What number is it?", {"k": "own", "marks": [["line", 350, 40, 350, 66, "b"], ["t", 350, 130, "?", "r", 30]], "crop": [0, -34, 700, 196]}],
+    ["The middle mark is 6,500,000. Is the arrow before or after it?", {"k": "own", "marks": [["line", 350, 40, 350, 66, "b"], ["t", 350, 130, "6,500,000", "b", 18]], "crop": [0, -34, 700, 196]}],
+    ["The arrow is after the middle. Count on in 100,000s from 6,500,000.", {"k": "own", "marks": [["t", 350, 130, "6,500,000", "b", 18], ["path", "M350.0,64 Q377.32000000000005,20 404.64000000000004,64", "o"], ["path", "M404.64000000000004,64 Q431.96000000000004,20 459.28000000000003,64", "o"], ["t", 404.64000000000004, 12, "+ 100,000 each", "o", 18]], "crop": [0, -34, 700, 196]}],
+    ["So keep counting to the mark nearest the arrow. Circle a), b) or c).", [{"k": "own", "marks": [["t", 350, 130, "6,500,000", "b", 18], ["path", "M350.0,64 Q377.32000000000005,20 404.64000000000004,64", "o"], ["path", "M404.64000000000004,64 Q431.96000000000004,20 459.28000000000003,64", "o"], ["t", 519.92, 130, "?", "r", 30]], "crop": [0, -34, 700, 196], "h": 170}, {"k": "cards", "items": ["a) 6,200,000", "b) 6,500,000", "c) 6,800,000"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M76.8,64 Q104.12,-4 131.44,64", "o"], ["t", 104.12, 12, "?", "r", 30]], "crop": [0, -34, 700, 196]},
+    {"k": "own", "marks": [["line", 350, 40, 350, 66, "b"], ["t", 350, 130, "6,500,000", "b", 18]], "crop": [0, -34, 700, 196]},
+    {"k": "own", "marks": [["line", 350, 40, 350, 66, "b"], ["t", 350, 130, "6,500,000", "b", 18]], "crop": [0, -34, 700, 196]},
+    [{"k": "own", "marks": [["path", "M350.0,64 Q377.3,20 404.6,64", "o"], ["path", "M404.6,64 Q432.0,20 459.3,64", "o"], ["path", "M459.3,64 Q486.6,20 513.9,64", "o"], ["t", 350, 130, "6,500,000", "b", 18], ["line", 513.9, 106, 513.9, 146, "b"], ["t", 513.9, 166, "6,800,000", "b", 26], ["t", 404.6, 12, "+ 100,000 each", "o", 18]], "crop": [0, -34, 700, 222], "h": 200}, {"k": "cards", "items": ["a) 6,200,000", "b) 6,500,000", "c) 6,800,000"], "now": [2]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: A, B and the difference.",
   "steps": [
-   "Each interval is 1,000,000.",
-   "A is 2 intervals after 0: 2,000,000.",
-   "B is halfway between 5,000,000 and 6,000,000: 5,500,000.",
-   "5,500,000 − 2,000,000 = 3,500,000.",
-   "So A = 2,000,000, B = 5,500,000, B − A = 3,500,000."
+   "Each gap is 10,000,000 ÷ 10 = 1,000,000.",
+   "A is 2 gaps after 0. A = 2,000,000.",
+   "B is halfway between 5,000,000 and 6,000,000. B = 5,500,000.",
+   "So B − A = 5,500,000 − 2,000,000 = 3,500,000."
   ],
-  "why": "The difference is how far apart A and B are.",
+  "why": "The difference is how far apart A and B are on the line.",
   "say": [
-   "Read A and B.",
-   "Then subtract."
+   "Read A.",
+   "Read B.",
+   "Subtract to find the difference."
   ],
-  "answer": "A = 2,000,000, B = 5,500,000, B − A = 3,500,000."
+  "answer": "A = 2,000,000, B = 5,500,000 and B − A = 3,500,000.",
+  "pic": {
+   "fp": "5lhk7d",
+   "make": [
+    ["Cut a paper strip for B. It is 5,500,000 long. Cut a strip for A. It is 2,000,000 long.", {"k": "bar", "rows": [{"lab": "B", "parts": [[5.5, "5,500,000", "g"]]}, {"lab": "A", "parts": [[2, "2,000,000", "o"]]}]}],
+    ["Put A under B. Start at the same edge. How much longer is B?", {"k": "bar", "rows": [{"lab": "B", "parts": [[5.5, "5,500,000", "g"]]}, {"lab": "A", "parts": [[2, "2,000,000", "o"], [3.5, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 10,000,000. Find arrow A and arrow B.", {"k": "own", "marks": [], "crop": [0, -34, 700, 196]}],
+    ["There are 10 equal gaps. 10,000,000 ÷ 10 = ?", {"k": "own", "marks": [["path", "M84.0,64 Q110.6,-4 137.2,64", "o"], ["t", 110.6, 12, "?", "r", 28]], "crop": [0, -34, 700, 196]}],
+    ["10,000,000 ÷ 10 = 1,000,000. A is 2 gaps after 0. What number is A?", {"k": "own", "marks": [["path", "M84.0,78 Q110.6,54 137.2,78", "o"], ["path", "M137.2,78 Q163.8,54 190.4,78", "o"], ["t", 190.4, 130, "?", "r", 28]], "crop": [0, -34, 700, 196]}],
+    ["A is 2,000,000. B is halfway between 5,000,000 and 6,000,000. What number is B?", {"k": "own", "marks": [["t", 190.4, 130, "2,000,000", "b", 17], ["t", 376.6, 130, "?", "r", 28], ["path", "M350.0,68 H403.2 V104 H350.0 Z", "o"]], "crop": [0, -34, 700, 196]}],
+    ["B is 5,500,000. Count the gaps from A to B. The last one is a half gap.", {"k": "own", "marks": [["t", 190.4, 130, "2,000,000", "b", 17], ["t", 376.6, 130, "5,500,000", "b", 17], ["path", "M190.4,103 Q217.0,117 243.60000000000002,103", "o"], ["path", "M243.60000000000002,103 Q270.20000000000005,117 296.8,103", "o"], ["path", "M296.8,103 Q323.4,117 350.0,103", "o"], ["path", "M350.0,103 Q363.3,115 376.6,103", "o"]], "crop": [0, -34, 700, 196]}],
+    ["So write A and B. Then find B − A.", [{"k": "own", "marks": [["t", 190.4, 130, "2,000,000", "b", 17], ["t", 376.6, 130, "5,500,000", "b", 17]], "crop": [0, -34, 700, 196], "h": 170}, {"k": "eq", "rows": ["5,500,000 − 2,000,000 = ?"]}]]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: the end of the line.",
@@ -301,7 +384,22 @@
    "The midpoint is halfway.",
    "Both halves are equal."
   ],
-  "answer": "The end is 6,000,000 + 2,000,000 = 8,000,000."
+  "answer": "The end is 6,000,000 + 2,000,000 = 8,000,000.",
+  "pic": {
+   "fp": "11m7f3t",
+   "make": [
+    ["Put a card for the start, 4,000,000, on the floor. Put a card for the midpoint, 6,000,000.", {"k": "open", "stops": ["4,000,000", "6,000,000", ""], "at": [0, 2, 4]}],
+    ["Lay a string from the start to the midpoint. The gap is 2,000,000.", {"+": 1, "jumps": [[0, 1, "2,000,000"]]}],
+    ["Lay the same string again, past the midpoint. Where does it end?", {"+": 1, "stops": ["4,000,000", "6,000,000", "?"], "jumps": [[0, 1, "2,000,000"], [1, 2, "same string"]]}]
+   ],
+   "see": [
+    ["Draw a line. Mark the start, the midpoint and the end. We do not know the end.", {"k": "open", "stops": ["4,000,000", "6,000,000", "?"], "at": [0, 2, 4]}],
+    ["Find the first half: 6,000,000 − 4,000,000 = 2,000,000.", {"+": 1, "jumps": [[0, 1, "2,000,000"]]}],
+    ["The midpoint is halfway. The 2 halves are equal.", {"+": 1, "jumps": [[0, 1, "2,000,000"], [1, 2, "2,000,000"]]}],
+    ["So add 2,000,000 to the midpoint. Write the end.", [{"k": "open", "stops": ["4,000,000", "6,000,000", "?"], "at": [0, 2, 4], "jumps": [[0, 1, "2,000,000"], [1, 2, "2,000,000"]]}, {"k": "eq", "rows": ["6,000,000 + 2,000,000 = ?"]}]]
+   ]
+  },
+  "fill": ["8,000,000", "8,000,000"]
  },
  "exit-1": {
   "goal": "We find: the midpoint of 3,000,000 and 4,000,000.",
@@ -333,18 +431,31 @@
   "answer": "8 × 8 = 64."
  },
  "pre-0": {
-  "goal": "We find: 10,000,000 ÷ 10 = ?",
+  "goal": "We find: 10,000,000 ÷ 10.",
   "steps": [
+   "10,000,000 is 1 ten million.",
    "÷ 10: every digit moves 1 place to the right.",
-   "1 ten million becomes 1 million.",
-   "So 10,000,000 ÷ 10 = 1,000,000."
+   "So 1 ten million becomes 1 million. 10,000,000 ÷ 10 = 1,000,000."
   ],
-  "why": "10 × 1,000,000 = 10,000,000.",
+  "why": "10 groups of 1 million make 10 million.",
   "say": [
-   "Each digit moves 1 place right.",
-   "10,000,000 ÷ 10 = 1,000,000."
+   "Divide by 10.",
+   "Each digit moves 1 place right."
   ],
-  "answer": "10,000,000 ÷ 10 = 1,000,000."
+  "answer": "10,000,000 ÷ 10 = 1,000,000.",
+  "pic": {
+   "fp": "h57d6m",
+   "see": [
+    ["Show 10,000,000 with 1 counter. It goes in the ten millions, TM.", {"k": "pv", "cols": "TM M HTh TTh Th H T O", "cnt": [{"TM": 1}]}],
+    ["÷ 10 means share into 10 equal groups. Exchange 1 ten million for 10 millions.", {"k": "pv", "cols": "TM M HTh TTh Th H T O", "cnt": [{"M": 10}]}],
+    ["So give 1 counter to each of the 10 groups. Write how much 1 group is worth.", [{"k": "pv", "cols": "TM M HTh TTh Th H T O", "cnt": [{"M": 10}]}, {"k": "bar", "rows": [{"top": "10,000,000", "n": [10, 1, ["?", "", "", "", "", "", "", "", "", ""], "o"], "shade": 1}]}]]
+   ],
+   "write": [
+    {"k": "pv", "cols": "TM M HTh TTh Th H T O", "cnt": [{"TM": 1}]},
+    {"k": "pv", "cols": "TM M HTh TTh Th H T O", "cnt": [{"M": 10}]},
+    [{"k": "pv", "cols": "TM M HTh TTh Th H T O", "cnt": [{"M": 10}]}, {"k": "bar", "rows": [{"top": "10,000,000", "n": [10, 1, " ", "o"], "shade": 1, "under": [[0, 0, "1,000,000"]]}]}]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We find: 1,000,000 ÷ 2 = ?",
@@ -407,5 +518,55 @@
    "120° is obtuse."
   ],
   "answer": "120°."
+ },
+ "youdo-9": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The arrow is between 8,000,000 and 9,000,000.",
+   "The arrow is right on halfway.",
+   "Half of 1,000,000 is 500,000.",
+   "So the arrow is about 8,500,000."
+  ],
+  "why": "8,000,000 + 500,000 = 8,500,000, the number halfway between 8,000,000 and 9,000,000.",
+  "say": [
+   "It is between 8,000,000 and 9,000,000.",
+   "It is right on halfway.",
+   "It is about 8,500,000."
+  ],
+  "answer": "The arrow is about 8,500,000."
+ },
+ "youdo-10": {
+  "goal": "We decide: is the arrow at 4,000,000?",
+  "steps": [
+   "There are 4 equal gaps from 0 to 6,000,000.",
+   "1 gap: 6,000,000 ÷ 4 = 1,500,000.",
+   "The arrow is 3 gaps after 0.",
+   "So 3 × 1,500,000 = 4,500,000. Circle c)."
+  ],
+  "why": "All the gaps are the same size. We count gaps to find the arrow.",
+  "say": [
+   "Each gap is 1,500,000.",
+   "Count 3 gaps.",
+   "The arrow is at 4,500,000."
+  ],
+  "answer": "c) No, 4,500,000.",
+  "pic": {"fp": "1l8rc33", "make": [["Take a paper strip for 6,000,000. Fold it into 4 equal parts. How much is 1 part?", {"k": "bar", "rows": [{"n": [4, 1, "?"], "top": "6,000,000"}]}], ["6,000,000 ÷ 4 = 1,500,000. Write 1.5 million on each part.", {"k": "bar", "rows": [{"n": [4, 1, "1.5 million"], "top": "6,000,000"}]}], ["Find the red arrow on the card. It is 3 parts along. Count 3 parts of 1.5 million.", [{"k": "own", "marks": [], "crop": [0, -34, 700, 196], "h": 150}, {"k": "bar", "rows": [{"n": [4, 1, "1.5 million"], "shade": 3, "top": "6,000,000", "under": [[0, 2, "?"]]}]}]]], "see": [["Look at the line from 0 to 6,000,000. Find the red arrow.", {"k": "own", "marks": [], "crop": [0, -34, 700, 196]}], ["Count the gaps, not the marks. How many equal gaps are there?", {"k": "own", "marks": [["path", "M76.8,82 Q145.1,50 213.4,82", "o"], ["path", "M213.4,82 Q281.7,50 350,82", "o"], ["path", "M350,82 Q418.3,50 486.6,82", "o"], ["path", "M486.6,82 Q554.9,50 623.2,82", "o"]], "crop": [0, -34, 700, 196]}], ["There are 4 gaps. 6,000,000 ÷ 4 = ?", {"k": "own", "marks": [["path", "M76.8,64 Q145.1,-4 213.4,64", "o"], ["t", 145.1, 12, "?", "r", 30]], "crop": [0, -34, 700, 196]}], ["6,000,000 ÷ 4 = 1,500,000. Write 1,500,000 at the first mark. What is the next mark?", {"k": "own", "marks": [["path", "M76.8,64 Q145.1,-4 213.4,64", "o"], ["t", 213.4, 130, "1,500,000", "b", 15], ["t", 350, 130, "?", "r", 30]], "crop": [0, -34, 700, 196]}], ["The next mark is 3,000,000. Keep counting in 1,500,000s.", {"k": "own", "marks": [["path", "M76.8,64 Q145.1,-4 213.4,64", "o"], ["path", "M213.4,64 Q281.7,-4 350,64", "o"], ["t", 213.4, 130, "1,500,000", "b", 15], ["t", 350, 130, "3,000,000", "b", 15]], "crop": [0, -34, 700, 196]}], ["So count on to the arrow. Circle a), b) or c).", [{"k": "own", "marks": [["path", "M76.8,64 Q145.1,-4 213.4,64", "o"], ["path", "M213.4,64 Q281.7,-4 350,64", "o"], ["t", 213.4, 130, "1,500,000", "b", 15], ["t", 350, 130, "3,000,000", "b", 15], ["t", 486.6, 130, "?", "r", 30]], "crop": [0, -34, 700, 196], "h": 170}, {"k": "cards", "items": ["a) Yes, 4,000,000", "b) No, 3,000,000", "c) No, 4,500,000"]}]]], "write": [{"k": "own", "marks": [["path", "M76.8,64 Q145.1,-4 213.4,64", "o"], ["t", 145.1, 12, "?", "r", 30]], "crop": [0, -34, 700, 196]}, {"k": "own", "marks": [["path", "M76.8,64 Q145.1,-4 213.4,64", "o"], ["t", 213.4, 130, "1,500,000", "b", 15], ["t", 350, 130, "?", "r", 30]], "crop": [0, -34, 700, 196]}, [{"k": "own", "marks": [["path", "M76.8,64 Q145.1,-4 213.4,64", "o"], ["path", "M213.4,64 Q281.7,-4 350,64", "o"], ["t", 213.4, 130, "1,500,000", "b", 15], ["t", 350, 130, "3,000,000", "b", 15], ["t", 486.6, 130, "?", "r", 30]], "crop": [0, -34, 700, 196], "h": 170}, {"k": "cards", "items": ["a) Yes, 4,000,000", "b) No, 3,000,000", "c) No, 4,500,000"]}], [{"k": "own", "marks": [["path", "M76.8,64 Q145.1,-4 213.4,64", "o"], ["path", "M213.4,64 Q281.7,-4 350,64", "o"], ["path", "M350,64 Q418.3,-4 486.6,64", "o"], ["t", 213.4, 130, "1,500,000", "b", 19], ["t", 350, 130, "3,000,000", "b", 19], ["line", 486.6, 106, 486.6, 146, "b"], ["t", 486.6, 166, "4,500,000", "b", 26]], "crop": [0, -34, 700, 222], "h": 200}, {"k": "cards", "items": ["a) Yes, 4,000,000", "b) No, 3,000,000", "c) No, 4,500,000"]}]]}
+ },
+ "youdo-11": {
+  "goal": "We decide: is the midpoint 5,050,000?",
+  "steps": [
+   "The line is 6,000,000 − 5,000,000 = 1,000,000 long.",
+   "Half of it is 1,000,000 ÷ 2 = 500,000.",
+   "The midpoint is 500,000 after 5,000,000.",
+   "So 5,000,000 + 500,000 = 5,500,000. Circle False."
+  ],
+  "why": "Noor added 50,000. Half of the line is 500,000.",
+  "say": [
+   "Half is 500,000.",
+   "The midpoint is halfway."
+  ],
+  "answer": "False. The midpoint is 5,500,000.",
+  "pic": {"fp": "iqbqp5", "make": [["Take a paper strip for the jump from 5,000,000 to 6,000,000. How long is the jump?", [{"k": "eq", "rows": ["6,000,000 − 5,000,000 = ?"]}, {"k": "bar", "rows": [{"n": [1, 2, " ", "o"], "under": [[0, 0, "?"]]}]}]], ["6,000,000 − 5,000,000 = 1,000,000. Now fold the strip in half. How much is 1 half?", {"k": "bar", "rows": [{"n": [2, 1, "?"], "top": "1,000,000"}]}], ["1,000,000 ÷ 2 = 500,000. Start at 5,000,000. Is the fold only 50,000 away?", {"k": "bar", "rows": [{"n": [2, 1, "500,000"], "top": "1,000,000"}]}]], "see": [["Look at the line. It goes from 5,000,000 to 6,000,000. Count the gaps.", {"k": "own", "marks": [], "crop": [0, -34, 700, 196]}], ["There are 10 gaps. The whole line is 1,000,000. 1,000,000 ÷ 10 = ?", {"k": "own", "marks": [["path", "M76.8,64 Q104.12,-4 131.44,64", "o"], ["t", 104.12, 14, "?", "r", 30]], "crop": [0, -34, 700, 196]}], ["1,000,000 ÷ 10 = 100,000. The first mark is 5,100,000.", {"k": "own", "marks": [["t", 131.44, 50, "5,100,000", "b", 18], ["line", 131.44, 62, 131.44, 70, "b"]], "crop": [0, -34, 700, 196]}], ["Noor says 5,050,000. Is this before or after the first mark?", {"k": "own", "marks": [["t", 131.44, 50, "5,100,000", "b", 18], ["line", 131.44, 62, 131.44, 70, "b"], ["dot", 104.12, 86, "r"], ["line", 104.12, -2, 104.12, 80, "r"], ["t", 140, -16, "Noor: 5,050,000", "r", 24]], "crop": [0, -34, 700, 196]}], ["It is before the first mark. Noor's number is the red dot. Is it halfway along the line?", {"k": "own", "marks": [["dot", 104.12, 86, "r"], ["t", 104.12, 50, "Noor", "r", 20]], "crop": [0, -34, 700, 196]}], ["So count 5 gaps from each end. Circle True or False, and write the midpoint.", [{"k": "own", "marks": [["dot", 104.12, 86, "r"], ["t", 104.12, 50, "Noor", "r", 20], ["arrow", 350, 28, 350, 66, "b"], ["t", 350, 8, "?", "b", 32]], "crop": [0, -34, 700, 196], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["path", "M76.8,64 Q350.0,-28 623.2,64", "o"], ["t", 350.0, -8, "1,000,000", "k", 26]], "crop": [0, -50, 700, 212]}, {"k": "own", "marks": [["path", "M76.8,64 Q213.4,-28 350,64", "o"], ["t", 213.4, -10, "500,000", "k", 26], ["path", "M350,64 Q486.6,-28 623.2,64", "o"], ["t", 486.6, -10, "500,000", "k", 26]], "crop": [0, -50, 700, 212]}, {"k": "own", "marks": [["path", "M76.8,64 Q213.4,-28 350,64", "o"], ["t", 213.4, -10, "+ 500,000", "k", 26], ["ring", 329, 64, 42, 44]], "crop": [0, -50, 700, 212]}, [{"k": "own", "marks": [["dot", 104.12, 86, "r"], ["t", 104.12, 50, "Noor", "r", 22], ["arrow", 350, 20, 350, 66, "b"], ["t", 350, -6, "5,500,000", "b", 32]], "crop": [0, -50, 700, 212], "h": 185}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]},
+  "ask": "Noor says: “The midpoint of 5,000,000 and 6,000,000 is 5,050,000.” Circle True or False. Explain. {True|*False} // The midpoint is [5,500,000]."
  }
 }

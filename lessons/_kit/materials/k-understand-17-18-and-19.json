@@ -5,14 +5,16 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "ten_frames",
   "bead_string",
   "part_whole_mat",
   "digit_cards",
-  "cubes",
-  "straws",
   "number_track",
-  "paper_to_fold"
+  "paper_to_fold",
+  "geoboard"
  ],
  "materials": [
   {
@@ -27,6 +29,7 @@
    "used_in": "lesson",
    "example": "Fill a ten frame with 10 red counters: 1 full ten.",
    "sources": [
+    "Warm-up 1",
     "Check 5",
     "Check 6",
     "Check 7",
@@ -34,8 +37,52 @@
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
-    "... 14 more"
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Snap 10 cubes into a rod: 1 ten.",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Snap 10 cubes into a rod: 1 ten.",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put loose cubes next to it, like the slide.",
+   "sources": [
+    "You Do (slide 23)"
    ]
   },
   {
@@ -58,7 +105,7 @@
     "We Do (slide 11)",
     "We Do (slide 13)",
     "You Do (slide 15)",
-    "... 14 more"
+    "... 13 more"
    ]
   },
   {
@@ -87,7 +134,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 10 counters and 9 counters on a part-whole mat.",
+   "example": "Put 10 counters and 9 counters in the parts of a part-whole mat.",
    "sources": [
     "You Do (slide 27)"
    ]
@@ -102,41 +149,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay number cards 11 to 19 in order.",
+   "example": "Lay number cards 11 to 19 in order, like the slide.",
    "sources": [
     "We Do (slide 14)",
     "You Do (slide 26)",
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 8 cubes in a line.",
-   "sources": [
-    "Warm-up 1"
-   ]
-  },
-  {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
-   "used_in": "warm-up or check only",
-   "example": "Make a triangle with 3 straws.",
-   "sources": [
-    "Warm-up 2"
    ]
   },
   {
@@ -167,6 +184,21 @@
    "example": "Fold down 1.",
    "sources": [
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "dot paper",
+   "used_in": "warm-up or check only",
+   "example": "Stretch a band on a geoboard to make a triangle.",
+   "sources": [
+    "Warm-up 2"
    ]
   }
  ],

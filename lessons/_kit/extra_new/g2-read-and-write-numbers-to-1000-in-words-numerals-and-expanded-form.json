@@ -1,0 +1,122 @@
+{
+ "id": "G2_Read_write_numbers_to_1000",
+ "module": "g2_read_write_numbers_to_1000",
+ "items": [
+  {
+   "for": "wedo-1",
+   "k": 0,
+   "item": "dict(prompt=\"Write the numeral for five hundred thirty-six.\", svg=pv_table(\"five hundred\", \"thirty\", \"six\", cw=190, hh=60, fs=28), work=NUM, a=\"536\",\n             notes=\"Partners: A reads the words, B builds it with blocks. ASK: “How many hundreds? Tens? Ones?”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 536, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h4>Introduce</h4><p>In this problem we write a numeral from words.</p><h4>Teaching point</h4><p>The words name each place: five hundred = 5 hundreds, thirty-six = 3 tens 6 ones, so 536.</p><h4>How to do it</h4><ol><li>five hundred: 5 hundreds.</li><li>thirty-six: 3 tens and 6 ones.</li><li>Write 536.</li></ol><h4>Teacher words</h4><p>“How many hundreds? Tens? Ones?”</p><h4>Students say</h4><p>“The words name each place. Five hundred is 5 hundreds. Thirty-six is 3 tens, 6 ones. It is 536.”</p><h4>ELL access</h4><p>Students say: “The words name / *each place*. | Five hundred is 5 hundreds. / Thirty-six is 3 tens, 6 ones. / It is [536].” Read the words together.</p><h4>Tier 2-3 access</h4><p>Smaller: thirty-six first (36). Then five hundred thirty-six.</p><h4>Watch for</h4><p>Writing 50036. Response: “Only 3 places.”</p><h4>If stuck</h4><p>Reteach the prerequisite: number words. Read word cards: one to nineteen, twenty to ninety, hundred.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 536, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Say five hundred thirty-six slowly.</li><li>Build each part with base 10.</li><li>Put the pieces on a place value chart.</li><li>Read the number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 536, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the chart on the slide.</li><li>Under each word, write its digit.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 536, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Teacher words</h5><p>“Hundreds, then tens, then ones.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 536, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 536, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 536, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [535, 536, 537], &quot;answer&quot;: 536, &quot;correct_when&quot;: &quot;Shows 536 (number cards, arrow cards or base ten): 536&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 536, &quot;op&quot;: &quot;show&quot;}, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the numeral for five hundred thirty-six.",
+    "steps": [
+     "\"Five hundred\" goes over the hundreds: 5.",
+     "\"Thirty-six\" goes over the tens and ones: 3 tens, 6 ones.",
+     "Read the digits from the left.",
+     "So the numeral is 536."
+    ],
+    "why": "Each part of the name goes over its column.",
+    "say": [
+     "Each part over its column.",
+     "Read the digits from the left.",
+     "The numeral is 536."
+    ],
+    "answer": "The numeral is 536."
+   },
+   "g3": {
+    "say": "Listen for each place in the number words.",
+    "ask": "What is five hundred thirty-six as a numeral?",
+    "right": "536",
+    "mistake": "Writes 50036: writes 500 and 36 side by side."
+   },
+   "materials": "5 base 10 flats, 3 base 10 rods, 6 base 10 unit cubes, 1 place value chart"
+  },
+  {
+   "for": "wedo-2",
+   "k": 1,
+   "item": "dict(prompt=\"Write 684 in expanded form.\", svg=b10(6, 8, 4, s=6), work=EXP, a=\"600 + 80 + 4\",\n             notes=\"ASK: “What is the 6 worth?” (600.) “The 8?” (80.) Point to each digit.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 684, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h4>Introduce</h4><p>In this problem we write 684 in expanded form.</p><h4>Teaching point</h4><p>Each digit is worth its place: 6 hundreds = 600, 8 tens = 80, 4 ones = 4.</p><h4>How to do it</h4><ol><li>6 is worth 600.</li><li>8 is worth 80.</li><li>4 is worth 4.</li><li>Write 600 + 80 + 4.</li></ol><h4>Teacher words</h4><p>“What is the 6 worth?”</p><h4>Students say</h4><p>“The digit's place gives its value. 6 is worth 600. 8 is worth 80. 684 = 600 + 80 + 4.”</p><h4>ELL access</h4><p>Students say: “*The digit's place* / gives its value. | 6 is worth [600]. / 8 is worth [80]. / 684 = [600] + [80] + [4].”</p><h4>Tier 2-3 access</h4><p>Smaller: 84 = 80 + 4 first. Then 684.</p><h4>Watch for</h4><p>Writing 6 + 8 + 4. Response: “What is each digit worth?”</p><h4>If stuck</h4><p>Reteach the prerequisite: the value of each digit. Build the number with blocks and say each value.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 684, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 684, &quot;parts&quot;: [600, 80, 4]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 684 with base 10 on a place value chart.</li><li>Count each column: 6 hundreds, 8 tens, 4 ones.</li><li>Write what each column is worth.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 684, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 684}]\"></div><h5>Visual</h5><ol><li>Draw a part-whole model with 684 in the middle.</li><li>Write the value of each digit in a part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 684, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;, &quot;?&quot;]}]\"></div><h5>Teacher words</h5><p>“Each digit is worth its place.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 684, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 684, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 684, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me your answer.&quot;, &quot;frame&quot;: &quot;762 = 700 + 60 + ___.&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 600 + 80 + 4&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 684, &quot;op&quot;: &quot;show&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the parts of 684.",
+    "steps": [
+     "Write 684 in a place value chart.",
+     "Hundreds: 6. Tens: 8. Ones: 4.",
+     "Write each value: the digit, then a 0 for each place after it.",
+     "So 684 = 600 + 80 + 4."
+    ],
+    "why": "Each part is a digit's value: 6 hundreds, 8 tens and 4 ones.",
+    "say": [
+     "Each digit has a column.",
+     "The column gives its value.",
+     "684 = 600 + 80 + 4."
+    ],
+    "answer": "684 = 600 + 80 + 4."
+   },
+   "g3": {
+    "say": "Find what each digit in 684 is worth.",
+    "ask": "What is 684 in expanded form?",
+    "right": "600 + 80 + 4",
+    "mistake": "Writes 6 + 8 + 4: writes the digits, not what they are worth."
+   },
+   "materials": "6 base 10 flats, 8 base 10 rods, 4 base 10 unit cubes, 1 place value chart"
+  },
+  {
+   "for": "wedo-4",
+   "k": 10,
+   "item": "dict(prompt=\"Circle the numeral for eight hundred forty.\", work=choices([8040, 814, 840]), a=\"840\",\n             notes=\"ASK: “Forty is 4 tens.” Check each choice: 814 is eight hundred fourteen.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 840, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find eight hundred forty.</p><h4>Teaching point</h4><p>Forty is 4 tens, so the tens digit is 4: 840.</p><h4>How to do it</h4><ol><li>eight hundred: 8.</li><li>forty: 4 tens, 0 ones.</li><li>Circle 840.</li></ol><h4>Teacher words</h4><p>“Forty is 4 tens.”</p><h4>Students say</h4><p>“Forty is 4 tens. The tens digit is 4. Eight hundred forty is 840.”</p><h4>ELL access</h4><p>Students say: “Forty is *4 tens*. / The tens digit is 4. | Eight hundred forty / is [840].” Stretch: for-TY.</p><h4>Tier 2-3 access</h4><p>Choice of 2: 814 or 840 only. Say: forty is 4 tens.</p><h4>Watch for</h4><p>Circling 814. Response: “814 is eight hundred fourteen.”</p><h4>If stuck</h4><p>Reteach the prerequisite: number words. Read word cards: one to nineteen, twenty to ninety, hundred.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 840, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 814, 840 and 8,040 with place value counters.</li><li>Find the one that matches eight hundred forty.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;digits&quot;: 814, &quot;k&quot;: &quot;pvchart&quot;}, {&quot;digits&quot;: 840, &quot;k&quot;: &quot;pvchart&quot;}, {&quot;digits&quot;: 8040, &quot;k&quot;: &quot;pvchart&quot;}]\"></div><h5>Visual</h5><ol><li>Draw each number in a place value chart.</li><li>Say eight hundred forty slowly.</li><li>Circle the number that matches the words.</li></ol><h5>Teacher words</h5><p>“Eight hundred forty: 8 hundreds, 4 tens, 0 ones.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 840, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 840, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 840, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [830, 840, 850], &quot;answer&quot;: 840, &quot;correct_when&quot;: &quot;Shows 840 (number cards, arrow cards or base ten): 840&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 840, &quot;op&quot;: &quot;show&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the numeral for eight hundred forty.",
+    "steps": [
+     "\"Eight hundred\" goes over the hundreds: 8.",
+     "\"Forty\" is 4 tens. No ones: write 0.",
+     "Read the digits from the left.",
+     "So the numeral is 840. Circle 840."
+    ],
+    "why": "Each part of the name goes over its column. A column with no part gets a 0.",
+    "say": [
+     "Each part over its column.",
+     "Read the digits from the left.",
+     "The numeral is 840."
+    ],
+    "answer": "Circle 840."
+   },
+   "g3": {
+    "say": "Listen for the tens word in eight hundred forty.",
+    "ask": "Which numeral is eight hundred forty?",
+    "right": "840",
+    "mistake": "Circles 814: hears forty as fourteen."
+   },
+   "materials": "37 place value counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 11,
+   "item": "dict(prompt=\"Write the numeral for 700 + 3.\", work=NUM, a=\"703\",\n             notes=\"ASK: “How many tens?” (0.) Write 0 in the tens place. Watch for 73.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 703, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h4>Introduce</h4><p>In this problem we write a numeral from 700 + 3.</p><h4>Teaching point</h4><p>700 + 3 has no tens, so a 0 holds the tens place: 703, not 73.</p><h4>How to do it</h4><ol><li>7 hundreds.</li><li>0 tens.</li><li>3 ones: 703.</li></ol><h4>Teacher words</h4><p>“How many tens?”</p><h4>Students say</h4><p>“There are no tens. 0 holds the tens place. 700 + 3 = 703, not 73.”</p><h4>ELL access</h4><p>Students say: “There are no tens. / *0 holds* the tens place. | 700 + 3 = [703], / not 73.”</p><h4>Tier 2-3 access</h4><p>Pair it: 700 + 30 + 3 is 733, then 700 + 3. Ask, how many tens now?</p><h4>Watch for</h4><p>Writing 73. Response: “Write 0 in the tens place.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 0 holds a place. Build the number: an empty column is 0.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 703, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 700 with 7 flats.</li><li>Build 3 with 3 cubes.</li><li>Put them on a place value chart.</li><li>Write a digit for every column.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 700, &quot;b&quot;: 3, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 7 squares for the hundreds.</li><li>Draw 3 dots for the ones.</li><li>Write a digit for every column in an H T O chart.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 703, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Teacher words</h5><p>“Hundreds, then tens, then ones.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 700, &quot;b&quot;: 3, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 703, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 703, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 700 + 3 with your number cards.&quot;, &quot;choices&quot;: [702, 703, 704], &quot;answer&quot;: 703, &quot;correct_when&quot;: &quot;Shows 703 (number cards, arrow cards or base ten): 703&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 700, &quot;b&quot;: 3, &quot;op&quot;: &quot;+&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 700 + 3 = ?",
+    "steps": [
+     "700 is 7 hundreds. 3 is 3 ones.",
+     "There are no tens. Write 0 in that column.",
+     "Read the digits from the left.",
+     "So the numeral for 700 + 3 is 703."
+    ],
+    "why": "Each part is one column's value. Together they make 703.",
+    "say": [
+     "Each part in its column.",
+     "The 0 holds the place.",
+     "700 + 3 = 703."
+    ],
+    "answer": "The numeral is 703."
+   },
+   "g3": {
+    "say": "Put each part in its place: hundreds, tens and ones.",
+    "ask": "What is the numeral for 700 + 3?",
+    "right": "703",
+    "mistake": "Writes 73: leaves out the 0 that holds the tens place."
+   },
+   "materials": "7 base 10 flats, 3 base 10 unit cubes, 1 place value chart"
+  }
+ ]
+}

@@ -97,7 +97,7 @@ L = dict(
     ido=[
         dict(prompt="What shape is the clock?", svg=side(one("clock", 220), one("circle", 150, "white"), gap=70),
              a="A circle. “I can see a circle.”",
-             notes="SAY: 'This is our clock. Look at its shape.' DO: Trace round the edge of the clock with your finger, slowly, all the way back to the start. "
+             notes="SAY: 'This is our clock. Look at its shape.' DO: Trace around the edge of the clock with your finger, slowly, all the way back to the start. "
                    "SAY: 'It is round all the way. No corners. It is a circle.' Point to the circle beside it: 'Same shape.' Children draw a circle in the air. All say: 'I can see a circle.'"),
         dict(prompt="What shape is this sign?", svg=side(one("warnsign", 220), one("triangle", 150, "white"), gap=70),
              a="A triangle. 3 straight sides, 3 corners.",
@@ -121,7 +121,7 @@ L = dict(
              a="Circle hoop: the jar lid and the wheel. Triangle hoop: the sandwich and the flag.",
              notes="Put 2 hoops on the floor, a circle card by one and a triangle card by the other. Hold up a real jar lid, half a sandwich (or a picture), a toy wheel and a paper flag. "
                    "For each one: 'Round all the way, or 3 straight sides?' A child traces it and puts it in a hoop. Then point to each picture on the slide and to its hoop."),
-        dict(prompt="Which one made this print?", svg=match([one("jarlid", 90), one("triblock", 90)], [_print("triangle"), _print("circle")], gap=60),
+        dict(prompt="Match each thing to its print.", svg=match([one("jarlid", 90), one("triblock", 90)], [_print("triangle"), _print("circle")], gap=60),
              a="The jar lid made the circle. The triangle block made the triangle.",
              notes="Before the lesson, press a jar lid and a triangle block into dough. Show the prints. ASK: 'Which one made this print? How do you know?' "
                    "A child draws a line from the object to its print. Say: 'The lid is round. It made a circle.' Then children press bottle tops and blocks into their own dough."),
@@ -159,7 +159,7 @@ L["guide"] = {
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a circle and color it.</li><li>Find a triangle and circle it.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot yet name a circle and a triangle, pause. Hold, feel and name real shapes (a hoop, a triangle block) before finding them in pictures.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>round</b> = curved all the way</li><li><b>straight side</b> = a side that does not bend</li><li><b>corner</b> = where 2 straight sides meet</li></ul>
-<h4>Teacher words</h4><ul><li>“What shapes can you see?”</li><li>“How do you know it is a triangle?”</li><li>“Is it a circle all the way round?”</li></ul>
+<h4>Teacher words</h4><ul><li>“What shapes can you see?”</li><li>“How do you know it is a triangle?”</li><li>“Is it a circle all the way around?”</li></ul>
 <h4>Routine</h4><p>Look, trace, count the corners, say: “I can see a ___.”</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Trace the clock: round all the way, no corners, a circle.</li><li>Trace the road sign: straight side, corner, 3 times, a triangle.</li><li>Say the stem: “I can see a ___.”</li></ol>
 <h4>Watch for</h4><ul><li><b>Calls any pointy thing a triangle:</b> “Count the corners. Are the sides straight?”</li></ul>""",
@@ -189,7 +189,7 @@ L["learn_guide"] = _gd(point="A circle is round all the way. A triangle has 3 st
                        student="“I can see a circle / triangle.” Rehearse: choral, partner, on your own.",
                        tier2="Trace real shapes with a finger while saying the words.")
 for p, g in zip(L["ido"], [
-    _gd(intro='This is our clock. What shape is it?', steps=['Trace round the edge of the clock.', 'Stop at a corner? No corners.', 'Say: “I can see a circle.”'], tools=[{'k': 'shapes2d', 'shapes': ['circle']}], point="The clock is a circle: round all the way, no corners.", say="“Trace it with me. Does it stop at a corner?”", student="“I can see a circle.”",
+    _gd(intro='This is our clock. What shape is it?', steps=['Trace around the edge of the clock.', 'Stop at a corner? No corners.', 'Say: “I can see a circle.”'], tools=[{'k': 'shapes2d', 'shapes': ['circle']}], point="The clock is a circle: round all the way, no corners.", say="“Trace it with me. Does it stop at a corner?”", student="“I can see a circle.”",
         ell="Draw a big circle in the air and say “circle”.", tier2="Trace a real clock or plate with a finger.",
         watch="Saying “round” but not “circle”. Response: “Round all the way. It is a circle. Say it with me.”"),
     _gd(intro='This is a road sign. What shape is it?', steps=['Run a finger along a straight side.', 'Stop at the corner.', 'Count the corners: 1, 2, 3.', 'Say: “I can see a triangle.”'], tools=[{'k': 'shapes2d', 'shapes': ['triangle'], 'show': ['sides', 'vertices']}], point="The sign is a triangle: 3 straight sides, 3 corners.", say="“Straight side, corner. How many corners?”", student="“I can see a triangle.”",
@@ -258,7 +258,7 @@ _add26(L, {
            "“3 corners and 3 straight sides: a triangle.”", _S2("circle", "circle", "triangle", show=["vertices"])),
     ],
     "ido": [
-        _S(["Take the real clock (or a plate) off the wall.", "Run a finger round the edge, all the way back to the start."], ["Trace the clock picture, then the circle beside it.", "Same shape: no corners."],
+        _S(["Take the real clock (or a plate) off the wall.", "Run a finger around the edge, all the way back to the start."], ["Trace the clock picture, then the circle beside it.", "Same shape: no corners."],
            "“Round all the way. It is a circle.”", _S2("circle")),
         _S(["Hold a triangle block.", "Slide a finger along a side, stop at a corner. 3 times."], ["Trace the sign: side, corner, side, corner, side, corner.", "Count the corners: 3."],
            "“3 straight sides, 3 corners: a triangle.”", _S2("triangle", show=["sides", "vertices"])),
@@ -278,7 +278,7 @@ _add26(L, {
            "“Trace the outside. Round all the way is a circle.”", _S2("circle", "triangle")),
         _S(["Trace a triangle block on paper first.", "Say “side, corner” as you go."], ["Start at a corner dot.", "Follow the dots to the next corner, 3 times."],
            "“3 straight sides meet at 3 corners.”", _S2("triangle", show=["sides", "vertices"])),
-        _S(["Hold a real orange. Trace round it.", "Put a triangle block beside a toy tent."], ["Trace the orange: round.", "Trace the tent: 3 corners. Draw the lines."],
+        _S(["Hold a real orange. Trace around it.", "Put a triangle block beside a toy tent."], ["Trace the orange: round.", "Trace the tent: 3 corners. Draw the lines."],
            "“The orange is round: a circle. The tent has 3 corners: a triangle.”", _S2("circle", "triangle")),
         _S(["Turn a triangle block upside down: still a triangle.", "Run a finger along each side of each shape: straight or curved?"], ["Trace each shape.", "Circle the one with a curved side."],
            "“A triangle has 3 straight sides, any way up.”", _S2("triangle", {"name": "triangle", "rotate": 180}, show=["sides"])),
@@ -368,7 +368,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='What shapes can you see?', frame='I can see ___.', correct_when='Says it (or points while the adult says it): Circles: the sun and the round window. Triangles: the roof and the flag.', tool={'k': 'shapes2d', 'shapes': ['circle', 'circle', 'triangle', 'triangle'], 'show': ['vertices']}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to The plate is a circle. The tree slice is almost a circle: its edge is bumpy.', tool={'k': 'shapes2d', 'shapes': ['circle', 'oval'], 'show': ['vertices']}),
         dict(mode='sort', prompt='Put each one in its group.', groups={'Circle hoop': ['jar lid', 'wheel'], 'Triangle hoop': ['sandwich', 'flag']}, correct_when='Moves or points each one to its group: Circle hoop: jar lid, wheel; Triangle hoop: sandwich, flag', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle', 'circle', 'triangle']}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to The jar lid made the circle. The triangle block made the triangle.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces2d']}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points from the jar lid to the circle print, and from the triangle block to the triangle print', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces2d']}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the things that are circles.', correct_when='Points to the wheel and the button', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle', 'circle', 'triangle'], 'show': ['vertices']}),

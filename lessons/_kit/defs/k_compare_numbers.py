@@ -311,7 +311,7 @@ L["warm4_guides"] = [
        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
        tier2="Trace each shape with a finger. Feel for corners.", watch="Circling the square. Response: “Does it have corners?”",
        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "hideNames": True}],
-       support=S(["Hold a square, a circle and a triangle block.", "Roll each one. Only the circle rolls all the way."], ["Draw a circle.", "Run a finger round it: no corners."],
+       support=S(["Hold a square, a circle and a triangle block.", "Roll each one. Only the circle rolls all the way."], ["Draw a circle.", "Run a finger around it: no corners."],
                  "“A circle is round with no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
     gd(intro="In this box 1 more frog comes.", steps=["Count the frogs: 4.", "Add 1 more.", "Say the next number: 5. Write 5."],
        point="1 more is the next number when we count.", ell="Frame: “4 and 1 more is 5.”",
@@ -321,10 +321,10 @@ L["warm4_guides"] = [
                  "“1 more than 4 is 5.”", [{"k": "tenframe", "count": 5}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 4, "hide": [5]}])),
     gd(intro="In this box we read a number line.", steps=["Find 10 at the start.", "Count the ticks: 11, 12, 13.", "Write 13."],
        point="Each tick is 1 more. We count on from 10 to the arrow.", ell="Frame: “The arrow is on 13.”",
-       tier2="Put a finger on 10 and hop along the ticks.", watch="Writing 12 or 31. Response: “Count each tick once: 11, 12, 13.”",
+       tier2="Put a finger on 10 and jump along the ticks.", watch="Writing 12 or 31. Response: “Count each tick once: 11, 12, 13.”",
        tools=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 13, "show": "?"}], "answer": 13}],
-       support=S(["Make a floor line 10 to 20 with tape.", "Stand on 10. Hop and count: 11, 12, 13."], ["Draw a line 10 to 20 with ticks.", "Hop from 10 to the arrow, counting each tick."],
-                 "“3 hops after 10 is 13.”", [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 13, "show": "?"}], "answer": 13},
+       support=S(["Make a floor line 10 to 20 with tape.", "Stand on 10. Jump and count: 11, 12, 13."], ["Draw a line 10 to 20 with ticks.", "Jump from 10 to the arrow, counting each tick."],
+                 "“3 jumps after 10 is 13.”", [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [{"at": 13, "show": "?"}], "answer": 13},
                                                {"k": "tenframe", "count": 13, "frames": 2}])),
 ]
 

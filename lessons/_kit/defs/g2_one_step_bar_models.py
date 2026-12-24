@@ -85,13 +85,13 @@ L = dict(
     ],
     exit=[
         dict(prompt="There are 63 fish in a tank. 28 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-             work=vis(bm(None, [None, None], W=300)) + eqn("{B} {S} {B} = ?") + eqn("? = {B}"), a="Bar: 63 on top, 28 and ? below. 63 − 28 = ? · ? = 35"),
+             work=vis(bm(None, [None, None], W=300)) + eqn("{B} − {B} = ?") + eqn("? = {B}"), a="Bar: 63 on top, 28 and ? below. 63 − 28 = ? · ? = 35"),
         dict(prompt="There were some apples. Mom bought 25 more. Now there are 61. How many apples were there at first?",
              work=vis(bm(61, ["?", 25], W=300)) + eqn("? + 25 = 61") + eqn("? = {B}"), a="? + 25 = 61 · ? = 36"),
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.OA.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.OA.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Draw a bar model for a one-step story, put ? where the unknown is, and choose: whole missing, add; part missing, subtract: “The whole is ___. The parts are ___ and ___.”</p>

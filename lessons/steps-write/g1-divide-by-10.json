@@ -84,7 +84,7 @@
    "Joud has 100 stickers. 10 fit on a page.",
    "10 on each page: make groups of 10.",
    "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
-   "Count the groups: 10.",
+   "Count the groups. Each group is 1 page.",
    "So 100 ÷ 10 = 10. Joud fills 10 pages."
   ],
   "why": "10 × 10 = 100.",
@@ -94,7 +94,8 @@
    "There are 10 pages."
   ],
   "answer": "100 ÷ 10 = 10 pages.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "story", "nums": ["100 stickers", "10 on a page"], "q": "How many pages?"}, {"k": "gk", "p": [["grp", 1, 10, {"k": "box", "lab": "1 page"}]]}, {"k": "gk", "p": [["grp", 10, 10, {"k": "box", "lab": ["10", "20", "30", "40", "50", "60", "70", "80", "90", "100"]}]]}, [{"k": "gk", "p": [["grp", 10, 10, {"k": "box", "lab": ["page", "page", "page", "page", "page", "page", "page", "page", "page", "page"]}]]}, {"k": "gk", "p": [["eq", "100 ÷ 10 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 10, 10, {"k": "box", "lab": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]}]]}, {"k": "gk", "p": [["eq", "100 ÷ 10 = {b:10} pages", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: how many jars for 40 candies, 10 in each jar.",
@@ -286,5 +287,147 @@
    "It is true."
   ],
   "answer": "True. 100 ÷ 10 = 10 and 20 ÷ 2 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: 70 + ? = 100",
+  "steps": [
+   "70 is 7 tens. 100 is 10 tens.",
+   "7 + 3 = 10. We need 3 tens.",
+   "So 70 + 30 = 100."
+  ],
+  "why": "70 and 30 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 30.",
+   "70 + 30 = 100."
+  ],
+  "answer": "70 + 30 = 100."
+ },
+ "youdo-3": {
+  "goal": "We find the missing numbers.",
+  "steps": [
+   "? ÷ 10 = 2: count in 10s, 2 times: 10, 20.",
+   "? ÷ 10 = 6: count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "So 20 ÷ 10 = 2 and 60 ÷ 10 = 6."
+  ],
+  "why": "6 × 10 = 60. Multiplying undoes dividing.",
+  "say": [
+   "20 ÷ 10 = 2.",
+   "60 ÷ 10 = 6."
+  ],
+  "answer": "20 ÷ 10 = 2, 60 ÷ 10 = 6.",
+  "keep": [{"k": "gk", "p": [["trk", ["10", "20"], {"j": "+10"}], ["eq", "{b:20} ÷ 10 = 2", 38]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60"], {"j": "+10"}], ["eq", "{b:60} ÷ 10 = 6", 38]]}, {"k": "gk", "p": [["trk", ["10", "20"], {"j": "+10"}], ["eq", "{b:20} ÷ 10 = 2", 38], ["trk", ["10", "20", "30", "40", "50", "60"], {"j": "+10"}], ["eq", "{b:60} ÷ 10 = 6", 38]]}]
+ },
+ "youdo-6": {
+  "goal": "We find: all that equal 3.",
+  "steps": [
+   "30 ÷ 10 = 3. Yes.",
+   "40 ÷ 10 = 4. No.",
+   "1 + 2 = 3. Yes.",
+   "10 ÷ 10 = 1. No.",
+   "So circle 30 ÷ 10 and 1 + 2."
+  ],
+  "why": "There are 3 tens in 30, and 1 + 2 makes 3.",
+  "say": [
+   "30 has 3 tens.",
+   "1 + 2 is 3.",
+   "I circle 2 answers."
+  ],
+  "answer": "30 ÷ 10 and 1 + 2 equal 3.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 0, 0]}], ["eq", "30 ÷ 10 = {b:3}", 38]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 0, 0]}], ["eq", "40 ÷ 10 = {b:4}", 38]]}, {"k": "gk", "p": [["cu", [[1, "r"], [2, "b"]]], ["eq", "1 + 2 = {b:3}", 38]]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 0, 0]}], ["eq", "10 ÷ 10 = {b:1}", 38]]}, {"k": "cards", "items": [["30 ÷ 10", "= 3"], ["40 ÷ 10", "= 4"], ["1 + 2", "= 3"], ["10 ÷ 10", "= 1"]], "w": 4}]
+ },
+ "pre-1": {
+  "goal": "We find: the missing number when we count in 10s.",
+  "steps": [
+   "Read 0, 10, 20.",
+   "Each number is 10 more.",
+   "Add 10 to 20. Check that 10 more is 40.",
+   "So the missing number is 30."
+  ],
+  "why": "Counting in 10s adds 10 each time.",
+  "say": [
+   "0, 10, 20, 30, 40.",
+   "Each number is 10 more."
+  ],
+  "answer": "The missing number is 30.",
+  "pic": {
+   "fp": "1ll0la8",
+   "see": [
+    ["Point to each number. Read: 0, 10, 20.", {"k": "own"}],
+    ["How big is each jump?", {"k": "own", "marks": [["path", "M31.0 0Q50.0 -26 69.0 0", "r"], ["t", 50.0, -25, "+10", "r", 17], ["path", "M79.0 0Q98.0 -26 117.0 0", "r"], ["t", 98.0, -25, "+10", "r", 17]], "crop": [0, -42, 244, 88]}],
+    ["So jump 10 more. Write the missing number.", {"k": "own", "marks": [["path", "M31.0 0Q50.0 -26 69.0 0", "r"], ["t", 50.0, -25, "+10", "r", 17], ["path", "M79.0 0Q98.0 -26 117.0 0", "r"], ["t", 98.0, -25, "+10", "r", 17], ["path", "M127.0 0Q146.0 -26 165.0 0", "r"], ["t", 146.0, -25, "+10", "r", 17], ["t", 170.0, 22, "?", "o", 24]], "crop": [0, -42, 244, 88]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many 10 dh coins Saad has.",
+  "steps": [
+   "Saad has 80 dh. One coin is 50 dh.",
+   "Take the 50 dh coin away: 80 − 50 = 30.",
+   "30 dh is all 10 dh coins. Count the 10s in 30.",
+   "So 30 ÷ 10 = 3. Saad has 3 coins of 10 dh."
+  ],
+  "why": "First take away the 50 dh coin. Then make groups of 10.",
+  "say": [
+   "80 take away 50 is 30.",
+   "30 is 3 tens.",
+   "Saad has 3 coins of 10 dh."
+  ],
+  "answer": "Saad has 3 coins of 10 dh.",
+  "pic": {
+   "fp": "12bq4ez",
+   "make": [
+    ["Put down the 50 dh coin. Say 50.", {"k": "own", "h": 200}],
+    ["Add 10 dh coins. Count on: 60, 70, ...", [{"k": "own", "h": 130}, {"k": "gk", "p": [["mon", ["c10"], {"q": 1}]]}]],
+    ["Keep going. Stop at 80. How many 10 dh coins do you add?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["mon", ["c10"], {"q": 1}], ["eq", "50 dh + [?] = 80 dh", 30]]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 50 dh coin.", {"k": "own", "h": 220}],
+    ["All the money is 80 dh. The 50 dh coin is 1 part.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh"], [30, "?", "w"]]}]}]],
+    ["Take away 50 dh. How much is left?", [{"k": "own", "marks": [["x", 6, 5, 60, 60]], "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [30, "? dh", "g"]]}]}]],
+    ["30 dh is left. It is all 10 dh coins.", [{"k": "own", "marks": [["x", 6, 5, 60, 60]], "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [30, "30 dh", "g"]]}]}]],
+    ["Cut 30 dh into 10s. Each part is one 10 dh coin.", [{"k": "gk", "p": [["mon", ["c10"], {"q": 1}]]}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [10, "10", "g"], [20, "?", "w"]]}]}]],
+    ["So keep cutting 10s from 30. Write how many 10 dh coins.", [{"k": "gk", "p": [["mon", ["c10"], {"q": 1}], ["eq", "30 ÷ 10 = [?]", 34]]}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [10, "10", "g"], [20, "?", "w"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh"], [30, "?", "w"]]}]}],
+    [{"k": "own", "marks": [["x", 6, 5, 60, 60]], "h": 130}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [30, "30 dh", "g"]]}]}],
+    [{"k": "gk", "p": [["mon", ["c10"], {"q": 1}]]}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [10, "10", "g"], [20, "?", "w"]]}]}],
+    [{"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {}], ["eq", "30 ÷ 10 = {b:3}", 34]]}, {"k": "bar", "rows": [{"top": "80 dh", "parts": [[50, "50 dh", "o", "x"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 × 10 and 30 ÷ 10 from the array.",
+  "steps": [
+   "The array has 3 rows of 10.",
+   "Count in 10s, 3 times: 10, 20, 30. 3 × 10 = 30.",
+   "30 in rows of 10 makes 3 rows.",
+   "So 3 × 10 = 30 and 30 ÷ 10 = 3."
+  ],
+  "why": "Divide undoes multiply: 3 rows of 10 is 30.",
+  "say": [
+   "3 × 10 = 30.",
+   "So 30 ÷ 10 = 3."
+  ],
+  "answer": "3 × 10 = 30 and 30 ÷ 10 = 3."
+ },
+ "youdo-9": {
+  "goal": "We find: how many boxes for 80 dates, 10 in a box.",
+  "steps": [
+   "Maryam has 80 dates. 10 fit in a box.",
+   "Make groups of 10. 1 jump of 10 is 1 box.",
+   "Jump in 10s to 80: 10, 20, 30, 40, 50, 60, 70, 80.",
+   "Count the jumps: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "So 80 ÷ 10 = 8. Maryam needs 8 boxes."
+  ],
+  "why": "8 × 10 = 80.",
+  "say": [
+   "10 in each box.",
+   "80 ÷ 10 = 8.",
+   "There are 8 boxes."
+  ],
+  "answer": "80 ÷ 10 = 8 boxes.",
+  "ask": "Maryam has 80 dates. 10 dates fit in a box. How many boxes? // 80 ÷ 10 = [8] boxes",
+  "pic": {"fp": "1j4f9ol", "first": true, "make": [["Put 10 counters in a box. They are 10 dates.", {"k": "gk", "p": [["grp", 1, 10, {"k": "box", "lab": ["10"]}]]}], ["Fill 1 more box. Now count the dates: 10, 20.", {"k": "gk", "p": [["grp", 2, 10, {"k": "box", "lab": ["10", "20"]}]]}], ["Keep going until you count 80 dates.", {"k": "gk", "p": [["grp", 8, 10, {"k": "box", "lab": ["10", "20", "30", "40", "50", "60", "70", "80"]}]]}], ["Now count the boxes, not the dates.", {"k": "gk", "p": [["grp", 8, 10, {"k": "box"}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Find 80 on the line.", {"k": "own", "marks": [["ring", 416.0, 84, 44, 36]], "crop": [0, -10, 474, 134]}], ["Start at 0. Jump 10. This is 1 box.", {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["t", 48.0, 12, "1", "b", 30]], "crop": [0, -10, 464, 130]}], ["Keep jumping 10 until you land on 80.", {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"]], "crop": [0, -10, 464, 130]}], ["So count the jumps. Write how many boxes.", [{"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"]], "crop": [0, -10, 464, 130], "h": 150}, {"k": "eq", "rows": ["80 ÷ 10 = ?"]}]]], "write": [{"k": "own", "marks": [["ring", 416.0, 84, 44, 36]], "crop": [0, -10, 474, 134]}, {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["t", 48.0, 12, "1", "b", 30]], "crop": [0, -10, 464, 130]}, {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"]], "crop": [0, -10, 464, 130]}, {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"], ["t", 48.0, 12, "1", "b", 30], ["t", 100.0, 12, "2", "b", 30], ["t", 152.0, 12, "3", "b", 30], ["t", 204.0, 12, "4", "b", 30], ["t", 256.0, 12, "5", "b", 30], ["t", 308.0, 12, "6", "b", 30], ["t", 360.0, 12, "7", "b", 30], ["t", 412.0, 12, "8", "b", 30]], "crop": [0, -10, 464, 130]}, [{"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"], ["t", 48.0, 12, "1", "b", 30], ["t", 100.0, 12, "2", "b", 30], ["t", 152.0, 12, "3", "b", 30], ["t", 204.0, 12, "4", "b", 30], ["t", 256.0, 12, "5", "b", 30], ["t", 308.0, 12, "6", "b", 30], ["t", 360.0, 12, "7", "b", 30], ["t", 412.0, 12, "8", "b", 30]], "crop": [0, -10, 464, 130], "h": 150}, {"k": "gk", "p": [["eq", "80 ÷ 10 = {b:8}", 44]]}]]}
  }
 }

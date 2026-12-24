@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G5.NF",
  "name": "Number and Operations: Fractions",
  "grade": "G5",
@@ -25,7 +25,7 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
@@ -621,13 +621,14 @@
        "review": false,
        "ccss_label": "5.NF.A.2",
        "prompt": "How much more water than milk does Noor drink?",
-       "form_prompt": "How much more water than milk does Noor drink? ___ cup",
+       "form_prompt": "Milk: 1/5 cup. Water: 3/4 cup. How much more water than milk does Noor drink? ___ cup",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "3/4 − 1/5 = 15/20 − 4/20 = 11/20",
+       "answer": "11/20",
        "accept": [
-        "3/4 − 1/5 = 15/20 − 4/20 = 11/20"
+        "11/20",
+        "22/40"
        ],
        "paper_answer": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
        "answer_full": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
@@ -669,13 +670,16 @@
        "review": false,
        "ccss_label": "5.NF.A.2",
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 3/4 + 1 1/3 − 1/2 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
+       "answer": "1 7/12",
        "accept": [
-        "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12"
+        "1 7/12",
+        "19/12",
+        "1 14/24",
+        "38/24"
        ],
        "paper_answer": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
        "answer_full": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
@@ -827,11 +831,16 @@
        "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
        "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 3/4 = ___ square units",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6/12 square units",
+       "answer": "6/12",
        "accept": [
-        "6/12 square units"
+        "6/12",
+        "1/2",
+        "2/4",
+        "3/6",
+        "6/12 square units",
+        "1/2 square units"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
@@ -931,7 +940,10 @@
        "choices": [],
        "answer": "2 2/3",
        "accept": [
-        "2 2/3"
+        "2 2/3",
+        "8/3",
+        "2 6/9",
+        "24/9"
        ],
        "paper_answer": "2 2/3",
        "answer_full": "2 2/3",
@@ -978,9 +990,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5 = 1 1/5",
+       "answer": "1 1/5",
        "accept": [
-        "6/5 = 1 1/5"
+        "1 1/5",
+        "6/5"
        ],
        "paper_answer": "6/5 = 1 1/5",
        "answer_full": "6/5 = 1 1/5",
@@ -1077,8 +1090,17 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "274/1000 = 0.274",
+       "answer": "274; 0.274",
        "accept": [
+        "274; 0.274",
+        "274, 0.274",
+        "274; .274",
+        "274, .274",
+        "274/1000; 0.274",
+        "274/1000, 0.274",
+        "274 and 0.274",
+        "274 and .274",
+        "274/1000 and 0.274",
         "274/1000 = 0.274"
        ],
        "paper_answer": "274/1000 = 0.274",
@@ -1123,13 +1145,18 @@
        "review": false,
        "ccss_label": "5.NF.B.3",
        "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 3 ÷ 8 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each division as a fraction. 3 ÷ 8 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3/8",
+       "answer": "3/8; 5/10",
        "accept": [
-        "3/8"
+        "3/8; 5/10",
+        "3/8, 5/10",
+        "3/8; 1/2",
+        "3/8, 1/2",
+        "3/8 and 5/10",
+        "3/8 and 1/2"
        ],
        "paper_answer": "3/8",
        "answer_full": "3/8. 5/10.",
@@ -1138,7 +1165,7 @@
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 8 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "3 ÷ 8 = ___ / 5 ÷ 10 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-13.png",
        "source_lesson": {
@@ -1304,8 +1331,8 @@
         "False",
         "false"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6.",
+       "paper_answer": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
+       "answer_full": "False, because 7 1/6 − 2 2/3 = 6 7/6 − 2 4/6 = 4 3/6 = 4 1/2. 4 1/2 is less than 5.",
        "points": 1,
        "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
@@ -1346,13 +1373,15 @@
        "review": false,
        "ccss_label": "5.NF.A.2",
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 2/3 + 1/6 + 1/12 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/12 + 2/12 + 1/12 = 11/12",
+       "answer": "11/12",
        "accept": [
-        "8/12 + 2/12 + 1/12 = 11/12"
+        "11/12",
+        "22/24",
+        "33/36"
        ],
        "paper_answer": "8/12 + 2/12 + 1/12 = 11/12",
        "answer_full": "8/12 + 2/12 + 1/12 = 11/12",
@@ -1500,13 +1529,14 @@
        "review": false,
        "ccss_label": "5.NF.B.4",
        "prompt": "Use the grid. Find the product.",
-       "form_prompt": "Use the grid. Find the product.",
+       "form_prompt": "Use the grid. Find the product. 2/3 × 1/2 = ___",
        "form": "as on paper",
        "kind": "fraction",
        "choices": [],
        "answer": "2/6",
        "accept": [
-        "2/6"
+        "2/6",
+        "1/3"
        ],
        "paper_answer": "2/6",
        "answer_full": "2/6",
@@ -1600,13 +1630,15 @@
        "review": false,
        "ccss_label": "5.NF.B.7",
        "prompt": "Split every part. Find the answers.",
-       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ / 1/9 ÷ 3 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ 1/9 ÷ 3 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1/27",
+       "answer": "1/10; 1/27",
        "accept": [
-        "1/27"
+        "1/10; 1/27",
+        "1/10, 1/27",
+        "1/10 and 1/27"
        ],
        "paper_answer": "1/27",
        "answer_full": "1/10. 1/27.",
@@ -1856,13 +1888,18 @@
        "review": false,
        "ccss_label": "5.NF.B.3",
        "prompt": "Write each division as a fraction.",
-       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each division as a fraction. 4 ÷ 9 = (a) ___ 5 ÷ 10 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/9",
+       "answer": "4/9; 5/10",
        "accept": [
-        "4/9"
+        "4/9; 5/10",
+        "4/9, 5/10",
+        "4/9; 1/2",
+        "4/9, 1/2",
+        "4/9 and 5/10",
+        "4/9 and 1/2"
        ],
        "paper_answer": "4/9",
        "answer_full": "4/9. 5/10.",
@@ -1871,7 +1908,7 @@
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "4 ÷ 9 = ___ / 5 ÷ 10 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-13.png",
        "source_lesson": {

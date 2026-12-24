@@ -1,0 +1,168 @@
+{
+ "id": "K_Subtraction_on_a_number_line",
+ "module": "k_subtraction_on_a_number_line",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Noor has 10 shells. Noor gives 7 away. Find how many are left.\", svg=nl10(start=10, back=7, rings=(10,)), work=sub(10, 7), a=\"10 − 7 = 3. Noor has 3 shells left.\", notes=\"Start on 10 shells. 7 go away: jump back 7. 3 are left.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10], &quot;jumps&quot;: [[10, 9, &quot;&quot;], [9, 8, &quot;&quot;], [8, 7, &quot;&quot;], [7, 6, &quot;&quot;], [6, 5, &quot;&quot;], [5, 4, &quot;&quot;], [4, 3, &quot;&quot;]]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem Noor has 10 shells and gives 7 away.</p><h4>Teaching point</h4><p>A story becomes a number line: start, take away, left.</p><h4>How to do it</h4><ol><li>Noor starts with 10: circle 10.</li><li>7 go away: jump back 7.</li><li>Land on 3.</li><li>Write 10 − 7 = 3.</li></ol><h4>Teacher words</h4><p>“How many at the start? How many go away? How many are left?”</p><h4>ELL access</h4><p>Students say: “Noor starts with 10. / 7 go away: / *jump back* 7. | 10 − 7 = [3]. / Noor has [3] left.”</p><h4>Tier 2-3 access</h4><p>Act it out: hold 10 shells, give 7 away, count what is left. Then show 10 − 7 on the line.</p><h4>Watch for</h4><p>Writing 17 (adding). Response: “Noor gives them away. Does Noor have more or fewer?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10], &quot;jumps&quot;: [[10, 9, &quot;&quot;], [9, 8, &quot;&quot;], [8, 7, &quot;&quot;], [7, 6, &quot;&quot;], [6, 5, &quot;&quot;], [5, 4, &quot;&quot;], [4, 3, &quot;&quot;]]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 10 counters. They are Noor's shells.</li><li>Take 7 away.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 10, &quot;rows&quot;: 5}]\"></div><h5>Visual</h5><ol><li>Point to the circled 10 on the line.</li><li>Point to each jump back.</li><li>Say the number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10], &quot;jumps&quot;: [[10, 9, &quot;&quot;], [9, 8, &quot;&quot;], [8, 7, &quot;&quot;], [7, 6, &quot;&quot;], [6, 5, &quot;&quot;], [5, 4, &quot;&quot;], [4, 3, &quot;&quot;]]}]\"></div><h5>Teacher words</h5><p>“Noor gives 7 away: fewer. 10 − 7 = 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10, {&quot;at&quot;: 3, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 3}], &quot;jumps&quot;: [[10, 9, &quot;&quot;], [9, 8, &quot;&quot;], [8, 7, &quot;&quot;], [7, 6, &quot;&quot;], [6, 5, &quot;&quot;], [5, 4, &quot;&quot;], [4, 3, &quot;&quot;]]}, {&quot;k&quot;: &quot;storymat&quot;, &quot;scene&quot;: &quot;plate&quot;, &quot;item&quot;: &quot;shell&quot;, &quot;start&quot;: 10, &quot;change&quot;: 7, &quot;action&quot;: &quot;leave&quot;, &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}]\" data-meta=\"{&quot;storymat&quot;: {&quot;name&quot;: &quot;Number story mat&quot;, &quot;why&quot;: &quot;A scene (pond, bus, tree, beach) where objects join, leave or are compared; the teacher acts out the story and the number sentence builds below.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;correct_when&quot;: &quot;Shows 3 (fingers or the 3 card): 10 \\u2212 7 = 3. Noor has 3 shells left.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10, {&quot;at&quot;: 3, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 3}], &quot;jumps&quot;: [[10, 9, &quot;&quot;], [9, 8, &quot;&quot;], [8, 7, &quot;&quot;], [7, 6, &quot;&quot;], [6, 5, &quot;&quot;], [5, 4, &quot;&quot;], [4, 3, &quot;&quot;]]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many shells Noor has left.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 10 and 7.",
+     "Draw a Take away bar. The whole is 10. 7 go away. The part that is left is the ? box.",
+     "Take the part from the whole: 10 − 7.",
+     "So 10 − 7 = 3. Noor has 3 shells left."
+    ],
+    "why": "A part is missing. We take the part we know from the whole. Check: 7 + 3 = 10.",
+    "say": [
+     "A part is missing.",
+     "10 − 7 = 3.",
+     "Noor has 3 shells left."
+    ],
+    "answer": "10 − 7 = 3. Noor has 3 shells left.",
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "r"
+          ],
+          [
+           3,
+           "3",
+           "g"
+          ]
+         ],
+         "top": "10"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 − 7 = 3"
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many shells Noor has left.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "10",
+       "7"
+      ],
+      "q": "Find how many shells Noor has left."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "r"
+         ],
+         [
+          3,
+          "?",
+          "o",
+          "d"
+         ]
+        ],
+        "top": "10"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "r"
+          ],
+          [
+           3,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "10"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 − 7 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "r"
+          ],
+          [
+           3,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "10"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 − 7 = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Noor has 10 shells and gives 7 away.",
+    "ask": "What is 10 − 7?",
+    "right": "10 − 7 = 3. Noor has 3 shells left.",
+    "mistake": "Writes 17 (adding)."
+   },
+   "materials": "10 counters"
+  }
+ ]
+}

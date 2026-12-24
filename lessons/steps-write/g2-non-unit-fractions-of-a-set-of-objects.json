@@ -86,7 +86,7 @@
    "The bottom number, 4, tells the equal parts. Divide by 4.",
    "12 ÷ 4 = 3. That is 1 part.",
    "The top number, 3, tells the parts we take: 3 × 3 = 9.",
-   "Jassim divides by 3 and multiplies by 4. That is the wrong way round.",
+   "Jassim divides by 3 and multiplies by 4. That is the wrong way around.",
    "So circle Disagree. Divide by 4, then multiply by 3: 9."
   ],
   "why": "3/4 means 3 of 4 equal parts, so we divide by 4 first.",
@@ -95,7 +95,24 @@
    "Multiply by the top number.",
    "I disagree."
   ],
-  "answer": "Disagree. Divide by 4, then multiply by 3: 3/4 of 12 = 9."
+  "answer": "Disagree. Divide by 4, then multiply by 3: 3/4 of 12 = 9.",
+  "pic": {
+   "fp": "yy7kwt",
+   "make": [
+    ["Take 12 counters. Try Jassim's way. First, divide by 3.", {"k": "arr", "r": 1, "c": 12}],
+    ["Share 12 counters into 3 groups. How many are in each group?", [{"k": "arr", "r": 1, "c": 12}, {"k": "grp", "n": 3, "each": 4, "done": 0, "names": ["?", "?", "?"]}]],
+    ["There are 4 in each group. Then Jassim says: multiply by 4. 4 × 4 = ?", [{"k": "grp", "n": 3, "each": 4}, {"k": "eq", "rows": ["12 ÷ 3 = 4", "4 × 4 = ?"]}]],
+    ["4 × 4 = 16. We have only 12 counters. Can a part of 12 be 16?", [{"k": "grp", "n": 3, "each": 4}, {"k": "eq", "rows": ["12 ÷ 3 = 4", "4 × 4 = 16"]}]]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 12. 3/4 of the bar is blue.", {"k": "own"}],
+    ["Count all the equal parts of the bar.", {"k": "own", "marks": [["t", 58, 172, "?", "r", 22], ["t", 163, 172, "?", "r", 22], ["t", 268, 172, "?", "r", 22], ["t", 373, 172, "?", "r", 22]], "crop": [0, 0, 432, 190]}],
+    ["There are 4 equal parts. The bottom number of 3/4 is 4. 12 ÷ 4 = ?", [{"k": "own", "marks": [["t", 58, 172, "1", "n", 28], ["t", 163, 172, "2", "n", 28], ["t", 268, 172, "3", "n", 28], ["t", 373, 172, "4", "n", 28]], "crop": [0, 0, 432, 190], "h": 230}, {"k": "eq", "rows": ["12 ÷ 4 = ?"]}]],
+    ["12 ÷ 4 = 3. There are 3 counters in each part.", [{"k": "own", "marks": [["path", "M6,79 h105 v74 h-105 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["12 ÷ 4 = 3"]}]],
+    ["The top number of 3/4 is 3. We take 3 parts, the blue parts.", [{"k": "own", "marks": [["path", "M6,79 h105 v74 h-105 Z", "r"], ["path", "M111,79 h105 v74 h-105 Z", "r"], ["path", "M216,79 h105 v74 h-105 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["3 × 3 = ?"]}]],
+    ["So compare the 2 ways. Circle Agree or Disagree.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["tbl", [["", "First", "Then"], ["Jassim", "divide by 3", "multiply by 4"], ["The bar", "divide by 4", "multiply by 3"]]], ["opt", ["Agree", "Disagree"], {"per": 2}]]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: 5/8 of 16.",
@@ -160,15 +177,16 @@
    "Three cards make 6.",
    "2/5 of 20 is 8."
   ],
-  "answer": "2/3 of 9, 3/4 of 8 and 3/5 of 10 equal 6."
+  "answer": "2/3 of 9, 3/4 of 8 and 3/5 of 10 equal 6.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["2/3 of 9 = 6", "now"], ["3/4 of 8 = 6", "now"], ["2/5 of 20 = 8", "dim"], ["3/5 of 10 = 6", "now"]], {"per": 2}]]}]
  },
  "exit-0": {
   "goal": "We find: 3/4 of 16.",
   "steps": [
    "Draw a bar for 16 in 4 equal parts.",
    "Find 1 part: 16 ÷ 4 = 4.",
-   "3/4 is 3 parts: 4 + 4 + 4 = 12.",
-   "So 3/4 of 16 = 12."
+   "3/4 is 3 parts: 4 + 4 + 4.",
+   "So 4 + 4 + 4 = 12, and 3/4 of 16 = 12."
   ],
   "why": "1 part is 4, and 3/4 is 3 parts: 3 × 4 = 12.",
   "say": [
@@ -177,7 +195,8 @@
    "3/4 of 16 is 12."
   ],
   "answer": "3/4 of 16 = 12.",
-  "note": "Exit answer key is empty; 12 is worked out (16 ÷ 4 = 4, 3 parts)."
+  "note": "Exit answer key is empty; 12 is worked out (16 ÷ 4 = 4, 3 parts).",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["t", 63.5, 116, "4", "k", 34], ["t", 178.5, 116, "4", "k", 34], ["t", 293.5, 116, "4", "k", 34], ["t", 408.5, 116, "4", "k", 34]]}, {"k": "eq", "rows": ["16 ÷ 4 = 4"]}], [{"k": "own", "marks": [["fill", 6.5, 80, 114, 72, "y"], ["fill", 121.5, 80, 114, 72, "y"], ["fill", 236.5, 80, 114, 72, "y"], ["t", 63.5, 116, "4", "k", 34], ["t", 178.5, 116, "4", "k", 34], ["t", 293.5, 116, "4", "k", 34], ["t", 408.5, 116, "4", "k", 34]]}, {"k": "eq", "rows": ["4 + 4 + 4 = ?"]}], [{"k": "own", "marks": [["fill", 6.5, 80, 114, 72, "y"], ["fill", 121.5, 80, 114, 72, "y"], ["fill", 236.5, 80, 114, 72, "y"], ["t", 63.5, 116, "4", "k", 34], ["t", 178.5, 116, "4", "k", 34], ["t", 293.5, 116, "4", "k", 34], ["t", 408.5, 116, "4", "k", 34]]}, {"k": "eq", "rows": ["3/4 of 16 = 12"]}]]
  },
  "youdo-1": {
   "goal": "We find: 3/4 of 8.",
@@ -216,8 +235,8 @@
   "steps": [
    "Draw a bar for 10 in 5 equal parts.",
    "Find 1 part: 10 ÷ 5 = 2.",
-   "3/5 is 3 parts: 2 + 2 + 2 = 6.",
-   "So circle b) 6."
+   "3/5 is 3 parts. Color 3 parts. Add 2 + 2 + 2.",
+   "So 3/5 of 10 is 6. Circle b) 6."
   ],
   "why": "1 part is 2, and 3 parts are 6.",
   "say": [
@@ -225,7 +244,8 @@
    "Take 3 parts.",
    "3/5 of 10 is 6."
   ],
-  "answer": "3/5 of 10 is b) 6."
+  "answer": "3/5 of 10 is b) 6.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[1, "2", "e"], [1, "2", "e"], [1, "2", "e"], [1, "2", "e"], [1, "2", "e"]]]], {"top": "10"}], ["eq", "10 ÷ 5 = [2]", 34]]}, {"k": "gk", "p": [["bar", [["", [[1, "2", "o"], [1, "2", "o"], [1, "2", "o"], [1, "2", "e"], [1, "2", "e"]]]], {"top": "10"}], ["eq", "2 + 2 + 2 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[1, "2", "o"], [1, "2", "o"], [1, "2", "o"], [1, "2", "e"], [1, "2", "e"]]]], {"top": "10"}], ["eq", "3/5 of 10 = [6]", 34], ["opt", ["a) 2", ["b) 6", "now"], "c) 5", "d) 30"]]]}]
  },
  "youdo-5": {
   "goal": "We find: how many dates Sara eats.",
@@ -247,8 +267,10 @@
  "youdo-7": {
   "goal": "We decide: true or false for each one.",
   "steps": [
-   "2/3 of 12: 12 ÷ 3 = 4. 4 + 4 = 8. True.",
-   "3/4 of 12: 12 ÷ 4 = 3. 3 + 3 + 3 = 9. False.",
+   "Find 2/3 of 12. 1 part is 12 ÷ 3 = 4.",
+   "2 parts are 4 + 4 = 8. Is it the same as the card?",
+   "Find 3/4 of 12. 1 part is 12 ÷ 4 = 3.",
+   "3 parts are 3 + 3 + 3 = 9. Is it the same as the card?",
    "So 2/3 of 12 = 8 is True. 3/4 of 12 = 4 is False."
   ],
   "why": "2/3 of 12 is 8, but 3/4 of 12 is 9, not 4.",
@@ -257,7 +279,8 @@
    "3/4 of 12 is 9.",
    "So 4 is false."
   ],
-  "answer": "2/3 of 12 = 8: True. 3/4 of 12 = 4: False."
+  "answer": "2/3 of 12 = 8: True. 3/4 of 12 = 4: False.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[1, "4", "e"], [1, "4", "e"], [1, "4", "e"]]]], {"top": "12"}], ["eq", "12 ÷ 3 = [4]", 34]]}, {"k": "gk", "p": [["bar", [["", [[1, "4", "o"], [1, "4", "o"], [1, "4", "e"]]]], {"top": "12"}], ["eq", "4 + 4 = [8]", 34], ["t", "The card says 8.", "k", 24]]}, {"k": "gk", "p": [["bar", [["", [[1, "3", "e"], [1, "3", "e"], [1, "3", "e"], [1, "3", "e"]]]], {"top": "12"}], ["eq", "12 ÷ 4 = [3]", 34]]}, {"k": "gk", "p": [["bar", [["", [[1, "3", "o"], [1, "3", "o"], [1, "3", "o"], [1, "3", "e"]]]], {"top": "12"}], ["eq", "3 + 3 + 3 = [9]", 34], ["t", "The card says 4.", "k", 24]]}, {"k": "gk", "p": [["tbl", [["2/3 of 12 = 8", "True"], ["3/4 of 12 = 4", "False"]]]]}]
  },
  "exit-1": {
   "goal": "We find: 2/5 of 25.",
@@ -352,5 +375,72 @@
    "45 + 32 = 77."
   ],
   "answer": "45 + 32 = 77."
+ },
+ "pre-1": {
+  "goal": "We find: 1/3 of 15 = ?",
+  "steps": [
+   "1/3 means 3 equal parts. Take 1 part.",
+   "Share 15 into 3 equal parts: 15 ÷ 3.",
+   "So circle 5. 1/3 of 15 is 5."
+  ],
+  "why": "5 + 5 + 5 = 15, and 1/3 is one part.",
+  "say": [
+   "3 equal parts.",
+   "15 ÷ 3 = 5.",
+   "1/3 of 15 is 5."
+  ],
+  "answer": "1/3 of 15 is 5.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[5, "1/3", "o"], [5, "1/3", "k"], [5, "1/3", "k"]]]], {"top": "15"}]]}, {"k": "gk", "p": [["grp", 3, 5, {}], ["eq", "15 ÷ 3 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[5, "5", "o"], [5, "", "k"], [5, "", "k"]]]], {"top": "15"}], ["eq", "1/3 of 15 = {b:5}", 38], ["opt", ["3", ["5", "now"], "12"], {}]]}]
+ },
+ "pre-2": {
+  "goal": "We find: the denominator of 3/4.",
+  "steps": [
+   "The denominator is under the line.",
+   "It tells how many equal parts: 4.",
+   "So the denominator is 4."
+  ],
+  "why": "The whole is cut into 4 equal parts.",
+  "say": [
+   "The denominator is under the line.",
+   "4 equal parts.",
+   "The denominator is 4."
+  ],
+  "answer": "The denominator of 3/4 is 4."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Yousef’s way to find 2/3 of 18 right?",
+  "steps": [
+   "The bottom number, 3, tells the equal parts. Divide by 3.",
+   "18 ÷ 3 = 6. That is 1 part.",
+   "The top number is 2. Take 2 parts: 2 × 6 = 12.",
+   "Yousef divides by 2 and multiplies by 3. That is the wrong way round.",
+   "So circle Disagree. 2/3 of 18 is 12."
+  ],
+  "why": "2/3 means 2 of 3 equal parts, so we divide by 3 first.",
+  "say": [
+   "Divide by the bottom number.",
+   "Multiply by the top number.",
+   "I disagree."
+  ],
+  "answer": "Disagree. 2/3 of 18 = 12.",
+  "pic": {"fp": "1l7o65n", "make": [["Take 18 counters. Try Yousef's way. First, divide by 2.", {"k": "arr", "r": 2, "c": 9}], ["Share 18 counters into 2 groups. How many are in each group?", [{"k": "arr", "r": 2, "c": 9}, {"k": "grp", "n": 2, "each": 9, "done": 0, "names": ["?", "?"]}]], ["There are 9 in each group. Then Yousef says: multiply by 3. 9 × 3 = ?", [{"k": "grp", "n": 2, "each": 9}, {"k": "eq", "rows": ["18 ÷ 2 = 9", "9 × 3 = ?"]}]], ["9 × 3 = 27. We have only 18 counters. Can a part of 18 be 27?", [{"k": "grp", "n": 2, "each": 9}, {"k": "eq", "rows": ["18 ÷ 2 = 9", "9 × 3 = 27"]}]]], "see": [["Look at the bar. The whole is 18. 2/3 of the bar is blue.", {"k": "own"}], ["Count all the equal parts of the bar.", {"k": "own", "marks": [["t", 76, 172, "?", "r", 22], ["t", 216, 172, "?", "r", 22], ["t", 356, 172, "?", "r", 22]], "crop": [0, 0, 432, 190]}], ["There are 3 equal parts. The bottom number of 2/3 is 3. 18 ÷ 3 = ?", [{"k": "own", "marks": [["t", 76, 172, "1", "n", 28], ["t", 216, 172, "2", "n", 28], ["t", 356, 172, "3", "n", 28]], "crop": [0, 0, 432, 190], "h": 230}, {"k": "eq", "rows": ["18 ÷ 3 = ?"]}]], ["18 ÷ 3 = 6. There are 6 counters in each part.", [{"k": "own", "marks": [["path", "M6,79 h140 v74 h-140 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["18 ÷ 3 = 6"]}]], ["The top number of 2/3 is 2. We take 2 parts, the blue parts.", [{"k": "own", "marks": [["path", "M6,79 h140 v74 h-140 Z", "r"], ["path", "M146,79 h140 v74 h-140 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["2 × 6 = ?"]}]], ["So compare the 2 ways. Circle Agree or Disagree.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["tbl", [["", "First", "Then"], ["Yousef", "divide by 2", "multiply by 3"], ["The bar", "divide by 3", "multiply by 2"]]], ["opt", ["Agree", "Disagree"], {"per": 2}]]}]]], "first": true, "write": [[{"k": "own", "marks": [["t", 76, 172, "1", "n", 28], ["t", 216, 172, "2", "n", 28], ["t", 356, 172, "3", "n", 28]], "crop": [0, 0, 432, 190], "h": 230}, {"k": "eq", "rows": ["18 ÷ 3 = ?"]}], [{"k": "own", "marks": [["path", "M6,79 h140 v74 h-140 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["18 ÷ 3 = ?"]}], [{"k": "own", "marks": [["path", "M6,79 h140 v74 h-140 Z", "r"], ["path", "M146,79 h140 v74 h-140 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["2 × 6 = ?"]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["tbl", [["", "First", "Then"], ["Yousef", "divide by 2", "multiply by 3"], ["The bar", "divide by 3", "multiply by 2"]]]]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["tbl", [["", "First", "Then"], ["Yousef", "divide by 2", "multiply by 3"], ["The bar", "divide by 3", "multiply by 2"]]], ["opt", ["Agree", ["Disagree", "now"]], {"per": 2}]]}]]},
+  "ask": "Yousef says, “To find 2/3 of 18, divide by 2. Then multiply by 3.” Do you agree? {Agree|*Disagree}",
+  "mid": {"2": ["6"], "3": ["12"]}
+ },
+ "youdo-9": {
+  "goal": "We find: 5/6 of 18.",
+  "steps": [
+   "Draw a bar for 18 in 6 equal parts.",
+   "Find 1 part: 18 ÷ 6 = 3.",
+   "5/6 is 5 parts. Count in 3s: 3, 6, 9, 12, 15.",
+   "So 5/6 of 18 = 15."
+  ],
+  "why": "1 part is 3, and 5/6 is 5 parts: 5 × 3 = 15.",
+  "say": [
+   "1 part: 18 ÷ 6 = 3.",
+   "Take 5 parts.",
+   "5/6 of 18 is 15."
+  ],
+  "answer": "5/6 of 18 = 15."
  }
 }

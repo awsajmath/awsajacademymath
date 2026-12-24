@@ -112,28 +112,30 @@
   "answer": "0.932 > 0.798 and 0.423 > 0.413."
  },
  "youdo-3": {
-  "goal": "We find: < or > for each pair.",
+  "goal": "We find: the distances in order, shortest first.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "0.026 and 0.206: the tenths are 0 and 2. 0.026 is less.",
-   "1.208 and 1.198: same ones. Tenths: 2 and 1. 1.208 is greater.",
-   "3.087 and 3.102: same ones. Tenths: 0 and 1. 3.087 is less.",
-   "So 0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
+   "Line up the decimal points.",
+   "Ones: 2, 1, 2 and 2.",
+   "2.212, 2.214 and 2.002: tenths 2, 2 and 0.",
+   "2.212 and 2.214: thousandths 2 and 4.",
+   "So shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km."
   ],
-  "why": "In each pair, the first different column decides.",
+  "why": "The greatest place decides first. Same digit? The next place decides.",
   "say": [
-   "Line up the digits.",
-   "Start at the left.",
-   "Find the first different column."
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
   ],
-  "answer": "0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
+  "answer": "Shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {"fp": "1rq6b1b", "make": [["Make 2.002 with counters. Make 1.985 in the row under it.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "th": 2}, {"O": 1, "t": 9, "h": 8, "th": 5}]}], ["Now make 2.214 and 2.212 in the next rows.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "th": 2}, {"O": 1, "t": 9, "h": 8, "th": 5}, {"O": 2, "t": 2, "h": 1, "th": 4}, {"O": 2, "t": 2, "h": 1, "th": 2}]}], ["Start on the left. Which row has the fewest ones?", {"+": 1, "hl": ["O"]}], ["Row 2 has 1 one. It is the shortest. Now compare the tenths in the other rows.", {"+": 1, "hl": ["t"]}]], "see": [["Look at the 4 distances.", {"k": "own", "marks": []}], ["Write them in a chart. Compare the ones first. Which is the smallest?", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "hl": ["O"]}]], ["1 is less than 2. 1.985 km is the shortest. Compare the tenths of the other 3.", [{"k": "own", "marks": [["ring", 195.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"], [2, "t"], [3, "t"]]}]], ["0 tenths is less than 2 tenths. 2.002 km is next. 2 distances are left.", [{"k": "own", "marks": [["ring", 3, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"]]}]], ["2.214 and 2.212 have the same tenths and hundredths. Compare the thousandths.", [{"k": "own", "marks": [["ring", 388.6, 2, 178.8, 68], ["ring", 581.4, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[2, "th"], [3, "th"]]}]], ["So write the 4 distances. Start with the shortest.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]]}]]], "write": [{"k": "own", "marks": []}, [{"k": "own", "marks": [["ring", 195.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"], [2, "t"], [3, "t"]]}], [{"k": "own", "marks": [["ring", 3, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"]]}], [{"k": "own", "marks": [["ring", 388.6, 2, 178.8, 68], ["ring", 581.4, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[2, "th"], [3, "th"]]}], [{"k": "cards", "items": [["1.985 km", "1st"], ["2.002 km", "2nd"], ["2.212 km", "3rd"], ["2.214 km", "4th"]], "w": 4}, {"k": "pv", "cols": "O . t h th", "rows": [["1.985 km", "1.985"], ["2.002 km", "2.002"], ["2.212 km", "2.212"], ["2.214 km", "2.214"]]}]]}
  },
  "exit-0": {
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
-   "0.756 and 0.719: same ones and tenths. Hundredths: 5 and 1. 0.756 is greater.",
-   "0.4 and 0.40: write 0.4 as 0.40. They are equal.",
+   "0.756 and 0.719: same ones and tenths. Look at the hundredths: 5 and 1. Which is greater?",
+   "0.4 and 0.40: write 0.4 as 0.40. Now compare each digit.",
    "So 0.756 > 0.719 and 0.4 = 0.40."
   ],
   "why": "In each pair, the first different column decides. A 0 at the end does not change a decimal.",
@@ -143,7 +145,8 @@
    "Find the first different column."
   ],
   "answer": "0.756 > 0.719 and 0.4 = 0.40.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [[{"k": "pv", "cols": "O . t h th", "rows": ["0.756", "0.719"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.4", "0.40"], "hl": ["O"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.756", "0.719"], "hl": ["h"]}, {"k": "eq", "rows": ["0.756 ? 0.719"]}], [{"k": "pv", "cols": "O . t h", "rows": ["0.40", "0.40"], "hl": ["h"]}, {"k": "eq", "rows": ["0.4 ? 0.40"]}], {"k": "eq", "rows": ["0.756 [>] 0.719", "0.4 [=] 0.40"]}]
  },
  "exit-1": {
   "goal": "We find: 0.379, 0.209, 0.693 and 0.172 in order, smallest first.",
@@ -159,7 +162,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 0.172, 0.209, 0.379, 0.693.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["0.379", "0.209", "0.693", "0.172"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.379", "0.209", "0.693", "0.172"], "hl": ["t"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.172", "0.209", "0.379", "0.693"], "hl": ["t"]}, {"k": "eq", "rows": ["0.172 < 0.209 < 0.379 < 0.693"], "size": 30}]]
  },
  "youdo-1": {
   "goal": "We find: the greater number, 0.458 or 0.406.",
@@ -277,18 +281,33 @@
   "goal": "We find: which bag has a smaller mass.",
   "steps": [
    "Flour: 0.542 kg. Sugar: 0.508 kg.",
-   "Line up the decimal points.",
-   "Ones and tenths: the same.",
-   "Hundredths: 4 and 0. 0 hundredths is less than 4.",
-   "So sugar has the smaller mass."
+   "The ones and the tenths are the same.",
+   "Hundredths: 4 and 0. 0 hundredths is less than 4 hundredths.",
+   "So 0.508 is less than 0.542. Circle sugar."
   ],
   "why": "The hundredths decide: 0 hundredths is less than 4 hundredths.",
   "say": [
-   "Line up the decimal points.",
-   "4 hundredths is more.",
-   "0.542 > 0.508."
+   "Start on the left.",
+   "Same digit? Go to the next place.",
+   "0 hundredths is less."
   ],
-  "answer": "Sugar has the smaller mass: 0.508 kg < 0.542 kg."
+  "answer": "Sugar has the smaller mass: 0.508 kg < 0.542 kg.",
+  "pic": {
+   "fp": "17ih1jr",
+   "make": [
+    ["Put the mass of the flour, 0.542, on the chart with counters.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 5, "h": 4, "th": 2}]}],
+    ["Put the mass of the sugar, 0.508, in the row under it.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 5, "h": 4, "th": 2}, {"t": 5, "th": 8}]}],
+    ["Compare the tenths. Are they the same?", {"+": 1, "hl": ["t"]}],
+    ["Yes, 5 and 5. Go to the hundredths. Which row has fewer?", {"+": 1, "hl": ["h"]}]
+   ],
+   "see": [
+    ["Look at the chart. The flour is 0.542 kg. The sugar is 0.508 kg.", {"k": "own", "marks": []}],
+    ["Start on the left. Compare the ones, then the tenths. Are they the same?", {"k": "own", "marks": [["ring", 117, 50, 82, 119], ["ring", 207, 50, 82, 119]]}],
+    ["Yes. 0 and 0, then 5 and 5. Now compare the hundredths.", {"k": "own", "marks": [["ring", 297, 50, 82, 119]]}],
+    ["4 hundredths and 0 hundredths. Which is less?", [{"k": "own", "marks": [["ring", 297, 50, 82, 119]], "h": 170}, {"k": "line", "lo": 0.5, "hi": 0.55, "step": 0.001, "lab": 0.01, "fmt": "d2", "pts": [[0.542, "flour", "o"], [0.508, "sugar", "g"]]}]],
+    ["So circle the bag with the smaller mass.", [{"k": "own", "marks": [["ring", 297, 50, 82, 119]], "h": 170}, {"k": "cards", "items": ["flour", "sugar"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is Joud right that 0.299 is greater than 0.312?",
@@ -304,25 +323,71 @@
    "3 tenths is more.",
    "Joud is not right."
   ],
-  "answer": "No. 3 tenths are more than 2 tenths, so 0.312 is greater."
+  "answer": "No. 3 tenths are more than 2 tenths, so 0.312 is greater.",
+  "pic": {
+   "fp": "1n9ts46",
+   "make": [
+    ["Make 0.299 with counters.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 9, "th": 9}]}],
+    ["Make 0.312 in the row under it.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 9, "th": 9}, {"t": 3, "h": 1, "th": 2}]}],
+    ["Start on the left. Count the tenths in each row.", {"+": 1, "hl": ["t"]}],
+    ["Row 1 has 2 tenths. Row 2 has 3 tenths. Which row has more tenths?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 9, "th": 9}, {"t": 3, "h": 1, "th": 2}], "hl": ["t"]}]
+   ],
+   "see": [
+    ["Read what Joud says. Point to 0.299 and 0.312.", {"k": "own", "marks": []}],
+    ["Write the 2 numbers in a chart. Start on the left. Compare the tenths.", [{"k": "own", "marks": [], "h": 140}, {"k": "pv", "cols": "O . t h th", "rows": ["0.299", "0.312"], "hl": ["t"]}]],
+    ["2 tenths and 3 tenths. The tenths are different. Do we need to look at the 9s?", [{"k": "own", "marks": [], "h": 140}, {"k": "pv", "cols": "O . t h th", "rows": ["0.299", "0.312"], "ring": [[0, "t"], [1, "t"]]}]],
+    ["No. The tenths decide. Look at the 2 numbers on a line. Which is further right?", [{"k": "own", "marks": [], "h": 140}, {"k": "line", "lo": 0.29, "hi": 0.32, "step": 0.001, "lab": 0.01, "fmt": "d2", "pts": [[0.299, "0.299", "o"], [0.312, "0.312", "g"]]}]],
+    ["So circle Yes or No. Finish the sentence.", [{"k": "cards", "items": [["Yes", "Joud is right"], ["No", "Joud is not right"]]}, {"k": "eq", "rows": ["_ tenths are more than _ tenths"]}]]
+   ]
+  },
+  "box": ["3", "2"]
  },
  "wedo-3": {
   "goal": "We find: A, B, C and D in descending order.",
   "steps": [
-   "A = 3.628, B = 3.631, C = 3.639, D = 3.624.",
-   "Line up the decimal points.",
-   "Hundredths: 2, 3, 3 and 2.",
-   "3.628 and 3.624: thousandths 8 and 4.",
-   "3.631 and 3.639: thousandths 1 and 9.",
+   "Descending order starts with the greatest. Start at the right.",
+   "C is furthest right. C = 3.639.",
+   "Move left. B is next. B = 3.631.",
+   "A and D are left. A = 3.628 and D = 3.624.",
    "So greatest first: 3.639, 3.631, 3.628, 3.624."
   ],
   "why": "Numbers further right on the line are greater.",
   "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
+   "Start at the right.",
+   "Move left along the line.",
    "Greatest first."
   ],
-  "answer": "From greatest to smallest: 3.639, 3.631, 3.628, 3.624."
+  "answer": "From greatest to smallest: 3.639, 3.631, 3.628, 3.624.",
+  "pic": {
+   "fp": "t8dmm3",
+   "make": [
+    ["Make a floor number line from 3.62 to 3.64. Put card D at 3.624.", {"k": "line", "lo": 3.62, "hi": 3.64, "step": 0.001, "lab": 0.01, "fmt": "d2", "pts": [[3.624, "D", "r"]]}],
+    ["Put cards A, B and C at 3.628, 3.631 and 3.639.", {"k": "line", "lo": 3.62, "hi": 3.64, "step": 0.001, "lab": 0.01, "fmt": "d2", "pts": [[3.624, "D", "r"], [3.628, "A", "r"], [3.631, "B", "r"], [3.639, "C", "r"]]}],
+    ["Walk along the line to the right. Do the numbers get greater or smaller?", {"+": 1}],
+    ["They get greater. Stand at the greatest number. Then walk back to the left.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the number line. Find A, B, C and D.", {"k": "own", "marks": []}],
+    ["Descending order starts with the greatest. Which letter is furthest right?", {"k": "own", "marks": []}],
+    ["C is furthest right. C = 3.639. Move left. Which letter is next?", {"k": "own", "marks": [["ring", 609, 24, 40, 64], ["t", 629, 150, "3.639", "r", 24]], "crop": [0, 0, 700, 170]}],
+    ["B is next. B = 3.631. Two letters are left.", {"k": "own", "marks": [["ring", 361, 24, 40, 64], ["t", 629, 150, "3.639", "r", 24], ["t", 381, 150, "3.631", "r", 24]], "crop": [0, 0, 700, 170]}],
+    ["So write all 4 numbers. Go from right to left.", {"k": "own", "marks": [["t", 629, 150, "3.639", "r", 24], ["t", 381, 150, "3.631", "r", 24]], "crop": [0, 0, 700, 170]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    4
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["ring", 609, 24, 40, 64], ["t", 629, 150, "3.639", "r", 24]], "crop": [0, 0, 700, 170]},
+    {"k": "own", "marks": [["ring", 361, 24, 40, 64], ["t", 629, 150, "3.639", "r", 24], ["t", 381, 150, "3.631", "r", 24]], "crop": [0, 0, 700, 170]},
+    {"k": "own", "marks": [["t", 629, 150, "3.639", "r", 24], ["t", 381, 150, "3.631", "r", 24], ["t", 288, 150, "3.628", "r", 24], ["t", 164, 150, "3.624", "r", 24]], "crop": [0, 0, 700, 170]},
+    [{"k": "own", "marks": [["t", 629, 150, "3.639", "r", 24], ["t", 381, 150, "3.631", "r", 24], ["t", 288, 150, "3.628", "r", 24], ["t", 164, 150, "3.624", "r", 24]], "crop": [0, 0, 700, 170]}, {"k": "cards", "items": [["3.639", "C"], ["3.631", "B"], ["3.628", "A"], ["3.624", "D"]], "w": 4}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: a number greater than 1.236 and less than 1.241.",
@@ -338,25 +403,41 @@
    "Stop before 1.241.",
    "Pick one."
   ],
-  "answer": "Any of 1.237, 1.238, 1.239 or 1.240, for example 1.236 < 1.238 < 1.241."
+  "answer": "Any of 1.237, 1.238, 1.239 or 1.240, for example 1.236 < 1.238 < 1.241.",
+  "note": "4 answers are possible with 3 decimal places. Longer decimals, such as 1.2365, are right too.",
+  "pic": {
+   "fp": "uc0ivu",
+   "make": [
+    ["Put the 2 number cards on the table. Leave a gap for your number.", {"k": "cards", "items": ["1.236", "?", "1.241"]}],
+    ["Make 1.236 with counters.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 1, "t": 2, "h": 3, "th": 6}]}],
+    ["Make 1.241 under it. The top number needs more thousandths to get there.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 1, "t": 2, "h": 3, "th": 6}, {"O": 1, "t": 2, "h": 4, "th": 1}]}],
+    ["Add thousandths to the top number, 1 at a time. Read each number. Stop before 1.241.", {"+": 1, "hl": ["th"]}]
+   ],
+   "see": [
+    ["Draw a line from 1.236 to 1.241. Each jump is 1 thousandth: 0.001.", {"k": "line", "lo": 1.236, "hi": 1.241, "step": 0.001, "lab": "ends", "fmt": "d3"}],
+    ["Start at 1.236. Count on in thousandths. Stop before 1.241.", {"k": "line", "lo": 1.236, "hi": 1.241, "step": 0.001, "lab": "ends", "fmt": "d3", "jumps": [[1.236, 1.237], [1.237, 1.238], [1.238, 1.239], [1.239, 1.24]]}],
+    ["You land on 4 marks. All 4 are between the 2 numbers.", {"k": "line", "lo": 1.236, "hi": 1.241, "step": 0.001, "lab": "ends", "fmt": "d3", "jumps": [[1.236, 1.237], [1.237, 1.238], [1.238, 1.239], [1.239, 1.24]], "ask": [1.237, 1.238, 1.239, 1.24]}],
+    ["So pick one gold box. Write its number.", [{"k": "line", "lo": 1.236, "hi": 1.241, "step": 0.001, "lab": "ends", "fmt": "d3", "jumps": [[1.236, 1.237], [1.237, 1.238], [1.238, 1.239], [1.239, 1.24]], "ask": [1.237, 1.238, 1.239, 1.24]}, {"k": "eq", "rows": ["1.236 < ? < 1.241"]}]]
+   ]
+  },
+  "fill": ["1.237", "1.238", "1.239", "1.240", "1.240"]
  },
  "youdo-4": {
-  "goal": "We find: the distances in order, shortest first.",
+  "goal": "We find: < or > for each pair.",
   "steps": [
-   "Line up the decimal points.",
-   "Ones: 2, 1, 2 and 2.",
-   "2.212, 2.214 and 2.002: tenths 2, 2 and 0.",
-   "2.212 and 2.214: thousandths 2 and 4.",
-   "So shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km."
+   "Line up the digits. Start at the left.",
+   "0.026 and 0.206: the tenths are 0 and 2. 0.026 is less.",
+   "1.208 and 1.198: same ones. Tenths: 2 and 1. 1.208 is greater.",
+   "3.087 and 3.102: same ones. Tenths: 0 and 1. 3.087 is less.",
+   "So 0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
   ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "why": "In each pair, the first different column decides.",
   "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
-   "Smallest first."
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
   ],
-  "answer": "Shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "answer": "0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
  },
  "warm-3": {
   "goal": "We find: 46 × 3.",

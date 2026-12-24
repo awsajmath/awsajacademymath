@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "3 kg is 3 lots of 2.2 lb.",
+   "say": "3 kg is 3 groups of 2.2 lb.",
    "ask": "About how many pounds is 3 kg?",
    "look_for": {
     "right": "6.6 lb",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "4 feet is 4 lots of 12 inches, then add 8 inches.",
+   "say": "4 feet is 4 groups of 12 inches, then add 8 inches.",
    "ask": "How tall is Omar in inches?",
    "look_for": {
     "right": "56 inches",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "5 miles is 5 lots of 1.6 km.",
+   "say": "5 miles is 5 groups of 1.6 km.",
    "ask": "About how many km is 5 miles?",
    "look_for": {
     "right": "8 km",

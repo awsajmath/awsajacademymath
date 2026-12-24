@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Reading the end number when the object starts at 1:</b> “Where does it start? Count the centimeters.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real rulers and a meter stick on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up with 0, read to the nearest cm, write ___ cm. Leave the meter stick heights and the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Purple line: 9 cm. Shows: measures from 0.</li><li>Bookcase: meter stick. Shows: chooses a longer tool for a long length.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Purple line: 9 cm. Shows: measures from 0.</li></ul>
 <h4>Show call</h4><p>Show a line lined up at 2, not 0. “Is this measured correctly? What should we do?”</p>""",
     "Sheet": sheet_guide("“The ___ is ___ cm long.” “The ___ is ___ m and ___ cm tall.” “It is too long for a ruler, so I use a meter stick.”",
                          "Rulers, a meter stick or tape, and a 1 m = 100 cm strip."),
@@ -270,8 +270,8 @@ warm(L, [
     W("In this box we read the time.", ["Look at the long hand.", "It points to 6: half past.", "The short hand is past 9: half past 9."],
       "When the long hand points to 6, it is half past.", "Frame: “It is half past ___.”", "Use a real clock. Move the long hand from 12 to 6.",
       "Reading 6 o’clock. Response: “The long hand shows the minutes. Look at the short hand for the hour.”", [CLK("9:30", digital=False, hands=True)],
-      S(["Turn the hands of a toy clock to 9 o’clock.", "Move the long hand half way round, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
-        "“Half way round is half past.”", [CLK("9:30", digital=False, hands=True)])),
+      S(["Turn the hands of a toy clock to 9 o’clock.", "Move the long hand half way around, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
+        "“Half way around is half past.”", [CLK("9:30", digital=False, hands=True)])),
     W("In this box we count dirham coins.", ["Start with the biggest coin: 10.", "Count on: 20, 25, 26.", "Write 26 dirhams."],
       "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
       "Counting 4 coins as 4 dirhams. Response: “Each coin has a value. Read it.”", [MONEY(coins=[10, 10, 5, 1])],

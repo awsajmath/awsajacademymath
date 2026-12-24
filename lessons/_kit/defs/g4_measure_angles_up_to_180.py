@@ -42,7 +42,7 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Measure the angle.", svg=P(70), work=fr("The angle is {B}°."), a="70°",
              notes="One arm sits on the 0 on the right. Count up that scale: 10, 20 ... 70. Acute, so 70 (not 110)."),
-        dict(wide=True, prompt="Measure the angle. Which 0 is on the arm?", svg=P(125, "left"), work=fr("The angle is {B}°."), a="125°",
+        dict(wide=True, prompt="Measure the angle. Which 0 is on the arm?", svg=P(125, "left"), work=fr("The angle is {B}°."), a="The 0 on the left is on the arm. The angle is 125°.",
              notes="Now the arm sits on the 0 on the left. Count up from that 0: 120, then 5 small marks. Obtuse, so 125."),
         dict(wide=True, prompt="Amna says: “The angle is 30°.” Is Amna right? Explain.", svg=P(150),
              work=yes_no() + fr("The angle is {B}°.") + fr("I know because ___."), a="No. It is obtuse (wide), so it is 150°. Amna read the other scale.",
@@ -242,7 +242,7 @@ L["warm4_guides"] = [
        point="Count on to the next hour first: 15 minutes to 5:00, then 15 more.", ell="Frame: “30 minutes after 4:45 is 5:15.”",
        tier2="Move the minute hand on a clock in 5s: 6 jumps.", watch="Writing 4:75. Response: “60 minutes make 1 hour.”",
        tools=[{"k": "clock", "time": "4:45", "to": "5:15"}],
-       support=_sup(["Set a clock to 4:45.", "Move the minute hand 30 minutes: half way round.", "Read 5:15."], ["Time line: 4:45 to 5:00 is 15 minutes, 5:00 to 5:15 is 15 minutes."],
+       support=_sup(["Set a clock to 4:45.", "Move the minute hand 30 minutes: half way around.", "Read 5:15."], ["Time line: 4:45 to 5:00 is 15 minutes, 5:00 to 5:15 is 15 minutes."],
                     "“Go to the next hour first.”", [{"k": "clock", "time": "4:45", "to": "5:15"}])),
     gd(intro="In this box we compare 0.45 and 0.5.", steps=["0.5 is 5 tenths: 50 hundredths.", "0.45 is 45 hundredths.", "50 is more: circle 0.5."],
        point="Compare the tenths first: 5 tenths is more than 4 tenths.", ell="Frame: “0.5 is greater than 0.45.”", tier2="Shade both on hundredths grids.",

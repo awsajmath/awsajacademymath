@@ -45,13 +45,13 @@
  "warm-0": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 9 and 10. It has gone past 9.",
    "9 o’clock: no. The long hand is not on 12.",
    "Half past 9: yes.",
    "So circle half past 9."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 9.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 9.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -74,7 +74,8 @@
    "It is 9 cm long."
   ],
   "answer": "The purple line is 9 cm long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 12, 72, 28, 32], ["dot", 26, 22, "r"]], "crop": [0, -34, 584, 142]}, {"k": "own", "marks": [["path", "M26,18 Q48,-12 70,18", "o"], ["path", "M70,18 Q92,-12 114,18", "o"], ["path", "M114,18 Q136,-12 158,18", "o"], ["path", "M158,18 Q180,-12 202,18", "o"], ["path", "M202,18 Q224,-12 246,18", "o"], ["path", "M246,18 Q268,-12 290,18", "o"], ["path", "M290,18 Q312,-12 334,18", "o"], ["path", "M334,18 Q356,-12 378,18", "o"], ["path", "M378,18 Q400,-12 422,18", "o"]], "crop": [0, -34, 584, 142]}, {"k": "own", "marks": [["path", "M26,18 Q48,-12 70,18", "o"], ["path", "M70,18 Q92,-12 114,18", "o"], ["path", "M114,18 Q136,-12 158,18", "o"], ["path", "M158,18 Q180,-12 202,18", "o"], ["path", "M202,18 Q224,-12 246,18", "o"], ["path", "M246,18 Q268,-12 290,18", "o"], ["path", "M290,18 Q312,-12 334,18", "o"], ["path", "M334,18 Q356,-12 378,18", "o"], ["path", "M378,18 Q400,-12 422,18", "o"], ["t", 48.0, -12, "1", "k", 21], ["t", 92.0, -12, "2", "k", 21], ["t", 136.0, -12, "3", "k", 21], ["t", 180.0, -12, "4", "k", 21], ["t", 224.0, -12, "5", "k", 21], ["t", 268.0, -12, "6", "k", 21], ["t", 312.0, -12, "7", "k", 21], ["t", 356.0, -12, "8", "k", 21], ["t", 400.0, -12, "?", "k", 21]], "crop": [0, -34, 584, 142]}, [{"k": "own", "marks": [["path", "M26,18 Q48,-12 70,18", "o"], ["path", "M70,18 Q92,-12 114,18", "o"], ["path", "M114,18 Q136,-12 158,18", "o"], ["path", "M158,18 Q180,-12 202,18", "o"], ["path", "M202,18 Q224,-12 246,18", "o"], ["path", "M246,18 Q268,-12 290,18", "o"], ["path", "M290,18 Q312,-12 334,18", "o"], ["path", "M334,18 Q356,-12 378,18", "o"], ["path", "M378,18 Q400,-12 422,18", "o"], ["t", 48.0, -12, "1", "b", 21], ["t", 92.0, -12, "2", "b", 21], ["t", 136.0, -12, "3", "b", 21], ["t", 180.0, -12, "4", "b", 21], ["t", 224.0, -12, "5", "b", 21], ["t", 268.0, -12, "6", "b", 21], ["t", 312.0, -12, "7", "b", 21], ["t", 356.0, -12, "8", "b", 21], ["t", 400.0, -12, "9", "b", 21]], "crop": [0, -34, 584, 142]}, {"k": "gk", "p": [["t", "9 jumps of 1 cm = 9 cm", "b", 30]]}]]
  },
  "ido-0": {
   "goal": "We find: how long the green line is in cm.",
@@ -124,7 +125,8 @@
    "It is 6 cm long."
   ],
   "answer": "The pencil is 6 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
  },
  "wedo-0": {
   "goal": "We find: how long the paintbrush is in cm.",
@@ -141,7 +143,8 @@
    "It is 12 cm long."
   ],
   "answer": "The paintbrush is 12 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12, "paintbrush"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "ring": [0], "hide": []}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12, "paintbrush"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""], [9, 10, ""], [10, 11, ""], [11, 12, ""]]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12, "paintbrush"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, "11"], [11, 12, ""]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12, "paintbrush"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, "11"], [11, 12, "12"]]}]]
  },
  "youdo-0": {
   "goal": "We find: how long the red line is in cm.",
@@ -175,7 +178,8 @@
    "It is 8 cm long."
   ],
   "answer": "The crayon is 8 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 8, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 8, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""]]}], [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 8, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "?"]]}], [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 8, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"]]}]]
  },
  "youdo-3": {
   "goal": "We find: how long the marker is in cm.",
@@ -192,7 +196,8 @@
    "It is 11 cm long."
   ],
   "answer": "The marker is 11 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "ring": [0], "hide": []}], [{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""], [9, 10, ""], [10, 11, ""]]}], [{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, ""]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, "11"]]}]]
  },
  "youdo-7": {
   "goal": "We find: how long the straw is in cm.",
@@ -209,7 +214,8 @@
    "It is 9 cm long."
   ],
   "answer": "The straw is 9 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "ring": [4], "hide": []}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"], [7, 8, "4"], [8, 9, "5"], [9, 10, "6"], [10, 11, "7"], [11, 12, "8"], [12, 13, ""]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "ring": [4, 13], "hide": [12, 14]}, {"k": "eq", "rows": ["13 − 4 = ?"]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"], [7, 8, "4"], [8, 9, "5"], [9, 10, "6"], [10, 11, "7"], [11, 12, "8"], [12, 13, "9"]]}, {"k": "eq", "rows": ["13 − 4 = 9"]}]]
  },
  "warm-3": {
   "goal": "We find: 54 − 27.",
@@ -227,5 +233,346 @@
    "54 − 27 = 27."
   ],
   "answer": "54 − 27 = 27."
+ },
+ "warm-1": {
+  "goal": "We find: how many dirhams there are.",
+  "steps": [
+   "Count the 10 dh coins: 10, 20.",
+   "Count on 5: 25.",
+   "Count on 1 more.",
+   "So 25 + 1 = 26. There are 26 dirhams."
+  ],
+  "why": "Start with the biggest coins. Then count on.",
+  "say": [
+   "10, 20, 25, 26.",
+   "There are 26 dirhams."
+  ],
+  "answer": "There are 26 dirhams.",
+  "pic": {
+   "fp": "k6y19x",
+   "see": [
+    ["Look at the coins. Read the value of each coin.", {"k": "own"}],
+    ["Start with the biggest coins. Count on: 10, 20, 25.", {"k": "own", "marks": [["t", 34, 84, "10", "r", 20], ["t", 104, 84, "20", "r", 20], ["t", 173, 84, "25", "r", 20]], "crop": [0, 0, 270, 104]}],
+    ["So count on the last coin. Write how many dirhams.", {"k": "own", "marks": [["t", 34, 84, "10", "r", 20], ["t", 104, 84, "20", "r", 20], ["t", 173, 84, "25", "r", 20], ["t", 239, 84, "?", "r", 22]], "crop": [0, 0, 270, 104]}]
+   ]
+  },
+  "fill": ["26"]
+ },
+ "ido-2": {
+  "goal": "We find: the height of the bookcase.",
+  "steps": [
+   "The bookcase is taller than 1 m.",
+   "Count on from 1 m in 10s: 10, 20, ...",
+   "Stop at the red line.",
+   "So the bookcase is 1 m and 60 cm tall."
+  ],
+  "why": "The first stick is 1 m. Count only the extra cm after 1 m.",
+  "say": [
+   "Find 1 m first.",
+   "Count on in 10s.",
+   "1 m and 60 cm."
+  ],
+  "answer": "The bookcase is 1 m and 60 cm tall.",
+  "pic": {
+   "fp": "1mlr0d1",
+   "make": [
+    ["Stand a meter stick next to the bookcase. The bookcase is taller than 1 m.", {"k": "own", "marks": [["fill", 114, 0, 118, 134, "w"], ["fill", 162, 110, 70, 38, "w"], ["t", 188, 136, "1 m", "n", 26]], "crop": [0, 0, 270, 265.2]}],
+    ["Put a second meter stick on top of the first one.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"]], "crop": [0, 0, 270, 265.2]}],
+    ["Start at 1 m. Count on in 10s to the top of the bookcase.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"], ["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 258, 66, "?", "r", 18]], "crop": [0, 0, 280, 165]}]
+   ],
+   "see": [
+    ["Look at the bookcase. Follow the red line from the top to the stick.", {"k": "own", "marks": [["arrow", 22, 66, 116, 66, "r"]], "crop": [0, 0, 270, 265.2]}],
+    ["Find 1 m on the stick. The bookcase goes past 1 m.", {"k": "own", "marks": [["ring", 162, 123, 54, 26]], "crop": [0, 0, 270, 265.2]}],
+    ["Start at 1 m. Count on in 10s. Each small mark here is 10 cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24]], "crop": [0, 0, 280, 165]}],
+    ["So count on to the red line. Write 1 m and the extra cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 258, 66, "?", "r", 18]], "crop": [0, 0, 280, 165]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 162, 123, 54, 26]], "crop": [0, 0, 270, 265.2]},
+    {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24]], "crop": [0, 0, 280, 165]},
+    {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 226, 89.0, "40", "r", 24], ["t", 226, 77.5, "50", "r", 24], ["t", 258, 66, "?", "r", 18]], "crop": [0, 0, 280, 165]},
+    {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 226, 89.0, "40", "r", 24], ["t", 226, 77.5, "50", "r", 24], ["t", 230, 66, "60", "b", 24], ["line", 118, 66, 160, 66, "b"]], "crop": [0, 0, 280, 165]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the height of the plant.",
+  "steps": [
+   "The plant is taller than 1 m.",
+   "Count on from 1 m in 10s: 10, 20, ...",
+   "Stop at the red line.",
+   "So the plant is 1 m and 30 cm tall."
+  ],
+  "why": "The first stick is 1 m. Count only the extra cm after 1 m.",
+  "say": [
+   "Find 1 m first.",
+   "Count on in 10s.",
+   "1 m and 30 cm."
+  ],
+  "answer": "The plant is 1 m and 30 cm tall.",
+  "pic": {
+   "fp": "bqiybz",
+   "make": [
+    ["Stand a meter stick next to the plant. The plant is taller than 1 m.", {"k": "own", "marks": [["fill", 114, 0, 118, 134, "w"], ["fill", 162, 110, 70, 38, "w"], ["t", 188, 136, "1 m", "n", 26]], "crop": [0, 0, 270, 265.2]}],
+    ["Put a second meter stick on top of the first one.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"]], "crop": [0, 0, 270, 265.2]}],
+    ["Start at 1 m. Count on in 10s to the top of the plant.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"], ["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 258, 100.5, "?", "r", 18]], "crop": [0, 0, 280, 165]}]
+   ],
+   "see": [
+    ["Look at the plant. Follow the red line from the top to the stick.", {"k": "own", "marks": [["arrow", 22, 100.5, 116, 100.5, "r"]], "crop": [0, 0, 270, 265.2]}],
+    ["Find 1 m on the stick. The plant goes past 1 m.", {"k": "own", "marks": [["ring", 162, 123, 54, 26]], "crop": [0, 0, 270, 265.2]}],
+    ["Start at 1 m. Count on in 10s. Each small mark here is 10 cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24]], "crop": [0, 0, 280, 165]}],
+    ["So count on to the red line. Write 1 m and the extra cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 258, 100.5, "?", "r", 18]], "crop": [0, 0, 280, 165]}]
+   ]
+  },
+  "fill": ["30"]
+ },
+ "youdo-4": {
+  "goal": "We find: the height of the door.",
+  "steps": [
+   "The door is taller than 1 m.",
+   "Count on from 1 m in 10s: 10, 20, ...",
+   "Stop at the red line.",
+   "So the door is 1 m and 90 cm tall."
+  ],
+  "why": "The first stick is 1 m. Count only the extra cm after 1 m.",
+  "say": [
+   "Find 1 m first.",
+   "Count on in 10s.",
+   "1 m and 90 cm."
+  ],
+  "answer": "The door is 1 m and 90 cm tall.",
+  "pic": {
+   "fp": "1lp9i4n",
+   "make": [
+    ["Stand a meter stick next to the door. The door is taller than 1 m.", {"k": "own", "marks": [["fill", 114, 0, 118, 134, "w"], ["fill", 162, 110, 70, 38, "w"], ["t", 188, 136, "1 m", "n", 26]], "crop": [0, 0, 270, 265.2]}],
+    ["Put a second meter stick on top of the first one.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"]], "crop": [0, 0, 270, 265.2]}],
+    ["Start at 1 m. Count on in 10s to the top of the door.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"], ["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 258, 31.5, "?", "r", 18]], "crop": [0, 0, 280, 165]}]
+   ],
+   "see": [
+    ["Look at the door. Follow the red line from the top to the stick.", {"k": "own", "marks": [["arrow", 22, 31.5, 116, 31.5, "r"]], "crop": [0, 0, 270, 265.2]}],
+    ["Find 1 m on the stick. The door goes past 1 m.", {"k": "own", "marks": [["ring", 162, 123, 54, 26]], "crop": [0, 0, 270, 265.2]}],
+    ["Start at 1 m. Count on in 10s. Each small mark here is 10 cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24]], "crop": [0, 0, 280, 165]}],
+    ["So count on to the red line. Write 1 m and the extra cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 258, 31.5, "?", "r", 18]], "crop": [0, 0, 280, 165]}]
+   ]
+  },
+  "fill": ["90"]
+ },
+ "wedo-1": {
+  "goal": "We find: where a line 9 cm long ends.",
+  "steps": [
+   "Put the pencil on the dot at 0.",
+   "Find 9 on the ruler. Make a mark over it.",
+   "Hold the ruler still.",
+   "So draw a straight line from the dot to the mark. It goes from 0 to 9 cm."
+  ],
+  "why": "A line that starts at 0 ends at the number of its length.",
+  "say": [
+   "Start at 0.",
+   "Stop at 9.",
+   "The line is 9 cm long."
+  ],
+  "answer": "The line goes from 0 to 9 cm. It is 9 cm long.",
+  "pic": {
+   "fp": "1yaxfv4",
+   "make": [
+    ["Put a ruler on the paper. The 0 is under the dot.", {"k": "own", "marks": [["ring", 15, 97, 20, 26]]}],
+    ["Start at the dot. Move a finger along the ruler. Count 9 spaces of 1 cm.", {"k": "own", "marks": [["path", "M26,66 Q48.0,42 70,66", "r"], ["t", 48.0, 40.0, "1", "r", 20], ["path", "M70,66 Q92.0,42 114,66", "r"], ["t", 92.0, 40.0, "2", "r", 20], ["path", "M114,66 Q136.0,42 158,66", "r"], ["t", 136.0, 40.0, "3", "r", 20], ["t", 182, 56, "?", "r", 22]], "crop": [0, -8, 492, 138]}],
+    ["Make a small mark at 9. Which 2 points do you join?", {"k": "own", "marks": [["dot", 422, 48, "r"], ["t", 422, 22, "mark", "r", 18]], "crop": [0, -8, 492, 138]}]
+   ],
+   "see": [
+    ["Look at the dot. It is over 0 on the ruler.", {"k": "own", "marks": [["ring", 15, 97, 20, 26]]}],
+    ["A line of 1 cm goes from 0 to 1. Count the spaces, not the marks.", {"k": "own", "marks": [["path", "M26,66 Q48.0,42 70,66", "r"], ["t", 104, 54, "1 cm", "r", 20]], "crop": [0, -8, 492, 138]}],
+    ["Find 9 on the ruler. From 0 to 9 there are 9 spaces of 1 cm.", {"k": "own", "marks": [["ring", 407, 96, 30, 28], ["path", "M26,66 V60 H422 V66", "r"], ["t", 224.0, 44, "9 cm", "r", 20]]}],
+    ["So make a mark over 9. Join the dot and the mark with a ruler.", {"k": "own", "marks": [["ring", 407, 96, 30, 28], ["dot", 422, 48, "r"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 15, 97, 20, 26]]},
+    {"k": "own", "marks": [["ring", 407, 96, 30, 28], ["dot", 422, 48, "r"]], "crop": [0, 0, 492, 130]},
+    {"k": "own", "marks": [["ring", 407, 96, 30, 28], ["dot", 422, 48, "r"]], "crop": [0, 0, 492, 130]},
+    {"k": "own", "marks": [["ring", 407, 96, 30, 28], ["line", 26, 48, 422, 48, "b"], ["dot", 422, 48, "b"], ["t", 224.0, 24, "9 cm", "b", 26]], "crop": [0, 0, 492, 130]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: where a line 12 cm long ends.",
+  "steps": [
+   "Put the pencil on the dot at 0.",
+   "Find 12 on the ruler. Make a mark over it.",
+   "Hold the ruler still.",
+   "So draw a straight line from the dot to the mark. It goes from 0 to 12 cm."
+  ],
+  "why": "A line that starts at 0 ends at the number of its length.",
+  "say": [
+   "Start at 0.",
+   "Stop at 12.",
+   "The line is 12 cm long."
+  ],
+  "answer": "The line goes from 0 to 12 cm. It is 12 cm long.",
+  "pic": {
+   "fp": "2ufnwm",
+   "make": [
+    ["Put a ruler on the paper. The 0 is under the dot.", {"k": "own", "marks": [["ring", 15, 97, 20, 26]]}],
+    ["Start at the dot. Move a finger along the ruler. Count 12 spaces of 1 cm.", {"k": "own", "marks": [["path", "M26,66 Q48.0,42 70,66", "r"], ["t", 48.0, 40.0, "1", "r", 20], ["path", "M70,66 Q92.0,42 114,66", "r"], ["t", 92.0, 40.0, "2", "r", 20], ["path", "M114,66 Q136.0,42 158,66", "r"], ["t", 136.0, 40.0, "3", "r", 20], ["t", 182, 56, "?", "r", 22]], "crop": [0, -8, 668, 138]}],
+    ["Make a small mark at 12. Which 2 points do you join?", {"k": "own", "marks": [["dot", 554, 48, "r"], ["t", 554, 22, "mark", "r", 18]], "crop": [0, -8, 668, 138]}]
+   ],
+   "see": [
+    ["Look at the dot. It is over 0 on the ruler.", {"k": "own", "marks": [["ring", 15, 97, 20, 26]]}],
+    ["A line of 1 cm goes from 0 to 1. Count the spaces, not the marks.", {"k": "own", "marks": [["path", "M26,66 Q48.0,42 70,66", "r"], ["t", 104, 54, "1 cm", "r", 20]], "crop": [0, -8, 668, 138]}],
+    ["Find 12 on the ruler. From 0 to 12 there are 12 spaces of 1 cm.", {"k": "own", "marks": [["ring", 539, 96, 30, 28], ["path", "M26,66 V60 H554 V66", "r"], ["t", 290.0, 44, "12 cm", "r", 20]]}],
+    ["So make a mark over 12. Join the dot and the mark with a ruler.", {"k": "own", "marks": [["ring", 539, 96, 30, 28], ["dot", 554, 48, "r"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 15, 97, 20, 26]]},
+    {"k": "own", "marks": [["ring", 539, 96, 30, 28], ["dot", 554, 48, "r"]], "crop": [0, 0, 668, 130]},
+    {"k": "own", "marks": [["ring", 539, 96, 30, 28], ["dot", 554, 48, "r"]], "crop": [0, 0, 668, 130]},
+    {"k": "own", "marks": [["ring", 539, 96, 30, 28], ["line", 26, 48, 554, 48, "b"], ["dot", 554, 48, "b"], ["t", 290.0, 24, "12 cm", "b", 26]], "crop": [0, 0, 668, 130]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is the eraser 6 cm long?",
+  "steps": [
+   "The eraser starts at 1. It ends at 6.",
+   "Nasser read only the end number.",
+   "Count the spaces from 1 to 6.",
+   "So 6 − 1 = 5. Circle No. The eraser is 5 cm long."
+  ],
+  "why": "The length is the number of spaces from the start to the end.",
+  "say": [
+   "The start is 1, not 0.",
+   "Count the spaces.",
+   "The eraser is 5 cm."
+  ],
+  "answer": "No. The eraser starts at 1, not 0. It is 5 cm long.",
+  "pic": {
+   "fp": "1f35mei",
+   "make": [
+    ["Cut a paper strip as long as the eraser. Lay it on the ruler from 1 to 6.", {"k": "own", "marks": [["fill", 70, 39, 220, 9, "o"]]}],
+    ["Put a finger on 1. Jump 1 cm at a time to 6. Count the jumps, not the numbers.", {"k": "own", "marks": [["path", "M70,2 Q92.0,-22 114,2", "r"], ["t", 92.0, -22.6, "1", "r", 18], ["path", "M114,2 Q136.0,-22 158,2", "r"], ["t", 136.0, -22.6, "2", "r", 18], ["t", 180, -14, "?", "r", 22]], "crop": [0, -44, 404, 152]}],
+    ["Check: slide the strip so it starts at 0. Which number is at the end now?", {"k": "own", "marks": [["fill", 70, 39, 220, 9, "o"], ["arrow", 70, -8, 28, -8, "r"], ["t", 50, -26, "slide", "r", 18]], "crop": [0, -44, 404, 152]}]
+   ],
+   "see": [
+    ["Look at the eraser. Find where it starts and where it ends.", {"k": "own", "marks": [["dot", 70, 46, "r"], ["dot", 290, 46, "r"]]}],
+    ["Nasser read only the end, 6. The eraser starts at 1, not at 0.", {"k": "own", "marks": [["dot", 70, 46, "r"]]}],
+    ["Jump 1 cm at a time from 1. Count the jumps.", {"k": "own", "marks": [["path", "M70,2 Q92.0,-22 114,2", "r"], ["t", 92.0, -22.6, "1", "r", 18], ["path", "M114,2 Q136.0,-22 158,2", "r"], ["t", 136.0, -22.6, "2", "r", 18], ["t", 180, -14, "?", "r", 22]], "crop": [0, -44, 404, 152]}],
+    ["So keep jumping to 6. Write how many cm. Circle Yes or No.", [{"k": "own", "marks": [["path", "M70,2 Q92.0,-22 114,2", "r"], ["t", 92.0, -22.6, "1", "r", 18], ["path", "M114,2 Q136.0,-22 158,2", "r"], ["t", 136.0, -22.6, "2", "r", 18], ["t", 180, -14, "?", "r", 22]], "crop": [0, -44, 404, 152]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 70, 46, "r"], ["dot", 290, 46, "r"]]},
+    {"k": "own", "marks": [["dot", 70, 46, "r"]]},
+    {"k": "own", "marks": [["path", "M70,2 Q92.0,-22 114,2", "r"], ["t", 92.0, -22.6, "1", "r", 18], ["path", "M114,2 Q136.0,-22 158,2", "r"], ["t", 136.0, -22.6, "2", "r", 18], ["t", 180, -14, "?", "r", 22]], "crop": [0, -44, 404, 152]},
+    [{"k": "own", "marks": [["path", "M70,2 Q92,-22 114,2", "r"], ["t", 92.0, -22.6, "1", "r", 20], ["path", "M114,2 Q136,-22 158,2", "r"], ["t", 136.0, -22.6, "2", "r", 20], ["path", "M158,2 Q180,-22 202,2", "r"], ["t", 180.0, -22.6, "3", "r", 20], ["path", "M202,2 Q224,-22 246,2", "r"], ["t", 224.0, -22.6, "4", "r", 20], ["path", "M246,2 Q268,-22 290,2", "r"], ["t", 268.0, -22.6, "5", "b", 20]], "crop": [0, -44, 404, 152]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: which is the best estimate for the height of a door?",
+  "steps": [
+   "20 cm is about as long as a pencil. It is too short.",
+   "20 m is as tall as a big building. It is too tall.",
+   "A door is a little taller than a person.",
+   "So circle 2 m. A door is about 2 meter sticks tall."
+  ],
+  "why": "Think of a length you know. Then compare the door with it.",
+  "say": [
+   "20 cm is too short.",
+   "20 m is too tall.",
+   "A door is about 2 m."
+  ],
+  "answer": "The best estimate for the height of a classroom door is 2 m.",
+  "pic": {
+   "fp": "cyrgf7",
+   "make": [
+    ["Stand by the classroom door with a meter stick. The stick is 1 m long.", {"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24]], "crop": [-40, -4, 190, 104]}],
+    ["Mark the top of the stick on the door.", {"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24], ["line", 10, 50, 80, 50, "r"]], "crop": [-40, -4, 190, 104]}],
+    ["Put the stick above the mark. How many sticks tall is the door?", {"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24], ["line", 10, 50, 80, 50, "r"], ["arrow", 82.5, 46, 82.5, 20, "r"], ["t", 104, 27, "?", "r", 24]], "crop": [-40, -4, 190, 104]}]
+   ],
+   "see": [
+    ["Look at the door. Think of your classroom door. It is taller than you.", {"k": "own"}],
+    ["Check 20 cm. It is about as long as a pencil. Is a door this short?", [{"k": "own", "marks": [["fill", 80, 86.8, 5, 9.2, "o"], ["path", "M80,86.8 h5 v9.2 h-5 Z", "n"], ["t", 112, 91, "20 cm", "n", 22]], "crop": [-40, -4, 190, 104]}, {"k": "cards", "items": ["20 cm", "2 m", "20 m"], "now": [0]}]],
+    ["Check 2 m. It is 2 meter sticks. 1 stick goes up to here on the door.", [{"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24], ["line", 10, 50, 80, 50, "r"]], "crop": [-40, -4, 190, 104]}, {"k": "cards", "items": ["20 cm", "2 m", "20 m"], "now": [1]}]],
+    ["Check 20 m. It is 20 meter sticks. It is as tall as a big building.", [{"k": "bar", "rows": [{"lab": "1 stick", "parts": [[1, "", "y"]]}, {"lab": "20 m", "n": [20, 1, "", "b"]}]}, {"k": "cards", "items": ["20 cm", "2 m", "20 m"], "now": [2]}]],
+    ["So circle the best estimate for the height of a door.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["20 cm", "2 m", "20 m"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: which tool do we use to measure the door?",
+  "steps": [
+   "A door is about 2 m tall.",
+   "A ruler is short. You must move it many times.",
+   "A meter stick is 1 m long.",
+   "So circle meter stick."
+  ],
+  "why": "We use a long tool for a tall thing. We move it fewer times.",
+  "say": [
+   "The door is tall.",
+   "A ruler is too short.",
+   "Use a meter stick."
+  ],
+  "answer": "Use the meter stick to measure the door.",
+  "pic": {
+   "fp": "1ordy3q",
+   "make": [
+    ["Hold a ruler next to a real door. Look how much of the door is left.", {"k": "own", "marks": [["fill", 80, 82.2, 5, 13.8, "o"], ["path", "M80,82.2 h5 v13.8 h-5 Z", "n"], ["t", 112, 89, "ruler", "n", 22]], "crop": [-40, -4, 190, 104]}],
+    ["Now hold a meter stick next to the door. Look how much is left.", {"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24]], "crop": [-40, -4, 190, 104]}],
+    ["Which tool do you move fewer times to get to the top?", {"k": "own", "marks": [["fill", 80, 82.2, 5, 13.8, "o"], ["path", "M80,82.2 h5 v13.8 h-5 Z", "n"], ["t", 106, 89, "ruler", "n", 22], ["fill", -6, 50, 5, 46, "y"], ["path", "M-6,50 h5 v46 h-5 Z", "n"], ["t", -23, 73, "1 m", "n", 22]], "crop": [-40, -4, 190, 104]}]
+   ],
+   "see": [
+    ["Look at the door. A real door is about 2 m tall.", {"k": "own"}],
+    ["Try the ruler. 3 rulers one above the other are not half of the door.", {"k": "own", "marks": [["fill", 80, 82.2, 5, 13.8, "o"], ["path", "M80,82.2 h5 v13.8 h-5 Z", "n"], ["fill", 80, 68.4, 5, 13.8, "o"], ["path", "M80,68.4 h5 v13.8 h-5 Z", "n"], ["fill", 80, 54.6, 5, 13.8, "o"], ["path", "M80,54.6 h5 v13.8 h-5 Z", "n"], ["t", 112, 75, "3 rulers", "n", 22]], "crop": [-40, -4, 190, 104]}],
+    ["Try the meter stick. 1 stick goes up to here.", {"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24], ["line", 10, 50, 80, 50, "r"]], "crop": [-40, -4, 190, 104]}],
+    ["So circle the tool that fits a tall door better.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["ruler", "meter stick"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: which tool do we use to measure the bookcase?",
+  "steps": [
+   "The ruler is only 15 cm long.",
+   "A real bookcase is much taller. The ruler is too short.",
+   "A meter stick is 100 cm long.",
+   "So circle meter stick."
+  ],
+  "why": "We use a long tool for a tall thing. We move it fewer times.",
+  "say": [
+   "The bookcase is tall.",
+   "The ruler is too short.",
+   "Use a meter stick."
+  ],
+  "answer": "Use the meter stick to measure the bookcase. The ruler is too short.",
+  "pic": {
+   "fp": "c3o9y3",
+   "make": [
+    ["Hold a 15 cm ruler next to a real bookcase. Look how much is left.", {"k": "own", "marks": [["fill", 88, 0, 250, 166, "w"], ["line", 86, 160, 150, 160, "n"], ["fill", 96, 146, 6, 14, "o"], ["path", "M96,146 h6 v14 h-6 Z", "n"], ["t", 126, 152, "15 cm", "n", 22]], "crop": [-40, 0, 190, 166]}],
+    ["Now hold a meter stick next to the bookcase. Look how much is left.", {"k": "own", "marks": [["fill", 88, 0, 250, 166, "w"], ["line", 86, 160, 150, 160, "n"], ["fill", 96, 66, 6, 94, "y"], ["path", "M96,66 h6 v94 h-6 Z", "n"], ["t", 124, 112, "1 m", "n", 22]], "crop": [-40, 0, 190, 166]}],
+    ["Which tool do you move fewer times to get to the top?", {"k": "own", "marks": [["fill", 88, 0, 250, 166, "w"], ["line", 86, 160, 150, 160, "n"], ["fill", 96, 146, 6, 14, "o"], ["path", "M96,146 h6 v14 h-6 Z", "n"], ["t", 126, 152, "15 cm", "n", 22], ["fill", 0, 66, 6, 94, "y"], ["path", "M0,66 h6 v94 h-6 Z", "n"], ["t", -18, 112, "1 m", "n", 22]], "crop": [-40, 0, 190, 166]}]
+   ],
+   "see": [
+    ["Look at the bookcase and the ruler. The ruler is only 15 cm long.", {"k": "own", "marks": [["ring", 138, 97, 154, 32]]}],
+    ["A real bookcase is much taller than this ruler. Put the ruler next to it.", {"k": "own", "marks": [["fill", 88, 0, 250, 166, "w"], ["line", 86, 160, 150, 160, "n"], ["fill", 96, 146, 6, 14, "o"], ["path", "M96,146 h6 v14 h-6 Z", "n"], ["t", 126, 152, "15 cm", "n", 22]], "crop": [-40, 0, 190, 166]}],
+    ["A meter stick is 100 cm long. Put it next to the bookcase.", {"k": "own", "marks": [["fill", 88, 0, 250, 166, "w"], ["line", 86, 160, 150, 160, "n"], ["fill", 96, 66, 6, 94, "y"], ["path", "M96,66 h6 v94 h-6 Z", "n"], ["t", 124, 112, "1 m", "n", 22]], "crop": [-40, 0, 190, 166]}],
+    ["So circle the tool that fits a tall bookcase better.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["ruler", "meter stick"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the height of the plant with its pot.",
+  "steps": [
+   "The plant is taller than 1 m.",
+   "Count on from 1 m in 10s: 10, 20, 30, ...",
+   "Stop at the red line.",
+   "So the plant is 1 m and 40 cm tall."
+  ],
+  "why": "The first stick is 1 m. Count only the extra cm after 1 m.",
+  "say": [
+   "Find 1 m first.",
+   "Count on in 10s.",
+   "1 m and 40 cm."
+  ],
+  "answer": "The plant is 1 m and 40 cm tall.",
+  "pic": {"fp": "ja1sh8", "make": [["Stand a meter stick next to the plant. The plant is taller than 1 m.", {"k": "own", "marks": [["fill", 114, 0, 118, 134, "w"], ["fill", 162, 110, 70, 38, "w"], ["t", 188, 136, "1 m", "n", 26]], "crop": [0, 0, 270, 265.2]}], ["Put a second meter stick on top of the first one.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"]], "crop": [0, 0, 270, 265.2]}], ["Start at 1 m. Count on in 10s to the top of the plant.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"], ["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 258, 89.0, "?", "r", 18]], "crop": [0, 0, 280, 165]}]], "see": [["Look at the plant. Follow the red line from the top to the stick.", {"k": "own", "marks": [["arrow", 22, 89.0, 116, 89.0, "r"]], "crop": [0, 0, 270, 265.2]}], ["Find 1 m on the stick. The plant goes past 1 m.", {"k": "own", "marks": [["ring", 162, 123, 54, 26]], "crop": [0, 0, 270, 265.2]}], ["Start at 1 m. Count on in 10s. Each small mark here is 10 cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24]], "crop": [0, 0, 280, 165]}], ["So count on to the red line. Write 1 m and the extra cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 258, 89.0, "?", "r", 18]], "crop": [0, 0, 280, 165]}]]},
+  "fill": [
+   "40"
+  ]
  }
 }

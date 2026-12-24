@@ -57,7 +57,8 @@
    "The open side faces",
    "the greater number, 8."
   ],
-  "answer": "8 > 5. 8 is greater than 5."
+  "answer": "8 > 5. 8 is greater than 5.",
+  "keep": [{"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -17], [978, -23], [985, -39], [985, -72], [978, -88], [963, -94], [707, -94], [691, -88], [685, -72], [685, -39], [691, -23], [707, -17]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [835, -56, 27, "r"], [935, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"]]}, [{"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -17], [978, -23], [985, -39], [985, -72], [978, -88], [963, -94], [707, -94], [691, -88], [685, -72], [685, -39], [691, -23], [707, -17]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[213, -56], [210, -66], [201, -73], [189, -73], [180, -66], [176, -56], [180, -45], [189, -38], [201, -38], [210, -45]], "c": "r"}, {"p": [[313, -56], [310, -66], [301, -73], [289, -73], [280, -66], [276, -56], [280, -45], [289, -38], [301, -38], [310, -45]], "c": "r"}, {"p": [[413, -56], [410, -66], [401, -73], [389, -73], [380, -66], [376, -56], [380, -45], [389, -38], [401, -38], [410, -45]], "c": "r"}, {"p": [[513, -56], [510, -66], [501, -73], [489, -73], [480, -66], [476, -56], [480, -45], [489, -38], [501, -38], [510, -45]], "c": "r"}, {"p": [[613, -56], [610, -66], [601, -73], [589, -73], [580, -66], [576, -56], [580, -45], [589, -38], [601, -38], [610, -45]], "c": "r"}, {"p": [[753, -56], [750, -66], [741, -73], [729, -73], [720, -66], [716, -56], [720, -45], [729, -38], [741, -38], [750, -45]], "c": "r"}, {"p": [[853, -56], [850, -66], [841, -73], [829, -73], [820, -66], [816, -56], [820, -45], [829, -38], [841, -38], [850, -45]], "c": "r"}, {"p": [[953, -56], [950, -66], [941, -73], [929, -73], [920, -66], [916, -56], [920, -45], [929, -38], [941, -38], [950, -45]], "c": "r"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}, {"p": [[213, -248], [210, -259], [201, -266], [189, -266], [180, -259], [176, -248], [180, -237], [189, -231], [201, -231], [210, -237]], "c": "b"}, {"p": [[313, -248], [310, -259], [301, -266], [289, -266], [280, -259], [276, -248], [280, -237], [289, -231], [301, -231], [310, -237]], "c": "b"}, {"p": [[413, -248], [410, -259], [401, -266], [389, -266], [380, -259], [376, -248], [380, -237], [389, -231], [401, -231], [410, -237]], "c": "b"}, {"p": [[513, -248], [510, -259], [501, -266], [489, -266], [480, -259], [476, -248], [480, -237], [489, -231], [501, -231], [510, -237]], "c": "b"}, {"p": [[613, -248], [610, -259], [601, -266], [589, -266], [580, -259], [576, -248], [580, -237], [589, -231], [601, -231], [610, -237]], "c": "b"}], "pts": [[195, -56, "", "r"], [295, -56, "", "r"], [395, -56, "", "r"], [495, -56, "", "r"], [595, -56, "", "r"], [735, -56, "", "r"], [835, -56, "", "r"], [935, -56, "", "r"], [195, -248, "", "b"], [295, -248, "", "b"], [395, -248, "", "b"], [495, -248, "", "b"], [595, -248, "", "b"]]}, {"k": "eq", "rows": ["8 ? 5"]}], [{"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -17], [978, -23], [985, -39], [985, -72], [978, -88], [963, -94], [707, -94], [691, -88], [685, -72], [685, -39], [691, -23], [707, -17]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "8"}, {"p": [[213, -56], [210, -66], [201, -73], [189, -73], [180, -66], [176, -56], [180, -45], [189, -38], [201, -38], [210, -45]], "c": "r"}, {"p": [[313, -56], [310, -66], [301, -73], [289, -73], [280, -66], [276, -56], [280, -45], [289, -38], [301, -38], [310, -45]], "c": "r"}, {"p": [[413, -56], [410, -66], [401, -73], [389, -73], [380, -66], [376, -56], [380, -45], [389, -38], [401, -38], [410, -45]], "c": "r"}, {"p": [[513, -56], [510, -66], [501, -73], [489, -73], [480, -66], [476, -56], [480, -45], [489, -38], [501, -38], [510, -45]], "c": "r"}, {"p": [[613, -56], [610, -66], [601, -73], [589, -73], [580, -66], [576, -56], [580, -45], [589, -38], [601, -38], [610, -45]], "c": "r"}, {"p": [[753, -56], [750, -66], [741, -73], [729, -73], [720, -66], [716, -56], [720, -45], [729, -38], [741, -38], [750, -45]], "c": "r"}, {"p": [[853, -56], [850, -66], [841, -73], [829, -73], [820, -66], [816, -56], [820, -45], [829, -38], [841, -38], [850, -45]], "c": "r"}, {"p": [[953, -56], [950, -66], [941, -73], [929, -73], [920, -66], [916, -56], [920, -45], [929, -38], [941, -38], [950, -45]], "c": "r"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "5"}, {"p": [[213, -248], [210, -259], [201, -266], [189, -266], [180, -259], [176, -248], [180, -237], [189, -231], [201, -231], [210, -237]], "c": "b"}, {"p": [[313, -248], [310, -259], [301, -266], [289, -266], [280, -259], [276, -248], [280, -237], [289, -231], [301, -231], [310, -237]], "c": "b"}, {"p": [[413, -248], [410, -259], [401, -266], [389, -266], [380, -259], [376, -248], [380, -237], [389, -231], [401, -231], [410, -237]], "c": "b"}, {"p": [[513, -248], [510, -259], [501, -266], [489, -266], [480, -259], [476, -248], [480, -237], [489, -231], [501, -231], [510, -237]], "c": "b"}, {"p": [[613, -248], [610, -259], [601, -266], [589, -266], [580, -259], [576, -248], [580, -237], [589, -231], [601, -231], [610, -237]], "c": "b"}], "pts": [[195, -56, "", "r"], [295, -56, "", "r"], [395, -56, "", "r"], [495, -56, "", "r"], [595, -56, "", "r"], [735, -56, "", "r"], [835, -56, "", "r"], [935, -56, "", "r"], [195, -248, "", "b"], [295, -248, "", "b"], [395, -248, "", "b"], [495, -248, "", "b"], [595, -248, "", "b"]]}, {"k": "eq", "rows": ["8 > 5"]}]]
  },
  "exit-1": {
   "goal": "We find: the sign to compare angle A and angle B.",
@@ -74,7 +75,9 @@
    "A is less than B.",
    "A < B."
   ],
-  "answer": "A < B."
+  "answer": "A < B.",
+  "keep": [{"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}]}, {"k": "angle", "angles": [{"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse", "from": 0}]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "A: acute", "from": 0}, {"parts": [[130, ""]], "t": "B: obtuse", "from": 0}]}, [{"k": "angle", "angles": [{"parts": [[50, ""]], "t": "A", "from": 0}, {"parts": [[130, ""]], "t": "B", "from": 0}]}, {"k": "eq", "rows": ["A < B"]}]],
+  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "A: acute", "from": 0}, {"parts": [[130, ""]], "t": "B: obtuse", "from": 0}]}, [{"k": "angle", "angles": [{"parts": [[50, ""]], "t": "A", "from": 0}, {"parts": [[130, ""]], "t": "B", "from": 0}]}, {"k": "eq", "rows": ["A ? B"]}]]
  },
  "warm-2": {
   "goal": "We find: 45 + 45 = .",
@@ -136,7 +139,10 @@
    "It is bigger than a right angle.",
    "It is obtuse."
   ],
-  "answer": "The angle is obtuse."
+  "answer": "The angle is obtuse.",
+  "keep": [{"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"]], "crop": [-12.5, -6.0, 320.2, 150.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "bigger than the corner", "b", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "obtuse", "b", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}],
+  "seePics": [{"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"]], "crop": [-12.5, -6.0, 320.2, 150.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "smaller or bigger?", "r", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "acute or obtuse?", "r", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"]], "crop": [-12.5, -6.0, 320.2, 150.0]}]
  },
  "youdo-0": {
   "goal": "We decide: the name of the angle.",
@@ -197,7 +203,8 @@
    "It is acute."
   ],
   "answer": "The angle is acute.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card.",
+  "keep": [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"]]}, {"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]]}, [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]], "h": 300}, {"k": "gk", "p": [["opt", [["acute", "now"], "obtuse"], {"per": 4}]]}]]
  },
  "youdo-4": {
   "goal": "We decide: the name of the angle between the hands at 4 o'clock.",
@@ -213,5 +220,293 @@
    "It is obtuse."
   ],
   "answer": "The angle is obtuse."
+ },
+ "youdo-5": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "An acute angle opens less than a right angle. True.",
+   "Longer lines do not change the opening. False.",
+   "An obtuse angle opens more than a right angle. True.",
+   "So circle True, False, True."
+  ],
+  "why": "The size of an angle is how far it opens, not how long the lines are.",
+  "say": [
+   "Acute is smaller.",
+   "Obtuse is greater.",
+   "Line length does not matter."
+  ],
+  "answer": "True. False, because the turn is the same. True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["t", "An acute angle is smaller than a right angle.", "k", 22], ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["t", "Longer lines make a greater angle.", "k", 22], ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["t", "An obtuse angle is greater than a right angle.", "k", 22], ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}]]}]
+ },
+ "ido-0": {
+  "goal": "We decide: is the angle acute or obtuse?",
+  "steps": [
+   "Put the checker on the dot and along one line.",
+   "The other line is inside the checker.",
+   "The angle is smaller than a right angle.",
+   "So it is an acute angle."
+  ],
+  "why": "An acute angle is smaller than a right angle. An obtuse angle is bigger.",
+  "say": [
+   "The line is inside the checker.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute.",
+  "pic": {
+   "fp": "176kp3a",
+   "make": [
+    ["Take a sheet of paper. Its corner is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["rect", ["", "", "", ""], {"r": 1.3, "t": "paper"}], ["ang", 90, {"lab": "paper corner"}]]]}],
+    ["Make the angle with 2 straws. The straws meet at one end.", {"k": "gk", "p": [["ang", 45, {"lab": "2 straws"}]]}],
+    ["Put the paper corner on the straws. Are the straws inside the corner?", {"k": "gk", "p": [["ang", 45, {"lab": "2 straws and the corner", "r": 1}]]}]
+   ],
+   "see": [
+    ["Look at the angle. The 2 lines meet at the dot.", {"k": "own", "marks": [["ring", 12, 111, 24, 24]]}],
+    ["Put the corner of the checker on the dot. Put one side along the bottom line.", {"k": "own", "marks": [["path", "M24,123 L128.0,123.0 L128.0,19.0 L24.0,19.0 Z", "g"]]}],
+    ["Look at the other line. Is it inside the checker or outside?", {"k": "own", "marks": [["path", "M24,123 L128.0,123.0 L128.0,19.0 L24.0,19.0 Z", "g"], ["ring", 106, 8, 34, 34]]}],
+    ["So circle acute (smaller than the corner) or obtuse (bigger than the corner).", [{"k": "own", "marks": [["path", "M24,123 L128.0,123.0 L128.0,19.0 L24.0,19.0 Z", "g"]], "h": 170}, {"k": "cards", "items": ["acute", "obtuse"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: which angle is greater, A or B.",
+  "steps": [
+   "The lines of A are longer. This does not change the angle.",
+   "Put the checker on A. Then put it on B.",
+   "Look at the turn from one line to the other in each angle.",
+   "So the turn is the same. Circle c."
+  ],
+  "why": "The angle is the size of the turn, not the length of the lines.",
+  "say": [
+   "Look at the turn.",
+   "Long lines do not matter.",
+   "The angles are the same."
+  ],
+  "answer": "c) They are the same. Longer lines do not make a bigger angle.",
+  "pic": {
+   "fp": "70vsoh",
+   "make": [
+    ["Take 2 long straws. Make angle A.", {"k": "gk", "p": [["ang", 60, {"lab": "A", "len": 150}]]}],
+    ["Take 2 short straws. Make angle B.", {"k": "gk", "p": [["row", ["ang", 60, {"lab": "A", "len": 150}], ["ang", 60, {"lab": "B", "len": 70}]]]}],
+    ["Put the corner of B on the corner of A. Do the short straws lie on the long straws?", {"k": "own", "crop": [-7, 0, 300, 246], "marks": [["line", 24, 205.9, 104, 205.9, "r"], ["line", 24, 205.9, 64, 136.6, "r"], ["dot", 24, 205.9, "r"]]}]
+   ],
+   "see": [
+    ["Look at the 2 angles. A has long lines. B has short lines.", {"k": "own"}],
+    ["The angle is the turn from one line to the other. Look at the curves near the dots.", {"k": "own", "marks": [["ring", 10, 162, 62, 56], ["ring", 328, 106, 62, 56]]}],
+    ["Put the checker on A. Then put it on B. Look at the space between the line and the checker.", {"k": "own", "marks": [["path", "M24,205.9 L99.0,205.9 L99.0,130.9 L24.0,130.9 Z", "g"], ["path", "M342,149.6 L417.0,149.6 L417.0,74.6 L342.0,74.6 Z", "g"]]}],
+    ["So is one turn bigger? Circle a, b or c.", [{"k": "own", "marks": [["path", "M24,205.9 L99.0,205.9 L99.0,130.9 L24.0,130.9 Z", "g"], ["path", "M342,149.6 L417.0,149.6 L417.0,74.6 L342.0,74.6 Z", "g"]], "h": 170}, {"k": "cards", "items": ["a) A", "b) B", "c) They are the same"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: all the acute angles.",
+  "steps": [
+   "Acute means smaller than a right angle.",
+   "A is inside the checker. B is wider than the checker.",
+   "C is inside the checker. D is wider than the checker.",
+   "So circle A and C."
+  ],
+  "why": "An acute angle is smaller than a right angle, also when it is turned.",
+  "say": [
+   "Acute is smaller than the checker.",
+   "B and D are too wide.",
+   "A and C are acute."
+  ],
+  "answer": "A and C are acute angles.",
+  "pic": {
+   "fp": "udnknd",
+   "make": [
+    ["Take a paper corner. It is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["rect", ["", "", "", ""], {"r": 1.3, "t": "paper"}], ["ang", 90, {"lab": "paper corner"}]]]}],
+    ["Make angle A with 2 straws. Put the paper corner on it. Are the straws inside?", {"k": "gk", "p": [["ang", 30, {"lab": "A", "r": 1}]]}],
+    ["Open the straws to make angle B. Put the paper corner on it. What is different?", {"k": "gk", "p": [["row", ["ang", 30, {"lab": "A", "r": 1}], ["ang", 120, {"lab": "B", "r": 1}]]]}],
+    ["Make C and D. Check each one with the paper corner.", {"k": "gk", "p": [["row", ["ang", 75, {"lab": "C", "r": 1}], ["ang", 100, {"lab": "D", "r": 1}]]]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. An acute angle is smaller than a right angle.", {"k": "own"}],
+    ["Put the checker on A. Is the other line inside the checker?", {"k": "own", "marks": [["path", "M24,102.6 L132.0,102.6 L132.0,-5.4 L24.0,-5.4 Z", "g"]], "crop": [-8, -34, 830, 232]}],
+    ["Put the checker on B. Is the other line inside or outside?", {"k": "own", "marks": [["path", "M24,102.6 L132.0,102.6 L132.0,-5.4 L24.0,-5.4 Z", "g"], ["path", "M259.5,121.7 L367.5,121.7 L367.5,13.7 L259.5,13.7 Z", "g"]], "crop": [-8, -34, 830, 232]}],
+    ["C and D are turned. Turn the checker too. Is the other line inside or outside?", {"k": "own", "marks": [["path", "M24,102.6 L132.0,102.6 L132.0,-5.4 L24.0,-5.4 Z", "g"], ["path", "M259.5,121.7 L367.5,121.7 L367.5,13.7 L259.5,13.7 Z", "g"], ["path", "M451.7,128.6 L553.2,91.7 L516.2,-9.8 L414.8,27.1 Z", "g"], ["path", "M695.8,116.5 L789.3,62.5 L735.3,-31.0 L641.8,23.0 Z", "g"]], "crop": [-8, -34, 830, 232]}],
+    ["So circle each angle with both lines inside the checker.", {"k": "own", "marks": [["path", "M24,102.6 L132.0,102.6 L132.0,-5.4 L24.0,-5.4 Z", "g"], ["path", "M259.5,121.7 L367.5,121.7 L367.5,13.7 L259.5,13.7 Z", "g"], ["path", "M451.7,128.6 L553.2,91.7 L516.2,-9.8 L414.8,27.1 Z", "g"], ["path", "M695.8,116.5 L789.3,62.5 L735.3,-31.0 L641.8,23.0 Z", "g"]], "crop": [-8, -34, 830, 232]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the order of the angles from smallest to greatest.",
+  "steps": [
+   "A is wider than the checker. It is obtuse.",
+   "B is inside the checker. It is acute.",
+   "C is the same as the checker. It is a right angle.",
+   "So the order is B, C, A."
+  ],
+  "why": "Acute is smaller than a right angle. Obtuse is bigger than a right angle.",
+  "say": [
+   "Acute first.",
+   "Then the right angle.",
+   "Obtuse is the greatest."
+  ],
+  "answer": "The order is B, C, A.",
+  "pic": {
+   "fp": "1uwof4k",
+   "make": [
+    ["Make angles A, B and C with straws.", {"k": "gk", "p": [["row", ["ang", 110, {"lab": "A"}], ["ang", 40, {"lab": "B"}], ["ang", 90, {"lab": "C"}]]]}],
+    ["Put a paper corner on each angle.", {"k": "gk", "p": [["row", ["ang", 110, {"lab": "A", "r": 1}], ["ang", 40, {"lab": "B", "r": 1}], ["ang", 90, {"lab": "C", "r": 1}]]]}],
+    ["Put the angles in a line. Start with the smallest opening.", [{"k": "gk", "p": [["row", ["ang", 110, {"lab": "A", "r": 1}], ["ang", 40, {"lab": "B", "r": 1}], ["ang", 90, {"lab": "C", "r": 1}]]]}, {"k": "cards", "items": ["?", "?", "?"]}]]
+   ],
+   "see": [
+    ["Look at the 3 angles: A, B and C.", {"k": "own"}],
+    ["Put the checker on A. Is A smaller, the same, or bigger?", {"k": "own", "marks": [["path", "M59.9,125.9 L167.9,125.9 L167.9,17.9 L59.9,17.9 Z", "g"]], "crop": [-8, -20, 572, 218]}],
+    ["Put the checker on B. Turn it to fit the line.", {"k": "own", "marks": [["path", "M59.9,125.9 L167.9,125.9 L167.9,17.9 L59.9,17.9 Z", "g"], ["path", "M242.9,116.7 L349.3,97.9 L330.5,-8.4 L224.1,10.3 Z", "g"]], "crop": [-8, -20, 572, 218]}],
+    ["Put the checker on C. Is C the same as the checker?", {"k": "own", "marks": [["path", "M59.9,125.9 L167.9,125.9 L167.9,17.9 L59.9,17.9 Z", "g"], ["path", "M242.9,116.7 L349.3,97.9 L330.5,-8.4 L224.1,10.3 Z", "g"], ["path", "M424.3,129 L532.3,129.0 L532.3,21.0 L424.3,21.0 Z", "g"]], "crop": [-8, -20, 572, 218]}],
+    ["So write the letters: acute first, then right, then obtuse.", [{"k": "own", "marks": [["path", "M59.9,125.9 L167.9,125.9 L167.9,17.9 L59.9,17.9 Z", "g"], ["path", "M242.9,116.7 L349.3,97.9 L330.5,-8.4 L224.1,10.3 Z", "g"], ["path", "M424.3,129 L532.3,129.0 L532.3,21.0 L424.3,21.0 Z", "g"]], "crop": [-8, -20, 572, 218], "h": 165}, {"k": "cards", "items": [["?", "acute"], ["?", "right"], ["?", "obtuse"]]}]]
+   ]
+  },
+  "fill": ["B", "C", "A"]
+ },
+ "youdo-3": {
+  "goal": "We decide: <, > or = between angle A and angle B.",
+  "steps": [
+   "A is inside the checker. It is acute.",
+   "B is wider than the checker. It is obtuse.",
+   "Acute is smaller than a right angle. Obtuse is bigger.",
+   "So A < B."
+  ],
+  "why": "An acute angle is always smaller than an obtuse angle.",
+  "say": [
+   "A is acute.",
+   "B is obtuse.",
+   "A is smaller than B."
+  ],
+  "answer": "A < B: the acute angle is smaller than the obtuse angle.",
+  "pic": {
+   "fp": "2058tu",
+   "make": [
+    ["Make angle A with 2 straws.", {"k": "gk", "p": [["ang", 50, {"lab": "A"}]]}],
+    ["Make angle B with 2 straws.", {"k": "gk", "p": [["row", ["ang", 50, {"lab": "A"}], ["ang", 120, {"lab": "B"}]]]}],
+    ["Put a paper corner on each angle. Which angle opens more?", {"k": "gk", "p": [["row", ["ang", 50, {"lab": "A", "r": 1}], ["ang", 120, {"lab": "B", "r": 1}]]]}]
+   ],
+   "see": [
+    ["Look at angle A and angle B.", {"k": "own"}],
+    ["Put the checker on A. Is the other line inside?", {"k": "own", "marks": [["path", "M24,105.6 L132.0,105.6 L132.0,-2.4 L24.0,-2.4 Z", "g"]], "crop": [-10, -14, 398, 194]}],
+    ["Put the checker on B. Is the other line inside or outside?", {"k": "own", "marks": [["path", "M24,105.6 L132.0,105.6 L132.0,-2.4 L24.0,-2.4 Z", "g"], ["path", "M252,110.6 L360.0,110.6 L360.0,2.6 L252.0,2.6 Z", "g"]], "crop": [-10, -14, 398, 194]}],
+    ["So compare the 2 angles. Write <, > or =.", [{"k": "own", "marks": [["path", "M24,105.6 L132.0,105.6 L132.0,-2.4 L24.0,-2.4 Z", "g"], ["path", "M252,110.6 L360.0,110.6 L360.0,2.6 L252.0,2.6 Z", "g"]], "crop": [-10, -14, 398, 194], "h": 170}, {"k": "gk", "p": [["cmp", "A", "B"]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: one acute angle and one obtuse angle.",
+  "steps": [
+   "Draw a dot and one line for each angle.",
+   "Acute: draw the second line inside the checker.",
+   "Obtuse: draw the second line outside the checker.",
+   "So check both: acute is smaller than the corner, obtuse is wider."
+  ],
+  "why": "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line.",
+  "say": [
+   "Two lines meet at a dot.",
+   "Acute is close together.",
+   "Obtuse is wide open."
+  ],
+  "answer": "Any angle smaller than a right angle is acute. Any angle bigger than a right angle and less than a half turn is obtuse.",
+  "pic": {
+   "fp": "w2qcm3",
+   "make": [
+    ["Take 2 straws and a paper corner. The corner is a right angle.", {"k": "gk", "p": [["row", ["ang", 90, {"lab": "paper corner"}]]]}],
+    ["Put the straws inside the corner. Close them more. This angle is acute.", {"k": "gk", "p": [["ang", 40, {"lab": "acute", "r": 1}]]}],
+    ["Open the straws past the corner. This angle is obtuse.", {"k": "gk", "p": [["row", ["ang", 40, {"lab": "acute", "r": 1}], ["ang", 130, {"lab": "obtuse", "r": 1}]]]}]
+   ],
+   "see": [
+    ["Look at the 2 spaces: acute on the left, obtuse on the right.", {"k": "own"}],
+    ["In each space draw a dot and one line. Put the checker on the dot.", {"k": "own", "marks": [["line", 60, 190, 180, 190], ["dot", 60, 190], ["line", 380, 190, 490, 190], ["dot", 380, 190], ["path", "M60,190 L160.0,190.0 L160.0,90.0 L60.0,90.0 Z", "g"], ["path", "M380,190 L480.0,190.0 L480.0,90.0 L380.0,90.0 Z", "g"]]}],
+    ["For acute, draw the second line inside the checker. Any place inside is fine.", {"k": "own", "marks": [["line", 60, 190, 180, 190], ["dot", 60, 190], ["line", 380, 190, 490, 190], ["dot", 380, 190], ["path", "M60,190 L160.0,190.0 L160.0,90.0 L60.0,90.0 Z", "g"], ["path", "M380,190 L480.0,190.0 L480.0,90.0 L380.0,90.0 Z", "g"], ["path", "M60,190 L150,110", "b"]]}],
+    ["So draw the obtuse angle: the second line goes outside the checker, on the ? side.", {"k": "own", "marks": [["line", 60, 190, 180, 190], ["dot", 60, 190], ["line", 380, 190, 490, 190], ["dot", 380, 190], ["path", "M60,190 L160.0,190.0 L160.0,90.0 L60.0,90.0 Z", "g"], ["path", "M380,190 L480.0,190.0 L480.0,90.0 L380.0,90.0 Z", "g"], ["path", "M60,190 L150,110", "b"], ["t", 320, 130, "?", "r", 34]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 60, 190, 180, 190], ["dot", 60, 190], ["line", 380, 190, 490, 190], ["dot", 380, 190], ["path", "M60,190 L160.0,190.0 L160.0,90.0 L60.0,90.0 Z", "g"], ["path", "M380,190 L480.0,190.0 L480.0,90.0 L380.0,90.0 Z", "g"]]},
+    {"k": "own", "marks": [["line", 60, 190, 180, 190], ["dot", 60, 190], ["line", 380, 190, 490, 190], ["dot", 380, 190], ["path", "M60,190 L160.0,190.0 L160.0,90.0 L60.0,90.0 Z", "g"], ["path", "M380,190 L480.0,190.0 L480.0,90.0 L380.0,90.0 Z", "g"], ["path", "M60,190 L150,110", "b"]]},
+    {"k": "own", "marks": [["line", 60, 190, 180, 190], ["dot", 60, 190], ["line", 380, 190, 490, 190], ["dot", 380, 190], ["path", "M60,190 L160.0,190.0 L160.0,90.0 L60.0,90.0 Z", "g"], ["path", "M380,190 L480.0,190.0 L480.0,90.0 L380.0,90.0 Z", "g"], ["path", "M60,190 L150,110", "b"], ["t", 320, 130, "?", "r", 34]]},
+    {"k": "own", "marks": [["line", 60, 190, 180, 190], ["dot", 60, 190], ["line", 380, 190, 490, 190], ["dot", 380, 190], ["path", "M60,190 L160.0,190.0 L160.0,90.0 L60.0,90.0 Z", "g"], ["path", "M380,190 L480.0,190.0 L480.0,90.0 L380.0,90.0 Z", "g"], ["path", "M60,190 L150,110", "b"], ["path", "M380,190 L322,104", "b"]]}
+   ]
+  },
+  "note": "Many answers are possible."
+ },
+ "youdo-2": {
+  "goal": "We find: all the obtuse angles.",
+  "steps": [
+   "Obtuse means bigger than a right angle.",
+   "A is wider than the checker. B is inside the checker.",
+   "C is wider than the checker. D is inside the checker.",
+   "So circle A and C."
+  ],
+  "why": "An obtuse angle is bigger than a right angle.",
+  "say": [
+   "Obtuse is wider than the checker.",
+   "B and D are inside.",
+   "A and C are obtuse."
+  ],
+  "answer": "A and C are obtuse angles.",
+  "pic": {
+   "fp": "1sf97ye",
+   "make": [
+    ["Take a paper corner. It is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["rect", ["", "", "", ""], {"r": 1.3, "t": "paper"}], ["ang", 90, {"lab": "paper corner"}]]]}],
+    ["Make angle A with 2 straws. Put the paper corner on it. Is a straw outside?", {"k": "gk", "p": [["ang", 100, {"lab": "A", "r": 1}]]}],
+    ["Close the straws to make B. Put the paper corner on it. What is different?", {"k": "gk", "p": [["row", ["ang", 100, {"lab": "A", "r": 1}], ["ang", 20, {"lab": "B", "r": 1}]]]}],
+    ["Make C and D. Check each one with the paper corner.", {"k": "gk", "p": [["row", ["ang", 145, {"lab": "C", "r": 1}], ["ang", 60, {"lab": "D", "r": 1}]]]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. An obtuse angle is bigger than a right angle.", {"k": "own"}],
+    ["Put the checker on A. Is the other line outside the checker?", {"k": "own", "marks": [["path", "M42.2,128.2 L150.2,128.2 L150.2,20.2 L42.2,20.2 Z", "g"]], "crop": [-12, -26, 814, 224]}],
+    ["Put the checker on B. Turn it to fit the line. Is the other line outside?", {"k": "own", "marks": [["path", "M42.2,128.2 L150.2,128.2 L150.2,20.2 L42.2,20.2 Z", "g"], ["path", "M225.2,102.7 L331.6,83.9 L312.8,-22.4 L206.4,-3.7 Z", "g"]], "crop": [-12, -26, 814, 224]}],
+    ["Put the checker on C and D. Look at the other line each time.", {"k": "own", "marks": [["path", "M42.2,128.2 L150.2,128.2 L150.2,20.2 L42.2,20.2 Z", "g"], ["path", "M225.2,102.7 L331.6,83.9 L312.8,-22.4 L206.4,-3.7 Z", "g"], ["path", "M492.6,106.6 L600.6,106.6 L600.6,-1.4 L492.6,-1.4 Z", "g"], ["path", "M675.6,129 L769.1,75.0 L715.1,-18.5 L621.6,35.5 Z", "g"]], "crop": [-12, -26, 814, 224]}],
+    ["So circle each angle that goes past the checker.", {"k": "own", "marks": [["path", "M42.2,128.2 L150.2,128.2 L150.2,20.2 L42.2,20.2 Z", "g"], ["path", "M225.2,102.7 L331.6,83.9 L312.8,-22.4 L206.4,-3.7 Z", "g"], ["path", "M492.6,106.6 L600.6,106.6 L600.6,-1.4 L492.6,-1.4 Z", "g"], ["path", "M675.6,129 L769.1,75.0 L715.1,-18.5 L621.6,35.5 Z", "g"]], "crop": [-12, -26, 814, 224]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the order of 4 angles from smallest to greatest.",
+  "steps": [
+   "B and D are inside the checker. They are acute. B opens less than D.",
+   "A is the same as the checker. It is a right angle.",
+   "C is wider than the checker. It is obtuse.",
+   "So the order is B, D, A, C."
+  ],
+  "why": "Acute is smaller than a right angle. Obtuse is bigger than a right angle.",
+  "say": [
+   "Find the acute angles first.",
+   "B opens less than D.",
+   "Then right, then obtuse."
+  ],
+  "answer": "The order is B, D, A, C.",
+  "pic": {
+   "fp": "1uwof4k",
+   "make": [
+    ["Make A and B with straws. Put a paper corner on each one.", {"k": "gk", "p": [["row", ["ang", 90, {"lab": "A", "r": 1}], ["ang", 30, {"lab": "B", "r": 1}]]]}],
+    ["Make C and D. Put the paper corner on each one.", {"k": "gk", "p": [["row", ["ang", 160, {"lab": "C", "r": 1}], ["ang", 60, {"lab": "D", "r": 1}]]]}],
+    ["B and D are both inside the corner. Put them side by side. Which opens less?", {"k": "gk", "p": [["row", ["ang", 30, {"lab": "B"}], ["ang", 60, {"lab": "D"}]]]}],
+    ["Put the 4 angles in a line. Start with the smallest opening.", [{"k": "gk", "p": [["row", ["ang", 90, {"lab": "A"}], ["ang", 30, {"lab": "B"}], ["ang", 160, {"lab": "C"}], ["ang", 60, {"lab": "D"}]]]}, {"k": "cards", "items": ["?", "?", "?", "?"]}]]
+   ],
+   "see": [
+    ["Look at the 4 angles: A, B, C and D.", {"k": "own"}],
+    ["Put the checker on each angle. Turn it to fit the line.", {"k": "own", "marks": [["path", "M24,129 L132.0,129.0 L132.0,21.0 L24.0,21.0 Z", "g"], ["path", "M207,110.3 L313.4,91.5 L294.6,-14.8 L188.2,3.9 Z", "g"], ["path", "M487.1,94.4 L595.1,94.4 L595.1,-13.6 L487.1,-13.6 Z", "g"], ["path", "M670.1,128.2 L771.6,91.3 L734.6,-10.2 L633.2,26.7 Z", "g"]], "crop": [-12, -20, 816, 218]}],
+    ["B and D are both inside the checker. Look at the space inside each angle.", {"k": "own", "marks": [["ring", 190, 28, 136, 98], ["ring", 652, 8, 136, 134]]}],
+    ["One angle is the same as the checker. One angle is wider. Find them.", {"k": "own", "marks": [["path", "M24,129 L132.0,129.0 L132.0,21.0 L24.0,21.0 Z", "g"], ["path", "M487.1,94.4 L595.1,94.4 L595.1,-13.6 L487.1,-13.6 Z", "g"]], "crop": [-12, -20, 816, 218]}],
+    ["So write the letters: 2 acute angles, then right, then obtuse.", [{"k": "own", "marks": [["path", "M24,129 L132.0,129.0 L132.0,21.0 L24.0,21.0 Z", "g"], ["path", "M207,110.3 L313.4,91.5 L294.6,-14.8 L188.2,3.9 Z", "g"], ["path", "M487.1,94.4 L595.1,94.4 L595.1,-13.6 L487.1,-13.6 Z", "g"], ["path", "M670.1,128.2 L771.6,91.3 L734.6,-10.2 L633.2,26.7 Z", "g"]], "crop": [-12, -20, 816, 218], "h": 160}, {"k": "cards", "items": [["?", "acute"], ["?", "acute"], ["?", "right"], ["?", "obtuse"]]}]]
+   ]
+  },
+  "fill": ["B", "D", "A", "C"]
+ },
+ "youdo-8": {
+  "goal": "We decide: the name of the angle between the hands at 11 o'clock.",
+  "steps": [
+   "Put a paper corner at the middle of the clock, one side on the minute hand.",
+   "The hour hand is inside the paper corner. The angle is smaller.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "The angle between the hands is smaller than a square corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
  }
 }

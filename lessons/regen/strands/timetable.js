@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, TIMETABLES AND TIME LINES (L4 round 3, G3 and G4; all times are
+/* Elementary Math: Regenerate engine, Measurement strand, TIMETABLES AND TIME LINES (L4 round 3, G3 and G4; all times are
  * 24-hour as in the lessons, except the G3 "1:40 p.m." time line, which keeps its p.m.).
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
@@ -72,12 +72,12 @@
   }
   // a duration: 49 · 49 minutes · 49 min; 1 h 15 min · 1 hour 15 minutes · 75 minutes · 75 min
   function durText(d, fw) {
-    if (d < 60) return d + ' minutes';
+    if (d < 60) return d + ' minute' + (d === 1 ? '' : 's');
     var H = Math.floor(d / 60), M = d % 60;
     return fw === 'hour' ? H + ' hour' + (H > 1 ? 's' : '') + ' ' + M + ' minute' + (M === 1 ? '' : 's') : H + ' h ' + M + ' min';
   }
   function durForms(d, fw) {
-    if (d < 60) return [String(d), d + ' minutes', d + ' min'];
+    if (d < 60) return [d + ' minutes', d + ' min', String(d)];   // the key shows the unit, as the longer times do
     var H = Math.floor(d / 60), M = d % 60, a = H + ' h ' + M + ' min', b = H + ' hour' + (H > 1 ? 's' : '') + ' ' + M + ' minute' + (M === 1 ? '' : 's');
     return (fw === 'hour' ? [b, a] : [a, b]).concat([d + ' minutes', d + ' min']);
   }
@@ -245,6 +245,10 @@
     wrong.forEach(function (w) { if (w && !seen[w[0]] && items.length < 3) { seen[w[0]] = 1; items.push(w); } });
     if (items.length < 3) return null;
     var sorted = items.slice().sort(function (a, b) { return a[2] - b[2]; });
+    // the numbers in order put the answer in the middle nearly every time (one mistake too short, one too long): turn the
+    // three round by their own values, so the answer is A, B or C (22 Dec audit)
+    var turn = (right[2] * 7 + sorted[0][2] + sorted[2][2] * 3) % 3;
+    sorted = sorted.slice(turn).concat(sorted.slice(0, turn));
     return { items: sorted.map(function (x) { return x[0]; }), right: sorted.indexOf(right), why: sorted.map(function (x) { return x === right ? '' : x[1]; }) };
   }
   function mistakeOf(ch) { return ch.items.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + ch.why[i]; }).filter(Boolean).join('; ') + '.'; }
@@ -361,7 +365,7 @@
       } else if (q === 'latest') {
         prompt = who[0] + ' must be at ' + at(S[v.b]) + ' by ' + hm(v.t) + '. ' + who[1] + ' waits at ' + at(S[v.a]) + '. Find the latest ' + N.word + ' ' + who[1].toLowerCase() + ' can take.';
         frame = 'The ' + N.word + ' at []:[]';
-        steps = [{ text: 'Find the ' + S[v.b] + ' row.', change: S[v.b], say: 'Which ' + N.word + 's get there by ' + hm(v.t) + '?' },
+        steps = [{ text: 'Find the ' + S[v.b] + ' row.', change: S[v.b], say: 'Which ' + N.word + (N.word === 'bus' ? 'es' : 's') + ' get there by ' + hm(v.t) + '?' },
           { text: 'Find the last time before ' + hm(v.t) + '.', change: hm(cols[v.c][v.b]), say: hm(cols[v.c + 1][v.b]) + ' is too late.' },
           { text: 'Go up that column to ' + S[v.a] + '.', change: ans, say: 'The ' + N.word + ' at ' + ans + '.' }];
         core.mistake = hm(cols[v.c + 1][v.a]) + ' = this ' + N.word + ' gets to ' + at(S[v.b]) + ' after ' + hm(v.t) + '; ' + hm(cols[v.c][v.b]) + ' = the time it arrives, not the time it leaves.';
@@ -396,7 +400,7 @@
       core.frame = frame; core.ans = [two0(Math.floor(v.ans / 60)), two0(v.ans % 60)]; core.join = ':'; core.leak = 'joined';
       if (!core.mistake) {
         var oc = [v.c + 1, v.c - 1].filter(function (x) { return x >= 0 && x < cols.length && anyCell(cols, x, v.b); })[0];
-        core.mistake = oc != null ? hm(cols[oc][v.b]) + ' = read across the row: ' + (N.look === 'yb63' ? colName(N, cols, oc) : 'the ' + hm(cols[oc][0]) + ' ' + N.word) + '.' : 'read the wrong row.';
+        core.mistake = oc != null ? hm(cols[oc][v.b]) + ' = read across the row: ' + (N.look === 'yb63' ? colName(N, cols, oc) : 'the ' + hm(cols[oc][0]) + ' ' + N.word) + '.' : hm(cols[v.c][v.b - 1 >= 0 && cols[v.c][v.b - 1] != null ? v.b - 1 : v.b + 1]) + ' = read the wrong row.';
       }
       core.steps = steps;
       return core;

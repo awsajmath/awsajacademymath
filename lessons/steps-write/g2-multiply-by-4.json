@@ -14,7 +14,8 @@
    "36, 46, 56.",
    "36 + 20 = 56."
   ],
-  "answer": "36 + 20 = 56."
+  "answer": "36 + 20 = 56.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20"}]]}, {"k": "gk", "p": [["b10", 0, 3, 6, {"lab": "36"}]]}, {"k": "gk", "p": [["b10", 0, 3, 6, {"a": [0, 2, 0]}], ["eq", "5 tens and {r:6} ones", 30]]}, {"k": "gk", "p": [["nl", 30, 60, 10, {"j": [[36, 46, "+10"], [46, 56, "+10"]], "m": {"36": "r", "56": "b"}, "l": [30, 50]}], ["eq", "36 + 20 = {b:56}", 38]]}]
  },
  "warm-1": {
   "goal": "We find: the number for 6 hundreds, 1 ten, 2 ones.",
@@ -50,7 +51,7 @@
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a dot on one side.",
-   "Count round the shape: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "Count around the shape: 1, 2, 3, 4, 5, 6, 7, 8.",
    "Stop when you get back to the dot.",
    "So the shape has 8 sides."
   ],
@@ -78,51 +79,76 @@
   "answer": "The numbers are 8, 12, 16."
  },
  "pre-1": {
-  "goal": "We find: double 6 = ?",
+  "goal": "We find: double 6.",
   "steps": [
-   "Double means 2 groups of the same number.",
    "Double 6 is 6 + 6.",
-   "Count on 6 from 6: 7, 8, 9, 10, 11, 12.",
-   "So double 6 = 12."
+   "Count 6 dots. Then count on 6 more.",
+   "So double 6 is 12."
   ],
   "why": "2 groups of 6 make 12.",
   "say": [
-   "Double is 2 groups.",
-   "6 + 6 = 12.",
+   "Double 6 is 6 + 6.",
+   "6 and 6 more.",
    "Double 6 is 12."
   ],
-  "answer": "Double 6 is 12."
+  "answer": "Double 6 is 12.",
+  "keep": [{"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["eq", "{r:6} + {b:6}", 44]]}, 0, {"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["eq", "{r:6} + {b:6} = [12]", 44]]}]
  },
  "pre-2": {
   "goal": "We find: how many groups of 4?",
   "steps": [
-   "Each group has 4.",
-   "Count the groups, not the counters: 1, 2, 3.",
-   "So there are 3 groups of 4."
+   "Each group has 4 counters.",
+   "Count the groups, not the counters.",
+   "So count 1, 2, 3. There are 3 groups of 4."
   ],
-  "why": "We count groups, not counters. There are 3 groups of 4.",
+  "why": "One ring is one group. The number of groups is not the number of counters.",
   "say": [
    "Count the groups.",
    "Not the counters.",
    "There are 3 groups of 4."
   ],
-  "answer": "There are 3 groups of 4."
+  "answer": "There are 3 groups of 4.",
+  "pic": {
+   "fp": "1fta5h7",
+   "see": [
+    ["Look at the first ring. It has 4 counters. This is 1 group of 4.", {"k": "own", "marks": [["ring", 2, 2, 52.8, 52.8]], "crop": [-6, -6, 195, 69]}],
+    ["Count the groups, not the counters. Touch each ring one time.", {"k": "own", "marks": [["t", 28.4, 66.2, "?", "r", 34], ["t", 91.2, 66.2, "?", "r", 34], ["t", 154, 66.2, "?", "r", 34]], "crop": [0, 0, 182.4, 76.2], "h": 198}],
+    ["So say 1 for the first ring. Keep counting. Write how many groups.", {"k": "own", "marks": [["t", 28.4, 66.2, "1", "n", 34], ["t", 91.2, 66.2, "?", "r", 34], ["t", 154, 66.2, "?", "r", 34]], "crop": [0, 0, 182.4, 76.2], "h": 198}]
+   ]
+  },
+  "fill": ["2", "3"]
  },
  "ido-0": {
   "goal": "We find: how many counters?",
   "steps": [
    "There are 8 groups of 4.",
    "8 groups of 4 is 8 × 4.",
-   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
-   "So there are 32 counters. 8 × 4 = 32."
+   "Count in 4s, one time for each box.",
+   "So 8 × 4 = 32. There are 32 counters."
   ],
-  "why": "8 jumps of 4 land on 32.",
+  "why": "8 × 4 is a short way to write 4 added 8 times.",
   "say": [
    "8 groups of 4.",
    "Count in 4s.",
    "8 × 4 = 32."
   ],
-  "answer": "There are 32 counters."
+  "answer": "8 × 4 = 32. There are 32 counters.",
+  "pic": {
+   "fp": "1qnklo7",
+   "make": [
+    ["Take plates and counters. Put 4 counters on 1 plate. This is 1 group of 4.", {"k": "grp", "n": 1, "each": 4}],
+    ["Make 1 plate for each box on the card.", [{"k": "own", "h": 110}, {"k": "grp", "n": 8, "each": 4}]],
+    ["Count in 4s. Touch 1 plate each time. Start: 4, ...", {"k": "grp", "n": 8, "each": 4, "names": [4, "?", "?", "?", "?", "?", "?", "?"]}],
+    ["Say 4, 8, 12. Then keep counting to the last plate.", {"k": "grp", "n": 8, "each": 4, "names": [4, 8, 12, "?", "?", "?", "?", "?"]}]
+   ],
+   "see": [
+    ["Look at the boxes. Count the boxes. Count the counters in 1 box.", {"k": "own", "marks": [["t", 28.4, 76.1, "?", "r", 34], ["t", 91.19999999999999, 76.1, "?", "r", 34], ["t", 154.0, 76.1, "?", "r", 34], ["t", 216.79999999999998, 76.1, "?", "r", 34], ["t", 279.59999999999997, 76.1, "?", "r", 34], ["t", 342.4, 76.1, "?", "r", 34], ["t", 405.19999999999993, 76.1, "?", "r", 34], ["t", 467.99999999999994, 76.1, "?", "r", 34]], "crop": [0, 0, 496.4, 96.8], "h": 122}],
+    ["There are 8 boxes. Each box has 4. This is 8 groups of 4.", {"k": "own", "marks": [["t", 28.4, 76.1, "1", "n", 34], ["t", 91.19999999999999, 76.1, "2", "n", 34], ["t", 154.0, 76.1, "3", "n", 34], ["t", 216.79999999999998, 76.1, "4", "n", 34], ["t", 279.59999999999997, 76.1, "5", "n", 34], ["t", 342.4, 76.1, "6", "n", 34], ["t", 405.19999999999993, 76.1, "7", "n", 34], ["t", 467.99999999999994, 76.1, "8", "n", 34]], "crop": [0, 0, 496.4, 96.8], "h": 122}],
+    ["8 groups of 4 is 8 × 4. Jump 4 for each box. Where does each jump land?", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 36, "step": 4, "lab": [0], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"], [20, 24, "+4"], [24, 28, "+4"], [28, 32, "+4"]], "ask": [4, 8, 12, 16, 20, 24, 28, 32]}]],
+    ["4, 8, 12, 16, 20, 24, 28. There is 1 more jump.", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 36, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"], [20, 24, "+4"], [24, 28, "+4"], [28, 32, "+4"]], "ask": [32]}]],
+    ["So add the last 4. Write how many counters.", [{"k": "own", "h": 110}, {"k": "eq", "rows": ["28 + 4 = ?", "8 × 4 = ?"]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: double, then double again: 7 × 4.",
@@ -161,35 +187,68 @@
  "wedo-1": {
   "goal": "We find: two multiplication sentences for the array.",
   "steps": [
-   "The array has 4 rows of 10.",
-   "Count in 10s, 4 times: 10, 20, 30, 40.",
-   "By rows: 4 × 10 = 40.",
-   "By columns: 10 columns of 4. 10 × 4 = 40.",
+   "The array has 4 rows. Each row has 10. This is 4 × 10.",
+   "It has 10 columns. Each column has 4. This is 10 × 4.",
+   "Count in 10s, one time for each row.",
    "So 4 × 10 = 40 and 10 × 4 = 40."
   ],
-  "why": "Rows and columns are the same 40 counters.",
+  "why": "Rows and columns are the same counters. The total is the same.",
   "say": [
    "4 rows of 10.",
-   "4 × 10 = 40.",
-   "10 × 4 = 40."
+   "10 columns of 4.",
+   "4 × 10 = 10 × 4."
   ],
-  "answer": "4 × 10 = 40 and 10 × 4 = 40."
+  "answer": "4 × 10 = 40 and 10 × 4 = 40.",
+  "pic": {
+   "fp": "19d2wm8",
+   "make": [
+    ["Take counters. Put 10 in a row.", {"k": "arr", "r": 1, "c": 10}],
+    ["Make the same rows as the card.", [{"k": "own", "h": 140}, {"k": "arr", "r": 4, "c": 10}]],
+    ["Turn your mat to the side. The rows are now columns. Did you add any counters?", {"k": "arr", "r": 10, "c": 4}]
+   ],
+   "see": [
+    ["Look at the array. Count the rows. Count the counters in 1 row.", {"k": "own", "marks": [["path", "M4.0,4.0 H242.0 V26.0 H4.0 Z", "r"], ["t", -17, 15, "?", "r", 30], ["t", -17, 39, "?", "r", 30], ["t", -17, 63, "?", "r", 30], ["t", -17, 87, "?", "r", 30]], "crop": [-32, -32, 326, 138]}],
+    ["There are 4 rows. Each row has 10. Write 4 × 10.", [{"k": "own", "marks": [["path", "M4.0,4.0 H242.0 V26.0 H4.0 Z", "r"], ["t", -17, 15, "1", "r", 24], ["t", -17, 39, "2", "r", 24], ["t", -17, 63, "3", "r", 24], ["t", -17, 87, "4", "r", 24]], "crop": [-32, -32, 326, 138], "h": 230}, {"k": "eq", "rows": ["4 × 10 = ?"]}]],
+    ["Now look down. Count the columns. Count the counters in 1 column.", {"k": "own", "marks": [["path", "M4.0,4.0 H26.0 V98.0 H4.0 Z", "g"], ["t", 15, -17, "?", "r", 30], ["t", 39, -17, "?", "r", 30], ["t", 63, -17, "?", "r", 30], ["t", 87, -17, "?", "r", 30], ["t", 111, -17, "?", "r", 30], ["t", 135, -17, "?", "r", 30], ["t", 159, -17, "?", "r", 30], ["t", 183, -17, "?", "r", 30], ["t", 207, -17, "?", "r", 30], ["t", 231, -17, "?", "r", 30]], "crop": [-32, -32, 326, 138]}],
+    ["There are 10 columns. Each column has 4. Write 10 × 4.", [{"k": "own", "marks": [["path", "M4.0,4.0 H26.0 V98.0 H4.0 Z", "g"], ["t", 15, -17, "1", "g", 24], ["t", 39, -17, "2", "g", 24], ["t", 63, -17, "3", "g", 24], ["t", 87, -17, "4", "g", 24], ["t", 111, -17, "5", "g", 24], ["t", 135, -17, "6", "g", 24], ["t", 159, -17, "7", "g", 24], ["t", 183, -17, "8", "g", 24], ["t", 207, -17, "9", "g", 24], ["t", 231, -17, "10", "g", 24]], "crop": [-32, -32, 326, 138], "h": 230}, {"k": "eq", "rows": ["10 × 4 = ?"]}]],
+    ["Count all the counters. Count the rows in 10s: 10, ...", {"k": "own", "marks": [["path", "M4.0,4.0 H242.0 V26.0 H4.0 Z", "r"], ["t", 266, 15, "10", "b", 30], ["t", 266, 39, "?", "r", 30], ["t", 266, 63, "?", "r", 30], ["t", 266, 87, "?", "r", 30]], "crop": [-32, -32, 326, 138]}],
+    ["10, 20, 30. There is 1 more row.", {"k": "own", "marks": [["path", "M4.0,4.0 H242.0 V26.0 H4.0 Z", "r"], ["t", 266, 15, "10", "b", 30], ["t", 266, 39, "20", "b", 30], ["t", 266, 63, "30", "b", 30], ["t", 266, 87, "?", "r", 30]], "crop": [-32, -32, 326, 138]}],
+    ["So add the last row. Write the same total in both sentences.", [{"k": "own", "marks": [["t", 266, 15, "10", "b", 24], ["t", 266, 39, "20", "b", 24], ["t", 266, 63, "30", "b", 24], ["t", 266, 87, "?", "r", 24]], "crop": [-32, -32, 326, 138], "h": 230}, {"k": "eq", "rows": ["4 × 10 = ?", "10 × 4 = ?"]}]]
+   ]
+  },
+  "fill": ["40", "40", "40"]
  },
  "youdo-0": {
   "goal": "We find: how many boxes, how many in each box, and how many in total.",
   "steps": [
-   "Count the boxes: 5.",
-   "Count in one box: 4.",
-   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
-   "So there are 5 boxes, 4 in each box, 20 in total."
+   "Count the boxes. There are 5.",
+   "Count in one box. There are 4.",
+   "Count in 4s, one time for each box.",
+   "So 5 × 4 = 20. There are 5 boxes, 4 in each box, and 20 in total."
   ],
-  "why": "5 jumps of 4 land on 20. 5 × 4 = 20.",
+  "why": "5 boxes of 4 is 5 equal groups of 4.",
   "say": [
    "5 boxes, 4 in each.",
    "4, 8, 12, 16, 20.",
    "20 in total."
   ],
-  "answer": "There are 5 boxes, 4 in each box, and 20 in total."
+  "answer": "There are 5 boxes, 4 in each box, and 20 in total.",
+  "pic": {
+   "fp": "1skjg1g",
+   "make": [
+    ["Take plates and counters. Put 4 counters on 1 plate. This is 1 group of 4.", {"k": "grp", "n": 1, "each": 4}],
+    ["Make 1 plate for each box on the card.", [{"k": "own", "h": 110}, {"k": "grp", "n": 5, "each": 4}]],
+    ["Count in 4s. Touch 1 plate each time. Start: 4, ...", {"k": "grp", "n": 5, "each": 4, "names": [4, "?", "?", "?", "?"]}],
+    ["Say 4, 8, 12. Then keep counting to the last plate.", {"k": "grp", "n": 5, "each": 4, "names": [4, 8, 12, "?", "?"]}]
+   ],
+   "see": [
+    ["Look at the boxes. Count the boxes. Count the counters in 1 box.", {"k": "own", "marks": [["t", 33, 79.6, "?", "r", 34], ["t", 105, 79.6, "?", "r", 34], ["t", 177, 79.6, "?", "r", 34], ["t", 249, 79.6, "?", "r", 34], ["t", 321, 79.6, "?", "r", 34]], "crop": [0, 0, 354, 94.4], "h": 166}],
+    ["There are 5 boxes. Each box has 4. This is 5 groups of 4.", {"k": "own", "marks": [["t", 33, 79.6, "1", "n", 34], ["t", 105, 79.6, "2", "n", 34], ["t", 177, 79.6, "3", "n", 34], ["t", 249, 79.6, "4", "n", 34], ["t", 321, 79.6, "5", "n", 34]], "crop": [0, 0, 354, 94.4], "h": 166}],
+    ["5 groups of 4 is 5 × 4. Jump 4 for each box. Where does each jump land?", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 24, "step": 4, "lab": [0], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]], "ask": [4, 8, 12, 16, 20]}]],
+    ["4, 8, 12, 16. There is 1 more jump.", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 24, "step": 4, "lab": [0, 4, 8, 12, 16], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]], "ask": [20]}]],
+    ["So write how many boxes, how many in each box, and the total.", [{"k": "own", "h": 110}, {"k": "eq", "rows": ["16 + 4 = ?", "5 × 4 = ?"]}]]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: 4 towers of 3 cubes. How many cubes?",
@@ -211,18 +270,35 @@
  "youdo-2": {
   "goal": "We find: the missing number: 7 × 4 = ?",
   "steps": [
-   "Count the parts: 7.",
+   "Count the parts. There are 7.",
    "Each part is 4.",
-   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "Count in 4s, one time for each part.",
    "So 7 × 4 = 28."
   ],
-  "why": "7 jumps of 4 land on 28.",
+  "why": "All 7 parts together make the whole bar.",
   "say": [
    "7 groups of 4.",
    "Count in 4s.",
    "7 × 4 = 28."
   ],
-  "answer": "7 × 4 = 28."
+  "answer": "7 × 4 = 28.",
+  "pic": {
+   "fp": "1ga4pp6",
+   "make": [
+    ["Take cubes. Join 4 cubes. This is 1 part of the bar.", {"k": "arr", "r": 1, "c": 4, "as": "cube"}],
+    ["Make 1 stick for each part of the bar. Put the sticks in a line.", [{"k": "own", "h": 130}, {"k": "arr", "r": 1, "c": 28, "as": "cube", "cuts": [4, 8, 12, 16, 20, 24]}]],
+    ["Count in 4s. Touch 1 stick each time. Start: 4, ...", [{"k": "arr", "r": 1, "c": 28, "as": "cube", "cuts": [4, 8, 12, 16, 20, 24]}, {"k": "gk", "p": [["trk", ["4", "?", "?", "?", "?", "?", "?"]]]}]],
+    ["Say 4, 8, 12. Then keep counting to the last stick.", [{"k": "arr", "r": 1, "c": 28, "as": "cube", "cuts": [4, 8, 12, 16, 20, 24]}, {"k": "gk", "p": [["trk", ["4", "8", "12", "?", "?", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Look at the bar. Each part is 4. Count the parts.", {"k": "own", "marks": [["t", 169, 18, "?", "r", 26], ["t", 27.6, 106, "?", "r", 28], ["t", 74.7, 106, "?", "r", 28], ["t", 121.80000000000001, 106, "?", "r", 28], ["t", 168.9, 106, "?", "r", 28], ["t", 216.0, 106, "?", "r", 28], ["t", 263.1, 106, "?", "r", 28], ["t", 310.20000000000005, 106, "?", "r", 28]], "crop": [0, 0, 338, 122]}],
+    ["There are 7 parts of 4. Write 7 × 4.", [{"k": "own", "marks": [["t", 169, 18, "?", "r", 26], ["t", 27.6, 106, "1", "b", 28], ["t", 74.7, 106, "2", "b", 28], ["t", 121.80000000000001, 106, "3", "b", 28], ["t", 168.9, 106, "4", "b", 28], ["t", 216.0, 106, "5", "b", 28], ["t", 263.1, 106, "6", "b", 28], ["t", 310.20000000000005, 106, "7", "b", 28]], "crop": [0, 0, 338, 122], "h": 180}, {"k": "eq", "rows": ["7 × 4 = ?"]}]],
+    ["Now count in 4s along the bar: 4, ...", {"k": "own", "marks": [["t", 169, 18, "?", "r", 26], ["t", 27.6, 106, "4", "b", 28], ["t", 74.7, 106, "?", "r", 28], ["t", 121.80000000000001, 106, "?", "r", 28], ["t", 168.9, 106, "?", "r", 28], ["t", 216.0, 106, "?", "r", 28], ["t", 263.1, 106, "?", "r", 28], ["t", 310.20000000000005, 106, "?", "r", 28]], "crop": [0, 0, 338, 122]}],
+    ["4, 8, 12, 16, 20, 24. There is 1 more part.", {"k": "own", "marks": [["t", 169, 18, "?", "r", 26], ["t", 27.6, 106, "4", "b", 28], ["t", 74.7, 106, "8", "b", 28], ["t", 121.80000000000001, 106, "12", "b", 28], ["t", 168.9, 106, "16", "b", 28], ["t", 216.0, 106, "20", "b", 28], ["t", 263.1, 106, "24", "b", 28], ["t", 310.20000000000005, 106, "?", "r", 28]], "crop": [0, 0, 338, 122]}],
+    ["So add the last 4. Write the total in the box over the bar.", [{"k": "own", "marks": [["t", 169, 18, "?", "r", 26], ["t", 27.6, 106, "4", "b", 28], ["t", 74.7, 106, "8", "b", 28], ["t", 121.80000000000001, 106, "12", "b", 28], ["t", 168.9, 106, "16", "b", 28], ["t", 216.0, 106, "20", "b", 28], ["t", 263.1, 106, "24", "b", 28], ["t", 310.20000000000005, 106, "?", "r", 28]], "crop": [0, 0, 338, 122], "h": 180}, {"k": "eq", "rows": ["24 + 4 = ?", "7 × 4 = ?"]}]]
+   ]
+  },
+  "fill": ["28", "28", "28", "28"]
  },
  "youdo-3": {
   "goal": "We find: double 11, then double again: 11 × 4.",
@@ -290,7 +366,17 @@
    "4 × 5 = 20.",
    "5 × 4 = 20."
   ],
-  "answer": "4 × 5 = 20 and 5 × 4 = 20."
+  "answer": "4 × 5 = 20 and 5 × 4 = 20.",
+  "keep": [{"k": "arr", "r": 4, "c": 5, "as": "dot", "top": "4 rows of 5"}, {"k": "gk", "p": [["arr", 4, 5, {"lab": 1}]]}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "rcuts": [1, 2, 3], "top": "4 × 5"}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "cuts": [1, 2, 3, 4], "top": "5 columns of 4"}, [{"k": "arr", "r": 4, "c": 5, "as": "dot", "h": 150}, {"k": "eq", "rows": ["4 × 5 = 20", "5 × 4 = 20"], "h": 90}]],
+  "pic": {"fp": "1ygkoeg", "make": [
+    ["Put 5 counters in 1 row.", {"k": "arr", "r": 4, "c": 5, "on": 5}],
+    ["Make 4 rows of 5.", {"k": "arr", "r": 4, "c": 5}],
+    ["Push the rows apart. Count in 5s: 5, 10, 15, ?", {"k": "arr", "r": 4, "c": 5, "rcuts": [1, 2, 3]}],
+    ["Now push the columns apart. Count in 4s: 4, 8, 12, 16, ?", {"k": "arr", "r": 4, "c": 5, "cuts": [1, 2, 3, 4]}]], "see": [
+    ["Look at the array. It has rows and columns.", {"k": "own", "crop": [-4, -4, 206, 132], "h": 280}],
+    ["Ring the rows. 4 rows of 5. What is the total?", {"k": "own", "marks": [["ring", 2, 3, 150, 28], ["ring", 2, 33, 150, 28], ["ring", 2, 63, 150, 28], ["ring", 2, 93, 150, 28], ["t", 176, 17, "5", "b", 32], ["t", 176, 47, "10", "b", 32], ["t", 176, 77, "15", "b", 32], ["t", 176, 107, "?", "b", 32]], "crop": [-4, -4, 206, 132], "h": 280}],
+    ["Ring the columns. 5 columns of 4. Is the total the same?", {"k": "own", "marks": [["ring", 3, 2, 28, 120, "b"], ["ring", 33, 2, 28, 120, "b"], ["ring", 63, 2, 28, 120, "b"], ["ring", 93, 2, 28, 120, "b"], ["ring", 123, 2, 28, 120, "b"], ["t", 17, 143, "4", "b", 32], ["t", 47, 143, "8", "b", 32], ["t", 77, 143, "12", "b", 32], ["t", 107, 143, "16", "b", 32], ["t", 137, 143, "?", "b", 32]], "crop": [-4, -4, 162, 166], "h": 320}],
+    ["So write 1 × fact for the rows and 1 for the columns.", [{"k": "own", "crop": [-4, -4, 206, 132], "h": 200}, {"k": "eq", "rows": [["? × ? = ?", "4 rows of 5"], ["? × ? = ?", "5 columns of 4"]]}]]]}
  },
  "exit-1": {
   "goal": "We find: 6 × 4 by doubling twice.",
@@ -338,5 +424,21 @@
    "I circle Yes."
   ],
   "answer": "8 × 4 = 32. Yes, 32 is more than 29."
+ },
+ "youdo-6": {
+  "goal": "We decide: are 9 sets of 4 markers enough for 34 children?",
+  "steps": [
+   "Find the total first: 9 sets of 4.",
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "9 × 4 = 36. Compare: 36 is more than 34.",
+   "So circle Yes. 9 × 4 = 36 markers is enough."
+  ],
+  "why": "36 markers is more than 34 children.",
+  "say": [
+   "9 × 4 = 36.",
+   "36 is more than 34.",
+   "I circle Yes."
+  ],
+  "answer": "9 × 4 = 36. Yes, 36 is more than 34."
  }
 }

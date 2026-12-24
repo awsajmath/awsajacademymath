@@ -66,7 +66,7 @@
 .rgs-in .rg-tx{white-space:pre}.rgs-in .rg-frame.rg-words .rg-tx{white-space:normal}
 .rgs-in .rg-ans{flex-wrap:nowrap;row-gap:6px;padding-bottom:.5em}
 .rgs-in .rg-frame .rg-jb{margin-bottom:.35em}
-.rgs-in .rg-pic svg{width:100%;height:100%}
+.rgs-in .rg-pic svg{width:100%;height:100%;overflow:visible}  /* a red loop on the key may reach a little past the picture */
 .rgs-in .rg-pic.rg-focus{flex:1 0 auto}
 .rg-pic.rg-focus>.rg-flines{align-self:stretch}  /* fitLines measures the card width, not the lines' own width (multi-line frames with no picture) */
 .rgs-in .rg-ans:has(.rg-cm){padding-bottom:.95em}
@@ -104,6 +104,8 @@
 .rg-page .rg-keynote{font-size:10.5px;line-height:1.15;margin-top:1px}
 .rg-page .rg-circ .rg-ci{padding:.15em 0}.rg-page .rg-ans.rg-circrow{padding-top:0}
 .rg-page .rg-foot{position:absolute;left:11mm;right:11mm;bottom:4mm;font-size:10px;color:#888;display:flex;justify-content:space-between}
+/* the tiny copyright line (Tim, 24 Dec): the 24 px foot line ends 4 mm up, this sits under it */
+.rg-page::after{content:"\00a9  2027 Cultivating the Digital";position:absolute;left:0;right:0;bottom:1.4mm;text-align:center;font:6pt Arial,"Liberation Sans",sans-serif;color:#666;pointer-events:none}
 
 /* several lines of facts with a picture: lines left, picture right (regenview.js problemS) */
 .rg-side{display:flex;align-items:center;justify-content:center;gap:4%;flex:1 0 auto}
@@ -138,6 +140,11 @@
 .rg-wp-unit{font-size:22px;font-weight:700}
 .rg-wp-c{border:2.5px solid var(--red);border-radius:999px;padding:0 4px;color:var(--red)}
 .rg-wp .rg-keynote{text-align:left;font-size:14px;line-height:1.3}
+/* a small card (a warm-up problem, 560 px): shorter lines and smaller words, so the box and its unit stay on the card */
+.rg-wp-nar .rg-wp-grid{column-gap:16px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.rg-wp-nar .rg-wp-row{gap:6px}.rg-wp-nar .rg-wp-tag{width:54px;font-size:13px}
+.rg-wp-nar .rg-wp-eq{font-size:22px;gap:6px}.rg-wp-nar .rg-wp-ln{width:1.9em}
+.rg-wp-nar .rg-ans.rg-wp-ans{gap:7px}.rg-wp-nar .rg-wp-unit{font-size:17px}
 /* the printed page: 3 problems a page, each with every row (regenview.js wpSheets) */
 .rg-page .rg-wpc{border:1.6px solid var(--navy);padding:4mm 5mm;position:relative;display:flex;flex-direction:column;min-height:0;overflow:hidden}
 .rg-page .rg-wpc .rg-stars{position:absolute;right:3mm;top:2.5mm;color:#E0A100;font-size:14px;letter-spacing:1px}

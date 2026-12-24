@@ -44,7 +44,7 @@ _LAY2 = {"c": [(5, True, 30, 30, 26, 26, 112)] * 3,
 def chart(rows, kind="c", sign="+", ring=(), cross=None, ghost=None, write=False, minh=64, signs=None):
     """a compact Hundreds / Tens / Ones chart (taller than wide, so it sits big beside the column method).
     Counters and cubes stand in columns of 5 (10 = two full columns), rods in a row of 10, flats 2 a row.
-    ring = [(row, col)]: a dashed ring round the first 10 pieces (an exchange). cross = {row: (h, t, o)}: the last n
+    ring = [(row, col)]: a dashed ring around the first 10 pieces (an exchange). cross = {row: (h, t, o)}: the last n
     pieces crossed out (taken away). ghost = {row: (h, t, o)}: n dashed, crossed-out pieces after them (exchanged away).
     write = True: a tall empty-looking row so students can draw the exchange."""
     from defs._w07_g2 import _piece, _xline, BLUE
@@ -241,7 +241,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Cover all but the ones column. Try a 2-digit pair first (34 + 23), then go back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a place value chart on the tables. Plain additions are on grid paper: one digit in each square.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up, add ones first, then tens, then hundreds. Leave the ★★★ digit cards and missing digits until the column method is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>345 + 432 = 777. Shows: lines up and adds ones first.</li><li>524 + 373 = 897, no exchange. Shows: knows each column is less than 10.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>345 + 432 = 777. Shows: lines up and adds ones first.</li></ul>
 <h4>Show call</h4><p>Show 107 + 401 in the chart. “There are no tens in 107. What goes in the tens of the answer?” (0, so 508.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ ones plus ___ ones is equal to ___ ones.” “There is no exchange because each column is less than 10.”</p><h4>Support</h4><p>Base 10, place value counters and a place value chart.</p>""",

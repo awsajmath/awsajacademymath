@@ -18,7 +18,7 @@
   {"n": 16, "say": "In this problem Sara faces east.", "ask": "Which way does Sara face now?", "look_for": {"right": "west", "mistake": "Writes north or south."}},
   {"n": 17, "say": "In this problem Ali makes 2 turns.", "ask": "Which way does Ali face now?", "look_for": {"right": "east; west", "mistake": "Doing both turns from north."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "Where does Ali face after turn 1?", "look_for": {"right": "1: half turn · 2: west · 3: east; west", "mistake": "Writes south for 3: does only the half turn."}},
-  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "Which way is a half turn from north?", "look_for": {"right": "1: a quarter turn clockwise · 2: south", "mistake": "Writes counterclockwise for 1: mixes up the directions."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "Which way is a half turn from north?", "look_for": {"right": "1: a quarter turn counterclockwise · 2: south", "mistake": "Writes clockwise for 1: mixes up the directions."}},
   {"n": 20, "say": "Follow the arrow.", "ask": "Does it turn like clock hands?", "look_for": {"right": "Clockwise (a quarter turn)", "mistake": "Circles counterclockwise: mixes up the directions."}},
   {"n": 21, "say": "Start pointing up and turn a quarter turn clockwise.", "ask": "Which way does the arrow point now?", "look_for": {"right": "An arrow pointing right", "mistake": "Draws it pointing left: turns counterclockwise."}},
   {"n": 22, "say": "The arrow points up.", "ask": "Which turns end pointing down?", "look_for": {"right": "a) and c)", "mistake": "Circles d): thinks a full turn ends facing the other way."}},

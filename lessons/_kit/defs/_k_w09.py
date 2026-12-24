@@ -230,7 +230,7 @@ TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</
 
 
 def bundles(n, loose=0, s=1.0, per=5):
-    """n bundles of 10 straws (a red band round each), then `loose` single straws."""
+    """n bundles of 10 straws (a red band around each), then `loose` single straws."""
     bw, bh, gap = 46 * s, 96 * s, 14 * s
     body = ""
     for b in range(n):
@@ -251,6 +251,7 @@ def bundles(n, loose=0, s=1.0, per=5):
 def tens_tab(rows, s=9, cw=(190, 110, 150)):
     """Base 10 | Number | How many tens? rows = [(tens, show_number, show_tens)]: rods drawn flat, stacked."""
     heads = ("Base 10", "Number", "How many tens?")
+    rw = min(10 * s, (cw[0] - 24) // 2)          # 2 rods side by side stay inside the Base 10 column
     body, y = "", 4
     for i, lab in enumerate(heads):
         x = 4 + sum(cw[:i])
@@ -263,8 +264,8 @@ def tens_tab(rows, s=9, cw=(190, 110, 150)):
             x = 4 + sum(cw[:i])
             body += f'<rect x="{x}" y="{y}" width="{cw[i]}" height="{h}" fill="white" stroke="#222" stroke-width="2"/>'
         for k in range(t):
-            rx, ry = 12 + (k % 2) * (10 * s + 8), y + 6 + (k // 2) * (s + 4)
-            body += f'<rect x="{rx}" y="{ry}" width="{10*s}" height="{s}" fill="{ROD}" stroke="#222" stroke-width="1.1"/>'
+            rx, ry = 12 + (k % 2) * (rw + 8), y + 6 + (k // 2) * (s + 4)
+            body += f'<rect x="{rx}" y="{ry}" width="{rw}" height="{s}" fill="{ROD}" stroke="#222" stroke-width="1.1"/>'
         cx1, cx2 = 4 + cw[0] + cw[1] / 2, 4 + cw[0] + cw[1] + cw[2] / 2
         if sn:
             body += f'<text x="{cx1}" y="{y+h/2+10}" {_F} font-size="28" text-anchor="middle">{t*10}</text>'

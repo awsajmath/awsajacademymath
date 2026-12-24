@@ -1,0 +1,509 @@
+{
+ "warm-0": {
+  "goal": "We find: the red ball.",
+  "steps": [
+   "Look at the 3 balls.",
+   "Say each color. Which is red?",
+   "So this ball is red. Circle it."
+  ],
+  "why": "We look at the color to find it.",
+  "say": [
+   "Blue. Yellow. Red.",
+   "This ball is red."
+  ],
+  "answer": "The ball on the right (C) is red.",
+  "pic": {
+   "fp": "fks89y",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 534, 126]},
+    {"k": "own", "crop": [-4, -8, 534, 126], "marks": [["oval", 65.2, 16, 78, 78], ["oval", 246.39999999999998, 16, 78, 78], ["oval", 427.6, 16, 78, 78]]},
+    {"k": "own", "crop": [-4, -8, 534, 126], "marks": [["path", "M422 -3h89a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-89a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 2 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2.",
+   "2 dots."
+  ],
+  "answer": "There are 2 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 146, 146]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 26], ["t", 105.4, 79, "?", "k", 14]]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 26], ["t", 105.4, 105.4, "2", "b", 34]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the one that is not the same.",
+  "steps": [
+   "Look at the 4 pictures.",
+   "3 are cats. Which is not a cat?",
+   "So the fish is different. Circle it."
+  ],
+  "why": "The odd one out does not match the others.",
+  "say": [
+   "Cat, cat, cat.",
+   "The fish is not the same."
+  ],
+  "answer": "The fish is the odd one out.",
+  "pic": {
+   "fp": "c9ie9x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 218, 218]},
+    {"k": "own", "crop": [-8, -8, 218, 218], "marks": [["oval", 16, 10, 58, 64], ["oval", 128, 10, 58, 64], ["oval", 16, 122, 58, 64]]},
+    {"k": "own", "crop": [-8, -8, 218, 218], "marks": [["path", "M123 109h68a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: all the leaves.",
+  "steps": [
+   "Look at the 4 things.",
+   "Look at each one. Is it a leaf?",
+   "So these 2 are leaves. Circle both."
+  ],
+  "why": "Leaves go together. They are the same kind of thing.",
+  "say": [
+   "Leaf. Stone. Leaf. Acorn.",
+   "2 leaves."
+  ],
+  "answer": "There are 2 leaves.",
+  "pic": {
+   "fp": "1emsbnp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 362, 86]},
+    {"k": "own", "crop": [-6, -6, 362, 86], "marks": [["oval", -1, 2, 74, 66], ["oval", 92, 6, 74, 60], ["oval", 183, 2, 74, 66], ["oval", 283, 0, 60, 72]]},
+    {"k": "own", "crop": [-6, -6, 362, 86], "marks": [["path", "M13 5h46a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M197 5h46a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many balls.",
+  "steps": [
+   "Look at the balls.",
+   "Touch each ball. Count. How many?",
+   "So there are 3 balls."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3.",
+   "3 balls."
+  ],
+  "answer": "There are 3 balls.",
+  "pic": {
+   "fp": "1r3leze",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 2, 346, 128]},
+    {"k": "own", "crop": [-4, 2, 346, 128], "marks": [["t", 49, 108, "1", "k", 28], ["t", 169, 108, "2", "k", 28], ["t", 289, 108, "?", "k", 22]]},
+    {"k": "own", "crop": [-4, 2, 346, 128], "marks": [["t", 49, 108, "1", "k", 28], ["t", 169, 108, "2", "k", 28], ["t", 289, 108, "3", "b", 36]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the red socks.",
+  "steps": [
+   "Look at the 4 socks.",
+   "Say each color. Which are red?",
+   "So 2 socks are red. Circle them."
+  ],
+  "why": "Socks with the same color go together.",
+  "say": [
+   "Red. Yellow. Red. Yellow.",
+   "2 red socks."
+  ],
+  "answer": "The 1st sock and the 3rd sock are red.",
+  "pic": {
+   "fp": "1koqbod",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 440, 110]},
+    {"k": "own", "crop": [-4, -8, 440, 110], "marks": [["path", "M38 -1h40a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "y"], ["path", "M150 -1h40a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "y"], ["path", "M262 -1h40a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "y"], ["path", "M374 -1h40a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -8, 440, 110], "marks": [["path", "M38 -1h40a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"], ["path", "M262 -1h40a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: which socks are more and which are fewer.",
+  "steps": [
+   "Look at the red and yellow socks.",
+   "Match 1 to 1. Which have no partner?",
+   "4 red socks have no partner.",
+   "So more red socks. Fewer yellow socks."
+  ],
+  "why": "The set with some left over has more.",
+  "say": [
+   "6 red socks. 2 yellow socks.",
+   "There are more red socks."
+  ],
+  "answer": "There are more red socks. There are fewer yellow socks.",
+  "pic": {
+   "fp": "13d241p",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 542, 212]},
+    {"k": "own", "crop": [-8, -8, 542, 212], "marks": [["line", 256, 80, 366, 100, "b"], ["line", 256, 166, 452, 136, "b"]]},
+    {"k": "own", "crop": [-8, -8, 542, 212], "marks": [["line", 256, 80, 366, 100, "b"], ["line", 256, 166, 452, 136, "b"], ["path", "M51 17h25a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-25a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "y"], ["path", "M51 101h25a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-25a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "y"], ["path", "M135 17h25a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-25a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "y"], ["path", "M135 101h25a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-25a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 542, 212], "marks": [["line", 256, 80, 366, 100, "b"], ["line", 256, 166, 452, 136, "b"], ["path", "M10 -4h260a14 14 0 0 1 14 14v176a14 14 0 0 1 -14 14h-260a14 14 0 0 1 -14 -14v-176a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: which set has more.",
+  "steps": [
+   "Look at the balls and the beanbags.",
+   "Match 1 to 1. Which have no ball?",
+   "2 beanbags have no ball.",
+   "So more beanbags. Fewer balls."
+  ],
+  "why": "The set with some left over has more.",
+  "say": [
+   "Line them up.",
+   "There are more beanbags."
+  ],
+  "answer": "There are more beanbags. There are fewer balls.",
+  "pic": {
+   "fp": "1rjwanj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, 0, 580, 188]},
+    {"k": "own", "crop": [-8, 0, 580, 188], "marks": [["line", 42, 76, 42, 121, "b"], ["line", 138, 76, 138, 121, "b"], ["line", 234, 76, 234, 121, "b"], ["line", 330, 76, 330, 121, "b"]]},
+    {"k": "own", "crop": [-8, 0, 580, 188], "marks": [["line", 42, 76, 42, 121, "b"], ["line", 138, 76, 138, 121, "b"], ["line", 234, 76, 234, 121, "b"], ["line", 330, 76, 330, 121, "b"], ["path", "M404 118h44a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "y"], ["path", "M500 118h44a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, 0, 580, 188], "marks": [["line", 42, 76, 42, 121, "b"], ["line", 138, 76, 138, 121, "b"], ["line", 234, 76, 234, 121, "b"], ["line", 330, 76, 330, 121, "b"], ["path", "M18 115h528a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-528a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: which set has more.",
+  "steps": [
+   "Look. Each car has 1 teddy.",
+   "Which teddies have no car?",
+   "So more teddies. Fewer cars."
+  ],
+  "why": "2 teddies are left over, so there are more teddies.",
+  "say": [
+   "Each car has a teddy.",
+   "2 teddies have no car.",
+   "There are more teddies."
+  ],
+  "answer": "There are more teddies. There are fewer cars.",
+  "pic": {
+   "fp": "1rjwanj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 8, 476, 184]},
+    {"k": "own", "crop": [-4, 8, 476, 184], "marks": [["path", "M313 104h30a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-30a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"], ["path", "M409 104h30a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-30a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, 8, 476, 188], "marks": [["path", "M22 104h420a14 14 0 0 1 14 14v53a14 14 0 0 1 -14 14h-420a14 14 0 0 1 -14 -14v-53a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: which set has more.",
+  "steps": [
+   "Look at the oranges and the strawberries.",
+   "Line them up. Which have no partner?",
+   "2 strawberries have no orange.",
+   "So there are more strawberries. Circle them."
+  ],
+  "why": "The set with some left over has more. Big things do not mean more.",
+  "say": [
+   "3 oranges. 5 strawberries.",
+   "There are more strawberries."
+  ],
+  "answer": "There are more strawberries. There are fewer oranges.",
+  "pic": {
+   "fp": "phxe9m",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 638, 216]},
+    [{"k": "own", "crop": [-8, -8, 638, 216], "h": 150}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["line", 132, 3066, 132, 3122, "b"], ["line", 222, 3066, 222, 3122, "b"], ["line", 312, 3066, 312, 3122, "b"], ["paint", "M106 3040a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "o", 1], ["paint", "M132 3014q8 -12 20 -8q-6 12 -20 8Z", "g", 1], ["paint", "M196 3040a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "o", 1], ["paint", "M222 3014q8 -12 20 -8q-6 12 -20 8Z", "g", 1], ["paint", "M286 3040a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "o", 1], ["paint", "M312 3014q8 -12 20 -8q-6 12 -20 8Z", "g", 1], ["paint", "M132 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M112 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M222 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M202 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M312 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M292 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M402 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M382 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M492 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M472 3132l20 -14l20 14l-20 8Z", "g", 1]]}],
+    [{"k": "own", "crop": [-8, -8, 638, 216], "h": 150}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["line", 132, 3066, 132, 3122, "b"], ["line", 222, 3066, 222, 3122, "b"], ["line", 312, 3066, 312, 3122, "b"], ["paint", "M106 3040a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "o", 1], ["paint", "M132 3014q8 -12 20 -8q-6 12 -20 8Z", "g", 1], ["paint", "M196 3040a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "o", 1], ["paint", "M222 3014q8 -12 20 -8q-6 12 -20 8Z", "g", 1], ["paint", "M286 3040a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "o", 1], ["paint", "M312 3014q8 -12 20 -8q-6 12 -20 8Z", "g", 1], ["paint", "M132 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M112 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M222 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M202 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M312 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M292 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M402 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M382 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M492 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M472 3132l20 -14l20 14l-20 8Z", "g", 1], ["path", "M378 3112h48a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"], ["path", "M468 3112h48a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"]]}],
+    [{"k": "own", "crop": [-8, -8, 638, 216], "marks": [["path", "M346 -4h266a14 14 0 0 1 14 14v180a14 14 0 0 1 -14 14h-266a14 14 0 0 1 -14 -14v-180a14 14 0 0 1 14 -14Z", "b"]], "h": 200}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["line", 132, 3066, 132, 3122, "b"], ["line", 222, 3066, 222, 3122, "b"], ["line", 312, 3066, 312, 3122, "b"], ["paint", "M106 3040a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "o", 1], ["paint", "M132 3014q8 -12 20 -8q-6 12 -20 8Z", "g", 1], ["paint", "M196 3040a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "o", 1], ["paint", "M222 3014q8 -12 20 -8q-6 12 -20 8Z", "g", 1], ["paint", "M286 3040a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "o", 1], ["paint", "M312 3014q8 -12 20 -8q-6 12 -20 8Z", "g", 1], ["paint", "M132 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M112 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M222 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M202 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M312 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M292 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M402 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M382 3132l20 -14l20 14l-20 8Z", "g", 1], ["paint", "M492 3182q-34 -26 -24 -48q24 -12 48 0q10 22 -24 48Z", "r", 1], ["paint", "M472 3132l20 -14l20 14l-20 8Z", "g", 1]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: if 1 set has more, or if they are the same.",
+  "steps": [
+   "Look at the acorns and the leaves.",
+   "Line them up. Is one left over?",
+   "So the 2 sets are the same amount."
+  ],
+  "why": "Each acorn has a leaf. None are left over.",
+  "say": [
+   "4 acorns. 4 leaves.",
+   "None left over.",
+   "The same amount."
+  ],
+  "answer": "The 2 sets have the same amount: 4 acorns and 4 leaves.",
+  "pic": {
+   "fp": "1qxdmo9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 470, 220]},
+    [{"k": "own", "crop": [-10, -10, 470, 220], "h": 170}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["line", 132, 3066, 132, 3122, "b"], ["line", 222, 3066, 222, 3122, "b"], ["line", 312, 3066, 312, 3122, "b"], ["line", 402, 3066, 402, 3122, "b"], ["path", "M132 3020l5 -12", "k"], ["paint", "M117 3030q0 36 15 40q15 -4 15 -40Z", "o", 1], ["paint", "M108 3032q24 -26 48 0Z", "o", 1], ["path", "M222 3020l5 -12", "k"], ["paint", "M207 3030q0 36 15 40q15 -4 15 -40Z", "o", 1], ["paint", "M198 3032q24 -26 48 0Z", "o", 1], ["path", "M312 3020l5 -12", "k"], ["paint", "M297 3030q0 36 15 40q15 -4 15 -40Z", "o", 1], ["paint", "M288 3032q24 -26 48 0Z", "o", 1], ["path", "M402 3020l5 -12", "k"], ["paint", "M387 3030q0 36 15 40q15 -4 15 -40Z", "o", 1], ["paint", "M378 3032q24 -26 48 0Z", "o", 1], ["paint", "M100 3172q12 -44 64 -38q-14 46 -64 38Z", "g", 1], ["paint", "M100 3172l52 -32Z", "k", 1], ["paint", "M190 3172q12 -44 64 -38q-14 46 -64 38Z", "g", 1], ["paint", "M190 3172l52 -32Z", "k", 1], ["paint", "M280 3172q12 -44 64 -38q-14 46 -64 38Z", "g", 1], ["paint", "M280 3172l52 -32Z", "k", 1], ["paint", "M370 3172q12 -44 64 -38q-14 46 -64 38Z", "g", 1], ["paint", "M370 3172l52 -32Z", "k", 1]]}],
+    [{"k": "own", "crop": [-10, -10, 470, 220], "marks": [["path", "M9 -5h432a14 14 0 0 1 14 14v182a14 14 0 0 1 -14 14h-432a14 14 0 0 1 -14 -14v-182a14 14 0 0 1 14 -14Z", "b"]], "h": 200}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["line", 132, 3066, 132, 3122, "b"], ["line", 222, 3066, 222, 3122, "b"], ["line", 312, 3066, 312, 3122, "b"], ["line", 402, 3066, 402, 3122, "b"], ["path", "M132 3020l5 -12", "k"], ["paint", "M117 3030q0 36 15 40q15 -4 15 -40Z", "o", 1], ["paint", "M108 3032q24 -26 48 0Z", "o", 1], ["path", "M222 3020l5 -12", "k"], ["paint", "M207 3030q0 36 15 40q15 -4 15 -40Z", "o", 1], ["paint", "M198 3032q24 -26 48 0Z", "o", 1], ["path", "M312 3020l5 -12", "k"], ["paint", "M297 3030q0 36 15 40q15 -4 15 -40Z", "o", 1], ["paint", "M288 3032q24 -26 48 0Z", "o", 1], ["path", "M402 3020l5 -12", "k"], ["paint", "M387 3030q0 36 15 40q15 -4 15 -40Z", "o", 1], ["paint", "M378 3032q24 -26 48 0Z", "o", 1], ["paint", "M100 3172q12 -44 64 -38q-14 46 -64 38Z", "g", 1], ["paint", "M100 3172l52 -32Z", "k", 1], ["paint", "M190 3172q12 -44 64 -38q-14 46 -64 38Z", "g", 1], ["paint", "M190 3172l52 -32Z", "k", 1], ["paint", "M280 3172q12 -44 64 -38q-14 46 -64 38Z", "g", 1], ["paint", "M280 3172l52 -32Z", "k", 1], ["paint", "M370 3172q12 -44 64 -38q-14 46 -64 38Z", "g", 1], ["paint", "M370 3172l52 -32Z", "k", 1]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: who has more cubes.",
+  "steps": [
+   "Here are 2 handfuls of cubes.",
+   "Line them up. Which have no partner?",
+   "3 blue cubes have no partner.",
+   "So the blue set has more."
+  ],
+  "why": "The set with some left over has more.",
+  "say": [
+   "Line up the cubes.",
+   "Blue has some left over.",
+   "Blue has more."
+  ],
+  "answer": "The blue set has more. The red set has fewer.",
+  "pic": {
+   "fp": "154k27b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 480, 188]},
+    [{"k": "own", "crop": [-8, -8, 480, 188], "h": 150}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["line", 132, 3066, 132, 3122, "b"], ["line", 222, 3066, 222, 3122, "b"], ["paint", "M107 3015h50v50h-50Z", "r", 1], ["paint", "M197 3015h50v50h-50Z", "r", 1], ["paint", "M107 3127h50v50h-50Z", "b", 1], ["paint", "M197 3127h50v50h-50Z", "b", 1], ["paint", "M287 3127h50v50h-50Z", "b", 1], ["paint", "M377 3127h50v50h-50Z", "b", 1], ["paint", "M467 3127h50v50h-50Z", "b", 1]]}],
+    [{"k": "own", "crop": [-8, -8, 480, 188], "h": 150}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["line", 132, 3066, 132, 3122, "b"], ["line", 222, 3066, 222, 3122, "b"], ["paint", "M107 3015h50v50h-50Z", "r", 1], ["paint", "M197 3015h50v50h-50Z", "r", 1], ["paint", "M107 3127h50v50h-50Z", "b", 1], ["paint", "M197 3127h50v50h-50Z", "b", 1], ["paint", "M287 3127h50v50h-50Z", "b", 1], ["paint", "M377 3127h50v50h-50Z", "b", 1], ["paint", "M467 3127h50v50h-50Z", "b", 1], ["path", "M288 3112h48a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"], ["path", "M378 3112h48a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"], ["path", "M468 3112h48a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"]]}],
+    [{"k": "own", "crop": [-8, -8, 480, 188], "marks": [["path", "M10 -4h222a14 14 0 0 1 14 14v150a14 14 0 0 1 -14 14h-222a14 14 0 0 1 -14 -14v-150a14 14 0 0 1 14 -14Z", "b"]], "h": 200}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["line", 132, 3066, 132, 3122, "b"], ["line", 222, 3066, 222, 3122, "b"], ["paint", "M107 3015h50v50h-50Z", "r", 1], ["paint", "M197 3015h50v50h-50Z", "r", 1], ["paint", "M107 3127h50v50h-50Z", "b", 1], ["paint", "M197 3127h50v50h-50Z", "b", 1], ["paint", "M287 3127h50v50h-50Z", "b", 1], ["paint", "M377 3127h50v50h-50Z", "b", 1], ["paint", "M467 3127h50v50h-50Z", "b", 1]]}]
+   ]
+  },
+  "note": "With real cubes the handfuls are different, so the answer can be different."
+ },
+ "wedo-4": {
+  "goal": "We find: how to make the 2 sets the same.",
+  "steps": [
+   "Look at the mugs and the spoons.",
+   "Match 1 to 1. Which has no spoon?",
+   "So add 1 spoon. Now they match."
+  ],
+  "why": "Now each mug has a spoon. None are left over.",
+  "say": [
+   "1 mug has no spoon.",
+   "Add 1 spoon.",
+   "They are the same."
+  ],
+  "answer": "1 more spoon makes the sets the same: 4 mugs and 4 spoons.",
+  "pic": {
+   "fp": "id3j74",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 2, 384, 192]},
+    {"k": "own", "crop": [-4, 2, 384, 192], "marks": [["line", 42, 78, 42, 106, "b"], ["line", 138, 78, 138, 106, "b"], ["line", 234, 78, 234, 106, "b"], ["t", 330, 130, "?", "k", 26]]},
+    {"k": "own", "crop": [-4, 2, 384, 192], "marks": [["line", 42, 78, 42, 106, "b"], ["line", 138, 78, 138, 106, "b"], ["line", 234, 78, 234, 106, "b"], ["line", 330, 78, 330, 106, "b"], ["paint", "M318.5 127a11.5 16 0 1 0 23 0a11.5 16 0 1 0 -23 0Z", "b"], ["paint", "M327 143h6v41h-6Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the set with more.",
+  "steps": [
+   "Look at the 2 sets of apples.",
+   "Match 1 to 1. Which have no partner?",
+   "3 apples have no partner.",
+   "So 6 apples are more. Circle them."
+  ],
+  "why": "The set with some left over has more. The other set has fewer.",
+  "say": [
+   "3 apples. 6 apples.",
+   "6 is more than 3."
+  ],
+  "answer": "The bottom set has more. It has 6 apples.",
+  "pic": {
+   "fp": "1hg1m9t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 592, 252]},
+    {"k": "own", "crop": [-8, -8, 592, 252], "marks": [["line", 53, 88, 53, 146, "b"], ["line", 147, 88, 147, 146, "b"], ["line", 241, 88, 241, 146, "b"]]},
+    {"k": "own", "crop": [-8, -8, 592, 252], "marks": [["line", 53, 88, 53, 146, "b"], ["line", 147, 88, 147, 146, "b"], ["line", 241, 88, 241, 146, "b"], ["path", "M312 143h46a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"], ["path", "M406 143h46a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"], ["path", "M500 143h46a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 592, 252], "marks": [["line", 53, 88, 53, 146, "b"], ["line", 147, 88, 147, 146, "b"], ["line", 241, 88, 241, 146, "b"], ["path", "M11 127h554a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-554a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the set with more.",
+  "steps": [
+   "Look at the 2 sets of balls.",
+   "Match 1 to 1. Which have no partner?",
+   "3 balls have no partner.",
+   "So 5 balls are more. Circle them."
+  ],
+  "why": "The set with some left over has more. The other set has fewer.",
+  "say": [
+   "5 balls. 2 balls.",
+   "5 is more than 2."
+  ],
+  "answer": "The top set has more. It has 5 balls.",
+  "pic": {
+   "fp": "1hg1m9t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 498, 252]},
+    {"k": "own", "crop": [-8, -8, 498, 252], "marks": [["line", 53, 84, 53, 152, "b"], ["line", 147, 84, 147, 152, "b"]]},
+    {"k": "own", "crop": [-8, -8, 498, 252], "marks": [["line", 53, 84, 53, 152, "b"], ["line", 147, 84, 147, 152, "b"], ["path", "M219 17h44a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"], ["path", "M313 17h44a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"], ["path", "M407 17h44a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 498, 252], "marks": [["line", 53, 84, 53, 152, "b"], ["line", 147, 84, 147, 152, "b"], ["path", "M11 -3h460a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-460a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the set with more.",
+  "steps": [
+   "Look at the 2 sets of cars.",
+   "Match 1 to 1. Which have no partner?",
+   "2 cars have no partner.",
+   "So 4 cars are more. Circle them."
+  ],
+  "why": "The set with some left over has more. The other set has fewer.",
+  "say": [
+   "2 cars. 4 cars.",
+   "4 is more than 2."
+  ],
+  "answer": "The bottom set has more. It has 4 cars.",
+  "pic": {
+   "fp": "1hg1m9t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 404, 252]},
+    {"k": "own", "crop": [-8, -8, 404, 252], "marks": [["line", 53, 82, 53, 159, "b"], ["line", 147, 82, 147, 159, "b"]]},
+    {"k": "own", "crop": [-8, -8, 404, 252], "marks": [["line", 53, 82, 53, 159, "b"], ["line", 147, 82, 147, 159, "b"], ["path", "M215 154h52a14 14 0 0 1 14 14v36a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-36a14 14 0 0 1 14 -14Z", "y"], ["path", "M309 154h52a14 14 0 0 1 14 14v36a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-36a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 404, 252], "marks": [["line", 53, 82, 53, 159, "b"], ["line", 147, 82, 147, 159, "b"], ["path", "M11 127h366a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-366a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the set with fewer.",
+  "steps": [
+   "Look at the 2 sets of fish.",
+   "Match 1 to 1. Which have no partner?",
+   "3 fish have no partner.",
+   "So 1 fish is fewer. Circle it."
+  ],
+  "why": "The set with some left over has more. The other set has fewer.",
+  "say": [
+   "1 fish. 4 fish.",
+   "1 is fewer than 4."
+  ],
+  "answer": "The top set has fewer. It has 1 fish.",
+  "pic": {
+   "fp": "1mtml8f",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 404, 252]},
+    {"k": "own", "crop": [-8, -8, 404, 252], "marks": [["line", 56, 73, 56, 162, "b"]]},
+    {"k": "own", "crop": [-8, -8, 404, 252], "marks": [["line", 56, 73, 56, 162, "b"], ["path", "M119 155h56a14 14 0 0 1 14 14v28a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-28a14 14 0 0 1 14 -14Z", "y"], ["path", "M213 155h56a14 14 0 0 1 14 14v28a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-28a14 14 0 0 1 14 -14Z", "y"], ["path", "M307 155h56a14 14 0 0 1 14 14v28a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-28a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 404, 252], "marks": [["line", 56, 73, 56, 162, "b"], ["path", "M11 -3h84a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the set with more and the set with fewer.",
+  "steps": [
+   "Look at the 2 sets of ducks.",
+   "Match 1 to 1. Which have no partner?",
+   "3 yellow ducks have no partner.",
+   "So 5 is more. 2 is fewer."
+  ],
+  "why": "The set with some left over has more. The other set has fewer.",
+  "say": [
+   "5 ducks. 2 ducks.",
+   "This set has more."
+  ],
+  "answer": "The 5 yellow ducks are more. The 2 blue ducks are fewer.",
+  "pic": {
+   "fp": "1dq3tu0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 724, 282]},
+    {"k": "own", "crop": [-8, -8, 724, 282], "marks": [["line", 52, 92, 60, 172, "b"], ["line", 160, 92, 168, 172, "b"]]},
+    {"k": "own", "crop": [-8, -8, 724, 282], "marks": [["line", 52, 92, 60, 172, "b"], ["line", 160, 92, 168, 172, "b"], ["path", "M244 22h68a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"], ["path", "M352 22h68a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"], ["path", "M460 22h68a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 724, 282], "marks": [["line", 52, 92, 60, 172, "b"], ["line", 160, 92, 168, 172, "b"], ["path", "M11 -3h530a14 14 0 0 1 14 14v98a14 14 0 0 1 -14 14h-530a14 14 0 0 1 -14 -14v-98a14 14 0 0 1 14 -14Z", "b"], ["path", "M11 141h206a14 14 0 0 1 14 14v98a14 14 0 0 1 -14 14h-206a14 14 0 0 1 -14 -14v-98a14 14 0 0 1 14 -14Z", "y"], ["t", 642, 60, "more", "b", 42], ["t", 322, 204, "fewer", "o", 42]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: which set has more.",
+  "steps": [
+   "Look at the mugs and the spoons.",
+   "Draw a line from each spoon.",
+   "2 mugs have no spoon.",
+   "So there are more mugs. Circle the mugs."
+  ],
+  "why": "2 mugs are left over, so there are more mugs.",
+  "say": [
+   "Match 1 to 1.",
+   "2 mugs have no spoon.",
+   "There are more mugs."
+  ],
+  "answer": "There are more mugs. 2 mugs have no spoon.",
+  "pic": {
+   "fp": "1yt5n3v",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 2, 440, 196]},
+    {"k": "own", "crop": [-4, 2, 440, 196], "marks": [["line", 44, 82, 44, 110, "b"], ["line", 158, 82, 158, 110, "b"]]},
+    {"k": "own", "crop": [-4, 2, 440, 196], "marks": [["line", 44, 82, 44, 110, "b"], ["line", 158, 82, 158, 110, "b"], ["path", "M254 8h48a14 14 0 0 1 14 14v47a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-47a14 14 0 0 1 14 -14Z", "y"], ["path", "M368 8h48a14 14 0 0 1 14 14v47a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-47a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, 2, 440, 196], "marks": [["line", 44, 82, 44, 110, "b"], ["line", 158, 82, 158, 110, "b"], ["path", "M22 7h394a14 14 0 0 1 14 14v49a14 14 0 0 1 -14 14h-394a14 14 0 0 1 -14 -14v-49a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how to draw the same amount of balls.",
+  "steps": [
+   "Count the balls. How many?",
+   "There are 3. Draw 1 for each.",
+   "So draw 3 balls. The same amount."
+  ],
+  "why": "1 ball for each ball. None are left over.",
+  "say": [
+   "3 balls here.",
+   "Draw 3 balls.",
+   "The same amount."
+  ],
+  "answer": "3 balls are drawn. 3 and 3 are the same amount.",
+  "pic": {
+   "fp": "1hboerf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 356, 286], "marks": [["t", 74, 102, "1", "k", 22], ["t", 174, 102, "2", "k", 22], ["t", 274, 102, "?", "k", 16]]},
+    {"k": "own", "crop": [-4, -4, 356, 286], "marks": [["line", 74, 90, 74, 176, "b"], ["paint", "M43.6 210a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M44 210Q74 190 104 210Q74 190 44 210Z", "k", 1]]},
+    {"k": "own", "crop": [-4, -4, 356, 286], "marks": [["line", 74, 90, 74, 176, "b"], ["line", 174, 90, 174, 176, "b"], ["line", 274, 90, 274, 176, "b"], ["paint", "M43.6 210a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M44 210Q74 190 104 210Q74 190 44 210Z", "k", 1], ["paint", "M143.6 210a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M144 210Q174 190 204 210Q174 190 144 210Z", "k", 1], ["paint", "M243.6 210a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M244 210Q274 190 304 210Q274 190 244 210Z", "k", 1], ["t", 74, 257, "1", "k", 22], ["t", 174, 257, "2", "k", 22], ["t", 274, 257, "3", "b", 30]]}
+   ]
+  }
+ }
+}

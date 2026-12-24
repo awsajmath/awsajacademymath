@@ -93,7 +93,9 @@
    "46 + 23 = 69.",
    "Omar and Ali have 69 pencils altogether."
   ],
-  "answer": "46 + 23 = 69 pencils."
+  "answer": "46 + 23 = 69 pencils.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "69"}]}, {"k": "eq", "rows": ["46 + 23 = 69"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pencils Omar and Ali have altogether.", "k", 26]}, {"k": "story", "nums": ["46", "23"], "q": "Find how many pencils Omar and Ali have altogether."}, {"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["46 + 23 = ?"]}], {"k": "col", "op": "+", "rows": ["46", "23"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[46, "46", "r"], [23, "23", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["46 + 23 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 43 + 25 = .",
@@ -111,7 +113,8 @@
    "43 + 25 = 68."
   ],
   "answer": "43 + 25 = 68.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "+", "rows": ["43", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["43", "25"], "ans": "?8", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["43", "25"], "ans": "?8", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["43", "25"], "ans": "68", "heads": true}]
  },
  "ido-0": {
   "goal": "We find: 34 + 25 = .",
@@ -128,7 +131,8 @@
    "3 + 2 = 5 tens.",
    "34 + 25 = 59."
   ],
-  "answer": "34 + 25 = 59."
+  "answer": "34 + 25 = 59.",
+  "keep": [{"k": "col", "op": "+", "rows": ["34", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "59", "heads": true}]
  },
  "wedo-0": {
   "goal": "We find: 41 + 35 = .",
@@ -145,7 +149,8 @@
    "4 + 3 = 7 tens.",
    "41 + 35 = 76."
   ],
-  "answer": "41 + 35 = 76."
+  "answer": "41 + 35 = 76.",
+  "keep": [{"k": "col", "op": "+", "rows": ["41", "35"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["41", "35"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["41", "35"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["41", "35"], "ans": "76", "heads": true}]
  },
  "youdo-0": {
   "goal": "We find: 32 + 15 = .",
@@ -162,12 +167,13 @@
    "3 + 1 = 4 tens.",
    "32 + 15 = 47."
   ],
-  "answer": "32 + 15 = 47."
+  "answer": "32 + 15 = 47.",
+  "keep": [{"k": "col", "op": "+", "rows": ["32", "15"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["32", "15"], "ans": "?7", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["32", "15"], "ans": "?7", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["32", "15"], "ans": "47", "heads": true}]
  },
  "youdo-1": {
   "goal": "We find: 21 + 13 = ? and 17 + 32 = .",
   "steps": [
-   "Write each pair in columns, ones under ones.",
+   "Write 21 + 13 in columns, ones under ones.",
    "21 + 13: ones 1 + 3 = 4. Tens 2 + 1 = 3.",
    "17 + 32: ones 7 + 2 = 9. Tens 1 + 3 = 4.",
    "So 21 + 13 = 34 and 17 + 32 = 49."
@@ -179,7 +185,8 @@
    "21 + 13 = 34.",
    "17 + 32 = 49."
   ],
-  "answer": "21 + 13 = 34 and 17 + 32 = 49."
+  "answer": "21 + 13 = 34 and 17 + 32 = 49.",
+  "keep": [{"k": "col", "op": "+", "rows": ["21", "13"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["21", "13"], "ans": "?4", "heads": true, "hi": [0, 1]}, {"k": "col", "op": "+", "rows": ["17", "32"], "ans": "?9", "heads": true, "hi": [0, 1]}, {"k": "eq", "rows": ["21 + 13 = 34", "17 + 32 = 49"]}]
  },
  "wedo-3": {
   "goal": "We find: how many marbles Khalid has, then how many altogether.",
@@ -196,7 +203,9 @@
    "Step 1: 12 + 13 = 25.",
    "Step 2: 12 + 25 = 37."
   ],
-  "answer": "Khalid has 25. Altogether 12 + 25 = 37."
+  "answer": "Khalid has 25. Altogether 12 + 25 = 37.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = 25"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 25 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "25", "b"]]]], {"right": "37"}]]}, {"k": "eq", "rows": ["12 + 25 = 37"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khalid has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["12", "13"], "q": "Find how many marbles Khalid has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["12", "13"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[25, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[12, "12", "r"]]], ["Khalid", [[12, "12", "r"], [13, "13", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["12 + 13 = ?", "12 + _ = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many stickers Noor has, then how many altogether.",
@@ -213,6 +222,219 @@
    "Step 1: 11 + 14 = 25.",
    "Step 2: 11 + 25 = 36."
   ],
-  "answer": "Noor has 25. Altogether 36."
+  "answer": "Noor has 25. Altogether 36.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + 14 = 25"]}], [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[25, "25", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + 25 = ?"]}], [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[25, "25", "b"]]]], {"right": "36"}]]}, {"k": "eq", "rows": ["11 + 25 = 36"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Noor has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["11", "14"], "q": "Find how many stickers Noor has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[11, "11", "r"], [14, "14", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["11", "14"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[11, "11", "r"], [14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + 14 = ?"]}], [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[25, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Hamad", [[11, "11", "r"]]], ["Noor", [[11, "11", "r"], [14, "14", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["11 + 14 = ?", "11 + _ = ?"]}]]
+ },
+ "pre-2": {
+  "goal": "We find: 42 + 30 = ?",
+  "steps": [
+   "Start at 42. 30 is 3 tens.",
+   "Jump on 3 tens. The ones digit stays 2.",
+   "So 42 + 30 = 72."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Start at 42.",
+   "Jump on 3 tens.",
+   "42 + 30 = 72."
+  ],
+  "answer": "42 + 30 = 72.",
+  "keep": [{"k": "line", "lo": 32, "hi": 82, "step": 10, "lab": [42], "pts": [[42, "start", "r"]]}, 0, {"k": "line", "lo": 32, "hi": 82, "step": 10, "lab": [42, 52, 62, 72], "jumps": [[42, 52, "+10"], [52, 62, "+10"], [62, 72, "+10"]], "ring": [72]}]
+ },
+ "pre-1": {
+  "goal": "We find: 3 tens + 4 tens = ? tens",
+  "steps": [
+   "Start with 3 tens.",
+   "Count on 4 more tens: 4, 5, 6, 7.",
+   "So 3 tens + 4 tens = 7 tens."
+  ],
+  "why": "3 + 4 = 7. We are counting tens.",
+  "say": [
+   "3 + 4 = 7.",
+   "3 tens + 4 tens = 7 tens."
+  ],
+  "answer": "3 tens + 4 tens = 7 tens.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 0, 0]}], ["eq", "3 tens + 4 tens = [?] tens", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 4, 0]}], ["eq", "3 tens + 4 tens = [?] tens", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 4, 0]}], ["eq", "3 tens + 4 tens = {b:7} tens", 30]]}]
+ },
+ "youdo-5": {
+  "goal": "We find the missing digits: ?2 + ?3 = 65.",
+  "steps": [
+   "Ones: 2 + 3 = 5. The ones are done.",
+   "65 has 6 tens. The two boxes must make 6.",
+   "Find 2 digits that make 6. More than one way works.",
+   "So 42 + 23 = 65 works. 12 + 53, 22 + 43, 32 + 33 and 52 + 13 work too."
+  ],
+  "why": "There is no exchange. The two tens digits make 6.",
+  "say": [
+   "2 + 3 = 5 ones.",
+   "The tens make 6.",
+   "42 + 23 = 65."
+  ],
+  "answer": "42 + 23 = 65 is one way. The tens digits make 6.",
+  "keep": [1, 2, 3, {"k": "eq", "rows": ["42 + 23 = 65", "12 + 53 = 65", "22 + 43 = 65", "32 + 33 = 65", "52 + 13 = 65"]}]
+ },
+ "ido-1": {
+  "goal": "We decide: is Bilal right that 21 + 46 = 58?",
+  "steps": [
+   "Ones: 1 + 6 = 7. Bilal has 8 ones.",
+   "Tens: 2 + 4 = 6. Bilal has 5 tens.",
+   "So 21 + 46 = 67, not 58. Circle No."
+  ],
+  "why": "6 tens and 7 ones is not 58.",
+  "say": [
+   "Ones: 1 + 6 = 7.",
+   "Tens: 2 + 4 = 6.",
+   "21 + 46 = 67."
+  ],
+  "answer": "No. 21 + 46 = 67.",
+  "pic": {
+   "fp": "rj8w1u",
+   "make": [
+    ["Build 21 and 46 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 1, {"lab": "21"}], ["b10", 0, 4, 6, {"lab": "46"}], {"gap": 60}]]}],
+    ["Build Bilal's number, 58, below.", {"k": "gk", "p": [["row", ["b10", 0, 2, 1, {"lab": "21"}], ["b10", 0, 4, 6, {"lab": "46"}], {"gap": 60}], ["b10", 0, 5, 8, {"lab": "58"}]]}],
+    ["Count the cubes. Count the rods. Is 58 the same?", "="]
+   ],
+   "see": [
+    ["Point to 21. Then point to 46.", {"k": "own", "marks": [["path", "M34 33H299V76H34Z", "g"], ["path", "M34 82H299V156H34Z", "b"]]}],
+    ["Count the ones: 1 one and 6 ones.", {"k": "own", "marks": [["path", "M176 33H299V156H176Z", "b"]]}],
+    ["Count the tens: 2 tens and 4 tens.", {"k": "own", "marks": [["path", "M34 33H168V156H34Z", "b"]]}],
+    ["Bilal's 58 has 5 tens and 8 ones. Is this the same?", [{"k": "own", "h": 140}, {"k": "pv", "cols": "T O", "rows": [["21", "21"], ["46", "46"], ["Bilal", "58"]]}]],
+    ["So circle Yes or No. Then write the right total.", [{"k": "own", "h": 160}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "21 + 46 = [?]", 32]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 11 + 36 = ? and 36 + 11 = ?",
+  "steps": [
+   "Ones: 1 + 6 = 7.",
+   "Tens: add 1 ten and 3 tens.",
+   "36 + 11 has the same 2 parts.",
+   "So 11 + 36 = 47 and 36 + 11 = 47. The order does not matter."
+  ],
+  "why": "The parts change places. The whole stays the same.",
+  "say": [
+   "The parts change places.",
+   "The whole stays the same.",
+   "Both totals are 47."
+  ],
+  "answer": "Both totals are 47. The order does not matter.",
+  "pic": {
+   "fp": "10fkz1e",
+   "make": [
+    ["Build 11. Then build 36.", {"k": "gk", "p": [["row", ["b10", 0, 1, 1, {"lab": "11"}], ["b10", 0, 3, 6, {"lab": "36"}], {"gap": 60}]]}],
+    ["Turn them around: 36 first, then 11.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "36"}], ["b10", 0, 1, 1, {"lab": "11"}], {"gap": 60}]]}],
+    ["Look at both ways. Are the rods and cubes the same?", {"k": "gk", "p": [["row", ["b10", 0, 1, 1, {"lab": "11"}], ["b10", 0, 3, 6, {"lab": "36"}], {"gap": 60}], ["row", ["b10", 0, 3, 6, {"lab": "36"}], ["b10", 0, 1, 1, {"lab": "11"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Point to the 2 parts: 11 and 36.", {"k": "own", "marks": [["ring", 2, 80, 64, 64], ["ring", 80, 80, 64, 64]], "crop": [-6, 0, 158, 150]}],
+    ["Draw a bar: 11, then 36.", {"k": "bar", "rows": [{"lab": "", "parts": [[11, "11", "r"], [36, "36", "b"]], "top": "?"}]}],
+    ["Turn it around: 36, then 11. Is the bar the same length?", {"k": "bar", "rows": [{"lab": "", "parts": [[11, "11", "r"], [36, "36", "b"]], "top": "?"}, {"lab": "", "parts": [[36, "36", "b"], [11, "11", "r"]]}]}],
+    ["Add the ones: 1 and 6. Then add the tens: 1 and 3.", {"k": "col", "op": "+", "rows": ["11", "36"], "ans": "?", "heads": true}],
+    ["So write both totals. Say if the order matters.", {"k": "eq", "rows": ["11 + 36 = ?", "36 + 11 = ?"]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: is Amna right that 31 + 14 = 54?",
+  "steps": [
+   "Ones: 1 + 4 = 5. Amna has 4 ones.",
+   "Tens: 3 + 1 = 4. Amna has 5 tens.",
+   "So 31 + 14 = 45, not 54. Circle No."
+  ],
+  "why": "Amna wrote the tens and the ones in the wrong places.",
+  "say": [
+   "Ones: 1 + 4 = 5.",
+   "Tens: 3 + 1 = 4.",
+   "31 + 14 = 45."
+  ],
+  "answer": "No. 31 + 14 = 45.",
+  "pic": {
+   "fp": "12sd9nq",
+   "make": [
+    ["Build 31 and 14 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 1, {"lab": "31"}], ["b10", 0, 1, 4, {"lab": "14"}], {"gap": 60}]]}],
+    ["Build Amna's number, 54, below.", {"k": "gk", "p": [["row", ["b10", 0, 3, 1, {"lab": "31"}], ["b10", 0, 1, 4, {"lab": "14"}], {"gap": 60}], ["b10", 0, 5, 4, {"lab": "54"}]]}],
+    ["Count the cubes. Count the rods. Is 54 the same?", "="]
+   ],
+   "see": [
+    ["Point to 31. Then point to 14.", {"k": "own", "marks": [["path", "M34 33H299V88H34Z", "g"], ["path", "M34 95H299V138H34Z", "b"]]}],
+    ["Count the ones: 1 one and 4 ones.", {"k": "own", "marks": [["path", "M176 33H299V138H176Z", "b"]]}],
+    ["Count the tens: 3 tens and 1 ten.", {"k": "own", "marks": [["path", "M34 33H168V138H34Z", "b"]]}],
+    ["Amna's 54 has 5 tens and 4 ones. Is this the same?", [{"k": "own", "h": 140}, {"k": "pv", "cols": "T O", "rows": [["31", "31"], ["14", "14"], ["Amna", "54"]]}]],
+    ["So circle Yes or No. Then write the right total.", [{"k": "own", "h": 160}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "31 + 14 = [?]", 32]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 34 + ? = 76",
+  "steps": [
+   "Ones: 4 and how many make 6? 4 + 2 = 6.",
+   "Tens: 3 and how many make 7? 3 + 4 = 7.",
+   "So we add 4 tens and 2 ones. 34 + 42 = 76."
+  ],
+  "why": "We find the missing ones and the missing tens.",
+  "say": [
+   "4 and 2 make 6.",
+   "3 and 4 tens make 7 tens.",
+   "34 + 42 = 76."
+  ],
+  "answer": "The missing number is 42. It is 4 tens and 2 ones.",
+  "pic": {
+   "fp": "1xmnk1r",
+   "make": [
+    ["Build 34: 3 rods and 4 cubes.", {"k": "gk", "p": [["b10", 0, 3, 4, {"lab": "34"}]]}],
+    ["Build 76 next to it.", {"k": "gk", "p": [["row", ["b10", 0, 3, 4, {"lab": "34"}], ["b10", 0, 7, 6, {"lab": "76"}], {"gap": 60}]]}],
+    ["Look at the cubes. 34 has 4. 76 has 6. How many more?", {"k": "gk", "p": [["row", ["b10", 0, 0, 4, {"lab": "4 ones"}], ["b10", 0, 0, 6, {"lab": "6 ones"}], {"gap": 60}]]}],
+    ["Look at the rods. 34 has 3. 76 has 7. How many more?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "3 tens"}], ["b10", 0, 7, 0, {"lab": "7 tens"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at 34. The box next to it is empty.", {"k": "own", "marks": [["path", "M285 -1H520V157H285Z", "b"]], "crop": [-4, -6, 532, 168]}],
+    ["The whole is 76. One part is 34. Find the other part.", [{"k": "own", "h": 150, "marks": [["path", "M285 -1H520V157H285Z", "b"]], "crop": [-4, -6, 532, 168]}, {"k": "bar", "rows": [{"lab": "", "parts": [[34, "34", "r"], [42, "?", "w"]], "top": "76"}]}]],
+    ["Look at the ones. 4 and how many make 6?", [{"k": "own", "h": 150, "marks": [["ring", 137, 30, 129, 57], ["path", "M285 -1H520V157H285Z", "b"]], "crop": [-4, -6, 532, 168]}, {"k": "pv", "cols": "T O", "rows": [["have", "34"], ["add", "??"], ["total", "76"]], "hl": ["O"]}]],
+    ["Look at the tens. 3 and how many make 7?", [{"k": "own", "h": 150, "marks": [["ring", 5, 30, 130, 57], ["path", "M285 -1H520V157H285Z", "b"]], "crop": [-4, -6, 532, 168]}, {"k": "pv", "cols": "T O", "rows": [["have", "34"], ["add", "??"], ["total", "76"]], "hl": ["T"]}]],
+    ["So draw the missing rods and cubes. Write the number.", [{"k": "own", "marks": [["path", "M285 -1H520V157H285Z", "b"]], "crop": [-4, -6, 532, 168]}, {"k": "eq", "rows": ["34 + ? = 76"]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 150, "marks": [["ring", 137, 30, 129, 57], ["path", "M285 -1H520V157H285Z", "b"]], "crop": [-4, -6, 532, 168]}, {"k": "pv", "cols": "T O", "rows": [["have", "34"], ["add", "??"], ["total", "76"]], "hl": ["O"]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 5, 30, 130, 57], ["path", "M285 -1H520V157H285Z", "b"]], "crop": [-4, -6, 532, 168]}, {"k": "pv", "cols": "T O", "rows": [["have", "34"], ["add", "??"], ["total", "76"]], "hl": ["T"]}],
+    [{"k": "own", "marks": [["path", "M285 -1H520V157H285Z", "b"], ["fill", 300, 22, 120, 16, "y"], ["fill", 300, 22, 120, 16, "y"], ["fill", 300, 22, 120, 16, "y"], ["path", "M300 22H420V38H300ZM312 22V38M324 22V38M336 22V38M348 22V38M360 22V38M372 22V38M384 22V38M396 22V38M408 22V38", "n"], ["fill", 300, 52, 120, 16, "y"], ["fill", 300, 52, 120, 16, "y"], ["fill", 300, 52, 120, 16, "y"], ["path", "M300 52H420V68H300ZM312 52V68M324 52V68M336 52V68M348 52V68M360 52V68M372 52V68M384 52V68M396 52V68M408 52V68", "n"], ["fill", 300, 82, 120, 16, "y"], ["fill", 300, 82, 120, 16, "y"], ["fill", 300, 82, 120, 16, "y"], ["path", "M300 82H420V98H300ZM312 82V98M324 82V98M336 82V98M348 82V98M360 82V98M372 82V98M384 82V98M396 82V98M408 82V98", "n"], ["fill", 300, 112, 120, 16, "y"], ["fill", 300, 112, 120, 16, "y"], ["fill", 300, 112, 120, 16, "y"], ["path", "M300 112H420V128H300ZM312 112V128M324 112V128M336 112V128M348 112V128M360 112V128M372 112V128M384 112V128M396 112V128M408 112V128", "n"], ["fill", 440, 22, 20, 20, "r"], ["fill", 440, 22, 20, 20, "r"], ["fill", 440, 22, 20, 20, "r"], ["path", "M440 22h20v20h-20Z", "n"], ["fill", 472, 22, 20, 20, "r"], ["fill", 472, 22, 20, 20, "r"], ["fill", 472, 22, 20, 20, "r"], ["path", "M472 22h20v20h-20Z", "n"]], "crop": [-4, -6, 532, 168]}, {"k": "gk", "p": [["eq", "34 + {b:42} = 76", 34]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: 13 + 45 = ? and 45 + 13 = ?",
+  "steps": [
+   "Ones: 3 + 5 = 8.",
+   "Tens: add 1 ten and 4 tens.",
+   "45 + 13 has the same 2 parts.",
+   "So 13 + 45 = 58 and 45 + 13 = 58. The order does not matter."
+  ],
+  "why": "The parts change places. The whole stays the same.",
+  "say": [
+   "The parts change places.",
+   "The whole stays the same.",
+   "Both totals are 58."
+  ],
+  "answer": "Both totals are 58. The order does not matter.",
+  "pic": {"fp": "b69gf4", "make": [["Build 13. Then build 45.", {"k": "gk", "p": [["row", ["b10", 0, 1, 3, {"lab": "13"}], ["b10", 0, 4, 5, {"lab": "45"}], {"gap": 60}]]}], ["Turn them around: 45 first, then 13.", {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 1, 3, {"lab": "13"}], {"gap": 60}]]}], ["Look at both ways. Are the rods and cubes the same?", {"k": "gk", "p": [["row", ["b10", 0, 1, 3, {"lab": "13"}], ["b10", 0, 4, 5, {"lab": "45"}], {"gap": 60}], ["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 1, 3, {"lab": "13"}], {"gap": 60}]]}]], "see": [["Point to the 2 parts: 13 and 45.", {"k": "own", "marks": [["ring", 2, 80, 64, 64], ["ring", 80, 80, 64, 64]], "crop": [-6, 0, 158, 150]}], ["Draw a bar: 13, then 45.", {"k": "bar", "rows": [{"lab": "", "parts": [[13, "13", "r"], [45, "45", "b"]], "top": "?"}]}], ["Turn it around: 45, then 13. Is the bar the same length?", {"k": "bar", "rows": [{"lab": "", "parts": [[13, "13", "r"], [45, "45", "b"]], "top": "?"}, {"lab": "", "parts": [[45, "45", "b"], [13, "13", "r"]]}]}], ["Add the ones: 3 and 5. Then add the tens: 1 and 4.", {"k": "col", "op": "+", "rows": ["13", "45"], "ans": "?", "heads": true}], ["So write both totals. Is the total the same?", {"k": "eq", "rows": ["13 + 45 = ?", "45 + 13 = ?"]}]]}
+ },
+ "youdo-7": {
+  "goal": "We find: how many marbles Yousef has, then how many altogether.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 21 and 15.",
+   "Draw a Compare bar. Sara’s bar is 21. Yousef’s bar is the same and 15 more. Both bars together are the ? box.",
+   "Step 1: Yousef has 15 more than Sara: 21 + 15 = 36.",
+   "Step 2: add Sara’s 21 and 36.",
+   "So 21 + 36 = 57. Yousef has 36 marbles. They have 57 marbles altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 21 + 15 = 36.",
+   "Step 2: 21 + 36 = 57."
+  ],
+  "answer": "Yousef has 36. Altogether 21 + 36 = 57.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = 36"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 36 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "57"}]]}, {"k": "eq", "rows": ["21 + 36 = 57"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Yousef has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["21", "15"], "q": "Find how many marbles Yousef has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["21", "15"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = ?", "21 + _ = ?"]}]]
  }
 }

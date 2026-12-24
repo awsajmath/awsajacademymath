@@ -50,50 +50,51 @@
   "goal": "We find: the parts altogether and the fraction that is blue.",
   "steps": [
    "Bar: 2 boxes for blue, 3 boxes for green.",
-   "Count all the boxes: 2 + 3 = 5.",
-   "Blue is 2 boxes out of 5.",
-   "So there are 5 parts altogether, and the fraction that is blue is 2/5."
+   "Count all the boxes: the whole.",
+   "Blue is the blue boxes over all the boxes.",
+   "So there are 2 + 3 = 5 parts altogether. The fraction that is blue is 2/5."
   ],
-  "why": "A fraction is a part over the whole, and the whole is all the parts.",
+  "why": "The whole is all the boxes. Blue is 2 of them.",
   "say": [
-   "Add the parts: the whole.",
-   "2 + 3 = 5 parts.",
-   "Blue is 2/5."
+   "2 blue, 3 green.",
+   "5 parts altogether.",
+   "Blue: 2/5."
   ],
   "answer": "There are 5 parts altogether. The fraction that is blue is 2/5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "green", "g"], [1, "green", "g"], [1, "green", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "green", "g"], [1, "green", "g"], [1, "green", "g"]], "top": "? parts"}]}, {"k": "eq", "rows": ["2 + 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "green", "g"], [1, "green", "g"], [1, "green", "g"]], "top": "5 parts"}]}, {"k": "eq", "rows": ["blue = 2 out of 5"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "blue", "b"], [1, "blue", "b"], [1, "green", "g"], [1, "green", "g"], [1, "green", "g"]], "top": "5 parts"}]}, {"k": "gk", "p": [["eq", "{b:5} parts,  blue = {b:2/5}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: red : yellow, the parts altogether and the fractions.",
   "steps": [
    "Bar: 3 boxes for red, 4 boxes for yellow.",
-   "Red to yellow: 3 : 4.",
-   "Count all the boxes: 3 + 4 = 7 parts.",
-   "Red is 3 boxes out of 7: 3/7.",
-   "Yellow is 4 boxes out of 7: 4/7.",
-   "So red : yellow is 3 : 4, there are 7 parts, red is 3/7."
+   "Red to yellow: the red number first.",
+   "Count all the boxes: the whole.",
+   "Red is the red boxes over all the boxes. Yellow is the yellow boxes over all the boxes.",
+   "So red : yellow = 3 : 4. There are 3 + 4 = 7 parts. Red is 3/7, yellow is 4/7."
   ],
-  "why": "A ratio compares part to part; a fraction compares a part to the whole.",
+  "why": "The whole is all the boxes. A fraction is the part over the whole.",
   "say": [
-   "Ratio: part to part.",
-   "Fraction: part of the whole.",
-   "3 + 4 = 7.",
-   "Red is 3/7."
+   "3 red, 4 yellow.",
+   "7 parts altogether.",
+   "Red 3/7, yellow 4/7."
   ],
-  "answer": "red : yellow = 3 : 4. There are 7 parts altogether. Red is 3/7 (yellow is 4/7)."
+  "answer": "red : yellow = 3 : 4. There are 7 parts altogether. Red is 3/7 (yellow is 4/7).",
+  "keep": [0, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "red"], [3, 6, "yellow"]]}]}, {"k": "eq", "rows": ["red : yellow = ? : ?"]}], {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "red"], [3, 6, "yellow"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "red"], [3, 6, "yellow"]], "top": "?"}]}, {"k": "eq", "rows": ["red = 3/?", "yellow = 4/?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "red"], [3, 6, "yellow"]], "top": "7"}]}, {"k": "eq", "rows": ["red : yellow = 3 : 4", "red = 3/7", "yellow = 4/7"], "size": 30}]],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "red"], [3, 6, "yellow"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "red"], [3, 6, "yellow"]], "top": "?"}]}, {"k": "eq", "rows": ["red = 3/?"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "red"], [3, 6, "yellow"]], "top": "?"}]}, {"k": "eq", "rows": ["red : yellow = ? : ?", "red = ?"], "size": 32}]]
  },
  "ido-2": {
   "goal": "We find: apples : pears.",
   "steps": [
    "Bar of 9 equal boxes: the whole.",
    "Shade 4 boxes for the apples.",
-   "Pears are the rest: 9 − 4 = 5 boxes.",
-   "So apples : pears = 4 : 5."
+   "The pears are the rest of the boxes.",
+   "So pears: 9 − 4 = 5. apples : pears = 4 : 5."
   ],
-  "why": "The whole is 9 parts, so the apples and pears together make 9.",
+  "why": "4/9 is 4 parts of 9. The rest are pears.",
   "say": [
-   "The whole is 9 parts.",
-   "Pears: 9 − 4 = 5.",
+   "9 boxes in all.",
+   "4 shaded for apples.",
    "Apples to pears: 4 : 5."
   ],
   "answer": "apples : pears = 4 : 5"
@@ -102,99 +103,472 @@
   "goal": "We find: the parts altogether in 2 : 3.",
   "steps": [
    "Bar: 2 boxes, then 3 boxes.",
-   "Count all the boxes: 2 + 3 = 5.",
-   "So 2 : 3 has 5 parts altogether."
+   "Count all the boxes.",
+   "So 2 : 3 has 2 + 3 = 5 parts altogether."
   ],
-  "why": "The whole is all the parts added together.",
+  "why": "Each number in the ratio is a number of equal parts.",
   "say": [
-   "Add the parts.",
-   "2 + 3 = 5.",
-   "2 : 3 has 5 parts."
+   "2 boxes, then 3 boxes.",
+   "Count them all.",
+   "5 parts altogether."
   ],
-  "answer": "5 parts altogether."
+  "answer": "5 parts altogether.",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "top": "5"}]}, {"k": "eq", "rows": ["2 + 3 = 5"]}]]
  },
  "wedo-1": {
   "goal": "We find: the fraction of the whole for A, B and C.",
   "steps": [
    "Bar: 1 box for A, 2 for B, 4 for C.",
-   "Count all the boxes: 1 + 2 + 4 = 7.",
-   "A is 1 box out of 7: 1/7.",
-   "B is 2 boxes out of 7: 2/7.",
-   "C is 4 boxes out of 7: 4/7.",
-   "So A = 1/7, B = 2/7, C = 4/7."
+   "Count all the boxes: the denominator.",
+   "Each part goes over all the boxes.",
+   "So 1 + 2 + 4 = 7. A = 1/7, B = 2/7, C = 4/7."
   ],
-  "why": "Each fraction is a part over the whole, and the whole is all 7 parts.",
+  "why": "The whole is all the boxes. Each part is a fraction of it.",
   "say": [
-   "Add all the parts: 7.",
-   "A is 1/7.",
-   "B is 2/7.",
-   "C is 4/7."
+   "1, 2 and 4 boxes.",
+   "7 boxes in all.",
+   "1/7, 2/7, 4/7."
   ],
-  "answer": "A = 1/7, B = 2/7, C = 4/7"
+  "answer": "A = 1/7, B = 2/7, C = 4/7",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 0, "A"], [1, 2, "B"], [3, 6, "C"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 0, "A"], [1, 2, "B"], [3, 6, "C"]], "top": "?"}]}, {"k": "eq", "rows": ["A = 1/?", "B = 2/?", "C = 4/?"], "size": 28}], [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 0, "A"], [1, 2, "B"], [3, 6, "C"]], "top": "7"}]}, {"k": "eq", "rows": ["A = 1/7", "B = 2/7", "C = 4/7"], "size": 28}]],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 0, "A"], [1, 2, "B"], [3, 6, "C"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 0, "A"], [1, 2, "B"], [3, 6, "C"]], "top": "?"}]}, {"k": "eq", "rows": ["A = 1/?", "B = 2/?", "C = 4/?"], "size": 28}], [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 0, "A"], [1, 2, "B"], [3, 6, "C"]], "top": "?"}]}, {"k": "eq", "rows": ["A = ?", "B = ?", "C = ?"], "size": 28}]]
  },
  "youdo-2": {
   "goal": "We find: the parts altogether in green : purple.",
   "steps": [
    "Bar: 2 boxes for green, 5 boxes for purple.",
-   "Count all the boxes: 2 + 5 = 7.",
-   "So there are 7 parts altogether."
+   "Count all the boxes.",
+   "So there are 2 + 5 = 7 parts altogether."
   ],
-  "why": "The whole is all the parts added together.",
+  "why": "Each number in the ratio is a number of equal parts.",
   "say": [
-   "Add the parts.",
-   "2 + 5 = 7.",
-   "There are 7 parts."
+   "2 green, 5 purple.",
+   "Count them all.",
+   "7 parts altogether."
   ],
-  "answer": "There are 7 parts altogether."
+  "answer": "There are 7 parts altogether.",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 1, "green"], [2, 6, "purple"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 1, "green"], [2, 6, "purple"]], "top": "7"}]}, {"k": "eq", "rows": ["2 + 5 = 7"]}]],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 1, "green"], [2, 6, "purple"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 1, "green"], [2, 6, "purple"]], "top": "?"}]}, {"k": "eq", "rows": ["2 + 5 = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: the fraction that is girls.",
   "steps": [
    "Bar: 4 boxes for boys, 5 boxes for girls.",
-   "Count all the boxes: 4 + 5 = 9.",
-   "Girls are 5 boxes out of 9.",
-   "So the fraction that is girls is 5/9."
+   "Count all the boxes: the denominator.",
+   "Girls are the girls boxes over all the boxes.",
+   "So 4 + 5 = 9. The fraction that is girls is 5/9."
   ],
-  "why": "A fraction is a part over the whole, and the whole is all 9 parts.",
+  "why": "The whole is all the boxes. Girls are 5 of them.",
   "say": [
-   "The whole: 4 + 5 = 9.",
-   "Girls are 5 of 9.",
-   "Girls are 5/9."
+   "4 boys, 5 girls.",
+   "9 parts in all.",
+   "Girls: 5/9."
   ],
-  "answer": "The fraction that is girls is 5/9."
+  "answer": "The fraction that is girls is 5/9.",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 3, "boys"], [4, 8, "girls"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 3, "boys"], [4, 8, "girls"]], "top": "?"}]}, {"k": "eq", "rows": ["girls = 5/?"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 3, "boys"], [4, 8, "girls"]], "top": "9"}]}, {"k": "eq", "rows": ["4 + 5 = 9", "girls = 5/9"], "size": 32}]],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 3, "boys"], [4, 8, "girls"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 3, "boys"], [4, 8, "girls"]], "top": "?"}]}, {"k": "eq", "rows": ["girls = 5/?"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 3, "boys"], [4, 8, "girls"]], "top": "?"}]}, {"k": "eq", "rows": ["girls = ?"]}]]
  },
  "youdo-4": {
   "goal": "We find: red : white.",
   "steps": [
    "Bar of 7 equal boxes: the whole.",
    "Shade 2 boxes for the red cars.",
-   "White cars are the rest: 7 − 2 = 5 boxes.",
-   "So red : white = 2 : 5."
+   "The white cars are the rest of the boxes.",
+   "So white: 7 − 2 = 5. red : white = 2 : 5."
   ],
-  "why": "The whole is 7 parts, so the red and white cars together make 7.",
+  "why": "2/7 is 2 parts of 7. The rest are white.",
   "say": [
-   "The whole is 7 parts.",
-   "White: 7 − 2 = 5.",
+   "7 boxes in all.",
+   "2 shaded for red.",
    "Red to white: 2 : 5."
   ],
-  "answer": "red : white = 2 : 5"
+  "answer": "red : white = 2 : 5",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "7"}]}, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "red"]], "top": "7"}]}, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "red"], [2, 6, "white: ?"]], "top": "7"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "red: 2"], [2, 6, "white: 5"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = 5", "red : white = 2 : 5"], "size": 32}]],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "red"]], "top": "7"}]}, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "red: ?"], [2, 6, "white: ?"]], "top": "7"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "red"], [2, 6, "white"]], "top": "7"}]}, {"k": "eq", "rows": ["red : white = ? : ?"]}]]
  },
  "warm-3": {
   "goal": "We find: 3,605 + 2,798.",
   "steps": [
    "Write 3,605 and 2,798 in columns, ones under ones.",
-   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. Write 3.",
-   "Tens: 0 + 9 + 1 = 10. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 6 + 7 + 1 = 14. Exchange 10 hundreds for 1 thousand.",
-   "So thousands: 3 + 2 + the exchanged 1 = 6. 3,605 + 2,798 = 6,403."
+   "Ones: 5 + 8 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 0 + 9 + the exchanged 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 6 + 7 + the exchanged 1 = 14. Write 4. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 3 + 2 + the exchanged 1 = 6. Write 6.",
+   "So 3,605 + 2,798 = 6,403."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "3 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "3,605 + 2,798 = 6,403."
   ],
   "answer": "3,605 + 2,798 = 6,403."
+ },
+ "exit-1": {
+  "goal": "We decide: is 1 : 2 the same as 1/2?",
+  "steps": [
+   "1 : 2 means 1 part and 2 parts.",
+   "Count the whole: 1 + 2 = 3 parts.",
+   "The first part is 1 out of 3 parts.",
+   "So the first part is 1/3, not 1/2. Circle False, because there are 3 parts."
+  ],
+  "why": "A ratio compares part with part. A fraction compares a part with the whole.",
+  "say": [
+   "Count all the parts.",
+   "1 out of 3 is 1/3."
+  ],
+  "answer": "False, because there are 3 parts in the whole. The first part is 1/3.",
+  "pic": {
+   "fp": "1ssik78",
+   "make": [
+    ["Take 1 red cube and 2 blue cubes. This is the ratio 1 : 2.", {"k": "arr", "r": 1, "c": 3, "as": "cube", "cuts": [1]}],
+    ["Snap them into one tower. Count all the cubes in the tower.", {"k": "bar", "rows": [{"top": "whole: ?", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]]}]}],
+    ["Build a tower that is 1/2 red. It needs 1 red cube out of 2. Is it the same?", {"k": "arr", "r": 1, "c": 2, "as": "cube", "cuts": [1]}]
+   ],
+   "see": [
+    ["Draw the ratio 1 : 2. Color 1 part red and 2 parts blue.", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]], "under": [[0, 0, "1"], [1, 2, "2"]]}]}],
+    ["The fraction looks at the whole bar. Count all the parts: 1 + 2.", {"k": "bar", "rows": [{"top": "whole: 1 + 2 parts", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]], "under": [[0, 0, "1"], [1, 2, "2"]]}]}],
+    ["Draw 1/2 on a bar of the same length. Compare the red parts.", {"k": "bar", "rows": [{"lab": "1 : 2", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]]}, {"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}]}],
+    ["So circle True or False. Write how many parts are in the whole to explain.", [{"k": "bar", "rows": [{"lab": "1 : 2", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]]}, {"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}]}, {"k": "eq", "rows": ["first part = [1/?]"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is Laith right?",
+  "steps": [
+   "1 : 2 means 1 red part and 2 blue parts.",
+   "Count the whole: 1 + 2 = 3 parts.",
+   "Red is 1 out of 3 parts: 1/3.",
+   "So 1/3 is not 1/2. Circle False."
+  ],
+  "why": "The bottom number of a fraction counts all the parts, not only the other color.",
+  "say": [
+   "Count all the parts.",
+   "Red is 1 out of 3.",
+   "1/3 is not 1/2."
+  ],
+  "answer": "False. 1 : 2 has 3 parts, so the first part is 1/3.",
+  "pic": {
+   "fp": "3bwl4w",
+   "make": [
+    ["Laith's ratio is 1 : 2. Put down 1 red counter and 2 blue counters.", {"k": "arr", "r": 1, "c": 3, "cuts": [1]}],
+    ["Fold a paper circle into 3 equal parts, one for each counter. Color 1 part.", {"k": "frac", "items": [[1, 3, "1 : 2"]], "as": "circle"}],
+    ["Fold another circle in half. Color 1/2. Put them side by side. Are they the same?", {"k": "frac", "items": [[1, 3, "1 : 2"], [1, 2, "1/2"]], "as": "circle"}]
+   ],
+   "see": [
+    ["Laith sees a 1 and a 2 and writes 1/2. Draw 1/2: 2 equal parts, 1 red.", {"k": "bar", "rows": [{"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}]}],
+    ["Now draw 1 : 2 on a bar of the same length: 1 red part and 2 blue parts.", {"k": "bar", "rows": [{"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}, {"lab": "1 : 2", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]]}]}],
+    ["Count all the parts in the 1 : 2 bar. The 2 is only the blue parts, not the whole.", {"k": "bar", "rows": [{"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}, {"lab": "1 : 2", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]], "under": [[0, 2, "whole: ? parts"]]}]}],
+    ["So compare the red parts. Circle True or False.", {"k": "bar", "rows": [{"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}, {"lab": "1 : 2", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]], "under": [[0, 2, "whole: ? parts"]]}]}]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-5": {
+  "goal": "We find: all the true sentences for 3 : 5.",
+  "steps": [
+   "Count the whole: 3 + 5 = 8 parts. c) is true.",
+   "The first part is 3 out of 8: 3/8. a) is true.",
+   "3/5 does not use the whole. b) is not true.",
+   "The second part is 5 out of 8: 5/8. d) is true.",
+   "So circle a), c) and d)."
+  ],
+  "why": "The bottom number of the fraction is all the parts together.",
+  "say": [
+   "3 and 5 make 8 parts.",
+   "The first part is 3/8.",
+   "The second part is 5/8."
+  ],
+  "answer": "a), c) and d) are true.",
+  "pic": {
+   "fp": "t8omt7",
+   "make": [
+    ["Take 3 red cubes and 5 blue cubes. Red is the first part. Blue is the second part.", {"k": "arr", "r": 1, "c": 8, "as": "cube", "cuts": [3]}],
+    ["Snap them into one tower. The whole tower is the bottom number of the fraction.", {"k": "bar", "rows": [{"top": "whole: ?", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}],
+    ["Count the red cubes out of the whole tower. Then count the blue cubes out of the whole.", {"k": "bar", "rows": [{"top": "whole: ?", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 2, "red"], [3, 7, "blue"]]}]}]
+   ],
+   "see": [
+    ["Draw 3 : 5. Color 3 red parts and 5 blue parts.", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 2, "3"], [3, 7, "5"]]}]}],
+    ["Look at c). Count all the parts in the bar.", {"k": "bar", "rows": [{"top": "3 + 5 parts", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 2, "3"], [3, 7, "5"]]}]}],
+    ["Look at a) and b). The first part is red. Compare it with 3/8 and 3/5.", {"k": "bar", "rows": [{"lab": "3 : 5", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "a) 3/8", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "b) 3/5", "parts": [[1.6, "", "y"], [1.6, "", "y"], [1.6, "", "y"], [1.6, "", "w"], [1.6, "", "w"]]}]}],
+    ["Look at d). The second part is blue. Slide 5/8 under the blue parts.", {"k": "bar", "rows": [{"lab": "3 : 5", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "d) 5/8", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}],
+    ["So circle every sentence that is true for the ratio 3 : 5.", {"k": "cards", "items": ["a) first part 3/8", "b) first part 3/5", "c) 8 parts", "d) second part 5/8"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "2 : 3 has 2 + 3 = 5 parts. The first part is 2/5. True.",
+   "1 : 1 has 1 + 1 = 2 parts. Each part is 1/2. True.",
+   "1 : 2 : 3 has 1 + 2 + 3 = 6 parts. The last part is 3/6, not 3/5. False.",
+   "So the answers are True, True, False."
+  ],
+  "why": "Add all the parts of the ratio to find the bottom number.",
+  "say": [
+   "Add all the parts.",
+   "5 parts, 2 parts, 6 parts."
+  ],
+  "answer": "True. True. False: the last part is 3/6.",
+  "pic": {
+   "fp": "1wqbu2j",
+   "make": [
+    ["Build 2 : 3 with 2 red and 3 blue cubes. Count the whole tower. Is red 2/5 of it?", {"k": "arr", "r": 1, "c": 5, "as": "cube", "cuts": [2]}],
+    ["Build 1 : 1 with 1 red and 1 blue cube. Count the whole. Is each part 1/2?", {"k": "arr", "r": 1, "c": 2, "as": "cube", "cuts": [1]}],
+    ["Build 1 : 2 : 3 with 3 colors. Count the whole tower. Is green 3/5 of it?", {"k": "arr", "r": 1, "c": 6, "as": "cube", "cuts": [1, 3]}]
+   ],
+   "see": [
+    ["Draw 2 : 3. Draw 2/5 under it. Compare the first part with 2/5.", {"k": "bar", "rows": [{"lab": "2 : 3", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "2/5", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Draw 1 : 1. Draw 1/2 under it. Compare one part with 1/2.", {"k": "bar", "rows": [{"lab": "1 : 1", "parts": [[1, "", "r"], [1, "", "b"]]}, {"lab": "1/2", "parts": [[1, "", "y"], [1, "", "w"]]}]}],
+    ["Draw 1 : 2 : 3. The last part is green. Draw 3/5 under it. Compare the lengths.", {"k": "bar", "rows": [{"lab": "1 : 2 : 3", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "3/5", "parts": [[1.2, "", "w"], [1.2, "", "w"], [1.2, "", "y"], [1.2, "", "y"], [1.2, "", "y"]]}]}],
+    ["Count all the parts in 1 : 2 : 3. They all belong to the whole.", {"k": "bar", "rows": [{"top": "whole: 1 + 2 + 3 parts", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 0, "1"], [1, 2, "2"], [3, 5, "3"]]}]}],
+    ["So circle True or False for each sentence.", {"k": "eq", "rows": ["2 : 3    first part 2/5", "1 : 1    each part 1/2", "1 : 2 : 3    last part 3/5"], "size": 30}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"lab": "2 : 3", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "2/5", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]},
+    {"k": "bar", "rows": [{"lab": "1 : 1", "parts": [[1, "", "r"], [1, "", "b"]]}, {"lab": "1/2", "parts": [[1, "", "y"], [1, "", "w"]]}]},
+    {"k": "bar", "rows": [{"lab": "1 : 2 : 3", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "3/5", "parts": [[1.2, "", "w"], [1.2, "", "w"], [1.2, "", "y"], [1.2, "", "y"], [1.2, "", "y"]]}]},
+    {"k": "tab", "head": ["ratio", "card says", "we found", "answer"], "rows": [["2 : 3", "first: 2/5", "2/5", "True"], ["1 : 1", "each: 1/2", "1/2", "True"], ["1 : 2 : 3", "last: 3/5", "3/6", "False"]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the fraction that is juice, and how much juice there is.",
+  "steps": [
+   "1 : 3 has 1 + 3 = 4 parts.",
+   "Juice is 1 of the 4 parts.",
+   "The whole drink is 400 ml. Share it into 4 equal parts.",
+   "So 1/4 of the drink is juice. 400 ÷ 4 = 100. There are 100 ml of juice."
+  ],
+  "why": "All the parts together make the whole drink.",
+  "say": [
+   "1 and 3 make 4 parts.",
+   "Juice is 1/4.",
+   "400 ÷ 4 = 100."
+  ],
+  "answer": "1/4 of the drink is juice. There are 100 ml of juice.",
+  "pic": {
+   "fp": "unwl70",
+   "make": [
+    ["Put out 4 equal cups: 1 cup of juice and 3 cups of water. This is 1 : 3.", {"k": "cards", "items": ["juice", "water", "water", "water"], "now": [0]}],
+    ["Pour all the cups into one jug. The drink is 400 ml.", {"k": "jug", "jugs": [{"max": 400, "step": 100, "lev": 400, "unit": "ml", "t": "drink"}]}],
+    ["Share the 400 ml back into 4 equal cups. How much is in the juice cup?", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "? ml", "names": ["juice", "water", "water", "water"], "ring": [0]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 1 : 3 and 400 ml.", {"k": "story", "nums": ["1 : 3", "400 ml"], "q": "What fraction is juice? How much juice is there?"}],
+    ["Draw 1 part for juice and 3 equal parts for water.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 0, "juice"], [1, 3, "water"]]}]}],
+    ["Count all the parts. That is the bottom number. Juice is 1 of these parts.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "1 + 3 parts", "under": [[0, 0, "juice"], [1, 3, "water"]]}]}],
+    ["The whole bar is 400 ml. Share 400 into equal parts: 400 ÷ 4.", {"k": "bar", "rows": [{"parts": [[1, "?", "o"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "400 ml", "under": [[0, 0, "juice"], [1, 3, "water"]]}]}],
+    ["So write the fraction that is juice. Then write how many ml are in the juice part.", [{"k": "bar", "rows": [{"parts": [[1, "?", "o"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "400 ml", "under": [[0, 0, "juice"], [1, 3, "water"]]}]}, {"k": "eq", "rows": ["juice = [1/?] of the drink"]}]]
+   ]
+  },
+  "fill": ["100", "100", "100", "100", "4"]
+ },
+ "pre-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the equal parts. There are 4.",
+   "Count the shaded parts. Write that number on top.",
+   "So 3 of the 4 parts are shaded. Circle a) 3/4."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the shaded parts.",
+  "say": [
+   "4 equal parts altogether.",
+   "3 parts are shaded.",
+   "That is 3 fourths."
+  ],
+  "answer": "3/4 of the bar is shaded.",
+  "pic": {
+   "fp": "1bp7f2m",
+   "see": [
+    ["Look at the bar. All the parts are the same size. How many parts are there?", {"k": "own", "marks": []}],
+    ["There are 4 equal parts. Write 4 under the line. Now look at the blue parts.", [{"k": "own", "marks": [["path", "M6,6 H198 V70 H6 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["shaded = ?/4"]}]],
+    ["So count the blue parts. Write that number over 4. Circle the fraction.", [{"k": "own", "marks": [["path", "M6,6 H198 V70 H6 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["shaded = ?/4"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "pre-1": {
+  "goal": "We find: the ratio of red to blue.",
+  "steps": [
+   "Red comes first in the ratio. There are 2 red circles.",
+   "Blue comes second. Count the blue circles.",
+   "So there are 5 blue circles. red : blue = 2 : 5."
+  ],
+  "why": "A ratio compares two numbers. The order must match the words.",
+  "say": [
+   "Red comes first.",
+   "2 red to 5 blue.",
+   "The ratio is 2 to 5."
+  ],
+  "answer": "red : blue = 2 : 5.",
+  "pic": {
+   "fp": "h848nq",
+   "see": [
+    ["Look at the circles. The ratio is red : blue. Red comes first. How many are red?", {"k": "own", "marks": [["path", "M2,2 H108 V54 H2 Z", "r"]]}],
+    ["2 circles are red. Write 2 first. Now look at the blue row.", [{"k": "own", "marks": [["path", "M2,60 H270 V112 H2 Z", "r"]], "h": 160}, {"k": "eq", "rows": ["red : blue = 2 : ?"]}]],
+    ["So count the blue circles. Write that number after the 2.", [{"k": "own", "marks": [["path", "M2,60 H270 V112 H2 Z", "r"]], "h": 160}, {"k": "eq", "rows": ["red : blue = 2 : ?"]}]]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "ido-1": {
+  "goal": "We decide: is blue 1/2 of the bar?",
+  "steps": [
+   "The ratio is 1 blue part to 2 green parts.",
+   "Find the whole bar: 1 + 2 = 3.",
+   "1/2 means 1 of 2 equal parts. This bar has 3 equal parts.",
+   "So blue is 1 of 3 parts. Blue is 1/3, not 1/2."
+  ],
+  "why": "A ratio compares the parts. A fraction compares a part with the whole.",
+  "say": [
+   "Add the parts first.",
+   "The whole is 3 parts.",
+   "Blue is 1 third."
+  ],
+  "answer": "No. There are 3 parts altogether, so blue is 1/3 of the bar.",
+  "pic": {
+   "fp": "qzz8u7",
+   "make": [
+    ["Put 1 blue counter and 2 green counters in one row. How many are there altogether?", {"k": "gk", "p": [["cu", [[1, "b"], [2, "g"]], {"per": 11}]]}],
+    ["There are 3 counters. Now take 2 paper strips of the same length. Fold one into 2 halves.", [{"k": "gk", "p": [["cu", [[1, "b"], [2, "g"]], {"per": 11}]]}, {"k": "bar", "rows": [{"n": [2, 3, "1/2", "w"]}]}]],
+    ["Fold the other strip into 3 equal parts. Color 1 blue and 2 green. Does the blue part fill 1 half?", {"k": "bar", "rows": [{"n": [2, 3, "1/2", "w"]}, {"parts": [[2, "blue", "b"], [2, "green", "g"], [2, "green", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. It has 1 blue part and 2 green parts. 1 + 2 = ?", {"k": "own", "marks": []}],
+    ["1 + 2 = 3. The whole bar is 3 equal parts. Where is the middle of the bar?", {"k": "own", "marks": [["fill", 120, 2, 170, 30, "w"], ["t", 201, 18, "the whole = 3 parts", "n", 24]]}],
+    ["The red line is the middle. Does the blue part reach it?", {"k": "own", "marks": [["fill", 120, 2, 170, 30, "w"], ["t", 201, 18, "the whole = 3 parts", "n", 24], ["line", 201, 36, 201, 98, "r"], ["line", 201, 136, 201, 182, "r"]]}],
+    ["Now look at the blue part. How many of the 3 parts are blue?", {"k": "own", "marks": [["fill", 120, 2, 170, 30, "w"], ["t", 201, 18, "the whole = 3 parts", "n", 24], ["path", "M6,46 H136 V176 H6 Z", "r"]]}],
+    ["So choose yes or no. Then write the fraction that is blue.", [{"k": "own", "marks": [["fill", 120, 2, 170, 30, "w"], ["t", 201, 18, "the whole = 3 parts", "n", 24], ["path", "M6,46 H136 V176 H6 Z", "r"]], "h": 160}, {"k": "cards", "items": ["Yes", "No", "blue = ?/3"]}]]
+   ]
+  },
+  "fill": ["1"]
+ },
+ "wedo-0": {
+  "goal": "We find: the fraction that is green.",
+  "steps": [
+   "2 circles are green and 3 are purple.",
+   "Find the whole: 2 + 3 = 5. There are 5 parts altogether.",
+   "Green goes on top. The whole goes on the bottom.",
+   "So 2 of the 5 parts are green. The fraction is 2/5."
+  ],
+  "why": "The bottom number is the whole: green and purple together.",
+  "say": [
+   "2 green and 3 purple.",
+   "5 parts altogether.",
+   "Green is 2 fifths."
+  ],
+  "answer": "There are 5 parts altogether. The fraction that is green is 2/5.",
+  "pic": {
+   "fp": "1k92wqz",
+   "make": [
+    ["Put 2 green counters and 3 purple counters in one row. How many are there altogether?", {"k": "gk", "p": [["cu", [[2, "g"], [3, "p"]], {"per": 11}]]}],
+    ["There are 5 counters. This is the whole. Write 5 on the bottom.", [{"k": "gk", "p": [["cu", [[2, "g"], [3, "p"]], {"per": 11}]]}, {"k": "eq", "rows": ["green = ?/5"]}]],
+    ["Move the green counters up to their own row. How many of the 5 are green?", [{"k": "gk", "p": [["col", ["cu", [[2, "g"]], {"per": 11}], ["cu", [[3, "p"]], {"per": 11}]]]}, {"k": "eq", "rows": ["green = ?/5"]}]]
+   ],
+   "see": [
+    ["Look at the circles. Green and purple together make the whole. How many circles are there?", {"k": "own", "marks": []}],
+    ["There are 5 circles. Draw a bar with 5 equal parts, 1 for each circle.", [{"k": "own", "marks": [], "h": 160}, {"k": "bar", "rows": [{"n": [5, 1, " ", "w"], "top": "the whole: 5"}]}]],
+    ["Look at the green circles. How many parts of the bar do we color green?", [{"k": "own", "marks": [["path", "M3,3 H133 V65 H3 Z", "r"]], "h": 160}, {"k": "bar", "rows": [{"n": [5, 1, " ", "w"], "top": "the whole: 5"}]}]],
+    ["2 circles are green. Color 2 parts green. The other 3 parts are purple.", [{"k": "own", "marks": [["path", "M3,3 H133 V65 H3 Z", "r"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[1, " ", "g"], [1, " ", "g"], [1, " ", "p"], [1, " ", "p"], [1, " ", "p"]], "top": "the whole: 5"}]}]],
+    ["So write the green parts over all the parts.", [{"k": "own", "marks": [["path", "M3,3 H133 V65 H3 Z", "r"]], "h": 160}, {"k": "eq", "rows": ["green = ?/?"]}]]
+   ]
+  },
+  "fill": ["2", "5"]
+ },
+ "wedo-3": {
+  "goal": "We find: the ratio of blue to white.",
+  "steps": [
+   "1/4 is blue. The whole has 4 equal parts, and 1 part is blue.",
+   "The rest is white: 4 − 1 = 3.",
+   "The order is blue first, then white.",
+   "So blue : white = 1 : 3. Circle b)."
+  ],
+  "why": "In 1/4, the 4 is the whole bar. In the ratio, the second number is only the white parts.",
+  "say": [
+   "The whole is 4 parts.",
+   "1 is blue. 3 are white.",
+   "Blue to white is 1 to 3."
+  ],
+  "answer": "b) 1 : 3",
+  "pic": {
+   "fp": "yfzmjv",
+   "make": [
+    ["Fold a paper strip into 4 equal parts. Color 1 part blue. That is 1/4.", {"k": "bar", "rows": [{"n": [4, 1, " ", "b"], "shade": 1}]}],
+    ["Cut the parts. Put blue in one row and white in the other row. How many are white?", {"k": "bar", "rows": [{"parts": [[1, " ", "b"]], "lab": "blue"}, {"parts": [[1, " ", "w"], [1, " ", "w"], [1, " ", "w"]], "lab": "white"}]}],
+    ["There are 3 white parts. Now write blue first, then white.", [{"k": "bar", "rows": [{"parts": [[1, " ", "b"]], "lab": "blue"}, {"parts": [[1, " ", "w"], [1, " ", "w"], [1, " ", "w"]], "lab": "white"}]}, {"k": "eq", "rows": ["blue : white = ? : ?"]}]]
+   ],
+   "see": [
+    ["Look at the bar. 1 of the 4 equal parts is blue. How many parts are white?", {"k": "own", "marks": []}],
+    ["3 parts are white. Look at a). It says 1 blue and 4 white. Does it match the bar?", [{"k": "own", "marks": [["t", 41, 41, "1", "w", 30], ["t", 111, 41, "1", "n", 30], ["t", 181, 41, "2", "n", 30], ["t", 251, 41, "3", "n", 30]], "h": 150}, {"k": "cards", "items": ["a) 1 : 4", "b) 1 : 3", "c) 3 : 1"], "now": [0]}]],
+    ["Look at b). It says 1 blue and 3 white. Does it match the bar?", [{"k": "own", "marks": [["t", 41, 41, "1", "w", 30], ["t", 111, 41, "1", "n", 30], ["t", 181, 41, "2", "n", 30], ["t", 251, 41, "3", "n", 30]], "h": 150}, {"k": "cards", "items": ["a) 1 : 4", "b) 1 : 3", "c) 3 : 1"], "now": [1]}]],
+    ["Look at c). It says 3 blue and 1 white. Does it match the bar?", [{"k": "own", "marks": [["t", 41, 41, "1", "w", 30], ["t", 111, 41, "1", "n", 30], ["t", 181, 41, "2", "n", 30], ["t", 251, 41, "3", "n", 30]], "h": 150}, {"k": "cards", "items": ["a) 1 : 4", "b) 1 : 3", "c) 3 : 1"], "now": [2]}]],
+    ["So circle the ratio that matches the bar. Blue comes first.", [{"k": "own", "marks": [["t", 41, 41, "1", "w", 30], ["t", 111, 41, "1", "n", 30], ["t", 181, 41, "2", "n", 30], ["t", 251, 41, "3", "n", 30]], "h": 150}, {"k": "cards", "items": ["a) 1 : 4", "b) 1 : 3", "c) 3 : 1"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the ratio, and the fraction that is red.",
+  "steps": [
+   "There is 1 red circle and there are 3 yellow circles.",
+   "Write red first, then yellow. The ratio is 1 : 3.",
+   "Find the whole: 1 + 3 = 4.",
+   "So red to yellow is 1 : 3, and the fraction that is red is 1/4."
+  ],
+  "why": "The ratio compares red with yellow. The fraction compares red with the whole.",
+  "say": [
+   "Red to yellow is 1 to 3.",
+   "The whole is 4.",
+   "Red is 1 fourth."
+  ],
+  "answer": "Red to yellow is 1 : 3. The fraction that is red is 1/4.",
+  "pic": {
+   "fp": "dulvcg",
+   "make": [
+    ["Put 1 red counter in the top row. Put 3 yellow counters under it. How many yellow for 1 red?", {"k": "gk", "p": [["col", ["cu", [[1, "r"]], {"per": 11}], ["cu", [[3, "y"]], {"per": 11}]]]}],
+    ["There are 3 yellow for 1 red. Push the counters into one row. How many altogether?", {"k": "gk", "p": [["cu", [[1, "r"], [3, "y"]], {"per": 11}]]}],
+    ["There are 4 counters. This is the whole. How many of the 4 are red?", [{"k": "gk", "p": [["cu", [[1, "r"], [3, "y"]], {"per": 11}]]}, {"k": "eq", "rows": ["red = ?/4"]}]]
+   ],
+   "see": [
+    ["Look at the circles. How many are red? How many are yellow?", {"k": "own", "marks": []}],
+    ["1 is red and 3 are yellow. The ratio is red first, then yellow.", [{"k": "own", "marks": [], "h": 160}, {"k": "eq", "rows": ["red : yellow = ? : ?"]}]],
+    ["The fraction needs the whole. Put the parts in one bar. 1 + 3 = ?", [{"k": "own", "marks": [], "h": 160}, {"k": "bar", "rows": [{"parts": [[1, " ", "r"], [1, " ", "y"], [1, " ", "y"], [1, " ", "y"]], "top": "?"}]}]],
+    ["1 + 3 = 4. The whole is 4 parts. Which part is red?", [{"k": "own", "marks": [["path", "M2,2 H70 V70 H2 Z", "n"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[1, " ", "r"], [1, " ", "y"], [1, " ", "y"], [1, " ", "y"]], "top": "4 parts"}]}]],
+    ["So write the ratio. Then write the red part over the whole.", [{"k": "own", "marks": [], "h": 160}, {"k": "eq", "rows": ["red : yellow = ? : ?", "red = ?/?"]}]]
+   ]
+  },
+  "fill": ["1", "3", "1", "4"]
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction that is blue.",
+  "steps": [
+   "Blue has 3 parts. Orange has 2 parts.",
+   "Find the whole: 3 + 2 = 5. There are 5 parts altogether.",
+   "So 3 of the 5 parts are blue. The fraction is 3/5."
+  ],
+  "why": "The whole is blue and orange together. It is not only the orange parts.",
+  "say": [
+   "3 blue and 2 orange.",
+   "5 parts altogether.",
+   "Blue is 3 fifths."
+  ],
+  "answer": "There are 5 parts altogether. The fraction that is blue is 3/5.",
+  "pic": {
+   "fp": "jt8v8o",
+   "make": [
+    ["Take 3 blue counters and 2 orange counters. Put them in one row. How many altogether?", {"k": "gk", "p": [["cu", [[3, "b"], [2, "o"]], {"per": 11}]]}],
+    ["There are 5 counters. This is the whole. Write 5 on the bottom.", [{"k": "gk", "p": [["cu", [[3, "b"], [2, "o"]], {"per": 11}]]}, {"k": "eq", "rows": ["blue = ?/5"]}]],
+    ["Put your finger on each blue counter. How many of the 5 are blue?", [{"k": "gk", "p": [["cu", [[3, "b"], [2, "o"]], {"per": 11}]]}, {"k": "eq", "rows": ["blue = ?/5"]}]]
+   ],
+   "see": [
+    ["Look at the 2 bars. How many parts are blue? How many are orange?", {"k": "own", "marks": []}],
+    ["3 parts are blue and 2 are orange. Join the bars into one whole. 3 + 2 = ?", [{"k": "own", "marks": [], "h": 160}, {"k": "bar", "rows": [{"parts": [[1, " ", "b"], [1, " ", "b"], [1, " ", "b"], [1, " ", "o"], [1, " ", "o"]], "top": "?"}]}]],
+    ["3 + 2 = 5. The whole is 5 parts. How many of them are blue?", [{"k": "own", "marks": [["path", "M130,6 H310 V66 H130 Z", "r"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[1, " ", "b"], [1, " ", "b"], [1, " ", "b"], [1, " ", "o"], [1, " ", "o"]], "top": "5 parts", "under": [[0, 2, "blue"]]}]}]],
+    ["So write the blue parts over all the parts.", [{"k": "own", "marks": [["path", "M130,6 H310 V66 H130 Z", "r"]], "h": 160}, {"k": "eq", "rows": ["blue = ?/?"]}]]
+   ]
+  },
+  "fill": ["3", "5"]
  }
 }

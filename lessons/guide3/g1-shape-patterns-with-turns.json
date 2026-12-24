@@ -24,6 +24,6 @@
   {"n": 22, "say": "Turn it both ways and compare.", "ask": "Where does a three-quarter turn end?", "look_for": {"right": "b) a quarter turn counterclockwise", "mistake": "Circles a half turn."}},
   {"n": 23, "say": "One shape, turned each time.", "ask": "What does a half turn look like?", "look_for": {"right": "any shape drawn up, down, up, down (a half turn each time)", "mistake": "Draws a quarter turn each time."}},
   {"n": 24, "say": "Turn your hand both ways and compare where it ends.", "ask": "Where does a quarter turn counterclockwise end?", "look_for": {"right": "b) a three-quarter turn clockwise", "mistake": "Circles a half turn."}},
-  {"n": 25, "say": "Find the rule for the triangles and the arrows.", "ask": "Which way will the next arrow point?", "look_for": {"right": "a triangle turned a half turn from the first; an arrow pointing down", "mistake": "Draws the arrow pointing up."}},
-  {"n": 26, "say": "Look at how the flag turns each time.", "ask": "Does the flag turn clockwise or counterclockwise?", "look_for": {"right": "quarter; counterclockwise (or three-quarter; clockwise)", "mistake": "Writes clockwise: does not check the way it turns."}}
+  {"n": 25, "say": "Find the rule for the arrows and the triangles.", "ask": "Which way will the next arrow point?", "look_for": {"right": "an arrow pointing left; a triangle turned a half turn from the first", "mistake": "Draws the arrow pointing down again."}},
+  {"n": 26, "say": "Look at how the house turns each time.", "ask": "Does the house turn clockwise or counterclockwise?", "look_for": {"right": "quarter; counterclockwise", "mistake": "Circles clockwise: does not check the way it turns."}}
  ]}

@@ -5,8 +5,9 @@
      whose calendar it follows, so the strand knows when to stop).
    - The core calendar (PACING.weekDates, the Lessons tab) never changes. A group moves with "Taught | Skip" on its day
      blocks and on its lesson rows (the site's shared row, MaLessonRow). The card says how many days behind it is.
-   - Test days come from the calendar and do not move unless the teacher moves one for a group. The strand test is on
-     day 1; at the end the domain test is a must, the strand test again is optional.
+   - Test days come from the calendar and do not move unless the teacher moves one for a group. Each strand assessment is
+     on the day its strand is first taught in the domain (strandDay; often day 1, not always); at the end the domain test is a
+     must, the strand assessment again is suggested.
    - On the stop date a group that is behind gets a pop-up: stop with the grade (suggested) or keep going until finished.
      When a new domain starts, ONE pop-up for all groups: continue this pathway or switch, and confirm strand and grade.
    - "Use on another computer": a link that itself carries the set-up and the marks. Nothing is kept on the website.
@@ -129,13 +130,18 @@
   function calGrade(g) { return g.path === "iv" ? g.follow : g.grade; }
   function strandOf(L) { var a = (L && L.start && L.start[0] && L.start[0].key) || ""; return a.indexOf("strand:") === 0 ? a.slice(7) : ""; }
   function byCalendar(lists, day) { var c = lists[0] || null; lists.forEach(function (L) { if (L.a <= day) c = L; }); return c; }   // the block that started last
+  // the day of step si of week wk on the block's pacing (index.html maStepDay): its own school day; "" when not known
+  function stepDate(L, wk, si) { var d = daysOf(wk || ""); if (!d.length || !L || !L.tr || si == null || typeof maStepDay !== "function") return ""; var i = maStepDay(L.grade, L.tr, wk, si, d.length); return i >= 0 ? d[i] : ""; }
+  // a block's assessment on its own day in the pacing: key "exam", "strand:<slug>", "upre:<unit>", "upost:<unit>"
+  function tDate(L, key) { var a = L && L.tAt && L.tAt[key]; return a ? stepDate(L, a.wk, a.si) : ""; }
   // a block's lessons on the calendar: [{x, key, date}] (a week's lessons spread over that week's school days)
   function sched(L) {
     if (L.sch) return L.sch;
     var byWk = {}; L.lessons.forEach(function (x) { (byWk[x.wk] = byWk[x.wk] || []).push(x); });
     var seen = {};   // two calendar rows can share one built lesson: it is one lesson here
     return (L.sch = L.lessons.map(function (x) { var w = byWk[x.wk], d = daysOf(x.wk), i = w.indexOf(x);
-      return { x: x, key: kOf(x), date: d.length ? d[Math.min(d.length - 1, Math.ceil(i * d.length / w.length))] : "" }; })   // the first day of lesson i, as Home spreads a week's lessons (home.js posDay)
+      // Tim, 17 Dec: assessments take their own day, so a lesson is on its own step's day (index.html maStepDay)
+      return { x: x, key: kOf(x), date: stepDate(L, x.wk, x.si) || (d.length ? d[Math.min(d.length - 1, Math.ceil(i * d.length / w.length))] : "") }; })   // the first day of lesson i, as Home spreads a week's lessons (home.js posDay)
       .filter(function (q) { if (seen[q.key]) return false; seen[q.key] = 1; return true; }));
   }
   // the lessons of a block this group still has to teach. Lessons dated before the group was set up do not count:
@@ -144,17 +150,43 @@
   // The domain assessment's day: the last school day of the block, as Home's Today and the Assessments panel put it
   // (home.js yearAssessments). domain-exams.json's post_week is NOT used: it can lag the pacing calendar (G3 OA says
   // W05-W16 while the calendar teaches OA in W05-W15 and starts NF in W16), which put the test a week late on My Teaching.
-  function examDay(L) { return L.z; }
-  function testsOf(g, L, D, seq, prev) {
+  function examDay(L) { return tDate(L, "exam") || L.z; }
+  // re-audit 20 Dec: the unit + domain line under every assessment name ("Grade 3 · Operations & Algebraic Thinking · Unit: ...")
+  // the day strand sl is first taught in block L (Tim, 20 Dec: the strand assessment goes BEFORE the strand is first taught,
+  // often day 1 of the domain but not always: G3 OA teaches Operations and Algebra from W14): the first day of the first
+  // lesson whose unit is in that strand; else the block's day 1. Intervention groups teach their strand from day 1 of the window.
+  function strandDay(L, sl, D) {
+    var t0 = tDate(L, "strand:" + sl); if (t0) return t0;   // its own step in the pacing (Tim, 17 Dec: tests take their own day)
+    var UN = (D && D.as && D.as.IU && D.as.IU.units) || {}, q = sched(L).find(function (q) { return q.date && q.x.unit && (UN[q.x.unit] || {}).strand_slug === sl; });
+    return q ? q.date : L.a;
+  }
+  function unitOfStrand(L, sl, D) { var UN = (D && D.as && D.as.IU && D.as.IU.units) || {}, r = (L.rows || []).find(function (r) { return r.id !== "_" && (UN[r.id] || {}).strand_slug === sl; }); return r ? r.name : ""; }
+  function whereOf(g, L, D, o) {
+    var G = calGrade(g); if (!AW()) return "";
+    if (g.path === "iv") return AW().whereLine({ iv: GN[G] + " calendar", dom: L.name, strand: strandName(D, g.strand) });
+    return AW().whereLine({ grade: G, dom: L.name, unit: o.kind === "domain" || o.kind === "strand2" ? "" : o.kind === "strand" ? unitOfStrand(L, o.slug, D) : o.uname || "" });
+  }
+  // nx: the next block (its strand assessment days are required, so "strand assessment again" goes around them)
+  function testsOf(g, L, D, seq, prev, nx) {
     var iv = g.path === "iv", G = calGrade(g), out = [], sls = iv ? [g.strand] : (L.start || []).map(function (i) { return String(i.key).indexOf("strand:") === 0 ? i.key.slice(7) : ""; }).filter(Boolean);
-    var T = function (o) { o.date = g.moved[o.key] || o.cal; o.moved = !!g.moved[o.key] && g.moved[o.key] !== o.cal; o.state = g.given[o.key] || ""; o.prev = !!prev; out.push(o); };
+    var T = function (o) { o.prev = !!prev; o.where = whereOf(g, L, D, o); out.push(o); };
     var xd = examDay(L);
-    if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment · " + strandName(D, sl), sub: "Day 1 · places students", cal: L.a, must: true, slug: sl }); });
+    if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment · " + strandName(D, sl), sub: AW() ? AW().WHEN_STRAND + " · places students" : "Places students", cal: iv ? L.a : tDate(L, "strand:" + sl) || strandDay(L, sl, D), must: true, slug: sl }); });
     if (!prev && !iv) L.rows.forEach(function (r) { var post = r.items.filter(function (i) { return i.t === "a" && i.cls === "post"; })[0]; if (!post) return;
       var ls = r.items.filter(function (i) { return i.t === "l"; }), last = ls.length && seq.filter(function (q) { return q.x === ls[ls.length - 1]; })[0];
-      if (last && last.date) T({ key: post.key, kind: "unit", name: "End of unit assessment", sub: r.name, cal: last.date, must: true, unit: r.id }); });
+      var ex = L.tAt && L.tAt.exam, own = L.tAt && L.tAt["upost:" + r.id];
+      // Tim, 23 Dec (S01 B): the domain assessment sits on the last school day of its domain and takes the place of the
+      // unit assessment that would have been there, so a unit with no own step that ends in the exam's week has none.
+      if (!own && ex && last && last.x.wk === ex.wk) return;
+      var pd = tDate(L, "upost:" + r.id) || (last && last.date);
+      if (pd) T({ key: post.key, kind: "unit", name: "End of unit assessment", sub: r.name, cal: pd, must: true, unit: r.id, uname: r.name }); });
     if (L.end && L.end.length) T({ key: L.end[0].key, kind: "domain", name: "Domain assessment", sub: L.name + " · every " + GN[G] + " group", cal: xd, must: true, dom: L.dom, grade: G });
-    sls.forEach(function (sl) { T({ key: "strand2:" + sl + ":" + L.id, kind: "strand2", name: "Strand assessment again · " + strandName(D, sl), sub: "Shows growth since day 1. Give it or skip it.", cal: xd, must: false, slug: sl }); });
+    sls.forEach(function (sl) { T({ key: "strand2:" + sl + ":" + L.id, kind: "strand2", name: "Strand assessment again · " + strandName(D, sl), sub: "Shows growth since the first strand assessment. Give it or skip it.", cal: xd, must: false, slug: sl }); });
+    // R02: required = each strand assessment before its strand is first taught + the domain assessment at the end; the rest
+    // are suggested and spread out (home/when.js arrange: a display rule). The teacher's own moved day stays on top.
+    var busy = nx && !iv && nx.kind !== "enrich" ? (nx.start || []).map(function (i) { var sl = String(i.key).indexOf("strand:") === 0 ? i.key.slice(7) : ""; return sl ? strandDay(nx, sl, D) : ""; }) : nx && iv ? [nx.a] : [];
+    if (AW()) AW().arrange(out, { domainDay: xd, busy: busy.filter(function (d) { return d && d > xd; }) });
+    out.forEach(function (o) { if (o.req == null) o.req = o.kind === "strand" || o.kind === "domain"; stamp(g, o); });
     return out;
   }
 
@@ -182,9 +214,12 @@
     var live = seq.filter(function (q) { return !q.pre; });
     var over = !iv && C.z < t && left(g, C).length > 0, stopped = over && !!g.stop[C.id], going = !!keep || (over && !!g.keep[C.id]);
     var done = live.filter(function (q) { return g.marks[q.key]; }).length, due0 = live.filter(function (q) { return q.date && q.date < t; }).length;
-    var tests = testsOf(g, C, D, seq, false), pi = lists.indexOf(C) - 1, P = pi >= 0 ? lists[pi] : null;
-    var old = P && P.z >= g.since ? testsOf(g, P, D, [], true) : [];   // the block before: its end tests stay until given or skipped
-    var due = old.concat(tests).filter(function (x) { return x.date <= t && x.date >= g.since && !x.state && x.kind !== "unit"; });
+    var tests = testsOf(g, C, D, seq, false, lists[lists.indexOf(C) + 1]), pi = lists.indexOf(C) - 1, P = pi >= 0 ? lists[pi] : null;
+    // the block before: its end tests stay until given or skipped; an earlier block whose domain assessment is still to come
+    // (G3 Base Ten: after the OA block, Tim 15 Dec) keeps its domain assessment too
+    var old = P && P.z >= g.since ? testsOf(g, P, D, [], true, C) : [];
+    if (!iv) lists.slice(0, Math.max(0, pi + (old.length ? 0 : 1))).forEach(function (L) { if (L.end && L.end.length && examDay(L) >= g.since && examDay(L) > L.z) old = old.concat(testsOf(g, L, D, [], true, lists[lists.indexOf(L) + 1]).filter(function (x) { return x.kind === "domain" || x.kind === "strand2"; })); });
+    var due = old.concat(tests).filter(function (x) { return x.date <= t && x.date >= g.since && !x.state && x.req; });
     var back = [];
     if (!iv) lists.forEach(function (L) { if ((L !== C || stopped) && L.z < t && L.z >= g.since) sched(L).forEach(function (q) { var m = g.marks[q.key]; if (q.date >= g.since && (!m || m[0] === "s")) back.push({ x: q.x, key: q.key, from: m ? "skipped" : L.name }); }); });
     if (!stopped) seq.forEach(function (q) { var m = g.marks[q.key]; if (m && m[0] === "s") back.push({ x: q.x, key: q.key, from: "skipped" }); });
@@ -241,14 +276,26 @@
     Object.keys(WD()).filter(function (k) { return WD()[k] && WD()[k].start && !WD()[k].extra; }).sort(function (a, b) { return wn(a) - wn(b); }).forEach(function (k) { out = out.concat(daysOf(k)); });
     return (sdMemo = out);
   }
-  function sdBetween(a, b) { var n = 0; schoolDays().forEach(function (s) { if (s > a && s <= b) n++; }); return n; }
-  function whenTxt(d) { var t = today(); if (!d) return ""; if (d === t) return "today"; if (d > t) return "in " + plural(Math.max(1, sdBetween(t, d)), "school day"); return plural(Math.max(1, sdBetween(d, t)), "school day") + " ago"; }
+  // re-audit 20 Dec (R01): every page counts the school days BEFORE a day the same way (home/when.js daysBefore: today
+  // counts when it is a school day, the day itself does not: Sun 20 Dec or Sun 3 Jan -> Wed 6 Jan = 3)
+  function AW() { return window.AwsajWhen; }
+  function sdBetween(a, b) { if (AW()) return AW().daysBefore(a, b); var n = 0; schoolDays().forEach(function (s) { if (s >= a && s < b) n++; }); return n; }
+  function whenTxt(d) { if (AW()) return AW().whenTxt(d); var t = today(); if (!d) return ""; if (d === t) return "today"; if (d > t) return "in " + plural(Math.max(1, sdBetween(t, d)), "school day"); return plural(Math.max(1, sdBetween(d, t)), "school day") + " ago"; }
   function dParts(d) { var x = toD(d); return { dw: DAY[x.getDay()].toUpperCase(), n: x.getDate(), m: MON[x.getMonth()].toUpperCase() }; }
   function pathCol(v) {   // the band colour: the strand colour (Intervention) or the domain colour (grade level)
     try { if (v.iv) { var s = (window.AwsajStrandCol || {})[v.g.strand]; if (s && s[0]) return s[0]; }
       else if (typeof MA_DOM_COL !== "undefined" && v.C && MA_DOM_COL[v.C.dom]) return MA_DOM_COL[v.C.dom]; } catch (e) { }
     return v.g.color || "#F6C96A";
   }
+  // R01: "Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 4" (home/when.js lessonLine): the week of the day the
+  // lesson is shown on, its place among the domain's lessons, and its place in its unit
+  function placeOf(v, q, day) {
+    var o = { wk: day || q.date ? weekOf(day || q.date) : "", i: v.seq.indexOf(q) + 1, n: v.seq.length };
+    if (!v.iv && AW() && q.x.unit) { var r = (v.C.rows || []).find(function (r) { return r.id === q.x.unit; }), p = AW().placeIn(v.seq.map(function (s) { return { key: s.key, unit: s.x.unit }; }), q.key, q.x.unit);
+      if (r) { o.unit = r.name; o.ui = p.ui; o.un = p.un; } }
+    return o;
+  }
+  function lessonWords(v, q, day, cap) { var o = placeOf(v, q, day); return AW() ? AW().lessonLine(o, { cap: cap }) : "Lesson " + o.i + " of " + o.n; }
   function codeOf(x) { var L = x.L || {}, c = [].concat((L.st && L.st.c) || [], L.sub || []).filter(function (s) { return /^\d?K?\.?[A-Z]{1,3}\.[A-Z]?\.?\d/.test(String(s)) || /^[0-9K]\.[A-Z]+\./.test(String(s)); }); return c[0] || ""; }
 
   // ---------- one group's assessments: the calendar's (testsOf) plus the weekly quizzes, each with its files
@@ -271,27 +318,50 @@
     C.wks.forEach(function (wk) {
       var d = daysOf(wk); if (!d.length) return; var day = d[d.length - 1]; if (day < g.since) return;
       if (!v.iv) { var q = A && A.weeklyQuiz ? A.weeklyQuiz(W, g.grade, g.pace, wn(wk)) : null;
-        out.push(stamp(g, { key: "wq:" + g.grade + ":" + wk, kind: "quiz", name: "Weekly quiz · Week " + wn(wk), sub: g.pace + (q && q.questions ? " · " + plural(q.questions, "question") : "") + " · covers this week's lessons", cal: day, must: true, paper: q && q.paper, qkey: q && q.key }));
+        var wu = v.seq.filter(function (s) { return s.date && daysOf(wk).indexOf(s.date) >= 0 && s.x.unit; }).pop(), wr = wu && (C.rows || []).find(function (r) { return r.id === wu.x.unit; });
+        out.push(stamp(g, { key: "wq:" + g.grade + ":" + wk, kind: "quiz", name: "Weekly quiz · Week " + wn(wk), sub: g.pace + (q && q.questions ? " · " + plural(q.questions, "question") : "") + " · covers this week's lessons", cal: day, must: true, req: false, paper: q && q.paper, qkey: q && q.key,
+          where: AW() ? AW().whereLine({ grade: g.grade, dom: C.name, unit: wr ? wr.name : "" }) : "" }));
         return; }
       if (d.length < 5) return;   // an intervention group's weekly quiz is on the review day: the last day of a full week
       var at = v.seq.filter(function (s) { return s.date && s.date <= day; }).pop(), G = (at && at.x.L && at.x.L.grade) || g.start || "";
       if (!qs[G]) qs[G] = A && A.pathQuizzes ? A.pathQuizzes(W, g.strand, G) : [];
       used[G] = (used[G] || 0) + 1; var n = used[G], pq = qs[G][Math.min(qs[G].length - 1, n - 1)] || null;
-      out.push(stamp(g, { key: "quiz:" + g.strand + ":" + G + ":" + n, kind: "quiz", name: "Weekly pathway quiz · Week " + n, sub: (GN[G] || "") + " · review day", cal: day, must: true, paper: pq && pq.paper, qkey: pq && pq.key }));
+      out.push(stamp(g, { key: "quiz:" + g.strand + ":" + G + ":" + n, kind: "quiz", name: "Weekly pathway quiz · Week " + n, sub: (GN[G] || "") + " · review day", cal: day, must: true, req: false, paper: pq && pq.paper, qkey: pq && pq.key,
+        where: AW() ? AW().whereLine({ iv: GN[calGrade(g)] + " calendar", dom: C.name, strand: strandName(D, g.strand) }) : "" }));
     });
     return out;
   }
   var KORD = { strand: 0, unit: 1, quiz: 2, domain: 3, strand2: 4 };
+  // the next domain's strand assessments (required, each before its strand is first taught), so Coming up shows "New strand
+  // assessment" with its domain and unit
+  function newStrands(v, D) {
+    var g = v.g, C = v.C, nx = v.lists[v.lists.indexOf(C) + 1]; if (!C || !nx || v.iv || nx.kind === "enrich") return [];
+    return (nx.start || []).map(function (i) { var sl = String(i.key).indexOf("strand:") === 0 ? i.key.slice(7) : ""; if (!sl) return null;
+      return stamp(g, { key: "strand:" + sl + ":" + nx.id, kind: "strand", name: "New strand assessment · " + strandName(D, sl), sub: (AW() ? AW().WHEN_STRAND : "Before the strand is first taught") + " · " + nx.name, cal: strandDay(nx, sl, D), must: true, req: true, slug: sl, nb: true,
+        where: AW() ? AW().whereLine({ grade: g.grade, dom: nx.name, unit: unitOfStrand(nx, sl, D) }) : "" }); }).filter(Boolean);
+  }
   function assessOf(v, D) {
-    if (!v.C) return { all: [], up: null, next: [], past: [] };
-    var g = v.g, t = today(), all = (v.old || []).concat(v.tests, quizzesOf(v, D));
+    if (!v.C) return { all: [], up: null, sug: null, first: null, late: [], next: [], past: [] };
+    var g = v.g, t = today(), all = (v.old || []).concat(v.tests, quizzesOf(v, D), newStrands(v, D));
+    // one assessment a day: a "strand assessment again" (suggested) moves past days that already hold another assessment
+    // (with assessments on their own days, two blocks' assessments can meet: G3's OA and Base Ten domain assessments)
+    if (AW() && AW().nextSchoolDay) { var all0 = all, busy = {};
+      all0.forEach(function (x) { if (x.kind !== "strand2" && x.kind !== "quiz" && x.date) busy[x.date] = 1; });
+      all0.filter(function (x) { return x.kind === "strand2" && !x.moved; }).sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).forEach(function (x) {
+        var d = x.date, guard = 0; while (busy[d] && guard++ < 40) d = AW().nextSchoolDay(d); x.date = x.cal = d; busy[d] = 1; }); }
     all.forEach(function (x) { x.tag = TAGS[x.kind] || ""; x.files = aLinks(Object.assign({ pace: g.pace }, x), D); });
     all.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : KORD[a.kind] - KORD[b.kind]; });
-    var late = all.filter(function (x) { return !x.state && x.must && x.date < t && x.date >= g.since && x.kind !== "unit" && x.kind !== "quiz"; });   // an optional one (strand again) waits in Past assessments
-    var soon = all.filter(function (x) { return !x.state && x.date >= t; });
-    var up = late[0] || soon[0] || null, next = soon.filter(function (x) { return x !== up; }).slice(0, 3);
-    var past = all.filter(function (x) { return x !== up && next.indexOf(x) < 0 && (x.date < t || x.state); }).reverse();
-    return { all: all, up: up, late: late, next: next, past: past };
+    if (AW()) AW().quizWeeks(all);   // R02: a weekly quiz in a week with a unit or domain assessment is skipped there
+    // R02: Upcoming = the next one not given and not skipped (a late REQUIRED one first); a suggested one waits in Past assessments
+    var late = all.filter(function (x) { return !x.state && x.req && x.date < t && x.date >= g.since; });
+    var soon = all.filter(function (x) { return !x.state && !x.wkSkip && x.date >= t; });
+    // S02 A (23 Dec): the next REQUIRED one is always on top (a suggested one by date no longer hides it); the next
+    // suggested one waits under it as a small line (sug) with Paper and Skip. first = the next one by date (Your path's step)
+    var first = late[0] || soon[0] || null, rq = late[0] || soon.filter(function (x) { return x.req; })[0] || null;
+    var up = rq || soon[0] || null, sug = up && up.req ? soon.filter(function (x) { return !x.req; })[0] || null : null;
+    var next = soon.filter(function (x) { return x !== up && x !== sug; }).slice(0, 3);
+    var past = all.filter(function (x) { return x !== up && x !== sug && next.indexOf(x) < 0 && (x.date < t || x.state); }).reverse();
+    return { all: all, up: up, sug: sug, first: first, late: late, next: next, past: past };
   }
 
   // ---------- the three-part button (PRINT Paper | SHOW On the board | CHECK Key). Local `mt-` version in Team 1's look,
@@ -317,24 +387,41 @@
         : h("button", { type: "button", className: "mt-link", onClick: function () { ed[1](true); } }, "Change the date for this group");
   }
   function Tag(props) { return h("em", { className: "mt-tag2 " + props.k }, props.children); }
+  // R02: the bold black REQUIRED / quiet outlined SUGGESTED tag (home/when.js), and the unit + domain line
+  function RQ(props) { var x = props.x; return AW() ? AW().Tag(h, !!x.req, x.wkSkip ? "skipped in an assessment week" : x.state === "x" ? "skipped" : "") : null; }
+  function WhereL(props) { return props.x && props.x.where && AW() ? AW().Where(h, props.x.where) : null; }
   function printIt(href) { return function () { try { if (window.AwsajAssess && AwsajAssess.printPdf) AwsajAssess.printPdf(href); else window.open(href, "_blank"); } catch (e) { } }; }
   function AssessActs(props) {   // Paper | On the board | Key, Print, Mark given (and Skip it when optional)
     var x = props.x, g = props.g;
     return h("div", { className: "mt-aacts" }, h(Three, { f: x.files }),
       x.files.paper ? h("button", { type: "button", className: "ll-b", onClick: printIt(x.files.paper), title: "Print the paper" }, Ic("print"), "Print") : null,
       h(GiveBtn, { x: x, g: g }),
-      !x.must ? h("button", { type: "button", className: "ll-b" + (x.state === "x" ? " pri" : ""), "aria-pressed": x.state === "x", onClick: function () { Store.give(g.id, x.key, x.state === "x" ? "" : "x"); } }, x.state === "x" ? "Skipped" : "Skip it") : null);
+      !x.req ? h("button", { type: "button", className: "aw-skip", "data-mt-skip": x.key, "aria-pressed": x.state === "x", title: "Suggested: you can skip it. A skipped one stops showing as Upcoming.", onClick: function (e) { e.stopPropagation(); Store.give(g.id, x.key, x.state === "x" ? "" : "x"); } }, x.state === "x" ? "Skipped · undo" : "Skip") : null);
+  }
+
+  // S02 A: the next suggested assessment as a small line under the required one: SUGGESTED name · day, Paper and Skip.
+  // Shared by Home (group cards) and My Teaching (Upcoming strip, folded band). x: an assess() item, g: its group
+  function SugLine(props) {
+    var x = props.x, g = props.g; if (!x || !g) return null;
+    var t = today(), when = nice(x.date) + (x.date === t ? " (today)" : "");
+    return h("div", { className: "aw-sugl", "data-aw-sug": x.key },
+      h("span", { className: "aw-sugt" }, AW() ? AW().Tag(h, false) : null, h("b", null, x.name), " \u00b7 ", h("span", { className: "aw-sugd" }, when)),
+      x.files && x.files.paper ? h("a", { className: "ll-b ll-pdf aw-sugp", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play", 14), "Paper") : null,
+      h("button", { type: "button", className: "aw-skip", "data-aw-sug-skip": x.key, "data-mt-skip": props.mt ? x.key : null, title: "Suggested: you can skip it. A skipped one stops showing here.",
+        onClick: function (e) { e.stopPropagation(); Store.give(g.id, x.key, "x"); } }, "Skip"));
   }
 
   // ---------- pop-ups on the line and the day tiles (mockup 38): hover shows one, a click keeps it open
+  // the page is zoomed (html 90%, A- / A+ on the body): rects are on the screen's scale, our px are zoomed
+  function zoomOf() { return [document.documentElement, document.body].reduce(function (z, e) { return z * (parseFloat(getComputedStyle(e).zoom) || 1); }, 1); }
   function usePop(boxRef) {
     var s = React.useState(null), pop = s[0], tm = React.useRef(0);
     var show = function (o, el, pin) {
       clearTimeout(tm.current);
       if (pin && pop && pop.pin && pop.id === o.id) { s[1](null); return; }
-      var B = boxRef.current && boxRef.current.getBoundingClientRect(), R = el.getBoundingClientRect(), w = Math.min(660, (B ? B.width : 700) - 16);
-      var left = B ? Math.max(8, Math.min(R.left - B.left, B.width - w - 8)) : 0;
-      s[1](Object.assign({}, o, { pin: !!pin, top: B ? R.bottom - B.top + 6 : 0, left: left, w: w }));
+      var B = boxRef.current && boxRef.current.getBoundingClientRect(), R = el.getBoundingClientRect(), z = zoomOf(), bw = B ? B.width / z : 700, w = Math.min(660, bw - 16);
+      var left = B ? Math.max(8, Math.min((R.left - B.left) / z, bw - w - 8)) : 0;
+      s[1](Object.assign({}, o, { pin: !!pin, top: B ? (R.bottom - B.top) / z + 6 : 0, left: left, w: w }));
     };
     var leave = function () { clearTimeout(tm.current); tm.current = setTimeout(function () { s[1](function (p) { return p && p.pin ? p : null; }); }, 220); };
     var stay = function () { clearTimeout(tm.current); };
@@ -355,11 +442,11 @@
     var head, body;   // look the item up again: a mark, Mark given or a new date re-renders the pop-up with fresh data
     if (p.q) {
       var q = v.seq.find(function (y) { return y.key === p.q.key; }) || p.q, i = v.seq.indexOf(q), code = codeOf(q.x);
-      head = [["Lesson " + (i + 1) + " of " + v.seq.length, q.date ? nice(q.date) : "", code].filter(Boolean).join(" · "), h("b", null, q.x.title)];
+      head = [[lessonWords(v, q, q.date, true), q.date ? nice(q.date) : "", code].filter(Boolean).join(" · "), h("b", null, q.x.title)];
       body = h("div", { className: "mt-poprow" }, h(Row, { q: q, g: g }));
     } else {
       var x = (props.A.all || []).find(function (y) { return y.key === p.x.key; }) || p.x;
-      head = [nice(x.date) + " · " + whenTxt(x.date), h("b", null, h(Tag, { k: x.kind }, x.tag), " ", x.name, !x.must ? h("em", { className: "mt-opt" }, "Optional") : null)];
+      head = [nice(x.date) + " · " + whenTxt(x.date), h("b", null, h(RQ, { x: x }), h(Tag, { k: x.kind }, x.tag), " ", x.name, h(WhereL, { x: x }))];
       body = h("div", { className: "mt-popa" }, h("div", { className: "mt-popl mono" }, "Give it"), h(AssessActs, { x: x, g: g }),
         h("p", { className: "mt-fine" }, x.sub), h(MoveDate, { x: x, g: g }));
     }
@@ -403,9 +490,9 @@
       h("div", { className: "mt-fhead" }, h("span", { className: "mono" }, "Group " + (i + 1) + " · " + (v.iv ? "Intervention" : "Grade level")), h("h3", null, g.name), h("span", { className: "mt-pill " + st[1], "data-mt-status": 1 }, st[0])),
       x ? h("div", { className: "mt-dtile" + (x.date === t ? " now" : "") }, h("small", null, dParts(x.date).dw), h("b", null, dParts(x.date).n), h("small", null, dParts(x.date).m)) : h("div", { className: "mt-dtile none" }, "—"),
       h("div", { className: "mt-fcol" }, h("div", { className: "mt-fk mono" }, h("span", null, "Upcoming assessment"), x ? h("span", { className: "mt-when" }, whenTxt(x.date)) : null),
-        x ? h(React.Fragment, null, h("b", null, x.name), h("div", { className: "mt-frow" }, h(Tag, { k: x.kind }, x.tag),
+        x ? h(React.Fragment, null, h("b", null, x.name), h(WhereL, { x: x }), h("div", { className: "mt-frow" }, h(RQ, { x: x }), h(Tag, { k: x.kind }, x.tag),
           x.files.paper ? h("a", { className: "ll-b ll-pdf mt-paper", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play"), "Paper") : null)) : h("small", null, "None coming up in this " + (v.iv ? "window." : "domain."))),
-      h("div", { className: "mt-fcol today" }, h("div", { className: "mt-fk mono" }, (tb && tb.d === t ? "Today · " : "Next · ") + (tb ? nice(tb.d) : "") + (q ? " · L" + (v.seq.indexOf(q) + 1) : "")),
+      h("div", { className: "mt-fcol today" }, h("div", { className: "mt-fk mono" }, (tb && tb.d === t ? "Today · " : "Next · ") + (tb ? nice(tb.d) : "") + (q ? " · " + lessonWords(v, q, tb.d) : "")),
         q ? h(React.Fragment, null, h("b", null, q.x.title), h("div", { className: "mt-frow" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null)) : h("small", null, "No lesson left this week.")),
       h("div", { className: "mt-facts" },
         h("button", { type: "button", className: "mt-ob", "data-mt-open": g.id, "aria-expanded": "false", onClick: function () { setOpen(g.id, true); } }, "Open ▾"),
@@ -415,7 +502,7 @@
     var v = props.v, g = v.g, D = props.D, i = props.i, u = props.u, t = today(), C = v.C, A = props.A;
     var box = React.useRef(null), P = usePop(box), pastS = React.useState(false), allS = React.useState(false), backS = React.useState(false), moreS = React.useState(false);
     if (!C) return h("section", { className: "mt-band", style: { "--pc": g.color }, "data-mt-group": g.id }, h("div", { className: "mt-bhead" }, h("div", null, h("h3", null, g.name))), h("p", { className: "mt-fine mt-pad" }, "This group's pathway is not set yet. Open My groups to finish it."));
-    var st = status(v), pin = !!u.pin[g.id], ps = pathSteps(v), wb = weekBlocks(v);
+    var st = status(v), pin = !!u.pin[g.id], ps = pathSteps(v), wb = weekBlocks(v), PI = window.AwsajPath ? AwsajPath.info(g, v, A) : null;
     var sub = v.iv ? [strandName(D, g.strand), "starts at " + GN[g.start || "PK"], "follows the " + GN[g.follow] + " calendar"] : [GN[g.grade], g.pace, C.name];
     return h("section", { className: "mt-band", ref: box, style: { "--pc": pathCol(v), "--gc": g.color }, "data-mt-group": g.id, "data-mt-open-band": 1 },
       // the colour header + Your path
@@ -425,13 +512,16 @@
           h("div", { className: "mt-bh2" }, h("span", { className: "mt-pill " + st[1], "data-mt-status": 1 }, st[1] === "ok" ? "✓ " + st[0] : st[0]),
             h("button", { type: "button", className: "mt-link", onClick: props.onSetup }, "Change"),
             h("button", { type: "button", className: "mt-link", "data-mt-how": g.id, onClick: props.onGuide }, "How this works"))),
-        h("div", { className: "mt-path", "data-mt-path": 1 }, h("div", { className: "mt-pk mono" }, h("span", null, "Your path"), h("span", { className: "gold" }, "Step " + Math.min(ps.cur + 1, ps.names.length) + " of " + ps.names.length)),
+        // re-audit 20 Dec (R05 A): the same 6-step Your path as Home (home/path.js); the old 4-step path is gone
+        window.AwsajPath ? h("div", { className: "mt-path", "data-mt-path": 1, title: ps.label }, AwsajPath.Card(h, PI, { dark: true }))
+          : h("div", { className: "mt-path", "data-mt-path": 1 }, h("div", { className: "mt-pk mono" }, h("span", null, "Your path"), h("span", { className: "gold" }, "Step " + Math.min(ps.cur + 1, ps.names.length) + " of " + ps.names.length)),
           h("div", { className: "mt-pdots" }, h("span", { className: "mt-dots" }, ps.names.map(function (n, k) { return h("i", { key: n[0], className: k < ps.cur ? "done" : k === ps.cur ? "now" : "", title: n[1] }, k < ps.cur ? "✓" : k + 1); })),
             h("span", { className: "mt-pt" }, h("b", null, ps.now), h("small", null, ps.label + (ps.next ? ". " + ps.next : ""))))),
         h("div", { className: "mt-bacts" },
           h("button", { type: "button", className: "mt-ob", "data-mt-fold": g.id, "aria-expanded": "true", disabled: pin, title: pin ? "Pinned open: unpin it to fold it" : "Fold this group", onClick: function () { setOpen(g.id, false); } }, "Fold ▴"),
           h("button", { type: "button", className: "mt-pin" + (pin ? " on" : ""), "data-mt-pin": g.id, "aria-pressed": pin, onClick: function () { setPin(g.id, !pin); } }, pin ? "📌 Pinned open" : "📌 Pin open"))),
       h("div", { className: "mt-bbody" },
+        PI ? AwsajPath.Todo(h, PI, { "data-mt-todo": g.id }) : null,   // R04: "Strand assessment not given yet · Paper ›"
         h(Upcoming, { v: v, A: A, P: P, pastS: pastS, D: D }),
         h(Week, { v: v, A: A, P: P, wb: wb, moreS: moreS }),
         h(ToEnd, { v: v, A: A, P: P, allS: allS }),
@@ -446,19 +536,21 @@
       x ? h("div", { className: "mt-bigd" }, h("small", null, dParts(x.date).dw), h("b", null, dParts(x.date).n), h("small", null, dParts(x.date).m)) : null,
       h("div", { className: "mt-upm", "data-mt-due": x && x.date <= t ? 1 : null },
         h("span", { className: "mt-lbl" }, x && x.date < t ? "Upcoming assessment · not marked given yet" : "Upcoming assessment"),
-        x ? h("div", { "data-mt-test": x.key }, h("div", { className: "mt-upt" }, h(Tag, { k: x.kind }, x.tag), h("strong", null, x.name + (x.prev ? " (the last domain)" : "")), !x.must ? h("em", { className: "mt-opt" }, "Optional") : null),
+        x ? h("div", { "data-mt-test": x.key }, h("div", { className: "mt-upt" }, h(RQ, { x: x }), h(Tag, { k: x.kind }, x.tag), h("strong", null, x.name + (x.prev ? " (the last domain)" : ""))),
+          h(WhereL, { x: x }),
           h("div", { className: "mt-upw" }, h("b", null, whenTxt(x.date)), " · " + nice(x.date)),
           h("small", null, x.sub), h(AssessActs, { x: x, g: g }), h(MoveDate, { x: x, g: g }),
+          A.sug ? h(SugLine, { x: A.sug, g: g, mt: 1 }) : null,
           many ? h("p", { className: "mt-fine red" }, plural(many - 1, "more assessment") + " not marked given: see Past assessments.") : null)
           : h("p", { className: "mt-fine" }, "No assessment coming up in this " + (v.iv ? "strand window." : "domain."))),
-      h("div", { className: "mt-coming" }, h("span", { className: "mt-lbl" }, "Coming up"),
+      h("div", { className: "mt-coming" }, h("span", { className: "mt-lbl" }, "Coming up"), AW() ? AW().Rule(h) : null,
         h("div", { className: "mt-cl" }, A.next.length ? A.next.map(function (y) {
           return h("button", Object.assign({ key: y.key, type: "button", className: "mt-ci", "data-mt-test": y.key }, P.at({ id: "a:" + y.key, x: y })),
-            h("span", { className: "mono" }, nice(y.date)), h(Tag, { k: y.kind }, y.tag), h("b", null, y.name), h("small", null, y.sub)); }) : h("small", null, "Nothing else in this " + (v.iv ? "window." : "domain."))),
+            h("span", { className: "mono" }, nice(y.date)), h(RQ, { x: y }), h(Tag, { k: y.kind }, y.tag), h("b", null, y.name), h(WhereL, { x: y }), h("small", null, y.sub)); }) : h("small", null, "Nothing else in this " + (v.iv ? "window." : "domain."))),
         h("button", { type: "button", className: "mt-pastb", "aria-expanded": pastS[0], "data-mt-past": 1, onClick: function () { pastS[1](!pastS[0]); } }, "Past assessments (" + A.past.length + ") " + (pastS[0] ? "▴" : "›"))),
       pastS[0] ? h("div", { className: "mt-past", "data-mt-past-list": 1 }, A.past.length ? A.past.map(function (y) {
         return h("div", { key: y.key, className: "mt-pi" + (y.state ? " " + (y.state === "g" ? "given" : "skipt") : ""), "data-mt-test": y.key },
-          h("span", { className: "mono" }, nice(y.date)), h(Tag, { k: y.kind }, y.tag), h("b", null, y.name + (y.prev ? " (the last domain)" : "")), !y.must ? h("em", { className: "mt-opt" }, "Optional") : null,
+          h("span", { className: "mono" }, nice(y.date)), h(RQ, { x: y }), h(Tag, { k: y.kind }, y.tag), h("b", null, y.name + (y.prev ? " (the last domain)" : "")), h(WhereL, { x: y }),
           h(AssessActs, { x: y, g: g }), h(MoveDate, { x: y, g: g })); }) : h("small", null, "No past assessments.")) : null);
   }
   function Week(props) {
@@ -467,8 +559,8 @@
     var big = wb.blocks[tIdx], rest = wb.blocks.filter(function (b, k) { return k !== tIdx; });
     var testsOn = function (d) { return A.all.filter(function (x) { return x.date === d; }); };
     var taught = wb.shown.filter(function (q) { var m = g.marks[q.key]; return m && m[0] === "t"; }).length;
-    var lessonAt = function (q) { return "Lesson " + (v.seq.indexOf(q) + 1) + " of " + v.seq.length; };
-    var aChip = function (x) { return h("button", Object.assign({ key: x.key, type: "button", className: "mt-achip " + x.kind + (x.state === "g" ? " given" : "") }, P.at({ id: "a:" + x.key, x: x })), h(Tag, { k: x.kind }, x.tag), x.name + (x.state === "g" ? " · given" : "")); };
+    var lessonAt = function (q, d) { return lessonWords(v, q, d, true); };
+    var aChip = function (x) { return h("button", Object.assign({ key: x.key, type: "button", className: "mt-achip " + x.kind + (x.state === "g" ? " given" : "") + (x.wkSkip || x.state === "x" ? " skipt" : "") }, P.at({ id: "a:" + x.key, x: x })), h(RQ, { x: x }), h(Tag, { k: x.kind }, x.tag), h("span", null, x.name + (x.state === "g" ? " · given" : "")), h(WhereL, { x: x })); };
     var rows = wb.shown, nShow = moreS[0] ? rows.length : Math.min(2, rows.length);
     return h("div", { className: "mt-sec mt-week", "data-mt-week": 1 },
       h("div", { className: "mt-sech" }, h("span", { className: "serif" }, "This week"), h("span", { className: "mono" }, (WD()[wb.wk] && typeof maWkDate === "function" ? maWkDate(wb.wk) : wb.wk) + " · Week " + wn(wb.wk)),
@@ -477,7 +569,7 @@
         h("div", { className: "mt-today" + (big.d === t ? "" : " next"), "data-mt-day": big.d, "data-mt-today": 1 },
           h("div", { className: "mt-tdate" }, h("em", null, big.d === t ? "Today" : "Next"), h("small", null, dParts(big.d).dw), h("b", null, dParts(big.d).n), h("small", null, dParts(big.d).m)),
           h("div", { className: "mt-tmain" }, big.items.length ? big.items.map(function (q) { var cl = clOf(q.x), m = g.marks[q.key];
-            return h("div", { key: q.key, className: "mt-dl" }, h("span", { className: "mono" }, lessonAt(q) + (codeOf(q.x) ? " · " + codeOf(q.x) : "")),
+            return h("div", { key: q.key, className: "mt-dl" }, h("span", { className: "mono", "data-mt-lline": 1 }, lessonAt(q, big.d) + (codeOf(q.x) ? " · " + codeOf(q.x) : "")),
               h("button", Object.assign({ type: "button", className: "mt-tt" }, P.at({ id: "l:" + q.key, q: q })), q.x.title),
               m ? h("span", { className: "mt-tag " + (m[0] === "t" ? "taught" : "skipped") }, m[0] === "t" ? "✓ Taught" : "Skipped") : null,
               h("div", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "print"]) : null),
@@ -531,7 +623,7 @@
     return h("div", { className: "mt-sec mt-end", "data-mt-end": 1 },
       h("div", { className: "mt-endl" }, h("span", { className: "mono" }, v.iv ? "Lessons to the end of this strand window" : "Lessons to the end of this domain"),
         h("div", { className: "mt-endn" }, h("b", null, nLeft), h("span", { className: "serif" }, nLeft === 1 ? "lesson left" : "lessons left")),
-        h("small", null, (tq ? "Lesson " + (v.seq.indexOf(tq) + 1) + " of " + v.seq.length + (ahead[0] === t ? " today" : " next") + " · " : "") + taught + " taught"),
+        h("small", null, (tq ? "Lesson " + (v.seq.indexOf(tq) + 1) + " of " + v.seq.length + " in this " + (v.iv ? "window" : "domain") + (ahead[0] === t ? " today" : " next") + " · " : "") + taught + " taught"),
         h("span", { className: "mt-pill " + (onPace ? "ok" : "late") }, onPace ? "✓ On pace" : plural(v.behind, "day") + " behind")),
       h("div", { className: "mt-endr" },
         h("div", { className: "mt-endk" }, h("span", { className: "mono gold" }, (v.iv ? strandName(props.D || {}, g.strand) + " · from " + GN[g.start || "PK"] : C.name + " · " + GN[g.grade] + " " + g.pace)),
@@ -688,12 +780,13 @@
           s.groups.length ? h("div", { className: "mt-gchips" }, vs.map(function (v) { return h("span", { key: v.g.id, style: { "--pc": pathCol(v) } }, h("i", null), v.g.name); })) : null),
         h("div", { className: "mt-pr" },
           h("span", { className: "mono" }, "Soonest assessment · " + (s.groups.length > 1 ? "all " + s.groups.length + " groups" : "my group")),
-          s0 ? h("div", { className: "mt-soon" }, n0 === 0 ? h("b", { className: "w" }, "Today.") : h(React.Fragment, null, h("b", null, n0), h("em", { className: "serif" }, n0 === 1 ? "school day." : "school days."))) : h("div", { className: "mt-soon" }, h("em", { className: "serif" }, s.groups.length ? "None coming up." : "Set up your groups.")),
-          soon.map(function (o, k) { return h("div", { key: o.v.g.id, className: "mt-sl" + (k ? "" : " first") }, h("b", null, o.v.g.name), " " + o.x.name + " · " + nice(o.x.date)); }),
+          s0 ? h("div", { className: "mt-soon", "data-mt-days": n0 }, n0 === 0 ? h("b", { className: "w" }, "Today.") : h(React.Fragment, null, h("b", null, n0), h("em", { className: "serif" }, (n0 === 1 ? "school day" : "school days") + " before the assessment."))) : h("div", { className: "mt-soon" }, h("em", { className: "serif" }, s.groups.length ? "None coming up." : "Set up your groups.")),
+          soon.map(function (o, k) { return h("div", { key: o.v.g.id, className: "mt-sl" + (k ? "" : " first") }, h("b", null, o.v.g.name), " ", h(RQ, { x: o.x }), o.x.name + " · " + nice(o.x.date), h(WhereL, { x: o.x })); }),
           h("div", { className: "mt-pacts" },
             h("button", { type: "button", className: "pg-btn", "data-mt-open-setup": 1, onClick: function () { setupS[1](true); } }, Ic("gear"), "My groups"),
             s.groups.length ? h("button", { type: "button", className: "pg-btn", "data-mt-open-share": 1, onClick: function () { shareS[1](true); } }, "Use on another computer") : null,
-            h("span", { className: "pg-saved" }, Ic("check", 16), "Saved on this computer only")))),
+            h("span", { className: "pg-saved" }, Ic("check", 16), "Saved on this computer only"),
+            h("button", { type: "button", className: "aw-how", "data-howto": "teaching", title: "How this works: a short guide to this page" }, "How this works")))),
       inS[0] ? h("div", { className: "mt-in", "data-mt-incoming": 1 }, h("b", null, "This link carries " + (inS[0].name || "a set-up") + " with " + plural(inS[0].groups.length, "group") + "."), " This computer already has groups. ",
         h("button", { type: "button", className: "pg-btn pri", onClick: function () { Store.replace(inS[0]); incoming = null; inS[1](null); } }, "Use the link's groups here"),
         h("button", { type: "button", className: "pg-btn", onClick: function () { incoming = null; inS[1](null); } }, "Keep what is here")) : null,
@@ -718,6 +811,6 @@
       nexts.length ? h(NextPop, { vs: nexts, D: D, onLater: later("next") }) : null);
   }
 
-  window.AwsajTeaching = { Page: Page, store: Store, view: view, assess: assessOf, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY,
-    week: weekBlocks, lists: calLists, clOf: clOf, pathCol: pathCol, today: today, nice: nice, sdBetween: sdBetween };   // used by Home (home.js, wave 2)
+  window.AwsajTeaching = { Page: Page, SugLine: SugLine, store: Store, view: view, assess: assessOf, strandDay: strandDay, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY,
+    week: weekBlocks, lists: calLists, examDay: examDay, tDate: tDate, sched: sched, placeOf: placeOf, lessonWords: lessonWords, clOf: clOf, Row: Row, pathCol: pathCol, today: today, nice: nice, sdBetween: sdBetween };   // used by Home (home.js, wave 2)
 })();

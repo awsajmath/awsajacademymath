@@ -262,8 +262,8 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "6 full ten frames. How many tens? What number?",
-       "form_prompt": "6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+       "prompt": "Count the full ten frames. How many tens? What number?",
+       "form_prompt": "Count the full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -275,8 +275,8 @@
        "paper_answer": "60",
        "answer_full": "6 tens. 60.",
        "points": 1,
-       "help": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
@@ -523,23 +523,22 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "5 full ten frames. How many tens? What number?",
-       "form_prompt": "5 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Each bag has 10 candies. How many candies?",
+       "form_prompt": "Each bag has 10 candies. How many candies? There are ___ candies.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 50",
+       "answer": "60",
        "accept": [
-        "5; 50",
-        "5, 50"
+        "60"
        ],
-       "paper_answer": "50",
-       "answer_full": "5 tens. 50.",
+       "paper_answer": "60 candies",
+       "answer_full": "60 candies",
        "points": 1,
-       "help": "Say: \"5 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"5 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Each bag has 10 candies. How many candies?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each bag has 10 candies. How many candies?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "There are ___ tens. This is equal to ___ .",
+       "answer_line": "There are ___ candies.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-post-4.png",
@@ -548,13 +547,13 @@
         "title": "Tens to 100",
         "url": "/lessons/k-tens-to-100/",
         "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": "nowrite"
+        "problem": "You Do 7",
+        "helper": "packs10"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "5",
-        "70": "50"
+        "8": "6",
+        "80": "60"
        }
       },
       {
@@ -603,43 +602,38 @@
        "id": "K_NBT_2-standard-post-6",
        "n": 6,
        "ccss": [
+        "K.CC.A.3",
         "K.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "K.NBT.A.1",
-       "prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
-       "form_prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) Noor",
-        "b) Rami",
-        "c) both"
-       ],
-       "answer": "b) Rami",
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 0",
        "accept": [
-        "b) Rami",
-        "b",
-        "Rami",
-        "b) rami"
+        "2; 0",
+        "2, 0"
        ],
-       "paper_answer": "b) Rami",
-       "answer_full": "b) Rami",
+       "paper_answer": "0",
+       "answer_full": "2; 0",
        "points": 1,
-       "help": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "a) Noor b) Rami c) both",
+       "answer_line": "20 is ___ tens and ___ ones.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-post-6.png",
        "source_lesson": {
-        "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
-        "url": "/lessons/k-partition-into-tens-and-ones/",
-        "week": "W12",
-        "problem": "You Do 7",
-        "helper": ""
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "frames"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -833,8 +827,8 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "6 full ten frames. How many tens? What number?",
-       "form_prompt": "6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+       "prompt": "Count the full ten frames. How many tens? What number?",
+       "form_prompt": "Count the full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -846,8 +840,8 @@
        "paper_answer": "60",
        "answer_full": "6 tens. 60.",
        "points": 1,
-       "help": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
@@ -1052,23 +1046,23 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "5 full ten frames. How many tens? What number?",
-       "form_prompt": "5 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "1 ten is equal to 10 ones. True or false?",
+       "form_prompt": "1 ten is equal to 10 ones. True or false?",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5; 50",
+       "answer": "True",
        "accept": [
-        "5; 50",
-        "5, 50"
+        "True",
+        "true"
        ],
-       "paper_answer": "50",
-       "answer_full": "5 tens. 50.",
+       "paper_answer": "True",
+       "answer_full": "True",
        "points": 1,
-       "help": "Say: \"5 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"5 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "There are ___ tens. This is equal to ___ .",
+       "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-post-3.png",
@@ -1077,14 +1071,11 @@
         "title": "Tens to 100",
         "url": "/lessons/k-tens-to-100/",
         "week": "W09",
-        "problem": "Exit ticket 1",
-        "helper": "nowrite"
+        "problem": "Exit ticket 2",
+        "helper": "rod_over_ones"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5",
-        "70": "50"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "K_NBT_2-priority-post-4",
@@ -1133,43 +1124,37 @@
        "id": "K_NBT_2-priority-post-5",
        "n": 5,
        "ccss": [
+        "K.CC.A.3",
         "K.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "K.NBT.A.1",
-       "prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
-       "form_prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "How many tens?",
+       "form_prompt": "How many tens? ___ tens",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) Noor",
-        "b) Rami",
-        "c) both"
-       ],
-       "answer": "b) Rami",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
        "accept": [
-        "b) Rami",
-        "b",
-        "Rami",
-        "b) rami"
+        "2"
        ],
-       "paper_answer": "b) Rami",
-       "answer_full": "b) Rami",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many tens?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many tens?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) Noor b) Rami c) both",
+       "answer_line": "___ tens",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-post-5.png",
        "source_lesson": {
-        "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
-        "url": "/lessons/k-partition-into-tens-and-ones/",
-        "week": "W13",
-        "problem": "You Do 7",
-        "helper": ""
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "pencil_packs"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1475,12 +1460,14 @@
        "review": false,
        "ccss_label": "K.CC.B.4",
        "prompt": "Write 1 less and 1 more.",
-       "form_prompt": "Write 1 less and 1 more.",
+       "form_prompt": "Write 1 less and 1 more. The number is 18. 1 less: (a) ___ 1 more: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "17 and 19",
+       "answer": "17; 19",
        "accept": [
+        "17; 19",
+        "17, 19",
         "17 and 19"
        ],
        "paper_answer": "17 and 19",
@@ -1650,13 +1637,20 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Noor says: “After 79 comes 90.” Circle True or False.",
-       "form_prompt": "Noor says: “After 79 comes 90.” Circle True or False. True False After 79 comes ___ .",
+       "form_prompt": "Noor says: “After 79 comes 90.” Type True or False: (a) ___ After 79 comes (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "80",
+       "answer": "False; 80",
        "accept": [
-        "80"
+        "False; 80",
+        "False, 80",
+        "false; 80",
+        "false, 80",
+        "F; 80",
+        "F, 80",
+        "f; 80",
+        "f, 80"
        ],
        "paper_answer": "False",
        "answer_full": "False. After 79 comes 80.",
@@ -1731,12 +1725,14 @@
        "review": false,
        "ccss_label": "K.CC.B.4",
        "prompt": "Write 1 less and 1 more.",
-       "form_prompt": "Write 1 less and 1 more.",
+       "form_prompt": "Write 1 less and 1 more. The number is 28. 1 less: (a) ___ 1 more: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "27 and 29",
+       "answer": "27; 29",
        "accept": [
+        "27; 29",
+        "27, 29",
         "27 and 29"
        ],
        "paper_answer": "27 and 29",
@@ -1824,7 +1820,7 @@
      "PK": {
       "slug": "pk-build-numbers-beyond-10-10-13",
       "lesson": "PK_Build_numbers_beyond_10_10_13",
-      "title": "Build numbers beyond 10 (10 -13)"
+      "title": "Build numbers beyond 10 (10-13)"
      }
     }
    }
@@ -1863,13 +1859,13 @@
     "review": false,
     "ccss_label": "K.CC.B.4",
     "prompt": "Cross out 1 balloon.",
-    "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-    "form": "rephrased",
-    "kind": "text",
+    "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "left",
+    "answer": "1",
     "accept": [
-     "left"
+     "1"
     ],
     "paper_answer": "1 balloon crossed out; 2 balloons left",
     "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -1905,13 +1901,14 @@
     "review": false,
     "ccss_label": "K.CC.A.1 · K.CC.A.2",
     "prompt": "Circle what comes next.",
-    "form_prompt": "Circle what comes next. How many do you circle? Type the number.",
+    "form_prompt": "Circle what comes next. 17, 18, 19, (a) ___ Circle 20 or 10. 27, 28, 29, (b) ___ Circle 20 or 30. Type the answers in order, with a ; between them.",
     "form": "rephrased",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "20",
+    "answer": "20; 30",
     "accept": [
-     "20"
+     "20; 30",
+     "20, 30"
     ],
     "paper_answer": "20",
     "answer_full": "20 (after 19), then 30 (after 29)",
@@ -1967,7 +1964,7 @@
     "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-part1-PK-3.png",
     "source_lesson": {
      "id": "PK_Build_numbers_beyond_10_10_13",
-     "title": "Build numbers beyond 10 (10 -13)",
+     "title": "Build numbers beyond 10 (10-13)",
      "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
      "week": "W00",
      "problem": "Exit ticket 1",

@@ -21,27 +21,25 @@
   {
    "id": "K_Use_a_number_line_to_20-exit-1",
    "n": 1,
-   "prompt": "Count the crayons. Write the number.",
+   "prompt": "What number is the arrow pointing to?",
    "kind": "number",
-   "answer_line": "___ crayons",
-   "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture.",
+   "answer_line": "The arrow points to ___.",
+   "read_aloud": "Say: \"What number is the arrow pointing to?\" Point to the picture.",
    "ccss": "K.CC.A.3",
    "source_lesson": {
     "title": "Use a number line to 20",
     "url": "lessons/k-use-a-number-line-to-20/",
     "problem": "Exit 1"
    },
-   "answer": "9",
-   "answer_full": "9",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 298\" width=\"270\" height=\"298\"><polygon points=\"6,36 23.0,6 40,36\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"62,36 79.0,6 96,36\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"118,36 135.0,6 152,36\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"174,36 191.0,6 208,36\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"230,36 247.0,6 264,36\" fill=\"#8e5cc4\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"230\" y=\"36\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#8e5cc4\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"230\" y=\"58\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"6,192 23.0,162 40,192\" fill=\"#e07b00\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#e07b00\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"6\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"62,192 79.0,162 96,192\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"62\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"118,192 135.0,162 152,192\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#2f6fd1\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"118\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/><polygon points=\"174,192 191.0,162 208,192\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"192\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"174\" y=\"214\" width=\"34\" height=\"14\" fill=\"white\" opacity=\"0.55\"/></svg>",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> crayons</p>",
+   "answer": "7",
+   "answer_full": "7",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 134\" width=\"680\" height=\"134\"><line x1=\"12\" y1=\"64\" x2=\"668\" y2=\"64\" stroke=\"#222\" stroke-width=\"3.4\"/><polygon points=\"676,64 662,56 662,72\" fill=\"#222\"/><polygon points=\"4,64 18,56 18,72\" fill=\"#222\"/><line x1=\"34.0\" y1=\"48\" x2=\"34.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"34.0\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"95.2\" y1=\"48\" x2=\"95.2\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"156.4\" y1=\"48\" x2=\"156.4\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"217.6\" y1=\"48\" x2=\"217.6\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"278.8\" y1=\"48\" x2=\"278.8\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"340.0\" y1=\"48\" x2=\"340.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"401.2\" y1=\"48\" x2=\"401.2\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"462.4\" y1=\"48\" x2=\"462.4\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"523.6\" y1=\"48\" x2=\"523.6\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"584.8\" y1=\"48\" x2=\"584.8\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"646.0\" y1=\"48\" x2=\"646.0\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"646.0\" y=\"120.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><line x1=\"462.4\" y1=\"14\" x2=\"462.4\" y2=\"52\" stroke=\"#d62828\" stroke-width=\"4\"/><polygon points=\"462.4,58 453.4,42 471.4,42\" fill=\"#d62828\"/></svg>",
+   "work": "<p class=\"frame\">The arrow points to <span class=\"box\"></span>.</p>",
    "boxes": 1,
    "teacher": {
-    "introduce": "In this problem we count crayons.",
-    "say": "“Read it yourself. Touch each crayon once.”",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting.",
-    "if_stuck": "Reteach the prerequisite: count objects to 10 with 1 touch each. Move each crayon as you count it."
+    "introduce": "In this problem we read an arrow.",
+    "ell": "Frame: “The arrow points to ___.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {
@@ -66,7 +64,7 @@
     "say": "“Read it yourself. 1 jump forward, 1 jump back.”",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud.",
-    "if_stuck": "Reteach the prerequisite: 1 more and 1 less. Put a counter on a number track and hop 1 box forward, then 1 box back."
+    "if_stuck": "Reteach the prerequisite: 1 more and 1 less. Put a counter on a number track and jump 1 box forward, then 1 box back."
    }
   }
  ]

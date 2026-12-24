@@ -85,49 +85,54 @@
  "exit-0": {
   "goal": "We find: how many points Ali got.",
   "steps": [
-   "Find the Ali bar. The scale goes up in 10s.",
-   "The top is halfway between 40 and 50.",
-   "Halfway is 5 more than 40: 40 + 5 = 45.",
-   "So Ali got 45 points."
+   "Find the Ali bar. The scale goes up in 1s.",
+   "Look across from the top of the bar to the scale.",
+   "The top is level with 6.",
+   "So Ali got 6 points."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 10 is 5.",
+  "why": "The top of the bar shows the number on the scale.",
   "say": [
-   "The scale goes up in 10s.",
-   "Halfway between 40 and 50",
-   "is 45."
+   "The scale goes up in 1s.",
+   "The Ali bar reaches 6.",
+   "Ali got 6 points."
   ],
-  "answer": "Ali got 45 points.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "Ali got 6 points.",
+  "keep": [{"k": "own", "marks": [["ring", 250, 145, 97, 171]]}, {"k": "own", "marks": [["ring", 250, 145, 97, 171], ["arrow", 256, 151.6, 98, 151.6, "r"]]}, {"k": "own", "marks": [["arrow", 256, 151.6, 98, 151.6, "r"], ["ring", 57.0, 137.0, 34, 30]]}, [{"k": "own", "marks": [["ring", 250, 145, 97, 171], ["arrow", 256, 151.6, 98, 151.6, "r"], ["ring", 57.0, 137.0, 34, 30]], "h": 320}, {"k": "eq", "rows": ["Ali: 6 points"]}]]
  },
  "exit-1": {
   "goal": "We find: how many more points Saad got than Talal.",
   "steps": [
    "Find the Saad bar and the Talal bar. The scale goes up in 10s.",
-   "Saad is 70 and Talal is 40.",
-   "How many more: subtract. 70 − 40 = 30.",
-   "So Saad got 30 more points than Talal."
+   "Look across from the top of each bar: Saad is 70 and Talal is 40.",
+   "The Saad bar is taller. Find the extra part.",
+   "Write the bigger number first: 70 − 40.",
+   "So 70 − 40 = 30. Saad got 30 more points than Talal."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Saad 70, Talal 40.",
-   "70 − 40 = 30 more."
+   "Saad is 70.",
+   "Talal is 40.",
+   "70 − 40 = 30.",
+   "Saad got 30 more points."
   ],
   "answer": "70 − 40 = 30 more points.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["path", "M115.8 75.0L208.1 75.0L208.1 314.0L115.8 314.0z", "o"], ["path", "M387.8 174.0L480.1 174.0L480.1 314.0L387.8 314.0z", "o"]]}, {"k": "own", "h": 290, "marks": [["path", "M115.8 75.0L208.1 75.0L208.1 314.0L115.8 314.0z", "o"], ["path", "M387.8 174.0L480.1 174.0L480.1 314.0L387.8 314.0z", "o"], ["arrow", 117.8, 79.0, 93.4, 79.0], ["arrow", 389.8, 178.0, 93.4, 178.0], ["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25]]}, {"k": "own", "h": 290, "marks": [["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25], ["line", 119.8, 178.0, 476.1, 178.0, "b"], ["path", "M116.8 76.0L207.1 76.0L207.1 181.0L116.8 181.0z", "o"], ["t", 241.3, 128.5, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25], ["line", 119.8, 178.0, 476.1, 178.0, "b"], ["path", "M116.8 76.0L207.1 76.0L207.1 181.0L116.8 181.0z", "o"], ["t", 241.3, 128.5, "?", "r", 30]]}, {"k": "eq", "rows": ["70 − 40 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25], ["line", 119.8, 178.0, 476.1, 178.0, "b"], ["path", "M116.8 76.0L207.1 76.0L207.1 181.0L116.8 181.0z", "o"], ["t", 241.3, 128.5, "30", "r", 30]]}, {"k": "eq", "rows": ["70 − 40 = 30"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["path", "M115.8 75.0L208.1 75.0L208.1 314.0L115.8 314.0z", "o"], ["path", "M387.8 174.0L480.1 174.0L480.1 314.0L387.8 314.0z", "o"]]}, {"k": "own", "h": 290, "marks": [["path", "M115.8 75.0L208.1 75.0L208.1 314.0L115.8 314.0z", "o"], ["path", "M387.8 174.0L480.1 174.0L480.1 314.0L387.8 314.0z", "o"], ["arrow", 117.8, 79.0, 93.4, 79.0], ["arrow", 389.8, 178.0, 93.4, 178.0], ["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["path", "M115.8 75.0L208.1 75.0L208.1 314.0L115.8 314.0z", "o"], ["path", "M387.8 174.0L480.1 174.0L480.1 314.0L387.8 314.0z", "o"], ["arrow", 117.8, 79.0, 93.4, 79.0], ["arrow", 389.8, 178.0, 93.4, 178.0], ["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25]]}, {"k": "eq", "rows": ["70 − 40"]}], [{"k": "own", "h": 290, "marks": [["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25], ["line", 119.8, 178.0, 476.1, 178.0, "b"], ["path", "M116.8 76.0L207.1 76.0L207.1 181.0L116.8 181.0z", "o"], ["t", 241.3, 128.5, "?", "r", 30]]}, {"k": "eq", "rows": ["70 − 40 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25], ["line", 119.8, 178.0, 476.1, 178.0, "b"], ["path", "M116.8 76.0L207.1 76.0L207.1 181.0L116.8 181.0z", "o"], ["t", 241.3, 128.5, "?", "r", 30]]}, {"k": "eq", "rows": ["70 − 40 = ?"]}]]
  },
  "ido-0": {
   "goal": "We find: how many children chose apple.",
   "steps": [
-   "Find the apple bar. The scale goes up in 1s.",
-   "Read across from the top of the bar to the scale.",
-   "The top is right on 8.",
+   "Find the apple bar.",
+   "The scale goes up in 1s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 8 children chose apple."
   ],
   "why": "The top of the bar lines up with its number on the scale.",
   "say": [
+   "The scale goes up in 1s.",
    "I read across from the top.",
-   "The apple bar reaches 8."
+   "8 children chose apple."
   ],
   "answer": "8 children chose apple.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -136,35 +141,43 @@
   "goal": "We find: how many more children chose apple than grapes.",
   "steps": [
    "Find the apple bar and the grapes bar. The scale goes up in 1s.",
-   "Apple is 8 and grapes is 4.",
-   "Write the bigger number first: 8 − 4 = 4.",
-   "So 4 more children chose apple than grapes."
+   "Look across from the top of each bar: apple is 8 and grapes is 4.",
+   "The apple bar is taller. Find the extra part.",
+   "Write the bigger number first: 8 − 4.",
+   "So 8 − 4 = 4. 4 more children chose apple than grapes."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Apple 8, grapes 4.",
-   "8 − 4 = 4 more."
+   "Apple is 8.",
+   "Grapes is 4.",
+   "8 − 4 = 4.",
+   "4 more chose apple."
   ],
   "answer": "8 − 4 = 4 more children.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 108.8, 94.8, 69.2, 219.2], ["ring", 306.3, 200.4, 69.2, 113.6]]}, {"k": "own", "h": 290, "marks": [["ring", 108.8, 94.8, 69.2, 219.2], ["ring", 306.3, 200.4, 69.2, 113.6], ["arrow", 110.8, 98.8, 93.4, 98.8], ["arrow", 308.3, 204.4, 93.4, 204.4], ["t", 143.4, 119.9, "8", "k", 25], ["t", 340.9, 225.5, "4", "k", 25]]}, {"k": "own", "h": 290, "marks": [["t", 143.4, 119.9, "8", "k", 25], ["t", 340.9, 225.5, "4", "k", 25], ["line", 112.8, 204.4, 371.5, 204.4, "b"], ["ring", 109.8, 95.8, 67.2, 111.6], ["t", 211.2, 151.6, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 143.4, 119.9, "8", "k", 25], ["t", 340.9, 225.5, "4", "k", 25], ["line", 112.8, 204.4, 371.5, 204.4, "b"], ["ring", 109.8, 95.8, 67.2, 111.6], ["t", 211.2, 151.6, "?", "r", 30]]}, {"k": "eq", "rows": ["8 − 4 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 143.4, 119.9, "8", "k", 25], ["t", 340.9, 225.5, "4", "k", 25], ["line", 112.8, 204.4, 371.5, 204.4, "b"], ["ring", 109.8, 95.8, 67.2, 111.6], ["t", 211.2, 151.6, "4", "r", 30]]}, {"k": "eq", "rows": ["8 − 4 = 4"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 108.8, 94.8, 69.2, 219.2], ["ring", 306.3, 200.4, 69.2, 113.6]]}, {"k": "own", "h": 290, "marks": [["ring", 108.8, 94.8, 69.2, 219.2], ["ring", 306.3, 200.4, 69.2, 113.6], ["arrow", 110.8, 98.8, 93.4, 98.8], ["arrow", 308.3, 204.4, 93.4, 204.4], ["t", 143.4, 119.9, "8", "k", 25], ["t", 340.9, 225.5, "4", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["ring", 108.8, 94.8, 69.2, 219.2], ["ring", 306.3, 200.4, 69.2, 113.6], ["arrow", 110.8, 98.8, 93.4, 98.8], ["arrow", 308.3, 204.4, 93.4, 204.4], ["t", 143.4, 119.9, "8", "k", 25], ["t", 340.9, 225.5, "4", "k", 25]]}, {"k": "eq", "rows": ["8 − 4"]}], [{"k": "own", "h": 290, "marks": [["t", 143.4, 119.9, "8", "k", 25], ["t", 340.9, 225.5, "4", "k", 25], ["line", 112.8, 204.4, 371.5, 204.4, "b"], ["ring", 109.8, 95.8, 67.2, 111.6], ["t", 211.2, 151.6, "?", "r", 30]]}, {"k": "eq", "rows": ["8 − 4 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 143.4, 119.9, "8", "k", 25], ["t", 340.9, 225.5, "4", "k", 25], ["line", 112.8, 204.4, 371.5, 204.4, "b"], ["ring", 109.8, 95.8, 67.2, 111.6], ["t", 211.2, 151.6, "?", "r", 30]]}, {"k": "eq", "rows": ["8 − 4 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: how many more children came on Wednesday than Tuesday.",
   "steps": [
    "Find the Wed bar and the Tue bar. The scale goes up in 10s.",
-   "Wednesday is 50 and Tuesday is 30.",
-   "Write the bigger number first: 50 − 30 = 20.",
-   "So 20 more children came on Wednesday."
+   "Look across from the top of each bar: Wed is 50 and Tue is 30.",
+   "The Wed bar is taller. Find the extra part.",
+   "Write the bigger number first: 50 − 30.",
+   "So 50 − 30 = 20. 20 more children came on Wednesday than Tuesday."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Wednesday 50, Tuesday 30.",
-   "50 − 30 = 20 more."
+   "Wed is 50.",
+   "Tue is 30.",
+   "50 − 30 = 20.",
+   "20 more came on Wednesday."
   ],
   "answer": "50 − 30 = 20 more children.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 307.4, 86.0, 69.5, 228.0], ["ring", 208.1, 174.0, 69.5, 140.0]]}, {"k": "own", "h": 290, "marks": [["ring", 307.4, 86.0, 69.5, 228.0], ["ring", 208.1, 174.0, 69.5, 140.0], ["arrow", 309.4, 90.0, 93.4, 90.0], ["arrow", 210.1, 178.0, 93.4, 178.0], ["t", 342.1, 111.1, "50", "k", 25], ["t", 242.8, 199.1, "30", "k", 25]]}, {"k": "own", "h": 290, "marks": [["t", 342.1, 111.1, "50", "k", 25], ["t", 242.8, 199.1, "30", "k", 25], ["line", 212.1, 178.0, 372.9, 178.0, "b"], ["ring", 308.4, 87.0, 67.5, 94.0], ["t", 274.2, 134.0, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 342.1, 111.1, "50", "k", 25], ["t", 242.8, 199.1, "30", "k", 25], ["line", 212.1, 178.0, 372.9, 178.0, "b"], ["ring", 308.4, 87.0, 67.5, 94.0], ["t", 274.2, 134.0, "?", "r", 30]]}, {"k": "eq", "rows": ["50 − 30 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 342.1, 111.1, "50", "k", 25], ["t", 242.8, 199.1, "30", "k", 25], ["line", 212.1, 178.0, 372.9, 178.0, "b"], ["ring", 308.4, 87.0, 67.5, 94.0], ["t", 274.2, 134.0, "20", "r", 30]]}, {"k": "eq", "rows": ["50 − 30 = 20"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 307.4, 86.0, 69.5, 228.0], ["ring", 208.1, 174.0, 69.5, 140.0]]}, {"k": "own", "h": 290, "marks": [["ring", 307.4, 86.0, 69.5, 228.0], ["ring", 208.1, 174.0, 69.5, 140.0], ["arrow", 309.4, 90.0, 93.4, 90.0], ["arrow", 210.1, 178.0, 93.4, 178.0], ["t", 342.1, 111.1, "50", "k", 25], ["t", 242.8, 199.1, "30", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["ring", 307.4, 86.0, 69.5, 228.0], ["ring", 208.1, 174.0, 69.5, 140.0], ["arrow", 309.4, 90.0, 93.4, 90.0], ["arrow", 210.1, 178.0, 93.4, 178.0], ["t", 342.1, 111.1, "50", "k", 25], ["t", 242.8, 199.1, "30", "k", 25]]}, {"k": "eq", "rows": ["50 − 30"]}], [{"k": "own", "h": 290, "marks": [["t", 342.1, 111.1, "50", "k", 25], ["t", 242.8, 199.1, "30", "k", 25], ["line", 212.1, 178.0, 372.9, 178.0, "b"], ["ring", 308.4, 87.0, 67.5, 94.0], ["t", 274.2, 134.0, "?", "r", 30]]}, {"k": "eq", "rows": ["50 − 30 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 342.1, 111.1, "50", "k", 25], ["t", 242.8, 199.1, "30", "k", 25], ["line", 212.1, 178.0, 372.9, 178.0, "b"], ["ring", 308.4, 87.0, 67.5, 94.0], ["t", 274.2, 134.0, "?", "r", 30]]}, {"k": "eq", "rows": ["50 − 30 = ?"]}]]
  },
  "wedo-2": {
   "goal": "We find: how many children chose running.",
@@ -172,14 +185,14 @@
    "Find the running bar. The scale goes up in 2s.",
    "Look down from the end of the bar to the scale.",
    "The end is halfway between 6 and 8.",
-   "Halfway is 1 more than 6: 6 + 1 = 7.",
-   "So 7 children chose running."
+   "Halfway is 1 more than 6.",
+   "So 6 + 1 = 7. 7 children chose running."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 2 is 1.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
    "The scale goes up in 2s.",
-   "Halfway between 6 and 8",
-   "is 7."
+   "It is halfway between 6 and 8.",
+   "6 + 1 = 7."
   ],
   "answer": "7 children chose running (halfway between 6 and 8).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -187,16 +200,16 @@
  "youdo-0": {
   "goal": "We find: how many children have a dog.",
   "steps": [
-   "Find the dog bar. The scale goes up in 1s.",
-   "Read across from the top of the bar to the scale.",
-   "The top is right on 7.",
+   "Find the dog bar.",
+   "The scale goes up in 1s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 7 children have a dog."
   ],
   "why": "The top of the bar lines up with its number on the scale.",
   "say": [
-   "I go to the top.",
-   "I look across.",
-   "The dog bar reaches 7."
+   "The scale goes up in 1s.",
+   "I read across from the top.",
+   "7 children have a dog."
   ],
   "answer": "7 children have a dog.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -205,32 +218,37 @@
   "goal": "We find: how many more children have a cat than a fish.",
   "steps": [
    "Find the cat bar and the fish bar. The scale goes up in 1s.",
-   "Cat is 5 and fish is 3.",
-   "Write the bigger number first: 5 − 3 = 2.",
-   "So 2 more children have a cat."
+   "Look across from the top of each bar: cat is 5 and fish is 3.",
+   "The cat bar is taller. Find the extra part.",
+   "Write the bigger number first: 5 − 3.",
+   "So 5 − 3 = 2. 2 more children have a cat than a fish."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Cat 5, fish 3.",
-   "5 − 3 = 2 more."
+   "Cat is 5.",
+   "Fish is 3.",
+   "5 − 3 = 2.",
+   "2 more have a cat."
   ],
   "answer": "5 − 3 = 2 more children.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 109.0, 141.0, 70.2, 173.0], ["ring", 309.5, 207.0, 70.2, 107.0]]}, {"k": "own", "h": 290, "marks": [["ring", 109.0, 141.0, 70.2, 173.0], ["ring", 309.5, 207.0, 70.2, 107.0], ["arrow", 111.0, 145.0, 93.4, 145.0], ["arrow", 311.5, 211.0, 93.4, 211.0], ["t", 144.1, 166.1, "5", "k", 25], ["t", 344.6, 232.1, "3", "k", 25]]}, {"k": "own", "h": 290, "marks": [["t", 144.1, 166.1, "5", "k", 25], ["t", 344.6, 232.1, "3", "k", 25], ["line", 113.0, 211.0, 375.7, 211.0, "b"], ["ring", 110.0, 142.0, 68.2, 72.0], ["t", 212.4, 178.0, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 144.1, 166.1, "5", "k", 25], ["t", 344.6, 232.1, "3", "k", 25], ["line", 113.0, 211.0, 375.7, 211.0, "b"], ["ring", 110.0, 142.0, 68.2, 72.0], ["t", 212.4, 178.0, "?", "r", 30]]}, {"k": "eq", "rows": ["5 − 3 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 144.1, 166.1, "5", "k", 25], ["t", 344.6, 232.1, "3", "k", 25], ["line", 113.0, 211.0, 375.7, 211.0, "b"], ["ring", 110.0, 142.0, 68.2, 72.0], ["t", 212.4, 178.0, "2", "r", 30]]}, {"k": "eq", "rows": ["5 − 3 = 2"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 109.0, 141.0, 70.2, 173.0], ["ring", 309.5, 207.0, 70.2, 107.0]]}, {"k": "own", "h": 290, "marks": [["ring", 109.0, 141.0, 70.2, 173.0], ["ring", 309.5, 207.0, 70.2, 107.0], ["arrow", 111.0, 145.0, 93.4, 145.0], ["arrow", 311.5, 211.0, 93.4, 211.0], ["t", 144.1, 166.1, "5", "k", 25], ["t", 344.6, 232.1, "3", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["ring", 109.0, 141.0, 70.2, 173.0], ["ring", 309.5, 207.0, 70.2, 107.0], ["arrow", 111.0, 145.0, 93.4, 145.0], ["arrow", 311.5, 211.0, 93.4, 211.0], ["t", 144.1, 166.1, "5", "k", 25], ["t", 344.6, 232.1, "3", "k", 25]]}, {"k": "eq", "rows": ["5 − 3"]}], [{"k": "own", "h": 290, "marks": [["t", 144.1, 166.1, "5", "k", 25], ["t", 344.6, 232.1, "3", "k", 25], ["line", 113.0, 211.0, 375.7, 211.0, "b"], ["ring", 110.0, 142.0, 68.2, 72.0], ["t", 212.4, 178.0, "?", "r", 30]]}, {"k": "eq", "rows": ["5 − 3 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 144.1, 166.1, "5", "k", 25], ["t", 344.6, 232.1, "3", "k", 25], ["line", 113.0, 211.0, 375.7, 211.0, "b"], ["ring", 110.0, 142.0, 68.2, 72.0], ["t", 212.4, 178.0, "?", "r", 30]]}, {"k": "eq", "rows": ["5 − 3 = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many books Omar read.",
   "steps": [
    "Find the Omar bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale.",
    "The top is halfway between 8 and 10.",
-   "Halfway is 1 more than 8: 8 + 1 = 9.",
-   "So Omar read 9 books."
+   "Halfway is 1 more than 8.",
+   "So 8 + 1 = 9. Omar read 9 books."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 2 is 1.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
    "The scale goes up in 2s.",
-   "Halfway between 8 and 10",
-   "is 9."
+   "It is halfway between 8 and 10.",
+   "8 + 1 = 9."
   ],
   "answer": "Omar read 9 books (halfway between 8 and 10).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -239,27 +257,31 @@
   "goal": "We find: how many more books Sara read than Mona.",
   "steps": [
    "Find the Sara bar and the Mona bar. The scale goes up in 2s.",
-   "Sara is 10 and Mona is 4.",
-   "Write the bigger number first: 10 − 4 = 6.",
-   "So Sara read 6 more books than Mona."
+   "Look across from the top of each bar: Sara is 10 and Mona is 4.",
+   "The Sara bar is taller. Find the extra part.",
+   "Write the bigger number first: 10 − 4.",
+   "So 10 − 4 = 6. Sara read 6 more books than Mona."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Sara 10, Mona 4.",
-   "10 − 4 = 6 more."
+   "Sara is 10.",
+   "Mona is 4.",
+   "10 − 4 = 6.",
+   "Sara read 6 more books."
   ],
   "answer": "10 − 4 = 6 more books.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0]]}, {"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0], ["arrow", 211.9, 90.0, 93.4, 90.0], ["arrow", 413.4, 222.0, 93.4, 222.0], ["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25]]}, {"k": "own", "h": 290, "marks": [["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25], ["line", 213.9, 222.0, 477.9, 222.0, "b"], ["ring", 210.9, 87.0, 68.5, 138.0], ["t", 313.6, 156.0, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25], ["line", 213.9, 222.0, 477.9, 222.0, "b"], ["ring", 210.9, 87.0, 68.5, 138.0], ["t", 313.6, 156.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 4 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25], ["line", 213.9, 222.0, 477.9, 222.0, "b"], ["ring", 210.9, 87.0, 68.5, 138.0], ["t", 313.6, 156.0, "6", "r", 30]]}, {"k": "eq", "rows": ["10 − 4 = 6"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0]]}, {"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0], ["arrow", 211.9, 90.0, 93.4, 90.0], ["arrow", 413.4, 222.0, 93.4, 222.0], ["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0], ["arrow", 211.9, 90.0, 93.4, 90.0], ["arrow", 413.4, 222.0, 93.4, 222.0], ["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25]]}, {"k": "eq", "rows": ["10 − 4"]}], [{"k": "own", "h": 290, "marks": [["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25], ["line", 213.9, 222.0, 477.9, 222.0, "b"], ["ring", 210.9, 87.0, 68.5, 138.0], ["t", 313.6, 156.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 4 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25], ["line", 213.9, 222.0, 477.9, 222.0, "b"], ["ring", 210.9, 87.0, 68.5, 138.0], ["t", 313.6, 156.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 4 = ?"]}]]
  },
  "youdo-7": {
   "goal": "We find: how many children are in the class.",
   "steps": [
    "Look at every bar. The scale goes up in 1s.",
-   "Apple is 8, banana is 6, grapes is 4 and orange is 3.",
-   "8 + 6 = 14. 14 + 4 = 18.",
-   "18 + 3 = 21.",
-   "So 8 + 6 + 4 + 3 = 21 children."
+   "Look across from the top of each bar: apple is 8, banana is 6, grapes is 4 and orange is 3.",
+   "Put all the bars together. 8 + 6 = 14. 14 + 4 = 18.",
+   "Add the last bar: 18 + 3.",
+   "So 18 + 3 = 21. There are 21 children in the class."
   ],
   "why": "Every child chose 1 fruit, so adding every bar gives the whole class.",
   "say": [
@@ -269,7 +291,9 @@
    "18 + 3 = 21 children."
   ],
   "answer": "8 + 6 + 4 + 3 = 21 children.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 109.3, 94.8, 70.9, 219.2], ["ring", 210.8, 147.6, 70.9, 166.4], ["ring", 312.3, 200.4, 70.9, 113.6], ["ring", 413.8, 226.8, 70.9, 87.2]]}, {"k": "own", "h": 290, "marks": [["ring", 109.3, 94.8, 70.9, 219.2], ["ring", 210.8, 147.6, 70.9, 166.4], ["ring", 312.3, 200.4, 70.9, 113.6], ["ring", 413.8, 226.8, 70.9, 87.2], ["arrow", 111.3, 98.8, 93.4, 98.8], ["arrow", 212.8, 151.6, 93.4, 151.6], ["arrow", 314.3, 204.4, 93.4, 204.4], ["arrow", 415.8, 230.8, 93.4, 230.8], ["t", 144.8, 119.9, "8", "k", 25], ["t", 246.2, 172.7, "6", "k", 25], ["t", 347.8, 225.5, "4", "k", 25], ["t", 449.2, 251.9, "3", "k", 25]]}, [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "under": [[0, 2, "18"]]}]}], [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "under": [[0, 2, "18"]], "top": "?"}]}], [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "under": [[0, 2, "18"]], "top": "21"}]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 109.3, 94.8, 70.9, 219.2], ["ring", 210.8, 147.6, 70.9, 166.4], ["ring", 312.3, 200.4, 70.9, 113.6], ["ring", 413.8, 226.8, 70.9, 87.2]]}, {"k": "own", "h": 290, "marks": [["ring", 109.3, 94.8, 70.9, 219.2], ["ring", 210.8, 147.6, 70.9, 166.4], ["ring", 312.3, 200.4, 70.9, 113.6], ["ring", 413.8, 226.8, 70.9, 87.2], ["arrow", 111.3, 98.8, 93.4, 98.8], ["arrow", 212.8, 151.6, 93.4, 151.6], ["arrow", 314.3, 204.4, 93.4, 204.4], ["arrow", 415.8, 230.8, 93.4, 230.8], ["t", 144.8, 119.9, "8", "k", 25], ["t", 246.2, 172.7, "6", "k", 25], ["t", 347.8, 225.5, "4", "k", 25], ["t", 449.2, 251.9, "3", "k", 25]]}, [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "top": "?"}]}], [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "top": "?"}]}]]
  },
  "warm-1": {
   "goal": "We find: how many tally marks there are.",
@@ -286,5 +310,145 @@
    "There are 8 tally marks."
   ],
   "answer": "There are 8 tally marks."
+ },
+ "pre-0": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "10 to 20 is 10 more.",
+   "Every number goes up 10.",
+   "30 and 10 more is 40.",
+   "So the missing number is 40."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The missing number is 40."
+ },
+ "wedo-0": {
+  "goal": "We find: the day with the most children.",
+  "steps": [
+   "Monday is 40.",
+   "Tuesday is 30.",
+   "Look for the tallest bar. Go across to the numbers.",
+   "So circle c) Wednesday. It has 50 children."
+  ],
+  "why": "The tallest bar shows the most.",
+  "say": [
+   "Look for the tallest bar.",
+   "The tallest bar is the most.",
+   "Wednesday has 50 children."
+  ],
+  "answer": "The most children come on Wednesday (50).",
+  "pic": {
+   "fp": "1h8ppbw",
+   "make": [
+    ["Take cubes. 1 cube is 10 children. Build a train for Monday: 4 cubes.", {"k": "bar", "rows": [{"lab": "Mon", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]}]}],
+    ["Build a train for Tuesday: 3 cubes. Build a train for Wednesday: 5 cubes.", {"k": "bar", "rows": [{"lab": "Mon", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]}, {"lab": "Tue", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"]]}, {"lab": "Wed", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}],
+    ["Start all the trains at the same edge. Which train is the longest?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Mon", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]}, {"lab": "Tue", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"]]}, {"lab": "Wed", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}]]
+   ],
+   "see": [
+    ["Look at the bar chart. Each bar is one day. A tall bar shows many children.", {"k": "own"}],
+    ["Read the numbers at the side. They go up in 10s.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
+    ["Point to the top of the Monday bar. Go across to the numbers. Monday is 40.", {"k": "own", "marks": [["line", 174, 134, 94, 134, "r"]]}],
+    ["Do the same for Tuesday. Tuesday is 30.", {"k": "own", "marks": [["line", 174, 134, 94, 134, "r"], ["line", 273, 178, 94, 178, "r"]]}],
+    ["So look for the tallest bar in the choices. Circle its day.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["a) Mon", "b) Tue", "c) Wed"], {"per": 3}]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the pet with the fewest children.",
+  "steps": [
+   "Cat is 5.",
+   "Fish is 3.",
+   "Look for the shortest bar. Go across to the numbers.",
+   "So circle c) bird. It has 2 children."
+  ],
+  "why": "The shortest bar shows the fewest.",
+  "say": [
+   "Look for the shortest bar.",
+   "The shortest bar is the fewest.",
+   "Bird has 2 children."
+  ],
+  "answer": "The fewest children have a bird (2).",
+  "pic": {
+   "fp": "7jn7wv",
+   "make": [
+    ["Take cubes. 1 cube is 1 child. Build a train for the cat: 5 cubes.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}]}],
+    ["Build a train for the fish: 3 cubes. Build a train for the bird: 2 cubes.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "fish", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}, {"lab": "bird", "parts": [[1, "1", "r"], [1, "1", "r"]]}]}],
+    ["Start all the trains at the same edge. Which train is the shortest?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "fish", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}, {"lab": "bird", "parts": [[1, "1", "r"], [1, "1", "r"]]}]}]]
+   ],
+   "see": [
+    ["Look at the bar chart. Each bar is one pet. A short bar shows few children.", {"k": "own"}],
+    ["Read the numbers at the side. They go up in 1s.", {"k": "own", "marks": [["path", "M56,28 H92 V332 H56 Z", "g"]]}],
+    ["Point to the top of the cat bar. Go across to the numbers. Cat is 5.", {"k": "own", "marks": [["line", 175, 145, 94, 145, "r"]]}],
+    ["Do the same for fish. Fish is 3.", {"k": "own", "marks": [["line", 175, 145, 94, 145, "r"], ["line", 375, 211, 94, 211, "r"]]}],
+    ["So look for the shortest bar in the choices. Circle its name.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["a) cat", "b) fish", "c) bird"], {"per": 3}]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: did 25 children come on Tuesday?",
+  "steps": [
+   "The numbers at the side go up in 10s.",
+   "25 is halfway between 20 and 30.",
+   "The Tuesday bar goes higher than 25.",
+   "So circle No. The Tuesday bar reaches 30, not 25."
+  ],
+  "why": "We go across from the top of the bar to read its number.",
+  "say": [
+   "The scale goes up in 10s.",
+   "Go across from the top.",
+   "Tuesday is 30, not 25."
+  ],
+  "answer": "No, Jassim is not right. 30 children came on Tuesday.",
+  "pic": {
+   "fp": "1h9ckm7",
+   "make": [
+    ["Take a paper strip. Write 0, 10, 20, 30, 40, 50, 60 on it.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10}],
+    ["Find the middle of 20 and 30. This is 25. Put a counter there.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10, "pts": [[25, "25", "r"]]}],
+    ["Now put the counter at 25 on the side of the chart. This is Jassim's number.", [{"k": "own", "marks": [["dot", 94, 200, "r"]], "h": 230}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10, "pts": [[25, "25", "r"]]}]],
+    ["Hold a ruler flat on top of the Tuesday bar. Does it touch the counter?", {"k": "own", "marks": [["dot", 94, 200, "r"], ["line", 280, 178, 94, 178, "n"]]}]
+   ],
+   "see": [
+    ["Look at the bar chart. Find the bar for Tuesday.", {"k": "own", "marks": [["path", "M205,168 H287 V354 H205 Z", "r"]]}],
+    ["Read the numbers at the side. They go up in 10s.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
+    ["Jassim says 25. 25 is halfway between 20 and 30. The red line is at 25.", {"k": "own", "marks": [["line", 94, 200, 508, 200, "r"], ["t", 534, 200, "25", "r", 24]], "crop": [0, 0, 560, 360]}],
+    ["So look at the top of the Tuesday bar. Is it at the red line? Circle Yes or No.", [{"k": "own", "marks": [["line", 94, 200, 508, 200, "r"], ["t", 534, 200, "25", "r", 24]], "h": 250, "crop": [0, 0, 560, 360]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence True or False?",
+  "steps": [
+   "The Ali bar stops at 6. True.",
+   "The Sara bar is the tallest, not Mona. False.",
+   "Sara read 10. Omar read 9. 10 − 9 = 1. False.",
+   "So the answers are True, False, False."
+  ],
+  "why": "We check each sentence with the bars.",
+  "say": [
+   "Ali read 6.",
+   "Sara read the most.",
+   "Sara read 1 more than Omar."
+  ],
+  "answer": "True. False: Sara read the most. False: Sara read 1 more than Omar.",
+  "pic": {
+   "fp": "x2pc1",
+   "make": [
+    ["Take cubes. 1 cube is 1 book. Build Ali's train and Sara's train.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "Sara", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Build Omar's train and Mona's train.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "Sara", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "Omar", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}, {"lab": "Mona", "parts": [[1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]]}]}],
+    ["Is Mona's train the longest? Compare it with the other trains.", [{"k": "own", "marks": [["path", "M407,212 H489 V354 H407 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "Sara", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "Omar", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}, {"lab": "Mona", "parts": [[1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]]}]}]],
+    ["Put Sara's train over Omar's train. Is Sara 2 cubes longer?", {"k": "bar", "rows": [{"lab": "Sara", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "Omar", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar chart. The numbers go up in 2s. The small lines are 1 book.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
+    ["“Ali read 6 books.” Go across from the top of the Ali bar. Read the number.", {"k": "own", "marks": [["line", 176, 178, 94, 178, "r"]]}],
+    ["“Mona read the most books.” Is the Mona bar the tallest?", {"k": "own", "marks": [["path", "M407,212 H489 V354 H407 Z", "r"]]}],
+    ["“Sara read 2 more than Omar.” 1 small space is 1 book. Count the spaces between the red lines.", {"k": "own", "marks": [["line", 277, 90, 94, 90, "r"], ["line", 378, 112, 94, 112, "r"]]}],
+    ["So circle True or False for each sentence.", [{"k": "own", "h": 200}, {"k": "tab", "head": ["Sentence", "", ""], "rows": [["Ali read 6 books.", "True", "False"], ["Mona read the most books.", "True", "False"], ["Sara read 2 more than Omar.", "True", "False"]]}]]
+   ]
+  }
  }
 }

@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Check if 8 boxes are enough.",
-   "ask": "Is Laith right?",
+   "say": "Check if 6 boxes are enough.",
+   "ask": "Is Yousef right?",
    "look_for": {
-    "right": "False. Amir needs 9 boxes.",
-    "mistake": "Circles True: rounds 84 down to 80."
+    "right": "False. Dana needs 7 boxes.",
+    "mistake": "Circles True: rounds 63 down to 60."
    }
   },
   {
    "n": 27,
    "say": "A number rounded to 1,000 ends in 000.",
-   "ask": "What does 82,519 round to?",
+   "ask": "What does 46,538 round to?",
    "look_for": {
-    "right": "b) 83,000",
-    "mistake": "Circles c) 82,500: keeps the hundreds digit."
+    "right": "c) 47,000",
+    "mistake": "Circles a) 46,500: keeps the hundreds digit."
    }
   },
   {

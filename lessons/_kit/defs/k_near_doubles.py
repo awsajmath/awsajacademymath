@@ -134,7 +134,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Agreeing with Joud (6 + 7 = 12):</b> “Look at the ringed counter. Did Joud count it?”</li><li><b>Choosing 3 + 8:</b> “Are 3 and 8 only 1 apart?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: near doubles to 5 + 4 with counters. Leave 9 + 10 and the true or false (★★★) until doubles are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 8: double 7 is 14, 1 more is 15. Shows: uses a double.</li><li>10 is double 4 and 1 more: False (it is 9). Shows: reasons with a near double.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 8: double 7 is 14, 1 more is 15. Shows: uses a double.</li></ul>
 <h4>Show call</h4><p>Show Joud's 6 + 7 = 12: “True or false? How do you know?” (False: double 6 is 12, and 7 is 1 more than 6, so 13.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Double ___ is ___.” “1 more is ___.” “___ + ___ is double ___ and 1 more.”</p><h4>Support</h4><p>Counters in 2 colors, ten frames, dominoes, a number track.</p>""",
@@ -232,9 +232,9 @@ add_support(L, {
     "prereq": [
         S(["Put 4 counters on the top row of a ten frame.", "Put 4 on the bottom row.", "Count all: 8."], ["Draw 4 dots and 4 dots under them.", "Count all: 8."],
           "“Double 4 is 4 and 4 again.”", [TFK(8), {"k": "fingers", "n": 8}]),
-        S(["Build a tower of 6 cubes.", "Add 1 cube.", "Count: 7."], ["Draw a number track 5 to 8.", "Ring 6, hop 1 step on: 7."], "“1 more is the next number.”",
+        S(["Build a tower of 6 cubes.", "Add 1 cube.", "Count: 7."], ["Draw a number track 5 to 8.", "Ring 6, jump 1 step on: 7."], "“1 more is the next number.”",
           [{"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [7]}]),
-        S(["Build a tower of 9 cubes.", "Take 1 cube off.", "Count: 8."], ["Draw a number track 7 to 10.", "Ring 9, hop 1 step back: 8."], "“1 less is the number before.”",
+        S(["Build a tower of 9 cubes.", "Take 1 cube off.", "Count: 8."], ["Draw a number track 7 to 10.", "Ring 9, jump 1 step back: 8."], "“1 less is the number before.”",
           [{"k": "numbertrack", "from": 1, "to": 10, "marker": 9, "hide": [8]}]),
     ],
     "ido": [ND(3, 4), ND(5, 6, "“Double 5 is 10, a full ten frame. 1 more is 11.”")],
@@ -285,7 +285,7 @@ L["enrichment"] = "Beyond the Kindergarten CCSS: Near doubles (5 + 6, 7 + 8) is 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # A near double is a double and 1 more: the two rows lined up (counters in rows, the page's picture) first; then the
 # two cube towers side by side (the extra cube sticks out: snap it off, double, put it back); then the number line:
-# a jump of the double and a hop of +1. Within 10 a two-colour domino; past 10 the double ten frame.
+# a jump of the double and a jump of +1. Within 10 a two-colour domino; past 10 the double ten frame.
 from lessons import set_best, set_support_tools  # noqa: E402
 RW = lambda a, b: {"k": "counters", "n": a + b, "rows": max(a, b)}
 TW = lambda a, b: {"k": "cube", "towers": [a, b]}

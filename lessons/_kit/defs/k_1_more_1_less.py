@@ -108,7 +108,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>1 less than 20 is 29:</b> “Is 29 smaller than 20? Count back: 20, 19.”</li><li><b>1 more than 49 is 40:</b> “The frame is full now. 5 tens: 50.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, base 10 and a 0 to 50 track on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1 more or 1 less within a ten with a model, then across a ten (49 to 50, 20 to 19). Leave Mariam's number until the tens change is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 less than 40 is 39. Shows: 1 less across a ten.</li><li>1 more than 34 is 35, the ones digit changed. Shows: 1 more inside a ten and which digit.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 less than 40 is 39. Shows: 1 less across a ten.</li></ul>
 <h4>Show call</h4><p>“48 is 1 more than 47, so 47 is 1 less than 48. True or false?” (True: count on one, then back one.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“1 more than ___ is ___.” “1 less than ___ is ___.”</p><h4>Support</h4><p>Ten frames, counters, base 10 and a number track on the tables.</p>""",
@@ -161,13 +161,13 @@ for p, g in zip(L["youdo"], [
         watch="Mixing up the two answers. Response: “Which is bigger, 13 or 15? More is bigger.”"),
     _gd(point="★★ Table: 1 less | Number | 1 more.", ell="Read the headings aloud together: “1 less, number, 1 more.”", tier2="Use a 0 to 50 track next to the table.",
         steps="1. Read the middle number. 2. Left box: count back 1. 3. Right box: count on 1.", tell="“The middle number is the start. Left is less, right is more.”",
-        watch="Writing 30 and 32 the wrong way round. Response: “Left is 1 less. Which is less?”"),
+        watch="Writing 30 and 32 the wrong way around. Response: “Left is 1 less. Which is less?”"),
     _gd(point="★★ Base 10: draw or write 1 less and 1 more.", ell="Frame: “1 less than 38 is 37.”", tier2="Build 38 with real base 10 and move 1 cube.",
         steps="1. Count the sticks: 10, 20, 30. Count the cubes: 38. 2. 1 less: take a cube, 37. 3. 1 more: add a cube, 39.",
         tell="“Change a cube, not a stick.”", watch="Writing 28 or 48. Response: “1 cube, not 1 stick.”"),
     _gd(point="★★ No picture: count on or back one.", ell="Read each line aloud. Students say it before writing.", tier2="Give a 0 to 50 track to step on.",
         steps="1. Read: more or less? 2. More: say the next number. 3. Less: say the number before.", tell="“Look out for 10: the tens digit changes.”",
-        watch="1 less than 10 is 19 or 0. Response: “10, back 1: 9.”"),
+        watch="1 less than 41 is 42 or 30. Response: “41, back 1: 40.”"),
     _gd(point="★★★ A missing start: step the other way.", ell="Read “1 more than ___ is 24” as “What number has 24 after it?”", tier2="Use the track: find 24 and step back.",
         steps="1. Find the number you know on the track. 2. “1 more than ___ is 24”: step left, 23. 3. “1 less than ___ is 27”: step right, 28.",
         tell="“Start at the number you know. Step the other way.”", watch="Writing 25 for the first one. Response: “Which number has 24 after it?”",

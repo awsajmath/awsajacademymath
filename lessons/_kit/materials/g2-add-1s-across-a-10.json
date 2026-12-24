@@ -4,6 +4,7 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_flats",
   "base10_rods",
   "base10_units",
@@ -11,25 +12,46 @@
   "ten_frames",
   "number_line",
   "part_whole_mat",
-  "coins_notes",
-  "counters"
+  "coins_notes"
  ],
  "materials": [
   {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "3 flats per student (33 for the class with the teacher set)",
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 3 hundred flats, 4 ten rods and 2 cubes on a chart.",
+   "example": "Add 7 more counters, 1 at a time.",
+   "sources": [
+    "Warm-up 1",
+    "You Do (slide 21)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "8 flats per student (88 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 8,
+   "class_total": 88,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 845: 8 flats, 4 rods, 5 cubes.",
    "sources": [
     "Warm-up 3",
     "We Do (slide 12)",
-    "You Do (slide 24)"
+    "You Do (slide 14)",
+    "2 · ★★",
+    "Exit 1",
+    "You Do (slide 20)",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "... 1 more"
    ]
   },
   {
@@ -52,7 +74,7 @@
     "We Do (slide 10)",
     "We Do (slide 12)",
     "You Do (slide 13)",
-    "... 5 more"
+    "... 11 more"
    ]
   },
   {
@@ -75,7 +97,7 @@
     "We Do (slide 10)",
     "We Do (slide 12)",
     "You Do (slide 13)",
-    "... 6 more"
+    "... 11 more"
    ]
   },
   {
@@ -88,7 +110,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 9 cubes. Split them 7 and 2.",
+   "example": "Exchange 10 cubes for a new ten.",
    "sources": [
     "Warm-up 2",
     "Check 5",
@@ -97,21 +119,21 @@
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
-    "... 9 more"
+    "We Do (slide 12)",
+    "... 11 more"
    ]
   },
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "For each one, put the ones digits on 2 ten frames (5 and 7).",
+   "example": "Put 6 red counters on a ten frame.",
    "sources": [
     "Warm-up 1",
     "You Do (slide 21)",
@@ -151,33 +173,18 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "amount": "25 coins and notes per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay out 25 dh, 10 dh and 5 dh coins.",
+   "example": "Touch the 25 dh coin: 25.",
    "sources": [
     "Warm-up 4",
     "You Do (slide 15)",
     "3 · ★★★"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 6 red counters on a ten frame.",
-   "sources": [
-    "Warm-up 1"
    ]
   }
  ],

@@ -360,7 +360,7 @@
    "steps": 6,
    "built": 6,
    "step_titles": [
-    "Build numbers beyond 10 (10 -13)",
+    "Build numbers beyond 10 (10-13)",
     "Continue patterns beyond 10 (10-13)",
     "Build numbers beyond 10 (14-20)",
     "Continue patterns beyond 10 (14-20)",
@@ -1005,8 +1005,8 @@
     "Find a part",
     "Fact families - the eight facts",
     "Subtraction - find a part",
-    "Subtraction - take away cross out (How many left )",
-    "Subtraction - take away (How many left )",
+    "Subtraction - take away cross out (How many left)",
+    "Subtraction - take away (How many left)",
     "Subtraction on a number line",
     "Add or subtract 1 or 2"
    ],
@@ -1578,7 +1578,6 @@
    ],
    "other_weeks": [
     "W29",
-    "W30",
     "W32",
     "W34"
    ],
@@ -1840,13 +1839,14 @@
     "W16"
    ],
    "other_weeks": [],
-   "steps": 4,
-   "built": 3,
+   "steps": 5,
+   "built": 4,
    "step_titles": [
     "Measure length using objects",
     "Measure length with cubes",
     "Compare lengths and heights",
-    "Order lengths and heights"
+    "Order lengths and heights",
+    "Compare lengths with a string"
    ],
    "ccss_grade": [
     "1.MD.A.1",
@@ -4518,8 +4518,8 @@
     "W27"
    ],
    "other_weeks": [],
-   "steps": 13,
-   "built": 10,
+   "steps": 14,
+   "built": 11,
    "step_titles": [
     "Understand angles as turns",
     "Identify angles",
@@ -4532,6 +4532,7 @@
     "Measure angles up to 180°",
     "Draw lines and angles accurately",
     "Regular and irregular polygons",
+    "Sort shapes by lines and angles",
     "Calculate angles around a point",
     "Calculate angles on a straight line"
    ],

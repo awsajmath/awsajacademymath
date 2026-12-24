@@ -265,101 +265,206 @@
  "wedo-1": {
   "goal": "We find: how many dates there are.",
   "steps": [
-   "Count the boxes: 100 ... 600.",
-   "There are no tens: write 0.",
-   "Count on the ones: 601 ... 605.",
-   "So there are 605 dates."
+   "Count the boxes: 100, 200, 300, 400, 500, 600.",
+   "There are no tens. Write 0 in the tens place.",
+   "There are 5 single dates. Write 5 in the ones place.",
+   "So 600 + 5 = 605. There are 605 dates."
   ],
-  "why": "The 0 holds the tens place.",
+  "why": "The 0 holds the tens place. 605 is not 65.",
   "say": [
-   "Count the boxes.",
-   "No tens: write 0.",
-   "605 dates."
+   "6 hundreds, 0 tens, 5 ones.",
+   "There are 605 dates."
   ],
-  "answer": "605 dates (6 hundreds, 0 tens, 5 ones).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "There are 605 dates (6 hundreds, 0 tens, 5 ones).",
+  "pic": {
+   "fp": "80ajj",
+   "make": [
+    ["Take 1 hundred square for each box of 100.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 6, 0, 0]]}]],
+    ["Count in 100s: 100, ... Touch 1 square each time.", {"k": "gk", "p": [["b10", 6, 0, 0, {"lab": "100, ?"}]]}],
+    ["100, 200, 300, 400, 500, 600. Now add 1 cube for each single date. Count on from 600.", {"k": "gk", "p": [["row", ["b10", 6, 0, 0, {"lab": "600"}], ["b10", 0, 0, 5, {"lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at the dates. A big box has 100 dates. A small square is 1 date.", {"k": "own"}],
+    ["Now the hundreds. Count the boxes in 100s: 100, ...", {"k": "own", "marks": [["t", 41, -15, "100", "n", 24], ["t", 127, -15, "?", "r", 24], ["t", 213, -15, "?", "r", 24], ["t", 299, -15, "?", "r", 24], ["t", 385, -15, "?", "r", 24], ["t", 471, -15, "?", "r", 24]], "crop": [-4, -36, 520, 192], "h": 236}],
+    ["100, 200, 300, 400, 500, 600. The boxes make 600.", {"k": "own", "marks": [["t", 41, -15, "100", "n", 24], ["t", 127, -15, "200", "n", 24], ["t", 213, -15, "300", "n", 24], ["t", 299, -15, "400", "n", 24], ["t", 385, -15, "500", "n", 24], ["t", 471, -15, "600", "n", 24]], "crop": [-4, -36, 520, 192], "h": 236}],
+    ["Look for tens. There are no groups of 10. Think: which digit goes in the tens place?", [{"k": "own", "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["6??"], "hl": ["T"]}]],
+    ["Now the ones. Count on from 600: 601, ...", {"k": "own", "marks": [["t", 41, -15, "100", "n", 24], ["t", 127, -15, "200", "n", 24], ["t", 213, -15, "300", "n", 24], ["t", 299, -15, "400", "n", 24], ["t", 385, -15, "500", "n", 24], ["t", 471, -15, "600", "n", 24], ["t", 21, 134, "601", "b", 22], ["t", 205, 134, "?", "r", 22]], "crop": [-4, -36, 520, 192], "h": 236}],
+    ["So write how many dates. Remember the tens place.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["600 + 5 = ?"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the crayons to circle for 342.",
   "steps": [
-   "342 is 3 hundreds, 4 tens, 2 ones.",
-   "Circle 3 boxes of 100 and 4 boxes of 10.",
-   "So circle 2 single crayons too."
+   "342 is 3 hundreds, 4 tens and 2 ones.",
+   "3 boxes of 100 make 300.",
+   "4 boxes of 10 make 40.",
+   "2 single crayons make 2.",
+   "So circle 3 boxes of 100, 4 boxes of 10 and 2 single crayons. 300 + 40 + 2 = 342."
   ],
-  "why": "Each digit tells how many of that box.",
+  "why": "Each digit tells how many hundreds, tens or ones to take.",
   "say": [
-   "342 is 3, 4, 2.",
-   "Circle the boxes.",
-   "Then 2 single crayons."
+   "3 boxes of 100.",
+   "4 boxes of 10.",
+   "2 single crayons."
   ],
   "answer": "Circle 3 boxes of 100, 4 boxes of 10 and 2 single crayons.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "pic": {
+   "fp": "10f94xc",
+   "make": [
+    ["Put out pieces like the card: 5 hundreds, 6 tens, 5 ones.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["b10", 5, 6, 5]]}]],
+    ["We need 342. Start with the hundreds. Move them to one side: 100, 200, ...", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 1, 0, 0, {"lab": "200"}], ["t", "... ?"]]]}],
+    ["Stop at 300. Now move tens: 310, ... Then move ones to get to 342.", {"k": "gk", "p": [["row", ["b10", 3, 0, 0, {"lab": "300"}], ["b10", 0, 1, 0, {"lab": "310"}], ["t", "... 342"]]]}]
+   ],
+   "see": [
+    ["Look at the crayons: boxes of 100, boxes of 10, and single crayons.", {"k": "own"}],
+    ["Now the hundreds. Look at the 3 in 342. How many boxes of 100 do we circle?", [{"k": "own", "marks": [["path", "M-1,-1 H83 V63 H-1 Z", "o"]], "crop": [-4, -4, 434, 196], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["342"], "hl": ["H"]}]],
+    ["Now the tens. Look at the 4. How many boxes of 10 do we circle?", [{"k": "own", "marks": [["path", "M-1,-1 H83 V63 H-1 Z", "o"], ["path", "M-1,73 H59 V137 H-1 Z", "o"]], "crop": [-4, -4, 434, 196], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["342"], "hl": ["T"]}]],
+    ["Now the ones. Look at the 2. How many single crayons do we circle?", [{"k": "own", "marks": [["path", "M-1,-1 H83 V63 H-1 Z", "o"], ["path", "M-1,73 H59 V137 H-1 Z", "o"], ["path", "M-1,147 H43 V191 H-1 Z", "o"]], "crop": [-4, -4, 434, 196], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["342"], "hl": ["O"]}]],
+    ["So finish the circles in each row. Count to check: do you get to 342?", [{"k": "own", "marks": [["path", "M-1,-1 H83 V63 H-1 Z", "o"], ["path", "M-1,73 H59 V137 H-1 Z", "o"], ["path", "M-1,147 H43 V191 H-1 Z", "o"]], "crop": [-4, -4, 434, 196], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["342"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "crop": [-4, -4, 434, 198], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["342"]}],
+    [{"k": "own", "marks": [["path", "M12,3 H70 Q79,3 79,12 V50 Q79,59 70,59 H12 Q3,59 3,50 V12 Q3,3 12,3 Z", "b"], ["path", "M98,3 H156 Q165,3 165,12 V50 Q165,59 156,59 H98 Q89,59 89,50 V12 Q89,3 98,3 Z", "b"], ["path", "M184,3 H242 Q251,3 251,12 V50 Q251,59 242,59 H184 Q175,59 175,50 V12 Q175,3 184,3 Z", "b"]], "crop": [-4, -4, 434, 198], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["342"], "hl": ["H"]}],
+    [{"k": "own", "marks": [["path", "M12,3 H70 Q79,3 79,12 V50 Q79,59 70,59 H12 Q3,59 3,50 V12 Q3,3 12,3 Z", "b"], ["path", "M98,3 H156 Q165,3 165,12 V50 Q165,59 156,59 H98 Q89,59 89,50 V12 Q89,3 98,3 Z", "b"], ["path", "M184,3 H242 Q251,3 251,12 V50 Q251,59 242,59 H184 Q175,59 175,50 V12 Q175,3 184,3 Z", "b"], ["path", "M12,77 H46 Q55,77 55,86 V124 Q55,133 46,133 H12 Q3,133 3,124 V86 Q3,77 12,77 Z", "b"], ["path", "M74,77 H108 Q117,77 117,86 V124 Q117,133 108,133 H74 Q65,133 65,124 V86 Q65,77 74,77 Z", "b"], ["path", "M136,77 H170 Q179,77 179,86 V124 Q179,133 170,133 H136 Q127,133 127,124 V86 Q127,77 136,77 Z", "b"], ["path", "M198,77 H232 Q241,77 241,86 V124 Q241,133 232,133 H198 Q189,133 189,124 V86 Q189,77 198,77 Z", "b"]], "crop": [-4, -4, 434, 198], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["342"], "hl": ["T"]}],
+    [{"k": "own", "marks": [["path", "M12,3 H70 Q79,3 79,12 V50 Q79,59 70,59 H12 Q3,59 3,50 V12 Q3,3 12,3 Z", "b"], ["path", "M98,3 H156 Q165,3 165,12 V50 Q165,59 156,59 H98 Q89,59 89,50 V12 Q89,3 98,3 Z", "b"], ["path", "M184,3 H242 Q251,3 251,12 V50 Q251,59 242,59 H184 Q175,59 175,50 V12 Q175,3 184,3 Z", "b"], ["path", "M12,77 H46 Q55,77 55,86 V124 Q55,133 46,133 H12 Q3,133 3,124 V86 Q3,77 12,77 Z", "b"], ["path", "M74,77 H108 Q117,77 117,86 V124 Q117,133 108,133 H74 Q65,133 65,124 V86 Q65,77 74,77 Z", "b"], ["path", "M136,77 H170 Q179,77 179,86 V124 Q179,133 170,133 H136 Q127,133 127,124 V86 Q127,77 136,77 Z", "b"], ["path", "M198,77 H232 Q241,77 241,86 V124 Q241,133 232,133 H198 Q189,133 189,124 V86 Q189,77 198,77 Z", "b"], ["path", "M9,151 H33 Q39,151 39,157 V181 Q39,187 33,187 H9 Q3,187 3,181 V157 Q3,151 9,151 Z", "b"], ["path", "M55,151 H79 Q85,151 85,157 V181 Q85,187 79,187 H55 Q49,187 49,181 V157 Q49,151 55,151 Z", "b"]], "crop": [-4, -4, 434, 198], "h": 200}, {"k": "pv", "cols": "H T O", "rows": ["342"], "hl": ["O"]}],
+    [{"k": "own", "marks": [["path", "M12,3 H70 Q79,3 79,12 V50 Q79,59 70,59 H12 Q3,59 3,50 V12 Q3,3 12,3 Z", "b"], ["path", "M98,3 H156 Q165,3 165,12 V50 Q165,59 156,59 H98 Q89,59 89,50 V12 Q89,3 98,3 Z", "b"], ["path", "M184,3 H242 Q251,3 251,12 V50 Q251,59 242,59 H184 Q175,59 175,50 V12 Q175,3 184,3 Z", "b"], ["path", "M12,77 H46 Q55,77 55,86 V124 Q55,133 46,133 H12 Q3,133 3,124 V86 Q3,77 12,77 Z", "b"], ["path", "M74,77 H108 Q117,77 117,86 V124 Q117,133 108,133 H74 Q65,133 65,124 V86 Q65,77 74,77 Z", "b"], ["path", "M136,77 H170 Q179,77 179,86 V124 Q179,133 170,133 H136 Q127,133 127,124 V86 Q127,77 136,77 Z", "b"], ["path", "M198,77 H232 Q241,77 241,86 V124 Q241,133 232,133 H198 Q189,133 189,124 V86 Q189,77 198,77 Z", "b"], ["path", "M9,151 H33 Q39,151 39,157 V181 Q39,187 33,187 H9 Q3,187 3,181 V157 Q3,151 9,151 Z", "b"], ["path", "M55,151 H79 Q85,151 85,157 V181 Q85,187 79,187 H55 Q49,187 49,181 V157 Q49,151 55,151 Z", "b"]], "crop": [-4, -4, 434, 198], "h": 220}, {"k": "gk", "p": [["eq", "300 + 40 + 2 = {b:342}", 34]]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: the hidden pieces of 327.",
   "steps": [
-   "327 is 3 hundreds, 2 tens, 7 ones.",
-   "I see 2 hundreds and 1 ten: 1 of each is hidden.",
-   "So I see 4 ones: 3 ones are hidden."
+   "327 is 3 hundreds, 2 tens and 7 ones.",
+   "I see 2 hundreds, 1 ten and 4 ones.",
+   "Hundreds: 3 − 2 = 1.",
+   "Tens: 2 − 1 = 1.",
+   "So the ones are 7 − 4 = 3. 1 hundred, 1 ten and 3 ones are hidden."
   ],
-  "why": "Hidden = needed − seen, in each place.",
+  "why": "Hidden pieces are the pieces we need take away the pieces we see.",
   "say": [
-   "327 needs 3, 2, 7.",
-   "Take what I see.",
-   "1, 1 and 3 hidden."
+   "What do we need?",
+   "What do we see?",
+   "Take away in each place."
   ],
   "answer": "1 hundred, 1 ten and 3 ones are hidden.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "pic": {
+   "fp": "1x02ho2",
+   "make": [
+    ["Build 327: 3 hundreds, 2 tens, 7 ones.", {"k": "gk", "p": [["b10", 3, 2, 7, {"lab": "327"}]]}],
+    ["Look at the card. These are the pieces you can see.", {"k": "own"}],
+    ["Take the same pieces away from your 327. First take away 2 hundreds.", {"k": "gk", "p": [["b10", 3, 2, 7, {"x": [2, 0, 0]}]]}],
+    ["Do the same with the tens and the ones. The pieces that stay are the hidden pieces.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 3, 2, 7, {"x": [2, 0, 0]}]]}]]
+   ],
+   "see": [
+    ["Look at the picture. These pieces are not hidden.", {"k": "own"}],
+    ["The number is 327. Count the pieces you see: hundreds, tens, ones.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["327", "3", "2", "7"], ["I see", "?", "?", "?"], ["hidden", "", "", ""]]}]],
+    ["We see 2 hundreds, 1 ten and 4 ones.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["327", "3", "2", "7"], ["I see", "2", "1", "4"], ["hidden", "", "", ""]]}]],
+    ["Look at the hundreds. We need 3. We see 2. How many are hidden?", [{"k": "own", "marks": [["path", "M1,1 H195 V97 H1 Z", "o"]], "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["327", "3", "2", "7"], ["I see", "2", "1", "4"], ["hidden", "?", "", ""]], "hc": [1]}]],
+    ["So do the same with the tens and the ones. Write how many are hidden.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["327", "3", "2", "7"], ["I see", "2", "1", "4"], ["hidden", "?", "?", "?"]]}]]
+   ]
+  },
+  "fill": ["1", "1", "3"]
  },
  "youdo-2": {
   "goal": "We find: how many dates there are.",
   "steps": [
    "Count the boxes: 100, 200.",
-   "Count on the bags: 210 ... 270.",
-   "No ones: write 0.",
-   "So there are 270 dates."
+   "Count on the bags: 210, 220, 230, 240, 250, 260. There is 1 more bag.",
+   "There are no ones. Write 0 in the ones place.",
+   "So 260 + 10 = 270. There are 270 dates."
   ],
-  "why": "The 0 holds the ones place.",
+  "why": "The 0 holds the ones place. 270 is not 27.",
   "say": [
-   "Boxes, then bags.",
-   "No ones: write 0.",
-   "270 dates."
+   "2 hundreds, 7 tens, 0 ones.",
+   "There are 270 dates."
   ],
-  "answer": "270 dates",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "There are 270 dates.",
+  "pic": {
+   "fp": "dxivt1",
+   "make": [
+    ["Take 1 hundred square for each box. Count in 100s: 100, ...", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 1, 0, 0, {"lab": "?"}]]]}]],
+    ["100, 200. Now take 1 ten rod for each bag of 10. Count on from 200.", {"k": "gk", "p": [["row", ["b10", 2, 0, 0, {"lab": "200"}], ["b10", 0, 7, 0, {"lab": "?"}]]]}],
+    ["Look for single dates. Do you need any cubes?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 2, 7, 0], ["t", "cubes: ?", "r"]]]}]]
+   ],
+   "see": [
+    ["Look at the dates. A big box has 100 dates. A bag has 10 dates.", {"k": "own"}],
+    ["Now the hundreds. Count the boxes in 100s: 100, ...", {"k": "own", "marks": [["t", 41, -15, "100", "n", 24], ["t", 127, -15, "?", "r", 24]], "crop": [-4, -36, 438, 212], "h": 290}],
+    ["100, 200. The boxes make 200.", {"k": "own", "marks": [["t", 41, -15, "100", "n", 24], ["t", 127, -15, "200", "n", 24]], "crop": [-4, -36, 438, 212], "h": 290}],
+    ["Now the tens. Count on from 200 in 10s: 210, ...", {"k": "own", "marks": [["t", 41, -15, "100", "n", 24], ["t", 127, -15, "200", "n", 24], ["t", 29, 156, "210", "b", 22], ["t", 91, 156, "?", "r", 22], ["t", 153, 156, "?", "r", 22], ["t", 215, 156, "?", "r", 22], ["t", 277, 156, "?", "r", 22], ["t", 339, 156, "?", "r", 22], ["t", 401, 156, "?", "r", 22]], "crop": [-4, -36, 438, 212], "h": 290}],
+    ["210, 220, 230, 240, 250, 260. There is 1 more bag.", {"k": "own", "marks": [["t", 41, -15, "100", "n", 24], ["t", 127, -15, "200", "n", 24], ["t", 29, 156, "210", "b", 22], ["t", 91, 156, "220", "b", 22], ["t", 153, 156, "230", "b", 22], ["t", 215, 156, "240", "b", 22], ["t", 277, 156, "250", "b", 22], ["t", 339, 156, "260", "b", 22], ["t", 401, 156, "?", "r", 22]], "crop": [-4, -36, 438, 212], "h": 290}],
+    ["So count the last bag. There are no single dates. Write how many dates.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["260 + 10 = ?"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: the hidden pieces of 573.",
   "steps": [
-   "573 is 5 hundreds, 7 tens, 3 ones.",
-   "I see 3 hundreds and 5 tens: 2 of each are hidden.",
-   "So I see 1 one: 2 ones are hidden."
+   "573 is 5 hundreds, 7 tens and 3 ones.",
+   "I see 3 hundreds, 5 tens and 1 one.",
+   "Hundreds: 5 − 3 = 2.",
+   "Tens: 7 − 5 = 2.",
+   "So the ones are 3 − 1 = 2. 2 hundreds, 2 tens and 2 ones are hidden."
   ],
-  "why": "Hidden = needed − seen, in each place.",
+  "why": "Hidden pieces are the pieces we need take away the pieces we see.",
   "say": [
-   "573 needs 5, 7, 3.",
-   "Take what I see.",
-   "2, 2 and 2 hidden."
+   "What do we need?",
+   "What do we see?",
+   "Take away in each place."
   ],
   "answer": "2 hundreds, 2 tens and 2 ones are hidden.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "pic": {
+   "fp": "j0zkbf",
+   "make": [
+    ["Build 573: 5 hundreds, 7 tens, 3 ones.", {"k": "gk", "p": [["b10", 5, 7, 3, {"lab": "573"}]]}],
+    ["Look at the card. These are the pieces you can see.", {"k": "own"}],
+    ["Take the same pieces away from your 573. First take away 3 hundreds.", {"k": "gk", "p": [["b10", 5, 7, 3, {"x": [3, 0, 0]}]]}],
+    ["Do the same with the tens and the ones. The pieces that stay are the hidden pieces.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 5, 7, 3, {"x": [3, 0, 0]}]]}]]
+   ],
+   "see": [
+    ["Look at the picture. These pieces are not hidden.", {"k": "own"}],
+    ["The number is 573. Count the pieces you see: hundreds, tens, ones.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "?", "?", "?"], ["hidden", "", "", ""]]}]],
+    ["We see 3 hundreds, 5 tens and 1 one.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "3", "5", "1"], ["hidden", "", "", ""]]}]],
+    ["Look at the hundreds. We need 5. We see 3. How many are hidden?", [{"k": "own", "marks": [["path", "M1,1 H263 V87 H1 Z", "o"]], "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "3", "5", "1"], ["hidden", "?", "", ""]], "hc": [1]}]],
+    ["So do the same with the tens and the ones. Write how many are hidden.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "3", "5", "1"], ["hidden", "?", "?", "?"]]}]]
+   ]
+  },
+  "fill": ["2", "2", "2"]
  },
  "youdo-6": {
   "goal": "We decide: do Dana and Aisha make the same number?",
   "steps": [
-   "Dana: 2 hundreds, 2 tens, 2 ones = 222.",
-   "Aisha: 1 hundred, 12 tens, 2 ones.",
-   "12 tens = 1 hundred and 2 tens, so Aisha has 222.",
-   "So Tamim is right: circle Yes. The number is 222."
+   "Dana has 2 hundreds, 2 tens and 2 ones.",
+   "Aisha has 1 hundred, 12 tens and 2 ones.",
+   "Exchange 10 tens for 1 hundred.",
+   "Now Aisha has 2 hundreds, 2 tens and 2 ones.",
+   "So both make 222. Tamim is right. Circle Yes. The number is 222."
   ],
-  "why": "10 tens can be exchanged for 1 hundred, so a number can be made in different ways.",
+  "why": "10 tens is the same as 1 hundred. We can make a number in different ways.",
   "say": [
-   "12 tens is 120.",
+   "10 tens is 1 hundred.",
    "Both make 222.",
-   "Circle Yes."
+   "Tamim is right."
   ],
-  "answer": "Yes. Aisha uses 10 tens for 1 hundred. Both make 222.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "Yes, Tamim is right. Aisha uses 10 tens for 1 hundred. Both make 222.",
+  "pic": {
+   "fp": "1l5qcfn",
+   "make": [
+    ["Build Dana’s number: 2 hundreds, 2 tens, 2 ones.", {"k": "gk", "p": [["b10", 2, 2, 2, {"lab": "Dana"}]]}],
+    ["Build Aisha’s number: 1 hundred, 12 tens, 2 ones.", [{"k": "gk", "p": [["b10", 2, 2, 2, {"lab": "Dana"}]]}, {"k": "gk", "p": [["b10", 1, 12, 2, {"lab": "Aisha"}]]}]],
+    ["Take 10 of Aisha’s tens. Put them on a hundred square. Do they cover it?", {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 tens"}], ["b10", 1, 0, 0, {"lab": "100"}]]]}],
+    ["Exchange the 10 tens for 1 hundred. The new hundred is blue. Now compare the two numbers.", [{"k": "gk", "p": [["b10", 2, 2, 2, {"lab": "Dana"}]]}, {"k": "gk", "p": [["b10", 1, 12, 2, {"x": [0, 10, 0], "a": [1, 0, 0], "lab": "Aisha"}]]}]]
+   ],
+   "see": [
+    ["Look at the 2 numbers. Dana has 2 hundreds. Aisha has 1 hundred and many tens.", {"k": "own"}],
+    ["Count the tens for Dana. Count the tens for Aisha.", [{"k": "own", "h": 190}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["Dana", 2, "?", 2], ["Aisha", 1, "?", 2]]}]],
+    ["Dana has 2 tens. Aisha has 12 tens.", [{"k": "own", "h": 190}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["Dana", 2, 2, 2], ["Aisha", 1, 12, 2]]}]],
+    ["Look at 10 of Aisha’s tens. 10 tens = ? hundred.", [{"k": "own", "marks": [["path", "M190,101 H332 V189 H190 Z", "o"]], "h": 190}, {"k": "eq", "rows": ["10 tens = ? hundred"]}]],
+    ["10 tens = 1 hundred. Exchange them. How many hundreds and tens does Aisha have now?", [{"k": "own", "marks": [["path", "M190,101 H332 V189 H190 Z", "o"]], "h": 190}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["Dana", 2, 2, 2], ["Aisha", "?", "?", 2]]}]],
+    ["So compare the 2 numbers. Is Tamim right? Circle Yes or No. Write the number.", [{"k": "own", "marks": [["path", "M190,101 H332 V189 H190 Z", "o"]], "h": 190}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "The number is [?]", 32]]}]]
+   ]
+  },
+  "fill": ["222"]
  },
  "warm-3": {
   "goal": "We find: how much longer the pencil is.",
@@ -378,5 +483,68 @@
    "It is 5 cm longer."
   ],
   "answer": "14 cm − 9 cm = 5 cm. The pencil is 5 cm longer."
+ },
+ "pre-0": {
+  "goal": "We find: how many in 6 boxes of 10.",
+  "steps": [
+   "1 box is 10. Count in 10s, 1 box each time.",
+   "10, 20, 30, 40, 50. There is 1 more box.",
+   "So 50 + 10 = 60. There are 60."
+  ],
+  "why": "6 boxes of 10 is 6 tens.",
+  "say": [
+   "6 boxes of 10.",
+   "6 tens is 60."
+  ],
+  "answer": "6 boxes of 10 is 60.",
+  "pic": {
+   "fp": "106nur2",
+   "see": [
+    ["Look at the boxes. Each box has 10.", {"k": "own"}],
+    ["Count the boxes in 10s: 10, ...", {"k": "own", "marks": [["t", 29, 82, "10", "n", 26], ["t", 91, 82, "?", "r", 26], ["t", 153, 82, "?", "r", 26], ["t", 215, 82, "?", "r", 26], ["t", 277, 82, "?", "r", 26], ["t", 339, 82, "?", "r", 26]], "crop": [-4, -2, 376, 106]}],
+    ["10, 20, 30, 40, 50. There is 1 more box.", {"k": "own", "marks": [["t", 29, 82, "10", "n", 26], ["t", 91, 82, "20", "n", 26], ["t", 153, 82, "30", "n", 26], ["t", 215, 82, "40", "n", 26], ["t", 277, 82, "50", "n", 26], ["t", 339, 82, "?", "r", 26]], "crop": [-4, -2, 376, 106]}],
+    ["So count the last box. Write how many.", [{"k": "own", "h": 100}, {"k": "eq", "rows": ["50 + 10 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the whole for 400 + 60 + 3.",
+  "steps": [
+   "400 is 4 hundreds. 60 is 6 tens. 3 is 3 ones.",
+   "Read the digits from the left.",
+   "So the whole is 463."
+  ],
+  "why": "Each part is one column's value. Together they make 463.",
+  "say": [
+   "Each part in its column.",
+   "400 + 60 + 3 = 463."
+  ],
+  "answer": "The whole is 463.",
+  "note": "The parts are only in the card's part-whole model.",
+  "ask": "Complete the part-whole model.",
+  "pic": {"fp": "rmpc3", "first": true, "make": [["Build each part: 4 hundreds, 6 tens and 3 ones.", {"k": "gk", "p": [["row", ["b10", 4, 0, 0, {"lab": "400"}], ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 0, 3, {"lab": "3"}], {"gap": 34}]]}], ["Put the parts together. What number do you make?", {"k": "gk", "p": [["b10", 4, 6, 3, {"lab": "?"}]]}]], "see": [["Look at the model. The 3 parts are 400, 60 and 3.", {"k": "own", "crop": [0, 0, 224, 146]}], ["The empty circle is the whole. Add the parts.", [{"k": "own", "marks": [["t", 112, 34, "?", "b", 28]], "h": 230}, {"k": "eq", "rows": ["400 + 60 + 3 = ?"]}]], ["Write each part in the chart. Start each one in its own column.", {"k": "pv", "cols": "H T O", "rows": ["400", "60", "3"]}], ["So read the hundreds, the tens and the ones. Write the whole.", [{"k": "own", "marks": [["t", 112, 34, "?", "b", 28]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": ["???"]}]]], "write": [{"k": "own", "marks": [["t", 28, 160, "4 hundreds", "p", 22], ["t", 116, 160, "6 tens", "p", 22], ["t", 192, 160, "3 ones", "p", 22]], "h": 230, "crop": [-34, 0, 292, 172]}, [{"k": "own", "marks": [["t", 112, 34, "?", "b", 28]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": ["463"]}], [{"k": "own", "marks": [["t", 112, 34, "463", "b", 34]], "h": 230}, {"k": "eq", "rows": ["400 + 60 + 3 = 463"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the hidden pieces of 436.",
+  "steps": [
+   "436 is 4 hundreds, 3 tens and 6 ones.",
+   "I see 3 hundreds, 1 ten and 4 ones.",
+   "Hundreds: 4 − 3 = 1.",
+   "Tens: 3 − 1 = 2.",
+   "So the ones are 6 − 4 = 2. 1 hundred, 2 tens and 2 ones are hidden."
+  ],
+  "why": "Hidden pieces are the pieces we need take away the pieces we see.",
+  "say": [
+   "What do we need?",
+   "What do we see?",
+   "Take away in each place."
+  ],
+  "answer": "1 hundred, 2 tens and 2 ones are hidden.",
+  "pic": {"fp": "18ej6lo", "make": [["Build 436: 4 hundreds, 3 tens, 6 ones.", {"k": "gk", "p": [["b10", 4, 3, 6, {"lab": "436"}]]}], ["Look at the card. These are the pieces you can see.", {"k": "own"}], ["Take the same pieces away from your 436. First take away 3 hundreds.", {"k": "gk", "p": [["b10", 4, 3, 6, {"x": [3, 0, 0]}]]}], ["Do the same with the tens and the ones. The pieces that stay are the hidden pieces.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 4, 3, 6, {"x": [3, 0, 0]}]]}]]], "see": [["Look at the picture. These pieces are not hidden.", {"k": "own"}], ["The number is 436. Count the pieces you see: hundreds, tens, ones.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["436", "4", "3", "6"], ["I see", "?", "?", "?"], ["hidden", "", "", ""]]}]], ["We see 3 hundreds, 1 ten and 4 ones.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["436", "4", "3", "6"], ["I see", "3", "1", "4"], ["hidden", "", "", ""]]}]], ["Look at the hundreds. We need 4. We see 3. How many are hidden?", [{"k": "own", "marks": [["path", "M1,1 H293 V97 H1 Z", "o"]], "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["436", "4", "3", "6"], ["I see", "3", "1", "4"], ["hidden", "?", "", ""]], "hc": [1]}]], ["So do the same with the tens and the ones. Write how many are hidden.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["436", "4", "3", "6"], ["I see", "3", "1", "4"], ["hidden", "?", "?", "?"]]}]]]},
+  "fill": [
+   "1",
+   "2",
+   "2"
+  ]
  }
 }

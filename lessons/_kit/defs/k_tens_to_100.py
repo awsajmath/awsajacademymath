@@ -113,7 +113,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>5 tens and 5 is 10:</b> “Each full frame is 10. 50 and 5 more is 55.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: ___ tens = ___ for 5 to 10 tens. Leave Faisal and the darts until counting in tens is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 full frames: 7 tens = 70. Shows: counts in tens.</li><li>1 ten = 10 ones: True. Shows: sees 10 ones as 1 ten.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 full frames: 7 tens = 70. Shows: counts in tens.</li></ul>
 <h4>Show call</h4><p>Show 5 bundles and 1 loose straw. “Is this 5 groups of ten and 1 extra one? How many in all?” (True: 50 and 1 more is 51.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ tens. This is equal to ___.” “1 ten is equal to 10 ones.”</p><h4>Support</h4><p>Base 10, ten frames and bundles of straws on the tables.</p>""",
@@ -244,7 +244,7 @@ add_support(L, {
         S(["Lay out 4 bundles of 10 straws: 10, 20, 30, 40.", "Add 1 more bundle: 50."], ["Draw jumps of 10 on a line: 10, 20, 30, 40.", "1 more jump of 10: 50."], "“1 more ten after 40 is 50, not 41.”",
           [BU(5), NL10(50, jumps=[[10 * i, 10 * i + 10, ""] for i in range(5)])]),
         S(["Fill a ten frame with 10 counters, 1 at a time.", "No space is empty: 10."], ["Draw a ten frame. Draw a dot in each box.", "Count: 10."], "“A full ten frame is 10.”", [{"k": "tenframe", "count": 10}]),
-        S(["Lay 10 loose cubes next to a ten rod.", "They are the same length: 10 ones is 1 ten."], ["Draw 10 small squares in a row.", "Draw a ring round them: 1 ten."], "“10 ones make 1 ten.”", [BU(1), BU(0, 10)]),
+        S(["Lay 10 loose cubes next to a ten rod.", "They are the same length: 10 ones is 1 ten."], ["Draw 10 small squares in a row.", "Draw a ring around them: 1 ten."], "“10 ones make 1 ten.”", [BU(1), BU(0, 10)]),
     ],
     "ido": [
         TENS(4, "“Each bundle is 10. 4 tens is equal to 40.”"),

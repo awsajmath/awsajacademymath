@@ -43,7 +43,7 @@ L = dict(
         dict(q=f'Circle the shape with only flat faces.{V(row_fit([sh("cylinder", "purple"), sh("cuboid", "orange")], cw=110, ch=100, gap=50))}', a="the cuboid", slide="Circle the shape with only flat faces."),
     ],
     intro=dict(
-        vocab=[("roll", "move round and round"), ("stack", "put one on top of another"), ("flat face", "a flat side")],
+        vocab=[("roll", "move around and around"), ("stack", "put one on top of another"), ("flat face", "a flat side")],
         svg=side(ROLL_ICON, STACK_ICON, gap=70),
         rule="A curved surface rolls. Flat faces stack.",
         stem="I have chosen this shape because ___.",
@@ -63,7 +63,7 @@ L = dict(
              a="the sphere rolls (curved surface); the cube stays or slides (flat faces)",
              notes="Set up a ramp. A child lets go of a sphere, then a cube, then a cylinder lying down. ASK: 'Which ones rolled? What is the same about them?' "
                    "Put them in 2 piles: 'rolls' and 'does not roll'."),
-        dict(prompt="Explain: can the sphere stack?", svg=tower([sh("cuboid", "orange", 190), sh("cube", "yellow", 130), sh("sphere", "red", 100)]),
+        dict(prompt="Explain: can the sphere stack?", svg=side(tower([sh("cuboid", "orange", 190), sh("cube", "yellow", 130)]), sh("sphere", "red", 100), gap=40, valign="bottom"),
              a="No. The sphere rolls off: it has a curved surface.",
              notes="Build the tower: cuboid, cube, then try a sphere on top. ASK: 'What happens?' (it rolls off) "
                    "SAY: 'The sphere rolls. It is not good for stacking.' Try a cube on top instead: it stays."),
@@ -114,7 +114,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (the group with more), box 2 is harder (name the cylinder). Read each one aloud; children point first, then circle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a 3-D shape: the cone.</li><li>Flat faces or a curved surface.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot tell a flat face from a curved surface, rub each one again before testing shapes.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>roll</b> = move round and round (roll your arms)</li><li><b>stack</b> = put one on top of another</li><li><b>flat face</b> = a flat side</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>roll</b> = move around and around (roll your arms)</li><li><b>stack</b> = put one on top of another</li><li><b>flat face</b> = a flat side</li></ul>
 <h4>Teacher words</h4><ul><li>“Does your shape roll or stack? Try it.”</li><li>“What is the same about the shapes that roll?”</li><li>“Which shape have you chosen and why?”</li></ul>
 <h4>Resources</h4><p>Real 3-D shapes, a ramp (a board on a box), building blocks, 2 hoops (rolls / stacks), the story Rapunzel.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Sphere, cone, cylinder: all have curved surfaces.</li><li>Cube, cuboid, pyramid: all have flat faces.</li></ol>
@@ -155,7 +155,7 @@ for p, g in zip(L["ido"], [
         steps=["Rub the sphere, cone and cylinder.", "Each has a curved part.", "Roll each one.", "Say: “All these shapes have curved surfaces.”"],
         tools=[{"k": "shapes3d", "shapes": ["sphere", "cone", "cylinder"]}],
         point="A sphere, a cone and a cylinder have curved surfaces, so they can roll.", say="“What is the same? How do you know?”", student="“All these shapes have curved surfaces.”",
-        ell="Run a hand round the curve: “curved”.", tier2="Hold each real shape.",
+        ell="Run a hand around the curve: “curved”.", tier2="Hold each real shape.",
         watch="Saying the cone is flat. Response: “Rub the side. Is it flat or curved?”"),
     _gd(intro="In this problem we look at shapes with flat faces.",
         steps=["Rub the cube, cuboid and pyramid.", "Every face is flat.", "Try to roll them: they do not.", "Say: “All these shapes have flat faces.”"],

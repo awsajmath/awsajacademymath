@@ -1,21 +1,41 @@
 {
  "exit-0": {
-  "goal": "We decide: how to draw 3 different quadrilaterals and name each one.",
+  "goal": "We decide: are all rhombuses squares? True or False.",
   "steps": [
-   "Use a ruler. Join 4 dots with straight lines. Close it.",
-   "Make each shape different: change the sides or the angles.",
-   "Check each one: 4 sides, right angles, equal sides, parallel sides.",
-   "Write the best name under each shape.",
-   "So I drew 3 quadrilaterals, for example a square, rectangle and trapezoid."
+   "What makes a rhombus? 4 equal sides.",
+   "What makes a square? 4 equal sides and 4 right angles.",
+   "Look at the corners of the rhombus. They are not right angles.",
+   "So a rhombus is not always a square. Circle False.",
+   "So write the missing word: a square must have 4 right angles."
   ],
-  "why": "Each shape has 4 straight sides but different properties, so each has a different name.",
+  "why": "Both shapes have 4 equal sides. Only the square must have 4 right angles.",
   "say": [
-   "Every quadrilateral has 4 sides.",
-   "Sides and angles",
-   "give its best name."
+   "Both have 4 equal sides.",
+   "A square must have 4 right angles.",
+   "All rhombuses are squares: false."
   ],
-  "answer": "Three different quadrilaterals, each with its best name, for example a square, a rectangle and a trapezoid.",
-  "note": "Answer key is empty; open answer (any 3 quadrilaterals with 3 different correct names)."
+  "answer": "False. A square must have 4 right angles.",
+  "pic": {
+   "fp": "483ui2",
+   "first": true,
+   "make": [
+    ["Make a rhombus with 4 equal straws. Push it so it leans.", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}],
+    ["Now push the straws until the corners are right angles. Which shape is it now?", {"k": "own", "marks": [["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]
+   ],
+   "see": [
+    ["Look at the rhombus. Trace its 4 sides. Are they equal?", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}],
+    ["Look at the square. Trace its 4 sides. Then look at its corners.", {"k": "own", "marks": [["path", "M241,20 h110 v110 h-110 Z", "b"], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}],
+    ["Look at the corners of the rhombus. Are they right angles?", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30]]}],
+    ["The sides are equal in both. The corners are different. So circle True or False. Then write the missing word.", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    1
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: are all squares rhombuses? True or False.",
@@ -362,5 +382,88 @@
    "A rectangle has 4 right angles."
   ],
   "answer": "4 right angles."
+ },
+ "warm-1": {
+  "goal": "We find: how many cubes are in the shape.",
+  "steps": [
+   "Blue part: 2 layers of 4 cubes. 2 × 4 = 8.",
+   "Yellow part: 1 layer of 4 cubes.",
+   "So 8 + 4 = 12. There are 12 cubes."
+  ],
+  "why": "We cut the shape into 2 boxes and add them. No cube is counted twice.",
+  "say": [
+   "Blue: 8 cubes.",
+   "Yellow: 4 cubes.",
+   "8 plus 4 is 12."
+  ],
+  "answer": "There are 12 cubes.",
+  "pic": {
+   "fp": "bgtexg",
+   "see": [
+    ["Look at the blue part. 1 layer has 4 cubes. There are 2 layers. 2 × 4 = ?", {"k": "own", "marks": [["path", "M44,14 L104,14 L74,39.2 L14,39.2 Z", "r"], ["t", 150, 20, "2 × 4 = ?", "b", 28]]}],
+    ["2 × 4 = 8. The blue part has 8 cubes.", {"k": "own", "marks": [["path", "M44,14 L104,14 L74,39.2 L14,39.2 Z", "r"], ["t", 150, 20, "2 × 4 = 8", "b", 28]]}],
+    ["Look at the yellow part. 1 layer has 4 cubes. There is only 1 layer.", {"k": "own", "marks": [["path", "M104,44 L164,44 L134,69.2 L74,69.2 Z", "r"]]}],
+    ["So add the blue cubes and the yellow cubes. Write how many cubes.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["8 + 4 = ? cubes"]}]]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "warm-2": {
+  "goal": "We find: the missing angle in the triangle.",
+  "steps": [
+   "The 3 angles of a triangle add to 180°.",
+   "60 + 70 = 130.",
+   "So 180 − 130 = 50. The missing angle is 50°."
+  ],
+  "why": "60 + 70 + 50 = 180.",
+  "say": [
+   "The 3 angles make 180 degrees.",
+   "60 plus 70 is 130.",
+   "180 minus 130 is 50."
+  ],
+  "answer": "The missing angle is 50°.",
+  "pic": {
+   "fp": "1176c4t",
+   "see": [
+    ["Look at the triangle. Two angles are 60° and 70°. The ? angle is missing.", {"k": "own", "marks": [["ring", 51, 118, 42, 27], ["ring", 164, 118, 48, 27]]}],
+    ["The 3 angles of a triangle add to 180°. Draw a bar for 180°. Mark 60° and 70°.", [{"k": "own", "marks": [], "h": 165}, {"k": "bar", "rows": [{"top": "180°", "parts": [[60, "60°", "o"], [70, "70°", "g"], [50, "?", "y"]]}]}]],
+    ["So take 60° and 70° away from 180°. Write the missing angle.", [{"k": "own", "marks": [], "h": 165}, {"k": "eq", "rows": ["180 − 60 − 70 = ?"]}]]
+   ]
+  },
+  "fill": ["50°", "50"]
+ },
+ "youdo-9": {
+  "goal": "We decide: are all parallelograms rhombuses? True or False.",
+  "steps": [
+   "What makes a rhombus? 2 pairs of parallel sides and 4 equal sides.",
+   "Does every parallelogram have 4 equal sides? No.",
+   "A long parallelogram has 2 long sides and 2 short sides.",
+   "So circle False: not every parallelogram is a rhombus."
+  ],
+  "why": "A long parallelogram does not have 4 equal sides, so it is not a rhombus.",
+  "say": [
+   "A rhombus has 4 equal sides.",
+   "A long parallelogram does not."
+  ],
+  "answer": "False: a parallelogram does not always have 4 equal sides.",
+  "ask": "Circle True or False. All parallelograms are rhombuses. {True|*False}",
+  "pic": {"fp": "vd20hn", "first": true, "make": [["Take 2 long strips and 2 short strips. Make a parallelogram.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [5.2, 2.2], [1.2, 2.2]], "c": "b", "sides": ["long", "short", "long", "short"]}]}], ["Take 4 strips of the same length. Make a rhombus.", {"k": "shape", "shapes": [{"p": [[1.8, 0], [3.6, 1.5], [1.8, 3], [0, 1.5]], "c": "g", "ticks": [1, 1, 1, 1]}]}], ["Put them side by side. Look at the first shape. Are all 4 strips the same length?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [5.2, 2.2], [1.2, 2.2]], "c": "b", "t": "parallelogram"}, {"p": [[1.8, 0], [3.6, 1.5], [1.8, 3], [0, 1.5]], "c": "g", "t": "rhombus"}]}]], "see": [["Look at the 2 shapes. The arrows show parallel sides. The red marks show equal sides.", {"k": "own", "marks": [], "crop": [-20, -12, 520, 204]}], ["Look at the rhombus. All 4 sides have the same red mark. What does this tell you?", {"k": "own", "marks": [["ring", 300, 10, 160, 136]], "crop": [-20, -12, 520, 204]}], ["Look at the parallelogram. Do all 4 sides have the same red mark?", {"k": "own", "marks": [["ring", 8, 8, 218, 120]], "crop": [-20, -12, 520, 204]}], ["So decide: is every parallelogram a rhombus? Circle True or False.", [{"k": "own", "marks": [], "crop": [-20, -12, 520, 204], "h": 200}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "write": [{"k": "own", "marks": [["ring", 300, 10, 160, 136]], "crop": [-20, -12, 520, 204]}, {"k": "own", "marks": [["ring", 8, 8, 218, 120]], "crop": [-20, -12, 520, 204]}, {"k": "own", "marks": [["t", 117, 8, "long", "r", 22], ["t", 117, 124, "long", "r", 22], ["t", 12, 62, "short", "r", 22], ["t", 226, 62, "short", "r", 22]], "crop": [-20, -12, 520, 204]}, [{"k": "own", "marks": [["t", 117, 8, "long", "r", 22], ["t", 117, 124, "long", "r", 22], ["t", 12, 62, "short", "r", 22], ["t", 226, 62, "short", "r", 22]], "crop": [-20, -12, 520, 204], "h": 200}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: the property that all rhombuses have.",
+  "steps": [
+   "4 equal sides: every rhombus has them. Yes.",
+   "2 long sides and 2 short sides: a rhombus never has them. No.",
+   "4 right angles: a slanted rhombus has none. No.",
+   "So circle 4 equal sides. The other 2: no."
+  ],
+  "why": "Every rhombus has 4 equal sides, but not all have right angles.",
+  "say": [
+   "All 4 sides are equal.",
+   "I circle 4 equal sides."
+  ],
+  "answer": "All rhombuses have 4 equal sides.",
+  "ask": "Circle the property that all rhombuses have. // {*4 equal sides|2 long sides and 2 short sides|4 right angles}",
+  "pic": {"fp": "1x70cn3", "first": true, "make": [["Take 4 strips of the same length. Join the ends to make a rhombus.", {"k": "shape", "shapes": [{"p": [[2.2, 0], [4.4, 1.2], [2.2, 2.4], [0, 1.2]], "c": "b", "ticks": [1, 1, 1, 1]}]}], ["Push the corners. You can make other rhombuses. Do the strips change length?", {"k": "shape", "shapes": [{"p": [[2.2, 0], [4.4, 1.2], [2.2, 2.4], [0, 1.2]], "c": "b", "ticks": [1, 1, 1, 1]}, {"p": [[1.77, 0], [3.54, 1.77], [1.77, 3.54], [0, 1.77]], "c": "g", "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3]}]}], ["Fold a paper corner. This is a right angle. Try it in the corners of the slanted rhombus. Does it fit?", {"k": "shape", "shapes": [{"p": [[2.2, 0], [4.4, 1.2], [2.2, 2.4], [0, 1.2]], "c": "b", "ticks": [1, 1, 1, 1]}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y", "right": [0], "t": "paper corner"}]}]], "see": [["Look at the rhombus. The red marks show equal sides. How many sides have the mark?", {"k": "own", "marks": [], "crop": [-10, -2, 200, 160]}], ["Trace the 4 sides. Can you find long sides and short sides?", {"k": "own", "marks": [["path", "M90 20 L160 78 L90 136 L20 78 Z", "b"]], "crop": [-10, -2, 200, 160]}], ["Look at the 4 corners. Is each corner a right angle?", {"k": "own", "marks": [["ring", 74, 8, 32, 30], ["ring", 74, 118, 32, 30], ["ring", 8, 63, 32, 30], ["ring", 140, 63, 32, 30]], "crop": [-10, -2, 200, 160]}], ["So circle the property that every rhombus has.", {"k": "own", "marks": [], "crop": [-10, -2, 200, 160]}]], "write": [{"k": "own", "marks": [], "crop": [-10, -2, 200, 160]}, {"k": "own", "marks": [["path", "M90 20 L160 78 L90 136 L20 78 Z", "b"]], "crop": [-10, -2, 200, 160]}, {"k": "own", "marks": [["ring", 74, 8, 32, 30], ["ring", 74, 118, 32, 30], ["ring", 8, 63, 32, 30], ["ring", 140, 63, 32, 30]], "crop": [-10, -2, 200, 160]}, {"k": "own", "marks": [["path", "M90 20 L160 78 L90 136 L20 78 Z", "b"]], "crop": [-10, -2, 200, 160]}]}
  }
 }

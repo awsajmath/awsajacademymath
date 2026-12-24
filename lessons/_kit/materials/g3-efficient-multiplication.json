@@ -4,40 +4,18 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
-  "counters",
   "base10_rods",
   "base10_units",
+  "cubes",
   "hundred_chart",
   "mult_chart",
   "ruler",
+  "counters",
   "base10_flats",
   "coins_notes",
   "clock"
  ],
  "materials": [
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make 3 rows of 20 counters: 60.",
-   "sources": [
-    "Check 7",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "We Do (slide 14)",
-    "... 14 more"
-   ]
-  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -52,6 +30,8 @@
    "sources": [
     "Check 5",
     "We Do (slide 13)",
+    "You Do (slide 17)",
+    "3 · ★★",
     "Exit 2",
     "You Do (slide 24)"
    ]
@@ -70,8 +50,25 @@
    "sources": [
     "Check 5",
     "We Do (slide 13)",
+    "You Do (slide 17)",
+    "3 · ★★",
     "Exit 2",
     "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a stick of 7 cubes.",
+   "sources": [
+    "You Do (slide 22)"
    ]
   },
   {
@@ -120,6 +117,22 @@
    ]
   },
   {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 8 counters.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
    "amount": "6 flats per student (66 for the class with the teacher set)",
@@ -144,7 +157,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Add two 25 dirham coins: 50 dirhams.",
+   "example": "Add two 25 dh coins: 50 dh.",
    "sources": [
     "Warm-up 3"
    ]

@@ -1,0 +1,493 @@
+{
+ "id": "G3_Two_step_word_problems_with_the_four_operations",
+ "module": "g3_two_step_word_problems_four_operations",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Maryam has QR 80. She buys 2 caps at QR 25 each. Find the money left.\",\n             svg=bar([(25, \"25\"), (25, \"25\"), (30, \"n\", G)], whole=\"QR 80\", w=340, h=62, below=[(0, 1, \"QR 50\")]),\n             work=STEP(f'2 × 25 = {BOX}', f'n = 80 − {BOX} = QR {BOX}'), a=\"2 × 25 = 50. n = 80 − 50 = QR 30.\",\n             notes=\"SAY: 'n is the money left.' Step 1: 2 caps: 2 × 25 = 50. Step 2: 80 − 50 = n, so n = 30. CHECK: 'QR 30 and QR 50 make QR 80.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [25, 25, &quot;?&quot;], &quot;answer&quot;: 30, &quot;unit&quot;: &quot;QR&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;currency&quot;: &quot;QR&quot;, &quot;bills&quot;: [10, 10, 10, 10, 10, 10, 10, 10]}]\"></div><h4>Introduce</h4><p>Maryam has QR 80. She buys 2 caps at QR 25 each.</p><h4>Teaching point</h4><p>n stands for the money left: the whole (QR 80) take away the caps (2 × 25).</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle QR 80, 2 and QR 25.</li><li>Draw an Equal groups bar.</li><li>Step 1: 2 × 25 = 50.</li><li>Draw a Take away bar.</li><li>Step 2: 80 − 50 = 30.</li><li>Why? Point to the 50 spent.</li></ol><h4>Teacher words</h4><p>“n stands for the money left.”</p><h4>Students say</h4><p>“n is the money left. Whole take away the caps. 2 × 25 = 50. n = 80 − 50 = 30. Maryam has QR 30 left.”</p><h4>ELL access</h4><p>Students say: “*n* is the money left. / Whole take away the caps. | 2 × 25 = [50]. / n = 80 − [50] = [30]. / Maryam has [QR 30] left.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 2 caps cost QR 50 is written. Student finds 80 − 50.</p><h4>Watch for</h4><p>Writing 80 − 25 = 55 (one cap). Response: “How many caps?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [25, 25, &quot;?&quot;], &quot;answer&quot;: 30, &quot;unit&quot;: &quot;QR&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out QR 80: 16 QR 5 bills.</li><li>Pay QR 25 for the first cap: 5 bills.</li><li>Pay QR 25 for the second cap: 5 bills.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;bills&quot;: [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], &quot;k&quot;: &quot;coins&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the bar: QR 80 in all.</li><li>Point to the 2 parts of 25: QR 50.</li><li>Point to n: the money left.</li><li>Take QR 50 away from QR 80.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [25, 25, &quot;?&quot;], &quot;answer&quot;: 30, &quot;unit&quot;: &quot;QR&quot;}]\"></div><h5>Teacher words</h5><p>“n is the money left.”</p><h5>More ideas</h5><p>Use real play notes.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [25, 25, &quot;?&quot;], &quot;answer&quot;: 30, &quot;unit&quot;: &quot;QR&quot;}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;Maryam has QR 80. She buys 2 caps at QR 25 each. Find the money left.&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [25, 25, &quot;?&quot;], &quot;answer&quot;: 30, &quot;unit&quot;: &quot;QR&quot;}}, {&quot;k&quot;: &quot;coins&quot;, &quot;currency&quot;: &quot;QR&quot;, &quot;bills&quot;: [10, 10, 10, 10, 10, 10, 10, 10]}]\"></div>",
+   "steps": {
+    "goal": "We find: 2 × QR 25, then what is left of QR 80.",
+    "steps": [
+     "Draw a bar model. The whole is QR 80, Maryam's money.",
+     "Find the money spent: 2 × QR 25 = QR 50.",
+     "Count up from QR 50 to QR 80 in jumps of QR 10. Count the jumps.",
+     "So 3 jumps of QR 10 make QR 30. n = 80 − 50 = 30."
+    ],
+    "why": "First we find the money spent. Then we count up to the money at the start.",
+    "say": [
+     "2 caps cost QR 50.",
+     "Count up to QR 80.",
+     "QR 30 is left."
+    ],
+    "answer": "2 × 25 = 50. n = QR 30.",
+    "keep": [
+     0,
+     {
+      "k": "open",
+      "stops": [
+       "0",
+       "QR 25",
+       "?"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "QR 25"
+       ],
+       [
+        1,
+        2,
+        "QR 25"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "QR 50",
+       "QR 60",
+       "QR 70",
+       "QR 80"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "QR 10"
+       ],
+       [
+        1,
+        2,
+        "QR 10"
+       ],
+       [
+        2,
+        3,
+        "QR 10"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "QR 50",
+       "QR 60",
+       "QR 70",
+       "QR 80"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "QR 10"
+       ],
+       [
+        1,
+        2,
+        "QR 10"
+       ],
+       [
+        2,
+        3,
+        "QR 10"
+       ],
+       [
+        0,
+        3,
+        "QR 30",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "seePics": [
+     -1,
+     {
+      "k": "open",
+      "stops": [
+       "0",
+       "QR 25",
+       "?"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "QR 25"
+       ],
+       [
+        1,
+        2,
+        "QR 25"
+       ]
+      ]
+     },
+     -1
+    ],
+    "makePics": [
+     -1,
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n5"
+        ],
+        {}
+       ],
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n5"
+        ],
+        {}
+       ]
+      ]
+     },
+     -1,
+     {
+      "k": "open",
+      "stops": [
+       "QR 50",
+       "QR 80"
+      ],
+      "jumps": []
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n10"
+        ],
+        {}
+       ],
+       [
+        "t",
+        "QR 50 → QR 80",
+        "b",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n10"
+        ],
+        {}
+       ],
+       [
+        "t",
+        "?",
+        "r",
+        40
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "First let's find the cost of 2 caps.",
+    "ask": "What is 80 − 50?",
+    "right": "n = 80 − 50 = QR 30",
+    "mistake": "Writes QR 55: takes away only 1 cap."
+   },
+   "materials": "16 notes (QR 5)"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"6 trays have 5 eggs each. 8 eggs break. Huda says, “38 eggs are left.” Circle: does it make sense?\",\n             svg=bar([(5, \"5\")] * 6, whole=\"?\", w=230, h=60),\n             work=choices([\"makes sense\", \"does not make sense\"]) + f'<p class=\"frame\">6 × 5 = {BOX}. 38 is more than that.</p>',\n             a=\"Does not make sense: 6 × 5 = 30 eggs in all, so fewer than 30 are left (22).\",\n             notes=\"ASK: 'How many eggs at the start?' (30.) 'Can 38 be left after 8 break?' (No.) SAY: 'Left must be less than the start.' The answer is 30 − 8 = 22.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 30}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 30, &quot;parts&quot;: [&quot;?&quot;, 8], &quot;answer&quot;: 22}]\"></div><h4>Introduce</h4><p>Huda says 38 eggs are left. Does it make sense?</p><h4>Teaching point</h4><p>There were only 6 × 5 = 30 eggs; left must be less than 30, so 38 cannot be right.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle 6, 5 and 8.</li><li>Draw an Equal groups bar.</li><li>Step 1: 6 × 5 = 30.</li><li>Draw a Take away bar.</li><li>Step 2: 30 − 8 = 22.</li><li>38 is more than 30: no sense.</li><li>Why? Point to the 30 in all.</li></ol><h4>Students say</h4><p>“Left must be less than the start. 6 × 5 = 30. 38 does not make sense. 30 − 8 = 22.”</p><h4>ELL access</h4><p>Students say: “Left must be *less* / than the start. | 6 × 5 = [30]. / 38 [does not make sense]. / [30] − 8 = [22].” Thumbs up or down, then the frame.</p><h4>Tier 2-3 access</h4><p>Choice of 2: say 6 × 5 = 30. Ask, is the number left more or less than 30?</p><h4>Watch for</h4><p>Accepting 38. Response: “Can we have more after some break?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 30}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 30, &quot;parts&quot;: [&quot;?&quot;, 8], &quot;answer&quot;: 22}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 5 counters in each of 6 cups for the eggs.</li><li>Count all.</li><li>Take 8 away.</li><li>Compare what is left with 38.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;answer&quot;: 30, &quot;each&quot;: 5, &quot;groups&quot;: 6, &quot;item&quot;: &quot;eggs&quot;, &quot;k&quot;: &quot;equalgroups&quot;, &quot;total&quot;: &quot;?&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 6 groups of 5.</li><li>Cross out 8.</li><li>Count what is left.</li><li>Compare it with 38.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 30}]\"></div><h5>Teacher words</h5><p>“Left must be less than the start.”</p><h5>More ideas</h5><p>Ask: “Can we have more after some break?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 30}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;6 trays have 5 eggs each. 8 eggs break. Huda says, \\u201c38 eggs are left.\\u201d Circle: does it make sense?&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 30}}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We decide: does Huda's answer of 38 eggs left make sense?",
+    "steps": [
+     "Find all the eggs first: 6 trays of 5.",
+     "6 × 5 = 30 eggs in all.",
+     "38 is more than 30. Left must be less than the start.",
+     "Check: 30 − 8 = 22 are left.",
+     "So it does not make sense. 22 eggs are left, not 38."
+    ],
+    "why": "There were only 30 eggs, so fewer than 30 are left.",
+    "say": [
+     "30 − 8 = 22.",
+     "38 does not make sense."
+    ],
+    "answer": "Does not make sense. 22 eggs are left.",
+    "ask": "6 trays have 5 eggs each. 8 eggs break. Huda says, “38 eggs are left.” // Does it make sense? {makes sense|*does not make sense} // 6 × 5 = [30]. 38 is more than that.",
+    "pic": {
+     "fp": "pvc1su",
+     "first": true,
+     "make": [
+      [
+       "Make 6 groups of 5 counters. These are the eggs.",
+       {
+        "k": "grp",
+        "n": 6,
+        "each": 5
+       }
+      ],
+      [
+       "Put the counters in rows of 10. Count all the eggs.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            30,
+            "o"
+           ]
+          ],
+          {
+           "per": 10
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take away 8. These eggs break. Are there more eggs now, or fewer?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            30,
+            "o"
+           ]
+          ],
+          {
+           "per": 10,
+           "x": 8
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bar. There are 6 trays. Each tray has 5 eggs.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Find all the eggs at the start: 6 × 5 = ?",
+       "="
+      ],
+      [
+       "8 eggs break. Take them away. The ? is the eggs left.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "30 eggs",
+          "parts": [
+           [
+            22,
+            "?",
+            "w"
+           ],
+           [
+            8,
+            "8 break",
+            "r"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Huda says 38 are left. Compare 38 with the 30 eggs at the start.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "start",
+          "parts": [
+           [
+            30,
+            "30 eggs",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "Huda",
+          "parts": [
+           [
+            38,
+            "38 eggs left",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So can 38 eggs be left? Circle one.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "start",
+           "parts": [
+            [
+             30,
+             "30 eggs",
+             "o"
+            ]
+           ]
+          },
+          {
+           "lab": "Huda",
+           "parts": [
+            [
+             38,
+             "38 eggs left",
+             "p"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "makes sense",
+          "does not make sense"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         112,
+         8,
+         26,
+         27,
+         "w"
+        ],
+        [
+         "t",
+         125,
+         22,
+         "30",
+         "b",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "start",
+         "parts": [
+          [
+           30,
+           "30 eggs",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "Huda",
+         "parts": [
+          [
+           38,
+           "38 eggs left",
+           "p"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "30 eggs",
+         "parts": [
+          [
+           22,
+           "22",
+           "b"
+          ],
+          [
+           8,
+           "8 break",
+           "r"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "30 eggs",
+         "parts": [
+          [
+           22,
+           "22 eggs left",
+           "b"
+          ],
+          [
+           8,
+           "8 break",
+           "r"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Huda says 38 eggs are left.",
+    "ask": "How many eggs are there in all?",
+    "right": "Does not make sense: 6 × 5 = 30, so fewer than 30 are left (22).",
+    "mistake": "Says it makes sense: adds 30 + 8."
+   },
+   "materials": "30 counters, 6 cups"
+  }
+ ]
+}

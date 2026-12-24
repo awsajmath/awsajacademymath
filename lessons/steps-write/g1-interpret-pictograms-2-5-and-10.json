@@ -120,7 +120,8 @@
    "20 children chose cheese."
   ],
   "answer": "20 children chose cheese.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 190, 127, 56], ["ring", 180, 6, 228, 48]]}, {"k": "own", "marks": [["ring", 135, 190, 272, 56], ["t", 167, 220, "1", "k", 24], ["t", 215.8, 220, "2", "k", 24], ["t", 264.6, 220, "3", "k", 24], ["t", 313.4, 220, "4", "k", 24]]}, {"k": "own", "marks": [["ring", 135, 190, 272, 56], ["t", 167, 222, "5", "k", 24], ["t", 215.8, 222, "10", "k", 24], ["t", 264.6, 222, "15", "k", 24], ["t", 313.4, 222, "?", "k", 24]]}, {"k": "own", "crop": [0, 0, 470, 329], "marks": [["ring", 135, 190, 272, 56], ["t", 167, 222, "5", "b", 24], ["t", 215.8, 222, "10", "b", 24], ["t", 264.6, 222, "15", "b", 24], ["t", 313.4, 222, "20", "b", 24], ["t", 436, 218, "20", "b", 34]]}]
  },
  "ido-0": {
   "goal": "We find: how many goals Saad scored.",
@@ -152,7 +153,9 @@
    "I count in 5s.",
    "25 children chose tuna."
   ],
-  "answer": "25 children chose tuna."
+  "answer": "25 children chose tuna.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 4.0, 130.0, 404.0, 56.0], ["ring", 115.0, 6.0, 296.0, 48]]}, {"k": "own", "h": 290, "marks": [["ring", 4.0, 130.0, 404.0, 56.0], ["ring", 145.0, 137.0, 44.0, 40.0], ["ring", 193.8, 137.0, 44.0, 40.0], ["ring", 242.6, 137.0, 44.0, 40.0], ["ring", 291.4, 137.0, 44.0, 40.0], ["ring", 340.2, 137.0, 44.0, 40.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 4.0, 130.0, 404.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 167.0, 157.0, "5", "k", 27], ["t", 215.8, 157.0, "10", "k", 27], ["t", 264.6, 157.0, "15", "k", 27], ["t", 313.4, 157.0, "20", "k", 27], ["t", 362.2, 157.0, "?", "k", 27]], "crop": [-1.0, 125.0, 414.0, 66.0]}], [{"k": "own", "h": 230, "marks": [["ring", 4.0, 130.0, 404.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 167.0, 157.0, "5", "k", 27], ["t", 215.8, 157.0, "10", "k", 27], ["t", 264.6, 157.0, "15", "k", 27], ["t", 313.4, 157.0, "20", "k", 27], ["t", 362.2, 157.0, "25", "k", 27]], "crop": [-1.0, 125.0, 414.0, 66.0]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 4.0, 130.0, 404.0, 56.0], ["ring", 115.0, 6.0, 296.0, 48]]}, {"k": "own", "h": 290, "marks": [["ring", 4.0, 130.0, 404.0, 56.0], ["ring", 145.0, 137.0, 44.0, 40.0], ["ring", 193.8, 137.0, 44.0, 40.0], ["ring", 242.6, 137.0, 44.0, 40.0], ["ring", 291.4, 137.0, 44.0, 40.0], ["ring", 340.2, 137.0, 44.0, 40.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 4.0, 130.0, 404.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 167.0, 157.0, "5", "k", 27], ["t", 215.8, 157.0, "10", "k", 27], ["t", 264.6, 157.0, "15", "k", 27], ["t", 313.4, 157.0, "20", "k", 27], ["t", 362.2, 157.0, "?", "k", 27]], "crop": [-1.0, 125.0, 414.0, 66.0]}], [{"k": "own", "h": 230, "marks": [["ring", 4.0, 130.0, 404.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 167.0, 157.0, "5", "k", 27], ["t", 215.8, 157.0, "10", "k", 27], ["t", 264.6, 157.0, "15", "k", 27], ["t", 313.4, 157.0, "20", "k", 27], ["t", 362.2, 157.0, "?", "k", 27]], "crop": [-1.0, 125.0, 414.0, 66.0]}]]
  },
  "youdo-0": {
   "goal": "We find: how many children chose football.",
@@ -202,7 +205,9 @@
    "Half a circle is 5.",
    "15 children chose golf."
   ],
-  "answer": "15 children chose golf."
+  "answer": "15 children chose golf.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 117.0, 6.0, 309.0, 48]]}, [{"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 209.8, 257.0, 24.0, 42.0]]}, {"k": "eq", "rows": ["half of 10 = 5"]}], {"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 161.0, 257.0, 42.0, 42.0], ["ring", 209.8, 257.0, 24.0, 42.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 4.0, 250.0, 419.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 182.0, 278.0, "10", "k", 27], ["t", 221.8, 278.0, "+5", "k", 27]], "crop": [-1.0, 245.0, 429.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = ?"]}], [{"k": "own", "h": 230, "marks": [["ring", 4.0, 250.0, 419.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 182.0, 278.0, "10", "k", 27], ["t", 221.8, 278.0, "+5", "k", 27]], "crop": [-1.0, 245.0, 429.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = 15"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 117.0, 6.0, 309.0, 48]]}, [{"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 209.8, 257.0, 24.0, 42.0]]}, {"k": "eq", "rows": ["half of 10 = 5"]}], {"k": "own", "h": 290, "marks": [["ring", 4.0, 250.0, 419.0, 56.0], ["ring", 161.0, 257.0, 42.0, 42.0], ["ring", 209.8, 257.0, 24.0, 42.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 4.0, 250.0, 419.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 182.0, 278.0, "10", "k", 27], ["t", 221.8, 278.0, "+5", "k", 27]], "crop": [-1.0, 245.0, 429.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = ?"]}], [{"k": "own", "h": 230, "marks": [["ring", 4.0, 250.0, 419.0, 56.0]]}, {"k": "own", "h": 110, "marks": [["t", 182.0, 278.0, "10", "k", 27], ["t", 221.8, 278.0, "+5", "k", 27]], "crop": [-1.0, 245.0, 429.0, 66.0]}, {"k": "eq", "rows": ["10 + 5 = ?"]}]]
  },
  "exit-1": {
   "goal": "We find: how many more chose tuna than cheese.",
@@ -329,5 +334,104 @@
    "There are 90 children."
   ],
   "answer": "30 + 20 + 15 + 25 = 90 children."
+ },
+ "wedo-1": {
+  "goal": "We find: the most popular filling.",
+  "steps": [
+   "1 triangle is 5 children in every row.",
+   "Look at the end of each row.",
+   "The longest row shows the most children.",
+   "So tuna is the most popular. It has the longest row."
+  ],
+  "why": "The key is the same for every row, and the longest row is the most.",
+  "say": [
+   "Same key for every row.",
+   "The longest row is the most.",
+   "Tuna is the most popular."
+  ],
+  "answer": "Tuna is the most popular filling.",
+  "pic": {
+   "fp": "sc9hng",
+   "make": [
+    ["Take 1 counter for each tuna triangle. Make a row.", {"k": "gk", "p": [["col", ["cu", [[5, "g"]], {"lab": "tuna", "per": 11}]]]}],
+    ["Make a row for cheese. Make a row for egg.", {"k": "gk", "p": [["col", ["cu", [[5, "g"]], {"lab": "tuna", "per": 11}], ["cu", [[4, "y"]], {"lab": "cheese", "per": 11}], ["cu", [[2, "r"]], {"lab": "egg", "per": 11}]]]}],
+    ["Each counter is 5 children. Find the longest row.", {"k": "gk", "p": [["col", ["cu", [[5, "g"]], {"lab": "tuna", "per": 11}], ["cu", [[4, "y"]], {"lab": "cheese", "per": 11}], ["cu", [[2, "r"]], {"lab": "egg", "per": 11}]], ["eq", "1 counter = 5 children", 28]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 triangle is 5 children.", {"k": "own", "marks": [["ring", 110, 4, 298, 52]]}],
+    ["All the rows use the same key.", {"k": "own", "marks": [["path", "M6 132H408V304H6Z", "r"]]}],
+    ["Slide your finger to the end of each row.", {"k": "own", "marks": [["arrow", 142, 182, 384, 182, "r"], ["arrow", 142, 242, 335, 242, "r"], ["arrow", 142, 301, 238, 301, "r"]]}],
+    ["The longest row shows the most children.", [{"k": "own", "h": 290}, {"k": "cards", "items": ["tuna", "cheese", "egg"]}]],
+    ["So find the longest row. Circle the filling.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the sports chosen by more than 20 children.",
+  "steps": [
+   "Football: 10 + 10 + 10 = 30. Yes.",
+   "Tennis: 10 + 10 = 20. It is not more than 20. No.",
+   "Golf: 10 + 5 = 15. No.",
+   "Rugby: 10 + 10 + 5 = 25. Yes.",
+   "So circle football and rugby."
+  ],
+  "why": "1 circle is 10 children, and half a circle is 5.",
+  "say": [
+   "1 circle is 10 children.",
+   "20 is not more than 20.",
+   "Football 30, rugby 25."
+  ],
+  "answer": "Football and rugby were chosen by more than 20 children.",
+  "pic": {
+   "fp": "p5l21v",
+   "make": [
+    ["1 circle is 10 children. Take 2 ten rods. This is 20.", {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20"}]]}],
+    ["Football: 1 rod for each circle. Is it more than 20?", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 3, 0, {"lab": "football"}], {"gap": 80}]]}],
+    ["Tennis: 2 rods. Is it more than 20, or the same?", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "tennis"}], {"gap": 80}]]}],
+    ["Half a circle is 5 cubes. Make golf and rugby.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 1, 5, {"lab": "golf"}], ["b10", 0, 2, 5, {"lab": "rugby"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 10 children.", {"k": "own", "marks": [["ring", 112, 4, 312, 52]]}],
+    ["Two circles: 10 + 10 = ?", {"k": "own", "marks": [["path", "M157 134H254V183H157Z", "r"], ["t", 205, 402, "?", "b", 26]], "crop": [0, 0, 429, 420]}],
+    ["10 + 10 = 20. Draw a line after 2 circles.", {"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24]], "crop": [0, 0, 429, 420]}],
+    ["Football: 3 circles. Does it go past the line?", {"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24], ["path", "M6 132H422V185H6Z", "r"]], "crop": [0, 0, 429, 420]}],
+    ["Tennis stops at the line. Is that more than 20?", {"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24], ["path", "M6 192H422V245H6Z", "r"]], "crop": [0, 0, 429, 420]}],
+    ["Look at golf. Look at rugby. Do they go past?", {"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24], ["path", "M6 252H422V365H6Z", "r"]], "crop": [0, 0, 429, 420]}],
+    ["So circle all the sports that go past the line.", [{"k": "own", "marks": [["line", 255.3, 128, 255.3, 386, "r"], ["t", 255.3, 402, "20", "r", 24]], "crop": [0, 0, 429, 420], "h": 300}, {"k": "cards", "items": ["football", "tennis", "golf", "rugby"], "w": 4}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: are there 4 tigers?",
+  "steps": [
+   "The key says 1 symbol is 2 big cats.",
+   "There are 4 tiger symbols.",
+   "Count 2 for each symbol: 2, 4, 6, and 2 more.",
+   "So 4 symbols = 8 tigers. No, Esraa is not right."
+  ],
+  "why": "The key tells us how many each symbol is.",
+  "say": [
+   "Read the key first.",
+   "1 symbol is 2 big cats.",
+   "2, 4, 6, 8 tigers."
+  ],
+  "answer": "No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers.",
+  "pic": {
+   "fp": "r5zzxd",
+   "make": [
+    ["Put 2 counters on the first tiger star.", {"k": "own", "marks": [["dot", 158, 281, "b"], ["dot", 176, 281, "b"]], "crop": [0, 240, 414, 84]}],
+    ["Put 2 counters on the next star. 2 + 2 = ?", {"k": "own", "marks": [["dot", 158, 281, "b"], ["dot", 176, 281, "b"], ["dot", 206.8, 281, "b"], ["dot", 224.8, 281, "b"]], "crop": [0, 240, 414, 84]}],
+    ["2 + 2 = 4 tigers. Are all the stars full?", [{"k": "own", "marks": [["dot", 158, 281, "b"], ["dot", 176, 281, "b"], ["dot", 206.8, 281, "b"], ["dot", 224.8, 281, "b"]], "crop": [0, 240, 414, 84]}, {"k": "gk", "p": [["eq", "tigers so far: 4", 28]]}]],
+    ["Fill the other stars. Count all the counters in 2s.", [{"k": "own", "marks": [["dot", 158, 281, "b"], ["dot", 176, 281, "b"], ["dot", 206.8, 281, "b"], ["dot", 224.8, 281, "b"]], "crop": [0, 240, 414, 84]}, {"k": "gk", "p": [["eq", "all the tigers: [?]", 28]]}]]
+   ],
+   "see": [
+    ["Look at the key. How many big cats is 1 star?", {"k": "own", "marks": [["ring", 110, 4, 298, 52]]}],
+    ["1 star is 2 big cats. Find the tiger row.", {"k": "own", "marks": [["path", "M6 252H408V305H6Z", "r"]]}],
+    ["Count in 2s. 1 star is 2. What is next?", {"k": "own", "marks": [["path", "M6 252H408V305H6Z", "r"], ["t", 167, 332, "2", "r", 24], ["t", 215.8, 332, "?", "b", 24]], "crop": [0, 190, 414, 160]}],
+    ["2 stars are 4 tigers. There are more stars.", {"k": "own", "marks": [["path", "M6 252H408V305H6Z", "r"], ["t", 167, 332, "2", "r", 24], ["t", 215.8, 332, "4", "r", 24], ["t", 264.6, 332, "?", "b", 24], ["t", 313.4, 332, "?", "b", 24]], "crop": [0, 190, 414, 160]}],
+    ["So count on in 2s. Is it 4 tigers? Circle Yes or No.", [{"k": "own", "marks": [["path", "M6 252H408V305H6Z", "r"], ["t", 167, 332, "2", "r", 24], ["t", 215.8, 332, "4", "r", 24], ["t", 264.6, 332, "?", "b", 24], ["t", 313.4, 332, "?", "b", 24]], "crop": [0, 190, 414, 160]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["6", "8"]
  }
 }

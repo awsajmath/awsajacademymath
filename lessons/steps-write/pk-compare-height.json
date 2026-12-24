@@ -2,17 +2,416 @@
  "warm-1": {
   "goal": "We find: the shape with 4 sides.",
   "steps": [
-   "Look at each shape.",
-   "Count the sides of each shape.",
-   "Find the shape with 4 straight sides.",
-   "So the square in the middle has 4 sides. Circle it."
+   "Look at the 3 shapes.",
+   "Count the sides. Which one has 4?",
+   "So the square has 4 sides. Circle it."
   ],
-  "why": "The middle shape has 4 straight sides, so it is the square.",
+  "why": "A square has 4 straight sides.",
   "say": [
-   "A square has 4 sides.",
    "1, 2, 3, 4 sides.",
-   "The square."
+   "It is a square."
   ],
-  "answer": "The shape with 4 sides is the square in the middle."
+  "answer": "The square has 4 sides.",
+  "pic": {
+   "fp": "ke4wos",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 6, 304, 106]},
+    {"k": "own", "crop": [-6, 6, 304, 106], "marks": [["t", 146, 29, "1", "k", 22], ["t", 174, 58, "2", "k", 22], ["t", 146, 88, "3", "k", 22], ["t", 115, 58, "?", "k", 18], ["t", 228, 56, "1", "k", 22], ["t", 268, 56, "2", "k", 22], ["t", 248, 90, "3", "k", 22]]},
+    {"k": "own", "crop": [-6, 6, 304, 106], "marks": [["t", 146, 29, "1", "k", 22], ["t", 174, 58, "2", "k", 22], ["t", 146, 88, "3", "k", 22], ["t", 115, 58, "4", "b", 30], ["path", "M113 11.4h66a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "Point and say: 5, 6, 7.",
+   "Go on 1 more. What is next?",
+   "So the next number is 8."
+  ],
+  "why": "When we count, the next number is 1 more.",
+  "say": [
+   "5, 6, 7, 8.",
+   "8 is next."
+  ],
+  "answer": "The next number is 8.",
+  "pic": {
+   "fp": "12gz9qr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -34, 352, 122]},
+    {"k": "own", "crop": [-6, -34, 352, 122], "marks": [["path", "M212 0Q257.0 -42 302 2M300.3 -4.8L302 2L295.2 0.4", "o"]]},
+    {"k": "own", "crop": [-6, -34, 352, 122], "marks": [["fill", 274, 14, 56, 54, "w"], ["t", 302, 42, "8", "b", 74]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the feather and the brick.",
+   "Look at the 2 sides. Which is down?",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier one goes down.",
+  "say": [
+   "The brick side is down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier than the feather.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 14, 372, 196]},
+    {"k": "own", "crop": [-4, 14, 372, 196], "marks": [["oval", 0, 106, 150, 28], ["oval", 212, 148, 152, 28]]},
+    {"k": "own", "crop": [-4, 14, 372, 196], "marks": [["path", "M245 109h88a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: how many there are in all.",
+  "steps": [
+   "Count the apples. How many?",
+   "There are 3. Now count the pears too.",
+   "So there are 5 in all. Circle 5."
+  ],
+  "why": "We count the apples and then go on with the pears.",
+  "say": [
+   "1, 2, 3 apples.",
+   "4, 5 with the pears."
+  ],
+  "answer": "There are 5 in all: 3 apples and 2 pears.",
+  "pic": {
+   "fp": "cgjxhu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 248, 144], "marks": [["t", 23, 52, "1", "k", 28], ["t", 63, 52, "2", "k", 28], ["t", 103, 52, "?", "k", 22]]},
+    {"k": "own", "crop": [-4, -2, 248, 144], "marks": [["t", 23, 52, "1", "k", 28], ["t", 63, 52, "2", "k", 28], ["t", 103, 52, "3", "k", 28], ["t", 177, 52, "4", "k", 28], ["t", 217, 52, "?", "k", 22]]},
+    {"k": "own", "crop": [-4, -2, 248, 144], "marks": [["t", 23, 52, "1", "k", 28], ["t", 63, 52, "2", "k", 28], ["t", 103, 52, "3", "k", 28], ["t", 177, 52, "4", "k", 28], ["t", 217, 52, "5", "b", 36], ["path", "M101 63h38a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-38a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the tall tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Start on the ground. Which goes higher?",
+   "So the blue tower is tall. Circle it."
+  ],
+  "why": "Tall means it goes up high.",
+  "say": [
+   "Look at the tops.",
+   "The blue tower is tall."
+  ],
+  "answer": "The blue tower is tall.",
+  "pic": {
+   "fp": "1rrqai4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-16, 18, 200, 154]},
+    {"k": "own", "crop": [-16, 18, 200, 154], "marks": [["arrow", 66, 160, 66, 115], ["arrow", 100, 160, 100, 35]]},
+    {"k": "own", "crop": [-16, 18, 200, 154], "marks": [["path", "M120 27h28a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the short flower.",
+  "steps": [
+   "Look at the 2 flowers.",
+   "Look at the tops. Which is lower?",
+   "So the pink flower is short. Circle it."
+  ],
+  "why": "Short means it does not go up high.",
+  "say": [
+   "Look at the tops.",
+   "The pink flower is short."
+  ],
+  "answer": "The pink flower is short.",
+  "pic": {
+   "fp": "6hy580",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 22, 226, 154]},
+    {"k": "own", "crop": [-6, 22, 226, 154], "marks": [["arrow", 80, 164, 80, 33], ["arrow", 200, 164, 200, 103]]},
+    {"k": "own", "crop": [-6, 22, 226, 154], "marks": [["path", "M164 95h18a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-18a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the taller animal.",
+  "steps": [
+   "Look at the giraffe and the cat.",
+   "Start on the ground. Which goes higher?",
+   "So the giraffe is taller than the cat."
+  ],
+  "why": "Taller means it goes up higher.",
+  "say": [
+   "The giraffe goes up higher.",
+   "The cat is shorter."
+  ],
+  "answer": "The giraffe is taller than the cat.",
+  "pic": {
+   "fp": "1k9jk5b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 8, 366, 320]},
+    {"k": "own", "crop": [-6, 8, 366, 320], "marks": [["arrow", 252, 314, 252, 28], ["arrow", 342, 314, 342, 236]]},
+    {"k": "own", "crop": [-6, 8, 366, 320], "marks": [["path", "M30 18h202a14 14 0 0 1 14 14v276a14 14 0 0 1 -14 14h-202a14 14 0 0 1 -14 -14v-276a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the tallest tower.",
+  "steps": [
+   "Look at the 3 towers.",
+   "Look at the tops. Which is the highest?",
+   "So the green tower is the tallest."
+  ],
+  "why": "The tallest one goes up the highest of all.",
+  "say": [
+   "Look at all 3 tops.",
+   "Green is the tallest."
+  ],
+  "answer": "The green tower is the tallest.",
+  "pic": {
+   "fp": "j0euoo",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 16, 292, 316]},
+    {"k": "own", "crop": [-6, 16, 292, 316], "marks": [["arrow", 66, 320, 66, 195], ["arrow", 168, 320, 168, 35], ["arrow", 270, 320, 270, 115]]},
+    {"k": "own", "crop": [-6, 16, 292, 316], "marks": [["path", "M120 27h28a14 14 0 0 1 14 14v272a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-272a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: who is taller.",
+  "steps": [
+   "Look at Ms Noor and Omar.",
+   "Look at the heads. Which is higher?",
+   "So Ms Noor is taller than Omar."
+  ],
+  "why": "Taller means the head is up higher.",
+  "say": [
+   "Ms Noor is taller.",
+   "Omar is shorter."
+  ],
+  "answer": "Ms Noor is taller than Omar.",
+  "pic": {
+   "fp": "1x37hyc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, 4, 314, 326]},
+    {"k": "own", "crop": [-8, 4, 314, 326], "marks": [["arrow", 150, 324, 150, 20], ["arrow", 290, 324, 290, 168]]},
+    {"k": "own", "crop": [-8, 4, 314, 326], "marks": [["path", "M17 11h112a14 14 0 0 1 14 14v288a14 14 0 0 1 -14 14h-112a14 14 0 0 1 -14 -14v-288a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the shorter one.",
+  "steps": [
+   "Look at the tree and the building.",
+   "Look at the tops. Which is lower?",
+   "So the building is shorter than the tree."
+  ],
+  "why": "Shorter means it does not go up as high.",
+  "say": [
+   "Look at the tops.",
+   "The building is shorter."
+  ],
+  "answer": "The building is shorter than the palm tree.",
+  "pic": {
+   "fp": "w16alq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 8, 302, 314]},
+    {"k": "own", "crop": [-6, 8, 302, 314], "marks": [["arrow", 140, 314, 140, 22], ["arrow", 280, 314, 280, 144]]},
+    {"k": "own", "crop": [-6, 8, 302, 314], "marks": [["path", "M200 136h58a14 14 0 0 1 14 14v154a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-154a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the tallest and the shortest.",
+  "steps": [
+   "Look at the 3 children.",
+   "Which head is the highest?",
+   "Green is the tallest. Who is the shortest?",
+   "So pink is the shortest."
+  ],
+  "why": "We look at the tops of the heads.",
+  "say": [
+   "Green is the tallest.",
+   "Pink is the shortest."
+  ],
+  "answer": "The child in green is the tallest. The child in pink is the shortest.",
+  "pic": {
+   "fp": "1kdo0s3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 12, 402, 306]},
+    {"k": "own", "crop": [-6, 12, 402, 306], "marks": [["arrow", 122, 284, 122, 71], ["arrow", 232, 284, 232, 122], ["arrow", 384, 284, 384, 26]]},
+    {"k": "own", "crop": [-6, 12, 402, 306], "marks": [["path", "M273 17h92a14 14 0 0 1 14 14v240a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-240a14 14 0 0 1 14 -14Z", "y"], ["t", 319, 302, "tallest", "k", 28]]},
+    {"k": "own", "crop": [-6, 12, 402, 306], "marks": [["path", "M273 17h92a14 14 0 0 1 14 14v240a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-240a14 14 0 0 1 14 -14Z", "b"], ["path", "M157 114h54a14 14 0 0 1 14 14v143a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-143a14 14 0 0 1 14 -14Z", "b"], ["t", 319, 302, "tallest", "b", 28], ["t", 184, 302, "shortest", "b", 28]]}
+   ]
+  },
+  "note": "From shortest to tallest: pink, blue, green."
+ },
+ "wedo-3": {
+  "goal": "We find: how many cubes are in the tower.",
+  "steps": [
+   "Look at the bottle and the cubes.",
+   "Touch each cube. How many?",
+   "So the tower is 4 cubes tall."
+  ],
+  "why": "We start at the ground and count each cube.",
+  "say": [
+   "1, 2, 3, 4.",
+   "4 cubes tall."
+  ],
+  "answer": "The tower is 4 cubes tall. The bottle is 4 cubes tall too.",
+  "pic": {
+   "fp": "1p6o5tk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-30, 22, 200, 186]},
+    {"k": "own", "crop": [-30, 22, 200, 186], "marks": [["t", 104, 180, "1", "k", 38], ["t", 104, 140, "2", "k", 38], ["t", 104, 100, "3", "k", 38], ["t", 104, 60, "?", "k", 30]]},
+    {"k": "own", "crop": [-30, 22, 200, 186], "marks": [["t", 104, 180, "1", "k", 38], ["t", 104, 140, "2", "k", 38], ["t", 104, 100, "3", "k", 38], ["t", 104, 60, "4", "b", 46]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the taller one.",
+  "steps": [
+   "Look at the child and the tree.",
+   "Start on the ground. Which goes higher?",
+   "So the tree is taller. Circle it."
+  ],
+  "why": "Taller means it goes up higher.",
+  "say": [
+   "The tree goes up higher.",
+   "The tree is taller."
+  ],
+  "answer": "The tree is taller than the child.",
+  "pic": {
+   "fp": "1rh7590",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 16, 384, 290]},
+    {"k": "own", "crop": [-6, 16, 384, 290], "marks": [["arrow", 94, 294, 94, 132], ["arrow", 356, 294, 356, 34]]},
+    {"k": "own", "crop": [-6, 16, 384, 290], "marks": [["path", "M173 25h165a14 14 0 0 1 14 14v246a14 14 0 0 1 -14 14h-165a14 14 0 0 1 -14 -14v-246a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the tallest flower.",
+  "steps": [
+   "Look at the 3 flowers.",
+   "Look at the tops. Which is the highest?",
+   "So yellow is the tallest. Circle it."
+  ],
+  "why": "The tallest one goes up the highest of all.",
+  "say": [
+   "Look at all 3 tops.",
+   "Yellow is the tallest."
+  ],
+  "answer": "The yellow flower in the middle is the tallest.",
+  "pic": {
+   "fp": "1kcrai3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 16, 374, 300]},
+    {"k": "own", "crop": [-6, 16, 374, 300], "marks": [["arrow", 88, 304, 88, 143], ["arrow", 218, 304, 218, 33], ["arrow", 346, 304, 346, 93]]},
+    {"k": "own", "crop": [-6, 16, 374, 300], "marks": [["path", "M158 25h38a14 14 0 0 1 14 14v256a14 14 0 0 1 -14 14h-38a14 14 0 0 1 -14 -14v-256a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: who is taller.",
+  "steps": [
+   "Look at the girl and the boy.",
+   "Look at the heads. Which is higher?",
+   "So the girl is taller than the boy."
+  ],
+  "why": "Taller means the head is up higher.",
+  "say": [
+   "The girl is taller.",
+   "The boy is shorter."
+  ],
+  "answer": "The girl is taller than the boy.",
+  "pic": {
+   "fp": "uansam",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, 6, 326, 278]},
+    {"k": "own", "crop": [-8, 6, 326, 278], "marks": [["arrow", 100, 274, 100, 102], ["arrow", 300, 274, 300, 23]]},
+    {"k": "own", "crop": [-8, 6, 326, 278], "marks": [["path", "M190 15h87a14 14 0 0 1 14 14v235a14 14 0 0 1 -14 14h-87a14 14 0 0 1 -14 -14v-235a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the shorter tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Look at the tops. Which is lower?",
+   "So the blue tower is shorter. Circle it."
+  ],
+  "why": "Shorter means it does not go up as high.",
+  "say": [
+   "Look at the tops.",
+   "The blue tower is shorter."
+  ],
+  "answer": "The blue tower is shorter.",
+  "pic": {
+   "fp": "1j0c82b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-20, 24, 260, 266]},
+    {"k": "own", "crop": [-20, 24, 260, 266], "marks": [["arrow", 66, 280, 66, 35], ["arrow", 208, 280, 208, 155]]},
+    {"k": "own", "crop": [-20, 24, 260, 266], "marks": [["path", "M160 147h28a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw a shorter tower.",
+  "steps": [
+   "Look at the orange tower.",
+   "Draw 1 cube on the ground.",
+   "Draw more. Stop before this line.",
+   "So mine is shorter. Here is 1 way."
+  ],
+  "why": "A shorter tower stops before the top of the tall one.",
+  "say": [
+   "Start on the ground.",
+   "Stop before the top.",
+   "My tower is shorter."
+  ],
+  "answer": "My tower has 3 cubes. It is shorter than the orange tower.",
+  "pic": {
+   "fp": "i087nr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-22, 24, 260, 280], "marks": [["path", "M18 41h28a14 14 0 0 1 14 14v230a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-230a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-22, 24, 260, 280], "marks": [["paint", "M139 254h40v40h-40Z", "b", 1, 1]]},
+    {"k": "own", "crop": [-22, 24, 260, 280], "marks": [["paint", "M139 254h40v40h-40Z", "b", 1, 1], ["paint", "M139 214h40v40h-40Z", "b", 1, 1], ["line", 12, 49, 204, 49, "o"]]},
+    {"k": "own", "crop": [-22, 24, 260, 280], "marks": [["paint", "M139 254h40v40h-40Z", "b", 1, 1], ["paint", "M139 214h40v40h-40Z", "b", 1, 1], ["paint", "M139 174h40v40h-40Z", "b", 1, 1]]}
+   ]
+  },
+  "note": "Any tower lower than the orange one is right (1 to 5 cubes)."
  }
 }

@@ -808,7 +808,7 @@
 ],
 [
 27,
-"Build numbers beyond 10 (10 -13)",
+"Build numbers beyond 10 (10-13)",
 [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -1514,11 +1514,6 @@
 ],
 [
 16,
-"Unit post-assessment · Mass and Volume",
-[]
-],
-[
-17,
 "Domain exam · Measurement & Data",
 []
 ],
@@ -1634,11 +1629,6 @@
 ],
 [
 20,
-"Unit post-assessment · Shape",
-[]
-],
-[
-21,
 "Domain exam · Geometry",
 []
 ],
@@ -1749,14 +1739,14 @@
 ],
 [
 25,
-"Subtraction - take away cross out (How many left )",
+"Subtraction - take away cross out (How many left)",
 [
 "K.OA.A.1"
 ]
 ],
 [
 26,
-"Subtraction - take away (How many left )",
+"Subtraction - take away (How many left)",
 [
 "K.OA.A.2"
 ]
@@ -2289,20 +2279,6 @@
 ],
 [
 7,
-"Add two 2-digit numbers (not across a 10)",
-[
-"1.NBT.C.4"
-]
-],
-[
-7,
-"Add two 2-digit numbers (across a 10)",
-[
-"1.NBT.C.4"
-]
-],
-[
-7,
 "Numbers to 20",
 [
 "1.NBT.B.2"
@@ -2313,14 +2289,6 @@
 "Partition numbers to 100",
 [
 "1.NBT.B.2"
-]
-],
-[
-8,
-"Mixed addition and subtraction",
-[
-"1.NBT.C.4",
-"1.OA.A.1"
 ]
 ],
 [
@@ -2567,6 +2535,13 @@
 [
 "1.MD.A.1",
 "2.MD.A.4"
+]
+],
+[
+16,
+"Compare lengths with a string",
+[
+"1.MD.A.1"
 ]
 ],
 [
@@ -2899,14 +2874,6 @@
 ],
 [
 30,
-"Mixed addition and subtraction",
-[
-"1.NBT.C.4",
-"1.OA.A.1"
-]
-],
-[
-30,
 "Equal and unequal parts",
 [
 "1.G.A.3"
@@ -3014,23 +2981,9 @@
 ]
 ],
 [
-34,
-"Add two 2-digit numbers (across a 10)",
-[
-"1.NBT.C.4"
-]
-],
-[
 35,
 "Temperature",
 []
-],
-[
-35,
-"Add two 2-digit numbers (not across a 10)",
-[
-"1.NBT.C.4"
-]
 ],
 [
 36,
@@ -4648,22 +4601,6 @@
 ],
 [
 10,
-"11 times-table and division facts",
-[
-"3.OA.B.6",
-"3.OA.C.7"
-]
-],
-[
-10,
-"12 times-table and division facts",
-[
-"3.OA.B.6",
-"3.OA.C.7"
-]
-],
-[
-10,
 "Multiply three numbers",
 [
 "3.OA.B.5"
@@ -4823,11 +4760,6 @@
 ],
 [
 15,
-"Unit post-assessment · Operations and Algebra",
-[]
-],
-[
-16,
 "Domain exam · Operations & Algebraic Thinking",
 []
 ],
@@ -5244,11 +5176,6 @@
 ],
 [
 30,
-"Unit post-assessment · Statistics",
-[]
-],
-[
-30,
 "Count squares",
 [
 "3.MD.C.6",
@@ -5264,7 +5191,7 @@
 ]
 ],
 [
-31,
+30,
 "Domain exam · Measurement & Data",
 []
 ],
@@ -5309,11 +5236,6 @@
 ],
 [
 32,
-"Unit post-assessment · Shape",
-[]
-],
-[
-32,
 "Polygons",
 [
 "3.G.A.1"
@@ -5327,7 +5249,7 @@
 ]
 ],
 [
-33,
+32,
 "Domain exam · Geometry",
 []
 ],
@@ -6263,6 +6185,13 @@
 [
 "4.G.A.2",
 "5.G.B.3"
+]
+],
+[
+23,
+"Sort shapes by lines and angles",
+[
+"4.G.A.2"
 ]
 ],
 [
@@ -7380,7 +7309,7 @@
 ]
 ],
 [
-22,
+21,
 "Domain exam · Measurement & Data",
 []
 ],

@@ -69,8 +69,8 @@
    "Count the 1 dh coins: 1, 2, 3.",
    "That is 3 dirhams.",
    "The 5 dh coin is 5 dirhams.",
-   "5 is more than 3.",
-   "So 5 dirhams is more. Circle 5 dirhams."
+   "Match them. Which total is bigger?",
+   "So 5 is more than 3. Circle 5 dirhams."
   ],
   "why": "One 5 dh coin is 5 dirhams. Three 1 dh coins are only 3 dirhams.",
   "say": [
@@ -78,7 +78,23 @@
    "3 dirhams and 5 dirhams.",
    "5 dirhams is more."
   ],
-  "answer": "5 dirhams is more."
+  "answer": "5 dirhams is more.",
+  "pic": {
+   "fp": "1cktrbq",
+   "make": [
+    ["Put down three 1 dh coins and one 5 dh coin.", {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c5"]]]}],
+    ["Put 1 counter under each 1 dh coin.", {"k": "own", "crop": [-4, -4, 206, 112], "marks": [["path", "M17,88 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M18.5,88 a12.5,12.5 0 1,0 25.0,0 a12.5,12.5 0 1,0 -25.0,0 M20,88 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 M21.5,88 a9.5,9.5 0 1,0 19.0,0 a9.5,9.5 0 1,0 -19.0,0 M23,88 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M24.5,88 a6.5,6.5 0 1,0 13.0,0 a6.5,6.5 0 1,0 -13.0,0 M26,88 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M27.5,88 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0 M29,88 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M30.3,88 a0.7,0.7 0 1,0 1.4,0 a0.7,0.7 0 1,0 -1.4,0", "r"], ["path", "M85,88 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M86.5,88 a12.5,12.5 0 1,0 25.0,0 a12.5,12.5 0 1,0 -25.0,0 M88,88 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 M89.5,88 a9.5,9.5 0 1,0 19.0,0 a9.5,9.5 0 1,0 -19.0,0 M91,88 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M92.5,88 a6.5,6.5 0 1,0 13.0,0 a6.5,6.5 0 1,0 -13.0,0 M94,88 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M95.5,88 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0 M97,88 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M98.3,88 a0.7,0.7 0 1,0 1.4,0 a0.7,0.7 0 1,0 -1.4,0", "r"], ["path", "M153,88 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M154.5,88 a12.5,12.5 0 1,0 25.0,0 a12.5,12.5 0 1,0 -25.0,0 M156,88 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 M157.5,88 a9.5,9.5 0 1,0 19.0,0 a9.5,9.5 0 1,0 -19.0,0 M159,88 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M160.5,88 a6.5,6.5 0 1,0 13.0,0 a6.5,6.5 0 1,0 -13.0,0 M162,88 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M163.5,88 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0 M165,88 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M166.3,88 a0.7,0.7 0 1,0 1.4,0 a0.7,0.7 0 1,0 -1.4,0", "r"]]}],
+    ["The 5 dh coin has a value of 5. Put 5 counters.", {"k": "gk", "p": [["mon", ["c5"]], ["cu", [[5, "b"]], {"per": 11}]]}],
+    ["Put the 2 rows of counters together. Which row is longer?", {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["Read the value on each coin.", {"k": "own"}],
+    ["Count the 1 dh coins: 1, 2, 3.", {"k": "own", "crop": [-4, -4, 300, 112], "marks": [["t", 31, 88, "1", "r", 30], ["t", 99, 88, "2", "r", 30], ["t", 167, 88, "3", "r", 30]]}],
+    ["Look at the big coin. Its value is 5.", {"k": "own", "crop": [-4, -4, 300, 112], "marks": [["t", 31, 88, "1", "r", 30], ["t", 99, 88, "2", "r", 30], ["t", 167, 88, "3", "r", 30], ["t", 259, 88, "5", "b", 30]]}],
+    ["Draw a dot for each dirham. Which row is longer?", [{"k": "own", "h": 150, "crop": [-4, -4, 300, 112], "marks": [["t", 31, 88, "1", "r", 30], ["t", 99, 88, "2", "r", 30], ["t", 167, 88, "3", "r", 30], ["t", 259, 88, "5", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]]]}]],
+    ["So circle the bigger total.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["3 dirhams", "5 dirhams"]]]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: how many 10 dh coins make 20 dirhams?",
@@ -169,8 +185,8 @@
   "steps": [
    "Count the 10 dh coins in 10s: 10, 20.",
    "Count the 5 dh coins in 5s: 5, 10, 15.",
-   "20 is more than 15.",
-   "So 20 dirhams is more. Circle 20 dirhams."
+   "Compare 20 and 15. Which total is bigger?",
+   "So 20 is more than 15. Circle 20 dirhams."
   ],
   "why": "Two 10 dh coins make 20. Three 5 dh coins make only 15.",
   "say": [
@@ -178,15 +194,30 @@
    "5, 10, 15.",
    "20 dirhams is more."
   ],
-  "answer": "20 dirhams is more."
+  "answer": "20 dirhams is more.",
+  "pic": {
+   "fp": "1s1u7vi",
+   "make": [
+    ["Put down two 10 dh coins. Put 10 counters under each coin.", {"k": "gk", "p": [["mon", ["c10", "c10"]], ["grp", 2, 10, {"k": "box"}]]}],
+    ["Put down three 5 dh coins. Put 5 counters under each coin.", {"k": "gk", "p": [["mon", ["c5", "c5", "c5"]], ["grp", 3, 5, {"k": "box", "c": ["b", "b", "b"]}]]}],
+    ["Put the counters in 2 long rows. Which row is longer?", {"k": "gk", "p": [["col", ["cu", [[10, "r"], [10, "r"]], {"per": 20}], ["cu", [[15, "b"]], {"per": 20}]]]}]
+   ],
+   "see": [
+    ["Read the value on each coin.", {"k": "own"}],
+    ["Count the 10 dh coins in 10s: 10, 20.", {"k": "own", "crop": [-4, -4, 388, 112], "marks": [["t", 34, 88, "10", "r", 30], ["t", 108, 88, "20", "r", 30]]}],
+    ["Count the 5 dh coins in 5s: 5, 10, 15.", {"k": "own", "crop": [-4, -4, 388, 112], "marks": [["t", 34, 88, "10", "r", 30], ["t", 108, 88, "20", "r", 30], ["t", 203, 88, "5", "b", 30], ["t", 275, 88, "10", "b", 30], ["t", 347, 88, "15", "b", 30]]}],
+    ["Draw a dot for each dirham. Which row is longer?", [{"k": "own", "h": 140, "crop": [-4, -4, 388, 112], "marks": [["t", 34, 88, "10", "r", 30], ["t", 108, 88, "20", "r", 30], ["t", 203, 88, "5", "b", 30], ["t", 275, 88, "10", "b", 30], ["t", 347, 88, "15", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[10, "r"], [10, "r"]], {"per": 20}], ["cu", [[15, "b"]], {"per": 20}]]]}]],
+    ["So circle the bigger total.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["20 dirhams", "15 dirhams"]]]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: is Fatima right?",
   "steps": [
    "Read the coin: each coin is 5 dh.",
-   "Count in 5s: 5, 10, 15, 20, 25, 30.",
-   "The total is 30 dirhams, not 6.",
-   "So Fatima is not right. Circle No. Write 30."
+   "Count in 5s: 5, 10, 15, 20, 25 ...",
+   "Fatima counted the coins, not the value.",
+   "So the last count is 30. Circle No. Write 30 dirhams."
   ],
   "why": "Each coin is 5 dirhams, not 1. 6 coins of 5 dh make 30.",
   "say": [
@@ -195,15 +226,30 @@
    "6 coins is 30 dirhams.",
    "I circle No."
   ],
-  "answer": "No. There are 30 dirhams."
+  "answer": "No. There are 30 dirhams.",
+  "pic": {
+   "fp": "1nswbfs",
+   "make": [
+    ["Put six 5 dh coins in a row.", {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c5"]]]}],
+    ["Put 5 counters for the first coin. 1 coin is 5 dirhams, not 1.", {"k": "gk", "p": [["mon", ["c5"]], ["arr", 1, 5]]}],
+    ["Put 5 counters for each coin. Count in 5s.", {"k": "gk", "p": [["grp", 3, 5, {"k": "box", "lab": ["5", "10", "15"]}], ["grp", 3, 5, {"k": "box", "lab": ["20", "25", "?"]}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 6 coins.", {"k": "own"}],
+    ["Fatima counts the coins: 1, 2, 3, 4, 5, 6.", {"k": "own", "crop": [-4, -40, 434, 150], "marks": [["t", 33, -16, "1", "r", 26], ["t", 105, -16, "2", "r", 26], ["t", 177, -16, "3", "r", 26], ["t", 249, -16, "4", "r", 26], ["t", 321, -16, "5", "r", 26], ["t", 393, -16, "6", "r", 26]]}],
+    ["Each coin is 5 dirhams. Count the value in 5s.", {"k": "own", "crop": [-4, -40, 434, 150], "marks": [["t", 33, -16, "1", "r", 26], ["t", 105, -16, "2", "r", 26], ["t", 177, -16, "3", "r", 26], ["t", 249, -16, "4", "r", 26], ["t", 321, -16, "5", "r", 26], ["t", 393, -16, "6", "r", 26], ["t", 33, 90, "5", "b", 30], ["t", 105, 90, "10", "b", 30], ["t", 177, 90, "15", "b", 30], ["t", 249, 90, "20", "b", 30], ["t", 321, 90, "25", "b", 30], ["t", 393, 90, "?", "b", 30]]}],
+    ["So circle Yes or No. Write how many dirhams.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[?] dirhams", 40]]}]]
+   ]
+  },
+  "fill": ["30"]
  },
  "exit-1": {
   "goal": "We decide: which is more, the 5 dh coins or the 1 dh coins?",
   "steps": [
    "Count the 5 dh coins in 5s: 5, 10.",
    "Count the 1 dh coins in 1s: 1, 2, 3, 4.",
-   "10 is more than 4.",
-   "So 10 dirhams is more. Circle 10 dirhams."
+   "Compare 10 and 4. Which total is bigger?",
+   "So 10 is more than 4. Circle 10 dirhams."
   ],
   "why": "Two 5 dh coins make 10. Four 1 dh coins make only 4.",
   "say": [
@@ -212,7 +258,22 @@
    "1, 2, 3, 4.",
    "10 dirhams is more."
   ],
-  "answer": "10 dirhams is more."
+  "answer": "10 dirhams is more.",
+  "pic": {
+   "fp": "zhtgvq",
+   "make": [
+    ["Put down two 5 dh coins. Put 5 counters for each coin.", {"k": "gk", "p": [["mon", ["c5", "c5"]], ["grp", 2, 5, {"k": "box"}]]}],
+    ["Put down four 1 dh coins. Put 1 counter for each coin.", {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1"]], ["grp", 4, 1, {"k": "box", "c": ["b", "b", "b", "b"]}]]}],
+    ["Put the counters in 2 rows. Which row is longer?", {"k": "gk", "p": [["col", ["cu", [[10, "r"]], {"per": 11}], ["cu", [[4, "b"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["Read the value on each coin.", {"k": "own"}],
+    ["Count the 5 dh coins in 5s: 5, 10.", {"k": "own", "crop": [-4, -4, 440, 112], "marks": [["t", 33, 88, "5", "r", 30], ["t", 105, 88, "10", "r", 30]]}],
+    ["Count the 1 dh coins in 1s: 1, 2, 3, 4.", {"k": "own", "crop": [-4, -4, 440, 112], "marks": [["t", 33, 88, "5", "r", 30], ["t", 105, 88, "10", "r", 30], ["t", 197, 88, "1", "b", 30], ["t", 265, 88, "2", "b", 30], ["t", 333, 88, "3", "b", 30], ["t", 401, 88, "4", "b", 30]]}],
+    ["Draw a dot for each dirham. Which row is longer?", [{"k": "own", "h": 140, "crop": [-4, -4, 440, 112], "marks": [["t", 33, 88, "5", "r", 30], ["t", 105, 88, "10", "r", 30], ["t", 197, 88, "1", "b", 30], ["t", 265, 88, "2", "b", 30], ["t", 333, 88, "3", "b", 30], ["t", 401, 88, "4", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[10, "r"]], {"per": 11}], ["cu", [[4, "b"]], {"per": 11}]]]}]],
+    ["So circle the bigger total.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["10 dirhams", "4 dirhams"]]]}]]
+   ]
+  }
  },
  "warm-1": {
   "goal": "We find: which shape is the triangle.",
@@ -252,7 +313,7 @@
    "Line up 4 dots and 7 dots, one under the other.",
    "Match each dot with a partner.",
    "3 of the 7 dots have no partner.",
-   "7 is more than 4.",
+   "Which row has dots left over? Look at its number.",
    "So 7 is the greater number. Circle 7."
   ],
   "why": "The row with dots left over has more, so 7 is greater.",
@@ -261,6 +322,72 @@
    "7 has dots left over.",
    "7 is greater than 4."
   ],
-  "answer": "7 is greater than 4. Circle 7."
+  "answer": "7 is greater than 4. Circle 7.",
+  "keep": [{"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -209], [928, -216], [935, -231], [935, -265], [928, -281], [913, -287], [617, -287], [601, -281], [595, -265], [595, -231], [601, -216], [617, -209]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -209], [928, -216], [935, -231], [935, -265], [928, -281], [913, -287], [617, -287], [601, -281], [595, -265], [595, -231], [601, -216], [617, -209]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -209], [928, -216], [935, -231], [935, -265], [928, -281], [913, -287], [617, -287], [601, -281], [595, -265], [595, -231], [601, -216], [617, -209]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "4"}, {"p": [[154, -200], [170, -207], [176, -222], [176, -274], [170, -290], [154, -296], [76, -296], [61, -290], [54, -274], [54, -222], [61, -207], [76, -200]], "c": "y"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "7"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"], [645, -248, 29, "b"], [785, -248, 29, "b"], [885, -248, 29, "b"]]}]
+ },
+ "warm-2": {
+  "goal": "We find: the 10 dh coin.",
+  "steps": [
+   "The number on a coin is its value.",
+   "Read each coin: 5, 10, 1.",
+   "Look for the number 10.",
+   "So circle the coin in the middle. It is the 10 dh coin."
+  ],
+  "why": "The number on the coin tells its value.",
+  "say": [
+   "Read the number.",
+   "This coin says 10.",
+   "It is 10 dirhams."
+  ],
+  "answer": "The 10 dh coin is the second coin.",
+  "pic": {
+   "fp": "xeqvs4",
+   "see": [
+    ["Look at the 3 coins. Read the number on each coin.", {"k": "own"}],
+    ["The number is the value. We look for 10.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["t", "We look for: 10 dh", "k", 32]]}]],
+    ["So circle the coin that says 10.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the 5 dh coin.",
+  "steps": [
+   "The number on a coin is its value.",
+   "Read each coin: 10, 5.",
+   "Look for the number 5.",
+   "So circle the coin that says 5. It is the 5 dh coin."
+  ],
+  "why": "The number on the coin tells its value.",
+  "say": [
+   "Read the number.",
+   "This coin says 5.",
+   "It is 5 dirhams."
+  ],
+  "answer": "The 5 dh coin is the coin that says 5.",
+  "pic": {
+   "fp": "m0ztye",
+   "see": [
+    ["Look at the 2 coins. Read the number on each coin.", {"k": "own"}],
+    ["The number is the value. We look for 5.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["t", "We look for: 5 dh", "k", 32]]}]],
+    ["So circle the coin that says 5.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many 10 dh coins make 30 dirhams?",
+  "steps": [
+   "Each coin is 10 dh. Count in 10s.",
+   "1 coin: 10. 2 coins: 20.",
+   "3 coins: 30. Stop at 30.",
+   "So we need 3 coins."
+  ],
+  "why": "10, 20, 30: 3 coins of 10 dh make 30 dirhams.",
+  "say": [
+   "I count in 10s.",
+   "I stop at 30.",
+   "10, 20, 30.",
+   "I need 3 coins."
+  ],
+  "answer": "We need 3 coins."
  }
 }

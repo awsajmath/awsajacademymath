@@ -122,7 +122,7 @@
     '#awpDlg{position:fixed;inset:0;z-index:99990;display:grid;place-items:center;background:rgba(26,22,20,.5);padding:16px;font-family:Archivo,"Segoe UI",system-ui,sans-serif}' +
     '#awpDlg .awp-box{width:min(440px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#FBF7EF;color:#1A1614;border-radius:16px;box-shadow:0 22px 60px rgba(0,0,0,.45)}' +
     '#awpDlg header{background:#1A1614;color:#FBF7EF;border-radius:16px 16px 0 0;padding:14px 18px}' +
-    '#awpDlg header small{display:block;font:700 11px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#F6C96A;margin-bottom:4px}' +
+    '#awpDlg header small{display:block;font:700 12px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#F6C96A;margin-bottom:4px}' +
     '#awpDlg header b{display:block;font-size:19px;line-height:1.25}' +
     '#awpDlg .awp-b{padding:16px 18px 18px}#awpDlg .awp-q{margin:0 0 10px;font-size:17px;font-weight:800}' +
     '#awpDlg .awp-cl{display:grid;gap:7px;margin:0 0 14px}' +
@@ -215,7 +215,7 @@
   // ---------- lesson rows: a Taught button before Sheet / Slides (the grade lesson lists and the Intervention strand pages)
   var slugOf = function (p) { return String(p || '').replace(/[#?].*$/, '').replace(/\/(index\.html)?$/, '').split('/').pop(); };
   function rows() {
-    [].forEach.call(document.querySelectorAll('.ll-ls > .ll-lb'), function (lb) {
+    [].forEach.call(document.querySelectorAll('.ll-ls > .ll-lb, .pc-row:not(.pc-lh) > .ll-lb'), function (lb) {
       if (lb.hasAttribute('data-awp-own')) return;      // the Progress page's own rows mark their own class
       var a = lb.querySelector('a[data-open-lesson],a[data-slides-lesson]'), b = lb.querySelector(':scope > .awp-t');
       var key = a ? slugOf(a.getAttribute('data-open-lesson') || a.getAttribute('data-slides-lesson')) : '';
@@ -231,7 +231,7 @@
   // ---------- the lesson player: Taught beside Resources; at the last slide it asks once (Not now closes)
   var lesson = (location.pathname.match(/\/lessons\/([a-z0-9][a-z0-9-]*)\/(?:index\.html)?$/) || [])[1] || '';
   if (/^(player|intervention|paper|papers|tests|pd|regen|_kit)$/.test(lesson)) lesson = '';
-  function lessonTitle() { var h = document.querySelector('#stage section h1, #stage section h2'); return (document.title || (h && h.textContent) || '').replace(/\s*[·|-]\s*Awsaj.*$/i, '').trim(); }
+  function lessonTitle() { var h = document.querySelector('#stage section h1, #stage section h2'); return (document.title || (h && h.textContent) || '').replace(/\s*[·|-]\s*(?:Awsaj|Elementary Math).*$/i, '').trim(); }
   function player() {
     var done = true;
     [['navRes', 'nb', 'navT'], ['apRes', 'ap-btn', 'apT']].forEach(function (x) {
@@ -252,7 +252,7 @@
   }
   function init() {
     css();
-    if (lesson) { var n = 0; if (!player()) { var t = setInterval(function () { if (player() || ++n > 40) clearInterval(t); }, 300); } lastSlide(); return; }
+    if (lesson) { var n = 0; if (!player()) { var t = setInterval(function () { if (player() || ++n > 40) clearInterval(t); }, 300); } return; }   // the last-slide pop-up is retired (wave 3): the End of lesson card (endlesson.js) marks My Teaching instead
     rows(); new MutationObserver(later).observe(document.body, { childList: true, subtree: true });
   }
   window.AwsajProgress = P;

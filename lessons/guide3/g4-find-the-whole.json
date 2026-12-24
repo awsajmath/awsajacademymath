@@ -201,6 +201,24 @@
   },
   {
    "n": 23,
+   "say": "1 seventh of a number is 6. Find the whole.",
+   "ask": "How many equal parts are in the whole?",
+   "look_for": {
+    "right": "42",
+    "mistake": "Writes 13: adds 6 and 7."
+   }
+  },
+  {
+   "n": 24,
+   "say": "3 fifths of a number is 24. Find the whole.",
+   "ask": "What do we find first?",
+   "look_for": {
+    "right": "8. 40.",
+    "mistake": "Writes 120: multiplies 24 by 5."
+   }
+  },
+  {
+   "n": 25,
    "say": "Find the whole, then take away the books.",
    "ask": "How much is left?",
    "look_for": {

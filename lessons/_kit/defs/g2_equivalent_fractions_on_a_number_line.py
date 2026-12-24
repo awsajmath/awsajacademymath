@@ -163,7 +163,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Lay two equal paper strips on the lines and fold them.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal-length lines, read straight down, state the pair. Leave the ★★★ problems until 1/2 = 2/4 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/2 = 2/4 = 3/6 = 4/8. Shows: reads a family from lined-up lines.</li><li>Same length so 0 and 1 line up. Shows: understands the model.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/2 = 2/4 = 3/6 = 4/8. Shows: reads a family from lined-up lines.</li></ul>
 <h4>Show call</h4><p>Show two lines of different lengths (thirds over fifths). “2/3 is in line with 3/5. Are they equivalent?” (No: the lines are not the same length.)</p>""",
     "Sheet": sheet_guide("“The number lines start at 0 and end at 1.” “I know ___ is equivalent to ___ because they are in line.”",
                          "A ruler to read straight down, paper strips of one length, fraction strips."),
@@ -320,7 +320,7 @@ close_gaps(L, {
          support=S(["Put out 3 rods. Count in 10s."], ["Draw 3 sticks of 10."], "“3 tens is 30.”", [BUN(30)])),
     dict(intro="In this box we read half past.", steps=["The long hand is on 6: half past.", "The short hand is past 4.", "Write 4:30."], point="Long hand on 6: 30 minutes.",
          ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Writing 5:30. Response: “The short hand has not reached 5.”", tools=[CLK("4:30")],
-         support=S(["Set a clock to 4:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Half way round: 30 minutes.”", [CLK("4:30")])),
+         support=S(["Set a clock to 4:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Half way around: 30 minutes.”", [CLK("4:30")])),
     dict(intro="In this box we add 45 + 38.", steps=["Ones: 5 + 8 = 13. Exchange.", "Tens: 4 + 3 + 1 = 8.", "Write 83."], point="13 ones is 1 ten and 3 ones.",
          ell="Frame: “45 + 38 = ___.”", tier2="Build with base 10.", watch="Writing 73. Response: “Add the exchanged ten.”", tools=[COL("+", 45, 38)],
          support=S(["Build 45 and 38. Swap 10 cubes for a rod: 83."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(83), COL("+", 45, 38)])),

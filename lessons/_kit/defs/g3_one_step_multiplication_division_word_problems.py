@@ -142,7 +142,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.OA.A.3"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.OA.A.3"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="Every one-step × or ÷ story is equal groups: find the total, multiply; share, or find how many groups, divide. Read, Circle, Draw, Write, Solve.",

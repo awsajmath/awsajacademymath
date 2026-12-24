@@ -3,7 +3,7 @@
  "scripts": {
   "47dab0fb85": "The *last number* / tells how many. | There are [7] stars.",
   "c78447551d": "A square has *4 sides*, / all the same length. | The square is / [in the middle].",
-  "c876fadfe6": "*Add* makes it more. / I count on from 4. | 5, 6, 7. / 4 and 3 more / is [7].",
+  "c876fadfe6": "*Add* makes it more. / I count on from 4. | 5, 6, [7]. / 4 and 3 more / is [7].",
   "287b7ee87d": "Counting back, / each number is *1 less*. | 20, 19, [18].",
   "7105597416": "I line up / the *ends*. | The [top] pencil / is longer.",
   "916f79d75f": "I count / each cube *once*. | The train is / [6] cubes long.",
@@ -20,10 +20,12 @@
   "7f14c6b0c8": "Start on *0*. / Read the end number. | It is [9] cm long.",
   "04469c1b5b": "*0 is at the bottom*. / Read the top number. | It is [7] cm tall.",
   "afd647c3f0": "Start on *0*. / Read the end number. | It is [11] cm long.",
-  "c4a1050b2d": "The *greater number* / is longer. | A is 6 cm. / B is 11 cm. / [B] is longer.",
+  "c4a1050b2d": "The *greater number* / is longer. | A is [6] cm. / B is [11] cm. / [B] is longer.",
   "7c9d660ae5": "The end is / between 2 marks. / I choose the *nearer* one. | It is about [7] cm long.",
-  "b85b19fbb5": "A length must / *start on 0*. | It starts on 1. / It is [false]. / It is [9] cm long.",
+  "b85b19fbb5": "A length must / *start on 0*. | It starts on [1]. / It is [false]. / It is [9] cm long.",
   "c6c43f60b4": "*Taller* than 5, / *shorter* than 9. | Saad's tower could be [7] cm.",
-  "1fd6bf0f98": "The *greater number* / is longer. | A is 5 cm. / B is 8 cm. / [B] is longer."
+  "1fd6bf0f98": "The *greater number* / is longer. | A is 5 cm. / B is 8 cm. / [B] is longer.",
+  "3228116aba": "The *greater number* / is longer. | A is [5] cm. / B is [8] cm. / [B] is longer.",
+  "9d30478f31": "*Longer* than 8, / *shorter* than 11. | It could be [9] cm."
  }
 }

@@ -28,6 +28,9 @@
   "f87c22c0cf": "Fewer: check A and C only (full or not). Then count B.",
   "5deadee284": "Give the fact: 1 and 9 make 10. Student draws 9.",
   "a4740d4b4b": "Smaller: 5 and 3 first (8). Then add 2.",
-  "72e0863281": "Smaller: count 5 cubes first, then all 10. Say 10 ones make 1 ten."
+  "72e0863281": "Smaller: count 5 cubes first, then all 10. Say 10 ones make 1 ten.",
+  "04d8b1787a": "Prerequisite first: 9 and 1 make 10, 8 and 2 make 10. Then 3 and 7.",
+  "aa42f7f75b": "Prerequisite first: say each counter is 1 one. Then ask, 1 one or 10 ones?",
+  "2c79a5697d": "Give the first step: blue is 8 is written. Student counts on to 10."
  }
 }

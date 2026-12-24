@@ -40,7 +40,7 @@ def counters(vals, r=34, gap=12, per_row=5, frame=False, minw=0):
 
 def chart(num, write=True, cols=("Th", "H", "T", "O"), cw=104, rh=70, fs=44):
     """num on a Th | H | T | O chart and the row under it for num ÷ 100 (dashed boxes to write in when write=True),
-    with the hops (Tim, 4 Dec; DESIGN_RULES 4, variant 1b): the leading digit hops 2 places right, one place at a time
+    with the jumps (Tim, 4 Dec; DESIGN_RULES 4, variant 1b): the leading digit jumps 2 places right, one place at a time
     (defs/_yb21.pvd shift). Never straight arrows."""
     from defs._yb21 import pvd
     s = f"{num:0{len(cols)}d}"
@@ -300,7 +300,7 @@ done(L, warm=[
       "A factor pair multiplies to make the number.", "Frame: “3 × 4 = 12, so 3 and 4 is a factor pair.”", "Make arrays with 12 counters.",
       "Choosing 5 and 2 (adds to 7) or 6 and 3. Response: “Multiply the pair. Is it 12?”", [{"k": "factorpairs", "n": 12}],
       S(["Take 12 counters. Make 3 rows of 4.", "Try 5 rows of 2: only 10. Try 6 rows of 3: you need 18."], ["Draw a 3 by 4 array.", "Count: 12."], "“3 rows of 4 is 12.”", [ARR(3, 4, showTotal=True), {"k": "factorpairs", "n": 12}])),
-    W("In this box we count the sides of a pentagon.", ["Put a finger on one side.", "Count each side as you go round: 5.", "A pentagon has 5 sides."],
+    W("In this box we count the sides of a pentagon.", ["Put a finger on one side.", "Count each side as you go around: 5.", "A pentagon has 5 sides."],
       "A pentagon has 5 straight sides.", "Frame: “A pentagon has ___ sides.”", "Make a pentagon with 5 straws.",
       "Counting a side twice. Response: “Put a dot on the side you start on.”", [SH("pentagon")],
       S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Tick each side as you count.", "5 ticks."], "“Penta means 5.”", [SH("pentagon")])),

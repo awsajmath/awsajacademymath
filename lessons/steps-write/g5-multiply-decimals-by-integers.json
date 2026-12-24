@@ -47,124 +47,153 @@
  "exit-0": {
   "goal": "We find: 4.3 × 4 with the column method.",
   "steps": [
-   "Tenths: 3 × 4 = 12 tenths. Write 2. Exchange 10 tenths for 1 one.",
-   "Ones: 4 × 4 = 16 ones. Add the 1: 17 ones.",
-   "Write the point under the point.",
+   "Write 4.3. Write 4 under it: ones under ones.",
+   "Tenths: 3 × 4 = 12. Write 2. Exchange 10 tenths for 1 one.",
+   "Ones: 4 × 4 = 16. Add the 1 one: 17. Write both digits.",
+   "Put the point in the answer, under the other point.",
    "So 4.3 × 4 = 17.2."
   ],
-  "why": "4 × 4 = 16 and 0.3 × 4 = 1.2. 16 + 1.2 = 17.2.",
+  "why": "We multiply each place, and 10 tenths make 1 one.",
   "say": [
-   "Exchange 10 tenths for 1 one.",
+   "I start with the tenths.",
+   "I exchange 10 tenths for 1 one.",
    "4.3 × 4 = 17.2."
   ],
   "answer": "4.3 × 4 = 17.2.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "", "heads": true}, [{"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "_2", "heads": true, "hi": [-1]}, {"k": "eq", "rows": ["3 × 4 = 12 tenths = 1 one and 2 tenths"]}], [{"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "17.2", "heads": true, "hi": [0]}, {"k": "eq", "rows": ["4 × 4 = 16,  16 + 1 = 17"]}], {"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "17.2", "heads": true}, [{"k": "col", "op": "×", "rows": ["4.3", "4"], "ans": "17.2", "heads": true}, {"k": "gk", "p": [["eq", "4.3 × 4 = {b:17.2}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 0.5 × 3 and 0.05 × 3. We know 5 × 3 = 15.",
   "steps": [
-   "5 × 3 = 15.",
-   "0.5 is 5 tenths. 5 tenths × 3 = 15 tenths = 1.5.",
-   "0.05 is 5 hundredths. 5 hundredths × 3 = 15 hundredths = 0.15.",
+   "We know 5 × 3 = 15.",
+   "0.5 is 10 times smaller than 5. The answer is 10 times smaller too: move each digit 1 place right.",
+   "0.05 is 100 times smaller than 5. The answer is 100 times smaller too: move each digit 2 places right.",
    "So 0.5 × 3 = 1.5 and 0.05 × 3 = 0.15."
   ],
   "why": "Same digits, different places: 15 tenths and 15 hundredths.",
   "say": [
+   "0.5 is 10 times smaller.",
    "0.5 × 3 = 1.5.",
+   "0.05 is 100 times smaller.",
    "0.05 × 3 = 0.15."
   ],
   "answer": "0.5 × 3 = 1.5 and 0.05 × 3 = 0.15.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "pv", "cols": "T O . t h", "rows": [["5 × 3", "15"]], "same": true}, [{"k": "pv", "cols": "T O . t h", "rows": [["5 × 3", "15"], ["0.5 × 3", "1.5"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["10 times smaller: 1 place right"]}], [{"k": "pv", "cols": "T O . t h", "rows": [["5 × 3", "15"], ["0.05 × 3", "0.15"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["100 times smaller: 2 places right"]}], {"k": "gk", "p": [["eq", "0.5 × 3 = {b:1.5}", 36], ["eq", "0.05 × 3 = {b:0.15}", 36]]}]
  },
  "ido-0": {
   "goal": "We find: 0.6 × 4. We exchange 10 tenths for 1 one.",
   "steps": [
-   "4 groups of 6 tenths.",
-   "6 × 4 = 24, so there are 24 tenths.",
-   "Exchange 20 tenths for 2 ones: 2 ones and 4 tenths.",
-   "So 24 tenths = 2.4. 0.6 × 4 = 2.4."
+   "0.6 is 6 tenths. 0.6 × 4 is 4 groups of 6 tenths.",
+   "6 × 4 = 24. That is 24 tenths.",
+   "Exchange 20 tenths for 2 ones. Look at the tenths left.",
+   "So 24 tenths = 2.4, and 0.6 × 4 = 2.4."
   ],
-  "why": "24 tenths is 2.4.",
+  "why": "10 tenths make 1 one, so 20 tenths make 2 ones.",
   "say": [
-   "6 × 4 = 24.",
-   "24 tenths = 2.4.",
+   "6 tenths × 4 = 24 tenths.",
+   "I exchange 20 tenths for 2 ones.",
    "0.6 × 4 = 2.4."
   ],
-  "answer": "24 tenths = 2.4."
+  "answer": "0.6 × 4 = 24 tenths = 2.4."
  },
  "ido-1": {
   "goal": "We find: 2.4 × 3.",
   "steps": [
-   "Ones: 2 × 3 = 6 ones.",
-   "Tenths: 4 tenths × 3 = 12 tenths.",
-   "Exchange 10 tenths for 1 one: 7 ones and 2 tenths.",
+   "Write 2.4. Write 3 under the last digit.",
+   "Tenths: 4 × 3 = 12. Write 2. Exchange 10 tenths for 1 one.",
+   "Ones: 2 × 3 = 6. Add the 1 one: 7.",
+   "Put the point in the answer, under the other point.",
    "So 2.4 × 3 = 7.2."
   ],
-  "why": "6 + 1.2 = 7.2.",
+  "why": "We multiply each place, and 10 tenths make 1 one.",
   "say": [
-   "2 × 3 = 6.",
-   "4 tenths × 3 = 12 tenths.",
+   "I start with the tenths.",
+   "10 or more: I exchange.",
    "2.4 × 3 = 7.2."
   ],
-  "answer": "2.4 × 3 = 7.2."
+  "answer": "2.4 × 3 = 7.2.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_._", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_.2", "nopoint": true, "hi": [-1], "carry": {"0": "1"}},
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "nopoint": true, "hi": [0], "carry": {"0": "1"}},
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}},
+   [{"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}}, {"k": "eq", "rows": ["2.4 × 3 = 7.2"]}]]
  },
  "wedo-0": {
   "goal": "We find: 0.6 × 7 and 0.06 × 7. We know 7 × 6 = 42.",
   "steps": [
-   "7 × 6 = 42.",
-   "6 tenths × 7 = 42 tenths = 4.2.",
-   "6 hundredths × 7 = 42 hundredths = 0.42.",
+   "We know 7 × 6 = 42.",
+   "0.6 is 10 times smaller than 6. The answer is 10 times smaller too: move each digit 1 place right.",
+   "0.06 is 100 times smaller than 6. The answer is 100 times smaller too: move each digit 2 places right.",
    "So 0.6 × 7 = 4.2 and 0.06 × 7 = 0.42."
   ],
   "why": "Same digits, different places: 42 tenths and 42 hundredths.",
   "say": [
-   "6 tenths × 7 = 42 tenths.",
+   "0.6 is 10 times smaller.",
    "0.6 × 7 = 4.2.",
+   "0.06 is 100 times smaller.",
    "0.06 × 7 = 0.42."
   ],
-  "answer": "0.6 × 7 = 4.2 and 0.06 × 7 = 0.42."
+  "answer": "0.6 × 7 = 4.2 and 0.06 × 7 = 0.42.",
+  "keep": [0, 1, 2, -1]
  },
  "wedo-1": {
   "goal": "We find: how far Ahmed runs. 3.3 km every day for 3 days.",
   "steps": [
-   "Multiply: 3.3 × 3.",
-   "Ones: 3 × 3 = 9.",
-   "Tenths: 3 tenths × 3 = 9 tenths.",
-   "So 3.3 × 3 = 9.9. Ahmed runs 9.9 km."
+   "Read the story two times. Circle 3.3 and 3.",
+   "Draw a bar: 3 equal parts. Each part is 3.3 km. The whole is missing: multiply.",
+   "Write 3.3. Write 3 under the last digit.",
+   "Tenths: 3 × 3 = 9. Ones: 3 × 3 = 9.",
+   "Put the point in the answer, under the other point.",
+   "So 3.3 × 3 = 9.9. Ahmed runs 9.9 km in all."
   ],
-  "why": "3 days of 3.3 km make 9.9 km.",
+  "why": "We know one part and the whole is missing, so we multiply.",
   "say": [
-   "3.3 × 3 = 9.9.",
+   "The whole is missing.",
+   "I multiply 3.3 by 3.",
    "Ahmed runs 9.9 km."
   ],
-  "answer": "Ahmed runs 9.9 km."
+  "answer": "3.3 × 3 = 9.9. Ahmed runs 9.9 km in all."
  },
  "wedo-2": {
   "goal": "We find: 4.01 × 6 with the column method.",
   "steps": [
+   "Write 4.01. Write 6 under the last digit.",
    "Hundredths: 1 × 6 = 6.",
-   "Tenths: 0 × 6 = 0. Write 0.",
-   "Ones: 4 × 6 = 24.",
+   "Tenths: 0 × 6 = 0. Write 0 in this place.",
+   "Ones: 4 × 6 = 24. Write both digits.",
+   "Put the point in the answer, under the other point.",
    "So 4.01 × 6 = 24.06."
   ],
   "why": "The 0 holds the tenths place. 24 + 0.06 = 24.06.",
   "say": [
-   "0 tenths stays 0.",
+   "I start with the hundredths.",
+   "0 holds the tenths place.",
    "4.01 × 6 = 24.06."
   ],
-  "answer": "4.01 × 6 = 24.06."
+  "answer": "4.01 × 6 = 24.06.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "__.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "__._6", "nopoint": true, "hi": [-2]},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "__.06", "nopoint": true, "hi": [-1]},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "24.06", "nopoint": true, "hi": [0, 1]},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "24.06"},
+   [{"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "24.06"}, {"k": "eq", "rows": ["4.01 × 6 = 24.06"]}]]
  },
  "youdo-0": {
   "goal": "We find: 0.7 × 2 with the counters.",
   "steps": [
-   "2 groups of 7 tenths.",
-   "7 × 2 = 14, so there are 14 tenths.",
-   "Exchange 10 tenths for 1 one: 1 one and 4 tenths.",
+   "0.7 is 7 tenths. 0.7 × 2 is 2 groups of 7 tenths.",
+   "7 × 2 = 14. That is 14 tenths.",
+   "Exchange 10 tenths for 1 one. Look at the tenths left.",
    "So 0.7 × 2 = 1.4."
   ],
-  "why": "14 tenths is 1.4.",
+  "why": "10 tenths make 1 one, so 14 tenths is 1.4.",
   "say": [
-   "14 tenths = 1.4.",
+   "7 tenths × 2 = 14 tenths.",
+   "I exchange 10 tenths for 1 one.",
    "0.7 × 2 = 1.4."
   ],
   "answer": "0.7 × 2 = 1.4."
@@ -172,18 +201,25 @@
  "youdo-1": {
   "goal": "We find: 3.2 × 3 with the counters.",
   "steps": [
-   "Ones: 3 × 3 = 9 ones.",
-   "Tenths: 2 tenths × 3 = 6 tenths.",
-   "No exchange.",
+   "Write 3.2. Write 3 under the last digit.",
+   "Tenths: 2 × 3 = 6. It is less than 10: write it.",
+   "Ones: 3 × 3 = 9. It is less than 10: write it.",
+   "Put the point in the answer, under the other point.",
    "So 3.2 × 3 = 9.6."
   ],
-  "why": "9 ones and 6 tenths is 9.6.",
+  "why": "3 groups of 3 ones and 2 tenths make 9 ones and 6 tenths.",
   "say": [
-   "3 × 3 = 9.",
-   "2 tenths × 3 = 6 tenths.",
+   "I start with the tenths.",
+   "Then I multiply the ones.",
    "3.2 × 3 = 9.6."
   ],
-  "answer": "3.2 × 3 = 9.6."
+  "answer": "3.2 × 3 = 9.6.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "_._", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "_.6", "nopoint": true, "hi": [-1]},
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6", "nopoint": true, "hi": [0]},
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6"},
+   [{"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6"}, {"k": "eq", "rows": ["3.2 × 3 = 9.6"]}]]
  },
  "youdo-2": {
   "goal": "We decide: true or false for each one.",
@@ -199,69 +235,135 @@
    "0.6 × 7 is 4.2.",
    "1.5 × 2 is true."
   ],
-  "answer": "True, False (0.6 × 7 = 4.2), True."
+  "answer": "True, False (0.6 × 7 = 4.2), True.",
+  "pic": {
+   "fp": "1l6xemy",
+   "make": [
+    ["Make 0.08 three times: 24 hundredths.", {"k": "pv", "cols": "T O . t h", "cnt": [{"h": 8}, {"h": 8}, {"h": 8}]}],
+    ["Exchange 20 hundredths for 2 tenths. Read the number.", {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 2, "h": 4}]}],
+    ["Make 0.6 seven times: 42 tenths. Every 10 tenths make 1 one. Are there 42 ones?", {"k": "arr", "r": 7, "c": 6, "side": "7", "top": "6 tenths"}],
+    ["Make 1.5 two times. The 10 tenths make 1 one. How many ones in all?", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 1, "t": 5}, {"O": 1, "t": 5}]}]
+   ],
+   "see": [
+    ["3 jumps of 0.08. Each mark is 0.01. Where do we land?", {"k": "line", "lo": 0, "hi": 0.3, "step": 0.01, "lab": [0, 0.08, 0.16, 0.3], "fmt": "d2", "jumps": [[0.0, 0.08], [0.08, 0.16], [0.16, 0.24]], "ring": [0.24]}],
+    ["7 jumps of 0.6. 42 tenths is 4 ones and 2 tenths.", {"k": "line", "lo": 0, "hi": 4.8, "step": 0.6, "jumps": [[0.0, 0.6], [0.6, 1.2], [1.2, 1.8], [1.8, 2.4], [2.4, 3.0], [3.0, 3.6], [3.6, 4.2]], "ring": [4.2]}],
+    ["2 jumps of 1.5. 30 tenths is 3 ones.", {"k": "line", "lo": 0, "hi": 4, "step": 0.5, "jumps": [[0.0, 1.5], [1.5, 3.0]], "ring": [3]}],
+    ["So look at each row. Same number: True. Different number: False.", {"k": "tab", "head": ["Card says", "Line shows", "True or False"], "rows": [["0.08 × 3 = 0.24", "0.24", "?"], ["0.6 × 7 = 42", "4.2", "?"], ["1.5 × 2 = 3", "3", "?"]]}]
+   ]
+  },
+  "fill": ["✓", "✗", "✓"]
  },
  "youdo-4": {
   "goal": "We find: 2.09 × 6 with the column method.",
   "steps": [
+   "Write 2.09. Write 6 under the last digit.",
    "Hundredths: 9 × 6 = 54. Write 4. Exchange 50 hundredths for 5 tenths.",
-   "Tenths: 0 × 6 = 0. Add the 5: 5 tenths.",
-   "Ones: 2 × 6 = 12.",
+   "Tenths: 0 × 6 = 0. Add the 5 tenths: 5.",
+   "Ones: 2 × 6 = 12. Write both digits.",
+   "Put the point in the answer, under the other point.",
    "So 2.09 × 6 = 12.54."
   ],
-  "why": "12 + 0.54 = 12.54.",
+  "why": "We multiply each place, and 10 of one place make 1 of the next place.",
   "say": [
-   "0 tenths plus the 5.",
+   "I start with the hundredths.",
+   "0 tenths plus 5 tenths is 5.",
    "2.09 × 6 = 12.54."
   ],
-  "answer": "2.09 × 6 = 12.54."
+  "answer": "2.09 × 6 = 12.54.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "__.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "__._4", "nopoint": true, "hi": [-2], "carry": {"-1": "5"}},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "__.54", "nopoint": true, "hi": [-1], "carry": {"-1": "5"}},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "12.54", "nopoint": true, "hi": [0, 1], "carry": {"-1": "5"}},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "12.54", "carry": {"-1": "5"}},
+   [{"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "12.54", "carry": {"-1": "5"}}, {"k": "eq", "rows": ["2.09 × 6 = 12.54"]}]]
  },
  "youdo-5": {
   "goal": "We find: 5.2 × 4. We circle the answer.",
   "steps": [
    "Estimate: 5 × 4 = 20. The answer is about 20.",
    "5.2 is 52 tenths. 52 × 4 = 208.",
-   "208 tenths = 20.8.",
+   "We have 208 tenths. 10 tenths make 1 one.",
    "So 5.2 × 4 = 20.8. Circle a)."
   ],
-  "why": "20.8 is close to the estimate of 20.",
+  "why": "208 tenths is 20 ones and 8 tenths. It is close to 20.",
   "say": [
    "52 × 4 = 208.",
-   "5.2 × 4 = 20.8.",
+   "208 tenths is 20.8.",
    "I circle a."
   ],
-  "answer": "a) 20.8."
+  "answer": "a) 5.2 × 4 = 20.8.",
+  "pic": {
+   "fp": "ey0xiv",
+   "make": [
+    ["Make 5.2 with counters, 4 times.", {"k": "pv", "cols": "T O . t", "cnt": [{"O": 5, "t": 2}, {"O": 5, "t": 2}, {"O": 5, "t": 2}, {"O": 5, "t": 2}]}],
+    ["Count the tenths first: 2, 4, 6, 8. It is less than 10 tenths. No exchange.", {"+": 1, "hl": ["t"]}],
+    ["Count the ones: 5, 10, 15, 20. Exchange 20 ones for 2 tens. Read the number.", {"+": 1, "hl": ["O"]}]
+   ],
+   "see": [
+    ["Estimate first. 5.2 is near 5. 4 × 5 = 20.", {"k": "bar", "rows": [{"n": [4, 5, "5", "n"], "top": "20"}]}],
+    ["Now draw 4 equal parts of 5.2. The whole is a bit more than 20.", {"k": "bar", "rows": [{"n": [4, 5.2, "5.2"], "top": "?"}]}],
+    ["Cut 5.2 into 5 and 0.2. 4 × 5 = 20. 4 × 2 tenths = 8 tenths.", {"k": "area", "w": [5, 0.6], "h": [4], "wl": ["5", "0.2"], "cells": [["20", "0.8"]]}],
+    ["So put 20 and 8 tenths together. Circle the number.", [{"k": "area", "w": [5, 0.6], "h": [4], "wl": ["5", "0.2"], "cells": [["20", "0.8"]]}, {"k": "cards", "items": ["a) 20.8", "b) 2.08", "c) 208", "d) 20.08"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: is Amir right that 3.4 × 4 = 1,360?",
   "steps": [
-   "34 × 4 = 136.",
-   "3.4 is 34 ÷ 10, so the answer is 136 ÷ 10.",
-   "136 ÷ 10 = 13.6.",
-   "Estimate: 3 × 4 = 12, so 1,360 is far too big.",
-   "So circle No. 3.4 × 4 = 13.6."
+   "34 × 4 = 136. Amir is right here.",
+   "Estimate: 3 × 4 = 12.",
+   "4 × 4 = 16. The answer is between 12 and 16.",
+   "1,360 is far too big.",
+   "3.4 is 34 ÷ 10. We must divide 136 by 10 too.",
+   "So circle No. 136 ÷ 10 = 13.6. 3.4 × 4 = 13.6."
   ],
-  "why": "3.4 is smaller than 34, so the answer is smaller too.",
+  "why": "3.4 is 10 times smaller than 34, so the answer is 10 times smaller too.",
   "say": [
-   "34 × 4 = 136.",
-   "3.4 × 4 = 13.6.",
+   "34 times 4 is 136.",
+   "3.4 is 10 times smaller.",
    "Amir is not correct."
   ],
-  "answer": "No. 3.4 × 4 = 13.6."
+  "answer": "No, Amir is not correct. 3.4 × 4 = 13.6.",
+  "pic": {
+   "fp": "u1jdd1",
+   "make": [
+    ["Make 4 rows of 3.4 with counters. How many ones are there in all?", [{"k": "pv", "cols": "T O . t", "cnt": [{"O": 3, "t": 4}, {"O": 3, "t": 4}, {"O": 3, "t": 4}, {"O": 3, "t": 4}]}, {"k": "eq", "rows": ["4 × 3 ones = ? ones"]}]],
+    ["There are 12 ones. How many tenths are there in all?", [{"k": "pv", "cols": "T O . t", "cnt": [{"O": 3, "t": 4}, {"O": 3, "t": 4}, {"O": 3, "t": 4}, {"O": 3, "t": 4}]}, {"k": "eq", "rows": ["4 × 4 tenths = ? tenths"]}]],
+    ["12 ones make 1 ten and 2 ones. Exchange 10 of the 16 tenths for 1 one. Is it near 1,360?", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 1, "O": 2, "t": 16}]}]
+   ],
+   "see": [
+    ["Look at Amir's work. Amir says 3.4 × 4 = 1,360.", {"k": "own", "marks": []}],
+    ["Check the size. 3.4 is between 3 and 4. What is 3 × 4? Make 4 jumps of 3.", [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"]], "pts": [[12, "?", "r"]], "hide": [12]}]],
+    ["3 × 4 = 12. What is 4 × 4? Make 4 jumps of 4.", [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"]], "pts": [[12, "12", "r"], [16, "?", "r"]], "hide": [16]}]],
+    ["4 × 4 = 16. The answer is in the yellow part. Is 1,360 in the yellow part?", [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}]],
+    ["Amir knows 34 × 4 = 136. 3.4 is 10 times smaller than 34. Do we do 136 × 10 or 136 ÷ 10?", [{"k": "cards", "items": ["136 × 10", "136 ÷ 10"]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["34 × 4", "136"]]}]],
+    ["So use the calculation that lands in the yellow part. Write the number. Circle Yes or No.", [{"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}, {"k": "cards", "items": ["136 × 10", "136 ÷ 10", "Yes", "No"], "w": 2}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"]], "pts": [[12, "12", "r"]]}],
+    [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "cards", "items": ["136 × 10", "136 ÷ 10"]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["34 × 4", "136"]]}],
+    [{"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [13.6, "13.6", "b"], [16, "16", "r"]]}, {"k": "eq", "rows": ["136 ÷ 10 = 13.6", "3.4 × 4 = 13.6"]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  }
  },
  "warm-1": {
   "goal": "We find: 3,762 rounded to the nearest 100.",
   "steps": [
-   "3,762 is between 3,700 and 3,800.",
-   "Mark halfway: 3,750.",
-   "3,762 is after halfway.",
-   "3,762 is nearer 3,800 than 3,700.",
+   "Circle the hundreds digit: 7.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "7 hundreds and 1 more is how many? || 8 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 3,762 rounds to 3,800."
   ],
   "why": "3,762 is after halfway, 3,750, so it is nearer 3,800.",
   "say": [
-   "3,762 is between 3,700 and 3,800.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "3,762 rounds to 3,800."
   ],
   "answer": "3,762 rounds to 3,800."
@@ -287,70 +389,158 @@
   "goal": "We find: 47 × 36.",
   "steps": [
    "Write 47 with 36 under it. Line up the ones.",
-   "Ones row: 47 × 6 = 282. Exchange 4 tens.",
-   "Tens row: write 0 first. 47 × 30 = 1,410.",
-   "Add the 2 rows: 282 + 1,410 = 1,692.",
-   "So 47 × 36 = 1,692."
+   "Ones row: 47 × 6 = 282. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 47 × 30 = 1,410. Exchange when you get 10 or more.",
+   "Add the 2 rows: 282 + 1,410.",
+   "So 282 + 1,410 = 1,692. 47 × 36 = 1,692."
   ],
-  "why": "36 is 30 and 6, so 47 × 36 is 47 × 6 plus 47 × 30.",
+  "why": "36 is 30 and 6. 47 × 36 is 47 × 6 plus 47 × 30.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "47 × 36 = 1,692."
+   "Add the 2 rows."
   ],
   "answer": "47 × 36 = 1,692."
  },
  "ido-2": {
   "goal": "We find: 2.83 × 3 with the column method.",
   "steps": [
-   "Write 2.83 with 3 under the ones.",
-   "Hundredths: 3 × 3 = 9. Less than 10: write 9.",
-   "Tenths: 8 × 3 = 24. Write 4, exchange 2 ones.",
-   "Ones: 2 × 3 = 6. 6 + 2 = 8.",
+   "Write 2.83. Write 3 under the last digit.",
+   "Hundredths: 3 × 3 = 9. It is less than 10: write it.",
+   "Tenths: 8 × 3 = 24. Write 4. Exchange 20 tenths for 2 ones.",
+   "Ones: 2 × 3 = 6. Add the 2 ones: 8.",
    "Put the point in the answer, under the other point.",
-   "So 2.83 × 3 is 8.49."
+   "So 2.83 × 3 = 8.49."
   ],
   "why": "We multiply each place, and 10 of one place make 1 of the next place.",
   "say": [
-   "Start with the hundredths.",
-   "10 or more: exchange.",
-   "2.83 × 3 is 8.49."
+   "I start with the hundredths.",
+   "10 or more: I exchange.",
+   "2.83 × 3 = 8.49."
   ],
-  "answer": "2.83 × 3 is 8.49."
+  "answer": "2.83 × 3 = 8.49.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "_.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "_._9", "nopoint": true, "hi": [-2]},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "_.49", "nopoint": true, "hi": [-1], "carry": {"0": "2"}},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "8.49", "nopoint": true, "hi": [0], "carry": {"0": "2"}},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "8.49", "carry": {"0": "2"}},
+   [{"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "8.49", "carry": {"0": "2"}}, {"k": "eq", "rows": ["2.83 × 3 = 8.49"]}]]
  },
  "wedo-3": {
   "goal": "We find: 21.3 × 4 and 2.13 × 4, using 213 × 4 = 852.",
   "steps": [
-   "Use the fact 213 × 4 = 852.",
-   "21.3 × 4 is 852 ÷ 10. Each digit moves 1 place right: 85.2.",
-   "2.13 × 4 is 852 ÷ 100. Each digit moves 2 places right: 8.52.",
-   "So 21.3 × 4 is 85.2 and 2.13 × 4 is 8.52."
+   "We know 213 × 4 = 852.",
+   "21.3 is 10 times smaller than 213. The answer is 10 times smaller too: move each digit 1 place right.",
+   "2.13 is 100 times smaller than 213. The answer is 100 times smaller too: move each digit 2 places right.",
+   "So 21.3 × 4 = 85.2 and 2.13 × 4 = 8.52."
   ],
   "why": "21.3 is 213 ÷ 10 and 2.13 is 213 ÷ 100, so the answers are 10 and 100 times smaller than 852.",
   "say": [
-   "213 × 4 = 852.",
-   "21.3 × 4 is 85.2.",
-   "2.13 × 4 is 8.52."
+   "21.3 is 10 times smaller.",
+   "21.3 × 4 = 85.2.",
+   "2.13 is 100 times smaller.",
+   "2.13 × 4 = 8.52."
   ],
-  "answer": "21.3 × 4 is 85.2 and 2.13 × 4 is 8.52."
+  "answer": "21.3 × 4 = 85.2 and 2.13 × 4 = 8.52."
  },
  "youdo-3": {
   "goal": "We find: 4.86 × 4 with the column method.",
   "steps": [
-   "Write 4.86 with 4 under the ones.",
-   "Hundredths: 6 × 4 = 24. Write 4, exchange 2 tenths.",
-   "Tenths: 8 × 4 + 2 = 34. Write 4, exchange 3 ones.",
-   "Ones: 4 × 4 = 16. 16 + 3 = 19.",
+   "Write 4.86. Write 4 under the last digit.",
+   "Hundredths: 6 × 4 = 24. Write 4. Exchange 20 hundredths for 2 tenths.",
+   "Tenths: 8 × 4 = 32. Add the 2 tenths: 34. Write 4. Exchange 30 tenths for 3 ones.",
+   "Ones: 4 × 4 = 16. Add the 3 ones: 19. Write both digits.",
    "Put the point in the answer, under the other point.",
-   "So 4.86 × 4 is 19.44."
+   "So 4.86 × 4 = 19.44."
   ],
   "why": "We multiply each place, and 10 of one place make 1 of the next place.",
   "say": [
-   "Start with the hundredths.",
-   "Add each exchanged digit.",
-   "4.86 × 4 is 19.44."
+   "I start with the hundredths.",
+   "I add each exchanged digit.",
+   "4.86 × 4 = 19.44."
   ],
-  "answer": "4.86 × 4 is 19.44."
+  "answer": "4.86 × 4 = 19.44.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "__.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "__._4", "nopoint": true, "hi": [-2], "carry": {"-1": "2"}},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "__.44", "nopoint": true, "hi": [-1], "carry": {"-1": "2", "0": "3"}},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "19.44", "nopoint": true, "hi": [0, 1], "carry": {"-1": "2", "0": "3"}},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "19.44", "carry": {"-1": "2", "0": "3"}},
+   [{"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "19.44", "carry": {"-1": "2", "0": "3"}}, {"k": "eq", "rows": ["4.86 × 4 = 19.44"]}]]
+ },
+ "warm-3": {
+  "goal": "We find: how many minutes are in 2 hours.",
+  "steps": [
+   "1 hour = 60 minutes.",
+   "2 hours is 2 groups of 60 minutes.",
+   "So 60 + 60 = 120. There are 120 minutes in 2 hours."
+  ],
+  "why": "Every hour has 60 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "2 hours is 120 minutes."
+  ],
+  "answer": "There are 120 minutes in 2 hours.",
+  "pic": {
+   "fp": "1v3mzcg",
+   "see": [
+    ["1 hour: the minute hand goes all the way around. That is 60 minutes.", {"k": "clock", "times": ["1:00", "2:00"], "names": ["start", "1 hour later"]}],
+    ["Draw 2 hours. Each hour is 60 minutes.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [60, "60", "g"]], "top": "?", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"]]}]}],
+    ["So add the 2 parts. Write how many minutes.", [{"k": "bar", "rows": [{"parts": [[60, "60", "o"], [60, "60", "g"]], "top": "?", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"]]}]}, {"k": "eq", "rows": ["60 + 60 = ?"]}]]
+   ]
+  },
+  "fill": ["120", "120"]
+ },
+ "youdo-7": {
+  "goal": "We find: the total mass.",
+  "steps": [
+   "4 jars: 3.25 × 4 = 13. The jars are 13 kg.",
+   "The bag of rice is 2.5 kg more.",
+   "Add the jars and the rice.",
+   "So 13 + 2.5 = 15.5. The total mass is 15.5 kg."
+  ],
+  "why": "The total is 4 equal jars and 1 bag of rice.",
+  "say": [
+   "4 jars are 13 kg.",
+   "Add 2.5 kg of rice.",
+   "The total is 15.5 kg."
+  ],
+  "answer": "The 4 jars are 13 kg and the total mass is 15.5 kg.",
+  "pic": {
+   "fp": "c2wun",
+   "make": [
+    ["Make 3.25 with counters, 4 times. These are the 4 jars.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 3, "t": 2, "h": 5}, {"O": 3, "t": 2, "h": 5}, {"O": 3, "t": 2, "h": 5}, {"O": 3, "t": 2, "h": 5}]}],
+    ["Put them together. 12 ones, 8 tenths and 20 hundredths.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 12, "t": 8, "h": 20}]}],
+    ["Exchange 20 hundredths for 2 tenths. Now 10 tenths make 1 one. The jars are 13 kg.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 1, "O": 3}]}],
+    ["Put 2.5 under it for the bag of rice. Count all the counters.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 1, "O": 3}, {"O": 2, "t": 5}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3.25 kg, 4 jars and 2.5 kg.", {"k": "story", "nums": ["3.25 kg", "4 jars", "2.5 kg"], "q": "Find the total mass."}],
+    ["Draw 4 equal parts for the jars. Draw 1 more part for the rice.", {"k": "bar", "rows": [{"parts": [[3.25, "3.25", "o"], [3.25, "3.25", "o"], [3.25, "3.25", "o"], [3.25, "3.25", "o"], [2.5, "2.5", "g"]], "top": "?", "under": [[0, 3, "4 jars"], [4, 4, "rice"]]}]}],
+    ["Find the 4 jars. 12 + 0.8 + 0.2 = 13 kg.", {"k": "area", "w": [3, 0.9, 0.5], "h": [4], "wl": ["3", "0.2", "0.05"], "cells": [["12", "0.8", "0.20"]]}],
+    ["So add the rice to the jars. Write the total mass.", [{"k": "bar", "rows": [{"parts": [[13, "13", "o"], [2.5, "2.5", "g"]], "top": "?", "under": [[0, 0, "4 jars"], [1, 1, "rice"]]}]}, {"k": "eq", "rows": ["13 + 2.5 = ?"]}]]
+   ]
+  },
+  "fill": ["15.5", "15.5"]
+ },
+ "youdo-8": {
+  "goal": "We find: 32.6 × 3 and 3.26 × 3, using 326 × 3 = 978.",
+  "steps": [
+   "We know 326 × 3 = 978.",
+   "32.6 is 10 times smaller than 326. The answer is 10 times smaller too: move each digit 1 place right.",
+   "3.26 is 100 times smaller than 326. The answer is 100 times smaller too: move each digit 2 places right.",
+   "So 32.6 × 3 = 97.8 and 3.26 × 3 = 9.78."
+  ],
+  "why": "32.6 is 326 ÷ 10 and 3.26 is 326 ÷ 100, so the answers are 10 and 100 times smaller than 978.",
+  "say": [
+   "32.6 is 10 times smaller.",
+   "32.6 × 3 = 97.8.",
+   "3.26 is 100 times smaller.",
+   "3.26 × 3 = 9.78."
+  ],
+  "answer": "32.6 × 3 = 97.8 and 3.26 × 3 = 9.78.",
+  "ask": "326 × 3 = 978. Use it to work out 32.6 × 3 and 3.26 × 3. // 32.6 × 3 = [97.8], 3.26 × 3 = [9.78]",
+  "keep": [0, 1, 2, {"k": "eq", "rows": ["326 × 3 = 978", "32.6 × 3 = 97.8", "3.26 × 3 = 9.78"]}]
  }
 }

@@ -229,10 +229,10 @@
   {
    "n": 26,
    "say": "There are 0 tenths.",
-   "ask": "What is 6 + 0.04 + 0.009?",
+   "ask": "What is 7 + 0.05 + 0.002?",
    "look_for": {
-    "right": "6.049 (0 in the tenths place)",
-    "mistake": "Writes 6.49: leaves out the 0 tenths, so the 4 moves into the tenths."
+    "right": "7.052 (0 in the tenths place)",
+    "mistake": "Writes 7.52: leaves out the 0 tenths, so the 5 moves into the tenths."
    }
   },
   {

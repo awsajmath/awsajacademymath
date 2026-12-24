@@ -1,0 +1,65 @@
+{
+ "id": "G3_Understand_the_numerators_of_non_unit_fractions",
+ "module": "g3_understand_the_numerators_of_non_unit_fractions",
+ "new": {
+  "youdo-2": {
+   "item": "dict(stars=1, prompt=\"Complete.\", svg=BAR(7, 4, w=300, h=120), work=LOTF(4, 7), a=\"4\")",
+   "num": {
+    "5": "4",
+    "6": "7"
+   },
+   "text": [
+    [
+     "sixth",
+     "seventh"
+    ],
+    [
+     "1, 2, 3, 4, 5",
+     "1, 2, 3, 4"
+    ],
+    [
+     "[[0, 4,",
+     "[[0, 3,"
+    ]
+   ],
+   "fix": [
+    [
+     "[\"1\", \"2\", \"3\", \"4\", \"4\", \"\"]",
+     "[\"1\", \"2\", \"3\", \"4\", \"\", \"\", \"\"]"
+    ],
+    [
+     "[&quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;4&quot;, &quot;&quot;]",
+     "[&quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;]"
+    ],
+    [
+     "[[0, 4, \"4 groups",
+     "[[0, 3, \"4 groups"
+    ],
+    [
+     "[[0, 4, &quot;4 groups",
+     "[[0, 3, &quot;4 groups"
+    ],
+    [
+     "Reteach tomorrow by counting in sevenths.",
+     "Count the shaded parts in sevenths."
+    ]
+   ],
+   "like": "exit-1",
+   "materials": "1 paper strip",
+   "sections": {
+    "Tier 2-3 access": "Smaller: 2 sevenths first. How many parts? Then 4 sevenths.",
+    "Watch for": "Writing 7. Response: “Count only the shaded parts.”",
+    "This shows": [
+     "If stuck",
+     "Reteach the prerequisite: 1 part of 7 equal parts is 1 seventh. Point to each shaded part and say “1 seventh”."
+    ]
+   },
+   "g3": {
+    "say": "Write how many groups of 1 seventh.",
+    "ask": "How many parts are shaded?",
+    "right": "4",
+    "mistake": "Writes 7: gives the number of parts in the whole."
+   }
+  }
+ }
+}

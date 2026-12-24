@@ -44,18 +44,18 @@
   {
    "id": "G5_Use_ratio_language-exit-2",
    "n": 2,
-   "prompt": "For every red cube, there are 3 green cubes. There are 12 green cubes. Find the number of red cubes.",
+   "prompt": "For every red cube, there are 5 green cubes. There are 30 green cubes. Find the number of red cubes.",
    "kind": "number",
    "answer_line": "There are ___ red cubes.",
-   "read_aloud": "Say: \"For every red cube, there are 3 green cubes. There are 12 green cubes. Find the number of red cubes.\"",
+   "read_aloud": "Say: \"For every red cube, there are 5 green cubes. There are 30 green cubes. Find the number of red cubes.\"",
    "ccss": "6.RP.A.1",
    "source_lesson": {
     "title": "Use ratio language",
     "url": "lessons/g5-use-ratio-language/",
     "problem": "Exit 2"
    },
-   "answer": "4",
-   "answer_full": "4",
+   "answer": "6",
+   "answer_full": "6",
    "work": "<p class=\"frame\">There are <span class=\"box\"></span> red cubes.</p>",
    "boxes": 1,
    "teacher": {

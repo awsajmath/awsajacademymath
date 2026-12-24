@@ -39,7 +39,7 @@ L = dict(
         dict(prompt="All the parts are shaded. Complete.", svg=vstack(SB(4, [4]), xeq([(None, None), "=", "1"], fs=36, write=True), gap=14), work="", a="4/4 = 1",
              notes="SAY: 'The whole is divided into 4 equal parts. All 4 are shaded.' Write 4/4. 'When the numerator and the denominator are the same, the fraction is 1 whole.'"),
         dict(prompt="Complete. Use the bar.", svg=vstack(SB(3, [1, 2]), xeq(["1", "=", (1, 3), "+", (None, None)], fs=36, write=True), gap=14), work="", a="2/3",
-             notes="DO: point to the yellow part: 1 third. 'How many thirds are left?' Count: 2. SAY: '1 = 1/3 + 2/3. Say it the other way: 1 = 2/3 + 1/3.'"),
+             notes="DO: point to the blue part: 1 third. 'How many thirds are left?' Count: 2. SAY: '1 = 1/3 + 2/3. Say it the other way: 1 = 2/3 + 1/3.'"),
         dict(prompt="Mo eats 3/7 of the dates. Dana eats the rest. Find the fraction Dana eats.", svg=vstack(SB(7, [3]), xeq([(3, 7), "+", (None, None), "=", "1"], fs=36, write=True), gap=14),
              work="", a="4/7",
              notes="THINK ALOUD: 'The whole bag is 1, that is 7 sevenths. Mo has 3 sevenths. How many more sevenths to make 7 sevenths?' 3 + 4 = 7. 'Dana eats 4/7.'"),
@@ -114,7 +114,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     watch="Students who stop at box 1. Response: “Do box 2 next. Then try box 3.”")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, partition, denominator.",
     point="1 whole is all its equal parts, so the numerators of the parts add to the denominator: 3 sevenths + 4 sevenths is 7 sevenths, 1 whole.",
-    ell="Pre-teach: whole (hands round the full bar), partition (cut the bar with your hand), denominator (point to the bottom number).",
+    ell="Pre-teach: whole (hands around the full bar), partition (cut the bar with your hand), denominator (point to the bottom number).",
     student="“I have 3 sevenths, so I need 4 more sevenths to make 1 whole.” Choral, partner, alone.",
     tier2="A paper strip folded into 7: color 3 parts one color and 4 parts another.")
 
@@ -133,9 +133,9 @@ for p, g in zip(L["prereq"], [
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem all the parts are shaded.", steps=["Count the equal parts: 4.", "Count the shaded parts: 4.", "Write 4 over 4.", "4 quarters is 1 whole."], tools=[FBT(4, 4)],
         point="Numerator and denominator the same: we have every part, so it is 1 whole.", say="“What do you notice when the numerator and denominator are the same?”",
-        student="“4/4 is 1 whole.”", ell="Gesture: hands round the full bar: “the whole”.", tier2="Fold a strip in 4 and color all 4.",
+        student="“4/4 is 1 whole.”", ell="Gesture: hands around the full bar: “the whole”.", tier2="Fold a strip in 4 and color all 4.",
         watch="Saying 4/4 is 4. Response: “Is it more than the bar? It is the whole bar: 1.”"),
-    _gd(intro="In this problem we split 1 whole into thirds.", steps=["1 third is yellow.", "Count the other parts: 2 thirds.", "Write 2 over 3.", "Say it both ways round."], tools=[FBT(3, 1)],
+    _gd(intro="In this problem we split 1 whole into thirds.", steps=["1 third is blue.", "Count the other parts: 2 thirds.", "Write 2 over 3.", "Say it both ways round."], tools=[FBT(3, 1)],
         point="1 = 1/3 + 2/3 because the 3 parts together are the whole bar.", say="“1 whole is 1 third and 2 thirds.”",
         student="“1 = 1/3 + 2/3. 1 = 2/3 + 1/3.”", ell="Frame: “1 whole is ___ and ___.”", tier2="Color a 3-part strip in 2 colors.",
         watch="Writing 2/6 (adds the denominators). Response: “The parts are still thirds.”"),

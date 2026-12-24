@@ -1,4 +1,4 @@
-"""Kindergarten · Subtraction - take away (How many left ).
+"""Kindergarten · Subtraction - take away (How many left).
 Sources: WRM Y1 Autumn Block 2 Step 15 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 lesson notes and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: First / Then / Now story bands,
 ten frames with the counters taken away crossed out, and rows of pictures to cross out, big and uncluttered for
@@ -74,7 +74,7 @@ L = dict(
     id="K_Subtraction_take_away_How_many_left", warm_h=30, check_h=48,
     tools=["tenframe", "counters", "partwhole", "cube"],
     grade="Kindergarten",
-    title="Subtraction - take away (How many left )",
+    title="Subtraction - take away (How many left)",
     ican="I can take away and write how many are left.",
     ccss="K.OA.A.2",
     wrm="WRM Year 1 · Autumn Block 2 · Step 15",
@@ -154,7 +154,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use smaller numbers (5 − 2) with cubes first, then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: story, cross out, count left, write whole − taken away = left. Leave the two-step story and Tariq's mistake (★★★, Extra Practice) until one take away is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 counters, cross out 2: 8 − 2 = 6. Shows: crosses out, counts what is left, writes the whole first.</li><li>Rashid: 3 − 7 = 4 is false, 7 − 3 = 4. Shows: knows the whole goes first. (The WRM True or false answer slide prints 7 − 4 = 3; 7 − 3 = 4 matches “eats 3”.)</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 counters, cross out 2: 8 − 2 = 6. Shows: crosses out, counts what is left, writes the whole first.</li></ul>
 <h4>Show call</h4><p>Show 7 counters and cross out 5: “Tell me the First, Then, Now story. What is the subtraction?” (7 − 5 = 2)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. More We Do and You Do are on the Extra Practice sheet.</p>
 <h4>Sentence stems</h4><p>“First there were ___. Then ___ were taken away. Now there are ___.” “___ − ___ = ___.”</p><h4>Support</h4><p>Ten frames, counters and cubes on the tables. Students cross out on the printed pictures.</p>""",
@@ -377,7 +377,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the missing number on a track.", steps=["Read 38, 39.", "After 39 comes a new ten: 40.", "Check: 40, then 41. Write 40."],
         point="After 9 ones we make a new ten: 3 tens and 9, then 4 tens.", ell="Frame: “After 39 comes 40.”", tier2="Count on along a hundred square from 38.",
         watch="Writing 30 or 310. Response: “3 tens and 9, 1 more makes 4 tens.”", tools=[{"k": "numbertrack", "from": 38, "to": 41, "hide": [40], "marker": 39}],
-        support=S(["Show 3 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 4 tens: 40."], ["Draw the track 38, 39, ___, 41.", "Hop on 1 from 39: 40."], "“1 more than 39 is 40.”",
+        support=S(["Show 3 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 4 tens: 40."], ["Draw the track 38, 39, ___, 41.", "Jump on 1 from 39: 40."], "“1 more than 39 is 40.”",
                   [{"k": "bundles", "tens": 3, "ones": 9}, {"k": "hundred", "window": [31, 50], "shade": [39]}])),
     _gd(intro="In this box we find the missing part.", steps=["The whole is 9.", "One part is 5.", "5 and 4 make 9. Write 4."],
         point="The 2 parts together make the whole: 5 and 4 make 9.", ell="Frame: “5 and 4 make 9.”", tier2="Put 9 counters on the whole. Move 5 to a part. Count the rest.",

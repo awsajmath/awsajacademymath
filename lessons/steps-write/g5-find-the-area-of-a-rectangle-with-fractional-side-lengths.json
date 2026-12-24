@@ -36,8 +36,8 @@
   "goal": "We find: (5 + 3) × 2.",
   "steps": [
    "Work out 5 + 3 first. It is inside the ( ): 8.",
-   "Then 8 × 2 = 16.",
-   "So (5 + 3) × 2 = 16."
+   "Then multiply 8 by 2.",
+   "So 8 × 2 = 16. (5 + 3) × 2 = 16."
   ],
   "why": "The ( ) tell us what to do first.",
   "say": [
@@ -50,316 +50,344 @@
  "exit-0": {
   "goal": "We find: the shaded area, 2/3 × 3/4.",
   "steps": [
-   "Draw a 1 unit square. Split it into 3 columns. Shade 2 in red.",
-   "Split it the other way into 4 rows. Shade 3 in blue.",
-   "Small parts in 1 square: 3 × 4 = 12.",
-   "Purple parts, shaded both ways: 2 × 3 = 6.",
-   "So the area is 6/12 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 3 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 4 equal rows. Shade 3 rows green.",
+   "Count the small parts in 1 square: 3 × 4. Count the parts with both colors: 2 × 3.",
+   "So 3 × 4 = 12 small parts. 2 × 3 = 6 parts with both colors. 2/3 × 3/4 = 6/12 square units."
   ],
-  "why": "The square is 1 whole cut into 12 equal parts, and 6 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 12 parts.",
-   "6 parts are purple.",
-   "The area is 6/12."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "6/12 square units (= 1/2).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "grid", "x": [3, 3], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "w"}]}, {"k": "grid", "x": [3, 3], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [2, 0], [2, 6], [0, 6]], "c": "o"}, {"p": [[2, 0], [4, 0], [4, 6], [2, 6]], "c": "o"}, {"p": [[4, 0], [6, 0], [6, 6], [4, 6]], "c": "w"}]}, {"k": "grid", "x": [3, 3], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [2, 0], [2, 6], [0, 6]], "c": "o"}, {"p": [[2, 0], [4, 0], [4, 6], [2, 6]], "c": "o"}, {"p": [[4, 0], [6, 0], [6, 6], [4, 6]], "c": "w"}, {"p": [[0, 0.0], [6, 0.0], [6, 1.5], [0, 1.5]], "c": "g"}, {"p": [[0, 1.5], [6, 1.5], [6, 3.0], [0, 3.0]], "c": "g"}, {"p": [[0, 3.0], [6, 3.0], [6, 4.5], [0, 4.5]], "c": "g"}, {"p": [[0, 4.5], [6, 4.5], [6, 6.0], [0, 6.0]], "c": "w"}]}, [{"k": "grid", "x": [3, 3], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [2, 0], [2, 6], [0, 6]], "c": "o"}, {"p": [[2, 0], [4, 0], [4, 6], [2, 6]], "c": "o"}, {"p": [[4, 0], [6, 0], [6, 6], [4, 6]], "c": "w"}, {"p": [[0, 0.0], [6, 0.0], [6, 1.5], [0, 1.5]], "c": "g"}, {"p": [[0, 1.5], [6, 1.5], [6, 3.0], [0, 3.0]], "c": "g"}, {"p": [[0, 3.0], [6, 3.0], [6, 4.5], [0, 4.5]], "c": "g"}, {"p": [[0, 4.5], [6, 4.5], [6, 6.0], [0, 6.0]], "c": "w"}]}, {"k": "eq", "rows": ["all parts: 3 × 4", "both colors: 2 × 3"], "size": 28}], [{"k": "grid", "x": [3, 3], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [2, 0], [2, 6], [0, 6]], "c": "o"}, {"p": [[2, 0], [4, 0], [4, 6], [2, 6]], "c": "o"}, {"p": [[4, 0], [6, 0], [6, 6], [4, 6]], "c": "w"}, {"p": [[0, 0.0], [6, 0.0], [6, 1.5], [0, 1.5]], "c": "g"}, {"p": [[0, 1.5], [6, 1.5], [6, 3.0], [0, 3.0]], "c": "g"}, {"p": [[0, 3.0], [6, 3.0], [6, 4.5], [0, 4.5]], "c": "g"}, {"p": [[0, 4.5], [6, 4.5], [6, 6.0], [0, 6.0]], "c": "w"}]}, {"k": "eq", "rows": ["2/3 × 3/4 = 6/12"]}]]
  },
  "exit-1": {
-  "goal": "We find: the area of the card.",
+  "goal": "We find: the area.",
   "steps": [
-   "The card's area is length × width: 3/5 × 1/2.",
-   "Draw a 1 m square. Split it into 5 columns. Shade 3 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 5 × 2 = 10.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/10 m²."
+   "Read the story two times.",
+   "Circle 3/5 and 1/2.",
+   "The area is length × width: 3/5 × 1/2. Draw a square, 1 m by 1 m.",
+   "Shade 3 of the 5 columns orange. Shade 1 of the 2 rows green.",
+   "Count the small parts in 1 square: 5 × 2. Count the parts with both colors: 3 × 1.",
+   "So 5 × 2 = 10 small parts. 3 × 1 = 3 parts with both colors. 3/5 × 1/2 = 3/10 m²."
   ],
-  "why": "The square is 1 whole cut into 10 equal parts, and 3 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 10 parts.",
-   "3 parts are purple.",
-   "The area is 3/10."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "3/10 m²."
+  "answer": "3/10 m².",
+  "keep": [0, {"k": "story", "nums": ["3/5 m", "1/2 m"], "q": "What is the area of the card?"}, 3, 5, 7, 7],
+  "seePics": [-1, -1, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 5], [0, 5]], "sides": ["3/5 m", "1/2 m", "", ""], "right": [0, 1, 2, 3], "c": "b"}]}, -1, -1, -1, -1, -1, -1]
  },
  "ido-0": {
   "goal": "We find: the shaded area, 1/2 × 1/3.",
   "steps": [
-   "Draw a 1 unit square. Split it into 2 columns. Shade 1 in red.",
-   "Split it the other way into 3 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 2 × 3 = 6.",
-   "Purple parts, shaded both ways: 1 × 1 = 1.",
-   "So the area is 1/6 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 2 equal columns. Shade 1 column orange.",
+   "Split it the other way into 3 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 2 × 3. Count the parts with both colors: 1 × 1.",
+   "So 2 × 3 = 6 small parts. 1 × 1 = 1 part with both colors. 1/2 × 1/3 = 1/6 square units."
   ],
-  "why": "The square is 1 whole cut into 6 equal parts, and 1 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 6 parts.",
-   "1 parts are purple.",
-   "The area is 1/6."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "1/6 square units."
+  "answer": "1/6 square units.",
+  "keep": [0, 1, 2, 4, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [0.0, 0], [0.0, 6], [-3.0, 6]], "c": "o"}, {"p": [[0.0, 0], [3.0, 0], [3.0, 6], [0.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["1/2"]}], -1, -1, -1, -1]
  },
  "ido-1": {
   "goal": "We find: the shaded area, 3/4 × 2/3.",
   "steps": [
-   "Draw a 1 unit square. Split it into 4 columns. Shade 3 in red.",
-   "Split it the other way into 3 rows. Shade 2 in blue.",
-   "Small parts in 1 square: 4 × 3 = 12.",
-   "Purple parts, shaded both ways: 3 × 2 = 6.",
-   "So the area is 6/12 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 3 equal rows. Shade 2 rows green.",
+   "Count the small parts in 1 square: 4 × 3. Count the parts with both colors: 3 × 2.",
+   "Divide the numerator and the denominator by 6.",
+   "So 4 × 3 = 12 small parts. 3 × 2 = 6 parts with both colors. 3/4 × 2/3 = 6/12 = 1/2 square units."
   ],
-  "why": "The square is 1 whole cut into 12 equal parts, and 6 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 12 parts.",
-   "6 parts are purple.",
-   "The area is 6/12."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "6/12 square units (= 1/2)."
+  "answer": "6/12 square units (= 1/2).",
+  "keep": [0, 1, 2, 4, {"k": "frac", "items": [[6, 12, "6/12"], [1, 2, "?"]]}, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-1.5, 0], [-1.5, 6], [-3.0, 6]], "c": "o"}, {"p": [[-1.5, 0], [0.0, 0], [0.0, 6], [-1.5, 6]], "c": "o"}, {"p": [[0.0, 0], [1.5, 0], [1.5, 6], [0.0, 6]], "c": "o"}, {"p": [[1.5, 0], [3.0, 0], [3.0, 6], [1.5, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["3/4"]}], -1, -1, -1, -1]
  },
  "ido-2": {
   "goal": "We find: the shaded area, 1 1/2 × 2/3.",
   "steps": [
-   "Draw 2 squares, each 1 by 1. Split each into 2 columns.",
-   "1 1/2 across is 3 columns. Shade them in red.",
-   "Split the squares into 3 rows. Shade 2 rows in blue.",
-   "Small parts in 1 square: 2 × 3 = 6.",
-   "Purple parts, shaded both ways: 3 × 2 = 6.",
-   "So the area is 6/6 = 1 square unit."
+   "Draw 2 squares in a row. Each square is 1 unit by 1 unit.",
+   "Split each square into 2 equal columns. Shade 3 columns orange: 1 1/2.",
+   "Split each square the other way into 3 equal rows. Shade 2 rows green.",
+   "Count the small parts in 1 square: 2 × 3. Count the parts with both colors: 3 × 2.",
+   "So 2 × 3 = 6 small parts. 3 × 2 = 6 parts with both colors. 1 1/2 × 2/3 = 6/6 = 1 square unit."
   ],
-  "why": "We name the parts by 1 unit square: 6 parts, and 6 are shaded.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 6 parts.",
-   "6 parts are purple.",
-   "6/6 is 1 whole."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "6/6 = 1 square unit."
+  "answer": "6/6 = 1 square unit.",
+  "keep": [0, 1, 2, 4, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 5], "noax": true, "polys": [{"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 5], "noax": true, "polys": [{"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [-2.5, 0], [-2.5, 5], [-5.0, 5]], "c": "o"}, {"p": [[-2.5, 0], [0.0, 0], [0.0, 5], [-2.5, 5]], "c": "o"}, {"p": [[0.0, 0], [2.5, 0], [2.5, 5], [0.0, 5]], "c": "o"}, {"p": [[2.5, 0], [5.0, 0], [5.0, 5], [2.5, 5]], "c": "w"}, {"p": [[-5.0, 0], [-5.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [0.0, 5], [0.0, 5]], "c": "w"}, {"p": [[5.0, 0], [5.0, 5], [5.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [5.0, 0], [5.0, 0]], "c": "w"}, {"p": [[-5.0, 5], [5.0, 5], [5.0, 5]], "c": "w"}]}, {"k": "eq", "rows": ["1 1/2"]}], -1, -1, -1, -1]
  },
  "pre-1": {
   "goal": "We find: 1/2 × 1/3.",
   "steps": [
-   "Shade 1/2 of a square one way, 1/3 the other way.",
-   "Multiply the denominators: 2 × 3 = 6 parts.",
-   "Multiply the numerators: 1 × 1 = 1 part shaded both ways.",
-   "So 1/2 × 1/3 is 1/6."
+   "Shade 1/2 of a square one way and 1/3 the other way.",
+   "Multiply the numerators: 1 × 1. Multiply the denominators: 2 × 3.",
+   "So 1 × 1 = 1 and 2 × 3 = 6. 1/2 × 1/3 = 1/6."
   ],
-  "why": "Halves and thirds cut the square into 6 equal parts; 1 is shaded both ways.",
+  "why": "The parts with both colors are the product. Their count is the numerators multiplied. The small parts in 1 square are the denominators multiplied.",
   "say": [
-   "2 × 3 = 6 parts.",
-   "1 part is shaded both ways.",
-   "The product is 1/6."
+   "Shade one way, then the other.",
+   "Multiply the numerators.",
+   "Multiply the denominators."
   ],
   "answer": "1/6."
  },
  "pre-2": {
   "goal": "We find: 3/4 × 2/5.",
   "steps": [
-   "Shade 3/4 of a square one way, 2/5 the other way.",
-   "Multiply the denominators: 4 × 5 = 20 parts.",
-   "Multiply the numerators: 3 × 2 = 6 parts shaded both ways.",
-   "So 3/4 × 2/5 is 6/20."
+   "Shade 3/4 of a square one way and 2/5 the other way.",
+   "Multiply the numerators: 3 × 2. Multiply the denominators: 4 × 5.",
+   "So 3 × 2 = 6 and 4 × 5 = 20. 3/4 × 2/5 = 6/20."
   ],
-  "why": "Fourths and fifths cut the square into 20 equal parts; 6 are shaded both ways.",
+  "why": "The parts with both colors are the product. Their count is the numerators multiplied. The small parts in 1 square are the denominators multiplied.",
   "say": [
-   "4 × 5 = 20 parts.",
-   "6 parts are shaded both ways.",
-   "The product is 6/20."
+   "Shade one way, then the other.",
+   "Multiply the numerators.",
+   "Multiply the denominators."
   ],
   "answer": "6/20."
  },
  "wedo-0": {
   "goal": "We find: the shaded area, 2/3 × 1/2.",
   "steps": [
-   "Draw a 1 unit square. Split it into 3 columns. Shade 2 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 3 × 2 = 6.",
-   "Purple parts, shaded both ways: 2 × 1 = 2.",
-   "So the area is 2/6 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 3 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 3 × 2. Count the parts with both colors: 2 × 1.",
+   "So 3 × 2 = 6 small parts. 2 × 1 = 2 parts with both colors. 2/3 × 1/2 = 2/6 square units."
   ],
-  "why": "The square is 1 whole cut into 6 equal parts, and 2 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 6 parts.",
-   "2 parts are purple.",
-   "The area is 2/6."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "2/6 square units."
+  "answer": "2/6 square units.",
+  "keep": [0, 1, 2, 4, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-1.0, 0], [-1.0, 6], [-3.0, 6]], "c": "o"}, {"p": [[-1.0, 0], [1.0, 0], [1.0, 6], [-1.0, 6]], "c": "o"}, {"p": [[1.0, 0], [3.0, 0], [3.0, 6], [1.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["2/3"]}], -1, -1, -1, -1]
  },
  "wedo-1": {
   "goal": "We find: the shaded area, 3/5 × 1/2.",
   "steps": [
-   "Draw a 1 unit square. Split it into 5 columns. Shade 3 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 5 × 2 = 10.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/10 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 5 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 5 × 2. Count the parts with both colors: 3 × 1.",
+   "So 5 × 2 = 10 small parts. 3 × 1 = 3 parts with both colors. 3/5 × 1/2 = 3/10 square units."
   ],
-  "why": "The square is 1 whole cut into 10 equal parts, and 3 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 10 parts.",
-   "3 parts are purple.",
-   "The area is 3/10."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "3/10 square units."
+  "answer": "3/10 square units.",
+  "keep": [0, 1, 2, 4, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-1.8, 0], [-1.8, 6], [-3.0, 6]], "c": "o"}, {"p": [[-1.8, 0], [-0.6, 0], [-0.6, 6], [-1.8, 6]], "c": "o"}, {"p": [[-0.6, 0], [0.6, 0], [0.6, 6], [-0.6, 6]], "c": "o"}, {"p": [[0.6, 0], [1.8, 0], [1.8, 6], [0.6, 6]], "c": "w"}, {"p": [[1.8, 0], [3.0, 0], [3.0, 6], [1.8, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["3/5"]}], -1, -1, -1, -1]
  },
  "wedo-2": {
-  "goal": "We find: the area of the tile.",
+  "goal": "We find: the area.",
   "steps": [
-   "The tile's area is length × width: 3/4 × 1/2.",
-   "Draw a 1 m square. Split it into 4 columns. Shade 3 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 4 × 2 = 8.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/8 m²."
+   "Read the story two times.",
+   "Circle 3/4 and 1/2.",
+   "The area is length × width: 3/4 × 1/2. Draw a square, 1 m by 1 m.",
+   "Shade 3 of the 4 columns orange. Shade 1 of the 2 rows green.",
+   "Count the small parts in 1 square: 4 × 2. Count the parts with both colors: 3 × 1.",
+   "So 4 × 2 = 8 small parts. 3 × 1 = 3 parts with both colors. 3/4 × 1/2 = 3/8 m²."
   ],
-  "why": "The square is 1 whole cut into 8 equal parts, and 3 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 8 parts.",
-   "3 parts are purple.",
-   "The area is 3/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "3/8 m²."
+  "answer": "3/8 m².",
+  "keep": [0, {"k": "story", "nums": ["3/4 m", "1/2 m"], "q": "What is the area of the tile?"}, 3, 5, 7, 7],
+  "seePics": [-1, -1, {"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 6], [0, 6]], "sides": ["3/4 m", "1/2 m", "", ""], "right": [0, 1, 2, 3], "c": "b"}]}, {"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-1.5, 0], [-1.5, 6], [-3.0, 6]], "c": "o"}, {"p": [[-1.5, 0], [0.0, 0], [0.0, 6], [-1.5, 6]], "c": "o"}, {"p": [[0.0, 0], [1.5, 0], [1.5, 6], [0.0, 6]], "c": "o"}, {"p": [[1.5, 0], [3.0, 0], [3.0, 6], [1.5, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["3/4"]}], -1, -1, -1, -1],
+  "makePics": [{"k": "grid", "x": [3, 3], "y": [0, 6], "noax": true, "polys": [{"p": [[0.0, 0], [1.5, 0], [1.5, 6], [0.0, 6]], "c": "o"}, {"p": [[1.5, 0], [3.0, 0], [3.0, 6], [1.5, 6]], "c": "o"}, {"p": [[3.0, 0], [4.5, 0], [4.5, 6], [3.0, 6]], "c": "o"}, {"p": [[4.5, 0], [6.0, 0], [6.0, 6], [4.5, 6]], "c": "w"}]}, {"k": "grid", "x": [3, 3], "y": [0, 6], "noax": true, "polys": [{"p": [[0.0, 0], [1.5, 0], [1.5, 6], [0.0, 6]], "c": "o"}, {"p": [[1.5, 0], [3.0, 0], [3.0, 6], [1.5, 6]], "c": "o"}, {"p": [[3.0, 0], [4.5, 0], [4.5, 6], [3.0, 6]], "c": "o"}, {"p": [[4.5, 0], [6.0, 0], [6.0, 6], [4.5, 6]], "c": "w"}, {"p": [[0, 0.0], [6, 0.0], [6, 3.0], [0, 3.0]], "c": "g"}]}, {"k": "grid", "x": [3, 3], "y": [0, 6], "noax": true, "polys": [{"p": [[0.0, 0], [1.5, 0], [1.5, 6], [0.0, 6]], "c": "o"}, {"p": [[1.5, 0], [3.0, 0], [3.0, 6], [1.5, 6]], "c": "o"}, {"p": [[3.0, 0], [4.5, 0], [4.5, 6], [3.0, 6]], "c": "o"}, {"p": [[4.5, 0], [6.0, 0], [6.0, 6], [4.5, 6]], "c": "w"}, {"p": [[0, 0.0], [6, 0.0], [6, 3.0], [0, 3.0]], "c": "g"}]}]
  },
  "wedo-3": {
   "goal": "We find: the shaded area, 1 1/4 × 1/2.",
   "steps": [
-   "Draw 2 squares, each 1 by 1. Split each into 4 columns.",
-   "1 1/4 across is 5 columns. Shade them in red.",
-   "Split the squares into 2 rows. Shade 1 row in blue.",
-   "Small parts in 1 square: 4 × 2 = 8.",
-   "Purple parts, shaded both ways: 5 × 1 = 5.",
-   "So the area is 5/8 square units."
+   "Draw 2 squares in a row. Each square is 1 unit by 1 unit.",
+   "Split each square into 4 equal columns. Shade 5 columns orange: 1 1/4.",
+   "Split each square the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 4 × 2. Count the parts with both colors: 5 × 1.",
+   "So 4 × 2 = 8 small parts. 5 × 1 = 5 parts with both colors. 1 1/4 × 1/2 = 5/8 square units."
   ],
-  "why": "We name the parts by 1 unit square: 8 parts, and 5 are shaded.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 8 parts.",
-   "5 parts are purple.",
-   "The area is 5/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "5/8 square units."
+  "answer": "5/8 square units.",
+  "keep": [0, 1, 2, 4, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 5], "noax": true, "polys": [{"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 5], "noax": true, "polys": [{"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [-3.75, 0], [-3.75, 5], [-5.0, 5]], "c": "o"}, {"p": [[-3.75, 0], [-2.5, 0], [-2.5, 5], [-3.75, 5]], "c": "o"}, {"p": [[-2.5, 0], [-1.25, 0], [-1.25, 5], [-2.5, 5]], "c": "o"}, {"p": [[-1.25, 0], [0.0, 0], [0.0, 5], [-1.25, 5]], "c": "o"}, {"p": [[0.0, 0], [1.25, 0], [1.25, 5], [0.0, 5]], "c": "o"}, {"p": [[1.25, 0], [2.5, 0], [2.5, 5], [1.25, 5]], "c": "w"}, {"p": [[2.5, 0], [3.75, 0], [3.75, 5], [2.5, 5]], "c": "w"}, {"p": [[3.75, 0], [5.0, 0], [5.0, 5], [3.75, 5]], "c": "w"}, {"p": [[-5.0, 0], [-5.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [0.0, 5], [0.0, 5]], "c": "w"}, {"p": [[5.0, 0], [5.0, 5], [5.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [5.0, 0], [5.0, 0]], "c": "w"}, {"p": [[-5.0, 5], [5.0, 5], [5.0, 5]], "c": "w"}]}, {"k": "eq", "rows": ["1 1/4"]}], -1, -1, -1, -1]
  },
  "youdo-0": {
   "goal": "We find: the shaded area, 1/2 × 1/4.",
   "steps": [
-   "Draw a 1 unit square. Split it into 2 columns. Shade 1 in red.",
-   "Split it the other way into 4 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 2 × 4 = 8.",
-   "Purple parts, shaded both ways: 1 × 1 = 1.",
-   "So the area is 1/8 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 2 equal columns. Shade 1 column orange.",
+   "Split it the other way into 4 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 2 × 4. Count the parts with both colors: 1 × 1.",
+   "So 2 × 4 = 8 small parts. 1 × 1 = 1 part with both colors. 1/2 × 1/4 = 1/8 square units."
   ],
-  "why": "The square is 1 whole cut into 8 equal parts, and 1 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 8 parts.",
-   "1 parts are purple.",
-   "The area is 1/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "1/8 square units."
+  "answer": "1/8 square units.",
+  "keep": [0, 1, 2, 4, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [0.0, 0], [0.0, 6], [-3.0, 6]], "c": "o"}, {"p": [[0.0, 0], [3.0, 0], [3.0, 6], [0.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["1/2"]}], -1, -1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: the shaded area, 2/3 × 1/3.",
   "steps": [
-   "Draw a 1 unit square. Split it into 3 columns. Shade 2 in red.",
-   "Split it the other way into 3 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 3 × 3 = 9.",
-   "Purple parts, shaded both ways: 2 × 1 = 2.",
-   "So the area is 2/9 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 3 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 3 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 3 × 3. Count the parts with both colors: 2 × 1.",
+   "So 3 × 3 = 9 small parts. 2 × 1 = 2 parts with both colors. 2/3 × 1/3 = 2/9 square units."
   ],
-  "why": "The square is 1 whole cut into 9 equal parts, and 2 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 9 parts.",
-   "2 parts are purple.",
-   "The area is 2/9."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "2/9 square units."
+  "answer": "2/9 square units.",
+  "keep": [0, 1, 2, 4, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-1.0, 0], [-1.0, 6], [-3.0, 6]], "c": "o"}, {"p": [[-1.0, 0], [1.0, 0], [1.0, 6], [-1.0, 6]], "c": "o"}, {"p": [[1.0, 0], [3.0, 0], [3.0, 6], [1.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["2/3"]}], -1, -1, -1, -1]
  },
  "youdo-2": {
   "goal": "We find: the shaded area, 3/4 × 1/2.",
   "steps": [
-   "Draw a 1 unit square. Split it into 4 columns. Shade 3 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 4 × 2 = 8.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/8 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 4 × 2. Count the parts with both colors: 3 × 1.",
+   "So 4 × 2 = 8 small parts. 3 × 1 = 3 parts with both colors. 3/4 × 1/2 = 3/8 square units."
   ],
-  "why": "The square is 1 whole cut into 8 equal parts, and 3 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 8 parts.",
-   "3 parts are purple.",
-   "The area is 3/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "3/8 square units."
+  "answer": "3/8 square units.",
+  "keep": [0, 1, 2, 4, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-1.5, 0], [-1.5, 6], [-3.0, 6]], "c": "o"}, {"p": [[-1.5, 0], [0.0, 0], [0.0, 6], [-1.5, 6]], "c": "o"}, {"p": [[0.0, 0], [1.5, 0], [1.5, 6], [0.0, 6]], "c": "o"}, {"p": [[1.5, 0], [3.0, 0], [3.0, 6], [1.5, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["3/4"]}], -1, -1, -1, -1]
  },
  "youdo-3": {
-  "goal": "We find: the area of the rectangle.",
+  "goal": "We find: the area.",
   "steps": [
-   "The rectangle's area is length × width: 2/5 × 1/2.",
-   "Draw a 1 m square. Split it into 5 columns. Shade 2 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 5 × 2 = 10.",
-   "Purple parts, shaded both ways: 2 × 1 = 2.",
-   "So the area is 2/10 m²."
+   "The area is length × width: 2/5 × 1/2. Draw a square, 1 m by 1 m. It is 1 whole.",
+   "Split it into 5 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 5 × 2. Count the parts with both colors: 2 × 1.",
+   "Divide the numerator and the denominator by 2.",
+   "So 5 × 2 = 10 small parts. 2 × 1 = 2 parts with both colors. 2/5 × 1/2 = 2/10 = 1/5 m²."
   ],
-  "why": "The square is 1 whole cut into 10 equal parts, and 2 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 10 parts.",
-   "2 parts are purple.",
-   "The area is 2/10."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "2/10 m² (= 1/5 m²).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [1, 2, 3, 5, {"k": "frac", "items": [[2, 10, "2/10", "o"], [1, 5, "?", "o"]]}, 5],
+  "seePics": [-1, {"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-1.8, 0], [-1.8, 6], [-3.0, 6]], "c": "o"}, {"p": [[-1.8, 0], [-0.6, 0], [-0.6, 6], [-1.8, 6]], "c": "o"}, {"p": [[-0.6, 0], [0.6, 0], [0.6, 6], [-0.6, 6]], "c": "w"}, {"p": [[0.6, 0], [1.8, 0], [1.8, 6], [0.6, 6]], "c": "w"}, {"p": [[1.8, 0], [3.0, 0], [3.0, 6], [1.8, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["2/5"]}], -1, -1, -1, -1]
  },
  "youdo-4": {
-  "goal": "We find: the area of the square.",
+  "goal": "We find: the area.",
   "steps": [
-   "The square's area is length × width: 3/4 × 3/4.",
-   "Draw a 1 ft square. Split it into 4 columns. Shade 3 in red.",
-   "Split it the other way into 4 rows. Shade 3 in blue.",
-   "Small parts in 1 square: 4 × 4 = 16.",
-   "Purple parts, shaded both ways: 3 × 3 = 9.",
-   "So the area is 9/16 ft²."
+   "The area is length × width: 3/4 × 3/4. Draw a square, 1 ft by 1 ft. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 4 equal rows. Shade 3 rows green.",
+   "Count the small parts in 1 square: 4 × 4. Count the parts with both colors: 3 × 3.",
+   "So 4 × 4 = 16 small parts. 3 × 3 = 9 parts with both colors. 3/4 × 3/4 = 9/16 ft²."
   ],
-  "why": "The square is 1 whole cut into 16 equal parts, and 9 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 16 parts.",
-   "9 parts are purple.",
-   "The area is 9/16."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "9/16 ft².",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [1, 2, 3, 5, 5],
+  "seePics": [-1, {"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-1.5, 0], [-1.5, 6], [-3.0, 6]], "c": "o"}, {"p": [[-1.5, 0], [0.0, 0], [0.0, 6], [-1.5, 6]], "c": "o"}, {"p": [[0.0, 0], [1.5, 0], [1.5, 6], [0.0, 6]], "c": "o"}, {"p": [[1.5, 0], [3.0, 0], [3.0, 6], [1.5, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["3/4"]}], -1, -1, -1, -1]
  },
  "youdo-5": {
   "goal": "We find: the shaded area, 4/5 × 2/3.",
   "steps": [
-   "Draw a 1 unit square. Split it into 5 columns. Shade 4 in red.",
-   "Split it the other way into 3 rows. Shade 2 in blue.",
-   "Small parts in 1 square: 5 × 3 = 15.",
-   "Purple parts, shaded both ways: 4 × 2 = 8.",
-   "So the area is 8/15 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 5 equal columns. Shade 4 columns orange.",
+   "Split it the other way into 3 equal rows. Shade 2 rows green.",
+   "Count the small parts in 1 square: 5 × 3. Count the parts with both colors: 4 × 2.",
+   "So 5 × 3 = 15 small parts. 4 × 2 = 8 parts with both colors. 4/5 × 2/3 = 8/15 square units."
   ],
-  "why": "The square is 1 whole cut into 15 equal parts, and 8 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 15 parts.",
-   "8 parts are purple.",
-   "The area is 8/15."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "8/15 square units."
+  "answer": "8/15 square units.",
+  "keep": [0, 1, 2, 4, 4],
+  "seePics": [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 6], "noax": true, "polys": [{"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [-1.8, 0], [-1.8, 6], [-3.0, 6]], "c": "o"}, {"p": [[-1.8, 0], [-0.6, 0], [-0.6, 6], [-1.8, 6]], "c": "o"}, {"p": [[-0.6, 0], [0.6, 0], [0.6, 6], [-0.6, 6]], "c": "o"}, {"p": [[0.6, 0], [1.8, 0], [1.8, 6], [0.6, 6]], "c": "o"}, {"p": [[1.8, 0], [3.0, 0], [3.0, 6], [1.8, 6]], "c": "w"}, {"p": [[-3.0, 0], [-3.0, 6], [-3.0, 6]], "c": "w"}, {"p": [[3.0, 0], [3.0, 6], [3.0, 6]], "c": "w"}, {"p": [[-3.0, 0], [3.0, 0], [3.0, 0]], "c": "w"}, {"p": [[-3.0, 6], [3.0, 6], [3.0, 6]], "c": "w"}]}, {"k": "eq", "rows": ["4/5"]}], -1, -1, -1, -1]
  },
  "youdo-6": {
-  "goal": "We find: the area of the mat.",
+  "goal": "We find: the area.",
   "steps": [
-   "The mat's area is length × width: 1 1/2 × 1/2.",
-   "Draw 2 squares, each 1 m by 1 m. Split each into 2 columns.",
-   "1 1/2 across is 3 columns: red. 1/2 down is 1 row: blue.",
-   "Small parts in 1 square: 2 × 2 = 4.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/4 m²."
+   "Read the story two times.",
+   "Circle 1 1/2 and 1/2.",
+   "The area is length × width: 1 1/2 × 1/2. Draw 2 squares in a row, each 1 m by 1 m.",
+   "Shade 3 halves orange: 1 1/2. Shade 1 of the 2 rows green.",
+   "Count the small parts in 1 square: 2 × 2. Count the parts with both colors: 3 × 1.",
+   "So 2 × 2 = 4 small parts. 3 × 1 = 3 parts with both colors. 1 1/2 × 1/2 = 3/4 m²."
   ],
-  "why": "1 1/2 is 3 halves, so 3 halves times 1 half is 3 fourths.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 4 parts.",
-   "3 parts are purple.",
-   "The area is 3/4 m²."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
-  "answer": "3/4 m² (3 halves times 1 half is 3/4)."
+  "answer": "3/4 m² (3 halves times 1 half is 3/4).",
+  "keep": [0, {"k": "story", "nums": ["1 1/2 m", "1/2 m"], "q": "What is the area of the mat?"}, 3, 5, 7, 7],
+  "seePics": [-1, -1, {"k": "shape", "shapes": [{"p": [[0, 0], [15, 0], [15, 5], [0, 5]], "sides": ["1 1/2 m", "1/2 m", "", ""], "right": [0, 1, 2, 3], "c": "b"}]}, {"k": "grid", "x": [0, 0], "y": [0, 5], "noax": true, "polys": [{"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}]}, [{"k": "grid", "x": [0, 0], "y": [0, 5], "noax": true, "polys": [{"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [0.0, 0], [0.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [5.0, 0], [5.0, 5], [0.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [-2.5, 0], [-2.5, 5], [-5.0, 5]], "c": "o"}, {"p": [[-2.5, 0], [0.0, 0], [0.0, 5], [-2.5, 5]], "c": "o"}, {"p": [[0.0, 0], [2.5, 0], [2.5, 5], [0.0, 5]], "c": "o"}, {"p": [[2.5, 0], [5.0, 0], [5.0, 5], [2.5, 5]], "c": "w"}, {"p": [[-5.0, 0], [-5.0, 5], [-5.0, 5]], "c": "w"}, {"p": [[0.0, 0], [0.0, 5], [0.0, 5]], "c": "w"}, {"p": [[5.0, 0], [5.0, 5], [5.0, 5]], "c": "w"}, {"p": [[-5.0, 0], [5.0, 0], [5.0, 0]], "c": "w"}, {"p": [[-5.0, 5], [5.0, 5], [5.0, 5]], "c": "w"}]}, {"k": "eq", "rows": ["1 1/2"]}], -1, -1, -1, -1]
  },
  "warm-1": {
   "goal": "We find: 5/6 − 2/6.",
@@ -375,5 +403,58 @@
    "The denominator stays 6."
   ],
   "answer": "3/6"
+ },
+ "pre-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The rectangle is 4 cm long and 3 cm wide.",
+   "1 row has 4 squares. There are 3 rows.",
+   "Multiply the squares in 1 row by the rows.",
+   "So 4 × 3 = 12. The area is 12 cm²."
+  ],
+  "why": "Area tells how many 1 cm squares cover the rectangle.",
+  "say": [
+   "3 rows of 4 squares.",
+   "Length times width.",
+   "The unit is square cm."
+  ],
+  "answer": "The area is 12 cm².",
+  "pic": {
+   "fp": "ui4ejn",
+   "see": [
+    ["Look at the rectangle. It is 4 cm long and 3 cm wide.", {"k": "own", "marks": [["path", "M154,130 H334", "r"], ["path", "M154,10 V130", "b"]]}],
+    ["Cut it into 1 cm squares. 1 row has 4 squares. There are 3 rows.", [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 4, "top": "4 cm", "side": "3 cm"}]],
+    ["So multiply the squares in 1 row by the rows. Write cm².", [{"k": "own", "marks": [], "h": 130}, {"k": "eq", "rows": ["4 × 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which area is bigger, A or B, or are they the same?",
+  "steps": [
+   "Area of A: 1/2 × 1/2 = 1/4. A is 1/4 m².",
+   "Area of B: multiply 1/4 by 1.",
+   "So 1/4 × 1 = 1/4. B is 1/4 m² too. Circle the same."
+  ],
+  "why": "Rectangles with different shapes can have the same area.",
+  "say": [
+   "A is 1 fourth square m.",
+   "B is 1 fourth square m.",
+   "The areas are the same."
+  ],
+  "answer": "The same. Both areas are 1/4 m².",
+  "pic": {
+   "fp": "168qzeh",
+   "make": [
+    ["Take 2 paper squares. Each is 1 m by 1 m. Fold each into 4 by 4 small squares.", {"k": "gk", "p": [["row", ["grid", 4, 4, {"f": []}], ["grid", 4, 4, {"f": []}]]]}],
+    ["Each small square is 1/4 m by 1/4 m. Color A on the first: 1/2 m by 1/2 m.", {"k": "gk", "p": [["row", ["grid", 4, 4, {"f": [[0, 0, "g"], [0, 1, "g"], [1, 0, "g"], [1, 1, "g"]]}], ["grid", 4, 4, {"f": []}]]]}],
+    ["Color B on the second: 1/4 m by 1 m. Count the small squares in A and in B.", {"k": "gk", "p": [["row", ["grid", 4, 4, {"f": [[0, 0, "g"], [0, 1, "g"], [1, 0, "g"], [1, 1, "g"]]}], ["grid", 4, 4, {"f": [[0, 0, "b"]]}]]]}]
+   ],
+   "see": [
+    ["Look at A and B. A is 1/2 m by 1/2 m. B is 1/4 m by 1 m. The shapes are different.", {"k": "own", "marks": []}],
+    ["Cut A into small squares. 1/2 m is 2 fourths, 2/4 m. Each small square is 1/4 m by 1/4 m.", {"k": "own", "marks": [["line", 219, 10, 219, 54, "r"], ["line", 219, 98, 219, 140, "r"], ["line", 154, 75, 198, 75, "r"], ["line", 240, 75, 284, 75, "r"]]}],
+    ["Cut B into the same small squares. 1 m is 4 fourths, 4/4 m.", {"k": "own", "marks": [["line", 219, 10, 219, 54, "r"], ["line", 219, 98, 219, 140, "r"], ["line", 154, 75, 198, 75, "r"], ["line", 240, 75, 284, 75, "r"], ["line", 547, 10, 547, 75, "r"], ["line", 677, 10, 677, 75, "r"], ["line", 612, 10, 612, 24, "r"], ["line", 612, 65, 612, 75, "r"]]}],
+    ["So count the small squares in A and in B. Circle A, B or the same.", [{"k": "own", "marks": [["line", 219, 10, 219, 54, "r"], ["line", 219, 98, 219, 140, "r"], ["line", 154, 75, 198, 75, "r"], ["line", 240, 75, 284, 75, "r"], ["line", 547, 10, 547, 75, "r"], ["line", 677, 10, 677, 75, "r"], ["line", 612, 10, 612, 24, "r"], ["line", 612, 65, 612, 75, "r"]]}, {"k": "cards", "items": ["A", "B", "the same"]}]]
+   ]
+  }
  }
 }

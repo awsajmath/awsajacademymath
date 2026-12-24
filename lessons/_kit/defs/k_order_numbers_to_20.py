@@ -56,7 +56,7 @@ L = dict(
              work=SL, a="0, 15, 19",
              notes="Partners write the number under each word first. ASK: 'Zero is nothing at all. Is it the smallest?' Yes. Then 15, then 19."),
         dict(prompt="Do all the numbers have a ten? Write them in order, smallest first.", svg=nc(named([("8", 8), ("17", 17), ("14", 14)], cell=22)),
-             work=SL, a="8, 14, 17",
+             work=SL, a="No, 8 has no ten. 8, 14, 17",
              notes="ASK: 'Which number has no ten?' 8: it is the smallest. 'Now 17 and 14: both have a ten. Compare the ones.' 14, then 17."),
         dict(prompt="Fatima writes numbers from greatest to smallest. What could the missing number be?", svg=cards([17, None, 13]),
              work=big("{B}"), a="14, 15 or 16 (any one)",
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says 0 is not a number:</b> “Zero is none at all. It is the smallest.”</li><li><b>Picks 17 for the missing number:</b> “It must be smaller than 17.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 20 number line and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the greatest and the smallest, then order 3 numbers both ways. Leave the word cards and the missing-counters problem (★★★) until ordering is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>16, 17, 18: orders smallest first.</li><li>20, 19, 9: orders greatest first.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>16, 17, 18: orders smallest first.</li></ul>
 <h4>Show call</h4><p>Ring 4, 11 and 7 on the 0 to 20 line. “Which is greatest? Which is smallest? Order them, greatest first.” (11, 7, 4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is the greatest.” “___ is the smallest.” “In order: ___, ___, ___.”</p><h4>Support</h4><p>A 0 to 20 number line, ten frames and cubes on the tables.</p>""",

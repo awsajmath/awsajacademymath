@@ -124,7 +124,8 @@
    "58 and 42 make 100.",
    "42 cm is 0.42 m."
   ],
-  "answer": "42 cm is left: 0.42 m."
+  "answer": "42 cm is left: 0.42 m.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[100, "100 cm", "r"]]]], {"top": "1 m"}], ["eq", "1 cm = 0.01 m", 32]]}, {"k": "gk", "p": [["bar", [["", [[36, "36 cm", "r"], [22, "22 cm", "b"], [42, "?", "e"]]]], {"top": "100 cm"}], ["eq", "36 + 22 = {b:58} cm", 32]]}, {"k": "gk", "p": [["nl", 50, 100, 10, {"j": [[58, 100, "+?"]], "m": {"58": "r", "100": "k"}, "l": [50, 70, 80, 90]}], ["eq", "58 + [?] = 100", 32]]}, {"k": "gk", "p": [["bar", [["", [[58, "58 cm", "p"], [42, "42 cm", "b"]]]], {"top": "100 cm = 1 m"}], ["eq", "42 cm = {b:0.42} m", 36]]}]
  },
  "youdo-0": {
   "goal": "We find: the shaded part and the white part as decimals.",
@@ -188,7 +189,10 @@
    "45 and 55 make 100.",
    "QR 0.55 is left."
   ],
-  "answer": "QR 0.55"
+  "answer": "QR 0.55",
+  "keep": [{"k": "eq", "rows": ["QR 0.45 = 45 dh", "QR 1 = 100 dh"]}, {"k": "open", "stops": ["QR 0.45", "QR 1"], "jumps": []}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"]]}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"], [0, 2, "55 dh", "b"]]}],
+  "seePics": [{"k": "eq", "rows": ["QR 0.45 = 45 dh"]}, -1, -1, -1, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "?"], [1, 2, "?"], [0, 2, "?", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 0.45", "QR 1"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "QR 0.45 → QR 0.50", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "QR 0.45 → QR 1", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-0": {
   "goal": "We find: 0.34 + ? = 1, as a decimal and as fractions.",
@@ -204,7 +208,8 @@
    "0.34 and 0.66 make 1."
   ],
   "answer": "0.34 + 0.66 = 1, and 34/100 + 66/100 = 1.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 34, "names": ["0.34"]}, {"k": "sq100", "n": 34, "names": ["100 squares"]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[34, "34", "r"]], "jumps": [[34, 40, "+6"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}, [{"k": "sq100", "n": 34, "n2": 66}, {"k": "eq", "rows": ["0.34 + 0.66 = 1", "34/100 + 66/100 = 1"], "size": 30}]]
  },
  "youdo-2": {
   "goal": "We find: 40/100 + ?/100 = 1.",
@@ -252,7 +257,8 @@
    "Do not mix tenths and hundredths."
   ],
   "answer": "0.4 + 0.6 and 0.37 + 0.63 make 1 whole.",
-  "note": "The card's choice list runs together in the lesson text (\"0.4 + 0.60.04 + 0.6...\"); read with the guide and key."
+  "note": "The card's choice list runs together in the lesson text (\"0.4 + 0.60.04 + 0.6...\"); read with the guide and key.",
+  "keep": [0, 1, 2, 3, {"k": "cards", "items": ["0.4 + 0.6", "0.04 + 0.6", "0.37 + 0.63", "0.5 + 0.05"], "now": [0, 2], "dim": [1, 3], "w": 2}]
  },
  "youdo-7": {
   "goal": "We find: 0.25 + 0.25 + ? = 1.",
@@ -331,5 +337,53 @@
    "It is 8:15."
   ],
   "answer": "The time is 8:15 (quarter past 8)."
+ },
+ "warm-0": {
+  "goal": "We find: 45 + 38 = ?",
+  "steps": [
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 5 + 8 = 13.",
+   "Put them together: 70 + 13.",
+   "So 45 + 38 = 83."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "45 + 38 = 83."
+  ],
+  "answer": "45 + 38 = 83.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"], ["3", "8"]], {"names": [" ", "+"], "hl": 0}], ["eq", "40 + 30 = {b:70}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"], ["3", "8"]], {"names": [" ", "+"], "hl": 1}], ["eq", "5 + 8 = {b:13}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"], ["3", "8"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 13 = [?]", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"], ["3", "8"], ["8", "3"]], {"names": [" ", "+", "="]}], ["eq", "45 + 38 = {b:83}", 36]]}]
+ },
+ "pre-0": {
+  "goal": "We find: 60 + ? = 100",
+  "steps": [
+   "60 is 6 tens. 100 is 10 tens.",
+   "6 + 4 = 10. We need 4 tens.",
+   "So 60 + 40 = 100."
+  ],
+  "why": "60 and 40 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 40.",
+   "60 + 40 = 100."
+  ],
+  "answer": "60 + 40 = 100."
+ },
+ "youdo-8": {
+  "goal": "We find: how much string is left, in cm and m.",
+  "steps": [
+   "1 m is 100 cm. 1 cm is 1 hundredth of 1 m.",
+   "Sara cuts 28 cm and 34 cm: 28 + 34 = 62 cm.",
+   "Count on from 62 cm to 100 cm.",
+   "So 38 cm is left: 0.38 m."
+  ],
+  "why": "62 cm and 38 cm make 100 cm, 1 m.",
+  "say": [
+   "1 m is 100 cm.",
+   "62 and 38 make 100.",
+   "38 cm is 0.38 m."
+  ],
+  "answer": "38 cm is left: 0.38 m.",
+  "ask": "Sara has 1 m of string (100 cm). Sara cuts 28 cm for Dana. Sara cuts 34 cm for Ali. How much string is left? // [38] cm = [0.38] m",
+  "pic": {"fp": "1xgnn4r", "first": true, "make": [["Take a string of 1 m. It is 100 cm long.", {"k": "bar", "rows": [{"parts": [[100, "", "o"]], "top": "1 m = 100 cm"}]}], ["Cut off 28 cm for Dana.", {"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [72, "", "w"]], "top": "1 m = 100 cm"}]}], ["Cut off 34 cm for Ali. How much string is left?", {"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}]], "see": [["Draw a bar for the string. The whole is 1 m, or 100 cm.", {"k": "bar", "rows": [{"parts": [[100, "", "w"]], "top": "1 m = 100 cm"}]}], ["Mark Dana's 28 cm and Ali's 34 cm. The rest is what is left.", {"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}], ["Join the 2 parts that Sara cut. How long are they together?", {"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm", "under": [[0, 1, "?"]]}]}], ["So take that away from 100 cm. Write what is left in cm and in m.", [{"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["? cm = ? m"]}]]], "write": [[{"k": "bar", "rows": [{"parts": [[100, "", "w"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["1 cm = 1/100 m = 0.01 m"]}], [{"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["28 + 34 = 62"]}], [{"k": "bar", "rows": [{"parts": [[62, "62 cm", "p"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["62 + ? = 100"]}], [{"k": "bar", "rows": [{"parts": [[62, "62 cm", "p"], [38, "38 cm", "g"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["38 cm = 0.38 m"]}]]}
  }
 }

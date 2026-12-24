@@ -135,7 +135,7 @@ L["learn_guide"] = _gd(point="Round to the nearer multiple of 100. Halfway (…5
                        tier2="Model on the line first, not a rule. Keep the line visible while students say the stem.")
 for p, g in zip(L["ido"], [
     _gd(point="130 is closer to 100: 3 jumps back, 7 jumps on.", say="“130 is between 100 and 200. It is closer to 100.”", steps="1. Find the two hundreds. 2. Find halfway (150). 3. Before or after halfway? 4. Say the stem.",
-        student="“130 rounded to the nearest 100 is 100.”", ell="Point to 100, 200, then the arrow; choral echo.", tier2="Hop a finger along the jumps of 10.",
+        student="“130 rounded to the nearest 100 is 100.”", ell="Point to 100, 200, then the arrow; choral echo.", tier2="Jump a finger along the jumps of 10.",
         watch="Answering 130 or 140. Response: “Nearest 100: the answer ends in 00.”"),
     _gd(point="270 is after halfway: 300.", say="“Before or after 250?”", ell="Gesture: point to the closer end.", tier2="Forced choice: “200 or 300?”",
         watch="Answering 200 (reads the hundreds digit). Response: “270 is past halfway.”"),
@@ -156,7 +156,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="230 is before halfway: 200.", steps="1. The two hundreds: 200 and 300. 2. Before or after the red 250? 3. Before: 200.", tell="“Your answer must end in 00.”",
         ell="Frame: “230 rounds to ___.”", tier2="Count the jumps each way.", watch="Writing 230 or 300. Response: “Which end is closer?”"),
     _gd(point="580 is after halfway: 600.", steps="1. The two hundreds: 500 and 600. 2. Before or after 550? 3. After: 600.", tell="“Look at the red halfway mark.”",
-        ell="Point to the closer end and say it.", tier2="Hop back and on with a finger.", watch="Writing 500. Response: “580 is past 550.”"),
+        ell="Point to the closer end and say it.", tier2="Jump back and on with a finger.", watch="Writing 500. Response: “580 is past 550.”"),
     _gd(point="750 is exactly halfway: 800.", steps="1. The two hundreds: 700 and 800. 2. 750 is on halfway. 3. Halfway goes to the next hundred.", tell="“On halfway? Go to the next hundred.”",
         ell="Say the rule aloud.", tier2="Point to the red mark.", watch="Writing 700. Response: “Halfway goes to the next one.”"),
     _gd(point="★★ The tens digit: 0 to 4 back, 5 to 9 on.", steps="1. Find the two hundreds. 2. Check the tens digit. 3. Write the closer hundred.", tell="“Look at the tens, not the ones.”",

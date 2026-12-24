@@ -201,7 +201,7 @@ attach(L, {
           tell="“Do not skip a ball.”", tools=[OB("ball", 6)]),
         N("In this problem the front is on the right.", "Start at the flag on the right: purple 1st, yellow 2nd, blue 3rd, green 4th.",
           ["Find the flag: right.", "Point from the right: 1st to 4th.", "Circle 4th."], "Frame: “The green cube is 4th.”",
-          "Turn round so the flag is in front of you.", "Circling 2nd (counts from the left). Response: “Where is the flag?”",
+          "Turn around so the flag is in front of you.", "Circling 2nd (counts from the left). Response: “Where is the flag?”",
           tell="“Look for the flag first.”", tools=[LINE("cube", "purple", "yellow", "blue", "green", "red")]),
         N("In this problem we draw shapes in order.", "1st is next to the flag. Then 2nd, then 3rd.",
           ["Draw a circle in the 1st box.", "Draw a square in the 2nd box.", "Draw a triangle in the 3rd box."],

@@ -135,7 +135,7 @@
 .hm-todayas .hm-k{margin:4px 0 0;color:#B3261E}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hm-todayas .hm-k{color:#F28B82}}
 .hm-todayas ul{list-style:none;margin:0;padding:0}
-.hm-parts{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9995;width:min(820px,96vw);max-height:92vh;overflow:auto;background:var(--paper);color:var(--ink);border-radius:18px;box-shadow:0 20px 60px rgba(20,16,12,.35);padding-bottom:10px}
+.hm-parts{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9995;width:min(820px,96%);max-height:92%;overflow:auto;background:var(--paper);color:var(--ink);border-radius:18px;box-shadow:0 20px 60px rgba(20,16,12,.35);padding-bottom:10px}
 .hm-pt{display:flex;flex-direction:column;flex:1;min-width:0}
 .hm-pt b{font-size:22px}
 .hm-pt small{font-size:15px;color:var(--ink-2)}
@@ -311,7 +311,7 @@
 .hm2-fine{font-size:15px;color:var(--ink-2);margin:6px 0 0}
 /* Your path: the joined dots */
 .hm2-dots{display:inline-flex;align-items:center;flex:none}
-.hm2-dots i{position:relative;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:2.5px solid #1A1614;background:#fff;font:700 12px/1 "JetBrains Mono",monospace;font-style:normal;color:#8A7F6D;border-color:#C9BFAE;margin-left:12px}
+.hm2-dots i{position:relative;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:2.5px solid #1A1614;background:#fff;font:700 12px/1 "JetBrains Mono",monospace;font-style:normal;color:#6B6158;border-color:#C9BFAE;margin-left:12px}
 .hm2-dots i:first-child{margin-left:0}
 .hm2-dots i:not(:first-child)::before{content:"";position:absolute;right:100%;top:50%;width:14px;height:2.5px;margin-top:-1.25px;background:#C9BFAE}
 .hm2-dots i.done{background:#1A1614;border-color:#1A1614;color:#fff}
@@ -336,19 +336,6 @@
 .hm2-step.now{border:3px solid #1A1614;background:#FFF6DD;box-shadow:0 0 0 3px #F6C96A}
 .hm2-step.now .hm2-sn i{background:#F6C96A}
 .hm2-step>.hm2-black{margin:0 10px 10px;min-height:44px;font-size:16px}
-.hm2-step.form form{padding:7px 10px;display:flex;flex-direction:column;gap:6px}
-.hm2-who{display:flex;gap:8px;align-items:center}
-.hm2-who .hm-name{flex:1 1 140px;min-width:100px;min-height:44px;font-size:17px;padding:0 10px}
-.hm2-who .hm2-sn{flex:none;align-items:center}
-.hm2-who .hm-grades{flex-wrap:nowrap}
-.hm2-who .hm2-gold{min-height:44px;padding:0 12px;font-size:16px;margin-left:auto}
-.hm2-ms{margin-left:auto;min-height:40px}
-.hm2-path[data-hm2-path=new]{padding-top:6px;margin-top:0}
-.hm2-path[data-hm2-path=new] .hm2-pk{margin-bottom:4px}
-.hm2-who .hm-grades{gap:5px}
-.hm2-who .hm-grades button{min-width:44px;min-height:44px;font-size:16px}
-.hm2-whogo{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.hm2-whogo .hm2-gold{min-height:46px}
 .hm2-loop{font-size:14px;color:var(--ink-2);margin:6px 2px 0}
 /* the slim line */
 .hm2-path.slim{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:2.5px solid #1A1614;border-radius:12px;background:#fff;padding:6px 12px;margin:2px 0 12px}
@@ -378,6 +365,7 @@
 .hm2-apb small{font-size:14.5px;color:var(--ink-2)}
 .hm2-asec{padding:9px 12px;border-bottom:2px solid #E5DCCB;display:flex;flex-direction:column;gap:6px}
 .hm2-asec small{font-size:15px;color:var(--ink-2)}
+.hm2 .ab3-p small,.hm2-cb .ab3-p small,.hm2-asec .ab3-p small{font-size:12px;color:inherit}   /* PRINT / SHOW / CHECK stay white on their dark buttons */
 .hm2-ak{margin:0;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
 .hm2-at{font-size:18px;line-height:1.25}
 .hm2-abtns{display:flex;gap:8px;flex-wrap:wrap}
@@ -390,26 +378,25 @@
 .hm2-afoot{font:inherit;font-size:16px;font-weight:800;text-align:left;background:#1A1614;color:#fff;border:0;padding:0 12px;min-height:46px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .hm2-more{font-size:16px;margin:10px 0 0}
 /* the two pathway panels */
-.hm2-lessons{padding:18px 40px 8px;background:var(--paper)}
-.hm2-lh{font-size:34px;margin:0 0 12px}
-.hm2-panel{background:#F6EEDC;border:3px solid #1A1614;border-radius:16px;overflow:hidden;margin:0 0 16px}
+.hm2-lessons{padding:20px 40px 4px;background:var(--paper)}
+.hm2-panel{background:#F6EEDC;border:3px solid #1A1614;border-radius:16px;overflow:hidden;margin:0 0 12px}
 .hm2-ph{background:#1A1614;color:#fff;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:10px 18px}
-.hm2-ph b{font-size:23px;font-weight:800}
-.hm2-ph span{font-size:16px;color:#E9DFCB}
-.hm2-pb{padding:14px}
+.hm2-ph>b{font-size:23px;font-weight:800}
+.hm2-ph>span{font-size:16px;color:#E9DFCB}
+.hm2-pb{padding:12px 14px}
 .hm2-pb #maTiles + p{display:none}
-.hm2-pb #maBanner{background:#fff;border:2px solid #1A1614}
 .hm2-pick{font-size:16px;color:var(--ink-2);margin:0 0 6px}
 /* the footer */
 .hm2-foot{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 40px 18px;background:var(--bg);border-top:1px solid var(--line)}
 .hm2-fa{display:flex;align-items:center;gap:10px;margin-right:auto}
 .hm2-fa i{display:grid;place-items:center;width:28px;height:28px;border-radius:5px;background:#1A1614;color:#F6C96A;font-weight:800;font-style:normal}
 .hm2-fa .mono{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.hm2-copy{flex-basis:100%;text-align:center;font-size:11px;color:var(--ink-3)}
 .hm2-foot nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .hm2-foot nav button{font:inherit;font-size:15.5px;font-weight:600;background:none;border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px;padding:0 8px}
 .hm2-about{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2.5px solid #2E7D32;border-radius:999px;font-weight:800;color:var(--ink);text-decoration:underline;text-underline-offset:3px;margin-left:6px}
 /* a step's guidance panel */
-.hm2-help{position:fixed;z-index:9995;left:50%;top:12vh;transform:translateX(-50%);width:min(620px,94vw);max-height:76vh;overflow:auto;background:#F6EEDC;border:3px solid #1A1614;border-radius:16px;box-shadow:8px 8px 0 #1A1614}
+.hm2-help{position:fixed;z-index:9995;left:50%;top:12%;transform:translateX(-50%);width:min(620px,94%);max-height:76%;overflow:auto;background:#F6EEDC;border:3px solid #1A1614;border-radius:16px;box-shadow:8px 8px 0 #1A1614}
 .hm2-helph{display:flex;align-items:center;gap:12px;background:#1A1614;color:#fff;padding:10px 14px}
 .hm2-helph i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#F6C96A;color:#1A1614;font:800 16px/1 "JetBrains Mono",monospace;font-style:normal;flex:none}
 .hm2-helph b{font-size:20px;flex:1}
@@ -494,13 +481,15 @@ html.hm2-lock{overflow:hidden}
 .hm2-exg.s2 i{border:3px solid #B3261E;box-shadow:0 0 0 2px #fff,0 0 0 4px #B3261E}
 .hm2-exg.s2 small{color:#B3261E}
 .hm2-exg.s0 i{opacity:.35}
-.hm2-exg.s0 small{color:#8A7F6D;font-weight:500}
+.hm2-exg.s0 small{color:#6B6158;font-weight:500}
 .hm2-exr{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end}
 .hm2-exr b{font-family:"Archivo",sans-serif;font-size:30px;font-weight:800}
 .hm2-acts{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .hm2-rec{background:#fff;border:3px solid #1A1614;border-left:10px solid #F6C96A;border-radius:12px;padding:10px 14px;font-size:17px;line-height:1.4}
 .hm2-grow{border:2.5px solid #1A1614;border-left:10px solid var(--gc,#7A9AC2);border-radius:12px;background:#fff;padding:10px 12px;display:flex;flex-direction:column;gap:10px}
 .hm2-gr1,.hm2-gr2{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}
+.hm2-now{flex-basis:100%;margin:2px 0 0;padding:8px 12px;border-left:4px solid #F6C96A;background:#FFF8E6;border-radius:6px;font-size:15px;line-height:1.4}
+.hm2-now .hm-link-btn{font-size:15px}
 .hm2-gr1 .hm2-f:first-child{flex:1 1 200px}
 .hm2-gr2 .hm2-f{flex:1 1 140px;min-width:0}
 .hm2-gr1 .hm2-x{margin-left:auto;font-size:22px}
@@ -513,9 +502,120 @@ html.hm2-lock{overflow:hidden}
 .hm2-gch i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#F6C96A;color:#1A1614;font:800 13px/1 "JetBrains Mono",monospace;font-style:normal}
 .hm2-gc p{padding:8px 10px;font-size:16px;line-height:1.4}
 .hm2-gc.gl .hm2-gch{background:#7A9AC2;color:#1A1614}
-.hm2-gc.gl .hm2-gch .mono{font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:#1A1614;color:#F6C96A;border-radius:6px;padding:2px 6px}
+.hm2-gc.gl .hm2-gch .mono{font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:#1A1614;color:#F6C96A;border-radius:6px;padding:2px 6px}
 .hm2-gc.iv .hm2-gch{background:#E4DDF3;color:#1A1614}
 .hm2-and{font-style:normal;font-weight:800;text-transform:uppercase;background:#1A1614;color:#F6C96A;border-radius:6px;padding:0 6px}
-@media (max-width:1100px){.hm2-areas{grid-template-columns:1fr}.hm2-steps,.hm2-path[data-hm2-path] .hm2-steps{grid-template-columns:repeat(3,1fr)}.hm2-step.form{grid-column:1/-1}
+@media (max-width:1100px){.hm2-areas{grid-template-columns:1fr}.hm2-steps,.hm2-path[data-hm2-path] .hm2-steps{grid-template-columns:repeat(3,1fr)}
   .hm2-sp.two,.hm2-sp.two.wide4,.hm2-y3,.hm2-sched{grid-template-columns:1fr}.hm2-poster{grid-template-columns:1fr}.hm2-pathbar{grid-template-columns:1fr}.hm2-loopn{grid-column:1}}
 @media (max-width:700px){.hm2-lessons,.hm2-foot{padding-left:16px;padding-right:16px}.hm2-pathbar ol{grid-template-columns:repeat(3,1fr)}.hm2-g2{grid-template-columns:1fr}}
+/* re-audit 20 Dec (R04 A, R08 B): step 3 "later" = an open gold ring with "To do"; the class card before any group is saved */
+.hm2-step.todo{border:2px solid #E0A526;background:#FFF6DD}
+.hm2-step.todo .hm2-sn i{background:#FFF6DD;border-color:#E0A526;color:#6B4A00;box-shadow:0 0 0 2px rgba(246,201,106,.55)}
+.hm2-step.todo .aw-todo{margin:0 0 0 36px;align-self:flex-start}
+.hm2-slimt+.aw-todo{margin-left:0}
+.hm2-pathbar li.todo>button{color:#F6C96A}
+.hm2-pathbar li.todo i{background:none;border-color:#F6C96A;color:#F6C96A}
+.hm2-pathbar li.todo small{color:#F6C96A}
+.hm2-area.cls{cursor:default}
+.hm2-area.cls:hover{transform:none;box-shadow:5px 5px 0 #1A1614}
+.hm2-mkw{padding:0 12px 10px;border-bottom:2px solid #E5DCCB}
+.hm2-ap .aw-path .hm2-apb:has(+.hm2-mkw){border-bottom:0}
+.hm2-mkg{min-height:44px;font-size:16px;padding:0 16px}
+.hm2-packd>summary{cursor:pointer;font-weight:800;font-size:15.5px;display:flex;align-items:center;gap:6px;min-height:40px;list-style:none}
+.hm2-packd>summary::-webkit-details-marker{display:none}
+.hm2-packd .hm-pack{margin-top:6px}
+.hm2-slot{border:3px dashed #8A7F6D;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:24px;background:#FBF7EF;color:#1A1614}
+.hm2-slot b{font-size:22px;font-weight:800}
+.hm2-slot p{margin:0;max-width:34ch;font-size:16px;color:var(--ink-2)}
+.hm2-slot .hm2-white{min-height:44px;font-size:16px;padding:0 16px}
+.hm2-path.slim .aw-todo+.hm2-slims{flex:1 1 120px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hm2-path.slim .aw-todo{margin-left:-6px}
+@media (min-width:1101px){.hm2-path.slim:has(.aw-todo){flex-wrap:nowrap}.hm2-path.slim:has(.aw-todo)>*{flex-shrink:0}.hm2-path.slim:has(.aw-todo)>.hm2-slims{flex-shrink:1}}
+
+/* 22 Dec (Tim, mockup B): the glowing "Your groups today" row, with both pathways on the first screen under it */
+.hm2:has(>.hm2-row){position:relative;z-index:2;padding-top:18px;padding-bottom:0}
+.hm2-row{border:3px solid #1A1614;border-radius:16px;background:#F6C96A;color:#1A1614;padding:4px 14px 13px;margin:0 4px;box-shadow:0 0 0 5px #FFE39A,0 0 20px 8px rgba(246,190,60,.75);animation:hm2glow 2.6s ease-in-out 4}
+@keyframes hm2glow{50%{box-shadow:0 0 0 7px #FFE39A,0 0 30px 14px rgba(246,190,60,.85)}}
+@media (prefers-reduced-motion:reduce){.hm2-row{animation:none}}
+.hm2-row.wait{padding:36px 18px;font-size:17px;font-weight:700}
+.hm2-rh{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.hm2-rh>b,.hm2-row.start b{font-size:23px;font-weight:800}
+.hm2-rh>span{font-size:16px;font-weight:600}
+.hm2-rh .hm2-lk{margin-left:auto}
+.hm2-row.start{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 14px 10px 18px}
+.hm2-row.start>div{flex:1 1 320px;display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
+.hm2-row.start span{font-size:16.5px;font-weight:600}
+.hm2-rcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hm2-rcs.n1{grid-template-columns:repeat(2,minmax(0,1fr))}.hm2-rcs.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hm2-rc{display:flex;align-items:center;background:#fff;border:2.5px solid #1A1614;border-radius:12px;overflow:hidden;min-height:62px}
+.hm2-rn{align-self:stretch;flex:0 0 auto;max-width:42%;min-width:96px;display:flex;flex-direction:column;justify-content:center;gap:1px;font:inherit;text-align:left;color:#1A1614;background:var(--pc,#7A9AC2);border:0;border-right:2.5px solid #1A1614;padding:6px 12px;cursor:pointer}
+.hm2-rn b{font-size:19px;font-weight:800;line-height:1.1;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:break-word;max-width:100%}
+.hm2-rn:hover b{text-decoration:underline;text-underline-offset:3px}
+.hm2-rn small{font-size:13.5px;font-weight:700}
+.hm2-rl{flex:1;min-width:0;padding:6px 10px}
+.hm2-rl b{font-size:16.5px;font-weight:700;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hm2-rl small{display:block;font-size:14px;font-weight:600;color:#6B1D12;line-height:1.25}
+.hm2-rc>.hm2-black{flex:none;min-height:46px;margin-right:9px;padding:0 15px;font-size:16.5px}
+.hm2-radd{font:inherit;color:#1A1614;border-style:dashed;flex-direction:column;justify-content:center;cursor:pointer;padding:6px 14px}
+.hm2-radd b{font-size:18px;font-weight:800}.hm2-radd small{font-size:14.5px}
+.hm2-back{margin:0 0 10px;min-height:44px}
+.hm2-pathw{margin-top:18px}
+.pwl-pop.hm2-lpop{width:min(1060px,calc(100% - 16px))}
+.hm2-lpop .ll-ls{border:0;padding:0}
+.hm2-lpop .ll-ls .t>b{display:none}   /* the title is in the pop-up's heading */
+/* the panel headings hold the rule and the links, so the tiles stay on the first screen */
+.hm2-ph{align-items:center;padding:5px 18px;min-height:42px}
+.hm2-phr{margin-left:auto;display:flex;gap:18px;flex:none}
+.hm2-phr button,.hm2-phr a{font:inherit;font-size:15px;font-weight:700;color:#fff;background:none;border:0;padding:0;min-height:32px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.hm2-phr button:focus-visible,.hm2-phr a:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
+.hm2-phrule{flex:1 1 420px;min-width:0;display:flex;justify-content:flex-end}
+.hm2-phrule .aw-rule{margin:0;padding:2px 0;box-shadow:none;background:none}
+.hm2-phrule .aw-rule span{font-size:12.5px;color:#F6EEDC}
+.hm2-pb #maStrands button{min-height:128px!important;padding:10px 14px!important;gap:4px!important}
+@media (min-width:1101px){.hm2-ph{flex-wrap:nowrap}.hm2-ph>b{white-space:nowrap}}
+@media (max-width:1100px){.hm2-rcs,.hm2-rcs.n1,.hm2-rcs.n2{grid-template-columns:1fr}}
+/* the same at a big text size (A+): the page is zoomed, so the window's width does not tell */
+.hm2-row:not(.start){container-type:inline-size}
+@container (max-width:1180px){.hm2-rcs,.hm2-rcs.n1,.hm2-rcs.n2{grid-template-columns:1fr}}
+@media (min-width:1101px) and (max-height:720px){.hm2-pb #maTiles button{min-height:112px!important;padding:10px 14px!important}.hm2-pb #maTiles button>span:first-child{font-size:42px!important}.hm2-pb #maStrands button{min-height:100px!important}.hm2-pb #maStrands button>svg{display:none}}
+/* S06 A (23 Dec): each group row's next assessment, one small line under the lesson ("Next assessment: REQUIRED Domain assessment · Wed 6 Jan · Paper") */
+.hm2-rnx{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;margin-top:4px;padding-top:4px;border-top:1.5px dashed #C9BFAE;font-size:14px;line-height:1.25;color:#1A1614;white-space:nowrap;min-width:0}
+.hm2-rnx .hm2-rnxk{flex:none;font-weight:600;color:#5A524A}
+.hm2-rnx .aw-tagw{flex:none;margin-right:0}
+.hm2-rnx .hm2-rnxt{flex:1 1 auto;min-width:0;display:flex;align-items:baseline;gap:0 4px}
+.hm2-rl .hm2-rnx .hm2-rnxt>b{display:block;flex:0 1 auto;min-width:0;font-size:14px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;-webkit-line-clamp:unset}
+.hm2-rnx .hm2-rnxs,.hm2-rnx .hm2-rnxd{flex:none;white-space:nowrap}
+.hm2-rnxp{flex:none;display:inline-flex;align-items:center;gap:3px;min-height:32px;padding:0 8px;border:1.5px solid #1A1614;border-radius:7px;background:#fff;color:#1A1614;font-weight:700;font-size:13px;text-decoration:none}
+.hm2-rnxp:hover{background:#FBF7EF}
+.hm2-rl{container-type:inline-size}
+@container (max-width:470px){.hm2-rnxw{display:none}}
+@container (max-width:330px){.hm2-rnxp,.hm2-rnx .hm2-rnxs{display:none}.hm2-rnx{flex-wrap:wrap;row-gap:1px}.hm2-rnx .hm2-rnxt{flex:1 1 100%;flex-wrap:wrap}.hm2-rl .hm2-rnx .hm2-rnxt>b{flex:1 1 100%}}
+/* S07 A: an Intervention group's strand on the strand colour: a black short-name chip + "from Grade 2" */
+.hm2-rn .hm2-rstr{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700;white-space:nowrap}
+.hm2-rstr i{font-style:normal;background:#1A1614;color:#fff;border-radius:4px;padding:1px 6px 2px;font-size:12.5px;font-weight:800;letter-spacing:.02em}
+/* S04 A (23 Dec): one counter. A bracket over set-up steps 1 to 4 on Your path; steps 5 and 6 dashed, "after set-up" */
+.hm2-pbw{min-width:0}
+.hm2-pbr{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:0 0 4px}
+.hm2-pbr span{position:relative;height:16px;border:2px solid #F6C96A;border-bottom:0;border-radius:6px 6px 0 0;margin:6px 10px 0;text-align:center}
+.hm2-pbr span.su{grid-column:1/5}
+.hm2-pbr span.af{grid-column:5/7;border-color:#8A7F6D;border-style:dashed}
+.hm2-pbr em{position:relative;top:-10px;display:inline-block;padding:0 8px;background:#1A1614;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F6C96A;line-height:1.2}
+.hm2-pbr span.af em{color:#BDB3A3}
+.hm2-pathbar li.after i{border-style:dashed}
+.hm2-pathbar li.after small.hm2-aft{color:#BDB3A3;font-size:12px}
+@media (max-width:700px){.hm2-pbr{display:none}}
+/* S05 A (23 Dec): "How to read the results" in 3 small steps + the teacher-judgement note */
+.hm2-read{display:flex;flex-direction:column;gap:6px}
+.hm2-readh{font-size:17px;font-weight:800}
+.hm2-read3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;position:relative}
+.hm2-read3 li{position:relative;background:#fff;border:2px solid #1A1614;border-radius:10px;padding:7px 10px 8px;display:flex;flex-direction:column;gap:3px}
+.hm2-read3 li+li::before{content:"\203A";position:absolute;left:-14px;top:50%;transform:translateY(-50%);font-weight:800;font-size:18px;color:#1A1614}
+.hm2-read3 li.stop{background:#FFF6DD;border-color:#E0A526}
+.hm2-readn{display:flex;align-items:center;gap:6px}
+.hm2-readn i{display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #1A1614;font:800 12px/1 "JetBrains Mono",monospace;font-style:normal}
+.hm2-read3 li.stop .hm2-readn i{background:#F6C96A}
+.hm2-readn b{font-size:15.5px;font-weight:800;line-height:1.2}
+.hm2-read3 small{font-size:14px;line-height:1.3;color:#3A332D}
+.hm2-judge{margin:0;background:#FBF7EF;border-left:5px solid #E0A526;border-radius:6px;padding:7px 10px;font-size:14.5px;line-height:1.4;color:#3A332D}
+.hm2-guide>.hm2-judge{margin-bottom:10px}
+@media (max-width:900px){.hm2-read3{grid-template-columns:1fr}.hm2-read3 li+li::before{display:none}}

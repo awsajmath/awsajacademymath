@@ -15,40 +15,69 @@
   "answer": "The next number is 40."
  },
  "ido-0": {
-  "goal": "We find: how many tens, how many ones, and how many in all?",
+  "goal": "We find: how many tens, how many ones, and how many in all.",
   "steps": [
-   "Each loop is 1 ten. Count the loops: 4 tens.",
-   "Count the ones outside the loops: 2 ones.",
-   "Count the tens: 10, 20, 30, 40.",
-   "Count on the ones: 41, 42.",
+   "Each loop is 1 ten. Count the loops.",
+   "The apples with no loop are ones. Count them.",
+   "Count the tens: 10, 20, 30 ... Then count on the ones.",
    "So 4 tens and 2 ones is 42 in all."
   ],
   "why": "4 tens is 40. 2 more ones make 42.",
   "say": [
-   "I count tens, then the ones.",
    "10, 20, 30, 40.",
    "41, 42.",
    "4 tens and 2 ones is 42."
   ],
-  "answer": "4 tens and 2 ones is 42 in all."
+  "answer": "4 tens and 2 ones is 42 in all.",
+  "pic": {
+   "fp": "t95u8c",
+   "make": [
+    ["Count out 10 cubes. Make a ten rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["b10", 0, 1, 0, {"lab": "1 ten rod"}]]]}],
+    ["Make 1 rod for each loop of 10 apples.", [{"k": "own", "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M20,98 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M224,98 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 4, 0]]}]],
+    ["Take 1 cube for each apple with no loop.", [{"k": "own", "marks": [["path", "M8,196 h30 v72 h-30 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 4, 2]]}]],
+    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 4, 2, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Look at 1 loop. Count the apples. It is 1 ten.", {"k": "own", "crop": [-66, -8, 528, 292], "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}],
+    ["Count the loops in tens: 10, 20 ...", {"k": "own", "crop": [-66, -8, 528, 292], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "30", "b", 30], ["t", 428, 137, "?", "b", 30]]}],
+    ["Look at the apples with no loop. They are ones.", {"k": "own", "crop": [-66, -8, 528, 292], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "30", "b", 30], ["t", 428, 137, "?", "b", 30], ["path", "M8,196 h30 v72 h-30 Z", "r"]]}],
+    ["So write the tens, the ones and how many in all.", [{"k": "own", "crop": [-66, -8, 528, 292]}, {"k": "gk", "p": [["eq", "[?] tens and [?] ones", 34], ["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["4", "2", "42"]
  },
  "ido-1": {
-  "goal": "We find: how many frogs in all?",
+  "goal": "We find: how many frogs in all.",
   "steps": [
    "Count 10 frogs. Circle them: 1 ten.",
-   "Count 10 more frogs. Circle them: 2 tens.",
-   "3 frogs are left: 3 ones.",
-   "Count: 10, 20, then 21, 22, 23.",
-   "So there are 23 frogs in all."
+   "Circle 10 more frogs.",
+   "3 frogs have no circle. They are ones.",
+   "So count 10, 20, 21, 22, 23. There are 23 frogs in all."
   ],
   "why": "2 tens is 20. 3 more ones make 23.",
   "say": [
    "10 ones make 1 ten.",
    "I circle each ten.",
-   "10, 20, 21, 22, 23.",
-   "23 in all."
+   "10, 20, 21, 22, 23."
   ],
-  "answer": "There are 23 frogs in all."
+  "answer": "There are 23 frogs in all.",
+  "pic": {
+   "fp": "w9ppr5",
+   "make": [
+    ["Take 1 cube for each frog.", [{"k": "own"}, {"k": "gk", "p": [["b10", 0, 0, 23]]}]],
+    ["Snap 10 cubes together. Make a ten rod.", [{"k": "own", "marks": [["path", "M4,6 h248 v100 h-248 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 13]]}]],
+    ["Can you make 1 more ten rod?", [{"k": "own", "marks": [["path", "M4,6 h248 v100 h-248 Z", "r"], ["path", "M274,6 h248 v100 h-248 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 2, 3]]}]],
+    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Count 10 frogs. Circle them. This is 1 ten.", {"k": "own", "crop": [-6, -60, 808, 172], "marks": [["path", "M4,6 h248 v100 h-248 Z", "r"], ["t", 128, -26, "10", "b", 34]]}],
+    ["Count 10 more frogs. Circle them.", {"k": "own", "crop": [-6, -60, 808, 172], "marks": [["path", "M4,6 h248 v100 h-248 Z", "r"], ["path", "M274,6 h248 v100 h-248 Z", "r"], ["t", 128, -26, "10", "b", 34], ["t", 398, -30, "?", "b", 34]]}],
+    ["Look at the frogs with no circle. They are ones.", {"k": "own", "crop": [-6, -60, 808, 172], "marks": [["path", "M4,6 h248 v100 h-248 Z", "r"], ["path", "M274,6 h248 v100 h-248 Z", "r"], ["t", 128, -26, "10", "b", 34], ["t", 398, -30, "?", "b", 34], ["path", "M544,6 h148 v52 h-148 Z", "b"]]}],
+    ["Count the circles in tens. Count on the ones.", {"k": "own", "crop": [-6, -60, 808, 172], "marks": [["path", "M4,6 h248 v100 h-248 Z", "r"], ["path", "M274,6 h248 v100 h-248 Z", "r"], ["t", 128, -26, "10", "b", 34], ["t", 398, -30, "?", "b", 34], ["t", 568, 76, "+1", "b", 22], ["t", 618, 76, "+1", "b", 22], ["t", 668, 76, "+1", "b", 22]]}],
+    ["So write how many frogs in all.", [{"k": "own", "crop": [-6, -60, 808, 172], "marks": [["path", "M4,6 h248 v100 h-248 Z", "r"], ["path", "M274,6 h248 v100 h-248 Z", "r"]]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["23"]
  },
  "wedo-0": {
   "goal": "We find: 2 tens and 6 ones, how many in all?",
@@ -67,88 +96,165 @@
   "answer": "2 tens and 6 ones is 26 in all."
  },
  "wedo-1": {
-  "goal": "We find: how many pencils in all?",
+  "goal": "We find: how many pencils in all.",
   "steps": [
    "Each pack has 10 pencils: 1 ten.",
-   "Count the 3 packs in 10s: 10, 20, 30.",
-   "Count on the 4 loose pencils: 31, 32, 33, 34.",
-   "So there are 34 pencils in all."
+   "Count the packs in tens: 10, 20 ...",
+   "4 pencils are loose. They are ones.",
+   "So count 10, 20, 30, then 31, 32, 33, 34. There are 34 in all."
   ],
-  "why": "3 packs is 30. 4 more pencils make 34.",
+  "why": "3 tens is 30. 4 more ones make 34.",
   "say": [
    "Each pack is 1 ten.",
    "10, 20, 30.",
-   "31, 32, 33, 34.",
-   "34 in all."
+   "31, 32, 33, 34."
   ],
-  "answer": "There are 34 pencils in all."
+  "answer": "There are 34 pencils in all.",
+  "pic": {
+   "fp": "7r8030",
+   "make": [
+    ["Count out 10 cubes. Make a ten rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["b10", 0, 1, 0, {"lab": "1 ten rod"}]]]}],
+    ["Make 1 ten rod for each pack.", [{"k": "own", "crop": [-6, -34, 416.4, 181.6], "marks": [["path", "M-1.0,1 h92 v137.6 h-92 Z", "r"], ["path", "M109.4,1 h92 v137.6 h-92 Z", "r"], ["path", "M219.8,1 h92 v137.6 h-92 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 0]]}]],
+    ["Take 1 cube for each loose pencil.", [{"k": "own", "crop": [-6, -34, 416.4, 181.6], "marks": [["path", "M330.2,1 h77.2 v137.6 h-77.2 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 4]]}]],
+    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 3, 4, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Look at 1 pack. It has 10 pencils: 1 ten.", {"k": "own", "crop": [-6, -34, 416.4, 181.6], "marks": [["path", "M-1.0,1 h92 v137.6 h-92 Z", "r"]]}],
+    ["Count the packs in tens: 10, 20 ...", {"k": "own", "crop": [-6, -34, 416.4, 181.6], "marks": [["t", 44.5, -16, "10", "b", 26], ["t", 154.9, -16, "20", "b", 26], ["t", 265.3, -16, "?", "b", 26]]}],
+    ["Look at the loose pencils. They are ones.", {"k": "own", "crop": [-6, -34, 416.4, 181.6], "marks": [["t", 44.5, -16, "10", "b", 26], ["t", 154.9, -16, "20", "b", 26], ["t", 265.3, -16, "?", "b", 26], ["path", "M330.2,1 h77.2 v137.6 h-77.2 Z", "r"]]}],
+    ["Start at the last ten. Count on the ones.", {"k": "own", "crop": [-6, -34, 416.4, 181.6], "marks": [["t", 44.5, -16, "10", "b", 26], ["t", 154.9, -16, "20", "b", 26], ["t", 265.3, -16, "?", "b", 26], ["path", "M330.2,1 h77.2 v137.6 h-77.2 Z", "r"], ["t", 368.8, -16, "+1 each", "b", 18]]}],
+    ["So write how many pencils in all.", [{"k": "own", "crop": [-6, -34, 416.4, 181.6]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["34"]
  },
  "wedo-2": {
-  "goal": "We find: how many balls in all?",
+  "goal": "We find: how many balls in all.",
   "steps": [
    "Count 10 balls. Circle them: 1 ten.",
-   "Do it again until 4 groups of ten are circled.",
-   "1 ball is left: 1 one.",
-   "Count: 10, 20, 30, 40, then 41.",
-   "So there are 41 balls in all."
+   "Do it again until you cannot make a ten.",
+   "1 ball has no circle. It is 1 one.",
+   "So count 10, 20, 30, 40, then 41. There are 41 balls in all."
   ],
-  "why": "4 tens is 40. 1 more makes 41.",
+  "why": "4 tens is 40. 1 more one makes 41.",
   "say": [
    "10 ones make 1 ten.",
+   "10, 20, 30, 40, 41.",
    "4 tens and 1 one is 41."
   ],
-  "answer": "There are 41 balls in all."
+  "answer": "There are 41 balls in all.",
+  "pic": {
+   "fp": "w9ppr5",
+   "make": [
+    ["Take 1 cube for each ball. Snap 10 together.", [{"k": "own", "crop": [-6, -6, 1062, 110], "marks": [["path", "M6,4 h224 v90 h-224 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 31]]}]],
+    ["Make more ten rods until you cannot make one.", {"k": "gk", "p": [["b10", 0, 4, 1]]}],
+    ["Count the rods in tens. Count on the loose cube.", {"k": "gk", "p": [["b10", 0, 4, 1, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Count 10 balls. Circle them. This is 1 ten.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["t", 118, -18, "10", "b", 28]]}, {"k": "own", "crop": [484, -46, 576, 156]}]],
+    ["Count 10 more balls. Circle them. Do it again.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["t", 118, -18, "10", "b", 28], ["path", "M256,4 h224 v90 h-224 Z", "r"], ["t", 368, -18, "20", "b", 28]]}, {"k": "own", "crop": [484, -46, 576, 156], "marks": [["path", "M506,4 h224 v90 h-224 Z", "r"], ["t", 618, -20, "30", "b", 28], ["path", "M756,4 h224 v90 h-224 Z", "r"], ["t", 868, -20, "?", "b", 28]]}]],
+    ["Look for a ball with no circle. It is 1 one.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["t", 118, -18, "10", "b", 28], ["path", "M256,4 h224 v90 h-224 Z", "r"], ["t", 368, -18, "20", "b", 28]]}, {"k": "own", "crop": [484, -46, 576, 156], "marks": [["path", "M506,4 h224 v90 h-224 Z", "r"], ["t", 618, -20, "30", "b", 28], ["path", "M756,4 h224 v90 h-224 Z", "r"], ["t", 868, -20, "?", "b", 28], ["path", "M1006,6 h40 v40 h-40 Z", "b"]]}]],
+    ["So write how many balls in all.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["path", "M256,4 h224 v90 h-224 Z", "r"]]}, {"k": "own", "crop": [484, -10, 576, 156], "marks": [["path", "M506,4 h224 v90 h-224 Z", "r"], ["path", "M756,4 h224 v90 h-224 Z", "r"], ["t", 764, 122, "? in all", "b", 30]]}]]
+   ]
+  },
+  "fill": ["41"]
  },
  "wedo-3": {
-  "goal": "We decide: who has more, Fatima or Hamad?",
+  "goal": "We decide: who has more pencils?",
   "steps": [
-   "Count Fatima's packs in 10s: 10, 20.",
-   "Count on Fatima's 4 loose pencils: 21, 22, 23, 24.",
-   "Circle Hamad's pencils in groups of 10: 2 tens and 4.",
-   "Hamad has 24 too.",
-   "So they have the same. Circle c) the same."
+   "Fatima has 2 tens and 4 ones.",
+   "Circle Hamad's pencils in groups of 10.",
+   "Hamad has 2 tens and 4 ones too.",
+   "So they both have 24. Circle c) the same."
   ],
-  "why": "Both have 2 tens and 4 ones, and that is 24.",
+  "why": "The tens match and the ones match. The numbers are the same.",
   "say": [
    "Fatima has 2 tens and 4 ones.",
-   "Hamad has 24 loose.",
+   "Hamad has 2 tens and 4 ones.",
    "They have the same."
   ],
-  "answer": "They have the same: both have 24 pencils."
+  "answer": "c) the same. They both have 24 pencils.",
+  "pic": {
+   "fp": "1poadzs",
+   "make": [
+    ["Make Fatima's pencils: a rod for each pack, a cube for each loose one.", [{"k": "own", "crop": [-6, -52, 646, 214], "marks": [["path", "M2,1 h258 v116 h-258 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 2, 4]]}]],
+    ["Take 1 cube for each of Hamad's pencils.", [{"k": "own", "crop": [-6, -52, 646, 214], "marks": [["path", "M310,6 h310 v104 h-310 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 0, 24]]}]],
+    ["Snap 10 of Hamad's cubes together. Make a ten rod.", [{"k": "own", "crop": [-6, -52, 646, 214], "marks": [["path", "M313,6 h127 v104 h-127 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 14]]}]],
+    ["Make 1 more rod if you can. Put it next to Fatima's.", [{"k": "gk", "p": [["t", "Fatima's", "k", 22], ["b10", 0, 2, 4]]}, {"k": "gk", "p": [["t", "Hamad's: can you make 1 more ten?", "k", 22], ["b10", 0, 1, 14]]}]]
+   ],
+   "see": [
+    ["Look at Fatima's packs. Count in tens.", {"k": "own", "crop": [-6, -52, 646, 214], "marks": [["t", 43, -24, "10", "b", 28], ["t", 135, -28, "?", "b", 28]]}],
+    ["Look at Fatima's loose pencils. They are ones.", {"k": "own", "crop": [-6, -52, 646, 214], "marks": [["t", 43, -24, "10", "b", 28], ["t", 135, -28, "?", "b", 28], ["path", "M187,1 h62 v116 h-62 Z", "r"]]}],
+    ["Circle 10 of Hamad's pencils. This is 1 ten.", {"k": "own", "crop": [-6, -52, 646, 214], "marks": [["path", "M313,6 h127 v104 h-127 Z", "r"], ["t", 376, -20, "10", "b", 28]]}],
+    ["Circle 10 more. Look at the pencils with no circle.", {"k": "own", "crop": [-6, -52, 646, 214], "marks": [["path", "M313,6 h127 v104 h-127 Z", "r"], ["path", "M441,6 h127 v104 h-127 Z", "r"], ["t", 376, -20, "10", "b", 28], ["t", 504, -24, "?", "b", 28], ["t", 596, -20, "ones", "b", 22]]}],
+    ["So compare the tens. Compare the ones. Circle a, b or c.", [{"k": "own", "crop": [-6, -52, 646, 214], "marks": [["path", "M313,6 h127 v104 h-127 Z", "r"], ["path", "M441,6 h127 v104 h-127 Z", "r"]]}, {"k": "gk", "p": [["opt", ["a) Fatima", "b) Hamad", "c) the same"]]]}]]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We decide: is Omar right? How many in all?",
   "steps": [
-   "Count the first group: 10. It is a ten.",
-   "Count the second group: 9. It is not a ten.",
-   "Count all: start at 10, count on 9 to 19.",
-   "Count on the 4 more: 20, 21, 22, 23.",
-   "So Omar is not right. There are 23 in all."
+   "The first group has 10. It is a ten.",
+   "The second group has 9. It is not a ten.",
+   "Start at 10. Count on 9. Then count on 4.",
+   "So Omar is not right. Circle False. There are 23 in all."
   ],
-  "why": "One group has only 9, so it is not a ten. 10, 9 and 4 make 23.",
+  "why": "A group of ten must have 10. 10, 9 and 4 make 23.",
   "say": [
    "A ten must have 10.",
    "9 is not a ten.",
-   "Omar is not right.",
-   "23 in all."
+   "10, 9 and 4 is 23."
   ],
-  "answer": "False: there are 23 in all, not 24."
+  "answer": "False. There are 23 in all, not 24.",
+  "pic": {
+   "fp": "1nd4tnn",
+   "make": [
+    ["Make a frame for the first group. Is it full?", [{"k": "own", "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["tf", 10, 0]]}]],
+    ["Make a frame for the second group. Is it full?", [{"k": "own", "marks": [["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["tf", 9, 0, {"e": 1}]]}]],
+    ["Take 1 loose candy. Put it in the empty box.", [{"k": "gk", "p": [["tf", 9, 1]]}, {"k": "gk", "p": [["cu", [[4, "b"]], {"per": 11, "x": 1}]]}]],
+    ["Count the full frames in tens. Count on the rest.", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 9, 1]]]}, {"k": "gk", "p": [["cu", [[4, "b"]], {"per": 11, "x": 1}], ["eq", "[?] in all", 34]]}]]
+   ],
+   "see": [
+    ["Teacher reads, class says it back. Look at Omar's candies.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["t", "Omar says: “2 groups of ten", "k", 24], ["t", "and 4 more. That is 24.”", "k", 24]]}]],
+    ["Count the first group. Is it a ten?", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}],
+    ["Count the second group. Is it a ten?", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M356,45 h30 v28 h-30 Z", "b"]]}],
+    ["Count all the candies. Start at 10.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "+ 9", "b", 28], ["t", 116, 137, "+ 4", "b", 28]]}],
+    ["So circle True or False. Write how many in all.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["23"]
  },
  "youdo-0": {
-  "goal": "We find: how many tens, how many ones, and how many in all?",
+  "goal": "We find: how many tens, how many ones, and how many in all.",
   "steps": [
-   "Check each loop has 10. Count the loops: 3 tens.",
-   "Count the balls outside the loops: 3 ones.",
-   "Count: 10, 20, 30, then 31, 32, 33.",
+   "Each loop has 10 balls. Count the loops.",
+   "The balls with no loop are ones. Count them.",
+   "Count the tens: 10, 20 ... Then count on the ones.",
    "So 3 tens and 3 ones is 33 in all."
   ],
   "why": "3 tens is 30. 3 more ones make 33.",
   "say": [
    "Each loop is 1 ten.",
-   "The rest are ones.",
+   "10, 20, 30, 31, 32, 33.",
    "3 tens and 3 ones is 33."
   ],
-  "answer": "3 tens and 3 ones is 33 in all."
+  "answer": "3 tens and 3 ones is 33 in all.",
+  "pic": {
+   "fp": "t95u8c",
+   "make": [
+    ["Count out 10 cubes. Make a ten rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["b10", 0, 1, 0, {"lab": "1 ten rod"}]]]}],
+    ["Make 1 rod for each loop of 10 balls.", [{"k": "own", "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M20,98 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 0]]}]],
+    ["Take 1 cube for each ball with no loop.", [{"k": "own", "marks": [["path", "M208,102 h74 v72 h-74 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 3]]}]],
+    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 3, 3, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Look at 1 loop. Count the balls. It is 1 ten.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}],
+    ["Count the loops in tens: 10, 20 ...", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30]]}],
+    ["Look at the balls with no loop. They are ones.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30], ["path", "M208,102 h74 v72 h-74 Z", "r"]]}],
+    ["So write the tens, the ones and how many in all.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["eq", "[?] tens and [?] ones", 34], ["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["3", "3", "33"]
  },
  "exit-0": {
   "goal": "We find: how many tens, how many ones, and how many in all?",
@@ -167,76 +273,139 @@
   "answer": "3 tens and 4 ones is 34 in all."
  },
  "youdo-1": {
-  "goal": "We find: how many groups of ten?",
+  "goal": "We find: how many groups of ten.",
   "steps": [
-   "Check each loop has 10 stars.",
-   "Count the loops: 1, 2.",
-   "The 5 stars outside are ones, not tens.",
-   "So there are 2 tens."
+   "Look at each loop. It has 10 stars.",
+   "The stars with no loop are ones, not tens.",
+   "Now count the loops.",
+   "So there are 2 tens. Write 2."
   ],
-  "why": "Each loop is 1 ten, and there are 2 loops.",
+  "why": "Each loop is 1 ten. We count only the loops.",
   "say": [
    "Each loop is 1 ten.",
-   "The rest are ones.",
+   "The other stars are ones.",
    "There are 2 tens."
   ],
-  "answer": "There are 2 tens."
+  "answer": "There are 2 tens.",
+  "pic": {
+   "fp": "ayxsb4",
+   "make": [
+    ["Count out 10 cubes. Make a ten rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["b10", 0, 1, 0, {"lab": "1 ten rod"}]]]}],
+    ["Make 1 rod for each loop of 10 stars.", [{"k": "own", "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 2, 0]]}]],
+    ["Take 1 cube for each star with no loop.", [{"k": "own", "marks": [["path", "M8,102 h104 v72 h-104 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 2, 5]]}]],
+    ["Look at the rods and the cubes. Which are tens?", {"k": "gk", "p": [["b10", 0, 2, 5, {"lab": ""}]]}]
+   ],
+   "see": [
+    ["Look at 1 loop. Count the stars. It is 1 ten.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}],
+    ["Look at the next loop. Is it a ten too?", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}],
+    ["Look at the stars with no loop. They are ones.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M8,102 h104 v72 h-104 Z", "r"]]}],
+    ["So write how many groups of ten.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["eq", "[?] tens", 34]]}]]
+   ]
+  },
+  "fill": ["2"]
  },
  "youdo-2": {
-  "goal": "We find: how many in all?",
+  "goal": "We find: how many apples in all.",
   "steps": [
-   "Each group is 1 ten.",
-   "Count the 3 groups in 10s: 10, 20, 30.",
-   "No ones are left.",
-   "So there are 30 in all."
+   "Each loop is 1 ten.",
+   "No apples are outside the loops. There are 0 ones.",
+   "Count the loops in tens: 10, 20 ...",
+   "So 3 tens is 30. There are 30 in all."
   ],
-  "why": "3 tens is 30, and there are no ones.",
+  "why": "3 tens and no ones is 30.",
   "say": [
-   "Each group is 1 ten.",
-   "No ones left.",
+   "10, 20, 30.",
+   "No ones.",
    "3 tens is 30."
   ],
-  "answer": "There are 30 in all."
+  "answer": "There are 30 apples in all.",
+  "pic": {
+   "fp": "u9zew6",
+   "make": [
+    ["Count out 10 cubes. Make a ten rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["b10", 0, 1, 0, {"lab": "1 ten rod"}]]]}],
+    ["Make 1 rod for each loop of 10 apples.", [{"k": "own", "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M20,98 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 0]]}]],
+    ["Count the rods in tens.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Look at 1 loop. Count the apples. It is 1 ten.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}],
+    ["Count the loops in tens: 10, 20 ...", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30]]}],
+    ["Look for ones. Are any apples outside the loops?", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30], ["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M20,98 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}],
+    ["So write how many apples in all.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["30"]
  },
  "youdo-3": {
-  "goal": "We find: how many pencils in all?",
+  "goal": "We find: how many pencils in all.",
   "steps": [
    "Each pack has 10 pencils: 1 ten.",
-   "Count the 4 packs in 10s: 10, 20, 30, 40.",
-   "Count on the 3 loose pencils: 41, 42, 43.",
-   "So there are 43 pencils in all."
+   "Count the packs in tens: 10, 20, 30 ...",
+   "3 pencils are loose. They are ones.",
+   "So count 10, 20, 30, 40, then 41, 42, 43. There are 43 in all."
   ],
-  "why": "4 packs is 40. 3 more pencils make 43.",
+  "why": "4 tens is 40. 3 more ones make 43.",
   "say": [
    "Each pack is 1 ten.",
-   "4 tens and 3 ones is 43."
+   "10, 20, 30, 40.",
+   "41, 42, 43."
   ],
-  "answer": "There are 43 pencils in all."
+  "answer": "There are 43 pencils in all.",
+  "pic": {
+   "fp": "7r8030",
+   "make": [
+    ["Count out 10 cubes. Make a ten rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["b10", 0, 1, 0, {"lab": "1 ten rod"}]]]}],
+    ["Make 1 ten rod for each pack.", [{"k": "own", "crop": [-6, -34, 466.8, 169.8], "marks": [["path", "M-1.0,1 h85 v125.80000000000001 h-85 Z", "r"], ["path", "M100.2,1 h85 v125.80000000000001 h-85 Z", "r"], ["path", "M201.4,1 h85 v125.80000000000001 h-85 Z", "r"], ["path", "M302.6,1 h85 v125.80000000000001 h-85 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 4, 0]]}]],
+    ["Take 1 cube for each loose pencil.", [{"k": "own", "crop": [-6, -34, 466.8, 169.8], "marks": [["path", "M403.8,1 h54 v125.80000000000001 h-54 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 4, 3]]}]],
+    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Look at 1 pack. It has 10 pencils: 1 ten.", {"k": "own", "crop": [-6, -34, 466.8, 169.8], "marks": [["path", "M-1.0,1 h85 v125.80000000000001 h-85 Z", "r"]]}],
+    ["Count the packs in tens: 10, 20 ...", {"k": "own", "crop": [-6, -34, 466.8, 169.8], "marks": [["t", 41.0, -16, "10", "b", 26], ["t", 142.2, -16, "20", "b", 26], ["t", 243.4, -16, "30", "b", 26], ["t", 344.6, -16, "?", "b", 26]]}],
+    ["Look at the loose pencils. They are ones.", {"k": "own", "crop": [-6, -34, 466.8, 169.8], "marks": [["t", 41.0, -16, "10", "b", 26], ["t", 142.2, -16, "20", "b", 26], ["t", 243.4, -16, "30", "b", 26], ["t", 344.6, -16, "?", "b", 26], ["path", "M403.8,1 h54 v125.80000000000001 h-54 Z", "r"]]}],
+    ["Start at the last ten. Count on the ones.", {"k": "own", "crop": [-6, -34, 466.8, 169.8], "marks": [["t", 41.0, -16, "10", "b", 26], ["t", 142.2, -16, "20", "b", 26], ["t", 243.4, -16, "30", "b", 26], ["t", 344.6, -16, "?", "b", 26], ["path", "M403.8,1 h54 v125.80000000000001 h-54 Z", "r"], ["t", 430.8, -16, "+1 each", "b", 18]]}],
+    ["So write how many pencils in all.", [{"k": "own", "crop": [-6, -34, 466.8, 169.8]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["43"]
  },
  "youdo-4": {
-  "goal": "We find: how many in all?",
+  "goal": "We find: how many frogs in all.",
   "steps": [
-   "Count 10. Circle them: 1 ten.",
-   "Do it again until 3 groups of ten are circled.",
-   "2 are left: 2 ones.",
-   "Count: 10, 20, 30, then 31, 32.",
-   "So there are 32 in all."
+   "Count 10 frogs. Circle them: 1 ten.",
+   "Do it again until you cannot make a ten.",
+   "2 frogs have no circle. They are ones.",
+   "So count 10, 20, 30, then 31, 32. There are 32 in all."
   ],
   "why": "3 tens is 30. 2 more ones make 32.",
   "say": [
    "10 ones make 1 ten.",
+   "10, 20, 30, 31, 32.",
    "3 tens and 2 ones is 32."
   ],
-  "answer": "There are 32 in all."
+  "answer": "There are 32 frogs in all.",
+  "pic": {
+   "fp": "w9ppr5",
+   "make": [
+    ["Take 1 cube for each frog. Snap 10 together.", [{"k": "own", "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 22]]}]],
+    ["Make more ten rods until you cannot make one.", [{"k": "own", "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["path", "M3,87 h430 v40 h-430 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 2]]}]],
+    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 3, 2, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Count 10 frogs. Circle them. This is 1 ten.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26]]}],
+    ["Do it again. Circle each group of 10.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "20", "b", 26], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 462, 107, "?", "b", 26]]}],
+    ["Look at the frogs with no circle. They are ones.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "20", "b", 26], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 462, 107, "?", "b", 26], ["path", "M3,129 h82 v40 h-82 Z", "b"]]}],
+    ["So write how many frogs in all.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 150, 150, "? in all", "b", 26]]}]
+   ]
+  },
+  "fill": ["32"]
  },
  "youdo-5": {
-  "goal": "We decide: which number shows the groups of ten and the ones?",
+  "goal": "We decide: which number shows the tens and the ones?",
   "steps": [
-   "Count 10. Circle them. Do it again: 2 tens.",
-   "7 are left: 7 ones.",
-   "Count: 10, 20, then 21, 22, 23, 24, 25, 26, 27.",
-   "2 tens and 7 ones is 27, not 207 or 72.",
-   "So circle b) 27."
+   "Circle each group of 10. Count the circles.",
+   "The balls with no circle are ones. Count them.",
+   "Write the tens first. Then write the ones.",
+   "So 2 tens and 7 ones is 27. Circle b)."
   ],
   "why": "2 tens is 20. 7 more ones make 27.",
   "say": [
@@ -244,38 +413,89 @@
    "2 tens and 7 ones is 27.",
    "I circle b."
   ],
-  "answer": "The number is b) 27."
+  "answer": "The number is b) 27.",
+  "pic": {
+   "fp": "zc8r86",
+   "make": [
+    ["Take 1 cube for each ball. Snap 10 together.", [{"k": "own", "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 17]]}]],
+    ["Can you make 1 more ten rod?", [{"k": "own", "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["path", "M3,45 h430 v40 h-430 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 2, 7]]}]],
+    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 2, 7, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Count 10 balls. Circle them. This is 1 ten.", {"k": "own", "crop": [-8, -6, 508, 142], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26]]}],
+    ["Count 10 more balls. Circle them.", {"k": "own", "crop": [-8, -6, 508, 142], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "?", "b", 26]]}],
+    ["Look at the balls with no circle. They are ones.", {"k": "own", "crop": [-8, -6, 508, 142], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "?", "b", 26], ["path", "M3,87 h304 v40 h-304 Z", "b"]]}],
+    ["Write the tens first. Then write the ones.", [{"k": "own", "crop": [-8, -6, 508, 142], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "?", "b", 26], ["path", "M3,87 h304 v40 h-304 Z", "b"]], "h": 150}, {"k": "tab", "head": ["tens", "ones"], "rows": [["?", "?"]]}]],
+    ["So circle the number that matches.", [{"k": "own", "crop": [-8, -6, 508, 142], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["path", "M3,45 h430 v40 h-430 Z", "r"]]}, {"k": "gk", "p": [["opt", ["a) 207", "b) 27", "c) 72"]]]}]]
+   ]
+  }
  },
  "youdo-6": {
-  "goal": "We find: how many cubes in all?",
+  "goal": "We find: how many cubes in all.",
   "steps": [
-   "Each rod is 10 cubes: 1 ten.",
-   "Count the 3 rods in 10s: 10, 20, 30.",
-   "Count on the 5 cubes: 31, 32, 33, 34, 35.",
-   "So there are 35 cubes in all."
+   "Each rod has 10 cubes: 1 ten.",
+   "Count the rods in tens: 10, 20 ...",
+   "5 cubes are loose. They are ones.",
+   "So count 10, 20, 30, then 31, 32, 33, 34, 35. There are 35 in all."
   ],
-  "why": "3 rods is 30. 5 more cubes make 35.",
+  "why": "3 tens is 30. 5 more ones make 35.",
   "say": [
    "A rod is 1 ten.",
+   "10, 20, 30.",
+   "31, 32, 33, 34, 35.",
    "3 tens and 5 ones is 35."
   ],
-  "answer": "There are 35 cubes in all."
+  "answer": "There are 35 cubes in all.",
+  "pic": {
+   "fp": "1fd2i8m",
+   "make": [
+    ["Snap 10 cubes together. Make a ten rod.", {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["b10", 0, 1, 0, {"lab": "1 ten rod"}]]]}],
+    ["Make 1 rod for each rod on the card.", [{"k": "own", "crop": [-70, -6, 300, 240], "marks": [["path", "M-2,-2 h106 v232 h-106 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 0]]}]],
+    ["Put the loose cubes next to the rods.", [{"k": "own", "crop": [-70, -6, 300, 240], "marks": [["path", "M118,92 h34 v138 h-34 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 3, 5]]}]],
+    ["Count the rods in tens. Count on the cubes.", {"k": "gk", "p": [["b10", 0, 3, 5, {"lab": "?"}]]}]
+   ],
+   "see": [
+    ["Look at 1 rod. It has 10 cubes: 1 ten.", {"k": "own", "crop": [-70, -36, 300, 272], "marks": [["path", "M0,0 h30 v228 h-30 Z", "r"]]}],
+    ["Count the rods in tens: 10, 20 ...", {"k": "own", "crop": [-70, -36, 300, 272], "marks": [["t", 15, -14, "10", "b", 24], ["t", 51, -14, "20", "b", 24], ["t", 87, -14, "?", "b", 24]]}],
+    ["Look at the red cubes. They are ones.", {"k": "own", "crop": [-70, -36, 300, 272], "marks": [["t", 15, -14, "10", "b", 24], ["t", 51, -14, "20", "b", 24], ["t", 87, -14, "?", "b", 24], ["path", "M118,92 h34 v138 h-34 Z", "b"]]}],
+    ["Start at the last ten. Count on each cube.", {"k": "own", "crop": [-70, -36, 300, 272], "marks": [["t", 15, -14, "10", "b", 24], ["t", 51, -14, "20", "b", 24], ["t", 87, -14, "?", "b", 24], ["t", 170, 213, "+1", "b", 18], ["t", 170, 187, "+1", "b", 18], ["t", 170, 161, "+1", "b", 18], ["t", 170, 135, "+1", "b", 18], ["t", 170, 109, "+1", "b", 18]]}],
+    ["So write how many cubes in all.", [{"k": "own", "crop": [-70, -6, 300, 240]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["35"]
  },
  "youdo-7": {
-  "goal": "We find: how many counters in all?",
+  "goal": "We find: how many counters in all.",
   "steps": [
-   "Check each frame. A full frame is 10.",
-   "3 frames are full. Count in 10s: 10, 20, 30.",
-   "The last frame has 6. It is not full.",
-   "Count on 6: 31, 32, 33, 34, 35, 36.",
-   "So there are 36 counters in all."
+   "A full frame is 1 ten.",
+   "Count the full frames in tens: 10, 20 ...",
+   "The last frame has 6. They are ones.",
+   "So count 30, then 31, 32, 33, 34, 35, 36. There are 36 in all."
   ],
-  "why": "3 full frames are 30. 6 more make 36.",
+  "why": "3 full frames are 30. 6 more ones make 36.",
   "say": [
-   "A full ten frame is 1 ten.",
+   "A full frame is 1 ten.",
+   "10, 20, 30.",
    "3 tens and 6 ones is 36."
   ],
-  "answer": "There are 36 counters in all."
+  "answer": "There are 36 counters in all.",
+  "pic": {
+   "fp": "qjqal2",
+   "make": [
+    ["Fill 1 ten frame. How many counters?", {"k": "gk", "p": [["tf", 10, 0]]}],
+    ["Fill a frame for each full frame on the card.", [{"k": "own", "marks": [["path", "M1,1 h176 v74 h-176 Z", "b"], ["path", "M199,1 h176 v74 h-176 Z", "b"], ["path", "M1,97 h176 v74 h-176 Z", "b"]]}, {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]]]}]],
+    ["Make the last frame. Is it full?", [{"k": "own", "marks": [["path", "M199,97 h176 v74 h-176 Z", "b"]]}, {"k": "gk", "p": [["tf", 6, 0]]}]],
+    ["Count the full frames in tens. Count on the rest.", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]], ["tf", 6, 0]]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
+   ],
+   "see": [
+    ["Look at 1 full frame. It has 10: 1 ten.", {"k": "own", "crop": [-62, -8, 500, 188], "marks": [["path", "M1,1 h176 v74 h-176 Z", "b"]]}],
+    ["Count the full frames in tens: 10, 20 ...", {"k": "own", "crop": [-62, -8, 500, 188], "marks": [["t", -30, 38, "10", "b", 28], ["t", 408, 38, "20", "b", 28], ["t", -30, 134, "?", "b", 28]]}],
+    ["Look at the last frame. It is not full. These are ones.", {"k": "own", "crop": [-62, -8, 500, 188], "marks": [["t", -30, 38, "10", "b", 28], ["t", 408, 38, "20", "b", 28], ["t", -30, 134, "?", "b", 28], ["path", "M199,97 h176 v74 h-176 Z", "b"]]}],
+    ["Count on the ones in the last frame.", {"k": "own", "crop": [-62, -8, 500, 188], "marks": [["t", -30, 38, "10", "b", 28], ["t", 408, 38, "20", "b", 28], ["t", -30, 134, "?", "b", 28], ["t", 219, 117, "+1", "w", 17], ["t", 253, 117, "+1", "w", 17], ["t", 287, 117, "+1", "w", 17], ["t", 321, 117, "+1", "w", 17], ["t", 355, 117, "+1", "w", 17], ["t", 219, 151, "+1", "w", 17]]}],
+    ["So write how many counters in all.", [{"k": "own", "crop": [-62, -8, 500, 188]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["36"]
  },
  "youdo-8": {
   "goal": "We decide: which number is 4 groups of ten and 5 more?",
@@ -296,21 +516,35 @@
  "exit-1": {
   "goal": "We decide: is Reem right? How many in all?",
   "steps": [
-   "The first frame has 8. It is not full.",
-   "The second frame has 9. It is not full.",
-   "No frame is a ten. Reem is wrong.",
-   "Start at 8. Count on 9: 17.",
-   "Count on the last 4: 18, 19, 20, 21.",
-   "So Reem is not right. There are 21 in all."
+   "The first frame has 8. It is not a ten.",
+   "The next frame has 9. It is not a ten.",
+   "Start at 8. Count on 9. Then count on 4.",
+   "So Reem is not right. Circle False. There are 21 in all."
   ],
   "why": "A frame is a ten only when it is full. 8, 9 and 4 make 21.",
   "say": [
    "A ten must have 10.",
    "8 and 9 are not tens.",
-   "Reem is not right.",
-   "21 in all."
+   "8, 9 and 4 is 21."
   ],
-  "answer": "False: there are 21 in all, not 24."
+  "answer": "False. There are 21 in all, not 24.",
+  "pic": {
+   "fp": "1stedst",
+   "make": [
+    ["Make Reem's 3 frames. Is a frame full?", [{"k": "own", "crop": [-4, -4, 676, 96]}, {"k": "gk", "p": [["row", ["tf", 8, 0], ["tf", 9, 0], ["tf", 4, 0]]]}]],
+    ["Move 2 counters from the last frame. Fill the first frame.", {"k": "gk", "p": [["row", ["tf", 8, 2], ["tf", 9, 0], ["tf", 4, 0, {"x": 2}]]]}],
+    ["Look at the next frame. Can you fill it too?", {"k": "gk", "p": [["row", ["tf", 8, 2], ["tf", 9, 0, {"e": 1}], ["tf", 2, 0]]]}],
+    ["Count all the counters. Are there 24?", {"k": "gk", "p": [["row", ["tf", 8, 2], ["tf", 9, 0, {"e": 1}], ["tf", 2, 0]], ["eq", "[?] in all", 34]]}]
+   ],
+   "see": [
+    ["Teacher reads, class says it back. Look at Reem's frames.", [{"k": "own", "crop": [-4, -4, 676, 96]}, {"k": "gk", "p": [["t", "Reem says: “2 tens and 4 more.", "k", 24], ["t", "That is 24.”", "k", 24]]}]],
+    ["Look at the first frame. Is it full?", {"k": "own", "crop": [-4, -4, 676, 96], "marks": [["fill", 124, 44, 40, 40, "y"], ["fill", 164, 44, 40, 40, "y"]]}],
+    ["Look at the next frame. Is it full?", {"k": "own", "crop": [-4, -4, 676, 96], "marks": [["fill", 394, 44, 40, 40, "y"]]}],
+    ["Count all the counters. Start at 8.", {"k": "own", "crop": [-4, -4, 676, 140], "marks": [["t", 104, 112, "8", "b", 30], ["t", 334, 112, "+ 9", "b", 30], ["t", 564, 112, "+ 4", "b", 30]]}],
+    ["So circle True or False. Write how many in all.", [{"k": "own", "crop": [-4, -4, 676, 96]}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "[?] in all", 34]]}]]
+   ]
+  },
+  "fill": ["21"]
  },
  "warm-1": {
   "goal": "We find: which shape is the triangle.",
@@ -403,5 +637,62 @@
    "The book is heavier."
   ],
   "answer": "The book is heavier."
+ },
+ "youdo-9": {
+  "goal": "We decide: is Dana right? How many in all?",
+  "steps": [
+   "The first group has 9. It is not a ten.",
+   "The second group has 10. It is a ten.",
+   "Start at 10. Count on 9. Then count on 6.",
+   "So Dana is not right. Circle False. There are 25 in all."
+  ],
+  "why": "A group of ten must have 10. 10, 9 and 6 make 25.",
+  "say": [
+   "A ten must have 10.",
+   "9 is not a ten.",
+   "10, 9 and 6 is 25."
+  ],
+  "answer": "False. There are 25 in all, not 26.",
+  "pic": {"fp": "1is3ymq", "make": [["Make a frame for the first group. Is it full?", [{"k": "own", "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["tf", 9, 0, {"e": 1}]]}]], ["Make a frame for the second group. Is it full?", [{"k": "own", "marks": [["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}, {"k": "gk", "p": [["tf", 10, 0]]}]], ["Take 1 loose candy. Put it in the empty box.", [{"k": "gk", "p": [["tf", 9, 1]]}, {"k": "gk", "p": [["cu", [[6, "b"]], {"per": 11, "x": 1}]]}]], ["Count the full frames in tens. Count on the rest.", [{"k": "gk", "p": [["row", ["tf", 9, 1], ["tf", 10, 0]]]}, {"k": "gk", "p": [["cu", [[6, "b"]], {"per": 11, "x": 1}], ["eq", "[?] in all", 34]]}]]], "see": [["Teacher reads, class says it back. Look at Dana's candies.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["t", "Dana says: “2 groups of ten", "k", 24], ["t", "and 6 more. That is 26.”", "k", 24]]}]], ["Count the first group. Is it a ten?", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M152,45 h30 v28 h-30 Z", "b"]]}], ["Count the second group. Is it a ten?", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}], ["Count all the candies. Start at 10.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", 428, 41, "10", "b", 30], ["t", -32, 41, "+ 9", "b", 28], ["t", 152, 137, "+ 6", "b", 28]]}], ["So circle True or False. Write how many in all.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "[?] in all", 34]]}]]]},
+  "fill": [
+   "25"
+  ]
+ },
+ "youdo-10": {
+  "goal": "We decide: who has more pencils?",
+  "steps": [
+   "Aisha has 2 tens and 2 ones.",
+   "Circle Yousef's pencils in groups of 10.",
+   "Yousef has 2 tens and 2 ones too.",
+   "So they both have 22. Circle b) the same."
+  ],
+  "why": "The tens match and the ones match. The numbers are the same.",
+  "say": [
+   "Aisha has 2 tens and 2 ones.",
+   "Yousef has 2 tens and 2 ones.",
+   "They have the same."
+  ],
+  "answer": "b) the same. They both have 22 pencils.",
+  "pic": {"fp": "phcso8", "make": [["Make Aisha's pencils: a rod for each pack, a cube for each loose one.", [{"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M2,1 h226 v116 h-226 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 2, 2]]}]], ["Take 1 cube for each of Yousef's pencils.", [{"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M278 6 h284 v104 h-284 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 0, 22]]}]], ["Snap 10 of Yousef's cubes together. Make a ten rod.", [{"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M281 6 h127 v104 h-127 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 12]]}]], ["Make 1 more rod if you can. Put it next to Aisha's.", [{"k": "gk", "p": [["t", "Aisha's", "k", 22], ["b10", 0, 2, 2]]}, {"k": "gk", "p": [["t", "Yousef's: can you make 1 more ten?", "k", 22], ["b10", 0, 1, 12]]}]]], "see": [["Look at Aisha's packs. Count in tens.", {"k": "own", "crop": [-6, -52, 600, 214], "marks": [["t", 43, -24, "10", "b", 28], ["t", 135, -28, "?", "b", 28]]}], ["Look at Aisha's loose pencils. They are ones.", {"k": "own", "crop": [-6, -52, 600, 214], "marks": [["t", 43, -24, "10", "b", 28], ["t", 135, -28, "?", "b", 28], ["path", "M187,1 h31 v116 h-31 Z", "r"]]}], ["Circle 10 of Yousef's pencils. This is 1 ten.", {"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M281 6 h127 v104 h-127 Z", "r"], ["t", 344, -20, "10", "b", 28]]}], ["Circle 10 more. Look at the pencils with no circle.", {"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M281 6 h127 v104 h-127 Z", "r"], ["path", "M409 6 h127 v104 h-127 Z", "r"], ["t", 344, -20, "10", "b", 28], ["t", 472, -24, "?", "b", 28], ["t", 564, -20, "ones", "b", 22]]}], ["So compare the tens. Compare the ones. Circle a, b or c.", [{"k": "own", "crop": [-6, -52, 600, 214], "marks": [["path", "M281 6 h127 v104 h-127 Z", "r"], ["path", "M409 6 h127 v104 h-127 Z", "r"]]}, {"k": "gk", "p": [["opt", ["a) Aisha", "b) the same", "c) Yousef"]]]}]]]}
+ },
+ "youdo-11": {
+  "goal": "We find: how many balls in all.",
+  "steps": [
+   "Count 10 balls. Circle them: 1 ten.",
+   "Do it again until you cannot make a ten.",
+   "7 balls have no circle. They are 7 ones.",
+   "So count 10, 20, 30, then 31 to 37. There are 37 balls in all."
+  ],
+  "why": "3 tens is 30. 7 more ones makes 37.",
+  "say": [
+   "10 ones make 1 ten.",
+   "10, 20, 30, then 7 more.",
+   "3 tens and 7 ones is 37."
+  ],
+  "answer": "There are 37 balls in all.",
+  "pic": {"fp": "w9ppr5", "make": [["Take 1 cube for each ball. Snap 10 together.", [{"k": "own", "crop": [-6, -6, 998, 110], "marks": [["path", "M6,4 h224 v90 h-224 Z", "r"]]}, {"k": "gk", "p": [["b10", 0, 1, 27]]}]], ["Make more ten rods until you cannot make one.", {"k": "gk", "p": [["b10", 0, 3, 7]]}], ["Count the rods in tens. Count on the loose cubes.", {"k": "gk", "p": [["b10", 0, 3, 7, {"lab": "?"}]]}]], "see": [["Count 10 balls. Circle them. This is 1 ten.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["t", 118, -18, "10", "b", 28]]}, {"k": "own", "crop": [484, -46, 506, 156]}]], ["Count 10 more balls. Circle them. Do it again.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["t", 118, -18, "10", "b", 28], ["path", "M256,4 h224 v90 h-224 Z", "r"], ["t", 368, -18, "20", "b", 28]]}, {"k": "own", "crop": [484, -46, 506, 156], "marks": [["path", "M506,4 h224 v90 h-224 Z", "r"], ["t", 618, -20, "?", "b", 28]]}]], ["Look for the balls with no circle. They are ones.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["t", 118, -18, "10", "b", 28], ["path", "M256,4 h224 v90 h-224 Z", "r"], ["t", 368, -18, "20", "b", 28]]}, {"k": "own", "crop": [484, -46, 506, 156], "marks": [["path", "M506,4 h224 v90 h-224 Z", "r"], ["t", 618, -20, "?", "b", 28], ["path", "M756,4 h224 v90 h-224 Z", "b"]]}]], ["So write how many balls in all.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["path", "M256,4 h224 v90 h-224 Z", "r"]]}, {"k": "own", "crop": [484, -10, 506, 156], "marks": [["path", "M506,4 h224 v90 h-224 Z", "r"], ["t", 764, 122, "? in all", "b", 30]]}]]]},
+  "fill": [
+   "37"
+  ]
  }
 }

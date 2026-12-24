@@ -110,12 +110,12 @@ L["guide"] = guide(
     wedo_watch=["<b>Agrees with Nouf (12 o’clock):</b> “Which hand is short? Where does it point?”",
                 "<b>Puts the long hand on the hour:</b> “The long hand goes to 12 for o’clock.”"],
     stuck="Use a geared clock. Turn the long hand once around and watch the short hand move to the next number.",
-    indep="Check every student's first ★ problem within 2 minutes. Keep a demo clock and pupil clocks on the tables. Read each question aloud.",
+    indep="Check every student's first ★ problem within 2 minutes. Keep a demo clock and student clocks on the tables. Read each question aloud.",
     skip="Protect: read and draw o’clock. Leave the lunch time and bedtime problems (★★ and ★★★) until reading is secure.",
     exits=["2 o’clock: reads the hour hand.", "12: knows the minute hand is on 12 at o’clock."],
     show="Show 3 clocks at 9, 6 and 8 o’clock. “Who goes to bed first? Last? How do you know?”",
     stems="“The hour hand is pointing to ___.” “The minute hand is pointing to 12.” “The time is ___ o’clock.” “___ o’clock is earlier than ___ o’clock.”",
-    support="A geared demo clock, pupil clocks, a 1 to 12 number line.",
+    support="A geared demo clock, student clocks, a 1 to 12 number line.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: hour hand, minute hand, o’clock.",
                       point="The clock is a 1 to 12 number line in a circle. The short hand points to the hour. When the long hand is on 12, it is exactly that hour: o’clock.",
@@ -142,32 +142,32 @@ attach(L, {
           student="“The hour hand is pointing to 3. The minute hand is pointing to 12. The time is 3 o’clock.”", tools=[CLK(3)]),
         N("In this problem we draw 10 o’clock.", "At o’clock the long hand is on 12; the short hand points to the hour, 10.",
           ["Draw the long hand to 12.", "Draw a short hand to 10.", "Check: short hand is shorter."], "Frame: “Long hand to 12. Short hand to 10.”",
-          "Set a pupil clock first, then draw.", "Drawing both hands long. Response: “The hour hand is short.”", tools=[CLK(10)]),
+          "Set a student clock first, then draw.", "Drawing both hands long. Response: “The hour hand is short.”", tools=[CLK(10)]),
     ],
     "wedo": [
         N("In this problem we find 9 o’clock.", "All the long hands are on 12, so the short hand tells us which clock is 9 o’clock.",
           ["Look at each short hand.", "A: 5. B: 9. C: 2.", "Circle B."], "Partner talk: “The hour hand is pointing to ___.”",
-          "Set 9 o’clock on a pupil clock and compare.", "Circling A or C. Response: “Read the short hand.”", tools=[CLK(9)]),
+          "Set 9 o’clock on a student clock and compare.", "Circling A or C. Response: “Read the short hand.”", tools=[CLK(9)]),
         N("In this problem we read 8 o’clock.", "The long hand on 12 means o’clock; the short hand points to 8.", ["Long hand: 12.", "Short hand: 8.", "Write 8."],
           "Frame: “It is 8 o’clock.”", "Point to each hand with a finger.", "Writing 12. Response: “Which hand is short?”", tools=[CLK(8)]),
         N("In this problem we draw 4 o’clock.", "Long hand to 12 for o’clock; short hand to 4 for the hour.", ["Long hand to 12.", "Short hand to 4."],
-          "Frame: “Long hand to 12. Short hand to 4.”", "Set a pupil clock, then draw.", "Long hand to 4. Response: “The long hand goes to 12.”", tools=[CLK(4)]),
+          "Frame: “Long hand to 12. Short hand to 4.”", "Set a student clock, then draw.", "Long hand to 4. Response: “The long hand goes to 12.”", tools=[CLK(4)]),
         N("In this problem Nouf says it is 12 o’clock.", "Nouf read the long hand. The short hand tells the hour: 5. So it is 5 o’clock.",
           ["Short hand: 5.", "Long hand: 12, o’clock.", "Circle False.", "Write 5."], "Frame: “Nouf is wrong. It is 5 o’clock.”",
           "Cover the long hand. Read the short hand.", "Circling True. Response: “Which hand tells the hour?”", tools=[CLK(5)]),
     ],
     "youdo": [
         N("In this problem we read 2 o’clock.", "Long hand on 12: o’clock. Short hand on 2.", ["Long hand: 12.", "Short hand: 2.", "Write 2."],
-          "Frame: “It is 2 o’clock.”", "A pupil clock beside the sheet.", "Writing 12. Response: “Read the short hand.”",
+          "Frame: “It is 2 o’clock.”", "A student clock beside the sheet.", "Writing 12. Response: “Read the short hand.”",
           tell="“Find the short hand first.”", tools=[CLK(2)]),
         N("In this problem we read 6 o’clock.", "The short hand points down to 6; the long hand is on 12.", ["Long hand: 12.", "Short hand: 6.", "Write 6."],
-          "Frame: “It is 6 o’clock.”", "A pupil clock beside the sheet.", "Writing 12 or 0. Response: “Where does the short hand point?”",
+          "Frame: “It is 6 o’clock.”", "A student clock beside the sheet.", "Writing 12 or 0. Response: “Where does the short hand point?”",
           tell="“The short hand tells the hour.”", tools=[CLK(6)]),
         N("In this problem we choose 11 o’clock or 12 o’clock.", "The short hand points to 11, so it is 11 o’clock.", ["Short hand: 11.", "Circle 11 o’clock."],
           "Read both choices aloud.", "Cover the long hand.", "Circling 12 o’clock. Response: “Is the short hand on 12?”",
           tell="“Do not read the long hand for the hour.”", tools=[CLK(11)]),
         N("In this problem we draw 1 o’clock.", "★★ Long hand to 12; short hand to 1.", ["Draw the long hand to 12.", "Draw a short hand to 1."],
-          "Frame: “Long hand to 12. Short hand to 1.”", "Set a pupil clock, then draw.", "Hands the same length. Response: “Make the hour hand short.”",
+          "Frame: “Long hand to 12. Short hand to 1.”", "Set a student clock, then draw.", "Hands the same length. Response: “Make the hour hand short.”",
           tell="“Long hand to 12 first.”", tools=[CLK(1)]),
         N("In this problem the clocks go 1, 2, 3 o’clock.", "★★ Each clock is 1 hour later. After 3 o’clock comes 4 o’clock.",
           ["Read: 1, 2, 3 o’clock.", "The next hour is 4.", "Write 4."], "Frame: “4 o’clock comes next.”", "Point along a 1 to 12 number line.",
@@ -211,7 +211,7 @@ def _S(concrete, visual, say, tools, ideas=None):
 def read(h):                         # read an o'clock time
     return _S([f"Use a big teaching clock. Set the long hand to 12 and the short hand to {h}.", "Put a finger on the short hand. Follow it to the number: " + str(h) + ".",
                "Put a finger on the long hand: it points to 12, so it is o’clock.", f"Say: “It is {h} o’clock.”"],
-              [f"Draw an arrow along the short hand to the {h}.", "Color the long hand red and ring the 12.", "Lay a 1 to 12 number track round the clock face: it is the same numbers."],
+              [f"Draw an arrow along the short hand to the {h}.", "Color the long hand red and ring the 12.", "Lay a 1 to 12 number track around the clock face: it is the same numbers."],
               f"“The short hand tells the hour. The long hand on 12 means o’clock. So it is {h} o’clock.”", [CLK(h), {"k": "numbertrack", "from": 1, "to": 12, "marker": h}])
 
 
@@ -233,8 +233,8 @@ for p, s in zip(L["ido"], [read(3), draw(10)]): _set(p, support=s)
 w1 = read(9); w1["concrete"] = ["Set 3 teaching clocks to 5, 9 and 2 o’clock.", "All the long hands point to 12. Look at the short hands.", "The short hand on 9: that clock is 9 o’clock."]
 w4 = read(5); w4["say"] = "“Nouf read the long hand. The long hand on 12 only tells o’clock. The short hand points to 5, so it is 5 o’clock.”"
 for p, s in zip(L["wedo"], [w1, read(8), draw(4), w4]): _set(p, support=s)
-pat = _S(["Set a teaching clock to 1 o’clock. Turn the long hand once all the way round: 2 o’clock.", "Again: 3 o’clock. Again: 4 o’clock."],
-         ["Number track 1 to 12: hop 1, 2, 3, then 4."], "“Each full turn of the long hand is 1 hour. After 3 o’clock comes 4 o’clock.”", [CLK(3), CLK(4)])
+pat = _S(["Set a teaching clock to 1 o’clock. Turn the long hand once all the way around: 2 o’clock.", "Again: 3 o’clock. Again: 4 o’clock."],
+         ["Number track 1 to 12: jump 1, 2, 3, then 4."], "“Each full turn of the long hand is 1 hour. After 3 o’clock comes 4 o’clock.”", [CLK(3), CLK(4)])
 lunch = _S(["Set one clock to 3 o’clock and one to 12 o’clock.", "Act out the school day: morning lessons, then lunch in the middle of the day."],
            ["Draw the sun high in the sky at 12 o’clock."], "“Lunch is in the middle of the day, at about 12 o’clock.”", [CLK(12), CLK(3)])
 t4 = read(4); t4["say"] = "“The long hand points to 12, but the short hand tells the hour. It points to 4, so it is 4 o’clock, not 12 o’clock.”"
@@ -256,7 +256,7 @@ L["warm4_guides"] = [
          support=_S(["Put 7 toy cars or counters in a line. Move each one as you count."], ["Draw a dot on each car: 4 and 3."], "“The last number tells how many: 7.”",
                     [{"k": "objects", "kind": "car", "n": 7}, {"k": "tenframe", "count": 7}])),
     _lgd(intro="In this box we count the sides of a square.", steps=["Put a finger on one side.", "Count each side: 1, 2, 3, 4.", "Write 4."], point="A square has 4 straight sides, all the same length.",
-         ell="Frame: “A square has ___ sides.”", tier2="Trace a real square tile.", watch="Counting a side twice. Response: “Start at a dot. Go round once.”",
+         ell="Frame: “A square has ___ sides.”", tier2="Trace a real square tile.", watch="Counting a side twice. Response: “Start at a dot. Go around once.”",
          tools=[{"k": "shapes2d", "shape": "square", "show": ["sides"]}],
          support=_S(["Make a square with 4 straws. Count the straws: 4."], ["Number each side of the square 1 to 4."], "“4 straight sides make a square.”",
                     [{"k": "shapes2d", "shape": "square", "show": ["sides"]}])),

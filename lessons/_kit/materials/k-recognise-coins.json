@@ -22,7 +22,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Sort: round coins in one tray, paper notes in the other.",
+   "example": "Sort: coins in one tray, bills in the other.",
    "sources": [
     "I Do (slide 9)",
     "We Do (slide 11)",
@@ -30,6 +30,7 @@
     "You Do (slide 15)",
     "2 · ★",
     "3 · ★★",
+    "You Do (slide 20)",
     "You Do (slide 21)"
    ]
   },
@@ -61,7 +62,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Read each coin. Move every 50 dh coin to a tray.",
+   "example": "Move every 50 dh coin to a tray.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",

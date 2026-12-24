@@ -53,7 +53,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.", work=ASN, a="always"),
         dict(multistep=True, stars=1, prompt="3/4 is greater than 2/3. Circle True or False. Explain.", work=TF, a="True. 3/4 = 9/12 and 2/3 = 8/12."),
-        dict(multistep=True, stars=1, prompt="Circle the odd one out. Explain.", work=mc(["12", "18", "24", "32"]), a="d) 32 (the others are multiples of 6)"),
+        dict(multistep=True, stars=1, prompt="Circle the odd one out. Explain.", work=mc(["12", "18", "24", "32"]), a="d) 32 (the others are multiples of 6). 18 also works (the others are multiples of 4)"),
         dict(stars=2, prompt="The product of 2 even numbers is a multiple of 4. Circle always, sometimes or never.", work=ASN,
              a="always (each even number has a factor 2, so 2 × 2 = 4 is a factor)"),
         dict(multistep=True, stars=2, prompt="Eman says: “0.25 is greater than 0.3, because 25 is greater than 3.” Circle True or False. Explain.", work=TF,
@@ -71,7 +71,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will reason about numbers. We explain our thinking with examples."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="We reason by trying examples, finding the pattern and explaining with math words: “It is ___ true because ___. For example, ___.”",

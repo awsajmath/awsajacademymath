@@ -163,14 +163,15 @@ L = dict(
     wedo=[P(e, blanks=True) for e in W],
     youdo=[P(Y[0], stars=1, blanks=True), P(Y[1], stars=1, blanks=True), P(Y[2], stars=1, blanks=True), P(Y[3], stars=2), P(Y[4], stars=2), P(Y[5], stars=2),
            P(Y7, stars=3, prompt="Sara has some stickers. She gets 12 more. Now she has 30. Solve n + 12 = 30."),
-           P(Y8, stars=3, multistep=True, prompt="5 boxes hold 40 pens in all. Each box holds n pens. Write the equation and solve it."),
+           dict(P(Y8, stars=3, multistep=True, prompt="5 boxes hold 40 pens in all. Each box holds n pens. Write the equation and solve it."),
+                a="5 × n = 40; n = 8 (check: 5 × 8 = 40)"),
            dict(stars=3, prompt="Luay solves n + 6 = 10. Luay says: “n = 16.” Circle True or False. Explain.",
                 svg=eqbar(10, ["n", 6], upto=0, ans=4), work=frame('True &nbsp; False') + frame(f'n = {BOX}') + frame(f'Check: {BOX} + 6 = 10'), wide=True,
                 a="4 (False: the inverse of + 6 is − 6, n = 10 − 6 = 4)")],
     exit=[dict(P(X[0]), wide=False), dict(P(X[1]), wide=False)],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 6.EE.B.7 (key lesson in Grade 5)"
+L["guide_src"] = "Our custom guide (Guide D format) · 6.EE.B.7 (key lesson in Grade 5)"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To solve a one-step equation, draw the bar model (the whole on top, the parts under it), use the inverse to find n, then check by putting n back in.",

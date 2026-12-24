@@ -18,7 +18,7 @@
   {"n": 16, "say": "Each part of the bar is 8.", "ask": "How many parts of 8 make 32?", "look_for": {"right": "4. 8.", "mistake": "Writes 8 in both boxes: mixes up the parts and the part size."}},
   {"n": 17, "say": "Check each one with groups of 8.", "ask": "Is 8 ÷ 8 = 0 true or false?", "look_for": {"right": "True. False (36 does not divide by 8 exactly). False (8 ÷ 8 = 1).", "mistake": "Circles True for 8 ÷ 8 = 0: thinks sharing 8 leaves nothing."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Is 8 ÷ 8 = 0 true?", "look_for": {"right": "1: 3 · 2: 4. 8. · 3: True. False (36 does not divide by 8 exactly). False (8 ÷ 8 = 1).", "mistake": "Calling 8 ÷ 8 = 0 true."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many coins does each person get?", "look_for": {"right": "1: 4 · 2: 5. 5 groups of 8 make 40.", "mistake": "Writes 8 for 1: gives the number of people."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many coins does each person get?", "look_for": {"right": "1: 6 · 2: 5. 5 groups of 8 make 40.", "mistake": "Writes 8 for 1: gives the number of people."}},
   {"n": 20, "say": "Share 8 onto 8 plates.", "ask": "What is 8 ÷ 8?", "look_for": {"right": "1", "mistake": "Writes 0: thinks sharing 8 onto 8 plates leaves none on each plate."}},
   {"n": 21, "say": "Use the multiplication fact to help you divide.", "ask": "What is 48 ÷ 8?", "look_for": {"right": "6", "mistake": "Writes 8: writes the group size, not the number of 8s."}},
   {"n": 22, "say": "Count in 8s to 56.", "ask": "How many groups of 8 are in 56?", "look_for": {"right": "b) 7", "mistake": "Circles 8: picks the group size, not the number of groups."}},

@@ -5,7 +5,7 @@
    Each sheet: a page thumbnail (the Google Drive thumbnail of the PDF, "PDF" when it cannot load), its title, the note on how
    it fits, its grade, the ACTIVITY / LOOSE FIT tags and its answer KEY. Hover a sheet: a big preview of its first page beside
    it ("Preview not available. Sign in to the school Google account to see it." when Drive will not show it). Click: the PDF
-   opens in Google Drive in a new tab. Three lists (practise this skill, prerequisite skills, related skills), each showing
+   opens in Google Drive in a new tab. Three lists (practice this skill, prerequisite skills, related skills), each showing
    the first few with "show all N".
    The look is in home/lessonlist.css (.ws-*). Styles taken from the Weekly Pacing's own inline styles.
    A sheet is {i: Drive file id, t: title, g: grade, k: answer key Drive id, n: note, c: code ("a" activity, "w" loose fit)}.
@@ -17,7 +17,7 @@
   const fileUrl = id => `https://drive.google.com/file/d/${id}/view`;
   const thumbUrl = (id, w) => `https://drive.google.com/thumbnail?id=${id}&sz=w${w}`;
   const NOTE = 'Preview not available. Sign in to the school Google account to see it.';
-  const LISTS = [['c', 'PRACTISE THIS SKILL', '#2E7D32', 4], ['p', 'PREREQUISITE SKILLS', '#6A1B9A', 3], ['r', 'RELATED SKILLS', '#B26A00', 3]];
+  const LISTS = [['c', 'PRACTICE THIS SKILL', '#2E7D32', 4], ['p', 'PREREQUISITE SKILLS', '#6A1B9A', 3], ['r', 'RELATED SKILLS', '#B26A00', 3]];
   const idOf = u => (/\/d\/([^/?#]+)/.exec(String(u || '')) || [])[1] || '';
 
   function sheet(e, S) {
@@ -30,15 +30,15 @@
     return out;
   }
 
-  // grid: the big picture tile of the More resources panel (Tim 16 Dec: 3 across, the name only in the pop-up)
+  // grid: the big picture tile of the More resources panel (Tim 16 Dec), with its name under it (Tim 23 Dec)
   function card(x, grid) {
     const tag = (t, bg) => `<span class="ws-tag" style="background:${bg}">${t}</span>`;
     const tags = `${String(x.c).includes('a') ? tag('ACTIVITY', '#8A7F6D') : ''}${String(x.c).includes('w') ? tag('LOOSE FIT', '#B07A1A') : ''}`;
     const key = x.k ? `<a class="ws-key" href="${esc(fileUrl(x.k))}" target="_blank" rel="noopener noreferrer" title="Answer key" aria-label="Answer key: ${esc(x.t)}">KEY</a>` : '';
     if (grid) return `<div class="ws-card ws-tile" data-ws-sheet="${esc(x.i)}" data-ws-name="${esc(x.t)}"${x.n ? ` data-ws-note="${esc(x.n)}"` : ''}>` +
       `<a class="ws-a" href="${esc(fileUrl(x.i))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(x.t)}">` +
-      `<span class="ws-th"><img src="${esc(thumbUrl(x.i, 400))}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ws-thumb></span>` +
-      `<span class="ws-tb">${x.g ? `<span class="ws-g" data-ws-g="${esc(x.g)}">${esc(x.g)}</span>` : ''}${tags}</span></a>${key}</div>`;
+      `<span class="ws-th"><img src="${esc(thumbUrl(x.i, 700))}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ws-thumb></span>` +
+      `<span class="ws-tb">${x.g ? `<span class="ws-g" data-ws-g="${esc(x.g)}">${esc(x.g)}</span>` : ''}${tags}</span><span class="ws-tn">${esc(x.t)}</span></a>${key}</div>`;
     return `<div class="ws-card" data-ws-sheet="${esc(x.i)}">` +
       `<a class="ws-a" href="${esc(fileUrl(x.i))}" target="_blank" rel="noopener noreferrer" title="${esc(x.t)}">` +
       `<span class="ws-th"><img src="${esc(thumbUrl(x.i, 120))}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ws-thumb></span>` +
@@ -47,7 +47,7 @@
   }
 
   // the three lists of one lesson; e: {c, p, r}, each a list of sheets (any form sheet() reads); o.grid: big picture tiles,
-  // 3 across, the first 3 of each list shown (the More resources panel)
+  // 4 across, the first 4 of each list shown (the More resources panel)
   // the hand-picked top-up for lessons with fewer than 3 sheets (Tim 16 Dec: related first, then prerequisite):
   // home/ws_extra.json {slug: {r: [sheet], p: [sheet]}} (lessons/_kit/build_ws_extra.js), added when o.slug is given
   const ME = (document.currentScript && document.currentScript.src) || '';
@@ -59,11 +59,11 @@
     const L0 = k => (((e || {})[k]) || []).map(x => sheet(x, S)).filter(Boolean);
     const L = k => { const a = L0(k), b = ((xt || {})[k] || []).filter(y => !a.some(x => x.t === y.t)); return a.concat(b); };
     const c = L('c'), p = L('p'), r = L('r');
-    let h = !c.length ? `<div class="ws-none">No worksheet practises this exact skill yet${r.length || p.length ? ', try the related or prerequisite sheets.' : '.'}</div>` : '';
+    let h = !c.length ? `<div class="ws-none">No worksheet practices this exact skill yet${r.length || p.length ? ', try the related or prerequisite sheets.' : '.'}</div>` : '';
     LISTS.forEach(([k, label, tone, start]) => {
       const xs = k === 'c' ? c : k === 'p' ? p : r;
       if (!xs.length) return;
-      const n0 = grid ? 3 : start;
+      const n0 = grid ? 4 : start;
       h += `<div class="ws-list${grid ? ' ws-grid' : ''}" data-ws-list="${k}" data-ws-all="0"><div class="ws-lh" style="color:${tone}">${label} (${xs.length})</div>` +
         (grid ? '<div class="ws-gr">' : '') + xs.map((x, i) => (i < n0 ? card(x, grid) : card(x, grid).replace(/class="ws-card( ws-tile)?"/, 'class="ws-card$1 ws-more"'))).join('') + (grid ? '</div>' : '') +
         (xs.length > n0 ? `<button type="button" class="ws-all" data-ws-more="${xs.length}">show all ${xs.length}</button>` : '') + `</div>`;

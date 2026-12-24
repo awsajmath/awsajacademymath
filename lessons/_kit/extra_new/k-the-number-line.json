@@ -1,0 +1,364 @@
+{
+ "id": "K_The_number_line",
+ "module": "k_the_number_line",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(wide=True, prompt=\"The arrow points to 7. Circle True or False.\", svg=KL(labels=\"ends\", arrow=7), work=TF,\n             a=\"True: 7 marks from 0.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: []}]\"></div><h4>Introduce</h4><p>In this problem we check the arrow.</p><h4>Teaching point</h4><p>Only 0 and 10 are written. Count the marks from 0: the arrow is on 7. True.</p><h4>How to do it</h4><ol><li>Finger on 0.</li><li>Count the marks to the arrow: 7.</li><li>Circle True.</li></ol><h4>Teacher words</h4><p>“Count the marks from 0.”</p><h4>ELL access</h4><p>Students say: “I count the *marks* / from 0. | The arrow is on [7]. / It is [True].”</p><h4>Tier 2-3 access</h4><p>Partly done: write 1, 2, 3 on the first marks. Student counts on to the arrow.</p><h4>Watch for</h4><p>Counting 0 as 1. Response: “0 is the start.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count to 10 in order. Point along a number track: 0, 1, 2 ... 10.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 7, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use a desk number line with only 0 and 10 labeled.</li><li>Move a counter from 0 to the arrow mark.</li><li>Count the marks as you go.</li><li>Compare with 7.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Visual</h5><ol><li>Put a finger on 0.</li><li>Count each mark to the arrow.</li><li>Compare with 7.</li><li>Circle True or False.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 7, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“The arrow is 7 marks from 0, so it points to 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;0&quot;, &quot;10&quot;], &quot;rows&quot;: [&quot;line&quot;], &quot;data&quot;: [[&quot;0&quot;, &quot;10&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;scale&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 10, &quot;minor&quot;: 1, &quot;marks&quot;: [[7, &quot;?&quot;, 0, &quot;y&quot;, 0, 2], [1, &quot;1&quot;, 1, &quot;o&quot;], [2, &quot;2&quot;, 1, &quot;o&quot;], [3, &quot;3&quot;, 1, &quot;o&quot;], [4, &quot;4&quot;, 1, &quot;o&quot;], [5, &quot;5&quot;, 1, &quot;o&quot;], [6, &quot;6&quot;, 1, &quot;o&quot;], [7, &quot;7&quot;, 2, &quot;a&quot;]], &quot;say&quot;: [&quot;Look at the arrow. Put your finger on {0}.&quot;, &quot;Count the marks: |1, 2, 3, 4, 5, 6|.&quot;, &quot;The next mark is [7]. The arrow points to 7. It is [True]. // We count the marks from 0. // Count from 0: *7*.&quot;], &quot;eq&quot;: [&quot;The arrow is on 7:&quot;, &quot;True&quot;]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it true?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes (card or thumb up): True: 7 marks from 0.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 7, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 7}]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: does the arrow point to 7?",
+    "steps": [
+     "Start at 0.",
+     "Count the marks: 1, 2, 3.",
+     "Count on: 4, 5, 6. The arrow is next.",
+     "So the arrow points to 7. Circle True."
+    ],
+    "why": "The arrow is 7 marks from 0.",
+    "say": [
+     "I count the marks.",
+     "Circle True."
+    ],
+    "answer": "True. The arrow is 7 marks from 0.",
+    "pic": {
+     "make": [
+      [
+       "Stand on 0. Find the arrow.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "lab": [
+         0,
+         10
+        ],
+        "pts": [
+         [
+          7,
+          "arrow"
+         ]
+        ]
+       }
+      ],
+      [
+       "Step on each mark. Say 1, 2, 3 ...",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "lab": [
+         0,
+         10
+        ],
+        "pts": [
+         [
+          7,
+          "arrow"
+         ]
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "1"
+         ],
+         [
+          1,
+          2,
+          "2"
+         ],
+         [
+          2,
+          3,
+          "3"
+         ]
+        ]
+       }
+      ],
+      [
+       "Step to the arrow. What number do you say?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "lab": [
+         0,
+         10
+        ],
+        "pts": [
+         [
+          7,
+          "arrow"
+         ]
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "1"
+         ],
+         [
+          1,
+          2,
+          "2"
+         ],
+         [
+          2,
+          3,
+          "3"
+         ],
+         [
+          3,
+          4,
+          "4"
+         ],
+         [
+          4,
+          5,
+          "5"
+         ],
+         [
+          5,
+          6,
+          "6"
+         ]
+        ],
+        "ask": [
+         7
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to 0. Point to the red arrow.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -22,
+         672,
+         176
+        ]
+       }
+      ],
+      [
+       "Start at 0. Count the marks: 1, 2, 3 ...",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -22,
+         672,
+         176
+        ],
+        "marks": [
+         [
+          "t",
+          93.2,
+          120,
+          "1",
+          "g",
+          28
+         ],
+         [
+          "t",
+          152.4,
+          120,
+          "2",
+          "g",
+          28
+         ],
+         [
+          "t",
+          211.6,
+          120,
+          "3",
+          "g",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Count on: 4, 5, 6. The arrow is next.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -22,
+         672,
+         176
+        ],
+        "marks": [
+         [
+          "t",
+          93.2,
+          120,
+          "1",
+          "g",
+          28
+         ],
+         [
+          "t",
+          152.4,
+          120,
+          "2",
+          "g",
+          28
+         ],
+         [
+          "t",
+          211.6,
+          120,
+          "3",
+          "g",
+          28
+         ],
+         [
+          "t",
+          270.8,
+          120,
+          "4",
+          "g",
+          28
+         ],
+         [
+          "t",
+          330.0,
+          120,
+          "5",
+          "g",
+          28
+         ],
+         [
+          "t",
+          389.2,
+          120,
+          "6",
+          "g",
+          28
+         ],
+         [
+          "t",
+          448.4,
+          120,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So does the arrow point to 7? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -22,
+          672,
+          176
+         ],
+         "marks": [
+          [
+           "t",
+           93.2,
+           120,
+           "1",
+           "g",
+           28
+          ],
+          [
+           "t",
+           152.4,
+           120,
+           "2",
+           "g",
+           28
+          ],
+          [
+           "t",
+           211.6,
+           120,
+           "3",
+           "g",
+           28
+          ],
+          [
+           "t",
+           270.8,
+           120,
+           "4",
+           "g",
+           28
+          ],
+          [
+           "t",
+           330.0,
+           120,
+           "5",
+           "g",
+           28
+          ],
+          [
+           "t",
+           389.2,
+           120,
+           "6",
+           "g",
+           28
+          ],
+          [
+           "t",
+           448.4,
+           120,
+           "?",
+           "b",
+           30
+          ]
+         ],
+         "h": 160
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "w": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "fp": "tx2wjj"
+    },
+    "fill": [
+     "7"
+    ]
+   },
+   "g3": {
+    "say": "Let's check the arrow.",
+    "ask": "Does the arrow point to 7?",
+    "right": "True: 7 marks from 0.",
+    "mistake": "Says false: counts 0 as 1."
+   },
+   "materials": "1 number line (0 to 10), 1 counter"
+  }
+ ]
+}

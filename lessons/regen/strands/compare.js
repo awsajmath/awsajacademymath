@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, PK and K picture comparisons with NO numbers (L4): which is
+/* Elementary Math: Regenerate engine, Measurement strand, PK and K picture comparisons with NO numbers (L4): which is
  * longer or shorter, taller or shorter, holds more.
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
@@ -336,7 +336,7 @@
       return long ? (endsFurther ? 'it starts later' : 'shorter: its end stops first') : 'longer: its end goes further';
     });
     var steps = [];
-    if (start) steps.push({ text: 'Check the start line.', change: 'The ends line up.', say: 'All the ' + plural(nm) + ' start at the dashed line.' });
+    if (start) steps.push({ text: 'Check the start line.', change: 'The starts line up.', say: 'All the ' + plural(nm) + ' start at the dashed line.' });
     else steps.push({ text: 'Compare the ends.', change: 'They start in different places.', say: 'Look where each one starts and where it stops.' });
     var dir = long ? 'goes the furthest' : 'stops first';
     if (!start) steps.push({ text: 'Line them up in your head.', change: cap(names[right]) + ' is ' + (long ? 'longer' : 'shorter') + '.', say: 'Slide them so the starts line up. Then compare the other ends.' });

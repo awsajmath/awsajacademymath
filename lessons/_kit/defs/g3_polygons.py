@@ -211,13 +211,13 @@ _SUP = {
     "prereq": [
         S(["Hold a hexagon pattern block.", "Put a counter on each side as you count: 6."], ["Draw the hexagon. Number each side 1 to 6."], "“Count each side once. Mark where you start.”",
           "Count the vertices too: also 6.", [SH("hexagon")]),
-        S(["Lay strips of 5, 2, 5 and 2 squares around a rectangle.", "Count all the squares round the edge: 14."], ["Write the length on all 4 sides.", "Add: 5 + 2 + 5 + 2."],
+        S(["Lay strips of 5, 2, 5 and 2 squares around a rectangle.", "Count all the squares around the edge: 14."], ["Write the length on all 4 sides.", "Add: 5 + 2 + 5 + 2."],
           "“Perimeter is all the way around: all 4 sides.”", "Walk a finger round and say each length.", [{"k": "grid", "cols": 8, "rows": 5}]),
         S(["Put a paper strip on one side of each shape. Mark its length.", "Check the other sides with the strip."], ["Write the side lengths on each shape."],
           "“A square has 4 equal sides. A rectangle has 2 long and 2 short.”", "Fold the square corner to corner: the sides match.", [SA("square", "rectangle")]),
     ],
     "ido": [
-        S(["Run a finger round each shape card: is there a gap? Is there a curve?", "Put the cards in 2 piles: polygon, not a polygon."], ["Tick each straight side. Ring any curve or gap."],
+        S(["Run a finger around each shape card: is there a gap? Is there a curve?", "Put the cards in 2 piles: polygon, not a polygon."], ["Tick each straight side. Ring any curve or gap."],
           "“A polygon is closed, with only straight sides.”", "Test 1 shape at a time.", [{"k": "shapes2d", "shapes": ["triangle", "circle", "hexagon", IRR("pentagon")], "show": ["sides"]}]),
         S([STRAW + " Make a square, then push it into a rhombus.", "The sides stay equal. The corners change."], ["Mark the equal sides with ticks.", "Color the 2 sharp angles and the 2 wide angles."],
           "“Regular needs equal sides AND equal angles. The rhombus angles are not equal.”", "Lay a paper corner on each angle to compare.", [SA("square", "rhombus")]),

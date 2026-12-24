@@ -52,7 +52,7 @@
    "Line up 5 dots and 10 dots, one under the other.",
    "Match each dot with a partner.",
    "5 of the 10 dots have no partner.",
-   "10 is more than 5.",
+   "Which row has dots left over? Look at its number.",
    "So 10 is the greater number. Circle 10."
   ],
   "why": "The row with dots left over has more, so 10 is greater.",
@@ -61,6 +61,626 @@
    "10 has dots left over.",
    "10 is greater than 5."
   ],
-  "answer": "10 is greater than 5. Circle 10."
+  "answer": "10 is greater than 5. Circle 10.",
+  "keep": [{"k": "grid", "x": [0, 1200], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[5, -24], [121, -24], [121, -105], [5, -105]], "c": "r", "t": "5"}, {"p": [[5, -246], [121, -246], [121, -328], [5, -328]], "c": "b", "t": "10"}], "cir": [[205, -64, 31, "r"], [305, -64, 31, "r"], [405, -64, 31, "r"], [505, -64, 31, "r"], [605, -64, 31, "r"], [205, -287, 31, "b"], [305, -287, 31, "b"], [405, -287, 31, "b"], [505, -287, 31, "b"], [605, -287, 31, "b"], [745, -287, 31, "b"], [845, -287, 31, "b"], [945, -287, 31, "b"], [1045, -287, 31, "b"], [1145, -287, 31, "b"]]}, {"k": "grid", "x": [0, 1200], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[205, -96], [205, -255]], "c": "k"}, {"p": [[305, -96], [305, -255]], "c": "k"}, {"p": [[405, -96], [405, -255]], "c": "k"}, {"p": [[505, -96], [505, -255]], "c": "k"}, {"p": [[605, -96], [605, -255]], "c": "k"}, {"p": [[5, -24], [121, -24], [121, -105], [5, -105]], "c": "r", "t": "5"}, {"p": [[5, -246], [121, -246], [121, -328], [5, -328]], "c": "b", "t": "10"}], "cir": [[205, -64, 31, "r"], [305, -64, 31, "r"], [405, -64, 31, "r"], [505, -64, 31, "r"], [605, -64, 31, "r"], [205, -287, 31, "b"], [305, -287, 31, "b"], [405, -287, 31, "b"], [505, -287, 31, "b"], [605, -287, 31, "b"], [745, -287, 31, "b"], [845, -287, 31, "b"], [945, -287, 31, "b"], [1045, -287, 31, "b"], [1145, -287, 31, "b"]]}, {"k": "grid", "x": [0, 1200], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[1169, -242], [1187, -250], [1195, -268], [1195, -306], [1187, -325], [1169, -332], [721, -332], [703, -325], [695, -306], [695, -268], [703, -250], [721, -242]], "c": "y"}, {"p": [[205, -96], [205, -255]], "c": "k"}, {"p": [[305, -96], [305, -255]], "c": "k"}, {"p": [[405, -96], [405, -255]], "c": "k"}, {"p": [[505, -96], [505, -255]], "c": "k"}, {"p": [[605, -96], [605, -255]], "c": "k"}, {"p": [[5, -24], [121, -24], [121, -105], [5, -105]], "c": "r", "t": "5"}, {"p": [[5, -246], [121, -246], [121, -328], [5, -328]], "c": "b", "t": "10"}], "cir": [[205, -64, 31, "r"], [305, -64, 31, "r"], [405, -64, 31, "r"], [505, -64, 31, "r"], [605, -64, 31, "r"], [205, -287, 31, "b"], [305, -287, 31, "b"], [405, -287, 31, "b"], [505, -287, 31, "b"], [605, -287, 31, "b"], [745, -287, 31, "b"], [845, -287, 31, "b"], [945, -287, 31, "b"], [1045, -287, 31, "b"], [1145, -287, 31, "b"]]}, {"k": "grid", "x": [0, 1200], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[1169, -242], [1187, -250], [1195, -268], [1195, -306], [1187, -325], [1169, -332], [721, -332], [703, -325], [695, -306], [695, -268], [703, -250], [721, -242]], "c": "y"}, {"p": [[205, -96], [205, -255]], "c": "k"}, {"p": [[305, -96], [305, -255]], "c": "k"}, {"p": [[405, -96], [405, -255]], "c": "k"}, {"p": [[505, -96], [505, -255]], "c": "k"}, {"p": [[605, -96], [605, -255]], "c": "k"}, {"p": [[5, -24], [121, -24], [121, -105], [5, -105]], "c": "r", "t": "5"}, {"p": [[5, -246], [121, -246], [121, -328], [5, -328]], "c": "b", "t": "10"}], "cir": [[205, -64, 31, "r"], [305, -64, 31, "r"], [405, -64, 31, "r"], [505, -64, 31, "r"], [605, -64, 31, "r"], [205, -287, 31, "b"], [305, -287, 31, "b"], [405, -287, 31, "b"], [505, -287, 31, "b"], [605, -287, 31, "b"], [745, -287, 31, "b"], [845, -287, 31, "b"], [945, -287, 31, "b"], [1045, -287, 31, "b"], [1145, -287, 31, "b"]]}, {"k": "grid", "x": [0, 1200], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[-279, 227], [1479, 227], [1479, -1894], [-279, -1894]], "c": "w"}, {"p": [[1169, -242], [1187, -250], [1195, -268], [1195, -306], [1187, -325], [1169, -332], [721, -332], [703, -325], [695, -306], [695, -268], [703, -250], [721, -242]], "c": "y"}, {"p": [[205, -96], [205, -255]], "c": "k"}, {"p": [[305, -96], [305, -255]], "c": "k"}, {"p": [[405, -96], [405, -255]], "c": "k"}, {"p": [[505, -96], [505, -255]], "c": "k"}, {"p": [[605, -96], [605, -255]], "c": "k"}, {"p": [[5, -24], [121, -24], [121, -105], [5, -105]], "c": "r", "t": "5"}, {"p": [[108, -231], [126, -239], [134, -257], [134, -317], [126, -335], [108, -343], [18, -343], [0, -335], [-8, -317], [-8, -257], [0, -239], [18, -231]], "c": "y"}, {"p": [[5, -246], [121, -246], [121, -328], [5, -328]], "c": "b", "t": "10"}], "cir": [[205, -64, 31, "r"], [305, -64, 31, "r"], [405, -64, 31, "r"], [505, -64, 31, "r"], [605, -64, 31, "r"], [205, -287, 31, "b"], [305, -287, 31, "b"], [405, -287, 31, "b"], [505, -287, 31, "b"], [605, -287, 31, "b"], [745, -287, 31, "b"], [845, -287, 31, "b"], [945, -287, 31, "b"], [1045, -287, 31, "b"], [1145, -287, 31, "b"]]}]
+ },
+ "warm-0": {
+  "goal": "We find: how many cubes are in the tower.",
+  "steps": [
+   "Touch each cube once.",
+   "Count: 1, 2, 3, 4, 5 ...",
+   "So the last number is 6. There are 6 cubes."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "The last number is 6.",
+   "There are 6 cubes."
+  ],
+  "answer": "There are 6 cubes.",
+  "pic": {
+   "fp": "j28zmn",
+   "see": [
+    ["Look at the tower. Point to the bottom cube.", {"k": "own", "crop": [-60, 0, 182, 288], "marks": [["ring", 4, 232, 54, 54]]}],
+    ["Touch each cube once. Count up: 1, 2, 3 ...", {"k": "own", "crop": [-60, 0, 182, 288], "marks": [["t", 31, 259, "1", "w", 26], ["t", 31, 213, "2", "w", 26], ["t", 31, 167, "3", "w", 26], ["t", 31, 121, "?", "w", 26], ["t", 31, 75, "?", "w", 26], ["t", 31, 29, "?", "w", 26]]}],
+    ["So write the last number you say.", {"k": "own", "crop": [-60, 0, 182, 288]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Start at 10.",
+   "Each mark is 1 more: 11, 12, 13 ...",
+   "So the arrow is on 14."
+  ],
+  "why": "Each mark on this line is 1 more.",
+  "say": [
+   "Start at 10.",
+   "Count each mark.",
+   "The arrow is on 14."
+  ],
+  "answer": "The arrow is on 14.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Find the red arrow. It points to a mark.", {"k": "own", "marks": [["fill", 212, 74, 36, 30, "w"], ["t", 230, 91, "?", "b", 26], ["ring", 212, 2, 36, 68]], "crop": [0, 0, 564, 116]}],
+    ["Start at 10. Count each mark to the arrow.", {"k": "own", "marks": [["path", "M24,42 Q48,18 72,42", "b"], ["path", "M76,42 Q100,18 124,42", "b"], ["path", "M128,42 Q152,18 176,42", "b"], ["path", "M180,42 Q204,18 228,42", "b"], ["fill", 212, 74, 36, 30, "w"], ["t", 230, 91, "?", "b", 26]], "crop": [0, 0, 564, 116]}],
+    ["So write the number under the arrow.", {"k": "own", "marks": [["fill", 212, 74, 36, 30, "w"], ["t", 230, 91, "?", "b", 26]], "crop": [0, 0, 564, 116]}]
+   ]
+  },
+  "fill": ["14"]
+ },
+ "pre-1": {
+  "goal": "We find: the next number when we count in 5s.",
+  "steps": [
+   "Say 5, 10, 15.",
+   "Each number is 5 more.",
+   "So 15 + 5 = 20. The next number is 20."
+  ],
+  "why": "When we count in 5s, each number is 5 more.",
+  "say": [
+   "5, 10, 15 ...",
+   "Each jump is 5.",
+   "The next number is 20."
+  ],
+  "answer": "5, 10, 15, 20. The next number is 20.",
+  "pic": {
+   "fp": "vvmisy",
+   "see": [
+    ["Point and say: 5, 10, 15.", {"k": "own", "marks": [["path", "M4,4 h192 v60 h-192 Z", "b"]]}],
+    ["How many more is each jump?", {"k": "own", "crop": [0, -44, 264, 112], "marks": [["path", "M40,0 Q68,-24 96,-1 M87,-2 L96,-1 L94,-10", "g"], ["t", 68, -27, "?", "g", 18], ["path", "M104,0 Q132,-24 160,-1 M151,-2 L160,-1 L158,-10", "g"], ["t", 132, -27, "?", "g", 18]]}],
+    ["Each jump is 5 more.", {"k": "own", "crop": [0, -44, 264, 112], "marks": [["path", "M40,0 Q68,-24 96,-1 M87,-2 L96,-1 L94,-10", "g"], ["t", 68, -27, "5 more", "g", 18], ["path", "M104,0 Q132,-24 160,-1 M151,-2 L160,-1 L158,-10", "g"], ["t", 132, -27, "5 more", "g", 18]]}],
+    ["Start at 15. Jump 5 more. Where do you land?", [{"k": "own", "crop": [0, -44, 264, 112], "marks": [["path", "M40,0 Q68,-24 96,-1 M87,-2 L96,-1 L94,-10", "g"], ["t", 68, -27, "5 more", "g", 18], ["path", "M104,0 Q132,-24 160,-1 M151,-2 L160,-1 L158,-10", "g"], ["t", 132, -27, "5 more", "g", 18], ["path", "M168,0 Q196,-24 224,-1 M215,-2 L224,-1 L222,-10", "g"], ["t", 196, -27, "5 more", "g", 18]]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 5, 10, 15, 25], "ask": [20], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]]}]],
+    ["So write the next number in the box.", {"k": "own", "marks": [["t", 228, 34, "?", "b", 32]]}]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "ido-0": {
+  "goal": "We find: what this note is.",
+  "steps": [
+   "Find the big number on the note.",
+   "The number tells how many riyals.",
+   "So the number is 10. This is a QR 10 note."
+  ],
+  "why": "The number on a note tells what it is worth.",
+  "say": [
+   "The number is 10.",
+   "It is worth 10 riyals.",
+   "This is a QR 10 note."
+  ],
+  "answer": "This is a QR 10 note.",
+  "pic": {
+   "fp": "54o6o8",
+   "make": [
+    ["Look at this note. Find a play note with the same number.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["mon", ["n50", "n5", "n10", "n1"]]]}]],
+    ["Put your finger on the number.", {"k": "own", "h": 230, "marks": [["ring", 123.9, 27.3, 69.3, 52.8]]}],
+    ["Put 1 counter for each riyal. Stop at that number.", [{"k": "own", "h": 170, "marks": [["ring", 123.9, 27.3, 69.3, 52.8]]}, {"k": "gk", "p": [["tf", 2, 0]]}]]
+   ],
+   "see": [
+    ["Look at the note. Find the number.", {"k": "own"}],
+    ["Trace the number with your finger.", {"k": "own", "marks": [["ring", 123.9, 27.3, 69.3, 52.8]]}],
+    ["Look at the word under it. This is Qatar money.", {"k": "own", "marks": [["ring", 62, 82, 104, 28]]}],
+    ["So write the number in the sentence.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["t", "This is a QR ? note.", "k", 32]]}]]
+   ]
+  },
+  "fill": ["10"]
+ },
+ "ido-1": {
+  "goal": "We find: how many QR 5 notes there are.",
+  "steps": [
+   "Look for 5 on each note.",
+   "Do not count QR 10 and QR 1.",
+   "So count the QR 5 notes: 1, 2, 3. There are 3 QR 5 notes."
+  ],
+  "why": "Read the number on each note. Count only one kind.",
+  "say": [
+   "I look for 5.",
+   "I count each one once.",
+   "There are 3 QR 5 notes."
+  ],
+  "answer": "There are 3 QR 5 notes.",
+  "pic": {
+   "fp": "q3olyt",
+   "make": [
+    ["Put out play notes like this.", {"k": "own", "crop": [-48, 0, 362, 236]}],
+    ["Make a pile for QR 5. Put one note in it.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170, "marks": [["path", "M4,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "QR 5 pile", "k", 24], ["mon", ["n5"], {"q": 1}]]]]}]],
+    ["Find each QR 5 note. Put it in the pile.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170}, {"k": "gk", "p": [["col", ["row", ["t", "QR 5 pile", "k", 24], ["mon", ["n5", "n5"], {"q": 1}]]]]}]],
+    ["Count the notes in the QR 5 pile.", {"k": "gk", "p": [["col", ["row", ["t", "QR 5 pile", "k", 24], ["mon", ["n5", "n5"], {"q": 1}]], ["row", ["t", "How many?", "k", 24], ["eq", "[?]", 32]]]]}]
+   ],
+   "see": [
+    ["Point to each note. Read the number.", {"k": "own", "crop": [-48, 0, 362, 236]}],
+    ["Which notes are not QR 5?", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300}],
+    ["QR 10 and QR 1 are not QR 5. Cross them out.", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64]]}],
+    ["Count only the QR 5 notes: 1, 2 ...", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64], ["t", -24, 36, "1", "b", 28], ["t", -24, 118, "2", "b", 28], ["t", -24, 200, "?", "b", 28]]}],
+    ["So write how many in the sentence.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 230, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64]]}, {"k": "gk", "p": [["t", "There are ? QR 5 notes.", "k", 32]]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "ido-2": {
+  "goal": "We find: which note is worth more.",
+  "steps": [
+   "Read the numbers: 5 and 50.",
+   "Look at the number, not the paper size.",
+   "So 50 is greater than 5. QR 50 is worth more. Circle B."
+  ],
+  "why": "The number tells what a note is worth.",
+  "say": [
+   "The numbers are 5 and 50.",
+   "50 is greater than 5.",
+   "QR 50 is worth more."
+  ],
+  "answer": "B. 50 is greater than 5. The QR 50 note is worth more.",
+  "pic": {
+   "fp": "2unf4c",
+   "make": [
+    ["Take these 2 play notes.", {"k": "own", "crop": [0, 0, 404, 164]}],
+    ["Put out 5 cubes for note A.", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M4,0 h208 v118 h-208 Z", "b"]]}, {"k": "gk", "p": [["b10", 0, 0, 5, {"lab": "QR 5"}]]}]],
+    ["Now note B. Count in tens: 10, 20 ...", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M272,44 h128 v74 h-128 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 5, {"lab": "QR 5"}], ["b10", 0, 2, 0, {"lab": "20"}], ["eq", "[?]", 32]]]}]],
+    ["Stop at 50. Which note has more?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M272,44 h128 v74 h-128 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 5, {"lab": "QR 5"}], ["b10", 0, 5, 0, {"lab": "QR 50"}]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 notes. Which paper is bigger?", {"k": "own", "crop": [0, 0, 404, 164]}],
+    ["Paper size does not matter. Read the numbers.", {"k": "own", "crop": [0, 0, 404, 164], "marks": [["ring", 128.0, 27.8, 37.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}],
+    ["Where are 5 and 50 on the line?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["ring", 128.0, 27.8, 37.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10}]],
+    ["Here they are. Which number is greater?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["ring", 128.0, 27.8, 37.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[5, "QR 5", "o"], [50, "QR 50", "g"]]}]],
+    ["So circle the note worth more: A or B.", [{"k": "own", "crop": [0, 0, 404, 164]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the notes in order, smallest first.",
+  "steps": [
+   "The smallest number is 1.",
+   "Next is 5.",
+   "Next is 10.",
+   "So 50 is last. The order is 1, 5, 10, 50."
+  ],
+  "why": "We order notes by the number, not the color.",
+  "say": [
+   "Smallest first.",
+   "Start with 1.",
+   "1, 5, 10, 50."
+  ],
+  "answer": "The order is 1, 5, 10, 50.",
+  "pic": {
+   "fp": "1xeqj2t",
+   "make": [
+    ["Take these 4 play notes.", {"k": "own"}],
+    ["Make a floor number line. Where does QR 10 go?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": []}]],
+    ["Put QR 10 at 10.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[10, "QR 10"]]}]],
+    ["Put the other 3 notes on the line. From 0, which comes first?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[10, "QR 10"]]}]]
+   ],
+   "see": [
+    ["Point to each note. Read the number.", {"k": "own"}],
+    ["Which number is the smallest?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?", "?"], {}]]}]],
+    ["QR 1 is the smallest. Write 1 first.", [{"k": "own", "h": 170, "marks": [["path", "M132,4 h110 v60 h-110 Z", "b"]]}, {"k": "gk", "p": [["trk", ["1", "?", "?", "?"], {}]]}]],
+    ["Cross it out. Which is the smallest now?", [{"k": "own", "h": 170, "marks": [["x", 132, 4, 110, 60]]}, {"k": "gk", "p": [["trk", ["1", "?", "?", "?"], {}]]}]],
+    ["QR 5 is next. Write 5.", [{"k": "own", "h": 170, "marks": [["x", 132, 4, 110, 60], ["path", "M388,4 h110 v60 h-110 Z", "b"]]}, {"k": "gk", "p": [["trk", ["1", "5", "?", "?"], {}]]}]],
+    ["Cross it out. Which is the smallest now?", [{"k": "own", "h": 170, "marks": [["x", 132, 4, 110, 60], ["x", 388, 4, 110, 60]]}, {"k": "gk", "p": [["trk", ["1", "5", "?", "?"], {}]]}]],
+    ["So write the numbers that are left. The smallest goes next.", [{"k": "own", "h": 170, "marks": [["x", 132, 4, 110, 60], ["x", 388, 4, 110, 60]]}, {"k": "gk", "p": [["trk", ["1", "5", "?", "?"], {}]]}]]
+   ]
+  },
+  "fill": ["10", "50"]
+ },
+ "wedo-1": {
+  "goal": "We find: who has more money.",
+  "steps": [
+   "Rashid has QR 10.",
+   "Khadija has two QR 5 notes: 5 + 5 = 10.",
+   "So both have QR 10. Circle “the same”."
+  ],
+  "why": "Look at what the notes are worth, not how many notes.",
+  "say": [
+   "Rashid has 10 riyals.",
+   "5 and 5 make 10.",
+   "They have the same."
+  ],
+  "answer": "The same. QR 10 is the same as QR 5 and QR 5.",
+  "pic": {
+   "fp": "1q8klw8",
+   "make": [
+    ["Put out Rashid’s note and Khadija’s notes.", {"k": "own"}],
+    ["Put 10 counters for Rashid’s QR 10 note.", [{"k": "own", "h": 170, "marks": [["path", "M4,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["cu", [[10, "g"]], {"per": 11}], ["t", "Rashid", "k", 24]]]]}]],
+    ["Put 5 counters for Khadija’s first QR 5 note.", [{"k": "own", "h": 170, "marks": [["path", "M184,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["cu", [[10, "g"]], {"per": 11}], ["t", "Rashid", "k", 24]], ["row", ["cu", [[5, "r"]], {"per": 11}], ["t", "Khadija", "k", 24]]]]}]],
+    ["Put 5 more for the next note. Do the rows match?", [{"k": "own", "h": 170, "marks": [["path", "M184,82 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["cu", [[10, "g"]], {"per": 11}], ["t", "Rashid", "k", 24]], ["row", ["cu", [[5, "r"]], {"per": 11}], ["eq", "[?]", 32], ["t", "Khadija", "k", 24]]]]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the notes.", {"k": "own"}],
+    ["Rashid has 1 note. Jump 10.", [{"k": "own", "h": 170, "marks": [["path", "M4,4 h120 v64 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 10, "QR 10"]]}]],
+    ["Khadija has 2 notes. Count in 5s: 5, ?", [{"k": "own", "h": 170, "marks": [["path", "M184,4 h120 v146 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 10, "QR 10"], [0, 5, "QR 5", "b"]]}]],
+    ["5 and 5 make 10.", [{"k": "own", "h": 170, "marks": [["path", "M184,4 h120 v146 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 10, "QR 10"], [0, 5, "QR 5", "b"], [5, 10, "QR 5", "b"]]}]],
+    ["So circle who has more money.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["Rashid", "Khadija", "the same"]]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: which 1 note is the same as 2 QR 5 notes.",
+  "steps": [
+   "The first note is QR 5.",
+   "The next note is QR 5.",
+   "So 5 + 5 = 10. 2 QR 5 notes are the same as 1 QR 10 note."
+  ],
+  "why": "We can exchange 2 QR 5 notes for 1 note worth the same.",
+  "say": [
+   "Count in 5s.",
+   "5 and 5 make 10.",
+   "The same as 1 QR 10 note."
+  ],
+  "answer": "2 QR 5 notes are the same as 1 QR 10 note.",
+  "pic": {
+   "fp": "1wesy8n",
+   "make": [
+    ["Take 2 QR 5 notes.", {"k": "gk", "p": [["mon", ["n5", "n5"]]]}],
+    ["Put 5 counters for the first note.", {"k": "gk", "p": [["mon", ["n5", "n5"]], ["cu", [[5, "r"]], {"per": 11}]]}],
+    ["Put 5 more for the next note. How many now?", {"k": "gk", "p": [["mon", ["n5", "n5"]], ["row", ["cu", [[5, "r"]], {"per": 11}], ["eq", "+ [?]", 32]]]}],
+    ["Which 1 note is worth the same?", {"k": "gk", "p": [["mon", ["n5", "n5"]], ["mon", ["n1", "n10", "n50"]]]}]
+   ],
+   "see": [
+    ["Look at the 2 QR 5 notes. Find 1 note worth the same.", {"k": "own", "crop": [0, 0, 308, 154], "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30]]}],
+    ["Count in 5s. The first note is 5.", [{"k": "own", "crop": [0, 0, 308, 154], "h": 170, "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30], ["path", "M4,4 h120 v64 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 15], "jumps": [[0, 5, "QR 5"]], "ask": [10]}]],
+    ["Jump 5 more. Where do you land?", [{"k": "own", "crop": [0, 0, 308, 154], "h": 170, "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30], ["path", "M4,82 h120 v64 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 15], "jumps": [[0, 5, "QR 5"], [5, 10, "QR 5"]], "ask": [10]}]],
+    ["So write the number of the 1 note.", [{"k": "own", "crop": [0, 0, 308, 154], "h": 200, "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30]]}, {"k": "gk", "p": [["t", "2 QR 5 notes are the same as 1 QR ? note.", "k", 26]]}]]
+   ]
+  },
+  "fill": ["10", "10"]
+ },
+ "wedo-3": {
+  "goal": "We find: how many QR 10 notes there are.",
+  "steps": [
+   "Look for 10 on each note.",
+   "Do not count QR 5 and QR 1.",
+   "So count the QR 10 notes: 1, 2, 3, 4. There are 4 QR 10 notes."
+  ],
+  "why": "Read the number on each note. Count only one kind.",
+  "say": [
+   "I look for 10.",
+   "I count each one once.",
+   "There are 4 QR 10 notes."
+  ],
+  "answer": "There are 4 QR 10 notes.",
+  "pic": {
+   "fp": "bxbemv",
+   "make": [
+    ["Put out play notes like this.", {"k": "own", "crop": [-48, 0, 362, 236]}],
+    ["Make a pile for QR 10. Put one note in it.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170, "marks": [["path", "M4,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "QR 10 pile", "k", 24], ["mon", ["n10"], {"q": 1}]]]]}]],
+    ["Find each QR 10 note. Put it in the pile.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170}, {"k": "gk", "p": [["col", ["row", ["t", "QR 10 pile", "k", 24], ["mon", ["n10", "n10"], {"q": 1}]]]]}]],
+    ["Count the notes in the QR 10 pile.", {"k": "gk", "p": [["col", ["row", ["t", "QR 10 pile", "k", 24], ["mon", ["n10", "n10"], {"q": 1}]], ["row", ["t", "How many?", "k", 24], ["eq", "[?]", 32]]]]}]
+   ],
+   "see": [
+    ["Point to each note. Read the number.", {"k": "own", "crop": [-48, 0, 362, 236]}],
+    ["Which notes are not QR 10?", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300}],
+    ["QR 5 and QR 1 are not QR 10. Cross them out.", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64]]}],
+    ["Count only the QR 10 notes: 1, 2 ...", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64], ["t", -24, 36, "1", "b", 28], ["t", -24, 118, "2", "b", 28], ["t", -24, 200, "?", "b", 28], ["t", 290, 200, "?", "b", 28]]}],
+    ["So write how many in the sentence.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 230, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64]]}, {"k": "gk", "p": [["t", "There are ? QR 10 notes.", "k", 32]]}]]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "youdo-0": {
+  "goal": "We find: the QR 50 note.",
+  "steps": [
+   "One note says 5. That is not 50.",
+   "One note says 10. That is not 50.",
+   "So the other note says 50. Circle it."
+  ],
+  "why": "Read all of the number. 5 and 50 are not the same.",
+  "say": [
+   "I read each number.",
+   "5, 50, 10.",
+   "This is the QR 50 note."
+  ],
+  "answer": "Circle the QR 50 note.",
+  "pic": {
+   "fp": "nyudpb",
+   "make": [
+    ["Put out these 3 play notes.", {"k": "own"}],
+    ["Pick up this note. Does it say 50?", {"k": "own", "marks": [["path", "M4,4 h130 v70 h-130 Z", "b"]]}],
+    ["It says 5. Put it away. Try this note.", {"k": "own", "marks": [["x", 4, 4, 130, 70], ["path", "M4,92 h130 v70 h-130 Z", "b"]]}]
+   ],
+   "see": [
+    ["Point to each note. Read the number.", {"k": "own"}],
+    ["This note has a 5. Is 5 the same as 50?", {"k": "own", "marks": [["ring", 82.0, 18.6, 24.0, 31.2]]}],
+    ["No. Read this note. Is it 50?", {"k": "own", "marks": [["x", 4, 4, 130, 70], ["ring", 74.8, 106.6, 41.0, 31.2]]}],
+    ["So circle the QR 50 note.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: which note is worth more.",
+  "steps": [
+   "Read the numbers: 10 and 50.",
+   "Look at the number, not the paper size.",
+   "So 50 is greater than 10. QR 50 is worth more. Circle B."
+  ],
+  "why": "The number tells what a note is worth.",
+  "say": [
+   "The numbers are 10 and 50.",
+   "50 is greater than 10.",
+   "QR 50 is worth more."
+  ],
+  "answer": "B. 50 is greater than 10. The QR 50 note is worth more.",
+  "pic": {
+   "fp": "j4s37v",
+   "make": [
+    ["Take these 2 play notes.", {"k": "own", "crop": [0, 0, 404, 164]}],
+    ["Put out 1 ten for note A.", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M4,0 h208 v118 h-208 Z", "b"]]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "QR 10"}]]}]],
+    ["Now note B. Count in tens: 10, 20 ...", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M272,44 h128 v74 h-128 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "QR 10"}], ["b10", 0, 2, 0, {"lab": "20"}], ["eq", "[?]", 32]]]}]],
+    ["Stop at 50. Which note has more?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M272,44 h128 v74 h-128 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "QR 10"}], ["b10", 0, 5, 0, {"lab": "QR 50"}]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 notes. Which paper is bigger?", {"k": "own", "crop": [0, 0, 404, 164]}],
+    ["Paper size does not matter. Read the numbers.", {"k": "own", "crop": [0, 0, 404, 164], "marks": [["ring", 117.0, 27.8, 63.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}],
+    ["Where are 10 and 50 on the line?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["ring", 117.0, 27.8, 63.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10}]],
+    ["Here they are. Which number is greater?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["ring", 117.0, 27.8, 63.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[10, "QR 10", "o"], [50, "QR 50", "g"]]}]],
+    ["So circle the note worth more: A or B.", [{"k": "own", "crop": [0, 0, 404, 164]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: what this note is.",
+  "steps": [
+   "Find the big number on the note.",
+   "The number tells how many riyals.",
+   "So the number is 5. This is a QR 5 note."
+  ],
+  "why": "The number on a note tells what it is worth.",
+  "say": [
+   "The number is 5.",
+   "It is worth 5 riyals.",
+   "This is a QR 5 note."
+  ],
+  "answer": "This is a QR 5 note.",
+  "pic": {
+   "fp": "54o6o8",
+   "make": [
+    ["Look at this note. Find a play note with the same number.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["mon", ["n50", "n5", "n10", "n1"]]]}]],
+    ["Put your finger on the number.", {"k": "own", "h": 230, "marks": [["ring", 124.0, 25.5, 37.0, 48.0]]}],
+    ["Put 1 counter for each riyal. Stop at that number.", [{"k": "own", "h": 170, "marks": [["ring", 124.0, 25.5, 37.0, 48.0]]}, {"k": "gk", "p": [["tf", 2, 0]]}]]
+   ],
+   "see": [
+    ["Look at the note. Find the number.", {"k": "own"}],
+    ["Trace the number with your finger.", {"k": "own", "marks": [["ring", 124.0, 25.5, 37.0, 48.0]]}],
+    ["Look at the word under it. This is Qatar money.", {"k": "own", "marks": [["ring", 58, 74, 92, 26]]}],
+    ["So write the number in the sentence.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["t", "This is a QR ? note.", "k", 32]]}]]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "youdo-2": {
+  "goal": "We find: how many QR 1 notes there are.",
+  "steps": [
+   "Look for 1 on each note.",
+   "Do not count QR 5.",
+   "So count the QR 1 notes: 1, 2, 3. There are 3 QR 1 notes."
+  ],
+  "why": "Read the number on each note. Count only one kind.",
+  "say": [
+   "I look for 1.",
+   "I count each one once.",
+   "There are 3 QR 1 notes."
+  ],
+  "answer": "There are 3 QR 1 notes.",
+  "pic": {
+   "fp": "1pllctq",
+   "make": [
+    ["Put out play notes like this.", {"k": "own", "crop": [-48, 0, 362, 154]}],
+    ["Make a pile for QR 1. Put one note in it.", [{"k": "own", "crop": [-48, 0, 362, 154], "h": 170, "marks": [["path", "M4,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "QR 1 pile", "k", 24], ["mon", ["n1"], {"q": 1}]]]]}]],
+    ["Find each QR 1 note. Put it in the pile.", [{"k": "own", "crop": [-48, 0, 362, 154], "h": 170}, {"k": "gk", "p": [["col", ["row", ["t", "QR 1 pile", "k", 24], ["mon", ["n1", "n1"], {"q": 1}]]]]}]],
+    ["Count the notes in the QR 1 pile.", {"k": "gk", "p": [["col", ["row", ["t", "QR 1 pile", "k", 24], ["mon", ["n1", "n1"], {"q": 1}]], ["row", ["t", "How many?", "k", 24], ["eq", "[?]", 32]]]]}]
+   ],
+   "see": [
+    ["Point to each note. Read the number.", {"k": "own", "crop": [-48, 0, 362, 154]}],
+    ["Which notes are not QR 1?", {"k": "own", "crop": [-48, 0, 362, 154], "h": 300}],
+    ["QR 5 is not QR 1. Cross it out.", {"k": "own", "crop": [-48, 0, 362, 154], "h": 300, "marks": [["x", 142, 4, 120, 64]]}],
+    ["Count only the QR 1 notes: 1, 2 ...", {"k": "own", "crop": [-48, 0, 362, 154], "h": 300, "marks": [["x", 142, 4, 120, 64], ["t", -24, 36, "1", "b", 28], ["t", -24, 118, "2", "b", 28], ["t", 290, 118, "?", "b", 28]]}],
+    ["So write how many in the sentence.", [{"k": "own", "crop": [-48, 0, 362, 154], "h": 230, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["t", "There are ? QR 1 notes.", "k", 32]]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-4": {
+  "goal": "We find: which note is worth less.",
+  "steps": [
+   "Read the numbers: 10 and 1.",
+   "Look at the number, not the paper size.",
+   "So 1 is less than 10. QR 1 is worth less. Circle B."
+  ],
+  "why": "The number tells what a note is worth.",
+  "say": [
+   "The numbers are 10 and 1.",
+   "1 is less than 10.",
+   "QR 1 is worth less."
+  ],
+  "answer": "B. 1 is less than 10. The QR 1 note is worth less.",
+  "pic": {
+   "fp": "1ndhzv4",
+   "make": [
+    ["Take these 2 play notes.", {"k": "own", "crop": [0, 0, 344, 126]}],
+    ["Put out 10 counters for note A.", [{"k": "own", "crop": [0, 0, 344, 126], "h": 160, "marks": [["path", "M4,0 h138 v79 h-138 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["cu", [[10, "g"]], {"per": 11}], ["t", "QR 10", "k", 24]]]]}]],
+    ["Now note B. Put out its counters. Which has less?", [{"k": "own", "crop": [0, 0, 344, 126], "h": 160, "marks": [["path", "M202,0 h138 v79 h-138 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["cu", [[10, "g"]], {"per": 11}], ["t", "QR 10", "k", 24]], ["row", ["eq", "[?]", 32], ["t", "QR 1", "k", 24]]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 notes. The paper is the same size.", {"k": "own", "crop": [0, 0, 344, 126]}],
+    ["Now look at the numbers. Read them.", {"k": "own", "crop": [0, 0, 344, 126], "marks": [["ring", 78.8, 19.5, 41.0, 31.2], ["ring", 284.0, 19.5, 24.0, 31.2]]}],
+    ["Where are 10 and 1 on the line?", [{"k": "own", "crop": [0, 0, 344, 126], "h": 160, "marks": [["ring", 78.8, 19.5, 41.0, 31.2], ["ring", 284.0, 19.5, 24.0, 31.2]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1}]],
+    ["Here they are. Which number is less?", [{"k": "own", "crop": [0, 0, 344, 126], "h": 160, "marks": [["ring", 78.8, 19.5, 41.0, 31.2], ["ring", 284.0, 19.5, 24.0, 31.2]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "pts": [[10, "QR 10", "o"], [1, "QR 1", "g"]]}]],
+    ["So circle the note worth less: A or B.", [{"k": "own", "crop": [0, 0, 344, 126]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the notes in order, greatest first.",
+  "steps": [
+   "Read the numbers: 5, 50, 1.",
+   "QR 50 is the greatest. Write 50 first.",
+   "Cross out QR 50. 5 and 1 are left.",
+   "So 5 is next and 1 is last. The order is 50, 5, 1."
+  ],
+  "why": "We order notes by the number, not the color.",
+  "say": [
+   "Greatest first.",
+   "Start with 50.",
+   "50, 5, 1."
+  ],
+  "answer": "The order is 50, 5, 1.",
+  "pic": {
+   "fp": "szhfry",
+   "make": [
+    ["Take these 3 play notes.", {"k": "own"}],
+    ["Make a floor number line. Where does QR 5 go?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": []}]],
+    ["Put QR 5 at 5.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[5, "QR 5"]]}]],
+    ["Put the other 2 notes on the line. Which is farthest?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[5, "QR 5"]]}]]
+   ],
+   "see": [
+    ["Point to each note. Read the number.", {"k": "own"}],
+    ["Which number is the greatest?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"], {}]]}]],
+    ["QR 50 is the greatest. Write 50 first.", [{"k": "own", "h": 170, "marks": [["path", "M142,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]],
+    ["Cross it out. Which is the greatest now?", [{"k": "own", "h": 170, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]],
+    ["So write the numbers that are left. The greatest goes next.", [{"k": "own", "h": 170, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "fill": ["5", "1"]
+ },
+ "youdo-6": {
+  "goal": "We decide: is there a QR 30 note?",
+  "steps": [
+   "Read the notes here: 1, 5, 10, 50.",
+   "The other notes are 100, 200 and 500.",
+   "So no note says 30. Circle no."
+  ],
+  "why": "Not every number has its own note.",
+  "say": [
+   "I read each note.",
+   "I do not see 30.",
+   "There is no QR 30 note."
+  ],
+  "answer": "No. There is no QR 30 note.",
+  "pic": {
+   "fp": "h66qw7",
+   "make": [
+    ["Put out these play notes.", {"k": "own"}],
+    ["Write 30 on a card. Look for a note that matches.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["30"]}]],
+    ["We can make 30 with QR 10 notes: 10, 20, 30.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10"]]]}]
+   ],
+   "see": [
+    ["Point to each note. Read the number.", {"k": "own"}],
+    ["Look at the numbers. Do you see 30?", {"k": "own", "marks": [["ring", 76.0, 17.1, 22.2, 28.8], ["ring", 214.0, 17.1, 22.2, 28.8], ["ring", 69.4, 99.1, 37.8, 28.8], ["ring", 207.4, 99.1, 37.8, 28.8]]}],
+    ["Here are all the Qatar notes. Look for 30.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["trk", ["1", "5", "10", "50", "100", "200", "500"], {}]]}]],
+    ["So circle yes or no.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["yes", "no"]]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Lulwa right?",
+  "steps": [
+   "Lulwa has two QR 5 notes: 5 + 5 = 10.",
+   "Mo has QR 10.",
+   "So they have the same. Lulwa is wrong. Circle False."
+  ],
+  "why": "More notes does not always mean more money.",
+  "say": [
+   "5 and 5 make 10.",
+   "Mo has 10 too.",
+   "They are the same."
+  ],
+  "answer": "False. 5 and 5 make 10. They are worth the same.",
+  "pic": {
+   "fp": "538v00",
+   "make": [
+    ["Put out Mo’s note and Lulwa’s notes.", {"k": "own"}],
+    ["Put 10 counters for Mo’s QR 10 note.", [{"k": "own", "h": 170, "marks": [["path", "M184,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["cu", [[10, "g"]], {"per": 11}], ["t", "Mo", "k", 24]]]]}]],
+    ["Put 5 counters for Lulwa’s first QR 5 note.", [{"k": "own", "h": 170, "marks": [["path", "M4,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["cu", [[10, "g"]], {"per": 11}], ["t", "Mo", "k", 24]], ["row", ["cu", [[5, "r"]], {"per": 11}], ["t", "Lulwa", "k", 24]]]]}]],
+    ["Put 5 more for the next note. Do the rows match?", [{"k": "own", "h": 170, "marks": [["path", "M4,82 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["cu", [[10, "g"]], {"per": 11}], ["t", "Mo", "k", 24]], ["row", ["cu", [[5, "r"]], {"per": 11}], ["eq", "[?]", 32], ["t", "Lulwa", "k", 24]]]]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the notes.", {"k": "own"}],
+    ["Mo has 1 note. Jump 10.", [{"k": "own", "h": 170, "marks": [["path", "M184,4 h120 v64 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 10, "QR 10"]]}]],
+    ["Lulwa has 2 notes. Count in 5s: 5, ?", [{"k": "own", "h": 170, "marks": [["path", "M4,4 h120 v146 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 10, "QR 10"], [0, 5, "QR 5", "b"]]}]],
+    ["5 and 5 make 10.", [{"k": "own", "h": 170, "marks": [["path", "M4,4 h120 v146 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 10, "QR 10"], [0, 5, "QR 5", "b"], [5, 10, "QR 5", "b"]]}]],
+    ["So is Lulwa right? Circle True or False.", [{"k": "own", "h": 210}, {"k": "gk", "p": [["t", "Lulwa: “2 QR 5 notes are worth more.”", "k", 24], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the notes in order, smallest first.",
+  "steps": [
+   "The smallest number is 1. Write 1 first.",
+   "Cross out 1. The smallest now is 10.",
+   "So 50 is last. The order is 1, 10, 50."
+  ],
+  "why": "We order notes by the number, not the color.",
+  "say": [
+   "Smallest first.",
+   "Start with 1.",
+   "1, 10, 50."
+  ],
+  "answer": "The order is 1, 10, 50.",
+  "pic": {
+   "fp": "1xeqj2t",
+   "make": [
+    ["Take these 3 play notes.", {"k": "own"}],
+    ["Make a floor number line. Where does QR 10 go?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": []}]],
+    ["Put QR 10 at 10.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[10, "QR 10"]]}]],
+    ["Put the other 2 notes on the line. From 0, which comes first?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[10, "QR 10"]]}]]
+   ],
+   "see": [
+    ["Point to each note. Read the number.", {"k": "own"}],
+    ["Which number is the smallest?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"], {}]]}]],
+    ["QR 1 is the smallest. Write 1 first.", [{"k": "own", "h": 170, "marks": [["path", "M152,4 h130 v70 h-130 Z", "b"]]}, {"k": "gk", "p": [["trk", ["1", "?", "?"], {}]]}]],
+    ["Cross it out. Which is the smallest now?", [{"k": "own", "h": 170, "marks": [["x", 152, 4, 130, 70]]}, {"k": "gk", "p": [["trk", ["1", "?", "?"], {}]]}]],
+    ["So write the numbers that are left. The smallest goes next.", [{"k": "own", "h": 170, "marks": [["x", 152, 4, 130, 70]]}, {"k": "gk", "p": [["trk", ["1", "?", "?"], {}]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  },
+  "fill": ["10", "50"]
+ },
+ "exit-0": {
+  "goal": "We decide: which is worth more, A or B?",
+  "steps": [
+   "A is 1 note. It says 10. A is QR 10.",
+   "B is 3 notes of QR 1. Count: 1, 2, 3. B is QR 3.",
+   "Which is more, 10 or 3?",
+   "So A is worth more. 10 is more than 3. Circle A."
+  ],
+  "why": "3 notes can be worth less than 1 note. Look at the numbers.",
+  "say": [
+   "A is QR 10.",
+   "B is QR 3.",
+   "A is worth more."
+  ],
+  "answer": "A",
+  "keep": [{"k": "own", "marks": [["ring", -8, -8, 144, 88], ["t", 64, 100, "QR 10", "b", 26]], "crop": [-12, -12, 324, 288]}, {"k": "own", "marks": [["t", 64, 96, "QR 10", "b", 26], ["t", 168, 36, "1", "b", 26], ["t", 168, 114, "2", "b", 26], ["t", 168, 192, "3", "b", 26]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "QR 10", "g"]]}, {"lab": "B", "parts": [[3, "QR 3", "y"]]}]}, {"k": "own", "marks": [["ring", -14, -12, 156, 290], ["t", 64, 96, "QR 10", "b", 26]], "crop": [-18, -16, 336, 298]}]
+ },
+ "youdo-8": {
+  "goal": "We find: how many QR 50 notes there are.",
+  "steps": [
+   "Look for 50 on each note.",
+   "Do not count QR 1, QR 5 and QR 10.",
+   "So count the QR 50 notes: 1, 2, 3. There are 3 QR 50 notes."
+  ],
+  "why": "Read the number on each note. Count only one kind.",
+  "say": [
+   "I look for 50.",
+   "I count each one once.",
+   "There are 3 QR 50 notes."
+  ],
+  "answer": "There are 3 QR 50 notes.",
+  "pic": {"fp": "wacurf", "make": [["Put out play notes like this.", {"k": "own", "crop": [-48, 0, 362, 236]}], ["Make a pile for QR 50. Put one note in it.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170, "marks": [["path", "M142,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "QR 50 pile", "k", 24], ["mon", ["n50"], {"q": 1}]]]]}]], ["Find each QR 50 note. Put it in the pile.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170}, {"k": "gk", "p": [["col", ["row", ["t", "QR 50 pile", "k", 24], ["mon", ["n50", "n50"], {"q": 1}]]]]}]], ["Count the notes in the QR 50 pile.", {"k": "gk", "p": [["col", ["row", ["t", "QR 50 pile", "k", 24], ["mon", ["n50", "n50"], {"q": 1}]], ["row", ["t", "How many?", "k", 24], ["eq", "[?]", 32]]]]}]], "see": [["Point to each note. Read the number.", {"k": "own", "crop": [-48, 0, 362, 236]}], ["Which notes are not QR 50?", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300}], ["QR 5, QR 10 and QR 1 are not QR 50. Cross them out.", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 4, 4, 120, 64], ["x", 142, 86, 120, 64], ["x", 4, 168, 120, 64]]}], ["Count only the QR 50 notes: 1, 2 ...", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 4, 4, 120, 64], ["x", 142, 86, 120, 64], ["x", 4, 168, 120, 64], ["t", 290, 36, "1", "b", 28], ["t", -24, 118, "2", "b", 28], ["t", 290, 200, "?", "b", 28]]}], ["So write how many in the sentence.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 230, "marks": [["x", 4, 4, 120, 64], ["x", 142, 86, 120, 64], ["x", 4, 168, 120, 64]]}, {"k": "gk", "p": [["t", "There are ? QR 50 notes.", "k", 32]]}]]]},
+  "fill": [
+   "3"
+  ]
  }
 }

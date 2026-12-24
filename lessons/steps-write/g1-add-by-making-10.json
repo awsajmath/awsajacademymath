@@ -110,73 +110,73 @@
  "ido-0": {
   "goal": "We find: 8 + 5 = ?",
   "steps": [
-   "8 needs 2 to fill the frame.",
-   "5 is 2 and 3.",
-   "8 + 2 = 10.",
-   "10 + 3 = 13.",
-   "So 8 + 5 = 13."
+   "How many does 8 need to make 10?",
+   "Split 5: fill the ten, then the rest.",
+   "Start at 8. Jump to 10.",
+   "Jump the rest.",
+   "So 8 + 2 = 10 and 10 + 3 = 13. 8 + 5 = 13."
   ],
-  "why": "We filled the frame first. 10 and 3 make 13.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
-   "8 needs 2 to fill the frame.",
+   "8 needs 2 to make 10.",
    "5 is 2 and 3.",
-   "8 + 2 = 10.",
-   "10 + 3 = 13."
+   "8 + 5 = 13."
   ],
-  "answer": "8 + 5 = 13."
+  "answer": "8 + 2 = 10. 10 + 3 = 13. 8 + 5 = 13.",
+  "keep": [{"k": "gk", "p": [["tf", 8, 0, {"e": 1}], ["eq", "{r:8} + [?] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 7, 14, 1, {"j": [[8, 10, "+2", 0], [10, 13, "+?", 1]], "m": {"8": "r", "10": "k", "13": "?"}}]]}, {"k": "gk", "p": [["nl", 7, 14, 1, {"j": [[8, 10, "+2", 0], [10, 13, "+3", 1]], "m": {"8": "r", "10": "k", "13": "b"}}], ["eq", "{r:8} + {b:5} = [13]", 40]]}]
  },
  "ido-1": {
   "goal": "We find: 9 + 4 = ?",
   "steps": [
    "9 needs 1 to make 10.",
-   "4 = 1 + 3.",
-   "Jump 1 to 10.",
-   "Jump 3 to 13.",
-   "So 9 + 4 = 13."
+   "4 is 1 and the rest.",
+   "Start at 9. Jump 1 to 10.",
+   "Jump the rest.",
+   "So 4 = 1 + 3 and 9 + 4 = 13."
   ],
-  "why": "4 is 1 and 3. We jumped 1, then 3.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "9 needs 1 to make 10.",
-   "4 = 1 + 3.",
-   "Jump 1 to 10.",
-   "Jump 3 to 13."
+   "4 is 1 and 3.",
+   "9 + 4 = 13."
   ],
-  "answer": "9 + 4 = 13."
+  "answer": "4 = 1 + 3. 9 + 4 = 13."
  },
  "wedo-0": {
   "goal": "We find: 7 + 6 = ?",
   "steps": [
-   "7 needs 3 to fill the frame.",
-   "6 is 3 and 3.",
-   "7 + 3 = 10.",
-   "10 + 3 = 13.",
-   "So 7 + 6 = 13."
+   "How many does 7 need to make 10?",
+   "Split 6: fill the ten, then the rest.",
+   "Start at 7. Jump to 10.",
+   "Jump the rest.",
+   "So 7 + 3 = 10 and 10 + 3 = 13. 7 + 6 = 13."
   ],
-  "why": "We filled the frame first. 10 and 3 make 13.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
-   "7 needs 3 to fill the frame.",
+   "7 needs 3 to make 10.",
    "6 is 3 and 3.",
-   "7 + 3 = 10.",
-   "10 + 3 = 13."
+   "7 + 6 = 13."
   ],
-  "answer": "7 + 6 = 13."
+  "answer": "7 + 3 = 10. 10 + 3 = 13. 7 + 6 = 13.",
+  "keep": [{"k": "gk", "p": [["tf", 7, 0, {"e": 1}], ["eq", "{r:7} + [?] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 6, 14, 1, {"j": [[7, 10, "+3", 0], [10, 13, "+?", 1]], "m": {"7": "r", "10": "k", "13": "?"}}]]}, {"k": "gk", "p": [["nl", 6, 14, 1, {"j": [[7, 10, "+3", 0], [10, 13, "+3", 1]], "m": {"7": "r", "10": "k", "13": "b"}}], ["eq", "{r:7} + {b:6} = [13]", 40]]}]
  },
  "wedo-1": {
-  "goal": "We find: 9 + 7 = 10 + ?",
+  "goal": "We find: each sum as 10 + a number.",
   "steps": [
-   "9 needs 1 to make 10.",
-   "7 is 1 and 6.",
-   "6 are left.",
-   "So 9 + 7 is the same as 10 + 6."
+   "9 + 7: 9 needs 1 to make 10. 7 is 1 and the rest.",
+   "8 + 6: 8 needs 2 to make 10. 6 is 2 and the rest.",
+   "Find the rest each time.",
+   "So 9 + 7 is the same as 10 + 6, and 8 + 6 is the same as 10 + 4."
   ],
-  "why": "Both make 16. We only moved 1.",
+  "why": "We move ones to make 10. The total stays the same.",
   "say": [
-   "9 needs 1 to make 10.",
-   "7 is 1 and 6.",
-   "6 are left.",
-   "9 + 7 = 10 + 6."
+   "9 needs 1.",
+   "8 needs 2.",
+   "9 + 7 = 10 + 6.",
+   "8 + 6 = 10 + 4."
   ],
-  "answer": "9 + 7 is the same as 10 + 6."
+  "answer": "9 + 7 is the same as 10 + 6. 8 + 6 is the same as 10 + 4.",
+  "keep": [0, 2, 4, {"k": "gk", "p": [["row", ["t", "9 + 7"], ["nl", 7, 17, 1, {"w": 520, "j": [[9, 10, "+1", 0], [10, 16, "+6"]], "m": {"9": "r", "10": "y", "16": "b"}, "l": 1}]], ["row", ["t", "8 + 6"], ["nl", 7, 17, 1, {"w": 520, "j": [[8, 10, "+2", 0], [10, 14, "+4"]], "m": {"8": "r", "10": "y", "14": "b"}, "l": 1}]], ["eq", "9 + 7 = 10 + {b:6}     8 + 6 = 10 + {b:4}", 30]]}]
  },
  "wedo-2": {
   "goal": "We decide: true or false, for each one.",
@@ -194,95 +194,109 @@
    "9 + 3 = 10 + 2.",
    "That one is true."
   ],
-  "answer": "8 + 6 = 10 + 5 is false, and 9 + 3 = 10 + 2 is true."
+  "answer": "8 + 6 = 10 + 5 is false, and 9 + 3 = 10 + 2 is true.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["tf", 8, 6], ["row", ["eq", "8 + 6 = 10 + 5", 34], ["opt", [["True", "dim"], ["False", "now"]]], {"gap": 26}], ["tf", 9, 3], ["row", ["eq", "9 + 3 = 10 + 2", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}]]}]
  },
  "youdo-0": {
   "goal": "We find: 9 + 3 = ?",
   "steps": [
-   "9 needs 1 to fill the frame.",
-   "3 is 1 and 2.",
-   "9 + 1 = 10.",
-   "10 + 2 = 12.",
-   "So 9 + 3 = 12."
+   "How many does 9 need to make 10?",
+   "Split 3: fill the ten, then the rest.",
+   "Start at 9. Jump to 10.",
+   "Jump the rest.",
+   "So 9 + 1 = 10 and 10 + 2 = 12. 9 + 3 = 12."
   ],
-  "why": "We filled the frame first. 10 and 2 make 12.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
-   "9 needs 1 to fill the frame.",
+   "9 needs 1 to make 10.",
    "3 is 1 and 2.",
-   "9 + 1 = 10.",
-   "10 + 2 = 12."
+   "9 + 3 = 12."
   ],
-  "answer": "9 + 3 = 12."
+  "answer": "9 + 1 = 10. 10 + 2 = 12. 9 + 3 = 12.",
+  "keep": [{"k": "gk", "p": [["tf", 9, 0, {"e": 1}], ["eq", "{r:9} + [?] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 8, 13, 1, {"j": [[9, 10, "+1", 0], [10, 12, "+?", 1]], "m": {"9": "r", "10": "k", "12": "?"}}]]}, {"k": "gk", "p": [["nl", 8, 13, 1, {"j": [[9, 10, "+1", 0], [10, 12, "+2", 1]], "m": {"9": "r", "10": "k", "12": "b"}}], ["eq", "{r:9} + {b:3} = [12]", 40]]}]
  },
  "youdo-1": {
   "goal": "We find: 6 + 5 = ?",
   "steps": [
-   "6 needs 4 to fill the frame.",
-   "5 is 4 and 1.",
-   "6 + 4 = 10.",
-   "10 + 1 = 11.",
-   "So 6 + 5 = 11."
+   "How many does 6 need to make 10?",
+   "Split 5: fill the ten, then the rest.",
+   "Start at 6. Jump to 10.",
+   "Jump the rest.",
+   "So 6 + 4 = 10 and 10 + 1 = 11. 6 + 5 = 11."
   ],
-  "why": "We filled the frame first. 10 and 1 make 11.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
-   "6 needs 4 to fill the frame.",
+   "6 needs 4 to make 10.",
    "5 is 4 and 1.",
-   "6 + 4 = 10.",
-   "10 + 1 = 11."
+   "6 + 5 = 11."
   ],
-  "answer": "6 + 5 = 11."
+  "answer": "6 + 4 = 10. 10 + 1 = 11. 6 + 5 = 11.",
+  "keep": [{"k": "gk", "p": [["tf", 6, 0, {"e": 1}], ["eq", "{r:6} + [?] = 10", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 5, 12, 1, {"j": [[6, 10, "+4", 0], [10, 11, "+?", 1]], "m": {"6": "r", "10": "k", "11": "?"}}]]}, {"k": "gk", "p": [["nl", 5, 12, 1, {"j": [[6, 10, "+4", 0], [10, 11, "+1", 1]], "m": {"6": "r", "10": "k", "11": "b"}}], ["eq", "{r:6} + {b:5} = [11]", 40]]}]
  },
  "youdo-2": {
   "goal": "We find: 8 + 7 = ?",
   "steps": [
-   "Read the first jump: +2 to 10.",
-   "Read the next jump: +5 to 15.",
-   "2 and 5 make 7.",
-   "So 8 + 7 = 15."
+   "7 is 2 and 5.",
+   "Start at 8 on the number track. Jump 2 to 10.",
+   "Then jump 5 more from 10.",
+   "So 10 + 5 = 15. 8 + 7 = 15."
   ],
-  "why": "The jumps add up to 7. They stop at 15.",
+  "why": "8 needs 2 to make 10. The other 5 of the 7 go on from 10.",
   "say": [
+   "7 is 2 and 5.",
    "First jump: 2 to 10.",
-   "Next jump: 5 to 15.",
-   "2 and 5 make 7.",
-   "8 + 7 = 15."
+   "Then jump 5 more."
   ],
   "answer": "8 + 7 = 15."
  },
  "youdo-3": {
-  "goal": "We find: 7 + 5 = 10 + ?",
+  "goal": "We find: each sum as 10 + a number.",
   "steps": [
-   "7 needs 3 to make 10.",
-   "5 is 3 and 2.",
-   "2 are left.",
-   "So 7 + 5 is the same as 10 + 2."
+   "7 + 5: 7 needs 3 to make 10. 5 is 3 and the rest.",
+   "9 + 8: 9 needs 1 to make 10. 8 is 1 and the rest.",
+   "Find the rest each time.",
+   "So 7 + 5 is the same as 10 + 2, and 9 + 8 is the same as 10 + 7."
   ],
-  "why": "Both make 12. We only moved 3.",
+  "why": "We move ones to make 10. The total stays the same.",
   "say": [
-   "7 needs 3 to make 10.",
-   "5 is 3 and 2.",
-   "2 are left.",
-   "7 + 5 = 10 + 2."
+   "7 needs 3.",
+   "9 needs 1.",
+   "7 + 5 = 10 + 2.",
+   "9 + 8 = 10 + 7."
   ],
-  "answer": "7 + 5 is the same as 10 + 2."
+  "answer": "7 + 5 is the same as 10 + 2. 9 + 8 is the same as 10 + 7."
  },
  "youdo-4": {
   "goal": "We find: 9 + 5 = ?",
   "steps": [
    "9 needs 1 to make 10.",
    "5 is 1 and 4. 4 are left.",
-   "10 + 4 = 14.",
-   "Write 1 in the tens. Write 4 in the ones.",
-   "So 9 + 5 = 14."
+   "9 + 1 = 10. Now add the 4.",
+   "So 10 + 4 = 14. Write 1 ten and 4 ones. 9 + 5 = 14."
   ],
   "why": "14 is 1 ten and 4 ones. One digit in each box.",
   "say": [
    "9 needs 1 to make 10.",
    "5 is 1 and 4.",
-   "10 + 4 = 14.",
-   "1 ten and 4 ones."
+   "10 + 4 = 14."
   ],
-  "answer": "9 + 5 = 14."
+  "answer": "9 + 5 = 14.",
+  "pic": {
+   "fp": "1puasor",
+   "make": [
+    ["Put 9 counters on a ten frame. Put 5 on another.", {"k": "gk", "p": [["tf", 9, 0], ["tf", 0, 5]]}],
+    ["Move 1 counter to fill the first frame.", {"k": "gk", "p": [["tf", 9, 1], ["tf", 0, 4]]}],
+    ["Exchange the full frame for 1 rod. Count tens and ones.", {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 0, 4]}]]}]
+   ],
+   "see": [
+    ["Read the column: 9 + 5.", {"k": "own", "marks": [["ring", 120, 39, 66, 136]]}],
+    ["Draw 9 on a ten frame. Find the empty square.", [{"k": "own", "marks": [["ring", 122, 41, 62, 62]], "h": 160}, {"k": "gk", "p": [["tf", 9, 0, {"e": 1}]]}]],
+    ["9 needs 1. Split 5 into 1 and 4.", [{"k": "own", "marks": [["ring", 122, 111, 62, 62]], "h": 160}, {"k": "gk", "p": [["pw", "5", ["1", "4"]]]}]],
+    ["Fill the frame with 1. Draw 4 more.", [{"k": "own", "marks": [["ring", 122, 41, 62, 62], ["ring", 122, 111, 62, 62]], "h": 150}, {"k": "gk", "p": [["tf", 9, 1], ["cu", [[4, "b"]], {"per": 11}]]}]],
+    ["So write the ten in T. Write the ones in O.", {"k": "own", "marks": [["ring", 53, 182, 60, 60], ["ring", 123, 182, 60, 60]]}]
+   ]
+  },
+  "box": ["1", "4"]
  },
  "youdo-5": {
   "goal": "We find: which ones make 13?",
@@ -300,7 +314,8 @@
    "a), b) and d) make 13.",
    "c) makes 12."
   ],
-  "answer": "a) 9 + 4, b) 8 + 5 and d) 6 + 7 make 13."
+  "answer": "a) 9 + 4, b) 8 + 5 and d) 6 + 7 make 13.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 9 + 4 = 13", "b) 8 + 5 = 13", "c) 7 + 5 = 12", "d) 6 + 7 = 13"], {"per": 2}]]}]
  },
  "youdo-6": {
   "goal": "We find: how many cars there are now.",
@@ -318,56 +333,81 @@
    "Step 2: 14 + 2 = 16.",
    "There are 16 cars now."
   ],
-  "answer": "9 + 5 = 14. 14 + 2 = 16. 16 cars."
+  "answer": "9 + 5 = 14. 14 + 2 = 16. 16 cars.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[14, "14", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 5 = 14"]}], [{"k": "bar", "rows": [{"parts": [[14, "14", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["14 + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "16"}]}, {"k": "eq", "rows": ["14 + 2 = 16"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cars there are now.", "k", 26]}, {"k": "story", "nums": ["9", "5", "2"], "q": "Find how many cars there are now."}, {"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[14, "Step 1", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["_ + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 5 = ?", "_ + 2 = ?"]}]]
  },
  "youdo-7": {
-  "goal": "We find: 9 + 6 and 10 + 5.",
+  "goal": "We find: 9 + 6 and 10 + 5, and which is easier.",
   "steps": [
-   "9 needs 1. 6 is 1 and 5.",
-   "9 + 6 = 10 + 5.",
-   "10 + 5 = 15.",
-   "So 9 + 6 = 15 and 10 + 5 = 15. 10 + 5 is easier."
+   "9 + 6: 9 needs 1 to make 10. 6 is 1 and 5.",
+   "Start at 9. Jump 1 to 10. Jump 5 more.",
+   "10 + 5: start at 10. Jump 5.",
+   "Look where you land each time.",
+   "So 9 + 6 = 15 and 10 + 5 = 15. They are the same. 10 + 5 is easier."
   ],
-  "why": "10 + 5 is easier. The 10 is made already.",
+  "why": "In 10 + 5 the ten is made already. There is only 1 jump.",
   "say": [
    "9 needs 1 to make 10.",
    "9 + 6 = 10 + 5.",
    "Both are 15.",
    "10 + 5 is easier."
   ],
-  "answer": "9 + 6 = 15 and 10 + 5 = 15. 10 + 5 is easier."
+  "answer": "9 + 6 = 15 and 10 + 5 = 15. They are the same. 10 + 5 is easier: 10 and 5 is 15."
  },
  "exit-0": {
-  "goal": "We find: 8 + 5 = ?",
+  "goal": "We find: 8 + 7 = ?",
   "steps": [
-   "8 needs 2 to make 10.",
-   "5 is 2 and 3.",
-   "8 + 2 = 10.",
-   "10 + 3 = 13.",
-   "So 8 + 5 = 13."
+   "How many does 8 need to make 10?",
+   "8 needs 2. Split 7 into 2 and the rest.",
+   "Start at 8. Jump 2 to 10.",
+   "The rest is 5. Jump 5 more.",
+   "So 8 + 2 = 10 and 10 + 5 = 15. 8 + 7 = 15."
   ],
-  "why": "We made 10 first. 10 and 3 make 13.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "8 needs 2 to make 10.",
-   "5 is 2 and 3.",
-   "8 + 2 = 10.",
-   "10 + 3 = 13."
+   "7 is 2 and 5.",
+   "8 + 7 = 15."
   ],
-  "answer": "8 + 5 = 13."
+  "answer": "8 + 2 = 10. 10 + 5 = 15. 8 + 7 = 15.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 8, 0, {"e": 1}], ["eq", "8 + [?] = 10", 38]]}, {"k": "gk", "p": [["pw", "7", ["2", "?"]], ["tf", 8, 2]]}, {"k": "line", "lo": 6, "hi": 16, "step": 1, "lab": 1, "ring": [8], "jumps": [[8, 10, "+2"]]}, {"k": "line", "lo": 6, "hi": 16, "step": 1, "lab": [6, 7, 8, 9, 10, 11, 12, 13, 14, 16], "ask": [15], "ring": [8], "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}, [{"k": "line", "lo": 6, "hi": 16, "step": 1, "lab": 1, "ring": [15], "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}, {"k": "gk", "p": [["eq", "8 + 2 = {b:10}", 32], ["eq", "10 + {b:5} = {b:15}", 32], ["eq", "8 + 7 = {b:15}", 32]]}]]
  },
  "exit-1": {
-  "goal": "We find: 9 + 7 = 10 + ?",
+  "goal": "We find: 9 + 6 as 10 + a number.",
   "steps": [
    "9 needs 1 to make 10.",
-   "7 is 1 and 6.",
-   "So 9 + 7 is the same as 10 + 6."
+   "6 is 1 and the rest.",
+   "Start at 9. Jump 1 to 10. Jump the rest.",
+   "So 9 + 6 is the same as 10 + 5."
   ],
-  "why": "Both make 16. We only moved 1.",
+  "why": "We move 1 to make 10. The total stays the same.",
   "say": [
    "9 needs 1 to make 10.",
-   "7 is 1 and 6.",
-   "9 + 7 = 10 + 6."
+   "6 is 1 and 5.",
+   "9 + 6 = 10 + 5."
   ],
-  "answer": "9 + 7 is the same as 10 + 6."
+  "answer": "9 + 6 is the same as 10 + 5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 9, 1], ["eq", "9 + 1 = 10", 38]]}, {"k": "gk", "p": [["pw", "6", ["1", "?"]], ["tf", 9, 1]]}, {"k": "line", "lo": 8, "hi": 17, "step": 1, "lab": 1, "ring": [9], "jumps": [[9, 10, "+1"], [10, 15, "+ ?"]]}, [{"k": "line", "lo": 8, "hi": 17, "step": 1, "lab": 1, "ring": [9], "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}, {"k": "gk", "p": [["eq", "9 + 6 = 10 + {b:5}", 38]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "Check 7 + 8. 7 needs 3. 8 is 3 and 5.",
+   "7 + 8 = 10 + 5. It is not 10 + 6.",
+   "Check 8 + 4. 8 needs 2. 4 is 2 and 2.",
+   "8 + 4 = 10 + 2. It is the same.",
+   "So 7 + 8 = 10 + 6 is false. 8 + 4 = 10 + 2 is true."
+  ],
+  "why": "7 + 8 is 10 + 5, not 10 + 6. 8 + 4 is 10 + 2.",
+  "say": [
+   "7 + 8 = 10 + 5. False.",
+   "8 + 4 = 10 + 2. True."
+  ],
+  "answer": "The first is false. The second is true.",
+  "pic": {"fp": "x6fu8p", "first": true, "write": [{"k": "gk", "p": [["tf", 7, 8], ["pw", "8", ["3", "5"]]]}, {"k": "gk", "p": [["tf", 7, 8], ["eq", "7 + 8 = 10 + {b:5}", 36]]}, {"k": "gk", "p": [["tf", 8, 4], ["pw", "4", ["2", "2"]]]}, {"k": "gk", "p": [["tf", 8, 4], ["eq", "8 + 4 = 10 + {b:2}", 36]]}, {"k": "gk", "p": [["row", ["eq", "7 + 8 = 10 + 6", 36], ["opt", ["True", ["False", "now"]]], {"gap": 26}], ["row", ["eq", "8 + 4 = 10 + 2", 36], ["opt", [["True", "now"], "False"]], {"gap": 26}]]}], "see": [["Read the 2 sentences.", {"k": "gk", "p": [["row", ["eq", "7 + 8 = 10 + 6", 36], ["opt", ["True", "False"]], {"gap": 26}], ["row", ["eq", "8 + 4 = 10 + 2", 36], ["opt", ["True", "False"]], {"gap": 26}]]}], ["Draw 7 and 8. Fill the first frame. 10 and how many?", {"k": "gk", "p": [["tf", 7, 8], ["eq", "7 + 8 = 10 + [?]", 36]]}], ["Draw 8 and 4. Fill the first frame. 10 and how many?", {"k": "gk", "p": [["tf", 8, 4], ["eq", "8 + 4 = 10 + [?]", 36]]}], ["So circle True or False for each one.", {"k": "gk", "p": [["row", ["eq", "7 + 8 = 10 + 6", 36], ["opt", ["True", "False"]], {"gap": 26}], ["row", ["eq", "8 + 4 = 10 + 2", 36], ["opt", ["True", "False"]], {"gap": 26}]]}]], "make": [["Put 7 red and 8 blue counters on 2 ten frames.", {"k": "gk", "p": [["row", ["tf", 7, 0], ["tf", 0, 8], {"gap": 24}]]}], ["Move 3 blue to fill the first frame. How many blue are left?", {"k": "gk", "p": [["tf", 7, 8], ["eq", "7 + 8 = 10 + [?]", 36]]}], ["Now put 8 red and 4 blue counters.", {"k": "gk", "p": [["row", ["tf", 8, 0], ["tf", 0, 4], {"gap": 24}]]}], ["Move 2 blue to fill the first frame. How many blue are left?", {"k": "gk", "p": [["tf", 8, 4], ["eq", "8 + 4 = 10 + [?]", 36]]}]]},
+  "ask": "Circle True or False. // 7 + 8 = 10 + 6 {True|*False} // 8 + 4 = 10 + 2 {*True|False}"
  }
 }

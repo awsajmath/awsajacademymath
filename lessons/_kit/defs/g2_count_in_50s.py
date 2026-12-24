@@ -220,11 +220,11 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Count boxes of 50 from 0: 2 boxes make 100.</li><li>Line up the 5s and the 50s: 15 and 150, 25 and 250.</li><li>Then count back together: −50 each jump.</li><li>Cross each hundred slowly: 150, 200, 250.</li></ol>
 <h4>Watch for</h4><ul><li><b>50, 100, 200</b> (skips 150): “One more 50 after 100 is 150, then 200.”</li><li><b>50, 100, 105</b> (back to 5s): “We add 50, not 5. Say fifty each jump.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to a box, partner B says “50 more than ___ is ___.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>Counting back turns round</b> (250, 200, 250): red −50 arrows, “Keep going down: 200, 150.”</li><li><b>Each mark is 1 or 10:</b> “Read 2 labels. 200, then 250. Each step is 50.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Counting back turns around</b> (250, 200, 250): red −50 arrows, “Keep going down: 200, 150.”</li><li><b>Each mark is 1 or 10:</b> “Read 2 labels. 200, then 250. Each step is 50.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is it 150 or 105?” Then drop to the 5s (15) and back to the 50s (150).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a track marked in 50s on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: count forwards and backwards in 50s on a track. Leave the ★★★ money and find-the-mistake problems until counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 100, 150, 200, 250, 300, 350, 400, 450. Shows: counts forwards in 50s and crosses each hundred.</li><li>150 and 1,000. Shows: counts back, and counts past 950.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 100, 150, 200, 250, 300, 350, 400, 450. Shows: counts forwards in 50s and crosses each hundred.</li></ul>
 <h4>Show call</h4><p>Show 9 boxes of 50 pencils. “How many pencils? How did you count?” (450: 2 boxes make 100, so 8 boxes make 400, and 50 more.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“50 more than ___ is ___.” “50 less than ___ is ___.” “2 fifties make 100.”</p><h4>Support</h4><p>A number line marked in 50s to 1,000 and play 50 dh coins on the tables.</p>""",
@@ -472,7 +472,7 @@ close_gaps(L, {
          support=S(["Put 9 and 6 counters in 2 ten frames.", "Move 1 over: 10 and 5."], ["Draw 2 ten frames. Move 1 dot."], "“9 and 1 make 10.”", [TF(9, 6)])),
     dict(intro="In this box we read the clock.", steps=["The long hand is on 6: half past.", "The short hand is past 4.", "Circle half past 4."], point="Long hand on 6: half past the hour the short hand has passed.",
          ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Circling 4 o'clock. Response: “Where is the long hand?”", tools=[CLK("4:30")],
-         support=S(["Set a clock to 4:00. Move the long hand half way round to 6."], ["Draw the clock. Shade the half."], "“Long hand on 6: half past.”", [CLK("4:30")])),
+         support=S(["Set a clock to 4:00. Move the long hand half way around to 6."], ["Draw the clock. Shade the half."], "“Long hand on 6: half past.”", [CLK("4:30")])),
     dict(intro="In this box we write a number with 0 tens.", steps=["3 hundreds: 3.", "0 tens: 0.", "7 ones: 7. 307."], point="0 holds the tens place.",
          ell="Frame: “3 hundreds, 0 tens, 7 ones is ___.”", tier2="Build it with base 10.", watch="Writing 37. Response: “No tens: write 0.”", tools=[PV(307)],
          support=S(["Build 3 flats and 7 cubes. No rods."], ["Write 3, 0, 7 in the H T O chart."], "“0 tens: write a 0.”", [PV(307)])),

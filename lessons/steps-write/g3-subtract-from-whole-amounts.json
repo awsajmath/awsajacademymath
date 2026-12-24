@@ -61,7 +61,8 @@
    "Count what is left."
   ],
   "answer": "1 3/8",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["x", 120.5, 50, 37.5, 32], ["x", 158.0, 50, 37.5, 32], ["x", 195.5, 50, 37.5, 32], ["x", 233.0, 50, 37.5, 32], ["x", 270.5, 50, 37.5, 32]]}, {"k": "own", "marks": [["x", 120.5, 50, 37.5, 32], ["x", 158.0, 50, 37.5, 32], ["x", 195.5, 50, 37.5, 32], ["x", 233.0, 50, 37.5, 32], ["x", 270.5, 50, 37.5, 32], ["fill", 8, 8, 300, 32, "b"]]}, {"k": "own", "marks": [["x", 120.5, 50, 37.5, 32], ["x", 158.0, 50, 37.5, 32], ["x", 195.5, 50, 37.5, 32], ["x", 233.0, 50, 37.5, 32], ["x", 270.5, 50, 37.5, 32], ["fill", 8, 8, 300, 32, "b"], ["fill", 8, 50, 112.5, 32, "g"]]}, {"k": "own", "marks": [["x", 120.5, 50, 37.5, 32], ["x", 158.0, 50, 37.5, 32], ["x", 195.5, 50, 37.5, 32], ["x", 233.0, 50, 37.5, 32], ["x", 270.5, 50, 37.5, 32], ["fill", 8, 8, 300, 32, "b"], ["fill", 8, 50, 112.5, 32, "g"], ["t", 214, 147, "1", "b", 59], ["t", 264, 126.5, "3", "b", 51]]}]
  },
  "ido-0": {
   "goal": "We find: 1 − 3/10.",
@@ -262,5 +263,289 @@
    "Count what is left."
   ],
   "answer": "3 3/8 pies"
+ },
+ "pre-2": {
+  "goal": "We find: how many wholes are in 8 fourths.",
+  "steps": [
+   "There are 8 fourths. 4 fourths make 1 whole.",
+   "Shade 8 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the full bars.",
+   "So 8 fourths fill 2 bars. 8 fourths = 2 wholes."
+  ],
+  "why": "4 fourths make 1 whole. Each full bar is 1 whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "Count the full bars.",
+   "8 fourths = 2 wholes."
+  ],
+  "answer": "8 fourths = 2 wholes."
+ },
+ "warm-3": {
+  "goal": "We find: how much money there is.",
+  "steps": [
+   "The note is riyals. Read it first.",
+   "The coin is dirhams. Read it next.",
+   "So the total is QR 5 and 25 dh."
+  ],
+  "why": "Notes are riyals. Coins are dirhams.",
+  "say": [
+   "The note is 5 riyals.",
+   "The coin is 25 dirhams.",
+   "QR 5 and 25 dh."
+  ],
+  "answer": "The total is QR 5 and 25 dh.",
+  "pic": {
+   "fp": "aswlq4",
+   "see": [
+    ["Look at the money. There is 1 note and 1 coin.", {"k": "own", "crop": [-4, -4, 186, 78]}],
+    ["Look at the note. Notes are riyals. How many riyals is it?", {"k": "own", "marks": [["path", "M2 6 h100 v58 h-100 Z", "r"]], "crop": [-4, -4, 186, 78]}],
+    ["Look at the coin. Coins are dirhams. How many dirhams is it?", {"k": "own", "marks": [["path", "M108 1 h68 v68 h-68 Z", "r"]], "crop": [-4, -4, 186, 78]}],
+    ["So write the riyals. Then write the dirhams.", [{"k": "own", "crop": [-4, -4, 186, 78], "h": 170}, {"k": "eq", "rows": ["QR ? and ? dh"]}]]
+   ]
+  },
+  "fill": ["5", "25"]
+ },
+ "pre-0": {
+  "goal": "We find: how many fifths make 1 whole.",
+  "steps": [
+   "Fifths means 5 equal parts in 1 whole.",
+   "Color all the parts. The whole is full.",
+   "So 1 = 5/5. 1 whole is 5 fifths."
+  ],
+  "why": "When all the parts are colored, the fraction is 1 whole.",
+  "say": [
+   "1 whole has 5 equal parts.",
+   "All 5 fifths fill it.",
+   "1 whole is 5 fifths."
+  ],
+  "answer": "1 whole = 5/5.",
+  "pic": {
+   "fp": "gpcw00",
+   "see": [
+    ["Look at the number sentence. 1 whole is how many fifths?", {"k": "own"}],
+    ["This bar is 1 whole. Cut it into 5 equal parts. What is each part?", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"top": "1 whole", "n": [5, 1, "?", "w"]}]}]],
+    ["Each part is 1/5. Color the parts one by one. Keep going until the bar is full.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"top": "1 whole", "n": [5, 1, "1/5"], "shade": 2}]}]],
+    ["So count the fifths in 1 whole. Write the number in the box.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"top": "? fifths", "n": [5, 1, "1/5", "w"]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"top": "1 whole", "n": [5, 1, "?", "w"]}]}],
+    [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"top": "1 whole", "n": [5, 1, "1/5"], "shade": 5}]}],
+    [{"k": "own", "marks": [["t", 104, 22.3, "5", "b", 28]], "h": 150}, {"k": "bar", "rows": [{"top": "5 fifths = 1 whole", "n": [5, 1, "1/5"], "shade": 5}]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Hamad right that 3 − 2/5 = 1/5?",
+  "steps": [
+   "The 3 is 3 wholes. 3 = 15/5.",
+   "Take away 2 fifths. 15/5 − 2/5 = 13/5.",
+   "Hamad took 2 fifths from 3 fifths, not from 3 wholes.",
+   "So 3 − 2/5 = 13/5 = 2 3/5. Hamad is not right. Circle No."
+  ],
+  "why": "3 means 3 wholes. It does not mean 3 fifths.",
+  "say": [
+   "3 wholes is 15 fifths.",
+   "Take away 2 fifths.",
+   "2 and 3 fifths are left."
+  ],
+  "answer": "No. 3 − 2/5 = 13/5 = 2 3/5. Hamad used 3 fifths, not 3 wholes.",
+  "pic": {
+   "fp": "1oz384k",
+   "make": [
+    ["Take 3 whole strips. This is the 3.", {"k": "frac", "items": [[3, 1, "3"]]}],
+    ["Cut the last strip into fifths. How many fifths do you get?", {"k": "frac", "items": [[2, 1, "2"], [5, 5, "? fifths", "g"]]}],
+    ["You get 5 fifths. Take 2 of them away. How many whole strips and fifths are left?", {"k": "frac", "items": [[2, 1, "2"], [5, 5, "5/5", "g"], [2, 5, "take", "y"]]}],
+    ["Hamad says only 1/5 is left. You still have these whole strips. Is Hamad right?", {"k": "frac", "items": [[2, 1, "yours"], [1, 5, "Hamad", "y"]]}]
+   ],
+   "see": [
+    ["Read what Hamad says. The 3 has no fraction. Is it 3 wholes or 3 fifths?", {"k": "own"}],
+    ["The 3 is 3 wholes. Cut each whole into fifths. 5 + 5 + 5 = ?", [{"k": "own", "marks": [["ring", 18, 66, 26, 40]], "h": 130}, {"k": "frac", "items": [[15, 5, "? fifths"]]}]],
+    ["5 + 5 + 5 = 15. 3 wholes are 15/5.", [{"k": "own", "marks": [["ring", 18, 66, 26, 40]], "h": 130}, {"k": "frac", "items": [[15, 5, "15/5"]]}]],
+    ["Hamad started with only 3/5. Compare. Is 3/5 the same as 3 wholes?", {"k": "frac", "items": [[15, 5, "3 wholes"], [3, 5, "Hamad", "g"]]}],
+    ["So take 2/5 away from 3 wholes. Write what is left. Circle Yes or No.", [{"k": "frac", "items": [[15, 5, "3 wholes"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 18, 66, 26, 40]], "h": 130}, {"k": "frac", "items": [[15, 5, "15/5"]]}],
+    [{"k": "own", "marks": [["ring", 18, 66, 26, 40]], "h": 130}, {"k": "frac", "items": [[15, 5, "15/5"]], "x": [0, 2]}],
+    {"k": "frac", "items": [[15, 5, "3 wholes"], [3, 5, "Hamad", "g"]]},
+    [{"k": "frac", "items": [[15, 5, "3 wholes"]], "x": [0, 2]}, {"k": "gk", "p": [["eq", "15/5 − 2/5 = {b:13/5} = {b:2 3/5}", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the missing fraction in 4 − ? = 3 3/8.",
+  "steps": [
+   "Start at 4. Each jump back is 1/8.",
+   "Count the jumps back to 3 3/8.",
+   "So it is 5 jumps. 4 − 5/8 = 3 3/8. The missing fraction is 5/8."
+  ],
+  "why": "The missing fraction is how far it is from 4 back to 3 3/8.",
+  "say": [
+   "I start at 4.",
+   "I count back in eighths.",
+   "5 jumps is 5 eighths."
+  ],
+  "answer": "The missing fraction is 5/8.",
+  "pic": {
+   "fp": "1ej07zk",
+   "make": [
+    ["Take 4 whole strips. You want 3 3/8 left.", {"k": "frac", "items": [[4, 1, "4"]]}],
+    ["Cut the last strip into 8 equal parts. Each part is 1/8.", {"k": "frac", "items": [[3, 1, "3"], [8, 8, "8/8", "g"]]}],
+    ["Keep 3 of these parts. Take the other parts away. How many do you take?", {"k": "frac", "items": [[3, 1, "3"], [8, 8, "8/8", "g"], [3, 8, "keep", "y"]]}]
+   ],
+   "see": [
+    ["Look at the number sentence. We start at 4 and end at 3 3/8.", {"k": "own"}],
+    ["Mark 4 and 3 3/8 on a number line. There are 8 equal spaces from 3 to 4.", [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": []}]],
+    ["Start at 4. Jump back 1 space. How long is the jump?", [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4, 3.875, "?"]]}]],
+    ["It is 1/8. Keep jumping back until you reach 3 3/8.", [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4.0, 3.875, "1/8"]]}]],
+    ["So count all the jumps from 4 to 3 3/8. Write the missing fraction.", [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4.0, 3.875, "1/8"], [3.875, 3.75, "1/8"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4, 3.875, "?"]]}],
+    [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4.0, 3.875, "1/8"]]}],
+    [{"k": "gk", "p": [["eq", "4 − {b:5/8} = 3 3/8", 40]]}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4.0, 3.875, "1/8"], [3.875, 3.75, "1/8"], [3.75, 3.625, "1/8"], [3.625, 3.5, "1/8"], [3.5, 3.375, "1/8"]]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the missing fraction in 3 − ? = 2 3/10.",
+  "steps": [
+   "Start at 3. Each jump back is 1/10.",
+   "Count the jumps back to 2 3/10.",
+   "So it is 7 jumps. 3 − 7/10 = 2 3/10. The missing fraction is 7/10."
+  ],
+  "why": "The missing fraction is how far it is from 3 back to 2 3/10.",
+  "say": [
+   "I start at 3.",
+   "I count back in tenths.",
+   "7 jumps is 7 tenths."
+  ],
+  "answer": "The missing fraction is 7/10.",
+  "pic": {
+   "fp": "weq4qh",
+   "make": [
+    ["Take 3 whole strips. You want 2 3/10 left.", {"k": "frac", "items": [[3, 1, "3"]]}],
+    ["Cut the last strip into 10 equal parts. Each part is 1/10.", {"k": "frac", "items": [[2, 1, "2"], [10, 10, "10/10", "g"]]}],
+    ["Keep 3 of these parts. Take the other parts away. How many do you take?", {"k": "frac", "items": [[2, 1, "2"], [10, 10, "10/10", "g"], [3, 10, "keep", "y"]]}]
+   ],
+   "see": [
+    ["Look at the number sentence. We start at 3 and end at 2 3/10.", {"k": "own"}],
+    ["Mark 3 and 2 3/10 on a number line. There are 10 equal spaces from 2 to 3.", [{"k": "own", "h": 110}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[3, "", "r"], [2.3, "2 3/10", "b"]], "jumps": []}]],
+    ["Start at 3. Jump back 1 space. How long is the jump?", [{"k": "own", "h": 110}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[3, "", "r"], [2.3, "2 3/10", "b"]], "jumps": [[3, 2.9, "?"]]}]],
+    ["It is 1/10. Keep jumping back until you reach 2 3/10.", [{"k": "own", "h": 110}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[3, "", "r"], [2.3, "2 3/10", "b"]], "jumps": [[3.0, 2.9, "1/10"]]}]],
+    ["So count all the jumps from 3 to 2 3/10. Write the missing fraction.", [{"k": "own", "h": 110}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[3, "", "r"], [2.3, "2 3/10", "b"]], "jumps": [[3.0, 2.9, "1/10"], [2.9, 2.8, "1/10"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 110}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[3, "", "r"], [2.3, "2 3/10", "b"]], "jumps": [[3, 2.9, "?"]]}],
+    [{"k": "own", "h": 110}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[3, "", "r"], [2.3, "2 3/10", "b"]], "jumps": [[3.0, 2.9, "1/10"]]}],
+    [{"k": "gk", "p": [["eq", "3 − {b:7/10} = 2 3/10", 40]]}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[3, "", "r"], [2.3, "2 3/10", "b"]], "jumps": [[3.0, 2.9, "1/10"], [2.9, 2.8, "1/10"], [2.8, 2.7, "1/10"], [2.7, 2.6, "1/10"], [2.6, 2.5, "1/10"], [2.5, 2.4, "1/10"], [2.4, 2.3, "1/10"]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the missing fraction in 2 − ? = 1 5/8.",
+  "steps": [
+   "Start at 2. Each jump back is 1/8.",
+   "Count the jumps back to 1 5/8.",
+   "So it is 3 jumps. 2 − 3/8 = 1 5/8. The missing fraction is 3/8."
+  ],
+  "why": "The missing fraction is how far it is from 2 back to 1 5/8.",
+  "say": [
+   "I start at 2.",
+   "I count back in eighths.",
+   "3 jumps is 3 eighths."
+  ],
+  "answer": "The missing fraction is 3/8.",
+  "pic": {
+   "fp": "1tjkgmo",
+   "make": [
+    ["Take 2 whole strips. You want 1 5/8 left.", {"k": "frac", "items": [[2, 1, "2"]]}],
+    ["Cut the last strip into 8 equal parts. Each part is 1/8.", {"k": "frac", "items": [[1, 1, "1"], [8, 8, "8/8", "g"]]}],
+    ["Keep 5 of these parts. Take the other parts away. How many do you take?", {"k": "frac", "items": [[1, 1, "1"], [8, 8, "8/8", "g"], [5, 8, "keep", "y"]]}]
+   ],
+   "see": [
+    ["Look at the number line. The blue dot is the start: 2. The arrow ends at 1 5/8.", {"k": "own"}],
+    ["Look at the small spaces from 1 to 2. How many equal spaces are there?", {"k": "own", "marks": [["line", 30, 40, 470, 40, "p"], ["t", 250, 24, "? spaces", "p", 26]], "crop": [8, 14, 484, 154]}],
+    ["There are 8 equal spaces. How long is 1 space?", {"k": "own", "marks": [["line", 30, 40, 470, 40, "p"], ["t", 250, 24, "8 spaces", "p", 26]], "crop": [8, 14, 484, 154]}],
+    ["1 space is 1/8. Look at the first jump back from 2.", {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26]], "crop": [8, 14, 484, 154]}],
+    ["So count all the jumps from 2 back to 1 5/8. Write the missing fraction.", {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26], ["t", 387, 46, "?", "r", 20], ["t", 332, 46, "?", "r", 20]], "crop": [8, 14, 484, 154]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26]], "crop": [8, 14, 484, 154]},
+    {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26], ["t", 387, 46, "?", "r", 20], ["t", 332, 46, "?", "r", 20]], "crop": [8, 14, 484, 154]},
+    [{"k": "own", "marks": [["t", 640.7, 60.4, "3", "b", 27], ["t", 640.7, 106, "8", "b", 27]], "h": 90, "crop": [526, 30, 278, 112]}, {"k": "own", "marks": [["t", 442, 46, "1/8", "r", 26], ["t", 387, 46, "1/8", "r", 26], ["t", 332, 46, "1/8", "r", 26]], "crop": [8, 14, 484, 154], "h": 190}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many liters of juice are left.",
+  "steps": [
+   "Talal pours 3 times. 3/4 + 3/4 + 3/4 = 9/4.",
+   "9/4 is the same as 2 1/4.",
+   "Subtract the poured juice from 4 liters. First take away 2 liters. 4 − 2 = 2.",
+   "So 2 − 1/4 = 1 3/4. 1 3/4 liters are left."
+  ],
+  "why": "First find what is poured. Then take it away from the start.",
+  "say": [
+   "3 jugs take 9 fourths.",
+   "That is 2 and 1 fourth liters.",
+   "1 and 3 fourths liters are left."
+  ],
+  "answer": "Talal poured 2 1/4 liters. 1 3/4 liters are left.",
+  "pic": {
+   "fp": "fgk1b6",
+   "make": [
+    ["Fill 4 jugs with water. Each jug has 1 liter. This is Talal's juice.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}]}],
+    ["Take a new jug. Pour 3/4 of a liter from the first jug into it. How much is left in the first jug?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "?"}, {"max": 1, "step": 0.25, "lev": 0.75, "unit": "L", "lab": 1, "t": "new jug: 3/4 L"}]}],
+    ["1/4 of a liter is left in it. Pour 3/4 of a liter 2 more times. Then count what is left.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 4 liters, 3/4 and 3 jugs. Each bar is 1 liter.", {"k": "own"}],
+    ["First find how much Talal pours. 3 jugs of 3/4. 3 + 3 + 3 = ? fourths", [{"k": "own", "h": 150}, {"k": "frac", "items": [[3, 4, "jug 1", "g"], [3, 4, "jug 2", "g"], [3, 4, "jug 3", "g"]]}]],
+    ["3 + 3 + 3 = 9. Talal pours 9/4. How many whole liters are in 9/4?", [{"k": "own", "h": 150}, {"k": "frac", "items": [[9, 4, "9/4", "g"]]}]],
+    ["4/4 make 1 liter. 9/4 is 2 liters and 1/4. Talal pours 2 1/4 liters.", [{"k": "own", "h": 150}, {"k": "frac", "items": [[9, 4, "2 1/4", "g"]]}]],
+    ["So take 2 1/4 liters away from the 4 liters. Write how many liters are left.", [{"k": "own", "h": 190}, {"k": "frac", "items": [[9, 4, "2 1/4", "g"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 150}, {"k": "frac", "items": [[3, 4, "jug 1", "g"], [3, 4, "jug 2", "g"], [3, 4, "jug 3", "g"]]}],
+    [{"k": "own", "h": 150}, {"k": "frac", "items": [[9, 4, "2 1/4", "g"]]}],
+    [{"k": "frac", "items": [[16, 4, "4 liters", "b"]], "x": [0, 8]}, {"k": "gk", "p": [["eq", "4 − 2 = 2", 34]]}],
+    [{"k": "frac", "items": [[16, 4, "4 liters", "b"]], "x": [0, 9]}, {"k": "gk", "p": [["eq", "4 − 2 1/4 = {b:1 3/4} liters", 34]]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Noor right that 3 − 2/6 = 1/6?",
+  "steps": [
+   "The 3 is 3 wholes. 3 = 18/6.",
+   "Take away 2 sixths. 18/6 − 2/6 = 16/6.",
+   "Noor took 2 sixths from 3 sixths, not from 3 wholes.",
+   "So circle No. 3 − 2/6 = 2 4/6."
+  ],
+  "why": "3 means 3 wholes. It does not mean 3 sixths.",
+  "say": [
+   "3 wholes is 18 sixths.",
+   "Take away 2 sixths.",
+   "2 and 4 sixths are left."
+  ],
+  "answer": "No. 3 − 2/6 = 2 4/6. The 3 is 3 wholes.",
+  "pic": {"fp": "36o1ju", "make": [["Take 3 whole strips. This is the 3.", {"k": "frac", "items": [[3, 1, "3"]]}], ["Cut the last strip into sixths. How many sixths do you get?", {"k": "frac", "items": [[2, 1, "2"], [6, 6, "? sixths", "g"]]}], ["You get 6 sixths. Take 2 of them away. How many whole strips and sixths are left?", {"k": "frac", "items": [[2, 1, "2"], [6, 6, "6/6", "g"], [2, 6, "take", "y"]]}], ["Noor says only 1/6 is left. You still have these whole strips. Is Noor right?", {"k": "frac", "items": [[2, 1, "yours"], [1, 6, "Noor", "y"]]}]], "see": [["Read what Noor says. The 3 has no fraction. Is it 3 wholes or 3 sixths?", {"k": "own"}], ["The 3 is 3 wholes. Cut each whole into sixths. 6 + 6 + 6 = ?", [{"k": "own", "marks": [["ring", 18, 66, 26, 40]], "h": 130}, {"k": "frac", "items": [[18, 6, "? sixths"]]}]], ["6 + 6 + 6 = 18. 3 wholes are 18/6.", [{"k": "own", "marks": [["ring", 18, 66, 26, 40]], "h": 130}, {"k": "frac", "items": [[18, 6, "18/6"]]}]], ["Noor started with only 3/6. Compare. Is 3/6 the same as 3 wholes?", {"k": "frac", "items": [[18, 6, "3 wholes"], [3, 6, "Noor", "g"]]}], ["So take 2/6 away from 3 wholes. Write what is left. Circle Yes or No.", [{"k": "frac", "items": [[18, 6, "3 wholes"]]}, {"k": "cards", "items": ["Yes", "No"]}]]], "write": [[{"k": "own", "marks": [["ring", 18, 66, 26, 40]], "h": 130}, {"k": "frac", "items": [[18, 6, "18/6"]]}], [{"k": "own", "marks": [["ring", 18, 66, 26, 40]], "h": 130}, {"k": "frac", "items": [[18, 6, "18/6"]], "x": [0, 2]}], {"k": "frac", "items": [[18, 6, "3 wholes"], [3, 6, "Noor", "g"]]}, [{"k": "frac", "items": [[18, 6, "3 wholes"]], "x": [0, 2]}, {"k": "gk", "p": [["eq", "18/6 − 2/6 = {b:16/6} = {b:2 4/6}", 34]]}]]},
+  "ask": "Noor says 3 − 2/6 = 1/6. Is Noor right? {Yes|*No} // Then write the right answer. 3 − 2/6 = [2 4/6]"
+ },
+ "youdo-9": {
+  "goal": "We find: the missing fraction in 3 − ? = 2 3/7.",
+  "steps": [
+   "Start at 3. Each jump back is 1/7.",
+   "Count the jumps back to 2 3/7.",
+   "So it is 4 jumps. 3 − 4/7 = 2 3/7. The missing fraction is 4/7."
+  ],
+  "why": "The missing fraction is how far it is from 3 back to 2 3/7.",
+  "say": [
+   "I start at 3.",
+   "I count back in sevenths.",
+   "4 jumps is 4 sevenths."
+  ],
+  "answer": "The missing fraction is 4/7.",
+  "pic": {"fp": "112lypu", "make": [["Take 3 whole strips. You want 2 3/7 left.", {"k": "frac", "items": [[3, 1, "3"]]}], ["Cut the last strip into 7 equal parts. Each part is 1/7.", {"k": "frac", "items": [[2, 1, "2"], [7, 7, "7/7", "g"]]}], ["Keep 3 of these parts. Take the other parts away. How many do you take?", {"k": "frac", "items": [[2, 1, "2"], [7, 7, "7/7", "g"], [3, 7, "keep", "y"]]}]], "see": [["Look at the number line. The blue dot is the start: 3. The arrow ends at 2 3/7.", {"k": "own"}], ["Look at the small spaces from 2 to 3. How many equal spaces are there?", {"k": "own", "marks": [["line", 30, 40, 470, 40, "p"], ["t", 250, 24, "? spaces", "p", 26]], "crop": [8, 14, 484, 154]}], ["There are 7 equal spaces. How long is 1 space?", {"k": "own", "marks": [["line", 30, 40, 470, 40, "p"], ["t", 250, 24, "7 spaces", "p", 26]], "crop": [8, 14, 484, 154]}], ["1 space is 1/7. Look at the first jump back from 3.", {"k": "own", "marks": [["t", 438.6, 46, "1/7", "r", 26]], "crop": [8, 14, 484, 154]}], ["So count all the jumps from 3 back to 2 3/7. Write the missing fraction.", {"k": "own", "marks": [["t", 438.6, 46, "1/7", "r", 26], ["t", 375.7, 46, "?", "r", 20], ["t", 312.9, 46, "?", "r", 20], ["t", 250, 46, "?", "r", 20]], "crop": [8, 14, 484, 154]}]], "write": [{"k": "own", "marks": [["t", 438.6, 46, "1/7", "r", 26]], "crop": [8, 14, 484, 154]}, {"k": "own", "marks": [["t", 438.6, 46, "1/7", "r", 26], ["t", 375.7, 46, "?", "r", 20], ["t", 312.9, 46, "?", "r", 20], ["t", 250, 46, "?", "r", 20]], "crop": [8, 14, 484, 154]}, [{"k": "own", "marks": [["t", 640.7, 60.4, "4", "b", 27], ["t", 640.7, 106, "7", "b", 27]], "h": 90, "crop": [526, 30, 278, 112]}, {"k": "own", "marks": [["t", 438.6, 46, "1/7", "r", 26], ["t", 375.7, 46, "1/7", "r", 26], ["t", 312.9, 46, "1/7", "r", 26], ["t", 250, 46, "1/7", "r", 26]], "crop": [8, 14, 484, 154], "h": 190}]]}
  }
 }

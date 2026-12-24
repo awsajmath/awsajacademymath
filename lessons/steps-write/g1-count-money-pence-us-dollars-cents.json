@@ -194,32 +194,65 @@
   "steps": [
    "Count Box A: 10, 20, 30. A has 30 dh.",
    "Count Box B: 25, 35. B has 35 dh.",
-   "35 is more than 30.",
-   "So circle False. B has more money."
+   "Compare 30 and 35.",
+   "So 35 is more than 30. Circle False. B has more money."
   ],
-  "why": "A has 30 dh and B has 35 dh: fewer coins can be worth more.",
+  "why": "More coins is not always more money. We compare the values.",
   "say": [
    "A has 30 dh.",
    "B has 35 dh.",
-   "It is false."
+   "B has more money."
   ],
-  "answer": "False. A has 30 dh. B has 35 dh.",
-  "note": "The coins are only in the picture; the guide counts A: 10, 20, 30 and B: 25, 35."
+  "answer": "False. A has 30 dh. B has 35 dh. B has more.",
+  "pic": {
+   "fp": "3unx4v",
+   "make": [
+    ["Put down Box A. Count: 10, 20, 30 dh.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {"lab": "Box A"}]]}],
+    ["Put down Box B. Count: 25, 35 dh.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {"lab": "Box A"}], ["mon", ["c25", "c10"], {"lab": "Box B"}]]}],
+    ["Build each amount with rods and cubes. Which is more?", {"k": "gk", "p": [["col", ["t", "Box A"], ["b10", 0, 3, 0], ["t", "Box B"], ["b10", 0, 3, 5]]]}]
+   ],
+   "see": [
+    ["Look at Box A and Box B. Which box has more coins?", {"k": "own"}],
+    ["Count the money in Box A: 10, 20, 30 dh.", [{"k": "own", "crop": [-4, -2, 388, 110], "h": 140}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"], [20, 30, "10 dh"]], "lab": [0, 10, 20, 30, 40], "u": " dh"}]],
+    ["Count the money in Box B: 25, 35 dh.", [{"k": "own", "crop": [-4, 116, 388, 118], "h": 140}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "jumps": [[0, 25, "25 dh"], [25, 35, "10 dh"]], "lab": [0, 10, 20, 30, 40], "u": " dh"}]],
+    ["Look at both amounts. Which bar is longer?", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"lab": "Box A", "parts": [[30, "30 dh", "r"]]}, {"lab": "Box B", "parts": [[35, "35 dh", "b"]]}]}]],
+    ["So circle True if Box A has more money. Circle False if not.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the coin worth the most.",
   "steps": [
-   "Read each value: 5, 1, 25, 10.",
-   "25 is the biggest number.",
-   "So circle 25 dh."
+   "Read the numbers: 5, 1, 25, 10.",
+   "Draw a bar for each number. Look for the longest bar.",
+   "So 25 is the biggest number. Circle 25 dh."
   ],
-  "why": "25 dh is worth more than 10 dh, 5 dh and 1 dh.",
+  "why": "The number on the coin is its value. Size does not matter.",
   "say": [
-   "Read each value.",
+   "Read the numbers.",
    "25 is the most.",
    "Circle 25 dh."
   ],
-  "answer": "Circle 25 dh."
+  "answer": "25 dh is worth the most.",
+  "pic": {
+   "fp": "1nwmk1a",
+   "make": [
+    ["Put 5 cubes next to the 5 dh coin.", {"k": "gk", "p": [["col", ["row", ["mon", ["c5"]], ["b10", 0, 0, 5]]]]}],
+    ["Put 1 cube next to the 1 dh coin.", {"k": "gk", "p": [["col", ["row", ["mon", ["c5"]], ["b10", 0, 0, 5]], ["row", ["mon", ["c1"]], ["b10", 0, 0, 1]]]]}],
+    ["Do it for 25 dh and 10 dh. Which coin has the most cubes?", {"k": "gk", "p": [["col", ["row", ["mon", ["c5"]], ["b10", 0, 0, 5]], ["row", ["mon", ["c1"]], ["b10", 0, 0, 1]], ["row", ["mon", ["c25"]], ["b10", 0, 2, 5]], ["row", ["mon", ["c10"]], ["b10", 0, 1, 0]]]]}]
+   ],
+   "see": [
+    ["Look at the 4 coins. Read the number on each coin.", {"k": "own"}],
+    ["The number tells how much the coin is worth.", {"k": "own", "marks": [["ring", 34, 36, 32, 31.5], ["ring", 139, 36, 30, 30.5], ["ring", 241, 39, 46, 29.5], ["ring", 355, 39, 47, 28.5]]}],
+    ["Draw a bar for each coin. The bar shows how much it is worth.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "5 dh", "parts": [[5, "5", "r"]]}, {"lab": "1 dh", "parts": [[1, "", "g"]]}, {"lab": "25 dh", "parts": [[25, "25", "b"]]}, {"lab": "10 dh", "parts": [[10, "10", "p"]]}]}]],
+    ["So circle the coin with the biggest number.", {"k": "own"}]
+   ],
+   "w": [
+    1,
+    2,
+    3
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: how much money Ali and Huda have in all.",
@@ -242,23 +275,37 @@
   "steps": [
    "Count Sara's coins: 10, 20, 30, 40. Sara has 40 dh.",
    "Count Omar's coins: 25, 35, 40, 41. Omar has 41 dh.",
-   "41 is more than 40.",
-   "So Omar has more money: 41 dh."
+   "Compare 40 and 41.",
+   "So 41 is 1 more than 40. Omar has more money."
   ],
-  "why": "41 dh is 1 dh more than 40 dh.",
+  "why": "They both have 4 coins. We compare the values.",
   "say": [
    "Sara has 40 dh.",
    "Omar has 41 dh.",
-   "Omar has more."
+   "Omar has more money."
   ],
-  "answer": "Omar has more money: 41 dh.",
-  "note": "The coins are only in the picture; the guide gives the counts."
+  "answer": "Omar has more money: 41 dh. Sara has 40 dh.",
+  "pic": {
+   "fp": "16p7en4",
+   "make": [
+    ["Put down Sara's coins. Count: 10, 20, 30, 40.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10"], {"lab": "Sara"}]]}],
+    ["Put down Omar's coins. Start with the biggest: 25, 35, 40, 41.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10"], {"lab": "Sara"}], ["mon", ["c25", "c10", "c5", "c1"], {"lab": "Omar"}]]}],
+    ["Build each amount with rods and cubes. Look for more.", {"k": "gk", "p": [["col", ["t", "Sara"], ["b10", 0, 4, 0], ["t", "Omar"], ["b10", 0, 4, 1]]]}]
+   ],
+   "see": [
+    ["Point to Sara's coins. Then point to Omar's coins.", {"k": "own"}],
+    ["Count Sara's coins in 10s: 10, 20, 30, 40 dh.", [{"k": "own", "crop": [-4, -2, 290, 202], "h": 170}, {"k": "line", "lo": 0, "hi": 45, "step": 5, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"], [20, 30, "10 dh"], [30, 40, "10 dh"]], "lab": [0, 10, 20, 30, 40], "u": " dh"}]],
+    ["Count Omar's coins, the biggest first: 25, 35, 40, 41 dh.", [{"k": "own", "crop": [-4, 204, 290, 202], "h": 170}, {"k": "line", "lo": 0, "hi": 45, "step": 5, "jumps": [[0, 25, "25 dh"], [25, 35, "10 dh"], [35, 40, "5 dh"], [40, 41, "1"]], "lab": [0, 10, 20, 30, 40], "u": " dh"}]],
+    ["Find 40 and 41 on the number line. Which comes after?", [{"k": "own", "h": 190}, {"k": "line", "lo": 36, "hi": 45, "step": 1, "lab": 1, "pts": [[40, "Sara", "r"], [41, "Omar", "b"]]}]],
+    ["So circle the name with more money. Write why.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Sara", "Omar"]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
-   "Count on: 35, 45, 50, 51 dh.",
+   "Count on, big coins first: 35, 45, 50. Then 1 more.",
    "So the total is 51 dh."
   ],
   "why": "25 + 10 + 10 + 5 + 1 = 51 dh.",
@@ -268,38 +315,141 @@
    "It is 51 dh."
   ],
   "answer": "The total is 51 dh.",
-  "note": "Exit answer key is empty; the guide counts on 25, 35, 45, 50, 51."
+  "note": "Exit answer key is empty; the guide counts on 25, 35, 45, 50, 51.",
+  "keep": [{"k": "own", "marks": [["ring", 220, 1, 107, 107]]}, {"k": "gk", "p": [["row", ["mon", ["c25"], {"lab": "25"}], ["mon", ["c10"], {"lab": "35"}], ["mon", ["c10"], {"lab": "45"}], ["mon", ["c5"], {"lab": "50"}], ["mon", ["c1"], {"lab": "?"}], {"gap": 18}]]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["row", ["mon", ["c25"], {"lab": "25"}], ["mon", ["c10"], {"lab": "35"}], ["mon", ["c10"], {"lab": "45"}], ["mon", ["c5"], {"lab": "50"}], ["mon", ["c1"], {"lab": "51"}], {"gap": 18}]]}, {"k": "gk", "p": [["eq", "{b:51 dh}", 36]]}]]
  },
  "youdo-7": {
   "goal": "We find: how much money Noor has now.",
   "steps": [
    "3 coins of 10 dh: 10, 20, 30 dh.",
    "Add the 25 dh coin: 30 + 25 = 55 dh.",
-   "Add the 5 dh coin she finds: 55 + 5 = 60 dh.",
-   "So Noor has 60 dh now."
+   "Noor finds 5 dh more.",
+   "So 55 + 5 = 60. Noor has 60 dh now."
   ],
-  "why": "30 + 25 + 5 = 60.",
+  "why": "Noor finds more money, so we add it.",
   "say": [
-   "30 dh in 10s.",
-   "Add 25: 55.",
-   "Add 5: 60 dh."
+   "3 tens is 30.",
+   "30 and 25 is 55.",
+   "55 and 5 is 60."
   ],
-  "answer": "Noor has 60 dh now."
+  "answer": "Noor has 60 dh now.",
+  "pic": {
+   "fp": "837s3p",
+   "make": [
+    ["Put down 3 coins of 10 dh. Count: 10, 20, 30.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {"lab": "30 dh"}]]}],
+    ["Put down the 25 dh coin. Count on: 55 dh.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c25"], {"lab": "55 dh"}]]}],
+    ["Noor finds a 5 dh coin. Put it down. How much now?", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c25"], {"lab": "55 dh"}], ["mon", ["c5"], {"lab": "5 more"}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Noor's coins.", {"k": "own"}],
+    ["Count the 10 dh coins: 10, 20, 30 dh.", [{"k": "own", "marks": [["ring", 1, 1, 324, 102]], "h": 160, "crop": [-4, -4, 334, 230]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"], [20, 30, "10 dh"]], "lab": [0, 10, 20, 30], "u": ""}]],
+    ["Now jump 25 more. Noor has 55 dh.", [{"k": "own", "marks": [["ring", 1, 112, 108, 108]], "h": 160, "crop": [-4, -4, 334, 230]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"], [20, 30, "10 dh"], [30, 55, "25 dh"]], "lab": [0, 10, 20, 30, 55], "u": ""}]],
+    ["Noor finds 5 dh. Jump 5 more from 55.", [{"k": "own", "h": 160}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"], [20, 30, "10 dh"], [30, 55, "25 dh"], [55, 60, "5 dh"]], "lab": [0, 10, 20, 30, 55], "u": "", "ask": [60]}]],
+    ["So count on 5 from 55. Write how much money Noor has now.", "="]
+   ]
+  },
+  "fill": ["60"]
  },
  "exit-1": {
   "goal": "We find: the coin worth more.",
   "steps": [
-   "Read the values: 5 dh and 25 dh.",
-   "25 is more than 5.",
+   "Read the values: 25 dh and 5 dh.",
    "The size of a coin does not tell its value.",
-   "So circle 25 dh: its value is more."
+   "Compare the numbers 25 and 5.",
+   "So 25 is more than 5. Circle 25 dh: its value is more."
   ],
-  "why": "We read the number on the coin, not its size: 25 is more than 5.",
+  "why": "We compare the numbers on the coins, not the size.",
   "say": [
-   "Read the values.",
+   "Read the numbers.",
    "25 is more than 5.",
-   "Circle 25 dh."
+   "The 25 dh coin is worth more."
   ],
-  "answer": "Circle 25 dh: its value is more."
+  "answer": "25 dh is worth more: its value is more. Size does not matter.",
+  "pic": {
+   "fp": "1tkmpgg",
+   "make": [
+    ["Put 25 cubes next to the 25 dh coin: 2 rods and 5 cubes.", {"k": "gk", "p": [["col", ["row", ["mon", ["c25"]], ["b10", 0, 2, 5]]]]}],
+    ["Put 5 cubes next to the 5 dh coin.", {"k": "gk", "p": [["col", ["row", ["mon", ["c25"]], ["b10", 0, 2, 5]], ["row", ["mon", ["c5"]], ["b10", 0, 0, 5]]]]}],
+    ["Look at the cubes. Which coin has more?", "="]
+   ],
+   "see": [
+    ["Look at the 2 coins. Read the number on each coin.", {"k": "own"}],
+    ["The number tells how much the coin is worth. The size does not.", {"k": "own", "marks": [["ring", 31, 39, 48, 29.5], ["ring", 151, 36, 34, 31.5]]}],
+    ["Draw a bar for each coin. Look at how long they are.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "25 dh", "parts": [[25, "25", "b"]]}, {"lab": "5 dh", "parts": [[5, "5", "r"]]}]}]],
+    ["So circle the coin worth more. Write why.", {"k": "own"}]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the 2 missing numbers. Count in 10s: 10, 20, 30, ?, ?",
+  "steps": [
+   "Each jump is 10 more.",
+   "30 + 10 = 40. Write 40.",
+   "So 40 + 10 = 50. The missing numbers are 40 and 50."
+  ],
+  "why": "Each number is 1 more ten. The ones digit stays 0.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "The missing numbers are 40 and 50.",
+  "pic": {
+   "fp": "1u30yjm",
+   "see": [
+    ["Read the numbers: 10, 20, 30.", {"k": "own"}],
+    ["Jump from 10 to 20. Jump to 30. Each jump is 10 more.", {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+10", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+10", "r", 26]], "crop": [0, -36, 328, 106]}],
+    ["So jump 10 more each time. Write the 2 missing numbers.", {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+10", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+10", "r", 26], ["path", "M164 2Q196.0 -30 228 2", "r"], ["t", 196.0, -25, "+10", "r", 26], ["path", "M228 2Q260.0 -30 292 2", "r"], ["t", 260.0, -25, "+10", "r", 26]], "crop": [0, -36, 328, 106]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+10", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+10", "r", 26]], "crop": [0, -36, 328, 106]},
+    {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+10", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+10", "r", 26], ["path", "M164 2Q196.0 -30 228 2", "r"], ["t", 196.0, -25, "+10", "r", 26], ["t", 228, 35, "40", "b", 54]], "crop": [0, -36, 328, 106]},
+    {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+10", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+10", "r", 26], ["path", "M164 2Q196.0 -30 228 2", "r"], ["t", 196.0, -25, "+10", "r", 26], ["path", "M228 2Q260.0 -30 292 2", "r"], ["t", 260.0, -25, "+10", "r", 26], ["t", 228, 35, "40", "b", 54], ["t", 292, 35, "50", "b", 54]], "crop": [0, -36, 328, 106]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We decide: is 1 quarter or 3 quarters shaded?",
+  "steps": [
+   "Count the equal parts: 4. Each part is 1 quarter.",
+   "Count the shaded parts: 1, 2, 3.",
+   "So 3 of 4 equal parts are shaded. It is 3 quarters."
+  ],
+  "why": "4 equal parts are quarters. We count the shaded quarters.",
+  "say": [
+   "4 equal parts.",
+   "3 parts are shaded.",
+   "3 quarters are shaded."
+  ],
+  "answer": "3 quarters are shaded.",
+  "pic": {
+   "fp": "1dn49qj",
+   "see": [
+    ["Look at the bar. Count the equal parts.", {"k": "own", "marks": [["t", 36.5, 49, "1", "n", 34], ["t", 101.5, 49, "2", "n", 34], ["t", 166.5, 49, "3", "n", 34], ["t", 231.5, 49, "4", "n", 34]]}],
+    ["Point to each shaded part. How many are shaded?", {"k": "own"}],
+    ["So circle the name of all the shaded parts.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["1 quarter", "3 quarters"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how much this coin is worth.",
+  "steps": [
+   "Look at the number on the coin.",
+   "The number tells the value in dirhams.",
+   "So the coin says 10. It is worth 10 dh."
+  ],
+  "why": "The number on a coin is its value.",
+  "say": [
+   "Read the number.",
+   "The coin is 10 dh."
+  ],
+  "answer": "The coin is worth 10 dh.",
+  "pic": {
+   "fp": "e3p0rm",
+   "see": [
+    ["Look at the coin. Point to the number.", {"k": "own", "marks": [["ring", 28, 35.5, 47, 28.5]]}],
+    ["The number tells how much the coin is worth. dh means dirhams.", {"k": "own", "marks": [["ring", 35, 64.5, 33, 20]]}],
+    ["So circle how much this coin is worth.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["1 dh", "10 dh"]}]]
+   ]
+  }
  }
 }

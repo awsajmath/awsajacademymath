@@ -1,0 +1,258 @@
+{
+ "id": "G3_Compare_and_order_angles",
+ "module": "g3_compare_and_order_angles",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Circle True or False. All obtuse angles are the same size.\", svg=arow([110, 150]), work=TF,\n             a=\"False. A and B are both obtuse, but B turns more.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 110, &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 150, &quot;hideDeg&quot;: true}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;job&quot;: &quot;onto&quot;, &quot;items&quot;: [{&quot;l&quot;: &quot;A&quot;, &quot;deg&quot;: 110}, {&quot;l&quot;: &quot;B&quot;, &quot;deg&quot;: 150}], &quot;words&quot;: &quot;Both are obtuse, but B opens wider. *False*.&quot;, &quot;lb&quot;: &quot;True or False?&quot;, &quot;v&quot;: &quot;False&quot;, &quot;why&quot;: &quot;Obtuse angles can be different sizes.&quot;}, {&quot;k&quot;: &quot;turns&quot;, &quot;job&quot;: &quot;angles&quot;, &quot;items&quot;: [{&quot;l&quot;: &quot;A&quot;, &quot;deg&quot;: 110, &quot;base&quot;: 0}, {&quot;l&quot;: &quot;B&quot;, &quot;deg&quot;: 150, &quot;base&quot;: 0}], &quot;want&quot;: &quot;label&quot;, &quot;words&quot;: &quot;Both are obtuse, but B turns more. *False*.&quot;, &quot;lb&quot;: &quot;True or False?&quot;, &quot;v&quot;: &quot;False&quot;, &quot;why&quot;: &quot;Any turn between a quarter turn and a half turn is obtuse.&quot;, &quot;echo&quot;: &quot;Obtuse angles can be &lt;b&gt;different sizes&lt;/b&gt;.&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check a statement.</p><h4>Teaching point</h4><p>A and B are both obtuse, but B turns more. Obtuse angles can be different sizes.</p><h4>How to do it</h4><ol><li>Look at A and B.</li><li>Both are obtuse.</li><li>B turns more: False.</li></ol><h4>ELL access</h4><p>Students say: “Obtuse angles can be / *different sizes*. | A and B are obtuse. / B turns [more]. / It is [False].”</p><h4>Tier 2-3 access</h4><p>Act it out: open 2 arms wide, then a bit more. Ask, both obtuse? Same size?</p><h4>Watch for</h4><p>Circling True. Response: “Are they the same turn?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 110, &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 150, &quot;hideDeg&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make A with the angle maker.</li><li>Make B with a second angle maker.</li><li>Compare how far each one opens.</li></ol><h5>Visual</h5><ol><li>Trace A.</li><li>Lay it on B, corners together.</li><li>Compare how far each one opens.</li></ol><h5>Teacher words</h5><p>“Obtuse angles can be different sizes.”</p><h5>More ideas</h5><p>Open 2 arms wide, then wider: both obtuse.</p></details>",
+   "steps": {
+    "goal": "We decide: are all obtuse angles the same size?",
+    "steps": [
+     "A opens more than a right angle and less than a straight line. A is obtuse.",
+     "B opens more than a right angle and less than a straight line. B is obtuse.",
+     "Lay A on B. B turns more than A.",
+     "So obtuse angles can be different sizes. Circle False."
+    ],
+    "why": "Obtuse means more than a right angle and less than a straight line. Many different turns fit.",
+    "say": [
+     "A and B are both obtuse.",
+     "B turns more than A.",
+     "They are not the same size."
+    ],
+    "answer": "False: A and B are both obtuse, but B turns more.",
+    "pic": {
+     "make": [
+      [
+       "Fold a square corner. Put it on A. A opens more. A is obtuse.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "ang",
+           110,
+           {
+            "r": 1,
+            "lab": "A",
+            "len": 100
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the square corner on B. B opens more. B is obtuse too.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "ang",
+           150,
+           {
+            "r": 1,
+            "lab": "B",
+            "len": 100
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Join 2 strips with a pin. Fit them to A, then to B. Must you open them more?",
+       {
+        "k": "angle",
+        "angles": [
+         {
+          "parts": [
+           [
+            110,
+            "",
+            "r"
+           ]
+          ],
+          "t": "A"
+         },
+         {
+          "parts": [
+           [
+            150,
+            "",
+            "b"
+           ]
+          ],
+          "t": "B"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Put the checker on A and B. Both open more than a right angle. Both are obtuse.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M109.2 73.6 L150.2 44.9 L121.5 4.0 L80.5 32.6 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M350.9 73.5 L399.2 60.6 L386.3 12.3 L338.0 25.2 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now compare the turns. Trace the 2 lines of A in red.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          109.2,
+          73.6,
+          180.7,
+          23.5,
+          "r"
+         ],
+         [
+          "line",
+          109.2,
+          73.6,
+          37.7,
+          23.5,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Lay the red tracing on B. Put the corners and one line together.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          350.9,
+          73.5,
+          435.2,
+          50.9,
+          "r"
+         ],
+         [
+          "line",
+          350.9,
+          73.5,
+          300.8,
+          2.0,
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         -20,
+         466,
+         166
+        ]
+       }
+      ],
+      [
+       "Look at the other red line. Does it fit on the line of B?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          350.9,
+          73.5,
+          435.2,
+          50.9,
+          "r"
+         ],
+         [
+          "line",
+          350.9,
+          73.5,
+          300.8,
+          2.0,
+          "r"
+         ],
+         [
+          "ring",
+          276.8,
+          -12.0,
+          48,
+          40
+         ]
+        ],
+        "crop": [
+         0,
+         -20,
+         466,
+         166
+        ]
+       }
+      ],
+      [
+       "So decide: are A and B the same size? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "line",
+           350.9,
+           73.5,
+           435.2,
+           50.9,
+           "r"
+          ],
+          [
+           "line",
+           350.9,
+           73.5,
+           300.8,
+           2.0,
+           "r"
+          ]
+         ],
+         "crop": [
+          0,
+          -20,
+          466,
+          166
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1rjp8l"
+    }
+   },
+   "g3": {
+    "say": "Look at A and B. Both are obtuse.",
+    "ask": "Do A and B turn the same amount?",
+    "right": "False. A and B are both obtuse, but B turns more.",
+    "mistake": "Circles True: thinks the same name means the same size."
+   },
+   "materials": "2 angle makers"
+  }
+ ]
+}

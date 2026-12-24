@@ -29,8 +29,8 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G4_Extend_growing_shape_patterns",
-     "title": "Extend growing shape patterns",
+     "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+     "title": "Follow a given rule to extend a number pattern",
      "week": "W00",
      "codes": [
       "4.OA.C.5"
@@ -38,8 +38,8 @@
      "tested": true
     },
     {
-     "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
-     "title": "Follow a given rule to extend a number pattern",
+     "id": "G4_Extend_growing_shape_patterns",
+     "title": "Extend growing shape patterns",
      "week": "W00",
      "codes": [
       "4.OA.C.5"
@@ -58,115 +58,109 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 17,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Extend_growing_shape_patterns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.operations-algebra.G4 Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Extend_growing_shape_patterns as the lesson has it"
+      "msg": "no number to change: You Do 5 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Extend_growing_shape_patterns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+      "msg": "no number to change: You Do 6 of G4_Extend_growing_shape_patterns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Divide_and_interpret_the_remainder as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Divide_and_interpret_the_remainder as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Extend_growing_shape_patterns as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Extend_growing_shape_patterns as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Extend_growing_shape_patterns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Extend_growing_shape_patterns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Divide_and_interpret_the_remainder as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G4_Extend_growing_shape_patterns as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G4_Extend_growing_shape_patterns as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Extend_growing_shape_patterns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Extend_growing_shape_patterns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Divide_and_interpret_the_remainder as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G4 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
      }
     ]
    },
@@ -186,37 +180,62 @@
        ],
        "review": false,
        "ccss_label": "4.OA.C.5",
-       "prompt": "Draw step 4. How many squares?",
-       "form_prompt": "Draw step 4. How many squares? Step 4 has ___ squares.",
+       "prompt": "Find the rule. Then extend the pattern.",
+       "form_prompt": "Find the rule. Then extend the pattern. The pattern is 3, 6, 9, 12. The rule is (a) ___ The next 2 numbers are (b) ___ and (c) ___ Type the rule like this: add 10 or subtract 10. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "11",
+       "answer": "add 3; 15; 18",
        "accept": [
-        "11"
+        "add 3; 15; 18",
+        "add 3, 15, 18",
+        "+ 3; 15; 18",
+        "+ 3, 15, 18",
+        "+3; 15; 18",
+        "+3, 15, 18",
+        "plus 3; 15; 18",
+        "plus 3, 15, 18",
+        "adding 3; 15; 18",
+        "adding 3, 15, 18",
+        "add 3 each time; 15; 18",
+        "add 3 each time, 15, 18",
+        "3 more; 15; 18",
+        "3 more, 15, 18",
+        "count by 3s; 15; 18",
+        "count by 3s, 15, 18",
+        "count in 3s; 15; 18",
+        "count in 3s, 15, 18",
+        "go up by 3; 15; 18",
+        "go up by 3, 15, 18",
+        "goes up by 3; 15; 18",
+        "goes up by 3, 15, 18",
+        "it goes up by 3; 15; 18",
+        "it goes up by 3, 15, 18",
+        "3; 15; 18",
+        "3, 15, 18"
        ],
-       "paper_answer": "11",
-       "answer_full": "11 (2, 5, 8, 11: adds 3)",
+       "paper_answer": "Rule: add 3",
+       "answer_full": "Rule: add 3. 15, 18",
        "points": 1,
-       "help": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the rule. Then extend the pattern.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the rule. Then extend the pattern.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Step 4 has ___ squares.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-1.png",
        "source_lesson": {
-        "id": "G4_Extend_growing_shape_patterns",
-        "title": "Extend growing shape patterns",
-        "url": "/lessons/g4-extend-growing-shape-patterns/",
+        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+        "title": "Follow a given rule to extend a number pattern",
+        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "SR"
+        "problem": "You Do 5",
+        "helper": "T"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g4-extend-growing-shape-patterns"
+       "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
       },
       {
        "id": "RUNG_operations-algebra_G4-rung-pre-2",
@@ -226,41 +245,273 @@
        ],
        "review": false,
        "ccss_label": "4.OA.C.5",
-       "prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
-       "form_prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5? Step 5 has ___ squares.",
+       "prompt": "Find the rule. Write the next number.",
+       "form_prompt": "Find the rule. Write the next number. 30, 26, 22, 18, (a) ___ The rule is (b) ___ Type the rule like this: add 10 or subtract 10. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "11",
+       "answer": "14; subtract 4",
        "accept": [
-        "11"
+        "14; subtract 4",
+        "14, subtract 4",
+        "14; subtract 4 each time",
+        "14, subtract 4 each time",
+        "14; subtracting 4",
+        "14, subtracting 4",
+        "14; − 4",
+        "14, − 4",
+        "14; −4",
+        "14, −4",
+        "14; -4",
+        "14, -4",
+        "14; - 4",
+        "14, - 4",
+        "14; take away 4",
+        "14, take away 4",
+        "14; minus 4",
+        "14, minus 4",
+        "14; 4 less",
+        "14, 4 less",
+        "14; count back 4",
+        "14, count back 4",
+        "14; count back in 4s",
+        "14, count back in 4s",
+        "14; count back by 4s",
+        "14, count back by 4s",
+        "14; go down by 4",
+        "14, go down by 4",
+        "14; goes down by 4",
+        "14, goes down by 4",
+        "14; it goes down by 4",
+        "14, it goes down by 4"
        ],
-       "paper_answer": "11",
-       "answer_full": "11 (3, 5, 7, 9, 11)",
+       "paper_answer": "Subtract 4",
+       "answer_full": "Subtract 4. 14",
        "points": 1,
-       "help": "Say: \"Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?\" Point to the picture. Read the answer line: \"Step 5 has blank squares.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?\" Point to the picture. Read the answer line: \"Step 5 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Step 5 has ___ squares.",
+       "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+        "title": "Follow a given rule to extend a number pattern",
+        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "T"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "38": "18",
+        "42": "22",
+        "34": "14",
+        "46": "26",
+        "50": "30"
+       },
+       "skill": 1,
+       "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9, 12, 15",
+       "answer_full": "9, 12, 15 (adds 3)",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-3.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
         "url": "/lessons/g4-extend-growing-shape-patterns/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "step_table"
+        "problem": "You Do 4",
+        "helper": "P"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "g4-extend-growing-shape-patterns"
       },
       {
-       "id": "RUNG_operations-algebra_G4-rung-pre-3",
-       "n": 3,
+       "id": "RUNG_operations-algebra_G4-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "How many squares in step 4?",
+       "form_prompt": "How many squares in step 4?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "13",
+       "accept": [
+        "13"
+       ],
+       "paper_answer": "13",
+       "answer_full": "13 (adds 3)",
+       "points": 1,
+       "help": "Say: \"How many squares in step 4?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many squares in step 4?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Extend_growing_shape_patterns",
+        "title": "Extend growing shape patterns",
+        "url": "/lessons/g4-extend-growing-shape-patterns/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "P"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-extend-growing-shape-patterns"
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?",
+       "form_prompt": "There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates? 4 × 12 = n, n = (a) ___. n ÷ 5 = (b) ___. Answer: (c) ___ full plates. Type r for the remainder. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "48; 9 r 3; 9",
+       "accept": [
+        "48; 9 r 3; 9",
+        "48, 9 r 3, 9",
+        "48; 9 r3; 9",
+        "48, 9 r3, 9",
+        "48; 9r3; 9",
+        "48, 9r3, 9",
+        "48; 9 R 3; 9",
+        "48, 9 R 3, 9",
+        "48; 9 R3; 9",
+        "48, 9 R3, 9",
+        "48; 9R3; 9",
+        "48, 9R3, 9",
+        "48; 9 remainder 3; 9",
+        "48, 9 remainder 3, 9"
+       ],
+       "paper_answer": "48 ÷ 5 = 9 r 3",
+       "answer_full": "48 ÷ 5 = 9 r 3. Drop it: 9 full plates.",
+       "points": 1,
+       "help": "Say: \"There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?\" Read the answer line: \"4 × 12 = n, n = blank n ÷ 5 = blank Answer: blank full plates\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?\" Read the answer line: \"4 × 12 = n, n = blank n ÷ 5 = blank Answer: blank full plates\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 × 12 = n, n = ___ n ÷ 5 = ___ Answer: ___ full plates",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Divide_and_interpret_the_remainder",
+        "title": "Multi-step word problems: divide and interpret the remainder",
+        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "There are 7 cakes. A box holds 2. How many full boxes?",
+       "form_prompt": "There are 7 cakes. A box holds 2. How many full boxes? 7 ÷ 2 = (a) ___ Answer: (b) ___ full boxes Type r for the remainder. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 r 1; 3",
+       "accept": [
+        "3 r 1; 3",
+        "3 r 1, 3",
+        "3 r1; 3",
+        "3 r1, 3",
+        "3r1; 3",
+        "3r1, 3",
+        "3 R 1; 3",
+        "3 R 1, 3",
+        "3 R1; 3",
+        "3 R1, 3",
+        "3R1; 3",
+        "3R1, 3",
+        "3 remainder 1; 3",
+        "3 remainder 1, 3"
+       ],
+       "paper_answer": "7 ÷ 2 = 3 r 1. Drop it: 3 full boxes.",
+       "answer_full": "7 ÷ 2 = 3 r 1. Drop it: 3 full boxes.",
+       "points": 1,
+       "help": "Say: \"There are 7 cakes. A box holds 2. How many full boxes?\" Point to the picture. Read the answer line: \"7 ÷ 2 = blank Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 7 cakes. A box holds 2. How many full boxes?\" Point to the picture. Read the answer line: \"7 ÷ 2 = blank Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 ÷ 2 = ___ Answer: ___ full boxes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Divide_and_interpret_the_remainder",
+        "title": "Multi-step word problems: divide and interpret the remainder",
+        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_svg"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-operations-algebra-g4/rung-post.pdf",
+     "key": "rung-operations-algebra-g4/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G4-rung-post-1",
+       "n": 1,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -285,7 +536,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -296,12 +547,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
       },
       {
-       "id": "RUNG_operations-algebra_G4-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_operations-algebra_G4-rung-post-2",
+       "n": 2,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -326,7 +577,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -337,11 +588,91 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
       },
       {
-       "id": "RUNG_operations-algebra_G4-rung-pre-5",
+       "id": "RUNG_operations-algebra_G4-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Draw step 4. How many squares?",
+       "form_prompt": "Draw step 4. How many squares? Step 4 has ___ squares.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 (2, 5, 8, 11: adds 3)",
+       "points": 1,
+       "help": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Step 4 has ___ squares.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-3.png",
+       "source_lesson": {
+        "id": "G4_Extend_growing_shape_patterns",
+        "title": "Extend growing shape patterns",
+        "url": "/lessons/g4-extend-growing-shape-patterns/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "SR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-extend-growing-shape-patterns"
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
+       "form_prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5? Step 5 has ___ squares.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 (3, 5, 7, 9, 11)",
+       "points": 1,
+       "help": "Say: \"Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?\" Point to the picture. Read the answer line: \"Step 5 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?\" Point to the picture. Read the answer line: \"Step 5 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Step 5 has ___ squares.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-4.png",
+       "source_lesson": {
+        "id": "G4_Extend_growing_shape_patterns",
+        "title": "Extend growing shape patterns",
+        "url": "/lessons/g4-extend-growing-shape-patterns/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "step_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-extend-growing-shape-patterns"
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-post-5",
        "n": 5,
        "ccss": [
         "4.OA.A.3"
@@ -349,13 +680,26 @@
        "review": false,
        "ccss_label": "4.OA.A.3",
        "prompt": "22 eggs. A box holds 6. How many full boxes?",
-       "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them.",
+       "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___. Answer: (b) ___ full boxes. Type r for the remainder. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22 ÷ 6 = 3 r 4",
+       "answer": "3 r 4; 3",
        "accept": [
-        "22 ÷ 6 = 3 r 4"
+        "3 r 4; 3",
+        "3 r 4, 3",
+        "3 r4; 3",
+        "3 r4, 3",
+        "3r4; 3",
+        "3r4, 3",
+        "3 R 4; 3",
+        "3 R 4, 3",
+        "3 R4; 3",
+        "3 R4, 3",
+        "3R4; 3",
+        "3R4, 3",
+        "3 remainder 4; 3",
+        "3 remainder 4, 3"
        ],
        "paper_answer": "22 ÷ 6 = 3 r 4",
        "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
@@ -364,9 +708,9 @@
        "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-5.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -381,7 +725,7 @@
        "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
       },
       {
-       "id": "RUNG_operations-algebra_G4-rung-pre-6",
+       "id": "RUNG_operations-algebra_G4-rung-post-6",
        "n": 6,
        "ccss": [
         "4.OA.A.3"
@@ -389,13 +733,26 @@
        "review": false,
        "ccss_label": "4.OA.A.3",
        "prompt": "17 children. A tent sleeps 3. How many tents are needed?",
-       "form_prompt": "17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ tents Type the answers in order, with a ; between them.",
+       "form_prompt": "17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___. Answer: (b) ___ tents. Type r for the remainder. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "17 ÷ 3 = 5 r 2",
+       "answer": "5 r 2; 6",
        "accept": [
-        "17 ÷ 3 = 5 r 2"
+        "5 r 2; 6",
+        "5 r 2, 6",
+        "5 r2; 6",
+        "5 r2, 6",
+        "5r2; 6",
+        "5r2, 6",
+        "5 R 2; 6",
+        "5 R 2, 6",
+        "5 R2; 6",
+        "5 R2, 6",
+        "5R2; 6",
+        "5R2, 6",
+        "5 remainder 2; 6",
+        "5 remainder 2, 6"
        ],
        "paper_answer": "17 ÷ 3 = 5 r 2",
        "answer_full": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",
@@ -404,9 +761,9 @@
        "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-pre-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -422,96 +779,16 @@
       }
      ]
     },
-    "post": {
-     "name": "After · Form A",
-     "paper": "rung-operations-algebra-g4/rung-post.pdf",
-     "key": "rung-operations-algebra-g4/rung-post-key.pdf",
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-operations-algebra-g4/rung-postb.pdf",
+     "key": "rung-operations-algebra-g4/rung-postb-key.pdf",
      "pages": 2,
      "minutes": 6,
      "items": [
       {
-       "id": "RUNG_operations-algebra_G4-rung-post-1",
+       "id": "RUNG_operations-algebra_G4-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "4.OA.C.5"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.C.5",
-       "prompt": "Draw step 4. How many squares?",
-       "form_prompt": "Draw step 4. How many squares? Step 4 has ___ squares.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7 (adds 2)",
-       "points": 1,
-       "help": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Step 4 has ___ squares.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-1.png",
-       "source_lesson": {
-        "id": "G4_Extend_growing_shape_patterns",
-        "title": "Extend growing shape patterns",
-        "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "SR"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g4-extend-growing-shape-patterns"
-      },
-      {
-       "id": "RUNG_operations-algebra_G4-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "4.OA.C.5"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.C.5",
-       "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Step 4: 16",
-       "answer_full": "Step 4: 16",
-       "points": 1,
-       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-2.png",
-       "source_lesson": {
-        "id": "G4_Extend_growing_shape_patterns",
-        "title": "Extend growing shape patterns",
-        "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "P"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g4-extend-growing-shape-patterns"
-      },
-      {
-       "id": "RUNG_operations-algebra_G4-rung-post-3",
-       "n": 3,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -535,7 +812,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-postb-1.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -546,12 +823,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
       },
       {
-       "id": "RUNG_operations-algebra_G4-rung-post-4",
-       "n": 4,
+       "id": "RUNG_operations-algebra_G4-rung-postb-2",
+       "n": 2,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -576,7 +853,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-postb-2.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -587,101 +864,52 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
       },
       {
-       "id": "RUNG_operations-algebra_G4-rung-post-5",
-       "n": 5,
+       "id": "RUNG_operations-algebra_G4-rung-postb-3",
+       "n": 3,
        "ccss": [
-        "4.OA.A.3"
+        "4.OA.C.5"
        ],
        "review": false,
-       "ccss_label": "4.OA.A.3",
-       "prompt": "4 children share 25 pencils. How many are left over?",
-       "form_prompt": "4 children share 25 pencils. How many are left over? 25 ÷ 4 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ left over Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Draw step 4. How many squares?",
+       "form_prompt": "Draw step 4. How many squares? Step 4 has ___ squares.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "25 ÷ 4 = 6 r 1",
+       "answer": "7",
        "accept": [
-        "25 ÷ 4 = 6 r 1"
+        "7"
        ],
-       "paper_answer": "25 ÷ 4 = 6 r 1",
-       "answer_full": "25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil.",
+       "paper_answer": "7",
+       "answer_full": "7 (adds 2)",
        "points": 1,
-       "help": "Say: \"4 children share 25 pencils. How many are left over?\" Point to the picture. Read the answer line: \"25 ÷ 4 = blank Round up Drop it The answer Share it Answer: blank left over\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"4 children share 25 pencils. How many are left over?\" Point to the picture. Read the answer line: \"25 ÷ 4 = blank Round up Drop it The answer Share it Answer: blank left over\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "25 ÷ 4 = ___ Round up Drop it The answer Share it Answer: ___ left over",
-       "scoring": "teacher",
+       "answer_line": "Step 4 has ___ squares.",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-5.png",
+       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-postb-3.png",
        "source_lesson": {
-        "id": "G4_Divide_and_interpret_the_remainder",
-        "title": "Multi-step word problems: divide and interpret the remainder",
-        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "id": "G4_Extend_growing_shape_patterns",
+        "title": "Extend growing shape patterns",
+        "url": "/lessons/g4-extend-growing-shape-patterns/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "groups"
+        "problem": "You Do 1",
+        "helper": "SR"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
-       "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+       "skill": 2,
+       "step": "g4-extend-growing-shape-patterns"
       },
       {
-       "id": "RUNG_operations-algebra_G4-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "4.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.A.3",
-       "prompt": "51 people come to a party. A table seats 6. How many tables are needed?",
-       "form_prompt": "51 people come to a party. A table seats 6. How many tables are needed? 51 ÷ 6 = (a) ___ Answer: (b) ___ tables Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "51 ÷ 6 = 8 r 3",
-       "accept": [
-        "51 ÷ 6 = 8 r 3"
-       ],
-       "paper_answer": "51 ÷ 6 = 8 r 3",
-       "answer_full": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
-       "points": 1,
-       "help": "Say: \"51 people come to a party. A table seats 6. How many tables are needed?\" Read the answer line: \"51 ÷ 6 = blank Answer: blank tables\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"51 people come to a party. A table seats 6. How many tables are needed?\" Read the answer line: \"51 ÷ 6 = blank Answer: blank tables\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "51 ÷ 6 = ___ Answer: ___ tables",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-post-6.png",
-       "source_lesson": {
-        "id": "G4_Divide_and_interpret_the_remainder",
-        "title": "Multi-step word problems: divide and interpret the remainder",
-        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-operations-algebra-g4/rung-postb.pdf",
-     "key": "rung-operations-algebra-g4/rung-postb-key.pdf",
-     "pages": 2,
-     "minutes": 6,
-     "items": [
-      {
-       "id": "RUNG_operations-algebra_G4-rung-postb-1",
-       "n": 1,
+       "id": "RUNG_operations-algebra_G4-rung-postb-4",
+       "n": 4,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -696,8 +924,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "9, 12, 15",
-       "answer_full": "9, 12, 15 (adds 3)",
+       "paper_answer": "Step 4: 16",
+       "answer_full": "Step 4: 16",
        "points": 1,
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -705,141 +933,19 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G4_Extend_growing_shape_patterns",
-        "title": "Extend growing shape patterns",
-        "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "P"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g4-extend-growing-shape-patterns"
-      },
-      {
-       "id": "RUNG_operations-algebra_G4-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "4.OA.C.5"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.C.5",
-       "prompt": "How many squares in step 4?",
-       "form_prompt": "How many squares in step 4?",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "13",
-       "accept": [
-        "13"
-       ],
-       "paper_answer": "13",
-       "answer_full": "13 (adds 3)",
-       "points": 1,
-       "help": "Say: \"How many squares in step 4?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many squares in step 4?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-postb-2.png",
-       "source_lesson": {
-        "id": "G4_Extend_growing_shape_patterns",
-        "title": "Extend growing shape patterns",
-        "url": "/lessons/g4-extend-growing-shape-patterns/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "P"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g4-extend-growing-shape-patterns"
-      },
-      {
-       "id": "RUNG_operations-algebra_G4-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "4.OA.C.5"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.C.5",
-       "prompt": "Find the rule. Then extend the pattern.",
-       "form_prompt": "Find the rule. Then extend the pattern.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Rule: add 3",
-       "accept": [
-        "Rule: add 3",
-        "rule: add 3"
-       ],
-       "paper_answer": "Rule: add 3",
-       "answer_full": "Rule: add 3. 15, 18",
-       "points": 1,
-       "help": "Say: \"Find the rule. Then extend the pattern.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the rule. Then extend the pattern.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-postb-3.png",
-       "source_lesson": {
-        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
-        "title": "Follow a given rule to extend a number pattern",
-        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "T"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
-      },
-      {
-       "id": "RUNG_operations-algebra_G4-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "4.OA.C.5"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.C.5",
-       "prompt": "Start at 9. Add 6 each time.",
-       "form_prompt": "Start at 9. Add 6 each time. Type the 4 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "15; 21; 27; 33",
-       "accept": [
-        "15; 21; 27; 33",
-        "15, 21, 27, 33"
-       ],
-       "paper_answer": "15, 21, 27, 33",
-       "answer_full": "15, 21, 27, 33",
-       "points": 1,
-       "help": "Say: \"Start at 9. Add 6 each time.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Start at 9. Add 6 each time.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-postb-4.png",
        "source_lesson": {
-        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
-        "title": "Follow a given rule to extend a number pattern",
-        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+        "id": "G4_Extend_growing_shape_patterns",
+        "title": "Extend growing shape patterns",
+        "url": "/lessons/g4-extend-growing-shape-patterns/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "T"
+        "problem": "You Do 3",
+        "helper": "P"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g4-follow-a-given-rule-to-extend-a-number-pattern"
+       "step": "g4-extend-growing-shape-patterns"
       },
       {
        "id": "RUNG_operations-algebra_G4-rung-postb-5",
@@ -849,32 +955,45 @@
        ],
        "review": false,
        "ccss_label": "4.OA.A.3",
-       "prompt": "There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?",
-       "form_prompt": "There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates? 4 × 12 = n, n = (a) ___ n ÷ 5 = (b) ___ Answer: (c) ___ full plates Type the answers in order, with a ; between them.",
+       "prompt": "4 children share 25 pencils. How many are left over?",
+       "form_prompt": "4 children share 25 pencils. How many are left over? 25 ÷ 4 = (a) ___. Answer: (b) ___ left over. Type r for the remainder. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "48 ÷ 5 = 9 r 3",
+       "answer": "6 r 1; 1",
        "accept": [
-        "48 ÷ 5 = 9 r 3"
+        "6 r 1; 1",
+        "6 r 1, 1",
+        "6 r1; 1",
+        "6 r1, 1",
+        "6r1; 1",
+        "6r1, 1",
+        "6 R 1; 1",
+        "6 R 1, 1",
+        "6 R1; 1",
+        "6 R1, 1",
+        "6R1; 1",
+        "6R1, 1",
+        "6 remainder 1; 1",
+        "6 remainder 1, 1"
        ],
-       "paper_answer": "48 ÷ 5 = 9 r 3",
-       "answer_full": "48 ÷ 5 = 9 r 3. Drop it: 9 full plates.",
+       "paper_answer": "25 ÷ 4 = 6 r 1",
+       "answer_full": "25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil.",
        "points": 1,
-       "help": "Say: \"There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?\" Read the answer line: \"4 × 12 = n, n = blank n ÷ 5 = blank Answer: blank full plates\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?\" Read the answer line: \"4 × 12 = n, n = blank n ÷ 5 = blank Answer: blank full plates\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"4 children share 25 pencils. How many are left over?\" Point to the picture. Read the answer line: \"25 ÷ 4 = blank Round up Drop it The answer Share it Answer: blank left over\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"4 children share 25 pencils. How many are left over?\" Point to the picture. Read the answer line: \"25 ÷ 4 = blank Round up Drop it The answer Share it Answer: blank left over\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 × 12 = n, n = ___ n ÷ 5 = ___ Answer: ___ full plates",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": "25 ÷ 4 = ___ Round up Drop it The answer Share it Answer: ___ left over",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-postb-5.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "groups"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -889,32 +1008,45 @@
        ],
        "review": false,
        "ccss_label": "4.OA.A.3",
-       "prompt": "2 children share 7 cakes. How much cake each?",
-       "form_prompt": "2 children share 7 cakes. How much cake each? 7 ÷ 2 = (a) ___ Round up Drop it The answer Share it Each gets (b) ___ cakes Type the answers in order, with a ; between them.",
+       "prompt": "51 people come to a party. A table seats 6. How many tables are needed?",
+       "form_prompt": "51 people come to a party. A table seats 6. How many tables are needed? 51 ÷ 6 = (a) ___. Answer: (b) ___ tables. Type r for the remainder. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7 ÷ 2 = 3 r 1",
+       "answer": "8 r 3; 9",
        "accept": [
-        "7 ÷ 2 = 3 r 1"
+        "8 r 3; 9",
+        "8 r 3, 9",
+        "8 r3; 9",
+        "8 r3, 9",
+        "8r3; 9",
+        "8r3, 9",
+        "8 R 3; 9",
+        "8 R 3, 9",
+        "8 R3; 9",
+        "8 R3, 9",
+        "8R3; 9",
+        "8R3, 9",
+        "8 remainder 3; 9",
+        "8 remainder 3, 9"
        ],
-       "paper_answer": "7 ÷ 2 = 3 r 1",
-       "answer_full": "7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each.",
+       "paper_answer": "51 ÷ 6 = 8 r 3",
+       "answer_full": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
        "points": 1,
-       "help": "Say: \"2 children share 7 cakes. How much cake each?\" Point to the picture. Read the answer line: \"7 ÷ 2 = blank Round up Drop it The answer Share it Each gets blank cakes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"2 children share 7 cakes. How much cake each?\" Point to the picture. Read the answer line: \"7 ÷ 2 = blank Round up Drop it The answer Share it Each gets blank cakes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"51 people come to a party. A table seats 6. How many tables are needed?\" Read the answer line: \"51 ÷ 6 = blank Answer: blank tables\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"51 people come to a party. A table seats 6. How many tables are needed?\" Read the answer line: \"51 ÷ 6 = blank Answer: blank tables\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "7 ÷ 2 = ___ Round up Drop it The answer Share it Each gets ___ cakes",
-       "scoring": "teacher",
-       "picture": true,
+       "answer_line": "51 ÷ 6 = ___ Answer: ___ tables",
+       "scoring": "auto",
+       "picture": false,
        "image": "/lessons/tests/rung-operations-algebra-g4/img/RUNG_operations-algebra_G4-rung-postb-6.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "_svg"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -937,22 +1069,22 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g4-extend-growing-shape-patterns",
-   "title": "Extend growing shape patterns",
-   "ccss": "4.OA.C.5",
-   "role": "key skill",
-   "lessons": [
-    "G4_Extend_growing_shape_patterns"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
    "title": "Follow a given rule to extend a number pattern",
    "ccss": "4.OA.C.5",
    "role": "key skill",
    "lessons": [
     "G4_Follow_a_given_rule_to_extend_a_number_pattern"
+   ]
+  },
+  {
+   "skill": 2,
+   "step": "g4-extend-growing-shape-patterns",
+   "title": "Extend growing shape patterns",
+   "ccss": "4.OA.C.5",
+   "role": "key skill",
+   "lessons": [
+    "G4_Extend_growing_shape_patterns"
    ]
   },
   {

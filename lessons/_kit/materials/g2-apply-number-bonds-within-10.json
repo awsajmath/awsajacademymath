@@ -24,26 +24,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 9 hundreds counters. Leave 6. How many did you take? 300.",
+   "example": "Do the same with 8 hundred counters.",
    "sources": [
     "I Do (slide 9)",
+    "We Do (slide 10)",
     "We Do (slide 12)",
+    "Exit 1",
+    "You Do (slide 20)",
+    "You Do (slide 21)",
     "You Do (slide 23)",
     "You Do (slide 24)",
-    "Support line (Student sheet note)"
+    "... 1 more"
    ]
   },
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange every counter for a 100 counter. Same picture.",
+   "example": "Make 3 cups with 5 counters in each.",
    "sources": [
     "Warm-up 1",
     "Check 5",
@@ -53,7 +57,7 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 13)",
-    "... 12 more"
+    "... 13 more"
    ]
   },
   {

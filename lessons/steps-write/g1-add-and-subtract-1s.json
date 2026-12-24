@@ -112,9 +112,9 @@
   "goal": "We find: where we end if we start at 19 and count back 13.",
   "steps": [
    "Start at 19.",
-   "Jump back 1 each time, 13 times.",
-   "Count the jumps as you go: 18, 17, 16 ... 6.",
-   "So I end at 6. 19 − 13 = 6."
+   "Jump back 9. You are at 10.",
+   "9 and 4 is 13. Jump back 4 more.",
+   "So count back from 10: 9, 8, 7, 6. I end at 6."
   ],
   "why": "13 jumps back from 19 land on 6. Check: 6 + 13 = 19.",
   "say": [
@@ -122,24 +122,52 @@
    "Count back 13.",
    "I end at 6."
   ],
-  "answer": "I end at 6."
+  "answer": "I end at 6.",
+  "pic": {
+   "fp": "12vyrxf",
+   "make": [
+    ["Make this line on the floor. Stand on 19.", {"k": "own", "marks": [["ring", 600, 42, 31, 72]]}],
+    ["Jump back 1. This is jump 1.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[19, 18, "1"]]}],
+    ["Keep jumping back. Count each jump. Stop at jump 13.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "ask": [6], "jumps": [[19, 18, "1"], [18, 17, "2"], [17, 16, "3"], [16, 15, "4"], [15, 14, "5"], [14, 13, "6"], [13, 12, "7"], [12, 11, "8"], [11, 10, "9"], [10, 9, "10"], [9, 8, "11"], [8, 7, "12"], [7, 6, "13"]], "hide": [5, 7]}]
+   ],
+   "see": [
+    ["Find 19 on the number line.", {"k": "own", "marks": [["ring", 599.9, 42, 31, 72]]}],
+    ["Count back 9 jumps from 19. Now you are at 10.", {"k": "own", "marks": [["dot", 615.4, 64, "r"], ["path", "M615.4 44Q600.1 4 584.8 44", "r"], ["path", "M592.8 38L584.8 44L583.8 34", "r"], ["t", 600.1, 13.549999999999999, "1", "r", 19], ["path", "M584.8 44Q569.5 4 554.2 44", "r"], ["path", "M562.2 38L554.2 44L553.2 34", "r"], ["t", 569.5, 13.549999999999999, "2", "r", 19], ["path", "M554.2 44Q538.9 4 523.6 44", "r"], ["path", "M531.6 38L523.6 44L522.6 34", "r"], ["t", 538.9000000000001, 13.549999999999999, "3", "r", 19], ["path", "M523.6 44Q508.3 4 493 44", "r"], ["path", "M501 38L493 44L492 34", "r"], ["t", 508.3, 13.549999999999999, "4", "r", 19], ["path", "M493 44Q477.7 4 462.4 44", "r"], ["path", "M470.4 38L462.4 44L461.4 34", "r"], ["t", 477.70000000000005, 13.549999999999999, "5", "r", 19], ["path", "M462.4 44Q447.1 4 431.8 44", "r"], ["path", "M439.8 38L431.8 44L430.8 34", "r"], ["t", 447.1, 13.549999999999999, "6", "r", 19], ["path", "M431.8 44Q416.5 4 401.2 44", "r"], ["path", "M409.2 38L401.2 44L400.2 34", "r"], ["t", 416.5, 13.549999999999999, "7", "r", 19], ["path", "M401.2 44Q385.9 4 370.6 44", "r"], ["path", "M378.6 38L370.6 44L369.6 34", "r"], ["t", 385.90000000000003, 13.549999999999999, "8", "r", 19], ["path", "M370.6 44Q355.3 4 340 44", "r"], ["path", "M348 38L340 44L339 34", "r"], ["t", 355.3, 13.549999999999999, "9", "r", 19]], "crop": [0, -14, 680, 133]}],
+    ["9 and 4 is 13. Count back 4 more jumps.", {"k": "own", "marks": [["fill", 203.60000000000002, 90, 28, 28, "w"], ["t", 217.60000000000002, 132, "?", "g", 26], ["dot", 615.4, 64, "r"], ["path", "M615.4 44Q600.1 4 584.8 44", "r"], ["path", "M592.8 38L584.8 44L583.8 34", "r"], ["t", 600.1, 13.549999999999999, "1", "r", 19], ["path", "M584.8 44Q569.5 4 554.2 44", "r"], ["path", "M562.2 38L554.2 44L553.2 34", "r"], ["t", 569.5, 13.549999999999999, "2", "r", 19], ["path", "M554.2 44Q538.9 4 523.6 44", "r"], ["path", "M531.6 38L523.6 44L522.6 34", "r"], ["t", 538.9000000000001, 13.549999999999999, "3", "r", 19], ["path", "M523.6 44Q508.3 4 493 44", "r"], ["path", "M501 38L493 44L492 34", "r"], ["t", 508.3, 13.549999999999999, "4", "r", 19], ["path", "M493 44Q477.7 4 462.4 44", "r"], ["path", "M470.4 38L462.4 44L461.4 34", "r"], ["t", 477.70000000000005, 13.549999999999999, "5", "r", 19], ["path", "M462.4 44Q447.1 4 431.8 44", "r"], ["path", "M439.8 38L431.8 44L430.8 34", "r"], ["t", 447.1, 13.549999999999999, "6", "r", 19], ["path", "M431.8 44Q416.5 4 401.2 44", "r"], ["path", "M409.2 38L401.2 44L400.2 34", "r"], ["t", 416.5, 13.549999999999999, "7", "r", 19], ["path", "M401.2 44Q385.9 4 370.6 44", "r"], ["path", "M378.6 38L370.6 44L369.6 34", "r"], ["t", 385.90000000000003, 13.549999999999999, "8", "r", 19], ["path", "M370.6 44Q355.3 4 340 44", "r"], ["path", "M348 38L340 44L339 34", "r"], ["t", 355.3, 13.549999999999999, "9", "r", 19], ["path", "M340 44Q324.7 4 309.4 44", "r"], ["path", "M317.4 38L309.4 44L308.4 34", "r"], ["t", 324.70000000000005, 13.549999999999999, "10", "r", 19], ["path", "M309.4 44Q294.1 4 278.8 44", "r"], ["path", "M286.8 38L278.8 44L277.8 34", "r"], ["t", 294.1, 13.549999999999999, "11", "r", 19], ["path", "M278.8 44Q263.5 4 248.2 44", "r"], ["path", "M256.2 38L248.2 44L247.2 34", "r"], ["t", 263.5, 13.549999999999999, "12", "r", 19], ["path", "M248.2 44Q232.9 4 217.6 44", "r"], ["path", "M225.6 38L217.6 44L216.6 34", "r"], ["t", 232.90000000000003, 13.549999999999999, "13", "r", 19]], "crop": [0, -14, 680, 166]}],
+    ["So write the number where you end.", "="]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: 43 + 5 in columns.",
   "steps": [
    "Ones under ones, tens under tens.",
-   "Add the ones: 3 + 5 = 8.",
-   "Write the tens: 4.",
-   "So 43 + 5 = 48."
+   "Add the ones first: 3 + 5 = 8.",
+   "No tens are added. The tens stay 4.",
+   "So write 4 tens and 8 ones. 43 + 5 = 48."
   ],
-  "why": "5 is ones, so only the ones change: 3 + 5 = 8.",
+  "why": "5 is ones, so only the ones change.",
   "say": [
    "Add the ones first.",
    "3 + 5 = 8.",
    "43 + 5 = 48."
   ],
   "answer": "43 + 5 = 48.",
-  "note": "Card text shows only 'Add in columns'; the sum 43 + 5 comes from the guide."
+  "pic": {
+   "fp": "1dnqigp",
+   "make": [
+    ["Put 4 tens and 3 ones on the mat. This is 43.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 3}]}],
+    ["Add 5 ones to the ones side.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 8}], "add": {"O": 5}}],
+    ["Count the ones. Then count the tens.", "="]
+   ],
+   "see": [
+    ["Read the column: 43 + 5. The 5 is under the ones.", {"k": "own", "marks": [["ring", 116, 40, 62, 122]]}],
+    ["Draw 4 sticks and 3 ones. Add 5 ones in blue.", [{"k": "own", "marks": [["ring", 116, 40, 62, 122]], "h": 170}, {"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "43 + 5", "a": [0, 0, 5]}]]}]],
+    ["Look at the tens: 4. No tens are added.", {"k": "own", "marks": [["ring", 50, 40, 62, 122]]}],
+    ["So write the ones and the tens under the line.", {"k": "own", "marks": [["ring", 119, 170, 56, 54], ["ring", 53, 170, 56, 54]]}]
+   ]
+  },
+  "box": ["4", "8"]
  },
  "wedo-3": {
   "goal": "We decide: is 23 + 1 = 33 true?",
@@ -177,17 +205,31 @@
   "steps": [
    "Ones under ones, tens under tens.",
    "Subtract the ones first: 9 − 4 = 5.",
-   "Write the tens: 6.",
-   "So 69 − 4 = 65."
+   "No tens are taken away. The tens stay 6.",
+   "So write 6 tens and 5 ones. 69 − 4 = 65."
   ],
-  "why": "4 is ones, so only the ones change: 9 − 4 = 5.",
+  "why": "4 is ones, so only the ones change.",
   "say": [
    "Subtract the ones first.",
    "9 − 4 = 5.",
    "69 − 4 = 65."
   ],
   "answer": "69 − 4 = 65.",
-  "note": "Card text shows only 'Subtract in columns'; the sum 69 − 4 comes from the guide."
+  "pic": {
+   "fp": "1gtrvdl",
+   "make": [
+    ["Put 6 tens and 9 ones on the mat. This is 69.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 9}]}],
+    ["Take 4 ones away from the ones side.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 9}], "gone": {"O": 4}}],
+    ["Count the ones that are left. Then count the tens.", "="]
+   ],
+   "see": [
+    ["Read the column: 69 − 4. The 4 is under the ones.", {"k": "own", "marks": [["ring", 116, 40, 62, 122]]}],
+    ["Draw 6 sticks and 9 ones. Cross out 4 ones.", [{"k": "own", "marks": [["ring", 116, 40, 62, 122]], "h": 170}, {"k": "gk", "p": [["b10", 0, 6, 9, {"lab": "69 − 4", "x": [0, 0, 4]}]]}]],
+    ["Look at the tens: 6. No tens are taken away.", {"k": "own", "marks": [["ring", 50, 40, 62, 122]]}],
+    ["So write the ones and the tens under the line.", {"k": "own", "marks": [["ring", 119, 170, 56, 54], ["ring", 53, 170, 56, 54]]}]
+   ]
+  },
+  "box": ["6", "5"]
  },
  "youdo-6": {
   "goal": "We decide: True or False for 3 number sentences.",
@@ -220,7 +262,8 @@
    "78 − 6 = 72."
   ],
   "answer": "34 + 5 = 39 and 78 − 6 = 72.",
-  "note": "Exit answer key is empty; 39 and 72 are worked out."
+  "note": "Exit answer key is empty; 39 and 72 are worked out.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 4, {"a": [0, 0, 5]}], ["eq", "4 + 5 = {b:9} ones", 34]]}, {"k": "gk", "p": [["b10", 0, 7, 8, {"x": [0, 0, 6]}], ["eq", "8 − 6 = {b:2} ones", 34]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "4"], ["3", "?"]], {"hl": 0, "names": ["34", "34 + 5"]}], ["pv", ["Tens", "Ones"], [["7", "8"], ["7", "?"]], {"hl": 0, "names": ["78", "78 − 6"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "4"], ["3", "9"]], {"names": ["34", "34 + 5"]}], ["pv", ["Tens", "Ones"], [["7", "8"], ["7", "2"]], {"names": ["78", "78 − 6"]}], ["eq", "34 + 5 = {b:39}", 32], ["eq", "78 − 6 = {b:72}", 32]]}]
  },
  "exit-1": {
   "goal": "We find: where we end if we start at 18 and count back 5.",
@@ -273,9 +316,9 @@
   "goal": "We find: where we end if we start at 5 and count on 7.",
   "steps": [
    "Start at 5.",
-   "Jump on 1 each time, 7 times.",
-   "6, 7, 8, 9, 10, 11, 12.",
-   "So I end at 12. 5 + 7 = 12."
+   "Jump on 5. You are at 10.",
+   "5 and 2 is 7. Jump on 2 more.",
+   "So count on from 10: 11, 12. I end at 12."
   ],
   "why": "7 jumps on from 5 land on 12.",
   "say": [
@@ -283,7 +326,21 @@
    "Count on 7.",
    "I end at 12."
   ],
-  "answer": "I end at 12."
+  "answer": "I end at 12.",
+  "pic": {
+   "fp": "1utndrm",
+   "make": [
+    ["Make this line on the floor. Stand on 5.", {"k": "own", "marks": [["ring", 171.5, 42, 31, 72]]}],
+    ["Jump on 1. This is jump 1.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[5, 6, "1"]]}],
+    ["Keep jumping on. Count each jump. Stop at jump 7.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "ask": [12], "jumps": [[5, 6, "1"], [6, 7, "2"], [7, 8, "3"], [8, 9, "4"], [9, 10, "5"], [10, 11, "6"], [11, 12, "7"]], "hide": [11, 13]}]
+   ],
+   "see": [
+    ["Find 5 on the number line.", {"k": "own", "marks": [["ring", 171.5, 42, 31, 72]]}],
+    ["Count on 5 jumps from 5. Now you are at 10.", {"k": "own", "marks": [["dot", 187.0, 64, "r"], ["path", "M187 44Q202.3 4 217.6 44", "r"], ["path", "M209.6 38L217.6 44L218.6 34", "r"], ["t", 202.3, 13.549999999999999, "1", "r", 19], ["path", "M217.6 44Q232.9 4 248.2 44", "r"], ["path", "M240.2 38L248.2 44L249.2 34", "r"], ["t", 232.90000000000003, 13.549999999999999, "2", "r", 19], ["path", "M248.2 44Q263.5 4 278.8 44", "r"], ["path", "M270.8 38L278.8 44L279.8 34", "r"], ["t", 263.5, 13.549999999999999, "3", "r", 19], ["path", "M278.8 44Q294.1 4 309.4 44", "r"], ["path", "M301.4 38L309.4 44L310.4 34", "r"], ["t", 294.1, 13.549999999999999, "4", "r", 19], ["path", "M309.4 44Q324.7 4 340 44", "r"], ["path", "M332 38L340 44L341 34", "r"], ["t", 324.70000000000005, 13.549999999999999, "5", "r", 19]], "crop": [0, -14, 680, 133]}],
+    ["5 and 2 is 7. Count on 2 more jumps.", {"k": "own", "marks": [["fill", 387.20000000000005, 90, 28, 28, "w"], ["t", 401.20000000000005, 132, "?", "g", 26], ["dot", 187.0, 64, "r"], ["path", "M187 44Q202.3 4 217.6 44", "r"], ["path", "M209.6 38L217.6 44L218.6 34", "r"], ["t", 202.3, 13.549999999999999, "1", "r", 19], ["path", "M217.6 44Q232.9 4 248.2 44", "r"], ["path", "M240.2 38L248.2 44L249.2 34", "r"], ["t", 232.90000000000003, 13.549999999999999, "2", "r", 19], ["path", "M248.2 44Q263.5 4 278.8 44", "r"], ["path", "M270.8 38L278.8 44L279.8 34", "r"], ["t", 263.5, 13.549999999999999, "3", "r", 19], ["path", "M278.8 44Q294.1 4 309.4 44", "r"], ["path", "M301.4 38L309.4 44L310.4 34", "r"], ["t", 294.1, 13.549999999999999, "4", "r", 19], ["path", "M309.4 44Q324.7 4 340 44", "r"], ["path", "M332 38L340 44L341 34", "r"], ["t", 324.70000000000005, 13.549999999999999, "5", "r", 19], ["path", "M340 44Q355.3 4 370.6 44", "r"], ["path", "M362.6 38L370.6 44L371.6 34", "r"], ["t", 355.3, 13.549999999999999, "6", "r", 19], ["path", "M370.6 44Q385.9 4 401.2 44", "r"], ["path", "M393.2 38L401.2 44L402.2 34", "r"], ["t", 385.90000000000003, 13.549999999999999, "7", "r", 19]], "crop": [0, -14, 680, 166]}],
+    ["So write the number where you end.", "="]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: 64 + 3. Circle the answer.",
@@ -362,5 +419,29 @@
    "3 tens and 4 ones is 34."
   ],
   "answer": "3 tens and 4 ones is 34."
+ },
+ "warm-3": {
+  "goal": "We find: the missing number between 48 and 50.",
+  "steps": [
+   "Read: 47, 48. We count in 1s.",
+   "Each box is 1 more.",
+   "The missing number is 1 more than 48.",
+   "So the number is 49. Check: 49, then 50."
+  ],
+  "why": "Each number is 1 more than the number before.",
+  "say": [
+   "47, 48, 49, 50.",
+   "49 is 1 more than 48."
+  ],
+  "answer": "The missing number is 49.",
+  "pic": {
+   "fp": "1smy9iv",
+   "see": [
+    ["Read the numbers: 47, 48, then an empty box, then 50.", {"k": "own", "marks": [["ring", 6, 6, 152, 60], ["ring", 240, 6, 74, 60]]}],
+    ["Draw 48. Add 1 more.", [{"k": "own", "marks": [["ring", 84, 6, 74, 60]], "h": 120}, {"k": "gk", "p": [["b10", 0, 4, 8, {"lab": "48 and 1 more", "a": [0, 0, 1]}]]}]],
+    ["So write the number between 48 and 50.", {"k": "own", "marks": [["ring", 162, 6, 74, 60]]}]
+   ]
+  },
+  "box": ["49"]
  }
 }

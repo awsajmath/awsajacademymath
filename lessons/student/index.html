@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>My math work</title>
+<style>
+@font-face{font-family:Lexend;font-weight:400;src:url("../player/fonts/lexend-400.woff")}
+@font-face{font-family:Lexend;font-weight:700;src:url("../player/fonts/lexend-700.woff")}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;background:#F3F1EC;color:#1A1614;font:400 18px/1.35 Lexend,sans-serif;overscroll-behavior:none;-webkit-user-select:none;user-select:none}
+header,footer{flex:none;background:#fff;display:flex;align-items:center;gap:16px;padding:12px 22px}
+header{border-bottom:2px solid #E5DED1}footer{border-top:2px solid #E5DED1;justify-content:center;position:relative}
+h1{font-size:23px;margin:0;flex:1;min-width:0}
+#part{color:#fff;border-radius:999px;padding:5px 16px;font-weight:700;white-space:nowrap}#count{white-space:nowrap;font-size:19px}
+main{flex:1;min-height:0;display:flex;gap:18px;padding:16px 22px}
+#pens{flex:none;display:flex;flex-direction:column;gap:10px}
+button{font:700 18px Lexend,sans-serif;color:#1A1614;background:#fff;border:2px solid #1A1614;border-radius:12px;min-height:56px;padding:0 22px;cursor:pointer}
+button:focus-visible{outline:4px solid #1565C0;outline-offset:2px}button:disabled{opacity:.35;cursor:default}
+#pens button{width:86px;height:64px;padding:0;font-size:16px}#pens [aria-pressed=true],.go{background:#F6C96A}
+#save{position:absolute;right:22px}
+#box{flex:1;min-width:0;display:grid;place-items:center;overflow:hidden}
+#card{position:relative;background:#fff;box-shadow:0 1px 8px rgba(26,22,20,.18);line-height:0}
+#card canvas{display:block}#ink{position:absolute;inset:0;touch-action:none;cursor:crosshair}[data-tool=type] #ink{cursor:text}
+#type{position:absolute;border:2px dashed #1565C0;background:#fff;color:#0D47A1;font-family:Lexend,sans-serif;font-weight:700;padding:0 4px;outline:0;border-radius:6px;-webkit-user-select:text;user-select:text}
+#days{margin:auto;text-align:center}#days h2{font-size:34px;margin:0 0 22px}#days div{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;max-width:760px}#days a{font-weight:700;font-size:24px;color:#1A1614;text-decoration:none;background:#fff;border:2px solid #1A1614;border-radius:14px;padding:20px 26px;min-width:136px}#days a:hover,#days a:focus-visible{background:#F6C96A}
+#msg{margin:auto;max-width:640px;text-align:center;font-size:24px;padding:24px}
+#done{position:fixed;inset:0;background:rgba(20,16,12,.45);display:grid;place-items:center;padding:16px}
+#done>div{background:#fff;border:2px solid #1A1614;border-radius:18px;padding:26px 30px;max-width:620px;width:100%}
+#done h2{margin:0 0 14px;font-size:28px}#done ol{list-style:none;margin:0 0 20px;padding:0;counter-reset:n;display:grid;gap:12px;font-size:21px}
+#done li{counter-increment:n;display:flex;gap:12px;align-items:center}#done li:before{content:counter(n);flex:none;width:40px;height:40px;border-radius:50%;background:#1F4E8C;color:#fff;font-weight:700;display:grid;place-items:center}
+#done .r{display:flex;gap:12px}
+@media (max-width:760px),(max-height:560px){header,footer{padding:7px 10px;gap:8px}h1{font-size:16px}#part,#count{font-size:14px}main{flex-direction:column;gap:8px;padding:8px}#pens{flex-direction:row}#pens button{flex:1;width:auto;height:46px;min-height:46px}button{min-height:48px;padding:0 13px;font-size:16px}#save{position:static}}
+</style>
+</head>
+<body>
+<!-- The student page (Tim, 23 Dec): what students open from Google Classroom or Seesaw. ?l=<lesson slug>&p=youdo,exit (the parts
+     the teacher ticked) or ?t=<assessment folder>/<form>,
+     or ?f=<sheet or drill>&x=<facts>&n=<seed>&d=<days> (Number Fluency; more than one day asks which day first). One problem at a time to write on; no Guide, no Show answer, no way to
+     the rest of the lesson. Nothing is sent or kept on the site: the writing stays in this tab (sessionStorage) until the
+     student saves it as a PDF, which they add to their assignment. -->
+<header hidden><h1 id="title"></h1><span id="part"></span><span id="count"></span></header>
+<main><p id="msg" role="status">Opening your work…</p>
+  <div id="days" hidden><h2>Which day?</h2><div></div></div>
+  <div id="pens" role="group" aria-label="Writing tools" hidden><button type="button" data-tool="type">Type</button><button type="button" data-tool="pen">Pen</button><button type="button" data-tool="erase">Eraser</button><button type="button" id="undo">Undo</button></div>
+  <div id="box" hidden><div id="card"></div></div></main>
+<footer hidden><button type="button" id="back">‹ Back</button><button type="button" id="next" class="go">Next ›</button><button type="button" id="save">Save my work</button></footer>
+<div id="done" role="dialog" aria-modal="true" aria-labelledby="dh" hidden><div><h2 id="dh">Your work is saved as a PDF</h2>
+  <ol><li>Go back to your assignment.</li><li>Tap Add or create, then File.</li><li>Choose your PDF.</li><li>Tap Turn in.</li></ol>
+  <div class="r"><button type="button" id="close" class="go">OK</button><button type="button" id="again">Save it again</button></div></div></div>
+<script src="parts.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (i) { return document.getElementById(i); }, Q = new URLSearchParams(location.search), KEY = 'awsajWork:' + location.search;
+  var set, at = 0, tool = 'type', ink = {}, view, cur = null, penSeen = 0, job = 0;
+  try { ink = JSON.parse(sessionStorage.getItem(KEY) || '{}'); } catch (e) { }
+  var marks = function () { var id = set.items[at].id; return ink[id] || (ink[id] = []); };
+  var keep = function () { try { sessionStorage.setItem(KEY, JSON.stringify(ink)); } catch (e) { } $('undo').disabled = !marks().length; };
+
+  // the writing on one card, in the card's own units (the same on screen and in the PDF)
+  function paint(g, it) {
+    (ink[it.id] || []).forEach(function (m) {
+      g.fillStyle = g.strokeStyle = '#0D47A1';
+      if (m.t) { g.font = '700 ' + m.s + 'px Lexend, Arial, sans-serif'; g.textBaseline = 'middle'; g.fillText(m.t, m.x, m.y); return; }
+      g.lineWidth = m.w; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(m.p[0], m.p[1]); for (var i = 2; i < m.p.length; i += 2) g.lineTo(m.p[i], m.p[i + 1]);
+      if (m.p.length === 2) g.lineTo(m.p[0] + .1, m.p[1]); g.stroke();
+    });
+  }
+  function repaint() { var c = $('ink'), g = c.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, c.width, c.height); g.scale(view.k, view.k); paint(g, set.items[at]); }
+
+  function show() {
+    endType(); var it = set.items[at], b = $('box').getBoundingClientRect(), z = Math.min((b.width - 8) / it.w, (b.height - 8) / it.h, 4), d = Math.min(2, devicePixelRatio || 1), my = ++job;
+    view = { z: z, k: z * d };
+    $('part').textContent = it.part.name; $('part').style.background = it.part.color; $('count').innerHTML = (set.word || (set.items.some(function (x) { return /^(learn|mchart)/.test(x.q || 'learn'); }) ? 'Page' : 'Problem')) + ' <b>' + (at + 1) + '</b> of ' + set.items.length;
+    $('back').disabled = !at; $('next').disabled = at === set.items.length - 1; $('save').classList.toggle('go', $('next').disabled); $('next').classList.toggle('go', !$('next').disabled); keep();
+    return it.draw(view.k).then(function (c) {
+      if (my !== job) return; c.setAttribute('role', 'img'); c.setAttribute('aria-label', it.part.name + ', problem ' + (at + 1));
+      var i = document.createElement('canvas'); i.id = 'ink'; i.width = c.width; i.height = c.height;
+      [c, i].forEach(function (x) { x.style.width = it.w * z + 'px'; x.style.height = it.h * z + 'px'; });
+      $('card').replaceChildren(c, i); hook(i); repaint();
+    });
+  }
+  var pos = function (e) { var r = $('ink').getBoundingClientRect(); return [Math.round((e.clientX - r.left) / view.z * 10) / 10, Math.round((e.clientY - r.top) / view.z * 10) / 10]; };
+  function wipe(p) {
+    var R = 14 / view.z, M = marks(), n = M.length, hit = function (m) {
+      if (m.t) return p[0] > m.x - R && p[0] < m.x + m.t.length * m.s * .65 + R && Math.abs(p[1] - m.y) < m.s * .6 + R;
+      for (var i = 0; i < m.p.length; i += 2) if (Math.hypot(m.p[i] - p[0], m.p[i + 1] - p[1]) < R) return true; return false; };
+    ink[set.items[at].id] = M.filter(function (m) { return !hit(m); }); if (marks().length !== n) repaint();
+  }
+  function hook(c) {
+    c.onpointerdown = function (e) {
+      if (e.pointerType === 'pen') penSeen = Date.now(); else if (e.pointerType === 'touch' && Date.now() - penSeen < 4000) return;   // the hand resting beside a pen
+      e.preventDefault(); if (tool === 'type') { if (!endType()) typeAt(pos(e)); return; }
+      c.setPointerCapture(e.pointerId); cur = { id: e.pointerId, m: null };
+      if (tool === 'pen') { cur.m = { w: Math.round(40 / view.z) / 10, p: pos(e) }; marks().push(cur.m); repaint(); } else wipe(pos(e));
+    };
+    c.onpointermove = function (e) { if (!cur || cur.id !== e.pointerId) return; (e.getCoalescedEvents && e.getCoalescedEvents().length ? e.getCoalescedEvents() : [e]).forEach(function (x) { var p = pos(x); if (cur.m) cur.m.p.push(p[0], p[1]); else wipe(p); }); repaint(); };
+    c.onpointerup = c.onpointercancel = function (e) { if (cur && cur.id === e.pointerId) { cur = null; keep(); } };
+  }
+  // Type: a tap puts words there; a tap on words already typed opens them again
+  function typeAt(p) {
+    var M = marks(), old = M.filter(function (m) { return m.t && p[0] > m.x - 6 && p[0] < m.x + m.t.length * m.s * .65 + 6 && Math.abs(p[1] - m.y) < m.s * .7; }).pop();
+    if (old) { M.splice(M.indexOf(old), 1); repaint(); p = [old.x, old.y]; }
+    var i = document.createElement('input'), s = old ? old.s : Math.min(30, Math.max(14, 34 / view.z)); i.id = 'type'; i.autocomplete = 'off'; i.setAttribute('aria-label', 'Type your answer');
+    i.style.cssText = 'left:' + (p[0] * view.z - 6) + 'px;top:' + ((p[1] - s * .7) * view.z) + 'px;height:' + s * 1.4 * view.z + 'px;font-size:' + s * view.z + 'px;width:' + s * 3 * view.z + 'px';
+    i.oninput = function () { i.style.width = Math.max(3, i.value.length * .75 + 1) * s * view.z + 'px'; }; i.onkeydown = function (e) { if (e.key === 'Enter') endType(); };
+    i._m = { x: p[0], y: p[1], s: Math.round(s * 10) / 10 }; if (old) { i.value = old.t; } $('card').append(i); i.oninput(); i.focus();
+  }
+  function endType() { var i = $('type'); if (!i) return false; var v = i.value.trim(); i.remove(); if (v) { i._m.t = v; marks().push(i._m); keep(); repaint(); } return true; }
+
+  function saveWork() {
+    endType(); var b = $('save'); b.disabled = true; b.textContent = 'Saving…';
+    AwsajParts.pdf(set, paint).then(function (f) { AwsajParts.save(f, set.title + ' - my work'); $('done').hidden = false; $('close').focus(); })
+      .catch(function () { alertMsg('Your work could not be saved. Try again, or show your teacher.'); }).then(function () { b.disabled = false; b.textContent = 'Save my work'; });
+  }
+  function alertMsg(t) { $('count').textContent = t; }
+
+  function pick(t) { endType(); tool = t; document.querySelectorAll('[data-tool]').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.tool === t); }); $('box').dataset.tool = t; }
+  document.querySelectorAll('[data-tool]').forEach(function (b) { b.onclick = function () { pick(b.dataset.tool); }; });
+  pick(matchMedia('(pointer: fine)').matches ? 'type' : 'pen');   // most students are on Chromebooks (Tim, 23 Dec): keyboard and trackpad start on Type, a touch screen on Pen
+  addEventListener('keydown', function (e) {                        // Chromebook keys: the arrows turn the page, Ctrl Z is Undo
+    if (!set || $('type') || !$('done').hidden) return;
+    if (e.key === 'ArrowRight' && !$('next').disabled) $('next').click(); else if (e.key === 'ArrowLeft' && !$('back').disabled) $('back').click(); else if ((e.ctrlKey || e.metaKey) && e.key === 'z' && !$('undo').disabled) { e.preventDefault(); $('undo').click(); }
+  });
+  $('undo').onclick = function () { endType(); marks().pop(); keep(); repaint(); };
+  $('back').onclick = function () { endType(); at--; show(); }; $('next').onclick = function () { endType(); at++; show(); };
+  $('save').onclick = $('again').onclick = saveWork; $('close').onclick = function () { $('done').hidden = true; };
+  var rt; addEventListener('resize', function () { if (!set || $('type')) return; clearTimeout(rt); rt = setTimeout(show, 200); });
+
+  var days = Q.get('f') ? Math.min(10, +Q.get('d') || 1) : 1;
+  if (days > 1 && !Q.get('day')) {                                  // a packet: one day at a time, each day its own work and PDF
+    $('msg').hidden = true; $('days').hidden = false; document.title = 'Number Fluency';
+    for (var k = 1; k <= days; k++) { var a = document.createElement('a'); a.href = location.search + '&day=' + k; a.textContent = 'Day ' + k; $('days').lastElementChild.append(a); }
+    window.__ready = true; return;
+  }
+  AwsajParts.load({ l: Q.get('l'), t: Q.get('t'), p: (Q.get('p') || '').split(','), f: Q.get('f'), x: Q.get('x'), n: Q.get('n'), d: days, day: days > 1 ? Q.get('day') : 0 }).then(function (s) {
+    if (days > 1) s.title += ', Day ' + Q.get('day'); set = s; document.title = s.title; $('title').textContent = s.title; $('msg').hidden = true;
+    document.querySelectorAll('header, footer, #pens, #box').forEach(function (e) { e.hidden = false; });
+    return Promise.all([document.fonts.load('700 20px Lexend'), document.fonts.load('400 20px Lexend')]).then(show).then(function () { window.__ready = true; });
+  }).catch(function (e) { $('msg').hidden = false; $('msg').textContent = /link|problems|part/.test(e.message) ? e.message : 'This work could not open. Check the internet, then try again.'; console.error(e); });
+})();
+</script>
+</body>
+</html>

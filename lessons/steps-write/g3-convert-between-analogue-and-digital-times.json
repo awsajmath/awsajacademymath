@@ -4,7 +4,7 @@
   "steps": [
    "Start at 1:40 p.m.",
    "Jump on 20 minutes to 2:00 p.m.",
-   "Jump on 15 more minutes to 2:15 p.m.",
+   "Jump on 15 more minutes. Where do you land?",
    "So 35 minutes later it is 2:15 p.m."
   ],
   "why": "From 1:40 p.m. to 2:15 p.m. is 35 minutes.",
@@ -13,31 +13,33 @@
    "Jump to the o’clock first.",
    "It ends at 2:15 p.m."
   ],
-  "answer": "35 minutes later it is 2:15 p.m."
+  "answer": "35 minutes later it is 2:15 p.m.",
+  "keep": [{"k": "open", "stops": ["1:40", "", "?"], "at": [0.0, 57.1, 100.0]}, {"k": "open", "stops": ["1:40", "2:00", "?"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "+20 min"]]}, {"k": "open", "stops": ["1:40", "2:00", "?"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["1:40", "2:00", "2:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+15 min"]]}]
  },
  "wedo-3": {
   "goal": "We find: the time Aisha stops reading.",
   "steps": [
-   "70 minutes is 60 + 10: 1 hour and 10 minutes.",
+   "70 minutes is 20 and 50.",
    "Start at 9:40 a.m.",
-   "Jump on 1 hour to 10:40 a.m.",
-   "Jump on 10 minutes to 10:50 a.m.",
+   "Jump on 20 minutes to 10:00 a.m.",
+   "Jump on 50 minutes. Where do you land?",
    "So Aisha stops reading at 10:50 a.m."
   ],
-  "why": "From 9:40 a.m. to 10:50 a.m. is 1 hour and 10 minutes.",
+  "why": "From 9:40 to 10:50 is 70 minutes.",
   "say": [
    "Start at 9:40 a.m.",
-   "Jump the hours first.",
+   "Jump to the o’clock first.",
    "It ends at 10:50 a.m."
   ],
-  "answer": "Aisha stops reading at 10:50 a.m."
+  "answer": "Aisha stops reading at 10:50 a.m.",
+  "keep": [{"k": "gk", "p": [["pw", "70", ["20", "50"]]]}, {"k": "open", "stops": ["9:40", "", "?"], "at": [0.0, 28.6, 100.0]}, {"k": "open", "stops": ["9:40", "10:00", "?"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+20 min"]]}, {"k": "open", "stops": ["9:40", "10:00", "?"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+50 min"]]}, {"k": "open", "stops": ["9:40", "10:00", "10:50"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+50 min"]]}]
  },
  "youdo-6": {
   "goal": "We find: the time the bus arrives.",
   "steps": [
    "Start at 2:50 p.m.",
    "Jump on 10 minutes to 3:00 p.m.",
-   "Jump on 15 more minutes to 3:15 p.m.",
+   "Jump on 15 more minutes. Where do you land?",
    "So the bus arrives at 3:15 p.m."
   ],
   "why": "From 2:50 p.m. to 3:15 p.m. is 25 minutes.",
@@ -46,7 +48,8 @@
    "Jump to the o’clock first.",
    "It ends at 3:15 p.m."
   ],
-  "answer": "The bus arrives at 3:15 p.m."
+  "answer": "The bus arrives at 3:15 p.m.",
+  "keep": [{"k": "open", "stops": ["2:50", "", "?"], "at": [0.0, 40.0, 100.0]}, {"k": "open", "stops": ["2:50", "3:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"]]}, {"k": "open", "stops": ["2:50", "3:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["2:50", "3:00", "3:15"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}]
  },
  "warm-0": {
   "goal": "We find: 8 × 6 = ?",
@@ -260,7 +263,8 @@
    "It is 5:15 p.m."
   ],
   "answer": "The time is 5:15 p.m.",
-  "note": "Exit key is empty on the card; the time 5:15 is read from the card’s clock."
+  "note": "Exit key is empty on the card; the time 5:15 is read from the card’s clock.",
+  "keep": [{"k": "own", "crop": [-22, -16, 244, 232], "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24]]}, {"k": "own", "crop": [-22, -16, 244, 232], "marks": [["ring", 121, 145, 24, 24], ["ring", 88, 154, 24, 24]]}, [{"k": "own", "crop": [-22, -16, 244, 232], "h": 230, "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24]]}, {"k": "gk", "p": [["dig", "5:15"]]}], [{"k": "own", "crop": [-22, -16, 244, 232], "h": 230}, {"k": "eq", "rows": ["evening → p.m."]}], [{"k": "own", "crop": [-22, -16, 244, 232], "h": 230, "marks": [["t", 153.5, 7.3, "5", "o", 24], ["t", 192.7, 46.5, "10", "o", 24], ["t", 207.0, 100.0, "15", "o", 24]]}, {"k": "eq", "rows": ["5:15 p.m."]}]]
  },
  "youdo-5": {
   "goal": "We find: the digital time.",
@@ -330,5 +334,83 @@
    "706 − 348 = 358."
   ],
   "answer": "706 − 348 = 358."
+ },
+ "pre-1": {
+  "goal": "We decide: a.m. or p.m. for lunch?",
+  "steps": [
+   "Before 12 noon is a.m. After 12 noon is p.m.",
+   "We eat lunch after 12 noon.",
+   "So lunch is p.m."
+  ],
+  "why": "Lunch is after noon.",
+  "say": [
+   "After noon is p.m.",
+   "Lunch is p.m."
+  ],
+  "answer": "Lunch is p.m.",
+  "keep": [0, {"k": "gk", "p": [["em", "🍽️", "lunch", 72], ["nl", 0, 24, 1, {"j": [[12, 14, "lunch"]], "m": {}, "l": [0, 6, 18, 24], "n": {"12": "12 noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}]]}, {"k": "gk", "p": [["em", "🍽️", "lunch", 72], ["nl", 0, 24, 1, {"j": [[12, 14, "lunch"]], "m": {}, "l": [0, 6, 18, 24], "n": {"12": "12 noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["eq", "Lunch is {b:p.m.}", 32]]}]
+ },
+ "warm-1": {
+  "goal": "We find: how many days are in 2 weeks.",
+  "steps": [
+   "1 week has 7 days.",
+   "Draw 2 weeks. Add the days: 7 + 7.",
+   "So 2 weeks have 14 days."
+  ],
+  "why": "2 × 7 = 14.",
+  "say": [
+   "1 week is 7 days.",
+   "7 + 7 = 14.",
+   "2 weeks is 14 days."
+  ],
+  "answer": "There are 14 days in 2 weeks.",
+  "keep": [0, 1, {"k": "gk", "p": [["trk", ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], {"per": 7}], ["eq", "7 + 7 = [14]", 34]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: why we write a.m. or p.m.",
+  "steps": [
+   "The hour hand goes around the clock 2 times a day.",
+   "The clock shows 7:00 before noon and after noon.",
+   "7:00 a.m. is in the morning. 7:00 p.m. is in the evening.",
+   "So 7:00 happens 2 times a day. 7:00 a.m. is in the morning."
+  ],
+  "why": "a.m. or p.m. tells which 7:00 we mean.",
+  "say": [
+   "7:00 happens 2 times a day.",
+   "a.m. is in the morning.",
+   "p.m. is after noon."
+  ],
+  "answer": "7:00 happens 2 times a day. 7:00 a.m. is in the morning.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[0, 12, "1 time around"], [12, 24, "2 times around"]], "m": {}, "l": [0, 6, 18, 24], "n": {"12": "12 noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}]]}, 1, {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "7:00 a.m. morning"}], ["clk", 7, 0, {"lab": "7:00 p.m. evening"}], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "7:00 a.m. morning"}], ["clk", 7, 0, {"lab": "7:00 p.m. evening"}], {"gap": 70}], ["nl", 0, 24, 1, {"j": [], "m": {"7": "r", "19": "b"}, "l": [0, 24], "n": {"12": "12 noon", "7": "7 a.m.", "19": "7 p.m."}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["eq", "{b:2} times a day", 28]]}]
+ },
+ "wedo-1": {
+  "goal": "We decide: does the clock show 5:03?",
+  "steps": [
+   "The short hand is just past 5. The hour is 5.",
+   "The long hand is on 3. Count in 5s: 5, 10, 15.",
+   "The 3 means 15 minutes, not 3 minutes.",
+   "So circle False. The clock shows 5:15."
+  ],
+  "why": "The long hand shows minutes. Each number on the clock is 5 minutes.",
+  "say": [
+   "The long hand is on 3.",
+   "Count in 5s: 5, 10, 15.",
+   "The time is 5:15."
+  ],
+  "answer": "False. The minute hand on 3 is 15 minutes past, so the time is 5:15.",
+  "pic": {
+   "fp": "1dtgsu9",
+   "make": [
+    ["Set a clock to 5:00. The long hand is on 12.", {"k": "gk", "p": [["clk", 5, 0]]}],
+    ["Move the long hand to the 1. This is 5 minutes, not 1 minute.", {"k": "gk", "p": [["clk", 5, 5, {"a": [0, 5]}]]}],
+    ["Move the long hand to the 2. Count in 5s: 5, 10. Now go on to the 3.", {"k": "gk", "p": [["clk", 5, 10, {"a": [0, 10]}]]}]
+   ],
+   "see": [
+    ["Look at the clock. The short hand is just past 5. The long hand is on 3.", {"k": "own"}],
+    ["Count in 5s from 12 to the long hand.", {"k": "own", "marks": [["t", 155.0, 4.7, "5", "r", 20], ["t", 195.3, 45.0, "10", "r", 20], ["t", 210.0, 100.0, "?", "r", 20]], "crop": [-26, -26, 252, 252]}],
+    ["Look at a clock for 5:03. The long hand is only 3 small marks past 12.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["clk", 5, 3, {"lab": "5:03"}]]}]],
+    ["So does Amal's clock show 5:03? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

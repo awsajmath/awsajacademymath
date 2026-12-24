@@ -102,9 +102,11 @@
         "385",
         "395"
        ],
-       "answer": "389, 391, 385",
+       "answer": "389; 391; 385",
        "accept": [
-        "389, 391, 385"
+        "389",
+        "391",
+        "385"
        ],
        "paper_answer": "389, 391, 385",
        "answer_full": "389, 391, 385",
@@ -140,7 +142,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-priority-w01-2",
@@ -271,10 +274,13 @@
         "3.NBT.A.2"
        ],
        "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? 509 + 416 = 925",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
        "answer": "True",
        "accept": [
         "True",
@@ -332,9 +338,11 @@
         "475",
         "485"
        ],
-       "answer": "479, 481, 475",
+       "answer": "479; 481; 475",
        "accept": [
-        "479, 481, 475"
+        "479",
+        "481",
+        "475"
        ],
        "paper_answer": "479, 481, 475",
        "answer_full": "479, 481, 475",
@@ -370,7 +378,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-priority-w02-3",
@@ -544,43 +553,44 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.NBT.A.3",
-        "3.OA.B.6"
+        "3.NBT.A.3"
        ],
-       "prompt": "I know 8 × 7 = 56. Complete.",
-       "form_prompt": "I know 8 × 7 = 56. Complete. 80 × 7 = (a) ___ 800 × 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read? ___ pages",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "560; 5,600",
+       "answer": "180",
        "accept": [
-        "560; 5,600",
-        "560; 5600",
-        "560, 5,600"
+        "180"
        ],
-       "paper_answer": "5,600",
-       "answer_full": "560. 5,600.",
+       "paper_answer": "180 pages",
+       "answer_full": "180 pages",
        "points": 1,
-       "help": "I know 8 × 7 = 56. Complete. What is 80 times 7? What is 800 times 7?",
-       "read_aloud": "I know 8 × 7 = 56. Complete. What is 80 times 7? What is 800 times 7?",
+       "help": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
+       "read_aloud": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
        "model_boxes": false,
-       "answer_line": "80 × 7 = ___ 800 × 7 = ___",
+       "answer_line": "___ pages",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Related_facts_multiplication_and_division",
-        "title": "Related facts - multiplication and division",
-        "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "slug": "g3-related-facts-multiplication-and-division",
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "slug": "g3-multiply-by-10",
         "week": "W03",
-        "problem": "You Do 1",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "7": "6",
+        "40": "30",
+        "280": "180"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -705,10 +715,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "63; 63",
+       "answer": "63; 100",
        "accept": [
-        "63; 63",
-        "63, 63"
+        "63; 100",
+        "63, 100"
        ],
        "paper_answer": "63",
        "answer_full": "63. 63 rounds to 100.",
@@ -815,22 +825,23 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
-       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Match the words to the pictures.",
+       "form_prompt": "Match the words to the pictures. Type top, middle or bottom for each one. 3 equal groups of 4: (a) ___ 3 equal groups of 3: (b) ___ 4 equal groups of 3: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "middle; bottom; top",
        "accept": [
-        "2"
+        "middle; bottom; top",
+        "middle, bottom, top"
        ],
-       "paper_answer": "2 coins in each group",
-       "answer_full": "2 coins in each group",
+       "paper_answer": "3 groups of 4: middle",
+       "answer_full": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
        "points": 1,
-       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
-       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "help": "Match the words to the pictures.",
+       "read_aloud": "Match the words to the pictures.",
        "model_boxes": false,
-       "answer_line": "There are ___ coins in each group.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -844,8 +855,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "You Do 4",
-        "helper": "WR"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -868,10 +879,13 @@
         "3.NBT.A.2"
        ],
        "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? 509 + 416 = 925",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
        "answer": "True",
        "accept": [
         "True",
@@ -1186,22 +1200,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Circle 4 groups of 2 in the array.",
-       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
+       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
+       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "2",
        "accept": [
-        "8"
+        "2"
        ],
-       "paper_answer": "Circle each column of 2",
-       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
+       "paper_answer": "2 coins in each group",
+       "answer_full": "2 coins in each group",
        "points": 1,
-       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
-       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
        "model_boxes": false,
-       "answer_line": "2 + 2 + 2 + 2 = ___",
+       "answer_line": "There are ___ coins in each group.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1215,7 +1229,7 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
@@ -1515,22 +1529,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Circle equal or not equal. Explain why.",
-       "form_prompt": "Circle equal or not equal. Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Circle 4 groups of 2 in the array.",
+       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "8",
        "accept": [
-        "1"
+        "8"
        ],
-       "paper_answer": "A equal",
-       "answer_full": "A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number",
+       "paper_answer": "Circle each column of 2",
+       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
        "points": 1,
-       "help": "Circle equal or not equal. Explain why.",
-       "read_aloud": "Circle equal or not equal. Explain why.",
+       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
        "model_boxes": false,
-       "answer_line": "A: equal not equal B: equal not equal B is not equal because",
+       "answer_line": "2 + 2 + 2 + 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1544,8 +1558,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": "ab"
+        "problem": "You Do 6",
+        "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1740,10 +1754,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 7; 2; 8 · 28; 4; 7",
+       "answer": "4; 7; 28; 28; 4; 7",
        "accept": [
-        "4; 7; 2; 8 · 28; 4; 7",
-        "4, 7, 2, 8 · 28, 4, 7"
+        "4; 7; 28; 28; 4; 7",
+        "7; 4; 28; 28; 4; 7",
+        "4; 7; 28; 28; 7; 4",
+        "7; 4; 28; 28; 7; 4",
+        "4, 7, 28, 28, 4, 7",
+        "7, 4, 28, 28, 4, 7",
+        "4, 7, 28, 28, 7, 4",
+        "7, 4, 28, 28, 7, 4"
        ],
        "paper_answer": "4 × 7 = 28",
        "answer_full": "4 × 7 = 28 (or 7 × 4 = 28) · 28 ÷ 4 = 7 (or 28 ÷ 7 = 4)",
@@ -1752,7 +1772,7 @@
        "read_aloud": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -2015,7 +2035,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2031,10 +2051,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 3; 1; 8, 18; 3; 6",
+       "answer": "6; 3; 18; 18; 3; 6",
        "accept": [
-        "6; 3; 1; 8, 18; 3; 6",
-        "6, 3, 1, 8, 18, 3, 6"
+        "6; 3; 18; 18; 3; 6",
+        "3; 6; 18; 18; 3; 6",
+        "6; 3; 18; 18; 6; 3",
+        "3; 6; 18; 18; 6; 3",
+        "6, 3, 18, 18, 3, 6",
+        "3, 6, 18, 18, 3, 6",
+        "6, 3, 18, 18, 6, 3",
+        "3, 6, 18, 18, 6, 3"
        ],
        "paper_answer": "6 × 3 = 18",
        "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
@@ -2277,22 +2303,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Circle 4 groups of 2 in the array.",
-       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
-       "form": "as on paper",
+       "prompt": "Circle equal or not equal. Explain why.",
+       "form_prompt": "Circle equal or not equal. Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "1",
        "accept": [
-        "8"
+        "1"
        ],
-       "paper_answer": "Circle each column of 2",
-       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
+       "paper_answer": "A equal",
+       "answer_full": "A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number",
        "points": 1,
-       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
-       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "help": "Circle equal or not equal. Explain why.",
+       "read_aloud": "Circle equal or not equal. Explain why.",
        "model_boxes": false,
-       "answer_line": "2 + 2 + 2 + 2 = ___",
+       "answer_line": "A: equal not equal B: equal not equal B is not equal because",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2306,8 +2332,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "You Do 6",
-        "helper": "WR"
+        "problem": "Exit ticket 2",
+        "helper": "ab"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2645,32 +2671,16 @@
      "key": "quiz-g3-priority/w10-key.pdf",
      "html": "quiz-g3-priority/w10.html",
      "key_html": "quiz-g3-priority/w10-key.html",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 1,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g3-12-times-table-and-division-facts",
-       "title": "12 times-table and division facts",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-7-times-table-and-division-facts",
        "id": "G3_7_times_table_and_division_facts",
        "title": "7 times-table and division facts"
-      },
-      {
-       "slug": "g3-11-times-table-and-division-facts",
-       "id": "G3_11_times_table_and_division_facts",
-       "title": "11 times-table and division facts"
-      },
-      {
-       "slug": "g3-12-times-table-and-division-facts",
-       "id": "G3_12_times_table_and_division_facts",
-       "title": "12 times-table and division facts"
       }
      ],
      "gate": {
@@ -2680,14 +2690,20 @@
        {
         "level": "WARN",
         "where": "quiz-g3-priority W10",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W10",
         "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-priority W10",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -2706,16 +2722,10 @@
         "where": "quiz-g3-priority W10 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W10 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 0
      },
      "items": [
       {
@@ -2767,53 +2777,6 @@
       {
        "id": "quiz-g3-priority-w10-2",
        "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Divide by 11.",
-       "form_prompt": "Divide by 11. 55 ÷ 11 = (a) ___ 44 ÷ 11 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 4",
-       "accept": [
-        "5; 4",
-        "5, 4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "5; 4",
-       "points": 1,
-       "help": "Divide by 11. What numbers are missing in the number sentence?",
-       "read_aloud": "Divide by 11. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "55 ÷ 11 = ___ 44 ÷ 11 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
-        "week": "W10",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-priority-w10-3",
-       "n": 3,
        "section": "review",
        "review_of": {
         "week": 8,
@@ -2845,7 +2808,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w10.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G2_The_3_times_table",
@@ -2865,8 +2828,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w10-4",
-       "n": 4,
+       "id": "quiz-g3-priority-w10-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 6,
@@ -3010,7 +2973,9 @@
        "answer": "3; 4",
        "accept": [
         "3; 4",
-        "3, 4"
+        "4; 3",
+        "3, 4",
+        "4, 3"
        ],
        "paper_answer": "3 × 4 = 12",
        "answer_full": "3 × 4 = 12 (or 4 × 3)",
@@ -3056,18 +3021,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 4 = ?",
+       "answer": "3; 4; 12; 12",
        "accept": [
-        "3 × 4 = ?"
+        "3; 4; 12; 12",
+        "4; 3; 12; 12",
+        "3; 4; ?; 12",
+        "4; 3; ?; 12",
+        "3, 4, 12, 12",
+        "4, 3, 12, 12",
+        "3, 4, ?, 12",
+        "4, 3, ?, 12"
        ],
-       "paper_answer": "3 × 4 = ?",
-       "answer_full": "3 × 4 = ? · ? = 12 chairs",
+       "paper_answer": "Bar: 3 equal parts, 4 in each part. 3 × 4 = 12. There are 12 chairs.",
+       "answer_full": "Bar: 3 equal parts, 4 in each part. 3 × 4 = 12. There are 12 chairs.",
        "points": 1,
        "help": "A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there?",
        "read_aloud": "A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there?",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -3105,25 +3077,25 @@
         "lesson": "G3_7_times_table_and_division_facts"
        },
        "ccss": [
-        "3.NBT.A.3"
+        "3.OA.B.6",
+        "3.OA.C.7"
        ],
-       "prompt": "Use 7 × 4 = 28.",
-       "form_prompt": "Use 7 × 4 = 28. 70 × 4 = (a) ___ 280 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "280; 40",
+       "answer": "1",
        "accept": [
-        "280; 40",
-        "280, 40"
+        "1"
        ],
-       "paper_answer": "40",
-       "answer_full": "280; 40",
+       "paper_answer": "True; False",
+       "answer_full": "True; False (8); True",
        "points": 1,
-       "help": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
-       "read_aloud": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
+       "help": "Circle True or False.",
+       "read_aloud": "Circle True or False.",
        "model_boxes": false,
-       "answer_line": "70 × 4 = ___ 280 ÷ 7 = ___",
+       "answer_line": "7 × 7 = 49 True False 56 ÷ 7 = 7 True False 8 × 7 = 7 × 8 True False",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -3134,11 +3106,11 @@
         "url": "/lessons/g3-7-times-table-and-division-facts/",
         "slug": "g3-7-times-table-and-division-facts",
         "week": "W10",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3319,25 +3291,26 @@
         "lesson": "G3_7_times_table_and_division_facts"
        },
        "ccss": [
-        "3.NBT.A.3"
+        "3.OA.B.6",
+        "3.OA.C.7"
        ],
-       "prompt": "Use 7 × 4 = 28.",
-       "form_prompt": "Use 7 × 4 = 28. 70 × 4 = (a) ___ 280 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Divide by 7.",
+       "form_prompt": "Divide by 7. 14 ÷ 7 = (a) ___ 63 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "280; 40",
+       "answer": "2; 9",
        "accept": [
-        "280; 40",
-        "280, 40"
+        "2; 9",
+        "2, 9"
        ],
-       "paper_answer": "40",
-       "answer_full": "280; 40",
+       "paper_answer": "9",
+       "answer_full": "2; 9",
        "points": 1,
-       "help": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
-       "read_aloud": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
+       "help": "Divide by 7.",
+       "read_aloud": "Divide by 7.",
        "model_boxes": false,
-       "answer_line": "70 × 4 = ___ 280 ÷ 7 = ___",
+       "answer_line": "14 ÷ 7 = ___ 63 ÷ 7 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -3348,11 +3321,11 @@
         "url": "/lessons/g3-7-times-table-and-division-facts/",
         "slug": "g3-7-times-table-and-division-facts",
         "week": "W10",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3438,7 +3411,7 @@
       {
        "slug": "g3-calculate-with-money-us-dollars-cents",
        "id": "G3_Calculate_with_money",
-       "title": "Calculate with money (US: dollars & cents)"
+       "title": "Calculate with money (riyals and dirhams)"
       }
      ],
      "gate": {
@@ -3562,7 +3535,7 @@
        },
        "source_lesson": {
         "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (US: dollars & cents)",
+        "title": "Calculate with money (riyals and dirhams)",
         "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
         "slug": "g3-calculate-with-money-us-dollars-cents",
         "week": "W13",
@@ -3769,19 +3742,13 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle even or odd.",
-       "form_prompt": "Circle even or odd.",
+       "form_prompt": "Even or odd? 3 × 7 is (a) ___ 4 × 7 is (b) ___ 2 × 9 is (c) ___ Type even or odd. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "even",
-        "odd",
-        "even",
-        "odd",
-        "even",
-        "odd"
-       ],
-       "answer": "odd, even, even",
+       "kind": "text",
+       "choices": [],
+       "answer": "odd; even; even",
        "accept": [
+        "odd; even; even",
         "odd, even, even"
        ],
        "paper_answer": "odd, even, even",
@@ -3810,7 +3777,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-priority-w14-2",
@@ -3821,13 +3789,26 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
-       "form_prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output. In: 10, 9, 8, 7. Out: 8, 7, 6, ___. (a) ___ is the rule. (b) ___ is the missing output. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "subtract 2",
+       "answer": "subtract 2; 5",
        "accept": [
-        "subtract 2"
+        "subtract 2; 5",
+        "−2; 5",
+        "- 2; 5",
+        "-2; 5",
+        "− 2; 5",
+        "minus 2; 5",
+        "take away 2; 5",
+        "subtract 2, 5",
+        "−2, 5",
+        "- 2, 5",
+        "-2, 5",
+        "− 2, 5",
+        "minus 2, 5",
+        "take away 2, 5"
        ],
        "paper_answer": "subtract 2",
        "answer_full": "subtract 2. 5",
@@ -4105,10 +4086,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 0. 20; 14",
+       "answer": "20; 20; 14",
        "accept": [
-        "2; 0. 20; 14",
-        "2, 0. 20, 14"
+        "20; 20; 14",
+        "20, 20, 14"
        ],
        "paper_answer": "14 oranges",
        "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
@@ -4155,16 +4136,16 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle even or odd.",
-       "form_prompt": "Circle even or odd.",
+       "form_prompt": "Is the product of 7 × 9 even or odd?",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "even",
         "odd"
        ],
-       "answer": "odd, odd: so the product is odd",
+       "answer": "odd",
        "accept": [
-        "odd, odd: so the product is odd"
+        "odd"
        ],
        "paper_answer": "odd, odd: so the product is odd",
        "answer_full": "odd, odd: so the product is odd (63)",
@@ -4211,18 +4192,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 7 = ?",
+       "answer": "6; 7; 42; 42",
        "accept": [
-        "6 × 7 = ?"
+        "6; 7; 42; 42",
+        "7; 6; 42; 42",
+        "6; 7; ?; 42",
+        "7; 6; ?; 42",
+        "6, 7, 42, 42",
+        "7, 6, 42, 42",
+        "6, 7, ?, 42",
+        "7, 6, ?, 42"
        ],
-       "paper_answer": "6 × 7 = ?",
-       "answer_full": "6 × 7 = ? · ? = 42 chairs",
+       "paper_answer": "Bar: 6 equal parts, 7 in each part. 6 × 7 = 42. There are 42 chairs.",
+       "answer_full": "Bar: 6 equal parts, 7 in each part. 6 × 7 = 42. There are 42 chairs.",
        "points": 1,
        "help": "A room has 6 rows of chairs. Each row has 7 chairs. How many chairs are there?",
        "read_aloud": "A room has 6 rows of chairs. Each row has 7 chairs. How many chairs are there?",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -4492,11 +4480,11 @@
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -4613,7 +4601,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (US: dollars & cents)",
+        "title": "Calculate with money (riyals and dirhams)",
         "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
         "slug": "g3-calculate-with-money-us-dollars-cents",
         "week": "W13",
@@ -4819,13 +4807,16 @@
         "3.NF.A.3.B"
        ],
        "prompt": "Use the fraction wall to complete the family.",
-       "form_prompt": "Use the fraction wall to complete the family.",
+       "form_prompt": "Use the fraction wall to complete the family. 1/5 = (a) ___/10 = (b) ___/15 Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/5 = 2/10 = 3/15",
+       "answer": "2; 3",
        "accept": [
-        "1/5 = 2/10 = 3/15"
+        "2; 3",
+        "2/10; 3/15",
+        "2, 3",
+        "2/10, 3/15"
        ],
        "paper_answer": "1/5 = 2/10 = 3/15",
        "answer_full": "1/5 = 2/10 = 3/15",
@@ -4921,16 +4912,16 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle even or odd.",
-       "form_prompt": "Circle even or odd.",
+       "form_prompt": "Is the product of 7 × 9 even or odd?",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "even",
         "odd"
        ],
-       "answer": "odd, odd: so the product is odd",
+       "answer": "odd",
        "accept": [
-        "odd, odd: so the product is odd"
+        "odd"
        ],
        "paper_answer": "odd, odd: so the product is odd",
        "answer_full": "odd, odd: so the product is odd (63)",
@@ -5054,13 +5045,19 @@
         "3.MD.C.5"
        ],
        "prompt": "Circle all the shapes with an area of 6 square units.",
-       "form_prompt": "Circle all the shapes with an area of 6 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Circle all the shapes with an area of 6 square units.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "a",
+        "b",
+        "c",
+        "d"
+       ],
+       "answer": "a; c",
        "accept": [
-        "1"
+        "a",
+        "c"
        ],
        "paper_answer": "a and c",
        "answer_full": "a and c (b is 5, d is 7)",
@@ -5091,7 +5088,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-priority-w20-2",
@@ -5379,9 +5377,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10 and 12",
+       "answer": "10; 12; <",
        "accept": [
-        "10 and 12"
+        "10; 12; <",
+        "10, 12, <"
        ],
        "paper_answer": "10 and 12",
        "answer_full": "10 and 12. A < B.",
@@ -5390,7 +5389,7 @@
        "read_aloud": "Find each area. Then write <, > or =.",
        "model_boxes": false,
        "answer_line": "A = ___ B = ___ A ___ B",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -5478,7 +5477,17 @@
        "answer": "6; 2; 6; 2; 16",
        "accept": [
         "6; 2; 6; 2; 16",
-        "6, 2, 6, 2, 16"
+        "2; 2; 6; 6; 16",
+        "2; 6; 2; 6; 16",
+        "2; 6; 6; 2; 16",
+        "6; 2; 2; 6; 16",
+        "6; 6; 2; 2; 16",
+        "6, 2, 6, 2, 16",
+        "2, 2, 6, 6, 16",
+        "2, 6, 2, 6, 16",
+        "2, 6, 6, 2, 16",
+        "6, 2, 2, 6, 16",
+        "6, 6, 2, 2, 16"
        ],
        "paper_answer": "6 + 2 + 6 + 2 = 16 cm",
        "answer_full": "6 + 2 + 6 + 2 = 16 cm",
@@ -5718,14 +5727,16 @@
         "3.MD.C.7.A"
        ],
        "prompt": "Find the area.",
-       "form_prompt": "Find the area. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the area. The rectangle is 7 cm long and 2 cm wide. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "2; 7; 14",
        "accept": [
         "2; 7; 14",
-        "2, 7, 14"
+        "7; 2; 14",
+        "2, 7, 14",
+        "7, 2, 14"
        ],
        "paper_answer": "2 × 7 = 14 square cm",
        "answer_full": "2 × 7 = 14 square cm",
@@ -5869,12 +5880,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "18",
+       "answer": "24",
        "accept": [
-        "18"
+        "24"
        ],
-       "paper_answer": "18 cm",
-       "answer_full": "18 cm",
+       "paper_answer": "24 cm",
+       "answer_full": "24 cm (6 sides)",
        "points": 1,
        "help": "Find the perimeter.",
        "read_aloud": "Find the perimeter.",
@@ -5893,7 +5904,7 @@
         "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
         "slug": "g3-perimeter-of-rectilinear-shapes",
         "week": "W22",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "lab"
        },
        "how": "as in the lesson, no number to change",
@@ -5917,14 +5928,18 @@
         "3.MD.C.5"
        ],
        "prompt": "Look at shapes A and B. Circle True or False for each one.",
-       "form_prompt": "Look at shapes A and B. Circle True or False for each one.",
+       "form_prompt": "Look at shapes A and B. True or False? A has an area of 8 square units. (a) ___ B has an area of 6 square units. (b) ___ A has a greater area than B. (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "True",
+       "answer": "True; False; True",
        "accept": [
-        "True",
-        "true"
+        "True; False; True",
+        "true; false; true",
+        "T; F; T",
+        "True, False, True",
+        "true, false, true",
+        "T, F, T"
        ],
        "paper_answer": "True",
        "answer_full": "True. False (B is 5). True.",
@@ -5970,13 +5985,16 @@
         "3.NF.A.3.B"
        ],
        "prompt": "Use the fraction wall to complete the family.",
-       "form_prompt": "Use the fraction wall to complete the family.",
+       "form_prompt": "Use the fraction wall to complete the family. 1/5 = (a) ___/10 = (b) ___/15 Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/5 = 2/10 = 3/15",
+       "answer": "2; 3",
        "accept": [
-        "1/5 = 2/10 = 3/15"
+        "2; 3",
+        "2/10; 3/15",
+        "2, 3",
+        "2/10, 3/15"
        ],
        "paper_answer": "1/5 = 2/10 = 3/15",
        "answer_full": "1/5 = 2/10 = 3/15",
@@ -6298,7 +6316,9 @@
        "answer": "5; 7; 35",
        "accept": [
         "5; 7; 35",
-        "5, 7, 35"
+        "7; 5; 35",
+        "5, 7, 35",
+        "7, 5, 35"
        ],
        "paper_answer": "5 × 7 = 35 square m",
        "answer_full": "5 × 7 = 35 square m",
@@ -7228,8 +7248,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "Shade up to the 3rd mark",
-       "answer_full": "Shade up to the 3rd mark (950 mL).",
+       "paper_answer": "Shade to just below the 1 L mark (950 mL).",
+       "answer_full": "Shade to just below the 1 L mark (950 mL).",
        "points": 1,
        "help": "Shade the jug to show 950 mL.",
        "read_aloud": "Shade the jug to show 950 mL.",
@@ -7494,12 +7514,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "730",
+       "answer": "750",
        "accept": [
-        "730"
+        "750"
        ],
-       "paper_answer": "730 g",
-       "answer_full": "730 g",
+       "paper_answer": "750 g",
+       "answer_full": "750 g",
        "points": 1,
        "help": "Read the mass. How many g?",
        "read_aloud": "Read the mass. How many g?",
@@ -8376,17 +8396,16 @@
         "3.G.A.2"
        ],
        "prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
-       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
+       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part? (a) ___ (type equal or not equal) (b) ___ (type a fraction with a /) Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "not equal",
-        "equal"
-       ],
-       "answer": "Equal: 4 squares each",
+       "kind": "text",
+       "choices": [],
+       "answer": "equal; 1/3",
        "accept": [
-        "Equal: 4 squares each",
-        "equal: 4 squares each"
+        "equal; 1/3",
+        "yes; 1/3",
+        "equal, 1/3",
+        "yes, 1/3"
        ],
        "paper_answer": "Equal: 4 squares each",
        "answer_full": "Equal: 4 squares each. 3 equal parts: each is 1/3 of the area.",
@@ -8600,24 +8619,32 @@
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "Write 2 attributes of this shape.",
-       "form_prompt": "Write 2 attributes of this shape. It has (a) ___ sides. It has (b) ___ pair of parallel sides. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "form_prompt": "Luay says: “It has 4 equal sides, so it is a square.” True or False? (a) ___ Explain. It is a (b) ___. It has no right angles. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4; 1",
+       "answer": "False; rhombus",
        "accept": [
-        "4; 1",
-        "4, 1"
+        "False; rhombus",
+        "false; rhombus",
+        "F; rhombus",
+        "False; parallelogram",
+        "false; parallelogram",
+        "False, rhombus",
+        "false, rhombus",
+        "F, rhombus",
+        "False, parallelogram",
+        "false, parallelogram"
        ],
-       "paper_answer": "4 sides; 1 pair of parallel sides",
-       "answer_full": "4 sides; 1 pair of parallel sides",
+       "paper_answer": "False",
+       "answer_full": "False. It is a rhombus.",
        "points": 1,
-       "help": "Write 2 attributes of this shape.",
-       "read_aloud": "Write 2 attributes of this shape.",
+       "help": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "read_aloud": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
        "model_boxes": false,
-       "answer_line": "It has ___ sides. It has ___ pair of parallel sides.",
-       "scoring": "teacher",
+       "answer_line": "True False It is a ___ . It has no right angles.",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -8630,11 +8657,11 @@
         "url": "/lessons/g3-quadrilaterals/",
         "slug": "g3-quadrilaterals",
         "week": "W32",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": "qshape"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, charts (Statistics and Data): problems that READ a bar chart, a block diagram, a
+/* Elementary Math: Regenerate engine, charts (Statistics and Data): problems that READ a bar chart, a block diagram, a
  * pictogram or tally marks / a tally chart.
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
@@ -247,7 +247,8 @@
     var slots = Math.max(5, Math.ceil(most - 1e-9));
     if (S.f === 'r') {
       // rows (pic_graph): the label column, one row per category, the key under it
-      var lw = S.lw || 120, rh = S.rh || s + 18, gap = s * 0.22, Wd = Math.max(S.w || 0, lw + 20 + slots * (s + gap) + 12), y;
+      // the label column fits its longest label ("Monday", "Team A" crossed the line at 120; 22 Dec audit)
+      var lw = Math.max(S.lw || 120, Math.round(Math.max.apply(null, cats.map(function (c) { return String(c).length; })) * fs * 0.58 + 22)), rh = S.rh || s + 18, gap = s * 0.22, Wd = Math.max(S.w || 0, lw + 20 + slots * (s + gap) + 12), y;
       cats.forEach(function (c, i) {
         y = 6 + i * rh;
         b += '<rect x="4" y="' + y + '" width="' + (Wd - 8) + '" height="' + rh + '" fill="white" stroke="' + INK + '" stroke-width="2"/>';
@@ -392,7 +393,7 @@
   // reading one category: the words a teacher says, for the steps
   function readStep(P, sc, cats, vals, i) {
     var c = cats[i], v = vals[i];
-    if (P.kind === 'bar' && P.S.f === 'k') return { text: 'Count the blocks for ' + c + '.', change: c + ': ' + fmtv(v), say: 'Count the colored blocks, or read the scale at the top.' };
+    if (P.kind === 'bar' && P.S.f === 'k') return { text: 'Count the blocks for ' + c + '.', change: c + ': ' + fmtv(v), say: 'Count the colored blocks, or read the scale.' };
     if (P.kind === 'bar') {
       if (between(P, sc, v)) {
         var lo = Math.floor(v / sc.step) * sc.step, hi = lo + sc.step;
@@ -435,7 +436,7 @@
         core.choices = { style: P.ch === 'list' ? 'list' : 'circle', items: items, right: ri0, why: items.map(whyOf) };
         steps.push({ text: most ? 'Find the biggest amount.' : 'Find the smallest amount.', change: order.slice(0, 2).map(function (i) { return cats[i] + ' ' + fmtv(vals[i]); }).join(', '), say: most ? 'Look for the longest bar or row.' : 'Look for the shortest bar or row.' });
         steps.push({ text: 'Check the next one.', change: fmtv(vals[order[0]]) + (most ? ' > ' : ' < ') + fmtv(vals[order[1]]), say: 'Compare the two closest ones on the scale.' });
-        steps.push({ text: 'Circle the answer.', change: cats[right], say: cats[right] + (most ? ' has the most.' : ' has the least.') });
+        steps.push({ text: 'Circle the answer.', change: cats[right], say: cats[right].charAt(0).toUpperCase() + cats[right].slice(1) + (most ? ' has the most.' : ' has the least.') });
         core.ans = [cats[right]]; core.steps = steps;
         core.mistake = cats[order[1]] + ' = ' + whyOf(cats[order[1]]) + '.';
         return core;
@@ -470,7 +471,7 @@
         var sv = v.idx.map(function (i) { return vals[i]; });
         ans = sumOf(sv);
         v.idx.forEach(function (i) { steps.push(readStep(P, sc, cats, vals, i)); });
-        steps.push({ text: 'Add them.', change: sv.map(fmtv).join(' + ') + ' = ' + fmtv(ans), say: 'In all means add.' });
+        steps.push({ text: 'Add them.', change: sv.map(fmtv).join(' + ') + ' = ' + fmtv(ans), say: / or /.test(q) && !/in all/i.test(q) ? 'Count every child who chose one of them: add.' : 'In all means add.' });
         var rest0 = cats.map(function (c, i) { return i; }).filter(function (i) { return v.idx.indexOf(i) < 0; });
         wrong = [[sv.length === 2 ? Math.abs(A - B) : ans - sv[sv.length - 1], sv.length === 2 ? 'subtracted, not added' : 'left one out'], [tot, 'added every ' + (P.kind === 'pict' ? 'row' : 'bar')], [rest0.length ? ans + vals[rest0[0]] : ans + 1, 'added one more']];
       } else {

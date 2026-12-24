@@ -4,11 +4,10 @@
     python3 render_strand_test.py multiplication-division-operations    # some strands (by pathway slug)
     python3 render_strand_test.py --check-only                          # the item gate only
 
-Given at the start of each strand: on day 1 of the first domain block of the year that teaches a lesson of the strand
+Given before the strand is first taught (Tim, 22 Dec); items.json lists the first domain block that teaches the strand
 (from lessons/_kit/assess/sequence.json; QUESTIONS 1). One section per grade rung of the strand pathway, PK4 to Grade 5,
-3 questions each, pass a grade with 2 of 3. The student starts 3 grades below their own grade (PK4 at the lowest), goes
-down a grade while the first grade is missed, then climbs and stops after 2 grades missed in a row
-(tests/placement.climb). Generally 3 or more grades below goes to the pathway; the teacher decides (QUESTIONS 7).
+3 questions each, pass a grade with 2 of 3. Every student starts at PK4, climbs, and stops after the first grade with
+0 or 1 right, like the other 7 strands (Tim, 22 Dec; tests/placement.given_by_stop_rule). Generally 3 or more grades below goes to the pathway; the teacher decides (QUESTIONS 7).
 
 Items: the critical steps of each grade rung (render_rung_test.step_lessons: real lesson problems with the lesson's own
 picture helper and new numbers; too few critical steps: the rung's prerequisites, then its core steps), 3 steps
@@ -45,7 +44,7 @@ YOUNG = {'PK', 'K', 'G1', 'G2'}     # bare sums keep the lesson's answer boxes: 
 def plan_grade(s, r, drop=()):
     g = r['grade']
     R = dict(sid=s['id'], strand=s['name'], name=s['name'], grade=g, steps=r['steps'], slug=f'strand-{s["id"]}', uid=f'STRAND.{s["id"]}.{g}')
-    RR.register(R['uid'], R, 'strand', 'Strand placement test', R['slug'])
+    RR.register(R['uid'], R, 'strand', 'Strand assessment', R['slug'])
     RU.SALT = f'strand|{R["uid"]}|'
     steps = r['steps']
     crit = [st for st in steps if st.get('critical')]
@@ -212,11 +211,11 @@ def booklet(s, grades, form, key):
     secs = []
     for G in grades:
         g = G['grade']
-        hint = 'Stop after 2 grades missed in a row.' if key else '3 questions.'
+        hint = 'Stop after the first grade with 0 or 1 right.' if key else '3 questions.'
         secs.append(('sec-grade', RU.GNAME[g], hint, RT.GRADE_COLOR[g], G['forms'][form]))
-    title = f'Strand placement test: {H.escape(s["name"])}'
-    sub = f'<span class="frm">{FORM_NAME[form]}</span>{RU.GNAME[grades[0]["grade"]]} to {RU.GNAME[grades[-1]["grade"]]} · Awsaj Academy'
-    foot = f'Strand placement test · {H.escape(s["name"])} · {FORM_NAME[form]} · Awsaj Academy'
+    title = f'Strand assessment: {H.escape(s["name"])}'
+    sub = f'<span class="frm">{FORM_NAME[form]}</span>{RU.GNAME[grades[0]["grade"]]} to {RU.GNAME[grades[-1]["grade"]]}'
+    foot = f'Strand assessment · {H.escape(s["name"])} · {FORM_NAME[form]}'
     score = ''.join(f'<span class="sc"><b>{G["grade"]}</b> <span class="sbox"></span>/ {len(G["forms"][form])}</span>' for G in grades)
     return RR.page_html(grades[0]['R']['uid'], SCALE, title, sub, foot, secs, key, True, score + '<span class="ra">Read any question aloud.</span>')
 
@@ -233,26 +232,20 @@ def notes(s, grades, form):
     head = ('<tr><th style="width:7mm">#</th><th style="width:9mm">Grade</th><th style="width:26mm">Answer</th><th style="width:36mm">Counts as right</th>'
             '<th style="width:20mm">CCSS</th><th style="width:52mm">Source lesson (problem)</th><th>Read-aloud line</th></tr>')
     have = [G['grade'] for G in grades]
-    starts = ', '.join(f'{RU.GNAME[sg] if sg != "PK" else "K"} → {RU.GNAME[next((x for x in have if PL.NUM[x] >= PL.NUM[PL.start_grade(sg)]), have[-1])]}'
-                       for sg in ('K', 'G1', 'G2', 'G3', 'G4', 'G5'))
-    fb = first_blocks(s)
-    when = '; '.join(f'{g} {H.escape(b)}' for g, b in fb.items()) or 'the first block of the strand'
-    lead = (f'<p class="lead"><b>{FORM_NAME[form]}.</b> One placement check per strand, given <b>on day 1 of the first domain block that uses '
-            f'the strand</b>: {when}. Use Form A, and Form B for a second check later. About 3 to 4 minutes per grade; no timer, no calculator.</p>'
-            f'<ul class="rules"><li><b>Where to start: 3 grades below the student\'s grade</b> (PK4 at the lowest). Student grade → first section: {starts}. '
-            f'If the student misses the first section, go down one grade at a time until they pass one (or reach the first section).</li>'
-            f'<li><b>Pass a grade:</b> 2 of 3 right. <b>Climb</b> one grade at a time. <b>Stop rule:</b> stop after <b>2 grades missed in a row</b> '
-            f'(0 or 1 right in each). The paper shows every grade; mark only the grades given.</li>'
-            f'<li><b>Working level</b> = the lowest grade missed. <b>3 or more grades below</b> the student\'s grade: generally the pathway for this strand, '
-            f'starting at the working level step; within 2 grades: grade level with support. The teacher decides (class, student, grouping).</li>'
+    lead = (f'<p class="lead"><b>{FORM_NAME[form]}.</b> Give the strand assessment before the strand is first taught. '
+            f'Use Form A, and Form B for a second check later. About 3 to 4 minutes per grade; no timer, no calculator.</p>'
+            '<ul class="rules"><li><b>Where to start:</b> every student starts at PK4 and climbs one grade at a time.</li>'
+            '<li><b>Pass a grade:</b> 2 of 3 right. <b>Stop rule:</b> stop after <b>the first grade with 0 or 1 right</b>. The paper shows every grade, and a student may stop when it gets hard.</li>'
+            '<li><b>Secure at</b> = the highest grade passed from PK4 up. <b>Start at</b> = the next grade. <b>3 or more grades below</b> the student\'s grade: generally '
+            'the pathway for this strand, starting at that grade; within 2 grades: grade level with support. The teacher decides (class, student, grouping).</li>'
             f'<li>Read any question aloud (the line is below). Point to the pictures; do not read out numbers that are only in a picture.</li>'
             f'<li>Every question is a problem from a key (critical) step of that grade on the strand pathway, drawn the same way, with new numbers.</li></ul>')
     cols = ''.join(f'<th>{g}<br>/ 3</th>' for g in have)
     body = ''.join(f'<tr><td class="nm"></td><td></td>{"<td></td>" * (len(have) + 2)}</tr>' for _ in range(18))
-    rec = (f'<div class="pg"><h1>Strand placement test: {H.escape(s["name"])} · {FORM_NAME[form]}: class record<small>Right out of 3 per grade given; '
-           f'stop after 2 grades missed in a row. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student '
-           f'(first name or number)</th><th>Grade</th>{cols}<th>Working level</th><th>Grades below</th></tr>{body}</table></div>')
-    return (f'<h1>Strand placement test: {H.escape(s["name"])} · {FORM_NAME[form]} · Key<small>strand assessment · start and stop rules, answers, '
+    rec = (f'<div class="pg"><h1>Strand assessment: {H.escape(s["name"])} · {FORM_NAME[form]}: class record<small>Right out of 3 per grade given; '
+           f'stop after the first grade with 0 or 1 right. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student '
+           f'(first name or number)</th><th>Grade</th>{cols}<th>Start at</th><th>Grades below</th></tr>{body}</table></div>')
+    return (f'<h1>Strand assessment: {H.escape(s["name"])} · {FORM_NAME[form]} · Key<small>strand assessment · start and stop rules, answers, '
             f'CCSS, source lessons, read-aloud</small></h1>{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
 
 
@@ -265,10 +258,10 @@ def items_json(s, grades, images, F):
                     step=it['step'], step_title=it['step_title'], role=it['role'], how=it['how'],
                     source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/', problem=it['source']))
     return dict(about='Strand placement test (strand assessment) items for the Forms generator: blank items and keys only. One section per grade '
-                      'rung; 3 items each; pass 2 of 3; start 3 grades below the student\'s grade, stop after 2 grades missed in a row '
+                      'rung; 3 items each; pass 2 of 3; start at PK4, stop after the first grade with 0 or 1 right '
                       '(applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. '
                       'Built by lessons/_kit/render_strand_test.py.',
-                strand=s['name'], slug=s['id'], pass_mark=PL.PASS, start_below=PL.START_BELOW, stop_missed=PL.STOP_MISSED,
+                strand=s['name'], slug=s['id'], pass_mark=PL.PASS, start=PL.LEVELS[0], stop_missed=1,
                 grades=[G['grade'] for G in grades], first_blocks=first_blocks(s),
                 normalize=['strip', 'lowercase', 'collapse_spaces', 'remove_commas_in_numbers', 'unicode_fractions', 'units_long_or_short', 'money_QR_either_side'],
                 paper={f: f'strand-{s["id"]}/{f}.pdf' for f in 'AB'},
@@ -291,6 +284,7 @@ def build_strand(s, grades, F, fc, report):
     images = RU.export_images(grades[0]['R']['uid'], byid, fc)
     files['images'] = f'strand-{s["id"]}/img/'; files['image_count'] = sum(1 for v in images.values() if v)
     json.dump(items_json(s, grades, images, F), open(os.path.join(d, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    import fix_test_keys as TK; TK.fix_built(d)     # corrections found when every question was solved fresh (22 Dec)
     files['items'] = f'strand-{s["id"]}/items.json'
     return files
 
@@ -309,7 +303,7 @@ def write_index(done, layout):
     for u in U['units']: units.setdefault(u['strand_slug'], {}).setdefault(u['grade'], []).append(u['unit'])
     data['strand_tests'] = dict(layout_by_strand={k: v for k, v in lay.items() if k in order},
                                 about='Strand placement tests (strand assessments), one per strand of the pathway, Forms A and B, one section per grade rung, '
-                                      '3 items per grade from its critical steps; start 3 grades below, stop after 2 grades missed in a row. Built by '
+                                      '3 items per grade from its critical steps; start at PK4, stop after the first grade with 0 or 1 right. Built by '
                                       'lessons/_kit/render_strand_test.py from lessons/intervention/pathways.json. units: the Strand Map units of each '
                                       'strand by grade (units.json), for the unit assessment links on the pathway pages.',
                                 generated=time.strftime('%Y-%m-%d'), units=units,

@@ -26,7 +26,9 @@
   "fc23ae9d02": "The *tens word*, / then the ones word. / A hyphen joins them. | 80 is eighty. / 7 is seven. / 87 is [eighty-seven].",
   "cb71fc5bfc": "Forty is *4 tens*. / Two is 2 ones. | Forty-two is [42]. / I circle [b)].",
   "120cfe54bd": "Some tens words / are *special*. / I check the word bank. | The right ones are / [forty] and [twenty].",
-  "154098436f": "57 is 5 tens, 7 ones. / 5 tens is *fifty*. | 57 is [fifty-seven], / not five-seven. / It is [false].",
-  "cfbe9edd1a": "Ninety is *9 tens*. / One is 1 one. | Ninety-one / is [91]."
+  "154098436f": "57 is 5 tens, 7 ones. / 5 tens is *fifty*. | 57 is [fifty-seven], / [not five-seven]. / It is [false].",
+  "cfbe9edd1a": "Ninety is *9 tens*. / One is 1 one. | Ninety-one / is [91].",
+  "4f4fe2a0cb": "A row is *1 ten*. / Count tens, then ones. | 10, 20, 30, 40. / Then 7 more. / There are [47] cubes.",
+  "9d0101c488": "After 49 / comes *50*. | 50 is [fifty], / not forty-ten. / It is [false]."
  }
 }

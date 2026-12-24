@@ -116,7 +116,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will sort things into groups, count each group and find the total."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · K.MD.B.3, K.CC.B.5"
+L["guide_src"] = "Our custom guide (Guide D format) · K.MD.B.3, K.CC.B.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We sort things into groups that are the same, count each group, and add the groups to find the total: “There are ___ apples. There are ___ cars. The total is ___.”</p>
@@ -173,7 +173,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we sort stars by color.", steps=["Count the yellow stars: 5.", "Count the red stars: 3.", "Count on from 5: 6, 7, 8.", "Write the total: 8."],
         tools=[{"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}], point="Sort by color.", say="“Same color, same group.”", student="“There are 5 yellow. There are 3 red. The total is 8.”",
-        ell="Partners say the stem together.", tier2="Give yellow and red counters to sort.", watch="Writing the colors the wrong way round. Response: “Read the row: yellow.”"),
+        ell="Partners say the stem together.", tier2="Give yellow and red counters to sort.", watch="Writing the colors the wrong way around. Response: “Read the row: yellow.”"),
     _gd(intro="In this problem we count cookies and balls.", steps=["Count the cookies: 6.", "Count the balls: 4.", "Count on from 6: 7, 8, 9, 10.", "Write the total: 10."],
         tools=[{"k": "tenframe", "count": 10}, {"k": "counters", "n": 10}], point="Count each hoop; find the total.", say="“Start at 6. Count on 4.”", student="“The total is 10.”",
         ell="Frame: “There are 6 cookies.”", tier2="Fill a ten frame: 6 one color, 4 another.", watch="Starting again from 1. Response: “Start at 6. Count on.”"),
@@ -329,7 +329,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count backwards from 15.", steps=["Say 15, 14, 13.", "1 less each time.", "Write 12."],
         point="Counting back, each number is 1 less.", ell="Frame: “15, 14, 13, 12.”", tier2="Point back along a number track.",
         watch="Writing 14 or 21. Response: “Back is 1 less.”", tools=[NT(15, 10, hide=[12], marker=13)],
-        support=S(["Build a tower of 15 cubes.", "Take 1 off each time: 14, 13, 12."], ["Draw the track 15, 14, 13, ___.", "Hop back 1 box: 12."], "“Back 1 box is 1 less.”", [NT(15, 10, hide=[12], marker=13)])),
+        support=S(["Build a tower of 15 cubes.", "Take 1 off each time: 14, 13, 12."], ["Draw the track 15, 14, 13, ___.", "Jump back 1 box: 12."], "“Back 1 box is 1 less.”", [NT(15, 10, hide=[12], marker=13)])),
     _gd(intro="In this box we count a full ten frame and 6 more.", steps=["A full ten frame is 10.", "Count on 6: 11, 12, 13, 14, 15, 16.", "Write 16."],
         point="10 and 6 more is 16: 1 ten and 6 ones.", ell="Frame: “10 and 6 is 16.”", tier2="Fill 2 ten frames with counters.",
         watch="Counting all from 1 or writing 61. Response: “Start at 10. Count on.”", tools=[{"k": "tenframe", "frames": 2, "count": 10, "count2": 6}],

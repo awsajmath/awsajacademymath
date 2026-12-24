@@ -203,7 +203,7 @@ SUP = {
     "wedo": [SP(["Lay 2 paper corners side by side: a straight line, 180°.", "The angle is a bit less."], ["Draw the straight line on the angle.", "The gap is small: about 165°."], "“Nearly straight, so a bit less than 180.”", [AN(165), AN(180)]),
              SP([PC, "The angle is just a bit wider."], ["Draw the 90° line. The extra part is thin."], "“Just more than 90: about 100.”", [AN(100), AN(90)]),
              SP([PC, "The angle fits inside: acute."], ["Draw the 90° line. The angle is much smaller."], "“Acute is less than 90, so 150 is not right.”", [AN(30), AN(150)]),
-             SP(["Lay 3 paper corners round the point: 270°.", "The angle is a bit less."], ["Shade the side with the arc.", "Count right angles: almost 3."], "“Nearly 3 right angles: about 260.”", [AN(260), AN(270)])],
+             SP(["Lay 3 paper corners around the point: 270°.", "The angle is a bit less."], ["Shade the side with the arc.", "Count right angles: almost 3."], "“Nearly 3 right angles: about 260.”", [AN(260), AN(270)])],
     "youdo": [SP(["Fold a paper corner in half (45°).", "The angle is a bit smaller."], ["Draw a 45° line. The angle is just inside it."], "“A bit less than 45: about 40.”", [AN(40), AN(45)]),
               SP([PC, "The angle is wider, but not half a corner wider."], ["Draw 90° and 135° lines. It is between them."], "“Between 90 and 135: about 120.”", [AN(120), AN(135, split=90)]),
               SP(["Hold the paper corner: the angle is a tiny gap."], ["Compare with a 45° drawing: much smaller."], "“A tiny turn: about 10.”", [AN(10), AN(45)]),

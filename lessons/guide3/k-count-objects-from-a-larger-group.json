@@ -23,8 +23,8 @@
   {"n": 21, "say": "Let's circle 6 cars.", "ask": "Can you circle 6 cars?", "look_for": {"right": "6 cars circled; 6", "mistake": "Circles all 9 cars."}},
   {"n": 22, "say": "Let's circle 2 frogs and count the rest.", "ask": "How many frogs are not circled?", "look_for": {"right": "2 circled; 4 not circled", "mistake": "Writes 6: counts all the frogs."}},
   {"n": 23, "say": "Let's circle 4 balls and count the rest.", "ask": "How many balls are not circled?", "look_for": {"right": "4 circled; 5 not circled", "mistake": "Writes 9: counts all the balls."}},
-  {"n": 24, "say": "Let's count the bears and write the number.", "ask": "What is the number?", "look_for": {"right": "6", "mistake": "Starts again at 1 on row 2."}},
-  {"n": 25, "say": "Ebtisam must circle 5 frogs, but circles 1.", "ask": "Is Ebtisam right?", "look_for": {"right": "False. Circle a group of 5 frogs.", "mistake": "Circles True: thinks 1 frog is enough."}},
+  {"n": 24, "say": "Let's count the frogs and write the number.", "ask": "What is the number?", "look_for": {"right": "8", "mistake": "Starts again at 1 on row 2."}},
+  {"n": 25, "say": "Ebtisam must circle 6 bears, but circles 1.", "ask": "Is Ebtisam right?", "look_for": {"right": "False. Circle a group of 6 bears.", "mistake": "Circles True: thinks 1 bear is enough."}},
   {"n": 26, "say": "Noor must count out 4 but takes all the cubes.", "ask": "Is it true or false?", "look_for": {"right": "False. Noor needs only 4 cubes.", "mistake": "Circles True: thinks taking all the cubes is fine."}},
   {"n": 27, "say": "Let's count apples and write the number.", "ask": "What is the number?", "look_for": {"right": "7", "mistake": "Writes 4 (one row)."}}
  ]}

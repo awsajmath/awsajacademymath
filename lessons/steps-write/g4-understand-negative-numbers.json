@@ -31,16 +31,17 @@
  "warm-1": {
   "goal": "We find: 6.47 rounded to the nearest whole number.",
   "steps": [
-   "6.47 is between 6 and 7.",
-   "Mark halfway: 6.5.",
-   "6.47 is before halfway.",
-   "6.47 is nearer 6 than 7.",
+   "Circle the ones digit: 6.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The ones digit stays the same: 6.",
+   "Every digit to the right of the ones becomes 0. We leave them off.",
    "So 6.47 rounds to 6."
   ],
   "why": "6.47 is before halfway, 6.5, so it is nearer 6.",
   "say": [
-   "6.47 is between 6 and 7.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "6.47 rounds to 6."
   ],
   "answer": "6.47 rounds to 6."
@@ -61,7 +62,8 @@
    "The temperature is −5 °C."
   ],
   "answer": "−5 °C",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "crop": [-6, -32, 616, 212], "marks": [["ring", 223.34, 88, 48, 50], ["ring", 308.0, 88, 40, 50], ["path", "M328 28Q308 -8 288 28", "g"], ["path", "M288 28Q268 -8 247 28", "g"]]}, [{"k": "own", "h": 200, "crop": [-6, -32, 616, 212], "marks": [["ring", 223.34, 88, 48, 50], ["ring", 308.0, 88, 40, 50], ["path", "M328 28Q308 -8 288 28", "g"], ["path", "M288 28Q268 -8 247 28", "g"]]}, {"k": "eq", "rows": ["2 °C ÷ 2 = 1 °C"]}], {"k": "own", "crop": [-6, -32, 616, 212], "marks": [["path", "M328 28Q308 -8 288 28", "g"], ["path", "M288 28Q268 -8 247 28", "g"], ["path", "M247 28Q227 -8 207 28", "g"], ["path", "M207 28Q187 -8 167 28", "g"], ["path", "M167 28Q147 -8 126 28", "g"], ["t", 307.83500000000004, -6, "1", "g", 22], ["t", 267.505, -6, "2", "g", 22], ["t", 227.175, -6, "3", "g", 22], ["t", 186.845, -6, "4", "g", 22], ["t", 146.51500000000001, -6, "5", "g", 22]]}, {"k": "own", "crop": [-6, -32, 616, 212], "marks": [["path", "M328 28Q308 -8 288 28", "g"], ["path", "M288 28Q268 -8 247 28", "g"], ["path", "M247 28Q227 -8 207 28", "g"], ["path", "M207 28Q187 -8 167 28", "g"], ["path", "M167 28Q147 -8 126 28", "g"], ["t", 307.83500000000004, -6, "1", "g", 22], ["t", 267.505, -6, "2", "g", 22], ["t", 227.175, -6, "3", "g", 22], ["t", 186.845, -6, "4", "g", 22], ["t", 146.51500000000001, -6, "5", "g", 22], ["line", 126.35000000000002, 80, 126.35000000000002, 136, "b"], ["t", 126.35000000000002, 158, "−5 °C", "b", 34]]}]
  },
  "ido-0": {
   "goal": "We find: the temperature on the thermometer.",
@@ -151,47 +153,48 @@
  "ido-1": {
   "goal": "We find: the missing numbers on the line.",
   "steps": [
-   "Read the numbers: −4, −2, 0, 1, 2, 3. Each mark is 1 more.",
-   "1 less than 0 is −1.",
-   "1 less than −2 is −3.",
-   "1 less than −4 is −5.",
-   "So the missing numbers are −1, −3, −5."
+   "Read the numbers you know: −4, −2, 0, 1, 2, 3.",
+   "Each mark is 1 more than the mark to its left.",
+   "Fill each box from the mark next to it: 1 more going right, 1 less going left.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −5, −4, −3, −2, −1, 0, 1, 2, 3. The missing numbers are −1, −3 and −5."
   ],
-  "why": "Left of 0 the numbers go −1, −2, −3, and each mark is 1 less going left.",
+  "why": "Each mark is 1 more than the mark to its left, on both sides of 0.",
   "say": [
-   "Left of 0",
-   "is negative.",
-   "−1, −3, −5."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1, −3 and −5."
   ],
   "answer": "−1, −3, −5"
  },
  "pre-0": {
   "goal": "We find: the next number after 3, 2, 1.",
   "steps": [
-   "Each number is 1 less than the number before.",
-   "Jump back 1 from 1.",
-   "So the next number is 0."
+   "3, 2, 1: the numbers go down 1 for each box.",
+   "Count down 1 from 1.",
+   "So 3, 2, 1, 0. The next number is 0."
   ],
-  "why": "1 less than 1 is 0.",
+  "why": "Each number is 1 less than the one before, even past 0.",
   "say": [
-   "I count back",
-   "1 each time.",
-   "1 less than 1 is 0."
+   "I count 1 at a time.",
+   "Do not skip 0.",
+   "The number is 0."
   ],
   "answer": "0"
  },
  "wedo-1": {
   "goal": "We find: the missing numbers on a line that counts in 2s.",
   "steps": [
-   "Read the numbers: −10, −8, −4, 0, 2. Each mark is 2 more.",
-   "2 more than −8 is −6.",
-   "2 less than 0 is −2.",
-   "So the missing numbers are −6 and −2."
+   "Read the numbers you know: −10, −8, −4, 0, 2, 4, 6.",
+   "Each mark is 2 more than the mark to its left.",
+   "Fill each box from the mark next to it: 2 more going right, 2 less going left.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −10, −8, −6, −4, −2, 0, 2, 4, 6. The missing numbers are −2 and −6."
   ],
-  "why": "The line counts in 2s, so each box is 2 more than the mark to its left.",
+  "why": "Each mark is 2 more than the mark to its left, on both sides of 0.",
   "say": [
-   "The line counts in 2s.",
-   "2 less than 0 is −2.",
+   "The step is 2.",
+   "Keep the same jump past 0.",
    "−2 and −6."
   ],
   "answer": "−2, −6"
@@ -199,50 +202,268 @@
  "youdo-2": {
   "goal": "We find: the next 2 numbers after 2, 1, 0.",
   "steps": [
-   "Each number is 1 less than the number before.",
-   "1 less than 0 is −1.",
-   "1 less than −1 is −2.",
-   "So the next 2 numbers are −1, −2."
+   "Read the numbers you know in order: 2, 1, 0.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 2, 1, 0, −1, −2. The next 2 numbers are −1 and −2."
   ],
-  "why": "Counting back past 0, the numbers below 0 are negative.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "1 less than 0",
-   "is −1.",
-   "Then comes −2."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1 and −2."
   ],
-  "answer": "−1, −2"
+  "answer": "−1, −2",
+  "seePics": [-1, {"k": "line", "lo": -3, "hi": 3, "ask": [-1, -2], "jumps": [[2, 1, "− 1"], [1, 0, "− 1"]]}, -1, {"k": "cards", "items": ["2", "1", "0", "−?", "−?"], "w": 5}, {"k": "cards", "items": ["2", "1", "0", "?", "?"], "w": 5}]
  },
  "youdo-5": {
   "goal": "We find: the new temperature after 4 °C falls by 6 degrees.",
   "steps": [
-   "Start at 4 °C. Falls means go down.",
-   "Jump down 1 degree at a time. 4 jumps take you to 0.",
-   "6 is 4 and 2. Jump down 2 more: −2.",
-   "So the new temperature is −2 °C."
+   "Read the story two times.",
+   "Circle 4 and 6.",
+   "Start at 4 on the thermometer line. Falls means go down.",
+   "Jump down to 0 first: 4 jumps of 1 degree.",
+   "6 is 4 and 2. Jump down 2 more, 1 at a time, below 0.",
+   "So −1, −2. The new temperature is −2 °C."
   ],
-  "why": "4 jumps reach 0 and 2 more jumps go below 0, to −2.",
+  "why": "Down means count back. 4 jumps reach 0, then the rest go below 0.",
   "say": [
-   "I count back to 0,",
-   "then on.",
-   "2 more is −2.",
-   "It is −2 °C."
+   "I jump down to 0.",
+   "Then I jump past 0.",
+   "The new temperature is −2 °C."
   ],
   "answer": "−2 °C"
  },
  "youdo-6": {
   "goal": "We find: the difference between −3 °C and 4 °C.",
   "steps": [
-   "Mark −3 and 4 on the number line.",
-   "From −3 up to 0: 3 steps.",
-   "From 0 up to 4: 4 more steps.",
-   "So the difference is 3 + 4 = 7 degrees."
+   "Mark −3 and 4 on the thermometer.",
+   "Jump to 0. From −3 to 0 is 3 degrees.",
+   "From 0 to 4 is 4 degrees.",
+   "Add the 2 parts: 3 + 4.",
+   "So 3 + 4 = 7. The difference is 7 degrees."
   ],
-  "why": "We count to 0 and then on from 0, and add the 2 parts.",
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
   "say": [
-   "I jump to 0,",
-   "then on.",
-   "3 + 4 = 7 degrees."
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "3 + 4 = 7."
   ],
   "answer": "7 degrees"
+ },
+ "ido-2": {
+  "goal": "We decide: which temperature is colder.",
+  "steps": [
+   "Find −2 and −5 on the thermometer.",
+   "Lower on the thermometer is colder.",
+   "Point to the lower temperature.",
+   "So −5 °C is lower. Circle B: −5 °C."
+  ],
+  "why": "Lower on the thermometer means colder. Below 0, a bigger digit is colder.",
+  "say": [
+   "Lower is colder.",
+   "−5 °C is lower.",
+   "Circle B: −5 °C."
+  ],
+  "answer": "B: −5 °C"
+ },
+ "pre-2": {
+  "goal": "We find: 23 − 23.",
+  "steps": [
+   "Start with 23.",
+   "Take away all 23. Nothing is left.",
+   "So 23 − 23 = 0."
+  ],
+  "why": "A number take away itself leaves nothing.",
+  "say": [
+   "Take away all of it.",
+   "Nothing is left. Zero."
+  ],
+  "answer": "23 − 23 = 0.",
+  "pic": {
+   "fp": "yjc3ys",
+   "see": [
+    ["Draw a bar of 23.", {"k": "bar", "rows": [{"top": "23", "parts": [[23, "23", "b"]]}]}],
+    ["Take away all 23. Cross out the whole bar.", {"k": "bar", "rows": [{"top": "23", "parts": [[23, "23", "b", "x"]]}]}],
+    ["So jump back 23 from 23. Write where you land.", {"k": "line", "lo": 0, "hi": 23, "step": 1, "ask": [0], "jumps": [[23, 0, "− 23"]], "lab": [23]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Laith right that −10 comes after 0?",
+  "steps": [
+   "Laith counts down in 1s: 2, 1, 0.",
+   "−10 is 10 below 0. That jump is too big.",
+   "The next number is 1 less than 0.",
+   "So circle False. After 0 comes −1."
+  ],
+  "why": "Counting down in 1s goes past 0 to the first number below 0.",
+  "say": [
+   "Count down in ones.",
+   "Two, one, zero, negative one."
+  ],
+  "answer": "False. After 0 comes −1.",
+  "pic": {
+   "fp": "681871",
+   "make": [
+    ["Put a number line on the floor. Stand on 2. Step back 1 each time: 2, 1, 0.", {"k": "line", "lo": -10, "hi": 2, "step": 1, "ask": [-1], "jumps": [[2, 1], [1, 0]], "lab": 1}],
+    ["Take 1 more step back from 0. Where are you now?", {"+": 1, "jumps": [[0, -1, "1 back"]]}],
+    ["Now walk to −10. Count the steps from 0: 10 steps.", {"+": 1, "jumps": [[0, -10, "10 steps"]]}]
+   ],
+   "see": [
+    ["Draw a number line that goes up and down. Numbers get smaller as you go down.", {"k": "line", "lo": -10, "hi": 2, "step": 1, "vert": true, "ask": [-1], "lab": 1}],
+    ["Laith counts 2, 1, 0. Each jump down is 1 less.", {"+": 1, "jumps": [[2, 1, "1 less"], [1, 0, "1 less"]]}],
+    ["Then Laith says −10. From 0 to −10 is a jump of 10, not 1.", {"+": 1, "jumps": [[0, -10, "10 less"]]}],
+    ["Jump down only 1 from 0. Look at the box: what number is there?", {"+": 1, "jumps": [[0, -1, "1 less"]]}],
+    ["So decide: is Laith right? Write the number that comes after 0.", {"k": "cards", "items": ["2", "1", "0", "?"]}]
+   ]
+  },
+  "fill": ["−1"]
+ },
+ "wedo-3": {
+  "goal": "We find: the coldest temperature.",
+  "steps": [
+   "4 °C is above 0. 0 °C is lower than 4 °C.",
+   "−1 °C is 1 below 0.",
+   "−8 °C is 8 below 0.",
+   "So the coldest is c) −8 °C."
+  ],
+  "why": "The furthest below 0 is the coldest.",
+  "say": [
+   "Below zero is colder than zero.",
+   "Furthest below zero is the coldest."
+  ],
+  "answer": "c) −8 °C is the coldest.",
+  "pic": {
+   "fp": "pzw6db",
+   "make": [
+    ["Put a paper number line on the table, from −10 to 6. Find 0.", {"k": "line", "lo": -10, "hi": 6, "step": 1, "ring": [0], "lab": 2}],
+    ["Put a counter on 4 and on 0. Put one on −1, 1 step left of 0.", {"k": "line", "lo": -10, "hi": 6, "step": 1, "pts": [[4, "", "o"], [0, "", "g"], [-1, "", "b"]], "lab": 2}],
+    ["Put a counter on −8, 8 steps left of 0. Which counter is furthest left?", {"+": 1, "pts": [[4, "", "o"], [0, "", "g"], [-1, "", "b"], [-8, "", "p"]]}]
+   ],
+   "see": [
+    ["Draw a thermometer. Up is warmer. Down is colder.", {"k": "line", "lo": -10, "hi": 6, "step": 1, "vert": true, "lab": 2}],
+    ["Mark 4 °C, above 0. Mark 0 °C.", {"+": 1, "pts": [[4, "b) 4", "o"], [0, "d) 0", "g"]]}],
+    ["Now go below 0. Mark −1 °C, 1 below. Mark −8 °C, 8 below.", {"+": 1, "pts": [[-1, "a) −1", "b"], [4, "b) 4", "o"], [-8, "c) −8", "p"], [0, "d) 0", "g"]]}],
+    ["So circle the lowest temperature.", {"k": "cards", "items": ["a) −1 °C", "b) 4 °C", "c) −8 °C", "d) 0 °C"], "w": 4}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: all the negative numbers.",
+  "steps": [
+   "a) −6 is less than 0. Yes.",
+   "b) 6 is more than 0. No.",
+   "c) 0 is not less than 0. No.",
+   "d) −12 is less than 0. Yes.",
+   "So circle a) −6 and d) −12."
+  ],
+  "why": "Negative numbers are less than 0. 0 is not negative.",
+  "say": [
+   "Negative means less than zero.",
+   "Zero is not negative."
+  ],
+  "answer": "a) −6 and d) −12 are negative.",
+  "pic": {
+   "fp": "u9zfd7",
+   "make": [
+    ["Put a number line on the floor. Stand on 0.", {"k": "line", "lo": -14, "hi": 8, "step": 2, "ring": [0], "lab": 2}],
+    ["Put the cards 6 and 0 on the line. Is 6 left or right of 0?", {"k": "line", "lo": -14, "hi": 8, "step": 2, "pts": [[6, "", "b"], [0, "", "g"]], "lab": 2}],
+    ["Put the cards −6 and −12 on the line. Are they left or right of 0?", {"+": 1, "pts": [[6, "", "b"], [0, "", "g"], [-6], [-12]]}]
+   ],
+   "see": [
+    ["Draw a number line. Find 0.", {"k": "line", "lo": -14, "hi": 8, "step": 2, "ring": [0], "lab": 2}],
+    ["Numbers less than 0 are negative. Shade the part left of 0. 0 is not in it.", {"k": "line", "lo": -14, "hi": 8, "step": 2, "shade": [[-14, 0, "b"]], "lab": 2}],
+    ["Mark the 4 numbers: −6, 6, 0 and −12.", {"+": 1, "pts": [[-6, "a)"], [6, "b)", "b"], [0, "c)", "g"], [-12, "d)"]]}],
+    ["So circle every number that is less than 0.", {"k": "cards", "items": ["a) −6", "b) 6", "c) 0", "d) −12"], "w": 4}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the number at A.",
+  "steps": [
+   "Start at 0.",
+   "A is to the left of 0. The number has a minus sign.",
+   "Count the jumps to the left: 1, 2, 3.",
+   "So A = −3."
+  ],
+  "why": "Numbers to the left of 0 are negative. Count how far they are from 0.",
+  "say": [
+   "Start at 0.",
+   "Count 3 to the left.",
+   "A is negative 3."
+  ],
+  "answer": "A = −3.",
+  "pic": {"fp": "1nmol1w", "make": [["Make a floor line with 0 in the middle. Stand on 0. Look for A.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "lab": [0, 1, 2, 3, 4, 5], "pts": [[-3, "A", "r"], [0, "you", "g"]]}], ["Take 1 step left, toward A. You are now less than 0. Which number is this?", {"k": "line", "lo": -5, "hi": 5, "step": 1, "lab": [0, 1, 2, 3, 4, 5], "pts": [[-3, "A", "r"]], "jumps": [[0, -1, "?"]]}], ["1 step left of 0 is −1. Walk on to A. Count each step.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "lab": [-1, 0, 1, 2, 3, 4, 5], "pts": [[-3, "A", "r"]], "jumps": [[0, -1, ""]]}]], "see": [["Look at the number line. Find 0. Find A.", {"k": "own", "marks": [["ring", 278, 76, 44, 90], ["ring", 116, 48, 49, 62], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}], ["Is A to the left of 0 or to the right of 0?", {"k": "own", "marks": [["line", 300, 74, 300, 120, "g"], ["t", 150, 34, "left", "g", 24], ["t", 450, 34, "right", "g", 24], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}], ["A is to the left. These numbers are less than 0. They have a minus sign.", {"k": "own", "marks": [["path", "M2,126 H274 V164 H2 Z", "g"], ["t", 150, 34, "less than 0", "g", 24], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}], ["Jump left from 0. The first jump lands on −1.", {"k": "own", "marks": [["path", "M298.0,80 Q273.4,42 249.8,80", "g"], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}], ["So jump on to A. Count the jumps. Write the number with its minus sign.", {"k": "own", "marks": [["path", "M298.0,80 Q273.4,42 249.8,80 M244.8,80 Q220.2,42 196.60000000000002,80", "g"], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}]], "write": [{"k": "own", "marks": [["ring", 278, 76, 44, 90], ["ring", 116, 48, 49, 62], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}, {"k": "own", "marks": [["line", 300, 74, 300, 120, "g"], ["t", 150, 34, "left", "g", 24], ["t", 450, 34, "right", "g", 24], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}, {"k": "own", "marks": [["path", "M298,82 Q273.4,46 249.8,82 M244.8,82 Q220.2,46 196.6,82 M191.6,82 Q172,46 145,90", "g"], ["t", 273.4, 46, "1", "g", 24], ["t", 220.2, 46, "2", "g", 24], ["t", 172, 46, "3", "g", 24], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}, {"k": "own", "marks": [["path", "M298,82 Q273.4,46 249.8,82 M244.8,82 Q220.2,46 196.6,82 M191.6,82 Q172,46 145,90", "g"], ["t", 273.4, 46, "1", "g", 24], ["t", 220.2, 46, "2", "g", 24], ["t", 172, 46, "3", "g", 24], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "−3", "b", 32]], "crop": [-6, 14, 612, 158]}]}
+ },
+ "youdo-7": {
+  "goal": "We decide: is −10 greater than −1?",
+  "steps": [
+   "−1 is 1 below 0.",
+   "−10 is 10 below 0. It is further down.",
+   "The number nearer 0 is greater here.",
+   "So circle False. −1 is greater than −10."
+  ],
+  "why": "Below 0, a number further from 0 is smaller.",
+  "say": [
+   "Greater is further right.",
+   "Negative ten is further left."
+  ],
+  "answer": "False. −1 is greater.",
+  "pic": {
+   "fp": "q3pdrk",
+   "make": [
+    ["Put a number line on the floor. Stand on 0. Step right 10 times: 10. It is greater than 1.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "jumps": [[0, 10, "10 steps"]], "pts": [[1, "1", "b"]], "lab": 5}],
+    ["Go back to 0. Step left 1 time. You are on −1.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "jumps": [[0, -1]], "pts": [[-1, "−1", "b"]], "lab": 5}],
+    ["From 0, step left 10 times. You are on −10. Did you go toward the greater numbers?", {"k": "line", "lo": -10, "hi": 10, "step": 1, "jumps": [[0, -10, "10 steps"]], "pts": [[-10, "", "r"], [-1, "", "b"]], "lab": 5}]
+   ],
+   "see": [
+    ["Draw the line. Numbers get greater to the right.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "lab": 5}],
+    ["Above 0, Saad is right: 10 is to the right of 1.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "pts": [[1, "1", "b"], [10, "10"]], "lab": 5}],
+    ["Below 0, mark −1. It is 1 below 0. Mark −10. It is 10 below 0.", {"k": "line", "lo": -10, "hi": 10, "step": 1, "pts": [[-1, "−1", "b"], [-10, "−10"]], "lab": 5}],
+    ["Look only at −10 and −1. Which one is further right?", {"k": "line", "lo": -11, "hi": 1, "step": 1, "pts": [[-1, "", "b"], [-10]], "lab": 1}],
+    ["So decide: is Saad right? Write the greater number.", {"k": "eq", "rows": ["? is greater."]}]
+   ]
+  },
+  "fill": ["−1"]
+ },
+ "youdo-1": {
+  "goal": "We decide: the order of 3 °C, −5 °C and −1 °C, coldest to warmest.",
+  "steps": [
+   "Below 0: −5 °C and −1 °C.",
+   "−5 is further below 0 than −1. −5 is colder.",
+   "3 °C is above 0. It is the warmest.",
+   "So the order is −5 °C, −1 °C, 3 °C."
+  ],
+  "why": "Further below 0 is colder.",
+  "say": [
+   "Start with the coldest.",
+   "Go up to the warmest."
+  ],
+  "answer": "From coldest to warmest: −5 °C, −1 °C, 3 °C.",
+  "pic": {"fp": "17a9zv", "make": [["Put a number line on the table, from −6 to 4. Find 0.", {"k": "line", "lo": -6, "hi": 4, "step": 1, "ring": [0], "lab": 1}], ["Put a counter on 3. It is 3 steps right of 0.", {"k": "line", "lo": -6, "hi": 4, "step": 1, "pts": [[3, "", "o"]], "lab": 1}], ["Put counters on −5 and −1. They are left of 0. Left is colder.", {"+": 1, "pts": [[3, "", "o"], [-5, "", "b"], [-1, "", "p"]]}]], "see": [["Draw a thermometer. The bottom is the coldest.", {"k": "line", "lo": -6, "hi": 4, "step": 1, "vert": true, "lab": 1}], ["Mark 3 °C. It is above 0.", {"k": "line", "lo": -6, "hi": 4, "step": 1, "vert": true, "pts": [[3, "", "o"]], "lab": 1}], ["Mark −5 °C and −1 °C. They are below 0. Which one is further down?", {"k": "line", "lo": -6, "hi": 4, "step": 1, "vert": true, "pts": [[3, "", "o"], [-5, "", "b"], [-1, "", "p"]], "lab": 1}], ["So read the marks from the bottom up. Write them in order.", [{"k": "line", "lo": -6, "hi": 4, "step": 1, "vert": true, "pts": [[3, "", "o"], [-5, "", "b"], [-1, "", "p"]], "lab": 1}, {"k": "cards", "items": [["?", "coldest"], ["?", ""], ["?", "warmest"]]}]]]},
+  "fill": [
+   "−5 °C",
+   "−1 °C",
+   "3 °C"
+  ]
+ },
+ "exit-1": {
+  "goal": "We decide: which is colder, −1 °C or −6 °C.",
+  "steps": [
+   "Mark −1 °C and −6 °C on a number line. 0 °C is there too.",
+   "Count from 0 to −1: it is 1 step below 0.",
+   "Count from 0 to −6: it is 6 steps below 0.",
+   "So circle −6 °C. −6 is further below 0, so it is colder."
+  ],
+  "why": "The further below 0, the colder it is.",
+  "say": [
+   "−1 is 1 below 0.",
+   "−6 is 6 below 0.",
+   "−6 °C is colder."
+  ],
+  "answer": "−6 °C is colder: −6 is further below 0.",
+  "keep": [{"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]]}, {"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]], "jumps": [[0, -1, "1 step", "b"]]}, {"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]], "jumps": [[0, -6, "6 steps", "b"]]}, [{"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]], "jumps": [[0, -6, "6 steps", "b"]], "h": 210}, {"k": "gk", "p": [["opt", ["−1 °C", ["−6 °C", "now"]], {"per": 2}]]}]]
  }
 }

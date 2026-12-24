@@ -1,13 +1,13 @@
 {
  "slug": "g3-solve-problems-with-money-us-dollars-cents",
- "title": "Solve problems with money (US: dollars & cents)",
+ "title": "Solve problems with money (riyals and dirhams)",
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
   "number_line",
   "coins_notes",
-  "counters",
-  "plates",
+  "base10_rods",
+  "cubes",
   "meter_stick"
  ],
  "materials": [
@@ -29,55 +29,54 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange a QR 1 note for 2 coins of 50 dh.",
+   "example": "Exchange the 50 dh coin for smaller coins.",
    "sources": [
     "Check 5",
     "Check 6",
-    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 16 more"
+    "We Do (slide 13)",
+    "... 17 more"
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Share 36 counters into 4 cups, one at a time.",
+   "example": "Push the rods together: 7 tens. Push the flats together: 5 hundreds.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 4"
+    "Warm-up 2"
    ]
   },
   {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
-   "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Share 36 counters into 4 cups, one at a time.",
+   "example": "Push the cubes together: 5 ones.",
    "sources": [
-    "Warm-up 4"
+    "Warm-up 2"
    ]
   },
   {

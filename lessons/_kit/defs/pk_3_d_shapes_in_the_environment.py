@@ -55,16 +55,16 @@ L = dict(
                    "Then go on a shape hunt round the classroom for cylinders and cubes, holding a real solid to compare."),
         dict(prompt="The ball is a sphere. Explain how you know.", svg=same(obj("ball", 200), "sphere", "red", "ball"),
              a="The ball is a sphere. “I know it is a sphere because it is round all over: a curved surface.”",
-             notes="Pass round a ball and a sphere. ASK: 'What is the same?' (round all over, it rolls) "
+             notes="Pass around a ball and a sphere. ASK: 'What is the same?' (round all over, it rolls) "
                    "All say: 'I know it is a sphere because it has a curved surface.'"),
         dict(prompt="The party hat is a cone. Explain how you know.", svg=same(obj("hat", 200), "cone", "green", "party hat"),
              a="The party hat is a cone. “It is a cone because it has a point, a curved surface and a circle face.”",
              notes="Show a party hat beside a cone. Children point to the tip, the curved side and the round bottom. "
                    "ASK: 'Is the ice cream a cone too?' (the bottom part is, the scoop on top is a sphere)"),
         dict(prompt="Find the cylinder in the castle.", svg=side(castle(260), caption(solid3("cylinder", 190, "purple"), "cylinder", fs=28), gap=80),
-             a="Almost. It is nearly a cylinder, but the bumps on top stop it being a cylinder.",
-             notes="ASK: 'Is the tower a cylinder? What is the same? What is different?' Point to the curved surface (same) and the bumps on top (different). "
-                   "SAY: 'It is almost a cylinder.' Children find other 'almost' shapes in the room."),
+             a="The tall round part of the tower. The bumps on top are not part of the cylinder.",
+             notes="ASK: 'Where is the cylinder? What is the same? What is different?' Point to the curved surface (same) and the bumps on top (different). "
+                   "SAY: 'The tall round part is a cylinder. The bumps on top are not part of it. The whole tower is almost a cylinder.' Children find other 'almost' shapes in the room."),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the things that are spheres.", svg=stack(row_fit([obj("ball"), obj("box")], cw=110, ch=110, gap=50), row_fit([obj("orange"), obj("can")], cw=110, ch=110, gap=50), gap=24),
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Resources</h4><p>Real 3-D solids, everyday objects (a tin, a cube-shaped box, a cereal box, a ball, an orange, a party hat, a drum), photos of the school and the street, the book Shapes, Shapes, Shapes.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>A tin beside a cylinder: the same because ___.</li><li>A box beside a cube: square faces; a cereal box is a cuboid.</li></ol>
 <h4>Watch for</h4><ul><li><b>Names by the picture only:</b> “Hold it. Feel its faces. Now tell me.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>A shelf shape hunt, then a classroom hunt; a ball and a sphere; a party hat and a cone; a castle tower: almost a cylinder.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>A shelf shape hunt, then a classroom hunt; a ball and a sphere; a party hat and a cone; a castle tower: find the cylinder (the whole tower is almost a cylinder).</p>
 <h4>Watch for</h4><ul><li><b>Calls an almost shape a perfect one:</b> “Nearly a cylinder. What stops it?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Real objects and solids on the tables to compare. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: tin is a cylinder, ball is a sphere, with a reason. Offer “cylinder or cube?” before “how do you know?”. Leave the drawing (★★★) for later.</p>""",
@@ -177,12 +177,12 @@ for p, g in zip(L["wedo"], [
         point="A party hat is a cone because it has a point, a curved side and a circle face.", say="“What is the same about the hat and the cone?”", student="“It is a cone because it has a point and a curved surface.”",
         ell="Point and say: point, curved, circle. Frame: “It is a cone because ___.”", tier2="Hold a real party hat and a cone.",
         watch="Calling it a triangle. Response: “A triangle is flat. This hat is solid: a cone.”"),
-    _gd(intro="In this problem we look at an almost shape.",
-        steps=["Look at the castle tower.", "The same: a curved surface.", "Different: bumps on top.", "Say: “It is almost a cylinder.”"],
+    _gd(intro="In this problem we find the cylinder in a castle tower.",
+        steps=["Look at the castle tower.", "The same: a curved surface.", "Different: bumps on top.", "Say: “The tall round part is a cylinder.”"],
         tools=[{"k": "shapes3d", "shape": "cylinder"}],
-        point="Some objects are almost a 3-D shape. We check each part: the tower is a cylinder except the top.", say="“Is it a cylinder? What stops it?”", student="“It is almost a cylinder.”",
-        ell="Hand wobble for “almost”. Frame: “It is almost a ___ because ___.”", tier2="Compare a toy tower with a cylinder. Feel the top of each.",
-        watch="Saying it is a cylinder. Response: “Nearly. What is different on top?”"),
+        point="Some objects are almost a 3-D shape. We check each part: the tower is a cylinder except the top.", say="“Where is the cylinder? What is on top of it?”", student="“The tall round part is a cylinder.”",
+        ell="Hand wobble for “almost”. Frame: “The ___ part is a cylinder.”", tier2="Compare a toy tower with a cylinder. Feel the top of each.",
+        watch="Pointing to the bumps too. Response: “Touch the round part. What is different on top?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find things that are spheres.",
@@ -204,16 +204,16 @@ for p, g in zip(L["youdo"], [
         tell="“Join each thing to the shape that is the same.”",
         watch="Joining the hat to the cylinder. Response: “The hat has a point. Which solid has a point? A cone.”"),
     _gd(intro="In this problem we draw a cuboid from our classroom.",
-        steps=["Look round the room.", "Find a thing like a long box.", "Draw it.", "Say: “It is a cuboid because ___.”"],
+        steps=["Look around the room.", "Find a thing like a long box.", "Draw it.", "Say: “It is a cuboid because ___.”"],
         tools=[{"k": "shapes3d", "shape": "cuboid", "show": ["faces"]}],
         point="★★★ A cuboid has 6 flat faces like a box. Find one in our room.", ell="Frame: “I can see a cuboid: a ___.”",
-        tier2="Hold a cuboid and walk round the room to find a match.",
+        tier2="Hold a cuboid and walk around the room to find a match.",
         tell="“Look for flat faces like a box.”",
         watch="Drawing a ball. Response: “Does a ball have flat faces? Find a thing with flat faces, like a box.”", reveals="Finds and names a 3-D shape in the room. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find the cylinder. Then, out loud, a cube in our room.",
-        steps=["Look at each thing.", "Find the curved surface and circle faces: the tin.", "Circle the tin.", "Then say it: look round the room and point to a cube."],
+        steps=["Look at each thing.", "Find the curved surface and circle faces: the tin.", "Circle the tin.", "Then say it: look around the room and point to a cube."],
         tools=[{"k": "shapes3d", "shapes": ["cylinder", "cube"]}],
         point="Name a 3-D shape and say why, from its faces; match an object to a solid.",
         reveals="Gives a reason for the tin and points to a cube (not a long box). Note who names by picture only.",
@@ -274,7 +274,7 @@ _add26(L, {
         (None, None, _S(["Hold a cylinder. Find the things on the shelf with the same shape: the tin, the drum.", "Hold a sphere. Find the ball, the orange."],
                         ["Point to each thing on the shelf.", "Say its shape: cylinder, sphere, cuboid or cone."], "“Round all over is a sphere. A curved side and circle faces is a cylinder.”",
                         [S3("cylinder", "sphere"), {"k": "objects", "kind": "ball", "n": 1}])),
-        (None, None, _S(["Roll a ball and a sphere.", "Feel them: round all over, no flat faces."], ["Point all round the ball in the picture.", "No flat part: a sphere."],
+        (None, None, _S(["Roll a ball and a sphere.", "Feel them: round all over, no flat faces."], ["Point all around the ball in the picture.", "No flat part: a sphere."],
                         "“The ball is round all over. It is a sphere.”", [S3("sphere"), {"k": "objects", "kind": "ball", "n": 1}])),
         (None, None, _S(["Hold a party hat and a cone.", "Touch the tip, the curved side and the circle at the bottom."], ["Point to the tip in each picture.", "Point to the circle at the bottom."],
                         "“A point, a curved side and a circle face: a cone.”", [S3("cone", show=["faces", "faces2d"])])),
@@ -284,14 +284,14 @@ _add26(L, {
     ],
     "youdo": [
         (None, None, _S(["Put a ball, a box, an orange and a tin on the table.", "Roll each one. Keep the ones that are round all over."],
-                        ["Point all round each picture.", "Circle the ones with no flat part: the ball, the orange."], "“Round all over is a sphere. There are 2.”",
+                        ["Point all around each picture.", "Circle the ones with no flat part: the ball, the orange."], "“Round all over is a sphere. There are 2.”",
                         [S3("sphere", "cube", "cylinder")])),
         (None, None, _S(["Hold a cylinder.", "Find the thing with the same circle faces and curved side: the drum."], ["Point to the top of each picture.", "A flat circle and a curved side: the drum."],
                         "“The drum has circle faces and a curved side. It is a cylinder.”", [S3("cone", "cylinder", "cube")])),
         (None, None, _S(["Put a drum, a party hat and an orange next to a cylinder, a cone and a sphere.", "Put each thing next to its shape."],
                         ["Find the point on the hat and the cone. Join them.", "Join the drum to the cylinder, the orange to the sphere."], "“Same faces, same shape.”",
                         [S3("cylinder", "cone", "sphere")])),
-        (None, None, _S(["Hold a cuboid.", "Walk round the room. Find a thing with the same flat faces: a book, a box."], ["Draw the thing you found.", "Trace its flat faces."],
+        (None, None, _S(["Hold a cuboid.", "Walk around the room. Find a thing with the same flat faces: a book, a box."], ["Draw the thing you found.", "Trace its flat faces."],
                         "“Flat faces like a box: a cuboid.”", [S3("cuboid", show=["faces", "faces2d"])])),
     ],
     "exit": [
@@ -402,7 +402,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to a sphere.', correct_when='Points to cylinders: the tin and the drum; spheres: the ball and the orange', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'sphere', 'cuboid', 'cone'], 'hideNames': True}),
         dict(mode='say', prompt='Point to the sphere and tell me how you know.', frame='I know it is a sphere because it is round all over: a curved ___.', correct_when='Says it (or points while the adult says it): The ball is a sphere. “I know it is a sphere because it is round all over: a curved ...', tool={'k': 'shapes3d', 'shapes': ['sphere']}),
         dict(mode='say', prompt='Point to the cone and tell me how you know.', frame='It is a cone because it has a point, a curved surface and a circle ___.', correct_when='Says it (or points while the adult says it): The party hat is a cone. “It is a cone because it has a point, a curved surface and a ...', tool={'k': 'shapes3d', 'shapes': ['cone'], 'show': ['faces', 'faces2d']}),
-        dict(mode='point', prompt='Point to the cylinder in the castle.', correct_when='Points to Almost. It is nearly a cylinder, but the bumps on top stop it being a cylinder.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces']}),
+        dict(mode='point', prompt='Point to the cylinder in the castle.', correct_when='Points to the tall round part of the tower, not the bumps on top', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['faces']}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the things that are spheres.', correct_when='Points to the ball and the orange', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cylinder'], 'hideNames': True}),

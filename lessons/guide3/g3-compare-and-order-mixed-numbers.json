@@ -11,7 +11,7 @@
   {"n": 9, "say": "The wholes are the same, so I compare the fractions.", "ask": "Which is smaller, 1/4 or 3/4?", "look_for": {"right": "1 1/4 < 1 3/4", "mistake": "Stops because the wholes match and says they are equal."}},
   {"n": 10, "say": "I order the 4 numbers by their wholes first.", "ask": "Which number has the fewest wholes?", "look_for": {"right": "1 1/6, 3 3/6, 3 4/6, 5 2/6", "mistake": "Orders by the fractions only: 1 sixth, 2 sixths, 3 sixths, 4 sixths."}},
   {"n": 11, "say": "Count the whole bars first.", "ask": "Which has more wholes, 3 2/5 or 2 4/5?", "look_for": {"right": "3 2/5 > 2 4/5", "mistake": "Picks 2 4/5 because 4 fifths is more than 2 fifths."}},
-  {"n": 12, "say": "Check if 6 7/9 < 6 2/9 is true.", "ask": "Which is greater, 7/9 or 2/9?", "look_for": {"right": "False. 6 7/9 > 6 2/9.", "mistake": "Circles True: compares 7 and 2 the wrong way round."}},
+  {"n": 12, "say": "Check if 6 7/9 < 6 2/9 is true.", "ask": "Which is greater, 7/9 or 2/9?", "look_for": {"right": "False. 6 7/9 > 6 2/9.", "mistake": "Circles True: compares 7 and 2 the wrong way around."}},
   {"n": 13, "say": "Find each mixed number on the number line.", "ask": "How many steps after 2 is 2 3/4?", "look_for": {"right": "Order: 1 1/4, 2 1/4, 2 3/4", "mistake": "Counts the tick marks, with the start, not the jumps."}},
   {"n": 14, "say": "Amna says 3 1/10 is less than 2 9/10.", "ask": "Which has more wholes?", "look_for": {"right": "Disagree. 3 1/10 > 2 9/10.", "mistake": "Agrees with Amna because 9 tenths is big."}},
   {"n": 15, "say": "In this problem we read the bars and compare.", "ask": "Is the last bar full?", "look_for": {"right": "3 1/2 > 2 1/2", "mistake": "Writes 7 halves."}},
@@ -23,5 +23,5 @@
   {"n": 21, "say": "The wholes are different, so compare the wholes.", "ask": "Which is greater, 13 or 6?", "look_for": {"right": "7 1/4 > 5 1/4 and 13 1/9 > 6 8/9", "mistake": "Writes 13 1/9 < 6 8/9: looks at the fractions only."}},
   {"n": 22, "say": "Order from smallest to greatest.", "ask": "How many wholes does 4/5 have?", "look_for": {"right": "4/5, 2 1/5, 2 4/5, 7 1/5", "mistake": "Puts 4/5 last because 4 looks big."}},
   {"n": 23, "say": "This time, order from greatest to smallest.", "ask": "Which numbers have 3 wholes?", "look_for": {"right": "3 5/8, 3 1/8, 2 3/8, 1 7/8", "mistake": "Writes 1 7/8 first: orders smallest to greatest, not greatest to smallest."}},
-  {"n": 24, "say": "Find a number between 2 3/5 and 4 1/5.", "ask": "Is 3 between them?", "look_for": {"right": "Any number between, like 3 or 3 1/5", "mistake": "Writes 2 1/5: it is less than 2 3/5."}}
+  {"n": 24, "say": "Find a mixed number between 2 3/5 and 4 1/5.", "ask": "Is 3 1/5 between them?", "look_for": {"right": "Any mixed number between, like 2 4/5 or 3 1/5", "mistake": "Writes 2 1/5: it is less than 2 3/5."}}
  ]}

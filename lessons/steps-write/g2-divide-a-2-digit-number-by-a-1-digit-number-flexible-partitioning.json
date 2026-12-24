@@ -195,7 +195,8 @@
    "81 ÷ 3 = 27."
   ],
   "answer": "81 ÷ 3 = 27.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "?", "b", 30]]}, [{"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "21", "b", 30]]}, {"k": "eq", "rows": ["81 − 60 = 21"]}], [{"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "21", "b", 30], ["t", 83, 196, "?", "b", 30]]}, {"k": "gk", "p": [["trk", ["3 tens", "6 tens"], {"per": 8}]]}], [{"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "21", "b", 30], ["t", 83, 196, "20", "b", 30], ["t", 203, 196, "?", "b", 30]]}, {"k": "gk", "p": [["trk", ["3", "6", "9", "12", "15", "18", "21"], {"per": 8}]]}], {"k": "own", "marks": [["t", 83, 110, "60", "b", 30], ["t", 203, 110, "21", "b", 30], ["t", 83, 196, "20", "b", 30], ["t", 203, 196, "7", "b", 30], ["t", 33, 261, "20", "b", 30], ["t", 125, 261, "7", "b", 30], ["t", 235, 261, "27", "b", 30]]}]
  },
  "youdo-2": {
   "goal": "We find: 38 ÷ 2 = ?",
@@ -297,5 +298,110 @@
    "34 + 25 = 59."
   ],
   "answer": "34 + 25 = 59."
+ },
+ "warm-3": {
+  "goal": "We find: 86 − ? = 60",
+  "steps": [
+   "We take away the gap between 60 and 86.",
+   "Start at 60. Count up to 86.",
+   "60 and 26 more make 86.",
+   "So 86 − 26 = 60."
+  ],
+  "why": "26 is the gap from 60 up to 86.",
+  "say": [
+   "The missing number is 26.",
+   "86 − 26 = 60."
+  ],
+  "answer": "86 − 26 = 60."
+ },
+ "exit-1": {
+  "goal": "We find: why 60 and 27 are good parts for 87 ÷ 3.",
+  "steps": [
+   "60 is 6 tens. 6 tens ÷ 3 = 2 tens: 20.",
+   "27 ÷ 3 = 9.",
+   "Both parts share into 3 with none left. They are multiples of 3.",
+   "b) is not true: 27 is odd. c) is not a reason.",
+   "So circle a). Then 87 ÷ 3 = 20 + 9 = 29."
+  ],
+  "why": "Multiples of 3 share into 3 equal groups with none left.",
+  "say": [
+   "60 is a multiple of 3.",
+   "27 is a multiple of 3.",
+   "Both parts divide by 3."
+  ],
+  "answer": "a) 60 and 27 are multiples of 3.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], {"gap": 40}], ["eq", "60 ÷ 3 = {b:20}", 32]]}, {"k": "gk", "p": [["grp", 3, 9, {}], ["eq", "27 ÷ 3 = {b:9}", 32]]}, 1, 2, {"k": "gk", "p": [["opt", [["a) 60 and 27 are multiples of 3", "now"], ["b) 60 and 27 are even", "dim"], ["c) 87 is big", "dim"]], {"per": 1, "z": 24}], ["eq", "60 ÷ 3 = 20       27 ÷ 3 = 9", 26], ["eq", "20 + 9 = {b:29}", 30]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: the parts that help with 54 ÷ 3.",
+  "steps": [
+   "Both parts must be multiples of 3.",
+   "a) 50 and 4: we do not say them in 3s. No.",
+   "b) 30 and 24: we say both. Yes.",
+   "c) 40 and 14: we do not say them in 3s. No.",
+   "So circle b). 54 ÷ 3 = 10 + 8 = 18."
+  ],
+  "why": "30 ÷ 3 = 10 and 24 ÷ 3 = 8, with none left.",
+  "say": [
+   "Count in 3s.",
+   "30 and 24 are multiples of 3.",
+   "10 + 8 = 18."
+  ],
+  "answer": "b) 30 and 24. Both are multiples of 3.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 50 and 4", "b) 30 and 24", "c) 40 and 14"], {"z": 26, "w": 640}], ["eq", "30 ÷ 3 = 10       24 ÷ 3 = 8", 28], ["eq", "10 + 8 = {b:18}", 32]]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: is 78 ÷ 3 = 25 true?",
+  "steps": [
+   "70 and 8 are not multiples of 3.",
+   "Use 60 and 18. Both are multiples of 3.",
+   "60 ÷ 3 = 20 and 18 ÷ 3 = 6.",
+   "Add the 2 answers: 20 + 6.",
+   "So circle False. 78 ÷ 3 = 26."
+  ],
+  "why": "3 × 26 = 78, but 3 × 25 = 75.",
+  "say": [
+   "Split 78: 60 and 18.",
+   "20 + 6 = 26.",
+   "78 ÷ 3 is 26."
+  ],
+  "answer": "False. 78 ÷ 3 = 26, not 25.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "{r:60} ÷ 3 = 20", 34], ["eq", "{b:18} ÷ 3 = 6", 34]]}, {"k": "gk", "p": [["eq", "20 + 6 = [?]", 34]]}, {"k": "gk", "p": [["eq", "78 ÷ 3 = [26]", 34], ["opt", ["True", ["False", "now"]]]]}]
+ },
+ "youdo-3": {
+  "goal": "We find: all the good parts of 64 for ÷ 4.",
+  "steps": [
+   "Both parts must be multiples of 4.",
+   "a) 54 and 10: we do not say them in 4s. No.",
+   "b) 40 and 24: we say both. Yes.",
+   "c) 32 and 32: we say 32. Yes.",
+   "d) 50 and 14: we do not say them in 4s. No.",
+   "So circle b) and c). 64 ÷ 4 = 16."
+  ],
+  "why": "40 ÷ 4 + 24 ÷ 4 = 10 + 6 = 16, and 32 ÷ 4 + 32 ÷ 4 = 8 + 8 = 16.",
+  "say": [
+   "Count in 4s.",
+   "40 and 24: yes.",
+   "32 and 32: yes."
+  ],
+  "answer": "b) 40 and 24, and c) 32 and 32.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 64, 4, {"l": 4}], ["t", "multiples of 4", "k", 24]]}, 0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 54 and 10", "b) 40 and 24", "c) 32 and 32", "d) 50 and 14"], {"per": 2, "z": 26}], ["eq", "40 ÷ 4 + 24 ÷ 4 = 10 + 6 = {b:16}", 26], ["eq", "32 ÷ 4 + 32 ÷ 4 = 8 + 8 = {b:16}", 26]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: a better way to split 75 for ÷ 3.",
+  "steps": [
+   "70 and 5 are not multiples of 3.",
+   "Split 75 into 60 and 15. Both are multiples of 3.",
+   "60 ÷ 3 = 20 and 15 ÷ 3 = 5.",
+   "20 + 5 = 25.",
+   "So 75 = 60 + 15 and 75 ÷ 3 = 25."
+  ],
+  "why": "60 and 15 share into 3 with none left. 3 × 25 = 75.",
+  "say": [
+   "Split 75: 60 and 15.",
+   "20 + 5 = 25.",
+   "75 ÷ 3 is 25."
+  ],
+  "answer": "75 = 60 + 15, and 75 ÷ 3 = 25."
  }
 }

@@ -22,9 +22,11 @@
   "aa4bfe7bf5": "Give the first step: 2 parts = 240 g is written. Student finds 1 part.",
   "94264787fa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "7ae622aace": "Point: student counts the equal parts (3), then shares 18 into 3.",
-  "a57c2bbe81": "Choice of 2: x = 3, y = 6 or x = 4, y = 2. Ask, which y is 2 × x?",
+  "83eb200654": "Choice of 2: x = 3, y = 6 or x = 4, y = 2. Ask, which y is 2 × x?",
   "3c7978f83f": "Give the first step: 2 rulers cost QR 6 is written. Student finds 1 ruler, then 1 pen.",
   "02b3636d8b": "Give the first step: the bar model with x 56 longer is drawn. Student does 184 − 56.",
-  "d3a9ae9995": "Point: student counts the equal parts (3), then shares 30 into 3."
+  "d3a9ae9995": "Point: student counts the equal parts (3), then shares 30 into 3.",
+  "658466b485": "Point: student counts the equal parts (4), then shares 48 into 4.",
+  "d3076ed6bd": "Prerequisite first: is 25 eight more than 25, yes or no? Then 50 − 8 = 42."
  }
 }

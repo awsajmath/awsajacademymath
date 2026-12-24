@@ -2,13 +2,13 @@
  "pre-0": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The long hand goes around once in 1 hour.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -17,13 +17,13 @@
  "pre-2": {
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
-   "The second hand goes round once in 1 minute.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The second hand goes around once in 1 minute.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 minute = 60 seconds."
   ],
-  "why": "12 jumps of 5 seconds take the second hand all the way round: 60.",
+  "why": "12 jumps of 5 seconds take the second hand all the way around: 60.",
   "say": [
-   "The second hand goes round once.",
+   "The second hand goes around once.",
    "Count in 5s.",
    "1 minute is 60 seconds."
   ],
@@ -49,19 +49,21 @@
  "ido-1": {
   "goal": "We find: the end time of the film.",
   "steps": [
-   "70 minutes is 60 + 10: 1 hour and 10 minutes.",
+   "70 minutes is 50 and 20.",
    "Start at 4:10.",
-   "Jump on 1 hour to 5:10.",
-   "Jump on 10 minutes to 5:20.",
+   "Jump on 50 minutes to 5:00.",
+   "Jump on 20 minutes. Where do you land?",
    "So the film ends at 5:20. Draw the hands at 5:20."
   ],
-  "why": "From 4:10 to 5:20 is 1 hour and 10 minutes.",
+  "why": "From 4:10 to 5:20 is 70 minutes.",
   "say": [
    "Start at 4:10.",
-   "Jump the hours first.",
+   "Jump to the o’clock first.",
    "It ends at 5:20."
   ],
-  "answer": "The film ends at 5:20."
+  "answer": "The film ends at 5:20.",
+  "keep": [{"k": "gk", "p": [["pw", "70", ["50", "20"]]]}, {"k": "open", "stops": ["4:10", "", "?"], "at": [0.0, 71.4, 100.0]}, {"k": "open", "stops": ["4:10", "5:00", "?"], "at": [0.0, 71.4, 100.0], "jumps": [[0, 1, "+50 min"]]}, {"k": "open", "stops": ["4:10", "5:00", "?"], "at": [0.0, 71.4, 100.0], "jumps": [[0, 1, "+50 min"], [1, 2, "+20 min"]]}, {"k": "gk", "p": [["clk", 5, 20, {"lab": "5:20", "r": 100}]]}],
+  "makePics": [-1, -1, {"k": "gk", "p": [["row", ["clk", 5, 0, {"a": [0, 20]}], ["t", "20 minutes later: ?", "k", 26], {"gap": 40}]]}]
  },
  "ido-2": {
   "goal": "We find: the order of the times, shortest first.",
@@ -79,13 +81,39 @@
    "a quarter of an hour, 1 hour."
   ],
   "answer": "45 seconds, 1 minute, a quarter of an hour, 1 hour.",
-  "note": "Card text has no times; they are from the key."
+  "note": "Card text has no times; they are from the key.",
+  "pic": {
+   "fp": "6siflf",
+   "make": [
+    ["Set a timer to 45 seconds. Sit still until it rings.", {"k": "gk", "p": [["dig", "0:45"], ["t", "45 seconds", "n", 26]]}],
+    ["Set the timer to 1 minute. Sit still again. Which time was longer?", {"k": "gk", "p": [["row", ["col", ["dig", "0:45"], ["t", "45 seconds", "n", 26]], ["col", ["dig", "1:00"], ["t", "1 minute", "n", 26]]]]}],
+    ["Turn the long hand a quarter of the way around. Count in 5s. How many minutes?", {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "quarter of an hour"}]]}],
+    ["A quarter turn is 15 minutes. Now turn the long hand all the way around. This is 1 hour.", {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 59.9], "lab": "1 hour"}]]}],
+    ["Put the 4 cards on the table. Which one is the shortest?", {"k": "own"}]
+   ],
+   "see": [
+    ["Read the 4 time cards. We put them in order. The shortest is first.", {"k": "own"}],
+    ["Compare 45 seconds and 1 minute. How many seconds are in 1 minute?", [{"k": "own", "marks": [["path", "M124,3 H257 V69 H124 Z", "r"], ["path", "M271.5,3 H431 V69 H271.5 Z", "r"]], "h": 80}, {"k": "bar", "rows": [{"lab": "45 seconds", "parts": [[45, "45", "o"]]}, {"lab": "1 minute", "parts": [[60, "?", "g"]]}]}]],
+    ["1 minute is 60 seconds. Look at the bars. Which time is shorter?", [{"k": "own", "marks": [["path", "M124,3 H257 V69 H124 Z", "r"], ["path", "M271.5,3 H431 V69 H271.5 Z", "r"]], "h": 80}, {"k": "bar", "rows": [{"lab": "45 seconds", "parts": [[45, "45", "o"]]}, {"lab": "1 minute", "parts": [[60, "60", "g"]]}]}]],
+    ["Now a quarter of an hour. How many minutes does the long hand move?", [{"k": "own", "marks": [["path", "M446,3 H605 V69 H446 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "? minutes"}]]}]],
+    ["A quarter of an hour is 15 minutes. That is more than 1 minute.", [{"k": "own", "marks": [["path", "M446,3 H605 V69 H446 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "15 minutes"}]]}]],
+    ["Now 1 hour. The long hand goes all the way around. How many minutes?", [{"k": "own", "marks": [["path", "M3.5,3 H109.5 V69 H3.5 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 59.9], "lab": "? minutes"}]]}]],
+    ["So write the 4 times in order. Start with the shortest.", {"k": "tab", "head": ["Card", "Same as"], "rows": [["1 hour", "60 minutes"], ["1 minute", "60 seconds"], ["45 seconds", "45 seconds"], ["quarter of an hour", "15 minutes"]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "marks": [["path", "M124,3 H257 V69 H124 Z", "r"], ["path", "M271.5,3 H431 V69 H271.5 Z", "r"]], "h": 80}, {"k": "bar", "rows": [{"lab": "45 seconds", "parts": [[45, "45", "o"]]}, {"lab": "1 minute", "parts": [[60, "60", "g"]]}]}],
+    [{"k": "own", "marks": [["path", "M446,3 H605 V69 H446 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "15 minutes"}]]}],
+    [{"k": "own", "marks": [["path", "M3.5,3 H109.5 V69 H3.5 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 59.9], "lab": "60 minutes"}]]}],
+    [{"k": "own", "h": 80}, {"k": "tab", "head": ["Order", "Card", "Same as"], "rows": [["1st", "45 seconds", "45 seconds"], ["2nd", "1 minute", "60 seconds"], ["3rd", "quarter of an hour", "15 minutes"], ["4th", "1 hour", "60 minutes"]], "hc": [1]}]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the end time.",
   "steps": [
    "Start at 12:25 p.m.",
-   "Jump on 25 minutes to 12:50 p.m.",
+   "Jump on 25 minutes. Where do you land?",
    "So the lesson ends at 12:50 p.m."
   ],
   "why": "From 12:25 p.m. to 12:50 p.m. is 25 minutes.",
@@ -94,14 +122,15 @@
    "Count on 25 minutes.",
    "It ends at 12:50 p.m."
   ],
-  "answer": "The lesson ends at 12:50 p.m."
+  "answer": "The lesson ends at 12:50 p.m.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 745, 770, 25, {"j": [[745, 770, "+25 min", 1]], "m": {"745": "r", "770": "b"}, "n": {"745": "12:25", "770": "12:50"}}]]}]
  },
  "wedo-1": {
   "goal": "We find: how long the PE lesson lasts.",
   "steps": [
    "Start at 10:20.",
    "Count on in 5s to 10:55: 25, 30, 35, 40, 45, 50, 55.",
-   "That is 7 jumps of 5: 35 minutes.",
+   "Count the jumps: 7 jumps of 5.",
    "So the PE lesson lasts 35 minutes."
   ],
   "why": "From 10:20 to 10:55 the long hand moves 35 minutes.",
@@ -110,16 +139,17 @@
    "Count on in 5s.",
    "It is 35 minutes."
   ],
-  "answer": "The PE lesson lasts 35 minutes."
+  "answer": "The PE lesson lasts 35 minutes.",
+  "keep": [{"k": "gk", "p": [["nl", 620, 655, 5, {"j": [], "m": {"620": "r", "655": "k"}, "n": {"620": "10:20", "625": "25", "630": "30", "635": "35", "640": "40", "645": "45", "650": "50", "655": "10:55"}}]]}, {"k": "gk", "p": [["nl", 620, 655, 5, {"j": [[620, 625, "", 1], [625, 630, "", 1], [630, 635, "", 1], [635, 640, "", 1], [640, 645, "", 1], [645, 650, "", 1], [650, 655, "", 1]], "m": {"620": "r", "655": "k"}, "n": {"620": "10:20", "625": "25", "630": "30", "635": "35", "640": "40", "645": "45", "650": "50", "655": "10:55"}}]]}, {"k": "gk", "p": [["nl", 620, 655, 5, {"j": [[620, 625, "1", 1], [625, 630, "2", 1], [630, 635, "3", 1], [635, 640, "4", 1], [640, 645, "5", 1], [645, 650, "6", 1], [650, 655, "7", 1]], "m": {"620": "r", "655": "k"}, "n": {"620": "10:20", "625": "25", "630": "30", "635": "35", "640": "40", "645": "45", "650": "50", "655": "10:55"}}]]}, {"k": "gk", "p": [["nl", 620, 655, 35, {"j": [[620, 655, "35 min", 1]], "m": {"620": "r", "655": "k"}, "n": {"620": "10:20", "655": "10:55"}}]]}]
  },
  "wedo-2": {
   "goal": "We find: how long Saad watches TV.",
   "steps": [
-   "Homework: start at 3:45. Jump 15 minutes to 4:00.",
-   "Jump 35 more minutes to 4:35. Homework ends.",
+   "Homework: 3:45 and 15 minutes is 4:00.",
+   "50 minutes is 15 and 35. 35 more minutes is 4:35. Homework ends.",
    "TV: 4:35 to 5:00 is 25 minutes.",
-   "5:00 to 5:15 is 15 minutes. 25 + 15 = 40.",
-   "So Saad watches TV for 40 minutes."
+   "5:00 to 5:15 is 15 minutes.",
+   "So 25 + 15 = 40. Saad watches TV for 40 minutes."
   ],
   "why": "TV is the gap from 4:35, when homework ends, to 5:15.",
   "say": [
@@ -127,24 +157,59 @@
    "TV is the gap to 5:15.",
    "25 + 15 = 40 minutes."
   ],
-  "answer": "Saad watches TV for 40 minutes."
+  "answer": "Saad watches TV for 40 minutes.",
+  "pic": {
+   "fp": "1l77g7b",
+   "make": [
+    ["Set a clock to 3:45. Homework starts.", {"k": "gk", "p": [["clk", 3, 45, {"lab": "3:45"}]]}],
+    ["Turn the long hand on 50 minutes. What time does homework end?", {"k": "gk", "p": [["row", ["clk", 3, 45, {"a": [45, 95], "lab": "homework: 50 minutes"}], ["t", "ends at ?", "n", 28]]]}],
+    ["Homework ends at 4:35. TV starts now.", {"k": "gk", "p": [["row", ["clk", 3, 45, {"a": [45, 95], "lab": "homework: 50 minutes"}], ["clk", 4, 35, {"lab": "TV starts 4:35"}]]]}],
+    ["Turn the clock from 4:35 to 5:15. Count the minutes in 5s.", {"k": "gk", "p": [["row", ["clk", 4, 35, {"lab": "TV starts 4:35"}], ["clk", 5, 15, {"lab": "TV stops 5:15"}]]]}]
+   ],
+   "see": [
+    ["Look at the bar. It goes from 3:45 to 5:15. First homework, then TV.", {"k": "own"}],
+    ["Homework starts at 3:45. Jump 15 minutes first. What time is it?", [{"k": "own", "marks": [["path", "M4,40 H192.9 V110 H4 Z", "r"]], "h": 130}, {"k": "open", "stops": ["3:45", "?", "5:15"], "at": [225, 240, 315], "jumps": [[0, 1, "15"]]}]],
+    ["It is 4:00. 50 is 15 and 35. Jump 35 more minutes. What time does homework end?", [{"k": "own", "marks": [["path", "M4,40 H192.9 V110 H4 Z", "r"]], "h": 130}, {"k": "open", "stops": ["3:45", "4:00", "?", "5:15"], "at": [225, 240, 275, 315], "jumps": [[0, 1, "15"], [1, 2, "35"]]}]],
+    ["Homework ends at 4:35. TV goes from 4:35 to 5:15.", [{"k": "own", "marks": [["path", "M192.9,40 H344 V110 H192.9 Z", "r"]], "h": 130}, {"k": "open", "stops": ["3:45", "4:00", "4:35", "5:15"], "at": [225, 240, 275, 315], "jumps": [[0, 1, "15"], [1, 2, "35"]]}]],
+    ["Now the TV time. Jump from 4:35 to 5:00. How many minutes?", [{"k": "own", "marks": [["path", "M192.9,40 H344 V110 H192.9 Z", "r"]], "h": 130}, {"k": "open", "stops": ["3:45", "4:35", "5:00", "5:15"], "at": [225, 275, 300, 315], "jumps": [[1, 2, "?"]]}]],
+    ["It is 25 minutes. TV goes on to 5:15.", [{"k": "own", "marks": [["path", "M192.9,40 H344 V110 H192.9 Z", "r"]], "h": 130}, {"k": "open", "stops": ["3:45", "4:35", "5:00", "5:15"], "at": [225, 275, 300, 315], "jumps": [[1, 2, "25"]]}]],
+    ["So jump from 5:00 to 5:15. Add the 2 TV jumps. Write the minutes.", [{"k": "own", "marks": [["path", "M192.9,40 H344 V110 H192.9 Z", "r"]], "h": 130}, {"k": "open", "stops": ["3:45", "4:35", "5:00", "5:15"], "at": [225, 275, 300, 315], "jumps": [[1, 2, "25"], [2, 3, "?"]]}]]
+   ]
+  },
+  "fill": ["40", "40"]
  },
  "wedo-3": {
   "goal": "We find: the time the cake comes out.",
   "steps": [
    "Read the clock: 3:20.",
-   "Start at 3:20.",
-   "Jump on 30 minutes to 3:50.",
-   "So the cake comes out at 3:50. The long hand is on the 10."
+   "10 minutes after 3:20 is 3:30.",
+   "30 minutes is 10 and 20. We need 20 more minutes.",
+   "So 20 minutes after 3:30 is 3:50. Draw the long hand on 10 and the short hand near 4."
   ],
-  "why": "From 3:20 to 3:50 is 30 minutes.",
+  "why": "From 3:20 to 3:50 is 30 minutes. 30 minutes is half way around the clock.",
   "say": [
    "Start at 3:20.",
    "Count on 30 minutes.",
    "It ends at 3:50."
   ],
   "answer": "The cake comes out at 3:50.",
-  "note": "Card text has no start time (it is on the clock); 3:20 is from the guide."
+  "pic": {
+   "fp": "gvvvdi",
+   "make": [
+    ["Set a geared clock to 3:20. The cake goes in.", {"k": "gk", "p": [["clk", 3, 20, {"lab": "3:20"}]]}],
+    ["Turn the long hand 10 minutes. What time is it?", {"k": "gk", "p": [["row", ["clk", 3, 20, {"a": [20, 30], "lab": "3:20"}], ["t", "10 minutes later: ?", "n", 26]]]}],
+    ["It is 3:30. The cake needs 20 more minutes.", {"k": "gk", "p": [["row", ["clk", 3, 20, {"a": [20, 30], "lab": "3:20"}], ["clk", 3, 30, {"lab": "3:30"}]]]}],
+    ["Turn the long hand 20 more minutes. Where does it stop?", {"k": "gk", "p": [["row", ["clk", 3, 30, {"lab": "3:30"}], ["t", "20 minutes later: ?", "n", 26]]]}]
+   ],
+   "see": [
+    ["Look at the first clock. The long hand is on 4. What time is it?", {"k": "own", "marks": [["path", "M2,2 H198 V198 H2 Z", "r"]]}],
+    ["It is 3:20. The cake bakes for 30 minutes from 3:20.", {"k": "own", "marks": [["path", "M2,2 H198 V198 H2 Z", "r"]]}],
+    ["Start at 3:20. Jump 10 minutes. What time is it?", [{"k": "own", "marks": [["path", "M2,2 H198 V198 H2 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 240, "step": 10, "fmt": "t", "lab": [200, 210, 240], "jumps": [[200, 210, "10"]], "ask": [210]}]],
+    ["It is 3:30. We need 20 more minutes to make 30.", [{"k": "own", "marks": [["path", "M2,2 H198 V198 H2 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 240, "step": 10, "fmt": "t", "lab": [200, 210, 240], "jumps": [[200, 210, "10"]]}]],
+    ["So jump 20 more minutes. Draw the 2 hands on the empty clock. Write the time.", [{"k": "own", "marks": [["path", "M262,2 H458 V198 H262 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 240, "step": 10, "fmt": "t", "lab": [200, 210, 230], "jumps": [[200, 210, "10"], [210, 230, "20"]], "ask": [230]}]]
+   ]
+  },
+  "fill": ["3:50"]
  },
  "youdo-0": {
   "goal": "We decide: which has more hours, a day or a week.",
@@ -183,9 +248,8 @@
   "steps": [
    "1. Three quarters of an hour: 15 + 15 + 15 = 45 minutes.",
    "2. Start at 7:30 p.m.",
-   "Start at 7:30 p.m.",
    "Jump on 30 minutes to 8:00 p.m.",
-   "Jump on 15 more minutes to 8:15 p.m.",
+   "Jump on 15 more minutes. Where do you land?",
    "So it is 45 minutes. The show ends at 8:15 p.m."
   ],
   "why": "From 7:30 p.m. to 8:15 p.m. is 45 minutes.",
@@ -194,15 +258,17 @@
    "Jump to the o’clock first.",
    "It ends at 8:15 p.m."
   ],
-  "answer": "It is 45 minutes. The show ends at 8:15 p.m."
+  "answer": "It is 45 minutes. The show ends at 8:15 p.m.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[15, "15 min", "r"], [15, "15 min", "r"], [15, "15 min", "r"]], "top": "45 min"}]}, {"k": "open", "stops": ["7:30", "", "?"], "at": [0.0, 66.7, 100.0]}, {"k": "open", "stops": ["7:30", "8:00", "?"], "at": [0.0, 66.7, 100.0], "jumps": [[0, 1, "+30 min"]]}, {"k": "open", "stops": ["7:30", "8:00", "?"], "at": [0.0, 66.7, 100.0], "jumps": [[0, 1, "+30 min"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["7:30", "8:00", "8:15"], "at": [0.0, 66.7, 100.0], "jumps": [[0, 1, "+30 min"], [1, 2, "+15 min"]]}],
+  "makePics": [-1, -1, {"k": "gk", "p": [["row", ["clk", 8, 0, {"a": [0, 15]}], ["t", "15 minutes later: ?", "k", 26], {"gap": 40}]]}]
  },
  "youdo-6": {
   "goal": "We find: how long Amna’s homework lasts.",
   "steps": [
-   "90 minutes is 60 + 30: 1 hour and 30 minutes.",
-   "Film: start at 3:30. Jump 1 hour to 4:30.",
+   "90 minutes is 60 minutes and 30 minutes.",
+   "The film starts at 3:30. Jump 60 minutes to 4:30.",
    "Jump 30 minutes to 5:00. The film ends.",
-   "Homework: 5:00 to 6:00 is 1 hour, 60 minutes.",
+   "Homework starts at 5:00. Jump to 6:00. How many minutes is that?",
    "So her homework lasts 60 minutes."
   ],
   "why": "The film ends at 5:00, and 5:00 to 6:00 is one hour.",
@@ -211,14 +277,15 @@
    "The film ends at 5:00.",
    "Homework is 60 minutes."
   ],
-  "answer": "Her homework lasts 60 minutes."
+  "answer": "Her homework lasts 60 minutes.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[60, "60 minutes", "r"], [30, "30 minutes", "b"]]]], {"top": "film: 90 minutes"}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[210, 270, "+60", 1]], "m": {"210": "r"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[210, 270, "+60", 0], [270, 300, "+30", 1]], "m": {"300": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[300, 360, "?", 1]], "m": {"300": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}, {"k": "gk", "p": [["nl", 210, 360, 30, {"j": [[300, 360, "60 minutes", 1]], "m": {"300": "b", "360": "b"}, "l": [210, 360], "n": {"210": "3:30", "240": "4:00", "270": "4:30", "300": "5:00", "330": "5:30", "360": "6:00"}}]]}]
  },
  "exit-0": {
   "goal": "We find: the end time.",
   "steps": [
    "Start at 9:45 a.m.",
    "Jump on 15 minutes to 10:00 a.m.",
-   "Jump on 15 more minutes to 10:15 a.m.",
+   "30 is 15 and 15. Jump on 15 more minutes.",
    "So the lesson ends at 10:15 a.m."
   ],
   "why": "From 9:45 a.m. to 10:15 a.m. is 30 minutes.",
@@ -228,7 +295,8 @@
    "It ends at 10:15 a.m."
   ],
   "answer": "The lesson ends at 10:15 a.m.",
-  "note": "Exit answer key is empty; 10:15 a.m. is from the guide."
+  "note": "Exit answer key is empty; 10:15 a.m. is from the guide.",
+  "keep": [{"k": "open", "stops": ["9:45", "", "?"], "jumps": [], "at": [0, 15, 30]}, {"k": "open", "stops": ["9:45", "10:00", "?"], "jumps": [[0, 1, "+15 min"]], "at": [0, 15, 30]}, {"k": "open", "stops": ["9:45", "10:00", "?"], "jumps": [[0, 1, "+15 min"], [1, 2, "+15 min"]], "at": [0, 15, 30]}, {"k": "open", "stops": ["9:45", "10:00", "10:15"], "jumps": [[0, 1, "+15 min"], [1, 2, "+15 min"]], "at": [0, 15, 30]}]
  },
  "exit-1": {
   "goal": "We find: the minutes from 1:30 p.m. to 2:45 p.m.",
@@ -236,8 +304,8 @@
    "Start at 1:30. Jump to the o’clock first.",
    "Jump to 2:00: 30 minutes.",
    "Jump to 2:45: 45 minutes.",
-   "Add the jumps: 30 + 45 = 75 minutes.",
-   "So from 1:30 p.m. to 2:45 p.m. is 75 minutes."
+   "Add the jumps: 30 + 45.",
+   "So 30 + 45 = 75. From 1:30 p.m. to 2:45 p.m. is 75 minutes."
   ],
   "why": "The jumps 30 minutes + 45 minutes make 75 minutes.",
   "say": [
@@ -246,13 +314,14 @@
    "It is 75 minutes."
   ],
   "answer": "From 1:30 p.m. to 2:45 p.m. is 75 minutes.",
-  "note": "Exit answer key is empty; 75 minutes is from the guide."
+  "note": "Exit answer key is empty; 75 minutes is from the guide.",
+  "keep": [{"k": "open", "stops": ["1:30", "2:00", "2:45"], "jumps": [], "at": [0, 30, 75]}, {"k": "open", "stops": ["1:30", "2:00", "2:45"], "jumps": [[0, 1, "30 min"]], "at": [0, 30, 75]}, {"k": "open", "stops": ["1:30", "2:00", "2:45"], "jumps": [[0, 1, "30 min"], [1, 2, "45 min"]], "at": [0, 30, 75]}, [{"k": "open", "stops": ["1:30", "2:00", "2:45"], "jumps": [[0, 1, "30 min"], [1, 2, "45 min"]], "at": [0, 30, 75], "h": 150}, {"k": "eq", "rows": ["30 + 45 = ?"], "h": 60}], [{"k": "open", "stops": ["1:30", "2:00", "2:45"], "jumps": [[0, 1, "30 min"], [1, 2, "45 min"]], "at": [0, 30, 75], "h": 150}, {"k": "eq", "rows": ["30 + 45 = 75"], "h": 60}]]
  },
  "youdo-2": {
   "goal": "We find: the end time.",
   "steps": [
    "Start at 2:15.",
-   "Jump on 30 minutes to 2:45.",
+   "Jump on 30 minutes. Where do you land?",
    "So the game ends at 2:45."
   ],
   "why": "From 2:15 to 2:45 is 30 minutes.",
@@ -261,7 +330,8 @@
    "Count on 30 minutes.",
    "It ends at 2:45."
   ],
-  "answer": "The game ends at 2:45."
+  "answer": "The game ends at 2:45.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 135, 165, 30, {"j": [[135, 165, "+30 min", 1]], "m": {"135": "r", "165": "b"}, "n": {"135": "2:15", "165": "2:45"}}]]}]
  },
  "youdo-4": {
   "goal": "We decide: which is longer.",
@@ -269,7 +339,7 @@
    "Change to the same unit: seconds.",
    "1 minute is 60 seconds. 3 minutes: 60 + 60 + 60 = 180.",
    "Compare 180 and 150. 180 is greater.",
-   "So circle a) 3 minutes."
+   "So circle a). 3 minutes is longer."
   ],
   "why": "3 minutes is 180 seconds, more than 150 seconds.",
   "say": [
@@ -277,7 +347,8 @@
    "3 minutes is 180 seconds.",
    "180 is more than 150."
   ],
-  "answer": "A) 3 minutes is longer."
+  "answer": "A) 3 minutes is longer.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 0, 200, 20, {"j": [[0, 60, "1 minute", 0], [60, 120, "1 minute", 0], [120, 180, "1 minute", 0]], "m": {"150": "b", "180": "r"}, "l": [0, 60, 120]}], ["eq", "{r:180} > {b:150}", 38]]}, {"k": "gk", "p": [["nl", 0, 200, 20, {"j": [[0, 60, "1 minute", 0], [60, 120, "1 minute", 0], [120, 180, "1 minute", 0]], "m": {"150": "r", "180": "b"}, "l": [0, 60, 120]}], ["eq", "3 minutes = {b:180} seconds", 30], ["opt", ["a) 3 minutes", "b) 150 seconds", "c) They are equal."], {"per": 2}]]}]
  },
  "youdo-5": {
   "goal": "We decide: is 1 hour and 10 minutes 110 minutes?",
@@ -293,24 +364,26 @@
    "60 + 10 = 70.",
    "It is false."
   ],
-  "answer": "False. 1 hour and 10 minutes is 70 minutes."
+  "answer": "False. 1 hour and 10 minutes is 70 minutes.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["", [[60, "1 hour: 60", "r"], [10, "10", "b"]]]], {"top": "70 minutes"}], ["eq", "60 + 10 = {b:70}", 38], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-7": {
   "goal": "We find: how much Ali pays for the bike.",
   "steps": [
-   "10:30 a.m. to 1:30 p.m. is 3 hours.",
-   "The first hour costs QR 12.",
-   "2 more hours is 4 half hours: 4 × 5 = 20 riyals.",
-   "12 + 20 = 32.",
+   "Jump half hours from 10:30 a.m. to 1:30 p.m. That is 6 half hours.",
+   "The first 2 half hours are the first hour. It costs QR 12.",
+   "4 half hours are left. Each one costs QR 5: 4 × 5 = 20.",
+   "Add the 2 parts: 12 + 20.",
    "So Ali pays QR 32."
   ],
   "why": "QR 12 for the first hour and QR 5 for each of the 4 extra half hours: 12 + 20 = 32.",
   "say": [
-   "3 hours of bike.",
-   "First hour is 12 riyals.",
+   "6 half hours of bike.",
+   "The first hour is 12 riyals.",
    "4 half hours is 20 riyals."
   ],
-  "answer": "Ali pays QR 32."
+  "answer": "Ali pays QR 32.",
+  "keep": [2, {"k": "gk", "p": [["bar", [["", [[12, "first hour: 12", "r"], [5, "?", "e"], [5, "?", "e"], [5, "?", "e"], [5, "?", "e"]]]], {"top": "QR ?"}]]}, {"k": "gk", "p": [["bar", [["", [[12, "first hour: 12", "r"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]]]], {"top": "QR ?"}], ["eq", "4 × 5 = [20]", 34]]}, {"k": "gk", "p": [["bar", [["", [[12, "12", "r"], [20, "20", "b"]]]], {"top": "QR ?"}], ["eq", "12 + 20 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[12, "12", "r"], [20, "20", "b"]]]], {"top": "QR 32"}], ["eq", "12 + 20 = [32]", 34]]}]
  },
  "warm-3": {
   "goal": "We find: half of 30.",
@@ -372,5 +445,21 @@
    "It is 10:20."
   ],
   "answer": "The time is 10:20."
+ },
+ "warm-1": {
+  "goal": "We find: 56 − 20 = ?",
+  "steps": [
+   "Take away the tens: 5 − 2 = 3 tens.",
+   "The ones stay the same: 6.",
+   "So 56 − 20 = 36."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "56 − 20 = 36."
+  ],
+  "answer": "56 − 20 = 36.",
+  "keep": [{"k": "gk", "p": [["nl", 26, 66, 10, {"j": [[56, 46, "−10", 1], [46, 36, "−10", 1]], "m": {"56": "r", "36": "?"}, "l": []}], ["eq", "5 tens − 2 tens = 3 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 5, 6, {"x": [0, 2, 0]}], ["eq", "{r:6} ones stay", 30]]}, {"k": "gk", "p": [["nl", 26, 66, 10, {"j": [[56, 46, "−10", 0], [46, 36, "−10", 0]], "m": {"56": "r", "36": "b"}, "l": []}], ["eq", "56 − 20 = {b:36}", 38]]}]
  }
 }

@@ -1,21 +1,22 @@
 {
  "exit-0": {
-  "goal": "We decide: the type of triangle with sides of 7 cm, 4 cm and 5 cm.",
+  "goal": "We decide: the type of triangle with sides of 6 cm, 6 cm and 4 cm.",
   "steps": [
-   "Read the 3 lengths: 7 cm, 4 cm, 5 cm.",
-   "Are any 2 the same? No.",
-   "No equal sides: scalene.",
-   "So circle c) scalene."
+   "Read the 3 lengths: 6 cm, 6 cm, 4 cm.",
+   "Are any 2 the same? Yes: 6 cm and 6 cm.",
+   "2 equal sides: isosceles.",
+   "So circle b) isosceles."
   ],
-  "why": "7 cm, 4 cm and 5 cm are all different, so no sides are equal.",
+  "why": "2 sides are 6 cm. The third side is 4 cm, so only 2 sides are equal.",
   "say": [
-   "7 cm, 4 cm, 5 cm.",
-   "No equal sides.",
-   "It is scalene.",
-   "I circle c."
+   "6 cm, 6 cm, 4 cm.",
+   "2 equal sides.",
+   "It is isosceles.",
+   "I circle b."
   ],
-  "answer": "It is a scalene triangle.",
-  "note": "The answer key is empty. The answer (c, scalene) is taken from the guide."
+  "answer": "It is an isosceles triangle.",
+  "note": "The answer key is empty. The answer (c, scalene) is taken from the guide.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) equilateral", "b) isosceles", "c) scalene"], {"per": 1}]]}, {"k": "bar", "rows": [{"lab": "6 cm", "parts": [[6, "6", "o"]]}, {"lab": "6 cm", "parts": [[6, "6", "g"]]}, {"lab": "4 cm", "parts": [[4, "4", "b"]]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 5.657]], "sides": ["4 cm", "6 cm", "6 cm"]}]}, {"k": "gk", "p": [["opt", ["a) equilateral", ["b) isosceles", "now"], "c) scalene"], {"per": 1}]]}]
  },
  "exit-1": {
   "goal": "We decide: is a shape with 3 sides and one curved side a triangle?",
@@ -32,7 +33,13 @@
    "It is false."
   ],
   "answer": "False: it is not a triangle, because one side is curved.",
-  "note": "The answer key is empty. The answer (False) is taken from the guide."
+  "note": "The answer key is empty. The answer (False) is taken from the guide.",
+  "pic": {
+   "fp": "1te2z9z",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [3, 4.6]], "t": "3 straight sides", "c": "g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6.059, 0.557], [6.084, 1.078], [6.077, 1.563], [6.037, 2.012], [5.965, 2.426], [5.859, 2.803], [5.721, 3.145], [5.55, 3.45], [5.346, 3.72], [5.109, 3.953], [4.84, 4.151], [4.537, 4.312], [4.202, 4.438], [3.834, 4.528], [3.434, 4.582], [3.0, 4.6]], "t": "one curved side", "c": "o", "trace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [3, 4.6]], "t": "3 straight sides", "c": "g"}, {"p": [[0, 0], [6, 0], [6.059, 0.557], [6.084, 1.078], [6.077, 1.563], [6.037, 2.012], [5.965, 2.426], [5.859, 2.803], [5.721, 3.145], [5.55, 3.45], [5.346, 3.72], [5.109, 3.953], [4.84, 4.151], [4.537, 4.312], [4.202, 4.438], [3.834, 4.528], [3.434, 4.582], [3.0, 4.6]], "t": "curved: not a triangle", "c": "o", "trace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6.059, 0.557], [6.084, 1.078], [6.077, 1.563], [6.037, 2.012], [5.965, 2.426], [5.859, 2.803], [5.721, 3.145], [5.55, 3.45], [5.346, 3.72], [5.109, 3.953], [4.84, 4.151], [4.537, 4.312], [4.202, 4.438], [3.834, 4.528], [3.434, 4.582], [3.0, 4.6]], "t": "curved: not a triangle", "c": "o", "trace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}], "h": 230}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
  },
  "ido-0": {
   "goal": "We find: the triangle, and say why the others are not triangles.",
@@ -286,7 +293,22 @@
    "The sides must meet.",
    "This shape is not closed."
   ],
-  "answer": "It is not a triangle because it is not closed."
+  "answer": "It is not a triangle because it is not closed.",
+  "pic": {
+   "fp": "1leh5ut",
+   "make": [
+    ["Make a triangle with 3 straws. All the ends touch.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 4]], "c": "w"}]}],
+    ["Look at the shape on the card. Make it with straws. Cut a piece out of the left straw.", {"k": "own", "marks": [["ring", 3, 80, 35, 34]], "crop": [-26, -8, 170, 154]}],
+    ["Put a finger on the red dot. Move along the straws. Can you go all the way around?", {"k": "own", "marks": [["dot", 25, 82, "r"], ["t", 12, 96, "?", "r", 18]], "crop": [-26, -8, 170, 154]}]
+   ],
+   "see": [
+    ["Look at the shape. Look at the ends of the lines.", {"k": "own"}],
+    ["Put your finger on the red dot. Trace 2 sides.", {"k": "own", "marks": [["dot", 25, 82, "r"], ["path", "M25.0 82.0 L64.0 10.0 L124.0 130.0", "r"]], "crop": [-26, -8, 170, 154]}],
+    ["Keep tracing to the end. Can you get back to the red dot?", {"k": "own", "marks": [["dot", 25, 82, "r"], ["path", "M25.0 82.0 L64.0 10.0 L124.0 130.0 L4.0 130.0 L16.0 112.0", "r"], ["t", 2, 92, "?", "r", 18]], "crop": [-26, -8, 170, 154]}],
+    ["Now look at a real triangle. Trace it. All the sides meet.", [{"k": "own", "marks": [["ring", 3, 80, 35, 34]], "crop": [-26, -8, 170, 154], "h": 190}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 4]], "c": "w"}]}]],
+    ["So look at the ring. What is different? Finish the sentence.", [{"k": "own", "marks": [["ring", 3, 80, 35, 34]], "crop": [-26, -8, 170, 154], "h": 190}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 4]], "c": "w"}]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: a way to draw 2 different right triangles on the grid.",
@@ -370,19 +392,22 @@
  "warm-1": {
   "goal": "We find: QR 500 take away QR 275.",
   "steps": [
-   "Draw a number line. Start at QR 275. Count up to QR 500.",
-   "Jump QR 5 to QR 280.",
-   "Jump QR 220 to QR 500.",
-   "Add the jumps: 5 + 220 = 225.",
+   "Write 500 − 275 in columns.",
+   "Ones: 0 − 5. Not enough, and there are no tens. Exchange 1 hundred for 10 tens.",
+   "Exchange 1 ten for 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 7 = 2.",
+   "Hundreds: 4 − 2.",
    "So QR 500 − QR 275 = QR 225."
   ],
-  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "why": "Exchange first, then take away each column. Check: 225 + 275 = 500.",
   "say": [
-   "Start at QR 275.",
-   "Count up to QR 500.",
+   "Exchange 1 hundred for 10 tens.",
+   "Exchange 1 ten for 10 ones.",
    "It is QR 225."
   ],
-  "answer": "QR 225"
+  "answer": "QR 225",
+  "keep": [{"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [2, 1], "ex": {"2": "4", "1": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [1, 0], "ex": {"2": "4", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "?25", "heads": true, "hi": [1, 0], "ex": {"2": "4", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "?25", "heads": true, "hi": [2], "ex": {"2": "4", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "225", "heads": true, "ex": {"2": "4", "1": "9", "0": "10"}}],
+  "seePics": [{"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [1, 0], "ex": {"2": "4", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [2, 1], "ex": {"2": "4", "1": "9", "0": "10"}}]
  },
  "pre-1": {
   "goal": "We decide: is this a right angle?",

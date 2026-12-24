@@ -157,19 +157,19 @@
   {
    "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 7/10 as a percent?",
+   "ask": "What is 9/10 as a percent?",
    "look_for": {
-    "right": "70 hundredths = 70%.",
-    "mistake": "Writes 7%: multiplies the bottom by 10 but not the top."
+    "right": "90 hundredths = 90%.",
+    "mistake": "Writes 9%: multiplies the bottom by 10 but not the top."
    }
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Make each fraction out of 100 first.",
+   "ask": "What percent is 9 tenths? 1 fifth? 3 twentieths?",
    "look_for": {
-    "right": "True. False (70%). True.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "False (90%). True. True.",
+    "mistake": "Circles True for 9/10 = 9%: reads the 9 and does not change tenths to hundredths."
    }
   },
   {

@@ -242,7 +242,7 @@ add_support(L, {
     "exit": [
         S(["Make a square with 4 straws of 4 cm.", "Lay them in a line and measure: 16 cm."], ["Write 4 cm on every side.", "Count on: 4, 8, 12, 16."],
           "“4 sides of 4 cm.”", [SHAPE("square"), RULER(0, 16, 20)]),
-        S(["Make an open shape with string.", "Walk a finger round: it stops at the gap."], ["Draw an open shape. Circle the gap."],
+        S(["Make an open shape with string.", "Walk a finger around: it stops at the gap."], ["Draw an open shape. Circle the gap."],
           "“An open shape has a gap. You cannot go all the way around.”", [SHAPE("rectangle")]),
     ],
 })

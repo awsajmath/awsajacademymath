@@ -1,0 +1,419 @@
+{
+ "id": "G1_Hours_in_a_day",
+ "module": "g1_hours_in_a_day",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Noor says: “From midnight to the next midnight is 12 hours.” Circle True or False.\", svg=None, work=choices([\"True\", \"False\"]) + HRS, a=\"False. 24 hours.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;, &quot;digital&quot;: false, &quot;hands&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we check Noor.</p><h4>Teaching point</h4><p>Midnight to noon is one turn: 12 hours. Noon to midnight is one more turn: 24.</p><h4>How to do it</h4><ol><li>Midnight to noon: 12.</li><li>Noon to midnight: 12 more.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “Midnight to noon is *one turn*. / Noon to midnight / is one more turn. | 12 + 12 = [24]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 12 + 12 = 24. Then ask, true or false, midnight to midnight is 12 hours?</p><h4>Watch for</h4><p>Agreeing with Noor. Response: “What time is it 12 hours after midnight?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;, &quot;digital&quot;: false, &quot;hands&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 24, &quot;step&quot;: 1, &quot;labels&quot;: [0, 6, 12, 18, 24], &quot;jumps&quot;: [[0, 12, &quot;12 hours&quot;], [12, 24, &quot;12 hours&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Turn the hour hand of a toy clock all the way around 2 times.</li><li>Count the hours as it turns.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;, &quot;digital&quot;: false, &quot;hands&quot;: true}]\"></div><h5>Visual</h5><ol><li>Draw 2 clocks.</li><li>Write 12 under each.</li><li>Add the two 12s.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;, &quot;digital&quot;: true}]\"></div><h5>Teacher words</h5><p>“Midnight to midnight is 1 day: 24 hours.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;, &quot;digital&quot;: false, &quot;hands&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 24, &quot;step&quot;: 1, &quot;labels&quot;: [0, 6, 12, 18, 24], &quot;jumps&quot;: [[0, 12, &quot;12 hours&quot;], [12, 24, &quot;12 hours&quot;]]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 12, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 24}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. 24 hours.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;, &quot;digital&quot;: false, &quot;hands&quot;: true}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is midnight to midnight 12 hours?",
+    "steps": [
+     "Midnight to noon: the hour hand turns once. 12 hours.",
+     "Noon to midnight: it turns again. 12 + 12 = 24.",
+     "24 hours is not 12 hours.",
+     "So circle False. Midnight to midnight is 24 hours."
+    ],
+    "why": "12 hours is only 1 turn. Midnight to midnight is 2 turns: 1 day, 24 hours.",
+    "say": [
+     "Midnight to midnight is 2 turns.",
+     "12 + 12 = 24 hours."
+    ],
+    "answer": "False. Midnight to midnight is 24 hours.",
+    "ask": "Noor says: “From midnight to the next midnight is 12 hours.” Circle True or False. {True|*False} // [24] hours",
+    "pic": {
+     "fp": "2lzvaf",
+     "first": true,
+     "make": [
+      [
+       "Set a clock to 12. It is midnight.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          0,
+          {
+           "lab": "midnight",
+           "r": 80
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn the hour hand 1 time around. Now it is noon. Count the hours.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          0,
+          {
+           "lab": "12 hours",
+           "r": 80,
+           "a": [
+            0,
+            59.5
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn it 1 more time. Now it is midnight again.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {
+            "lab": "12 hours",
+            "r": 80,
+            "a": [
+             0,
+             59.5
+            ]
+           }
+          ],
+          [
+           "clk",
+           12,
+           0,
+           {
+            "lab": "12 hours",
+            "r": 80,
+            "a": [
+             0,
+             59.5
+            ]
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a clock. Midnight to noon is 1 turn.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          12,
+          0,
+          {
+           "lab": "midnight to noon",
+           "r": 80,
+           "a": [
+            0,
+            59.5
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 1 more clock. Noon to midnight is 1 more turn.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {
+            "lab": "midnight to noon",
+            "r": 80,
+            "a": [
+             0,
+             59.5
+            ]
+           }
+          ],
+          [
+           "clk",
+           12,
+           0,
+           {
+            "lab": "noon to midnight",
+            "r": 80,
+            "a": [
+             0,
+             59.5
+            ]
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Write 12 hours under each clock. Add them.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {
+            "lab": "12 hours",
+            "r": 80,
+            "a": [
+             0,
+             59.5
+            ]
+           }
+          ],
+          [
+           "clk",
+           12,
+           0,
+           {
+            "lab": "12 hours",
+            "r": 80,
+            "a": [
+             0,
+             59.5
+            ]
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ],
+         [
+          "eq",
+          "12 + 12 = [?]",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "So is it 12 hours? Circle True or False. Write the hours.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           12,
+           0,
+           {
+            "lab": "12 hours",
+            "r": 80,
+            "a": [
+             0,
+             59.5
+            ]
+           }
+          ],
+          [
+           "clk",
+           12,
+           0,
+           {
+            "lab": "12 hours",
+            "r": 80,
+            "a": [
+             0,
+             59.5
+            ]
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ],
+         [
+          "eq",
+          "[?] hours",
+          44
+         ],
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ],
+          {
+           "z": 40
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "clk",
+         12,
+         0,
+         {
+          "lab": "midnight to noon: 12 hours",
+          "r": 80,
+          "a": [
+           0,
+           59.5
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          12,
+          0,
+          {
+           "lab": "12 hours",
+           "r": 80,
+           "a": [
+            0,
+            59.5
+           ]
+          }
+         ],
+         [
+          "clk",
+          12,
+          0,
+          {
+           "lab": "12 hours",
+           "r": 80,
+           "a": [
+            0,
+            59.5
+           ]
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ],
+        [
+         "eq",
+         "12 + 12 = {b:24}",
+         38
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "1 turn",
+           [
+            [
+             12,
+             "12 hours",
+             "b"
+            ]
+           ]
+          ],
+          [
+           "midnight to midnight",
+           [
+            [
+             12,
+             "12 hours",
+             "b"
+            ],
+            [
+             12,
+             "12 hours",
+             "g"
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "",
+           [
+            [
+             12,
+             "12 hours",
+             "b"
+            ],
+            [
+             12,
+             "12 hours",
+             "g"
+            ]
+           ]
+          ]
+         ],
+         {
+          "top": "midnight to midnight"
+         }
+        ],
+        [
+         "eq",
+         "{b:24} hours",
+         40
+        ],
+        [
+         "opt",
+         [
+          "True",
+          "False"
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Think about the hour hand going round 2 times.",
+    "ask": "How many hours are from midnight to midnight?",
+    "right": "False. 24 hours.",
+    "mistake": "Agrees with Noor: stops at noon, after 12 hours."
+   },
+   "materials": "1 clock"
+  }
+ ]
+}

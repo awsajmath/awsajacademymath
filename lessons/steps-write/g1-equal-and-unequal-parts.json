@@ -3,7 +3,7 @@
   "goal": "We find: 1 line that splits the square into 2 equal parts.",
   "steps": [
    "Find the middle of the square.",
-   "Draw 1 line through the middle: down, across, or corner to corner.",
+   "Draw 1 line down through the middle.",
    "Fold on the line. Check: the 2 parts match.",
    "So 1 line through the middle makes 2 equal parts."
   ],
@@ -14,7 +14,8 @@
    "Down, across, or corner to corner."
   ],
   "answer": "One line down the middle, across the middle, or corner to corner splits the square into 2 equal parts.",
-  "note": "Answer key is empty; answer taken from the guide."
+  "note": "Answer key is empty; answer taken from the guide.",
+  "keep": [{"k": "own", "h": 260, "marks": [["dot", 39, 39, "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "cut": [[5, 0, 5, 10]], "t": "down"}, {"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "cut": [[0, 5, 10, 5]], "t": "across"}, {"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "cut": [[0, 2]], "t": "corner to corner"}]}, {"k": "own", "h": 260, "marks": [["fill", 4, 4, 35, 70, "y"], ["line", 39, 4, 39, 74, "b"], ["arrow", 22, 39, 56, 39]]}, {"k": "own", "h": 260, "marks": [["fill", 4, 4, 35, 70, "y"], ["fill", 39, 4, 35, 70, "g"], ["line", 39, 4, 39, 74, "b"], ["t", 21.5, 39, "equal", "k", 28], ["t", 56.5, 39, "equal", "k", 28]]}]
  },
  "exit-1": {
   "goal": "We decide: are the parts equal or unequal?",
@@ -29,7 +30,17 @@
    "I circle unequal."
   ],
   "answer": "The parts are unequal.",
-  "note": "Answer key is empty; answer taken from the guide."
+  "note": "Answer key is empty; answer taken from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 24, 34, "1", "k", 28], ["t", 104, 34, "2", "k", 28], ["t", 204, 34, "3", "k", 28]]}, {"k": "own", "marks": [["arrow", 24, 34, 43, 34, "b"], ["arrow", 24, 34, 5, 34, "b"], ["arrow", 104, 34, 163, 34, "b"], ["arrow", 104, 34, 45, 34, "b"], ["arrow", 204, 34, 243, 34, "b"], ["arrow", 204, 34, 165, 34, "b"], ["t", 24, 16, "small", "k", 22], ["t", 104, 16, "big", "k", 28], ["t", 204, 16, "medium", "k", 28]]}, [{"k": "own", "marks": [["t", 24, 34, "small", "k", 22], ["t", 104, 34, "big", "k", 28], ["t", 204, 34, "medium", "k", 28]]}, {"k": "gk", "p": [["opt", ["equal", ["unequal", "now"]], {"per": 2}]]}]],
+  "pic": {"fp": "w1gd8g", "make": [
+    ["Cut a paper strip into 3 parts, like this.", {"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32]]}],
+    ["Put part 1 on part 2. Does it cover all of part 2?", {"k": "own", "marks": [["fill", 44, 4, 40, 60, "y"], ["path", "M44 4L84 4L84 64L44 64Z", "b"], ["t", 64, 34, "1", "k", 32], ["t", 124, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32]]}],
+    ["Put part 1 on part 3. Does it cover all of part 3?", {"k": "own", "marks": [["fill", 164, 4, 40, 60, "y"], ["path", "M164 4L204 4L204 64L164 64Z", "b"], ["t", 104, 34, "2", "k", 32], ["t", 184, 34, "1", "k", 32], ["t", 224, 34, "3", "k", 32]]}]], "see": [
+    ["There are 3 parts. Are they the same size?", {"k": "own", "crop": [0, 0, 248, 96]}],
+    ["Draw a line as long as part 1.", {"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32], ["line", 6, 80, 42, 80, "r"]], "crop": [0, 0, 248, 96]}],
+    ["Draw a line for part 2. Is it as long as the red line?", {"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32], ["line", 6, 80, 42, 80, "r"], ["line", 46, 80, 162, 80, "b"]], "crop": [0, 0, 248, 96]}],
+    ["Draw a line for part 3. Is it the same as the others?", {"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32], ["line", 6, 80, 42, 80, "r"], ["line", 46, 80, 162, 80, "b"], ["line", 166, 80, 242, 80, "g"]], "crop": [0, 0, 248, 96]}],
+    ["So circle equal (same size) or unequal (not the same size).", [{"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32], ["line", 6, 80, 42, 80, "r"], ["line", 46, 80, 162, 80, "b"], ["line", 166, 80, 242, 80, "g"]], "crop": [0, 0, 248, 96]}, {"k": "gk", "p": [["opt", ["equal", "unequal"], {"per": 2}]]}]]]}
  },
  "ido-0": {
   "goal": "We find: how many groups, and how many candies in each group.",
@@ -45,7 +56,23 @@
    "4 equal groups.",
    "3 in each group."
   ],
-  "answer": "There are 4 equal groups with 3 candies in each group."
+  "answer": "There are 4 equal groups with 3 candies in each group.",
+  "pic": {
+   "fp": "i1d1vl",
+   "make": [
+    ["Put out 1 paper plate for each plate in the picture.", [{"k": "own", "h": 130}, {"k": "grp", "n": 4, "each": 3, "done": 0}]],
+    ["Put 1 counter on the first plate for each candy.", [{"k": "own", "marks": [["path", "M3 2H123V124H3Z", "o"]], "h": 130}, {"k": "grp", "n": 4, "each": 3, "done": 1}]],
+    ["Fill the other plates. Is it the same number each time?", [{"k": "own", "h": 130}, {"k": "grp", "n": 4, "each": 3, "done": 3}]]
+   ],
+   "see": [
+    ["Look at the plates of candies.", {"k": "own"}],
+    ["Each plate is 1 group. Touch each plate and count.", {"k": "own", "marks": [["t", 63, 148, "1", "b", 24], ["t", 197, 148, "2", "b", 24], ["t", 331, 148, "3", "b", 24], ["t", 465, 148, "?", "o", 24]], "crop": [-6, -6, 540, 180]}],
+    ["Count the candies on the first plate.", {"k": "own", "marks": [["t", 40, 41, "1", "n", 16], ["t", 86, 41, "2", "n", 16], ["path", "M29 132H97", "o"]], "crop": [-6, -6, 540, 150]}],
+    ["Look at the other plates. Do they have the same number?", {"k": "own", "marks": [["path", "M163 132H499", "o"]], "crop": [-6, -6, 540, 150]}],
+    ["So write how many groups and how many in each group.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["? groups", "? in each"]}]]
+   ]
+  },
+  "fill": ["4", "3"]
  },
  "ido-1": {
   "goal": "We decide: are the parts of the square equal, and how many parts are there?",
@@ -77,22 +104,40 @@
    "The parts are unequal.",
    "I circle unequal."
   ],
-  "answer": "The parts are unequal because the last part is bigger."
+  "answer": "The parts are unequal because the last part is bigger.",
+  "pic": {
+   "fp": "w1gd8g",
+   "make": [
+    ["Cut a paper strip into parts like the picture.", {"k": "own"}],
+    ["Take the first part and the last part.", {"k": "shape", "shapes": [{"p": [[0, 0], [49, 0], [49, 108], [0, 108]], "c": "o", "t": "first part"}, {"p": [[0, 0], [98, 0], [98, 108], [0, 108]], "c": "g", "t": "last part"}]}],
+    ["Put the first part on the last part. Does it cover all of it?", {"k": "own", "marks": [["fill", 105, 5, 49, 108, "o"], ["path", "M105 6H153V112H105Z", "r"], ["t", 180, 59, "?", "o", 24]], "crop": [102, 0, 106, 118], "h": 260}]
+   ],
+   "see": [
+    ["Look at the rectangle. Point to each part.", {"k": "own"}],
+    ["Color the first part. Is the second part the same size?", {"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["arrow", 42, 59, 72, 59, "r"]]}],
+    ["Slide the first part onto the last part. Does it cover all of it?", {"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["fill", 105, 5, 49, 108, "o"], ["t", 180, 59, "?", "o", 24]]}],
+    ["So circle equal or unequal.", [{"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["fill", 105, 5, 49, 108, "o"]], "h": 200}, {"k": "cards", "items": ["equal", "unequal"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["arrow", 42, 59, 72, 59, "r"]]},
+    {"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["fill", 105, 5, 49, 108, "o"], ["t", 180, 59, "?", "o", 24]]},
+    [{"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["fill", 105, 5, 98, 108, "g"]], "h": 200}, {"k": "cards", "items": ["equal", "unequal"]}]
+   ]
+  }
  },
  "wedo-0": {
-  "goal": "We find: how many counters are in each group when 12 counters make 2 equal groups.",
+  "goal": "We find: how many in each group when we share 12 into 2.",
   "steps": [
-   "Draw 2 groups.",
-   "Draw 1 counter in each group, again and again.",
-   "Stop when you have drawn 12 counters.",
-   "Count each group: 6 and 6. They are the same.",
-   "So there are 6 in each group."
+   "Draw 2 circles for the 2 groups. Draw 12 dots.",
+   "Deal 1 dot into each group. Keep going until all 12 dots are dealt.",
+   "Count the dots in 1 group.",
+   "So there are 6 counters in each group."
   ],
-  "why": "12 shared into 2 equal groups gives 6 and 6.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "I give 1 to each,",
-   "again and again.",
-   "6 and 6.",
+   "Deal 1 at a time.",
+   "Count 1 group.",
    "6 in each group."
   ],
   "answer": "There are 6 counters in each group."
@@ -110,22 +155,52 @@
    "Triangles can be equal parts too.",
    "There are 4 equal parts."
   ],
-  "answer": "The parts are equal: there are 4 equal parts."
+  "answer": "The parts are equal: there are 4 equal parts.",
+  "pic": {
+   "fp": "w1gd8g",
+   "make": [
+    ["Fold a paper square corner to corner.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[0, 2]]}]}],
+    ["Open it. Fold the other 2 corners. Open it again.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[0, 2], [1, 3]]}]}],
+    ["Cut out 2 parts. Put 1 on top of the other. Does it fit?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 2]], "c": "b", "t": "1 part"}, {"p": [[0, 0], [4, 0], [2, 2]], "c": "g", "t": "another part"}]}]
+   ],
+   "see": [
+    ["Look at the parts of the square. They are triangles.", {"k": "own"}],
+    ["Trace the blue triangle.", {"k": "own", "marks": [["path", "M6 5H112L59 57Z", "r"]]}],
+    ["Turn it onto the next triangle. Does it fit?", {"k": "own", "marks": [["path", "M6 5H112L59 57Z", "r"], ["path", "M113 7V111L61 59Z", "g"], ["arrow", 66, 34, 86, 54, "n"]]}],
+    ["Turn it again. Check the other triangles too.", {"k": "own", "marks": [["path", "M113 7V111L61 59Z", "g"], ["arrow", 86, 66, 66, 86, "n"], ["t", 59, 94, "?", "o", 20], ["t", 24, 59, "?", "o", 20]]}],
+    ["So circle equal or unequal.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["equal", "unequal"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: how many equal parts the circle has.",
   "steps": [
-   "Check the parts of the circle. Are they the same size? Yes.",
-   "Count the parts, not the lines: 1, 2, 3.",
-   "So the circle has 3 equal parts."
+   "Look at the parts. They are the same size.",
+   "Count the parts, not the lines.",
+   "So count 1, 2, 3. The circle has 3 equal parts."
   ],
   "why": "The circle has 3 parts, and they are all the same size.",
   "say": [
-   "Check the size first,",
-   "then count.",
+   "Check the size first.",
+   "Then count the parts.",
    "There are 3 equal parts."
   ],
-  "answer": "The circle has 3 equal parts."
+  "answer": "The circle has 3 equal parts.",
+  "pic": {
+   "fp": "iz26sj",
+   "make": [
+    ["Take a paper circle like the picture. Cut on the lines.", {"k": "own"}],
+    ["Put 1 part on another part. Do they fit?", {"k": "own", "marks": [["path", "M62 62L62.0 7.0A55 55 0 0 1 109.6 89.5Z", "r"], ["path", "M62 62L109.6 89.5A55 55 0 0 1 14.4 89.5Z", "g"], ["arrow", 82, 44, 72, 84, "n"]]}],
+    ["Put 1 counter on each part. Count the counters.", {"k": "own", "marks": [["path", "M86 40.0A8.0 8.0 0 0 0 86 56.0A8.0 8.0 0 0 0 86 40.0ZM86 41.6A6.4 6.4 0 0 0 86 54.4A6.4 6.4 0 0 0 86 41.6ZM86 43.2A4.8 4.8 0 0 0 86 52.8A4.8 4.8 0 0 0 86 43.2ZM86 44.8A3.2 3.2 0 0 0 86 51.2A3.2 3.2 0 0 0 86 44.8ZM86 46.4A1.6 1.6 0 0 0 86 49.6A1.6 1.6 0 0 0 86 46.4Z", "r"], ["t", 62, 94, "?", "o", 20], ["t", 37, 46, "?", "o", 20]]}]
+   ],
+   "see": [
+    ["Look at the circle. Look at the size of each part.", {"k": "own"}],
+    ["Trace 1 part. Are the other parts the same size?", {"k": "own", "marks": [["path", "M62 62L62.0 7.0A55 55 0 0 1 109.6 89.5Z", "r"]]}],
+    ["Count the parts, not the lines. Start here: 1.", {"k": "own", "marks": [["path", "M62 62L62.0 7.0A55 55 0 0 1 109.6 89.5Z", "r"], ["t", 86, 48, "1", "b", 22]]}],
+    ["So count all the parts. Write how many.", {"k": "own", "marks": [["t", 86, 48, "1", "b", 22], ["t", 62, 94, "?", "o", 20], ["t", 37, 46, "?", "o", 20]]}]
+   ]
+  },
+  "fill": ["2", "3"]
  },
  "wedo-3": {
   "goal": "We find: 1 line that splits the rectangle into 2 equal parts.",
@@ -162,30 +237,63 @@
  "youdo-1": {
   "goal": "We find: how many equal parts the rectangle has.",
   "steps": [
-   "Check the parts of the rectangle. Same size? Yes.",
-   "Count all the parts, shaded or not: 1, 2.",
-   "So the rectangle has 2 equal parts."
+   "Look at the parts. They are the same size.",
+   "Count all the parts, blue and white.",
+   "So count 1, 2. The rectangle has 2 equal parts."
   ],
-  "why": "The rectangle is split into 2 parts of the same size.",
+  "why": "The rectangle is split into parts of the same size.",
   "say": [
    "Equal parts are the same size.",
    "There are 2 equal parts."
   ],
-  "answer": "There are 2 equal parts."
+  "answer": "There are 2 equal parts.",
+  "pic": {
+   "fp": "iz26sj",
+   "make": [
+    ["Take a paper rectangle. Fold it in half.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "cut": [[2, 0, 2, 2]]}]}],
+    ["Do the sides fit on top of each other?", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "b", "t": "top"}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "under"}]}],
+    ["Open it. Put 1 counter on each part. Count.", {"k": "own", "marks": [["path", "M54 41.0A13.0 13.0 0 0 0 54 67.0A13.0 13.0 0 0 0 54 41.0ZM54 42.6A11.4 11.4 0 0 0 54 65.4A11.4 11.4 0 0 0 54 42.6ZM54 44.2A9.8 9.8 0 0 0 54 63.8A9.8 9.8 0 0 0 54 44.2ZM54 45.8A8.2 8.2 0 0 0 54 62.2A8.2 8.2 0 0 0 54 45.8ZM54 47.4A6.6 6.6 0 0 0 54 60.6A6.6 6.6 0 0 0 54 47.4ZM54 49.0A5.0 5.0 0 0 0 54 59.0A5.0 5.0 0 0 0 54 49.0ZM54 50.6A3.4 3.4 0 0 0 54 57.4A3.4 3.4 0 0 0 54 50.6ZM54 52.2A1.8 1.8 0 0 0 54 55.8A1.8 1.8 0 0 0 54 52.2Z", "r"], ["t", 154, 54, "?", "o", 24]]}]
+   ],
+   "see": [
+    ["Look at the rectangle. Look at the line in it.", {"k": "own", "marks": [["line", 104, 6, 104, 102, "r"]]}],
+    ["Is the blue part the same size as the white part?", {"k": "own", "marks": [["path", "M7 7H101V101H7Z", "r"], ["path", "M107 7H201V101H107Z", "g"]]}],
+    ["Count the blue part. Count the white part too.", {"k": "own", "marks": [["t", 54, 54, "1", "b", 26], ["t", 154, 54, "?", "o", 24]]}],
+    ["So write how many equal parts.", "="]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: how many equal parts the shape has.",
   "steps": [
-   "Check the parts. Are they the same size? Yes.",
-   "Go round and count the parts: 1, 2, 3, 4, 5.",
-   "So the shape has 5 equal parts."
+   "Look at the parts. They are the same size.",
+   "Go around the shape. Count each part 1 time.",
+   "So count 1, 2, 3, 4, 5. The shape has 5 equal parts."
   ],
   "why": "Every part is the same size, and there are 5 parts.",
   "say": [
    "Equal parts are the same size.",
    "There are 5 equal parts."
   ],
-  "answer": "There are 5 equal parts."
+  "answer": "There are 5 equal parts.",
+  "pic": {
+   "fp": "iz26sj",
+   "make": [
+    ["Take a paper shape like the picture. Cut on the lines.", {"k": "own"}],
+    ["Put 1 part on another part. Do they fit?", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["path", "M125 46.8L102.4 116.2L66 66Z", "g"], ["arrow", 86, 42, 96, 72, "n"]]}],
+    ["Put 1 counter on each part. Count the counters.", {"k": "own", "marks": [["path", "M85.7 31.9A7.0 7.0 0 0 0 85.7 45.9A7.0 7.0 0 0 0 85.7 31.9ZM85.7 33.5A5.4 5.4 0 0 0 85.7 44.3A5.4 5.4 0 0 0 85.7 33.5ZM85.7 35.1A3.8 3.8 0 0 0 85.7 42.699999999999996A3.8 3.8 0 0 0 85.7 35.1ZM85.7 36.699999999999996A2.2 2.2 0 0 0 85.7 41.1A2.2 2.2 0 0 0 85.7 36.699999999999996ZM85.7 38.3A0.6 0.6 0 0 0 85.7 39.5A0.6 0.6 0 0 0 85.7 38.3Z", "r"], ["path", "M97.8 69.3A7.0 7.0 0 0 0 97.8 83.3A7.0 7.0 0 0 0 97.8 69.3ZM97.8 70.89999999999999A5.4 5.4 0 0 0 97.8 81.7A5.4 5.4 0 0 0 97.8 70.89999999999999ZM97.8 72.5A3.8 3.8 0 0 0 97.8 80.1A3.8 3.8 0 0 0 97.8 72.5ZM97.8 74.1A2.2 2.2 0 0 0 97.8 78.5A2.2 2.2 0 0 0 97.8 74.1ZM97.8 75.7A0.6 0.6 0 0 0 97.8 76.89999999999999A0.6 0.6 0 0 0 97.8 75.7Z", "r"], ["t", 66.0, 99.46666666666665, "?", "o", 20]]}]
+   ],
+   "see": [
+    ["Look at the shape. Look at the size of each part.", {"k": "own"}],
+    ["Trace 1 part. Are the other parts the same size?", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"]]}],
+    ["Start at the red part: 1. Go around: 2, 3.", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.66666666666667, 38.93333333333333, "1", "b", 18], ["t", 97.8, 76.33333333333333, "2", "b", 18], ["t", 66.0, 99.46666666666665, "3", "b", 18]]}],
+    ["So count until you are back at the red part. Write how many.", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.66666666666667, 38.93333333333333, "1", "b", 18], ["t", 97.8, 76.33333333333333, "2", "b", 18], ["t", 66.0, 99.46666666666665, "3", "b", 18], ["t", 34.199999999999996, 76.33333333333333, "?", "o", 20]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.66666666666667, 38.93333333333333, "1", "b", 18], ["t", 97.8, 76.33333333333333, "2", "b", 18], ["t", 66.0, 99.46666666666665, "3", "b", 18], ["t", 34.199999999999996, 76.33333333333333, "?", "o", 20]]},
+    {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.7, 38.9, "1", "b", 32], ["t", 97.8, 76.3, "2", "b", 32], ["t", 66, 99.5, "3", "b", 32], ["t", 34.2, 76.3, "4", "b", 32], ["t", 46.3, 38.9, "5", "b", 32]]}
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: how many groups, and how many candies in each group.",
@@ -201,7 +309,23 @@
    "3 equal groups.",
    "Each group has 2."
   ],
-  "answer": "There are 3 equal groups, and each group has 2."
+  "answer": "There are 3 equal groups, and each group has 2.",
+  "pic": {
+   "fp": "i1d1vl",
+   "make": [
+    ["Put out 1 paper plate for each plate in the picture.", [{"k": "own", "h": 130}, {"k": "grp", "n": 3, "each": 2, "done": 0}]],
+    ["Put 1 counter on the first plate for each candy.", [{"k": "own", "marks": [["path", "M3 2H77V124H3Z", "o"]], "h": 130}, {"k": "grp", "n": 3, "each": 2, "done": 1}]],
+    ["Fill the other plates. Is it the same number each time?", [{"k": "own", "h": 130}, {"k": "grp", "n": 3, "each": 2, "done": 2}]]
+   ],
+   "see": [
+    ["Look at the plates of candies.", {"k": "own"}],
+    ["Each plate is 1 group. Touch each plate and count.", {"k": "own", "marks": [["t", 40, 148, "1", "b", 24], ["t", 128, 148, "2", "b", 24], ["t", 216, 148, "?", "o", 24]], "crop": [-6, -6, 268, 180]}],
+    ["Count the candies on the first plate.", {"k": "own", "marks": [["t", 40, 41, "1", "n", 16], ["path", "M6 132H74", "o"]], "crop": [-6, -6, 268, 150]}],
+    ["Look at the other plates. Do they have the same number?", {"k": "own", "marks": [["path", "M94 132H250", "o"]], "crop": [-6, -6, 268, 150]}],
+    ["So write how many groups and how many in each group.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["? groups", "? in each"]}]]
+   ]
+  },
+  "fill": ["3", "2"]
  },
  "youdo-4": {
   "goal": "We find: the shape with equal parts.",
@@ -248,23 +372,58 @@
    "1 big part and 1 small part."
   ],
   "answer": "Draw 1 line away from the middle, so one part is bigger than the other.",
-  "note": "The card says 'Draw lines', but 1 line is enough to make 2 parts that are not equal."
+  "note": "Many answers. Any line that does not cut the square in half is right. Slanted lines are fine too.",
+  "pic": {
+   "fp": "1j2fhr8",
+   "make": [
+    ["Fold a paper square in half. Open it.", {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"]]}],
+    ["Put 1 part on the other. They fit. These parts are equal.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "b", "t": "1 part"}, {"p": [[0, 0], [2, 0], [2, 4], [0, 4]], "c": "g", "t": "other part"}]}],
+    ["We want parts that are not equal. Fold a new square in a new place.", {"k": "own", "marks": [["t", 59, 59, "?", "o", 24]]}]
+   ],
+   "see": [
+    ["Look at the square. We need 2 parts that are not equal.", {"k": "own"}],
+    ["Find the middle. A line here makes 2 equal parts.", {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"]]}],
+    ["Do not draw the line in the middle. Move away from it.", {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"], ["arrow", 66, 59, 100, 59, "b"], ["arrow", 52, 59, 18, 59, "b"]]}],
+    ["So draw your line. Check: is 1 part bigger than the other?", {"k": "own"}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"]]},
+    {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"], ["arrow", 66, 59, 100, 59, "b"], ["arrow", 52, 59, 18, 59, "b"]]},
+    {"k": "own", "marks": [["line", 84, 6, 84, 112, "b"]]},
+    {"k": "own", "marks": [["fill", 6, 6, 78, 106, "b"], ["fill", 84, 6, 28, 106, "o"], ["line", 84, 6, 84, 112, "b"]]}
+   ]
+  }
  },
  "youdo-7": {
-  "goal": "We decide: is Ahmed right that the groups are unequal because they look different?",
+  "goal": "We decide: is Ahmed right that the groups are unequal?",
   "steps": [
    "Count the first group: 4.",
    "Count the second group: 4.",
-   "Same number, so the groups are equal.",
-   "So Ahmed is not right. Circle No."
+   "The places are different. The number is the same.",
+   "So the groups are equal. Ahmed is not right. Circle No. There are 4 in each."
   ],
-  "why": "Each group has 4, so the groups are equal even though they look different.",
+  "why": "Equal groups have the same number, even when they look different.",
   "say": [
    "Same number means equal.",
-   "Each group has 4.",
-   "I circle No."
+   "Each group has 4."
   ],
-  "answer": "Ahmed is not right: each group has 4, so the groups are equal."
+  "answer": "No. Each group has 4, and the groups are equal.",
+  "pic": {
+   "fp": "30we3z",
+   "make": [
+    ["Put 1 counter on each candy in the first group.", {"k": "own", "marks": [["path", "M40 28.8A12.2 12.2 0 0 0 40 53.2A12.2 12.2 0 0 0 40 28.8ZM40 31.8A9.2 9.2 0 0 0 40 50.2A9.2 9.2 0 0 0 40 31.8ZM40 34.8A6.2 6.2 0 0 0 40 47.2A6.2 6.2 0 0 0 40 34.8ZM40 37.8A3.2 3.2 0 0 0 40 44.2A3.2 3.2 0 0 0 40 37.8Z", "r"], ["path", "M86 28.8A12.2 12.2 0 0 0 86 53.2A12.2 12.2 0 0 0 86 28.8ZM86 31.8A9.2 9.2 0 0 0 86 50.2A9.2 9.2 0 0 0 86 31.8ZM86 34.8A6.2 6.2 0 0 0 86 47.2A6.2 6.2 0 0 0 86 34.8ZM86 37.8A3.2 3.2 0 0 0 86 44.2A3.2 3.2 0 0 0 86 37.8Z", "r"], ["path", "M40 72.8A12.2 12.2 0 0 0 40 97.2A12.2 12.2 0 0 0 40 72.8ZM40 75.8A9.2 9.2 0 0 0 40 94.2A9.2 9.2 0 0 0 40 75.8ZM40 78.8A6.2 6.2 0 0 0 40 91.2A6.2 6.2 0 0 0 40 78.8ZM40 81.8A3.2 3.2 0 0 0 40 88.2A3.2 3.2 0 0 0 40 81.8Z", "r"], ["path", "M86 72.8A12.2 12.2 0 0 0 86 97.2A12.2 12.2 0 0 0 86 72.8ZM86 75.8A9.2 9.2 0 0 0 86 94.2A9.2 9.2 0 0 0 86 75.8ZM86 78.8A6.2 6.2 0 0 0 86 91.2A6.2 6.2 0 0 0 86 78.8ZM86 81.8A3.2 3.2 0 0 0 86 88.2A3.2 3.2 0 0 0 86 81.8Z", "r"]]}],
+    ["Move these counters onto the candies in the second group.", {"k": "own", "marks": [["path", "M196.0 28.8A12.2 12.2 0 0 0 196.0 53.2A12.2 12.2 0 0 0 196.0 28.8ZM196.0 31.8A9.2 9.2 0 0 0 196.0 50.2A9.2 9.2 0 0 0 196.0 31.8ZM196.0 34.8A6.2 6.2 0 0 0 196.0 47.2A6.2 6.2 0 0 0 196.0 34.8ZM196.0 37.8A3.2 3.2 0 0 0 196.0 44.2A3.2 3.2 0 0 0 196.0 37.8Z", "r"], ["path", "M242.0 28.8A12.2 12.2 0 0 0 242.0 53.2A12.2 12.2 0 0 0 242.0 28.8ZM242.0 31.8A9.2 9.2 0 0 0 242.0 50.2A9.2 9.2 0 0 0 242.0 31.8ZM242.0 34.8A6.2 6.2 0 0 0 242.0 47.2A6.2 6.2 0 0 0 242.0 34.8ZM242.0 37.8A3.2 3.2 0 0 0 242.0 44.2A3.2 3.2 0 0 0 242.0 37.8Z", "r"], ["path", "M40 72.8A12.2 12.2 0 0 0 40 97.2A12.2 12.2 0 0 0 40 72.8ZM40 75.8A9.2 9.2 0 0 0 40 94.2A9.2 9.2 0 0 0 40 75.8ZM40 78.8A6.2 6.2 0 0 0 40 91.2A6.2 6.2 0 0 0 40 78.8ZM40 81.8A3.2 3.2 0 0 0 40 88.2A3.2 3.2 0 0 0 40 81.8Z", "r"], ["path", "M86 72.8A12.2 12.2 0 0 0 86 97.2A12.2 12.2 0 0 0 86 72.8ZM86 75.8A9.2 9.2 0 0 0 86 94.2A9.2 9.2 0 0 0 86 75.8ZM86 78.8A6.2 6.2 0 0 0 86 91.2A6.2 6.2 0 0 0 86 78.8ZM86 81.8A3.2 3.2 0 0 0 86 88.2A3.2 3.2 0 0 0 86 81.8Z", "r"], ["arrow", 112, 63, 166, 63, "r"]]}],
+    ["Go on. Do the counters cover all the candies?", {"k": "own", "marks": [["path", "M196.0 28.8A12.2 12.2 0 0 0 196.0 53.2A12.2 12.2 0 0 0 196.0 28.8ZM196.0 31.8A9.2 9.2 0 0 0 196.0 50.2A9.2 9.2 0 0 0 196.0 31.8ZM196.0 34.8A6.2 6.2 0 0 0 196.0 47.2A6.2 6.2 0 0 0 196.0 34.8ZM196.0 37.8A3.2 3.2 0 0 0 196.0 44.2A3.2 3.2 0 0 0 196.0 37.8Z", "r"], ["path", "M242.0 28.8A12.2 12.2 0 0 0 242.0 53.2A12.2 12.2 0 0 0 242.0 28.8ZM242.0 31.8A9.2 9.2 0 0 0 242.0 50.2A9.2 9.2 0 0 0 242.0 31.8ZM242.0 34.8A6.2 6.2 0 0 0 242.0 47.2A6.2 6.2 0 0 0 242.0 34.8ZM242.0 37.8A3.2 3.2 0 0 0 242.0 44.2A3.2 3.2 0 0 0 242.0 37.8Z", "r"], ["path", "M288.0 28.8A12.2 12.2 0 0 0 288.0 53.2A12.2 12.2 0 0 0 288.0 28.8ZM288.0 31.8A9.2 9.2 0 0 0 288.0 50.2A9.2 9.2 0 0 0 288.0 31.8ZM288.0 34.8A6.2 6.2 0 0 0 288.0 47.2A6.2 6.2 0 0 0 288.0 34.8ZM288.0 37.8A3.2 3.2 0 0 0 288.0 44.2A3.2 3.2 0 0 0 288.0 37.8Z", "r"], ["path", "M86 72.8A12.2 12.2 0 0 0 86 97.2A12.2 12.2 0 0 0 86 72.8ZM86 75.8A9.2 9.2 0 0 0 86 94.2A9.2 9.2 0 0 0 86 75.8ZM86 78.8A6.2 6.2 0 0 0 86 91.2A6.2 6.2 0 0 0 86 78.8ZM86 81.8A3.2 3.2 0 0 0 86 88.2A3.2 3.2 0 0 0 86 81.8Z", "r"]]}]
+   ],
+   "see": [
+    ["Read what Ahmed says. Look at the 2 groups.", {"k": "own"}],
+    ["Count the first group: 4.", {"k": "own", "marks": [["t", 40, 41, "1", "n", 17], ["t", 86, 41, "2", "n", 17], ["t", 40, 85, "3", "n", 17], ["t", 86, 85, "4", "n", 17], ["t", 63, 142, "4", "b", 26]], "crop": [-4, -4, 382, 166]}],
+    ["Count the second group.", {"k": "own", "marks": [["t", 196.0, 41, "1", "n", 17], ["t", 242.0, 41, "2", "n", 17], ["t", 288.0, 41, "3", "n", 17], ["t", 63, 142, "4", "b", 26], ["t", 265, 142, "?", "o", 24]], "crop": [-4, -4, 382, 166]}],
+    ["Equal means the same number. The places do not matter.", {"k": "own", "marks": [["t", 63, 142, "4", "b", 26], ["t", 265, 142, "?", "o", 24]], "crop": [-4, -4, 382, 166]}],
+    ["So circle Yes or No. Write how many in each group.", [{"k": "own", "marks": [["t", 63, 142, "4", "b", 26], ["t", 265, 142, "?", "o", 24]], "crop": [-4, -4, 382, 166], "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[?] in each", 34]]}]]
+   ]
+  },
+  "fill": ["4", "4"]
  },
  "warm-0": {
   "goal": "We find: 9 + 4 = ?",
@@ -295,5 +454,117 @@
    "The one that goes further is longer."
   ],
   "answer": "The bottom pencil is longer."
+ },
+ "warm-2": {
+  "goal": "We find: 40 + 3 = ?",
+  "steps": [
+   "40 is 4 tens. 3 is 3 ones.",
+   "Put the tens and the ones together.",
+   "So 40 + 3 = 43."
+  ],
+  "why": "40 fills the tens. 3 fills the ones.",
+  "say": [
+   "40 is 4 tens.",
+   "40 + 3 = 43."
+  ],
+  "answer": "40 + 3 = 43.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "40"}], ["b10", 0, 0, 0, {"a": [0, 0, 3], "lab": "3"}], {"gap": 80}]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 0, 3]}], ["eq", "40 + 3 = [?]", 38]]}, {"k": "gk", "p": [["nl", 38, 45, 1, {"j": [[40, 43, "+3", 0]], "m": {"40": "r", "43": "b"}, "l": 1}], ["eq", "40 + 3 = {b:43}", 38]]}]
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "Start at 0.",
+   "Count in 10s: 10, 20, 30.",
+   "So count 1 more 10. 30 + 10 = 40. The arrow is on 40."
+  ],
+  "why": "Each mark is 10 more.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The arrow is on 40.",
+  "pic": {
+   "fp": "k6c9q3",
+   "see": [
+    ["Look at the red arrow. Put your finger on its mark.", {"k": "own", "marks": [["ring", 160, 5, 32, 73], ["fill", 158, 80, 36, 24, "w"], ["t", 176, 92, "?", "o", 24]]}],
+    ["Start at 0. Count in 10s: 10, 20, 30.", {"k": "own", "marks": [["path", "M24 48Q43 22 62 48", "r"], ["path", "M62 48Q81 22 100 48", "r"], ["path", "M100 48Q119 22 138 48", "r"], ["fill", 158, 80, 36, 24, "w"], ["t", 176, 92, "?", "o", 24]]}],
+    ["So count 10 more to the arrow. Write the number.", {"k": "own", "marks": [["path", "M24 48Q43 22 62 48", "r"], ["path", "M62 48Q81 22 100 48", "r"], ["path", "M100 48Q119 22 138 48", "r"], ["path", "M138 48Q157 22 176 48", "b"], ["fill", 158, 80, 36, 24, "w"], ["t", 176, 92, "?", "o", 24]]}]
+   ]
+  },
+  "fill": ["40"]
+ },
+ "pre-0": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "The first plate has 3.",
+   "The other plates have 3 and 3.",
+   "So all 3 plates have the same number. Circle yes."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "3, 3, 3.",
+   "The same number.",
+   "The groups are equal."
+  ],
+  "answer": "Yes. Each plate has 3 candies.",
+  "pic": {
+   "fp": "13h593",
+   "see": [
+    ["Count the candies on the first plate: 3.", {"k": "own", "marks": [["ring", 0, 0, 114, 114], ["t", 57, 132, "3", "b", 24]], "crop": [-6, -6, 370, 154]}],
+    ["Count the candies on the other plates. Is it the same number?", {"k": "own", "marks": [["t", 57, 132, "3", "b", 24], ["t", 179, 132, "?", "o", 24], ["t", 301, 132, "?", "o", 24]], "crop": [-6, -6, 370, 154]}],
+    ["So circle yes or no.", [{"k": "own", "marks": [["t", 57, 132, "3", "b", 24], ["t", 179, 132, "?", "o", 24], ["t", 301, 132, "?", "o", 24]], "crop": [-6, -6, 370, 154], "h": 200}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  },
+  "fill": ["3", "3"]
+ },
+ "pre-1": {
+  "goal": "We find: how many candies are on each plate.",
+  "steps": [
+   "Count the first plate: 1, 2, 3, and 1 more.",
+   "Count the second plate. It is the same number.",
+   "So there are 4 candies on each plate."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Touch and count.",
+   "4 on each plate."
+  ],
+  "answer": "There are 4 candies on each plate.",
+  "pic": {
+   "fp": "99nunb",
+   "see": [
+    ["Touch and count the candies on the first plate.", {"k": "own", "marks": [["t", 37, 38, "1", "n", 16], ["t", 77, 38, "2", "n", 16], ["t", 37, 76, "3", "n", 16]]}],
+    ["Count the second plate. Is it the same number?", {"k": "own", "marks": [["path", "M121 57A58 56 0 0 0 237 57A58 56 0 0 0 121 57Z", "o"]], "crop": [-6, -6, 252, 126]}],
+    ["So write how many candies are on each plate.", {"k": "own", "marks": [["t", 57, 134, "?", "o", 24], ["t", 179, 134, "?", "o", 24]], "crop": [-6, -6, 252, 160]}]
+   ]
+  },
+  "fill": ["4", "4"]
+ },
+ "pre-2": {
+  "goal": "We find: which 2 towers are equal.",
+  "steps": [
+   "The first tower has 3 cubes.",
+   "The second tower has 5 cubes.",
+   "So the third tower has 3 cubes. Circle the first and third towers."
+  ],
+  "why": "Equal towers have the same number of cubes.",
+  "say": [
+   "Equal means the same.",
+   "3 cubes and 3 cubes."
+  ],
+  "answer": "The first and third towers are equal. Each has 3 cubes.",
+  "pic": {
+   "fp": "1jfgiag",
+   "see": [
+    ["Look at the 3 towers. Count the cubes in the first tower: 3.", {"k": "own", "marks": [["t", 23, 81, "3", "n", 18], ["t", 23, 111, "2", "n", 18], ["t", 23, 141, "1", "n", 18], ["t", 23, 178, "3", "b", 24]], "crop": [-10, -6, 226, 206]}],
+    ["Count the cubes in the other towers.", {"k": "own", "marks": [["t", 23, 178, "3", "b", 24], ["t", 103, 178, "?", "o", 24], ["t", 183, 178, "?", "o", 24]], "crop": [-10, -6, 226, 206]}],
+    ["So circle the 2 towers with the same number of cubes.", "="]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 23, 81, "3", "n", 18], ["t", 23, 111, "2", "n", 18], ["t", 23, 141, "1", "n", 18], ["t", 23, 178, "3", "b", 24]], "crop": [-10, -6, 226, 206]},
+    {"k": "own", "marks": [["t", 23, 178, "3", "b", 24], ["t", 103, 178, "5", "b", 24], ["t", 183, 178, "?", "o", 24]], "crop": [-10, -6, 226, 206]},
+    {"k": "own", "marks": [["ring", 1, 60, 44, 102], ["ring", 161, 60, 44, 102], ["t", 23, 178, "3", "b", 24], ["t", 103, 178, "5", "b", 24], ["t", 183, 178, "3", "b", 24]], "crop": [-10, -6, 226, 206]}
+   ]
+  }
  }
 }

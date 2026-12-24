@@ -85,7 +85,7 @@ L = dict(
              notes="ASK: 'What is 30 − 7?' (23). 'So 32 take away what lands on 23?' Count the jumps from 32 back to 23: 9. Or: 32 is 2 more than 30, so take 2 more: 9."),
     ],
     youdo=[
-        dict(stars=1, prompt="Use the number line.", svg=bridge_line(16, 22, unit=50),
+        dict(stars=1, prompt="Use the number line.", svg=bridge_line(14, 22, unit=37.5),
              work=eqs("22 − 2 = {S}", "22 − 7 = {S}"), a="20 · 15"),
         dict(stars=1, prompt="Split 9. Work out 12 − 9.", svg=pw(9, 2, None),
              work=eqs("12 − 2 = {S}", "10 − {S} = {S}"), a="9 = 2 and 7 · 12 − 2 = 10 · 10 − 7 = 3"),
@@ -317,7 +317,7 @@ L["warm4_guides"] = [
         tools=[{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[9, 6, "−3"]]}],
         support=S(["Put 9 counters on a ten frame.", "Take 3 away.", "Count what is left: 6."], ["Draw 9 dots.", "Cross out 3.", "Count the rest."], "“9 take away 3 leaves 6.”",
                   [{"k": "tenframe", "count": 9}, {"k": "partwhole", "whole": 9, "parts": [3, "?"]}])),
-    _gd(intro="In this box we find the shape with no corners.", steps=["Look at each shape.", "Run a finger round it.", "Circle the circle."],
+    _gd(intro="In this box we find the shape with no corners.", steps=["Look at each shape.", "Run a finger around it.", "Circle the circle."],
         point="A corner is where 2 straight sides meet. A circle has a curved edge and no corners.", ell="Frame: “The circle has no corners.”",
         tier2="Hold real shape tiles.", watch="Circling a shape with corners. Response: “Feel for a corner.”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}],
         support=S(["Hold a circle, a square and a triangle tile.", "Feel each edge for a corner.", "The circle has none."], ["Draw a dot on every corner of each shape.", "The circle has no dots."],

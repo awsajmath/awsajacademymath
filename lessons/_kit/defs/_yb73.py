@@ -155,7 +155,7 @@ def cube_rows(n, per=10, s=34, gap=4, col="#2f6fd1"):
 
 
 def straws(t, o, h=150, sw=9, gap=4, bgap=30):
-    """t bundles of 10 straws (a red band round each) then o loose straws."""
+    """t bundles of 10 straws (a red band around each) then o loose straws."""
     b, x = "", 6
     for _ in range(t):
         x0 = x

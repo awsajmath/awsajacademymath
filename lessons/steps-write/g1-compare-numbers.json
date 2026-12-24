@@ -209,7 +209,8 @@
    "Find the first different column."
   ],
   "answer": "93 > 39 and 62 < 69.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["9", "3"], ["3", "9"]], {}], ["pv", ["Tens", "Ones"], [["6", "2"], ["6", "9"]], {}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["9", "3"], ["3", "9"]], {"hl": 0}], ["pv", ["Tens", "Ones"], [["6", "2"], ["6", "9"]], {}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["9", "3"], ["3", "9"]], {}], ["pv", ["Tens", "Ones"], [["6", "2"], ["6", "9"]], {"hl": 1}], {"gap": 60}]]}, {"k": "eq", "rows": ["93 > 39", "62 < 69"]}]
  },
  "youdo-4": {
   "goal": "We decide: the words that make each one true.",
@@ -242,7 +243,21 @@
    "8 tens is more.",
    "It is False."
   ],
-  "answer": "False. 81 has 8 tens, 18 has 1 ten, so 81 > 18."
+  "answer": "False. 81 has 8 tens, 18 has 1 ten, so 81 > 18.",
+  "pic": {
+   "fp": "u687qc",
+   "make": [
+    ["Build 18: 1 rod and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 8, {"lab": "18"}], {"gap": 60}]]}],
+    ["Build 81: 8 rods and 1 cube.", {"k": "gk", "p": [["row", ["b10", 0, 1, 8, {"lab": "18"}], ["b10", 0, 8, 1, {"lab": "81"}], {"gap": 60}]]}],
+    ["Count the rods first. Each rod is 10. Which number has more?", "="]
+   ],
+   "see": [
+    ["Read Wafa's words. Wafa looks at the ones.", [{"k": "own", "marks": [["path", "M68 3H133V87H68Z", "b"], ["path", "M274 3H339V87H274Z", "b"]]}, {"k": "cards", "items": ["18 is greater than 81.", "8 ones is more than 1 one."], "w": 1}]],
+    ["Look at the tens first: 1 ten and 8 tens.", {"k": "own", "marks": [["path", "M3 3H68V87H3Z", "b"], ["path", "M209 3H274V87H209Z", "b"]]}],
+    ["Find 18 and 81 on the number line. Further right is greater.", [{"k": "own", "h": 120, "marks": [["ring", 40, 102, 56, 34], ["ring", 246, 102, 56, 34]], "crop": [-4, -4, 350, 146]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[18, "18", "r"], [81, "81", "b"]]}]],
+    ["So is Wafa right? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: is 41 less than, greater than or equal to 38?",
@@ -258,7 +273,21 @@
    "41 is after 38.",
    "41 is greater than 38."
   ],
-  "answer": "41 is greater than 38: 41 > 38."
+  "answer": "41 is greater than 38: 41 > 38.",
+  "pic": {
+   "fp": "c8ua49",
+   "make": [
+    ["Build 41: 4 rods and 1 cube.", {"k": "gk", "p": [["row", ["b10", 0, 4, 1, {"lab": "41"}], {"gap": 60}]]}],
+    ["Build 38: 3 rods and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 4, 1, {"lab": "41"}], ["b10", 0, 3, 8, {"lab": "38"}], {"gap": 60}]]}],
+    ["Count the rods first. Which number has more rods?", "="]
+   ],
+   "see": [
+    ["Find 38 on the number line.", {"k": "own", "marks": [["ring", 148.60000000000002, 42, 42, 34]], "crop": [0, -10, 520, 94]}],
+    ["Find 41 on the number line.", {"k": "own", "marks": [["ring", 148.60000000000002, 42, 42, 34], ["ring", 284.20000000000005, 42, 42, 34]], "crop": [0, -10, 520, 94]}],
+    ["Go right on the line. The numbers get greater.", {"k": "own", "marks": [["ring", 148.60000000000002, 42, 42, 34], ["ring", 284.20000000000005, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}],
+    ["So look at 41. Circle the right words.", [{"k": "own", "marks": [["ring", 148.60000000000002, 42, 42, 34], ["ring", 284.20000000000005, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, {"k": "cards", "items": ["less than", "greater than", "equal to"]}]]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We find: <, > or = for each pair.",
@@ -291,31 +320,45 @@
    "27 is after 23.",
    "27 is greater than 23."
   ],
-  "answer": "27 is greater than 23."
+  "answer": "27 is greater than 23.",
+  "pic": {
+   "fp": "1sv8f4c",
+   "make": [
+    ["Build 27: 2 rods and 7 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 7, {"lab": "27"}], {"gap": 60}]]}],
+    ["Build 23: 2 rods and 3 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 7, {"lab": "27"}], ["b10", 0, 2, 3, {"lab": "23"}], {"gap": 60}]]}],
+    ["The rods are the same. Which number has more cubes?", "="]
+   ],
+   "see": [
+    ["Find 23 on the number line.", {"k": "own", "marks": [["ring", 148.60000000000002, 42, 42, 34]], "crop": [0, -10, 520, 94]}],
+    ["Find 27 on the number line.", {"k": "own", "marks": [["ring", 148.60000000000002, 42, 42, 34], ["ring", 329.40000000000003, 42, 42, 34]], "crop": [0, -10, 520, 94]}],
+    ["Go right on the line. The numbers get greater.", {"k": "own", "marks": [["ring", 148.60000000000002, 42, 42, 34], ["ring", 329.40000000000003, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}],
+    ["So look at 27. Circle the right words.", [{"k": "own", "marks": [["ring", 148.60000000000002, 42, 42, 34], ["ring", 329.40000000000003, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, {"k": "cards", "items": ["less than", "greater than", "equal to"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "19 and 90: 1 ten is less than 9 tens.",
-   "8 tens is 80. 9 ones is 9.",
-   "80 and 9: 8 tens is more than 0 tens.",
-   "30 ones is 3 tens. 3 tens and 3 tens are the same.",
+   "8 tens and 9 ones: 8 tens is more than 0 tens.",
+   "30 ones and 3 tens: 30 ones make 3 tens.",
    "So 19 < 90, 8 tens > 9 ones and 30 ones = 3 tens."
   ],
   "why": "Write each part as a number, then the tens decide.",
   "say": [
-   "Write each part as a number.",
+   "Look at the tens first.",
    "Then compare the tens.",
    "Write the signs."
   ],
-  "answer": "19 < 90, 80 > 9 and 30 = 30."
+  "answer": "19 < 90, 80 > 9 and 30 = 30.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "{r:19} < {b:90}"], ["eq", "{r:8 tens} > {b:9 ones}"], ["eq", "{r:30 ones} = {b:3 tens}"]]}]
  },
  "youdo-6": {
   "goal": "We find: a number that makes each one true.",
   "steps": [
    "forty-eight is 48. Any number less than 48 fits.",
    "Any number less than 15 fits the second one.",
-   "6 tens is 60.",
+   "6 tens: count the rods in tens.",
    "So for example 48 > 20, 10 < 15 and 6 tens = 60."
   ],
   "why": "20 is less than 48, 10 is less than 15, and 6 tens is 60.",
@@ -324,7 +367,8 @@
    "Pick numbers that are less.",
    "6 tens is 60."
   ],
-  "answer": "Any number less than 48, any number less than 15, and 60."
+  "answer": "Any number less than 48, any number less than 15, and 60.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["eq", "forty-eight > [20]"], ["eq", "[10] < 15"], ["eq", "6 tens = [60]"]]}]
  },
  "youdo-7": {
   "goal": "We find: <, > or = for each pair.",
@@ -357,7 +401,22 @@
    "Stop before 35.",
    "33 or 34."
   ],
-  "answer": "I could be 33 or 34."
+  "answer": "I could be 33 or 34.",
+  "pic": {
+   "fp": "94k6w5",
+   "make": [
+    ["Lay number cards from 30 to 37 in a row.", {"k": "cards", "items": ["30", "31", "32", "33", "34", "35", "36", "37"], "w": 8}],
+    ["Greater than 32: turn over 32 and all the cards before it.", {"k": "cards", "items": ["", "", "", "33", "34", "35", "36", "37"], "w": 8, "dim": [0, 1, 2]}],
+    ["Less than 35: find 35. Which cards do you turn over now?", {"k": "cards", "items": ["", "", "", "33", "34", "35", "36", "37"], "w": 8, "dim": [0, 1, 2], "now": [5]}]
+   ],
+   "see": [
+    ["Look at the number line. Read the 2 clues.", [{"k": "own"}, {"k": "cards", "items": ["greater than 32", "less than 35"]}]],
+    ["Greater than 32: find 32. Go right.", {"k": "own", "marks": [["ring", 128.4, 42, 40, 30], ["arrow", 148.4, -12, 600, -12, "b"]], "crop": [0, -60, 640, 140]}],
+    ["Less than 35: find 35. Go left.", {"k": "own", "marks": [["ring", 128.4, 42, 40, 30], ["arrow", 148.4, -12, 600, -12, "b"], ["ring", 300, 42, 40, 30], ["arrow", 320, -40, 40, -40, "r"]], "crop": [0, -60, 640, 140]}],
+    ["So write the numbers after 32 and before 35.", [{"k": "own", "marks": [["ring", 128.4, 42, 40, 30], ["arrow", 148.4, -12, 600, -12, "b"], ["ring", 300, 42, 40, 30], ["arrow", 320, -40, 40, -40, "r"]], "crop": [0, -60, 640, 140]}, {"k": "eq", "rows": ["I could be _ or _"]}]]
+   ]
+  },
+  "box": ["33", "34"]
  },
  "youdo-9": {
   "goal": "We decide: is 2 tens and 13 ones less than 3 tens?",
@@ -373,7 +432,8 @@
    "That makes 33.",
    "33 is greater than 30."
   ],
-  "answer": "False. 2 tens and 13 ones is 33, and 33 > 30."
+  "answer": "False. 2 tens and 13 ones is 33, and 33 > 30.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}], ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}], ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], {"gap": 70}], ["eq", "33 {b:>} 30", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-1": {
   "goal": "We find: the greater amount, 9 tens or 9 ones.",
@@ -407,6 +467,102 @@
    "20 has dots left over.",
    "20 is greater than 14."
   ],
-  "answer": "20 is greater than 14. Circle 20."
+  "answer": "20 is greater than 14. Circle 20.",
+  "keep": [{"k": "gk", "p": [["col", ["row", ["cu", [[14, "r"]], {"per": 20}], ["t", "14", "r", 30]], ["row", ["cu", [[20, "b"]], {"per": 20}], ["t", "20", "b", 30]]]]}, 0, 0, 0, {"k": "cards", "items": ["14", "20"], "now": [1]}]
+ },
+ "warm-2": {
+  "goal": "We find: the ten that 38 is closer to.",
+  "steps": [
+   "From 38 to 40, count the marks: 2.",
+   "From 38 back to 30, count the marks: 8.",
+   "So 2 is less than 8. 38 is closer to 40. Circle 40."
+  ],
+  "why": "The closer ten is a shorter jump away.",
+  "say": [
+   "2 from 38 to 40.",
+   "8 from 38 to 30.",
+   "38 is closer to 40."
+  ],
+  "answer": "38 is closer to 40.",
+  "pic": {
+   "fp": "1ymocuk",
+   "see": [
+    ["Find 38 on the line.", {"k": "own", "marks": [["ring", 264, 41, 39, 31]], "crop": [0, -46, 380, 128]}],
+    ["Jump to 40. Then jump back to 30. Which jump is shorter?", {"k": "own", "marks": [["ring", 264, 41, 39, 31], ["path", "M283.6 6Q314.8 -26 346 6", "b"], ["path", "M283.6 6Q158.8 -34 34 6", "r"]], "crop": [0, -46, 380, 128]}],
+    ["So circle the closer ten.", [{"k": "own", "marks": [["ring", 264, 41, 39, 31], ["path", "M283.6 6Q314.8 -26 346 6", "b"], ["path", "M283.6 6Q158.8 -34 34 6", "r"]], "crop": [0, -46, 380, 128]}, {"k": "cards", "items": ["30", "40"]}]]
+   ]
+  }
+ },
+ "youdo-10": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Work out each number first.",
+   "30 + 8 = 38. 38 and 78: 3 tens is less than 7 tens.",
+   "6 tens 2 ones is 62. 4 tens 9 ones is 49.",
+   "62 and 49: 6 tens is more than 4 tens.",
+   "So 38 < 78 and 62 > 49."
+  ],
+  "why": "After working out each number, the tens decide each pair.",
+  "say": [
+   "Work out each number.",
+   "Then compare the tens."
+  ],
+  "answer": "38 < 78 and 62 > 49.",
+  "pic": {"fp": "7thum", "first": true, "write": [{"k": "gk", "p": [["cmp", "30 + 8", "78", 34], ["cmp", "6 tens 2 ones", "4 tens 9 ones", 30]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["7", "8"]], {"names": ["38", "78"], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "2"], ["4", "9"]], {"names": ["62", "49"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "2"], ["4", "9"]], {"names": ["62", "49"], "hl": 0}]]}, {"k": "gk", "p": [["eq", "38 {b:<} 78", 44], ["eq", "62 {b:>} 49", 44]]}], "see": [["Read the 2 pairs.", {"k": "gk", "p": [["cmp", "30 + 8", "78", 34], ["cmp", "6 tens 2 ones", "4 tens 9 ones", 30]]}], ["Write 30 + 8 and 78 in a chart. Compare the tens: 3 and 7.", {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["7", "8"]], {"names": ["30 + 8", "78"], "hl": 0}]]}], ["Write the next pair. Compare the tens: 6 and 4.", {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "2"], ["4", "9"]], {"names": ["6 tens 2 ones", "4 tens 9 ones"], "hl": 0}]]}], ["So write <, > or =. The open side faces the greater number.", {"k": "gk", "p": [["cmp", "30 + 8", "78", 34], ["cmp", "6 tens 2 ones", "4 tens 9 ones", 30]]}]], "make": [["Make 30 + 8: 3 rods and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 8, {"lab": "30 + 8"}], {"gap": 50}]]}], ["Make 78. Which has more rods?", {"k": "gk", "p": [["row", ["b10", 0, 3, 8, {"lab": "30 + 8"}], ["b10", 0, 7, 8, {"lab": "78"}], {"gap": 50}]]}], ["Make 6 tens 2 ones and 4 tens 9 ones. Which has more rods?", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "6 tens 2 ones"}], ["b10", 0, 4, 9, {"lab": "4 tens 9 ones"}], {"gap": 50}]]}]]},
+  "ask": "Write <, > or =. // 30 + 8 [<] 78 // 6 tens 2 ones [>] 4 tens 9 ones"
+ },
+ "youdo-11": {
+  "goal": "We find: <, > or = for 83 and 87.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 3 and 7.",
+   "3 is less than 7.",
+   "So write <: 83 < 87."
+  ],
+  "why": "The first different column decides: 7 ones is more than 3 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "83 is less than 87."
+  ],
+  "answer": "83 < 87.",
+  "ask": "Write <, > or =. // 83 [<] 87"
+ },
+ "youdo-12": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "64 and 82: the tens are 6 and 8. 64 is less.",
+   "64 and 58: the tens are 6 and 5. 64 is greater.",
+   "64 and 69: same tens. Ones: 4 and 9. 64 is less.",
+   "So 64 < 82, 64 > 58 and 64 < 69."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "64 < 82, 64 > 58 and 64 < 69.",
+  "ask": "Write <, > or =. // 64 [<] 82  64 [>] 58  64 [<] 69"
+ },
+ "youdo-13": {
+  "goal": "We find: is 62 less than, greater than or equal to 57?",
+  "steps": [
+   "Find 57 on the number line.",
+   "Find 62. It is further right.",
+   "Further along the line is greater.",
+   "So 62 is greater than 57."
+  ],
+  "why": "62 comes after 57 on the line, so 62 > 57.",
+  "say": [
+   "Further along is greater.",
+   "62 is after 57.",
+   "62 is greater than 57."
+  ],
+  "answer": "62 is greater than 57: 62 > 57.",
+  "pic": {"fp": "9ti9qw", "make": [["Build 62: 6 rods and 2 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], {"gap": 60}]]}], ["Build 57: 5 rods and 7 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], ["b10", 0, 5, 7, {"lab": "57"}], {"gap": 60}]]}], ["Count the rods first. Which number has more rods?", "="]], "see": [["Find 57 on the number line.", {"k": "own", "marks": [["ring", 103.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}], ["Find 62 on the number line.", {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}], ["Go right on the line. The numbers get greater.", {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}], ["So look at 62. Circle the right words.", [{"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, {"k": "gk", "p": [["opt", ["less than", "greater than", "equal to"]]]}]]], "first": true, "write": [{"k": "own", "marks": [["ring", 103.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}, {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}, {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, [{"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, {"k": "gk", "p": [["opt", ["less than", ["greater than", "now"], "equal to"]]]}]]},
+  "ask": "Find 62 and 57 on the number line. Compare them. // 62 is {less than|*greater than|equal to} 57."
  }
 }

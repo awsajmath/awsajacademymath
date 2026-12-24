@@ -124,12 +124,12 @@ attach(L, {
     ],
     "ido": [
         N("In this problem we share 12 cakes onto 4 plates.", "Dealing 1 at a time keeps the plates equal: 3 on each, so 12 ÷ 4 = 3.",
-          ["12 altogether, 4 plates.", "Deal 1 to each plate, round and round.", "Count 1 plate: 3.", "Write 12 ÷ 4 = 3."], "Frame: “12 shared into 4 equal groups is 3.”",
+          ["12 altogether, 4 plates.", "Deal 1 to each plate, around and around.", "Count 1 plate: 3.", "Write 12 ÷ 4 = 3."], "Frame: “12 shared into 4 equal groups is 3.”",
           "Real counters and 4 plates.", "Writing 4. Response: “How many on ONE plate?”", say="“Share into 4 groups: how many in each?”", tools=[SH(12)]),
         N("In this problem we make groups of 4.", "16 in groups of 4 makes 4 groups: 16 ÷ 4 = 4. This is the other meaning of ÷ 4.",
           ["Ring 4.", "Ring 4 more until none are left.", "Count the rings: 4."], "Frame: “There are 4 groups of 4 in 16.”", "Push real counters into fours.",
           "Rings of different sizes. Response: “4 in every ring.”", say="“Make groups of 4: how many groups?”", tools=[GRP(16)]),
-        N("In this problem we use a 4s fact.", "8 rows of 4 make 32, so 32 makes 8 groups of 4: 32 ÷ 4 = 8.", ["Read 8 × 4 = 32.", "Turn it round.", "32 ÷ 4 = 8."],
+        N("In this problem we use a 4s fact.", "8 rows of 4 make 32, so 32 makes 8 groups of 4: 32 ÷ 4 = 8.", ["Read 8 × 4 = 32.", "Turn it around.", "32 ÷ 4 = 8."],
           "Frame: “8 × 4 = 32, so 32 ÷ 4 = 8.”", "Count the rows of the array.", "Writing 4. Response: “How many rows of 4?”", tools=[AR(8)]),
     ],
     "wedo": [
@@ -149,7 +149,7 @@ attach(L, {
           "Writing 4. Response: “How many on 1 plate?”", tell="“Count 1 plate.”", tools=[SH(8)]),
         N("In this problem we use a bar model.", "★ 28 in 4 equal parts: 7 each (7 × 4 = 28).", ["1. The whole is 28.", "2. 4 equal parts.", "3. Try 7: 7 × 4 = 28."],
           "Frame: “28 ÷ 4 = 7.”", "Deal 28 counters onto the 4 parts.", "Writing 24. Response: “Each part is the same.”", tell="“Use the 4s.”", tools=[SH(28)]),
-        N("In this problem we use a 4s fact.", "★★ 9 × 4 = 36, so 36 ÷ 4 = 9.", ["1. Read the fact.", "2. Turn it round.", "3. Write 9."], "Frame: “9 × 4 = 36, so 36 ÷ 4 = 9.”",
+        N("In this problem we use a 4s fact.", "★★ 9 × 4 = 36, so 36 ÷ 4 = 9.", ["1. Read the fact.", "2. Turn it around.", "3. Write 9."], "Frame: “9 × 4 = 36, so 36 ÷ 4 = 9.”",
           "Multiplication chart down the 4 column.", "Writing 4. Response: “How many 4s?”", tell="“Use the fact.”", tools=[AR(9)]),
         N("In this problem we choose the number of groups.", "★★ 28 makes 7 groups of 4 (an assessment format: circle 1 answer).", ["1. Count in 4s to 28.", "2. Count the 4s: 7.", "3. Circle b."],
           "Read the 3 choices aloud.", "Counters in groups of 4.", "Circling 24. Response: “Count the 4s.”", tell="“Count in 4s.”", tools=[GRP(28)]),
@@ -186,7 +186,7 @@ def _add_support(L, cards):
             p["guide"] = p.get("guide", "") + c
 
 
-SHARE = lambda t: _S([f"Count out {t} counters.", "Deal 1 to each of 4 plates, round and round.", f"Count 1 plate: {t // 4}."],
+SHARE = lambda t: _S([f"Count out {t} counters.", "Deal 1 to each of 4 plates, around and around.", f"Count 1 plate: {t // 4}."],
                      [f"Draw a bar of {t} in 4 equal parts.", f"Write {t // 4} in each part."], f"“{t} shared into 4 equal groups is {t // 4}.”", [SH(t), EG(4, t // 4)])
 GROUP = lambda t: _S([f"Count out {t} counters.", "Push them into groups of 4.", f"Count the groups: {t // 4}."],
                      [f"Draw jumps of 4 from 0 to {t}.", f"Count the jumps: {t // 4}."], f"“There are {t // 4} groups of 4 in {t}.”", [GRP(t), NL(t)])
@@ -218,7 +218,7 @@ L["warm4_guides"] = [
          ell="Frame: “6 fives are 30.”", tier2="6 hands of 5 fingers.", watch="Writing 11 (added). Response: “× means groups of.”", tools=[EG(6, 5)],
          support=dict(concrete=["Make 6 towers of 5 cubes.", "Count in 5s."], visual=["Draw 6 jumps of 5.", "Read the end: 30."], say="“6 groups of 5.”",
                       tools=[{"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[5 * i, 5 * i + 5, "5"] for i in range(6)]}])),
-    _G26(intro="In this box we share 10 into 2 groups.", steps=["Deal 1 to each group, round and round.", "Count 1 group: 5.", "Write 5."], point="Sharing equally gives the same number in each group: 5 and 5 make 10.",
+    _G26(intro="In this box we share 10 into 2 groups.", steps=["Deal 1 to each group, around and around.", "Count 1 group: 5.", "Write 5."], point="Sharing equally gives the same number in each group: 5 and 5 make 10.",
          ell="Frame: “10 shared into 2 groups is 5.”", tier2="10 counters, 2 plates.", watch="Writing 2. Response: “How many in EACH group?”", tools=[EG(2, 5)],
          support=dict(concrete=["Deal 10 counters onto 2 plates.", "Count 1 plate: 5."], visual=["Draw a bar of 10 in 2 parts.", "5 in each."], say="“Share equally.”",
                       tools=[{"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?"}])),

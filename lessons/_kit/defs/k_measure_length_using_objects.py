@@ -208,7 +208,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Mixed objects:</b> “Use the same object every time.”</li><li><b>Gaps:</b> “Push them together, then count.”</li><li><b>Not level:</b> “Where does the pen begin?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep real cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: measure in cubes and say “___ cubes long.” Leave the paper clips and Rashid (different units) until cube measuring is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The pencil is 5 cubes long. Shows: measures and uses the unit.</li><li>Joud is wrong: the pen does not start level, it is 4 cubes long. Shows: checks the start.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The pencil is 5 cubes long. Shows: measures and uses the unit.</li></ul>
 <h4>Show call</h4><p>Lay cubes with a gap under an object. “Is this right? What must we fix before we count?” (Close the gaps, start level.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The ___ is ___ cubes long.”</p><h4>Support</h4><p>Real interlocking cubes and paper clips on the tables.</p>""",
@@ -429,12 +429,12 @@ L["warm4_guides"] = [
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
         tier2="Trace each shape with a finger. Count the sides.", watch="Circling the square. Response: “Count the sides: 3 or 4?”",
         tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
-        support=S(["Hold a square, a triangle and a circle block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+        support=S(["Hold a square, a triangle and a circle block.", "Run a finger around each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
                   "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
     _gd(intro="In this box we find 1 more than 15.", steps=["Find 15 on the track.", "Step on 1 box.", "Write 16."],
         point="1 more is the next number when we count: 15, 16.", ell="Frame: “1 more than 15 is 16.”", tier2="Count on along a number track from 15.",
         watch="Writing 14. Response: “More is bigger. Step on, not back.”", tools=[{"k": "numbertrack", "from": 12, "to": 18, "marker": 15, "hide": [16]}],
-        support=S(["Fill a ten frame (10) and put 5 more counters: 15.", "Add 1 more counter.", "Count on: 16."], ["Draw a track 12 to 18.", "Ring 15. Hop on 1: 16."],
+        support=S(["Fill a ten frame (10) and put 5 more counters: 15.", "Add 1 more counter.", "Count on: 16."], ["Draw a track 12 to 18.", "Ring 15. Jump on 1: 16."],
                   "“1 more makes the next number: 16.”", [{"k": "tenframe", "count": 10, "count2": 6}, {"k": "numbertrack", "from": 12, "to": 18, "marker": 15}])),
     _gd(intro="In this box we add 4 and 2.", steps=["Show 4 fingers.", "Put up 2 more.", "Count all: 6."],
         point="Adding puts 2 parts together: 4 and 2 make 6.", ell="Frame: “4 plus 2 is equal to 6.”", tier2="Put 4 and 2 counters on a ten frame.",
@@ -448,7 +448,7 @@ L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with length units (cu
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Measure with units (cubes or clips laid end to end, no gaps, from the start) first; then a real cube train of that
-# length; then the hops of one unit on a number line (each cube is one hop: the bridge to a ruler later).
+# length; then the jumps of one unit on a number line (each cube is one jump: the bridge to a ruler later).
 from lessons import set_best, set_support_tools  # noqa: E402
 UM = lambda n, name, color, unit="cubes", **k: dict({"k": "unitmeasure", "mode": "length", "unit": unit, "units": True, "items": [{"name": name, "len": n, "color": color}]}, **k)
 UM2 = lambda a, na, ca, b, nb, cb, unit="cubes": {"k": "unitmeasure", "mode": "length", "unit": unit, "units": True, "items": [{"name": na, "len": a, "color": ca}, {"name": nb, "len": b, "color": cb}]}

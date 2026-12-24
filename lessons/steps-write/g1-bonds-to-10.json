@@ -48,24 +48,32 @@
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "Each mark is 10 more.",
-   "Count in 10s: 10, 20, 30, 40, 50, 60, 70.",
-   "Stop at the arrow.",
-   "So the arrow is on 70."
+   "Start at 0. Count in 10s to the arrow.",
+   "So 10, 20, 30, 40, 50, 60, 70. The arrow is on 70."
   ],
-  "why": "We counted 7 jumps of 10 to the arrow. That is 70.",
+  "why": "We count in 10s to the arrow. 7 tens is 70.",
   "say": [
    "I count in 10s.",
-   "10, 20, 30, 40, 50, 60, 70.",
+   "I stop at the arrow.",
    "The arrow is on 70."
   ],
-  "answer": "The arrow is on 70."
+  "answer": "The arrow is on 70.",
+  "pic": {
+   "fp": "k6c9q3",
+   "see": [
+    ["Point to the arrow. We find its number.", {"k": "own", "marks": [["ring", 274, 2, 32, 54], ["fill", 273, 78, 34, 26, "w"], ["t", 290, 91, "?", "r", 24]]}],
+    ["Start at 0. Each mark is 10 more. Count: 10, 20.", {"k": "own", "marks": [["fill", 273, 78, 34, 26, "w"], ["t", 290, 91, "?", "r", 24], ["path", "M24 48Q43.0 20 62 48", "r"], ["path", "M62 48Q81.0 20 100 48", "r"]]}],
+    ["So count in 10s to the arrow. Write the number.", {"k": "own", "marks": [["fill", 273, 78, 34, 26, "w"], ["t", 290, 91, "?", "r", 24], ["ring", 270, 76, 40, 28]]}]
+   ]
+  },
+  "fill": ["70"]
  },
  "pre-0": {
   "goal": "We find: how many more make 5.",
   "steps": [
    "There are 3 counters. We want 5.",
-   "Count on from 3: 4, 5. That is 2.",
-   "So 2 more make 5."
+   "Start at 3. Count on to 5.",
+   "So count 4, 5. 2 more make 5."
   ],
   "why": "3 and 2 make 5.",
   "say": [
@@ -73,22 +81,40 @@
    "One part is 3.",
    "3 and 2 make 5."
   ],
-  "answer": "2 more make 5."
+  "answer": "2 more make 5.",
+  "pic": {
+   "fp": "nhufph",
+   "see": [
+    ["Count the red counters: 1, 2, 3.", {"k": "own", "marks": [["ring", 4, 4, 168, 56]]}],
+    ["There are 5 boxes. Point to the empty boxes.", {"k": "own", "marks": [["ring", 172, 4, 112, 56]]}],
+    ["So write how many more counters make 5.", [{"k": "own"}, {"k": "eq", "rows": ["3 and ? make 5"]}]]
+   ]
+  },
+  "fill": ["2"]
  },
  "pre-1": {
   "goal": "We find: how many counters, 4 red and 2 yellow.",
   "steps": [
-   "Count the red: 1, 2, 3, 4.",
-   "Count on the yellow: 5, 6.",
-   "So there are 6 counters."
+   "Count the red: 4.",
+   "Start at 4. Count on the yellow.",
+   "So count 5, 6. There are 6 counters."
   ],
   "why": "4 and 2 make 6 altogether.",
   "say": [
    "4 red and 2 yellow.",
    "4, then 5, 6.",
-   "4 + 2 = 6."
+   "4 and 2 make 6."
   ],
-  "answer": "There are 6 counters."
+  "answer": "There are 6 counters.",
+  "pic": {
+   "fp": "16phrn4",
+   "see": [
+    ["Count the red counters: 1, 2, 3, 4.", {"k": "own", "marks": [["ring", 4, 4, 184, 46]]}],
+    ["Start at 4. Count on the yellow counters.", {"k": "own", "marks": [["ring", 188, 4, 46, 46], ["ring", 4, 50, 46, 46]]}],
+    ["So write how many counters altogether.", [{"k": "own"}, {"k": "eq", "rows": ["4 and 2 make ?"]}]]
+   ]
+  },
+  "fill": ["6"]
  },
  "pre-2": {
   "goal": "We find: the number for 1 full ten frame and 2.",
@@ -110,7 +136,7 @@
   "steps": [
    "Count the red: 7.",
    "Count the yellow: 3.",
-   "The frame is full. That is 10.",
+   "The frame is full.",
    "So 7 + 3 = 10."
   ],
   "why": "7 red and 3 yellow fill the ten frame.",
@@ -119,7 +145,21 @@
    "They fill the frame.",
    "7 + 3 = 10."
   ],
-  "answer": "The bond is 7 + 3 = 10."
+  "answer": "The bond is 7 + 3 = 10.",
+  "pic": {
+   "fp": "171wvaz",
+   "make": [
+    ["Put the red counters on a ten frame.", {"k": "own", "marks": [["fill", 110, 58, 48, 48, "w"], ["fill", 162, 58, 48, 48, "w"], ["fill", 214, 58, 48, 48, "w"]]}],
+    ["Put yellow counters in the empty squares.", {"k": "own"}],
+    ["Is the frame full? Count all the counters.", {"k": "own", "marks": [["ring", 2, 2, 264, 108]], "crop": [-4, -4, 276, 120]}]
+   ],
+   "see": [
+    ["Count the red counters.", {"k": "own", "marks": [["path", "M4 4H264V56H108V108H4Z", "b"]]}],
+    ["Count the yellow counters.", {"k": "own", "marks": [["ring", 108, 56, 156, 52]]}],
+    ["The 2 parts make the full frame. How many squares?", [{"k": "own"}, {"k": "eq", "rows": ["red + yellow = ?"]}]],
+    ["So write the bond: red, yellow, then the whole.", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?"]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: the bonds to 10, starting at 10 + 0.",
@@ -153,15 +193,16 @@
    "1 + 9 = 10.",
    "10 = 5 + 5."
   ],
-  "answer": "The missing numbers are 2, 1 and 5."
+  "answer": "The missing numbers are 2, 1 and 5.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "8 + {b:2} = 10", 40], ["eq", "{b:1} + 9 = 10", 40], ["eq", "10 = 5 + {b:5}", 40]]}]
  },
  "wedo-1": {
   "goal": "We find: 1 + ? = 10",
   "steps": [
    "Dalal wrote 1 + 0 = 10. But 1 + 0 is 1.",
    "Put 1 counter on the ten frame.",
-   "Count the empty squares: 9.",
-   "So 1 + 9 = 10."
+   "Count the empty squares.",
+   "So 9 squares are empty. 1 + 9 = 10."
   ],
   "why": "1 counter and 9 empty squares fill the frame. 1 + 0 is only 1.",
   "say": [
@@ -169,15 +210,30 @@
    "1 and 9 make 10.",
    "1 + 9 = 10."
   ],
-  "answer": "The missing number is 9."
+  "answer": "The missing number is 9.",
+  "pic": {
+   "fp": "l1j0hh",
+   "make": [
+    ["Make Dalal's sum: put 1 counter. Add 0. Is the frame full?", {"k": "gk", "p": [["tf", 1, 0]]}],
+    ["Add counters in the empty squares. Start with 2.", {"k": "gk", "p": [["tf", 1, 2]]}],
+    ["Keep going to 10. Count the counters you add.", {"k": "gk", "p": [["tf", 1, 2, {"e": 1}]]}]
+   ],
+   "see": [
+    ["Look at the frame. Read what Dalal writes.", [{"k": "own"}, {"k": "eq", "rows": ["1 + 0 = 10"]}]],
+    ["1 counter and 0 more is just 1. It is not 10.", {"k": "own", "marks": [["ring", 4, 4, 52, 52]]}],
+    ["Look at the empty squares. They are the other part.", {"k": "own", "marks": [["path", "M56 4H264V108H4V56H56Z", "b"]]}],
+    ["The whole is 10. One part is 1. Find the other part.", [{"k": "own", "h": 130, "marks": [["path", "M56 4H264V108H4V56H56Z", "b"]]}, {"k": "gk", "p": [["pw", "10", ["1", "?"]]]}]],
+    ["So write the missing number.", [{"k": "own", "h": 130, "marks": [["path", "M56 4H264V108H4V56H56Z", "b"]]}, {"k": "eq", "rows": ["1 + ? = 10"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: how many counters Khadija has.",
   "steps": [
    "The whole is 10. Khadija needs 8 more.",
    "8 is one part. We find the other part.",
-   "Put 8 counters on the frame. Count the empty squares: 2.",
-   "So Khadija has 2 counters."
+   "Put 8 counters on the frame. Count the empty squares.",
+   "So 2 + 8 = 10. Khadija has 2 counters."
   ],
   "why": "2 and 8 make 10.",
   "say": [
@@ -186,23 +242,45 @@
    "2 and 8 make 10.",
    "Khadija has 2."
   ],
-  "answer": "Khadija has 2 counters."
+  "answer": "Khadija has 2 counters.",
+  "keep": [{"k": "gk", "p": [["pw", "10", ["?", "8"]]]}, 0, {"k": "gk", "p": [["tf", 8, 0, {"e": 1}]]}, [{"k": "gk", "p": [["tf", 8, 2]]}, {"k": "eq", "rows": ["2 + 8 = 10"]}]]
  },
  "wedo-3": {
   "goal": "We find: 6 + 4 = ? and 10 − 3 = ?",
   "steps": [
-   "Read the top number, then the bottom.",
-   "6 + 4: 6 and 4 make 10.",
-   "10 − 3: 3 and 7 make 10. So 7.",
+   "6 + 4: start at 6. Jump 4 more.",
+   "10 − 3: start at 10. Jump back 3.",
    "So 6 + 4 = 10 and 10 − 3 = 7."
   ],
-  "why": "6 and 4 are a bond to 10. 3 and 7 are a bond to 10.",
+  "why": "6 and 4 more is 10. 3 back from 10 is 7.",
   "say": [
-   "The same bond, up and down.",
+   "Start at 6. Jump 4 more.",
    "6 + 4 = 10.",
+   "Start at 10. Jump back 3.",
    "10 − 3 = 7."
   ],
-  "answer": "The answers are 10 and 7."
+  "answer": "The answers are 10 and 7.",
+  "pic": {
+   "fp": "1m6l3y9",
+   "make": [
+    ["Put 6 counters on a ten frame.", {"k": "gk", "p": [["tf", 6, 0]]}],
+    ["Add 4 counters. Is the frame full?", {"k": "gk", "p": [["tf", 6, 4]]}],
+    ["Now put out 10 counters. Take 1 away. Keep going until you take 3.", {"k": "gk", "p": [["tf", 10, 0, {"x": 1}]]}]
+   ],
+   "see": [
+    ["Read down: 6 + 4.", {"k": "own", "marks": [["path", "M2 12H136V149H2Z", "b"]]}],
+    ["Start at 6. Jump 4 more. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 10, "+4"]], "ask": [10]}],
+    ["Read down: 10 − 3.", {"k": "own", "marks": [["path", "M230 12H360V149H230Z", "b"]]}],
+    ["Start at 10. Jump back 3. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[10, 7, "−3"]], "ask": [7]}],
+    ["So write the 2 answers under the lines.", {"k": "own", "marks": [["ring", 64, 163, 64, 73], ["ring", 292, 163, 64, 73]]}]
+   ],
+   "w": [
+    1,
+    3,
+    4
+   ]
+  },
+  "box": ["10", "7"]
  },
  "youdo-0": {
   "goal": "We find: 6 + ? = 10",
@@ -247,14 +325,15 @@
    "5 and 5 make 10.",
    "3 and 7 make 10."
   ],
-  "answer": "The missing numbers are 5 and 7."
+  "answer": "The missing numbers are 5 and 7.",
+  "keep": [{"k": "gk", "p": [["row", ["col", ["tf", 5, 0], ["eq", "5 + [?] = 10", 34]], ["col", ["tf", 3, 0], ["eq", "3 + [?] = 10", 34]], {"gap": 60}]]}, {"k": "gk", "p": [["tf", 5, 5], ["eq", "5 + {b:5} = 10", 38]]}, {"k": "gk", "p": [["tf", 3, 7], ["eq", "3 + {b:7} = 10", 38]]}, {"k": "gk", "p": [["row", ["col", ["tf", 5, 5], ["eq", "5 + {b:5} = 10", 34]], ["col", ["tf", 3, 7], ["eq", "3 + {b:7} = 10", 34]], {"gap": 60}]]}]
  },
  "youdo-3": {
   "goal": "We find: 2 + ? = 10",
   "steps": [
    "The frame has 2 counters.",
-   "Draw counters in the empty squares.",
-   "Count them: 8.",
+   "The empty squares are the other part.",
+   "Draw 1 counter in each empty square. Count them.",
    "So 2 + 8 = 10."
   ],
   "why": "2 and 8 fill the ten frame.",
@@ -263,7 +342,8 @@
    "One part is 2.",
    "2 + 8 = 10."
   ],
-  "answer": "The other part is 8."
+  "answer": "The other part is 8.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tf", 2, 8], ["eq", "2 + [8] = 10"]]}]
  },
  "youdo-4": {
   "goal": "We decide: true or false, for each one.",
@@ -278,7 +358,8 @@
    "Equal means the same amount.",
    "3 + 6 is 9, not 10."
   ],
-  "answer": "True, false, true."
+  "answer": "True, false, true.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["eq", "4 + 6 = 10", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}], ["row", ["eq", "3 + 6 = 10", 34], ["opt", [["True", "dim"], ["False", "now"]]], {"gap": 26}], ["row", ["eq", "10 = 2 + 8", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}]]}]
  },
  "youdo-5": {
   "goal": "We find: all the bonds to 10.",
@@ -297,7 +378,22 @@
    "Circle 3 + 7, 8 + 2.",
    "Circle 1 + 9."
   ],
-  "answer": "3 + 7, 8 + 2 and 1 + 9 are bonds to 10."
+  "answer": "3 + 7, 8 + 2 and 1 + 9 are bonds to 10.",
+  "pic": {
+   "fp": "kblu9g",
+   "make": [
+    ["Make 3 + 7 on a ten frame. Then make 5 + 4.", {"k": "gk", "p": [["t", "3 + 7"], ["tf", 3, 7], ["t", "5 + 4"], ["tf", 5, 4]]}],
+    ["Make 8 + 2. Then make 6 + 3.", {"k": "gk", "p": [["t", "8 + 2"], ["tf", 8, 2], ["t", "6 + 3"], ["tf", 6, 3]]}],
+    ["Make 1 + 9. Which cards fill the frame?", {"k": "gk", "p": [["t", "1 + 9"], ["tf", 1, 9]]}]
+   ],
+   "see": [
+    ["Read each card. A bond to 10 makes 10.", {"k": "own"}],
+    ["Draw a bar of 10. Draw 3 + 7 and 5 + 4 below.", {"k": "bar", "rows": [{"lab": "10", "parts": [[10, "10", "n"]]}, {"lab": "3 + 7", "parts": [[3, "3", "r"], [7, "7", "b"]]}, {"lab": "5 + 4", "parts": [[5, "5", "r"], [4, "4", "b"]]}]}],
+    ["Draw 8 + 2 and 6 + 3. Are they as long as 10?", {"k": "bar", "rows": [{"lab": "10", "parts": [[10, "10", "n"]]}, {"lab": "3 + 7", "parts": [[3, "3", "r"], [7, "7", "b"]]}, {"lab": "5 + 4", "parts": [[5, "5", "r"], [4, "4", "b"]]}, {"lab": "8 + 2", "parts": [[8, "8", "r"], [2, "2", "b"]]}, {"lab": "6 + 3", "parts": [[6, "6", "r"], [3, "3", "b"]]}]}],
+    ["Draw 1 + 9. Is it as long as 10?", {"k": "bar", "rows": [{"lab": "10", "parts": [[10, "10", "n"]]}, {"lab": "3 + 7", "parts": [[3, "3", "r"], [7, "7", "b"]]}, {"lab": "5 + 4", "parts": [[5, "5", "r"], [4, "4", "b"]]}, {"lab": "8 + 2", "parts": [[8, "8", "r"], [2, "2", "b"]]}, {"lab": "6 + 3", "parts": [[6, "6", "r"], [3, "3", "b"]]}, {"lab": "1 + 9", "parts": [[1, "1", "r"], [9, "9", "b"]]}]}],
+    ["So circle all the cards that make 10.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: 6 + 2, 7 − 4 and 14 − 8.",
@@ -314,7 +410,8 @@
    "7 − 4 = 3.",
    "14 − 8 = 6."
   ],
-  "answer": "The answers are 8, 3 and 6."
+  "answer": "The answers are 8, 3 and 6.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "6 + 2 = {b:8}", 40], ["eq", "7 − 4 = {b:3}", 40], ["eq", "14 − 8 = {b:6}", 40]]}]
  },
  "youdo-7": {
   "goal": "We find: how many dates Ali ate.",
@@ -345,21 +442,63 @@
    "3 and 7 make 10.",
    "6 and 4 make 10."
   ],
-  "answer": "The missing numbers are 7 and 6."
+  "answer": "The missing numbers are 7 and 6.",
+  "keep": [{"k": "gk", "p": [["tf", 3, 7], ["eq", "3 + {b:7} = 10", 36]]}, {"k": "gk", "p": [["tf", 6, 4], ["eq", "10 = {b:6} + 4", 36]]}, {"k": "gk", "p": [["row", ["col", ["tf", 3, 7], ["eq", "3 + {b:7} = 10", 36]], ["col", ["tf", 6, 4], ["eq", "10 = {b:6} + 4", 36]], {"gap": 40}]]}]
  },
  "exit-1": {
   "goal": "We find: 2 + 8 = ? and 10 − 6 = ?",
   "steps": [
-   "2 + 8: 2 and 8 make 10.",
-   "10 − 6: 6 and 4 make 10. So 4.",
+   "2 + 8: start at 2. Jump 8 more.",
+   "10 − 6: start at 10. Jump back 6.",
    "So 2 + 8 = 10 and 10 − 6 = 4."
   ],
-  "why": "2 and 8 are a bond to 10. 6 and 4 are a bond to 10.",
+  "why": "2 and 8 more is 10. 6 back from 10 is 4.",
   "say": [
-   "2 and 8 make 10.",
-   "6 and 4 make 10.",
+   "Start at 2. Jump 8 more.",
+   "2 + 8 = 10.",
+   "Start at 10. Jump back 6.",
    "10 − 6 = 4."
   ],
-  "answer": "The answers are 10 and 4."
+  "answer": "The answers are 10 and 4.",
+  "pic": {
+   "fp": "1m6l3y9",
+   "make": [
+    ["Put 2 counters on a ten frame.", {"k": "gk", "p": [["tf", 2, 0]]}],
+    ["Add 8 counters. Is the frame full?", {"k": "gk", "p": [["tf", 2, 8]]}],
+    ["Now put out 10 counters. Take 1 away. Keep going until you take 6.", {"k": "gk", "p": [["tf", 10, 0, {"x": 1}]]}]
+   ],
+   "see": [
+    ["Read down: 2 + 8.", {"k": "own", "marks": [["path", "M2 12H136V149H2Z", "b"]]}],
+    ["Start at 2. Jump 8 more. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[2, 10, "+8"]], "ask": [10]}],
+    ["Read down: 10 − 6.", {"k": "own", "marks": [["path", "M250 12H380V149H250Z", "b"]]}],
+    ["Start at 10. Jump back 6. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[10, 4, "−6"]], "ask": [4]}],
+    ["So write the 2 answers under the lines.", {"k": "own", "marks": [["ring", 64, 163, 64, 73], ["ring", 312, 163, 64, 73]]}]
+   ],
+   "w": [
+    1,
+    3,
+    4
+   ]
+  },
+  "box": ["10", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: 7 + 3 = ? and 10 − 4 = ?",
+  "steps": [
+   "7 + 3: start at 7. Jump 3 more.",
+   "10 − 4: start at 10. Jump back 4.",
+   "Write each answer under its line.",
+   "So 7 + 3 = 10 and 10 − 4 = 6."
+  ],
+  "why": "7 and 3 more is 10. 4 back from 10 is 6.",
+  "say": [
+   "Start at 7. Jump 3 more.",
+   "7 + 3 = 10.",
+   "Start at 10. Jump back 4.",
+   "10 − 4 = 6."
+  ],
+  "answer": "The answers are 10 and 6.",
+  "pic": {"fp": "1m6l3y9", "make": [["Put 7 counters on a ten frame.", {"k": "gk", "p": [["tf", 7, 0]]}], ["Add 3 counters. Is the frame full?", {"k": "gk", "p": [["tf", 7, 3]]}], ["Now put out 10 counters. Take 1 away. Keep going until you take 4.", {"k": "gk", "p": [["tf", 10, 0, {"x": 1}]]}]], "see": [["Read down: 7 + 3.", {"k": "own", "marks": [["path", "M2 12H136V149H2Z", "b"]]}], ["Start at 7. Jump 3 more. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[7, 10, "+3"]], "ask": [10]}], ["Read down: 10 − 4.", {"k": "own", "marks": [["path", "M230 12H360V149H230Z", "b"]]}], ["Start at 10. Jump back 4. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[10, 6, "−4"]], "ask": [6]}], ["So write the 2 answers under the lines.", {"k": "own", "marks": [["t", 96, 199, "?", "b", 26], ["t", 324, 199, "?", "b", 26]]}]], "first": true, "write": [[{"k": "own", "h": 190, "marks": [["path", "M2 12H136V149H2Z", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[7, 10, "+3"]], "ask": [10]}], [{"k": "own", "h": 190, "marks": [["path", "M230 12H360V149H230Z", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[10, 6, "−4"]], "ask": [6]}], {"k": "own", "marks": [["t", 96, 199, "?", "b", 26], ["t", 324, 199, "?", "b", 26]]}, {"k": "own", "marks": [["t", 96, 199, "10", "b", 40], ["t", 324, 199, "6", "b", 40]]}]},
+  "ask": "Add or subtract. Write the answer under the line."
  }
 }

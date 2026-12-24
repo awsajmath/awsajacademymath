@@ -31,7 +31,7 @@ L = dict(
     wrm="WRM Year 1 · Autumn Block 1 · Step 5",
     prereq=[
         dict(q=wq("Count the counters. Write the number.", TEN(6, cell=44), "{B}"), a="6", slide="Count the counters. Write the number."),
-        dict(q=wq("Circle 9.", None) + choices([6, 9, 3]), a="9", slide="Circle the number 9."),
+        dict(q=wq("Circle 9.", None) + choices([6, 9, 3]), a="9", slide="Circle the number 9: 6, 9, 3."),
         dict(q=wq("Count the apples. Write the number.", nc(group("apple", 4, s=46, per=4)), "{B}"), a="4", slide="How many apples?"),
     ],
     intro=dict(
@@ -231,7 +231,7 @@ L["warm4_guides"] = [
        S(["Hold a circle, square and triangle block.", "Count the sides of each."], ["Draw a triangle.", "Number its 3 sides."], "“3 sides: a triangle.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
     WG("In this box we find a missing number.", ["Say 6, 7.", "Say the next number: 8.", "Write 8."], "Each box is 1 more: 7, then 8.",
        "Frame: “After 7 comes 8.”", "Point along a number track.", "Writing 9. Response: “9 is there. What comes after 7?”", [NT(5, 10, hide=[8])],
-       S(["Build towers of 6, 7, ___, 9 cubes.", "Build the missing tower: 8."], ["Draw the track 6 to 9.", "Hop 1 box from 7: 8."], "“1 more than 7 is 8.”", [{"k": "objects", "kind": "cube", "n": 8}])),
+       S(["Build towers of 6, 7, ___, 9 cubes.", "Build the missing tower: 8."], ["Draw the track 6 to 9.", "Jump 1 box from 7: 8."], "“1 more than 7 is 8.”", [{"k": "objects", "kind": "cube", "n": 8}])),
     WG("In this box we find the bigger number.", ["Build 10 cubes and 6 cubes.", "Which tower is taller?", "Circle 10."], "10 is bigger than 6: 10 cubes make a taller tower.",
        "Frame: “10 is bigger than 6.”", "Build the two cube towers.", "Circling 6. Response: “Which has more cubes?”", [{"k": "compare", "a": 10, "b": 6}],
        S(["Build towers of 10 and 6 cubes.", "Stand them side by side."], ["Draw 10 dots and 6 dots in rows.", "Match them. 10 has more."], "“10 is more than 6.”", [{"k": "compare", "a": 10, "b": 6}])),

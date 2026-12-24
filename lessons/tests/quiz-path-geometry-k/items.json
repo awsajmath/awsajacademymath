@@ -39,19 +39,19 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "k-describe-position-left-and-right",
-       "id": "K_Describe_position_left_and_right",
-       "title": "Describe position - left and right"
+       "slug": "k-recognise-and-name-2d-shapes",
+       "id": "K_Recognise_and_name_2D_shapes",
+       "title": "Recognize and name 2D shapes"
       },
       {
-       "slug": "k-describe-position-forwards-and-backwards",
-       "id": "K_Describe_position_forwards_and_backwards",
-       "title": "Describe position - forwards and backwards"
+       "slug": "k-sort-2d-shapes",
+       "id": "K_Sort_2D_shapes",
+       "title": "Sort 2D shapes"
       },
       {
-       "slug": "k-describe-position-above-and-below",
-       "id": "K_Describe_position_above_and_below",
-       "title": "Describe position - above and below"
+       "slug": "k-recognise-and-name-3d-shapes",
+       "id": "K_Recognise_and_name_3D_shapes",
+       "title": "Recognize and name 3D shapes"
       }
      ],
      "gate": {
@@ -66,21 +66,9 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-geometry-k W01 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-geometry-k W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-k W01 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -102,9 +90,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-geometry-k W01 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-geometry-k W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W01 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -117,24 +117,28 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "K.G.A.2",
+        "K.G.A.3"
        ],
-       "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. (a) ___ sides 2. Type the name: rectangle or triangle. (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "3; triangle",
        "accept": [
-        "a triangle in the 4th square"
+        "3; triangle",
+        "3; Triangle",
+        "3, triangle",
+        "3, Triangle"
        ],
-       "paper_answer": "a triangle in the 4th square",
-       "answer_full": "a triangle in the 4th square",
+       "paper_answer": "3 sides",
+       "answer_full": "3 sides · triangle",
        "points": 1,
-       "help": "Move the triangle 2 squares to the right. Draw it.",
-       "read_aloud": "Move the triangle 2 squares to the right. Draw it.",
+       "help": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
+       "read_aloud": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ sides rectangle triangle",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -143,16 +147,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Describe_position_left_and_right",
-        "title": "Describe position - left and right",
-        "url": "/lessons/k-describe-position-left-and-right/",
-        "slug": "k-describe-position-left-and-right",
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "slug": "k-recognise-and-name-2d-shapes",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": "track"
+        "problem": "You Do 7",
+        "helper": "one"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -165,24 +169,28 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "K.G.A.2",
+        "K.G.A.3"
        ],
-       "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
+       "prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. (a) ___ sides 2. Type the name: triangle or square. (b) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "right",
+       "answer": "4; square",
        "accept": [
-        "right"
+        "4; square",
+        "4; Square",
+        "4, square",
+        "4, Square"
        ],
-       "paper_answer": "a square in a square to the right of the star",
-       "answer_full": "a square in a square to the right of the star",
+       "paper_answer": "4 sides",
+       "answer_full": "4 sides · square",
        "points": 1,
-       "help": "Draw a square to the right of the star.",
-       "read_aloud": "Draw a square to the right of the star.",
+       "help": "1. Count the sides. 2. Circle the name. Is it triangle or square?",
+       "read_aloud": "1. Count the sides. 2. Circle the name. Is it triangle or square?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ sides triangle square",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -191,16 +199,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "K_Describe_position_left_and_right",
-        "title": "Describe position - left and right",
-        "url": "/lessons/k-describe-position-left-and-right/",
-        "slug": "k-describe-position-left-and-right",
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "slug": "k-recognise-and-name-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "track"
+        "problem": "Exit ticket 1",
+        "helper": "one"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -213,24 +221,48 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "K.G.A.2",
+        "K.G.B.4"
        ],
-       "prompt": "The car moves forwards to the dot. How many squares?",
-       "form_prompt": "The car moves forwards to the dot. How many squares? ___ squares",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Sort by sides. Write the letters.",
+       "form_prompt": "Sort by sides. Write the letters. 3 sides: (a) ___ (b) ___ 4 sides: (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "B; D; A; C; E",
        "accept": [
-        "3"
+        "B; D; A; C; E",
+        "B; D; A; E; C",
+        "B; D; C; A; E",
+        "B; D; C; E; A",
+        "B; D; E; A; C",
+        "B; D; E; C; A",
+        "D; B; A; C; E",
+        "D; B; A; E; C",
+        "D; B; C; A; E",
+        "D; B; C; E; A",
+        "D; B; E; A; C",
+        "D; B; E; C; A",
+        "B, D, A, C, E",
+        "B, D, A, E, C",
+        "B, D, C, A, E",
+        "B, D, C, E, A",
+        "B, D, E, A, C",
+        "B, D, E, C, A",
+        "D, B, A, C, E",
+        "D, B, A, E, C",
+        "D, B, C, A, E",
+        "D, B, C, E, A",
+        "D, B, E, A, C",
+        "D, B, E, C, A"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "3 sides: B, D",
+       "answer_full": "3 sides: B, D · 4 sides: A, C, E",
        "points": 1,
-       "help": "The car moves forwards to the dot. How many squares?",
-       "read_aloud": "The car moves forwards to the dot. How many squares?",
+       "help": "Sort by sides. Write the letters.",
+       "read_aloud": "Sort by sides. Write the letters.",
        "model_boxes": false,
-       "answer_line": "___ squares",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -239,13 +271,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Describe_position_forwards_and_backwards",
-        "title": "Describe position - forwards and backwards",
-        "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "slug": "k-describe-position-forwards-and-backwards",
+        "id": "K_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/k-sort-2d-shapes/",
+        "slug": "k-sort-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "track"
+        "problem": "You Do 5",
+        "helper": "sortpic"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -261,22 +293,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "K.G.A.2",
+        "K.G.B.4"
        ],
-       "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Sort the shapes. Write the letters.",
+       "form_prompt": "Sort the shapes. Write the letters. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 4th square",
+       "answer": "1",
        "accept": [
-        "a dot in the 4th square"
+        "1"
        ],
-       "paper_answer": "a dot in the 4th square",
-       "answer_full": "a dot in the 4th square",
+       "paper_answer": "triangles: A, D",
+       "answer_full": "triangles: A, D · not triangles: B, C",
        "points": 1,
-       "help": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "read_aloud": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "help": "Sort the shapes. Write the letters.",
+       "read_aloud": "Sort the shapes. Write the letters.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -287,13 +320,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Describe_position_forwards_and_backwards",
-        "title": "Describe position - forwards and backwards",
-        "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "slug": "k-describe-position-forwards-and-backwards",
+        "id": "K_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/k-sort-2d-shapes/",
+        "slug": "k-sort-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "track"
+        "problem": "You Do 6",
+        "helper": "sortpic"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -309,24 +342,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "K.G.A.2",
+        "K.G.A.3"
        ],
-       "prompt": "The yellow cube is ___ the green cube. Circle the word.",
-       "form_prompt": "The yellow cube is ___ the green cube. Circle the word.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "above",
+       "answer": "1",
        "accept": [
-        "above"
+        "1"
        ],
-       "paper_answer": "above",
-       "answer_full": "above",
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "The yellow cube is the green cube. Circle the word.",
-       "read_aloud": "The yellow cube is the green cube. Circle the word.",
+       "help": "Circle the cylinder.",
+       "read_aloud": "Circle the cylinder.",
        "model_boxes": false,
-       "answer_line": "above below",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -335,16 +369,16 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
-        "slug": "k-describe-position-above-and-below",
+        "id": "K_Recognise_and_name_3D_shapes",
+        "title": "Recognize and name 3D shapes",
+        "url": "/lessons/k-recognise-and-name-3d-shapes/",
+        "slug": "k-recognise-and-name-3d-shapes",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "tower"
+        "problem": "Exit ticket 1",
+        "helper": "row3"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -357,22 +391,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "K.G.A.2",
+        "K.G.A.3"
        ],
-       "prompt": "Color the top cube red. Color the bottom cube blue.",
-       "form_prompt": "Color the top cube red. Color the bottom cube blue. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the cubes.",
+       "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
-       "paper_answer": "top cube red, bottom cube blue",
-       "answer_full": "top cube red, bottom cube blue",
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "Color the top cube red. Color the bottom cube blue.",
-       "read_aloud": "Color the top cube red. Color the bottom cube blue.",
+       "help": "Circle the cubes.",
+       "read_aloud": "Circle the cubes.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -383,16 +418,16 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
-        "slug": "k-describe-position-above-and-below",
+        "id": "K_Recognise_and_name_3D_shapes",
+        "title": "Recognize and name 3D shapes",
+        "url": "/lessons/k-recognise-and-name-3d-shapes/",
+        "slug": "k-recognise-and-name-3d-shapes",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "tower"
+        "problem": "You Do 1",
+        "helper": "row3"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -412,23 +447,11 @@
      "html": "quiz-path-geometry-k/w02.html",
      "key_html": "quiz-path-geometry-k/w02-key.html",
      "pages": 3,
-     "minutes": 12,
-     "merged_weeks": [
-      3
-     ],
+     "minutes": 9,
+     "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
-      {
-       "slug": "k-recognise-and-name-3d-shapes",
-       "id": "K_Recognise_and_name_3D_shapes",
-       "title": "Recognize and name 3D shapes"
-      },
-      {
-       "slug": "k-recognise-and-name-2d-shapes",
-       "id": "K_Recognise_and_name_2D_shapes",
-       "title": "Recognize and name 2D shapes"
-      },
       {
        "slug": "k-build-and-draw-shapes",
        "id": "K_Build_and_draw_shapes",
@@ -442,37 +465,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 11,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-geometry-k W02",
-        "rule": "count",
-        "msg": "8 questions (pathway: 6)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-geometry-k W02 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-geometry-k W02 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-geometry-k W02 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-k W02 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -500,226 +505,18 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-geometry-k W02 7",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-k W02 8",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-path-geometry-k W02 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 5
      },
      "items": [
       {
        "id": "quiz-path-geometry-k-w02-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "prompt": "Circle the cylinder.",
-       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B",
-       "answer_full": "B",
-       "points": 1,
-       "help": "Circle the cylinder.",
-       "read_aloud": "Circle the cylinder.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-k/w02.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_Recognise_and_name_3D_shapes",
-        "title": "Recognize and name 3D shapes",
-        "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "slug": "k-recognise-and-name-3d-shapes",
-        "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "row3"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-k-w02-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "prompt": "Circle the cubes.",
-       "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
-       "points": 1,
-       "help": "Circle the cubes.",
-       "read_aloud": "Circle the cubes.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-k/w02.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "K_Recognise_and_name_3D_shapes",
-        "title": "Recognize and name 3D shapes",
-        "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "slug": "k-recognise-and-name-3d-shapes",
-        "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "row3"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-k-w02-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. 2. Circle the name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "rectangle",
-        "triangle"
-       ],
-       "answer": "3 sides",
-       "accept": [
-        "3 sides"
-       ],
-       "paper_answer": "3 sides",
-       "answer_full": "3 sides · triangle",
-       "points": 1,
-       "help": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
-       "read_aloud": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
-       "model_boxes": false,
-       "answer_line": "___ sides rectangle triangle",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-k/w02.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Recognise_and_name_2D_shapes",
-        "title": "Recognize and name 2D shapes",
-        "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "slug": "k-recognise-and-name-2d-shapes",
-        "week": "Week 2",
-        "problem": "You Do 7",
-        "helper": "one"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-k-w02-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. 2. Circle the name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "triangle",
-        "square"
-       ],
-       "answer": "4 sides",
-       "accept": [
-        "4 sides"
-       ],
-       "paper_answer": "4 sides",
-       "answer_full": "4 sides · square",
-       "points": 1,
-       "help": "1. Count the sides. 2. Circle the name. Is it triangle or square?",
-       "read_aloud": "1. Count the sides. 2. Circle the name. Is it triangle or square?",
-       "model_boxes": false,
-       "answer_line": "___ sides triangle square",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-k/w02.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Recognise_and_name_2D_shapes",
-        "title": "Recognize and name 2D shapes",
-        "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "slug": "k-recognise-and-name-2d-shapes",
-        "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "one"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-k-w02-5",
-       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -749,7 +546,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-k/w02.html",
-        "cell": "youdo-4"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
@@ -769,8 +566,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-k-w02-6",
-       "n": 6,
+       "id": "quiz-path-geometry-k-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -797,7 +594,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-k/w02.html",
-        "cell": "youdo-5"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
@@ -817,21 +614,71 @@
        }
       },
       {
-       "id": "quiz-path-geometry-k-w02-7",
-       "n": 7,
+       "id": "quiz-path-geometry-k-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "prompt": "1. Count the sides. 2. Circle the shape.",
+       "form_prompt": "Count the sides: (a) ___ sides Is the shape a square or a triangle? (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; square",
+       "accept": [
+        "4; square",
+        "4;square",
+        "4, square"
+       ],
+       "paper_answer": "4 sticks",
+       "answer_full": "4 sticks · square",
+       "points": 1,
+       "help": "1. Count the sides. 2. Circle the shape. Is it square or triangle?",
+       "read_aloud": "1. Count the sides. 2. Circle the shape. Is it square or triangle?",
+       "model_boxes": false,
+       "answer_line": "___ sides square triangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "slug": "k-build-and-draw-shapes",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": "sticks"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w02-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.G.B.6"
        ],
        "prompt": "Draw 1 line. Make 2 rectangles.",
-       "form_prompt": "Draw 1 line. Make 2 rectangles. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Make 2 rectangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "a line across the middle",
        "answer_full": "a line across the middle (or down the middle)",
@@ -845,7 +692,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-k/w02.html",
-        "cell": "youdo-6"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Compose_shapes",
@@ -865,8 +712,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-k-w02-8",
-       "n": 8,
+       "id": "quiz-path-geometry-k-w02-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -893,7 +740,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-k/w02.html",
-        "cell": "youdo-7"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Compose_shapes",
@@ -911,6 +758,851 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-path-geometry-k-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle the shape the 2 triangles make.",
+       "form_prompt": "Circle the shape the 2 triangles make.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "circle",
+        "rectangle"
+       ],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
+       "points": 1,
+       "help": "Circle the shape the 2 triangles make. Is it circle or rectangle?",
+       "read_aloud": "Circle the shape the 2 triangles make. Is it circle or rectangle?",
+       "model_boxes": false,
+       "answer_line": "circle rectangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+        "slug": "k-compose-shapes-from-smaller-shapes",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": "join"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Geometry pathway · review day",
+     "paper": "quiz-path-geometry-k/w03.pdf",
+     "key": "quiz-path-geometry-k/w03-key.pdf",
+     "html": "quiz-path-geometry-k/w03.html",
+     "key_html": "quiz-path-geometry-k/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-describe-position-above-and-below",
+       "id": "K_Describe_position_above_and_below",
+       "title": "Describe position - above and below"
+      },
+      {
+       "slug": "k-describe-position-left-and-right",
+       "id": "K_Describe_position_left_and_right",
+       "title": "Describe position - left and right"
+      },
+      {
+       "slug": "k-describe-position-forwards-and-backwards",
+       "id": "K_Describe_position_forwards_and_backwards",
+       "title": "Describe position - forwards and backwards"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 12,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W03 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-geometry-k-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The heart is ___ the star. Circle the word.",
+       "form_prompt": "The heart is ___ the star. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "above",
+       "accept": [
+        "above"
+       ],
+       "paper_answer": "above",
+       "answer_full": "above",
+       "points": 1,
+       "help": "The heart is blank the star. Circle the word.",
+       "read_aloud": "The heart is blank the star. Circle the word.",
+       "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "slug": "k-describe-position-above-and-below",
+        "week": "Week 3",
+        "problem": "Exit ticket 1",
+        "helper": "stack_v"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Draw a square below the triangle.",
+       "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a square under the triangle",
+       "answer_full": "a square under the triangle",
+       "points": 1,
+       "help": "Draw a square below the triangle.",
+       "read_aloud": "Draw a square below the triangle.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "slug": "k-describe-position-above-and-below",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": "draw_space"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it. Which square is the triangle in? Count from the left. Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four",
+        "4th",
+        "fourth",
+        "the 4th",
+        "square 4",
+        "4th square",
+        "the 4th square",
+        "fourth square",
+        "the fourth square",
+        "a triangle in the 4th square"
+       ],
+       "paper_answer": "a triangle in the 4th square",
+       "answer_full": "a triangle in the 4th square",
+       "points": 1,
+       "help": "Move the triangle 2 squares to the right. Draw it.",
+       "read_aloud": "Move the triangle 2 squares to the right. Draw it.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_left_and_right",
+        "title": "Describe position - left and right",
+        "url": "/lessons/k-describe-position-left-and-right/",
+        "slug": "k-describe-position-left-and-right",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Draw a square to the right of the star.",
+       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a square in a square to the right of the star",
+       "answer_full": "a square in a square to the right of the star",
+       "points": 1,
+       "help": "Draw a square to the right of the star.",
+       "read_aloud": "Draw a square to the right of the star.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w03.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_left_and_right",
+        "title": "Describe position - left and right",
+        "url": "/lessons/k-describe-position-left-and-right/",
+        "slug": "k-describe-position-left-and-right",
+        "week": "Week 3",
+        "problem": "You Do 3",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The car moves 3 squares. Circle the word.",
+       "form_prompt": "The car moves 3 squares. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "forwards",
+       "accept": [
+        "forwards"
+       ],
+       "paper_answer": "forwards",
+       "answer_full": "forwards",
+       "points": 1,
+       "help": "The car moves 3 squares. Circle the word.",
+       "read_aloud": "The car moves 3 squares. Circle the word.",
+       "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "slug": "k-describe-position-forwards-and-backwards",
+        "week": "Week 3",
+        "problem": "Exit ticket 1",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3",
+        "three",
+        "3rd",
+        "third",
+        "the 3rd",
+        "square 3",
+        "3rd square",
+        "the 3rd square",
+        "third square",
+        "the third square",
+        "a dot in the 3rd square"
+       ],
+       "paper_answer": "a dot in the 3rd square",
+       "answer_full": "a dot in the 3rd square",
+       "points": 1,
+       "help": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "read_aloud": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w03.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "slug": "k-describe-position-forwards-and-backwards",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
+     "block": null,
+     "subtitle": "Geometry pathway · review day",
+     "paper": "quiz-path-geometry-k/w04.pdf",
+     "key": "quiz-path-geometry-k/w04-key.pdf",
+     "html": "quiz-path-geometry-k/w04.html",
+     "key_html": "quiz-path-geometry-k/w04-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-describe-turns",
+       "id": "K_Describe_turns",
+       "title": "Describe turns"
+      },
+      {
+       "slug": "k-patterns-with-2d-and-3d-shapes",
+       "id": "K_Patterns_with_2D_and_3D_shapes",
+       "title": "Patterns with 2D and 3D shapes"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W04 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W04 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W04 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-path-geometry-k-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The heart moves to the dot. How many squares does it move to the right?",
+       "form_prompt": "The heart moves to the dot. How many squares does it move to the right? ___ squares",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "The heart moves to the dot. How many squares does it move to the right?",
+       "read_aloud": "The heart moves to the dot. How many squares does it move to the right?",
+       "model_boxes": false,
+       "answer_line": "___ squares",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w04.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_left_and_right",
+        "title": "Describe position - left and right",
+        "url": "/lessons/k-describe-position-left-and-right/",
+        "slug": "k-describe-position-left-and-right",
+        "week": "W17",
+        "problem": "You Do 6",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The yellow cube is ___ the green cube. Circle the word.",
+       "form_prompt": "The yellow cube is ___ the green cube. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "above",
+       "accept": [
+        "above"
+       ],
+       "paper_answer": "above",
+       "answer_full": "above",
+       "points": 1,
+       "help": "The yellow cube is blank the green cube. Circle the word.",
+       "read_aloud": "The yellow cube is blank the green cube. Circle the word.",
+       "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w04.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "slug": "k-describe-position-above-and-below",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "tower"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The car moves forwards to the dot. How many squares?",
+       "form_prompt": "The car moves forwards to the dot. How many squares? ___ squares",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "The car moves forwards to the dot. How many squares?",
+       "read_aloud": "The car moves forwards to the dot. How many squares?",
+       "model_boxes": false,
+       "answer_line": "___ squares",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w04.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "slug": "k-describe-position-forwards-and-backwards",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the next shape.",
+       "form_prompt": "Circle the next shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cylinder",
+        "cube"
+       ],
+       "answer": "cylinder",
+       "accept": [
+        "cylinder"
+       ],
+       "paper_answer": "cylinder",
+       "answer_full": "cylinder",
+       "points": 1,
+       "help": "Circle the next shape. Is it cylinder or cube?",
+       "read_aloud": "Circle the next shape. Is it cylinder or cube?",
+       "model_boxes": false,
+       "answer_line": "cylinder cube",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w04.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "slug": "k-patterns-with-2d-and-3d-shapes",
+        "week": "Week 4",
+        "problem": "You Do 5",
+        "helper": "prow"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w04-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Joud's pattern is circle, circle, square. Then it repeats. Draw the first 6 shapes.",
+       "form_prompt": "Joud's pattern is circle, circle, square. Then it repeats. Draw the first 6 shapes.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "circle, circle, square, circle, circle, square",
+       "accept": [
+        "circle, circle, square, circle, circle, square"
+       ],
+       "paper_answer": "circle, circle, square, circle, circle, square",
+       "answer_full": "circle, circle, square, circle, circle, square",
+       "points": 1,
+       "help": "Joud's pattern is circle, circle, square. Then it repeats. Draw the first 6 shapes.",
+       "read_aloud": "Joud's pattern is circle, circle, square. Then it repeats. Draw the first 6 shapes.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "slug": "k-patterns-with-2d-and-3d-shapes",
+        "week": "Week 4",
+        "problem": "You Do 6",
+        "helper": "prow"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-k-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Draw the next 2 shapes.",
+       "form_prompt": "Draw the next 2 shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "circle, circle",
+       "answer_full": "circle, circle",
+       "points": 1,
+       "help": "Draw the next 2 shapes.",
+       "read_aloud": "Draw the next 2 shapes.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-k/w04.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "slug": "k-patterns-with-2d-and-3d-shapes",
+        "week": "Week 4",
+        "problem": "Exit ticket 1",
+        "helper": "prow"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ]
     }
@@ -921,12 +1613,13 @@
  "strand_name": "Geometry",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "k-describe-turns",
   "k-ordinal-numbers",
-  "k-sort-3d-shapes",
-  "k-sort-2d-shapes",
-  "k-patterns-with-2d-and-3d-shapes",
   "k-sort-3-d-shapes"
  ],
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "k-sort-3d-shapes",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
 }

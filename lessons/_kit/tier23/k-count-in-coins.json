@@ -19,6 +19,7 @@
   "9be27757aa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "87bc5a3866": "Fewer: find the 10 dh total first (20). Then the 5 dh total.",
   "cb67132afb": "Prerequisite first: count 2 coins in 5s (5, 10). Ask, 2 or 10? Then all 6.",
-  "26ed9e0d14": "Fewer: count the two 5 dh coins first (10). Then the 1 dh coins."
+  "26ed9e0d14": "Fewer: count the two 5 dh coins first (10). Then the 1 dh coins.",
+  "8b7152eba2": "Choice of 2: 3 coins or 30 coins. Count 10, 20, 30 together first."
  }
 }

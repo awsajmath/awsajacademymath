@@ -1068,9 +1068,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "10",
+    "answer": "10; 10",
     "accept": [
-     "10"
+     "10; 10",
+     "10, 10"
     ],
     "paper_answer": "10",
     "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
@@ -1079,7 +1080,7 @@
     "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
     "model_boxes": true,
     "answer_line": "Each interval is worth ___ It counts up in ___ s.",
-    "scoring": "teacher",
+    "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-part1-G2-1.png",
     "source_lesson": {

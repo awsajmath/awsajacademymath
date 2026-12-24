@@ -18,7 +18,7 @@
   "4bf8d5a374": "Smaller: count a row of 3 cubes first. Then count up the tower.",
   "7478379d50": "Point: point to 2 corners across from each other. Then draw the line.",
   "775aa0752f": "Act it out: join 2 real squares. Count the long and short sides.",
-  "92fb46a723": "Point: touch each triangle as you count. Say 1, 2, 3, 4.",
+  "56c406bcac": "Point: touch each triangle as you count. Say 1, 2, 3, 4.",
   "c2e804f036": "Act it out: join 2 paper fourths of a circle. Ask, half circle or square?",
   "22c8f51e92": "Act it out: make 1 square from 2 triangles first. Then join 2 squares.",
   "6489eca6c8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
@@ -27,6 +27,7 @@
   "09e2062c23": "Point: point to the dashed line that goes all the way across. Then trace it.",
   "03a5c10da8": "Partly done: the line across the middle is drawn. Student draws 2 lines from the center.",
   "63a14b1372": "Act it out: join 2 triangles to make a square, then a larger triangle. Ask, always a square?",
-  "66d97a0652": "Smaller: count the bottom row of 2 first. Then the top row."
+  "66d97a0652": "Smaller: count the bottom row of 2 first. Then the top row.",
+  "b67bcf13cf": "Point: point to 2 corners across from each other. Then draw the line."
  }
 }

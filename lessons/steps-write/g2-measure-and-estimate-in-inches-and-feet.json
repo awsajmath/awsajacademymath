@@ -75,7 +75,8 @@
    "It is 4 inches long."
   ],
   "answer": "The crayon is 4 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"]]}]]
  },
  "ido-0": {
   "goal": "We find: how long the pencil is in inches.",
@@ -92,7 +93,8 @@
    "It is 5 inches long."
   ],
   "answer": "The pencil is 5 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"]]}]]
  },
  "wedo-0": {
   "goal": "We find: how long the crayon is in inches.",
@@ -109,7 +111,8 @@
    "It is 3 inches long."
   ],
   "answer": "The crayon is 3 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"]]}]]
  },
  "wedo-1": {
   "goal": "We find: how long the key is in inches.",
@@ -126,7 +129,8 @@
    "It is 2 inches long."
   ],
   "answer": "The key is 2 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "key"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "key"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "key"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "key"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"]]}]]
  },
  "wedo-3": {
   "goal": "We find: how long the ribbon is in inches.",
@@ -143,7 +147,8 @@
    "It is 4 inches long."
   ],
   "answer": "The ribbon is 4 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [1, 5, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [1]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [1, 5, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[1, 2, "1"], [2, 3, "2"], [3, 4, "3"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [1, 5, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [1, 5]}, {"k": "eq", "rows": ["5 − 1 = ?"]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [1, 5, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[1, 2, "1"], [2, 3, "2"], [3, 4, "3"], [4, 5, "4"]]}, {"k": "eq", "rows": ["5 − 1 = 4"]}]]
  },
  "youdo-0": {
   "goal": "We find: how long the eraser is in inches.",
@@ -160,7 +165,8 @@
    "It is 2 inches long."
   ],
   "answer": "The eraser is 2 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "eraser"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "eraser"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "eraser"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "eraser"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"]]}]]
  },
  "youdo-1": {
   "goal": "We find: how long the ribbon is in inches.",
@@ -177,7 +183,8 @@
    "It is 6 inches long."
   ],
   "answer": "The ribbon is 6 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 6, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 6, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 6, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 6, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
  },
  "youdo-3": {
   "goal": "We find: how long the spoon is in inches.",
@@ -194,6 +201,256 @@
    "It is 3 inches long."
   ],
   "answer": "The spoon is 3 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [2]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [2, 5]}, {"k": "eq", "rows": ["5 − 2 = ?"]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"]]}, {"k": "eq", "rows": ["5 − 2 = 3"]}]]
+ },
+ "warm-1": {
+  "goal": "We find: the even number.",
+  "steps": [
+   "Look at the ones digit of each number. The tens are always in pairs.",
+   "7 is odd. 12 is even.",
+   "So circle 12."
+  ],
+  "why": "0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd. The ones digit tells.",
+  "say": [
+   "Look at the ones digit.",
+   "Is it even?",
+   "I circle 12."
+  ],
+  "answer": "12."
+ },
+ "warm-3": {
+  "goal": "We find: 70 + ? = 100",
+  "steps": [
+   "70 is 7 tens. 100 is 10 tens.",
+   "7 + 3 = 10. We need 3 tens.",
+   "So 70 + 30 = 100."
+  ],
+  "why": "70 and 30 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 30.",
+   "70 + 30 = 100."
+  ],
+  "answer": "70 + 30 = 100."
+ },
+ "ido-1": {
+  "goal": "We decide: inches or feet for a classroom door?",
+  "steps": [
+   "1 inch is about 1 paper clip. 1 foot is a long ruler.",
+   "A door is a big thing.",
+   "Big things need the longer unit.",
+   "So circle feet."
+  ],
+  "why": "With inches we would count too many.",
+  "say": [
+   "A door is big.",
+   "Big things: feet."
+  ],
+  "answer": "Feet is the better unit for a classroom door."
+ },
+ "pre-1": {
+  "goal": "We find: the start number on a ruler.",
+  "steps": [
+   "Find the first mark on the ruler.",
+   "No space is counted there yet.",
+   "So we start measuring at 0."
+  ],
+  "why": "From 0, the end number tells the length.",
+  "say": [
+   "Find the first mark.",
+   "Start at 0."
+  ],
+  "answer": "We start measuring at 0.",
+  "keep": [0, 0, {"k": "gk", "p": [["ruler", 6, {"o": [0, 3, "3 inches"], "u": "in"}], ["eq", "Start at {b:0}.", 38]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: about how long is a classroom door?",
+  "steps": [
+   "7 cm is like a finger. Too short.",
+   "7 inches is like a book. Too short.",
+   "7 meters is taller than the classroom. Too long.",
+   "7 feet is 7 long rulers, about a door.",
+   "So circle c) 7 feet."
+  ],
+  "why": "The number is the same, and the unit decides the size.",
+  "say": [
+   "Think about the unit.",
+   "7 rulers is about a door.",
+   "About 7 feet."
+  ],
+  "answer": "A classroom door is about 7 feet long."
+ },
+ "youdo-2": {
+  "goal": "We decide: inches or feet for a pencil?",
+  "steps": [
+   "1 inch is about 1 paper clip. 1 foot is a long ruler.",
+   "A pencil is shorter than 1 foot.",
+   "Small things need the shorter unit.",
+   "So circle inches."
+  ],
+  "why": "1 foot is longer than the whole pencil.",
+  "say": [
+   "A pencil is small.",
+   "Small things: inches."
+  ],
+  "answer": "Inches is the better unit for a pencil."
+ },
+ "youdo-4": {
+  "goal": "We find: about how long is a teacher’s desk?",
+  "steps": [
+   "4 inches is about 4 paper clips. Too short.",
+   "4 feet is 4 long rulers. That is about a desk.",
+   "So circle 4 feet."
+  ],
+  "why": "The number is the same, and the unit decides the size.",
+  "say": [
+   "4 inches is too short.",
+   "A desk is about 4 feet."
+  ],
+  "answer": "A teacher’s desk is about 4 feet long."
+ },
+ "youdo-5": {
+  "goal": "We find: about how long is a pencil?",
+  "steps": [
+   "6 feet is 6 long rulers. That is taller than most people.",
+   "A pencil is shorter than 1 ruler. 6 feet is too long.",
+   "6 inches is about 6 paper clips.",
+   "So circle 6 inches."
+  ],
+  "why": "The number is the same, and the unit decides the size.",
+  "say": [
+   "6 feet is too long.",
+   "A pencil is about 6 inches."
+  ],
+  "answer": "A pencil is about 6 inches long."
+ },
+ "youdo-6": {
+  "goal": "We find: about how long is a guitar?",
+  "steps": [
+   "3 cm and 3 inches fit in your hand. Too short.",
+   "3 meters is longer than a bed. Too long.",
+   "3 feet is 3 long rulers. That is about a guitar.",
+   "So circle 3 feet."
+  ],
+  "why": "The number is the same, and the unit decides the size.",
+  "say": [
+   "Think about the unit.",
+   "3 rulers is about a guitar.",
+   "About 3 feet."
+  ],
+  "answer": "A guitar is about 3 feet long."
+ },
+ "warm-2": {
+  "goal": "We find: how many dots are in 3 groups of 4.",
+  "steps": [
+   "There are 3 groups. Each group has 4.",
+   "Count in 4s: 4, 8, ...",
+   "So 3 × 4 = 12. There are 12 in all."
+  ],
+  "why": "The groups are equal, so we can count in 4s.",
+  "say": [
+   "3 groups of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 groups of 4 is 12.",
+  "pic": {
+   "fp": "1cmaq2v",
+   "see": [
+    ["Look at the boxes. There are 3 groups. Each group has 4 dots.", {"k": "own"}],
+    ["Count in 4s. The first 2 groups make 8.", {"k": "own", "marks": [["t", 58, 66, "4", "r", 24], ["t", 188, 66, "8", "r", 24]], "crop": [0, 0, 376, 86]}],
+    ["So count 4 more. Write how many in all.", {"k": "own", "marks": [["t", 58, 66, "4", "r", 24], ["t", 188, 66, "8", "r", 24], ["t", 318, 66, "?", "r", 24]], "crop": [0, 0, 376, 86]}]
+   ]
+  },
+  "fill": ["12"]
+ },
+ "ido-2": {
+  "goal": "We find: how many inches are in 1 foot.",
+  "steps": [
+   "The ruler is 1 foot long.",
+   "Start at 0. Each space is 1 inch.",
+   "Count the spaces to the end of the ruler.",
+   "So 1 foot = 12 inches."
+  ],
+  "why": "A foot is longer than an inch. 12 inches fit in 1 foot.",
+  "say": [
+   "Each space is 1 inch.",
+   "Count to the end.",
+   "1 foot is 12 inches."
+  ],
+  "answer": "1 foot is 12 inches.",
+  "pic": {
+   "fp": "1bsp52d",
+   "make": [
+    ["Take a ruler that is 1 foot long. Put a 1 inch cube at 0.", {"k": "own", "marks": [["fill", 16, 30, 48, 38, "o"], ["path", "M16,30 h48 v38 h-48 Z", "n"]]}],
+    ["Put more cubes next to it. Leave no gaps.", {"k": "own", "marks": [["fill", 16, 30, 48, 38, "o"], ["fill", 64, 30, 48, 38, "o"], ["fill", 112, 30, 48, 38, "o"], ["fill", 160, 30, 48, 38, "o"], ["path", "M16,30 h48 v38 h-48 Z", "n"], ["path", "M64,30 h48 v38 h-48 Z", "n"], ["path", "M112,30 h48 v38 h-48 Z", "n"], ["path", "M160,30 h48 v38 h-48 Z", "n"]]}],
+    ["Go on to the end of the ruler. Count the cubes.", {"k": "own", "marks": [["fill", 16, 30, 48, 38, "o"], ["fill", 64, 30, 48, 38, "o"], ["fill", 112, 30, 48, 38, "o"], ["fill", 160, 30, 48, 38, "o"], ["path", "M16,30 h48 v38 h-48 Z", "n"], ["path", "M64,30 h48 v38 h-48 Z", "n"], ["path", "M112,30 h48 v38 h-48 Z", "n"], ["path", "M160,30 h48 v38 h-48 Z", "n"], ["arrow", 225, 48, 590, 48, "r"]]}]
+   ],
+   "see": [
+    ["Look at the ruler. The whole ruler is 1 foot long.", {"k": "own", "marks": [["arrow", 300, 46, 18, 46, "b"], ["arrow", 300, 46, 590, 46, "b"], ["t", 304, 22, "1 foot", "b", 28]]}],
+    ["Look at the space from 0 to 1. It is 1 inch.", {"k": "own", "marks": [["path", "M16,66 Q40.0,34 64,66", "r"], ["t", 40, 28, "1 inch", "r", 22]]}],
+    ["Jump 1 inch at a time. Count the inches.", {"k": "own", "marks": [["path", "M16,66 Q40.0,38 64,66", "r"], ["t", 40.0, 38.0, "1", "r", 20], ["path", "M64,66 Q88.0,38 112,66", "r"], ["t", 88.0, 38.0, "2", "r", 20], ["path", "M112,66 Q136.0,38 160,66", "r"], ["t", 136.0, 38.0, "3", "r", 20], ["path", "M160,66 Q184.0,38 208,66", "r"], ["t", 184.0, 38.0, "4", "r", 20]]}],
+    ["So keep counting to the end of the ruler. Write how many inches.", {"k": "own", "marks": [["path", "M16,66 Q40.0,38 64,66", "r"], ["t", 40.0, 38.0, "1", "r", 20], ["path", "M64,66 Q88.0,38 112,66", "r"], ["t", 88.0, 38.0, "2", "r", 20], ["path", "M112,66 Q136.0,38 160,66", "r"], ["t", 136.0, 38.0, "3", "r", 20], ["path", "M160,66 Q184.0,38 208,66", "r"], ["t", 184.0, 38.0, "4", "r", 20], ["t", 240, 46, "?", "r", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["arrow", 300, 46, 18, 46, "b"], ["arrow", 300, 46, 590, 46, "b"], ["t", 304, 22, "1 foot", "b", 28]]},
+    {"k": "own", "marks": [["path", "M16,66 Q40.0,34 64,66", "r"], ["t", 40, 28, "1 inch", "r", 22]]},
+    {"k": "own", "marks": [["path", "M16,66 Q40.0,38 64,66", "r"], ["t", 40.0, 38.0, "1", "r", 20], ["path", "M64,66 Q88.0,38 112,66", "r"], ["t", 88.0, 38.0, "2", "r", 20], ["path", "M112,66 Q136.0,38 160,66", "r"], ["t", 136.0, 38.0, "3", "r", 20], ["path", "M160,66 Q184.0,38 208,66", "r"], ["t", 184.0, 38.0, "4", "r", 20], ["t", 240, 46, "?", "r", 26]]},
+    {"k": "own", "marks": [["path", "M16,66 Q40,38 64,66", "r"], ["t", 40.0, 36, "1", "r", 24], ["path", "M64,66 Q88,38 112,66", "r"], ["t", 88.0, 36, "2", "r", 24], ["path", "M112,66 Q136,38 160,66", "r"], ["t", 136.0, 36, "3", "r", 24], ["path", "M160,66 Q184,38 208,66", "r"], ["t", 184.0, 36, "4", "r", 24], ["path", "M208,66 Q232,38 256,66", "r"], ["t", 232.0, 36, "5", "r", 24], ["path", "M256,66 Q280,38 304,66", "r"], ["t", 280.0, 36, "6", "r", 24], ["path", "M304,66 Q328,38 352,66", "r"], ["t", 328.0, 36, "7", "r", 24], ["path", "M352,66 Q376,38 400,66", "r"], ["t", 376.0, 36, "8", "r", 24], ["path", "M400,66 Q424,38 448,66", "r"], ["t", 424.0, 36, "9", "r", 24], ["path", "M448,66 Q472,38 496,66", "r"], ["t", 472.0, 36, "10", "r", 24], ["path", "M496,66 Q520,38 544,66", "r"], ["t", 520.0, 36, "11", "r", 24], ["path", "M544,66 Q568,38 592,66", "r"], ["t", 568.0, 36, "12", "b", 24]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is the pencil 6 inches long?",
+  "steps": [
+   "The pencil starts at 1. It ends at 6.",
+   "Fatima read only the end number.",
+   "Count the spaces from 1 to 6.",
+   "So 6 − 1 = 5. Circle False. The pencil is 5 inches long."
+  ],
+  "why": "The length is the number of spaces from the start to the end.",
+  "say": [
+   "The start is 1, not 0.",
+   "Count the spaces.",
+   "The pencil is 5 inches."
+  ],
+  "answer": "False. The pencil goes from 1 to 6, so it is 5 inches long.",
+  "pic": {
+   "fp": "q72dnj",
+   "make": [
+    ["Lay the pencil on the ruler, as in the picture. Touch both ends.", {"k": "own", "marks": [["dot", 76, 62, "r"], ["dot", 376, 62, "r"]]}],
+    ["Put a finger on 1. Jump 1 inch at a time to 6. Count the jumps, not the numbers.", {"k": "own", "marks": [["path", "M76,14 Q106.0,-14 136,14", "r"], ["t", 106.0, -14.0, "1", "r", 20], ["path", "M136,14 Q166.0,-14 196,14", "r"], ["t", 166.0, -14.0, "2", "r", 20], ["t", 226, -6, "?", "r", 24]], "crop": [0, -46, 402, 188]}],
+    ["Check: slide the pencil so it starts at 0. Which number is at its end now?", {"k": "own", "marks": [["arrow", 76, 0, 20, 0, "r"], ["t", 48, -20, "slide", "r", 18]], "crop": [0, -46, 402, 188]}]
+   ],
+   "see": [
+    ["Look at the pencil. Find where it starts and where it ends.", {"k": "own", "marks": [["dot", 76, 62, "r"], ["dot", 376, 62, "r"]]}],
+    ["Fatima read only the end, 6. The pencil starts at 1, not at 0.", {"k": "own", "marks": [["dot", 76, 62, "r"]]}],
+    ["Jump 1 inch at a time from 1. Count the jumps.", {"k": "own", "marks": [["path", "M76,14 Q106.0,-14 136,14", "r"], ["t", 106.0, -14.0, "1", "r", 20], ["path", "M136,14 Q166.0,-14 196,14", "r"], ["t", 166.0, -14.0, "2", "r", 20], ["t", 226, -6, "?", "r", 24]], "crop": [0, -46, 402, 188]}],
+    ["So keep jumping to 6. Write how many inches. Circle True or False.", [{"k": "own", "marks": [["path", "M76,14 Q106.0,-14 136,14", "r"], ["t", 106.0, -14.0, "1", "r", 20], ["path", "M136,14 Q166.0,-14 196,14", "r"], ["t", 166.0, -14.0, "2", "r", 20], ["t", 226, -6, "?", "r", 24]], "crop": [0, -46, 402, 188]}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 76, 62, "r"], ["dot", 376, 62, "r"]]},
+    {"k": "own", "marks": [["dot", 76, 62, "r"]]},
+    {"k": "own", "marks": [["path", "M76,14 Q106.0,-14 136,14", "r"], ["t", 106.0, -14.0, "1", "r", 20], ["path", "M136,14 Q166.0,-14 196,14", "r"], ["t", 166.0, -14.0, "2", "r", 20], ["t", 226, -6, "?", "r", 24]], "crop": [0, -46, 402, 188]},
+    [{"k": "own", "marks": [["path", "M76,14 Q106,-14 136,14", "r"], ["t", 106, -16, "1", "r", 22], ["path", "M136,14 Q166,-14 196,14", "r"], ["t", 166, -16, "2", "r", 22], ["path", "M196,14 Q226,-14 256,14", "r"], ["t", 226, -16, "3", "r", 22], ["path", "M256,14 Q286,-14 316,14", "r"], ["t", 286, -16, "4", "r", 22], ["path", "M316,14 Q346,-14 376,14", "r"], ["t", 346, -16, "5", "b", 28]], "crop": [0, -46, 402, 188]}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: about how long a bed is.",
+  "steps": [
+   "a) 6 cm is about as long as a finger. Too short.",
+   "b) 6 inches is about as long as a hand. Too short.",
+   "d) 6 meters is longer than a car. Too long.",
+   "So a bed is about 6 feet long. Circle c)."
+  ],
+  "why": "A bed is much longer than a hand and shorter than a car. 6 feet fits.",
+  "say": [
+   "6 inches is too short.",
+   "6 meters is too long.",
+   "A bed is about 6 feet long."
+  ],
+  "answer": "c) 6 feet",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 6 cm", "b) 6 inches", "c) 6 feet", "d) 6 meters"], {"per": 2}]]}, [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[7.6, "", "g"]], "lab": "6 inches"}]}, {"k": "gk", "p": [["opt", [["a) 6 cm", "dim"], ["b) 6 inches", "dim"], "c) 6 feet", "d) 6 meters"], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[7.6, "", "g"]], "lab": "6 inches"}, {"parts": [[91, "", "b"]], "lab": "6 feet"}, {"parts": [[300, "", "y"]], "lab": "6 meters"}]}, {"k": "gk", "p": [["opt", [["a) 6 cm", "dim"], ["b) 6 inches", "dim"], "c) 6 feet", ["d) 6 meters", "dim"]], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[7.6, "", "g"]], "lab": "6 inches"}, {"parts": [[91, "", "b"]], "lab": "6 feet"}, {"parts": [[300, "", "y"]], "lab": "6 meters"}]}, {"k": "gk", "p": [["opt", [["a) 6 cm", "dim"], ["b) 6 inches", "dim"], ["c) 6 feet", "now"], ["d) 6 meters", "dim"]], {"per": 2}]]}]]
  }
 }

@@ -1,10 +1,10 @@
 {
  "slug": "g1-count-vertices-on-3d-shapes",
  "scripts": {
-  "10541c88cd": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "10541c88cd": "7 and 3 make [10]. | 7 + 3 = [10].",
   "619523b6f4": "I count each side *once*. | A hexagon has [6] sides.",
   "e959cc663a": "A rod is *1 ten*. / A cube is *1 one*. | [5] tens / and [2] ones / is [52].",
-  "8e87be732b": "Add *tens* like ones. / 3 + 2 = 5. | 3 tens + 2 tens / = [5] tens / = [50].",
+  "8e87be732b": "Add *tens* like ones. / 3 + 2 = [5]. | 3 tens + 2 tens / = [5] tens / = [50].",
   "7ec0511b81": "A *face* is / a flat side. / I turn the cube. | A cube has [6] faces.",
   "53149b0338": "A cylinder has / 2 *circle faces*. | The cylinder is [B].",
   "bf5d60ef64": "A *vertex* is / where 2 sides meet. | A triangle has [3] vertices.",
@@ -22,9 +22,11 @@
   "6b5edd6604": "4 at the bottom, / 1 at the *top*. | 4 + 1 = [5]. / It has [5] vertices.",
   "0f485e764d": "I *turn it* / and keep counting. | A cuboid has [8]. / A cylinder has [0].",
   "83f824b549": "*No corner points* / means 0 vertices. | The [sphere] has 0. / I circle [B].",
-  "aa0cdd8610": "I count, / then *compare*. | Cube [8], sphere [0]. / 8 is greater than 0. / A cube has [more].",
+  "aa0cdd8610": "I count, / then *compare*. | Cube [8], sphere [0]. / [8] is [greater] than [0]. / A cube has [more].",
   "133efe4009": "*Fewer than 5* / means 0 to 4. | Cone [1], pyramid [4]. / I circle [A] and [C].",
-  "d1f63485dd": "I count, / then *compare*. | Cylinder [0], cube [8]. / 0 is less than 8. / A cylinder has [fewer].",
-  "0d9464c437": "The cone's *point* / is a vertex. | Sphere [0], cone [1]. / 0 is less than 1. / A sphere has [fewer]."
+  "d1f63485dd": "I count, / then *compare*. | Cylinder [0], cube [8]. / [0] is [less] than [8]. / A cylinder has [fewer].",
+  "0d9464c437": "The cone's *point* / is a vertex. | Sphere [0], cone [1]. / [0] is [less] than [1]. / A sphere has [fewer].",
+  "4f2b07d836": "3 on the front, / 3 on the *back*. | 3 + 3 = [6]. / Aisha is [not right].",
+  "4b3a33d2aa": "Vertices should / *go up* in order. | The cone has [1]. / It goes first. / I circle [D]."
  }
 }

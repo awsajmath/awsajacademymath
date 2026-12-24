@@ -255,14 +255,14 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>side</b> = a straight line on the edge</li><li><b>straight</b> = not curved, not bent</li><li><b>2D shape</b> = a flat shape</li></ul>
 <h4>Teacher words</h4><ul><li>“Point to one side. Trace it. Is it straight?”</li><li>“Where will you start? Mark each side as you count.”</li><li>“How many straight sides? So what is it called?”</li><li>“Do not guess from the look. Count to be sure.”</li></ul>
 <h4>Routine</h4><p>Feel it, trace it, mark it, count it, name it. Rehearse the stem: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Show a side: trace one straight edge.</li><li>Pick a start point (a corner).</li><li>Trace round, counting each side once.</li><li>Mark each side as you count (Eman).</li><li>Say the stem: “A ___ has ___ straight sides.”</li><li>Use the count to name the shape, even on wonky shapes.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Show a side: trace one straight edge.</li><li>Pick a start point (a corner).</li><li>Trace around, counting each side once.</li><li>Mark each side as you count (Eman).</li><li>Say the stem: “A ___ has ___ straight sides.”</li><li>Use the count to name the shape, even on wonky shapes.</li></ol>
 <h4>Names</h4><p>3 triangle · 4 square or rectangle · 5 pentagon · 6 hexagon · 8 octagon.</p>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A traces and marks, partner B counts aloud and says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>Misses a side or loses the start (Majid):</b> “Mark each side. Stop when you reach your first mark.”</li><li><b>Names by look (Khadija):</b> “Count the sides. 5 sides means pentagon.”</li></ul>
 <h4>If stuck</h4><p>Place a counter on each side as it is counted, then count the counters. Go back to a triangle or square, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep shape tiles and a pencil for marking on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: trace, mark, count, name. Leave the ★★★ sticks problem and the 12-sided shapes until counting on regular shapes is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Mark and count an irregular pentagon: 5 sides. Shows: counts and names with the stem.</li><li>Khadija says it is a square but it has 6 sides (a hexagon). Shows: count over look.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Mark and count an irregular pentagon: 5 sides. Shows: counts and names with the stem.</li></ul>
 <h4>Show call</h4><p>Draw a long, thin shape with 7 sides. “Mo says it has 6 sides. Is Mo right? Prove it by marking each side.” (No: it has 7 sides.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“A ___ has ___ straight sides.” “I know this shape is a ___ because it has ___ sides.”</p><h4>Support</h4><p>Shape tiles, counters to place on sides, and a pencil to mark each side.</p>""",
@@ -335,7 +335,7 @@ for p, g in zip(L["wedo"], [
         point="With many sides, marking stops you missing one.", say="“How do you know you have counted all the sides?”", student="“Every side has a mark.”",
         ell="Count aloud slowly together, one number per mark. Frame: “This shape has ___ sides.”",
         tier2="Mark with a colored pencil; count the marks.",
-        watch="Losing the start and counting round twice. Response: “Put a dot at the start. Stop when you get back to it.”",
+        watch="Losing the start and counting around twice. Response: “Put a dot at the start. Stop when you get back to it.”",
         stuck="Go back to a 6-sided shape first, then return."),
     _gd(intro="In this problem we check Majid's marks.",
         steps=["Look at Majid's orange marks.", "Find the side with no mark.", "Count all the sides: 6.", "Circle No."],
@@ -478,9 +478,9 @@ def SD(n, name, tool, what="shape"):
 IRR = lambda nm: _SH({"name": nm, "regular": False})
 add_support(L, {
     "prereq": [
-        S(["Hold a circle, a square and a triangle tile.", "Run a finger round the edge.", "The circle has no straight sides."], ["Draw the 3 shapes.", "Match each to its name card."],
+        S(["Hold a circle, a square and a triangle tile.", "Run a finger around the edge.", "The circle has no straight sides."], ["Draw the 3 shapes.", "Match each to its name card."],
           "“A flat round shape is a circle.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}]),
-        S(["Run a finger along a ruler: straight.", "Run a finger round a plate: curved.", "Do the same on lines A and B."], ["Draw a straight line and a curved line.", "Label them."],
+        S(["Run a finger along a ruler: straight.", "Run a finger around a plate: curved.", "Do the same on lines A and B."], ["Draw a straight line and a curved line.", "Label them."],
           "“A curved line bends. A side is always straight.”", [_SH("circle", "square")]),
         S(["Line up 9 craft sticks.", "Move each stick as you count it.", "The last number is 9."], ["Draw 9 sticks.", "Cross each one out as you count."], "“One number for each stick: 9.”",
           [{"k": "counters", "n": 9, "rows": 9}]),
@@ -492,7 +492,7 @@ add_support(L, {
     ],
     "wedo": [
         SD(6, None, IRR("hexagon"), "bow shape"),
-        S(["Make the plus shape from 5 squares of paper.", "Put a counter on each outside edge.", "Count the counters: 12."], ["Draw the shape on grid paper.", "Number each side round the edge."],
+        S(["Make the plus shape from 5 squares of paper.", "Put a counter on each outside edge.", "Count the counters: 12."], ["Draw the shape on grid paper.", "Number each side around the edge."],
           "“Every side has a mark. 12 sides.”", [{"k": "counters", "n": 12, "rows": 6}, {"k": "grid", "cols": 6, "rows": 6}]),
         S(["Make Majid's shape with 6 straws.", "Put a counter on each straw Majid marked: 5.", "1 straw has no counter."], ["Draw the shape.", "Color the side Majid missed."],
           "“6 sides, not 5. It is not a pentagon.”", [IRR("hexagon"), {"k": "counters", "n": 6, "rows": 6}]),

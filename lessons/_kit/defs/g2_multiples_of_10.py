@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Miscounts past 100:</b> “Finger on each mark: 90, 100, 110.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep tens counters and ten frames out.</p>
 <h4>Skip if overloaded</h4><p>Protect: spot multiples of 10 and × 10 with the model. Leave the ★★★ missing numbers and the savings problem until × 10 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>24 × 10 = 240 (24 tens). Shows: × 10 with meaning.</li><li>Circle 70 and 300; they end in 0. Shows: spots and justifies.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>24 × 10 = 240 (24 tens). Shows: × 10 with meaning.</li></ul>
 <h4>Show call</h4><p>Show 110 and 101. “Which is a multiple of 10? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I know ___ is a multiple of 10 because it ends in 0.” “___ × 10 = ___.” “___ tens is ___.”</p><h4>Support</h4><p>Tens counters, ten frames, 10 dh coins and a hundred square.</p>""",
@@ -335,7 +335,7 @@ L["warm4_guides"] = [
     _G(intro="In this box we write half past 7.", steps=["Half past: the long hand on 6.", "That is 30 minutes.", "Write 7:30."],
        point="Half past means half an hour, 30 minutes, after 7.", ell="Frame: “Half past 7 is 7:___.”", tier2="A real clock.",
        watch="Writing 7:6. Response: “Count the minutes in 5s to the 6.”", tools=[{"k": "clock", "time": "7:30"}],
-       support=_S(["Set a clock to 7 o’clock.", "Turn the long hand half way round, to 6.", "Count in 5s: 30 minutes."], ["Draw a clock. Shade half of it.", "Write 7:30."],
+       support=_S(["Set a clock to 7 o’clock.", "Turn the long hand half way around, to 6.", "Count in 5s: 30 minutes."], ["Draw a clock. Shade half of it.", "Write 7:30."],
                   "“Half an hour is 30 minutes.”", [{"k": "clock", "time": "7:30"}])),
 ]
 

@@ -23,7 +23,7 @@
   {"n": 21, "say": "Draw the bar and decide if 92 is a part or the whole.", "ask": "How much is left?", "look_for": {"right": "Subtract: 53 dirhams (92 − 40 = 52, + 1 = 53)", "mistake": "Writes 131: adds 92 + 39 instead of subtracting."}},
   {"n": 22, "say": "Add green and blue first, then take away 20.", "ask": "How many yellow marbles are there?", "look_for": {"right": "77 · 77 − 20 = 57 yellow", "mistake": "Writes 77: stops after adding and forgets the 20 fewer."}},
   {"n": 23, "say": "Take away 20, then add 1 back.", "ask": "What is 65 − 19?", "look_for": {"right": "45 · 45 + 1 = 46", "mistake": "Writing 44: taking away 1 again."}},
-  {"n": 24, "say": "Add 30, then take away 1.", "ask": "What is 62 + 29?", "look_for": {"right": "62 → 92 → 91. 62 + 29 = 91", "mistake": "Writes 93: adds 1 back instead of taking 1 away."}},
-  {"n": 25, "say": "Look at what we know: the parts or the whole.", "ask": "How many boxes altogether?", "look_for": {"right": "Add: 81", "mistake": "Writes 65: adds 37 + 28 and forgets the 16."}},
+  {"n": 24, "say": "Add 40, then take away 1.", "ask": "What is 54 + 39?", "look_for": {"right": "54 → 94 → 93. 54 + 39 = 93", "mistake": "Writes 95: adds 1 back instead of taking 1 away."}},
+  {"n": 25, "say": "Look at what we know: the parts or the whole.", "ask": "How many boxes altogether?", "look_for": {"right": "Add: 91", "mistake": "Writes 62: adds 45 + 17 and forgets the 29."}},
   {"n": 26, "say": "Add 20, then take away 1.", "ask": "What is 58 + 19?", "look_for": {"right": "78 · 78 − 1 = 77", "mistake": "Writes 79: adds 1 back instead of taking 1 away."}}
  ]}

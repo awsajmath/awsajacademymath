@@ -91,23 +91,40 @@
    "The digits move.",
    "150 ÷ 10 = 15."
   ],
-  "answer": "150 ÷ 10 = 15."
+  "answer": "150 ÷ 10 = 15.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", "15"]], "hl": ["O", "T"]}, {"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", "15"]], "ring": [[1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "150"], ["÷ 10", "1?"]], "hl": ["O"]}]
  },
  "wedo-2": {
-  "goal": "We find: 250 ÷ 10.",
+  "goal": "We decide: is 250 ÷ 10 = 205?",
   "steps": [
-   "Write 250 in a place value chart: 2 hundreds and 5 tens.",
+   "Lulwa moved only the 5. The 2 is still in the hundreds.",
    "÷ 10: every digit moves 1 place to the right.",
    "2 hundreds become 2 tens. 5 tens become 5 ones.",
-   "So 250 ÷ 10 = 25."
+   "So 250 ÷ 10 = 25. No, Lulwa is not correct."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 25 × 10 = 250.",
+  "why": "Every digit moves, not only the 5. Check: 25 × 10 = 250.",
   "say": [
    "÷ 10: 1 place right.",
-   "The digits move.",
+   "Every digit moves.",
    "250 ÷ 10 = 25."
   ],
-  "answer": "250 ÷ 10 = 25."
+  "answer": "No. Lulwa moved only the tens. 250 ÷ 10 = 25.",
+  "pic": {
+   "fp": "1vsxlav",
+   "make": [
+    ["Make 250 with 2 hundred flats and 5 ten rods.", {"k": "gk", "p": [["b10", 2, 5, 0]]}],
+    ["250 ÷ 10: how many tens are in 250? Exchange 1 hundred for 10 tens.", {"k": "gk", "p": [["b10", 1, 15, 0]]}],
+    ["Exchange the other hundred too. Now count all the tens.", {"k": "gk", "p": [["b10", 0, 25, 0]]}]
+   ],
+   "see": [
+    ["Look at the chart. Lulwa writes 205 under 250.", {"k": "own", "marks": [["ring", 134, 110, 328, 66]]}],
+    ["The 5 moved 1 place right. Look at the 2. Did it move?", {"k": "own", "marks": [["arrow", 312, 92, 392, 136, "o"], ["ring", 150, 46, 74, 124]]}],
+    ["÷ 10: every digit moves 1 place right. The 2 moves from the hundreds to the tens.", {"k": "pv", "cols": "H T O", "rows": ["250", ["÷ 10", "2 "]], "hl": ["T"], "move": [0, 1]}],
+    ["So move the 5 too. Write 250 ÷ 10. Circle Yes or No.", {"k": "pv", "cols": "H T O", "rows": ["250", ["÷ 10", "2?"]], "hl": ["O"]}]
+   ]
+  },
+  "fill": ["5"]
  },
  "wedo-3": {
   "goal": "We find: 130 ÷ 10.",
@@ -123,23 +140,29 @@
    "The digits move.",
    "130 ÷ 10 = 13."
   ],
-  "answer": "130 ÷ 10 = 13."
+  "answer": "130 ÷ 10 = 13.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "130"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "130"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "130"], ["÷ 10", "13"]], "hl": ["O", "T"]}, {"k": "pv", "cols": "H T O", "rows": [["", "130"], ["÷ 10", "13"]], "ring": [[1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "130"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "130"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "130"], ["÷ 10", "1?"]], "hl": ["O"]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {"T": 1, "O": 3}], "gone": {"H": 1, "T": 3}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 3}], "rows": ["??"]}]
  },
  "youdo-0": {
-  "goal": "We find: 30 ÷ 10.",
+  "goal": "We find: the missing numbers.",
   "steps": [
-   "Write 30 in a place value chart: 3 tens.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "3 tens become 3 ones.",
-   "So 30 ÷ 10 = 3."
+   "Use the inverse: × 10.",
+   "52 × 10: digits move 1 place left. 520.",
+   "9 × 10: the 9 moves 1 place left. 90.",
+   "So 520 ÷ 10 = 52 and 90 ÷ 10 = 9."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 3 × 10 = 30.",
+  "why": "Check: 520 ÷ 10 = 52 and 90 ÷ 10 = 9.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
-   "30 ÷ 10 = 3."
+   "Use the inverse.",
+   "52 × 10 = 520.",
+   "9 × 10 = 90."
   ],
-  "answer": "30 ÷ 10 = 3."
+  "answer": "520 and 90.",
+  "keep": [{"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "90"]], "move": [0, 1]}, {"k": "eq", "rows": ["[520] ÷ 10 = 52", "[90] ÷ 10 = 9"]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52_"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52?"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52?"], ["÷ 10", "52"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "?_"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {}]}, {"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 1, "T": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 5, "T": 2}], "gone": {"T": 5, "O": 2}, "hl": ["H", "T"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2}], "rows": ["???"]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 9}, {"T": 9}], "gone": {"O": 9}}]
  },
  "youdo-3": {
   "goal": "We find: 410 ÷ 10.",
@@ -160,8 +183,9 @@
  "exit-0": {
   "goal": "We find: 480 ÷ 10 and 840 ÷ 10.",
   "steps": [
-   "480 ÷ 10: digits move 1 place right. 480 ÷ 10 = 48.",
-   "840 ÷ 10: digits move 1 place right. 840 ÷ 10 = 84.",
+   "Write 480 and 840 in a place value chart.",
+   "480 ÷ 10: every digit moves 1 place right.",
+   "840 ÷ 10: every digit moves 1 place right.",
    "So 480 ÷ 10 = 48 and 840 ÷ 10 = 84."
   ],
   "why": "÷ 10 moves every digit 1 place to the right, each time.",
@@ -170,7 +194,8 @@
    "Do each one.",
    "48, 84."
   ],
-  "answer": "480 ÷ 10 = 48 and 840 ÷ 10 = 84."
+  "answer": "480 ÷ 10 = 48 and 840 ÷ 10 = 84.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "480"], ["", "840"]], "same": true}, [{"k": "pv", "cols": "H T O", "rows": [["start", "480"], ["÷ 10", "48"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "480 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "840"], ["÷ 10", "84"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "840 ÷ 10 = [?]", 36]]}], {"k": "gk", "p": [["eq", "480 ÷ 10 = {b:48}", 48], ["eq", "840 ÷ 10 = {b:84}", 48]]}]
  },
  "youdo-1": {
   "goal": "We find: 50 ÷ 10.",
@@ -217,46 +242,67 @@
    "Do each one.",
    "27, 72."
   ],
-  "answer": "270 ÷ 10 = 27 and 720 ÷ 10 = 72."
+  "answer": "270 ÷ 10 = 27 and 720 ÷ 10 = 72.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "270"], ["÷ 10", "27"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "720"], ["÷ 10", "72"]], "move": [0, 1]}, {"k": "eq", "rows": ["270 ÷ 10 = [27]", "720 ÷ 10 = [72]"]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "270"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "270"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "270"], ["÷ 10", "2?"]], "hl": ["O"]}, {"k": "pv", "cols": "H T O", "rows": [["", "720"], ["÷ 10", "??"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7}, {"T": 2, "O": 7}], "gone": {"H": 2, "T": 7}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 7}], "rows": ["??"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2}, {"T": 7, "O": 2}], "gone": {"H": 7, "T": 2}}]
  },
  "youdo-7": {
-  "goal": "We find: 360 ÷ 10.",
+  "goal": "We find: 360 ÷ 10, then ÷ 3.",
   "steps": [
-   "Write 360 in a place value chart: 3 hundreds and 6 tens.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "3 hundreds become 3 tens. 6 tens become 6 ones.",
-   "So 360 ÷ 10 = 36."
+   "÷ 10: every digit moves 1 place right.",
+   "3 hundreds become 3 tens. 6 tens become 6 ones. 360 ÷ 10 = 36.",
+   "36 is 30 and 6. 30 ÷ 3 = 10. 6 ÷ 3 = 2.",
+   "10 + 2 = 12.",
+   "So 360 ÷ 10 = 36, and 36 ÷ 3 = 12."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 36 × 10 = 360.",
+  "why": "Check: 12 × 3 = 36, and 36 × 10 = 360.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
-   "360 ÷ 10 = 36."
+   "360 ÷ 10 = 36.",
+   "36 ÷ 3 = 12."
   ],
-  "answer": "360 ÷ 10 = 36."
+  "answer": "360 ÷ 10 = 36. 36 ÷ 3 = 12."
  },
  "youdo-6": {
   "goal": "We find: how many 10 dh coins Aisha has.",
   "steps": [
    "QR 3 is 300 dh. 300 + 40 = 340 dh.",
-   "Each coin is 10 dh: 340 ÷ 10.",
-   "÷ 10: the digits move 1 place right. 34.",
-   "So 340 dh ÷ 10 = 34 coins."
+   "Each coin is 10 dh. Divide 340 by 10.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "So 340 ÷ 10 = 34. Aisha has 34 coins."
   ],
-  "why": "34 coins of 10 dh make 340 dh: 34 × 10 = 340.",
+  "why": "We count the tens in 340. Check: 34 × 10 = 340.",
   "say": [
-   "QR 3 and 40 dh.",
-   "That is 340 dh.",
+   "I have 340 dh.",
+   "Each coin is 10 dh.",
    "340 ÷ 10 = 34."
   ],
-  "answer": "340 dh. 340 ÷ 10 = 34 coins."
+  "answer": "QR 3 and 40 dh = 340 dh. 340 ÷ 10 = 34 coins.",
+  "pic": {
+   "fp": "1jq9vm7",
+   "make": [
+    ["Take play money: QR 3 and 4 coins of 10 dh.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1"]], ["mon", ["c10", "c10", "c10", "c10"]]]}],
+    ["Exchange QR 1 for 10 coins of 10 dh. 10 coins of 10 dh make 100 dh.", {"k": "gk", "p": [["mon", ["n1", "n1"]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["mon", ["c10", "c10", "c10", "c10", "c10"]]], ["mon", ["c10", "c10", "c10", "c10"]]]}],
+    ["Exchange the other 2 riyals too. Now count all the 10 dh coins.", {"k": "gk", "p": [["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["mon", ["c10", "c10", "c10", "c10", "c10"]]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["mon", ["c10", "c10", "c10", "c10", "c10"]]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["mon", ["c10", "c10", "c10", "c10", "c10"]]], ["mon", ["c10", "c10", "c10", "c10"]]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the coin. It is 10 dh. All the coins are the same.", {"k": "own"}],
+    ["The coins make QR 3 and 40 dh. QR 1 is 100 dh. Draw 3 bars of 100 dh and 1 bar of 40 dh.", [{"k": "money", "items": ["QR 1", "QR 1", "QR 1", "10 dh", "10 dh", "10 dh", "10 dh"]}, {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "QR 3 and 40 dh"}]}]],
+    ["Add the dirhams: 300 + 40 = ? dh", {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "? dh"}]}],
+    ["300 + 40 = 340. The coins make 340 dh.", {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "340 dh"}]}],
+    ["Each coin is 10 dh. How many coins make 100 dh? How many make 40 dh?", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "340 dh"}, {"lab": "coins", "parts": [[100, "?"], [100, "?"], [100, "?"], [40, "?", "g"]]}]}]],
+    ["100 dh is 10 coins. 40 dh is 4 coins.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "340 dh"}, {"lab": "coins", "parts": [[100, "10"], [100, "10"], [100, "10"], [40, "4", "g"]]}]}]],
+    ["So add all the coins. Write how many coins Aisha has.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "340 dh"}, {"lab": "coins", "parts": [[100, "10"], [100, "10"], [100, "10"], [40, "4", "g"]], "under": [[0, 3, "? coins"]]}]}]]
+   ]
+  },
+  "fill": ["34"]
  },
  "exit-1": {
   "goal": "We find: the missing number.",
   "steps": [
    "? ÷ 10 = 36. Use the inverse: 36 × 10.",
    "× 10: every digit moves 1 place left.",
-   "Write 0 in the empty ones place: 360.",
+   "Write 0 in the empty ones place.",
    "So 360 ÷ 10 = 36."
   ],
   "why": "Check: 360 ÷ 10 = 36.",
@@ -266,23 +312,24 @@
    "360 ÷ 10 = 36."
   ],
   "answer": "360 ÷ 10 = 36.",
-  "note": "Exit answer key is empty; 360 is worked out (36 × 10)."
+  "note": "Exit answer key is empty; 360 is worked out (36 × 10).",
+  "keep": [[{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 36", 36], ["eq", "36 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "36?"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "36 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "360"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 36", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "360"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "{b:360} ÷ 10 = 36", 36]]}]]
  },
  "youdo-5": {
-  "goal": "We find: the missing numbers.",
+  "goal": "We find: 30 ÷ 10.",
   "steps": [
-   "Use the inverse: × 10.",
-   "52 × 10: digits move 1 place left. 520.",
-   "9 × 10: the 9 moves 1 place left. 90.",
-   "So 520 ÷ 10 = 52 and 90 ÷ 10 = 9."
+   "Write 30 in a place value chart: 3 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 tens become 3 ones.",
+   "So 30 ÷ 10 = 3."
   ],
-  "why": "Check: 520 ÷ 10 = 52 and 90 ÷ 10 = 9.",
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 3 × 10 = 30.",
   "say": [
-   "Use the inverse.",
-   "52 × 10 = 520.",
-   "9 × 10 = 90."
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "30 ÷ 10 = 3."
   ],
-  "answer": "520 and 90."
+  "answer": "30 ÷ 10 = 3."
  },
  "warm-3": {
   "goal": "We find: 1 m = ? cm.",
@@ -358,5 +405,44 @@
    "83 − 47 = 36."
   ],
   "answer": "83 − 47 = 36."
+ },
+ "youdo-8": {
+  "goal": "We decide: is 460 ÷ 10 = 406?",
+  "steps": [
+   "Maryam moved only the 6. The 4 is still in the hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 hundreds become 4 tens. 6 tens become 6 ones.",
+   "So 460 ÷ 10 = 46. No, Maryam is not correct."
+  ],
+  "why": "Every digit moves, not only the 6. Check: 46 × 10 = 460.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Every digit moves.",
+   "460 ÷ 10 = 46."
+  ],
+  "answer": "No. Maryam moved only the tens. 460 ÷ 10 = 46.",
+  "pic": {"fp": "1pky8mw", "make": [["Make 460 with 4 hundred flats and 6 ten rods.", {"k": "gk", "p": [["b10", 4, 6, 0]]}], ["460 ÷ 10: how many tens are in 460? Exchange 1 hundred for 10 tens.", {"k": "gk", "p": [["b10", 3, 16, 0]]}], ["Exchange the other 3 hundreds too. Now count all the tens.", {"k": "gk", "p": [["b10", 0, 46, 0]]}]], "see": [["Look at the chart. Maryam writes 406 under 460.", {"k": "own", "marks": [["ring", 134, 110, 328, 66]]}], ["The 6 moved 1 place right. Look at the 4. Did it move?", {"k": "own", "marks": [["arrow", 312, 92, 392, 136, "o"], ["ring", 150, 46, 74, 124]]}], ["÷ 10: every digit moves 1 place right. The 4 moves from the hundreds to the tens.", {"k": "pv", "cols": "H T O", "rows": ["460", ["÷ 10", "4 "]], "hl": ["T"], "move": [0, 1]}], ["So move the 6 too. Write 460 ÷ 10. Circle Yes or No.", {"k": "pv", "cols": "H T O", "rows": ["460", ["÷ 10", "4?"]], "hl": ["O"]}]]},
+  "fill": [
+   "6"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: 180 ÷ 10.",
+  "steps": [
+   "Write 180 in a place value chart: 1 hundred and 8 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "1 hundred becomes 1 ten. 8 tens become 8 ones.",
+   "So 180 ÷ 10 = 18."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 18 × 10 = 180.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "180 ÷ 10 = 18."
+  ],
+  "answer": "180 ÷ 10 = 18.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "18"]], "hl": ["O", "T"]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "18"]], "ring": [[1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "1?"]], "hl": ["O"]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8}, {"T": 1, "O": 8}], "gone": {"H": 1, "T": 8}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 8}], "rows": ["??"]}]
  }
 }

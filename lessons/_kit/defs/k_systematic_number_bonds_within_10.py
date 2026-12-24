@@ -313,8 +313,8 @@ L["warm4_guides"] = [
        "Frame: “5 is smaller than 8.”", "Build the two cube towers.", "Circling 8. Response: “Which has fewer cubes?”", [{"k": "compare", "a": 8, "b": 5}],
        S(["Build towers of 8 and 5 cubes.", "Stand them side by side."], ["Draw 8 dots and 5 dots in rows.", "Match them. 5 runs out first."], "“5 is smaller than 8.”", [{"k": "compare", "a": 8, "b": 5}])),
     WG("In this box we find the number before 7.", ["Find 7.", "Step back 1 box.", "Write 6."], "Before 7 is 1 less: 6.",
-       "Frame: “Before 7 is 6.”", "Hop a finger back 1 box on a track.", "Writing 8. Response: “Before means 1 step back.”", [{"k": "numbertrack", "from": 4, "to": 9, "hide": [6], "marker": 7}],
-       S(["Build a tower of 7 cubes.", "Take 1 off: 6."], ["Draw the track ___, 7, 8.", "Hop back 1 box from 7: 6."], "“1 less than 7 is 6.”", [{"k": "objects", "kind": "cube", "n": 7}])),
+       "Frame: “Before 7 is 6.”", "Jump a finger back 1 box on a track.", "Writing 8. Response: “Before means 1 step back.”", [{"k": "numbertrack", "from": 4, "to": 9, "hide": [6], "marker": 7}],
+       S(["Build a tower of 7 cubes.", "Take 1 off: 6."], ["Draw the track ___, 7, 8.", "Jump back 1 box from 7: 6."], "“1 less than 7 is 6.”", [{"k": "objects", "kind": "cube", "n": 7}])),
 ]
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------

@@ -97,6 +97,7 @@ async function run(b, base, ap) {
           return { best: !!top && !!top.querySelector('.gbb') && !!c && !!(top.compareDocumentPosition(c) & 4), pt: [...c.querySelectorAll('.tws-pt, .g3t-point')].some(e => e.getBoundingClientRect().height > 0),
             st: [...c.querySelectorAll('.tws-step, .g3stepsec')].some(e => e.getBoundingClientRect().height > 0), w: [...c.querySelectorAll('.tws-wl, .g3t-watch, .g3fix')].length > 0 || !!c.querySelector('.g3no') }; });
         ok(A.best, `${tag}: Best tools at the very top, then Teach it`);
+        ok(await pg.evaluate(() => !document.querySelector('#guide .gbest-top .gbb') || ![...document.querySelectorAll('#guide .g3moretools')].some(e => e.getBoundingClientRect().height > 0)), `${tag}: one Best tools box, no second one`);   // Tim, 22 Dec
         ok(s.teach && !s.oldParts && !s.sw && !s.moreBtn, `${tag}: one Teach it box, always open, no switches (${s.sw})`);
         ok(A.pt && A.st && A.w, `${tag}: Teach it holds Point, Steps and Look for / Watch for`);
         ok(!s.pills, `${tag}: no support pills`);
@@ -205,10 +206,30 @@ async function run(b, base, ap) {
   finally { await ctx.close(); }
 }
 
+// re-audit 23 Dec (S09 A "Show it once per lesson"): the lesson's "For the class" line (LESSON.studentIntro) shows once, on the
+// first slide where it appears (the lesson box on the title slide), not again in This problem on that slide or on the Learn slide
+async function introOnce(b, base) {
+  for (const slug of ['g3-find-the-rule-in-an-input-output-table', 'k-count-in-5s']) {
+    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } }); const pg = await ctx.newPage(); await pg.route(/workers\.dev/, r => r.abort());
+    try {
+      await pg.goto(`${base}/lessons/${slug}/index.html?layout=aplus&bar=simple#slides`); await pg.waitForTimeout(4000);
+      const count = () => pg.evaluate(() => { const si = (window.LESSON.studentIntro || '').trim().slice(0, 40), g = document.querySelector('#guide');
+        return [...g.querySelectorAll('*')].filter(e => e.offsetParent && (e.textContent || '').includes(si) && ![...e.children].some(c => (c.textContent || '').includes(si))).length; });
+      const n = await pg.evaluate(() => window.AwsajPlayer.slides.length), seen = [];
+      for (let i = 0; i < n; i++) { await pg.evaluate(i => window.AwsajPlayer.nav.go(i), i); await pg.waitForTimeout(350); const c = await count(); if (c) seen.push(i + ':' + c); }
+      ok(seen.length === 1 && seen[0] === '0:1', `${slug}: For the class line once per lesson (slide:copies ${seen.join(' ')})`);
+      await pg.evaluate(() => window.AwsajPlayer.nav.go(0)); await pg.waitForTimeout(400);
+      ok(!(await pg.evaluate(() => [...document.querySelectorAll('#guide .gthis')].some(e => e.offsetParent && !(e.textContent || '').replace(/This problem/, '').trim()))), `${slug}: no empty This problem block on the title slide`);
+    } catch (e) { ok(false, `${slug}: intro once crashed ${String(e.message).split('\n')[0]}`); }
+    finally { await ctx.close(); }
+  }
+}
+
 (async () => {
   const S = await serve(), b = await chromium.launch();
   await run(b, S.base, false);
   await run(b, S.base, true);
+  await introOnce(b, S.base);
   await b.close(); S.close();
   console.log(`simplify_guide: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);

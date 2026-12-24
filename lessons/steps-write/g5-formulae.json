@@ -34,8 +34,8 @@
   "steps": [
    "9h means 9 × h. Put in h = 5.",
    "9 × 5 = 45.",
-   "Add 3: 45 + 3 = 48.",
-   "So c = 48."
+   "Add 3. Work out 45 + 3.",
+   "So 45 + 3 = 48. c = 48."
   ],
   "why": "9 × 5 + 3 = 48.",
   "say": [
@@ -43,7 +43,8 @@
    "c = 48."
   ],
   "answer": "9 × 5 = 45. c = 48.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "gk", "p": [["eq", "c = 9 × h + 3", 38], ["eq", "h = 5", 38]]}], {"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "?", "mid": ["45"]}, [{"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "?", "mid": ["45"]}, {"k": "gk", "p": [["eq", "45 + 3 = [?]", 38]]}], [{"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "48", "mid": ["45"]}, {"k": "gk", "p": [["eq", "c = {b:48}", 38]]}]]
  },
  "ido-1": {
   "goal": "We find: l when s = 5. The formula is l = 8s.",
@@ -126,16 +127,17 @@
  "warm-1": {
   "goal": "We find: 6,482 rounded to the nearest 100.",
   "steps": [
-   "6,482 is between 6,400 and 6,500.",
-   "Mark halfway: 6,450.",
-   "6,482 is after halfway.",
-   "6,482 is nearer 6,500 than 6,400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 6,482 rounds to 6,500."
   ],
   "why": "6,482 is after halfway, 6,450, so it is nearer 6,500.",
   "say": [
-   "6,482 is between 6,400 and 6,500.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "6,482 rounds to 6,500."
   ],
   "answer": "6,482 rounds to 6,500."
@@ -144,12 +146,12 @@
   "goal": "We find: 3a + b when a = 10 and b = 4.",
   "steps": [
    "3a means 3 × a.",
-   "Put in the numbers: 3a + b becomes 3 × 10 + 4.",
+   "a is 10 and b is 4. 3a + b becomes 3 × 10 + 4.",
    "× first: 3 × 10 = 30.",
-   "Then 30 + 4 = 34.",
-   "So 3a + b = 34."
+   "Then add 30 and 4.",
+   "So 30 + 4 = 34. 3a + b = 34."
   ],
-  "why": "A number next to a letter means multiply, and × comes before +.",
+  "why": "A number next to a letter means multiply. × comes before +.",
   "say": [
    "3a means 3 × a.",
    "3 × 10 = 30.",
@@ -160,12 +162,11 @@
  "wedo-0": {
   "goal": "We find: P when t = 6 cm.",
   "steps": [
-   "The formula is P = 4t. t is 6.",
-   "4t means 4 × t. It becomes 4 × 6.",
-   "4 × 6 = 24.",
-   "So P = 24 cm."
+   "The formula is P = 4t. 4t means 4 × t.",
+   "t is 6. Write 6 in place of t: 4 × 6.",
+   "So 4 × 6 = 24. P = 24 cm."
   ],
-  "why": "A square has 4 equal sides, so P = 4 × the side length.",
+  "why": "A square has 4 equal sides. P = 4 × the side length.",
   "say": [
    "4t means 4 × t.",
    "4 × 6 = 24.",
@@ -176,10 +177,9 @@
  "youdo-0": {
   "goal": "We find: l when s = 3.",
   "steps": [
-   "The formula is l = 8s. s is 3.",
-   "8s means 8 × s. It becomes 8 × 3.",
-   "8 × 3 = 24.",
-   "So l = 24."
+   "The formula is l = 8s. 8s means 8 × s.",
+   "s is 3. Write 3 in place of s: 8 × 3.",
+   "So 8 × 3 = 24. l = 24."
   ],
   "why": "A number next to a letter means multiply.",
   "say": [
@@ -192,12 +192,11 @@
  "youdo-8": {
   "goal": "We find: w when c = 6.",
   "steps": [
-   "The formula is w = 4c. c is 6.",
-   "4c means 4 × c. It becomes 4 × 6.",
-   "4 × 6 = 24.",
-   "So w = 24."
+   "The formula is w = 4c. 4c means 4 × c.",
+   "c is 6. Write 6 in place of c: 4 × 6.",
+   "So 4 × 6 = 24. w = 24."
   ],
-  "why": "Each car has 4 wheels, so w = 4 × the number of cars.",
+  "why": "Each car has 4 wheels. w = 4 × the number of cars.",
   "say": [
    "4c means 4 × c.",
    "4 × 6 = 24.",
@@ -208,12 +207,11 @@
  "youdo-9": {
   "goal": "We find: P when t = 9 cm.",
   "steps": [
-   "The formula is P = 4t. t is 9.",
-   "4t means 4 × t. It becomes 4 × 9.",
-   "4 × 9 = 36.",
-   "So P = 36 cm."
+   "The formula is P = 4t. 4t means 4 × t.",
+   "t is 9. Write 9 in place of t: 4 × 9.",
+   "So 4 × 9 = 36. P = 36 cm."
   ],
-  "why": "A square has 4 equal sides, so P = 4 × the side length.",
+  "why": "A square has 4 equal sides. P = 4 × the side length.",
   "say": [
    "4t means 4 × t.",
    "4 × 9 = 36.",
@@ -224,10 +222,9 @@
  "youdo-1": {
   "goal": "We find: A when l = 7 cm and w = 3 cm.",
   "steps": [
-   "The formula is A = lw. l is 7 and w is 3.",
-   "lw means l × w. It becomes 7 × 3.",
-   "7 × 3 = 21.",
-   "So A = 21 cm²."
+   "The formula is A = lw. lw means l × w.",
+   "l is 7 and w is 3. Write 7 in place of l and 3 in place of w: 7 × 3.",
+   "So 7 × 3 = 21. A = 21 cm²."
   ],
   "why": "Two letters next to each other mean multiply: area is length × width.",
   "say": [
@@ -236,5 +233,415 @@
    "A = 21 cm²."
   ],
   "answer": "A = 21 cm²."
+ },
+ "warm-2": {
+  "goal": "We find: the other angle on the straight line.",
+  "steps": [
+   "A straight line is 180°.",
+   "The 2 angles fill it: 130° + ? = 180°.",
+   "Take 130 away from 180.",
+   "So 180 − 130 = 50. The other angle is 50°."
+  ],
+  "why": "The 2 parts add up to the whole half turn, 180°.",
+  "say": [
+   "A straight line is 180°.",
+   "Take 130 away from 180."
+  ],
+  "answer": "The other angle is 50°.",
+  "pic": {
+   "fp": "1jj2fal",
+   "see": [
+    ["A straight line makes an angle of 180°. That is a half turn.", {"k": "angle", "parts": [[180, "180°", "y"]], "turn": 180}],
+    ["Split it into 2 angles. One is 130°. The other is not known yet.", {"k": "angle", "parts": [[130, "130°"], [50, "?"]], "turn": 180}],
+    ["So take 130 away from 180. Write how many degrees are left.", [{"k": "angle", "parts": [[130, "130°"], [50, "?"]], "turn": 180}, {"k": "bar", "rows": [{"parts": [[130, "130°", "o"], [50, "?", "g"]], "top": "180°"}]}]]
+   ]
+  },
+  "fill": ["50°", "50°"]
+ },
+ "pre-2": {
+  "goal": "We find: the area of a 6 cm by 4 cm rectangle.",
+  "steps": [
+   "Area of a rectangle = length × width.",
+   "The length is 6 cm. The width is 4 cm.",
+   "So 6 × 4 = 24. The area is 24 cm²."
+  ],
+  "why": "Area counts the 1 cm squares inside: 4 rows of 6.",
+  "say": [
+   "Area is length times width.",
+   "We count in square cm."
+  ],
+  "answer": "The area is 24 cm².",
+  "pic": {
+   "fp": "19eptrh",
+   "see": [
+    ["Draw the rectangle: 6 cm long and 4 cm wide.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["", "", "6 cm", "4 cm"]}]}],
+    ["Fill it with squares of 1 cm. Each row has 6 squares. There are 4 rows.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["", "", "6 cm", "4 cm"], "grid": true}]}],
+    ["So count 4 rows of 6. Write how many square cm there are.", [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["", "", "6 cm", "4 cm"], "grid": true}]}, {"k": "eq", "rows": ["4 × 6 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: which one is a formula?",
+  "steps": [
+   "a) 3a + 1 has no = sign. It is an expression.",
+   "b) y = 2x + 5 has an = sign. It joins y and x.",
+   "c) 4t has no = sign. It is an expression.",
+   "d) 9h + 3 has no = sign. It is an expression.",
+   "So circle b) y = 2x + 5."
+  ],
+  "why": "A formula uses an = sign to tell how 2 amounts go together.",
+  "say": [
+   "A formula has an = sign.",
+   "It joins 2 amounts."
+  ],
+  "answer": "b) y = 2x + 5 is the formula. It has an = sign.",
+  "pic": {
+   "fp": "oa0gn5",
+   "make": [
+    ["Write each choice on a card.", {"k": "cards", "items": ["3a + 1", "y = 2x + 5", "4t", "9h + 3"], "w": 2}],
+    ["Take a balance. A formula puts something on both sides. Build 4t. The other side is empty.", {"k": "bal", "l": ["t", "t", "t", "t"], "r": [], "tilt": "l"}],
+    ["Build y = 2x + 5. Put y on one side. Put x, x and 5 on the other.", {"k": "bal", "l": ["y"], "r": ["x", "x", "5"]}],
+    ["Try 3a + 1 and 9h + 3 on the balance. Does anything go on the other side?", [{"k": "cards", "items": ["3a + 1", "9h + 3"]}, {"k": "bal", "l": [], "r": []}]]
+   ],
+   "see": [
+    ["A formula has an = sign. It tells how 2 amounts go together. Here: days and weeks.", [{"k": "eq", "rows": ["days [=] 7 × weeks"]}, {"k": "bar", "rows": [{"parts": [[7, "days", "n"]]}, {"n": [7, 1, "w", "g"]}]}]],
+    ["Look at a) 3a + 1 and c) 4t. Each one is only one bar.", {"k": "bar", "rows": [{"parts": [[3, "a", "o"], [3, "a", "o"], [3, "a", "o"], [1, "1", "w"]], "lab": "a)"}, {"parts": [[2, "t", "o"], [2, "t", "o"], [2, "t", "o"], [2, "t", "o"]], "lab": "c)"}]}],
+    ["Look at b) y = 2x + 5. The bar y is just as long as x, x and 5.", {"k": "bar", "rows": [{"parts": [[11, "y", "g"]], "lab": "b)"}, {"parts": [[3, "x", "o"], [3, "x", "o"], [5, "5", "w"]]}]}],
+    ["Look at d) 9h + 3. That is 9 parts of h and 3. Is there a second bar?", {"k": "bar", "rows": [{"lab": "d)", "parts": [[2, "h", "o"], [2, "h", "o"], [2, "h", "o"], [2, "h", "o"], [2, "h", "o"], [2, "h", "o"], [2, "h", "o"], [2, "h", "o"], [2, "h", "o"], [3, "3", "w"]]}]}],
+    ["So circle the one that tells how 2 amounts go together.", {"k": "cards", "items": ["a) 3a + 1", "b) y = 2x + 5", "c) 4t", "d) 9h + 3"], "w": 2}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is s = 8l right for spiders?",
+  "steps": [
+   "1 spider has 8 legs: s = 1 and l = 8.",
+   "Test s = 8l: 8 × 8 = 64. That is 64 spiders, not 1.",
+   "Legs are 8 times the spiders. Saad mixed up the letters.",
+   "So circle False. The formula is l = 8s."
+  ],
+  "why": "There are more legs than spiders. The legs are 8 times the spiders.",
+  "say": [
+   "Test with 1 spider.",
+   "Legs are 8 times spiders."
+  ],
+  "answer": "False. 1 spider has 8 legs. The formula is l = 8s.",
+  "pic": {
+   "fp": "1w3bpk4",
+   "make": [
+    ["Make 1 spider. Put 1 counter for each leg. Count the legs.", {"k": "grp", "n": 1, "each": 8, "names": "1 spider"}],
+    ["Make 2 spiders, then 3. Every new spider brings 8 more legs.", {"k": "grp", "n": 3, "each": 8, "names": "1 spider"}],
+    ["Count the legs in 8s: 8, 16, 24. Are there more spiders or more legs?", {"k": "grp", "n": 3, "each": 8, "names": ["8", "16", "24"]}]
+   ],
+   "see": [
+    ["Make a table. 1 spider has 8 legs, 2 spiders have 16, 3 spiders have 24.", {"k": "tab", "head": ["spiders (s)", "legs (l)"], "rows": [["1", "8"], ["2", "16"], ["3", "24"]]}],
+    ["Draw 1 spider and its legs. The legs bar is 8 times as long.", {"k": "bar", "rows": [{"parts": [[1, "s", "o"]], "lab": "spiders"}, {"lab": "legs", "n": [8, 1, "s", "g"]}]}],
+    ["Now draw Saad's s = 8l. It says s is 8 parts of l. Which bar is longer now?", {"k": "bar", "rows": [{"lab": "spiders", "n": [8, 1, "l", "o"]}, {"parts": [[1, "l", "g"]], "lab": "legs"}]}],
+    ["Put l = 8 into Saad's formula: s = 8 × 8 = 64. That is 64 spiders for 8 legs.", {"k": "tab", "head": ["", "legs (l)", "spiders (s)"], "rows": [["true", "8", "1"], ["Saad", "8", "64"]], "first": true}],
+    ["So circle True or False. Then write the legs with s: how many s?", [{"k": "cards", "items": ["True", "False"]}, {"k": "eq", "rows": ["l = ? s"]}]]
+   ]
+  },
+  "fill": ["8"]
+ },
+ "wedo-3": {
+  "goal": "We find: a formula for the cost, c.",
+  "steps": [
+   "QR 2 for each day: 2 × d. We write 2d.",
+   "QR 5 one time: add 5.",
+   "Test 1 day: 2 × 1 + 5 = 7.",
+   "So the formula is c = 2d + 5."
+  ],
+  "why": "The 2 comes for every day. The 5 comes only one time.",
+  "say": [
+   "2 for each day is 2d.",
+   "Add 5 one time."
+  ],
+  "answer": "c = 2d + 5.",
+  "pic": {
+   "fp": "uc45zv",
+   "make": [
+    ["Pay for the card one time. Put down a QR 5 note.", {"k": "money", "items": ["QR 5"]}],
+    ["Pay for 1 day. Put QR 2 next to it.", {"k": "money", "items": ["QR 5", "QR 1", "QR 1"]}],
+    ["Pay for 2 days, then 3 days. Which money stays the same? Which money grows?", [{"k": "money", "items": ["QR 5"]}, {"k": "grp", "n": 3, "each": 0, "as": "txt", "t": "QR 2", "names": ["day 1", "day 2", "day 3"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 5 and QR 2 for each day.", {"k": "story", "nums": ["QR 5", "QR 2 for each day"], "q": "What is the formula for the cost?"}],
+    ["Draw 1 day. The card is 5. The day is 2.", {"k": "bar", "rows": [{"parts": [[5, "5", "g"], [2, "2", "o"], [4, "", "w", "d"]], "lab": "1 day"}]}],
+    ["Draw 2 days and 3 days. The 5 comes one time. A 2 comes for each day.", {"k": "bar", "rows": [{"parts": [[5, "5", "g"], [2, "2", "o"], [4, "", "w", "d"]], "lab": "1 day"}, {"parts": [[5, "5", "g"], [2, "2", "o"], [2, "2", "o"], [2, "", "w", "d"]], "lab": "2 days"}, {"parts": [[5, "5", "g"], [2, "2", "o"], [2, "2", "o"], [2, "2", "o"]], "lab": "3 days"}]}],
+    ["Look at the table. What do we always do to d to get the cost?", {"k": "tab", "head": ["days (d)", "for the days", "card", "cost (c)"], "rows": [["1", "2 × 1", "+ 5", "7"], ["2", "2 × 2", "+ 5", "9"], ["3", "2 × 3", "+ 5", "11"]]}],
+    ["So write the same steps for any number of days, d.", {"k": "eq", "rows": ["c = ?"]}]
+   ]
+  },
+  "fill": ["2d+5"]
+ },
+ "youdo-12": {
+  "goal": "We find: a formula for c, then find c when v = 8.",
+  "steps": [
+   "QR 3 for each visit: 3 × v. We write 3v.",
+   "QR 10 one time: add 10.",
+   "Put in v = 8: 3 × 8 = 24. Then add 10.",
+   "So c = 3v + 10. When v = 8, c = 24 + 10 = 34. It costs QR 34."
+  ],
+  "why": "The 3 comes for every visit. The 10 comes only one time.",
+  "say": [
+   "3 for each visit is 3v.",
+   "Add 10 one time.",
+   "Then put 8 in for v."
+  ],
+  "answer": "c = 3v + 10. When v = 8, c = QR 34.",
+  "pic": {
+   "fp": "1cdaqpz",
+   "make": [
+    ["Pay to join one time. Put down a QR 10 note.", {"k": "money", "items": ["QR 10"]}],
+    ["Pay for 1 visit. Put QR 3 next to it.", {"k": "money", "items": ["QR 10", "QR 1", "QR 1", "QR 1"]}],
+    ["Pay for 2 visits, then 3. Which money stays the same? Which money grows?", [{"k": "money", "items": ["QR 10"]}, {"k": "grp", "n": 3, "each": 0, "as": "txt", "t": "QR 3", "names": ["visit 1", "visit 2", "visit 3"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 10, QR 3 for each visit and v = 8.", {"k": "story", "nums": ["QR 10", "QR 3 for each visit", "v = 8"], "q": "What is the formula? What is c when v = 8?"}],
+    ["Draw 1, 2 and 3 visits. The 10 comes one time. A 3 comes for each visit.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"]], "lab": "1 visit"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"]], "lab": "2 visits"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "lab": "3 visits"}]}],
+    ["Look at the table. What do we always do to v to get the cost?", {"k": "tab", "head": ["visits (v)", "for the visits", "join", "cost (c)"], "rows": [["1", "3 × 1", "+ 10", "13"], ["2", "3 × 2", "+ 10", "16"], ["3", "3 × 3", "+ 10", "19"]]}],
+    ["Now v = 8. Draw 10 one time and 8 parts of 3.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]}],
+    ["So write the formula with v. Then find c for 8 visits.", [{"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]}, {"k": "eq", "rows": ["c = ?", "v = 8:  c = ?"], "size": 32}]]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"]], "lab": "1 visit"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"]], "lab": "2 visits"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "lab": "3 visits"}]},
+    {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]},
+    {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "3 × 8 = 24"]]}]},
+    [{"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = 34", "under": [[0, 0, "join"], [1, 8, "3 × 8 = 24"]]}]}, {"k": "gk", "p": [["eq", "c = {b:3v + 10}", 32], ["eq", "v = 8:  c = {b:34}", 32]]}]
+   ]
+  }
+ },
+ "youdo-10": {
+  "goal": "We find: a formula for the wheels, w.",
+  "steps": [
+   "Each bicycle has 2 wheels.",
+   "Wheels = 2 × bicycles.",
+   "Test 1 bicycle: 2 × 1 = 2 wheels. That is right.",
+   "So use the letters: w = 2 × b. We write w = 2b."
+  ],
+  "why": "There are 2 wheels for every bicycle. Multiply by 2.",
+  "say": [
+   "2 wheels for each bicycle.",
+   "Wheels are 2 times bicycles."
+  ],
+  "answer": "w = 2b.",
+  "pic": {
+   "fp": "7rmvhb",
+   "make": [
+    ["Make 1 bicycle. Put 2 counters, one for each of the wheels.", {"k": "grp", "n": 1, "each": 2, "names": "1 bicycle"}],
+    ["Make 2 more. Each bicycle gets 2 counters.", {"k": "grp", "n": 3, "each": 2, "names": "1 bicycle"}],
+    ["Count on under each bicycle: 2, 4, 6. What do you do each time?", {"k": "grp", "n": 3, "each": 2, "names": ["2", "4", "6"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 1 bicycle and 2 wheels.", {"k": "story", "nums": ["1 bicycle", "2 wheels"], "q": "What is the formula for the wheels?"}],
+    ["Draw 1 bicycle: 2 wheels. Draw 2, then 3. Each one brings 2 more.", {"k": "bar", "rows": [{"lab": "1 bicycle", "n": [1, 2, "2", "o"]}, {"lab": "2 bicycles", "n": [2, 2, "2", "o"]}, {"lab": "3 bicycles", "n": [3, 2, "2", "o"]}]}],
+    ["Make a table. The wheels are always the same number of times the bicycles.", {"k": "tab", "head": ["bicycles (b)", "wheels (w)"], "rows": [["1", "2 × 1 = 2"], ["2", "2 × 2 = 4"], ["3", "2 × 3 = 6"]]}],
+    ["So write the same step for any number of bicycles, b.", {"k": "eq", "rows": ["w = ?"]}]
+   ]
+  },
+  "fill": ["2b"]
+ },
+ "youdo-3": {
+  "goal": "We find: a formula for the legs, l.",
+  "steps": [
+   "Each ant has 6 legs.",
+   "Legs = 6 × ants.",
+   "Test 1 ant: 6 × 1 = 6 legs. That is right.",
+   "So use the letters: l = 6 × a. We write l = 6a."
+  ],
+  "why": "There are 6 legs for every ant. Multiply by 6.",
+  "say": [
+   "6 legs for each ant.",
+   "Legs are 6 times ants."
+  ],
+  "answer": "l = 6a.",
+  "pic": {
+   "fp": "zr45jz",
+   "make": [
+    ["Make 1 ant. Put 6 counters, one for each of the legs.", {"k": "grp", "n": 1, "each": 6, "names": "1 ant"}],
+    ["Make 2 more. Each ant gets 6 counters.", {"k": "grp", "n": 3, "each": 6, "names": "1 ant"}],
+    ["Count on under each ant: 6, 12, 18. What do you do each time?", {"k": "grp", "n": 3, "each": 6, "names": ["6", "12", "18"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 1 ant and 6 legs.", {"k": "story", "nums": ["1 ant", "6 legs"], "q": "What is the formula for the legs?"}],
+    ["Draw 1 ant: 6 legs. Draw 2, then 3. Each one brings 6 more.", {"k": "bar", "rows": [{"lab": "1 ant", "n": [1, 6, "6", "o"]}, {"lab": "2 ants", "n": [2, 6, "6", "o"]}, {"lab": "3 ants", "n": [3, 6, "6", "o"]}]}],
+    ["Make a table. The legs are always the same number of times the ants.", {"k": "tab", "head": ["ants (a)", "legs (l)"], "rows": [["1", "6 × 1 = 6"], ["2", "6 × 2 = 12"], ["3", "6 × 3 = 18"]]}],
+    ["So write the same step for any number of ants, a.", {"k": "eq", "rows": ["l = ?"]}]
+   ]
+  },
+  "fill": ["6a"]
+ },
+ "youdo-6": {
+  "goal": "We decide: is c = 16 right when h = 4?",
+  "steps": [
+   "9h means 9 × h, not 9 + h.",
+   "Put in h = 4: 9 × 4 = 36.",
+   "Then add 3. Majid did 9 + 4 + 3.",
+   "So circle False. c = 36 + 3 = 39, not 16."
+  ],
+  "why": "A number next to a letter means multiply.",
+  "say": [
+   "9h means 9 times h.",
+   "Then add 3."
+  ],
+  "answer": "False. 9 × 4 = 36, then add 3: c = 39.",
+  "pic": {
+   "fp": "ql5ogb",
+   "make": [
+    ["Majid did 9 + 4 + 3. Put 9 counters, 4 counters and 3 counters. Count them.", {"k": "grp", "n": 3, "each": [9, 4, 3], "names": ["9", "4", "3"]}],
+    ["Now make 9h with h = 4. Make 4 groups of 9 counters.", {"k": "grp", "n": 4, "each": 9, "names": "9"}],
+    ["Put 3 more counters at the side, one time. Is this the same as Majid's 16?", {"k": "grp", "n": 5, "each": [9, 9, 9, 9, 3], "names": ["9", "9", "9", "9", "3"]}]
+   ],
+   "see": [
+    ["Draw what Majid did: 9, then 4, then 3. Majid added them.", {"k": "bar", "rows": [{"parts": [[39, "", "w", "d"]], "lab": "9h + 3"}, {"parts": [[9, "9", "o"], [4, "4", "g"], [3, "3", "w"]], "lab": "Majid"}]}],
+    ["9h means 9 × h. With h = 4 that is 4 parts of 9.", {"k": "bar", "rows": [{"lab": "9h", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [3, "", "w", "d"]]}, {"parts": [[9, "9", "o"], [4, "4", "g"], [3, "3", "w"]], "lab": "Majid"}]}],
+    ["Now add 3 one time. Compare the 2 bars. Are they the same length?", {"k": "bar", "rows": [{"lab": "9h + 3", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [3, "3", "w"]]}, {"parts": [[9, "9", "o"], [4, "4", "g"], [3, "3", "w"]], "lab": "Majid"}]}],
+    ["So circle True or False. Then add the top bar to find c.", {"k": "bar", "rows": [{"lab": "9h + 3", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [3, "3", "w"]], "top": "c = ?"}, {"parts": [[9, "9", "o"], [4, "4", "g"], [3, "3", "w"]], "lab": "Majid"}]}]
+   ]
+  },
+  "fill": ["39"]
+ },
+ "youdo-7": {
+  "goal": "We decide: which formulae are right for a square with side t?",
+  "steps": [
+   "P = 4t: 4 equal sides, t + t + t + t = 4t. Yes.",
+   "A = t × t: area is side × side. Yes.",
+   "P = t + 4: only 1 side and 4 more. No.",
+   "A = 4t: that is the distance around, not the area. No.",
+   "So circle P = 4t and A = t × t."
+  ],
+  "why": "P goes around the 4 sides. A fills the inside with rows of squares.",
+  "say": [
+   "P is 4 sides: 4t.",
+   "A is side times side."
+  ],
+  "answer": "P = 4t and A = t × t are right.",
+  "pic": {
+   "fp": "1sg1fan",
+   "make": [
+    ["Make a square with 4 sticks of 3 cm. Here t = 3.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3 cm", "3 cm", "3 cm", "3 cm"]}]}],
+    ["Walk your finger around it: 3 + 3 + 3 + 3. That is P.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3 cm", "3 cm", "3 cm", "3 cm"], "trace": [0, 1, 2, 3], "in": "P"}]}],
+    ["Fill it with 1 cm squares. Count them. That is A.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3 cm", "3 cm", "3 cm", "3 cm"], "grid": true}]}],
+    ["Put 3 in for t on each card. Does the card give your P or your A?", {"k": "cards", "items": ["P = 4t", "A = t × t", "P = t + 4", "A = 4t"], "w": 2}]
+   ],
+   "see": [
+    ["Draw a square. Every side is t. P is all the way around. A is the space inside.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["t", "t", "t", "t"], "right": [0, 1, 2, 3], "in": "A"}]}],
+    ["P: put the 4 sides in one line. Compare them with t + 4.", {"k": "bar", "rows": [{"parts": [[5, "t", "o"], [5, "t", "o"], [5, "t", "o"], [5, "t", "o"]], "lab": "P"}, {"parts": [[5, "t", "o"], [4, "4", "w"]], "lab": "t + 4"}]}],
+    ["A: try t = 5. Fill the square with small squares. There are 5 rows of 5.", {"k": "arr", "r": 5, "c": 5, "as": "sq", "side": "5", "top": "5"}],
+    ["Test each card with t = 5. Around is 20 and inside is 25.", {"k": "tab", "head": ["Card", "with t = 5", "square"], "rows": [["P = 4t", "4 × 5 = 20", "P is 20"], ["A = t × t", "5 × 5 = 25", "A is 25"], ["P = t + 4", "5 + 4 = 9", "P is 20"], ["A = 4t", "4 × 5 = 20", "A is 25"]], "first": true}],
+    ["So circle every card that gives the same number as the square.", {"k": "cards", "items": ["P = 4t", "A = t × t", "P = t + 4", "A = 4t"], "w": 2}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the rule from squares to circles.",
+  "steps": [
+   "1 square has 2 circles.",
+   "2 squares have 4 circles.",
+   "3 squares have 6 circles.",
+   "So the circles are 2 times the squares. The rule is × 2."
+  ],
+  "why": "A rule must work for every row. + 1 works only for the first row.",
+  "say": [
+   "Each square has 2 circles.",
+   "Multiply the squares by 2.",
+   "The rule is times 2."
+  ],
+  "answer": "The rule is × 2.",
+  "pic": {
+   "fp": "5y5205",
+   "see": [
+    ["Look at the first row. 1 square has 2 circles.", [{"k": "own", "marks": [["ring", 6, 72, 323, 56]], "h": 200}, {"k": "grp", "n": 1, "each": 2, "as": "dot", "names": "square"}]],
+    ["Look at the next rows. Every square brings 2 more circles.", [{"k": "own", "marks": [["ring", 6, 136, 323, 56], ["ring", 6, 200, 323, 56]], "h": 200}, {"k": "grp", "n": 3, "each": 2, "as": "dot", "names": "square"}]],
+    ["Go across from squares to circles. What do we multiply by each time?", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["1 × ? = 2", "2 × ? = 4", "3 × ? = 6"]}]],
+    ["So write one rule that works for all 3 rows.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["squares × ? = circles"]}]]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "ido-0": {
+  "goal": "We find: a formula for c.",
+  "steps": [
+   "Each square has 2 circles.",
+   "3 squares: 3 × 2 = 6.",
+   "The circles are always 2 times the squares.",
+   "2 times s is written 2s.",
+   "So the formula is c = 2s."
+  ],
+  "why": "A formula is a rule written with letters. It works for any number of squares.",
+  "say": [
+   "Circles are 2 times squares.",
+   "2 times s is 2s.",
+   "c equals 2s."
+  ],
+  "answer": "c = 2s.",
+  "pic": {
+   "fp": "89fbsl",
+   "make": [
+    ["Take 1 paper square. Put 2 counters on it.", {"k": "grp", "n": 1, "each": 2, "as": "dot", "names": "square"}],
+    ["Take 3 squares. Put 2 counters on each square. How many counters?", {"k": "grp", "n": 3, "each": 2, "as": "dot", "names": "square"}],
+    ["3 groups of 2 make 6 counters.", [{"k": "grp", "n": 3, "each": 2, "as": "dot", "names": "square"}, {"k": "eq", "rows": ["3 × 2 = 6"]}]],
+    ["We can take any number of squares. We call it s. Every square still has 2 counters.", [{"k": "cards", "items": [["s", "squares"]]}, {"k": "grp", "n": 3, "each": 2, "as": "dot", "names": "square"}]]
+   ],
+   "see": [
+    ["Look at the table. s is the number of squares. c is the number of circles.", {"k": "own", "marks": [["ring", 4, 4, 260, 64]]}],
+    ["Look at the row s = 3. 3 squares with 2 circles each. What do we multiply 3 by?", [{"k": "own", "marks": [["ring", 6, 200, 256, 56]], "h": 200}, {"k": "eq", "rows": ["3 × ? = 6"]}]],
+    ["3 × 2 = 6. Each square has 2 circles.", [{"k": "own", "marks": [["ring", 6, 200, 256, 56]], "h": 200}, {"k": "grp", "n": 3, "each": 2, "as": "dot", "names": "square"}]],
+    ["Check the other rows. Does it work for 1 and for 2?", [{"k": "own", "marks": [["ring", 6, 72, 256, 56], ["ring", 6, 136, 256, 56]], "h": 200}, {"k": "eq", "rows": ["1 × 2 = 2", "2 × 2 = 4"]}]],
+    ["So write the same thing with the letter s in place of the number.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["c = ?"]}]]
+   ]
+  },
+  "fill": ["2s"]
+ },
+ "youdo-2": {
+  "goal": "We find: c for each s in the table.",
+  "steps": [
+   "c = 2s means c is 2 times s.",
+   "2 × 4 = 8.",
+   "2 × 10 = 20.",
+   "So 2 × 25 = 50. The table is 8, 20 and 50."
+  ],
+  "why": "The letter s holds a place for a number. Put the number in and multiply by 2.",
+  "say": [
+   "2s means 2 times s.",
+   "2 times 10 is 20.",
+   "2 times 25 is 50."
+  ],
+  "answer": "c is 8, 20 and 50.",
+  "pic": {
+   "fp": "1rl3t5o",
+   "make": [
+    ["c = 2s means: 2 circles for each square. Take 4 squares. Put 2 counters on each.", {"k": "grp", "n": 4, "each": 2, "as": "dot", "names": "square"}],
+    ["Count the counters in twos. How many counters for 4 squares?", {"k": "grp", "n": 4, "each": 2, "as": "dot", "names": "square"}],
+    ["4 squares have 8 counters.", [{"k": "grp", "n": 4, "each": 2, "as": "dot", "names": "square"}, {"k": "eq", "rows": ["2 × 4 = 8"]}]],
+    ["Now take 10 squares. Put 2 counters on each. How many counters?", {"k": "grp", "n": 10, "each": 2, "as": "dot", "names": "square"}]
+   ],
+   "see": [
+    ["Look at the table. We know s. We need c. The formula is c = 2s.", {"k": "own", "marks": [["ring", 4, 4, 260, 64]]}],
+    ["Row 1: s is 4. Put 4 in place of s. 2 × 4 = ?", [{"k": "own", "marks": [["ring", 6, 72, 256, 56], ["t", 199, 100, "?", "r", 32]], "h": 220}, {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"]], "top": "?"}]}]],
+    ["2 × 4 = 8. Write 8 in the first box.", [{"k": "own", "marks": [["ring", 6, 72, 256, 56], ["t", 199, 100, "8", "r", 32]], "h": 220}, {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"]], "top": "8"}]}]],
+    ["Row 2: s is 10. Make 2 groups of 10. 2 × 10 = ?", [{"k": "own", "marks": [["ring", 6, 136, 256, 56], ["t", 199, 100, "8", "r", 32], ["t", 199, 164, "?", "r", 32]], "h": 220}, {"k": "bar", "rows": [{"parts": [[10, "10"], [10, "10"]], "top": "?"}]}]],
+    ["Row 3: s is 25. Make 2 groups of 25. 2 × 25 = ?", [{"k": "own", "marks": [["ring", 6, 200, 256, 56], ["t", 199, 100, "8", "r", 32], ["t", 199, 164, "?", "r", 32], ["t", 199, 228, "?", "r", 32]], "h": 220}, {"k": "bar", "rows": [{"parts": [[25, "25"], [25, "25"]], "top": "?"}]}]],
+    ["So multiply 10 and 25 by 2. Write c in the 2 empty boxes.", {"k": "own", "marks": [["t", 199, 100, "8", "r", 32], ["t", 199, 164, "?", "r", 32], ["t", 199, 228, "?", "r", 32]]}]
+   ]
+  },
+  "fill": ["20", "50"]
+ },
+ "exit-0": {
+  "goal": "We find: a formula for the cost, c.",
+  "steps": [
+   "Circle QR 3 to start and QR 2 for each km.",
+   "k km cost 2 × k. Multiply k by 2.",
+   "2 × k is 2k. Then add the QR 3 to start.",
+   "So the formula is c = 2k + 3."
+  ],
+  "why": "Each km is QR 2, and the QR 3 is paid one time.",
+  "say": [
+   "QR 2 for each km: 2k.",
+   "Add QR 3.",
+   "c = 2k + 3."
+  ],
+  "answer": "c = 2k + 3",
+  "keep": [{"k": "story", "nums": ["QR 3 to start", "QR 2 for each km"], "q": "Write a formula for the cost (c)."}, {"k": "mach", "in": "k", "ops": ["× 2", "+ 3"], "out": "c", "mid": ["?"]}, [{"k": "mach", "in": "k", "ops": ["× 2", "+ 3"], "out": "c", "mid": ["2k"]}, {"k": "gk", "p": [["eq", "c = [?]", 38]]}], [{"k": "mach", "in": "k", "ops": ["× 2", "+ 3"], "out": "c", "mid": ["2k"]}, {"k": "gk", "p": [["eq", "c = {b:2k + 3}", 38]]}]]
  }
 }

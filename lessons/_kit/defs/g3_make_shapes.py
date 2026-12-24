@@ -84,7 +84,7 @@ L = dict(
         dict(stars=1, prompt="Find the area of the shape.", svg=gmap(S_Y3, cell=46),
              work=fr("The area is {B} square units."), a="8 square units"),
         dict(stars=2, wide=True, prompt="Draw 2 different rectangles. Each has an area of 12 square units.", svg=blank(16, 4, 30), work="",
-             a="Two of: 2 rows of 6, 3 rows of 4, 4 rows of 3, 1 row of 12."),
+             a="Two of: 2 rows of 6, 3 rows of 4, 1 row of 12."),
         dict(stars=2, prompt="Shade more squares to make a square. Then find its area.", svg=W(gmap(S_Y5, cell=44)),
              work=frs("Shade {B} more squares.", "The area is {B} square units."), a="4 more squares. The 3 by 3 square has an area of 9 square units."),
         dict(stars=2, wide=True, prompt="Which shape does NOT have an area of 8 square units? Circle.",
@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Build it with real square tiles first, then copy it onto the grid.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Square tiles and squared paper on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw and finish shapes with a given area. Leave Tamim and Wafa (★★★) until making shapes is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 shaded, shade 5 more to make 8: counts on from what is there.</li><li>Draw an area of 5: makes a shape of whole squares.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 shaded, shade 5 more to make 8: counts on from what is there.</li></ul>
 <h4>Show call</h4><p>Show Rashid's corner squares. “Is this 1 shape? How do you know?” (No: they must share a side.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ squares inside the shape. The area of the shape is ___ square units.” “The shapes are different, but the area is the same.”</p><h4>Support</h4><p>Square tiles, squared paper, colored pencils.</p>""",

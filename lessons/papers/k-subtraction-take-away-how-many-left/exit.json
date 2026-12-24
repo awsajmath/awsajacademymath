@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Subtraction - take away (How many left )",
+  "subtitle": "Subtraction - take away (How many left)",
   "grade": "K",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"8 counters. Cross out 2. Write the subtraction.\" Point to the picture.",
    "ccss": "K.OA.A.2",
    "source_lesson": {
-    "title": "Subtraction - take away (How many left )",
+    "title": "Subtraction - take away (How many left)",
     "url": "lessons/k-subtraction-take-away-how-many-left/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"Ron has 7 candies. Ron eats 3. Ron has 4 left. Ron writes 3 − 7 = 4. Circle True or False.\" Point to the picture.",
    "ccss": "K.OA.A.2",
    "source_lesson": {
-    "title": "Subtraction - take away (How many left )",
+    "title": "Subtraction - take away (How many left)",
     "url": "lessons/k-subtraction-take-away-how-many-left/",
     "problem": "Exit 2"
    },

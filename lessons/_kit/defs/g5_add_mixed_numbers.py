@@ -3,12 +3,33 @@ Sources: the step's Guide D teaching guide, teaching slides (add the wholes, the
 19/15 = 1 4/15 carried as a whole; Amir partitions and Wafa changes to improper fractions for 1 3/4 + 3 2/5) and
 worksheet. Denominators can be unrelated now (lowest common multiple). Pictures are our own: both mixed numbers as
 bars cut into the common denominator; the working is wholes, parts, total. Year build yb33."""
+from defs._yb33 import calc as _calc0, parts, W as WR
 from defs._yb33 import (M, padd, n_add, n_gen, two_bars, work_add, xeq, col, tools_mx, tools_fb, tools_fl, gurl, WORK, mults)
 from defs._cc_b5 import guide, learn_guide, calc
 from defs._cc_b2 import finish, warm_guide
 from defs._yb17 import markall, choices
 
 E = lambda *it, fs=40: xeq(list(it), fs=fs)
+
+import re as _re
+_padd0 = padd
+
+
+def padd(a, b, bars_=False, **kw):
+    """the last line of the working says "Total:", so it does not run on from the fraction line (5/6 = 3 5/6 is false)."""
+    d = _padd0(a, b, bars_=bars_, **kw)
+    r = _calc0(a, b, "+")
+    s = xeq([("m", None, None, r["D"])] + (["=", ("m", None, None, r["D"])] if r["cross"] else []), fs=38)
+    w, h = map(int, _re.search(r'viewBox="0 0 (\d+) (\d+)"', s).groups()); body = _re.sub(r'^<svg[^>]*>|</svg>$', '', s)
+    s = (f'<svg data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w + 92} {h}" width="{w + 92}" height="{h}">'
+         '<text x="6" y="66.7" font-family="Andika, sans-serif" font-size="28" font-weight="700">Total:</text>'
+         f'<g transform="translate(92,0)">{body}</g></svg>')
+    A, B, D = parts(a), parts(b), r["D"]
+    f = lambda p: (p[1], D) if p[2] == D else (None, D)
+    work = WR(col(E(str(A[0]), "+", str(B[0]), "=", "box", fs=38), E(f(A), "+", f(B), "=", (None, D), fs=38), s, gap=4))
+    d["svg"] = col(two_bars(a, b), work, gap=22) if bars_ else work
+    return d
+
 
 L = dict(
     id="G5_Add_mixed_numbers", warm_h=30, check_h=48,
@@ -215,7 +236,7 @@ _add_support(L, {
         _ms(M(2, 3, 4), M(1, 2, 3)), _ms(M(5, 4, 5), M(2, 1, 3)), _ms(M(1, 3, 4), M(2, 1, 3)),
         _sup(["Cut 3 paper strips 2 1/2, 1 2/3 and 3 1/4 units long (1 unit = 12 squares).", "Lay them end to end: 6 wholes.", "Count the twelfths: 6 + 8 + 3 = 17 = 1 5/12."],
              ["Draw the triangle and label each side.", "Line 1: wholes 6. Line 2: parts 17/12 = 1 5/12. Line 3: 7 5/12 cm."],
-             "“Perimeter is all the way round: add the 3 sides.”", [tools_fl([2, 3, 4, 12], to=2), tools_fb(12, 17, 2)]),
+             "“Perimeter is all the way around: add the 3 sides.”", [tools_fl([2, 3, 4, 12], to=2), tools_fb(12, 17, 2)]),
         _sup(["Build 1 2/5 with strips. Count on to 4 1/2.", "Wholes: 1 to 4 is 3.", "Parts in tenths: 4/10 to 5/10 is 1/10."],
              ["Number line 1 to 5 in tenths. Mark 1 4/10 and 4 5/10.", "Jump 3 wholes, then 1 tenth."],
              "“Work back: what do we add to 1 2/5 to make 4 1/2?”", [{"k": "numberline", "from": 1, "to": 5, "den": 10, "marks": ["1 4/10", "4 5/10"], "jumps": [["1 4/10", "4 4/10", "+3"], ["4 4/10", "4 5/10", "+1/10"]]}, tools_mx(4, 5, 10)]),

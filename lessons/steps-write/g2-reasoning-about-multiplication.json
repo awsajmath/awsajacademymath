@@ -44,7 +44,8 @@
    "4 × 5 = 5 × 4."
   ],
   "answer": "4 × 5 = 5 × 4. I know because both are 20.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", -2, 30, 168, 140], ["t", 82, 230, "20", "r", 43]], "crop": [-4, -6, 374, 250]}, {"k": "own", "marks": [["ring", 232, -3, 136, 170], ["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "eq", "rows": ["20 = 20"]}], [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "gk", "p": [["eq", "4 × 5 {b:=} 5 × 4", 38]]}]]
  },
  "exit-1": {
   "goal": "We decide: <, > or = for 20 ÷ 4 and 20 ÷ 5.",
@@ -143,7 +144,7 @@
   "goal": "We decide: <, > or = for 3 × 5 and 5 × 3.",
   "steps": [
    "3 × 5 = 15. 5 × 3 = 15.",
-   "The array is turned round. The total stays the same.",
+   "The array is turned around. The total stays the same.",
    "So 3 × 5 = 5 × 3. Write =."
   ],
   "why": "15 = 15.",
@@ -211,7 +212,7 @@
   ],
   "why": "3 × 6 = 18 and 6 × 3 = 18.",
   "say": [
-   "Same factors, other way round.",
+   "Same factors, other way around.",
    "3 × 6 = 6 × 3."
   ],
   "answer": "3 × 6 = 6 × 3."
@@ -342,5 +343,63 @@
    "73 − 28 = 45."
   ],
   "answer": "73 − 28 = 45."
+ },
+ "warm-2": {
+  "goal": "We find: 70 + ? = 100",
+  "steps": [
+   "70 is 7 tens. 100 is 10 tens.",
+   "7 + 3 = 10. We need 3 tens.",
+   "So 70 + 30 = 100."
+  ],
+  "why": "70 and 30 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 30.",
+   "70 + 30 = 100."
+  ],
+  "answer": "70 + 30 = 100."
+ },
+ "warm-1": {
+  "goal": "We find: how many dirhams altogether.",
+  "steps": [
+   "Start with the coin worth the most: 50.",
+   "50 + 10 = 60.",
+   "Now count on 5.",
+   "So 60 + 5 = 65. There are 65 dirhams."
+  ],
+  "why": "Start with the coin worth the most. Then we count on less.",
+  "say": [
+   "Start with the biggest value.",
+   "50, 60, 65.",
+   "65 dirhams."
+  ],
+  "answer": "There are 65 dirhams.",
+  "pic": {
+   "fp": "f4l5fr",
+   "see": [
+    ["Read the value of each coin. The 50 dh coin is worth the most.", {"k": "own", "crop": [0, 0, 214, 104]}],
+    ["Start at 50. Count on 10 for the next coin. 50 + 10 = ?", {"k": "own", "marks": [["t", 38, 86, "50", "b", 24], ["t", 112, 86, "?", "r", 24]], "crop": [0, 0, 214, 104]}],
+    ["50 + 10 = 60. Write 60 under the coin.", {"k": "own", "marks": [["t", 38, 86, "50", "b", 24], ["t", 112, 86, "60", "b", 24]], "crop": [0, 0, 214, 104]}],
+    ["So count on 5 more. Write how many dirhams there are.", {"k": "own", "marks": [["t", 38, 86, "50", "b", 24], ["t", 112, 86, "60", "b", 24], ["t", 181, 86, "?", "r", 24]], "crop": [0, 0, 214, 104]}]
+   ]
+  },
+  "fill": ["65"]
+ },
+ "youdo-8": {
+  "goal": "We find: a number to make 4 × 6 > 6 × ? true.",
+  "steps": [
+   "Same factor: 6.",
+   "4 × 6 is 4 groups of 6. We need fewer than 4 groups.",
+   "Try 3: 6 × 3 = 18. 24 is more than 18.",
+   "So 4 × 6 > 6 × 3. 0, 1, 2 or 3 makes it true."
+  ],
+  "why": "Any number less than 4 gives fewer than 4 sixes.",
+  "say": [
+   "Same factor: 6.",
+   "Fewer than 4 groups.",
+   "0, 1, 2 or 3."
+  ],
+  "answer": "0, 1, 2 or 3 (any number less than 4).",
+  "ask": "Write a number to make it true. Draw it. // 4 × 6 > 6 × [3]",
+  "pic": {"fp": "jyq22h", "first": true, "make": [["Make 4 rows of 6 counters.", {"k": "arr", "r": 4, "c": 6}], ["Make 4 rows of 6 again. The 2 sides are equal. Is one side more?", {"k": "own", "marks": [["dot", 287.5, 22, "b"], ["dot", 314.5, 22, "b"], ["dot", 341.5, 22, "b"], ["dot", 368.5, 22, "b"], ["dot", 395.5, 22, "b"], ["dot", 422.5, 22, "b"], ["dot", 287.5, 49, "b"], ["dot", 314.5, 49, "b"], ["dot", 341.5, 49, "b"], ["dot", 368.5, 49, "b"], ["dot", 395.5, 49, "b"], ["dot", 422.5, 49, "b"], ["dot", 287.5, 76, "b"], ["dot", 314.5, 76, "b"], ["dot", 341.5, 76, "b"], ["dot", 368.5, 76, "b"], ["dot", 395.5, 76, "b"], ["dot", 422.5, 76, "b"], ["dot", 287.5, 103, "b"], ["dot", 314.5, 103, "b"], ["dot", 341.5, 103, "b"], ["dot", 368.5, 103, "b"], ["dot", 395.5, 103, "b"], ["dot", 422.5, 103, "b"], ["fill", 254, 134, 204, 40, "w"], ["t", 355, 154, "4 groups of 6", "b", 27]]}], ["Take rows away from the second side. Now which side is more?", {"k": "own", "marks": [["t", 355, 62, "?", "b", 30]]}]], "see": [["Look at the picture. Both sides have groups of 6.", {"k": "own"}], ["4 × 6 is 4 groups of 6. The sign > says this side is more.", [{"k": "own", "marks": [["path", "M4,2 H188 V122 H4 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["4 × 6 > 6 × ?"]}]], ["So draw fewer than 4 rows of 6 in the box. Write how many rows.", [{"k": "own", "marks": [["t", 355, 62, "?", "b", 30]], "h": 250}, {"k": "eq", "rows": ["4 × 6 > 6 × ?"]}]]], "write": [{"k": "own"}, [{"k": "own", "marks": [["path", "M4,2 H188 V122 H4 Z", "r"]], "h": 250}, {"k": "eq", "rows": ["fewer than 4 groups"]}], [{"k": "own", "marks": [["dot", 287.5, 22, "b"], ["dot", 314.5, 22, "b"], ["dot", 341.5, 22, "b"], ["dot", 368.5, 22, "b"], ["dot", 395.5, 22, "b"], ["dot", 422.5, 22, "b"], ["dot", 287.5, 49, "b"], ["dot", 314.5, 49, "b"], ["dot", 341.5, 49, "b"], ["dot", 368.5, 49, "b"], ["dot", 395.5, 49, "b"], ["dot", 422.5, 49, "b"], ["dot", 287.5, 76, "b"], ["dot", 314.5, 76, "b"], ["dot", 341.5, 76, "b"], ["dot", 368.5, 76, "b"], ["dot", 395.5, 76, "b"], ["dot", 422.5, 76, "b"], ["fill", 254, 134, 204, 40, "w"], ["t", 355, 154, "3 groups of 6", "b", 27]], "h": 250}, {"k": "eq", "rows": ["24 > 18"]}], [{"k": "own", "marks": [["dot", 287.5, 22, "b"], ["dot", 314.5, 22, "b"], ["dot", 341.5, 22, "b"], ["dot", 368.5, 22, "b"], ["dot", 395.5, 22, "b"], ["dot", 422.5, 22, "b"], ["dot", 287.5, 49, "b"], ["dot", 314.5, 49, "b"], ["dot", 341.5, 49, "b"], ["dot", 368.5, 49, "b"], ["dot", 395.5, 49, "b"], ["dot", 422.5, 49, "b"], ["dot", 287.5, 76, "b"], ["dot", 314.5, 76, "b"], ["dot", 341.5, 76, "b"], ["dot", 368.5, 76, "b"], ["dot", 395.5, 76, "b"], ["dot", 422.5, 76, "b"], ["fill", 254, 134, 204, 40, "w"], ["t", 355, 154, "3 groups of 6", "b", 27]], "h": 250}, {"k": "eq", "rows": ["4 × 6 > 6 × 3"]}]]}
  }
 }

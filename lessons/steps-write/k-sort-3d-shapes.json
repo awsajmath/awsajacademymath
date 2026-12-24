@@ -43,6 +43,10647 @@
    "2 dots have no partner.",
    "9 is bigger."
   ],
-  "answer": "9 is bigger. Circle 9."
+  "answer": "9 is bigger. Circle 9.",
+  "keep": [
+   -1,
+   {
+    "k": "grid",
+    "x": [
+     0,
+     1100
+    ],
+    "y": [
+     -400,
+     0
+    ],
+    "step": 100,
+    "noax": true,
+    "polys": [
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        11,
+        -22
+       ],
+       [
+        117,
+        -22
+       ],
+       [
+        117,
+        -96
+       ],
+       [
+        11,
+        -96
+       ]
+      ],
+      "c": "r",
+      "t": "7"
+     },
+     {
+      "p": [
+       [
+        11,
+        -226
+       ],
+       [
+        117,
+        -226
+       ],
+       [
+        117,
+        -301
+       ],
+       [
+        11,
+        -301
+       ]
+      ],
+      "c": "b",
+      "t": "9"
+     }
+    ],
+    "cir": [
+     [
+      199,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      299,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      399,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      499,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      599,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      739,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      839,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      199,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      299,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      399,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      499,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      599,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      739,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      839,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      939,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      1039,
+      -263,
+      30,
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "grid",
+    "x": [
+     0,
+     1100
+    ],
+    "y": [
+     -400,
+     0
+    ],
+    "step": 100,
+    "noax": true,
+    "polys": [
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        199,
+        -88
+       ],
+       [
+        199,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        299,
+        -88
+       ],
+       [
+        299,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        399,
+        -88
+       ],
+       [
+        399,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        499,
+        -88
+       ],
+       [
+        499,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        599,
+        -88
+       ],
+       [
+        599,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        739,
+        -88
+       ],
+       [
+        739,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        839,
+        -88
+       ],
+       [
+        839,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        11,
+        -22
+       ],
+       [
+        117,
+        -22
+       ],
+       [
+        117,
+        -96
+       ],
+       [
+        11,
+        -96
+       ]
+      ],
+      "c": "r",
+      "t": "7"
+     },
+     {
+      "p": [
+       [
+        11,
+        -226
+       ],
+       [
+        117,
+        -226
+       ],
+       [
+        117,
+        -301
+       ],
+       [
+        11,
+        -301
+       ]
+      ],
+      "c": "b",
+      "t": "9"
+     }
+    ],
+    "cir": [
+     [
+      199,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      299,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      399,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      499,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      599,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      739,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      839,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      199,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      299,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      399,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      499,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      599,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      739,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      839,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      939,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      1039,
+      -263,
+      30,
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "grid",
+    "x": [
+     0,
+     1100
+    ],
+    "y": [
+     -400,
+     0
+    ],
+    "step": 100,
+    "noax": true,
+    "polys": [
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        1065,
+        -222
+       ],
+       [
+        1082,
+        -229
+       ],
+       [
+        1089,
+        -246
+       ],
+       [
+        1089,
+        -281
+       ],
+       [
+        1082,
+        -298
+       ],
+       [
+        1065,
+        -304
+       ],
+       [
+        912,
+        -304
+       ],
+       [
+        896,
+        -298
+       ],
+       [
+        889,
+        -281
+       ],
+       [
+        889,
+        -246
+       ],
+       [
+        896,
+        -229
+       ],
+       [
+        912,
+        -222
+       ]
+      ],
+      "c": "y"
+     },
+     {
+      "p": [
+       [
+        199,
+        -88
+       ],
+       [
+        199,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        299,
+        -88
+       ],
+       [
+        299,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        399,
+        -88
+       ],
+       [
+        399,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        499,
+        -88
+       ],
+       [
+        499,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        599,
+        -88
+       ],
+       [
+        599,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        739,
+        -88
+       ],
+       [
+        739,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        839,
+        -88
+       ],
+       [
+        839,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        11,
+        -22
+       ],
+       [
+        117,
+        -22
+       ],
+       [
+        117,
+        -96
+       ],
+       [
+        11,
+        -96
+       ]
+      ],
+      "c": "r",
+      "t": "7"
+     },
+     {
+      "p": [
+       [
+        11,
+        -226
+       ],
+       [
+        117,
+        -226
+       ],
+       [
+        117,
+        -301
+       ],
+       [
+        11,
+        -301
+       ]
+      ],
+      "c": "b",
+      "t": "9"
+     }
+    ],
+    "cir": [
+     [
+      199,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      299,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      399,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      499,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      599,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      739,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      839,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      199,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      299,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      399,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      499,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      599,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      739,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      839,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      939,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      1039,
+      -263,
+      30,
+      "b"
+     ]
+    ]
+   },
+   {
+    "k": "grid",
+    "x": [
+     0,
+     1100
+    ],
+    "y": [
+     -400,
+     0
+    ],
+    "step": 100,
+    "noax": true,
+    "polys": [
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        -255,
+        208
+       ],
+       [
+        1355,
+        208
+       ],
+       [
+        1355,
+        -1736
+       ],
+       [
+        -255,
+        -1736
+       ]
+      ],
+      "c": "w"
+     },
+     {
+      "p": [
+       [
+        1065,
+        -222
+       ],
+       [
+        1082,
+        -229
+       ],
+       [
+        1089,
+        -246
+       ],
+       [
+        1089,
+        -281
+       ],
+       [
+        1082,
+        -298
+       ],
+       [
+        1065,
+        -304
+       ],
+       [
+        912,
+        -304
+       ],
+       [
+        896,
+        -298
+       ],
+       [
+        889,
+        -281
+       ],
+       [
+        889,
+        -246
+       ],
+       [
+        896,
+        -229
+       ],
+       [
+        912,
+        -222
+       ]
+      ],
+      "c": "y"
+     },
+     {
+      "p": [
+       [
+        199,
+        -88
+       ],
+       [
+        199,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        299,
+        -88
+       ],
+       [
+        299,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        399,
+        -88
+       ],
+       [
+        399,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        499,
+        -88
+       ],
+       [
+        499,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        599,
+        -88
+       ],
+       [
+        599,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        739,
+        -88
+       ],
+       [
+        739,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        839,
+        -88
+       ],
+       [
+        839,
+        -234
+       ]
+      ],
+      "c": "k"
+     },
+     {
+      "p": [
+       [
+        11,
+        -22
+       ],
+       [
+        117,
+        -22
+       ],
+       [
+        117,
+        -96
+       ],
+       [
+        11,
+        -96
+       ]
+      ],
+      "c": "r",
+      "t": "7"
+     },
+     {
+      "p": [
+       [
+        106,
+        -212
+       ],
+       [
+        122,
+        -219
+       ],
+       [
+        129,
+        -236
+       ],
+       [
+        129,
+        -291
+       ],
+       [
+        122,
+        -307
+       ],
+       [
+        106,
+        -314
+       ],
+       [
+        23,
+        -314
+       ],
+       [
+        6,
+        -307
+       ],
+       [
+        -1,
+        -291
+       ],
+       [
+        -1,
+        -236
+       ],
+       [
+        6,
+        -219
+       ],
+       [
+        23,
+        -212
+       ]
+      ],
+      "c": "y"
+     },
+     {
+      "p": [
+       [
+        11,
+        -226
+       ],
+       [
+        117,
+        -226
+       ],
+       [
+        117,
+        -301
+       ],
+       [
+        11,
+        -301
+       ]
+      ],
+      "c": "b",
+      "t": "9"
+     }
+    ],
+    "cir": [
+     [
+      199,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      299,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      399,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      499,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      599,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      739,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      839,
+      -59,
+      30,
+      "r"
+     ],
+     [
+      199,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      299,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      399,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      499,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      599,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      739,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      839,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      939,
+      -263,
+      30,
+      "b"
+     ],
+     [
+      1039,
+      -263,
+      30,
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "warm-3": {
+  "goal": "We find: the cube.",
+  "steps": [
+   "A has long faces. It is a cuboid.",
+   "C has a curved surface. It is a cylinder.",
+   "A cube has only square faces.",
+   "So B is the cube. Circle B."
+  ],
+  "why": "Every face of a cube is a square.",
+  "say": [
+   "A cube has square faces.",
+   "B has only square faces.",
+   "B is the cube."
+  ],
+  "answer": "B is the cube.",
+  "pic": {
+   "fp": "13ckax7",
+   "see": [
+    [
+     "Point to A, B and C. Say each name.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       336,
+       165
+      ]
+     }
+    ],
+    [
+     "Look at A. Are all its faces squares?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       336,
+       165
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        61,
+        84,
+        63
+       ],
+       [
+        "t",
+        56,
+        146,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "No. A has long faces.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       336,
+       165
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        61,
+        84,
+        63
+       ],
+       [
+        "t",
+        56,
+        146,
+        "long faces",
+        "k",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at B and C. Which has only square faces?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       336,
+       165
+      ],
+      "marks": [
+       [
+        "ring",
+        127.5,
+        40,
+        80.5,
+        84
+       ],
+       [
+        "ring",
+        251,
+        33,
+        58,
+        87
+       ],
+       [
+        "t",
+        56,
+        146,
+        "long faces",
+        "k",
+        26
+       ],
+       [
+        "t",
+        168,
+        146,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        280,
+        146,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the shape with only square faces.",
+     {
+      "k": "own"
+     }
+    ]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the sphere.",
+  "steps": [
+   "A has flat faces. It is a cube.",
+   "C has a point and a flat face. It is a cone.",
+   "A sphere is round all over, like a ball.",
+   "So B is the sphere. Circle B."
+  ],
+  "why": "A sphere is round like a ball. It has no flat face.",
+  "say": [
+   "A sphere is like a ball.",
+   "B is round all over.",
+   "B is the sphere."
+  ],
+  "answer": "B is the sphere.",
+  "pic": {
+   "fp": "1byal8",
+   "see": [
+    [
+     "Point to A, B and C. Say each name.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       342,
+       162
+      ]
+     }
+    ],
+    [
+     "Look at A. Is it round all over?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       342,
+       162
+      ],
+      "marks": [
+       [
+        "ring",
+        15,
+        35,
+        83,
+        86
+       ],
+       [
+        "t",
+        57,
+        142,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "No. A has flat faces.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       342,
+       162
+      ],
+      "marks": [
+       [
+        "ring",
+        15,
+        35,
+        83,
+        86
+       ],
+       [
+        "t",
+        57,
+        142,
+        "flat",
+        "k",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at B and C. Which is round all over?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       342,
+       162
+      ],
+      "marks": [
+       [
+        "ring",
+        129,
+        36,
+        84,
+        84
+       ],
+       [
+        "ring",
+        248,
+        36,
+        75,
+        85
+       ],
+       [
+        "t",
+        57,
+        142,
+        "flat",
+        "k",
+        26
+       ],
+       [
+        "t",
+        171,
+        142,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        285,
+        142,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the shape that is round all over.",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the shape with a curved surface.",
+  "steps": [
+   "A is a cube. All its faces are flat.",
+   "B is a cylinder. Its side goes around.",
+   "So B has a curved surface. Circle B."
+  ],
+  "why": "A curved surface is not flat. It bends round.",
+  "say": [
+   "A cube has flat faces.",
+   "A cylinder has a curved surface.",
+   "Circle B."
+  ],
+  "answer": "B, the cylinder, has a curved surface.",
+  "pic": {
+   "fp": "ivxnjc",
+   "see": [
+    [
+     "Point to A and B. Say each name.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       236,
+       176
+      ]
+     }
+    ],
+    [
+     "Trace this face of A. Is it flat or curved?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       236,
+       176
+      ],
+      "marks": [
+       [
+        "path",
+        "M21,116 L68,127 L68,75.6 L21,64.6 Z",
+        "r"
+       ],
+       [
+        "t",
+        59,
+        152,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "It is flat. All the faces of A are flat.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       236,
+       176
+      ],
+      "marks": [
+       [
+        "path",
+        "M21,116 L68,127 L68,75.6 L21,64.6 Z",
+        "r"
+       ],
+       [
+        "t",
+        59,
+        152,
+        "flat",
+        "k",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Trace the side of B. Is it flat or curved?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       236,
+       176
+      ],
+      "marks": [
+       [
+        "path",
+        "M148,51.8 L148,117.4 A28.8,9.8 0 0 0 205.6,117.4 L205.6,51.8",
+        "r"
+       ],
+       [
+        "t",
+        59,
+        152,
+        "flat",
+        "k",
+        30
+       ],
+       [
+        "t",
+        177,
+        152,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the shape with a curved surface.",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the ball that is a different color.",
+  "steps": [
+   "A and B are red.",
+   "D is red too.",
+   "So C is different. It is blue. Circle C."
+  ],
+  "why": "Different means not the same. The shape is the same, but the color is not.",
+  "say": [
+   "3 balls are red.",
+   "C is blue.",
+   "C is a different color."
+  ],
+  "answer": "C is a different color. It is blue.",
+  "pic": {
+   "fp": "sfki4p",
+   "see": [
+    [
+     "Point to each ball. Say its color.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at A and B. Is the color the same?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9,
+        36,
+        76,
+        76
+       ],
+       [
+        "ring",
+        103,
+        36,
+        76,
+        76
+       ]
+      ]
+     }
+    ],
+    [
+     "Yes. A and B are the same color.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9,
+        36,
+        76,
+        76
+       ],
+       [
+        "ring",
+        103,
+        36,
+        76,
+        76
+       ],
+       [
+        "t",
+        94,
+        74,
+        "=",
+        "k",
+        34
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at C and D. Which one does not match?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9,
+        172,
+        76,
+        76
+       ],
+       [
+        "ring",
+        103,
+        172,
+        76,
+        76
+       ],
+       [
+        "t",
+        94,
+        74,
+        "=",
+        "k",
+        34
+       ],
+       [
+        "t",
+        94,
+        163,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the ball that is a different color.",
+     {
+      "k": "own"
+     }
+    ]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the odd one out.",
+  "steps": [
+   "A, B and D are cuboids.",
+   "A cuboid has only flat faces.",
+   "One shape is not a cuboid. It has a curved surface.",
+   "So C is the odd one out. Circle C, the cylinder."
+  ],
+  "why": "The odd one out does not match the others.",
+  "say": [
+   "3 shapes are cuboids.",
+   "C is a cylinder.",
+   "C is the odd one out."
+  ],
+  "answer": "C, the cylinder, is the odd one out. It has a curved surface.",
+  "pic": {
+   "fp": "t0j5e",
+   "make": [
+    [
+     "Put 4 real shapes on the table like this.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       552,
+       195
+      ]
+     }
+    ],
+    [
+     "Feel A. Are its faces flat or curved?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       552,
+       195
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        70,
+        110,
+        81
+       ],
+       [
+        "t",
+        69,
+        172,
+        "?",
+        "k",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "A has only flat faces.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       552,
+       195
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        70,
+        110,
+        81
+       ],
+       [
+        "t",
+        69,
+        172,
+        "flat",
+        "k",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Feel B, C and D. Which one feels different?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       552,
+       195
+      ],
+      "marks": [
+       [
+        "ring",
+        152,
+        70,
+        110,
+        81
+       ],
+       [
+        "ring",
+        306,
+        36,
+        78,
+        117
+       ],
+       [
+        "ring",
+        428,
+        70,
+        110,
+        81
+       ],
+       [
+        "t",
+        69,
+        172,
+        "flat",
+        "k",
+        24
+       ],
+       [
+        "t",
+        207,
+        172,
+        "?",
+        "k",
+        24
+       ],
+       [
+        "t",
+        345,
+        172,
+        "?",
+        "k",
+        24
+       ],
+       [
+        "t",
+        483,
+        172,
+        "?",
+        "k",
+        24
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Point to each shape. Say its name.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       552,
+       195
+      ]
+     }
+    ],
+    [
+     "Look at A and B. Do they match?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       552,
+       195
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        70,
+        110,
+        81
+       ],
+       [
+        "ring",
+        152,
+        70,
+        110,
+        81
+       ],
+       [
+        "t",
+        69,
+        172,
+        "?",
+        "k",
+        24
+       ],
+       [
+        "t",
+        207,
+        172,
+        "?",
+        "k",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Yes. A and B are cuboids.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       552,
+       195
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        70,
+        110,
+        81
+       ],
+       [
+        "ring",
+        152,
+        70,
+        110,
+        81
+       ],
+       [
+        "t",
+        69,
+        172,
+        "cuboid",
+        "k",
+        24
+       ],
+       [
+        "t",
+        207,
+        172,
+        "cuboid",
+        "k",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at C and D. Which one is not a cuboid?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       552,
+       195
+      ],
+      "marks": [
+       [
+        "ring",
+        306,
+        36,
+        78,
+        117
+       ],
+       [
+        "ring",
+        428,
+        70,
+        110,
+        81
+       ],
+       [
+        "t",
+        69,
+        172,
+        "cuboid",
+        "k",
+        24
+       ],
+       [
+        "t",
+        207,
+        172,
+        "cuboid",
+        "k",
+        24
+       ],
+       [
+        "t",
+        345,
+        172,
+        "?",
+        "k",
+        24
+       ],
+       [
+        "t",
+        483,
+        172,
+        "?",
+        "k",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the shape that does not match.",
+     {
+      "k": "own"
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the odd one out.",
+  "steps": [
+   "A, B and D are cylinders.",
+   "A cylinder has a flat top.",
+   "One shape has a point at the top.",
+   "So C is the odd one out. Circle C, the cone."
+  ],
+  "why": "The odd one out does not match the others.",
+  "say": [
+   "3 shapes are cylinders.",
+   "C is a cone.",
+   "C is the odd one out."
+  ],
+  "answer": "C, the cone, is the odd one out.",
+  "pic": {
+   "fp": "t0j5e",
+   "make": [
+    [
+     "Put 4 real shapes on the table like this.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Pick up A. Feel the top. Is it flat or a point?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -2,
+       276,
+       142
+      ],
+      "marks": [
+       [
+        "ring",
+        22,
+        35,
+        75,
+        104
+       ],
+       [
+        "t",
+        101,
+        20,
+        "?",
+        "k",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "The top of A is flat.",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -2,
+       276,
+       142
+      ],
+      "marks": [
+       [
+        "ring",
+        22,
+        35,
+        75,
+        104
+       ],
+       [
+        "t",
+        101,
+        20,
+        "flat",
+        "k",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Feel the top of C and D. Which one is different?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       162,
+       276,
+       142
+      ],
+      "marks": [
+       [
+        "ring",
+        16.6,
+        202,
+        84.4,
+        97
+       ],
+       [
+        "ring",
+        140,
+        196,
+        75,
+        104
+       ],
+       [
+        "t",
+        101,
+        181,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        219,
+        181,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Point to each shape. Say its name.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at A and B. Do they match?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -2,
+       276,
+       142
+      ],
+      "marks": [
+       [
+        "ring",
+        22,
+        35,
+        75,
+        104
+       ],
+       [
+        "ring",
+        140,
+        35,
+        75,
+        104
+       ],
+       [
+        "t",
+        118,
+        84,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Yes. A and B are cylinders.",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -2,
+       290,
+       142
+      ],
+      "marks": [
+       [
+        "ring",
+        22,
+        35,
+        75,
+        104
+       ],
+       [
+        "ring",
+        140,
+        35,
+        75,
+        104
+       ],
+       [
+        "t",
+        101,
+        20,
+        "cylinder",
+        "k",
+        25
+       ],
+       [
+        "t",
+        219,
+        20,
+        "cylinder",
+        "k",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at C and D. Which one is not a cylinder?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       162,
+       276,
+       142
+      ],
+      "marks": [
+       [
+        "ring",
+        16.6,
+        202,
+        84.4,
+        97
+       ],
+       [
+        "ring",
+        140,
+        196,
+        75,
+        104
+       ],
+       [
+        "t",
+        101,
+        181,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        219,
+        181,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the shape that does not match.",
+     {
+      "k": "own"
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the odd one out.",
+  "steps": [
+   "A and C are spheres. They match.",
+   "D is a sphere too. It is round all over.",
+   "B has flat faces.",
+   "So B is the odd one out. Circle B, the cube."
+  ],
+  "why": "The odd one out does not match the others.",
+  "say": [
+   "3 shapes are spheres.",
+   "B is a cube.",
+   "B is the odd one out."
+  ],
+  "answer": "B, the cube, is the odd one out.",
+  "pic": {
+   "fp": "t0j5e",
+   "make": [
+    [
+     "Put 4 real shapes on the table like this.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Push A. Does it roll?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -2,
+       276,
+       160
+      ],
+      "marks": [
+       [
+        "ring",
+        15,
+        36,
+        96,
+        96
+       ],
+       [
+        "arrow",
+        18,
+        142,
+        108,
+        142,
+        "b"
+       ],
+       [
+        "t",
+        126,
+        142,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "A rolls. It is round all over.",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -2,
+       276,
+       160
+      ],
+      "marks": [
+       [
+        "ring",
+        15,
+        36,
+        96,
+        96
+       ],
+       [
+        "arrow",
+        18,
+        142,
+        108,
+        142,
+        "b"
+       ],
+       [
+        "t",
+        146,
+        142,
+        "rolls",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Push B, C and D. Which one does not roll?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        142,
+        35,
+        94,
+        98
+       ],
+       [
+        "ring",
+        15,
+        192,
+        96,
+        96
+       ],
+       [
+        "ring",
+        141,
+        192,
+        96,
+        96
+       ],
+       [
+        "t",
+        229,
+        20,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        103,
+        176,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        229,
+        176,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Point to each shape. Say its name.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at A and C. Do they match?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        15,
+        36,
+        96,
+        96
+       ],
+       [
+        "ring",
+        15,
+        192,
+        96,
+        96
+       ],
+       [
+        "t",
+        103,
+        20,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        103,
+        176,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Yes. A and C are spheres.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        15,
+        36,
+        96,
+        96
+       ],
+       [
+        "ring",
+        15,
+        192,
+        96,
+        96
+       ],
+       [
+        "t",
+        112,
+        20,
+        "sphere",
+        "k",
+        23
+       ],
+       [
+        "t",
+        112,
+        176,
+        "sphere",
+        "k",
+        23
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at B and D. Which one is not a sphere?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        142,
+        35,
+        94,
+        98
+       ],
+       [
+        "ring",
+        141,
+        192,
+        96,
+        96
+       ],
+       [
+        "t",
+        229,
+        20,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        229,
+        176,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the shape that does not match.",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the hoop for each shape.",
+  "steps": [
+   "B is a sphere. It has a curved surface. Write B.",
+   "A is a cube. C is a pyramid. They have only flat faces.",
+   "D is a cylinder. It has a curved surface.",
+   "So only flat faces: A, C. Curved surface: B, D."
+  ],
+  "why": "We sort by one rule: only flat faces, or a curved surface.",
+  "say": [
+   "A and C have flat faces.",
+   "B and D have curved surfaces."
+  ],
+  "answer": "Only flat faces: A and C. Curved surface: B and D.",
+  "pic": {
+   "fp": "oh7yul",
+   "make": [
+    [
+     "Put 4 real shapes and 2 hoops on the table.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Feel A. Is it flat or curved?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        44,
+        40,
+        94,
+        98
+       ],
+       [
+        "t",
+        91,
+        -14,
+        "?",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       0,
+       -34,
+       542.0,
+       411.0
+      ]
+     }
+    ],
+    [
+     "A has only flat faces. Put it in this hoop.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        44,
+        40,
+        94,
+        98
+       ],
+       [
+        "path",
+        "M208.0,212 A125,85 0 1,1 58.0,212",
+        "y"
+       ],
+       [
+        "t",
+        85,
+        275,
+        "A",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "Now feel B. Which hoop does it go in?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        163,
+        41,
+        96,
+        96
+       ],
+       [
+        "t",
+        85,
+        275,
+        "A",
+        "b",
+        40
+       ],
+       [
+        "t",
+        133,
+        275,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        409,
+        275,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Point to each shape. Say its name.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at B. Flat faces or a curved surface?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        163,
+        41,
+        96,
+        96
+       ],
+       [
+        "t",
+        211,
+        -14,
+        "?",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       0,
+       -34,
+       542.0,
+       411.0
+      ]
+     }
+    ],
+    [
+     "B has a curved surface. Write B in this hoop.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        163,
+        41,
+        96,
+        96
+       ],
+       [
+        "path",
+        "M484.0,212 A125,85 0 1,1 334.0,212",
+        "y"
+       ],
+       [
+        "t",
+        360,
+        275,
+        "B",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at A, C and D. Flat or curved?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        44,
+        40,
+        94,
+        98
+       ],
+       [
+        "ring",
+        282,
+        49,
+        98,
+        89
+       ],
+       [
+        "ring",
+        417,
+        38,
+        69,
+        96
+       ],
+       [
+        "t",
+        360,
+        275,
+        "B",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "So write A, C and D in the hoops.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        360,
+        275,
+        "B",
+        "b",
+        40
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
+   ],
+   "write": [
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      542,
+      377
+     ],
+     "marks": [
+      [
+       "ring",
+       163,
+       41,
+       96,
+       96
+      ],
+      [
+       "t",
+       364,
+       290,
+       "B",
+       "b",
+       42
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      542,
+      377
+     ],
+     "marks": [
+      [
+       "ring",
+       44,
+       40,
+       94,
+       98
+      ],
+      [
+       "ring",
+       282,
+       49,
+       98,
+       89
+      ],
+      [
+       "t",
+       88,
+       290,
+       "A",
+       "b",
+       42
+      ],
+      [
+       "t",
+       178,
+       290,
+       "C",
+       "b",
+       42
+      ],
+      [
+       "t",
+       364,
+       290,
+       "B",
+       "b",
+       42
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      542,
+      377
+     ],
+     "marks": [
+      [
+       "ring",
+       417,
+       38,
+       69,
+       96
+      ],
+      [
+       "t",
+       88,
+       290,
+       "A",
+       "b",
+       42
+      ],
+      [
+       "t",
+       178,
+       290,
+       "C",
+       "b",
+       42
+      ],
+      [
+       "t",
+       364,
+       290,
+       "B",
+       "b",
+       42
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      542,
+      377
+     ],
+     "marks": [
+      [
+       "t",
+       88,
+       290,
+       "A",
+       "b",
+       42
+      ],
+      [
+       "t",
+       178,
+       290,
+       "C",
+       "b",
+       42
+      ],
+      [
+       "t",
+       364,
+       290,
+       "B",
+       "b",
+       42
+      ],
+      [
+       "t",
+       454,
+       290,
+       "D",
+       "b",
+       42
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the shapes that roll.",
+  "steps": [
+   "A is a sphere. It has a curved surface. It rolls.",
+   "B is a cube. It has only flat faces. It does not roll.",
+   "C is a cylinder. It has a curved surface. It rolls.",
+   "D is a pyramid. It has only flat faces. It does not roll.",
+   "So tick A and C."
+  ],
+  "why": "A curved surface can roll.",
+  "say": [
+   "The sphere rolls.",
+   "The cylinder rolls.",
+   "Tick A and C."
+  ],
+  "answer": "A, the sphere, and C, the cylinder, roll.",
+  "pic": {
+   "fp": "opct9l",
+   "make": [
+    [
+     "Put 4 real shapes on a tray like this.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Push A. Does it roll?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       0,
+       280,
+       212
+      ],
+      "marks": [
+       [
+        "ring",
+        15,
+        42,
+        100,
+        100
+       ],
+       [
+        "fill",
+        39,
+        151,
+        52,
+        52,
+        "w"
+       ],
+       [
+        "arrow",
+        16,
+        174,
+        80,
+        174,
+        "b"
+       ],
+       [
+        "t",
+        100,
+        174,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "It rolls. It has a curved surface.",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       0,
+       280,
+       212
+      ],
+      "marks": [
+       [
+        "ring",
+        15,
+        42,
+        100,
+        100
+       ],
+       [
+        "t",
+        112,
+        20,
+        "curved",
+        "k",
+        25
+       ],
+       [
+        "fill",
+        39,
+        151,
+        52,
+        52,
+        "w"
+       ],
+       [
+        "arrow",
+        16,
+        174,
+        80,
+        174,
+        "b"
+       ],
+       [
+        "t",
+        116,
+        174,
+        "rolls",
+        "b",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Push B. Does it roll?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       0,
+       280,
+       212
+      ],
+      "marks": [
+       [
+        "ring",
+        146,
+        41,
+        98,
+        102
+       ],
+       [
+        "t",
+        112,
+        20,
+        "curved",
+        "k",
+        25
+       ],
+       [
+        "fill",
+        169,
+        151,
+        52,
+        52,
+        "w"
+       ],
+       [
+        "arrow",
+        146,
+        174,
+        210,
+        174,
+        "b"
+       ],
+       [
+        "t",
+        230,
+        174,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Lay C on its side. Push C and D. Do they roll?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       220,
+       280,
+       212
+      ],
+      "marks": [
+       [
+        "fill",
+        20,
+        253,
+        92,
+        120,
+        "w"
+       ],
+       [
+        "fill",
+        44.6,
+        284,
+        18.7,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        44.6,
+        284,
+        18.7,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        38.2,
+        287,
+        31.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        38.2,
+        287,
+        31.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        34.2,
+        290,
+        39.7,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        34.2,
+        290,
+        39.7,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        31.2,
+        293,
+        45.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        31.2,
+        293,
+        45.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        28.9,
+        296,
+        50.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        28.9,
+        296,
+        50.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        27.2,
+        299,
+        54.4,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        27.2,
+        299,
+        54.4,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        25.9,
+        302,
+        58.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        25.9,
+        302,
+        58.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        25.0,
+        305,
+        61.5,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        25.0,
+        305,
+        61.5,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        24.3,
+        308,
+        64.5,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        24.3,
+        308,
+        64.5,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        24.0,
+        311,
+        67.2,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        24.0,
+        311,
+        67.2,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        24.0,
+        314,
+        69.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        24.0,
+        314,
+        69.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        24.3,
+        317,
+        71.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        24.3,
+        317,
+        71.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        25.0,
+        320,
+        72.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        25.0,
+        320,
+        72.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        25.9,
+        323,
+        72.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        25.9,
+        323,
+        72.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        27.2,
+        326,
+        72.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        27.2,
+        326,
+        72.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        28.9,
+        329,
+        70.9,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        28.9,
+        329,
+        70.9,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        31.2,
+        332,
+        68.8,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        31.2,
+        332,
+        68.8,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        33.6,
+        335,
+        66.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        33.6,
+        335,
+        66.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        36.0,
+        338,
+        63.5,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        36.0,
+        338,
+        63.5,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        38.4,
+        341,
+        60.4,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        38.4,
+        341,
+        60.4,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        40.8,
+        344,
+        56.9,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        40.8,
+        344,
+        56.9,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        43.2,
+        347,
+        53.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        43.2,
+        347,
+        53.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        45.6,
+        350,
+        48.8,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        45.6,
+        350,
+        48.8,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        48.1,
+        353,
+        43.8,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        48.1,
+        353,
+        43.8,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        51.4,
+        356,
+        37.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        51.4,
+        356,
+        37.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        55.9,
+        359,
+        28.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        55.9,
+        359,
+        28.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        62.3,
+        362,
+        15.4,
+        2,
+        "o"
+       ],
+       [
+        "fill",
+        62.3,
+        362,
+        15.4,
+        2,
+        "o"
+       ],
+       [
+        "fill",
+        60.6,
+        304,
+        18.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        54.2,
+        307,
+        31.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        50.2,
+        310,
+        39.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        47.2,
+        313,
+        45.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        44.9,
+        316,
+        50.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        43.2,
+        319,
+        53.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        41.9,
+        322,
+        56.2,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        41.0,
+        325,
+        58.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        40.3,
+        328,
+        59.3,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        40.0,
+        331,
+        59.9,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        40.0,
+        334,
+        59.9,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        40.3,
+        337,
+        59.3,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        41.0,
+        340,
+        58.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        41.9,
+        343,
+        56.2,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        43.2,
+        346,
+        53.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        44.9,
+        349,
+        50.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        47.2,
+        352,
+        45.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        50.2,
+        355,
+        39.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        54.2,
+        358,
+        31.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        60.6,
+        361,
+        18.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        60.6,
+        304,
+        18.7,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        54.2,
+        307,
+        31.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        50.2,
+        310,
+        39.7,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        47.2,
+        313,
+        45.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        44.9,
+        316,
+        50.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        43.2,
+        319,
+        53.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        41.9,
+        322,
+        56.2,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        41.0,
+        325,
+        58.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        40.3,
+        328,
+        59.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        40.0,
+        331,
+        59.9,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        40.0,
+        334,
+        59.9,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        40.3,
+        337,
+        59.3,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        41.0,
+        340,
+        58.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        41.9,
+        343,
+        56.2,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        43.2,
+        346,
+        53.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        44.9,
+        349,
+        50.1,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        47.2,
+        352,
+        45.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        50.2,
+        355,
+        39.7,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        54.2,
+        358,
+        31.6,
+        3,
+        "o"
+       ],
+       [
+        "fill",
+        60.6,
+        361,
+        18.7,
+        3,
+        "o"
+       ],
+       [
+        "path",
+        "M93.4,315.3 l-16,-20 A30,30 0 0 0 30.6,332.7 L46.6,352.7",
+        "k"
+       ],
+       [
+        "path",
+        "M40,334 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0",
+        "k"
+       ],
+       [
+        "ring",
+        19,
+        277,
+        89,
+        94
+       ],
+       [
+        "ring",
+        144,
+        272,
+        102,
+        93
+       ],
+       [
+        "fill",
+        39,
+        373,
+        52,
+        52,
+        "w"
+       ],
+       [
+        "arrow",
+        16,
+        396,
+        80,
+        396,
+        "b"
+       ],
+       [
+        "t",
+        100,
+        396,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "fill",
+        169,
+        373,
+        52,
+        52,
+        "w"
+       ],
+       [
+        "arrow",
+        146,
+        396,
+        210,
+        396,
+        "b"
+       ],
+       [
+        "t",
+        230,
+        396,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Point to each shape. Say its name.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at A and B. Flat faces or a curved surface?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       0,
+       280,
+       212
+      ],
+      "marks": [
+       [
+        "ring",
+        15,
+        42,
+        100,
+        100
+       ],
+       [
+        "ring",
+        146,
+        41,
+        98,
+        102
+       ],
+       [
+        "t",
+        96,
+        20,
+        "?",
+        "k",
+        30
+       ],
+       [
+        "t",
+        226,
+        20,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "A has a curved surface. B has only flat faces.",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       0,
+       280,
+       212
+      ],
+      "marks": [
+       [
+        "ring",
+        15,
+        42,
+        100,
+        100
+       ],
+       [
+        "ring",
+        146,
+        41,
+        98,
+        102
+       ],
+       [
+        "t",
+        112,
+        20,
+        "curved",
+        "k",
+        25
+       ],
+       [
+        "t",
+        242,
+        20,
+        "flat",
+        "k",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at C and D. Flat faces or a curved surface?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       220,
+       280,
+       212
+      ],
+      "marks": [
+       [
+        "ring",
+        26.5,
+        257,
+        77.5,
+        116
+       ],
+       [
+        "ring",
+        144,
+        272,
+        102,
+        93
+       ],
+       [
+        "t",
+        96,
+        242,
+        "?",
+        "k",
+        30
+       ],
+       [
+        "t",
+        226,
+        242,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So tick each shape with a curved surface.",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "w": [
+    2,
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  "box": [
+   "✓",
+   null,
+   "✓",
+   null
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the shapes that roll.",
+  "steps": [
+   "A is a cuboid. It has only flat faces. It does not roll.",
+   "B is a sphere. It has a curved surface. It rolls.",
+   "C is a pyramid. It has only flat faces. It does not roll.",
+   "D is a cylinder. It has a curved surface. It rolls.",
+   "So tick B and D."
+  ],
+  "why": "A curved surface can roll.",
+  "say": [
+   "The sphere rolls.",
+   "The cylinder rolls.",
+   "Tick B and D."
+  ],
+  "answer": "B, the sphere, and D, the cylinder, roll.",
+  "pic": {
+   "fp": "opct9l",
+   "make": [
+    [
+     "Put 4 real shapes on a tray like this.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Push A. Does it roll?",
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       0,
+       280,
+       206
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        66,
+        98,
+        73
+       ],
+       [
+        "fill",
+        37,
+        146,
+        52,
+        52,
+        "w"
+       ],
+       [
+        "arrow",
+        14,
+        169,
+        78,
+        169,
+        "b"
+       ],
+       [
+        "t",
+        98,
+        169,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "It does not roll. It has only flat faces.",
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       0,
+       280,
+       206
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        66,
+        98,
+        73
+       ],
+       [
+        "t",
+        110,
+        20,
+        "flat",
+        "k",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Push B. Does it roll?",
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       0,
+       280,
+       206
+      ],
+      "marks": [
+       [
+        "ring",
+        141,
+        41,
+        96,
+        96
+       ],
+       [
+        "t",
+        110,
+        20,
+        "flat",
+        "k",
+        25
+       ],
+       [
+        "fill",
+        163,
+        146,
+        52,
+        52,
+        "w"
+       ],
+       [
+        "arrow",
+        140,
+        169,
+        204,
+        169,
+        "b"
+       ],
+       [
+        "t",
+        224,
+        169,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Lay D on its side. Push C and D. Do they roll?",
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       215,
+       280,
+       206
+      ],
+      "marks": [
+       [
+        "fill",
+        146,
+        248,
+        90,
+        112,
+        "w"
+       ],
+       [
+        "fill",
+        174.0,
+        275,
+        18.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        174.0,
+        275,
+        18.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        167.8,
+        278,
+        30.4,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        167.8,
+        278,
+        30.4,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        163.9,
+        281,
+        38.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        163.9,
+        281,
+        38.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        161.1,
+        284,
+        43.7,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        161.1,
+        284,
+        43.7,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        159.0,
+        287,
+        48.2,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        159.0,
+        287,
+        48.2,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        157.5,
+        290,
+        52.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        157.5,
+        290,
+        52.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        156.3,
+        293,
+        55.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        156.3,
+        293,
+        55.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.5,
+        296,
+        58.8,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.5,
+        296,
+        58.8,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.1,
+        299,
+        61.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.1,
+        299,
+        61.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.0,
+        302,
+        64.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.0,
+        302,
+        64.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.2,
+        305,
+        66.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.2,
+        305,
+        66.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.8,
+        308,
+        67.3,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        155.8,
+        308,
+        67.3,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        156.7,
+        311,
+        67.7,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        156.7,
+        311,
+        67.7,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        157.9,
+        314,
+        67.3,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        157.9,
+        314,
+        67.3,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        159.7,
+        317,
+        66.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        159.7,
+        317,
+        66.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        161.9,
+        320,
+        64.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        161.9,
+        320,
+        64.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        164.3,
+        323,
+        61.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        164.3,
+        323,
+        61.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        166.7,
+        326,
+        58.8,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        166.7,
+        326,
+        58.8,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        169.0,
+        329,
+        55.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        169.0,
+        329,
+        55.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        171.4,
+        332,
+        52.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        171.4,
+        332,
+        52.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        173.8,
+        335,
+        48.2,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        173.8,
+        335,
+        48.2,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        176.1,
+        338,
+        43.7,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        176.1,
+        338,
+        43.7,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        178.9,
+        341,
+        38.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        178.9,
+        341,
+        38.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        182.8,
+        344,
+        30.4,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        182.8,
+        344,
+        30.4,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        189.0,
+        347,
+        18.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        189.0,
+        347,
+        18.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        189.0,
+        294,
+        18.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        182.8,
+        297,
+        30.4,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        178.9,
+        300,
+        38.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        176.1,
+        303,
+        43.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        174.0,
+        306,
+        47.9,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        172.5,
+        309,
+        51.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        171.3,
+        312,
+        53.4,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        170.5,
+        315,
+        54.9,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        170.1,
+        318,
+        55.8,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        170.0,
+        321,
+        56.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        170.2,
+        324,
+        55.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        170.8,
+        327,
+        54.5,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        171.7,
+        330,
+        52.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        172.9,
+        333,
+        50.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        174.7,
+        336,
+        46.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        177.0,
+        339,
+        42.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        180.1,
+        342,
+        35.9,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        184.4,
+        345,
+        27.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        190.6,
+        348,
+        14.8,
+        2,
+        "w"
+       ],
+       [
+        "fill",
+        189.0,
+        294,
+        18.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        182.8,
+        297,
+        30.4,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        178.9,
+        300,
+        38.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        176.1,
+        303,
+        43.7,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        174.0,
+        306,
+        47.9,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        172.5,
+        309,
+        51.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        171.3,
+        312,
+        53.4,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        170.5,
+        315,
+        54.9,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        170.1,
+        318,
+        55.8,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        170.0,
+        321,
+        56.0,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        170.2,
+        324,
+        55.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        170.8,
+        327,
+        54.5,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        171.7,
+        330,
+        52.7,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        172.9,
+        333,
+        50.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        174.7,
+        336,
+        46.6,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        177.0,
+        339,
+        42.0,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        180.1,
+        342,
+        35.9,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        184.4,
+        345,
+        27.1,
+        3,
+        "r"
+       ],
+       [
+        "fill",
+        190.6,
+        348,
+        14.8,
+        2,
+        "r"
+       ],
+       [
+        "path",
+        "M220.0,304.6 l-15,-19 A28,28 0 0 0 161.0,320.4 L176.0,339.4",
+        "k"
+       ],
+       [
+        "path",
+        "M170,322 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+        "k"
+       ],
+       [
+        "ring",
+        149,
+        269,
+        84,
+        88
+       ],
+       [
+        "ring",
+        14,
+        266,
+        98,
+        89
+       ],
+       [
+        "fill",
+        37,
+        363,
+        52,
+        52,
+        "w"
+       ],
+       [
+        "arrow",
+        14,
+        386,
+        78,
+        386,
+        "b"
+       ],
+       [
+        "t",
+        98,
+        386,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "fill",
+        163,
+        363,
+        52,
+        52,
+        "w"
+       ],
+       [
+        "arrow",
+        140,
+        386,
+        204,
+        386,
+        "b"
+       ],
+       [
+        "t",
+        224,
+        386,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Point to each shape. Say its name.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at A and B. Flat faces or a curved surface?",
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       0,
+       280,
+       206
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        66,
+        98,
+        73
+       ],
+       [
+        "ring",
+        141,
+        41,
+        96,
+        96
+       ],
+       [
+        "t",
+        94,
+        20,
+        "?",
+        "k",
+        30
+       ],
+       [
+        "t",
+        220,
+        20,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "B has a curved surface. A has only flat faces.",
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       0,
+       280,
+       206
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        66,
+        98,
+        73
+       ],
+       [
+        "ring",
+        141,
+        41,
+        96,
+        96
+       ],
+       [
+        "t",
+        110,
+        20,
+        "flat",
+        "k",
+        25
+       ],
+       [
+        "t",
+        236,
+        20,
+        "curved",
+        "k",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at C and D. Flat faces or a curved surface?",
+     {
+      "k": "own",
+      "crop": [
+       -8,
+       215,
+       280,
+       206
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        266,
+        98,
+        89
+       ],
+       [
+        "ring",
+        152,
+        252,
+        75,
+        104
+       ],
+       [
+        "t",
+        94,
+        237,
+        "?",
+        "k",
+        30
+       ],
+       [
+        "t",
+        220,
+        237,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So tick each shape with a curved surface.",
+     {
+      "k": "own"
+     }
+    ]
+   ]
+  },
+  "box": [
+   null,
+   "✓",
+   null,
+   "✓"
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the shapes that stack.",
+  "steps": [
+   "A is a cube. It has a flat top. It stacks.",
+   "B is a sphere. It has no flat face. It does not stack.",
+   "C is a cuboid. It has a flat top. It stacks.",
+   "D is a cone. It has a point at the top. It does not stack.",
+   "So tick A and C."
+  ],
+  "why": "A block stays on a flat top.",
+  "say": [
+   "The cube stacks.",
+   "The cuboid stacks.",
+   "Tick A and C."
+  ],
+  "answer": "A, the cube, and C, the cuboid, stack.",
+  "pic": {
+   "fp": "c88z7h",
+   "make": [
+    [
+     "Put 4 real shapes on a tray like this.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Put a block on top of A. Does it stay?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -16,
+       282,
+       214
+      ],
+      "marks": [
+       [
+        "fill",
+        50,
+        0,
+        30,
+        30,
+        "w"
+       ],
+       [
+        "t",
+        23,
+        18,
+        "A",
+        "k",
+        38
+       ],
+       [
+        "fill",
+        44.0,
+        20,
+        34,
+        34,
+        "w"
+       ],
+       [
+        "fill",
+        54.0,
+        10,
+        34,
+        10,
+        "w"
+       ],
+       [
+        "fill",
+        78.0,
+        13,
+        10,
+        31,
+        "w"
+       ],
+       [
+        "fill",
+        44.0,
+        20,
+        34,
+        34,
+        "o"
+       ],
+       [
+        "path",
+        "M44.0,20 h34 v34 h-34 Z M44.0,20 l10,-10 h34 l-10,10 M78.0,54 l10,-10 v-34",
+        "n"
+       ],
+       [
+        "t",
+        111,
+        17,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "It stays. A has a flat top.",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -16,
+       282,
+       214
+      ],
+      "marks": [
+       [
+        "fill",
+        50,
+        0,
+        30,
+        30,
+        "w"
+       ],
+       [
+        "t",
+        23,
+        18,
+        "A",
+        "k",
+        38
+       ],
+       [
+        "fill",
+        44.0,
+        20,
+        34,
+        34,
+        "w"
+       ],
+       [
+        "fill",
+        54.0,
+        10,
+        34,
+        10,
+        "w"
+       ],
+       [
+        "fill",
+        78.0,
+        13,
+        10,
+        31,
+        "w"
+       ],
+       [
+        "fill",
+        44.0,
+        20,
+        34,
+        34,
+        "o"
+       ],
+       [
+        "path",
+        "M44.0,20 h34 v34 h-34 Z M44.0,20 l10,-10 h34 l-10,10 M78.0,54 l10,-10 v-34",
+        "n"
+       ],
+       [
+        "t",
+        119,
+        17,
+        "stays",
+        "b",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Now put the block on B. Does it stay?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -16,
+       282,
+       214
+      ],
+      "marks": [
+       [
+        "fill",
+        180,
+        0,
+        30,
+        30,
+        "w"
+       ],
+       [
+        "t",
+        153,
+        18,
+        "B",
+        "k",
+        38
+       ],
+       [
+        "fill",
+        176.0,
+        8,
+        34,
+        34,
+        "w"
+       ],
+       [
+        "fill",
+        186.0,
+        -2,
+        34,
+        10,
+        "w"
+       ],
+       [
+        "fill",
+        210.0,
+        1,
+        10,
+        31,
+        "w"
+       ],
+       [
+        "fill",
+        176.0,
+        8,
+        34,
+        34,
+        "o"
+       ],
+       [
+        "path",
+        "M176.0,8 h34 v34 h-34 Z M176.0,8 l10,-10 h34 l-10,10 M210.0,42 l10,-10 v-34",
+        "n"
+       ],
+       [
+        "t",
+        241,
+        17,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Now try C and D. Does the block stay?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       204,
+       282,
+       214
+      ],
+      "marks": [
+       [
+        "fill",
+        50,
+        216,
+        30,
+        30,
+        "w"
+       ],
+       [
+        "t",
+        23,
+        234,
+        "C",
+        "k",
+        38
+       ],
+       [
+        "fill",
+        44.0,
+        260,
+        34,
+        34,
+        "w"
+       ],
+       [
+        "fill",
+        54.0,
+        250,
+        34,
+        10,
+        "w"
+       ],
+       [
+        "fill",
+        78.0,
+        253,
+        10,
+        31,
+        "w"
+       ],
+       [
+        "fill",
+        44.0,
+        260,
+        34,
+        34,
+        "o"
+       ],
+       [
+        "path",
+        "M44.0,260 h34 v34 h-34 Z M44.0,260 l10,-10 h34 l-10,10 M78.0,294 l10,-10 v-34",
+        "n"
+       ],
+       [
+        "fill",
+        180,
+        216,
+        30,
+        30,
+        "w"
+       ],
+       [
+        "t",
+        153,
+        234,
+        "D",
+        "k",
+        38
+       ],
+       [
+        "fill",
+        176.0,
+        225,
+        34,
+        34,
+        "w"
+       ],
+       [
+        "fill",
+        186.0,
+        215,
+        34,
+        10,
+        "w"
+       ],
+       [
+        "fill",
+        210.0,
+        218,
+        10,
+        31,
+        "w"
+       ],
+       [
+        "fill",
+        176.0,
+        225,
+        34,
+        34,
+        "o"
+       ],
+       [
+        "path",
+        "M176.0,225 h34 v34 h-34 Z M176.0,225 l10,-10 h34 l-10,10 M210.0,259 l10,-10 v-34",
+        "n"
+       ],
+       [
+        "t",
+        111,
+        233,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        241,
+        233,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Point to each shape. Say its name.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at the top of A and B. Is it flat?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -16,
+       282,
+       214
+      ],
+      "marks": [
+       [
+        "ring",
+        16,
+        35,
+        98,
+        102
+       ],
+       [
+        "ring",
+        145,
+        36,
+        100,
+        100
+       ],
+       [
+        "t",
+        96,
+        20,
+        "?",
+        "k",
+        30
+       ],
+       [
+        "t",
+        226,
+        20,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "A has a flat top. B has a curved top.",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -16,
+       282,
+       214
+      ],
+      "marks": [
+       [
+        "ring",
+        16,
+        35,
+        98,
+        102
+       ],
+       [
+        "ring",
+        145,
+        36,
+        100,
+        100
+       ],
+       [
+        "t",
+        105,
+        20,
+        "flat",
+        "k",
+        25
+       ],
+       [
+        "t",
+        235,
+        20,
+        "curved",
+        "k",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the top of C and D. Is it flat?",
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       204,
+       282,
+       214
+      ],
+      "marks": [
+       [
+        "ring",
+        14,
+        278,
+        102,
+        75
+       ],
+       [
+        "ring",
+        151,
+        252,
+        88,
+        101
+       ],
+       [
+        "t",
+        96,
+        236,
+        "?",
+        "k",
+        30
+       ],
+       [
+        "t",
+        226,
+        236,
+        "?",
+        "k",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So tick each shape with a flat top.",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "w": [
+    2,
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  "box": [
+   "✓",
+   null,
+   "✓",
+   null
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the hoop for each shape.",
+  "steps": [
+   "A is a cylinder. B is a sphere. C is a cylinder.",
+   "D is a sphere. E is a sphere. F is a cylinder.",
+   "The color does not matter. Look at the shape.",
+   "So cylinders: A, C, F. Spheres: B, D, E."
+  ],
+  "why": "We sort by name. The colors can be mixed.",
+  "say": [
+   "A, C and F are cylinders.",
+   "B, D and E are spheres.",
+   "3 in each hoop."
+  ],
+  "answer": "Cylinders: A, C and F. Spheres: B, D and E.",
+  "pic": {"fp": "oh7yul", "make": [["Put 6 real shapes and 2 hoops on the table.", {"k": "own"}], ["Pick up A. What is its name?", {"k": "own", "crop": [0, -56, 918, 346.0], "marks": [["ring", 25, 39, 62, 87], ["t", 56, -26, "?", "b", 30]]}], ["It is a cylinder. Put it in this hoop.", {"k": "own", "marks": [["ring", 25, 39, 62, 87], ["path", "M584.0,89 A125,85 0 1,1 434.0,89", "y"], ["t", 450, 150, "A", "b", 40]]}], ["Now pick up D. Which hoop does it go in?", {"k": "own", "marks": [["ring", 12, 194, 88, 88], ["t", 450, 150, "A", "b", 40], ["t", 545, 150, "?", "b", 30], ["t", 785, 150, "?", "b", 30]]}]], "see": [["Point to each shape. Say its name.", {"k": "own"}], ["Look at B. What is its name?", {"k": "own", "crop": [0, -56, 918, 346.0], "marks": [["ring", 124, 41, 88, 88], ["t", 168, -26, "?", "b", 30]]}], ["It is a sphere. Write B in this hoop.", {"k": "own", "marks": [["ring", 124, 41, 88, 88], ["path", "M860.0,89 A125,85 0 1,1 710.0,89", "y"], ["t", 735, 150, "B", "b", 40]]}], ["Look at C. What is its name?", {"k": "own", "crop": [0, -56, 918, 346.0], "marks": [["ring", 249, 39, 62, 87], ["t", 735, 150, "B", "b", 40], ["t", 280, -26, "?", "b", 30]]}], ["So write each letter in its hoop.", {"k": "own", "marks": [["t", 735, 150, "B", "b", 40]]}]], "write": [{"k": "own", "crop": [0, 0, 918, 290], "marks": [["ring", 20, 33, 72, 99], ["ring", 124, 41, 88, 88], ["ring", 244, 33, 72, 99], ["t", 454, 142, "A", "b", 42], ["t", 564, 142, "C", "b", 42], ["t", 730, 142, "B", "b", 42]]}, {"k": "own", "crop": [0, 0, 918, 290], "marks": [["ring", 12, 194, 88, 88], ["ring", 124, 194, 88, 88], ["ring", 244, 186, 72, 99], ["t", 454, 142, "A", "b", 42], ["t", 564, 142, "C", "b", 42], ["t", 730, 142, "B", "b", 42]]}, {"k": "own", "crop": [0, 0, 918, 290], "marks": [["t", 454, 142, "A", "b", 42], ["t", 564, 142, "C", "b", 42], ["t", 730, 142, "B", "b", 42]]}, {"k": "own", "crop": [0, 0, 918, 290], "marks": [["t", 454, 142, "A", "b", 42], ["t", 564, 142, "C", "b", 42], ["t", 509, 200, "F", "b", 42], ["t", 730, 142, "B", "b", 42], ["t", 840, 142, "D", "b", 42], ["t", 785, 200, "E", "b", 42]]}]}
+ },
+ "wedo-2": {
+  "goal": "We find: how the shapes are sorted.",
+  "steps": [
+   "Look at the first hoop: sphere, sphere, sphere.",
+   "Look at the second hoop: cylinder, cylinder, cylinder.",
+   "The colors in each hoop are mixed.",
+   "So the shapes are sorted by name. Circle “by name”."
+  ],
+  "why": "The rule is what is the same in every hoop.",
+  "say": [
+   "All spheres here.",
+   "All cylinders here.",
+   "Sorted by name."
+  ],
+  "answer": "The shapes are sorted by name: spheres and cylinders.",
+  "pic": {
+   "fp": "1kaxan6",
+   "make": [
+    [
+     "Make 2 hoops of real shapes like this.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       542,
+       250
+      ]
+     }
+    ],
+    [
+     "Take these 2. Are the colors the same?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       542,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        55,
+        65,
+        78,
+        78
+       ],
+       [
+        "ring",
+        140.89999999999998,
+        73.10000000000001,
+        61.60000000000002,
+        61.60000000000001
+       ],
+       [
+        "t",
+        133,
+        250,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "No. One is red and one is blue.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       542,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        55,
+        65,
+        78,
+        78
+       ],
+       [
+        "ring",
+        140.89999999999998,
+        73.10000000000001,
+        61.60000000000002,
+        61.60000000000001
+       ],
+       [
+        "t",
+        133,
+        250,
+        "red, blue",
+        "k",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Feel these 2. Are the shapes the same?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       542,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        55,
+        65,
+        78,
+        78
+       ],
+       [
+        "ring",
+        140.89999999999998,
+        73.10000000000001,
+        61.60000000000002,
+        61.60000000000001
+       ],
+       [
+        "t",
+        133,
+        250,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 hoops. Name each shape.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       542,
+       250
+      ]
+     }
+    ],
+    [
+     "Look in this hoop. Are the colors the same?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       542,
+       250
+      ],
+      "marks": [
+       [
+        "path",
+        "M284,131 a125,95 0 1,0 250,0 a125,95 0 1,0 -250,0",
+        "y"
+       ],
+       [
+        "t",
+        409,
+        250,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "No. They are green, red and blue.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       542,
+       250
+      ],
+      "marks": [
+       [
+        "path",
+        "M284,131 a125,95 0 1,0 250,0 a125,95 0 1,0 -250,0",
+        "y"
+       ],
+       [
+        "t",
+        409,
+        250,
+        "green, red, blue",
+        "k",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Are the names the same in this hoop?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       542,
+       250
+      ],
+      "marks": [
+       [
+        "path",
+        "M284,131 a125,95 0 1,0 250,0 a125,95 0 1,0 -250,0",
+        "y"
+       ],
+       [
+        "t",
+        409,
+        250,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So what is the same in each hoop? Circle it.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        20,
+        542,
+        218
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "by name",
+          "by color"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how the shapes are sorted.",
+  "steps": [
+   "The second hoop has red, yellow and blue shapes. It is not one color.",
+   "The first hoop: a sphere, a cylinder and a cone. They all have a curved surface.",
+   "The second hoop: a cube, a cuboid and a pyramid. They have only flat faces.",
+   "So the rule is curved or flat. Circle “curved or flat”."
+  ],
+  "why": "The rule is what is the same in every hoop.",
+  "say": [
+   "Curved surfaces here.",
+   "Only flat faces here.",
+   "The rule is curved or flat."
+  ],
+  "answer": "The shapes are sorted by curved or flat: curved surface, then only flat faces.",
+  "pic": {
+   "fp": "eph3h0",
+   "make": [
+    [
+     "Make 2 hoops of real shapes like this.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       522,
+       245
+      ]
+     }
+    ],
+    [
+     "Take these 2. Are the colors the same?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       522,
+       245
+      ],
+      "marks": [
+       [
+        "ring",
+        56.599999999999994,
+        66.6,
+        72.0,
+        72.0
+       ],
+       [
+        "ring",
+        135.9,
+        65,
+        55.099999999999994,
+        83
+       ],
+       [
+        "t",
+        128,
+        242,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "No. One is blue and one is red.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       522,
+       245
+      ],
+      "marks": [
+       [
+        "ring",
+        56.599999999999994,
+        66.6,
+        72.0,
+        72.0
+       ],
+       [
+        "ring",
+        135.9,
+        65,
+        55.099999999999994,
+        83
+       ],
+       [
+        "t",
+        128,
+        242,
+        "blue, red",
+        "k",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Feel these 2. Is there a curved surface on both?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       522,
+       245
+      ],
+      "marks": [
+       [
+        "ring",
+        56.599999999999994,
+        66.6,
+        72.0,
+        72.0
+       ],
+       [
+        "ring",
+        135.9,
+        65,
+        55.099999999999994,
+        83
+       ],
+       [
+        "t",
+        128,
+        242,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 hoops. Name each shape.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       522,
+       245
+      ]
+     }
+    ],
+    [
+     "Look in this hoop. Are the colors the same?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       522,
+       245
+      ],
+      "marks": [
+       [
+        "path",
+        "M274,126 a120,90 0 1,0 240,0 a120,90 0 1,0 -240,0",
+        "y"
+       ],
+       [
+        "t",
+        394,
+        242,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "No. They are red, yellow and blue.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       522,
+       245
+      ],
+      "marks": [
+       [
+        "path",
+        "M274,126 a120,90 0 1,0 240,0 a120,90 0 1,0 -240,0",
+        "y"
+       ],
+       [
+        "t",
+        394,
+        242,
+        "red, yellow, blue",
+        "k",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the shapes in each hoop. Flat or curved?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       20,
+       522,
+       245
+      ],
+      "marks": [
+       [
+        "path",
+        "M8,126 a120,90 0 1,0 240,0 a120,90 0 1,0 -240,0",
+        "y"
+       ],
+       [
+        "path",
+        "M274,126 a120,90 0 1,0 240,0 a120,90 0 1,0 -240,0",
+        "y"
+       ],
+       [
+        "t",
+        128,
+        242,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        394,
+        242,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So what is the same in each hoop? Circle it.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        20,
+        522,
+        208
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "curved or flat",
+          "by color"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the shape in the wrong group.",
+  "steps": [
+   "The cubes hoop has only cubes. It is right.",
+   "Look in the cones hoop. Say each name.",
+   "One shape is not a cone. It is round all over.",
+   "So circle the sphere in the cones hoop."
+  ],
+  "why": "A sphere is not a cone. It has no point.",
+  "say": [
+   "This hoop is for cones.",
+   "A sphere is not a cone.",
+   "Circle the sphere."
+  ],
+  "answer": "The sphere is in the wrong group. It is in the cones hoop.",
+  "pic": {
+   "fp": "xpp7bl",
+   "make": [
+    [
+     "Make 2 hoops of real shapes like this.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ]
+     }
+    ],
+    [
+     "Pick up this one. Is it a cone?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        60,
+        61,
+        63,
+        71
+       ],
+       [
+        "t",
+        74,
+        149,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Yes. It is a cone. It stays.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        60,
+        61,
+        63,
+        71
+       ],
+       [
+        "t",
+        74,
+        149,
+        "cone",
+        "k",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Pick up the others here. Is each one a cone?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        128.6,
+        60.400000000000006,
+        72.0,
+        72.0
+       ],
+       [
+        "ring",
+        98,
+        135,
+        60,
+        69
+       ],
+       [
+        "t",
+        128,
+        228,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the name on each hoop.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        58,
+        3,
+        140,
+        54
+       ],
+       [
+        "ring",
+        324,
+        3,
+        140,
+        54
+       ]
+      ]
+     }
+    ],
+    [
+     "Look in this hoop. Is each one a cube?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "path",
+        "M466.0,53 A120,85 0 1,1 322.0,53",
+        "y"
+       ],
+       [
+        "t",
+        394,
+        228,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Yes. Each one is a cube.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "path",
+        "M466.0,53 A120,85 0 1,1 322.0,53",
+        "y"
+       ],
+       [
+        "t",
+        394,
+        228,
+        "yes",
+        "k",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Look in this hoop. Is each one a cone?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "path",
+        "M200.0,53 A120,85 0 1,1 56.0,53",
+        "y"
+       ],
+       [
+        "t",
+        394,
+        228,
+        "yes",
+        "k",
+        26
+       ],
+       [
+        "t",
+        128,
+        228,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the one that is not a cone.",
+     {
+      "k": "own"
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the shapes that stack.",
+  "steps": [
+   "A is a sphere. It has no flat face. It does not stack.",
+   "B is a cube. It has a flat top. It stacks.",
+   "C is a cone. It has a point at the top. It does not stack.",
+   "D is a cuboid. It has a flat top. It stacks.",
+   "So tick B and D."
+  ],
+  "why": "A block stays on a flat top.",
+  "say": [
+   "The cube stacks.",
+   "The cuboid stacks.",
+   "Tick B and D."
+  ],
+  "answer": "B, the cube, and D, the cuboid, stack.",
+  "pic": {"fp": "c88z7h", "make": [["Put 4 real shapes on a tray like this.", {"k": "own"}], ["Put a block on top of A. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 43, 0, 30, 30, "w"], ["t", 16, 18, "A", "k", 38], ["fill", 39.0, 8, 34, 34, "w"], ["fill", 49.0, -2, 34, 10, "w"], ["fill", 73.0, 1, 10, 31, "w"], ["fill", 39.0, 8, 34, 34, "o"], ["path", "M39.0,8 h34 v34 h-34 Z M39.0,8 l10,-10 h34 l-10,10 M73.0,42 l10,-10 v-34", "n"], ["t", 104, 17, "?", "b", 30]]}], ["It falls off. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["t", 98, 20, "falls", "k", 25], ["path", "M98,46 Q112,60 108,92", "b"], ["fill", 91.0, 102, 30, 30, "w"], ["fill", 101.0, 92, 30, 10, "w"], ["fill", 121.0, 95, 10, 27, "w"], ["fill", 91.0, 102, 30, 30, "o"], ["path", "M91.0,102 h30 v30 h-30 Z M91.0,102 l10,-10 h30 l-10,10 M121.0,132 l10,-10 v-30", "n"]]}], ["Now put the block on B. Does it stay?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["fill", 159, 0, 30, 30, "w"], ["t", 132, 18, "B", "k", 38], ["fill", 153.0, 18, 34, 34, "w"], ["fill", 163.0, 8, 34, 10, "w"], ["fill", 187.0, 11, 10, 31, "w"], ["fill", 153.0, 18, 34, 34, "o"], ["path", "M153.0,18 h34 v34 h-34 Z M153.0,18 l10,-10 h34 l-10,10 M187.0,52 l10,-10 v-34", "n"], ["t", 220, 17, "?", "b", 30]]}], ["Now try C and D. Does the block stay?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["fill", 43, 202, 30, 30, "w"], ["t", 16, 220, "C", "k", 38], ["fill", 39.0, 211, 34, 34, "w"], ["fill", 49.0, 201, 34, 10, "w"], ["fill", 73.0, 204, 10, 31, "w"], ["fill", 39.0, 211, 34, 34, "o"], ["path", "M39.0,211 h34 v34 h-34 Z M39.0,211 l10,-10 h34 l-10,10 M73.0,245 l10,-10 v-34", "n"], ["fill", 159, 202, 30, 30, "w"], ["t", 132, 220, "D", "k", 38], ["fill", 153.0, 241, 34, 34, "w"], ["fill", 163.0, 231, 34, 10, "w"], ["fill", 187.0, 234, 10, 31, "w"], ["fill", 153.0, 241, 34, 34, "o"], ["path", "M153.0,241 h34 v34 h-34 Z M153.0,241 l10,-10 h34 l-10,10 M187.0,275 l10,-10 v-34", "n"], ["t", 104, 219, "?", "b", 30], ["t", 220, 219, "?", "b", 30]]}]], "see": [["Point to each shape. Say its name.", {"k": "own"}], ["Look at the top of A and B. Is it flat?", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 89, 20, "?", "k", 30], ["t", 205, 20, "?", "k", 30]]}], ["B has a flat top. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 98, 20, "curved", "k", 25], ["t", 214, 20, "flat", "k", 25]]}], ["Look at the top of C and D. Is it flat?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["ring", 20, 238, 76, 85], ["ring", 130, 260, 88, 66], ["t", 89, 222, "?", "k", 30], ["t", 205, 222, "?", "k", 30]]}], ["So tick each shape with a flat top.", {"k": "own"}]], "w": [2, 2, 3, 3, 4]},
+  "box": [null, "✓", null, "✓"]
+ },
+ "youdo-7": {
+  "goal": "We find: which shapes roll and which do not roll.",
+  "steps": [
+   "D is a pyramid. It has only flat faces. It does not roll. Write D.",
+   "C is a cylinder. E is a cone. They have a curved surface.",
+   "A is a sphere. It has a curved surface.",
+   "B is a cube. F is a cuboid. They have only flat faces.",
+   "So rolls: A, C, E. Does not roll: B, D, F."
+  ],
+  "why": "A shape with a curved surface can roll. A shape with only flat faces does not roll.",
+  "say": [
+   "A, C and E roll.",
+   "B, D and F do not roll."
+  ],
+  "answer": "Rolls: A, C and E. Does not roll: B, D and F.",
+  "pic": {
+   "fp": "1lwmh67",
+   "make": [
+    [
+     "Put 6 real shapes and 2 hoops on the table.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Push A. Does it roll?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       -56,
+       918,
+       346.0
+      ],
+      "marks": [
+       [
+        "ring",
+        12,
+        41,
+        88,
+        88
+       ],
+       [
+        "t",
+        56,
+        -26,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "A rolls. Put it in this hoop.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        12,
+        41,
+        88,
+        88
+       ],
+       [
+        "path",
+        "M584.0,89 A125,85 0 1,1 434.0,89",
+        "y"
+       ],
+       [
+        "t",
+        450,
+        150,
+        "A",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "Now push B. Which hoop does it go in?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        124.5,
+        40,
+        86.5,
+        90
+       ],
+       [
+        "t",
+        450,
+        150,
+        "A",
+        "b",
+        40
+       ],
+       [
+        "t",
+        545,
+        150,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        785,
+        150,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Point to each shape. Say its name.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at D. Flat faces or a curved surface?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        11,
+        201,
+        90,
+        82
+       ],
+       [
+        "t",
+        56,
+        316,
+        "?",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       918.0,
+       346
+      ]
+     }
+    ],
+    [
+     "Only flat faces. It does not roll. Write D here.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        11,
+        201,
+        90,
+        82
+       ],
+       [
+        "path",
+        "M860.0,89 A125,85 0 1,1 710.0,89",
+        "y"
+       ],
+       [
+        "t",
+        735,
+        150,
+        "D",
+        "b",
+        40
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at C and E. Flat or curved?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       -56,
+       918,
+       402
+      ],
+      "marks": [
+       [
+        "ring",
+        249,
+        39,
+        62,
+        87
+       ],
+       [
+        "ring",
+        129,
+        194,
+        78,
+        88
+       ],
+       [
+        "t",
+        735,
+        150,
+        "D",
+        "b",
+        40
+       ],
+       [
+        "t",
+        280,
+        -26,
+        "?",
+        "b",
+        30
+       ],
+       [
+        "t",
+        168,
+        316,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So write each letter in its hoop.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        735,
+        150,
+        "D",
+        "b",
+        40
+       ]
+      ]
+     }
+    ]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4,
+    4
+   ],
+   "write": [
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      918,
+      290
+     ],
+     "marks": [
+      [
+       "ring",
+       11,
+       201,
+       90,
+       82
+      ],
+      [
+       "t",
+       840,
+       142,
+       "D",
+       "b",
+       42
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      918,
+      290
+     ],
+     "marks": [
+      [
+       "ring",
+       244,
+       33,
+       72,
+       99
+      ],
+      [
+       "ring",
+       129,
+       194,
+       78,
+       88
+      ],
+      [
+       "t",
+       564,
+       142,
+       "C",
+       "b",
+       42
+      ],
+      [
+       "t",
+       509,
+       200,
+       "E",
+       "b",
+       42
+      ],
+      [
+       "t",
+       840,
+       142,
+       "D",
+       "b",
+       42
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      918,
+      290
+     ],
+     "marks": [
+      [
+       "ring",
+       12,
+       41,
+       88,
+       88
+      ],
+      [
+       "t",
+       454,
+       142,
+       "A",
+       "b",
+       42
+      ],
+      [
+       "t",
+       564,
+       142,
+       "C",
+       "b",
+       42
+      ],
+      [
+       "t",
+       509,
+       200,
+       "E",
+       "b",
+       42
+      ],
+      [
+       "t",
+       840,
+       142,
+       "D",
+       "b",
+       42
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      918,
+      290
+     ],
+     "marks": [
+      [
+       "ring",
+       122,
+       38,
+       92,
+       94
+      ],
+      [
+       "ring",
+       235,
+       212,
+       90,
+       72
+      ],
+      [
+       "t",
+       454,
+       142,
+       "A",
+       "b",
+       42
+      ],
+      [
+       "t",
+       564,
+       142,
+       "C",
+       "b",
+       42
+      ],
+      [
+       "t",
+       509,
+       200,
+       "E",
+       "b",
+       42
+      ],
+      [
+       "t",
+       840,
+       142,
+       "D",
+       "b",
+       42
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      918,
+      290
+     ],
+     "marks": [
+      [
+       "t",
+       454,
+       142,
+       "A",
+       "b",
+       42
+      ],
+      [
+       "t",
+       564,
+       142,
+       "C",
+       "b",
+       42
+      ],
+      [
+       "t",
+       509,
+       200,
+       "E",
+       "b",
+       42
+      ],
+      [
+       "t",
+       730,
+       142,
+       "B",
+       "b",
+       42
+      ],
+      [
+       "t",
+       840,
+       142,
+       "D",
+       "b",
+       42
+      ],
+      [
+       "t",
+       785,
+       200,
+       "F",
+       "b",
+       42
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: can a cylinder stack?",
+  "steps": [
+   "A cylinder has a curved surface. It rolls.",
+   "It also has 2 flat faces: the top and the bottom.",
+   "A block stays on a flat top.",
+   "So Yes. A cylinder can stack too. Circle Yes."
+  ],
+  "why": "One shape can fit 2 rules. The curved surface rolls and the flat faces stack.",
+  "say": [
+   "The curved surface rolls.",
+   "The flat faces stack.",
+   "Yes, it can stack too."
+  ],
+  "answer": "Yes. It has 2 flat faces, so it can stack.",
+  "pic": {
+   "fp": "rbpyyo",
+   "make": [
+    [
+     "Take a real can. It is a cylinder.",
+     {
+      "k": "own",
+      "crop": [
+       -70,
+       -50,
+       231,
+       200
+      ]
+     }
+    ],
+    [
+     "Lay it down. Push it. Does it roll?",
+     {
+      "k": "own",
+      "crop": [
+       -70,
+       -50,
+       231,
+       200
+      ],
+      "marks": [
+       [
+        "fill",
+        -70,
+        -50,
+        231,
+        200,
+        "w"
+       ],
+       [
+        "fill",
+        16.0,
+        20,
+        20.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        16.0,
+        20,
+        20.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        9.1,
+        23,
+        33.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        9.1,
+        23,
+        33.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        4.7,
+        26,
+        42.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        4.7,
+        26,
+        42.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        1.4,
+        29,
+        49.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        1.4,
+        29,
+        49.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -1.1,
+        32,
+        55.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -1.1,
+        32,
+        55.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -3.2,
+        35,
+        60.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -3.2,
+        35,
+        60.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -4.8,
+        38,
+        65.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -4.8,
+        38,
+        65.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.0,
+        41,
+        69.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.0,
+        41,
+        69.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.9,
+        44,
+        73.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.9,
+        44,
+        73.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.6,
+        47,
+        77.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.6,
+        47,
+        77.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.9,
+        50,
+        81.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.9,
+        50,
+        81.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -8.0,
+        53,
+        84.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -8.0,
+        53,
+        84.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.8,
+        56,
+        86.9,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.8,
+        56,
+        86.9,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.4,
+        59,
+        88.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.4,
+        59,
+        88.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.6,
+        62,
+        89.4,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.6,
+        62,
+        89.4,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -5.6,
+        65,
+        89.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -5.6,
+        65,
+        89.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -4.3,
+        68,
+        89.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -4.3,
+        68,
+        89.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -2.5,
+        71,
+        88.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -2.5,
+        71,
+        88.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -0.3,
+        74,
+        86.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -0.3,
+        74,
+        86.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        2.4,
+        77,
+        83.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        2.4,
+        77,
+        83.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        5.7,
+        80,
+        80.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        5.7,
+        80,
+        80.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        8.9,
+        83,
+        76.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        8.9,
+        83,
+        76.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        12.2,
+        86,
+        72.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        12.2,
+        86,
+        72.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        15.4,
+        89,
+        68.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        15.4,
+        89,
+        68.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.7,
+        92,
+        63.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.7,
+        92,
+        63.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        21.9,
+        95,
+        58.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        21.9,
+        95,
+        58.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        25.2,
+        98,
+        53.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        25.2,
+        98,
+        53.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        28.4,
+        101,
+        47.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        28.4,
+        101,
+        47.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        32.0,
+        104,
+        40.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        32.0,
+        104,
+        40.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        37.0,
+        107,
+        30.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        37.0,
+        107,
+        30.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        43.8,
+        110,
+        16.4,
+        2,
+        "p"
+       ],
+       [
+        "fill",
+        43.8,
+        110,
+        16.4,
+        2,
+        "p"
+       ],
+       [
+        "fill",
+        42.0,
+        44,
+        20.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        35.1,
+        47,
+        33.8,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        30.7,
+        50,
+        42.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        27.4,
+        53,
+        49.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        24.9,
+        56,
+        54.2,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        22.8,
+        59,
+        58.3,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        21.2,
+        62,
+        61.5,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        20.0,
+        65,
+        64.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        19.1,
+        68,
+        65.8,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.4,
+        71,
+        67.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.1,
+        74,
+        67.8,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.0,
+        77,
+        68.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.2,
+        80,
+        67.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.6,
+        83,
+        66.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        19.4,
+        86,
+        65.3,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        20.4,
+        89,
+        63.2,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        21.7,
+        92,
+        60.5,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        23.5,
+        95,
+        57.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        25.7,
+        98,
+        52.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        28.4,
+        101,
+        47.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        32.0,
+        104,
+        40.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        37.0,
+        107,
+        30.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        43.8,
+        110,
+        16.4,
+        2,
+        "w"
+       ],
+       [
+        "fill",
+        42.0,
+        44,
+        20.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        35.1,
+        47,
+        33.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        30.7,
+        50,
+        42.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        27.4,
+        53,
+        49.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        24.9,
+        56,
+        54.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        22.8,
+        59,
+        58.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        21.2,
+        62,
+        61.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        20.0,
+        65,
+        64.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        19.1,
+        68,
+        65.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.4,
+        71,
+        67.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.1,
+        74,
+        67.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.0,
+        77,
+        68.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.2,
+        80,
+        67.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.6,
+        83,
+        66.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        19.4,
+        86,
+        65.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        20.4,
+        89,
+        63.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        21.7,
+        92,
+        60.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        23.5,
+        95,
+        57.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        25.7,
+        98,
+        52.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        28.4,
+        101,
+        47.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        32.0,
+        104,
+        40.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        37.0,
+        107,
+        30.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        43.8,
+        110,
+        16.4,
+        2,
+        "p"
+       ],
+       [
+        "path",
+        "M75.1,53.0 l-26,-24 A34,34 0 0 0 2.9,79.0 L28.9,103.0",
+        "k"
+       ],
+       [
+        "path",
+        "M18,78 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0",
+        "k"
+       ],
+       [
+        "line",
+        -60,
+        115,
+        150,
+        115,
+        "k"
+       ],
+       [
+        "arrow",
+        108,
+        76,
+        140,
+        76,
+        "b"
+       ],
+       [
+        "t",
+        126,
+        46,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Yes. The curved surface rolls.",
+     {
+      "k": "own",
+      "crop": [
+       -70,
+       -50,
+       231,
+       200
+      ],
+      "marks": [
+       [
+        "fill",
+        -70,
+        -50,
+        231,
+        200,
+        "w"
+       ],
+       [
+        "fill",
+        16.0,
+        20,
+        20.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        16.0,
+        20,
+        20.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        9.1,
+        23,
+        33.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        9.1,
+        23,
+        33.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        4.7,
+        26,
+        42.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        4.7,
+        26,
+        42.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        1.4,
+        29,
+        49.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        1.4,
+        29,
+        49.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -1.1,
+        32,
+        55.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -1.1,
+        32,
+        55.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -3.2,
+        35,
+        60.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -3.2,
+        35,
+        60.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -4.8,
+        38,
+        65.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -4.8,
+        38,
+        65.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.0,
+        41,
+        69.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.0,
+        41,
+        69.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.9,
+        44,
+        73.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.9,
+        44,
+        73.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.6,
+        47,
+        77.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.6,
+        47,
+        77.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.9,
+        50,
+        81.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.9,
+        50,
+        81.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -8.0,
+        53,
+        84.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -8.0,
+        53,
+        84.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.8,
+        56,
+        86.9,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.8,
+        56,
+        86.9,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.4,
+        59,
+        88.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -7.4,
+        59,
+        88.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.6,
+        62,
+        89.4,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -6.6,
+        62,
+        89.4,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -5.6,
+        65,
+        89.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -5.6,
+        65,
+        89.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -4.3,
+        68,
+        89.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -4.3,
+        68,
+        89.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -2.5,
+        71,
+        88.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -2.5,
+        71,
+        88.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -0.3,
+        74,
+        86.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        -0.3,
+        74,
+        86.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        2.4,
+        77,
+        83.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        2.4,
+        77,
+        83.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        5.7,
+        80,
+        80.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        5.7,
+        80,
+        80.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        8.9,
+        83,
+        76.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        8.9,
+        83,
+        76.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        12.2,
+        86,
+        72.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        12.2,
+        86,
+        72.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        15.4,
+        89,
+        68.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        15.4,
+        89,
+        68.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.7,
+        92,
+        63.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.7,
+        92,
+        63.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        21.9,
+        95,
+        58.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        21.9,
+        95,
+        58.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        25.2,
+        98,
+        53.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        25.2,
+        98,
+        53.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        28.4,
+        101,
+        47.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        28.4,
+        101,
+        47.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        32.0,
+        104,
+        40.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        32.0,
+        104,
+        40.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        37.0,
+        107,
+        30.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        37.0,
+        107,
+        30.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        43.8,
+        110,
+        16.4,
+        2,
+        "p"
+       ],
+       [
+        "fill",
+        43.8,
+        110,
+        16.4,
+        2,
+        "p"
+       ],
+       [
+        "fill",
+        42.0,
+        44,
+        20.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        35.1,
+        47,
+        33.8,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        30.7,
+        50,
+        42.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        27.4,
+        53,
+        49.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        24.9,
+        56,
+        54.2,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        22.8,
+        59,
+        58.3,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        21.2,
+        62,
+        61.5,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        20.0,
+        65,
+        64.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        19.1,
+        68,
+        65.8,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.4,
+        71,
+        67.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.1,
+        74,
+        67.8,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.0,
+        77,
+        68.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.2,
+        80,
+        67.6,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        18.6,
+        83,
+        66.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        19.4,
+        86,
+        65.3,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        20.4,
+        89,
+        63.2,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        21.7,
+        92,
+        60.5,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        23.5,
+        95,
+        57.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        25.7,
+        98,
+        52.7,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        28.4,
+        101,
+        47.1,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        32.0,
+        104,
+        40.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        37.0,
+        107,
+        30.0,
+        3,
+        "w"
+       ],
+       [
+        "fill",
+        43.8,
+        110,
+        16.4,
+        2,
+        "w"
+       ],
+       [
+        "fill",
+        42.0,
+        44,
+        20.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        35.1,
+        47,
+        33.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        30.7,
+        50,
+        42.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        27.4,
+        53,
+        49.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        24.9,
+        56,
+        54.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        22.8,
+        59,
+        58.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        21.2,
+        62,
+        61.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        20.0,
+        65,
+        64.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        19.1,
+        68,
+        65.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.4,
+        71,
+        67.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.1,
+        74,
+        67.8,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.0,
+        77,
+        68.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.2,
+        80,
+        67.6,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        18.6,
+        83,
+        66.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        19.4,
+        86,
+        65.3,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        20.4,
+        89,
+        63.2,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        21.7,
+        92,
+        60.5,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        23.5,
+        95,
+        57.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        25.7,
+        98,
+        52.7,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        28.4,
+        101,
+        47.1,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        32.0,
+        104,
+        40.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        37.0,
+        107,
+        30.0,
+        3,
+        "p"
+       ],
+       [
+        "fill",
+        43.8,
+        110,
+        16.4,
+        2,
+        "p"
+       ],
+       [
+        "path",
+        "M75.1,53.0 l-26,-24 A34,34 0 0 0 2.9,79.0 L28.9,103.0",
+        "k"
+       ],
+       [
+        "path",
+        "M18,78 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0",
+        "k"
+       ],
+       [
+        "line",
+        -60,
+        115,
+        150,
+        115,
+        "k"
+       ],
+       [
+        "arrow",
+        108,
+        76,
+        140,
+        76,
+        "b"
+       ],
+       [
+        "t",
+        118,
+        46,
+        "rolls",
+        "b",
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Stand it up. Put a block on it. Does it stay?",
+     {
+      "k": "own",
+      "crop": [
+       -70,
+       -50,
+       231,
+       200
+      ],
+      "marks": [
+       [
+        "fill",
+        22.0,
+        -16,
+        40,
+        40,
+        "w"
+       ],
+       [
+        "fill",
+        32.0,
+        -26,
+        40,
+        10,
+        "w"
+       ],
+       [
+        "fill",
+        62.0,
+        -23,
+        10,
+        37,
+        "w"
+       ],
+       [
+        "fill",
+        22.0,
+        -16,
+        40,
+        40,
+        "o"
+       ],
+       [
+        "path",
+        "M22.0,-16 h40 v40 h-40 Z M22.0,-16 l10,-10 h40 l-10,10 M62.0,24 l10,-10 v-40",
+        "n"
+       ],
+       [
+        "t",
+        100,
+        0,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the cylinder. Trace the curved surface.",
+     {
+      "k": "own",
+      "crop": [
+       -70,
+       -50,
+       231,
+       200
+      ],
+      "marks": [
+       [
+        "path",
+        "M6,19.5 V109.7 A39.6,13.5 0 0 0 85.2,109.7 V19.5",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Trace the top. Is it flat or curved?",
+     {
+      "k": "own",
+      "crop": [
+       -70,
+       -50,
+       231,
+       200
+      ],
+      "marks": [
+       [
+        "path",
+        "M6,19.5 a39.6,13.5 0 1,0 79.2,0 a39.6,13.5 0 1,0 -79.2,0",
+        "r"
+       ],
+       [
+        "t",
+        110,
+        19,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "The top is flat.",
+     {
+      "k": "own",
+      "crop": [
+       -70,
+       -50,
+       231,
+       200
+      ],
+      "marks": [
+       [
+        "path",
+        "M6,19.5 a39.6,13.5 0 1,0 79.2,0 a39.6,13.5 0 1,0 -79.2,0",
+        "r"
+       ],
+       [
+        "t",
+        114,
+        19,
+        "flat",
+        "k",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Think: does a block stay on a flat top?",
+     {
+      "k": "own",
+      "crop": [
+       -70,
+       -50,
+       231,
+       200
+      ],
+      "marks": [
+       [
+        "fill",
+        22.0,
+        -16,
+        40,
+        40,
+        "w"
+       ],
+       [
+        "fill",
+        32.0,
+        -26,
+        40,
+        10,
+        "w"
+       ],
+       [
+        "fill",
+        62.0,
+        -23,
+        10,
+        37,
+        "w"
+       ],
+       [
+        "fill",
+        22.0,
+        -16,
+        40,
+        40,
+        "o"
+       ],
+       [
+        "path",
+        "M22.0,-16 h40 v40 h-40 Z M22.0,-16 l10,-10 h40 l-10,10 M62.0,24 l10,-10 v-40",
+        "n"
+       ],
+       [
+        "t",
+        114,
+        19,
+        "flat",
+        "k",
+        30
+       ],
+       [
+        "t",
+        100,
+        -18,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So can it stack too? Circle Yes or No.",
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Yes",
+          "No"
+         ]
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the odd one out.",
+  "steps": [
+   "Name each shape: cube, cube, cube, cylinder.",
+   "3 shapes are cubes. Look for the one that is not a cube.",
+   "So the cylinder is the odd one out. Circle the 4th shape."
+  ],
+  "why": "The other 3 shapes are cubes.",
+  "say": [
+   "Cube, cube, cube, cylinder.",
+   "3 are cubes.",
+   "The cylinder is different."
+  ],
+  "answer": "The cylinder, the 4th shape",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      61,
+      114,
+      "cube",
+      "k",
+      24
+     ],
+     [
+      "t",
+      184,
+      114,
+      "cube",
+      "k",
+      24
+     ],
+     [
+      "t",
+      307,
+      114,
+      "cube",
+      "k",
+      24
+     ],
+     [
+      "t",
+      431,
+      114,
+      "cylinder",
+      "k",
+      24
+     ]
+    ],
+    "crop": [
+     0,
+     -4,
+     492,
+     136
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      10,
+      0,
+      348,
+      128
+     ],
+     [
+      "t",
+      61,
+      114,
+      "cube",
+      "k",
+      24
+     ],
+     [
+      "t",
+      184,
+      114,
+      "cube",
+      "k",
+      24
+     ],
+     [
+      "t",
+      307,
+      114,
+      "cube",
+      "k",
+      24
+     ],
+     [
+      "t",
+      431,
+      114,
+      "cylinder",
+      "k",
+      24
+     ]
+    ],
+    "crop": [
+     0,
+     -4,
+     492,
+     136
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      376,
+      -2,
+      110,
+      130
+     ],
+     [
+      "t",
+      61,
+      114,
+      "cube",
+      "k",
+      24
+     ],
+     [
+      "t",
+      184,
+      114,
+      "cube",
+      "k",
+      24
+     ],
+     [
+      "t",
+      307,
+      114,
+      "cube",
+      "k",
+      24
+     ],
+     [
+      "t",
+      431,
+      114,
+      "cylinder",
+      "k",
+      24
+     ]
+    ],
+    "crop": [
+     0,
+     -4,
+     492,
+     136
+    ]
+   }
+  ],
+  "pic": {
+   "fp": "t0j5e",
+   "make": [
+    [
+     "Put out 4 real solids like these.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       -4,
+       492,
+       136
+      ]
+     }
+    ],
+    [
+     "Pick up the first one. Feel a face. Is it flat or curved?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M28,75.4 L69.1,85 L69.1,40 L28,30.4 Z",
+        "r"
+       ],
+       [
+        "t",
+        61,
+        114,
+        "?",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       492,
+       136
+      ]
+     }
+    ],
+    [
+     "It is flat. Feel the others. Is a face flat? Is one curved?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M151,75.4 L192.1,85 L192.1,40 L151,30.4 Z",
+        "r"
+       ],
+       [
+        "path",
+        "M274,75.4 L315.1,85 L315.1,40 L274,30.4 Z",
+        "r"
+       ],
+       [
+        "path",
+        "M405.5,18.6 V76 A25.2,8.6 0 0 0 455.9,76 V18.6",
+        "r"
+       ],
+       [
+        "t",
+        61,
+        114,
+        "flat",
+        "k",
+        24
+       ],
+       [
+        "t",
+        184,
+        114,
+        "?",
+        "b",
+        24
+       ],
+       [
+        "t",
+        307,
+        114,
+        "?",
+        "b",
+        24
+       ],
+       [
+        "t",
+        431,
+        114,
+        "?",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       492,
+       136
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Point to each shape. Say its name.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        61,
+        114,
+        "?",
+        "b",
+        24
+       ],
+       [
+        "t",
+        184,
+        114,
+        "?",
+        "b",
+        24
+       ],
+       [
+        "t",
+        307,
+        114,
+        "?",
+        "b",
+        24
+       ],
+       [
+        "t",
+        431,
+        114,
+        "?",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       492,
+       136
+      ]
+     }
+    ],
+    [
+     "The first shape is a cube. Is the next one a cube too?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M28,75.4 L69.1,85 L69.1,40 L28,30.4 Z",
+        "r"
+       ],
+       [
+        "path",
+        "M151,75.4 L192.1,85 L192.1,40 L151,30.4 Z",
+        "r"
+       ],
+       [
+        "t",
+        61,
+        114,
+        "cube",
+        "k",
+        24
+       ],
+       [
+        "t",
+        184,
+        114,
+        "?",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       492,
+       136
+      ]
+     }
+    ],
+    [
+     "Look at the last 2 shapes. Look at the faces.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M274,75.4 L315.1,85 L315.1,40 L274,30.4 Z",
+        "r"
+       ],
+       [
+        "path",
+        "M405.5,18.6 V76 A25.2,8.6 0 0 0 455.9,76 V18.6",
+        "r"
+       ],
+       [
+        "t",
+        61,
+        114,
+        "cube",
+        "k",
+        24
+       ],
+       [
+        "t",
+        184,
+        114,
+        "cube",
+        "k",
+        24
+       ],
+       [
+        "t",
+        307,
+        114,
+        "?",
+        "b",
+        24
+       ],
+       [
+        "t",
+        431,
+        114,
+        "?",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       -4,
+       492,
+       136
+      ]
+     }
+    ],
+    [
+     "So circle the shape that is not like the others.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       -4,
+       492,
+       136
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: which shapes are spheres and which are cylinders.",
+  "steps": [
+   "Look at each shape. Balls are spheres. Cans are cylinders.",
+   "A and C are spheres. Write A and C in spheres.",
+   "B and D are cylinders. Write B and D in cylinders.",
+   "So spheres: A, C. Cylinders: B, D."
+  ],
+  "why": "A sphere is round all over. A cylinder has 2 flat circles.",
+  "say": [
+   "I name each shape.",
+   "A and C are spheres.",
+   "B and D are cylinders."
+  ],
+  "answer": "Spheres: A, C. Cylinders: B, D.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      8,
+      32,
+      72,
+      112
+     ],
+     [
+      "ring",
+      184,
+      32,
+      72,
+      112
+     ],
+     [
+      "t",
+      495,
+      104,
+      "A   C",
+      "b",
+      40
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      96,
+      32,
+      72,
+      112
+     ],
+     [
+      "ring",
+      272,
+      32,
+      72,
+      112
+     ],
+     [
+      "t",
+      495,
+      104,
+      "A   C",
+      "b",
+      40
+     ],
+     [
+      "t",
+      731,
+      104,
+      "B   D",
+      "b",
+      40
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      495,
+      104,
+      "A   C",
+      "b",
+      40
+     ],
+     [
+      "t",
+      731,
+      104,
+      "B   D",
+      "b",
+      40
+     ]
+    ]
+   }
+  ],
+  "pic": {
+   "fp": "oh7yul",
+   "make": [
+    [
+     "Put out 2 hoops. Take a ball and a can.",
+     [
+      {
+       "k": "own"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "em",
+          "⚽",
+          "ball",
+          80
+         ],
+         [
+          "em",
+          "🥫",
+          "can",
+          80
+         ],
+         {
+          "gap": 60
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "A sphere is like a ball. A cylinder is like a can.",
+     [
+      {
+       "k": "own",
+       "crop": [
+        382,
+        0,
+        462,
+        178
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "sol",
+          "sphere",
+          "sphere"
+         ],
+         [
+          "sol",
+          "cylinder",
+          "cylinder"
+         ],
+         {
+          "gap": 90
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Take A. Is it like the ball or the can? Which hoop?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M16,105 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+         "r"
+        ]
+       ],
+       "crop": [
+        0,
+        30,
+        350,
+        150
+       ],
+       "h": 230
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         495,
+         112,
+         "?",
+         "b",
+         30
+        ],
+        [
+         "t",
+         731,
+         112,
+         "?",
+         "b",
+         30
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "It is like the ball. Put it here. Now take B. Which hoop?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M112,79.9 a20.2,6.9 0 1,0 40.4,0 a20.2,6.9 0 1,0 -40.4,0 M112,79.9 V125.8 A20.2,6.9 0 0 0 152.4,125.8 V79.9",
+         "r"
+        ]
+       ],
+       "crop": [
+        0,
+        30,
+        350,
+        150
+       ],
+       "h": 230
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         450,
+         106,
+         "A",
+         "b",
+         38
+        ],
+        [
+         "t",
+         731,
+         112,
+         "?",
+         "b",
+         30
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the names: spheres, cylinders. Look at A, B, C and D.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at A. Trace it. Is it round all over?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M16,105 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0",
+         "r"
+        ],
+        [
+         "t",
+         44,
+         162,
+         "?",
+         "b",
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        30,
+        350,
+        150
+       ],
+       "h": 230
+      },
+      {
+       "k": "own"
+      }
+     ]
+    ],
+    [
+     "Yes. A is a sphere. Write A here. Now look at B.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M112,79.9 a20.2,6.9 0 1,0 40.4,0 a20.2,6.9 0 1,0 -40.4,0 M112,79.9 V125.8 A20.2,6.9 0 0 0 152.4,125.8 V79.9",
+         "r"
+        ],
+        [
+         "t",
+         132,
+         162,
+         "?",
+         "b",
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        30,
+        350,
+        150
+       ],
+       "h": 230
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         450,
+         106,
+         "A",
+         "b",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B has 2 flat circles. It is a cylinder. Write B here.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M112,79.9 a20.2,6.9 0 1,0 40.4,0 a20.2,6.9 0 1,0 -40.4,0 M112,79.9 V125.8 A20.2,6.9 0 0 0 152.4,125.8 V79.9",
+         "r"
+        ]
+       ],
+       "crop": [
+        0,
+        30,
+        350,
+        150
+       ],
+       "h": 230
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         450,
+         106,
+         "A",
+         "b",
+         38
+        ],
+        [
+         "t",
+         686,
+         106,
+         "B",
+         "b",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So look at C and D. Write each letter in its hoop.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         220,
+         162,
+         "?",
+         "r",
+         30
+        ],
+        [
+         "t",
+         308,
+         162,
+         "?",
+         "r",
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        30,
+        350,
+        150
+       ],
+       "h": 230
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         450,
+         106,
+         "A",
+         "b",
+         38
+        ],
+        [
+         "t",
+         686,
+         106,
+         "B",
+         "b",
+         38
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the shape in the wrong group.",
+  "steps": [
+   "The spheres hoop has only spheres. It is right.",
+   "Look in the cylinders hoop. Say each name.",
+   "One shape is not a cylinder. It has a point.",
+   "So circle the cone in the cylinders hoop."
+  ],
+  "why": "A cone is not a cylinder. It has a point.",
+  "say": [
+   "This hoop is for cylinders.",
+   "A cone is not a cylinder.",
+   "Circle the cone."
+  ],
+  "answer": "The cone is in the wrong group. It is in the cylinders hoop.",
+  "pic": {
+   "fp": "xpp7bl",
+   "make": [
+    [
+     "Make 2 hoops of real shapes like this.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ]
+     }
+    ],
+    [
+     "Pick up this one. Is it a cylinder?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        327,
+        56,
+        61,
+        81
+       ],
+       [
+        "t",
+        394,
+        228,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Yes. It is a cylinder. It stays.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        327,
+        56,
+        61,
+        81
+       ],
+       [
+        "t",
+        394,
+        228,
+        "cylinder",
+        "k",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Pick up the others here. Is each one a cylinder?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        397,
+        58,
+        67,
+        77
+       ],
+       [
+        "ring",
+        363.5,
+        129,
+        61,
+        81
+       ],
+       [
+        "t",
+        394,
+        228,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the name on each hoop.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "ring",
+        54,
+        3,
+        148,
+        54
+       ],
+       [
+        "ring",
+        305,
+        3,
+        178,
+        54
+       ]
+      ]
+     }
+    ],
+    [
+     "Look in this hoop. Is each one a sphere?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "path",
+        "M200,53 A120,85 0 1,1 56,53",
+        "y"
+       ],
+       [
+        "t",
+        128,
+        228,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Yes. Each one is a sphere.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "path",
+        "M200,53 A120,85 0 1,1 56,53",
+        "y"
+       ],
+       [
+        "t",
+        128,
+        228,
+        "yes",
+        "k",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Look in this hoop. Is each one a cylinder?",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       0,
+       522,
+       250
+      ],
+      "marks": [
+       [
+        "path",
+        "M466,53 A120,85 0 1,1 322,53",
+        "y"
+       ],
+       [
+        "t",
+        128,
+        228,
+        "yes",
+        "k",
+        26
+       ],
+       [
+        "t",
+        394,
+        228,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the one that is not a cylinder.",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "first": true,
+   "write": [
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      522,
+      250
+     ],
+     "marks": [
+      [
+       "path",
+       "M200,53 A120,85 0 1,1 56,53",
+       "y"
+      ],
+      [
+       "t",
+       128,
+       228,
+       "yes",
+       "k",
+       26
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      522,
+      250
+     ],
+     "marks": [
+      [
+       "path",
+       "M466,53 A120,85 0 1,1 322,53",
+       "y"
+      ],
+      [
+       "t",
+       394,
+       228,
+       "?",
+       "b",
+       30
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      522,
+      250
+     ],
+     "marks": [
+      [
+       "path",
+       "M466,53 A120,85 0 1,1 322,53",
+       "y"
+      ],
+      [
+       "t",
+       394,
+       228,
+       "?",
+       "b",
+       30
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      0,
+      0,
+      522,
+      250
+     ],
+     "marks": [
+      [
+       "ring",
+       397,
+       58,
+       67,
+       77,
+       "b"
+      ]
+     ]
+    }
+   ]
+  }
  }
 }

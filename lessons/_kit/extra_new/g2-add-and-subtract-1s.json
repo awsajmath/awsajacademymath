@@ -1,0 +1,516 @@
+{
+ "id": "G2_Add_and_subtract_1s",
+ "module": "g2_add_and_subtract_1s",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Find the missing numbers.\", work=frs(\"759 − {B} = 753\", \"231 + {B} = 238\"), a=\"6 · 7\", wide=True)",
+   "guide": "<h4>Introduce</h4><p>In this problem we find missing numbers.</p><h4>Teaching point</h4><p>759 to 753: the ones went from 9 to 3, so we took 6. 231 to 238: 1 to 8, so we added 7.</p><h4>How to do it</h4><ol><li>Look at the ones digits.</li><li>9 − ? = 3, so 6.</li><li>1 + ? = 8, so 7.</li></ol><h4>ELL access</h4><p>Students say: “I look at / the *ones digits*. | 9 − [6] = 3, / so 759 − [6] = 753. / 231 + [7] = 238.”</p><h4>Tier 2-3 access</h4><p>Fewer: do 231 + ? = 238 only. Give the fact: 1 + 7 = 8.</p><h4>Watch for</h4><p>Writing 753 or 238. Response: “The box is the amount that changed.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 750, &quot;to&quot;: 760, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [759, 753]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 230, &quot;to&quot;: 240, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [231, 238]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 759 with place value counters.</li><li>Count the one counters you take away to make 753.</li><li>Build 231 with place value counters.</li><li>Count the one counters you add to make 238.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;digits&quot;: 759, &quot;k&quot;: &quot;pvchart&quot;}, {&quot;digits&quot;: 231, &quot;k&quot;: &quot;pvchart&quot;}]\"></div><h5>Visual</h5><ol><li>Jump back 1 at a time from 759 to 753.</li><li>Count the jumps.</li><li>Jump forward 1 at a time from 231 to 238.</li><li>Count the jumps.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 750, &quot;to&quot;: 760, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [759, 753]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 230, &quot;to&quot;: 240, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [231, 238]}]\"></div><h5>Teacher words</h5><p>“The missing number is how many ones changed.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;digits&quot;: 759, &quot;k&quot;: &quot;pvchart&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 750, &quot;to&quot;: 760, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [759, 753]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 759, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ and ....&quot;, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;4 and ___.&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says them (or holds up the number cards): 6 \\u00b7 7&quot;, &quot;tool&quot;: {&quot;digits&quot;: 759, &quot;k&quot;: &quot;pvchart&quot;}, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers in 759 − ? = 753 and 231 + ? = 238.",
+    "steps": [
+     "Only the ones digits change. Look at them.",
+     "Jump back 6 from 759. You land on 753.",
+     "Jump on 7 from 231. You land on 238.",
+     "So 759 − 6 = 753 and 231 + 7 = 238."
+    ],
+    "why": "Only the ones digits change, so the missing numbers are ones.",
+    "say": [
+     "Look at the ones digits.",
+     "759 − 6 = 753.",
+     "231 + 7 = 238."
+    ],
+    "answer": "The missing numbers are 6 and 7.",
+    "ask": "Find the missing numbers. // 759 − [6] = 753     231 + [7] = 238",
+    "pic": {
+     "fp": "1ii8ju0",
+     "first": true,
+     "make": [
+      [
+       "Put down 9 counters. These are the ones in 759.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            9,
+            "r"
+           ]
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Take away ones until 3 are left. How many did you take away?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            9,
+            "r"
+           ]
+          ],
+          {
+           "x": 6
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now put down 1 counter. Add more until you have 8. How many did you add?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            1,
+            "r"
+           ],
+           [
+            7,
+            "b"
+           ]
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Start at 759. We want to land on 753.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          750,
+          760,
+          1,
+          {
+           "l": 1,
+           "j": [],
+           "m": {
+            "759": "r",
+            "753": "b"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump back in 1s. Count the jumps.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          750,
+          760,
+          1,
+          {
+           "l": 1,
+           "j": [
+            [
+             759,
+             758,
+             "1",
+             1
+            ],
+            [
+             758,
+             757,
+             "2",
+             1
+            ],
+            [
+             757,
+             756,
+             "?",
+             1
+            ],
+            [
+             756,
+             755,
+             "?",
+             1
+            ],
+            [
+             755,
+             754,
+             "?",
+             1
+            ],
+            [
+             754,
+             753,
+             "?",
+             1
+            ]
+           ],
+           "m": {
+            "759": "r",
+            "753": "b"
+           }
+          }
+         ],
+         [
+          "eq",
+          "759 − [?] = 753",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 231. We want to land on 238.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          230,
+          240,
+          1,
+          {
+           "l": 1,
+           "j": [],
+           "m": {
+            "231": "r",
+            "238": "b"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So jump on in 1s. Count the jumps. Write both numbers.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          230,
+          240,
+          1,
+          {
+           "l": 1,
+           "j": [
+            [
+             231,
+             232,
+             "1",
+             1
+            ],
+            [
+             232,
+             233,
+             "2",
+             1
+            ],
+            [
+             233,
+             234,
+             "?",
+             1
+            ],
+            [
+             234,
+             235,
+             "?",
+             1
+            ],
+            [
+             235,
+             236,
+             "?",
+             1
+            ],
+            [
+             236,
+             237,
+             "?",
+             1
+            ],
+            [
+             237,
+             238,
+             "?",
+             1
+            ]
+           ],
+           "m": {
+            "231": "r",
+            "238": "b"
+           }
+          }
+         ],
+         [
+          "eq",
+          "231 + [?] = 238",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "pv",
+          [
+           "H",
+           "T",
+           "O"
+          ],
+          [
+           [
+            "7",
+            "5",
+            "9"
+           ],
+           [
+            "7",
+            "5",
+            "3"
+           ]
+          ],
+          {
+           "hl": 2
+          }
+         ],
+         [
+          "pv",
+          [
+           "H",
+           "T",
+           "O"
+          ],
+          [
+           [
+            "2",
+            "3",
+            "1"
+           ],
+           [
+            "2",
+            "3",
+            "8"
+           ]
+          ],
+          {
+           "hl": 2
+          }
+         ],
+         {
+          "gap": 40
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         750,
+         760,
+         1,
+         {
+          "l": 1,
+          "j": [
+           [
+            759,
+            758,
+            "1",
+            1
+           ],
+           [
+            758,
+            757,
+            "2",
+            1
+           ],
+           [
+            757,
+            756,
+            "3",
+            1
+           ],
+           [
+            756,
+            755,
+            "4",
+            1
+           ],
+           [
+            755,
+            754,
+            "5",
+            1
+           ],
+           [
+            754,
+            753,
+            "6",
+            1
+           ]
+          ],
+          "m": {
+           "759": "r",
+           "753": "b"
+          }
+         }
+        ],
+        [
+         "eq",
+         "759 − [6] = 753",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         230,
+         240,
+         1,
+         {
+          "l": 1,
+          "j": [
+           [
+            231,
+            232,
+            "1",
+            1
+           ],
+           [
+            232,
+            233,
+            "2",
+            1
+           ],
+           [
+            233,
+            234,
+            "3",
+            1
+           ],
+           [
+            234,
+            235,
+            "4",
+            1
+           ],
+           [
+            235,
+            236,
+            "5",
+            1
+           ],
+           [
+            236,
+            237,
+            "6",
+            1
+           ],
+           [
+            237,
+            238,
+            "7",
+            1
+           ]
+          ],
+          "m": {
+           "231": "r",
+           "238": "b"
+          }
+         }
+        ],
+        [
+         "eq",
+         "231 + [7] = 238",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         750,
+         760,
+         1,
+         {
+          "l": 1,
+          "j": [
+           [
+            759,
+            753,
+            "−6",
+            0
+           ]
+          ],
+          "m": {
+           "759": "r",
+           "753": "b"
+          }
+         }
+        ],
+        [
+         "nl",
+         230,
+         240,
+         1,
+         {
+          "l": 1,
+          "j": [
+           [
+            231,
+            238,
+            "+7",
+            0
+           ]
+          ],
+          "m": {
+           "231": "r",
+           "238": "b"
+          }
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at the ones digit to see what changed.",
+    "ask": "What is the missing number in 759 − ___ = 753?",
+    "right": "6 · 7",
+    "mistake": "Writes 753 in the box: copies the answer, not the change."
+   },
+   "materials": "21 place value counters"
+  }
+ ]
+}

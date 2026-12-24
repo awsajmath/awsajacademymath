@@ -31,19 +31,28 @@
   "answer": "20 ÷ 5 = 4."
  },
  "warm-2": {
-  "goal": "We find: how many groups of 2?",
+  "goal": "We find: how many groups of 2.",
   "steps": [
-   "Each ring has 2.",
-   "Count the rings, not the dots: 1, 2, 3, 4.",
-   "So there are 4 groups of 2."
+   "Each ring has 2 dots. A ring is 1 group.",
+   "Count the rings, not the dots.",
+   "So count 1, 2, 3, 4. There are 4 groups of 2."
   ],
-  "why": "Each ring is one group of 2, and there are 4 rings.",
+  "why": "Each ring is one group of 2.",
   "say": [
    "Each ring is a group of 2.",
    "Count the rings.",
    "There are 4 groups of 2."
   ],
-  "answer": "There are 4 groups of 2."
+  "answer": "There are 4 groups of 2.",
+  "pic": {
+   "fp": "jhf914",
+   "see": [
+    ["Look at 1 ring. It has 2 dots. Each ring is a group of 2.", {"k": "own", "marks": [["fill", 4, 4, 80, 48, "y"]], "crop": [-34, -4, 252, 128]}],
+    ["Count the rings, not the dots. 1 group, 2 groups.", {"k": "own", "marks": [["t", -16, 28, "1", "b", 26], ["t", 200, 28, "2", "b", 26]], "crop": [-34, -4, 252, 128]}],
+    ["So count the other rings too. Write how many groups.", {"k": "own", "marks": [["t", -16, 28, "1", "b", 26], ["t", 200, 28, "2", "b", 26], ["t", -16, 92, "?", "r", 26], ["t", 200, 92, "?", "r", 26]], "crop": [-34, -4, 252, 128]}]
+   ]
+  },
+  "fill": ["3", "4"]
  },
  "warm-3": {
   "goal": "We find: 65 + 27 = ?",
@@ -165,7 +174,7 @@
   "goal": "We find: 32 coins shared between 8 people. How many does each get?",
   "steps": [
    "32 coins. 8 people.",
-   "Deal 1 coin to each person, round and round.",
+   "Deal 1 coin to each person, around and around.",
    "Stop when all 32 are dealt.",
    "Count 1 person's coins: 4.",
    "So each person gets 4 coins. 32 ÷ 8 = 4."
@@ -183,7 +192,7 @@
   "steps": [
    "The whole bar is 24.",
    "It has 8 equal parts.",
-   "Deal 1 to each part, round and round.",
+   "Deal 1 to each part, around and around.",
    "Stop when all 24 are dealt. Count 1 part: 3.",
    "So each part is 3. 24 ÷ 8 = 3."
   ],
@@ -229,7 +238,8 @@
    "8, 16, 24, 32.",
    "Circle 32 and 64."
   ],
-  "answer": "32 and 64 divide by 8 exactly."
+  "answer": "32 and 64 divide by 8 exactly.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 48, 72, 8, {"j": [], "m": {"64": "r"}, "l": [48, 56, 72]}], ["eq", "8 × 8 = 64", 38]]}, 3, {"k": "gk", "p": [["eq", "4 × 8 = {b:32}", 38], ["eq", "8 × 8 = {b:64}", 38], ["opt", ["23", "28", "32", "64", "65"], {}]]}]
  },
  "youdo-0": {
   "goal": "We find: how many groups of 8?",
@@ -298,10 +308,9 @@
  "youdo-4": {
   "goal": "We decide: how many groups of 8 can you make from 56? Circle a, b or c.",
   "steps": [
-   "Count up in 8s to 56: 8, 16, 24, 32, 40, 48, 56.",
-   "a) 6? No. 6 × 8 = 48.",
-   "b) 7? Yes. 7 jumps land on 56.",
-   "c) 8? No. 8 × 8 = 64.",
+   "Start at 0. Jump in 8s. Each jump is 1 group of 8.",
+   "Keep jumping until you land on 56.",
+   "Count the jumps. That is the number of groups.",
    "So you can make 7 groups of 8. Circle b) 7."
   ],
   "why": "7 jumps of 8 land on 56. 7 × 8 = 56.",
@@ -310,7 +319,9 @@
    "7 groups of 8.",
    "Circle b."
   ],
-  "answer": "You can make 7 groups of 8, so the answer is b) 7."
+  "answer": "You can make 7 groups of 8, so the answer is b) 7.",
+  "keep": [-1, 0, 1, {"k": "gk", "p": [["nl", 0, 64, 8, {"m": {"56": "r"}, "l": 1, "j": [[0, 8, "1", 1], [8, 16, "2", 1], [16, 24, "3", 1], [24, 32, "4", 1], [32, 40, "5", 1], [40, 48, "6", 1], [48, 56, "?", 1]]}]]}, {"k": "gk", "p": [["nl", 0, 64, 8, {"m": {"56": "r"}, "l": 1, "j": [[0, 8, "1", 1], [8, 16, "2", 1], [16, 24, "3", 1], [24, 32, "4", 1], [32, 40, "5", 1], [40, 48, "6", 1], [48, 56, "7", 1]]}], ["opt", ["a) 6", ["b) 7", "now"], "c) 8"]]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["nl", 0, 64, 8, {"m": {"56": "r"}, "l": 1, "j": [[0, 8, "1", 1], [8, 16, "2", 1], [16, 24, "3", 1], [24, 32, "4", 1], [32, 40, "5", 1], [40, 48, "6", 1], [48, 56, "?", 1]]}]]}, -1]
  },
  "youdo-5": {
   "goal": "We find: 72 pencils go into boxes of 8. How many boxes?",
@@ -349,12 +360,11 @@
  "youdo-7": {
   "goal": "We find: 50 eggs, 2 break, the rest go in boxes of 8. How many boxes?",
   "steps": [
-   "50 eggs. 2 eggs break.",
+   "There are 50 eggs. 2 eggs break. A box has 8 eggs.",
    "First find the eggs left: 50 − 2 = 48.",
-   "Boxes of 8 means groups of 8: divide.",
-   "Count up in 8s to 48: 8, 16, 24, 32, 40, 48.",
-   "That is 6 jumps. 48 ÷ 8 = 6.",
-   "So there are 6 boxes."
+   "Put 48 eggs in boxes of 8: divide.",
+   "Jump in 8s to 48. Count the jumps.",
+   "So 48 ÷ 8 = 6. There are 6 boxes."
   ],
   "why": "48 eggs in groups of 8 make 6 boxes. 6 × 8 = 48.",
   "say": [
@@ -363,24 +373,26 @@
    "48 ÷ 8 = 6.",
    "6 boxes."
   ],
-  "answer": "There are 6 boxes."
+  "answer": "There are 6 boxes.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["", [[48, "48", "y"], [2, "", "r"]]]], {"top": "50"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "8", "g"], [8, "8", "g"], [32, "how many 8s?", "e"]]]], {"top": "48"}]]}, {"k": "gk", "p": [["nl", 0, 48, 8, {"m": {"48": "b"}, "l": 1, "j": [[0, 8, "+8", 1], [8, 16, "+8", 1], [16, 24, "+8", 1], [24, 32, "+8", 1], [32, 40, "+8", 1], [40, 48, "+8", 1]]}]]}, {"k": "gk", "p": [["nl", 0, 48, 8, {"m": {"48": "b"}, "l": 1, "j": [[0, 8, "1", 1], [8, 16, "2", 1], [16, 24, "3", 1], [24, 32, "4", 1], [32, 40, "5", 1], [40, 48, "6", 1]]}], ["eq", "48 ÷ 8 = [6]", 34]]}]
  },
  "exit-0": {
-  "goal": "We find: 32 coins shared between 8 people. How many each?",
+  "goal": "We find: 48 coins shared between 8 people. How many each?",
   "steps": [
-   "32 coins. 8 people.",
-   "Deal 1 coin to each person, round and round.",
-   "Stop when all 32 are dealt.",
-   "Count 1 person's coins: 4.",
-   "So each person gets 4 coins. 32 ÷ 8 = 4."
+   "48 coins. 8 people.",
+   "Deal 1 coin to each person, around and around.",
+   "Stop when all 48 are dealt.",
+   "Count 1 person's coins: 6.",
+   "So each person gets 6 coins. 48 ÷ 8 = 6."
   ],
-  "why": "8 people with 4 each make 32. 4 × 8 = 32.",
+  "why": "8 people with 6 each make 48. 6 × 8 = 48.",
   "say": [
    "Share 1 to each person.",
-   "4 coins each.",
-   "32 ÷ 8 = 4."
+   "6 coins each.",
+   "48 ÷ 8 = 6."
   ],
-  "answer": "Each person gets 4 coins."
+  "answer": "Each person gets 6 coins.",
+  "keep": [[{"k": "gk", "p": [["cu", [[48, "r"]], {"per": 10}]]}, {"k": "grp", "n": 8, "each": 0}], [{"k": "gk", "p": [["cu", [[40, "r"]], {"per": 10}]]}, {"k": "grp", "n": 8, "each": 1}], {"k": "grp", "n": 8, "each": 6}, {"k": "grp", "n": 8, "each": 6, "ring": [0]}, [{"k": "grp", "n": 8, "each": 6, "ring": [0]}, {"k": "eq", "rows": ["48 ÷ 8 = 6"]}]]
  },
  "exit-1": {
   "goal": "We find: 5 × 8 = 40. Use it to find 40 ÷ 8 and explain.",
@@ -397,6 +409,7 @@
    "40 ÷ 8 = 5.",
    "5 groups of 8 make 40."
   ],
-  "answer": "40 ÷ 8 = 5, because 5 groups of 8 make 40."
+  "answer": "40 ÷ 8 = 5, because 5 groups of 8 make 40.",
+  "keep": [{"k": "eq", "rows": ["5 × 8 = 40"]}, [{"k": "grp", "n": 5, "each": 8}, {"k": "eq", "rows": ["5 × 8 = 40"]}], [{"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"]]}, {"k": "eq", "rows": ["40 ÷ 8 = ?"]}], [{"k": "grp", "n": 5, "each": 8, "names": ["1", "2", "3", "4", "5"]}, {"k": "eq", "rows": ["40 ÷ 8 = 5"]}]]
  }
 }

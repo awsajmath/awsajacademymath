@@ -81,21 +81,37 @@
   "answer": "6 × 1,000 = 6,000."
  },
  "wedo-2": {
-  "goal": "We find: 38 × 1,000.",
+  "goal": "We decide: is Ahmed right that 38 × 1,000 is 3,800?",
   "steps": [
-   "Write 38 in a place value chart: 3 tens and 8 ones.",
-   "× 1,000: every digit moves 3 places to the left.",
-   "3 tens become 3 ten thousands. 8 ones become 8 thousands.",
-   "Write 0 in each empty place up to the ones.",
-   "So 38 × 1,000 = 38,000."
+   "× 1,000: every digit moves 3 places left.",
+   "8 ones become 8 thousands. 3 tens become 3 ten thousands.",
+   "Ahmed moved the digits only 2 places. That is × 100.",
+   "So circle No. 38 × 1,000 = 38,000."
   ],
-  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 38,000 ÷ 1,000 = 38.",
+  "why": "1,000 = 10 × 10 × 10, so every digit moves 3 places left.",
   "say": [
    "× 1,000: 3 places left.",
-   "Write 0 in the ones.",
-   "38 × 1,000 = 38,000."
+   "Ahmed moved 2 places.",
+   "That is × 100."
   ],
-  "answer": "38 × 1,000 = 38,000."
+  "answer": "No, Ahmed is not right. 38 × 1,000 = 38,000.",
+  "pic": {
+   "fp": "pkle02",
+   "make": [
+    ["Put 38 on the chart with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 3, "O": 8}]}],
+    ["Move every counter 2 places left. This is Ahmed's number, 3,800.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 3, "O": 8}, {"Th": 3, "H": 8}]}],
+    ["2 places left is × 100. How many places left is × 1,000?", {"+": 1, "hl": ["Th", "H"]}],
+    ["× 1,000 is 3 places. Move the counters again, 1 more place left. Is it 3,800 now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 3, "O": 8}, {"Th": 3, "H": 8}, {}], "hl": ["TTh", "Th"]}]
+   ],
+   "see": [
+    ["Look at what Ahmed says: 38 × 1,000 is 3,800.", {"k": "own", "marks": []}],
+    ["Write 38 and Ahmed's 3,800 in a chart. How many places did the 8 move?", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["38", "3,800"], "ring": [[0, "O"], [1, "H"]]}]],
+    ["The 8 moved 2 places: ones to hundreds. That is × 10, then × 10. It is × 100.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["38", "3,800"], "move": [0, 1]}]],
+    ["1,000 = 10 × 10 × 10. How many places does × 1,000 move a digit?", [{"k": "own", "marks": [], "h": 130}, {"k": "eq", "rows": ["1,000 = 10 × 10 × 10"]}]],
+    ["It moves a digit 3 places. Find where the 8 must go.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["38", ""], "ring": [[0, "O"]]}]],
+    ["So circle Yes or No. Write 38 × 1,000.", [{"k": "own", "marks": [], "h": 130}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 25 × 10.",
@@ -130,7 +146,24 @@
    "1,000: 3 places.",
    "70, 700, 7,000."
   ],
-  "answer": "7 × 10 = 70. 7 × 100 = 700. 7 × 1,000 = 7,000."
+  "answer": "7 × 10 = 70. 7 × 100 = 700. 7 × 1,000 = 7,000.",
+  "pic": {
+   "fp": "qg4xo9",
+   "make": [
+    ["Put 7 one counters in the ones column.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 7}]}],
+    ["× 10: exchange each one for a ten. The counters go 1 column left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 7}, {"T": 7}]}],
+    ["× 100: exchange each one for a hundred. The counters go 2 columns left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 7}, {"T": 7}, {"H": 7}]}],
+    ["× 1,000: they go 3 columns left. Read each row with your partner.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 7}, {"T": 7}, {"H": 7}, {"Th": 7}]}]
+   ],
+   "see": [
+    ["Write 7 in the chart. It is 7 ones.", {"k": "pv", "cols": "Th H T O", "rows": ["7"]}],
+    ["× 10: the 7 moves 1 place left, to the tens.", {"k": "pv", "cols": "Th H T O", "rows": ["7", "7_"], "move": [0, 1]}],
+    ["× 100: the 7 moves 2 places left, to the hundreds.", {"k": "pv", "cols": "Th H T O", "rows": ["7", "7__"], "move": [0, 1]}],
+    ["× 1,000: the 7 moves 3 places left, to the thousands.", {"k": "pv", "cols": "Th H T O", "rows": ["7", "7___"], "move": [0, 1]}],
+    ["So fill the empty places with 0. Write the 3 answers.", {"k": "pv", "cols": "Th H T O", "rows": [["7 × 10", "7?"], ["7 × 100", "7??"], ["7 × 1,000", "7???"]]}]
+   ]
+  },
+  "fill": ["0", "0", "0", "0", "0", "0"]
  },
  "youdo-2": {
   "goal": "We find: 62 × 100.",
@@ -165,7 +198,10 @@
    "1,000: 3 places.",
    "470, 4,700, 47,000."
   ],
-  "answer": "47 × 10 = 470. 47 × 100 = 4,700. 47 × 1,000 = 47,000."
+  "answer": "47 × 10 = 470. 47 × 100 = 4,700. 47 × 1,000 = 47,000.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", ""]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "470"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 100", "4,700"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 1,000", "47,000"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "470"], ["× 100", "4,700"], ["× 1,000", "47,000"]]}],
+  "seePics": [{"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", ""]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "47_"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "47?"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "470"], ["× 100", "??__"], ["× 1,000", "??___"]]}],
+  "makePics": [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 4, "O": 7}, {}]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 4, "O": 7}, {"H": 1, "T": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 4, "O": 7}, {"H": 4, "T": 7}], "gone": {"T": 4, "O": 7}, "hl": ["H", "T"]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 4, "T": 7}], "rows": ["???"]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 4, "H": 7}, {"TTh": 4, "Th": 7}]}]
  },
  "youdo-6": {
   "goal": "We find: 13 × 100.",
@@ -182,7 +218,10 @@
    "Write 0 in the ones.",
    "13 × 100 = 1,300."
   ],
-  "answer": "13 × 100 = 1,300."
+  "answer": "13 × 100 = 1,300.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "13__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "13??"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "1,300"]], "ring": [[1, "Th"], [1, "H"], [1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "13__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "13??"]]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 1, "O": 3}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 1, "O": 3}, {"Th": 1, "H": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 1, "O": 3}, {"Th": 1, "H": 3}], "gone": {"T": 1, "O": 3}, "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 3}], "rows": ["????"]}]
  },
  "exit-0": {
   "goal": "We find: 45 × 100.",
@@ -199,7 +238,8 @@
    "Write 0 in the ones.",
    "45 × 100 = 4,500."
   ],
-  "answer": "45 × 100 = 4,500."
+  "answer": "45 × 100 = 4,500.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["45", ""], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "?,???"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "4,5??"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "4,500"], "move": [0, 1], "same": true, "hl": ["T", "O"]}, [{"k": "pv", "cols": "Th H T O", "rows": ["45", "4,500"], "move": [0, 1], "same": true}, {"k": "eq", "rows": ["45 × 100 = 4,500"]}]]
  },
  "exit-1": {
   "goal": "We find: 8 × 1,000.",
@@ -216,7 +256,8 @@
    "Write 0 in the ones.",
    "8 × 1,000 = 8,000."
   ],
-  "answer": "8 × 1,000 = 8,000."
+  "answer": "8 × 1,000 = 8,000.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["8"]}, {"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8???"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8???"]], "hl": ["Th"]}, {"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8,000"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}, [{"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8,000"]]}, {"k": "eq", "rows": ["8 × 1,000 = 8,000"]}]]
  },
  "wedo-3": {
   "goal": "We find: the missing number in 26 × ? = 2,600.",
@@ -232,7 +273,10 @@
    "It moved 2 places.",
    "That is × 100."
   ],
-  "answer": "100: the digits moved 2 places."
+  "answer": "100: the digits moved 2 places.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× ?", "2,600"]], "ring": [[0, "T"], [1, "Th"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× ?", "2,600"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]], "hr": [1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× 100", "2,600"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× ?", "2,600"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× ?", "2,600"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}, {"H": 2, "T": 6}], "gone": {"T": 2, "O": 6}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 2, "T": 6}, {"Th": 2, "H": 6}], "gone": {"H": 2, "T": 6}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}, {"H": 2, "T": 6}, {"Th": 2, "H": 6}]}]
  },
  "youdo-4": {
   "goal": "We decide: is 58 × 100 = 5,800?",
@@ -248,7 +292,21 @@
    "58 becomes 5,800.",
    "It is true."
   ],
-  "answer": "True: every digit moves 2 places to the left."
+  "answer": "True: every digit moves 2 places to the left.",
+  "pic": {
+   "fp": "fz78of",
+   "make": [
+    ["Take counters for 58: 5 tens and 8 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 8}]}],
+    ["× 100: slide every counter 2 columns left. Tens become thousands. Ones become hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 8}, {"Th": 5, "H": 8}]}],
+    ["Now make 5,800, the card's number, with new counters. Do the 2 rows match?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 8}, {"Th": 5, "H": 8}]}]
+   ],
+   "see": [
+    ["Write 58 in the chart.", {"k": "pv", "cols": "Th H T O", "rows": ["58"]}],
+    ["× 100: every digit moves 2 places left.", {"k": "pv", "cols": "Th H T O", "rows": ["58", "58__"], "move": [0, 1]}],
+    ["The tens and the ones are empty. Fill them with 0.", {"k": "pv", "cols": "Th H T O", "rows": ["58", "5800"], "move": [0, 1], "hl": ["T", "O"]}],
+    ["So compare your number with the card. Circle True or False.", [{"k": "pv", "cols": "Th H T O", "rows": [["58 × 100", "5,800"], ["card", "5,800"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: all that equal 6,500.",
@@ -265,15 +323,31 @@
    "650 × 10 = 6,500.",
    "Two of them match."
   ],
-  "answer": "65 × 100 and 650 × 10."
+  "answer": "65 × 100 and 650 × 10.",
+  "pic": {
+   "fp": "pworbe",
+   "make": [
+    ["Make 6,500 with counters. Every match must look like this row.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 6, "H": 5}]}],
+    ["65 × 100: put 6 tens and 5 ones. Slide them 2 columns left. Compare with 6,500.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 6, "O": 5}, {"Th": 6, "H": 5}]}],
+    ["650 × 10: put 6 hundreds and 5 tens. Slide them 1 column left. Compare.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 6, "T": 5}, {"Th": 6, "H": 5}]}],
+    ["Start with 65 again. Slide 1 column for × 10. Slide 3 columns for × 1,000. Compare.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 6, "O": 5}, {"H": 6, "T": 5}, {"TTh": 6, "Th": 5}]}]
+   ],
+   "see": [
+    ["65 × 100: digits move 2 places left. In 6,500 the 6 is in the thousands. Check the 6.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["65", "6500"], "move": [0, 1], "hl": ["Th"]}],
+    ["650 × 10: digits move 1 place left. Check the 6.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["650", "6500"], "move": [0, 1], "hl": ["Th"]}],
+    ["65 × 10: digits move 1 place left. Check the 6.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["65", "650"], "move": [0, 1], "hl": ["Th"]}],
+    ["65 × 1,000: digits move 3 places left. Check the 6.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["65", "65000"], "move": [0, 1], "hl": ["Th"]}],
+    ["So circle every card that makes 6,500.", {"k": "cards", "items": ["65 × 100", "650 × 10", "65 × 10", "65 × 1,000"], "w": 2}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the height of the tree.",
   "steps": [
    "100 times as tall: 15 × 100.",
    "× 100: every digit moves 2 places left.",
-   "Write 0 in each empty place up to the ones: 1,500.",
-   "So the tree is 1,500 cm tall."
+   "1 ten becomes 1 thousand. 5 ones become 5 hundreds.",
+   "So 15 × 100 = 1,500. The tree is 1,500 cm tall."
   ],
   "why": "Check: 1,500 ÷ 100 = 15.",
   "say": [
@@ -281,7 +355,23 @@
    "2 places left.",
    "The tree is 1,500 cm."
   ],
-  "answer": "The tree is 1,500 cm tall (15 × 100)."
+  "answer": "The tree is 1,500 cm tall (15 × 100).",
+  "pic": {
+   "fp": "yd8l9p",
+   "make": [
+    ["Put 15 cubes in a row. Each cube is 1 cm. This is the plant.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "top": "15 cm"}],
+    ["Make 10 rows of 15. Joined end to end, they are 150 cm: 10 times as tall.", {"k": "arr", "r": 10, "c": 15, "as": "cube", "top": "15 cm", "side": "10"}],
+    ["100 times as tall is 10 of these blocks. Put out 10 cards of 150 cm.", {"k": "grp", "n": 10, "as": "txt", "t": "150 cm"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 15 cm and 100 times.", {"k": "story", "nums": ["15 cm", "100 times"], "q": "Find the height of the tree."}],
+    ["Draw a tiny bar for the plant. The tree is 100 times as long.", {"k": "bar", "rows": [{"lab": "plant", "parts": [[15, "", "g"]]}, {"lab": "tree", "parts": [[1500, "", "o"]]}]}],
+    ["The tree bar is 100 plant bars: 100 × 15 cm.", {"k": "bar", "rows": [{"lab": "plant", "parts": [[15, "", "g"]]}, {"lab": "tree", "parts": [[1500, "100 × 15 cm", "o"]]}]}],
+    ["15 × 100: every digit moves 2 places left.", {"k": "pv", "cols": "Th H T O", "rows": ["15", "????"], "move": [0, 1]}],
+    ["So write the height of the tree in cm.", [{"k": "pv", "cols": "Th H T O", "rows": ["15", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["15 × 100 = ? cm"]}]]
+   ]
+  },
+  "fill": ["0", "0", "5", "1", "1,500"]
  },
  "pre-1": {
   "goal": "We find: 1 ten = ? ones.",
@@ -345,16 +435,17 @@
  "warm-2": {
   "goal": "We find: 4,562 rounded to the nearest 1,000.",
   "steps": [
-   "4,562 is between 4,000 and 5,000.",
-   "Mark halfway: 4,500.",
-   "4,562 is after halfway.",
-   "4,562 is nearer 5,000 than 4,000.",
+   "Circle the thousands digit: 4.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "4 thousands and 1 more is how many? || 5 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 4,562 rounds to 5,000."
   ],
   "why": "4,562 is after halfway, 4,500, so it is nearer 5,000.",
   "say": [
-   "4,562 is between 4,000 and 5,000.",
-   "It is after halfway.",
+   "5 is 5 or more.",
+   "Up the score.",
    "4,562 rounds to 5,000."
   ],
   "answer": "4,562 rounds to 5,000."
@@ -374,6 +465,48 @@
    "4,506 is the greater."
   ],
   "answer": "4,506 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "pic": {
+   "fp": "voz8r4",
+   "see": [
+    ["Write both numbers in the chart. Start at the greatest place: thousands. They are the same.", {"k": "pv", "cols": "Th H T O", "rows": ["4,056", "4,506"], "hl": ["Th"]}],
+    ["Go to the next place: hundreds. Compare 0 hundreds and 5 hundreds.", {"+": 1, "hl": ["H"], "ring": [[0, "H"], [1, "H"]]}],
+    ["So circle the number that has more hundreds.", {"k": "pv", "cols": "Th H T O", "rows": ["4,056", "4,506"], "hl": ["H"]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: 83 × 10.",
+  "steps": [
+   "Write 83 on the chart: 8 tens and 3 ones.",
+   "× 10: every digit moves 1 place left.",
+   "8 tens become 8 hundreds. 3 ones become 3 tens.",
+   "So 83 × 10 = 830. The 0 holds the ones place."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred. Each digit is worth 10 times more.",
+  "say": [
+   "Move 1 place left.",
+   "The 0 holds the ones.",
+   "83 × 10 = 830."
+  ],
+  "answer": "83 × 10 = 830.",
+  "pic": {"first": true, "make": [["Build 83 on the chart: 8 tens and 3 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 8, "O": 3}]}], ["× 10: move every counter 1 place left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 8, "O": 3}, {"H": 8, "T": 3}]}], ["Look at the empty ones place. Which digit holds it? Read the number.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "T": 3}], "hl": ["O"]}]], "see": [["Look at the chart. Point to the 8 tens and the 3 ones.", {"k": "own", "marks": []}], ["Follow the arrows. Every digit moves 1 place left.", {"k": "own", "marks": []}], ["So write 8 hundreds and 3 tens. Write the digit that holds the ones place.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "T": 3}]}, {"k": "eq", "rows": ["83 × 10 = ?"]}]]], "write": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 8, "O": 3}]}, {"k": "own", "marks": []}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "T": 3}]}, [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "T": 3}]}, {"k": "eq", "rows": ["83 × 10 = ?"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 204 × 100.",
+  "steps": [
+   "Write 204 on the chart: 2 hundreds, 0 tens, 4 ones.",
+   "× 100: every digit moves 2 places left. The 0 moves too.",
+   "2 hundreds become 2 ten thousands. 4 ones become 4 hundreds.",
+   "So 204 × 100 = 20,400. 0s hold the tens and the ones."
+  ],
+  "why": "100 ones make 1 hundred. Each digit is worth 100 times more.",
+  "say": [
+   "Move 2 places left.",
+   "The 0 moves too.",
+   "204 × 100 = 20,400."
+  ],
+  "answer": "204 × 100 = 20,400.",
+  "pic": {"first": true, "make": [["Build 204 on the chart: 2 hundreds and 4 ones. The tens are empty.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 2, "O": 4}]}], ["× 100: move every counter 2 places left.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 2, "O": 4}, {"TTh": 2, "H": 4}]}], ["Look at the empty places. Which digit holds each one? Read the number.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 4}], "hl": ["Th", "T", "O"]}]], "see": [["Look at the chart. Point to the 2 hundreds, the 0 tens and the 4 ones.", {"k": "own", "marks": []}], ["Follow the arrows. Every digit moves 2 places left. The 0 moves too.", {"k": "own", "marks": []}], ["So write the digits in their new places. Write 0 in the empty places.", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 4}]}, {"k": "eq", "rows": ["204 × 100 = ?"]}]]], "write": [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 2, "O": 4}]}, {"k": "own", "marks": []}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 4}]}, [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 4}]}, {"k": "eq", "rows": ["204 × 100 = ?"]}]]}
  }
 }

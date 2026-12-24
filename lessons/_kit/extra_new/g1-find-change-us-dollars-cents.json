@@ -1,0 +1,476 @@
+{
+ "id": "G1_Find_change",
+ "module": "g1_find_change",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"A pencil costs 15 dh. Dana pays QR 1. Lulwa says: “The change is 95 dh.” True or false? Explain.\", svg=shop([(\"pencil\", \"15 dh\")], s=80),\n             work=TF + fr(\"The change is {B} dh.\") + fr(\"I know because ___.\") + lines(1), a=\"False. 15 + 85 = 100, so the change is 85 dh.\",\n             notes=\"Count on: 15 to 20 is 5, 20 to 100 is 80. 85 dh, not 95 dh. False.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 100, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[15, 20, &quot;+5&quot;], [20, 100, &quot;+80&quot;]]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 100, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[15, 20, &quot;+5&quot;], [20, 100, &quot;+80&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 15, &quot;b&quot;: 85, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [15, 85], &quot;answer&quot;: 100}]\"></div><h4>Introduce</h4><p>In this problem we check Lulwa.</p><h4>Teaching point</h4><p>15 + 85 = 100, so the change is 85 dh: false.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 15 dh and QR 1.</li><li>QR 1 is 100 dh.</li><li>Draw a Take away bar.</li><li>Write 15 + ? = 100.</li><li>Solve: use the inverse, ? = 100 − 15.</li><li>Subtract in columns: 100 − 15 = 85.</li><li>Check: add back, 15 + 85 = 100.</li><li>Why? Addition and subtraction undo each other.</li><li>False: the change is 85 dh.</li></ol><h4>ELL access</h4><p>Students say: “15 and [85] / *make 100*. | The change is [85] dh. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 15 to 20 is 5. Student counts 20 to 100.</p><h4>Watch for</h4><p>Saying true. Response: “Count on and check.”</p><h4>This shows</h4><p>Checks change by counting on.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [1], &quot;coins&quot;: [], &quot;price&quot;: &quot;15 dh&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 100, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[15, 20, &quot;+5&quot;], [20, 100, &quot;+80&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 10 coins of 10 dh. That is QR 1.</li><li>Exchange 1 coin of 10 dh for 10 coins of 1 dh.</li><li>Take away 1 coin of 10 dh and 5 coins of 1 dh.</li><li>Count the coins left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;coins&quot;: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10], &quot;k&quot;: &quot;coins&quot;, &quot;price&quot;: &quot;15 dh&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a number line from 15 to 100.</li><li>Jump to the next ten.</li><li>Jump to 100.</li><li>Add the jumps.</li></ol><h5>Teacher words</h5><p>“15 and 85 make 100. The change is 85 dh.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. 15 + 85 = 100, so the change is 85 dh.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 100, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[15, 20, &quot;+5&quot;], [20, 100, &quot;+80&quot;]]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is the change 95 dh?",
+    "steps": [
+     "QR 1 = 100 dh.",
+     "Start at 15. Jump 5 to 20.",
+     "Jump 80 from 20 to 100.",
+     "Add the jumps to find the change.",
+     "So 5 + 80 = 85. The change is 85 dh, not 95 dh. Circle False."
+    ],
+    "why": "The price and the change make 100 dh. 15 + 95 is more than 100.",
+    "say": [
+     "QR 1 is 100 dh.",
+     "15 + 85 = 100."
+    ],
+    "answer": "False. The change is 85 dh, because 15 + 85 = 100.",
+    "pic": {
+     "fp": "1r33358",
+     "make": [
+      [
+       "Take 10 coins of 10 dh. Together they are QR 1.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange 1 coin of 10 dh for 2 coins of 5 dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c5",
+           "c5"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Pay 15 dh. First give 1 ten.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c5",
+           "c5"
+          ],
+          {
+           "x": [
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Find the coin for 5 more. Give it too. Is 95 dh left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c5",
+           "c5"
+          ],
+          {
+           "x": [
+            0,
+            9
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to the pencil's price.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4,
+          92,
+          94,
+          42
+         ]
+        ],
+        "h": 300
+       }
+      ],
+      [
+       "Dana pays QR 1. That is 100 dh.",
+       [
+        {
+         "k": "own",
+         "h": 140
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "mon",
+            [
+             "n1"
+            ]
+           ],
+           [
+            "eq",
+            "= 100 dh",
+            40
+           ],
+           {
+            "gap": 20
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Start at the price, 15 dh. Jump 5 to 20 dh.",
+       [
+        {
+         "k": "own",
+         "h": 140
+        },
+        {
+         "k": "line",
+         "lo": 10,
+         "hi": 100,
+         "step": 10,
+         "lab": 10,
+         "pts": [
+          [
+           15,
+           "15",
+           "r"
+          ]
+         ],
+         "jumps": [
+          [
+           15,
+           20,
+           "+5"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now jump from 20 dh to 100 dh. How big is this jump?",
+       [
+        {
+         "k": "own",
+         "h": 140
+        },
+        {
+         "k": "line",
+         "lo": 10,
+         "hi": 100,
+         "step": 10,
+         "lab": 10,
+         "pts": [
+          [
+           15,
+           "15",
+           "r"
+          ]
+         ],
+         "jumps": [
+          [
+           15,
+           20,
+           "+5"
+          ],
+          [
+           20,
+           100,
+           "?"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So add the 2 jumps. Is it 95 dh? Circle. Write the change.",
+       [
+        {
+         "k": "own",
+         "h": 110
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "nl",
+           15,
+           100,
+           5,
+           {
+            "j": [
+             [
+              15,
+              20,
+              "+5"
+             ],
+             [
+              20,
+              100,
+              "?"
+             ]
+            ],
+            "l": [
+             15,
+             20,
+             30,
+             40,
+             50,
+             60,
+             70,
+             80,
+             90,
+             100
+            ]
+           }
+          ],
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ],
+           {}
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 140
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "mon",
+           [
+            "n1"
+           ]
+          ],
+          [
+           "eq",
+           "= 100 dh",
+           40
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 140
+       },
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 100,
+        "step": 10,
+        "lab": 10,
+        "pts": [
+         [
+          15,
+          "15",
+          "r"
+         ]
+        ],
+        "jumps": [
+         [
+          15,
+          20,
+          "+5"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 140
+       },
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 100,
+        "step": 10,
+        "lab": 10,
+        "pts": [
+         [
+          15,
+          "15",
+          "r"
+         ]
+        ],
+        "jumps": [
+         [
+          15,
+          20,
+          "+5"
+         ],
+         [
+          20,
+          100,
+          "+80"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 120
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          15,
+          100,
+          5,
+          {
+           "j": [
+            [
+             15,
+             20,
+             "+5"
+            ],
+            [
+             20,
+             100,
+             "+80"
+            ]
+           ],
+           "l": [
+            15,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80,
+            90,
+            100
+           ]
+          }
+         ],
+         [
+          "eq",
+          "5 + 80 = [?]",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 130
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "5 + 80 = {b:85} dh",
+          38
+         ],
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "A pencil costs 15 dh. Dana pays QR 1. Lulwa says: “The change is 95 dh.” True or false? Explain. {True|*False} // The change is [85] dh. I know because [15 + 85 = 100]."
+   },
+   "g3": {
+    "say": "Check by adding the change to the cost.",
+    "ask": "What is 15 + 85?",
+    "right": "False. 15 + 85 = 100, so the change is 85 dh.",
+    "mistake": "Agrees with Lulwa that the change is 95 dh."
+   },
+   "materials": "10 10 dh coins, 10 1 dh coins"
+  }
+ ]
+}

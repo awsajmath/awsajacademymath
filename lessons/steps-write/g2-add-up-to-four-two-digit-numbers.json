@@ -2,13 +2,13 @@
  "warm-1": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The long hand goes around once in 1 hour.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -175,6 +175,337 @@
    "25 + 32 + 19 = 76.",
    "Noor plants 76 flowers."
   ],
-  "answer": "Tens 20 + 30 + 10 = 60. Ones 5 + 2 + 9 = 16. 60 + 16 = 76 flowers."
+  "answer": "Tens 20 + 30 + 10 = 60. Ones 5 + 2 + 9 = 16. 60 + 16 = 76 flowers.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[25, "25", "r"], [32, "32", "b"], [19, "19", "g"]], "top": "76"}]}, {"k": "eq", "rows": ["25 + 32 + 19 = 76"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many flowers Noor plants.", "k", 26]}, {"k": "story", "nums": ["25", "32", "19"], "q": "Find how many flowers Noor plants."}, {"k": "bar", "rows": [{"parts": [[25, "25", "r"], [32, "32", "b"], [19, "19", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[25, "25", "r"], [32, "32", "b"], [19, "19", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["25 + 32 + 19 = ?"]}], {"k": "col", "op": "+", "rows": ["25", "32", "19"], "ans": "?", "heads": true}, [{"k": "bar", "rows": [{"parts": [[25, "25", "r"], [32, "32", "b"], [19, "19", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["25 + 32 + 19 = ?"]}]]
+ },
+ "warm-3": {
+  "goal": "We decide: cm or m for a bus?",
+  "steps": [
+   "12 cm is as long as a pencil. That is too short.",
+   "12 m is about 12 big steps. That fits a bus.",
+   "So circle m."
+  ],
+  "why": "We use meters for long things.",
+  "say": [
+   "A pencil is 12 cm.",
+   "A bus is 12 m."
+  ],
+  "answer": "A bus is 12 m long.",
+  "keep": [{"k": "gk", "p": [["ruler", 13, {"o": [0, 12, "pencil: 12 cm"]}]]}, {"k": "gk", "p": [["em", "🚌", null, 84], ["nl", 0, 12, 1, {"j": [[0, 1, "", 1], [1, 2, "", 1], [2, 3, "", 1], [3, 4, "", 1], [4, 5, "", 1], [5, 6, "", 1], [6, 7, "", 1], [7, 8, "", 1], [8, 9, "", 1], [9, 10, "", 1], [10, 11, "", 1], [11, 12, "", 1]], "l": 1}], ["t", "12 big steps", "k", 24]]}, {"k": "gk", "p": [["em", "🚌", null, 84], ["eq", "A bus is 12 {b:m} long.", 30], ["opt", ["cm", "m"], {}]]}]
+ },
+ "youdo-6": {
+  "goal": "We decide: which sums are equal to 60?",
+  "steps": [
+   "25 + 15 = 40, and 40 + 20 = 60. Yes.",
+   "14 + 16 = 30, and 30 + 30 = 60. Yes.",
+   "25 + 25 = 50, and 50 + 5 = 55. No.",
+   "11 + 19 = 30, and 30 + 30 = 60. Yes.",
+   "So circle 20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30."
+  ],
+  "why": "We look for ones that make 10, because they are quick to add.",
+  "say": [
+   "Look for a ten.",
+   "60 is 6 tens.",
+   "25 + 25 + 5 is only 55."
+  ],
+  "answer": "20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 are equal to 60.",
+  "keep": [{"k": "gk", "p": [["bar", [["60", [[60, "60", "y"]]], ["sum", [[20, "20", "r"], [25, "25", "b"], [15, "15", "g"]]]]], ["eq", "40 + 20 = 60", 34]]}, {"k": "gk", "p": [["bar", [["60", [[60, "60", "y"]]], ["sum", [[30, "30", "r"], [14, "14", "b"], [16, "16", "g"]]]]], ["eq", "30 + 30 = 60", 34]]}, {"k": "gk", "p": [["bar", [["60", [[60, "60", "y"]]], ["sum", [[25, "25", "r"], [25, "25", "b"], [5, "5", "g"]]]]], ["eq", "50 + 5 = 55", 34]]}, {"k": "gk", "p": [["bar", [["60", [[60, "60", "y"]]], ["sum", [[11, "11", "r"], [19, "19", "b"], [30, "30", "g"]]]]], ["eq", "30 + 30 = 60", 34]]}, {"k": "gk", "p": [["opt", [["20 + 25 + 15", "now"], ["30 + 14 + 16", "now"], "25 + 25 + 5", ["11 + 19 + 30", "now"]], {"per": 2}]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: 26 + 14 + 35, and why Ray is wrong.",
+  "steps": [
+   "Tens: 20 + 10 + 30 = 60.",
+   "Ones: 6 + 4 + 5 = 15. That is 1 new ten and 5 ones.",
+   "60 + 15 = 75.",
+   "65 has only 6 tens. The new ten is missing.",
+   "So 26 + 14 + 35 = 75. Ray forgot the new ten."
+  ],
+  "why": "The ones make 15, and 15 has a ten in it.",
+  "say": [
+   "The tens make 60.",
+   "The ones make 15.",
+   "60 + 15 = 75."
+  ],
+  "answer": "No. 26 + 14 + 35 = 75. Ray forgot the ten made by the ones."
+ },
+ "pre-1": {
+  "goal": "We find: 40 + 30 + 20.",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens. 20 is 2 tens.",
+   "4 tens + 3 tens = 7 tens. That is 70.",
+   "Add the last 2 tens.",
+   "So 70 + 20 = 90."
+  ],
+  "why": "We add tens the same way as ones: 4 + 3 + 2 = 9, so 4, 3 and 2 tens make 9 tens.",
+  "say": [
+   "Add the tens.",
+   "4 tens, 3 tens, 2 tens.",
+   "70 and 20 is 90."
+  ],
+  "answer": "40 + 30 + 20 = 90.",
+  "pic": {
+   "fp": "5eu8gt",
+   "see": [
+    ["Look at the rods: 4 rods, 3 rods, 2 rods. Each rod is 1 ten.", {"k": "own", "marks": [["t", 28, 96, "4 tens", "o", 24], ["t", 166, 96, "3 tens", "o", 24], ["t", 288, 96, "2 tens", "o", 24]], "crop": [-8, -6, 360, 120]}],
+    ["Count the tens on a line. Jump 40. Then jump 30 more. This is 70.", [{"k": "own", "marks": [["t", 28, 96, "4 tens", "o", 24], ["t", 166, 96, "3 tens", "o", 24], ["t", 288, 96, "2 tens", "o", 24]], "crop": [-8, -6, 360, 120], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 40, "+40"], [40, 70, "+30"]], "ring": [70]}]],
+    ["So jump 20 more. Write the number for the gold box.", [{"k": "own", "marks": [["t", 28, 96, "4 tens", "o", 24], ["t", 166, 96, "3 tens", "o", 24], ["t", 288, 96, "2 tens", "o", 24]], "crop": [-8, -6, 360, 120], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 40, "+40"], [40, 70, "+30"], [70, 90, "+20"]], "ask": [90]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: 23 + 14 + 31.",
+  "steps": [
+   "Add the tens: 20 + 10 + 30 = 60.",
+   "Add the ones: 3 + 4 + 1 = 8.",
+   "Put the tens and the ones together.",
+   "So 60 + 8 = 68."
+  ],
+  "why": "Tens go with tens and ones go with ones. We can add in any order.",
+  "say": [
+   "Tens: 60.",
+   "Ones: 8.",
+   "60 and 8 is 68."
+  ],
+  "answer": "23 + 14 + 31 = 68. The tens are 60 and the ones are 8.",
+  "pic": {
+   "fp": "vo1hpt",
+   "make": [
+    ["Build 23, 14 and 31 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"lab": "23"}], ["b10", 0, 1, 4, {"lab": "14"}], ["b10", 0, 3, 1, {"lab": "31"}]]]}],
+    ["Push all the rods together. How many tens?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "? tens"}], ["b10", 0, 0, 3], ["b10", 0, 0, 4], ["b10", 0, 0, 1]]]}],
+    ["There are 6 tens. Now push the cubes together. How many ones?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens"}], ["b10", 0, 0, 3, {"lab": "3 ones"}], ["b10", 0, 0, 4, {"lab": "4 ones"}], ["b10", 0, 0, 1, {"lab": "1 one"}]]]}]
+   ],
+   "see": [
+    ["Ring the rods in each number. They are 20, 10 and 30.", {"k": "own", "marks": [["ring", 0, 0, 37, 118], ["ring", 136.4, 0, 19, 118], ["ring", 254.8, 0, 55, 118], ["t", 18, 134, "20", "o", 24], ["t", 145.4, 134, "10", "o", 24], ["t", 281.8, 134, "30", "o", 24]], "crop": [-8, -8, 376.8, 158]}],
+    ["Ring the cubes in each number. They are 3, 4 and 1.", {"k": "own", "marks": [["ring", 46, 82, 36, 36], ["ring", 164.4, 82, 36, 36], ["ring", 318.8, 99, 19, 19], ["t", 64, 134, "3", "r", 24], ["t", 182.4, 134, "4", "r", 24], ["t", 328.3, 134, "1", "r", 24]], "crop": [-8, -8, 376.8, 158]}],
+    ["Write the numbers in a chart. Add the ones: 3 + 4 + 1 = ?", [{"k": "own", "marks": [["ring", 46, 82, 36, 36], ["ring", 164.4, 82, 36, 36], ["ring", 318.8, 99, 19, 19], ["t", 64, 134, "3", "r", 24], ["t", 182.4, 134, "4", "r", 24], ["t", 328.3, 134, "1", "r", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "23"], ["", "14"], ["", "31"], ["ones", "?"]], "hl": ["O"]}]],
+    ["3 + 4 + 1 = 8. There are 8 ones.", [{"k": "own", "marks": [["ring", 46, 82, 36, 36], ["ring", 164.4, 82, 36, 36], ["ring", 318.8, 99, 19, 19], ["t", 64, 134, "3", "r", 24], ["t", 182.4, 134, "4", "r", 24], ["t", 328.3, 134, "1", "r", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "23"], ["", "14"], ["", "31"], ["ones", "8"]], "hl": ["O"]}]],
+    ["Now add the tens: 20 + 10 + 30 = ?", [{"k": "own", "marks": [["ring", 0, 0, 37, 118], ["ring", 136.4, 0, 19, 118], ["ring", 254.8, 0, 55, 118], ["t", 18, 134, "20", "o", 24], ["t", 145.4, 134, "10", "o", 24], ["t", 281.8, 134, "30", "o", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "23"], ["", "14"], ["", "31"], ["ones", "8"], ["tens", "?0"]], "hl": ["T"]}]],
+    ["20 + 10 + 30 = 60. The tens make 60.", [{"k": "own", "marks": [["ring", 0, 0, 37, 118], ["ring", 136.4, 0, 19, 118], ["ring", 254.8, 0, 55, 118], ["t", 18, 134, "20", "o", 24], ["t", 145.4, 134, "10", "o", 24], ["t", 281.8, 134, "30", "o", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "23"], ["", "14"], ["", "31"], ["ones", "8"], ["tens", "60"]], "hl": ["T"]}]],
+    ["So put the tens and the ones together. Write the total.", [{"k": "own", "marks": [["t", 41, 134, "23", "n", 24], ["t", 168, 134, "14", "n", 24], ["t", 296, 134, "31", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "gk", "p": [["pw", "?", ["60", "8"]]]}]]
+   ]
+  },
+  "fill": ["68"]
+ },
+ "wedo-0": {
+  "goal": "We find: 32 + 15 + 21.",
+  "steps": [
+   "Ones: 2 + 5 + 1 = 8.",
+   "Tens: 30 + 10 + 20 = 60.",
+   "Put the tens and the ones together.",
+   "So 60 + 8 = 68."
+  ],
+  "why": "We add the ones, then the tens, then put them together. 8 ones do not make a new ten.",
+  "say": [
+   "Ones: 8.",
+   "Tens: 60.",
+   "60 + 8 = 68."
+  ],
+  "answer": "32 + 15 + 21 = 68. The tens are 60 and the ones are 8.",
+  "pic": {
+   "fp": "1rr6c35",
+   "make": [
+    ["Build 32, 15 and 21 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}], ["b10", 0, 1, 5, {"lab": "15"}], ["b10", 0, 2, 1, {"lab": "21"}]]]}],
+    ["Push the cubes together: 2, 5 and 1. How many ones?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["b10", 0, 1, 0], ["b10", 0, 2, 0], ["b10", 0, 0, 8, {"lab": "? ones"}]]]}],
+    ["There are 8 ones. Now push the rods together. How many tens?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "30 + 10"}], ["b10", 0, 2, 0, {"lab": "+ 20"}], ["b10", 0, 0, 8, {"lab": "8 ones"}]]]}]
+   ],
+   "see": [
+    ["Look at the rods and cubes. They show 32, 15 and 21.", {"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158]}],
+    ["Write the numbers in a chart. Add the ones: 2 + 5 + 1 = ?", [{"k": "own", "marks": [["ring", 64, 99, 36, 19], ["ring", 182.4, 65, 36, 53], ["ring", 318.8, 99, 19, 19], ["t", 82, 134, "2", "r", 24], ["t", 200.4, 134, "5", "r", 24], ["t", 328.3, 134, "1", "r", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "32"], ["", "15"], ["", "21"], ["ones", "?"]], "hl": ["O"]}]],
+    ["2 + 5 + 1 = 8. There are 8 ones.", [{"k": "own", "marks": [["ring", 64, 99, 36, 19], ["ring", 182.4, 65, 36, 53], ["ring", 318.8, 99, 19, 19], ["t", 82, 134, "2", "r", 24], ["t", 200.4, 134, "5", "r", 24], ["t", 328.3, 134, "1", "r", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "32"], ["", "15"], ["", "21"], ["ones", "8"]], "hl": ["O"]}]],
+    ["Now add the tens: 30 + 10 + 20 = ?", [{"k": "own", "marks": [["ring", 0, 0, 55, 118], ["ring", 154.4, 0, 19, 118], ["ring", 272.8, 0, 37, 118], ["t", 27, 134, "30", "o", 24], ["t", 164, 134, "10", "o", 24], ["t", 291, 134, "20", "o", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "32"], ["", "15"], ["", "21"], ["ones", "8"], ["tens", "?0"]], "hl": ["T"]}]],
+    ["30 + 10 + 20 = 60. The tens make 60.", [{"k": "own", "marks": [["ring", 0, 0, 55, 118], ["ring", 154.4, 0, 19, 118], ["ring", 272.8, 0, 37, 118], ["t", 27, 134, "30", "o", 24], ["t", 164, 134, "10", "o", 24], ["t", 291, 134, "20", "o", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "32"], ["", "15"], ["", "21"], ["ones", "8"], ["tens", "60"]], "hl": ["T"]}]],
+    ["Check on a number line. Start at 32. Jump 10, then jump 5. Where do you land?", [{"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 110}, {"k": "line", "lo": 30, "hi": 70, "step": 1, "lab": [30, 32, 40, 50, 60, 70], "jumps": [[32, 42, "+10"], [42, 47, "+5"]], "ask": [47]}]],
+    ["You land on 42, then on 47. 32 + 15 = 47.", [{"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 110}, {"k": "line", "lo": 30, "hi": 70, "step": 1, "lab": [30, 32, 40, 42, 47, 50, 60, 70], "jumps": [[32, 42, "+10"], [42, 47, "+5"]], "ring": [47]}]],
+    ["So add 21 more: jump 20, then jump 1. Write the total. Is it 60 + 8?", [{"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 110}, {"k": "line", "lo": 30, "hi": 70, "step": 1, "lab": [30, 32, 40, 42, 47, 50, 60], "jumps": [[32, 42, "+10"], [42, 47, "+5"], [47, 67, "+20"], [67, 68, "+1"]], "ask": [68]}]]
+   ]
+  },
+  "fill": ["68"]
+ },
+ "youdo-0": {
+  "goal": "We find: 12 + 23 + 31.",
+  "steps": [
+   "Tens: 10 + 20 + 30 = 60.",
+   "Ones: 2 + 3 + 1 = 6.",
+   "Put the tens and the ones together.",
+   "So 60 + 6 = 66."
+  ],
+  "why": "Tens go with tens and ones go with ones.",
+  "say": [
+   "Tens: 60.",
+   "Ones: 6.",
+   "60 and 6 is 66."
+  ],
+  "answer": "12 + 23 + 31 = 66. The tens are 60 and the ones are 6.",
+  "pic": {
+   "fp": "1qglg1b",
+   "make": [
+    ["Build 12, 23 and 31 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 2, {"lab": "12"}], ["b10", 0, 2, 3, {"lab": "23"}], ["b10", 0, 3, 1, {"lab": "31"}]]]}],
+    ["Push the rods together. Leave the cubes. How many tens?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "? tens"}], ["b10", 0, 0, 2], ["b10", 0, 0, 3], ["b10", 0, 0, 1]]]}],
+    ["There are 6 tens. Now push the cubes together. How many ones?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens"}], ["b10", 0, 0, 2, {"lab": "2 ones"}], ["b10", 0, 0, 3, {"lab": "3 ones"}], ["b10", 0, 0, 1, {"lab": "1 one"}]]]}]
+   ],
+   "see": [
+    ["Ring the rods. Add the tens: 10 + 20 + 30 = ?", {"k": "own", "marks": [["ring", 0, 0, 19, 118], ["ring", 118.4, 0, 37, 118], ["ring", 254.8, 0, 55, 118], ["t", 9, 134, "10", "o", 24], ["t", 136.4, 134, "20", "o", 24], ["t", 281.8, 134, "30", "o", 24], ["t", 385, 134, "= ?", "o", 24]], "crop": [-8, -8, 462.8, 158]}],
+    ["10 + 20 + 30 = 60. The tens make 60.", {"k": "own", "marks": [["ring", 0, 0, 19, 118], ["ring", 118.4, 0, 37, 118], ["ring", 254.8, 0, 55, 118], ["t", 9, 134, "10", "o", 24], ["t", 136.4, 134, "20", "o", 24], ["t", 281.8, 134, "30", "o", 24], ["t", 385, 134, "= 60", "o", 24]], "crop": [-8, -8, 462.8, 158]}],
+    ["Ring the cubes. They are 2, 3 and 1. Add these ones.", {"k": "own", "marks": [["ring", 28, 99, 36, 19], ["ring", 164.4, 82, 36, 36], ["ring", 318.8, 99, 19, 19], ["t", 46, 134, "2", "r", 24], ["t", 182.4, 134, "3", "r", 24], ["t", 328.3, 134, "1", "r", 24]], "crop": [-8, -8, 462.8, 158]}],
+    ["So write the tens, the ones and the total.", [{"k": "own", "marks": [["t", 32, 134, "12", "n", 24], ["t", 159, 134, "23", "n", 24], ["t", 296, 134, "31", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "eq", "rows": ["10 + 20 + 30 = 60", "2 + 3 + 1 = ?", "60 + ? = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: is 20 + 30 + 10 + 20 = 80 true or false?",
+  "steps": [
+   "20 + 30 = 50.",
+   "50 + 10 = 60.",
+   "Add the last 20. Compare with 80.",
+   "So 60 + 20 = 80. It is the same. Circle True."
+  ],
+  "why": "All the numbers are tens. 2 + 3 + 1 + 2 tens make 8 tens, and 8 tens is 80.",
+  "say": [
+   "Count the tens.",
+   "8 tens is 80.",
+   "It is true."
+  ],
+  "answer": "True. 20 + 30 + 10 + 20 = 80.",
+  "pic": {
+   "fp": "16i8nu7",
+   "make": [
+    ["Put out 2 rods, 3 rods, 1 rod and 2 rods.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 2, 0, {"lab": "20"}]]]}],
+    ["Push the first two groups together. Count in tens: 50.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 2, 0, {"lab": "20"}]]]}],
+    ["Push in the other rods. Keep counting in tens. Do you get to 80?", [{"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["t", "+", "n", 30], ["b10", 0, 1, 0, {"lab": "10"}], ["t", "+", "n", 30], ["b10", 0, 2, 0, {"lab": "20"}]]]}, {"k": "cards", "items": ["80 ?"]}]]
+   ],
+   "see": [
+    ["Look at the rods. Each rod is 1 ten.", {"k": "own", "marks": [["t", 18, 114, "20", "o", 26], ["t", 155, 114, "30", "o", 26], ["t", 283, 114, "10", "o", 26], ["t", 403, 114, "20", "o", 26]], "crop": [-8, -6, 481, 136]}],
+    ["Jump on a line. Start at 0. Jump 20. Then jump 30. You are at 50.", [{"k": "own", "marks": [["t", 18, 114, "20", "o", 26], ["t", 155, 114, "30", "o", 26], ["t", 283, 114, "10", "o", 26], ["t", 403, 114, "20", "o", 26]], "crop": [-8, -6, 481, 136], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 20, "+20"], [20, 50, "+30"]], "ring": [50]}]],
+    ["Jump 10 more. Then jump 20 more. Which number goes in the gold box?", [{"k": "own", "marks": [["t", 18, 114, "20", "o", 26], ["t", 155, 114, "30", "o", 26], ["t", 283, 114, "10", "o", 26], ["t", 403, 114, "20", "o", 26]], "crop": [-8, -6, 481, 136], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 20, "+20"], [20, 50, "+30"], [50, 60, "+10"], [60, 80, "+20"]], "ask": [80]}]],
+    ["So count all the rods in tens. Is the total 80? Circle True or False.", [{"k": "own", "marks": [["t", 18, 114, "20", "o", 26], ["t", 155, 114, "30", "o", 26], ["t", 283, 114, "10", "o", 26], ["t", 403, 114, "20", "o", 26]], "crop": [-8, -6, 481, 136], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 41 + 15 + 22.",
+  "steps": [
+   "Ones: 1 + 5 + 2 = 8. Write 8 under Ones.",
+   "Tens: add 4 + 1 + 2. Write the tens under Tens.",
+   "So there are 7 tens and 8 ones. 41 + 15 + 22 = 78."
+  ],
+  "why": "Ones go under ones and tens go under tens, so we add each column.",
+  "say": [
+   "Ones: 8.",
+   "Tens: 7.",
+   "The total is 78."
+  ],
+  "answer": "41 + 15 + 22 = 78.",
+  "pic": {
+   "fp": "1dnqigp",
+   "make": [
+    ["Build 41, 15 and 22 with counters. Put tens under T and ones under O.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 1}, {"T": 1, "O": 5}, {"T": 2, "O": 2}]}],
+    ["Push the ones together: 1 + 5 + 2. How many ones?", {"k": "pv", "cols": "T O", "cnt": [{"T": 4}, {"T": 1}, {"T": 2, "O": 8}]}],
+    ["There are 8 ones. Now push the tens together: 4, 1 and 2. How many tens?", {"k": "pv", "cols": "T O", "cnt": [{"T": 5}, {"T": 2, "O": 8}]}]
+   ],
+   "see": [
+    ["Look at the columns. Ones are under ones. Tens are under tens.", {"k": "own", "marks": [["ring", 37, 37, 64, 144], ["ring", 107, 37, 64, 144]]}],
+    ["Add down the Ones column: 1 + 5 + 2 = ?", {"k": "own", "marks": [["ring", 107, 37, 64, 144], ["t", 139, 209, "?", "b", 34]]}],
+    ["1 + 5 + 2 = 8. Write 8 under Ones.", {"k": "own", "marks": [["ring", 107, 37, 64, 144], ["t", 139, 209, "8", "b", 34]]}],
+    ["So add down the Tens column: 4 + 1 + 2. Write the tens.", {"k": "own", "marks": [["ring", 37, 37, 64, 144], ["t", 139, 209, "8", "b", 34], ["t", 69, 209, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["7"]
+ },
+ "youdo-4": {
+  "goal": "We find: which number is 13 + 24 + 16 + 21.",
+  "steps": [
+   "Ones: 3 + 4 + 6 + 1 = 14.",
+   "14 is 1 ten and 4 ones. Write 4. Put 1 new ten with the tens.",
+   "Add the tens and the new ten: 1 + 2 + 1 + 2 + 1.",
+   "So there are 7 tens and 4 ones. The total is 74. Circle 74."
+  ],
+  "why": "10 ones make 1 new ten, and we must add this ten too.",
+  "say": [
+   "Ones: 14.",
+   "Write 4. 1 new ten.",
+   "Tens: 7. Circle 74."
+  ],
+  "answer": "13 + 24 + 16 + 21 = 74. Circle 74.",
+  "pic": {
+   "fp": "2cfslh",
+   "make": [
+    ["Build 13, 24, 16 and 21 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 3, {"lab": "13"}], ["b10", 0, 2, 4, {"lab": "24"}], ["b10", 0, 1, 6, {"lab": "16"}], ["b10", 0, 2, 1, {"lab": "21"}]]]}],
+    ["Push the rods together. Push the cubes together: 3 + 4 + 6 + 1 = ?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "rods"}], ["b10", 0, 0, 14, {"lab": "? ones"}]]]}],
+    ["3 + 4 + 6 + 1 = 14. There are 14 ones.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "rods"}], ["b10", 0, 0, 14, {"lab": "14 ones"}]]]}],
+    ["Take 10 cubes away. Exchange them for 1 rod.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "rods"}], ["b10", 0, 0, 14, {"lab": "14 ones", "x": [0, 0, 10]}]]]}],
+    ["Put the new rod with the other rods. Count the tens.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "tens"}], ["b10", 0, 0, 0, {"a": [0, 1, 0], "lab": "new ten"}], ["b10", 0, 0, 4, {"lab": "4 ones"}]]]}]
+   ],
+   "see": [
+    ["Start with the Ones column: 3 + 4 + 6 + 1 = ?", {"k": "own", "marks": [["ring", 107, 37, 64, 194], ["t", 206, 259, "?", "b", 30]], "crop": [-6, 0, 250, 316]}],
+    ["3 + 4 + 6 + 1 = 14. There are 14 ones.", {"k": "own", "marks": [["ring", 107, 37, 64, 194], ["t", 206, 259, "14", "b", 30]], "crop": [-6, 0, 250, 316]}],
+    ["14 is 1 ten and 4 ones. Write 4 under Ones. Write the new ten under Tens.", {"k": "own", "marks": [["t", 139, 259, "4", "b", 30], ["t", 69, 301, "1", "r", 24]], "crop": [-6, 0, 250, 316]}],
+    ["Add the Tens column. Add the new ten too: 1 + 2 + 1 + 2 + 1.", {"k": "own", "marks": [["ring", 37, 37, 64, 194], ["ring", 56, 288, 26, 26], ["t", 139, 259, "4", "b", 30], ["t", 69, 301, "1", "r", 24], ["t", 69, 259, "?", "r", 30]], "crop": [-6, 0, 250, 316]}],
+    ["So write the tens. Circle the same number.", [{"k": "own", "marks": [["t", 139, 259, "4", "b", 30], ["t", 69, 301, "1", "r", 24], ["t", 69, 259, "?", "r", 30]], "crop": [-6, 0, 250, 316]}, {"k": "cards", "items": ["64", "74", "614", "84"], "w": 4}]]
+   ]
+  },
+  "fill": ["7"]
+ },
+ "exit-1": {
+  "goal": "We find: 19 + 11 + 36. We make a 10 first.",
+  "steps": [
+   "Find a 10: 9 + 1 = 10. Circle 9 and 1.",
+   "Ones: 10 + 6 = 16.",
+   "Tens: 10 + 10 + 30 = 50.",
+   "So 50 + 16 = 66."
+  ],
+  "why": "Two ones that make 10 are easy to add first.",
+  "say": [
+   "9 and 1 make 10.",
+   "Ones: 16. Tens: 50.",
+   "50 + 16 = 66."
+  ],
+  "answer": "9 and 1 make 10. 19 + 11 + 36 = 66.",
+  "pic": {
+   "fp": "12aftjb",
+   "make": [
+    ["Build 19, 11 and 36 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 9, {"lab": "19"}], ["b10", 0, 1, 1, {"lab": "11"}], ["b10", 0, 3, 6, {"lab": "36"}]]]}],
+    ["Put the 9 ones from 19 in a ten frame. Look at the empty square.", {"k": "gk", "p": [["row", ["tf", 9, 0], ["b10", 0, 0, 1, {"lab": "from 11"}], ["b10", 0, 0, 6, {"lab": "from 36"}]]]}],
+    ["Fill the frame with the ones from 11 or from 36. Which ones fit?", "="],
+    ["A full frame is 10 ones. Exchange it for 1 rod. Count the rods. Count the cubes that are left.", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["t", "= 1 ten", "n", 30]]]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "tens"}], ["b10", 0, 0, 0, {"a": [0, 1, 0], "lab": "new ten"}], ["b10", 0, 0, 6, {"lab": "? ones"}]]]}]]
+   ],
+   "see": [
+    ["Look at the ones in each number: 9, 1 and 6.", {"k": "own", "marks": [["ring", 28, 31, 36, 87], ["ring", 146.4, 99, 19, 19], ["ring", 300.8, 65, 36, 53], ["t", 46, 134, "9", "r", 24], ["t", 155.9, 134, "1", "r", 24], ["t", 318.8, 134, "6", "r", 24]], "crop": [-8, -8, 358.8, 158]}],
+    ["9 needs how many more to make 10? Circle the two ones that make 10.", [{"k": "own", "marks": [["t", 46, 134, "9", "r", 24], ["t", 155.9, 134, "1", "r", 24], ["t", 318.8, 134, "6", "r", 24]], "crop": [-8, -8, 358.8, 158]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 9, 10], "jumps": [[9, 10, "+ ?"]]}]],
+    ["9 + 1 = 10. Now add the last 6 ones: 10 + 6 = ?", [{"k": "own", "marks": [["ring", 28, 31, 36, 87], ["ring", 146.4, 99, 19, 19], ["ring", 300.8, 65, 36, 53], ["t", 46, 134, "9", "r", 24], ["t", 155.9, 134, "1", "r", 24], ["t", 318.8, 134, "6", "r", 24]], "crop": [-8, -8, 358.8, 158], "h": 140}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 9, 10], "jumps": [[10, 16, "+6"]], "ask": [16]}]],
+    ["10 + 6 = 16. There are 16 ones.", [{"k": "own", "marks": [["ring", 28, 31, 36, 87], ["ring", 146.4, 99, 19, 19], ["ring", 300.8, 65, 36, 53], ["t", 46, 134, "9", "r", 24], ["t", 155.9, 134, "1", "r", 24], ["t", 318.8, 134, "6", "r", 24]], "crop": [-8, -8, 358.8, 158], "h": 140}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 9, 10, 16], "jumps": [[10, 16, "+6"]], "ring": [16]}]],
+    ["Ring the rods. Add the tens: 10 + 10 + 30 = ?", {"k": "own", "marks": [["ring", 0, 0, 19, 118], ["ring", 118.4, 0, 19, 118], ["ring", 236.8, 0, 55, 118], ["t", 9, 134, "10", "o", 24], ["t", 127.4, 134, "10", "o", 24], ["t", 263.8, 134, "30", "o", 24], ["t", 367, 134, "= ?", "o", 24]], "crop": [-8, -8, 444.8, 158]}],
+    ["10 + 10 + 30 = 50. The tens make 50.", {"k": "own", "marks": [["ring", 0, 0, 19, 118], ["ring", 118.4, 0, 19, 118], ["ring", 236.8, 0, 55, 118], ["t", 9, 134, "10", "o", 24], ["t", 127.4, 134, "10", "o", 24], ["t", 263.8, 134, "30", "o", 24], ["t", 367, 134, "= 50", "o", 24]], "crop": [-8, -8, 444.8, 158]}],
+    ["So put the tens and the ones together. Write the total.", [{"k": "own", "marks": [["t", 32, 134, "19", "n", 24], ["t", 141, 134, "11", "n", 24], ["t", 286, 134, "36", "n", 24]], "crop": [-8, -8, 358.8, 158], "h": 140}, {"k": "gk", "p": [["pw", "?", ["50", "16"]]]}]]
+   ]
+  },
+  "fill": ["66"]
+ },
+ "exit-0": {
+  "goal": "We find: the total of 34, 12, 21 and 23.",
+  "steps": [
+   "Split each number into tens and ones.",
+   "Add the ones: 4 + 2 + 1 + 3 = 10.",
+   "Add the tens: 30 + 10 + 20 + 20 = 80.",
+   "So 80 + 10 = 90. 34 + 12 + 21 + 23 = 90."
+  ],
+  "why": "Tens add to tens. Ones add to ones. Then we put the 2 totals together.",
+  "say": [
+   "Tens and ones.",
+   "The ones make 10.",
+   "The tens make 80.",
+   "The total is 90."
+  ],
+  "answer": "Tens: 80. Ones: 10. 80 + 10 = 90.",
+  "keep": [{"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "?", "?"]], "hc": []}, {"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "?", "10"]], "hc": [2]}, {"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "80", "10"]], "hc": [1]}, [{"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "80", "10"]], "hc": []}, {"k": "eq", "rows": ["80 + 10 = 90"]}]],
+  "pic": {"fp": "1kf4501", "make": [
+    ["Build 34, 12, 21 and 23.", {"k": "gk", "p": [["row", ["b10", 0, 3, 4, {"lab": "34"}], ["b10", 0, 1, 2, {"lab": "12"}], ["b10", 0, 2, 1, {"lab": "21"}], ["b10", 0, 2, 3, {"lab": "23"}]]]}],
+    ["Put all the cubes together. How many ones?", {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "tens"}], ["b10", 0, 0, 10, {"lab": "4 + 2 + 1 + 3 = ?"}]]]}],
+    ["10 ones! Exchange 10 cubes for 1 rod.", {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "tens"}], ["b10", 0, 1, 0, {"lab": "10 ones = 1 ten"}]]]}],
+    ["Count all the rods in tens. What is the total?", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "10, 20, 30, ... ?"}]]}]], "see": [
+    ["We add 4 numbers. How many in all?", {"k": "bar", "rows": [{"top": "?", "parts": [[34, "34", "r"], [12, "12", "b"], [21, "21", "g"], [23, "23", "o"]]}]}],
+    ["Split each number. Add the ones first. How many ones?", {"k": "bar", "fit": true, "rows": [{"lab": "Ones", "parts": [[4, "4", "r"], [2, "2", "b"], [1, "1", "g"], [3, "3", "o"]], "under": [[0, 3, "?"]]}]}],
+    ["There are 10 ones. Now add the tens. How many?", {"k": "bar", "fit": true, "rows": [{"lab": "Ones", "parts": [[4, "4", "r"], [2, "2", "b"], [1, "1", "g"], [3, "3", "o"]], "under": [[0, 3, "10"]]}, {"lab": "Tens", "parts": [[30, "30", "r"], [10, "10", "b"], [20, "20", "g"], [20, "20", "o"]], "under": [[0, 3, "?"]]}]}],
+    ["So put the tens and the ones together. Write the total.", [{"k": "bar", "rows": [{"top": "?", "parts": [[80, "80 (tens)", "y"], [10, "10", "n"]]}]}, {"k": "eq", "rows": ["80 + 10 = ?"]}]]]}
  }
 }

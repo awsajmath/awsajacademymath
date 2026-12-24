@@ -118,7 +118,21 @@
    "5% is 5 hundredths.",
    "5 hundredths is 0.05."
   ],
-  "answer": "b) 0.05 is equal to 5%."
+  "answer": "b) 0.05 is equal to 5%.",
+  "pic": {
+   "fp": "7w7mu4",
+   "make": [
+    ["Take a hundred square. Shade 5 small squares. This is 5%.", {"k": "sq100", "n": [5], "names": ["5%"]}],
+    ["Take one more. For 0.5, shade 5 columns. Is it the same as 5%?", {"k": "sq100", "n": [5, 50], "names": ["5%", "0.5"]}],
+    ["Make 5% with counters. 1 small square is 1 hundredth. Read the number.", {"k": "pv", "cols": "O . t h th", "cnt": [{"h": 5}]}]
+   ],
+   "see": [
+    ["5% means 5 out of 100. That is 5 hundredths.", {"k": "sq100", "n": [5], "names": ["5%"]}],
+    ["Write the 4 choices in a chart.", {"k": "pv", "cols": "O . t h th", "rows": [["a", "0.5"], ["b", "0.05"], ["c", "5.0"], ["d", "0.005"]]}],
+    ["Look at the hundredths column. We need a 5 in this place.", {"k": "pv", "cols": "O . t h th", "rows": [["a", "0.5"], ["b", "0.05"], ["c", "5.0"], ["d", "0.005"]], "hl": ["h"]}],
+    ["So circle the number with 5 hundredths.", [{"k": "pv", "cols": "O . t h th", "rows": [["a", "0.5"], ["b", "0.05"], ["c", "5.0"], ["d", "0.005"]], "hl": ["h"]}, {"k": "cards", "items": ["a) 0.5", "b) 0.05", "c) 5.0", "d) 0.005"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is Laith right that 0.6 is 6%?",
@@ -148,7 +162,22 @@
    "Same form first.",
    "Then compare."
   ],
-  "answer": "0.34 < 87%, 0.24 < 42% and 60% = 0.6."
+  "answer": "0.34 < 87%, 0.24 < 42% and 60% = 0.6.",
+  "pic": {
+   "fp": "b3gmjf",
+   "make": [
+    ["Shade 0.34 and 87% on 2 hundred squares. Which one covers more?", {"k": "sq100", "n": [34, 87], "names": ["0.34", "87%"]}],
+    ["Shade 0.24 and 42%. Which one covers more?", {"k": "sq100", "n": [24, 42], "names": ["0.24", "42%"]}],
+    ["Shade 60% and 0.6. 0.6 is 6 full columns. Does one cover more?", {"k": "sq100", "n": [60, 60], "names": ["60%", "0.6"]}]
+   ],
+   "see": [
+    ["Change each decimal to a percent. Hundredths tell how many out of 100.", {"k": "tab", "head": ["Decimal", "Hundredths", "Percent"], "rows": [["0.34", "34", "34%"], ["0.24", "24", "24%"], ["0.6 = 0.60", "60", "60%"]]}],
+    ["First pair: put 0.34 and 87% on a percent line. Which one is farther right?", {"k": "line", "lo": 0, "hi": 100, "step": 10, "u": "%", "lab": 20, "pts": [[34, "0.34"], [87, "87%", "b"]]}],
+    ["Second pair: put 0.24 and 42% on the line. Which one is farther right?", {"k": "line", "lo": 0, "hi": 100, "step": 10, "u": "%", "lab": 20, "pts": [[24, "0.24"], [42, "42%", "b"]]}],
+    ["Last pair: put 0.6 and 60% on the line. Look: is it 1 place or 2?", {"k": "line", "lo": 0, "hi": 100, "step": 10, "u": "%", "lab": 20, "pts": [[60, "0.6 and 60%"]]}],
+    ["So write <, > or = in each box.", {"k": "eq", "rows": ["0.34 ? 87%", "0.24 ? 42%", "60% ? 0.6"]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 0.4 as a percent, and the decimal for 90%.",
@@ -211,7 +240,22 @@
    "Same form first.",
    "Then compare."
   ],
-  "answer": "0.2 = 20%, 0.01 < 10% and 0.56 > 51%."
+  "answer": "0.2 = 20%, 0.01 < 10% and 0.56 > 51%.",
+  "pic": {
+   "fp": "1nq2dva",
+   "make": [
+    ["Shade 0.2 and 20% on 2 hundred squares. 0.2 is 2 full columns. Does one cover more?", {"k": "sq100", "n": [20, 20], "names": ["0.2", "20%"]}],
+    ["Shade 0.01 and 10%. 0.01 is 1 small square. Which one covers more?", {"k": "sq100", "n": [1, 10], "names": ["0.01", "10%"]}],
+    ["Shade 0.56 and 51%. Which one covers more?", {"k": "sq100", "n": [56, 51], "names": ["0.56", "51%"]}]
+   ],
+   "see": [
+    ["A percent is out of 100. Write each percent as hundredths in the chart.", {"k": "pv", "cols": "O . t h", "rows": [["20%", "0.20"], ["10%", "0.10"], ["51%", "0.51"]]}],
+    ["First pair: 0.2 and 20%. Compare the tenths, then the hundredths.", {"k": "pv", "cols": "O . t h", "rows": [["0.2", "0.20"], ["20%", "0.20"]], "hl": ["t"]}],
+    ["Second pair: 0.01 and 10%. Compare the tenths.", {"k": "pv", "cols": "O . t h", "rows": [["0.01", "0.01"], ["10%", "0.10"]], "hl": ["t"]}],
+    ["Last pair: 0.56 and 51%. The tenths are the same. Compare the hundredths.", {"k": "pv", "cols": "O . t h", "rows": [["0.56", "0.56"], ["51%", "0.51"]], "hl": ["h"]}],
+    ["So write <, > or = in each box.", {"k": "eq", "rows": ["0.2 ? 20%", "0.01 ? 10%", "0.56 ? 51%"]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the missing part as a decimal.",
@@ -227,14 +271,36 @@
    "0.32 and 0.6 is 0.92.",
    "0.92 and 0.08 make 1."
   ],
-  "answer": "The missing part is 0.08 (8%)."
+  "answer": "The missing part is 0.08 (8%).",
+  "pic": {
+   "fp": "1xulhhz",
+   "make": [
+    ["Take a hundred square. It is 1 whole. Color 32 squares. This is 32%.", {"k": "sq100", "n": 32}],
+    ["Now 0.6. How many hundredths is 0.6?", [{"k": "sq100", "n": 32}, {"k": "eq", "rows": ["0.6 = ? hundredths"], "size": 28}]],
+    ["0.6 = 60 hundredths. Color 60 more squares. Start like this.", [{"k": "sq100", "n": 32, "n2": 20}, {"k": "eq", "rows": ["0.6 = 60 hundredths"], "size": 28}]],
+    ["Color all 60. How much of the whole stays white?", [{"k": "sq100", "n": 32, "n2": 20}, {"k": "eq", "rows": ["white part = ?"], "size": 28}]]
+   ],
+   "see": [
+    ["Look at the model. The whole is 1. One part is missing.", {"k": "own", "marks": [["ring", 196, 104, 88, 88]], "crop": [-4, 0, 296, 198]}],
+    ["Look at 32%. Change it to a decimal.", [{"k": "own", "marks": [["ring", 0, 104, 88, 88]], "h": 170, "crop": [-4, 0, 296, 198]}, {"k": "eq", "rows": ["32% = ?"]}]],
+    ["32% = 0.32. Now add the 2 parts you know. 0.32 + 0.6 = ?", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "?"]]}]}]],
+    ["0.32 + 0.6 = 0.92. This much of the whole is known.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "0.92"]]}]}]],
+    ["So take 0.92 from 1. Write the missing part as a decimal.", [{"k": "own", "marks": [["ring", 196, 104, 88, 88]], "h": 170, "crop": [-4, 0, 296, 198]}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "0.92"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 0, 104, 88, 88]], "h": 170, "crop": [-4, 0, 296, 198]}, {"k": "eq", "rows": ["32% = 0.32"]}],
+    [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "0.92"]]}]}],
+    [{"k": "own", "marks": [["ring", 196, 104, 88, 88]], "h": 170, "crop": [-4, 0, 296, 198]}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "0.92"]]}]}],
+    [{"k": "own", "marks": [["ring", 196, 104, 88, 88], ["t", 240, 148, "0.08", "b", 26]], "h": 210, "crop": [-4, 0, 296, 198]}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "", "y"]], "under": [[0, 1, "0.92"], [2, 2, "0.08"]]}]}]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 30% and 7% as decimals.",
   "steps": [
-   "Percent means out of 100.",
-   "30% is 30 hundredths: 3 tenths.",
-   "7% is 7 hundredths: no tenths.",
+   "Percent means out of 100. Each square is 1 out of 100.",
+   "30% is 30 hundredths. That is 3 full columns: 3 tenths.",
+   "7% is 7 hundredths. There is no full column: 0 tenths.",
    "So 30% = 0.3 and 7% = 0.07."
   ],
   "why": "Each percent is that many hundredths.",
@@ -244,15 +310,16 @@
    "7% is 0.07."
   ],
   "answer": "30% = 0.3 and 7% = 0.07.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": [30, 7], "names": ["30%", "7%"]}, [{"k": "sq100", "n": 30, "names": ["30%"]}, {"k": "eq", "rows": ["30/100 = 3/10"]}], [{"k": "sq100", "n": 7, "names": ["7%"]}, {"k": "eq", "rows": ["7/100"]}], [{"k": "sq100", "n": [30, 7], "names": ["30% = 0.3", "7% = 0.07"]}]]
  },
  "exit-1": {
   "goal": "We find: <, > or = for 0.6 and 60%, and 0.05 and 5%.",
   "steps": [
-   "Change each decimal to a percent.",
-   "0.6 is 60 hundredths: 60%.",
-   "0.05 is 5 hundredths: 5%.",
-   "So 0.6 = 60% and 0.05 = 5%."
+   "Shade each decimal on a hundred square.",
+   "0.6 is 6 full columns: 60 hundredths.",
+   "0.05 is 5 hundredths.",
+   "So 60 hundredths is 60% and 5 hundredths is 5%. 0.6 = 60% and 0.05 = 5%."
   ],
   "why": "Each decimal is the same number of hundredths as the percent.",
   "say": [
@@ -260,14 +327,16 @@
    "Then compare."
   ],
   "answer": "0.6 = 60% and 0.05 = 5%.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": [60, 5], "names": ["0.6", "0.05"]}, {"k": "sq100", "n": [60, 5], "names": ["0.6 = 60/100", "0.05"]}, {"k": "sq100", "n": [60, 5], "names": ["0.6 = 60/100", "0.05 = 5/100"]}, [{"k": "sq100", "n": [60, 5], "names": ["0.6 = 60%", "0.05 = 5%"]}, {"k": "eq", "rows": ["0.6 [=] 60%", "0.05 [=] 5%"], "size": 30}]]
  },
  "youdo-4": {
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
-   "Change each to a percent first.",
-   "0.03 = 3%. 0.33 = 33%. 13% and 30% stay.",
-   "Order the percents, smallest first.",
+   "13% and 30% are percents already.",
+   "0.03 is 3 hundredths. 0.03 = 3%.",
+   "0.33 is 33 hundredths. 0.33 = 33%.",
+   "33% is after 30% on the line.",
    "So the order is 0.03, 13%, 30%, 0.33."
   ],
   "why": "As percents they are 3%, 13%, 30% and 33%.",
@@ -276,7 +345,38 @@
    "Then order them."
   ],
   "answer": "The order is 0.03, 13%, 30%, 0.33.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key (13%, 0.03, 30%, 0.33)."
+  "note": "The numbers are only in the picture; they are taken from the guide and key (13%, 0.03, 30%, 0.33).",
+  "pic": {
+   "fp": "12dklkv",
+   "make": [
+    ["Take 4 hundred squares. Color 13% and 30%.", {"k": "sq100", "n": [13, 0, 30, 0], "names": ["13%", "0.03", "30%", "0.33"]}],
+    ["0.03 is 3 hundredths. How many squares do you color?", {"k": "sq100", "n": [13, 0, 30, 0], "names": ["13%", "0.03 = ?%", "30%", "0.33"]}],
+    ["Color 3 squares for 0.03. This is 3%.", {"k": "sq100", "n": [13, 3, 30, 0], "names": ["13%", "0.03 = 3%", "30%", "0.33"]}],
+    ["Color 0.33 too. Then put the squares in order, least color first.", {"k": "sq100", "n": [13, 3, 30, 0], "names": ["13%", "0.03 = 3%", "30%", "0.33 = ?%"]}]
+   ],
+   "see": [
+    ["Look at the 4 cards. 13% and 30% are percents already.", {"k": "own", "marks": [["ring", 4, 4, 130, 86], ["ring", 308, 4, 130, 86]], "crop": [0, -2, 594, 98]}],
+    ["Look at 0.03. It is 3 hundredths. 0.03 = ?%", [{"k": "own", "marks": [["ring", 156, 4, 130, 86]], "h": 130, "crop": [0, -2, 594, 98]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[13, "13%", "o"], [30, "30%", "o"]]}]],
+    ["0.03 = 3%. Put it on the line.", [{"k": "own", "marks": [["ring", 156, 4, 130, 86], ["t", 221, 114, "= 3%", "g", 28]], "h": 160, "crop": [0, -2, 594, 136]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"]]}]],
+    ["Look at 0.33. It is 33 hundredths. 0.33 = ?%", [{"k": "own", "marks": [["ring", 460, 4, 130, 86], ["t", 221, 114, "= 3%", "g", 28]], "h": 160, "crop": [0, -2, 594, 136]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"]]}]],
+    ["0.33 = 33%. Is it before 30% or after 30%?", [{"k": "own", "marks": [["ring", 460, 4, 130, 86], ["t", 221, 114, "= 3%", "g", 28], ["t", 525, 114, "= 33%", "b", 28]], "h": 160, "crop": [0, -2, 594, 136]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"]]}]],
+    ["So put 33% on the line too. Write the 4 cards from left to right.", [{"k": "own", "marks": [["t", 221, 114, "= 3%", "g", 28], ["t", 525, 114, "= 33%", "b", 28]], "h": 160, "crop": [0, -2, 594, 136]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 4, 4, 130, 86], ["ring", 308, 4, 130, 86]], "crop": [0, -2, 594, 98]},
+    [{"k": "own", "marks": [["ring", 156, 4, 130, 86]], "h": 130, "crop": [0, -2, 594, 98]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[13, "13%", "o"], [30, "30%", "o"]]}],
+    [{"k": "own", "marks": [["ring", 460, 4, 130, 86], ["t", 221, 114, "= 3%", "g", 28]], "h": 160, "crop": [0, -2, 594, 136]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"]]}],
+    [{"k": "own", "marks": [["ring", 460, 4, 130, 86], ["t", 221, 114, "= 3%", "g", 28], ["t", 525, 114, "= 33%", "b", 28]], "h": 160, "crop": [0, -2, 594, 136]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"], [33, "33%", "b"]]}],
+    [{"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"], [33, "33%", "b"]]}, {"k": "cards", "items": [["0.03", "3%"], ["13%", "13%"], ["30%", "30%"], ["0.33", "33%"]], "w": 4}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which decimals are greater than 50%?",
@@ -293,7 +393,23 @@
    "Greater means more than 0.5."
   ],
   "answer": "0.6, 0.55 and 0.9 are greater than 50%.",
-  "note": "The card's choice list runs together in the lesson text (\"0.50.60.490.050.550.9\"); read with the key as 0.5, 0.6, 0.49, 0.05, 0.55, 0.9."
+  "note": "The card's choice list runs together in the lesson text (\"0.50.60.490.050.550.9\"); read with the key as 0.5, 0.6, 0.49, 0.05, 0.55, 0.9.",
+  "pic": {
+   "fp": "bt2w92",
+   "make": [
+    ["Take a hundred square. For 50%, shade 5 full columns: 50 small squares.", {"k": "sq100", "n": [50], "names": ["50%"]}],
+    ["Take a new square. Shade 0.6 next to it. Does it cover more than 50%?", {"k": "sq100", "n": [50, 60], "names": ["50%", "0.6"]}],
+    ["Now shade 0.49 and 0.05. Does each one cover more than 50%?", {"k": "sq100", "n": [50, 49, 5], "names": ["50%", "0.49", "0.05"]}],
+    ["Shade 0.55, 0.9 and 0.5. Look for the ones that cover more than 50%.", {"k": "sq100", "n": [50, 55, 90, 50], "names": ["50%", "0.55", "0.9", "0.5"]}]
+   ],
+   "see": [
+    ["50% is half of the line from 0 to 1. Mark it: 50% = 0.5.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 0.5, 1], "pts": [[0.5, "50%", "b"]]}],
+    ["Greater than 50% is to the right of the mark. Shade this part.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 0.5, 1], "pts": [[0.5, "50%", "b"]], "shade": [[0.5, 1]]}],
+    ["Put 0.05, 0.5, 0.6 and 0.9 on the line. 0.5 is on the mark: it is equal.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 0.5, 1], "pts": [[0.5, "0.5", "b"], [0.05, "0.05"], [0.6, "0.6"], [0.9, "0.9"]], "shade": [[0.5, 1]]}],
+    ["Look closer, near the mark. Put 0.49 and 0.55. Which side is each one on?", {"k": "line", "lo": 0.45, "hi": 0.6, "step": 0.01, "lab": 0.05, "fmt": "d2", "pts": [[0.5, "50%", "b"], [0.49, "0.49"], [0.55, "0.55"]], "shade": [[0.5, 0.6]]}],
+    ["So circle every number that is greater than 50%. Do not circle an equal one.", {"k": "cards", "items": ["0.5", "0.6", "0.49", "0.05", "0.55", "0.9"], "w": 6}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Saad right that 4% is 0.4?",
@@ -358,5 +474,43 @@
    "460 + 350 = 810."
   ],
   "answer": "460 + 350 = 810."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Hamad right that 0.8 is 8%?",
+  "steps": [
+   "0.8 is 8 tenths.",
+   "8 tenths is 8 columns: 80 hundredths.",
+   "Percent means out of 100. 8% is only 8 squares.",
+   "So circle No. 0.8 = 80%."
+  ],
+  "why": "0.8 is 80 hundredths, which is 80%.",
+  "say": [
+   "0.8 is 8 tenths.",
+   "8 tenths is 80%."
+  ],
+  "answer": "No. 0.8 = 8 tenths = 80 hundredths = 80%.",
+  "ask": "Hamad says: “0.8 is 8%.” Is Hamad right? {Yes|*No} // 0.8 = [80]%"
+ },
+ "youdo-9": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Make both percents. 0.72 = 72%. 72% > 58%.",
+   "0.36 = 36%. 36% < 63%.",
+   "0.7 = 70 hundredths = 70%. 70% = 70%.",
+   "So write >, < and =."
+  ],
+  "why": "With both in percents, compare the numbers.",
+  "say": [
+   "Same form first.",
+   "Then compare."
+  ],
+  "answer": "0.72 > 58%, 0.36 < 63% and 70% = 0.7.",
+  "pic": {"fp": "1k2jpp8", "make": [["Shade 0.72 and 58% on 2 hundred squares. Which one covers more?", {"k": "sq100", "n": [72, 58], "names": ["0.72", "58%"]}], ["Shade 0.36 and 63%. Which one covers more?", {"k": "sq100", "n": [36, 63], "names": ["0.36", "63%"]}], ["Shade 70% and 0.7. 0.7 is 7 full columns. Does one cover more?", {"k": "sq100", "n": [70, 70], "names": ["70%", "0.7"]}]], "see": [["Change each decimal to a percent. Hundredths tell how many out of 100.", {"k": "tab", "head": ["Decimal", "Hundredths", "Percent"], "rows": [["0.72", "72", "72%"], ["0.36", "36", "36%"], ["0.7 = 0.70", "70", "70%"]]}], ["First pair: put 0.72 and 58% on a percent line. Which one is farther right?", {"k": "line", "lo": 0, "hi": 100, "step": 10, "u": "%", "lab": 20, "pts": [[72, "0.72"], [58, "58%", "b"]]}], ["Second pair: put 0.36 and 63% on the line. Which one is farther right?", {"k": "line", "lo": 0, "hi": 100, "step": 10, "u": "%", "lab": 20, "pts": [[36, "0.36"], [63, "63%", "b"]]}], ["Last pair: put 0.7 and 70% on the line. Look: is it 1 place or 2?", {"k": "line", "lo": 0, "hi": 100, "step": 10, "u": "%", "lab": 20, "pts": [[70, "0.7 and 70%"]]}], ["So write <, > or = in each box.", {"k": "eq", "rows": ["0.72 ? 58%", "0.36 ? 63%", "70% ? 0.7"]}]]},
+  "ask": "Write <, > or = in each box. // 0.72 [>] 58% , 0.36 [<] 63% , 70% [=] 0.7",
+  "fill": [
+   ">",
+   "<",
+   "="
+  ]
  }
 }

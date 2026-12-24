@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts every finger:</b> “Each hand is 5. Count the hands in 5s.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 5s number line and the multiplication chart (the 5 column, read down) on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 5s and the facts to 10 × 5. Leave the comparing and the sandwich story until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 × 5 = 50, 3 × 5 = 15. Shows: knows the facts.</li><li>5 coins of 5 dh: 25. Shows: uses × for money.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 × 5 = 50, 3 × 5 = 15. Shows: knows the facts.</li></ul>
 <h4>Show call</h4><p>“Is 42 in the 5 times-table? How do you know?” (No: it does not end in 0 or 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ groups of 5 = ___. ___ × 5 = ___.”</p><h4>Support</h4><p>A 0 to 60 number line in 5s, 5 dh coins and the multiplication chart.</p>""",

@@ -6,9 +6,9 @@
  "manipulatives": [
   "pv_counters",
   "counters",
-  "cubes",
   "pv_chart",
   "grid_paper",
+  "cubes",
   "coins_notes",
   "clock"
  ],
@@ -23,17 +23,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make only 753 with place value counters on a Th H T O chart.",
+   "example": "Make only 753 with place value counters on a H T O chart.",
    "sources": [
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 15)",
-    "... 8 more"
+    "... 17 more"
    ]
   },
   {
@@ -46,32 +46,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 6 rows of 8 counters.",
+   "example": "Take 8 counters.",
    "sources": [
-    "Warm-up 1",
     "Check 5",
-    "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 17 more"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make 2 cube trains: 8 (Ali, thousands) and 4 (Huda).",
-   "sources": [
-    "I Do (slide 10)"
+    "We Do (slide 13)",
+    "... 10 more"
    ]
   },
   {
@@ -84,7 +69,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make only 753 with place value counters on a Th H T O chart.",
+   "example": "Make only 753 with place value counters on a H T O chart.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -94,7 +79,7 @@
     "We Do (slide 13)",
     "You Do (slide 15)",
     "You Do (slide 16)",
-    "... 7 more"
+    "... 9 more"
    ]
   },
   {
@@ -113,16 +98,31 @@
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay out the notes and the coins in 2 groups.",
+   "example": "Make 6 cube sticks of 8 cubes.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "25 coins and notes per student (275 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 25,
+   "class_total": 275,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay a 50 dh and a 25 dh play coin.",
    "sources": [
     "Warm-up 3"
    ]
@@ -137,7 +137,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a clock to 3:00. Move the long hand round to 9.",
+   "example": "Set a clock to 3:00. Move the long hand around to 9.",
    "sources": [
     "Warm-up 2"
    ]

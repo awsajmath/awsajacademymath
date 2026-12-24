@@ -1,0 +1,173 @@
+{
+ "id": "G3_Triangles",
+ "module": "g3_triangles",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?\", work=mc([\"equilateral\", \"isosceles\", \"scalene\"]), a=\"b) isosceles\")",
+   "text": [
+    [
+     "7 cm, 4 cm and 5 cm",
+     "6 cm, 6 cm and 4 cm"
+    ]
+   ],
+   "fix": [
+    [
+     "c) scalene",
+     "b) isosceles"
+    ],
+    [
+     "7 cm, 4 cm, 5 cm. / *No equal sides*. | It is [scalene]. / I circle [c].",
+     "6 cm, 6 cm, 4 cm. / *2 equal sides*. | It is [isosceles]. / I circle [b]."
+    ],
+    [
+     "No equal sides",
+     "2 equal sides"
+    ],
+    [
+     "Circling isosceles",
+     "Circling equilateral"
+    ],
+    [
+     "\"scalene triangle\"",
+     "\"isosceles triangle\""
+    ],
+    [
+     "&quot;scalene triangle&quot;",
+     "&quot;isosceles triangle&quot;"
+    ]
+   ],
+   "steps_set": {
+    "steps": [
+     "Read the 3 lengths: 6 cm, 6 cm, 4 cm.",
+     "Are any 2 the same? Yes: 6 cm and 6 cm.",
+     "2 equal sides: isosceles.",
+     "So circle b) isosceles."
+    ],
+    "why": "2 sides are 6 cm. The third side is 4 cm, so only 2 sides are equal.",
+    "say": [
+     "6 cm, 6 cm, 4 cm.",
+     "2 equal sides.",
+     "It is isosceles.",
+     "I circle b."
+    ],
+    "answer": "It is an isosceles triangle."
+   },
+   "g3": {
+    "ask": "Are any of the sides equal?",
+    "right": "1: b) isosceles · 2: False, sides must be straight",
+    "mistake": "Says true for 2: counts the curved side."
+   },
+   "np": {
+    "mode": "tap",
+    "card": "word",
+    "prompt": "Point to the name of the triangle.",
+    "choices": [
+     "equilateral",
+     "isosceles",
+     "scalene"
+    ],
+    "answer": "isosceles",
+    "correct_when": "Points to isosceles: 2 equal sides"
+   },
+   "keep": [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "opt",
+       [
+        "a) equilateral",
+        "b) isosceles",
+        "c) scalene"
+       ],
+       {
+        "per": 1
+       }
+      ]
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "6 cm",
+       "parts": [
+        [
+         6,
+         "6",
+         "o"
+        ]
+       ]
+      },
+      {
+       "lab": "6 cm",
+       "parts": [
+        [
+         6,
+         "6",
+         "g"
+        ]
+       ]
+      },
+      {
+       "lab": "4 cm",
+       "parts": [
+        [
+         4,
+         "4",
+         "b"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         2,
+         5.657
+        ]
+       ],
+       "sides": [
+        "4 cm",
+        "6 cm",
+        "6 cm"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "opt",
+       [
+        "a) equilateral",
+        [
+         "b) isosceles",
+         "now"
+        ],
+        "c) scalene"
+       ],
+       {
+        "per": 1
+       }
+      ]
+     ]
+    }
+   ],
+   "line": "isosceles: classifies by side lengths."
+  }
+ }
+}

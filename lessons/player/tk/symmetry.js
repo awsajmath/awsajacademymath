@@ -45,7 +45,7 @@
 .wyt[data-tool="symmetry"] [data-ck="pick"] .wy-seg button[aria-pressed="true"] { color: ${C.bl}; }
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="symmetry"] .wy-mrow { flex-wrap: wrap; }
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="symmetry"] .wy-eqn { flex-basis: auto; min-width: 0; }
-.wyt[data-tool="symmetry"] .sy-eq { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-size: calc(var(--k, 1) * 1em); }
+.wyt[data-tool="symmetry"] .sy-eq { display: inline-flex; flex-wrap: wrap; justify-content: center; max-width: 100%; align-items: center; gap: 4px 8px; font-size: calc(var(--k, 1) * 1em); }
 .wyt.narrow[data-tool="symmetry"] .sy-eq { font-size: calc(var(--kn, 1) * 1em); }
 `;
     document.head.appendChild(st);
@@ -90,7 +90,7 @@
       return { kind: 'yn', sh: S.name, spec, match, wrong, word: wrong && /\bmatch\b/i.test(at) ? 'match' : null, t };
     }
     // how many lines (draw them all)
-    if (/\bhow many lines\b|\bdraw all the lines\b|\bwrite how many\b|\bnumber of lines\b/i.test(t)) {
+    if (/\bhow many lines\b|\bdraw all the lines\b|\bwrite how many\b|\bnumber of lines\b|\bhas (?:_+ )?lines of symmetry\b/i.test(t)) {
       if (S.circ) {
         const w = (at.match(/\b(infinitely many|infinite(?:ly)?|so many|lots|endless|any number|more than you can count|too many to count)\b/i) || [])[1];
         if (at && !w) return null;
@@ -203,6 +203,8 @@
   // the area of one shape: above the bottom band (the readout) and, for count, above the trial folds
   // a wide room (W 620 or more): the trial folds stand in a column on the right, the shape keeps its full height on the left
   const sideMinis = () => W >= 620;
+  // a low, wide room draws the picture smaller: its words are bigger there
+  const bigT = () => W >= 620;
   function oneBox(V, H, bot) {
     const minis = Array.isArray(V.minis), side = minis && sideMinis(), top = 34, low = H - (bot || 0) - (minis && !side ? 252 : 118);
     const h = clamp(low - top, 120, side ? 280 : 330), w = Math.min(V.circle ? h : 330, side ? 250 : 330);
@@ -235,15 +237,14 @@
     const cs = A.cands(S), L = V.spec ? A.lineOf(S, V.spec) : null;
     let g = '', top = '';
     const fg = L ? foldGeo(S, L) : null;
-    const shadow = () => { const ys = Math.max(...S.pts.map(p => p[1])), b = bbox(S.pts); return `<ellipse cx="${f2((b.x0 + b.x1) / 2 + 6)}" cy="${f2(ys + 14)}" rx="${f2((b.x1 - b.x0) * 0.46)}" ry="9" fill="#3A2A1A" opacity=".13"/>`; };
     if (V.fold != null && fg) {
       // part way: the dashed spot where the half was, the half that stays, the lifted half (its paler back when over the line)
-      g += shadow() + A.ghost(fg.flap) + A.shapeArt(fg.base, col, { shadow: false });
+      g += A.ghost(fg.flap) + A.shapeArt(fg.base, col);
       const k = V.fold, fp = fg.at(k), back = k < 0;
-      g += `<g data-id="flap" data-fold="1" pointer-events="none"><path class="sy-fl-sh" d="${PTH(fp.map(([x, y]) => [x - 8, y + 10]))}" fill="#3A2A1A" opacity=".18"/><path class="sy-fl" d="${PTH(fp)}" fill="${back ? col.back : col.f}"/><path class="sy-fl-o" d="${PTH(fp)}" fill="none" ${A.SK(1, A.LW)}/></g>`;
+      g += `<g data-id="flap" data-fold="1" pointer-events="none"><path class="sy-fl" d="${PTH(fp)}" fill="${back ? col.back : col.f}"/><path class="sy-fl-o" d="${PTH(fp)}" fill="none" ${A.SK(1, A.LW)}/></g>`;
     } else if (V.res && fg) {
       const fl = fg.at(-1), match = V.res === 'match';
-      g += shadow() + A.ghost(fg.flap) + grp('res', A.foldResult(fg.base, fl, { match }));
+      g += A.ghost(fg.flap) + grp('res', A.foldResult(fg.base, fl, { match }));
     } else g += A.shapeArt(S.pts, col, { circ: S.circ });
     // the lines found (green, numbered) and tried (orange, crossed); a circle: 4 bold lines and faint ones between
     if (V.circleLines) {
@@ -288,16 +289,16 @@
       if (L.kind === 'v') g += grp('farr', arrow(m[0] + r * 0.78, b.y0 + 12, m[0] - r * 0.6, b.y0 + 4, { c: '#3B322A', w: 6, bend: 70, head: 18 }));
       else if (L.kind === 'h') g += grp('farr', arrow(b.x1 + 4, m[1] + r * 0.6, b.x1 + 10, m[1] - r * 0.6, { c: '#3B322A', w: 6, bend: 60, head: 18 }));
       else { const c = A.cen(fg.flap), q = A.refl(c, L.A, L.B); g += grp('farr', arrow(c[0], c[1], q[0], q[1], { c: '#3B322A', w: 6, bend: 50, head: 18 })); }
-      g += grp('fchip', chip(clamp(m[0] + r * 0.7, 60, DW0 - 50), Math.min(H - (bot || 0) - 40, b.y1 + 52), 'fold', C.o, C.oe, { w: 86, sz: 21 }));
+      g += grp('fchip', chip(clamp(m[0] + r * 0.7, 60, DW0 - 50), Math.min(H - (bot || 0) - 40, b.y1 + 52), 'fold', C.o, C.oe, bigT() ? { w: 112, sz: 28, h: 44 } : { w: 86, sz: 21 }));
     }
     // the result: a tick and "match"; or crosses at where it sticks out and at the gap
     if (V.res && fg) {
       const b = bbox(S.pts);
       if (V.res === 'match') {
-        const c = A.cen(fg.base); g += grp('rtick', tick(c[0], c[1] - 18, 28) + chip(c[0], c[1] + 40, 'match', C.g, C.ge, { w: 96, sz: 21 }), { pop: true });
+        const c = A.cen(fg.base); g += grp('rtick', tick(c[0], c[1] - 18, 28) + chip(c[0], c[1] + 40, 'match', C.g, C.ge, bigT() ? { sz: 29, h: 46 } : { w: 96, sz: 21 }), { pop: true });
       } else {
         const mf = A.misfit(fg.base, fg.at(-1)), m = A.middleOf(S), b = bbox(fg.base.concat(fg.at(-1)));
-        const lab = (k, at, txt) => { if (!at) return ''; const upw = at[1] < m[1], cy = upw ? Math.max(24, b.y0 - 44) : Math.min(H - (bot || 0) - 100, b.y1 + 40); const cx = clamp(at[0], 70, DW0 - 70); return grp(k, cross(at[0], at[1], 22) + chip(cx, cy, txt, C.o, C.oe, { sz: 19, h: 36 }), { pop: true }); };
+        const lab = (k, at, txt) => { if (!at) return ''; const upw = at[1] < m[1], cy = upw ? Math.max(24, b.y0 - 44) : Math.min(H - (bot || 0) - 100, b.y1 + 40); const far = bigT() && mf.over.n > 0.03 && mf.gap.n > 0.03 && Math.abs(mf.over.at[0] - mf.gap.at[0]) < 150 && (mf.over.at[1] < m[1]) === (mf.gap.at[1] < m[1]), o = k === 'rover' ? mf.gap.at : mf.over.at, cx = clamp(far ? (at[0] + o[0]) / 2 + (at[0] < o[0] ? -1 : 1) * (k === 'rover' ? 60 : 80) : at[0], 70, DW0 - 70); return grp(k, cross(at[0], at[1], 22) + chip(cx, cy, txt, C.o, C.oe, bigT() ? { sz: 28, h: 44 } : { sz: 19, h: 36 }), { pop: true }); };
         if (mf.over.n > 0.03) g += lab('rover', mf.over.at, 'sticks out');
         if (mf.gap.n > 0.03) g += lab('rgap', mf.gap.at, 'gap');
       }
@@ -306,23 +307,23 @@
     if (V.minis && V.minis.length) {
       const side = sideMinis(), NS = Math.max(V.mN || 0, V.minis.length), N = Math.max(3, NS);
       // side: a column of slots right of the shape (each fold keeps its slot, the column as tall as the folds); else a row under the shape
-      const y0 = side ? 24 : H - (bot || 0) - 236, full = H - (bot || 0) - 96 - 24, n = V.minis.length, cw = side ? 172 : 420 / n, ch = side ? full / N : 166, hh = side ? ch * NS : 166, px = side ? 318 : 10;
+      const y0 = side ? 24 : H - (bot || 0) - 236, full = H - (bot || 0) - 96 - 24, n = V.minis.length, cw = side ? Math.min(236, Math.floor((W - 440) / 2 + 112)) : 420 / n, ch = side ? full / N : 166, hh = side ? ch * NS : 166, px = side ? 318 : 10;
       top += `<path d="${RR(px, y0, side ? cw : 420, hh, 16)}" fill="#fff" stroke="#E5DED1" stroke-width="3"/>`;
       V.minis.forEach((mi, i) => {
         const mx = side ? px + cw / 2 - 8 : 10 + cw * (i + 0.5), my = side ? y0 + ch * i + (ch - 22) / 2 : y0 + 64;
-        const sc = A.shape(V.sh, side ? { cx: mx, cy: my, w: Math.min(80, ch - 40), h: Math.min(80, ch - 40) } : { cx: mx, cy: my, w: Math.min(cw - 50, 110), h: 84 });
+        const sc = A.shape(V.sh, side ? { cx: mx, cy: my, w: Math.min(80, ch - 44), h: Math.min(80, ch - 44) } : { cx: mx, cy: my, w: Math.min(cw - 50, 110), h: 84 });
         const l = A.cands(sc).find(c => c.kind === mi.kind && c.sym === mi.sym) || A.cands(sc).find(c => c.kind === mi.kind);
         let s = '';
         if (l) {
           const fg2 = foldGeo(sc, l), fl = fg2.at(-1);
-          s += A.ghost(fg2.flap) + A.foldResult(fg2.base, fl, { match: l.sym, shine: false });
+          s += A.ghost(fg2.flap) + A.foldResult(fg2.base, fl, { match: l.sym });
           if (l.sym) s += `<path d="${PTH(fl)}" fill="none" ${A.SK(1, 4)}/>`;
         }
         const bb = bbox(sc.pts);
         const tx = side ? px + cw - 18 : Math.min(bb.x1 + 14, mx + cw / 2 - 18), ty = side ? my : bb.y0 - 4;
         s += (mi.sym ? tick(tx, ty, 16) : cross(tx, ty, 16));
         if (side && i < NS - 1) s += `<path d="M${px + 14} ${f2(y0 + ch * (i + 1))}H${px + cw - 14}" stroke="#EFE9DE" stroke-width="2"/>`;
-        s += TX(side ? px + cw / 2 : mx, side ? y0 + ch * (i + 1) - 10 : y0 + hh - 20, A.KIND_WORD[mi.kind] || '', { sz: side ? (wOf(A.KIND_WORD[mi.kind] || '', 20) > cw - 12 ? 17 : 20) : wOf(A.KIND_WORD[mi.kind] || '', 16) > cw - 10 ? 14 : 16, c: C.mut, w: 800 });
+        s += TX(side ? px + cw / 2 : mx, side ? y0 + ch * (i + 1) - 10 : y0 + hh - 20, A.KIND_WORD[mi.kind] || '', { sz: side ? Math.min(28, Math.floor(20 * (cw - 14) / wOf(A.KIND_WORD[mi.kind] || '', 20))) : wOf(A.KIND_WORD[mi.kind] || '', 16) > cw - 10 ? 14 : 16, c: C.mut, w: 800 });
         top += grp('mini' + i, s, { seq: i });
       });
     }
@@ -332,7 +333,7 @@
     if (V.ro) {
       const wide = wOf(V.ro, 30) + 34, x = V.note ? clamp(150, wide / 2 + 10, 220) : 220;
       top += grp('ro', readout(x, yb, V.ro, { sz: wOf(V.ro, 30) > 260 ? 24 : 30 }), { pop: true });
-      if (V.note) top += grp('note', V.note.map((t, i) => TX(318, yb - 12 * (V.note.length - 1) + i * 24, t, { sz: 19, c: C.mut, w: 700 })).join(''));
+      if (V.note) top += grp('note', V.note.map((t, i) => TX(bigT() ? x + wide / 2 + 24 + Math.max(...V.note.map(q => wOf(q, 28))) / 2 : 318, yb - (bigT() ? 16 : 12) * (V.note.length - 1) + i * (bigT() ? 32 : 24), t, { sz: bigT() ? 28 : 19, c: C.mut, w: 700 })).join(''));
     }
     if (V.hand) { const l = V.hand === 'm' ? L : cs[V.hand]; if (l) { const [e0, e1] = A.ends(S, l, 30), q = e1[1] > e0[1] ? e1 : e0; g += `<g data-id="hand" pointer-events="none"><circle cx="${f2(q[0])}" cy="${f2(q[1] - 2)}" r="15" fill="#fff" stroke="${C.bl}" stroke-width="5"/>${hand(q[0] + 6, q[1], 0.6, -10)}</g>`; } }
     return g + top;
@@ -348,7 +349,7 @@
     V.shapes.forEach((nm, i) => {
       const b = bx[i], S = A.shape(nm, b), col = COL[S.col] || COL.blue, st = (V.st || [])[i] || '', L = String.fromCharCode(65 + i);
       if (V.taps) g += `<rect data-sh="${i}" x="${f2(b.cx - b.cw / 2 + 4)}" y="${f2(b.cy - b.rh / 2 + 6)}" width="${f2(b.cw - 8)}" height="${f2(b.rh - 4)}" rx="14" fill="transparent" aria-label="Shape ${L}"/>`;
-      g += `<g pointer-events="none">${A.shapeArt(S.pts, col, { circ: S.circ, sh: 6, shadow: false, w: 4 })}</g>`;
+      g += `<g pointer-events="none">${A.shapeArt(S.pts, col, { circ: S.circ, w: 4 })}</g>`;
       const cs = A.cands(S), sym = cs.filter(l => l.sym);
       // its lines: one (a line drawn on each, or the fold that matches), all (count), or the fold that does not match
       const lines = st === 'all' ? (S.circ ? sym.slice(0, 4) : sym) : st === 'one' || st === 'yes' ? [V.vert ? sym.find(l => l.kind === 'v') || sym[0] : sym.find(l => l.kind === 'v') || sym[0]].filter(Boolean) : st === 'no' ? [cs[0]] : [];
@@ -420,8 +421,8 @@
     }
     const yc = y0 + rows * cs + 46;
     if (V.chips) {
-      const [t1, t2] = V.chips, w1 = wOf(t1, 19) + 26, w2 = wOf(t2, 18) + 26, gap = 12, x1 = 220 - (w1 + w2 + gap) / 2 + w1 / 2, x2 = x1 + w1 / 2 + gap + w2 / 2;
-      g += grp('gchips', chip(x1, yc, t1, C.o, C.oe, { w: w1, sz: 19 }) + chip(x2, yc, t2, C.g, C.ge, { w: w2, sz: 18 }));
+      const [t1, t2] = V.chips, z1 = bigT() ? 27 : 19, z2 = bigT() ? 27 : 18, hc = bigT() ? 44 : 38, w1 = wOf(t1, z1) + 26, w2 = wOf(t2, z2) + 26, gap = 12, x1 = 220 - (w1 + w2 + gap) / 2 + w1 / 2, x2 = x1 + w1 / 2 + gap + w2 / 2;
+      g += grp('gchips', chip(x1, yc, t1, C.o, C.oe, { w: w1, sz: z1, h: hc }) + chip(x2, yc, t2, C.g, C.ge, { w: w2, sz: z2, h: hc }));
     }
     if (V.ro) g += grp('ro', readout(220, Math.min(H - (bot || 0) - 30, yc + 58), V.ro, { sz: 27, h: 50 }), { pop: true });
     return g;
@@ -488,10 +489,9 @@
             const gg = svg.querySelector('svg > g'); if (gg) { const fp = fg.at(k0); const el = document.createElementNS(NS, 'g'); el.setAttribute('pointer-events', 'none'); el.innerHTML = `<path class="sy-fl" d="${PTH(fp)}" fill="${k0 < 0 ? col.back : col.f}"/><path class="sy-fl-o" d="${PTH(fp)}" fill="none" stroke="${A.OL}" stroke-width="5" stroke-linejoin="round"/>`; gg.appendChild(el); host = el; tmp.push(el); }
           }
           if (host) {
-            const ide = x => x, sh = f => f.map(([x, y]) => [x - 8, y + 10]);
+            const ide = x => x;
             host.querySelectorAll('.sy-fl').forEach(p => go(p, frames(ide, k => ({ fill: k < 0 ? col.back : col.f })), { duration: dur, easing: 'linear', fill: 'both' }));
             host.querySelectorAll('.sy-fl-o').forEach(p => go(p, frames(ide), { duration: dur, easing: 'linear', fill: 'both' }));
-            host.querySelectorAll('.sy-fl-sh').forEach(p => go(p, frames(sh), { duration: dur, easing: 'linear', fill: 'both' }));
             if (tmp.includes(host)) go(host, [{ opacity: 1 }, { opacity: 1, offset: 0.85 }, { opacity: 0 }], { duration: dur + 260, fill: 'forwards' });
             t0 = dur - 60;
           }
@@ -858,7 +858,14 @@
       if (s.dm) {
         const H = roomWH(ctx, 0); ctx._dmH = H;
         const svg = svgOf(s.dm, H);
-        if (ctx._dmSvg !== svg || !ctx.svg()) { ctx.v.box.innerHTML = svg; ctx._dmSvg = svg; }
+        // longer words make the panel change height, and the kit draws again: the same step starts its motion again in the new size
+        const key = JSON.stringify(s.dm), now = performance.now(), late = ctx._dmKey === key && ctx.hop && now - ctx._dmAt < 700;
+        if (ctx._dmKey !== key) { ctx._dmKey = key; ctx._dmAt = now; }
+        if (ctx._dmSvg !== svg || !ctx.svg()) {
+          ctx.v.box.innerHTML = svg; ctx._dmSvg = svg;
+          const st = late && ctx.stp, step = st && st.list && st.list[st.i - 1];
+          if (step && step.anim) { try { ctx.hop.stop(); } catch (e) { /* */ } ctx.hop = step.anim(ctx) || null; }
+        }
         ctx.minFs = minFsOf(); size(ctx, W, H); return;
       }
       ctx._dmSvg = null;
@@ -895,6 +902,8 @@
     coach: [HELPBTN],
     readProb, planOf, gridGeo,
   };
+  if (window.AwsajShapeShow && AwsajShapeShow.hook) AwsajShapeShow.hook(def);      // a set-up with task: the slide's own picture (tk/shapes2d.js)
+  if (window.AwsajTap) window.AwsajTap.wrap(def, null, c => !!(c.s && c.s.task), true);      // Try it by hand
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     symmetry: ['🦋 Symmetry', c => TK.open('symmetry', c)],

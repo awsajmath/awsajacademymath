@@ -1,10 +1,10 @@
 {
  "slug": "g2-show-measurement-data-on-a-line-plot",
  "scripts": {
-  "b31d52feff": "I count the *biggest coins* first. / Then I count on. | 25, 35, 40. / There are [40] dirhams.",
+  "b31d52feff": "I count the *biggest coins* first. / Then I count on. | 25, 35, [40]. / There are [40] dirhams.",
   "1673ea5fe9": "*10 more* / changes only the tens. | 5 tens and 1 ten / is [6] tens. / 10 more than 56 is [66].",
   "ceb75eed1a": "2 × 9 / is *double* 9. | 9 + 9 = [18]. / 2 × 9 = [18].",
-  "473852952d": "12 ones is / *1 ten* and 2 ones. / I exchange 10 ones for 1 ten. | 3 + 9 = [12]. / 6 + 2 + 1 = [9]. / 63 + 29 = [92].",
+  "473852952d": "[12] ones is / *1 ten* and 2 ones. / I exchange 10 ones for 1 ten. | 3 + 9 = [12]. / 6 + 2 + 1 = [9]. / 63 + 29 = [92].",
   "d884a60590": "I find the row, / then *read across*. | The pencil is / [6] inches long.",
   "152dca3c5e": "I *count on* / from 2 to the arrow. | 2, 3, 4, [5]. / The arrow is at [5].",
   "07d6969959": "I count / *only the 4s*. | There are [3] fours.",
@@ -25,6 +25,8 @@
   "8b20b74b76": "Each X is / *one stick*. | [2] sticks are / 6 inches long.",
   "474481ddf9": "The *tallest stack* / has the most Xs. | [4] inches / has the most Xs.",
   "0a0cfbffea": "*One X* for each pencil. / 4 rows, 4 Xs. | 5 has [2] Xs. / 6 has [1] X. / 7 has [1] X.",
-  "d9958eaef6": "*Longer than 5* / is to the right of 5. | 6, 7, 7, 8. / [4] objects are / longer than 5 inches."
+  "d9958eaef6": "*Longer than 5* / is to the right of 5. | 6, 7, 7, 8. / [4] objects are / longer than 5 inches.",
+  "3609073877": "*All the Xs* / are all the shells. | 2 + 1 + 2 + 3 / = [8]. / There are [8] shells.",
+  "ead4653a35": "*One X* for each child. / 3 rows, 3 Xs. | 7 has [2] Xs. / 5 has [1] X."
  }
 }

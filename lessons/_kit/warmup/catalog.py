@@ -42,7 +42,9 @@ WEEK_EXTRA = {'k-equal-parts': 21, 'g3-one-step-multiplication-and-division-word
               'g5-solve-ratio-problems-with-a-ratio-table': 30, 'g5-find-a-percent-of-a-number-with-a-percent-bar': 30,
               'g5-solve-one-step-equations-with-a-bar-model': 30,
               # area model division lessons (PR 73)
-              'g4-divide-with-an-area-model': 7, 'g5-divide-by-a-2-digit-number-with-an-area-model': 3}
+              'g4-divide-with-an-area-model': 7, 'g5-divide-by-a-2-digit-number-with-an-area-model': 3,
+              # Intervention audit gaps (23 Dec)
+              'g1-compare-lengths-with-a-string': 16, 'g4-sort-shapes-by-lines-and-angles': 23}
 GMAP = {'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5', 'Kindergarten': 'K', 'PK4': 'PK'}
 
 

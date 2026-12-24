@@ -124,7 +124,23 @@
    "Ones digits: 0, 2, 4, 6, 8.",
    "Multiples of 6 are even."
   ],
-  "answer": "The multiples of 6 are even, so we circle even."
+  "answer": "The multiples of 6 are even, so we circle even.",
+  "pic": {
+   "fp": "hps1up",
+   "make": [
+    ["Put a counter on 6 on a hundred square.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"6": "r"}}]]}],
+    ["Count on 6 squares. Put a counter on 12.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"6": "r", "12": "r"}, "a": [[6, 12]]}]]}],
+    ["Keep going to 60. Count on 6 each time.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"6": "r", "12": "r", "18": "r", "24": "r", "30": "r", "36": "r", "42": "r", "48": "r", "54": "r", "60": "r"}}]]}],
+    ["Take 12 cubes. Make pairs. Is a cube left without a partner?", {"k": "grp", "n": 6, "each": 2, "as": "cube"}]
+   ],
+   "see": [
+    ["Look at the shaded numbers. Start at 6. Count in 6s to 60.", {"k": "own"}],
+    ["Look at the ones digits of 6, 12, 18, 24 and 30.", {"k": "own", "marks": [["ring", 204, 4, 36, 36], ["ring", 44, 44, 36, 36], ["ring", 284, 44, 36, 36], ["ring", 124, 84, 36, 36], ["ring", 364, 84, 36, 36]]}],
+    ["Write the ones digits in a table. The same digits come again after 30.", [{"k": "own", "h": 230}, {"k": "tab", "head": ["Number", "6", "12", "18", "24", "30", "36", "42", "48", "54", "60"], "rows": [["Ones digit", "6", "2", "8", "4", "0", "6", "2", "8", "4", "0"]], "first": true}]],
+    ["Look at the 2 lists. Which list has all of our ones digits?", [{"k": "own", "h": 210}, {"k": "tab", "rows": [["Odd", "1, 3, 5, 7, 9"], ["Even", "0, 2, 4, 6, 8"]], "head": ["", "Ones digit"], "first": true}]],
+    ["So circle the word that fits all the shaded numbers.", [{"k": "own"}, {"k": "cards", "items": ["odd", "even"]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 4 × 6 = ? (use 4 × 3 = 12)",
@@ -160,7 +176,32 @@
    "48 − 6 = 42.",
    "36 − 6 = 30."
   ],
-  "answer": "The missing numbers are 48, 42 and 30."
+  "answer": "The missing numbers are 48, 42 and 30.",
+  "pic": {
+   "fp": "csq9ks",
+   "make": [
+    ["Make 60 with 10 cups. Put 6 counters in each cup.", {"k": "grp", "n": 10, "each": 6}],
+    ["Take away 1 cup of 6. How many counters now?", {"k": "gk", "p": [["grp", 10, 6, {"x": 1}], ["eq", "60 − 6 = [?]"]]}],
+    ["Now there are 54.", {"k": "gk", "p": [["grp", 10, 6, {"x": 1}], ["eq", "60 − 6 = 54"]]}],
+    ["Take away 1 more cup: 54 − 6. Write the number left.", {"k": "gk", "p": [["grp", 10, 6, {"x": 2}], ["eq", "54 − 6 = [?]"]]}]
+   ],
+   "see": [
+    ["Look at the track. It starts at 60 and counts back. 3 boxes are empty.", {"k": "own", "marks": [["ring", 163, 7, 72, 54], ["ring", 241, 7, 72, 54], ["ring", 397, 7, 72, 54]]}],
+    ["Draw a number line. Jump back 6 from 60 to 54.", [{"k": "own", "h": 120, "marks": [["ring", 7, 7, 150, 54]]}, {"k": "line", "lo": 30, "hi": 60, "step": 6, "ask": [30, 42, 48], "jumps": [[60, 54, "− 6"]]}]],
+    ["Jump back 6 again and again. Stop at the end of the track.", [{"k": "own", "h": 120, "marks": [["ring", 163, 7, 72, 54], ["ring", 241, 7, 72, 54], ["ring", 397, 7, 72, 54]]}, {"k": "line", "lo": 30, "hi": 60, "step": 6, "ask": [30, 42, 48], "jumps": [[60, 54, "− 6"], [54, 48, "− 6"], [48, 42, "− 6"], [42, 36, "− 6"], [36, 30, "− 6"]]}]],
+    ["To take 6 from 54, first take away 4. 54 − 4 = ?", [{"k": "own", "h": 120, "marks": [["ring", 163, 7, 72, 54]]}, {"k": "open", "stops": ["", "?", "54"], "jumps": [[2, 1, "− 4"]], "at": [0, 2, 6]}]],
+    ["54 − 4 = 50. Now take away 2 more.", [{"k": "own", "h": 120, "marks": [["ring", 163, 7, 72, 54]]}, {"k": "open", "stops": ["?", "50", "54"], "jumps": [[2, 1, "− 4"], [1, 0, "− 2"]], "at": [0, 2, 6]}]],
+    ["So take 6 from the number before each empty box. Write the 3 numbers.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 120}, {"k": "line", "lo": 30, "hi": 60, "step": 6, "ask": [48, 42, 30], "jumps": [[60, 54, "− 6"]]}],
+    [{"k": "own", "marks": [], "h": 120}, {"k": "line", "lo": 30, "hi": 60, "step": 6, "ask": [48, 42, 30], "jumps": [[60, 54, "− 6"]]}],
+    [{"k": "own", "marks": [["t", 199.0, 34.0, "48", "b", 36], ["ring", 163, 7, 72, 54]], "h": 120}, {"k": "line", "lo": 30, "hi": 60, "step": 6, "ask": [42, 30], "jumps": [[54, 48, "− 6"]]}],
+    [{"k": "own", "marks": [["t", 199.0, 34.0, "48", "b", 36], ["t", 277.0, 34.0, "42", "b", 36], ["ring", 241, 7, 72, 54]], "h": 120}, {"k": "line", "lo": 30, "hi": 60, "step": 6, "ask": [30], "jumps": [[48, 42, "− 6"]]}],
+    [{"k": "own", "marks": [["t", 199.0, 34.0, "48", "b", 36], ["t", 277.0, 34.0, "42", "b", 36], ["t", 433.0, 34.0, "30", "b", 36], ["ring", 397, 7, 72, 54]], "h": 120}, {"k": "line", "lo": 30, "hi": 60, "step": 6, "jumps": [[36, 30, "− 6"]]}],
+    [{"k": "own", "marks": [["t", 199.0, 34.0, "48", "b", 36], ["t", 277.0, 34.0, "42", "b", 36], ["t", 433.0, 34.0, "30", "b", 36]], "h": 120}, {"k": "line", "lo": 30, "hi": 60, "step": 6, "jumps": [[60, 54, "− 6"], [54, 48, "− 6"], [48, 42, "− 6"], [36, 30, "− 6"]]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: the 2 division facts for 6 × 7 = 42.",
@@ -211,7 +252,30 @@
    "6, 18 and 36 are multiples.",
    "15, 20 and 63 are not."
   ],
-  "answer": "The multiples of 6 are 18, 36 and 6, and 15, 20 and 63 are not."
+  "answer": "The multiples of 6 are 18, 36 and 6, and 15, 20 and 63 are not.",
+  "pic": {
+   "fp": "167il6l",
+   "make": [
+    ["Take 18 counters. Make rows of 6. No counters are left over.", {"k": "arr", "r": 3, "c": 6}],
+    ["Make groups of 6 with 15 counters. Then with 20 counters. Some are left over.", [{"k": "grp", "n": 2, "each": 6, "left": 3}, {"k": "grp", "n": 3, "each": 6, "left": 2}]],
+    ["Take 63 counters. Make groups of 6. 3 are left over.", {"k": "grp", "n": 10, "each": 6, "left": 3}],
+    ["Take 36 counters. Make rows of 6. Then take 6 counters. Are any left over?", [{"k": "arr", "r": 6, "c": 6}, {"k": "arr", "r": 1, "c": 6}]]
+   ],
+   "see": [
+    ["Read the 6 cards. A multiple of 6 is a number in the 6s count.", {"k": "own", "crop": [-4, -4, 540, 72]}],
+    ["Look at the 6s on the line. Find 18, 36 and 6. Are they on a mark?", [{"k": "own", "h": 100, "marks": [["ring", 0, 0, 78, 60], ["ring", 168, 0, 78, 60], ["ring", 336, 0, 78, 60]], "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[6, "6", "o"], [18, "18", "o"], [36, "36", "o"]]}]],
+    ["Find 15 and 20. Are they on a mark or between 2 marks?", [{"k": "own", "h": 100, "marks": [["ring", 84, 0, 78, 60], ["ring", 252, 0, 78, 60]], "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[15, "15", "p"], [20, "20", "p"]]}]],
+    ["Find 63. Is it on a mark or between 2 marks?", [{"k": "own", "h": 100, "marks": [["ring", 420, 0, 78, 60]], "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[63, "63", "p"]]}]],
+    ["So write each number in the correct row of the table.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "h": 100, "marks": [["ring", 0, 0, 78, 60], ["ring", 168, 0, 78, 60], ["ring", 336, 0, 78, 60]], "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[6, "6", "o"], [18, "18", "o"], [36, "36", "o"]]}],
+    [{"k": "own", "h": 100, "marks": [["ring", 0, 0, 78, 60], ["ring", 168, 0, 78, 60], ["ring", 336, 0, 78, 60]], "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[6, "6", "o"], [18, "18", "o"], [36, "36", "o"]]}],
+    [{"k": "own", "h": 100, "marks": [["ring", 84, 0, 78, 60], ["ring", 420, 0, 78, 60]], "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[15, "15", "p"], [63, "63", "p"]]}],
+    [{"k": "own", "h": 100, "marks": [["ring", 252, 0, 78, 60]], "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[20, "20", "p"]]}],
+    {"k": "own", "marks": [["t", 263, 116, "18", "b", 34], ["t", 363, 116, "36", "b", 34], ["t", 463, 116, "6", "b", 34], ["t", 263, 186, "15", "b", 34], ["t", 363, 186, "20", "b", 34], ["t", 463, 186, "63", "b", 34]]}
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the missing numbers when we count in 6s.",
@@ -229,7 +293,29 @@
    "18 + 6 = 24.",
    "30 + 6 = 36."
   ],
-  "answer": "The missing numbers are 18, 24 and 36."
+  "answer": "The missing numbers are 18, 24 and 36.",
+  "pic": {
+   "fp": "12q7f54",
+   "make": [
+    ["Put 6 counters in a cup.", {"k": "grp", "n": 1, "each": 6, "names": ["6"]}],
+    ["Add 1 more cup of 6. How many counters now?", {"k": "grp", "n": 2, "each": 6, "names": ["6", "?"]}],
+    ["Now there are 12.", {"k": "grp", "n": 2, "each": 6, "names": ["6", "12"]}],
+    ["Add more cups of 6. Say the total for each new cup.", {"k": "grp", "n": 6, "as": "txt", "each": 1, "t": "6", "names": ["6", "12", "?", "?", "30", "?"]}]
+   ],
+   "see": [
+    ["Look at the track. We know 6, 12 and 30. 3 boxes are empty.", {"k": "own", "marks": [["ring", 163, 7, 72, 54], ["ring", 241, 7, 72, 54], ["ring", 397, 7, 72, 54]]}],
+    ["Draw a number line. Jump 6 to get to 6. Jump 6 more to get to 12.", [{"k": "own", "h": 120, "marks": [["ring", 7, 7, 150, 54]]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "ask": [18, 24, 36], "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"]]}]],
+    ["Keep going. Each jump adds 6.", [{"k": "own", "h": 120, "marks": [["ring", 163, 7, 72, 54], ["ring", 241, 7, 72, 54], ["ring", 397, 7, 72, 54]]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "ask": [18, 24, 36], "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"], [24, 30, "+ 6"], [30, 36, "+ 6"]]}]],
+    ["So add 6 to the number before each empty box. Write the 3 numbers.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 120}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "ask": [18, 24, 36], "jumps": [[0, 6, "+ 6"]]}],
+    [{"k": "own", "marks": [["t", 199.0, 34.0, "18", "b", 36], ["ring", 163, 7, 72, 54]], "h": 120}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "ask": [24, 36], "jumps": [[12, 18, "+ 6"]]}],
+    [{"k": "own", "marks": [["t", 199.0, 34.0, "18", "b", 36], ["t", 277.0, 34.0, "24", "b", 36], ["ring", 241, 7, 72, 54]], "h": 120}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "ask": [36], "jumps": [[18, 24, "+ 6"]]}],
+    [{"k": "own", "marks": [["t", 199.0, 34.0, "18", "b", 36], ["t", 277.0, 34.0, "24", "b", 36], ["t", 433.0, 34.0, "36", "b", 36], ["ring", 397, 7, 72, 54]], "h": 120}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "jumps": [[30, 36, "+ 6"]]}],
+    [{"k": "own", "marks": [["t", 199.0, 34.0, "18", "b", 36], ["t", 277.0, 34.0, "24", "b", 36], ["t", 433.0, 34.0, "36", "b", 36]], "h": 120}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "jumps": [[0, 6, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"], [30, 36, "+ 6"]]}]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: the 2 division facts for 6 × 8 = 48.",
@@ -286,10 +372,10 @@
   "goal": "We find: all the multiples of 6.",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36, 42, 48.",
-   "12, 24 and 36 are in the count. Circle them.",
+   "12, 24 and 36 are in the count.",
    "15 and 45 are odd. Not multiples of 6.",
    "32 is between 30 and 36. Not a multiple.",
-   "So we circle 12, 24 and 36."
+   "So circle 12, 24 and 36."
   ],
   "why": "12, 24 and 36 are in the 6s count. 15, 32 and 45 are not.",
   "say": [
@@ -297,7 +383,8 @@
    "12, 24 and 36 are there.",
    "Circle 12, 24 and 36."
   ],
-  "answer": "We circle 12, 24 and 36."
+  "answer": "We circle 12, 24 and 36.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 48, 6, {"j": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"], [36, 42, "+6"], [42, 48, "+6"]], "m": {}, "l": 6}], ["opt", ["12", "15", "24", "32", "36", "45"], {"per": 6}]]}, {"k": "gk", "p": [["nl", 0, 48, 6, {"j": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"], [36, 42, "+6"], [42, 48, "+6"]], "m": {"12": "b", "24": "b", "36": "b"}, "l": 6}], ["opt", [["12", "now"], "15", ["24", "now"], "32", ["36", "now"], "45"], {"per": 6}]]}, {"k": "gk", "p": [["nl", 0, 48, 6, {"j": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"], [36, 42, "+6"], [42, 48, "+6"]], "m": {"15": "r", "45": "r"}, "l": [0, 6, 18, 24, 30, 36]}], ["opt", ["12", ["15", "now"], "24", "32", "36", ["45", "now"]], {"per": 6}]]}, {"k": "gk", "p": [["nl", 0, 48, 6, {"j": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"], [36, 42, "+6"], [42, 48, "+6"]], "m": {"32": "r"}, "l": 6}], ["opt", ["12", "15", "24", ["32", "now"], "36", "45"], {"per": 6}]]}, {"k": "gk", "p": [["nl", 0, 48, 6, {"j": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"], [36, 42, "+6"], [42, 48, "+6"]], "m": {}, "l": 6}], ["opt", ["12", "15", "24", "32", "36", "45"], {"per": 6}]]}]
  },
  "youdo-5": {
   "goal": "We find: 11 × 6 = ?",
@@ -355,8 +442,8 @@
   "goal": "We find: 6 × ? = 36 and ? ÷ 7 = 10.",
   "steps": [
    "6 × ? = 36. Count in 6s: 6, 12, 18, 24, 30, 36.",
-   "That is 6 jumps.",
-   "? ÷ 7 = 10. Use the inverse: 10 × 7 = 70.",
+   "Count the jumps: 6.",
+   "? ÷ 7 = 10. Use the inverse: 10 × 7. Make 10 jumps of 7.",
    "So 6 × 6 = 36 and 70 ÷ 7 = 10."
   ],
   "why": "6 jumps of 6 land on 36, and 10 × 7 = 70.",
@@ -365,7 +452,18 @@
    "That is 6 jumps.",
    "10 × 7 = 70."
   ],
-  "answer": "6 × 6 = 36 and 70 ÷ 7 = 10."
+  "answer": "6 × 6 = 36 and 70 ÷ 7 = 10.",
+  "keep": [{"k": "line", "lo": 0, "hi": 36, "step": 6, "lab": [0, 6, 12, 18, 24, 30, 36], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"]]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "lab": [0, 6, 12, 18, 24, 30, 36], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"], [0, 6, "1", "b"], [6, 12, "2", "b"], [12, 18, "3", "b"], [18, 24, "4", "b"], [24, 30, "5", "b"], [30, 36, "6", "b"]]}, {"k": "line", "lo": 0, "hi": 70, "step": 7, "lab": [0, 7, 14, 21, 28, 35, 42, 49, 56, 63, 70], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"], [49, 56, "7"], [56, 63, "7"], [63, 70, "7"]], "ask": [70]}, {"k": "eq", "rows": ["6 × 6 = 36", "70 ÷ 7 = 10"]}],
+  "pic": {"fp": "4rgwv8", "make": [
+    ["Make rows of 6 counters. 3 rows make 18. We need 36.", [{"k": "arr", "r": 3, "c": 6, "top": "6", "side": "18"}, {"k": "eq", "rows": ["6 × ? = 36"]}]],
+    ["Add rows of 6 until you have 36. How many rows?", [{"k": "arr", "r": 6, "c": 6, "top": "6", "side": "36"}, {"k": "eq", "rows": ["6 × ? = 36"]}]],
+    ["Now ? ÷ 7 = 10. Make 7 groups. Put 1 ten rod in each.", [{"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1"}], ["b10", 0, 1, 0, {"lab": "2"}], ["b10", 0, 1, 0, {"lab": "3"}], ["b10", 0, 1, 0, {"lab": "4"}], ["b10", 0, 1, 0, {"lab": "5"}], ["b10", 0, 1, 0, {"lab": "6"}], ["b10", 0, 1, 0, {"lab": "7"}], {"gap": 40}]]}, {"k": "eq", "rows": ["? ÷ 7 = 10"]}]],
+    ["Count the rods in 10s. How many in all?", [{"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "20"}], ["b10", 0, 1, 0, {"lab": "30"}], ["b10", 0, 1, 0, {"lab": "40"}], ["b10", 0, 1, 0, {"lab": "50"}], ["b10", 0, 1, 0, {"lab": "60"}], ["b10", 0, 1, 0, {"lab": "?"}], {"gap": 40}]]}, {"k": "eq", "rows": ["10 × 7 = ?"]}]]], "see": [
+    ["6 × ? = 36. Count in 6s: 6, 12, 18. Not 36 yet.", [{"k": "eq", "rows": ["6 × ? = 36"]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"]]}]],
+    ["Keep going to 36. How many jumps of 6?", [{"k": "eq", "rows": ["6 × ? = 36"]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"]]}]],
+    ["Now ? ÷ 7 = 10. The total is missing. Go back with × 7.", {"k": "mach", "in": "?", "ops": ["÷ 7"], "out": "10", "back": ["× 7"]}],
+    ["10 × 7 is 10 jumps of 7. Where do you land?", [{"k": "eq", "rows": ["10 × 7 = ?"]}, {"k": "line", "lo": 0, "hi": 70, "step": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"], [49, 56, "7"], [56, 63, "7"], [63, 70, "7"]], "ask": [70]}]],
+    ["So write the number of jumps. Then write the total.", {"k": "eq", "rows": ["6 × ? = 36", "? ÷ 7 = 10"]}]]}
  },
  "exit-1": {
   "goal": "We find: the 2 division facts for 6 × 9 = 54.",
@@ -381,6 +479,25 @@
    "54 ÷ 6 = 9.",
    "54 ÷ 9 = 6."
   ],
-  "answer": "54 ÷ 6 = 9 and 54 ÷ 9 = 6."
+  "answer": "54 ÷ 6 = 9 and 54 ÷ 9 = 6.",
+  "keep": [[{"k": "arr", "r": 6, "c": 9, "h": 210}, {"k": "eq", "rows": ["6 × 9 = 54"]}], [{"k": "line", "lo": 0, "hi": 54, "step": 6, "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"], [36, 42, "+6"], [42, 48, "+6"], [48, 54, "+6"], [0, 6, "1", "b"], [6, 12, "2", "b"], [12, 18, "3", "b"], [18, 24, "4", "b"], [24, 30, "5", "b"], [30, 36, "6", "b"], [36, 42, "7", "b"], [42, 48, "8", "b"], [48, 54, "9", "b"]], "h": 210}, {"k": "eq", "rows": ["54 ÷ 6 = 9"]}], [{"k": "line", "lo": 0, "hi": 54, "step": 9, "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [0, 9, "1", "b"], [9, 18, "2", "b"], [18, 27, "3", "b"], [27, 36, "4", "b"], [36, 45, "5", "b"], [45, 54, "6", "b"]], "h": 210}, {"k": "eq", "rows": ["54 ÷ 9 = 6"]}], [{"k": "arr", "r": 6, "c": 9, "side": "6", "top": "9", "h": 210}, {"k": "eq", "rows": ["54 ÷ 6 = 9", "54 ÷ 9 = 6"]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: which numbers are multiples of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36, 42.",
+   "12, 30 and 42 are in the count. Multiples of 6.",
+   "27 and 51 are odd. Not multiples of 6.",
+   "26 is between 24 and 30. Not a multiple of 6.",
+   "So multiples of 6: 12, 42, 30. Not: 27, 26, 51."
+  ],
+  "why": "12, 42 and 30 are in the 6s count. 27, 26 and 51 are not.",
+  "say": [
+   "Count in 6s to 42.",
+   "12, 30 and 42 are multiples.",
+   "27, 26 and 51 are not."
+  ],
+  "answer": "The multiples of 6 are 12, 42 and 30, and 27, 26 and 51 are not.",
+  "pic": {"fp": "167il6l", "make": [["Take 12 counters. Make rows of 6. No counters are left over.", {"k": "arr", "r": 2, "c": 6}], ["Make groups of 6 with 27 counters. Then with 26 counters. Some are left over.", [{"k": "grp", "n": 4, "each": 6, "left": 3}, {"k": "grp", "n": 4, "each": 6, "left": 2}]], ["Take 51 counters. Make groups of 6. 3 are left over.", {"k": "grp", "n": 8, "each": 6, "left": 3}], ["Take 42 counters. Make rows of 6. Then take 30 counters. Are any left over?", [{"k": "arr", "r": 7, "c": 6}, {"k": "arr", "r": 5, "c": 6}]]], "see": [["Read the 6 cards. A multiple of 6 is a number in the 6s count.", {"k": "own", "crop": [-4, -4, 540, 72]}], ["Look at the 6s on the line. Find 12, 42 and 30. Are they on a mark?", [{"k": "own", "marks": [["ring", 84, 0, 78, 60], ["ring", 252, 0, 78, 60], ["ring", 420, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[12, "12", "o"], [30, "30", "o"], [42, "42", "o"]]}]], ["Find 27 and 26. Are they on a mark or between 2 marks?", [{"k": "own", "marks": [["ring", 0, 0, 78, 60], ["ring", 168, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[26, "26", "p"], [27, "27", "p"]]}]], ["Find 51. Is it on a mark or between 2 marks?", [{"k": "own", "marks": [["ring", 336, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[51, "51", "p"]]}]], ["So write each number in the correct row of the table.", {"k": "own"}]], "write": [[{"k": "own", "marks": [["ring", 84, 0, 78, 60], ["ring", 252, 0, 78, 60], ["ring", 420, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[12, "12", "o"], [30, "30", "o"], [42, "42", "o"]]}], [{"k": "own", "marks": [["ring", 84, 0, 78, 60], ["ring", 252, 0, 78, 60], ["ring", 420, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[12, "12", "o"], [30, "30", "o"], [42, "42", "o"]]}], [{"k": "own", "marks": [["ring", 0, 0, 78, 60], ["ring", 336, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[27, "27", "p"], [51, "51", "p"]]}], [{"k": "own", "marks": [["ring", 168, 0, 78, 60]], "h": 100, "crop": [-4, -4, 540, 72]}, {"k": "line", "lo": 0, "hi": 66, "step": 6, "pts": [[26, "26", "p"]]}], {"k": "own", "marks": [["t", 263, 116, "12", "b", 34], ["t", 363, 116, "42", "b", 34], ["t", 463, 116, "30", "b", 34], ["t", 263, 186, "27", "b", 34], ["t", 363, 186, "26", "b", 34], ["t", 463, 186, "51", "b", 34]]}]}
  }
 }

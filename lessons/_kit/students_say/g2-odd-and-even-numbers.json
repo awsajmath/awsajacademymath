@@ -1,10 +1,10 @@
 {
  "slug": "g2-odd-and-even-numbers",
  "scripts": {
-  "dfb66b2208": "3 × 5 is / *3 equal groups* of 5. | 5, 10, 15. / 3 × 5 = [15].",
-  "8e07178c54": "6 and 4 *make 10*, / so 6 tens and 4 tens / make 100. | 60 + [40] = 100.",
+  "dfb66b2208": "3 × 5 is / *3 equal groups* of 5. | 5, 10, [15]. / 3 × 5 = [15].",
+  "8e07178c54": "6 and 4 *make 10*, / so 6 tens and [4] tens / make 100. | 60 + [40] = 100.",
   "5e8192dd39": "A *vertex* is a corner. / I touch each corner once. | A quadrilateral has [4] vertices.",
-  "4edc659a93": "15 ones: I *exchange* / 10 ones for 1 ten. | 7 + 8 = [15]. / 4 + 3 + 1 = [8]. / 47 + 38 = [85].",
+  "4edc659a93": "[15] ones: I *exchange* / 10 ones for 1 ten. | 7 + 8 = [15]. / 4 + 3 + 1 = [8]. / 47 + 38 = [85].",
   "1cc27569cf": "Each step adds / *2*. | 2, 4, 6, [8].",
   "944d64d6bd": "5 + 5 is / a *double*. | 5 + 5 = [10].",
   "65ef390ddf": "*Equal* means / the same amount. | 3 and 3: / the groups are [equal]. / [Yes].",
@@ -24,6 +24,7 @@
   "38dc1c7654": "*Even* numbers end in / 0, 2, 4, 6 or 8. | [12], [20], [8], [14].",
   "ea0a7fb0f7": "2 equal lines / is *2 equal groups*. | [5] in each line. / 10 = [5] + [5].",
   "2d3c9e3a6b": "12, 13, 14 / are between 11 and 15. / *Even*, not 12. | I am [14]. / 14 = [7] + [7].",
-  "ba794f8c86": "18 is *even*: / 2 equal parts. | 18 = [9] + [9]."
+  "ba794f8c86": "18 is *even*: / 2 equal parts. | 18 = [9] + [9].",
+  "9667e395f1": "A flat end is *even*. / One row is half. | 18 is [even]. / 18 = [9] + [9]."
  }
 }

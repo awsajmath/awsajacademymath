@@ -1,8 +1,10 @@
 /* Draw tools (Tim, 5 Dec, night; handoff/draw-tools/STATUS.md): the pen rail, Magic color, the bottom bar's Tools, Magic
    color and Show answer buttons.
      python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/draw_tools_test.js PORT
-   - pen rail (A+; Tim, 6 Dec, layout C): a thin 48 px rail at the left, clear of the slide: Pointer, Pen, Magic pen, Zoom + −,
-     Focus, Undo, Redo; no page navigation, no bottom bar (the buttons are one icon row at the foot of the right panel).
+   - pen rail (A+; Tim, 6 Dec, layout C; one-top-bar layout "ly44", 19 Dec): a narrow rail at the left, under the
+     lesson-parts bar and clear of the slide, a word under every icon: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo;
+     no page navigation. Under the slide and the Guide one slim bottom bar: Back, the count, Next, Clear, Show answer, all
+     with words; Slides | PDF and More sit in the top bar; the unit strip is a pop-up, not an always-visible strip.
      The Pen and the Magic pen carry their colour dot; tapped again each opens its flyout: the colours, the SAME Size and
      Transparency sliders, Eraser and Clear; a stroke takes the size and transparency; both remembered
    - Clear acts at once (no pop-up); Undo brings back a Clear and an eraser drag (ink and Magic marks); Redo does them again
@@ -75,23 +77,36 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await p.click('#apPen [data-rk=pen]'); await wait(400);
     ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'pen' && document.querySelector('#apPen .ap-fly').hidden), `${T}: the rail's Pen turns the pen on (its flyout stays shut)`);
     const rail = await p.evaluate(() => { const r = document.getElementById('apPen'), b = r.getBoundingClientRect(), st = document.getElementById('stage').getBoundingClientRect();
-      return { l: b.left, r: b.right, t: b.top, bt: b.bottom, stL: st.left, keys: [...r.querySelectorAll(':scope > button')].map(x => x.dataset.rk || x.dataset.pa),
+      return { l: b.left, r: b.right, t: b.top, bt: b.bottom, stL: st.left, keys: [...r.querySelectorAll(':scope > button:not(.ap-opt)')].map(x => x.dataset.rk || x.dataset.pa),
         dots: [...r.querySelectorAll(':scope > [data-rk=pen] .mini, :scope > [data-rk=color] .mini')].length, nav: r.querySelectorAll('[data-pa=up], [data-pa=down], [data-pa=page]').length,
         bottomBar: !!document.querySelector('.ap-pop#apPen, #apPen.ap-pop'),
-        out: [...r.querySelectorAll(':scope > button')].filter(x => { const q = x.getBoundingClientRect(); return q.bottom > b.bottom + 1 || q.top < b.top - 1; }).length }; });
-    ok(rail.l === 0 && rail.r <= 49 && rail.t > 60 && rail.bt <= 768, `${T}: a thin 48 px rail at the left (${rail.l}..${rail.r}, ${rail.t}..${rail.bt})`);
+        out: [...r.querySelectorAll(':scope > button:not(.ap-opt)')].filter(x => { const q = x.getBoundingClientRect(); return q.bottom > b.bottom + 1 || q.top < b.top - 1; }).length }; });
+    // ly44 (19 Dec): the rail is 72 px so every icon has its word under it (it was 48 px of icons only)
+    const railW = await p.evaluate(() => { const parts = document.getElementById('coachRow'), bot = document.getElementById('lyBot');
+      return { pb: parts ? parts.getBoundingClientRect().bottom : 0, bb: bot ? bot.getBoundingClientRect().top : innerHeight,
+        words: [...document.querySelectorAll('#apPen > button:not(.ap-opt)')].filter(x => x.offsetWidth).map(x => (getComputedStyle(x, '::after').content || '').replace(/^"|"$/g, '').replace(/^none$/, '')) }; });
+    ok(rail.l === 0 && rail.r <= 80 && rail.t >= railW.pb - 1 && rail.bt <= railW.bb + 1, `${T}: a narrow rail (80 px or less) at the left, between the lesson-parts bar and the bottom bar (${rail.l}..${rail.r}, ${rail.t}..${rail.bt})`);
+    ok(railW.words.length >= 10 && railW.words.every(w => w.length > 1), `${T}: a word under every rail icon (${railW.words.join(',')})`);
     ok(rail.stL >= rail.r, `${T}: the slide is clear of the rail (slide left ${Math.round(rail.stL)})`);
-    ok(rail.keys.join() === 'point,pen,color,board,zin,zout,focus,undo,redo,fs' && !rail.nav, `${T}: Pointer, Pen, Magic pen, Board (M21), Zoom + −, Focus, Undo, Redo, Full screen (lower left); no page navigation (${rail.keys})`);
+    ok(rail.keys.join() === 'point,pen,hl,color,board,zin,zout,focus,undo,redo,fs' && !rail.nav, `${T}: Pointer, Pen, Highlight, Magic pen, Board (M21), Zoom + −, Focus, Undo, Redo, Full screen (lower left); no page navigation (${rail.keys})`);
     ok(rail.dots === 2, `${T}: the Pen and the Magic pen carry their colour dot`);
     ok(!rail.bottomBar && rail.out === 0, `${T}: no pen bar at the bottom; every button on screen (${rail.out} off)`);
-    // the bottom bar is gone: one compact icon row at the foot of the right panel
-    const foot = await p.evaluate(() => { const s = document.getElementById('sbar'), d = document.getElementById('apdeck'), r = s.getBoundingClientRect(), dr = d.getBoundingClientRect();
-      return { inDeck: s.parentElement === d, l: r.left, r: r.right, bt: r.bottom, dl: dr.left, dr: dr.right, db: dr.bottom, h: r.height,
-        ids: [...s.querySelectorAll('.sb-in > [data-sb], .sb-in > #sbView, .sb-in > #sbCount, .sb-in > #sbMoreBtn')].map(x => x.dataset.sb || x.id),
-        words: [...s.querySelectorAll('.sb-w')].filter(w => w.offsetWidth && !w.closest('[data-sb=clear]')).length, bar: getComputedStyle(document.documentElement).getPropertyValue('--ap-bar').trim() }; });
-    ok(foot.inDeck && foot.l >= foot.dl && foot.r <= foot.dr + 1 && Math.abs(foot.bt - foot.db) < 2 && foot.h <= 60, `${T}: the buttons are one row at the foot of the right panel (${JSON.stringify(foot)})`);
-    ok(foot.ids.join() === 'sbView,back,sbCount,next,clear,answer,sbMoreBtn' && !foot.words, `${T}: Slides|PDF, Back, the count, Next, Clear (S12, Tim 10 Dec: the word Clear), Show answer, More, icons only (${foot.ids}, ${foot.words} words)`);
-    ok(parseFloat(foot.bar) <= 44, `${T}: no bottom bar: only the timeline strip at the bottom (--ap-bar ${foot.bar})`);
+    // ly44 (19 Dec, design 44a): the buttons are one slim bottom bar under the slide and the Guide (they were an icon row at
+    // the foot of the right panel): one row, at the foot of the screen, clear of the slide, the rail and the Guide
+    const foot = await p.evaluate(() => { const bot = document.getElementById('lyBot'), R = e => e.getBoundingClientRect(), r = R(bot);
+      const vis = [...bot.querySelectorAll('#sbar .sb-in > [data-sb], #sbar .sb-in > #sbCount, #lyUnit')].filter(x => x.offsetWidth && !x.hidden);
+      const bs = vis.map(x => { const q = R(x); return { id: x.dataset.sb || x.id, l: q.left, r: q.right, t: q.top, b: q.bottom, w: (x.querySelector('.sb-w, .ly-ut small, b') || x).textContent.trim() }; });
+      const over = el => { const q = R(el); return bs.some(b => b.l < q.right - 1 && q.left < b.r - 1 && b.t < q.bottom - 1 && q.top < b.b - 1); };
+      return { inBot: bs.every(b => b.t >= r.top - 1 && b.b <= r.bottom + 1), top: r.top, bt: r.bottom, h: r.height, row: bs.every(b => Math.abs((b.t + b.b) / 2 - (r.top + r.bottom) / 2) < 8),
+        ids: bs.filter(b => b.id !== 'lyUnit').map(b => b.id), order: bs.every((b, i) => !i || b.l >= bs[i - 1].r - 0.5), words: bs.filter(b => b.id !== 'sbCount').map(b => b.w),
+        clear: !over(document.getElementById('stage')) && !over(document.getElementById('apPen')) && !over(document.getElementById('apdeck')),
+        view: [...document.querySelectorAll('#aphdr [data-lv]')].filter(x => x.offsetWidth).map(x => x.dataset.lv), more: !!document.querySelector('#aphdr #sbMoreBtn'),
+        strip: (() => { const q = document.getElementById('seqbar'); return !q || !q.offsetWidth || !!q.closest('#lyUnitPop'); })(),
+        bar: getComputedStyle(document.documentElement).getPropertyValue('--ap-bar').trim() }; });
+    ok(foot.inBot && foot.row && foot.order && foot.clear && Math.abs(foot.bt - 768) < 2 && foot.h <= 60, `${T}: the buttons are one row in the bottom bar, at the foot of the screen, clear of the slide, the rail and the Guide (${JSON.stringify(foot)})`);
+    ok(foot.ids.join() === 'back,sbCount,next,clear,answer' && foot.words.join() === 'Back,Next,Clear,Show answer' && foot.view.join() === 'slides,pdf,both' && foot.more,
+      `${T}: Back, the count, Next, Clear (S12, Tim 10 Dec: the word Clear), Show answer, each with its word; Slides | PDF | Both and More in the top bar (${foot.ids} / ${foot.words} / ${foot.view} / More ${foot.more})`);
+    ok(parseFloat(foot.bar) <= 60 && foot.strip, `${T}: a slim bottom bar (--ap-bar ${foot.bar}, 60 px or less); the unit strip is not always on screen (it opens from Unit)`);
     // the two flyouts: the same sliders, laid out the same way
     const flyOf = w => p.evaluate(w => { window.AwsajAplus.fly(w); const pop = document.querySelector('#apPen .ap-fly'), b = pop.getBoundingClientRect();
       const sl = [...pop.querySelectorAll('.ap-sl')].map(l => { const i = l.querySelector('input'); return [l.querySelector('span').textContent, i.min, i.max, i.step, Math.round(i.getBoundingClientRect().width)].join(':'); });
@@ -106,13 +121,13 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     ok(pf.sl.length === 2 && pf.sl.join() === mf.sl.join() && /^Size:/.test(pf.sl[0]) && /^Transparency:0:90:5/.test(pf.sl[1]), `${T}: the same two sliders, Size and Transparency, same range (${pf.sl} / ${mf.sl})`);
     ok(pf.tools.join() === 'eraser,clear' && mf.tools.join() === 'eraser,clear', `${T}: Eraser and Clear in both flyouts`);
     await p.evaluate(() => window.AwsajAplus.fly(null));
-    // tapping the Pen again opens its flyout; a tap again closes it
-    await p.click('#apPen [data-rk=pen]'); await wait(200);
-    ok(await p.evaluate(() => !document.querySelector('#apPen .ap-fly').hidden && document.querySelector('#apPen .ap-fh').textContent === 'Pen'), `${T}: the Pen tapped again opens its flyout`);
-    await p.click('#apPen [data-rk=pen]'); await wait(200);
+    // the tab beside the pen that is on opens its flyout; a tap again closes it (Tim, 23 Dec: the Pen itself turns the pen off)
+    await p.click('#apPen .ap-opt'); await wait(200);
+    ok(await p.evaluate(() => !document.querySelector('#apPen .ap-fly').hidden && document.querySelector('#apPen .ap-fh').textContent === 'Pen'), `${T}: the Pen's tab opens its flyout`);
+    await p.click('#apPen .ap-opt'); await wait(200);
     ok(await p.evaluate(() => document.querySelector('#apPen .ap-fly').hidden && window.AwsajPlayer.tool() === 'pen'), `${T}: again: the flyout closes, the pen stays on`);
     // the size and the transparency (input events, as a finger would), then the colour (the flyout closes), then a stroke
-    await p.click('#apPen [data-rk=pen]'); await wait(200);
+    await p.click('#apPen .ap-opt'); await wait(200);
     await p.evaluate(() => { const set = (k, v) => { const r = document.querySelector(`#apPen [data-sl=${k}]`); r.value = v; r.dispatchEvent(new Event('input', { bubbles: true })); }; set('w', 14); set('t', 50); }); await wait(100);
     await p.click('#apPen [data-col="#FB8C00"]'); await wait(150);
     ok(await p.evaluate(() => document.querySelector('#apPen .ap-fly').hidden && document.querySelector('#apPen [data-rk=pen] .mini').style.background.replace(/\s/g, '') === 'rgb(251,140,0)'), `${T}: a colour picked: the flyout closes, the Pen's dot shows it`);
@@ -129,7 +144,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await p.click('#apPen [data-pa=undo]'); await wait(150); const n1 = await inkN();
     await p.click('#apPen [data-pa=redo]'); await wait(150); const n2 = await inkN();
     ok(n1 === n0 - 1 && n2 === n0, `${T}: Undo takes the stroke back, Redo draws it again (${n0}, ${n1}, ${n2})`);
-    await p.click('#apPen [data-rk=pen]'); await wait(200); await p.click('#apPen .ap-fly [data-pa=eraser]'); await wait(200);
+    await p.click('#apPen .ap-opt'); await wait(200); await p.click('#apPen .ap-fly [data-pa=eraser]'); await wait(200);
     ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'eraser' && document.querySelector('#apPen .ap-fly').hidden && document.querySelector('#apPen [data-rk=pen]').classList.contains('on')), `${T}: the flyout's Eraser turns the eraser on (the Pen stays lit)`);
     await p.mouse.move(ir[0] + ir[2] * 0.4, ir[1] + ir[3] * 0.70); await p.mouse.down(); await p.mouse.move(ir[0] + ir[2] * 0.4, ir[1] + ir[3] * 0.82, { steps: 6 }); await p.mouse.up(); await wait(200);
     const n3 = await inkN();
@@ -138,7 +153,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await p.click('#apPen [data-rk=pen]'); await wait(200);
     ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'pen'), `${T}: the Pen again: back to drawing`);
     // Clear in the flyout: at once, no pop-up; Undo brings it back
-    await p.click('#apPen [data-rk=pen]'); await wait(200); await p.click('#apPen .ap-fly [data-pa=clear]'); await wait(250);
+    await p.click('#apPen .ap-opt'); await wait(200); await p.click('#apPen .ap-fly [data-pa=clear]'); await wait(250);
     const n5 = await inkN(); await p.click('#apPen [data-pa=undo]'); await wait(200); const n6 = await inkN();
     ok(n5 === 0 && n6 === n0 && !p.dialogs, `${T}: the flyout's Clear empties the slide at once, no pop-up; Undo brings it back (${n5}, ${n6}, ${p.dialogs})`);
     // Zoom + − (about the middle) and Focus (a toggle) on the rail; the old camera column at the left is gone
@@ -160,11 +175,15 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await p.reload(); await p.waitForFunction(() => window.AwsajBar && window.AwsajBar.ready, null, { timeout: 20000 }); await wait(1500);
     const kept = await p.evaluate(() => { window.AwsajAplus.fly('pen'); return [+document.querySelector('#apPen [data-sl=w]').value, +document.querySelector('#apPen [data-sl=t]').value]; });
     ok(kept.join() === '14,50', `${T}: size and transparency remembered on the device (${kept})`);
-    // the deck folded to its rail: the row stands at the foot of the rail, clear of the slide
-    await p.evaluate(() => window.AwsajAplus.fly(null)); await p.click('#apCollapse'); await wait(700);
-    const fold = await p.evaluate(() => { const s = document.getElementById('sbar').getBoundingClientRect(), g = document.getElementById('stage').getBoundingClientRect(), d = document.getElementById('apdeck').getBoundingClientRect();
-      return { in: s.left >= d.left - 1 && s.right <= d.right + 1, clear: s.left >= g.right || s.top >= g.bottom, more: !!document.querySelector('#sbMoreBtn').offsetWidth }; });
-    ok(fold.in && fold.clear && fold.more, `${T}: the deck folded: the buttons stand in its rail, clear of the slide (${JSON.stringify(fold)})`);
+    // the Guide folded to its rail: the slide gets the room; the buttons stay on screen in the bottom bar, clear of the slide; More still there
+    await p.evaluate(() => window.AwsajAplus.fly(null));
+    await p.evaluate(() => window.AwsajAplus.setView('slides')); await wait(1200);   // the PDF view above is remembered: back to the slides
+    const w0 = await p.evaluate(() => document.getElementById('stage').getBoundingClientRect().width);
+    await p.click('#apCollapse'); await wait(700);
+    const fold = await p.evaluate(() => { const g = document.getElementById('stage').getBoundingClientRect(), d = document.getElementById('apdeck').getBoundingClientRect();
+      const bs = [...document.querySelectorAll('#lyBot #sbar .sb-in > [data-sb]')].filter(x => x.offsetWidth).map(x => x.getBoundingClientRect());
+      return { n: bs.length, on: bs.every(b => b.left >= 0 && b.right <= innerWidth && b.bottom <= innerHeight), clear: bs.every(b => b.top >= g.bottom - 1 || b.left >= g.right || b.right <= g.left), w: Math.round(g.width), deck: Math.round(d.width), more: !!document.querySelector('#sbMoreBtn').offsetWidth }; });
+    ok(fold.n >= 4 && fold.on && fold.clear && fold.more && fold.w > w0 + 50 && fold.deck <= 100, `${T}: the Guide folded: the slide grows (${Math.round(w0)} -> ${fold.w}), the buttons stay in the bottom bar, clear of the slide, More still there (${JSON.stringify(fold)})`);
     await p.click('#apCollapse'); await wait(500);
     // classic layout: the same seven colours on its bar and in More's Color and size
     const c = await open(b, LES + '?layout=classic');

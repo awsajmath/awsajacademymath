@@ -161,38 +161,59 @@
   "answer": "3,425 + 3 = 3,428."
  },
  "youdo-2": {
-  "goal": "We decide: which numbers have a new thousands digit when we add 100.",
+  "goal": "We find: 5,378 + 20, + 2,000, − 60 and − 300.",
   "steps": [
-   "Look at each hundreds digit.",
-   "If it is 9, 10 hundreds make 1 thousand.",
-   "2,450: 4 hundreds. No. 4,180: 1 hundred. No.",
-   "3,928, 5,905 and 972 have 9 hundreds: 4,028, 6,005, 1,072.",
-   "So circle 3,928, 5,905 and 972."
+   "+ 20 is 2 tens: 7 + 2 = 9 tens. 5,398.",
+   "+ 2,000 is 2 thousands: 5 + 2 = 7 thousands. 7,378.",
+   "− 60 is 6 tens: 7 − 6 = 1 ten. 5,318.",
+   "− 300 is 3 hundreds: 3 − 3 = 0 hundreds. 5,078.",
+   "So 5,398, 7,378, 5,318 and 5,078."
   ],
-  "why": "Only a hundreds digit of 9 makes 10 hundreds, which we exchange for 1 thousand.",
+  "why": "Each time only the place of the number we add or take changes.",
   "say": [
-   "10 hundreds make 1 thousand.",
-   "I look for a 9.",
-   "3,928, 5,905 and 972."
+   "Find the place first.",
+   "Change only that digit.",
+   "5,398, 7,378, 5,318, 5,078."
   ],
-  "answer": "Circle 3,928, 5,905 and 972."
+  "answer": "5,378 + 20 = 5,398, 5,378 + 2,000 = 7,378, 5,378 − 60 = 5,318, 5,378 − 300 = 5,078."
  },
  "youdo-5": {
   "goal": "We find: 3,812 + 1,400. Add 1,000, then 400.",
   "steps": [
    "1,400 is 1,000 and 400.",
    "3,812 + 1,000 = 4,812.",
-   "4,812 + 400: 8 hundreds + 4 hundreds = 12 hundreds.",
-   "Exchange 10 hundreds for 1 thousand: 5,212.",
-   "So 3,812 + 1,400 = 5,212."
+   "Now add 400: 8 hundreds + 4 hundreds = 12 hundreds.",
+   "12 hundreds is 1 thousand and 2 hundreds.",
+   "So 4,812 + 400 = 5,212. 3,812 + 1,400 = 5,212."
   ],
-  "why": "Add 1 thousand, then 4 hundreds; 12 hundreds is 1 thousand and 2 hundreds.",
+  "why": "We can add 1,400 in 2 parts. 10 hundreds make 1 thousand.",
   "say": [
    "1,400 is 1,000 and 400.",
    "3,812 + 1,000 = 4,812.",
    "4,812 + 400 = 5,212."
   ],
-  "answer": "3,812 + 1,400 = 5,212."
+  "answer": "3,812 + 1,400 = 5,212.",
+  "pic": {
+   "fp": "r672ui",
+   "make": [
+    ["Make 3,812 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 1, "O": 2}]}],
+    ["Add 1,000: put 1 more thousand. What number is it now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 1, "O": 2}], "add": {"Th": 1}}, {"k": "eq", "rows": ["3,812 + 1,000 = ?"]}]],
+    ["Now we have 4,812.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 1, "O": 2}], "add": {"Th": 1}}, {"k": "eq", "rows": ["3,812 + 1,000 = 4,812"]}]],
+    ["Add 400: put 4 more hundreds. How many hundreds now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "add": {"H": 4}}, {"k": "eq", "rows": ["8 hundreds + 4 hundreds = ? hundreds"]}]],
+    ["Now there are 12 hundreds.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "add": {"H": 4}}, {"k": "eq", "rows": ["8 hundreds + 4 hundreds = 12 hundreds"]}]],
+    ["Exchange 10 hundreds for 1 new thousand. What number will you have?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "gone": {"H": 10}}, {"k": "gk", "p": [["row", ["t", "new:"], ["pvc", [1000], [1]]]]}]]
+   ],
+   "see": [
+    ["Look at the 2 jumps on the line: 1,000 and 400. Together they make 1,400.", {"k": "own", "marks": [["ring", 196, 6, 106, 36], ["ring", 455, 6, 84, 36]]}],
+    ["Jump 1,000. Only the thousands digit changes. 3,812 + 1,000 = ?", {"k": "own", "marks": [["t", 426, 112, "?", "g", 28]]}],
+    ["3,812 + 1,000 = 4,812. Write 4,812 on the line.", {"k": "own", "marks": [["t", 426, 112, "4,812", "g", 28]]}],
+    ["Now add 400 to 4,812. First jump 200. 4,812 + 200 = ?", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "?", ""], "jumps": [[0, 1, "+ 200"]]}]],
+    ["4,812 + 200 = 5,012.", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "5,012", ""], "jumps": [[0, 1, "+ 200"]]}]],
+    ["Jump 200 more. The 2 jumps of 200 make 400.", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "5,012", "?"], "jumps": [[0, 1, "+ 200"], [1, 2, "+ 200"]]}]],
+    ["So write the last number on the line. Then write the total.", {"k": "own", "marks": [["t", 426, 112, "4,812", "g", 28]]}]
+   ]
+  },
+  "box": ["5,212"]
  },
  "exit-0": {
   "goal": "We find: 3,825 + 400.",
@@ -231,28 +252,29 @@
   "note": "Exit answer key is empty; 3,775 is from the guide."
  },
  "youdo-1": {
-  "goal": "We find: 5,378 + 20, + 2,000, − 60 and − 300.",
+  "goal": "We decide: which numbers have a new thousands digit when we add 100.",
   "steps": [
-   "+ 20 is 2 tens: 7 + 2 = 9 tens. 5,398.",
-   "+ 2,000 is 2 thousands: 5 + 2 = 7 thousands. 7,378.",
-   "− 60 is 6 tens: 7 − 6 = 1 ten. 5,318.",
-   "− 300 is 3 hundreds: 3 − 3 = 0 hundreds. 5,078.",
-   "So 5,398, 7,378, 5,318 and 5,078."
+   "Look at each hundreds digit.",
+   "If it is 9, 10 hundreds make 1 thousand.",
+   "2,450: 4 hundreds. No. 4,180: 1 hundred. No.",
+   "3,928, 5,905 and 972 have 9 hundreds: 4,028, 6,005, 1,072.",
+   "So circle 3,928, 5,905 and 972."
   ],
-  "why": "Each time only the place of the number we add or take changes.",
+  "why": "Only a hundreds digit of 9 makes 10 hundreds, which we exchange for 1 thousand.",
   "say": [
-   "Find the place first.",
-   "Change only that digit.",
-   "5,398, 7,378, 5,318, 5,078."
+   "10 hundreds make 1 thousand.",
+   "I look for a 9.",
+   "3,928, 5,905 and 972."
   ],
-  "answer": "5,378 + 20 = 5,398, 5,378 + 2,000 = 7,378, 5,378 − 60 = 5,318, 5,378 − 300 = 5,078."
+  "answer": "Circle 3,928, 5,905 and 972.",
+  "keep": [{"k": "gk", "p": [["tbl", [["Number", "Hundreds", "Add 100"], ["2,450", "4", "?"], ["3,928", "9", "?"], ["4,180", "1", "?"], ["5,905", "9", "?"], ["972", "9", "?"]], {"hl": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1]]}]]}, 0, {"k": "gk", "p": [["tbl", [["Number", "Hundreds", "Add 100"], ["2,450", "4", "2,550"], ["3,928", "9", "?"], ["4,180", "1", "4,280"], ["5,905", "9", "?"], ["972", "9", "?"]], {"hl": [[1, 2], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["Number", "Hundreds", "Add 100"], ["2,450", "4", "2,550"], ["3,928", "9", "4,028"], ["4,180", "1", "4,280"], ["5,905", "9", "6,005"], ["972", "9", "1,072"]], {"hl": [[2, 2], [4, 2], [5, 2]]}]]}, {"k": "gk", "p": [["opt", ["2,450", "3,928", "4,180", "5,905", "972"], {"per": 5}], ["eq", "3,928 + 100 = {b:4,028}", 30], ["eq", "5,905 + 100 = {b:6,005}", 30], ["eq", "972 + 100 = {b:1,072}", 30]]}]
  },
  "youdo-3": {
   "goal": "We find: how much money Ali has now.",
   "steps": [
-   "Ali has QR 1,342.",
-   "He gets QR 500. 500 is 5 hundreds.",
-   "Hundreds: 3 + 5 = 8.",
+   "Ali has QR 1,342. He gets QR 500 more. Put the 2 parts together.",
+   "500 is 5 hundreds. Look at the hundreds.",
+   "Add the hundreds: 3 + 5 = 8. The other digits stay the same.",
    "So 1,342 + 500 = 1,842. Ali has QR 1,842."
   ],
   "why": "Only the hundreds digit changes: 3 hundreds become 8 hundreds.",
@@ -261,15 +283,16 @@
    "1,342 + 500 = 1,842.",
    "Ali has QR 1,842."
   ],
-  "answer": "Ali has QR 1,842."
+  "answer": "Ali has QR 1,842.",
+  "keep": [2, 3, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "3", "4", "2"], ["", "5", "0", "0"], ["?", "8", "?", "?"]], {"names": ["has", "gets", "now"], "hl": 1}], ["eq", "3 + 5 = [8]", 34]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "3", "4", "2"], ["", "5", "0", "0"], ["1", "8", "4", "2"]], {"names": ["has", "gets", "now"], "hl": 1}], ["eq", "1,342 + 500 = [1,842]", 34]]}]
  },
  "youdo-4": {
   "goal": "We find: the missing numbers in 6,951 − ? = 6,921 and 1,706 + ? = 1,766.",
   "steps": [
-   "6,951 and 6,921: only the tens change, from 5 to 2.",
-   "5 − 2 = 3, so 3 tens: 30.",
-   "1,706 and 1,766: the tens go from 0 to 6.",
-   "That is 6 tens: 60.",
+   "6,951 is the whole. 6,921 is 1 part. Find the other part.",
+   "Only the tens change. Take 2 tens from 5 tens.",
+   "1,766 is the whole. 1,706 is 1 part. Find the other part.",
+   "Only the tens change. Take 0 tens from 6 tens.",
    "So 6,951 − 30 = 6,921 and 1,706 + 60 = 1,766."
   ],
   "why": "Only the tens digit changes, so the missing numbers are tens.",
@@ -278,7 +301,8 @@
    "6,951 − 30 = 6,921.",
    "1,706 + 60 = 1,766."
   ],
-  "answer": "The missing numbers are 30 and 60."
+  "answer": "The missing numbers are 30 and 60.",
+  "keep": [0, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["6", "9", "5", "1"], ["6", "9", "2", "1"]], {"hl": 2}], ["eq", "5 tens − 2 tens = [?] tens", 34]]}, 1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "7", "6", "6"], ["1", "7", "0", "6"]], {"hl": 2}], ["eq", "6 tens − 0 tens = [?] tens", 34]]}, {"k": "gk", "p": [["eq", "6,951 − [30] = 6,921", 38], ["eq", "1,706 + [60] = 1,766", 38]]}]
  },
  "youdo-6": {
   "goal": "We find: 4,958 + 50, and the places that change.",
@@ -329,16 +353,17 @@
  "warm-3": {
   "goal": "We find: 462 rounded to the nearest 100.",
   "steps": [
-   "462 is between 400 and 500.",
-   "Mark halfway: 450.",
-   "462 is after halfway.",
-   "462 is nearer 500 than 400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 462 rounds to 500."
   ],
   "why": "462 is after halfway, 450, so it is nearer 500.",
   "say": [
-   "462 is between 400 and 500.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "462 rounds to 500."
   ],
   "answer": "462 rounds to 500."
@@ -347,7 +372,7 @@
   "goal": "We decide: which is greater, 3/5 or 3/8.",
   "steps": [
    "Draw 2 bars the same length, in 5 and 8 equal parts.",
-   "Shade 3 parts of each bar.",
+   "Shade 3 parts on each bar.",
    "The more parts in a whole, the smaller each part.",
    "Fifths are bigger parts than eighths.",
    "So 3/5 is greater. Circle 3/5."
@@ -359,5 +384,31 @@
    "3/5 is greater."
   ],
   "answer": "3/5 is greater."
+ },
+ "pre-1": {
+  "goal": "We find: the number on the chart.",
+  "steps": [
+   "There is 1 thousand: 1,000.",
+   "There are 3 hundreds: 300.",
+   "There are 4 tens: 40.",
+   "There are 0 ones. Write 0 in the ones place.",
+   "So 1,000 + 300 + 40 = 1,340."
+  ],
+  "why": "Each column has its own digit. The 0 shows that there are no ones.",
+  "say": [
+   "1 thousand, 3 hundreds.",
+   "4 tens, 0 ones.",
+   "The number is 1,340."
+  ],
+  "answer": "The number on the chart is 1,340.",
+  "pic": {
+   "fp": "1xkjoc9",
+   "see": [
+    ["Count the thousands counters. Count the hundreds counters.", {"k": "own", "marks": [["ring", 5, 37, 78, 44], ["ring", 89, 37, 78, 114]], "crop": [-4, -4, 348, 162]}],
+    ["Count the tens counters. Look at the ones column. It is empty.", {"k": "own", "marks": [["ring", 173, 37, 78, 114], ["ring", 257, 37, 78, 114]], "crop": [-4, -4, 348, 162]}],
+    ["So write 1 digit for each column. An empty column gets a 0.", [{"k": "own", "crop": [-4, -4, 348, 162]}, {"k": "pv", "cols": "Th H T O", "rows": ["????"]}]]
+   ]
+  },
+  "fill": ["0", "4", "3", "1"]
  }
 }

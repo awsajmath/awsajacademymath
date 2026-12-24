@@ -18,7 +18,7 @@
   {"n": 16, "say": "In this problem we estimate a total.", "ask": "What do you do first?", "look_for": {"right": "about QR 8 (QR 3 + QR 5)", "mistake": "Writes QR 8 and 5 dh (exact)."}},
   {"n": 17, "say": "In this problem Omar buys 3 things.", "ask": "Is QR 12 enough?", "look_for": {"right": "about QR 6 + QR 2 + QR 4 = QR 12; yes (exact QR 11 and 85 dh)", "mistake": "Adds exact prices slowly."}},
   {"n": 18, "say": "Let's check your estimates.", "ask": "What do you do first?", "look_for": {"right": "1: QR 5 · 2: about QR 8 (QR 3 + QR 5) · 3: about QR 6 + QR 2 + QR 4 = QR 12; yes (exact QR 11 and 85 dh)", "mistake": "Writes QR 6."}},
-  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is QR 4 and 85 dh to the nearest riyal?", "look_for": {"right": "1: QR 7 · 2: QR 8", "mistake": "Writes QR 7 and 55 dh for box 2: finds the exact total."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is QR 4 and 85 dh to the nearest riyal?", "look_for": {"right": "1: QR 8 · 2: QR 8", "mistake": "Writes QR 7 and 55 dh for box 2: finds the exact total."}},
   {"n": 20, "say": "In this problem we round to the nearest riyal.", "ask": "Which end is closer?", "look_for": {"right": "QR 8", "mistake": "Writes QR 7."}},
   {"n": 21, "say": "In this problem we round to the nearest 10 dirhams.", "ask": "What do you do first?", "look_for": {"right": "150 dh", "mistake": "Writes 100 dh (nearest 100)."}},
   {"n": 22, "say": "In this problem we check a statement.", "ask": "True or false?", "look_for": {"right": "False. QR 6 and 50 dh is halfway, and halfway rounds up to QR 7.", "mistake": "Circles true."}},

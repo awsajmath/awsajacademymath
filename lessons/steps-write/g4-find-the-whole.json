@@ -98,17 +98,34 @@
   "goal": "We decide: is Ali right that the whole is 20 ÷ 7?",
   "steps": [
    "Draw a bar in 7 equal parts. 2 parts are 20.",
-   "Find 1 part: 20 ÷ 2 = 10.",
-   "All 7 parts: 7 × 10 = 70.",
-   "So circle No. The whole is 70."
+   "Divide by 2, not by 7: 20 ÷ 2 = 10. This is 1 part.",
+   "The whole is 7 parts.",
+   "So circle No. 7 × 10 = 70. The whole is 70."
   ],
-  "why": "20 is 2 parts, so we divide by 2, not 7. The whole is bigger than 20.",
+  "why": "20 is 2 parts, so we divide by 2. The whole is bigger than 20.",
   "say": [
    "2 parts are 20.",
    "1 part is 10.",
    "The whole is 70."
   ],
-  "answer": "No. 1 part is 20 ÷ 2 = 10. The whole is 10 × 7 = 70."
+  "answer": "No. 1 part is 20 ÷ 2 = 10. The whole is 10 × 7 = 70.",
+  "pic": {
+   "fp": "mcqbtv",
+   "make": [
+    ["Put 7 plates on the table. They are the 7 equal parts of the whole.", {"k": "grp", "n": 7, "each": 0}],
+    ["2 parts are 20 cubes. Share 20 cubes between 2 plates: 10 on each.", {"k": "grp", "n": 7, "each": [10, 10, 0, 0, 0, 0, 0], "as": "cube", "ring": [0, 1]}],
+    ["All parts are equal. Put 10 cubes on every plate.", {"k": "grp", "n": 7, "each": 10, "as": "cube", "ring": [0, 1]}],
+    ["Count the cubes on all 7 plates. Is it more or less than 20?", {"+": 1, "ring": []}]
+   ],
+   "see": [
+    ["Ali shares 20 into 7 parts. That makes 20 the whole.", {"k": "bar", "rows": [{"lab": "Ali", "top": "20", "n": [7, 10, "", "p"]}]}],
+    ["But 20 is only 2 of the 7 parts. The whole is bigger than 20.", {"k": "bar", "rows": [{"lab": "Ali", "top": "20", "n": [7, 2.857142857142857, "", "p"]}, {"lab": "Card", "n": [7, 10, "", "o"], "shade": 2, "under": [[0, 1, "20"]]}]}],
+    ["20 is 2 parts. Find 1 part: 20 ÷ 2 = 10.", {"k": "bar", "rows": [{"top": "?", "n": [7, 10, ["10", "10", "", "", "", "", ""], "o"], "shade": 2, "under": [[0, 1, "20"]]}]}],
+    ["All 7 parts are equal. Write 10 in every part.", {"k": "bar", "rows": [{"top": "?", "n": [7, 10, ["10", "10", "10", "10", "10", "10", "10"], "o"], "shade": 2, "under": [[0, 1, "20"]]}]}],
+    ["So circle Yes or No. Write the whole: 7 groups of 10.", {"+": 1}]
+   ]
+  },
+  "fill": ["70"]
  },
  "wedo-3": {
   "goal": "We find: how long the race is.",
@@ -180,16 +197,31 @@
   "steps": [
    "Draw a bar in 6 equal parts. 5 parts are 45.",
    "Find 1 part: 45 ÷ 5 = 9.",
-   "All 6 parts: 6 × 9 = 54.",
-   "So circle b) 54."
+   "The whole is 6 parts.",
+   "So 6 × 9 = 54. Circle b) 54."
   ],
-  "why": "Check: 54 ÷ 6 = 9, and 5 parts are 45.",
+  "why": "Check: 54 ÷ 6 = 9, and 5 parts of 9 are 45.",
   "say": [
    "5 parts are 45.",
    "1 part is 9.",
    "The whole is 54."
   ],
-  "answer": "The whole is b) 54."
+  "answer": "The whole is b) 54.",
+  "pic": {
+   "fp": "s8k2a8",
+   "make": [
+    ["Put 6 plates on the table. They are the 6 equal parts of the whole.", {"k": "grp", "n": 6, "each": 0}],
+    ["5 parts are 45 cubes. Share 45 cubes between 5 plates: 9 on each.", {"k": "grp", "n": 6, "each": [9, 9, 9, 9, 9, 0], "as": "cube", "ring": [0, 1, 2, 3, 4]}],
+    ["The last part is equal too. Put 9 cubes on it. Count all the cubes.", {"k": "grp", "n": 6, "each": 9, "as": "cube", "ring": [5]}]
+   ],
+   "see": [
+    ["Draw a bar in 6 equal parts. Color 5 parts. Together they are 45.", {"k": "bar", "rows": [{"top": "?", "n": [6, 9, "", "o"], "shade": 5, "under": [[0, 4, "45"]]}]}],
+    ["Find 1 part: 45 ÷ 5 = 9.", {"k": "bar", "rows": [{"top": "?", "n": [6, 9, ["9", "9", "9", "9", "9", ""], "o"], "shade": 5, "under": [[0, 4, "45"]]}]}],
+    ["All 6 parts are equal. Write 9 in the last part too.", {"k": "bar", "rows": [{"top": "?", "n": [6, 9, ["9", "9", "9", "9", "9", "9"], "o"], "shade": 5, "under": [[0, 4, "45"]]}]}],
+    ["So find 6 groups of 9. Circle the whole. It must be more than 45.", [{"k": "bar", "rows": [{"top": "?", "n": [6, 9, ["9", "9", "9", "9", "9", "9"], "o"], "shade": 5, "under": [[0, 4, "45"]]}]}, {"k": "cards", "items": ["a) 9", "b) 54", "c) 37", "d) 270"]}]]
+   ]
+  },
+  "fill": ["54"]
  },
  "youdo-4": {
   "goal": "We decide: true or false for each one.",
@@ -205,31 +237,67 @@
    "2/3 is 12: whole is 18.",
    "3/4 is 9: true."
   ],
-  "answer": "True. False (the whole is 18). True."
+  "answer": "True. False (the whole is 18). True.",
+  "pic": {
+   "fp": "emlblt",
+   "make": [
+    ["Put 4 cubes on 1 of 5 plates. Put 4 on every plate. Count: are there 20?", {"k": "grp", "n": 5, "each": 4, "as": "cube", "ring": [0]}],
+    ["Share 12 cubes between 2 of 3 plates: 6 each. Put 6 on the last plate. Are there 36?", {"k": "grp", "n": 3, "each": 6, "as": "cube", "ring": [0, 1]}],
+    ["Share 9 cubes between 3 of 4 plates: 3 each. Put 3 on the last plate. Are there 12?", {"k": "grp", "n": 4, "each": 3, "as": "cube", "ring": [0, 1, 2]}]
+   ],
+   "see": [
+    ["1/5 is 4. Write 4 in all 5 parts. Find 5 × 4.", {"k": "bar", "rows": [{"top": "?", "n": [5, 4, ["4", "4", "4", "4", "4"], "o"], "shade": 1, "under": [[0, 0, "4"]]}]}],
+    ["2/3 is 12. 1 part is 12 ÷ 2 = 6. Write 6 in all 3 parts. Find 3 × 6.", {"k": "bar", "rows": [{"top": "?", "n": [3, 6, ["6", "6", "6"], "o"], "shade": 2, "under": [[0, 1, "12"]]}]}],
+    ["3/4 is 9. 1 part is 9 ÷ 3 = 3. Write 3 in all 4 parts. Find 4 × 3.", {"k": "bar", "rows": [{"top": "?", "n": [4, 3, ["3", "3", "3", "3"], "o"], "shade": 3, "under": [[0, 2, "9"]]}]}],
+    ["So find each whole. The same as the card: circle True. Not the same: circle False.", {"k": "tab", "head": ["We know", "Our whole", "Card says"], "rows": [["1/5 is 4", "5 × 4 = ", "20"], ["2/3 is 12", "3 × 6 = ", "36"], ["3/4 is 9", "4 × 3 = ", "12"]]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "20", "n": [5, 4, ["4", "4", "4", "4", "4"], "o"], "shade": 1, "under": [[0, 0, "4"]]}]},
+    {"k": "bar", "rows": [{"top": "18", "n": [3, 6, ["6", "6", "6"], "o"], "shade": 2, "under": [[0, 1, "12"]]}]},
+    {"k": "bar", "rows": [{"top": "12", "n": [4, 3, ["3", "3", "3", "3"], "o"], "shade": 3, "under": [[0, 2, "9"]]}]},
+    {"k": "tab", "head": ["We know", "Our whole", "Card says", "True or False"], "rows": [["1/5 is 4", "5 × 4 = 20", "20", "True"], ["2/3 is 12", "3 × 6 = 18", "36", "False"], ["3/4 is 9", "4 × 3 = 12", "12", "True"]]}
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: how much juice was in the full bottle.",
   "steps": [
    "Draw a bar in 4 equal parts. Majid drinks 3 parts.",
    "1 part is left: 100 ml.",
-   "All 4 parts: 4 × 100 = 400.",
-   "So the full bottle had 400 ml."
+   "The full bottle is 4 parts.",
+   "So 4 × 100 = 400. The full bottle had 400 ml."
   ],
-  "why": "100 ml is 1 fourth, and 4 fourths make the whole: 400 ml.",
+  "why": "100 ml is 1 fourth, and 4 fourths make the whole.",
   "say": [
    "1 fourth is left.",
    "1 fourth is 100 ml.",
    "The whole is 400 ml."
   ],
-  "answer": "The full bottle had 400 ml."
+  "answer": "The full bottle had 400 ml.",
+  "pic": {
+   "fp": "1qe6697",
+   "make": [
+    ["Take a paper strip for the full bottle. Fold it into 4 equal parts.", {"k": "frac", "items": [[4, 4]]}],
+    ["Majid drinks 3 fourths. Cross out 3 parts. Look at the part that is left.", {"k": "frac", "items": [[4, 4]], "x": [0, 3]}],
+    ["The part that is left is 100 ml. All 4 parts are equal. Put 100 ml in each part.", {"k": "grp", "n": 4, "each": 0, "as": "txt", "t": "100 ml"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3/4 and 100 ml.", {"k": "story", "nums": ["3/4", "100 ml left"], "q": "How much juice was in the full bottle?"}],
+    ["Draw a bar for the full bottle. Cut it into 4 equal parts. We do not know the whole yet.", {"k": "bar", "rows": [{"top": "?", "n": [4, 1, "", "o"]}]}],
+    ["Majid drinks 3 parts. Cross them out. 1 part is left: 100 ml.", {"k": "bar", "rows": [{"top": "?", "n": [4, 1, ["100 ml", "", "", ""], "o"], "gone": 3, "under": [[1, 3, "drinks 3/4"], [0, 0, "left"]]}]}],
+    ["The parts are equal. Each part was 100 ml.", {"k": "bar", "rows": [{"top": "?", "n": [4, 1, "100 ml", "o"], "gone": 3, "under": [[1, 3, "drinks 3/4"], [0, 0, "left"]]}]}],
+    ["So write how much 4 parts of 100 ml make.", {"k": "bar", "rows": [{"top": "?", "n": [4, 1, "100 ml", "o"]}]}]
+   ]
+  },
+  "fill": ["400 ml"]
  },
  "youdo-6": {
   "goal": "We decide: which whole is greater, A or B.",
   "steps": [
    "A: 3 parts are 30. 1 part is 10. 4 parts: 4 × 10 = 40.",
    "B: 5 parts are 30. 1 part is 6. 6 parts: 6 × 6 = 36.",
-   "40 is more than 36.",
-   "So circle A. Its whole is 40."
+   "Compare 40 and 36.",
+   "So 40 is more than 36. Circle A."
   ],
   "why": "A’s whole is 40 and B’s whole is 36.",
   "say": [
@@ -237,14 +305,35 @@
    "B: whole is 36.",
    "A is greater."
   ],
-  "answer": "A is greater: 40 > 36."
+  "answer": "A is greater: 40 > 36.",
+  "pic": {
+   "fp": "1x62qq0",
+   "make": [
+    ["A: share 30 cubes between 3 of 4 plates: 10 each.", {"k": "grp", "n": 4, "each": [10, 10, 10, 0], "as": "cube", "ring": [0, 1, 2]}],
+    ["Put 10 cubes on the last plate too. Count the whole of A.", {"k": "grp", "n": 4, "each": 10, "as": "cube"}],
+    ["B: share 30 cubes between 5 of 6 plates: 6 each.", {"k": "grp", "n": 6, "each": [6, 6, 6, 6, 6, 0], "as": "cube", "ring": [0, 1, 2, 3, 4]}],
+    ["Put 6 cubes on the last plate too. Count the whole of B.", {"k": "grp", "n": 6, "each": 6, "as": "cube"}]
+   ],
+   "see": [
+    ["A: draw 4 equal parts. Color 3 parts. Together they are 30.", {"k": "bar", "rows": [{"lab": "A", "n": [4, 10, "", "o"], "shade": 3, "under": [[0, 2, "30"]]}]}],
+    ["B: draw 6 equal parts. Color 5 parts. The colored part is 30 again, the same length.", {"k": "bar", "rows": [{"lab": "A", "n": [4, 10, "", "o"], "shade": 3, "under": [[0, 2, "30"]]}, {"lab": "B", "n": [6, 6, "", "g"], "shade": 5, "under": [[0, 4, "30"]]}]}],
+    ["Find 1 part. A: 30 ÷ 3 = 10. B: 30 ÷ 5 = 6.", {"k": "bar", "rows": [{"lab": "A", "n": [4, 10, "10", "o"], "shade": 3, "under": [[0, 2, "30"]]}, {"lab": "B", "n": [6, 6, "6", "g"], "shade": 5, "under": [[0, 4, "30"]]}]}],
+    ["So write the whole of A and the whole of B. Circle the greater one.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"lab": "A", "n": [4, 10, "10", "o"], "shade": 3, "under": [[0, 2, "30"]], "top": "40"}]},
+    {"k": "bar", "rows": [{"lab": "A", "n": [4, 10, "10", "o"], "shade": 3, "under": [[0, 2, "30"]], "top": "40"}, {"lab": "B", "n": [6, 6, "6", "g"], "shade": 5, "under": [[0, 4, "30"]], "top": "36"}]},
+    {"k": "bar", "rows": [{"lab": "A", "n": [4, 10, "10", "o"], "shade": 3, "under": [[0, 2, "30"]], "top": "40"}, {"lab": "B", "n": [6, 6, "6", "g"], "shade": 5, "under": [[0, 4, "30"]], "top": "36"}]},
+    [{"k": "bar", "rows": [{"lab": "A", "n": [4, 10, "10", "o"], "shade": 3, "under": [[0, 2, "30"]], "top": "40"}, {"lab": "B", "n": [6, 6, "6", "g"], "shade": 5, "under": [[0, 4, "30"]], "top": "36"}]}, {"k": "cards", "items": ["A", "B"], "now": [0]}]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the whole when 1/5 of a number is 9.",
   "steps": [
    "Draw a bar in 5 equal parts. 1 part is 9.",
    "Each part is 9. Write 9 in every part.",
-   "All 5 parts: 5 × 9 = 45.",
+   "All 5 parts: 5 × 9.",
    "So the whole is 45."
   ],
   "why": "Check: 45 ÷ 5 = 9.",
@@ -254,14 +343,15 @@
    "The whole is 45."
   ],
   "answer": "The whole is 45.",
-  "note": "Exit answer key is empty; 45 is worked out (9 × 5)."
+  "note": "Exit answer key is empty; 45 is worked out (9 × 5).",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "9", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[1, "9", "r"], [1, "9", "r"], [1, "9", "r"], [1, "9", "r"], [1, "9", "r"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "9", "r"], [1, "9", "r"], [1, "9", "r"], [1, "9", "r"], [1, "9", "r"]], "top": "?"}]}, {"k": "eq", "rows": ["5 × 9 = ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "9", "r"], [1, "9", "r"], [1, "9", "r"], [1, "9", "r"], [1, "9", "r"]], "top": "45"}]}, {"k": "eq", "rows": ["5 × 9 = 45"]}]]
  },
  "exit-1": {
   "goal": "We find: the whole when 2/7 of a number is 8.",
   "steps": [
    "Draw a bar in 7 equal parts. 2 parts are 8.",
    "Find 1 part: 8 ÷ 2 = 4.",
-   "All 7 parts: 7 × 4 = 28.",
+   "All 7 parts: 7 × 4.",
    "So 1 part is 4. The whole is 28."
   ],
   "why": "Check: 28 ÷ 7 = 4, and 2 parts are 2 × 4 = 8.",
@@ -271,24 +361,42 @@
    "The whole is 28."
   ],
   "answer": "1 part is 4. The whole is 28.",
-  "note": "Exit answer key is empty; 4 and 28 are worked out (8 ÷ 2, 4 × 7)."
+  "note": "Exit answer key is empty; 4 and 28 are worked out (8 ÷ 2, 4 × 7).",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "?", "under": [[0, 1, "8"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "4", "r"], [1, "4", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "?", "under": [[0, 1, "8"]]}]}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}], [{"k": "bar", "rows": [{"parts": [[1, "4", "r"], [1, "4", "r"], [1, "4", "w"], [1, "4", "w"], [1, "4", "w"], [1, "4", "w"], [1, "4", "w"]], "top": "?"}]}, {"k": "eq", "rows": ["7 × 4 = ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "4", "r"], [1, "4", "r"], [1, "4", "w"], [1, "4", "w"], [1, "4", "w"], [1, "4", "w"], [1, "4", "w"]], "top": "28"}]}, {"k": "eq", "rows": ["7 × 4 = 28"]}]]
  },
  "youdo-7": {
-  "goal": "We find: the school’s money, and how much is left.",
+  "goal": "We find: the school's money, and how much is left.",
   "steps": [
    "Draw a bar in 5 equal parts. 2 parts are QR 600.",
    "Find 1 part: 600 ÷ 2 = 300.",
-   "All 5 parts: 5 × 300 = 1,500.",
-   "Left: 1,500 − 600 = 900.",
-   "So the school has QR 1,500. QR 900 is left."
+   "All the money is 5 parts. 3 parts are left.",
+   "So 5 × 300 = 1,500 and 3 × 300 = 900. The school has QR 1,500. QR 900 is left."
   ],
-  "why": "Check: 2 parts of 300 are 600, and the other 3 parts are 900.",
+  "why": "Check: 1,500 − 600 = 900.",
   "say": [
    "2 parts are QR 600.",
    "1 part is QR 300.",
-   "The whole is QR 1,500."
+   "The whole is QR 1,500.",
+   "QR 900 is left."
   ],
-  "answer": "The school has QR 1,500. QR 900 is left."
+  "answer": "The school has QR 1,500. QR 900 is left.",
+  "pic": {
+   "fp": "1oquv71",
+   "make": [
+    ["Take QR 600: 6 notes of QR 100.", {"k": "money", "items": ["QR 100", "QR 100", "QR 100", "QR 100", "QR 100", "QR 100"]}],
+    ["Put 5 plates for all the money. Books are 2 plates. Share QR 600: QR 300 on each.", {"k": "grp", "n": 5, "each": 0, "as": "txt", "t": ["300", "300", "", "", ""], "names": ["books", "books", "", "", ""]}],
+    ["All the parts are equal. Put QR 300 on every plate.", {"k": "grp", "n": 5, "each": 0, "as": "txt", "t": "300", "names": ["books", "books", "", "", ""]}],
+    ["Count all 5 plates. Then count the 3 plates that are not for books.", {"k": "grp", "n": 5, "each": 0, "as": "txt", "t": "300", "names": ["books", "books", "left", "left", "left"], "ring": [2, 3, 4]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2/5 and QR 600.", {"k": "story", "nums": ["2/5", "QR 600"], "q": "How much money does the school have? How much is left?"}],
+    ["Draw a bar in 5 equal parts. 2 parts are for books: QR 600.", {"k": "bar", "rows": [{"top": "?", "n": [5, 300, "", "o"], "shade": 2, "under": [[0, 1, "books: QR 600"]]}]}],
+    ["Find 1 part: 600 ÷ 2 = 300.", {"k": "bar", "rows": [{"top": "?", "n": [5, 300, ["300", "300", "", "", ""], "o"], "shade": 2, "under": [[0, 1, "books: QR 600"]]}]}],
+    ["All the parts are equal. Write 300 in every part.", {"k": "bar", "rows": [{"top": "?", "n": [5, 300, "300", "o"], "shade": 2, "under": [[0, 1, "books: QR 600"]]}]}],
+    ["So write the money in all 5 parts. Then write the money in the 3 parts left.", {"k": "bar", "rows": [{"top": "?", "n": [5, 300, "300", "o"], "shade": 2, "under": [[0, 1, "books: QR 600"], [2, 4, "?"]]}]}]
+   ]
+  },
+  "fill": ["1,500", "900"]
  },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",
@@ -352,5 +460,62 @@
    "347 + 286 = 633."
   ],
   "answer": "347 + 286 = 633."
+ },
+ "warm-3": {
+  "goal": "We find: a factor of 24.",
+  "steps": [
+   "A factor divides 24 with nothing left over.",
+   "24 ÷ 5: 4 left over. No.",
+   "24 ÷ 7: 3 left over. No.",
+   "So 24 ÷ 8 = 3, nothing left over. Circle 8."
+  ],
+  "why": "8 is a factor of 24 because 3 × 8 = 24.",
+  "say": [
+   "A factor leaves nothing over.",
+   "3 × 8 = 24.",
+   "8 is a factor of 24."
+  ],
+  "answer": "8 is a factor of 24.",
+  "pic": {
+   "fp": "bnjnyt",
+   "see": [
+    ["A factor of 24 makes full rows with 24 dots. Try rows of 5.", {"k": "arr", "r": 5, "c": 5, "on": 24, "top": "rows of 5"}],
+    ["Try rows of 7, then rows of 8.", [{"k": "arr", "r": 4, "c": 7, "on": 24, "top": "rows of 7"}, {"k": "arr", "r": 3, "c": 8, "top": "rows of 8", "c1": "b"}]],
+    ["So circle the number that makes full rows, with no empty places.", {"k": "cards", "items": ["5", "7", "8"]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the whole when 1/7 of it is 6.",
+  "steps": [
+   "1/7 is 1 of 7 equal parts. 1 part is 6.",
+   "All 7 parts are equal. Each part is 6.",
+   "So 6 × 7 = 42. The whole is 42."
+  ],
+  "why": "The whole is 7 equal parts of 6.",
+  "say": [
+   "1 part is 6.",
+   "There are 7 equal parts.",
+   "The whole is 42."
+  ],
+  "answer": "The whole is 42.",
+  "pic": {"first": true, "make": [["Make 1 stick of 6 cubes. This is 1/7 of the whole.", {"k": "arr", "r": 1, "c": 6, "as": "cube"}], ["The whole is 7 equal sticks. Make 6 more sticks.", {"k": "arr", "r": 7, "c": 6, "as": "cube", "side": "7"}], ["Count all the cubes in the 7 sticks.", {"k": "eq", "rows": ["6 × 7 = ?"]}]], "see": [["Draw a bar with 7 equal parts. Color 1 part. It is 6.", {"k": "bar", "rows": [{"n": [7, 6, ["6", "", "", "", "", "", ""], "o"], "shade": 1, "top": "?"}]}], ["All the parts are equal. Write 6 in every part.", {"k": "bar", "rows": [{"n": [7, 6, "6", "o"], "shade": 1, "top": "?"}]}], ["So find 7 groups of 6. Write the whole.", [{"k": "bar", "rows": [{"n": [7, 6, "6", "o"], "shade": 1, "top": "?"}]}, {"k": "eq", "rows": ["6 × 7 = ?"]}]]], "write": [{"k": "bar", "rows": [{"n": [7, 6, ["6", "", "", "", "", "", ""], "o"], "shade": 1, "top": "?"}]}, {"k": "bar", "rows": [{"n": [7, 6, "6", "o"], "shade": 1, "top": "?"}]}, [{"k": "bar", "rows": [{"n": [7, 6, "6", "o"], "shade": 1, "top": "?"}]}, {"k": "eq", "rows": ["6 × 7 = ?"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the whole when 3/5 of it is 24.",
+  "steps": [
+   "3/5 is 3 of 5 equal parts. 3 parts are 24.",
+   "Find 1 part: 24 ÷ 3 = 8.",
+   "The whole is 5 parts: 8 × 5.",
+   "So 1 part is 8 and the whole is 40."
+  ],
+  "why": "First find 1 part. Then find all 5 parts.",
+  "say": [
+   "3 parts are 24.",
+   "1 part is 8.",
+   "5 parts are 40."
+  ],
+  "answer": "1 part = 8. The whole is 40.",
+  "pic": {"first": true, "make": [["Take 24 cubes. This is 3/5 of the whole. Share them into 3 equal sticks.", {"k": "arr", "r": 3, "c": 8, "as": "cube", "side": "3"}], ["The whole is 5 equal sticks. Make 2 more sticks.", {"k": "arr", "r": 5, "c": 8, "as": "cube", "side": "5"}], ["Count the cubes in 1 stick. Count the cubes in all 5 sticks.", {"k": "eq", "rows": ["1 stick = ?", "5 sticks = ?"]}]], "see": [["Draw a bar with 5 equal parts. Color 3 parts. They are 24.", {"k": "bar", "rows": [{"n": [5, 8, "", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}], ["Share 24 into the 3 parts. 24 ÷ 3 = 8.", [{"k": "bar", "rows": [{"n": [5, 8, ["8", "8", "8", "", ""], "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, {"k": "eq", "rows": ["24 ÷ 3 = 8"]}]], ["All the parts are equal. Write 8 in every part.", {"k": "bar", "rows": [{"n": [5, 8, "8", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}], ["So find 5 groups of 8. Write the whole.", [{"k": "bar", "rows": [{"n": [5, 8, "8", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, {"k": "eq", "rows": ["8 × 5 = ?"]}]]], "write": [{"k": "bar", "rows": [{"n": [5, 8, "", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, [{"k": "bar", "rows": [{"n": [5, 8, ["8", "8", "8", "", ""], "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, {"k": "eq", "rows": ["24 ÷ 3 = 8"]}], {"k": "bar", "rows": [{"n": [5, 8, "8", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, [{"k": "bar", "rows": [{"n": [5, 8, "8", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, {"k": "eq", "rows": ["8 × 5 = ?"]}]]}
  }
 }

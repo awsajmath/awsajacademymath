@@ -62,16 +62,17 @@
  "warm-1": {
   "goal": "We find: 6,482 rounded to the nearest hundred.",
   "steps": [
-   "6,482 is between 6,400 and 6,500.",
-   "Mark halfway: 6,450.",
-   "6,482 is after halfway.",
-   "6,482 is nearer 6,500 than 6,400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 6,482 rounds to 6,500."
   ],
   "why": "6,482 is after halfway, 6,450, so it is nearer 6,500.",
   "say": [
-   "6,482 is between 6,400 and 6,500.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "6,482 rounds to 6,500."
   ],
   "answer": "6,482 rounds to 6,500."
@@ -79,83 +80,93 @@
  "exit-0": {
   "goal": "We find: how many fifths are in 3.",
   "steps": [
-   "How many fifths in 3? Draw 3 bars. Each bar is 1 whole.",
+   "Draw 3 bars. Each bar is 1 whole.",
    "Split each bar into 5 equal parts. Each part is 1/5.",
-   "Each whole has 5 fifths: 3 × 5 = 15.",
-   "So 3 ÷ 1/5 = 15."
+   "How many fifths are in 3? That is 3 ÷ 1/5.",
+   "Each bar has 5 fifths. There are 3 bars: 3 × 5.",
+   "So 3 × 5 = 15, and 3 ÷ 1/5 = 15."
   ],
-  "why": "Each whole has 5 fifths, so 3 wholes have 3 × 5 = 15 fifths.",
+  "why": "Each whole has 5 fifths, so we count 3 groups of 5.",
   "say": [
-   "5 fifths in each whole.",
-   "3 × 5 = 15.",
+   "Each whole has 5 fifths.",
+   "There are 3 wholes: 3 × 5.",
    "3 ÷ 1/5 = 15."
   ],
   "answer": "3 ÷ 1/5 = 15.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "", "y"]]}, {"lab": "1 whole", "parts": [[1, "", "y"]]}, {"lab": "1 whole", "parts": [[1, "", "y"]]}]}, {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}, {"lab": "1 whole", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}, {"lab": "1 whole", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}]}, [{"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}, {"lab": "1 whole", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}, {"lab": "1 whole", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}]}, {"k": "eq", "rows": ["3 ÷ 1/5 = ?"]}], [{"k": "bar", "rows": [{"lab": "5 fifths", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}, {"lab": "5 fifths", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}, {"lab": "5 fifths", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}]}, {"k": "eq", "rows": ["3 × 5 = ?"]}], [{"k": "bar", "rows": [{"lab": "5 fifths", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}, {"lab": "5 fifths", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}, {"lab": "5 fifths", "parts": [[1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"], [1, "1/5", "y"]]}]}, {"k": "eq", "rows": ["3 ÷ 1/5 = 15"]}]]
  },
  "exit-1": {
   "goal": "We find: how many 1/3 m pieces are in 4 m.",
   "steps": [
-   "4 m of rope, 1/3 m each: 4 ÷ 1/3.",
-   "Draw 4 bars. Each bar is 1 meter.",
-   "Split each bar into 3 equal parts. Each part is 1/3 m.",
-   "Each meter has 3 pieces: 4 × 3 = 12.",
-   "So Omar has 12 pieces."
+   "Read the story two times. Circle 4 and 1/3.",
+   "Draw 4 bars: 1 bar for each meter.",
+   "Split each bar into 3 equal parts. Each part is 1/3 meter: 1 piece.",
+   "How many thirds are in 4? That is 4 ÷ 1/3.",
+   "Each bar has 3 thirds. There are 4 bars: 4 × 3.",
+   "So 4 × 3 = 12. Omar has 12 pieces."
   ],
-  "why": "Each meter has 3 pieces of 1/3 m, so 4 meters have 4 × 3 = 12 pieces.",
+  "why": "Each meter has 3 thirds, and each part is 1 piece. We count 4 groups of 3.",
   "say": [
-   "1 meter has 3 pieces.",
-   "4 × 3 = 12.",
-   "12 pieces."
+   "1 meter makes 3 pieces.",
+   "There are 4 meters: 4 × 3.",
+   "Omar has 12 pieces."
   ],
   "answer": "4 ÷ 1/3 = 12. Omar has 12 pieces.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["4 m", "1/3 m"], "q": "How many pieces does Omar have?"}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[1, "", "y"]]}, {"lab": "1 m", "parts": [[1, "", "y"]]}, {"lab": "1 m", "parts": [[1, "", "y"]]}, {"lab": "1 m", "parts": [[1, "", "y"]]}]}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "1 m", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "1 m", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "1 m", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}]}, [{"k": "bar", "rows": [{"lab": "1 m", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "1 m", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "1 m", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "1 m", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}]}, {"k": "eq", "rows": ["4 ÷ 1/3 = ?"]}], [{"k": "bar", "rows": [{"lab": "3 thirds", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "3 thirds", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "3 thirds", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "3 thirds", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}]}, {"k": "eq", "rows": ["4 × 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "3 thirds", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "3 thirds", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "3 thirds", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}, {"lab": "3 thirds", "parts": [[1, "1/3", "y"], [1, "1/3", "y"], [1, "1/3", "y"]]}]}, {"k": "eq", "rows": ["4 ÷ 1/3 = 12"]}]]
  },
  "ido-0": {
   "goal": "We find: how many thirds are in 2.",
   "steps": [
-   "How many thirds in 2? Draw 2 bars. Each bar is 1 whole.",
+   "Draw 2 bars. Each bar is 1 whole.",
    "Split each bar into 3 equal parts. Each part is 1/3.",
-   "Each whole has 3 thirds: 2 × 3 = 6.",
-   "So 2 ÷ 1/3 = 6."
+   "How many thirds are in 2? That is 2 ÷ 1/3.",
+   "Each bar has 3 thirds. There are 2 bars: 2 × 3.",
+   "So 2 × 3 = 6, and 2 ÷ 1/3 = 6."
   ],
-  "why": "Each whole has 3 thirds, so 2 wholes have 2 × 3 = 6 thirds.",
+  "why": "Each whole has 3 thirds, so we count 2 groups of 3.",
   "say": [
-   "3 thirds in each whole.",
-   "2 × 3 = 6.",
+   "Each whole has 3 thirds.",
+   "There are 2 wholes: 2 × 3.",
    "2 ÷ 1/3 = 6."
   ],
-  "answer": "2 ÷ 1/3 = 6."
+  "answer": "2 ÷ 1/3 = 6.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"]]}, {"parts": [[1, "4", "o"], [1, "5", "o"], [1, "6", "o"]]}]}, {"k": "eq", "rows": ["2 ÷ 1/3 = 6"]}]]
  },
  "ido-1": {
   "goal": "We find: how many fourths are in 3, then check.",
   "steps": [
-   "How many fourths in 3? Draw 3 bars. Each bar is 1 whole.",
+   "Draw 3 bars. Each bar is 1 whole.",
    "Split each bar into 4 equal parts. Each part is 1/4.",
-   "Each whole has 4 fourths: 3 × 4 = 12.",
-   "Check: 12 × 1/4 is 12 fourths, which is 3 wholes.",
-   "So 3 ÷ 1/4 = 12, and 12 × 1/4 = 3."
+   "How many fourths are in 3? That is 3 ÷ 1/4.",
+   "Each bar has 4 fourths. There are 3 bars: 3 × 4.",
+   "Check with ×: that number × 1/4 makes 3 wholes.",
+   "So 3 × 4 = 12, and 12 × 1/4 = 3. 3 ÷ 1/4 = 12."
   ],
-  "why": "Each whole has 4 fourths, so 3 wholes have 3 × 4 = 12 fourths.",
+  "why": "Each whole has 4 fourths, so we count 3 groups of 4.",
   "say": [
-   "4 fourths in each whole.",
-   "3 × 4 = 12.",
+   "Each whole has 4 fourths.",
+   "There are 3 wholes: 3 × 4.",
    "3 ÷ 1/4 = 12."
   ],
-  "answer": "3 ÷ 1/4 = 12. Check: 12 × 1/4 = 3."
+  "answer": "3 ÷ 1/4 = 12. Check: 12 × 1/4 = 3.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"], [1, "7", "o"], [1, "8", "o"]]}, {"parts": [[1, "9", "o"], [1, "10", "o"], [1, "11", "o"], [1, "12", "o"]]}]}, {"k": "eq", "rows": ["3 ÷ 1/4 = 12"]}]],
+  "seePics": [-1, -1, -1, -1, [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}]}, {"k": "eq", "rows": ["? × 1/4 = 3"]}], [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}]}, {"k": "eq", "rows": ["3 ÷ 1/4 = ?"]}]]
  },
  "ido-2": {
   "goal": "We find: how many jumps of 1/5 from 0 to 2.",
   "steps": [
-   "Draw a number line from 0 to 2. Split each whole into 5 parts.",
-   "Each jump is 1/5. Each whole has 5 jumps.",
-   "2 wholes: 2 × 5 = 10 jumps.",
-   "So 2 ÷ 1/5 = 10."
+   "Draw a number line from 0 to 2. Split each whole into 5 equal parts.",
+   "Each part is 1/5. Jump 1/5 at a time from 0.",
+   "Each whole has 5 jumps.",
+   "There are 2 wholes: 2 × 5.",
+   "So 2 × 5 = 10 jumps, and 2 ÷ 1/5 = 10."
   ],
-  "why": "Each whole has 5 jumps of 1/5, so 2 wholes have 2 × 5 = 10.",
+  "why": "Each whole has 5 jumps of 1/5, so we count 2 groups of 5 jumps.",
   "say": [
    "5 jumps make 1 whole.",
-   "2 × 5 = 10.",
+   "There are 2 wholes: 2 × 5.",
    "2 ÷ 1/5 = 10."
   ],
   "answer": "2 ÷ 1/5 = 10."
@@ -163,31 +174,34 @@
  "wedo-0": {
   "goal": "We find: how many halves are in 4.",
   "steps": [
-   "How many halves in 4? Draw 4 bars. Each bar is 1 whole.",
+   "Draw 4 bars. Each bar is 1 whole.",
    "Split each bar into 2 equal parts. Each part is 1/2.",
-   "Each whole has 2 halves: 4 × 2 = 8.",
-   "So 4 ÷ 1/2 = 8."
+   "How many halves are in 4? That is 4 ÷ 1/2.",
+   "Each bar has 2 halves. There are 4 bars: 4 × 2.",
+   "So 4 × 2 = 8, and 4 ÷ 1/2 = 8."
   ],
-  "why": "Each whole has 2 halves, so 4 wholes have 4 × 2 = 8 halves.",
+  "why": "Each whole has 2 halves, so we count 4 groups of 2.",
   "say": [
-   "2 halves in each whole.",
-   "4 × 2 = 8.",
+   "Each whole has 2 halves.",
+   "There are 4 wholes: 4 × 2.",
    "4 ÷ 1/2 = 8."
   ],
-  "answer": "4 ÷ 1/2 = 8."
+  "answer": "4 ÷ 1/2 = 8.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"]]}, {"parts": [[1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"]]}, {"parts": [[1, "7", "o"], [1, "8", "o"]]}]}, {"k": "eq", "rows": ["4 ÷ 1/2 = 8"]}]]
  },
  "wedo-1": {
   "goal": "We find: how many thirds are in 3.",
   "steps": [
-   "How many thirds in 3? Draw 3 bars. Each bar is 1 whole.",
+   "Draw 3 bars. Each bar is 1 whole.",
    "Split each bar into 3 equal parts. Each part is 1/3.",
-   "Each whole has 3 thirds: 3 × 3 = 9.",
-   "So 3 ÷ 1/3 = 9."
+   "How many thirds are in 3? That is 3 ÷ 1/3.",
+   "Each bar has 3 thirds. There are 3 bars: 3 × 3.",
+   "So 3 × 3 = 9, and 3 ÷ 1/3 = 9."
   ],
-  "why": "Each whole has 3 thirds, so 3 wholes have 3 × 3 = 9 thirds.",
+  "why": "Each whole has 3 thirds, so we count 3 groups of 3.",
   "say": [
-   "3 thirds in each whole.",
-   "3 × 3 = 9.",
+   "Each whole has 3 thirds.",
+   "There are 3 wholes: 3 × 3.",
    "3 ÷ 1/3 = 9."
   ],
   "answer": "3 ÷ 1/3 = 9."
@@ -195,47 +209,54 @@
  "wedo-2": {
   "goal": "We find: how many people can eat 1/4 cup from 2 cups.",
   "steps": [
-   "2 cups, 1/4 cup for each person: 2 ÷ 1/4.",
-   "Draw 2 bars. Split each bar into 4 equal parts.",
-   "Each part is 1/4 cup: 1 person.",
-   "Each cup feeds 4 people: 2 × 4 = 8.",
-   "So 8 people can eat."
+   "Read the story two times. Circle 2 and 1/4.",
+   "Draw 2 bars: 1 bar for each cup.",
+   "Split each bar into 4 equal parts. Each part is 1/4 cup: 1 person.",
+   "How many fourths are in 2? That is 2 ÷ 1/4.",
+   "Each bar has 4 fourths. There are 2 bars: 2 × 4.",
+   "So 2 × 4 = 8. 8 people can eat."
   ],
-  "why": "Each cup has 4 fourths, so 2 cups have 2 × 4 = 8 fourths, 1 for each person.",
+  "why": "Each cup has 4 fourths, and each part is 1 person. We count 2 groups of 4.",
   "say": [
-   "Each cup feeds 4 people.",
-   "2 × 4 = 8.",
-   "8 people."
+   "1 cup feeds 4 people.",
+   "There are 2 cups: 2 × 4.",
+   "8 people can eat."
   ],
-  "answer": "2 ÷ 1/4 = 8. There are 8 people."
+  "answer": "2 ÷ 1/4 = 8. There are 8 people.",
+  "keep": [1, 2, 3, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"], [1, "7", "o"], [1, "8", "o"]]}]}, {"k": "eq", "rows": ["2 ÷ 1/4 = 8"]}]]
  },
  "wedo-3": {
   "goal": "We find: 5 ÷ 1/2, then check.",
   "steps": [
-   "How many halves in 5? Draw 5 bars. Each bar is 1 whole.",
+   "Draw 5 bars. Each bar is 1 whole.",
    "Split each bar into 2 equal parts. Each part is 1/2.",
-   "Each whole has 2 halves: 5 × 2 = 10.",
-   "Check: 10 × 1/2 is 10 halves, which is 5 wholes.",
-   "So 5 ÷ 1/2 = 10, and 10 × 1/2 = 5."
+   "How many halves are in 5? That is 5 ÷ 1/2.",
+   "Each bar has 2 halves. There are 5 bars: 5 × 2.",
+   "Check with ×: that number × 1/2 makes 5 wholes.",
+   "So 5 × 2 = 10. 5 ÷ 1/2 = 10, and 10 × 1/2 = 5."
   ],
-  "why": "Each whole has 2 halves, so 5 wholes have 5 × 2 = 10 halves.",
+  "why": "Each whole has 2 halves, so we count 5 groups of 2.",
   "say": [
-   "2 halves in each whole.",
-   "5 × 2 = 10.",
+   "Each whole has 2 halves.",
+   "There are 5 wholes: 5 × 2.",
    "5 ÷ 1/2 = 10."
   ],
-  "answer": "5 ÷ 1/2 = 10. Check: 10 × 1/2 = 5."
+  "answer": "5 ÷ 1/2 = 10. Check: 10 × 1/2 = 5.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"]]}, {"parts": [[1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"]]}, {"parts": [[1, "7", "o"], [1, "8", "o"]]}, {"parts": [[1, "9", "o"], [1, "10", "o"]]}]}, {"k": "eq", "rows": ["5 ÷ 1/2 = 10"]}]],
+  "seePics": [-1, -1, -1, -1, [{"k": "bar", "rows": [{"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}]}, {"k": "eq", "rows": ["? × 1/2 = 5"]}], [{"k": "bar", "rows": [{"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/2", "o"], [1, "1/2", "o"]], "lab": "1 whole"}]}, {"k": "eq", "rows": ["5 ÷ 1/2 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: how many fifths are in 1.",
   "steps": [
-   "How many fifths in 1? Draw 1 bar. It is 1 whole.",
-   "Split the bar into 5 equal parts. Each part is 1/5.",
+   "Draw 1 bar. It is 1 whole.",
+   "Split the bar into equal parts. Each part is 1/5.",
+   "How many fifths are in 1? That is 1 ÷ 1/5. Count the parts.",
    "So 1 ÷ 1/5 = 5."
   ],
   "why": "1 whole is made of 5 fifths.",
   "say": [
-   "5 fifths make 1 whole.",
+   "The bar is 1 whole.",
+   "I count the fifths.",
    "1 ÷ 1/5 = 5."
   ],
   "answer": "1 ÷ 1/5 = 5."
@@ -243,31 +264,34 @@
  "youdo-1": {
   "goal": "We find: how many fourths are in 2.",
   "steps": [
-   "How many fourths in 2? Draw 2 bars. Each bar is 1 whole.",
+   "Draw 2 bars. Each bar is 1 whole.",
    "Split each bar into 4 equal parts. Each part is 1/4.",
-   "Each whole has 4 fourths: 2 × 4 = 8.",
-   "So 2 ÷ 1/4 = 8."
+   "How many fourths are in 2? That is 2 ÷ 1/4.",
+   "Each bar has 4 fourths. There are 2 bars: 2 × 4.",
+   "So 2 × 4 = 8, and 2 ÷ 1/4 = 8."
   ],
-  "why": "Each whole has 4 fourths, so 2 wholes have 2 × 4 = 8 fourths.",
+  "why": "Each whole has 4 fourths, so we count 2 groups of 4.",
   "say": [
-   "4 fourths in each whole.",
-   "2 × 4 = 8.",
+   "Each whole has 4 fourths.",
+   "There are 2 wholes: 2 × 4.",
    "2 ÷ 1/4 = 8."
   ],
-  "answer": "2 ÷ 1/4 = 8."
+  "answer": "2 ÷ 1/4 = 8.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"], [1, "7", "o"], [1, "8", "o"]]}]}, {"k": "eq", "rows": ["2 ÷ 1/4 = 8"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many jumps of 1/3 from 0 to 4.",
   "steps": [
-   "Draw a number line from 0 to 4. Split each whole into 3 parts.",
-   "Each jump is 1/3. Each whole has 3 jumps.",
-   "4 wholes: 4 × 3 = 12 jumps.",
-   "So 4 ÷ 1/3 = 12."
+   "Draw a number line from 0 to 4. Split each whole into 3 equal parts.",
+   "Each part is 1/3. Jump 1/3 at a time from 0.",
+   "Each whole has 3 jumps.",
+   "There are 4 wholes: 4 × 3.",
+   "So 4 × 3 = 12 jumps, and 4 ÷ 1/3 = 12."
   ],
-  "why": "Each whole has 3 jumps of 1/3, so 4 wholes have 4 × 3 = 12.",
+  "why": "Each whole has 3 jumps of 1/3, so we count 4 groups of 3 jumps.",
   "say": [
    "3 jumps make 1 whole.",
-   "4 × 3 = 12.",
+   "There are 4 wholes: 4 × 3.",
    "4 ÷ 1/3 = 12."
   ],
   "answer": "4 ÷ 1/3 = 12."
@@ -275,81 +299,90 @@
  "youdo-6": {
   "goal": "We find: how many 1/6 liter cups are in 4 liters.",
   "steps": [
-   "4 liters, 1/6 liter in each cup: 4 ÷ 1/6.",
-   "Draw 4 bars. Split each bar into 6 equal parts.",
-   "Each part is 1/6 liter: 1 cup.",
-   "Each liter fills 6 cups: 4 × 6 = 24.",
-   "So Lina fills 24 cups."
+   "Read the story two times. Circle 4 and 1/6.",
+   "Draw 4 bars: 1 bar for each liter.",
+   "Split each bar into 6 equal parts. Each part is 1/6 liter: 1 cup.",
+   "How many sixths are in 4? That is 4 ÷ 1/6.",
+   "Each bar has 6 sixths. There are 4 bars: 4 × 6.",
+   "So 4 × 6 = 24. Lina fills 24 cups."
   ],
-  "why": "Each liter has 6 sixths, so 4 liters have 4 × 6 = 24 sixths, 1 for each cup.",
+  "why": "Each liter has 6 sixths, and each part is 1 cup. We count 4 groups of 6.",
   "say": [
    "1 liter fills 6 cups.",
-   "4 × 6 = 24.",
-   "24 cups."
+   "There are 4 liters: 4 × 6.",
+   "Lina fills 24 cups."
   ],
-  "answer": "4 ÷ 1/6 = 24. Lina fills 24 cups."
+  "answer": "4 ÷ 1/6 = 24. Lina fills 24 cups.",
+  "keep": [1, 2, 3, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"], [1, "5", "o"], [1, "6", "o"]]}, {"parts": [[1, "7", "o"], [1, "8", "o"], [1, "9", "o"], [1, "10", "o"], [1, "11", "o"], [1, "12", "o"]]}, {"parts": [[1, "13", "o"], [1, "14", "o"], [1, "15", "o"], [1, "16", "o"], [1, "17", "o"], [1, "18", "o"]]}, {"parts": [[1, "19", "o"], [1, "20", "o"], [1, "21", "o"], [1, "22", "o"], [1, "23", "o"], [1, "24", "o"]]}]}, {"k": "eq", "rows": ["4 ÷ 1/6 = 24"]}]]
  },
  "youdo-2": {
   "goal": "We find: how many halves are in 3.",
   "steps": [
-   "How many halves in 3? Draw 3 bars. Each bar is 1 whole.",
+   "Draw 3 bars. Each bar is 1 whole.",
    "Split each bar into 2 equal parts. Each part is 1/2.",
-   "Each whole has 2 halves: 3 × 2 = 6.",
-   "So 3 ÷ 1/2 = 6."
+   "How many halves are in 3? That is 3 ÷ 1/2.",
+   "Each bar has 2 halves. There are 3 bars: 3 × 2.",
+   "So 3 × 2 = 6, and 3 ÷ 1/2 = 6."
   ],
-  "why": "Each whole has 2 halves, so 3 wholes have 3 × 2 = 6 halves.",
+  "why": "Each whole has 2 halves, so we count 3 groups of 2.",
   "say": [
-   "2 halves in each whole.",
-   "3 × 2 = 6.",
+   "Each whole has 2 halves.",
+   "There are 3 wholes: 3 × 2.",
    "3 ÷ 1/2 = 6."
   ],
-  "answer": "3 ÷ 1/2 = 6."
+  "answer": "3 ÷ 1/2 = 6.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"]]}, {"parts": [[1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"]]}]}, {"k": "eq", "rows": ["3 ÷ 1/2 = 6"]}]]
  },
  "youdo-4": {
   "goal": "We find: how many halves are in 6.",
   "steps": [
-   "How many halves in 6? Draw 6 bars. Each bar is 1 whole.",
+   "Draw 6 bars. Each bar is 1 whole.",
    "Split each bar into 2 equal parts. Each part is 1/2.",
-   "Each whole has 2 halves: 6 × 2 = 12.",
-   "So 6 ÷ 1/2 = 12."
+   "How many halves are in 6? That is 6 ÷ 1/2.",
+   "Each bar has 2 halves. There are 6 bars: 6 × 2.",
+   "So 6 × 2 = 12, and 6 ÷ 1/2 = 12."
   ],
-  "why": "Each whole has 2 halves, so 6 wholes have 6 × 2 = 12 halves.",
+  "why": "Each whole has 2 halves, so we count 6 groups of 2.",
   "say": [
-   "2 halves in each whole.",
-   "6 × 2 = 12.",
+   "Each whole has 2 halves.",
+   "There are 6 wholes: 6 × 2.",
    "6 ÷ 1/2 = 12."
   ],
-  "answer": "6 ÷ 1/2 = 12."
+  "answer": "6 ÷ 1/2 = 12.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"]]}, {"parts": [[1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"]]}, {"parts": [[1, "7", "o"], [1, "8", "o"]]}, {"parts": [[1, "9", "o"], [1, "10", "o"]]}, {"parts": [[1, "11", "o"], [1, "12", "o"]]}]}, {"k": "eq", "rows": ["6 ÷ 1/2 = 12"]}]]
  },
  "youdo-5": {
   "goal": "We find: how many 1/5 m pieces are in 3 m.",
   "steps": [
-   "3 m of ribbon, 1/5 m each: 3 ÷ 1/5.",
-   "Draw 3 bars. Each bar is 1 meter.",
-   "Split each bar into 5 equal parts. Each part is 1/5 m.",
-   "Each meter has 5 pieces: 3 × 5 = 15.",
-   "So there are 15 pieces."
+   "Read the story two times. Circle 3 and 1/5.",
+   "Draw 3 bars: 1 bar for each meter.",
+   "Split each bar into 5 equal parts. Each part is 1/5 meter: 1 piece.",
+   "How many fifths are in 3? That is 3 ÷ 1/5.",
+   "Each bar has 5 fifths. There are 3 bars: 3 × 5.",
+   "So 3 × 5 = 15. There are 15 pieces."
   ],
-  "why": "Each meter has 5 pieces of 1/5 m, so 3 meters have 3 × 5 = 15 pieces.",
+  "why": "Each meter has 5 fifths, and each part is 1 piece. We count 3 groups of 5.",
   "say": [
-   "1 meter has 5 pieces.",
-   "3 × 5 = 15.",
-   "15 pieces."
+   "1 meter makes 5 pieces.",
+   "There are 3 meters: 3 × 5.",
+   "There are 15 pieces."
   ],
-  "answer": "3 ÷ 1/5 = 15. There are 15 pieces."
+  "answer": "3 ÷ 1/5 = 15. There are 15 pieces.",
+  "keep": [1, 2, 3, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"], [1, "5", "o"]]}, {"parts": [[1, "6", "o"], [1, "7", "o"], [1, "8", "o"], [1, "9", "o"], [1, "10", "o"]]}, {"parts": [[1, "11", "o"], [1, "12", "o"], [1, "13", "o"], [1, "14", "o"], [1, "15", "o"]]}]}, {"k": "eq", "rows": ["3 ÷ 1/5 = 15"]}]]
  },
  "youdo-8": {
   "goal": "We find: how many jumps of 1/8 from 0 to 2.",
   "steps": [
-   "Draw a number line from 0 to 2. Split each whole into 8 parts.",
-   "Each jump is 1/8. Each whole has 8 jumps.",
-   "2 wholes: 2 × 8 = 16 jumps.",
-   "So 2 ÷ 1/8 = 16."
+   "Draw a number line from 0 to 2. Split each whole into 8 equal parts.",
+   "Each part is 1/8. Jump 1/8 at a time from 0.",
+   "Each whole has 8 jumps.",
+   "There are 2 wholes: 2 × 8.",
+   "So 2 × 8 = 16 jumps, and 2 ÷ 1/8 = 16."
   ],
-  "why": "Each whole has 8 jumps of 1/8, so 2 wholes have 2 × 8 = 16.",
+  "why": "Each whole has 8 jumps of 1/8, so we count 2 groups of 8 jumps.",
   "say": [
    "8 jumps make 1 whole.",
-   "2 × 8 = 16.",
+   "There are 2 wholes: 2 × 8.",
    "2 ÷ 1/8 = 16."
   ],
   "answer": "2 ÷ 1/8 = 16."
@@ -357,18 +390,138 @@
  "youdo-9": {
   "goal": "We find: how many 1/3 cup bowls are in 6 cups.",
   "steps": [
-   "6 cups, 1/3 cup for each bowl: 6 ÷ 1/3.",
-   "Draw 6 bars. Split each bar into 3 equal parts.",
-   "Each part is 1/3 cup: 1 bowl.",
-   "Each cup fills 3 bowls: 6 × 3 = 18.",
-   "So there are 18 bowls."
+   "Read the story two times. Circle 6 and 1/3.",
+   "Draw 6 bars: 1 bar for each cup.",
+   "Split each bar into 3 equal parts. Each part is 1/3 cup: 1 bowl.",
+   "How many thirds are in 6? That is 6 ÷ 1/3.",
+   "Each bar has 3 thirds. There are 6 bars: 6 × 3.",
+   "So 6 × 3 = 18. There are 18 bowls."
   ],
-  "why": "Each cup has 3 thirds, so 6 cups have 6 × 3 = 18 thirds, 1 for each bowl.",
+  "why": "Each cup has 3 thirds, and each part is 1 bowl. We count 6 groups of 3.",
   "say": [
    "1 cup fills 3 bowls.",
-   "6 × 3 = 18.",
-   "18 bowls."
+   "There are 6 cups: 6 × 3.",
+   "There are 18 bowls."
   ],
-  "answer": "6 ÷ 1/3 = 18. There are 18 bowls."
+  "answer": "6 ÷ 1/3 = 18. There are 18 bowls.",
+  "keep": [1, 2, 3, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"]]}, {"parts": [[1, "4", "o"], [1, "5", "o"], [1, "6", "o"]]}, {"parts": [[1, "7", "o"], [1, "8", "o"], [1, "9", "o"]]}, {"parts": [[1, "10", "o"], [1, "11", "o"], [1, "12", "o"]]}, {"parts": [[1, "13", "o"], [1, "14", "o"], [1, "15", "o"]]}, {"parts": [[1, "16", "o"], [1, "17", "o"], [1, "18", "o"]]}]}, {"k": "eq", "rows": ["6 ÷ 1/3 = 18"]}]]
+ },
+ "pre-0": {
+  "goal": "We find: how many fourths make 1 whole.",
+  "steps": [
+   "Fourths are 4 equal parts of 1 whole.",
+   "Count them: 1/4, 2/4, 3/4, 4/4.",
+   "So 1 whole = 4 fourths."
+  ],
+  "why": "1 whole cut into 4 equal parts makes 4 fourths.",
+  "say": [
+   "Cut 1 whole into 4 parts.",
+   "1 whole is 4 fourths."
+  ],
+  "answer": "1 whole = 4 fourths (quarters).",
+  "pic": {
+   "fp": "1k705o2",
+   "see": [
+    ["Draw a bar for 1 whole.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}]}],
+    ["Draw the same bar again. Cut it into fourths. Every part is 1/4.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"n": [4, 1, "1/4", "o"]}]}],
+    ["So count the fourths that make 1 whole. Write that number.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"n": [4, 1, "1/4", "o"], "under": [[0, 3, "?"]]}]}]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "youdo-7": {
+  "goal": "We find: 5 ÷ 1/2 and 5 ÷ 1/3, and compare them.",
+  "steps": [
+   "1 whole has 2 halves. 5 wholes have 5 × 2 halves.",
+   "1 whole has 3 thirds. 5 wholes have 5 × 3 thirds.",
+   "Thirds are smaller than halves. More of them fit.",
+   "So 5 ÷ 1/2 = 10 and 5 ÷ 1/3 = 15. Circle 5 ÷ 1/3."
+  ],
+  "why": "Thirds are smaller than halves. More of them fit in 5.",
+  "say": [
+   "10 halves in 5.",
+   "15 thirds in 5.",
+   "Smaller parts, more parts."
+  ],
+  "answer": "5 ÷ 1/2 = 10 and 5 ÷ 1/3 = 15. 5 ÷ 1/3 is greater.",
+  "pic": {
+   "fp": "q1blj1",
+   "make": [
+    ["Take 5 paper strips. Each strip is 1 whole.", {"k": "frac", "items": [[5, 1, "5"]]}],
+    ["Fold every strip in halves. Count the parts.", {"k": "frac", "items": [[10, 2, "1/2"]]}],
+    ["Take 5 more strips. Fold every strip in thirds. Count the parts.", {"k": "frac", "items": [[10, 2, "1/2"], [15, 3, "1/3", "g"]]}],
+    ["Look at the parts. Which parts are smaller? Which strips have more parts?", {"k": "frac", "items": [[10, 2, "1/2"], [15, 3, "1/3", "g"]]}]
+   ],
+   "see": [
+    ["5 ÷ 1/2 asks: how many halves are in 5 wholes? Draw 5 wholes.", {"k": "frac", "items": [[5, 1, "5"]]}],
+    ["Look at 1 whole. It has 2 halves. It has 3 thirds. Which parts are smaller?", {"k": "frac", "items": [[2, 2, "1/2"], [3, 3, "1/3", "g"]]}],
+    ["Cut all 5 wholes. One time in halves, one time in thirds.", {"k": "frac", "items": [[10, 2, "1/2"], [15, 3, "1/3", "g"]]}],
+    ["Count 2 halves for each whole. Count 3 thirds for each whole.", [{"k": "frac", "items": [[10, 2, "1/2"], [15, 3, "1/3", "g"]]}, {"k": "eq", "rows": ["5 × 2 = ?", "5 × 3 = ?"]}]],
+    ["So write both answers. Circle the one with more parts.", [{"k": "frac", "items": [[10, 2, "1/2"], [15, 3, "1/3", "g"]]}, {"k": "eq", "rows": ["5 ÷ 1/2 = ?", "5 ÷ 1/3 = ?"]}]]
+   ]
+  },
+  "fill": ["10", "15"]
+ },
+ "pre-1": {
+  "goal": "We find: how many thirds make 1 whole.",
+  "steps": [
+   "The whole is cut into equal parts. Each part is 1/3.",
+   "Count the thirds: 1 third, 2 thirds, 3 thirds.",
+   "So 3 thirds make 1 whole."
+  ],
+  "why": "The bottom number of 1/3 tells how many equal parts make the whole.",
+  "say": [
+   "Each part is 1 third.",
+   "3 thirds make 1 whole."
+  ],
+  "answer": "3 thirds make 1 whole.",
+  "pic": {
+   "fp": "kq5odn",
+   "see": [
+    ["Look at the big shape. All of it is 1 whole.", {"k": "own", "marks": [["path", "M6,6 H214 V156 H6 Z", "r"]]}],
+    ["It is cut into equal parts. Point to 1 part. It is 1 third.", {"k": "own", "marks": [["path", "M6,6 H75.3 V156 H6 Z", "r"]]}],
+    ["So count every third in the whole. Write the number.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["1 = ? thirds"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "youdo-10": {
+  "goal": "We find: how many people can eat 1/4 cup from 4 cups.",
+  "steps": [
+   "Read the story two times. Circle 4 and 1/4.",
+   "Draw 4 bars: 1 bar for each cup.",
+   "Split each bar into 4 equal parts. Each part is 1/4 cup: 1 person.",
+   "How many fourths are in 4? That is 4 ÷ 1/4.",
+   "Each bar has 4 fourths. There are 4 bars: 4 × 4.",
+   "So 4 × 4 = 16. 16 people can eat."
+  ],
+  "why": "Each cup has 4 fourths, and each part is 1 person. We count 4 groups of 4.",
+  "say": [
+   "1 cup feeds 4 people.",
+   "There are 4 cups: 4 × 4.",
+   "16 people can eat."
+  ],
+  "answer": "4 ÷ 1/4 = 16. There are 16 people.",
+  "keep": [1, 2, 3, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"], [1, "7", "o"], [1, "8", "o"]]}, {"parts": [[1, "9", "o"], [1, "10", "o"], [1, "11", "o"], [1, "12", "o"]]}, {"parts": [[1, "13", "o"], [1, "14", "o"], [1, "15", "o"], [1, "16", "o"]]}]}, {"k": "eq", "rows": ["4 ÷ 1/4 = 16"]}]]
+ },
+ "youdo-11": {
+  "goal": "We find: 5 ÷ 1/4, then check.",
+  "steps": [
+   "Draw 5 bars. Each bar is 1 whole.",
+   "Split each bar into 4 equal parts. Each part is 1/4.",
+   "How many fourths are in 5? That is 5 ÷ 1/4.",
+   "Each bar has 4 fourths. There are 5 bars: 5 × 4.",
+   "Check with ×: that number × 1/4 makes 5 wholes.",
+   "So 5 ÷ 1/4 = 20. Check: 20 × 1/4 = 5."
+  ],
+  "why": "Each whole has 4 fourths, so we count 5 groups of 4.",
+  "say": [
+   "Each whole has 4 fourths.",
+   "5 wholes: 5 × 4 fourths."
+  ],
+  "answer": "5 ÷ 1/4 = 20. Check: 20 × 1/4 = 5.",
+  "keep": [0, 1, 2, 3, 4, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"], [1, "7", "o"], [1, "8", "o"]]}, {"parts": [[1, "9", "o"], [1, "10", "o"], [1, "11", "o"], [1, "12", "o"]]}, {"parts": [[1, "13", "o"], [1, "14", "o"], [1, "15", "o"], [1, "16", "o"]]}, {"parts": [[1, "17", "o"], [1, "18", "o"], [1, "19", "o"], [1, "20", "o"]]}]}],
+  "seePics": [-1, -1, -1, -1, [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}]}, {"k": "eq", "rows": ["? × 1/4 = 5"]}], [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}]}, {"k": "eq", "rows": ["5 ÷ 1/4 = ?"]}]],
+  "ask": "Complete. Then check. // 5 ÷ 1/4 = [20], [20] × 1/4 = 5"
  }
 }

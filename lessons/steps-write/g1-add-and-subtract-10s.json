@@ -77,7 +77,24 @@
    "80 − 30 = 50."
   ],
   "answer": "60 − 40 = 20 and 80 − 30 = 50.",
-  "note": "Card text shows only the instruction; the sums 60 − 40 and 80 − 30 come from the key."
+  "note": "Card text shows only the instruction; the sums 60 − 40 and 80 − 30 come from the key.",
+  "pic": {
+   "fp": "8i9wml",
+   "make": [
+    ["Build 60 with 6 rods.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}]]}],
+    ["Take away 4 rods. Count what you have.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60 − 40", "x": [0, 4, 0]}]]}],
+    ["Build 80 with 8 rods.", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80"}]]}],
+    ["Take away 3 rods. Count what you have.", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80 − 30", "x": [0, 3, 0]}]]}]
+   ],
+   "see": [
+    ["60 − 40. Start with the ones: 0 − 0. Write 0.", {"k": "own", "marks": [["t", 125, -18, "ones", "o", 26], ["arrow", 125, -4, 125, 16, "o"], ["t", 126, 193, "0", "b", 50]], "crop": [0, -34, 390, 264]}],
+    ["Now the tens. Draw 6 tens. Cross out 4.", [{"k": "own", "marks": [["t", 90, -18, "tens", "o", 26], ["arrow", 90, -4, 90, 16, "o"], ["t", 126, 193, "0", "b", 50]], "h": 170, "crop": [-10, -34, 170, 264]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"x": [0, 4, 0]}]]}]],
+    ["80 − 30. Start with the ones: 0 − 0. Write 0.", {"k": "own", "marks": [["t", 126, 193, "0", "b", 50], ["t", 356, 193, "0", "b", 50], ["t", 355, -18, "ones", "o", 26], ["arrow", 355, -4, 355, 16, "o"]], "crop": [0, -34, 390, 264]}],
+    ["Now the tens. Draw 8 tens. Cross out 3.", [{"k": "own", "marks": [["t", 320, -18, "tens", "o", 26], ["arrow", 320, -4, 320, 16, "o"], ["t", 356, 193, "0", "b", 50]], "h": 170, "crop": [220, -34, 170, 264]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"x": [0, 3, 0]}]]}]],
+    ["So write the tens digits under the lines.", {"k": "own", "marks": [["t", 126, 193, "0", "b", 50], ["t", 356, 193, "0", "b", 50], ["t", 90, 193, "?", "g", 36], ["t", 320, 193, "?", "g", 36]]}]
+   ]
+  },
+  "fill": ["2", "5"]
  },
  "wedo-2": {
   "goal": "We find: 50 more than 23. Jump in 10s.",
@@ -110,7 +127,24 @@
    "75 − 30 = 45."
   ],
   "answer": "90 − 60 = 30 and 75 − 30 = 45.",
-  "note": "Card text shows only the instruction; the sums come from the key."
+  "note": "Card text shows only the instruction; the sums come from the key.",
+  "pic": {
+   "fp": "8i9wml",
+   "make": [
+    ["Build 90 with 9 rods.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90"}]]}],
+    ["Take away 6 rods. Count what you have.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90 − 60", "x": [0, 6, 0]}]]}],
+    ["Build 75 with 7 rods and 5 cubes.", {"k": "gk", "p": [["b10", 0, 7, 5, {"lab": "75"}]]}],
+    ["Take away 3 rods. Count what you have.", {"k": "gk", "p": [["b10", 0, 7, 5, {"lab": "75 − 30", "x": [0, 3, 0]}]]}]
+   ],
+   "see": [
+    ["90 − 60. Start with the ones: 0 − 0. Write 0.", {"k": "own", "marks": [["t", 125, -18, "ones", "o", 26], ["arrow", 125, -4, 125, 16, "o"], ["t", 126, 193, "0", "b", 50]], "crop": [0, -34, 390, 264]}],
+    ["Now the tens. Draw 9 tens. Cross out 6.", [{"k": "own", "marks": [["t", 90, -18, "tens", "o", 26], ["arrow", 90, -4, 90, 16, "o"], ["t", 126, 193, "0", "b", 50]], "h": 170, "crop": [-10, -34, 170, 264]}, {"k": "gk", "p": [["b10", 0, 9, 0, {"x": [0, 6, 0]}]]}]],
+    ["75 − 30. Start with the ones: 5 − 0. Write 5.", {"k": "own", "marks": [["t", 126, 193, "0", "b", 50], ["t", 356, 193, "5", "b", 50], ["t", 355, -18, "ones", "o", 26], ["arrow", 355, -4, 355, 16, "o"]], "crop": [0, -34, 390, 264]}],
+    ["Now the tens. Draw 7 tens. Cross out 3.", [{"k": "own", "marks": [["t", 320, -18, "tens", "o", 26], ["arrow", 320, -4, 320, 16, "o"], ["t", 356, 193, "5", "b", 50]], "h": 170, "crop": [220, -34, 170, 264]}, {"k": "gk", "p": [["b10", 0, 7, 0, {"x": [0, 3, 0]}]]}]],
+    ["So write the tens digits under the lines.", {"k": "own", "marks": [["t", 126, 193, "0", "b", 50], ["t", 356, 193, "5", "b", 50], ["t", 90, 193, "?", "g", 36], ["t", 320, 193, "?", "g", 36]]}]
+   ]
+  },
+  "fill": ["3", "4"]
  },
  "youdo-2": {
   "goal": "We find: 31 + 20 and 17 + 50 in columns.",
@@ -127,15 +161,32 @@
    "17 + 50 = 67."
   ],
   "answer": "31 + 20 = 51 and 17 + 50 = 67.",
-  "note": "Card text shows only the instruction; the sums come from the key."
+  "note": "Card text shows only the instruction; the sums come from the key.",
+  "pic": {
+   "fp": "1udkb4u",
+   "make": [
+    ["Build 31 with 3 rods and 1 cube.", {"k": "gk", "p": [["b10", 0, 3, 1, {"lab": "31"}]]}],
+    ["Add 2 rods. Count what you have.", {"k": "gk", "p": [["b10", 0, 3, 1, {"lab": "31 + 20", "a": [0, 2, 0]}]]}],
+    ["Build 17 with 1 rod and 7 cubes.", {"k": "gk", "p": [["b10", 0, 1, 7, {"lab": "17"}]]}],
+    ["Add 5 rods. Count what you have.", {"k": "gk", "p": [["b10", 0, 1, 7, {"lab": "17 + 50", "a": [0, 5, 0]}]]}]
+   ],
+   "see": [
+    ["31 + 20. Start with the ones: 1 + 0. Write 1.", {"k": "own", "marks": [["t", 125, -18, "ones", "o", 26], ["arrow", 125, -4, 125, 16, "o"], ["t", 126, 193, "1", "b", 50]], "crop": [0, -34, 390, 264]}],
+    ["Now the tens. Draw 3 tens and 2 tens.", [{"k": "own", "marks": [["t", 90, -18, "tens", "o", 26], ["arrow", 90, -4, 90, 16, "o"], ["t", 126, 193, "1", "b", 50]], "h": 170, "crop": [-10, -34, 170, 264]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 2, 0]}]]}]],
+    ["17 + 50. Start with the ones: 7 + 0. Write 7.", {"k": "own", "marks": [["t", 126, 193, "1", "b", 50], ["t", 356, 193, "7", "b", 50], ["t", 355, -18, "ones", "o", 26], ["arrow", 355, -4, 355, 16, "o"]], "crop": [0, -34, 390, 264]}],
+    ["Now the tens. Draw 1 ten and 5 tens.", [{"k": "own", "marks": [["t", 320, -18, "tens", "o", 26], ["arrow", 320, -4, 320, 16, "o"], ["t", 356, 193, "7", "b", 50]], "h": 170, "crop": [220, -34, 170, 264]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 5, 0]}]]}]],
+    ["So write the tens digits under the lines.", {"k": "own", "marks": [["t", 126, 193, "1", "b", 50], ["t", 356, 193, "7", "b", 50], ["t", 90, 193, "?", "g", 36], ["t", 320, 193, "?", "g", 36]]}]
+   ]
+  },
+  "fill": ["5", "6"]
  },
  "youdo-3": {
   "goal": "We find: how many balloons now, and how many are left.",
   "steps": [
    "4 packs of 10 is 40.",
-   "Ahmed buys 2 packs: 40 + 20 = 60.",
-   "Ahmed uses 3 packs: 60 − 30 = 30.",
-   "So Ahmed has 60 balloons, then 30 are left."
+   "1. Ahmed buys 2 packs: 40 + 20 = 60 now.",
+   "2. Ahmed uses 3 packs. Take away 30.",
+   "So 60 − 30 = 30. There are 60 balloons, then 30 are left."
   ],
   "why": "We add 2 tens, then take away 3 tens: 4 + 2 − 3 = 3 tens.",
   "say": [
@@ -143,7 +194,28 @@
    "40 + 20 = 60.",
    "60 − 30 = 30."
   ],
-  "answer": "Ahmed has 60 balloons, then 30 balloons are left."
+  "answer": "Ahmed has 60 balloons, then 30 balloons are left.",
+  "pic": {
+   "fp": "629mma",
+   "make": [
+    ["Put down 4 rods for 4 packs. Each rod is 10.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 packs"}]]}],
+    ["Buy 2 more packs. Put down 2 more rods. Count in 10s.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 packs and 2 more", "a": [0, 2, 0]}]]}],
+    ["Use 3 packs. Take 3 rods away.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "use 3 packs", "x": [0, 3, 0]}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to Ahmed's packs.", {"k": "own"}],
+    ["4 packs of 10 is 40. Find 40 on the line.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ring": [40], "hide": [30, 50, 60, 70]}]],
+    ["Ahmed buys 2 packs. Jump on 2 tens.", [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ring": [40], "ask": [60], "hide": [30, 50, 70], "jumps": [[40, 50, "+10"], [50, 60, "+10"]]}]],
+    ["Ahmed uses 3 packs. Jump back 3 tens.", [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22], ["x", 4, 60, 40, 46], ["x", 54, 60, 40, 46], ["x", 124, 60, 40, 46]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ask": [60, 30], "hide": [50, 70], "jumps": [[60, 50, "−10"], [50, 40, "−10"], [40, 30, "−10"]]}]],
+    ["So write how many now. Then write how many are left.", [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ask": [60, 30], "hide": [50, 70], "pts": [[60, "now", "g"], [30, "left", "o"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ring": [40], "hide": [30, 50, 60, 70]}],
+    [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ring": [40], "ask": [60], "hide": [30, 50, 70], "jumps": [[40, 50, "+10"], [50, 60, "+10"]]}],
+    [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22], ["x", 4, 60, 40, 46], ["x", 54, 60, 40, 46], ["x", 124, 60, 40, 46]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ask": [60, 30], "hide": [50, 70], "jumps": [[60, 50, "−10"], [50, 40, "−10"], [40, 30, "−10"]]}],
+    [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22], ["x", 4, 60, 40, 46], ["x", 54, 60, 40, 46], ["x", 124, 60, 40, 46]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "hide": [50, 70], "pts": [[60, "now", "g"], [30, "left", "b"]]}, {"k": "gk", "p": [["eq", "60 − 30 = {b:30}", 34]]}]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 24 + 20 and 57 − 20.",
@@ -161,7 +233,8 @@
    "57 − 20 = 37."
   ],
   "answer": "24 + 20 = 44 and 57 − 20 = 37.",
-  "note": "Exit answer key is empty; 44 and 37 are from the guide."
+  "note": "Exit answer key is empty; 44 and 37 are from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 2, 4, {"a": [0, 2, 0]}]]}, {"k": "gk", "p": [["b10", 0, 2, 4, {"a": [0, 2, 0]}]]}, {"k": "gk", "p": [["b10", 0, 5, 7, {"x": [0, 2, 0]}]]}, {"k": "gk", "p": [["b10", 0, 5, 7, {"x": [0, 2, 0]}]]}, {"k": "eq", "rows": ["24 + 20 = 44", "57 − 20 = 37"]}]
  },
  "youdo-1": {
   "goal": "We find: how many marbles Khadija has now.",
@@ -195,7 +268,24 @@
    "40 − 30 = 10."
   ],
   "answer": "Triangle + square = 70, triangle − circle = 20, square − triangle = 10.",
-  "note": "The shape values (triangle 30, circle 10, square 40) are not in the card text; they come from the card's Make it and See it."
+  "note": "The shape values (triangle 30, circle 10, square 40) are not in the card text; they come from the card's Make it and See it.",
+  "pic": {
+   "fp": "ka4vbs",
+   "make": [
+    ["Put rods on each shape: triangle 3, circle 1, square 4.", {"k": "gk", "p": [["row", ["col", ["sh", "triangle", {"c": "y", "z": 80}], ["b10", 0, 3, 0, {}]], ["col", ["sh", "circle", {"c": "b", "z": 80}], ["b10", 0, 1, 0, {}]], ["col", ["sh", "square", {"c": "g", "z": 80}], ["b10", 0, 4, 0, {}]], {"gap": 60}]]}],
+    ["Triangle + square: put 3 rods and 4 rods together.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "triangle + square", "a": [0, 4, 0]}]]}],
+    ["Triangle − circle: take 1 rod from 3 rods.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "triangle − circle", "x": [0, 1, 0]}]]}],
+    ["Square − triangle: take 3 rods from 4 rods.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "square − triangle", "x": [0, 3, 0]}]]}]
+   ],
+   "see": [
+    ["Read the value of each shape: 30, 10 and 40.", {"k": "own", "marks": [["ring", 62, 14, 60, 38], ["ring", 202, 14, 60, 38], ["ring", 344, 14, 60, 38]]}],
+    ["Triangle + square: draw a bar of 30 and a bar of 40.", [{"k": "own", "marks": [["ring", 2, 2, 124, 54], ["ring", 284, 2, 124, 54]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[30, "30", "o"], [40, "40", "g"]], "top": "?"}]}]],
+    ["Triangle − circle: draw 30. Cross out 10.", [{"k": "own", "marks": [["ring", 2, 2, 124, 54], ["ring", 148, 2, 116, 54]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "?", "o"], [10, "10", "o", "x"]], "top": "30"}]}]],
+    ["Square − triangle: draw 40. Cross out 30.", [{"k": "own", "marks": [["ring", 284, 2, 124, 54], ["ring", 2, 2, 124, 54]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[10, "?", "g"], [30, "30", "g", "x"]], "top": "40"}]}]],
+    ["So write the 3 answers.", [{"k": "own", "h": 100}, {"k": "eq", "rows": [["30 + 40 = ?", "triangle + square"], ["30 − 10 = ?", "triangle − circle"], ["40 − 30 = ?", "square − triangle"]]}]]
+   ]
+  },
+  "fill": ["70", "20", "10"]
  },
  "exit-1": {
   "goal": "We decide: is 77 − 20 = 37 + 20 true?",
@@ -272,5 +362,43 @@
    "74 is greater."
   ],
   "answer": "74 is the greater number."
+ },
+ "pre-0": {
+  "goal": "We find: 6 − 3 = ?",
+  "steps": [
+   "Start with 6.",
+   "Take away 3: 5, 4, 3.",
+   "So 6 − 3 = 3. Circle 3."
+  ],
+  "why": "3 and 3 make 6.",
+  "say": [
+   "6 take away 3.",
+   "3 are left."
+  ],
+  "answer": "6 − 3 = 3."
+ },
+ "pre-1": {
+  "goal": "We find: the number in 5 packs of 10.",
+  "steps": [
+   "Each pack has 10.",
+   "There are 5 packs.",
+   "Touch each pack. Count in 10s.",
+   "So count: 10, 20, 30, 40, 50. The number is 50."
+  ],
+  "why": "5 tens is 50.",
+  "say": [
+   "Count in 10s.",
+   "5 tens is 50."
+  ],
+  "answer": "5 packs of 10 is 50.",
+  "pic": {
+   "fp": "1fh6pxy",
+   "see": [
+    ["Point to each pack. Each pack has 10.", {"k": "own", "marks": [["ring", 2, 2, 44, 50], ["ring", 52, 2, 44, 50], ["ring", 102, 2, 44, 50], ["ring", 152, 2, 44, 50], ["ring", 202, 2, 44, 50]]}],
+    ["Count in 10s: 10, 20, 30 ... Write under each pack.", {"k": "own", "marks": [["t", 24, 72, "10", "b", 24], ["t", 74, 72, "20", "b", 24], ["t", 124, 72, "30", "b", 24], ["t", 174, 72, "?", "b", 24], ["t", 224, 72, "?", "b", 24]], "crop": [0, 0, 266, 92]}],
+    ["So write the last number you say.", {"k": "own", "marks": [["t", 24, 72, "10", "b", 24], ["t", 74, 72, "20", "b", 24], ["t", 124, 72, "30", "b", 24], ["t", 174, 72, "?", "b", 24], ["t", 224, 72, "?", "b", 24], ["ring", 200, 56, 48, 32]], "crop": [0, 0, 266, 92]}]
+   ]
+  },
+  "fill": ["40", "50"]
  }
 }

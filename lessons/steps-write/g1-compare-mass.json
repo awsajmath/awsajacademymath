@@ -179,7 +179,21 @@
    "The book balances 5 cubes."
   ],
   "answer": "The book balances 5 cubes.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "1cd73ee",
+   "make": [
+    ["Put the book on the balance. That side goes down.", {"k": "bal", "l": ["book"], "r": [], "tilt": "l"}],
+    ["Put cubes on the other side, 1 at a time.", {"k": "bal", "l": ["book"], "r": [" ", " "], "tilt": "l"}],
+    ["Stop when the balance is level. Count the cubes.", {"k": "own", "crop": [-8, 62, 388, 190]}]
+   ],
+   "see": [
+    ["Look at the 2 sides. Is one side down?", {"k": "own", "marks": [["ring", -2, 159, 154, 28], ["ring", 220, 159, 152, 28]], "crop": [-8, 62, 388, 190]}],
+    ["Level means the same mass on both sides.", {"k": "own", "marks": [["line", 2, 165, 358, 165, "r"]], "crop": [-8, 62, 388, 190]}],
+    ["Touch each cube. Count: 1, 2, 3 ...", {"k": "own", "marks": [["t", 265.2, 149.0, "1", "w", 20], ["t", 296.5, 149.0, "2", "w", 20], ["t", 327.8, 149.0, "3", "w", 20], ["t", 265.2, 117.7, "4", "w", 20], ["t", 296.5, 117.7, "?", "w", 16]], "crop": [-8, 62, 388, 190]}],
+    ["So write how many cubes.", {"k": "own", "marks": [["ring", 245.5, 98, 102, 70]], "crop": [-8, 62, 388, 190]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: how many cubes balance the cup.",
@@ -195,7 +209,21 @@
    "The cup balances 4 cubes."
   ],
   "answer": "The cup balances 4 cubes.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "12holon",
+   "make": [
+    ["Put the cup on the balance. That side goes down.", {"k": "bal", "l": ["cup"], "r": [], "tilt": "l"}],
+    ["Put cubes on the other side, 1 at a time.", {"k": "bal", "l": ["cup"], "r": [" ", " "], "tilt": "l"}],
+    ["Stop when the balance is level. Count the cubes.", {"k": "own", "crop": [-8, 62, 376, 190]}]
+   ],
+   "see": [
+    ["Look at the 2 sides. Is one side down?", {"k": "own", "marks": [["ring", -2, 159, 154, 28], ["ring", 208, 159, 152, 28]], "crop": [-8, 62, 376, 190]}],
+    ["Level means the same mass on both sides.", {"k": "own", "marks": [["line", 2, 165, 358, 165, "r"]], "crop": [-8, 62, 376, 190]}],
+    ["Touch each cube. Count: 1, 2, 3 ...", {"k": "own", "marks": [["t", 253.2, 149.0, "1", "w", 20], ["t", 284.5, 149.0, "2", "w", 20], ["t", 315.8, 149.0, "3", "w", 20], ["t", 253.2, 117.7, "?", "w", 16]], "crop": [-8, 62, 376, 190]}],
+    ["So write how many cubes.", {"k": "own", "marks": [["ring", 233.5, 98, 102, 70]], "crop": [-8, 62, 376, 190]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is the can heavier than 3 cubes?",
@@ -210,7 +238,20 @@
    "The heavier side goes down.",
    "The can is lighter."
   ],
-  "answer": "False. The can is lighter than 3 cubes."
+  "answer": "False. The can is lighter than 3 cubes.",
+  "pic": {
+   "fp": "1hryg3q",
+   "make": [
+    ["Hold the can. Then hold 3 cubes. Which feels heavier?", {"k": "own", "crop": [0, 40, 360, 160], "marks": [["fill", 0, 40, 55.6, 160, "w"], ["fill", 0, 140.2, 236.4, 70, "w"], ["fill", 95.4, 40, 141, 160, "w"], ["fill", 90, 188.2, 270, 70, "w"], ["fill", 332.8, 120, 30, 100, "w"]]}],
+    ["Put them on a balance. Which side goes down?", {"k": "own", "crop": [-8, 62, 376, 190]}]
+   ],
+   "see": [
+    ["Find the side that is down. Find the side that is up.", {"k": "own", "marks": [["t", 52, 170, "up", "r", 20], ["arrow", 95, 184, 95, 156, "r"], ["t", 265, 214, "down", "r", 20], ["arrow", 305, 200, 305, 228, "r"]], "crop": [-8, 62, 376, 190]}],
+    ["The heavier side goes down. The lighter side goes up.", {"k": "bal", "l": ["heavier"], "r": ["lighter"], "tilt": "l"}],
+    ["Look at the can. Is its side down?", {"k": "own", "marks": [["ring", 40, 72, 71, 70]], "crop": [-8, 62, 376, 190]}],
+    ["So is the can heavier? Circle True or False.", [{"k": "own", "crop": [-8, 62, 376, 190]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the heavier one, and how many more cubes.",
@@ -242,7 +283,8 @@
    "The ball side is down."
   ],
   "answer": "The ball is heavier, because its side is down.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["arrow", 20, 105, 20, 165, "b"], ["arrow", 345, 120, 345, 60, "b"], ["t", 40, 92, "heavier", "b", 26], ["t", 280, 30, "lighter", "b", 26]]}, {"k": "own", "marks": [["ring", 38, 107, 75, 77], ["arrow", 20, 105, 20, 165, "b"], ["t", 40, 92, "down", "b", 28]]}, {"k": "own", "marks": [["ring", 240, 60, 90, 84], ["arrow", 345, 120, 345, 60, "b"], ["t", 285, 30, "up", "b", 28]]}, [{"k": "own", "h": 270, "marks": [["ring", 38, 107, 75, 77], ["arrow", 20, 105, 20, 165, "b"], ["t", 40, 92, "down", "b", 28]]}, {"k": "gk", "p": [["opt", [["ball", "now"], "apple"], {"per": 2}]]}]]
  },
  "youdo-2": {
   "goal": "We find: how many cubes balance the car.",
@@ -258,7 +300,21 @@
    "The car balances 6 cubes."
   ],
   "answer": "The car balances 6 cubes.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "1g0hgyy",
+   "make": [
+    ["Put the car on the balance. That side goes down.", {"k": "bal", "l": ["car"], "r": [], "tilt": "l"}],
+    ["Put cubes on the other side, 1 at a time.", {"k": "bal", "l": ["car"], "r": [" ", " ", " "], "tilt": "l"}],
+    ["Stop when the balance is level. Count the cubes.", {"k": "own", "crop": [-8, 62, 376, 190]}]
+   ],
+   "see": [
+    ["Look at the 2 sides. Is one side down?", {"k": "own", "marks": [["ring", -2, 159, 154, 28], ["ring", 208, 159, 152, 28]], "crop": [-8, 62, 376, 190]}],
+    ["Level means the same mass on both sides.", {"k": "own", "marks": [["line", 2, 165, 358, 165, "r"]], "crop": [-8, 62, 376, 190]}],
+    ["Touch each cube. Count: 1, 2, 3 ...", {"k": "own", "marks": [["t", 253.2, 149.0, "1", "w", 20], ["t", 284.5, 149.0, "2", "w", 20], ["t", 315.8, 149.0, "3", "w", 20], ["t", 253.2, 117.7, "4", "w", 20], ["t", 284.5, 117.7, "5", "w", 20], ["t", 315.8, 117.7, "?", "w", 16]], "crop": [-8, 62, 376, 190]}],
+    ["So write how many cubes.", {"k": "own", "marks": [["ring", 233.5, 98, 102, 70]], "crop": [-8, 62, 376, 190]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which sentences are true?",
@@ -274,22 +330,49 @@
    "Heavier goes down.",
    "Lighter goes up."
   ],
-  "answer": "The bottle is heavier. The pencil is lighter."
+  "answer": "The bottle is heavier. The pencil is lighter.",
+  "pic": {
+   "fp": "ow0blw",
+   "make": [
+    ["Hold a bottle. Then hold a pencil. Which feels heavier?", {"k": "own", "crop": [0, 40, 360, 160], "marks": [["fill", 0, 60, 54.2, 140, "w"], ["fill", 0, 187.8, 360, 70, "w"], ["fill", 95.9, 114, 264, 140, "w"]]}],
+    ["Put them on a balance. Which side goes down?", {"k": "own", "crop": [-8, 62, 376, 190]}]
+   ],
+   "see": [
+    ["Find the side that is down. Find the side that is up.", {"k": "own", "marks": [["t", 52, 214, "down", "r", 20], ["arrow", 95, 200, 95, 228, "r"], ["t", 265, 170, "up", "r", 20], ["arrow", 305, 184, 305, 156, "r"]], "crop": [-8, 62, 376, 190]}],
+    ["The heavier side goes down. The lighter side goes up.", {"k": "bal", "l": ["lighter"], "r": ["heavier"], "tilt": "r"}],
+    ["Read the bottle sentence. Look at the bottle's side.", [{"k": "own", "marks": [["ring", 36, 88, 80, 100]], "crop": [-8, 62, 376, 190]}, {"k": "cards", "items": ["The bottle is heavier.", "The pencil is lighter.", "The pencil is heavier."], "now": [0]}]],
+    ["Read the 2 pencil sentences. Look at the pencil's side.", [{"k": "own", "marks": [["ring", 236, 82, 102, 62]], "crop": [-8, 62, 376, 190]}, {"k": "cards", "items": ["The bottle is heavier.", "The pencil is lighter.", "The pencil is heavier."], "now": [1, 2]}]],
+    ["So circle all the true sentences.", [{"k": "own", "crop": [-8, 62, 376, 190]}, {"k": "cards", "items": ["The bottle is heavier.", "The pencil is lighter.", "The pencil is heavier."]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Khawla right that the ball is heavier?",
   "steps": [
-   "Look at the scale. Down is heavier. Up is lighter.",
-   "The ball side is up, so the ball is lighter.",
+   "Look at the scale. The ball side is up.",
    "The book side is down.",
+   "The heavier side goes down.",
    "So circle No. The book is heavier, because its side is down."
   ],
-  "why": "Up means lighter. The ball is up, so the book is heavier.",
+  "why": "Up means lighter. Down means heavier.",
   "say": [
    "Heavier goes down.",
    "Lighter goes up."
   ],
-  "answer": "No. The book side is down, so the book is heavier."
+  "answer": "No. The book side is down, so the book is heavier.",
+  "pic": {
+   "fp": "1tzgfpp",
+   "make": [
+    ["Hold a ball. Then hold a book. Which feels heavier?", {"k": "own", "crop": [0, 40, 360, 160], "marks": [["fill", 0, 135.6, 255, 120, "w"], ["fill", 76, 135.2, 60, 20, "w"], ["fill", 80, 134.8, 60, 20, "w"], ["fill", 84, 133.9, 60, 20, "w"], ["fill", 88, 132.6, 60, 20, "w"], ["fill", 92, 130.8, 60, 20, "w"], ["fill", 95, 128.9, 60, 20, "w"], ["fill", 98, 126.6, 157, 20, "w"], ["fill", 96, 187.8, 264, 70, "w"], ["fill", 317.2, 120, 45, 100, "w"]]}],
+    ["Put them on a balance. Which side goes down?", {"k": "own", "crop": [-8, 62, 376, 190]}]
+   ],
+   "see": [
+    ["Find the side that is down. Find the side that is up.", {"k": "own", "marks": [["t", 52, 170, "up", "r", 20], ["arrow", 95, 184, 95, 156, "r"], ["t", 265, 214, "down", "r", 20], ["arrow", 305, 200, 305, 228, "r"]], "crop": [-8, 62, 376, 190]}],
+    ["The heavier side goes down. The lighter side goes up.", {"k": "bal", "l": ["heavier"], "r": ["lighter"], "tilt": "l"}],
+    ["Look at the ball. Is its side up or down?", {"k": "own", "marks": [["ring", 38, 64, 76, 78]], "crop": [-8, 62, 376, 190]}],
+    ["So is the ball heavier? Circle Yes or No. Tell why.", [{"k": "own", "crop": [-8, 62, 376, 190]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "warm-1": {
   "goal": "We find: 2 tens and 5 ones = ?",
@@ -335,6 +418,47 @@
    "3 dots have no partner.",
    "7 is bigger."
   ],
-  "answer": "7 is bigger than 4. Circle 7."
+  "answer": "7 is bigger than 4. Circle 7.",
+  "keep": [{"k": "gk", "p": [["col", ["row", ["cu", [[7, "r"]], {"per": 10}], ["t", "7", "r", 30]], ["row", ["cu", [[4, "b"]], {"per": 10}], ["t", "4", "b", 30]]]]}, 0, 0, {"k": "cards", "items": ["7", "4"], "now": [0]}]
+ },
+ "pre-2": {
+  "goal": "We find: the word that means harder to lift.",
+  "steps": [
+   "The book is harder to lift than the pencil.",
+   "The pencil is light. It is easy to lift.",
+   "So circle heavy."
+  ],
+  "why": "Heavy things are harder to lift.",
+  "say": [
+   "Heavy is harder to lift.",
+   "Light is easy to lift."
+  ],
+  "answer": "Heavy means harder to lift.",
+  "keep": [0, {"k": "gk", "p": [["bal", "book", "pencil", -1]]}, 1]
+ },
+ "warm-2": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "Read the numbers: 30, 35, 40.",
+   "Each number is 5 more.",
+   "Count on 5 from 40. Then do it again.",
+   "So the next numbers are 45 and 50."
+  ],
+  "why": "We add 5 each time.",
+  "say": [
+   "30, 35, 40.",
+   "5 more each time.",
+   "45, 50."
+  ],
+  "answer": "The next numbers are 45 and 50.",
+  "pic": {
+   "fp": "pnbwk5",
+   "see": [
+    ["Read the numbers: 30, 35, 40.", {"k": "own"}],
+    ["Jump 5 each time. Make 2 more jumps.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+5", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+5", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+5", "r", 22], ["path", "M232 0Q260 -28 288 0", "r"], ["t", 260, -28, "+5", "r", 22], ["t", 228, 34, "?", "b", 30], ["t", 292, 34, "?", "b", 30]], "crop": [0, -44, 328, 114]}],
+    ["So write the 2 missing numbers.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+5", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+5", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+5", "r", 22], ["path", "M232 0Q260 -28 288 0", "r"], ["t", 260, -28, "+5", "r", 22], ["t", 228, 34, "?", "b", 30], ["t", 292, 34, "?", "b", 30]], "crop": [0, -44, 328, 114]}]
+   ]
+  },
+  "fill": ["45", "50"]
  }
 }

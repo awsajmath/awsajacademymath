@@ -2,6 +2,10 @@
 // bar row under it; slide left, Guide panel right (resizable: drag its edge, the slide refits; folds to a rail); the
 // 7-button toolbar folds to a handle; the top folds to a thin strip; no Contents / breadcrumb / toolbar counter; the pacing
 // timer chip (top right; popover with lesson total, Pause, Plan per grade); states remembered. With --shots DIR it saves the screenshots (1366x768 and 1920x1080, PK4 and G3).
+// The one-top-bar layout ("ly44", design 44a, Tim 19 Dec) keeps every one of these, in its new places (W3 Fixes, 20 Dec): the top
+// bar is Back + title, VIEW (Slides | PDF | Both), TOOLS (Number Fluency, Resources, Print, How this works, More); the timer
+// chip sits at the right end of the lesson-parts row; the toolbar is the bottom bar (Back, the count, Next, Clear, Show
+// answer) with the pens on the left rail; the bottom bar folds to a "Buttons" handle.
 //   node lessons/_kit/handoff/team/tests/simplify_coach_test.js PORT [--shots DIR]
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -25,15 +29,34 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     const shot = async name => { if (SHOTS) await p.screenshot({ path: `${SHOTS}/10-coach-${g}-${vp[0]}-${name}.png` }); };
     await shot('open');
     // the frame
-    const hdr = await p.evaluate(() => [...document.querySelectorAll('#aphdr button')].filter(x => x.offsetParent && getComputedStyle(x).display !== 'none').map(x => x.id));
-    ok(hdr.join() === 'apBack,coachChip,apHdrPrint', `${tag}: top bar Back, title, the timer chip, Print (${hdr})`);
-    const H = await box(p, '#aphdr'), R = await box(p, '#coachRow'), PB = await box(p, '#coachRow #partbar'), D = await box(p, '#apdeck'), S = await box(p, '#stage'), B = await box(p, '#sbar');
+    const ly = await p.evaluate(() => document.documentElement.classList.contains('ly44'));
+    ok(ly, `${tag}: the one-top-bar layout (ly44)`);
+    const hdr = await p.evaluate(() => [...document.querySelectorAll('#aphdr button')].filter(x => x.offsetParent && getComputedStyle(x).display !== 'none').map(x => x.id || x.dataset.lv || x.dataset.sw));
+    if (!ly) ok(hdr.join() === 'apBack,coachChip,apHdrPrint', `${tag}: top bar Back, title, the timer chip, Print (${hdr})`);
+    else {
+      const T = await p.evaluate(() => ({ title: !![...document.querySelectorAll('#aphdr b')].find(b => b.offsetWidth && b.textContent.trim().length > 3 && !b.closest('button')), chip: !!document.querySelector('#coachRow #coachChip') }));
+      ok(hdr.join() === 'apBack,lesson,nf,slides,pdf,both,apRes,apHdrPrint,lyHow,sbMoreBtn' && T.title && T.chip, `${tag}: top bar Back, title, VIEW, TOOLS with Print; the timer chip in the lesson-parts row (${hdr}; title ${T.title}, chip in the row ${T.chip})`);
+    }
+    const BAR = ly ? '#lyBot' : '#sbar';   // the toolbar: ly44's bottom bar (its #sbar is display: contents)
+    const H = await box(p, '#aphdr'), R = await box(p, '#coachRow'), PB = await box(p, '#coachRow #partbar'), D = await box(p, '#apdeck'), S = await box(p, '#stage'), B = await box(p, BAR), RL = ly ? await box(p, '#apPen') : null;
     ok(H && H.h <= 66 && R && Math.abs(R.t - H.b) < 2 && PB, `${tag}: the part bar row under the top bar`);
     ok(D && D.t >= R.b - 1 && D.r >= vp[0] - 1, `${tag}: the Guide panel on the right, under the row`);
-    ok(S && S.t >= R.b - 1 && S.r <= D.l + 1 && S.b <= B.t + 1, `${tag}: the slide left, between the row and the toolbar`);
+    ok(S && B && S.t >= R.b - 1 && S.r <= D.l + 1 && S.b <= B.t + 1 && (!RL || S.l >= RL.r - 1), `${tag}: the slide left${ly ? ' (right of the pen rail)' : ''}, between the row and the toolbar`);
     ok(S.w >= (vp[0] - D.w) * 0.85, `${tag}: the slide is large (${Math.round(S.w)} of ${Math.round(vp[0] - D.w)})`);
-    ok(!(await box(p, '#sbCount')) && !(await box(p, '#navToc')) && !(await p.evaluate(() => [...document.querySelectorAll('#apTabs .ap-tab')].some(t => /Contents/.test(t.textContent) && t.offsetParent))), `${tag}: no counter, no Contents`);
-    ok((await p.$$eval('#sbar .sb-in > .sb-b', x => x.length)) === 9, `${tag}: 9 buttons (7 + Full screen + Magic color) and the Slides | PDF switch`);
+    const noToc = !(await box(p, '#navToc')) && !(await p.evaluate(() => [...document.querySelectorAll('#apTabs .ap-tab')].some(t => /Contents/.test(t.textContent) && t.offsetParent)));
+    if (!ly) ok(!(await box(p, '#sbCount')) && noToc, `${tag}: no counter, no Contents`);
+    else {   // ly44 (44a): the slide count is part of the bottom bar, between Back and Next; no counter anywhere else
+      const C = await p.evaluate(() => { const c = document.querySelector('#sbCount'), bk = document.querySelector('#lyBot [data-sb=back]'), nx = document.querySelector('#lyBot [data-sb=next]'); if (!c || !bk || !nx) return null;
+        const r = c.getBoundingClientRect(); return { inBar: !!c.closest('#lyBot'), between: r.left >= bk.getBoundingClientRect().right - 1 && r.right <= nx.getBoundingClientRect().left + 1, n: document.querySelectorAll('[id$=Count]:not(#sbCount)').length }; });
+      ok(C && C.inBar && C.between && noToc, `${tag}: the count only between Back and Next in the bottom bar; no Contents (${JSON.stringify(C)})`);
+    }
+    if (!ly) ok((await p.$$eval('#sbar .sb-in > .sb-b', x => x.length)) === 9, `${tag}: 9 buttons (7 + Full screen + Magic color) and the Slides | PDF switch`);
+    else {
+      const N = await p.evaluate(() => ({ bar: [...document.querySelectorAll('#lyBot .sb-in > .sb-b')].filter(x => x.offsetWidth).map(x => x.dataset.sb), rail: [...document.querySelectorAll('#apPen > button')].filter(x => x.offsetWidth).map(x => x.dataset.rk || x.dataset.pa),
+        view: [...document.querySelectorAll('#aphdr [data-lv]')].map(x => x.dataset.lv) }));
+      ok(N.bar.join() === 'back,next,clear,answer' && N.rail.join() === 'point,pen,hl,color,board,zin,zout,focus,undo,redo,fs' && N.view.join() === 'slides,pdf,both',
+        `${tag}: the buttons: bottom bar Back, Next, Clear, Show answer; rail Pointer, Pen, Highlight, Magic color, Board, zoom, Undo, Redo, Full screen; Slides | PDF | Both in the top bar (${N.bar} / ${N.rail} / ${N.view})`);
+    }
     // resize: drag the edge, the slide refits
     const e0 = await box(p, '#apEdge');
     if (e0) {
@@ -49,20 +72,23 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     ok(D3.w < 100 && S3.w > S.w, `${tag}: Guide folds to a rail (${Math.round(D3.w)}), the slide grows`);
     // fold the toolbar to a handle
     await p.click('#coachBarF'); await p.waitForTimeout(500);
-    const hb = await box(p, '#coachBarH'), sb = await box(p, '#sbar'), S4 = await box(p, '#stage');
+    const hb = await box(p, '#coachBarH'), sb = await box(p, BAR), S4 = await box(p, '#stage');
     ok(hb && !sb && S4.h >= S3.h - 1, `${tag}: the toolbar folds to a handle`);
+    if (ly) { const RL4 = await box(p, '#apPen'); ok(hb.b <= vp[1] && hb.l >= RL4.r - 1 && (await p.evaluate(() => document.getElementById('coachBarH').textContent.trim())) === 'Buttons', `${tag}: the handle reads Buttons, right of the pen rail`); }
     await shot('folded');
     // remembered over a reload
     await p.reload(); await p.waitForFunction(() => window.AwsajCoach && window.AwsajCoach.ready); await p.waitForTimeout(1500);
     ok(await box(p, '#coachBarH') && (await box(p, '#apdeck')).w < 100, `${tag}: both folds remembered`);
     await p.click('#coachBarH'); await p.waitForTimeout(400);
-    ok(await box(p, '#sbar') && !(await box(p, '#coachBarH')), `${tag}: one tap brings the buttons back`);
+    ok(await box(p, BAR) && !(await box(p, '#coachBarH')), `${tag}: one tap brings the buttons back`);
     await p.click('#apCollapse').catch(() => {}); await p.waitForTimeout(500);
     if ((await box(p, '#apdeck')).w < 100) { const t = await p.$('#apTabs .ap-tab'); if (t) await t.click(); await p.waitForTimeout(500); }
     ok((await box(p, '#apdeck')).w > 200, `${tag}: one tap brings the Guide back`);
     // the timer chip: top right, left of Print; a tap opens the popover (lesson total, Pause, Plan)
     const ch = await box(p, '#coachChip'), pr0 = await box(p, '#apHdrPrint');
-    ok(ch && Math.abs(ch.t - pr0.t) < 12 && ch.r <= pr0.l && ch.l > vp[0] / 2, `${tag}: the timer chip is top right, left of Print`);
+    if (!ly) ok(ch && Math.abs(ch.t - pr0.t) < 12 && ch.r <= pr0.l && ch.l > vp[0] / 2, `${tag}: the timer chip is top right, left of Print`);
+    else { const R0 = await box(p, '#coachRow'), tr0 = await box(p, '#coachRow .pb-track'), tt0 = await box(p, '#coachTopT');   // 44a: at the right end of the lesson-parts row, before its fold button
+      ok(ch && tr0 && tt0 && ch.t >= R0.t - 1 && ch.b <= R0.b + 1 && ch.l >= tr0.r - 1 && ch.r <= tt0.l + 1 && ch.l > vp[0] / 2, `${tag}: the timer chip is at the right end of the lesson-parts row, before its fold button`); }
     ok(/\d+:\d\d \/ \d+/.test(await p.$eval('#coachChip', e => e.textContent)), `${tag}: the chip reads "<part> m:ss / min" (${await p.$eval('#coachChip', e => e.textContent)})`);
     ok(!(await p.$('#coachTimer')), `${tag}: no timer block in the Guide panel`);
     await p.waitForTimeout(2200);

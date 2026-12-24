@@ -181,21 +181,20 @@
   "answer": "The arrows point to 600 and 900."
  },
  "youdo-2": {
-  "goal": "We find: the numbers the arrows point to.",
+  "goal": "We find: the midpoint of the number line.",
   "steps": [
-   "There are 10 intervals from 0 to 1,000.",
-   "1,000 ÷ 10 = 100. Each interval is 100.",
-   "First arrow: 4 intervals after 0 is 400.",
-   "Second arrow: 5 intervals after 400 is 900.",
-   "So the arrows point to 400 and 900."
+   "From 700 to 800 is 100.",
+   "Half of 100 is 50.",
+   "So the midpoint is 700 + 50 = 750."
   ],
-  "why": "Each interval is 100, so count on to each arrow.",
+  "why": "750 is 50 more than 700 and 50 less than 800.",
   "say": [
-   "Each interval is 100.",
-   "Count on to each arrow.",
-   "400 and 900."
+   "The gap is 100.",
+   "Half of 100 is 50.",
+   "The midpoint is 750."
   ],
-  "answer": "The arrows point to 400 and 900."
+  "answer": "The midpoint is 700 + 50 = 750.",
+  "ask": "Find the midpoint. // 100 ÷ 2 = [50] , The midpoint is [750]"
  },
  "exit-0": {
   "goal": "We find: the number at the arrow.",
@@ -212,7 +211,13 @@
    "Count back 2."
   ],
   "answer": "The number is 1,000 − 100 − 100 = 800.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "pic": {
+   "fp": "fisswj",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "own", "marks": [["t", 51.0, 54, "1", "b", 29], ["t", 73.0, 54, "2", "b", 29], ["t", 95.0, 54, "3", "b", 29], ["t", 117.0, 54, "4", "b", 29], ["t", 139.0, 54, "5", "b", 29], ["t", 161.0, 54, "6", "b", 29], ["t", 183.0, 54, "7", "b", 29], ["t", 205.0, 54, "8", "b", 29], ["t", 227.0, 54, "9", "b", 29], ["t", 249.0, 54, "10", "b", 29]]}, [{"k": "own", "marks": [["t", 51.0, 54, "100", "b", 21], ["t", 73.0, 54, "100", "b", 21], ["t", 95.0, 54, "100", "b", 21], ["t", 117.0, 54, "100", "b", 21], ["t", 139.0, 54, "100", "b", 21], ["t", 161.0, 54, "100", "b", 21], ["t", 183.0, 54, "100", "b", 21], ["t", 205.0, 54, "100", "b", 21], ["t", 227.0, 54, "100", "b", 21], ["t", 249.0, 54, "100", "b", 21]]}, {"k": "gk", "p": [["eq", "1,000 ÷ 10 = 100", 32]]}], {"k": "own", "marks": [["path", "M216,74 Q227,44 238,74", "r"], ["path", "M238,74 Q249,44 260,74", "r"], ["t", 249, 50, "1", "r", 33], ["t", 229, 50, "2", "r", 33]]}, [{"k": "own", "marks": [["path", "M216,74 Q227,44 238,74", "r"], ["path", "M238,74 Q249,44 260,74", "r"], ["t", 216, 20, "800", "b", 46]]}, {"k": "gk", "p": [["eq", "1,000 − 100 − 100 = {b:800}", 30]]}]]
  },
  "exit-1": {
   "goal": "We find: the midpoint of 800 and 900.",
@@ -228,7 +233,8 @@
    "The midpoint is 850."
   ],
   "answer": "The midpoint is 800 + 50 = 850.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [-1, -1, -1]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers.",
@@ -263,18 +269,34 @@
  "youdo-5": {
   "goal": "We decide: is each interval 10?",
   "steps": [
-   "The difference is 200 − 0 = 200.",
-   "Count the intervals: 10.",
-   "200 ÷ 10 = 20.",
-   "So circle No. Each interval is 20."
+   "The line goes from 0 to 200.",
+   "There are 10 intervals. They share 200 equally.",
+   "So 200 ÷ 10 = 20. Each interval is 20, not 10. Circle No."
   ],
   "why": "10 intervals share 200, so each one is 20, not 10.",
   "say": [
-   "The difference is 200.",
-   "There are 10 intervals.",
-   "Each is 20."
+   "Count the intervals.",
+   "200 ÷ 10 = 20.",
+   "Each interval is 20."
   ],
-  "answer": "No. 200 ÷ 10 = 20, so each interval is 20."
+  "answer": "No. 200 ÷ 10 = 20, so each interval is 20.",
+  "pic": {
+   "fp": "1rbpxcj",
+   "make": [
+    ["Make a floor line from 0 to 200 with tape. It has 10 equal steps.", {"k": "own"}],
+    ["Test Khadija's idea. Take 1 step for each 10: 10, 20, 30.", {"k": "own", "marks": [["path", "M40 18Q55.0 -10 70 18", "r"], ["path", "M70 18Q85.0 -10 100 18", "r"], ["path", "M100 18Q115.0 -10 130 18", "r"], ["t", 70, 64, "10", "r", 18], ["t", 100, 64, "20", "r", 18], ["t", 130, 64, "30", "r", 18]], "crop": [0, -40, 380, 120]}],
+    ["Keep counting in 10s for all 10 steps. What number do you say at the end?", {"k": "own", "marks": [["path", "M40 18Q55.0 -10 70 18", "r"], ["path", "M70 18Q85.0 -10 100 18", "r"], ["path", "M100 18Q115.0 -10 130 18", "r"], ["path", "M130 18Q145.0 -10 160 18", "r"], ["path", "M160 18Q175.0 -10 190 18", "r"], ["path", "M190 18Q205.0 -10 220 18", "r"], ["path", "M220 18Q235.0 -10 250 18", "r"], ["path", "M250 18Q265.0 -10 280 18", "r"], ["path", "M280 18Q295.0 -10 310 18", "r"], ["path", "M310 18Q325.0 -10 340 18", "r"], ["t", 70, 64, "10", "r", 18], ["t", 100, 64, "20", "r", 18], ["t", 130, 64, "30", "r", 18], ["fill", 316, 46, 50, 28, "w"], ["t", 340, 64, "?", "r", 22]], "crop": [0, -40, 380, 120]}],
+    ["You say 100. The end of the line says 200. Does each step fit?", {"k": "own", "marks": [["path", "M40 18Q55.0 -10 70 18", "r"], ["path", "M70 18Q85.0 -10 100 18", "r"], ["path", "M100 18Q115.0 -10 130 18", "r"], ["path", "M130 18Q145.0 -10 160 18", "r"], ["path", "M160 18Q175.0 -10 190 18", "r"], ["path", "M190 18Q205.0 -10 220 18", "r"], ["path", "M220 18Q235.0 -10 250 18", "r"], ["path", "M250 18Q265.0 -10 280 18", "r"], ["path", "M280 18Q295.0 -10 310 18", "r"], ["path", "M310 18Q325.0 -10 340 18", "r"], ["t", 310, -24, "I say 100", "r", 18]], "crop": [0, -40, 380, 120]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 200.", {"k": "own"}],
+    ["Jump over each interval. How many intervals are there?", {"k": "own", "marks": [["path", "M40 18Q55.0 -10 70 18", "r"], ["path", "M70 18Q85.0 -10 100 18", "r"], ["path", "M100 18Q115.0 -10 130 18", "r"], ["path", "M130 18Q145.0 -10 160 18", "r"], ["path", "M160 18Q175.0 -10 190 18", "r"], ["path", "M190 18Q205.0 -10 220 18", "r"], ["path", "M220 18Q235.0 -10 250 18", "r"], ["path", "M250 18Q265.0 -10 280 18", "r"], ["path", "M280 18Q295.0 -10 310 18", "r"], ["path", "M310 18Q325.0 -10 340 18", "r"]], "crop": [0, -40, 380, 120]}],
+    ["There are 10 intervals. They share 200 equally.", {"k": "own", "marks": [["path", "M40 18Q55.0 -10 70 18", "r"], ["path", "M70 18Q85.0 -10 100 18", "r"], ["path", "M100 18Q115.0 -10 130 18", "r"], ["path", "M130 18Q145.0 -10 160 18", "r"], ["path", "M160 18Q175.0 -10 190 18", "r"], ["path", "M190 18Q205.0 -10 220 18", "r"], ["path", "M220 18Q235.0 -10 250 18", "r"], ["path", "M250 18Q265.0 -10 280 18", "r"], ["path", "M280 18Q295.0 -10 310 18", "r"], ["path", "M310 18Q325.0 -10 340 18", "r"], ["t", 55.0, -15, "1", "n", 20], ["t", 85.0, -15, "2", "n", 20], ["t", 115.0, -15, "3", "n", 20], ["t", 145.0, -15, "4", "n", 20], ["t", 175.0, -15, "5", "n", 20], ["t", 205.0, -15, "6", "n", 20], ["t", 235.0, -15, "7", "n", 20], ["t", 265.0, -15, "8", "n", 20], ["t", 295.0, -15, "9", "n", 20], ["t", 325.0, -15, "10", "n", 20]], "crop": [0, -40, 380, 120]}],
+    ["Khadija says 10 each. 10 jumps of 10: how far do they go? 10 × 10 = ?", [{"k": "own", "marks": [["path", "M40 18Q55.0 -10 70 18", "r"], ["path", "M70 18Q85.0 -10 100 18", "r"], ["path", "M100 18Q115.0 -10 130 18", "r"], ["path", "M130 18Q145.0 -10 160 18", "r"], ["path", "M160 18Q175.0 -10 190 18", "r"], ["path", "M190 18Q205.0 -10 220 18", "r"], ["path", "M220 18Q235.0 -10 250 18", "r"], ["path", "M250 18Q265.0 -10 280 18", "r"], ["path", "M280 18Q295.0 -10 310 18", "r"], ["path", "M310 18Q325.0 -10 340 18", "r"]], "crop": [0, -40, 380, 120], "h": 150}, {"k": "bar", "rows": [{"lab": "The line", "parts": [[200, "200", "b"]]}, {"lab": "Khadija", "n": [10, 10, "10", "o"]}]}]],
+    ["10 × 10 = 100. Now look at the end of the line. Does it say 100?", [{"k": "own", "marks": [["path", "M40 18Q55.0 -10 70 18", "r"], ["path", "M70 18Q85.0 -10 100 18", "r"], ["path", "M100 18Q115.0 -10 130 18", "r"], ["path", "M130 18Q145.0 -10 160 18", "r"], ["path", "M160 18Q175.0 -10 190 18", "r"], ["path", "M190 18Q205.0 -10 220 18", "r"], ["path", "M220 18Q235.0 -10 250 18", "r"], ["path", "M250 18Q265.0 -10 280 18", "r"], ["path", "M280 18Q295.0 -10 310 18", "r"], ["path", "M310 18Q325.0 -10 340 18", "r"], ["ring", 316, 42, 50, 30]], "crop": [0, -40, 380, 120], "h": 150}, {"k": "bar", "rows": [{"lab": "The line", "parts": [[200, "200", "b"]]}, {"lab": "Khadija", "n": [10, 10, "10", "o"], "under": [[0, 9, "100"]]}]}]],
+    ["So divide to find each interval. Then circle Yes or No.", [{"k": "own", "marks": [["path", "M40 18Q55.0 -10 70 18", "r"], ["path", "M70 18Q85.0 -10 100 18", "r"], ["path", "M100 18Q115.0 -10 130 18", "r"], ["path", "M130 18Q145.0 -10 160 18", "r"], ["path", "M160 18Q175.0 -10 190 18", "r"], ["path", "M190 18Q205.0 -10 220 18", "r"], ["path", "M220 18Q235.0 -10 250 18", "r"], ["path", "M250 18Q265.0 -10 280 18", "r"], ["path", "M280 18Q295.0 -10 310 18", "r"], ["path", "M310 18Q325.0 -10 340 18", "r"], ["t", 190, -26, "200 ÷ 10 = ?", "n", 22]], "crop": [0, -40, 380, 120], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the numbers the arrows point to.",
@@ -313,18 +335,38 @@
   "goal": "We find: each interval, then where 300 g goes.",
   "steps": [
    "The scale goes from 0 g to 1,000 g.",
-   "Count the intervals: 10.",
-   "1,000 ÷ 10 = 100. Each interval is 100 g.",
-   "Count in 100s: 100, 200, 300.",
-   "So each interval is 100 g. Draw the arrow on the 3rd mark."
+   "Count the intervals. There are 10.",
+   "The intervals share 1,000 g equally. We divide.",
+   "So 1,000 ÷ 10 = 100. Each interval is 100 g. Count 100, 200, 300. Draw the arrow on the 3rd mark after 0 g."
   ],
-  "why": "A scale is a number line, and each interval is 100 g.",
+  "why": "A scale is a number line. Each interval is 100 g, so 300 g is 3 intervals.",
   "say": [
    "A scale is a number line.",
    "Each interval is 100 g.",
-   "Count to 300."
+   "100, 200, 300."
   ],
-  "answer": "Each interval is 100 g. Draw the arrow on the 3rd mark after 0 g."
+  "answer": "Each interval is 100 g. Draw the arrow on the 3rd mark after 0 g.",
+  "pic": {
+   "fp": "1keuc6s",
+   "make": [
+    ["Make a paper scale for the apples. One full turn is 1,000 g.", [{"k": "dial", "max": 1000, "step": 100, "lab": 1000, "unit": "g"}, {"k": "gk", "p": [["t", "1 full turn = 1,000 g", "n", 26]]}]],
+    ["Point to each space between 2 marks. Count the intervals. How many are there?", [{"k": "dial", "max": 1000, "step": 100, "lab": 1000, "unit": "g"}, {"k": "gk", "p": [["t", "1 full turn = 1,000 g", "n", 26]]}]],
+    ["There are 10 intervals. Share 1,000 g into 10 equal parts. How much is 1 part?", {"k": "bar", "rows": [{"top": "1,000 g", "n": [10, 100, "?", "o"]}]}]
+   ],
+   "see": [
+    ["Look at the scale. It is a number line from 0 g to 1,000 g.", {"k": "own"}],
+    ["Jump over each interval. How many intervals are there?", {"k": "own", "marks": [["path", "M40 18Q56.0 -10 72 18", "r"], ["path", "M72 18Q88.0 -10 104 18", "r"], ["path", "M104 18Q120.0 -10 136 18", "r"], ["path", "M136 18Q152.0 -10 168 18", "r"], ["path", "M168 18Q184.0 -10 200 18", "r"], ["path", "M200 18Q216.0 -10 232 18", "r"], ["path", "M232 18Q248.0 -10 264 18", "r"], ["path", "M264 18Q280.0 -10 296 18", "r"], ["path", "M296 18Q312.0 -10 328 18", "r"], ["path", "M328 18Q344.0 -10 360 18", "r"]], "crop": [0, -40, 400, 120]}],
+    ["There are 10 intervals. They share 1,000 g. 1,000 ÷ 10 = ?", [{"k": "own", "marks": [["path", "M40 18Q56.0 -10 72 18", "r"], ["path", "M72 18Q88.0 -10 104 18", "r"], ["path", "M104 18Q120.0 -10 136 18", "r"], ["path", "M136 18Q152.0 -10 168 18", "r"], ["path", "M168 18Q184.0 -10 200 18", "r"], ["path", "M200 18Q216.0 -10 232 18", "r"], ["path", "M232 18Q248.0 -10 264 18", "r"], ["path", "M264 18Q280.0 -10 296 18", "r"], ["path", "M296 18Q312.0 -10 328 18", "r"], ["path", "M328 18Q344.0 -10 360 18", "r"], ["t", 56.0, -15, "1", "n", 20], ["t", 88.0, -15, "2", "n", 20], ["t", 120.0, -15, "3", "n", 20], ["t", 152.0, -15, "4", "n", 20], ["t", 184.0, -15, "5", "n", 20], ["t", 216.0, -15, "6", "n", 20], ["t", 248.0, -15, "7", "n", 20], ["t", 280.0, -15, "8", "n", 20], ["t", 312.0, -15, "9", "n", 20], ["t", 344.0, -15, "10", "n", 20]], "crop": [0, -40, 400, 120], "h": 150}, {"k": "bar", "rows": [{"top": "1,000 g", "n": [10, 100, "?", "o"]}]}]],
+    ["Put your number on the first jump. Count on from 0 g until you say 300 g.", {"k": "own", "marks": [["path", "M40 18Q56.0 -10 72 18", "r"], ["t", 56, -12, "+ ?", "r", 17]], "crop": [0, -40, 400, 120]}],
+    ["So write each interval. Draw an arrow to the mark for 300 g.", {"k": "own", "marks": [["arrow", 40, -34, 40, 8, "r"], ["t", 110, -24, "move to 300 g", "r", 17]], "crop": [0, -40, 400, 120]}]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "marks": [["path", "M40 18Q56.0 -10 72 18", "r"], ["path", "M72 18Q88.0 -10 104 18", "r"], ["path", "M104 18Q120.0 -10 136 18", "r"], ["path", "M136 18Q152.0 -10 168 18", "r"], ["path", "M168 18Q184.0 -10 200 18", "r"], ["path", "M200 18Q216.0 -10 232 18", "r"], ["path", "M232 18Q248.0 -10 264 18", "r"], ["path", "M264 18Q280.0 -10 296 18", "r"], ["path", "M296 18Q312.0 -10 328 18", "r"], ["path", "M328 18Q344.0 -10 360 18", "r"], ["t", 56.0, -15, "1", "n", 20], ["t", 88.0, -15, "2", "n", 20], ["t", 120.0, -15, "3", "n", 20], ["t", 152.0, -15, "4", "n", 20], ["t", 184.0, -15, "5", "n", 20], ["t", 216.0, -15, "6", "n", 20], ["t", 248.0, -15, "7", "n", 20], ["t", 280.0, -15, "8", "n", 20], ["t", 312.0, -15, "9", "n", 20], ["t", 344.0, -15, "10", "n", 20]], "crop": [0, -40, 400, 120], "h": 150}, {"k": "bar", "rows": [{"top": "1,000 g", "n": [10, 100, "?", "o"]}]}],
+    [{"k": "own", "marks": [["path", "M40 18Q56.0 -10 72 18", "r"], ["path", "M72 18Q88.0 -10 104 18", "r"], ["path", "M104 18Q120.0 -10 136 18", "r"], ["path", "M136 18Q152.0 -10 168 18", "r"], ["path", "M168 18Q184.0 -10 200 18", "r"], ["path", "M200 18Q216.0 -10 232 18", "r"], ["path", "M232 18Q248.0 -10 264 18", "r"], ["path", "M264 18Q280.0 -10 296 18", "r"], ["path", "M296 18Q312.0 -10 328 18", "r"], ["path", "M328 18Q344.0 -10 360 18", "r"], ["t", 56.0, -15, "1", "n", 20], ["t", 88.0, -15, "2", "n", 20], ["t", 120.0, -15, "3", "n", 20], ["t", 152.0, -15, "4", "n", 20], ["t", 184.0, -15, "5", "n", 20], ["t", 216.0, -15, "6", "n", 20], ["t", 248.0, -15, "7", "n", 20], ["t", 280.0, -15, "8", "n", 20], ["t", 312.0, -15, "9", "n", 20], ["t", 344.0, -15, "10", "n", 20]], "crop": [0, -40, 400, 120], "h": 150}, {"k": "bar", "rows": [{"top": "1,000 g", "n": [10, 100, "?", "o"]}]}],
+    [{"k": "own", "crop": [0, -62, 400, 142], "marks": [["path", "M40 18Q56 -10 72 18", "r"], ["path", "M72 18Q88 -10 104 18", "r"], ["path", "M104 18Q120 -10 136 18", "r"], ["arrow", 136, -34, 136, 8, "b"], ["t", 136, -46, "300 g", "b", 22], ["t", 72, 61, "100", "r", 17], ["t", 104, 61, "200", "r", 17], ["t", 136, 61, "300", "b", 17]]}, {"k": "bar", "rows": [{"top": "1,000 g", "n": [10, 100, "100", "o"]}]}]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 × 4 = ?",
@@ -386,5 +428,111 @@
    "84 − 37 = 47."
   ],
   "answer": "84 − 37 = 47."
+ },
+ "warm-2": {
+  "goal": "We find: how much money there is in all.",
+  "steps": [
+   "The note is 5 riyals.",
+   "The coin is 50 dirhams. It is less than 1 riyal.",
+   "So the total is QR 5 and 50 dh."
+  ],
+  "why": "Count the riyals first, then the dirhams.",
+  "say": [
+   "5 riyals.",
+   "50 dirhams.",
+   "5 riyals and 50 dirhams."
+  ],
+  "answer": "The total is QR 5 and 50 dh.",
+  "pic": {
+   "fp": "1j8fdfq",
+   "see": [
+    ["Look at the money: 1 note and 1 coin. Read the value of each.", {"k": "own"}],
+    ["Look at the note first. It says 5 riyals. Riyals go with QR.", {"k": "own", "marks": [["path", "M2 6H102V64H2Z", "o"]]}],
+    ["Now look at the coin. It says 50 dh. Is that a full riyal?", [{"k": "own", "marks": [["path", "M108 0H180V70H108Z", "o"]], "h": 130}, {"k": "bar", "rows": [{"lab": "1 riyal", "parts": [[100, "100 dh", "b"]]}, {"lab": "coin", "parts": [[50, "50 dh", "o"]]}]}]],
+    ["So write the riyals after QR. Then write the dirhams.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["QR _ and _ dh"]}]]
+   ]
+  },
+  "box": ["5", "50"]
+ },
+ "pre-2": {
+  "goal": "We find: how much each interval is.",
+  "steps": [
+   "The line goes from 0 to 100.",
+   "There are 5 equal intervals.",
+   "Share 100 equally into 5 parts.",
+   "So 100 ÷ 5 = 20. Each interval is 20."
+  ],
+  "why": "The intervals share 100 equally, so we divide.",
+  "say": [
+   "Count intervals, not marks.",
+   "100 ÷ 5 = 20.",
+   "Each interval is 20."
+  ],
+  "answer": "Each interval is 20.",
+  "pic": {
+   "fp": "q0qpjg",
+   "see": [
+    ["Look at the line. It goes from 0 to 100.", {"k": "own"}],
+    ["An interval is the space between 2 marks. Jump over each interval. How many?", {"k": "own", "marks": [["path", "M40 18Q54.0 -10 68 18", "r"], ["path", "M68 18Q82.0 -10 96 18", "r"], ["path", "M96 18Q110.0 -10 124 18", "r"], ["path", "M124 18Q138.0 -10 152 18", "r"], ["path", "M152 18Q166.0 -10 180 18", "r"]], "crop": [0, -34, 220, 110]}],
+    ["There are 5 equal intervals.", {"k": "own", "marks": [["path", "M40 18Q54.0 -10 68 18", "r"], ["path", "M68 18Q82.0 -10 96 18", "r"], ["path", "M96 18Q110.0 -10 124 18", "r"], ["path", "M124 18Q138.0 -10 152 18", "r"], ["path", "M152 18Q166.0 -10 180 18", "r"], ["t", 54.0, -14, "1", "n", 20], ["t", 82.0, -14, "2", "n", 20], ["t", 110.0, -14, "3", "n", 20], ["t", 138.0, -14, "4", "n", 20], ["t", 166.0, -14, "5", "n", 20]], "crop": [0, -34, 220, 110]}],
+    ["Share 100 into 5 equal parts. 100 ÷ 5 = ?", [{"k": "own", "marks": [["path", "M40 18Q54.0 -10 68 18", "r"], ["path", "M68 18Q82.0 -10 96 18", "r"], ["path", "M96 18Q110.0 -10 124 18", "r"], ["path", "M124 18Q138.0 -10 152 18", "r"], ["path", "M152 18Q166.0 -10 180 18", "r"]], "crop": [0, -34, 220, 110], "h": 150}, {"k": "bar", "rows": [{"top": "100", "n": [5, 20, "?", "o"]}]}]],
+    ["So write how much each interval is. Count on to check that you land on 100.", [{"k": "own", "marks": [["path", "M40 18Q54.0 -10 68 18", "r"], ["path", "M68 18Q82.0 -10 96 18", "r"], ["path", "M96 18Q110.0 -10 124 18", "r"], ["path", "M124 18Q138.0 -10 152 18", "r"], ["path", "M152 18Q166.0 -10 180 18", "r"]], "crop": [0, -34, 220, 110], "h": 150}, {"k": "eq", "rows": ["100 ÷ 5 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-9": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "First arrow: 4 intervals after 0 is 400.",
+   "Second arrow: 5 intervals after 400 is 900.",
+   "So the arrows point to 400 and 900."
+  ],
+  "why": "Each interval is 100, so count on to each arrow.",
+  "say": [
+   "Each interval is 100.",
+   "Count on to each arrow.",
+   "400 and 900."
+  ],
+  "answer": "The arrows point to 400 and 900."
+ },
+ "youdo-10": {
+  "goal": "We decide: where 150 and 950 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "150 is halfway between 100 and 200.",
+   "950 is halfway between 900 and 1,000.",
+   "So draw 150 and 950 each halfway between 2 marks."
+  ],
+  "why": "Find the 2 marks each number is between. Then use halfway.",
+  "say": [
+   "Find the 2 marks.",
+   "150 is halfway.",
+   "950 is halfway.",
+   "Draw the arrows."
+  ],
+  "answer": "Draw 150 and 950 each halfway between 2 marks.",
+  "ask": "Draw an arrow to 150 and to 950.",
+  "pic": {"fp": "1txxx35", "first": true, "make": [["Hold a counting stick. One end is 0. The other end is 1,000. It has 10 equal parts.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000]}], ["Count in 100s along the stick. Which 2 marks is 150 between?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "jumps": [[0, 100, "+100"], [100, 200, ""], [200, 300, ""]]}], ["150 is between 100 and 200. Put a counter halfway between them.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 100, 200, 500, 1000], "shade": [[100, 200, "y"]], "half": 150}]], "see": [["Look at the number line. It goes from 0 to 1,000.", {"k": "own"}], ["Count the intervals from 0 to 1,000. How much is each one?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "jumps": [[0, 100, "1"], [100, 200, "2"], [200, 300, "3"], [300, 400, "4"], [400, 500, "5"], [500, 600, "6"], [600, 700, "7"], [700, 800, "8"], [800, 900, "9"], [900, 1000, "10"]]}], ["Look between 100 and 200. Halfway between them is 150.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 100, 200, 500, 1000], "shade": [[100, 200, "y"]], "half": 150}], ["Look between 900 and 1,000. What is halfway?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 900, 1000], "shade": [[900, 1000, "y"]], "half": 950}], ["So draw one arrow to each halfway place. Write 150 and 950.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000]}]], "write": [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "jumps": [[0, 100, "1"], [100, 200, "2"], [200, 300, "3"], [300, 400, "4"], [400, 500, "5"], [500, 600, "6"], [600, 700, "7"], [700, 800, "8"], [800, 900, "9"], [900, 1000, "10"]]}, [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"]]}, {"k": "eq", "rows": ["1,000 ÷ 10 = ?"]}], {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 100, 200, 500, 1000], "shade": [[100, 200, "y"]], "half": 150}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 900, 1000], "shade": [[900, 1000, "y"]], "half": 950}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "pts": [[150, "150", "b"], [950, "950", "b"]]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 500 to 1,000.",
+   "The difference is 500. 500 ÷ 10 = 50. Each interval is 50.",
+   "First arrow: 1 interval after 500 is 550.",
+   "Second arrow: 3 intervals after 550 is 700.",
+   "Third arrow: 5 intervals after 700 is 950.",
+   "So the arrows point to 550, 700 and 950."
+  ],
+  "why": "Each interval is 50, so count on to each arrow.",
+  "say": [
+   "Each interval is 50.",
+   "Count on to each arrow.",
+   "550, 700 and 950."
+  ],
+  "answer": "The arrows point to 550, 700 and 950."
  }
 }

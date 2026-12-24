@@ -124,8 +124,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide (Guide D format), 4.OA.A.2 ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.A.2"
+# ---------- Our custom guide (Guide D format), 4.OA.A.2 ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To find how many times as many, divide the big amount by the small amount; to find how many more, subtract. “___ ÷ ___ = ___, so ___ is ___ times as many as ___.”</p>
@@ -400,7 +400,7 @@ L["warm4_guides"] = [
          support=_sup(["Build 603 with base 10.", "Swap 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take 257 away. Read 346."],
                       ["Number line: from 257 jump 43 to 300, then 303 to 603. 43 + 303 = 346."], "“We exchange when there are not enough.”",
                       [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "603"}, {"k": "numberline", "from": 250, "to": 610, "open": True, "jumps": [[257, 300, "43"], [300, 603, "303"]]}])),
-    _gd0(intro="In this box we find the time 15 minutes before 9:00.", steps=["Start at 9:00.", "Go back 15 minutes: a quarter of the way round.", "Write 8:45."],
+    _gd0(intro="In this box we find the time 15 minutes before 9:00.", steps=["Start at 9:00.", "Go back 15 minutes: a quarter of the way around.", "Write 8:45."],
          point="Before means earlier: count back 15 minutes from 9:00.", ell="Frame: “15 minutes before 9:00 is 8:45.”", tier2="Move the minute hand back on a clock in 5s: 3 jumps.",
          watch="Writing 9:15 (after). Response: “Before means earlier.”", tools=[{"k": "clock", "time": "8:45", "to": "9:00"}],
          support=_sup(["Set a clock to 9:00.", "Move the minute hand back 3 jumps of 5 minutes.", "Read 8:45."], ["Time line: 8:45 to 9:00 is 15 minutes."],

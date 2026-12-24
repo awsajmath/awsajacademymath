@@ -125,7 +125,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Reveal the hidden counters to check, then hide them again and ask for the bond.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep part-whole mats, counters and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: find a missing part with the model and the stem (★ and ★★). Leave the “thinking of a number” and true or false ★★★ questions until finding one part is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Whole 5, one part 2: the other part is 3. Shows: finds a part with the stem.</li><li>3 + ___ = 7: 4. Shows: uses a bond, not adding 3 + 7.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Whole 5, one part 2: the other part is 3. Shows: finds a part with the stem.</li></ul>
 <h4>Show call</h4><p>Whole 9, one part 6: “The other part is 3. True or false? How do you know?” (True: 6 + 3 = 9.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If the whole is ___ and ___ is a part, then the other part is ___.” “The bond to ___ for ___ is ___.”</p><h4>Support</h4><p>Part-whole mats, counters, a cup and ten frames on the tables.</p>""",
@@ -143,7 +143,7 @@ for p, g in zip(L["prereq"], [
         stuck="Gate: if bonds are not fluent, rehearse bonds to 5, then to 10, with counters before the lesson."),
     _gd(intro="In this problem we count 5 red and 1 yellow: the whole.", steps=['Count the red: 5.', 'Count on the yellow: 6.', 'Write 6.'], tools=[{"k": "partwhole", "whole": "?", "parts": [5, 1], "answer": 6}, {"k": "counters", "n": 6}],
         point="The whole is all of it: both parts together.", say="“How many red? How many yellow? How many in all?”",
-        ell="Sweep both hands round both colors for “in all”. Frame: “The whole is 6.”", tier2="Touch each counter once.",
+        ell="Sweep both hands around both colors for “in all”. Frame: “The whole is 6.”", tier2="Touch each counter once.",
         watch="Writing 5 (one part). Say: “The whole is all of them. Count the yellow too.”"),
     _gd(intro="In this problem the parts are 4 and 4. We find the whole.", steps=['Point to the parts: 4 and 4.', 'Count on from 4: 5, 6, 7, 8.', 'Write 8.'], tools=[{"k": "partwhole", "whole": "?", "parts": [4, 4], "answer": 8}, {"k": "tenframe", "count": 8}],
         point="Find the whole: put the parts together.", say="“The parts are 4 and 4. What is the whole?”",
@@ -198,7 +198,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem the whole is 6 and one part is 3.", tools=[{"k": "partwhole", "whole": 6, "parts": [3, "?"], "answer": 3}, {"k": "tenframe", "count": 6}],
         point="Part-whole model: find the empty part.", steps=["Touch the whole: 6.", "Touch the part: 3.", "3 and ___ make 6."],
         tell="“The top circle is the whole. Find the other part.”", ell="Say the stem with a partner before writing.",
-        tier2="Put 6 counters on the whole, move 3 to one part.", watch="Writing 9 (adding 6 and 3). Say: “Is 9 bigger than the whole? It can not be a part.”"),
+        tier2="Put 6 counters on the whole, move 3 to one part.", watch="Writing 9 (adding 6 and 3). Say: “Is 9 bigger than the whole? It cannot be a part.”"),
     _gd(intro="In this problem the whole is 7 and one part is 6.", tools=[{"k": "partwhole", "whole": 7, "parts": [6, "?"], "answer": 1}, {"k": "tenframe", "count": 7}],
         point="Counters in the model: find the other part.", steps=["The whole is 7.", "Count the red: 6.", "6 and ___ make 7.", "Draw the counters."],
         tell="“Draw counters in the empty part. Check: do they make 7?”", ell="Students say “The bond to 7 for 6 is 1.”",
@@ -280,7 +280,7 @@ def PART(w, p, what="counters", ideas=None):
 cards = {
     "prereq": [S(["Put 4 counters on a mat.", "Cover 2 with your hand.", "How many are hiding? 2."], ["Count the empty circles: 2.", "2 red and 2 empty make 4."],
                  "“2 and 2 make 4.”", [{"k": "partwhole", "whole": 4, "parts": [2, "?"], "answer": 2}, {"k": "counters", "n": 4}]),
-               S(["Put 5 red and 1 yellow counter in a line.", "Push them together.", "Count all: 6."], ["Draw a ring round all the counters.", "Count inside the ring: 6."],
+               S(["Put 5 red and 1 yellow counter in a line.", "Push them together.", "Count all: 6."], ["Draw a ring around all the counters.", "Count inside the ring: 6."],
                  "“5 and 1 make 6. The whole is all of them.”", [{"k": "partwhole", "whole": "?", "parts": [5, 1], "answer": 6}, {"k": "tenframe", "count": 6}]),
                S(["Put 4 counters in each part of a mat.", "Slide both parts up into the whole.", "Count: 8."], ["Draw 4 dots and 4 dots.", "Count them all: 8."],
                  "“4 and 4 make 8.”", [{"k": "partwhole", "whole": "?", "parts": [4, 4], "answer": 8}, {"k": "tenframe", "count": 8}])],

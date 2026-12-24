@@ -75,8 +75,8 @@ L = dict(
              a="each shape placed on its outline: the circle first, then the triangles, then the stem",
              notes="Give each pair the outline and real shapes. SAY: 'Put each shape on its outline.' ASK: 'Do you need to turn it?' "
                    "Then copy the flower next to the model, with no outline."),
-        dict(prompt="Where does the triangle go? Copy the boat.", svg=side(MODEL(pic(boat(), u=60)), tray(shp("tri", 70, YEL, rot=90), shp("trap", 130), shp("long", 60, "#7a4a24")), gap=40),
-             a="the triangle goes above the red shape, next to the mast; it is turned so the long side faces the mast",
+        dict(prompt="Where does the triangle go? Copy the boat.", svg=side(MODEL(pic(boat(), u=60)), tray(pic([P([(0, 0), (0, 1.7), (1.1, 1.7)], YEL)], u=55), shp("trap", 130), shp("long", 60, "#7a4a24")), gap=40),
+             a="the triangle goes above the red shape; its straight, upright side is next to the mast",
              notes="ASK: 'Where does the triangle go?' (above the red shape, next to the mast) 'Is it turned?' A child places it. "
                    "Frame: 'The triangle goes above the ___.'"),
         dict(prompt="Is my copy the same? What is different?", svg=side(MODEL(pic(rocket(), u=55)), pic(rocket(tip_rot=180), u=55), gap=60),
@@ -368,7 +368,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='say', prompt='What shapes can you see in the flower?', frame='I can see ___.', correct_when='Says it (or points while the adult says it): a circle in the middle, 6 triangles around it, a long thin rectangle (the stem)', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle', 'rectangle']}),
         dict(mode='build', prompt='Copy the flower on top of the outline.', correct_when='Builds it: each shape placed on its outline: the circle first, then the triangles, then the stem', tool={'k': 'patternblocks', 'pieces': ['hexagon', 'triangle', 'triangle', 'triangle', 'triangle', 'triangle', 'triangle']}),
-        dict(mode='build', prompt='Copy the boat.', correct_when='Builds it: the triangle goes above the red shape, next to the mast; it is turned so the long side ...', tool={'k': 'patternblocks', 'pieces': ['trapezoid', 'triangle']}),
+        dict(mode='build', prompt='Copy the boat.', correct_when='Builds it: the triangle goes above the red shape; its straight, upright side is next to the mast', tool={'k': 'patternblocks', 'pieces': ['trapezoid', 'triangle']}),
         dict(mode='say', prompt='What is different?', frame='It is ___.', correct_when='Says it (or points while the adult says it): not the same: the top triangle is turned the wrong way (point down)', tool={'k': 'shapes2d', 'shapes': ['triangle', {'name': 'triangle', 'rotate': 180}, 'rectangle']}),
     ],
     "youdo": [

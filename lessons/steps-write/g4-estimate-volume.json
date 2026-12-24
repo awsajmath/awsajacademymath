@@ -49,16 +49,17 @@
  "warm-2": {
   "goal": "We find: 463 rounded to the nearest 10.",
   "steps": [
-   "463 is between 460 and 470.",
-   "Mark halfway: 465.",
-   "463 is before halfway.",
-   "463 is nearer 460 than 470.",
+   "Circle the tens digit: 6.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The tens digit stays the same: 6.",
+   "The digit to the right of the tens becomes 0.",
    "So 463 rounds to 460."
   ],
   "why": "463 is before halfway, 465, so it is nearer 460.",
   "say": [
-   "463 is between 460 and 470.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "463 rounds to 460."
   ],
   "answer": "463 rounds to 460."
@@ -98,143 +99,436 @@
   "answer": "605 − 248 = 357."
  },
  "exit-0": {
-  "goal": "We find: about how many cm³ is the volume.",
+  "goal": "We find: about how many cm³ the volume is.",
   "steps": [
-   "1 layer is about 6 cubes.",
-   "There are about 4 layers.",
-   "Multiply: 6 × 4 = 24.",
-   "So the volume is about 24 cm³."
+   "1 layer is 6 cubes.",
+   "There are about 4 layers. Multiply: 6 × 4.",
+   "So 6 × 4 = 24. The volume is about 24 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "6 × 4 = 24.",
    "About 24 cm³."
   ],
   "answer": "About 24 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "fill": 1, "t": "1 layer: 6 cubes"}, [{"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "fill": 4, "t": "about 4 layers"}, {"k": "gk", "p": [["eq", "6 × 4 = [?]", 34]]}], [{"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "fill": 4}, {"k": "gk", "p": [["eq", "6 × 4 = {b:24}", 34], ["eq", "about {b:24} cm³", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: the volume of the prism.",
   "steps": [
    "Look at the top layer: 3 rows of 4 cubes.",
    "1 layer: 4 × 3 = 12 cubes.",
-   "Count the layers: 2. Every layer is the same, even hidden ones.",
-   "2 layers: 12 × 2 = 24.",
-   "So the volume is 24 cm³."
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2: 12 × 2.",
+   "So 12 × 2 = 24. The volume is 24 cm³."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "1 layer is 4 × 3.",
-   "4 × 3 = 12.",
-   "12 × 2 = 24.",
-   "The volume is 24 cm³."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "12 × 2 = 24 cm³."
   ],
   "answer": "The volume is 24 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 3 rows of 4"}], [{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "t": "2 layers of 12 cubes"}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "ido-1": {
-  "goal": "We find: about how big is the volume of the prism.",
+  "goal": "We find: about how big the volume of the prism is.",
   "steps": [
    "1 layer is about 8 cubes.",
-   "There are about 7 layers.",
-   "Multiply: 8 × 7 = 56.",
-   "The cubes only roughly fit, so we say about.",
-   "So the volume is about 56 cm³."
+   "There are about 7 layers. Multiply: 8 × 7.",
+   "So 8 × 7 = 56. The volume is about 56 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "8 × 7 = 56.",
    "About 56 cm³."
   ],
-  "answer": "About 56 cm³."
+  "answer": "About 56 cm³.",
+  "keep": [0, 1, [{"k": "box", "l": 4, "w": 2, "h": 7, "cubes": true}, {"k": "eq", "rows": ["8 × 7 = 56", "about 56 cm³"], "size": 34}]]
  },
  "pre-0": {
-  "goal": "We find: how many cubes are there.",
+  "goal": "We find: how many cubes there are.",
   "steps": [
-   "1 layer: 2 rows of 3 cubes.",
-   "Count the front row: 3. Count the back row too: 3.",
-   "2 rows of 3: 2 × 3 = 6.",
-   "So there are 6 cubes."
+   "Touch each cube once as you count it. Count the back row too.",
+   "Say one number for each cube.",
+   "So 1, 2, 3, 4, 5, 6. There are 6 cubes."
   ],
-  "why": "Touching each cube once counts every cube, even the ones at the back.",
+  "why": "Each cube gets one number. Then every cube is counted one time.",
   "say": [
-   "2 rows of 3 cubes.",
-   "2 × 3 = 6.",
+   "I touch each cube once.",
+   "One number for each cube.",
    "There are 6 cubes."
   ],
   "answer": "6 cubes.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
-  "goal": "We find: about how big is the volume of the box.",
+  "goal": "We find: about how big the volume of the box is.",
   "steps": [
+   "Read the story two times.",
+   "Circle 14 and 8.",
    "1 layer is about 14 cubes.",
-   "There are about 8 layers.",
-   "Multiply: 10 × 8 = 80 and 4 × 8 = 32.",
-   "80 + 32 = 112, so 14 × 8 = 112.",
-   "So the volume is about 112 cm³."
+   "There are about 8 layers. Multiply: 14 × 8. Split 14 into 10 and 4.",
+   "10 × 8 = 80. 4 × 8 = 32.",
+   "So 80 + 32 = 112. The volume is about 112 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "14 × 8 = 112.",
    "About 112 cm³."
   ],
-  "answer": "About 112 cm³."
+  "answer": "About 112 cm³.",
+  "keep": [-1, {"k": "story", "nums": ["14 cubes", "8 layers"], "q": "About how big is the box?"}, 2, {"k": "area", "w": [10, 4], "h": [8], "cells": [["?", "?"]]}, {"k": "area", "w": [10, 4], "h": [8], "cells": [["80", "32"]]}, [{"k": "area", "w": [10, 4], "h": [8], "cells": [["80", "32"]]}, {"k": "eq", "rows": ["80 + 32 = 112", "about 112 cm³"], "size": 34}]]
  },
  "youdo-0": {
   "goal": "We find: the volume of the prism.",
   "steps": [
    "Look at the top layer: 2 rows of 5 cubes.",
    "1 layer: 5 × 2 = 10 cubes.",
-   "There are 3 layers.",
-   "3 layers: 10 × 3 = 30.",
-   "So the volume is 30 cm³."
+   "Count the layers: 3. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 3: 10 × 3.",
+   "So 10 × 3 = 30. The volume is 30 cm³."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "1 layer is 5 × 2.",
-   "5 × 2 = 10.",
-   "10 × 3 = 30.",
-   "The volume is 30 cm³."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "10 × 3 = 30 cm³."
   ],
   "answer": "The volume is 30 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 5"}], [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 10 cubes"}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = 30"], "size": 34}]]
  },
  "youdo-1": {
-  "goal": "We find: about how big is the volume of the can.",
+  "goal": "We find: about how big the volume of the can is.",
   "steps": [
    "1 layer is about 6 cubes.",
-   "There are about 5 layers.",
-   "Multiply: 6 × 5 = 30.",
-   "The cubes only roughly fit, so we say about.",
-   "So the volume is about 30 cm³."
+   "There are about 5 layers. Multiply: 6 × 5.",
+   "So 6 × 5 = 30. The volume is about 30 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "6 × 5 = 30.",
    "About 30 cm³."
   ],
   "answer": "About 30 cm³."
  },
  "youdo-3": {
-  "goal": "We find: about how big is the volume of the tissue box.",
+  "goal": "We find: about how big the volume of the tissue box is.",
   "steps": [
+   "Read the story two times.",
+   "Circle 12 and 9.",
    "1 layer is about 12 cubes.",
-   "There are about 9 layers.",
-   "Multiply: 10 × 9 = 90 and 2 × 9 = 18.",
-   "90 + 18 = 108, so 12 × 9 = 108.",
-   "So the volume is about 108 cm³."
+   "There are about 9 layers. Multiply: 12 × 9. Split 12 into 10 and 2.",
+   "10 × 9 = 90. 2 × 9 = 18.",
+   "So 90 + 18 = 108. The volume is about 108 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "12 × 9 = 108.",
    "About 108 cm³."
   ],
-  "answer": "About 108 cm³."
+  "answer": "About 108 cm³.",
+  "keep": [-1, {"k": "story", "nums": ["12 cubes", "9 layers"], "q": "About how big is the tissue box?"}, 2, {"k": "area", "w": [10, 2], "h": [9], "cells": [["?", "?"]]}, {"k": "area", "w": [10, 2], "h": [9], "cells": [["90", "18"]]}, [{"k": "area", "w": [10, 2], "h": [9], "cells": [["90", "18"]]}, {"k": "eq", "rows": ["90 + 18 = 108", "about 108 cm³"], "size": 34}]]
+ },
+ "pre-2": {
+  "goal": "We find: the best estimate for a class.",
+  "steps": [
+   "3 students are only 3 squares. That is too few for a class.",
+   "500 students are 5 full squares of 100. That is too many.",
+   "So the best estimate is 25 students."
+  ],
+  "why": "A good estimate is close to what we see in real life.",
+  "say": [
+   "3 is too few.",
+   "500 is too many."
+  ],
+  "answer": "There are about 25 students in a class.",
+  "pic": {
+   "fp": "14konuk",
+   "see": [
+    ["Each colored square is 1 student. Here are 3 students and 25 students.", {"k": "sq100", "n": [3, 25], "names": ["3 students", "25 students"]}],
+    ["Put 25 students next to 500 students. 500 is 5 full squares of 100.", {"k": "sq100", "n": [25, 100, 100, 100, 100, 100], "names": ["25", "100", "100", "100", "100", "100"]}],
+    ["So picture the desks in our class. Circle the number that is closest.", {"k": "cards", "items": [["3", "1 small table"], ["25", "5 tables of 5"], ["500", "a whole big school"]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the best estimate for the volume of a lunch box.",
+  "steps": [
+   "A lunch box is about 20 cm by 15 cm by 7 cm.",
+   "1 layer is 20 × 15 = 300 cubes. There are 7 layers: 7 × 300 = 2,100 cm³.",
+   "a) 2 cm³ and b) 20 cm³ fit in a hand. No.",
+   "d) 200,000 cm³ is as big as a very large box. No.",
+   "So circle c) 2,000 cm³. It is closest to 2,100 cm³."
+  ],
+  "why": "We think of a real lunch box and count the cubes in layers.",
+  "say": [
+   "1 layer is about 300 cubes.",
+   "There are about 7 layers."
+  ],
+  "answer": "The best estimate is c) 2,000 cm³.",
+  "pic": {
+   "fp": "1k38vqa",
+   "make": [
+    ["Take 2 cubes. Then take 20 cubes. Each cube is 1 cm³. They fit in your hand.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "on": 2}],
+    ["Put 20 cubes in a lunch box. Look from above. Do they cover the bottom?", {"k": "arr", "r": 15, "c": 20, "as": "sq", "on": 20, "top": "20 cm", "side": "15 cm"}],
+    ["Cover the bottom with 1 flat layer: 15 rows of 20 cubes.", {"k": "box", "l": 20, "w": 15, "h": 1, "cubes": true, "labs": ["20", "15", "1"]}],
+    ["The lunch box is 7 cm high. How many layers like this fill the box?", {"k": "box", "l": 20, "w": 15, "h": 7, "fill": 1, "labs": ["20 cm", "15 cm", "7 cm"]}]
+   ],
+   "see": [
+    ["Draw a lunch box. It is about 20 cm long, 15 cm wide and 7 cm high.", {"k": "box", "l": 20, "w": 15, "h": 7, "fill": 0, "labs": ["20 cm", "15 cm", "7 cm"]}],
+    ["Fill the bottom with 1 cm cubes. 1 layer is 20 × 15 = 300 cubes.", {"k": "box", "l": 20, "w": 15, "h": 7, "fill": 1, "labs": ["20 cm", "15 cm", "7 cm"]}],
+    ["There are 7 layers. Count in 300s, 7 times: 300, 600, 900 ...", {"k": "box", "l": 20, "w": 15, "h": 7, "fill": 7, "labs": ["20 cm", "15 cm", "7 cm"]}],
+    ["Look at 200,000 cm³. It fills a box 100 cm long, 50 cm wide and 40 cm high. Compare the fronts.", {"k": "shape", "shapes": [{"p": [[0, 0], [20, 0], [20, 7], [0, 7]], "c": "g", "t": "lunch box"}, {"p": [[0, 0], [100, 0], [100, 40], [0, 40]], "c": "p", "t": "200,000 cm³"}]}],
+    ["So circle the estimate that is closest to 7 layers of 300.", {"k": "cards", "items": [["2 cm³", "a)"], ["20 cm³", "b)"], ["2,000 cm³", "c)"], ["200,000 cm³", "d)"]], "w": 2}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: the best estimate for the volume of a pencil case.",
+  "steps": [
+   "A pencil case is about 20 cm by 8 cm by 4 cm.",
+   "1 layer: 20 × 8 = 160 cubes.",
+   "4 layers: 4 × 160 = 640. The volume is about 640 cm³.",
+   "5 cm³ is far too small. 50,000 cm³ and 5,000,000 cm³ are far too big.",
+   "So the best estimate is b) 500 cm³."
+  ],
+  "why": "We think of a real pencil case and count layers of 1 cm cubes. An estimate only has to be close.",
+  "say": [
+   "Think of the real size.",
+   "Count the cubes in 1 layer.",
+   "Pick the closest choice."
+  ],
+  "answer": "The best estimate is b) 500 cm³.",
+  "pic": {
+   "fp": "kuoq7p",
+   "make": [
+    ["Put your pencil case next to a ruler. It is about 20 cm long.", {"k": "rule", "hi": 25, "unit": "cm", "obj": [0, 20, "pencil case"]}],
+    ["Measure the width and the height too: about 8 cm and 4 cm.", {"k": "box", "l": 20, "w": 8, "h": 4, "labs": ["20 cm", "8 cm", "4 cm"]}],
+    ["Take 1 cm cubes. Cover the bottom: 20 rows of 8 cubes. That is 160 cubes.", {"+": 1, "fill": 1, "cubes": true}],
+    ["Think: how many layers like this fill the case?", {"+": 1, "fill": 2}]
+   ],
+   "see": [
+    ["Draw the pencil case as a box. Write about how long, wide and tall it is.", {"k": "box", "l": 20, "w": 8, "h": 4, "labs": ["20 cm", "8 cm", "4 cm"]}],
+    ["Color 1 layer, 1 cm tall. 20 × 8 = 160 cubes. Each cube is 1 cm³.", {"+": 1, "fill": 1}],
+    ["The case is 4 cm tall. That is 4 layers. 4 × 160 = 640.", {"k": "bar", "rows": [{"top": "about 640 cm³", "n": [4, 160, "160", "o"]}]}],
+    ["Think how big each choice is.", {"k": "tab", "head": ["choice", "how big it is"], "rows": [["5 cm³", "5 small cubes"], ["500 cm³", "5 layers of 100 cubes"], ["50,000 cm³", "a box 50 by 50 by 20 cm"], ["5,000,000 cm³", "5 giant cubes, 1 m each side"]]}],
+    ["So circle the choice that is closest to 640 cm³.", {"k": "cards", "items": ["a) 5 cm³", "b) 500 cm³", "c) 50,000 cm³", "d) 5,000,000 cm³"], "w": 2}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: about how much the bucket holds.",
+  "steps": [
+   "1 jug is 4 cups: 4 × 250 = 1,000 cm³.",
+   "1 bucket is 3 jugs. Each jug is about 1,000 cm³.",
+   "So 3 × 1,000 = 3,000. The volume of the bucket is about 3,000 cm³."
+  ],
+  "why": "We use a volume we know to build a bigger one: cup, then jug, then bucket.",
+  "say": [
+   "4 cups fill 1 jug.",
+   "3 jugs fill 1 bucket.",
+   "Multiply 2 times."
+  ],
+  "answer": "The volume of the bucket is about 3,000 cm³.",
+  "pic": {
+   "fp": "s4fhbb",
+   "make": [
+    ["Take a cup and an empty jug. The cup holds about 250 cm³. How many cups fill the jug?", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 0, "t": "empty jug"}]}],
+    ["Pour 1 cup into the jug. The water goes up to 250.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 250, "t": "1 cup"}]}],
+    ["Pour 3 more cups. Count: 250, 500, 750, 1,000. Now the jug is full.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "4 cups"}]}],
+    ["Pour 3 full jugs into the bucket. Count the water in the bucket.", {"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "jug 1"}, {"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "jug 2"}, {"max": 1000, "step": 250, "lab": 250, "unit": "cm³", "lev": 1000, "t": "jug 3"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 250 cm³, 4 cups and 3 jugs.", {"k": "story", "nums": ["250 cm³", "4 cups", "3 jugs"], "q": "What is the volume of the bucket?"}],
+    ["Draw 1 jug. It holds 4 cups. Each cup is 250 cm³.", {"k": "bar", "rows": [{"lab": "jug", "top": "?", "n": [4, 250, "250", "o"]}]}],
+    ["Add the 4 cups: 4 × 250 = 1,000. 1 jug holds about 1,000 cm³.", {"+": 1, "rows": [{"lab": "jug", "top": "1,000", "n": [4, 250, "250", "o"]}]}],
+    ["Draw the bucket. It holds 3 jugs. Each jug is 1,000 cm³.", {"k": "bar", "rows": [{"lab": "bucket", "top": "?", "n": [3, 1000, "1,000", "g"]}]}],
+    ["So find 3 × 1,000. Write it with cm³.", {"+": 1}]
+   ]
+  },
+  "fill": ["3,000"]
+ },
+ "ido-2": {
+  "goal": "We decide: which solid we can fill exactly with cubes.",
+  "steps": [
+   "A is a cone. It has a curved side. Cubes leave gaps.",
+   "B is a sphere. It is round. Cubes leave gaps.",
+   "C has flat sides and square corners. Every layer is the same.",
+   "So circle C, the rectangular prism."
+  ],
+  "why": "Cubes have flat sides. They fill a solid exactly only when there are no gaps.",
+  "say": [
+   "Curved sides leave gaps.",
+   "Flat sides and square corners: no gaps.",
+   "The answer is C."
+  ],
+  "answer": "C, the rectangular prism. The cone and the sphere give only an estimate.",
+  "pic": {
+   "fp": "1tqcxx7",
+   "make": [
+    ["Make a paper cone. Fill it with cubes. Look at the sides. Are there gaps?", {"k": "own", "marks": [["fill", 42.2, 127.7, 17.6, 17.6, "b"], ["fill", 61.2, 127.7, 17.6, 17.6, "b"], ["fill", 80.2, 127.7, 17.6, 17.6, "b"], ["fill", 99.2, 127.7, 17.6, 17.6, "b"], ["fill", 118.2, 127.7, 17.6, 17.6, "b"], ["fill", 51.7, 108.7, 17.6, 17.6, "b"], ["fill", 70.7, 108.7, 17.6, 17.6, "b"], ["fill", 89.7, 108.7, 17.6, 17.6, "b"], ["fill", 108.7, 108.7, 17.6, 17.6, "b"], ["fill", 61.2, 89.7, 17.6, 17.6, "b"], ["fill", 80.2, 89.7, 17.6, 17.6, "b"], ["fill", 99.2, 89.7, 17.6, 17.6, "b"], ["fill", 70.7, 70.7, 17.6, 17.6, "b"], ["fill", 89.7, 70.7, 17.6, 17.6, "b"], ["fill", 80.2, 51.7, 17.6, 17.6, "b"], ["arrow", 20, 60, 58, 82, "r"], ["t", 20, 48, "gap", "r", 25]], "crop": [-20, 0, 220, 227]}],
+    ["Put cubes in a clear ball. Look at the round side. Are there gaps?", {"k": "own", "marks": [["fill", 252.7, 47.7, 17.6, 17.6, "b"], ["fill", 252.7, 66.7, 17.6, 17.6, "b"], ["fill", 252.7, 85.7, 17.6, 17.6, "b"], ["fill", 252.7, 104.7, 17.6, 17.6, "b"], ["fill", 271.7, 28.7, 17.6, 17.6, "b"], ["fill", 271.7, 47.7, 17.6, 17.6, "b"], ["fill", 271.7, 66.7, 17.6, 17.6, "b"], ["fill", 271.7, 85.7, 17.6, 17.6, "b"], ["fill", 271.7, 104.7, 17.6, 17.6, "b"], ["fill", 271.7, 123.7, 17.6, 17.6, "b"], ["fill", 290.7, 28.7, 17.6, 17.6, "b"], ["fill", 290.7, 47.7, 17.6, 17.6, "b"], ["fill", 290.7, 66.7, 17.6, 17.6, "b"], ["fill", 290.7, 85.7, 17.6, 17.6, "b"], ["fill", 290.7, 104.7, 17.6, 17.6, "b"], ["fill", 290.7, 123.7, 17.6, 17.6, "b"], ["fill", 309.7, 28.7, 17.6, 17.6, "b"], ["fill", 309.7, 47.7, 17.6, 17.6, "b"], ["fill", 309.7, 66.7, 17.6, 17.6, "b"], ["fill", 309.7, 85.7, 17.6, 17.6, "b"], ["fill", 309.7, 104.7, 17.6, 17.6, "b"], ["fill", 309.7, 123.7, 17.6, 17.6, "b"], ["fill", 328.7, 28.7, 17.6, 17.6, "b"], ["fill", 328.7, 47.7, 17.6, 17.6, "b"], ["fill", 328.7, 66.7, 17.6, 17.6, "b"], ["fill", 328.7, 85.7, 17.6, 17.6, "b"], ["fill", 328.7, 104.7, 17.6, 17.6, "b"], ["fill", 328.7, 123.7, 17.6, 17.6, "b"], ["fill", 347.7, 47.7, 17.6, 17.6, "b"], ["fill", 347.7, 66.7, 17.6, 17.6, "b"], ["fill", 347.7, 85.7, 17.6, 17.6, "b"], ["fill", 347.7, 104.7, 17.6, 17.6, "b"], ["arrow", 226, 24, 252, 40, "r"], ["t", 224, 12, "gap", "r", 25]], "crop": [200, 0, 210, 227]}],
+    ["Fill a box, 1 layer at a time. Does each layer fit with no gaps?", [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true, "fill": 1, "t": "1 layer in"}]]
+   ],
+   "see": [
+    ["Look at the 3 solids: A is a cone, B is a sphere, C is a rectangular prism.", {"k": "own", "marks": [], "crop": [0, 0, 604, 227]}],
+    ["Look at A. The side is curved and the top is a point. Cubes leave gaps.", {"k": "own", "marks": [["ring", 22, 6, 134, 164], ["fill", 42.2, 127.7, 17.6, 17.6, "b"], ["fill", 61.2, 127.7, 17.6, 17.6, "b"], ["fill", 80.2, 127.7, 17.6, 17.6, "b"], ["fill", 99.2, 127.7, 17.6, 17.6, "b"], ["fill", 118.2, 127.7, 17.6, 17.6, "b"], ["fill", 51.7, 108.7, 17.6, 17.6, "b"], ["fill", 70.7, 108.7, 17.6, 17.6, "b"], ["fill", 89.7, 108.7, 17.6, 17.6, "b"], ["fill", 108.7, 108.7, 17.6, 17.6, "b"], ["fill", 61.2, 89.7, 17.6, 17.6, "b"], ["fill", 80.2, 89.7, 17.6, 17.6, "b"], ["fill", 99.2, 89.7, 17.6, 17.6, "b"], ["fill", 70.7, 70.7, 17.6, 17.6, "b"], ["fill", 89.7, 70.7, 17.6, 17.6, "b"], ["fill", 80.2, 51.7, 17.6, 17.6, "b"]], "crop": [0, 0, 604, 227]}],
+    ["Look at B. It is round all over. Cubes leave gaps.", {"k": "own", "marks": [["ring", 230, 6, 158, 158], ["fill", 252.7, 47.7, 17.6, 17.6, "b"], ["fill", 252.7, 66.7, 17.6, 17.6, "b"], ["fill", 252.7, 85.7, 17.6, 17.6, "b"], ["fill", 252.7, 104.7, 17.6, 17.6, "b"], ["fill", 271.7, 28.7, 17.6, 17.6, "b"], ["fill", 271.7, 47.7, 17.6, 17.6, "b"], ["fill", 271.7, 66.7, 17.6, 17.6, "b"], ["fill", 271.7, 85.7, 17.6, 17.6, "b"], ["fill", 271.7, 104.7, 17.6, 17.6, "b"], ["fill", 271.7, 123.7, 17.6, 17.6, "b"], ["fill", 290.7, 28.7, 17.6, 17.6, "b"], ["fill", 290.7, 47.7, 17.6, 17.6, "b"], ["fill", 290.7, 66.7, 17.6, 17.6, "b"], ["fill", 290.7, 85.7, 17.6, 17.6, "b"], ["fill", 290.7, 104.7, 17.6, 17.6, "b"], ["fill", 290.7, 123.7, 17.6, 17.6, "b"], ["fill", 309.7, 28.7, 17.6, 17.6, "b"], ["fill", 309.7, 47.7, 17.6, 17.6, "b"], ["fill", 309.7, 66.7, 17.6, 17.6, "b"], ["fill", 309.7, 85.7, 17.6, 17.6, "b"], ["fill", 309.7, 104.7, 17.6, 17.6, "b"], ["fill", 309.7, 123.7, 17.6, 17.6, "b"], ["fill", 328.7, 28.7, 17.6, 17.6, "b"], ["fill", 328.7, 47.7, 17.6, 17.6, "b"], ["fill", 328.7, 66.7, 17.6, 17.6, "b"], ["fill", 328.7, 85.7, 17.6, 17.6, "b"], ["fill", 328.7, 104.7, 17.6, 17.6, "b"], ["fill", 328.7, 123.7, 17.6, 17.6, "b"], ["fill", 347.7, 47.7, 17.6, 17.6, "b"], ["fill", 347.7, 66.7, 17.6, 17.6, "b"], ["fill", 347.7, 85.7, 17.6, 17.6, "b"], ["fill", 347.7, 104.7, 17.6, 17.6, "b"]], "crop": [0, 0, 604, 227]}],
+    ["Look at C. Each layer is the same rectangle of cubes.", {"k": "own", "marks": [["fill", 474, 110.4, 96, 32, "o"], ["fill", 474, 78.4, 96, 32, "g"], ["t", 522, 126, "layer 1", "k", 20], ["t", 522, 94, "layer 2", "k", 20]], "crop": [0, 0, 604, 227]}],
+    ["So circle the solid that cubes fill with no gaps.", {"k": "own", "marks": [["fill", 42.2, 127.7, 17.6, 17.6, "b"], ["fill", 61.2, 127.7, 17.6, 17.6, "b"], ["fill", 80.2, 127.7, 17.6, 17.6, "b"], ["fill", 99.2, 127.7, 17.6, 17.6, "b"], ["fill", 118.2, 127.7, 17.6, 17.6, "b"], ["fill", 51.7, 108.7, 17.6, 17.6, "b"], ["fill", 70.7, 108.7, 17.6, 17.6, "b"], ["fill", 89.7, 108.7, 17.6, 17.6, "b"], ["fill", 108.7, 108.7, 17.6, 17.6, "b"], ["fill", 61.2, 89.7, 17.6, 17.6, "b"], ["fill", 80.2, 89.7, 17.6, 17.6, "b"], ["fill", 99.2, 89.7, 17.6, 17.6, "b"], ["fill", 70.7, 70.7, 17.6, 17.6, "b"], ["fill", 89.7, 70.7, 17.6, 17.6, "b"], ["fill", 80.2, 51.7, 17.6, 17.6, "b"], ["fill", 252.7, 47.7, 17.6, 17.6, "b"], ["fill", 252.7, 66.7, 17.6, 17.6, "b"], ["fill", 252.7, 85.7, 17.6, 17.6, "b"], ["fill", 252.7, 104.7, 17.6, 17.6, "b"], ["fill", 271.7, 28.7, 17.6, 17.6, "b"], ["fill", 271.7, 47.7, 17.6, 17.6, "b"], ["fill", 271.7, 66.7, 17.6, 17.6, "b"], ["fill", 271.7, 85.7, 17.6, 17.6, "b"], ["fill", 271.7, 104.7, 17.6, 17.6, "b"], ["fill", 271.7, 123.7, 17.6, 17.6, "b"], ["fill", 290.7, 28.7, 17.6, 17.6, "b"], ["fill", 290.7, 47.7, 17.6, 17.6, "b"], ["fill", 290.7, 66.7, 17.6, 17.6, "b"], ["fill", 290.7, 85.7, 17.6, 17.6, "b"], ["fill", 290.7, 104.7, 17.6, 17.6, "b"], ["fill", 290.7, 123.7, 17.6, 17.6, "b"], ["fill", 309.7, 28.7, 17.6, 17.6, "b"], ["fill", 309.7, 47.7, 17.6, 17.6, "b"], ["fill", 309.7, 66.7, 17.6, 17.6, "b"], ["fill", 309.7, 85.7, 17.6, 17.6, "b"], ["fill", 309.7, 104.7, 17.6, 17.6, "b"], ["fill", 309.7, 123.7, 17.6, 17.6, "b"], ["fill", 328.7, 28.7, 17.6, 17.6, "b"], ["fill", 328.7, 47.7, 17.6, 17.6, "b"], ["fill", 328.7, 66.7, 17.6, 17.6, "b"], ["fill", 328.7, 85.7, 17.6, 17.6, "b"], ["fill", 328.7, 104.7, 17.6, 17.6, "b"], ["fill", 328.7, 123.7, 17.6, 17.6, "b"], ["fill", 347.7, 47.7, 17.6, 17.6, "b"], ["fill", 347.7, 66.7, 17.6, 17.6, "b"], ["fill", 347.7, 85.7, 17.6, 17.6, "b"], ["fill", 347.7, 104.7, 17.6, 17.6, "b"]], "crop": [0, 0, 604, 227]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is the real volume greater or less than 15 cm³?",
+  "steps": [
+   "Noor counts the cubes: about 15 cm³.",
+   "The cubes leave gaps at the curved side.",
+   "The gaps are part of the cone too. The cone is 15 cm³ and the gaps.",
+   "So the real volume is greater than 15 cm³. Circle greater."
+  ],
+  "why": "The cubes do not fill the cone. The empty gaps have volume too.",
+  "say": [
+   "The cubes leave gaps.",
+   "The gaps are part of the cone.",
+   "The real volume is greater."
+  ],
+  "answer": "Greater. The cubes leave gaps in the curved part.",
+  "pic": {
+   "fp": "92vvmx",
+   "make": [
+    ["Make a paper cone. Put it on the table.", {"k": "own", "marks": [], "crop": [-20, 0, 220, 186]}],
+    ["Fill the cone with cubes. Noor used about 15 cubes, 15 cm³.", {"k": "own", "marks": [["fill", 40.7, 136.7, 18.6, 18.6, "b"], ["fill", 60.7, 136.7, 18.6, 18.6, "b"], ["fill", 80.7, 136.7, 18.6, 18.6, "b"], ["fill", 100.7, 136.7, 18.6, 18.6, "b"], ["fill", 120.7, 136.7, 18.6, 18.6, "b"], ["fill", 50.7, 116.7, 18.6, 18.6, "b"], ["fill", 70.7, 116.7, 18.6, 18.6, "b"], ["fill", 90.7, 116.7, 18.6, 18.6, "b"], ["fill", 110.7, 116.7, 18.6, 18.6, "b"], ["fill", 60.7, 96.7, 18.6, 18.6, "b"], ["fill", 80.7, 96.7, 18.6, 18.6, "b"], ["fill", 100.7, 96.7, 18.6, 18.6, "b"], ["fill", 70.7, 76.7, 18.6, 18.6, "b"], ["fill", 90.7, 76.7, 18.6, 18.6, "b"], ["fill", 80.7, 56.7, 18.6, 18.6, "b"]], "crop": [-20, 0, 220, 186]}],
+    ["Pour rice in. Where does the rice go? It goes into the gaps.", {"k": "own", "marks": [["fill", 40.7, 136.7, 18.6, 18.6, "b"], ["fill", 60.7, 136.7, 18.6, 18.6, "b"], ["fill", 80.7, 136.7, 18.6, 18.6, "b"], ["fill", 100.7, 136.7, 18.6, 18.6, "b"], ["fill", 120.7, 136.7, 18.6, 18.6, "b"], ["fill", 50.7, 116.7, 18.6, 18.6, "b"], ["fill", 70.7, 116.7, 18.6, 18.6, "b"], ["fill", 90.7, 116.7, 18.6, 18.6, "b"], ["fill", 110.7, 116.7, 18.6, 18.6, "b"], ["fill", 60.7, 96.7, 18.6, 18.6, "b"], ["fill", 80.7, 96.7, 18.6, 18.6, "b"], ["fill", 100.7, 96.7, 18.6, 18.6, "b"], ["fill", 70.7, 76.7, 18.6, 18.6, "b"], ["fill", 90.7, 76.7, 18.6, 18.6, "b"], ["fill", 80.7, 56.7, 18.6, 18.6, "b"], ["arrow", 20, 86, 56, 104, "r"], ["t", 14, 72, "gap", "r", 25], ["arrow", 164, 86, 126, 104, "r"], ["t", 166, 72, "gap", "r", 25]], "crop": [-20, 0, 220, 186]}]
+   ],
+   "see": [
+    ["Look at the cone. The side is curved. It gets thin at the top.", {"k": "own", "marks": [], "crop": [-20, 0, 220, 186]}],
+    ["Draw cubes in the cone, from the front. The cubes must stay inside.", {"k": "own", "marks": [["fill", 40.7, 136.7, 18.6, 18.6, "b"], ["fill", 60.7, 136.7, 18.6, 18.6, "b"], ["fill", 80.7, 136.7, 18.6, 18.6, "b"], ["fill", 100.7, 136.7, 18.6, 18.6, "b"], ["fill", 120.7, 136.7, 18.6, 18.6, "b"], ["fill", 50.7, 116.7, 18.6, 18.6, "b"], ["fill", 70.7, 116.7, 18.6, 18.6, "b"], ["fill", 90.7, 116.7, 18.6, 18.6, "b"], ["fill", 110.7, 116.7, 18.6, 18.6, "b"], ["fill", 60.7, 96.7, 18.6, 18.6, "b"], ["fill", 80.7, 96.7, 18.6, 18.6, "b"], ["fill", 100.7, 96.7, 18.6, 18.6, "b"], ["fill", 70.7, 76.7, 18.6, 18.6, "b"], ["fill", 90.7, 76.7, 18.6, 18.6, "b"], ["fill", 80.7, 56.7, 18.6, 18.6, "b"]], "crop": [-20, 0, 220, 186]}],
+    ["Look at the gaps. They are part of the cone, but no cube is there.", {"k": "own", "marks": [["fill", 40.7, 136.7, 18.6, 18.6, "b"], ["fill", 60.7, 136.7, 18.6, 18.6, "b"], ["fill", 80.7, 136.7, 18.6, 18.6, "b"], ["fill", 100.7, 136.7, 18.6, 18.6, "b"], ["fill", 120.7, 136.7, 18.6, 18.6, "b"], ["fill", 50.7, 116.7, 18.6, 18.6, "b"], ["fill", 70.7, 116.7, 18.6, 18.6, "b"], ["fill", 90.7, 116.7, 18.6, 18.6, "b"], ["fill", 110.7, 116.7, 18.6, 18.6, "b"], ["fill", 60.7, 96.7, 18.6, 18.6, "b"], ["fill", 80.7, 96.7, 18.6, 18.6, "b"], ["fill", 100.7, 96.7, 18.6, 18.6, "b"], ["fill", 70.7, 76.7, 18.6, 18.6, "b"], ["fill", 90.7, 76.7, 18.6, 18.6, "b"], ["fill", 80.7, 56.7, 18.6, 18.6, "b"], ["arrow", 20, 86, 56, 104, "r"], ["t", 14, 72, "gap", "r", 25], ["arrow", 164, 86, 126, 104, "r"], ["t", 166, 72, "gap", "r", 25]], "crop": [-20, 0, 220, 186]}],
+    ["So decide: cubes and gaps together. Is this greater or less than 15 cm³? Circle.", [{"k": "own", "marks": [["fill", 40.7, 136.7, 18.6, 18.6, "b"], ["fill", 60.7, 136.7, 18.6, 18.6, "b"], ["fill", 80.7, 136.7, 18.6, 18.6, "b"], ["fill", 100.7, 136.7, 18.6, 18.6, "b"], ["fill", 120.7, 136.7, 18.6, 18.6, "b"], ["fill", 50.7, 116.7, 18.6, 18.6, "b"], ["fill", 70.7, 116.7, 18.6, 18.6, "b"], ["fill", 90.7, 116.7, 18.6, 18.6, "b"], ["fill", 110.7, 116.7, 18.6, 18.6, "b"], ["fill", 60.7, 96.7, 18.6, 18.6, "b"], ["fill", 80.7, 96.7, 18.6, 18.6, "b"], ["fill", 100.7, 96.7, 18.6, 18.6, "b"], ["fill", 70.7, 76.7, 18.6, 18.6, "b"], ["fill", 90.7, 76.7, 18.6, 18.6, "b"], ["fill", 80.7, 56.7, 18.6, 18.6, "b"], ["arrow", 20, 86, 56, 104, "r"], ["t", 14, 72, "gap", "r", 25], ["arrow", 164, 86, 126, 104, "r"], ["t", 166, 72, "gap", "r", 25]], "crop": [-20, 0, 220, 186], "h": 280}, {"k": "cards", "items": ["greater", "less"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is it true that the sphere is exactly 30 cubes?",
+  "steps": [
+   "A sphere is round. A cube has flat sides.",
+   "The cubes leave gaps at the round edge.",
+   "With gaps, the number of cubes is only an estimate: about 30 cm³.",
+   "So “exactly” is wrong. Circle False."
+  ],
+  "why": "Cubes cannot fill a round solid. We can say “about”, not “exactly”.",
+  "say": [
+   "A sphere is round.",
+   "Cubes leave gaps.",
+   "We can only estimate."
+  ],
+  "answer": "False. Cubes cannot fill a sphere exactly. The volume is about 30 cm³.",
+  "pic": {
+   "fp": "sdn543",
+   "make": [
+    ["Take a ball. Is any side flat like a cube? Touch all of it.", [{"k": "own", "marks": [], "h": 200}, {"k": "box", "l": 1, "w": 1, "h": 1, "cubes": true, "t": "1 cube"}]],
+    ["Build a ball from cubes. Put it beside the real ball. Is it round?", {"k": "own", "marks": [["fill", -144.3, 65.7, 18.6, 18.6, "b"], ["fill", -144.3, 85.7, 18.6, 18.6, "b"], ["fill", -124.3, 45.7, 18.6, 18.6, "b"], ["fill", -124.3, 65.7, 18.6, 18.6, "b"], ["fill", -124.3, 85.7, 18.6, 18.6, "b"], ["fill", -124.3, 105.7, 18.6, 18.6, "b"], ["fill", -104.3, 25.7, 18.6, 18.6, "b"], ["fill", -104.3, 45.7, 18.6, 18.6, "b"], ["fill", -104.3, 65.7, 18.6, 18.6, "b"], ["fill", -104.3, 85.7, 18.6, 18.6, "b"], ["fill", -104.3, 105.7, 18.6, 18.6, "b"], ["fill", -104.3, 125.7, 18.6, 18.6, "b"], ["fill", -84.3, 25.7, 18.6, 18.6, "b"], ["fill", -84.3, 45.7, 18.6, 18.6, "b"], ["fill", -84.3, 65.7, 18.6, 18.6, "b"], ["fill", -84.3, 85.7, 18.6, 18.6, "b"], ["fill", -84.3, 105.7, 18.6, 18.6, "b"], ["fill", -84.3, 125.7, 18.6, 18.6, "b"], ["fill", -64.3, 45.7, 18.6, 18.6, "b"], ["fill", -64.3, 65.7, 18.6, 18.6, "b"], ["fill", -64.3, 85.7, 18.6, 18.6, "b"], ["fill", -64.3, 105.7, 18.6, 18.6, "b"], ["fill", -44.3, 65.7, 18.6, 18.6, "b"], ["fill", -44.3, 85.7, 18.6, 18.6, "b"], ["t", -85, 172, "cubes", "k", 22], ["t", 85, 172, "real ball", "k", 22]], "crop": [-176, -2, 352, 190]}],
+    ["Put the cubes inside a clear ball. Look for gaps.", {"k": "own", "marks": [["fill", 25.7, 65.7, 18.6, 18.6, "b"], ["fill", 25.7, 85.7, 18.6, 18.6, "b"], ["fill", 45.7, 45.7, 18.6, 18.6, "b"], ["fill", 45.7, 65.7, 18.6, 18.6, "b"], ["fill", 45.7, 85.7, 18.6, 18.6, "b"], ["fill", 45.7, 105.7, 18.6, 18.6, "b"], ["fill", 65.7, 25.7, 18.6, 18.6, "b"], ["fill", 65.7, 45.7, 18.6, 18.6, "b"], ["fill", 65.7, 65.7, 18.6, 18.6, "b"], ["fill", 65.7, 85.7, 18.6, 18.6, "b"], ["fill", 65.7, 105.7, 18.6, 18.6, "b"], ["fill", 65.7, 125.7, 18.6, 18.6, "b"], ["fill", 85.7, 25.7, 18.6, 18.6, "b"], ["fill", 85.7, 45.7, 18.6, 18.6, "b"], ["fill", 85.7, 65.7, 18.6, 18.6, "b"], ["fill", 85.7, 85.7, 18.6, 18.6, "b"], ["fill", 85.7, 105.7, 18.6, 18.6, "b"], ["fill", 85.7, 125.7, 18.6, 18.6, "b"], ["fill", 105.7, 45.7, 18.6, 18.6, "b"], ["fill", 105.7, 65.7, 18.6, 18.6, "b"], ["fill", 105.7, 85.7, 18.6, 18.6, "b"], ["fill", 105.7, 105.7, 18.6, 18.6, "b"], ["fill", 125.7, 65.7, 18.6, 18.6, "b"], ["fill", 125.7, 85.7, 18.6, 18.6, "b"], ["arrow", 4, 14, 26, 34, "r"], ["t", -4, 8, "gap", "r", 25], ["arrow", 166, 14, 144, 34, "r"], ["t", 174, 8, "gap", "r", 25]], "crop": [-40, -6, 250, 176]}]
+   ],
+   "see": [
+    ["Look at the sphere. It is round all over. It has no flat sides.", {"k": "own", "marks": []}],
+    ["Draw cubes in the sphere, from the front. The cubes must stay inside.", {"k": "own", "marks": [["fill", 25.7, 65.7, 18.6, 18.6, "b"], ["fill", 25.7, 85.7, 18.6, 18.6, "b"], ["fill", 45.7, 45.7, 18.6, 18.6, "b"], ["fill", 45.7, 65.7, 18.6, 18.6, "b"], ["fill", 45.7, 85.7, 18.6, 18.6, "b"], ["fill", 45.7, 105.7, 18.6, 18.6, "b"], ["fill", 65.7, 25.7, 18.6, 18.6, "b"], ["fill", 65.7, 45.7, 18.6, 18.6, "b"], ["fill", 65.7, 65.7, 18.6, 18.6, "b"], ["fill", 65.7, 85.7, 18.6, 18.6, "b"], ["fill", 65.7, 105.7, 18.6, 18.6, "b"], ["fill", 65.7, 125.7, 18.6, 18.6, "b"], ["fill", 85.7, 25.7, 18.6, 18.6, "b"], ["fill", 85.7, 45.7, 18.6, 18.6, "b"], ["fill", 85.7, 65.7, 18.6, 18.6, "b"], ["fill", 85.7, 85.7, 18.6, 18.6, "b"], ["fill", 85.7, 105.7, 18.6, 18.6, "b"], ["fill", 85.7, 125.7, 18.6, 18.6, "b"], ["fill", 105.7, 45.7, 18.6, 18.6, "b"], ["fill", 105.7, 65.7, 18.6, 18.6, "b"], ["fill", 105.7, 85.7, 18.6, 18.6, "b"], ["fill", 105.7, 105.7, 18.6, 18.6, "b"], ["fill", 125.7, 65.7, 18.6, 18.6, "b"], ["fill", 125.7, 85.7, 18.6, 18.6, "b"]], "crop": [-40, -6, 250, 176]}],
+    ["Look at the round edge. Do the cubes fill all of the sphere?", {"k": "own", "marks": [["fill", 25.7, 65.7, 18.6, 18.6, "b"], ["fill", 25.7, 85.7, 18.6, 18.6, "b"], ["fill", 45.7, 45.7, 18.6, 18.6, "b"], ["fill", 45.7, 65.7, 18.6, 18.6, "b"], ["fill", 45.7, 85.7, 18.6, 18.6, "b"], ["fill", 45.7, 105.7, 18.6, 18.6, "b"], ["fill", 65.7, 25.7, 18.6, 18.6, "b"], ["fill", 65.7, 45.7, 18.6, 18.6, "b"], ["fill", 65.7, 65.7, 18.6, 18.6, "b"], ["fill", 65.7, 85.7, 18.6, 18.6, "b"], ["fill", 65.7, 105.7, 18.6, 18.6, "b"], ["fill", 65.7, 125.7, 18.6, 18.6, "b"], ["fill", 85.7, 25.7, 18.6, 18.6, "b"], ["fill", 85.7, 45.7, 18.6, 18.6, "b"], ["fill", 85.7, 65.7, 18.6, 18.6, "b"], ["fill", 85.7, 85.7, 18.6, 18.6, "b"], ["fill", 85.7, 105.7, 18.6, 18.6, "b"], ["fill", 85.7, 125.7, 18.6, 18.6, "b"], ["fill", 105.7, 45.7, 18.6, 18.6, "b"], ["fill", 105.7, 65.7, 18.6, 18.6, "b"], ["fill", 105.7, 85.7, 18.6, 18.6, "b"], ["fill", 105.7, 105.7, 18.6, 18.6, "b"], ["fill", 125.7, 65.7, 18.6, 18.6, "b"], ["fill", 125.7, 85.7, 18.6, 18.6, "b"], ["arrow", 4, 14, 26, 34, "r"], ["t", -4, 8, "gap", "r", 25], ["arrow", 166, 14, 144, 34, "r"], ["t", 174, 8, "gap", "r", 25]], "crop": [-40, -6, 250, 176]}],
+    ["So decide: can the volume be exactly 30 cubes? Circle True or False.", [{"k": "own", "marks": [["fill", 25.7, 65.7, 18.6, 18.6, "b"], ["fill", 25.7, 85.7, 18.6, 18.6, "b"], ["fill", 45.7, 45.7, 18.6, 18.6, "b"], ["fill", 45.7, 65.7, 18.6, 18.6, "b"], ["fill", 45.7, 85.7, 18.6, 18.6, "b"], ["fill", 45.7, 105.7, 18.6, 18.6, "b"], ["fill", 65.7, 25.7, 18.6, 18.6, "b"], ["fill", 65.7, 45.7, 18.6, 18.6, "b"], ["fill", 65.7, 65.7, 18.6, 18.6, "b"], ["fill", 65.7, 85.7, 18.6, 18.6, "b"], ["fill", 65.7, 105.7, 18.6, 18.6, "b"], ["fill", 65.7, 125.7, 18.6, 18.6, "b"], ["fill", 85.7, 25.7, 18.6, 18.6, "b"], ["fill", 85.7, 45.7, 18.6, 18.6, "b"], ["fill", 85.7, 65.7, 18.6, 18.6, "b"], ["fill", 85.7, 85.7, 18.6, 18.6, "b"], ["fill", 85.7, 105.7, 18.6, 18.6, "b"], ["fill", 85.7, 125.7, 18.6, 18.6, "b"], ["fill", 105.7, 45.7, 18.6, 18.6, "b"], ["fill", 105.7, 65.7, 18.6, 18.6, "b"], ["fill", 105.7, 85.7, 18.6, 18.6, "b"], ["fill", 105.7, 105.7, 18.6, 18.6, "b"], ["fill", 125.7, 65.7, 18.6, 18.6, "b"], ["fill", 125.7, 85.7, 18.6, 18.6, "b"], ["arrow", 4, 14, 26, 34, "r"], ["t", -4, 8, "gap", "r", 25], ["arrow", 166, 14, 144, 34, "r"], ["t", 174, 8, "gap", "r", 25]], "crop": [-40, -6, 250, 176], "h": 280}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why the real volume is not exactly 40 cm³.",
+  "steps": [
+   "Cubes have flat sides. The can is round.",
+   "The cubes cannot fill the round edge.",
+   "The empty spaces are part of the can too.",
+   "So the cubes leave gaps. The volume is about 40 cm³, a little more than 40."
+  ],
+  "why": "Gaps have volume too. We count only the cubes, and the answer is an estimate.",
+  "say": [
+   "The can is round.",
+   "The cubes leave gaps.",
+   "The volume is about 40."
+  ],
+  "answer": "The cubes leave gaps. The volume is about 40 cm³ (a little more than 40).",
+  "pic": {
+   "fp": "19iout4",
+   "make": [
+    ["Take a can. Put 1 layer of cubes in it. 10 cubes fit. Look from above.", [{"k": "own", "marks": [], "crop": [-20, -4, 200, 176], "h": 130}, {"k": "own", "marks": [["fill", -60, -10, 300, 200, "w"], ["path", "M8,85 A72,72 0 1 0 152,85 A72,72 0 1 0 8,85 Z", "n"], ["fill", 31.2, 36.2, 31.6, 31.6, "b"], ["fill", 64.2, 36.2, 31.6, 31.6, "b"], ["fill", 97.2, 36.2, 31.6, 31.6, "b"], ["fill", 14.7, 69.2, 31.6, 31.6, "b"], ["fill", 47.7, 69.2, 31.6, 31.6, "b"], ["fill", 80.7, 69.2, 31.6, 31.6, "b"], ["fill", 113.7, 69.2, 31.6, 31.6, "b"], ["fill", 31.2, 102.2, 31.6, 31.6, "b"], ["fill", 64.2, 102.2, 31.6, 31.6, "b"], ["fill", 97.2, 102.2, 31.6, 31.6, "b"]], "crop": [-60, -6, 280, 182], "h": 250}]],
+    ["Put in 4 layers of 10 cubes. This is 40 cubes. Look at the round edge.", {"k": "own", "marks": [["fill", -60, -10, 300, 200, "w"], ["path", "M8,85 A72,72 0 1 0 152,85 A72,72 0 1 0 8,85 Z", "n"], ["fill", 31.2, 36.2, 31.6, 31.6, "b"], ["fill", 64.2, 36.2, 31.6, 31.6, "b"], ["fill", 97.2, 36.2, 31.6, 31.6, "b"], ["fill", 14.7, 69.2, 31.6, 31.6, "b"], ["fill", 47.7, 69.2, 31.6, 31.6, "b"], ["fill", 80.7, 69.2, 31.6, 31.6, "b"], ["fill", 113.7, 69.2, 31.6, 31.6, "b"], ["fill", 31.2, 102.2, 31.6, 31.6, "b"], ["fill", 64.2, 102.2, 31.6, 31.6, "b"], ["fill", 97.2, 102.2, 31.6, 31.6, "b"], ["t", 80, 85, "4 layers", "k", 28]], "crop": [-60, -6, 280, 182]}],
+    ["Pour rice in the can. It goes where there are no cubes. What did the cubes leave?", {"k": "own", "marks": [["fill", -60, -10, 300, 200, "w"], ["path", "M8,85 A72,72 0 1 0 152,85 A72,72 0 1 0 8,85 Z", "n"], ["fill", 31.2, 36.2, 31.6, 31.6, "b"], ["fill", 64.2, 36.2, 31.6, 31.6, "b"], ["fill", 97.2, 36.2, 31.6, 31.6, "b"], ["fill", 14.7, 69.2, 31.6, 31.6, "b"], ["fill", 47.7, 69.2, 31.6, 31.6, "b"], ["fill", 80.7, 69.2, 31.6, 31.6, "b"], ["fill", 113.7, 69.2, 31.6, 31.6, "b"], ["fill", 31.2, 102.2, 31.6, 31.6, "b"], ["fill", 64.2, 102.2, 31.6, 31.6, "b"], ["fill", 97.2, 102.2, 31.6, 31.6, "b"], ["arrow", 0, 24, 20, 42, "r"], ["t", -12, 14, "?", "k", 25], ["arrow", 160, 24, 140, 42, "r"], ["t", 172, 14, "?", "k", 25]], "crop": [-60, -6, 280, 182]}]
+   ],
+   "see": [
+    ["Look at the can. The top is a circle. The side is curved.", {"k": "own", "marks": [["ring", 22, 2, 116, 44]], "crop": [-20, -4, 200, 176]}],
+    ["Look at the can from above. Draw 1 layer of cubes in the circle.", [{"k": "own", "marks": [["ring", 22, 2, 116, 44]], "crop": [-20, -4, 200, 176], "h": 130}, {"k": "own", "marks": [["fill", -60, -10, 300, 200, "w"], ["path", "M8,85 A72,72 0 1 0 152,85 A72,72 0 1 0 8,85 Z", "n"], ["fill", 31.2, 36.2, 31.6, 31.6, "b"], ["fill", 64.2, 36.2, 31.6, 31.6, "b"], ["fill", 97.2, 36.2, 31.6, 31.6, "b"], ["fill", 14.7, 69.2, 31.6, 31.6, "b"], ["fill", 47.7, 69.2, 31.6, 31.6, "b"], ["fill", 80.7, 69.2, 31.6, 31.6, "b"], ["fill", 113.7, 69.2, 31.6, 31.6, "b"], ["fill", 31.2, 102.2, 31.6, 31.6, "b"], ["fill", 64.2, 102.2, 31.6, 31.6, "b"], ["fill", 97.2, 102.2, 31.6, 31.6, "b"]], "crop": [-60, -6, 280, 182], "h": 250}]],
+    ["Look between the cubes and the round edge. What do you see there?", [{"k": "own", "marks": [], "crop": [-20, -4, 200, 176], "h": 130}, {"k": "own", "marks": [["fill", -60, -10, 300, 200, "w"], ["path", "M8,85 A72,72 0 1 0 152,85 A72,72 0 1 0 8,85 Z", "n"], ["fill", 31.2, 36.2, 31.6, 31.6, "b"], ["fill", 64.2, 36.2, 31.6, 31.6, "b"], ["fill", 97.2, 36.2, 31.6, 31.6, "b"], ["fill", 14.7, 69.2, 31.6, 31.6, "b"], ["fill", 47.7, 69.2, 31.6, 31.6, "b"], ["fill", 80.7, 69.2, 31.6, 31.6, "b"], ["fill", 113.7, 69.2, 31.6, 31.6, "b"], ["fill", 31.2, 102.2, 31.6, 31.6, "b"], ["fill", 64.2, 102.2, 31.6, 31.6, "b"], ["fill", 97.2, 102.2, 31.6, 31.6, "b"], ["arrow", 0, 24, 20, 42, "r"], ["t", -12, 14, "?", "k", 25], ["arrow", 160, 24, 140, 42, "r"], ["t", 172, 14, "?", "k", 25]], "crop": [-60, -6, 280, 182], "h": 250}]],
+    ["So write what the cubes leave. Then write if 40 cm³ is exact or an estimate.", [{"k": "own", "marks": [["fill", -60, -10, 300, 200, "w"], ["path", "M8,85 A72,72 0 1 0 152,85 A72,72 0 1 0 8,85 Z", "n"], ["fill", 31.2, 36.2, 31.6, 31.6, "b"], ["fill", 64.2, 36.2, 31.6, 31.6, "b"], ["fill", 97.2, 36.2, 31.6, 31.6, "b"], ["fill", 14.7, 69.2, 31.6, 31.6, "b"], ["fill", 47.7, 69.2, 31.6, 31.6, "b"], ["fill", 80.7, 69.2, 31.6, 31.6, "b"], ["fill", 113.7, 69.2, 31.6, 31.6, "b"], ["fill", 31.2, 102.2, 31.6, 31.6, "b"], ["fill", 64.2, 102.2, 31.6, 31.6, "b"], ["fill", 97.2, 102.2, 31.6, 31.6, "b"]], "crop": [-60, -6, 280, 182], "h": 230}, {"k": "eq", "rows": ["The cubes leave ? .", "The volume is ? 40 cm³."], "size": 28}]]
+   ]
+  },
+  "fill": ["gaps", "about"]
+ },
+ "youdo-2": {
+  "goal": "We decide: which solid we can only estimate with cubes.",
+  "steps": [
+   "A has flat sides and square corners. Cubes fill it exactly.",
+   "B has flat sides and square corners. Cubes fill it exactly.",
+   "The can has a curved side. Cubes leave gaps.",
+   "So circle C. We can only estimate its volume."
+  ],
+  "why": "Cubes leave gaps at a curved side. Then the number of cubes is an estimate.",
+  "say": [
+   "Look for a curved side.",
+   "Cubes leave gaps there.",
+   "The answer is C."
+  ],
+  "answer": "C, the can. It has a curved side. Cubes leave gaps.",
+  "pic": {
+   "fp": "ti4nfd",
+   "make": [
+    ["Fill box A with cubes, 1 layer at a time. Each layer fits with no gaps.", {"k": "box", "l": 3, "w": 3, "h": 3, "cubes": true, "fill": 1, "t": "A"}],
+    ["Fill box B with cubes. Does each layer fit?", {"k": "box", "l": 4, "w": 2, "h": 2, "cubes": true, "fill": 1, "t": "B"}],
+    ["Put cubes in can C. Look from above. Does the layer fit?", {"k": "own", "marks": [["fill", -10, -10, 610, 240, "w"], ["path", "M198,105 A92,92 0 1 0 382,105 A92,92 0 1 0 198,105 Z", "n"], ["fill", 227.7, 42.7, 40.6, 40.6, "b"], ["fill", 269.7, 42.7, 40.6, 40.6, "b"], ["fill", 311.7, 42.7, 40.6, 40.6, "b"], ["fill", 206.7, 84.7, 40.6, 40.6, "b"], ["fill", 248.7, 84.7, 40.6, 40.6, "b"], ["fill", 290.7, 84.7, 40.6, 40.6, "b"], ["fill", 332.7, 84.7, 40.6, 40.6, "b"], ["fill", 227.7, 126.7, 40.6, 40.6, "b"], ["fill", 269.7, 126.7, 40.6, 40.6, "b"], ["fill", 311.7, 126.7, 40.6, 40.6, "b"], ["t", 290, 105, "C", "k", 28]], "crop": [120, 4, 340, 204]}]
+   ],
+   "see": [
+    ["Look at the 3 solids. Which sides are flat? Which sides are curved?", {"k": "own", "marks": [], "crop": [0, 0, 581, 227]}],
+    ["Look at A and B. All sides are flat. Each layer is the same rectangle of cubes.", {"k": "own", "marks": [["ring", 10, 34, 158, 138], ["ring", 206, 54, 166, 118]], "crop": [0, 0, 581, 227]}],
+    ["Trace the edges of C. The top is a circle. The side is curved.", {"k": "own", "marks": [["path", "M445.8,24 V146", "r"], ["path", "M548.2,24 V146", "r"], ["path", "M445.8,24 A51.2,16 0 1 0 548.2,24 A51.2,16 0 1 0 445.8,24 Z", "r"]], "crop": [0, 0, 581, 227]}],
+    ["So circle the solid where cubes leave gaps. Think: does a square corner fit in a curved side?", {"k": "own", "marks": [], "crop": [0, 0, 581, 227]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is the real volume of the can greater or less than 25 cm³?",
+  "steps": [
+   "The cubes are square. The can is round.",
+   "The cubes leave gaps at the round sides of the can.",
+   "The gaps are inside the can too. The can holds more than the 25 cubes.",
+   "So circle greater."
+  ],
+  "why": "The 25 cubes do not fill the gaps, so the can's real volume is more than 25 cm³.",
+  "say": [
+   "The can is round.",
+   "The cubes leave gaps.",
+   "The volume is greater."
+  ],
+  "answer": "Greater. The cubes leave gaps, so the real volume is more than 25 cm³.",
+  "keep": [{"k": "gk", "p": [["opt", ["greater", "less"], {"per": 4}]]}, {"k": "shape", "shapes": [{"reg": 24, "grid": true, "t": "the can from the top"}]}, [{"k": "shape", "shapes": [{"reg": 24, "grid": true, "t": "the can from the top"}]}, {"k": "gk", "p": [["eq", "cubes leave gaps", 34]]}], [{"k": "shape", "shapes": [{"reg": 24, "grid": true, "t": "the can from the top"}]}, {"k": "gk", "p": [["eq", "can > 25 cm³", 34]]}], [{"k": "shape", "shapes": [{"reg": 24, "grid": true, "t": "the can from the top"}]}, {"k": "gk", "p": [["opt", [["greater", "now"], "less"], {"per": 2}]]}]]
  }
 }

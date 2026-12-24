@@ -49,16 +49,17 @@
  "warm-2": {
   "goal": "We find: 6,750 rounded to the nearest 1,000.",
   "steps": [
-   "6,750 is between 6,000 and 7,000.",
-   "Mark halfway: 6,500.",
-   "6,750 is after halfway.",
-   "6,750 is nearer 7,000 than 6,000.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 thousands and 1 more is how many? || 7 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 6,750 rounds to 7,000."
   ],
   "why": "6,750 is after halfway, 6,500, so it is nearer 7,000.",
   "say": [
-   "6,750 is between 6,000 and 7,000.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "6,750 rounds to 7,000."
   ],
   "answer": "6,750 rounds to 7,000."
@@ -66,50 +67,48 @@
  "exit-0": {
   "goal": "We find: the simplest sentence for 6 red and 3 yellow.",
   "steps": [
-   "Draw a ratio table: 6 red, 3 yellow.",
-   "6 and 3 can both be divided by 3. ÷ 3.",
-   "Red: 6 ÷ 3 = 2. Yellow: 3 ÷ 3 = 1.",
-   "So for every 2 red, there is 1 yellow."
+   "Draw the 6 red and 3 yellow in a row.",
+   "6 and 3 can both be divided by 3. Ring 3 equal groups.",
+   "Look at 1 group. Count the red and the yellow.",
+   "So 6 ÷ 3 = 2 and 3 ÷ 3 = 1: for every 2 red, there is 1 yellow."
   ],
-  "why": "We divide both numbers by the same number, so the ratio stays the same.",
+  "why": "6 and 3 make 3 equal groups of 2 red and 1 yellow.",
   "say": [
-   "Divide both by 3.",
-   "6 ÷ 3 = 2.",
-   "3 ÷ 3 = 1.",
+   "Ring 3 equal groups.",
+   "Look at 1 group.",
    "2 red, 1 yellow."
   ],
   "answer": "For every 2 red, there is 1 yellow.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "grid", "x": [0, 10], "y": [-1, 2], "noax": true, "polys": [{"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[0.4, -0.5], [2.6, -0.5], [2.6, 1.7], [0.4, 1.7]], "c": "b"}, {"p": [[3.6, -0.5], [5.800000000000001, -0.5], [5.800000000000001, 1.7], [3.6, 1.7]], "c": "b"}, {"p": [[6.800000000000001, -0.5], [9.0, -0.5], [9.0, 1.7], [6.800000000000001, 1.7]], "c": "b"}, {"p": [[1.92, 0.1], [1.906, 0.209], [1.864, 0.31], [1.797, 0.397], [1.71, 0.464], [1.609, 0.506], [1.5, 0.52], [1.391, 0.506], [1.29, 0.464], [1.203, 0.397], [1.136, 0.31], [1.094, 0.209], [1.08, 0.1], [1.094, -0.009], [1.136, -0.11], [1.203, -0.197], [1.29, -0.264], [1.391, -0.306], [1.5, -0.32], [1.609, -0.306], [1.71, -0.264], [1.797, -0.197], [1.864, -0.11], [1.906, -0.009]], "c": "y"}, {"p": [[1.92, 0.1], [1.906, 0.209], [1.864, 0.31], [1.797, 0.397], [1.71, 0.464], [1.609, 0.506], [1.5, 0.52], [1.391, 0.506], [1.29, 0.464], [1.203, 0.397], [1.136, 0.31], [1.094, 0.209], [1.08, 0.1], [1.094, -0.009], [1.136, -0.11], [1.203, -0.197], [1.29, -0.264], [1.391, -0.306], [1.5, -0.32], [1.609, -0.306], [1.71, -0.264], [1.797, -0.197], [1.864, -0.11], [1.906, -0.009]], "c": "y"}, {"p": [[5.12, 0.1], [5.106, 0.209], [5.064, 0.31], [4.997, 0.397], [4.91, 0.464], [4.809, 0.506], [4.7, 0.52], [4.591, 0.506], [4.49, 0.464], [4.403, 0.397], [4.336, 0.31], [4.294, 0.209], [4.28, 0.1], [4.294, -0.009], [4.336, -0.11], [4.403, -0.197], [4.49, -0.264], [4.591, -0.306], [4.7, -0.32], [4.809, -0.306], [4.91, -0.264], [4.997, -0.197], [5.064, -0.11], [5.106, -0.009]], "c": "y"}, {"p": [[5.12, 0.1], [5.106, 0.209], [5.064, 0.31], [4.997, 0.397], [4.91, 0.464], [4.809, 0.506], [4.7, 0.52], [4.591, 0.506], [4.49, 0.464], [4.403, 0.397], [4.336, 0.31], [4.294, 0.209], [4.28, 0.1], [4.294, -0.009], [4.336, -0.11], [4.403, -0.197], [4.49, -0.264], [4.591, -0.306], [4.7, -0.32], [4.809, -0.306], [4.91, -0.264], [4.997, -0.197], [5.064, -0.11], [5.106, -0.009]], "c": "y"}, {"p": [[8.32, 0.1], [8.306, 0.209], [8.264, 0.31], [8.197, 0.397], [8.11, 0.464], [8.009, 0.506], [7.9, 0.52], [7.791, 0.506], [7.69, 0.464], [7.603, 0.397], [7.536, 0.31], [7.494, 0.209], [7.48, 0.1], [7.494, -0.009], [7.536, -0.11], [7.603, -0.197], [7.69, -0.264], [7.791, -0.306], [7.9, -0.32], [8.009, -0.306], [8.11, -0.264], [8.197, -0.197], [8.264, -0.11], [8.306, -0.009]], "c": "y"}, {"p": [[8.32, 0.1], [8.306, 0.209], [8.264, 0.31], [8.197, 0.397], [8.11, 0.464], [8.009, 0.506], [7.9, 0.52], [7.791, 0.506], [7.69, 0.464], [7.603, 0.397], [7.536, 0.31], [7.494, 0.209], [7.48, 0.1], [7.494, -0.009], [7.536, -0.11], [7.603, -0.197], [7.69, -0.264], [7.791, -0.306], [7.9, -0.32], [8.009, -0.306], [8.11, -0.264], [8.197, -0.197], [8.264, -0.11], [8.306, -0.009]], "c": "y"}], "cir": [[1.0, 1.1, 0.42, "r"], [2.0, 1.1, 0.42, "r"], [4.2, 1.1, 0.42, "r"], [5.2, 1.1, 0.42, "r"], [7.4, 1.1, 0.42, "r"], [8.4, 1.1, 0.42, "r"]], "pts": []}, {"k": "gk", "p": [["t", "3 equal groups", "k", 28]]}], [{"k": "grid", "x": [0, 10], "y": [-1, 2], "noax": true, "polys": [{"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[0.4, -0.5], [2.6, -0.5], [2.6, 1.7], [0.4, 1.7]], "c": "b"}, {"p": [[1.92, 0.1], [1.906, 0.209], [1.864, 0.31], [1.797, 0.397], [1.71, 0.464], [1.609, 0.506], [1.5, 0.52], [1.391, 0.506], [1.29, 0.464], [1.203, 0.397], [1.136, 0.31], [1.094, 0.209], [1.08, 0.1], [1.094, -0.009], [1.136, -0.11], [1.203, -0.197], [1.29, -0.264], [1.391, -0.306], [1.5, -0.32], [1.609, -0.306], [1.71, -0.264], [1.797, -0.197], [1.864, -0.11], [1.906, -0.009]], "c": "y"}, {"p": [[1.92, 0.1], [1.906, 0.209], [1.864, 0.31], [1.797, 0.397], [1.71, 0.464], [1.609, 0.506], [1.5, 0.52], [1.391, 0.506], [1.29, 0.464], [1.203, 0.397], [1.136, 0.31], [1.094, 0.209], [1.08, 0.1], [1.094, -0.009], [1.136, -0.11], [1.203, -0.197], [1.29, -0.264], [1.391, -0.306], [1.5, -0.32], [1.609, -0.306], [1.71, -0.264], [1.797, -0.197], [1.864, -0.11], [1.906, -0.009]], "c": "y"}, {"p": [[5.12, 0.1], [5.106, 0.209], [5.064, 0.31], [4.997, 0.397], [4.91, 0.464], [4.809, 0.506], [4.7, 0.52], [4.591, 0.506], [4.49, 0.464], [4.403, 0.397], [4.336, 0.31], [4.294, 0.209], [4.28, 0.1], [4.294, -0.009], [4.336, -0.11], [4.403, -0.197], [4.49, -0.264], [4.591, -0.306], [4.7, -0.32], [4.809, -0.306], [4.91, -0.264], [4.997, -0.197], [5.064, -0.11], [5.106, -0.009]], "c": "y"}, {"p": [[5.12, 0.1], [5.106, 0.209], [5.064, 0.31], [4.997, 0.397], [4.91, 0.464], [4.809, 0.506], [4.7, 0.52], [4.591, 0.506], [4.49, 0.464], [4.403, 0.397], [4.336, 0.31], [4.294, 0.209], [4.28, 0.1], [4.294, -0.009], [4.336, -0.11], [4.403, -0.197], [4.49, -0.264], [4.591, -0.306], [4.7, -0.32], [4.809, -0.306], [4.91, -0.264], [4.997, -0.197], [5.064, -0.11], [5.106, -0.009]], "c": "y"}, {"p": [[8.32, 0.1], [8.306, 0.209], [8.264, 0.31], [8.197, 0.397], [8.11, 0.464], [8.009, 0.506], [7.9, 0.52], [7.791, 0.506], [7.69, 0.464], [7.603, 0.397], [7.536, 0.31], [7.494, 0.209], [7.48, 0.1], [7.494, -0.009], [7.536, -0.11], [7.603, -0.197], [7.69, -0.264], [7.791, -0.306], [7.9, -0.32], [8.009, -0.306], [8.11, -0.264], [8.197, -0.197], [8.264, -0.11], [8.306, -0.009]], "c": "y"}, {"p": [[8.32, 0.1], [8.306, 0.209], [8.264, 0.31], [8.197, 0.397], [8.11, 0.464], [8.009, 0.506], [7.9, 0.52], [7.791, 0.506], [7.69, 0.464], [7.603, 0.397], [7.536, 0.31], [7.494, 0.209], [7.48, 0.1], [7.494, -0.009], [7.536, -0.11], [7.603, -0.197], [7.69, -0.264], [7.791, -0.306], [7.9, -0.32], [8.009, -0.306], [8.11, -0.264], [8.197, -0.197], [8.264, -0.11], [8.306, -0.009]], "c": "y"}], "cir": [[1.0, 1.1, 0.42, "r"], [2.0, 1.1, 0.42, "r"], [4.2, 1.1, 0.42, "r"], [5.2, 1.1, 0.42, "r"], [7.4, 1.1, 0.42, "r"], [8.4, 1.1, 0.42, "r"]], "pts": []}, {"k": "gk", "p": [["t", "1 group: ? red, ? yellow", "k", 28]]}], [{"k": "grid", "x": [0, 10], "y": [-1, 2], "noax": true, "polys": [{"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[0.4, -0.5], [2.6, -0.5], [2.6, 1.7], [0.4, 1.7]], "c": "b"}, {"p": [[1.92, 0.1], [1.906, 0.209], [1.864, 0.31], [1.797, 0.397], [1.71, 0.464], [1.609, 0.506], [1.5, 0.52], [1.391, 0.506], [1.29, 0.464], [1.203, 0.397], [1.136, 0.31], [1.094, 0.209], [1.08, 0.1], [1.094, -0.009], [1.136, -0.11], [1.203, -0.197], [1.29, -0.264], [1.391, -0.306], [1.5, -0.32], [1.609, -0.306], [1.71, -0.264], [1.797, -0.197], [1.864, -0.11], [1.906, -0.009]], "c": "y"}, {"p": [[1.92, 0.1], [1.906, 0.209], [1.864, 0.31], [1.797, 0.397], [1.71, 0.464], [1.609, 0.506], [1.5, 0.52], [1.391, 0.506], [1.29, 0.464], [1.203, 0.397], [1.136, 0.31], [1.094, 0.209], [1.08, 0.1], [1.094, -0.009], [1.136, -0.11], [1.203, -0.197], [1.29, -0.264], [1.391, -0.306], [1.5, -0.32], [1.609, -0.306], [1.71, -0.264], [1.797, -0.197], [1.864, -0.11], [1.906, -0.009]], "c": "y"}, {"p": [[5.12, 0.1], [5.106, 0.209], [5.064, 0.31], [4.997, 0.397], [4.91, 0.464], [4.809, 0.506], [4.7, 0.52], [4.591, 0.506], [4.49, 0.464], [4.403, 0.397], [4.336, 0.31], [4.294, 0.209], [4.28, 0.1], [4.294, -0.009], [4.336, -0.11], [4.403, -0.197], [4.49, -0.264], [4.591, -0.306], [4.7, -0.32], [4.809, -0.306], [4.91, -0.264], [4.997, -0.197], [5.064, -0.11], [5.106, -0.009]], "c": "y"}, {"p": [[5.12, 0.1], [5.106, 0.209], [5.064, 0.31], [4.997, 0.397], [4.91, 0.464], [4.809, 0.506], [4.7, 0.52], [4.591, 0.506], [4.49, 0.464], [4.403, 0.397], [4.336, 0.31], [4.294, 0.209], [4.28, 0.1], [4.294, -0.009], [4.336, -0.11], [4.403, -0.197], [4.49, -0.264], [4.591, -0.306], [4.7, -0.32], [4.809, -0.306], [4.91, -0.264], [4.997, -0.197], [5.064, -0.11], [5.106, -0.009]], "c": "y"}, {"p": [[8.32, 0.1], [8.306, 0.209], [8.264, 0.31], [8.197, 0.397], [8.11, 0.464], [8.009, 0.506], [7.9, 0.52], [7.791, 0.506], [7.69, 0.464], [7.603, 0.397], [7.536, 0.31], [7.494, 0.209], [7.48, 0.1], [7.494, -0.009], [7.536, -0.11], [7.603, -0.197], [7.69, -0.264], [7.791, -0.306], [7.9, -0.32], [8.009, -0.306], [8.11, -0.264], [8.197, -0.197], [8.264, -0.11], [8.306, -0.009]], "c": "y"}, {"p": [[8.32, 0.1], [8.306, 0.209], [8.264, 0.31], [8.197, 0.397], [8.11, 0.464], [8.009, 0.506], [7.9, 0.52], [7.791, 0.506], [7.69, 0.464], [7.603, 0.397], [7.536, 0.31], [7.494, 0.209], [7.48, 0.1], [7.494, -0.009], [7.536, -0.11], [7.603, -0.197], [7.69, -0.264], [7.791, -0.306], [7.9, -0.32], [8.009, -0.306], [8.11, -0.264], [8.197, -0.197], [8.264, -0.11], [8.306, -0.009]], "c": "y"}], "cir": [[1.0, 1.1, 0.42, "r"], [2.0, 1.1, 0.42, "r"], [4.2, 1.1, 0.42, "r"], [5.2, 1.1, 0.42, "r"], [7.4, 1.1, 0.42, "r"], [8.4, 1.1, 0.42, "r"]], "pts": []}, {"k": "gk", "p": [["eq", "6 ÷ 3 = {b:2}   3 ÷ 3 = {b:1}", 36], ["eq", "{b:2} red, {b:1} yellow", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: 2 sentences for 4 apples and 2 pears.",
   "steps": [
    "Draw 4 apples and 2 pears in 2 rows.",
-   "Apples first: for every 4 apples, there are 2 pears.",
-   "Pears first: for every 2 pears, there are 4 apples.",
-   "So the ratio can be said 2 ways."
+   "Sentence 1: the apples first.",
+   "Sentence 2: the pears first.",
+   "So for every 4 apples, there are 2 pears. For every 2 pears, there are 4 apples."
   ],
-  "why": "The order of the words tells which number comes first.",
+  "why": "The same things can be said in either order.",
   "say": [
    "4 apples, 2 pears.",
-   "Say apples first.",
-   "Then say pears first."
+   "Apples first, then pears first."
   ],
   "answer": "For every 4 apples, there are 2 pears. For every 2 pears, there are 4 apples."
  },
  "ido-2": {
   "goal": "We find: the simplest sentence for 12 squares and 6 circles.",
   "steps": [
-   "Draw a ratio table: 12 squares, 6 circles.",
-   "Divide both by 6. ÷ 6.",
-   "Squares: 12 ÷ 6 = 2. Circles: 6 ÷ 6 = 1.",
-   "So for every 2 squares, there is 1 circle."
+   "Draw the 12 squares and 6 circles in a row.",
+   "Divide both by 6. Ring 6 equal groups.",
+   "Look at 1 group. Count the squares and the circles.",
+   "So 12 ÷ 6 = 2 and 6 ÷ 6 = 1: for every 2 squares, there is 1 circle."
   ],
   "why": "12 and 6 make 6 equal groups of 2 squares and 1 circle.",
   "say": [
-   "Divide both by 6.",
-   "12 ÷ 6 = 2.",
-   "6 ÷ 6 = 1.",
+   "Ring 6 equal groups.",
+   "Look at 1 group.",
    "2 squares, 1 circle."
   ],
   "answer": "For every 2 squares, there is 1 circle."
@@ -117,32 +116,498 @@
  "youdo-6": {
   "goal": "We find: the red cubes for 12 green cubes.",
   "steps": [
-   "Draw a ratio table: 1 red cube, 3 green cubes.",
-   "Write 12 under the green cubes. 12 ÷ 3 = 4 groups. × 4.",
-   "Each group has 1 red cube: 1 × 4 = 4.",
-   "So there are 4 red cubes."
+   "Ratio table: 1 red cube, 3 green cubes.",
+   "12 green cubes: how many groups of 3?",
+   "Each group has 1 red cube.",
+   "So 12 ÷ 3 = 4 groups: there are 4 red cubes."
   ],
-  "why": "Each group has 1 red and 3 green, so 12 green make 4 groups.",
+  "why": "Each group of 3 green cubes has 1 red cube.",
   "say": [
-   "Each group: 1 red, 3 green.",
-   "12 ÷ 3 = 4 groups.",
-   "4 red cubes."
+   "1 red for 3 green.",
+   "How many groups of 3?",
+   "4 groups: 4 red cubes."
   ],
-  "answer": "4 red cubes (12 ÷ 3 = 4 groups)"
+  "answer": "4 red cubes"
  },
  "pre-0": {
   "goal": "We find: how many times as many 12 is as 4.",
   "steps": [
-   "Draw a long bar for 12. Draw a bar for 4.",
-   "Count in 4s to 12: 4, 8, 12. That is 3.",
+   "Draw a bar for 4. Under it, draw a long bar for 12.",
+   "How many bars of 4 fit in 12? 12 ÷ 4.",
    "So 12 is 3 times as many as 4."
   ],
-  "why": "4 × 3 = 12.",
+  "why": "The long bar is made of equal bars of 4. We count them.",
   "say": [
-   "Times as many means multiply.",
-   "4 × 3 = 12.",
+   "How many 4s fit in 12?",
+   "12 ÷ 4 = 3.",
    "12 is 3 times as many."
   ],
-  "answer": "12 is 3 times as many as 4."
+  "answer": "12 is 3 times as many as 4.",
+  "keep": [-1, -1, {"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"parts": [[4, "4", "r"], [4, "4", "r"], [4, "4", "r"]], "under": [[0, 2, "3 times"]]}]}]
+ },
+ "exit-1": {
+  "goal": "We find: the red cube in 1 group, then the red cubes for 30 green cubes.",
+  "steps": [
+   "Ratio table: for every 1 red cube, there are 5 green cubes.",
+   "Write 30 in the green column. How many groups of 5 make 30?",
+   "Put the 30 green cubes in groups of 5. Each group needs 1 red cube.",
+   "So 30 ÷ 5 = 6 groups. There are 6 red cubes."
+  ],
+  "why": "Each group of 5 green cubes has 1 red cube.",
+  "say": [
+   "1 red for 5 green.",
+   "How many groups of 5?",
+   "6 groups: 6 red cubes."
+  ],
+  "answer": "For every 1 red cube, there are 5 green cubes. There are 6 red cubes.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["red cubes", "green cubes"], "rows": [["1", "5"]]}, [{"k": "tab", "head": ["red cubes", "green cubes"], "rows": [["1", "5"], ["?", "30"]]}, {"k": "eq", "rows": ["5 × ? = 30"], "size": 36}], [{"k": "grid", "x": [0, 10], "y": [-1, 2], "noax": true, "polys": [{"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[0.3, -0.3], [2.5, -0.3], [2.5, 2], [0.3, 2]], "c": "w"}, {"p": [[0.6, 0], [1.1, 0], [1.1, 0.5], [0.6, 0.5]], "c": "g"}, {"p": [[1.2, 0], [1.7, 0], [1.7, 0.5], [1.2, 0.5]], "c": "g"}, {"p": [[1.7999999999999998, 0], [2.3, 0], [2.3, 0.5], [1.7999999999999998, 0.5]], "c": "g"}, {"p": [[2.8000000000000003, -0.3], [5.0, -0.3], [5.0, 2], [2.8000000000000003, 2]], "c": "w"}, {"p": [[3.1, 0], [3.6, 0], [3.6, 0.5], [3.1, 0.5]], "c": "g"}, {"p": [[3.7, 0], [4.2, 0], [4.2, 0.5], [3.7, 0.5]], "c": "g"}, {"p": [[4.3, 0], [4.8, 0], [4.8, 0.5], [4.3, 0.5]], "c": "g"}, {"p": [[5.3, -0.3], [7.5, -0.3], [7.5, 2], [5.3, 2]], "c": "w"}, {"p": [[5.6, 0], [6.1, 0], [6.1, 0.5], [5.6, 0.5]], "c": "g"}, {"p": [[6.199999999999999, 0], [6.699999999999999, 0], [6.699999999999999, 0.5], [6.199999999999999, 0.5]], "c": "g"}, {"p": [[6.8, 0], [7.3, 0], [7.3, 0.5], [6.8, 0.5]], "c": "g"}, {"p": [[7.8, -0.3], [10.0, -0.3], [10.0, 2], [7.8, 2]], "c": "w"}, {"p": [[8.1, 0], [8.6, 0], [8.6, 0.5], [8.1, 0.5]], "c": "g"}, {"p": [[8.7, 0], [9.2, 0], [9.2, 0.5], [8.7, 0.5]], "c": "g"}, {"p": [[9.299999999999999, 0], [9.799999999999999, 0], [9.799999999999999, 0.5], [9.299999999999999, 0.5]], "c": "g"}], "cir": [], "pts": []}, {"k": "eq", "rows": ["30 ÷ 5 = ?"], "size": 36}], [{"k": "grid", "x": [0, 10], "y": [-1, 2], "noax": true, "polys": [{"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[-5, -6], [15, -6], [15, 7], [-5, 7]], "c": "w"}, {"p": [[0.3, -0.3], [2.5, -0.3], [2.5, 2], [0.3, 2]], "c": "w"}, {"p": [[0.6, 0], [1.1, 0], [1.1, 0.5], [0.6, 0.5]], "c": "g"}, {"p": [[1.2, 0], [1.7, 0], [1.7, 0.5], [1.2, 0.5]], "c": "g"}, {"p": [[1.7999999999999998, 0], [2.3, 0], [2.3, 0.5], [1.7999999999999998, 0.5]], "c": "g"}, {"p": [[1.2, 1.1], [1.7000000000000002, 1.1], [1.7000000000000002, 1.6], [1.2, 1.6]], "c": "r"}, {"p": [[2.8000000000000003, -0.3], [5.0, -0.3], [5.0, 2], [2.8000000000000003, 2]], "c": "w"}, {"p": [[3.1, 0], [3.6, 0], [3.6, 0.5], [3.1, 0.5]], "c": "g"}, {"p": [[3.7, 0], [4.2, 0], [4.2, 0.5], [3.7, 0.5]], "c": "g"}, {"p": [[4.3, 0], [4.8, 0], [4.8, 0.5], [4.3, 0.5]], "c": "g"}, {"p": [[3.7, 1.1], [4.2, 1.1], [4.2, 1.6], [3.7, 1.6]], "c": "r"}, {"p": [[5.3, -0.3], [7.5, -0.3], [7.5, 2], [5.3, 2]], "c": "w"}, {"p": [[5.6, 0], [6.1, 0], [6.1, 0.5], [5.6, 0.5]], "c": "g"}, {"p": [[6.199999999999999, 0], [6.699999999999999, 0], [6.699999999999999, 0.5], [6.199999999999999, 0.5]], "c": "g"}, {"p": [[6.8, 0], [7.3, 0], [7.3, 0.5], [6.8, 0.5]], "c": "g"}, {"p": [[6.199999999999999, 1.1], [6.699999999999999, 1.1], [6.699999999999999, 1.6], [6.199999999999999, 1.6]], "c": "r"}, {"p": [[7.8, -0.3], [10.0, -0.3], [10.0, 2], [7.8, 2]], "c": "w"}, {"p": [[8.1, 0], [8.6, 0], [8.6, 0.5], [8.1, 0.5]], "c": "g"}, {"p": [[8.7, 0], [9.2, 0], [9.2, 0.5], [8.7, 0.5]], "c": "g"}, {"p": [[9.299999999999999, 0], [9.799999999999999, 0], [9.799999999999999, 0.5], [9.299999999999999, 0.5]], "c": "g"}, {"p": [[8.7, 1.1], [9.2, 1.1], [9.2, 1.6], [8.7, 1.6]], "c": "r"}], "cir": [], "pts": []}, {"k": "gk", "p": [["eq", "30 ÷ 5 = {b:6} red cubes", 36]]}]]
+ },
+ "warm-1": {
+  "goal": "We find: how many degrees the 3 angles of a triangle make.",
+  "steps": [
+   "Put the 3 angles of a triangle side by side.",
+   "They make a straight line. A straight line is a half turn.",
+   "So the 3 angles add up to 180°."
+  ],
+  "why": "The 3 angles of every triangle fit on a straight line.",
+  "say": [
+   "The 3 angles make a line.",
+   "A straight line is 180°."
+  ],
+  "answer": "A triangle's angles add up to 180 degrees.",
+  "pic": {
+   "fp": "1c6scu4",
+   "see": [
+    ["Draw a triangle on paper. Name the 3 angles a, b and c.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [2.4456224072877144, 4.235942265551227]], "ang": ["a", "b", "c"], "c": "y"}]}],
+    ["Tear off the 3 corners. Put them side by side. They fit on a straight line.", {"k": "angle", "parts": [[60, "a", "o"], [70, "c", "g"], [50, "b", "p"]], "turn": 180}],
+    ["So write how many degrees a straight line is.", [{"k": "angle", "parts": [[60, "a", "o"], [70, "c", "g"], [50, "b", "p"]], "turn": 180}, {"k": "eq", "rows": ["a + b + c = ?"]}]]
+   ]
+  },
+  "fill": ["180"]
+ },
+ "youdo-5": {
+  "goal": "We decide: are there 2 purple for every 1 green?",
+  "steps": [
+   "There are 6 green. Make 6 equal groups.",
+   "Green: 6 ÷ 6 = 1 in each group.",
+   "Purple: 12 ÷ 6 = 2 in each group.",
+   "So for every 1 green, there are 2 purple. Dhiyab is right. Circle True."
+  ],
+  "why": "Every group is the same: 2 purple and 1 green.",
+  "say": [
+   "Make 6 equal groups.",
+   "Each group has 1 green.",
+   "Each group has 2 purple."
+  ],
+  "answer": "True. For every 1 green, there are 2 purple.",
+  "pic": {
+   "fp": "5cvxk5",
+   "make": [
+    ["Take 12 purple counters and 6 green counters.", [{"k": "arr", "r": 1, "c": 12, "c1": "p"}, {"k": "arr", "r": 1, "c": 6, "c1": "g"}]],
+    ["Take 1 green counter. Put 2 purple counters over it. Do this for every green.", [{"k": "arr", "r": 2, "c": 6, "c1": "p"}, {"k": "arr", "r": 1, "c": 6, "c1": "g"}]],
+    ["Look at each column. Is it always 2 purple and 1 green? Is any counter left over?", [{"k": "arr", "r": 2, "c": 6, "c1": "p", "hc": [0]}, {"k": "arr", "r": 1, "c": 6, "c1": "g", "hc": [0]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 12 purple and 6 green.", {"k": "story", "nums": ["12 purple", "6 green"], "q": "Is it 2 purple for every 1 green?"}],
+    ["Draw a bar for each color, to the same scale.", {"k": "bar", "rows": [{"parts": [[12, "12", "p"]], "lab": "purple"}, {"parts": [[6, "6", "g"]], "lab": "green"}]}],
+    ["There are 6 green. Cut each bar into 6 equal parts.", {"k": "bar", "rows": [{"n": [6, 2, "2", "p"], "lab": "purple"}, {"n": [6, 1, "1", "g"], "lab": "green"}]}],
+    ["Look at 1 part of each bar. Compare it with what Dhiyab says.", {"k": "bar", "rows": [{"lab": "purple", "parts": [[2, "2", "p"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "green", "parts": [[1, "1", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["So circle True or False.", {"k": "tab", "head": ["", "True or false?"], "rows": [["For every 1 green, there are 2 purple.", "?"]]}]
+   ]
+  },
+  "fill": [null, "True"]
+ },
+ "youdo-7": {
+  "goal": "We find: the simplest “for every” sentence.",
+  "steps": [
+   "Factors in both 18 and 12: 1, 2, 3, 6.",
+   "The greatest common factor is 6. Divide both numbers by 6.",
+   "So 18 ÷ 6 = 3 and 12 ÷ 6 = 2. For every 3 boys, there are 2 girls."
+  ],
+  "why": "Dividing by the greatest common factor gives the smallest whole numbers.",
+  "say": [
+   "6 divides 18 and 12.",
+   "For every 3 boys,",
+   "there are 2 girls."
+  ],
+  "answer": "For every 3 boys, there are 2 girls.",
+  "pic": {
+   "fp": "w0wkk7",
+   "make": [
+    ["Take 18 blue counters for the boys and 12 red counters for the girls.", [{"k": "arr", "r": 1, "c": 18, "c1": "b"}, {"k": "arr", "r": 1, "c": 12, "c1": "r"}]],
+    ["Make 2 equal groups. Each group has 9 boys and 6 girls. Can we make smaller groups?", [{"k": "arr", "r": 2, "c": 9, "c1": "b", "hr": [0]}, {"k": "arr", "r": 2, "c": 6, "c1": "r", "hr": [0]}]],
+    ["Make 6 equal groups, one in each column. Look at one group. Count its boys and girls.", [{"k": "arr", "r": 3, "c": 6, "c1": "b", "hc": [0]}, {"k": "arr", "r": 2, "c": 6, "c1": "r", "hc": [0]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 18 boys and 12 girls.", {"k": "story", "nums": ["18 boys", "12 girls"], "q": "What is the simplest “for every” sentence?"}],
+    ["Write all the factors of 18 and of 12.", {"k": "tab", "rows": [["18", "1", "2", "3", "6", "9", "18"], ["12", "1", "2", "3", "4", "6", "12"]], "first": true}],
+    ["Find the numbers in both rows: 1, 2, 3 and 6. The greatest is 6.", {"+": 1, "ring": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 1], [1, 2], [1, 3], [1, 5]]}],
+    ["Cut each bar into 6 equal parts: 18 ÷ 6 and 12 ÷ 6.", {"k": "bar", "rows": [{"lab": "boys", "parts": [[3, "?", "b"], [3, "", "b"], [3, "", "b"], [3, "", "b"], [3, "", "b"], [3, "", "b"]], "top": "18"}, {"lab": "girls", "parts": [[2, "?", "r"], [2, "", "r"], [2, "", "r"], [2, "", "r"], [2, "", "r"], [2, "", "r"]], "top": "12"}]}],
+    ["So write how many boys and girls are in 1 part.", {"k": "eq", "rows": ["For every ? boys, there are ? girls."]}]
+   ]
+  },
+  "fill": ["3", "2"]
+ },
+ "pre-1": {
+  "goal": "We find: how many groups of 3.",
+  "steps": [
+   "Each ring has 3 dots. It is 1 group.",
+   "Touch each ring. Count the groups.",
+   "So count 1, 2, 3, 4. There are 4 groups of 3."
+  ],
+  "why": "We count the rings, not the dots. Each ring is 1 group.",
+  "say": [
+   "Each ring is 1 group of 3.",
+   "There are 4 groups."
+  ],
+  "answer": "There are 4 groups of 3.",
+  "pic": {
+   "fp": "vgzo3k",
+   "see": [
+    ["Look at the first ring. How many dots are in it?", {"k": "own", "marks": [["path", "M22,6 h124 q16,0 16,16 v28 q0,16 -16,16 h-124 q-16,0 -16,-16 v-28 q0,-16 16,-16 z", "r"]], "crop": [-4, -4, 358, 184]}],
+    ["There are 3 dots. This is 1 group of 3.", {"k": "own", "marks": [["path", "M22,6 h124 q16,0 16,16 v28 q0,16 -16,16 h-124 q-16,0 -16,-16 v-28 q0,-16 16,-16 z", "r"], ["t", 84, 75, "1", "r", 30]], "crop": [-4, -4, 358, 184]}],
+    ["Touch each ring. Count the groups, not the dots: 1, 2 ...", {"k": "own", "marks": [["path", "M204,6 h124 q16,0 16,16 v28 q0,16 -16,16 h-124 q-16,0 -16,-16 v-28 q0,-16 16,-16 z", "r"], ["t", 84, 75, "1", "r", 30], ["t", 266, 75, "2", "r", 30]], "crop": [-4, -4, 358, 184]}],
+    ["So write how many groups of 3 there are.", {"k": "own", "marks": [["t", 84, 75, "1", "r", 30], ["t", 266, 75, "2", "r", 30], ["t", 84, 164, "?", "r", 30], ["t", 266, 164, "?", "r", 30]], "crop": [-4, -4, 358, 184]}]
+   ]
+  },
+  "fill": ["3", "4"]
+ },
+ "ido-1": {
+  "goal": "We find: how many orange there are for every 1 blue.",
+  "steps": [
+   "Look in 1 ring.",
+   "Count the blue: 1.",
+   "Every ring is the same.",
+   "So count the orange: 2. For every 1 blue, there are 2 orange."
+  ],
+  "why": "All the rings have the same number of blue and orange. The ring shows the ratio.",
+  "say": [
+   "1 blue in each ring.",
+   "2 orange in each ring.",
+   "For every 1 blue, 2 orange."
+  ],
+  "answer": "For every 1 blue, there are 2 orange.",
+  "pic": {
+   "fp": "dyo59y",
+   "make": [
+    ["Take 4 blue counters and 8 orange counters.", {"k": "gk", "p": [["cu", [[4, "b"]], {"per": 11}], ["cu", [[8, "o"]], {"per": 11}]]}],
+    ["Look at 1 ring on the card. Put the same counters in cup 1.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[3, "e"]]], ["t", "cup 2", "k", 20]]], ["cu", [[3, "b"]], {"per": 11}], ["cu", [[6, "o"]], {"per": 11}]]}],
+    ["Fill cup 2 the same way. Keep going until no counters are left.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 2", "k", 20]]], ["cu", [[2, "b"]], {"per": 11}], ["cu", [[4, "o"]], {"per": 11}]]}],
+    ["Look in any cup. How many blue? How many orange? Is every cup the same?", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 2", "k", 20]], ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 3", "k", 20]], ["col", ["cu", [[1, "b"], [2, "o"]]], ["t", "cup 4", "k", 20]]], ["t", "? blue    ? orange", "k", 24]]}]
+   ],
+   "see": [
+    ["Look at the rings. Every counter is in a ring.", {"k": "own", "marks": [], "crop": [-90, -4, 482, 306]}],
+    ["Look in the first ring. Count the blue. How many?", {"k": "own", "marks": [["ring", 42, 12, 60, 60]], "crop": [-90, -4, 482, 306]}],
+    ["There is 1 blue. Now count the orange in the same ring. How many?", {"k": "own", "marks": [["ring", 10, 71, 124, 62], ["t", 118, 42.0, "1", "b", 28]], "crop": [-90, -4, 482, 306]}],
+    ["Look at the next ring. Count blue, then orange. Is it the same as the first ring?", {"k": "own", "marks": [["path", "M180,6 h100 q16,0 16,16 v100 q0,16 -16,16 h-100 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-90, -4, 482, 306]}],
+    ["So complete the sentence. Write blue first, then orange.", [{"k": "own", "marks": [["path", "M22,6 h100 q16,0 16,16 v100 q0,16 -16,16 h-100 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-90, -4, 482, 306], "h": 250}, {"k": "eq", "rows": ["every ? blue : ? orange"]}]]
+   ]
+  },
+  "fill": ["1", "2"]
+ },
+ "wedo-0": {
+  "goal": "We find: how many blue there are for every 2 red.",
+  "steps": [
+   "Look in 1 ring.",
+   "Count the red: 2.",
+   "Every ring is the same.",
+   "So count the blue: 3. For every 2 red, there are 3 blue."
+  ],
+  "why": "All the rings have the same number of red and blue. The ring shows the ratio.",
+  "say": [
+   "2 red in each ring.",
+   "3 blue in each ring.",
+   "For every 2 red, 3 blue."
+  ],
+  "answer": "For every 2 red, there are 3 blue.",
+  "pic": {
+   "fp": "1l4bl7q",
+   "make": [
+    ["Take 6 red counters and 9 blue counters.", {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}], ["cu", [[9, "b"]], {"per": 11}]]}],
+    ["Look at 1 ring on the card. Put the same counters in cup 1.", {"k": "gk", "p": [["row", ["col", ["cu", [[2, "r"], [3, "b"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[5, "e"]]], ["t", "cup 2", "k", 20]]], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[6, "b"]], {"per": 11}]]}],
+    ["Fill cup 2 the same way. Keep going until no counters are left.", {"k": "gk", "p": [["row", ["col", ["cu", [[2, "r"], [3, "b"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[2, "r"], [3, "b"]]], ["t", "cup 2", "k", 20]]], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]]}],
+    ["Look in any cup. How many red? How many blue? Is every cup the same?", {"k": "gk", "p": [["row", ["col", ["cu", [[2, "r"], [3, "b"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[2, "r"], [3, "b"]]], ["t", "cup 2", "k", 20]], ["col", ["cu", [[2, "r"], [3, "b"]]], ["t", "cup 3", "k", 20]]], ["t", "? red    ? blue", "k", 24]]}]
+   ],
+   "see": [
+    ["Look at the rings. Every counter is in a ring.", {"k": "own", "marks": [], "crop": [-4, -6, 540, 132]}],
+    ["Look in the first ring. Count the red. How many?", {"k": "own", "marks": [["ring", 36, 12, 97, 48]], "crop": [-4, -6, 540, 132]}],
+    ["There are 2 red. Now count the blue in the same ring. How many?", {"k": "own", "marks": [["ring", 11, 61, 146, 48], ["t", 149, 36.0, "2", "r", 28]], "crop": [-4, -6, 540, 132]}],
+    ["Look at the next ring. Count red, then blue. Is it the same as the first ring?", {"k": "own", "marks": [["path", "M204,6 h124 q16,0 16,16 v76 q0,16 -16,16 h-124 q-16,0 -16,-16 v-76 q0,-16 16,-16 z", "r"]], "crop": [-4, -6, 540, 132]}],
+    ["So complete the sentence. Write red first, then blue.", [{"k": "own", "marks": [["path", "M22,6 h124 q16,0 16,16 v76 q0,16 -16,16 h-124 q-16,0 -16,-16 v-76 q0,-16 16,-16 z", "r"]], "crop": [-4, -6, 540, 132], "h": 250}, {"k": "eq", "rows": ["every ? red : ? blue"]}]]
+   ]
+  },
+  "fill": ["2", "3"]
+ },
+ "youdo-0": {
+  "goal": "We find: how many yellow there are for every 1 red.",
+  "steps": [
+   "Look in 1 ring.",
+   "Count the red: 1.",
+   "Every ring is the same.",
+   "So count the yellow: 3. For every 1 red, there are 3 yellow."
+  ],
+  "why": "All the rings have the same number of red and yellow. The ring shows the ratio.",
+  "say": [
+   "1 red in each ring.",
+   "3 yellow in each ring.",
+   "For every 1 red, 3 yellow."
+  ],
+  "answer": "For every 1 red, there are 3 yellow.",
+  "pic": {
+   "fp": "1ufsrtd",
+   "make": [
+    ["Take 3 red counters and 9 yellow counters.", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["cu", [[9, "y"]], {"per": 11}]]}],
+    ["Look at 1 ring on the card. Put the same counters in cup 1.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "r"], [3, "y"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[4, "e"]]], ["t", "cup 2", "k", 20]]], ["cu", [[2, "r"]], {"per": 11}], ["cu", [[6, "y"]], {"per": 11}]]}],
+    ["Fill cup 2 the same way. Keep going until no counters are left.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "r"], [3, "y"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[1, "r"], [3, "y"]]], ["t", "cup 2", "k", 20]]], ["cu", [[1, "r"]], {"per": 11}], ["cu", [[3, "y"]], {"per": 11}]]}],
+    ["Look in any cup. How many red? How many yellow? Is every cup the same?", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "r"], [3, "y"]]], ["t", "cup 1", "k", 20]], ["col", ["cu", [[1, "r"], [3, "y"]]], ["t", "cup 2", "k", 20]], ["col", ["cu", [[1, "r"], [3, "y"]]], ["t", "cup 3", "k", 20]]], ["t", "? red    ? yellow", "k", 24]]}]
+   ],
+   "see": [
+    ["Look at the rings. Every counter is in a ring.", {"k": "own", "marks": [], "crop": [-4, -4, 648, 154]}],
+    ["Look in the first ring. Count the red. How many?", {"k": "own", "marks": [["ring", 72, 11, 60, 61]], "crop": [-4, -4, 648, 154]}],
+    ["There is 1 red. Now count the yellow in the same ring. How many?", {"k": "own", "marks": [["ring", 11, 72, 182, 62], ["t", 148, 41.5, "1", "r", 28]], "crop": [-4, -4, 648, 154]}],
+    ["Look at the next ring. Count red, then yellow. Is it the same as the first ring?", {"k": "own", "marks": [["path", "M240,6 h160 q16,0 16,16 v100 q0,16 -16,16 h-160 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-4, -4, 648, 154]}],
+    ["So complete the sentence. Write red first, then yellow.", [{"k": "own", "marks": [["path", "M22,6 h160 q16,0 16,16 v100 q0,16 -16,16 h-160 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-4, -4, 648, 154], "h": 250}, {"k": "eq", "rows": ["every ? red : ? yellow"]}]]
+   ]
+  },
+  "fill": ["1", "3"]
+ },
+ "wedo-1": {
+  "goal": "We find: how many birds go with 2 horses and 3 horses.",
+  "steps": [
+   "1 horse goes with 4 birds.",
+   "Each new horse brings 4 more birds.",
+   "2 horses: 4 + 4 = 8.",
+   "So 3 horses: 8 + 4 = 12. The missing numbers are 8 and 12."
+  ],
+  "why": "The 2 lines go up together. 1 more horse always means 4 more birds.",
+  "say": [
+   "1 horse, 4 birds.",
+   "2 horses, 8 birds.",
+   "3 horses, 12 birds."
+  ],
+  "answer": "The missing numbers are 8 and 12.",
+  "pic": {
+   "fp": "1h6646f",
+   "make": [
+    ["Take 1 card for 1 horse. Put 4 counters on it for the birds.", {"k": "grp", "n": 1, "each": 4, "names": ["1 horse"]}],
+    ["Put down a card for horse 2. How many more birds must it get?", {"k": "grp", "n": 2, "each": 4, "names": ["horse 1", "horse 2"], "done": 1}],
+    ["Each horse gets 4 birds. Put 4 more. Count all the birds for 2 horses.", {"k": "grp", "n": 2, "each": 4, "names": ["horse 1", "horse 2"]}],
+    ["Put down a card for horse 3. Give it its birds. Count all the birds for 3 horses.", {"k": "grp", "n": 3, "each": 4, "names": ["horse 1", "horse 2", "horse 3"], "done": 2}]
+   ],
+   "see": [
+    ["Look at the 2 lines. The top line counts horses. The bottom line counts birds.", {"k": "own", "marks": [], "crop": [0, -44, 560, 312]}],
+    ["Find 1 on the top line. Look straight down. How many birds go with 1 horse?", {"k": "own", "marks": [["ring", 253.39999999999998, 2, 44, 44], ["arrow", 275.4, 66, 275.4, 128]], "crop": [0, -44, 560, 312]}],
+    ["4 birds go with 1 horse. Now go to 2 horses. How many more birds?", {"k": "own", "marks": [["ring", 241.39999999999998, 2, 68, 204], ["path", "M275.4,8 Q335.95,-30 396.5,8", "o"], ["t", 335.95, -28, "+ 1", "r", 22], ["path", "M275.4,206 Q335.95,240 396.5,206", "o"], ["t", 335.95, 246, "?", "r", 22]], "crop": [0, -44, 560, 312]}],
+    ["1 more horse brings 4 more birds. Add 4 to find the first empty box.", {"k": "own", "marks": [["path", "M275.4,8 Q335.95,-30 396.5,8", "o"], ["t", 335.95, -28, "+ 1", "r", 22], ["path", "M275.4,206 Q335.95,240 396.5,206", "o"], ["t", 335.95, 246, "+ 4", "r", 22], ["ring", 359.5, 150, 74, 58]], "crop": [0, -44, 560, 312]}],
+    ["Do the same each time: 1 more horse, 4 more birds.", {"k": "own", "marks": [["path", "M275.4,8 Q335.95,-30 396.5,8", "o"], ["t", 335.95, -28, "+ 1", "r", 22], ["path", "M275.4,206 Q335.95,240 396.5,206", "o"], ["t", 335.95, 246, "+ 4", "r", 22], ["path", "M396.5,8 Q457.1,-30 517.7,8", "o"], ["t", 457.1, -28, "+ 1", "r", 22], ["path", "M396.5,206 Q457.1,240 517.7,206", "o"], ["t", 457.1, 246, "+ 4", "r", 22]], "crop": [0, -44, 560, 312]}],
+    ["So write the missing numbers of birds, one box at a time.", {"k": "own", "marks": [["t", 396.5, 179, "?", "r", 28], ["t", 517.7, 179, "?", "r", 28]], "crop": [0, -44, 560, 312]}]
+   ]
+  },
+  "fill": ["8", "12"]
+ },
+ "youdo-4": {
+  "goal": "We find: how many green go with 2, 3 and 4 red.",
+  "steps": [
+   "1 red goes with 3 green.",
+   "Each new red brings 3 more green.",
+   "2 red: 3 + 3 = 6.",
+   "3 red: 6 + 3 = 9.",
+   "So 4 red: 9 + 3 = 12. The missing numbers are 6, 9 and 12."
+  ],
+  "why": "The 2 lines go up together. 1 more red always means 3 more green.",
+  "say": [
+   "1 red, 3 green.",
+   "2 red, 6 green.",
+   "3 red, 9 green.",
+   "4 red, 12 green."
+  ],
+  "answer": "The missing numbers are 6, 9 and 12.",
+  "pic": {
+   "fp": "1h6646f",
+   "make": [
+    ["Take a card. Write “red 1” on it. Put 3 green counters on it.", {"k": "grp", "n": 1, "each": 3, "c": "g", "names": ["red 1"]}],
+    ["Put down card “red 2”. How many more green counters must it get?", {"k": "grp", "n": 2, "each": 3, "c": "g", "names": ["red 1", "red 2"], "done": 1}],
+    ["Each card gets 3 green. Put 3 more. Count all the green for 2 red.", {"k": "grp", "n": 2, "each": 3, "c": "g", "names": ["red 1", "red 2"]}],
+    ["Put down cards “red 3” and “red 4”. Fill them. Count all the green each time.", {"k": "grp", "n": 4, "each": 3, "c": "g", "names": ["red 1", "red 2", "red 3", "red 4"], "done": 2}]
+   ],
+   "see": [
+    ["Look at the 2 lines. The top line counts red. The bottom line counts green.", {"k": "own", "marks": [], "crop": [0, -44, 560, 312]}],
+    ["Find 1 on the top line. Look straight down. How many green go with 1 red?", {"k": "own", "marks": [["ring", 208.8, 2, 44, 44], ["arrow", 230.8, 66, 230.8, 128]], "crop": [0, -44, 560, 312]}],
+    ["3 green go with 1 red. Now go to 2 red. How many more green?", {"k": "own", "marks": [["ring", 196.8, 2, 68, 204], ["path", "M230.8,8 Q278.65,-30 326.5,8", "o"], ["t", 278.65, -28, "+ 1", "r", 22], ["path", "M230.8,206 Q278.65,240 326.5,206", "o"], ["t", 278.65, 246, "?", "r", 22]], "crop": [0, -44, 560, 312]}],
+    ["1 more red brings 3 more green. Add 3 to find the first empty box.", {"k": "own", "marks": [["path", "M230.8,8 Q278.65,-30 326.5,8", "o"], ["t", 278.65, -28, "+ 1", "r", 22], ["path", "M230.8,206 Q278.65,240 326.5,206", "o"], ["t", 278.65, 246, "+ 3", "r", 22], ["ring", 289.5, 150, 74, 58]], "crop": [0, -44, 560, 312]}],
+    ["Do the same each time: 1 more red, 3 more green.", {"k": "own", "marks": [["path", "M230.8,8 Q278.65,-30 326.5,8", "o"], ["t", 278.65, -28, "+ 1", "r", 22], ["path", "M230.8,206 Q278.65,240 326.5,206", "o"], ["t", 278.65, 246, "+ 3", "r", 22], ["path", "M326.5,8 Q374.3,-30 422.1,8", "o"], ["t", 374.3, -28, "+ 1", "r", 22], ["path", "M326.5,206 Q374.3,240 422.1,206", "o"], ["t", 374.3, 246, "+ 3", "r", 22], ["path", "M422.1,8 Q469.90000000000003,-30 517.7,8", "o"], ["t", 469.90000000000003, -28, "+ 1", "r", 22], ["path", "M422.1,206 Q469.90000000000003,240 517.7,206", "o"], ["t", 469.90000000000003, 246, "+ 3", "r", 22]], "crop": [0, -44, 560, 312]}],
+    ["So write the missing numbers of green, one box at a time.", {"k": "own", "marks": [["t", 326.5, 179, "?", "r", 28], ["t", 422.1, 179, "?", "r", 28], ["t", 517.7, 179, "?", "r", 28]], "crop": [0, -44, 560, 312]}]
+   ]
+  },
+  "fill": ["6", "9", "12"]
+ },
+ "wedo-2": {
+  "goal": "We find: how many blue there are for every 1 red.",
+  "steps": [
+   "There are 3 red and 6 blue.",
+   "Kamal says 3 more. That compares by adding. A ratio compares equal groups.",
+   "Share the blue between the 3 red.",
+   "So 6 ÷ 3 = 2. For every 1 red, there are 2 blue."
+  ],
+  "why": "3 more is the difference for the whole set. A ratio tells what goes with each red.",
+  "say": [
+   "3 red and 6 blue.",
+   "Share the blue equally.",
+   "For every 1 red, 2 blue."
+  ],
+  "answer": "For every 1 red, there are 2 blue.",
+  "pic": {
+   "fp": "gl0gfw",
+   "make": [
+    ["Take 3 red counters and 6 blue counters.", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["cu", [[6, "b"]], {"per": 11}]]}],
+    ["Put 1 red counter on each plate. Share the blue counters equally.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "r"]]], ["t", "plate 1", "k", 20]], ["col", ["cu", [[1, "r"]]], ["t", "plate 2", "k", 20]], ["col", ["cu", [[1, "r"]]], ["t", "plate 3", "k", 20]]], ["cu", [[6, "b"]], {"per": 11}]]}],
+    ["Give 1 blue to each plate. Are there blue counters left?", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "r"], [1, "b"]]], ["t", "plate 1", "k", 20]], ["col", ["cu", [[1, "r"], [1, "b"]]], ["t", "plate 2", "k", 20]], ["col", ["cu", [[1, "r"], [1, "b"]]], ["t", "plate 3", "k", 20]]], ["cu", [[3, "b"]], {"per": 11}]]}],
+    ["Share the blue counters that are left. How many blue are on each plate now?", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "r"], [1, "b"]]], ["t", "plate 1", "k", 20]], ["col", ["cu", [[1, "r"], [1, "b"]]], ["t", "plate 2", "k", 20]], ["col", ["cu", [[1, "r"], [1, "b"]]], ["t", "plate 3", "k", 20]]], ["cu", [[3, "b"]], {"per": 11}], ["t", "1 red : ? blue", "k", 24]]}]
+   ],
+   "see": [
+    ["Look at the counters. Kamal says there are 3 more blue than red.", {"k": "own", "marks": [], "crop": [-4, -6, 390, 126]}],
+    ["Count the red. Count the blue. How many of each?", {"k": "own", "marks": [["t", 186, 28, "?", "r", 26], ["t", 354, 86, "?", "b", 26]], "crop": [-4, -6, 390, 126]}],
+    ["3 red and 6 blue. 6 − 3 = 3. There are 3 more blue in all.", {"k": "own", "marks": [["t", 186, 28, "3", "r", 28], ["t", 354, 86, "6", "b", 28], ["path", "M166,62 H322 V110 H166 Z", "o"]], "crop": [-4, -6, 390, 126]}],
+    ["Kamal says each red has 3 more blue. Test it: share the blue. First 1 blue for each red.", {"k": "own", "marks": [["line", 28, 52, 28, 64, "g"], ["line", 82, 52, 82, 64, "g"], ["line", 136, 52, 136, 64, "g"]], "crop": [-4, -6, 390, 126]}],
+    ["3 blue are left. Share them the same way. How many blue does each red have?", {"k": "own", "marks": [["line", 28, 52, 28, 64, "g"], ["line", 82, 52, 82, 64, "g"], ["line", 136, 52, 136, 64, "g"], ["path", "M166,62 H322 V110 H166 Z", "o"]], "crop": [-4, -6, 390, 126]}],
+    ["So write the ratio sentence. Write red first, then blue.", [{"k": "own", "marks": [["line", 28, 52, 28, 64, "g"], ["line", 82, 52, 82, 64, "g"], ["line", 136, 52, 136, 64, "g"]], "crop": [-4, -6, 390, 126], "h": 170}, {"k": "eq", "rows": ["every ? red : ? blue"]}]]
+   ]
+  },
+  "fill": ["1", "2"]
+ },
+ "wedo-3": {
+  "goal": "We decide: which sentence matches the picture?",
+  "steps": [
+   "There are 2 triangles and 8 circles.",
+   "Share the circles equally between the 2 triangles: 8 ÷ 2.",
+   "Look for the sentence with 1 triangle and that number of circles.",
+   "So 8 ÷ 2 = 4. Circle a) For every 1 triangle, there are 4 circles."
+  ],
+  "why": "Each triangle gets the same number of circles. 6 is only how many more circles there are.",
+  "say": [
+   "2 triangles, 8 circles.",
+   "8 divided by 2 is 4.",
+   "For every 1 triangle, 4 circles."
+  ],
+  "answer": "a) For every 1 triangle, there are 4 circles.",
+  "pic": {
+   "fp": "kts8ha",
+   "make": [
+    ["Take 2 green counters for the triangles and 8 orange counters for the circles.", {"k": "gk", "p": [["cu", [[2, "g"]], {"per": 11}], ["cu", [[8, "o"]], {"per": 11}]]}],
+    ["Put 1 green on each plate. Share the orange counters equally.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "g"]]], ["t", "plate 1", "k", 20]], ["col", ["cu", [[1, "g"]]], ["t", "plate 2", "k", 20]]], ["cu", [[8, "o"]], {"per": 11}]]}],
+    ["Give 1 orange to each plate. Keep sharing until none are left.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "g"], [1, "o"]]], ["t", "plate 1", "k", 20]], ["col", ["cu", [[1, "g"], [1, "o"]]], ["t", "plate 2", "k", 20]]], ["cu", [[6, "o"]], {"per": 11}]]}],
+    ["Count the orange on 1 plate. Say: for every 1 triangle, there are ? circles.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "g"], [2, "o"]]], ["t", "plate 1", "k", 20]], ["col", ["cu", [[1, "g"], [2, "o"]]], ["t", "plate 2", "k", 20]]], ["cu", [[4, "o"]], {"per": 11}], ["t", "1 triangle : ? circles", "k", 24]]}]
+   ],
+   "see": [
+    ["Look at the triangles and the circles. Then read the 3 sentences.", [{"k": "own", "marks": [], "crop": [-4, -6, 410, 118], "h": 150}, {"k": "cards", "items": ["a) every 1 triangle: 4 circles", "b) every 1 triangle: 6 circles", "c) every 4 triangles: 1 circle"], "w": 1}]],
+    ["Count the triangles. Count the circles. How many of each?", {"k": "own", "marks": [["t", 128, 26, "?", "g", 30], ["ring", 2, 56, 398, 48], ["t", 300, 30, "?", "o", 30]], "crop": [-4, -6, 410, 118]}],
+    ["2 triangles and 8 circles. Share the circles equally between the 2 triangles.", {"k": "own", "marks": [["t", 128, 26, "2", "g", 30], ["t", 300, 30, "8 circles", "o", 26]], "crop": [-4, -6, 410, 118]}],
+    ["Give 1 circle to each triangle. Keep sharing. How many does each triangle get?", {"k": "own", "marks": [["line", 26, 44, 26, 60, "b"], ["line", 76, 44, 76, 60, "r"]], "crop": [-4, -6, 410, 118]}],
+    ["So circle the sentence that says how many circles go with 1 triangle.", [{"k": "own", "marks": [["line", 26, 44, 26, 60, "b"], ["line", 76, 44, 76, 60, "r"]], "crop": [-4, -6, 410, 118], "h": 150}, {"k": "cards", "items": ["a) every 1 triangle: 4 circles", "b) every 1 triangle: 6 circles", "c) every 4 triangles: 1 circle"], "w": 1}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the numbers for both sentences.",
+  "steps": [
+   "Count the blue row: 1, 2, 3, 4, 5.",
+   "Count the green row: 1, 2.",
+   "Sentence 1 has blue first. Sentence 2 has green first.",
+   "So for every 5 blue, there are 2 green. For every 2 green, there are 5 blue."
+  ],
+  "why": "The counters stay the same. The order of the words changes the order of the numbers.",
+  "say": [
+   "5 blue and 2 green.",
+   "For every 5 blue, 2 green.",
+   "For every 2 green, 5 blue."
+  ],
+  "answer": "For every 5 blue, there are 2 green. For every 2 green, there are 5 blue.",
+  "pic": {
+   "fp": "h43536",
+   "make": [
+    ["Take blue and green counters. Make the same 2 rows as the card.", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11}], ["cu", [[2, "g"]], {"per": 11}]]}],
+    ["Point to the blue row. Then point to the green row. Say: ? blue, ? green.", {"k": "gk", "p": [["row", ["cu", [[5, "b"]], {"per": 11}], ["t", "? blue", "b", 24]], ["row", ["cu", [[2, "g"]], {"per": 11}], ["t", "? green", "g", 24]]]}],
+    ["Now put the green row on top. Say: ? green, ? blue. Did the numbers change?", {"k": "gk", "p": [["row", ["cu", [[2, "g"]], {"per": 11}], ["t", "? green", "g", 24]], ["row", ["cu", [[5, "b"]], {"per": 11}], ["t", "? blue", "b", 24]]]}]
+   ],
+   "see": [
+    ["Look at the 2 rows. One row is blue. One row is green.", {"k": "own", "marks": [], "crop": [-4, -6, 360, 136]}],
+    ["Sentence 1 says blue first. Count the blue row.", [{"k": "own", "marks": [["path", "M3,3 H289 V57 H3 Z", "r"], ["t", 318, 30, "?", "b", 28]], "crop": [-4, -6, 360, 136], "h": 220}, {"k": "eq", "rows": ["every ? blue : ? green"]}]],
+    ["Then count the green row.", [{"k": "own", "marks": [["path", "M3,65 H115 V119 H3 Z", "r"], ["t", 318, 30, "?", "b", 28], ["t", 144, 92, "?", "g", 28]], "crop": [-4, -6, 360, 136], "h": 220}, {"k": "eq", "rows": ["every ? blue : ? green"]}]],
+    ["Sentence 2 says green first. Which row do you count first now?", [{"k": "own", "marks": [["path", "M3,65 H115 V119 H3 Z", "r"], ["t", 318, 30, "?", "b", 28], ["t", 144, 92, "?", "g", 28]], "crop": [-4, -6, 360, 136], "h": 220}, {"k": "eq", "rows": ["every ? green : ? blue"]}]],
+    ["So write both sentences. Each number must match its color.", [{"k": "own", "marks": [["t", 318, 30, "?", "b", 28], ["t", 144, 92, "?", "g", 28]], "crop": [-4, -6, 360, 136], "h": 200}, {"k": "eq", "rows": ["every ? blue : ? green", "every ? green : ? blue"]}]]
+   ]
+  },
+  "fill": ["5", "2", "5", "2", "2", "5"]
+ },
+ "youdo-3": {
+  "goal": "We find: the ratio of purple to green in the smallest equal groups.",
+  "steps": [
+   "There are 10 purple and 5 green.",
+   "Make 5 equal groups. Divide both numbers by 5.",
+   "Green: 5 ÷ 5 = 1.",
+   "So purple: 10 ÷ 5 = 2. For every 2 purple, there is 1 green."
+  ],
+  "why": "All 5 groups are the same. 1 group shows the ratio in the smallest numbers.",
+  "say": [
+   "Make 5 equal groups.",
+   "2 purple in each group.",
+   "1 green in each group."
+  ],
+  "answer": "For every 2 purple, there is 1 green.",
+  "pic": {
+   "fp": "ikn6ks",
+   "make": [
+    ["Take 10 purple counters and 5 green counters.", {"k": "gk", "p": [["cu", [[10, "p"]], {"per": 11}], ["cu", [[5, "g"]], {"per": 11}]]}],
+    ["Put 1 green in each cup. Share the purple counters equally.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "g"]]], ["t", "cup 1", "k", 18]], ["col", ["cu", [[1, "g"]]], ["t", "cup 2", "k", 18]], ["col", ["cu", [[1, "g"]]], ["t", "cup 3", "k", 18]], ["col", ["cu", [[1, "g"]]], ["t", "cup 4", "k", 18]], ["col", ["cu", [[1, "g"]]], ["t", "cup 5", "k", 18]]], ["cu", [[10, "p"]], {"per": 11}]]}],
+    ["Put 1 purple in each cup. Are there purple counters left?", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 1", "k", 18]], ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 2", "k", 18]], ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 3", "k", 18]], ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 4", "k", 18]], ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 5", "k", 18]]], ["cu", [[5, "p"]], {"per": 11}]]}],
+    ["Share the purple counters that are left. What is in each cup now?", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 1", "k", 18]], ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 2", "k", 18]], ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 3", "k", 18]], ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 4", "k", 18]], ["col", ["cu", [[1, "g"], [1, "p"]]], ["t", "cup 5", "k", 18]]], ["cu", [[5, "p"]], {"per": 11}], ["t", "? purple : ? green", "k", 24]]}]
+   ],
+   "see": [
+    ["Look at the 10 purple bears and the 5 green bears.", {"k": "own", "marks": [], "crop": [-4, -6, 470, 112]}],
+    ["Make equal groups. Put 1 green in each group. How many groups?", {"k": "own", "marks": [["ring", 3, 53, 42, 42], ["ring", 49, 53, 42, 42], ["ring", 95, 53, 42, 42], ["ring", 141, 53, 42, 42], ["ring", 187, 53, 42, 42], ["t", 330, 76, "? groups", "r", 26]], "crop": [-4, -6, 470, 112]}],
+    ["There are 5 groups. Share the 10 purple. First 1 purple for each group.", {"k": "own", "marks": [["line", 24, 43, 24, 55, "o"], ["line", 70, 43, 70, 55, "o"], ["line", 116, 43, 116, 55, "o"], ["line", 162, 43, 162, 55, "o"], ["line", 208, 43, 208, 55, "o"], ["t", 330, 76, "5 groups", "r", 26]], "crop": [-4, -6, 470, 112]}],
+    ["Purple bears are left. Share them the same way. 10 ÷ 5 = ?", [{"k": "own", "marks": [["line", 24, 43, 24, 55, "o"], ["line", 70, 43, 70, 55, "o"], ["line", 116, 43, 116, 55, "o"], ["line", 162, 43, 162, 55, "o"], ["line", 208, 43, 208, 55, "o"], ["path", "M233,3 H459 V45 H233 Z", "r"]], "crop": [-4, -6, 470, 112], "h": 150}, {"k": "eq", "rows": ["10 ÷ 5 = ?"]}]],
+    ["So look at 1 group. Write how many purple, then how many green.", [{"k": "own", "marks": [["line", 24, 43, 24, 55, "o"], ["line", 70, 43, 70, 55, "o"], ["line", 116, 43, 116, 55, "o"], ["line", 162, 43, 162, 55, "o"], ["line", 208, 43, 208, 55, "o"], ["path", "M233,3 H459 V45 H233 Z", "r"]], "crop": [-4, -6, 470, 112], "h": 150}, {"k": "eq", "rows": ["every ? purple : ? green"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [], "crop": [-4, -6, 470, 112]},
+    {"k": "own", "marks": [["ring", 3, 53, 42, 42], ["ring", 49, 53, 42, 42], ["ring", 95, 53, 42, 42], ["ring", 141, 53, 42, 42], ["ring", 187, 53, 42, 42], ["t", 330, 76, "? groups", "r", 26]], "crop": [-4, -6, 470, 112]},
+    {"k": "own", "marks": [["line", 24, 43, 24, 55, "o"], ["line", 70, 43, 70, 55, "o"], ["line", 116, 43, 116, 55, "o"], ["line", 162, 43, 162, 55, "o"], ["line", 208, 43, 208, 55, "o"], ["t", 330, 76, "5 groups", "r", 26]], "crop": [-4, -6, 470, 112]},
+    {"k": "gk", "p": [["row", ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]], ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]], ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]], ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]], ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]]], ["eq", "{p:10} ÷ 5 = {b:2}", 30], ["eq", "every {b:2} purple : {b:1} green", 32]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many circles there are for every 1 star.",
+  "steps": [
+   "Ring 1 star with its circles. Do it until none are left.",
+   "Every ring is the same.",
+   "Look in 1 ring. Count the star: 1.",
+   "So count the circles: 2. For every 1 star, there are 2 circles."
+  ],
+  "why": "All the rings are the same, so 1 ring shows the ratio.",
+  "say": [
+   "1 star in each ring.",
+   "2 circles in each ring.",
+   "For every 1 star, 2 circles."
+  ],
+  "answer": "For every 1 star, there are 2 circles.",
+  "pic": {
+   "fp": "12u1cvf",
+   "make": [
+    ["Take 3 yellow counters for the stars and 6 red counters for the circles.", {"k": "gk", "p": [["cu", [[3, "y"]], {"per": 11}], ["cu", [[6, "r"]], {"per": 11}]]}],
+    ["Put 1 star and 2 circles on plate 1.", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "y"], [2, "r"]]], ["t", "plate 1", "k", 20]]], ["cu", [[2, "y"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]]}],
+    ["Do the same on plate 2. Keep going until none are left. Is every plate the same?", {"k": "gk", "p": [["row", ["col", ["cu", [[1, "y"], [2, "r"]]], ["t", "plate 1", "k", 20]], ["col", ["cu", [[1, "y"], [2, "r"]]], ["t", "plate 2", "k", 20]]], ["cu", [[1, "y"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Look at the stars and the circles. Find 1 star and the 2 circles next to it.", {"k": "own", "marks": [["ring", 4, 1, 60, 62]], "crop": [-4, -4, 406, 140]}],
+    ["Draw a ring around 1 star and 2 circles.", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"]], "crop": [-4, -4, 406, 140]}],
+    ["Do it again with the next star. Are there any shapes with no ring?", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"]], "crop": [-4, -4, 406, 140]}],
+    ["Yes. Ring the last star and circles. Now look in 1 ring. Is every ring the same?", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"], ["path", "M3,69 h192 v62 h-192 z", "r"]], "crop": [-4, -4, 406, 140]}],
+    ["So complete the sentence. Write the stars first, then the circles.", [{"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"], ["path", "M3,69 h192 v62 h-192 z", "r"]], "crop": [-4, -4, 406, 140], "h": 200}, {"k": "eq", "rows": ["every ? star : ? circles"]}]]
+   ]
+  },
+  "fill": ["1", "2"]
  }
 }

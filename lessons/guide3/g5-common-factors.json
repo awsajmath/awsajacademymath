@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Try 1 with a few pairs of numbers.",
-   "ask": "Is 1 a common factor of every pair?",
+   "say": "Try 2 with a few pairs of even numbers.",
+   "ask": "Is 2 a common factor of every pair of even numbers?",
    "look_for": {
-    "right": "Yes. 1 is a factor of every number (1 × n = n).",
-    "mistake": "Saying no, 1 does not count."
+    "right": "Yes. 2 is a factor of every even number (2 × a whole number).",
+    "mistake": "Saying no after trying odd numbers. The question is only about even numbers."
    }
   },
   {

@@ -23,8 +23,8 @@
   {"n": 21, "say": "The answer is the bond for the ones digit.", "ask": "What goes with 7 to make 10?", "look_for": {"right": "3 · 5 · 2 · 9", "mistake": "Writes 1 for 91 + __ = 100: copies the ones digit."}},
   {"n": 22, "say": "Check the ones digit of 56.", "ask": "What goes with 6 to make 10?", "look_for": {"right": "No. The bond to 10 for 6 is 4. 56 + 4 = 60.", "mistake": "Says Yes: counts the 56 mark as a jump and gets 5."}},
   {"n": 23, "say": "The missing number comes first, so find the bond for 3.", "ask": "What goes with 3 to make 10?", "look_for": {"right": "7", "mistake": "Writes 3, copying the ones digit."}},
-  {"n": 24, "say": "The missing number comes first, so count on from 26 to 30.", "ask": "What goes with 26 to make 30?", "look_for": {"right": "4", "mistake": "Writes 56, adding 26 and 30."}},
-  {"n": 25, "say": "Look at the ones digit of 72.", "ask": "What goes with 2 to make 10?", "look_for": {"right": "Yes. 72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80.", "mistake": "Says No: counts the 72 mark as a jump and lands on 79."}},
+  {"n": 24, "say": "The missing number comes first, so count on from 44 to 50.", "ask": "What goes with 44 to make 50?", "look_for": {"right": "6", "mistake": "Writes 94, adding 44 and 50."}},
+  {"n": 25, "say": "Look at the ones digit of 51.", "ask": "What goes with 1 to make 10?", "look_for": {"right": "Yes. 51 has 1 one. 1 + 9 = 10, so 51 + 9 = 60.", "mistake": "Says No: counts the 51 mark as a jump and lands on 59."}},
   {"n": 26, "say": "Check each choice, and only one makes 70.", "ask": "What goes with 4 to make 10?", "look_for": {"right": "b) 6", "mistake": "Circles a) 4, copying the ones digit."}},
   {"n": 27, "say": "The next ten is bigger than the number.", "ask": "What is the next 10 after 27?", "look_for": {"right": "30 · 20 · 50 · 90", "mistake": "Writes 20, the 10 before."}}
  ]}

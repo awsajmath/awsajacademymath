@@ -87,7 +87,8 @@
    "The volume is 400 mL."
   ],
   "answer": "400 mL",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["ring", 20, 32, 142, 36], ["t", 154, 322, "0", "r", 34]], "crop": [17, 0, 366, 340]}, [{"k": "own", "marks": [["t", 154, 322, "0", "r", 26], ["path", "M208,322 Q228,310.3 208,298.6", "o"], ["t", 256, 310.3, "100", "k", 19]], "crop": [17, 0, 366, 340], "h": 300}, {"k": "eq", "rows": ["1,000 ÷ 10 = 100"]}], {"k": "own", "marks": [["t", 154, 322, "0", "r", 34], ["path", "M208,322 Q228,310.3 208,298.6", "o"], ["path", "M208,294.6 Q228,282.9 208,271.2", "o"], ["path", "M208,267.2 Q228,255.5 208,243.8", "o"], ["path", "M208,239.8 Q228,228.1 208,216.4", "o"], ["t", 240, 310.3, "1", "k", 25], ["t", 240, 282.9, "2", "k", 25], ["t", 240, 255.5, "3", "k", 25], ["t", 240, 228.10000000000002, "4", "k", 25]], "crop": [17, 0, 366, 340]}, [{"k": "own", "marks": [["t", 154, 322, "0", "r", 28], ["path", "M208,322 Q228,310.3 208,298.6", "o"], ["path", "M208,294.6 Q228,282.9 208,271.2", "o"], ["path", "M208,267.2 Q228,255.5 208,243.8", "o"], ["path", "M208,239.8 Q228,228.1 208,216.4", "o"], ["t", 140, 296.6, "100", "k", 23], ["t", 140, 269.2, "200", "k", 23], ["t", 140, 241.8, "300", "k", 23], ["t", 140, 214.4, "400", "b", 23]], "crop": [17, 0, 366, 340], "h": 320}, {"k": "gk", "p": [["t", "400 mL", "b", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: the volume of water.",
@@ -282,7 +283,7 @@
    "Draw a bar model. The whole is 1,000 mL.",
    "The parts are 300 mL, 200 mL and what is left.",
    "Take away 300 mL first: 1,000 − 300 = 700 mL.",
-   "Then take away 200 mL: 700 − 200 = 500 mL.",
+   "Then take away 200 mL: 700 − 200.",
    "So 500 mL is left."
   ],
   "why": "He pours water out 2 times, so we take away 2 times.",
@@ -292,7 +293,9 @@
    "700 − 200 = 500.",
    "500 mL is left."
   ],
-  "answer": "1,000 − 300 = 700; 700 − 200 = 500. 500 mL is left."
+  "answer": "1,000 − 300 = 700; 700 − 200 = 500. 500 mL is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1000, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b"], [200, "200 mL", "g"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [700, "700 mL", "y"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "500 mL", "y"]], "top": "1,000 mL"}]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["1,000 mL − 300 mL − 200 mL = ? mL"]}]
  },
  "warm-3": {
   "goal": "We find: 45 + 26 = .",
@@ -323,5 +326,128 @@
    "1,000 ÷ 5 = 200."
   ],
   "answer": "Each interval is 200 mL."
+ },
+ "pre-2": {
+  "goal": "We find: 50, 100, 150, ?",
+  "steps": [
+   "50 to 100 is 50 more.",
+   "Every number goes up 50.",
+   "150 and 50 more is 200.",
+   "So the missing number is 200."
+  ],
+  "why": "We count on in 50s. Every jump is the same size.",
+  "say": [
+   "Count on in 50s.",
+   "50, 100, 150, 200."
+  ],
+  "answer": "The missing number is 200."
+ },
+ "youdo-5": {
+  "goal": "We find: 1,000 ÷ 4 = ?",
+  "steps": [
+   "The jug has 4 equal parts. Together they make 1,000 mL.",
+   "Half of 1,000 is 500.",
+   "Half of 500 is 250.",
+   "Check: 250 + 250 + 250 + 250 = 1,000.",
+   "So 1,000 ÷ 4 = 250. Circle b) 250 mL."
+  ],
+  "why": "4 equal parts of 250 mL make 1,000 mL.",
+  "say": [
+   "4 equal parts make 1,000.",
+   "Half of 1,000 is 500.",
+   "Half of 500 is 250."
+  ],
+  "answer": "Each interval is worth b) 250 mL.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"lab": "", "parts": [[250, "250", "b"], [250, "250", "b"], [250, "250", "b"], [250, "250", "b"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["eq", "1,000 ÷ 4 = {b:250}", 38], ["opt", ["a) 100 mL", ["b) 250 mL", "now"], "c) 400 mL", "d) 4 mL"], {"per": 4}]]}]]
+ },
+ "wedo-2": {
+  "goal": "We find: where the water stops for 300 mL.",
+  "steps": [
+   "There are 5 equal spaces up to 500 mL.",
+   "500 ÷ 5 = 100. Each space is 100 mL.",
+   "Count up from the bottom: 100, 200, 300.",
+   "So shade the jug up to the 3rd mark. It is 300 mL."
+  ],
+  "why": "The marks are 100 mL apart, so we count in 100s.",
+  "say": [
+   "Each space is 100 mL.",
+   "100, 200, 300.",
+   "Shade up to 300 mL."
+  ],
+  "answer": "The jug is shaded up to the 3rd mark, 300 mL.",
+  "pic": {
+   "fp": "wp0rh0",
+   "make": [
+    ["Take a jug. Put sticky notes on the marks. Each mark is 100 mL more.", {"k": "own", "marks": [["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19], ["t", 268, 241.8, "?", "r", 19]]}],
+    ["Pour in 100 mL of water. It goes up to the first mark.", {"k": "own", "marks": [["fill", 169, 296.6, 147, 27.399999999999977, "b"], ["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19], ["t", 268, 241.8, "?", "r", 19]]}],
+    ["Pour in 100 mL more. Now there are 200 mL. Which mark is next?", {"k": "own", "marks": [["fill", 169, 269.2, 147, 54.80000000000001, "b"], ["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19], ["t", 268, 241.8, "?", "r", 19]]}]
+   ],
+   "see": [
+    ["Look at the jug. The top mark is 1,000 mL. The middle mark is 500 mL.", {"k": "own", "marks": [["ring", 14, 34, 150, 32], ["ring", 40, 171, 124, 32]]}],
+    ["Count the spaces up to 500 mL. How many?", {"k": "own", "marks": [["t", 226, 310.3, "1", "n", 20], ["t", 226, 282.9, "2", "n", 20], ["t", 226, 255.5, "3", "n", 20], ["t", 226, 228.1, "4", "n", 20], ["t", 226, 200.7, "?", "n", 20]]}],
+    ["There are 5 equal spaces.", {"k": "own", "marks": [["t", 226, 310.3, "1", "n", 20], ["t", 226, 282.9, "2", "n", 20], ["t", 226, 255.5, "3", "n", 20], ["t", 226, 228.1, "4", "n", 20], ["t", 226, 200.7, "5", "n", 20]]}],
+    ["5 spaces are 500 mL. How much is 1 space? 500 ÷ 5 = ?", [{"k": "own", "marks": [["t", 226, 296.6, "?", "r", 19]]}, {"k": "eq", "rows": ["500 ÷ 5 = ?"]}]],
+    ["500 ÷ 5 = 100. Each space is 100 mL. Write 100 and 200 at the first 2 marks.", [{"k": "own", "marks": [["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19]]}, {"k": "eq", "rows": ["500 ÷ 5 = 100"]}]],
+    ["So count one more mark. Shade the jug from the bottom up to that mark.", {"k": "own", "marks": [["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19], ["t", 268, 241.8, "?", "r", 19]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 226, 310.3, "1", "n", 20], ["t", 226, 282.9, "2", "n", 20], ["t", 226, 255.5, "3", "n", 20], ["t", 226, 228.1, "4", "n", 20], ["t", 226, 200.7, "5", "n", 20]]},
+    [{"k": "own", "marks": [["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19]]}, {"k": "eq", "rows": ["500 ÷ 5 = 100"]}],
+    {"k": "own", "marks": [["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19], ["t", 226, 241.8, "300", "r", 19]]},
+    {"k": "own", "marks": [["fill", 169, 241.8, 147, 82.2, "b"], ["t", 226, 296.6, "100", "r", 19], ["t", 226, 269.2, "200", "r", 19], ["t", 230, 241.8, "300", "b", 26]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is every mark 100 mL, and is the volume 200 mL?",
+  "steps": [
+   "There are 4 equal spaces up to 1,000 mL.",
+   "4 × 100 = 400, not 1,000. The marks are not 100 mL apart.",
+   "Share 1,000 into 4 equal parts. Half of 1,000 is 500. Then find half again.",
+   "So 1,000 ÷ 4 = 250. Each interval is 250 mL. 250 + 250 = 500 mL. Circle False."
+  ],
+  "why": "Find the size of 1 space first. Then count the spaces.",
+  "say": [
+   "4 spaces make 1,000 mL.",
+   "Each space is 250 mL.",
+   "The water is 500 mL."
+  ],
+  "answer": "False. Each interval is 250 mL, so the volume is 500 mL.",
+  "pic": {
+   "fp": "vpwz5z",
+   "make": [
+    ["Put a sticky note on each mark. The top mark is 1,000 mL.", {"k": "own", "marks": [["t", 230, 255.5, "?", "r", 20], ["t", 230, 187, "?", "r", 20], ["t", 230, 118.5, "?", "r", 20]]}],
+    ["Try Fatima's idea. Write 100, 200, 300, 400. The top mark says 1,000. Does it fit?", {"k": "own", "marks": [["t", 240, 255.5, "100", "r", 20], ["t", 240, 187, "200", "r", 20], ["t", 240, 118.5, "300", "r", 20], ["t", 240, 50, "400", "r", 20], ["ring", 14, 34, 150, 32]]}],
+    ["Cut a strip as tall as the 1,000 mL mark. Fold it into 4 equal parts. How much is 1 part?", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "1,000 mL", "n": [4, 250, "?", "b"]}]}]]
+   ],
+   "see": [
+    ["Look at the jug. Find the top of the water. It has no number.", {"k": "own", "marks": [["ring", 164, 174, 162, 26]]}],
+    ["Count the spaces from the bottom to 1,000 mL. How many?", {"k": "own", "marks": [["t", 245, 289.8, "1", "n", 24], ["t", 245, 221.3, "2", "n", 24], ["t", 245, 152.8, "3", "n", 24], ["t", 245, 84.3, "?", "n", 24]]}],
+    ["There are 4 equal spaces.", {"k": "own", "marks": [["t", 245, 289.8, "1", "n", 24], ["t", 245, 221.3, "2", "n", 24], ["t", 245, 152.8, "3", "n", 24], ["t", 245, 84.3, "4", "n", 24]]}],
+    ["Fatima says each space is 100 mL. Check: 4 × 100 = ?", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["4 × 100 = ?"]}]],
+    ["4 × 100 = 400. The top mark is 1,000 mL, not 400 mL.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["4 × 100 = 400"]}]],
+    ["4 equal spaces share 1,000 mL. How much is 1 space?", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "1,000 mL", "n": [4, 250, "?", "b"]}]}]],
+    ["So write the interval. Count up to the water. Circle True or False.", [{"k": "own", "marks": [["t", 240, 255.5, "?", "r", 26], ["t", 240, 187, "?", "r", 26]], "h": 260}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["250", "500"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is every mark 100 mL, and is the volume 400 mL?",
+  "steps": [
+   "There are 5 equal spaces up to 1,000 mL.",
+   "5 × 100 = 500, not 1,000. The marks are not 100 mL apart.",
+   "Share 1,000 into 5 equal parts. 1,000 is 10 hundreds. That is 2 hundreds in each part.",
+   "So 1,000 ÷ 5 = 200. Each interval is 200 mL. 4 × 200 = 800 mL. Circle False."
+  ],
+  "why": "Find the size of 1 space first. Then count the spaces.",
+  "say": [
+   "5 spaces make 1,000 mL.",
+   "Each space is 200 mL.",
+   "The water is 800 mL."
+  ],
+  "answer": "False. The volume is 800 mL.",
+  "pic": {"fp": "1dkn5h", "make": [["Put a sticky note on each mark. The top mark is 1,000 mL.", {"k": "own", "marks": [["t", 230, 269.2, "?", "r", 20], ["t", 230, 214.4, "?", "r", 20], ["t", 230, 159.6, "?", "r", 20], ["t", 230, 104.8, "?", "r", 20]]}], ["Try Fatima's idea. Write 100, 200, 300, 400, 500. The top mark says 1,000. Does it fit?", {"k": "own", "marks": [["t", 240, 269.2, "100", "r", 20], ["t", 240, 214.4, "200", "r", 20], ["t", 240, 159.6, "300", "r", 20], ["t", 240, 104.8, "400", "r", 20], ["t", 240, 50.0, "500", "r", 20], ["ring", 14, 34, 150, 32]]}], ["Cut a strip as tall as the 1,000 mL mark. Fold it into 5 equal parts. How much is 1 part?", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "1,000 mL", "n": [5, 200, "?", "b"]}]}]]], "see": [["Look at the jug. Find the top of the water. It has no number.", {"k": "own", "marks": [["ring", 164, 91.8, 162, 26]]}], ["Count the spaces from the bottom to 1,000 mL. How many?", {"k": "own", "marks": [["t", 245, 296.6, "1", "n", 24], ["t", 245, 241.8, "2", "n", 24], ["t", 245, 187.0, "3", "n", 24], ["t", 245, 132.2, "4", "n", 24], ["t", 245, 77.4, "?", "n", 24]]}], ["There are 5 equal spaces.", {"k": "own", "marks": [["t", 245, 296.6, "1", "n", 24], ["t", 245, 241.8, "2", "n", 24], ["t", 245, 187.0, "3", "n", 24], ["t", 245, 132.2, "4", "n", 24], ["t", 245, 77.4, "5", "n", 24]]}], ["Fatima says each space is 100 mL. Check: 5 × 100 = ?", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["5 × 100 = ?"]}]], ["5 × 100 = 500. The top mark is 1,000 mL, not 500 mL.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["5 × 100 = 500"]}]], ["5 equal spaces share 1,000 mL. How much is 1 space?", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "1,000 mL", "n": [5, 200, "?", "b"]}]}]], ["So write the interval. Count up to the water. Circle True or False.", [{"k": "own", "marks": [["t", 240, 269.2, "?", "r", 26], ["t", 240, 214.4, "?", "r", 26], ["t", 240, 159.6, "?", "r", 26], ["t", 240, 104.8, "?", "r", 26]], "h": 260}, {"k": "cards", "items": ["True", "False"]}]]], "first": true, "write": [{"k": "own", "marks": [["t", 245, 296.6, "1", "n", 24], ["t", 245, 241.8, "2", "n", 24], ["t", 245, 187.0, "3", "n", 24], ["t", 245, 132.2, "4", "n", 24], ["t", 245, 77.4, "5", "n", 24]]}, [{"k": "own", "h": 170}, {"k": "eq", "rows": ["5 × 100 = ?"]}], [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "1,000 mL", "n": [5, 200, "200", "b"]}]}], [{"k": "own", "marks": [["t", 245, 296.6, "200", "n", 24], ["t", 245, 241.8, "200", "n", 24], ["t", 245, 187, "200", "n", 24], ["t", 245, 132.2, "200", "n", 24], ["t", 245, 77.4, "200", "n", 24], ["t", 80, 104.8, "800 mL", "b", 26]], "h": 270}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]},
+  "ask": "Fatima says: “Every mark is 100 mL, so the volume is 400 mL.” Circle True or False. Explain. {True|*False} Each interval is [200] mL."
  }
 }

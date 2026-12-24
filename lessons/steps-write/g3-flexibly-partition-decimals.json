@@ -143,8 +143,8 @@
   "goal": "We find: the missing number in 0.91 = 0.7 + ?.",
   "steps": [
    "Shade 0.91 on a hundred square: 9 columns and 1 small square.",
-   "0.91 = 0.7 + ?: ring 0.7, the part you know (7 columns).",
-   "Count the shaded squares not in the ring. Write their value as a decimal.",
+   "0.7 is the part you know: 7 columns (orange). The rest is green.",
+   "Count the green squares: 2 columns and 1 small square.",
    "So 0.91 = 0.7 + 0.21."
   ],
   "why": "The parts together make the whole. What is not in the ring is the missing part.",
@@ -154,7 +154,8 @@
    "Count what is left."
   ],
   "answer": "0.91 = 0.7 + 0.21.",
-  "note": "Empty Exit key; the answer is worked out from the card."
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "sq100", "n": 91, "names": ["0.91"]}, [{"k": "sq100", "n": 70, "n2": 21}, {"k": "gk", "p": [["eq", "0.91 = 0.7 + [?]", 36]]}], [{"k": "sq100", "n": 70, "n2": 21}, {"k": "gk", "p": [["eq", "green: 10,  20,  21 hundredths", 36]]}], [{"k": "sq100", "n": 70, "n2": 21}, {"k": "gk", "p": [["eq", "0.91 = 0.7 + {b:0.21}", 36]]}]]
  },
  "youdo-2": {
   "goal": "We find: 0.74 split into 2 parts, in 2 ways.",
@@ -227,19 +228,304 @@
  "warm-2": {
   "goal": "We find: 456 + 238.",
   "steps": [
-   "Write 456 and 238 in a chart, ones under ones.",
-   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
-   "Tens: 5 + 3 + the exchanged 1 = 9.",
-   "Hundreds: 4 + 2 = 6.",
+   "Write 456 and 238 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 3 + the exchanged 1 = 9. Write 9.",
+   "Hundreds: 4 + 2 = 6. Write 6.",
    "So 456 + 238 = 694."
   ],
-  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "456 + 238 = 694."
   ],
   "answer": "456 + 238 = 694."
+ },
+ "warm-3": {
+  "goal": "We find: 1 fourth of 20.",
+  "steps": [
+   "1 fourth means 1 of 4 equal parts.",
+   "Share 20 into 4 equal parts. This is 20 ÷ 4.",
+   "So 20 ÷ 4 = 5. 1 fourth of 20 is 5."
+  ],
+  "why": "To find 1 fourth, share the whole into 4 equal parts.",
+  "say": [
+   "Share 20 into 4 equal parts.",
+   "20 ÷ 4 = 5.",
+   "1 fourth of 20 is 5."
+  ],
+  "answer": "1 fourth of 20 is 5.",
+  "pic": {
+   "fp": "9ivmjk",
+   "see": [
+    ["Read it. 1 fourth means 1 of 4 equal parts. We need 1 fourth of 20.", {"k": "own"}],
+    ["Draw a bar for 20. Cut it into 4 equal parts. Color 1 part.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "?", "o"], "shade": 1}]}]],
+    ["So share 20 dots into the 4 parts, 1 at a time. Count the dots in 1 part.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["cu", [[16, "r"]], {"per": 21}], ["grp", 4, 1, {"k": "box"}]]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "?", "o"], "shade": 1}]}],
+    [{"k": "own", "marks": [["t", 278, 57, "5", "b", 40]], "h": 110}, {"k": "gk", "p": [["grp", 4, 5, {"k": "box"}]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many tenths are in 0.73.",
+  "steps": [
+   "The first digit after the decimal point is the tenths digit.",
+   "The next digit is the hundredths digit. It is 3.",
+   "So the tenths digit of 0.73 is 7. There are 7 tenths."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "The tenths come after the point.",
+   "0.73 has 7 tenths."
+  ],
+  "answer": "There are 7 tenths in 0.73.",
+  "pic": {
+   "fp": "12i0uh3",
+   "see": [
+    ["Read the number 0.73. We count its tenths. The box is for the number of tenths.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["0.73"]}]],
+    ["Write 0.73 in a chart: ones, tenths, hundredths.", {"k": "pv", "cols": "O . t h", "rows": ["0.73"]}],
+    ["So look at the tenths column. It is the first one after the point. Write its digit.", {"+": 1, "hl": ["t"]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the 2 parts of 0.73.",
+  "steps": [
+   "Group 1 has 7 tenths. Write 0.7.",
+   "Group 2 has no tenths and 3 hundredths.",
+   "So group 2 is 0.03. 0.73 = 0.7 + 0.03."
+  ],
+  "why": "The groups change, but the whole is still 0.73.",
+  "say": [
+   "Group 1 is 0.7.",
+   "Group 2 is 0.03.",
+   "0.73 = 0.7 + 0.03."
+  ],
+  "answer": "0.73 = 0.7 + 0.03.",
+  "pic": {
+   "fp": "1ie0owa",
+   "make": [
+    ["Take counters for 0.73: 7 tenths and 3 hundredths.", {"k": "gk", "p": [["pvc", [0.1, 0.01], [7, 3]]]}],
+    ["Put 7 tenths in group 1.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [7]]], ["col", ["t", "not in a group yet", "n", 24], ["pvc", [0.01], [3]]], {"gap": 50}]]}],
+    ["Put the rest in group 2. What is each group worth? No counter is lost.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [7]]], ["col", ["t", "group 2", "g", 24], ["pvc", [0.01], [3]]], {"gap": 50}]]}]
+   ],
+   "see": [
+    ["Look at the counters. Pink is 0.1. Purple is 0.01. The 2 rings are 2 groups.", {"k": "own"}],
+    ["Group 1 has 7 tenths. 1 tenth is 1 column of a hundred square. Color 7 columns.", [{"k": "own", "marks": [["ring", 8, 4, 308, 54]], "crop": [0, -2, 468, 66], "h": 90}, {"k": "sq100", "n": 70}]],
+    ["Group 2 has 3 hundredths. Color 3 squares green.", [{"k": "own", "marks": [["ring", 319, 4, 136, 54]], "crop": [0, -2, 468, 66], "h": 90}, {"k": "sq100", "n": 70, "n2": 3}]],
+    ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 468, 66], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
+    ["So write the 2 parts as decimals. Check: together they still make 0.73.", {"k": "own"}]
+   ]
+  },
+  "box": ["0.7", "0.03"]
+ },
+ "ido-1": {
+  "goal": "We find: the 2 parts of 0.73.",
+  "steps": [
+   "Group 1 has 6 tenths. Write 0.6.",
+   "Group 2 has 1 tenth and 3 hundredths. Add them: 0.1 + 0.03.",
+   "So group 2 is 0.13. 0.73 = 0.6 + 0.13."
+  ],
+  "why": "The groups change, but the whole is still 0.73.",
+  "say": [
+   "Group 1 is 0.6.",
+   "Group 2 is 0.13.",
+   "0.73 = 0.6 + 0.13."
+  ],
+  "answer": "0.73 = 0.6 + 0.13.",
+  "pic": {
+   "fp": "1ie0owa",
+   "make": [
+    ["Take counters for 0.73: 7 tenths and 3 hundredths.", {"k": "gk", "p": [["pvc", [0.1, 0.01], [7, 3]]]}],
+    ["Put 6 tenths in group 1.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [6]]], ["col", ["t", "not in a group yet", "n", 24], ["pvc", [0.1, 0.01], [1, 3]]], {"gap": 50}]]}],
+    ["Put the rest in group 2. What is each group worth? No counter is lost.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [6]]], ["col", ["t", "group 2", "g", 24], ["pvc", [0.1, 0.01], [1, 3]]], {"gap": 50}]]}]
+   ],
+   "see": [
+    ["Look at the 2 groups. Now 1 pink tenth is with the purple hundredths.", {"k": "own"}],
+    ["Group 1 has 6 tenths. 1 tenth is 1 column of a hundred square. Color 6 columns.", [{"k": "own", "marks": [["ring", 8, 4, 265, 54]], "crop": [0, -2, 468, 66], "h": 90}, {"k": "sq100", "n": 60}]],
+    ["Group 2 has 1 tenth and 3 hundredths. Color 1 column and 3 squares green.", [{"k": "own", "marks": [["ring", 276, 4, 179, 54]], "crop": [0, -2, 468, 66], "h": 90}, {"k": "sq100", "n": 60, "n2": 13}]],
+    ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 468, 66], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
+    ["So write the 2 parts as decimals. Check: together they still make 0.73.", {"k": "own"}]
+   ]
+  },
+  "box": ["0.6", "0.13"]
+ },
+ "ido-2": {
+  "goal": "We find: the 2 parts of 0.73.",
+  "steps": [
+   "Group 1 has 5 tenths. Write 0.5.",
+   "Group 2 has 2 tenths and 3 hundredths. Add them: 0.2 + 0.03.",
+   "So group 2 is 0.23. 0.73 = 0.5 + 0.23."
+  ],
+  "why": "The groups change, but the whole is still 0.73.",
+  "say": [
+   "Group 1 is 0.5.",
+   "Group 2 is 0.23.",
+   "0.73 = 0.5 + 0.23."
+  ],
+  "answer": "0.73 = 0.5 + 0.23.",
+  "pic": {
+   "fp": "1ie0owa",
+   "make": [
+    ["Take counters for 0.73: 7 tenths and 3 hundredths.", {"k": "gk", "p": [["pvc", [0.1, 0.01], [7, 3]]]}],
+    ["Put 5 tenths in group 1.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [5]]], ["col", ["t", "not in a group yet", "n", 24], ["pvc", [0.1, 0.01], [2, 3]]], {"gap": 50}]]}],
+    ["Put the rest in group 2. What is each group worth? No counter is lost.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [5]]], ["col", ["t", "group 2", "g", 24], ["pvc", [0.1, 0.01], [2, 3]]], {"gap": 50}]]}]
+   ],
+   "see": [
+    ["Look at the 2 groups. Now 2 pink tenths are with the purple hundredths.", {"k": "own"}],
+    ["Group 1 has 5 tenths. 1 tenth is 1 column of a hundred square. Color 5 columns.", [{"k": "own", "marks": [["ring", 8, 4, 222, 54]], "crop": [0, -2, 468, 66], "h": 90}, {"k": "sq100", "n": 50}]],
+    ["Group 2 has 2 tenths and 3 hundredths. Color 2 columns and 3 squares green.", [{"k": "own", "marks": [["ring", 233, 4, 222, 54]], "crop": [0, -2, 468, 66], "h": 90}, {"k": "sq100", "n": 50, "n2": 23}]],
+    ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 468, 66], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
+    ["So write the 2 parts as decimals. Check: together they still make 0.73.", {"k": "own"}]
+   ]
+  },
+  "box": ["0.5", "0.23"]
+ },
+ "wedo-2": {
+  "goal": "We find: the missing part of 3.06.",
+  "steps": [
+   "3.06 has 3 ones. The first part is 3.",
+   "3.06 has 6 hundredths. The last part is 0.06.",
+   "The missing part is the tenths. The tenths column is empty.",
+   "So the missing number is 0. 3.06 = 3 + 0 + 0.06."
+  ],
+  "why": "An empty place has the digit 0. It keeps the other digits in their places.",
+  "say": [
+   "The tenths column is empty.",
+   "The missing number is 0."
+  ],
+  "answer": "The missing number is 0, because there are no tenths.",
+  "pic": {
+   "fp": "9ziem3",
+   "make": [
+    ["Put 3 ones counters in the ones column of a chart.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 3}]}],
+    ["Put 6 hundredths counters in the hundredths column. What number is this?", [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "h": 6}]}, {"k": "eq", "rows": ["?"]}]],
+    ["3 ones and 6 hundredths make 3.06.", [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "h": 6}]}, {"k": "eq", "rows": ["3.06"]}]],
+    ["Point to the tenths column. How many counters are there? What is that part worth?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "h": 6}], "hl": ["t"]}]
+   ],
+   "see": [
+    ["Look at the chart and the number sentence. One part of 3.06 is missing.", {"k": "own"}],
+    ["Point to the 3 ones. The first part is 3. Point to the 6 hundredths. The last part is 0.06.", {"k": "own", "marks": [["ring", 10, 72, 138, 58], ["ring", 310, 56, 138, 92]]}],
+    ["Now look at the tenths column. The missing part tells how many tenths there are.", {"k": "own", "marks": [["ring", 164, 54, 130, 94]]}],
+    ["So count the counters in the tenths column. Write that number in the box.", {"k": "own", "marks": [["arrow", 229, 120, 229, 176, "r"]]}]
+   ]
+  },
+  "box": ["0"]
+ },
+ "youdo-0": {
+  "goal": "We find: the 2 parts of 0.85.",
+  "steps": [
+   "Group 1 has 7 tenths. Write 0.7.",
+   "Group 2 has 1 tenth and 5 hundredths. Add them: 0.1 + 0.05.",
+   "So group 2 is 0.15. 0.85 = 0.7 + 0.15."
+  ],
+  "why": "The groups change, but the whole is still 0.85.",
+  "say": [
+   "Group 1 is 0.7.",
+   "Group 2 is 0.15.",
+   "0.85 = 0.7 + 0.15."
+  ],
+  "answer": "0.85 = 0.7 + 0.15.",
+  "pic": {
+   "fp": "1ie0owa",
+   "make": [
+    ["Take counters for 0.85: 8 tenths and 5 hundredths.", {"k": "gk", "p": [["pvc", [0.1, 0.01], [8, 5]]]}],
+    ["Put 7 tenths in group 1.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [7]]], ["col", ["t", "not in a group yet", "n", 24], ["pvc", [0.1, 0.01], [1, 5]]], {"gap": 50}]]}],
+    ["Put the rest in group 2. What is each group worth? No counter is lost.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [7]]], ["col", ["t", "group 2", "g", 24], ["pvc", [0.1, 0.01], [1, 5]]], {"gap": 50}]]}]
+   ],
+   "see": [
+    ["Look at the 2 groups. Which group has tenths and hundredths?", {"k": "own"}],
+    ["Group 1 has 7 tenths. 1 tenth is 1 column of a hundred square. Color 7 columns.", [{"k": "own", "marks": [["ring", 8, 4, 280, 50]], "crop": [0, -2, 545, 62], "h": 90}, {"k": "sq100", "n": 70}]],
+    ["Group 2 has 1 tenth and 5 hundredths. Color 1 column and 5 squares green.", [{"k": "own", "marks": [["ring", 291, 4, 241, 50]], "crop": [0, -2, 545, 62], "h": 90}, {"k": "sq100", "n": 70, "n2": 15}]],
+    ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 545, 62], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
+    ["So write the 2 parts as decimals. Check: together they still make 0.85.", {"k": "own"}]
+   ]
+  },
+  "box": ["0.7", "0.15"]
+ },
+ "youdo-1": {
+  "goal": "We find: the 2 parts of 0.85.",
+  "steps": [
+   "Group 1 has 4 tenths. Write 0.4.",
+   "Group 2 has 4 tenths and 5 hundredths. Add them: 0.4 + 0.05.",
+   "So group 2 is 0.45. 0.85 = 0.4 + 0.45."
+  ],
+  "why": "The groups change, but the whole is still 0.85.",
+  "say": [
+   "Group 1 is 0.4.",
+   "Group 2 is 0.45.",
+   "0.85 = 0.4 + 0.45."
+  ],
+  "answer": "0.85 = 0.4 + 0.45.",
+  "pic": {
+   "fp": "1ie0owa",
+   "make": [
+    ["Take counters for 0.85: 8 tenths and 5 hundredths.", {"k": "gk", "p": [["pvc", [0.1, 0.01], [8, 5]]]}],
+    ["Put 4 tenths in group 1.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [4]]], ["col", ["t", "not in a group yet", "n", 24], ["pvc", [0.1, 0.01], [4, 5]]], {"gap": 50}]]}],
+    ["Put the rest in group 2. What is each group worth? No counter is lost.", {"k": "gk", "p": [["row", ["col", ["t", "group 1", "o", 24], ["pvc", [0.1], [4]]], ["col", ["t", "group 2", "g", 24], ["pvc", [0.1, 0.01], [4, 5]]], {"gap": 50}]]}]
+   ],
+   "see": [
+    ["Look at the 2 groups. Both groups have pink tenths. Which one has purple hundredths?", {"k": "own"}],
+    ["Group 1 has 4 tenths. 1 tenth is 1 column of a hundred square. Color 4 columns.", [{"k": "own", "marks": [["ring", 8, 4, 163, 50]], "crop": [0, -2, 545, 62], "h": 90}, {"k": "sq100", "n": 40}]],
+    ["Group 2 has 4 tenths and 5 hundredths. Color 4 columns and 5 squares green.", [{"k": "own", "marks": [["ring", 174, 4, 358, 50]], "crop": [0, -2, 545, 62], "h": 90}, {"k": "sq100", "n": 40, "n2": 45}]],
+    ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 545, 62], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
+    ["So write the 2 parts as decimals. Check: together they still make 0.85.", {"k": "own"}]
+   ]
+  },
+  "box": ["0.4", "0.45"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Majid right?",
+  "steps": [
+   "Add Majid's parts: 0.4 + 0.01 + 0.07 = 0.48. This is not 0.57.",
+   "0.57 has 5 tenths. Majid's 0.4 has only 4 tenths.",
+   "1 more tenth is needed. Majid wrote 1 hundredth.",
+   "So circle No. The middle part is 0.1: 0.57 = 0.4 + 0.1 + 0.07."
+  ],
+  "why": "1 tenth is 10 hundredths. 0.1 is bigger than 0.01.",
+  "say": [
+   "Majid's parts make 0.48.",
+   "One more tenth is missing.",
+   "0.57 = 0.4 + 0.1 + 0.07."
+  ],
+  "answer": "No, Majid is not right. The middle part must be 0.1: 0.57 = 0.4 + 0.1 + 0.07.",
+  "pic": {
+   "fp": "19tsr6f",
+   "make": [
+    ["Take counters for 0.57: 5 tenths and 7 hundredths.", {"k": "gk", "p": [["pvc", [0.1, 0.01], [5, 7]]]}],
+    ["Now take counters for Majid's parts: 0.4, 0.01 and 0.07.", {"k": "gk", "p": [["row", ["col", ["t", "0.4", "k", 24], ["pvc", [0.1], [4]]], ["col", ["t", "0.01", "k", 24], ["pvc", [0.01], [1]]], ["col", ["t", "0.07", "k", 24], ["pvc", [0.01], [7]]], {"gap": 30}]]}],
+    ["Top row: 0.57. Bottom row: Majid's parts. Do they have the same tenths and hundredths?", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 5, "h": 7}, {"t": 4, "h": 8}]}]
+   ],
+   "see": [
+    ["Read what Majid says. The 3 parts must make 0.57 together.", {"k": "own", "marks": [["ring", 58, 41, 358, 48]]}],
+    ["Color 0.57 on a hundred square: 5 columns and 7 squares.", [{"k": "own", "h": 150}, {"k": "sq100", "n": 57}]],
+    ["Beside it, color Majid's parts: 4 columns, 1 square and 7 squares. Are they the same?", [{"k": "own", "h": 150}, {"k": "sq100", "n": [57, 48], "names": ["0.57", "Majid's parts"]}]],
+    ["Look at 0.57 again. 4 columns are orange. The green part is 0.07 and what else?", [{"k": "own", "h": 150}, {"k": "sq100", "n": 40, "n2": 17}]],
+    ["So circle Yes or No. Then write the correct middle part in the box.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "box": ["0.1"]
+ },
+ "exit-0": {
+  "goal": "We find: 2 ways to partition 0.62.",
+  "steps": [
+   "Shade 0.62 on a hundred square: 6 columns and 2 small squares.",
+   "One way: 6 columns and 2 small squares. That is 6 tenths and 2 hundredths.",
+   "Another way: 5 columns and the other 12 small squares. That is 5 tenths and 12 hundredths.",
+   "So 0.62 = 0.6 + 0.02 and 0.62 = 0.5 + 0.12."
+  ],
+  "why": "1 tenth is 10 hundredths, so the total does not change.",
+  "say": [
+   "0.62 is 62 hundredths.",
+   "1 column is 1 tenth.",
+   "0.62 = 0.5 + 0.12."
+  ],
+  "answer": "0.62 = 0.6 + 0.02 and 0.62 = 0.5 + 0.12 (other ways are correct too).",
+  "keep": [{"k": "sq100", "n": 62, "names": ["0.62"]}, [{"k": "sq100", "n": 60, "n2": 2}, {"k": "gk", "p": [["eq", "6 tenths + 2 hundredths", 36]]}], [{"k": "sq100", "n": 50, "n2": 12}, {"k": "gk", "p": [["eq", "5 tenths + 12 hundredths", 36]]}], [{"k": "own", "marks": [["t", 195, 33, "0.6", "b", 46], ["t", 326, 33, "0.02", "b", 46], ["t", 195, 101, "0.5", "b", 46], ["t", 326, 101, "0.12", "b", 46]]}]]
  }
 }

@@ -2,10 +2,10 @@
  "slug": "g5-divide-by-a-2-digit-number-with-an-area-model",
  "scripts": {
   "75736e2ea5": "23 is 20 and 3. / I *multiply* each part. | [80] + [12] = [92]. / 23 × 4 = [92].",
-  "3af8963cd0": "24 × 3 is 72. / So 24 × 3 *tens* / is 72 tens. | 24 × 30 = [720].",
+  "3af8963cd0": "24 × 3 is [72]. / So 24 × 3 *tens* / is [72] tens. | 24 × 30 = [720].",
   "0ceba36992": "0 take away 5: / I *exchange* 1 thousand. | 5,000 − 1,875 = [3,125].",
   "06a3f6ede4": "I *share* each place / into 4. | 848 ÷ 4 = [212].",
-  "e87b433075": "23 × 4 is 92. / So 23 × 4 *tens* / is 92 tens. | 23 × 40 = [920].",
+  "e87b433075": "23 × 4 is [92]. / So 23 × 4 *tens* / is [92] tens. | 23 × 40 = [920].",
   "37a4d398be": "*Take away* the hundreds, / then the tens. | 1,035 − 920 = [115].",
   "2111794267": "The part must not be / *more than* 288. | 12 × 20 = [240] fits.",
   "ff88236e8a": "List easy *multiples*. / Tens first, / then ones. | 12 × 20 = [240]. / [48] is left. / 20 + 4 = [24].",
@@ -17,8 +17,8 @@
   "61efafd0a8": "38 × 40 = [1,520]. / *Take away*: [266] left. / 38 × [7] = 266. | 1,786 ÷ 38 = [47].",
   "8021cdc71e": "15 × 200 = [3,000]. / *Take away*: [600] left. / 15 × [40] = 600. | 3,600 ÷ 15 = [240].",
   "f13522d966": "15 × 20 = [300]. / *Take away*: [60] left. / 15 × [4] = 60. | 360 ÷ 15 = [24].",
-  "13de99b277": "*Hundreds* first, / then tens, / then ones. | 100 + 20 + 4 = [124]. / 3,348 ÷ 27 = [124].",
-  "7340728fc4": "24 × 40 = 960. / Take it away: [40] left. / 24 × [1] = 24. | [16] is left: the *remainder*. / 1,000 ÷ 24 = [41] r [16].",
+  "13de99b277": "*Hundreds* first, / then tens, / then ones. | [100] + [20] + [4] = [124]. / 3,348 ÷ 27 = [124].",
+  "7340728fc4": "24 × 40 = [960]. / Take it away: [40] left. / 24 × [1] = 24. | [16] is left: the *remainder*. / 1,000 ÷ 24 = [41] r [16].",
   "962343b0f5": "36 × 40 = [1,440]. / *Take away*: [216] left. / 36 × [6] = 216. | 1,656 ÷ 36 = [46].",
   "e0b0186e19": "28 × 30 = [840]. / *Take away*: [56] left. / 28 × [2] = 56. | 896 ÷ 28 = [32].",
   "e826d0bea2": "13 × 30 = [390]. / *Take away*: [78] left. / 13 × [6] = 78. | 468 ÷ 13 = [36].",
@@ -26,6 +26,7 @@
   "430eb11ba8": "54 × 20 = [1,080]. / *Take away*: [216] left. / 54 × [4] = 216. | 1,296 ÷ 54 = [24].",
   "ad21926ee8": "45 × 50 = [2,250]. / *Take away*: [135] left. / 45 × [3] = 135. | 2,385 ÷ 45 = [53].",
   "8dbc22e808": "32 × 30 = [960]. / *Take away*: [192] left. / 32 × [6] = 192. | 1,152 ÷ 32 = [36].",
-  "5cdde71d57": "*Hundreds* first, / then tens, / then ones. | 100 + 70 + 4 = [174]. / 4,350 ÷ 25 = [174]."
+  "5cdde71d57": "*Hundreds* first, / then tens, / then ones. | [100] + [70] + [4] = [174]. / 4,350 ÷ 25 = [174].",
+  "a42415d033": "14 × 300 = [4,200]. / *Take away*: [560] left. / 14 × [40] = 560. | 4,760 ÷ 14 = [340]."
  }
 }

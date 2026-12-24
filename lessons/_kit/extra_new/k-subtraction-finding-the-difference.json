@@ -1,0 +1,212 @@
+{
+ "id": "K_Subtraction_finding_the_difference",
+ "module": "k_subtraction_finding_the_difference",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Aisha has 9 balls. Aisha has 3 more than Yousef. How many balls does Yousef have?\", svg=plain_row(9, \"ball\", s=44), work=fr(\"Yousef has {B} balls.\"), a=\"6. 9 − 3 = 6.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Aisha&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Yousef&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 3, &quot;answer&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem Aisha has 3 more than Yousef.</p><h4>Teaching point</h4><p>Aisha has MORE, so Yousef has fewer: 9 − 3 = 6.</p><h4>How to do it</h4><ol><li>Aisha has 9.</li><li>Aisha has 3 more, so Yousef has 3 fewer.</li><li>Cross out 3: 6 left.</li><li>Write 6.</li></ol><h4>ELL access</h4><p>Students say: “Aisha has *more*, / so Yousef has fewer. | 9 − 3 = [6]. / Yousef has [6] balls.”</p><h4>Tier 2-3 access</h4><p>Act it out: 9 balls, take away the 3 extra. Ask, how many does Yousef have?</p><h4>Watch for</h4><p>Writing 12 (adds 3). Response: “Who has more, Aisha or Yousef?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Aisha&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Yousef&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 3, &quot;answer&quot;: 6}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 9, &quot;to&quot;: 0, &quot;marker&quot;: 9}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build Aisha's tower of 9 cubes.</li><li>Aisha has 3 more, so snap off 3.</li><li>Count what is left. It is Yousef's tower.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 9}]\"></div><h5>Visual</h5><ol><li>Point to Aisha's 9 balls on the slide.</li><li>Cross out 3 extra.</li><li>Count the balls left.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 9, &quot;rows&quot;: 5}]\"></div><h5>Teacher words</h5><p>“Aisha has more. Take the 3 extra away to find Yousef: 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Aisha&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Yousef&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 3, &quot;answer&quot;: 6}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [9, 6]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;jumps&quot;: [[9, 8, &quot;&quot;], [8, 7, &quot;&quot;], [7, 6, &quot;&quot;]], &quot;marks&quot;: [9, {&quot;at&quot;: 6, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 6}]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many balls with your fingers or a card.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;correct_when&quot;: &quot;Shows 6 (fingers or the 6 card): 6. 9 \\u2212 3 = 6.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Aisha&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Yousef&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 3, &quot;answer&quot;: 6}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many balls Yousef has.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 9 and 3.",
+     "Draw a Compare bar. Aisha’s bar is 9. Yousef’s bar is 3 shorter. Yousef’s bar is the ? box.",
+     "Yousef has 3 fewer: 9 − 3.",
+     "So 9 − 3 = 6. Yousef has 6 balls."
+    ],
+    "why": "The bar we find is shorter. A part of the long bar is missing. Check: 3 + 6 = 9.",
+    "say": [
+     "A part is missing.",
+     "9 − 3 = 6.",
+     "Yousef has 6 balls."
+    ],
+    "answer": "6. 9 − 3 = 6.",
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Aisha",
+         "parts": [
+          [
+           9,
+           "9",
+           "r"
+          ]
+         ]
+        },
+        {
+         "lab": "Yousef",
+         "parts": [
+          [
+           6,
+           "6",
+           "b"
+          ],
+          [
+           3,
+           "3",
+           "o",
+           "x"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 − 3 = 6"
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many balls Yousef has.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "9",
+       "3"
+      ],
+      "q": "Find how many balls Yousef has."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Aisha",
+        "parts": [
+         [
+          9,
+          "9",
+          "r"
+         ]
+        ]
+       },
+       {
+        "lab": "Yousef",
+        "parts": [
+         [
+          6,
+          "?",
+          "o",
+          "d"
+         ],
+         [
+          3,
+          "3",
+          "o",
+          "x"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Aisha",
+         "parts": [
+          [
+           9,
+           "9",
+           "r"
+          ]
+         ]
+        },
+        {
+         "lab": "Yousef",
+         "parts": [
+          [
+           6,
+           "?",
+           "o",
+           "d"
+          ],
+          [
+           3,
+           "3",
+           "o",
+           "x"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 − 3 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Aisha",
+         "parts": [
+          [
+           9,
+           "9",
+           "r"
+          ]
+         ]
+        },
+        {
+         "lab": "Yousef",
+         "parts": [
+          [
+           6,
+           "?",
+           "o",
+           "d"
+          ],
+          [
+           3,
+           "3",
+           "o",
+           "x"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 − 3 = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Aisha has 3 more than Yousef.",
+    "ask": "How many balls does Yousef have?",
+    "right": "6. 9 − 3 = 6.",
+    "mistake": "Writes 12: adds 3 because it says more."
+   },
+   "materials": "9 linking cubes"
+  }
+ ]
+}

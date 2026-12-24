@@ -131,10 +131,318 @@
   "why": "We take away ones from ones and tens from tens. Check: 41 + 31 = 72.",
   "say": [
    "Ones first, then tens.",
-   "2 − 1 = 1 ones.",
+   "2 − 1 = 1 one.",
    "7 − 3 = 4 tens.",
    "72 − 31 = 41."
   ],
   "answer": "72 − 31 = 41."
+ },
+ "ido-2": {
+  "goal": "We find: is 1 month the same as 4 weeks?",
+  "steps": [
+   "1 week has 7 days. 4 × 7 = 28.",
+   "4 weeks = 28 days.",
+   "March has 31 days.",
+   "31 is 3 more than 28.",
+   "So circle No. 4 weeks = 28 days, but March has 31 days."
+  ],
+  "why": "March is 3 days longer than 4 weeks.",
+  "say": [
+   "4 weeks is 28 days.",
+   "March has 31 days.",
+   "They are not the same."
+  ],
+  "answer": "No. 4 weeks is 28 days, but March has 31 days.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["bar", [["4 weeks", [[28, "28 days", "r"]]], ["March", [[28, "28 days", "b"], [3, "3", "y"]]]], {}], ["eq", "28 days is {b:not} 31 days.", 32], ["opt", ["Yes", "No"], {}]]}]
+ },
+ "pre-0": {
+  "goal": "We find: which day comes after Monday?",
+  "steps": [
+   "Say the days in order: Sunday, Monday.",
+   "After means the next day.",
+   "So Tuesday comes after Monday."
+  ],
+  "why": "The days always come in the same order.",
+  "say": [
+   "Sunday, Monday, Tuesday.",
+   "Tuesday comes after Monday."
+  ],
+  "answer": "Tuesday comes after Monday.",
+  "keep": [{"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {"now": 1, "j": ["", "next day"]}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {"j": ["", "next day"]}]]}],
+  "fill": ["Tuesday"]
+ },
+ "pre-1": {
+  "goal": "We find: which month comes before January?",
+  "steps": [
+   "January is the first month of a new year.",
+   "The month before it is the last month of the old year.",
+   "Say the months: October, November, and 1 more.",
+   "So December comes before January."
+  ],
+  "why": "The year ends with December. Then January starts a new year.",
+  "say": [
+   "October, November, December, January.",
+   "December comes before January."
+  ],
+  "answer": "December comes before January.",
+  "keep": [{"k": "gk", "p": [["trk", ["October", "November", "?", "January"], {"now": 3, "z": 21}]]}, {"k": "gk", "p": [["trk", ["October", "November", "?", "January"], {"z": 21}], ["t", "the old year ends, then a new year starts", "k", 22]]}, {"k": "gk", "p": [["trk", ["October", "November", "?", "January"], {"now": [0, 1], "z": 21}]]}, {"k": "gk", "p": [["trk", ["October", "November", "?", "January"], {"z": 21}]]}],
+  "fill": ["December"]
+ },
+ "wedo-2": {
+  "goal": "We find: 2 weeks ? 14 days",
+  "steps": [
+   "1 week has 7 days.",
+   "2 weeks: 2 × 7 = 14 days.",
+   "14 days and 14 days are the same.",
+   "So 2 weeks = 14 days."
+  ],
+  "why": "2 weeks is 7 + 7 days, and that is 14 days.",
+  "say": [
+   "1 week is 7 days.",
+   "2 weeks is 14 days.",
+   "They are equal."
+  ],
+  "answer": "2 weeks = 14 days."
+ },
+ "wedo-3": {
+  "goal": "We find: does a leap year have 366 days?",
+  "steps": [
+   "A normal year has 365 days.",
+   "A leap year has 1 more day, February 29.",
+   "365 + 1 = 366.",
+   "So it is True. A leap year has 366 days."
+  ],
+  "why": "The extra day is February 29.",
+  "say": [
+   "A year has 365 days.",
+   "A leap year has 1 more.",
+   "365 + 1 = 366."
+  ],
+  "answer": "True. A leap year has 366 days.",
+  "keep": [0, 1, -1, {"k": "gk", "p": [["bar", [["leap year", [[80, "365 days", "r"], [14, "1 more", "g"]]]], {"top": "366 days"}], ["eq", "{r:365} + {g:1} = {b:366}", 38], ["opt", [["True", "now"], ["False", "dim"]]]]}]
+ },
+ "youdo-1": {
+  "goal": "We find: which month comes after June?",
+  "steps": [
+   "Say the months in order: April, May, June.",
+   "After June means the next month.",
+   "So July comes after June."
+  ],
+  "why": "The months always come in the same order.",
+  "say": [
+   "April, May, June, July.",
+   "July comes after June."
+  ],
+  "answer": "The month after June is July.",
+  "keep": [{"k": "gk", "p": [["trk", ["April", "May", "June", "?"], {}]]}, {"k": "gk", "p": [["trk", ["April", "May", "June", "?"], {"now": 2, "j": ["", "", "next"]}]]}, {"k": "gk", "p": [["trk", ["April", "May", "June", "?"], {"j": ["", "", "next"]}]]}],
+  "fill": ["July"]
+ },
+ "youdo-3": {
+  "goal": "We find: which months have 30 days?",
+  "steps": [
+   "April has 30 days.",
+   "May has 31 days.",
+   "June has 30 days.",
+   "July has 31 days.",
+   "So circle April and June. They have 30 days."
+  ],
+  "why": "April and June stop at 30. May and July stop at 31.",
+  "say": [
+   "April has 30 days.",
+   "June has 30 days.",
+   "May and July have 31."
+  ],
+  "answer": "April and June have 30 days.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["bar", [["April", [[30, "30 days", "b"]]], ["May", [[31, "31 days", "e"]]], ["June", [[30, "30 days", "b"]]], ["July", [[31, "31 days", "e"]]]], {}], ["opt", ["April", "May", "June", "July"], {"z": 32}]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: how many days are in February in a leap year?",
+  "steps": [
+   "February has 28 days in a normal year.",
+   "A leap year has 1 more day.",
+   "28 + 1 = 29.",
+   "So February has 29 days in a leap year. Circle b."
+  ],
+  "why": "The extra day in a leap year is February 29.",
+  "say": [
+   "February has 28 days.",
+   "A leap year has 1 more.",
+   "28 + 1 = 29."
+  ],
+  "answer": "b) February has 29 days in a leap year."
+ },
+ "youdo-6": {
+  "goal": "We find: 5 weeks = ? days. Is it more or less than 30 days?",
+  "steps": [
+   "1 week has 7 days.",
+   "5 weeks: 5 × 7 = 35 days.",
+   "35 is 5 more than 30.",
+   "So 5 weeks = 35 days. It is more than 30 days."
+  ],
+  "why": "5 groups of 7 make 35, and 35 is more than 30.",
+  "say": [
+   "5 weeks is 5 × 7.",
+   "5 × 7 = 35.",
+   "35 is more than 30."
+  ],
+  "answer": "5 weeks is 35 days. It is more than 30 days."
+ },
+ "youdo-7": {
+  "goal": "We find: why is Nasser wrong?",
+  "steps": [
+   "1 week has 7 days. 4 × 7 = 28.",
+   "4 weeks = 28 days.",
+   "January has 31 days.",
+   "31 is 3 more than 28.",
+   "So 4 weeks = 28 days and January has 31 days. Nasser is wrong."
+  ],
+  "why": "January is 3 days longer than 4 weeks.",
+  "say": [
+   "4 weeks is 28 days.",
+   "January has 31 days.",
+   "January is longer than 4 weeks."
+  ],
+  "answer": "4 weeks is 28 days, but January has 31 days.",
+  "keep": [{"k": "gk", "p": [["arr", 4, 7], ["eq", "4 × 7 = {b:28}", 36]]}, {"k": "gk", "p": [["trk", ["7", "14", "21", "28"], {"j": "+7"}], ["eq", "4 weeks = {b:28} days", 30]]}, 2, 3, {"k": "gk", "p": [["bar", [["4 weeks", [[28, "28 days", "r"]]], ["January", [[28, "28 days", "b"], [3, "3", "g"]]]], {}], ["eq", "4 weeks = {b:28} days", 28], ["eq", "January = {b:31} days", 28]]}]
+ },
+ "ido-1": {
+  "goal": "We find: the days in April.",
+  "steps": [
+   "Look at the months chart.",
+   "Find the box for April.",
+   "Read the number in the April box.",
+   "So April has 30 days."
+  ],
+  "why": "Each month has its own number of days. The chart tells us.",
+  "say": [
+   "Find April.",
+   "Read the number.",
+   "April has 30 days."
+  ],
+  "answer": "April has 30 days.",
+  "pic": {
+   "fp": "1gnicj5",
+   "make": [
+    ["Put 12 month cards in order. Start with January.", {"k": "cards", "items": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "w": 4}],
+    ["Say the months. Point to each card. Which card is April?", {"k": "cards", "items": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "w": 4, "now": [0]}],
+    ["April is the 4th card.", {"k": "cards", "items": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "w": 4, "now": [3]}],
+    ["Put the April card on the April box of the chart. What number is in this box?", [{"k": "own", "marks": [["path", "M532,4 h176 v70 h-176 Z", "r"]]}, {"k": "cards", "items": ["April"]}]]
+   ],
+   "see": [
+    ["Look at the chart. Each box has a month. The small number tells the days.", {"k": "own"}],
+    ["Practice with January. How many days does January have?", {"k": "own", "marks": [["path", "M4,4 h176 v70 h-176 Z", "r"]]}],
+    ["January has 31 days.", [{"k": "own", "marks": [["path", "M4,4 h176 v70 h-176 Z", "r"]]}, {"k": "eq", "rows": ["January: 31 days"]}]],
+    ["Now find April. Read across the top row: January, February, March, ...", {"k": "own", "marks": [["ring", 534, 10, 70, 32]]}],
+    ["So read the number in the April box. Write the days.", [{"k": "own", "marks": [["path", "M532,4 h176 v70 h-176 Z", "r"]]}, {"k": "eq", "rows": ["April has ? days."]}]]
+   ]
+  },
+  "fill": ["30"]
+ },
+ "wedo-1": {
+  "goal": "We find: how many Mondays are in June.",
+  "steps": [
+   "Find the Mon column.",
+   "Do not count the empty box.",
+   "Read the dates down the column: 7, 14, 21, 28.",
+   "So count the dates. There are 4 Mondays in June."
+  ],
+  "why": "Every date in the Mon column is a Monday.",
+  "say": [
+   "Look down the Mon column.",
+   "7, 14, 21, 28.",
+   "There are 4 Mondays."
+  ],
+  "answer": "There are 4 Mondays in June.",
+  "pic": {
+   "fp": "11eutao",
+   "make": [
+    ["Put a finger on Mon at the top. Mon means Monday.", {"k": "own", "marks": [["path", "M96,54 h92 v42 h-92 Z", "r"]]}],
+    ["Slide your finger down. What is the first date in the Mon column?", {"k": "own", "marks": [["arrow", 176, 104, 176, 196, "r"]]}],
+    ["The first Monday is June 7. Put a counter on it.", {"k": "own", "marks": [["dot", 172, 166, "r"], ["path", "M96,150 h92 v54 h-92 Z", "r"]]}],
+    ["Put a counter on each Monday. Go down to the end of June. How many counters?", {"k": "own", "marks": [["dot", 172, 166, "r"], ["arrow", 176, 212, 176, 300, "r"]]}]
+   ],
+   "see": [
+    ["Look at the calendar for June. Each column is 1 day of the week.", {"k": "own"}],
+    ["Find Mon. Look at the first box in the column. Is there a date in it?", {"k": "own", "marks": [["path", "M96,54 h92 v42 h-92 Z", "r"], ["path", "M96,96 h92 v54 h-92 Z", "r"]]}],
+    ["This box is empty. Do not count it. The first Monday is 7.", {"k": "own", "marks": [["x", 112, 106, 60, 34], ["path", "M96,150 h92 v54 h-92 Z", "r"], ["t", 173, 166, "1st", "b", 15]]}],
+    ["Go down 1 box. What date is the next Monday?", {"k": "own", "marks": [["t", 173, 166, "1st", "b", 15], ["arrow", 108, 182, 108, 226, "r"]]}],
+    ["The next Monday is 14. This is the 2nd Monday.", {"k": "own", "marks": [["t", 173, 166, "1st", "b", 15], ["t", 173, 220, "2nd", "b", 15], ["path", "M96,204 h92 v54 h-92 Z", "r"]]}],
+    ["So go on down the Mon column. Count all the Mondays. Write how many.", {"k": "own", "marks": [["t", 173, 166, "1st", "b", 15], ["t", 173, 220, "2nd", "b", 15], ["arrow", 108, 236, 108, 350, "r"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M96,54 h92 v42 h-92 Z", "r"], ["path", "M96,96 h92 v54 h-92 Z", "r"]]},
+    {"k": "own", "marks": [["x", 112, 106, 60, 34], ["path", "M96,150 h92 v54 h-92 Z", "r"], ["t", 173, 166, "1st", "b", 15]]},
+    {"k": "own", "marks": [["path", "M97,151 H187 V365 H97 Z", "r"]]},
+    [{"k": "own", "marks": [["t", 173, 166, "1st", "b", 17], ["t", 173, 220, "2nd", "b", 17], ["t", 173, 274, "3rd", "b", 17], ["t", 173, 328, "4th", "b", 17]]}, {"k": "gk", "p": [["eq", "{b:4} Mondays", 34]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the day for June 15.",
+  "steps": [
+   "Find 15 on the calendar.",
+   "Go up the column to the top.",
+   "Read the short day name there.",
+   "So Tue means Tuesday. June 15 is a Tuesday."
+  ],
+  "why": "All the dates in one column are the same day of the week.",
+  "say": [
+   "Find 15.",
+   "Go up to the day name.",
+   "June 15 is a Tuesday."
+  ],
+  "answer": "June 15 is a Tuesday.",
+  "pic": {
+   "fp": "16fkt91",
+   "make": [
+    ["Find 15 on the calendar. Put a finger on it.", {"k": "own"}],
+    ["Slide a finger to the start of the row. This is 13. What day is June 13?", {"k": "own", "marks": [["ring", 22, 212, 56, 38], ["arrow", 84, 206, 84, 102, "r"]]}],
+    ["June 13 is in the Sun column. It is a Sunday.", {"k": "own", "marks": [["ring", 22, 212, 56, 38], ["path", "M4,54 h92 v42 h-92 Z", "r"]]}],
+    ["Count on from Sunday, June 13. Say a day for each date. Stop at 15.", {"k": "own", "marks": [["ring", 22, 212, 56, 38], ["arrow", 80, 251, 205, 251, "r"]]}]
+   ],
+   "see": [
+    ["Look at the calendar. June 15 has a red circle.", {"k": "own"}],
+    ["Go up 1 box from 15. What date is there?", {"k": "own", "marks": [["arrow", 273, 226, 273, 182, "r"]]}],
+    ["8 is there. June 8 and June 15 are the same day of the week.", {"k": "own", "marks": [["path", "M188,150 h92 v54 h-92 Z", "r"]]}],
+    ["Draw a line up from 15 to the top of the column. Go past 8 and 1.", {"k": "own", "marks": [["arrow", 273, 240, 273, 98, "r"]]}],
+    ["So read the day name at the top. Write the full name of the day.", [{"k": "own", "marks": [["arrow", 273, 240, 273, 98, "r"]]}, {"k": "eq", "rows": ["June 15 is a ? ."]}]]
+   ]
+  },
+  "fill": ["Tue"]
+ },
+ "exit-0": {
+  "goal": "We find: the days in a year and in a leap year.",
+  "steps": [
+   "A year has 12 months.",
+   "Add the days in all 12 months. That is 1 year.",
+   "A leap year has 1 more day. February has 29 days, not 28.",
+   "So a year has 365 days. A leap year has 366 days."
+  ],
+  "why": "The 12 months have 365 days. A leap year has 1 more day in February: 365 + 1 = 366.",
+  "say": [
+   "A year has 365 days.",
+   "A leap year has 1 more day.",
+   "That is 366 days."
+  ],
+  "answer": "A year has 365 days. A leap year has 366 days.",
+  "keep": [{"k": "cards", "items": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], "w": 6}, {"k": "cards", "items": [["Jan", "31 days"], ["Feb", "28 days"], ["Mar", "31 days"], ["Apr", "30 days"], ["May", "31 days"], ["Jun", "30 days"], ["Jul", "31 days"], ["Aug", "31 days"], ["Sep", "30 days"], ["Oct", "31 days"], ["Nov", "30 days"], ["Dec", "31 days"]], "w": 6}, {"k": "cards", "items": [["Jan", "31 days"], ["Feb", "29 days"], ["Mar", "31 days"], ["Apr", "30 days"], ["May", "31 days"], ["Jun", "30 days"], ["Jul", "31 days"], ["Aug", "31 days"], ["Sep", "30 days"], ["Oct", "31 days"], ["Nov", "30 days"], ["Dec", "31 days"]], "w": 6, "now": [1]}, {"k": "tab", "head": ["", "February", "days in all"], "rows": [["year", "28 days", "365"], ["leap year", "29 days", "366"]], "first": true, "hc": [2]}]
+ },
+ "exit-1": {
+  "goal": "We decide: <, > or = for 5 weeks and 1 month.",
+  "steps": [
+   "Change weeks to days. 1 week is 7 days. Make 5 jumps of 7.",
+   "5 × 7 = 35. 5 weeks is 35 days.",
+   "1 month has 28, 29, 30 or 31 days. Draw 2 bars: 35 days and 31 days.",
+   "So 35 is more than 31: 5 weeks > 1 month."
+  ],
+  "why": "5 weeks is 35 days. The longest month has only 31 days.",
+  "say": [
+   "1 week is 7 days.",
+   "5 weeks is 35 days.",
+   "A month has 31 days at most.",
+   "5 weeks is longer."
+  ],
+  "answer": "5 weeks > 1 month.",
+  "keep": [{"k": "line", "lo": 0, "hi": 35, "step": 7, "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"]], "ask": [35]}, [{"k": "line", "lo": 0, "hi": 35, "step": 7, "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"]], "ring": [35], "h": 210}, {"k": "eq", "rows": ["5 × 7 = 35"]}], {"k": "bar", "rows": [{"lab": "5 weeks", "parts": [[35, "35 days", "b"]]}, {"lab": "1 month", "parts": [[31, "31 days at most", "o"]]}]}, [{"k": "bar", "rows": [{"lab": "5 weeks", "parts": [[35, "35 days", "b"]]}, {"lab": "1 month", "parts": [[31, "31 days at most", "o"]]}], "h": 210}, {"k": "eq", "rows": ["5 weeks [>] 1 month"]}]]
  }
 }

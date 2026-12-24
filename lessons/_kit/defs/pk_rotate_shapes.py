@@ -69,7 +69,7 @@ L = dict(
              a="the hexagon (in the middle)", slide="Circle the same shape."),
     ],
     intro=dict(
-        vocab=[("turn", "spin it round"), ("fit", "it goes in the space"), ("match", "the same shape")],
+        vocab=[("turn", "spin it around"), ("fit", "it goes in the space"), ("match", "the same shape")],
         svg=side(shp("tri", 100), turn_arrow(60), shp("tri", 100, rot=180), gap=26),
         rule="A turned shape is still the same shape. We turn it to make it fit.",
         stem="I need to turn the shape to make it fit.",
@@ -130,7 +130,7 @@ L["guide"] = guide(
     warm="2 boxes, 3 minutes. Read each box aloud; children point first, then circle. Review: take away (last week), heavier (last term).",
     check=["Point to the square.", "Find the same shape as mine."],
     gate="if a child cannot pick out a triangle or a square the usual way up, go back to Step 1: name the shape, choose it, then add the turn.",
-    words=["<b>turn</b> = spin it round", "<b>fit</b> = it goes in the space", "<b>match</b> = the same shape"],
+    words=["<b>turn</b> = spin it around", "<b>fit</b> = it goes in the space", "<b>match</b> = the same shape"],
     tw=["“Which shape will match?”", "“Will it fit? Try it. Now turn it.”", "“How did you make the shape fit?”"],
     resources="Pattern blocks (a tub per table), picture templates (big triangle, kite, house, boat, flower) in color and outline only, a feely bag for Find my shape.",
     ido_route=["Turn one block by hand: same shape.", "Big triangle: turn the triangle point down to fit.", "Kite: turn the square onto its corner.", "Say the stem every time."],
@@ -273,7 +273,7 @@ _add26(L, {
            "“A turned triangle is still a triangle: 3 sides.”", [S2({"name": "triangle", "rotate": 180}, {"name": "triangle", "rotate": 90}, "triangle", show=["sides"])]),
         _S(["Hold a long rectangle block lying down.", "Stand it up: a quarter turn.", "Lay it on the shapes on the page."], ["Point to the long sides of the yellow box shape.", "Find the shape with long sides, standing up."],
            "“It is the same rectangle, turned.”", [S2("rectangle", {"name": "rectangle", "rotate": 90}), TQ("quarter")]),
-        _S(["Hold a triangle block point down.", "Turn it point up.", "Trace round it in the rocket space."], ["Point to the space: point up.", "Draw the triangle with its point up."],
+        _S(["Hold a triangle block point down.", "Turn it point up.", "Trace around it in the rocket space."], ["Point to the space: point up.", "Draw the triangle with its point up."],
            "“Turn it so the point goes up. Then draw.”", [S2({"name": "triangle", "rotate": 180}), TQ("half")]),
     ],
     "exit": [
@@ -299,9 +299,9 @@ L["warm4_guides"] = [
           support=_S(["Fill a ten frame. Put 3 more counters next to it.", "Say 10, then 11, 12, 13."], ["Point to 11, 12 on the track.", "Step 1 box along: 13."],
                      "“10 and 3 more is 13.”", [{"k": "numbertrack", "from": 11, "to": 15, "hide": [13], "marker": 12}, {"k": "tenframe", "count": 10, "count2": 3, "frames": 2}])),
     _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
-          point="The heavier thing pushes its side down.", ell="Frame: “The brick is heavier.”", tier2="Hold a brick and a sweet, one in each hand.",
-          watch="Circling the sweet. Response: “Which side is down? Down is heavier.”", tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
-          support=_S(["Put a sweet on one pan and a brick on the other.", "Watch the brick side go down."], ["Point to the low side: heavier.", "Circle what is on it."],
+          point="The heavier thing pushes its side down.", ell="Frame: “The brick is heavier.”", tier2="Hold a brick and a candy, one in each hand.",
+          watch="Circling the candy. Response: “Which side is down? Down is heavier.”", tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a candy on one pan and a brick on the other.", "Watch the brick side go down."], ["Point to the low side: heavier.", "Circle what is on it."],
                      "“Down is heavier.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
 ]
 

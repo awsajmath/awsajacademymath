@@ -19,7 +19,7 @@
   {"n": 17, "say": "Check each one with groups of 4.", "ask": "Is 18 ÷ 4 = 4 true or false?", "look_for": {"right": "True. False (18 does not make equal groups of 4). True.", "mistake": "Circles True for 18 ÷ 4 = 4: forgets the 2 left over."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Is 18 ÷ 4 = 4 true?", "look_for": {"right": "1: 5 · 2: 9 · 3: True. False (18 does not make equal groups of 4). True.", "mistake": "Circles True for 18 ÷ 4 = 4: forgets the 2 left over."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 44 shared into 4 equal groups?", "look_for": {"right": "11. 11.", "mistake": "Giving two different answers for the two sentences."}},
-  {"n": 20, "say": "Try 10 and see if any are left over.", "ask": "Is Mo right?", "look_for": {"right": "No. 10 makes 2 groups of 4 and 2 are left over.", "mistake": "Says Yes: thinks every even number splits into 4s, like 8 and 12."}},
+  {"n": 20, "say": "Try 14 and see if any are left over.", "ask": "Is Mo right?", "look_for": {"right": "No. 14 makes 3 groups of 4 and 2 are left over.", "mistake": "Says Yes: thinks every even number splits into 4s, like 8 and 12."}},
   {"n": 21, "say": "Share the dots one at a time onto 4 plates.", "ask": "How many dots are on each plate?", "look_for": {"right": "2 on each plate", "mistake": "Writing 4: the number of plates."}},
   {"n": 22, "say": "Share 28 into 4 equal parts.", "ask": "What is 28 ÷ 4?", "look_for": {"right": "7 (each part is 7)", "mistake": "Writing 24: taking away 4."}},
   {"n": 23, "say": "Count in 4s to 28.", "ask": "How many groups of 4 are in 28?", "look_for": {"right": "b) 7", "mistake": "Circling 24: taking away 4."}},

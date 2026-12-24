@@ -5,14 +5,16 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "base10_units",
   "cubes",
-  "number_line",
+  "paper_to_fold",
   "coins_notes",
   "clock",
   "ruler",
+  "balance",
   "stickers",
-  "base10_rods",
-  "base10_units",
+  "number_line",
   "plates"
  ],
  "materials": [
@@ -29,24 +31,60 @@
    "example": "Share 20 counters into 4 cups, 1 at a time.",
    "sources": [
     "Warm-up 1",
+    "Warm-up 2",
     "Warm-up 3",
     "Check 6",
     "You Do (slide 20)"
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "35 cubes per student (385 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 35,
-   "class_total": 385,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a tower of 35 cubes in tens (12 o'clock) and a tower of 20 (8 o'clock).",
+   "example": "Build 342 and 157 with flats, rods and cubes.",
    "sources": [
+    "Warm-up 4",
+    "Check 7",
     "We Do (slide 10)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 342 and 157 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 7",
+    "We Do (slide 10)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a tower of 12 cubes for day 6.",
+   "sources": [
     "We Do (slide 11)",
     "You Do (slide 16)",
     "You Do (slide 17)",
@@ -56,18 +94,18 @@
    ]
   },
   {
-   "id": "number_line",
-   "item": "Number line",
-   "amount": "1 line per student (11 for the class with the teacher set)",
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Rulers, sticky notes to cover the graph, a number line to count the scale, the grid tool.",
+   "example": "Hold a paper strip next to the scale.",
    "sources": [
-    "Support line (Student sheet note)"
+    "We Do (slide 12)"
    ]
   },
   {
@@ -99,10 +137,7 @@
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
-    "You Do (slide 14)",
-    "1 · ★",
-    "You Do (slide 20)"
+    "We Do (slide 10)"
    ]
   },
   {
@@ -129,6 +164,22 @@
    ]
   },
   {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "lesson",
+   "example": "Find 25 on the scale, halfway between 20 and 30.",
+   "sources": [
+    "Exit 2",
+    "You Do (slide 22)"
+   ]
+  },
+  {
    "id": "stickers",
    "item": "Stickers or sticky notes",
    "amount": "5 stickers per student (55 for the class with the teacher set)",
@@ -144,33 +195,19 @@
    ]
   },
   {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 35 with 3 ten rods and 5 ones.",
+   "example": "Put a counter on 47 on your desk number line, 40 to 50.",
    "sources": [
-    "Check 7"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 35 with 3 ten rods and 5 ones.",
-   "sources": [
-    "Check 7"
+    "Warm-up 2",
+    "Support line (Student sheet note)"
    ]
   },
   {

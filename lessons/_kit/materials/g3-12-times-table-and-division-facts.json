@@ -8,9 +8,9 @@
   "counters",
   "base10_rods",
   "base10_units",
+  "cubes",
   "mult_chart",
   "plates",
-  "coins_notes",
   "grid_paper",
   "straws",
   "number_line"
@@ -26,9 +26,8 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 6 rows of 10, 1, 1 with place value counters.",
+   "example": "Make 4 tens and 8 ones with place value counters.",
    "sources": [
-    "I Do (slide 9)",
     "We Do (slide 13)",
     "Support line (Student sheet note)"
    ]
@@ -36,56 +35,86 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "25 counters per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 84 counters (or 7 ten rods and 14 ones).",
+   "example": "Take 24 counters. They are the eggs.",
    "sources": [
     "Warm-up 1",
+    "Warm-up 4",
     "Check 6",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
-    "Exit 1",
-    "You Do (slide 20)",
-    "You Do (slide 21)",
-    "... 1 more"
+    "Exit 1"
    ]
   },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count 12 ten rods in 10s.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "Exit 1",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 84 counters (or 7 ten rods and 14 ones).",
+   "example": "Exchange 10 cubes for 1 rod.",
    "sources": [
+    "Check 7",
     "I Do (slide 8)",
-    "We Do (slide 12)"
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "You Do (slide 21)",
+    "... 1 more"
    ]
   },
   {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 3 rows: 1 ten rod and 2 ones in each.",
+   "example": "Count on all the cubes.",
    "sources": [
-    "I Do (slide 8)",
-    "We Do (slide 12)"
+    "Check 7",
+    "I Do (slide 9)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★"
    ]
   },
   {
@@ -106,32 +135,16 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "8 plates per student (88 for the class with the teacher set)",
+   "amount": "9 plates per student (99 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 8,
-   "class_total": 88,
+   "per_amount": 9,
+   "class_total": 99,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share 24 counters into 8 cups: 3 in each.",
+   "example": "Share 9 ten rods into 9 cups and count 1 cup.",
    "sources": [
-    "I Do (slide 10)",
     "Exit 1"
-   ]
-  },
-  {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Pay with 5 notes of QR 10.",
-   "sources": [
-    "You Do (slide 24)"
    ]
   },
   {
@@ -174,7 +187,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make a number line on the floor from 460 to 470.",
+   "example": "Put a counter on 467 on your desk number line, 460 to 470.",
    "sources": [
     "Warm-up 4"
    ]

@@ -1,0 +1,3706 @@
+{
+ "g1-two-step-problems-us-dollars-cents": [
+  {
+   "has": "45, then 25: QR",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 45,
+    "parts": [
+     30,
+     15
+    ],
+    "unit": "QR"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     30,
+     15
+    ],
+    "answer": 45,
+    "fits": "Lina has QR 30. Dad gives Lina QR 15. How much money is that?",
+    "unit": "QR",
+    "then": "Lina spends QR 20: take away 20."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-equivalent-capacities-and-volumes-litres-and-millilitres": [
+  {
+   "has": "The jug has 350 mL; 350 + 650 = 1,000, so 650 mL",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 1000,
+    "parts": [
+     350,
+     "?"
+    ],
+    "unit": "mL"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 1000,
+    "parts": [
+     350,
+     "?"
+    ],
+    "answer": 650,
+    "fits": "There are 350 mL. Find how many more mL make 1,000 mL.",
+    "unit": "mL"
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "The jug has 450 mL; 450 + 550 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 1000,
+    "parts": [
+     450,
+     "?"
+    ],
+    "unit": "mL"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 1000,
+    "parts": [
+     450,
+     "?"
+    ],
+    "answer": 550,
+    "fits": "There are 450 mL. Find how many more mL make 1,000 mL.",
+    "unit": "mL"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-interpret-pictograms": [
+  {
+   "has": "Monday and Tuesday: 30 + 20 = 50. 50 is more than 40, so",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Mon + Tue",
+      "value": 50
+     },
+     {
+      "label": "Wed",
+      "value": 40
+     }
+    ],
+    "diff": "?",
+    "answer": 10
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "2 days",
+      "value": 50
+     },
+     {
+      "label": "Wed",
+      "value": 40
+     }
+    ],
+    "diff": "?",
+    "answer": 10,
+    "fits": "50 on Monday and Tuesday. 40 on Wednesday. How many more?"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-make-connections": [
+  {
+   "has": "500 + 400 = 900; 700 − 300 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 900,
+    "parts": [
+     500,
+     "?"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 900,
+    "parts": [
+     500,
+     "?"
+    ],
+    "answer": 400,
+    "fits": "500 + ? = 900"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-make-decisions": [
+  {
+   "has": "Decide the operation",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     34,
+     25
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     34,
+     25
+    ],
+    "answer": 59,
+    "fits": "34 red, 25 blue. How many altogether?"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-minutes-and-seconds": [
+  {
+   "has": "1 day is 24 hours: the hour hand goes around the clock 2",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 24,
+    "parts": [
+     12,
+     12
+    ],
+    "unit": "hours"
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g2-multiples-of-5-and-10": [
+  {
+   "has": "★★★ Reason: a 5-ending number plus a multiple of 10 makes",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 65,
+    "parts": [
+     60,
+     5
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g2-multiplication-equal-groups": [
+  {
+   "has": "Groups of 0: empty groups, so 0 altogether. The number of groups is",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "total": "?",
+    "groups": 5,
+    "each": 0,
+    "answer": 0
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g2-number-line-to-1000": [
+  {
+   "has": "to fill the boxes: 300, 700",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 10,
+    "each": "?",
+    "answer": 100
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 10,
+    "each": "?",
+    "answer": 100,
+    "fits": "1,000 is cut into 10 equal intervals. Find how much each interval is worth.",
+    "then": "Count in 100s to each arrow."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-reasoning-with-fractions-of-an-amount": [
+  {
+   "has": "Partition to halve: 100 ÷ 2 = 50, 70 ÷ 2 = 35, so 85",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 170,
+    "parts": [
+     100,
+     70
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 170,
+    "groups": 2,
+    "each": "?",
+    "answer": 85,
+    "fits": "170 riyals are shared equally between 2 children. How much does each child get?"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-scaling": [
+  {
+   "has": "Twice as many as 6 is 2 × 6 = 12, not 6 +",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "6",
+      "value": 6
+     },
+     {
+      "label": "twice",
+      "value": 12
+     }
+    ],
+    "diff": "?",
+    "answer": 12
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 2,
+    "each": 6,
+    "total": "?",
+    "answer": 12,
+    "fits": "Twice as many as 6: 2 × 6 ="
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "2 parts of 5: 10",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "red",
+      "value": 5
+     },
+     {
+      "label": "blue",
+      "value": 10
+     }
+    ],
+    "diff": "?",
+    "answer": 10
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 2,
+    "each": 5,
+    "total": "?",
+    "answer": 10,
+    "fits": "A blue rope is 2 times 5 m. 2 × 5 =",
+    "unit": "m"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-solve-longer-by-problems-using-bar-models": [
+  {
+   "has": "The short bar is the ?: 47 − 9 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Yusuf",
+      "value": "?"
+     },
+     {
+      "label": "Fatima",
+      "value": 47
+     }
+    ],
+    "diff": "?",
+    "unit": "cm",
+    "answer": 38
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Yusuf",
+      "value": "?"
+     },
+     {
+      "label": "Fatima",
+      "value": 47
+     }
+    ],
+    "diff": 9,
+    "answer": 38,
+    "fits": "Fatima's ribbon is 47 cm. It is 9 cm longer than Yusuf's ribbon. Find the length of Yusuf's ribbon.",
+    "unit": "cm"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-solve-shorter-by-problems-using-bar-models": [
+  {
+   "has": "Red is 16 shorter, so blue is red plus the gap: blue is the long bar,",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "red",
+      "value": 52
+     },
+     {
+      "label": "blue",
+      "value": "?"
+     }
+    ],
+    "diff": "?",
+    "unit": "cm",
+    "answer": 68
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Red",
+      "value": 52
+     },
+     {
+      "label": "Blue",
+      "value": "?"
+     }
+    ],
+    "diff": 16,
+    "answer": 68,
+    "fits": "The red ribbon is 52 cm. It is 16 cm shorter than the blue ribbon. Find the length of the blue ribbon.",
+    "unit": "cm"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-subtract-fractions": [
+  {
+   "has": "Difference:",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "A",
+      "value": 6
+     },
+     {
+      "label": "B",
+      "value": 2
+     }
+    ],
+    "diff": "?",
+    "unit": "sevenths",
+    "answer": 4
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "6/7",
+      "value": 6
+     },
+     {
+      "label": "2/7",
+      "value": 2
+     }
+    ],
+    "diff": "?",
+    "answer": 4,
+    "fits": "How many more is 6 sevenths than 2 sevenths?",
+    "unit": "sevenths"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-tell-the-time-to-the-minute": [
+  {
+   "has": "The hour hand is going to 3, so it is 29 minutes to",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 60,
+    "parts": [
+     31,
+     "?"
+    ],
+    "answer": 29,
+    "unit": "minutes"
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g2-the-8-times-table": [
+  {
+   "has": "48, 7 and",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     32,
+     32
+    ],
+    "answer": 64
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 6,
+    "each": 8,
+    "total": "?",
+    "answer": 48,
+    "fits": "6 × 8 ="
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "★ 72, 64, 56,",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 12,
+    "each": 8,
+    "total": "?",
+    "answer": 96
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g2-two-way-tables": [
+  {
+   "has": "40 − 20 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "A",
+      "value": 40
+     },
+     {
+      "label": "B",
+      "value": 20
+     }
+    ],
+    "diff": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Football",
+      "value": 40
+     },
+     {
+      "label": "Rugby",
+      "value": 20
+     }
+    ],
+    "diff": "?",
+    "answer": 20,
+    "fits": "40 children chose Football. 20 children chose Rugby. How many more chose Football?"
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "Swim: 8 + 7 = 15. Run: 3 + 6 = 9. 15 − 9 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "A",
+      "value": 15
+     },
+     {
+      "label": "B",
+      "value": 9
+     }
+    ],
+    "diff": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Swim",
+      "value": 15
+     },
+     {
+      "label": "Run",
+      "value": 9
+     }
+    ],
+    "diff": "?",
+    "answer": 6,
+    "fits": "15 children chose Swim. 9 children chose Run. How many more chose Swim?"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-use-scales": [
+  {
+   "has": "From 100 to 200 is 100; 100 ÷ 10 = 10 each; 5 intervals past 100 is",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 100,
+    "groups": 10,
+    "each": "?",
+    "answer": 10
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 100,
+    "groups": 2,
+    "each": "?",
+    "answer": 50,
+    "fits": "From 100 to 200 is 100. The arrow is halfway. Find half of 100.",
+    "then": "Now add 100 and 50."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "100 ÷ 5 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 100,
+    "groups": 5,
+    "each": 20
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 100,
+    "groups": 5,
+    "each": "?",
+    "answer": 20,
+    "fits": "100 is cut into 5 equal intervals. Find how much each interval is worth."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "200 ÷ 5 = 40; 3 intervals:",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 5,
+    "each": 40
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 5,
+    "each": "?",
+    "answer": 40,
+    "fits": "200 is cut into 5 equal intervals. Find how much each interval is worth.",
+    "then": "Count 3 intervals to the arrow."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-what-is-perimeter": [
+  {
+   "has": "Go all the way around: 2 + 2 + 2 + 2 = 8",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     3,
+     3,
+     3,
+     3
+    ],
+    "answer": 12,
+    "unit": "cm"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "answer": 8,
+    "fits": "Each side of the square is 2 cm. Find the perimeter. 2 + 2 + 2 + 2 =",
+    "unit": "cm"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g2-years-months-and-days": [
+  {
+   "has": "5 weeks = 5 × 7 = 35 days; 35 is more than",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "5 weeks",
+      "value": 35
+     },
+     {
+      "label": "30 days",
+      "value": 30
+     }
+    ],
+    "diff": "?",
+    "answer": 5,
+    "unit": "days"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 5,
+    "each": 7,
+    "total": "?",
+    "answer": 35,
+    "fits": "5 weeks of 7 days. How many days?",
+    "unit": "days",
+    "then": "Now compare 35 with 30."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-11-times-table-and-division-facts": [
+  {
+   "has": "110 and 121 have 2 digits the same, but 12 × 11 = 132 does not. One example that",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 132,
+    "parts": [
+     88,
+     "?"
+    ],
+    "answer": 44
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g3-6-times-table-and-division-facts": [
+  {
+   "has": "6 × 6 = 36; 70 ÷ 7 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 70,
+    "groups": 7,
+    "each": 10
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 7,
+    "each": 10,
+    "total": "?",
+    "answer": 70,
+    "fits": "? ÷ 7 = 10. Multiply back: 7 × 10 ="
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-7-times-table-and-division-facts": [
+  {
+   "has": "11;",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 24,
+    "groups": "?",
+    "each": 8
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 24,
+    "each": 8,
+    "groups": "?",
+    "answer": 3,
+    "fits": "24 ÷ ? = 8. How many 8s make 24?"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-compare-and-order-non-unit-fractions": [
+  {
+   "has": "× 2 is double: 2 groups of 9 is 9 + 9 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 18,
+    "groups": 2,
+    "each": 9
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 2,
+    "each": 9,
+    "total": "?",
+    "answer": 18,
+    "fits": "2 × 9 ="
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-comparison-sum-and-difference": [
+  {
+   "has": "Banana ends on 20",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Banana",
+      "value": 20
+     },
+     {
+      "label": "Apple",
+      "value": 12
+     }
+    ],
+    "diff": "?",
+    "answer": 8
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g3-divide-a-2-digit-number-by-10": [
+  {
+   "has": "56 = 50 + 6. 50 ÷ 10 = 5 and 6 ÷ 10 = 0.6:",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 56,
+    "parts": [
+     50,
+     6
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "71 = 70 + 1. 7 + 0.1 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 71,
+    "parts": [
+     70,
+     1
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g3-divide-a-number-by-1-and-itself": [
+  {
+   "has": "Divide by 1 stays the same, so the box is 18. A number ÷ itself is 1,",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 18,
+    "groups": 1,
+    "each": 18
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g3-estimate-answers": [
+  {
+   "has": "Estimate each: a 600, b 600, c 800, d 600: circle a, b and",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "parts": [
+     300,
+     300
+    ],
+    "whole": "?",
+    "answer": 600
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g3-estimate-on-a-number-line-to-10000": [
+  {
+   "has": "Check the interval first: 10,000 ÷ 5 = 2,000, so the arrow is 7,000,",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 10000,
+    "groups": 5,
+    "each": "?",
+    "answer": 2000
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 2000,
+    "groups": 2,
+    "each": "?",
+    "answer": 1000,
+    "fits": "From 6,000 to 8,000 is 2,000. The arrow is halfway. Find half of 2,000.",
+    "then": "Now add 6,000 and 1,000."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-factor-pairs": [
+  {
+   "has": "___ ÷ 7 = 10 means 10 groups of 7: 70. ___ ÷ 9 = 5 means 5 groups of",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 70,
+    "groups": 10,
+    "each": 7
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 10,
+    "each": 7,
+    "total": "?",
+    "answer": 70,
+    "fits": "10 × 7 =",
+    "then": "Then the same way: 9 × 5."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "5 rows of what make 35? 5 × 7 = 35. ___ ÷ 4 = 8 is 8 groups of 4: 32.",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 32,
+    "groups": 8,
+    "each": 4
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 8,
+    "each": 4,
+    "total": "?",
+    "answer": 32,
+    "fits": "8 × 4 ="
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-find-missing-lengths-in-rectilinear-shapes": [
+  {
+   "has": "The bottom (6 cm) is the whole width and the top (4 cm) is a part, so",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 6,
+    "parts": [
+     4,
+     "?"
+    ],
+    "unit": "cm"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 6,
+    "parts": [
+     4,
+     "?"
+    ],
+    "answer": 2,
+    "fits": "The long side is 6 cm. One part is 4 cm. Find the missing side. 6 − 4 =",
+    "unit": "cm"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-interpret-charts": [
+  {
+   "has": "Each circle stands for 4, so 2 circles are 8; half a circle is half",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Mon",
+      "value": 12
+     },
+     {
+      "label": "Tue",
+      "value": 10
+     }
+    ],
+    "diff": "?",
+    "answer": 2
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "The scale goes up in 2s; the music bar stops halfway between 2 and 4,",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "PE",
+      "value": 8
+     },
+     {
+      "label": "Art",
+      "value": 6
+     }
+    ],
+    "diff": "?",
+    "answer": 2
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "1 circle = 2: 4 circles are 2, 4, 6,",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Apples",
+      "value": 8
+     },
+     {
+      "label": "Dates",
+      "value": 6
+     }
+    ],
+    "diff": "?",
+    "answer": 2
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "The scale goes up in 5s; the walk bar ends on",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Car",
+      "value": 25
+     },
+     {
+      "label": "Walk",
+      "value": 15
+     }
+    ],
+    "diff": "?",
+    "answer": 10
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "★★ Key 2: 3 circles are 6 and half a circle is 1:",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Huda",
+      "value": 9
+     },
+     {
+      "label": "Sara",
+      "value": 7
+     }
+    ],
+    "diff": "?",
+    "answer": 2
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "★★ Scale in 2s; Team B stops between 8 and 10:",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Team B",
+      "value": 9
+     },
+     {
+      "label": "Team A",
+      "value": 6
+     }
+    ],
+    "diff": "?",
+    "answer": 3
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g3-multiply-by-1-and-0": [
+  {
+   "has": "A factor of 0 makes the product 0: 95 × 0 and 0 × 16. × 1 keeps the",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 0,
+    "groups": 95,
+    "each": 0
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "37 × b = 0, so b is 0. 25 × b = 25, so b is",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 0,
+    "groups": 37,
+    "each": "?",
+    "answer": 0
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "15 groups of 0 = 0, so",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 0,
+    "groups": 15,
+    "each": 0
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "★★ 250 × 1 = 250 and 250 × 0 = 0. 250 is",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 0,
+    "groups": 250,
+    "each": 0
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g3-number-line-to-10000": [
+  {
+   "has": "A point between two marks: find the midpoint. 6,500 is halfway",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 2,
+    "each": "?",
+    "answer": 500
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 2,
+    "each": "?",
+    "answer": 500,
+    "fits": "From 6,000 to 7,000 is 1,000. The arrow is halfway. Find half of 1,000.",
+    "then": "Now add 6,000 and 500."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "Read the labels to find the interval (200), then find a midpoint",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 2,
+    "each": "?",
+    "answer": 100
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 2,
+    "each": "?",
+    "answer": 100,
+    "fits": "Each interval is 200. The arrow is halfway. Find half of 200.",
+    "then": "Now add 100 to the number before the arrow."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "Fill in the 1,000s: 5,000 to 10,000, 5,000 ÷ 5 = 1,000",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 5000,
+    "groups": 5,
+    "each": "?",
+    "answer": 1000
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 5000,
+    "groups": 5,
+    "each": "?",
+    "answer": 1000,
+    "fits": "5,000 is cut into 5 equal intervals. Find how much each interval is worth.",
+    "then": "Count on in 1,000s from 5,000."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-perimeter-of-a-rectangle": [
+  {
+   "has": "30 − 22 = 8; 8 ÷ 2 = 4",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "parts": [
+     11,
+     11,
+     "?"
+    ],
+    "whole": 30,
+    "unit": "cm"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 30,
+    "parts": [
+     11,
+     11,
+     "w",
+     "w"
+    ],
+    "answer": 4,
+    "fits": "11 + 11 + 2w = 30. Find w.",
+    "unit": "cm"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-perimeter-of-polygons": [
+  {
+   "has": "A triangle has 3 sides: add all 3",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     8,
+     8,
+     6
+    ],
+    "unit": "cm",
+    "answer": 22
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     5,
+     7,
+     7
+    ],
+    "answer": 19,
+    "fits": "The sides of the triangle are 5 cm, 7 cm and 7 cm. Find the perimeter. 5 + 7 + 7 =",
+    "unit": "cm"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-perimeter-of-regular-polygons": [
+  {
+   "has": "Octagon 8 × 2 = 16 cm; square 4 × 5 = 20 cm. More sides does not",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 16,
+    "groups": 8,
+    "each": 2
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 8,
+    "each": 2,
+    "total": "?",
+    "answer": 16,
+    "fits": "An octagon has 8 equal sides of 2 cm. Find the perimeter. 8 × 2 =",
+    "unit": "cm",
+    "then": "Then find the square: 4 × 5."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-solve-problems-with-money-us-dollars-cents": [
+  {
+   "has": "“More than” the pen: the book's bar is the pen's bar and QR 3 more,",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "A",
+      "value": 240
+     },
+     {
+      "label": "B",
+      "value": 540
+     }
+    ],
+    "diff": "?",
+    "unit": "dh"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     240,
+     300
+    ],
+    "answer": 540,
+    "fits": "A pen costs 240 dh. A book costs 300 dh more. 240 + 300 =",
+    "unit": "dh",
+    "then": "100 dh is QR 1."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "Two steps: multiply",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": 360,
+    "total": "?",
+    "unit": "dh"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": 360,
+    "total": "?",
+    "answer": 1080,
+    "fits": "3 caps cost 360 dh each. How much is that? 3 × 360 =",
+    "unit": "dh",
+    "then": "Now take away 500 dh (QR 5)."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "Three steps: 2 × QR 4 and 75 dh = QR 9 and 50 dh; QR 15 − QR 9 and 50",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 1500,
+    "parts": [
+     950,
+     "?"
+    ],
+    "unit": "dh"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 1500,
+    "parts": [
+     475,
+     475,
+     "?"
+    ],
+    "answer": 550,
+    "fits": "Sara has 1,500 dh. 2 books cost 475 dh each. 1,500 − 475 − 475 =",
+    "unit": "dh",
+    "then": "Now share 550 dh between 2."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g3-years-months-weeks-and-days": [
+  {
+   "has": "Leap years come every 4 years. Count on 4 from 2020:",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 2032,
+    "parts": [
+     2020,
+     "?"
+    ],
+    "answer": 12
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g4-add-and-subtract-decimals-across-1": [
+  {
+   "has": "0.5 is 0.2 and",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 0.5,
+    "parts": [
+     0.2,
+     "?"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 0.5,
+    "parts": [
+     0.2,
+     "?"
+    ],
+    "answer": 0.3,
+    "fits": "0.5 − 0.2 ="
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-calculate-angles-on-a-straight-line": [
+  {
+   "has": "The 2 angles fill the straight line, so they sum to 180°; the missing",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 180,
+    "parts": [
+     110,
+     "?"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 180,
+    "parts": [
+     70,
+     "?"
+    ],
+    "answer": 110,
+    "fits": "The angles on a straight line make 180°. One angle is 70°. 180 − 70 =",
+    "unit": "°"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-calculate-with-timetables": [
+  {
+   "has": "We jump to the friendly o'clock, then 1 whole hour, then the last",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     6,
+     60,
+     12
+    ],
+    "unit": "min"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     6,
+     60,
+     12
+    ],
+    "answer": 78,
+    "fits": "6 min + 60 min + 12 min =",
+    "unit": "min",
+    "then": "60 min is 1 h."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "10 min to 14:00, 1 h to 15:00, 5 min: 1 h 15",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     10,
+     60,
+     5
+    ],
+    "unit": "min"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     10,
+     60,
+     5
+    ],
+    "answer": 75,
+    "fits": "10 min + 60 min + 5 min =",
+    "unit": "min",
+    "then": "60 min is 1 h."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-compare-calculations": [
+  {
+   "has": "563 is 1 less than 564. 479 is 1 more than 478. 1 less and 1 more:",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     564,
+     478
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "478 + 218 and 479 + 217 each add 1 more. 477 + 217 is 1 less; 478 +",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     478,
+     217
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "127 is in all 3. 563 is the greatest first number, so b) is",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     127,
+     463
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "Taking away less (1,257) or starting greater (5,619 or 6,618) gives",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 5618,
+    "parts": [
+     3257,
+     "?"
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "2,168 is the same. 437 is more taken away than 435, so less is left.",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 2168,
+    "parts": [
+     437,
+     "?"
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g4-compare-fractions-less-than-1": [
+  {
+   "has": "70 is 7 tens, so 6 × 70 is 6 × 7 tens = 42 tens =",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 6,
+    "each": 70,
+    "total": 420
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 6,
+    "each": 70,
+    "total": "?",
+    "answer": 420,
+    "fits": "6 × 70 ="
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-complements-to-1": [
+  {
+   "has": "QR 1 is the whole. 0.65 + 0.35 = 1, so QR 0.35 is",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 100,
+    "parts": [
+     65,
+     "?"
+    ],
+    "unit": "dh",
+    "answer": 35
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 1,
+    "parts": [
+     0.65,
+     "?"
+    ],
+    "answer": 0.35,
+    "fits": "Sara has QR 1. She buys a pen for QR 0.65. How much money is left?",
+    "unit": "QR"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-convert-improper-fractions-to-mixed-numbers": [
+  {
+   "has": "Divide: 22 ÷ 3 = 7 r 1, so 7 1 3 . Teacher words “Which number is the",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 7,
+    "each": 3,
+    "total": 22
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 22,
+    "each": 3,
+    "groups": "?",
+    "fits": "22 ÷ 3 =",
+    "gets": 7,
+    "then": "7 wholes, and 1 third is left."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "★★★ Dhiyab moved the first digit across instead of",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 10,
+    "each": 4,
+    "total": 43
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 43,
+    "each": 4,
+    "groups": "?",
+    "fits": "43 ÷ 4 =",
+    "gets": 10,
+    "then": "10 wholes, and 3 fourths are left."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-decimal-sequences": [
+  {
+   "has": "Each week adds QR 1.50: QR 3.00 + QR 1.50 = QR 4.50; QR 4.50 + QR",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     1,
+     1,
+     1
+    ],
+    "answer": 3
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": 1.5,
+    "total": "?",
+    "answer": 4.5,
+    "fits": "Sara saves QR 1.50 each week for 3 weeks. How much is that?",
+    "unit": "QR",
+    "then": "Add 1.50 more for week 4."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-efficient-strategies-for-adding-and-subtracting-decimals": [
+  {
+   "has": "16 − 6 = 10 is easy. Then take the rest, 0.33, from 10:",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     10,
+     5,
+     1
+    ],
+    "answer": 16
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 16,
+    "parts": [
+     6,
+     0.33,
+     "?"
+    ],
+    "answer": 9.67,
+    "fits": "16 − 6 − 0.33 ="
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "4.99 is 0.01 less than 5. 5 + 2.3 = 7.3, then take off the extra",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     5,
+     1,
+     1
+    ],
+    "answer": 7
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 7.3,
+    "parts": [
+     0.01,
+     "?"
+    ],
+    "answer": 7.29,
+    "fits": "5 + 2.3 = 7.3. Take away the extra 0.01. 7.3 − 0.01 ="
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-equivalent-fractions-decimals-and-percentages": [
+  {
+   "has": "★★★ 2 fifths = 40%. Walk and bus: 40% + 50% = 90%. The rest: 100% −",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "100%",
+    "parts": [
+     "40%",
+     "50%",
+     "?"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 100,
+    "parts": [
+     40,
+     50,
+     "?"
+    ],
+    "answer": 10,
+    "fits": "40% walk. 50% come by bus. The rest come by car. 100 − 40 − 50 =",
+    "unit": "%"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-estimate-volume": [
+  {
+   "has": "A lunch box is about 20 cm by 15 cm by 7 cm: about 2,000",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 7,
+    "each": 300,
+    "total": "?",
+    "unit": "cubes"
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "A pencil case is about 20 cm by 8 cm by 4 cm: about 500 to 600",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 4,
+    "each": 160,
+    "total": "?",
+    "unit": "cubes"
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g4-multi-step-addition-and-subtraction-problems": [
+  {
+   "has": "900 − 350 = 550. Then 550 − 350 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 900,
+    "parts": [
+     350,
+     "?"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 900,
+    "parts": [
+     350,
+     "?"
+    ],
+    "answer": 550,
+    "fits": "900 − 350 =",
+    "then": "Then find the difference: 550 − 350."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "Take off the difference, then split equally: 2,642 and",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "A",
+      "value": 2642
+     },
+     {
+      "label": "B",
+      "value": 3842
+     }
+    ],
+    "diff": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "Larger",
+      "value": "?"
+     },
+     {
+      "label": "Smaller",
+      "value": "?"
+     }
+    ],
+    "diff": 1200,
+    "answer": 2642,
+    "fits": "The sum of 2 numbers is 6,484. One number is 1,200 more than the other."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-multi-step-word-problems-divide-and-interpret-the-remainder": [
+  {
+   "has": "★★ Share it: 3 1 2 cakes",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": 2,
+    "total": 7
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g4-number-line-to-1000000": [
+  {
+   "has": "Dividing by 10 moves each digit one place right:",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 100000,
+    "groups": 10,
+    "each": "?",
+    "answer": 10000
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 100000,
+    "groups": 10,
+    "each": "?",
+    "answer": 10000,
+    "fits": "100,000 ÷ 10 ="
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-perimeter-of-rectilinear-shapes": [
+  {
+   "has": "The 3 bottom parts make the top, 10: a = 10 − 3 − 3 = 4 m; perimeter",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 10,
+    "parts": [
+     6,
+     "?"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 10,
+    "parts": [
+     3,
+     3,
+     "?"
+    ],
+    "answer": 4,
+    "fits": "The long side is 10 m. 2 parts are 3 m and 3 m. 10 − 3 − 3 =",
+    "unit": "m",
+    "then": "a is 4 m. Then add all the sides."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-read-and-interpret-tables": [
+  {
+   "has": "Cost: 6 + 6 + 3 = QR 15. Change: 20 − 15 = QR",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     10,
+     10
+    ],
+    "answer": 20
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 20,
+    "parts": [
+     6,
+     6,
+     3,
+     "?"
+    ],
+    "answer": 5,
+    "fits": "Ali pays with QR 20. He buys 2 sandwiches at QR 6 each and a juice at QR 3. Find his change. 20 − 6 − 6 − 3 =",
+    "unit": "QR"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-read-and-write-numbers-to-1000000": [
+  {
+   "has": "426 thousand, 281: four hundred twenty-six thousand, two hundred",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 426281,
+    "parts": [
+     426000,
+     281
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "The comma splits 213 thousand from 640, so we read 2 small numbers",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 213640,
+    "parts": [
+     213000,
+     640
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g4-solve-problems-with-multiplication-and-division": [
+  {
+   "has": "★★★ Three steps: ÷, round up, then × the price: QR",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 40,
+    "each": 6,
+    "groups": "?",
+    "unit": "cakes",
+    "answer": 7
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 40,
+    "each": 6,
+    "groups": "?",
+    "answer": 7,
+    "fits": "Sara needs 40 cakes. A box holds 6 cakes. 40 ÷ 6 =",
+    "unit": "cakes",
+    "then": "She needs 7 boxes. Each box is QR 4."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g4-understand-and-use-degrees": [
+  {
+   "has": "90° + 180° = 270°, a three-quarter",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     "90°",
+     "180°"
+    ],
+    "answer": "270°"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     90,
+     180
+    ],
+    "answer": 270,
+    "fits": "90 + 180 =",
+    "unit": "°"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-add-or-multiply": [
+  {
+   "has": "÷ 4 undoes ×",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 4,
+    "each": 2,
+    "total": 8
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "6 more and 3 times the",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "A",
+      "value": 3
+     },
+     {
+      "label": "B",
+      "value": 9
+     }
+    ],
+    "diff": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "A",
+      "value": 9
+     },
+     {
+      "label": "B",
+      "value": 3
+     }
+    ],
+    "diff": "?",
+    "answer": 6,
+    "fits": "How many more is 9 than 3?",
+    "then": "Then count: how many 3s make 9?"
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "+ 14: 35. × 3:",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": 21,
+    "total": 63
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": 21,
+    "total": "?",
+    "answer": 63,
+    "fits": "3 × 21 =",
+    "then": "That is the next number."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-angles-in-a-triangle": [
+  {
+   "has": "An obtuse angle is more than 90°. 2 of them are more than 180°, so no",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "2 obtuse",
+      "value": 200
+     },
+     {
+      "label": "triangle",
+      "value": 180
+     }
+    ],
+    "diff": "?"
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "180 − 60 = 120 for x and y: 3 equal parts of 40. x = 40°, y =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 180,
+    "parts": [
+     60,
+     "x",
+     "y"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 180,
+    "parts": [
+     60,
+     "x",
+     "x",
+     "x"
+    ],
+    "answer": 40,
+    "fits": "60 + 3x = 180. Find x.",
+    "unit": "°",
+    "then": "y is 2 parts of 40."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-angles-in-a-triangle-missing-angles": [
+  {
+   "has": "b is on a straight line with 130°: 50°. Then the triangle has 60° and",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 180,
+    "parts": [
+     130,
+     "?"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 180,
+    "parts": [
+     130,
+     "?"
+    ],
+    "answer": 50,
+    "fits": "The angles on a straight line make 180°. One angle is 130°. 180 − 130 =",
+    "unit": "°",
+    "then": "b is 50°. Then use the triangle to find c."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-angles-in-polygons": [
+  {
+   "has": "A hexagon is 720°. The 5 known angles sum to 612; 720 − 612 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 720,
+    "parts": [
+     111,
+     147,
+     82,
+     140,
+     132,
+     "?"
+    ],
+    "answer": 108
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 720,
+    "parts": [
+     612,
+     "?"
+    ],
+    "answer": 108,
+    "fits": "The 5 angles add to 612°. All 6 angles add to 720°. 720 − 612 =",
+    "unit": "°"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-area-of-a-triangle-counting-squares": [
+  {
+   "has": "Half of 16 is 8 because 8 + 8 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 2,
+    "total": 16
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 16,
+    "groups": 2,
+    "each": "?",
+    "answer": 8,
+    "fits": "Find half of 16."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-calculate-angles": [
+  {
+   "has": "a and b make 180° in 4 equal parts (3 for a, 1 for b): 180 ÷ 4 = 45,",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 180,
+    "parts": [
+     "b",
+     "a",
+     "a",
+     "a"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 180,
+    "groups": 4,
+    "each": "?",
+    "answer": 45,
+    "fits": "a is 3 parts and b is 1 part. 4 equal parts make 180°. Find 1 part.",
+    "unit": "°",
+    "then": "b is 1 part. a is 3 parts."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-convert-customary-units-of-weight-and-capacity": [
+  {
+   "has": "16 ounces make 1",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 1,
+    "each": 16,
+    "total": "?",
+    "unit": "ounces",
+    "answer": 16
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "4 quarts fill 1",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 1,
+    "each": 4,
+    "total": "?",
+    "unit": "quarts",
+    "answer": 4
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-divide-a-fraction-by-an-integer": [
+  {
+   "has": "★★★ 5 does not share into 3, so split every ninth into 3: 5 ninths ÷",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": "6/10",
+    "groups": 3,
+    "each": "?",
+    "answer": "2/10"
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-divide-any-fraction-by-an-integer": [
+  {
+   "has": "★★★ Step 1: 1 third + 1 third = 2 thirds of a liter. Step 2: 2 thirds",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": "2/3",
+    "groups": 4,
+    "each": "?"
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-draw-pie-charts": [
+  {
+   "has": "36 children, so 1 child is 10°",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 360,
+    "groups": 36,
+    "each": "?",
+    "answer": 10
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 360,
+    "groups": 36,
+    "each": "?",
+    "answer": 10,
+    "fits": "360° is shared equally between 36 children. Find the degrees for 1 child.",
+    "unit": "°",
+    "then": "Multiply each number of children by 10."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-evaluate-expressions-with-parentheses-brackets-and-braces": [
+  {
+   "has": "Three layers with ÷ inside a group: 3, 6, 4,",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 24,
+    "groups": 6,
+    "each": 4
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-find-pairs-of-values": [
+  {
+   "has": "2a + b: a = 3, b = 4 gives 6 + 4 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 10,
+    "parts": [
+     3,
+     3,
+     4
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "x = 3: y = 7; x = 7: y =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 10,
+    "parts": [
+     3,
+     "y"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 10,
+    "parts": [
+     3,
+     "?"
+    ],
+    "answer": 7,
+    "fits": "x + y = 10 and x = 3. 3 + ? = 10",
+    "then": "Then do x = 7 the same way."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "a = 0: 12; a = 1: 9; a = 2: 6; a = 3: 3; a = 4:",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 12,
+    "parts": [
+     2,
+     2,
+     2,
+     6
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-form-equations": [
+  {
+   "has": "An equation has an = sign: 2b + 9 = 15. 2b + 9 is an expression; 15",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 15,
+    "parts": [
+     "b",
+     "b",
+     9
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "3a = 15 and 20 = b − 4 have an = sign. a + 7 and 4c are",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 15,
+    "parts": [
+     "a",
+     "a",
+     "a"
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "3a = 15 and 20 = b − 4 have an = sign. a + 7 and 4c are",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 20,
+    "parts": [
+     "b",
+     4
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "2n + 3 and 3 + 2n are equal: we can add in any order.",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "2n + 3",
+    "parts": [
+     "n",
+     "n",
+     3
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     "n",
+     "n",
+     3
+    ],
+    "answer": "2n + 3",
+    "fits": "Write an expression for the bar."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-form-expressions": [
+  {
+   "has": "★★ n + 3 is not the same as",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": "n",
+    "total": "?",
+    "answer": "3n"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     "n",
+     "n",
+     "n"
+    ],
+    "answer": "3n",
+    "fits": "Simplify n + n + n."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-formulae": [
+  {
+   "has": "4 equal sides: P = 4t",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": 3,
+    "total": "?",
+    "answer": 9
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-imperial-measures": [
+  {
+   "has": "2 pounds = 32 ounces; add the 4 ounces:",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 2,
+    "each": 16,
+    "total": 32,
+    "unit": "ounces"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 2,
+    "each": 16,
+    "total": "?",
+    "answer": 32,
+    "fits": "2 pounds of 16 ounces. How many ounces?",
+    "unit": "ounces",
+    "then": "Now add the 4 ounces."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-introduction-to-the-ratio-symbol": [
+  {
+   "has": "Green 2 parts, purple 6 parts, green first: 2 :",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     2,
+     6
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     2,
+     6
+    ],
+    "answer": 8,
+    "fits": "Write the ratio green : purple."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-percentage-of-an-amount-multi-step": [
+  {
+   "has": "20% is 2 lots of 10%: 50 × 2 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 10,
+    "each": 50
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 20% of 500.",
+    "gets": 100
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "99% is 1% less than the whole: 8,000 − 80 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 8000,
+    "groups": 100,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 8000,
+    "parts": [
+     80,
+     "?"
+    ],
+    "answer": 7920,
+    "fits": "1% of 8,000 is 80. 99% is the rest. 8,000 − 80 ="
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "10% of 600 = 60, × 3 = 180. 25% of 320 = 80, × 3 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 600,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 600,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 30% of 600.",
+    "gets": 180,
+    "then": "Then find 75% of 320."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "10% = 40, half of 40 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 400,
+    "groups": 10,
+    "each": 40
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 400,
+    "groups": 20,
+    "each": "?",
+    "answer": 20,
+    "fits": "Find 5% of 400."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "45% = 50% − 5%: QR 250",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 10,
+    "each": 50,
+    "unit": "QR"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 2,
+    "each": "?",
+    "unit": "QR",
+    "fits": "Find 45% of QR 500.",
+    "gets": 225,
+    "pct": [
+     50,
+     -5
+    ]
+   },
+   "why": "45% is worked as 50% − 5%"
+  },
+  {
+   "has": "45% = 50% − 5%: QR 250",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 2,
+    "each": "?",
+    "unit": "QR",
+    "fits": "Find 45% of QR 500.",
+    "gets": 225,
+    "pct": [
+     50,
+     -5
+    ]
+   },
+   "why": "45% is worked as 50% − 5%"
+  },
+  {
+   "has": "15% = 10% + 5% = 8 + 4",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 80,
+    "groups": 10,
+    "each": 8
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 80,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 15% of 80.",
+    "gets": 12,
+    "pct": [
+     10,
+     5
+    ]
+   },
+   "why": "15% is worked as 10% + 5%"
+  },
+  {
+   "has": "15% = 10% + 5% = 8 + 4",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 80,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 80,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 15% of 80.",
+    "gets": 12,
+    "pct": [
+     10,
+     5
+    ]
+   },
+   "why": "15% is worked as 10% + 5%"
+  },
+  {
+   "has": "10% = 30, 5% = 15, so 15%",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": 30
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 15% of 300.",
+    "gets": 45,
+    "pct": [
+     10,
+     5
+    ]
+   },
+   "why": "15% is worked as 10% + 5%"
+  },
+  {
+   "has": "10% = 30, 5% = 15, so 15%",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 15% of 300.",
+    "gets": 45,
+    "pct": [
+     10,
+     5
+    ]
+   },
+   "why": "15% is worked as 10% + 5%"
+  },
+  {
+   "has": "55% = 50% + 5% = 500",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 10,
+    "each": 100
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 2,
+    "each": "?",
+    "fits": "Find 55% of 1,000.",
+    "gets": 550,
+    "pct": [
+     50,
+     5
+    ]
+   },
+   "why": "55% is worked as 50% + 5%"
+  },
+  {
+   "has": "55% = 50% + 5% = 500",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 2,
+    "each": "?",
+    "fits": "Find 55% of 1,000.",
+    "gets": 550,
+    "pct": [
+     50,
+     5
+    ]
+   },
+   "why": "55% is worked as 50% + 5%"
+  },
+  {
+   "has": "60% = QR 720, 15% = QR 180",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1200,
+    "groups": 10,
+    "each": 120,
+    "unit": "QR"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1200,
+    "groups": 10,
+    "each": "?",
+    "unit": "QR",
+    "fits": "Find 60% of QR 1,200.",
+    "gets": 720,
+    "then": "Now find 15%. Then take both away from QR 1,200."
+   },
+   "why": "the bar works the first percent and says what comes next"
+  },
+  {
+   "has": "60% = QR 720, 15% = QR 180",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1200,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1200,
+    "groups": 10,
+    "each": "?",
+    "unit": "QR",
+    "fits": "Find 60% of QR 1,200.",
+    "gets": 720,
+    "then": "Now find 15%. Then take both away from QR 1,200."
+   },
+   "why": "the bar works the first percent and says what comes next"
+  },
+  {
+   "has": "1% = 60, 6,000 − 60",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 6000,
+    "groups": 100,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 6000,
+    "parts": [
+     60,
+     "?"
+    ],
+    "answer": 5940,
+    "fits": "1% of 6,000 is 60. 99% is the rest. 6,000 − 60 ="
+   },
+   "why": "99% is asked for, not 1%"
+  }
+ ],
+ "g5-percentage-of-an-amount-one-step": [
+  {
+   "has": "Each whole is half the one before, so each answer is half: 1,500,",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 3000,
+    "groups": 2,
+    "each": 1500
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 3000,
+    "groups": 2,
+    "each": "?",
+    "answer": 1500,
+    "fits": "Find 50% of 3,000.",
+    "then": "Halve the next numbers the same way."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "10% = 38, 20% = 76",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 380,
+    "groups": 10,
+    "each": 38
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 380,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 20% of 380.",
+    "gets": 76
+   },
+   "why": "20% is asked for, not 10%"
+  },
+  {
+   "has": "50% = 1,280 and 10% = 256",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 2560,
+    "groups": 10,
+    "each": 256
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 2560,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 50% of 2,560.",
+    "gets": 1280,
+    "then": "Now find 10%. Then take both away from 2,560."
+   },
+   "why": "the bar works the first percent and says what comes next"
+  }
+ ],
+ "g5-percentages-missing-values": [
+  {
+   "has": "100 is 1 fourth of 400: 25%. 30 is 1 tenth of 300:",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 400,
+    "groups": 4,
+    "each": 100
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 400,
+    "each": 100,
+    "groups": "?",
+    "answer": 4,
+    "fits": "How many 100s make 400?",
+    "then": "4 equal parts of 100%: each part is 25%."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "40% = 188, so 10% = 47",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": "?",
+    "groups": 10,
+    "each": 47,
+    "answer": 470
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 10,
+    "each": 47,
+    "total": "?",
+    "answer": 470,
+    "fits": "10% of the children is 47. How many children in 10 equal parts? 10 × 47 =",
+    "then": "188 are boys. Take them away to find the girls."
+   },
+   "why": "the whole is all the children, not the girls"
+  },
+  {
+   "has": "36 ÷ 12 = 3 is 1%",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": "?",
+    "groups": 10,
+    "each": 30,
+    "answer": 300
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 100,
+    "each": 3,
+    "total": "?",
+    "answer": 300,
+    "fits": "36 ÷ 12 = 3, so 1% is 3. 100% is 100 equal parts of 3. 100 × 3 ="
+   },
+   "why": "the problem goes through 1%"
+  }
+ ],
+ "g5-pie-charts-with-percentages": [
+  {
+   "has": "10% of 300 is 30. 20% is 2 × 30 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": "?",
+    "answer": 30
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 20% of 300.",
+    "gets": 60
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "10% of 200 is 20. A 30% = 60, B 20% = 40, C 35% = 70, D 15% = 30. A",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 10,
+    "each": "?",
+    "answer": 20
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "Football 20% is 40. Dancing",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 10,
+    "each": "?",
+    "answer": 20
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 20% of 200.",
+    "gets": 40,
+    "then": "Now find 5% for dancing. Then take away."
+   },
+   "why": "the bar works the football part"
+  },
+  {
+   "has": "10% of 200 is 20, so 20% is 40",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 10,
+    "each": 20
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 20% of 200.",
+    "gets": 40
+   },
+   "why": "20% of 200 is asked for"
+  },
+  {
+   "has": "The parts add to 100%. 50 + 30",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 100,
+    "parts": [
+     50,
+     30,
+     "?"
+    ],
+    "answer": 20
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 100,
+    "parts": [
+     50,
+     30,
+     "?"
+    ],
+    "answer": 20,
+    "unit": "%",
+    "fits": "A is 50%. B is 30%. C is the rest. 100 − 50 − 30 ="
+   },
+   "why": "the numbers are percents"
+  }
+ ],
+ "g5-primes-to-100": [
+  {
+   "has": "Primes in a list: 17 and",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": 7,
+    "total": "?",
+    "answer": 21
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-proportion-problems": [
+  {
+   "has": "0.5 kg = 500 g. 1 cake: 500 ÷ 5 = 100 g. 3 cakes: 300",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 5,
+    "each": "?",
+    "answer": 100,
+    "unit": "g"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 5,
+    "each": "?",
+    "answer": 100,
+    "fits": "5 cakes need 500 g of sugar. Find the sugar for 1 cake.",
+    "unit": "g",
+    "then": "Now multiply by 3 cakes."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "1 juice: 2.40 ÷ 3 = 0.80. 5 juices: QR",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 2.4,
+    "groups": 3,
+    "each": "?",
+    "unit": "QR"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 2.4,
+    "groups": 3,
+    "each": "?",
+    "answer": 0.8,
+    "fits": "3 juices cost QR 2.40. Find the cost of 1 juice.",
+    "unit": "QR",
+    "then": "Now multiply by 5 juices."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-ratio-and-fractions": [
+  {
+   "has": "★★★ 2 : 3 has 5 parts (true); 1 : 1 has 2 parts, so halves (true); 1",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 6,
+    "parts": [
+     1,
+     2,
+     3
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-ratio-problems": [
+  {
+   "has": "4 : 6 is 2 : 3 with both × 2. 4 : 5 adds 2 and 2 to 3 is not ×",
+   "old": {
+    "k": "barmodel",
+    "mode": "compare",
+    "bars": [
+     {
+      "label": "2 : 3",
+      "value": 2
+     },
+     {
+      "label": "4 : 6",
+      "value": 4
+     }
+    ]
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-reason-from-known-facts": [
+  {
+   "has": "48 × 9 is 1 group less than 48 × 10: 432. 48 × 11 is 1 group more:",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 10,
+    "each": 48,
+    "total": 480
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 480,
+    "parts": [
+     "?",
+     48
+    ],
+    "answer": 432,
+    "fits": "48 × 10 = 480. Take away one 48. 480 − 48 =",
+    "then": "For 48 × 11, add one 48."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "425 + 85 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 6,
+    "each": 85,
+    "total": 510
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 6,
+    "each": 85,
+    "total": "?",
+    "answer": 510,
+    "fits": "85 × 6 ="
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-recipes": [
+  {
+   "has": "200 g is 4 lots of 50 g. Each group makes 4 cakes: 4 × 4 = 16",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 4,
+    "each": 50,
+    "total": 200
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 200,
+    "each": 50,
+    "groups": "?",
+    "answer": 4,
+    "fits": "Sara has 200 g of sugar. 4 cakes use 50 g. How many groups of 50 g?",
+    "unit": "g",
+    "then": "Each group makes 4 cakes."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-solve-2-step-equations": [
+  {
+   "has": "Ebtisam divided first. 6 was added last, so subtract 6 first: 2x =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 20,
+    "parts": [
+     "x",
+     "x",
+     6
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 20,
+    "parts": [
+     "x",
+     "x",
+     6
+    ],
+    "answer": 7,
+    "fits": "Solve 2x + 6 = 20."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "Ahmed is y, Badr is y + 3. Together: 2y + 3 = 25. Subtract 3: 2y =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 25,
+    "parts": [
+     "y",
+     "y",
+     3
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 25,
+    "parts": [
+     "y",
+     "y",
+     3
+    ],
+    "answer": 11,
+    "fits": "2y + 3 = 25. Find y.",
+    "then": "Ahmed is y. Badr is 3 more."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "5x + 1 = 31. Subtract 1: 5x = 30. Divide by 5: x =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 31,
+    "parts": [
+     "x",
+     "x",
+     "x",
+     "x",
+     "x",
+     1
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 31,
+    "parts": [
+     "x",
+     "x",
+     "x",
+     "x",
+     "x",
+     1
+    ],
+    "answer": 6,
+    "fits": "Solve 5x + 1 = 31."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-solve-multi-step-problems": [
+  {
+   "has": "× then −: 192 − 9 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 16,
+    "each": 12,
+    "total": "?",
+    "unit": "sweets",
+    "answer": 192,
+    "label": "Step 1: 16 bags"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 16,
+    "each": 12,
+    "total": "?",
+    "answer": 192,
+    "fits": "There are 12 candies in a bag. There are 16 bags. How many candies?",
+    "unit": "candies",
+    "then": "They eat 9: take away 9."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "★★★ Interpret remainders: 44 r 4 means 45 packs (every child needs a",
+   "old": {
+    "k": "barmodel",
+    "mode": "group",
+    "total": 268,
+    "each": 6,
+    "groups": "?",
+    "unit": "bottles",
+    "answer": "44 r 4",
+    "label": "Step 1: packs of 6"
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-solve-problems-with-division": [
+  {
+   "has": "÷ 2, ÷ 2, ÷ 2 is ÷ 8 because 2 × 2 × 2 = 8. For ÷ 6 we need 2 ×",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 48,
+    "groups": 6,
+    "each": 8
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  },
+  {
+   "has": "500 ÷ 200 = 2.5 (true); 1,200 ÷ 300 = 4 (true); 4,800 ÷ 60 = 80",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 90,
+    "groups": 5,
+    "each": 18
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-solve-problems-with-multiplication": [
+  {
+   "has": "53 × 100 = 5,300; − 53 =",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 99,
+    "each": 53,
+    "total": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 5300,
+    "parts": [
+     "?",
+     53
+    ],
+    "answer": 5247,
+    "fits": "53 × 100 = 5,300. Take away one 53. 5,300 − 53 ="
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-substitution": [
+  {
+   "has": "A number next to a letter means multiply: 4x is 4 ×",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 4,
+    "each": "x",
+    "total": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": "?",
+    "parts": [
+     "x",
+     "x",
+     "x",
+     "x"
+    ],
+    "answer": "4x",
+    "fits": "Simplify x + x + x + x."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-the-mean": [
+  {
+   "has": "★★★ Mean 3 for 5 games: 15 goals; first 4 games 10; game 5: 5",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 15,
+    "groups": 5,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 5,
+    "each": 3,
+    "total": "?",
+    "answer": 15,
+    "fits": "A mean of 3 goals in 5 games. How many goals in all? 5 × 3 =",
+    "unit": "goals",
+    "then": "Take away the goals of games 1 to 4."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "g5-use-ratio-language": [
+  {
+   "has": "Kamal compares by “more”. Ratio rings 1 red with 2 blue, 3",
+   "old": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 3,
+    "each": 3,
+    "total": "?",
+    "answer": 9
+   },
+   "new": null,
+   "why": "a bar cannot help here"
+  }
+ ],
+ "g5-vertically-opposite-angles": [
+  {
+   "has": "Vertically opposite angles are equal, so each a is 140 ÷ 2 = 70°. b =",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 140,
+    "parts": [
+     "a",
+     "a"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 140,
+    "groups": 2,
+    "each": "?",
+    "answer": 70,
+    "fits": "2 equal angles add to 140°. Find a.",
+    "unit": "°",
+    "then": "a and b make a straight line: 180° − 70°."
+   },
+   "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "a and b are on a line: 180°, in 3 equal parts (1 for a, 2 for b): 60.",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 180,
+    "parts": [
+     "a",
+     "b",
+     "b"
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 180,
+    "groups": 3,
+    "each": "?",
+    "answer": 60,
+    "fits": "a is 1 part and b is 2 parts. 3 equal parts make 180°. Find 1 part.",
+    "unit": "°",
+    "then": "a is 1 part. b is 2 parts."
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ],
+ "k-find-and-make-number-bonds-to-20": [
+  {
+   "has": "★★★ 20 = 19 + 1 and 20 = 3 + 17: = means “is the same",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 20,
+    "parts": [
+     "?",
+     1
+    ]
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 20,
+    "parts": [
+     19,
+     "?"
+    ],
+    "answer": 1,
+    "fits": "20 = 19 + ?"
+   },
+   "why": "the set-up did not fit this problem"
+  }
+ ]
+}

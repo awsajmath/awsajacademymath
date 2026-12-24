@@ -1,4 +1,4 @@
-/* Awsaj Math: a lesson's small data files served as one file per lesson (Tim, 13 Dec: the site must stay under Cloudflare's
+/* Elementary Math: a lesson's small data files served as one file per lesson (Tim, 13 Dec: the site must stay under Cloudflare's
    19,000-file limit, so the weekly quizzes fit).
 
    The builders still write one small file per lesson, and those files stay on GitHub:
@@ -32,7 +32,10 @@
     [new RegExp('/lessons/papers/' + G + '/([a-z0-9-]+)\\.json$'), function (m) { return 'papers/' + m[2]; }],
     [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
     [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
-    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }]
+    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }],
+    // assessments (lessons/_kit/publish.py bundle_files): the help of a folder's questions; a weekly quiz folder's question list and pages
+    [new RegExp('/lessons/tests/help/([^/]+)\\.json$'), function () { return 'help'; }, 'help-'],
+    [new RegExp('/lessons/tests/(quiz-[^/]+)/(items\\.json|(?!.*-key\\.html)[^/]+\\.html)$'), function (m) { return m[2]; }]
   ];
   // tiny-inflate 1.0.3 (MIT, (c) 2015-present Devon Govett, https://github.com/foliojs/tiny-inflate), comments taken out
   var TINF_OK = 0;
@@ -263,6 +266,35 @@
     }
     return JSON.parse(new TextDecoder('utf-8').decode(bytes));
   }
+  // a lesson page's data on the live site (publish.py --stage + compress_lessons.py; the repo's pages stay plain):
+  // window.LESSON = __awz("<base64>") gives the first object, Object.assign(window.LESSON, __awz(1)) the second.
+  // Packed: the JSON's byte length (4 bytes), then raw deflate of a list of pieces: text, or [start, length] of earlier text.
+  var rest = null;
+  function unpack(b64) {
+    var s = atob(b64), b = new Uint8Array(s.length), i;
+    for (i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
+    var n = (b[0] | (b[1] << 8) | (b[2] << 16) | (b[3] << 24)) >>> 0, t = '';
+    JSON.parse(new TextDecoder('utf-8').decode(tinf_uncompress(b.subarray(4), new Uint8Array(n)))).forEach(function (p) {
+      t += typeof p === 'string' ? p : t.substr(p[0], p[1]); });
+    return JSON.parse(t);
+  }
+  window.__awz = function (z) {
+    if (z === 1) { var r = rest; rest = null; return r; }
+    var two = unpack(z); rest = two[1]; return two[0];
+  };
+  // the lesson data in another lesson page's text (packed or plain), or null: use this, not a pattern of your own
+  window.awsajLessonOf = function (html) {
+    html = String(html || '');
+    try {
+      var z = /<script>window\.LESSON = __awz\("([^"]*)"\);<\/script>/.exec(html);
+      if (z) { var two = unpack(z[1]); return Object.assign(two[0], two[1]); }
+    } catch (e) { return null; }
+    var o = null;
+    var a = /<script>window\.LESSON = (\{.*\});<\/script>/.exec(html), b = /<script>Object\.assign\(window\.LESSON, (\{.*\})\);<\/script>/.exec(html);
+    try { if (a) o = JSON.parse(a[1]); } catch (e) { }
+    try { if (b) o = Object.assign(o || {}, JSON.parse(b[1])); } catch (e) { }
+    return o;
+  };
   function load(url) {
     if (data[url]) return Promise.resolve(data[url]);
     if (!pending[url]) pending[url] = real.call(window, url).then(function (r) { return r.ok ? r.arrayBuffer() : null; })
@@ -286,7 +318,7 @@
     var p = decodeURIComponent(u.pathname);
     for (var i = 0; i < RULES.length; i++) {
       var m = RULES[i][0].exec(p);
-      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
+      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + (RULES[i][2] || '') + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
     }
     return null;
   }
@@ -304,7 +336,8 @@
       var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
       if (t) return load(t.bundle).then(function (d) {
         if (d && Object.prototype.hasOwnProperty.call(d, t.key))
-          return new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
+          return typeof d[t.key] === 'string' ? new Response(d[t.key], { status: 200, headers: { 'Content-Type': 'text/html' } })
+            : new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
         return real.apply(self, args);
       });
     } catch (e) { }

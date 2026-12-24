@@ -17,7 +17,7 @@ def _rings(n, s=70, gap=18):
 
 
 def _loops(a, b, kind, s=64):
-    """two groups, each with a loop round it (the parts)."""
+    """two groups, each with a loop around it (the parts)."""
     from defs._pk_a import grid_of
     return side(loop_around(grid_of(kind, a, per=a if a < 4 else 2, s=s, gap=10)), loop_around(grid_of(kind, b, per=b if b < 4 else 2, s=s, gap=10)), gap=40)
 
@@ -44,7 +44,7 @@ L = dict(
     ido=[
         dict(prompt="Find the parts. The whole is 5.", svg=_loops(2, 3, "apple", s=80),
              a="2 is a part and 3 is a part. The whole is 5.",
-             notes="SHOW the apples. ASK: 'What do you see? How do you see it?' SAY: 'I see 2 here and 3 here.' Draw a loop round each group. "
+             notes="SHOW the apples. ASK: 'What do you see? How do you see it?' SAY: 'I see 2 here and 3 here.' Draw a loop around each group. "
                    "Count all: 'The whole is 5.' All say: 'The whole is 5. 2 is a part and 3 is a part.'"),
         dict(prompt="Find the parts. The whole is 4.", svg=_loops(1, 3, "pear", s=80),
              a="1 is a part and 3 is a part. The whole is 4.",
@@ -70,7 +70,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count the whole. Circle the number.", svg=stack(_loops(1, 2, "apple", s=56), numcards([2, 3, 4], w=56, h=70, fs=50, gap=14, write=False), gap=20),
              a="3"),
-        dict(stars=1, prompt="Draw a loop round each part.", svg=two_groups("duck", 2, 2, s=60, gap=70), a="a loop round each group of 2"),
+        dict(stars=1, prompt="Draw a loop around each part.", svg=two_groups("duck", 2, 2, s=60, gap=70), a="a loop around each group of 2"),
         dict(stars=2, prompt="Color 1 red. Color 4 yellow.", svg=_rings(5, s=62, gap=14), a="1 red and 4 yellow; the whole is 5"),
         dict(stars=3, prompt="Draw the other part. Make 5.", svg=dish(1, "date", s=54, W=330, H=170), a="4 dates drawn (1 and 4 make 5)"),
     ],
@@ -96,7 +96,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1_yrfPmv94ls31W9116AiMX16WKi9F
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A whole is made of smaller parts, and the same whole can look different: “The whole is ___. ___ is a part and ___ is a part.”</p>
 <div class="dnm"><b>Do not miss:</b> when the parts move, the whole stays the same.</div>
-<h4>Key model</h4><p>Real objects in 2 groups; draw or place a loop round each part.</p>
+<h4>Key model</h4><p>Real objects in 2 groups; draw or place a loop around each part.</p>
 <h4>Avoid</h4><p>Number sentences and the + sign. Counting from 1 every time.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: 0, the rectangle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Flash 3 dots: “How many? Do not count.”</li><li>Count 5 apples.</li></ul>
@@ -179,10 +179,10 @@ for p, g in zip(L["youdo"], [
         point="The whole is both parts together: count all the apples.", ell="Frame: “The whole is 3.”", tier2="Put a counter on each apple.",
         tell="“Count both parts.”", watch="Circling 2. Response: “2 is one part. The whole is all the apples. Count all.”"),
     _gd(intro="In this problem we show the parts.",
-        steps=["Find one group.", "Draw a loop round it.", "Draw a loop round the other group."],
+        steps=["Find one group.", "Draw a loop around it.", "Draw a loop around the other group."],
         tools=[{"k": "counters", "n": 4}],
         point="A loop shows a part: each group of 2 is a part. Together they make the whole.", ell="Frame: “2 is a part and 2 is a part.”", tier2="Trace the loop with a finger first.",
-        tell="“One loop for each part.”", watch="One loop round all. Response: “One loop round all is the whole. Make 2 loops for the parts.”"),
+        tell="“One loop for each part.”", watch="One loop around all. Response: “One loop around all is the whole. Make 2 loops for the parts.”"),
     _gd(intro="In this problem we color the parts.",
         steps=["Color 1 circle red.", "Color 4 circles yellow.", "Say: “The whole is 5.”"],
         tools=[{"k": "counters", "n": 5}],
@@ -233,7 +233,7 @@ def _add26(L, cards):
 PW = lambda whole, *parts, **k: {"k": "partwhole", "whole": whole, "parts": list(parts), **k}
 DC = lambda *parts: {"k": "dotcards", "n": sum(parts), "layout": "line", "parts": list(parts)}
 HOOP = lambda a, b, w: _S([f"Put {w} counters on the table.", f"Move {a} into one hoop and {b} into the other.", f"Count all: {w}."],
-                          [f"Draw {a} dots and {b} dots.", "Draw a loop round each group."], f"“The whole is {w}. {a} is a part and {b} is a part.”", [PW(w, a, b), DC(a, b)])
+                          [f"Draw {a} dots and {b} dots.", "Draw a loop around each group."], f"“The whole is {w}. {a} is a part and {b} is a part.”", [PW(w, a, b), DC(a, b)])
 _add26(L, {
     "prereq": [
         (None, _S(["Flash a plate with 3 dots.", "Children show 3 fingers. Then check: touch and count."], ["Draw the 3 dots.", "Join them: a triangle shape is 3."],
@@ -369,7 +369,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'partwhole', 'whole': 3, 'parts': [1, 2]}),
-        dict(mode='point', prompt='Point to each part.', correct_when='Points to or traces a loop round each group of 2', tool={'k': 'partmat', 'whole': 4, 'parts': [2, 2], 'start': 'whole'}),
+        dict(mode='point', prompt='Point to each part.', correct_when='Points to or traces a loop around each group of 2', tool={'k': 'partmat', 'whole': 4, 'parts': [2, 2], 'start': 'whole'}),
         dict(mode='build', prompt='Build 1 red and 4 yellow.', correct_when='Builds it: 1 red and 4 yellow; the whole is 5', tool={'k': 'tenframe', 'count': 1, 'count2': 4, 'five': True}),
         dict(mode='build', prompt='Use counters on the ten frame to show the other part.', correct_when='Builds it: 4 dates drawn (1 and 4 make 5)', tool={'k': 'tenframe', 'count': 1, 'five': True}),
     ],

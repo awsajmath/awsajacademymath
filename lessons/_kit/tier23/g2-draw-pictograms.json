@@ -2,7 +2,7 @@
  "slug": "g2-draw-pictograms",
  "lines": {
   "d678125dd4": "Prerequisite first: double 5 is 10. Then double 7: 7 + 7.",
-  "eaa31aca3d": "Give the first step: the long hand is on 6 for half past. Student reads the hour: 4.",
+  "b6af7c6de8": "Give the first step: the long hand is on 6 for half past. Student reads the hour: 4.",
   "1f45ae2d03": "Prerequisite first: 6 − 2 = 4. Then 6 tens − 2 tens. Then 63 − 20.",
   "c86894cec0": "Smaller: 50 + 20 first (70). Then add the 5.",
   "5b8ab2266f": "Say it first: count in 5s to 20 on fingers. Then say 5 × 4 = 20.",
@@ -24,6 +24,7 @@
   "b54a5fad6f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "25920695e6": "Choice of 2: key 1 or key 5? Count the circles for 10 with each key.",
   "62b9873299": "Fewer: draw 2 rows only, apple 8 and melon 3.",
-  "978434b16a": "Give the first step: blue is 20 and green is 5 are written. Student draws the circles with key 5."
+  "978434b16a": "Give the first step: blue is 20 and green is 5 are written. Student draws the circles with key 5.",
+  "dc9471fab1": "Fewer: do question 2 only, 7 − 3. Then add 5 + 3 first for question 1."
  }
 }

@@ -27,7 +27,8 @@
    "Count in 7s, 5 jumps.",
    "The area is 35 cm²."
   ],
-  "answer": "The area is 35 cm²."
+  "answer": "The area is 35 cm².",
+  "keep": [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, {"k": "eq", "rows": ["7 × 5 = ?"], "size": 36}], 0, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, {"k": "eq", "rows": ["7 × 5 = 35", "Area = 35 cm²"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 6 × 8 = ?",
@@ -45,20 +46,21 @@
   "answer": "6 × 8 = 48."
  },
  "exit-0": {
-  "goal": "We find: the value of 3a + 1 when a = 4.",
+  "goal": "We find: the value of 5a + 2 when a = 6.",
   "steps": [
-   "3a means 3 × a. Put in a = 4: 3 × 4.",
-   "3 × 4 = 12.",
-   "Add 1: 12 + 1 = 13.",
-   "So 3 × 4 = 12 and 3a + 1 = 13."
+   "5a means 5 × a. Put in a = 6: 5 × 6.",
+   "Multiply first: 5 × 6 = 30.",
+   "Then add 2 to 30.",
+   "So 5 × 6 = 30 and 5a + 2 = 32."
   ],
-  "why": "Multiply first, then add: 12 + 1 = 13.",
+  "why": "Multiply first, then add: 30 + 2 = 32.",
   "say": [
-   "3 × 4 = 12.",
-   "12 + 1 = 13."
+   "5 × 6 = 30.",
+   "30 + 2 = 32."
   ],
-  "answer": "3 × 4 = 12. 3a + 1 = 13.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "answer": "5 × 6 = 30. 5a + 2 = 32.",
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "bar", "rows": [{"parts": [[6, "a", "o"], [6, "a", "o"], [6, "a", "o"], [6, "a", "o"], [6, "a", "o"], [2, "2", "b"]], "top": "5a + 2"}]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [2, "2", "b"]]}]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [2, "2", "b"]]}]}, {"k": "eq", "rows": ["5 × 6 = 30"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[30, "30", "o"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["30 + 2 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[30, "30", "o"], [2, "2", "b"]], "top": "32"}]}, {"k": "gk", "p": [["eq", "5 × 6 = {b:30}", 36], ["eq", "5a + 2 = {b:32}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: the value of 2a + 1 when a = 5.",
@@ -137,15 +139,15 @@
  "warm-1": {
   "goal": "We find: the blue beads for 3 red beads.",
   "steps": [
-   "Draw a ratio table: 1 red bead, 4 blue beads.",
-   "Put 3 under the red beads. 3 is 3 groups of 1: × 3.",
-   "Do the same to the blue beads: 4 × 3 = 12.",
-   "So there are 12 blue beads."
+   "Ratio table: 1 red bead, 4 blue beads.",
+   "3 red beads make 3 groups. Write × 3.",
+   "Do the same to the blue beads: × 3.",
+   "So there are 4 × 3 = 12 blue beads."
   ],
-  "why": "Each red bead comes with 4 blue beads, so 3 red beads come with 3 groups of 4.",
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
   "say": [
-   "1 red, 4 blue.",
-   "3 groups of 4.",
+   "For every 1 red, 4 blue.",
+   "3 red is 3 groups.",
    "12 blue beads."
   ],
   "answer": "12 blue beads"
@@ -153,79 +155,396 @@
  "exit-1": {
   "goal": "We find: 2b and 2b − a when a = 5 and b = 12.",
   "steps": [
-   "2b means 2 × b. 2b − a becomes 2 × 12 − 5.",
-   "× first: 2 × 12 = 24. So 2b = 24.",
-   "Then 24 − 5 = 19.",
-   "So 2b = 24 and 2b − a = 19."
+   "2b means 2 × b.",
+   "a is 5 and b is 12. 2b − a becomes 2 × 12 − 5.",
+   "× first: 2 × 12. That is 2b.",
+   "Then take 5 away from 2b.",
+   "So 2b = 2 × 12 = 24 and 2b − a = 24 − 5 = 19."
   ],
-  "why": "A number next to a letter means multiply, and × comes before −.",
+  "why": "A number next to a letter means multiply. × comes before −.",
   "say": [
    "2b means 2 × b.",
    "2 × 12 = 24.",
    "24 − 5 = 19."
   ],
   "answer": "2b = 24; 2b − a = 19.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[12, "b", "o"], [12, "b", "o"]], "top": "2b"}]}, [{"k": "bar", "rows": [{"parts": [[12, "12", "o"], [12, "12", "o"]], "top": "2b"}]}, {"k": "eq", "rows": ["2b − a = 2 × 12 − 5"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[12, "12", "o"], [12, "12", "o"]], "top": "?"}]}, {"k": "eq", "rows": ["2 × 12 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[19, "?", "o"], [5, "5", "r", "x"]], "top": "24"}]}, {"k": "eq", "rows": ["24 − 5 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[19, "19", "o"], [5, "5", "r", "x"]], "top": "24"}]}, {"k": "gk", "p": [["eq", "2b = 2 × 12 = {b:24}", 36], ["eq", "2b − a = 24 − 5 = {b:19}", 36]]}]]
  },
  "ido-1": {
   "goal": "We find: x + 4 and 2x + 1 when x = 10.",
   "steps": [
-   "x + 4 becomes 10 + 4 = 14.",
+   "x is 10. x + 4 becomes 10 + 4.",
    "2x means 2 × x. 2x + 1 becomes 2 × 10 + 1.",
    "× first: 2 × 10 = 20.",
-   "Then 20 + 1 = 21.",
-   "So x + 4 = 14 and 2x + 1 = 21."
+   "Then add: 10 and 4, and 20 and 1.",
+   "So 10 + 4 = 14 and 20 + 1 = 21. x + 4 = 14 and 2x + 1 = 21."
   ],
-  "why": "We put 10 in place of x each time; 2x means 2 × x.",
+  "why": "We put 10 in place of x each time. 2x means 2 × x.",
   "say": [
    "Write 10 for x.",
-   "10 + 4 = 14.",
-   "2 × 10 + 1 = 21."
+   "2x means 2 × x.",
+   "× first, then +."
   ],
   "answer": "x + 4 = 14; 2x + 1 = 21."
  },
  "youdo-0": {
   "goal": "We find: a + 9 when a = 6.",
   "steps": [
-   "Put in the number: a + 9 becomes 6 + 9.",
-   "6 + 9 = 15.",
-   "So a + 9 = 15."
+   "a is 6. Write 6 in place of a: 6 + 9.",
+   "Now add 6 and 9.",
+   "So 6 + 9 = 15. a + 9 = 15."
   ],
   "why": "We put the value of the letter in its place.",
   "say": [
    "Write 6 for a.",
-   "6 + 9 = 15."
+   "Then add 6 and 9.",
+   "a + 9 = 15."
   ],
   "answer": "a + 9 = 15."
  },
  "youdo-1": {
   "goal": "We find: 4a when a = 6.",
   "steps": [
-   "4a means 4 × a. It becomes 4 × 6.",
-   "4 × 6 = 24.",
-   "So 4a = 24."
+   "4a means 4 × a.",
+   "a is 6. Write 6 in place of a: 4 × 6.",
+   "So 4 × 6 = 24. 4a = 24."
   ],
   "why": "A number next to a letter means multiply.",
   "say": [
    "4a means 4 × a.",
-   "4 × 6 = 24."
+   "Write 6 for a.",
+   "4a = 24."
   ],
   "answer": "4a = 24."
  },
  "youdo-5": {
   "goal": "We find: 2p + q when p = 7 and q = 3.",
   "steps": [
-   "2p means 2 × p. 2p + q becomes 2 × 7 + 3.",
+   "2p means 2 × p.",
+   "p is 7 and q is 3. 2p + q becomes 2 × 7 + 3.",
    "× first: 2 × 7 = 14.",
-   "Then 14 + 3 = 17.",
-   "So 2p + q = 17."
+   "Then add 14 and 3.",
+   "So 14 + 3 = 17. 2p + q = 17."
   ],
-  "why": "A number next to a letter means multiply, and × comes before +.",
+  "why": "A number next to a letter means multiply. × comes before +.",
   "say": [
    "2p means 2 × p.",
    "2 × 7 = 14.",
    "14 + 3 = 17."
   ],
-  "answer": "2p + q = 17 (14 + 3)."
+  "answer": "2p + q = 17 (14 + 3).",
+  "keep": [0, 1, {"k": "eq", "rows": ["[2 × 7] + 3", "2 × 7 = 14"]}, {"k": "eq", "rows": ["2 × 7 + 3", "14 + 3 = ?"]}, {"k": "eq", "rows": ["2 × 7 + 3", "14 + 3 = 17", "2p + q = 17"], "size": 36}],
+  "makePics": [-1, [{"k": "grp", "n": 2, "each": 7, "as": "cube", "names": ["p", "p"]}, {"k": "arr", "r": 1, "c": 3, "as": "cube", "c1": "r"}], [{"k": "grp", "n": 2, "each": 7, "as": "cube", "names": ["p", "p"]}, {"k": "arr", "r": 1, "c": 3, "as": "cube", "c1": "r"}, {"k": "eq", "rows": ["? cubes"]}]]
+ },
+ "wedo-3": {
+  "goal": "We decide: which value is 20 − 2m when m = 6.",
+  "steps": [
+   "2m means 2 × m.",
+   "m is 6. 20 − 2m becomes 20 − 2 × 6.",
+   "× first: 2 × 6 = 12.",
+   "Then take 12 away from 20.",
+   "So 20 − 12 = 8. Circle a) 8."
+  ],
+  "why": "A number next to a letter means multiply. × comes before −.",
+  "say": [
+   "2m means 2 × m.",
+   "2 × 6 = 12.",
+   "Take 12 away from 20."
+  ],
+  "answer": "a) 8 (20 − 12 = 8)."
+ },
+ "pre-1": {
+  "goal": "We find: what 4x means.",
+  "steps": [
+   "4x is 4 groups of x.",
+   "4 + x is only one x and 4 more. 44 has no x.",
+   "So 4x means 4 × x. Circle b)."
+  ],
+  "why": "A number next to a letter means multiply.",
+  "say": [
+   "4x is 4 times x.",
+   "It is 4 groups of x."
+  ],
+  "answer": "b) 4x means 4 × x.",
+  "pic": {
+   "fp": "ne2ge3",
+   "see": [
+    ["4x is a number next to a letter. It means 4 boxes of x.", {"k": "bar", "rows": [{"n": [4, 3, "x"], "top": "4x"}]}],
+    ["Try x = 3. Look at 4 boxes of 3. Then look at 4 + x. Are they the same?", {"k": "bar", "rows": [{"n": [4, 3, "3"], "lab": "4x"}, {"parts": [[4, "4", "g"], [3, "3"]], "lab": "4 + x"}]}],
+    ["So circle the card that means 4 boxes of x.", [{"k": "bar", "rows": [{"n": [4, 3, "x"], "top": "4x"}]}, {"k": "cards", "items": ["4 + x", "4 × x", "44"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 2a = 25 when a = 5?",
+  "steps": [
+   "2a means 2 × a.",
+   "Khadija put the digits 2 and 5 side by side. That is not 2 × 5.",
+   "So 2a = 2 × 5 = 10, not 25. Circle False."
+  ],
+  "why": "A number next to a letter means multiply.",
+  "say": [
+   "2a is 2 times a.",
+   "2 times 5 is 10.",
+   "It is not 25."
+  ],
+  "answer": "False. 2a means 2 × a, and 2 × 5 = 10.",
+  "pic": {
+   "fp": "1cvtqs6",
+   "make": [
+    ["a = 5. Take 5 counters for a.", {"k": "grp", "n": 1, "names": "a", "each": 5}],
+    ["2a is 2 groups of a. Make 1 more group of 5.", {"k": "grp", "n": 2, "names": "a", "each": 5}],
+    ["Put digit cards 2 and 5 side by side. This is how Khadija made 25. Is it 2 groups of 5?", [{"k": "cards", "items": ["2", "5"]}, {"k": "grp", "n": 2, "names": "a", "each": 5}]]
+   ],
+   "see": [
+    ["Draw 2a: 2 boxes of a.", {"k": "bar", "rows": [{"n": [2, 5, "a"], "top": "2a"}]}],
+    ["a = 5. Write 5 in each box.", {"k": "bar", "rows": [{"n": [2, 5, "5"], "top": "2a"}]}],
+    ["Draw Khadija's 25 under it, to the same scale. Is 2a as long as 25?", {"k": "bar", "rows": [{"n": [2, 5, "5"], "lab": "2a"}, {"parts": [[25, "25", "w"]], "lab": "25"}]}],
+    ["So circle True or False. Then write how much 2 boxes of 5 make.", {"k": "bar", "rows": [{"n": [2, 5, "5"], "top": "?"}]}]
+   ]
+  },
+  "fill": ["10"]
+ },
+ "youdo-4": {
+  "goal": "We decide: which expressions are 16 when y = 8?",
+  "steps": [
+   "2y: 2 × 8 = 16. Yes.",
+   "y + 8: 8 + 8 = 16. Yes.",
+   "y × y: 8 × 8 = 64. No.",
+   "24 − y: 24 − 8 = 16. Yes.",
+   "So circle 2y, y + 8 and 24 − y."
+  ],
+  "why": "Write 8 for every y. Then work out each one.",
+  "say": [
+   "Write 8 for y.",
+   "2 times 8 is 16.",
+   "8 times 8 is 64."
+  ],
+  "answer": "2y, y + 8 and 24 − y have a value of 16.",
+  "pic": {
+   "fp": "165ljdy",
+   "make": [
+    ["y = 8. 2y is 2 rows of 8 counters. Make it and count.", {"k": "arr", "r": 2, "c": 8, "top": "2y"}],
+    ["y + 8 is 8 counters and 8 more. Make it and count.", {"k": "arr", "r": 1, "c": 16, "cuts": [8], "top": "y + 8"}],
+    ["y × y is 8 rows of 8. Make it. Is it more than 2 rows?", {"k": "arr", "r": 8, "c": 8, "top": "y × y"}],
+    ["24 − y: put out 24 counters. Take 8 away. Count what is left.", {"k": "arr", "r": 3, "c": 8, "xo": 8, "top": "24 − y"}]
+   ],
+   "see": [
+    ["Write 8 for y. Draw 2y: two 8s. Is it as long as 16?", {"k": "bar", "rows": [{"parts": [[8, "8"], [8, "8"]], "lab": "2y"}, {"parts": [[16, "16", "w"]], "lab": "16"}]}],
+    ["Draw y + 8: 8 and 8 more. Is it as long as 16?", {"k": "bar", "rows": [{"parts": [[8, "8"], [8, "8", "g"]], "lab": "y + 8"}, {"parts": [[16, "16", "w"]], "lab": "16"}]}],
+    ["Draw y × y: eight 8s. Is it as long as 16?", {"k": "bar", "rows": [{"n": [8, 8, "8"], "lab": "y × y"}, {"parts": [[16, "16", "w"]], "lab": "16"}]}],
+    ["Draw 24 − y: a bar of 24. Cross out 8. Is the part left as long as 16?", {"k": "bar", "rows": [{"parts": [[8, "8"], [8, "8"], [8, "8", "w", "x"]], "lab": "24 − y"}, {"parts": [[16, "16", "w"]], "lab": "16"}]}],
+    ["So circle every expression that is equal to 16 when y = 8.", {"k": "cards", "items": ["2y", "y + 8", "y × y", "24 − y"]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is 3a + 1 = 4 when a = 4?",
+  "steps": [
+   "The problem gives a = 4. Dhiyab used a = 1.",
+   "3a means 3 × a. 3 × 4 = 12.",
+   "So 3a + 1 = 12 + 1 = 13, not 4. Circle False."
+  ],
+  "why": "Use the value the problem gives for the letter.",
+  "say": [
+   "a is 4, not 1.",
+   "3 times 4 is 12.",
+   "12 plus 1 is 13."
+  ],
+  "answer": "False. a = 4, so 3a + 1 = 13.",
+  "pic": {
+   "fp": "kkiqbt",
+   "make": [
+    ["3a + 1 is 3 cups of a and 1 more counter.", {"k": "grp", "n": 3, "as": "txt", "t": "a", "left": 1, "each": 1}],
+    ["The problem says a = 4. Put 4 counters in each cup. Count all the counters.", {"k": "grp", "n": 3, "left": 1, "each": 4}],
+    ["Dhiyab put only 1 counter in each cup. Does the problem say a = 1?", {"k": "grp", "n": 3, "left": 1, "each": 1}]
+   ],
+   "see": [
+    ["Draw 3a + 1: 3 boxes of a and a box of 1.", {"k": "bar", "rows": [{"parts": [[4, "a"], [4, "a"], [4, "a"], [1, "1", "g"]], "top": "3a + 1"}]}],
+    ["Read the problem: a = 4. Write 4 in each box of a.", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"], [1, "1", "g"]], "top": "3a + 1"}]}],
+    ["Draw Dhiyab's bar under it. Dhiyab used a = 1. Are the bars the same length?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"], [1, "1", "g"]], "lab": "a = 4"}, {"parts": [[1, "1"], [1, "1"], [1, "1"], [1, "1", "g"]], "lab": "a = 1"}]}],
+    ["So circle True or False. Then add the parts of the a = 4 bar.", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"], [1, "1", "g"]], "top": "?"}]}]
+   ]
+  },
+  "fill": ["13"]
+ },
+ "pre-0": {
+  "goal": "We find: the total of 3 cubes.",
+  "steps": [
+   "There are 3 cubes.",
+   "Each cube is worth 5.",
+   "So 3 × 5 = 15. The total is 15."
+  ],
+  "why": "Each cube has the same value. 3 cubes are 3 groups of 5.",
+  "say": [
+   "3 cubes.",
+   "Each cube is worth 5.",
+   "3 groups of 5."
+  ],
+  "answer": "The total is 15.",
+  "pic": {
+   "fp": "15nx98u",
+   "see": [
+    ["Look at the cubes. Each cube is worth 5. How many cubes are there?", {"k": "own", "marks": []}],
+    ["There are 3 cubes. Count in fives, 1 cube at a time.", {"k": "own", "marks": [["t", 56, 150, "5", "b", 28], ["t", 176, 150, "10", "b", 28], ["t", 296, 150, "?", "r", 28]], "crop": [0, 0, 368, 172]}],
+    ["So write the total: 3 groups of 5.", [{"k": "own", "marks": [["t", 56, 150, "5", "b", 28], ["t", 176, 150, "10", "b", 28], ["t", 296, 150, "?", "r", 28]], "crop": [0, 0, 368, 172], "h": 170}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]
+   ]
+  },
+  "fill": ["15", "15"]
+ },
+ "wedo-1": {
+  "goal": "We find: the value of 5a for each a.",
+  "steps": [
+   "5a means 5 × a.",
+   "a = 1: 5 × 1 = 5.",
+   "a = 5: 5 × 5 = 25.",
+   "So for a = 10, 5 × 10 = 50. The values are 5, 25 and 50."
+  ],
+  "why": "The letter a stands for a number. When a changes, 5a changes too.",
+  "say": [
+   "5a means 5 times a.",
+   "Put the number in place of a.",
+   "Then multiply."
+  ],
+  "answer": "5a is 5, 25 and 50.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Take 5 cards with the letter a. This is 5a: 5 groups of a.", {"k": "cards", "items": ["a", "a", "a", "a", "a"], "w": 5}],
+    ["Row 1: a is 1. Put 1 on each card. Add the 5 cards. How much?", {"k": "cards", "items": [["1", "a = 1"], ["1", "a = 1"], ["1", "a = 1"], ["1", "a = 1"], ["1", "a = 1"]], "w": 5}],
+    ["Row 2: a is 5. Put 5 on each card. Add the 5 cards. How much?", {"k": "cards", "items": [["5", "a = 5"], ["5", "a = 5"], ["5", "a = 5"], ["5", "a = 5"], ["5", "a = 5"]], "w": 5}],
+    ["Row 3: a is 10. Put 10 on each card. Add the 5 cards. How much?", {"k": "cards", "items": [["10", "a = 10"], ["10", "a = 10"], ["10", "a = 10"], ["10", "a = 10"], ["10", "a = 10"]], "w": 5}]
+   ],
+   "see": [
+    ["Look at the table. The first column gives a. 5a means 5 × a.", {"k": "own", "marks": [["ring", 164, 18, 70, 36]]}],
+    ["Row 1: a is 1. Put 1 in place of a. 5 × 1 = ?", [{"k": "own", "marks": [["path", "M4,68 H264 V132 H4 Z", "r"], ["t", 199, 100, "5 × 1 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"n": [5, 1, "1", "o"], "top": "?"}]}]],
+    ["Row 2: a is 5. Put 5 in place of a. 5 × 5 = ?", [{"k": "own", "marks": [["path", "M4,132 H264 V196 H4 Z", "r"], ["t", 199, 100, "5 × 1 = ?", "r", 16], ["t", 199, 164, "5 × 5 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"n": [5, 5, "5", "o"], "top": "?"}]}]],
+    ["Row 3: a is 10. Put 10 in place of a. 5 × 10 = ?", [{"k": "own", "marks": [["path", "M4,196 H264 V260 H4 Z", "r"], ["t", 199, 100, "5 × 1 = ?", "r", 16], ["t", 199, 164, "5 × 5 = ?", "r", 16], ["t", 199, 228, "5 × 10 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"n": [5, 10, "10", "o"], "top": "?"}]}]],
+    ["So write the 3 values of 5a in the table.", {"k": "own", "marks": [["t", 199, 100, "5 × 1 = ?", "r", 16], ["t", 199, 164, "5 × 5 = ?", "r", 16], ["t", 199, 228, "5 × 10 = ?", "r", 16]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the value of 3x + 5 for each x.",
+  "steps": [
+   "3x + 5 means 3 × x, then + 5.",
+   "x = 2: 6 + 5 = 11.",
+   "x = 4: 12 + 5 = 17.",
+   "x = 10: 3 × 10 = 30.",
+   "So 30 + 5 = 35. The values are 11, 17 and 35."
+  ],
+  "why": "The letter x stands for a number. Multiply first, then add.",
+  "say": [
+   "Put the number in place of x.",
+   "Multiply by 3.",
+   "Then add 5."
+  ],
+  "answer": "3x + 5 is 11, 17 and 35.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Take 3 cards with the letter x and 1 card with 5. This is 3x + 5.", {"k": "cards", "items": ["x", "x", "x", "5"], "w": 4}],
+    ["Row 1: x is 2. Put 2 in place of each x. Add all the cards. How much?", {"k": "cards", "items": [["2", "x = 2"], ["2", "x = 2"], ["2", "x = 2"], "5"], "w": 4}],
+    ["Row 2: x is 4. Put 4 in place of each x. Add all the cards. How much?", {"k": "cards", "items": [["4", "x = 4"], ["4", "x = 4"], ["4", "x = 4"], "5"], "w": 4}],
+    ["Row 3: x is 10. Put 10 in place of each x. Add all the cards. How much?", {"k": "cards", "items": [["10", "x = 10"], ["10", "x = 10"], ["10", "x = 10"], "5"], "w": 4}]
+   ],
+   "see": [
+    ["Look at the table. 3x means 3 × x. 3x + 5 means: multiply by 3, then add 5.", {"k": "own", "marks": [["ring", 150, 16, 112, 40]]}],
+    ["Row 1: x is 2. First 3 × 2 = ?", [{"k": "own", "marks": [["path", "M4,68 H274.2 V132 H4 Z", "r"], ["t", 206.1, 100, "3 × 2 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [5, "5", "g"]], "top": "?", "under": [[0, 2, "?"]]}]}]],
+    ["3 × 2 = 6. Then add 5. 6 + 5 = ?", [{"k": "own", "marks": [["path", "M4,68 H274.2 V132 H4 Z", "r"], ["t", 206.1, 100, "6 + 5 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [5, "5", "g"]], "top": "?", "under": [[0, 2, "6"]]}]}]],
+    ["Row 2: x is 4. First 3 × 4 = ?", [{"k": "own", "marks": [["path", "M4,132 H274.2 V196 H4 Z", "r"], ["t", 206.1, 100, "6 + 5 = ?", "r", 16], ["t", 206.1, 164, "3 × 4 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [5, "5", "g"]], "top": "?", "under": [[0, 2, "?"]]}]}]],
+    ["3 × 4 = 12. Then add 5. 12 + 5 = ?", [{"k": "own", "marks": [["path", "M4,132 H274.2 V196 H4 Z", "r"], ["t", 206.1, 100, "6 + 5 = ?", "r", 16], ["t", 206.1, 164, "12 + 5 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [5, "5", "g"]], "top": "?", "under": [[0, 2, "12"]]}]}]],
+    ["Row 3: x is 10. First 3 × 10 = ?", [{"k": "own", "marks": [["path", "M4,196 H274.2 V260 H4 Z", "r"], ["t", 206.1, 100, "6 + 5 = ?", "r", 16], ["t", 206.1, 164, "12 + 5 = ?", "r", 16], ["t", 206.1, 228, "3 × 10 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [5, "5", "g"]], "top": "?", "under": [[0, 2, "?"]]}]}]],
+    ["So add 5 to 30. Then write the 3 values in the table.", {"k": "own", "marks": [["t", 206.1, 100, "6 + 5 = ?", "r", 16], ["t", 206.1, 164, "12 + 5 = ?", "r", 16], ["t", 206.1, 228, "30 + 5 = ?", "r", 16]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the terms of the pattern 4n + 1.",
+  "steps": [
+   "4n + 1 means 4 × n, then + 1.",
+   "n = 1: 4 + 1 = 5.",
+   "n = 2: 8 + 1 = 9.",
+   "n = 10: 4 × 10 = 40.",
+   "So 40 + 1 = 41. The values are 5, 9 and 41."
+  ],
+  "why": "n is the place in the pattern. The same rule works for every n.",
+  "say": [
+   "Put the number in place of n.",
+   "Multiply by 4.",
+   "Then add 1."
+  ],
+  "answer": "4n + 1 is 5, 9 and 41.",
+  "pic": {
+   "fp": "1iqmwgr",
+   "make": [
+    ["Take 4 cards with the letter n and 1 card with 1. This is 4n + 1.", {"k": "cards", "items": ["n", "n", "n", "n", "1"], "w": 5}],
+    ["Row 1: n is 1. Put 1 in place of each n. Add all the cards. How much?", {"k": "cards", "items": [["1", "n = 1"], ["1", "n = 1"], ["1", "n = 1"], ["1", "n = 1"], "1"], "w": 5}],
+    ["Row 2: n is 2. Put 2 in place of each n. Add all the cards. How much?", {"k": "cards", "items": [["2", "n = 2"], ["2", "n = 2"], ["2", "n = 2"], ["2", "n = 2"], "1"], "w": 5}],
+    ["Row 3: n is 10. Put 10 in place of each n. Add all the cards. How much?", {"k": "cards", "items": [["10", "n = 10"], ["10", "n = 10"], ["10", "n = 10"], ["10", "n = 10"], "1"], "w": 5}]
+   ],
+   "see": [
+    ["Look at the table. 4n means 4 × n. 4n + 1 means: multiply by 4, then add 1.", {"k": "own", "marks": [["ring", 150, 16, 112, 40]]}],
+    ["Row 1: n is 1. First 4 × 1 = ?", [{"k": "own", "marks": [["path", "M4,68 H274.2 V132 H4 Z", "r"], ["t", 206.1, 100, "4 × 1 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "?"]]}]}]],
+    ["4 × 1 = 4. Then add 1. 4 + 1 = ?", [{"k": "own", "marks": [["path", "M4,68 H274.2 V132 H4 Z", "r"], ["t", 206.1, 100, "4 + 1 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "4"]]}]}]],
+    ["Row 2: n is 2. First 4 × 2 = ?", [{"k": "own", "marks": [["path", "M4,132 H274.2 V196 H4 Z", "r"], ["t", 206.1, 100, "4 + 1 = ?", "r", 16], ["t", 206.1, 164, "4 × 2 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "?"]]}]}]],
+    ["4 × 2 = 8. Then add 1. 8 + 1 = ?", [{"k": "own", "marks": [["path", "M4,132 H274.2 V196 H4 Z", "r"], ["t", 206.1, 100, "4 + 1 = ?", "r", 16], ["t", 206.1, 164, "8 + 1 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "8"]]}]}]],
+    ["Row 3: n is 10. First 4 × 10 = ?", [{"k": "own", "marks": [["path", "M4,196 H274.2 V260 H4 Z", "r"], ["t", 206.1, 100, "4 + 1 = ?", "r", 16], ["t", 206.1, 164, "8 + 1 = ?", "r", 16], ["t", 206.1, 228, "4 × 10 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "?"]]}]}]],
+    ["So add 1 to 40. Then write the 3 values in the table.", {"k": "own", "marks": [["t", 206.1, 100, "4 + 1 = ?", "r", 16], ["t", 206.1, 164, "8 + 1 = ?", "r", 16], ["t", 206.1, 228, "40 + 1 = ?", "r", 16]]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the value of 5c − 8 when c = 7.",
+  "steps": [
+   "5c means 5 × c.",
+   "c is 7. 5c − 8 becomes 5 × 7 − 8.",
+   "× first: 5 × 7 = 35.",
+   "Then take away 8 from 35.",
+   "So 35 − 8 = 27. 5c − 8 = 27."
+  ],
+  "why": "A number next to a letter means multiply. × comes before −.",
+  "say": [
+   "5c means 5 × c.",
+   "5 × 7 = 35.",
+   "35 − 8 = 27."
+  ],
+  "answer": "5 × 7 = 35. 5c − 8 = 27.",
+  "pic": {"first": true, "make": [["Take 5 cards with the letter c. This is 5c.", {"k": "cards", "items": ["c", "c", "c", "c", "c"], "w": 5}], ["c is 7. Exchange each card for 7 cubes. How many cubes?", {"k": "grp", "n": 5, "each": 7, "as": "cube", "names": ["c", "c", "c", "c", "c"]}], ["Take away 8 cubes. How many are left?", [{"k": "arr", "r": 5, "c": 7, "as": "cube"}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]], "see": [["5c means 5 × c. c is 7. Draw a bar with 5 parts of 7.", {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "5 × 7 = ?"}]}], ["5 × 7 = 35. Write 35 over the bar.", {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "35"}]}], ["So take away 8. Cross out 8. Write what is left.", [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]], "write": [{"k": "cards", "items": ["c", "c", "c", "c", "c"], "w": 5}, {"k": "eq", "rows": ["5c − 8", "5 × 7 − 8"]}, {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "35"}]}, [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}], [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the value of 4x + 2y when x = 3 and y = 9.",
+  "steps": [
+   "Put in x = 3: 4 × 3 = 12.",
+   "Put in y = 9: 2 × 9 = 18.",
+   "Add: 12 + 18 = 30.",
+   "So 4 × 3 = 12, 2 × 9 = 18 and 4x + 2y = 30."
+  ],
+  "why": "Multiply both first, then add.",
+  "say": [
+   "4 × 3 = 12.",
+   "2 × 9 = 18.",
+   "12 + 18 = 30."
+  ],
+  "answer": "4 × 3 = 12; 2 × 9 = 18; 4x + 2y = 30."
+ },
+ "youdo-10": {
+  "goal": "We find: the cost of a taxi ride of 12 km.",
+  "steps": [
+   "k is the number of km, so k = 12.",
+   "3k + 5 becomes 3 × 12 + 5.",
+   "× first: 3 × 12 = 36.",
+   "Then add the QR 5 to start.",
+   "So 36 + 5 = 41. The ride costs QR 41."
+  ],
+  "why": "QR 3 is for each km. QR 5 is only 1 time.",
+  "say": [
+   "k is 12.",
+   "3 × 12 = 36.",
+   "36 + 5 = 41."
+  ],
+  "answer": "The ride costs QR 41 (36 + 5).",
+  "pic": {"first": true, "make": [["Make 12 columns. Each column is 1 km. Put 3 cubes in each column: QR 3 for each km.", {"k": "arr", "r": 3, "c": 12, "as": "cube", "top": "12 km"}], ["Add 5 cubes: QR 5 to start. We pay this only 1 time.", [{"k": "arr", "r": 3, "c": 12, "as": "cube", "top": "12 km"}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "c1": "r", "top": "start"}]], ["Count all the cubes.", {"k": "eq", "rows": ["36 + 5 = ?"]}]], "see": [["Read the story two times. Circle QR 5, QR 3 for each km and 12 km.", {"k": "story", "nums": ["QR 5 to start", "QR 3 for each km", "12 km"], "q": "Find the cost for 12 km."}], ["k is the number of km. k is 12. Write 12 in place of k.", {"k": "eq", "rows": ["3k + 5", "3 × 12 + 5"]}], ["Draw a bar with 12 parts of 3. 3 × 12 = 36.", {"k": "bar", "rows": [{"n": [12, 3, "3", "o"], "top": "36", "under": [[0, 11, "12 km"]]}]}], ["So add the QR 5 to start. Write the cost.", [{"k": "bar", "rows": [{"parts": [[36, "36", "o"], [5, "5", "g"]], "top": "QR ?", "under": [[0, 0, "12 km"], [1, 1, "start"]]}]}, {"k": "eq", "rows": ["36 + 5 = ?"]}]]], "write": [{"k": "story", "nums": ["QR 5 to start", "QR 3 for each km", "12 km"], "q": "Find the cost for 12 km."}, {"k": "eq", "rows": ["3k + 5", "3 × 12 + 5"]}, {"k": "bar", "rows": [{"n": [12, 3, "3", "o"], "top": "36", "under": [[0, 11, "12 km"]]}]}, [{"k": "bar", "rows": [{"parts": [[36, "36", "o"], [5, "5", "g"]], "top": "QR ?", "under": [[0, 0, "12 km"], [1, 1, "start"]]}]}, {"k": "eq", "rows": ["36 + 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[36, "36", "o"], [5, "5", "g"]], "top": "QR ?", "under": [[0, 0, "12 km"], [1, 1, "start"]]}]}, {"k": "eq", "rows": ["36 + 5 = ?"]}]]}
  }
 }

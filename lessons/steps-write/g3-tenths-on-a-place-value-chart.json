@@ -136,7 +136,8 @@
    "The number is 3.5."
   ],
   "answer": "The number is 3.5.",
-  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (3 ones, 5 tenths, as the card's teaching point says)."
+  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (3 ones, 5 tenths, as the card's teaching point says).",
+  "keep": [[{"k": "own", "h": 180}, {"k": "tab", "head": ["Ones", "Tenths"], "rows": [["?", "?"]]}], [{"k": "own", "h": 180}, {"k": "tab", "head": ["Ones", "Tenths"], "rows": [["3", "5"]]}], [{"k": "own", "h": 180}, {"k": "pv", "cols": "O . t", "rows": ["3.5"]}], [{"k": "own", "h": 180}, {"k": "gk", "p": [["eq", "The number is {b:3.5}", 44]]}]]
  },
  "youdo-1": {
   "goal": "We find: the number shown.",
@@ -219,5 +220,278 @@
    "462 + 375 = 837."
   ],
   "answer": "462 + 375 = 837."
+ },
+ "pre-1": {
+  "goal": "We find: what 10 ones make.",
+  "steps": [
+   "Count 10 ones.",
+   "Exchange 10 ones for 1 rod. 1 rod is 1 ten.",
+   "So 10 ones make 1 ten."
+  ],
+  "why": "10 ones and 1 ten are the same amount: 10.",
+  "say": [
+   "Count 10 ones.",
+   "Exchange for 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "10 ones make 1 ten."
+ },
+ "pre-2": {
+  "goal": "We find: what the 4 in 42 is worth.",
+  "steps": [
+   "The 4 is in the tens column.",
+   "4 tens: 10, 20, 30, 40.",
+   "So the 4 is worth 40."
+  ],
+  "why": "42 is 40 and 2.",
+  "say": [
+   "The 4 is in the tens.",
+   "4 tens is 40."
+  ],
+  "answer": "The 4 is worth 40."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "4 ones and 5 tenths is 4.5. True.",
+   "10 tenths make 1 one: 1, not 0.10. False.",
+   "3.6 is 3 ones and 6 tenths. False.",
+   "So circle True, False, False."
+  ],
+  "why": "Ones go before the point, tenths go after it, and 10 tenths make 1.",
+  "say": [
+   "4 ones, 5 tenths is 4.5.",
+   "10 tenths make 1.",
+   "3.6 is 3 ones, 6 tenths."
+  ],
+  "answer": "True. False (10 tenths = 1). False (3.6 = 3 ones and 6 tenths).",
+  "keep": [[{"k": "pv", "cols": "O . t", "rows": ["4.5"]}, {"k": "eq", "rows": ["4 ones and 5 tenths = 4.5"]}], [{"k": "gk", "p": [["row", ["pvc", [1, 0.1], [0, 10], {}], ["pvc", [1, 0.1], [1, 0], {}], {"gap": 40}]]}, {"k": "eq", "rows": ["10 tenths = 1"]}], [{"k": "pv", "cols": "O . t", "rows": ["3.6"]}, {"k": "eq", "rows": ["3.6 = 3 ones and 6 tenths"]}], {"k": "tab", "rows": [["4 ones and 5 tenths = 4.5", "True"], ["10 tenths = 0.10", "False"], ["3.6 = 6 ones and 3 tenths", "False"]], "hc": [1]}]
+ },
+ "youdo-7": {
+  "goal": "We find: every way that shows 2.4.",
+  "steps": [
+   "2 ones and 4 tenths is 2.4. Yes.",
+   "24 tenths is 20 tenths and 4 tenths: 2.4. Yes.",
+   "4 tenths and 2 ones is 2.4. The order does not matter. Yes.",
+   "4 ones and 2 tenths is 4.2. No.",
+   "So circle 2 ones and 4 tenths, 24 tenths, and 4 tenths and 2 ones."
+  ],
+  "why": "10 tenths make 1 one, so 24 tenths is 2 ones and 4 tenths.",
+  "say": [
+   "2 ones, 4 tenths is 2.4.",
+   "24 tenths is 2.4.",
+   "4 ones, 2 tenths is 4.2."
+  ],
+  "answer": "2 ones and 4 tenths, 24 tenths, and 4 tenths and 2 ones all show 2.4.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["pv", ["Ones", "Tenths"], [["2", "4"]], {"pt": 0}], ["pvc", [1, 0.1], [2, 4], {}], ["opt", [["2 ones and 4 tenths", "now"], ["24 tenths", "now"], ["4 tenths and 2 ones", "now"], "4 ones and 2 tenths"], {"per": 2, "z": 24}]]}]
+ },
+ "warm-1": {
+  "goal": "We find: the sum of 2/7 and 3/7.",
+  "steps": [
+   "Both fractions are sevenths. The parts are the same size.",
+   "Add the top numbers. The bottom number stays 7.",
+   "So 2 + 3 = 5. The sum is 5/7."
+  ],
+  "why": "The parts are the same size. We only count how many.",
+  "say": [
+   "2 sevenths and 3 sevenths",
+   "make 5 sevenths."
+  ],
+  "answer": "2/7 + 3/7 = 5/7.",
+  "pic": {
+   "fp": "17v7ur7",
+   "see": [
+    ["Look at the bottom numbers. They are the same. Both fractions are sevenths.", {"k": "own", "marks": [["ring", 24, 70, 32, 40], ["ring", 134, 70, 32, 40]]}],
+    ["Draw a bar with 7 equal parts. Color 2 sevenths.", [{"k": "own", "marks": [["ring", 18, 14, 44, 100]], "h": 130}, {"k": "frac", "items": [[2, 7, "2/7"]]}]],
+    ["Draw the same bar again. Color 3 sevenths green.", [{"k": "own", "marks": [["ring", 128, 14, 44, 100]], "h": 130}, {"k": "frac", "items": [[2, 7, "2/7"], [3, 7, "3/7", "g"]]}]],
+    ["So put the colored parts together. How many sevenths is that? Write the sum.", [{"k": "own", "marks": [["t", 265, 36, "?", "r", 26], ["t", 265, 88, "?", "r", 26]], "h": 130}, {"k": "frac", "items": [[2, 7, "2/7"], [3, 7, "3/7", "g"]]}]]
+   ]
+  },
+  "fill": ["5", "7"]
+ },
+ "ido-0": {
+  "goal": "We find: the number in each chart.",
+  "steps": [
+   "Chart 1 has 4 tens and 2 ones.",
+   "Chart 2 has 4 ones and 2 tenths.",
+   "The decimal point goes between the ones and the tenths.",
+   "So chart 1 is 42 and chart 2 is 4.2."
+  ],
+  "why": "The digits are the same. The column gives each digit its value.",
+  "say": [
+   "4 tens and 2 ones.",
+   "4 ones and 2 tenths.",
+   "Same digits, different places."
+  ],
+  "answer": "Chart 1 is 42. Chart 2 is 4.2.",
+  "pic": {
+   "fp": "1ezebte",
+   "make": [
+    ["Make chart 1. Put 4 tens counters and 2 ones counters in it.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 2}]}],
+    ["Make chart 2. Put 4 ones counters and 2 tenths counters in it.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 2}]}],
+    ["Put the charts one under the other. What is the same? What is different?", [{"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 2}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 2}]}]],
+    ["The number of counters is the same. The columns are different. Read each chart.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 2}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 2}]}]]
+   ],
+   "see": [
+    ["Look at the 2 charts. Read the names of the columns.", {"k": "own"}],
+    ["Look at chart 1. How many tens? How many ones?", {"k": "own", "marks": [["t", 89, 186, "?", "r", 26], ["t", 259, 186, "?", "r", 26]], "crop": [-6, 0, 758, 222]}],
+    ["Chart 1 has 4 tens and 2 ones.", {"k": "own", "marks": [["t", 89, 182, "4 tens", "r", 26], ["t", 259, 182, "2 ones", "r", 26]], "crop": [-6, 0, 758, 222]}],
+    ["Now chart 2. How many ones? How many tenths?", {"k": "own", "marks": [["t", 89, 182, "4 tens", "r", 26], ["t", 259, 182, "2 ones", "r", 26], ["t", 487, 186, "?", "r", 26], ["t", 657, 186, "?", "r", 26]], "crop": [-6, 0, 758, 222]}],
+    ["Chart 2 has 4 ones and 2 tenths.", {"k": "own", "marks": [["t", 89, 182, "4 tens", "r", 26], ["t", 259, 182, "2 ones", "r", 26], ["t", 487, 182, "4 ones", "r", 26], ["t", 657, 182, "2 tenths", "r", 26]], "crop": [-6, 0, 758, 222]}],
+    ["So write the number for each chart. Put the decimal point after the ones.", {"k": "own", "marks": [["t", 89, 182, "4 tens", "r", 26], ["t", 259, 182, "2 ones", "r", 26], ["t", 487, 182, "4 ones", "r", 26], ["t", 657, 182, "2 tenths", "r", 26]], "crop": [-6, 0, 758, 222]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the 3 missing numbers on the track.",
+  "steps": [
+   "The numbers go up by 0.1 each time.",
+   "0.9 is 9 tenths. 1 more tenth makes 10 tenths.",
+   "10 tenths make 1 one. Then add 0.1 two more times.",
+   "So the missing numbers are 1, 1.1, 1.2."
+  ],
+  "why": "10 tenths make 1 one, the same as 10 ones make 1 ten.",
+  "say": [
+   "I add 1 tenth each time.",
+   "10 tenths make 1.",
+   "Then 1.1 and 1.2."
+  ],
+  "answer": "1, 1.1, 1.2.",
+  "pic": {
+   "fp": "1hy8abd",
+   "make": [
+    ["Put 9 tenths counters in the chart. This is 0.9.", {"k": "pv", "cols": "O . t", "cnt": [{"t": 9}]}],
+    ["Take 1 more tenth. How many tenths will there be?", [{"k": "pv", "cols": "O . t", "cnt": [{"t": 9}]}, {"k": "gk", "p": [["row", ["t", "1 more tenth:"], ["cu", [[1, "p"]]]]]}]],
+    ["Now there are 10 tenths. Exchange them for 1 counter in the next column.", {"k": "pv", "cols": "O . t", "cnt": [{"t": 10}], "add": {"t": 1}}],
+    ["What number does the chart show now? Then add 1 tenth two more times.", [{"k": "pv", "cols": "O . t", "rows": ["?"]}, {"k": "gk", "p": [["row", ["t", "still to add:"], ["cu", [[2, "p"]]]]]}]]
+   ],
+   "see": [
+    ["Look at the number track. Read the numbers. How much more is each box?", {"k": "own"}],
+    ["Each box is 0.1 more. That is 1 tenth more.", {"k": "own", "marks": [["path", "M48.0 -2.0 Q94.0 -28.0 140.0 -2.0", "r"], ["path", "M140.0 -2.0 Q186.0 -28.0 232.0 -2.0", "r"], ["path", "M232.0 -2.0 Q278.0 -28.0 324.0 -2.0", "r"], ["t", 94.0, -34, "+ 0.1", "r", 26], ["t", 186.0, -34, "+ 0.1", "r", 26], ["t", 278.0, -34, "+ 0.1", "r", 26]], "crop": [-6, -56, 660, 136]}],
+    ["0.9 is 9 tenths. Add 1 more tenth. How many tenths is that?", [{"k": "own", "marks": [["path", "M48.0 -2.0 Q94.0 -28.0 140.0 -2.0", "r"], ["path", "M140.0 -2.0 Q186.0 -28.0 232.0 -2.0", "r"], ["path", "M232.0 -2.0 Q278.0 -28.0 324.0 -2.0", "r"], ["t", 94.0, -34, "+ 0.1", "r", 26], ["t", 186.0, -34, "+ 0.1", "r", 26], ["t", 278.0, -34, "+ 0.1", "r", 26], ["path", "M324.0 -2.0 Q370.0 -28.0 416.0 -2.0", "r"], ["t", 370.0, -34, "+ 0.1", "r", 26]], "crop": [-6, -56, 660, 136], "h": 140}, {"k": "gk", "p": [["tf", 9, 0]]}]],
+    ["It is 10 tenths. What number is the same as 10 tenths?", [{"k": "own", "marks": [["path", "M48.0 -2.0 Q94.0 -28.0 140.0 -2.0", "r"], ["path", "M140.0 -2.0 Q186.0 -28.0 232.0 -2.0", "r"], ["path", "M232.0 -2.0 Q278.0 -28.0 324.0 -2.0", "r"], ["t", 94.0, -34, "+ 0.1", "r", 26], ["t", 186.0, -34, "+ 0.1", "r", 26], ["t", 278.0, -34, "+ 0.1", "r", 26], ["path", "M324.0 -2.0 Q370.0 -28.0 416.0 -2.0", "r"], ["t", 370.0, -34, "+ 0.1", "r", 26], ["t", 416, 38, "?", "r", 26]], "crop": [-6, -56, 660, 136], "h": 140}, {"k": "gk", "p": [["tf", 9, 1]]}]],
+    ["So write the number for 10 tenths. Then add 0.1 for each next box.", {"k": "own", "marks": [["path", "M324.0 -2.0 Q370.0 -28.0 416.0 -2.0", "r"], ["path", "M416.0 -2.0 Q462.0 -28.0 508.0 -2.0", "r"], ["path", "M508.0 -2.0 Q554.0 -28.0 600.0 -2.0", "r"], ["t", 370.0, -34, "+ 0.1", "r", 26], ["t", 462.0, -34, "+ 0.1", "r", 26], ["t", 554.0, -34, "+ 0.1", "r", 26], ["t", 416, 38, "?", "r", 26], ["t", 508, 38, "?", "r", 26], ["t", 600, 38, "?", "r", 26]], "crop": [-6, -56, 660, 136]}]
+   ]
+  },
+  "fill": ["1", "1.1", "1.2"]
+ },
+ "wedo-2": {
+  "goal": "We decide: which chart shows 1.2?",
+  "steps": [
+   "1.2 is 1 one and 2 tenths.",
+   "Chart A has 2 ones and 1 tenth. It shows 2.1.",
+   "Chart B has 1 one and 2 tenths.",
+   "So chart B shows 1.2. Circle B."
+  ],
+  "why": "The column gives the counter its value. The ones come before the decimal point.",
+  "say": [
+   "1.2 is 1 one, 2 tenths.",
+   "Chart A is 2.1.",
+   "Chart B is 1.2."
+  ],
+  "answer": "Chart B. It has 1 one and 2 tenths.",
+  "pic": {
+   "fp": "iikz59",
+   "make": [
+    ["Make chart A. Put in 2 ones counters and 1 tenth counter.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 2, "t": 1}]}],
+    ["Make chart B under it. Put in 1 one counter and 2 tenths counters.", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 2, "t": 1}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 1, "t": 2}]}]],
+    ["Take the number card 1.2. How many ones and tenths does it need?", [{"k": "own", "marks": [["t", 142, -22, "A", "n", 30], ["t", 490, -22, "B", "n", 30]], "crop": [-6, -44, 648, 240], "h": 170}, {"k": "cards", "items": ["1.2"]}]],
+    ["1.2 needs 1 one and 2 tenths. Put the card under the chart that matches.", [{"k": "own", "marks": [["t", 142, -22, "A", "n", 30], ["t", 490, -22, "B", "n", 30]], "crop": [-6, -44, 648, 240], "h": 170}, {"k": "cards", "items": [["1.2", "1 one and 2 tenths"]]}]]
+   ],
+   "see": [
+    ["Look at charts A and B. Read the names of the columns.", {"k": "own", "marks": [["t", 142, -22, "A", "n", 30], ["t", 490, -22, "B", "n", 30]], "crop": [-6, -44, 648, 240]}],
+    ["We want 1.2. How many ones? How many tenths?", [{"k": "own", "marks": [["t", 142, -22, "A", "n", 30], ["t", 490, -22, "B", "n", 30]], "crop": [-6, -44, 648, 196], "h": 160}, {"k": "pv", "cols": "O . t", "rows": ["1.2"]}]],
+    ["1.2 is 1 one and 2 tenths. Now look at chart A. What does it have?", {"k": "own", "marks": [["t", 142, -22, "A", "n", 30], ["t", 490, -22, "B", "n", 30], ["t", 74, 174, "?", "r", 26], ["t", 214, 174, "?", "r", 26]], "crop": [-6, -44, 648, 240]}],
+    ["Chart A has 2 ones and 1 tenth. Now you count the counters in chart B.", {"k": "own", "marks": [["t", 142, -22, "A", "n", 30], ["t", 490, -22, "B", "n", 30], ["t", 74, 170, "2 ones", "r", 26], ["t", 214, 170, "1 tenth", "r", 26], ["t", 422, 174, "?", "r", 26], ["t", 562, 174, "?", "r", 26]], "crop": [-6, -44, 648, 240]}],
+    ["So circle the chart that has 1 one and 2 tenths.", [{"k": "own", "marks": [["t", 142, -22, "A", "n", 30], ["t", 490, -22, "B", "n", 30]], "crop": [-6, -44, 648, 196], "h": 160}, {"k": "cards", "items": [["1.2", "1 one and 2 tenths"]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Joud right?",
+  "steps": [
+   "5.3 is 5 ones and 3 tenths.",
+   "3.5 is 3 ones and 5 tenths.",
+   "The digits are the same, but they are in different places.",
+   "5 ones is more than 3 ones.",
+   "So 5.3 and 3.5 are not the same. Joud is not right. Circle No."
+  ],
+  "why": "The place of a digit gives its value.",
+  "say": [
+   "5.3 has 5 ones.",
+   "3.5 has 3 ones.",
+   "They are not the same."
+  ],
+  "answer": "No. 5.3 is 5 ones and 3 tenths. 3.5 is 3 ones and 5 tenths.",
+  "pic": {
+   "fp": "ddrgbr",
+   "make": [
+    ["Make 5.3. Put 5 ones and 3 tenths in a chart.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 5, "t": 3}]}],
+    ["Make 3.5 under it. Put 3 ones and 5 tenths in a chart.", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 5, "t": 3}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 3, "t": 5}]}]],
+    ["Put the ones counters in 2 rows. Which row has more?", {"k": "gk", "p": [["row", ["col", ["t", "5.3"], ["t", "3.5"]], ["col", ["cu", [[5, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]]]]}],
+    ["5.3 has more ones. Is it the same number as 3.5? Talk about it.", [{"k": "gk", "p": [["row", ["col", ["t", "5.3"], ["t", "3.5"]], ["col", ["cu", [[5, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]]]]}, {"k": "cards", "items": ["the same", "not the same"]}]]
+   ],
+   "see": [
+    ["Look at the 2 charts. The first shows 5.3. The other shows 3.5.", {"k": "own", "marks": [["t", 154, -24, "5.3", "n", 30], ["t", 512, -24, "3.5", "n", 30]], "crop": [-6, -46, 678, 246]}],
+    ["Look at the ones columns. How many ones does each number have?", {"k": "own", "marks": [["t", 154, -24, "5.3", "n", 30], ["t", 512, -24, "3.5", "n", 30], ["path", "M12 54 h134 v90 h-134 Z", "g"], ["path", "M370 54 h134 v90 h-134 Z", "g"], ["t", 79, 176, "?", "r", 26], ["t", 437, 176, "?", "r", 26]], "crop": [-6, -46, 678, 246]}],
+    ["5.3 has 5 ones. 3.5 has 3 ones.", {"k": "own", "marks": [["t", 154, -24, "5.3", "n", 30], ["t", 512, -24, "3.5", "n", 30], ["path", "M12 54 h134 v90 h-134 Z", "g"], ["path", "M370 54 h134 v90 h-134 Z", "g"], ["t", 79, 172, "5 ones", "r", 26], ["t", 437, 172, "3 ones", "r", 26]], "crop": [-6, -46, 678, 246]}],
+    ["Now look at the tenths. How many tenths does each number have?", {"k": "own", "marks": [["t", 154, -24, "5.3", "n", 30], ["t", 512, -24, "3.5", "n", 30], ["path", "M162 54 h134 v90 h-134 Z", "g"], ["path", "M520 54 h134 v90 h-134 Z", "g"], ["t", 79, 172, "5 ones", "r", 26], ["t", 437, 172, "3 ones", "r", 26], ["t", 229, 176, "?", "r", 26], ["t", 587, 176, "?", "r", 26]], "crop": [-6, -46, 678, 246]}],
+    ["5.3 has 3 tenths. 3.5 has 5 tenths.", {"k": "own", "marks": [["t", 154, -24, "5.3", "n", 30], ["t", 512, -24, "3.5", "n", 30], ["path", "M162 54 h134 v90 h-134 Z", "g"], ["path", "M520 54 h134 v90 h-134 Z", "g"], ["t", 79, 172, "5 ones", "r", 26], ["t", 437, 172, "3 ones", "r", 26], ["t", 229, 172, "3 tenths", "r", 26], ["t", 587, 172, "5 tenths", "r", 26]], "crop": [-6, -46, 678, 246]}],
+    ["So is Joud right? Circle Yes or No. Use the ones and tenths to explain.", [{"k": "own", "marks": [["t", 154, -24, "5.3", "n", 30], ["t", 512, -24, "3.5", "n", 30], ["t", 79, 172, "5 ones", "r", 26], ["t", 437, 172, "3 ones", "r", 26], ["t", 229, 172, "3 tenths", "r", 26], ["t", 587, 172, "5 tenths", "r", 26]], "crop": [-6, -46, 678, 246], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 0.10 the next number after 0.9?",
+  "steps": [
+   "Count on in tenths: 0.7, 0.8, 0.9.",
+   "0.9 is 9 tenths. Add 1 more tenth.",
+   "That makes 10 tenths. 10 tenths = 1 one.",
+   "So the next number is 1, not 0.10. Circle No."
+  ],
+  "why": "9 tenths and 1 more tenth make 10 tenths. 10 tenths is 1 one.",
+  "say": [
+   "0.9 is 9 tenths.",
+   "1 more tenth makes 10 tenths.",
+   "10 tenths is 1."
+  ],
+  "answer": "No. The next number is 1.",
+  "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}, {"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"]]}, {"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"], [0.9, 1.0, "+0.1"]], "ask": [1]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "top": "10 tenths = 1 whole"}]}], [{"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9, 1], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"], [0.9, 1.0, "+0.1"]], "ring": [1]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: which chart shows 4.1?",
+  "steps": [
+   "4.1 is 4 ones and 1 tenth.",
+   "Chart A has 1 one and 4 tenths. It shows 1.4.",
+   "Chart B has 4 ones and 1 tenth.",
+   "So chart B shows 4.1. Circle B."
+  ],
+  "why": "The column gives the counter its value. The ones come before the decimal point.",
+  "say": [
+   "4.1 is 4 ones, 1 tenth.",
+   "Chart A is 1.4.",
+   "Chart B is 4.1."
+  ],
+  "answer": "Chart B. It has 4 ones and 1 tenth.",
+  "pic": {"fp": "xbrvka", "make": [["Make chart A. Put in 1 one counter and 4 tenths counters.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 1, "t": 4}]}], ["Make chart B under it. Put in 4 ones counters and 1 tenth counter.", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 1, "t": 4}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 1}]}]], ["Take the number card 4.1. How many ones and tenths does it need?", [{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "cards", "items": ["4.1"]}]], ["4.1 needs 4 ones and 1 tenth. Put the card under the chart that matches.", [{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "cards", "items": [["4.1", "4 ones and 1 tenth"]]}]]], "see": [["Look at charts A and B. Read the names of the columns.", {"k": "own", "marks": [], "crop": [-6, -6, 648, 204]}], ["We want 4.1. How many ones? How many tenths?", [{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "pv", "cols": "O . t", "rows": ["4.1"]}]], ["4.1 is 4 ones and 1 tenth. Now look at chart A. What does it have?", {"k": "own", "marks": [["t", 52, 174, "?", "r", 26], ["t", 236, 174, "?", "r", 26]], "crop": [-6, -6, 648, 204]}], ["Chart A has 1 one and 4 tenths. Now you count the counters in chart B.", {"k": "own", "marks": [["t", 52, 174, "1 one", "r", 26], ["t", 236, 174, "4 tenths", "r", 26], ["t", 400, 174, "?", "r", 26], ["t", 584, 174, "?", "r", 26]], "crop": [-6, -6, 648, 204]}], ["So circle the chart that has 4 ones and 1 tenth.", [{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "cards", "items": [["4.1", "4 ones and 1 tenth"]]}]]], "write": [[{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "cards", "items": [["4.1", "4 ones and 1 tenth"]]}], {"k": "own", "marks": [["t", 52, 174, "1 one", "r", 26], ["t", 236, 174, "4 tenths", "r", 26]], "crop": [-6, -6, 648, 204]}, {"k": "own", "marks": [["t", 52, 174, "1 one", "r", 26], ["t", 236, 174, "4 tenths", "r", 26], ["t", 400, 174, "4 ones", "r", 26], ["t", 584, 174, "1 tenth", "r", 26]], "crop": [-6, -6, 648, 204]}, {"k": "own", "marks": [["t", 52, 174, "1 one", "r", 26], ["t", 236, 174, "4 tenths", "r", 26], ["t", 400, 174, "4 ones", "r", 26], ["t", 584, 174, "1 tenth", "r", 26], ["ring", 336, -4, 310, 200, "b"]], "crop": [-8, -8, 666, 212]}]},
+  "ask": "Which chart shows 4.1? Circle A or B. {A|*B}"
+ },
+ "youdo-9": {
+  "goal": "We find: the ones, the tenths and the number.",
+  "steps": [
+   "Read the digit in each column.",
+   "Ones: 5. Tenths: 8.",
+   "Write each count in the sentences.",
+   "Write the ones, the decimal point, then the tenths.",
+   "So there are 5 ones and 8 tenths. The number is 5.8."
+  ],
+  "why": "Ones go before the point and tenths after it: 5 ones and 8 tenths is 5.8.",
+  "say": [
+   "Read each digit.",
+   "Ones, the point, then tenths.",
+   "The number is 5.8."
+  ],
+  "answer": "5 ones and 8 tenths. The number is 5.8.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  }
 }

@@ -65,30 +65,33 @@
  "exit-0": {
   "goal": "We find: 8/5 as a mixed number.",
   "steps": [
-   "8 fifths: 5 fifths make 1 whole.",
-   "8 − 5 = 3. 3 fifths are left.",
-   "So 8/5 = 1 3/5."
+   "8/5 is 8 fifths. 5 fifths make 1 whole.",
+   "Shade 8 fifths on bars of 5 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fifths left over.",
+   "So 1 full bar and 3 fifths left over. 8/5 = 1 3/5."
   ],
-  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "5 fifths make 1 whole. The full bars are the wholes. The fifths left over are the fraction.",
   "say": [
    "5 fifths make 1 whole.",
-   "1 whole, 3 left.",
+   "Ring the wholes, count the rest.",
    "8/5 = 1 3/5."
   ],
   "answer": "8/5 = 1 3/5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "frac", "items": [[5, 5, "5/5 = 1 whole"]]}, {"k": "gk", "p": [["eq", "8/5 = 8 fifths", 34]]}], {"k": "frac", "items": [[5, 5], [3, 5]]}, [{"k": "frac", "items": [[5, 5, "1 whole"], [3, 5, "? fifths"]], "ring": [0]}, {"k": "gk", "p": [["eq", "8/5 = [?]", 34]]}], [{"k": "frac", "items": [[5, 5, "1 whole"], [3, 5, "3 fifths"]], "ring": [0]}, {"k": "gk", "p": [["eq", "8/5 = {b:1 3/5}", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: 7/3 as a mixed number.",
   "steps": [
-   "7 thirds: 3 thirds make 1 whole.",
-   "2 wholes use 6 thirds; 1 third is left.",
-   "So 7/3 = 2 1/3."
+   "7/3 is 7 thirds. 3 thirds make 1 whole.",
+   "Shade 7 thirds on circles of 3 parts. Fill one circle before the next.",
+   "Ring each full circle. Count the thirds left over.",
+   "So 2 full circles and 1 third left over. 7/3 = 2 1/3."
   ],
-  "why": "3 thirds make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "3 thirds make 1 whole. The full circles are the wholes. The thirds left over are the fraction.",
   "say": [
    "3 thirds make 1 whole.",
-   "2 wholes, 1 left.",
+   "Ring the wholes, count the rest.",
    "7/3 = 2 1/3."
   ],
   "answer": "7/3 = 2 1/3."
@@ -96,14 +99,15 @@
  "ido-1": {
   "goal": "We find: 23/6 as a mixed number.",
   "steps": [
-   "23 sixths: 6 sixths make 1 whole.",
-   "3 wholes use 18 sixths; 5 sixths are left.",
-   "So 23/6 = 3 5/6."
+   "23/6 is 23 sixths. 6 sixths make 1 whole.",
+   "Shade 23 sixths on bars of 6 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the sixths left over.",
+   "So 3 full bars and 5 sixths left over. 23/6 = 3 5/6."
   ],
-  "why": "6 sixths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "6 sixths make 1 whole. The full bars are the wholes. The sixths left over are the fraction.",
   "say": [
    "6 sixths make 1 whole.",
-   "3 wholes, 5 left.",
+   "Ring the wholes, count the rest.",
    "23/6 = 3 5/6."
   ],
   "answer": "23/6 = 3 5/6."
@@ -111,30 +115,33 @@
  "ido-2": {
   "goal": "We find: 32/7 as a mixed number.",
   "steps": [
-   "32 sevenths: 7 sevenths make 1 whole.",
-   "Divide: 32 ÷ 7 = 4 r 4.",
-   "4 full bars; 4 sevenths are left.",
-   "So 32/7 = 4 4/7."
+   "32/7 is 32 sevenths. 7 sevenths make 1 whole.",
+   "Shade 32 sevenths on bars of 7 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the sevenths left over.",
+   "Divide: 32 ÷ 7. The answer is the number of full bars.",
+   "The remainder is the sevenths left over.",
+   "So 32 ÷ 7 = 4 r 4. 32/7 = 4 4/7."
   ],
-  "why": "7 sevenths make 1 whole, so the quotient is the wholes and the remainder is the sevenths left.",
+  "why": "7 sevenths make 1 whole. The answer to the division is the wholes. The remainder is the sevenths left over.",
   "say": [
-   "32 ÷ 7 = 4 r 4.",
-   "4 wholes, 4 left.",
-   "The denominator stays 7."
+   "7 sevenths make 1 whole.",
+   "Divide, then write the remainder.",
+   "32/7 = 4 4/7."
   ],
   "answer": "32/7 = 4 4/7."
  },
  "wedo-0": {
   "goal": "We find: 9/2 as a mixed number.",
   "steps": [
-   "9 halves: 2 halves make 1 whole.",
-   "4 wholes use 8 halves; 1 half is left.",
-   "So 9/2 = 4 1/2."
+   "9/2 is 9 halves. 2 halves make 1 whole.",
+   "Shade 9 halves on circles of 2 parts. Fill one circle before the next.",
+   "Ring each full circle. Count the halves left over.",
+   "So 4 full circles and 1 half left over. 9/2 = 4 1/2."
   ],
-  "why": "2 halves make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "2 halves make 1 whole. The full circles are the wholes. The halves left over are the fraction.",
   "say": [
    "2 halves make 1 whole.",
-   "4 wholes, 1 left.",
+   "Ring the wholes, count the rest.",
    "9/2 = 4 1/2."
   ],
   "answer": "9/2 = 4 1/2."
@@ -142,14 +149,15 @@
  "wedo-1": {
   "goal": "We find: 11/4 as a mixed number.",
   "steps": [
-   "11 fourths: 4 fourths make 1 whole.",
-   "2 wholes use 8 fourths; 3 fourths are left.",
-   "So 11/4 = 2 3/4."
+   "11/4 is 11 fourths. 4 fourths make 1 whole.",
+   "Shade 11 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fourths left over.",
+   "So 2 full bars and 3 fourths left over. 11/4 = 2 3/4."
   ],
-  "why": "4 fourths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "4 fourths make 1 whole. The full bars are the wholes. The fourths left over are the fraction.",
   "say": [
    "4 fourths make 1 whole.",
-   "2 wholes, 3 left.",
+   "Ring the wholes, count the rest.",
    "11/4 = 2 3/4."
   ],
   "answer": "11/4 = 2 3/4."
@@ -157,46 +165,51 @@
  "wedo-2": {
   "goal": "We find: 22/3 as a mixed number.",
   "steps": [
-   "22 thirds: 3 thirds make 1 whole.",
-   "Divide: 22 ÷ 3 = 7 r 1.",
-   "7 full bars; 1 third is left.",
-   "So 22/3 = 7 1/3."
+   "22/3 is 22 thirds. 3 thirds make 1 whole.",
+   "Count in 3s on a number line up to 22. Each jump is 1 whole.",
+   "Divide: 22 ÷ 3. The answer is the number of jumps.",
+   "The remainder is the thirds left over.",
+   "So 22 ÷ 3 = 7 r 1. 22/3 = 7 1/3."
   ],
-  "why": "3 thirds make 1 whole, so the quotient is the wholes and the remainder is the thirds left.",
+  "why": "3 thirds make 1 whole. The answer to the division is the wholes. The remainder is the thirds left over.",
   "say": [
-   "22 ÷ 3 = 7 r 1.",
-   "7 wholes, 1 left.",
-   "The denominator stays 3."
+   "3 thirds make 1 whole.",
+   "Divide, then write the remainder.",
+   "22/3 = 7 1/3."
   ],
-  "answer": "22/3 = 7 1/3."
+  "answer": "22/3 = 7 1/3.",
+  "keep": [0, 1, 1, {"k": "open", "stops": ["0", "3", "6", "9", "12", "15", "18", "", "22"], "at": [0, 3, 6, 9, 12, 15, 18, 21, 22], "jumps": [[0, 1, null], [1, 2, null], [2, 3, null], [3, 4, null], [4, 5, null], [5, 6, null], [6, 7, null], [7, 8, "?", "b"]]}, [{"k": "open", "stops": ["0", "3", "6", "9", "12", "15", "18", "", "22"], "at": [0, 3, 6, 9, 12, 15, 18, 21, 22], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "1", "b"]]}, {"k": "eq", "rows": ["22 ÷ 3 = 7 r 1", "22/3 = 7 1/3"]}]]
  },
  "wedo-3": {
   "goal": "We find: 107/10 as a mixed number.",
   "steps": [
-   "107 tenths: 10 tenths make 1 whole.",
-   "Divide: 107 ÷ 10 = 10 r 7.",
-   "10 full bars; 7 tenths are left.",
-   "So 107/10 = 10 7/10."
+   "107/10 is 107 tenths. 10 tenths make 1 whole.",
+   "Count in 10s on a number line up to 107. Each jump is 1 whole.",
+   "Divide: 107 ÷ 10. The answer is the number of jumps.",
+   "The remainder is the tenths left over.",
+   "So 107 ÷ 10 = 10 r 7. 107/10 = 10 7/10."
   ],
-  "why": "10 tenths make 1 whole, so the quotient is the wholes and the remainder is the tenths left.",
+  "why": "10 tenths make 1 whole. The answer to the division is the wholes. The remainder is the tenths left over.",
   "say": [
-   "107 ÷ 10 = 10 r 7.",
-   "10 wholes, 7 left.",
-   "The denominator stays 10."
+   "10 tenths make 1 whole.",
+   "Divide, then write the remainder.",
+   "107/10 = 10 7/10."
   ],
-  "answer": "107/10 = 10 7/10."
+  "answer": "107/10 = 10 7/10.",
+  "keep": [0, 1, 1, {"k": "open", "stops": ["0", "10", "20", "30", "40", "50", "60", "70", "80", "90", "", "107"], "at": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 107], "jumps": [[0, 1, null], [1, 2, null], [2, 3, null], [3, 4, null], [4, 5, null], [5, 6, null], [6, 7, null], [7, 8, null], [8, 9, null], [9, 10, null], [10, 11, "?", "b"]]}, [{"k": "open", "stops": ["0", "10", "20", "30", "40", "50", "60", "70", "80", "90", "", "107"], "at": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 107], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, "7", "b"]]}, {"k": "eq", "rows": ["107 ÷ 10 = 10 r 7", "107/10 = 10 7/10"]}]]
  },
  "youdo-0": {
   "goal": "We find: 7/4 as a mixed number.",
   "steps": [
-   "7 fourths: 4 fourths make 1 whole.",
-   "7 − 4 = 3. 3 fourths are left.",
-   "So 7/4 = 1 3/4."
+   "7/4 is 7 fourths. 4 fourths make 1 whole.",
+   "Shade 7 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fourths left over.",
+   "So 1 full bar and 3 fourths left over. 7/4 = 1 3/4."
   ],
-  "why": "4 fourths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "4 fourths make 1 whole. The full bars are the wholes. The fourths left over are the fraction.",
   "say": [
    "4 fourths make 1 whole.",
-   "1 whole, 3 left.",
+   "Ring the wholes, count the rest.",
    "7/4 = 1 3/4."
   ],
   "answer": "7/4 = 1 3/4."
@@ -204,33 +217,338 @@
  "youdo-3": {
   "goal": "We find: 10/3 as a mixed number.",
   "steps": [
-   "10 thirds: 3 thirds make 1 whole.",
-   "Divide: 10 ÷ 3 = 3 r 1.",
-   "3 full bars; 1 third is left.",
-   "So 10/3 = 3 1/3."
+   "10/3 is 10 thirds. 3 thirds make 1 whole.",
+   "Shade 10 thirds on bars of 3 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the thirds left over.",
+   "Divide: 10 ÷ 3. The answer is the number of full bars.",
+   "The remainder is the thirds left over.",
+   "So 10 ÷ 3 = 3 r 1. 10/3 = 3 1/3."
   ],
-  "why": "3 thirds make 1 whole, so the quotient is the wholes and the remainder is the thirds left.",
+  "why": "3 thirds make 1 whole. The answer to the division is the wholes. The remainder is the thirds left over.",
   "say": [
-   "10 ÷ 3 = 3 r 1.",
-   "3 wholes, 1 left.",
-   "The denominator stays 3."
+   "3 thirds make 1 whole.",
+   "Divide, then write the remainder.",
+   "10/3 = 3 1/3."
   ],
   "answer": "10/3 = 3 1/3."
  },
  "youdo-4": {
   "goal": "We find: 27/4 as a mixed number.",
   "steps": [
-   "27 fourths: 4 fourths make 1 whole.",
-   "Divide: 27 ÷ 4 = 6 r 3.",
-   "6 full bars; 3 fourths are left.",
-   "So 27/4 = 6 3/4."
+   "27/4 is 27 fourths. 4 fourths make 1 whole.",
+   "Count in 4s on a number line up to 27. Each jump is 1 whole.",
+   "Divide: 27 ÷ 4. The answer is the number of jumps.",
+   "The remainder is the fourths left over.",
+   "So 27 ÷ 4 = 6 r 3. 27/4 = 6 3/4."
   ],
-  "why": "4 fourths make 1 whole, so the quotient is the wholes and the remainder is the fourths left.",
+  "why": "4 fourths make 1 whole. The answer to the division is the wholes. The remainder is the fourths left over.",
   "say": [
-   "27 ÷ 4 = 6 r 3.",
-   "6 wholes, 3 left.",
-   "The denominator stays 4."
+   "4 fourths make 1 whole.",
+   "Divide, then write the remainder.",
+   "27/4 = 6 3/4."
   ],
-  "answer": "27/4 = 6 3/4."
+  "answer": "27/4 = 6 3/4.",
+  "keep": [0, 1, 1, {"k": "open", "stops": ["0", "4", "8", "12", "16", "20", "24", "27"], "at": [0, 4, 8, 12, 16, 20, 24, 27], "jumps": [[0, 1, null], [1, 2, null], [2, 3, null], [3, 4, null], [4, 5, null], [5, 6, null], [6, 7, "?", "b"]]}, [{"k": "open", "stops": ["0", "4", "8", "12", "16", "20", "24", "27"], "at": [0, 4, 8, 12, 16, 20, 24, 27], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "3", "b"]]}, {"k": "eq", "rows": ["27 ÷ 4 = 6 r 3", "27/4 = 6 3/4"]}]]
+ },
+ "pre-1": {
+  "goal": "We decide: which one is the mixed number?",
+  "steps": [
+   "A mixed number has a whole number and a fraction.",
+   "7/3 is only a fraction. It has no whole number next to it.",
+   "2 1/3 has the whole number 2 and the fraction 1/3.",
+   "So circle 2 1/3."
+  ],
+  "why": "Mixed means 2 kinds together: a whole number and a fraction.",
+  "say": [
+   "2 wholes and 1 third.",
+   "2 1/3 is a mixed number."
+  ],
+  "answer": "2 1/3 is the mixed number.",
+  "pic": {
+   "fp": "1ytnbet",
+   "see": [
+    ["Draw 7/3. Every part is 1/3. There are 7 parts.", {"k": "bar", "rows": [{"n": [7, 1, "1/3", "o"], "lab": "7/3"}]}],
+    ["Draw 2 1/3 under it: 2 wholes and 1/3. It is the same length.", {"k": "bar", "rows": [{"n": [7, 1, "1/3", "o"], "lab": "7/3"}, {"lab": "2 1/3", "parts": [[3, "1", "g"], [3, "1", "g"], [1, "1/3", "g"]]}]}],
+    ["So circle the number that shows wholes and a fraction.", {"k": "cards", "items": ["7/3", "2 1/3"]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the improper fraction and the mixed number in the picture.",
+  "steps": [
+   "Count all the colored parts: 5 + 5 + 2 = 12. The fraction is 12/5.",
+   "5 fifths make 1 whole. Find the full bars.",
+   "Then count the fifths in the last bar.",
+   "So 12 ÷ 5 = 2 r 2. 12/5 = 2 2/5."
+  ],
+  "why": "Each full bar is 1 whole. The parts that are left make the fraction.",
+  "say": [
+   "Count all the fifths.",
+   "5 fifths make 1 whole.",
+   "12 fifths is 2 and 2 fifths."
+  ],
+  "answer": "12/5 = 2 2/5.",
+  "pic": {
+   "fp": "dngm1a",
+   "make": [
+    ["Take one 1/5 piece for each colored part on the card.", [{"k": "own", "marks": [], "crop": [0, 0, 260, 145]}, {"k": "frac", "items": [[1, 5]]}]],
+    ["Put 5 fifths together. They are as long as 1 whole strip.", {"k": "bar", "rows": [{"lab": "1", "parts": [[5, "1 whole", "y"]]}, {"lab": "5/5", "parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}]}],
+    ["Make more wholes with your pieces. Count the wholes. Then count the pieces left.", {"k": "bar", "rows": [{"lab": "5/5", "parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"]]}, {"lab": "?", "parts": [[1, "1/5", "o"], [1, "1/5", "o"], [3, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the first bar. It is cut into 5 equal parts. Each part is 1 fifth.", {"k": "own", "marks": [["path", "M9,8.0 H251 V51.0 H9 Z", "r"]]}],
+    ["Count the colored parts in all the bars: 1, 2, 3, 4, 5, 6 ... Write the numerator.", {"k": "own", "marks": [["t", 36.4, 30.4, "1", "n", 20], ["t", 83.19999999999999, 30.4, "2", "n", 20], ["t", 130.0, 30.4, "3", "n", 20], ["t", 176.79999999999998, 30.4, "4", "n", 20], ["t", 223.6, 30.4, "5", "n", 20], ["t", 36.4, 73.19999999999999, "6", "n", 20], ["ring", 22, 157, 52, 45]]}],
+    ["Look at the first bar again. All 5 parts are colored: 5 fifths = 1 whole.", {"k": "own", "marks": [["t", 36.4, 30.4, "1", "n", 20], ["t", 83.19999999999999, 30.4, "2", "n", 20], ["t", 130.0, 30.4, "3", "n", 20], ["t", 176.79999999999998, 30.4, "4", "n", 20], ["t", 223.6, 30.4, "5", "n", 20], ["path", "M9,8.0 H251 V51.0 H9 Z", "r"]]}],
+    ["So count the full bars. Then count the parts in the last bar. Write the mixed number.", {"k": "own", "marks": [["path", "M122,151 H250 V262 H122 Z", "r"]]}]
+   ]
+  },
+  "box": ["12", "2", "2", "5"]
+ },
+ "youdo-5": {
+  "goal": "We find: how many liters of juice there are altogether.",
+  "steps": [
+   "7 bottles of 1/2 liter: 7 × 1/2 = 7/2.",
+   "2 halves make 1 liter.",
+   "Divide 7 by 2 to find the wholes and the halves left.",
+   "So 7 ÷ 2 = 3 r 1. 7/2 = 3 1/2. There are 3 1/2 liters."
+  ],
+  "why": "2 halves make 1 whole, so each pair of bottles is 1 liter.",
+  "say": [
+   "2 halves make 1 liter.",
+   "7 halves is 3 and 1 half.",
+   "There are 3 and a half liters."
+  ],
+  "answer": "There are 7/2 = 3 1/2 liters of juice.",
+  "pic": {
+   "fp": "162o61r",
+   "make": [
+    ["Take 7 half circles. Each half circle is 1 bottle of 1/2 liter.", {"k": "frac", "items": [[1, 2], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2]], "as": "circle"}],
+    ["Put 2 halves together. How many liters?", {"k": "frac", "items": [[2, 2, "?"], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2]], "as": "circle"}],
+    ["2 halves make 1 whole. This is 1 liter.", {"k": "frac", "items": [[2, 2, "1 liter"], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2]], "as": "circle"}],
+    ["Go on. Put 2 more halves together. Count the wholes. Is a half left?", {"k": "frac", "items": [[2, 2, "1 liter"], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2]], "as": "circle"}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 7 bottles.", {"k": "own"}],
+    ["Each bottle is 1/2 liter. 7 bottles are 7 halves: 7/2.", {"k": "own", "marks": [["path", "M34,152 H90 V276 H34 Z", "r"]]}],
+    ["Ring 2 bottles. 1/2 + 1/2 = ?", {"k": "own", "marks": [["path", "M4,1 H141 V137 H4 Z", "r"], ["t", 72, -18, "?", "r", 22]], "crop": [0, -36, 502.0, 321.0]}],
+    ["1/2 + 1/2 = 1. The 2 bottles make 1 liter.", {"k": "own", "marks": [["path", "M4,1 H141 V137 H4 Z", "r"], ["t", 72, -18, "1 liter", "r", 22]], "crop": [0, -36, 502.0, 321.0]}],
+    ["So ring the other bottles in pairs. Count the rings. Then look for a bottle left.", {"k": "own", "marks": [["path", "M4,1 H141 V137 H4 Z", "r"], ["path", "M148,1 H285 V137 H148 Z", "r"], ["t", 72, -18, "1 liter", "r", 22]], "crop": [0, -36, 502.0, 321.0]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M34,152 H90 V276 H34 Z", "r"]]},
+    {"k": "own", "marks": [["path", "M4,1 H141 V137 H4 Z", "r"], ["t", 72, -18, "1 liter", "r", 22]], "crop": [0, -36, 502, 321]},
+    {"k": "own", "marks": [["path", "M4,1 H141 V137 H4 Z", "r"], ["path", "M148,1 H285 V137 H148 Z", "r"], ["t", 72, -18, "1 liter", "r", 22]], "crop": [0, -36, 502, 321]},
+    {"k": "own", "marks": [["path", "M4,1 H141 V137 H4 Z", "r"], ["path", "M148,1 H285 V137 H148 Z", "r"], ["path", "M292,1 H429 V137 H292 Z", "r"], ["t", 72, -18, "1 liter", "r", 22], ["t", 216, -18, "1 liter", "r", 22], ["t", 360, -18, "1 liter", "r", 22], ["t", 464, -18, "1 left", "b", 22], ["t", 187, 216.4, "3", "b", 54], ["t", 260.4, 186.2, "1", "b", 38], ["t", 260.4, 246.6, "2", "b", 38]], "crop": [0, -36, 502, 321]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many fourths make 1 whole.",
+  "steps": [
+   "The whole circle is cut into equal parts.",
+   "Each part is 1 fourth. Count the parts.",
+   "So 4 fourths make 1 whole."
+  ],
+  "why": "The denominator tells how many equal parts make 1 whole.",
+  "say": [
+   "Each part is 1 fourth.",
+   "4 fourths make 1 whole."
+  ],
+  "answer": "4 fourths make one whole.",
+  "pic": {
+   "fp": "8i3nl9",
+   "see": [
+    ["Look at the circle. It is 1 whole. It is cut into equal parts.", {"k": "own", "marks": []}],
+    ["Each part is 1 fourth. Point to the parts and count: 1, 2 ...", {"k": "own", "marks": [["t", 60, 32, "1", "n", 20], ["t", 60, 60, "2", "n", 20]]}],
+    ["So count all the parts. Write how many fourths make 1 whole.", {"k": "own", "marks": [["t", 60, 32, "1", "n", 20], ["t", 60, 60, "2", "n", 20], ["t", 32, 60, "?", "r", 20]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["t", 60, 32, "1", "n", 20], ["t", 60, 60, "2", "n", 20]]},
+    {"k": "own", "marks": [["t", 60, 32, "1", "b", 30], ["t", 60, 60, "2", "b", 30], ["t", 32, 60, "3", "b", 30], ["t", 32, 32, "4", "b", 30]]}
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 17 ÷ 5 and the remainder.",
+  "steps": [
+   "Count in 5s: 5, 10, 15. The next one is 20. That is too big.",
+   "Count the 5s that fit in 17. Then find what is left: 17 − 15.",
+   "So 3 × 5 = 15 and 17 − 15 = 2. 17 ÷ 5 = 3 r 2."
+  ],
+  "why": "The remainder is what is left when no more groups of 5 fit.",
+  "say": [
+   "3 groups of 5 make 15.",
+   "2 are left."
+  ],
+  "answer": "17 ÷ 5 = 3 r 2.",
+  "pic": {
+   "fp": "yjbfq1",
+   "see": [
+    ["17 ÷ 5: how many jumps of 5 fit in 17? Start at 0. Jump 5.", [{"k": "own", "marks": []}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 17, 20], "ring": [17], "jumps": [[0, 5, "5"]]}]],
+    ["Jump 5 again. You are at 10. Can you jump 5 more and not pass 17?", [{"k": "own", "marks": []}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 17, 20], "ring": [17], "jumps": [[0, 5, "5"], [5, 10, "5"]]}]],
+    ["So go on. Count the jumps of 5. Then count the small steps left to 17.", [{"k": "own", "marks": [["ring", 168, 19, 53, 53], ["ring", 271, 19, 53, 53]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 17, 20], "ring": [17], "jumps": [[0, 5, "5"], [5, 10, "5"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": []}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 15, 17, 20], "ring": [17], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]]}],
+    [{"k": "own", "marks": [["ring", 168, 19, 53, 53], ["ring", 271, 19, 53, 53]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 15, 17, 20], "ring": [17], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 17, "?"]]}],
+    [{"k": "own", "marks": [["t", 194.4, 45.6, "3", "b", 56], ["t", 297.2, 45.6, "2", "b", 56]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 10, 15, 17, 20], "ring": [17], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 17, "2"]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 8/3 as a mixed number.",
+  "steps": [
+   "Shade 8 thirds on the bars.",
+   "3 thirds make 1 whole. Find the full bars.",
+   "Divide: how many 3s are in 8, and how many thirds are left?",
+   "So 8 ÷ 3 = 2 r 2. 8/3 = 2 2/3."
+  ],
+  "why": "The denominator is 3, so each whole needs 3 thirds.",
+  "say": [
+   "3 thirds make 1 whole.",
+   "8 thirds is 2 wholes",
+   "and 2 thirds."
+  ],
+  "answer": "Shade 8 thirds: 2 full bars and 2 thirds. 8/3 = 2 2/3.",
+  "pic": {
+   "fp": "6hnu9y",
+   "make": [
+    ["Take 8 pieces of 1/3. Put them in a row.", {"k": "bar", "rows": [{"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}]}],
+    ["Put 3 thirds together. They are as long as 1 whole strip.", {"k": "bar", "rows": [{"lab": "1", "parts": [[3, "1 whole", "y"], [5, "", "w", "d"]]}, {"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}]}],
+    ["Put more whole strips over the thirds. Count the wholes. Then count the thirds left.", {"k": "bar", "rows": [{"lab": "1", "parts": [[3, "1 whole", "y"], [5, "?", "w", "d"]]}, {"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}]}]
+   ],
+   "see": [
+    ["Shade 1 third at a time. Count: 1, 2, 3.", {"k": "own", "marks": [["fill", 10.0, 10, 73.3, 38, "o"], ["t", 46.6, 29, "1", "n", 20], ["fill", 83.3, 10, 73.3, 38, "o"], ["t", 119.9, 29, "2", "n", 20], ["fill", 156.6, 10, 73.3, 38, "o"], ["t", 193.2, 29, "3", "n", 20]]}],
+    ["The first bar is full. 3 thirds = 1 whole.", {"k": "own", "marks": [["fill", 10.0, 10, 73.3, 38, "o"], ["t", 46.6, 29, "1", "n", 20], ["fill", 83.3, 10, 73.3, 38, "o"], ["t", 119.9, 29, "2", "n", 20], ["fill", 156.6, 10, 73.3, 38, "o"], ["t", 193.2, 29, "3", "n", 20], ["path", "M6,6 H234 V52 H6 Z", "r"]]}],
+    ["Go to the next bar. Count on: 4, 5 ... Stop when you have 8 thirds.", {"k": "own", "marks": [["fill", 10.0, 10, 73.3, 38, "o"], ["t", 46.6, 29, "1", "n", 20], ["fill", 83.3, 10, 73.3, 38, "o"], ["t", 119.9, 29, "2", "n", 20], ["fill", 156.6, 10, 73.3, 38, "o"], ["t", 193.2, 29, "3", "n", 20], ["fill", 10.0, 56, 73.3, 38, "o"], ["t", 46.6, 75, "4", "n", 20], ["fill", 83.3, 56, 73.3, 38, "o"], ["t", 119.9, 75, "5", "n", 20]]}],
+    ["So shade all 8. Count the full bars. Then count the thirds in the last bar.", {"k": "own", "marks": [["fill", 10.0, 10, 73.3, 38, "o"], ["t", 46.6, 29, "1", "n", 20], ["fill", 83.3, 10, 73.3, 38, "o"], ["t", 119.9, 29, "2", "n", 20], ["fill", 156.6, 10, 73.3, 38, "o"], ["t", 193.2, 29, "3", "n", 20], ["fill", 10.0, 56, 73.3, 38, "o"], ["t", 46.6, 75, "4", "n", 20], ["fill", 83.3, 56, 73.3, 38, "o"], ["t", 119.9, 75, "5", "n", 20], ["path", "M110,154 H238 V265 H110 Z", "r"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 10, 10, 73.3, 38, "o"], ["t", 46.6, 29, "1", "n", 20], ["fill", 83.3, 10, 73.3, 38, "o"], ["t", 119.9, 29, "2", "n", 20], ["fill", 156.6, 10, 73.3, 38, "o"], ["t", 193.2, 29, "3", "n", 20], ["fill", 10, 56, 73.3, 38, "o"], ["t", 46.6, 75, "4", "n", 20], ["fill", 83.3, 56, 73.3, 38, "o"], ["t", 119.9, 75, "5", "n", 20], ["fill", 156.6, 56, 73.3, 38, "o"], ["t", 193.2, 75, "6", "n", 20], ["fill", 10, 102, 73.3, 38, "o"], ["t", 46.6, 121, "7", "n", 20], ["fill", 83.3, 102, 73.3, 38, "o"], ["t", 119.9, 121, "8", "n", 20]]},
+    {"k": "own", "marks": [["fill", 10, 10, 73.3, 38, "o"], ["t", 46.6, 29, "1", "n", 20], ["fill", 83.3, 10, 73.3, 38, "o"], ["t", 119.9, 29, "2", "n", 20], ["fill", 156.6, 10, 73.3, 38, "o"], ["t", 193.2, 29, "3", "n", 20], ["fill", 10, 56, 73.3, 38, "o"], ["t", 46.6, 75, "4", "n", 20], ["fill", 83.3, 56, 73.3, 38, "o"], ["t", 119.9, 75, "5", "n", 20], ["fill", 156.6, 56, 73.3, 38, "o"], ["t", 193.2, 75, "6", "n", 20], ["fill", 10, 102, 73.3, 38, "o"], ["t", 46.6, 121, "7", "n", 20], ["fill", 83.3, 102, 73.3, 38, "o"], ["t", 119.9, 121, "8", "n", 20], ["path", "M6,6 H234 V52 H6 Z", "r"]]},
+    {"k": "own", "marks": [["fill", 10, 10, 73.3, 38, "o"], ["t", 46.6, 29, "1", "n", 20], ["fill", 83.3, 10, 73.3, 38, "o"], ["t", 119.9, 29, "2", "n", 20], ["fill", 156.6, 10, 73.3, 38, "o"], ["t", 193.2, 29, "3", "n", 20], ["fill", 10, 56, 73.3, 38, "o"], ["t", 46.6, 75, "4", "n", 20], ["fill", 83.3, 56, 73.3, 38, "o"], ["t", 119.9, 75, "5", "n", 20], ["fill", 156.6, 56, 73.3, 38, "o"], ["t", 193.2, 75, "6", "n", 20], ["fill", 10, 102, 73.3, 38, "o"], ["t", 46.6, 121, "7", "n", 20], ["fill", 83.3, 102, 73.3, 38, "o"], ["t", 119.9, 121, "8", "n", 20], ["path", "M6,6 H234 V52 H6 Z", "r"], ["path", "M6,52 H234 V98 H6 Z", "r"]]},
+    {"k": "own", "marks": [["fill", 10, 10, 73.3, 38, "o"], ["t", 46.6, 29, "1", "n", 20], ["fill", 83.3, 10, 73.3, 38, "o"], ["t", 119.9, 29, "2", "n", 20], ["fill", 156.6, 10, 73.3, 38, "o"], ["t", 193.2, 29, "3", "n", 20], ["fill", 10, 56, 73.3, 38, "o"], ["t", 46.6, 75, "4", "n", 20], ["fill", 83.3, 56, 73.3, 38, "o"], ["t", 119.9, 75, "5", "n", 20], ["fill", 156.6, 56, 73.3, 38, "o"], ["t", 193.2, 75, "6", "n", 20], ["fill", 10, 102, 73.3, 38, "o"], ["t", 46.6, 121, "7", "n", 20], ["fill", 83.3, 102, 73.3, 38, "o"], ["t", 119.9, 121, "8", "n", 20], ["path", "M6,6 H234 V52 H6 Z", "r"], ["path", "M6,52 H234 V98 H6 Z", "r"], ["t", 142.5, 213.4, "2", "b", 48], ["t", 202.9, 188.4, "2", "b", 36]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: what Dhiyab did wrong with 43/4.",
+  "steps": [
+   "Dhiyab moved the digits 4 and 3. Dhiyab did not divide.",
+   "Check 4 3/4: 4 × 4 = 16 and 16 + 3 = 19. This is only 19/4.",
+   "4 fourths make 1 whole. Divide 43 by 4.",
+   "So 43 ÷ 4 = 10 r 3. 43/4 = 10 3/4, not 4 3/4."
+  ],
+  "why": "To find the wholes, we divide the numerator by the denominator.",
+  "say": [
+   "Dhiyab moved the digits.",
+   "We must divide by 4.",
+   "43 fourths is 10 and 3 fourths."
+  ],
+  "answer": "43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4. Dhiyab moved the digits and did not divide. 4 3/4 is only 19/4.",
+  "pic": {
+   "fp": "ecemth",
+   "make": [
+    ["Put 43 cubes in a row. Each cube is 1 fourth. This is 43/4.", {"k": "bar", "rows": [{"top": "43 fourths", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["4 fourths make 1 whole. Make groups of 4 cubes. Here are 4 groups.", {"k": "bar", "rows": [{"parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 3, "4"], [4, 7, "4"], [8, 11, "4"], [12, 15, "4"]], "top": "43 fourths"}]}],
+    ["Dhiyab says 4 wholes and 3 fourths. Are all the cubes used?", {"k": "bar", "rows": [{"parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 3, "4"], [4, 7, "4"], [8, 11, "4"], [12, 15, "4"], [16, 18, "3"], [19, 42, "?"]], "top": "43 fourths"}]}]
+   ],
+   "see": [
+    ["Look at Dhiyab's work. Look at the digits 4 and 3 in 43. Where are they now?", {"k": "own", "marks": [["ring", 18, 48, 43, 34], ["ring", 91, 68, 25, 38], ["ring", 122, 50, 28, 32]]}],
+    ["Draw 4 3/4. Each whole is 4 fourths.", {"k": "frac", "items": [[19, 4]]}],
+    ["Count the fourths. 4 wholes are 4 jumps of 4. 4 × 4 = ?", {"k": "line", "lo": 0, "hi": 44, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"]], "pts": [[43, "43", "g"], [16, "?", "r"]], "hide": [16]}],
+    ["4 × 4 = 16. Now add the 3 fourths. 16 + 3 = ?", {"k": "line", "lo": 0, "hi": 44, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 19, "3"]], "pts": [[43, "43", "g"], [19, "?", "r"]]}],
+    ["16 + 3 = 19. This is 19/4, not 43/4.", {"k": "line", "lo": 0, "hi": 44, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 19, "3"]], "pts": [[43, "43", "g"], [19, "19", "r"]]}],
+    ["So go on with jumps of 4 to 43. Count the jumps and the steps left. Explain.", {"k": "line", "lo": 0, "hi": 44, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"]], "pts": [[43, "43", "g"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 18, 48, 43, 34], ["ring", 91, 68, 25, 38], ["ring", 122, 50, 28, 32]]},
+    {"k": "line", "lo": 0, "hi": 44, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 19, "3"]], "pts": [[43, "43", "g"], [19, "19", "r"]]},
+    {"k": "line", "lo": 0, "hi": 44, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"]], "pts": [[43, "43", "g"]]},
+    [{"k": "line", "lo": 0, "hi": 44, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 43, "3"]], "pts": [[43, "", "b"]]}, {"k": "gk", "p": [["eq", "43 ÷ 4 = {b:10 r 3}", 36]]}, {"k": "gk", "p": [["eq", "43/4 = {b:10 3/4}", 40]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the number that goes in every box.",
+  "steps": [
+   "27 ÷ the number = the same number, remainder 2.",
+   "Try 3: 27 ÷ 3 = 9 r 0. No.",
+   "Try 4: 27 ÷ 4 = 6 r 3. No.",
+   "Try the next number.",
+   "So 27 ÷ 5 = 5 r 2. The number is 5: 27/5 = 5 2/5."
+  ],
+  "why": "The box is the number of wholes and also the denominator. The remainder goes on top.",
+  "say": [
+   "Divide 27 by the number.",
+   "The remainder must be 2.",
+   "27 fifths is 5 and 2 fifths."
+  ],
+  "answer": "The number is 5. 27/5 = 5 2/5.",
+  "pic": {
+   "fp": "kmeybb",
+   "make": [
+    ["Put 27 cubes in a row. We look for the size of the groups.", {"k": "bar", "rows": [{"top": "27 cubes", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["Try groups of 3. How many groups? How many are left?", {"k": "bar", "rows": [{"top": "27 cubes: how many groups?", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "3"], [3, 5, "3"], [6, 8, "3"], [9, 11, "3"], [12, 14, "3"], [15, 17, "3"], [18, 20, "3"], [21, 23, "3"], [24, 26, "3"]]}]}],
+    ["There are 9 groups and 0 left. 9 is not 3. It does not work.", {"k": "bar", "rows": [{"top": "27 cubes: 9 groups", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "3"], [3, 5, "3"], [6, 8, "3"], [9, 11, "3"], [12, 14, "3"], [15, 17, "3"], [18, 20, "3"], [21, 23, "3"], [24, 26, "3"]]}]}],
+    ["Try groups of 4. How many groups? How many are left?", {"k": "bar", "rows": [{"top": "27 cubes: how many groups?", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 3, "4"], [4, 7, "4"], [8, 11, "4"], [12, 15, "4"], [16, 19, "4"], [20, 23, "4"], [24, 26, "?"]]}]}],
+    ["There are 6 groups and 3 left. 6 is not 4. It does not work.", {"k": "bar", "rows": [{"top": "27 cubes: 6 groups", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 3, "4"], [4, 7, "4"], [8, 11, "4"], [12, 15, "4"], [16, 19, "4"], [20, 23, "4"], [24, 26, "3 left"]]}]}],
+    ["Try other sizes. Stop when the size and the number of groups are the same.", {"k": "bar", "rows": [{"top": "27 cubes", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the 3 empty boxes. The same number goes in every box.", {"k": "own", "marks": [["ring", 8, 57, 58, 50], ["ring", 120, 18, 60, 76], ["ring", 184, 57, 58, 50]]}],
+    ["Look at the 2. When we divide 27 by the number, the remainder is 2.", {"k": "own", "marks": [["ring", 196, 14, 34, 38]]}],
+    ["Try 3. 27 ÷ 3 = ?", {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "?", "", ""], ["", "", "", ""]], "first": true}],
+    ["27 ÷ 3 = 9 r 0. The number is not the same. The remainder is not 2.", {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["", "", "", ""]], "first": true}],
+    ["Try 4. 27 ÷ 4 = ?", {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "?", "", ""], ["", "", "", ""]], "first": true}],
+    ["27 ÷ 4 = 6 r 3. This does not work.", {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["", "", "", ""]], "first": true}],
+    ["So try other numbers. Look for yes and yes. Write it in every box.", [{"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["?", "", "", ""]], "first": true}, {"k": "own", "marks": []}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 196, 14, 34, 38]]},
+    {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["", "", "", ""]], "first": true},
+    {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["", "", "", ""]], "first": true},
+    {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["5", "?", "", ""]], "first": true},
+    [{"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["5", "5 r 2", "yes", "yes"]], "first": true, "hr": [2]}, {"k": "own", "marks": [["t", 37, 82, "5", "b", 46], ["t", 150, 56, "5", "b", 52], ["t", 213, 82, "5", "b", 46]]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: 31/8 as a mixed number. Does the denominator change?",
+  "steps": [
+   "Divide the numerator by the denominator: 31 ÷ 8.",
+   "Count in 8s: 8, 16, 24. The next one is 32. That is too big.",
+   "Each group of 8 eighths is 1 whole. The parts left are still eighths.",
+   "So 31 ÷ 8 = 3 r 7. 31/8 = 3 7/8. No, the denominator stays 8."
+  ],
+  "why": "We put the eighths in groups. The size of each part does not change.",
+  "say": [
+   "31 divided by 8",
+   "is 3 remainder 7.",
+   "The denominator stays 8."
+  ],
+  "answer": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8. No, the denominator stays 8.",
+  "pic": {
+   "fp": "1wfczoh",
+   "make": [
+    ["Put 31 cubes in a row. Each cube is 1 eighth. This is 31/8.", {"k": "bar", "rows": [{"top": "31 eighths", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": []}]}],
+    ["8 eighths make 1 whole. Make a group of 8 cubes.", {"k": "bar", "rows": [{"top": "31 eighths", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 7, "1 whole"]]}]}],
+    ["Make more groups of 8. Count the groups. Then count the cubes left.", {"k": "bar", "rows": [{"top": "31 eighths", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 7, "1 whole"], [8, 15, "1 whole"]]}]}]
+   ],
+   "see": [
+    ["Look at 31/8. The denominator is 8: the parts are eighths. Dividing 31 by 8 finds the wholes.", {"k": "own", "marks": [["ring", 10, 146, 50, 48]]}],
+    ["31 ÷ 8: how many jumps of 8 fit in 31? Start at 0. Jump 8.", {"k": "line", "lo": 0, "hi": 32, "step": 1, "lab": [0, 8, 16, 24, 31], "ring": [31], "jumps": [[0, 8, "8"]]}],
+    ["Jump 8 again. You are at 16. Go on. Do not pass 31.", {"k": "line", "lo": 0, "hi": 32, "step": 1, "lab": [0, 8, 16, 24, 31], "ring": [31], "jumps": [[0, 8, "8"], [8, 16, "8"]]}],
+    ["Go on. Count the jumps and the steps left. Write them in the boxes.", [{"k": "line", "lo": 0, "hi": 32, "step": 1, "lab": [0, 8, 16, 24, 31], "ring": [31], "jumps": [[0, 8, "8"], [8, 16, "8"]]}, {"k": "own", "marks": []}]],
+    ["So look at the parts you started with and the parts left. Did the denominator change? Circle.", [{"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"], [1, "1/8", "y"]]}, {"lab": "left", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [6, "?", "w", "d"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 10, 146, 50, 48]]},
+    {"k": "line", "lo": 0, "hi": 32, "step": 1, "lab": [0, 8, 16, 24, 31], "ring": [31], "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"]]},
+    {"k": "frac", "items": [[8, 8, "1 whole"], [8, 8, "1 whole"], [8, 8, "1 whole"], [7, 8, "left"]]},
+    [{"k": "own", "marks": [["t", 194.4, 46, "3", "b", 46], ["t", 297.2, 46, "7", "b", 46], ["t", 140.2, 152, "3", "b", 50], ["t", 198, 127.5, "7", "b", 42]], "h": 250}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
+   ]
+  }
  }
 }

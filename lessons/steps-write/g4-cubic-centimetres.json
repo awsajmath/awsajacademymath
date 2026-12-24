@@ -50,69 +50,72 @@
  "exit-0": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers.",
-   "Bottom layer: 4 cubes. Next layer: 4 cubes.",
-   "Top layer: 2 cubes on the left end.",
-   "Add the layers: 4 + 4 + 2 = 10.",
-   "So the volume is 10 cm³."
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 4 cubes.",
+   "Next layer: 4 cubes.",
+   "Top layer, on the left end: 2 cubes.",
+   "Add the layers: 4 + 4 + 2.",
+   "So 4 + 4 + 2 = 10. The volume is 10 cm³."
   ],
-  "why": "Each cube is 1 cm³, so the number of cubes is the volume.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
    "I count layer by layer.",
    "4 + 4 + 2 = 10.",
    "The volume is 10 cm³."
   ],
   "answer": "The volume is 10 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 150}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "bottom: 4"}], [{"k": "own", "h": 150}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "bottom: 4"}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "next: 4"}], [{"k": "own", "h": 150}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "bottom: 4"}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "next: 4"}, {"k": "arr", "r": 1, "c": 2, "as": "cube", "top": "top: 2"}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "4 + 4 + 2 = [?]", 34]]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "4 + 4 + 2 = {b:10}", 34], ["eq", "volume = {b:10} cm³", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: the volume of the shape in cubes.",
   "steps": [
-   "Take the shape apart into layers.",
-   "Bottom layer: 3 in a row and 1 behind. 3 + 1 = 4.",
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 3 in a row and 1 behind. That is 4 cubes.",
    "Top layer: 1 cube.",
-   "Add the layers: 4 + 1 = 5.",
-   "So the volume is 5 cubes."
+   "Add the layers: 4 + 1.",
+   "So 4 + 1 = 5. The volume is 5 cubes."
   ],
-  "why": "Volume is how many cubes make the shape.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
-   "Volume is how many cubes.",
+   "I count layer by layer.",
    "4 + 1 = 5.",
    "The volume is 5 cubes."
   ],
   "answer": "The volume is 5 cubes.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 2, 2]
  },
  "ido-2": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Look at the top layer: 2 rows of 2 cubes. That is 4.",
-   "There are 2 layers. Every layer is the same.",
-   "1 cube is hidden at the back. It still counts.",
-   "Multiply: 4 × 2 = 8.",
-   "So the volume is 8 cm³."
+   "Look at the top layer: 2 rows of 2 cubes.",
+   "1 layer: 2 × 2 = 4 cubes.",
+   "Count the layers: 2. 1 cube is hidden at the back. It still counts.",
+   "Multiply the cubes in 1 layer by 2: 4 × 2.",
+   "So 4 × 2 = 8. The volume is 8 cm³."
   ],
-  "why": "Every layer has the same cubes, even the ones we cannot see.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "I count by layers.",
-   "1 cube is hidden.",
-   "4 × 2 = 8.",
-   "The volume is 8 cm³."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "4 × 2 = 8 cm³."
   ],
   "answer": "The volume is 8 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 2"}], [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["2 × 2 = 4"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true, "t": "2 layers of 4 cubes"}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = ?"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 34}]]
  },
  "pre-0": {
   "goal": "We find: how many cubes there are.",
   "steps": [
-   "Touch each cube once.",
-   "Say 1, 2, 3, 4.",
-   "So there are 4 cubes."
+   "Touch each cube once as you count it.",
+   "Say one number for each cube.",
+   "So 1, 2, 3, 4. There are 4 cubes."
   ],
-  "why": "Each cube gets one number, so we count every cube once.",
+  "why": "Each cube gets one number. Then every cube is counted one time.",
   "say": [
    "I touch each cube once.",
-   "1, 2, 3, 4.",
+   "One number for each cube.",
    "There are 4 cubes."
   ],
   "answer": "There are 4 cubes.",
@@ -121,16 +124,16 @@
  "wedo-0": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers.",
-   "Bottom layer: 3 cubes in a row.",
-   "The tower on the left has 2 more cubes above.",
-   "Count the corner cube once. 3 + 2 = 5.",
-   "So the volume is 5 cm³."
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 3 cubes in a row. That is 3 cubes.",
+   "Top layer: 2 cubes on the left. That is 2 cubes.",
+   "Add the layers: 3 + 2.",
+   "So 3 + 2 = 5. The volume is 5 cm³."
   ],
-  "why": "Each cube is 1 cm³, so we count each cube once.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
-   "Each cube is 1 cm³.",
-   "I count each cube once.",
+   "I count layer by layer.",
+   "3 + 2 = 5.",
    "The volume is 5 cm³."
   ],
   "answer": "The volume is 5 cm³.",
@@ -140,13 +143,13 @@
   "goal": "We find: the volume of the tower in cm³.",
   "steps": [
    "Touch each cube once as you count it.",
-   "1, 2, 3, 4, 5. There are 5 cubes.",
-   "So the volume is 5 cm³."
+   "Say one number for each cube.",
+   "So 1, 2, 3, 4, 5. The volume is 5 cm³."
   ],
-  "why": "Each cube is 1 cm³, so 5 cubes make 5 cm³.",
+  "why": "Each cube gets one number. Then every cube is counted one time.",
   "say": [
-   "Each cube is 1 cm³.",
    "I touch each cube once.",
+   "One number for each cube.",
    "The volume is 5 cm³."
   ],
   "answer": "The volume is 5 cm³.",
@@ -155,55 +158,59 @@
  "youdo-1": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers.",
-   "Bottom layer: 3 in front, 2 going back. 3 + 2 = 5.",
+   "Take the solid apart into layers. Put them side by side.",
+   "Bottom layer: 3 in front, 2 going back. That is 5 cubes.",
    "Top layer: 1 cube.",
-   "Add the layers: 5 + 1 = 6.",
-   "So the volume is 6 cm³."
+   "Add the layers: 5 + 1.",
+   "So 5 + 1 = 6. The volume is 6 cm³."
   ],
-  "why": "Each cube is 1 cm³, so we count each cube once.",
+  "why": "Each cube is counted once, layer by layer.",
   "say": [
-   "I count each cube once.",
+   "I count layer by layer.",
    "5 + 1 = 6.",
    "The volume is 6 cm³."
   ],
   "answer": "The volume is 6 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 2, {"k": "eq", "rows": ["5 + 1 = ?"]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 181.0, 110.0], "h": 250}, {"k": "eq", "rows": ["5 + 1 = 6"]}]]
  },
  "youdo-3": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Look at the top layer: 2 rows of 3 cubes. That is 6.",
-   "There are 2 layers. Every layer is the same.",
-   "Multiply: 6 × 2 = 12.",
-   "So the volume is 12 cm³."
+   "Look at the top layer: 2 rows of 3 cubes.",
+   "1 layer: 3 × 2 = 6 cubes.",
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2: 6 × 2.",
+   "So 6 × 2 = 12. The volume is 12 cm³."
   ],
-  "why": "Every layer has 6 cubes, so 2 layers is 6 × 2.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "The top layer has 6.",
-   "There are 2 layers.",
+   "I count 1 layer.",
+   "Then I count the layers.",
    "6 × 2 = 12 cm³."
   ],
   "answer": "The volume is 12 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 3"}], [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = 6"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true, "t": "2 layers of 6 cubes"}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["6 × 2 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["6 × 2 = 12"], "size": 34}]]
  },
  "youdo-4": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers. Now the hidden cube shows.",
-   "Bottom layer: 2 rows of 2 cubes. That is 4.",
+   "Take the solid apart into layers. Put them side by side. Now the hidden cubes show.",
+   "Bottom layer: 2 rows of 2 cubes. That is 4 cubes.",
    "Top layer: 2 cubes.",
-   "Add the layers: 4 + 2 = 6.",
-   "So the volume is 6 cm³."
+   "Add the layers: 4 + 2.",
+   "So 4 + 2 = 6. The volume is 6 cm³."
   ],
-  "why": "The hidden cube holds up a top cube, so it counts.",
+  "why": "Each cube is counted once, layer by layer. The hidden cubes hold up the top ones. They count too.",
   "say": [
-   "1 cube is hidden.",
-   "4 on the bottom, 2 on top.",
-   "4 + 2 = 6 cm³."
+   "I count layer by layer.",
+   "4 + 2 = 6.",
+   "The volume is 6 cm³."
   ],
   "answer": "The volume is 6 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 2, 2]
  },
  "warm-3": {
   "goal": "We find: 2/5 + 1/5.",
@@ -219,5 +226,350 @@
    "The denominator stays 5."
   ],
   "answer": "3"
+ },
+ "youdo-5": {
+  "goal": "We decide: True or False for each one.",
+  "steps": [
+   "A cube 1 cm on each edge is 1 cm³. True.",
+   "cm² is for flat shapes. Volume is measured in cm³. False.",
+   "6 cubes and 6 cubes fill the same space. True.",
+   "So circle True, False, True."
+  ],
+  "why": "Volume is the space inside. We count it in cubes, cm³.",
+  "say": [
+   "Volume is counted in cubes.",
+   "cm² is flat. cm³ fills space.",
+   "True, False, True."
+  ],
+  "answer": "True. False (volume is in cm³). True.",
+  "pic": {
+   "fp": "1mb6gmz",
+   "make": [
+    ["Take 1 cube. Each edge is 1 cm.", {"k": "box", "l": 1, "w": 1, "h": 1, "cubes": true, "labs": ["1 cm", "1 cm", "1 cm"]}],
+    ["Cut a paper square with sides of 1 cm. It is flat. Can it fill a box?", {"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "sides": ["1 cm", "1 cm", "", ""], "t": "paper square"}]}],
+    ["Take 6 cubes. Build a long shape. Then build a new shape with the same 6 cubes.", [{"k": "arr", "r": 1, "c": 6, "as": "cube", "c1": "o", "top": "shape 1"}, {"k": "arr", "r": 2, "c": 3, "as": "cube", "c1": "o", "top": "shape 2"}]]
+   ],
+   "see": [
+    ["Look at sentence 1. Draw a cube, 1 cm on each edge. It fills 1 cubic centimeter: 1 cm³.", {"k": "box", "l": 1, "w": 1, "h": 1, "cubes": true, "labs": ["1 cm", "1 cm", "1 cm"]}],
+    ["Look at sentence 2. 1 cm² is a flat square. Volume is the space inside. Can a flat square fill space?", [{"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "sides": ["1 cm", "1 cm", "", ""], "t": "cm^2 is flat"}]}]],
+    ["Look at sentence 3. Draw 2 shapes. Count the cubes in each one.", [{"k": "arr", "r": 1, "c": 6, "as": "cube", "c1": "o", "top": "shape 1"}, {"k": "arr", "r": 2, "c": 3, "as": "cube", "c1": "o", "top": "shape 2"}]],
+    ["So check each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["1 cm cube is 1 cm^3", "?"], ["Volume is in cm^2", "?"], ["2 shapes of 6 cubes: same volume", "?"]]}]
+   ]
+  },
+  "fill": ["✓", "✗", "✓"]
+ },
+ "youdo-7": {
+  "goal": "We find: the volume of the joined tower.",
+  "steps": [
+   "Saad has 6 cubes: 6 cm³.",
+   "Ali has 9 cubes: 9 cm³.",
+   "The towers join. Add the parts: 6 + 9.",
+   "So the volume is 6 + 9 = 15 cm³."
+  ],
+  "why": "Each cube is 1 cm³. Joining keeps all the cubes, and we add them.",
+  "say": [
+   "Each cube is 1 cm³.",
+   "Join means add the parts.",
+   "The volume is 15 cm³."
+  ],
+  "answer": "6 + 9 = 15. The volume is 15 cm³.",
+  "pic": {
+   "fp": "1q2ree8",
+   "make": [
+    ["Take 6 cubes. Build Saad's tower and lay it down.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "Saad", "c1": "r"}],
+    ["Take 9 cubes. Build Ali's tower and lay it down.", [{"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "Saad", "c1": "r"}, {"k": "arr", "r": 1, "c": 9, "as": "cube", "top": "Ali", "c1": "b"}]],
+    ["Join the towers end to end. Count all the cubes.", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 5, "Saad"], [6, 14, "Ali"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 6 cubes, 9 cubes and 1 cm³.", {"k": "story", "nums": ["6 cubes", "9 cubes", "1 cm³"], "q": "What is the volume of the joined tower?"}],
+    ["Each cube is 1 cm³. Draw Saad's part: 6 cubes are 6 cm³.", {"k": "bar", "rows": [{"parts": [[6, "6 cm³", "o"], [9, "", "w"]], "under": [[0, 0, "Saad"]]}]}],
+    ["Draw Ali's part next to it: 9 cubes are 9 cm³.", {"k": "bar", "rows": [{"parts": [[6, "6 cm³", "o"], [9, "9 cm³", "g"]], "under": [[0, 0, "Saad"], [1, 1, "Ali"]]}]}],
+    ["The towers join. We need the whole bar.", {"k": "bar", "rows": [{"top": "?", "parts": [[6, "6 cm³", "o"], [9, "9 cm³", "g"]], "under": [[0, 0, "Saad"], [1, 1, "Ali"]]}]}],
+    ["So add the 2 parts. Write the volume in cm³.", [{"k": "bar", "rows": [{"parts": [[6, "6 cm³", "o"], [9, "9 cm³", "g"]], "under": [[0, 0, "Saad"], [1, 1, "Ali"]]}]}, {"k": "eq", "rows": ["6 + 9 = ? cm³"]}]]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Area is how many squares cover the shape. Each square is 1 cm².",
+   "The top part has 2 rows of 4: 8 squares.",
+   "The bottom part has 2 squares.",
+   "So 8 + 2 = 10. The area is 10 cm²."
+  ],
+  "why": "Count every square in the shape one time.",
+  "say": [
+   "The top part is 8 squares.",
+   "2 more squares.",
+   "The area is 10 square centimeters."
+  ],
+  "answer": "The area is 10 cm².",
+  "pic": {
+   "fp": "87w9jm",
+   "see": [
+    ["Look at the blue shape. Each square is 1 cm².", {"k": "own", "marks": [["path", "M8,8 H44 V44 H8 Z", "r"], ["t", 26, 26, "1", "r", 18]]}],
+    ["Look at the top part: 2 rows of 4. 4 + 4 = ?", {"k": "own", "marks": [["path", "M8,8 H152 V80 H8 Z", "r"], ["t", 80, 26, "4", "r", 20], ["t", 80, 62, "4", "r", 20]]}],
+    ["4 + 4 = 8. The top part has 8 squares.", {"k": "own", "marks": [["path", "M8,8 H152 V80 H8 Z", "r"], ["t", 80, 44, "8", "r", 24]]}],
+    ["So count on the squares in the bottom part. Write the area in cm².", {"k": "own", "marks": [["path", "M8,8 H152 V80 H8 Z", "r"], ["t", 80, 44, "8", "r", 24], ["path", "M8,80 H80 V116 H8 Z", "g"], ["t", 44, 98, "?", "g", 22]]}]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "pre-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Each square is 1 cm².",
+   "There are 2 rows of 3 squares.",
+   "So 3 + 3 = 6. The area is 6 cm²."
+  ],
+  "why": "Area is how many squares cover the shape.",
+  "say": [
+   "2 rows of 3 squares.",
+   "The area is 6 square centimeters."
+  ],
+  "answer": "The area is 6 cm².",
+  "pic": {
+   "fp": "peegix",
+   "see": [
+    ["Look at 1 square. It is 1 cm long and 1 cm wide. It is 1 cm².", {"k": "own", "marks": [["path", "M74,40 H118 V84 H74 Z", "r"], ["t", 96, 62, "1", "r", 24]]}],
+    ["Count the top row: 3 squares. The bottom row is the same.", {"k": "own", "marks": [["path", "M74,40 H206 V84 H74 Z", "r"], ["t", 96, 62, "1", "r", 24], ["t", 140, 62, "2", "r", 24], ["t", 184, 62, "3", "r", 24]]}],
+    ["So count the squares in the 2 rows. Write the area in cm².", {"k": "own", "marks": [["path", "M74,40 H206 V84 H74 Z", "r"], ["path", "M74,84 H206 V128 H74 Z", "g"], ["t", 140, 62, "3", "r", 24], ["t", 140, 106, "3", "g", 24]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the volume of A, B and C, and what we notice.",
+  "steps": [
+   "A has 1 row of 4 cubes: 4 cm³.",
+   "B has 2 + 2 = 4 cubes: 4 cm³.",
+   "C has 3 + 1 = 4 cubes: 4 cm³.",
+   "So each volume is 4 cm³. The shapes are different, but the volume is the same."
+  ],
+  "why": "When we move the cubes, the number of cubes does not change.",
+  "say": [
+   "Each shape has 4 cubes.",
+   "The shapes are different.",
+   "The volume is the same."
+  ],
+  "answer": "A, B and C are each 4 cm³. The shapes are different, but the volume is the same.",
+  "pic": {
+   "fp": "15jsq5u",
+   "make": [
+    ["Build A with centimeter cubes. Count the cubes you use.", {"k": "own", "marks": [], "crop": [-10, 0, 190, 145]}],
+    ["Take A apart. Use the same cubes to build B. Do you need more cubes?", {"k": "own", "marks": [], "crop": [190, 0, 120, 145]}],
+    ["Take B apart. Use the same cubes to build C. Do you need more cubes?", {"k": "own", "marks": [], "crop": [325, 0, 142, 145]}]
+   ],
+   "see": [
+    ["Each small cube is 1 cm³. Volume is how many cubes make the shape.", {"k": "own", "marks": [["path", "M14,71.6 V41.6 L29,29 H59 V59 L44,71.6 Z", "r"], ["t", 29, 56, "1", "r", 20]]}],
+    ["Count the cubes in A. They are in 1 row.", {"k": "own", "marks": [["t", 29, 56, "1", "r", 20], ["t", 59, 56, "2", "r", 20]]}],
+    ["Count the cubes in B. 2 cubes at the bottom, 2 cubes on top.", {"k": "own", "marks": [["t", 302, 72, "2", "r", 20], ["t", 302, 42, "2", "r", 20], ["path", "M211,56.6 H271 V86.6 H211 Z", "r"], ["path", "M211,26.6 H271 V56.6 H211 Z", "g"]]}],
+    ["Count the cubes in C. 3 cubes at the bottom, 1 cube on top.", {"k": "own", "marks": [["t", 334, 72, "3", "r", 20], ["t", 334, 42, "1", "r", 20], ["path", "M348,56.6 H438 V86.6 H348 Z", "r"], ["path", "M348,26.6 H378 V56.6 H348 Z", "g"]]}],
+    ["So write the 3 volumes. Look: are they the same or different?", {"k": "own", "marks": [["t", 81, 174, "? cm³", "r", 24], ["t", 248, 174, "? cm³", "r", 24], ["t", 400, 174, "? cm³", "r", 24]], "crop": [0, 0, 467, 195]}]
+   ]
+  },
+  "fill": ["4", "4", "4"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is Bilal right that the volume is 8 cm³?",
+  "steps": [
+   "Bottom layer: 2 rows of 3 = 6 cubes.",
+   "Top layer: 2 rows of 2 = 4 cubes.",
+   "2 cubes are hidden at the back, under the top layer. Bilal did not count them.",
+   "So the answer is No. 6 + 4 = 10. The volume is 10 cm³."
+  ],
+  "why": "Volume is all the cubes, also the cubes we do not see.",
+  "say": [
+   "The bottom layer has 6 cubes.",
+   "The top layer has 4 cubes.",
+   "The volume is 10 cubic centimeters."
+  ],
+  "answer": "No. 2 cubes are hidden. The volume is 6 + 4 = 10 cm³.",
+  "pic": {
+   "fp": "1q1f4wk",
+   "make": [
+    ["Build the bottom layer: 2 rows of 3 cubes.", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}],
+    ["Put the top layer on it: 2 rows of 2 cubes. It looks like the picture.", {"k": "own", "marks": []}],
+    ["Lift the top layer. Look under it at the back. Did Bilal see these cubes?", [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "bottom layer"}]]
+   ],
+   "see": [
+    ["Count the cubes that Bilal sees: 8.", {"k": "own", "marks": [["t", 39.5, 35.5, "1", "r", 22], ["t", 73.5, 35.5, "2", "r", 22], ["t", 56.5, 21.2, "3", "r", 22], ["t", 90.5, 21.2, "4", "r", 22], ["t", 31, 93.6, "5", "r", 22], ["t", 65, 93.6, "6", "r", 22], ["t", 99, 93.6, "7", "r", 22], ["t", 124.5, 55.2, "8", "r", 22]]}],
+    ["Look at the bottom layer. Draw it from above. It has 2 rows of 3 cubes.", [{"k": "own", "marks": [["path", "M14,76.6 H82 L116,48 H150 V82 L116,110.6 H14 Z", "r"]], "h": 150}, {"k": "gk", "p": [["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]}]],
+    ["The 2 orange cubes are at the back, under the top layer. Bilal does not see them.", [{"k": "own", "marks": [["path", "M14,76.6 H82 L116,48 H150 V82 L116,110.6 H14 Z", "r"]], "h": 150}, {"k": "gk", "p": [["t", "back", "n", 20], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}], ["t", "front", "n", 20]]}]],
+    ["So count the cubes in both layers. Is the volume 8 cm³? Circle Yes or No.", [{"k": "own", "marks": [], "h": 150}, {"k": "gk", "p": [["row", ["col", ["t", "top layer", "n", 22], ["grid", 2, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"]]}]], ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]], ["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: which shape has the greater volume?",
+  "steps": [
+   "A has 2 rows of 3 cubes: 6 cm³.",
+   "B has a tower of 5 cubes: 5 cm³.",
+   "B is taller, but we compare the number of cubes.",
+   "So 6 is greater than 5. Circle A."
+  ],
+  "why": "The taller shape does not always have the greater volume. Count the cubes.",
+  "say": [
+   "A is 6 cubic centimeters.",
+   "B is 5 cubic centimeters.",
+   "A has the greater volume."
+  ],
+  "answer": "A is 6 cm³ and B is 5 cm³. A has the greater volume.",
+  "pic": {
+   "fp": "tb9038",
+   "make": [
+    ["Build A with centimeter cubes: 2 rows of 3.", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "A"}],
+    ["Build B: put 1 cube on another to make a tower like the picture.", {"k": "own", "marks": [], "crop": [270, 0, 119, 321]}],
+    ["Lay the tower flat next to A. Which one has more cubes?", [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "A"}, {"k": "box", "l": 5, "w": 1, "h": 1, "cubes": true, "t": "B"}]]
+   ],
+   "see": [
+    ["Each small cube is 1 cm³. A is flat. B is tall. Count the cubes to compare.", {"k": "own", "marks": []}],
+    ["Count the cubes in A. The front row has 3. The back row has 3.", {"k": "own", "marks": [["t", 48.5, 125, "1", "r", 20], ["t", 94.5, 125, "2", "r", 20], ["t", 140.5, 125, "3", "r", 20]]}],
+    ["Count the cubes in B from the bottom: 1, 2, ...", {"k": "own", "marks": [["t", 329, 240, "1", "r", 24], ["t", 329, 194, "2", "r", 24]]}],
+    ["So write both volumes. Circle the shape with more cubes.", {"k": "own", "marks": [["t", 106, 352, "? cm³", "r", 26], ["t", 340, 352, "? cm³", "r", 26]], "crop": [0, 0, 389, 375]}]
+   ]
+  },
+  "fill": ["6", "5"]
+ },
+ "youdo-2": {
+  "goal": "We find: all the shapes with a volume of 4 cm³.",
+  "steps": [
+   "A: 2 + 2 = 4 cubes. Yes.",
+   "B: 1 row of 4 cubes. Yes.",
+   "C: 3 + 2 = 5 cubes. No.",
+   "D: 2 + 2 = 4 cubes. Yes.",
+   "So circle A, B and D."
+  ],
+  "why": "Each cube is 1 cm³, so 4 cubes are 4 cm³.",
+  "say": [
+   "I count the cubes.",
+   "4 cubes are 4 cubic centimeters.",
+   "C has 5 cubes."
+  ],
+  "answer": "A, B and D have a volume of 4 cm³. C has 5 cubes.",
+  "pic": {
+   "fp": "oyjqw7",
+   "make": [
+    ["Take 4 centimeter cubes. The volume of 4 cubes is 4 cm³.", {"k": "arr", "r": 1, "c": 4, "as": "cube"}],
+    ["Use your 4 cubes to build A, then B. Do you need more cubes?", {"k": "own", "marks": [], "crop": [-5, 0, 270, 161]}],
+    ["Now build C, then D. Do you need more than 4 cubes?", {"k": "own", "marks": [], "crop": [290, 0, 251, 161]}]
+   ],
+   "see": [
+    ["Each small cube is 1 cm³. We look for shapes with 4 cubes.", {"k": "own", "marks": [], "crop": [0, 0, 541, 206]}],
+    ["Count A: 2 cubes at the bottom, 2 on top. Count B: 1 row of cubes.", {"k": "own", "marks": [["t", 46.5, 186, "2 + 2", "r", 22], ["t", 191, 186, "1, 2, ...", "r", 22]], "crop": [0, 0, 541, 206]}],
+    ["Count C: 3 cubes at the bottom, 2 cubes above.", {"k": "own", "marks": [["t", 46.5, 186, "2 + 2", "r", 22], ["t", 191, 186, "1, 2, ...", "r", 22], ["t", 350, 186, "3 + 2", "r", 22]], "crop": [0, 0, 541, 206]}],
+    ["Count D: 2 cubes in front, 2 cubes at the back.", {"k": "own", "marks": [["t", 46.5, 186, "2 + 2", "r", 22], ["t", 191, 186, "1, 2, ...", "r", 22], ["t", 350, 186, "3 + 2", "r", 22], ["t", 488, 186, "2 + 2", "r", 22]], "crop": [0, 0, 541, 206]}],
+    ["So circle every shape that has 4 cubes.", {"k": "own", "marks": [["t", 46.5, 186, "2 + 2", "r", 22], ["t", 191, 186, "1, 2, ...", "r", 22], ["t", 350, 186, "3 + 2", "r", 22], ["t", 488, 186, "2 + 2", "r", 22]], "crop": [0, 0, 541, 206]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 46.5, 186, "2 + 2 = 4", "r", 22]], "crop": [-6, 0, 553, 206]},
+    {"k": "own", "marks": [["t", 46.5, 186, "2 + 2 = 4", "r", 22], ["t", 191, 186, "4", "r", 22]], "crop": [-6, 0, 553, 206]},
+    {"k": "own", "marks": [["t", 46.5, 186, "2 + 2 = 4", "r", 22], ["t", 191, 186, "4", "r", 22], ["t", 350, 186, "3 + 2 = 5", "r", 22]], "crop": [-6, 0, 553, 206]},
+    {"k": "own", "marks": [["t", 46.5, 186, "2 + 2 = 4", "r", 22], ["t", 191, 186, "4", "r", 22], ["t", 350, 186, "3 + 2 = 5", "r", 22], ["t", 488, 186, "2 + 2 = 4", "r", 22]], "crop": [-6, 0, 553, 206]},
+    {"k": "own", "marks": [["t", 46.5, 186, "2 + 2 = 4", "r", 22], ["t", 191, 186, "4", "r", 22], ["t", 350, 186, "3 + 2 = 5", "r", 22], ["t", 488, 186, "2 + 2 = 4", "r", 22], ["path", "M-2 4H95V202H-2Z", "b"], ["path", "M103 4H279V202H103Z", "b"], ["path", "M436 4H543V202H436Z", "b"]], "crop": [-6, 0, 553, 206]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: a way to draw a solid with a volume of 8 cubes.",
+  "steps": [
+   "Build a solid with 8 cubes first.",
+   "Draw 1 cube on the dots: the top, then 2 sides.",
+   "Draw the other cubes beside it, on top or below.",
+   "So count 8 cubes. One answer is a cube: 2 × 2 × 2 = 8."
+  ],
+  "why": "Any solid made from 8 cubes has a volume of 8 cubes.",
+  "say": [
+   "I use 8 cubes.",
+   "I join the dots.",
+   "The volume is 8 cubes."
+  ],
+  "answer": "Any solid with 8 cubes is right. One answer is a 2 by 2 by 2 cube.",
+  "pic": {
+   "fp": "1u51fan",
+   "make": [
+    ["Take 8 cubes.", {"k": "arr", "r": 2, "c": 4, "as": "cube"}],
+    ["Build a solid. You can start with a layer of 2 rows of 2 cubes.", {"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}],
+    ["Put the other 4 cubes where you like. Use all 8 cubes.", [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}, {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "4 more cubes"}]]
+   ],
+   "see": [
+    ["Join 4 dots to draw the top of 1 cube.", {"k": "own", "marks": [["path", "M163.2,67 L192.7,84 L163.2,101 L133.8,84 Z", "r"]]}],
+    ["Draw 3 lines down. Join the ends. This is 1 cube.", {"k": "own", "marks": [["path", "M163.2,67 L192.7,84 L163.2,101 L133.8,84 Z", "r"], ["path", "M133.8,84 V118 L163.2,135 L192.7,118 V84 M163.2,101 V135", "r"]]}],
+    ["Draw the next cube beside it. The 2 cubes touch.", {"k": "own", "marks": [["path", "M163.2,67 L192.7,84 L163.2,101 L133.8,84 Z", "r"], ["path", "M133.8,84 V118 L163.2,135 L192.7,118 V84 M163.2,101 V135", "r"], ["path", "M163.2,67 L192.7,50 L222.1,67 L192.7,84 M222.1,67 V101 L192.7,118", "g"]]}],
+    ["So draw more cubes like the solid you built. Stop when you have 8 cubes.", {"k": "own", "marks": [["path", "M163.2,67 L192.7,84 L163.2,101 L133.8,84 Z", "r"], ["path", "M133.8,84 V118 L163.2,135 L192.7,118 V84 M163.2,101 V135", "r"], ["path", "M163.2,67 L192.7,50 L222.1,67 L192.7,84 M222.1,67 V101 L192.7,118", "g"], ["t", 178, 268, "2 of 8 cubes", "g", 24]], "crop": [0, 0, 356, 290]}]
+   ],
+   "write": [
+    {"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true},
+    {"k": "own", "marks": [["path", "M163.2,67 L192.7,84 L163.2,101 L133.8,84 Z", "r"], ["path", "M133.8,84 V118 L163.2,135 L192.7,118 V84 M163.2,101 V135", "r"]]},
+    {"k": "own", "marks": [["path", "M163.2,67 L192.7,84 L163.2,101 L133.8,84 Z", "r"], ["path", "M133.8,84 V118 L163.2,135 L192.7,118 V84 M163.2,101 V135", "r"], ["path", "M163.2,67 L192.7,50 L222.1,67 L192.7,84 M222.1,67 V101 L192.7,118", "g"]]},
+    {"k": "own", "marks": [["path", "M163.2,33 L222.1,67 L163.2,101 L104.3,67 Z M104.3,67 V135 L163.2,169 L222.1,135 V67 M163.2,101 V169 M133.8,50 L192.7,84 V152 M192.7,50 L133.8,84 V152 M104.3,101 L163.2,135 L222.1,101", "b"], ["t", 178, 268, "2 × 2 × 2 = 8 cubes", "b", 28]], "crop": [0, 0, 356, 290]}
+   ]
+  },
+  "note": "Many answers are possible: any solid made from 8 cubes. Some cubes can be hidden behind others."
+ },
+ "exit-1": {
+  "goal": "We find: a solid made of 11 unit cubes.",
+  "steps": [
+   "Draw 6 cubes joined in a row.",
+   "Join 5 more cubes to the end. Count all the cubes.",
+   "So 6 + 5 = 11 cubes: the volume is 11 cubic units."
+  ],
+  "why": "Volume is the number of unit cubes. Any solid with 11 cubes is right.",
+  "say": [
+   "Count every cube.",
+   "6 + 5 = 11.",
+   "The volume is 11 cubes."
+  ],
+  "answer": "For example a row of 11 joined cubes (any solid of 11 cubes is right).",
+  "keep": [[{"k": "box", "l": 6, "w": 1, "h": 1, "cubes": true, "labs": ["6 cubes"]}], [{"k": "box", "l": 11, "w": 1, "h": 1, "cubes": true, "labs": ["6 cubes and 5 more"]}, {"k": "gk", "p": [["eq", "6 + 5 = [?]", 34]]}], [{"k": "box", "l": 11, "w": 1, "h": 1, "cubes": true, "labs": ["11 cubes"]}, {"k": "gk", "p": [["eq", "6 + 5 = {b:11} cubic units", 34]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the volume of the shape in cm³.",
+  "steps": [
+   "Bottom layer: 4 cubes.",
+   "Middle layer: 2 cubes.",
+   "Top layer: 1 cube.",
+   "So 4 + 2 + 1 = 7. The volume is 7 cm³."
+  ],
+  "why": "Each cube is 1 cm³. Count every cube 1 time, layer by layer.",
+  "say": [
+   "I count layer by layer.",
+   "4 + 2 + 1 = 7.",
+   "The volume is 7 cubic centimeters."
+  ],
+  "answer": "The volume is 7 cm³."
+ },
+ "youdo-9": {
+  "goal": "We find: the volume of the shape in cm³.",
+  "steps": [
+   "Bottom layer: 2 rows of 3 = 6 cubes.",
+   "2 of these cubes are hidden at the back, under the top layer. They still count.",
+   "Top layer: 3 cubes.",
+   "So 6 + 3 = 9. The volume is 9 cm³."
+  ],
+  "why": "Volume is all the cubes, also the cubes we do not see.",
+  "say": [
+   "The bottom layer has 6 cubes.",
+   "The top layer has 3 cubes.",
+   "The volume is 9 cubic centimeters."
+  ],
+  "answer": "The volume is 9 cm³.",
+  "pic": {"first": true, "make": [["Build the bottom layer: 2 rows of 3 cubes.", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}], ["Put 3 cubes on top, in the back row. It looks like the picture.", {"k": "own", "marks": []}], ["Lift the top layer. Look under it. The hidden cubes are in the back row. Count all the cubes.", [{"k": "box", "l": 3, "w": 1, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "bottom layer"}]]], "see": [["Look at the bottom layer. Draw it from above: 2 rows of 3 squares. The 2 orange cubes are hidden.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["t", "back", "n", 20], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}], ["t", "front", "n", 20]]}]], ["Draw the top layer: 1 row of 3 squares.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 1, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"]]}]]]]}]], ["So count the squares in both layers. Write the volume.", [{"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 1, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"]]}]]]]}, {"k": "eq", "rows": ["6 + 3 = ?"]}]]], "write": [[{"k": "own", "marks": []}, {"k": "gk", "p": [["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]}], [{"k": "own", "marks": []}, {"k": "gk", "p": [["t", "back", "n", 20], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}], ["t", "front", "n", 20]]}], [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 1, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"]]}]]]]}], [{"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 1, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"]]}]]]]}, {"k": "eq", "rows": ["6 + 3 = ?"]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: how many more cubes B needs.",
+  "steps": [
+   "A has 2 rows of 5 cubes: 10 cm³.",
+   "B has 2 layers of 3 cubes: 6 cm³.",
+   "Find how many more: 10 − 6.",
+   "So 10 − 6 = 4. B needs 4 more cubes."
+  ],
+  "why": "Shapes made of the same number of cubes have the same volume.",
+  "say": [
+   "A is 10 cubic centimeters.",
+   "B is 6 cubic centimeters.",
+   "B needs 4 more cubes."
+  ],
+  "answer": "A is 10 cm³ and B is 6 cm³. B needs 4 more cubes.",
+  "pic": {"first": true, "make": [["Build A: 2 rows of 5 cubes.", {"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "A"}], ["Build B: 2 layers of 3 cubes.", {"k": "box", "l": 3, "w": 1, "h": 2, "cubes": true, "t": "B"}], ["Put more cubes with B until it has the same number as A. Count the cubes you put.", [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "A"}, {"k": "box", "l": 3, "w": 1, "h": 2, "cubes": true, "t": "B"}]]], "see": [["Count the cubes in A: 2 rows of 5. Count the cubes in B: 2 layers of 3.", {"k": "own", "marks": []}], ["Draw a bar for A: 10. Draw a bar for B under it: 6.", {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "o"]]}, {"lab": "B", "parts": [[6, "6", "g"]]}]}], ["So look at the part that is missing. Write how many more cubes B needs.", [{"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "o"]]}, {"lab": "B", "parts": [[6, "6", "g"], [4, "?", "w"]]}]}, {"k": "eq", "rows": ["10 − 6 = ?"]}]]], "write": [{"k": "own", "marks": []}, {"k": "own", "marks": []}, [{"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "o"]]}, {"lab": "B", "parts": [[6, "6", "g"], [4, "?", "w"]]}]}, {"k": "eq", "rows": ["10 − 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "o"]]}, {"lab": "B", "parts": [[6, "6", "g"], [4, "?", "w"]]}]}, {"k": "eq", "rows": ["10 − 6 = ?"]}]]}
  }
 }

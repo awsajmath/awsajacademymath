@@ -79,7 +79,9 @@
    "5 + 3 = 8.",
    "There are 8 cars now."
   ],
-  "answer": "5 + 3 = 8 cars."
+  "answer": "5 + 3 = 8 cars.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [3, "3", "b"]], "top": "8"}]}, {"k": "eq", "rows": ["5 + 3 = 8"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cars there are now.", "k", 26]}, {"k": "story", "nums": ["5", "3"], "q": "Find how many cars there are now."}, {"k": "bar", "rows": [{"parts": [[5, "5", "r"], [3, "3", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["5 + 3 = ?"]}], {"k": "line", "lo": 4, "hi": 9, "step": 1, "lab": 1, "jumps": [[5, 6, "1"], [6, 7, "2"], [7, 8, "3"]], "ask": [8], "ring": [5]}, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["5 + 3 = ?"]}]]
  },
  "ido-1": {
   "goal": "We find: how many candies Sara has now.",
@@ -97,7 +99,9 @@
    "4 + 3 = 7.",
    "Sara has 7 candies now."
   ],
-  "answer": "I count on from 4. 4 + 3 = 7 candies."
+  "answer": "I count on from 4. 4 + 3 = 7 candies.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [3, "3", "b"]], "top": "7"}]}, {"k": "eq", "rows": ["4 + 3 = 7"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many candies Sara has now.", "k", 26]}, {"k": "story", "nums": ["4", "3"], "q": "Find how many candies Sara has now."}, {"k": "bar", "rows": [{"parts": [[4, "4", "r"], [3, "3", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], {"k": "line", "lo": 3, "hi": 8, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"]], "ask": [7], "ring": [4]}, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["4 + 3 = ?"]}]]
  },
  "ido-2": {
   "goal": "We find: how many marbles Ali has now.",
@@ -115,7 +119,9 @@
    "6 + 3 = 9.",
    "Ali has 9 marbles now."
   ],
-  "answer": "6 + 3 = 9 marbles."
+  "answer": "6 + 3 = 9 marbles.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [3, "3", "b"]], "top": "9"}]}, {"k": "eq", "rows": ["6 + 3 = 9"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Ali has now.", "k", 26]}, {"k": "story", "nums": ["6", "3"], "q": "Find how many marbles Ali has now."}, {"k": "bar", "rows": [{"parts": [[6, "6", "r"], [3, "3", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 3 = ?"]}], {"k": "line", "lo": 5, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 7, "1"], [7, 8, "2"], [8, 9, "3"]], "ask": [9], "ring": [6]}, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 3 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: how many children are on the bus now.",
@@ -133,7 +139,9 @@
    "6 + 2 = 8.",
    "8 children are on the bus now."
   ],
-  "answer": "6 + 2 = 8 children."
+  "answer": "6 + 2 = 8 children.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [2, "2", "b"]], "top": "8"}]}, {"k": "eq", "rows": ["6 + 2 = 8"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many children are on the bus now.", "k", 26]}, {"k": "story", "nums": ["6", "2"], "q": "Find how many children are on the bus now."}, {"k": "bar", "rows": [{"parts": [[6, "6", "r"], [2, "2", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 2 = ?"]}], {"k": "line", "lo": 5, "hi": 9, "step": 1, "lab": 1, "jumps": [[6, 7, "1"], [7, 8, "2"]], "ask": [8], "ring": [6]}, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 2 = ?"]}]]
  },
  "youdo-2": {
   "goal": "We find: how many shells Saad has now.",
@@ -151,20 +159,21 @@
    "5 + 2 = 7.",
    "Saad has 7 shells now."
   ],
-  "answer": "5 + 2 = 7 shells."
+  "answer": "5 + 2 = 7 shells.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [2, "2", "b"]], "top": "7"}]}, {"k": "eq", "rows": ["5 + 2 = 7"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many shells Saad has now.", "k", 26]}, {"k": "story", "nums": ["5", "2"], "q": "Find how many shells Saad has now."}, {"k": "bar", "rows": [{"parts": [[5, "5", "r"], [2, "2", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["5 + 2 = ?"]}], {"k": "line", "lo": 4, "hi": 8, "step": 1, "lab": 1, "jumps": [[5, 6, "1"], [6, 7, "2"]], "ask": [7], "ring": [5]}, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["5 + 2 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 7 + 3.",
   "steps": [
    "Start at 7 on the number track.",
-   "Make 3 jumps of 1: 8, 9, 10.",
-   "You land on 10.",
-   "So 7 + 3 = 10."
+   "Make 3 jumps of 1. Say each number.",
+   "So you land on 10. 7 + 3 = 10."
   ],
-  "why": "Each jump is 1 more, so 3 jumps from 7 lands on 10.",
+  "why": "Each jump is 1 more. We start at 7 and count on 3.",
   "say": [
    "Start at 7.",
-   "Count on 3: 8, 9, 10.",
+   "Count on 3.",
    "7 + 3 = 10."
   ],
   "answer": "7 + 3 = 10.",
@@ -174,13 +183,13 @@
   "goal": "We find: how many in all.",
   "steps": [
    "The top row is full: 5.",
-   "Start at 5. Count on 2: 6, 7.",
+   "Count on 2 from 5. Say each number.",
    "So there are 7 in all. 5 + 2 = 7."
   ],
-  "why": "The top row is 5, so we count on 2 more from 5.",
+  "why": "The top row is 5. We count on 2 more from 5.",
   "say": [
    "The top row is 5.",
-   "Count on 2: 6, 7.",
+   "Count on 2.",
    "There are 7."
   ],
   "answer": "There are 7. 5 + 2 = 7."
@@ -189,11 +198,10 @@
   "goal": "We find: 6 + 4.",
   "steps": [
    "Start at 6 on the number track.",
-   "Make 4 jumps of 1: 7, 8, 9, 10.",
-   "You land on 10.",
-   "So 6 + 4 = 10."
+   "Make 4 jumps of 1. Say each number.",
+   "So you land on 10. 6 + 4 = 10."
   ],
-  "why": "Each jump is 1 more, so 4 jumps from 6 lands on 10.",
+  "why": "Each jump is 1 more. We start at 6 and count on 4.",
   "say": [
    "Start at 6.",
    "Count on 4.",
@@ -204,16 +212,15 @@
  "wedo-1": {
   "goal": "We find: 3 + 4.",
   "steps": [
-   "Start at 3 on the number track. Ring it.",
-   "Make 4 jumps of 1: 4, 5, 6, 7.",
-   "You land on 7.",
-   "So 3 + 4 = 7."
+   "Start on 3 on the number track. Ring it.",
+   "Make 4 jumps of 1. Say each number.",
+   "So you land on 7. 3 + 4 = 7."
   ],
-  "why": "Each jump is 1 more, so 4 jumps from 3 lands on 7.",
+  "why": "Each jump is 1 more. We start at 3 and count on 4.",
   "say": [
    "Start at 3.",
    "Count on 4.",
-   "3 + 4 = 7."
+   "We land on 7."
   ],
   "answer": "3 + 4 = 7."
  },
@@ -221,14 +228,13 @@
   "goal": "We find: 7 + 2.",
   "steps": [
    "Start at 7 on the number track.",
-   "Make 2 jumps of 1: 8, 9.",
-   "You land on 9.",
-   "So 7 + 2 = 9."
+   "Make 2 jumps of 1. Say each number.",
+   "So you land on 9. 7 + 2 = 9."
   ],
-  "why": "Each jump is 1 more, so 2 jumps from 7 lands on 9.",
+  "why": "Each jump is 1 more. We start at 7 and count on 2.",
   "say": [
    "Start at 7.",
-   "Count on 2: 8, 9.",
+   "Count on 2.",
    "7 + 2 = 9."
   ],
   "answer": "7 + 2 = 9."
@@ -237,11 +243,10 @@
   "goal": "We find: 4 + 4.",
   "steps": [
    "Start at 4 on the number track. Ring it.",
-   "Make 4 jumps of 1: 5, 6, 7, 8.",
-   "You land on 8.",
-   "So 4 + 4 = 8."
+   "Make 4 jumps of 1. Say each number.",
+   "So you land on 8. 4 + 4 = 8."
   ],
-  "why": "Each jump is 1 more, so 4 jumps from 4 lands on 8.",
+  "why": "Each jump is 1 more. We start at 4 and count on 4.",
   "say": [
    "Start at 4.",
    "Count on 4.",
@@ -250,19 +255,226 @@
   "answer": "4 + 4 = 8."
  },
  "warm-1": {
-  "goal": "We find: 5 take away 2. How many are left.",
+  "goal": "We find: how many are left.",
   "steps": [
-   "Start with 5. Draw 5 dots.",
-   "Cross out 2 of them.",
-   "Count the dots left: 3.",
-   "So 5 − 2 = 3."
+   "Draw 5 dots on a ten frame.",
+   "Cross out 2 dots.",
+   "Count the dots that are not crossed out.",
+   "So 3 are left. 5 − 2 = 3."
   ],
-  "why": "We take away 2, so we count only the ones not crossed out: 5 − 2 = 3.",
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
   "say": [
    "Start with 5.",
    "Cross out 2.",
    "3 are left."
   ],
-  "answer": "3 are left: 5 − 2 = 3."
+  "answer": "3 are left. 5 − 2 = 3."
+ },
+ "youdo-4": {
+  "goal": "We find: 6 + 3. Then we circle it.",
+  "steps": [
+   "Start at 6 on the number track.",
+   "Make 3 jumps of 1. Say each number.",
+   "So you land on 9. 6 + 3 = 9. Circle 9."
+  ],
+  "why": "Each jump is 1 more. We start at 6 and count on 3.",
+  "say": [
+   "Start at 6.",
+   "Count on 3.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9. Circle 9."
+ },
+ "warm-2": {
+  "goal": "We find: 7 + ? = 10",
+  "steps": [
+   "Start at 7. Count up to 10.",
+   "7, 8, 9, 10. That is 3 jumps.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 are the 2 parts of 10.",
+  "say": [
+   "The missing number is 3.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "pts": [[7, "start", "r"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[7, 8, "1"], [8, 9, "2"], [9, 10, "3"]]}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[7, 8, "1"], [8, 9, "2"], [9, 10, "3"]]}, {"k": "eq", "rows": ["7 + 3 = 10"]}]]
+ },
+ "wedo-2": {
+  "goal": "We find: 2 + 7 = ? Who makes fewer jumps?",
+  "steps": [
+   "Joud starts at 2 and makes 7 jumps.",
+   "Khadija starts at 7 and makes 2 jumps.",
+   "Both land on the same number.",
+   "2 jumps is fewer than 7 jumps.",
+   "So 2 + 7 = 9. Circle Khadija."
+  ],
+  "why": "It is the same total, but starting at 7 needs only 2 jumps.",
+  "say": [
+   "Start at 7.",
+   "Count on 2: 8, 9.",
+   "Khadija makes fewer jumps."
+  ],
+  "answer": "2 + 7 = 9. Khadija makes fewer jumps.",
+  "keep": [2, 3, 4, {"k": "gk", "p": [["row", ["t", "Joud"], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9]], "m": {"2": "r", "9": "?"}, "l": 1}], {"gap": 14}], ["t", "7 jumps", "r", 24], ["row", ["t", "Khadija"], ["nl", 0, 10, 1, {"j": [[7, 8], [8, 9]], "m": {"7": "b", "9": "?"}, "l": 1}], {"gap": 14}], ["t", "2 jumps", "b", 24]]}, {"k": "gk", "p": [["row", ["t", "Joud"], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9]], "m": {"2": "r", "9": "b"}, "l": 1}], {"gap": 14}], ["row", ["t", "Khadija"], ["nl", 0, 10, 1, {"j": [[7, 8], [8, 9]], "m": {"7": "b", "9": "b"}, "l": 1}], {"gap": 14}], ["row", ["eq", "2 + 7 = {b:9}", 40], ["opt", ["Joud", "Khadija"], {"z": 34}], {"gap": 30}]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: 2 + 5 = ? Start at the greater number.",
+  "steps": [
+   "5 is greater than 2. Circle 5.",
+   "Start at 5.",
+   "Count on 2: 6, 7.",
+   "So 2 + 5 = 7."
+  ],
+  "why": "Starting at 5 needs only 2 jumps.",
+  "say": [
+   "5 is greater.",
+   "Start at 5.",
+   "Count on 2: 6, 7."
+  ],
+  "answer": "5 is the greater number. 2 + 5 = 7."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Ali correct? 6 + 3 = ?",
+  "steps": [
+   "Start at 6. 6 is not a jump.",
+   "Count on 3: 7, 8, 9.",
+   "Ali made only 2 jumps and stopped at 8.",
+   "So Ali is not correct. Circle No. 6 + 3 = 9."
+  ],
+  "why": "The first jump from 6 lands on 7, so 3 jumps land on 9.",
+  "say": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "Ali is not correct."
+  ],
+  "answer": "No, Ali is not correct. 6 + 3 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: the number after 6.",
+  "steps": [
+   "Say 4, 5, 6.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 6.",
+   "So the next number is 7."
+  ],
+  "why": "When we count, each number is 1 more.",
+  "say": [
+   "4, 5, 6 ...",
+   "1 more than 6.",
+   "The next number is 7."
+  ],
+  "answer": "The next number is 7.",
+  "pic": {
+   "fp": "14oqcrt",
+   "see": [
+    ["Touch 4, 5, 6. Say them.", {"k": "own", "marks": [["ring", 4, 8, 214, 88]]}],
+    ["Each jump is 1 more. Jump from 6.", {"k": "own", "crop": [-40, -42, 368, 162], "marks": [["t", 264, 69, "?", "b", 30], ["path", "M28 12 Q64.0 -28 100 12 M89 7 L100 12 L99 0", "r"], ["t", 64.0, -22, "1 more", "r", 18], ["path", "M108 12 Q144.0 -28 180 12 M169 7 L180 12 L179 0", "r"], ["t", 144.0, -22, "1 more", "r", 18], ["path", "M188 12 Q224.0 -28 260 12 M249 7 L260 12 L259 0", "r"], ["t", 224.0, -22, "1 more", "r", 18]]}],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 224, 42, 80, 55]]}]
+   ]
+  },
+  "box": ["7"]
+ },
+ "wedo-3": {
+  "goal": "We decide: who finds 5 + 4 the right way?",
+  "steps": [
+   "Start at 5. 5 is not a jump.",
+   "The first jump lands on 6.",
+   "Mo says 5 for the first jump. Mo is not correct.",
+   "So Rashid is correct. 5 + 4 = 9."
+  ],
+  "why": "5 is the start number. Count only the jumps.",
+  "say": [
+   "Start at 5.",
+   "The first jump is 6.",
+   "6, 7, 8, 9. Rashid is correct."
+  ],
+  "answer": "Rashid is correct. 5 + 4 = 9.",
+  "pic": {
+   "fp": "unkk48",
+   "make": [
+    ["Stand on 5. Do not jump yet.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]]}],
+    ["Jump 1. Say the number you land on.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]], "jumps": [[5, 6, "1"]]}],
+    ["Jump 3 more times. Say each number.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]], "jumps": [[5, 6, "1"], [6, 7, "2"], [7, 8, "3"], [8, 9, "4"]]}]
+   ],
+   "see": [
+    ["Point to 5. We start here.", {"k": "own"}],
+    ["Look at the first jump. Where does it land?", {"k": "own", "marks": [["ring", 80, 20, 68, 56]]}],
+    ["Read Mo's 4 numbers. Read Rashid's 4 numbers.", {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th"], "rows": [["Mo", "5", "6", "7", "8"], ["Rashid", "6", "7", "8", "9"]], "first": true}],
+    ["Look at jump 1. Who says the right number?", [{"k": "own", "h": 170, "marks": [["ring", 80, 20, 68, 56]]}, {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th"], "rows": [["Mo", "5", "6", "7", "8"], ["Rashid", "6", "7", "8", "9"]], "first": true, "hc": [1]}]],
+    ["So circle the name of who is correct.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Mo", "Rashid"]]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: 2 + 6 = ?",
+  "steps": [
+   "There are 2 birds and 6 more.",
+   "Start at the greater number.",
+   "Then count on the other number.",
+   "So circle 6. Count 7, 8. 2 + 6 = 8."
+  ],
+  "why": "Start at the greater number. Then there are fewer jumps.",
+  "say": [
+   "Start at 6.",
+   "Count on 2: 7, 8.",
+   "2 add 6 is 8."
+  ],
+  "answer": "Circle 6. 2 + 6 = 8. There are 8 birds now.",
+  "pic": {
+   "fp": "dyq0q8",
+   "make": [
+    ["Make a row of 2 and a row of 6.", {"k": "gk", "p": [["col", ["cu", [[2, "g"]], {"per": 11}], ["cu", [[6, "b"]], {"per": 11}]]]}],
+    ["Which row is longer? Start with it.", {"k": "gk", "p": [["col", ["row", ["eq", "2"], ["cu", [[2, "g"]], {"per": 11}]], ["row", ["eq", "6"], ["cu", [[6, "b"]], {"per": 11}]]]]}],
+    ["Add the other row. Count on.", {"k": "gk", "p": [["cu", [[6, "b"], [2, "g"]], {"lab": "?", "per": 11}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the birds.", {"k": "own"}],
+    ["Point to 2 birds. Point to 6 birds.", {"k": "own", "marks": [["ring", 2, 2, 120, 60], ["ring", 213, 2, 361, 60]]}],
+    ["Start at 2. Count on 6 jumps.", [{"k": "own", "marks": [["ring", 2, 2, 120, 60]]}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "lab": [0, 1, 2, 3, 4, 5, 6, 7, 9], "ask": [8], "pts": [[2]], "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"], [6, 7, "5"], [7, 8, "6"]]}]],
+    ["Start at 6. Count on 2. Which has fewer jumps?", [{"k": "own", "marks": [["ring", 213, 2, 361, 60]]}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "lab": [0, 1, 2, 3, 4, 5, 6, 7, 9], "ask": [8], "pts": [[6]], "jumps": [[6, 7, "1"], [7, 8, "2"]]}]],
+    ["So circle the greater number. Count on from it. Write how many now.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["2", "6"]], ["eq", "2 + 6 = [?]", 44]]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: who finds 5 + 5 the right way?",
+  "steps": [
+   "Start at 5. 5 is not a jump.",
+   "The first jump lands on 6.",
+   "Ali says 5 for the first jump. Ali is not correct.",
+   "So circle Maryam. Maryam lands on 10."
+  ],
+  "why": "5 is the start number. Count only the jumps.",
+  "say": [
+   "Start at 5.",
+   "The first jump lands on 6.",
+   "6, 7, 8, 9, 10."
+  ],
+  "answer": "Maryam is correct. 5 + 5 = 10.",
+  "pic": {"fp": "5lshb9", "make": [["Stand on 5. Do not jump yet.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]]}], ["Jump 1. Say the number you land on.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]], "jumps": [[5, 6, "1"]]}], ["Jump 4 more times. Say each number.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]], "jumps": [[5, 6, "1"], [6, 7, "2"], [7, 8, "3"], [8, 9, "4"], [9, 10, "5"]]}]], "see": [["Point to 5. We start here.", {"k": "own"}], ["Look at the first jump. Where does it land?", {"k": "own", "marks": [["ring", 80, 20, 68, 56]]}], ["Read Ali's 5 numbers. Read Maryam's 5 numbers.", {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th", "5th"], "rows": [["Ali", "5", "6", "7", "8", "9"], ["Maryam", "6", "7", "8", "9", "10"]], "first": true}], ["Look at jump 1. Who says the right number?", [{"k": "own", "h": 170, "marks": [["ring", 80, 20, 68, 56]]}, {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th", "5th"], "rows": [["Ali", "5", "6", "7", "8", "9"], ["Maryam", "6", "7", "8", "9", "10"]], "first": true, "hc": [1]}]], ["So circle the name of who is correct.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Ali", "Maryam"]]]}]]], "first": true, "write": [{"k": "own"}, {"k": "own", "marks": [["ring", 80, 20, 68, 56]]}, {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th", "5th"], "rows": [["Ali", "5", "6", "7", "8", "9"], ["Maryam", "6", "7", "8", "9", "10"]], "first": true, "hc": [1]}, [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Ali", ["Maryam", "now"]]]]}]]},
+  "ask": "Ali and Maryam find 5 + 5. Who is correct? // Ali: 5, 6, 7, 8, 9. Maryam: 6, 7, 8, 9, 10. {Ali|*Maryam}"
+ },
+ "youdo-9": {
+  "goal": "We find: 2 + 8, and who makes fewer jumps.",
+  "steps": [
+   "Yousef starts at 2 and makes 8 jumps.",
+   "Lulwa starts at 8 and makes 2 jumps.",
+   "Both land on the same number.",
+   "2 jumps is fewer than 8 jumps.",
+   "So 2 + 8 = 10. Circle Lulwa."
+  ],
+  "why": "It is the same total, but starting at 8 needs only 2 jumps.",
+  "say": [
+   "Start at 8.",
+   "Count on 2: 9, 10.",
+   "Lulwa makes fewer jumps."
+  ],
+  "answer": "2 + 8 = 10. Lulwa makes fewer jumps.",
+  "pic": {"fp": "kr2fkm", "first": true, "make": [["Get 2 red counters and 8 blue counters.", {"k": "gk", "p": [["cu", [[2, "r"]]], ["cu", [[8, "b"]]]]}], ["Yousef has 2. Count on the 8 blue counters.", {"k": "gk", "p": [["row", ["t", "Yousef", "r", 26], ["cu", [[2, "r"], [8, "b"]], {"d": 42}], {"gap": 20}]]}], ["Lulwa has 8. Count on the 2 red counters.", {"k": "gk", "p": [["row", ["t", "Yousef", "r", 26], ["cu", [[2, "r"], [8, "b"]], {"d": 42}], {"gap": 20}], ["row", ["t", "Lulwa", "b", 26], ["cu", [[8, "b"], [2, "r"]], {"d": 42}], {"gap": 28}]]}], ["Who counts on fewer counters?", "="]], "see": [["Look at the 2 number lines. Point to 2. Point to 8.", {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [], "m": {"2": "r"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [], "m": {"8": "r"}, "l": 1}]]}], ["Yousef starts at 2. Make 8 jumps.", {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [], "m": {"8": "r"}, "l": 1}]]}], ["Lulwa starts at 8. Make 2 jumps.", {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [[8, 9], [9, 10]], "m": {"8": "r", "10": "?"}, "l": 1}]]}], ["So write where they land. Circle who makes fewer jumps.", {"k": "gk", "p": [["eq", "2 + 8 = [?]", 44], ["opt", ["Yousef", ["Lulwa", ""]]]]}]], "write": [{"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [], "m": {"8": "r"}, "l": 1}]]}, {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [[8, 9], [9, 10]], "m": {"8": "r", "10": "?"}, "l": 1}]]}, {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [[8, 9], [9, 10]], "m": {"8": "r", "10": "?"}, "l": 1}]]}, {"k": "gk", "p": [["t", "Yousef: 8 jumps", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa: 2 jumps", "b", 24], ["nl", 0, 10, 1, {"j": [[8, 9], [9, 10]], "m": {"8": "r", "10": "?"}, "l": 1}]]}, {"k": "gk", "p": [["eq", "2 + 8 = [?]", 44], ["opt", ["Yousef", ["Lulwa", "now"]]]]}]},
+  "fill": [
+   "10"
+  ],
+  "ask": "Yousef starts at 2. Lulwa starts at 8. They find 2 + 8. Who makes fewer jumps? // 2 + 8 = [10] {Yousef|*Lulwa}"
  }
 }

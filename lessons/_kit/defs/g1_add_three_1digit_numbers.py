@@ -24,7 +24,7 @@ def cq(expr, a):
 
 WARM4 = [
     calc("8 + 2 =", "10", "Addition", "fluency"),
-    Wm(wq("What fraction is shaded?", rect_parts([1, 1, 1, 1], shaded=(0,), w=240, h=80), "{B}"), "1/4", "What fraction is shaded?", "Fractions", "last week"),
+    Wm(wq("What fraction is shaded?", rect_parts([1, 1, 1, 1], shaded=(0,), w=240, h=80), "{B} fourth"), "1/4", "What fraction is shaded?", "Fractions", "last week"),
     Wm(wq("Circle the <b>greater</b> number.") + choices([56, 65]), "65", "Circle the greater number: 56 or 65.", "Compare", "last month"),
     Wm(wq("How many?", b10(34, s=11), "{B}"), "34", "3 tens and 4 ones. How many?", "Place value", "last term"),
 ]
@@ -278,7 +278,7 @@ warm_guides(L, [
       "Frame: “3 tens and 4 ones is ___.”", "Build it with rods and cubes.", "Writing 43. Response: “Tens digit first.”", [BUN(34), PV(34)],
       S(["Build 3 rods and 4 cubes.", "Count in 10s, then on in 1s: 34."], ["Write 3 under T and 4 under O.", "Read it: 34."], "“3 tens and 4 ones is 34.”", [BUN(34), PV(34)])),
 ])
-L["warm4"][1]["a"] = "1 quarter"  # no slash fraction on the answer slide
+L["warm4"][1]["a"] = "1 fourth"  # no slash fraction on the answer slide
 
 
 # ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its

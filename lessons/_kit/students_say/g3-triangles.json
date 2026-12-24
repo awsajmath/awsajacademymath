@@ -3,9 +3,9 @@
  "scripts": {
   "dc5d308018": "*Multiply* is equal groups. / 8 groups of 4. | 8 × 4 = [32].",
   "7ccbf978a3": "No tens: I *exchange* / 1 hundred for 10 tens, / then 1 ten for 10 ones. | 500 − 275 = [225].",
-  "8779cad067": "A square has / 4 *equal sides*. | 5 + 5 + 5 + 5 / = [20] cm.",
-  "1098b4c342": "*Divide undoes multiply*. / 8 × 3 = 24. | 24 ÷ 3 = [8].",
-  "e7f3c9eba3": "A triangle has / 3 *straight sides*. | It has [3] sides.",
+  "fd23f9f440": "A square has / 4 *equal sides*. | 5 + 5 + 5 + 5 / = [20] cm.",
+  "1098b4c342": "*Divide undoes multiply*. / [8] × 3 = 24. | 24 ÷ 3 = [8].",
+  "e7f3c9eba3": "A triangle has / [3] *straight sides*. | It has [3] sides.",
   "ed4e80369a": "A *right angle* / is a square corner. | It is a right angle: [yes].",
   "a721022503": "A *vertex* is a corner / where 2 sides meet. | A square has / [4] vertices.",
   "b88aa9d024": "The marks show / *equal sides*. | 3 equal sides: [equilateral]. / 2 equal sides: [isosceles]. / No equal sides: [scalene].",
@@ -18,13 +18,14 @@
   "8172936420": "Across and down / make a *right angle*. / Then I join the ends. | My triangle has / [1 right angle].",
   "1b916c3716": "A triangle is *closed*, / with 3 *straight sides*. / Turning does not matter. | The triangles are / [A], [C] and [E].",
   "5021b4ae2b": "3 marks show / 3 *equal sides*. | It is [equilateral].",
-  "b198aa5c2d": "Triangle sides / are *straight*. / One side is curved. | It is [false]. / It is [not a triangle].",
+  "b198aa5c2d": "Triangle sides / are *straight*. / One side is [curved]. | It is [false]. / It is [not a triangle].",
   "55ab33fb02": "Each triangle needs / a *right angle*. / Different sizes make them different. | I draw [2 different] / right triangles.",
   "ec52f4a865": "7 cm, 4 cm, 5 cm. / *No equal sides*. | It is [scalene]. / I circle [c].",
   "fd26390ed9": "Triangle sides / are *straight*. | It is [false]. / A curved side / is [not allowed].",
   "3fd97455af": "6 cm and 6 cm / are *equal*. / 2 equal sides. | It is [isosceles]. / I circle [b].",
   "e816eff75a": "*Isosceles* means / 2 equal sides. / I look for 2 marks. | The isosceles triangles / are [A] and [C].",
   "fca7ebaaec": "A triangle is *closed*. / The sides must meet. | It is not a triangle / because it is [not closed].",
-  "ad5ee8180e": "*Isosceles* means / 2 equal sides. | I draw a triangle / with [2 equal sides]."
+  "ad5ee8180e": "*Isosceles* means / 2 equal sides. | I draw a triangle / with [2 equal sides].",
+  "3de80b6d7f": "6 cm, 6 cm, 4 cm. / *2 equal sides*. | It is [isosceles]. / I circle [b]."
  }
 }

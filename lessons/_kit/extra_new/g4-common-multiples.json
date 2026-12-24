@@ -1,0 +1,397 @@
+{
+ "id": "G4_Common_multiples",
+ "module": "g4_common_multiples",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Bus A leaves school every 15 minutes. Bus B leaves every 20 minutes. Both leave at 9:00. When do they next leave together?\",\n work=\"\".join('<p class=\"frame\" style=\"line-height:10mm\">' + \"\".join(f'<span class=\"box sm\" data-an=\"{x[1:]}\"></span>' if x[0] == \"#\" else x for x in l) + \"</p>\" for l in ((\"Bus A: 9:00, 9:15, \", \"#9:30\", \", \", \"#9:45\", \", \", \"#10:00\"), (\"Bus B: 9:00, 9:20, \", \"#9:40\", \", \", \"#10:00\"))) + '<p class=\"frame\">Together at <span class=\"box\" data-an=\"10:00\"></span></p>', a=\"10:00 (60 is the first common multiple of 15 and 20)\",\n notes=\"List the times for each bus. ASK: 'Which time is in both lists?' (10:00.) SAY: '60 minutes is a common multiple of 15 and 20.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;9:00&quot;, &quot;to&quot;: &quot;10:00&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 20, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 20, &quot;+20&quot;], [20, 40, &quot;+20&quot;], [40, 60, &quot;+20&quot;]]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 15, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 15, &quot;+15&quot;], [15, 30, &quot;+15&quot;], [30, 45, &quot;+15&quot;], [45, 60, &quot;+15&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find when 2 buses leave together.</p><h4>Teaching point</h4><p>Common multiple in a time story.</p><h4>How to do it</h4><ol><li>Together means a common multiple of 15 and 20.</li><li>60 is the first.</li><li>They leave together at 10:00.</li></ol><h4>Teacher words</h4><p>“Which time is in both lists?”</p><h4>Students say</h4><p>“Together means a common multiple of 15 and 20. 60 is the first. They leave together at 10:00.”</p><h4>ELL access</h4><p>Students say: “*Together* means / a common multiple / of 15 and 20. | 60 is the first. / They leave together / at [10:00].”</p><h4>Tier 2-3 access</h4><p>Give the first step: Bus A 9:00, 9:15, 9:30, 9:45, 10:00 is written. Student lists Bus B.</p><h4>Watch for</h4><p>Writing 9:35 (adding 15 and 20). Response: “List each bus's times.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;9:00&quot;, &quot;to&quot;: &quot;10:00&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 20, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 20, &quot;+20&quot;], [20, 40, &quot;+20&quot;], [40, 60, &quot;+20&quot;]]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 15, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 15, &quot;+15&quot;], [15, 30, &quot;+15&quot;], [30, 45, &quot;+15&quot;], [45, 60, &quot;+15&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set a clock to 9:00.</li><li>Bus A: move the minute hand 15 minutes at a time. Bus B: 20 at a time.</li><li>Both land on 10:00 first.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;9:00&quot;, &quot;to&quot;: &quot;10:00&quot;}]\"></div><h5>Visual</h5><ol><li>Time line from 9:00 to 10:00: mark jumps of 15 above, jumps of 20 below.</li><li>The first mark on both: 10:00.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;9:00&quot;, &quot;end&quot;: &quot;10:00&quot;, &quot;ticks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;9:00&quot;, &quot;to&quot;: &quot;10:00&quot;}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“60 minutes is in the 15s and the 20s.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;shade&quot;: [0, 20, 40, 60], &quot;window&quot;: [1, 60]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 20, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 20, &quot;+20&quot;], [20, 40, &quot;+20&quot;], [40, 60, &quot;+20&quot;]]}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;9:00&quot;, &quot;to&quot;: &quot;10:00&quot;, &quot;task&quot;: {&quot;t&quot;: &quot;list&quot;, &quot;at&quot;: &quot;9:00&quot;, &quot;rows&quot;: [[&quot;Bus A&quot;, &quot;9:15&quot;], [&quot;Bus B&quot;, &quot;9:20&quot;], [&quot;Bus A&quot;, &quot;9:30&quot;], [&quot;Bus A and Bus B&quot;, &quot;10:00&quot;]], &quot;steps&quot;: [{&quot;say&quot;: &quot;Both buses leave at [y:9:00].&quot;, &quot;at&quot;: &quot;9:00&quot;, &quot;upto&quot;: -1}, {&quot;say&quot;: &quot;Bus A goes every 15 minutes: [o:9:15].&quot;, &quot;at&quot;: &quot;9:15&quot;, &quot;upto&quot;: 0}, {&quot;say&quot;: &quot;Bus B goes every 20 minutes: [g:9:20].&quot;, &quot;at&quot;: &quot;9:20&quot;, &quot;upto&quot;: 1}, {&quot;say&quot;: &quot;15 more minutes for Bus A: [o:9:30].&quot;, &quot;at&quot;: &quot;9:30&quot;, &quot;upto&quot;: 2}, {&quot;say&quot;: &quot;Bus A: 9:45, 10:00. Bus B: 9:40, 10:00. Together at [a:10:00].&quot;, &quot;at&quot;: &quot;10:00&quot;, &quot;upto&quot;: 3, &quot;win&quot;: 3, &quot;why&quot;: &quot;60 is in the 15s and in the 20s.&quot;, &quot;echo&quot;: &quot;Together at *10:00*.&quot;}], &quot;ans&quot;: [&quot;10:00&quot;], &quot;h&quot;: &quot;Together:&quot;}}]\"></div>",
+   "steps": {
+    "goal": "We find: when Bus A and Bus B next leave together.",
+    "steps": [
+     "Together means a common multiple of 15 and 20.",
+     "Bus B: 9:00, 9:20, 9:40, 10:00.",
+     "Bus A: 9:00, 9:15, 9:30, 9:45, 10:00.",
+     "60 minutes is the first time in both lists.",
+     "So they next leave together at 10:00."
+    ],
+    "why": "60 is the first common multiple of 15 and 20.",
+    "say": [
+     "Together means a common multiple.",
+     "60 is the first.",
+     "They leave together at 10:00."
+    ],
+    "answer": "At 10:00.",
+    "pic": {
+     "fp": "3jhg7o",
+     "make": [
+      [
+       "Set 2 clocks to 9:00. One is for Bus A, one is for Bus B.",
+       {
+        "k": "clock",
+        "times": [
+         "9:00",
+         "9:00"
+        ],
+        "names": [
+         "Bus A",
+         "Bus B"
+        ]
+       }
+      ],
+      [
+       "Bus A: move the big hand 15 minutes. Bus B: move it 20 minutes.",
+       {
+        "+": 1,
+        "times": [
+         "9:15",
+         "9:20"
+        ]
+       }
+      ],
+      [
+       "Bus A is behind. Move it 15 minutes more. The times are not the same yet.",
+       {
+        "+": 1,
+        "times": [
+         "9:30",
+         "9:20"
+        ]
+       }
+      ],
+      [
+       "Keep moving the clock that is behind. Stop when both clocks show the same time.",
+       {
+        "+": 1,
+        "names": [
+         "Bus A: 15 more",
+         "Bus B: 20 more"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 15 minutes, 20 minutes and 9:00.",
+       {
+        "k": "story",
+        "nums": [
+         "15 minutes",
+         "20 minutes",
+         "9:00"
+        ],
+        "q": "When do they next leave together?"
+       }
+      ],
+      [
+       "Draw a time line from 9:00. Bus A leaves every 15 minutes. Jump in 15s above the line.",
+       {
+        "k": "line",
+        "lo": 540,
+        "hi": 620,
+        "step": 5,
+        "fmt": "t",
+        "lab": [
+         540,
+         560,
+         570,
+         580,
+         620
+        ],
+        "jumps": [
+         [
+          540,
+          555,
+          "15"
+         ],
+         [
+          555,
+          570,
+          "15"
+         ],
+         [
+          570,
+          585,
+          "15"
+         ],
+         [
+          585,
+          600,
+          "15"
+         ],
+         [
+          600,
+          615,
+          "15"
+         ]
+        ]
+       }
+      ],
+      [
+       "Bus B leaves every 20 minutes. Jump in 20s under the line.",
+       {
+        "+": 1,
+        "jumps": [
+         [
+          540,
+          555,
+          "15"
+         ],
+         [
+          555,
+          570,
+          "15"
+         ],
+         [
+          570,
+          585,
+          "15"
+         ],
+         [
+          585,
+          600,
+          "15"
+         ],
+         [
+          600,
+          615,
+          "15"
+         ],
+         [
+          540,
+          560,
+          "20",
+          "b"
+         ],
+         [
+          560,
+          580,
+          "20",
+          "b"
+         ],
+         [
+          580,
+          600,
+          "20",
+          "b"
+         ],
+         [
+          600,
+          620,
+          "20",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the first time after 9:00 where both jumps land.",
+       {
+        "+": 1,
+        "ask": [
+         600
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "story",
+       "nums": [
+        "15 minutes",
+        "20 minutes",
+        "9:00"
+       ],
+       "q": "When do they next leave together?"
+      },
+      {
+       "k": "line",
+       "lo": 540,
+       "hi": 620,
+       "step": 5,
+       "fmt": "t",
+       "lab": [
+        540,
+        560,
+        580,
+        600
+       ],
+       "jumps": [
+        [
+         540,
+         560,
+         "20",
+         "b"
+        ],
+        [
+         560,
+         580,
+         "20",
+         "b"
+        ],
+        [
+         580,
+         600,
+         "20",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 540,
+       "hi": 620,
+       "step": 5,
+       "fmt": "t",
+       "lab": [
+        540,
+        555,
+        570,
+        585,
+        600
+       ],
+       "jumps": [
+        [
+         540,
+         555,
+         "15"
+        ],
+        [
+         555,
+         570,
+         "15"
+        ],
+        [
+         570,
+         585,
+         "15"
+        ],
+        [
+         585,
+         600,
+         "15"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 540,
+       "hi": 620,
+       "step": 5,
+       "fmt": "t",
+       "lab": [
+        540,
+        570,
+        600
+       ],
+       "jumps": [
+        [
+         540,
+         555,
+         "15"
+        ],
+        [
+         555,
+         570,
+         "15"
+        ],
+        [
+         570,
+         585,
+         "15"
+        ],
+        [
+         585,
+         600,
+         "15"
+        ],
+        [
+         540,
+         560,
+         "20",
+         "b"
+        ],
+        [
+         560,
+         580,
+         "20",
+         "b"
+        ],
+        [
+         580,
+         600,
+         "20",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 540,
+       "hi": 620,
+       "step": 5,
+       "fmt": "t",
+       "lab": [
+        540,
+        570,
+        600
+       ],
+       "jumps": [
+        [
+         540,
+         555,
+         "15"
+        ],
+        [
+         555,
+         570,
+         "15"
+        ],
+        [
+         570,
+         585,
+         "15"
+        ],
+        [
+         585,
+         600,
+         "15"
+        ],
+        [
+         540,
+         560,
+         "20",
+         "b"
+        ],
+        [
+         560,
+         580,
+         "20",
+         "b"
+        ],
+        [
+         580,
+         600,
+         "20",
+         "b"
+        ]
+       ],
+       "ring": [
+        600
+       ]
+      }
+     ]
+    },
+    "ask": "Bus A leaves school every 15 minutes. Bus B leaves every 20 minutes. Both leave at 9:00. // When do they next leave together? Together at [10:00] // Bus A: 9:00, 9:15, [9:30], [9:45], [10:00] Bus B: 9:00, 9:20, [9:40], [10:00]"
+   },
+   "g3": {
+    "say": "Bus A goes every 15 minutes. Bus B goes every 20 minutes.",
+    "ask": "Which time is in both lists?",
+    "right": "10:00 (60 is the first common multiple of 15 and 20)",
+    "mistake": "Writes 9:35: adds 15 and 20."
+   },
+   "materials": "1 clock"
+  }
+ ]
+}

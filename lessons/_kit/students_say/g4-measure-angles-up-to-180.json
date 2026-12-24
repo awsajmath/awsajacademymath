@@ -3,7 +3,7 @@
  "scripts": {
   "01d5206030": "9 sixes is *1 six less* / than 10 sixes. | 60 − 6 = [54]. / 9 × 6 = [54].",
   "4f5ee6cb99": "I count on / to the *next hour* first. | 4:45 to 5:00 / is [15] minutes. / 15 more is [5:15].",
-  "382ef6727a": "I compare the *tenths* first. / 5 tenths is greater than 4 tenths. | [0.5] is greater than 0.45.",
+  "382ef6727a": "I compare the *tenths* first. / 5 tenths is [greater] than 4 tenths. | [0.5] is greater than 0.45.",
   "ef538958df": "There are no tens or ones. / I *exchange* from the hundreds first. | 10 − 5 = [5]. / 400 − 125 = [275].",
   "309f27cb38": "*Acute* is less than / a right angle. | Angle [B] is acute.",
   "41b73c3dec": "A right angle is / a *square corner*. | A right angle is [90]°.",
@@ -17,14 +17,15 @@
   "7598a6704e": "It is wider than / a right angle, / so *greater than 90°*. | I circle [c) 140°].",
   "a5f2f009d4": "Small marks are *1°*. / It is obtuse. | 130, then 5 small marks. / The angle is [135]°.",
   "ee456c745d": "*Acute* means less than 90°. / I count from the 0 / on the arm. | The angle is [60]°.",
-  "bd61f469bc": "*Obtuse* means greater than 90°. / I count from the 0 / on the left arm. | 130, then 5 small marks. / The angle is [135]°.",
+  "bd61f469bc": "*Obtuse* means greater than 90°. / I count from the 0 / on the left arm. | [130], then [5] small marks. / The angle is [135]°.",
   "66dbdc2e87": "I *estimate* first: / less than 90°. / Then I measure. | Estimate: about [80]°. / Measure: [75]°.",
   "a6bb9dae6c": "*Acute* means less than 90°. / I count from the 0 / on the left arm. | The angle is [55]°.",
   "1a75f8c660": "*Acute* means less than 90°. / I count from the 0 / on the left arm. | The angle is [30]°.",
   "ceeedeb3d9": "Wider than a right angle / is *obtuse*. | The angle is [obtuse].",
-  "a0930e88b3": "Just less than 90°: / *acute*. / 80, then 5 small marks. | The angle is [85]°.",
+  "a0930e88b3": "Just less than 90°: / *acute*. / [80], then [5] small marks. | The angle is [85]°.",
   "57d7bc2b2c": "The angle is sharp: *acute*. / 145° is obtuse. | The angle is [35°]. / Majid read [the other scale]. / I circle [a)].",
   "d216ddc2a1": "*Obtuse* is greater than 90°. / D is exactly 90°. | A is [110]°. C is [160]°. / I circle [A] and [C].",
-  "caaf724383": "I center on the *vertex*, / with 0 along one arm. | The angle is [120]°."
+  "caaf724383": "I center on the *vertex*, / with 0 along one arm. | The angle is [120]°.",
+  "fe3760875d": "Small marks are *1°*. / It is obtuse. | 150, then 5 small marks. / The angle is [155]°."
  }
 }

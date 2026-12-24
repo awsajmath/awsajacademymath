@@ -128,7 +128,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Jumps forwards (Khadija):</b> “Take away means go back.”</li><li><b>Mixes up the numbers:</b> “The first number is where we start. The second is how many jumps.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a number track and counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: circle the start, jump back, read the landing number. Leave the ★★★ problems until jumping back is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Circle 9, 3 jumps back: 9 − 3 = 6. Shows: circles, jumps back and writes the sentence.</li><li>The jumps show 8 − 3: the answer is 5. Shows: the landing number is the answer.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Circle 9, 3 jumps back: 9 − 3 = 6. Shows: circles, jumps back and writes the sentence.</li></ul>
 <h4>Show call</h4><p>Show 8 − 3 with Mo landing on 6: “Do you agree? How do you know?” (No: Mo counted the start. 8 − 3 = 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I start on ___. I jump back ___. I land on ___.”</p><h4>Support</h4><p>A floor number line, a number track and counters.</p>""",
@@ -175,7 +175,7 @@ for p, g in zip(L["ido"], [
         steps=["Circle 6.", "Draw 1 jump back to 5.", "Draw 1 jump back to 4.", "2 jumps: land on 4. Write 4."],
         tools=[NL(6, 2)],
         point="We draw one arc for each one taken away, going left.", say="“Draw a jump back. Where do you land?”", student="“6 − 2 = 4.”",
-        ell="Show “back” with your thumb over your shoulder.", tier2="Hop a counter along the line first, then draw.",
+        ell="Show “back” with your thumb over your shoulder.", tier2="Jump a counter along the line first, then draw.",
         watch="Drawing jumps to the right. Response: “Take away goes back: to the smaller numbers.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -218,7 +218,7 @@ for p, g in zip(L["youdo"], [
         watch="Writing 8 − 1 = 7. Response: “How many jumps are there? Count them.”"),
     _gd(intro="In this problem we draw 3 jumps back from 6.", point="★★ Draw one arc for each one taken away.",
         steps=["Circle 6.", "Draw 3 jumps back: 5, 4, 3.", "Land on 3.", "Write 3."], tools=[NL(6, 3)],
-        tell="“Draw small jumps, 1 number each time, going left.”", ell="Frame: “I start on 6. I jump back 3. I land on 3.”", tier2="Hop a counter first, then draw.",
+        tell="“Draw small jumps, 1 number each time, going left.”", ell="Frame: “I start on 6. I jump back 3. I land on 3.”", tier2="Jump a counter first, then draw.",
         watch="Big jumps over 2 numbers. Response: “Each jump goes to the next number.”"),
     _gd(intro="In this problem we draw 8 jumps back from 10.", point="★★ Many jumps: count them on your fingers.",
         steps=["Circle 10.", "Draw 8 jumps back, 1 finger each.", "Land on 2.", "Write 2."], tools=[NL(10, 8)],
@@ -279,7 +279,7 @@ def J(a, b, say):
 
 add_support(L, {
     "prereq": [
-        S(["Build towers of 8, 7 and 6 cubes.", "Take 1 more cube off: 5."], ["Draw the track 8, 7, 6, ___.", "Hop back 1 box: 5."], "“Back 1 is 1 less: 5.”", [{"k": "numbertrack", "from": 8, "to": 4, "hide": [5], "marker": 6}]),
+        S(["Build towers of 8, 7 and 6 cubes.", "Take 1 more cube off: 5."], ["Draw the track 8, 7, 6, ___.", "Jump back 1 box: 5."], "“Back 1 is 1 less: 5.”", [{"k": "numbertrack", "from": 8, "to": 4, "hide": [5], "marker": 6}]),
         S(["Walk along a floor number line from 0.", "Count each step: 1 to 6. Stop on 6."], ["Point to 0 on the line.", "Count along to 6. Ring it."], "“Count from 0. Each number has its own place.”", [NL(6)]),
         S(["Put 7 counters in a row.", "Take 2 into a cup. Count the rest: 5."], ["Draw 7 dots.", "Cross out 2. Count the rest: 5."], "“The crossed out ones are gone. Count what is left.”",
           [{"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}]),
@@ -328,12 +328,12 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count forwards to 30.", steps=["Read 27, 28, 29.", "After 29 comes a new ten: 30.", "Write 30."],
         point="After 9 ones we make a new ten: 2 tens and 9, then 3 tens.", ell="Frame: “After 29 comes 30.”", tier2="Count on along a hundred square from 27.",
         watch="Writing 20 or 210. Response: “2 tens and 9 ones, 1 more makes 3 tens.”", tools=[{"k": "numbertrack", "from": 26, "to": 31, "hide": [30], "marker": 29}],
-        support=S(["Show 2 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 3 tens: 30."], ["Draw the track 27, 28, 29, ___.", "Hop on 1: 30."], "“1 more than 29 is 30.”",
+        support=S(["Show 2 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 3 tens: 30."], ["Draw the track 27, 28, 29, ___.", "Jump on 1: 30."], "“1 more than 29 is 30.”",
                   [{"k": "bundles", "tens": 2, "ones": 9}, {"k": "hundred", "window": [21, 40], "shade": [29]}])),
     _gd(intro="In this box we read a number line in tens.", steps=["Count the tens along the line: 10, 20, 30.", "Stop at the arrow.", "Write 30."],
         point="Each mark is 1 more ten: 0, 10, 20, 30.", ell="Frame: “The arrow is on 30.”", tier2="Count bundles of 10 straws: 10, 20, 30.",
         watch="Writing 3. Response: “Each mark is 10. Count in tens.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 30, "show": "?"}]}],
-        support=S(["Lay 3 bundles of 10 straws in a line.", "Count in tens: 10, 20, 30."], ["Draw a line with marks 0, 10, 20, 30.", "Hop 3 tens from 0: 30."], "“3 tens is 30.”",
+        support=S(["Lay 3 bundles of 10 straws in a line.", "Count in tens: 10, 20, 30."], ["Draw a line with marks 0, 10, 20, 30.", "Jump 3 tens from 0: 30."], "“3 tens is 30.”",
                   [{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, ""], [10, 20, ""], [20, 30, ""]]}])),
 ]
 

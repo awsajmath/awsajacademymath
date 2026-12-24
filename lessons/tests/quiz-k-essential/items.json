@@ -80,20 +80,22 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "1 space is empty. How many counters?",
-       "form_prompt": "1 space is empty. How many counters? There are ___ counters.",
+       "prompt": "2 spaces are empty. How many counters?",
+       "form_prompt": "2 spaces are empty in the ten frame. How many counters? There are ___ counters.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "8",
        "accept": [
-        "8"
+        "8",
+        "eight",
+        "8 counters"
        ],
        "paper_answer": "8",
        "answer_full": "8",
        "points": 1,
-       "help": "1 space is empty. How many counters?",
-       "read_aloud": "1 space is empty. How many counters?",
+       "help": "2 spaces are empty. How many counters?",
+       "read_aloud": "2 spaces are empty. How many counters?",
        "model_boxes": false,
        "answer_line": "There are ___ counters.",
        "scoring": "auto",
@@ -1263,13 +1265,15 @@
         "K.CC.A.2"
        ],
        "prompt": "Count on. Then count back. Fill in the tracks.",
-       "form_prompt": "Count on. Then count back. Fill in the tracks.",
+       "form_prompt": "Count on. Then count back. Fill in the tracks. 10, 11, 12, (a) ___, (b) ___. 20, 19, (c) ___, (d) ___, (e) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13, 14",
+       "answer": "13; 14; 18; 17; 16",
        "accept": [
-        "13, 14"
+        "13; 14; 18; 17; 16",
+        "13, 14, 18, 17, 16",
+        "13, 14; 18, 17, 16"
        ],
        "paper_answer": "13, 14",
        "answer_full": "13, 14. 18, 17, 16.",
@@ -1534,25 +1538,22 @@
        "ccss": [
         "K.CC.C.7"
        ],
-       "prompt": "Circle the greater number. Use the number line.",
-       "form_prompt": "Circle the greater number. Use the number line.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "12",
-        "19"
-       ],
-       "answer": "19",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "19"
+        "1"
        ],
-       "paper_answer": "19",
-       "answer_full": "19",
+       "paper_answer": "2 is less than 3",
+       "answer_full": "2 is less than 3.",
        "points": 1,
-       "help": "Circle the greater number. Use the number line. Is it 12 or 19?",
-       "read_aloud": "Circle the greater number. Use the number line. Is it 12 or 19?",
+       "help": "Circle the words that fit.",
+       "read_aloud": "Circle the words that fit.",
        "model_boxes": false,
-       "answer_line": "12 19",
+       "answer_line": "2 is greater than less than 3.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1561,17 +1562,20 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "K_Compare_numbers_to_20",
-        "title": "Compare numbers to 20",
-        "url": "/lessons/k-compare-numbers-to-20/",
-        "slug": "k-compare-numbers-to-20",
-        "week": "W07",
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "slug": "k-compare-numbers",
+        "week": "W05",
         "problem": "You Do 4",
-        "helper": "line20"
+        "helper": "towers"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "4": "2",
+        "5": "3"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1583,25 +1587,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.C.6",
         "K.CC.C.7"
        ],
-       "prompt": "Write the numbers in order. Start with the smallest.",
-       "form_prompt": "Write the numbers in order. Start with the smallest. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the words.",
+       "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 12; 15",
+       "answer": "1",
        "accept": [
-        "8; 12; 15",
-        "8, 12, 15"
+        "1"
        ],
-       "paper_answer": "8, 12, 15",
-       "answer_full": "8, 12, 15",
+       "paper_answer": "1 is less than 3",
+       "answer_full": "1 is less than 3.",
        "points": 1,
-       "help": "Write the numbers in order. Start with the smallest.",
-       "read_aloud": "Write the numbers in order. Start with the smallest.",
+       "help": "Circle the words.",
+       "read_aloud": "Circle the words.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1 is less than greater than equal to 3.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1610,17 +1614,19 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "slug": "k-order-numbers-to-20",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "cards"
+        "id": "K_Less_than_greater_than_equal_to",
+        "title": "Less than, greater than, equal to",
+        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "slug": "k-less-than-greater-than-equal-to",
+        "week": "W05",
+        "problem": "You Do 4",
+        "helper": "towers_sym"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "4": "3"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1872,13 +1878,15 @@
         "K.CC.A.2"
        ],
        "prompt": "Count on. Then count back. Fill in the tracks.",
-       "form_prompt": "Count on. Then count back. Fill in the tracks.",
+       "form_prompt": "Count on. Then count back. Fill in the tracks. 10, 11, 12, (a) ___, (b) ___. 20, 19, (c) ___, (d) ___, (e) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13, 14",
+       "answer": "13; 14; 18; 17; 16",
        "accept": [
-        "13, 14"
+        "13; 14; 18; 17; 16",
+        "13, 14, 18, 17, 16",
+        "13, 14; 18, 17, 16"
        ],
        "paper_answer": "13, 14",
        "answer_full": "13, 14. 18, 17, 16.",
@@ -2106,23 +2114,22 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Complete the sentences.",
-       "form_prompt": "Complete the sentences. (a) ___ ones (b) ___ tens Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "How many straws?",
+       "form_prompt": "How many straws? ___ straws",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "20; 2",
+       "answer": "30",
        "accept": [
-        "20; 2",
-        "20, 2"
+        "30"
        ],
-       "paper_answer": "2 tens",
-       "answer_full": "20 ones · 2 tens",
+       "paper_answer": "30 straws",
+       "answer_full": "30 straws",
        "points": 1,
-       "help": "Complete the sentences. How many ones? How many tens?",
-       "read_aloud": "Complete the sentences. How many ones? How many tens?",
+       "help": "How many straws?",
+       "read_aloud": "How many straws?",
        "model_boxes": false,
-       "answer_line": "___ ones ___ tens",
+       "answer_line": "___ straws",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2136,11 +2143,11 @@
         "url": "/lessons/k-20-30-40-and-50/",
         "slug": "k-20-30-40-and-50",
         "week": "W09",
-        "problem": "You Do 5",
-        "helper": "tfn"
+        "problem": "You Do 4",
+        "helper": "bundles"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2991,28 +2998,25 @@
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Circle groups of ten. Circle the number.",
-       "form_prompt": "Circle groups of ten. Circle the number.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 207",
-        "b) 27",
-        "c) 72"
-       ],
-       "answer": "b) 27",
+       "prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. How many counters are in the next frame? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
        "accept": [
-        "b) 27",
-        "b",
-        "27"
+        "8",
+        "eight",
+        "8 counters",
+        "8 ones"
        ],
-       "paper_answer": "b) 27",
-       "answer_full": "b) 27",
+       "paper_answer": "10 counters in the first frame and 8 in the second frame",
+       "answer_full": "10 counters in the first frame and 8 in the second frame",
        "points": 1,
-       "help": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
-       "read_aloud": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
+       "help": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "read_aloud": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
        "model_boxes": false,
-       "answer_line": "a) 207 b) 27 c) 72",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3021,16 +3025,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "W12",
-        "problem": "You Do 6",
-        "helper": "rows10"
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "slug": "k-understand-17-18-and-19",
+        "week": "W11",
+        "problem": "You Do 8",
+        "helper": "teen_v"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3063,9 +3067,12 @@
         "56",
         "100"
        ],
-       "answer": "59, 84, 60, 100",
+       "answer": "59; 84; 60; 100",
        "accept": [
-        "59, 84, 60, 100"
+        "59",
+        "84",
+        "60",
+        "100"
        ],
        "paper_answer": "59, 84, 60, 100",
        "answer_full": "59, 84, 60, 100",
@@ -3093,7 +3100,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-k-essential-w12-3",
@@ -3340,13 +3348,14 @@
         "K.CC.B.5"
        ],
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Cookies: (a) ___ Stars: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "cookies 8, stars 3, total 11",
+       "answer": "8; 3; 11",
        "accept": [
-        "cookies 8, stars 3, total 11"
+        "8; 3; 11",
+        "8, 3, 11"
        ],
        "paper_answer": "cookies 8, stars 3, total 11",
        "answer_full": "cookies 8, stars 3, total 11",
@@ -3395,40 +3404,37 @@
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Each rod is 10 cubes. Count the cubes.",
-       "form_prompt": "Each rod is 10 cubes. Count the cubes. ___ in all",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 10 + ___ = 15",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35",
+       "answer": "5",
        "accept": [
-        "35"
+        "5"
        ],
-       "paper_answer": "35",
-       "answer_full": "35",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Each rod is 10 cubes. Count the cubes. How many in all?",
-       "read_aloud": "Each rod is 10 cubes. Count the cubes. How many in all?",
+       "help": "Find the missing number. What number is missing in 10 plus box equals 15?",
+       "read_aloud": "Find the missing number. What number is missing in 10 plus box equals 15?",
        "model_boxes": false,
-       "answer_line": "___ in all",
+       "answer_line": "10 + ___ = 15",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-k-essential/w13.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "W12",
-        "problem": "You Do 7",
-        "helper": "rods"
+        "id": "K_Understand_14_15_and_16",
+        "title": "Understand 14, 15 and 16",
+        "url": "/lessons/k-understand-14-15-and-16/",
+        "slug": "k-understand-14-15-and-16",
+        "week": "W11",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3572,17 +3578,16 @@
         "K.MD.A.2"
        ],
        "prompt": "Circle the word.",
-       "form_prompt": "Circle the word.",
+       "form_prompt": "Circle the word. A is ___ than B.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "longer",
         "shorter"
        ],
-       "answer": "A is shorter than B",
+       "answer": "shorter",
        "accept": [
-        "A is shorter than B",
-        "a is shorter than b"
+        "shorter"
        ],
        "paper_answer": "A is shorter than B",
        "answer_full": "A is shorter than B. (B is longer than A.)",
@@ -3632,9 +3637,9 @@
         "clip",
         "book"
        ],
-       "answer": "the book",
+       "answer": "book",
        "accept": [
-        "the book"
+        "book"
        ],
        "paper_answer": "the book",
        "answer_full": "the book",
@@ -3679,28 +3684,23 @@
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Circle groups of ten. Circle the number.",
-       "form_prompt": "Circle groups of ten. Circle the number.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 207",
-        "b) 27",
-        "c) 72"
-       ],
-       "answer": "b) 27",
+       "prompt": "Count the tens. Count the ones. Complete.",
+       "form_prompt": "Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 6",
        "accept": [
-        "b) 27",
-        "b",
-        "27"
+        "1; 6",
+        "1, 6"
        ],
-       "paper_answer": "b) 27",
-       "answer_full": "b) 27",
+       "paper_answer": "1 ten and 6 ones",
+       "answer_full": "1 ten and 6 ones (16)",
        "points": 1,
-       "help": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
-       "read_aloud": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
+       "help": "Count the tens. Count the ones. Complete.",
+       "read_aloud": "Count the tens. Count the ones. Complete.",
        "model_boxes": false,
-       "answer_line": "a) 207 b) 27 c) 72",
+       "answer_line": "___ ten and ___ ones",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3709,16 +3709,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "W12",
-        "problem": "You Do 6",
-        "helper": "rows10"
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "slug": "k-groups-of-tens-and-ones",
+        "week": "W13",
+        "problem": "You Do 3",
+        "helper": "tens_ones"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3963,9 +3963,9 @@
         "tree",
         "Ali"
        ],
-       "answer": "the tree",
+       "answer": "tree",
        "accept": [
-        "the tree"
+        "tree"
        ],
        "paper_answer": "the tree",
        "answer_full": "the tree",
@@ -4233,17 +4233,16 @@
         "K.MD.A.2"
        ],
        "prompt": "Circle the word.",
-       "form_prompt": "Circle the word.",
+       "form_prompt": "Circle the word. A is ___ than B.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "longer",
         "shorter"
        ],
-       "answer": "A is shorter than B",
+       "answer": "shorter",
        "accept": [
-        "A is shorter than B",
-        "a is shorter than b"
+        "shorter"
        ],
        "paper_answer": "A is shorter than B",
        "answer_full": "A is shorter than B. (B is longer than A.)",
@@ -4286,24 +4285,25 @@
         "lesson": "K_Count_by_making_groups_of_tens"
        },
        "ccss": [
+        "K.CC.A.3",
         "K.NBT.A.1"
        ],
-       "prompt": "Each rod is 10 cubes. Count the cubes.",
-       "form_prompt": "Each rod is 10 cubes. Count the cubes. ___ in all",
+       "prompt": "How many tens?",
+       "form_prompt": "How many tens? ___ tens",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35",
+       "answer": "2",
        "accept": [
-        "35"
+        "2"
        ],
-       "paper_answer": "35",
-       "answer_full": "35",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Each rod is 10 cubes. Count the cubes. How many in all?",
-       "read_aloud": "Each rod is 10 cubes. Count the cubes. How many in all?",
+       "help": "How many tens?",
+       "read_aloud": "How many tens?",
        "model_boxes": false,
-       "answer_line": "___ in all",
+       "answer_line": "___ tens",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4312,16 +4312,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "W12",
-        "problem": "You Do 7",
-        "helper": "rods"
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "slug": "k-understand-20",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "pencil_packs"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4409,24 +4409,29 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "K.MD.A.2"
        ],
-       "prompt": "Complete the sentence. Circle the turn.",
-       "form_prompt": "Complete the sentence. Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "prompt": "Circle the container with the greatest capacity.",
+       "form_prompt": "Circle the container with the greatest capacity.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B",
        "accept": [
-        "1"
+        "B",
+        "b"
        ],
-       "paper_answer": "quarter turn",
-       "answer_full": "quarter turn",
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Complete the sentence. Circle the turn.",
-       "read_aloud": "Complete the sentence. Circle the turn.",
+       "help": "Circle the container with the greatest capacity. Is it A, B or C?",
+       "read_aloud": "Circle the container with the greatest capacity. Is it A, B or C?",
        "model_boxes": false,
-       "answer_line": "This is a quarter turn half turn .",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4435,16 +4440,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Describe_turns",
-        "title": "Describe turns",
-        "url": "/lessons/k-describe-turns/",
-        "slug": "k-describe-turns",
-        "week": "W17",
-        "problem": "Exit ticket 2",
-        "helper": "T_"
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
+        "slug": "k-compare-capacity",
+        "week": "W16",
+        "problem": "You Do 6",
+        "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4651,12 +4656,22 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it. Which square is the triangle in? Count from the left. Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "4",
        "accept": [
+        "4",
+        "four",
+        "4th",
+        "fourth",
+        "the 4th",
+        "square 4",
+        "4th square",
+        "the 4th square",
+        "fourth square",
+        "the fourth square",
         "a triangle in the 4th square"
        ],
        "paper_answer": "a triangle in the 4th square",
@@ -4758,8 +4773,8 @@
        "paper_answer": "above",
        "answer_full": "above",
        "points": 1,
-       "help": "The yellow cube is the green cube. Circle the word.",
-       "read_aloud": "The yellow cube is the green cube. Circle the word.",
+       "help": "The yellow cube is blank the green cube. Circle the word.",
+       "read_aloud": "The yellow cube is blank the green cube. Circle the word.",
        "model_boxes": false,
        "answer_line": "above below",
        "scoring": "auto",
@@ -4855,17 +4870,16 @@
         "K.MD.A.2"
        ],
        "prompt": "Circle the word.",
-       "form_prompt": "Circle the word.",
+       "form_prompt": "Circle the word. A is ___ than B.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "longer",
         "shorter"
        ],
-       "answer": "A is shorter than B",
+       "answer": "shorter",
        "accept": [
-        "A is shorter than B",
-        "a is shorter than b"
+        "shorter"
        ],
        "paper_answer": "A is shorter than B",
        "answer_full": "A is shorter than B. (B is longer than A.)",
@@ -5137,14 +5151,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Complete the sentence.",
-       "form_prompt": "Complete the sentence. 9 = ___ + 4 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Complete the sentence. 9 = ___ + 4",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 5",
+       "answer": "5",
        "accept": [
-        "5; 5",
-        "5, 5"
+        "5"
        ],
        "paper_answer": "5",
        "answer_full": "5. 9 = 5 + 4 (9 is the whole)",
@@ -5193,13 +5206,13 @@
         "K.G.A.1"
        ],
        "prompt": "Color the top cube red. Color the bottom cube blue.",
-       "form_prompt": "Color the top cube red. Color the bottom cube blue. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the top cube red. Color the bottom cube blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "top cube red, bottom cube blue",
        "answer_full": "top cube red, bottom cube blue",
@@ -5415,13 +5428,13 @@
         "K.G.B.6"
        ],
        "prompt": "Draw 1 line. Make 2 rectangles.",
-       "form_prompt": "Draw 1 line. Make 2 rectangles. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Make 2 rectangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "a line across the middle",
        "answer_full": "a line across the middle (or down the middle)",
@@ -5467,12 +5480,22 @@
         "K.G.A.1"
        ],
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 4th square",
+       "answer": "4",
        "accept": [
+        "4",
+        "four",
+        "4th",
+        "fourth",
+        "the 4th",
+        "square 4",
+        "4th square",
+        "the 4th square",
+        "fourth square",
+        "the fourth square",
         "a dot in the 4th square"
        ],
        "paper_answer": "a dot in the 4th square",
@@ -5644,41 +5667,39 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1",
         "K.OA.A.3"
        ],
-       "prompt": "The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
-       "form_prompt": "The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Complete the bonds to 2.",
+       "form_prompt": "Complete the bonds to 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "No",
+       "answer": "1",
        "accept": [
-        "No",
-        "no"
+        "1"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 5 is the whole. 5 = 3 + 2",
+       "paper_answer": "2 + 0, 1 + 1, 0 + 2",
+       "answer_full": "2 + 0, 1 + 1, 0 + 2",
        "points": 1,
-       "help": "The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
-       "read_aloud": "The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
+       "help": "Complete the bonds to 2.",
+       "read_aloud": "Complete the bonds to 2.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "K_Fact_families_addition_facts",
-        "title": "Fact families - addition facts",
-        "url": "/lessons/k-fact-families-addition-facts/",
-        "slug": "k-fact-families-addition-facts",
+        "id": "K_Systematic_number_bonds_within_10",
+        "title": "Systematic number bonds within 10",
+        "url": "/lessons/k-systematic-number-bonds-within-10/",
+        "slug": "k-systematic-number-bonds-within-10",
         "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "ladder"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5694,13 +5715,16 @@
         "K.OA.A.3"
        ],
        "prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no.",
-       "form_prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. Yes No 3 + 1 = ___",
+       "form_prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Type yes or no. (a) ___ 3 + 1 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "No; 4",
        "accept": [
-        "4"
+        "No; 4",
+        "no; 4",
+        "No, 4",
+        "no, 4"
        ],
        "paper_answer": "No",
        "answer_full": "No. 3 + 1 = 4, not 3. A bond to 3 is e.g. 2 + 1",
@@ -5861,8 +5885,8 @@
        "paper_answer": "above",
        "answer_full": "above",
        "points": 1,
-       "help": "Look at the heart. Circle the word. The heart is the square.",
-       "read_aloud": "Look at the heart. Circle the word. The heart is the square.",
+       "help": "Look at the heart. Circle the word. The heart is blank the square.",
+       "read_aloud": "Look at the heart. Circle the word. The heart is blank the square.",
        "model_boxes": false,
        "answer_line": "above behind",
        "scoring": "auto",
@@ -5954,7 +5978,7 @@
         "K.OA.A.4"
        ],
        "prompt": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have?",
-       "form_prompt": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have? Mo has ___ sweets.",
+       "form_prompt": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have? Mo has ___ candies.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -6005,13 +6029,17 @@
         "K.OA.A.1"
        ],
        "prompt": "The parts are 3 and 6. Write the whole in the top circle.",
-       "form_prompt": "The parts are 3 and 6. Write the whole in the top circle.",
+       "form_prompt": "The parts are 3 and 6. Write the whole in the top circle. Type the whole.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "9 in the top circle",
+       "answer": "9",
        "accept": [
-        "9 in the top circle"
+        "9",
+        "nine",
+        "9 in the top circle",
+        "3 + 6 = 9",
+        "6 + 3 = 9"
        ],
        "paper_answer": "9 in the top circle",
        "answer_full": "9 in the top circle. 3 + 6 = 9",
@@ -6065,10 +6093,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 1; 3; and 1; 2; 3",
+       "answer": "2; 1; 3; 1; 2; 3",
        "accept": [
-        "2; 1; 3; and 1; 2; 3",
-        "2, 1, 3, and 1, 2, 3"
+        "2; 1; 3; 1; 2; 3",
+        "1; 2; 3; 2; 1; 3",
+        "2, 1, 3, 1, 2, 3",
+        "1, 2, 3, 2, 1, 3"
        ],
        "paper_answer": "2 + 1 = 3 and 1 + 2 = 3",
        "answer_full": "2 + 1 = 3 and 1 + 2 = 3",
@@ -6446,14 +6476,18 @@
         "K.OA.A.2"
        ],
        "prompt": "5 children are on a bus. Then 3 more get on. How many now?",
-       "form_prompt": "5 children are on a bus. Then 3 more get on. How many now? (a) ___ + (b) ___ = (c) ___ children Type the answers in order, with a ; between them.",
+       "form_prompt": "5 children are on a bus. Then 3 more get on. How many now? (a) ___ + (b) ___ = (c) ___ children. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 3; 8. 8",
+       "answer": "5; 3; 8",
        "accept": [
-        "5; 3; 8. 8",
-        "5, 3, 8. 8"
+        "5; 3; 8",
+        "5, 3, 8",
+        "3; 5; 8",
+        "3, 5, 8",
+        "5 + 3 = 8",
+        "3 + 5 = 8"
        ],
        "paper_answer": "8 children now",
        "answer_full": "5 + 3 = 8. 8 children now",
@@ -6498,14 +6532,13 @@
         "K.OA.A.3"
        ],
        "prompt": "The whole is 5. One part is 2. Find the other part.",
-       "form_prompt": "The whole is 5. One part is 2. Find the other part. If the whole is 5 and 2 is a part, then the other part is ___ . Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "The whole is 5. One part is 2. Find the other part. If the whole is 5 and 2 is a part, then the other part is ___ .",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 5",
+       "answer": "3",
        "accept": [
-        "3; 5",
-        "3, 5"
+        "3"
        ],
        "paper_answer": "3",
        "answer_full": "3. 2 + 3 = 5",
@@ -6723,13 +6756,14 @@
         "K.OA.A.1"
        ],
        "prompt": "2 sheep and 6 cows. Finish the facts.",
-       "form_prompt": "2 sheep and 6 cows. Finish the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "2 sheep and 6 cows. Finish the facts. 2 + 6 = (a) ___ 8 − 2 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "8; 6",
        "accept": [
-        "1"
+        "8; 6",
+        "8, 6"
        ],
        "paper_answer": "2 + 6 = 8, 8 − 2 = 6",
        "answer_full": "2 + 6 = 8, 8 − 2 = 6",
@@ -6884,10 +6918,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 2; 1; and 3; 1; 2",
+       "answer": "3; 2; 1; 3; 1; 2",
        "accept": [
-        "3; 2; 1; and 3; 1; 2",
-        "3, 2, 1, and 3, 1, 2"
+        "3; 2; 1; 3; 1; 2",
+        "3; 1; 2; 3; 2; 1",
+        "3, 2, 1, 3, 1, 2",
+        "3, 1, 2, 3, 2, 1"
        ],
        "paper_answer": "3 = 2 + 1 and 3 = 1 + 2",
        "answer_full": "3 = 2 + 1 and 3 = 1 + 2",
@@ -6941,7 +6977,7 @@
       {
        "slug": "k-subtraction-take-away-cross-out-how-many-left",
        "id": "K_Subtraction_take_away_cross_out",
-       "title": "Subtraction - take away cross out (How many left )"
+       "title": "Subtraction - take away cross out (How many left)"
       },
       {
        "slug": "k-add-or-subtract-1-or-2",
@@ -7003,7 +7039,7 @@
        },
        "source_lesson": {
         "id": "K_Subtraction_take_away_cross_out",
-        "title": "Subtraction - take away cross out (How many left )",
+        "title": "Subtraction - take away cross out (How many left)",
         "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
         "slug": "k-subtraction-take-away-cross-out-how-many-left",
         "week": "W27",
@@ -7086,13 +7122,14 @@
         "K.OA.A.1"
        ],
        "prompt": "Finish the facts.",
-       "form_prompt": "Finish the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Finish the facts. (a) ___ = 3 + 6 (b) ___ = 9 − 3 Type the answers in order, with a ; between them.",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "9; 6",
        "accept": [
-        "1"
+        "9; 6",
+        "9, 6"
        ],
        "paper_answer": "9 = 3 + 6, 6 = 9 − 3",
        "answer_full": "9 = 3 + 6, 6 = 9 − 3",
@@ -7145,10 +7182,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 white, 2 brown. 7 bears in all. 5; 2; 7",
+       "answer": "5; 2; 7",
        "accept": [
-        "5 white, 2 brown. 7 bears in all. 5; 2; 7",
-        "5 white, 2 brown. 7 bears in all. 5, 2, 7"
+        "5; 2; 7",
+        "5, 2, 7",
+        "2; 5; 7",
+        "2, 5, 7",
+        "5 + 2 = 7",
+        "2 + 5 = 7"
        ],
        "paper_answer": "5 white, 2 brown",
        "answer_full": "5 white, 2 brown. 7 bears in all. 5 + 2 = 7",
@@ -7157,7 +7198,7 @@
        "read_aloud": "How many bears in all? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -7470,7 +7511,7 @@
        },
        "source_lesson": {
         "id": "K_Subtraction_take_away_cross_out",
-        "title": "Subtraction - take away cross out (How many left )",
+        "title": "Subtraction - take away cross out (How many left)",
         "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
         "slug": "k-subtraction-take-away-cross-out-how-many-left",
         "week": "W27",
@@ -7502,13 +7543,13 @@
         "K.OA.A.3"
        ],
        "prompt": "Complete the number sentence.",
-       "form_prompt": "Complete the number sentence. 3 + ___ = 7 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Complete the number sentence. 3 + ___ = 7",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
+       "answer": "4",
        "accept": [
-        "4. 3 + 4 = 7, the bond to 7 for 3 is 4"
+        "4"
        ],
        "paper_answer": "4",
        "answer_full": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",

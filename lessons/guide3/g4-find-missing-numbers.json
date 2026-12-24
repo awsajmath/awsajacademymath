@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Find both totals and compare them.",
-   "ask": "Is Nasser right?",
+   "ask": "Is Maryam right?",
    "look_for": {
-    "right": "No. 46 + 73 = 119, not 121. It is 46 + 75.",
-    "mistake": "Agrees with Nasser: moves both numbers down 1."
+    "right": "No. 62 + 45 = 107, not 113. It is 62 + 51.",
+    "mistake": "Agrees with Maryam: moves both numbers down 3."
    }
   },
   {

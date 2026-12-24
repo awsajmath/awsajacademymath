@@ -7,7 +7,7 @@
   "78687afe30": "The 2 *parts* / make the whole. | 5 and [4] make 9.",
   "f0035b00ac": "I count / only the ones *left*. | There are [4] left.",
   "995a93e017": "The *last number* / tells how many. | There are [9] counters.",
-  "a6d99c8ea7": "+ is add. / − is *take away*. / = is equal to. | I circle [−].",
+  "a6d99c8ea7": "+ is add. / [−] is *take away*. / = is equal to. | I circle [−].",
   "f4eda0f862": "Start with the *whole*. / The whole goes first. | Take away means / move [some away].",
   "d0e55f0678": "First 5. / Then 3 *flew away*. | 5 − 3 = [2]. / [2] birds are left.",
   "1c6ad5371b": "Cross out 2. / Count the ones *left*. | 7 − 2 = [5].",
@@ -21,10 +21,12 @@
   "8eadf3bda8": "The − sign means / *take away*. | 5 take away 4 / is [1]. / 5 − 4 = [1].",
   "fda7e995a6": "Take away *all*: / none are left. | 4 − 4 = [0].",
   "afa9fd406c": "*Equal* means / the same amount. | 7 take away 4 / is [3]. / [3] = 7 − 4.",
-  "90f77d21cf": "2 and 1 make 3. / *3 were taken away*. | 9 − 3 = [6]. / [6] balloons are left.",
+  "90f77d21cf": "2 and 1 make [3]. / [3] were taken away. | 9 − [3] = [6]. / [6] balloons are left.",
   "87bd4664c3": "The *whole* goes first. / 7 is the whole. | 7 − 3 = [4]. / I circle [False].",
   "75e87435bd": "The *whole* goes first. / 8 is the whole. | 8 − 3 = [5]. / I circle [No].",
   "3765ad133a": "First 9. / Then 2 *fall down*. | 9 − 2 = [7]. / [7] apples are left.",
-  "fe52b7d469": "Both have *1 ten*. / 3 ones is less / than 6 ones. | [13] is less than 16."
+  "fe52b7d469": "Both have *1 ten*. / [3] ones is less / than [6] ones. | [13] is less than 16.",
+  "e680029ddb": "2 and 4 make 6. / *6 were taken away*. | 9 − 6 = [3]. / [3] candies are left.",
+  "8713db39e4": "First 10. / Then 6 *got off*. | 10 − 6 = [4]."
  }
 }

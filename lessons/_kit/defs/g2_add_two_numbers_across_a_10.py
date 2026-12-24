@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use a 2-digit addition first (28 + 43) with base 10, then go back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a chart on the tables. Plain additions are on grid paper: one digit in each square, the small 1 under the tens.</p>
 <h4>Skip if overloaded</h4><p>Protect: one exchange in the ones, built then written, and Asma's mistake. Leave the ★★★ missing digits and the two-step problem until the exchange is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>136 + 457 = 593. Shows: exchanges 13 ones and adds the new ten.</li><li>28 + 43 = 71, yes. Shows: knows the ones make 11, so we exchange.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>136 + 457 = 593. Shows: exchanges 13 ones and adds the new ten.</li></ul>
 <h4>Show call</h4><p>Show Nasser's 239 + 145 = 374. “What did Nasser forget? What is the answer?” (the exchanged ten: 384.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“10 ones is the same as 1 ten, so I exchange.” “I write the 1 under the tens and add it.”</p><h4>Support</h4><p>Base 10, place value counters and a place value chart.</p>""",
@@ -351,10 +351,10 @@ close_gaps(L, {
          watch="Writing 12. Response: “Count on from 8: 9, 10, 11, 12, 13.”", tools=[TF(8, 5)],
          support=S(["Put 8 and 5 counters in 2 ten frames.", "Move 2 over: 10 and 3."], ["Draw 2 ten frames. Move 2 dots."], "“8 and 2 make 10.”", [TF(8, 5)])),
     dict(intro="In this box we say how many minutes in half an hour.", steps=["1 hour is 60 minutes.", "Half of 60 is 30.", "Write 30."],
-         point="The long hand goes half way round in half an hour: 30 minutes.", ell="Frame: “Half an hour is ___ minutes.”", tier2="Count in 5s from 12 to 6 on a clock.",
+         point="The long hand goes half way around in half an hour: 30 minutes.", ell="Frame: “Half an hour is ___ minutes.”", tier2="Count in 5s from 12 to 6 on a clock.",
          watch="Writing 50 or 15. Response: “Count in 5s to the 6.”", tools=[CLK("3:00", "3:30")],
          support=S(["Set a clock to 3:00. Move the long hand to 6.", "Count in 5s: 30."], ["Draw a clock. Shade from 12 to 6: half."],
-                   "“Half way round is 30 minutes.”", [CLK("3:00", "3:30")])),
+                   "“Half way around is 30 minutes.”", [CLK("3:00", "3:30")])),
     dict(intro="In this box we compare 452 and 425.", steps=["Hundreds: 4 and 4, the same.", "Tens: 5 and 2. 5 is more.", "452 > 425."],
          point="Same hundreds, so compare the tens.", ell="Frame: “452 is greater than 425.”", tier2="Build both with base 10.",
          watch="Writing < because 5 ones is more than 2. Response: “Compare the tens first.”", tools=[PV(452), PV(425)],

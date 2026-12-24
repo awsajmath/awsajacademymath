@@ -80,9 +80,9 @@
   "steps": [
    "The whole circle is all 100 children, in 5 equal parts.",
    "1 TV is 3 of the 5 parts: 3/5 of 100.",
-   "Find 1 part first: 100 ÷ 5 = 20.",
-   "3 parts: 3 × 20 = 60.",
-   "So 60 children have 1 TV."
+   "Find 1 part: 100 ÷ 5 = 20.",
+   "Multiply 1 part by 3: 3 × 20.",
+   "So 3 × 20 = 60. The 1 TV part is 60 children."
   ],
   "why": "1 fifth of 100 is 20, and 3 fifths is 3 times that.",
   "say": [
@@ -91,21 +91,22 @@
    "60 children have 1 TV."
   ],
   "answer": "3/5 of 100 = 60 children",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "own", "h": 230}, {"k": "eq", "rows": ["5 equal parts = 100 children"]}], [{"k": "pie", "pies": [{"parts": [[1, "1 TV", "b"], [1, "1 TV", "b"], [1, "1 TV", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "eq", "rows": ["1 TV: 3/5 of 100"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "20", "o"], [1, "20", "g"]]}]}, {"k": "eq", "rows": ["100 ÷ 5 = 20"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "eq", "rows": ["3 × 20 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "gk", "p": [["eq", "1 TV: 3 × 20 = {b:60} children", 36]]}]]
  },
  "ido-2": {
   "goal": "We find: how many chose mango or apple.",
   "steps": [
    "The whole circle is all 56 children, in 8 equal parts.",
-   "Mango is 4 parts and apple is 1 part: 5 parts.",
-   "Find 1 part first: 56 ÷ 8 = 7.",
-   "5 parts: 5 × 7 = 35.",
-   "So 5/8 of 56 = 35. 35 children chose mango or apple."
+   "Mango is 4 parts and apple is 1 part. Together they are 5 parts: 5/8 of 56.",
+   "Find 1 part: 56 ÷ 8 = 7.",
+   "Multiply 1 part by 5: 5 × 7.",
+   "So 5 × 7 = 35. 35 children chose mango or apple."
   ],
-  "why": "Mango or apple means we add their parts: 5 of the 8 parts.",
+  "why": "The mango and apple parts together are 5 of the 8 parts. Each part is 7 children.",
   "say": [
-   "Mango or apple: add.",
-   "56 ÷ 8 = 7.",
+   "Mango and apple are 5 parts.",
+   "1 part is 56 ÷ 8 = 7.",
    "5 × 7 = 35."
   ],
   "answer": "5/8 of 56 = 35 children"
@@ -114,8 +115,8 @@
   "goal": "We find: what fraction of the circle is blue.",
   "steps": [
    "Count all the equal parts: 5.",
-   "Count the blue parts: 2.",
-   "So blue is 2/5 of the circle."
+   "Find the blue part. Count its equal parts.",
+   "So 2 of the 5 parts are blue. Blue is 2/5 of the circle."
   ],
   "why": "The bottom number is all the equal parts; the top number is the blue parts.",
   "say": [
@@ -129,62 +130,71 @@
  "wedo-0": {
   "goal": "We find: how many trees there are altogether.",
   "steps": [
-   "The circle has 6 equal parts.",
-   "Palm is 1 part: 5 trees.",
-   "Every part is 5 trees: 6 × 5 = 30.",
-   "So there are 30 trees altogether."
+   "Read the story two times.",
+   "Circle 5 palm trees.",
+   "The circle has 6 equal parts. Palm is 1 part: 5 trees.",
+   "Every part is worth the same.",
+   "Multiply: 6 × 5.",
+   "So 6 × 5 = 30. There are 30 trees altogether."
   ],
   "why": "All 6 parts are equal, so each part is 5 trees.",
   "say": [
    "Palm is 1 part.",
-   "1 part is 5.",
+   "1 part is 5 trees.",
    "6 × 5 = 30."
   ],
   "answer": "Altogether: 30 trees",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "story", "nums": ["5 palm trees"], "q": "How many trees are there altogether?"}, 2, {"k": "pie", "pies": [{"parts": [[1, "5", "y"], [1, "5", "g"], [1, "5", "g"], [1, "5", "g"], [1, "5", "b"], [1, "5", "b"]]}]}, [{"k": "pie", "pies": [{"parts": [[1, "5", "y"], [1, "5", "g"], [1, "5", "g"], [1, "5", "g"], [1, "5", "b"], [1, "5", "b"]]}]}, {"k": "eq", "rows": ["6 × 5 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "5", "y"], [1, "5", "g"], [1, "5", "g"], [1, "5", "g"], [1, "5", "b"], [1, "5", "b"]]}]}, {"k": "eq", "rows": ["6 × 5 = 30"]}]],
+  "seePics": [-1, {"k": "story", "nums": ["5 palm trees"], "q": "How many trees are there altogether?"}, -1, {"k": "pie", "pies": [{"parts": [[1, "5", "y"], [1, "5", "g"], [1, "5", "g"], [1, "5", "g"], [1, "5", "b"], [1, "5", "b"]]}]}, [{"k": "pie", "pies": [{"parts": [[1, "5", "y"], [1, "5", "g"], [1, "5", "g"], [1, "5", "g"], [1, "5", "b"], [1, "5", "b"]]}]}, {"k": "eq", "rows": ["6 × 5 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "5", "y"], [1, "5", "g"], [1, "5", "g"], [1, "5", "g"], [1, "5", "b"], [1, "5", "b"]]}]}, {"k": "eq", "rows": ["6 × 5 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: what fraction did NOT choose lemon.",
   "steps": [
-   "The circle is cut into 8 equal parts.",
-   "Lemon is 1 part.",
-   "Not lemon is all the other parts: 8 − 1 = 7.",
-   "So 7/8 did NOT choose lemon."
+   "The circle is cut into 8 equal parts. Each part is 1/8.",
+   "Lemon is 1 part. All the other parts are NOT lemon.",
+   "Count the other parts: 8 − 1 = 7.",
+   "Write that number over all 8 parts.",
+   "So 7 of the 8 parts are NOT lemon: 8/8 − 1/8 = 7/8."
   ],
   "why": "NOT lemon means all the parts that are not the lemon part.",
   "say": [
-   "8 parts in all.",
-   "1 is lemon.",
-   "7 eighths are not."
+   "There are 8 equal parts.",
+   "Lemon is 1 part.",
+   "7 eighths are not lemon."
   ],
   "answer": "7/8",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, [{"k": "pie", "pies": [{"parts": [[1, "1", "y"], [1, "2", "y"], [1, "3", "y"], [1, "4", "y"], [1, "5", "o"], [1, "6", "o"], [1, "7", "g"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6]}]}, {"k": "eq", "rows": ["8 − 1 = 7"]}], [{"k": "pie", "pies": [{"parts": [[1, "1", "y"], [1, "2", "y"], [1, "3", "y"], [1, "4", "y"], [1, "5", "o"], [1, "6", "o"], [1, "7", "g"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6]}]}, {"k": "eq", "rows": ["?/8"]}], [{"k": "pie", "pies": [{"parts": [[1, "1", "y"], [1, "2", "y"], [1, "3", "y"], [1, "4", "y"], [1, "5", "o"], [1, "6", "o"], [1, "7", "g"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6]}]}, {"k": "eq", "rows": ["8/8 − 1/8 = 7/8"]}]],
+  "seePics": [-1, -1, {"k": "pie", "pies": [{"parts": [[1, "1", "y"], [1, "2", "y"], [1, "3", "y"], [1, "4", "y"], [1, "5", "o"], [1, "6", "o"], [1, "?", "g"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6]}]}, [{"k": "pie", "pies": [{"parts": [[1, "1", "y"], [1, "2", "y"], [1, "3", "y"], [1, "4", "y"], [1, "5", "o"], [1, "6", "o"], [1, "7", "g"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6]}]}, {"k": "eq", "rows": ["?/8"]}], [{"k": "pie", "pies": [{"parts": [[1, "1", "y"], [1, "2", "y"], [1, "3", "y"], [1, "4", "y"], [1, "5", "o"], [1, "6", "o"], [1, "7", "g"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6]}]}, {"k": "eq", "rows": ["?/8"]}]]
  },
  "youdo-1": {
   "goal": "We find: what fraction of the children chose grapes.",
   "steps": [
-   "The circle is cut into 8 equal parts.",
-   "Grapes is 2 parts: 2/8.",
-   "2/8 is the same as 1/4.",
-   "So 2/8 (or 1/4) of the children chose grapes."
+   "The circle is cut into 8 equal parts. Each part is 1/8.",
+   "Find grapes in the key. Grapes has 2 parts: 1 + 1 = 2.",
+   "Write the grapes parts over all 8 parts.",
+   "So 2/8 of the children chose grapes. 2/8 = 1/4."
   ],
   "why": "The bottom number is all 8 parts, and the top number is the grapes parts.",
   "say": [
-   "8 equal parts.",
-   "2 are grapes.",
+   "There are 8 equal parts.",
+   "2 parts are grapes.",
    "2 eighths is 1 fourth."
   ],
   "answer": "2/8 = 1/4",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": []}, 1, [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["grapes: 2 parts", "all: 8 parts"]}], [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["2/8 = 1/4"]}]],
+  "seePics": [-1, -1, [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["? parts of 8"]}], [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["grapes: ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many people have 2 TVs.",
   "steps": [
    "The whole circle is all 1,200 people, in 10 equal parts.",
    "2 TVs is 3 of the 10 parts: 3/10 of 1,200.",
-   "Find 1 part first: 1,200 ÷ 10 = 120.",
-   "3 parts: 3 × 120 = 360.",
-   "So 360 people have 2 TVs."
+   "Find 1 part: 1,200 ÷ 10. That is 120.",
+   "Multiply 1 part by 3: 3 × 120.",
+   "So 3 × 120 = 360. The 2 TVs part is 360 people."
   ],
   "why": "1 tenth of 1,200 is 120, and 3 tenths is 3 times that.",
   "say": [
@@ -197,29 +207,33 @@
  "youdo-5": {
   "goal": "We find: what fraction have fewer than 3 TVs.",
   "steps": [
+   "The circle is cut into 10 equal parts. Each part is 1/10.",
    "Fewer than 3 TVs means 1 TV and 2 TVs.",
-   "1 TV is 2 parts. 2 TVs is 3 parts.",
-   "2 + 3 = 5. That is 5/10.",
-   "Divide the top and bottom by 5: 5/10 = 1/2.",
-   "So 1/2 of the people have fewer than 3 TVs."
+   "1 TV is 2 parts and 2 TVs is 3 parts: 2 + 3 = 5.",
+   "Write those parts over all 10 parts: 5/10.",
+   "Write it in its simplest form. Divide the top and the bottom by 5.",
+   "So fewer than 3 TVs: 5/10 = 1/2."
   ],
   "why": "We add the 2 sectors, then divide the top and bottom by the same number.",
   "say": [
-   "Fewer than 3: 1 or 2.",
-   "2 tenths and 3 tenths.",
+   "1 TV and 2 TVs.",
+   "2 parts and 3 parts.",
    "5 tenths is 1 half."
   ],
   "answer": "5/10 = 1/2",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["2 + 3 = 5"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["5 of 10 parts: 5/10"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["5 ÷ 5 = ?", "10 ÷ 5 = ?"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["5/10 = 1/2"]}]],
+  "seePics": [-1, -1, [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["? parts of 10"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["? parts of 10", "÷ top and bottom"]}], {"k": "eq", "rows": ["fewer than 3 TVs: ?"]}]
  },
  "youdo-7": {
   "goal": "We find: how many yellow counters there are.",
   "steps": [
-   "The circle has 6 equal parts.",
-   "Red is 2 parts: 30 counters.",
+   "Read the story two times.",
+   "Circle 30 red counters.",
+   "The circle has 6 equal parts. Red is 2 parts: 30 counters.",
    "Find 1 part: 30 ÷ 2 = 15.",
-   "Yellow is 3 parts: 3 × 15 = 45.",
-   "So there are 45 yellow counters."
+   "Every part is worth the same. Yellow is 3 parts: 3 × 15.",
+   "So 3 × 15 = 45. There are 45 yellow counters."
   ],
   "why": "Red tells us 2 parts, so we find 1 part, then 3 parts.",
   "say": [
@@ -228,6 +242,300 @@
    "3 × 15 = 45."
   ],
   "answer": "Yellow: 45 counters (1 part = 15)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "story", "nums": ["30 red"], "q": "How many yellow counters are there?"}, 2, [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["30 ÷ 2 = 15"]}], [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = 45"]}]],
+  "seePics": [-1, {"k": "story", "nums": ["30 red"], "q": "How many yellow counters are there?"}, -1, [{"k": "pie", "pies": [{"parts": [[1, "?", "r"], [1, "?", "r"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["30 ÷ 2 = ?"]}], -1, [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = ?"]}], {"k": "eq", "rows": ["yellow: ?"]}]
+ },
+ "warm-2": {
+  "goal": "We find: the missing angle on a straight line.",
+  "steps": [
+   "The 2 angles add to 180°.",
+   "One angle is 130°. Take it away from 180°.",
+   "So 180 − 130 = 50. The missing angle is 50°."
+  ],
+  "why": "Angles on a straight line add to 180°, a half turn.",
+  "say": [
+   "A straight line is 180°.",
+   "Take away 130."
+  ],
+  "answer": "130° + 50° = 180°.",
+  "pic": {
+   "fp": "hozz4o",
+   "see": [
+    ["2 angles make a straight line. A straight line is 180°.", {"k": "angle", "parts": [[130, "130°", "o"], [50, "?", "g"]], "turn": 180}],
+    ["Draw a bar for 180. One part is 130. The other part is missing.", [{"k": "angle", "parts": [[130, "130°", "o"], [50, "?", "g"]], "turn": 180}, {"k": "bar", "rows": [{"top": "180°", "parts": [[130, "130°", "o"], [50, "?", "g"]]}]}]],
+    ["So take 130 away from 180. Write the missing angle.", [{"k": "bar", "rows": [{"top": "180°", "parts": [[130, "130°", "o"], [50, "?", "g"]]}]}, {"k": "eq", "rows": ["180 − 130 = ?"]}]]
+   ]
+  },
+  "fill": ["50°", "50"]
+ },
+ "pre-2": {
+  "goal": "We decide: is the blue part more or less than half?",
+  "steps": [
+   "The circle has 8 equal parts.",
+   "Half of the parts: 8 ÷ 2 = 4.",
+   "Count the blue parts and compare with 4.",
+   "So 3 parts are blue. 3 < 4, and blue is less than half."
+  ],
+  "why": "Half of 8 parts is 4 parts. Compare the blue parts with 4.",
+  "say": [
+   "Half of 8 is 4.",
+   "3 parts are blue.",
+   "Blue is less than half."
+  ],
+  "answer": "The blue part is less than half. It is 3/8.",
+  "pic": {
+   "fp": "48fdgo",
+   "see": [
+    ["Look at the circle. All the parts are the same size. How many parts are there?", {"k": "own", "marks": []}],
+    ["There are 8 equal parts. The red line cuts the circle in half. 8 ÷ 2 = ?", {"k": "own", "marks": [["line", 88, 2, 88, 174, "r"]]}],
+    ["8 ÷ 2 = 4. Half of the circle is 4 parts. Now look at the blue parts.", {"k": "own", "marks": [["line", 88, 2, 88, 174, "r"], ["path", "M88,88 V8 A80,80 0 0 1 88,168 Z", "r"]]}],
+    ["So count the blue parts. Is it more or less than 4 parts? Circle one.", [{"k": "own", "marks": [["line", 88, 2, 88, 174, "r"], ["path", "M88,88 V8 A80,80 0 0 1 88,168 Z", "r"]], "h": 170}, {"k": "cards", "items": ["more than half", "less than half"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We decide: more or less than 1/2, and more or less than 1/4.",
+  "steps": [
+   "1/2 is one side of a line through the center.",
+   "Football goes past the half line. It is more than half.",
+   "1/4 is half of a half.",
+   "So swimming does not fill 1/4. Circle 1. More, 2. Less."
+  ],
+  "why": "We can compare parts of a circle with a half and a fourth. We do not need the numbers.",
+  "say": [
+   "Football goes past the half line.",
+   "It is more than half.",
+   "Swimming does not fill a fourth."
+  ],
+  "answer": "1. More than half chose football. 2. Less than a fourth chose swimming.",
+  "pic": {
+   "fp": "bz6xsg",
+   "make": [
+    ["Cut out a paper circle the same size as the chart. Fold it in half. Cut off 1 half.", {"k": "frac", "items": [[1, 2, "1/2"]], "as": "circle"}],
+    ["Put the half on the football part. The red shape is your paper. Does football go past it?", {"k": "own", "marks": [["path", "M148,148 V8 A140,140 0 0 1 148,288 Z", "r"]]}],
+    ["Fold the half again. Cut on the fold. Now you have 1 fourth.", {"k": "frac", "items": [[1, 4, "1/4"]], "as": "circle"}],
+    ["Put the fourth on the swimming part. Does swimming fill all of the red shape?", {"k": "own", "marks": [["path", "M148,148 V8 A140,140 0 0 0 8,148 Z", "r"]]}]
+   ],
+   "see": [
+    ["Look at the pie chart and the key. Blue is football. Green is swimming.", {"k": "own", "marks": []}],
+    ["Draw a line through the center. Each side of the line is 1 half.", {"k": "own", "marks": [["line", 148, 2, 148, 294, "r"]]}],
+    ["Football starts at the top. Follow the blue part around. Does it go past the half line?", {"k": "own", "marks": [["line", 148, 2, 148, 294, "r"], ["path", "M148,148 L148,8 A140,140 0 1 1 65.7,261.3 Z", "n"]]}],
+    ["Draw a second line through the center. Now there are 4 equal fourths.", {"k": "own", "marks": [["line", 148, 2, 148, 294, "r"], ["line", 2, 148, 294, 148, "r"]]}],
+    ["Swimming is in the top left fourth. Does it fill all of this fourth?", {"k": "own", "marks": [["line", 148, 2, 148, 294, "r"], ["line", 2, 148, 294, 148, "r"], ["path", "M148,148 V8 A140,140 0 0 0 8,148 Z", "r"]]}],
+    ["So circle More or Less for each sport.", [{"k": "own", "marks": [["line", 148, 2, 148, 294, "r"], ["line", 2, 148, 294, 148, "r"]], "h": 170}, {"k": "tab", "first": true, "head": ["sport", "compare with", "circle"], "rows": [["football", "1/2", "More  or  Less"], ["swimming", "1/4", "More  or  Less"]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: did more children choose football at School A?",
+  "steps": [
+   "Football is 3/8 of each chart.",
+   "School A: 64 ÷ 8 = 8.",
+   "3 × 8 = 24.",
+   "School B: 96 ÷ 8 = 12.",
+   "3 × 12 = 36.",
+   "So 24 < 36. More children chose football at School B. Circle False."
+  ],
+  "why": "The parts look the same, but School B has more children. 3/8 of a bigger number is more.",
+  "say": [
+   "School A: 24 children.",
+   "School B: 36 children.",
+   "The totals are different."
+  ],
+  "answer": "False. School A: 3/8 of 64 = 24. School B: 3/8 of 96 = 36.",
+  "pic": {
+   "fp": "ry0q67",
+   "make": [
+    ["School A: take 64 counters. Share them into 8 equal groups. How many are in 1 group?", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "?", "ring": []}, {"k": "eq", "rows": ["64 ÷ 8 = ?"]}]],
+    ["64 ÷ 8 = 8. Football is 3 of the 8 parts. Take 3 groups. How many counters?", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "8", "ring": [0, 1, 2]}, {"k": "eq", "rows": ["3 × 8 = ?"]}]],
+    ["3 × 8 = 24. School B: share 96 counters into 8 equal groups. How many in 1 group?", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "?", "ring": []}, {"k": "eq", "rows": ["96 ÷ 8 = ?"]}]],
+    ["96 ÷ 8 = 12. Take 3 groups for football. Is it more or less than 24?", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "12", "ring": [0, 1, 2]}, {"k": "eq", "rows": ["3 × 12 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the 2 pie charts. Football is blue. How many of the 8 parts are blue in each chart?", {"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"], ["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]]}],
+    ["3 of the 8 parts are blue in both. School A has 64 children. 64 ÷ 8 = ?", [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "?", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football"]]}]}]],
+    ["64 ÷ 8 = 8. Football is 3 parts. 3 × 8 = ?", [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: ?"]]}]}]],
+    ["3 × 8 = 24. School B has 96 children. 96 ÷ 8 = ?", [{"k": "own", "marks": [["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "?", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football"]]}]}]],
+    ["96 ÷ 8 = 12. Football is 3 parts. 3 × 12 = ?", [{"k": "own", "marks": [["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "12", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football: ?"]]}]}]],
+    ["3 × 12 = 36. Look at the 2 football parts, 24 and 36. Which is more?", [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"], ["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "12", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football: 36"]]}]}]],
+    ["So decide: did more children choose football at School A? Circle True or False.", [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "12", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football: 36"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "mid": {"4": ["12", "12", "12", "12", "12", "12", "12", "12"]}
+ },
+ "exit-1": {
+  "goal": "We find: the school where more children chose football.",
+  "steps": [
+   "Football is 3/8 of each school.",
+   "School A: 80 ÷ 8 = 10.",
+   "3 × 10 = 30.",
+   "School B: 56 ÷ 8 = 7.",
+   "So 3 × 7 = 21. 30 is more than 21. Circle School A."
+  ],
+  "why": "The fraction is the same, but the totals are different. We must work out each number.",
+  "say": [
+   "School A: 30 children.",
+   "School B: 21 children.",
+   "30 is more than 21."
+  ],
+  "answer": "School A: 30. School B: 21. More children chose football at School A.",
+  "pic": {
+   "fp": "19s9tq4",
+   "make": [
+    ["School A: take 80 counters. Share them into 8 equal groups. How many are in 1 group?", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "?", "ring": []}, {"k": "eq", "rows": ["80 ÷ 8 = ?"]}]],
+    ["80 ÷ 8 = 10. Football is 3 of the 8 parts. Take 3 groups. How many counters?", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "10", "ring": [0, 1, 2]}, {"k": "eq", "rows": ["3 × 10 = ?"]}]],
+    ["3 × 10 = 30. School B: share 56 counters into 8 equal groups. How many in 1 group?", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "?", "ring": []}, {"k": "eq", "rows": ["56 ÷ 8 = ?"]}]],
+    ["56 ÷ 8 = 7. Take 3 groups for football. Is it more or less than 30?", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "7", "ring": [0, 1, 2]}, {"k": "eq", "rows": ["3 × 7 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the 2 pie charts. Football is blue. How many of the 8 parts are blue in each chart?", {"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"], ["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]]}],
+    ["3 of the 8 parts are blue in both. School A has 80 children. 80 ÷ 8 = ?", [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "?", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football"]]}]}]],
+    ["80 ÷ 8 = 10. Football is 3 parts. 3 × 10 = ?", [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: ?"]]}]}]],
+    ["3 × 10 = 30. School B has 56 children. 56 ÷ 8 = ?", [{"k": "own", "marks": [["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "?", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football"]]}]}]],
+    ["56 ÷ 8 = 7. Football is 3 parts. 3 × 7 = ?", [{"k": "own", "marks": [["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "7", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football: ?"]]}]}]],
+    ["So work out 3 × 7. Write both numbers. Circle the school with more.", [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "7", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football: ?"]]}]}, {"k": "cards", "items": ["School A", "School B"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"], ["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: ?"]]}]}],
+    [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}]}],
+    [{"k": "own", "marks": [["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "7", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football: ?"]]}]}],
+    [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "7", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football: 21"]]}]}, {"k": "own", "marks": [["path", "M0,1000 h170 v50 h-170 Z", "n"], ["t", 85.0, 1026, "School A", "n", 26], ["path", "M190,1000 h170 v50 h-170 Z", "n"], ["t", 275.0, 1026, "School B", "n", 26], ["ring", -7, 993, 184, 64, "b"]], "crop": [-12, 988, 384, 74], "h": 95}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the fruit that the most children chose.",
+  "steps": [
+   "The biggest part of the chart shows the most children.",
+   "Grapes has 2 parts. Apple has 1 part. Orange has 1 part.",
+   "Count the yellow parts and read the key.",
+   "So banana has 4 parts, the most. Circle a) banana."
+  ],
+  "why": "In a pie chart, a bigger part means more children.",
+  "say": [
+   "Find the biggest part.",
+   "Yellow is the biggest.",
+   "Yellow is banana."
+  ],
+  "answer": "a) banana",
+  "pic": {
+   "fp": "wzws0q",
+   "make": [
+    ["Copy the chart on paper. Cut on all the lines. How many equal pieces do you get?", {"k": "own", "marks": [], "crop": [0, 0, 590, 296]}],
+    ["You get 8 equal pieces. Put the grapes, apple and orange pieces in rows.", {"k": "bar", "rows": [{"parts": [[1, " ", "p"], [1, " ", "p"]], "lab": "grapes"}, {"parts": [[1, " ", "g"]], "lab": "apple"}, {"parts": [[1, " ", "o"]], "lab": "orange"}]}],
+    ["Now put the yellow banana pieces in a row. Which row is the longest?", [{"k": "own", "marks": [], "h": 150, "crop": [0, 0, 590, 296]}, {"k": "bar", "rows": [{"parts": [[1, " ", "p"], [1, " ", "p"]], "lab": "grapes"}, {"parts": [[1, " ", "g"]], "lab": "apple"}, {"parts": [[1, " ", "o"]], "lab": "orange"}, {"parts": [[1, " ", "y"], [1, "?", "w", "d"]], "lab": "banana"}]}]]
+   ],
+   "see": [
+    ["Look at the pie chart and the key. Each color is 1 fruit.", {"k": "own", "marks": [], "crop": [0, 0, 590, 296]}],
+    ["All the small parts are the same size. How many parts are grapes, apple and orange?", [{"k": "own", "marks": [], "crop": [0, 0, 590, 296], "h": 170}, {"k": "tab", "first": true, "rows": [["fruit", "banana", "grapes", "apple", "orange"], ["parts", "", "?", "?", "?"]], "hc": [2, 3, 4]}]],
+    ["Grapes has 2 parts. Apple has 1 and orange has 1. How many parts are banana?", [{"k": "own", "marks": [], "crop": [0, 0, 590, 296], "h": 170}, {"k": "tab", "first": true, "rows": [["fruit", "banana", "grapes", "apple", "orange"], ["parts", "?", "2", "1", "1"]], "hc": [1]}]],
+    ["So find the fruit with the most parts. Circle it.", [{"k": "own", "marks": [], "crop": [0, 0, 590, 296], "h": 170}, {"k": "cards", "items": ["a) banana", "b) grapes", "c) apple", "d) orange"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: did more or less than a fourth choose apple?",
+  "steps": [
+   "The circle has 8 equal parts.",
+   "Find a fourth: 8 ÷ 4 = 2. A fourth is 2 parts.",
+   "Look at the green part for apple.",
+   "So apple is only 1 part. Circle less than a fourth."
+  ],
+  "why": "2 of the 8 parts make a fourth. Apple is smaller than that.",
+  "say": [
+   "A fourth is 2 parts.",
+   "Apple is 1 part.",
+   "That is less than a fourth."
+  ],
+  "answer": "Less than a fourth chose apple. It is 1/8.",
+  "pic": {
+   "fp": "14hyo52",
+   "make": [
+    ["Cut out a paper circle. Fold it in half, then in half again. How many equal parts?", {"k": "frac", "items": [[0, 4]], "as": "circle"}],
+    ["There are 4 equal parts. Cut out 1 part. This is 1 fourth.", {"k": "frac", "items": [[1, 4, "1/4"]], "as": "circle"}],
+    ["Put the fourth on the chart, with one side on apple. Does apple fill all of the red shape?", {"k": "own", "marks": [["path", "M148,148 V8 A140,140 0 0 0 8,148 Z", "r"]], "crop": [0, 0, 590, 296]}]
+   ],
+   "see": [
+    ["Look at the pie chart and the key. Apple is green. How many equal parts are in the circle?", {"k": "own", "marks": [], "crop": [0, 0, 590, 296]}],
+    ["There are 8 equal parts. Find a fourth of the parts. 8 ÷ 4 = ?", [{"k": "own", "marks": [], "crop": [0, 0, 590, 296], "h": 170}, {"k": "bar", "rows": [{"n": [4, 2, "?", "w"], "top": "8 parts"}]}]],
+    ["8 ÷ 4 = 2. A fourth is 2 parts. The red shape shows a fourth.", {"k": "own", "marks": [["path", "M148,148 V8 A140,140 0 0 0 8,148 Z", "r"]], "crop": [0, 0, 590, 296]}],
+    ["So count the green parts. Compare with 2 parts. Circle your answer.", [{"k": "own", "marks": [["path", "M148,148 V8 A140,140 0 0 0 8,148 Z", "r"]], "crop": [0, 0, 590, 296], "h": 170}, {"k": "cards", "items": ["more than a fourth", "less than a fourth"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Mona right?",
+  "steps": [
+   "Bus is 1/4 of each chart.",
+   "School A: 40 ÷ 4 = 10.",
+   "School B: 80 ÷ 4 = 20.",
+   "So 10 and 20 are not the same. Circle No: the schools have different totals."
+  ],
+  "why": "A pie chart shows a fraction of the total. 1/4 of a bigger total is a bigger number.",
+  "say": [
+   "The fractions are the same.",
+   "The totals are different.",
+   "1 fourth of 80 is more."
+  ],
+  "answer": "School A: 10. School B: 20. No, because the totals are different, so 1/4 is a different number.",
+  "pic": {
+   "fp": "1ejpb9e",
+   "make": [
+    ["School A: take 40 counters. Share them into 4 equal groups. Bus is 1 group. How many?", [{"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "?", "names": ["bus", "walk", "walk", "walk"], "ring": [0]}, {"k": "eq", "rows": ["40 ÷ 4 = ?"]}]],
+    ["40 ÷ 4 = 10. School B: take 80 counters. Share them into 4 equal groups too.", [{"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "?", "names": ["bus", "walk", "walk", "walk"], "ring": [0]}, {"k": "eq", "rows": ["80 ÷ 4 = ?"]}]],
+    ["Compare the bus groups. Did you get the same number of counters?", [{"k": "grp", "n": 2, "each": 1, "as": "txt", "t": ["10", "?"], "names": ["bus, School A", "bus, School B"]}, {"k": "cards", "items": ["the same", "not the same"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Look at the 2 pie charts. The bus parts are yellow.", {"k": "own", "marks": [["path", "M118,169 V59 A110,110 0 0 1 228,169 Z", "r"], ["path", "M390,169 V59 A110,110 0 0 1 500,169 Z", "r"]]}],
+    ["Bus is 1 of 4 equal parts. School A has 40 children. 40 ÷ 4 = ?", [{"k": "own", "marks": [["path", "M118,169 V59 A110,110 0 0 1 228,169 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "?", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}]}]],
+    ["40 ÷ 4 = 10. School B has 80 children. 80 ÷ 4 = ?", [{"k": "own", "marks": [["path", "M390,169 V59 A110,110 0 0 1 500,169 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}, {"lab": "School B", "n": [4, 20, "?", "y"], "shade": 1, "top": "80 children", "under": [[0, 0, "bus"]]}]}]],
+    ["So write both numbers. Are they the same? Circle Yes or No. Say why.", [{"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}, {"lab": "School B", "n": [4, 20, "?", "y"], "shade": 1, "top": "80 children", "under": [[0, 0, "bus"]]}]}, {"k": "cards", "items": ["Yes", "No, because ..."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M118,169 V59 A110,110 0 0 1 228,169 Z", "r"], ["path", "M390,169 V59 A110,110 0 0 1 500,169 Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M118,169 V59 A110,110 0 0 1 228,169 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}]}],
+    [{"k": "own", "marks": [["path", "M390,169 V59 A110,110 0 0 1 500,169 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}, {"lab": "School B", "n": [4, 20, "20", "y"], "shade": 1, "top": "80 children", "under": [[0, 0, "bus"]]}]}],
+    [{"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus: 10"]]}, {"lab": "School B", "n": [4, 20, "20", "y"], "shade": 1, "top": "80 children", "under": [[0, 0, "bus: 20"]]}]}, {"k": "own", "marks": [["path", "M0,1000 h90 v50 h-90 Z", "n"], ["t", 45.0, 1026, "Yes", "n", 26], ["path", "M110,1000 h90 v50 h-90 Z", "n"], ["t", 155.0, 1026, "No", "n", 26], ["ring", 103, 993, 104, 64, "b"]], "crop": [-12, 988, 224, 74], "h": 95}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which sentences are true?",
+  "steps": [
+   "1 part: 40 ÷ 8 = 5.",
+   "a) Walk: 4 × 5 = 20. True.",
+   "b) Bus: 2 × 5 = 10. True.",
+   "c) Car is 1 part and bike is 1 part. They are the same. False.",
+   "d) Walk is 4 of the 8 parts. That is half. True.",
+   "So circle a), b) and d)."
+  ],
+  "why": "Find 1 part first. Then we can work out every number in the chart.",
+  "say": [
+   "1 part is 5 children.",
+   "Walk is 20. Bus is 10.",
+   "Car and bike are the same."
+  ],
+  "answer": "a), b) and d) are true.",
+  "pic": {
+   "fp": "q9qqdm",
+   "make": [
+    ["Take 40 counters. Share them into 8 equal groups. How many are in 1 group?", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "?", "names": ["walk", "walk", "walk", "walk", "bus", "bus", "car", "bike"], "ring": []}, {"k": "eq", "rows": ["40 ÷ 8 = ?"]}]],
+    ["40 ÷ 8 = 5. Walk is 4 groups. How many counters is that? Check a).", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "5", "names": ["walk", "walk", "walk", "walk", "bus", "bus", "car", "bike"], "ring": [0, 1, 2, 3]}, {"k": "eq", "rows": ["4 × 5 = ?"]}]],
+    ["4 × 5 = 20. Bus is 2 groups. How many counters is that? Check b).", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "5", "names": ["walk", "walk", "walk", "walk", "bus", "bus", "car", "bike"], "ring": [4, 5]}, {"k": "eq", "rows": ["2 × 5 = ?"]}]],
+    ["2 × 5 = 10. Now compare the car group and the bike group. Check c).", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "5", "names": ["walk", "walk", "walk", "walk", "bus", "bus", "car", "bike"], "ring": [6, 7]}],
+    ["Look at the walk groups. Is that half of the 8 groups? Check d).", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "5", "names": ["walk", "walk", "walk", "walk", "bus", "bus", "car", "bike"], "ring": [0, 1, 2, 3]}]
+   ],
+   "see": [
+    ["Look at the pie chart and the key. How many equal parts are in the circle?", {"k": "own", "marks": []}],
+    ["There are 8 equal parts for 40 children. 40 ÷ 8 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "?", "b"], [1, "?", "b"], [1, "?", "b"], [1, "?", "b"], [1, "?", "o"], [1, "?", "o"], [1, "?", "g"], [1, "?", "y"]], "top": "40 children"}]}]],
+    ["40 ÷ 8 = 5. Check a). Walk is 4 parts. 4 × 5 = ?", [{"k": "own", "marks": [["path", "M148,148 V8 A140,140 0 0 1 148,288 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "o"], [1, "5", "o"], [1, "5", "g"], [1, "5", "y"]], "top": "40 children", "under": [[0, 3, "walk: ?"]]}]}]],
+    ["4 × 5 = 20. Check b). Bus is 2 parts. 2 × 5 = ?", [{"k": "own", "marks": [["path", "M148,148 V288 A140,140 0 0 1 8,148 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "o"], [1, "5", "o"], [1, "5", "g"], [1, "5", "y"]], "top": "40 children", "under": [[0, 3, "walk: 20"], [4, 5, "bus: ?"]]}]}]],
+    ["2 × 5 = 10. Check c). Look at car and bike. Is one part bigger?", [{"k": "own", "marks": [["path", "M148,148 L8,148 A140,140 0 0 1 49,49 Z", "r"], ["path", "M148,148 L49,49 A140,140 0 0 1 148,8 Z", "n"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "o"], [1, "5", "o"], [1, "5", "g"], [1, "5", "y"]], "top": "40 children", "under": [[0, 3, "walk: 20"], [4, 5, "bus: 10"]]}]}]],
+    ["Check d). Draw a line through the center. Does walk fill 1 half?", {"k": "own", "marks": [["line", 148, 2, 148, 294, "r"]]}],
+    ["So read each sentence again. Circle all the true sentences.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["a) 20 children walk.", "b) 10 children come by bus.", "c) More come by car than by bike.", "d) Half the children walk."], "w": 1}]]
+   ]
+  }
  }
 }

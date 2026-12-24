@@ -2,8 +2,8 @@
  "slug": "g4-percentages-as-decimals",
  "scripts": {
   "67db7a1e78": "6 eights is / *double* 6 fours. | 6 × 4 = 24. / 24 + 24 = [48]. / 6 × 8 = [48].",
-  "27e0570d39": "1 tenth is / *10 hundredths*. | 3 tenths is / 30 out of 100 / = [30%].",
-  "50f1baf78f": "*Tens* first: 60 + 50 = [110]. | 400 + 300 = [700]. / 700 + 110 = [810].",
+  "27e0570d39": "1 tenth is / *10 hundredths*. | 3 tenths is / [30] out of 100 / = [30%].",
+  "50f1baf78f": "*Tens* first: 60 + 50 = [110]. | 400 + 300 = [700]. / [700] + [110] = [810].",
   "dd28a3b1c7": "I multiply / *each part* by 3. / 34 is 30 and 4. | 30 × 3 = [90]. / 4 × 3 = [12]. / 34 × 3 = [102].",
   "9b464c21ec": "*Tenths* is the first place / after the point. | 1 tenth / = [0.1].",
   "202072ae98": "34 hundredths is / 3 tenths and *4 hundredths*. | 34 hundredths / = [0.34].",
@@ -16,14 +16,16 @@
   "99b9c80fce": "0.6 is 6 tenths. / 6 tenths is *60 hundredths*. | 0.6 = [60%], not 6%. / Laith is [not right].",
   "f738316d28": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.34 is 34%. 0.34 [<] 87%. / 0.24 is 24%. 0.24 [<] 42%. / 60% [=] 0.6.",
   "8488b68d52": "Each part is / *1 tenth*: / 0.1 is 10%. | 0.4 = [40%]. / [0.9] = 90%.",
-  "f88956378a": "*Percent* means / out of 100. | 23 out of 100. / [23%] = [0.23].",
+  "f88956378a": "*Percent* means / out of 100. | [23] out of 100. / [23%] = [0.23].",
   "89e41341c2": "*Percent* means / out of 100. / The *0 holds* the tenths. | 7% = [0.07]. / 0.81 = [81%].",
-  "739bf5f839": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.2 [=] 20%. / 0.01 is 1%. 0.01 [<] 10%. / 0.56 [>] 51%.",
-  "0487361389": "The parts / make the *whole*, 1. / 32% is 0.32. | 0.32 + 0.6 = [0.92]. / 1 − 0.92 = [0.08]. / The part is [8%].",
+  "739bf5f839": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.2 [=] 20%. / 0.01 is [1%]. 0.01 [<] 10%. / 0.56 [>] 51%.",
+  "0487361389": "The parts / make the *whole*, 1. / 32% is [0.32]. | [0.32] + 0.6 = [0.92]. / 1 − [0.92] = [0.08]. / The part is [8%].",
   "76030fd63d": "*Percent* means / out of 100. / The *0 holds* the tenths. | 30% = [0.3]. / 7% = [0.07].",
-  "c723fa82a3": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.6 is 60%. 0.6 [=] 60%. / 0.05 is 5%. 0.05 [=] 5%.",
-  "06da464dc0": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.03 is 3%. 0.33 is 33%. / [0.03], [13%], / [30%], [0.33].",
+  "c723fa82a3": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.6 is [60%]. 0.6 [=] 60%. / 0.05 is [5%]. 0.05 [=] 5%.",
+  "06da464dc0": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.03 is [3%]. 0.33 is [33%]. / [0.03], [13%], / [30%], [0.33].",
   "176e299890": "50% = 0.50. / *Greater* means / more hundredths than 50. | [0.6], [0.55] / and [0.9] are greater.",
-  "93e69ac5b8": "*Percent* means / out of 100. / 4% is *4 hundredths*. | 4% = [0.04]. / 0.4 is [40%]. / Saad is [not right]."
+  "93e69ac5b8": "*Percent* means / out of 100. / 4% is *4 hundredths*. | 4% = [0.04]. / 0.4 is [40%]. / Saad is [not right].",
+  "ef1f05aa86": "0.8 is 8 tenths. / 8 tenths is *80 hundredths*. | 0.8 = [80%], not 8%. / Hamad is [not right].",
+  "f9f74964ed": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.72 is 72%. 0.72 [>] 58%. / 0.36 is 36%. 0.36 [<] 63%. / 70% [=] 0.7."
  }
 }

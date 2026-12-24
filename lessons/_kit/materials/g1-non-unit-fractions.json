@@ -4,17 +4,39 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "cubes",
   "plates",
   "fraction_pieces",
   "paper_to_fold",
-  "counters",
   "base10_rods",
   "base10_units",
   "ten_frames",
   "coins_notes"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fill a ten frame with 10 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 18)",
+    "You Do (slide 22)",
+    "Support line (Student sheet note)"
+   ]
+  },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
@@ -25,17 +47,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a paper strip into 5 equal parts (or use 5 cubes).",
+   "example": "Make a tower of 4 cubes: 2 blue and 2 white.",
    "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
-    "1 · ★",
-    "Exit 1",
-    "You Do (slide 20)",
-    "You Do (slide 21)",
-    "... 1 more"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -48,7 +63,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Fold a paper plate with 3 balls into 3 equal parts (or use 3 cubes).",
+   "example": "Put 2 counters in a hoop.",
    "sources": [
     "We Do (slide 11)",
     "You Do (slide 22)"
@@ -64,11 +79,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build each fraction with fraction strips: 2 fourths, 1 fourth, 3 fifths.",
+   "example": "Build each card with fraction strips.",
    "sources": [
-    "We Do (slide 13)",
     "2 · ★★",
-    "You Do (slide 18)",
     "You Do (slide 25)"
    ]
   },
@@ -84,32 +97,10 @@
    "used_in": "lesson",
    "example": "Fold 2 paper strips into 3 equal parts.",
    "sources": [
-    "Check 5",
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
     "We Do (slide 14)",
-    "1 · ★",
-    "... 9 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Fill a ten frame with 10 counters.",
-   "sources": [
-    "Warm-up 1",
-    "Check 5",
-    "Check 6",
+    "You Do (slide 19)",
     "Support line (Student sheet note)"
    ]
   },

@@ -74,7 +74,7 @@ L = dict(
     warm_domains=["Add facts", "Counting", "Place value", "Add tens"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Circle the <b>rectangle</b>.{vis(shapes_row([TRI, RECT, SQ], size=72, gap=16))}', a="the rectangle (2nd shape)", slide="Circle the rectangle."),
+        dict(q=f'Circle the <b>rectangle</b>.{vis(shapes_row([TRI, RECT, CIRC], size=72, gap=16))}', a="the rectangle (2nd shape)", slide="Circle the rectangle."),
         dict(q=f'A hexagon has {{B}} sides.'.replace("{B}", '<span class="box sm"></span>') + vis(tiles([(H, "green")], cell=40)), a="6", slide="A hexagon has ___ sides."),
         dict(q=f'Circle the <b>cube</b>.{vis(solids(["sphere", "cube", "cone"], size=74, gap=20, letters=False))}', a="the cube (2nd)", slide="Circle the cube."),
     ],
@@ -106,7 +106,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Circle the shape the 2 squares make.", svg=join(P(sq(0, 0), "blue", 96), P(sq(0, 0), "blue", 96)), work=choices(["rectangle", "circle"]), a="rectangle"),
-        dict(stars=1, prompt="Count the triangles in the square.", svg=tiles(SQ4, cell=60, mode="dash", out=[(0, 0), (2, 0), (2, 2), (0, 2)]), work=fr("{S}"), a="4"),
+        dict(stars=1, prompt="Count the small triangles in the square.", svg=tiles(SQ4, cell=60, mode="dash", out=[(0, 0), (2, 0), (2, 2), (0, 2)]), work=fr("{S}"), a="4"),
         dict(stars=1, prompt="Count the cubes.", svg=cubes([(0, 0, z) for z in range(5)], s=40), work=fr("{S}"), a="5 cubes"),
         dict(stars=2, prompt="Circle the shape the 2 quarter circles make.", svg=join(P(QUART2, "purple", 110), P(QUART, "purple", 110)), work=choices(["half circle", "square"]),
              a="half circle"),
@@ -126,7 +126,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will join shapes to make a new shape, then join those shapes to make another shape."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.G.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 1.G.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We compose: join shapes side to side to make a composite shape, then join composite shapes to make a new shape: “I joined ___ and ___. I made a ___.”</p>
@@ -146,7 +146,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts a cube twice:</b> “Bottom row first, then up.”</li><li><b>Line not corner to corner:</b> “That makes 2 rectangles. Go corner to corner.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep paper pieces and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: join 2 pieces and name the shape; count the pieces. Leave the recompose and Lulwa until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 triangles make a square. Shows: composes a 2D shape.</li><li>4 cubes. Shows: composes and counts a 3D shape.</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 triangles make a square. Shows: composes a 2D shape.</li></ul>
 <h4>Show call</h4><p>Show 2 trapezoids joined at the short sides. “Is it a hexagon? How do you know?” (No: join the long sides.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I joined ___ and ___. I made a ___.”</p><h4>Support</h4><p>Paper pieces, pattern blocks, cubes. EE access: sort and match pieces of the same shape first.</p>""",
@@ -156,9 +156,9 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Help: make 10 (9 + 1 + 5); count in 5s on fingers; count the rods in 10s; 5 tens and 3 tens is 8 tens.")
 for p, g in zip(L["prereq"], [
-    _gd(intro="In this problem we find the rectangle.", steps=["Count the sides of each shape.", "Find 4 sides: 2 long, 2 short.", "Circle it."], tools=[SH("triangle", "rectangle", "square")],
+    _gd(intro="In this problem we find the rectangle.", steps=["Count the sides of each shape.", "Find 4 sides: 2 long, 2 short.", "Circle it."], tools=[SH("triangle", "rectangle", "circle")],
         point="Name a rectangle.", say="“Which one is a rectangle?”", ell="Name each shape together.", tier2="EE access: match a real rectangle to the picture.",
-        watch="Circling the square. Response: “A rectangle has 2 long sides.”", stuck="Gate: sort real shapes by name first."),
+        watch="Circling the triangle. Response: “Count the sides. A rectangle has 4.”", stuck="Gate: sort real shapes by name first."),
     _gd(intro="In this problem we count the sides of a hexagon.", steps=["Touch each side.", "Count: 1 to 6.", "Write 6."], tools=[SH("hexagon")],
         point="Sides of a hexagon.", say="“Go around once.”", ell="Frame: “A hexagon has 6 sides.”", tier2="Put a counter on each side.", watch="Writing 5. Response: “Mark where you start.”"),
     _gd(intro="In this problem we find the cube.", steps=["Look at each solid.", "Find 6 square faces.", "Circle the cube."], tools=[S3("sphere", "cube", "cone")],
@@ -198,7 +198,7 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem 2 squares make a new shape.", steps=["Join the squares.", "Count the sides: 2 long, 2 short.", "Circle rectangle."], tools=[SH("square", "rectangle")],
         point="★ 2 squares side by side make 2 long sides and 2 short sides: a rectangle.", tell="“Look at the sides: long and short.”", ell="Frame: “I made a rectangle.”", tier2="Join 2 real squares.", watch="Circling circle. Response: “Are the sides straight?”"),
-    _gd(intro="In this problem we count the triangles in a square.", steps=["Find the dashed lines.", "Touch each triangle.", "Write 4."], tools=[SH("square", "right triangle")],
+    _gd(intro="In this problem we count the small triangles in a square.", steps=["Find the dashed lines.", "Touch each triangle.", "Write 4."], tools=[SH("square", "right triangle")],
         point="★ A composite shape is made of smaller pieces; the dashed lines show 4 triangles.", tell="“Touch each piece once.”", ell="Frame: “I see 4 triangles.”", tier2="Color each piece as you count.", watch="Writing 2. Response: “Look for both dashed lines.”"),
     _gd(intro="In this problem we count the cubes in a tower.", steps=["Start at the bottom.", "Count up: 1 to 5.", "Write 5."], tools=[S3("cube"), {"k": "counters", "n": 5, "rows": 1}],
         point="★ The tower is made of cubes; count each cube once from the bottom up.", tell="“Count from the bottom up.”", ell="Choral count.", tier2="Build a real tower.", watch="Writing 4. Response: “Touch the top cube too.”"),
@@ -252,7 +252,7 @@ L["wedo"].insert(2, dict(prompt="Draw lines in the hexagon. Show 4 triangles and
         say="“Where do the pieces fit? Do they cover the hexagon with no gaps?”",
         student="“I see 4 triangles and 1 rhombus. They make the hexagon.”",
         ell="Point and name: hexagon, triangle, rhombus. Frame: “I drew ___ triangles and ___ rhombus.”",
-        tier2="Lay real pattern blocks on the hexagon first. Trace round each block. Then draw the lines.",
+        tier2="Lay real pattern blocks on the hexagon first. Trace around each block. Then draw the lines.",
         watch="Drawing 6 triangles (no rhombus). Response: “Which 2 triangles can join to make the rhombus? Rub out the line between them.”")))
 L["youdo"].insert(4, dict(stars=2, prompt="Draw lines in the circle. Show 1 half circle and 2 quarter circles.",
     svg=_with_pieces(_CIRC_OUT, P(SEMI, "orange", 44), svg.side_by_side(P(QUART, "purple", 44), P(QUART2, "purple", 44), gap=8)),
@@ -283,9 +283,9 @@ def _cubes(n, how, rows):
                 tools=[{"k": "counters", "n": n, "rows": rows}, S3("cube")])
 
 
-_sup(L["prereq"][0], concrete=["Hold a triangle, a rectangle and a square cut from card.", "Run a finger along the sides: 2 long, 2 short.", "Hold up the rectangle."],
+_sup(L["prereq"][0], concrete=["Hold a triangle, a rectangle and a circle cut from card.", "Run a finger along the sides: 2 long, 2 short.", "Hold up the rectangle."],
      visual=["Draw a tally for each side of each shape.", "Mark the long sides red: only the rectangle has 2 long and 2 short."],
-     say="“A rectangle has 4 sides: 2 long and 2 short.”", tools=[SH("triangle", "rectangle", "square"), PB("square", outline="rectangle")])
+     say="“A rectangle has 4 sides: 2 long and 2 short.”", tools=[SH("triangle", "rectangle", "circle"), PB("square", outline="rectangle")])
 _sup(L["prereq"][1], concrete=["Hold a hexagon pattern block.", "Put a counter on each side.", "Count the counters: 6."],
      visual=["Mark the side where you start.", "Draw a tally for each side: 6."],
      say="“Go around once. A hexagon has 6 sides.”", tools=[SH("hexagon"), PB("hexagon")])
@@ -293,19 +293,19 @@ _sup(L["prereq"][2], concrete=["Hold a ball, a cube and a cone.", "Feel the face
      visual=["Look for flat square faces in the picture.", "Circle the solid with only square faces."],
      say="“A cube has 6 flat faces. Every face is a square.”", tools=[S3("sphere", "cube", "cone"), {"k": "shapes3d", "shape": "cube", "show": ["faces"]}])
 _sup(L["ido"][0], concrete=["Cut a paper circle in half along a fold.", "Join the 2 straight sides again.", "No gap: it is a circle."],
-     visual=["Draw a half circle.", "Draw the other half under the straight side.", "Trace round the outside: a circle."],
+     visual=["Draw a half circle.", "Draw the other half under the straight side.", "Trace around the outside: a circle."],
      say="“The straight sides match, so 2 half circles make a circle.”", tools=[SH("semicircle", "semicircle", "circle")])
 _sup(L["ido"][1], **_cubes(4, "Put 3 cubes in a row and 1 on top of the end cube.", 3))
 _sup(L["ido"][2], concrete=["Join 2 blue squares: a rectangle.", "Join 2 pink squares: a rectangle.", "Push the 2 rectangles together: a big square."],
-     visual=["Draw a box round the blue rectangle and the pink rectangle.", "Trace round the outside: 4 equal sides, a square."],
+     visual=["Draw a box around the blue rectangle and the pink rectangle.", "Trace around the outside: 4 equal sides, a square."],
      say="“2 rectangles, each made of 2 squares, make a bigger square.”", tools=[PB("square", "square", "square", "square", outline="square"), SH("square", "rectangle")])
 _sup(L["wedo"][0], concrete=["Hold 2 trapezoid pattern blocks.", "Join the 2 long sides.", "Count the sides of the new shape: 6."],
-     visual=["Draw the 2 trapezoids touching on the long sides.", "Trace round the outside and tally the sides: 6, a hexagon."],
+     visual=["Draw the 2 trapezoids touching on the long sides.", "Trace around the outside and tally the sides: 6, a hexagon."],
      say="“2 trapezoids make a hexagon. Count the sides to check.”", tools=[PB("trapezoid", "trapezoid", outline="hexagon"), SH("trapezoid", "hexagon")])
 _sup(L["wedo"][1], concrete=["Fill a hexagon outline with 6 triangle blocks.", "Swap 2 triangles side by side for 1 rhombus.", "Swap 2 more for a rhombus: 2 rhombuses, 2 triangles."],
      visual=["Color 2 triangles next to each other blue: a rhombus.", "Color 2 more blue, not touching the first.", "The 2 white ones are triangles."],
      say="“2 triangles make 1 rhombus.”", tools=[PB("triangle", "triangle", "blue rhombus", "blue rhombus", outline="hexagon"), SH("hexagon", "rhombus", "equilateral triangle")])
-_sup(L["wedo"][2], concrete=["Lay 4 triangle blocks and 1 rhombus block on the hexagon.", "Push them together: no gaps.", "Trace round each block. Lift the blocks."],
+_sup(L["wedo"][2], concrete=["Lay 4 triangle blocks and 1 rhombus block on the hexagon.", "Push them together: no gaps.", "Trace around each block. Lift the blocks."],
      visual=["Put a dot in the center of the hexagon.", "Draw lines from the dot to 5 corners next to each other.", "Count: 4 triangles and 1 rhombus."],
      say="“The rhombus is 2 triangles with no line between them.”", tools=[PB("triangle", "triangle", "triangle", "triangle", "blue rhombus", outline="hexagon"), SH("hexagon", "rhombus")])
 _sup(L["wedo"][3], **_cubes(5, "Put 3 cubes in a row and 2 more on top of the middle cube.", 3))
@@ -313,32 +313,32 @@ _sup(L["wedo"][4], concrete=["Fold a paper rectangle corner to corner.", "Open i
      visual=["Put a dot on 2 corners across from each other.", "Join the dots with 1 straight line.", "Count the 3-sided pieces: 2."],
      say="“Corner to corner makes 2 triangles. Each piece has 3 sides.”", tools=[SH("rectangle", "right triangle"), PB(outline="rectangle")])
 _sup(L["youdo"][0], concrete=["Hold 2 square blocks.", "Join them on 1 side.", "Feel the sides: 2 long and 2 short."],
-     visual=["Draw 2 squares touching.", "Trace round the outside: a rectangle."],
+     visual=["Draw 2 squares touching.", "Trace around the outside: a rectangle."],
      say="“2 squares side by side make a rectangle.”", tools=[PB("square", "square", outline="rectangle"), SH("square", "rectangle")])
 _sup(L["youdo"][1], concrete=["Fold a paper square corner to corner, then the other way.", "Open it and cut on the folds.", "Count the pieces: 4 triangles."],
      visual=["Color each triangle a different color.", "Count the colors: 4."],
      say="“The 2 dashed lines cut the square into 4 triangles.”", tools=[SH("square", "right triangle"), {"k": "counters", "n": 4, "rows": 4}])
 _sup(L["youdo"][2], **_cubes(5, "Stack the cubes into a tower of 5.", 1))
 _sup(L["youdo"][3], concrete=["Fold a paper circle in half, then in half again. Cut: 4 quarter circles.", "Join 2 quarter circles on a straight side.", "It makes a half circle."],
-     visual=["Draw the 2 quarter circles touching.", "Trace round the outside: 1 straight side and 1 curve."],
+     visual=["Draw the 2 quarter circles touching.", "Trace around the outside: 1 straight side and 1 curve."],
      say="“2 quarter circles make 1 half circle.”", tools=[SH("semicircle", "circle")])
-_sup(L["youdo"][4], concrete=["Cut a paper circle into 1 half and 2 quarters.", "Lay the pieces on the circle: no gaps.", "Trace round each piece."],
+_sup(L["youdo"][4], concrete=["Cut a paper circle into 1 half and 2 quarters.", "Lay the pieces on the circle: no gaps.", "Trace around each piece."],
      visual=["Draw 1 line across the middle.", "In the bottom half, draw 1 line from the center down.", "Count: 1 half, 2 quarters."],
      say="“2 quarters make 1 half. 1 half and 2 quarters make a circle.”", tools=[SH("circle", "semicircle")])
 _sup(L["youdo"][5], concrete=["Fold a paper circle in half.", "Open it and trace the fold.", "Count the pieces: 2 halves."],
      visual=["Choose 1 dashed line that goes right across.", "Trace it. Color each half a different color."],
      say="“1 line through the center makes 2 half circles.”", tools=[SH("circle", "semicircle")])
-_sup(L["youdo"][6], concrete=["Lay 1 trapezoid block on half of the hexagon.", "Fill the other half with 3 triangle blocks.", "Trace round each block."],
+_sup(L["youdo"][6], concrete=["Lay 1 trapezoid block on half of the hexagon.", "Fill the other half with 3 triangle blocks.", "Trace around each block."],
      visual=["Trace the dashed line across the middle.", "In the other half, trace 2 lines from the center.", "Count: 1 trapezoid, 3 triangles."],
      say="“3 triangles make 1 trapezoid. Half stays a trapezoid, half is 3 triangles.”", tools=[PB("trapezoid", "triangle", "triangle", "triangle", outline="hexagon"), SH("hexagon", "trapezoid")])
 _sup(L["youdo"][7], concrete=["Join 2 yellow triangles: a square.", "Join 2 orange triangles: a square.", "Push the 2 squares together: a rectangle."],
-     visual=["Draw a box round each square.", "Trace round the outside: 2 long and 2 short sides."],
+     visual=["Draw a box around each square.", "Trace around the outside: 2 long and 2 short sides."],
      say="“Each square is 2 triangles. 2 squares make a rectangle.”", tools=[PB("square", "square", outline="rectangle"), SH("right triangle", "square", "rectangle")])
 _sup(L["youdo"][8], concrete=["Cut a paper square corner to corner: 2 triangles.", "Join them one way: a square.", "Join them the other way: a big triangle."],
-     visual=["Trace round Lulwa's shape.", "Tally the sides: 3. It is a triangle."],
+     visual=["Trace around Lulwa's shape.", "Tally the sides: 3. It is a triangle."],
      say="“The same 2 pieces can make different shapes.”", tools=[SH("right triangle", "square", "triangle")])
 _sup(L["exit"][0], concrete=["Cut a paper square corner to corner.", "Join the 2 long sides again.", "It is a square."],
-     visual=["Draw the 2 triangles touching on the long side.", "Trace round the outside: 4 equal sides."],
+     visual=["Draw the 2 triangles touching on the long side.", "Trace around the outside: 4 equal sides."],
      say="“2 triangles joined on the long side make a square.”", tools=[SH("right triangle", "square"), PB(outline="square")])
 _sup(L["exit"][1], **_cubes(4, "Put 2 cubes in a row and 2 more on top.", 2))
 
@@ -386,7 +386,7 @@ _sb(L, {
         [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"]]}, {"k": "base10", "a": 50, "b": 30, "op": "+", "cols": ["T", "O"], "answer": 80}],
     ],
     "prereq": [
-        [{"k": "patternblocks", "set": "blocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["triangle", "rectangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [4, 0], [4, 2], [0, 2]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["triangle", "rectangle", "circle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
         [{"k": "patternblocks", "set": "blocks", "pieces": ["hexagon"]}, {"k": "shapes2d", "shapes": ["hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
         [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "shapes3d", "shapes": ["sphere", "cube", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cube", "cone"], "objects": ["ball", "dice", "party hat"]}],
     ],
@@ -426,7 +426,7 @@ _sst(L, {
         ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"]]}),
     ],
     "prereq": [
-        ({"k": "patternblocks", "set": "blocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["triangle", "rectangle", "square"]}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["triangle", "rectangle", "circle"]}),
         ({"k": "patternblocks", "set": "blocks", "pieces": ["hexagon"]}, {"k": "shapes2d", "shapes": ["hexagon"]}),
         ({"k": "shapes3d", "shapes": ["sphere", "cube", "cone"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
     ],

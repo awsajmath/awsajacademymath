@@ -2,16 +2,17 @@
  "pre-0": {
   "goal": "We find: 437 rounded to the nearest 100.",
   "steps": [
-   "437 is between 400 and 500.",
-   "Mark halfway: 450.",
-   "437 is before halfway.",
-   "437 is nearer 400 than 500.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 4.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 437 rounds to 400."
   ],
   "why": "437 is before halfway, 450, so it is nearer 400.",
   "say": [
-   "437 is between 400 and 500.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "437 rounds to 400."
   ],
   "answer": "437 rounds to 400."
@@ -19,16 +20,17 @@
  "pre-1": {
   "goal": "We find: 795 rounded to the nearest 100.",
   "steps": [
-   "795 is between 700 and 800.",
-   "Mark halfway: 750.",
-   "795 is after halfway.",
-   "795 is nearer 800 than 700.",
+   "Circle the hundreds digit: 7.",
+   "Underline its neighbor: 9. The neighbor decides.",
+   "Look at 9. Is it 4 or less, or 5 or more? || 9 is 5 or more. Up the score.",
+   "7 hundreds and 1 more is how many? || 8 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 795 rounds to 800."
   ],
   "why": "795 is after halfway, 750, so it is nearer 800.",
   "say": [
-   "795 is between 700 and 800.",
-   "It is after halfway.",
+   "9 is 5 or more.",
+   "Up the score.",
    "795 rounds to 800."
   ],
   "answer": "795 rounds to 800."
@@ -36,26 +38,32 @@
  "ido-0": {
   "goal": "We decide: can Rashid buy the bike and the helmet with QR 900?",
   "steps": [
-   "The bike is QR 437. QR 437 rounds to QR 400.",
-   "The helmet is QR 266. QR 266 rounds to QR 300.",
+   "QR 437: circle the hundreds digit, 4. Its neighbor is 3.",
+   "3 is 4 or less. Let it rest. QR 437 rounds to QR 400.",
+   "QR 266: circle the hundreds digit, 2. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. QR 266 rounds to QR 300.",
+   "Check on the number line. Each number goes to its nearer end.",
    "QR 400 + QR 300 = QR 700.",
-   "QR 700 is less than QR 900.",
-   "So yes: Rashid can buy both. They cost about QR 700."
+   "So 400 + 300 = 700. QR 700 is less than QR 900. Yes, Rashid can buy both."
   ],
-  "why": "About QR 700 is less than QR 900, so Rashid has enough riyals.",
+  "why": "The estimate is less than QR 900. Rashid has enough money.",
   "say": [
    "Round each price.",
    "400 + 300 = 700.",
    "700 is less than 900.",
    "Rashid can buy both."
   ],
-  "answer": "Yes: Rashid can buy both. They cost about QR 700."
+  "answer": "Yes, Rashid can buy both. They cost about QR 700.",
+  "pic": {"fp": "19w1jhf", "make": [["Put down QR 437 for the bike. It is 4 hundreds and QR 37 more.", {"k": "gk", "p": [["mon", ["n100", "n100", "n100", "n100"]], ["mon", ["n10", "n10", "n10", "n5", "n1", "n1"]]]}], ["37 is less than 50. Take it away. The bike is about QR 400.", {"k": "gk", "p": [["mon", ["n100", "n100", "n100", "n100"]], ["mon", ["n10", "n10", "n10", "n5", "n1", "n1"], {"x": [0, 1, 2, 3, 4, 5]}]]}], ["The helmet is QR 266. 66 is more than 50. Put one more QR 100 in its place.", {"k": "gk", "p": [["mon", ["n100", "n100"]], ["mon", ["n50", "n10", "n5", "n1"], {"x": [0, 1, 2, 3]}], ["mon", ["n100"], {"lab": "one more QR 100"}]]}], ["Rashid has QR 900. Pay about QR 400 and QR 300. Is there enough money?", {"k": "gk", "p": [["mon", ["n100", "n100", "n100", "n100", "n100", "n100", "n100", "n100", "n100"], {"lab": "Rashid: QR 900"}], ["row", ["mon", ["n100", "n100", "n100", "n100"], {"lab": "bike"}], ["mon", ["n100", "n100", "n100"], {"lab": "helmet"}], {"gap": 30}]]}]], "see": [["Read the story two times. Circle QR 900, QR 437 and QR 266. Find the 2 prices on the lines.", [{"k": "own", "marks": [["ring", 116, 4, 50, 30], ["ring", 203, 137, 50, 30]]}, {"k": "story", "nums": ["QR 900", "QR 437", "QR 266"]}]], ["The bike is QR 437. It is between 400 and 500. It is nearer to 400.", {"k": "own", "marks": [["ring", 6, 92, 48, 28], ["arrow", 138, 88, 44, 88, "r"]]}], ["The helmet is QR 266. It is between 200 and 300. It is nearer to 300.", {"k": "own", "marks": [["ring", 6, 92, 48, 28], ["ring", 306, 227, 48, 25], ["arrow", 231, 218, 318, 218, "r"]]}], ["Draw a bar for the QR 900. Put the 2 estimates under it.", [{"k": "own", "marks": [["ring", 6, 92, 48, 28], ["ring", 306, 225, 48, 28]], "h": 170}, {"k": "bar", "rows": [{"lab": "Rashid", "parts": [[900, "QR 900", "p"]]}, {"lab": "cost", "parts": [[400, "QR 400", "o"], [300, "QR 300", "g"]], "under": [[0, 1, "?"]]}]}]], ["So add the 2 estimates. Compare with QR 900. Write Yes or No.", [{"k": "bar", "rows": [{"lab": "Rashid", "parts": [[900, "QR 900", "p"]]}, {"lab": "cost", "parts": [[400, "QR 400", "o"], [300, "QR 300", "g"]], "under": [[0, 1, "?"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["QR 437", 2], ["QR 266", 2]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 437", 2], ["QR 266", 2]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 437", 2], ["QR 266", 2]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 437", 2], ["QR 266", 2]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 437", 2], ["QR 266", 2]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 437", 2], ["QR 266", 2]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 437", 2], ["QR 266", 2]], "op": "+"}, "at": "end"}]}
  },
  "ido-1": {
   "goal": "We find: an estimate of 5,867 − 2,134.",
   "steps": [
-   "5,867 is between 5,000 and 6,000. It rounds to 6,000.",
-   "2,134 is between 2,000 and 3,000. It rounds to 2,000.",
+   "5,867: circle the thousands digit, 5. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. 5,867 rounds to 6,000.",
+   "2,134: circle the thousands digit, 2. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 2,134 rounds to 2,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "6,000 − 2,000 = 4,000.",
    "So 5,867 − 2,134 is about 4,000."
   ],
@@ -70,8 +78,12 @@
  "ido-2": {
   "goal": "We find: an estimate of 385 + 567, then the exact answer.",
   "steps": [
-   "385 rounds to 400. 567 rounds to 600.",
-   "Estimate: 400 + 600 = 1,000.",
+   "385: circle the hundreds digit, 3. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. 385 rounds to 400.",
+   "567: circle the hundreds digit, 5. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. 567 rounds to 600.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "400 + 600 = 1,000.",
    "Exact: 385 + 567 = 952.",
    "952 is close to 1,000.",
    "So the estimate is 1,000 and the exact answer is 952. Yes, it is close."
@@ -82,13 +94,17 @@
    "The estimate is 1,000.",
    "The exact answer is 952."
   ],
-  "answer": "The estimate is 1,000. The exact answer is 952. Yes, it is close."
+  "answer": "The estimate is 1,000. The exact answer is 952. Yes, it is close.",
+  "keep": [{"k": "rnd", "rd": {"kind": "est", "it": [["385", 2], ["567", 2]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["385", 2], ["567", 2]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["385", 2], ["567", 2]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["385", 2], ["567", 2]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["385", 2], ["567", 2]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["385", 2], ["567", 2]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["385", 2], ["567", 2]], "op": "+"}, "at": 5, "note": "Exact: 385 + 567 = 952"}, {"k": "rnd", "rd": {"kind": "est", "it": [["385", 2], ["567", 2]], "op": "+"}, "at": 5, "note": "Exact: 385 + 567 = 952"}, {"k": "rnd", "rd": {"kind": "est", "it": [["385", 2], ["567", 2]], "op": "+"}, "at": "end", "note": "Exact: 385 + 567 = 952"}]
  },
  "wedo-0": {
   "goal": "We find: an estimate of 2,345 + 3,612.",
   "steps": [
-   "2,345 is between 2,000 and 3,000. It rounds to 2,000.",
-   "3,612 is between 3,000 and 4,000. It rounds to 4,000.",
+   "2,345: circle the thousands digit, 2. Its neighbor is 3.",
+   "3 is 4 or less. Let it rest. 2,345 rounds to 2,000.",
+   "3,612: circle the thousands digit, 3. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. 3,612 rounds to 4,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "2,000 + 4,000 = 6,000.",
    "So 2,345 + 3,612 is about 6,000."
   ],
@@ -103,8 +119,11 @@
  "wedo-1": {
   "goal": "We find: the best estimate of 498 + 307.",
   "steps": [
-   "498 is between 400 and 500. It rounds to 500.",
-   "307 is between 300 and 400. It rounds to 300.",
+   "498: circle the hundreds digit, 4. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 498 rounds to 500.",
+   "307: circle the hundreds digit, 3. Its neighbor is 0.",
+   "0 is 4 or less. Let it rest. 307 rounds to 300.",
+   "Check on the number line. Each number goes to its nearer end.",
    "500 + 300 = 800.",
    "So circle b) 800."
   ],
@@ -114,7 +133,8 @@
    "500 + 300 = 800.",
    "Circle 800."
   ],
-  "answer": "The best estimate is b) 800."
+  "answer": "The best estimate is b) 800.",
+  "keep": [{"k": "rnd", "rd": {"kind": "est", "it": [["498", 2], ["307", 2]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["498", 2], ["307", 2]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["498", 2], ["307", 2]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["498", 2], ["307", 2]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["498", 2], ["307", 2]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["498", 2], ["307", 2]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["498", 2], ["307", 2]], "op": "+"}, "at": "end"}]
  },
  "wedo-2": {
   "goal": "We decide: whose estimate of 3,456 + 2,389 is closer to 5,845?",
@@ -131,14 +151,19 @@
    "Mo gets 5,000.",
    "Khadija's estimate is closer."
   ],
-  "answer": "Khadija's estimate, 5,900, is closer."
+  "answer": "Khadija's estimate, 5,900, is closer.",
+  "keep": [{"k": "gk", "p": [["eq", "{r:3,456} is about {b:3,500}", 32], ["eq", "{r:2,389} is about {b:2,400}", 32], ["eq", "3,500 + 2,400 = {b:5,900}"]]}, {"k": "gk", "p": [["eq", "{r:3,456} is about {b:3,000}", 32], ["eq", "{r:2,389} is about {b:2,000}", 32], ["eq", "3,000 + 2,000 = {b:5,000}"]]}, {"k": "line", "lo": 5800, "hi": 5950, "step": 5, "lab": [5845, 5900], "pts": [[5845, "exact", "g"], [5900, "Khadija", "r"]], "jumps": [[5845, 5900, "55"]]}, {"k": "line", "lo": 4800, "hi": 6000, "step": 100, "lab": [5000], "pts": [[5845, "5,845", "g"], [5000, "Mo", "b"]], "jumps": [[5845, 5000, "845"]]}, {"k": "tab", "head": ["", "estimate", "how far away"], "rows": [["Khadija", "5,900", "55"], ["Mo", "5,000", "845"]], "hr": [0], "first": true}]
  },
  "wedo-3": {
   "goal": "We decide: is Ali right that 4,527 + 1,386 = 3,141?",
   "steps": [
-   "4,527 rounds to 4,500. 1,386 rounds to 1,400.",
+   "4,527: circle the hundreds digit, 5. Its neighbor is 2.",
+   "2 is 4 or less. Let it rest. 4,527 rounds to 4,500.",
+   "1,386: circle the hundreds digit, 3. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. 1,386 rounds to 1,400.",
+   "Check on the number line. Each number goes to its nearer end.",
    "4,500 + 1,400 = 5,900.",
-   "3,141 is far from 5,900.",
+   "We add, so the total is more than 4,527. Ali's 3,141 is less.",
    "So 4,500 + 1,400 = 5,900. Circle No: Ali is not right."
   ],
   "why": "The answer must be about 5,900, and 3,141 is much smaller. Ali subtracted. The exact answer is 5,913.",
@@ -147,13 +172,17 @@
    "3,141 is far from it.",
    "Ali is not right."
   ],
-  "answer": "4,500 + 1,400 = 5,900. No, Ali is not right."
+  "answer": "4,500 + 1,400 = 5,900. No, Ali is not right.",
+  "keep": [{"k": "rnd", "rd": {"kind": "est", "it": [["4,527", 2], ["1,386", 2]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,527", 2], ["1,386", 2]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,527", 2], ["1,386", 2]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,527", 2], ["1,386", 2]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,527", 2], ["1,386", 2]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,527", 2], ["1,386", 2]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,527", 2], ["1,386", 2]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,527", 2], ["1,386", 2]], "op": "+"}, "at": "end"}]
  },
  "youdo-0": {
   "goal": "We find: an estimate of 682 + 219.",
   "steps": [
-   "682 is between 600 and 700. It rounds to 700.",
-   "219 is between 200 and 300. It rounds to 200.",
+   "682: circle the hundreds digit, 6. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. 682 rounds to 700.",
+   "219: circle the hundreds digit, 2. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 219 rounds to 200.",
+   "Check on the number line. Each number goes to its nearer end.",
    "700 + 200 = 900.",
    "Exact: 682 + 219 = 901.",
    "So the estimate is 900. The exact answer is 901. They are close."
@@ -169,8 +198,12 @@
  "youdo-3": {
   "goal": "We find: an estimate of the books, then the exact number.",
   "steps": [
-   "1,476 rounds to 1,500. 2,318 rounds to 2,300.",
-   "Estimate: 1,500 + 2,300 = 3,800.",
+   "1,476: circle the hundreds digit, 4. Its neighbor is 7.",
+   "7 is 5 or more. Up the score. 1,476 rounds to 1,500.",
+   "2,318: circle the hundreds digit, 3. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 2,318 rounds to 2,300.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "1,500 + 2,300 = 3,800.",
    "Exact: 1,476 + 2,318 = 3,794.",
    "So the school has 3,794 books. The estimate 3,800 is close."
   ],
@@ -180,7 +213,8 @@
    "1,500 + 2,300 = 3,800.",
    "There are 3,794 books."
   ],
-  "answer": "The estimate is 3,800 books. The exact number is 3,794 books."
+  "answer": "The estimate is 3,800 books. The exact number is 3,794 books.",
+  "keep": [{"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 5, "note": "Exact: 1,476 + 2,318 = 3,794"}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": "end", "note": "Exact: 1,476 + 2,318 = 3,794"}]
  },
  "youdo-6": {
   "goal": "We decide: which have an answer of about 600?",
@@ -197,14 +231,15 @@
    "Then add or subtract.",
    "Circle a, b and d."
   ],
-  "answer": "a), b) and d) have an answer of about 600."
+  "answer": "a), b) and d) have an answer of about 600.",
+  "keep": [{"k": "gk", "p": [["opt", [["a) 289 + 312", "now"], "b) 806 − 198", "c) 452 + 251", "d) 950 − 412"], {"per": 2}], ["eq", "300 + 300 = {b:600}", 36]]}, {"k": "gk", "p": [["opt", ["a) 289 + 312", ["b) 806 − 198", "now"], "c) 452 + 251", "d) 950 − 412"], {"per": 2}], ["eq", "800 − 200 = {b:600}", 36]]}, {"k": "gk", "p": [["opt", ["a) 289 + 312", "b) 806 − 198", ["c) 452 + 251", "now"], "d) 950 − 412"], {"per": 2}], ["eq", "500 + 300 = {b:800}", 36]]}, {"k": "gk", "p": [["opt", ["a) 289 + 312", "b) 806 − 198", "c) 452 + 251", ["d) 950 − 412", "now"]], {"per": 2}], ["eq", "1,000 − 400 = {b:600}", 36]]}, {"k": "gk", "p": [["opt", [["a) 289 + 312", "now"], ["b) 806 − 198", "now"], ["c) 452 + 251", "dim"], ["d) 950 − 412", "now"]], {"per": 2}], ["tbl", [["a)", "b)", "c)", "d)"], ["600", "600", "800", "600"]], {"hl": [[1, 0], [1, 1], [1, 3]]}]]}]
  },
  "exit-0": {
   "goal": "We find: an estimate of 607 + 395.",
   "steps": [
    "607 is between 600 and 700. It rounds to 600.",
    "395 is between 300 and 400. It rounds to 400.",
-   "600 + 400 = 1,000.",
+   "Add: 600 + 400.",
    "So 607 + 395 is about 1,000."
   ],
   "why": "607 rounds to 600 and 395 rounds to 400. 600 + 400 = 1,000.",
@@ -214,7 +249,8 @@
    "The estimate is 1,000."
   ],
   "answer": "607 + 395 is about 1,000.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [[{"k": "line", "lo": 600, "hi": 700, "step": 10, "lab": "ends", "half": 650.0, "pts": [[607, "607", "r"]], "ring": [600]}, {"k": "gk", "p": [["eq", "607 is about 600", 36]]}], [{"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": "ends", "half": 350.0, "pts": [[395, "395", "r"]], "ring": [400]}, {"k": "gk", "p": [["eq", "395 is about 400", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[600, "600", "b"], [400, "400", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "600 + 400 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[600, "600", "b"], [400, "400", "g"]], "top": "1,000"}]}, {"k": "gk", "p": [["eq", "600 + 400 = {b:1,000}", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: is the estimate sensible for 1,002?",
@@ -231,21 +267,23 @@
    "Yes, it is sensible."
   ],
   "answer": "Yes. 1,002 is close to 1,000.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [-1, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]]}, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]], "jumps": [[1000, 1002, "+2", "b"]]}, [{"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]], "jumps": [[1000, 1002, "+2", "b"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}]]}]]
  },
  "youdo-1": {
   "goal": "We find: 682 rounded to the nearest 100.",
   "steps": [
-   "682 is between 600 and 700.",
-   "Mark halfway: 650.",
-   "682 is after halfway.",
-   "682 is nearer 700 than 600.",
+   "Circle the hundreds digit: 6.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "6 hundreds and 1 more is how many? || 7 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 682 rounds to 700. Circle 700."
   ],
   "why": "682 is after halfway, 650, so it is nearer 700.",
   "say": [
-   "682 is between 600 and 700.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "682 rounds to 700."
   ],
   "answer": "682 rounds to 700. Circle 700."
@@ -253,8 +291,11 @@
  "youdo-2": {
   "goal": "We find: an estimate of 791 − 312.",
   "steps": [
-   "791 is between 700 and 800. It rounds to 800.",
-   "312 is between 300 and 400. It rounds to 300.",
+   "791: circle the hundreds digit, 7. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 791 rounds to 800.",
+   "312: circle the hundreds digit, 3. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 312 rounds to 300.",
+   "Check on the number line. Each number goes to its nearer end.",
    "800 − 300 = 500.",
    "So 791 − 312 is about 500."
   ],
@@ -269,8 +310,11 @@
  "youdo-4": {
   "goal": "We find: an estimate of 4,762 + 3,195.",
   "steps": [
-   "4,762 is between 4,000 and 5,000. It rounds to 5,000.",
-   "3,195 is between 3,000 and 4,000. It rounds to 3,000.",
+   "4,762: circle the thousands digit, 4. Its neighbor is 7.",
+   "7 is 5 or more. Up the score. 4,762 rounds to 5,000.",
+   "3,195: circle the thousands digit, 3. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 3,195 rounds to 3,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "5,000 + 3,000 = 8,000.",
    "So 4,762 + 3,195 is about 8,000."
   ],
@@ -287,7 +331,7 @@
   "steps": [
    "615 + 287: 600 + 300 = 900. True.",
    "3,812 − 1,490: 4,000 − 1,000 = 3,000, not 1,000. False.",
-   "So circle True, then False."
+   "So the first line is True and the second line is False."
   ],
   "why": "615 + 287 is about 900, but 3,812 − 1,490 is about 3,000 (or 2,300 to the nearest 100), not 1,000.",
   "say": [
@@ -295,14 +339,19 @@
    "The first is True.",
    "The second is False."
   ],
-  "answer": "True: 615 + 287 is about 900. False: 3,812 − 1,490 is not about 1,000."
+  "answer": "True: 615 + 287 is about 900. False: 3,812 − 1,490 is not about 1,000.",
+  "keep": [{"k": "gk", "p": [["eq", "615 + 287", 36], ["eq", "600 + 300 = {b:900}", 36], ["t", "about 900", "k", 24]]}, {"k": "gk", "p": [["eq", "3,812 − 1,490", 36], ["eq", "4,000 − 1,000 = {b:3,000}", 36], ["t", "not about 1,000", "k", 24]]}, {"k": "gk", "p": [["tbl", [["", "True or False?"], ["615 + 287 is about 900", "True"], ["3,812 − 1,490 is about 1,000", "False"]], {"hl": [[1, 1], [2, 1]]}], ["row", ["t", "600 + 300 = 900", "k", 24], ["t", "4,000 − 1,000 = 3,000", "k", 24], {"gap": 40}]]}]
  },
  "youdo-7": {
   "goal": "We decide: why is Saad wrong about 2,568 + 1,745?",
   "steps": [
-   "2,568 rounds to 2,600. 1,745 rounds to 1,700.",
+   "2,568: circle the hundreds digit, 5. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. 2,568 rounds to 2,600.",
+   "1,745: circle the hundreds digit, 7. Its neighbor is 4.",
+   "4 is 4 or less. Let it rest. 1,745 rounds to 1,700.",
+   "Check on the number line. Each number goes to its nearer end.",
    "2,600 + 1,700 = 4,300.",
-   "3,213 is far from 4,300.",
+   "Compare. Saad's 3,213 is too small.",
    "So 2,568 + 1,745 is about 4,300. Saad is wrong."
   ],
   "why": "The answer must be near 4,300, and 3,213 is much smaller. The exact answer is 4,313.",
@@ -311,7 +360,8 @@
    "3,213 is far from it.",
    "Saad is wrong."
   ],
-  "answer": "2,568 + 1,745 is about 4,300, so Saad is wrong."
+  "answer": "2,568 + 1,745 is about 4,300, so Saad is wrong.",
+  "keep": [{"k": "rnd", "rd": {"kind": "est", "it": [["2,568", 2], ["1,745", 2]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["2,568", 2], ["1,745", 2]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["2,568", 2], ["1,745", 2]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["2,568", 2], ["1,745", 2]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["2,568", 2], ["1,745", 2]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["2,568", 2], ["1,745", 2]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["2,568", 2], ["1,745", 2]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["2,568", 2], ["1,745", 2]], "op": "+"}, "at": "end"}]
  },
  "warm-0": {
   "goal": "We find: 4 × 8 = ?",
@@ -361,5 +411,36 @@
    "531 − 215 = 316."
   ],
   "answer": "531 − 215 = 316."
+ },
+ "warm-1": {
+  "goal": "We find: 1,000 more than 3,450.",
+  "steps": [
+   "1,000 more changes the thousands digit.",
+   "3 thousands and 1 more is 4 thousands.",
+   "The other digits stay the same.",
+   "So 1,000 more than 3,450 is 4,450."
+  ],
+  "why": "1,000 is 1 thousand.",
+  "say": [
+   "1,000 more: 3,450 + 1,000.",
+   "1,000 more than 3,450 is 4,450."
+  ],
+  "answer": "1,000 more than 3,450 is 4,450."
+ },
+ "warm-3": {
+  "goal": "We decide: which is bigger, 3 fourths or 2 fourths?",
+  "steps": [
+   "Both are fourths. The parts are the same size.",
+   "3 parts are more than 2 parts.",
+   "So circle 3 fourths."
+  ],
+  "why": "The parts are the same size, and 3 parts are more than 2.",
+  "say": [
+   "Same size parts.",
+   "3 is more than 2.",
+   "3 fourths is bigger."
+  ],
+  "answer": "3 fourths is bigger.",
+  "keep": [0, 1, {"k": "gk", "p": [["fr", [[3, 4, "3 fourths"], [2, 4, "2 fourths", "g"]]], ["opt", ["3 fourths", "2 fourths"], {}]]}]
  }
 }

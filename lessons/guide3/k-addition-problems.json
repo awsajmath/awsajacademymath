@@ -23,7 +23,7 @@
   {"n": 21, "say": "Let's add on a number line.", "ask": "How many in total?", "look_for": {"right": "7 + 2 = 9. 9 points", "mistake": "Lands on 8 (counting 7 as a jump)."}},
   {"n": 22, "say": "Let's find how many more Khadija needs.", "ask": "How many more?", "look_for": {"right": "6 + 3 = 9. 9 + 1 = 10. 1 more point", "mistake": "Writes 9 (the total so far)."}},
   {"n": 23, "say": "Let's add the children on the bus.", "ask": "How many children now?", "look_for": {"right": "6 + 2 = 8. 8 children now", "mistake": "Writes 2 (only the new children)."}},
-  {"n": 24, "say": "Let's find how many more Khadija needs.", "ask": "How many more?", "look_for": {"right": "5 + 2 = 7. 7 + 2 = 9. Khadija needs 2 more stickers", "mistake": "Answers 9 (the target) or 7 (what Khadija has)."}},
-  {"n": 25, "say": "Let's add in 2 steps.", "ask": "How many in total?", "look_for": {"right": "2 + 3 = 5. Then 5 + 4 = 9. 9 candies", "mistake": "Stops at the first sum (5)."}},
+  {"n": 24, "say": "Let's find how many more Dana needs.", "ask": "How many more?", "look_for": {"right": "3 + 2 = 5. 5 + 3 = 8. Dana needs 3 more shells", "mistake": "Answers 8 (the target) or 5 (what Dana has)."}},
+  {"n": 25, "say": "Let's add in 2 steps.", "ask": "How many in total?", "look_for": {"right": "4 + 1 = 5. Then 5 + 5 = 10. 10 cars", "mistake": "Stops at the first sum (5)."}},
   {"n": 26, "say": "Let's check if Ahmed and Mo have the same.", "ask": "True or false?", "look_for": {"right": "True. 2 + 6 = 8 and 7 + 1 = 8", "mistake": "Says false because the colors are different."}}
  ]}

@@ -23,6 +23,6 @@
   {"n": 21, "say": "Work alone, then tick how you feel.", "ask": "Is breakfast at 8:00 a.m. or p.m.?", "look_for": {"right": "a.m.", "mistake": "Circles p.m.: mixes up morning and evening."}},
   {"n": 22, "say": "Think about when 12 a.m. comes in the day.", "ask": "Which time is the earliest?", "look_for": {"right": "a) 12:13 a.m.", "mistake": "Circles 7:59 a.m.: thinks 12 is late."}},
   {"n": 23, "say": "Read the hour hand, then the minute hand.", "ask": "What time is it?", "look_for": {"right": "9:25 a.m.", "mistake": "Writes 5:45: mixes up the hands."}},
-  {"n": 24, "say": "Think about when a.m. times happen.", "ask": "Why is Mo wrong?", "look_for": {"right": "before; night (when it is dark)", "mistake": "Writes after: thinks a.m. is after noon."}},
+  {"n": 24, "say": "Think about when a.m. times happen.", "ask": "Why is Mo wrong?", "look_for": {"right": "before; night (morning is right too)", "mistake": "Writes after: thinks a.m. is after noon."}},
   {"n": 25, "say": "Morning comes before afternoon.", "ask": "Which time is earlier?", "look_for": {"right": "10:00 a.m.", "mistake": "Circles 2:00 p.m.: thinks 2 is smaller, so earlier."}}
  ]}

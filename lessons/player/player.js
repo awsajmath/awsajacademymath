@@ -10,7 +10,10 @@
     [new RegExp('/lessons/papers/' + G + '/([a-z0-9-]+)\\.json$'), function (m) { return 'papers/' + m[2]; }],
     [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
     [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
-    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }]
+    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }],
+    // assessments (lessons/_kit/publish.py bundle_files): the help of a folder's questions; a weekly quiz folder's question list and pages
+    [new RegExp('/lessons/tests/help/([^/]+)\\.json$'), function () { return 'help'; }, 'help-'],
+    [new RegExp('/lessons/tests/(quiz-[^/]+)/(items\\.json|(?!.*-key\\.html)[^/]+\\.html)$'), function (m) { return m[2]; }]
   ];
   // tiny-inflate 1.0.3 (MIT, (c) 2015-present Devon Govett, https://github.com/foliojs/tiny-inflate), comments taken out
   var TINF_OK = 0;
@@ -241,6 +244,35 @@
     }
     return JSON.parse(new TextDecoder('utf-8').decode(bytes));
   }
+  // a lesson page's data on the live site (publish.py --stage + compress_lessons.py; the repo's pages stay plain):
+  // window.LESSON = __awz("<base64>") gives the first object, Object.assign(window.LESSON, __awz(1)) the second.
+  // Packed: the JSON's byte length (4 bytes), then raw deflate of a list of pieces: text, or [start, length] of earlier text.
+  var rest = null;
+  function unpack(b64) {
+    var s = atob(b64), b = new Uint8Array(s.length), i;
+    for (i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
+    var n = (b[0] | (b[1] << 8) | (b[2] << 16) | (b[3] << 24)) >>> 0, t = '';
+    JSON.parse(new TextDecoder('utf-8').decode(tinf_uncompress(b.subarray(4), new Uint8Array(n)))).forEach(function (p) {
+      t += typeof p === 'string' ? p : t.substr(p[0], p[1]); });
+    return JSON.parse(t);
+  }
+  window.__awz = function (z) {
+    if (z === 1) { var r = rest; rest = null; return r; }
+    var two = unpack(z); rest = two[1]; return two[0];
+  };
+  // the lesson data in another lesson page's text (packed or plain), or null: use this, not a pattern of your own
+  window.awsajLessonOf = function (html) {
+    html = String(html || '');
+    try {
+      var z = /<script>window\.LESSON = __awz\("([^"]*)"\);<\/script>/.exec(html);
+      if (z) { var two = unpack(z[1]); return Object.assign(two[0], two[1]); }
+    } catch (e) { return null; }
+    var o = null;
+    var a = /<script>window\.LESSON = (\{.*\});<\/script>/.exec(html), b = /<script>Object\.assign\(window\.LESSON, (\{.*\})\);<\/script>/.exec(html);
+    try { if (a) o = JSON.parse(a[1]); } catch (e) { }
+    try { if (b) o = Object.assign(o || {}, JSON.parse(b[1])); } catch (e) { }
+    return o;
+  };
   function load(url) {
     if (data[url]) return Promise.resolve(data[url]);
     if (!pending[url]) pending[url] = real.call(window, url).then(function (r) { return r.ok ? r.arrayBuffer() : null; })
@@ -264,7 +296,7 @@
     var p = decodeURIComponent(u.pathname);
     for (var i = 0; i < RULES.length; i++) {
       var m = RULES[i][0].exec(p);
-      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
+      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + (RULES[i][2] || '') + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
     }
     return null;
   }
@@ -282,7 +314,8 @@
       var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
       if (t) return load(t.bundle).then(function (d) {
         if (d && Object.prototype.hasOwnProperty.call(d, t.key))
-          return new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
+          return typeof d[t.key] === 'string' ? new Response(d[t.key], { status: 200, headers: { 'Content-Type': 'text/html' } })
+            : new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
         return real.apply(self, args);
       });
     } catch (e) { }
@@ -342,6 +375,7 @@
   if (APLUS && PLAYER_DIR) {
     document.documentElement.classList.add('aplus', 'aplus-boot');
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'aplus.css'; document.head.appendChild(l);
+    if (!window.AwsajLooks) { const lk = document.createElement('script'); lk.src = PLAYER_DIR + 'looks.js'; document.head.appendChild(lk); }   // Light / Dark / Soft lavender (looks.js, wave 3)
   }
 
   /* ---------- icons: Lucide (vendor/lucide.js, loaded by tools.js; ISC), the one set for every button (lessons/_kit/handoff/ICONS.md) ---------- */
@@ -400,6 +434,28 @@
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
+  // two or more sums side by side in one line ("45 + 16 = [ ]    45 − 16 = [ ]"): each sum is kept whole, so a full line
+  // breaks between the sums, never inside one (final audit, 23 Dec: "45 − 16" ended a line and "= [ ]" began the next)
+  (function keepSums() {
+    const GAP = /[ \u2002\u2003]*(?:\u00a0[ \u00a0\u2002\u2003]+| [ \u00a0\u2002\u2003]+)/;
+    slides.forEach(s => s.querySelectorAll('.frame').forEach(f => {
+      if (!GAP.test(f.textContent)) return;
+      const runs = [[]];
+      [...f.childNodes].forEach(n => {
+        if (n.nodeType === 1 && (n.tagName === 'BR' || n.tagName === 'DIV' || n.tagName === 'P')) { runs.push([]); return; }
+        while (n.nodeType === 3) {
+          const m = n.data.includes('\n') ? null : GAP.exec(n.data); if (!m) break;
+          const gap = m.index ? n.splitText(m.index) : n, rest = gap.data.length > m[0].length ? gap.splitText(m[0].length) : null;
+          if (gap !== n) runs[runs.length - 1].push(n);
+          runs.push([]); if (!rest) return; n = rest;
+        }
+        runs[runs.length - 1].push(n);
+      });
+      const sum = r => { const x = r.map(n => n.textContent).join(''); return /[=<>]/.test(x) && x.length < 60 && !r.some(n => n.nodeType === 1 && n.querySelector('svg, img')); };
+      if (runs.filter(r => r.length).length < 2) return;
+      runs.filter(r => r.length > 1 && sum(r)).forEach(r => { const w = document.createElement('span'); w.className = 'eqkeep'; r[0].before(w); w.append(...r); });
+    }));
+  })();
   // You Do rows with a drawing: the rendered .q is a flex column (words over the drawing), so each text run and fraction
   // of the words was its own stacked line ("Find / 1/2 / + / 1/4"). Keep the words before the drawing in one line box.
   function yqWrap(root) {
@@ -422,7 +478,7 @@
   let size = (() => { try { const v = +localStorage.getItem('awsajPlayer:penSize'); return v >= 0 && v <= 2 && localStorage.getItem('awsajPlayer:penSize') !== null ? v : 1; } catch (e) { return 1; } })();
   /* the pen bar's two sliders (Tim, 5 Dec, night): Size (the pen's width, 2 to 40) and Transparency (0 to 90 %). Both are
      remembered on this device. The Size slider starts at the Settings size (thin / medium / thick) and goes back to it
-     when that size is changed; the highlighter and the eraser grow and shrink with it. */
+     when that size is changed; the eraser grows and shrinks with it. */
   const PEN_W = [2, 40], PEN_T = [0, 90];
   const lsNum = (k, lo, hi) => { try { const v = localStorage.getItem(k); if (v === null || v === '' || isNaN(+v)) return null; return Math.max(lo, Math.min(hi, +v)); } catch (e) { return null; } };
   let penW = lsNum('awsajPlayer:penW', PEN_W[0], PEN_W[1]), penT = lsNum('awsajPlayer:penT', PEN_T[0], PEN_T[1]) || 0;
@@ -432,6 +488,16 @@
     penW = Math.max(PEN_W[0], Math.min(PEN_W[1], Math.round(+v) || SIZES.pen[size]));
     try { localStorage.setItem('awsajPlayer:penW', String(penW)); } catch (e) { }
   }
+  // the Highlighter has its own color, size and transparency (Tim, 23 Dec: "similar options as to the pen and magic marker")
+  const HL_COLS = [['#ffd400', 'Yellow'], ['#3ddc5b', 'Green'], ['#29b6f6', 'Blue'], ['#ff5ca8', 'Pink'], ['#ff9100', 'Orange'], ['#a566ff', 'Purple']], HL_W = [8, 70], HL_T = 65;
+  let hlC = (() => { try { const c = localStorage.getItem('awsajPlayer:hlColor'); return HL_COLS.some(x => x[0] === c) ? c : HL_COLS[0][0]; } catch (e) { return HL_COLS[0][0]; } })();
+  let hlW = lsNum('awsajPlayer:hlW', HL_W[0], HL_W[1]), hlT = (v => v == null ? HL_T : v)(lsNum('awsajPlayer:hlT', PEN_T[0], PEN_T[1]));
+  const curHlW = () => hlW == null ? SIZES.hl[size] : hlW;
+  const hlSave = (k, v) => { try { localStorage.setItem('awsajPlayer:' + k, String(v)); } catch (e) { } };
+  const HL = { colors: HL_COLS, range: { w: HL_W, t: PEN_T }, color: () => hlC, w: curHlW, t: () => hlT,
+    setColor: c => { if (HL_COLS.some(x => x[0] === c)) hlSave('hlColor', hlC = c); },
+    setW: v => hlSave('hlW', hlW = Math.max(HL_W[0], Math.min(HL_W[1], Math.round(+v) || curHlW()))),
+    setT: v => hlSave('hlT', hlT = Math.max(PEN_T[0], Math.min(PEN_T[1], Math.round(+v) || 0))) };
   function setPenT(v) {
     penT = Math.max(PEN_T[0], Math.min(PEN_T[1], Math.round(+v) || 0));
     try { localStorage.setItem('awsajPlayer:penT', String(penT)); } catch (e) { }
@@ -474,10 +540,11 @@
   window.addEventListener('resize', fit); fit();
 
   function secOf(i) { return (slides[i] && slides[i].dataset.sec) || ''; }
-  // answer slides: answers appear one at a time (next / → / click on a question); going back shows them all
+  // answer slides: every answer starts hidden, also when the class comes back to the slide (Tim 23 Dec). They appear one at
+  // a time (next / → / click on a question), or all together with Show answer (magic.js, answer.steps)
   const STEP_SEL = '.aval, .ylist.ans .a';
   function steps() { return [...slides[cur].querySelectorAll(STEP_SEL)]; }
-  function revealNext() { const h = steps().find(x => x.classList.contains('stephide')); if (h) h.classList.remove('stephide'); return !!h; }
+  function revealNext() { const h = steps().find(x => x.classList.contains('stephide')); if (h) { h.classList.remove('stephide'); syncAns(); } return !!h; }
   // picking a problem: slides with several problems (warm-up, check, You Do, exit) glow yellow on the picked one,
   // and its Guide D note glows too. ↑ / ↓ (or the ▲ ▼ buttons) step through problems with any tool on, pen included.
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
@@ -526,7 +593,7 @@
     if (!probs().length) return d > 0 ? $('next').click() : $('prev').click();
     stepProblem(d);
     // answer slides: moving onto a problem shows its answer
-    const el = probs()[pick], a = el && el.querySelector(STEP_SEL); if (a) a.classList.remove('stephide');
+    const el = probs()[pick], a = el && el.querySelector(STEP_SEL); if (a) { a.classList.remove('stephide'); syncAns(); }
   }
   /* the Short lesson (short.js, Tim 12 Dec): a slide left out of the short path is stepped over by Next, Back and the
      arrows (a jump from Contents still opens it); the count reads "4 / 9" */
@@ -549,14 +616,13 @@
   }
   function show(i) {
     closePop(true);
-    const back = i < cur;
     cur = Math.max(0, Math.min(slides.length - 1, i));
-    steps().forEach(x => x.classList.toggle('stephide', !back));
+    steps().forEach(x => x.classList.add('stephide'));
     slides.forEach((s, k) => s.classList.toggle('on', k === cur));
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = countText();
     const a = slides[cur].querySelector('.answer');
-    if (a) a.hidden = true;
+    if (a) { a.hidden = true; const n = a.textContent.length; a.classList.toggle('long', n > 44 && n <= 130); a.classList.toggle('xlong', n > 130); }
     try { if (window.AwsajMagic && window.AwsajMagic.ans) window.AwsajMagic.ans.reset(); } catch (e) { }
     syncAns();
     $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
@@ -614,7 +680,7 @@
       if (!n.nodeValue.trim()) continue; const p = n.parentElement; if (!p || p.closest(FILL_SKIP) || p.closest('svg')) continue;
       const rg = document.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add);
     }
-    root.querySelectorAll('img, svg, canvas, .sbox, .jbox, td, th').forEach(e => {
+    root.querySelectorAll('img, svg, canvas, aw-more, .sbox, .jbox, td, th').forEach(e => {
       if (e.closest(FILL_SKIP) || (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg'))) return; add(e.getBoundingClientRect()); });
     return x1 < x0 ? null : { x: (x0 - t.left) / k, y: (y0 - t.top) / k, w: (x1 - x0) / k, h: (y1 - y0) / k };
   }
@@ -651,11 +717,65 @@
       g.childNodes.forEach(n => { if (n.nodeType === 3 && isBox(n.previousSibling)) n.nodeValue = n.nodeValue.replace(/^\s+(?=,)/, ''); });
     });
   }
+  /* "1. Count the sides. 2. Circle the shape.": each numbered job starts on its own line */
+  function listLines(root) {
+    root.querySelectorAll('.prompt, .ctxt, .etxt').forEach(P => {
+      if (P.dataset.ll || P.closest('svg, .ylist')) return; P.dataset.ll = '1';
+      const all = P.textContent; if (!/(^|\s)1\. \S/.test(all) || !/[.?!”]\s+2\. \S/.test(all)) return;
+      [...P.childNodes].forEach(n => {
+        if (n.nodeType !== 3) return;
+        const parts = n.nodeValue.split(/\s+(?=[1-9]\. [A-Z“])/); if (parts.length < 2) return;
+        const f = document.createDocumentFragment();
+        parts.forEach((x, i) => { if (i && !/^\s*★*\s*$/.test(parts[i - 1])) f.append(document.createElement('br')); else if (i) f.append(' '); f.append(x); });
+        n.replaceWith(f);
+      });
+    });
+  }
+  /* A number is never split over two lines: a mixed number ("2" + "1/3"), a fraction or a box and the mark or the unit right
+     after it, and the numbers on both sides of + − × ÷ stay together (.mglue, no wrap). A long sentence may still turn at "=";
+     a short one of numbers only ("5 + 3 = 8") stays whole. */
+  function mathGlue(root) {
+    const NUM = '\\d+(?:,\\d{3}(?!\\d))*(?:\\.\\d+)?', TOK = new RegExp('(' + NUM + '(?:\\s?(?:%|°))?)|([+×÷−=<>]|(?<=\\s)-(?=\\s))|([.,;:?!)\\]”"]+)|([^\\s\\d+×÷−=<>.,;:?!)\\]”"]+|\\S)', 'g'), UNIT = /^(?:(?:mm|cm|km|m|kg|g|L|mL|dh)[²³]?|°|%)$/;
+    const isAtom = n => n.nodeType === 1 && n.matches('.jbox, .sbox, .sfrac');
+    const hosts = new Set(); root.querySelectorAll('.jbox, .sbox, .sfrac').forEach(e => { if (!e.closest('svg, .ylist, .seqglue, .mglue, .spick, .sch') && !(e.parentElement.closest('.sfrac, .jbox, .sbox'))) hosts.add(e.parentElement); });
+    root.querySelectorAll('.prompt, .frame, .wtxt, .ctxt, .etxt').forEach(e => { if (!e.closest('.ylist') && /\d\s*[+×÷−]\s*\d|\(\d+,\s*\d+\)/.test(e.textContent)) hosts.add(e); });
+    hosts.forEach(P => {
+      const a = [];                                        // the line's pieces, in order: number, box, fraction, sign, mark, word
+      P.childNodes.forEach(n => {
+        if (n.nodeType === 3) { let m; TOK.lastIndex = 0; while ((m = TOK.exec(n.nodeValue))) a.push({ n, s: m.index, e: m.index + m[0].length, k: m[1] ? 'n' : m[2] ? 'o' : m[3] ? 'p' : 'w', t: m[0], sp: m.index > 0 ? /\s/.test(n.nodeValue[m.index - 1]) : a.length && a[a.length - 1].n !== n && a[a.length - 1].n.nodeType === 3 }); }
+        else if (n.nodeType === 1) a.push({ n, k: isAtom(n) ? (n.matches('.sfrac') ? 'f' : 'b') : n.matches('.mixw') ? 'n' : 'x', t: '', len: n.matches('.jbox') ? (n.getAttribute('data-an') || '1').length * 1.6 : 1.5 });
+      });
+      const val = x => x && /^[nfb]$/.test(x.k), size = x => x.t ? x.t.length + 1 : (x.len || 1) + 1;
+      const join = a.map((x, i) => { const y = a[i + 1]; if (!y || x.k === 'x' || y.k === 'x') return false;
+        if (x.k === 'n' && (y.k === 'f' || (y.k === 'b' && x.n.nodeType === 1))) return true;                                    // 2 and 1/3
+        if (y.k === 'p' && (!y.sp || x.k === 'b' || x.k === 'f') && x.k !== 'w') return true;     // the mark after it ("□ ." too)
+        if ((x.k === 'b' || x.k === 'f' || x.k === 'n') && y.k === 'w' && UNIT.test(y.t)) return true;   // the unit
+        if (x.k === 'o' && x.t !== '=' && val(y) && val(a[i - 1])) return true;         // + 3
+        if (y.k === 'o' && y.t !== '=' && val(x) && val(a[i + 2])) return true;         // 5 +
+        return false; });
+      a.forEach((x, i) => { const y = a.slice(i, i + 5);      // "(2, 5)", "(□, □)": a point stays whole
+        if (x.t === '(' && y.length === 5 && val(y[1]) && y[2].t === ',' && val(y[3]) && /^\)/.test(y[4].t)) for (let q = i; q < i + 4; q++) join[q] = true; });
+      a.forEach((x, i) => {                                // "5 + 3 = 8": numbers only and short
+        if (x.k !== 'o' || x.t !== '=' || !(a[i - 1] && a[i - 1].k === 'n') || !(a[i + 1] && a[i + 1].k === 'n')) return;
+        let s = i - 1, e = i + 1; while (s > 0 && join[s - 1]) s--; while (e < a.length - 1 && join[e]) e++;
+        if (a.slice(s, e + 1).every(q => q.t) && a.slice(s, e + 1).reduce((q, y) => q + size(y), 0) <= 16) join[i - 1] = join[i] = true; });
+      const runs = []; for (let i = 0; i < a.length; i++) { if (!join[i]) continue; let e = i; while (join[e]) e++; runs.push([i, e]); i = e; }
+      runs.reverse().forEach(([s, e]) => {
+        const A = a[s], B = a[e]; if (a.slice(s, e + 1).reduce((q, y) => q + size(y), 0) > 34) return;    // too long for one line
+        if (a.slice(s, e + 1).some(y => y.n.nodeType === 1 && y.n.closest('.seqglue'))) return;
+        const r = document.createRange(); A.n.nodeType === 3 ? r.setStart(A.n, A.s) : r.setStartBefore(A.n); B.n.nodeType === 3 ? r.setEnd(B.n, B.e) : r.setEndAfter(B.n);
+        const g = document.createElement('span'); g.className = 'mglue'; g.style.whiteSpace = 'nowrap';
+        g.appendChild(r.extractContents()); r.insertNode(g);
+      });
+    });
+  }
   // move the flowing children of box into .fillarea > .fillin (once)
   function fillWrap(box, keep) {
     seqGlue(box);
     let area = box.querySelector(':scope > .fillarea');
     if (area) return area;
+    try { listLines(box); } catch (e) { console.warn('listLines', e); }
+    try { mathGlue(box); } catch (e) { console.warn('mathGlue', e); }
     const kids = [...box.childNodes].filter(n => n.nodeType === 3 ? n.nodeValue.trim() : n.nodeType === 1 && !n.matches(keep));
     if (!kids.length) return null;
     area = document.createElement('div'); area.className = 'fillarea';
@@ -707,8 +827,12 @@
       for (let n = 0; n < 7; n++) { const m = (lo + hi) / 2; set(m, 1); if (over() <= 1.005) lo = m; else hi = m; }
       set(lo, 1); return;
     }
-    let f = 1;
-    for (let n = 0; n < 8 && f > FILL_MIN; n++) { const o = over(); if (o <= 1.005) break; f = Math.max(FILL_MIN, f * Math.min(0.97, 1 / o)); set(0, f); }
+    let f = 1, big = 1;
+    for (let n = 0; n < 8 && f > FILL_MIN; n++) { const o = over(); if (o <= 1.005) break; big = f; f = Math.max(FILL_MIN, f * Math.min(0.97, 1 / o)); set(0, f); }
+    // the words take fewer lines once they are smaller, so that size can be far too small: go back up as far as it still fits
+    if (f < 0.9 && big > f && over() <= 1.005) { let lo = f, hi = big;
+      for (let n = 0; n < 5; n++) { const m = (lo + hi) / 2; set(0, m); if (over() <= 1.005) lo = m; else hi = m; }
+      set(0, lo); }
   }
   // a problem box with one picture (a grid, a chart, a clock, a ten frame ...): the words on the left, the picture on the
   // right as big as the box allows (Tim, 4 Dec "Small grids, graphs and charts on cards": question left, picture the full
@@ -747,10 +871,40 @@
     const want = minK || 0.9;
     for (let n = 0; n < 6 && kt < want && kp > 0.5; n++) { kp *= 0.9; kt = fit(kp); }   // the words too small: give them room
     if (!kt || kt < Math.min(0.75, want)) { unSide(area); return 0; }
+    growSmall(words, W - pb.w * kp - GAP, kt, () => { const i = inkBox(inn), r = slideRect(inn); return !i || (Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y) <= H + 1 && i.w <= W + 1); });
     const r = inkBox(pic); return r ? r.w * r.h : 0;
   }
+  // the words' column: a line to fill in or to choose from ("□ kg", "Yes No because ___") came out much smaller than the
+  // question above it. It grows up to the question's size while its lines stay as they are and everything still fits.
+  function growSmall(words, Wt, k, good) {
+    const size = e => { const t = document.createTreeWalker(e, 4, { acceptNode: n => n.nodeValue.trim() && n.parentElement.closest('.jbox, .sbox, .fn, .fd, style, script') === null ? 1 : 3 }).nextNode(); return parseFloat(getComputedStyle(t ? t.parentElement : e).fontSize); };
+    const big = Math.max(...words.map(e => size(e) * (+e.style.zoom || 1)));
+    words.filter(e => e.matches('.frame, .wtxt, .etxt') && !e.querySelector('svg, img')).forEach(e => {
+      const f = size(e), set = z => { e.style.zoom = z; e.style.width = (Wt / z) + 'px'; }, tall = z => slideRect(e).h / z;
+      const h = tall(k); let ok = k;
+      for (let z = k * 1.12; f * z <= big * 1.01; z *= 1.12) { set(z); if (!good() || tall(z) > h * 1.05 || e.scrollWidth > e.clientWidth + 2) break; ok = z; }
+      set(ok); });
+  }
+  // a full-row warm-up box (wide and short): the words, the picture and its cards in one line, left to right, each as big as
+  // the row allows (stacked, they came out too small to read). Returns the picture's size, or 0 when they do not fit so.
+  function fillLine(area, least) {
+    const inn = area.querySelector(':scope > .fillin'), ws = inn.querySelector(':scope > .wside');
+    const kids = [...inn.children].filter(e => !e.matches('style, script, template')).flatMap(e => e === ws ? [...ws.children] : [e]);
+    const pics = kids.filter(e => e.matches(FILL_PIC)); if (pics.length !== 1 || kids.length < 2) return 0;
+    const A = slideRect(area), W = A.w, H = A.h, GAP = 36; if (ws) { ws.style.zoom = ''; ws.style.width = ''; }
+    inn.classList.add('fillline'); inn.style.zoom = ''; inn.style.width = W + 'px'; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = e === pics[0] ? '' : 'nowrap'; });
+    const cap = kids.map(e => e === pics[0] ? picCap(e) : FILL_TEXT), pi = kids.indexOf(pics[0]);
+    const set = (kw, kp) => kids.forEach((e, i) => { e.style.zoom = Math.min(cap[i], i === pi ? kp : kw); });
+    const ok = () => { const b = kids.map(e => inkBox(e)).filter(Boolean), y0 = Math.min(...b.map(r => r.y)), y1 = Math.max(...b.map(r => r.y + r.h));
+      return b.reduce((s, r) => s + r.w, 0) + GAP * (b.length - 1) <= W && y1 - y0 <= H + 1; };
+    const best = f => { let lo = 0, hi = 3; for (let n = 0; n < 9; n++) { const m = (lo + hi) / 2; f(m); if (ok()) lo = m; else hi = m; } return lo; };
+    const k = best(m => set(m, m)); if (k < (least || 0.6)) { unSide(area); return 0; }
+    const kp = Math.max(k, best(m => set(Math.min(k, 1.1), m))), kw = Math.max(Math.min(k, 1.1), best(m => set(m, kp)));
+    set(kw, kp); if (!ok()) set(k, k);
+    const r = inkBox(pics[0]); return r ? r.w * r.h : 0;
+  }
   function unSide(area) {
-    const inn = area.querySelector(':scope > .fillin'); inn.classList.remove('fillside', 'wsplit');
+    const inn = area.querySelector(':scope > .fillin'); inn.classList.remove('fillside', 'wsplit', 'fillline');
     [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
     inn.querySelectorAll(':scope > .wside > *').forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
   }
@@ -795,13 +949,18 @@
     // each try lays the problem out and says whether it could (the side layout cannot when the words would be too small)
     const tries = [() => { unSide(area); fillBlocks(area); return true; }, () => { unSide(area); fillBlocks(area, 1, 1.2); return true; },
       () => { unSide(area); fillBlocks(area, 1, 1); return true; }]
-      .concat(wMaxes.map(w => () => fillSide(area, w, 0.75) > 0));
+      .concat(wMaxes.map(w => () => fillSide(area, w, 0.75) > 0))
+      .concat(area.parentElement.matches('.fillrow') ? [() => { unSide(area); return fillLine(area) > 0; }] : []);
     let best = -1, bs = null;
     tries.forEach((t, i) => { if (i && !t()) return;          // try 0 is the layout already there
       const sc = score(), pass = sc.s >= FILL_RULE - 0.005;
       const better = !bs || (pass && !bs.pass) || (pass === bs.pass && (pass ? sc.a > bs.a * 1.02 : sc.s > bs.s + 0.01));
       if (better) { best = i; bs = Object.assign(sc, { pass }); } });
     if (best !== tries.length - 1 && !(best > 0 && tries[best]())) tries[0]();      // lay out the best again (the last try is still there)
+    // a wide and short box where the words over the picture came out too small to read: side by side, the words at least 0.5x
+    const small = () => Math.min(...[...inn.children].filter(e => !e.matches('style, script, template') && inkBox(e)).map(e => +e.style.zoom || 1));
+    if (small() < 0.5 && A.w > A.h * 3) {
+      if (!(fillLine(area, 0.55) > 0) && !(fillSide(area, 0.5, 0.5) > 0)) { unSide(area); fillBlocks(area); } }
   }
   // a box and the mark right after it ("□." "□?") stay on one line when the sentence wraps
   function glue(e) {
@@ -823,23 +982,33 @@
     const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? r.h / i.h : 0; };
     set();
     inn.querySelectorAll('.ylist .yw').forEach(e => { const r = slideRect(e); if (r.w > A.w) { e.style.whiteSpace = 'normal'; e.dataset.fillws = '1'; } });
+    // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
+    // get a height cap, so the row's words, drawing and answer stay inside the row (nothing runs into the next row)
+    const cap = () => rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
+      li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
+        if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
+    let capped = false; inn.classList.remove('filltight');
     for (let n = 0; n < 24 && k > FILL_MIN; n++) {
       // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
       const all = inkBox(inn);
       const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(over);
-      if (!tall) break; k *= 0.93; set();
+      if (!tall) break;
+      // before the words get too small to read from the back of the room: wider answers, and a fair share of the height for
+      // the rows with a drawing (their own height counts as 0), then again from full size (final audit, 23 Dec: one
+      // drawing shrank the whole answers list to a third of its size)
+      if (!capped && k < 0.66) { capped = true; inn.classList.add('filltight'); k = 1; set(); continue; }
+      if (capped === true && k < 0.5) { capped = 2; k = 0.75; set(); cap(); continue; }   // still too tall: the drawings give way
+      k *= 0.93; set();
     }
-    // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
-    // get a height cap, so the row's words, drawing and answer stay inside the row (nothing runs into the next row)
-    rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
-      li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
-        if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
+    cap();
   }
 
   // work space under a prompt-only problem (Tim, 4 Dec): no label, no dashed box. Grid paper (the sheets' faint grid)
   // where students work out numbers; blank for drawing (and for a prompt with no numbers).
   const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
   function fillSlide(sec) {
+    if (sec.dataset.ms === 'chart' || sec.dataset.ms === 'finish') return;   // Mastery Practice (mastery.js): its own layout
+    if (sec.dataset.sec === 'Homework') return;   // the homework's own cards (homework.js, lessons/paper/paper.css)
     if (sec.dataset.sec === 'Title' || sec.dataset.sec === 'Where we are') return;   // laid out already (Where we are: M15, its own path of cards)
     const cells = [...sec.querySelectorAll(FILL_CELLS)];
     if (cells.length) {
@@ -956,7 +1125,7 @@
   // shape) sits the full height beside the words (words left, picture right) when that makes it bigger; a wide strip
   // (a number line, a bar, a row of counters) stays under the words and grows to the full width (Tim, 4 and 5 Dec)
   function fillOne(area) {
-    area.querySelectorAll(':scope > .fillin.fillearn').forEach(e => { e.classList.remove('fillearn'); e.style.zoom = ''; e.style.width = ''; e.querySelectorAll(':scope > .learn').forEach(x => { x.style.maxWidth = ''; }); const v = e.querySelector(':scope > .lvis'), sv = v && [...v.querySelectorAll('svg, img')].find(x => !x.parentElement.closest('svg'));
+    area.querySelectorAll(':scope > .fillin.fillearn').forEach(e => { e.classList.remove('fillearn', 'learntop'); e.style.zoom = ''; e.style.width = ''; e.querySelectorAll(':scope > .learn').forEach(x => { x.style.maxWidth = ''; }); const v = e.querySelector(':scope > .lvis'), sv = v && [...v.querySelectorAll('svg, img')].find(x => !x.parentElement.closest('svg'));
       if (sv && sv.dataset.ls != null) { sv.style.cssText = sv.dataset.ls; delete sv.dataset.ls; } });
     area.querySelectorAll('.learn > .lvis [data-gl]').forEach(e => { e.style.cssText = e.dataset.gl; delete e.dataset.gl; });   // growLearn's size off first
     fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); learnSide(area); }
@@ -978,22 +1147,28 @@
     // the words at their own size, or smaller down to the 0.75x floor; for each, the biggest picture that still fits
     // and the key words' column at half the width, or wider (fewer lines, so more height for the picture)
     const zw = (z, cw) => { inn.style.zoom = z; inn.style.width = (A.w / z) + 'px'; L.style.maxWidth = (A.w * cw / z) + 'px'; };
-    let best = null;
-    // a slide whose key words do not fit at the floor beside any picture (many words, Arabic lines, a long rule): the
-    // words go smaller, as on the old Learn block, so the picture keeps its size there (Ana, 11 Dec: G3 numerators)
-    const zs = [1, 0.9, 0.8, 0.75, 0.65, 0.55, 0.45, 0.38];
-    if (w0 && h0) for (const z of zs) for (const cw of [0.5, 0.6, 0.7]) {
-      if (z < 0.75 && best && best.sz > s0 + 0.01) break;
-      zw(z, cw); set(0.05); if (!fits()) continue;
+    // the layouts are scored on the picture AND on how big the key words are: a big picture beside tiny words loses to a
+    // smaller picture with words the class can read (full audit, 23 Dec: 1 more). Three layouts are tried: the picture
+    // rule's own, the words beside the picture, and the words in a row across the top with the picture under them
+    const bw = L.querySelector('.chip b'), wh = () => bw ? bw.getBoundingClientRect().height / k : 1, NEED = 1;
+    const tx = [...sv.querySelectorAll('text')].filter(e => e.textContent.trim()), small = () => tx.length ? Math.min(1, Math.min(...tx.map(e => e.getBoundingClientRect().height || 99)) / k / 34) : 1;   // the smallest words in the picture
+    const score = (sz, z, t = 1) => sz * Math.pow(Math.min(1, z / NEED), 2) * t;
+    zw(1, 0.5); const full = wh() || 1; let best = null;
+    const grow = (z, top, cw) => {
+      zw(z, cw); set(0.05); if (!fits()) return;
       let lo = 0.05, hi = Math.min(picCap(pic), 6) / z;
-      for (let n = 0; n < 10; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
-      set(lo); const sz = fits() ? size() : 0;
-      if (sz && (!best || sz > best.sz + 0.02)) best = { sz, z, cw, lo };
+      for (let n = 0; n < 9; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
+      set(lo); const sz = fits() ? size() : 0, v = score(sz, z, small());
+      if (sz && (!best || v > best.v + 0.015)) best = { v, z, cw, lo, top };
+    };
+    if (w0 && h0) {
+      for (const z of [1, 0.9, 0.8, 0.72, 0.65, 0.6, 0.55, 0.5, 0.44, 0.38]) { if (best && (z < 0.55 || score(1, z) <= best.v)) break; for (const cw of [0.5, 0.6, 0.7]) grow(z, false, cw); }
+      if (L.querySelectorAll('.chip').length > 1) { inn.classList.add('learntop'); for (const z of [1, 0.9, 0.8, 0.72, 0.65, 0.6]) { if (best && score(1, z) <= best.v) break; grow(z, true, 1); } inn.classList.remove('learntop'); }
     }
-    if (best && best.sz > s0 + 0.01) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
-    inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = '';
-    // the rule's layout was bigger: put it back
-    inn.classList.remove('fillearn'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep;
+    // the picture rule's own layout, scored the same way
+    const put = () => { inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = ''; inn.classList.remove('fillearn', 'learntop'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep; };
+    const zi = inn.style.cssText; put(); const v0 = score(s0, wh() / full, small());
+    if (best && best.v > v0 + 0.01) { unSide(area); inn.classList.add('fillearn'); inn.classList.toggle('learntop', best.top); [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; }); inn.style.cssText = zi; sv.style.maxWidth = 'none'; sv.style.maxHeight = 'none'; zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; }
   }
   // a Learn slide (.learn: key words beside a picture): the block shrinks to fit the words' width, and its picture keeps
   // its own size cap, leaving the slide's lower part empty. The picture grows into the free height and width, as big as
@@ -1166,7 +1341,7 @@
   function closePop(quiet) {
     if (popM) { popM.remove(); popM = null; popSrc = null; }
     if (pop < 0) return false;
-    if (popRev && popRev.cur === cur) { const st = steps(); if (st.length === popRev.l.length) st.forEach((x, i) => x.classList.toggle('stephide', !popRev.l[i])); }
+    if (popRev && popRev.cur === cur) { const st = steps(); if (st.length === popRev.l.length) { st.forEach((x, i) => x.classList.toggle('stephide', !popRev.l[i])); syncAns(); } }
     popRev = null;
     pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen');
     popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
@@ -1316,6 +1491,9 @@
     }
     c.save(); c.globalAlpha = Math.min(INK_A, s.a == null ? 1 : s.a); c.imageSmoothingEnabled = true; c.drawImage(cv, 0, 0, lw, lh); c.restore();
   }
+  // the Both view (coach.js) shows the student sheet beside the slide: a point on its side belongs to the sheet
+  const bothOn = () => document.documentElement.classList.contains('ly-both');
+  function overSheet(x, y) { const e = bothOn() && document.elementFromPoint(x, y); return !!(e && e.closest('#sheet .spage')); }
   // a Magic color tap (magic.js): inside a closed pen shape on the slide, the You Do pop-up or a sheet / PDF view page,
   // fill it (or clear or recolour the fill already there). Returns true when the tap was inside one.
   function inkFillAt(clientX, clientY, col, a) {
@@ -1323,7 +1501,7 @@
     let cv, get, set, draw, save;
     // another view's own ink that gives its canvas (board.js: the Board): fills there, inside its closed shapes
     if (inkOv) { const o = inkOv; cv = o.cv; get = () => o.get() || []; set = l => o.set(l); draw = () => o.redraw(); save = () => o.save(); }
-    else if (mode === 'sheet') {
+    else if (mode === 'sheet' || overSheet(clientX, clientY)) {
       const i = sheetPages.findIndex(pg => { if (!pg || !pg.cv) return false; const r = pg.cv.getBoundingClientRect(); return r.width && clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom; });
       if (i < 0) return false;
       cv = sheetPages[i].cv; get = () => sheetInk[i] || []; set = l => { sheetInk[i] = l; }; draw = () => redrawSheetPage(i); save = () => store('sheet', sheetInk);
@@ -1351,7 +1529,7 @@
   function drawStroke(c, s, from) {
     const P = s.p; if (!P.length) return;
     c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
-    c.strokeStyle = s.c; c.lineWidth = s.w; c.globalAlpha = (s.hl ? 0.35 : 1) * (s.a == null ? 1 : s.a);
+    c.strokeStyle = s.c; c.lineWidth = s.w; c.globalAlpha = Math.min(1, (s.hl ? 0.35 : 1) * (s.a == null ? 1 : s.a));
     c.beginPath();
     if (P.length < 3) { c.moveTo(P[0][0], P[0][1]); c.lineTo((P[1] || P[0])[0] + (P.length === 1 ? 0.1 : 0), (P[1] || P[0])[1]); }
     else {                                       // smooth: quadratic curves through the midpoints
@@ -1364,7 +1542,8 @@
     c.stroke(); c.restore();
   }
   function newStroke(p, k) {
-    const s = { c: tool === 'hl' ? '#ffd400' : color, w: (tool === 'hl' ? SIZES.hl[size] * penScale() : curPenW()) * k, hl: tool === 'hl', p: [p] };
+    const hl = tool === 'hl', s = { c: hl ? hlC : color, w: (hl ? curHlW() : curPenW()) * k, hl, p: [p] };
+    if (hl) { if (hlT !== HL_T) s.a = Math.round((1 - hlT / 100) / 0.35 * 1000) / 1000; return s; }     // a highlighter line is drawn at 35% (drawStroke) times this
     if (penT > 0) s.a = Math.round((1 - penT / 100) * 100) / 100;     // only a see-through stroke keeps an "a"
     return s;
   }
@@ -1522,6 +1701,7 @@
   function setSize(n) {
     size = Math.max(0, Math.min(2, n));
     try { localStorage.setItem('awsajPlayer:penSize', String(size)); localStorage.removeItem('awsajPlayer:penW'); } catch (e) { }
+    hlW = null; try { localStorage.removeItem('awsajPlayer:hlW'); } catch (e) { }
     penW = null;                              // the Size slider starts again from the Settings size
     try { window.dispatchEvent(new Event('awsaj:pensize')); } catch (e) { }
     document.querySelectorAll('.sz').forEach(b => b.classList.toggle('on', +b.dataset.sz === size));
@@ -1587,6 +1767,10 @@
     const k = cur, slide = !inkOv && !rgInk() && mode !== 'sheet' && pop < 0, wasP = slide ? (pieces[k] || []).slice() : [];
     const put = (l, pc) => { sf.set(l); if (slide) { pieces[k] = pc; renderPieces(); store('pieces', pieces); } sf.redraw(); sf.save(); };
     put([], []);
+    if (slide && bothOn()) {                 // Both: the sheet page beside the slide is cleared too
+      const i = visiblePage(), wasS = (sheetInk[i] || []).slice(), putS = l => { sheetInk[i] = l; redrawSheetPage(i); store('sheet', sheetInk); };
+      if (wasS.length) { putS([]); hpush(() => putS(wasS.slice()), () => putS([])); }
+    }
     if (was.length || wasP.length) hpush(() => put(was.slice(), wasP.slice()), () => put([], []));
   };
   $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : stepSlide(-1);
@@ -1594,7 +1778,7 @@
   // click a question on an answer slide to show just its answer
   slides.forEach(sl => sl.querySelectorAll(STEP_SEL).forEach(a => {
     const box = a.closest('.acell, .ccell, li') || a;
-    box.addEventListener('click', () => { if (tool === 'point') a.classList.remove('stephide'); });
+    box.addEventListener('click', () => { if (tool === 'point') { a.classList.remove('stephide'); syncAns(); } });
   }));
   // a picture view closes on a tap outside it (on the slide area around it)
   window.addEventListener('pointerdown', e => {        // window, capture: before A+'s camera takes the tap
@@ -1647,6 +1831,8 @@
   // full screen; inside an embed (Google Sites) the browser can refuse it, so the lesson then opens in its own tab
   const ownTab = () => { const w = window.open(location.href, '_blank', 'noopener'); if (!w) toast('Open the lesson in its own tab, then press F.'); };
   window.AwsajFullscreen = () => {
+    // inside PD mode (pd-mode.html) the PD mode page goes full screen, so its bar stays (fullscreen-link.js pdHost)
+    try { const t = window.top; if (t !== window && t.AwsajPD && typeof t.AwsajPD.fullscreen === 'function') return t.AwsajPD.fullscreen(); } catch (e) { }
     if (document.fullscreenElement) return document.exitFullscreen();
     const el = document.documentElement;
     if (!document.fullscreenEnabled || !el.requestFullscreen) return ownTab();
@@ -2182,10 +2368,10 @@
     }, 60, 40, c);
   }
   const TOOLS = {
-    hundred: ['🔢 100 square', cfg => {
+    hundred: ['🔢 1 to 100 chart', cfg => {
       if (window.AwsajTK && window.AwsajTK.wants('hundred')) return window.AwsajTK.open('hundred', cfg);   // the kit 100 square (tk/hundred.js)
       const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
-      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '100 square';
+      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '1 to 100 chart';
       openPanel('p-hundred', name + ': pick a color, then click or drag over squares', b => {
         const COLS = ['#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6', '#ffbf80', '#d4b3f0'];
         let pick = COLS[0], down = false, mode = null;
@@ -2406,13 +2592,22 @@
   async function loadHtmlSheet(box, src) {
     src = src || L.sheet;
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
+    // Homework (homework.js) is read at the same time; its page is the last one
+    const HWP = L.homeworkHtml ? readHtmlPages(L.homeworkHtml).catch(() => null) : null;
     const S = await readHtmlPages(src);
     if (!S.pages.length) throw new Error('no pages');
     // Extra Practice (Tim, 15 Dec): its pages (extra.html) follow the sheet's pages in this view, so the teacher keeps
     // teaching the same lesson; their problems have their own data-q keys (the Extra Practice guide problems)
     let X = null;
     if (L.extraHtml) { try { X = await readHtmlPages(new URL(L.extraHtml, location.href).href); } catch (e) { X = null; } }
-    const all = S.pages.map(pg => ({ pg, R: S })).concat(X ? X.pages.map(pg => ({ pg, R: X, xp: true })) : []);
+    // and Mastery Practice (mastery.js), after them
+    let MS = null;
+    if (L.masteryHtml) { try { MS = await readHtmlPages(new URL(L.masteryHtml, location.href).href); } catch (e) { MS = null; } }
+    const msPage0 = S.pages.length + (X ? X.pages.length : 0);
+    const HW = HWP && await HWP, hwPage0 = msPage0 + (MS ? MS.pages.length : 0);
+    // the paper names its questions q-1, q-2 ...: here they are hw-1, hw-2 ..., as on the homework slides
+    if (HW) HW.pages.forEach(pg => pg.querySelectorAll('[data-q^="q-"]').forEach(el => { el.dataset.q = 'hw-' + el.dataset.q.slice(2); }));
+    const all = S.pages.map(pg => ({ pg, R: S })).concat(X ? X.pages.map(pg => ({ pg, R: X, xp: true })) : [], MS ? MS.pages.map(pg => ({ pg, R: MS, ms: true })) : [], HW ? HW.pages.map(pg => ({ pg, R: HW, hw: true })) : []);
     const yd = S.pages.findIndex(pg => pg.querySelector('.sec-youdo'));
     // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
     if (!SMAP.length) S.pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
@@ -2422,12 +2617,18 @@
     if (X) X.pages.forEach((pg, xi) => { const pr = pg.getBoundingClientRect(), pi = S.pages.length + xi;
       pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
         SMAP.push({ q: el.dataset.q, p: pi, xp: true, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    if (MS) MS.pages.forEach((pg, mi) => { const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = qRect(el);
+        SMAP.push({ q: el.dataset.q, p: msPage0 + mi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    if (HW) HW.pages.forEach((pg, hi) => { const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: hwPage0 + hi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
     if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
     box.innerHTML = '';
     xpPage0 = X ? S.pages.length : -1;
-    all.forEach(({ pg, R, xp }, i) => {
+    all.forEach(({ pg, R, xp, ms, hw }, i) => {
       const el = document.createElement('div'); el.className = 'spage hpage' + (xp ? ' xppage' : '');
-      el.innerHTML = xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
+      el.innerHTML = hw ? `<span class="plabel">Homework · page ${i - hwPage0 + 1} of ${HW.pages.length}</span>` : ms ? `<span class="plabel">Mastery Practice · page ${i - msPage0 + 1} of ${MS.pages.length}</span>` : xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
       const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
       f.srcdoc = `<!doctype html><html${R.hAttr}><head><meta charset="utf-8"><base href="${R.base}">${R.css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${R.lvlAttr}${R.bAttr}>${R.wrapped(pg)}</body></html>`;
       const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
@@ -2437,7 +2638,7 @@
       bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
       redrawSheetPage(i);
     });
-    S.fr.remove(); if (X) X.fr.remove(); fitHtmlPages(); updateSheetCount();
+    S.fr.remove(); if (X) X.fr.remove(); if (MS) MS.fr.remove(); if (HW) HW.fr.remove(); fitHtmlPages(); updateSheetCount();
     // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
     if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
   }
@@ -2491,10 +2692,13 @@
     if (!sheetW) noteSheetAnchor();
     sheetW = box.clientWidth;
   }
-  let sheetAnchor = null, anchorHold = 0, followHold = 0;
+  let sheetAnchor = null, anchorHold = 0, followHold = 0, goHold = 0;   // goHold: until this scroll ends (or the teacher moves the sheet by hand), see nav.sheetGoing
   // scroll the picked problem into view; while that smooth scroll runs (it can pause on a busy computer) the sheet does
   // not re-pick the problem under the middle of the view
-  function scrollToFocus(f) { followHold = performance.now() + 2500; f.scrollIntoView({ block: 'center', behavior: 'smooth' }); }      // where the picked problem's frame sits in the sheet view (px from its top), kept as it scrolls
+  function scrollToFocus(f) { followHold = goHold = performance.now() + 2500; f.scrollIntoView({ block: 'center', behavior: 'smooth' }); }      // where the picked problem's frame sits in the sheet view (px from its top), kept as it scrolls
+  ['wheel', 'touchmove', 'pointerdown'].forEach(n => $('sheet').addEventListener(n, () => { goHold = 0; }, { passive: true }));
+  // a scroll cut short by the next one ends too: only the one that has arrived counts
+  $('sheet').addEventListener('scrollend', () => { if (sheetQ && visiblePage() === sheetQ.p) goHold = 0; });
   function noteSheetAnchor() { const f = document.querySelector('.sfocus'), box = $('sheet'); sheetAnchor = f && box && box.clientWidth ? f.getBoundingClientRect().top - box.getBoundingClientRect().top : null; }
   window.addEventListener('resize', fitHtmlPages);
   window.addEventListener('beforeprint', () => document.querySelectorAll('.hframe').forEach(f => f.style.transform = 'none'));
@@ -2570,6 +2774,11 @@
   // HTML sheet: the problem map (L.sheetMap) is measured from the PDF, whose layout can differ from the web page
   // (fonts, pictures that load late). Measure each problem where it really is on the shown page, and again whenever
   // the page re-lays itself out (fonts, pictures, size), then move the frame to match.
+  // a problem's place on its page; a Mastery "Finish it" problem has its working space beside it, so both are in the frame
+  function qRect(el) {
+    const r = el.getBoundingClientRect(), n = el.nextElementSibling; if (!n || !n.matches('.ms-c.wk')) return r;
+    const w = n.getBoundingClientRect(); return { top: r.top, bottom: Math.max(r.bottom, w.bottom), left: r.left, right: w.right, height: r.height };
+  }
   function remapHtmlPage(i) {
     const pg = sheetPages[i], fr = pg && pg.el.querySelector('.hframe'), d = fr && fr.contentDocument;
     const page = d && d.querySelector('.page'); if (!page) return;
@@ -2580,7 +2789,7 @@
     const out = k && hr.width && hr.height;
     let moved = false;
     page.querySelectorAll('[data-q]').forEach(el => {
-      const r = el.getBoundingClientRect(); if (!r.height) return;
+      const r = qRect(el); if (!r.height) return;
       const q = el.dataset.q, v = out
         ? { t: (ir.top + r.top * k - hr.top) / hr.height, b: (ir.top + r.bottom * k - hr.top) / hr.height, l: (ir.left + r.left * k - hr.left) / hr.width, r: (ir.left + r.right * k - hr.left) / hr.width }
         : { t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width };
@@ -2606,10 +2815,10 @@
   }
   /* Teacher wording layout (README "Teacher wording layout"): every note shows the student-facing line first
      ("In this lesson we will ...", "In this problem we ..."), then shaded blocks with colored headings, one per kind,
-     in the same order in every lesson: Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
+     in the same order in every lesson: The Essential Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
   const GKIND = [
     ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
-    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
+    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'The Essential Point'],
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
@@ -2704,10 +2913,11 @@
     // thermometer: the Thermometer tool now (tk/thermometer.js, tools audit 18 Dec), no longer the number line
     ratiotable: c => { const P = Array.isArray(c.pairs) ? c.pairs : [], R = Array.isArray(c.rows) ? c.rows : [];
       if (!P.length || R.length < 2 || !(+P[0][0])) return null; return { k: 'convert', from: R[0], to: R[1], factor: P[0][1] / P[0][0], rows: P.map(p => p[0]) }; },
-    // a rectangle with sides up to 10: the geoboard; any other perimeter set-up: Walk the edge (tk/walkedge.js, Tim 18 Dec)
+    // a rectangle with sides up to 10: the geoboard; any other perimeter set-up, or walk: true: Walk the edge (tk/walkedge.js, Tim 18 Dec)
     perimeter: c => { const S = (c.sides || []).map(Number); if (S.length < 3 || !S.every(x => x > 0)) return null;
-      if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || c.unknown != null) return Object.assign({}, c, { k: 'walkedge' });
-      const a = S[0], b = S[1]; return { k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }; },
+      if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || c.unknown != null || c.walk) return Object.assign({}, c, { k: 'walkedge' });
+      const a = S[0], b = S[1], u = typeof c.units === 'string' ? c.units : typeof c.unit === 'string' ? c.unit : null;
+      return Object.assign({ k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }, u ? { unit: u } : {}); },
     // one rule: the Sorter (rule / not rule); 2 or 3 rules or a 2 × 2 grid: Sort circles (tk/sortcircles.js, Tim 17 Dec)
     venn: c => { const R = c.rules || []; if (!Array.isArray(c.items) || !R.length) return null;
       return R.length === 1 ? { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] } : R.length <= 3 ? { k: 'sortcircles', rules: R, items: c.items, type: c.type } : null; },
@@ -2739,11 +2949,16 @@
     if (c.k === 'fractionbar' && !c.models && !(c.bars > 1) && TOOLS.fractioncircles) return Object.assign({ k: 'fractioncircles', den: c.den, shaded: c.shaded != null ? c.shaded : 0 }, c.label ? { label: c.label } : {}, { swapped: 'fractionbar' });
     if (c.k === 'partition' && (!c.shape || c.shape === 'rectangle')) return Object.assign({}, c, { shape: 'circle' });
     return c; };
-  const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
+  const bestParse = el => { let list = [], meta = {}, rd = null; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
     list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
     if (!guideWhole && el.closest('#guideBody, #guide') && list.some(c => c.k === 'fractionbar' || c.k === 'partition')) {
       const cp = currentProblem(); if (cp && picIsPie(cp.key)) list = list.map(pieSwap); }
+    // a rounding or an estimating problem: the Rounding tool first (Tim 22 Dec), when it can work through this very problem
+    // (tk/rounding.js reads the numbers on screen and its answer is the lesson's). It reads the screen, so nothing is saved
+    // in the lessons; a number line stays in the row, the last of more than three tools goes
+    if (!guideWhole && !el.closest('.gsupport') && !el.classList.contains('gstool') && TOOLS.rounding && !list.some(c => c.k === 'rounding') && window.AwsajRounding && (rd = window.AwsajRounding.setup(el))) {
+      list = [rd].concat(list); if (list.length > 3) { let i = list.length - 1; if (list[i].k === 'numberline' && list.filter(c => c.k === 'numberline').length === 1) i--; list.splice(i, 1); } list = list.slice(0, 3); meta = Object.assign({ rounding: { name: 'Rounding' } }, meta); }
     // a swapped chip that repeats a tool already in the row adds nothing
     list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
     return { list, meta, src: el.dataset.src || 'best' }; };
@@ -2877,7 +3092,39 @@
     applyGuidePick(false);
     try { fbGuideMarks(); } catch (e) { }                 // 💬 on each problem's heading
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
+    if (!guideWhole && mode !== 'sheet') introOnce();
     g3();                                 // SAY, ASK, LOOK FOR + folded More help (guide3.js)
+  }
+  /* Re-audit 23 Dec (S09, option A "Show it once per lesson"): the lesson's "For the class" line ("In this lesson we will ...",
+     L.studentIntro) came back on the title slide twice (the lesson box and This problem), on the Learn slide, and in the notes
+     of other slides. It shows on the first slide where it appears, once (the first copy, the lesson box on the title slide);
+     every other copy of the same words is left out of the Guide (a This problem block left with nothing in it goes too).
+     The whole guide and the sheet view keep everything. */
+  const normT = t => String(t || '').replace(/<[^>]+>/g, ' ').replace(/^\s*(?:students|for the class)\s*:?\s*/i, '').replace(/[^a-z0-9]+/gi, ' ').trim().toLowerCase();
+  let introAt = null;
+  function introFirst(si) {
+    if (introAt != null) return introAt;
+    const has = i => ['Title', 'Learn'].includes(secOf(i)) || normT(GI[i]).includes(si) || normT(GS[i]).includes(si) || normT((L.notes || [])[i]).includes(si);
+    introAt = slides.findIndex((_, i) => has(i));
+    return introAt;
+  }
+  function introOnce() {
+    const si = normT(L.studentIntro || L.student_intro); if (!si) return;
+    const body = $('guideBody'), keep = cur === introFirst(si);
+    const same = e => { const c = e.cloneNode(true); c.querySelectorAll('.tws-stuh, .gbh, .gsub').forEach(x => x.remove()); return normT(c.textContent) === si; };
+    const hits = [...body.querySelectorAll('.gblk.k-stu, .tws-stu, .gbl > p, .gblk > p')].filter(e => !hitIn(e) && same(e));
+    function hitIn(e) { const a = e.parentElement && e.parentElement.closest('.gblk.k-stu, .tws-stu'); return !!(a && body.contains(a) && same(a)); }
+    hits.forEach((e, k) => {
+      if (keep && k === 0) return;
+      // a lone line inside a "For the class" block: the whole block goes
+      const blk = e.closest('.gblk.k-stu') || e.closest('.gblk');
+      const gone = blk && blk !== e && blk.contains(e) && same(blk) ? blk : e;
+      const th = gone.closest('.gthis'); gone.remove();
+      // an "Introduce" heading left with nothing under it goes too
+      if (th) { th.querySelectorAll('h4').forEach(h => { if (/^\s*introduce\s*$/i.test(h.textContent) && (!h.nextElementSibling || /^H4$/.test(h.nextElementSibling.tagName))) h.remove(); });
+        const rest = th.cloneNode(true); rest.querySelectorAll('.gph').forEach(x => x.remove());
+        if (!normT(rest.textContent)) th.remove(); }
+    });
   }
   function toggleGuide(on) {
     const g = $('guide'); const open = on === undefined ? !g.classList.contains('open') : on;
@@ -2996,6 +3243,11 @@
     const nv = window.AwsajNav, toc = (nv && nv.toc) || [];
     const part = toc.find(pt => pt.slides.includes(cur));
     const it = part && (part.items.find(x => x.slide === cur && x.pick != null && x.pick === k) || (k < 0 || part.items.every(x => x.pick == null) ? part.items.find(x => x.slide === cur) : null));
+    if (!it && part) {      // You Do: each problem has its own slide, before the answers slide that the contents name
+      const last = part.items.find(x => x.pick != null), on = last ? part.items.filter(x => x.slide === last.slide) : [], own = last ? part.slides.filter(n => n < last.slide) : [];
+      const y = own.length === on.length ? on[own.indexOf(cur)] : null;
+      if (y) return { key: y.key || '', label: y.label, text: clip(y.text || ((GP[y.key] || {}).intro) || '') };
+    }
     if (!it && k >= 0) { const el = probs()[k]; return { key: '', label: secOf(cur) + ' ' + (k + 1), text: clip(el ? el.textContent : '') }; }
     if (!it) return null;
     return { key: it.key || '', label: it.label, text: clip(it.text || ((GP[it.key] || {}).intro) || '') };
@@ -3043,17 +3295,39 @@
     if (pl) { const t = pieceTool(pl); return { tool: t, title: toolName(t.k) }; }
     return null;
   }
+  /* Two groups on every form (Tim, 22 Dec, mockup feedback-check/contextual, option B): "Something wrong?" with the
+     problems most likely for THIS surface, then "What works, or an idea" (the same four everywhere). */
   const FB_TAGS = {
-    problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem', 'Love it'],
+    problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem'],
     // tool: keep the same as TOOL_FB_TAGS in tk/tk.js (the kit tools' own form when there is no player)
     tool: ["Doesn't do what I wanted", 'Looks wrong (picture or drawing)', "A button doesn't work", 'Too clunky / too many steps',
-      'Too small or too big', 'Wrong numbers', 'Need a feature', 'Love it'],
-    slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it', 'Love it'],
-    general: ['Bug', 'Idea', 'Hard to find', 'Slow', 'Love it', 'Other'] };
+      'Too small or too big', 'Wrong numbers', 'Need a feature'],
+    slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it'],
+    general: ['Bug', 'Hard to find', 'Slow', 'Other'] };
+  const FB_GOOD = ['Love it', 'Students got it', 'Idea to improve', 'Add more like this'];
+  // a panel's own "Something wrong?" chips, by the start of its part name (panelfb.js, guide3.js, numfluency.js, stepsfb)
+  const FB_PART_TAGS = [
+    [/^Steps\b/, ['Picture is missing', 'Picture is wrong', 'A step is wrong', 'Words are confusing', 'Too many steps', 'Class echo is wrong or stuck', 'Answer is wrong']],
+    [/^End of lesson/, ['Exit ticket is wrong', 'Homework link is wrong', 'Next lesson is wrong', 'Missing a step']],
+    [/^Guide/, ['Say / Ask line is wrong', 'Wrong best tool', 'Materials are wrong', 'Too long to read']],
+    [/^Support/, ['Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
+    [/^Resources/, ['Link is broken', 'Wrong file for this lesson', 'A resource is missing', 'Hard to find what I need']],
+    [/^(Print|Contents)/, ['Wrong size', 'Pages cut off', 'Wrong pages', 'Missing a print option', 'Slow']],
+    [/^Board/, ['Pen lags', "Can't rub out", 'Pages lost', 'Too small or too big']],
+    [/timer/i, ['Time is wrong', 'Sound problem', 'Hard to set up', 'Groups are wrong']],
+    [/^Settings/, ["Setting doesn't stay", "Can't find a setting", 'Confusing words', 'Need a setting']],
+    [/^Short lesson/, ['Too short or too long', 'Wrong problems picked', 'Homework problem', 'Print problem']],
+    [/^No writing/, ["Doesn't help my students", 'Hard to use', 'Buttons too small', 'Missing an option']],
+    [/^Number Fluency/, ['Facts too hard or too easy', 'Timer problem', 'Wrong answer', 'Print problem', 'Screen too busy']]];
+  function fbBad(s) {
+    if (s === 'general' && fb && fb.part) { const m = FB_PART_TAGS.find(x => x[0].test(fb.part)); if (m) return m[1].concat(['Other']); }
+    return FB_TAGS[s] || FB_TAGS.general;
+  }
+  const fbAll = s => fbBad(s).concat(FB_GOOD);
   // the words over the tags and in the empty note, per scope
   const FB_ASK = { tool: 'What is it about? Pick any that fit.', problem: 'What kind? Pick any that fit.', slide: 'What kind? Pick any that fit.', general: 'What kind? Pick any that fit.' };
-  const FB_HINT = { tool: 'What were you trying to do, and what happened?', problem: 'What should change? Be as specific as you can.',
-    slide: 'What should change? Be as specific as you can.', general: 'What should change? Be as specific as you can.' };
+  const FB_NOTE = "What's wrong, what you like, or an idea to make it better.";
+  const FB_HINT = { tool: 'What were you trying to do, and what happened?', problem: FB_NOTE, slide: FB_NOTE, general: FB_NOTE };
   let fb = null;                              // the open dialog: { where, prob, tool, scope, planned, title }
   function fbScope(s, pre) {
     if (!fb) return; fb.scope = s;
@@ -3066,7 +3340,7 @@
       tl = T && T.cfg && cfgText(T.cfg) ? 'Settings: ' + cfgText(T.cfg) : '';      // the label already names the tool
       txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
     } else if (s === 'slide') lab = w.label;
-    else if (fb.part) { lab = fb.part; txt = 'Ideas, bugs, or anything about this part of the lesson player.'; }
+    else if (fb.part) { lab = fb.part; txt = /^Steps\b/.test(fb.part) && P && P.text ? P.text : 'Problems, likes or ideas about this part of the lesson player.'; }
     else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
     $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
     $('fbOnSent').textContent = s === 'tool' && T ? 'Sent with your note: this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') +
@@ -3074,7 +3348,9 @@
     $('fbAsk').textContent = FB_ASK[s] || ''; $('fbText').placeholder = FB_HINT[s] || FB_HINT.general;
     $('fbm').dataset.scope = s;
     const keep = pre || [];
-    $('fbTags').innerHTML = FB_TAGS[s].map(t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`).join('');
+    const chip = t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`;
+    $('fbTags').innerHTML = `<div class="fbg fbg-bad">Something wrong?</div>` + fbBad(s).map(chip).join('') +
+      `<div class="fbg fbg-good">What works, or an idea</div>` + FB_GOOD.map(chip).join('');
   }
   // opt: { type: 'problem' | 'tool' | 'slide' | 'general', problem: { key, label, text }, tool: { k, cfg, q, state }, title, planned }
   function openFb(opt) {
@@ -3100,14 +3376,14 @@
     $('fbm').classList.add('open'); setTimeout(() => $('fbText').focus(), 50);
   }
   $('fbScope').addEventListener('click', e => { const b = e.target.closest('button'); if (b && !b.hidden) fbScope(b.dataset.s,
-    [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => FB_TAGS[b.dataset.s].includes(t))); });
-  $('fbTags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) b.classList.toggle('on'); });
+    [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => fbAll(b.dataset.s).includes(t))); });
+  $('fbTags').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) b.classList.toggle('on'); });
   $('fbBtn').onclick = () => openFb();
   $('fbCancel').onclick = () => $('fbm').classList.remove('open');
   // one note, ready to send (the tracker's columns: TRACKER_FEEDBACK.md)
   function fbItem(note, tags) {
     const a = trkAuth(), s = fb.scope, w = fb.where, U = uaShort(), T = a.teacher || null;
-    const P = s === 'problem' ? fb.prob : s === 'tool' ? (fb.tool && fb.tool.q) || null : null;
+    const P = s === 'problem' ? fb.prob : s === 'tool' ? (fb.tool && fb.tool.q) || null : s === 'general' && /^Steps\b/.test(fb.part) ? fb.prob || null : null;   // Steps: the note names its problem too
     const Tl = s === 'tool' ? fb.tool : null;
     const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
       Tl ? 'Tool: ' + Tl.k + (fb.planned ? ' (planned)' : '') + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') + (Tl.state ? ' · now ' + JSON.stringify(Tl.state) : '') : '',
@@ -3180,6 +3456,19 @@
   // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,
   // an axis), grow the drawing's view box to take it in, so nothing is cut off (the picture shrinks a little instead).
   // Things clipped on purpose (clip-path, mask) are left alone. Runs on pictures that are on screen.
+  /* <aw-more>: a problem's other pictures (an answer line drawn as a picture: "Each interval is [ ]", an empty table), after
+     its first one in the same .pvis or .evis (render_html.py more_pics, 23 Dec: the slide showed only the first picture).
+     The picture waits in a <template> and shows in the element's own tree, so everything that reads the problem's picture
+     (Steps, tools, Same/Easier/Harder) still finds the first one only. The magic pen looks inside (magic.js slotsOf). */
+  if (window.customElements && !customElements.get('aw-more')) customElements.define('aw-more', class extends HTMLElement {
+    connectedCallback() {
+      if (this.shadowRoot) return;
+      const t = this.querySelector('template'); if (!t) { setTimeout(() => { if (this.isConnected) this.connectedCallback(); }, 0); return; }
+      const s = this.attachShadow({ mode: 'open' }), st = document.createElement('style');
+      st.textContent = ':host{display:block;margin-top:24px;text-align:center}:host(.side){display:inline-block;vertical-align:middle;margin:0 0 0 48px}svg{vertical-align:middle}';
+      s.append(st, document.importNode(t.content, true));
+    }
+  });
   function unclipSvgs(root) {
     root.querySelectorAll('svg').forEach(sv => {
       if (sv.dataset.unclip || sv.parentElement.closest('svg') || !sv.getBoundingClientRect().width) return;
@@ -3211,7 +3500,11 @@
       const cs = getComputedStyle(sv), mw = parseFloat(cs.maxWidth), mh = parseFloat(cs.maxHeight);
       const w = +sv.getAttribute('width'), h = +sv.getAttribute('height');
       if (!w || !h || !(mw > 0) || !(mh > 0) || sv.parentElement.closest('svg')) return;
-      const k = Math.min(mw / w, mh / h); sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
+      const more = [...sv.parentElement.children].filter(e => e.tagName === 'AW-MORE'), ms = more.map(e => e.shadowRoot && e.shadowRoot.querySelector('svg')).filter(Boolean);
+      const mW = ms.map(m => +m.getAttribute('width') || 0), mH = ms.map(m => +m.getAttribute('height') || 0), beside = more.length && more[0].classList.contains('side'), sum = a => a.reduce((x, y) => x + y, 0);
+      const k = Math.min(mw / (beside ? w + sum(mW) + 48 * ms.length : Math.max(w, ...mW)), mh / (beside ? Math.max(h, ...mH) : h + sum(mH) + 24 * ms.length));
+      ms.forEach((m, i) => { m.style.width = (mW[i] * k) + 'px'; m.style.height = (mH[i] * k) + 'px'; });
+      sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
     });
   }
 
@@ -3275,10 +3568,11 @@
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
-    answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
-    color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
+    answer: { has: ansHas, shown: ansShown, toggle: ansToggle, steps, sync: () => syncAns() },
+    color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, hl: HL, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.skip = fn => { skipSlide = typeof fn === 'function' ? fn : null; $('count').textContent = countText(); };
-  window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
+  window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ,
+    sheetGoing: () => mode === 'sheet' && sheetQ && performance.now() < goHold ? sheetQ.p : -1,   /* the page the sheet is still scrolling to, or -1 */ toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };

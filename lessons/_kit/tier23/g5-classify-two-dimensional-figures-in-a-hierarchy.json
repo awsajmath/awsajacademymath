@@ -20,11 +20,13 @@
   "fe0ecc02c2": "Act it out: turn a paper rectangle and count the square corners again.",
   "5534ba384c": "Choice of 2: show a slanted parallelogram and a rectangle. Ask, does each have 4 right angles?",
   "8bb07d6058": "Say it first: student says, a rectangle has 4 right angles. Then points to the square's corners.",
-  "c7e3a8514f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "14ea64e799": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4588cc4118": "Fewer: check A, B and C only. Find 2 pairs of parallel sides.",
   "d07c122ac2": "Choice of 2: show only the 2 cards. Ask, what makes a rhombus?",
   "490c8a0499": "Partly done: quadrilateral is ticked. Student checks parallelogram, rectangle and rhombus.",
   "0b9a0c0588": "Choice of 2: show only rhombus and square. Ask, does it have right angles?",
-  "58338c514f": "Prerequisite first: say what makes a rhombus (4 equal sides). Then point to the square's sides."
+  "58338c514f": "Prerequisite first: say what makes a rhombus (4 equal sides). Then point to the square's sides.",
+  "f6d4001cf6": "Choice of 2: show a long parallelogram and a rhombus. Ask, are all 4 sides equal?",
+  "a63169cba5": "Choice of 2: show only 4 right angles and 4 equal sides. Measure the rhombus's sides."
  }
 }

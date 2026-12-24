@@ -195,8 +195,10 @@ T('decimalgrid', 'Decimal grid', T2, '10 × 10 (or 1 × 10) grid shaded in two c
 T('patternblocks', 'Pattern blocks', T2, 'Hexagon, trapezoid, rhombus, triangle, square pieces; fill an outline; snap.',
   'composing shapes, fractions of a hexagon, symmetry, angles', 'K.G.B.6, 1.G.A.2, 2.G, 3.NF', 'PK-3',
   'set ("blocks"|"tangram"), pieces [...], outline ("hexagon"|...), big', {'outline': 'hexagon', 'pieces': ['trapezoid', 'triangle']})
-T('tangram', 'Tangram', T2, 'The 7 tangram pieces to turn, flip and fit.', 'composing and decomposing shapes', '1.G.A.2, K.G.B.6', 'K-3',
-  'outline, pieces', {}, variant_of='patternblocks')
+T('tangram', 'Tangram', 'tk/tangram.js', 'Only the tangram pieces the problem needs, in the classic bright colours (thick dark outlines, true proportions: small triangle legs = square side; medium legs ×√2; large legs ×2; parallelogram sides 1 and √2), and a dashed outline to fill. Show me slides, turns and flips each piece into the outline one at a time (a chip and a curved arrow for each move, a tick on each piece that lands): 2 small triangles make a big triangle (3 sides) or a shape with 4 sides that leans, 2 large triangles make the square (count 2 pieces; or turn the second one until its square corner fits), the house (slide, turn), the boat (the bottom piece only fits after a flip), which piece fits the space (count its sides; the triangle turns in; the blue-green piece flips in), turn the sail (a half turn), cut a rectangle into 2 triangles, your own picture with 4 pieces. Try it: drag pieces into the outline (they snap when close and the right way round), tap a piece to turn it, Flip where the problem needs it, a gentle hint ("Point it up. Tap the triangle to turn it."), then how many or what shape.',
+  'composing and decomposing shapes, slide / turn / flip, which shape fits a space', 'K.G.B.6, 1.G.A.2', 'PK-2',
+  'target ("triangle"|"square"|"parallelogram"|"rectangle"|"house"|"boat"|"space"|"sail"|"picture"), ask ("pieces"|"shape"|"sides"|"moves"|"fit"|"cut"|"free"), pieces (list: "small triangle", "medium triangle", "large triangle", "square", "parallelogram"), move (list: "slide", "turn", "flip"); with only {k} the problem\'s words choose the plan',
+  {'target': 'house', 'ask': 'moves', 'pieces': ['square', 'small triangle'], 'move': ['slide', 'turn']})
 # --- measurement, time, money
 T('ruler', 'Ruler', T2, 'An inch or cm ruler with an object; drag; starts need not be at 0.',
   'measuring length, starting at 0, length as distance between marks', '2.MD.A.1-4, 3.MD.B.4', '1-4',
@@ -216,6 +218,9 @@ T('convert', 'Convert units', T2, 'Two-column conversion table ("1 gallon = 4 qu
 T('clock', 'Clock', T1, 'Analog clock with draggable hands; digital tap-to-show; start and end time with the time between.',
   'telling time to hour/half/5 min/1 min, elapsed time', '1.MD.B.3, 2.MD.C.7, 3.MD.A.1', '1-3',
   'time ("3:45"), to (end time), digital, hands', {'time': '9:20', 'to': '9:45'})
+T('rounding', 'Rounding', 'tk/rounding.js', 'The number written big: the digit in the place is circled, its neighbor underlined, the rule "5 or more, up the score / 4 or less, let it rest" with the part that fits lit up, a mountain, a place value chart where every digit to the right becomes 0, and a number line check. Table: any number rounded to every place. Estimates: round each number, then + − × ÷. Animated Show me and Try it.',
+  'rounding whole numbers and decimals to any place, several numbers or places, "which numbers round to", true/false rounding, estimating a sum, difference, product or quotient', '3.NBT.A.1, 4.NBT.A.3, 5.NBT.A.4, 3.OA.D.8, 4.OA.A.3', '2-5',
+  'n ("6,482" or "3.75"), to (10, 100 ... | "tenth" ...), table (true), est ("34 + 44"); with no keys it reads the problem on screen', {'n': '6,482', 'to': 100})
 T('timeline', 'Time line (elapsed time)', 'tk/timeline.js', 'A bold time line from the start time to the end time: jumps to the next o\'clock, then hours, then minutes (animated); a.m./p.m. and 24-hour labels, small clocks; Show me step by step and Try it (tap where each jump lands, pick the total).',
   'elapsed time (how long), end time, start time (count back), crossing 12:00 and noon, 24-hour timetables, reading a clock', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2', '1-4',
   'start ("9:40"), end ("11:15"), ticks (5|10|30), clock (true: small clocks), jumps (list of times to hop through)',
@@ -248,6 +253,16 @@ T('shapes2d', '2D shapes', T3D, 'Named 2D shapes; tap sides/vertices to count; s
 T('shapes3d', '3D shapes', T3D, '3D shapes to turn; tap faces, edges, vertices; flat faces as 2D shapes; nets.',
   'naming and describing 3D shapes, faces/edges/vertices, nets', 'K.G, 1.G.A.1, 2.G.A.1', 'PK-5',
   'shape or shapes, show ["faces","edges","vertices","faces2d","net"], hideNames', {'shape': 'cube', 'show': ['faces']})
+T('walkedge', 'Walk the edge', 'tk/walkedge.js', 'A shape with its side lengths; the walker goes around the edge and each side is added; area by rows beside it.',
+  'perimeter, area and perimeter compared, missing sides', '3.MD.D.8, 4.MD.A.3', '2-5',
+  'sides [6, 4, 6, 4], unknown (side index), units, show; job (a picture of its own: see THING_JOBS below)', {'sides': [12, 8, 12, 8], 'units': 'cm'})
+T('sortcircles', 'Sort circles', 'tk/sortcircles.js', 'Venn circles or a 2 x 2 grid for 2 or 3 rules; drag the cards in.',
+  'sorting shapes and numbers by rules, common multiples and factors', 'K.MD.B.3, 3.G.A.1, 4.OA.B.4, 5.G.B.3', 'PK-5',
+  'rules [2 or 3], items, type ("venn"|"carroll")', {'rules': ['even', 'multiple of 5'], 'items': [4, 5, 10], 'type': 'venn'})
+T('fracamount', 'Fraction of an amount', 'tk/fracamount.js', 'A bar for the whole amount cut into equal parts; the shaded parts are added. Finds the part or the whole.',
+  'fractions of an amount, finding the whole', '4.NF.B.4, 5.NF.B.4', '3-5', 'num, den, total, unknown ("part"|"whole")', {'num': 3, 'den': 4, 'total': 200})
+T('roman', 'Roman numerals', 'tk/roman.js', 'Roman numeral cards joined to make a number and read back.',
+  'reading and writing Roman numerals', 'enrichment', '3-5', 'n', {'n': 14})
 T('angle', 'Angle maker', T2, 'Two rays to turn (5° steps); split angle a + b; acute/right/obtuse tap-to-show.',
   'angles as turns, comparing angles, additive angles', '4.MD.C.5-7, 4.G.A.1', '3-5', 'deg, split, parts [a, b], hideDeg, protractor',
   {'deg': 60, 'split': 25})
@@ -266,12 +281,21 @@ T('gridmap', 'Grid map moves', T2, 'A character on a grid moved by forwards/turn
 T('coordgrid', 'Coordinate grid', T2, 'A first-quadrant grid with axes; points with letters; plot mode.',
   'coordinates, plotting points, translation', '5.G.A.1-2', '4-5', 'xmax, ymax, points [[x, y, "A"]], plot', {'xmax': 10, 'ymax': 10, 'points': [[3, 7, 'A']], 'plot': True},
   variant_of='gridmap')
+T('quadgrid', 'Grid: slide, flip, turn', 'tk/quadgrid.js', 'A coordinate grid with 1, 2 or 4 quadrants: name or plot points, side lengths, a slide, a flip in a mirror line, a turn, a missing corner.',
+  'coordinates in four quadrants, translations, reflections, rotations, side lengths on a grid', '5.G.A.1-2 (and enrichment: 6.NS.C.8, 8.G.A.3)', '4-5',
+  'pts [[x, y, "A"]], ask ("length"|"name"|"quad"|"plot"|"read"|"corner"|"square"|"which"), mv ("slide" dx, dy | "flip" line | "turn" deg, dir, about), do, fin, plain, wd', {'pts': [[-4, 1, 'A'], [4, 1, 'B']], 'ask': 'length'})
 # --- data
+T('piegraph', 'Pie graph', 'tk/piegraph.js', 'A pie graph with labeled parts: read, compare, find an amount from a fraction or percent of the total, draw it from a table.',
+  'pie graphs with numbers, fractions and percents', 'enrichment', '5',
+  'cats, vals, u ("n"|"%"|"f"|""), total, unit, from, ask ["most"|"least"|"total"] | ["frac"|"pct"|"val"|"not"|"whose"|"deg", i] | ["cmp"|"diff", i, j] | ["times", i, k], fin, fills', {'cats': ['Red', 'Blue', 'Green'], 'vals': [50, 30, 20], 'u': '%', 'total': 40, 'ask': ['val', 1]})
 T('tally', 'Tally chart', T2, 'Kind / Tally / Total rows; gates of 5; count in 5s.', 'collecting and counting data', '1.MD.C.4, 2.MD.D.10', 'K-3',
   'cats, counts (or n), hide, table', {'cats': ['red', 'blue', 'green'], 'counts': [7, 4, 9]})
 T('pictogram', 'Picture graph', T2, 'Rows of pictures with a key (each = n); part pictures cut.', 'picture graphs, keys, comparing', '2.MD.D.10, 3.MD.B.3', '1-3',
   'cats, vals, key, unit, icon, hideKey', {'cats': ['Mon', 'Tue'], 'vals': [6, 4], 'key': 2}, variant_of='barchart')
-T('picturegraph', 'Picture graph', T2, 'Same as pictogram.', 'as pictogram', '2.MD.D.10', '1-3', 'as pictogram', {'cats': ['A', 'B'], 'vals': [3, 5]}, variant_of='barchart')
+T('picturegraph', 'Picture graph', 'tk/picturegraph.js', 'A picture graph that fills the stage: big clip-art pictures that match the problem (coins for riyals, balls, children, books, fruit, stickers, shells; thick outlines, flat colour), a KEY box ("each [picture] = N"; half = N/2, a quarter = N/4 when the key needs it), part pictures cut like a pie with the rest dashed, bold row labels. Show me reads the key, counts a row by the key with hop numbers (a +5 chip for a half), compares 2 rows (a dashed drop line, a bracket "7 more", 6 < 13), adds every row (partial sums), draws or completes a row (the new pictures glow, then the hops), says how many circles a number needs. Try it: tap a space to add a picture, tap again to take it away, the right side of a space makes a half (a quarter where the key needs it); build the problem\'s rows, a gentle hint ("Running is 10. Count in 5s: 5, 10."), then pick the number.',
+  'picture graphs, keys with scale, half pictures, reading, comparing, totals, drawing a scaled picture graph', '2.MD.D.10, 3.MD.B.3', '1-3',
+  'cats, vals (a "?" for the row to find), answers (fill the "?" rows in order), key, unit, icon ("coin"|"ball"|"kid"|"book"|"pear"|"apple"|"sticker"|"shell"|"dot"), ask ("read"|"compare"|"total"|"draw"|"complete"|"circles"), row (the row to draw or read), rows (the 2 rows to compare), title; with only cats/vals/key the problem\'s words choose the plan',
+  {'cats': ['Football', 'Swimming', 'Running'], 'vals': [20, 15, 10], 'key': 5, 'unit': 'children', 'ask': 'draw', 'row': 'Football'})
 T('barchart', 'Bar graph', T2, 'Bars on a scale (step 1, 2, 5, 10 ...), double bars, "?" bars; tap 2 bars to compare.',
   'reading and drawing bar graphs, scales, how many more', '2.MD.D.10, 3.MD.B.3', '1-5',
   'cats, vals, vals2 + series, step, max, title, axis, xlabel, showValues', {'cats': ['PE', 'Art', 'Math'], 'vals': [8, 6, 10], 'step': 2})
@@ -368,7 +392,7 @@ P('perimeter', 'Area and perimeter explorer (rectilinear shapes)', 13, 320, '2-5
   'the edges to walk round (perimeter, each side highlighted as it is added). "Split" draws a line to cut an L-shape into '
   'two rectangles (area = 4 × 3 + 2 × 5). Missing side lengths as "?" worked out from the opposite sides. Same area, '
   'different perimeter (drag to reshape).',
-  'cells [[x, y], ...] or sides [6, 4, 2, ...], show ("area"|"perimeter"|"both"), split, unknown (side index), units',
+  'cells [[x, y], ...] or sides [6, 4, 2, ...], show ("area"|"perimeter"|"both"), split, unknown (side index), units, walk (true: Walk the edge, not the geoboard)',
   {'sides': [6, 4, 2, 2, 4, 2], 'show': 'both', 'unknown': 5},
   'Tiles on a table and string around them → the shape on squares → area and perimeter calculations.',
   near='areatiles, grid')
@@ -622,9 +646,9 @@ PLACE = {
              'coins', 'money', 'pb_arrowcards' if 'pb_arrowcards' in EXISTING else 'arrowcards', 'barbuilder', 'objects', 'barchart', 'bargraph',
              'unitmeasure', 'convert', 'tally', 'datatable', 'doublenumberline', 'sorter', 'functionmachine', 'paperfold',
              'countmat', 'zoomline', 'shapes2d'],
-    'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
-              'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
-              'calendar', 'jug', 'scale', 'thermometer', 'symmetry'],     # squarer drawings with small text in a tab (tool audit D15)
+    'split': ['rounding', 'base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
+              'coordgrid', 'gridmap', 'quadgrid', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
+              'calendar', 'jug', 'scale', 'thermometer', 'symmetry', 'picturegraph'],     # squarer drawings with small text in a tab (tool audit D15)
     'overlay': ['ruler', 'protractor', 'angle'],
 }
 for _pl, _keys in PLACE.items():
@@ -662,6 +686,20 @@ def meta(k):
     c = CATALOG.get(k)
     if not c: return None
     return {'name': c['name'], 'why': c.get('purpose') or c.get('shows', ''), 'planned': c['status'] == 'planned'}
+
+
+# THING_JOBS (22 Dec): the problem's own picture for Show me, as one extra field. Try it still uses the normal setup keys.
+# The kinds and their fields are listed in the comment above each block of kinds in the file named here.
+THING_JOBS = {
+    'task (tk/shapes2d.js)': ['shapes2d', 'shapes3d', 'sortcircles', 'symmetry', 'tangram'],
+    'job (tk/position.js + each tool file)': ['position', 'turns', 'patternblocks', 'paperfold', 'walkedge', 'gridmap', 'topview', 'angle', 'protractor'],
+    'job {t} (own file)': ['ruler', 'convert', 'unitmeasure'],
+    'task {t} (tk/scale.js)': ['scale', 'balance', 'jug', 'pour', 'pourfill', 'clock', 'timeline', 'timer'],
+    'work {do} (tk/cube.js)': ['cube', 'sorter', 'matchline', 'patternmaker', 'datatable', 'tally', 'barchart', 'pictogram'],
+}
+for _w, _ks in THING_JOBS.items():
+    for _k in _ks:
+        if _k in EXISTING: EXISTING[_k]['setup'] += '; ' + _w + ": the problem's own picture for Show me"
 
 
 def validate_best(best, where=''):
@@ -776,6 +814,9 @@ def player_keys():
                 depth += {'{': 1, '}': -1}.get(src[i], 0); i += 1
             for m in re.finditer(r'^\s{4}([a-z][a-z0-9]*): \[', src[s:i], re.M):
                 keys.setdefault(m.group(1), f)
+        if f.startswith('tk/'):   # AwsajTK.define({key: 'walkedge', title: ...}) registers itself
+            for m in re.finditer(r"^\s*key: '(\w+)', title:", src, re.M):
+                if m.group(1) in EXISTING: keys.setdefault(m.group(1), f)
     return keys
 
 

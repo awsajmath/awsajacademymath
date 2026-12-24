@@ -1,10 +1,10 @@
 {
  "slug": "g4-multiplicative-comparison-times-as-many",
  "scripts": {
-  "01f80b3668": "6 eights is / 5 eights and *1 more* eight. | 40 + 8 = 48. / 6 × 8 = [48].",
-  "d43ca210ae": "I count on / to the *next hour* first. / 30 minutes, then 10 more. | 30 minutes after 2:30 / is 3:00. / 10 more is [3:10].",
-  "ed0496fc52": "10 ones make 1 ten. / I *exchange* when a column / has 10 or more. | 8 + 5 = 13. / 5 + 7 + 1 = 13. / 458 + 375 = [833].",
-  "a39c053784": "The digit's *place* / gives its value. / The 3 is in the hundreds. | The 3 is / worth [300].",
+  "01f80b3668": "6 eights is / 5 eights and *1 more* eight. | 40 + 8 = [48]. / 6 × 8 = [48].",
+  "d43ca210ae": "I count on / to the *next hour* first. / 30 minutes, then 10 more. | 30 minutes after 2:30 / is [3:00]. / 10 more is [3:10].",
+  "ed0496fc52": "10 ones make 1 ten. / I *exchange* when a column / has 10 or more. | 8 + 5 = [13]. / 5 + 7 + 1 = [13]. / 458 + 375 = [833].",
+  "a39c053784": "The digit's *place* / gives its value. / The 3 is in the [hundreds]. | The 3 is / worth [300].",
   "e50f06f25e": "*Multiply* is equal groups. / 3 groups of 5. | 5 + 5 + 5 = [15]. / 3 × 5 = [15].",
   "c671d60c9b": "6 × 4 is / 4 *groups of 6*. | 6 × 4 = [24].",
   "90598b5d74": "*Double* means 2 times. | 2 × 8 = [16]. / Double 8 is [16].",
@@ -25,6 +25,11 @@
   "29f0de80c4": "*Is* means =. / *Times as many as* / means ×. | [15 = 3 × 5]. / I circle [b].",
   "23b48ca10d": "4 *times as much* means / 4 copies of QR 8. | j = 4 × 8 = [32]. / Jaber has QR [32].",
   "fc8fcb7e5c": "Every cell is 7. / Luay's bar is / 3 *copies* of Maha's. | l = 3 × 7 = [21]. / Luay has [21] stickers.",
-  "c8afd0dfc8": "I find the fact. / 56 = 7 × 8. / *One equation*, two ways. | 56 is [7] times / as many as 8, / and [8] times as many as 7."
+  "c8afd0dfc8": "I find the fact. / 56 = 7 × 8. / *One equation*, two ways. | 56 is [7] times / as many as 8, / and [8] times as many as 7.",
+  "1f630d2662": "The big bar is / [4] *copies* of 7. | [28] = [4] × 7.",
+  "6c0048619b": "The big bar is / [4] *copies* of 5. | 20 is [4] times / as many as 5.",
+  "69d79acb3e": "Times as many / is *copies*, not more. / 3 more than 4 is 7. | [12] is 3 times / as many as 4. / It is [false].",
+  "a0eabf3a49": "I find the fact. / 56 = [7] × [8]. / *One equation*, two ways. | 56 is [7] times / as many as 8, / and [8] times as many as 7.",
+  "ca57024300": "Times as many / is *copies*, not more. / A is 3 more. | 24 = [3] × [8]. / [B] is right."
  }
 }

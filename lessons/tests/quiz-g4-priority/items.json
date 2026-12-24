@@ -277,10 +277,10 @@
         "71,035",
         "7,350"
        ],
-       "answer": "71,035 and 70,503",
+       "answer": "70,503; 71,035",
        "accept": [
-        "71,035 and 70,503",
-        "71035 and 70503"
+        "70,503",
+        "71,035"
        ],
        "paper_answer": "71,035 and 70,503",
        "answer_full": "71,035 and 70,503",
@@ -308,7 +308,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g4-priority-w02-2",
@@ -377,10 +378,11 @@
         "4,000 + 500 + 60",
         "40,000 + 5,000 + 60"
        ],
-       "answer": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
+       "answer": "45 thousands, 6 tens; forty-five thousand, sixty; 40,000 + 5,000 + 60",
        "accept": [
-        "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
-        "40000 + 5000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens"
+        "45 thousands, 6 tens",
+        "forty-five thousand, sixty",
+        "40,000 + 5,000 + 60"
        ],
        "paper_answer": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
        "answer_full": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
@@ -408,7 +410,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g4-priority-w02-4",
@@ -588,14 +591,20 @@
         "2.NBT.B.8"
        ],
        "prompt": "Find 4,256 − 100. Circle the place that changes.",
-       "form_prompt": "Find 4,256 − 100. Circle the place that changes. 4,256 − 100 = ___ thousands hundreds tens ones",
+       "form_prompt": "Find 4,256 − 100. Which place changes: thousands, hundreds, tens or ones? 4,256 − 100 = (a) ___ The place that changes: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4,156",
+       "answer": "4,156; hundreds",
        "accept": [
-        "4,156",
-        "4156"
+        "4,156; hundreds",
+        "4156, hundreds",
+        "4,156; the hundreds",
+        "4156, the hundreds",
+        "4,156; hundred",
+        "4156, hundred",
+        "4,156; hundreds place",
+        "4156, hundreds place"
        ],
        "paper_answer": "4,156; the hundreds",
        "answer_full": "4,156; the hundreds",
@@ -707,8 +716,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "400,000 + 30,000 + 8,000 + 300 + 90",
+       "answer": "400,000; 30,000; 8,000; 300; 90",
        "accept": [
+        "400,000; 30,000; 8,000; 300; 90",
+        "400000; 30000; 8000; 300; 90",
+        "400,000, 30,000, 8,000, 300, 90",
+        "400000, 30000, 8000, 300, 90",
         "400,000 + 30,000 + 8,000 + 300 + 90",
         "400000 + 30000 + 8000 + 300 + 90"
        ],
@@ -1339,10 +1352,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6,000",
+       "answer": "6,000; 6",
        "accept": [
-        "6,000",
-        "6000"
+        "6,000; 6",
+        "6,000, 6"
        ],
        "paper_answer": "6,000",
        "answer_full": "6,000 · six thousand",
@@ -1447,23 +1460,23 @@
         "4.NBT.A.1",
         "4.NBT.B.5"
        ],
-       "prompt": "Find 5,400 ÷ 90.",
-       "form_prompt": "Find 5,400 ÷ 90. 54 ÷ 9 = (a) ___ 540 tens ÷ 9 tens = (b) ___ 5,400 ÷ 90 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find 80 ÷ 4.",
+       "form_prompt": "Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 60; 60",
+       "answer": "2; 2; 20",
        "accept": [
-        "6; 60; 60",
-        "6, 60, 60"
+        "2; 2; 20",
+        "2, 2, 20"
        ],
-       "paper_answer": "60",
-       "answer_full": "6; 60; 60",
+       "paper_answer": "20",
+       "answer_full": "2; 2 tens; 20",
        "points": 1,
-       "help": "Find 5,400 ÷ 90. What is 54 divided by 9? What is 5,400 divided by 90?",
-       "read_aloud": "Find 5,400 ÷ 90. What is 54 divided by 9? What is 5,400 divided by 90?",
+       "help": "Find 80 ÷ 4. What is 8 divided by 4? What is 80 divided by 4?",
+       "read_aloud": "Find 80 ÷ 4. What is 8 divided by 4? What is 80 divided by 4?",
        "model_boxes": false,
-       "answer_line": "54 ÷ 9 = ___ 540 tens ÷ 9 tens = ___ 5,400 ÷ 90 = ___",
+       "answer_line": "8 ÷ 4 = ___ 8 tens ÷ 4 = ___ tens 80 ÷ 4 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1474,11 +1487,11 @@
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
         "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
         "week": "W05",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1549,14 +1562,20 @@
         "2.NBT.B.8"
        ],
        "prompt": "Find 1,286 − 100. Circle the place that changes.",
-       "form_prompt": "Find 1,286 − 100. Circle the place that changes. 1,286 − 100 = ___ thousands hundreds tens ones",
+       "form_prompt": "Find 1,286 − 100. Which place changes: thousands, hundreds, tens or ones? 1,286 − 100 = (a) ___ The place that changes: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1,186",
+       "answer": "1,186; hundreds",
        "accept": [
-        "1,186",
-        "1186"
+        "1,186; hundreds",
+        "1186, hundreds",
+        "1,186; the hundreds",
+        "1186, the hundreds",
+        "1,186; hundred",
+        "1186, hundred",
+        "1,186; hundreds place",
+        "1186, hundreds place"
        ],
        "paper_answer": "1,186; the hundreds",
        "answer_full": "1,186; the hundreds",
@@ -2016,15 +2035,20 @@
         "4.NBT.B.4"
        ],
        "prompt": "Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable?",
-       "form_prompt": "Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "Estimate 6,789 + 2,870. Round to the nearest 1,000. (a) ___ + (b) ___ = (c) ___ The actual answer is 9,659. Is it reasonable, Yes or No? (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7,000; 3,000; 10,000",
+       "answer": "7,000; 3,000; 10,000; Yes",
        "accept": [
-        "7,000; 3,000; 10,000",
-        "7000; 3000; 10000",
-        "7,000, 3,000, 10,000"
+        "7,000; 3,000; 10,000; Yes",
+        "7000; 3000; 10000; Yes",
+        "7,000, 3,000, 10,000, Yes",
+        "7000, 3000, 10000, Yes",
+        "7,000; 3,000; 10,000; yes",
+        "7000; 3000; 10000; yes",
+        "7,000, 3,000, 10,000, yes",
+        "7000, 3000, 10000, yes"
        ],
        "paper_answer": "7,000 + 3,000 = 10,000",
        "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,659 is close to 10,000.",
@@ -2033,7 +2057,7 @@
        "read_aloud": "Estimate 6,789 + 2,870. Round to the nearest 1,000. The actual answer is 9,659. Is it reasonable? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": "___ + ___ = ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -2067,11 +2091,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3,784; 2,418; 1,366; 3,784; 1,366; 2,418",
+       "answer": "2,418; 1,366",
        "accept": [
-        "3,784; 2,418; 1,366; 3,784; 1,366; 2,418",
-        "3784; 2418; 1366; 3784; 1366; 2418",
-        "3,784, 2,418, 1,366, 3,784, 1,366, 2,418"
+        "2,418; 1,366",
+        "2418, 1366",
+        "1,366; 2,418",
+        "1366, 2418"
        ],
        "paper_answer": "3,784 − 2,418 = 1,366",
        "answer_full": "3,784 − 2,418 = 1,366 (or 3,784 − 1,366 = 2,418)",
@@ -2115,13 +2140,14 @@
         "4.OA.A.3"
        ],
        "prompt": "Find the missing part. Then find the difference between the parts.",
-       "form_prompt": "Find the missing part. Then find the difference between the parts. Difference = ___",
+       "form_prompt": "The whole is 900. One part is 350. Find the missing part. Then find the difference between the parts. Missing part = (a) ___ Difference = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "550",
+       "answer": "550; 200",
        "accept": [
-        "550"
+        "550; 200",
+        "550, 200"
        ],
        "paper_answer": "550",
        "answer_full": "550. Difference 200.",
@@ -2446,13 +2472,13 @@
         "4.NBT.B.5"
        ],
        "prompt": "Find 3 × 27. Complete the column method.",
-       "form_prompt": "Find 3 × 27. Complete the column method.",
+       "form_prompt": "Find 3 × 27. Complete the column method. 3 × 27 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "21, 60, 81",
+       "answer": "81",
        "accept": [
-        "21, 60, 81"
+        "81"
        ],
        "paper_answer": "21, 60, 81",
        "answer_full": "21, 60, 81",
@@ -2920,12 +2946,14 @@
         "4.NF.A.1"
        ],
        "prompt": "Use the bars. Complete.",
-       "form_prompt": "Use the bars. Complete.",
+       "form_prompt": "Use the bars. Complete. 1/4 = ___ /16",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/4 = 4/16",
+       "answer": "4",
        "accept": [
+        "4",
+        "4/16",
         "1/4 = 4/16"
        ],
        "paper_answer": "1/4 = 4/16",
@@ -3017,14 +3045,17 @@
         "4.NF.A.1"
        ],
        "prompt": "Write the missing numbers. Is 3/4 equivalent to 12/16? Circle Yes or No.",
-       "form_prompt": "Write the missing numbers. Is 3/4 equivalent to 12/16? Circle Yes or No.",
+       "form_prompt": "Write the missing numbers. 3 × (a) ___ = 12. 4 × (b) ___ = 16. Is 3/4 equivalent to 12/16, Yes or No? (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "4; 4; Yes",
        "accept": [
-        "Yes",
-        "yes"
+        "4; 4; Yes",
+        "4; 4; yes",
+        "4, 4, Yes",
+        "4, 4, yes",
+        "× 4; × 4; Yes"
        ],
        "paper_answer": "Yes",
        "answer_full": "Yes. Both are × 4.",
@@ -3122,17 +3153,23 @@
         "4.NBT.B.4"
        ],
        "prompt": "Subtract. Is there an exchange?",
-       "form_prompt": "Subtract. Is there an exchange?",
+       "form_prompt": "Subtract. 46,832 − 19,024 = (a) ___ Is there an exchange, Yes or No? (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "27,808",
+       "answer": "27,808; Yes",
        "accept": [
-        "27,808",
-        "27808"
+        "27,808; Yes",
+        "27,808; yes",
+        "27808; Yes",
+        "27808; yes",
+        "27,808, Yes",
+        "27,808, yes",
+        "27808, Yes",
+        "27808, yes"
        ],
-       "paper_answer": "27,808",
-       "answer_full": "27,808",
+       "paper_answer": "27,808. Yes, there is an exchange (in the ones and in the thousands).",
+       "answer_full": "27,808. Yes, there is an exchange (in the ones and in the thousands).",
        "points": 1,
        "help": "Subtract. Is there an exchange?",
        "read_aloud": "Subtract. Is there an exchange?",
@@ -3239,12 +3276,14 @@
         "4.NF.B.3"
        ],
        "prompt": "Write the improper fraction. Then convert it.",
-       "form_prompt": "Write the improper fraction. Then convert it.",
+       "form_prompt": "Write the improper fraction. Then convert it. improper fraction = (a) ___ mixed number = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12/5 = 2 2/5",
+       "answer": "12/5; 2 2/5",
        "accept": [
+        "12/5; 2 2/5",
+        "12/5, 2 2/5",
         "12/5 = 2 2/5"
        ],
        "paper_answer": "12/5 = 2 2/5",
@@ -3339,12 +3378,14 @@
         "4.NF.A.1"
        ],
        "prompt": "Use the bars. Complete.",
-       "form_prompt": "Use the bars. Complete.",
+       "form_prompt": "Use the bars. Complete. 1/5 = ___ /10",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/5 = 2/10",
+       "answer": "2",
        "accept": [
+        "2",
+        "2/10",
         "1/5 = 2/10"
        ],
        "paper_answer": "1/5 = 2/10",
@@ -3858,13 +3899,16 @@
         "4.NF.B.3"
        ],
        "prompt": "Find the missing numerators.",
-       "form_prompt": "Find the missing numerators.",
+       "form_prompt": "Find the missing numerators. 3/8 + (a) ___/8 = 13/8 and 13/8 − (b) ___/8 = 7/8 Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "10; 6",
        "accept": [
-        "10"
+        "10; 6",
+        "10/8; 6/8",
+        "10, 6",
+        "10/8, 6/8"
        ],
        "paper_answer": "10",
        "answer_full": "10 (3/8 + 10/8 = 13/8) and 6 (13/8 − 6/8 = 7/8)",
@@ -3907,12 +3951,20 @@
         "4.NF.B.3"
        ],
        "prompt": "Look at the colors. Complete the sum.",
-       "form_prompt": "Look at the colors. Complete the sum.",
+       "form_prompt": "Look at the colors. Complete the sum. 5/8 = (a) ___ /8 (blue) + (b) ___ /8 (orange) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/8 = 2/8 + 3/8",
+       "answer": "2; 3",
        "accept": [
+        "2; 3",
+        "2, 3",
+        "2; 3/8",
+        "2, 3/8",
+        "2/8; 3",
+        "2/8, 3",
+        "2/8; 3/8",
+        "2/8, 3/8",
         "5/8 = 2/8 + 3/8"
        ],
        "paper_answer": "5/8 = 2/8 + 3/8",
@@ -3959,13 +4011,15 @@
         "4.NF.A.2"
        ],
        "prompt": "Same denominator. Write <, > or =.",
-       "form_prompt": "Same denominator. Write <, > or =.",
+       "form_prompt": "Same denominator. Write <, > or =. 7/4 (a) ___ 11/4 and 13/9 (b) ___ 10/9 Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "7/4  10/9",
+       "answer": "<; >",
        "accept": [
-        "7/4  10/9"
+        "<; >",
+        "<, >",
+        "7/4 < 11/4 and 13/9 > 10/9"
        ],
        "paper_answer": "7/4  10/9",
        "answer_full": "7/4 < 11/4 and 13/9 > 10/9",
@@ -4200,13 +4254,15 @@
         "4.NF.A.2"
        ],
        "prompt": "Write the fractions in ascending order.",
-       "form_prompt": "Write the fractions in ascending order.",
+       "form_prompt": "Write the fractions in ascending order: 4/9, 1/9, 7/9, 2/9. Type the fractions in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/9, 2/9, 4/9, 7/9",
+       "answer": "1/9; 2/9; 4/9; 7/9",
        "accept": [
-        "1/9, 2/9, 4/9, 7/9"
+        "1/9; 2/9; 4/9; 7/9",
+        "1/9, 2/9, 4/9, 7/9",
+        "1/9 < 2/9 < 4/9 < 7/9"
        ],
        "paper_answer": "1/9, 2/9, 4/9, 7/9",
        "answer_full": "1/9, 2/9, 4/9, 7/9",
@@ -4252,12 +4308,14 @@
         "4.NF.A.1"
        ],
        "prompt": "Use the number line. Complete.",
-       "form_prompt": "Use the number line. Complete.",
+       "form_prompt": "Use the number line. Complete. 1/2 = ___/8 Type the missing number.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/2 = 4/8",
+       "answer": "4",
        "accept": [
+        "4",
+        "4/8",
         "1/2 = 4/8"
        ],
        "paper_answer": "1/2 = 4/8",
@@ -4392,12 +4450,13 @@
         "4.NF.B.3.A"
        ],
        "prompt": "Take away. Cross out 1 fifth.",
-       "form_prompt": "Take away. Cross out 1 fifth.",
+       "form_prompt": "Take away. Cross out 1 fifth. 4/5 − 1/5 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "3 fifths",
+       "answer": "3/5",
        "accept": [
+        "3/5",
         "3 fifths"
        ],
        "paper_answer": "3 fifths",
@@ -4440,14 +4499,17 @@
         "4.NF.B.3"
        ],
        "prompt": "Find the missing mixed number.",
-       "form_prompt": "Find the missing mixed number. Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Find the missing mixed number. 1 2/5 + ___ = 4 4/5. Type it like this: 5 1/2.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 4/5",
+       "answer": "3 2/5",
        "accept": [
-        "4; 4/5",
-        "4, 4/5"
+        "3 2/5",
+        "3; 2/5",
+        "3, 2/5",
+        "3 and 2/5",
+        "3 + 2/5"
        ],
        "paper_answer": "3 2/5",
        "answer_full": "3 2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)",
@@ -4832,13 +4894,16 @@
         "4.NF.B.3"
        ],
        "prompt": "Add 4/11 + 4/11 + 6/11.",
-       "form_prompt": "Add 4/11 + 4/11 + 6/11.",
+       "form_prompt": "Add 4/11 + 4/11 + 6/11. Type a fraction or a mixed number.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "14/11 = 1 3/11",
+       "answer": "1 3/11",
        "accept": [
-        "14/11 = 1 3/11"
+        "1 3/11",
+        "14/11",
+        "14/11 = 1 3/11",
+        "1 and 3/11"
        ],
        "paper_answer": "14/11 = 1 3/11",
        "answer_full": "14/11 = 1 3/11",
@@ -4892,8 +4957,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "Omar: 3 wholes is more than 2 wholes",
-       "answer_full": "Omar: 3 wholes is more than 2 wholes.",
+       "paper_answer": "2 5/8 < 3 1/8. Omar has more because 3 wholes is more than 2 wholes.",
+       "answer_full": "2 5/8 < 3 1/8. Omar has more because 3 wholes is more than 2 wholes.",
        "points": 1,
        "help": "Ali has 2 5/8 bottles of juice. Omar has 3 1/8 bottles. Who has more juice?",
        "read_aloud": "Ali has 2 5/8 bottles of juice. Omar has 3 1/8 bottles. Who has more juice?",
@@ -5006,7 +5071,7 @@
         "4.NF.B.4"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. How many do you complete? Type the number.",
+       "form_prompt": "Complete. 1/9 + 1/9 + 1/9 + 1/9 = ___ × 1/9",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -5054,12 +5119,15 @@
         "4.NF.C.5"
        ],
        "prompt": "Find 15/100 + 6/10.",
-       "form_prompt": "Find 15/100 + 6/10.",
+       "form_prompt": "Find 15/100 + 6/10. 15/100 + 6/10 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "15/100 + 60/100 = 75/100",
+       "answer": "75/100",
        "accept": [
+        "75/100",
+        "3/4",
+        "0.75",
         "15/100 + 60/100 = 75/100"
        ],
        "paper_answer": "15/100 + 60/100 = 75/100",
@@ -5163,12 +5231,16 @@
         "4.NF.B.3"
        ],
        "prompt": "Look at the colors. Complete the sum.",
-       "form_prompt": "Look at the colors. Complete the sum.",
+       "form_prompt": "Look at the colors. Complete the sum. 6/7 = (a) ___ /7 (blue) + (b) ___ /7 (orange) + (c) ___ /7 (green) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/7 = 1/7 + 2/7 + 3/7",
+       "answer": "1; 2; 3",
        "accept": [
+        "1; 2; 3",
+        "1, 2, 3",
+        "1/7; 2/7; 3/7",
+        "1/7, 2/7, 3/7",
         "6/7 = 1/7 + 2/7 + 3/7"
        ],
        "paper_answer": "6/7 = 1/7 + 2/7 + 3/7",
@@ -5438,14 +5510,13 @@
         "4.NF.B.3"
        ],
        "prompt": "What could the missing numerators be? Find two ways.",
-       "form_prompt": "What could the missing numerators be? Find two ways.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "What could the missing numerators be? Find two ways. ___/4 + ___/4 = 9/4 and ___/4 + ___/4 = 9/4. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Any two numbers that add to 9: e.g",
+       "answer": "1",
        "accept": [
-        "Any two numbers that add to 9: e.g",
-        "any two numbers that add to 9: e.g"
+        "1"
        ],
        "paper_answer": "Any two numbers that add to 9: e.g",
        "answer_full": "Any two numbers that add to 9: e.g. 4/4 + 5/4, 2/4 + 7/4, 1/4 + 8/4",
@@ -5611,13 +5682,24 @@
         "4.NF.C.6"
        ],
        "prompt": "Write the shaded part as a fraction and as a decimal.",
-       "form_prompt": "Write the shaded part as a fraction and as a decimal. fraction = (a) ___ / decimal = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Write the shaded part as a fraction and as a decimal. fraction = (a) ___ decimal = (b) ___ Type the fraction like this: 3/4. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.5",
+       "answer": "5/10; 0.5",
        "accept": [
-        "0.5"
+        "5/10; 0.5",
+        "5/10, 0.5",
+        "5/10; .5",
+        "5/10, .5",
+        "5/10; 0.50",
+        "5/10, 0.50",
+        "1/2; 0.5",
+        "1/2, 0.5",
+        "1/2; .5",
+        "1/2, .5",
+        "1/2; 0.50",
+        "1/2, 0.50"
        ],
        "paper_answer": "0.5",
        "answer_full": "5/10. 0.5.",
@@ -5768,14 +5850,17 @@
         "4.NF.B.3"
        ],
        "prompt": "Find the missing mixed number.",
-       "form_prompt": "Find the missing mixed number. Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Find the missing mixed number. 1 2/5 + ___ = 4 4/5. Type it like this: 5 1/2.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 4/5",
+       "answer": "3 2/5",
        "accept": [
-        "4; 4/5",
-        "4, 4/5"
+        "3 2/5",
+        "3; 2/5",
+        "3, 2/5",
+        "3 and 2/5",
+        "3 + 2/5"
        ],
        "paper_answer": "3 2/5",
        "answer_full": "3 2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)",
@@ -5885,12 +5970,30 @@
         "4.NF.C.6"
        ],
        "prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
-       "form_prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
+       "form_prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark. fraction = (a) ___ decimal = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/5 = 0.2",
+       "answer": "1/5; 0.2",
        "accept": [
+        "1/5; 0.2",
+        "1/5, 0.2",
+        "1/5; 0.20",
+        "1/5, 0.20",
+        "1/5; .2",
+        "1/5, .2",
+        "2/10; 0.2",
+        "2/10, 0.2",
+        "2/10; 0.20",
+        "2/10, 0.20",
+        "2/10; .2",
+        "2/10, .2",
+        "20/100; 0.2",
+        "20/100, 0.2",
+        "20/100; 0.20",
+        "20/100, 0.20",
+        "20/100; .2",
+        "20/100, .2",
         "1/5 = 0.2"
        ],
        "paper_answer": "1/5 = 0.2",
@@ -5933,13 +6036,14 @@
         "4.NF.C.7"
        ],
        "prompt": "Write >, < or =.",
-       "form_prompt": "Write >, < or =. 0.63 (a) ___ 0.7 0.4 (b) ___ 0.40 0.5 (c) ___ 0.29 Type the answers in order, with a ; between them.",
+       "form_prompt": "Write >, < or =. 0.63 (a) ___ 0.7 and 0.4 (b) ___ 0.40 and 0.5 (c) ___ 0.29 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "<. =. >",
+       "answer": "<; =; >",
        "accept": [
-        "<. =. >"
+        "<; =; >",
+        "<, =, >"
        ],
        "paper_answer": "<. =. >",
        "answer_full": "<. =. >.",
@@ -5981,20 +6085,29 @@
        "ccss": [
         "4.NF.C.6"
        ],
-       "prompt": "The line goes from 2 to 3 in 3 equal intervals. Find what each interval is worth. Then complete the box.",
-       "form_prompt": "The line goes from 2 to 3 in 3 equal intervals. Find what each interval is worth. Then complete the box. Each interval is ___ .",
+       "prompt": "The line goes from 2 to 3 in 5 equal intervals. Find what each interval is worth. Then complete the box.",
+       "form_prompt": "The line goes from 2 to 3 in 5 equal intervals. Find what each interval is worth. Then complete the box. Each interval is (a) ___. The number in the box is (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "0.3",
+       "answer": "0.2; 2.4",
        "accept": [
-        "0.3"
+        "0.2; 2.4",
+        ".2; 2.4",
+        "1/5; 2.4",
+        "1/5; 2 2/5",
+        "0.2; 2 2/5",
+        "0.2, 2.4",
+        ".2, 2.4",
+        "1/5, 2.4",
+        "1/5, 2 2/5",
+        "0.2, 2 2/5"
        ],
-       "paper_answer": "0.3; 2.4",
-       "answer_full": "0.3; 2.4",
+       "paper_answer": "0.2; 2.4",
+       "answer_full": "0.2; 2.4",
        "points": 1,
-       "help": "The line goes from 2 to 3 in 3 equal intervals. Find what each interval is worth. Then complete the box. What is each interval?",
-       "read_aloud": "The line goes from 2 to 3 in 3 equal intervals. Find what each interval is worth. Then complete the box. What is each interval?",
+       "help": "The line goes from 2 to 3 in 5 equal intervals. Find what each interval is worth. Then complete the box. What is each interval?",
+       "read_aloud": "The line goes from 2 to 3 in 5 equal intervals. Find what each interval is worth. Then complete the box. What is each interval?",
        "model_boxes": true,
        "answer_line": "Each interval is ___ .",
        "scoring": "auto",
@@ -6018,7 +6131,6 @@
        "numbers_changed": {
         "4": "2",
         "5": "3",
-        "0.2": "0.3",
         "4.4": "2.4"
        },
        "next": {
@@ -6264,12 +6376,20 @@
         "4.NF.C.6"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 9/20 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Complete. 9/20 = (a) ___ /100 = (b) ___ (a decimal) Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45/100 = 0.45",
+       "answer": "45; 0.45",
        "accept": [
+        "45; 0.45",
+        "45, 0.45",
+        "45; .45",
+        "45, .45",
+        "45/100; 0.45",
+        "45/100, 0.45",
+        "45/100; .45",
+        "45/100, .45",
         "45/100 = 0.45"
        ],
        "paper_answer": "45/100 = 0.45",
@@ -6313,12 +6433,13 @@
         "4.NF.C.5"
        ],
        "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 3/10 + ___ /100 = 52/100",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "text",
        "choices": [],
-       "answer": "22/100",
+       "answer": "22",
        "accept": [
+        "22",
         "22/100"
        ],
        "paper_answer": "22/100",
@@ -6639,7 +6760,7 @@
      "html": "quiz-g4-priority/w23.html",
      "key_html": "quiz-g4-priority/w23-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -6648,6 +6769,11 @@
        "slug": "g4-regular-and-irregular-polygons",
        "id": "G4_Regular_and_irregular_polygons",
        "title": "Regular and irregular polygons"
+      },
+      {
+       "slug": "g4-sort-shapes-by-lines-and-angles",
+       "id": "G4_Sort_shapes_by_lines_and_angles",
+       "title": "Sort shapes by lines and angles"
       },
       {
        "slug": "g4-lines-of-symmetry",
@@ -6662,14 +6788,8 @@
        {
         "level": "WARN",
         "where": "quiz-g4-priority W23",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W23",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -6694,10 +6814,16 @@
         "where": "quiz-g4-priority W23 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W23 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -6708,38 +6834,35 @@
        "ccss": [
         "4.G.A.2"
        ],
-       "prompt": "Circle all the regular polygons.",
-       "form_prompt": "Circle all the regular polygons. (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Complete the 2 rules for a regular polygon.",
+       "form_prompt": "Complete the 2 rules for a regular polygon. All the sides are (a) ___ . All the angles are (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A and C",
+       "answer": "equal; equal",
        "accept": [
-        "A and C",
-        "a and c"
+        "equal; equal",
+        "equal, equal"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "equal; equal",
+       "answer_full": "equal; equal",
        "points": 1,
-       "help": "Circle all the regular polygons. What numbers are missing in the number sentence?",
-       "read_aloud": "Circle all the regular polygons. What numbers are missing in the number sentence?",
+       "help": "Complete the 2 rules for a regular polygon. What are all the sides? What are all the angles?",
+       "read_aloud": "Complete the 2 rules for a regular polygon. What are all the sides? What are all the angles?",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "All the sides are ___ . All the angles are ___ .",
+       "scoring": "teacher",
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w23.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
         "url": "/lessons/g4-regular-and-irregular-polygons/",
         "slug": "g4-regular-and-irregular-polygons",
         "week": "W23",
-        "problem": "You Do 4",
-        "helper": "row"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6752,6 +6875,55 @@
       {
        "id": "quiz-g4-priority-w23-2",
        "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form_prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Which shape has parallel sides and no right angles? Write the letter. What number is missing in box?",
+       "read_aloud": "Which shape has parallel sides and no right angles? Write the letter. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-priority/w23.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "slug": "g4-sort-shapes-by-lines-and-angles",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w23-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6785,7 +6957,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w23.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
@@ -6805,8 +6977,8 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w23-3",
-       "n": 3,
+       "id": "quiz-g4-priority-w23-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 22,
@@ -6837,7 +7009,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w23.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
@@ -6857,8 +7029,8 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w23-4",
-       "n": 4,
+       "id": "quiz-g4-priority-w23-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 19,
@@ -7098,8 +7270,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5/10 = 1/2",
+       "answer": "5; 1",
        "accept": [
+        "5; 1",
+        "5, 1",
+        "5; 1/2",
+        "5, 1/2",
+        "5/10; 1",
+        "5/10, 1",
+        "5/10; 1/2",
+        "5/10, 1/2",
         "5/10 = 1/2"
        ],
        "paper_answer": "5/10 = 1/2",
@@ -7212,9 +7392,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "6.62",
        "accept": [
-        "6"
+        "6.62",
+        "QR 6.62"
        ],
        "paper_answer": "QR 6.62",
        "answer_full": "QR 6.62",
@@ -7256,13 +7437,16 @@
         "4.MD.C.5"
        ],
        "prompt": "I face north. I make a half turn. Which way do I face now?",
-       "form_prompt": "I face north. I make a half turn. Which way do I face now? I face ___ .",
+       "form_prompt": "I face north. I make a half turn. Which way do I face now? I face ___.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "south",
        "accept": [
-        "south"
+        "south",
+        "South",
+        "S",
+        "s"
        ],
        "paper_answer": "south",
        "answer_full": "south",
@@ -7643,11 +7827,11 @@
         "c) 5 cm by 5 cm",
         "d) 10 cm by 10 cm"
        ],
-       "answer": "a), b) and c)",
+       "answer": "a) 6 cm by 4 cm; b) 8 cm by 2 cm; c) 5 cm by 5 cm",
        "accept": [
-        "a), b) and c)",
-        "a",
-        ", b) and c)"
+        "a) 6 cm by 4 cm",
+        "b) 8 cm by 2 cm",
+        "c) 5 cm by 5 cm"
        ],
        "paper_answer": "a), b) and c)",
        "answer_full": "a), b) and c)",
@@ -7675,7 +7859,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g4-priority-w26-5",
@@ -7866,7 +8051,9 @@
        "answer": "5; 2; 10; 10",
        "accept": [
         "5; 2; 10; 10",
-        "5, 2, 10, 10"
+        "5, 2, 10, 10",
+        "2; 5; 10; 10",
+        "2, 5, 10, 10"
        ],
        "paper_answer": "10 square cm",
        "answer_full": "5 × 2 = 10. 10 square cm.",
@@ -8023,10 +8210,10 @@
         "C",
         "D"
        ],
-       "answer": "B and D",
+       "answer": "B; D",
        "accept": [
-        "B and D",
-        "b and d"
+        "B",
+        "D"
        ],
        "paper_answer": "B and D",
        "answer_full": "B and D",
@@ -8057,7 +8244,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -8131,13 +8319,14 @@
         "4.MD.A.2"
        ],
        "prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take.",
-       "form_prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. The bus at ___",
+       "form_prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. What time does this bus leave the Sports Club? The bus at ___",
        "form": "as on paper",
        "kind": "time",
        "choices": [],
        "answer": "07:12",
        "accept": [
-        "07:12"
+        "07:12",
+        "7:12"
        ],
        "paper_answer": "07:12",
        "answer_full": "07:12 (it arrives at 07:35)",
@@ -8408,12 +8597,15 @@
         "4.MD.B.4"
        ],
        "prompt": "4 erasers are 2/8 inch thick. Find their total.",
-       "form_prompt": "4 erasers are 2/8 inch thick. Find their total.",
+       "form_prompt": "4 erasers are 2/8 inch thick. Find their total. 2/8 + 2/8 + 2/8 + 2/8 = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8/8 = 1 inch",
+       "answer": "8/8",
        "accept": [
+        "8/8",
+        "1",
+        "8/8 = 1",
         "8/8 = 1 inch"
        ],
        "paper_answer": "8/8 = 1 inch",
@@ -9018,12 +9210,13 @@
         "4.MD.A.1"
        ],
        "prompt": "Find how many pints are in 1 quart.",
-       "form_prompt": "Find how many pints are in 1 quart.",
+       "form_prompt": "Find how many pints are in 1 quart. 1 quart = ___ pints",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2 pints",
+       "answer": "2",
        "accept": [
+        "2",
         "2 pints"
        ],
        "paper_answer": "2 pints",
@@ -9066,22 +9259,22 @@
         "4.MD.A.1",
         "4.MD.A.2"
        ],
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Use the fact: 1 foot = 12 inches. Convert.",
+       "form_prompt": "Use the fact: 1 foot = 12 inches. Convert. 3 feet = ___ inches",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "36",
        "accept": [
-        "1"
+        "36"
        ],
-       "paper_answer": "True",
-       "answer_full": "True · True · False (3 inches ≈ 7.5 cm)",
+       "paper_answer": "36 inches",
+       "answer_full": "36 inches",
        "points": 1,
-       "help": "Circle True or False.",
-       "read_aloud": "Circle True or False.",
+       "help": "Use the fact: 1 foot = 12 inches. Convert.",
+       "read_aloud": "Use the fact: 1 foot = 12 inches. Convert.",
        "model_boxes": false,
-       "answer_line": "10 miles ≈ 16 km True False 1 kg is heavier than 1 lb. True False 3 inches ≈ 3 cm True False",
+       "answer_line": "3 feet = ___ inches",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -9092,11 +9285,11 @@
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
         "slug": "g4-convert-between-metric-and-imperial-units",
         "week": "W31",
-        "problem": "You Do 6",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -9168,11 +9361,20 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; 1,800; 2",
+       "answer": "150 cm; 1,800 mm; 2 m",
        "accept": [
+        "150 cm; 1,800 mm; 2 m",
+        "150 cm, 1,800 mm, 2 m",
+        "150 cm; 1800 mm; 2 m",
+        "150 cm, 1800 mm, 2 m",
         "150; 1,800; 2",
+        "150, 1,800, 2",
         "150; 1800; 2",
-        "150, 1,800, 2"
+        "150, 1800, 2",
+        "150cm; 1800mm; 2m",
+        "150cm, 1800mm, 2m",
+        "150cm; 1,800mm; 2m",
+        "150cm, 1,800mm, 2m"
        ],
        "paper_answer": "150 cm, 1,800 mm, 2 m",
        "answer_full": "150 cm, 1,800 mm, 2 m",
@@ -9492,13 +9694,14 @@
         "4.MD.A.2"
        ],
        "prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take.",
-       "form_prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. The bus at ___",
+       "form_prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. What time does this bus leave the Sports Club? The bus at ___",
        "form": "as on paper",
        "kind": "time",
        "choices": [],
        "answer": "07:12",
        "accept": [
-        "07:12"
+        "07:12",
+        "7:12"
        ],
        "paper_answer": "07:12",
        "answer_full": "07:12 (it arrives at 07:35)",
@@ -9626,14 +9829,20 @@
         "4.OA.B.4"
        ],
        "prompt": "Is 7 a factor of 56? Explain.",
-       "form_prompt": "Is 7 a factor of 56? Explain. Yes No (a) ___ × (b) ___ = 56 Type the answers in order, with a ; between them.",
+       "form_prompt": "Is 7 a factor of 56? Yes or No? (a) ___ Explain. (b) ___ × (c) ___ = 56 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; 56",
+       "answer": "Yes; 7; 8",
        "accept": [
-        "8; 56",
-        "8, 56"
+        "Yes; 7; 8",
+        "Yes, 7, 8",
+        "yes; 7; 8",
+        "yes, 7, 8",
+        "Yes; 8; 7",
+        "Yes, 8, 7",
+        "yes; 8; 7",
+        "yes, 8, 7"
        ],
        "paper_answer": "Yes: 7 × 8 = 56",
        "answer_full": "Yes: 7 × 8 = 56",
@@ -9725,13 +9934,17 @@
         "4.MD.B.4"
        ],
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inches",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2 3/4 − 1 1/4 = 1 2/4 inches",
+       "answer": "1 2/4",
        "accept": [
-        "2 3/4 − 1 1/4 = 1 2/4 inches"
+        "1 2/4",
+        "1 1/2",
+        "6/4",
+        "3/2",
+        "2 3/4 − 1 1/4 = 1 2/4"
        ],
        "paper_answer": "2 3/4 − 1 1/4 = 1 2/4 inches",
        "answer_full": "2 3/4 − 1 1/4 = 1 2/4 inches",
@@ -9959,7 +10172,9 @@
        "answer": "3; 7; 21",
        "accept": [
         "3; 7; 21",
-        "3, 7, 21"
+        "3, 7, 21",
+        "7; 3; 21",
+        "7, 3, 21"
        ],
        "paper_answer": "21 stickers",
        "answer_full": "Mia: shade 1 box (7). Leo: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers.",
@@ -10063,9 +10278,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "7.50",
        "accept": [
-        "7"
+        "7.50",
+        "7.5"
        ],
        "paper_answer": "QR 7.50",
        "answer_full": "QR 7.50",
@@ -10236,13 +10452,26 @@
         "4.OA.A.3"
        ],
        "prompt": "The school needs 243 notebooks. A pack has 5 notebooks. How many packs are needed?",
-       "form_prompt": "The school needs 243 notebooks. A pack has 5 notebooks. How many packs are needed? 243 ÷ 5 = (a) ___ Answer: (b) ___ packs Type the answers in order, with a ; between them.",
+       "form_prompt": "The school needs 243 notebooks. A pack has 5 notebooks. How many packs are needed? Type the remainder with r, like 5 r 1. 243 ÷ 5 = (a) ___ Answer: (b) ___ packs Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "243 ÷ 5 = 48 r 3, so 49 packs",
+       "answer": "48 r 3; 49",
        "accept": [
-        "243 ÷ 5 = 48 r 3, so 49 packs"
+        "48 r 3; 49",
+        "48 r3; 49",
+        "48r3; 49",
+        "48 R 3; 49",
+        "48 R3; 49",
+        "48R3; 49",
+        "48 remainder 3; 49",
+        "48 r 3, 49",
+        "48 r3, 49",
+        "48r3, 49",
+        "48 R 3, 49",
+        "48 R3, 49",
+        "48R3, 49",
+        "48 remainder 3, 49"
        ],
        "paper_answer": "243 ÷ 5 = 48 r 3, so 49 packs",
        "answer_full": "243 ÷ 5 = 48 r 3, so 49 packs",
@@ -10379,14 +10608,16 @@
         "4.OA.B.4"
        ],
        "prompt": "Write the factors of 25. Is 25 prime?",
-       "form_prompt": "Write the factors of 25. Is 25 prime? Factors: (a) ___ (b) ___ (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "Write the factors of 25. Is 25 prime? Factors, smallest first: (a) ___ (b) ___ (c) ___ Prime, Yes or No? (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 5; 25",
+       "answer": "1; 5; 25; No",
        "accept": [
-        "1; 5; 25",
-        "1, 5, 25"
+        "1; 5; 25; No",
+        "1; 5; 25; no",
+        "1, 5, 25, No",
+        "1, 5, 25, no"
        ],
        "paper_answer": "No",
        "answer_full": "No. 1, 5, 25: three factors.",
@@ -10395,7 +10626,7 @@
        "read_aloud": "Write the factors of 25. Is 25 prime?",
        "model_boxes": false,
        "answer_line": "Factors: ___ ___ ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -10611,7 +10842,7 @@
         "4.OA.C.5"
        ],
        "prompt": "Start at 3. Add 3. Odd or even?",
-       "form_prompt": "Start at 3. Add 3. Odd or even?",
+       "form_prompt": "Start at 3. Add 3: 3, 6, 9, and so on. Odd or even?",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -10619,12 +10850,12 @@
         "All odd",
         "All even"
        ],
-       "answer": "12, 15, 18",
+       "answer": "Alternate",
        "accept": [
-        "12, 15, 18"
+        "Alternate"
        ],
-       "paper_answer": "12, 15, 18",
-       "answer_full": "12, 15, 18. Odd, even, odd, even.",
+       "paper_answer": "12, 15, 18. Odd, even, odd, even, odd, even. Alternate.",
+       "answer_full": "12, 15, 18. Odd, even, odd, even, odd, even. Alternate.",
        "points": 1,
        "help": "Start at 3. Add 3. Odd or even? Is it Alternate, All odd or All even?",
        "read_aloud": "Start at 3. Add 3. Odd or even? Is it Alternate, All odd or All even?",
@@ -10671,9 +10902,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "d = 4 × 9 = 36 pounds",
+       "answer": "4; 9; 36",
        "accept": [
-        "d = 4 × 9 = 36 pounds"
+        "4; 9; 36",
+        "4, 9, 36",
+        "9; 4; 36",
+        "9, 4, 36"
        ],
        "paper_answer": "d = 4 × 9 = 36 pounds",
        "answer_full": "d = 4 × 9 = 36 pounds.",
@@ -10722,7 +10956,10 @@
        "choices": [],
        "answer": "6/4",
        "accept": [
-        "6/4"
+        "6/4",
+        "3/2",
+        "1 1/2",
+        "1 2/4"
        ],
        "paper_answer": "6/4",
        "answer_full": "6/4",
@@ -10844,13 +11081,44 @@
         "4.OA.C.5"
        ],
        "prompt": "Find the rule. Write the next number.",
-       "form_prompt": "Find the rule. Write the next number. The rule is ___",
+       "form_prompt": "Find the rule. Write the next number. 30, 26, 22, 18, (a) ___ The rule is (b) ___ Type the rule like this: add 10 or subtract 10. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "14",
+       "answer": "14; subtract 4",
        "accept": [
-        "14"
+        "14; subtract 4",
+        "14, subtract 4",
+        "14; subtract 4 each time",
+        "14, subtract 4 each time",
+        "14; subtracting 4",
+        "14, subtracting 4",
+        "14; − 4",
+        "14, − 4",
+        "14; −4",
+        "14, −4",
+        "14; -4",
+        "14, -4",
+        "14; - 4",
+        "14, - 4",
+        "14; take away 4",
+        "14, take away 4",
+        "14; minus 4",
+        "14, minus 4",
+        "14; 4 less",
+        "14, 4 less",
+        "14; count back 4",
+        "14, count back 4",
+        "14; count back in 4s",
+        "14, count back in 4s",
+        "14; count back by 4s",
+        "14, count back by 4s",
+        "14; go down by 4",
+        "14, go down by 4",
+        "14; goes down by 4",
+        "14, goes down by 4",
+        "14; it goes down by 4",
+        "14, it goes down by 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 14",
@@ -10898,14 +11166,26 @@
         "4.OA.A.3"
        ],
        "prompt": "A boat takes 8. 60 people ride. How many trips are needed?",
-       "form_prompt": "A boat takes 8. 60 people ride. How many trips are needed? 60 ÷ 8 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ trips Type the answers in order, with a ; between them.",
+       "form_prompt": "A boat takes 8. 60 people ride. How many trips are needed? 60 ÷ 8 = (a) ___. Answer: (b) ___ trips. Type r for the remainder. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 4",
+       "answer": "7 r 4; 8",
        "accept": [
-        "7; 4",
-        "7, 4"
+        "7 r 4; 8",
+        "7 r 4, 8",
+        "7 r4; 8",
+        "7 r4, 8",
+        "7r4; 8",
+        "7r4, 8",
+        "7 R 4; 8",
+        "7 R 4, 8",
+        "7 R4; 8",
+        "7 R4, 8",
+        "7R4; 8",
+        "7R4, 8",
+        "7 remainder 4; 8",
+        "7 remainder 4, 8"
        ],
        "paper_answer": "60 ÷ 8 = 7 r 4",
        "answer_full": "60 ÷ 8 = 7 r 4. Round up: 8 trips.",
@@ -10914,7 +11194,7 @@
        "read_aloud": "A boat takes 8. 60 people ride. How many trips are needed? What is 60 divided by 8?",
        "model_boxes": false,
        "answer_line": "60 ÷ 8 = ___ Round up Drop it The answer Share it Answer: ___ trips",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -11003,14 +11283,20 @@
         "4.OA.B.4"
        ],
        "prompt": "Is 7 a factor of 56? Explain.",
-       "form_prompt": "Is 7 a factor of 56? Explain. Yes No (a) ___ × (b) ___ = 56 Type the answers in order, with a ; between them.",
+       "form_prompt": "Is 7 a factor of 56? Yes or No? (a) ___ Explain. (b) ___ × (c) ___ = 56 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; 56",
+       "answer": "Yes; 7; 8",
        "accept": [
-        "8; 56",
-        "8, 56"
+        "Yes; 7; 8",
+        "Yes, 7, 8",
+        "yes; 7; 8",
+        "yes, 7, 8",
+        "Yes; 8; 7",
+        "Yes, 8, 7",
+        "yes; 8; 7",
+        "yes, 8, 7"
        ],
        "paper_answer": "Yes: 7 × 8 = 56",
        "answer_full": "Yes: 7 × 8 = 56",

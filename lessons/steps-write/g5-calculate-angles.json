@@ -29,7 +29,8 @@
    "Count in 8s, 5 jumps.",
    "The area is 40 square cm."
   ],
-  "answer": "The area is 40 square cm."
+  "answer": "The area is 40 square cm.",
+  "keep": [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 cm", "side": "5 cm"}, [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 cm", "side": "5 cm"}, {"k": "eq", "rows": ["8 × 5 = ?"], "size": 36}], 0, [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 cm", "side": "5 cm"}, {"k": "eq", "rows": ["8 × 5 = 40", "Area = 40 square cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 9 × 8 = ?",
@@ -59,7 +60,8 @@
    "180° − 58° = 122°."
   ],
   "answer": "a = 122°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["line", 26, 158.6, 366, 158.6, "o"]], "h": 200}, {"k": "gk", "p": [["eq", "straight line = 180°", 38]]}], [{"k": "own", "marks": [["line", 26, 158.6, 366, 158.6, "o"]], "h": 200}, {"k": "gk", "p": [["eq", "180° − 58° = [?]", 38]]}], [{"k": "own", "marks": [["line", 26, 158.6, 366, 158.6, "o"]], "h": 190}, {"k": "gk", "p": [["eq", "180° − 58° = {b:122°}", 38], ["eq", "a = {b:122°}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: angle a around the point.",
@@ -76,7 +78,9 @@
    "150° + 115° = 265°.",
    "360° − 265° = 95°."
   ],
-  "answer": "a = 95°."
+  "answer": "a = 95°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[150, "150°", "b"], [115, "115°", "g"], [95, "a", "w"]]}, {"k": "eq", "rows": ["150° + 115° = 265°"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[150, "150°", "b"], [115, "115°", "g"], [95, "a", "y"]]}, {"k": "eq", "rows": ["360° − 265° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[150, "150°", "b"], [115, "115°", "g"], [95, "95°", "y"]]}, {"k": "eq", "rows": ["360° − 265° = 95°", "a = 95°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[150, "150°", "b"], [115, "115°", "g"], [95, "a", "w"]]}, {"k": "eq", "rows": ["150° + 115° = ?"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[150, "150°", "b"], [115, "115°", "g"], [95, "a", "y"]]}, {"k": "eq", "rows": ["150° + 115° = 265°", "360° − 265° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[150, "150°", "b"], [115, "115°", "g"], [95, "a", "y"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
  },
  "ido-0": {
   "goal": "We find: angle a.",
@@ -91,7 +95,10 @@
    "A right angle is 90°.",
    "90° − 23° = 67°."
   ],
-  "answer": "a = 67°."
+  "answer": "a = 67°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[90, "90°", "y"]]}, {"k": "eq", "rows": ["a right angle = 90°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[23, "23°", "b"], [67, "a", "y"]]}, {"k": "eq", "rows": ["90° − 23° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[23, "23°", "b"], [67, "67°", "y"]]}, {"k": "eq", "rows": ["90° − 23° = 67°", "a = 67°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[90, "90°", "y"]]}, {"k": "eq", "rows": ["a right angle = 90°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[23, "23°", "b"], [67, "a", "y"]]}, {"k": "eq", "rows": ["90° − 23° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[23, "23°", "b"], [67, "a", "y"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]],
+  "makePics": [{"k": "angle", "parts": [[90, "90°", "y"]]}, {"k": "angle", "parts": [[23, "23°", "b"]]}, {"k": "angle", "parts": [[23, "23°", "b"], [67, "", "w"]]}, {"k": "angle", "parts": [[23, "23°", "b"], [67, "a", "y"]]}]
  },
  "ido-1": {
   "goal": "We find: angle a on the straight line.",
@@ -106,7 +113,9 @@
    "Angles on a line make 180°.",
    "180° − 98° = 82°."
   ],
-  "answer": "a = 82°."
+  "answer": "a = 82°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[180, "180°", "y"]]}, {"k": "eq", "rows": ["a straight line = 180°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[98, "98°", "b"], [82, "a", "y"]]}, {"k": "eq", "rows": ["180° − 98° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[98, "98°", "b"], [82, "82°", "y"]]}, {"k": "eq", "rows": ["180° − 98° = 82°", "a = 82°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[180, "180°", "y"]]}, {"k": "eq", "rows": ["a straight line = 180°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[98, "98°", "b"], [82, "a", "y"]]}, {"k": "eq", "rows": ["180° − 98° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[98, "98°", "b"], [82, "a", "y"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
  },
  "ido-2": {
   "goal": "We find: angle a around the point.",
@@ -123,7 +132,9 @@
    "162° + 113° = 275°.",
    "360° − 275° = 85°."
   ],
-  "answer": "a = 85°."
+  "answer": "a = 85°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[162, "162°", "b"], [113, "113°", "g"], [85, "a", "w"]]}, {"k": "eq", "rows": ["162° + 113° = 275°"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[162, "162°", "b"], [113, "113°", "g"], [85, "a", "y"]]}, {"k": "eq", "rows": ["360° − 275° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[162, "162°", "b"], [113, "113°", "g"], [85, "85°", "y"]]}, {"k": "eq", "rows": ["360° − 275° = 85°", "a = 85°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[162, "162°", "b"], [113, "113°", "g"], [85, "a", "w"]]}, {"k": "eq", "rows": ["162° + 113° = ?"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[162, "162°", "b"], [113, "113°", "g"], [85, "a", "y"]]}, {"k": "eq", "rows": ["162° + 113° = 275°", "360° − 275° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[162, "162°", "b"], [113, "113°", "g"], [85, "a", "y"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
  },
  "wedo-1": {
   "goal": "We find: angle a on the straight line.",
@@ -140,7 +151,9 @@
    "35° + 70° = 105°.",
    "180° − 105° = 75°."
   ],
-  "answer": "a = 75°."
+  "answer": "a = 75°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[180, "180°", "y"]]}, {"k": "eq", "rows": ["a straight line = 180°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[35, "35°", "b"], [75, "a", "w"], [70, "70°", "g"]]}, {"k": "eq", "rows": ["35° + 70° = 105°"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[35, "35°", "b"], [75, "a", "y"], [70, "70°", "g"]]}, {"k": "eq", "rows": ["180° − 105° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[35, "35°", "b"], [75, "75°", "y"], [70, "70°", "g"]]}, {"k": "eq", "rows": ["180° − 105° = 75°", "a = 75°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[35, "35°", "b"], [75, "a", "w"], [70, "70°", "g"]]}, {"k": "eq", "rows": ["35° + 70° = ?"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[35, "35°", "b"], [75, "a", "y"], [70, "70°", "g"]]}, {"k": "eq", "rows": ["35° + 70° = 105°", "180° − 105° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[35, "35°", "b"], [75, "a", "y"], [70, "70°", "g"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
  },
  "wedo-2": {
   "goal": "We find: angle a around the point.",
@@ -158,7 +171,9 @@
    "90° + 125° = 215°.",
    "360° − 215° = 145°."
   ],
-  "answer": "a = 145°."
+  "answer": "a = 145°.",
+  "keep": [0, {"k": "angle", "from": 0, "parts": [[90, "90°", "b"], [125, "125°", "g"], [145, "a", "y"]]}, [{"k": "angle", "from": 0, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[90, "90°", "b"], [125, "125°", "g"], [145, "a", "w"]]}, {"k": "eq", "rows": ["90° + 125° = 215°"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[90, "90°", "b"], [125, "125°", "g"], [145, "a", "y"]]}, {"k": "eq", "rows": ["360° − 215° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[90, "90°", "b"], [125, "125°", "g"], [145, "145°", "y"]]}, {"k": "eq", "rows": ["360° − 215° = 145°", "a = 145°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[90, "90°", "b"], [125, "125°", "g"], [145, "a", "y"]]}, {"k": "eq", "rows": ["90° + 125° + a = 360°"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[90, "90°", "b"], [125, "125°", "g"], [145, "a", "w"]]}, {"k": "eq", "rows": ["90° + 125° = ?"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[90, "90°", "b"], [125, "125°", "g"], [145, "a", "y"]]}, {"k": "eq", "rows": ["90° + 125° = 215°", "360° − 215° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[90, "90°", "b"], [125, "125°", "g"], [145, "a", "y"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
  },
  "wedo-3": {
   "goal": "We find: angle a.",
@@ -173,7 +188,10 @@
    "The whole angle is 155°.",
    "155° − 75° = 80°."
   ],
-  "answer": "a = 80°."
+  "answer": "a = 80°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[155, "155°", "y"]]}, {"k": "eq", "rows": ["the whole angle = 155°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[75, "75°", "b"], [80, "a", "y"]]}, {"k": "eq", "rows": ["155° − 75° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[75, "75°", "b"], [80, "80°", "y"]]}, {"k": "eq", "rows": ["155° − 75° = 80°", "a = 80°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[75, "75°", "b"], [80, "a", "y"]]}, {"k": "eq", "rows": ["155° − 75° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[75, "75°", "b"], [80, "a", "y"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]],
+  "makePics": [{"k": "angle", "parts": [[155, "155°", "y"]]}, {"k": "angle", "parts": [[75, "75°", "b"]]}, {"k": "angle", "parts": [[75, "75°", "b"], [80, "", "w"]]}, {"k": "angle", "parts": [[75, "75°", "b"], [80, "a", "y"]]}]
  },
  "youdo-0": {
   "goal": "We find: angle a.",
@@ -220,7 +238,9 @@
    "130° + 120° = 250°.",
    "360° − 250° = 110°."
   ],
-  "answer": "a = 110°."
+  "answer": "a = 110°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[360, "360°", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[130, "130°", "b"], [120, "120°", "g"], [110, "a", "w"]]}, {"k": "eq", "rows": ["130° + 120° = 250°"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[130, "130°", "b"], [120, "120°", "g"], [110, "a", "y"]]}, {"k": "eq", "rows": ["360° − 250° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[130, "130°", "b"], [120, "120°", "g"], [110, "110°", "y"]]}, {"k": "eq", "rows": ["360° − 250° = 110°", "a = 110°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[130, "130°", "b"], [120, "120°", "g"], [110, "a", "w"]]}, {"k": "eq", "rows": ["130° + 120° = ?"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[130, "130°", "b"], [120, "120°", "g"], [110, "a", "y"]]}, {"k": "eq", "rows": ["130° + 120° = 250°", "360° − 250° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[130, "130°", "b"], [120, "120°", "g"], [110, "a", "y"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
  },
  "youdo-4": {
   "goal": "We find: angle a on the straight line.",
@@ -237,7 +257,9 @@
    "28° + 72° = 100°.",
    "180° − 100° = 80°."
   ],
-  "answer": "a = 80°."
+  "answer": "a = 80°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[180, "180°", "y"]]}, {"k": "eq", "rows": ["a straight line = 180°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[28, "28°", "b"], [72, "72°", "g"], [80, "a", "w"]]}, {"k": "eq", "rows": ["28° + 72° = 100°"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[28, "28°", "b"], [72, "72°", "g"], [80, "a", "y"]]}, {"k": "eq", "rows": ["180° − 100° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[28, "28°", "b"], [72, "72°", "g"], [80, "80°", "y"]]}, {"k": "eq", "rows": ["180° − 100° = 80°", "a = 80°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[28, "28°", "b"], [72, "72°", "g"], [80, "a", "w"]]}, {"k": "eq", "rows": ["28° + 72° = ?"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[28, "28°", "b"], [72, "72°", "g"], [80, "a", "y"]]}, {"k": "eq", "rows": ["28° + 72° = 100°", "180° − 100° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[28, "28°", "b"], [72, "72°", "g"], [80, "a", "y"]]}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
  },
  "youdo-5": {
   "goal": "We find: angle a.",
@@ -292,10 +314,10 @@
  "warm-1": {
   "goal": "We find: the mean of 4, 6 and 8.",
   "steps": [
-   "Add the 3 numbers: 4 + 6 + 8 = 18.",
-   "There are 3 numbers, so share 18 into 3 equal parts.",
-   "18 ÷ 3 = 6.",
-   "So the mean is 6."
+   "Add all the numbers: 4 + 6 + 8 = 18.",
+   "There are 3 numbers.",
+   "Share the total equally into 3 parts: 18 ÷ 3.",
+   "So 18 ÷ 3 = 6. The mean is 6."
   ],
   "why": "The mean shares the total equally between all the numbers.",
   "say": [
@@ -305,5 +327,147 @@
    "The mean is 6."
   ],
   "answer": "The mean is 6."
+ },
+ "pre-2": {
+  "goal": "We find: what angles on a straight line add to.",
+  "steps": [
+   "A straight line is a half turn.",
+   "2 right angles fill the straight line.",
+   "So 90 + 90 = 180. Circle b) 180°."
+  ],
+  "why": "2 right angles fit on a straight line with no gap.",
+  "say": [
+   "Each right angle is 90 degrees.",
+   "2 right angles fill the line."
+  ],
+  "answer": "Angles on a straight line add to 180°.",
+  "pic": {
+   "fp": "fpkh0q",
+   "see": [
+    ["Draw a straight line with a point in the middle. The angle goes from one side to the other.", {"k": "angle", "parts": [[180, "?"]]}],
+    ["Put 2 square corners on the line. Each one is a right angle: 90°. They fill the line.", {"k": "angle", "parts": [[90, "90°"], [90, "90°"]]}],
+    ["So add 90 + 90. Circle the answer that matches.", [{"k": "angle", "parts": [[90, "90°"], [90, "90°"]]}, {"k": "cards", "items": ["90°", "180°", "360°"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: which fact is true for angles around a point?",
+  "steps": [
+   "The angles go all the way around one point.",
+   "This is a full turn: 4 square corners.",
+   "So 4 × 90° = 360°. Circle 360°."
+  ],
+  "why": "4 square corners fit around one point with no gap.",
+  "say": [
+   "The angles go all the way around.",
+   "That is a full turn.",
+   "A full turn is 360 degrees."
+  ],
+  "answer": "Angles around a point add to 360°.",
+  "pic": {
+   "fp": "15ussaz",
+   "make": [
+    ["Take 1 paper square corner. It is 90°. Put it on a dot.", {"k": "angle", "parts": [[90, "90°", "o"]], "turn": 360}],
+    ["Put a second corner next to it. The 2 corners make a straight line.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"]], "turn": 360}],
+    ["Go on until there is no gap around the dot. Count the square corners you used.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "?", "p"], [90, "?", "b"]], "turn": 360}]
+   ],
+   "see": [
+    ["Look at the 3 lines. They all meet at one point.", {"k": "own", "marks": [["ring", 157, 95, 32, 32]]}],
+    ["Trace around the point with a finger. Start at the red dot. Pass all 3 angles.", {"k": "own", "marks": [["path", "M230.4,78.0 L225.5,70.7 L219.7,64.1 L213.0,58.4 L205.7,53.6 L197.8,49.8 L189.4,47.0 L180.8,45.4 L172.0,45.0 L163.3,45.7 L154.7,47.6 L146.5,50.6 L138.7,54.7 L131.6,59.8 L125.1,65.8 L119.6,72.6 L114.9,80.0 L111.3,88.0 L108.8,96.4 L107.5,105.1 L107.3,113.9 L108.2,122.6 L110.3,131.1 L113.6,139.3 L117.8,146.9 L123.1,154.0 L129.3,160.2 L136.2,165.6 L143.8,170.1 L151.8,173.5 L160.3,175.7 L169.0,176.9 L177.8,176.8 L186.5,175.6 L195.0,173.3 L203.0,169.9 L210.6,165.4 L217.5,160.0 L223.6,153.6 L228.8,146.6 L233.0,138.9", "r"], ["arrow", 231, 143, 238, 125, "r"], ["dot", 230.4, 78, "r"]]}],
+    ["You come back to the start. This is a full turn. Compare it with a square corner and a straight line.", [{"k": "own", "marks": [["path", "M230.4,78.0 L224.5,69.5 L217.4,62.0 L209.1,55.6 L200.0,50.7 L190.3,47.2 L180.1,45.4 L169.7,45.1 L159.5,46.4 L149.5,49.4 L140.2,53.8 L131.7,59.7 L124.2,66.8 L117.8,75.1 L112.9,84.2 L109.4,93.9 L107.6,104.1 L107.3,114.5 L108.6,124.7 L111.6,134.7 L116.0,144.0 L121.9,152.5 L129.0,160.0 L137.3,166.4 L146.4,171.3 L156.1,174.8 L166.3,176.6 L176.7,176.9 L186.9,175.6 L196.9,172.6 L206.2,168.2 L214.7,162.3 L222.2,155.2 L228.6,146.9 L233.5,137.8 L237.0,128.1 L238.8,117.9 L239.1,107.5 L237.8,97.3 L234.8,87.3 L230.4,78.0", "r"]], "h": 150}, {"k": "angle", "angles": [{"parts": [[90, "90°", "o"]], "t": "square corner"}, {"parts": [[90, "90°", "o"], [90, "90°", "g"]], "t": "straight line"}, {"parts": [[90, "", "o"], [90, "", "g"], [90, "", "p"], [90, "", "b"]], "t": "full turn"}]}]],
+    ["So count the square corners in this full turn. Circle the fact.", [{"k": "angle", "parts": [[90, "", "o"], [90, "", "g"], [90, "", "p"], [90, "", "b"]], "turn": 360}, {"k": "cards", "items": ["90°", "180°", "360°"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Saad right that b = 116°?",
+  "steps": [
+   "Angles add to 180° when they are side by side at one point on a line.",
+   "The 64° angle and b are at 2 different points.",
+   "We cannot use 180° here.",
+   "So circle False. The 2 angles are not at the same point."
+  ],
+  "why": "Turn one line and only b changes. 64° does not tell us b.",
+  "say": [
+   "Look for one point.",
+   "These angles are at 2 points.",
+   "We cannot use 180 degrees."
+  ],
+  "answer": "False. The 2 angles are not at the same point, and we cannot use 180°.",
+  "pic": {
+   "fp": "1cqoxj4",
+   "make": [
+    ["Put a red counter on the corner of each angle. How many corners are there?", {"k": "own", "marks": [["dot", 176, 178.8, "r"], ["dot", 396, 178.8, "r"]]}],
+    ["Cut a half circle of paper. A straight line is 180°. Cut it into 2 angles at one point.", {"k": "angle", "parts": [[116, "116°", "g"], [64, "64°", "o"]], "turn": 180}],
+    ["Try to put the 2 paper pieces on Saad's picture. The corners are not in the same place.", [{"k": "own", "marks": [["dot", 176, 178.8, "r"], ["dot", 396, 178.8, "r"]], "h": 150}, {"k": "angle", "angles": [{"parts": [[64, "64°", "o"]], "from": 116}, {"parts": [[116, "116°", "g"]]}]}]]
+   ],
+   "see": [
+    ["Look at the 2 angles, 64° and b. Point to the corner of each angle.", {"k": "own", "marks": [["ring", 156, 159, 40, 40], ["ring", 376, 159, 40, 40]]}],
+    ["Now look at 2 angles that make 180°. They sit side by side at one point.", [{"k": "own", "marks": [["dot", 176, 178.8, "r"], ["dot", 396, 178.8, "r"]], "h": 150}, {"k": "angle", "parts": [[116, "116°", "g"], [64, "64°", "o"]], "turn": 180}]],
+    ["Turn the right line in the picture. Angle b changes, but 64° stays the same.", {"k": "own", "marks": [["line", 396, 178.8, 396, 30, "b"], ["line", 396, 178.8, 340, 40, "b"], ["dot", 176, 178.8, "r"], ["dot", 396, 178.8, "r"]]}],
+    ["So compare. Are 64° and b at the same point? Circle True or False. Write why.", [{"k": "own", "marks": [["dot", 176, 178.8, "r"], ["dot", 396, 178.8, "r"]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: which fact do we use to find a?",
+  "steps": [
+   "a and 60° are side by side on a straight line.",
+   "A straight line is a half turn: 2 square corners.",
+   "So 2 × 90° = 180°. Circle 180°. Then a = 180° − 60° = 120°."
+  ],
+  "why": "Angles on a straight line at one point fill a half turn.",
+  "say": [
+   "Look: a straight line.",
+   "A straight line is 180 degrees.",
+   "180 minus 60 is 120."
+  ],
+  "answer": "We use 180°. Angle a is 120°.",
+  "pic": {
+   "fp": "12tcruq",
+   "make": [
+    ["Take 1 paper square corner. It is 90°. Stand it on a straight line.", {"k": "angle", "parts": [[90, "90°", "o"]], "turn": 180}],
+    ["Put a second square corner next to it. The line is full, with no gap.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"]], "turn": 180}],
+    ["Now fold a half circle of paper at the 60° line. It makes 60° and a.", {"k": "angle", "parts": [[120, "a", "g"], [60, "60°", "o"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look at the 2 angles, a and 60°. They meet at one point.", {"k": "own", "marks": [["ring", 196, 157, 40, 40]]}],
+    ["Put a ruler along the bottom. It is one straight line.", {"k": "own", "marks": [["line", 26, 177.4, 406, 177.4, "r"]]}],
+    ["Follow the red curve over a and 60°. It goes from the line to the line: a half turn.", {"k": "own", "marks": [["line", 26, 177.4, 406, 177.4, "r"], ["path", "M264.0,177.4 L263.9,173.6 L263.4,169.9 L262.7,166.2 L261.7,162.6 L260.3,159.0 L258.8,155.6 L256.9,152.3 L254.8,149.2 L252.5,146.2 L249.9,143.5 L247.2,140.9 L244.2,138.6 L241.1,136.5 L237.8,134.6 L234.4,133.1 L230.8,131.7 L227.2,130.7 L223.5,130.0 L219.8,129.5 L216.0,129.4 L212.2,129.5 L208.5,130.0 L204.8,130.7 L201.2,131.7 L197.6,133.1 L194.2,134.6 L190.9,136.5 L187.8,138.6 L184.8,140.9 L182.1,143.5 L179.5,146.2 L177.2,149.2 L175.1,152.3 L173.2,155.6 L171.7,159.0 L170.3,162.6 L169.3,166.2 L168.6,169.9 L168.1,173.6 L168.0,177.4", "r"]]}],
+    ["So count the 2 square corners on the straight line. Circle the fact.", [{"k": "angle", "parts": [[90, "", "o"], [90, "", "g"]], "turn": 180}, {"k": "cards", "items": ["90°", "180°", "360°"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the angles a and b.",
+  "steps": [
+   "a and b make a straight line: 180°.",
+   "b is 1 part and a is 3 parts. There are 4 equal parts.",
+   "Share 180° into 4 equal parts to find b. Take 3 parts for a.",
+   "So b = 180 ÷ 4 = 45°. a = 3 × 45 = 135°."
+  ],
+  "why": "1 part and 3 parts make 4 parts. 45 + 135 = 180.",
+  "say": [
+   "4 equal parts make 180 degrees.",
+   "b is 1 part: 45 degrees.",
+   "a is 3 parts: 135 degrees."
+  ],
+  "answer": "b = 45° and a = 135°.",
+  "pic": {
+   "fp": "1jar6m5",
+   "make": [
+    ["Cut a half circle of paper. The straight side is 180°.", {"k": "angle", "parts": [[180, "180°", "y"]], "turn": 180}],
+    ["Fold it in half. Fold it in half again. Open it. There are 4 equal parts.", {"k": "angle", "parts": [[45, "?", "y"], [45, "?", "y"], [45, "?", "y"], [45, "?", "y"]], "turn": 180}],
+    ["Color 1 part green for b. Color 3 parts orange for a.", {"k": "angle", "parts": [[45, "b", "g"], [45, "", "o"], [45, "a", "o"], [45, "", "o"]], "turn": 180}]
+   ],
+   "see": [
+    ["Look at a and b. They are side by side on a straight line. Together they make 180°.", {"k": "own", "marks": [["line", 26, 149.6, 406, 149.6, "r"]]}],
+    ["a is 3 times b. Cut a into 3 parts the same size as b.", {"k": "own", "marks": [["line", 216, 149.6, 216.0, 29.6, "r"], ["line", 216, 149.6, 131.1, 64.7, "r"]]}],
+    ["Draw a bar for 180°. a is 3 parts. b is 1 part. Count all the equal parts.", [{"k": "own", "marks": [["line", 216, 149.6, 216.0, 29.6, "r"], ["line", 216, 149.6, 131.1, 64.7, "r"]], "h": 140}, {"k": "bar", "rows": [{"top": "180°", "parts": [[45, "", "o"], [45, "", "o"], [45, "", "o"], [45, "", "g"]], "under": [[0, 2, "a"], [3, 3, "b"]]}]}]],
+    ["Share 180° into the 4 equal parts. Find 1 part.", [{"k": "bar", "rows": [{"top": "180°", "parts": [[45, "?", "o"], [45, "?", "o"], [45, "?", "o"], [45, "?", "g"]], "under": [[0, 2, "a"], [3, 3, "b"]]}]}, {"k": "eq", "rows": ["180 ÷ 4 = ?"]}]],
+    ["So 1 part is b. 3 parts are a. Write both angles.", [{"k": "own", "marks": [["line", 216, 149.6, 216.0, 29.6, "r"], ["line", 216, 149.6, 131.1, 64.7, "r"]], "h": 140}, {"k": "bar", "rows": [{"top": "180°", "parts": [[45, "?", "o"], [45, "?", "o"], [45, "?", "o"], [45, "?", "g"]], "under": [[0, 2, "a"], [3, 3, "b"]]}]}]]
+   ]
+  },
+  "fill": ["45°", "45°", "45°", "45°"]
  }
 }

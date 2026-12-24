@@ -133,7 +133,7 @@ attach(L, {
     "prereq": [
         N("In this problem we count squares.", "Count each square the token moves into: 3.", ["Put a finger on the token.", "Count each square: 1, 2, 3.", "Write 3."],
           "Frame: “It moves 3 squares.”", "Push a counter square by square.", "Counting 4 (the start square). Response: “Count only the squares it moves into.”", tools=[G(5, 1)]),
-        N("In this problem we name a turn.", "Up to right is a quarter of the way round, like 12 to 3 on a clock.", ["Start up.", "End right.", "A quarter of the way round: circle quarter."],
+        N("In this problem we name a turn.", "Up to right is a quarter of the way around, like 12 to 3 on a clock.", ["Start up.", "End right.", "A quarter of the way around: circle quarter."],
           "Point the way first.", "Turn a pencil on a clock face.", "Circling half. Response: “Is it facing the opposite way?”", tools=[CL("12:00", "3:00")]),
         N("In this problem we find left.", "Left is the side of the L-hand.", ["Hold up the L-hand.", "Find the arrow that way.", "Circle B."], "Frame: “B points left.”",
           "Point left with the whole arm.", "Circling A. Response: “Which hand makes the L?”",
@@ -231,7 +231,7 @@ def RT(steps, say, tool):
 add_support(L, {
     "prereq": [
         S([TOK, "Push it 1 square at a time: say 1, 2, 3."], ["Draw 3 arrows, one in each new square."], "“We count the squares it moves into: 3.”", [GMR(5, 1, (0, 0, "right"), (3, 0), "3 forwards")]),
-        S(["Hold an arrow card pointing up.", "Turn it a quarter of the way round, clockwise: right.", "Show the same turn on a clock: 12 to 3."], ["Draw the arrow before and after.", "Shade a quarter of a circle."],
+        S(["Hold an arrow card pointing up.", "Turn it a quarter of the way around, clockwise: right.", "Show the same turn on a clock: 12 to 3."], ["Draw the arrow before and after.", "Shade a quarter of a circle."],
           "“Up to right is a quarter turn.”", [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, CL("12:00", "3:00")]),
         S(["Hold up the L-hand.", "Put arrow cards on the table.", "Match the arrow that points to the L."], ["Draw an L next to the left arrow."], "“B points left.”",
           [{"k": "turns", "start": "left"}]),
@@ -293,7 +293,7 @@ L["warm4_guides"] = [
         watch="Writing 31. Response: “Add 10, not 1.”", tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}],
         support=S(["Lay 5 ten rods.", "Count in 10s: 10 to 50."], ["Draw 5 long sticks."], "“30, then 40, then 50.”", [{"k": "bundles", "tens": 5, "ones": 0}])),
     _gd(intro="In this box we name the turn.", steps=["Start: the arrow points up.", "End: it points down.", "Opposite way: a half turn."],
-        point="Up to down is half of the way round, so it is a half turn.", ell="Frame: “It is a half turn.”", tier2="Turn a paper arrow.",
+        point="Up to down is half of the way around, so it is a half turn.", ell="Frame: “It is a half turn.”", tier2="Turn a paper arrow.",
         watch="Circling quarter. Response: “Does it face the opposite way?”", tools=[{"k": "turns", "start": "up", "turn": "half", "end": True}],
         support=S(["Stand facing the board.", "Turn until you face the back wall: half a turn."], ["Draw the arrow up and down.", "Shade half a circle."], "“Up to down is a half turn.”",
                   [{"k": "turns", "start": "up", "turn": "half", "end": True}, CL("12:00", "6:00")])),

@@ -259,10 +259,10 @@ warm(L, [
        S(["Build 60 with 6 rods. Add 1 rod and 7 cubes.", "Count: 7 tens and 7 ones."], ["Draw 6 sticks, then 1 stick and 7 dots.", "77."],
          "“Tens with tens. Ones with ones.”", [BUN(77)])),
     Wn("In this box we say how many hours are in 1 day.", ["A day is day time and night time.", "12 hours and 12 hours.", "Write 24."],
-       "1 day is 24 hours: the hour hand goes round the clock 2 times.", "Frame: “1 day = 24 hours.”", "Turn a clock hand round twice: 12, then 12 more.",
+       "1 day is 24 hours: the hour hand goes around the clock 2 times.", "Frame: “1 day = 24 hours.”", "Turn a clock hand round twice: 12, then 12 more.",
        "Writing 12. Response: “12 for the day and 12 for the night.”", [CV("d-h", [1, 2])],
-       S(["Turn the hour hand round a clock 2 times.", "Count the hours: 12 and 12 more, 24."], ["Draw a time line: 12 day hours, 12 night hours."],
-         "“The hour hand goes round 2 times in a day.”", [CV("d-h", [1, 2]), PW(24, [12, 12], "hours")])),
+       S(["Turn the hour hand around a clock 2 times.", "Count the hours: 12 and 12 more, 24."], ["Draw a time line: 12 day hours, 12 night hours."],
+         "“The hour hand goes around 2 times in a day.”", [CV("d-h", [1, 2]), PW(24, [12, 12], "hours")])),
 ])
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------

@@ -1,0 +1,31 @@
+{
+ "slug": "g4-sort-shapes-by-lines-and-angles",
+ "scripts": {
+  "963525fe83": "7 eights is / *5 eights* and 2 eights. | 40 + 16 = [56].",
+  "da59405a68": "An *acute* angle / is smaller than / a right angle. | The angle is acute: / [yes].",
+  "45758bc21a": "*Equal fractions*: / multiply top and bottom / by the same number. | 3 × 2 = [6]. / 4 × 2 = 8.",
+  "0d93f51be6": "Not enough hundreds: / *exchange* 1 thousand. | 6,000 − 2,450 = [3,550].",
+  "18d2eeeaf9": "*Parallel* lines stay / the same distance apart. | The lines are parallel: / [yes].",
+  "5f7c7716fe": "A *right angle* / is a square corner. / A paper corner fits. | It is a right angle: / [yes].",
+  "fc410cad70": "*Perpendicular* lines / meet at a right angle. | The paper corner does not fit. / Perpendicular: [no].",
+  "d989b8452f": "*Parallel* sides stay / the same distance apart. / Check sides, then corners. | *Perpendicular* sides / meet at a [right angle].",
+  "a6bc8265b0": "Sides first, / then *corners*. / Each corner has 2 sides. | [1] pair of parallel sides. / [2] right angles. / [2] pairs of perpendicular sides.",
+  "4525ee3218": "*Parallel* sides stay / the same distance apart. | [A] and [D] / have parallel sides.",
+  "0f46d58989": "A *right triangle* / has 1 right angle. / Turning does not change it. | It is a right triangle: / [yes].",
+  "981396cd07": "Corners choose the *row*. / Sides choose the *column*. | A: both. C: right angle only. / B and E: parallel only. / D: [none].",
+  "45b48c713b": "A *right triangle* / has 1 right angle. | [A] and [C] / are right triangles.",
+  "4626aca304": "Each side has / a *parallel* partner / across the shape. | [3] pairs of parallel sides. / [0] right angles.",
+  "657d76cca8": "Lines that *meet* / are not parallel. / All 3 sides meet. | [False]. A triangle has / no parallel sides.",
+  "47a24c8ebd": "A *rectangle* has / 4 square corners. / Sides across are parallel. | [2] pairs of parallel sides. / [4] right angles.",
+  "ec2b349ee2": "*Parallel* sides stay / the same distance apart. | [A], [C] and [D] / have parallel sides.",
+  "4ebbb69f9f": "*Parallel* is about sides. / A right angle / is about corners. | [2] pairs, [0] right angles. / Hamad is right: [no].",
+  "4bc899e53c": "Check the *sides*. / Then check the *corners*. | [B] has parallel sides / and no right angles.",
+  "2d987c4f2d": "A *right triangle* / has 1 right angle. | [B] is a right triangle.",
+  "8feeac57c1": "*Parallel* sides stay / the same distance apart. | [B] has / no parallel sides.",
+  "e18ad5c67a": "Check the *sides*. / Then check the *corners*. | [B] has 1 parallel pair / and 2 right angles.",
+  "82a723c319": "*Perpendicular* sides / meet at a right angle. | [A] and [C] / have perpendicular sides.",
+  "8fa794f804": "Start with 1 side. / Draw 2 *right angles*. / Then join the ends. | 1 pair of [parallel] sides. / 2 [right] angles.",
+  "bc2d033449": "A *right triangle* / has 1 right angle. | [C] is a right triangle.",
+  "aba95e927d": "Lines that *meet* / are not parallel. / All 3 sides meet. | [False]. A right triangle has / no parallel sides."
+ }
+}

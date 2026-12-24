@@ -40,7 +40,8 @@ L = dict(
     ido=[
         dict(prompt="1 part is shaded. Write it as a decimal.", svg=BAR(1), work=fr("1 tenth = 1/10 = {B}"), a="0.1",
              notes="SAY: 'The whole is split into 10 equal parts. 1 part is 1 tenth: 1/10.' 'One tenth has a second name: zero point one, 0.1.' Write 0.1. ASK: 'Is 0.1 more or less than 1 whole?' (Less.)"),
-        dict(prompt="Write the shaded part 3 ways.", svg=BAR(8), work=fr("{S} tenths") + FR + fr("0.{S}"), a="8 tenths, 8/10, 0.8",
+        dict(prompt="Write the shaded part 3 ways.", svg=BAR(8).replace('fill="white"', 'fill="white" data-cell="0"'),   # the white tenths are not answer boxes
+              work=fr("{S} tenths") + FR + fr("0.{S}"), a="8 tenths, 8/10, 0.8",
              notes="THINK ALOUD: 'I count the shaded tenths: 8.' Write 8 tenths, 8/10 and 0.8. SAY: 'Same amount, three ways: words, fraction, decimal.' Students say it three ways."),
         dict(prompt="What number is the arrow pointing to?", svg=NLT(labels={0: "0", 10: "1"}, arrows=(3,)), work=fr("{B}"), a="0.3",
              notes="ASK: 'How many intervals from 0 to 1?' (10: tenths.) Count along: 0.1, 0.2, 0.3. SAY: 'The arrow is at 3 tenths: 0.3.' Not 3: the line only goes to 1."),
@@ -100,7 +101,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Count aloud along the number line 0.1, 0.2, 0.3, pointing, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. 0.1 counters and a 0 to 1 line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1/10 = 0.1, shade and write both. Leave the number line and ordering (★★★) until fraction to decimal is automatic.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7/10 and 0.7. Shows: fraction and decimal for the same amount.</li><li>1. Shows: 10 tenths is 1 whole, not 0.10.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7/10 and 0.7. Shows: fraction and decimal for the same amount.</li></ul>
 <h4>Show call</h4><p>Show a bar of 10 with 6 shaded. “Say it 3 ways: tenths, fraction, decimal.” (6 tenths, 6/10, 0.6.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Zero point ___ is equal to ___ tenths.” “1/10 = 0.1.”</p><h4>Support</h4><p>0.1 counters, a Ones | Tenths chart, a 0 to 1 number line.</p>""",
@@ -124,7 +125,7 @@ for p, g in zip(L["prereq"], [
         point="10 of one place make 1 of the next place; today 10 tenths make 1 one.", ell="Frame: “10 ones make 1 ten.”", tier2="10 cubes and a ten rod.",
         watch="Writing 1. Response: “How many ones?”"),
     _gd(intro="In this problem we name each interval.", steps=["Count the intervals from 0 to 1: 10.", "Each one is 1 tenth.", "Write 1 over 10."], tools=[NL()],
-        point="A 0 to 1 line in 10 equal steps counts in tenths.", ell="Frame: “Each interval is 1/10.”", tier2="Hop along the line with a finger.",
+        point="A 0 to 1 line in 10 equal steps counts in tenths.", ell="Frame: “Each interval is 1/10.”", tier2="Jump along the line with a finger.",
         watch="Writing 1 over 9 (counts the marks). Response: “Count the spaces.”"),
 ]): p["guide"] = g
 
@@ -139,7 +140,7 @@ for p, g in zip(L["ido"], [
         watch="Writing 0.08. Response: “How many tenths? Write that digit right after the point.”"),
     _gd(intro="In this problem we read an arrow on a 0 to 1 line.", steps=["10 intervals: tenths.", "Count 0.1, 0.2, 0.3.", "Write 0.3."], tools=[NL("0.3")],
         point="The line goes from 0 to 1, so each step is 0.1 and the arrow is at 0.3, not 3.", say="“The line goes 0 to 1.”",
-        student="“The arrow points to 0.3.”", ell="Frame: “The arrow points to ___.”", tier2="Hop and count aloud.",
+        student="“The arrow points to 0.3.”", ell="Frame: “The arrow points to ___.”", tier2="Jump and count aloud.",
         watch="Writing 3. Response: “Is it more than 1? The line stops at 1.”"),
 ]): p["guide"] = g
 
@@ -168,7 +169,7 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “___/10 = 0.___.”", tier2="A bar of 10 to shade.", watch="Writing 9 over 1. Response: “0.9 is 9 tenths. What is the denominator?”"),
     _gd(intro="In this problem we read an arrow.", tools=[NL("0.6")], point="Count the tenths from 0.",
         steps="1. 10 intervals: tenths. 2. Count to the arrow: 6. 3. Write 0.6.", tell="“The line goes from 0 to 1.”",
-        ell="Frame: “The arrow points to ___.”", tier2="Hop and count aloud.", watch="Writing 6. Response: “The line stops at 1.”"),
+        ell="Frame: “The arrow points to ___.”", tier2="Jump and count aloud.", watch="Writing 6. Response: “The line stops at 1.”"),
     _gd(intro="In this problem we read counters 2 ways.", tools=[PV(0.7)], point="7 counters in the tenths: 0.7, 7 tenths.",
         steps="1. Count the 0.1 counters: 7. 2. Write 0.7. 3. Write 7 tenths.", tell="“Tenths, not tens.”",
         ell="Stress the -ths: “tenths”.", tier2="Real counters on a chart.", watch="Writing 7 tens. Response: “Tens are big. Tenths are parts of 1.”"),
@@ -179,8 +180,8 @@ for p, g in zip(L["youdo"], [
         steps="1. Read each choice. 2. Is it 5 tenths? 3. Circle 5/10 and 0.5. 4. Check all 4.", tell="“Circle ALL the right ones. There is more than one.”",
         ell="Frame: “___ is 5 tenths.”", tier2="A bar with 5 shaded beside the choices.", watch="Circling 5. Response: “Is 5 more than 1 whole?”"),
     _gd(intro="In this problem we fill in a number line.", tools=[NL()], point="Count in tenths from 0.",
-        steps="1. Count the intervals: 10. 2. First box: 4 marks after 0: 0.4. 3. Second box: 0.9.", tell="“Count from 0, one tenth each hop.”",
-        ell="Frame: “4 hops is 0.4.”", tier2="Hop with a finger.", watch="Writing 4 and 9. Response: “The line goes to 1.”", reveals="Places tenths on a line. Skip if overloaded."),
+        steps="1. Count the intervals: 10. 2. First box: 4 marks after 0: 0.4. 3. Second box: 0.9.", tell="“Count from 0, one tenth each jump.”",
+        ell="Frame: “4 jumps is 0.4.”", tier2="Jump with a finger.", watch="Writing 4 and 9. Response: “The line goes to 1.”", reveals="Places tenths on a line. Skip if overloaded."),
     _gd(intro="In this problem we order 4 decimals.", tools=[NL("0.7", "0.2", "0.9", "0.4")], point="All tenths: order the tenths digits.",
         steps="1. Look at the tenths: 7, 2, 9, 4. 2. Smallest first: 0.2. 3. Then 0.4, 0.7, 0.9.", tell="“Smallest first.”",
         ell="Frame: “The smallest is ___.”", tier2="Place them on a number line first.", watch="Writing 0.9 first. Response: “Smallest first.”", reveals="Compares tenths. Skip if overloaded."),
@@ -222,7 +223,7 @@ done(L, warm=[
       "Circling 4 ninths because 9 is bigger. Response: “More parts means smaller parts.”", [FB(7, 4), FB(9, 4)],
       S(["Fold one strip into 7 parts and one into 9. Shade 4 of each.", "Lay them side by side."], ["Draw 2 bars the same length: 7 parts and 9 parts.", "Shade 4 of each. Which is longer?"], "“Sevenths are bigger than ninths.”", [FB(7, 4), FB(9, 4)])),
     W("In this box we find the minutes in half an hour.", ["1 hour is 60 minutes.", "Half of 60 is 30.", "30 minutes."],
-      "Half an hour: the minute hand goes halfway round.", "Frame: “Half an hour is ___ minutes.”", "Move the minute hand of a real clock from 12 to 6.",
+      "Half an hour: the minute hand goes halfway around.", "Frame: “Half an hour is ___ minutes.”", "Move the minute hand of a real clock from 12 to 6.",
       "Writing 50 or 12. Response: “Count in 5s from 12 to 6.”", [CLK("3:00", "3:30")],
       S(["Move the minute hand from 12 to 6, counting in 5s: 30."], ["Draw a clock. Shade half of it.", "Count in 5s on the shaded half: 30."], "“Half an hour is 30 minutes.”", [CLK("3:00", "3:30")])),
 ], sup={
@@ -338,3 +339,6 @@ set_support_tools(L, {
 # Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
 from defs._pic_size import enlarge as _enlarge  # noqa: E402
 _enlarge(L, [('prereq', 2), ('ido', 2)], 40, 170)
+
+# the question gives the words "7 tenths", so the answer keeps the fraction (finish() writes answers in words)
+L["exit"][0]["a"] = "7/10 and 0.7"

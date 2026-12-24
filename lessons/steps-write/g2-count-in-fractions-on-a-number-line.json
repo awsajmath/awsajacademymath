@@ -77,34 +77,34 @@
   "answer": "92 − 47 = 45."
  },
  "exit-0": {
-  "goal": "We find: the missing fractions, counting on in fifths.",
+  "goal": "We find: the missing fractions, counting on in eighths.",
   "steps": [
-   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
-   "Start at 2/5. Count on 1/5 each jump.",
-   "2/5, 3/5, 4/5. Then 5/5 is 1.",
-   "So the missing fractions are 3/5 and 4/5."
+   "0 to 1 has 8 equal intervals. Each interval is 1 eighth.",
+   "Start at 5/8. Count on 1 eighth for each jump. Say each number.",
+   "So 6/8, 7/8, then 8/8 is 1. The missing fractions are 6/8 and 7/8."
   ],
-  "why": "Each jump adds 1 fifth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 eighth. 8 eighths make 1.",
   "say": [
-   "Each jump is 1 fifth.",
-   "2 fifths, 3 fifths, 4 fifths.",
-   "5 fifths is 1."
+   "Each jump is 1 eighth.",
+   "Start at 5 eighths.",
+   "8 eighths is 1."
   ],
-  "answer": "The missing fractions are 3/5 and 4/5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "The missing fractions are 6/8 and 7/8.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["fr", [[5, 8, "5/8"]]]]}, {"k": "gk", "p": [["fr", [[5, 8, "5/8"], [6, 8, "?"], [7, 8, "?"], [8, 8, "8/8 = 1"]]]]}, {"k": "gk", "p": [["fr", [[5, 8, "5/8"], [6, 8, "6/8"], [7, 8, "7/8"], [8, 8, "8/8 = 1"]]]]}]
  },
  "exit-1": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 6 equal intervals. Each interval is 1/6.",
-   "Start at 0. Count each jump to the arrow: 1/6, 2/6, 3/6, 4/6.",
-   "So the arrow points to 4/6."
+   "0 to 1 has 6 equal intervals. Each interval is 1 sixth.",
+   "Start at 0. Count 1 sixth for each jump to the arrow.",
+   "So 1/6, 2/6, 3/6, 4/6. The arrow points to 4/6."
   ],
-  "why": "6 equal intervals make 1 whole, so each jump is 1 sixth.",
+  "why": "6 equal intervals make 1 whole. Each jump is 1 sixth.",
   "say": [
    "6 equal parts: sixths.",
    "I count the jumps from 0.",
-   "The arrow is at 4 sixths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 4/6.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -112,15 +112,14 @@
  "ido-0": {
   "goal": "We find: the missing fractions, counting on in fourths.",
   "steps": [
-   "0 to 1 has 4 equal intervals. Each interval is 1/4.",
-   "Start at 0. Count on 1/4 each jump.",
-   "1/4, 2/4, 3/4. Then 4/4 is 1.",
-   "So the missing fractions are 1/4, 2/4 and 3/4."
+   "0 to 1 has 4 equal intervals. Each interval is 1 fourth.",
+   "Start at 0. Count on 1 fourth for each jump. Say each number.",
+   "So 1/4, 2/4, 3/4, 4/4. The missing fractions are 1/4, 2/4 and 3/4."
   ],
-  "why": "Each jump adds 1 fourth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 fourth. 4 fourths make 1.",
   "say": [
    "4 equal parts: fourths.",
-   "1 fourth, 2 fourths, 3 fourths.",
+   "Count on 1 fourth each jump.",
    "4 fourths is 1."
   ],
   "answer": "The missing fractions are 1/4, 2/4 and 3/4."
@@ -128,15 +127,15 @@
  "ido-1": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
-   "Start at 0. Count each jump to the arrow: 1/5, 2/5, 3/5.",
-   "So the arrow points to 3/5."
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "Start at 0. Count 1 fifth for each jump to the arrow.",
+   "So 1/5, 2/5, 3/5. The arrow points to 3/5."
   ],
-  "why": "5 equal intervals make 1 whole, so each jump is 1 fifth.",
+  "why": "5 equal intervals make 1 whole. Each jump is 1 fifth.",
   "say": [
    "5 equal parts: fifths.",
    "I count the jumps from 0.",
-   "The arrow is at 3 fifths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 3/5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -144,15 +143,14 @@
  "wedo-0": {
   "goal": "We find: the missing fractions, counting on in sixths.",
   "steps": [
-   "0 to 1 has 6 equal intervals. Each interval is 1/6.",
-   "Start at 2/6. Count on 1/6 each jump.",
-   "2/6, 3/6, 4/6, 5/6. Then 6/6 is 1.",
-   "So the missing fractions are 3/6, 4/6 and 5/6."
+   "0 to 1 has 6 equal intervals. Each interval is 1 sixth.",
+   "Start at 2/6. Count on 1 sixth for each jump. Say each number.",
+   "So 3/6, 4/6, 5/6, then 6/6 is 1. The missing fractions are 3/6, 4/6 and 5/6."
   ],
-  "why": "Each jump adds 1 sixth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 sixth. 6 sixths make 1.",
   "say": [
    "Each jump is 1 sixth.",
-   "3 sixths, 4 sixths, 5 sixths.",
+   "Start at 2 sixths.",
    "6 sixths is 1."
   ],
   "answer": "The missing fractions are 3/6, 4/6 and 5/6."
@@ -160,31 +158,30 @@
  "wedo-1": {
   "goal": "We find: the missing fractions, counting back in sevenths.",
   "steps": [
-   "0 to 1 has 7 equal intervals. Each interval is 1/7.",
-   "Start at 5/7. Count back 1/7 each jump.",
-   "5/7, 4/7, 3/7, 2/7.",
-   "So the missing fractions are 4/7, 3/7 and 2/7."
+   "0 to 1 has 7 equal intervals. Each interval is 1 seventh.",
+   "Start at 5/7. Count back 1 seventh for each jump. Say each number.",
+   "So 5/7, 4/7, 3/7, 2/7. The missing fractions are 4/7, 3/7 and 2/7."
   ],
-  "why": "Each jump back takes away 1 seventh, so the top number gets 1 smaller.",
+  "why": "Each jump back takes away 1 seventh.",
   "say": [
    "Count back 1 seventh.",
-   "5 sevenths, 4 sevenths,",
-   "3 sevenths, 2 sevenths."
+   "Start at 5 sevenths.",
+   "Say each number."
   ],
   "answer": "The missing fractions are 4/7, 3/7 and 2/7."
  },
  "wedo-2": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 10 equal intervals. Each interval is 1/10.",
-   "Start at 0. Count the jumps to the arrow: 7 jumps.",
-   "So the arrow points to 7/10."
+   "0 to 1 has 10 equal intervals. Each interval is 1 tenth.",
+   "Start at 0. Count 1 tenth for each jump to the arrow.",
+   "So 7 jumps of 1 tenth. The arrow points to 7/10."
   ],
-  "why": "10 equal intervals make 1 whole, so each jump is 1 tenth.",
+  "why": "10 equal intervals make 1 whole. Each jump is 1 tenth.",
   "say": [
    "10 equal parts: tenths.",
    "I count the jumps from 0.",
-   "The arrow is at 7 tenths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 7/10.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -192,15 +189,14 @@
  "youdo-0": {
   "goal": "We find: the missing fractions, counting on in fifths.",
   "steps": [
-   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
-   "Start at 2/5. Count on 1/5 each jump.",
-   "2/5, 3/5, 4/5. Then 5/5 is 1.",
-   "So the missing fractions are 3/5 and 4/5."
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "Start at 2/5. Count on 1 fifth for each jump. Say each number.",
+   "So 3/5, 4/5, then 5/5 is 1. The missing fractions are 3/5 and 4/5."
   ],
-  "why": "Each jump adds 1 fifth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 fifth. 5 fifths make 1.",
   "say": [
    "Each jump is 1 fifth.",
-   "2 fifths, 3 fifths, 4 fifths.",
+   "Start at 2 fifths.",
    "5 fifths is 1."
   ],
   "answer": "The missing fractions are 3/5 and 4/5."
@@ -208,15 +204,15 @@
  "youdo-1": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 4 equal intervals. Each interval is 1/4.",
-   "Start at 0. Count each jump to the arrow: 1/4, 2/4, 3/4.",
-   "So the arrow points to 3/4."
+   "0 to 1 has 4 equal intervals. Each interval is 1 fourth.",
+   "Start at 0. Count 1 fourth for each jump to the arrow.",
+   "So 1/4, 2/4, 3/4. The arrow points to 3/4."
   ],
-  "why": "4 equal intervals make 1 whole, so each jump is 1 fourth.",
+  "why": "4 equal intervals make 1 whole. Each jump is 1 fourth.",
   "say": [
    "4 equal parts: fourths.",
    "I count the jumps from 0.",
-   "The arrow is at 3 fourths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 3/4.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -224,31 +220,30 @@
  "youdo-2": {
   "goal": "We find: the missing fractions, counting back in eighths.",
   "steps": [
-   "0 to 1 has 8 equal intervals. Each interval is 1/8.",
-   "Start at 6/8. Count back 1/8 each jump.",
-   "6/8, 5/8, 4/8, 3/8.",
-   "So the missing fractions are 5/8, 4/8 and 3/8."
+   "0 to 1 has 8 equal intervals. Each interval is 1 eighth.",
+   "Start at 6/8. Count back 1 eighth for each jump. Say each number.",
+   "So 6/8, 5/8, 4/8, 3/8. The missing fractions are 5/8, 4/8 and 3/8."
   ],
-  "why": "Each jump back takes away 1 eighth, so the top number gets 1 smaller.",
+  "why": "Each jump back takes away 1 eighth.",
   "say": [
    "Count back 1 eighth.",
-   "6 eighths, 5 eighths,",
-   "4 eighths, 3 eighths."
+   "Start at 6 eighths.",
+   "Say each number."
   ],
   "answer": "The missing fractions are 5/8, 4/8 and 3/8."
  },
  "youdo-4": {
   "goal": "We find: the fraction the arrow points to.",
   "steps": [
-   "0 to 1 has 9 equal intervals. Each interval is 1/9.",
-   "Start at 0. Count each jump to the arrow: 1/9, 2/9, 3/9, 4/9, 5/9.",
-   "So the arrow points to 5/9."
+   "0 to 1 has 9 equal intervals. Each interval is 1 ninth.",
+   "Start at 0. Count 1 ninth for each jump to the arrow.",
+   "So 1/9, 2/9, 3/9, 4/9, 5/9. The arrow points to 5/9."
   ],
-  "why": "9 equal intervals make 1 whole, so each jump is 1 ninth.",
+  "why": "9 equal intervals make 1 whole. Each jump is 1 ninth.",
   "say": [
    "9 equal parts: ninths.",
    "I count the jumps from 0.",
-   "The arrow is at 5 ninths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 5/9.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -256,17 +251,239 @@
  "youdo-7": {
   "goal": "We find: the next 2 fractions, counting on in tenths.",
   "steps": [
-   "Each jump is 1/10. The bottom number stays 10.",
-   "The last fraction is 5/10.",
-   "5/10 and 1/10 more is 6/10. Then 7/10.",
-   "So the next 2 fractions are 6/10 and 7/10."
+   "Draw a number line from 0 to 1 in tenths. Mark the numbers you know.",
+   "Each jump is 1/10. Every part is a tenth. Only the count changes.",
+   "The last fraction is 5/10. Count on 1 tenth, two times.",
+   "So 6/10, 7/10. The next 2 fractions are 6/10 and 7/10."
   ],
-  "why": "Each jump adds 1 tenth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 tenth.",
   "say": [
    "Each jump is 1 tenth.",
-   "5 tenths, 6 tenths,",
-   "7 tenths."
+   "Start at 5 tenths.",
+   "Count on two times."
   ],
-  "answer": "The next 2 fractions are 6/10 and 7/10."
+  "answer": "The next 2 fractions are 6/10 and 7/10.",
+  "keep": [0, 1, 1, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0.0, 0.3, 0.4, 0.5, 0.6, 0.7, 1.0], "fmt": "f10", "jumps": [[0.3, 0.4], [0.4, 0.5], [0.5, 0.6], [0.6, 0.7]], "ring": [0.6, 0.7]}]
+ },
+ "pre-0": {
+  "goal": "We find: how many fourths make 1 whole.",
+  "steps": [
+   "The whole bar is cut into equal parts.",
+   "Each part is 1 fourth.",
+   "Count the fourths from start to end.",
+   "So 4 fourths make 1 whole."
+  ],
+  "why": "Fourth means 1 of 4 equal parts. All 4 parts make the whole.",
+  "say": [
+   "Each part is 1 fourth.",
+   "1, 2, 3, 4 fourths.",
+   "4 fourths make 1 whole."
+  ],
+  "answer": "4 fourths make 1 whole.",
+  "pic": {
+   "fp": "oi17sg",
+   "see": [
+    ["Look at the bar. This is 1 whole. The parts are all the same size.", {"k": "own"}],
+    ["Each part is 1 fourth. Say it: 1 fourth, 2 fourths.", {"k": "own", "marks": [["t", 35, 38, "1/4", "o", 22], ["t", 85, 38, "1/4", "o", 22]]}],
+    ["So keep counting the fourths to the end of the bar. Write how many.", {"k": "own", "marks": [["t", 35, 38, "1/4", "o", 22], ["t", 85, 38, "1/4", "o", 22], ["t", 135, 38, "?", "r", 26], ["t", 185, 38, "?", "r", 26]]}]
+   ]
+  },
+  "fill": ["1/4", "1/4"]
+ },
+ "pre-1": {
+  "goal": "We find: what fraction of the circle is shaded.",
+  "steps": [
+   "Count all the equal parts. There are 4.",
+   "4 is the bottom number.",
+   "Count the shaded parts for the top number.",
+   "So 3 of the 4 parts are shaded. That is 3/4."
+  ],
+  "why": "The bottom number tells all the equal parts. The top number tells the shaded parts.",
+  "say": [
+   "There are 4 equal parts.",
+   "3 parts are shaded.",
+   "3 fourths is shaded."
+  ],
+  "answer": "3/4 is shaded.",
+  "pic": {
+   "fp": "1bp7f2m",
+   "see": [
+    ["Look at the circle. The lines cut it into equal parts.", {"k": "own"}],
+    ["Count all the parts: 1, 2, 3, 4. Each part is 1 fourth.", {"k": "own", "marks": [["t", 74, 38, "1", "b", 22], ["t", 74, 75, "2", "b", 22], ["t", 38, 75, "3", "b", 22], ["t", 38, 38, "4", "b", 22]]}],
+    ["So count the shaded parts. Write that number on the top.", [{"k": "own"}, {"k": "eq", "rows": ["?/4"]}]]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "ido-2": {
+  "goal": "We decide: is 3/8 left or right of halfway?",
+  "steps": [
+   "The line has 8 equal parts. Halfway is 4/8.",
+   "3 eighths is less than 4 eighths.",
+   "Smaller numbers are on the left side of a number line.",
+   "So 3/8 is left of halfway. Circle Left."
+  ],
+  "why": "Halfway is 4 of the 8 parts. We compare 3 with 4.",
+  "say": [
+   "Halfway is 4 eighths.",
+   "3 eighths is less.",
+   "3 eighths is left of halfway."
+  ],
+  "answer": "Left. 3/8 is left of halfway.",
+  "pic": {
+   "fp": "912r1d",
+   "make": [
+    ["Fold a paper strip in half. Color 1 half.", {"k": "frac", "items": [[1, 2, "1/2"]]}],
+    ["Take another strip, the same length. Fold it into 8 equal parts.", {"k": "frac", "items": [[1, 2, "1/2"], [0, 8]]}],
+    ["Color 3 parts. This is 3 eighths. Is it more or less than the half?", {"k": "frac", "items": [[1, 2, "1/2"], [3, 8, "3/8", "g"]]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. Count the spaces.", {"k": "own", "marks": [["t", 214, 22, "?", "n", 24]]}],
+    ["There are 8 equal parts.", {"k": "own", "marks": [["t", 214, 22, "8 parts", "b", 22], ["t", 56.5, 80, "1", "b", 17], ["t", 101.5, 80, "2", "b", 17], ["t", 146.5, 80, "3", "b", 17], ["t", 191.5, 80, "4", "b", 17], ["t", 236.5, 80, "5", "b", 17], ["t", 281.5, 80, "6", "b", 17], ["t", 326.5, 80, "7", "b", 17], ["t", 371.5, 80, "8", "b", 17]]}],
+    ["Find halfway. The mark is at 4/8. It cuts the line into 2 equal sides.", {"k": "own", "marks": [["path", "M195.0,116 h38 v66 h-38 Z", "o"], ["t", 124, 30, "left", "o", 24], ["t", 304, 30, "right", "o", 24]]}],
+    ["Jump from 0. Count 3 jumps of 1/8. You land on 3/8.", {"k": "own", "marks": [["path", "M195.0,116 h38 v66 h-38 Z", "o"], ["path", "M150.0,116 h38 v66 h-38 Z", "b"], ["path", "M36.0,80 Q56.5,62 77.0,80", "g"], ["path", "M66.0,71 L77.0,80 L79.0,67", "g"], ["path", "M81.0,80 Q101.5,62 122.0,80", "g"], ["path", "M111.0,71 L122.0,80 L124.0,67", "g"], ["path", "M126.0,80 Q146.5,62 167.0,80", "g"], ["path", "M156.0,71 L167.0,80 L169.0,67", "g"]]}],
+    ["So look at which side of halfway has 3/8. Circle Left or Right.", [{"k": "own", "marks": [["path", "M195.0,116 h38 v66 h-38 Z", "o"], ["path", "M150.0,116 h38 v66 h-38 Z", "b"]]}, {"k": "cards", "items": ["Left", "Right"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: is 5/6 left or right of halfway?",
+  "steps": [
+   "The line has 6 equal parts. Halfway is 3/6.",
+   "5 sixths is more than 3 sixths.",
+   "Bigger numbers are on the right side of a number line.",
+   "So 5/6 is right of halfway. Circle Right."
+  ],
+  "why": "Halfway is 3 of the 6 parts. We compare 5 with 3.",
+  "say": [
+   "Halfway is 3 sixths.",
+   "5 sixths is more.",
+   "5 sixths is right of halfway."
+  ],
+  "answer": "Right. 5/6 is right of halfway.",
+  "pic": {
+   "fp": "uw14og",
+   "make": [
+    ["Fold a paper strip in half. Color 1 half.", {"k": "frac", "items": [[1, 2, "1/2"]]}],
+    ["Take another strip, the same length. Fold it into 6 equal parts.", {"k": "frac", "items": [[1, 2, "1/2"], [0, 6]]}],
+    ["Color 5 parts. This is 5 sixths. Is it more or less than the half?", {"k": "frac", "items": [[1, 2, "1/2"], [5, 6, "5/6", "g"]]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. Count the spaces.", {"k": "own", "marks": [["t", 214, 22, "?", "n", 24]]}],
+    ["There are 6 equal parts.", {"k": "own", "marks": [["t", 214, 22, "6 parts", "b", 22], ["t", 64.0, 80, "1", "b", 17], ["t", 124.0, 80, "2", "b", 17], ["t", 184.0, 80, "3", "b", 17], ["t", 244.0, 80, "4", "b", 17], ["t", 304.0, 80, "5", "b", 17], ["t", 364.0, 80, "6", "b", 17]]}],
+    ["Find halfway. The mark is at 3/6. It cuts the line into 2 equal sides.", {"k": "own", "marks": [["path", "M195.0,116 h38 v66 h-38 Z", "o"], ["t", 124, 30, "left", "o", 24], ["t", 304, 30, "right", "o", 24]]}],
+    ["Jump from 0. Count 5 jumps of 1/6. You land on 5/6.", {"k": "own", "marks": [["path", "M195.0,116 h38 v66 h-38 Z", "o"], ["path", "M315.0,116 h38 v66 h-38 Z", "b"], ["path", "M36.0,80 Q64.0,62 92.0,80", "g"], ["path", "M81.0,71 L92.0,80 L94.0,67", "g"], ["path", "M96.0,80 Q124.0,62 152.0,80", "g"], ["path", "M141.0,71 L152.0,80 L154.0,67", "g"], ["path", "M156.0,80 Q184.0,62 212.0,80", "g"], ["path", "M201.0,71 L212.0,80 L214.0,67", "g"], ["path", "M216.0,80 Q244.0,62 272.0,80", "g"], ["path", "M261.0,71 L272.0,80 L274.0,67", "g"], ["path", "M276.0,80 Q304.0,62 332.0,80", "g"], ["path", "M321.0,71 L332.0,80 L334.0,67", "g"]]}],
+    ["So look at which side of halfway has 5/6. Circle Left or Right.", [{"k": "own", "marks": [["path", "M195.0,116 h38 v66 h-38 Z", "o"], ["path", "M315.0,116 h38 v66 h-38 Z", "b"]]}, {"k": "cards", "items": ["Left", "Right"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is each jump 1/4?",
+  "steps": [
+   "The line goes from 0 to 1. That is 1 whole.",
+   "There are 4 jumps.",
+   "All 4 jumps are the same size.",
+   "So each jump is 1 of 4 equal parts, 1/4. Circle True."
+  ],
+  "why": "When 1 whole is cut into 4 equal parts, each part is 1 fourth.",
+  "say": [
+   "4 equal jumps make 1.",
+   "Each jump is 1 fourth.",
+   "It is true."
+  ],
+  "answer": "True. Each jump is 1/4.",
+  "pic": {
+   "fp": "odx4u1",
+   "make": [
+    ["Fold a strip in half. Fold it in half again. Open it. Each part is 1/4.", {"k": "frac", "items": [[1, 4, "1/4"]]}],
+    ["Cut off 1 part. Lay it under the first jump. Is it the same length?", {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "lab": "ends", "jumps": [[0, 0.25, "1/4"], [0.25, 0.5, ""], [0.5, 0.75, ""], [0.75, 1, ""]], "shade": [[0, 0.25, "o"]]}],
+    ["Move the part under the next jump, and the next. Is each jump the same length?", {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "lab": "ends", "jumps": [[0, 0.25, "1/4"], [0.25, 0.5, "?"], [0.5, 0.75, "?"], [0.75, 1, "?"]], "shade": [[0.25, 0.5, "o"]]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. Look at the jumps.", {"k": "own"}],
+    ["Count the jumps: 1, 2, 3, 4. They are all the same size.", {"k": "own", "marks": [["t", 79, 28, "1", "b", 26], ["t", 169, 28, "2", "b", 26], ["t", 259, 28, "3", "b", 26], ["t", 349, 28, "4", "b", 26]], "crop": [0, -2, 428, 150]}],
+    ["Put a bar under the line. 4 equal parts make 1 whole. What is each part?", {"k": "own", "marks": [["path", "M34,146 h90 v34 h-90 Z", "o"], ["path", "M124,146 h90 v34 h-90 Z", "o"], ["path", "M214,146 h90 v34 h-90 Z", "o"], ["path", "M304,146 h90 v34 h-90 Z", "o"], ["t", 214, 196, "1 whole", "o", 22]], "crop": [0, 30, 428, 180]}],
+    ["So check: is each jump 1 of 4 equal parts? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: who is right, Khadija or Tariq?",
+  "steps": [
+   "Count the parts from 0 to 1. There are 10 equal parts.",
+   "Each part is 1/10. Khadija says ninths, but the line is not in ninths.",
+   "Count the jumps from 0 to the arrow. There are 9.",
+   "So the arrow points to 9/10. Circle Tariq."
+  ],
+  "why": "The bottom number is all the equal parts. The top number is the jumps from 0.",
+  "say": [
+   "There are 10 equal parts.",
+   "The arrow is 9 jumps from 0.",
+   "Tariq is right: 9 tenths."
+  ],
+  "answer": "Tariq is right. The line has 10 equal parts, and the arrow is at 9/10.",
+  "pic": {
+   "fp": "1w8vida",
+   "make": [
+    ["Fold a strip into 9 equal parts. Khadija counts in ninths.", {"k": "frac", "items": [[0, 9, "", "o"]]}],
+    ["Fold a strip into 10 equal parts, the same length. Tariq counts in tenths.", {"k": "frac", "items": [[0, 9, "", "o"], [0, 10, "", "g"]]}],
+    ["Lay the 2 strips under the line. Which strip has the same parts as the line?", {"k": "own", "marks": [["path", "M34.0,150 h46.666666666666664 v34 h-46.666666666666664 Z", "o"], ["path", "M80.66666666666666,150 h46.666666666666664 v34 h-46.666666666666664 Z", "o"], ["path", "M127.33333333333333,150 h46.666666666666664 v34 h-46.666666666666664 Z", "o"], ["path", "M174.0,150 h46.666666666666664 v34 h-46.666666666666664 Z", "o"], ["path", "M220.66666666666666,150 h46.666666666666664 v34 h-46.666666666666664 Z", "o"], ["path", "M267.3333333333333,150 h46.666666666666664 v34 h-46.666666666666664 Z", "o"], ["path", "M314.0,150 h46.666666666666664 v34 h-46.666666666666664 Z", "o"], ["path", "M360.66666666666663,150 h46.666666666666664 v34 h-46.666666666666664 Z", "o"], ["path", "M407.3333333333333,150 h46.666666666666664 v34 h-46.666666666666664 Z", "o"], ["path", "M34.0,196 h42.0 v34 h-42.0 Z", "g"], ["path", "M76.0,196 h42.0 v34 h-42.0 Z", "g"], ["path", "M118.0,196 h42.0 v34 h-42.0 Z", "g"], ["path", "M160.0,196 h42.0 v34 h-42.0 Z", "g"], ["path", "M202.0,196 h42.0 v34 h-42.0 Z", "g"], ["path", "M244.0,196 h42.0 v34 h-42.0 Z", "g"], ["path", "M286.0,196 h42.0 v34 h-42.0 Z", "g"], ["path", "M328.0,196 h42.0 v34 h-42.0 Z", "g"], ["path", "M370.0,196 h42.0 v34 h-42.0 Z", "g"], ["path", "M412.0,196 h42.0 v34 h-42.0 Z", "g"]], "crop": [0, 14, 488, 222]}]
+   ],
+   "see": [
+    ["Find 0, 1 and the red arrow. The small marks cut the line into equal parts.", {"k": "own"}],
+    ["Count the parts from 0 to 1.", {"k": "own", "marks": [["t", 55, 58, "1", "b", 19], ["t", 97, 58, "2", "b", 19], ["t", 139, 58, "3", "b", 19], ["t", 244, 130, "?", "r", 24]]}],
+    ["There are 10 parts. Each part is 1/10.", {"k": "own", "marks": [["t", 55, 58, "1", "b", 19], ["t", 97, 58, "2", "b", 19], ["t", 139, 58, "3", "b", 19], ["t", 181, 58, "4", "b", 19], ["t", 223, 58, "5", "b", 19], ["t", 265, 58, "6", "b", 19], ["t", 307, 58, "7", "b", 19], ["t", 349, 58, "8", "b", 19], ["t", 391, 58, "9", "b", 19], ["t", 433, 58, "10", "b", 19], ["t", 244, 130, "10 parts", "b", 24]]}],
+    ["Jump from 0 to the arrow. Count the jumps: 1, 2, 3 ...", {"k": "own", "marks": [["path", "M36,64 Q55.0,40 74,64", "g"], ["path", "M63.0,55 L74,64 L76.0,51", "g"], ["path", "M78,64 Q97.0,40 116,64", "g"], ["path", "M105.0,55 L116,64 L118.0,51", "g"], ["path", "M120,64 Q139.0,40 158,64", "g"], ["path", "M147.0,55 L158,64 L160.0,51", "g"], ["t", 55, 34, "1", "g", 20], ["t", 97, 34, "2", "g", 20], ["t", 139, 34, "3", "g", 20], ["t", 391, 108, "?", "r", 22]]}],
+    ["So write the jumps over 10 parts. Circle the name that matches.", [{"k": "own"}, {"k": "cards", "items": [["Khadija", "8/9"], ["Tariq", "9/10"]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the lines and labels that count in thirds to 1.",
+  "steps": [
+   "Thirds means 3 equal parts. Draw 2 lines, one at each dot.",
+   "The first line is 1 jump from 0. Label it 1/3.",
+   "The next line is 2 jumps from 0.",
+   "So the labels are 1/3 and 2/3. The end is 3/3 = 1."
+  ],
+  "why": "2 lines inside cut the line into 3 equal parts.",
+  "say": [
+   "3 equal parts are thirds.",
+   "1 third, 2 thirds, 3 thirds.",
+   "3 thirds is 1."
+  ],
+  "answer": "There are 2 lines at the dots, labeled 1/3 and 2/3.",
+  "pic": {
+   "fp": "df4nn5",
+   "make": [
+    ["Fold a strip into 3 equal parts. Each part is 1/3.", {"k": "frac", "items": [[1, 3, "1/3"]]}],
+    ["Lay the strip under the line, from 0 to 1.", {"k": "own", "marks": [["path", "M34,104 h120 v36 h-120 Z", "o"], ["path", "M154,104 h120 v36 h-120 Z", "o"], ["path", "M274,104 h120 v36 h-120 Z", "o"]], "crop": [0, -2, 428, 170]}],
+    ["Look at the 2 folds. The dots are over the folds. Put your finger on each dot.", {"k": "own", "marks": [["path", "M34,104 h120 v36 h-120 Z", "o"], ["path", "M154,104 h120 v36 h-120 Z", "o"], ["path", "M274,104 h120 v36 h-120 Z", "o"], ["arrow", 154, 102, 154, 56, "r"], ["arrow", 274, 102, 274, 56, "r"]], "crop": [0, -2, 428, 170]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. Find the 2 dots.", {"k": "own", "marks": [["ring", 138, 28, 32, 32], ["ring", 258, 28, 32, 32]]}],
+    ["Draw a line at each dot. Now there are 3 equal parts.", {"k": "own", "marks": [["line", 154, 17, 154, 51, "r"], ["line", 274, 17, 274, 51, "r"]]}],
+    ["Jump from 0 to the first line. This is 1 third. Write 1/3.", {"k": "own", "marks": [["line", 154, 17, 154, 51, "r"], ["line", 274, 17, 274, 51, "r"], ["path", "M36,16 Q94.0,-8 152,16", "g"], ["path", "M141.0,7 L152,16 L154.0,3", "g"], ["t", 154, 86, "1/3", "r", 32]], "crop": [0, -20, 428, 151]}],
+    ["So jump 1 more third. Write the label for the next line.", {"k": "own", "marks": [["line", 154, 17, 154, 51, "r"], ["line", 274, 17, 274, 51, "r"], ["path", "M36,16 Q94.0,-8 152,16", "g"], ["path", "M141.0,7 L152,16 L154.0,3", "g"], ["path", "M156,16 Q214.0,-8 272,16", "g"], ["path", "M261.0,7 L272,16 L274.0,3", "g"], ["t", 154, 86, "1/3", "r", 32], ["t", 274, 82, "?", "r", 26]], "crop": [0, -20, 428, 151]}]
+   ]
+  },
+  "fill": ["2/3"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is each jump 1/6?",
+  "steps": [
+   "The line goes from 0 to 1. That is 1 whole.",
+   "There are 6 jumps.",
+   "All 6 jumps are the same size.",
+   "So each jump is 1 of 6 equal parts, 1/6. Circle True."
+  ],
+  "why": "When 1 whole is cut into 6 equal parts, each part is 1 sixth.",
+  "say": [
+   "6 equal jumps make 1.",
+   "Each jump is 1 sixth.",
+   "It is true."
+  ],
+  "answer": "True. Each jump is 1/6.",
+  "pic": {"fp": "7jhsbe", "make": [["Fold a strip into 3 equal parts. Fold it in half. Open it. Each part is 1/6.", {"k": "frac", "items": [[1, 6, "1/6"]]}], ["Cut off 1 part. Lay it under the first jump. Is it the same length?", {"k": "line", "lo": 0, "hi": 1, "step": 0.16666666666666666, "lab": "ends", "jumps": [[0, 0.1667, "1/6"], [0.1667, 0.3333, ""], [0.3333, 0.5, ""], [0.5, 0.6667, ""], [0.6667, 0.8333, ""], [0.8333, 1, ""]], "shade": [[0, 0.1667, "o"]]}], ["Move the part under the next jump, and the next. Is each jump the same length?", {"k": "line", "lo": 0, "hi": 1, "step": 0.16666666666666666, "lab": "ends", "jumps": [[0, 0.1667, "1/6"], [0.1667, 0.3333, "?"], [0.3333, 0.5, "?"], [0.5, 0.6667, "?"], [0.6667, 0.8333, "?"], [0.8333, 1, "?"]], "shade": [[0.1667, 0.3333, "o"]]}]], "see": [["Look at the line from 0 to 1. Look at the jumps.", {"k": "own"}], ["Count the jumps: 1, 2, 3, 4, 5, 6. They are all the same size.", {"k": "own", "marks": [["t", 64, 28, "1", "b", 26], ["t", 124, 28, "2", "b", 26], ["t", 184, 28, "3", "b", 26], ["t", 244, 28, "4", "b", 26], ["t", 304, 28, "5", "b", 26], ["t", 364, 28, "6", "b", 26]], "crop": [0, -2, 428, 150]}], ["Put a bar under the line. 6 equal parts make 1 whole. What is each part?", {"k": "own", "marks": [["path", "M34,146 h60 v34 h-60 Z", "o"], ["path", "M94,146 h60 v34 h-60 Z", "o"], ["path", "M154,146 h60 v34 h-60 Z", "o"], ["path", "M214,146 h60 v34 h-60 Z", "o"], ["path", "M274,146 h60 v34 h-60 Z", "o"], ["path", "M334,146 h60 v34 h-60 Z", "o"], ["t", 214, 196, "1 whole", "o", 22]], "crop": [0, 30, 428, 180]}], ["So check: is each jump 1 of 6 equal parts? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]]}
  }
 }

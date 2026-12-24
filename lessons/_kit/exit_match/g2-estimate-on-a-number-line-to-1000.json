@@ -1,0 +1,23 @@
+{
+ "id": "G2_Estimate_on_a_number_line_to_1000",
+ "module": "g2_estimate_number_line_to_1000",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-3"
+  ]
+ ],
+ "answers3": {
+  "ask": "Is 320 closer to 300 or 400?",
+  "mistake": "Circles 400 for 3: does not find the halfway mark, 350."
+ },
+ "new": {
+  "youdo-2": {
+   "item": "dict(OLD, work=frame(\"The arrow is closer to\") + '<p class=\"choices\"><span class=\"ch\">300</span><span class=\"ch\">400</span></p>')",
+   "num": {},
+   "text": [],
+   "fix": [],
+   "like": "youdo-3"
+  }
+ }
+}

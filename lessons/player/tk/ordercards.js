@@ -44,7 +44,7 @@
   // which group a card goes in (sort): the lessons' pairs; else card i goes in group i
   const GROUP = {
     day: ['sun', 'sun up', 'wake up', 'school', 'play', 'toys', 'playing', 'breakfast', 'lunch', 'child awake', 'noon', 'sunrise'],
-    night: ['moon', 'moon up', 'bed', 'sleep', 'sleeping', 'pajamas', 'child asleep', 'story', 'bedtime story', 'night'],
+    night: ['moon', 'moon up', 'bed', 'sleep', 'sleeping', 'pajamas', 'child asleep', 'story', 'bedtime story', 'night', 'go to bed'],
     morning: ['breakfast', 'wake up', 'eat breakfast', 'sunrise'], afternoon: ['school', 'lunch', 'play'], evening: ['bed', 'dinner', 'story', 'pajamas', 'go to bed'],
     'a short time': ['light toast', 'toast'], 'a long time': ['dark toast'], started: ['timer just started', 'timer full'], finished: ['timer finished'],
   };
@@ -119,7 +119,7 @@
     if (typeof m === 'number') mk = m - 1; else if (lc(m) === 'last') mk = items.length - 1;
     else if (m != null) mk = items.findIndex(it => it.color === lc(m) || it.kind === lc(m));
     const rem = cfg.remove != null && +cfg.remove >= 0 && +cfg.remove < items.length ? +cfg.remove : -1;
-    return { m: 'lineup', items, mk, rem, gone: false, ask: lc(cfg.ask), seen: {}, cnt: 0 };
+    return { m: 'lineup', items, mk, rem, gone: false, right: lc(cfg.front) === 'right', ask: lc(cfg.ask), seen: {}, cnt: 0 };
   }
 
   /* ---------------- geometry: one layout per mode (the card row runs left to right, Fable / Tim's look A) */
@@ -144,7 +144,7 @@
     }
     // lineup
     const n = s.items.length, W = 680, sz = Math.min(110, (W - 120) / n - 16), gap = (W - 90 - n * sz) / (n + 1);
-    return { W, H: sz + 150, sz, at: i => [90 + gap + i * (sz + gap), 60] };
+    return { W, H: sz + 150, sz, at: i => [s.right ? W - 90 - gap - i * (sz + gap) - sz : 90 + gap + i * (sz + gap), 60] };
   }
 
   /* ---------------- the answer: the place of each card, the found day, the place of the marked thing */
@@ -153,7 +153,7 @@
     return s.items.map((it, i) => i).filter(i => !(s.gone && i === s.rem));
   }
   const def = {
-    key: 'ordercards', title: 'Sequence cards', icon: '🃏', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-order', ctrlAt: 'under',
+    key: 'ordercards', title: 'Sequence cards', icon: '🃏', place: 'tab', kit: 'Counting', headH: 0, fluid: 'both', winId: 'p-order', ctrlAt: 'under',
     aliases: ['sequencecards', 'seqcards', 'sequence'],
     winW: (ctx, AW) => Math.min(AW * 0.7, 1000),
     init(cfg) { const s = parse(cfg || {}); s.rev = {}; s.sel = -1; s.lit = []; s.k = (cfg || {}).k; return s; },
@@ -178,11 +178,13 @@
       return out;
     },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) {
+    demo(ctx, P) {
       const s0 = JSON.parse(ctx.start || 'null'); if (!s0) return null;
+      if (SM && P && 'text' in P) return SM.demo(ctx, planOf(s0, SM.info(P)));
       return (PLAN[s0.m] || (() => null))(s0);
     },
     draw(ctx) {
+      if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const s = ctx.s, G = geo(s); let g = '';
       g = (DRAW[s.m])(ctx, s, G);
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Sequence cards">${g}</svg>`;
@@ -324,8 +326,8 @@
       let g = '';
       const L = lineupNow(s), [fx] = G.at(0);
       // the flag at the front (on the left)
-      g += `<path d="M30 ${G.sz + 70} V40" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><path d="M32 42 h44 l-12 14 l12 14 h-44z" fill="#e53935" stroke="${INK}" stroke-width="2.5"/>` +
-        `<text x="30" y="${G.sz + 98}" text-anchor="middle" font-size="20" font-weight="800" fill="${INK}">front</text>`;
+      g += `<g transform="${s.right ? `translate(${G.W} 0) scale(-1 1)` : 'scale(1)'}"><path d="M30 ${G.sz + 70} V40" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><path d="M32 42 h44 l-12 14 l12 14 h-44z" fill="#e53935" stroke="${INK}" stroke-width="2.5"/></g>` +
+        `<text x="${s.right ? G.W - 30 : 30}" y="${G.sz + 98}" text-anchor="middle" font-size="20" font-weight="800" fill="${INK}">front</text>`;
       g += `<path d="M20 ${60 + G.sz + 8} H${G.W - 16}" stroke="#c9ced6" stroke-width="4"/>`;
       s.items.forEach((it, i) => {
         const gone = s.gone && i === s.rem, p = L.indexOf(i), slot = s.gone ? (gone ? -1 : p) : i;
@@ -427,6 +429,144 @@
     },
   };
 
+  /* ---------------- Show me for the problem on the slide. S.dm: { k: 'o' cards to slots | 'g' cards to groups | 's' days or months in a row | 'l' a line of things, cards, at, hi, ans, res, n } */
+  const SM = window.AwsajSM; let NOW = null, POS = {}, WAS = {}, NST = null;
+  const els = q => NOW ? [...NOW.querySelectorAll(q)] : [], one = i => els(`[data-k="${i}"]`)[0], slide = (q, ids) => ids.forEach(i => { const a = WAS[i], b = POS[i], e = one(i); if (a && b && e) q.move(e, { dx: a[0] - b[0], dy: a[1] - b[1] }); });
+  const tw = (t, z) => String(t).length * z * 0.57, TX = (x, y, t, z, c, max) => `<text x="${x}" y="${y}" font-size="${Math.min(z, max ? max / Math.max(1, tw(t, 1)) : z)}" font-weight="800" fill="${c || INK}" text-anchor="middle" dominant-baseline="middle">${esc(t)}</text>`;
+  function drawDm(ctx, D) {
+    const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, on = rm.w > 40 && rm.h > 40, W = 900, fz = on ? Math.max(26, Math.min(42, 17 * W / rm.w)) : 27, H0 = on ? Math.min(1050, W * rm.h / rm.w) : 600, g = [], C = D.cards, n = C.length, pic = C.some(w => picOf(w)) && D.k !== 's';
+    const low = fz * (D.k === 'l' ? 8 : D.k === 's' ? (n > 7 ? 9 : 5.5) : (pic ? 6.5 : 4.2) + (D.at && D.at.some(a => a < 0) ? (pic ? 5 : 2.4) : 0)), rh = D.res && H0 - fz * 2.4 >= low ? fz * 2.4 : 0, H = Math.max(low, H0); if (D.n !== NST) { WAS = POS; NST = D.n; } POS = {};
+    const card = (i, x, y, w, h, o = {}) => { const hi = (D.hi || []).includes(i), an = (D.ans || []).includes(i), p = pic && picOf(C[i]), tz = fz * 1.15; POS[i] = [x, y];
+      g.push(`<g data-k="${i}"><rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="14" fill="${an ? '#eaf1fc' : o.fill || (hi ? C_Y : '#fff')}" stroke="${an ? BLUE : hi ? C_YB : INK}" stroke-width="${an ? 8 : 4}"${o.q ? ' stroke-dasharray="12 9"' : ''}/>${p ? picSVG(C[i], x - w / 2 + 8, y - h / 2 + 8, w - 16, h - tz * 1.5 - 12) + TX(x, y + h / 2 - tz * .8, C[i], tz, an ? BLUE : INK, w - 12) : o.q ? TX(x, y + 2, '?', tz * 1.4, BLUE) : TX(x, y + 2, C[i], tz * 1.15, an ? BLUE : INK, w - 12)}</g>`); };
+    const slot = (x, y, w, h, t, c) => g.push(`<rect data-slot="1" x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="16" fill="#f6f8fa" stroke="${c || '#9aa5b1'}" stroke-width="5"/>`);
+    if (D.k === 'o') {
+      const tray = D.at.some(a => a < 0), lh = fz * 1.7, h1 = H - rh - lh - 10, y1 = lh, th = tray ? h1 * .44 : 0, sh = h1 - th - (tray ? 14 : 0), cw = Math.min(260, W / n - 16), ch = Math.min(sh - 8, pic ? cw * 1.15 : fz * 3), X = j => W / 2 + (j - (n - 1) / 2) * (cw + (n > 3 ? 14 : 34));
+      D.slots.forEach((t, j) => { g.push(`<g data-lab="${j}">${TX(X(j), lh * .5, D.num ? `${t}: ${j + 1}` : t, fz * 1.2, INK, cw)}</g>`); slot(X(j), y1 + sh / 2, cw, ch); if (j) g.push(`<path d="M${X(j - 1) + cw / 2 + 3} ${y1 + sh / 2} H${X(j) - cw / 2 - 6}" stroke="${INK}" stroke-width="5"/><path d="M${X(j) - cw / 2 - 2} ${y1 + sh / 2}l-12 -10v20z" fill="${INK}"/>`); });
+      const tr = D.tray.filter(i => D.at[i] < 0), tch = Math.min(th - 12, ch), tcw = Math.min(cw, pic ? Math.max(tch * 1.05, 150) : cw); if (tray) { const ty = H - rh - th / 2; g.push(`<rect x="2" y="${ty - th / 2}" width="${W - 4}" height="${th - 2}" rx="14" fill="#f1f3f6"/>`); tr.forEach((i, j) => card(i, W / 2 + (j - (tr.length - 1) / 2) * (tcw + 24), ty, tcw, tch)); } D.at.forEach((a, i) => { if (a >= 0) card(i, X(a), y1 + sh / 2, cw - 6, ch - 6); });
+    } else if (D.k === 'g') {
+      const G = D.groups, m = G.length, tray = D.at.some((a, i) => a < 0 && !(D.out || []).includes(i)) || D.keep, lh = fz * 1.8, th = tray ? (H - rh) * (pic ? .4 : .28) : 0, gh = H - rh - th - 8, gw = W / m - 12;
+      G.forEach((t, j) => { const x = W / m * (j + .5), c = lc(t) === 'night' || lc(t) === 'evening' ? '#1f2d5c' : lc(t) === 'day' || lc(t) === 'morning' ? '#d99100' : '#1e8a4c'; slot(x, gh / 2 + 3, gw, gh - 6, t, c); g.push(`<g data-lab="${j}">${TX(x, lh * .6 + 6, t, fz * 1.35, c, gw - 20)}</g>`); const L = D.at.map((a, i) => a === j ? i : -1).filter(i => i >= 0), k = L.length, cw = Math.min(230, (gw - 24) / Math.max(1, k) - 8), ch = Math.min(gh - lh - 26, pic ? cw * 1.2 : fz * 2.4); L.forEach((i, q) => card(i, x + (q - (k - 1) / 2) * (cw + 8), lh + (gh - lh) / 2, cw, ch)); });
+      if (tray) { const L = D.at.map((a, i) => a < 0 ? i : -1).filter(i => i >= 0), y = H - rh - th / 2, h = th - 14, w = Math.min(210, (W - 10) / Math.max(4, n) - 10); g.push(`<rect x="2" y="${y - th / 2 + 2}" width="${W - 4}" height="${th - 4}" rx="14" fill="#f1f3f6"/>`); L.forEach((i, j) => card(i, W / 2 + (j - (L.length - 1) / 2) * (w + 10), y, w, h)); }
+    } else if (D.k === 's') {
+      const per = n > 7 ? 4 : n, rows = Math.ceil(n / per), cw = W / per, ah = rows > 1 ? 0 : fz * 3.2, rhh = (H - rh - ah) / rows, ch = Math.min(rows > 1 ? rhh - 12 : 170, rows > 1 ? 130 : rhh * .8), X = i => (i % per + .5) * cw, Y = i => ah + (Math.floor(i / per) + .5) * rhh, nw = D.now || [];
+      C.forEach((w, i) => { const q = (D.q || []).includes(i); card(i, X(i), Y(i), cw - 10, ch, { q, fill: D.pink && (i === 5 || i === 6) ? '#fbdce8' : D.pink === 2 && i < 5 ? '#dbe9fb' : '' }); if ((D.num || 0) > i) g.push(`<g data-num="${i}"><circle cx="${X(i) - cw / 2 + 24}" cy="${Y(i) - ch / 2 + 4}" r="${fz * .72}" fill="#fff" stroke="${BLUE}" stroke-width="4"/>${TX(X(i) - cw / 2 + 24, Y(i) - ch / 2 + 6, i + 1, fz * .95, BLUE)}</g>`); if (nw.length && nw[0] === i && !rows > 1) void 0; });
+      if (nw.length && rows === 1) g.push(TX(X(nw[0]), Y(0) + ch / 2 + fz * .9, nw[1], fz * 1.1, '#8a6500')); if (D.hop) { const [a, b] = D.hop, y = Y(0) - ch / 2 - 8; if (rows === 1) { const far = Math.abs(a - b) > 1, up = far ? ah * 1.5 : ah * 1.35; g.push(`<path data-hop="1" d="M${X(a)} ${y}Q${(X(a) + X(b)) / 2} ${y - up} ${X(b)} ${y}" fill="none" stroke="${C_OB}" stroke-width="7"/>`, TX((X(a) + X(b)) / 2, y - up * .5 - fz * .8, D.hopT, fz * 1.05, INK)); } }
+    } else {
+      const m = D.items.length, R = D.right, lh = fz * 2.2, y = (H - rh - lh) / 2 + 4, z = Math.min(170, (W - 110) / m - 14, H - rh - lh - 30), X = i => { const x = 100 + (W - 110) / m * (i + .5); return R ? W - x : x; }, fx = R ? W - 44 : 44, d = R ? -1 : 1;
+      g.push(`<path d="M${fx} ${y + z / 2} V${y - z / 2 - 6}" stroke="${INK}" stroke-width="8" stroke-linecap="round"/><path d="M${fx} ${y - z / 2 - 4}l${50 * d} 20l${-50 * d} 20z" fill="#e53935" stroke="${INK}" stroke-width="4"/>`, TX(fx, y + z / 2 + lh * .5, 'front', fz * 1.05, INK, 92), `<path d="M8 ${y + z / 2 + 8}H${W - 8}" stroke="#9aa5b1" stroke-width="6"/>`);
+      let p = 0; D.items.forEach((it, i) => { const gone = D.gone === i, hi = (D.hi || []).includes(i), an = (D.ans || []).includes(i), wh = D.white && !(D.paint || []).includes(i); if (!gone) p++; POS[i] = [X(i), y];
+        g.push(`<g data-k="${i}">${hi || an ? `<rect x="${X(i) - z / 2 - 6}" y="${y - z / 2 - 6}" width="${z + 12}" height="${z + 12}" rx="16" fill="${an ? '#eaf1fc' : C_Y}" stroke="${an ? BLUE : C_YB}" stroke-width="${an ? 8 : 5}"/>` : ''}<g opacity="${gone ? .3 : 1}">${P1.pic(it.kind, wh ? '#fff' : COLS[it.color] || P1.kindCol(it.kind), X(i) - z / 2 + 4, y - z / 2 + 4, z - 8)}</g>${gone ? `<path data-x="1" d="M${X(i) - z / 2} ${y - z / 2}l${z} ${z}m0 ${-z}l${-z} ${z}" stroke="#c0392b" stroke-width="9"/>` : ''}</g>`);
+        if (!gone && p <= (D.num || 0)) g.push(`<g data-num="${i}">${TX(X(i), y + z / 2 + lh * .5, D.words && D.num >= p ? ORD(p) + ' ' + D.words[p - 1] : ORD(p), fz * 1.35, an ? BLUE : INK, (W - 110) / m - 4)}</g>`); });
+    }
+    if (rh) { const z = Math.min(fz * 1.45, (W - 60) / Math.max(1, tw(D.res, 1))), bw = Math.min(W - 16, tw(D.res, z) + 56); g.push(`<g data-res="1"><rect x="${W / 2 - bw / 2}" y="${H - rh + 6}" width="${bw}" height="${rh - 14}" rx="16" fill="#fff" stroke="${BLUE}" stroke-width="5"/>${TX(W / 2, H - rh / 2 + 1, D.res, z, BLUE)}</g>`); }
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Sequence cards">${g.join('')}</svg>`; NOW = ctx.v.box.querySelector('svg'); size(ctx, W, H);
+  }
+  const dot = t => /[.?!]$/.test(String(t).replace(/<[^>]+>/g, '')) ? t : t + '.', AND = L => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1];
+  function planOf(s, I) {
+    const T = I.text, Q = I.low, near = lc(I.answer + (I.exact ? '' : ' ' + I.how.join(' ') + ' ' + T.split(/[?.]/).pop())), { y, o, a } = SM, st = []; let cur = {}, k = 0;
+    const push = (say, d, mo) => { const D = JSON.parse(JSON.stringify(Object.assign(cur, d, { n: ++k + '|' + T.slice(0, 40) }))); st.push({ say, run: S => { S.dm = JSON.parse(JSON.stringify(D)); }, mo }); }, end = (say, why, echo, d, mo) => push(say + SM.end(why, echo), Object.assign({ hi: [] }, d), q => { if (mo) mo(q); q.fade(els('[data-res]')); }), ringA = q => q.ring(els('[data-k]').filter(e => (cur.ans || []).includes(+e.dataset.k)));
+    const fin = (kind, l, v) => ({ kind, eq: d => `${TK.EQ.op(l)}${TK.EQ.op('=')}${TK.EQ.a(v, d)}`, steps: st }), V = /true.{0,20}false|yes.{0,8}no\b/i.test(T) ? cap((/\b(true|false|yes|no)\b/.exec(near) || [])[1] || '') : '';
+
+    if (s.m === 'order') {
+      if (/a\.m\. or p\.m\./.test(Q) || /at night|\bday after/.test(Q)) return null; const n = s.cards.length, seq = s.slots.map((_, j) => s.want.indexOf(j)), W0 = seq.map(i => s.cards[i]); if (n < 2 || n > 4 || W0.some(w => w == null)) return null;
+      const time = W0.every(w => /\d.*[ap]\.m\./.test(w)), num = W0.every(w => /^[\d,]+$/.test(w)), verbs = W0.every(w => VERB[lc(w)] || /^(wake up|play|go to|eat|brush)/.test(lc(w))), find = t => W0.findIndex(w => t.includes(lc(w)) || lc(w) === 'house' && /house|home/.test(t));
+      const why = time ? 'The a.m. times come first. The p.m. times come after 12:00.' : num ? `${W0[0]} is the smallest. ${W0[n - 1]} is the greatest.` : lc(W0[0]) === 'house' ? 'We leave the house. Then we get to school.' : lc(W0[0]) === 'morning' ? 'The day starts in the morning.' : whyOrder(W0), L = s.slots;
+      let ans = null, l = 'Order', v = '', say = ''; const claim = /says:? ?[“"]([^”"]+)/.exec(T), numb = /write 1, 2, 3/.test(Q);
+      if (claim) { let ok = null; const c = lc(claim[1]); if (/right order/.test(c)) { const p = W0.map(w => Q.indexOf(lc(w), Q.indexOf('false.') > 0 ? Q.indexOf('false.') : 0)); if (p.some(x => x < 0)) return null; ok = p.every((x, i) => !i || x > p[i - 1]); } else { const p = W0.map(w => c.search(new RegExp(lc(w).replace('wake up', 'wake up').replace('school', 'school')))), bf = /before/.test(c); if (p.some(x => x < 0) || n !== 2) return null; ok = (p[0] < p[1]) === bf; } if (V !== (ok ? 'True' : 'False')) return null; ans = []; l = 'True or False'; v = V; say = `The right order is ${AND(W0.map(w => `<b>${esc(w)}</b>`))}. ${claim && ok ? 'It matches.' : 'It does not match.'} The answer is ${a(V)}.`; }
+      else if (/before\s+after/.test(Q)) { const m = /(\w[\w ]*?) before\s+after (?:the )?(\w+)/.exec(Q.replace(/.*circle the word\.\s*/, '')), i = m && find(m[1].replace(/^.*?(brush|breakfast)/, '$1')), j = m && find(m[2]); if (!m || i < 0 || j < 0 || i === j) return null; v = i < j ? 'before' : 'after'; if (I.exact && !near.includes(v)) return null; l = 'The word'; ans = [seq[i]]; say = `${cap(W0[i])} is ${i < j ? 'first' : 'next'}. So it comes ${a(v)} ${W0[j]}.`; }
+      else if (/draw something you do after/.test(Q)) { const j = find(Q.slice(Q.indexOf('after'))); if (j < 0 || j === n - 1) return null; const R = W0.slice(j + 1); ans = R.map((_, i) => seq[j + 1 + i]); l = 'Draw'; v = R.join(' or '); say = `After ${W0[j]}, we can ${R.map(w => a(verb(w))).join(' or ')}. Yours can be different.`; }
+      else { let j = -1; const m = [...Q.matchAll(/(before|after) (?:the )?(\w+)/g)].find(z => find(z[2]) >= 0); if (m && find(m[2]) >= 0) j = m[1] === 'before' ? find(m[2]) - 1 : find(m[2]) + 1; else if (/first\b|earlier|just starting|comes before/.test(Q) && !/order the|in order|first, then|first ,/.test(Q)) j = 0; else if (/happens next|finally\b|has finished/.test(Q) && !/order the/.test(Q)) j = n - 1; else if (/in the morning/.test(Q)) j = find(Q.replace(/^.*in the morning/, '')) >= 0 ? find(Q.replace(/^.*in the morning/, '')) : 0;
+        if (j >= 0) { if (j >= n || I.exact && !near.includes(lc(W0[j])) && !/finished|starting/.test(Q)) return null; ans = [seq[j]]; l = /draw/.test(Q) ? 'Draw' : /circle/.test(Q) ? 'Circle' : 'Answer'; v = W0[j]; say = m && find(m[2]) >= 0 ? `${cap(W0[j])} comes ${m[1]} ${W0[find(m[2])]}. The answer is ${dot(a(v))}` : `${j ? 'The last one is' : time ? 'The earlier time is' : 'The first one is'} ${dot(a(v))}`; }
+        else if (/order|list/.test(Q) || !T) { const op = I.opts.find(z => lc(z.t).replace(/\s/g, '') === W0.join(',').toLowerCase()); if (I.exact && !W0.every(w => near.includes(lc(w)))) return null; ans = seq.slice(); v = op ? op.id + ')' : numb ? seq.map((_, i) => i + 1).join(', ') : 'done'; l = op ? 'Circle' : numb ? 'Order' : 'In order'; say = numb ? `Write the numbers: ${W0.map((w, i) => `${esc(w)} ${a(i + 1)}`).join(', ')}.` : `${dot(`The order is ${W0.map(a).join(', ')}`)}${op ? ` That is list ${a(op.id)}.` : ''}`; if (numb && I.exact && !W0.every((w, i) => near.includes(`${lc(w)} ${i + 1}`))) return null; } else return null; }
+      let tray = s.cards.map((_, i) => i).sort((p, q) => Q.lastIndexOf(lc(s.cards[p])) - Q.lastIndexOf(lc(s.cards[q])) || q - p); if (tray.every((c, i) => c === seq[i])) tray = tray.reverse(); const at = s.cards.map(() => -1); cur = { k: 'o', cards: s.cards, slots: L, at, tray, num: numb ? 1 : 0 };
+      push(num ? `Look at the ${n} numbers. Which is the ${y('smallest')}?` : `Look at the ${n} ${W0.some(w => picOf(w)) ? 'pictures' : 'cards'}. Which comes ${y('first')}?`, {}, q => q.appear(els('[data-k]'), { gap: 350 }));
+      const lab = j => cap(L[j]); if (n < 4) seq.forEach((i, j) => { at[i] = j; push(`${lab(j)}: ${dot((j ? o : y)(W0[j]))}`, { at: at.slice(), hi: [i] }, q => slide(q, [i])); }); else [[0, 1], [2, 3]].forEach(P => { P.forEach(j => { at[seq[j]] = j; }); push(P.map(j => `${lab(j)}: ${dot(o(W0[j]))}`).join(' '), { at: at.slice(), hi: P.map(j => seq[j]) }, q => slide(q, P.map(j => seq[j]))); });
+      const lg = (/^\w/.test(L[0]) ? L : L).map((t, j) => `${lab(j)} <b>${dot(esc(W0[j]))}</b>`); end(say, why, n > 3 ? `First <b>${W0[0]}</b>, last <b>${W0[n - 1]}</b>.` : lg.join(' '), { ans, res: numb ? W0.map((w, i) => `${w} ${i + 1}`).join(', ') : l === 'In order' ? W0.join(', ') : cap(v) }, ringA); return fin('order', l, v);
+    }
+
+    if (s.m === 'sort' || s.m === 'pick') {
+      const pk = s.m === 'pick', first = pk && s.ask === 'first'; if (first) return planOf({ m: 'order', cards: s.cards.map(c => c === 'seed' && /sprout/.test(near) && !/seed/.test(near.replace(/a seed grows/, '')) ? 'sprout' : c), slots: ['First', 'Then'], want: s.tags.map(t => t === 'first' ? 0 : 1) }, I);
+      const cards = s.cards, G = pk ? ['day', 'night'] : s.groups, want = pk ? s.tags.map(t => G.indexOf(t)) : s.want, n = cards.length; if (!want.some(w => w >= 0) || G.length < 2) return null; const inG = j => cards.map((_, i) => i).filter(i => want[i] === j);
+      let ans = [], l = 'Sorted', v = 'all', say = '', j = -1; const wh = /when do we (.*?)\?/.exec(Q);
+      if (wh) { const i = cards.findIndex(c => wh[1].includes(lc(c).replace(/^(eat|go to) /, ''))); if (i < 0 || want[i] < 0 || I.exact && !near.includes(lc(G[want[i]]))) return null; ans = [i]; l = 'When'; v = G[want[i]]; say = `We ${verb(cards[i])} in the ${a(v)}.`; }
+      else { if (/night/.test(Q) && !/day or night/.test(Q)) j = G.findIndex(g => /night/.test(lc(g))); else if (/morning/.test(Q)) j = G.findIndex(g => /morning/.test(lc(g))); if (/in the morning, i wake/.test(Q) || /awake|(the |in the )day( picture)?\b/.test(Q) && !/night/.test(Q)) j = G.indexOf('day'); if (/finished/.test(Q)) j = G.indexOf('finished'); if (/short time/.test(Q)) j = G.indexOf('a short time'); if (/longest|long time/.test(Q)) j = G.indexOf('a long time');
+        if (j >= 0) { ans = inG(j); if (!ans.length || I.exact && !/toast|timer|picture/.test(near) && !ans.some(i => near.includes(lc(cards[i]).split(' ')[0]))) return null; if (/all the things/.test(Q) && I.exact && cards.some((c, i) => near.includes(lc(c)) !== ans.includes(i))) return null; const dr = /draw/.test(Q); l = dr ? 'Draw' : /circle/.test(Q) ? 'Circle' : 'Answer'; v = ans.map(i => cards[i]).join(dr ? ' or ' : ', '); say = `${{ night: 'At night', day: 'In the day', morning: 'In the morning' }[lc(G[j])] || cap(G[j])}: ${ans.map(i => a(cards[i])).join(', ')}.${dr ? ' Yours can be different.' : ''}`; }
+        else if (/sort|match|day or night/.test(Q)) { if (I.exact && !cards.every(c => near.includes(lc(c).split(' ')[0]))) return null; say = G.map((g, q) => `${cap(g)}: ${inG(q).map(i => a(cards[i])).join(', ')}.`).join(' '); } else return null; }
+      const W2 = [...new Set((j >= 0 ? [G[j]] : wh ? [v] : G).map(g => WHYG[lc(g)]).filter(Boolean))].join(' ') || (/finish/.test(G.join()) ? 'All the sand is at the bottom.' : 'Each card fits its group.'), at = cards.map(() => -1); cur = { k: 'g', cards, groups: G, at, out: cards.map((_, i) => i).filter(i => want[i] < 0), keep: want.some(w => w < 0) ? 1 : 0 };
+      push(`Read the groups: ${G.map((g, q) => (q ? o : y)(g)).join(' and ').replace(/ and (?=.* and )/, ', ')}. Look at each picture.`, {}, q => { q.appear(els('[data-lab]'), { gap: 300 }); q.appear(els('[data-k]'), { gap: 200 }); });
+      G.forEach((g, q) => { const L = inG(q); if (!L.length) return; L.forEach(i => { at[i] = q; }); push(`Which ${L.length > 1 ? 'go' : 'goes'} with ${(q ? o : y)(g)}? ${cap(AND(L.map(i => cards[i])))}.`, { at: at.slice(), hi: L }, z => slide(z, L)); });
+      end(say, W2, ans.length ? `<b>${cap(AND(ans.map(i => cards[i])))}</b>: ${wh ? v : G[j]}.` : G.map((g, q) => `${cap(g)}: <b>${AND(inG(q).map(i => cards[i]))}</b>.`).slice(0, 2).join(' / '), { ans: ans.length ? ans : cards.map((_, i) => i).filter(i => want[i] >= 0), res: wh || j >= 0 ? cap(v) : 'All sorted' }, ringA); return fin('sort', l, v);
+    }
+
+    if (s.m === 'strip') {
+      const N = s.items, n = N.length, U = s.days ? 'day' : 'month', nm = '(' + N.join('|').toLowerCase() + ')', ix = w => N.findIndex(x => lc(x) === w), M = r => { const m = new RegExp(r.replace(/@/g, nm)).exec(Q); return m && m.slice(1).map(x => ix(x)); }; cur = { k: 's', cards: N }; let m;
+      const oks = L => !I.exact || /draw what/.test(Q) || L.every(i => near.includes(lc(N[i]))), start = () => push(`Say the ${U}s in order. ${s.days ? `The week starts on ${y('Sunday')}.` : `The year starts in ${y('January')}.`}`, {}, q => q.appear(els('[data-k]'), { gap: 170 }));
+      const hop = (i, d, w0, l, more) => { const j = (i + d + n) % n, wrap = i + d < 0 || i + d >= n; if (!oks([j])) return null; start(); push(`Find ${y(N[i])}.${w0 ? ` That is ${w0}.` : ''}`, { hi: [i], now: w0 ? [i, w0] : [] }, q => q.ring([one(i)])); push(`${l === 'after' ? 'After' : l === 'before' ? 'Before' : cap(l)} means 1 ${U} ${d > 0 ? 'on' : 'back'}.${wrap ? (d > 0 ? ` ${N[n - 1]} is the end. Start again.` : ` ${N[0]} is the start. Go to the end.`) : ''}`, { hop: [i, j], hopT: d > 0 ? '1 on' : '1 back', q: [j] }, q => { q.draw(els('[data-hop]')); q.ring([one(j)]); }); end(more ? more(N[j]) : `The ${U} ${l} ${N[i]} is ${a(N[j])}.`, d > 0 ? `${N[j]} comes just after ${N[i]}.` : `${N[j]} comes just before ${N[i]}.`, more ? `${cap(l)} ${l === 'yesterday' ? 'was' : 'is'} <b>${N[j]}</b>.` : `<b>${N[j]}</b> is ${l} <b>${N[i]}</b>.`, { hi: [i], ans: [j], q: [], res: N[j] }, ringA); return fin(l, more ? cap(l) : `${cap(l)} ${N[i]}`, N[j]); };
+      if (/order the pictures/.test(Q)) return null;
+      if (s.days && (m = M('tomorrow is @'))) return hop(m[0], -1, 'tomorrow', 'today', w => `Today is ${a(w)}.`);
+      if (s.days && (m = M('today is @'))) { const d = /yesterday/.test(Q) ? -1 : /tomorrow/.test(Q) ? 1 : 0; return d ? hop(m[0], d, 'today', d > 0 ? 'tomorrow' : 'yesterday', w => `${d > 0 ? 'Tomorrow is' : 'Yesterday was'} ${a(w)}.`) : null; }
+      if ((m = M('@ comes (?:before|after) @'))) { const af = /comes after/.test(Q), tr = af ? m[0] > m[1] : m[0] < m[1]; if (V !== (tr ? 'True' : 'False')) return null; start(); push(`Find ${y(N[m[0]])} and ${o(N[m[1]])}.`, { hi: m }, q => q.ring(m.map(one))); end(`${N[Math.min(...m)]} is first, then ${N[Math.max(...m)]}. The answer is ${a(V)}.`, `${N[Math.min(...m)]} comes before ${N[Math.max(...m)]}.`, `${N[Math.min(...m)]} comes <b>before</b> ${N[Math.max(...m)]}.`, { ans: m, res: V }, ringA); return fin('claim', 'True or False', V); }
+      if (s.days && /after saturday, the week stops/.test(Q)) { if (V !== 'False') return null; const r = hop(6, 1, '', 'after'); if (!r) return null; st.pop(); end(`After Saturday comes Sunday again. The answer is ${a('False')}.`, 'The week starts again. It does not stop.', 'After Saturday comes <b>Sunday</b>.', { hi: [6], ans: [0], q: [], res: 'False' }, ringA); return fin('claim', 'True or False', 'False'); }
+      if ((m = M('between @ and @'))) { const L = N.map((_, i) => i).filter(i => i > m[0] && i < m[1]); if (!L.length || !oks(L)) return null; start(); push(`Find ${y(N[m[0]])} and ${y(N[m[1]])}.`, { hi: m }, q => q.ring(m.map(one))); end(`Between them: ${L.map(i => a(N[i])).join(', ')}.`, `They come after ${N[m[0]]} and before ${N[m[1]]}.`, `<b>${AND(L.map(i => N[i]))}</b> are between.`, { hi: m, ans: L, res: L.map(i => N[i]).join(', ') }, ringA); return fin('between', 'Between', L.map(i => N[i]).join(', ')); }
+      if ((m = M(`(?:day|month)? ?after @`)) && /after/.test(Q)) return hop(m[0], 1, '', 'after'); if ((m = M(`before @`))) return hop(m[0], -1, '', 'before');
+      if (s.days && /weekend/.test(Q)) { if (!oks([5, 6])) return null; start(); push(`The school days are Sunday to Thursday. They are blue.`, { pink: 2 }, q => q.light([0, 1, 2, 3, 4].map(one))); end(`The other 2 days are pink. The weekend is ${a('Friday')} and ${a('Saturday')}.`, 'We do not go to school on the weekend.', '<b>Friday and Saturday</b> are the weekend.', { ans: [5, 6], res: 'Friday and Saturday' }, ringA); return fin('weekend', 'Weekend', 'Friday, Saturday'); }
+      if (s.days && /school days/.test(Q)) { const cnt = /count/.test(Q), P = cnt ? [0, 1, 2, 3, 4] : [0, 1, 2, 3, 4].filter(i => Q.replace(/.*school days\.?/, '').includes(lc(N[i]))); if (!P.length || !oks(cnt ? [] : P) || cnt && I.exact && !/^5/.test(near)) return null; start(); push(`Pink is the weekend: Friday and Saturday. Blue is a school day.`, { pink: 2 }, q => q.light([5, 6].map(one))); end(cnt ? `Count the blue days: 1, 2, 3, 4, ${a(5)}.` : `Circle the blue ones we can see: ${P.map(i => a(N[i])).join(', ')}.`, 'We go to school from Sunday to Thursday.', cnt ? 'There are <b>5</b> school days.' : `<b>${AND(P.map(i => N[i]))}</b> are school days.`, { ans: P, num: cnt ? 5 : 0, res: cnt ? '5 school days' : P.map(i => N[i]).join(', ') }, q => cnt ? q.appear(els('[data-num]'), { gap: 450 }) : ringA(q)); return fin('school days', 'School days', cnt ? '5' : P.map(i => N[i]).join(', ')); }
+      if (/how many (days|months)|count|write the months in|a year has|1 week =|more hours/.test(Q)) { if (I.exact && !new RegExp(`\\b${n}\\b`).test(near)) return null; const cl = /has (\d+) months/.exec(Q), wk = /1 day =/.test(Q), mo = /more hours/.test(Q); if (cl && V !== (+cl[1] === n ? 'True' : 'False')) return null; start(); push(`Count each ${U}: 1, 2, 3 ... Stop at ${N[n - 1]}.`, { num: n }, q => q.appear(els('[data-num]'), { gap: 330 })); if (wk || mo) push(`1 day has ${o('24 hours')}.`, { hi: [0] }, q => q.ring([one(0)])); const VV = cl ? V : mo ? 'a week' : wk ? '24 and 7' : n; end(mo ? `A week is 7 days. Each day has 24 hours. So ${a('a week')} has more hours.` : wk ? `1 day = ${a('24')} hours. 1 week = ${a('7')} days.` : `The last number is ${a(n)}.${cl ? ` It is not ${cl[1]}. The answer is ${a(V)}.` : ''}`, `There are ${n} ${U}s. Then it starts again.`, `A ${s.days ? 'week' : 'year'} has <b>${n} ${U}s</b>.`, { ans: [n - 1], res: cl || mo ? cap(String(VV)) : `${n} ${U}s` }, ringA); return fin('count', cl ? 'True or False' : mo ? 'More hours' : wk ? 'Hours, days' : cap(U) + 's', String(VV)); }
+      const F = (m = M('find @')) ? m[0] : /first month/.test(Q) ? 0 : -1; if (F >= 0) { if (!oks([F])) return null; if (F === 0) { start(); end(`The first ${U} is ${a(N[0])}.`, `The year starts in ${N[0]}.`, `<b>${N[0]}</b> is first.`, { ans: [0], res: N[0] }, ringA); return fin('first', 'First month', N[0]); } start(); push(`Start at ${N[0]}. Point and say: ${N.slice(0, F).join(', ')} ...`, { hi: N.slice(0, F).map((_, i) => i) }, q => q.ring(N.slice(0, F).map((_, i) => one(i)), { gap: 260 })); end(`Stop at ${a(N[F])}.`, `${N[F]} comes just after ${N[F - 1]}.`, `We found <b>${N[F]}</b>.`, { ans: [F], res: N[F] }, ringA); return fin('find', 'Find', N[F]); }
+      if (s.hide.length === 1 && (/missing|, ,/.test(Q))) { const h = s.hide[0], p = h ? h - 1 : h + 1; if (!oks([h])) return null; push(`Say the ${U}s in order. One is missing.`, { q: [h] }, q => q.appear(els('[data-k]'), { gap: 170 })); push(h ? `Stop at the gap. Just before it is ${y(N[p])}.` : `It is the first ${U}. After it is ${y(N[p])}.`, { hi: [p] }, q => q.ring([one(p)])); end(`The missing ${U} is ${a(N[h])}.`, h ? `${N[h]} comes just after ${N[h - 1]}.` : `${N[h]} is first.`, `${h ? `<b>${N[h - 1]}</b>, then ` : ''}<b>${N[h]}</b>.`, { q: [], ans: [h], res: N[h] }, ringA); return fin('missing', 'Missing', N[h]); }
+      if (s.mk >= 0 && /tomorrow/.test(Q)) return hop(s.mk, 1, 'today', 'tomorrow', w => `Tomorrow is ${a(w)}. Draw what you will do.`); return null;
+    }
+
+    if (s.m === 'lineup') {
+      const N = s.items, n = N.length, nm = i => `${N[i].color ? N[i].color + ' ' : ''}${N[i].kind}`, R = /front is on the right/.test(Q) || s.right; cur = { k: 'l', cards: [], items: N, right: R ? 1 : 0, white: /color the/.test(Q) ? 1 : 0 }; const open = () => push(`Find the flag. The ${y('front')} is on the ${R ? 'right' : 'left'}. Start there.`, { hi: [0] }, q => q.ring([one(0)])), cnt = (p, L) => push(`Count from the front: ${Array.from({ length: p }, (_, i) => ORD(i + 1)).join(', ')}.`, { hi: L.slice(0, p), num: p }, q => { L.slice(0, p).forEach(i => { q.ring([one(i)]); q.appear(els(`[data-num="${i}"]`)); }); }); let m;
+      const pos = s.mk >= 0 && /position/.test(Q); if (/means \d cubes/.test(Q)) { m = /(\d)(?:st|nd|rd|th) means (\d) cubes/.exec(Q); if (!m || V !== 'False' || +m[1] > n) return null; const p = +m[1]; open(); cnt(p, N.map((_, i) => i)); end(`${ORD(p)} is only 1 cube: the ${nm(p - 1)} in place ${p}. The answer is ${a('False')}.`, `${ORD(p)} tells the place, not how many.`, `${ORD(p)} is <b>1 cube</b>.`, { ans: [p - 1], res: 'False' }, ringA); return fin('claim', 'True or False', 'False'); }
+      if (pos) { const L = N.map((_, i) => i).filter(i => i !== s.rem), p = L.indexOf(s.mk) + 1; if (p < 1 || I.exact && !near.includes(ORD(p))) return null; open(); if (s.rem >= 0) push(`The ${nm(s.rem)} goes away. Now the ${nm(L[0])} is at the front.`, { gone: s.rem, hi: [L[0]] }, q => q.draw(els('[data-x]'))); cnt(p, L); const op = I.opts.find(z => lc(z.t) === ORD(p)); end(`The ${nm(s.mk)} is ${a(ORD(p))}.${op ? ` Circle ${a(op.id + ')')}.` : ''}`, `It is number ${p} from the front.`, `The ${nm(s.mk)} is <b>${ORD(p)}</b>.`, { ans: [s.mk], res: ORD(p) }, ringA); return fin('position', 'Position', op ? `${op.id}) ${ORD(p)}` : ORD(p)); }
+      if (/match the cards/.test(Q)) { if (n < 3) return null; open(); cnt(3, N.map((_, i) => i)); end(`${a('1st')} is first, ${a('2nd')} is second, ${a('3rd')} is third.`, 'The number and the word name the same place.', '<b>First, second, third.</b>', { words: ['first', 'second', 'third'], res: '1st first, 2nd second, 3rd third' }, q => q.ring(els('[data-num]'))); return fin('match', 'Match', '3 pairs'); }
+      if (/draw the shapes/.test(Q)) { const L = [...Q.matchAll(/\d(?:st|nd|rd|th): an? (\w+)/g)].map(z => z[1]); if (L.length !== n || L.some((w, i) => w !== N[i].kind)) return null; open(); cnt(n, N.map((_, i) => i)); end(`Draw ${L.map(a).join(', ')} from the front.`, 'The 1st one is next to the flag.', `1st <b>${L[0]}</b>, 2nd <b>${L[1]}</b>, 3rd <b>${L[2]}</b>.`, { ans: N.map((_, i) => i), res: L.join(', ') }, ringA); return fin('draw', 'Draw', L.join(', ')); }
+      const last = /the last/.test(Q) && !/is it the last/.test(Q), P = (m = /the (\d)(?:st|nd|rd|th)/.exec(Q)) ? +m[1] : last ? n : /at the front/.test(Q) ? 1 : 0; if (!P || P > n) return null; const i = P - 1, col = N[i].color; if (I.exact && (last || col) && !near.includes(col || N[i].kind) || I.exact && !last && !col && !near.includes(ORD(P)) && !near.includes(N[i].kind)) return null; const is = /is it the last/.test(Q) ? (P === n ? 'Yes' : 'No') : ''; if (is && !near.includes(lc(is))) return null; const pl = P === 1 && !m ? 'at the front' : last ? 'last' : ORD(P), clr = /color the/.test(Q), wd = col || new Set(N.map(z => z.kind)).size === n ? nm(i) : `${last ? 'last' : ORD(P)} ${N[i].kind}`;
+      open(); if (last) push(`The last one is at the other end. No one is behind it.`, { hi: [i] }, q => q.ring([one(i)])); else if (P > 1) cnt(P, N.map((_, q) => q)); end(`${clr ? 'Color' : 'Circle'} the ${a(wd)}.${is ? ` Is it the last one? ${a(is)}.` : ''}`, last ? 'The last one is far from the flag.' : `It is ${P === 1 ? 'next to the flag' : `number ${P} from the front`}.`, `The ${col || is ? nm(i) : N[i].kind} is <b>${pl}</b>.`, { ans: [i], paint: [i], num: last ? n : P, res: cap(wd) + (is ? ', ' + is : '') }, ringA); return fin('nth', clr ? 'Color' : 'Circle', wd + (is ? ', ' + is : ''));
+    }
+    return null;
+  }
+
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the card that comes first, tap the cards of a group, tap the day */
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    const AT = window.AwsajDataTap, { D, P, say, i, n } = c, C = D.cards || [], S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), W = [...AT.el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent.trim()), last = i === n - 1, low = x => String(x).toLowerCase().trim(), cand = L => L.map(j => ({ id: j, q: `[data-k="${j}"]` })), Q = AT.prob().replace(/\s+/g, ' '), all = C.map((_, j) => j), clear = o => Object.assign({}, P, { hi: [], now: [], hop: null, ans: [] }, o || {});
+    if (D.k === 'o') {
+      const nw = (D.at || []).map((a, j) => a >= 0 && !((P.at || [])[j] >= 0) ? j : -1).filter(j => j >= 0), left = all.filter(j => !((P.at || [])[j] >= 0));
+      if (!i) return false;
+      if (nw.length === 1 && left.length > 1) { const lab = String((D.slots || [])[D.at[nw[0]]] || ''), num = C.every(w => /^[\d,]+$/.test(w)); return { ask: num ? 'Which number is next? Start with the smallest. Tap it.' : /^first$/i.test(lab) ? 'Which one comes first? Tap it.' : /^\w/.test(lab) ? `${lab.charAt(0).toUpperCase() + lab.slice(1)}: which one is it? Tap it.` : 'Which one comes next? Tap it.', cand: cand(left), ans: nw, hint: num ? 'Look for the smallest number that is left.' : /[ap]\.m\./.test(C.join()) ? 'The a.m. times come before the p.m. times.' : 'Think of your day. What do you do before the others?' }; }
+      if (nw.length === 2 && !last && c.m < 2) { const f = nw.slice().sort((a, b) => D.at[a] - D.at[b])[0]; return { ask: `Which one comes ${D.at[f] ? 'next' : 'first'}? Tap it.`, cand: cand(left), ans: [f], hint: 'Think of the day from start to end.' }; }
+      if (nw.length === 1 && !last) return false;
+      if (last && W.length === 1 && C.some(w => low(w) === low(W[0]))) return { ask: `${AT.blank(c.html).t} Tap the card.`, cand: cand(all), ans: [C.findIndex(w => low(w) === low(W[0]))], hint: 'Read the cards from left to right.', dm: clear(), alt: null };
+      if (last && /^(They are in order|The order is|Write the numbers)/.test(say) && c.m > 0) return false;
+    }
+    if (D.k === 'g') {
+      if (!i) return false; const G = D.groups, m = /^Which (?:go|goes) with (.*?)\?/.exec(say), nw = (D.at || []).map((a, j) => a >= 0 && !((P.at || [])[j] >= 0) ? j : -1).filter(j => j >= 0), left = all.filter(j => !((P.at || [])[j] >= 0)); if (m && nw.length && left.length > nw.length) return { ask: `Which ${nw.length > 1 ? 'ones go' : 'one goes'} with ${m[1]}? Tap ${nw.length > 1 ? 'them' : 'it'}.`, cand: cand(left), ans: nw, hint: `Think of ${m[1]}.` }; if (m && nw.length) return false;
+      if (last && W.length === 1 && G.some(g => low(g) === low(W[0])) && G.length > 1) { const q = AT.words(c.html, w => G.some(g => low(g) === low(w)) ? G.map(g => low(g) === low(w) ? w : low(g)) : null); if (q) return { ask: q }; }
+      if (last && c.m > 0) return false;
+    }
+    if (D.k === 's') {
+      const Y = /week|day/.test(c.all[0]) ? 'day' : 'month', fh = (D.hi || []).filter(j => !(P.hi || []).includes(j)), f = T.findIndex(t => /^Find /.test(t)), sm = C.length > 7 ? 24 : 0; void sm;
+      if (/^Say the/.test(say) && !last) return false;
+      if (f >= 0 && fh.length === 1 && !W.length) return { ask: `Find ${C[fh[0]]}. Tap it.${T[f + 1] ? ' ' + S[f + 1] : ''}`, cand: cand(all), ans: fh, hint: 'Read the names in order.', dm: clear() };
+      if (/^Stop at the gap\. Just before it is/.test(say)) return { ask: `Stop at the gap. Which ${Y} is just before it? Tap it.`, cand: cand(all.filter(j => !(D.q || []).includes(j))), ans: D.hi, hint: 'Go 1 back from the gap.', dm: clear() };
+      { const m = /^(\w+) means 1 (day|month) (on|back)\./.exec(say); if (m) return { ask: `${m[1]} means 1 ${m[2]} [[on|back:${m[3]}]].`, hint: 'Think: does it come later or earlier?' }; }
+      if (/^Stop at/.test(say) && W.length === 1 && last) { const j = C.findIndex(z => low(z) === low(W[0])); if (j >= 0) return { ask: `Stop at ${C[j]}. Tap it.`, cand: cand(all), ans: [j], hint: 'Say the names in order again.', dm: clear() }; }
+      if (last && W.length && W.every(w => C.some(z => low(z) === low(w)))) { const A = W.map(w => C.findIndex(z => low(z) === low(w))), O = [...new Set(W)]; if ((P.q || D.q || []).some(j => A.includes(j)) && O.length === 1) { const alt = AT.rnd([W[0]].concat(C.filter(z => low(z) !== low(W[0])).filter((_, j) => j % 3 === 1).slice(0, 2))); return { ask: `${AT.blank(c.html).t.replace(/<span class="dm-a">\?<\/span>/, `[[${alt.map(AT.esc).join('|')}:${AT.esc(W[0])}]]`)}`, hint: 'Say the names in order again.' }; } return { ask: `${AT.blank(c.html).t} Tap ${O.length > 1 ? 'them' : 'it'}.`, cand: cand(all), ans: [...new Set(A)], hint: 'Say the names in order again.', dm: clear() }; }
+      { const m = /^Count (.*?): (?:the blue days: )?1, 2, 3/.exec(say); if (m && !W.length) return false; }
+      if (/^Count the blue days: [\d, ]+\.$/.test(say)) { const N = /(\d+)\.$/.exec(say)[1]; return { ask: `Count the blue days. How many? [[${N}]]` }; }
+    }
+    if (D.k === 'l') {
+      const cnt = say.match(/^Count from the front: (.*?)\.$/), one = (D.ans || []).length === 1 ? D.ans[0] : null, F = [...Array(D.items.length).keys()], P2 = clear({ num: P.num || 0 });
+      if (/^Find the flag\./.test(say)) return { ask: 'Find the flag. It shows the front. Which one is first? Tap it.', cand: cand(F.filter(j => D.gone !== j)), ans: D.hi, hint: 'The first one is next to the flag.', dm: Object.assign({}, D, { hi: [], num: 0 }) };
+      if (cnt && one == null) return null;
+      if (last && one != null && !/is only|no\b|false/i.test(say) && /^(Circle|Color)/.test(say) && c.m < 2) { const o = /the (\d(?:st|nd|rd|th))/.exec(Q.toLowerCase()), z = /the last/i.test(Q); if (o || z) return { ask: `Which one is ${o ? o[1] : 'last'}? Tap it.`, cand: cand(F), ans: [one], hint: 'Count from the flag.', dm: clear({ num: 0 }) }; }
+    }
+    void Q; const q = AT.count(c.html) || AT.words(c.html, (w, a) => { if (!a) return null; if (/^\d(st|nd|rd|th)$/.test(w)) { const v = +w[0], O = [v, v > 1 ? v - 1 : v + 1, v + 2]; return O.sort((x, y) => x - y).map(x => x + (x === 1 ? 'st' : x === 2 ? 'nd' : x === 3 ? 'rd' : 'th')); } const o = C.find(z => low(z) === low(w)); return o ? AT.rnd([w].concat(C.filter(z => low(z) !== low(w)).slice(0, 2).map(z => /^[A-Z]/.test(w) ? z : low(z)))) : null; }); return q ? { ask: q } : null;
+  });
+/*END TRY*/
   TK.define(def);
   const open = c => TK.open('ordercards', c);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {

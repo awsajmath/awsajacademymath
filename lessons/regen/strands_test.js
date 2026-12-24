@@ -142,6 +142,13 @@ function checkProblem(mod, p, what) {
     const one = (x) => String(x).replace(/0/g, '').length === 1;
     ok(!(Math.max(a, b) >= 1000 && Math.min(a, b) >= 100 && !one(Math.min(a, b))), what + ': a big addition or subtraction is a column problem, not a long line');
   }
+  // audit (Dec 22), multiplication and division: the mistake is really wrong, its line ends once, and 1 of a thing is singular
+  if (/^(multdiv_|g6_)/.test(p.type)) {
+    const mk = String(p.key.mistake || ''), mn = /^([\d,]+(?:\.\d+)?)(?::| =) /.exec(mk);
+    if (mn && !p.choices) ok(!((s.answer.length === 1 || p.type === 'multdiv_usefactors') && s.answer[s.answer.length - 1] === mn[1]), what + ': the mistake is not the right answer');
+    ok(!/[^.]\.\.(?!\.)/.test(mk), what + ': the mistake line ends with one full stop');
+    ok(!/(?:^|[^\d,.×÷+−=] )1 (?:groups|pairs|boxes|bags|packs|trays|people|sticks|eggs|bottles|pencils|cookies|cupcakes|plates|rows|hundreds|thousands)\b/.test(visible), what + ': 1 of a thing is singular');
+  }
   if (p.story && !mod.storyNoName) ok(R.kit.NAMES.concat(R.kit.MISTAKE_NAMES, mod.names || []).some((n) => p.story.indexOf(n) >= 0), what + ': story uses a checked Qatar name');
   return s;
 }

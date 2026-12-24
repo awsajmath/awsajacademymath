@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is 8 × 4 28 or 32?” Then double, double to check.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and cubes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal groups of 4, repeated addition and the × fact, with the array and number line. Leave the ★★★ Rashid and juice problems until the core link is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 5: 4 × 5 = 20 and 5 × 4 = 20. Shows: links the array to × 4 both ways.</li><li>6 → 12 → 24, so 6 × 4 = 24. Shows: applies the double, double strategy.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 5: 4 × 5 = 20 and 5 × 4 = 20. Shows: links the array to × 4 both ways.</li></ul>
 <h4>Show call</h4><p>“7 × 4: show me double, double.” (7 → 14 → 28.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___ × 4 = ___.” “Double ___ is ___. Double again is ___.”</p><h4>Support</h4><p>Counters, cubes and a 0 to 40 number line on the tables.</p>""",
@@ -332,7 +332,7 @@ _add_support(L, {
         _S(["Build cube towers of 4.", "Count them in 4s: 4, 8, 12, 16."], ["Number line 0 to 20: jump 4 each time.", "After 12 comes 16."], "“Add 4 each time.”", [NL4(4)]),
         _S(["Put 6 counters in one ten frame and 6 in another.", "Move 4 to fill the first frame: 10 and 2. 12."], ["Draw 6 dots and 6 more dots. Count all: 12."], "“Double means the same again.”",
            [{"k": "tenframe", "count": 6, "count2": 6, "frames": 2}]),
-        _S(["Put 4 counters on each of 3 plates.", "Touch each plate: 1, 2, 3 groups."], ["Draw a ring round each group.", "Count the rings: 3."], "“Count the groups, not the counters.”",
+        _S(["Put 4 counters on each of 3 plates.", "Touch each plate: 1, 2, 3 groups."], ["Draw a ring around each group.", "Count the rings: 3."], "“Count the groups, not the counters.”",
            [{"k": "equalgroups", "groups": 3, "each": 4}]),
     ],
     "ido": [_groups(8), _dd(7)],
@@ -370,7 +370,7 @@ L["warm4_guides"] = [
     _gd(intro="Box 3: we count dirhams.", steps=["50.", "60.", "61, 62, 63."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dirhams.”",
         tier2="Use play coins.", watch="Writing 5 (coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 10, 1, 1, 1]}],
         support=_S(["Lay out play coins 50, 10, 1, 1, 1.", "Count on: 50, 60, 61, 62, 63."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [50, 10, 1, 1, 1]}])),
-    _gd(intro="Box 4: we count the sides.", steps=["Put a dot on one side.", "Count round: 8.", "8 sides."], point="Marking the first side stops us counting a side twice.", ell="Frame: “The shape has ___ sides.”",
+    _gd(intro="Box 4: we count the sides.", steps=["Put a dot on one side.", "Count around: 8.", "8 sides."], point="Marking the first side stops us counting a side twice.", ell="Frame: “The shape has ___ sides.”",
         tier2="Trace each side with a finger.", watch="Writing 7 or 9. Response: “Start at the dot.”", tools=[{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}],
         support=_S(["Make the shape with 8 straws.", "Count the straws: 8."], ["Draw the shape. Number each side 1 to 8."], "“Each straw is one side.”", [{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}])),
 ]

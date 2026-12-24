@@ -63,18 +63,18 @@
  "pre-2": {
   "goal": "We find: 369 + 2,460.",
   "steps": [
-   "Write 369 and 2,460 in a chart, ones under ones.",
-   "Ones: 9 + 0 = 9.",
-   "Tens: 6 + 6 = 12. Write 2, exchange 10 tens for 1 hundred.",
-   "Hundreds: 3 + 4 + the exchanged 1 = 8.",
-   "Thousands: only 2. Write 2.",
+   "Write 369 and 2,460 in columns, ones under ones.",
+   "Ones: 9 + 0 = 9. Write 9.",
+   "Tens: 6 + 6 = 12. Write 2. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 3 + 4 + the exchanged 1 = 8. Write 8.",
+   "Thousands: only 2,460 has a digit. Write 2.",
    "So 369 + 2,460 = 2,829."
   ],
-  "why": "10 tens make 1 hundred, so the exchange keeps the total the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 tens make 1 hundred.",
-   "I exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "369 + 2,460 = 2,829."
   ],
   "answer": "369 + 2,460 = 2,829."
@@ -85,18 +85,18 @@
    "Write 231 with 13 under it. Line up the ones.",
    "Ones row: 231 × 3 = 693.",
    "Tens row: write 0 first. 231 × 10 = 2,310.",
-   "Add the 2 rows: 693 + 2,310 = 3,003.",
-   "So 231 × 13 = 3,003."
+   "Add the 2 rows: 693 + 2,310.",
+   "So 693 + 2,310 = 3,003. 231 × 13 = 3,003."
   ],
-  "why": "13 is 10 and 3, so 231 × 13 is 231 × 3 plus 231 × 10.",
+  "why": "13 is 10 and 3. 231 × 13 is 231 × 3 plus 231 × 10.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "231 × 13 = 3,003."
+   "Add the 2 rows."
   ],
   "answer": "Ones row: 693. Tens row: 2,310. 231 × 13 = 3,003.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "ans": ""}, {"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "more": ["693"], "ans": ""}, {"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "more": ["693", "2,310"], "ans": ""}, {"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "more": ["693", "2,310"], "ans": "????"}, {"k": "col", "op": "×", "rows": ["231", "13"], "heads": true, "more": ["693", "2,310"], "ans": "3,003"}]
  },
  "exit-1": {
   "goal": "We find: 214 × 21.",
@@ -104,17 +104,18 @@
    "Write 214 with 21 under it. Line up the ones.",
    "Ones row: 214 × 1 = 214.",
    "Tens row: write 0 first. 214 × 20 = 4,280.",
-   "Add the 2 rows: 214 + 4,280 = 4,494.",
-   "So 214 × 21 = 4,494."
+   "Add the 2 rows: 214 + 4,280.",
+   "So 214 + 4,280 = 4,494. 214 × 21 = 4,494."
   ],
-  "why": "21 is 20 and 1, so 214 × 21 is 214 × 1 plus 214 × 20.",
+  "why": "21 is 20 and 1. 214 × 21 is 214 × 1 plus 214 × 20.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "214 × 21 = 4,494."
+   "Add the 2 rows."
   ],
-  "answer": "214 × 21 = 4,494."
+  "answer": "214 × 21 = 4,494.",
+  "keep": [{"k": "col", "op": "×", "rows": ["214", "21"], "heads": true}, {"k": "col", "op": "×", "rows": ["214", "21"], "heads": true, "more": ["214"]}, {"k": "col", "op": "×", "rows": ["214", "21"], "heads": true, "more": ["214", "4,280"]}, {"k": "col", "op": "×", "rows": ["214", "21"], "heads": true, "more": ["214", "4,280"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["214", "21"], "heads": true, "more": ["214", "4,280"], "ans": "4,494"}],
+  "makePics": [-1, -1, -1, -1, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 4, "T": 1, "H": 2}, {"T": 8, "H": 2, "Th": 4}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 4, "T": 9, "H": 4, "Th": 4}], "rows": ["????"]}]
  },
  "ido-0": {
   "goal": "We find: 123 × 23.",
@@ -122,52 +123,49 @@
    "Write 123 with 23 under it. Line up the ones.",
    "Ones row: 123 × 3 = 369.",
    "Tens row: write 0 first. 123 × 20 = 2,460.",
-   "Add the 2 rows: 369 + 2,460 = 2,829.",
-   "So 123 × 23 = 2,829."
+   "Add the 2 rows: 369 + 2,460.",
+   "So 369 + 2,460 = 2,829. 123 × 23 = 2,829."
   ],
-  "why": "23 is 20 and 3, so 123 × 23 is 123 × 3 plus 123 × 20.",
+  "why": "23 is 20 and 3. 123 × 23 is 123 × 3 plus 123 × 20.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "123 × 23 = 2,829."
+   "Add the 2 rows."
   ],
   "answer": "123 × 23 = 2,829."
  },
  "ido-1": {
   "goal": "We find: an estimate, then 326 × 32.",
   "steps": [
-   "Estimate: 300 × 30 = 9,000.",
+   "Estimate first: work out 300 × 30.",
    "Write 326 with 32 under it. Line up the ones.",
-   "Ones row: 326 × 2 = 652. Exchange 1 ten.",
-   "Tens row: write 0 first. 326 × 30 = 9,780.",
-   "Add the 2 rows: 652 + 9,780 = 10,432.",
-   "So 326 × 32 = 10,432. It is close to 9,000."
+   "Ones row: 326 × 2 = 652. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 326 × 30 = 9,780. Exchange when you get 10 or more.",
+   "Add the 2 rows: 652 + 9,780.",
+   "So 300 × 30 = 9,000. 652 + 9,780 = 10,432. 326 × 32 = 10,432. It is close to the estimate."
   ],
-  "why": "32 is 30 and 2, so 326 × 32 is 326 × 2 plus 326 × 30.",
+  "why": "32 is 30 and 2. 326 × 32 is 326 × 2 plus 326 × 30.",
   "say": [
-   "Estimate: 300 × 30 = 9,000.",
-   "Ones row, then tens row.",
-   "Add the 2 rows.",
-   "326 × 32 = 10,432."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
-  "answer": "Estimate: 300 × 30 = 9,000. 652 + 9,780 = 10,432, so 326 × 32 = 10,432."
+  "answer": "Estimate: 300 × 30 = 9,000. 652 + 9,780 = 10,432. 326 × 32 = 10,432."
  },
  "wedo-0": {
   "goal": "We find: 214 × 32.",
   "steps": [
    "Write 214 with 32 under it. Line up the ones.",
    "Ones row: 214 × 2 = 428.",
-   "Tens row: write 0 first. 214 × 30 = 6,420.",
-   "Add the 2 rows: 428 + 6,420 = 6,848.",
-   "So 214 × 32 = 6,848."
+   "Tens row: write 0 first. 214 × 30 = 6,420. Exchange when you get 10 or more.",
+   "Add the 2 rows: 428 + 6,420.",
+   "So 428 + 6,420 = 6,848. 214 × 32 = 6,848."
   ],
-  "why": "32 is 30 and 2, so 214 × 32 is 214 × 2 plus 214 × 30.",
+  "why": "32 is 30 and 2. 214 × 32 is 214 × 2 plus 214 × 30.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "214 × 32 = 6,848."
+   "Add the 2 rows."
   ],
   "answer": "Ones row: 428. Tens row: 6,420. 214 × 32 = 6,848."
  },
@@ -177,15 +175,14 @@
    "Write 112 with 23 under it. Line up the ones.",
    "Ones row: 112 × 3 = 336.",
    "Tens row: write 0 first. 112 × 20 = 2,240.",
-   "Add the 2 rows: 336 + 2,240 = 2,576.",
-   "So 112 × 23 = 2,576."
+   "Add the 2 rows: 336 + 2,240.",
+   "So 336 + 2,240 = 2,576. 112 × 23 = 2,576."
   ],
-  "why": "23 is 20 and 3, so 112 × 23 is 112 × 3 plus 112 × 20.",
+  "why": "23 is 20 and 3. 112 × 23 is 112 × 3 plus 112 × 20.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "112 × 23 = 2,576."
+   "Add the 2 rows."
   ],
   "answer": "Ones row: 336. Tens row: 2,240. 112 × 23 = 2,576."
  },
@@ -195,15 +192,14 @@
    "Write 243 with 12 under it. Line up the ones.",
    "Ones row: 243 × 2 = 486.",
    "Tens row: write 0 first. 243 × 10 = 2,430.",
-   "Add the 2 rows: 486 + 2,430 = 2,916.",
-   "So 243 × 12 = 2,916."
+   "Add the 2 rows: 486 + 2,430.",
+   "So 486 + 2,430 = 2,916. 243 × 12 = 2,916."
   ],
-  "why": "12 is 10 and 2, so 243 × 12 is 243 × 2 plus 243 × 10.",
+  "why": "12 is 10 and 2. 243 × 12 is 243 × 2 plus 243 × 10.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "243 × 12 = 2,916."
+   "Add the 2 rows."
   ],
   "answer": "Ones row: 486. Tens row: 2,430. 243 × 12 = 2,916."
  },
@@ -213,16 +209,295 @@
    "Write 321 with 13 under it. Line up the ones.",
    "Ones row: 321 × 3 = 963.",
    "Tens row: write 0 first. 321 × 10 = 3,210.",
-   "Add the 2 rows: 963 + 3,210 = 4,173.",
-   "So 321 × 13 = 4,173."
+   "Add the 2 rows: 963 + 3,210.",
+   "So 963 + 3,210 = 4,173. 321 × 13 = 4,173."
   ],
-  "why": "13 is 10 and 3, so 321 × 13 is 321 × 3 plus 321 × 10.",
+  "why": "13 is 10 and 3. 321 × 13 is 321 × 3 plus 321 × 10.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "321 × 13 = 4,173."
+   "Add the 2 rows."
   ],
-  "answer": "321 × 13 = 4,173."
+  "answer": "321 × 13 = 4,173.",
+  "keep": [{"k": "col", "op": "×", "rows": ["321", "13"], "heads": true}, {"k": "col", "op": "×", "rows": ["321", "13"], "heads": true, "more": ["963"]}, {"k": "col", "op": "×", "rows": ["321", "13"], "heads": true, "more": ["963", "3,210"]}, {"k": "col", "op": "×", "rows": ["321", "13"], "heads": true, "more": ["963", "3,210"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["321", "13"], "heads": true, "more": ["963", "3,210"], "ans": "4,173"}],
+  "makePics": [-1, -1, -1, -1, {"k": "tab", "head": ["", "Th", "H", "T", "O"], "rows": [["× 3", "", "9", "6", "3"], ["× 10", "3", "2", "1", ""], ["together", "3", "11", "7", "3"]], "first": true, "hr": [2]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 3, "T": 7, "H": 1, "Th": 4}], "rows": ["????"]}]
+ },
+ "pre-1": {
+  "goal": "We find: 12 × 40.",
+  "steps": [
+   "12 × 4 = 48.",
+   "40 is 4 tens. 12 × 4 tens = 48 tens.",
+   "So 12 × 40 = 480."
+  ],
+  "why": "40 is 10 times as big as 4. The answer is 10 times as big too.",
+  "say": [
+   "12 × 4 is 48.",
+   "48 tens is 480."
+  ],
+  "answer": "12 × 40 = 480.",
+  "pic": {
+   "fp": "yjbbg1",
+   "see": [
+    ["Draw 12 × 4: 10 × 4 = 40 and 2 × 4 = 8. That is 48.", {"k": "arr", "r": 4, "c": 12, "cuts": [10], "side": "4"}],
+    ["40 is 4 tens. 12 × 4 tens is 48 tens. The digits move 1 place.", {"k": "pv", "cols": "H T O", "rows": [["12 × 4", "48"], ["12 × 40", "??0"]], "move": [0, 1]}],
+    ["So write how much 48 tens is.", {"k": "eq", "rows": ["12 × 4 tens = 48 tens = ?"]}]
+   ]
+  },
+  "fill": ["480"]
+ },
+ "warm-2": {
+  "goal": "We find: what the angles on a straight line add to.",
+  "steps": [
+   "A square corner is 90°.",
+   "2 square corners fit on a straight line.",
+   "So 90 + 90 = 180. Angles on a straight line add to 180°."
+  ],
+  "why": "A straight line is half of a full turn. Half of 360° is 180°.",
+  "say": [
+   "A square corner is 90 degrees.",
+   "2 square corners make a straight line.",
+   "A straight line is 180 degrees."
+  ],
+  "answer": "Angles on a straight line add to 180°.",
+  "pic": {
+   "fp": "kzlo0q",
+   "see": [
+    ["Draw a straight line. Draw a line straight up from the middle. It makes 2 square corners.", {"k": "angle", "parts": [[90, ""], [90, ""]], "turn": 180}],
+    ["A square corner is 90°. Write 90° in each corner.", {"+": 1, "parts": [[90, "90°"], [90, "90°"]]}],
+    ["So add the 2 corners. Write how many degrees are on a straight line.", [{"k": "angle", "parts": [[90, "90°"], [90, "90°"]], "turn": 180}, {"k": "eq", "rows": ["90° + 90° = ?"]}]]
+   ]
+  },
+  "fill": ["180°"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is 516 × 42 = (516 × 2) + (516 × 40)?",
+  "steps": [
+   "42 is 2 and 40.",
+   "The ones row is 516 × 2.",
+   "The tens row is 516 × 40.",
+   "The 2 rows together are 42 groups of 516.",
+   "So circle True."
+  ],
+  "why": "We can split 42 into 2 and 40. The 2 parts still make 42 groups of 516.",
+  "say": [
+   "42 is 40 and 2.",
+   "Multiply by the ones.",
+   "Multiply by the tens.",
+   "Add the 2 parts."
+  ],
+  "answer": "True: 516 × 42 is the ones row plus the tens row.",
+  "pic": {
+   "fp": "15lyakh",
+   "make": [
+    ["Try small numbers first. Take cubes. Make 12 rows of 5.", {"k": "arr", "r": 12, "c": 5, "as": "cube", "side": "12"}],
+    ["12 is 2 and 10. Push 2 rows a little away from the 10 rows.", {"+": 1, "rcuts": [2]}],
+    ["Look at the 2 parts: 2 rows of 5 and 10 rows of 5. Is any cube lost?", "="]
+   ],
+   "see": [
+    ["Draw a rectangle for 516 × 42. Write 516 on top and 42 at the side.", {"k": "area", "w": [516], "h": [42], "cells": [["516 × 42"]]}],
+    ["Cut the 42 into 2 ones and 4 tens: 2 and 40.", {"+": 1, "h": [2, 40], "cells": [[""], [""]]}],
+    ["Write the multiplication in each part.", {"+": 1, "cells": [["516 × 2"], ["516 × 40"]]}],
+    ["Match the parts with the card. Is each part there one time?", [{"k": "area", "w": [516], "h": [2, 40], "cells": [["516 × 2"], ["516 × 40"]]}, {"k": "eq", "rows": ["[516 × 2] + [516 × 40]"]}]],
+    ["So decide: do the 2 parts make all of 516 × 42? Circle True or False.", "="]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 132 × 21 = 396? Then we find the answer.",
+  "steps": [
+   "Ones row: 132 × 1 = 132.",
+   "Tens row: 132 × 20 = 2,640.",
+   "Badr wrote 264 for the tens row. The 0 is missing.",
+   "So 132 + 2,640 = 2,772. Circle False. 132 × 21 = 2,772."
+  ],
+  "why": "The 2 in 21 is 2 tens. It means 20 groups of 132, not 2 groups.",
+  "say": [
+   "The 2 is worth 20.",
+   "132 times 20 is 2,640.",
+   "Add the 2 rows."
+  ],
+  "answer": "False. Badr forgot the 0: 132 + 2,640 = 2,772.",
+  "pic": {
+   "fp": "rcvsd5",
+   "make": [
+    ["Take counters for 132. This is 1 group: 132 × 1.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 1, "T": 3, "O": 2}]}],
+    ["Now take 2 groups of 132. Count: 264.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 2, "T": 6, "O": 4}]}],
+    ["21 has 2 tens. We need 20 groups, not 2. Move every counter 1 column left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 2, "T": 6, "O": 4}, {"Th": 2, "H": 6, "T": 4}]}],
+    ["Put the 1 group under the 20 groups. These 2 rows make 132 × 21.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 6, "T": 4}, {"H": 1, "T": 3, "O": 2}]}]
+   ],
+   "see": [
+    ["Draw a rectangle for 132 × 21. Cut the 21 into 1 and 20.", {"k": "area", "w": [132], "h": [1, 20]}],
+    ["Work out each part. 132 × 1 = 132. 132 × 20 = 2,640.", {"+": 1, "cells": [["132"], ["2,640"]]}],
+    ["Look at what Badr added: 132 + 264. Compare it with the 2 parts.", {"k": "tab", "head": ["Part", "Badr", "Rectangle"], "rows": [["132 × 1", "132", "132"], ["132 × 20", "264", "2,640"]], "hr": [1]}],
+    ["Estimate: 100 × 20 = 2,000. See how far 396 is from 2,000.", {"k": "line", "lo": 0, "hi": 3000, "step": 500, "pts": [[396, "Badr: 396", "r"], [2000, "estimate", "g"]]}],
+    ["So circle True or False. Then add the 2 parts.", [{"k": "area", "w": [132], "h": [1, 20], "cells": [["132"], ["2,640"]]}, {"k": "eq", "rows": ["132 + 2,640 = ?"]}]]
+   ]
+  },
+  "fill": ["2,772"]
+ },
+ "youdo-3": {
+  "goal": "We find: the best estimate for 181 × 24.",
+  "steps": [
+   "181 is about 200.",
+   "24 is about 20.",
+   "Multiply the round numbers: 200 × 20.",
+   "So 200 × 20 = 4,000. Circle b) 4,000."
+  ],
+  "why": "An estimate uses round numbers near the real numbers. 2 hundreds × 2 tens is 4 thousands.",
+  "say": [
+   "181 is about 200.",
+   "24 is about 20.",
+   "200 times 20 is 4,000."
+  ],
+  "answer": "b) 4,000, because 200 × 20 = 4,000.",
+  "pic": {
+   "fp": "1epo3g2",
+   "make": [
+    ["Make a floor number line from 100 to 200. Stand on 181. Which hundred is nearer?", {"k": "line", "lo": 100, "hi": 200, "step": 10, "pts": [[181, "181"]], "half": 150}],
+    ["Make a line from 20 to 30. Stand on 24. Which ten is nearer?", {"k": "line", "lo": 20, "hi": 30, "step": 1, "pts": [[24, "24"]], "half": 25}],
+    ["Take 2 groups of 200. We need 20 groups. That is 10 times as many.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 2}, {"H": 2}]}]
+   ],
+   "see": [
+    ["Round each number. 181 is about 200. 24 is about 20.", {"k": "cards", "items": [["181", "about 200"], ["24", "about 20"]]}],
+    ["Draw a rectangle for the estimate: 200 by 20.", {"k": "area", "w": [200], "h": [20]}],
+    ["Cut the 20 into 2 tens. Each part is 200 × 10 = 2,000.", {"k": "area", "w": [200], "h": [10, 10], "cells": [["2,000"], ["2,000"]]}],
+    ["So add the 2 parts. Circle the choice that matches.", [{"k": "eq", "rows": ["2,000 + 2,000 = ?"]}, {"k": "cards", "items": ["a) 400", "b) 4,000", "c) 40,000", "d) 400,000"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: how 181 × 24 and 112 × 63 compare.",
+  "steps": [
+   "181 × 24: 3,620 + 724 = 4,344.",
+   "112 × 63: 6,720 + 336 = 7,056.",
+   "On the number line, 112 × 63 is more to the right.",
+   "So 4,344 < 7,056. Write <: 181 × 24 < 112 × 63."
+  ],
+  "why": "Work out both products. The one more to the right on the line is greater.",
+  "say": [
+   "Find both products.",
+   "Look at the number line.",
+   "4,344 is less than 7,056."
+  ],
+  "answer": "181 × 24 < 112 × 63, because 4,344 < 7,056.",
+  "pic": {
+   "fp": "1mz2693",
+   "make": [
+    ["181 × 24 is about 200 × 20. Take 2 groups of 200. That is 400.", {"k": "pv", "cols": "Th H", "cnt": [{"H": 4}]}],
+    ["We need 20 groups, 10 times as many. Move each counter 1 column left.", {"k": "pv", "cols": "Th H", "cnt": [{"Th": 4}]}],
+    ["112 × 63 is about 100 × 60. That is 60 hundreds: 6 thousands. Put them under.", {"k": "pv", "cols": "Th H", "cnt": [{"Th": 4}, {"Th": 6}]}],
+    ["Compare the 2 rows. Which product looks greater?", "="]
+   ],
+   "see": [
+    ["Draw 181 × 24. Cut 24 into 20 and 4. Add the parts: 3,620 + 724 = 4,344.", {"k": "area", "w": [181], "h": [20, 4], "cells": [["3,620"], ["724"]]}],
+    ["Draw 112 × 63. Cut 63 into 60 and 3. Add the parts: 6,720 + 336 = 7,056.", {"k": "area", "w": [112], "h": [60, 3], "cells": [["6,720"], ["336"]]}],
+    ["Put both products on a number line. The greater number is more to the right.", {"k": "line", "lo": 4000, "hi": 8000, "step": 500, "lab": 1000, "pts": [[4344, "181 × 24", "r"], [7056, "112 × 63", "b"]]}],
+    ["So write <, > or = between the 2 products.", [{"k": "line", "lo": 4000, "hi": 8000, "step": 500, "lab": 1000, "pts": [[4344, "181 × 24", "r"], [7056, "112 × 63", "b"]]}, {"k": "eq", "rows": ["181 × 24 ? 112 × 63"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the area of the field.",
+  "steps": [
+   "Area = length × width: 128 × 73.",
+   "Ones row: 128 × 3 = 384.",
+   "Tens row: 128 × 70 = 8,960.",
+   "Add the 2 rows.",
+   "So 384 + 8,960 = 9,344. The area is 9,344 square meters."
+  ],
+  "why": "The field is a 128 by 70 part and a 128 by 3 part. Add both parts to get the whole area.",
+  "say": [
+   "Area is length times width.",
+   "Split 73 into 70 and 3.",
+   "Add the 2 parts."
+  ],
+  "answer": "The area of the field is 9,344 square meters.",
+  "pic": {
+   "fp": "1ykqf9y",
+   "make": [
+    ["Cut a paper rectangle for the field. Write 128 m on the long side and 73 m on the short side.", {"k": "shape", "shapes": [{"p": [[0, 0], [128, 0], [128, 73], [0, 73]], "sides": ["128 m", "73 m", "", ""], "right": [0, 1, 2, 3]}]}],
+    ["73 is 70 and 3. Fold a thin strip for the 3.", {"k": "shape", "shapes": [{"p": [[0, 0], [128, 0], [128, 73], [0, 73]], "sides": ["128 m", "73 m", "", ""], "right": [0, 1, 2, 3], "cut": [[0, 3, 128, 3]]}]}],
+    ["Open the paper. The field has 2 parts now: 128 by 70 and 128 by 3.", {"k": "area", "w": [128], "h": [70, 3], "cells": [["128 × 70"], ["128 × 3"]], "unit": "m"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 128 m and 73 m.", {"k": "story", "nums": ["128 m", "73 m"], "q": "Find the area of the field."}],
+    ["Area is length × width. Cut 128 into 100, 20 and 8. Cut 73 into 70 and 3.", {"k": "area", "w": [100, 20, 8], "h": [70, 3]}],
+    ["Work out the 70 row: 7,000 + 1,400 + 560 = 8,960.", {"+": 1, "cells": [["7,000", "1,400", "560"], ["", "", ""]]}],
+    ["Work out the 3 row: 300 + 60 + 24 = 384.", {"+": 1, "cells": [["7,000", "1,400", "560"], ["300", "60", "24"]]}],
+    ["So add the 2 rows. Write the area in square meters.", [{"k": "area", "w": [128], "h": [70, 3], "cells": [["8,960"], ["384"]]}, {"k": "eq", "rows": ["8,960 + 384 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how much the parents pay.",
+  "steps": [
+   "The whole trip: 125 × 24 = 3,000.",
+   "The school pays QR 1,000. Take that part away.",
+   "So 3,000 − 1,000 = 2,000. The trip costs QR 3,000, and the parents pay QR 2,000."
+  ],
+  "why": "The whole cost has 2 parts: the school part and the parents part.",
+  "say": [
+   "First find the whole cost.",
+   "The school pays 1,000.",
+   "The parents pay the rest."
+  ],
+  "answer": "The trip costs QR 3,000. The parents pay QR 2,000.",
+  "pic": {
+   "fp": "1973nqn",
+   "make": [
+    ["Take QR 125 in notes. This is for 1 student.", {"k": "money", "items": ["QR 100", "QR 10", "QR 10", "QR 5"]}],
+    ["4 students pay 4 × 125 = 500. Take one QR 500 note for 4 students.", {"k": "money", "items": ["QR 500"]}],
+    ["24 students is 6 groups of 4. Take 6 notes of QR 500.", {"k": "money", "items": ["QR 500", "QR 500", "QR 500", "QR 500", "QR 500", "QR 500"]}],
+    ["The school pays QR 1,000. Move 2 notes away. The parents pay the rest.", {"+": 1, "x": 2}]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 125, 24 and QR 1,000.", {"k": "story", "nums": ["QR 125", "24 students", "QR 1,000"], "q": "How much do the parents pay?"}],
+    ["Find the cost for 24 students. Cut 24 into 20 and 4.", {"k": "area", "w": [125], "h": [20, 4], "cells": [["2,500"], ["500"]]}],
+    ["Add the parts: 2,500 + 500 = 3,000. Draw one bar for the whole cost.", {"k": "bar", "rows": [{"top": "QR 3,000", "parts": [[3000, "", "w"]]}]}],
+    ["The school pays QR 1,000. Mark that part. The rest is for the parents.", {"k": "bar", "rows": [{"top": "QR 3,000", "parts": [[1000, "1,000", "o"], [2000, "", "w"]], "under": [[0, 0, "school"], [1, 1, "parents"]]}]}],
+    ["So write how much the parents pay.", {"k": "bar", "rows": [{"top": "QR 3,000", "parts": [[1000, "1,000", "o"], [2000, "?", "w"]], "under": [[0, 0, "school"], [1, 1, "parents"]]}]}]
+   ]
+  },
+  "fill": ["2,000"]
+ },
+ "youdo-7": {
+  "goal": "We find: why we write a 0 in the tens row of 345 × 23.",
+  "steps": [
+   "The 2 in 23 is 2 tens. It is worth 20.",
+   "345 × 2 = 690.",
+   "20 is 2 × 10. Now multiply 690 by 10.",
+   "Every digit moves 1 place left. The ones place is empty.",
+   "So 345 × 2 = 690 and 345 × 20 = 6,900. We write 0 because we multiply by tens, and there are no ones."
+  ],
+  "why": "The 0 holds the ones place. It keeps the other digits in the right places.",
+  "say": [
+   "The 2 is 2 tens.",
+   "Times 10 moves digits 1 place left.",
+   "The 0 holds the ones place."
+  ],
+  "answer": "345 × 2 = 690 and 345 × 20 = 6,900. We multiply by 2 tens, so the 0 holds the ones place.",
+  "pic": {
+   "fp": "127ddhv",
+   "make": [
+    ["Take counters for 345. Make 2 groups.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 3, "T": 4, "O": 5}, {"H": 3, "T": 4, "O": 5}]}],
+    ["Put the 2 groups together. Exchange 10 ones for 1 ten. Count: 690.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 6, "T": 9}]}],
+    ["20 groups is 10 times as many. Move every counter 1 column left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 6, "T": 9}, {"Th": 6, "H": 9}]}],
+    ["Look at the new row. Which places have no counters now?", "="]
+   ],
+   "see": [
+    ["Look at the 2 in 23. It is in the tens place, worth 20.", {"k": "pv", "cols": "T O", "rows": ["23"], "hl": ["T"], "ring": [[0, "T"]]}],
+    ["First multiply by 2. Write 345 × 2 = 690 in the chart.", {"k": "pv", "cols": "Th H T O", "rows": ["690"]}],
+    ["20 is 2 × 10. Now multiply by 10: each digit moves 1 place left.", {"k": "pv", "cols": "Th H T O", "rows": ["690", "690_"], "move": [0, 1]}],
+    ["Look at the ones place. It is empty. Without a digit there, we read 690 again.", {"+": 1, "hl": ["O"]}],
+    ["So write the digit that fills the ones place. Say what it shows.", {"+": 1, "rows": ["690", "690?"]}]
+   ]
+  },
+  "fill": ["0"]
  }
 }

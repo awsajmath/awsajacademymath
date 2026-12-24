@@ -7,7 +7,7 @@
   {"n": 5, "say": "Show me what you already know about ones.", "ask": "What is 13 − 3?", "look_for": {"right": "5: 10 · 6: 10 · 7: 9", "mistake": "7: circles 11, taking 5 from 6."}},
   {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 15 − 6?", "look_for": {"right": "5: 10 · 6: 10 · 7: 9", "mistake": "5: circles 16, adding."}},
   {"n": 7, "say": "Not enough ones, so exchange 1 ten for 10 ones.", "ask": "What is 43 − 16?", "look_for": {"right": "27. Exchange, then 13 − 6 = 7.", "mistake": "Writes 33, taking 3 from 6."}},
-  {"n": 8, "say": "34 is still 34 after the swap.", "ask": "How many ones are there after the exchange?", "look_for": {"right": "34 = 2 tens and 14 ones · 34 − 5 = 29", "mistake": "Writes 31, taking 4 from 5."}},
+  {"n": 8, "say": "34 is still 34 after the exchange.", "ask": "How many ones are there after the exchange?", "look_for": {"right": "34 = 2 tens and 14 ones · 34 − 5 = 29", "mistake": "Writes 31, taking 4 from 5."}},
   {"n": 9, "say": "We cannot take 6 from 3, so exchange.", "ask": "What is 13 − 6?", "look_for": {"right": "7 ones · 43 − 16 = 27", "mistake": "Writes 33, taking 3 from 6."}},
   {"n": 10, "say": "Look at the top ones digit.", "ask": "Is 6 enough to take away 8?", "look_for": {"right": "No · Yes (6 − 8)", "mistake": "Says No for 56 − 38."}},
   {"n": 11, "say": "Not enough ones to take 7, so exchange.", "ask": "What is 12 − 7?", "look_for": {"right": "5 tens 12 ones · 25", "mistake": "Writes 35, taking 2 from 7."}},
@@ -23,6 +23,6 @@
   {"n": 21, "say": "Count on from 46 to 53.", "ask": "What is 13 − 6?", "look_for": {"right": "7", "mistake": "Writes 13, taking 3 from 6."}},
   {"n": 22, "say": "Use the same 3 numbers.", "ask": "What is 28 + 46?", "look_for": {"right": "28 + 46 = 74 · 46 + 28 = 74 · 74 − 46 = 28", "mistake": "Writes 46 + 74 = 28: mixes up the parts and the whole."}},
   {"n": 23, "say": "Look at the ones in 65 − 29.", "ask": "What is 15 − 9?", "look_for": {"right": "Joud did 9 − 5. Exchange: 15 − 9 = 6. 65 − 29 = 36", "mistake": "Agrees with Joud that it is 44."}},
-  {"n": 24, "say": "A part is missing, so take away.", "ask": "What is 56 − 29?", "look_for": {"right": "56 − 29 = 27 orange", "mistake": "Writes 33, taking 6 from 9."}},
+  {"n": 24, "say": "A part is missing, so take away.", "ask": "What is 71 − 34?", "look_for": {"right": "71 − 34 = 37 yellow", "mistake": "Writes 43, taking 1 from 4."}},
   {"n": 25, "say": "Put together: add, and how many more: find the gap.", "ask": "What is 33 + 19?", "look_for": {"right": "52 altogether · Mo has 14 more", "mistake": "Writes 26 for how many more, taking 3 from 9."}}
  ]}

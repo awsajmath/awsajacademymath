@@ -26,5 +26,5 @@
   {"n": 24, "say": "Let's find the picture that is not 16.", "ask": "Which one is not 16?", "look_for": {"right": "C (14). A and B show 16.", "mistake": "Circles A: the part-whole model looks different."}},
   {"n": 25, "say": "Let's find the missing number for 16.", "ask": "What is the missing number?", "look_for": {"right": "6", "mistake": "Writes 16: copies the whole."}},
   {"n": 26, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "5", "mistake": "Writes 15: copies the whole."}},
-  {"n": 27, "say": "Let's fill a part-whole model.", "ask": "What goes in the box?", "look_for": {"right": "6", "mistake": "Writes 16 in the part: copies the whole."}}
+  {"n": 27, "say": "Let's fill a part-whole model.", "ask": "What goes in the box?", "look_for": {"right": "4", "mistake": "Writes 14 in the part: copies the whole."}}
  ]}

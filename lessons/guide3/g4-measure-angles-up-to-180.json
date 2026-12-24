@@ -78,7 +78,7 @@
    "say": "The arm is on the left 0.",
    "ask": "What is the angle?",
    "look_for": {
-    "right": "125°",
+    "right": "The 0 on the left is on the arm. The angle is 125°.",
     "mistake": "Writes 55°: reads the wrong scale."
    }
   },
@@ -177,8 +177,8 @@
    "say": "Count up in 5s from the 0 on the arm.",
    "ask": "What is the angle to the nearest 5°?",
    "look_for": {
-    "right": "135°",
-    "mistake": "Writes 45°: reads the wrong scale."
+    "right": "155°",
+    "mistake": "Writes 25°: reads the wrong scale."
    }
   },
   {

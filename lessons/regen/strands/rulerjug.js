@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, the picture kinds (L4): measure with a RULER, read a JUG, a
+/* Elementary Math: Regenerate engine, Measurement strand, the picture kinds (L4): measure with a RULER, read a JUG, a
  * kitchen SCALE (dial) or a THERMOMETER.
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
@@ -99,11 +99,12 @@
   function rulerPic(o) {
     var unit = o.unit, n = o.n, cm = unit !== 'in', ppu = cm ? Math.min(44, 600 / n) : Math.min(60, 420 / n);
     var x0 = 26, oy = 12, h = cm ? 24 : 28, ry = oy + h + 16, rh = cm ? 58 : 66;
+    var wide = o.lab === 'mm' && n >= 10 ? 8 : 0;   // the last number is 100 or more: it stays on the ruler
     var xa = x0 + o.a * ppu, xb = x0 + o.b * ppu, body = '';
     if (o.kind === 'line') body += '<g data-part="object"><line x1="' + r1(xa) + '" y1="' + r1(oy + h / 2) + '" x2="' + r1(xb) + '" y2="' + r1(oy + h / 2) + '" stroke="' + LINE_COL[o.color] + '" stroke-width="5"/></g>';
     else body += '<g data-part="object">' + thing(o.kind, xa, xb, oy, h) + '</g>';
     [xa, xb].forEach(function (x) { body += '<line data-end="1" x1="' + r1(x) + '" y1="' + r1(oy + h / 2) + '" x2="' + r1(x) + '" y2="' + ry + '" stroke="' + QRED + '" stroke-width="1.6" stroke-dasharray="4 3"/>'; });
-    var g = '<rect x="' + (x0 - 14) + '" y="' + ry + '" width="' + r1(n * ppu + 28) + '" height="' + rh + '" rx="3" fill="' + (cm ? '#fdf3c4' : '#fff4c9') + '" stroke="' + INK + '" stroke-width="1.8"/>';
+    var g = '<rect x="' + (x0 - 14) + '" y="' + ry + '" width="' + r1(n * ppu + 28 + wide) + '" height="' + rh + '" rx="3" fill="' + (cm ? '#fdf3c4' : '#fff4c9') + '" stroke="' + INK + '" stroke-width="1.8"/>';
     var fs = cm ? Math.min(22, ppu * (o.lab === 'mm' ? 0.42 : 0.55)) : 22, sub = cm ? 10 : 4;
     for (var i = 0; i <= n * sub; i++) {
       var x = x0 + i * ppu / sub, L, w;
@@ -115,7 +116,7 @@
     g = (cm ? txt(x0 + ppu * 0.5, ry + rh - 5, o.lab === 'mm' ? 'mm' : 'cm', Math.max(12, Math.min(16, fs * 0.7)), ' font-weight="700" text-anchor="middle"')
       : txt(x0 + n * ppu - 4, ry + rh - 4, 'inches', 13, ' text-anchor="end"')) + g;
     body += '<g data-part="ruler" data-unit="' + (cm ? (o.lab === 'mm' ? 'mm' : 'cm') : 'in') + '">' + g + '</g>';
-    return svg(x0 + n * ppu + 26, ry + rh + 2, body, 'an object above a ruler');
+    return svg(x0 + n * ppu + 26 + wide, ry + rh + 2, body, 'an object above a ruler');
   }
 
   var UW = { cm: ['cm', 'cm', 'centimeter', 'centimeters'], in: ['inch', 'inches', 'inch', 'inches'], mm: ['mm', 'mm', 'millimeter', 'millimeters'] };

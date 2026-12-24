@@ -13,7 +13,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 square cm."
   ],
-  "answer": "The area is 24 square cm."
+  "answer": "The area is 24 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["4 × 6 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["4 × 6 = 24", "Area = 24 square cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
@@ -62,16 +63,17 @@
  "warm-2": {
   "goal": "We find: 347 rounded to the nearest 10.",
   "steps": [
-   "347 is between 340 and 350.",
-   "Mark halfway: 345.",
-   "347 is after halfway.",
-   "347 is nearer 350 than 340.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 347 rounds to 350."
   ],
   "why": "347 is after halfway, 345, so it is nearer 350.",
   "say": [
-   "347 is between 340 and 350.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "347 rounds to 350."
   ],
   "answer": "347 rounds to 350."
@@ -97,162 +99,449 @@
  "exit-0": {
   "goal": "We find: the missing numbers counting back in 4s.",
   "steps": [
-   "Read the numbers: 8, 4. Each is 4 less.",
-   "Jump back 4 from 4: 0.",
-   "Keep the same jump past 0: −4, −8, −12.",
-   "So the missing numbers are 0, −4, −8, −12."
+   "Read the numbers you know in order: 8, 4.",
+   "The numbers go down 4 for each box.",
+   "Jump back 4 for each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 8, 4, 0, −4, −8, −12. The missing numbers are 0, −4, −8 and −12."
   ],
-  "why": "The jump stays 4 on both sides of 0.",
+  "why": "Each box is 4 less than the one before, even past 0.",
   "say": [
-   "Keep the same jump",
-   "of 4 through 0.",
-   "0, −4, −8, −12."
+   "The step is 4.",
+   "Keep the same jump past 0.",
+   "0, −4, −8 and −12."
   ],
   "answer": "0, −4, −8, −12",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "pic": {
+   "fp": "14mgt7y",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "line", "lo": -12, "hi": 8, "step": 4, "lab": [4, 8], "ask": [0, -4, -8, -12], "ring": [4, 8]}, {"k": "line", "lo": -12, "hi": 8, "step": 4, "lab": [4, 8], "ask": [0, -4, -8, -12], "jumps": [[8, 4, "−4"]]}, {"k": "line", "lo": -12, "hi": 8, "step": 4, "lab": [0, 4, 8], "ask": [-4, -8, -12], "jumps": [[8, 4, "−4"], [4, 0, "−4"], [0, -4, "−4"], [-4, -8, "−4"], [-8, -12, "−4"]]}, {"k": "line", "lo": -12, "hi": 8, "step": 4, "ask": [], "jumps": [[8, 4, "−4"], [4, 0, "−4"], [0, -4, "−4"], [-4, -8, "−4"], [-8, -12, "−4"]]}, [{"k": "line", "lo": -12, "hi": 8, "step": 4, "jumps": [[8, 4, "−4"], [4, 0, "−4"], [0, -4, "−4"], [-4, -8, "−4"], [-8, -12, "−4"]], "ring": [0, -4, -8, -12]}, {"k": "gk", "p": [["eq", "8, 4, {b:0}, {b:−4}, {b:−8}, {b:−12}", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: the next 3 numbers after −20, −15, −10.",
   "steps": [
-   "Each number is 5 more than the number before.",
-   "Jump on 5 from −10: −5.",
-   "Keep the same jump: 0, then 5.",
-   "So the next 3 numbers are −5, 0, 5."
+   "Read the numbers you know in order: −20, −15, −10.",
+   "The numbers go up 5 for each box.",
+   "Jump on 5 for each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −20, −15, −10, −5, 0, 5. The next 3 numbers are −5, 0 and 5."
   ],
-  "why": "The numbers go up by 5 each time, so we count on in 5s through 0.",
+  "why": "Each box is 5 more than the one before, even past 0.",
   "say": [
-   "The numbers go up",
-   "by 5.",
-   "−5, 0, 5."
+   "The step is 5.",
+   "Keep the same jump past 0.",
+   "−5, 0 and 5."
   ],
   "answer": "−5, 0, 5",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": [-20, -15, -10], "ask": [-5, 0, 5]}, {"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": [-20, -15, -10], "jumps": [[-20, -15, "+5"], [-15, -10, "+5"]], "ask": [-5, 0, 5]}, {"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": [-20, -15, -10], "jumps": [[-20, -15, "+5"], [-15, -10, "+5"], [-10, -5, "+5"], [-5, 0, "+5"], [0, 5, "+5"]], "ask": [-5, 0, 5]}, [{"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": [-20, -15, -10], "jumps": [[-20, -15, "+5"], [-15, -10, "+5"], [-10, -5, "+5"], [-5, 0, "+5"], [0, 5, "+5"]], "ask": [-5, 0, 5]}, {"k": "eq", "rows": ["below 0: use −"], "size": 30}], {"k": "line", "lo": -20, "hi": 5, "step": 5, "lab": 5, "jumps": [[-10, -5, "+5"], [-5, 0, "+5"], [0, 5, "+5"]]}]
  },
  "ido-0": {
   "goal": "We find: the missing numbers counting back in 2s.",
   "steps": [
-   "Read the numbers: 8, 6, 4, 2, 0. Each is 2 less.",
-   "Jump back 2 from 0: −2.",
-   "Keep the same jump: −4, −6, −8.",
-   "So the missing numbers are −2, −4, −6, −8."
+   "Read the numbers you know in order: 8, 6, 4, 2, 0.",
+   "The numbers go down 2 for each box.",
+   "Jump back 2 for each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 8, 6, 4, 2, 0, −2, −4, −6, −8. The missing numbers are −2, −4, −6 and −8."
   ],
-  "why": "The jump stays 2 past 0, so the negatives mirror the positives.",
+  "why": "Each box is 2 less than the one before, even past 0.",
   "say": [
-   "Keep the same jump",
-   "of 2 through 0.",
-   "−2, −4, −6, −8."
+   "The step is 2.",
+   "Keep the same jump past 0.",
+   "−2, −4, −6 and −8."
   ],
   "answer": "−2, −4, −6, −8"
  },
  "ido-2": {
   "goal": "We find: the next 3 numbers counting back in 5s from 2.",
   "steps": [
-   "Start at 2. Split 5 into 2 and 3.",
-   "2 back takes you to 0. 3 more: −3.",
-   "Jump back 5 from −3: −8. Then 5 more: −13.",
-   "So the numbers are −3, −8, −13."
+   "Start at 2.",
+   "The numbers go down 5 for each box.",
+   "Jump back 5 for each empty box. From 2, 2 gets you to 0, then 3 more.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 2, −3, −8, −13. The missing numbers are −3, −8 and −13."
   ],
-  "why": "5 is 2 and 3: 2 jumps reach 0 and 3 more land on −3.",
+  "why": "5 is 2 and 3. 2 jumps reach 0 and 3 more go past it.",
   "say": [
-   "I split 5",
-   "into 2 and 3.",
-   "−3, −8, −13."
+   "I split 5 into 2 and 3.",
+   "Keep the same jump past 0.",
+   "−3, −8 and −13."
   ],
-  "answer": "−3, −8, −13"
+  "answer": "−3, −8, −13",
+  "keep": [{"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "ask": [-3, -8, -13], "ring": [2]}, {"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "jumps": [[2, -3, "−5"], [-3, -8, "−5"], [-8, -13, "−5"]], "ask": [-3, -8, -13]}, {"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "jumps": [[2, 0, "2"], [0, -3, "3"], [-3, -8, "−5"], [-8, -13, "−5"]], "ask": [-3, -8, -13]}, {"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "jumps": [[2, -3, "−5"], [-3, -8, "−5"], [-8, -13, "−5"]], "ask": [-3, -8, -13], "shade": [[-13, 0, "b"]]}, {"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "jumps": [[2, -3, "−5"], [-3, -8, "−5"], [-8, -13, "−5"]]}],
+  "seePics": [{"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "ask": [-3, -8, -13], "ring": [2]}, {"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "jumps": [[2, -3, "−5"], [-3, -8, "−5"], [-8, -13, "−5"]], "ask": [-3, -8, -13]}, {"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "jumps": [[2, 0, "2"], [0, -3, "3"], [-3, -8, "−5"], [-8, -13, "−5"]], "ask": [-3, -8, -13]}, {"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "jumps": [[2, -3, "−5"], [-3, -8, "−5"], [-8, -13, "−5"]], "ask": [-3, -8, -13], "shade": [[-13, 0, "b"]]}, [{"k": "line", "lo": -13, "hi": 2, "step": 1, "lab": [-13, -8, -3, 0, 2], "jumps": [[2, -3, "−5"], [-3, -8, "−5"], [-8, -13, "−5"]], "ask": [-3, -8, -13]}, {"k": "eq", "rows": ["2,  ?,  ?,  ?"]}]]
  },
  "pre-0": {
   "goal": "We find: the next number after 2, 1, 0.",
   "steps": [
-   "Each number is 1 less than the number before.",
-   "Keep counting back past 0. 1 less than 0 is −1.",
-   "So the next number is −1."
+   "2, 1, 0: the numbers go down 1 for each box.",
+   "Keep counting down past 0.",
+   "So 2, 1, 0, −1. The next number is −1."
   ],
-  "why": "After 0 we keep counting back, so 1 less than 0 is −1.",
+  "why": "Each number is 1 less than the one before, even past 0.",
   "say": [
-   "I count back",
-   "past 0.",
-   "After 0 comes −1."
+   "I count 1 at a time.",
+   "Do not skip 0.",
+   "The number is −1."
   ],
   "answer": "−1"
  },
  "wedo-0": {
   "goal": "We find: the missing numbers counting back in 3s.",
   "steps": [
-   "Read the numbers: 6, 3, 0. Each is 3 less.",
-   "Jump back 3 from 0: −3.",
-   "Keep the same jump: −6, −9, −12.",
-   "So the missing numbers are −3, −6, −9, −12."
+   "Read the numbers you know in order: 6, 3, 0.",
+   "The numbers go down 3 for each box.",
+   "Jump back 3 for each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 6, 3, 0, −3, −6, −9, −12. The missing numbers are −3, −6, −9 and −12."
   ],
-  "why": "The jump stays 3 every time, past 0 too.",
+  "why": "Each box is 3 less than the one before, even past 0.",
   "say": [
-   "Keep the jump",
-   "of 3 past 0.",
-   "−3, −6, −9, −12."
+   "The step is 3.",
+   "Keep the same jump past 0.",
+   "−3, −6, −9 and −12."
   ],
   "answer": "−3, −6, −9, −12"
  },
  "youdo-0": {
   "goal": "We find: the missing numbers counting back in 2s.",
   "steps": [
-   "Read the numbers: 6, 4, 2. Each is 2 less.",
-   "Jump back 2 from 2: 0. Do not skip 0.",
-   "Keep the same jump: −2, −4, −6. Then −8.",
-   "So the missing numbers are 0, −2, −4, −6."
+   "Read the numbers you know in order: 6, 4, 2, −8.",
+   "The numbers go down 2 for each box.",
+   "Jump back 2 for each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 6, 4, 2, 0, −2, −4, −6, −8. The missing numbers are 0, −2, −4 and −6."
   ],
-  "why": "The jump stays 2 through 0, and 0 is a stop on the count.",
+  "why": "Each box is 2 less than the one before, even past 0.",
   "say": [
-   "Keep the same jump",
-   "of 2 through 0.",
-   "0, −2, −4, −6."
+   "The step is 2.",
+   "Keep the same jump past 0.",
+   "0, −2, −4 and −6."
   ],
   "answer": "0, −2, −4, −6"
  },
  "youdo-1": {
   "goal": "We find: the missing numbers counting on in 4s.",
   "steps": [
-   "Read the numbers: −16, −12. Each is 4 more.",
-   "Jump on 4 from −12: −8, then −4.",
-   "Jump on 4 from −4: 0. Then 4, then 8.",
-   "So the missing numbers are −8, −4, 4."
+   "Read the numbers you know in order: −16, −12, 0, 8.",
+   "The numbers go up 4 for each box.",
+   "Jump on 4 for each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −16, −12, −8, −4, 0, 4, 8. The missing numbers are −8, −4 and 4."
   ],
-  "why": "Counting on in 4s, the numbers get greater by 4 each time.",
+  "why": "Each box is 4 more than the one before, even past 0.",
   "say": [
-   "Counting on,",
-   "the numbers go up by 4.",
-   "−8, −4, 4."
+   "The step is 4.",
+   "Keep the same jump past 0.",
+   "−8, −4 and 4."
   ],
-  "answer": "−8, −4, 4"
+  "answer": "−8, −4, 4",
+  "keep": [{"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "ask": [-8, -4, 4], "ring": [-16, -12, 0, 8]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-16, -12, "+4"]], "ask": [-8, -4, 4]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-16, -12, "+4"], [-12, -8, "+4"], [-8, -4, "+4"], [-4, 0, "+4"], [0, 4, "+4"], [4, 8, "+4"]], "ask": [-8, -4, 4]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-12, -8, "+4"], [-8, -4, "+4"], [0, 4, "+4"]], "ask": [-8, -4, 4], "shade": [[-16, 0, "b"]]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-16, -12, "+4"], [-12, -8, "+4"], [-8, -4, "+4"], [-4, 0, "+4"], [0, 4, "+4"], [4, 8, "+4"]]}],
+  "seePics": [{"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "ask": [-8, -4, 4], "ring": [-16, -12, 0, 8]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-16, -12, "+4"]], "ask": [-8, -4, 4]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-12, -8, "+4"], [-8, -4, "+4"], [0, 4, "+4"]], "ask": [-8, -4, 4]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-12, -8, "+4"], [-8, -4, "+4"], [0, 4, "+4"]], "ask": [-8, -4, 4], "shade": [[-16, 0, "b"]]}, {"k": "line", "lo": -16, "hi": 8, "step": 4, "lab": [-16, -12, -8, -4, 0, 4, 8], "jumps": [[-16, -12, "+4"], [-12, -8, "+4"], [-8, -4, "+4"], [-4, 0, "+4"], [0, 4, "+4"], [4, 8, "+4"]], "ask": [-8, -4, 4]}]
  },
  "youdo-2": {
   "goal": "We find: the next 3 numbers after −16, −14, −12.",
   "steps": [
-   "Each number is 2 more than the number before.",
-   "Jump on 2 from −12: −10.",
-   "Keep the same jump: −8, −6.",
-   "So the next 3 numbers are −10, −8, −6."
+   "Read the numbers you know in order: −16, −14, −12.",
+   "The numbers go up 2 for each box.",
+   "Jump on 2 for each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −16, −14, −12, −10, −8, −6. The next 3 numbers are −10, −8 and −6."
   ],
-  "why": "The numbers go up by 2 each time, so we count on in 2s.",
+  "why": "Each box is 2 more than the one before, below 0 too.",
   "say": [
-   "The numbers go up",
-   "by 2.",
-   "−10, −8, −6."
+   "The step is 2.",
+   "Each box is 2 more.",
+   "−10, −8 and −6."
   ],
-  "answer": "−10, −8, −6"
+  "answer": "−10, −8, −6",
+  "keep": [{"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "ask": [-10, -8, -6], "ring": [-16, -14, -12]}, {"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "jumps": [[-16, -14, "+2"]], "ask": [-10, -8, -6]}, {"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "jumps": [[-12, -10, "+2"], [-10, -8, "+2"], [-8, -6, "+2"]], "ask": [-10, -8, -6]}, {"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "jumps": [[-12, -10, "+2"], [-10, -8, "+2"], [-8, -6, "+2"]], "ask": [-10, -8, -6], "shade": [[-16, -6, "b"]]}, {"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "jumps": [[-16, -14, "+2"], [-14, -12, "+2"], [-12, -10, "+2"], [-10, -8, "+2"], [-8, -6, "+2"]]}],
+  "seePics": [{"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "ask": [-10, -8, -6], "ring": [-16, -14, -12]}, {"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "jumps": [[-16, -14, "+2"]], "ask": [-10, -8, -6]}, {"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "jumps": [[-12, -10, "+2"], [-10, -8, "+2"], [-8, -6, "+2"]], "ask": [-10, -8, -6]}, {"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "jumps": [[-12, -10, "+2"], [-10, -8, "+2"], [-8, -6, "+2"]], "ask": [-10, -8, -6], "shade": [[-16, -6, "b"]]}, [{"k": "line", "lo": -16, "hi": -6, "step": 2, "lab": [-16, -14, -12, -10, -8, -6], "jumps": [[-16, -14, "+2"], [-14, -12, "+2"], [-12, -10, "+2"], [-10, -8, "+2"], [-8, -6, "+2"]], "ask": [-10, -8, -6]}, {"k": "eq", "rows": ["−12,  ?,  ?,  ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: the next 3 numbers after 24, 18, 12.",
   "steps": [
-   "Each number is 6 less than the number before.",
-   "Jump back 6 from 12: 6, then 0.",
-   "Keep the same jump past 0: −6.",
-   "So the next 3 numbers are 6, 0, −6."
+   "Read the numbers you know in order: 24, 18, 12.",
+   "The numbers go down 6 for each box.",
+   "Jump back 6 for each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 24, 18, 12, 6, 0, −6. The next 3 numbers are 6, 0 and −6."
   ],
-  "why": "The jump stays 6 through 0, and below 0 the numbers are negative.",
+  "why": "Each box is 6 less than the one before, even past 0.",
   "say": [
    "The step is 6.",
-   "The numbers go down.",
-   "6, 0, −6."
+   "Keep the same jump past 0.",
+   "6, 0 and −6."
   ],
-  "answer": "6, 0, −6"
+  "answer": "6, 0, −6",
+  "seePics": [{"k": "line", "lo": -6, "hi": 24, "step": 6, "lab": [-6, 0, 6, 12, 18, 24], "ask": [6, 0, -6], "ring": [24, 18, 12]}, {"k": "line", "lo": -6, "hi": 24, "step": 6, "lab": [-6, 0, 6, 12, 18, 24], "jumps": [[24, 18, "−6"]], "ask": [6, 0, -6]}, {"k": "line", "lo": -6, "hi": 24, "step": 6, "lab": [-6, 0, 6, 12, 18, 24], "jumps": [[12, 6, "−6"], [6, 0, "−6"], [0, -6, "−6"]], "ask": [6, 0, -6]}, {"k": "line", "lo": -6, "hi": 24, "step": 6, "lab": [-6, 0, 6, 12, 18, 24], "jumps": [[12, 6, "−6"], [6, 0, "−6"], [0, -6, "−6"]], "ask": [6, 0, -6], "shade": [[-6, 0, "b"]]}, [{"k": "line", "lo": -6, "hi": 24, "step": 6, "lab": [-6, 0, 6, 12, 18, 24], "jumps": [[24, 18, "−6"], [18, 12, "−6"], [12, 6, "−6"], [6, 0, "−6"], [0, -6, "−6"]], "ask": [6, 0, -6]}, {"k": "eq", "rows": ["12,  ?,  ?,  ?"]}]],
+  "makePics": [-1, {"k": "line", "lo": -6, "hi": 24, "step": 1, "lab": [0, 12, 18, 24], "jumps": [[24, 18, "6 left"]], "ring": [24]}, {"k": "line", "lo": -6, "hi": 24, "step": 1, "lab": [0, 12, 18, 24], "jumps": [[24, 18, "6"], [18, 12, "6"], [12, 6, "6"], [6, 0, "6"], [0, -6, "6"]], "ask": [6, -6]}]
+ },
+ "pre-1": {
+  "goal": "We find: the next number when we count in 3s.",
+  "steps": [
+   "0 to 3 is 3. 3 to 6 is 3.",
+   "The step is 3. Add 3 to 6.",
+   "So 6 + 3 = 9. The next number is 9."
+  ],
+  "why": "Each step is the same size: 3.",
+  "say": [
+   "The step is 3.",
+   "6 and 3 more is 9."
+  ],
+  "answer": "The next number is 9.",
+  "pic": {
+   "fp": "1e0nj02",
+   "see": [
+    ["Start at 0. Jump in 3s: 3, 6.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 3, 6], "jumps": [[0, 3, "3"], [3, 6, "3"]]}],
+    ["Jump 3 more from 6.", {"+": 1, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"]], "ask": [9]}],
+    ["So write the number where the jump lands.", {"+": 1}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the next 3 numbers, and the way we count.",
+  "steps": [
+   "−22 to −24 is 2 less. −24 to −26 is 2 less.",
+   "The numbers get smaller each time.",
+   "Take away 2 from −26. Do it 3 times.",
+   "So −26 − 2 = −28, −28 − 2 = −30 and −30 − 2 = −32. We count backwards."
+  ],
+  "why": "Below 0, a number farther from 0 is smaller. −24 is less than −22.",
+  "say": [
+   "The step is 2.",
+   "The numbers get smaller.",
+   "We count backwards."
+  ],
+  "answer": "The next numbers are −28, −30 and −32. We count backwards.",
+  "pic": {
+   "fp": "13395vt",
+   "make": [
+    ["Lay a number line on the floor. Stand on −22.", {"k": "line", "lo": -34, "hi": -20, "step": 1, "lab": [-34, -26, -24, -22, -20], "pts": [[-22, "start", "r"]]}],
+    ["Walk to −24. How many steps is it? Which way do you walk?", {"+": 1, "pts": [[-24, "now", "r"]], "jumps": [[-22, -24, "?"]]}],
+    ["Walk to −26. It is the same number of steps, the same way.", {"+": 1, "pts": [[-26, "now", "r"]], "jumps": [[-22, -24, "2"], [-24, -26, "2"]]}],
+    ["Walk 3 more times like this. Say each number you stand on.", {"+": 1, "jumps": [], "pts": [[-26, "now", "r"]], "lab": 2, "hide": [-28, -30, -32]}]
+   ],
+   "see": [
+    ["Draw the line. From −22 to −24 is 2 back. From −24 to −26 is 2 back.", {"k": "line", "lo": -34, "hi": -20, "step": 1, "lab": [-34, -26, -24, -22, -20], "jumps": [[-22, -24, "−2"], [-24, -26, "−2"]]}],
+    ["The numbers move away from 0, to the left. Are they getting smaller or bigger?", {"+": 1, "pts": [[-26, null]]}],
+    ["Jump 2 back from −26, three times.", {"+": 1, "pts": [], "jumps": [[-22, -24, "−2"], [-24, -26, "−2"], [-26, -28, "−2"], [-28, -30, "−2"], [-30, -32, "−2"]], "ask": [-28, -30, -32]}],
+    ["So write the 3 numbers. Circle forwards or backwards.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "line", "lo": -34, "hi": -20, "step": 1, "lab": [-34, -26, -24, -22, -20], "jumps": [[-22, -24, "−2"], [-24, -26, "−2"]]},
+    {"k": "line", "lo": -34, "hi": -20, "step": 1, "lab": [-34, -26, -24, -22, -20], "jumps": [[-22, -24, "−2"], [-24, -26, "−2"]], "pts": [[-26, null]]},
+    {"k": "line", "lo": -34, "hi": -20, "step": 1, "lab": [-34, -26, -24, -22, -20], "jumps": [[-22, -24, "−2"], [-24, -26, "−2"], [-26, -28, "−2"], [-28, -30, "−2"], [-30, -32, "−2"]], "pts": [], "ask": [-28, -30, -32]},
+    [{"k": "line", "lo": -34, "hi": -20, "step": 1, "lab": [-34, -32, -30, -28, -26, -24, -22, -20], "jumps": [[-22, -24, "−2"], [-24, -26, "−2"], [-26, -28, "−2"], [-28, -30, "−2"], [-30, -32, "−2"]], "pts": [[-28, "", "b"], [-30, "", "b"], [-32, "", "b"]], "ring": [-28, -30, -32]}, {"k": "cards", "items": ["forwards", "backwards"], "now": [1]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: does −7, −4, −1, 2, 5 count forwards in 3s?",
+  "steps": [
+   "−7 + 3 = −4. −4 + 3 = −1.",
+   "−1 + 3 = 2. This jump goes over 0.",
+   "2 + 3 = 5.",
+   "Every jump is 3 forwards.",
+   "So circle True."
+  ],
+  "why": "0 is a number on the line too. The jump over 0 is still 3.",
+  "say": [
+   "Each jump is 3.",
+   "The numbers get bigger.",
+   "It is true."
+  ],
+  "answer": "True. The numbers go up by 3 each time, through 0.",
+  "pic": {
+   "fp": "yol7e4",
+   "make": [
+    ["Lay a number line on the floor. Stand on −7.", {"k": "line", "lo": -8, "hi": 6, "step": 1, "pts": [[-7, "start"]]}],
+    ["Walk to −4. Count your steps. Do you walk forwards or backwards?", {"+": 1, "pts": [[-4, "now"]], "jumps": [[-7, -4, "?"]]}],
+    ["Walk to −1, 2 and 5. Count the steps each time.", {"+": 1, "pts": [[5, "now"]], "jumps": [[-7, -4, "?"], [-4, -1, "?"], [-1, 2, "?"], [2, 5, "?"]]}]
+   ],
+   "see": [
+    ["Mark the 5 numbers on a line: −7, −4, −1, 2, 5.", {"k": "line", "lo": -8, "hi": 6, "step": 1, "pts": [[-7, null], [-4, null], [-1, null], [2, null], [5, null]]}],
+    ["Jump from −7 to −4. It is 3 to the right.", {"+": 1, "jumps": [[-7, -4, "+3"]]}],
+    ["Jump to −1, then over 0 to 2, then to 5. Count each jump.", {"+": 1, "jumps": [[-7, -4, "+3"], [-4, -1, "+3"], [-1, 2, "+3"], [2, 5, "+3"]]}],
+    ["So ask: is every jump 3, and is every jump forwards? Circle True or False.", {"+": 1}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the number that comes after 9, 5, 1.",
+  "steps": [
+   "9 to 5 is 4 back. 5 to 1 is 4 back.",
+   "The step is 4 back.",
+   "1 − 1 = 0. There are 3 more to jump.",
+   "So 0 − 3 = −3. Circle b) −3."
+  ],
+  "why": "The step stays 4 when we go past 0: 1 back to 0, then 3 more.",
+  "say": [
+   "The step is 4 back.",
+   "1 back to 0.",
+   "3 more is −3."
+  ],
+  "answer": "b) −3 comes next.",
+  "pic": {
+   "fp": "1sw72gt",
+   "make": [
+    ["Lay a number line on the floor. Stand on 9.", {"k": "line", "lo": -5, "hi": 10, "step": 1, "lab": [-5, 0, 1, 5, 9], "pts": [[9, "start"]]}],
+    ["Walk back to 5. Count the steps: 4.", {"+": 1, "pts": [[5, "now"]], "jumps": [[9, 5, "4"]]}],
+    ["Walk back to 1. Count the steps: 4 again.", {"+": 1, "pts": [[1, "now"]], "jumps": [[9, 5, "4"], [5, 1, "4"]]}],
+    ["Take 4 steps back from 1. Walk past 0. Look at the number under your feet.", {"+": 1, "pts": [[1, "now"]]}]
+   ],
+   "see": [
+    ["Draw 9, 5, 1 on a line. Each jump is 4 back.", {"k": "line", "lo": -5, "hi": 10, "step": 1, "lab": [-5, 0, 1, 5, 9], "jumps": [[9, 5, "−4"], [5, 1, "−4"]]}],
+    ["4 back from 1: first jump 1 back to 0. There are 3 more to jump.", {"+": 1, "jumps": [[9, 5, "−4"], [5, 1, "−4"], [1, 0, "−1"]]}],
+    ["Jump 3 more back from 0. Count the marks.", {"+": 1, "jumps": [[9, 5, "−4"], [5, 1, "−4"], [1, 0, "−1"], [0, -3, "−3"]], "ask": [-3]}],
+    ["So circle the choice where the jump lands.", [{"k": "line", "lo": -5, "hi": 10, "step": 1, "lab": [-5, 0, 1, 5, 9], "jumps": [[9, 5, "−4"], [5, 1, "−4"], [1, 0, "−1"], [0, -3, "−3"]], "ask": [-3]}, {"k": "cards", "items": ["a) −1", "b) −3", "c) 3", "d) −4"]}]]
+   ]
+  },
+  "fill": ["−3"]
+ },
+ "youdo-5": {
+  "goal": "We find: the numbers we say when we count back in 5s from 15.",
+  "steps": [
+   "15 − 5 = 10. 10 − 5 = 5. 5 − 5 = 0.",
+   "0 − 5 = −5. −5 − 5 = −10.",
+   "−3 and 1 are not in the count.",
+   "So circle 10, −5 and −10."
+  ],
+  "why": "Every step is 5, also below 0.",
+  "say": [
+   "We count back in 5s.",
+   "15, 10, 5, 0.",
+   "Then −5, −10."
+  ],
+  "answer": "We say 10, −5 and −10.",
+  "pic": {
+   "fp": "o53xha",
+   "make": [
+    ["Lay a number line on the floor. Stand on 15.", {"k": "line", "lo": -12, "hi": 16, "step": 1, "lab": [-10, -5, 0, 5, 10, 15], "pts": [[15, "start"]]}],
+    ["Take 5 steps back. Say the number you stand on. Do it again and again to 0.", {"+": 1, "pts": [[0, "now"]], "jumps": [[15, 10, "5"], [10, 5, "5"], [5, 0, "5"]]}],
+    ["Walk past 0. Take 5 steps back, two more times. Say each number.", {"+": 1, "pts": [[-10, "now"]], "jumps": [[15, 10, "5"], [10, 5, "5"], [5, 0, "5"], [0, -5, "5"], [-5, -10, "5"]]}]
+   ],
+   "see": [
+    ["Start at 15. Jump 5 back at a time until you land on 0.", {"k": "line", "lo": -12, "hi": 16, "step": 1, "lab": [-10, -5, 0, 5, 10, 15], "jumps": [[15, 10, "−5"], [10, 5, "−5"], [5, 0, "−5"]]}],
+    ["Jump 5 back from 0. Then jump 5 back again.", {"+": 1, "jumps": [[15, 10, "−5"], [10, 5, "−5"], [5, 0, "−5"], [0, -5, "−5"], [-5, -10, "−5"]]}],
+    ["Find −3 and 1 on the line. Does a jump land on them?", {"+": 1, "pts": [[-3, "−3", "p"], [1, "1", "p"]], "jumps": [[15, 10, "−5"], [10, 5, "−5"], [5, 0, "−5"], [0, -5, ""], [-5, -10, "−5"]]}],
+    ["So circle every number where a jump lands.", [{"k": "line", "lo": -12, "hi": 16, "step": 1, "lab": [-10, -5, 0, 5, 10, 15], "jumps": [[15, 10, "−5"], [10, 5, "−5"], [5, 0, "−5"], [0, -5, "−5"], [-5, -10, "−5"]]}, {"k": "cards", "items": ["10", "−5", "−3", "−10", "1"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: Tariq's mistake and the correct count.",
+  "steps": [
+   "Tariq counts back in 4s: 9 − 4 = 5 and 5 − 4 = 1.",
+   "1 to −1 is only 2 back, not 4. That is the mistake.",
+   "Go back to 1. Jump 4 back, then 4 back again.",
+   "So 1 − 4 = −3 and −3 − 4 = −7. The correct count is 9, 5, 1, −3, −7, because every jump is 4."
+  ],
+  "why": "Tariq used the same digits with a minus sign. The jump past 0 must still be 4.",
+  "say": [
+   "Tariq jumped only 2.",
+   "Every jump is 4 back.",
+   "1 − 4 = −3."
+  ],
+  "answer": "The correct count is 9, 5, 1, −3, −7. From 1 to −1 is only 2, but every jump must be 4.",
+  "pic": {
+   "fp": "1ja9ibp",
+   "make": [
+    ["Lay a number line on the floor. Walk Tariq's count. Stand on 9, then 5, then 1.", {"k": "line", "lo": -7, "hi": 9, "step": 1, "lab": [-5, -1, 0, 1, 5, 9], "pts": [[1, "now"]], "jumps": [[9, 5, "4"], [5, 1, "4"]]}],
+    ["Tariq says −1 next. Walk from 1 to −1. Count your steps.", {"+": 1, "pts": [[-1, "now"]], "jumps": [[9, 5, "4"], [5, 1, "4"], [1, -1, "?"]]}],
+    ["Go back to 1. Take 4 steps back. Look at the number under your feet.", {"+": 1, "pts": [[1, "now"]], "jumps": []}]
+   ],
+   "see": [
+    ["Draw Tariq's count. 9 to 5 is 4 back. 5 to 1 is 4 back. That is right.", {"k": "line", "lo": -7, "hi": 9, "step": 1, "lab": [-5, -1, 0, 1, 5, 9], "jumps": [[9, 5, "−4"], [5, 1, "−4"]]}],
+    ["Tariq's next jump is from 1 to −1. It is only 2 back. That is the mistake.", {"+": 1, "jumps": [[9, 5, "−4"], [5, 1, "−4"], [1, -1, "−2", "b"]]}],
+    ["Make it right. Jump 4 back from 1: 1 to 0, then 3 more.", {"+": 1, "jumps": [[9, 5, "−4"], [5, 1, "−4"], [1, 0, "−1"], [0, -3, "−3"]], "ask": [-3], "lab": [0, 1, 5, 9]}],
+    ["Jump 4 back again.", {"+": 1, "jumps": [[9, 5, "−4"], [5, 1, "−4"], [1, -3, "−4"], [-3, -7, "−4"]], "ask": [-3, -7]}],
+    ["So write the 2 numbers. Tell which jump of Tariq's is the wrong size.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "line", "lo": -7, "hi": 9, "step": 1, "lab": [-5, -1, 0, 1, 5, 9], "jumps": [[9, 5, "−4"], [5, 1, "−4"]]},
+    {"k": "line", "lo": -7, "hi": 9, "step": 1, "lab": [-5, -1, 0, 1, 5, 9], "jumps": [[9, 5, "−4"], [5, 1, "−4"], [1, -1, "−2", "b"]]},
+    {"k": "line", "lo": -7, "hi": 9, "step": 1, "lab": [0, 1, 5, 9], "jumps": [[9, 5, "−4"], [5, 1, "−4"], [1, -3, "−4"], [-3, -7, "−4"]], "ask": [-3, -7]},
+    {"k": "line", "lo": -7, "hi": 9, "step": 1, "lab": [-7, -3, 0, 1, 5, 9], "jumps": [[9, 5, "−4"], [5, 1, "−4"], [1, -3, "−4"], [-3, -7, "−4"]], "pts": [[-3, null, "b"], [-7, null, "b"]]}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why Jassim splits 5, and the next 2 numbers.",
+  "steps": [
+   "2 is 2 away from 0: 2 − 2 = 0.",
+   "5 is 2 and 3. There are 3 more to jump.",
+   "After that, jump 5 back again.",
+   "So 0 − 3 = −3 and −3 − 5 = −8. The numbers are −3 and −8, because 2 takes Jassim to 0 first."
+  ],
+  "why": "It is easy to jump to 0 first, then jump the rest.",
+  "say": [
+   "2 back to 0.",
+   "3 more is −3.",
+   "5 more back is −8."
+  ],
+  "answer": "The next 2 numbers are −3 and −8. Jassim jumps 2 to get to 0, then 3 more to get to −3.",
+  "pic": {
+   "fp": "195fyxh",
+   "make": [
+    ["Take 5 cubes. They are the jump of 5. Split them into 2 and 3.", {"k": "arr", "r": 1, "c": 5, "as": "cube", "cuts": [2]}],
+    ["Stand on 2 on a floor number line. Walk 2 steps back. You are on 0.", {"k": "line", "lo": -10, "hi": 4, "step": 1, "lab": [-10, -5, 0, 2], "pts": [[0, "now"]], "jumps": [[2, 0, "2"]]}],
+    ["Walk the other 3 steps back. Look at the number under your feet.", {"+": 1, "pts": [[0, "now"]], "jumps": [[2, 0, "2"], [0, -3, "3"]], "ask": [-3]}]
+   ],
+   "see": [
+    ["Mark 2 and 0. How far is 2 from 0?", {"k": "line", "lo": -10, "hi": 4, "step": 1, "lab": [-10, -5, 0, 2], "pts": [[2, null], [0, null]], "jumps": [[2, 0, "?"]]}],
+    ["It is 2. That is why Jassim takes 2 first: the jump lands on 0.", {"+": 1, "pts": [], "jumps": [[2, 0, "−2"]]}],
+    ["5 is 2 and 3. Jump the other 3 back from 0.", {"+": 1, "jumps": [[2, 0, "−2"], [0, -3, "−3"]], "ask": [-3]}],
+    ["Now jump a full 5 back.", {"+": 1, "jumps": [[2, 0, "−2"], [0, -3, "−3"], [-3, -8, "−5"]], "ask": [-3, -8]}],
+    ["So write the 2 numbers. Tell why Jassim jumps to 0 first.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "line", "lo": -10, "hi": 4, "step": 1, "lab": [-10, -5, 0, 2], "pts": [], "jumps": [[2, 0, "−2"]]},
+    {"k": "line", "lo": -10, "hi": 4, "step": 1, "lab": [-10, -5, 0, 2], "pts": [], "jumps": [[2, 0, "−2"], [0, -3, "−3"]], "ask": [-3]},
+    {"k": "line", "lo": -10, "hi": 4, "step": 1, "lab": [-10, -5, 0, 2], "pts": [], "jumps": [[2, 0, "−2"], [0, -3, "−3"], [-3, -8, "−5"]], "ask": [-3, -8]},
+    {"k": "line", "lo": -10, "hi": 4, "step": 1, "lab": [-8, -3, 0, 2], "pts": [[-3, null, "b"], [-8, null, "b"]], "jumps": [[2, 0, "−2"], [0, -3, "−3"], [-3, -8, "−5"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many minutes until the diver is at 0 m.",
+  "steps": [
+   "Start at −15. The diver goes up 3 m each minute.",
+   "Count on in 3s: −12, −9, −6, −3, 0.",
+   "From −15 to 0 is 15 m. Each jump is 3 m.",
+   "So 15 ÷ 3 = 5. The diver needs 5 minutes."
+  ],
+  "why": "Each jump of 3 m is 1 minute. Count the jumps to 0.",
+  "say": [
+   "Start at −15.",
+   "Count on in 3s to 0.",
+   "5 jumps is 5 minutes."
+  ],
+  "answer": "The diver is at 0 m after 5 minutes.",
+  "pic": {
+   "fp": "11nj5r3",
+   "make": [
+    ["Put cards from −15 to 0 on the wall, going up. Put a counter at −15.", {"k": "line", "lo": -15, "hi": 0, "step": 3, "vert": true, "jumps": [], "pts": [[-15, "diver", "r"]]}],
+    ["Move the counter up 3 m to −12. Put 1 cube on the table for 1 minute.", [{"k": "line", "lo": -15, "hi": 0, "step": 3, "vert": true, "jumps": [[-15, -12, "+ 3 m"]], "pts": [[-12, "diver", "r"]]}, {"k": "arr", "r": 1, "c": 1, "as": "cube", "top": "cubes for minutes"}]],
+    ["Move up 3 m again. Put 1 more cube. Go on to 0. Count your cubes.", [{"k": "line", "lo": -15, "hi": 0, "step": 3, "vert": true, "jumps": [[-15, -12, "+ 3 m"], [-12, -9, "+ 3 m"]], "pts": [[-9, "diver", "r"]]}, {"k": "arr", "r": 1, "c": 2, "as": "cube", "top": "cubes for minutes"}]]
+   ],
+   "see": [
+    ["Read the story two times. Point to the diver at −15 m.", {"k": "own", "marks": [["ring", -10, 6, 94, 40]], "crop": [-16, 0, 396, 160]}],
+    ["Look for 0. The diver must go up to 0 m.", {"k": "own", "marks": [["ring", 324, 122, 38, 34]]}],
+    ["In 1 minute the diver goes up 3 m: from −15 to −12.", {"k": "own", "marks": [["path", "M41.0,92 Q68.6,64 96.2,92", "r"], ["t", 71.6, 62, "+ 3", "r", 22]]}],
+    ["Make the same jump again and again to 0.", {"k": "own", "marks": [["path", "M41.0,92 Q68.6,64 96.2,92", "r"], ["t", 71.6, 62, "+ 3", "r", 22], ["path", "M102.2,92 Q129.8,64 157.4,92", "r"], ["t", 132.8, 62, "+ 3", "r", 22], ["path", "M163.4,92 Q191.0,64 218.60000000000002,92", "r"], ["t", 194.0, 62, "+ 3", "r", 22], ["path", "M224.60000000000002,92 Q252.20000000000002,64 279.8,92", "r"], ["t", 255.20000000000002, 62, "+ 3", "r", 22], ["path", "M285.8,92 Q313.4,64 341.0,92", "r"], ["t", 316.4, 62, "+ 3", "r", 22]]}],
+    ["So count the jumps: 1, 2, ... Each jump is 1 minute. Write the number.", {"k": "own", "marks": [["path", "M41.0,92 Q68.6,64 96.2,92", "r"], ["t", 71.6, 62, "1", "r", 22], ["path", "M102.2,92 Q129.8,64 157.4,92", "r"], ["t", 132.8, 62, "2", "r", 22], ["path", "M163.4,92 Q191.0,64 218.60000000000002,92", "r"], ["t", 194.0, 62, "", "r", 22], ["path", "M224.60000000000002,92 Q252.20000000000002,64 279.8,92", "r"], ["t", 255.20000000000002, 62, "", "r", 22], ["path", "M285.8,92 Q313.4,64 341.0,92", "r"], ["t", 316.4, 62, "", "r", 22]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M41.0,92 Q68.6,64 96.2,92", "r"], ["t", 71.6, 62, "+ 3", "r", 22]]},
+    {"k": "own", "marks": [["path", "M41.0,92 Q68.6,64 96.2,92", "r"], ["t", 71.6, 62, "+ 3", "r", 22], ["path", "M102.2,92 Q129.8,64 157.4,92", "r"], ["t", 132.8, 62, "+ 3", "r", 22], ["path", "M163.4,92 Q191.0,64 218.60000000000002,92", "r"], ["t", 194.0, 62, "+ 3", "r", 22], ["path", "M224.60000000000002,92 Q252.20000000000002,64 279.8,92", "r"], ["t", 255.20000000000002, 62, "+ 3", "r", 22], ["path", "M285.8,92 Q313.4,64 341.0,92", "r"], ["t", 316.4, 62, "+ 3", "r", 22]]},
+    {"k": "own", "marks": [["path", "M41.0,92 Q68.6,64 96.2,92", "r"], ["t", 71.6, 62, "+ 3", "r", 22], ["path", "M102.2,92 Q129.8,64 157.4,92", "r"], ["t", 132.8, 62, "+ 3", "r", 22], ["path", "M163.4,92 Q191.0,64 218.60000000000002,92", "r"], ["t", 194.0, 62, "+ 3", "r", 22], ["path", "M224.60000000000002,92 Q252.20000000000002,64 279.8,92", "r"], ["t", 255.20000000000002, 62, "+ 3", "r", 22], ["path", "M285.8,92 Q313.4,64 341.0,92", "r"], ["t", 316.4, 62, "+ 3", "r", 22]]},
+    {"k": "own", "marks": [["path", "M41.0,92 Q68.6,64 96.2,92", "r"], ["t", 71.6, 62, "1", "b", 22], ["path", "M102.2,92 Q129.8,64 157.4,92", "r"], ["t", 132.8, 62, "2", "b", 22], ["path", "M163.4,92 Q191.0,64 218.60000000000002,92", "r"], ["t", 194.0, 62, "3", "b", 22], ["path", "M224.60000000000002,92 Q252.20000000000002,64 279.8,92", "r"], ["t", 255.20000000000002, 62, "4", "b", 22], ["path", "M285.8,92 Q313.4,64 341.0,92", "r"], ["t", 316.4, 62, "5", "b", 22]]}
+   ]
+  }
  }
 }

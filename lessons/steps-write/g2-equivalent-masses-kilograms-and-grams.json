@@ -122,7 +122,8 @@
    "The missing part is 600 g."
   ],
   "answer": "400 g + 600 g = 1 kg.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[400, "400 g", "r"], [600, "?", "w", "d"]], "top": "1 kg = 1,000 g"}]}, {"k": "line", "lo": 400, "hi": 1000, "step": 100, "lab": 100, "u": "", "jumps": [[400, 500, "+100"], [500, 600, "+100"], [600, 700, "+100"], [700, 800, "+100"], [800, 900, "+100"], [900, 1000, "+100"]]}, [{"k": "bar", "rows": [{"parts": [[400, "400 g", "r"], [600, "600 g", "b"]], "top": "1 kg = 1,000 g"}]}, {"k": "eq", "rows": ["400 g + 600 g = 1 kg"]}]]
  },
  "youdo-2": {
   "goal": "We find: 400 g + ? g = 1 kg.",
@@ -197,7 +198,26 @@
    "They make 1,000 g.",
    "Circle Yes."
   ],
-  "answer": "500 + 200 + 200 + 100 = 1,000. Circle Yes."
+  "answer": "500 + 200 + 200 + 100 = 1,000. Circle Yes.",
+  "pic": {
+   "fp": "t2olzj",
+   "make": [
+    ["Put 1 kg on the left side of the balance.", {"k": "bal", "l": ["1 kg"], "r": [], "tilt": "l"}],
+    ["Put 500 g and 200 g on the right side. The left side is still heavier.", {"k": "bal", "l": ["1 kg"], "r": ["500 g", "200 g"], "tilt": "l"}],
+    ["Add the other 200 g. The left side is still heavier.", {"k": "bal", "l": ["1 kg"], "r": ["500 g", "200 g", "200 g"], "tilt": "l"}],
+    ["Now add the last weight, 100 g. Is the balance level?", [{"k": "bal", "l": ["1 kg"], "r": ["500 g", "200 g", "200 g"], "tilt": "l"}, {"k": "cards", "items": [["100 g", "last weight"]]}]]
+   ],
+   "see": [
+    ["Look at the 4 weights. Read them: 500 g, 200 g, 200 g, 100 g.", {"k": "own"}],
+    ["1 kg is 1,000 g. Add the first 2 weights: 500 + 200 = ?", [{"k": "own", "marks": [["ring", 2, 2, 296, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [200, "200 g", "r"], [300, "?", "e"]]]]], ["eq", "500 + 200 = [?]", 32]]}]],
+    ["500 + 200 = 700. The first 2 weights are 700 g.", [{"k": "own", "marks": [["ring", 2, 2, 296, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [200, "200 g", "r"], [300, "?", "e"]]]]], ["eq", "500 + 200 = 700", 32]]}]],
+    ["Add the next weight: 700 + 200 = ?", [{"k": "own", "marks": [["ring", 322, 2, 136, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [200, "200 g", "r"], [200, "200 g", "r"], [100, "?", "e"]]]]], ["eq", "700 + 200 = [?]", 32]]}]],
+    ["700 + 200 = 900. The 3 weights are 900 g.", [{"k": "own", "marks": [["ring", 322, 2, 136, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [200, "200 g", "r"], [200, "200 g", "r"], [100, "?", "e"]]]]], ["eq", "700 + 200 = 900", 32]]}]],
+    ["Look at the last weight. It is 100 g. Will it fill the gap?", [{"k": "own", "marks": [["ring", 482, 2, 136, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [200, "200 g", "r"], [200, "200 g", "r"], [100, "?", "e"]]]]], ["eq", "900 + 100 = [?]", 32]]}]],
+    ["So add 100 to 900. Write the total. Is it the same as 1 kg? Circle Yes or No.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [200, "200 g", "r"], [200, "200 g", "r"], [100, "?", "e"]]]]], ["opt", ["Yes", "No"], {"per": 2}]]}]]
+   ]
+  },
+  "fill": ["100"]
  },
  "wedo-3": {
   "goal": "We decide: is 1,000 kg = 1 g true?",
@@ -228,7 +248,25 @@
    "500 g more."
   ],
   "answer": "500 g more make 1 kg.",
-  "note": "The numbers are only in the picture; taken from the guide and key."
+  "note": "The numbers are only in the picture; taken from the guide and key.",
+  "pic": {
+   "fp": "1rq7dv9",
+   "make": [
+    ["Put the first 200 g weight on the scale. Read the scale.", {"k": "dial", "max": 1000, "step": 50, "lab": 100, "val": 200, "unit": "g"}],
+    ["It shows 200 g. Add the other 200 g weight. Read the scale.", {"k": "dial", "max": 1000, "step": 50, "lab": 100, "val": 400, "unit": "g"}],
+    ["It shows 400 g. Add the 100 g weight. Read the scale.", {"k": "dial", "max": 1000, "step": 50, "lab": 100, "val": 500, "unit": "g"}],
+    ["It shows 500 g. Add 100 g weights. Stop at 1,000 g, the top. How many grams did you add?", [{"k": "dial", "max": 1000, "step": 50, "lab": 100, "val": 500, "unit": "g"}, {"k": "cards", "items": [["100 g", "1 more"], ["100 g", "1 more"], ["?", "go on"]]}]]
+   ],
+   "see": [
+    ["Look at the 3 weights. Read them: 200 g, 200 g, 100 g.", {"k": "own"}],
+    ["Add the first 2 weights: 200 + 200 = ?", [{"k": "own", "marks": [["ring", 2, 2, 316, 133]], "h": 140}, {"k": "bar", "rows": [{"lab": "1 kg", "parts": [[1000, "1,000 g", "b"]]}, {"lab": "weights", "parts": [[200, "200 g", "o"], [200, "200 g", "o"], [600, "?", "w", "d"]], "under": [[0, 1, "?"]]}]}]],
+    ["200 + 200 = 400. The first 2 weights are 400 g.", [{"k": "own", "marks": [["ring", 2, 2, 316, 133]], "h": 140}, {"k": "bar", "rows": [{"lab": "1 kg", "parts": [[1000, "1,000 g", "b"]]}, {"lab": "weights", "parts": [[200, "200 g", "o"], [200, "200 g", "o"], [600, "?", "w", "d"]], "under": [[0, 1, "400 g"]]}]}]],
+    ["Add the last weight: 400 + 100 = ?", [{"k": "own", "marks": [["ring", 362, 2, 136, 133]], "h": 140}, {"k": "bar", "rows": [{"lab": "1 kg", "parts": [[1000, "1,000 g", "b"]]}, {"lab": "weights", "parts": [[200, "200 g", "o"], [200, "200 g", "o"], [100, "100 g", "o"], [500, "?", "w", "d"]], "under": [[0, 2, "?"]]}]}]],
+    ["400 + 100 = 500. The 3 weights are 500 g.", [{"k": "own", "marks": [["ring", 362, 2, 136, 133]], "h": 140}, {"k": "bar", "rows": [{"lab": "1 kg", "parts": [[1000, "1,000 g", "b"]]}, {"lab": "weights", "parts": [[200, "200 g", "o"], [200, "200 g", "o"], [100, "100 g", "o"], [500, "?", "w", "d"]], "under": [[0, 2, "500 g"]]}]}]],
+    ["So count on from 500 g to 1,000 g. Write how many more grams.", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "u": " g", "lab": [0, 500, 1000], "jumps": [[0, 500, "weights"], [500, 1000, "?"]]}]]
+   ]
+  },
+  "fill": ["500"]
  },
  "youdo-6": {
   "goal": "We find: how many more grams make 1 kg.",
@@ -245,7 +283,22 @@
    "250 g more."
   ],
   "answer": "250 g more make 1 kg.",
-  "note": "The numbers are only in the picture; taken from the guide and key."
+  "note": "The numbers are only in the picture; taken from the guide and key.",
+  "pic": {
+   "fp": "1rq7dv9",
+   "make": [
+    ["Put rice on a scale. Stop at 750 g.", {"k": "dial", "max": 1000, "step": 50, "lab": 100, "val": 750, "unit": "g"}],
+    ["Add 50 g more. Now the scale shows 800 g.", {"k": "dial", "max": 1000, "step": 50, "lab": 100, "val": 800, "unit": "g"}],
+    ["Add 100 g at a time. The top is 1,000 g. Stop there. How many grams did you add?", [{"k": "dial", "max": 1000, "step": 50, "lab": 100, "val": 800, "unit": "g"}, {"k": "cards", "items": [["50 g", "first"], ["100 g", "1 more"], ["?", "go on"]]}]]
+   ],
+   "see": [
+    ["Look at the scale. The needle is halfway from 700 to 800. It is 750 g.", {"k": "own", "marks": [["ring", 25, 144, 27, 20]]}],
+    ["1 kg is 1,000 g. Jump from 750 g to 800 g. It is 50 g.", [{"k": "own", "marks": [["ring", 25, 144, 27, 20]], "h": 170}, {"k": "line", "lo": 700, "hi": 1000, "step": 50, "lab": [750, 800, 1000], "jumps": [[750, 800, "50 g"]]}]],
+    ["Jump from 800 g to 1,000 g. It is 200 g.", [{"k": "own", "marks": [["ring", 116, 64, 36, 34]], "h": 170}, {"k": "line", "lo": 700, "hi": 1000, "step": 50, "lab": [750, 800, 1000], "jumps": [[750, 800, "50 g"], [800, 1000, "200 g"]]}]],
+    ["So add the 2 jumps. Write how many more grams.", [{"k": "own", "marks": [["ring", 25, 144, 27, 20]], "h": 170}, {"k": "line", "lo": 700, "hi": 1000, "step": 50, "lab": [750, 800, 1000], "jumps": [[750, 800, "50 g"], [800, 1000, "200 g"], [750, 1000, "?", "b"]]}]]
+   ]
+  },
+  "fill": ["250"]
  },
  "youdo-1": {
   "goal": "We decide: do the weights make 1 kg?",
@@ -261,15 +314,29 @@
    "Circle Yes."
   ],
   "answer": "500 + 500 = 1,000 g. Circle Yes.",
-  "note": "The numbers are only in the picture; taken from the guide and key."
+  "note": "The numbers are only in the picture; taken from the guide and key.",
+  "pic": {
+   "fp": "1kjobur",
+   "make": [
+    ["Put 1 kg on the left side of the balance.", {"k": "bal", "l": ["1 kg"], "r": [], "tilt": "l"}],
+    ["Put one 500 g weight on the right side. The left side is still heavier.", {"k": "bal", "l": ["1 kg"], "r": ["500 g"], "tilt": "l"}],
+    ["Now add the other 500 g weight. Is the balance level?", [{"k": "bal", "l": ["1 kg"], "r": ["500 g"], "tilt": "l"}, {"k": "cards", "items": [["500 g", "last weight"]]}]]
+   ],
+   "see": [
+    ["Look at the 2 weights. Read them: 500 g and 500 g.", {"k": "own"}],
+    ["1 kg is 1,000 g. The first weight is 500 g. There is a gap.", [{"k": "own", "marks": [["ring", 2, 2, 136, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [500, "?", "e"]]]]]]}]],
+    ["So add the other 500 g. Is it the same as 1 kg? Circle Yes or No.", [{"k": "own", "marks": [["ring", 182, 2, 136, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [500, "?", "e"]]]]], ["opt", ["Yes", "No"], {"per": 2}]]}]]
+   ]
+  },
+  "fill": ["500 g"]
  },
  "youdo-4": {
   "goal": "We decide: which make 1 kg?",
   "steps": [
-   "1 kg = 1,000 g.",
-   "a) 500 + 500 = 1,000. Yes.",
+   "1 kg = 1,000 g. a) 500 + 500 = 1,000. Yes.",
    "b) 700 + 200 = 900. No.",
-   "c) 250 + 750 = 1,000. Yes. d) 600 + 300 = 900. No.",
+   "c) 250 + 750 = 1,000. Yes.",
+   "d) 600 + 300 = 900. No.",
    "So circle a) and c)."
   ],
   "why": "Only a) and c) make 1,000 g.",
@@ -278,12 +345,13 @@
    "Add each pair.",
    "Circle a) and c)."
   ],
-  "answer": "Circle a) and c). They make 1,000 g."
+  "answer": "Circle a) and c). They make 1,000 g.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 500, "+500", 0], [500, 1000, "+500", 1]]}], ["eq", "500 + 500 = 1,000", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 700, "+700", 0], [700, 900, "+200", 1]]}], ["eq", "700 + 200 = 900", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 250, "+250", 0], [250, 1000, "+750", 1]]}], ["eq", "250 + 750 = 1,000", 34]]}, {"k": "gk", "p": [["nl", 0, 1000, 100, {"m": {}, "l": [0, 200, 400, 600, 800, 1000], "j": [[0, 600, "+600", 0], [600, 900, "+300", 1]]}], ["eq", "600 + 300 = 900", 34]]}, {"k": "gk", "p": [["opt", [["a) 500 g + 500 g", "now"], "b) 700 g + 200 g", ["c) 250 g + 750 g", "now"], "d) 600 g + 300 g"], {"per": 2}]]}]
  },
  "youdo-5": {
   "goal": "We find: the mass equal to 1/4 kg.",
   "steps": [
-   "1 kg = 1,000 g.",
+   "1 kg = 1,000 g. 1/4 kg is 1 of 4 equal parts.",
    "Halve 1,000: 500. Halve 500 again.",
    "So 1/4 kg = 250 g. Circle b) 250 g."
   ],
@@ -293,14 +361,15 @@
    "Halve, then halve again.",
    "Circle 250 g."
   ],
-  "answer": "1/4 kg = 250 g. Circle b) 250 g."
+  "answer": "1/4 kg = 250 g. Circle b) 250 g.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 25 g", "b) 250 g", "c) 400 g", "d) 4 g"], {"per": 2}]]}, 0, 1, {"k": "gk", "p": [["bar", [["", [[250, "250", "r"], [250, "250", "e"], [250, "250", "e"], [250, "250", "e"]]]], {"top": "1,000 g"}], ["opt", ["a) 25 g", ["b) 250 g", "now"], "c) 400 g", "d) 4 g"], {"per": 2}]]}]
  },
  "youdo-7": {
   "goal": "We find: how many more grams make 1 kg.",
   "steps": [
    "Noor has 300 + 450 = 750 g.",
-   "1 kg = 1,000 g. Jump 50 to 800.",
-   "Jump 200 from 800 to 1,000.",
+   "1 kg = 1,000 g. Start at 750. Jump 50 to 800.",
+   "Jump 200 from 800 to 1,000. Add the 2 jumps.",
    "So 250 g more make 1 kg."
   ],
   "why": "750 + 250 = 1,000 g. Check: 1,000 − 750 = 250.",
@@ -309,7 +378,8 @@
    "Count on to 1,000.",
    "250 g more."
   ],
-  "answer": "250 g more make 1 kg."
+  "answer": "250 g more make 1 kg.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[300, "300", "r"], [450, "450", "b"]]]], {"top": "750 g"}]]}, {"k": "gk", "p": [["nl", 700, 1000, 50, {"m": {"750": "r", "800": "k"}, "l": [700, 1000], "j": [[750, 800, "+50", 1]]}]]}, {"k": "gk", "p": [["nl", 700, 1000, 50, {"m": {"750": "r", "800": "k", "1000": "b"}, "l": [700, 1000], "j": [[750, 800, "+50", 0], [800, 1000, "+200", 1]]}], ["eq", "50 + 200 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[300, "300", "r"], [450, "450", "b"], [250, "250", "y"]]]], {"top": "1,000 g"}]]}]
  },
  "warm-0": {
   "goal": "We find: 2 × 8 = ?",
@@ -356,5 +426,62 @@
    "The mass is 600 g."
   ],
   "answer": "600"
+ },
+ "pre-2": {
+  "goal": "We find: the next number when we count in 100s.",
+  "steps": [
+   "700 + 100 = 800. 800 + 100 = 900.",
+   "Each number is 1 hundred more.",
+   "So 900 + 100 = 1,000. Write 1,000."
+  ],
+  "why": "10 hundreds make 1,000.",
+  "say": [
+   "Count in 100s.",
+   "700, 800, 900, 1,000."
+  ],
+  "answer": "The next number is 1,000.",
+  "pic": {
+   "fp": "kyvgfp",
+   "see": [
+    ["Read the numbers: 700, 800, 900. One box is empty.", {"k": "own", "marks": [["ring", 266, 2, 92, 64]]}],
+    ["Jump from 700 to 800, then to 900. Each jump is 100 more.", {"k": "own", "marks": [["path", "M48,0 Q92.0,-48 136,0", "g"], ["path", "M125.0,-9 L136,0 L138.0,-13", "g"], ["t", 92.0, -37, "+100", "g", 20], ["path", "M136,0 Q180.0,-48 224,0", "g"], ["path", "M213.0,-9 L224,0 L226.0,-13", "g"], ["t", 180.0, -37, "+100", "g", 20]], "crop": [0, -58, 360, 126]}],
+    ["So jump 100 more from 900. Write the number.", {"k": "own", "marks": [["path", "M48,0 Q92.0,-48 136,0", "g"], ["path", "M125.0,-9 L136,0 L138.0,-13", "g"], ["t", 92.0, -37, "+100", "g", 20], ["path", "M136,0 Q180.0,-48 224,0", "g"], ["path", "M213.0,-9 L224,0 L226.0,-13", "g"], ["t", 180.0, -37, "+100", "g", 20], ["path", "M224,0 Q268.0,-48 312,0", "g"], ["path", "M301.0,-9 L312,0 L314.0,-13", "g"], ["t", 268.0, -37, "+100", "g", 20], ["t", 312, 34, "?", "r", 28]], "crop": [0, -58, 360, 126]}]
+   ]
+  },
+  "fill": ["1,000"]
+ },
+ "youdo-8": {
+  "goal": "We find: 1/5 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "Split 1,000 g into 5 equal parts.",
+   "So 1/5 kg = 1,000 ÷ 5 = 200 g."
+  ],
+  "why": "5 equal parts of 200 g make 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "5 equal parts.",
+   "1/5 kg = 200 g."
+  ],
+  "answer": "1/5 kg = 200 g.",
+  "ask": "Complete. // 1/5 kg = [200] g",
+  "pic": {"fp": "lc8sx", "first": true, "make": [["Take 1 kg of rice. That is 1,000 g.", {"k": "bar", "rows": [{"parts": [[1000, "1 kg = 1,000 g", "y"]]}]}], ["Share the rice into 5 equal bags.", {"k": "bar", "rows": [{"top": "1,000 g", "n": [5, 200, "bag", "g"]}]}], ["Each bag is 1/5 kg. How many grams are in 1 bag?", {"k": "bar", "rows": [{"top": "1,000 g", "n": [5, 200, "1/5 kg", "g"], "under": [[0, 0, "?"]]}]}]], "see": [["Look at the top bar. 1 kg = 1,000 g.", {"k": "own", "marks": [["path", "M6,6 H566 V72 H6 Z", "r"]]}], ["Look at the bottom bar. Count the equal parts.", {"k": "own", "marks": [["path", "M6,82 H566 V148 H6 Z", "r"]]}], ["There are 5 equal parts. 1 part is 1/5 kg.", {"k": "own", "marks": [["path", "M6,82 H118 V148 H6 Z", "r"], ["t", 62, 176, "1/5 kg", "r", 26]], "crop": [0, 0, 572, 204]}], ["So read the grams in 1 part. Write the number.", {"k": "own", "marks": [["path", "M6,82 H118 V148 H6 Z", "r"], ["t", 62, 176, "1/5 kg", "r", 26]], "crop": [0, 0, 572, 204]}]], "write": [{"k": "own", "marks": [["path", "M6,6 H566 V72 H6 Z", "r"]], "crop": [0, 0, 572, 204]}, {"k": "own", "marks": [["t", 62, 174, "1", "n", 26], ["t", 174, 174, "2", "n", 26], ["t", 286, 174, "3", "n", 26], ["t", 398, 174, "4", "n", 26], ["t", 510, 174, "5", "n", 26]], "crop": [0, 0, 572, 204]}, {"k": "own", "marks": [["path", "M6,82 H118 V148 H6 Z", "b"], ["t", 62, 176, "1/5 kg", "b", 26]], "crop": [0, 0, 572, 204]}]}
+ },
+ "youdo-9": {
+  "goal": "We decide: is 1 kg = 100 g true?",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "100 g is less than 1,000 g.",
+   "So circle False. 1 kg = 1,000 g."
+  ],
+  "why": "10 weights of 100 g make 1,000 g, and 1,000 g = 1 kg.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "100 g is not 1 kg.",
+   "Circle False."
+  ],
+  "answer": "Circle False. 1 kg = 1,000 g.",
+  "ask": "Maryam says: “1 kg = 100 g.” Circle True or False. {True|*False} // 1 kg = [1,000] g",
+  "pic": {"fp": "c5q0ye", "first": true, "make": [["Hold a 1 kg bag in one hand. Hold a 100 g bag in the other hand.", {"k": "gk", "p": [["row", ["em", "🛍️", "1 kg", 150], ["em", "🛍️", "100 g", 56], {"gap": 70}]]}], ["Put them on a balance scale. Which side is heavier?", {"k": "gk", "p": [["bal", "1 kg", "100 g", -1]]}], ["Put more 100 g weights on until it is level. How many do you need?", {"k": "gk", "p": [["bal", "1 kg", "? × 100 g", 0]]}]], "see": [["Draw a bar for 1 kg.", {"k": "bar", "rows": [{"parts": [[1000, "1 kg", "b"]]}]}], ["10 weights of 100 g make 1 kg. Draw 10 equal parts.", {"k": "bar", "rows": [{"top": "1 kg", "n": [10, 100, "100", "b"]}]}], ["Count up in 100s. How many grams altogether?", {"k": "bar", "rows": [{"top": "1 kg", "n": [10, 100, "100", "b"], "under": [[0, 9, "? g"]]}]}], ["So write the grams in 1 kg. Circle True or False.", [{"k": "bar", "rows": [{"top": "1 kg", "n": [10, 100, "100", "b"], "under": [[0, 9, "? g"]]}]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]], "write": [{"k": "bar", "rows": [{"top": "1 kg = 1,000 g", "n": [10, 100, "100", "b"]}]}, {"k": "bar", "rows": [{"top": "1 kg = 1,000 g", "n": [10, 100, "100", "b"], "shade": 1}]}, [{"k": "bar", "rows": [{"top": "1 kg = 1,000 g", "n": [10, 100, "100", "b"], "shade": 1}]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]}
  }
 }

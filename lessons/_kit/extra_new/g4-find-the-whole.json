@@ -1,0 +1,508 @@
+{
+ "id": "G4_Find_the_whole",
+ "module": "g4_find_the_whole",
+ "more": true,
+ "h": [
+  0.32,
+  0.4,
+  0.28
+ ],
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"1/7 of a number is 6. Find the whole.\", svg=bar2(7, [\"6\"], total=\"?\", shade=1, frac=(1, 7)), work=fr(\"The whole is {B}\"), a=\"42\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;}]\"></div><h4>Introduce</h4><p>In this problem we know 1 part. We find the whole.</p><h4>Teaching point</h4><p>1 seventh is 6. The whole has 7 equal parts: 6 × 7 = 42.</p><h4>How to do it</h4><ol><li>1 part is 6.</li><li>The whole has 7 equal parts.</li><li>6 × 7 = 42.</li></ol><h4>ELL access</h4><p>Students say: “1 part is [6]. / The *whole* is 7 equal parts. | 6 × 7 = [42]. / The whole is [42].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 6 is written in every part of the bar. Student finds the total.</p><h4>Watch for</h4><p>Writing 13 (6 + 7). Response: “How many parts of 6 are in the whole?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 42}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 42 cubes.</li><li>Make 1 stick of 6: this is 1/7.</li><li>Make 7 equal sticks. Count all the cubes: 42.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 7 equal parts. Write 6 in each part.</li></ol><h5>Teacher words</h5><p>“1 part is 6. There are 7 parts.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 42}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 42}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}]\"></div>",
+   "steps": {
+    "goal": "We find: the whole when 1/7 of it is 6.",
+    "steps": [
+     "1/7 is 1 of 7 equal parts. 1 part is 6.",
+     "All 7 parts are equal. Each part is 6.",
+     "So 6 × 7 = 42. The whole is 42."
+    ],
+    "why": "The whole is 7 equal parts of 6.",
+    "say": [
+     "1 part is 6.",
+     "There are 7 equal parts.",
+     "The whole is 42."
+    ],
+    "answer": "The whole is 42.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 1 stick of 6 cubes. This is 1/7 of the whole.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 6,
+        "as": "cube"
+       }
+      ],
+      [
+       "The whole is 7 equal sticks. Make 6 more sticks.",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 6,
+        "as": "cube",
+        "side": "7"
+       }
+      ],
+      [
+       "Count all the cubes in the 7 sticks.",
+       {
+        "k": "eq",
+        "rows": [
+         "6 × 7 = ?"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar with 7 equal parts. Color 1 part. It is 6.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           7,
+           6,
+           [
+            "6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+           ],
+           "o"
+          ],
+          "shade": 1,
+          "top": "?"
+         }
+        ]
+       }
+      ],
+      [
+       "All the parts are equal. Write 6 in every part.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           7,
+           6,
+           "6",
+           "o"
+          ],
+          "shade": 1,
+          "top": "?"
+         }
+        ]
+       }
+      ],
+      [
+       "So find 7 groups of 6. Write the whole.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "n": [
+            7,
+            6,
+            "6",
+            "o"
+           ],
+           "shade": 1,
+           "top": "?"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "6 × 7 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          7,
+          6,
+          [
+           "6",
+           "",
+           "",
+           "",
+           "",
+           "",
+           ""
+          ],
+          "o"
+         ],
+         "shade": 1,
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          7,
+          6,
+          "6",
+          "o"
+         ],
+         "shade": 1,
+         "top": "?"
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           7,
+           6,
+           "6",
+           "o"
+          ],
+          "shade": 1,
+          "top": "?"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "6 × 7 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "1 seventh of a number is 6. Find the whole.",
+    "ask": "How many equal parts are in the whole?",
+    "right": "42",
+    "mistake": "Writes 13: adds 6 and 7."
+   },
+   "materials": "42 linking cubes"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"3/5 of a number is 24. Find the whole.\", svg=bar2(5, [\"?\", \"?\", \"?\"], total=\"?\", shade=3, frac=(3, 5)), work=frs(\"1 part = {B}\", \"The whole is {B}\"), a=\"8. 40.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 8, &quot;total&quot;: &quot;?&quot;}]\"></div><h4>Introduce</h4><p>In this problem we know 3 of the 5 parts.</p><h4>Teaching point</h4><p>3 parts are 24, so 1 part is 24 ÷ 3 = 8. The whole is 5 parts: 8 × 5 = 40.</p><h4>How to do it</h4><ol><li>3 parts are 24.</li><li>1 part: 24 ÷ 3 = 8.</li><li>The whole: 8 × 5 = 40.</li></ol><h4>ELL access</h4><p>Students say: “First I find *1 part*. | 24 ÷ 3 = [8]. / The whole is 5 parts. / [8] × 5 = [40].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 24 ÷ 3 = 8 is written. Student finds all 5 parts.</p><h4>Watch for</h4><p>Writing 120 (24 × 5). Response: “Is 24 one part or three parts?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 8, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 40}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 40 cubes. Take 24.</li><li>Share the 24 cubes into 3 equal sticks: 8 in each.</li><li>Make 2 more sticks of 8. Count all 5 sticks: 40.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 5 equal parts. Mark 24 under 3 parts.</li></ol><h5>Teacher words</h5><p>“3 parts are 24. What is 1 part?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 8, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 40}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 8, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 40}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 8}]\"></div>",
+   "steps": {
+    "goal": "We find: the whole when 3/5 of it is 24.",
+    "steps": [
+     "3/5 is 3 of 5 equal parts. 3 parts are 24.",
+     "Find 1 part: 24 ÷ 3 = 8.",
+     "The whole is 5 parts: 8 × 5.",
+     "So 1 part is 8 and the whole is 40."
+    ],
+    "why": "First find 1 part. Then find all 5 parts.",
+    "say": [
+     "3 parts are 24.",
+     "1 part is 8.",
+     "5 parts are 40."
+    ],
+    "answer": "1 part = 8. The whole is 40.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 24 cubes. This is 3/5 of the whole. Share them into 3 equal sticks.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 8,
+        "as": "cube",
+        "side": "3"
+       }
+      ],
+      [
+       "The whole is 5 equal sticks. Make 2 more sticks.",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 8,
+        "as": "cube",
+        "side": "5"
+       }
+      ],
+      [
+       "Count the cubes in 1 stick. Count the cubes in all 5 sticks.",
+       {
+        "k": "eq",
+        "rows": [
+         "1 stick = ?",
+         "5 sticks = ?"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar with 5 equal parts. Color 3 parts. They are 24.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           5,
+           8,
+           "",
+           "o"
+          ],
+          "shade": 3,
+          "top": "?",
+          "under": [
+           [
+            0,
+            2,
+            "24"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Share 24 into the 3 parts. 24 ÷ 3 = 8.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "n": [
+            5,
+            8,
+            [
+             "8",
+             "8",
+             "8",
+             "",
+             ""
+            ],
+            "o"
+           ],
+           "shade": 3,
+           "top": "?",
+           "under": [
+            [
+             0,
+             2,
+             "24"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "24 ÷ 3 = 8"
+         ]
+        }
+       ]
+      ],
+      [
+       "All the parts are equal. Write 8 in every part.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           5,
+           8,
+           "8",
+           "o"
+          ],
+          "shade": 3,
+          "top": "?",
+          "under": [
+           [
+            0,
+            2,
+            "24"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So find 5 groups of 8. Write the whole.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "n": [
+            5,
+            8,
+            "8",
+            "o"
+           ],
+           "shade": 3,
+           "top": "?",
+           "under": [
+            [
+             0,
+             2,
+             "24"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "8 × 5 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          5,
+          8,
+          "",
+          "o"
+         ],
+         "shade": 3,
+         "top": "?",
+         "under": [
+          [
+           0,
+           2,
+           "24"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           5,
+           8,
+           [
+            "8",
+            "8",
+            "8",
+            "",
+            ""
+           ],
+           "o"
+          ],
+          "shade": 3,
+          "top": "?",
+          "under": [
+           [
+            0,
+            2,
+            "24"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "24 ÷ 3 = 8"
+        ]
+       }
+      ],
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          5,
+          8,
+          "8",
+          "o"
+         ],
+         "shade": 3,
+         "top": "?",
+         "under": [
+          [
+           0,
+           2,
+           "24"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           5,
+           8,
+           "8",
+           "o"
+          ],
+          "shade": 3,
+          "top": "?",
+          "under": [
+           [
+            0,
+            2,
+            "24"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "8 × 5 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "3 fifths of a number is 24. Find the whole.",
+    "ask": "What do we find first?",
+    "right": "8. 40.",
+    "mistake": "Writes 120: multiplies 24 by 5."
+   },
+   "materials": "40 linking cubes"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Compress the lesson data in a STAGED copy of the site (handoff/SITE_SIZE_OPTION3.md; Tim, 14 Dec: GitHub Pages' 1 GB limit).
+
+  python3 lessons/_kit/compress_lessons.py DIR      rewrites DIR/lessons/<slug>/index.html in place
+
+Run it on the output of `publish.py --stage DIR`, never on the repo: the repo's lesson pages stay plain JSON, because many
+tools read and patch window.LESSON in them. .github/workflows/pages.yml runs both on every push to main.
+
+A lesson page holds its data (the Guide, notes and problem cards) in two inline scripts:
+  <script>window.LESSON = {...};</script>
+  <script>Object.assign(window.LESSON, {...});</script>
+They become <script src="../player/databundles.js"></script> (the decoder) and, in the same two places,
+  <script>window.LESSON = __awz("...");</script>  and  <script>Object.assign(window.LESSON, __awz(1));</script>
+The packed text is base64 of: the length of the JSON (4 bytes, little-endian), then raw deflate of a JSON list of pieces.
+A piece is text, or [start, length]: a copy of text that came earlier. (The same Guide text is often in the page twice, too
+far apart for deflate to see.) The pieces joined give '[first,second]', the two objects.
+window.awsajLessonOf(html), in databundles.js, reads the lesson data from a page's text, packed or plain."""
+import base64, json, os, re, struct, sys, zlib
+from concurrent.futures import ProcessPoolExecutor
+
+PAGE_RE = re.compile(r'^lessons/(?:pk|k|g[1-5])-[^/]+/index\.html$')
+FIRST_RE = re.compile(r'<script>window\.LESSON = (\{.*\});</script>')
+SECOND_RE = re.compile(r'<script>Object\.assign\(window\.LESSON, (\{.*\})\);</script>')
+DECODER = '<script src="../player/databundles.js"></script>'
+MIN_COPY = 120
+
+
+def pieces(text):
+    """text as a list of strings and [start, length] copies of earlier text (whole HTML tags at a time)."""
+    segs = re.findall(r'[^>]*>|[^>]+$', text)
+    at, p = [], 0
+    for s in segs:
+        at.append(p); p += len(s)
+    seen, out, lit, i, n = {}, [], 0, 0, len(segs)
+    while i < n:
+        key = tuple(segs[i:i + 3])
+        src = seen.get(key)
+        j = i
+        if src is not None:
+            k = src
+            while j < n and k < i and segs[j] == segs[k]:
+                j += 1; k += 1
+        end = at[j] if j < n else len(text)
+        if j > i and end - at[i] >= MIN_COPY:
+            if at[i] > lit:
+                out.append(text[lit:at[i]])
+            out.append([at[src], end - at[i]])
+            lit = end
+        else:
+            j = i + 1
+        for q in range(i, j):
+            seen.setdefault(tuple(segs[q:q + 3]), q)
+        i = j
+    if lit < len(text):
+        out.append(text[lit:])
+    return out
+
+
+def join(ps):
+    t = ''
+    for p in ps:
+        t += p if isinstance(p, str) else t[p[0]:p[0] + p[1]]
+    return t
+
+
+def pack(text):
+    # characters outside the BMP as \\uXXXX pairs, so positions count the same in Python and JavaScript
+    text = re.sub(r'[\U00010000-\U0010ffff]', lambda m: json.dumps(m.group(0))[1:-1], text)
+    ps = pieces(text)
+    if join(ps) != text:
+        raise ValueError('pieces do not join back to the text')
+    raw = json.dumps(ps, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
+    c = zlib.compressobj(9, zlib.DEFLATED, -15)
+    return base64.b64encode(struct.pack('<I', len(raw)) + c.compress(raw) + c.flush()).decode('ascii')
+
+
+def unpack(b64):
+    b = base64.b64decode(b64)
+    return join(json.loads(zlib.decompress(b[4:], -15)))
+
+
+def compress_html(h, name=''):
+    """The page with its lesson data packed. Stops (ValueError) when the page is not in the known shape."""
+    a, b = FIRST_RE.findall(h), SECOND_RE.findall(h)
+    if len(a) != 1 or len(b) != 1:
+        raise ValueError(f'{name}: {len(a)} LESSON scripts and {len(b)} Object.assign scripts, expected 1 of each')
+    first, second = json.loads(a[0]), json.loads(b[0])
+    text = '[' + a[0] + ',' + b[0] + ']'
+    z = pack(text)
+    if json.loads(unpack(z)) != [first, second]:
+        raise ValueError(f'{name}: the packed data does not read back the same')
+    h = FIRST_RE.sub(lambda m: f'{DECODER}\n<script>window.LESSON = __awz("{z}");</script>', h)
+    return SECOND_RE.sub(lambda m: '<script>Object.assign(window.LESSON, __awz(1));</script>', h)
+
+
+def one(p, write=True):
+    """(size before, size after, problem). A page that cannot be packed stays plain, which works too: it is only bigger."""
+    h = open(p, encoding='utf-8', newline='').read()
+    n = len(h.encode('utf-8'))
+    try:
+        out = compress_html(h, p)
+    except ValueError as e:
+        return n, n, str(e)
+    if write:
+        open(p, 'w', encoding='utf-8', newline='').write(out)
+    return n, len(out.encode('utf-8')), ''
+
+
+def size_only(p):
+    return one(p, write=False)
+
+
+def saving(paths):
+    """How much bigger or smaller (bytes, negative = smaller) these pages get when packed. Writes nothing."""
+    with ProcessPoolExecutor() as ex:
+        return sum(r[1] - r[0] for r in ex.map(size_only, paths, chunksize=16))
+
+
+def compress_dir(dest):
+    root = os.path.join(dest, 'lessons')
+    pages = [os.path.join(root, s, 'index.html') for s in sorted(os.listdir(root)) if PAGE_RE.match(f'lessons/{s}/index.html')]
+    pages = [p for p in pages if os.path.isfile(p)]
+    if not pages:
+        raise SystemExit(f'no lesson pages in {root}')
+    with ProcessPoolExecutor() as ex:
+        sizes = list(ex.map(one, pages, chunksize=16))
+    for s in sizes:
+        if s[2]:
+            print('left plain:', s[2])
+    a, b = sum(s[0] for s in sizes), sum(s[1] for s in sizes)
+    print(f'packed {sum(not s[2] for s in sizes)} of {len(pages)} lesson pages: {a / 1e6:.1f} MB to {b / 1e6:.1f} MB (freed {(a - b) / 1e6:.1f} MB)')
+
+
+if __name__ == '__main__':
+    d = sys.argv[1] if len(sys.argv) == 2 else sys.exit(__doc__)
+    if os.path.exists(os.path.join(d, '.git')):
+        sys.exit('Refusing: that folder is a git checkout. Run this on a staged copy (publish.py --stage DIR).')
+    compress_dir(d)

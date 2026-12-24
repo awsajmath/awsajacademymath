@@ -141,7 +141,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Let students point first. Help: touch and count each star once; trace each shape with a finger; count on from 5 with fingers; count in 10s with ten rods.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 1s: 14, 15, then 16.", say="“14, 15, what comes next?”", ell="Choral count with a finger on each number.",
-        tier2="Count along a number track to 20.", watch="Circling 61. Response: “Sixteen is 1 ten and 6 ones: 16.”"),
+        tier2="Count along a number track to 20.", watch="Writing 61. Response: “Sixteen is 1 ten and 6 ones: 16.”"),
     _gd(point="1 less is the number before.", say="“What is 1 less than 13?”", ell="Frame: “1 less than 13 is 12.” Point back for less.",
         tier2="Count back on a number track: 13, then 12.", watch="Writing 14 (1 more). Response: “Less goes back. Count back 1.”",
         stuck="Gate: if counting back is shaky, run the instructional assistant pre-teach and chant 20 back to 10 first."),
@@ -177,7 +177,7 @@ for p, g in zip(L["wedo"], [
         tier2="Use a number track 5 to 12 beside the line.", watch="Writing 20 after 9. Response: “1 more than 9 is 10.”"),
     _gd(point="Read the marks; do not guess the start. Count back from 12.", steps=["Read 12 and 13.", "Count back: 11, 10, 9.", "The start is 9.", "Circle No."],
         say="“Count back to the start. What do you land on?”", student="“Faisal is not right. The start is 9.”", ell="Frame: “The start is ___.”",
-        tier2="Put a finger on 12 and hop back one mark at a time.", watch="Circling Yes (teens start at 10). Response: “Count the marks before 12.”"),
+        tier2="Put a finger on 12 and jump back one mark at a time.", watch="Circling Yes (teens start at 10). Response: “Count the marks before 12.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Fill gaps on 0 to 10.", steps=["Point to 0.", "Touch each mark and count.", "Write the number on each box."],
@@ -276,7 +276,7 @@ _cards = {
                [NL(9, 19, [9, 10, 11]), {"k": "numbertrack", "from": 9, "to": 19, "hide": [9, 10, 11]}])],
     "youdo": [LINE(0, 10, (3, 6, 9)), LINE(10, 20, (12, 15, 18)), LINE(10, 20, (17, 18, 19, 20)), LINE(13, 18, (13, 14, 15, 16), "back"),
               LINE(10, 16, (10, 11, 14, 15, 16), "both"),
-              S(["Put a counter on 10 on a floor line.", "Hop it mark by mark to the arrow: 11, 12, 13, 14."], ["Write the numbers under the marks from 10 to the arrow.", "The arrow is on 14."],
+              S(["Put a counter on 10 on a floor line.", "Jump it mark by mark to the arrow: 11, 12, 13, 14."], ["Write the numbers under the marks from 10 to the arrow.", "The arrow is on 14."],
                 "“Touch every mark from 10.”", [NL(10, 20, [14]), {"k": "rekenrek", "beads": 20, "show": 14}]),
               LINE(7, 17, (7, 17), "both"), LINE(16, 20, (16, 17, 18, 19), "back")],
     "exit": [LINE(8, 13, (9, 10, 12)), LINE(17, 20, (18, 19), "back")],

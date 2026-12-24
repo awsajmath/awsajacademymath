@@ -112,7 +112,22 @@
    "4 × 3 = 12.",
    "4 is a factor of 12."
   ],
-  "answer": "Yes. 4 is a factor of 12 because 4 × 3 = 12."
+  "answer": "Yes. 4 is a factor of 12 because 4 × 3 = 12.",
+  "pic": {
+   "fp": "pktuc8",
+   "make": [
+    ["Take 12 counters.", {"k": "arr", "r": 1, "c": 12, "top": "12"}],
+    ["Share them into 4 equal rows. How many are in each row?", {"k": "arr", "r": 4, "c": 3, "side": "4", "top": "?"}],
+    ["Look for counters left over. Are all 12 counters in the rows?", "="]
+   ],
+   "see": [
+    ["Draw a bar for 12. Cut it into 4 equal parts.", {"k": "bar", "rows": [{"top": "12", "n": [4, 3, "", "o"]}]}],
+    ["Jump in 4s on a number line. Look at 12.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 4, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]], "pts": [[12, "12", "b"]]}],
+    ["The jumps land on 12. Count the jumps. This is the number in 4 × ? = 12.", [{"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 4, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]], "pts": [[12, "12", "b"]]}, {"k": "eq", "rows": ["4 × ? = 12"]}]],
+    ["So circle Yes or No. Then finish the sentence.", {"k": "eq", "rows": ["? is a factor of ?", "because ? × ? = ?"]}]
+   ]
+  },
+  "fill": ["4", "12", "4", "3", "12"]
  },
  "wedo-3": {
   "goal": "We decide: is Majid right that 2.5 is a factor of 15?",
@@ -128,7 +143,21 @@
    "2.5 is not a factor.",
    "The factors are 1, 3, 5, 15."
   ],
-  "answer": "No. Factors are whole numbers. The factors of 15 are 1, 3, 5 and 15."
+  "answer": "No. Factors are whole numbers. The factors of 15 are 1, 3, 5 and 15.",
+  "pic": {
+   "fp": "27x8kh",
+   "make": [
+    ["Take 15 counters. Make 3 equal rows of 5. 3 and 5 are factors of 15.", {"k": "arr", "r": 3, "c": 5}],
+    ["Make 1 row of 15. 1 and 15 are factors of 15.", {"k": "arr", "r": 1, "c": 15}],
+    ["Try 2.5 rows of 6. The last row is only half a row. Is it a whole row?", {"k": "arr", "r": 3, "c": 6, "on": 15, "hr": [2]}]
+   ],
+   "see": [
+    ["6 jumps of 2.5 land on 15. The multiplication 2.5 × 6 = 15 is true.", {"k": "line", "lo": 0, "hi": 15, "step": 0.5, "lab": 5, "jumps": [[0.0, 2.5, "2.5"], [2.5, 5.0, "2.5"], [5.0, 7.5, "2.5"], [7.5, 10.0, "2.5"], [10.0, 12.5, "2.5"], [12.5, 15.0, "2.5"]]}],
+    ["Now look at 2.5. It is between 2 and 3. Is it a whole number?", {"k": "line", "lo": 0, "hi": 5, "step": 0.5, "lab": 1, "pts": [[2.5, "2.5", "r"]]}],
+    ["Factors are whole numbers. Draw all the full rows of 15 squares. Look at the side numbers.", {"k": "shape", "shapes": [{"p": [[0, 0], [15, 0], [15, 1], [0, 1]], "grid": true, "t": "1 × 15"}, {"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "grid": true, "t": "3 × 5"}]}],
+    ["So circle Yes or No for Majid. Write why. List the factors of 15.", [{"k": "eq", "rows": ["2.5 is a factor of 15."]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: two factors of 16 from the array.",
@@ -144,7 +173,9 @@
    "are a factor pair.",
    "2 and 8 are factors of 16."
   ],
-  "answer": "2 and 8 are both factors of 16."
+  "answer": "2 and 8 are both factors of 16.",
+  "keep": [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "2"}, {"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "2", "top": "8", "hr": [0]}, [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "2", "top": "8"}, {"k": "eq", "rows": ["2 × 8 = ?"]}], [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "2", "top": "8"}, {"k": "eq", "rows": ["2 × 8 = 16"]}]],
+  "seePics": [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "?"}, {"k": "arr", "r": 2, "c": 8, "c1": "b", "top": "?", "hr": [0]}, [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "?", "top": "?"}, {"k": "eq", "rows": ["? × ? = 16"]}]]
  },
  "youdo-3": {
   "goal": "We find: the factor pairs of 40, and list all the factors.",
@@ -179,7 +210,28 @@
    "20, 30, 40 are multiples.",
    "The factors are 1, 2, 5, 10."
   ],
-  "answer": "20, 30 and 40 are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10."
+  "answer": "20, 30 and 40 are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10.",
+  "pic": {
+   "fp": "191qn5c",
+   "make": [
+    ["Take 10 counters. Try to fill a row of 20. There are not enough counters.", {"k": "arr", "r": 1, "c": 20, "on": 10, "top": "20"}],
+    ["Make 2 equal rows. None are left over. 2 and 5 are factors of 10.", {"k": "arr", "r": 2, "c": 5, "side": "2", "top": "5"}],
+    ["Make 1 row of 10. What two factors does it show?", {"k": "arr", "r": 1, "c": 10, "side": "1", "top": "10"}]
+   ],
+   "see": [
+    ["Compare 10 and 20. A group of 20 is bigger than 10. It does not fit into 10.", {"k": "bar", "rows": [{"lab": "10", "parts": [[10, "", "o"]]}, {"lab": "20", "parts": [[20, "", "n"]]}]}],
+    ["Jump in 10s. Where do 20, 30 and 40 come from?", {"k": "line", "lo": 0, "hi": 45, "step": 5, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]], "ring": [20, 30, 40]}],
+    ["Now make 10 with full rows. The side numbers are the factors of 10.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 1], [0, 1]], "grid": true, "t": "1 × 10"}, {"p": [[0, 0], [5, 0], [5, 2], [0, 2]], "grid": true, "t": "2 × 5"}]}],
+    ["So write what 20, 30 and 40 really are. Then write the factors of 10.", {"k": "eq", "rows": ["20, 30, 40:  ? of 10", "factors of 10:  ?"]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"lab": "10", "parts": [[10, "", "o"]]}, {"lab": "20", "parts": [[20, "", "n"]]}]},
+    {"k": "bar", "rows": [{"lab": "10", "parts": [[10, "", "o"]]}, {"lab": "20", "parts": [[20, "", "n"]]}]},
+    {"k": "line", "lo": 0, "hi": 45, "step": 5, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]], "ring": [20, 30, 40]},
+    {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 1], [0, 1]], "grid": true, "t": "1 × 10"}, {"p": [[0, 0], [5, 0], [5, 2], [0, 2]], "grid": true, "t": "2 × 5"}]},
+    [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 1], [0, 1]], "grid": true, "t": "1 × 10"}, {"p": [[0, 0], [5, 0], [5, 2], [0, 2]], "grid": true, "t": "2 × 5"}]}, {"k": "gk", "p": [["eq", "20, 30, 40: {b:multiples} of 10", 32], ["eq", "factors of 10: {b:1, 2, 5, 10}", 32]]}]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: all the factors of 32.",
@@ -197,7 +249,8 @@
    "32 has 6 factors."
   ],
   "answer": "The factors of 32 are 1, 2, 4, 8, 16 and 32.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "arr", "r": 1, "c": 32, "as": "sq"}, {"k": "gk", "p": [["t", "1 × 32", "b", 30]]}], [{"k": "arr", "r": 2, "c": 16, "as": "sq"}, {"k": "gk", "p": [["t", "1 × 32,   2 × 16", "b", 30]]}], [{"k": "arr", "r": 4, "c": 8, "as": "sq"}, {"k": "gk", "p": [["t", "1 × 32,   2 × 16,   4 × 8", "b", 30]]}], [{"k": "cards", "items": ["1 × 32", "2 × 16", "4 × 8"]}, {"k": "gk", "p": [["eq", "5, 6, 7 ✗", 30], ["eq", "8 × 4 = 32: in a pair already", 30]]}], [{"k": "cards", "items": ["1 × 32", "2 × 16", "4 × 8"], "h": 200}, {"k": "gk", "p": [["eq", "{b:1, 2, 4, 8, 16, 32}", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: is 0.5 a factor of 11?",
@@ -214,7 +267,8 @@
    "11 has only 1 and 11."
   ],
   "answer": "No. 0.5 is not a whole number. The factors of 11 are 1 and 11.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4, "z": 34}]]}, [{"k": "cards", "items": ["1", "2", "3", "4", "5"]}, {"k": "gk", "p": [["t", "whole numbers", "k", 28]]}], {"k": "line", "lo": 0, "hi": 3, "step": 0.5, "jumps": [], "lab": [0, 1, 2, 3], "pts": [[0.5, "0.5", "r"]]}, [{"k": "arr", "r": 1, "c": 11, "as": "sq"}, {"k": "gk", "p": [["eq", "1 × 11 = 11", 38]]}], [{"k": "arr", "r": 1, "c": 11, "as": "sq"}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]]
  },
  "youdo-1": {
   "goal": "We find: the factor pairs of 12, and list the factors.",
@@ -249,23 +303,60 @@
    "Circle 5, 15, 3, 30 and 2."
   ],
   "answer": "5, 15, 3, 30 and 2 are factors of 30.",
-  "note": "The card's choice list runs together in the lesson text (51525330421260). The numbers 5, 15, 25, 3, 30, 4, 2, 12, 60 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (51525330421260). The numbers 5, 15, 25, 3, 30, 4, 2, 12, 60 are read from the guide and key.",
+  "pic": {
+   "fp": "1turmli",
+   "make": [
+    ["Take 30 counters. Make rows of 5. None are left over.", {"k": "arr", "r": 6, "c": 5, "top": "5"}],
+    ["Try groups of 4. Are any left over?", {"k": "grp", "n": 7, "left": 2, "each": 4}],
+    ["Try groups of 12. Are any left over?", {"k": "grp", "n": 2, "left": 6, "each": 12}],
+    ["Try the other numbers the same way. Keep a card if none are left over.", {"k": "cards", "items": ["5", "15", "25", "3", "30", "4", "2", "12", "60"], "w": 9}]
+   ],
+   "see": [
+    ["Jump in 5s over the line and in 15s under the line. Look at 30.", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [0, 15, "15", "b"], [15, 30, "15", "b"]], "pts": [[30, "30", "b"]]}],
+    ["Jump in 3s over the line and in 2s under the line. Look at 30.", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 5, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"], [0, 2, "2", "b"], [2, 4, "2", "b"], [4, 6, "2", "b"], [6, 8, "2", "b"], [8, 10, "2", "b"], [10, 12, "2", "b"], [12, 14, "2", "b"], [14, 16, "2", "b"], [16, 18, "2", "b"], [18, 20, "2", "b"], [20, 22, "2", "b"], [22, 24, "2", "b"], [24, 26, "2", "b"], [26, 28, "2", "b"], [28, 30, "2", "b"]], "pts": [[30, "30", "b"]]}],
+    ["Jump in 4s over the line and in 12s under the line. Look at 30.", {"k": "line", "lo": 0, "hi": 36, "step": 1, "lab": 6, "jumps": [[0, 4, null], [4, 8, null], [8, 12, null], [12, 16, null], [16, 20, null], [20, 24, null], [24, 28, null], [28, 32, null], [0, 12, "12", "b"], [12, 24, "12", "b"], [24, 36, "12", "b"]], "pts": [[30, "30", "b"]]}],
+    ["Jump in 25s over the line. Make one jump of 30 and one of 60 under it.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10, "jumps": [[0, 25, "25"], [25, 50, "25"], [0, 30, "30", "b"], [0, 60, "60", "b"]], "pts": [[30, "30", "b"]]}],
+    ["So circle every number that divides 30 with none left over.", {"k": "cards", "items": ["5", "15", "25", "3", "30", "4", "2", "12", "60"], "w": 9}]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: is Amir right that 11 has no factors?",
   "steps": [
-   "Every number has 1 and itself as factors.",
-   "1 × 11 = 11.",
-   "That makes 1 and 11 factors of 11.",
+   "Make 1 jump of 11: 1 × 11 = 11.",
+   "Make 11 jumps of 1: 11 × 1 = 11.",
+   "A number that lands on 11 is a factor of 11.",
    "So circle No. 11 has two factors: 1 and 11."
   ],
-  "why": "1 × 11 = 11. 11 has no other factors, but it has these two.",
+  "why": "Every number has 1 and itself as factors.",
   "say": [
    "Every number has 1 and itself.",
-   "11 has factors 1 and 11.",
+   "1 times 11 is 11.",
    "Amir is not right."
   ],
-  "answer": "No. 11 has two factors: 1 and 11."
+  "answer": "No. 11 has two factors: 1 and 11.",
+  "pic": {
+   "fp": "1rfz6d8",
+   "make": [
+    ["Take 11 counters. Try 2 equal groups. 1 is left over.", {"k": "grp", "n": 2, "left": 1, "each": 5}],
+    ["Try 3 equal groups. 2 are left over.", {"k": "grp", "n": 3, "left": 2, "each": 3}],
+    ["Now make just 1 row. Are any left over?", {"k": "arr", "r": 1, "c": 11}]
+   ],
+   "see": [
+    ["Make one jump of 11 over the line. It lands on 11.", {"k": "line", "lo": 0, "hi": 11, "step": 1, "lab": 1, "jumps": [[0, 11, "1 jump"]], "pts": [[11, "11", "b"]]}],
+    ["Make jumps of 1 under the line. They land on 11 too.", {"k": "line", "lo": 0, "hi": 11, "step": 1, "lab": 1, "jumps": [[0, 11, "1 jump"], [0, 1, null, "b"], [1, 2, null, "b"], [2, 3, null, "b"], [3, 4, null, "b"], [4, 5, null, "b"], [5, 6, null, "b"], [6, 7, null, "b"], [7, 8, null, "b"], [8, 9, null, "b"], [9, 10, null, "b"], [10, 11, null, "b"]], "pts": [[11, "11", "b"]]}],
+    ["A number that lands on 11 is a factor of 11. Does 11 have factors?", [{"k": "line", "lo": 0, "hi": 11, "step": 1, "lab": 1, "jumps": [[0, 11, "1 jump"], [0, 1, null, "b"], [1, 2, null, "b"], [2, 3, null, "b"], [3, 4, null, "b"], [4, 5, null, "b"], [5, 6, null, "b"], [6, 7, null, "b"], [7, 8, null, "b"], [8, 9, null, "b"], [9, 10, null, "b"], [10, 11, null, "b"]], "pts": [[11, "11", "b"]]}, {"k": "eq", "rows": ["? × ? = 11"]}]],
+    ["So circle Yes or No for Amir. Write the factors you found.", {"k": "eq", "rows": ["Factors of 11:  ? and ?"]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "fill": ["1", "11"]
  },
  "youdo-5": {
   "goal": "We decide: which has more factors, 64 or 48?",
@@ -283,7 +374,24 @@
    "48 has 10. 48 has more."
   ],
   "answer": "64 has 7 factors and 48 has 10 factors, so 48 has more.",
-  "note": "The card's choice list runs together in the lesson text (6448). The numbers 64 and 48 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (6448). The numbers 64 and 48 are read from the guide and key.",
+  "pic": {
+   "fp": "y9gldm",
+   "make": [
+    ["Take 48 cubes. Make 2 equal rows. Each row has 24. The pair is 2 × 24.", {"k": "arr", "r": 2, "c": 24, "as": "cube", "side": "2", "top": "24"}],
+    ["Find more pairs. Make 3 rows of 16, then 4 rows of 12.", [{"k": "arr", "r": 3, "c": 16, "as": "cube", "side": "3", "top": "16"}, {"k": "arr", "r": 4, "c": 12, "as": "cube", "side": "4", "top": "12"}]],
+    ["Make 6 rows of 8. 1 row of 48 works too. 5 rows and 7 rows leave some over.", {"k": "arr", "r": 6, "c": 8, "as": "cube", "side": "6", "top": "8"}],
+    ["Now take 64 cubes. 8 rows of 8 is a square. Write 8 only once. Find more pairs.", {"k": "arr", "r": 8, "c": 8, "as": "cube", "side": "8", "top": "8"}]
+   ],
+   "see": [
+    ["Find the factor pairs of 64. Each pair multiplies to make 64.", {"k": "tab", "head": ["Rows", "In each row"], "rows": [["1", "64"], ["2", "?"], ["4", "?"], ["8", "?"]]}],
+    ["Find the factor pairs of 48. Each pair multiplies to make 48.", {"k": "tab", "head": ["Rows", "In each row"], "rows": [["1", "48"], ["2", "?"], ["3", "?"], ["4", "?"], ["6", "?"]]}],
+    ["List the factors of 64 in order. Use both numbers in each pair. Write 8 only once.", {"k": "cards", "items": ["1", "2", "4", "8", "?", "?", "64"], "w": 7}],
+    ["List the factors of 48 under them. The top row is 64. The other rows are 48.", [{"k": "cards", "items": ["1", "2", "4", "8", "?", "?", "64"], "w": 7}, {"k": "cards", "items": ["1", "2", "3", "4", "6", "?", "?", "?", "?", "48"], "w": 7}]],
+    ["So count the factors in each list. Write the numbers. Circle the number with more.", {"k": "tab", "head": ["Number", "How many factors"], "rows": [["64", "?"], ["48", "?"]]}]
+   ]
+  },
+  "fill": ["7", "10"]
  },
  "youdo-7": {
   "goal": "We find: Eman's number between 20 and 25 with only two factors.",
@@ -292,16 +400,39 @@
    "21 = 3 × 7. More factors.",
    "22 = 2 × 11. More factors.",
    "24 = 2 × 12. More factors.",
-   "23: only 1 × 23.",
-   "So Eman's number is 23."
+   "One number from 21 to 24 is left. It makes only 1 row.",
+   "So Eman's number is 23. Only 1 × 23 makes 23."
   ],
   "why": "23 has only 2 factors: 1 and 23.",
   "say": [
-   "Only 2 factors means prime.",
+   "Only 2 factors: 1 and itself.",
    "21, 22 and 24 have more.",
    "Eman's number is 23."
   ],
-  "answer": "Eman's number is 23."
+  "answer": "Eman's number is 23.",
+  "pic": {
+   "fp": "184pril",
+   "make": [
+    ["Take 21 counters. Make 3 equal rows of 7. 21 has more than two factors.", {"k": "arr", "r": 3, "c": 7}],
+    ["Take 22 counters. Make 2 equal rows of 11. 22 has more than two factors.", {"k": "arr", "r": 2, "c": 11}],
+    ["Take 24 counters. Make 4 equal rows of 6. 24 has more than two factors.", {"k": "arr", "r": 4, "c": 6}],
+    ["One number is left to try. Take the counters. Can you make more than 1 equal row?", {"k": "cards", "items": ["21", "22", "?", "24"], "dim": [0, 1, 3]}]
+   ],
+   "see": [
+    ["Ring the numbers between 20 and 25.", {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"]}],
+    ["Shade the numbers in the 2s: 22 and 24. They have 2 as a factor.", {"+": 1, "shade": [22, 24]}],
+    ["Shade the number in the 3s that is left: 21 = 3 × 7. It has more factors.", {"+": 1, "shade": [21, 22, 24]}],
+    ["So write the ringed number that is not shaded.", "="]
+   ],
+   "write": [
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21, 22]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21, 22, 24]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21, 22, 24]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": [23], "shade": [21, 22, 24]}
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 4,000 + 300 + 6 = ?",
@@ -373,17 +504,75 @@
   "goal": "We find: 3 − 1 1/8.",
   "steps": [
    "3 is 3 wholes.",
-   "Cross out 1 whole: 3 − 1 = 2 wholes left.",
-   "Exchange 1 whole for 8 eighths: 1 whole and 8 eighths.",
+   "Exchange 1 whole for 8 eighths: 2 wholes and 8 eighths.",
+   "Cross out 1 whole: 2 − 1 = 1 whole left.",
    "Cross out 1 eighth: 8 − 1 = 7 eighths left.",
    "So 3 − 1 1/8 = 1 7/8."
   ],
   "why": "1 whole is 8 eighths, so we can take 1 eighth from it.",
   "say": [
    "1 whole is 8 eighths.",
-   "3 − 1 = 2.",
+   "2 − 1 = 1.",
    "8 − 1 = 7 eighths."
   ],
-  "answer": "1 7/8"
+  "answer": "1 7/8",
+  "keep": [{"k": "bar", "rows": [{"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}]}, {"k": "bar", "rows": [{"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]], "lab": " "}]}, {"k": "bar", "rows": [{"parts": [[8, null, "o", "x"]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]], "lab": " "}]}, {"k": "bar", "rows": [{"parts": [[8, null, "o", "x"]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[1, null, "o", "x"], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]], "lab": " "}]}, {"k": "frac", "items": [[1, 1, "1"], [7, 8, "7/8"]]}]
+ },
+ "pre-2": {
+  "goal": "We decide: is any left over when we share 20 into 5 equal groups?",
+  "steps": [
+   "Give 1 to each of the 5 groups. That uses 5.",
+   "Count in 5s: 5, 10, 15, 20. We land on 20.",
+   "So 20 ÷ 5 = 4. No, none is left over."
+  ],
+  "why": "5 groups of 4 use all 20.",
+  "say": [
+   "Share 20 into 5 groups.",
+   "Each group gets 4.",
+   "None is left over."
+  ],
+  "answer": "No, none is left over. 20 ÷ 5 = 4.",
+  "pic": {
+   "fp": "1o16cmc",
+   "see": [
+    ["Draw 5 circles. Share 20 dots, 1 in each circle at a time. After 2 rounds, 10 are left to share.", [{"k": "arr", "r": 1, "c": 10, "top": "10 dots to share"}, {"k": "grp", "n": 5, "each": 2}]],
+    ["Go on until you have no dots to share.", {"k": "grp", "n": 5, "each": 4}],
+    ["So decide: are any dots left over? Write Yes or No, and how many are in each group.", "="]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: is 7 a factor of 28?",
+  "steps": [
+   "A factor divides with no remainder.",
+   "Count in 7s: 7, 14, 21, 28.",
+   "We land on 28 after 4 jumps.",
+   "So circle Yes: 7 × 4 = 28."
+  ],
+  "why": "28 ÷ 7 = 4 with no remainder.",
+  "say": [
+   "A factor divides exactly.",
+   "7 is a factor of 28."
+  ],
+  "answer": "Yes. 7 × 4 = 28.",
+  "pic": {"fp": "13k7ww3", "make": [["Take 28 counters.", {"k": "arr", "r": 2, "c": 14}], ["Share them into 7 equal rows. How many are in each row?", {"k": "arr", "r": 7, "c": 4, "side": "7", "top": "?"}], ["Look for counters left over. Are all 28 counters in the rows?", "="]], "see": [["Draw a bar for 28. Cut it into 7 equal parts.", {"k": "bar", "rows": [{"top": "28", "n": [7, 4, "", "o"]}]}], ["Jump in 7s on a number line. Look at 28.", {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]], "pts": [[28, "28", "b"]]}], ["The jumps land on 28. Count the jumps. This is the number in 7 × ? = 28.", [{"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]], "pts": [[28, "28", "b"]]}, {"k": "eq", "rows": ["7 × ? = 28"]}]], ["So circle Yes or No. Then finish the sentence.", {"k": "eq", "rows": ["? is a factor of ?", "because ? × ? = ?"]}]], "write": [{"k": "bar", "rows": [{"top": "28", "n": [7, 4, "", "o"]}]}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]], "pts": [[28, "28", "b"]]}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]], "pts": [[28, "28", "b"]]}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]], "pts": [[28, "28", "b"]]}]},
+  "ask": "Circle Yes or No: 7 is a factor of 28. {*Yes|No} // [7] is a factor of [28] because [7] × [4] = [28]."
+ },
+ "youdo-9": {
+  "goal": "We decide: is Noor right that 3.5 is a factor of 21?",
+  "steps": [
+   "Factors are whole numbers.",
+   "3.5 is not a whole number.",
+   "The factors of 21: 1 × 21 and 3 × 7.",
+   "So circle No. The factors of 21 are 1, 3, 7 and 21."
+  ],
+  "why": "3.5 × 6 = 21 is true, but factors must be whole numbers.",
+  "say": [
+   "Factors are whole numbers.",
+   "3.5 is not a factor.",
+   "The factors are 1, 3, 7, 21."
+  ],
+  "answer": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
+  "pic": {"fp": "1wu0bv3", "make": [["Take 21 counters. Make 3 equal rows of 7. 3 and 7 are factors of 21.", {"k": "arr", "r": 3, "c": 7}], ["Make 1 row of 21. 1 and 21 are factors of 21.", {"k": "arr", "r": 1, "c": 21}], ["Try 3.5 rows of 6. The last row is only half a row. Is it a whole row?", {"k": "arr", "r": 4, "c": 6, "on": 21, "hr": [3]}]], "see": [["6 jumps of 3.5 land on 21. The multiplication 3.5 × 6 = 21 is true.", {"k": "line", "lo": 0, "hi": 21, "step": 0.5, "lab": 7, "jumps": [[0.0, 3.5, "3.5"], [3.5, 7.0, "3.5"], [7.0, 10.5, "3.5"], [10.5, 14.0, "3.5"], [14.0, 17.5, "3.5"], [17.5, 21.0, "3.5"]]}], ["Now look at 3.5. It is between 3 and 4. Is it a whole number?", {"k": "line", "lo": 0, "hi": 5, "step": 0.5, "lab": 1, "pts": [[3.5, "3.5", "r"]]}], ["Factors are whole numbers. Draw all the full rows of 21 squares. Look at the side numbers.", {"k": "shape", "shapes": [{"p": [[0, 0], [21, 0], [21, 1], [0, 1]], "grid": true, "t": "1 × 21"}, {"p": [[0, 0], [7, 0], [7, 3], [0, 3]], "grid": true, "t": "3 × 7"}]}], ["So circle Yes or No for Noor. Write why. List the factors of 21.", [{"k": "eq", "rows": ["3.5 is a factor of 21."]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  }
 }

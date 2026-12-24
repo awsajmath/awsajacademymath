@@ -2,12 +2,11 @@
  "pre-0": {
   "goal": "We find: 8 + 5 + 8 + 5 = ?",
   "steps": [
-   "Add in pairs. Start with 8 + 5.",
+   "Look for pairs. There are 2 pairs of 8 + 5.",
    "8 needs 2 to make 10. 5 is 2 and 3.",
-   "10 + 3 = 13, so 8 + 5 = 13.",
-   "The other 8 + 5 is 13 too.",
-   "13 + 13 = 26.",
-   "So 8 + 5 + 8 + 5 = 26."
+   "10 + 3 = 13. One pair makes 13.",
+   "The other pair is 13 too. Add the 2 pairs: 13 + 13.",
+   "So 8 + 5 + 8 + 5 = 13 + 13 = 26."
   ],
   "why": "Each pair 8 + 5 makes 13, and 13 + 13 = 26.",
   "say": [
@@ -15,7 +14,8 @@
    "8 + 5 = 13.",
    "13 + 13 = 26."
   ],
-  "answer": "8 + 5 + 8 + 5 = 26."
+  "answer": "8 + 5 + 8 + 5 = 26.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["", [[13, "13", "g"], [13, "8 + 5", "e"]]]], {"top": "?"}], ["eq", "10 + 3 = [13]", 34]]}, {"k": "gk", "p": [["bar", [["", [[13, "13", "g"], [13, "13", "g"]]]], {"top": "?"}], ["eq", "13 + 13 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[13, "13", "g"], [13, "13", "g"]]]], {"top": "26"}], ["eq", "13 + 13 = [26]", 34]]}]
  },
  "pre-2": {
   "goal": "We find: the missing side.",
@@ -189,7 +189,8 @@
    "The perimeter is 38 cm."
   ],
   "answer": "The perimeter is 38 cm.",
-  "note": "The answer key is empty. The answer (38 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (38 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 300, 260, "7 + ? = 11", "b", 34]]}, {"k": "own", "marks": [["fill", 440, 96, 46, 50, "w"], ["t", 462, 122, "4 cm", "r", 34], ["path", "M112.0,58.0 L366.5,58.0 L366.5,158.0 L512.0,158.0", "r"], ["dot", 112, 58, "r"], ["t", 300, 260, "7 + 2 + 4 = 13", "b", 34]]}, {"k": "own", "marks": [["fill", 440, 96, 46, 50, "w"], ["t", 462, 122, "4 cm", "r", 34], ["path", "M112.0,58.0 L366.5,58.0 L366.5,158.0 L512.0,158.0 L512.0,348.9 L112.0,348.9", "r"], ["dot", 112, 58, "r"], ["t", 300, 260, "13 + 6 + 11 = 30", "b", 34]]}, {"k": "own", "marks": [["fill", 440, 96, 46, 50, "w"], ["t", 462, 122, "4 cm", "r", 34], ["path", "M112.0,58.0 L366.5,58.0 L366.5,158.0 L512.0,158.0 L512.0,348.9 L112.0,348.9 L112.0,58.0", "r"], ["dot", 112, 58, "r"], ["t", 300, 260, "30 + 8 = 38", "b", 34]]}]
  },
  "exit-1": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -205,7 +206,8 @@
    "The perimeter is 24 cm."
   ],
   "answer": "The perimeter is 24 cm.",
-  "note": "The answer key is empty. The answer (24 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (24 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [0, 5], [7, 5], [7, 0]], "sides": ["5 cm", "7 cm", "5 cm", "7 cm"], "right": [0, 1, 2, 3]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [0, 5], [7, 5], [7, 0]], "sides": ["5 cm", "7 cm", "5 cm", "7 cm"], "trace": [0, 1, 3]}], "h": 250}, {"k": "eq", "rows": ["7 + 5 = 12", "12 + 7 = 19"], "size": 30}], [{"k": "shape", "shapes": [{"p": [[0, 0], [0, 5], [7, 5], [7, 0]], "sides": ["5 cm", "7 cm", "5 cm", "7 cm"], "trace": [0, 1, 2, 3]}], "h": 250}, {"k": "eq", "rows": ["19 + 5 = 24 cm"]}]]
  },
  "youdo-2": {
   "goal": "We find: the perimeter of the shape.",
@@ -304,19 +306,99 @@
  "warm-2": {
   "goal": "We find: 468 + 357.",
   "steps": [
-   "Write 468 and 357 in a chart, ones under ones.",
-   "Ones: 8 + 7 = 15. Write 5, exchange 10 ones for 1 ten.",
-   "Tens: 6 + 5 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
-   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "Write 468 and 357 in columns, ones under ones.",
+   "Ones: 8 + 7 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 6 + 5 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8. Write 8.",
    "So 468 + 357 = 825."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange two times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "468 + 357 = 825."
   ],
   "answer": "468 + 357 = 825."
+ },
+ "warm-3": {
+  "goal": "We find: 100 more than 562.",
+  "steps": [
+   "100 more changes the hundreds digit.",
+   "5 hundreds and 1 more is 6 hundreds.",
+   "The other digits stay the same.",
+   "So 100 more than 562 is 662."
+  ],
+  "why": "100 is 1 hundred.",
+  "say": [
+   "100 more: 562 + 100.",
+   "100 more than 562 is 662."
+  ],
+  "answer": "100 more than 562 is 662."
+ },
+ "pre-1": {
+  "goal": "We find: what is perimeter?",
+  "steps": [
+   "Start at one corner of a shape.",
+   "Go along every side, back to the start.",
+   "The length of that path is the perimeter.",
+   "So perimeter is the distance around."
+  ],
+  "why": "We measure the edge of the shape, not the space inside it.",
+  "say": [
+   "Trace the edge.",
+   "Go all the way around.",
+   "Perimeter is the distance around."
+  ],
+  "answer": "Perimeter is the distance around a shape."
+ },
+ "wedo-3": {
+  "goal": "We find: is perimeter the number of squares inside a shape?",
+  "steps": [
+   "Perimeter is the distance around a shape.",
+   "The squares inside tell the area.",
+   "The sentence tells about the squares inside. That is area.",
+   "So it is False. Perimeter is the distance around."
+  ],
+  "why": "Perimeter goes around. Area is inside.",
+  "say": [
+   "Perimeter is around.",
+   "Area is inside.",
+   "The sentence is False."
+  ],
+  "answer": "False. Perimeter is the distance around."
+ },
+ "ido-2": {
+  "goal": "We find: how many sides Asma forgot, and the perimeter.",
+  "steps": [
+   "Asma added only the sides with a number: 5 + 2 + 4 + 8 = 19.",
+   "The short side in the middle: 8 − 5 = 3 cm.",
+   "The left side: 2 + 4 = 6 cm.",
+   "So Asma forgot 2 sides. 5 + 2 + 3 + 4 + 8 + 6 = 28. The perimeter is 28 cm."
+  ],
+  "why": "Perimeter is the length all the way around. We add every side, also the sides with no number.",
+  "say": [
+   "Go all the way around.",
+   "Find the missing sides.",
+   "Add every side."
+  ],
+  "answer": "Asma forgot 2 sides. The perimeter is 28 cm.",
+  "pic": {
+   "fp": "1q9p42o",
+   "make": [
+    ["Look at the shape. Cut 1 paper strip for each side with a number.", [{"k": "own", "crop": [-4, 0, 628, 416]}, {"k": "bar", "rows": [{"parts": [[5, "5 cm", "o"], [2, "2 cm", "o"], [4, "4 cm", "o"], [8, "8 cm", "o"]]}]}]],
+    ["Put the 4 strips end to end. This is Asma's 19 cm. Did Asma use every side?", {"k": "bar", "rows": [{"parts": [[5, "5 cm", "o"], [2, "2 cm", "o"], [4, "4 cm", "o"], [8, "8 cm", "o"]], "top": "19 cm"}]}],
+    ["Cut strips for the sides with no number. Add them. How long is the line now?", {"k": "bar", "rows": [{"parts": [[5, "5 cm", "o"], [2, "", "o"], [4, "4 cm", "o"], [8, "8 cm", "o"], [3, "?", "y"], [6, "?", "y"]], "top": "? cm", "under": [[1, 1, "2 cm"]]}]}]
+   ],
+   "see": [
+    ["Asma added the 4 numbers and got 19. Trace the sides that Asma used.", {"k": "own", "marks": [["line", 112, 58, 362, 58, "r"], ["line", 362, 58, 362, 158, "r"], ["line", 512, 158, 512, 358, "r"], ["line", 112, 358, 512, 358, "r"]], "crop": [-4, 0, 628, 416]}],
+    ["Perimeter goes all the way around. Which sides have no number?", {"k": "own", "marks": [["t", 70, 208, "?", "r", 40], ["t", 437, 194, "?", "r", 40]], "crop": [-4, 0, 628, 416]}],
+    ["Go across. The bottom is 8 cm. The top is 5 cm. The short side: 8 − 5 = ?", {"k": "own", "marks": [["t", 437, 190, "8 − 5 = ?", "r", 28], ["line", 362, 158, 512, 158, "r"]], "crop": [-4, 0, 628, 416]}],
+    ["8 − 5 = 3. The short side is 3 cm.", {"k": "own", "marks": [["t", 437, 190, "3 cm", "r", 34], ["line", 362, 158, 512, 158, "r"]], "crop": [-4, 0, 628, 416]}],
+    ["Go down. The right sides are 2 cm and 4 cm. The left side: 2 + 4 = ?", {"k": "own", "marks": [["t", 437, 190, "3 cm", "r", 34], ["t", 190, 208, "2 + 4 = ?", "r", 28], ["line", 112, 58, 112, 358, "r"]], "crop": [-4, 0, 628, 416]}],
+    ["2 + 4 = 6. The left side is 6 cm.", {"k": "own", "marks": [["t", 437, 190, "3 cm", "r", 34], ["t", 56, 208, "6 cm", "r", 34], ["line", 112, 58, 112, 358, "r"]], "crop": [-4, 0, 628, 416]}],
+    ["So add all 6 sides. Write how many sides Asma forgot. Write the perimeter.", {"k": "own", "marks": [["t", 437, 190, "3 cm", "r", 34], ["t", 56, 208, "6 cm", "r", 34]], "crop": [-4, 0, 628, 416]}]
+   ]
+  }
  }
 }

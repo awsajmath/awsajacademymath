@@ -92,21 +92,40 @@
    "It joins both parts.",
    "The whole is 9."
   ],
-  "answer": "The whole is 9."
+  "answer": "The whole is 9.",
+  "pic": {
+   "fp": "1ttd4gu",
+   "see": [
+    ["Point to the 3 numbers: 9, 5 and 4.", {"k": "own", "crop": [-6, -4, 174, 162]}],
+    ["Follow the lines. Which circle joins to both parts?", {"k": "own", "crop": [-6, -4, 174, 162], "marks": [["line", 64.6, 67.8, 54.4, 86.4, "g"], ["line", 97.4, 67.8, 107.6, 86.4, "g"]]}],
+    ["Put the 2 parts together. That is the whole.", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "whole = ?", "per": 11}]]}]],
+    ["So circle the number that is the whole.", {"k": "own", "crop": [-6, -4, 174, 162]}]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We find: how many green cubes?",
   "steps": [
    "Find the green cubes.",
-   "Touch and count: 1, 2, 3.",
-   "So there are 3 green cubes."
+   "Touch each green cube. Count: 1, 2 ...",
+   "So the last number is 3. There are 3 green cubes."
   ],
-  "why": "We said 3 for the last green cube.",
+  "why": "The last number we say tells how many.",
   "say": [
-   "A tower of 5 has 2 parts.",
+   "Touch and count.",
+   "The last number is 3.",
    "There are 3 green cubes."
   ],
-  "answer": "There are 3 green cubes."
+  "answer": "There are 3 green cubes.",
+  "pic": {
+   "fp": "1h3fdlh",
+   "see": [
+    ["Look at the tower. Point to the green cubes.", {"k": "own", "crop": [-50, -4, 148, 216], "marks": [["path", "M1,1 h46 v125 h-46 Z", "b"]]}],
+    ["Touch each green cube. Count: 1, 2 ...", {"k": "own", "crop": [-50, -4, 148, 216], "marks": [["t", 24, 24, "1", "w", 26], ["t", 24, 64, "2", "w", 26], ["t", 24, 104, "?", "w", 26]]}],
+    ["So write the last number you say.", {"k": "own", "crop": [-50, -4, 148, 216], "marks": [["path", "M1,1 h46 v125 h-46 Z", "b"], ["t", 75, 64, "?", "b", 34]]}]
+   ]
+  },
+  "fill": ["3"]
  },
  "ido-0": {
   "goal": "We find: how many balloons are not red.",
@@ -123,40 +142,43 @@
    "6 − 2 = 4.",
    "4 balloons are not red."
   ],
-  "answer": "4 balloons are not red."
+  "answer": "4 balloons are not red.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "4", "g"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 2 = 4"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many balloons are not red.", "k", 26]}, {"k": "story", "nums": ["6", "2"], "q": "Find how many balloons are not red."}, {"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "?", "o", "d"]], "top": "6"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "?", "o", "d"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "?", "o", "d"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 2 = ?"]}]]
  },
  "ido-1": {
-  "goal": "We find: the subtraction. Start with the whole.",
+  "goal": "We find: 8 − 5. We start with the whole.",
   "steps": [
-   "The whole is 8. Write it first.",
-   "One part is 5. Take it away: 8 − 5.",
-   "Count on from 5 to 8: 6, 7, 8. That is 3.",
-   "So 8 − 5 = 3."
+   "The whole is 8. Draw 8 dots.",
+   "One part is 5. Ring 5 dots.",
+   "Count the dots with no ring.",
+   "So the other part is 3. 8 − 5 = 3."
   ],
-  "why": "5 and 3 make 8, so 8 take away 5 is 3.",
+  "why": "The whole is made of 2 parts. Take away one part and the other part is left.",
   "say": [
-   "Whole − part = part.",
-   "The whole goes first.",
+   "The whole is 8.",
+   "One part is 5.",
    "8 − 5 = 3."
   ],
-  "answer": "8 − 5 = 3."
+  "answer": "The other part is 3. 8 − 5 = 3."
  },
  "wedo-0": {
-  "goal": "We find: 5 tanks. 3 have fish. How many do not have fish?",
+  "goal": "We find: how many tanks do not have fish.",
   "steps": [
-   "5 tanks is the whole.",
-   "3 with fish is one part.",
-   "Take away 3 from 5: 5 − 3.",
-   "Count on from 3 to 5: 4, 5. That is 2.",
-   "So 2 tanks do not have fish. 5 − 3 = 2."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 3.",
+   "The whole is 5 tanks. Draw 5 dots.",
+   "3 have fish. Ring 3 dots.",
+   "Count the dots with no ring. They do not have fish.",
+   "So 5 − 3 = 2. 2 tanks do not have fish."
   ],
-  "why": "3 and 2 make 5, so 5 − 3 = 2.",
+  "why": "The whole is made of 2 parts. Take away one part and the other part is left.",
   "say": [
-   "The whole is all the tanks.",
-   "5 is 3 and 2.",
+   "The whole is 5 tanks.",
+   "3 have fish.",
    "5 − 3 = 2."
   ],
-  "answer": "2 tanks do not have fish."
+  "answer": "5 − 3 = 2. 2 tanks do not have fish."
  },
  "wedo-1": {
   "goal": "We decide: which subtraction is right?",
@@ -172,23 +194,39 @@
    "The whole comes first.",
    "I circle 5 − 2 = 3."
   ],
-  "answer": "5 − 2 = 3 is right."
+  "answer": "5 − 2 = 3 is right.",
+  "pic": {
+   "fp": "1pcnj6d",
+   "make": [
+    ["Take 2 counters. Can you take 5 away?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 11}], ["t", "Take away 5?", "k", 30]]}],
+    ["No. 2 is not enough. Take 5 counters.", {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}]]}],
+    ["Take 2 away. How many are left?", {"k": "gk", "p": [["cu", [[5, "r"]], {"x": 2, "lab": "? left", "per": 11}]]}],
+    ["3 are left. Which number did you start with?", {"k": "gk", "p": [["cu", [[5, "r"]], {"x": 2, "lab": "3 left", "per": 11}]]}]
+   ],
+   "see": [
+    ["Look at the top circle. It is the whole.", {"k": "own", "crop": [-96, -4, 378, 188], "marks": [["t", 192, 44, "whole", "b", 24]]}],
+    ["Look at 2 and 3. They are the parts.", {"k": "own", "crop": [-96, -4, 378, 188], "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}],
+    ["Point to the first one. Does it start with the whole?", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 170, "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "cards", "items": ["5 − 2 = 3", "2 − 5 = 3"], "now": [0]}]],
+    ["Point to the next one. Does it start with the whole?", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 170, "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "cards", "items": ["5 − 2 = 3", "2 − 5 = 3"], "now": [1]}]],
+    ["So circle the one that starts with the whole.", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 170, "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "cards", "items": ["5 − 2 = 3", "2 − 5 = 3"]}]]
+   ]
+  }
  },
  "wedo-2": {
-  "goal": "We find: the other part. The whole is 8. One part is 4.",
+  "goal": "We find: the other part. 8 − 4.",
   "steps": [
-   "Find the whole: the circle with 2 lines. 8.",
-   "One part is 4.",
-   "8 is 4 and 4.",
+   "Find the whole: the circle with 2 lines. It is 8. Draw 8 dots.",
+   "One part is 4. Ring 4 dots.",
+   "Count the dots with no ring.",
    "So the other part is 4. 8 − 4 = 4."
   ],
-  "why": "4 and 4 make 8.",
+  "why": "The whole is made of 2 parts. Take away one part and the other part is left.",
   "say": [
-   "The whole is still first.",
-   "8 is 4 and 4.",
+   "The whole is 8.",
+   "One part is 4.",
    "8 − 4 = 4."
   ],
-  "answer": "The other part is 4."
+  "answer": "The other part is 4. 8 − 4 = 4."
  },
  "wedo-3": {
   "goal": "We find: how many shirts are not blue.",
@@ -205,95 +243,100 @@
    "6 − 4 = 2.",
    "2 shirts are not blue."
   ],
-  "answer": "2 shirts are not blue."
+  "answer": "2 shirts are not blue.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [2, "2", "g"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many shirts are not blue.", "k", 26]}, {"k": "story", "nums": ["6", "4"], "q": "Find how many shirts are not blue."}, {"k": "bar", "rows": [{"parts": [[4, "4", "b"], [2, "?", "o", "d"]], "top": "6"}]}, [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [2, "?", "o", "d"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}], [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [2, "?", "o", "d"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}]]
  },
  "youdo-0": {
-  "goal": "We find: 5 children. 2 have hats. How many do not have hats?",
+  "goal": "We find: how many children do not have hats.",
   "steps": [
-   "5 children is the whole.",
-   "2 with hats is one part.",
-   "Take away 2 from 5: 5 − 2.",
-   "Count back 2 from 5: 4, 3.",
-   "So 3 children do not have hats. 5 − 2 = 3."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 2.",
+   "The whole is 5 children. Draw 5 dots.",
+   "2 have hats. Ring 2 dots.",
+   "Count the dots with no ring. They do not have hats.",
+   "So 5 − 2 = 3. 3 children do not have hats."
   ],
-  "why": "2 and 3 make 5, so 5 − 2 = 3.",
+  "why": "The whole is made of 2 parts. Take away one part and the other part is left.",
   "say": [
-   "The whole is all the children.",
-   "5 is 2 and 3.",
+   "The whole is 5 children.",
+   "2 have hats.",
    "5 − 2 = 3."
   ],
-  "answer": "3 children do not have hats."
+  "answer": "5 − 2 = 3. 3 children do not have hats."
  },
  "youdo-1": {
-  "goal": "We find: 7 ice creams. 4 have sprinkles. How many do not have sprinkles?",
+  "goal": "We find: how many ice creams do not have sprinkles.",
   "steps": [
-   "7 ice creams is the whole.",
-   "4 with sprinkles is one part.",
-   "Take away 4 from 7: 7 − 4.",
-   "Count on from 4 to 7: 5, 6, 7. That is 3.",
-   "So 3 ice creams do not have sprinkles. 7 − 4 = 3."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 4.",
+   "The whole is 7 ice creams. Draw 7 dots.",
+   "4 have sprinkles. Ring 4 dots.",
+   "Count the dots with no ring. They do not have sprinkles.",
+   "So 7 − 4 = 3. 3 ice creams do not have sprinkles."
   ],
-  "why": "4 and 3 make 7, so 7 − 4 = 3.",
+  "why": "The whole is made of 2 parts. Take away one part and the other part is left.",
   "say": [
-   "The whole is 7.",
-   "7 is 4 and 3.",
+   "The whole is 7 ice creams.",
+   "4 have sprinkles.",
    "7 − 4 = 3."
   ],
-  "answer": "3 ice creams do not have sprinkles."
+  "answer": "7 − 4 = 3. 3 ice creams do not have sprinkles."
  },
  "youdo-2": {
-  "goal": "We find: the other part. The whole is 6.",
+  "goal": "We find: the other part. 6 − 4.",
   "steps": [
-   "The whole is 6.",
-   "Count the counters in the part: 4.",
-   "Draw counters on to make 6: 5, 6. That is 2.",
+   "The whole is 6. Draw 6 dots.",
+   "One part is 4. Ring 4 dots.",
+   "Count the dots with no ring.",
    "So the other part is 2. 6 − 4 = 2."
   ],
-  "why": "4 and 2 make 6.",
+  "why": "The whole is made of 2 parts. Take away one part and the other part is left.",
   "say": [
    "The whole is 6.",
-   "4 and 2 make 6.",
+   "One part is 4.",
    "6 − 4 = 2."
   ],
-  "answer": "The other part is 2."
+  "answer": "The other part is 2. 6 − 4 = 2."
  },
  "youdo-3": {
-  "goal": "We find: the missing part. The whole is 8. One part is 7.",
+  "goal": "We find: the missing part. 8 − 7.",
   "steps": [
-   "The whole is 8. One part is 7.",
-   "Count on from 7 to 8: 1.",
+   "The whole is 8. Draw 8 dots.",
+   "One part is 7. Ring 7 dots.",
+   "Count the dots with no ring.",
    "So the missing part is 1. 8 − 7 = 1."
   ],
-  "why": "7 and 1 make 8.",
+  "why": "The whole is made of 2 parts. Take away one part and the other part is left.",
   "say": [
-   "I use the bond.",
-   "8 is 7 and 1.",
+   "The whole is 8.",
+   "One part is 7.",
    "8 − 7 = 1."
   ],
-  "answer": "The missing part is 1."
+  "answer": "The missing part is 1. 8 − 7 = 1."
  },
  "youdo-4": {
-  "goal": "We find: the missing part. The whole is at the bottom.",
+  "goal": "We find: the missing part. 10 − 3.",
   "steps": [
-   "Find the whole: at the bottom, 10.",
-   "One part is 3.",
-   "Count on from 3 to 10: that is 7.",
+   "Find the whole: it is at the bottom, 10. Draw 10 dots.",
+   "One part is 3. Ring 3 dots.",
+   "Count the dots with no ring.",
    "So the missing part is 7. 10 − 3 = 7."
   ],
-  "why": "3 and 7 make 10.",
+  "why": "The whole is made of 2 parts. Take away one part and the other part is left.",
   "say": [
-   "The whole can be at the bottom.",
-   "10 is 3 and 7.",
+   "The whole is 10.",
+   "One part is 3.",
    "10 − 3 = 7."
   ],
-  "answer": "The missing part is 7."
+  "answer": "The missing part is 7. 10 − 3 = 7."
  },
  "youdo-5": {
   "goal": "We find: a subtraction for the shapes.",
   "steps": [
-   "Count all the shapes: 8. That is the whole.",
-   "Count the triangles: 5. That is one part.",
-   "The squares are the other part: 3.",
+   "There are 8 shapes. That is the whole.",
+   "There are 5 triangles. That is one part.",
+   "Take the triangles away. Count the squares.",
    "So 8 − 5 = 3."
   ],
   "why": "5 triangles and 3 squares make 8 shapes. 8 − 3 = 5 is also right.",
@@ -302,14 +345,31 @@
    "Take away 1 part.",
    "8 − 5 = 3."
   ],
-  "answer": "8 − 5 = 3 (or 8 − 3 = 5)."
+  "answer": "8 − 5 = 3 (or 8 − 3 = 5).",
+  "note": "8 − 3 = 5 is also right: take the squares away.",
+  "pic": {
+   "fp": "1fl1ym1",
+   "make": [
+    ["Put 5 red counters for the triangles.", {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}]]}],
+    ["Put 3 blue counters for the squares. That is 8 in all.", {"k": "gk", "p": [["cu", [[5, "r"], [3, "b"]], {"per": 11}]]}],
+    ["Take the red ones away. How many are left?", {"k": "gk", "p": [["cu", [[5, "e"], [3, "b"]], {"per": 11}], ["eq", "8 − 5 = [?]", 44]]}]
+   ],
+   "see": [
+    ["Look at the shapes. There are 8 in all.", {"k": "own"}],
+    ["Count the triangles.", {"k": "own", "marks": [["path", "M2,2 H248 V54 H61 V126 H2 Z", "b"]]}],
+    ["There are 5 triangles. 5 is one part.", {"k": "own", "marks": [["t", 29, 36, "1", "w", 22], ["t", 93, 36, "2", "w", 22], ["t", 157, 36, "3", "w", 22], ["t", 221, 36, "4", "w", 22], ["t", 29, 106, "5", "w", 22]]}],
+    ["Cross out the triangles. How many shapes are left?", [{"k": "own", "h": 190, "marks": [["x", 9, 8, 40, 40], ["x", 73, 8, 40, 40], ["x", 137, 8, 40, 40], ["x", 201, 8, 40, 40], ["x", 9, 78, 40, 40]]}, {"k": "gk", "p": [["eq", "8 − 5 = [?]", 44]]}]],
+    ["So write the subtraction.", [{"k": "own", "h": 190, "marks": [["x", 9, 8, 40, 40], ["x", 73, 8, 40, 40], ["x", 137, 8, 40, 40], ["x", 201, 8, 40, 40], ["x", 9, 78, 40, 40]]}, {"k": "gk", "p": [["eq", "8 − [ ] = [ ]", 44]]}]]
+   ]
+  },
+  "box": ["5", "3"]
  },
  "youdo-6": {
-  "goal": "We find: 2 subtractions. The whole is 9. The parts are 6 and 3.",
+  "goal": "We find: 2 subtractions for the whole 9.",
   "steps": [
-   "The whole is 9.",
-   "Take away 6: 3 are left. 9 − 6 = 3.",
-   "Take away 3: 6 are left. 9 − 3 = 6.",
+   "The whole is 9. It goes first.",
+   "Take away the part 6. The other part is left.",
+   "Then take away the part 3. The other part is left.",
    "So 9 − 6 = 3 and 9 − 3 = 6."
   ],
   "why": "6 and 3 make 9, so taking away one part leaves the other.",
@@ -318,7 +378,22 @@
    "9 − 6 = 3.",
    "9 − 3 = 6."
   ],
-  "answer": "9 − 6 = 3 and 9 − 3 = 6."
+  "answer": "9 − 6 = 3 and 9 − 3 = 6.",
+  "pic": {
+   "fp": "1jv35if",
+   "make": [
+    ["Take 6 red and 3 blue counters. That is 9.", {"k": "gk", "p": [["cu", [[6, "r"], [3, "b"]], {"per": 11}]]}],
+    ["Take the 6 red away. How many are left?", {"k": "gk", "p": [["cu", [[6, "e"], [3, "b"]], {"per": 11}], ["eq", "9 − 6 = [?]", 44]]}],
+    ["Put them back. Take the 3 blue away. How many are left?", {"k": "gk", "p": [["cu", [[6, "r"], [3, "e"]], {"per": 11}], ["eq", "9 − 3 = [?]", 44]]}]
+   ],
+   "see": [
+    ["Look at the top circle. The whole is 9.", {"k": "own", "crop": [-6, -4, 174, 162], "marks": [["path", "M44,38 a37,37 0 1,0 74,0 a37,37 0 1,0 -74,0", "b"]]}],
+    ["Take away the part 6. Which part is left?", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 190, "marks": [["x", 14, 92, 48, 48]]}, {"k": "gk", "p": [["eq", "9 − 6 = [?]", 44]]}]],
+    ["Now take away the part 3. Which part is left?", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 190, "marks": [["x", 100, 92, 48, 48]]}, {"k": "gk", "p": [["eq", "9 − 3 = [?]", 44]]}]],
+    ["So write the 2 subtractions. Put the whole first.", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 190}, {"k": "gk", "p": [["eq", "9 − [ ] = [ ]", 44], ["eq", "9 − [ ] = [ ]", 44]]}]]
+   ]
+  },
+  "box": ["6", "3", "3", "6"]
  },
  "youdo-7": {
   "goal": "We decide: Wafa writes 2 − 5 = 3. True or False?",
@@ -334,22 +409,41 @@
    "I circle False.",
    "5 − 2 = 3."
   ],
-  "answer": "It is False. The right one is 5 − 2 = 3."
+  "answer": "It is False. The right one is 5 − 2 = 3.",
+  "pic": {
+   "fp": "1r9trx3",
+   "make": [
+    ["Take 2 counters. Can you take 5 away?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 11}], ["t", "Take away 5?", "k", 30]]}],
+    ["No. 2 is not enough. Put 3 more counters.", {"k": "gk", "p": [["cu", [[2, "r"], [3, "b"]], {"per": 11}]]}],
+    ["Now take the 2 red away. 3 are left. How many at the start?", {"k": "gk", "p": [["cu", [[2, "e"], [3, "b"]], {"per": 11}], ["eq", "[?] − 2 = 3", 44]]}]
+   ],
+   "see": [
+    ["Look at the top circle. It is the whole.", {"k": "own", "crop": [-96, -4, 378, 188], "marks": [["t", 192, 44, "whole", "b", 24]]}],
+    ["Look at 2 and 3. They are the parts.", {"k": "own", "crop": [-96, -4, 378, 188], "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}],
+    ["Wafa starts with 2. Is 2 the whole or a part?", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 180, "marks": [["path", "M1,136 a43,43 0 1,0 86,0 a43,43 0 1,0 -86,0", "b"], ["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "gk", "p": [["eq", "{r:2} − 5 = 3", 44]]}]],
+    ["2 is a part. The whole must go first.", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 180, "marks": [["path", "M50,44 a43,43 0 1,0 86,0 a43,43 0 1,0 -86,0", "b"], ["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "gk", "p": [["eq", "{r:2} − 5 = 3", 44]]}]],
+    ["So circle True or False. Write the whole first.", [{"k": "own", "crop": [-96, -4, 378, 188], "h": 165, "marks": [["t", 192, 44, "whole", "b", 24], ["t", -46, 136, "part", "b", 24], ["t", 232, 136, "part", "b", 24]]}, {"k": "gk", "p": [["eq", "2 − 5 = 3", 38], ["eq", "[?] − 2 = 3", 38], ["opt", ["True", "False"]]]}]]
+   ]
+  },
+  "fill": ["5"]
  },
  "exit-0": {
-  "goal": "We find: the other part. The whole is 6. One part is 2.",
+  "goal": "We find: the other part. 6 − 2.",
   "steps": [
-   "The whole is 6. One part is 2.",
-   "Take away 2: count back 5, 4.",
+   "The whole is 6. Draw 6 dots.",
+   "One part is 2. Ring 2 dots.",
+   "Count the dots with no ring.",
    "So the other part is 4. 6 − 2 = 4."
   ],
-  "why": "2 and 4 make 6.",
+  "why": "The whole is made of 2 parts. Take away one part and the other part is left.",
   "say": [
    "The whole is 6.",
-   "Take away 2.",
+   "One part is 2.",
    "6 − 2 = 4."
   ],
-  "answer": "The other part is 4."
+  "answer": "The other part is 4. 6 − 2 = 4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["pw", "6", ["2", "?"]], ["cu", [[6, "r"]], {"per": 11}]]}, {"k": "grp", "n": 1, "each": 2, "left": 4, "as": "dot"}, [{"k": "grp", "n": 1, "each": 2, "left": 4, "as": "dot"}, {"k": "gk", "p": [["eq", "6 − 2 = [?]", 38]]}], [{"k": "grp", "n": 1, "each": 2, "left": 4, "as": "dot"}, {"k": "gk", "p": [["pw", "6", ["2", "4"]], ["eq", "6 − 2 = {b:4}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: the subtraction. The whole is 5. One part is 3.",
@@ -366,5 +460,24 @@
    "5 − 3 = 2."
   ],
   "answer": "5 − 3 = 2."
+ },
+ "youdo-8": {
+  "goal": "We find: how many cars are not blue.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 2.",
+   "Draw a Put together bar. The whole is 7. One part is 2. The other part is the ? box.",
+   "Take the part from the whole: 7 − 2.",
+   "So 7 − 2 = 5. 5 cars are not blue."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 2 + 5 = 7.",
+  "say": [
+   "A part is missing.",
+   "7 − 2 = 5.",
+   "5 cars are not blue."
+  ],
+  "answer": "5 cars are not blue.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "5", "g"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = 5"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cars are not blue.", "k", 26]}, {"k": "story", "nums": ["7", "2"], "q": "Find how many cars are not blue."}, {"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = ?"]}]]
  }
 }

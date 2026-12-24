@@ -57,7 +57,7 @@
     },
     {
      "id": "K_Subtraction_take_away_How_many_left",
-     "title": "Subtraction - take away (How many left )",
+     "title": "Subtraction - take away (How many left)",
      "week": "W00",
      "codes": [
       "K.OA.A.2"
@@ -76,73 +76,37 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 21,
+    "warn": 12,
     "findings": [
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.K Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Part_whole_model as the lesson has it"
-     },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Part_whole_model as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.K Step pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Number_bonds_to_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.K Step pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Number_bonds_to_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.K Step pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Subtraction_take_away_How_many_left as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.K Step pre 9",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Add_or_subtract_1_or_2 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.K Step pre 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Add_or_subtract_1_or_2 as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Part_whole_model as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Part_whole_model as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Part_whole_model as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Part_whole_model as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Part_whole_model as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Number_bonds_to_10 as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Number_bonds_to_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Number_bonds_to_10 as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Number_bonds_to_10 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -154,23 +118,17 @@
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step post 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Add_or_subtract_1_or_2 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Add_or_subtract_1_or_2 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step post 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Add_or_subtract_1_or_2 as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Add_or_subtract_1_or_2 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Part_whole_model as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.K Step postb 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of K_Part_whole_model as the lesson has it"
      },
@@ -178,29 +136,17 @@
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Number_bonds_to_10 as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Number_bonds_to_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Number_bonds_to_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.K Step postb 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Subtraction_take_away_How_many_left as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Number_bonds_to_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Step postb 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Add_or_subtract_1_or_2 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.K Step postb 10",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of K_Add_or_subtract_1_or_2 as the lesson has it"
      }
@@ -217,6 +163,55 @@
       {
        "id": "RUNG_addition-subtraction_K-rung-pre-1",
        "n": 1,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Ebtisam says: 6 is a part. 2 is a part. The whole is 4. Is Ebtisam right?",
+       "form_prompt": "Ebtisam says: 6 is a part. 2 is a part. The whole is 4. Is Ebtisam right? Type Yes or No: (a) ___ The whole is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "No; 8",
+       "accept": [
+        "No; 8",
+        "No;8",
+        "No, 8",
+        "no; 8",
+        "no;8",
+        "no, 8"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. A part cannot be bigger than the whole. The whole is 8.",
+       "points": 1,
+       "help": "Say: \"Ebtisam says: 6 is a part. 2 is a part. The whole is 4. Is Ebtisam right?\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Ebtisam says: 6 is a part. 2 is a part. The whole is 4. Is Ebtisam right?\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Yes No The whole is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-1.png",
+       "source_lesson": {
+        "id": "K_Part_whole_model",
+        "title": "Part-whole model",
+        "url": "/lessons/k-part-whole-model/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "pwm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "7": "6",
+        "9": "8"
+       },
+       "skill": 1,
+       "step": "k-part-whole-model"
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-2",
+       "n": 2,
        "ccss": [
         "K.OA.A.3"
        ],
@@ -241,54 +236,13 @@
        "answer_line": "___ is a part. ___ is a part. The whole is ___ .",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-1.png",
-       "source_lesson": {
-        "id": "K_Part_whole_model",
-        "title": "Part-whole model",
-        "url": "/lessons/k-part-whole-model/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "pwm"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "k-part-whole-model"
-      },
-      {
-       "id": "RUNG_addition-subtraction_K-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "The whole is on the side. Complete it.",
-       "form_prompt": "The whole is on the side. Complete it. (a) ___ is the whole. (b) ___ is a part. (c) ___ is a part. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 2; 6",
-       "accept": [
-        "8; 2; 6",
-        "8, 2, 6"
-       ],
-       "paper_answer": "8 is the whole",
-       "answer_full": "8 is the whole. 2 is a part. 6 is a part.",
-       "points": 1,
-       "help": "Say: \"The whole is on the side. Complete it.\" Point to the picture. Read the answer line: \"blank is the whole. blank is a part. blank is a part.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The whole is on the side. Complete it.\" Point to the picture. Read the answer line: \"blank is the whole. blank is a part. blank is a part.\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ is the whole. ___ is a part. ___ is a part.",
-       "scoring": "teacher",
-       "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Part_whole_model",
         "title": "Part-whole model",
         "url": "/lessons/k-part-whole-model/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 2",
         "helper": "pwm"
        },
        "how": "as in the lesson, no number to change",
@@ -304,23 +258,22 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.4",
-       "prompt": "Find the bond to 10.",
-       "form_prompt": "Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them.",
+       "prompt": "The whole is 10. One part is 2. Find the other part.",
+       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "9; 1",
+       "answer": "8",
        "accept": [
-        "9; 1",
-        "9, 1"
+        "8"
        ],
-       "paper_answer": "9 + 1 = 10",
-       "answer_full": "9 + 1 = 10",
+       "paper_answer": "8",
+       "answer_full": "8. 2 + 8 = 10",
        "points": 1,
-       "help": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + ___ = 10",
+       "answer_line": "2 + ___ = 10",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-3.png",
@@ -329,11 +282,14 @@
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_tf"
+        "problem": "Exit ticket 1",
+        "helper": "pw"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "7": "8"
+       },
        "skill": 2,
        "step": "k-number-bonds-to-10"
       },
@@ -345,23 +301,22 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.4",
-       "prompt": "Find the bond to 10.",
-       "form_prompt": "Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Complete the bar model.",
+       "form_prompt": "Complete the bar model. 8 + ___ = 10",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "0; 10",
+       "answer": "2",
        "accept": [
-        "0; 10",
-        "0, 10"
+        "2"
        ],
-       "paper_answer": "0 + 10 = 10",
-       "answer_full": "0 + 10 = 10",
+       "paper_answer": "2",
+       "answer_full": "2. 8 + 2 = 10",
        "points": 1,
-       "help": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete the bar model.\" Point to the picture. Read the answer line: \"8 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the bar model.\" Point to the picture. Read the answer line: \"8 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + ___ = 10",
+       "answer_line": "8 + ___ = 10",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-4.png",
@@ -370,11 +325,14 @@
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "_tf"
+        "problem": "You Do 4",
+        "helper": "bar10"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "3": "2"
+       },
        "skill": 2,
        "step": "k-number-bonds-to-10"
       },
@@ -386,21 +344,25 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
-       "prompt": "Mo has 2 coins. Ben gives Mo 3 more coins. How many coins now?",
-       "form_prompt": "Mo has 2 coins. Ben gives Mo 3 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Mo has 2 coins. Bilal gives Mo 3 more coins. How many coins now?",
+       "form_prompt": "Mo has 2 coins. Bilal gives Mo 3 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 coins. 2; 3; 5",
+       "answer": "2; 3; 5",
        "accept": [
-        "5 coins. 2; 3; 5",
-        "5 coins. 2, 3, 5"
+        "2; 3; 5",
+        "2;3;5",
+        "2, 3, 5",
+        "3; 2; 5",
+        "3;2;5",
+        "3, 2, 5"
        ],
        "paper_answer": "5",
        "answer_full": "5 coins. 2 + 3 = 5",
        "points": 1,
-       "help": "Say: \"Mo has 2 coins. Ben gives Mo 3 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Mo has 2 coins. Ben gives Mo 3 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Mo has 2 coins. Bilal gives Mo 3 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo has 2 coins. Bilal gives Mo 3 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -431,21 +393,25 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
-       "prompt": "Mo has 2 coins. Ben gives Mo 6 more coins. How many coins now?",
-       "form_prompt": "Mo has 2 coins. Ben gives Mo 6 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Mo has 2 coins. Bilal gives Mo 6 more coins. How many coins now?",
+       "form_prompt": "Mo has 2 coins. Bilal gives Mo 6 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8 coins. 2; 6; 8",
+       "answer": "2; 6; 8",
        "accept": [
-        "8 coins. 2; 6; 8",
-        "8 coins. 2, 6, 8"
+        "2; 6; 8",
+        "2;6;8",
+        "2, 6, 8",
+        "6; 2; 8",
+        "6;2;8",
+        "6, 2, 8"
        ],
        "paper_answer": "8",
        "answer_full": "8 coins. 2 + 6 = 8",
        "points": 1,
-       "help": "Say: \"Mo has 2 coins. Ben gives Mo 6 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Mo has 2 coins. Ben gives Mo 6 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Mo has 2 coins. Bilal gives Mo 6 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo has 2 coins. Bilal gives Mo 6 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -498,7 +464,7 @@
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 1",
@@ -521,35 +487,39 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
-       "prompt": "Count the cubes. Write the answer.",
-       "form_prompt": "Count the cubes. Write the answer. 5 − 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "10 cars in the parking lot. 2 cars leave. Write how many are left.",
+       "form_prompt": "10 cars in the parking lot. 2 cars leave. Write how many are left. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "10; 2; 8",
        "accept": [
-        "1"
+        "10; 2; 8",
+        "10, 2, 8"
        ],
-       "paper_answer": "1",
-       "answer_full": "1",
+       "paper_answer": "10 − 2 = 8",
+       "answer_full": "10 − 2 = 8. 8 cars are left.",
        "points": 1,
-       "help": "Say: \"Count the cubes. Write the answer.\" Point to the picture. Read the answer line: \"5 − 4 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cubes. Write the answer.\" Point to the picture. Read the answer line: \"5 − 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"10 cars in the parking lot. 2 cars leave. Write how many are left.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"10 cars in the parking lot. 2 cars leave. Write how many are left.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "5 − 4 = ___",
-       "scoring": "auto",
+       "answer_line": null,
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-8.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "Name"
+        "problem": "You Do 4",
+        "helper": "rowx"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "8"
+       },
        "skill": 4,
        "step": "k-subtraction-take-away-how-many-left"
       },
@@ -561,36 +531,38 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.5",
-       "prompt": "Write the answer.",
-       "form_prompt": "Write the answer. 2 + 1 = (a) ___ 4 − 2 = (b) ___ 3 − 3 = (c) ___ 3 + 2 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle 6. Draw 2 jumps back.",
+       "form_prompt": "Circle 6. Draw 2 jumps back. 6 − 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 2; 0; 5",
+       "answer": "4",
        "accept": [
-        "3; 2; 0; 5",
-        "3, 2, 0, 5"
+        "4"
        ],
-       "paper_answer": "5",
-       "answer_full": "2 + 1 = 3 · 4 − 2 = 2 · 3 − 3 = 0 · 3 + 2 = 5",
+       "paper_answer": "6 − 2 = 4",
+       "answer_full": "6 − 2 = 4",
        "points": 1,
-       "help": "Say: \"Write the answer.\" Read the answer line: \"2 + 1 = blank 4 − 2 = blank 3 − 3 = blank 3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the answer.\" Read the answer line: \"2 + 1 = blank 4 − 2 = blank 3 − 3 = blank 3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle 6. Draw 2 jumps back.\" Point to the picture. Read the answer line: \"6 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle 6. Draw 2 jumps back.\" Point to the picture. Read the answer line: \"6 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "2 + 1 = ___ 4 − 2 = ___ 3 − 3 = ___ 3 + 2 = ___",
+       "answer_line": "6 − 2 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-9.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "nlj"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "6",
+        "6": "4"
+       },
        "skill": 5,
        "step": "k-add-or-subtract-1-or-2"
       },
@@ -602,22 +574,22 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.5",
-       "prompt": "Circle 2. Draw 2 jumps forward.",
-       "form_prompt": "Circle 2. Draw 2 jumps forward. 2 + 2 = ___",
+       "prompt": "Jaber: “1 less than my number is 4.” Find Jaber's number.",
+       "form_prompt": "Jaber: “1 less than my number is 4.” Find Jaber's number. ___ − 1 = 4",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "5",
        "accept": [
-        "4"
+        "5"
        ],
-       "paper_answer": "2 + 2 = 4",
-       "answer_full": "2 + 2 = 4",
+       "paper_answer": "5",
+       "answer_full": "5. 5 − 1 = 4",
        "points": 1,
-       "help": "Say: \"Circle 2. Draw 2 jumps forward.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle 2. Draw 2 jumps forward.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Jaber: “1 less than my number is 4.” Find Jaber's number.\" Point to the picture. Read the answer line: \"blank − 1 = 4\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Jaber: “1 less than my number is 4.” Find Jaber's number.\" Point to the picture. Read the answer line: \"blank − 1 = 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "2 + 2 = ___",
+       "answer_line": "___ − 1 = 4",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-10.png",
@@ -626,11 +598,14 @@
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
         "week": "W00",
-        "problem": "You Do 5",
+        "problem": "You Do 7",
         "helper": "nlj"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "7": "5"
+       },
        "skill": 5,
        "step": "k-add-or-subtract-1-or-2"
       }
@@ -646,47 +621,6 @@
       {
        "id": "RUNG_addition-subtraction_K-rung-post-1",
        "n": 1,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "The whole is at the bottom. Complete it.",
-       "form_prompt": "The whole is at the bottom. Complete it. (a) ___ is a part. (b) ___ is a part. The whole is (c) ___ . Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 4; 9",
-       "accept": [
-        "5; 4; 9",
-        "5, 4, 9"
-       ],
-       "paper_answer": "5 is a part",
-       "answer_full": "5 is a part. 4 is a part. The whole is 9.",
-       "points": 1,
-       "help": "Say: \"The whole is at the bottom. Complete it.\" Point to the picture. Read the answer line: \"blank is a part. blank is a part. The whole is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The whole is at the bottom. Complete it.\" Point to the picture. Read the answer line: \"blank is a part. blank is a part. The whole is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ is a part. ___ is a part. The whole is ___ .",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-1.png",
-       "source_lesson": {
-        "id": "K_Part_whole_model",
-        "title": "Part-whole model",
-        "url": "/lessons/k-part-whole-model/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "pwm"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "k-part-whole-model"
-      },
-      {
-       "id": "RUNG_addition-subtraction_K-rung-post-2",
-       "n": 2,
        "ccss": [
         "K.OA.A.3"
        ],
@@ -711,13 +645,54 @@
        "answer_line": "___ is a part. ___ is a part. The whole is ___ .",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Part_whole_model",
         "title": "Part-whole model",
         "url": "/lessons/k-part-whole-model/",
         "week": "W00",
         "problem": "You Do 2",
+        "helper": "pwm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-part-whole-model"
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "The whole is on the side. Complete it.",
+       "form_prompt": "The whole is on the side. Complete it. (a) ___ is the whole. (b) ___ is a part. (c) ___ is a part. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 2; 6",
+       "accept": [
+        "8; 2; 6",
+        "8, 2, 6"
+       ],
+       "paper_answer": "8 is the whole",
+       "answer_full": "8 is the whole. 2 is a part. 6 is a part.",
+       "points": 1,
+       "help": "Say: \"The whole is on the side. Complete it.\" Point to the picture. Read the answer line: \"blank is the whole. blank is a part. blank is a part.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is on the side. Complete it.\" Point to the picture. Read the answer line: \"blank is the whole. blank is a part. blank is a part.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ is the whole. ___ is a part. ___ is a part.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-2.png",
+       "source_lesson": {
+        "id": "K_Part_whole_model",
+        "title": "Part-whole model",
+        "url": "/lessons/k-part-whole-model/",
+        "week": "W00",
+        "problem": "You Do 3",
         "helper": "pwm"
        },
        "how": "as in the lesson, no number to change",
@@ -733,22 +708,25 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.4",
-       "prompt": "Find the missing part.",
-       "form_prompt": "Find the missing part. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Find the bond to 10.",
+       "form_prompt": "Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "9; 1",
        "accept": [
-        "1"
+        "9; 1",
+        "1; 9",
+        "9, 1",
+        "1, 9"
        ],
-       "paper_answer": "5",
-       "answer_full": "5. 5 + 5 = 10",
+       "paper_answer": "9 + 1 = 10",
+       "answer_full": "9 + 1 = 10",
        "points": 1,
-       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"5 + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"5 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "5 + ___ = 10",
+       "answer_line": "___ + ___ = 10",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-3.png",
@@ -757,8 +735,8 @@
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "side_by_side"
+        "problem": "You Do 1",
+        "helper": "_tf"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -773,22 +751,25 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.4",
-       "prompt": "How many more cubes make 10?",
-       "form_prompt": "How many more cubes make 10? 6 + ___ = 10",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the bond to 10.",
+       "form_prompt": "Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "0; 10",
        "accept": [
-        "4"
+        "0; 10",
+        "10; 0",
+        "0, 10",
+        "10, 0"
        ],
-       "paper_answer": "4",
-       "answer_full": "4. 6 + 4 = 10",
+       "paper_answer": "0 + 10 = 10",
+       "answer_full": "0 + 10 = 10",
        "points": 1,
-       "help": "Say: \"How many more cubes make 10?\" Point to the picture. Read the answer line: \"6 + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many more cubes make 10?\" Point to the picture. Read the answer line: \"6 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "6 + ___ = 10",
+       "answer_line": "___ + ___ = 10",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-4.png",
@@ -797,8 +778,8 @@
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "cubes_rod"
+        "problem": "You Do 2",
+        "helper": "_tf"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -813,21 +794,25 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
-       "prompt": "Mo has 3 coins. Ben gives Mo 4 more coins. How many coins now?",
-       "form_prompt": "Mo has 3 coins. Ben gives Mo 4 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Mo has 3 coins. Bilal gives Mo 4 more coins. How many coins now?",
+       "form_prompt": "Mo has 3 coins. Bilal gives Mo 4 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7 coins. 3; 4; 7",
+       "answer": "3; 4; 7",
        "accept": [
-        "7 coins. 3; 4; 7",
-        "7 coins. 3, 4, 7"
+        "3; 4; 7",
+        "3;4;7",
+        "3, 4, 7",
+        "4; 3; 7",
+        "4;3;7",
+        "4, 3, 7"
        ],
        "paper_answer": "7",
        "answer_full": "7 coins. 3 + 4 = 7",
        "points": 1,
-       "help": "Say: \"Mo has 3 coins. Ben gives Mo 4 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Mo has 3 coins. Ben gives Mo 4 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Mo has 3 coins. Bilal gives Mo 4 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo has 3 coins. Bilal gives Mo 4 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -858,21 +843,25 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
-       "prompt": "Mo has 2 coins. Ben gives Mo 7 more coins. How many coins now?",
-       "form_prompt": "Mo has 2 coins. Ben gives Mo 7 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Mo has 2 coins. Bilal gives Mo 7 more coins. How many coins now?",
+       "form_prompt": "Mo has 2 coins. Bilal gives Mo 7 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9 coins. 2; 7; 9",
+       "answer": "2; 7; 9",
        "accept": [
-        "9 coins. 2; 7; 9",
-        "9 coins. 2, 7, 9"
+        "2; 7; 9",
+        "2;7;9",
+        "2, 7, 9",
+        "7; 2; 9",
+        "7;2;9",
+        "7, 2, 9"
        ],
        "paper_answer": "9",
        "answer_full": "9 coins. 2 + 7 = 9",
        "points": 1,
-       "help": "Say: \"Mo has 2 coins. Ben gives Mo 7 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Mo has 2 coins. Ben gives Mo 7 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Mo has 2 coins. Bilal gives Mo 7 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo has 2 coins. Bilal gives Mo 7 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -924,7 +913,7 @@
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 1",
@@ -967,7 +956,7 @@
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-8.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 2",
@@ -981,47 +970,6 @@
       {
        "id": "RUNG_addition-subtraction_K-rung-post-9",
        "n": 9,
-       "ccss": [
-        "K.OA.A.5"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.5",
-       "prompt": "Write the answer.",
-       "form_prompt": "Write the answer. 1 + 2 = (a) ___ 5 − 1 = (b) ___ 0 + 2 = (c) ___ 3 − 2 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 4; 2; 1",
-       "accept": [
-        "3; 4; 2; 1",
-        "3, 4, 2, 1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1 + 2 = 3 · 5 − 1 = 4 · 0 + 2 = 2 · 3 − 2 = 1",
-       "points": 1,
-       "help": "Say: \"Write the answer.\" Read the answer line: \"1 + 2 = blank 5 − 1 = blank 0 + 2 = blank 3 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the answer.\" Read the answer line: \"1 + 2 = blank 5 − 1 = blank 0 + 2 = blank 3 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "1 + 2 = ___ 5 − 1 = ___ 0 + 2 = ___ 3 − 2 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-9.png",
-       "source_lesson": {
-        "id": "K_Add_or_subtract_1_or_2",
-        "title": "Add or subtract 1 or 2",
-        "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "k-add-or-subtract-1-or-2"
-      },
-      {
-       "id": "RUNG_addition-subtraction_K-rung-post-10",
-       "n": 10,
        "ccss": [
         "K.OA.A.5"
        ],
@@ -1046,7 +994,7 @@
        "answer_line": "2 + 1 = ___ 4 − 2 = ___ 3 − 3 = ___ 3 + 2 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-10.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-9.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -1054,6 +1002,46 @@
         "week": "W00",
         "problem": "Exit ticket 1",
         "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "k-add-or-subtract-1-or-2"
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-10",
+       "n": 10,
+       "ccss": [
+        "K.OA.A.5"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Circle 2. Draw 2 jumps forward.",
+       "form_prompt": "Circle 2. Draw 2 jumps forward. 2 + 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "2 + 2 = 4",
+       "answer_full": "2 + 2 = 4",
+       "points": 1,
+       "help": "Say: \"Circle 2. Draw 2 jumps forward.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle 2. Draw 2 jumps forward.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "2 + 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-10.png",
+       "source_lesson": {
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "nlj"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1072,47 +1060,6 @@
       {
        "id": "RUNG_addition-subtraction_K-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "The whole is on the side. Complete it.",
-       "form_prompt": "The whole is on the side. Complete it. (a) ___ is the whole. (b) ___ is a part. (c) ___ is a part. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 2; 6",
-       "accept": [
-        "8; 2; 6",
-        "8, 2, 6"
-       ],
-       "paper_answer": "8 is the whole",
-       "answer_full": "8 is the whole. 2 is a part. 6 is a part.",
-       "points": 1,
-       "help": "Say: \"The whole is on the side. Complete it.\" Point to the picture. Read the answer line: \"blank is the whole. blank is a part. blank is a part.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The whole is on the side. Complete it.\" Point to the picture. Read the answer line: \"blank is the whole. blank is a part. blank is a part.\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ is the whole. ___ is a part. ___ is a part.",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-1.png",
-       "source_lesson": {
-        "id": "K_Part_whole_model",
-        "title": "Part-whole model",
-        "url": "/lessons/k-part-whole-model/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "pwm"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "k-part-whole-model"
-      },
-      {
-       "id": "RUNG_addition-subtraction_K-rung-postb-2",
-       "n": 2,
        "ccss": [
         "K.OA.A.3"
        ],
@@ -1137,7 +1084,7 @@
        "answer_line": "___ is a part. ___ is a part. The whole is ___ .",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-1.png",
        "source_lesson": {
         "id": "K_Part_whole_model",
         "title": "Part-whole model",
@@ -1152,6 +1099,55 @@
        "step": "k-part-whole-model"
       },
       {
+       "id": "RUNG_addition-subtraction_K-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Ebtisam says: 5 is a part. 2 is a part. The whole is 3. Is Ebtisam right?",
+       "form_prompt": "Ebtisam says: 5 is a part. 2 is a part. The whole is 3. Is Ebtisam right? Type Yes or No: (a) ___ The whole is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "No; 7",
+       "accept": [
+        "No; 7",
+        "No;7",
+        "No, 7",
+        "no; 7",
+        "no;7",
+        "no, 7"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. A part cannot be bigger than the whole. The whole is 7.",
+       "points": 1,
+       "help": "Say: \"Ebtisam says: 5 is a part. 2 is a part. The whole is 3. Is Ebtisam right?\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Ebtisam says: 5 is a part. 2 is a part. The whole is 3. Is Ebtisam right?\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Yes No The whole is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-2.png",
+       "source_lesson": {
+        "id": "K_Part_whole_model",
+        "title": "Part-whole model",
+        "url": "/lessons/k-part-whole-model/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "pwm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "5",
+        "9": "7"
+       },
+       "skill": 1,
+       "step": "k-part-whole-model"
+      },
+      {
        "id": "RUNG_addition-subtraction_K-rung-postb-3",
        "n": 3,
        "ccss": [
@@ -1159,23 +1155,22 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.4",
-       "prompt": "Find the bond to 10.",
-       "form_prompt": "Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "9; 1",
+       "answer": "1",
        "accept": [
-        "9; 1",
-        "9, 1"
+        "1"
        ],
-       "paper_answer": "9 + 1 = 10",
-       "answer_full": "9 + 1 = 10",
+       "paper_answer": "5",
+       "answer_full": "5. 5 + 5 = 10",
        "points": 1,
-       "help": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"5 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"5 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + ___ = 10",
+       "answer_line": "5 + ___ = 10",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-3.png",
@@ -1184,8 +1179,8 @@
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_tf"
+        "problem": "You Do 3",
+        "helper": "side_by_side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1200,23 +1195,22 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.4",
-       "prompt": "Find the bond to 10.",
-       "form_prompt": "Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "How many more cubes make 10?",
+       "form_prompt": "How many more cubes make 10? 6 + ___ = 10",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "0; 10",
+       "answer": "4",
        "accept": [
-        "0; 10",
-        "0, 10"
+        "4"
        ],
-       "paper_answer": "0 + 10 = 10",
-       "answer_full": "0 + 10 = 10",
+       "paper_answer": "4",
+       "answer_full": "4. 6 + 4 = 10",
        "points": 1,
-       "help": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many more cubes make 10?\" Point to the picture. Read the answer line: \"6 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many more cubes make 10?\" Point to the picture. Read the answer line: \"6 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + ___ = 10",
+       "answer_line": "6 + ___ = 10",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-4.png",
@@ -1225,8 +1219,8 @@
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "_tf"
+        "problem": "You Do 5",
+        "helper": "cubes_rod"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1241,21 +1235,25 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
-       "prompt": "Mo has 3 coins. Ben gives Mo 6 more coins. How many coins now?",
-       "form_prompt": "Mo has 3 coins. Ben gives Mo 6 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Mo has 3 coins. Bilal gives Mo 6 more coins. How many coins now?",
+       "form_prompt": "Mo has 3 coins. Bilal gives Mo 6 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9 coins. 3; 6; 9",
+       "answer": "3; 6; 9",
        "accept": [
-        "9 coins. 3; 6; 9",
-        "9 coins. 3, 6, 9"
+        "3; 6; 9",
+        "3;6;9",
+        "3, 6, 9",
+        "6; 3; 9",
+        "6;3;9",
+        "6, 3, 9"
        ],
        "paper_answer": "9",
        "answer_full": "9 coins. 3 + 6 = 9",
        "points": 1,
-       "help": "Say: \"Mo has 3 coins. Ben gives Mo 6 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Mo has 3 coins. Ben gives Mo 6 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Mo has 3 coins. Bilal gives Mo 6 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo has 3 coins. Bilal gives Mo 6 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1285,21 +1283,25 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
-       "prompt": "Mo has 2 coins. Ben gives Mo 4 more coins. How many coins now?",
-       "form_prompt": "Mo has 2 coins. Ben gives Mo 4 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Mo has 2 coins. Bilal gives Mo 4 more coins. How many coins now?",
+       "form_prompt": "Mo has 2 coins. Bilal gives Mo 4 more coins. How many coins now? (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 coins. 2; 4; 6",
+       "answer": "2; 4; 6",
        "accept": [
-        "6 coins. 2; 4; 6",
-        "6 coins. 2, 4, 6"
+        "2; 4; 6",
+        "2;4;6",
+        "2, 4, 6",
+        "4; 2; 6",
+        "4;2;6",
+        "4, 2, 6"
        ],
        "paper_answer": "6",
        "answer_full": "6 coins. 2 + 4 = 6",
        "points": 1,
-       "help": "Say: \"Mo has 2 coins. Ben gives Mo 4 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Mo has 2 coins. Ben gives Mo 4 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Mo has 2 coins. Bilal gives Mo 4 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo has 2 coins. Bilal gives Mo 4 more coins. How many coins now?\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1352,7 +1354,7 @@
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
         "problem": "You Do 1",
@@ -1374,81 +1376,43 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
-       "prompt": "Count the cubes. Write the answer.",
-       "form_prompt": "Count the cubes. Write the answer. 5 − 4 = ___",
+       "prompt": "Cross out 2. Write how many are left.",
+       "form_prompt": "Cross out 2. Write how many are left. 2 − 2 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "0",
        "accept": [
-        "1"
+        "0"
        ],
-       "paper_answer": "1",
-       "answer_full": "1",
+       "paper_answer": "2 − 2 = 0",
+       "answer_full": "2 − 2 = 0",
        "points": 1,
-       "help": "Say: \"Count the cubes. Write the answer.\" Point to the picture. Read the answer line: \"5 − 4 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cubes. Write the answer.\" Point to the picture. Read the answer line: \"5 − 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Cross out 2. Write how many are left.\" Point to the picture. Read the answer line: \"2 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 2. Write how many are left.\" Point to the picture. Read the answer line: \"2 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "5 − 4 = ___",
+       "answer_line": "2 − 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-8.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
+        "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "Name"
+        "problem": "You Do 3",
+        "helper": "tfx"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2"
+       },
        "skill": 4,
        "step": "k-subtraction-take-away-how-many-left"
       },
       {
        "id": "RUNG_addition-subtraction_K-rung-postb-9",
        "n": 9,
-       "ccss": [
-        "K.OA.A.5"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.5",
-       "prompt": "Circle 2. Draw 2 jumps forward.",
-       "form_prompt": "Circle 2. Draw 2 jumps forward. 2 + 2 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "2 + 2 = 4",
-       "answer_full": "2 + 2 = 4",
-       "points": 1,
-       "help": "Say: \"Circle 2. Draw 2 jumps forward.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle 2. Draw 2 jumps forward.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "2 + 2 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-9.png",
-       "source_lesson": {
-        "id": "K_Add_or_subtract_1_or_2",
-        "title": "Add or subtract 1 or 2",
-        "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "nlj"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "k-add-or-subtract-1-or-2"
-      },
-      {
-       "id": "RUNG_addition-subtraction_K-rung-postb-10",
-       "n": 10,
        "ccss": [
         "K.OA.A.5"
        ],
@@ -1473,7 +1437,7 @@
        "answer_line": "1 + 2 = ___ 5 − 1 = ___ 0 + 2 = ___ 3 − 2 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-10.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-9.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -1484,6 +1448,49 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "skill": 5,
+       "step": "k-add-or-subtract-1-or-2"
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-postb-10",
+       "n": 10,
+       "ccss": [
+        "K.OA.A.5"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 6 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "6 − 1 = 5",
+       "answer_full": "6 − 1 = 5",
+       "points": 1,
+       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "6 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-postb-10.png",
+       "source_lesson": {
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "nlj"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "6": "5"
+       },
        "skill": 5,
        "step": "k-add-or-subtract-1-or-2"
       }
@@ -1534,7 +1541,7 @@
   {
    "skill": 4,
    "step": "k-subtraction-take-away-how-many-left",
-   "title": "Subtraction - take away (How many left )",
+   "title": "Subtraction - take away (How many left)",
    "ccss": "K.OA.A.2",
    "role": "key skill",
    "lessons": [

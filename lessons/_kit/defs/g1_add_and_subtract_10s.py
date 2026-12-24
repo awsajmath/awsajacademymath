@@ -140,7 +140,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Add one rod at a time, saying the new number each time.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add or remove rods, ones stay the same. Leave the ★★★ packs story and shape problems until the tens are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>24 + 20 = 44 and 57 − 20 = 37. Shows: adds and subtracts multiples of 10.</li><li>77 − 20 = 37 + 20: true, both 57. Shows: reasons with tens on both sides.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>24 + 20 = 44 and 57 − 20 = 37. Shows: adds and subtracts multiples of 10.</li></ul>
 <h4>Show call</h4><p>Show 36 in base 10. “Add 20: how many rods? Now subtract 30. Which digit never changed?” (56, then 26; the ones, 6)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“To add 20 I add 2 tens. The ones stay the same.” “4 + 2 = 6, so 40 + 20 = 60.”</p><h4>Support</h4><p>Base 10, a number line and a hundred square on the tables.</p>""",
@@ -186,7 +186,7 @@ for p, g in zip(L["wedo"], [
         watch="Thinking different sums must have different answers. Response: “Count the rods and cubes in each. Same?”",
         reveals="Uses tens to reason instead of counting in ones."),
     _gd(point="Jumps of 10 on a number line.", say="“50 is how many tens? How many jumps?”",
-        ell="Teach “jump” with a hand hop. Students count the jumps aloud: “33, 43, 53, 63, 73”.",
+        ell="Teach “jump” with a hand jump. Students count the jumps aloud: “33, 43, 53, 63, 73”.",
         tier2="Point to each jump as the class counts.",
         watch="Making 50 jumps of 1 or 4 jumps. Response: “50 is 5 tens. Hold up 5 fingers, one per jump.”"),
     _gd(point="Column subtraction of tens: tens under tens, ones under ones. 6 tens take away 4 tens is 2 tens, so 60 − 40 = 20, the same as 6 − 4 = 2 with tens.",
@@ -195,7 +195,7 @@ for p, g in zip(L["wedo"], [
         tier2="Build 60 with 6 rods; take 4 rods away; then write the column. Cover the ones column with a card for the tens step.",
         watch="Writing 2 (forgets the 0 ones) or 02. Response: “The 2 is in the tens. Write 0 in the ones: 20.”"),
     _gd(point="Jump back in 10s to subtract tens.", say="“30 is 3 tens. 3 jumps back.”",
-        ell="Teach “jump back” with a hand hop to the left. Partners count back together: “77, 67, 57.”",
+        ell="Teach “jump back” with a hand jump to the left. Partners count back together: “77, 67, 57.”",
         tier2="Use a hundred square: move up 3 rows from 87, saying each number.",
         watch="Jumping forwards (117). Response: “Subtract means back. Which way is back on the line?”"),
 ]): p["guide"] = g

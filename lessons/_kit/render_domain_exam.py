@@ -144,7 +144,7 @@ def defs_by_slug():
 def register(E):
     """the exam as a pseudo unit; returns (Lesson list usable, {slug: why left out}, taught standards {base: [slugs]})."""
     g = E['grade']; gn = RU.gnum(g)
-    RU.EXTRA_UNITS[E['uid']] = dict(unit=E['uid'], grade=g, strand=DNAME[E['domain']], kind='domain', kind_title='Domain exam',
+    RU.EXTRA_UNITS[E['uid']] = dict(unit=E['uid'], grade=g, strand=DNAME[E['domain']], kind='domain', kind_title='Domain assessment',
                                     name=DNAME[E['domain']], code=f'{"K" if g == "K" else gn}.{E["domain"]}', slug=E['slug'], ccss=[],
                                     weeks=' + '.join(f'{b["frm"]}-{b["to"]}' for b in E['blocks']))
     ls, left, taught = [], {}, {}
@@ -347,16 +347,16 @@ def notes_html(E, form, its, P):
             else f'Version B is the retake: give it only to students who missed Version A, after reteaching (W{E["post_week"]:02d} or soon after).')
     ra = 'Read every question aloud. ' if g in RU.READ_ALOUD else 'Read any question aloud when a student asks. '
     miss = ''.join(f'<li><b>{c}</b>: {H.escape(why)}</li>' for c, why in st['uncovered'].items())
-    lead = (f'<p class="lead"><b>One exam for all pacings.</b> {H.escape(DNAME[E["domain"]])}, {RU.GNAME[g]}, block weeks {weeks}. '
+    lead = (f'<p class="lead"><b>One assessment for all pacings.</b> {H.escape(DNAME[E["domain"]])}, {RU.GNAME[g]}, block weeks {weeks}. '
             f'Every question is a problem from a lesson taught in the block, drawn the same way, with new numbers where it has numbers to change. The <b>Paced</b> column '
             f'shows which pacings taught that lesson (S Standard, P Priority, E Essential): score a class on the questions its pacing taught. '
             f'About {round(len(its) * MIN_PER[g])} minutes. {when} No timer, no calculator.</p>'
             f'<ul class="rules"><li>{ra}Point to the pictures; do not read out numbers that are only in a picture.</li>'
             f'<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. '
             f'<b>Per standard:</b> Secure 80% or more, Developing 50% or more, else Not yet.</li>'
-            f'<li><b>Standards on this exam:</b> {", ".join(st["covered"])}.</li>'
-            + (f'<li><b>Taught in the block but not on this exam:</b><ul>{miss}</ul></li>' if miss else '') + '</ul>')
-    title = f'Domain exam: {H.escape(DNAME[E["domain"]])} · {fname} · Key'
+            f'<li><b>Standards on this assessment:</b> {", ".join(st["covered"])}.</li>'
+            + (f'<li><b>Taught in the block but not on this assessment:</b><ul>{miss}</ul></li>' if miss else '') + '</ul>')
+    title = f'Domain assessment: {H.escape(DNAME[E["domain"]])} · {fname} · Key'
     cols = ''.join(f'<th>{n}</th>' for n in range(1, len(its) + 1))
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(its) + 2)}</tr>' for _ in range(18))
     rec = (f'<div class="pg"><h1>{title}: class record<small>1 point per question. First names or class numbers only.</small></h1>'
@@ -423,7 +423,7 @@ def build_form(E, form, its, P, fc, report):
 def write_items(E, P):
     data = RU.forms_json(E['uid'], {TR: P})
     v = data['versions'][TR]
-    v.pop('test_week', None); v['name'] = 'Domain exam (all pacings)'
+    v.pop('test_week', None); v['name'] = 'Domain assessment (all pacings)'
     for l in v['lessons']: l['pacings'] = sorted(P['info'][l['id']], key='SPE'.index)
     blocks = [dict(id=b['id'], weeks=f'{b["frm"]}-{b["to"]}') for b in E['blocks']]
     for form, x in v['forms'].items():
@@ -509,6 +509,7 @@ def _run(E, check_only, fc, report, images=True):
         lf += sum(1 for x in r['findings'] if x['level'] == 'FAIL')
     if images: RU.add_images(E['uid'], {TR: P}, fc)
     write_items(E, P)
+    import fix_test_keys as TK; TK.fix_built(os.path.join(OUT, E['slug']))     # corrections found when every question was solved fresh (22 Dec)
     return dict(E=E, P=P, fail=nf, layout_fail=lf)
 
 

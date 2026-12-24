@@ -1,0 +1,387 @@
+{
+ "id": "G4_Recognise_equivalent_fractions",
+ "module": "g4_recognise_equivalent_fractions",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"Write the missing numbers. Circle Yes or No.\", svg=arrows((2, 5), (6, 15), (\"×\", None), (\"×\", None)), a=\"× 3 and × 3. Yes.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we check if 2/5 and 6/15 are equivalent.</p><h4>Teaching point</h4><p>The top: 2 × 3 = 6. The bottom: 5 × 3 = 15. Both are × 3, so yes.</p><h4>How to do it</h4><ol><li>Top: 2 × 3 = 6.</li><li>Bottom: 5 × 3 = 15.</li><li>The same number: circle Yes.</li></ol><h4>ELL access</h4><p>Students say: “I check the top / and the bottom. | Both are × [3]. / They are *equivalent*.”</p><h4>Tier 2-3 access</h4><p>Give the first step: × 3 is written on the top arrow. Student checks the bottom.</p><h4>Watch for</h4><p>Writing + 4 and + 10. Response: “We multiply. 2 times what makes 6?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 15, &quot;shaded&quot;: 6, &quot;bars&quot;: 1}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give a paper strip. Fold it into 5 equal parts. Color 2.</li><li>Cut each part into 3 equal parts.</li><li>Count the parts: 6 of 15 are colored. The same amount is colored.</li></ol><h5>Visual</h5><ol><li>Draw a bar in fifths and a bar in fifteenths, one under the other.</li></ol><h5>Teacher words</h5><p>“The same number on the top and on the bottom.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 15, &quot;shaded&quot;: 6, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 5, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;2/5&quot;}]}]\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers. Then we say if 2/5 and 6/15 are equivalent.",
+    "steps": [
+     "Look at the top: 2 × 3 = 6.",
+     "Look at the bottom: 5 × 3 = 15.",
+     "Is it the same number? Yes, × 3 and × 3.",
+     "So 2/5 = 6/15. Circle Yes."
+    ],
+    "why": "The top and the bottom are multiplied by the same number, so the amount stays the same.",
+    "say": [
+     "The top is times 3.",
+     "The bottom is times 3.",
+     "They are equivalent."
+    ],
+    "answer": "× 3 and × 3. Yes, 2/5 = 6/15.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Fold a strip into 5 equal parts. Color 2 parts. This is 2/5.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          5,
+          "2/5",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "Cut every part into 3 equal parts. Count all the parts and the colored parts.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          5,
+          "2/5",
+          "o"
+         ],
+         [
+          6,
+          15,
+          "6/15",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the colored parts. Are they the same length?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          5,
+          "2/5",
+          "o"
+         ],
+         [
+          6,
+          15,
+          "6/15",
+          "g"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the top numbers. 2 times what makes 6?",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "2 × ? = 6"
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the bottom numbers. 5 times what makes 15?",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 × ? = 15"
+         ]
+        }
+       ]
+      ],
+      [
+       "So is it the same number? Look at the 2 bars. Circle Yes or No.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          5,
+          "2/5",
+          "o"
+         ],
+         [
+          6,
+          15,
+          "6/15",
+          "g"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2 × ? = 6"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "5 × ? = 15"
+        ]
+       }
+      ],
+      {
+       "k": "eq",
+       "rows": [
+        "2 × ? = 6",
+        "5 × ? = 15"
+       ]
+      },
+      {
+       "k": "frac",
+       "items": [
+        [
+         2,
+         5,
+         "2/5",
+         "o"
+        ],
+        [
+         6,
+         15,
+         "6/15",
+         "g"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Write the missing numbers. Are the fractions equivalent?",
+    "ask": "2 times what makes 6?",
+    "right": "× 3 and × 3. Yes.",
+    "mistake": "Writes + 4 and + 10: adds, does not multiply."
+   },
+   "materials": "1 set of fraction strips"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"Divide. Write the missing numbers. Circle Yes or No.\", svg=arrows((15, 24), (5, 6), (\"÷\", None), (\"÷\", None)), a=\"÷ 3 and ÷ 4. No.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 5, &quot;bars&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we divide to check.</p><h4>Teaching point</h4><p>The top: 15 ÷ 3 = 5. The bottom: 24 ÷ 4 = 6. The numbers are different, so no.</p><h4>How to do it</h4><ol><li>Top: 15 ÷ 3 = 5.</li><li>Bottom: 24 ÷ 4 = 6.</li><li>Different numbers: circle No.</li></ol><h4>ELL access</h4><p>Students say: “I check the top / and the bottom. | The top is ÷ [3]. / The bottom is ÷ [4]. / They are *not equivalent*.”</p><h4>Tier 2-3 access</h4><p>Give the first step: ÷ 3 is written on the top arrow. Student checks the bottom.</p><h4>Watch for</h4><p>Circling Yes after checking only the top. Response: “Check the bottom too. Is it the same number?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 24, &quot;shaded&quot;: 15, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 5, &quot;bars&quot;: 1}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 2 equal paper strips.</li><li>Fold one into 24 equal parts and color 15. Fold one into 6 equal parts and color 5.</li><li>Put one under the other. The colored parts are not the same length.</li></ol><h5>Visual</h5><ol><li>Draw a bar in twenty-fourths and a bar in sixths, one under the other.</li></ol><h5>Teacher words</h5><p>“Check both: the top and the bottom.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 24, &quot;shaded&quot;: 15, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 5, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 6, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;5/6&quot;}]}]\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers. Then we say if 15/24 and 5/6 are equivalent.",
+    "steps": [
+     "Look at the top: 15 ÷ 3 = 5.",
+     "Look at the bottom: 24 ÷ 4 = 6.",
+     "Is it the same number? No, ÷ 3 and ÷ 4.",
+     "So 15/24 and 5/6 are not equivalent. Circle No."
+    ],
+    "why": "The top and the bottom must be divided by the same number. Check: 15/24 = 5/8, not 5/6.",
+    "say": [
+     "The top is divided by 3.",
+     "The bottom is divided by 4.",
+     "They are not equivalent."
+    ],
+    "answer": "÷ 3 and ÷ 4. No.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take a strip in 24 equal parts. Color 15 parts. This is 15/24.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          15,
+          24,
+          "15/24",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "Take an equal strip in 6 equal parts. Color 5 parts. This is 5/6.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          15,
+          24,
+          "15/24",
+          "o"
+         ],
+         [
+          5,
+          6,
+          "5/6",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the colored parts. Are they the same length?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          15,
+          24,
+          "15/24",
+          "o"
+         ],
+         [
+          5,
+          6,
+          "5/6",
+          "g"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the top numbers. 15 divided by what makes 5?",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "15 ÷ ? = 5"
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the bottom numbers. 24 divided by what makes 6?",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "24 ÷ ? = 6"
+         ]
+        }
+       ]
+      ],
+      [
+       "So is it the same number? Look at the 2 bars. Circle Yes or No.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          15,
+          24,
+          "15/24",
+          "o"
+         ],
+         [
+          5,
+          6,
+          "5/6",
+          "g"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "15 ÷ ? = 5"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "24 ÷ ? = 6"
+        ]
+       }
+      ],
+      {
+       "k": "eq",
+       "rows": [
+        "15 ÷ ? = 5",
+        "24 ÷ ? = 6"
+       ]
+      },
+      {
+       "k": "frac",
+       "items": [
+        [
+         15,
+         24,
+         "15/24",
+         "o"
+        ],
+        [
+         5,
+         6,
+         "5/6",
+         "g"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Divide to check. Write the missing numbers.",
+    "ask": "Did you check the top and the bottom?",
+    "right": "÷ 3 and ÷ 4. No.",
+    "mistake": "Circles Yes: checks only the top."
+   },
+   "materials": "1 set of fraction strips"
+  }
+ ]
+}

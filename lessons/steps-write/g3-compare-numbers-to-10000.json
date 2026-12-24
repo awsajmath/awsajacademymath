@@ -176,7 +176,8 @@
    "3,876 is greater than 3,867."
   ],
   "answer": "3,867 < 3,876.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"]}, {"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [2]}, [{"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["6 tens < 7 tens"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["3,867 [<] 3,876"]}]]
  },
  "exit-1": {
   "goal": "We find: the greater number, 7,050 or 7,005.",
@@ -194,7 +195,8 @@
    "7,050 is greater."
   ],
   "answer": "7,050 is the greater number.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"]}, {"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [2]}, [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["5 tens > 0 tens"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["7,050 [>] 7,005"]}]]
  },
  "youdo-1": {
   "goal": "We find: <, > or = for 1,490 and 2,075.",
@@ -278,16 +280,17 @@
  "warm-2": {
   "goal": "We find: 47 rounded to the nearest 10.",
   "steps": [
-   "47 is between 40 and 50.",
-   "Mark halfway: 45.",
-   "47 is after halfway.",
-   "47 is nearer 50 than 40.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 47 rounds to 50."
   ],
   "why": "47 is after halfway, 45, so it is nearer 50.",
   "say": [
-   "47 is between 40 and 50.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "47 rounds to 50."
   ],
   "answer": "47 rounds to 50."
@@ -306,7 +309,22 @@
    "902 has 0 thousands.",
    "I disagree. 902 < 1,650."
   ],
-  "answer": "Disagree. 902 has 0 thousands, so 902 < 1,650."
+  "answer": "Disagree. 902 has 0 thousands, so 902 < 1,650.",
+  "pic": {
+   "fp": "1y51brc",
+   "make": [
+    ["Build 902 with counters: 9 hundreds and 2 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 9, "O": 2}]}],
+    ["Build 1,650 under it: 1 thousand, 6 hundreds and 5 tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 9, "O": 2}, {"Th": 1, "H": 6, "T": 5}]}],
+    ["Start with the thousands. Which number has a thousand counter?", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 9, "O": 2}, {"Th": 1, "H": 6, "T": 5}], "hl": ["Th"]}]
+   ],
+   "see": [
+    ["Read what Laith says. Then look at 902 and 1,650 in the chart.", {"k": "own", "crop": [-4, -4, 630, 172]}],
+    ["Laith looks at 9 and 1. The 9 is hundreds. The 1 is thousands. They are different places.", {"k": "own", "marks": [["ring", 412, 50, 62, 52], ["ring", 342, 106, 62, 52]], "crop": [-4, -4, 630, 172]}],
+    ["Compare the same place. 902 has an empty thousands box. Write 0 there.", {"k": "own", "marks": [["t", 373, 76, "0", "r", 38]], "crop": [-4, -4, 630, 172]}],
+    ["Find both numbers on a number line. Which one is farther from 0?", [{"k": "own", "marks": [["t", 373, 76, "0", "r", 38]], "crop": [-4, -4, 630, 172], "h": 150}, {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": 500, "pts": [[902, "902", "o"], [1650, "1,650", "g"]]}]],
+    ["So is 902 > 1,650 true? Circle Agree or Disagree.", [{"k": "own", "marks": [["t", 373, 76, "0", "r", 38]], "crop": [-4, -4, 630, 172]}, {"k": "cards", "items": ["Agree", "Disagree"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: which car costs more.",
@@ -322,7 +340,22 @@
    "9 tens is more.",
    "4,789 < 4,795."
   ],
-  "answer": "Car B costs more: QR 4,795 > QR 4,789."
+  "answer": "Car B costs more: QR 4,795 > QR 4,789.",
+  "pic": {
+   "fp": "19jxby9",
+   "make": [
+    ["Build the price of Car A with counters: 4, 7, 8 and 9.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 8, "O": 9}]}],
+    ["Build the price of Car B under it: 4, 7, 9 and 5.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 8, "O": 9}, {"Th": 4, "H": 7, "T": 9, "O": 5}]}],
+    ["Start at the thousands. Move to the right. Stop at the first place that is different.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 8, "O": 9}, {"Th": 4, "H": 7, "T": 9, "O": 5}], "hl": ["Th", "H"]}]
+   ],
+   "see": [
+    ["Look at the 2 prices. Car A costs QR 4,789. Car B costs QR 4,795.", {"k": "own", "marks": [["t", -50, 79, "Car A", "n", 28], ["t", -50, 141, "Car B", "n", 28]], "crop": [-100, -4, 428, 184]}],
+    ["Compare the thousands. Then compare the hundreds. They are the same.", {"k": "own", "marks": [["t", -50, 79, "Car A", "n", 28], ["t", -50, 141, "Car B", "n", 28], ["ring", 8, 52, 70, 116], ["ring", 86, 52, 70, 116]], "crop": [-100, -4, 428, 184]}],
+    ["Move to the tens. Compare 8 tens and 9 tens.", {"k": "own", "marks": [["t", -50, 79, "Car A", "n", 28], ["t", -50, 141, "Car B", "n", 28], ["t", 372, 79, "8 tens", "r", 26], ["t", 372, 141, "9 tens", "r", 26]], "crop": [-100, -4, 530, 184]}],
+    ["Find both prices on a number line. Which price is greater?", [{"k": "own", "marks": [["t", -50, 79, "Car A", "n", 28], ["t", -50, 141, "Car B", "n", 28], ["t", 372, 79, "8 tens", "r", 26], ["t", 372, 141, "9 tens", "r", 26]], "crop": [-100, -4, 530, 184], "h": 150}, {"k": "line", "lo": 4780, "hi": 4800, "step": 1, "lab": 5, "pts": [[4789, "Car A", "o"], [4795, "Car B", "g"]]}]],
+    ["So circle the car that costs more.", [{"k": "own", "marks": [["t", -50, 79, "Car A", "n", 28], ["t", -50, 141, "Car B", "n", 28]], "crop": [-100, -4, 428, 184]}, {"k": "cards", "items": ["Car A", "Car B"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: all the digits that make 4,632 < 4,?38 true.",
@@ -339,7 +372,8 @@
    "The hundreds decide.",
    "6, 7, 8 or 9."
   ],
-  "answer": "The digit can be 6, 7, 8 or 9 (4,638, 4,738, 4,838 or 4,938)."
+  "answer": "The digit can be 6, 7, 8 or 9 (4,638, 4,738, 4,838 or 4,938).",
+  "keep": [0, 3, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "6", "3", "8"]], {"names": ["", ""], "hl": 3}], ["eq", "4,638 > 4,632  Yes", 30]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "5", "3", "8"]], {"names": ["", ""], "hl": 1}], ["eq", "4,538 < 4,632  No", 30]]}, {"k": "gk", "p": [["row", ["col", ["eq", "4,632 < {b:4,638}", 36], ["eq", "4,632 < {b:4,838}", 36]], ["col", ["eq", "4,632 < {b:4,738}", 36], ["eq", "4,632 < {b:4,938}", 36]], {"gap": 50}]]}]
  },
  "youdo-7": {
   "goal": "We find: the greatest number with the cards 1, 4, 5 and 7.",
@@ -356,7 +390,23 @@
    "The number is 7,541."
   ],
   "answer": "The greatest number is 7,541.",
-  "note": "The cards are only in the card's picture; taken from the guide."
+  "note": "The cards are only in the card's picture; taken from the guide.",
+  "pic": {
+   "fp": "1hhb47x",
+   "make": [
+    ["Put the 4 cards next to a place value chart. The chart is empty.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": [""]}]],
+    ["Try the 1 in the thousands. The number starts with 1 thousand.", [{"k": "own", "marks": [["x", 3, 3, 46, 60]], "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "", "", ""]]]]}]],
+    ["Try the 4 in the thousands. Is the number greater now? Try the other cards too.", [{"k": "own", "marks": [["x", 61, 3, 46, 60]], "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "", "", ""], ["4", "", "", ""]]]]}]]
+   ],
+   "see": [
+    ["Look at the 4 cards. We use each card once.", {"k": "own"}],
+    ["See what each card is worth in each place. The thousands place is worth the most.", [{"k": "own", "h": 120}, {"k": "tab", "head": ["Card", "1", "4", "5", "7"], "rows": [["in the ones", "1", "4", "5", "7"], ["in the thousands", "1,000", "4,000", "5,000", "7,000"]], "first": true, "hr": [1]}]],
+    ["Put the greatest card in the greatest place. Which card is it?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "", "", ""]], {"hl": 0}]]}]],
+    ["Look at the cards that are left. Put the next greatest card in the hundreds.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "?", "", ""]], {"hl": 1}]]}]],
+    ["So go on with the last 2 cards. Write your number.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "?", "?", "?"]]]]}]]
+   ]
+  },
+  "fill": ["7", "5", "4", "1"]
  },
  "pre-2": {
   "goal": "We find: the sign for 145 and 129.",
@@ -372,7 +422,8 @@
    "4 tens is more.",
    "145 > 129."
   ],
-  "answer": "145 > 129: 145 is greater than 129."
+  "answer": "145 > 129: 145 is greater than 129.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "4", "5"], ["1", "2", "9"]], {"names": ["", ""], "hl": 1}], ["eq", "145 {b:>} 129", 44]]}]
  },
  "warm-0": {
   "goal": "We find: 46 + 37 = .",

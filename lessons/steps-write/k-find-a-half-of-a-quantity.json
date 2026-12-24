@@ -3,7 +3,7 @@
   "goal": "We find: half of 20 counters.",
   "steps": [
    "Look at the 2 equal rows.",
-   "Count 1 row: 10.",
+   "Count 1 row.",
    "1 row is half.",
    "So half of 20 is 10."
   ],
@@ -14,14 +14,15 @@
    "Half of 20 is 10."
   ],
   "answer": "Half of 20 is 10.",
-  "note": "The answer key is empty; the answer 10 is from the guide."
+  "note": "The answer key is empty; the answer 10 is from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
-  "goal": "We find: the missing number in 4 is half of ?",
+  "goal": "We find: the whole that 4 is half of.",
   "steps": [
-   "4 is 1 of 2 equal groups.",
-   "Make the other group: 4 more.",
-   "Count both groups: 4 and 4 make 8.",
+   "Both halves are 4. The whole is 4 + 4.",
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
    "So 4 is half of 8."
   ],
   "why": "4 and 4 make 8, so 4 is 1 of 2 equal groups of 8.",
@@ -31,7 +32,8 @@
    "4 + 4 = 8."
   ],
   "answer": "4 is half of 8.",
-  "note": "The answer key is empty; the answer 8 is from the guide."
+  "note": "The answer key is empty; the answer 8 is from the guide.",
+  "keep": [{"k": "gk", "p": [["pw", "?", ["4", "4"]]]}, {"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = ?"]}], [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = 8", "4 is half of 8"]}]]
  },
  "ido-0": {
   "goal": "We find: half of 8 candies.",
@@ -54,19 +56,18 @@
  "wedo-0": {
   "goal": "We find: half of the 6 crayons.",
   "steps": [
-   "Count the crayons: 6.",
-   "Share 6 into 2 equal groups: 3 and 3.",
-   "Circle 1 group: 3 crayons.",
-   "Check: 3 circled, 3 not circled. Equal.",
+   "Draw 6 dots. Draw 2 circles.",
+   "Share the dots into the circles, 1 at a time.",
+   "Count the dots in 1 circle.",
    "So circle 3 crayons. Half of 6 is 3."
   ],
-  "why": "6 shared into 2 equal groups is 3 and 3, and 1 group is half.",
+  "why": "Half is 1 of 2 equal groups. Check: the 2 circles have the same number of dots.",
   "say": [
    "Half is 1 of 2 equal groups.",
-   "3 and 3 are equal.",
+   "1 at a time.",
    "Half of 6 is 3."
   ],
-  "answer": "Circle 3 crayons: half of 6 is 3."
+  "answer": "Circle 3 crayons. Half of 6 is 3."
  },
  "wedo-1": {
   "goal": "We find: half of the 4 counters.",
@@ -102,11 +103,11 @@
   "answer": "Half of 10 is 5."
  },
  "wedo-3": {
-  "goal": "We find: the missing number in 7 is half of ?",
+  "goal": "We find: the whole that 7 is half of.",
   "steps": [
-   "7 is 1 of 2 equal groups.",
-   "Make the other group: 7 more.",
-   "Count both groups: 7 and 7 make 14.",
+   "Both halves are 7. The whole is 7 + 7.",
+   "Draw 2 ten frames, one under the other. Draw 7 dots in each.",
+   "Count the top frame: 7. Count on in the bottom frame: 8, 9, 10, 11, 12, 13, 14.",
    "So 7 is half of 14."
   ],
   "why": "7 and 7 make 14, so 7 is 1 of 2 equal groups of 14.",
@@ -168,22 +169,35 @@
   "answer": "Half of 10 is 5."
  },
  "youdo-3": {
-  "goal": "We find: half of 12, and circle it.",
+  "goal": "We find: half of 12.",
   "steps": [
-   "Look at the 2 equal rows.",
-   "Count 1 row: 6.",
-   "a) 6: that is 1 row. Yes.",
-   "b) 10: that is not 1 row. No.",
-   "c) 2: that is the number of rows. No.",
-   "So a) yes, b) no, c) no. Circle a) 6."
+   "There are 12 dots in 2 equal rows.",
+   "Half is 1 of the 2 equal rows.",
+   "b) 10 is almost all the dots. c) 2 is the number of rows.",
+   "So count 1 row: 6. Circle a) 6."
   ],
-  "why": "12 makes 2 equal rows of 6, and 1 row is half.",
+  "why": "Half is 1 of 2 equal parts.",
   "say": [
-   "2 rows of 6.",
-   "Half of 12 is 6.",
-   "I circle a."
+   "2 equal rows.",
+   "1 row is half.",
+   "Half of 12 is 6."
   ],
-  "answer": "Half of 12 is 6, so circle a) 6."
+  "answer": "a) Half of 12 is 6.",
+  "pic": {
+   "fp": "qpo0ma",
+   "make": [
+    ["Take 12 cubes. Make 2 equal rows.", {"k": "own", "crop": [0, 0, 342, 152], "marks": [["fill", -20, -20, 900, 400, "w"], ["t", -1.0, 29.0, "", "k", 26], ["fill", 10, 8, 42, 42, "b"], ["fill", 10, 8, 42, 42, "b"], ["path", "M10,8 h42 v42 h-42 Z", "k"], ["fill", 64, 8, 42, 42, "b"], ["fill", 64, 8, 42, 42, "b"], ["path", "M64,8 h42 v42 h-42 Z", "k"], ["fill", 118, 8, 42, 42, "b"], ["fill", 118, 8, 42, 42, "b"], ["path", "M118,8 h42 v42 h-42 Z", "k"], ["fill", 172, 8, 42, 42, "b"], ["fill", 172, 8, 42, 42, "b"], ["path", "M172,8 h42 v42 h-42 Z", "k"], ["fill", 226, 8, 42, 42, "b"], ["fill", 226, 8, 42, 42, "b"], ["path", "M226,8 h42 v42 h-42 Z", "k"], ["fill", 280, 8, 42, 42, "b"], ["fill", 280, 8, 42, 42, "b"], ["path", "M280,8 h42 v42 h-42 Z", "k"], ["t", -1.0, 121.0, "", "k", 26], ["fill", 10, 100, 42, 42, "b"], ["fill", 10, 100, 42, 42, "b"], ["path", "M10,100 h42 v42 h-42 Z", "k"], ["fill", 64, 100, 42, 42, "b"], ["fill", 64, 100, 42, 42, "b"], ["path", "M64,100 h42 v42 h-42 Z", "k"], ["fill", 118, 100, 42, 42, "b"], ["fill", 118, 100, 42, 42, "b"], ["path", "M118,100 h42 v42 h-42 Z", "k"], ["fill", 172, 100, 42, 42, "b"], ["fill", 172, 100, 42, 42, "b"], ["path", "M172,100 h42 v42 h-42 Z", "k"], ["fill", 226, 100, 42, 42, "b"], ["fill", 226, 100, 42, 42, "b"], ["path", "M226,100 h42 v42 h-42 Z", "k"], ["fill", 280, 100, 42, 42, "b"], ["fill", 280, 100, 42, 42, "b"], ["path", "M280,100 h42 v42 h-42 Z", "k"]]}],
+    ["Cover 1 of the 2 rows with paper.", {"k": "own", "crop": [0, 0, 342, 152], "marks": [["fill", -20, -20, 900, 400, "w"], ["t", -1.0, 29.0, "", "k", 26], ["fill", 10, 8, 42, 42, "b"], ["fill", 10, 8, 42, 42, "b"], ["path", "M10,8 h42 v42 h-42 Z", "k"], ["fill", 64, 8, 42, 42, "b"], ["fill", 64, 8, 42, 42, "b"], ["path", "M64,8 h42 v42 h-42 Z", "k"], ["fill", 118, 8, 42, 42, "b"], ["fill", 118, 8, 42, 42, "b"], ["path", "M118,8 h42 v42 h-42 Z", "k"], ["fill", 172, 8, 42, 42, "b"], ["fill", 172, 8, 42, 42, "b"], ["path", "M172,8 h42 v42 h-42 Z", "k"], ["fill", 226, 8, 42, 42, "b"], ["fill", 226, 8, 42, 42, "b"], ["path", "M226,8 h42 v42 h-42 Z", "k"], ["fill", 280, 8, 42, 42, "b"], ["fill", 280, 8, 42, 42, "b"], ["path", "M280,8 h42 v42 h-42 Z", "k"], ["t", -1.0, 121.0, "", "k", 26], ["fill", 10, 100, 42, 42, "b"], ["fill", 10, 100, 42, 42, "b"], ["path", "M10,100 h42 v42 h-42 Z", "k"], ["fill", 64, 100, 42, 42, "b"], ["fill", 64, 100, 42, 42, "b"], ["path", "M64,100 h42 v42 h-42 Z", "k"], ["fill", 118, 100, 42, 42, "b"], ["fill", 118, 100, 42, 42, "b"], ["path", "M118,100 h42 v42 h-42 Z", "k"], ["fill", 172, 100, 42, 42, "b"], ["fill", 172, 100, 42, 42, "b"], ["path", "M172,100 h42 v42 h-42 Z", "k"], ["fill", 226, 100, 42, 42, "b"], ["fill", 226, 100, 42, 42, "b"], ["path", "M226,100 h42 v42 h-42 Z", "k"], ["fill", 280, 100, 42, 42, "b"], ["fill", 280, 100, 42, 42, "b"], ["path", "M280,100 h42 v42 h-42 Z", "k"], ["fill", 4, 94, 328, 54, "w"], ["path", "M4,94 h328 v54 h-328 Z", "b"]]}],
+    ["Count the row you see. This is half of 12.", [{"k": "own", "crop": [0, 0, 342, 152], "marks": [["fill", -20, -20, 900, 400, "w"], ["t", -1.0, 29.0, "", "k", 26], ["fill", 10, 8, 42, 42, "b"], ["fill", 10, 8, 42, 42, "b"], ["path", "M10,8 h42 v42 h-42 Z", "k"], ["fill", 64, 8, 42, 42, "b"], ["fill", 64, 8, 42, 42, "b"], ["path", "M64,8 h42 v42 h-42 Z", "k"], ["fill", 118, 8, 42, 42, "b"], ["fill", 118, 8, 42, 42, "b"], ["path", "M118,8 h42 v42 h-42 Z", "k"], ["fill", 172, 8, 42, 42, "b"], ["fill", 172, 8, 42, 42, "b"], ["path", "M172,8 h42 v42 h-42 Z", "k"], ["fill", 226, 8, 42, 42, "b"], ["fill", 226, 8, 42, 42, "b"], ["path", "M226,8 h42 v42 h-42 Z", "k"], ["fill", 280, 8, 42, 42, "b"], ["fill", 280, 8, 42, 42, "b"], ["path", "M280,8 h42 v42 h-42 Z", "k"], ["t", -1.0, 121.0, "", "k", 26], ["fill", 10, 100, 42, 42, "b"], ["fill", 10, 100, 42, 42, "b"], ["path", "M10,100 h42 v42 h-42 Z", "k"], ["fill", 64, 100, 42, 42, "b"], ["fill", 64, 100, 42, 42, "b"], ["path", "M64,100 h42 v42 h-42 Z", "k"], ["fill", 118, 100, 42, 42, "b"], ["fill", 118, 100, 42, 42, "b"], ["path", "M118,100 h42 v42 h-42 Z", "k"], ["fill", 172, 100, 42, 42, "b"], ["fill", 172, 100, 42, 42, "b"], ["path", "M172,100 h42 v42 h-42 Z", "k"], ["fill", 226, 100, 42, 42, "b"], ["fill", 226, 100, 42, 42, "b"], ["path", "M226,100 h42 v42 h-42 Z", "k"], ["fill", 280, 100, 42, 42, "b"], ["fill", 280, 100, 42, 42, "b"], ["path", "M280,100 h42 v42 h-42 Z", "k"], ["fill", 4, 94, 328, 54, "w"], ["path", "M4,94 h328 v54 h-328 Z", "b"]]}, {"k": "gk", "p": [["eq", "half of 12 = [?]", 40]]}]]
+   ],
+   "see": [
+    ["Count all the dots.", {"k": "own", "crop": [0, 0, 330, 92], "marks": [["t", 300, 46, "?", "b", 32]]}],
+    ["There are 12 dots.", {"k": "own", "crop": [0, 0, 330, 92], "marks": [["t", 300, 46, "12", "b", 32]]}],
+    ["Look at the 2 rows. Are they equal?", {"k": "own", "marks": [["path", "M6,6 h256 v36 h-256 Z", "b"], ["path", "M6,50 h256 v36 h-256 Z", "g"]]}],
+    ["Half is 1 of the 2 equal rows. Count 1 row.", {"k": "own", "marks": [["path", "M6,6 h256 v36 h-256 Z", "b"], ["t", 24, 24, "1", "w", 28], ["t", 68, 24, "2", "w", 28], ["t", 112, 24, "3", "w", 28], ["t", 156, 24, "4", "w", 28], ["t", 200, 24, "?", "w", 28], ["t", 244, 24, "?", "w", 28]]}],
+    ["So circle the number in 1 row.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["opt", ["a) 6", "b) 10", "c) 2"]]]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: half of 16.",
@@ -202,11 +216,11 @@
   "answer": "Half of 16 is 8."
  },
  "youdo-5": {
-  "goal": "We find: the missing number in 5 is half of ?",
+  "goal": "We find: the whole that 5 is half of.",
   "steps": [
-   "5 is 1 of 2 equal groups.",
-   "Make the other group: 5 more.",
-   "Count both groups: 5 and 5 make 10.",
+   "Both halves are 5. The whole is 5 + 5.",
+   "Draw a ten frame. Draw 5 dots on top and 5 below.",
+   "Count the top row: 5. Count on along the bottom row: 6, 7, 8, 9, 10.",
    "So 5 is half of 10."
   ],
   "why": "5 and 5 make 10, so 5 is 1 of 2 equal groups of 10.",
@@ -218,28 +232,49 @@
   "answer": "5 is half of 10."
  },
  "youdo-6": {
-  "goal": "We decide: is Tariq's idea true or false? Then we find half of 8.",
+  "goal": "We decide: is half of 8 equal to 2?",
   "steps": [
-   "Count all: 8.",
-   "Share 8 into 2 equal groups: 4 and 4.",
-   "Count 1 group: 4.",
-   "Tariq said 2. 4 is not 2.",
-   "So circle False. Half of 8 is 4."
+   "There are 8 dots in 2 equal rows.",
+   "Half is 1 of the 2 equal rows.",
+   "Tariq says 2. But 2 dots do not make a full row.",
+   "So count 1 row: 4. Circle False. Half of 8 is 4."
   ],
-  "why": "8 shared into 2 equal groups is 4 and 4, so half of 8 is 4, not 2.",
+  "why": "Half is 1 of 2 equal parts. 2 and 2 make 4, not 8.",
   "say": [
-   "Half is 1 of 2 equal groups.",
-   "Half of 8 is 4, not 2.",
-   "Tariq is not right."
+   "2 equal rows.",
+   "1 row is half.",
+   "Half of 8 is 4."
   ],
-  "answer": "False: half of 8 is 4."
+  "answer": "False. Half of 8 is 4.",
+  "pic": {
+   "fp": "184s8gn",
+   "make": [
+    ["Take 8 counters and 2 plates.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}], ["grp", 2, 0, {"k": "ring"}]]}],
+    ["Put 1 on each plate. Do it again and again.", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["grp", 2, 2, {"k": "ring"}]]}],
+    ["Put the last 2 on the plates. Count 1 plate. Is it 2?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 11}], ["grp", 2, 3, {"k": "ring"}]]}]
+   ],
+   "see": [
+    ["Count all the dots.", {"k": "own", "marks": [["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28], ["t", 26, 74, "5", "w", 28], ["t", 74, 74, "6", "w", 28], ["t", 122, 74, "7", "w", 28], ["t", 170, 74, "?", "w", 28]]}],
+    ["There are 8 dots.", {"k": "own", "marks": [["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28], ["t", 26, 74, "5", "w", 28], ["t", 74, 74, "6", "w", 28], ["t", 122, 74, "7", "w", 28], ["t", 170, 74, "8", "w", 28]]}],
+    ["Look at the 2 rows. Are they equal?", {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["path", "M6,54 h184 v40 h-184 Z", "g"]]}],
+    ["Half is 1 of the 2 equal rows. Count 1 row.", {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "?", "w", 28]]}],
+    ["Tariq says 2. Put a ring on 2 dots. Is it a full row?", {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["ring", 8, 8, 86, 36]]}],
+    ["So circle True or False. Then write half of 8.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "Half of 8 is 2.", "k", 30], ["opt", ["True", "False"]], ["eq", "Half of 8 is [].", 34]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28], ["t", 26, 74, "5", "w", 28], ["t", 74, 74, "6", "w", 28], ["t", 122, 74, "7", "w", 28], ["t", 170, 74, "8", "w", 28]]},
+    {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "?", "w", 28]]},
+    {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["ring", 8, 8, 86, 36]]},
+    [{"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28]], "h": 190}, {"k": "gk", "p": [["t", "Half of 8 is 2.", "k", 30], ["opt", ["True", ["False", "now"]]], ["eq", "Half of 8 is {b:4}.", 36]]}]
+   ]
+  }
  },
  "youdo-7": {
-  "goal": "We find: the missing number in 6 is half of ?",
+  "goal": "We find: the whole that 6 is half of.",
   "steps": [
-   "6 is 1 of 2 equal groups.",
-   "Make the other group: 6 more.",
-   "Count both groups: 6 and 6 make 12.",
+   "Both halves are 6. The whole is 6 + 6.",
+   "Draw 2 ten frames, one under the other. Draw 6 dots in each.",
+   "Count the top frame: 6. Then count on in the bottom frame.",
    "So 6 is half of 12."
   ],
   "why": "6 and 6 make 12, so 6 is 1 of 2 equal groups of 12.",
@@ -248,7 +283,8 @@
    "The whole is double 6.",
    "6 + 6 = 12."
   ],
-  "answer": "6 is half of 12."
+  "answer": "6 is half of 12.",
+  "keep": [{"k": "gk", "p": [["pw", "?", ["6", "6"]]]}, 1, 2, {"k": "gk", "p": [["pw", "12", ["6", "6"]]]}]
  },
  "pre-0": {
   "goal": "We find: how many stars?",
@@ -271,7 +307,7 @@
    "Line up 13 dots and 16 dots, one under the other.",
    "Match each dot with a partner.",
    "3 of the 16 dots have no partner.",
-   "The 13 row runs out first. 13 is less than 16.",
+   "Which row runs out first? Look at its number.",
    "So 13 is the smaller number. Circle 13."
   ],
   "why": "The row that runs out first has fewer dots, so 13 is less.",
@@ -280,13 +316,14 @@
    "13 runs out first.",
    "13 is smaller than 16."
   ],
-  "answer": "13 is smaller than 16. Circle 13."
+  "answer": "13 is smaller than 16. Circle 13.",
+  "keep": [-1, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "13"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "16"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"], [1510, -455, 40, "b"], [1610, -455, 40, "b"], [1710, -455, 40, "b"], [1850, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[1510, -146], [1510, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "13"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "16"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"], [1510, -455, 40, "b"], [1610, -455, 40, "b"], [1710, -455, 40, "b"], [1850, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[1859, -383], [1888, -395], [1900, -424], [1900, -485], [1888, -514], [1859, -526], [1601, -526], [1572, -514], [1560, -485], [1560, -424], [1572, -395], [1601, -383]], "c": "y"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[1510, -146], [1510, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "13"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "16"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"], [1510, -455, 40, "b"], [1610, -455, 40, "b"], [1710, -455, 40, "b"], [1850, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[1859, -383], [1888, -395], [1900, -424], [1900, -485], [1888, -514], [1859, -526], [1601, -526], [1572, -514], [1560, -485], [1560, -424], [1572, -395], [1601, -383]], "c": "y"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[1510, -146], [1510, -411]], "c": "k"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "13"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "16"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"], [1510, -455, 40, "b"], [1610, -455, 40, "b"], [1710, -455, 40, "b"], [1850, -455, 40, "b"]]}, {"k": "grid", "x": [0, 1900], "y": [-600, 0], "step": 100, "noax": true, "polys": [{"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[-441, 360], [2341, 360], [2341, -2999], [-441, -2999]], "c": "w"}, {"p": [[1859, -383], [1888, -395], [1900, -424], [1900, -485], [1888, -514], [1859, -526], [1601, -526], [1572, -514], [1560, -485], [1560, -424], [1572, -395], [1601, -383]], "c": "y"}, {"p": [[230, -146], [230, -411]], "c": "k"}, {"p": [[330, -146], [330, -411]], "c": "k"}, {"p": [[430, -146], [430, -411]], "c": "k"}, {"p": [[530, -146], [530, -411]], "c": "k"}, {"p": [[630, -146], [630, -411]], "c": "k"}, {"p": [[770, -146], [770, -411]], "c": "k"}, {"p": [[870, -146], [870, -411]], "c": "k"}, {"p": [[970, -146], [970, -411]], "c": "k"}, {"p": [[1070, -146], [1070, -411]], "c": "k"}, {"p": [[1170, -146], [1170, -411]], "c": "k"}, {"p": [[1310, -146], [1310, -411]], "c": "k"}, {"p": [[1410, -146], [1410, -411]], "c": "k"}, {"p": [[1510, -146], [1510, -411]], "c": "k"}, {"p": [[105, -14], [134, -25], [146, -54], [146, -149], [134, -178], [105, -190], [-37, -190], [-66, -178], [-78, -149], [-78, -54], [-66, -25], [-37, -14]], "c": "y"}, {"p": [[-57, -37], [126, -37], [126, -166], [-57, -166]], "c": "r", "t": "13"}, {"p": [[-57, -390], [126, -390], [126, -519], [-57, -519]], "c": "b", "t": "16"}], "cir": [[230, -102, 40, "r"], [330, -102, 40, "r"], [430, -102, 40, "r"], [530, -102, 40, "r"], [630, -102, 40, "r"], [770, -102, 40, "r"], [870, -102, 40, "r"], [970, -102, 40, "r"], [1070, -102, 40, "r"], [1170, -102, 40, "r"], [1310, -102, 40, "r"], [1410, -102, 40, "r"], [1510, -102, 40, "r"], [230, -455, 40, "b"], [330, -455, 40, "b"], [430, -455, 40, "b"], [530, -455, 40, "b"], [630, -455, 40, "b"], [770, -455, 40, "b"], [870, -455, 40, "b"], [970, -455, 40, "b"], [1070, -455, 40, "b"], [1170, -455, 40, "b"], [1310, -455, 40, "b"], [1410, -455, 40, "b"], [1510, -455, 40, "b"], [1610, -455, 40, "b"], [1710, -455, 40, "b"], [1850, -455, 40, "b"]]}]
  },
  "pre-2": {
   "goal": "We find: double 3.",
   "steps": [
    "Double 3 is 3 + 3.",
-   "Count 3 dots, then 3 more: 6.",
+   "Count 3 dots. Then count on 3 more.",
    "So double 3 is 6."
   ],
   "why": "Double means the same number again: 3 and 3 more.",
@@ -295,13 +332,14 @@
    "3 and 3 more.",
    "Double 3 is 6."
   ],
-  "answer": "Double 3 is 6."
+  "answer": "Double 3 is 6.",
+  "keep": [{"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3}", 44]]}, 0, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}]
  },
  "warm-3": {
   "goal": "We find: double 5.",
   "steps": [
    "Double 5 is 5 + 5.",
-   "Count 5 dots, then 5 more: 10.",
+   "Count 5 dots. Then count on 5 more.",
    "So double 5 is 10."
   ],
   "why": "Double means the same number again: 5 and 5 more.",
@@ -310,6 +348,108 @@
    "5 and 5 more.",
    "Double 5 is 10."
   ],
-  "answer": "Double 5 is 10."
+  "answer": "Double 5 is 10.",
+  "keep": [{"k": "gk", "p": [["cu", [[5, "r"], [5, "b"]], {"per": 5}], ["eq", "{r:5} + {b:5}", 44]]}, 0, {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"]], {"per": 5}], ["eq", "{r:5} + {b:5} = [10]", 44]]}]
+ },
+ "warm-0": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "Touch each cube one time.",
+   "Count: 1, 2, 3, 4, 5 ...",
+   "So the last number is 6. There are 6 cubes."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "There are 6 cubes."
+  ],
+  "answer": "There are 6 cubes.",
+  "pic": {
+   "fp": "j28zmn",
+   "see": [
+    ["Touch the first cube. Say 1.", {"k": "own", "marks": [["t", 21, 21, "1", "w", 34]]}],
+    ["Touch each cube one time. Count on.", {"k": "own", "marks": [["t", 21, 21, "1", "w", 34], ["t", 55, 21, "2", "w", 34], ["t", 89, 21, "3", "w", 34], ["t", 123, 21, "4", "w", 34], ["t", 157, 21, "5", "w", 34], ["t", 191, 21, "?", "b", 34]]}],
+    ["So say the last number. Write how many cubes.", {"k": "own"}]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the rectangle.",
+  "steps": [
+   "The first shape is round. It has no straight sides.",
+   "The last shape has 3 sides.",
+   "A rectangle has 4 straight sides and 4 square corners.",
+   "So circle the shape in the middle."
+  ],
+  "why": "A rectangle has 4 straight sides and 4 square corners.",
+  "say": [
+   "4 straight sides.",
+   "2 long and 2 short.",
+   "This is a rectangle."
+  ],
+  "answer": "Circle the shape in the middle. It is the rectangle.",
+  "pic": {
+   "fp": "1ipjlx3",
+   "see": [
+    ["Point to each shape. Look at the sides.", {"k": "own", "crop": [-6, -22, 320, 124]}],
+    ["Count the sides. Does each shape have straight sides?", {"k": "own", "crop": [-6, -22, 320, 124], "marks": [["line", 102, 20, 202, 20, "b"], ["t", 152, 5, "1", "b", 26], ["line", 202, 20, 202, 60, "b"], ["t", 214, 40, "2", "b", 26], ["line", 202, 60, 102, 60, "b"], ["t", 152, 77, "3", "b", 26], ["line", 102, 60, 102, 20, "b"], ["t", 90, 40, "4", "b", 26], ["line", 268, 12, 300, 68, "b"], ["t", 298, 34, "1", "b", 26], ["line", 300, 68, 236, 68, "b"], ["t", 268, 84, "2", "b", 26], ["line", 236, 68, 268, 12, "b"], ["t", 238, 34, "3", "b", 26]]}],
+    ["So circle the shape with 4 sides: 2 long, 2 short.", {"k": "own", "crop": [-6, -22, 320, 124]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: are the 2 groups equal?",
+  "steps": [
+   "Count the first plate: 2.",
+   "Count the second plate: 2.",
+   "So 2 and 2 are the same. Circle Yes."
+  ],
+  "why": "Equal groups have the same number.",
+  "say": [
+   "2 and 2.",
+   "The groups are equal."
+  ],
+  "answer": "Yes. Each group has 2.",
+  "pic": {
+   "fp": "16xy2sa",
+   "see": [
+    ["Look at each plate. Count the counters.", {"k": "own", "marks": [["t", 32, 46, "1", "w", 30], ["t", 60, 46, "2", "w", 30], ["t", 130, 46, "1", "w", 30], ["t", 158, 46, "2", "w", 30]]}],
+    ["Match 1 counter here with 1 counter there.", {"k": "own", "crop": [0, -2, 190, 96], "marks": [["path", "M32,34 Q81,-2 130,34", "b"], ["path", "M60,58 Q109,94 158,58", "g"]]}],
+    ["So circle Yes or No. Equal means the same number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: half of 14.",
+  "steps": [
+   "Look at the 2 rows.",
+   "Count 1 row: 7.",
+   "Count the other row: 7. The rows are equal.",
+   "So half of 14 is 7."
+  ],
+  "why": "14 makes 2 equal rows of 7, and 1 row is half.",
+  "say": [
+   "2 rows of 7.",
+   "Each row is half.",
+   "Half of 14 is 7."
+  ],
+  "answer": "Half of 14 is 7."
+ },
+ "youdo-9": {
+  "goal": "We find: the whole that 9 is half of.",
+  "steps": [
+   "Both halves are 9. The whole is 9 + 9.",
+   "Draw 2 ten frames. Draw 9 dots in each.",
+   "Say 9. Count on 9 more: 10, 11, 12, 13, 14, 15, 16, 17, 18.",
+   "So 9 is half of 18."
+  ],
+  "why": "9 and 9 make 18, so 9 is 1 of 2 equal groups of 18.",
+  "say": [
+   "9 is half.",
+   "The whole is 2 groups of 9."
+  ],
+  "answer": "9 is half of 18.",
+  "pic": {"fp": "1ki1l1g", "first": true, "make": [["Put 9 counters on a ten frame. That is 1 half.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}]]}], ["The other half is the same. Put 9 on another ten frame.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}]], "see": [["Look at the 2 rows. Each row is 1 half. Each half is 9.", {"k": "own"}], ["Draw 9 dots in 2 ten frames.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}], ["Start at 9. Count on the 9 blue dots.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["t", "9, 10, 11, ...", "k", 28]]}], ["So write the whole.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["eq", "9 is half of [?]", 36]]}]], "write": [{"k": "own"}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["trk", ["10", "11", "12", "13", "14", "15", "16", "17", "18"], {"per": 9}]]}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["eq", "9 is half of {b:18}", 36]]}]},
+  "ask": "Find the missing number. // 9 is half of [18]."
  }
 }

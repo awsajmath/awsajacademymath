@@ -4,7 +4,7 @@
   "c61b84577c": "Prerequisite first: 46 + 4 = 50. Then 7 is 4 and 3, so 50 + 3.",
   "84de7522f4": "Fewer: count 25 dh and 10 dh only first. Then count on 5, 1, 1.",
   "03ce48c189": "Smaller: 2 groups of 3 first. Then 4 groups of 3.",
-  "88d727333f": "Prerequisite first: half of 6 is 3. Then half of 60.",
+  "1155e078a6": "Prerequisite first: half of 6 is 3. Then half of 60.",
   "4071459007": "Point: student points to 0, then to the end. Then reads the number.",
   "0ef5ab67e7": "Smaller: count the small spaces from 0 to the 5 mm mark first. Then to 1 cm.",
   "1cef5d2574": "Act it out: show 1 cm, then 1 mm with finger and thumb. Ask, which is longer?",
@@ -26,6 +26,8 @@
   "ac3a423a36": "Pattern first: count in 10s to 60, saying 1 cm, 2 cm ... 6 cm. Then 3 more mm.",
   "5983df7193": "Give the first step: 5 cm and 4 mm = 54 mm is written. Student takes away 5.",
   "4832c7a52d": "Give the first step: 8 cm = 80 mm is written. Student adds 5 mm.",
-  "a47230bd65": "Smaller: draw a 5 cm line first. Then add 6 small spaces."
+  "a47230bd65": "Smaller: draw a 5 cm line first. Then add 6 small spaces.",
+  "e39003b933": "Smaller: draw a 7 cm line first. Then add 4 small spaces.",
+  "9d9fc9c849": "Prerequisite first: 1 cm = 10 mm, so 7 cm = 70 mm. Then add 2 mm."
  }
 }

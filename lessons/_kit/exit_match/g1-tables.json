@@ -1,0 +1,14 @@
+{
+ "id": "G1_Tables",
+ "module": "g1_tables",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "ask": "What is 9 − 4?",
+  "mistake": "Writes 13 for 2: adds orange and banana."
+ }
+}

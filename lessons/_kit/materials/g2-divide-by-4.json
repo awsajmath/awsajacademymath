@@ -5,26 +5,26 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "base10_units",
   "cubes",
   "number_line",
   "mult_chart",
   "plates",
-  "stickers",
-  "base10_rods",
-  "base10_units"
+  "stickers"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "45 counters per student (495 for the class with the teacher set)",
+   "amount": "35 counters per student (385 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 45,
-   "class_total": 495,
+   "per_amount": 35,
+   "class_total": 385,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count out 44 counters.",
+   "example": "Put 32 counters in 2 equal rows.",
    "sources": [
     "Warm-up 2",
     "Warm-up 3",
@@ -34,7 +34,41 @@
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 14 more"
+    "... 11 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 72: 7 rods, 2 cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Exit 1",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Exit 1",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -52,8 +86,9 @@
     "Warm-up 1",
     "Check 6",
     "I Do (slide 10)",
-    "You Do (slide 16)",
-    "2 · ★★",
+    "You Do (slide 17)",
+    "3 · ★★★",
+    "Exit 1",
     "Support line (Student sheet note)"
    ]
   },
@@ -97,7 +132,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Deal 1 to each of 4 plates, round and round.",
+   "example": "Deal 1 to each of 4 plates, around and around.",
    "sources": [
     "Warm-up 2",
     "Check 7",
@@ -113,46 +148,16 @@
   {
    "id": "stickers",
    "item": "Stickers or sticky notes",
-   "amount": "10 stickers per student (110 for the class with the teacher set)",
+   "amount": "5 stickers per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count 20 stickers, then add 12: 32.",
+   "example": "Put out 20 counters. They are the stickers.",
    "sources": [
     "You Do (slide 25)"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 72: 7 rods, 2 cubes.",
-   "sources": [
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Exchange 1 rod for 10 cubes.",
-   "sources": [
-    "Warm-up 4"
    ]
   }
  ],

@@ -199,8 +199,8 @@ def _d(a, b, say="“Count on from the start time to the end time.”", line=Non
 
 close_gaps(L, {
     "prereq": [
-        S(["Move the minute hand all the way round once, counting in 5s.", "12 jumps of 5: 60."], ["Draw a clock. Write 5, 10 ... 60 by the numbers."], "“1 hour is 60 minutes.”", [CLK("3:00", "4:00"), CONV("h-min", [1])]),
-        _d("3:00", "3:30", "“Half way round: 30 minutes.”"),
+        S(["Move the minute hand all the way around once, counting in 5s.", "12 jumps of 5: 60."], ["Draw a clock. Write 5, 10 ... 60 by the numbers."], "“1 hour is 60 minutes.”", [CLK("3:00", "4:00"), CONV("h-min", [1])]),
+        _d("3:00", "3:30", "“Half way around: 30 minutes.”"),
         S(["Build 60 with 6 rods. Swap 1 rod for 10 cubes.", "Take away 35: 25 left."], ["Draw a line 35 to 60. Jump +5 to 40, +20 to 60."], "“Count on from 35 to 60.”", [NLJ(30, 60, 5, [[35, 40, "+5"], [40, 60, "+20"]]), COL("-", 60, 35)]),
     ],
     "ido": [
@@ -215,9 +215,9 @@ close_gaps(L, {
         S(["Set 2 clocks: 9:00 to 9:40, then 2:10 to 2:45.", "Count each in 5s: 40 and 35."], ["Draw 2 time lines. Write the minutes on each."], "“Find each duration, then compare.”", [CLK("9:00", "9:40"), CLK("2:10", "2:45")]),
     ],
     "youdo": [
-        _d("6:00", "6:30", "“Half way round: 30 minutes.”"),
+        _d("6:00", "6:30", "“Half way around: 30 minutes.”"),
         _d("1:05", "1:50"),
-        S(["Set a clock to 7:00. Move the minute hand all the way round.", "The hour hand moves to 8."], ["Draw a time line 7:00 to 8:00."], "“All the way round is 1 hour.”", [CLK("7:00", "8:00")]),
+        S(["Set a clock to 7:00. Move the minute hand all the way around.", "The hour hand moves to 8."], ["Draw a time line 7:00 to 8:00."], "“All the way around is 1 hour.”", [CLK("7:00", "8:00")]),
         _d("7:40", "8:15", "“20 minutes to 8:00, then 15 more.”", "Draw a time line 7:40, 8:00, 8:15."),
         _d("11:45", "12:30", "“15 minutes to 12:00, then 30 more.”", "Draw a time line 11:45, 12:00, 12:30."),
         _d("2:50", "4:35", "“Jump 1 hour first: 3:50. Then 45 minutes.”", "Draw a time line 2:50, 3:50, 4:35."),
@@ -238,9 +238,9 @@ close_gaps(L, {
     dict(intro="In this box we find 92 − 47.", steps=["Ones: 2 − 7 cannot. Exchange 1 ten.", "12 − 7 = 5.", "Tens: 8 − 4 = 4. 45."], point="Exchange 1 ten for 10 ones.",
          ell="Frame: “92 − 47 = ___.”", tier2="Build 92 with base 10.", watch="Writing 55 (takes 2 from 7). Response: “Top number first. Exchange.”", tools=[COL("-", 92, 47)],
          support=S(["Build 92. Swap 1 rod for 10 cubes.", "Take 7 cubes and 4 rods: 45."], ["Draw sticks and dots. Break 1 stick."], "“1 ten is 10 ones.”", [BUN(92), COL("-", 92, 47)])),
-    dict(intro="In this box we say how many hours in a day.", steps=["The hour hand goes round 2 times in a day.", "12 + 12 = 24."], point="1 day is 24 hours: 12 a.m. hours and 12 p.m. hours.",
-         ell="Frame: “1 day = ___ hours.”", tier2="Count the hours on a clock twice.", watch="Writing 12. Response: “The clock goes round twice in a day.”", tools=[CONV("d-h", [1])],
-         support=S(["Move the hour hand round a clock twice. Count: 24."], ["Draw 2 clocks: a.m. and p.m. 12 + 12."], "“2 groups of 12 hours.”", [CONV("d-h", [1])])),
+    dict(intro="In this box we say how many hours in a day.", steps=["The hour hand goes around 2 times in a day.", "12 + 12 = 24."], point="1 day is 24 hours: 12 a.m. hours and 12 p.m. hours.",
+         ell="Frame: “1 day = ___ hours.”", tier2="Count the hours on a clock twice.", watch="Writing 12. Response: “The clock goes around twice in a day.”", tools=[CONV("d-h", [1])],
+         support=S(["Move the hour hand around a clock twice. Count: 24."], ["Draw 2 clocks: a.m. and p.m. 12 + 12."], "“2 groups of 12 hours.”", [CONV("d-h", [1])])),
 ])
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")

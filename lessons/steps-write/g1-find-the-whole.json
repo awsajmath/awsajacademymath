@@ -114,18 +114,33 @@
  "wedo-2": {
   "goal": "We decide: is Tariq right that the whole is 4?",
   "steps": [
-   "Is 8 a part or the whole? 8 is 1 part.",
-   "Draw a bar in 2 equal parts. Write 8 in each part.",
-   "Both parts: 8 + 8 = 16.",
-   "So circle No. The whole is 16."
+   "8 is 1 part. It is one half.",
+   "The other half is 8 too.",
+   "4 is less than 1 part. It cannot be the whole.",
+   "So 8 + 8 = 16. The whole is 16. Circle No."
   ],
-  "why": "8 is half, so the whole is 2 halves: 8 + 8 = 16. 4 is half of 8, not the whole.",
+  "why": "8 is half, so the whole is 2 halves. 4 is half of 8, not the whole.",
   "say": [
    "8 is 1 part.",
    "8 + 8 = 16.",
    "The whole is 16."
   ],
-  "answer": "No. The whole is 16."
+  "answer": "No. The whole is 16.",
+  "pic": {
+   "fp": "1ekerqb",
+   "make": [
+    ["Take 2 cups: 2 equal parts.", {"k": "grp", "n": 2, "each": 0, "names": ["1/2", "1/2"]}],
+    ["Put 8 counters in 1 cup. This is one half.", {"k": "grp", "n": 2, "each": 8, "done": 1, "names": ["1/2", "1/2"]}],
+    ["The other cup gets 8 too. How many are in both cups?", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "8", "names": ["1/2", "1/2"]}]
+   ],
+   "see": [
+    ["Read what Tariq says. 8 is in 1 of the 2 equal parts.", {"k": "own", "marks": [["ring", 8, 50, 68, 56]], "h": 290}],
+    ["The parts are equal. Write 8 in the other part.", {"k": "own", "marks": [["t", 118, 78, "8", "b", 30]], "h": 290}],
+    ["Tariq says the whole is 4. Compare 4 with 1 part.", [{"k": "own", "marks": [["t", 118, 78, "8", "b", 30]], "h": 170}, {"k": "bar", "rows": [{"lab": "1 part", "parts": [[8, "8", "o"]]}, {"lab": "Tariq", "parts": [[4, "4", "p"]]}]}]],
+    ["So circle Yes or No. Then add the parts.", [{"k": "own", "marks": [["t", 118, 78, "8", "b", 30]], "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "8 + 8 = [?]", 34]]}]]
+   ]
+  },
+  "fill": ["16", "16"]
  },
  "wedo-3": {
   "goal": "We find: the whole when 1/3 is 2.",
@@ -206,7 +221,8 @@
    "The whole is 15."
   ],
   "answer": "The whole is 15.",
-  "note": "Exit answer key is empty; 15 is from the guide."
+  "note": "Exit answer key is empty; 15 is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "?", "w"], [5, "?", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"]]}]}, {"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"]], "top": "15"}]}]
  },
  "youdo-1": {
   "goal": "We find: the whole when 1/3 is 3.",
@@ -259,9 +275,9 @@
  "youdo-7": {
   "goal": "We find: each whole, and the greater whole.",
   "steps": [
-   "1/2 of the whole is 7. Both parts: 7 + 7 = 14.",
-   "1/4 of the whole is 3. All 4 parts: 3, 6, 9, 12.",
-   "14 is greater than 12.",
+   "1/2 of the whole is 7. Add both parts: 7 + 7.",
+   "1/4 of the whole is 3. Add all 4 parts: 3 + 3 + 3 + 3.",
+   "Draw both wholes. Which bar is longer?",
    "So the wholes are 14 and 12. Circle 14."
   ],
   "why": "2 parts of 7 make 14, and 4 parts of 3 make 12.",
@@ -270,7 +286,8 @@
    "4 parts of 3 is 12.",
    "14 is greater."
   ],
-  "answer": "The wholes are 14 and 12. 14 is greater."
+  "answer": "The wholes are 14 and 12. 14 is greater.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["bar", [["first", [[14, "14", "r"]]], ["second", [[12, "12", "b"]]]]], ["opt", [["14", "now"], ["12", "dim"]]]]}]
  },
  "exit-1": {
   "goal": "We find: the length of the race.",
@@ -318,5 +335,125 @@
    "The 2nd tower is taller."
   ],
   "answer": "The 2nd tower is taller."
+ },
+ "warm-2": {
+  "goal": "We find: 50 + 6 = ?",
+  "steps": [
+   "50 is 5 tens. 6 is 6 ones.",
+   "Put the tens and the ones together.",
+   "So 50 + 6 = 56."
+  ],
+  "why": "50 fills the tens. 6 fills the ones.",
+  "say": [
+   "50 is 5 tens.",
+   "50 + 6 = 56."
+  ],
+  "answer": "50 + 6 = 56.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"a": [0, 0, 0], "lab": "50"}], ["b10", 0, 0, 0, {"a": [0, 0, 6], "lab": "6"}], {"gap": 80}]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 0, 6]}], ["eq", "50 + 6 = [?]", 38]]}, {"k": "gk", "p": [["nl", 48, 58, 1, {"j": [[50, 56, "+6", 0]], "m": {"50": "r", "56": "b"}, "l": 1}], ["eq", "50 + 6 = {b:56}", 38]]}]
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "The line counts in 10s: 0, 10, 20 ...",
+   "Follow the arrow down to its mark.",
+   "So the arrow is on 70."
+  ],
+  "why": "Each mark on this line is 10 more than the mark before.",
+  "say": [
+   "The line counts in 10s.",
+   "The arrow is on 70."
+  ],
+  "answer": "The arrow is on 70.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Read the line: 0, 10, 20 ... It counts in 10s.", {"k": "own", "marks": [["path", "M24 46Q43 22 62 46", "b"], ["t", 43, 16, "+10", "b", 20], ["path", "M62 46Q81 22 100 46", "b"], ["t", 81, 16, "+10", "b", 20], ["path", "M100 46Q119 22 138 46", "b"], ["t", 119, 16, "+10", "b", 20]]}],
+    ["Put a finger on the arrow. Go down to its mark.", {"k": "own", "marks": [["line", 290, 46, 290, 74, "r"]]}],
+    ["So read the number under the mark. Write it.", {"k": "own", "marks": [["line", 290, 46, 290, 74, "r"]], "crop": [0, 0, 428, 112]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many equal parts the bar has.",
+  "steps": [
+   "Point to each part 1 time.",
+   "Count from the left: 1, 2 ...",
+   "So the bar has 3 equal parts."
+  ],
+  "why": "Each box is 1 equal part.",
+  "say": [
+   "1, 2, 3.",
+   "The bar has 3 equal parts."
+  ],
+  "answer": "The bar has 3 equal parts.",
+  "pic": {
+   "fp": "1o8yho",
+   "see": [
+    ["Look at the bar. The parts are the same size.", {"k": "own"}],
+    ["Point to each part. Count: 1, 2 ...", {"k": "own", "marks": [["t", 42, 36, "1", "r", 36], ["t", 118, 36, "2", "r", 36]]}],
+    ["So count to the last part. Write the number.", {"k": "own", "marks": [["t", 42, 36, "1", "r", 36], ["t", 118, 36, "2", "r", 36], ["t", 194, 36, "?", "b", 36]]}]
+   ]
+  },
+  "fill": ["3"]
+ },
+ "pre-2": {
+  "goal": "We decide: is 6 the part or the whole?",
+  "steps": [
+   "The bar has 2 parts. Each part has 3 counters.",
+   "The line under 6 goes over both parts.",
+   "So 6 is the whole."
+  ],
+  "why": "The whole is all the parts together.",
+  "say": [
+   "Each part is 3.",
+   "6 is all of them.",
+   "6 is the whole."
+  ],
+  "answer": "6 is the whole.",
+  "pic": {
+   "fp": "s2b7nq",
+   "see": [
+    ["Look at the counters. They are in 2 parts.", {"k": "own", "marks": [["ring", 7, 49, 92, 58], ["ring", 105, 49, 92, 58]], "h": 300}],
+    ["Trace the line under 6. Does it go over 1 part or all?", {"k": "own", "marks": [["path", "M6,40 Q6,24 20,24 L90,24 Q102,24 102,12 Q102,24 114,24 L184,24 Q198,24 198,40", "r"]], "h": 300}],
+    ["So circle: is 6 the part or the whole?", [{"k": "own", "marks": [["path", "M6,40 Q6,24 20,24 L90,24 Q102,24 102,12 Q102,24 114,24 L184,24 Q198,24 198,40", "r"]], "h": 190}, {"k": "cards", "items": ["part", "whole"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the whole when 1/3 is 10.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 10.",
+   "Each part is 10. Write 10 in every part.",
+   "Count all 3 parts: 10, 20, 30.",
+   "So the whole is 30."
+  ],
+  "why": "Check: 30 ÷ 3 = 10.",
+  "say": [
+   "1 part is 10.",
+   "3 parts make the whole.",
+   "The whole is 30."
+  ],
+  "answer": "The whole is 30."
+ },
+ "youdo-9": {
+  "goal": "We decide: is Tariq right that the whole is 3?",
+  "steps": [
+   "6 is 1 part. It is one half.",
+   "The other half is 6 too.",
+   "3 is less than 1 part. It cannot be the whole.",
+   "So 6 + 6 = 12. The whole is 12. Circle No."
+  ],
+  "why": "6 is half, so the whole is 2 halves. 3 is half of 6, not the whole.",
+  "say": [
+   "6 is 1 part.",
+   "6 + 6 = 12.",
+   "The whole is 12."
+  ],
+  "answer": "No. The whole is 12.",
+  "pic": {"fp": "udxx6c", "make": [["Take 2 cups: 2 equal parts.", {"k": "grp", "n": 2, "each": 0, "names": ["1/2", "1/2"]}], ["Put 6 counters in 1 cup. This is one half.", {"k": "grp", "n": 2, "each": 6, "done": 1, "names": ["1/2", "1/2"]}], ["The other cup gets 6 too. How many are in both cups?", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "6", "names": ["1/2", "1/2"]}]], "see": [["Read what Tariq says. 6 is in 1 of the 2 equal parts.", {"k": "own", "marks": [["ring", 8, 50, 68, 56]], "h": 290}], ["The parts are equal. Write 6 in the other part.", {"k": "own", "marks": [["t", 118, 78, "6", "b", 30]], "h": 290}], ["Tariq says the whole is 3. Compare 3 with 1 part.", [{"k": "own", "marks": [["t", 118, 78, "6", "b", 30]], "h": 170}, {"k": "bar", "rows": [{"lab": "1 part", "parts": [[6, "6", "o"]]}, {"lab": "Tariq", "parts": [[3, "3", "p"]]}]}]], ["So circle Yes or No. Then add the parts.", [{"k": "own", "marks": [["t", 118, 78, "6", "b", 30]], "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "6 + 6 = [?]", 34]]}]]]},
+  "fill": [
+   "12",
+   "12"
+  ]
  }
 }

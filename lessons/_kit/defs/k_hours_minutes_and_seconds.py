@@ -78,7 +78,7 @@ L = dict(
              work=choices(["clap", "sleep", "jump", "school day"]), a="clap and jump"),
     ],
     exit=[
-        dict(wide=True, prompt="Wash your hands. Circle the unit.", svg=None, work=U3, a="seconds"),
+        dict(wide=True, prompt="Jump 1 time. Circle the unit.", svg=None, work=U3, a="seconds"),
         dict(wide=True, prompt="1 minute is 60 seconds. Circle True or False.", svg=None, work=TF, a="True"),
     ],
 )
@@ -108,7 +108,7 @@ L["guide"] = guide(
     stuck="Use a real timer. Forced choice: “very short or long?” before “seconds, minutes or hours?”",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Unit cards on every desk.",
     skip="Protect: very short = seconds, short = minutes, long = hours. Leave the race tables and True or False items until the units are secure.",
-    exits=["seconds: picks a sensible unit (washing hands).", "True: knows 1 minute is 60 seconds."],
+    exits=["seconds: picks a sensible unit (a jump).", "True: knows 1 minute is 60 seconds."],
     show="Show a picture of a short book. “Read it in seconds? Too short. Hours? Too long. So minutes.”",
     stems="“We measure ___ in ___.” “A ___ is shorter than a ___.” “___ was fastest.”",
     support="A timer, a clock, activity picture cards, 3 unit cards.",
@@ -164,7 +164,7 @@ attach(L, {
           tell="“There can be more than 1 answer.”", tools=[TM20]),
     ],
     "exit": [
-        N("In this problem we pick a unit.", "Washing hands is very short: about 20 seconds. So we use seconds.", ["Think: wash your hands.", "Very short.", "Circle seconds."],
+        N("In this problem we pick a unit.", "A jump is very quick: about 1 second. So we use seconds.", ["Think: jump 1 time.", "Very short.", "Circle seconds."],
           "Read the question aloud.", "Read aloud; no prompting.", "Circling hours. Note it.", reveals="Picks a sensible unit.", tools=[TM20]),
         N("In this problem we check a fact.", "60 seconds make 1 minute, so True.", ["Think: 60 seconds.", "Circle True."],
           "Read the question aloud.", "Read aloud.", "Circling False. Note it.", reveals="Knows 1 minute = 60 seconds.", tools=[TM60, CK("3:01")]),
@@ -232,8 +232,8 @@ _support(L, {
               RACEC(["Ali", "Sara", "Omar"], [24, 9, 12], "Fastest"),
               S(["Act each card: clap, sleep, jump, school day.", "Sort the cards onto the seconds, minutes and hours cards."], ["Put a tick on each very short card.", "Clap and jump are ticked: seconds."],
                 "“Very short things take seconds.”", [TM20])],
-    "exit": [UNIT("washing hands", "Wash your hands while we count: about 20.", "seconds", [TM20]),
-             S(["Run a 1 minute timer.", "Count 60 claps slowly with the class while it runs."], ["Show a clock: the long red hand goes round once in 1 minute? No: the second hand does.", "60 seconds make 1 minute."],
+    "exit": [UNIT("jump", "Jump 1 time. Count: 1.", "seconds", [TM20]),
+             S(["Run a 1 minute timer.", "Count 60 claps slowly with the class while it runs."], ["Show a clock: the long red hand goes around once in 1 minute? No: the second hand does.", "60 seconds make 1 minute."],
                "“60 seconds make 1 minute.”", [TM60])],
 })
 L["exit"][1]["guide"] = gd(**{**L["exit"][1]["guide"].kw, "support": S(["Run a 1 minute timer.", "Count slowly with the class while it runs, 1 a second.", "The timer stops near 60."],
@@ -338,7 +338,7 @@ set_support_tools(L, {
         ({"k": "timer", "label": "Timer"}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
     ],
     "exit": [
-        ({"k": "numcards", "from": 2, "to": 21}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
+        ({"k": "numcards", "from": 0, "to": 4}, {"k": "sorter", "items": ["clap", "blink", "brush teeth", "eat lunch", "sleep", "school day"], "groups": ["seconds", "minutes", "hours"]}),
         ({"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "dotcards", "n": 6, "layout": "line"}),
     ],
 })

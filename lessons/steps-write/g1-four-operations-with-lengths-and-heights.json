@@ -134,7 +134,8 @@
    "Ones first, then tens.",
    "37 − 12 = 25."
   ],
-  "answer": "37 − 12 = 25."
+  "answer": "37 − 12 = 25.",
+  "keep": [{"k": "col", "op": "−", "rows": ["37", "12"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["37", "12"], "ans": "?5", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["37", "12"], "ans": "?5", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["37", "12"], "ans": "25", "heads": true}]
  },
  "exit-0": {
   "goal": "We find: 45 cm + 30 cm = ? cm",
@@ -153,15 +154,15 @@
    "It is 75 cm."
   ],
   "answer": "45 + 30 = 75 cm.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[45, "45 cm", "r"], [30, "30 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[45, "45 cm", "r"], [30, "30 cm", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["45", "30"], "ans": "?5", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["45", "30"], "ans": "?5", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[45, "45 cm", "r"], [30, "30 cm", "b"]], "top": "75 cm"}]}]
  },
  "exit-1": {
   "goal": "We find: how much taller tower A is.",
   "steps": [
    "Draw 2 bars from the same start: 20 cm and 14 cm.",
    "The extra part of the longer bar is the difference.",
-   "Count up from 14 to 20: 6.",
-   "Check: 14 + 6 = 20.",
+   "Count up from 14 to 20.",
    "So A is 6 cm taller."
   ],
   "why": "The gap between the bars is how much taller A is.",
@@ -170,7 +171,10 @@
    "20 − 14 = 6.",
    "A is 6 cm taller."
   ],
-  "answer": "20 − 14 = 6 cm. A is 6 cm taller."
+  "answer": "20 − 14 = 6 cm. A is 6 cm taller.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[20, "20 cm", "r"]], "lab": "Tower A"}, {"parts": [[14, "14 cm", "b"]], "lab": "Tower B"}]}, 0, {"k": "line", "lo": 14, "hi": 20, "step": 1, "lab": 1, "jumps": [[14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"]]}, {"k": "bar", "rows": [{"parts": [[20, "20 cm", "r"]], "lab": "Tower A"}, {"parts": [[14, "14 cm", "b"], [6, "6 cm", "y"]], "lab": "Tower B"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[20, "20 cm", "r"]], "lab": "Tower A"}, {"parts": [[14, "14 cm", "b"], [6, "?", "y", "d"]], "lab": "Tower B"}]}, {"k": "line", "lo": 14, "hi": 20, "step": 1, "lab": 1, "jumps": [[14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"]]}, {"k": "eq", "rows": ["20 cm − 14 cm = ? cm"]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [20, 0], [20, 2.857142857142857], [0, 2.857142857142857]], "t": "20 cm", "c": "r"}, {"p": [[0, 0], [14, 0], [14, 2.857142857142857], [0, 2.857142857142857]], "t": "14 cm", "c": "b"}]}, {"k": "bar", "rows": [{"parts": [[20, "20 cm", "r"]]}, {"parts": [[14, "14 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[20, "20 cm", "r"]]}, {"parts": [[14, "14 cm", "b"], [6, "?", "y", "d"]]}]}]
  },
  "ido-0": {
   "goal": "We find: how long the ribbon was.",
@@ -195,8 +199,7 @@
   "steps": [
    "Draw 2 bars from the same start: 7 cm and 3 cm.",
    "The extra part of the longer bar is the difference.",
-   "Count up from 3 to 7: 4.",
-   "Check: 3 + 4 = 7.",
+   "Count up from 3 to 7.",
    "So 7 cm − 3 cm = 4 cm."
   ],
   "why": "The gap above B is the difference.",
@@ -206,15 +209,17 @@
    "7 − 3 = 4.",
    "A is 4 cm taller."
   ],
-  "answer": "7 − 3 = 4 cm."
+  "answer": "7 − 3 = 4 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[7, "7 cm", "r"]], "lab": "Tower A"}, {"parts": [[3, "3 cm", "b"]], "lab": "Tower B"}]}, 0, {"k": "line", "lo": 3, "hi": 7, "step": 1, "lab": 1, "jumps": [[3, 4, "1"], [4, 5, "1"], [5, 6, "1"], [6, 7, "1"]]}, {"k": "bar", "rows": [{"parts": [[7, "7 cm", "r"]], "lab": "Tower A"}, {"parts": [[3, "3 cm", "b"], [4, "4 cm", "y"]], "lab": "Tower B"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[7, "7 cm", "r"]], "lab": "Tower A"}, {"parts": [[3, "3 cm", "b"], [4, "?", "y", "d"]], "lab": "Tower B"}]}, {"k": "line", "lo": 3, "hi": 7, "step": 1, "lab": 1, "jumps": [[3, 4, "1"], [4, 5, "1"], [5, 6, "1"], [6, 7, "1"]]}, {"k": "eq", "rows": ["7 cm − 3 cm = ? cm"]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [7, 1.0], [0, 1.0]], "t": "7 cm", "c": "r"}, {"p": [[0, 0], [3, 0], [3, 1.0], [0, 1.0]], "t": "3 cm", "c": "b"}]}, {"k": "bar", "rows": [{"parts": [[7, "7 cm", "r"]]}, {"parts": [[3, "3 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[7, "7 cm", "r"]]}, {"parts": [[3, "3 cm", "b"], [4, "?", "y", "d"]]}]}]
  },
  "wedo-0": {
   "goal": "We find: how much longer brick A is.",
   "steps": [
    "Draw 2 bars from the same start: 10 cm and 6 cm.",
    "The extra part of the longer bar is the difference.",
-   "Count up from 6 to 10: 4.",
-   "Check: 6 + 4 = 10.",
+   "Count up from 6 to 10.",
    "So A is 4 cm longer."
   ],
   "why": "The gap between the bars is the difference.",
@@ -224,7 +229,10 @@
    "10 − 6 = 4.",
    "A is 4 cm longer."
   ],
-  "answer": "10 − 6 = 4 cm."
+  "answer": "10 − 6 = 4 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[10, "10 cm", "r"]], "lab": "Brick A"}, {"parts": [[6, "6 cm", "b"]], "lab": "Brick B"}]}, 0, {"k": "line", "lo": 6, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 7, "1"], [7, 8, "1"], [8, 9, "1"], [9, 10, "1"]]}, {"k": "bar", "rows": [{"parts": [[10, "10 cm", "r"]], "lab": "Brick A"}, {"parts": [[6, "6 cm", "b"], [4, "4 cm", "y"]], "lab": "Brick B"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[10, "10 cm", "r"]], "lab": "Brick A"}, {"parts": [[6, "6 cm", "b"], [4, "?", "y", "d"]], "lab": "Brick B"}]}, {"k": "line", "lo": 6, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 7, "1"], [7, 8, "1"], [8, 9, "1"], [9, 10, "1"]]}, {"k": "eq", "rows": ["10 cm − 6 cm = ? cm"]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 1.4285714285714286], [0, 1.4285714285714286]], "t": "10 cm", "c": "r"}, {"p": [[0, 0], [6, 0], [6, 1.4285714285714286], [0, 1.4285714285714286]], "t": "6 cm", "c": "b"}]}, {"k": "bar", "rows": [{"parts": [[10, "10 cm", "r"]]}, {"parts": [[6, "6 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[10, "10 cm", "r"]]}, {"parts": [[6, "6 cm", "b"], [4, "?", "y", "d"]]}]}]
  },
  "youdo-0": {
   "goal": "We find: 20 cm + 40 cm = ? cm",
@@ -250,7 +258,7 @@
    "Draw 2 bars from the same start: 15 cm and 9 cm.",
    "The extra part of the longer bar is the difference.",
    "Count up from 9 to 10: 1. Then 10 to 15: 5.",
-   "1 + 5 = 6.",
+   "Add the jumps: 1 + 5.",
    "So 15 cm − 9 cm = 6 cm."
   ],
   "why": "The gap between the bars is the difference. Check: 9 + 6 = 15.",
@@ -260,7 +268,10 @@
    "15 − 9 = 6.",
    "It is 6 cm."
   ],
-  "answer": "15 − 9 = 6 cm."
+  "answer": "15 − 9 = 6 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[15, "15 cm", "r"]], "lab": "Pencil A"}, {"parts": [[9, "9 cm", "b"]], "lab": "Pencil B"}]}, 0, {"k": "open", "stops": ["9 cm", "10 cm", "15 cm"], "jumps": [[0, 1, "1"], [1, 2, "5"]]}, {"k": "open", "stops": ["9 cm", "10 cm", "15 cm"], "jumps": [[0, 1, "1"], [1, 2, "5"], [0, 2, "?", "b"]]}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "r"]], "lab": "Pencil A"}, {"parts": [[9, "9 cm", "b"], [6, "6 cm", "y"]], "lab": "Pencil B"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[15, "15 cm", "r"]], "lab": "Pencil A"}, {"parts": [[9, "9 cm", "b"], [6, "?", "y", "d"]], "lab": "Pencil B"}]}, {"k": "line", "lo": 9, "hi": 15, "step": 1, "lab": 1, "jumps": [[9, 10, "1"], [10, 11, "1"], [11, 12, "1"], [12, 13, "1"], [13, 14, "1"], [14, 15, "1"]]}, {"k": "eq", "rows": ["15 cm − 9 cm = ? cm"]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [15, 0], [15, 2.142857142857143], [0, 2.142857142857143]], "t": "15 cm", "c": "r"}, {"p": [[0, 0], [9, 0], [9, 2.142857142857143], [0, 2.142857142857143]], "t": "9 cm", "c": "b"}]}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "r"]]}, {"parts": [[9, "9 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "r"]]}, {"parts": [[9, "9 cm", "b"], [6, "?", "y", "d"]]}]}]
  },
  "youdo-7": {
   "goal": "We find: how long the other ribbon is.",
@@ -278,14 +289,15 @@
    "100 − 38 = 62.",
    "It is 62 cm."
   ],
-  "answer": "1 m = 100 cm. 100 − 38 = 62 cm."
+  "answer": "1 m = 100 cm. 100 − 38 = 62 cm.",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[38, "38 cm", "b"], [62, "", "y", "d"]], "top": "100 cm"}]}, 1, {"k": "col", "op": "−", "rows": ["100", "38"], "ans": "_??", "heads": true, "ex": {"0": "10", "1": "9", "2": "0"}}, {"k": "col", "op": "−", "rows": ["100", "38"], "ans": "_??", "heads": true, "hi": [0, 1], "ex": {"0": "10", "1": "9", "2": "0"}}, {"k": "bar", "rows": [{"parts": [[38, "38 cm", "b"], [62, "62 cm", "y"]], "top": "100 cm"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"]], "lab": "cm"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[38, "38 cm", "b"], [62, "?", "y", "d"]], "top": "100 cm"}]}, {"k": "col", "op": "−", "rows": ["100", "38"], "ans": "_??", "heads": true, "ex": {"0": "10", "1": "9", "2": "0"}}, {"k": "eq", "rows": ["100 cm − 38 cm = ? cm"]}]
  },
  "warm-0": {
   "goal": "We find: double 6.",
   "steps": [
    "Double 6 is 6 + 6.",
-   "Count 6 dots, then 6 more.",
-   "Count on from 6: 7, 8, 9, 10, 11, 12.",
+   "Count 6 dots. Count on 6 more: 7, 8, 9, 10, 11, 12.",
    "So double 6 is 12."
   ],
   "why": "Double means the same again: 6 and 6 more.",
@@ -295,5 +307,119 @@
    "Double 6 is 12."
   ],
   "answer": "Double 6 is 12."
+ },
+ "wedo-1": {
+  "goal": "We find: how tall Majid's card is.",
+  "steps": [
+   "Dawood's card is 12 cm.",
+   "Half is 1 of 2 equal parts: 12 ÷ 2 = 6.",
+   "Check: 6 + 6 = 12.",
+   "So Majid's card is 6 cm tall."
+  ],
+  "why": "2 equal parts of 6 make 12.",
+  "say": [
+   "Half of 12 is 6.",
+   "6 + 6 is 12.",
+   "The card is 6 cm."
+  ],
+  "answer": "Majid's card is 6 cm tall."
+ },
+ "wedo-2": {
+  "goal": "We find: how tall the plant is now.",
+  "steps": [
+   "The plant is 8 cm tall.",
+   "Double is 2 times: 8 + 8.",
+   "8 + 2 = 10. 10 + 6 = 16.",
+   "So the plant is 16 cm tall now."
+  ],
+  "why": "Double 8 is 8 + 8, and 8 + 8 = 16.",
+  "say": [
+   "Double means 2 times.",
+   "8 + 8 is 16.",
+   "It is 16 cm now."
+  ],
+  "answer": "The plant is 16 cm tall now.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["bar", [["before", [[8, "8 cm", "r"]]], ["now", [[8, "8", "r"], [8, "8", "b"]]]], {"under": "16 cm"}], ["eq", "8 + 8 = {b:16}", 34]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: double 7 cm.",
+  "steps": [
+   "Double is 2 times: 7 + 7.",
+   "7 + 3 = 10. 10 + 4 = 14.",
+   "So double 7 cm = 14 cm."
+  ],
+  "why": "Double 7 is 7 + 7, and 7 + 7 = 14.",
+  "say": [
+   "Double means 2 times.",
+   "7 + 7 is 14."
+  ],
+  "answer": "Double 7 cm is 14 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: how much longer Sara's stick is.",
+  "steps": [
+   "Sara's stick is 20 cm. Ali's stick is 12 cm.",
+   "We find the gap. Subtract: 20 − 12.",
+   "20 − 10 = 10. 10 − 2 = 8.",
+   "Check: 12 + 8 = 20.",
+   "So circle subtract. Sara's stick is 8 cm longer."
+  ],
+  "why": "The gap between 20 and 12 is 20 − 12 = 8.",
+  "say": [
+   "Find the gap: subtract.",
+   "20 − 12 is 8.",
+   "It is 8 cm longer."
+  ],
+  "answer": "Subtract: 20 − 12 = 8. Sara's stick is 8 cm longer.",
+  "keep": [0, 2, {"k": "gk", "p": [["nl", 6, 22, 1, {"j": [[20, 10, "−10"], [10, 8, "−2"]], "m": {"20": "r", "8": "b"}, "l": [10, 15]}], ["eq", "20 − 12 = {b:8}", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "12 + 8 = 20", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "20 − 12 = {b:8} cm", 32], ["opt", ["add", "subtract", "double", "half"], {}]]}]
+ },
+ "youdo-5": {
+  "goal": "We decide: do 4 cubes of 5 cm make 20 cm?",
+  "steps": [
+   "There are 4 cubes. Each cube is 5 cm.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "5 + 5 + 5 + 5 = 20.",
+   "So circle True."
+  ],
+  "why": "4 fives make 20.",
+  "say": [
+   "5, 10, 15, 20.",
+   "4 fives make 20."
+  ],
+  "answer": "True. 5 + 5 + 5 + 5 = 20."
+ },
+ "youdo-6": {
+  "goal": "We find: the difference between Majid's card and Amal's card.",
+  "steps": [
+   "Majid: half of 12 is 6 cm.",
+   "Amal: 12 + 3 = 15 cm.",
+   "Find the gap: 15 − 6 = 9.",
+   "So the difference is 9 cm."
+  ],
+  "why": "Majid's card is 6 cm and Amal's is 15 cm. 15 − 6 = 9.",
+  "say": [
+   "Majid is 6 cm.",
+   "Amal is 15 cm.",
+   "15 − 6 is 9."
+  ],
+  "answer": "The difference is 9 cm.",
+  "keep": [{"k": "gk", "p": [["bar", [["Dawood", [[6, "6", "k"], [6, "6", "k"]]], ["Majid", [[6, "6 cm", "r"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Dawood", [[12, "12 cm", "k"]]], ["Majid", [[6, "6 cm", "r"]]], ["Amal", [[12, "12", "b"], [3, "3", "b"]]]], {}], ["eq", "12 + 3 = {b:15} cm", 32]]}, {"k": "gk", "p": [["bar", [["Dawood", [[12, "12 cm", "k"]]], ["Majid", [[6, "6 cm", "r"], [9, "?", "e"]]], ["Amal", [[15, "15 cm", "b"]]]], {}], ["eq", "15 − 6 = [?]", 32]]}, {"k": "gk", "p": [["bar", [["Dawood", [[12, "12 cm", "k"]]], ["Majid", [[6, "6 cm", "r"], [9, "9 cm", "g"]]], ["Amal", [[15, "15 cm", "b"]]]], {}], ["eq", "15 − 6 = {b:9} cm", 32]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: how tall each block is.",
+  "steps": [
+   "The wall is 20 cm tall. It has 5 equal blocks.",
+   "Split 20 into 5 equal parts.",
+   "Try 4 in each part: 4, 8, 12, 16, 20.",
+   "So 20 ÷ 5 = 4. Each block is 4 cm tall."
+  ],
+  "why": "5 blocks of 4 cm make 20 cm: 5 × 4 = 20.",
+  "say": [
+   "20 ÷ 5 = 4.",
+   "Each block is 4 cm."
+  ],
+  "answer": "Each block is 4 cm tall.",
+  "ask": "A wall is 20 cm tall. It has 5 equal blocks. How tall is each block? // 20 ÷ 5 = [4] cm",
+  "pic": {"fp": "ag4tev", "first": true, "make": [["Put down 20 counters. Each counter is 1 cm.", {"k": "gk", "p": [["cu", [[20, "b"]]]]}], ["Make 5 equal groups, 1 for each block. Put 1 in each. Then 1 more in each.", {"k": "gk", "p": [["grp", 5, 2, {"k": "box", "c": ["b"]}]]}], ["Keep sharing until none are left. How many in each group?", {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "t": "?"}]]}]], "see": [["Look at the wall. It is 20 cm tall. Count the blocks.", {"k": "own", "marks": [["line", -4, 8, -4, 138, "n"], ["line", -10, 8, 2, 8, "n"], ["line", -10, 138, 2, 138, "n"], ["t", -44, 73, "20 cm", "n", 26]], "crop": [-84, -2, 230, 148]}], ["All 5 blocks are the same size. Each block is ? cm.", {"k": "own", "marks": [["line", -4, 8, -4, 138, "n"], ["line", -10, 8, 2, 8, "n"], ["line", -10, 138, 2, 138, "n"], ["t", -44, 73, "20 cm", "n", 26], ["fill", 31, 115, 50, 20, "w"], ["t", 56, 125, "?", "o", 15], ["fill", 31, 89, 50, 20, "w"], ["t", 56, 99, "?", "o", 15], ["fill", 31, 63, 50, 20, "w"], ["t", 56, 73, "?", "o", 15], ["fill", 31, 37, 50, 20, "w"], ["t", 56, 47, "?", "o", 15], ["fill", 31, 11, 50, 20, "w"], ["t", 56, 21, "?", "o", 15]], "crop": [-84, -2, 230, 148]}], ["Try 3 cm for each block: 3, 6, 9, 12, 15. Is it 20? Try the next number.", {"k": "own", "marks": [["line", -4, 8, -4, 138, "n"], ["line", -10, 8, 2, 8, "n"], ["line", -10, 138, 2, 138, "n"], ["t", -44, 73, "20 cm", "n", 26], ["fill", 31, 115, 50, 20, "w"], ["t", 56, 125, "?", "o", 15], ["fill", 31, 89, 50, 20, "w"], ["t", 56, 99, "?", "o", 15], ["fill", 31, 63, 50, 20, "w"], ["t", 56, 73, "?", "o", 15], ["fill", 31, 37, 50, 20, "w"], ["t", 56, 47, "?", "o", 15], ["fill", 31, 11, 50, 20, "w"], ["t", 56, 21, "?", "o", 15], ["t", 120, 125, "3", "g", 24], ["t", 120, 99, "6", "g", 24], ["t", 120, 73, "9", "g", 24], ["t", 120, 47, "12", "g", 24], ["t", 120, 21, "15", "g", 24]], "crop": [-84, -2, 230, 148]}], ["So write how tall each block is.", [{"k": "own", "marks": [["line", -4, 8, -4, 138, "n"], ["line", -10, 8, 2, 8, "n"], ["line", -10, 138, 2, 138, "n"], ["t", -44, 73, "20 cm", "n", 26]], "crop": [-84, -2, 230, 148], "h": 230}, {"k": "gk", "p": [["eq", "20 ÷ 5 = [?] cm", 38]]}]]], "write": [{"k": "own", "marks": [["line", -4, 8, -4, 138, "n"], ["line", -10, 8, 2, 8, "n"], ["line", -10, 138, 2, 138, "n"], ["t", -44, 73, "20 cm", "n", 26]], "crop": [-84, -2, 230, 148]}, {"k": "own", "marks": [["line", -4, 8, -4, 138, "n"], ["line", -10, 8, 2, 8, "n"], ["line", -10, 138, 2, 138, "n"], ["t", -44, 73, "20 cm", "n", 26], ["fill", 31, 115, 50, 20, "w"], ["t", 56, 125, "?", "o", 15], ["fill", 31, 89, 50, 20, "w"], ["t", 56, 99, "?", "o", 15], ["fill", 31, 63, 50, 20, "w"], ["t", 56, 73, "?", "o", 15], ["fill", 31, 37, 50, 20, "w"], ["t", 56, 47, "?", "o", 15], ["fill", 31, 11, 50, 20, "w"], ["t", 56, 21, "?", "o", 15]], "crop": [-84, -2, 230, 148]}, {"k": "own", "marks": [["line", -4, 8, -4, 138, "n"], ["line", -10, 8, 2, 8, "n"], ["line", -10, 138, 2, 138, "n"], ["t", -44, 73, "20 cm", "n", 26], ["fill", 31, 115, 50, 20, "w"], ["t", 56, 125, "?", "o", 15], ["fill", 31, 89, 50, 20, "w"], ["t", 56, 99, "?", "o", 15], ["fill", 31, 63, 50, 20, "w"], ["t", 56, 73, "?", "o", 15], ["fill", 31, 37, 50, 20, "w"], ["t", 56, 47, "?", "o", 15], ["fill", 31, 11, 50, 20, "w"], ["t", 56, 21, "?", "o", 15], ["t", 120, 125, "4", "g", 24], ["t", 120, 99, "8", "g", 24], ["t", 120, 73, "12", "g", 24], ["t", 120, 47, "16", "g", 24], ["t", 120, 21, "20", "g", 24]], "crop": [-84, -2, 230, 148]}, [{"k": "own", "marks": [["line", -4, 8, -4, 138, "n"], ["line", -10, 8, 2, 8, "n"], ["line", -10, 138, 2, 138, "n"], ["t", -44, 73, "20 cm", "n", 26], ["fill", 31, 115, 50, 20, "w"], ["t", 56, 125, "4 cm", "b", 24], ["fill", 31, 89, 50, 20, "w"], ["t", 56, 99, "4 cm", "b", 24], ["fill", 31, 63, 50, 20, "w"], ["t", 56, 73, "4 cm", "b", 24], ["fill", 31, 37, 50, 20, "w"], ["t", 56, 47, "4 cm", "b", 24], ["fill", 31, 11, 50, 20, "w"], ["t", 56, 21, "4 cm", "b", 24]], "crop": [-84, -2, 230, 148], "h": 230}, {"k": "gk", "p": [["eq", "20 ÷ 5 = {b:4} cm", 38]]}]]}
  }
 }

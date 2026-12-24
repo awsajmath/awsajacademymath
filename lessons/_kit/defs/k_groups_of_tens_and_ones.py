@@ -120,7 +120,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Writes the digits in the order given (4 ones and 2 tens = 42):</b> “Tens first: 2 tens is 20, then 4 ones: 24.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count tens, count on ones, write the number. Leave 10 ones exchanged for a ten and the Fatima problem until the stem is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 ones and 2 tens = 24. Shows: counts tens first even when the ones are written first.</li><li>Draw 32: 3 rods and 2 cubes. Shows: builds tens and ones from a number.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 ones and 2 tens = 24. Shows: counts tens first even when the ones are written first.</li></ul>
 <h4>Show call</h4><p>“Noor says 3 tens and 6 ones is 63. Do you agree?” (No: 3 tens is 30, and 6 more is 36.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ tens and ___ ones. There are ___ in total.”</p><h4>Support</h4><p>Rods and cubes, ten frames and bundles of 10 straws.</p>""",
@@ -291,7 +291,7 @@ add_support(L, {
     "ido": [TOC(2, 8), TOC(4, 7)],
     "wedo": [
         TOC(3, 5), TOC(2, 3), TOC(1, 8),
-        S(["Build 23 with 2 rods and 3 cubes.", "Put each rod and cube on your drawing box.", "Draw round them."], ["Draw 2 long rods.", "Draw 3 small squares."],
+        S(["Build 23 with 2 rods and 3 cubes.", "Put each rod and cube on your drawing box.", "Draw around them."], ["Draw 2 long rods.", "Draw 3 small squares."],
           "“23 is 2 tens and 3 ones. A rod for each ten, a square for each one.”", [BU(2, 3), PV(23)]),
     ],
     "youdo": [
@@ -302,7 +302,7 @@ add_support(L, {
     ],
     "exit": [
         TOC(2, 4),
-        S(["Build 32 with 3 rods and 2 cubes.", "Put each one on your drawing box.", "Draw round them."], ["Draw 3 long rods.", "Draw 2 small squares."],
+        S(["Build 32 with 3 rods and 2 cubes.", "Put each one on your drawing box.", "Draw around them."], ["Draw 3 long rods.", "Draw 2 small squares."],
           "“32 is 3 tens and 2 ones.”", [BU(3, 2), PV(32)]),
     ],
 })
@@ -317,7 +317,7 @@ L["warm4_guides"] = [
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
         tier2="Trace each shape with a finger. Feel for corners.", watch="Circling the square. Response: “Does it have corners?”",
         tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
-        support=S(["Hold a square, a triangle and a circle block.", "Roll each one. Only the circle rolls."], ["Draw a circle.", "Run a finger round it: no corners."],
+        support=S(["Hold a square, a triangle and a circle block.", "Roll each one. Only the circle rolls."], ["Draw a circle.", "Run a finger around it: no corners."],
                   "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
     _gd(intro="In this box we find the bigger number.", steps=["Read 7 and 4.", "Find them on a number track.", "7 comes later: circle 7."],
         point="On a number track the bigger number comes later. 7 is more than 4.", ell="Frame: “7 is bigger than 4.”", tier2="Build towers of 7 and 4. Which is taller?",
@@ -488,3 +488,9 @@ fill_teacher(L, {
     "exit": [("“Read it yourself. Find the tens first.”", _P), ("“Read it yourself. A rod for each ten.”", _P)],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count the tens and ones. Complete." problems
+
+# ---- exit ticket 1 checks what the lesson teaches (23 Dec, Intervention audit) ----
+L["exit"][0] = dict(wide=True, prompt="Count the tens and ones. Complete.", work='<p class="big" style="font-size:40pt">2 tens and 4 ones = <span class="box"></span></p>',
+                    svg=b10(24, s=28, flat=True),
+                    a="24", guide='<div class="gtools" data-tools="[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 4}]"></div><h4>Introduce</h4><p>In this problem 2 tens and 4 ones.</p><h4>Teaching point</h4><p>Count the tens first, then count on the ones.</p><h4>How to do it</h4><ol><li>Count the rods in 10s: 10, 20.</li><li>Count on the cubes: 21, 22, 23, 24.</li><li>Write 24.</li></ol><h4>Teacher words</h4><p>“Read it yourself. Count the tens first.”</p><h4>ELL access</h4><p>Read the question aloud.</p><h4>Tier 2-3 access</h4><p>Read aloud; allow rods and cubes.</p><h4>Watch for</h4><p>Writing 6 (2 + 4) or 42. Note it; do not correct during the exit ticket.</p><h4>If stuck</h4><p>Reteach the prerequisite: tens first. Build the number with rods and cubes, then write the rods\' number first.</p><h4>This shows</h4><p>24. Students who write 6 count each rod as 1.</p><details class="gsupport"><summary>Concrete/visual access</summary><div class="gtools" data-tools="[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 24}]"></div><h5>Concrete (hands-on)</h5><ol><li>Make 2 bundles of 10 straws and 4 single straws.</li><li>Count the bundles in 10s: 10, 20.</li><li>Count on the single straws to 24.</li></ol><div class="gstool" data-role="concrete" data-best="[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 4}]"></div><h5>Visual</h5><ol><li>Draw 2 long rods and 4 small squares.</li><li>Write 2 under the rods and 4 under the squares.</li></ol><div class="gstool" data-role="visual" data-best="[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 24, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]"></div><h5>Teacher words</h5><p>“A bundle is 10 ones in one group, so we say 10. 2 tens and 4 ones is 24.”</p></details><div class="gbest" data-src="best" data-best="[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 24, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 24, &quot;frames&quot;: 3}]"></div><div class="gnopencil" data-np="{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [23, 24, 25], &quot;answer&quot;: 24, &quot;correct_when&quot;: &quot;Shows the 24 card: 24&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 4}, &quot;key&quot;: &quot;exit-0&quot;}"></div>')
+L["guide"]["Exit"] = L["guide"]["Exit"].replace("4 ones and 2 tens = 24. Shows: counts tens first even when the ones are written first.", "2 tens and 4 ones = 24. Shows: counts the tens in 10s, then counts on the ones.")

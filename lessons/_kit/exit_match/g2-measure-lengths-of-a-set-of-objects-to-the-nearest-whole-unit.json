@@ -1,0 +1,138 @@
+{
+ "id": "G2_Measure_set_of_objects_nearest_unit",
+ "module": "g2_measure_set_nearest_unit",
+ "new": {
+  "exit-1": {
+   "item": "dict(prompt=\"Find the length of the crayon to the nearest centimeter.\", svg=measure(\"crayon\", 9.8, \"cm\", n=11), work=frame(f'{BOX} cm'), a=\"about 10 cm\")",
+   "num": {
+    "8": "9",
+    "9": "10",
+    "8.8": "9.8"
+   },
+   "g3": {
+    "ask": "How long is the ribbon to the nearest inch?",
+    "right": "1: about 6 inches · 2: about 10 cm",
+    "mistake": "Writes 7 for 1: rounds up because the end is past 6."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       9,
+       10,
+       0.1,
+       {
+        "m": {
+         "9.8": "r"
+        },
+        "l": [
+         9,
+         9.5,
+         10
+        ],
+        "n": {
+         "9": "9 cm",
+         "9.5": "halfway",
+         "10": "10 cm"
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       9,
+       10,
+       0.1,
+       {
+        "m": {
+         "9.8": "r",
+         "9.5": "b"
+        },
+        "l": [
+         9,
+         9.5,
+         10
+        ],
+        "n": {
+         "9": "9 cm",
+         "9.5": "halfway",
+         "10": "10 cm"
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       9,
+       10,
+       0.1,
+       {
+        "m": {
+         "9.8": "r",
+         "9.5": "b"
+        },
+        "l": [
+         9,
+         9.5,
+         10
+        ],
+        "n": {
+         "9": "9 cm",
+         "9.5": "halfway",
+         "10": "10 cm"
+        }
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       9,
+       10,
+       0.1,
+       {
+        "m": {
+         "9.8": "r",
+         "9.5": "b"
+        },
+        "l": [
+         9,
+         9.5,
+         10
+        ],
+        "n": {
+         "9": "9 cm",
+         "9.5": "halfway",
+         "10": "10 cm"
+        }
+       }
+      ],
+      [
+       "eq",
+       "about {b:10} cm",
+       38
+      ]
+     ]
+    }
+   ],
+   "line": "Crayon: about 10 cm. Shows: rounds up when the end is past halfway.",
+   "materials": "1 ruler, 1 paper strip"
+  }
+ }
+}

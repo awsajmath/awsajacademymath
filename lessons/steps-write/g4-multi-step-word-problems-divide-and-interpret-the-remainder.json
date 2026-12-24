@@ -103,11 +103,11 @@
   "steps": [
    "Draw 4 rows. Deal 30 dots, one to each row in turn.",
    "Each round uses 4: 4, 8, 12, 16, 20, 24, 28.",
-   "The dots left cannot go round all 4 rows.",
+   "The dots left cannot go around all 4 rows.",
    "The question asks how many stickers are left over. Read the remainder.",
    "So 30 ÷ 4 = 7 r 2. The remainder is the answer: 2 stickers."
   ],
-  "why": "Each round gives every row 1 more. The dots that cannot go round are the remainder.",
+  "why": "Each round gives every row 1 more. The dots that cannot go around are the remainder.",
   "say": [
    "Deal into 4 rows.",
    "Stop when a round cannot finish.",
@@ -155,10 +155,10 @@
  "exit-0": {
   "goal": "We find: how many tables are needed for 51 people.",
   "steps": [
-   "Draw 51 dots. Ring 6 at a time.",
-   "Count in 6s as you ring: 6, 12, 18 ... 48.",
-   "The dots left cannot make a group of 6.",
-   "Do the people left over need a table? Yes. Add 1 more table.",
+   "Read the story. There are 51 people. 6 people sit at each table.",
+   "Draw 51 dots in groups of 6. Count in 6s: 6, 12, 18 ... 48.",
+   "That is 8 full tables. 3 dots are left. They cannot make a group of 6.",
+   "Do the 3 people left over need a table? Yes. Add 1 more table.",
    "So 51 ÷ 6 = 8 r 3. Round up: 9 tables."
   ],
   "why": "Each ring is a group of 6. The dots that cannot make a ring are the remainder.",
@@ -169,18 +169,24 @@
    "9 tables are needed."
   ],
   "answer": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "pic": {
+   "fp": "vgxjju",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "story", "nums": ["51 people", "6 at a table"], "q": "How many tables are needed?"}, {"k": "grp", "n": 8, "each": 6, "as": "dot", "ring": [], "names": ["6", "12", "18", "24", "30", "36", "42", "48"], "left": 3}, {"k": "grp", "n": 8, "each": 6, "as": "dot", "ring": [], "names": ["6", "12", "18", "24", "30", "36", "42", "48"], "left": 3}, [{"k": "grp", "n": 8, "each": 6, "as": "dot", "ring": [], "names": ["table 1", "table 2", "table 3", "table 4", "table 5", "table 6", "table 7", "table 8"], "left": 3}, {"k": "eq", "rows": ["8 tables + ? table"], "size": 30}], [{"k": "grp", "n": 8, "each": 6, "as": "dot", "ring": [], "names": ["table 1", "table 2", "table 3", "table 4", "table 5", "table 6", "table 7", "table 8"], "left": 3}, {"k": "eq", "rows": ["51 ÷ 6 = 8 r 3", "8 + 1 = 9 tables"], "size": 30}]]
  },
  "youdo-2": {
   "goal": "We find: how many pencils are left over.",
   "steps": [
    "Draw 4 rows. Deal 25 dots, one to each row in turn.",
    "Each round uses 4: 4, 8, 12, 16, 20, 24.",
-   "The dots left cannot go round all 4 rows.",
+   "The dots left cannot go around all 4 rows.",
    "The question asks how many pencils are left over. Read the remainder.",
    "So 25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil."
   ],
-  "why": "Each round gives every row 1 more. The dots that cannot go round are the remainder.",
+  "why": "Each round gives every row 1 more. The dots that cannot go around are the remainder.",
   "say": [
    "Deal into 4 rows.",
    "Stop when a round cannot finish.",
@@ -254,19 +260,335 @@
   "answer": "b = 50. 50 ÷ 8 = 6 r 2. 6 bracelets."
  },
  "warm-3": {
-  "goal": "We find: the missing number in 47 + 38 = 50 + .",
+  "goal": "We find: the missing number in 47 + 38 = 50 + ?.",
   "steps": [
    "50 is 3 more than 47.",
-   "The missing number is 3 less than 38: 35.",
-   "Check: 47 + 38 = 85. 50 + 35 = 85.",
-   "So 47 + 38 = 50 + 35."
+   "To keep the total the same, the missing number is 3 less than 38.",
+   "So 47 + 38 = 50 + 35. Check: both sides make 85."
   ],
-  "why": "One part goes up and the other goes down by the same, so the total stays the same.",
+  "why": "One number goes up and the other goes down by the same. The total stays the same.",
   "say": [
-   "47 + 3 = 50.",
-   "38 − 3 = 35.",
-   "Both sides are 85."
+   "50 is 3 more than 47.",
+   "The other number changes the same.",
+   "The missing number is 35."
   ],
   "answer": "47 + 38 = 50 + 35. The missing number is 35."
+ },
+ "pre-2": {
+  "goal": "We find: how much pizza each person gets.",
+  "steps": [
+   "Cut 1 pizza into 4 equal parts.",
+   "Each person gets 1 of the 4 parts.",
+   "So 1 ÷ 4 = 1/4. Each person gets 1/4 of the pizza."
+  ],
+  "why": "4 equal parts make the whole. 1 part is one fourth.",
+  "say": [
+   "4 equal parts.",
+   "Each person gets one fourth."
+  ],
+  "answer": "Each person gets 1/4 of the pizza.",
+  "pic": {
+   "fp": "1xyah8k",
+   "see": [
+    ["Draw 1 whole pizza for 4 people.", {"k": "frac", "items": [[1, 1, "1 pizza"]], "as": "circle"}],
+    ["Cut it into 4 equal parts. Give each person 1 part.", {"k": "frac", "items": [[0, 4, "4 equal parts"]], "as": "circle"}],
+    ["So write the fraction of the pizza that 1 person gets.", {"k": "frac", "items": [[1, 4, "?"]], "as": "circle"}]
+   ]
+  },
+  "fill": ["1/4"]
+ },
+ "youdo-6": {
+  "goal": "We decide: are 7 vans enough?",
+  "steps": [
+   "38 ÷ 5 = 7 r 3.",
+   "7 vans hold 7 × 5 = 35 people.",
+   "3 people are left. They need a van too.",
+   "So 7 + 1 = 8. Circle No. They need 8 vans."
+  ],
+  "why": "Everyone needs a seat. The 3 people left over need 1 more van.",
+  "say": [
+   "7 vans hold 35 people.",
+   "3 people are left.",
+   "They need 1 more van."
+  ],
+  "answer": "No. 3 people are left, and they need 8 vans.",
+  "pic": {
+   "fp": "x0zujz",
+   "make": [
+    ["Take 38 counters for the 38 people.", {"k": "arr", "r": 4, "c": 10, "on": 38}],
+    ["Put 5 people in each van. Fill 7 vans: 35 people.", {"k": "grp", "n": 7, "each": 5, "left": 3}],
+    ["Look at the counters at the side. Do these people have a van?", {"k": "grp", "n": 7, "each": 5, "left": 3, "names": "van"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 38 people, 5 per van and 7 vans.", {"k": "story", "nums": ["38 people", "5 per van", "7 vans"], "q": "Are 7 vans right?"}],
+    ["Draw 7 vans of 5. 7 × 5 = 35 people.", {"k": "bar", "rows": [{"top": "7 vans: 35 people", "n": [7, 5, "5", "o"]}]}],
+    ["Draw all 38 people under it. 38 is longer than 35.", {"k": "bar", "rows": [{"lab": "vans", "n": [7, 5, "5", "o"]}, {"lab": "people", "parts": [[35, "35", "g"], [3, "3", "y"]]}]}],
+    ["So look at the 3 people with no van. Circle Yes or No. Write how many vans.", {"k": "bar", "rows": [{"lab": "vans", "n": [7, 5, "5", "o"]}, {"lab": "people", "parts": [[35, "35", "g"], [3, "3", "y"]], "under": [[1, 1, "?"]]}]}]
+   ],
+   "write": [
+    [{"k": "story", "nums": ["38 people", "5 per van", "7 vans"], "q": "Are 7 vans right?"}, {"k": "eq", "rows": ["38 ÷ 5 = 7 r 3"]}],
+    {"k": "bar", "rows": [{"top": "7 vans: 35 people", "n": [7, 5, "5", "o"]}]},
+    {"k": "bar", "rows": [{"lab": "vans", "n": [7, 5, "5", "o"]}, {"lab": "people", "parts": [[35, "35", "g"], [3, "3", "y"]], "under": [[1, 1, "van?"]]}]},
+    [{"k": "bar", "rows": [{"lab": "vans", "top": "7 + 1 = 8 vans", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "+ 1", "b"]]}, {"lab": "people", "parts": [[35, "35", "g"], [3, "3", "y"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many buses, and how many empty seats.",
+  "steps": [
+   "All the children: 3 × 25 = 75.",
+   "75 ÷ 30 = 2 r 15. 2 buses are full.",
+   "15 children need a bus too: 2 + 1 = 3 buses.",
+   "3 buses have 3 × 30 = 90 seats.",
+   "So 90 − 75 = 15. They need 3 buses. 15 seats are empty."
+  ],
+  "why": "The children left over need 1 more bus. That bus is not full.",
+  "say": [
+   "75 children in all.",
+   "We need 3 buses.",
+   "15 seats are empty."
+  ],
+  "answer": "They need 3 buses, and 15 seats are empty.",
+  "pic": {
+   "fp": "1lz7nm0",
+   "make": [
+    ["Make 3 classes of 25 with counters. Count them: 75 children.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 5}, {"T": 2, "O": 5}, {"T": 2, "O": 5}]}],
+    ["A bus has 30 seats. Fill 2 buses, 1 row for each bus: 60 children.", {"k": "arr", "r": 2, "c": 30, "top": "2 buses of 30"}],
+    ["75 − 60 = 15 children are left. Do they need a bus?", [{"k": "arr", "r": 2, "c": 30, "top": "2 buses of 30"}, {"k": "arr", "r": 1, "c": 30, "on": 15, "top": "15 children left"}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3 classes, 25 and 30.", {"k": "story", "nums": ["3 classes", "25 in a class", "30 on a bus"], "q": "How many buses? How many empty seats?"}],
+    ["Draw 3 classes of 25: 3 × 25 = 75 children.", {"k": "bar", "rows": [{"top": "75 children", "n": [3, 25, "25", "o"]}]}],
+    ["Put the 75 children on buses of 30. 2 buses are full. 15 are left.", {"k": "bar", "rows": [{"top": "75 children", "parts": [[30, "30", "g"], [30, "30", "g"], [15, "15", "y"]]}]}],
+    ["Give the 15 children a bus too. It has 30 seats. Some seats are empty.", {"k": "bar", "rows": [{"parts": [[30, "30", "g"], [30, "30", "g"], [15, "15", "y"], [15, "?", "w", "d"]], "under": [[0, 0, "bus"], [1, 1, "bus"], [2, 3, "bus"]]}]}],
+    ["So write how many buses. Then write how many seats are empty.", {"k": "bar", "rows": [{"parts": [[30, "30", "g"], [30, "30", "g"], [15, "15", "y"], [15, "?", "w", "d"]], "under": [[0, 3, "? buses"]]}]}]
+   ]
+  },
+  "fill": ["15", "3"]
+ },
+ "wedo-0": {
+  "goal": "We find: how much pizza each person gets.",
+  "steps": [
+   "Share whole pizzas first: 2 × 2 = 4.",
+   "Pizzas left: 5 − 4 = 1.",
+   "5 ÷ 2 = 2 r 1.",
+   "A pizza can be cut. Share the last pizza: 1/2 for each person.",
+   "So each person gets 2 and 1/2 pizzas: 2 1/2."
+  ],
+  "why": "We can cut a pizza, so we share the remainder.",
+  "say": [
+   "2 pizzas each. 1 is left.",
+   "Cut the last pizza in half.",
+   "2 and 1 half pizzas each."
+  ],
+  "answer": "5 ÷ 2 = 2 r 1. Share the last pizza: each person gets 2 1/2 pizzas.",
+  "pic": {
+   "fp": "xlx06d",
+   "make": [
+    ["Take 5 paper circles for the pizzas. Give them to 2 students, 1 at a time.", [{"k": "gk", "p": [["cu", [[5, "y"]], {"lab": "5 pizzas"}]]}, {"k": "grp", "n": 2, "each": 0, "names": ["person 1", "person 2"]}]],
+    ["Give whole pizzas first. How many whole pizzas does each student get?", {"k": "grp", "n": 2, "each": 1, "left": 3, "names": ["person 1", "person 2"]}],
+    ["Each student gets 2 whole pizzas. 1 pizza is left. Can you cut a pizza?", {"k": "grp", "n": 2, "each": 2, "left": 1, "names": ["person 1", "person 2"]}],
+    ["Yes. Fold the last circle into 2 equal parts and cut it.", {"k": "frac", "as": "circle", "items": [[0, 2, "last pizza"]]}],
+    ["Give 1 part to each student. How much pizza does each student have now?", [{"k": "frac", "as": "circle", "items": [[0, 2, "last pizza"]]}, {"k": "eq", "rows": ["each: 2 pizzas and ? of a pizza"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 5 pizzas and 2 people.", {"k": "own", "marks": [], "crop": [12, 34, 276, 92]}],
+    ["Give 1 pizza to person 1 and 1 to person 2. Give out more. How many whole pizzas each?", {"k": "own", "marks": [["t", 50, 70, "1", "r", 24], ["t", 100, 70, "2", "b", 24], ["t", 50, 112, "person 1", "r", 13], ["t", 104, 112, "person 2", "b", 13]], "crop": [12, 34, 276, 92]}],
+    ["Each person gets 2 whole pizzas. 2 × 2 = 4 pizzas are used.", {"k": "own", "marks": [["path", "M25,42 L125,42 L125,98 L25,98 Z", "r"], ["path", "M125,42 L225,42 L225,98 L125,98 Z", "b"], ["t", 75, 112, "person 1", "r", 17], ["t", 175, 112, "person 2", "b", 17]], "crop": [12, 34, 276, 92]}],
+    ["How many pizzas are left? 5 − 4 = ?", {"k": "own", "marks": [["path", "M25,42 L125,42 L125,98 L25,98 Z", "r"], ["path", "M125,42 L225,42 L225,98 L125,98 Z", "b"], ["t", 75, 112, "person 1", "r", 17], ["t", 175, 112, "person 2", "b", 17], ["t", 253, 112, "left: ?", "g", 17]], "crop": [12, 34, 276, 92]}],
+    ["1 pizza is left. We can cut a pizza. The line cuts it into 2 equal parts.", {"k": "own", "marks": [["path", "M25,42 L125,42 L125,98 L25,98 Z", "r"], ["path", "M125,42 L225,42 L225,98 L125,98 Z", "b"], ["t", 75, 112, "person 1", "r", 17], ["t", 175, 112, "person 2", "b", 17], ["t", 253, 112, "left: 1", "g", 17], ["path", "M225,42 L275,42 L275,98 L225,98 Z", "g"]], "crop": [12, 34, 276, 92]}],
+    ["So give each person 2 pizzas and 1 part of the last pizza. Write how much pizza.", {"k": "own", "marks": [["path", "M25,42 L125,42 L125,98 L25,98 Z", "r"], ["path", "M125,42 L225,42 L225,98 L125,98 Z", "b"], ["t", 75, 112, "person 1", "r", 17], ["t", 175, 112, "person 2", "b", 17], ["t", 253, 112, "left: 1", "g", 17]], "crop": [12, 34, 276, 92]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many buses are needed.",
+  "steps": [
+   "3 full buses take 3 × 40 = 120 people.",
+   "People left: 130 − 120 = 10.",
+   "130 ÷ 40 = 3 r 10.",
+   "The 10 people need a bus too. Round up.",
+   "So 3 + 1 = 4. 4 buses are needed."
+  ],
+  "why": "Everybody must go on the trip, so the people left need 1 more bus.",
+  "say": [
+   "3 full buses. 10 people left.",
+   "They need a bus too.",
+   "Round up to 4 buses."
+  ],
+  "answer": "130 ÷ 40 = 3 r 10. Round up: 4 buses are needed.",
+  "pic": {
+   "fp": "6lypze",
+   "make": [
+    ["Take 13 ten rods. Each rod is 10 people. This is 130 people.", {"k": "gk", "p": [["b10", 0, 13, 0, {"lab": "130 people"}]]}],
+    ["A bus holds 40 people. Put 4 rods on each bus. How many full buses can you make?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "bus: 40"}], ["b10", 0, 9, 0, {"lab": "90 more people"}]]]}],
+    ["You can make 3 full buses. How many people are left?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "bus: 40"}], ["b10", 0, 4, 0, {"lab": "bus: 40"}], ["b10", 0, 4, 0, {"lab": "bus: 40"}], ["b10", 0, 1, 0, {"lab": "left: ?"}]]]}],
+    ["10 people are left. They want to go on the trip too. What do we do?", [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "bus: 40"}], ["b10", 0, 4, 0, {"lab": "bus: 40"}], ["b10", 0, 4, 0, {"lab": "bus: 40"}], ["b10", 0, 1, 0, {"lab": "left: 10"}]]]}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 40 people and 130 people.", {"k": "own", "marks": []}],
+    ["Each blue part is 1 full bus. Count the people on 3 full buses. 3 × 40 = ?", {"k": "own", "marks": [["path", "M8,46 L398,46 L398,96 L8,96 Z", "r"]]}],
+    ["3 × 40 = 120 people. Now find how many people are left. 130 − 120 = ?", {"k": "own", "marks": [["path", "M8,46 L398,46 L398,96 L8,96 Z", "r"], ["t", 203, 120, "120 people", "r", 24]], "crop": [0, 0, 536, 136]}],
+    ["10 people are left. Look at the last part. They are not on a full bus.", {"k": "own", "marks": [["path", "M398,46 L528,46 L528,96 L398,96 Z", "r"]]}],
+    ["Write 3 full buses and 10 people left: 3 r 10.", [{"k": "own", "marks": [["path", "M398,46 L528,46 L528,96 L398,96 Z", "r"]], "h": 140}, {"k": "eq", "rows": ["130 ÷ 40 = 3 r 10"]}]],
+    ["So decide: what do we do with the 10 people? Circle one card. Write how many buses.", [{"k": "own", "marks": [["path", "M398,46 L528,46 L528,96 L398,96 Z", "r"]], "h": 140}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many full pages Saad can make.",
+  "steps": [
+   "All the cards: 3 × 15 = 45. c is 45.",
+   "5 pages take 5 × 6 = 30 cards.",
+   "45 − 30 = 15. There are 15 cards left to use.",
+   "2 more pages take 2 × 6 = 12 cards. 15 − 12 = 3.",
+   "3 cards do not fill a page. Drop the remainder.",
+   "So 5 + 2 = 7. 45 ÷ 6 = 7 r 3. Saad can fill 7 full pages."
+  ],
+  "why": "The question asks for full pages. The cards left over do not fill a page.",
+  "say": [
+   "First I find c: 45 cards.",
+   "Then I fill pages of 6.",
+   "7 full pages. Drop the 3."
+  ],
+  "answer": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: Saad can fill 7 full pages.",
+  "pic": {
+   "fp": "1vbetak",
+   "make": [
+    ["Make 3 piles of 15 counters. How many cards are there? 3 × 15 = ?", {"k": "grp", "n": 3, "each": 15, "names": "15 cards"}],
+    ["3 × 15 = 45. There are 45 cards. Put 6 cards on each page.", [{"k": "grp", "n": 1, "each": 6, "names": "page 1"}, {"k": "arr", "r": 3, "c": 13, "as": "dot", "top": "cards still to use"}]],
+    ["Fill more pages. 5 pages take 30 cards. How many cards are left to use? 45 − 30 = ?", [{"k": "grp", "n": 5, "each": 6, "names": "page"}, {"k": "eq", "rows": ["45 − 30 = ?"]}]],
+    ["15 cards are left to use. How many more full pages can you make?", {"k": "arr", "r": 1, "c": 15, "as": "dot", "top": "15 cards"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3 packs of 15 cards and 6 cards on each page.", {"k": "own", "marks": []}],
+    ["First find all the cards, c. 3 × 15 = ?", {"k": "own", "marks": [["path", "M8,46 L528,46 L528,96 L8,96 Z", "r"]]}],
+    ["3 × 15 = 45. The letter c is 45 cards.", {"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]]}],
+    ["Now put 6 cards on each page. 5 pages take 5 × 6 = 30 cards. 45 − 30 = ?", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [15, "?", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"]]}]}]],
+    ["15 cards are left to use. How many more full pages? Will some cards be left over?", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [15, "15", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"]]}]}]],
+    ["Divide all the cards by 6. Write the full pages, then the cards left over.", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "eq", "rows": ["45 ÷ 6 = ? r ?"]}]],
+    ["So decide: do the cards left over fill a page? Circle one card. Write the full pages.", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M8,46 L528,46 L528,96 L8,96 Z", "r"]]},
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [15, "?", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"]]}]}],
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [15, "?", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"]]}]}],
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "g"], [6, "6", "g"], [3, "?", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"], [5, 6, "2 more"]]}]}],
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "g"], [6, "6", "g"], [3, "3", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"], [5, 6, "2 more"]]}]}],
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "g"], [6, "6", "g"], [3, "3", "w"]], "top": "45 cards", "under": [[0, 6, "7 full pages"]]}]}, {"k": "gk", "p": [["eq", "45 ÷ 6 = {b:7} r {b:3}", 34]]}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"], "now": [1]}]
+   ]
+  },
+  "mid": {"4": [null, "3"]}
+ },
+ "wedo-3": {
+  "goal": "We find: how many tables are needed.",
+  "steps": [
+   "All the children: 4 × 23 = 92. n is 92.",
+   "15 tables seat 15 × 6 = 90 children.",
+   "Children left: 92 − 90 = 2.",
+   "92 ÷ 6 = 15 r 2.",
+   "The 2 children need a table too. Round up.",
+   "So 15 + 1 = 16. 16 tables are needed."
+  ],
+  "why": "Every child needs a seat, so the children left need 1 more table.",
+  "say": [
+   "First I find n: 92 children.",
+   "15 tables are full. 2 children left.",
+   "Round up to 16 tables."
+  ],
+  "answer": "n = 92. 92 ÷ 6 = 15 r 2. Round up: 16 tables are needed.",
+  "pic": {
+   "fp": "119rr7z",
+   "make": [
+    ["Make 4 groups of 23 with rods and cubes. How many children? 4 × 23 = ?", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"lab": "23"}], ["b10", 0, 2, 3, {"lab": "23"}], ["b10", 0, 2, 3, {"lab": "23"}], ["b10", 0, 2, 3, {"lab": "23"}]]]}],
+    ["4 × 23 = 92. Take 9 rods and 2 cubes. A table seats 6.", [{"k": "gk", "p": [["b10", 0, 9, 2, {"lab": "92 children"}]]}, {"k": "grp", "n": 1, "each": 6, "names": "1 table: 6 children"}]],
+    ["Cut a paper strip for 92 children. 10 tables seat 60. Color them. 92 − 60 = ?", {"k": "bar", "rows": [{"parts": [[60, "10 tables: 60", "o"], [32, "?", "w"]], "top": "92 children"}]}],
+    ["32 children still need a table. 5 more tables seat 30. How many are left?", {"k": "bar", "rows": [{"parts": [[60, "10 tables: 60", "o"], [30, "5 tables: 30", "g"], [2, "", "w"]], "top": "92 children", "under": [[2, 2, "?"]]}]}],
+    ["2 children are left. Can they stand and eat? What do we do?", [{"k": "gk", "p": [["cu", [[2, "r"]], {"lab": "2 children left"}]]}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 4 classes of 23 and 6 at a table.", {"k": "own", "marks": []}],
+    ["First find all the children, n. 4 × 23 = ?", {"k": "own", "marks": [["path", "M8,46 L528,46 L528,96 L8,96 Z", "r"]]}],
+    ["4 × 23 = 92. The letter n is 92 children.", {"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "n = 92", "b", 26]]}],
+    ["10 tables seat 10 × 6 = 60 children. 92 − 60 = ?", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "n = 92", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[60, "10 tables: 60", "o"], [32, "?", "w"]], "top": "92 children"}]}]],
+    ["32 children are left. 5 more tables seat 30. 32 − 30 = ?", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "n = 92", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[60, "10 tables: 60", "o"], [30, "5 tables: 30", "g"], [2, "", "w"]], "top": "92 children", "under": [[2, 2, "?"]]}]}]],
+    ["2 children are left and 15 tables are full. Write 15 r 2.", [{"k": "bar", "rows": [{"parts": [[60, "10 tables: 60", "o"], [30, "5 tables: 30", "g"], [2, "", "w"]], "top": "92 children", "under": [[2, 2, "2"]]}]}, {"k": "eq", "rows": ["92 ÷ 6 = 15 r 2"]}]],
+    ["So decide: do the 2 children need a seat? Circle one card. Write how many tables.", [{"k": "bar", "rows": [{"parts": [[60, "10 tables: 60", "o"], [30, "5 tables: 30", "g"], [2, "", "w"]], "top": "92 children", "under": [[2, 2, "2"]]}]}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how much cake each child gets.",
+  "steps": [
+   "Share whole cakes first: 2 × 3 = 6.",
+   "Cakes left: 7 − 6 = 1.",
+   "7 ÷ 2 = 3 r 1.",
+   "A cake can be cut. Share the last cake: 1/2 for each child.",
+   "So each child gets 3 and 1/2 cakes: 3 1/2."
+  ],
+  "why": "We can cut a cake, so we share the remainder.",
+  "say": [
+   "3 cakes each. 1 is left.",
+   "Cut the last cake in half.",
+   "3 and 1 half cakes each."
+  ],
+  "answer": "7 ÷ 2 = 3 r 1. Share it: each child gets 3 1/2 cakes.",
+  "pic": {
+   "fp": "28w1qi",
+   "make": [
+    ["Take 7 paper circles for the cakes. Give them to 2 students, 1 at a time.", [{"k": "gk", "p": [["cu", [[7, "y"]], {"lab": "7 cakes"}]]}, {"k": "grp", "n": 2, "each": 0, "names": ["child 1", "child 2"]}]],
+    ["Give whole cakes first. How many whole cakes does each child get?", {"k": "grp", "n": 2, "each": 1, "left": 5, "names": ["child 1", "child 2"]}],
+    ["Each child gets 3 whole cakes. 1 cake is left. Can you cut a cake?", {"k": "grp", "n": 2, "each": 3, "left": 1, "names": ["child 1", "child 2"]}],
+    ["Yes. Fold the last circle into 2 equal parts and cut it.", {"k": "frac", "as": "circle", "items": [[0, 2, "last cake"]]}],
+    ["Give 1 part to each child. How much cake does each child have now?", [{"k": "frac", "as": "circle", "items": [[0, 2, "last cake"]]}, {"k": "eq", "rows": ["each: 3 cakes and ? of a cake"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2 children and 7 cakes.", {"k": "own", "marks": []}],
+    ["Give 1 cake to child 1 and 1 to child 2. Give out more. How many whole cakes each?", {"k": "own", "marks": [["t", 34, 35, "1", "r", 24], ["t", 84, 35, "2", "b", 24], ["t", 34, 80, "child 1", "r", 13], ["t", 86, 80, "child 2", "b", 13]], "crop": [0, 0, 370, 92]}],
+    ["Each child gets 3 whole cakes. 2 × 3 = 6 cakes are used.", {"k": "own", "marks": [["path", "M9,7 L159,7 L159,63 L9,63 Z", "r"], ["path", "M159,7 L309,7 L309,63 L159,63 Z", "b"], ["t", 84, 80, "child 1", "r", 17], ["t", 234, 80, "child 2", "b", 17]], "crop": [0, 0, 370, 92]}],
+    ["How many cakes are left? 7 − 6 = ?", {"k": "own", "marks": [["path", "M9,7 L159,7 L159,63 L9,63 Z", "r"], ["path", "M159,7 L309,7 L309,63 L159,63 Z", "b"], ["t", 84, 80, "child 1", "r", 17], ["t", 234, 80, "child 2", "b", 17], ["t", 334, 80, "left: ?", "g", 17]], "crop": [0, 0, 370, 92]}],
+    ["1 cake is left. Can we cut a cake?", [{"k": "own", "marks": [["path", "M9,7 L159,7 L159,63 L9,63 Z", "r"], ["path", "M159,7 L309,7 L309,63 L159,63 Z", "b"], ["t", 84, 80, "child 1", "r", 17], ["t", 234, 80, "child 2", "b", 17], ["t", 334, 80, "left: 1", "g", 17]], "crop": [0, 0, 370, 92]}, {"k": "eq", "rows": ["7 ÷ 2 = 3 r 1"]}]],
+    ["So circle one card. Give each child the same part of the last cake. Write how much cake.", [{"k": "own", "marks": [["path", "M9,7 L159,7 L159,63 L9,63 Z", "r"], ["path", "M159,7 L309,7 L309,63 L159,63 Z", "b"], ["t", 84, 80, "child 1", "r", 17], ["t", 234, 80, "child 2", "b", 17], ["t", 334, 80, "left: 1", "g", 17], ["line", 334, 10, 334, 60, "g"]], "crop": [0, 0, 370, 92]}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how many benches are needed.",
+  "steps": [
+   "All the children: 4 × 24 = 96. n is 96.",
+   "13 benches seat 13 × 7 = 91 children.",
+   "Children left: 96 − 91 = 5.",
+   "96 ÷ 7 = 13 r 5.",
+   "The 5 children need a bench too. Round up.",
+   "So 13 + 1 = 14 benches."
+  ],
+  "why": "Every child needs a seat, so the children left need 1 more bench.",
+  "say": [
+   "13 benches are full. 5 children left.",
+   "Round up to 14 benches."
+  ],
+  "answer": "Round up: 14 benches.",
+  "pic": {"fp": "1oh0u3i", "make": [["Make 4 groups of 24 with rods and cubes. How many children? 4 × 24 = ?", {"k": "gk", "p": [["row", ["b10", 0, 2, 4, {"lab": "24"}], ["b10", 0, 2, 4, {"lab": "24"}], ["b10", 0, 2, 4, {"lab": "24"}], ["b10", 0, 2, 4, {"lab": "24"}]]]}], ["4 × 24 = 96. Take 9 rods and 6 cubes. A bench seats 7.", [{"k": "gk", "p": [["b10", 0, 9, 6, {"lab": "96 children"}]]}, {"k": "grp", "n": 1, "each": 7, "names": "1 bench: 7 children"}]], ["Cut a paper strip for 96 children. 10 benches seat 70. Color them. 96 − 70 = ?", {"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [26, "?", "w"]], "top": "96 children"}]}], ["26 children still need a bench. 3 more benches seat 21. How many are left?", {"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [21, "3 benches: 21", "g"], [5, "", "w"]], "top": "96 children", "under": [[2, 2, "?"]]}]}], ["5 children are left. Can they stand all lesson? What do we do?", [{"k": "gk", "p": [["cu", [[5, "r"]], {"lab": "5 children left"}]]}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]], "see": [["Read the story two times. Circle 4 classes of 24 and 7 on a bench.", {"k": "own", "marks": []}], ["First find all the children, n. 4 × 24 = ?", {"k": "own", "marks": [["path", "M8,46 L528,46 L528,96 L8,96 Z", "r"]]}], ["4 × 24 = 96. The letter n is 96 children.", {"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "n = 96", "b", 26]]}], ["10 benches seat 10 × 7 = 70 children. 96 − 70 = ?", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "n = 96", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [26, "?", "w"]], "top": "96 children"}]}]], ["26 children are left. 3 more benches seat 21. 26 − 21 = ?", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "n = 96", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [21, "3 benches: 21", "g"], [5, "", "w"]], "top": "96 children", "under": [[2, 2, "?"]]}]}]], ["5 children are left and 13 benches are full. Write 13 r 5.", [{"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [21, "3 benches: 21", "g"], [5, "", "w"]], "top": "96 children", "under": [[2, 2, "5"]]}]}, {"k": "eq", "rows": ["96 ÷ 7 = 13 r 5"]}]], ["So decide: do the 5 children need a seat? Circle one card. Write how many benches.", [{"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [21, "3 benches: 21", "g"], [5, "", "w"]], "top": "96 children", "under": [[2, 2, "5"]]}]}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]], "write": [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "n = 96", "b", 26]]}, {"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [21, "3 benches: 21", "g"], [5, "", "w"]], "top": "96 children", "under": [[0, 1, "91 children"], [2, 2, "?"]]}]}, {"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [21, "3 benches: 21", "g"], [5, "", "w"]], "top": "96 children", "under": [[0, 1, "91 children"], [2, 2, "5"]]}]}, [{"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [21, "3 benches: 21", "g"], [5, "", "w"]], "top": "96 children", "under": [[0, 1, "91 children"], [2, 2, "5"]]}]}, {"k": "eq", "rows": ["96 ÷ 7 = 13 r 5"]}], {"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [21, "3 benches: 21", "g"], [5, "", "w"]], "top": "96 children", "under": [[0, 1, "13 benches"], [2, 2, "1 more"]]}]}, [{"k": "bar", "rows": [{"parts": [[70, "10 benches: 70", "o"], [21, "3 benches: 21", "g"], [5, "", "w"]], "top": "96 children", "under": [[0, 1, "13 benches"], [2, 2, "1 more"]]}]}, {"k": "gk", "p": [["eq", "13 + 1 = {b:14} benches", 34]]}]]},
+  "ask": "4 classes of 24 have a science lesson. A bench seats 7. How many benches are needed? // 4 × 24 = n, n = [96]. n ÷ 7 = [13] r [5]. Answer: [14] benches // {*Round up|Drop it|Use the remainder|Share it}"
+ },
+ "youdo-9": {
+  "goal": "We find: how many full pages Aisha can make.",
+  "steps": [
+   "All the cards: 4 × 19 = 76. c is 76.",
+   "5 pages take 5 × 8 = 40 cards.",
+   "76 − 40 = 36. There are 36 cards left to use.",
+   "4 more pages take 4 × 8 = 32 cards. 36 − 32 = 4.",
+   "4 cards do not fill a page. Drop the remainder.",
+   "So 5 + 4 = 9. 76 ÷ 8 = 9 r 4. Aisha can fill 9 full pages."
+  ],
+  "why": "The question asks for full pages. The cards left over do not fill a page.",
+  "say": [
+   "First I find c: 76 cards.",
+   "Then I fill pages of 8.",
+   "9 full pages. Drop the 4."
+  ],
+  "answer": "c = 76. 76 ÷ 8 = 9 r 4. Drop it: Aisha can fill 9 full pages.",
+  "pic": {"fp": "xabp8z", "make": [["Make 4 piles of 19 counters. How many cards are there? 4 × 19 = ?", {"k": "grp", "n": 4, "each": 19, "names": "19 cards"}], ["4 × 19 = 76. There are 76 cards. Put 8 cards on each page.", [{"k": "grp", "n": 1, "each": 8, "names": "page 1"}, {"k": "arr", "r": 4, "c": 17, "as": "dot", "top": "cards still to use"}]], ["Fill more pages. 5 pages take 40 cards. How many cards are left to use? 76 − 40 = ?", [{"k": "grp", "n": 5, "each": 8, "names": "page"}, {"k": "eq", "rows": ["76 − 40 = ?"]}]], ["36 cards are left to use. How many more full pages can you make?", {"k": "arr", "r": 2, "c": 18, "as": "dot", "top": "36 cards"}]], "see": [["Read the story two times. Circle 4 packs of 19 cards and 8 cards on each page.", {"k": "own", "marks": []}], ["First find all the cards, c. 4 × 19 = ?", {"k": "own", "marks": [["path", "M8,46 L528,46 L528,96 L8,96 Z", "r"]]}], ["4 × 19 = 76. The letter c is 76 cards.", {"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]]}], ["Now put 8 cards on each page. 5 pages take 5 × 8 = 40 cards. 76 − 40 = ?", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [36, "?", "w"]], "top": "76 cards", "under": [[0, 4, "5 pages"]]}]}]], ["36 cards are left to use. How many more full pages? Will some cards be left over?", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [36, "36", "w"]], "top": "76 cards", "under": [[0, 4, "5 pages"]]}]}]], ["Divide all the cards by 8. Write the full pages, then the cards left over.", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]], "h": 130}, {"k": "eq", "rows": ["76 ÷ 8 = ? r ?"]}]], ["So decide: do the cards left over fill a page? Circle one card. Write the full pages.", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]], "h": 130}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]], "write": [{"k": "own", "marks": [["path", "M8,46 L528,46 L528,96 L8,96 Z", "r"]]}, [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [36, "?", "w"]], "top": "76 cards", "under": [[0, 4, "5 pages"]]}]}], [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [36, "?", "w"]], "top": "76 cards", "under": [[0, 4, "5 pages"]]}]}], [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "g"], [8, "8", "g"], [8, "8", "g"], [8, "8", "g"], [4, "?", "w"]], "top": "76 cards", "under": [[0, 4, "5 pages"], [5, 8, "4 more"]]}]}], [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "g"], [8, "8", "g"], [8, "8", "g"], [8, "8", "g"], [4, "4", "w"]], "top": "76 cards", "under": [[0, 4, "5 pages"], [5, 8, "4 more"]]}]}], [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 76", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "g"], [8, "8", "g"], [8, "8", "g"], [8, "8", "g"], [4, "4", "w"]], "top": "76 cards", "under": [[0, 8, "9 full pages"]]}]}, {"k": "gk", "p": [["eq", "76 ÷ 8 = {b:9} r {b:4}", 34]]}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"], "now": [1]}]]},
+  "mid": {"4": [null, "4"]}
  }
 }

@@ -219,10 +219,10 @@
   },
   {
    "n": 25,
-   "say": "Let's check Omar's groups.",
-   "ask": "Is Omar right?",
+   "say": "Let's check Dana's groups.",
+   "ask": "Is Dana right?",
    "look_for": {
-    "right": "False. 23 in all.",
+    "right": "False. The first group has only 9. 25 in all.",
     "mistake": "Says True: does not count the ones."
    }
   },
@@ -231,17 +231,17 @@
    "say": "Let's compare packs and loose pencils.",
    "ask": "Who has more?",
    "look_for": {
-    "right": "c) the same",
-    "mistake": "Circles Hamad: loose pencils look like more."
+    "right": "b) the same",
+    "mistake": "Circles Yousef: loose pencils look like more."
    }
   },
   {
    "n": 27,
-   "say": "Let's circle 4 groups of ten.",
+   "say": "Let's circle 3 groups of ten.",
    "ask": "How many in all?",
    "look_for": {
-    "right": "41",
-    "mistake": "Writes 14: swaps the tens and the ones."
+    "right": "37",
+    "mistake": "Writes 73: mixes up the tens and the ones."
    }
   },
   {

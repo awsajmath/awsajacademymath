@@ -14,11 +14,11 @@
   {"n": 12, "say": "Count the bean bags in each bucket.", "ask": "How many bean bags now?", "look_for": {"right": "2 bean bags, then 0 bean bags.", "mistake": "Counts the bucket and says 1."}},
   {"n": 13, "say": "Find your partner with the same amount.", "ask": "Which ones show 3?", "look_for": {"right": "3 dots and 3 fingers show the same amount.", "mistake": "Says the hand is not 3: it looks different."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "2", "mistake": "Guesses without looking at the picture."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "How many ducks?", "look_for": {"right": "1: 2 · 2: 4", "mistake": "Counts a duck twice and circles 5."}},
+  {"n": 15, "say": "Look at each plate.", "ask": "Which plate has 0 dates?", "look_for": {"right": "The empty plate (in the middle).", "mistake": "Circles the plate with 1 date."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "Which plate has 0 dates?", "look_for": {"right": "1: 2 · 2: the empty plate (in the middle)", "mistake": "Circles a plate that has dates."}},
   {"n": 17, "say": "Find the card that shows zero.", "ask": "Which card shows zero?", "look_for": {"right": "The empty card.", "mistake": "Says 1 for the blank card."}},
   {"n": 18, "say": "Touch each dot and count.", "ask": "How many dots?", "look_for": {"right": "5", "mistake": "Counts a dot twice and circles 6."}},
-  {"n": 19, "say": "Look at each plate.", "ask": "Which plate has 0 dates?", "look_for": {"right": "The empty plate (in the middle).", "mistake": "Circles the plate with 1 date."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
   {"n": 20, "say": "Match the cards with the same amount.", "ask": "Where does the empty card go?", "look_for": {"right": "2 fingers to 2; the empty card to 0.", "mistake": "Matches the empty card to 2."}},
   {"n": 21, "say": "Look for the fish.", "ask": "How many fish?", "look_for": {"right": "0", "mistake": "Circles 1 because the bowl is there."}}
  ]}

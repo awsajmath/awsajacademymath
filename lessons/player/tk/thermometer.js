@@ -475,7 +475,7 @@
     }
     const ansT = R.claim != null ? (R.verdict ? 'True' : 'False') : out;
     const eq = done => R.claim != null ? `${esc(R.who || 'It')}: ${TK.EQ.g(fmt(R.claim))}${esc(u ? ' ' + u : '')}?${TK.EQ.a(ansT, done)}`
-      : R.askMark ? `1 mark =${TK.EQ.a(fmt(sc.step), done)}<span class="eq-op">·</span>It is${TK.EQ.a(fmt(v), done)}${esc(u ? ' ' + u : '')}` : `It is${TK.EQ.a(fmt(v), done)}${esc(u ? ' ' + u : '')}`;
+      : R.askMark ? `1 mark =${TK.EQ.a(fmt(sc.step), done)}<span class="eq-op">,</span>${TK.EQ.a(fmt(v), done)}${esc(u ? ' ' + u : '')}` : `It is${TK.EQ.a(fmt(v), done)}${esc(u ? ' ' + u : '')}`;
     // Try it: the mark value (when the marks have no labels), the temperature, True / False
     const picks = [];
     if (!every) picks.push({ k: 'mark', label: '1 mark', ans: sc.step, choices: markChoices(sc), lab: x => `1 mark = ${fmt(x)}`, ask: `What is 1 mark worth? Count the jumps from ${fmt(J0of(R))} to ${fmt(r6(J0of(R) + sc.lab))}.` });
@@ -564,7 +564,7 @@
     st.push({ say: say + TK.EQ.end(why, echo), D: D2 });
     const q = word[0].toUpperCase() + word.slice(1);
     const ansT = n === 3 ? `${w.name} ${fmt(w.v)}${u}` : wName;
-    return { kind: 'cmp', steps: st, eq: done => `${sup ? `The ${esc(word)}?` : `Which is ${esc(cmpW)}?`}${TK.EQ.a(ansT, done)}`, q,
+    return { kind: 'cmp', steps: st, eq: done => `${esc((sup ? word : cmpW).replace(/^./, z => z.toUpperCase()))}:${TK.EQ.a(ansT, done)}`, q,
       tr: { mode: 'tap', ans: R.wi, card: `Tap the ${sup ? word : cmpW} ${n === 3 || named ? 'thermometer' : 'number'}.`, hint: R.high ? `Look again: the ${R.deg ? 'warmer' : 'greater'} one has the longer red line.` : `Look again: the ${R.deg ? 'colder' : 'smaller'} one has the shorter red line.`, base: cp(V, { vals: named }) } };
   }
   function planSeq(R) {
@@ -573,7 +573,7 @@
     const cnt = R.before.map(fmt).join(', ');
     st.push({ say: `Count up the marks: ${cnt}. Each jump is ${fmt(d)}.`, D: cp(V, { seqOn: R.before.length > 1 ? { a: first, b: last } : null }) });
     st.push({ say: `${fmt(last)} and ${fmt(d)} more is ${Aa(fmt(v))}.` + TK.EQ.end(`Each mark is ${fmt(d)} more.`, `Count on ${fmt(d)} more each time.`), D: cp(V, { seqOn: R.before.length > 1 ? { a: first, b: last } : null, seqHop: { a: last, b: v }, lv: v, noLab: [], ro: v, roT: fmt(v) }) });
-    return { kind: 'seq', steps: st, eq: done => R.vals.map((x, i) => i === R.gap ? TK.EQ.a(fmt(v), done) : TK.EQ.g(fmt(x))).join('<span class="eq-op">,</span>'),
+    return { kind: 'seq', steps: st, eq: done => R.vals.map((x, i) => i === R.gap ? TK.EQ.a(fmt(v), done) : Math.abs(i - R.gap) === 1 ? TK.EQ.g(fmt(x)) : '').filter(Boolean).join('<span class="eq-op">,</span>'),
       tr: { mode: 'drag', from: last, target: v, noLab: [v], card: `Drag the red line up to the next number after ${fmt(last)}.`, base: { look: 'try', sc, unit: '' } } };
   }
   function planOf(s, P) {
@@ -581,6 +581,50 @@
     const p = R.kind === 'read' ? planRead(R) : R.kind === 'color' ? planColor(R) : R.kind === 'change' ? planChange(R) : R.kind === 'diff' ? planDiff(R) : R.kind === 'cmp' ? planCmp(R) : planSeq(R);
     p.R = R; return p;
   }
+  /* ---------------- Show me's plain picture (Tim, 22 Dec: big and clear, few marks; no sun, snow, shine or shadow).
+     It draws the same step data (look, lv, cnt, on, half, chg, dif, seq, cmp) as svgOf; Try it keeps its own picture. */
+  const SM = window.AwsajSM, P_ = { ink: '#1d2733', bl: '#1857b8', or: '#e07a1f', gr: '#1e8a4c', red: '#d92d20', ye: '#b8860b' };
+  function plainOf(D) {
+    const sc = D.sc, tx = (t, x, y, fs, c, an, dt) => `<text x="${f2(x)}" y="${f2(y + 1)}" font-size="${fs}" font-weight="800" fill="${c || P_.ink}" text-anchor="${an || 'middle'}" dominant-baseline="middle"${dt || ''}>${esc(t)}</text>`;
+    const chipP = (t, x, y, fs, fl, st, dt) => { const w = String(t).length * fs * 0.58 + 22; return `<g${dt || ''}><rect x="${f2(x - w / 2)}" y="${f2(y - fs * 0.7)}" width="${f2(w)}" height="${f2(fs * 1.4)}" rx="9" fill="${fl}" stroke="${st}" stroke-width="4"/>${tx(t, x, y, fs, fl === '#fff' ? st : P_.ink)}</g>`; };
+    const cmp = D.look === 'cmp', T0 = cmp ? 76 : 30, B0 = 262, Y = v => B0 - (v - sc.min) / (sc.max - sc.min) * (B0 - T0), nL = Math.round((sc.max - sc.min) / sc.lab), nS = Math.round((sc.max - sc.min) / sc.step), gapL = (B0 - T0) / nL, HH = 340;
+    // one thermometer at cx: glass, red line, marks and numbers on its right
+    const th = (cx, lv, id, win) => {
+      const tw = 40, fs = Math.min(cmp ? 24 : 27, gapL * 0.95), ev = gapL < 19 ? 2 : 1, top = T0 - 18; let g = '';
+      g += `<path d="M${cx - tw / 2} ${B0 + 14}V${top}a${tw / 2} 14 0 0 1 ${tw} 0V${B0 + 14}" fill="#fff" stroke="${win ? P_.bl : P_.ink}" stroke-width="${win ? 9 : 5}"/><circle cx="${cx}" cy="${B0 + 38}" r="33" fill="${P_.red}" stroke="${win ? P_.bl : P_.ink}" stroke-width="${win ? 9 : 5}"/>`;
+      const y = lv == null ? B0 + 10 : Y(lv); g += `<rect class="th-liq" data-liq="${id}" x="${cx - 10}" y="${f2(y)}" width="20" height="${f2(B0 + 24 - y)}" fill="${P_.red}"/>`;
+      for (let k = 0; k <= nS; k++) { const v = r6(sc.min + k * sc.step), mj = isMul(r6(v - sc.min), sc.lab), yy = Y(v), x = cx + tw / 2 + 5; g += `<line x1="${x}" y1="${f2(yy)}" x2="${x + (mj ? 28 : 17)}" y2="${f2(yy)}" stroke="${P_.ink}" stroke-width="${mj ? 5 : 3}"/>`;
+        if (mj && Math.round((v - sc.min) / sc.lab) % ev === 0) { const q = (D.noLab || []).some(z => same(z, v)), hl = (D.find || []).some(z => same(z, v)) ? ['#fde68a', P_.ye] : D.half && (same(v, D.half.L0) || same(v, D.half.L0 + sc.lab)) ? ['#cdeedb', P_.gr] : null, t = q ? '?' : fmt(v); if (hl) { const w = t.length * fs * 0.58 + 14; g += `<rect data-hl="1" x="${x + 32}" y="${f2(yy - fs * 0.6)}" width="${f2(w)}" height="${f2(fs * 1.2)}" rx="7" fill="${hl[0]}" stroke="${hl[1]}" stroke-width="3"/>`; } g += tx(t, x + 39, yy, fs, q ? P_.or : P_.ink, 'start'); } }
+      return g;
+    };
+    let g = '';
+    if (cmp) {
+      const n = D.items.length, gp = 600 / n; D.items.forEach((it, i) => { const cx = gp * i + gp / 2 - 34, w = D.ring === i, t = it.num ? fmt(it.v) : it.name; g += `<g data-t="${i}">${th(cx, it.v, i, w)}` + tx(t, cx, 20, 32, w ? P_.bl : P_.ink) + (D.vals ? chipP(fmt(it.v) + (D.deg ? ' °C' : ''), cx + (n > 2 ? 84 : 105), B0 + 42, n > 2 ? 21 : 27, '#fde68a', P_.ye, ' data-vl="1"') : '') + '</g>'; });
+      if (D.level != null) g += `<line data-lvl="1" x1="16" y1="${f2(Y(D.level))}" x2="584" y2="${f2(Y(D.level))}" stroke="${P_.gr}" stroke-width="6" stroke-dasharray="14 9"/>`;
+    } else {
+      const cx = 280, L = cx - 34, arcs = (a, b, st, c, nums, k0) => { const s = b > a ? 1 : -1, n = Math.round(Math.abs(b - a) / st), h = Math.abs(Y(a + st) - Y(a)); let o = ''; for (let i = 0; i < n; i++) { const p = Y(a + s * i * st), q = Y(a + s * (i + 1) * st); o += `<g class="th-hop" data-hop="${(k0 || 0) + i}"><path class="th-arc" d="M${L} ${f2(p)}Q${L - 44} ${f2((p + q) / 2)} ${L - 2} ${f2(q)}" fill="none" stroke="${c}" stroke-width="5"/><circle cx="${L - 1}" cy="${f2(q)}" r="${f2(Math.min(8, h * 0.3))}" fill="${c}"/>${nums && h > 17 ? tx(String(i + 1), L - 42, (p + q) / 2, Math.min(24, h), c) : ''}</g>`; } return o; };
+      g += th(cx, D.lv, 'm');
+      if (D.ghost != null) g += `<line data-gh="1" x1="${cx - 60}" y1="${f2(Y(D.ghost))}" x2="${cx + 40}" y2="${f2(Y(D.ghost))}" stroke="${P_.ink}" stroke-width="4" stroke-dasharray="9 6"/>`;
+      if (D.look === 'change') g += chipP(fmt(D.start) + ' °C', 120, Y(D.start), 27, '#fde68a', P_.ye);
+      if (D.look1 != null) g += `<circle data-hl="1" cx="${cx}" cy="${f2(Y(D.look1))}" r="24" fill="none" stroke="${P_.or}" stroke-width="6"/>`;
+      if (D.cnt) { const n = Math.round(sc.lab / sc.step), h = gapL / n, x = cx + 112; for (let i = 0; i < n; i++) { const yy = Y(D.cnt.J0 + (i + 1) * sc.step); g += `<g data-bx="${i}"><rect x="${x}" y="${f2(yy + 1)}" width="42" height="${f2(h - 2)}" fill="${i % 2 ? '#ffe9d3' : '#ffd8b5'}" stroke="${P_.or}" stroke-width="3"/>${h > 13 ? tx(String(i + 1), x + 21, yy + h / 2, f2(Math.min(26, h * 0.98))) : ''}</g>`; } if (D.mk) g += chipP(`1 mark = ${fmt(sc.step)}`, x + 134, Y(D.cnt.J0 + sc.lab / 2), 24, '#ffd8b5', P_.or, ' data-mk="1"'); }
+      if (D.on) g += arcs(D.on.a, D.on.b, sc.step, P_.gr, 1); if (D.half) g += `<circle data-hf="1" cx="${cx - 34}" cy="${f2(Y(D.half.v))}" r="10" fill="${P_.gr}"/>`;
+      if (D.chg) { const c = D.chg; if (c.hops) g += arcs(c.a, c.b, sc.step, P_.or, 1); const y1 = Y((c.a + c.b) / 2); g += chipP(`${fmt(c.d)} ${c.up ? 'warmer' : 'colder'}`, 108, Math.max(24, Math.abs(y1 - Y(c.a)) < 42 ? Y(c.a) + (c.up ? -46 : 46) : y1), 25, '#ffd8b5', P_.or, ' data-hl="1"'); }
+      if (D.dif) { const f = D.dif, sg = (p, q, c, i) => `<g data-hop="${i}"><rect x="${L - 26}" y="${f2(Y(q) + 1)}" width="18" height="${f2(Y(p) - Y(q) - 2)}" fill="${c}"/>${tx('+ ' + fmt(r6(q - p)), L - 38, (Y(p) + Y(q)) / 2, 27, c === P_.or ? '#a34f00' : c, 'end')}</g>`; if (f.parts > 0) g += sg(f.lo, f.mid, P_.or, 0); if (f.parts > 1) g += sg(f.mid, f.hi, P_.gr, 1); [f.lo, f.hi].forEach(v => { g += chipP(fmt(v) + ' °C', 90, Y(v), 25, '#fde68a', P_.ye); }); if (f.sum) g += chipP(f.sum, 484, 60, 28, '#fff', P_.bl, ' data-ro="1"'); }
+      if (D.seqOn) g += arcs(D.seqOn.a, D.seqOn.b, D.seqD, P_.or, 0); if (D.seqHop) g += arcs(D.seqHop.a, D.seqHop.b, D.seqD, P_.gr, 0, 9);
+      if (D.ro != null) g += `<line x1="${cx + 100}" y1="${f2(Y(D.ro))}" x2="${cx + (D.cnt ? 158 : 130)}" y2="${f2(Y(D.ro))}" stroke="${P_.bl}" stroke-width="4" data-ro="1"/>` + chipP(fmt(D.ro) + (D.unit ? ' ' + D.unit : ''), cx + 206, D.mk ? Math.min(Y(D.ro), Y(D.cnt.J0 + sc.lab / 2) - 48) < 30 ? Math.max(30, Y(D.ro)) : Math.abs(Y(D.ro) - Y(D.cnt.J0 + sc.lab / 2)) < 46 ? Y(D.cnt.J0 + sc.lab / 2) - 48 : Y(D.ro) : Y(D.ro), 32, '#fff', P_.bl, ' data-ro="1"');
+    }
+    return `<svg viewBox="0 0 600 ${HH}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Thermometer">${g}</svg>`;
+  }
+  // the red line rises or falls from where it was; marks, jumps and numbers come one by one
+  const plainMo = (D, w0) => (q, svg) => {
+    const F = t => [...svg.querySelectorAll(t)], sc = D.sc, h = v => 24 + (v - sc.min) / (sc.max - sc.min) * (D.look === 'cmp' ? 186 : 232), rise = (e, k, wi) => { e.style.transformBox = 'fill-box'; e.style.transformOrigin = '50% 100%'; q.to(e, [{ transform: `scaleY(${k})` }, { transform: 'scaleY(1)' }], { ms: 1400, with: wi }); };
+    if (D.look === 'cmp') { if (D.ring != null) return q.draw(F('[data-lvl]'), { ms: 900 }).light(F(`[data-t="${D.ring}"]`)); F('[data-liq]').forEach((e, i) => rise(e, 24 / h(D.items[i].v), i > 0)); return q.fade(F('[data-vl]')); }
+    const mv = D.lv != null && w0 !== undefined && !same(w0 == null ? sc.min - 1 : w0, D.lv);
+    if (mv) { const e = F('[data-liq]')[0]; const hp = D.chg && D.chg.hops; if (hp) { q.draw(F('.th-arc'), { gap: 350 }); q.appear(F('.th-hop circle, .th-hop text'), { gap: 180, with: true }); } rise(e, w0 == null ? 14 / h(D.lv) : h(w0) / h(D.lv), !!hp); if (D.seqHop) q.appear(F('[data-hop="9"]')); return q.fade(F('[data-ro]')); }
+    if (D.cnt && !D.mk) return q.appear(F('[data-bx]'), { gap: 380 }); if (D.mk && D.ro == null) return q.fade(F('[data-mk]')); if (D.on) q.appear(F('[data-hop]'), { gap: 420 }); if (D.dif && D.dif.parts) q.appear(F(`[data-hop="${D.dif.parts - 1}"]`), { gap: 420 }); if (D.seqOn && !D.seqHop) q.appear(F('[data-hop]'), { gap: 420 });
+    if (D.half) q.appear(F('[data-hf]')); if (D.ro != null || D.dif && D.dif.sum) return q.fade(F('[data-ro]')); if (D.find || D.look1 != null || D.chg) q.appear(F('[data-hl]'), { gap: 400 }); else if (!D.on && !D.half && !D.dif && !D.seqOn) rise(F('[data-liq]')[0], 14 / h(D.lv == null ? sc.min : D.lv), false); return q;
+  };
   const frameSteps = list => list.map((x, i) => {
     const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null;
     return { say: x.say, run: S => { S.dm = JSON.parse(j); }, anim: prev ? ctx => { const H = ctx._dmH || 480; const sig = sigOf(svgOf(prev, H)); return animate(ctx, sig, levelMoves(prev, x.D, H)); } : null };
@@ -592,14 +636,16 @@
     let p = null; try { p = planOf(S0, P); } catch (e) { p = null; }
     try { ctx._th = p; } catch (e) { /* */ }
     if (!p || p.steps.length < 2 || p.steps.length > 6 || p.steps.some(x => /NaN|undefined/.test(x.say))) { try { ctx._th = null; } catch (e) { /* */ } return null; }
-    return {
-      kind: p.kind, steps: frameSteps(p.steps), tr: p.tr,
+    const plainS = SM && SM.demo ? list => list.map((x, i) => ({ say: x.say, run: S => { S.dm = JSON.parse(JSON.stringify(x.D)); }, mo: plainMo(x.D, i ? (list[i - 1].D.lv == null ? null : list[i - 1].D.lv) : undefined) })) : frameSteps;
+    const out = {
+      kind: p.kind, steps: plainS(p.steps), tr: p.tr,
       eq: done => {
         const tryM = ctx.mode === 'try', s = ctx.s || S0, on = done || (tryM && (!!s.all || !!(s.tr && s.tr.done)));
-        const h = p.eq(on), len = h.replace(/<[^>]+>/g, '').length, k = len > 17 ? Math.max(0.6, 17 / len) : 1, kn = len > 12 ? Math.max(0.55, 12 / len) : 1;
+        const h = p.eq(on), len = h.replace(/<[^>]+>/g, '').length, k = (len > 17 ? Math.max(0.6, 17 / len) : 1) * (p.kind === 'seq' ? 1 : p.R.askMark ? 0.84 : p.R.claim != null ? 0.86 : 1), kn = len > 12 ? Math.max(0.55, 12 / len) : 1;
         return `<span class="th-eq" style="--k:${k.toFixed(2)};--kn:${kn.toFixed(2)}">${h}</span>`;
       },
     };
+    return SM && SM.demo ? Object.assign(SM.demo(ctx, out) || {}, { tr: p.tr }) : out;
   }
 
   /* ---------------- Try it */
@@ -736,6 +782,7 @@
     draw(ctx) {
       const s = ctx.s;
       if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm;
+      if (s.dm && SM && SM.demo) { const svg = plainOf(s.dm); if (ctx._anim || ctx._dmp !== svg || !ctx.svg() || !ctx.svg().hasAttribute('data-dmp')) { ctx.v.box.innerHTML = svg.replace('<svg ', '<svg data-dmp="1" '); ctx._dmp = svg; } /* the kit draws again when the room changes size: the same picture stays, so its motion is not cut off */ TK.util.size(ctx, 600, 340); return; }
       if (s.dm) {
         const H = roomWH(ctx, 0); ctx._dmH = H;
         const svg = svgOf(s.dm, H);

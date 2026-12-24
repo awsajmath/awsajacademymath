@@ -37,7 +37,7 @@
       fetch(root + T0 + 'forms-manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + T0 + 'weekly-quizzes.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + T0 + 'domain-exams.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
-    ]).then(([T, IU, F, W, D]) => { paperDirs(T); ROOT = root; return { T, IU, F, W, D }; });
+    ]).then(([T, IU, F, W, D]) => { paperDirs([T, W, D]); ROOT = root; return { T, IU, F, W, D }; });
     return P;
   }
   let ROOT = '';
@@ -198,10 +198,10 @@
         else if (v && typeof v === 'object') walk(v); }
     })(T);
   }
-  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list)
+  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list; a domain assessment's have)
   function slidesHref(h) {
     const m = /^lessons\/tests\/(.+\/)([^/]+\.pdf)$/i.exec(h || '');
-    return m && DIRS.has(m[1]) && !/^(pre|post)(-key)?\.pdf$/i.test(m[2]) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
+    return m && DIRS.has(m[1]) && (/^domain-/.test(m[1]) || !/^(pre|post)(-key)?\.pdf$/i.test(m[2])) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
   }
   const slidesBtn = (h, isKey) => { const s = slidesHref(h); return s ? `<a class="as-b as-sl" href="${esc(url(s))}" target="_blank" rel="noreferrer" title="${isKey ? 'Go over the key one question at a time (Show answer, step by step)' : 'Show the questions one at a time, with no answers'}">${isKey ? 'Key slides' : 'Slides'}</a>` : ''; };
   const btn = (label, h, cls) => h ? `<a class="as-b${cls ? ' ' + cls : ''}" href="${esc(url(h))}" target="_blank" rel="noreferrer">${esc(label)}</a>` + slidesBtn(h, /as-key/.test(cls || '')) : '';
@@ -264,9 +264,11 @@
     pop.innerHTML = `<b class="as-ph">Assess this unit</b>` + items.map((x, i) => `<label class="as-pi as-${esc(x.kind || 'unit')}"><input type="checkbox" data-i="${i}"${done.includes(x.label) ? ' checked' : ''}><span>${esc(x.label)}${x.when ? `<small>${esc(x.when)}</small>` : ''}</span>` +
       (x.href ? `<a href="${esc(url(x.href))}" target="_blank" rel="noreferrer">Open</a>` : '') + '</label>').join('') + '<p class="as-pn">Ticks are saved on this device only.</p>';
     document.body.appendChild(pop);
+    // the website zooms its page (html 90%, A- / A+ on the body): our px are zoomed, the button's rect is not
+    const z = (parseFloat(getComputedStyle(document.documentElement).zoom) || 1) * (parseFloat(getComputedStyle(document.body).zoom) || 1);
     const r = b.getBoundingClientRect(), W = pop.offsetWidth, sx = window.scrollX || 0, sy = window.scrollY || 0;
-    pop.style.left = Math.max(8 + sx, Math.min(r.left + sx, sx + document.documentElement.clientWidth - W - 8)) + 'px';
-    pop.style.top = (r.bottom + sy + 6) + 'px';
+    pop.style.left = Math.max(8, Math.min((r.left + sx) / z, (sx + window.innerWidth) / z - W - 24)) + 'px';
+    pop.style.top = (r.bottom + sy) / z + 6 + 'px';
     popBtn = b; b.setAttribute('aria-expanded', 'true');
     pop.addEventListener('change', e => {
       const c = e.target.closest('input[data-i]'); if (!c) return;
@@ -290,6 +292,7 @@
     const me = document.currentScript || [...document.scripts].find(x => /tests\/assess\.js/.test(x.src));
     if (!me || document.querySelector('link[data-assess-css]')) return;
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = me.src.replace(/assess\.js(\?.*)?$/, 'assess.css'); l.dataset.assessCss = '1'; document.head.appendChild(l);
+    const o = document.createElement('script'); o.src = me.src.replace(/assess\.js(\?.*)?$/, 'assess-open.js'); document.head.appendChild(o);   // assessments open in the viewer, same tab (Tim, 20 Dec, 21b A)
   })();
 
   /* ---------- one name per assessment (Tim, 19 Dec, mockup 05 B): a coloured chip with a black hover tip (gold title),
@@ -303,7 +306,10 @@
   };
   const chip = (kind, label) => { const n = NAMES[kind] || NAMES.unit;
     return `<span class="an-chip an-${kind in NAMES ? kind : 'unit'}" tabindex="0" data-an="${esc(kind)}">${esc(label || n[1])}<span class="an-tip" role="tooltip"><b>${esc(n[0])}</b>` +
-      `<span><i>When:</i> ${esc(n[2])}</span><span><i>Then:</i> ${esc(n[3])}</span></span></span>`; };
+      `<span><i>When:</i> ${esc(n[2])}</span><span><i>Then:</i> ${esc(n[3])}</span></span></span>` + reqTag(kind); };
+  // re-audit 20 Dec (R02, home/when.js): REQUIRED = the strand assessment (before its strand is first taught, often day 1 of a domain) and the domain assessment (its end);
+  // the rest are SUGGESTED. The tag follows every assessment name chip (grade page rows, Assessments pages, strand pages)
+  const reqTag = kind => (window.AwsajWhen && (kind in NAMES) ? ' ' + window.AwsajWhen.tagHtml(window.AwsajWhen.isReq(kind)) : '');
   const namesKey = () => `<details class="an-key"><summary>? Assessment names</summary><div class="an-card"><h3>Assessment names</h3>` +
     Object.keys(NAMES).map(k => `<div class="an-kr">${chip(k)}<span><b>When:</b> ${esc(NAMES[k][2])} <b>Then:</b> ${esc(NAMES[k][3])}</span></div>`).join('') + '</div></details>';
 
@@ -324,9 +330,9 @@
       : `<span class="ab3-p ab3-${kind} ab3-off" aria-disabled="true" title="${esc(label)}: not ready yet" data-ab3-part="${kind}">${inner}</span>`;
   }
   function block3Inner(f) {
-    const sl = slidesHref(f[1]), ks = slidesHref(f[2]);
-    return `<span class="ab3-blk">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
-      `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}</span>` +
+    const sl = slidesHref(f[1]), ks = slidesHref(f[2]), AS = window.AwsajAssign, at = AS && AS.testOf(f[1]), as = at && AS.on(at);   // Assign: lessons/student/assign.js
+    return `<span class="ab3-blk${as ? ' ab3-4' : ''}">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
+      `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}${as ? `<button type="button" class="ab3-p ab3-assign" data-assign-test="${esc(at)}" title="Assign: send it to Seesaw or Google Classroom"><small>Send</small><b>Assign</b></button>` : ''}</span>` +
       `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
       `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>`;
   }

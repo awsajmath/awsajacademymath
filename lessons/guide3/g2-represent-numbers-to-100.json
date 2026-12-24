@@ -19,12 +19,12 @@
   {"n": 17, "say": "Count the tens first, then the ones.", "ask": "What number is shown?", "look_for": {"right": "64", "mistake": "Writes 46: writes the ones digit first."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the number in problem 3?", "look_for": {"right": "1: 56 · 2: 3 tens and 7 ones. 37. · 3: 64", "mistake": "Writes 46 for 3: writes the ones digit first."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 6 tens and 7 ones?", "look_for": {"right": "1: 5 lines, 2 dots. 5 tens and 2 ones. · 2: 67", "mistake": "Writes 76 for 2: writes the ones digit first."}},
-  {"n": 20, "say": "Break 1 ten into 10 ones and add them to the 1 one.", "ask": "What is 41 = 3 tens and how many ones?", "look_for": {"right": "1; 11", "mistake": "Writes 1 in the second line: forgets to add the 10 new ones."}},
+  {"n": 20, "say": "Break 1 ten into 10 ones and add them to the 3 ones.", "ask": "What is 53 = 4 tens and how many ones?", "look_for": {"right": "3; 13", "mistake": "Writes 3 in the second line: forgets to add the 10 new ones."}},
   {"n": 21, "say": "Think how many tens and ones are in 50.", "ask": "How do you draw 50?", "look_for": {"right": "5 lines, 0 dots. 5 tens and 0 ones.", "mistake": "Draws 5 dots: uses dots for the tens."}},
   {"n": 22, "say": "Break 1 ten into 10 ones and add them to the 7 ones.", "ask": "What is 47 = 3 tens and how many ones?", "look_for": {"right": "7; 17", "mistake": "Writes 7 in the second line: forgets to add the 10 new ones."}},
   {"n": 23, "say": "8 tens and 5 ones.", "ask": "Which number is 8 tens and 5 ones?", "look_for": {"right": "b) 85", "mistake": "Circles 58: writes the ones digit first."}},
   {"n": 24, "say": "10 tens make 1 hundred.", "ask": "How many groups of 100 are there?", "look_for": {"right": "10 tens; 10 tens = 1 group of 100 (100).", "mistake": "Writing 10 for the total."}},
   {"n": 25, "say": "A 2-digit number cannot start with 0.", "ask": "What is the smallest 2-digit number?", "look_for": {"right": "20. 0 tens is not a 2-digit number, so 2 goes in the tens.", "mistake": "Writes 02: puts the smallest digit first, but 02 is just 2."}},
-  {"n": 26, "say": "Count the lines and the dots, then check Khadija.", "ask": "Is Khadija right?", "look_for": {"right": "No. 4 tens and 3 ones is 43.", "mistake": "Circles Yes: reads the ones before the tens."}},
-  {"n": 27, "say": "A line is a ten and a dot is a one.", "ask": "How do you draw 43?", "look_for": {"right": "4 lines and 3 dots. 4 tens and 3 ones.", "mistake": "Drawing 43 dots."}}
+  {"n": 26, "say": "Count the lines and the dots, then check Lulwa.", "ask": "Is Lulwa right?", "look_for": {"right": "No. 3 tens and 6 ones is 36.", "mistake": "Circles Yes: reads the ones before the tens."}},
+  {"n": 27, "say": "A line is a ten and a dot is a one.", "ask": "How do you draw 45?", "look_for": {"right": "4 lines and 5 dots. 4 tens and 5 ones.", "mistake": "Drawing 45 dots."}}
  ]}

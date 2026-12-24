@@ -1,0 +1,694 @@
+{
+ "id": "G3_Informal_written_methods_for_multiplication",
+ "module": "g3_informal_written_methods_multiplication",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Lulwa works out 36 × 8. Is Lulwa correct?\", svg=line_for(36, 8, wrong_tens=2),\n             work=choices([\"Yes\", \"No\"]) + fr(f\"36 × 8 = {BOX}\"), a=\"No. 36 has 3 tens, so 3 jumps of 80. 80 + 80 + 80 + 48 = 288.\",\n             notes=\"ASK: 'How many tens in 36?' (3.) 'How many jumps of 10 × 8 did Lulwa make?' (2.) Add the missing jump: 240 + 48 = 288.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 288, &quot;open&quot;: true, &quot;jumps&quot;: [[0, 80, &quot;10 \\u00d7 8&quot;], [80, 160, &quot;10 \\u00d7 8&quot;], [160, 240, &quot;10 \\u00d7 8&quot;], [240, 288, &quot;6 \\u00d7 8&quot;]]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 288, &quot;open&quot;: true, &quot;jumps&quot;: [[0, 80, &quot;10 \\u00d7 8&quot;], [80, 160, &quot;10 \\u00d7 8&quot;], [160, 240, &quot;10 \\u00d7 8&quot;], [240, 288, &quot;6 \\u00d7 8&quot;]]}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 36, &quot;b&quot;: 8, &quot;split&quot;: &quot;place&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 80, &quot;ask&quot;: [3], &quot;answer&quot;: 240}]\"></div><h4>Introduce</h4><p>In this problem we check Lulwa's number line for 36 × 8.</p><h4>Teaching point</h4><p>36 has 3 tens, so there must be 3 jumps of 80. Lulwa made only 2. 240 + 48 = 288.</p><h4>How to do it</h4><ol><li>Count the tens in 36: 3.</li><li>Count Lulwa's jumps of 80: 2.</li><li>Add one more jump: 80, 160, 240.</li><li>Add 48: 288.</li></ol><h4>ELL access</h4><p>Students say: “36 has 3 *tens*, / so 3 jumps of 80. / Lulwa made only 2. | 80, 160, [240]. / [240] + 48 = [288]. / Lulwa is [not right].”</p><h4>Tier 2-3 access</h4><p>Point: student counts the tens in 36, then counts Lulwa's jumps of 80. Ask, the same?</p><h4>Watch for</h4><p>Agreeing with Lulwa. Response: “How many tens in 36? How many jumps?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 288, &quot;open&quot;: true, &quot;jumps&quot;: [[0, 80, &quot;10 \\u00d7 8&quot;], [80, 160, &quot;10 \\u00d7 8&quot;], [160, 240, &quot;10 \\u00d7 8&quot;], [240, 288, &quot;6 \\u00d7 8&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 36, &quot;parts&quot;: [30, 6]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 36 with 3 rods and 6 cubes.</li><li>On a desk number line, jump 80 for each rod.</li><li>Jump 6 × 8 more for the 6 cubes.</li><li>Compare where you stop with Lulwa's 208.</li></ol><h5>Visual</h5><ol><li>Point to Lulwa's jumps.</li><li>Count the tens in 36.</li><li>Count Lulwa's jumps of 10 × 8.</li><li>Compare the two counts.</li></ol><h5>Teacher words</h5><p>“One jump of 80 for each ten. 36 has 3 tens.”</p><h5>More ideas</h5><p>Ask: how many tens? How many jumps?</p></details>",
+   "steps": {
+    "goal": "We decide: is Lulwa's work for 36 × 8 correct?",
+    "steps": [
+     "36 has 3 tens. Lulwa made only 2 jumps of 80.",
+     "3 jumps of 80: 80, 160, 240.",
+     "6 × 8 = 48. Make 1 jump of 48.",
+     "So 240 + 48 = 288. Lulwa is not correct. Circle No."
+    ],
+    "why": "We need 1 big jump for each ten in 36.",
+    "say": [
+     "36 has 3 tens.",
+     "We need 3 jumps of 80.",
+     "240 and 48 is 288."
+    ],
+    "answer": "No. 36 has 3 tens, so there are 3 jumps of 80. 36 × 8 = 288.",
+    "pic": {
+     "make": [
+      [
+       "Make 36: 3 ten rods and 6 ones cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          3,
+          6,
+          {
+           "lab": "36"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 1 ten. We need it 8 times. 10 × 8 = ?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          8,
+          0,
+          {
+           "lab": "10 × 8 = ?"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "10 × 8 = 80. This is 1 big jump.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          8,
+          0,
+          {
+           "lab": "10 × 8 = 80"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Do this for each ten in 36. How many rows of 8 rods do we need?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "b10",
+            0,
+            8,
+            0,
+            {}
+           ],
+           [
+            "t",
+            "80",
+            "r",
+            26
+           ]
+          ],
+          [
+           "row",
+           [
+            "b10",
+            0,
+            8,
+            0,
+            {}
+           ],
+           [
+            "t",
+            "160",
+            "r",
+            26
+           ]
+          ]
+         ],
+         [
+          "t",
+          "? rows",
+          "r",
+          28
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at Lulwa's number line for 36 × 8. Lulwa lands on 208.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          486,
+          140,
+          60,
+          38
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         570,
+         190
+        ]
+       }
+      ],
+      [
+       "36 is 3 tens and 6 ones. We need 1 big jump for each ten.",
+       [
+        {
+         "k": "own",
+         "h": 160
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pw",
+           "36",
+           [
+            "10",
+            "10",
+            "10",
+            "6"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Count Lulwa's big jumps. How many jumps of 10 × 8 are there?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M40 -6H407V134H40Z",
+          "r"
+         ],
+         [
+          "t",
+          224,
+          16,
+          "?",
+          "r",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         -22,
+         560,
+         212
+        ]
+       }
+      ],
+      [
+       "Lulwa has 2 big jumps. Look at 36 again. Is this enough?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M40 -6H407V134H40Z",
+           "r"
+          ],
+          [
+           "t",
+           224,
+           13,
+           "2 big jumps",
+           "r",
+           18
+          ]
+         ],
+         "h": 170,
+         "crop": [
+          0,
+          -22,
+          560,
+          212
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           3,
+           6,
+           {
+            "lab": "36"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw the line again with 3 big jumps. 160 + 80 = ?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 290,
+        "step": 80,
+        "lab": [
+         0,
+         80,
+         160
+        ],
+        "jumps": [
+         [
+          0,
+          80,
+          "10 × 8"
+         ],
+         [
+          80,
+          160,
+          "10 × 8"
+         ],
+         [
+          160,
+          240,
+          "10 × 8"
+         ]
+        ],
+        "ask": [
+         240
+        ]
+       }
+      ],
+      [
+       "160 + 80 = 240. Now the 3 tens are done.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 290,
+        "step": 80,
+        "lab": [
+         0,
+         80,
+         160,
+         240
+        ],
+        "jumps": [
+         [
+          0,
+          80,
+          "10 × 8"
+         ],
+         [
+          80,
+          160,
+          "10 × 8"
+         ],
+         [
+          160,
+          240,
+          "10 × 8"
+         ]
+        ]
+       }
+      ],
+      [
+       "So add 6 × 8 to 240. Write the answer. Then circle Yes or No for Lulwa.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 290,
+         "step": 80,
+         "lab": [
+          0,
+          80,
+          160,
+          240
+         ],
+         "jumps": [
+          [
+           0,
+           80,
+           "10 × 8"
+          ],
+          [
+           80,
+           160,
+           "10 × 8"
+          ],
+          [
+           160,
+           240,
+           "10 × 8"
+          ],
+          [
+           240,
+           288,
+           "6 × 8"
+          ]
+         ],
+         "pts": [
+          [
+           288,
+           "?"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "ggsz7o"
+    },
+    "fill": [
+     "288"
+    ]
+   },
+   "g3": {
+    "say": "Let's check Lulwa's number line for 36 × 8.",
+    "ask": "Is Lulwa correct?",
+    "right": "No: 36 has 3 tens, so 3 jumps of 80, then 48: 288.",
+    "mistake": "Says yes: does not count the tens in 36."
+   },
+   "materials": "3 base 10 rods, 6 base 10 unit cubes, 1 desk number line"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(calc=False, prompt=\"Saad partitions 43 × 5: 40 × 5 = 200, 3 × 5 = 15, total 215. Use Saad's method for 38 × 4.\",\n             work=eqs(\"38 × 4 = [] + [] = []\"), a=\"38 × 4 = 120 + 32 = 152\",\n             notes=\"SAY: 'Saad partitions 43 into 40 and 3, multiplies each part, then adds.' Do 38 × 4 together: 120 + 32 = 152.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 38, &quot;parts&quot;: [30, 8]}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 8, &quot;row&quot;: 4}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 38, &quot;parts&quot;: [30, 8]}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 8, &quot;row&quot;: 4}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 38, &quot;b&quot;: 4, &quot;split&quot;: &quot;place&quot;}]\"></div><h4>Introduce</h4><p>In this problem we use Saad's method for 38 × 4.</p><h4>Teaching point</h4><p>Saad partitions, multiplies each part, then adds: 120 + 32 = 152.</p><h4>How to do it</h4><ol><li>Partition 38: 30 and 8.</li><li>30 × 4 = 120.</li><li>8 × 4 = 32.</li><li>Add: 152.</li></ol><h4>ELL access</h4><p>Students say: “I *partition* 38, / multiply each part, / then add. | 30 × 4 = [120]. / 8 × 4 = [32]. / [120] + [32] = [152].”</p><h4>Tier 2-3 access</h4><p>Give the fact: 8 × 4 = 32 is written. Student does 30 × 4, then adds.</p><h4>Watch for</h4><p>Writing 3 × 4 = 12 for the tens. Response: “It is 30 × 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 12, &quot;ones&quot;: 32}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 38, &quot;parts&quot;: [30, 8]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 4 groups of 3 rods.</li><li>Count the rods in 10s.</li><li>Count the dots on a printed array of 4 rows of 8.</li><li>Add the 2 parts.</li></ol><h5>Visual</h5><ol><li>Draw a part-whole model: 38 split into 30 and 8.</li><li>Write × 4 under each part.</li><li>Multiply each part.</li><li>Add the parts.</li></ol><h5>Teacher words</h5><p>“38 is 30 and 8. We multiply each part by 4, then add the parts.”</p><h5>More ideas</h5><p>Use the multiplication chart for 8 × 4.</p></details>",
+   "steps": {
+    "goal": "We find: 38 × 4 with Saad's method.",
+    "steps": [
+     "38 is 30 and 8.",
+     "30 × 4 = 120.",
+     "8 × 4 = 32.",
+     "So 120 + 32 = 152. 38 × 4 = 152."
+    ],
+    "why": "We multiply the tens and the ones. Then we add the 2 parts.",
+    "say": [
+     "38 is 30 and 8.",
+     "120 and 32.",
+     "Together 152."
+    ],
+    "answer": "38 × 4 = 120 + 32 = 152.",
+    "pic": {
+     "make": [
+      [
+       "Make 38: 3 ten rods and 8 ones cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          3,
+          8,
+          {
+           "lab": "38"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Make it 4 times. Now there are 4 groups of 38.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           3,
+           8,
+           {}
+          ],
+          [
+           "b10",
+           0,
+           3,
+           8,
+           {}
+          ]
+         ],
+         [
+          "row",
+          [
+           "b10",
+           0,
+           3,
+           8,
+           {}
+          ],
+          [
+           "b10",
+           0,
+           3,
+           8,
+           {}
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Push the rods together. There are 4 groups of 3 tens. How many tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          12,
+          0,
+          {
+           "lab": "30 × 4 = ?"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 12 tens. This is 120.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          12,
+          0,
+          {
+           "lab": "30 × 4 = 120"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now push the cubes together. There are 4 groups of 8. How many cubes?",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 8,
+        "as": "cube"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at 38 × 4. Saad cuts a number into tens and ones: 43 is 40 and 3.",
+       [
+        {
+         "k": "own",
+         "h": 190
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pw",
+           "43",
+           [
+            "40",
+            "3"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Do the same with 38. Draw a box. Cut 38 into 30 and 8.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          8
+         ],
+         "h": [
+          4
+         ],
+         "cells": [
+          [
+           "",
+           ""
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "First the tens. 30 × 4 = ?",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          8
+         ],
+         "h": [
+          4
+         ],
+         "cells": [
+          [
+           "?",
+           ""
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "30 × 4 = 120. Write 120 in the tens part.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          8
+         ],
+         "h": [
+          4
+         ],
+         "cells": [
+          [
+           "120",
+           ""
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now the ones. 8 × 4 = ?",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          8
+         ],
+         "h": [
+          4
+         ],
+         "cells": [
+          [
+           "120",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "8 × 4 = 32. Write 32 in the ones part.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          8
+         ],
+         "h": [
+          4
+         ],
+         "cells": [
+          [
+           "120",
+           "32"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the 2 parts in the boxes. Add them. Write the total.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "area",
+         "w": [
+          30,
+          8
+         ],
+         "h": [
+          4
+         ],
+         "cells": [
+          [
+           "120",
+           "32"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1a4fj50"
+    },
+    "box": [
+     "120",
+     "32",
+     "152"
+    ]
+   },
+   "g3": {
+    "say": "Use Saad's method: multiply the tens, then the ones.",
+    "ask": "What is 30 × 4?",
+    "right": "38 × 4 = 120 + 32 = 152",
+    "mistake": "Writes 3 × 4 = 12 for the tens: forgets it is 30 × 4."
+   },
+   "materials": "12 base 10 rods, 1 printed array (4 by 8)"
+  }
+ ]
+}

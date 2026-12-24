@@ -32,16 +32,17 @@
  "warm-1": {
   "goal": "We find: 347 rounded to the nearest 10.",
   "steps": [
-   "347 is between 340 and 350.",
-   "Mark halfway: 345.",
-   "347 is after halfway.",
-   "347 is nearer 350 than 340.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 347 rounds to 350."
   ],
   "why": "347 is after halfway, 345, so it is nearer 350.",
   "say": [
-   "347 is between 340 and 350.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "347 rounds to 350."
   ],
   "answer": "347 rounds to 350."
@@ -62,7 +63,8 @@
    "QR 3 and 78 dh."
   ],
   "answer": "QR 3 and 78 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "?", "w"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "QR 1 and 42 dh", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "QR 1 and 42 dh", "g"]], "top": "?"}], "h": 210}, {"k": "eq", "rows": ["QR 2 + QR 1 = QR 3"]}], [{"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "QR 1 and 42 dh", "g"]], "top": "?"}], "h": 210}, {"k": "eq", "rows": ["QR 2 + QR 1 = QR 3", "36 dh + 42 dh = 78 dh"], "size": 30}], {"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "QR 1 and 42 dh", "g"]], "top": "QR 3 and 78 dh"}]}]
  },
  "exit-1": {
   "goal": "We find: QR 6 − QR 3 and 45 dh = ?",
@@ -79,7 +81,8 @@
    "QR 2 and 55 dh."
   ],
   "answer": "QR 2 and 55 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "open", "stops": ["QR 3 and 45 dh", "QR 4", "QR 6"], "jumps": []}, {"k": "open", "stops": ["QR 3 and 45 dh", "QR 4", "QR 6"], "jumps": [[0, 1, "55 dh"]]}, {"k": "open", "stops": ["QR 3 and 45 dh", "QR 4", "QR 6"], "jumps": [[0, 1, "55 dh"], [1, 2, "QR 2"]]}, {"k": "open", "stops": ["QR 3 and 45 dh", "QR 4", "QR 6"], "jumps": [[0, 1, "55 dh"], [1, 2, "QR 2"]]}]
  },
  "ido-0": {
   "goal": "We find: QR 3 and 19 dh + QR 1 and 54 dh = ?",
@@ -96,7 +99,10 @@
    "Add the dirhams.",
    "QR 4 and 73 dh."
   ],
-  "answer": "QR 4 and 73 dh"
+  "answer": "QR 4 and 73 dh",
+  "keep": [{"k": "bar", "rows": [{"parts": [[319, "QR 3 and 19 dh", "r"], [154, "", "y", "d"]]}]}, 0, 1, 2, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "QR 4"}, {"parts": [[19, "19 dh", "r"], [54, "54 dh", "b"]], "lab": "dirhams", "top": "73 dh"}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "?"}, {"parts": [[19, "19 dh", "r"], [54, "54 dh", "b"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "QR 4"}, {"parts": [[19, "19 dh", "r"], [54, "54 dh", "b"]], "lab": "dirhams", "top": "?"}], "fit": true}],
+  "makePics": [-1, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c10", "c5", "c1", "c1", "c1", "c1"], {}], ["mon", ["n1", "c50", "c1", "c1", "c1", "c1"], {}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["c10", "c5", "c1", "c1", "c1", "c1", "c50", "c1", "c1", "c1", "c1"], {}]]}]
  },
  "ido-1": {
   "goal": "We find: QR 2 and 65 dh + QR 1 and 50 dh = ?",
@@ -115,7 +121,9 @@
    "Exchange 100 dh for QR 1.",
    "QR 4 and 15 dh."
   ],
-  "answer": "QR 3 and 115 dh = QR 4 and 15 dh"
+  "answer": "QR 3 and 115 dh = QR 4 and 15 dh",
+  "keep": [{"k": "bar", "rows": [{"parts": [[265, "QR 2 and 65 dh", "r"], [150, "", "y", "d"]]}]}, 0, 1, 2, 3, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "QR 4"}, {"parts": [[100, "100 dh", "g"], [15, "15 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "?"}, {"parts": [[65, "65 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "QR 3"}, {"parts": [[65, "65 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams", "top": "?"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[100, "100 dh", "g"], [15, "15 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}]
  },
  "ido-2": {
   "goal": "We find: 500 dh − 252 dh = ?",
@@ -132,7 +140,10 @@
    "Then to the next 100.",
    "248 dh."
   ],
-  "answer": "248 dh (QR 2 and 48 dh)"
+  "answer": "248 dh (QR 2 and 48 dh)",
+  "keep": [{"k": "open", "stops": ["252 dh", "500 dh"], "jumps": []}, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "8 dh"]]}, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "40 dh"]]}, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "40 dh"], [2, 3, "200 dh"]]}, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "40 dh"], [2, 3, "200 dh"], [0, 3, "248 dh", "b"]]}],
+  "seePics": [-1, -1, -1, -1, {"k": "open", "stops": ["252 dh", "260 dh", "300 dh", "500 dh"], "jumps": [[0, 1, "?"], [1, 2, "?"], [2, 3, "?"], [0, 3, "?", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["252 dh", "500 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1"], {}], ["t", "252 dh → 260 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10"], {}], ["t", "252 dh → 300 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "n1", "n1"], {}], ["t", "252 dh → 500 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "wedo-0": {
   "goal": "We find: QR 4 and 80 dh − QR 1 and 30 dh = ?",
@@ -149,7 +160,9 @@
    "Take away the dirhams.",
    "QR 3 and 50 dh."
   ],
-  "answer": "QR 3 and 50 dh"
+  "answer": "QR 3 and 50 dh",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "y", "d"]], "top": "QR 4 and 80 dh"}]}, 0, 1, 2, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "r"], [3, "QR 3", "y"]], "lab": "riyals", "top": "QR 4"}, {"parts": [[30, "30 dh", "r"], [50, "50 dh", "y"]], "lab": "dirhams", "top": "80 dh"}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "r"], [3, "?", "y", "d"]], "lab": "riyals", "top": "QR 4"}, {"parts": [[80, "80 dh", "b"]], "lab": "dirhams", "top": "80 dh"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "r"], [3, "QR 3", "y"]], "lab": "riyals", "top": "QR 4"}, {"parts": [[30, "30 dh", "r"], [50, "?", "y", "d"]], "lab": "dirhams", "top": "80 dh"}], "fit": true}]
  },
  "wedo-1": {
   "goal": "We find: the total of QR 3 and 45 dh and QR 2 and 38 dh.",
@@ -166,7 +179,9 @@
    "Add in columns.",
    "583 dh is QR 5, 83 dh."
   ],
-  "answer": "583 dh = QR 5 and 83 dh"
+  "answer": "583 dh = QR 5 and 83 dh",
+  "keep": [{"k": "eq", "rows": ["QR 1 = 100 dh", "QR 3 and 45 dh = 345 dh"]}, 1, 3, {"k": "col", "op": "+", "rows": ["345", "238"], "ans": "?83", "heads": true, "hi": [1, 2], "carry": {"1": "1"}}, {"k": "eq", "rows": ["345 dh + 238 dh = 583 dh", "583 dh = QR 5 and 83 dh"]}],
+  "seePics": [{"k": "eq", "rows": ["QR 3 and 45 dh = 345 dh", "QR 2 and 38 dh = 238 dh"]}, -1, {"k": "col", "op": "+", "rows": ["345", "238"], "ans": "???", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["345", "238"], "ans": "??3", "heads": true, "hi": [0, 1], "carry": {"1": "1"}}, {"k": "eq", "rows": ["345 dh + 238 dh = ? dh", "? dh = QR ? and ? dh"]}]
  },
  "youdo-0": {
   "goal": "We find: QR 2 and 30 dh + QR 4 and 50 dh = ?",
@@ -183,7 +198,9 @@
    "Add the dirhams.",
    "QR 6 and 80 dh."
   ],
-  "answer": "QR 6 and 80 dh"
+  "answer": "QR 6 and 80 dh",
+  "keep": [{"k": "bar", "rows": [{"parts": [[230, "QR 2 and 30 dh", "r"], [450, "", "y", "d"]]}]}, 0, 1, 2, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [4, "QR 4", "b"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[30, "30 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams", "top": "80 dh"}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [4, "QR 4", "b"]], "lab": "riyals", "top": "?"}, {"parts": [[30, "30 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [4, "QR 4", "b"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[30, "30 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams", "top": "?"}], "fit": true}]
  },
  "youdo-1": {
   "goal": "We find: QR 7 and 60 dh − QR 3 and 20 dh = ?",
@@ -200,7 +217,9 @@
    "Take away the dirhams.",
    "QR 4 and 40 dh."
   ],
-  "answer": "QR 4 and 40 dh"
+  "answer": "QR 4 and 40 dh",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "y", "d"]], "top": "QR 7 and 60 dh"}]}, 0, 1, 2, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [4, "QR 4", "y"]], "lab": "riyals", "top": "QR 7"}, {"parts": [[20, "20 dh", "r"], [40, "40 dh", "y"]], "lab": "dirhams", "top": "60 dh"}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [4, "?", "y", "d"]], "lab": "riyals", "top": "QR 7"}, {"parts": [[60, "60 dh", "b"]], "lab": "dirhams", "top": "60 dh"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [4, "QR 4", "y"]], "lab": "riyals", "top": "QR 7"}, {"parts": [[20, "20 dh", "r"], [40, "?", "y", "d"]], "lab": "dirhams", "top": "60 dh"}], "fit": true}]
  },
  "youdo-2": {
   "goal": "We find: 845 dh take away 378 dh.",
@@ -217,7 +236,10 @@
    "Ones, tens, then hundreds.",
    "467 dh is QR 4, 67 dh."
   ],
-  "answer": "467 dh = QR 4 and 67 dh"
+  "answer": "467 dh = QR 4 and 67 dh",
+  "keep": [0, {"k": "col", "op": "−", "rows": ["845", "378"], "ans": "??7", "heads": true, "hi": [0], "ex": {"1": "3", "0": "15"}}, {"k": "col", "op": "−", "rows": ["845", "378"], "ans": "?67", "heads": true, "hi": [1], "ex": {"2": "7", "1": "13", "0": "15"}}, {"k": "col", "op": "−", "rows": ["845", "378"], "ans": "?67", "heads": true, "hi": [2], "ex": {"2": "7", "1": "13", "0": "15"}}, {"k": "eq", "rows": ["845 dh − 378 dh = 467 dh", "467 dh = QR 4 and 67 dh"]}],
+  "seePics": [-1, {"k": "col", "op": "−", "rows": ["845", "378"], "ans": "???", "heads": true, "hi": [0, 1], "ex": {"1": "3", "0": "15"}}, {"k": "col", "op": "−", "rows": ["845", "378"], "ans": "???", "heads": true, "hi": [1, 2], "ex": {"2": "7", "1": "13", "0": "15"}}, {"k": "col", "op": "−", "rows": ["845", "378"], "ans": "???", "heads": true, "hi": [0], "ex": {"2": "7", "1": "13", "0": "15"}}, {"k": "eq", "rows": ["845 dh − 378 dh = ? dh", "? dh = QR ? and ? dh"]}],
+  "makePics": [-1, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10", "c10"], {"x": []}], ["mon", ["c1", "c1", "c1", "c1", "c1"], {"x": []}], ["t", "Take away 378 dh", "r", 30]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10"], {"x": []}], ["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1"], {"x": []}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10"], {"x": []}], ["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1"], {"x": [7, 8, 9, 10, 11, 12, 13, 14]}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10"], {"x": []}], ["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1"], {"x": []}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [4, 5, 6]}], ["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10"], {"x": [6, 7, 8, 9, 10, 11, 12]}], ["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1"], {"x": []}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10", "c10", "c10", "c10"], {"x": []}], ["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1"], {"x": []}], ["t", "?", "r", 40]]}]
  },
  "youdo-3": {
   "goal": "We find: QR 3 and 75 dh + QR 2 and 50 dh = ?",
@@ -236,7 +258,9 @@
    "Exchange 100 dh for QR 1.",
    "QR 6 and 25 dh."
   ],
-  "answer": "QR 6 and 25 dh"
+  "answer": "QR 6 and 25 dh",
+  "keep": [{"k": "bar", "rows": [{"parts": [[375, "QR 3 and 75 dh", "r"], [250, "", "y", "d"]]}]}, 0, 1, 2, 3, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [2, "QR 2", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[100, "100 dh", "g"], [25, "25 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [2, "QR 2", "b"]], "lab": "riyals", "top": "?"}, {"parts": [[75, "75 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [2, "QR 2", "b"]], "lab": "riyals", "top": "QR 5"}, {"parts": [[75, "75 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams", "top": "?"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [2, "QR 2", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[100, "100 dh", "g"], [25, "25 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}]
  },
  "youdo-6": {
   "goal": "We find: the total cost, then the change from QR 10.",
@@ -254,7 +278,9 @@
    "Count up to QR 10.",
    "Change: QR 3 and 75 dh."
   ],
-  "answer": "QR 3 and 75 dh (total QR 6 and 25 dh)"
+  "answer": "QR 3 and 75 dh (total QR 6 and 25 dh)",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [3, "QR 3", "b"]], "lab": "riyals", "top": "?"}, {"parts": [[45, "45 dh", "r"], [80, "80 dh", "b"]], "lab": "dirhams", "top": "?"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[5, "QR 5", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[100, "100 dh", "g"], [25, "25 dh", "b"]], "lab": "dirhams", "top": "125 dh", "under": [[0, 0, "= QR 1"]]}], "fit": true}, {"k": "open", "stops": ["QR 6 and 25 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "75 dh"]]}, {"k": "open", "stops": ["QR 6 and 25 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "75 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 6 and 25 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "75 dh"], [1, 2, "QR 3"], [0, 2, "QR 3 and 75 dh", "b"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["mon", ["n1", "n1", "c25", "c10", "c10"], {}], ["mon", ["n1", "n1", "n1", "c50", "c25", "c5"], {}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["c25", "c10", "c10", "c50", "c25", "c5"], {}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "c25"], {}], ["t", "100 dh → QR 1", "g", 30]]}, {"k": "open", "stops": ["QR 6 and 25 dh", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50", "c25"], {}], ["t", "QR 6 and 25 dh → QR 7", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c25", "n1", "n1", "n1"], {}], ["t", "QR 6 and 25 dh → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c25", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "warm-2": {
   "goal": "We find: 523 − 248 = .",
@@ -306,7 +332,10 @@
    "QR 3 and 25 dh."
   ],
   "answer": "QR 3 and 25 dh",
-  "note": "The book's price, QR 6 and 75 dh, is only on the card's price tag picture."
+  "note": "The book's price, QR 6 and 75 dh, is only on the card's price tag picture.",
+  "keep": [{"k": "open", "stops": ["QR 6 and 75 dh", "QR 10"], "jumps": []}, {"k": "open", "stops": ["QR 6 and 75 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "25 dh"]]}, {"k": "open", "stops": ["QR 6 and 75 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 6 and 75 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 3"], [0, 2, "QR 3 and 25 dh", "b"]]}],
+  "seePics": [-1, -1, -1, {"k": "open", "stops": ["QR 6 and 75 dh", "QR 7", "QR 10"], "jumps": [[0, 1, "?"], [1, 2, "?"], [0, 2, "?", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 6 and 75 dh", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c25"], {}], ["t", "QR 6 and 75 dh → QR 7", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n1", "n1", "n1"], {}], ["t", "QR 6 and 75 dh → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-4": {
   "goal": "We find: QR 10 − QR 4 and 35 dh = ?",
@@ -322,6 +351,109 @@
    "Then notes to QR 10.",
    "Circle QR 5 and 65 dh."
   ],
-  "answer": "b) QR 5 and 65 dh"
+  "answer": "b) QR 5 and 65 dh",
+  "keep": [{"k": "cards", "items": ["a) QR 6 and 65 dh", "b) QR 5 and 65 dh", "c) QR 6 and 35 dh"]}, {"k": "open", "stops": ["QR 4 and 35 dh", "QR 10"], "jumps": []}, {"k": "open", "stops": ["QR 4 and 35 dh", "QR 5", "QR 10"], "jumps": [[0, 1, "65 dh"]]}, {"k": "open", "stops": ["QR 4 and 35 dh", "QR 5", "QR 10"], "jumps": [[0, 1, "65 dh"], [1, 2, "QR 5"]]}, {"k": "cards", "items": ["a) QR 6 and 65 dh", "b) QR 5 and 65 dh", "c) QR 6 and 35 dh"], "now": [1]}],
+  "seePics": [-1, -1, -1, {"k": "open", "stops": ["QR 4 and 35 dh", "QR 5", "QR 10"], "jumps": [[0, 1, "?"], [1, 2, "?"], [0, 2, "?", "b"]]}, {"k": "cards", "items": ["a) QR 6 and 65 dh", "b) QR 5 and 65 dh", "c) QR 6 and 35 dh"]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 4 and 35 dh", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50", "c10", "c5"], {}], ["t", "QR 4 and 35 dh → QR 5", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c10", "c5", "n5"], {}], ["t", "QR 4 and 35 dh → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c10", "c5", "n5"], {}], ["t", "?", "r", 40]]}]
+ },
+ "pre-0": {
+  "goal": "We find: 135 dh = QR ? and ? dh",
+  "steps": [
+   "100 dh = QR 1.",
+   "Split 135 dh into 100 dh and 35 dh.",
+   "100 dh is QR 1. 35 dh are left.",
+   "So 135 dh = QR 1 and 35 dh."
+  ],
+  "why": "There is only one full 100 in 135.",
+  "say": [
+   "100 dh is QR 1.",
+   "135 is 100 and 35.",
+   "QR 1 and 35 dh."
+  ],
+  "answer": "135 dh = QR 1 and 35 dh.",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["c50", "c50"], {"lab": "100 dh"}], ["t", "=", "k", 40], ["mon", ["n1"], {"lab": "QR 1"}], {"gap": 40}]]}, {"k": "gk", "p": [["bar", [["", [[100, "100 dh", "r"], [35, "35 dh", "b"]]]], {"top": "135 dh"}]]}, {"k": "gk", "p": [["bar", [["", [[100, "100 dh = QR 1", "r"], [35, "35 dh", "b"]]]], {"top": "135 dh"}]]}, {"k": "gk", "p": [["row", ["mon", ["n1"], {"lab": "QR 1"}], ["mon", ["c25", "c10"], {"lab": "35 dh"}], {"gap": 40}], ["eq", "135 dh = {b:QR 1} and {b:35 dh}", 32]]}]
+ },
+ "pre-1": {
+  "goal": "We find: QR 1 more than QR 5 and 42 dh.",
+  "steps": [
+   "Add the riyals: QR 5 + QR 1 = QR 6.",
+   "The coins do not change: 42 dh.",
+   "So it is QR 6 and 42 dh."
+  ],
+  "why": "We add a riyal note, and only the riyals change.",
+  "say": [
+   "QR 5 + QR 1 = QR 6.",
+   "The dirhams stay the same.",
+   "QR 6 and 42 dh."
+  ],
+  "answer": "QR 1 more is QR 6 and 42 dh.",
+  "keep": [{"k": "gk", "p": [["mon", ["n5", "n1"], {}], ["eq", "QR 5 + QR 1 = {b:QR 6}", 32]]}, {"k": "gk", "p": [["mon", ["c25", "c10", "c5", "c1", "c1"], {}], ["eq", "42 dh", 32]]}, {"k": "gk", "p": [["mon", ["n5", "n1", "c25", "c10", "c5", "c1", "c1"], {"per": 7}], ["eq", "{b:QR 6} and {b:42 dh}", 32]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: is the total QR 5 and 10 dh?",
+  "steps": [
+   "Riyals: QR 3 + QR 2 = QR 5.",
+   "Dirhams: 60 dh + 50 dh = 110 dh.",
+   "110 dh is QR 1 and 10 dh.",
+   "Put QR 1 with the riyals: QR 5 + QR 1. Look at the card. Is it the same?",
+   "So it is False. The total is QR 6 and 10 dh."
+  ],
+  "why": "100 dh of the 110 dh makes 1 more riyal.",
+  "say": [
+   "60 + 50 = 110 dh.",
+   "110 dh is QR 1 and 10 dh.",
+   "The total is QR 6 and 10 dh."
+  ],
+  "answer": "False, because 110 dh is QR 1 and 10 dh. The total is QR 6 and 10 dh.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[60, "60 dh", "r"], [50, "50 dh", "b"]]]], {"top": "110 dh"}], ["eq", "60 + 50 = [110]", 34]]}, {"k": "gk", "p": [["bar", [["", [[100, "100 dh = QR 1", "g"], [22, "10 dh", "y"]]]], {"top": "110 dh"}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "c10"]], ["eq", "QR 5 + QR 1 = QR [6]", 34], ["t", "The card says QR 5 and 10 dh.", "k", 24]]}, {"k": "gk", "p": [["eq", "QR 6 and 10 dh", 40], ["opt", ["True", ["False", "now"]]]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: QR 4 and 65 dh + ? = QR 7",
+  "steps": [
+   "QR 5 is 100 dh more than QR 4.",
+   "From 65 dh to 100 dh is 35 dh. Now we have QR 5.",
+   "From QR 5 to QR 7 is QR 2.",
+   "So the missing amount is QR 2 and 35 dh."
+  ],
+  "why": "We count up from QR 4 and 65 dh to QR 7: 35 dh, then QR 2.",
+  "say": [
+   "35 dh more makes QR 5.",
+   "QR 2 more makes QR 7.",
+   "QR 2 and 35 dh."
+  ],
+  "answer": "The missing amount is QR 2 and 35 dh.",
+  "keep": [{"k": "gk", "p": [["nl", 4, 7, 0.1, {"j": [[4, 5, "100 dh"]], "m": {}, "l": [], "n": {"4": "QR 4", "5": "QR 5", "6": "QR 6", "7": "QR 7"}}]]}, {"k": "gk", "p": [["nl", 4, 7, 0.1, {"j": [[4, 4.65, "65 dh", 0], [4.65, 5, "35 dh"]], "m": {}, "l": [], "n": {"4": "QR 4", "5": "QR 5", "6": "QR 6", "7": "QR 7"}}]]}, {"k": "gk", "p": [["nl", 4, 7, 0.1, {"j": [[4, 4.65, "65 dh", 0], [4.65, 5, "35 dh", 0], [5, 7, "QR 2"]], "m": {}, "l": [], "n": {"4": "QR 4", "5": "QR 5", "6": "QR 6", "7": "QR 7"}}]]}, {"k": "gk", "p": [["nl", 4, 7, 0.1, {"j": [[4, 4.65, "65 dh", 0], [4.65, 5, "35 dh"], [5, 7, "QR 2"]], "m": {}, "l": [], "n": {"4": "QR 4", "5": "QR 5", "6": "QR 6", "7": "QR 7"}}], ["eq", "QR 4 and 65 dh + {b:QR 2 and 35 dh} = QR 7", 26]]}]
+ },
+ "wedo-3": {
+  "goal": "We find: the missing part of QR 8 and 50 dh.",
+  "steps": [
+   "The whole is QR 8 and 50 dh. One part is QR 5 and 20 dh.",
+   "Take the riyals from the riyals: 8 − 5.",
+   "Take the dirhams from the dirhams: 50 − 20.",
+   "So 8 − 5 = 3 and 50 − 20 = 30. The missing part is QR 3 and 30 dh."
+  ],
+  "why": "The whole take away one part gives the other part.",
+  "say": [
+   "Whole take away part.",
+   "Riyals from riyals.",
+   "Dirhams from dirhams."
+  ],
+  "answer": "The missing part is QR 3 and 30 dh.",
+  "pic": {
+   "fp": "rk0kt0",
+   "make": [
+    ["Make QR 8 and 50 dh with play money. Use 5 coins of 10 dh.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": []}]]}],
+    ["The part we know is QR 5 and 20 dh. Take away 20 dh first.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4]}]]}],
+    ["Now take away QR 5. Which note is it? Count the money that is left.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1"], {"x": []}], ["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4]}]]}]
+   ],
+   "see": [
+    ["Look at the top bar. The whole is QR 8 and 50 dh.", {"k": "own", "marks": [["path", "M6 6H482V60H6Z", "r"]]}],
+    ["One part is QR 5 and 20 dh. The other part is missing.", {"k": "own", "marks": [["path", "M342 64H482V118H342Z", "r"]]}],
+    ["Look at the riyals. The whole is 8. One part is 5.", [{"k": "own", "h": 120, "marks": [["path", "M6 6H482V60H6Z", "r"]]}, {"k": "bar", "rows": [{"lab": "Riyals", "top": "8", "parts": [[5, "5", "g"], [3, "?", "y"]]}]}]],
+    ["Look at the dirhams. The whole is 50. One part is 20.", [{"k": "own", "h": 120, "marks": [["path", "M6 6H482V60H6Z", "r"]]}, {"k": "bar", "rows": [{"lab": "Dirhams", "top": "50", "parts": [[20, "20", "g"], [30, "?", "y"]]}]}]],
+    ["So find 8 − 5 riyals and 50 − 20 dirhams. Write the missing part.", [{"k": "own"}, {"k": "eq", "rows": ["QR ? and ? dh"]}]]
+   ]
+  },
+  "fill": ["QR 3.30", "3", "30"]
  }
 }

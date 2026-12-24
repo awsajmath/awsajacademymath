@@ -64,7 +64,8 @@
    "Lina has QR 25."
   ],
   "answer": "QR 45; QR 25",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[30, "QR 30", "r"], [15, "QR 15", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[30, "QR 30", "r"], [15, "QR 15", "b"]], "top": "QR 45"}]}, {"k": "gk", "p": [["eq", "30 + 15 = 45", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[30, "QR 30", "r"], [15, "QR 15", "b"]], "top": "QR 45"}, {"lab": "", "parts": [[20, "spends QR 20", "y"], [25, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "45 − 20 = ?", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[30, "QR 30", "r"], [15, "QR 15", "b"]], "top": "QR 45"}, {"lab": "", "parts": [[20, "spends QR 20", "y"], [25, "QR 25", "g"]]}]}, {"k": "gk", "p": [["eq", "45 − 20 = {b:25}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: QR 8 + QR 5, then the change from QR 20.",
@@ -80,7 +81,10 @@
    "Count up to QR 20.",
    "The change is QR 7."
   ],
-  "answer": "QR 13; QR 7"
+  "answer": "QR 13; QR 7",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[800, "QR 8", "r"], [500, "QR 5", "b"], [700, "?", "y", "d"]], "top": "QR 20", "under": [[0, 1, "?"]]}]}, {"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": 1, "jumps": [[13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"]]}, {"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": 1, "jumps": [[13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"], [13, 20, "QR 7", "b"]]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[800, "QR 8", "r"], [500, "QR 5", "b"], [700, "?", "y", "d"]], "top": "QR 20", "under": [[0, 1, "?"]]}]}, -1],
+  "makePics": [-1, -1, -1, {"k": "open", "stops": ["QR 13", "QR 20"], "jumps": []}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}], ["t", "QR 13 → QR 20", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "ido-0": {
   "goal": "We find: QR 15 + QR 12, then take away QR 17.",
@@ -96,7 +100,8 @@
    "Take away QR 17.",
    "Saad has QR 10."
   ],
-  "answer": "QR 10"
+  "answer": "QR 10",
+  "keep": [{"k": "gk", "p": [["t", "Step 1"], ["bar", [["", [[15, "QR 15", "r"], [12, "QR 12", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["t", "Step 1"], ["bar", [["", [[15, "QR 15", "r"], [12, "QR 12", "b"]]]], {"top": "QR 27"}]]}, {"k": "gk", "p": [["t", "Step 2"], ["bar", [["", [[17, "QR 17", "e"], [10, "?", "g"]]]], {"top": "QR 27"}], ["eq", "27 − 7 = 20", 34]]}, {"k": "gk", "p": [["t", "Step 1"], ["bar", [["", [[15, "QR 15", "r"], [12, "QR 12", "b"]]]], {"top": "QR 27"}], ["t", "Step 2"], ["bar", [["", [[17, "QR 17", "e"], [10, "QR 10", "g"]]]], {"top": "QR 27"}], ["eq", "20 − 10 = {b:10}", 32]]}]
  },
  "ido-1": {
   "goal": "We find: 36 dh + 25 dh, then the change from QR 1.",
@@ -113,7 +118,10 @@
    "Count up to QR 1.",
    "The change is 39 dh."
   ],
-  "answer": "39 dh"
+  "answer": "39 dh",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[36, "36 dh", "r"], [25, "25 dh", "b"], [39, "?", "y", "d"]], "top": "QR 1", "under": [[0, 1, "?"]]}]}, {"k": "open", "stops": ["61 dh", "70 dh", "QR 1"], "jumps": [[0, 1, "9 dh"]]}, {"k": "open", "stops": ["61 dh", "70 dh", "QR 1"], "jumps": [[0, 1, "9 dh"], [1, 2, "30 dh"]]}, {"k": "open", "stops": ["61 dh", "70 dh", "QR 1"], "jumps": [[0, 1, "9 dh"], [1, 2, "30 dh"], [0, 2, "39 dh", "b"]]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[36, "36 dh", "r"], [25, "25 dh", "b"], [39, "?", "y", "d"]], "top": "QR 1", "under": [[0, 1, "?"]]}]}, -1],
+  "makePics": [-1, -1, -1, {"k": "open", "stops": ["61 dh", "QR 1"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1"], {}], ["t", "61 dh → 70 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10"], {}], ["t", "61 dh → QR 1", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "pre-0": {
   "goal": "We find: QR 15 + QR 12 = ?",
@@ -144,7 +152,8 @@
    "Then count up to 20.",
    "QR 13."
   ],
-  "answer": "QR 13"
+  "answer": "QR 13",
+  "keep": [{"k": "open", "stops": ["QR 7", "QR 20"], "jumps": []}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"], [0, 2, "QR 13", "b"]]}]
  },
  "wedo-2": {
   "goal": "We find: QR 25 + QR 32 + QR 19 = ?",
@@ -177,7 +186,10 @@
    "Exchange 1 ten for 10 ones.",
    "QR 36 is left."
   ],
-  "answer": "QR 36"
+  "answer": "QR 36",
+  "keep": [{"k": "col", "op": "−", "rows": ["64", "28"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "??", "heads": true, "hi": [0, 1], "ex": {"0": "14", "1": "5"}}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "?6", "heads": true, "hi": [0], "ex": {"0": "14", "1": "5"}}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "?6", "heads": true, "hi": [1], "ex": {"0": "14", "1": "5"}}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "36", "heads": true, "ex": {"0": "14", "1": "5"}}],
+  "seePics": [-1, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "??", "heads": true, "hi": [0], "ex": {"0": "14", "1": "5"}}, {"k": "col", "op": "−", "rows": ["64", "28"], "ans": "?6", "heads": true, "hi": [1], "ex": {"0": "14", "1": "5"}}],
+  "makePics": [{"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [11, 12, 13, 14, 15, 16, 17, 18]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [3, 4]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}]
  },
  "youdo-1": {
   "goal": "We find: QR 20 + QR 5, then take away QR 10.",
@@ -193,7 +205,9 @@
    "Take away QR 10.",
    "Sara has QR 15."
   ],
-  "answer": "QR 25; QR 15"
+  "answer": "QR 25; QR 15",
+  "keep": [{"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]]}]}, 1, 2, {"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]], "top": "QR 25"}, {"parts": [[1000, "QR 10", "g", "x"], [1500, "QR 15", "y"]]}]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[2000, "QR 20", "r"], [500, "QR 5", "b"]], "top": "QR 25"}, {"parts": [[1000, "QR 10", "g", "x"], [1500, "?", "y", "d"]]}]}]
  },
  "youdo-2": {
   "goal": "We find: QR 6 + QR 3, then the change from QR 10.",
@@ -209,7 +223,10 @@
    "Count up to QR 10.",
    "The change is QR 1."
   ],
-  "answer": "QR 9; QR 1"
+  "answer": "QR 9; QR 1",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[600, "QR 6", "r"], [300, "QR 3", "b"], [100, "?", "y", "d"]], "top": "QR 10", "under": [[0, 1, "?"]]}]}, {"k": "line", "lo": 9, "hi": 10, "step": 1, "lab": 1, "jumps": [[9, 10, "1"]]}, {"k": "line", "lo": 9, "hi": 10, "step": 1, "lab": 1, "jumps": [[9, 10, "1"], [9, 10, "QR 1", "b"]]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[600, "QR 6", "r"], [300, "QR 3", "b"], [100, "?", "y", "d"]], "top": "QR 10", "under": [[0, 1, "?"]]}]}, -1],
+  "makePics": [-1, -1, -1, {"k": "open", "stops": ["QR 9", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["n1"], {}], ["t", "QR 9 → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-3": {
   "goal": "We find: QR 47 + QR 26 = ?",
@@ -230,19 +247,19 @@
  "youdo-5": {
   "goal": "We find: how much money is left in the box.",
   "steps": [
-   "The whole is QR 83. Parts: QR 22, QR 37 and what is left.",
-   "First add: 22 + 37 = 59.",
-   "From QR 59: jump QR 1 to QR 60. Jump QR 23 to QR 83.",
-   "Add the jumps: 1 + 23 = 24.",
+   "Step 1: 83 − 22 = 61.",
+   "Step 2: 61 − 37. Take away 30 first: 61 − 30 = 31.",
+   "Then take away 7: 31 − 7.",
    "So QR 24 is left in the box."
   ],
-  "why": "The money taken and the money left make the whole QR 83.",
+  "why": "Ali and Mona both take money, so we take away two times.",
   "say": [
-   "Add what they take.",
-   "Count up to QR 83.",
+   "83 − 22 = 61.",
+   "61 − 37 = 24.",
    "QR 24 is left."
   ],
-  "answer": "QR 24 (83 − 22 = 61, 61 − 37 = 24)"
+  "answer": "QR 24 is left in the box.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[22, "22 Ali", "r"], [61, "61", "y"]]]], {"top": "QR 83"}]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [31, "31", "y"]]]], {"top": "QR 61"}]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [7, "7", "b"], [24, "?", "e"]]]], {"top": "QR 61"}]]}, {"k": "gk", "p": [["bar", [["", [[37, "37 Mona", "b"], [24, "24 left", "y"]]]], {"top": "QR 61"}]]}]
  },
  "wedo-0": {
   "goal": "We find: QR 10 + QR 10, then take away QR 12.",
@@ -258,7 +275,9 @@
    "Count up from QR 12.",
    "Tariq has QR 8."
   ],
-  "answer": "QR 20; QR 8"
+  "answer": "QR 20; QR 8",
+  "keep": [{"k": "gk", "p": [["mon", ["n10", "n10"], {"lab": "?"}]]}, {"k": "open", "stops": ["QR 12", "QR 20"], "jumps": []}, {"k": "line", "lo": 12, "hi": 20, "step": 1, "lab": 1, "jumps": [[12, 13, "1"], [13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"]]}, {"k": "line", "lo": 12, "hi": 20, "step": 1, "lab": 1, "jumps": [[12, 13, "1"], [13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"], [12, 20, "QR 8", "b"]]}],
+  "makePics": [-1, -1, {"k": "open", "stops": ["QR 12", "QR 20"], "jumps": []}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}], ["t", "QR 12 → QR 20", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-4": {
   "goal": "We find: 25 dh + 30 dh, then what is left of 80 dh.",
@@ -275,6 +294,169 @@
    "Count up to 80 dh.",
    "Circle 25 dh."
   ],
-  "answer": "b) 25 dh"
+  "answer": "b) 25 dh",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [30, "30 dh", "b"], [25, "?", "y", "d"]], "top": "80 dh", "under": [[0, 1, "?"]]}]}, {"k": "open", "stops": ["55 dh", "60 dh", "80 dh"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["55 dh", "60 dh", "80 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "20 dh"]]}, {"k": "cards", "items": ["a) 55 dh", "b) 25 dh", "c) 35 dh", "d) 135 dh"], "now": [1]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [30, "30 dh", "b"], [25, "?", "y", "d"]], "top": "80 dh", "under": [[0, 1, "?"]]}]}, -1, {"k": "cards", "items": ["a) 55 dh", "b) 25 dh", "c) 35 dh", "d) 135 dh"]}],
+  "makePics": [-1, -1, -1, {"k": "open", "stops": ["55 dh", "80 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "55 dh → 60 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10"], {}], ["t", "55 dh → 80 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
+ },
+ "warm-2": {
+  "goal": "We find: 13 + ? = 20",
+  "steps": [
+   "Start at 13. Count up to 20.",
+   "13, 14, 15, 16, 17, 18, 19, 20. That is 7 jumps.",
+   "So 13 + 7 = 20."
+  ],
+  "why": "13 and 7 are the 2 parts of 20.",
+  "say": [
+   "The missing number is 7.",
+   "13 + 7 = 20."
+  ],
+  "answer": "13 + 7 = 20."
+ },
+ "youdo-6": {
+  "goal": "We find: why Bilal is wrong, and the change.",
+  "steps": [
+   "Step 1: the cost is 9 + 7 = 16.",
+   "QR 16 is the cost. It is not the change.",
+   "Step 2: take the cost from 20: 20 − 16.",
+   "So the change is QR 4. Bilal found the cost."
+  ],
+  "why": "Change is the money left after you pay.",
+  "say": [
+   "9 + 7 = 16. That is the cost.",
+   "20 − 16 = 4.",
+   "The change is QR 4."
+  ],
+  "answer": "The change is QR 4. Bilal found the total cost.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[9, "9 ball", "r"], [7, "7 kite", "b"]]]], {"top": "cost 16"}]]}, {"k": "gk", "p": [["bar", [["", [[16, "cost 16", "g"], [4, "?", "e"]]]], {"top": "QR 20"}], ["t", "? is the change"]]}, {"k": "gk", "p": [["bar", [["", [[16, "cost 16", "g"], [4, "?", "e"]]]], {"top": "QR 20"}], ["eq", "20 − 16 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[16, "cost 16", "g"], [4, "4", "e"]]]], {"top": "QR 20"}], ["eq", "20 − 16 = [4]", 34]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: how much more the book and the game cost than the cap.",
+  "steps": [
+   "Step 1: the book and the game cost 6 + 12 = 18.",
+   "Step 2: compare with the cap. Find 18 − 9.",
+   "So the book and the game cost QR 9 more. 18 − 9 = 9."
+  ],
+  "why": "The gap between the 2 bars is how much more.",
+  "say": [
+   "6 + 12 = 18.",
+   "18 − 9 = 9.",
+   "QR 9 more."
+  ],
+  "answer": "The book and the game cost QR 9 more than the cap.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [12, "12", "b"]]]], {"top": "18"}], ["eq", "6 + 12 = 18", 38]]}, {"k": "gk", "p": [["bar", [["book, game", [[6, "6", "r"], [12, "12", "b"]]], ["cap", [[9, "9", "g"], [9, "?", "e"]]]], {"top": "18"}], ["eq", "18 − 9 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["book, game", [[6, "6", "r"], [12, "12", "b"]]], ["cap", [[9, "9", "g"], [9, "9 more", "y"]]]], {"top": "18"}], ["eq", "18 − 9 = {b:9}", 38]]}]
+ },
+ "pre-2": {
+  "goal": "We find: the other part of QR 10.",
+  "steps": [
+   "The whole is QR 10.",
+   "Take away the part we know, QR 6.",
+   "So 10 − 6 = 4. The other part is QR 4."
+  ],
+  "why": "Whole take away one part gives the other part.",
+  "say": [
+   "The whole is 10.",
+   "6 and 4 make 10.",
+   "The other part is QR 4."
+  ],
+  "answer": "The other part is QR 4.",
+  "pic": {
+   "fp": "1h6lzah",
+   "see": [
+    ["Look at the bar. The whole is QR 10.", {"k": "own", "marks": [["ring", 8, 8, 356, 56]]}],
+    ["One part is QR 6. We do not know the other part.", {"k": "own", "marks": [["ring", 8, 68, 212, 56]]}],
+    ["Put QR 6 on the line. Look at 10, the whole.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 6, "QR 6"]], "ring": [10]}]],
+    ["So count on from 6 to 10. Write the other part.", [{"k": "own", "marks": [["ring", 224, 68, 140, 56]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 6, "QR 6"], [6, 10, "?"]]}]]
+   ]
+  },
+  "fill": ["QR 4", "4"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is Dhiyab right that the change is 75 dh?",
+  "steps": [
+   "45 + 30 = 75.",
+   "75 dh is the cost, not the change.",
+   "Dhiyab pays QR 1. That is 100 dh.",
+   "So 100 − 75 = 25. The change is 25 dh. Circle False."
+  ],
+  "why": "The cost is what you pay. The change is what comes back.",
+  "say": [
+   "The cost is 75 dh.",
+   "Dhiyab pays 100 dh.",
+   "The change is 25 dh.",
+   "It is false."
+  ],
+  "answer": "False. 75 dh is the cost. The change is 25 dh.",
+  "pic": {
+   "fp": "1bktxku",
+   "make": [
+    ["Put out coins for the juice, 45 dh, and the apple, 30 dh.", {"k": "gk", "p": [["row", ["mon", ["c25", "c10", "c10"], {"lab": "juice 45 dh"}], ["mon", ["c25", "c5"], {"lab": "apple 30 dh"}], {"gap": 40}]]}],
+    ["Put the coins together. 45 + 30 = ?", {"k": "gk", "p": [["mon", ["c25", "c10", "c10", "c25", "c5"], {"lab": "? dh"}]]}],
+    ["45 + 30 = 75. The cost is 75 dh.", {"k": "gk", "p": [["mon", ["c25", "c10", "c10", "c25", "c5"], {"lab": "75 dh"}]]}],
+    ["Pay with QR 1. QR 1 is the same as 100 dh.", {"k": "gk", "p": [["row", ["mon", ["n1"], {"lab": "Dhiyab pays 100 dh"}], ["mon", ["c25", "c10", "c10", "c25", "c5"], {"lab": "cost 75 dh"}], {"gap": 40}]]}],
+    ["Count on from 75 to 100. What change comes back?", {"k": "line", "lo": 0, "hi": 100, "step": 25, "jumps": [[0, 75, "cost 75 dh"], [75, 100, "?"]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to 45 dh and 30 dh.", {"k": "own", "marks": [["ring", 3, 91, 96, 44], ["ring", 119, 91, 96, 44]]}],
+    ["Step 1. Put the prices together. 45 + 30 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "cost", "parts": [[45, "45 dh", "o"], [30, "30 dh", "r"]], "under": [[0, 1, "?"]]}]}]],
+    ["45 + 30 = 75. The cost is 75 dh.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "cost", "parts": [[45, "45 dh", "o"], [30, "30 dh", "r"]], "under": [[0, 1, "75 dh"]]}]}]],
+    ["Step 2. Dhiyab pays QR 1. That is 100 dh.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "pays", "parts": [[100, "QR 1 = 100 dh", "y"]]}, {"lab": "", "parts": [[75, "75 dh", "g"], [25, "?", "w", "d"]], "under": [[0, 0, "cost"], [1, 1, "change"]]}]}]],
+    ["Dhiyab says the change is 75 dh. Which part is 75 dh?", "="],
+    ["So circle True or False. Then find the change.", [{"k": "bar", "rows": [{"lab": "pays", "parts": [[100, "QR 1 = 100 dh", "y"]]}, {"lab": "", "parts": [[75, "75 dh", "g"], [25, "?", "w", "d"]], "under": [[0, 0, "cost"], [1, 1, "change"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["25 dh"]
+ },
+ "youdo-0": {
+  "goal": "We find: the missing part of QR 50.",
+  "steps": [
+   "20 + 20 = 40.",
+   "The whole is QR 50. Take away the 2 parts we know.",
+   "So 50 − 40 = 10. The missing part is QR 10."
+  ],
+  "why": "All the parts together make the whole.",
+  "say": [
+   "20 and 20 make 40.",
+   "40 and 10 make 50.",
+   "The missing part is QR 10."
+  ],
+  "answer": "The missing part is QR 10.",
+  "pic": {
+   "fp": "aw3xkc",
+   "make": [
+    ["Put out 2 notes of QR 10 for each QR 20.", {"k": "gk", "p": [["row", ["mon", ["n10", "n10"], {"lab": "QR 20"}], ["mon", ["n10", "n10"], {"lab": "QR 20"}], {"gap": 40}]]}],
+    ["Put them together. 20 + 20 = ?", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"lab": "QR ?"}]]}],
+    ["20 + 20 = 40. We have QR 40.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"lab": "QR 40"}]]}],
+    ["We need QR 50. What is missing?", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"q": 1, "lab": "QR 50"}]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is QR 50.", {"k": "own", "marks": [["ring", 8, 8, 356, 56]]}],
+    ["Point to the 2 parts we know. 20 + 20 = ?", {"k": "own", "marks": [["path", "M8 68H292V124H8Z", "o"], ["t", 150, 146, "?", "b", 24]], "crop": [0, 0, 372, 166]}],
+    ["20 + 20 = 40.", {"k": "own", "marks": [["path", "M8 68H292V124H8Z", "o"], ["t", 150, 146, "QR 40", "b", 24]], "crop": [0, 0, 372, 166]}],
+    ["Put QR 40 on the line. Look at 50, the whole.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"]], "ring": [50]}]],
+    ["So count on from 40 to 50. Write the missing part.", [{"k": "own", "marks": [["ring", 296, 68, 68, 56]], "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"], [40, 50, "?"]]}]]
+   ]
+  },
+  "fill": ["10", "10"]
+ },
+ "youdo-8": {
+  "goal": "We find: QR 73 − QR 46 = ?",
+  "steps": [
+   "Write 73 above 46. Line up the ones.",
+   "Ones: 3 − 6? Not enough. Exchange 1 ten for 10 ones.",
+   "Ones: 13 − 6 = 7.",
+   "Tens: 6 − 4 = 2.",
+   "So QR 73 − QR 46 = QR 27. Khalid has QR 27 left."
+  ],
+  "why": "There were not enough ones. 1 ten is 10 ones, and the exchange gives more ones.",
+  "say": [
+   "3 take 6: not enough.",
+   "Exchange 1 ten for 10 ones.",
+   "QR 27 is left."
+  ],
+  "answer": "QR 27",
+  "keep": [{"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true, "hi": [0, 1], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [0], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [1], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "27", "heads": true, "ex": {"0": "13", "1": "6"}}],
+  "seePics": [-1, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true, "hi": [0], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [1], "ex": {"0": "13", "1": "6"}}],
+  "makePics": [{"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [13, 14, 15, 16, 17, 18]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [2, 3, 4, 5]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}]
  }
 }

@@ -44,7 +44,126 @@
    "2 spoons are 7 inches long."
   ],
   "answer": "2 spoons are 7 inches long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      64,
+      52,
+      28,
+      30
+     ]
+    ],
+    "crop": [
+     4,
+     8,
+     244,
+     142
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      112,
+      94,
+      28,
+      30
+     ]
+    ],
+    "crop": [
+     4,
+     8,
+     244,
+     142
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      110,
+      26,
+      32,
+      56
+     ],
+     [
+      "t",
+      150,
+      42,
+      "1",
+      "r",
+      41
+     ],
+     [
+      "t",
+      150,
+      68,
+      "?",
+      "r",
+      41
+     ]
+    ],
+    "crop": [
+     4,
+     8,
+     244,
+     142
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       110,
+       26,
+       32,
+       56
+      ],
+      [
+       "t",
+       150,
+       42,
+       "1",
+       "b",
+       41
+      ],
+      [
+       "t",
+       150,
+       68,
+       "2",
+       "b",
+       41
+      ]
+     ],
+     "crop": [
+      4,
+      8,
+      244,
+      142
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "t",
+       "2 spoons are 7 inches long",
+       "b",
+       28
+      ]
+     ]
+    }
+   ]
+  ]
  },
  "ido-0": {
   "goal": "We find: how many pencils are 6 inches long.",
@@ -197,16 +316,6845 @@
   "steps": [
    "Find pencil in the Object column.",
    "Go across to the Length column.",
-   "The number in that box is 6.",
+   "Read the number in that box.",
    "So the pencil is 6 inches long."
   ],
   "why": "Each row is one object and its length, so we read across the row.",
   "say": [
-   "I find the row,",
-   "then read across.",
+   "I find the pencil row.",
+   "I read across the row.",
    "The pencil is 6 inches."
   ],
   "answer": "The pencil is 6 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 56.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "5 tens and 1 more is 6 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 56 is 66."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 56 + 10.",
+   "10 more than 56 is 66."
+  ],
+  "answer": "10 more than 56 is 66."
+ },
+ "warm-3": {
+  "goal": "We find: 63 + 29 = ?",
+  "steps": [
+   "Write 63 and 29 in columns.",
+   "Add the ones: 3 + 9 = 12. Write 2. Exchange 10 ones for 1 ten.",
+   "Add the tens: 6 + 2 + 1.",
+   "So 63 + 29 = 92."
+  ],
+  "why": "10 ones make 1 ten. We add the new ten too.",
+  "say": [
+   "Add the ones first.",
+   "Exchange 10 ones for 1 ten.",
+   "63 + 29 = 92."
+  ],
+  "answer": "63 + 29 = 92.",
+  "keep": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ]
+ },
+ "pre-2": {
+  "goal": "We find: how many 4s are in the list.",
+  "steps": [
+   "Point to each number: 4, 6, 4, 5, 4.",
+   "Count only the 4s: 1, 2, 3.",
+   "So there are 3 fours."
+  ],
+  "why": "6 and 5 are not 4, and the other 3 numbers are.",
+  "say": [
+   "Touch each number.",
+   "Count only the 4s.",
+   "There are 3."
+  ],
+  "answer": "There are 3 fours."
+ },
+ "pre-1": {
+  "goal": "We find: the number under the arrow.",
+  "steps": [
+   "Start at 2. Count on 1 for each mark.",
+   "Say 2, 3, 4 and stop at the next mark.",
+   "Look at the number under the arrow.",
+   "So the arrow is at 5."
+  ],
+  "why": "Each mark is 1 more, and the arrow points to one mark.",
+  "say": [
+   "Start at 2.",
+   "Count each mark.",
+   "The arrow is at 5."
+  ],
+  "answer": "The arrow is at 5.",
+  "pic": {
+   "fp": "fisswj",
+   "see": [
+    [
+     "Look at the number line. Put your finger on 2.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        51,
+        30,
+        30
+       ]
+      ],
+      "crop": [
+       0,
+       -14,
+       256,
+       102
+      ]
+     }
+    ],
+    [
+     "Jump 1 mark at a time to the arrow. Say each number: 2, 3 ...",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M18,28 Q40.0,0 62,28",
+        "g"
+       ],
+       [
+        "path",
+        "M51.0,19 L62,28 L64.0,15",
+        "g"
+       ],
+       [
+        "dot",
+        18,
+        40,
+        "g"
+       ]
+      ],
+      "crop": [
+       0,
+       -14,
+       256,
+       102
+      ]
+     }
+    ],
+    [
+     "So stop at the arrow. Read the number under it. Write that number.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M18,28 Q40.0,0 62,28",
+        "g"
+       ],
+       [
+        "path",
+        "M51.0,19 L62,28 L64.0,15",
+        "g"
+       ],
+       [
+        "dot",
+        18,
+        40,
+        "g"
+       ],
+       [
+        "ring",
+        134,
+        2,
+        32,
+        44
+       ]
+      ],
+      "crop": [
+       0,
+       -14,
+       256,
+       102
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "dot",
+       18,
+       40,
+       "g"
+      ],
+      [
+       "path",
+       "M18,28 Q40,0 62,28",
+       "g"
+      ],
+      [
+       "path",
+       "M51,19 L62,28 L64,15",
+       "g"
+      ]
+     ],
+     "crop": [
+      0,
+      -14,
+      256,
+      102
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "dot",
+       18,
+       40,
+       "g"
+      ],
+      [
+       "path",
+       "M18,28 Q40,0 62,28",
+       "g"
+      ],
+      [
+       "path",
+       "M51,19 L62,28 L64,15",
+       "g"
+      ],
+      [
+       "path",
+       "M62,28 Q84,0 106,28",
+       "g"
+      ],
+      [
+       "path",
+       "M95,19 L106,28 L108,15",
+       "g"
+      ]
+     ],
+     "crop": [
+      0,
+      -14,
+      256,
+      102
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "dot",
+       18,
+       40,
+       "g"
+      ],
+      [
+       "path",
+       "M18,28 Q40,0 62,28",
+       "g"
+      ],
+      [
+       "path",
+       "M51,19 L62,28 L64,15",
+       "g"
+      ],
+      [
+       "path",
+       "M62,28 Q84,0 106,28",
+       "g"
+      ],
+      [
+       "path",
+       "M95,19 L106,28 L108,15",
+       "g"
+      ],
+      [
+       "path",
+       "M106,28 Q128,0 150,28",
+       "g"
+      ],
+      [
+       "path",
+       "M139,19 L150,28 L152,15",
+       "g"
+      ],
+      [
+       "ring",
+       134,
+       2,
+       32,
+       44
+      ]
+     ],
+     "crop": [
+      0,
+      -14,
+      256,
+      102
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "dot",
+       18,
+       40,
+       "g"
+      ],
+      [
+       "path",
+       "M18,28 Q40,0 62,28",
+       "g"
+      ],
+      [
+       "path",
+       "M51,19 L62,28 L64,15",
+       "g"
+      ],
+      [
+       "path",
+       "M62,28 Q84,0 106,28",
+       "g"
+      ],
+      [
+       "path",
+       "M95,19 L106,28 L108,15",
+       "g"
+      ],
+      [
+       "path",
+       "M106,28 Q128,0 150,28",
+       "g"
+      ],
+      [
+       "path",
+       "M139,19 L150,28 L152,15",
+       "g"
+      ],
+      [
+       "path",
+       "M135,51 H165 V81 H135 Z",
+       "b"
+      ]
+     ],
+     "crop": [
+      0,
+      -14,
+      256,
+      102
+     ]
+    }
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: where to draw the X for each crayon.",
+  "steps": [
+   "Count the crayons. 5 crayons need 5 Xs.",
+   "Read a length. Cross it out. Draw an X above it.",
+   "Put Xs for the same length in a stack.",
+   "So draw 1 X above 3, 3 Xs above 4 and 1 X above 5."
+  ],
+  "why": "Each X is 1 crayon. 1 + 3 + 1 = 5, and there are 5 crayons.",
+  "say": [
+   "1 X for each crayon.",
+   "Same length, same stack.",
+   "5 crayons, 5 Xs."
+  ],
+  "answer": "The line plot has 1 X above 3, 3 Xs above 4 and 1 X above 5.",
+  "pic": {
+   "fp": "w75tcy",
+   "make": [
+    [
+     "Put the first crayon on a ruler. How long is it?",
+     {
+      "k": "rule",
+      "hi": 6,
+      "unit": "in",
+      "obj": [
+       0,
+       3,
+       "crayon"
+      ],
+      "mark": [
+       [
+        3,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "It is 3 inches. Write 3 on a sticky note. Put the note above 3.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {
+          "x": [
+           0
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "3",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The next 2 crayons are 4 inches. Where do these notes go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {
+          "x": [
+           0
+          ],
+          "now": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "3",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Put them above 4, one on top of the other.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "3",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         95,
+         "4",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         52,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         65,
+         "4",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Do the same with the last notes, 5 and 4. Where does each note go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ],
+          "now": 3
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "3",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         95,
+         "4",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         52,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         65,
+         "4",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the crayon lengths two times. Look at the number line under them.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Count the crayons. How many Xs do you need?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "There are 5 crayons. Draw 5 Xs. The first is 3 inches. Where does its X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {
+          "now": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The X goes above 3. Cross out 3. The next length is 4. Where does its X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {
+          "x": [
+           0
+          ],
+          "now": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The X goes above 4. The next length is 4 again. Where does this X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ],
+          "now": 2
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "It goes on top of the first X. The same length makes a stack.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         72,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "So draw the Xs for 5 and 4. Check that you have 5 Xs.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "4",
+          "4",
+          "5",
+          "4"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ],
+          "now": 3
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         72,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "3",
+         "4",
+         "4",
+         "5",
+         "4"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "3",
+         "4",
+         "4",
+         "5",
+         "4"
+        ],
+        {
+         "x": [
+          0
+         ],
+         "now": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "3",
+         "4",
+         "4",
+         "5",
+         "4"
+        ],
+        {
+         "x": [
+          0,
+          1,
+          2
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        72,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "3",
+         "4",
+         "4",
+         "5",
+         "4"
+        ],
+        {
+         "x": [
+          0,
+          1,
+          2,
+          3,
+          4
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        72,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        174,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        42,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: where to draw the X for each straw.",
+  "steps": [
+   "Count the straws. 5 straws need 5 Xs.",
+   "Read a length. Cross it out. Draw an X above it.",
+   "Put Xs for the same length in a stack.",
+   "So draw 1 X above 5, 3 Xs above 6 and 1 X above 7."
+  ],
+  "why": "Each X is 1 straw. 1 + 3 + 1 = 5, and there are 5 straws.",
+  "say": [
+   "1 X for each straw.",
+   "Same length, same stack.",
+   "5 straws, 5 Xs."
+  ],
+  "answer": "The line plot has 1 X above 5, 3 Xs above 6 and 1 X above 7.",
+  "pic": {
+   "fp": "1gygjht",
+   "make": [
+    [
+     "Put the first straw on a ruler. How long is it?",
+     {
+      "k": "rule",
+      "hi": 8,
+      "unit": "in",
+      "obj": [
+       0,
+       5,
+       "straw"
+      ],
+      "mark": [
+       [
+        5,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "It is 5 inches. Write 5 on a sticky note. Put the note above 5.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {
+          "x": [
+           0
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "5",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The next 2 straws are 6 inches. Where do these notes go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {
+          "x": [
+           0
+          ],
+          "now": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "5",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Put them above 6, one on top of the other.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "5",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         95,
+         "6",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         52,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         65,
+         "6",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Do the same with the last notes, 7 and 6. Where does each note go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ],
+          "now": 3
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "5",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         95,
+         "6",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         52,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         65,
+         "6",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the straw lengths two times. Look at the number line under them.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Count the straws. How many Xs do you need?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "There are 5 straws. Draw 5 Xs. The first is 5 inches. Where does its X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {
+          "now": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The X goes above 5. Cross out 5. The next length is 6. Where does its X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {
+          "x": [
+           0
+          ],
+          "now": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The X goes above 6. The next length is 6 again. Where does this X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ],
+          "now": 2
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "It goes on top of the first X. The same length makes a stack.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         72,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "So draw the Xs for 7 and 6. Check that you have 5 Xs.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "6",
+          "6",
+          "7",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ],
+          "now": 3
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         72,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "5",
+         "6",
+         "6",
+         "7",
+         "6"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "5",
+         "6",
+         "6",
+         "7",
+         "6"
+        ],
+        {
+         "x": [
+          0
+         ],
+         "now": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "5",
+         "6",
+         "6",
+         "7",
+         "6"
+        ],
+        {
+         "x": [
+          0,
+          1,
+          2
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        72,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "5",
+         "6",
+         "6",
+         "7",
+         "6"
+        ],
+        {
+         "x": [
+          0,
+          1,
+          2,
+          3,
+          4
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        72,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        174,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        42,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: where to draw the X for each eraser.",
+  "steps": [
+   "Count the erasers. 4 erasers need 4 Xs.",
+   "Read a length. Cross it out. Draw an X above it.",
+   "Put Xs for the same length in a stack.",
+   "So draw 1 X above 2, 2 Xs above 3 and 1 X above 4."
+  ],
+  "why": "Each X is 1 eraser. 1 + 2 + 1 = 4, and there are 4 erasers.",
+  "say": [
+   "1 X for each eraser.",
+   "Same length, same stack.",
+   "4 erasers, 4 Xs."
+  ],
+  "answer": "The line plot has 1 X above 2, 2 Xs above 3 and 1 X above 4.",
+  "pic": {
+   "fp": "tn32jf",
+   "make": [
+    [
+     "Put the first eraser on a ruler. How long is it?",
+     {
+      "k": "rule",
+      "hi": 5,
+      "unit": "in",
+      "obj": [
+       0,
+       2,
+       "eraser"
+      ],
+      "mark": [
+       [
+        2,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "It is 2 inches. Write 2 on a sticky note. Put the note above 2.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "2",
+          "3",
+          "3",
+          "4"
+         ],
+         {
+          "x": [
+           0
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "2",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The next eraser is 3 inches. Put its note above 3.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "2",
+          "3",
+          "3",
+          "4"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "2",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         95,
+         "3",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Two notes are left: 3 and 4. Where does each note go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "2",
+          "3",
+          "3",
+          "4"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ],
+          "now": 2
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "2",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         95,
+         "3",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the eraser lengths two times. Look at the number line under them.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "2",
+          "3",
+          "3",
+          "4"
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Count the erasers. How many Xs do you need?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "2",
+          "3",
+          "3",
+          "4"
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "There are 4 erasers. Draw 4 Xs. The first is 2 inches. Where does its X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "2",
+          "3",
+          "3",
+          "4"
+         ],
+         {
+          "now": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The X goes above 2. Cross out 2. The next length is 3. Where does its X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "2",
+          "3",
+          "3",
+          "4"
+         ],
+         {
+          "x": [
+           0
+          ],
+          "now": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The X goes above 3. The next length is 3 again. Does it go on top or next to it?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "2",
+          "3",
+          "3",
+          "4"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ],
+          "now": 2
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "So draw the Xs for 3 and 4. The same length makes a stack. Check that you have 4 Xs.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "2",
+          "3",
+          "3",
+          "4"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ],
+          "now": 2
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "2",
+         "3",
+         "3",
+         "4"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "2",
+         "3",
+         "3",
+         "4"
+        ],
+        {
+         "x": [
+          0
+         ],
+         "now": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "2",
+         "3",
+         "3",
+         "4"
+        ],
+        {
+         "x": [
+          0,
+          1,
+          2
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        72,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "2",
+         "3",
+         "3",
+         "4"
+        ],
+        {
+         "x": [
+          0,
+          1,
+          2,
+          3
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        72,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        174,
+        102,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: where to draw the X for each marker.",
+  "steps": [
+   "Count the markers. 6 markers need 6 Xs.",
+   "Read a length. Cross it out. Draw an X above it.",
+   "Put Xs for the same length in a stack.",
+   "So draw 2 Xs above 6, 1 X above 7 and 3 Xs above 8."
+  ],
+  "why": "Each X is 1 marker. 2 + 1 + 3 = 6, and there are 6 markers.",
+  "say": [
+   "1 X for each marker.",
+   "Same length, same stack.",
+   "6 markers, 6 Xs."
+  ],
+  "answer": "The line plot has 2 Xs above 6, 1 X above 7 and 3 Xs above 8.",
+  "pic": {
+   "fp": "1ggqsw8",
+   "make": [
+    [
+     "Put the first marker on a ruler. How long is it?",
+     {
+      "k": "rule",
+      "hi": 9,
+      "unit": "in",
+      "obj": [
+       0,
+       6,
+       "marker"
+      ],
+      "mark": [
+       [
+        6,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "It is 6 inches. Write 6 on a sticky note. Put the note above 6.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "6",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The next lengths are 8 and 7. Put these notes above 8 and 7.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "6",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         159,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         174,
+         95,
+         "8",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         95,
+         "7",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Three notes are left: 8, 8 and 6. Where does each note go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ],
+          "now": 3
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         63,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         78,
+         95,
+         "6",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         159,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         174,
+         95,
+         "8",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         111,
+         82,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         126,
+         95,
+         "7",
+         "n",
+         20
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the marker lengths two times. Look at the number line under them.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Count the markers. How many Xs do you need?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "There are 6 markers. Draw 6 Xs. The first is 6 inches. Where does its X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {
+          "now": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The X goes above 6. Cross out 6. The next lengths are 8 and 7. Where do they go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0
+          ],
+          "now": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "The Xs go above 8 and 7. Next is 8 again. Where does this X go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ],
+          "now": 3
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         174,
+         102,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "It goes on top of the first X. The same length makes a stack.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2,
+           3
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         174,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         174,
+         72,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "So draw the Xs for 8 and 6. Check that you have 6 Xs.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "7",
+          "8",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2,
+           3
+          ],
+          "now": 4
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         126,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         174,
+         102,
+         "X",
+         "b",
+         30
+        ],
+        [
+         "t",
+         174,
+         72,
+         "X",
+         "b",
+         30
+        ]
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "6",
+         "8",
+         "7",
+         "8",
+         "8",
+         "6"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "6",
+         "8",
+         "7",
+         "8",
+         "8",
+         "6"
+        ],
+        {
+         "x": [
+          0
+         ],
+         "now": 1
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "6",
+         "8",
+         "7",
+         "8",
+         "8",
+         "6"
+        ],
+        {
+         "x": [
+          0,
+          1,
+          2,
+          3
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        174,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        174,
+        72,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "6",
+         "8",
+         "7",
+         "8",
+         "8",
+         "6"
+        ],
+        {
+         "x": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        78,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        174,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        126,
+        102,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        174,
+        72,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        174,
+        42,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        78,
+        72,
+        "X",
+        "b",
+        30
+       ]
+      ],
+      "h": 230
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: where to draw the X for each pencil.",
+  "steps": [
+   "Count the names. 3 pencils need 3 Xs.",
+   "Read a row. Cross it out. Draw an X above that length.",
+   "Put Xs for the same length in a stack.",
+   "So draw 2 Xs above 6 and 1 X above 8."
+  ],
+  "why": "Each X is 1 pencil. 2 + 1 = 3, and there are 3 pencils.",
+  "say": [
+   "1 X for each pencil.",
+   "Same length, same stack.",
+   "3 pencils, 3 Xs."
+  ],
+  "answer": "The line plot has 2 Xs above 6 and 1 X above 8.",
+  "pic": {
+   "fp": "1eg1w34",
+   "make": [
+    [
+     "Put Omar's pencil on a ruler. How long is it?",
+     {
+      "k": "rule",
+      "hi": 9,
+      "unit": "in",
+      "obj": [
+       0,
+       6,
+       "Omar"
+      ],
+      "mark": [
+       [
+        6,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "It is 6 inches. Write 6 on a sticky note. Put the note above 6.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         391,
+         91,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         406,
+         104,
+         "6",
+         "n",
+         20
+        ]
+       ],
+       "crop": [
+        322,
+        21,
+        256,
+        170
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Sara's pencil is 8 inches. Put the note above 8.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         391,
+         91,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         406,
+         104,
+         "6",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         487,
+         91,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         502,
+         104,
+         "8",
+         "n",
+         20
+        ]
+       ],
+       "crop": [
+        322,
+        21,
+        256,
+        170
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Ali's note says 6. Where does it go? Is there a note there now?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "6",
+          "8",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ],
+          "now": 2
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         391,
+         91,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         406,
+         104,
+         "6",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         487,
+         91,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         502,
+         104,
+         "8",
+         "n",
+         20
+        ]
+       ],
+       "crop": [
+        322,
+        21,
+        256,
+        170
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the table two times. Look at the number line next to it.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Count the names in the table. How many Xs do you need?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4,54 H150 V202 H4 Z"
+       ]
+      ]
+     }
+    ],
+    [
+     "There are 3 pencils. Draw 3 Xs. Omar's pencil is 6 inches. Where does its X go?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4,54 H300 V100 H4 Z"
+       ]
+      ]
+     }
+    ],
+    [
+     "The X goes above 6. Cross out 6. Sara's pencil is 8 inches. Where does its X go?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "path",
+        "M4,104 H300 V150 H4 Z"
+       ],
+       [
+        "t",
+        406,
+        111,
+        "X",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "The X goes above 8. Cross out 8. Now read Ali's row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "line",
+        204,
+        138,
+        250,
+        116,
+        "n"
+       ],
+       [
+        "path",
+        "M4,154 H300 V200 H4 Z"
+       ],
+       [
+        "t",
+        406,
+        111,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        502,
+        111,
+        "X",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So draw the X for Ali's pencil. The same length makes a stack. Check that you have 3 Xs.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "line",
+        204,
+        138,
+        250,
+        116,
+        "n"
+       ],
+       [
+        "path",
+        "M4,154 H300 V200 H4 Z"
+       ],
+       [
+        "t",
+        406,
+        111,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        502,
+        111,
+        "X",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M4,54 H150 V202 H4 Z"
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       204,
+       88,
+       250,
+       66,
+       "n"
+      ],
+      [
+       "path",
+       "M4,104 H300 V150 H4 Z"
+      ],
+      [
+       "t",
+       406,
+       111,
+       "X",
+       "b",
+       30
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       204,
+       88,
+       250,
+       66,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       138,
+       250,
+       116,
+       "n"
+      ],
+      [
+       "path",
+       "M4,154 H300 V200 H4 Z"
+      ],
+      [
+       "t",
+       406,
+       111,
+       "X",
+       "b",
+       30
+      ],
+      [
+       "t",
+       502,
+       111,
+       "X",
+       "b",
+       30
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       204,
+       88,
+       250,
+       66,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       138,
+       250,
+       116,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       188,
+       250,
+       166,
+       "n"
+      ],
+      [
+       "t",
+       406,
+       111,
+       "X",
+       "b",
+       30
+      ],
+      [
+       "t",
+       502,
+       111,
+       "X",
+       "b",
+       30
+      ],
+      [
+       "t",
+       406,
+       81,
+       "X",
+       "b",
+       30
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: where to draw the X for each pencil.",
+  "steps": [
+   "Count the names. 4 pencils need 4 Xs.",
+   "Read a row. Cross it out. Draw an X above that length.",
+   "Put Xs for the same length in a stack.",
+   "So draw 2 Xs above 5, 1 X above 6 and 1 X above 7."
+  ],
+  "why": "Each X is 1 pencil. 2 + 1 + 1 = 4, and there are 4 pencils.",
+  "say": [
+   "1 X for each pencil.",
+   "Same length, same stack.",
+   "4 pencils, 4 Xs."
+  ],
+  "answer": "The line plot has 2 Xs above 5, 1 X above 6 and 1 X above 7.",
+  "pic": {
+   "fp": "1eg1w34",
+   "make": [
+    [
+     "Put Noor's pencil on a ruler. How long is it?",
+     {
+      "k": "rule",
+      "hi": 8,
+      "unit": "in",
+      "obj": [
+       0,
+       5,
+       "Noor"
+      ],
+      "mark": [
+       [
+        5,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "It is 5 inches. Write 5 on a sticky note. Put the note above 5.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "7",
+          "5",
+          "6"
+         ],
+         {
+          "x": [
+           0
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         391,
+         116,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         406,
+         129,
+         "5",
+         "n",
+         20
+        ]
+       ],
+       "crop": [
+        322,
+        46,
+        256,
+        170
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Yusuf's pencil is 7 inches. Put the note above 7.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "7",
+          "5",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         391,
+         116,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         406,
+         129,
+         "5",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         487,
+         116,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         502,
+         129,
+         "7",
+         "n",
+         20
+        ]
+       ],
+       "crop": [
+        322,
+        46,
+        256,
+        170
+       ],
+       "h": 230
+      }
+     ]
+    ],
+    [
+     "Two notes are left: Fatima 5 and Hamad 6. Where does each note go?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "5",
+          "7",
+          "5",
+          "6"
+         ],
+         {
+          "x": [
+           0,
+           1
+          ],
+          "now": 2
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         391,
+         116,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         406,
+         129,
+         "5",
+         "n",
+         20
+        ],
+        [
+         "fill",
+         487,
+         116,
+         30,
+         26,
+         "y"
+        ],
+        [
+         "t",
+         502,
+         129,
+         "7",
+         "n",
+         20
+        ]
+       ],
+       "crop": [
+        322,
+        46,
+        256,
+        170
+       ],
+       "h": 230
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the table two times. Look at the number line next to it.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Count the names in the table. How many Xs do you need?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4,54 H150 V252 H4 Z"
+       ]
+      ]
+     }
+    ],
+    [
+     "There are 4 pencils. Draw 4 Xs. Noor's pencil is 5 inches. Where does its X go?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4,54 H300 V100 H4 Z"
+       ]
+      ]
+     }
+    ],
+    [
+     "The X goes above 5. Cross out 5. Yusuf's pencil is 7 inches. Where does its X go?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "path",
+        "M4,104 H300 V150 H4 Z"
+       ],
+       [
+        "t",
+        406,
+        136,
+        "X",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "The X goes above 7. Cross out 7. Now read Fatima's row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "line",
+        204,
+        138,
+        250,
+        116,
+        "n"
+       ],
+       [
+        "path",
+        "M4,154 H300 V200 H4 Z"
+       ],
+       [
+        "t",
+        406,
+        136,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        502,
+        136,
+        "X",
+        "b",
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "So draw the Xs for Fatima and Hamad. The same length makes a stack. Check that you have 4 Xs.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "line",
+        204,
+        138,
+        250,
+        116,
+        "n"
+       ],
+       [
+        "path",
+        "M4,154 H300 V200 H4 Z"
+       ],
+       [
+        "t",
+        406,
+        136,
+        "X",
+        "b",
+        30
+       ],
+       [
+        "t",
+        502,
+        136,
+        "X",
+        "b",
+        30
+       ]
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M4,54 H150 V252 H4 Z"
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       204,
+       88,
+       250,
+       66,
+       "n"
+      ],
+      [
+       "path",
+       "M4,104 H300 V150 H4 Z"
+      ],
+      [
+       "t",
+       406,
+       136,
+       "X",
+       "b",
+       30
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       204,
+       88,
+       250,
+       66,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       138,
+       250,
+       116,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       188,
+       250,
+       166,
+       "n"
+      ],
+      [
+       "t",
+       406,
+       136,
+       "X",
+       "b",
+       30
+      ],
+      [
+       "t",
+       502,
+       136,
+       "X",
+       "b",
+       30
+      ],
+      [
+       "t",
+       406,
+       106,
+       "X",
+       "b",
+       30
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       204,
+       88,
+       250,
+       66,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       138,
+       250,
+       116,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       188,
+       250,
+       166,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       238,
+       250,
+       216,
+       "n"
+      ],
+      [
+       "t",
+       406,
+       136,
+       "X",
+       "b",
+       30
+      ],
+      [
+       "t",
+       502,
+       136,
+       "X",
+       "b",
+       30
+      ],
+      [
+       "t",
+       406,
+       106,
+       "X",
+       "b",
+       30
+      ],
+      [
+       "t",
+       454,
+       136,
+       "X",
+       "b",
+       30
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: where each X goes on the line plot.",
+  "steps": [
+   "Read the first length: 3. Draw an X above 3.",
+   "Draw an X for each other brush: 5, 4, 5, 5.",
+   "Check: 5 brushes, 5 Xs.",
+   "So 3 has 1 X, 4 has 1 X and 5 has 3 Xs."
+  ],
+  "why": "Each brush gets 1 X above its length.",
+  "say": [
+   "Each X is 1 brush.",
+   "Draw the X above the length.",
+   "5 brushes, 5 Xs."
+  ],
+  "answer": "3 has 1 X, 4 has 1 X, 5 has 3 Xs.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      78,
+      104,
+      "X",
+      "b",
+      46
+     ]
+    ],
+    "crop": [
+     -9,
+     24,
+     270,
+     166
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      78,
+      104,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      126,
+      104,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      174,
+      104,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      174,
+      79,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      174,
+      54,
+      "X",
+      "b",
+      46
+     ]
+    ],
+    "crop": [
+     -9,
+     24,
+     270,
+     166
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      78,
+      104,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      126,
+      104,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      174,
+      104,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      174,
+      79,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      174,
+      54,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      93,
+      104,
+      "1",
+      "r",
+      30
+     ],
+     [
+      "t",
+      141,
+      104,
+      "2",
+      "r",
+      30
+     ],
+     [
+      "t",
+      189,
+      104,
+      "3",
+      "r",
+      30
+     ],
+     [
+      "t",
+      189,
+      79,
+      "4",
+      "r",
+      30
+     ],
+     [
+      "t",
+      189,
+      54,
+      "5",
+      "r",
+      30
+     ]
+    ],
+    "crop": [
+     -9,
+     24,
+     270,
+     166
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      78,
+      104,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      126,
+      104,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      174,
+      104,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      174,
+      79,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "t",
+      174,
+      54,
+      "X",
+      "b",
+      46
+     ],
+     [
+      "ring",
+      64,
+      88,
+      28,
+      30
+     ],
+     [
+      "ring",
+      112,
+      88,
+      28,
+      30
+     ],
+     [
+      "ring",
+      160,
+      38,
+      28,
+      80
+     ]
+    ],
+    "crop": [
+     -9,
+     24,
+     270,
+     166
+    ]
+   }
+  ],
+  "pic": {
+   "fp": "v9t5z4",
+   "make": [
+    [
+     "Write each brush length on a sticky note: 3, 5, 4, 5, 5.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "3",
+         "5",
+         "4",
+         "5",
+         "5"
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "The first note is 3. Which number does it go above?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "5",
+          "4",
+          "5",
+          "5"
+         ],
+         {
+          "now": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -9,
+        24,
+        270,
+        166
+       ],
+       "h": 250
+      }
+     ]
+    ],
+    [
+     "Put 3 above 3, a 5 above 5, and 4 above 4.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "5",
+          "4",
+          "5",
+          "5"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         60,
+         88,
+         36,
+         24,
+         "y"
+        ],
+        [
+         "path",
+         "M60,88 h36 v24 h-36 Z",
+         "n"
+        ],
+        [
+         "t",
+         78,
+         100.5,
+         "3",
+         "n",
+         24
+        ],
+        [
+         "fill",
+         156,
+         88,
+         36,
+         24,
+         "y"
+        ],
+        [
+         "path",
+         "M156,88 h36 v24 h-36 Z",
+         "n"
+        ],
+        [
+         "t",
+         174,
+         100.5,
+         "5",
+         "n",
+         24
+        ],
+        [
+         "fill",
+         108,
+         88,
+         36,
+         24,
+         "y"
+        ],
+        [
+         "path",
+         "M108,88 h36 v24 h-36 Z",
+         "n"
+        ],
+        [
+         "t",
+         126,
+         100.5,
+         "4",
+         "n",
+         24
+        ]
+       ],
+       "crop": [
+        -9,
+        24,
+        270,
+        166
+       ],
+       "h": 250
+      }
+     ]
+    ],
+    [
+     "Two notes are left: 5 and 5. Where do they go? Stack them.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "5",
+          "4",
+          "5",
+          "5"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ],
+          "now": [
+           3,
+           4
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         60,
+         88,
+         36,
+         24,
+         "y"
+        ],
+        [
+         "path",
+         "M60,88 h36 v24 h-36 Z",
+         "n"
+        ],
+        [
+         "t",
+         78,
+         100.5,
+         "3",
+         "n",
+         24
+        ],
+        [
+         "fill",
+         156,
+         88,
+         36,
+         24,
+         "y"
+        ],
+        [
+         "path",
+         "M156,88 h36 v24 h-36 Z",
+         "n"
+        ],
+        [
+         "t",
+         174,
+         100.5,
+         "5",
+         "n",
+         24
+        ],
+        [
+         "fill",
+         108,
+         88,
+         36,
+         24,
+         "y"
+        ],
+        [
+         "path",
+         "M108,88 h36 v24 h-36 Z",
+         "n"
+        ],
+        [
+         "t",
+         126,
+         100.5,
+         "4",
+         "n",
+         24
+        ]
+       ],
+       "crop": [
+        -9,
+        24,
+        270,
+        166
+       ],
+       "h": 250
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Look at the number line. It shows lengths in inches.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Read the list. The first brush is 3 inches. Where does its X go?",
+     [
+      {
+       "k": "own",
+       "crop": [
+        -9,
+        24,
+        270,
+        166
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "5",
+          "4",
+          "5",
+          "5"
+         ],
+         {
+          "now": 0
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "The X goes above 3. The next brush is 5. Where does its X go?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         104,
+         "X",
+         "b",
+         38
+        ]
+       ],
+       "crop": [
+        -9,
+        24,
+        270,
+        166
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "5",
+          "4",
+          "5",
+          "5"
+         ],
+         {
+          "x": [
+           0
+          ],
+          "now": 1
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "The X goes above 5. The next brush is 4. Its X goes above 4.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         104,
+         "X",
+         "b",
+         38
+        ],
+        [
+         "t",
+         174,
+         104,
+         "X",
+         "b",
+         38
+        ],
+        [
+         "t",
+         126,
+         104,
+         "X",
+         "b",
+         38
+        ]
+       ],
+       "crop": [
+        -9,
+        24,
+        270,
+        166
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "5",
+          "4",
+          "5",
+          "5"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So draw an X for each brush. Stack the last two: 5 and 5.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         78,
+         104,
+         "X",
+         "b",
+         38
+        ],
+        [
+         "t",
+         174,
+         104,
+         "X",
+         "b",
+         38
+        ],
+        [
+         "t",
+         126,
+         104,
+         "X",
+         "b",
+         38
+        ]
+       ],
+       "crop": [
+        -9,
+        24,
+        270,
+        166
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "trk",
+         [
+          "3",
+          "5",
+          "4",
+          "5",
+          "5"
+         ],
+         {
+          "x": [
+           0,
+           1,
+           2
+          ],
+          "now": [
+           3,
+           4
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how many shells there are.",
+  "steps": [
+   "Each X is 1 shell.",
+   "Count the Xs above each number.",
+   "Add the 4 counts.",
+   "So 2 + 1 + 2 + 3 = 8. There are 8 shells."
+  ],
+  "why": "Each X is 1 shell, so all the Xs together give the total.",
+  "say": [
+   "Each X is 1 shell.",
+   "Add all the stacks.",
+   "There are 8 shells."
+  ],
+  "answer": "There are 8 shells."
+ },
+ "youdo-9": {
+  "goal": "We find: where to draw the X for each pencil.",
+  "steps": [
+   "Count the names. 3 pencils need 3 Xs.",
+   "Read Noor's row. Cross it out. Draw an X above 7.",
+   "Do the same for Hamad and Dana. The same length makes a stack.",
+   "So draw 1 X above 5 and 2 Xs above 7."
+  ],
+  "why": "Each X is 1 pencil. 1 + 2 = 3, and there are 3 pencils.",
+  "say": [
+   "1 X for each pencil.",
+   "Same length, same stack.",
+   "3 pencils, 3 Xs."
+  ],
+  "answer": "The line plot has 1 X above 5 and 2 Xs above 7.",
+  "pic": {
+   "fp": "1eg1w34",
+   "make": [
+    [
+     "Put Noor's pencil on a ruler. How long is it?",
+     {
+      "k": "rule",
+      "hi": 9,
+      "unit": "in",
+      "obj": [
+       0,
+       7,
+       "Noor"
+      ],
+      "mark": [
+       [
+        7,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "It is 7 inches. Put a counter X above 7.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        340,
+        140,
+        628,
+        140,
+        "k"
+       ],
+       [
+        "line",
+        360,
+        130,
+        360,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        422,
+        130,
+        422,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        484,
+        130,
+        484,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        546,
+        130,
+        546,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        608,
+        130,
+        608,
+        150,
+        "k"
+       ],
+       [
+        "t",
+        360,
+        168,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        422,
+        168,
+        "5",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        168,
+        "6",
+        "k",
+        24
+       ],
+       [
+        "t",
+        546,
+        168,
+        "7",
+        "k",
+        24
+       ],
+       [
+        "t",
+        608,
+        168,
+        "8",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        194,
+        "Length (inches)",
+        "k",
+        19
+       ],
+       [
+        "path",
+        "M4,54 H300 V100 H4 Z",
+        "r"
+       ],
+       [
+        "t",
+        546,
+        112,
+        "X",
+        "b",
+        32
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       640,
+       206
+      ]
+     }
+    ],
+    [
+     "Hamad's pencil is 5 inches. Put a counter X above 5.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        340,
+        140,
+        628,
+        140,
+        "k"
+       ],
+       [
+        "line",
+        360,
+        130,
+        360,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        422,
+        130,
+        422,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        484,
+        130,
+        484,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        546,
+        130,
+        546,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        608,
+        130,
+        608,
+        150,
+        "k"
+       ],
+       [
+        "t",
+        360,
+        168,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        422,
+        168,
+        "5",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        168,
+        "6",
+        "k",
+        24
+       ],
+       [
+        "t",
+        546,
+        168,
+        "7",
+        "k",
+        24
+       ],
+       [
+        "t",
+        608,
+        168,
+        "8",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        194,
+        "Length (inches)",
+        "k",
+        19
+       ],
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "path",
+        "M4,104 H300 V150 H4 Z",
+        "r"
+       ],
+       [
+        "t",
+        546,
+        112,
+        "X",
+        "b",
+        32
+       ],
+       [
+        "t",
+        422,
+        112,
+        "X",
+        "b",
+        32
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       640,
+       206
+      ]
+     }
+    ],
+    [
+     "Dana's pencil is 7 inches. Is there a counter above 7 now? Where does this one go?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        340,
+        140,
+        628,
+        140,
+        "k"
+       ],
+       [
+        "line",
+        360,
+        130,
+        360,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        422,
+        130,
+        422,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        484,
+        130,
+        484,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        546,
+        130,
+        546,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        608,
+        130,
+        608,
+        150,
+        "k"
+       ],
+       [
+        "t",
+        360,
+        168,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        422,
+        168,
+        "5",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        168,
+        "6",
+        "k",
+        24
+       ],
+       [
+        "t",
+        546,
+        168,
+        "7",
+        "k",
+        24
+       ],
+       [
+        "t",
+        608,
+        168,
+        "8",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        194,
+        "Length (inches)",
+        "k",
+        19
+       ],
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "line",
+        204,
+        138,
+        250,
+        116,
+        "n"
+       ],
+       [
+        "path",
+        "M4,154 H300 V200 H4 Z",
+        "r"
+       ],
+       [
+        "t",
+        546,
+        112,
+        "X",
+        "b",
+        32
+       ],
+       [
+        "t",
+        422,
+        112,
+        "X",
+        "b",
+        32
+       ],
+       [
+        "t",
+        546,
+        68,
+        "?",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       640,
+       206
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the table. Look at the number line next to it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        340,
+        140,
+        628,
+        140,
+        "k"
+       ],
+       [
+        "line",
+        360,
+        130,
+        360,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        422,
+        130,
+        422,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        484,
+        130,
+        484,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        546,
+        130,
+        546,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        608,
+        130,
+        608,
+        150,
+        "k"
+       ],
+       [
+        "t",
+        360,
+        168,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        422,
+        168,
+        "5",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        168,
+        "6",
+        "k",
+        24
+       ],
+       [
+        "t",
+        546,
+        168,
+        "7",
+        "k",
+        24
+       ],
+       [
+        "t",
+        608,
+        168,
+        "8",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        194,
+        "Length (inches)",
+        "k",
+        19
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       640,
+       206
+      ]
+     }
+    ],
+    [
+     "Count the names. How many Xs do you need?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        340,
+        140,
+        628,
+        140,
+        "k"
+       ],
+       [
+        "line",
+        360,
+        130,
+        360,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        422,
+        130,
+        422,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        484,
+        130,
+        484,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        546,
+        130,
+        546,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        608,
+        130,
+        608,
+        150,
+        "k"
+       ],
+       [
+        "t",
+        360,
+        168,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        422,
+        168,
+        "5",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        168,
+        "6",
+        "k",
+        24
+       ],
+       [
+        "t",
+        546,
+        168,
+        "7",
+        "k",
+        24
+       ],
+       [
+        "t",
+        608,
+        168,
+        "8",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        194,
+        "Length (inches)",
+        "k",
+        19
+       ],
+       [
+        "path",
+        "M4,54 H150 V202 H4 Z",
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       640,
+       206
+      ]
+     }
+    ],
+    [
+     "There are 3 pencils. Noor's pencil is 7 inches. Where does its X go?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        340,
+        140,
+        628,
+        140,
+        "k"
+       ],
+       [
+        "line",
+        360,
+        130,
+        360,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        422,
+        130,
+        422,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        484,
+        130,
+        484,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        546,
+        130,
+        546,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        608,
+        130,
+        608,
+        150,
+        "k"
+       ],
+       [
+        "t",
+        360,
+        168,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        422,
+        168,
+        "5",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        168,
+        "6",
+        "k",
+        24
+       ],
+       [
+        "t",
+        546,
+        168,
+        "7",
+        "k",
+        24
+       ],
+       [
+        "t",
+        608,
+        168,
+        "8",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        194,
+        "Length (inches)",
+        "k",
+        19
+       ],
+       [
+        "path",
+        "M4,54 H300 V100 H4 Z",
+        "r"
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       640,
+       206
+      ]
+     }
+    ],
+    [
+     "The X goes above 7. Hamad's pencil is 5 inches. Where does its X go?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        340,
+        140,
+        628,
+        140,
+        "k"
+       ],
+       [
+        "line",
+        360,
+        130,
+        360,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        422,
+        130,
+        422,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        484,
+        130,
+        484,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        546,
+        130,
+        546,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        608,
+        130,
+        608,
+        150,
+        "k"
+       ],
+       [
+        "t",
+        360,
+        168,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        422,
+        168,
+        "5",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        168,
+        "6",
+        "k",
+        24
+       ],
+       [
+        "t",
+        546,
+        168,
+        "7",
+        "k",
+        24
+       ],
+       [
+        "t",
+        608,
+        168,
+        "8",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        194,
+        "Length (inches)",
+        "k",
+        19
+       ],
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "path",
+        "M4,104 H300 V150 H4 Z",
+        "r"
+       ],
+       [
+        "t",
+        546,
+        112,
+        "X",
+        "b",
+        32
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       640,
+       206
+      ]
+     }
+    ],
+    [
+     "The X goes above 5. Dana's pencil is 7 inches too.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        340,
+        140,
+        628,
+        140,
+        "k"
+       ],
+       [
+        "line",
+        360,
+        130,
+        360,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        422,
+        130,
+        422,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        484,
+        130,
+        484,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        546,
+        130,
+        546,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        608,
+        130,
+        608,
+        150,
+        "k"
+       ],
+       [
+        "t",
+        360,
+        168,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        422,
+        168,
+        "5",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        168,
+        "6",
+        "k",
+        24
+       ],
+       [
+        "t",
+        546,
+        168,
+        "7",
+        "k",
+        24
+       ],
+       [
+        "t",
+        608,
+        168,
+        "8",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        194,
+        "Length (inches)",
+        "k",
+        19
+       ],
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "line",
+        204,
+        138,
+        250,
+        116,
+        "n"
+       ],
+       [
+        "path",
+        "M4,154 H300 V200 H4 Z",
+        "r"
+       ],
+       [
+        "t",
+        546,
+        112,
+        "X",
+        "b",
+        32
+       ],
+       [
+        "t",
+        422,
+        112,
+        "X",
+        "b",
+        32
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       640,
+       206
+      ]
+     }
+    ],
+    [
+     "So draw the X for Dana's pencil. The same length makes a stack.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        340,
+        140,
+        628,
+        140,
+        "k"
+       ],
+       [
+        "line",
+        360,
+        130,
+        360,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        422,
+        130,
+        422,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        484,
+        130,
+        484,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        546,
+        130,
+        546,
+        150,
+        "k"
+       ],
+       [
+        "line",
+        608,
+        130,
+        608,
+        150,
+        "k"
+       ],
+       [
+        "t",
+        360,
+        168,
+        "4",
+        "k",
+        24
+       ],
+       [
+        "t",
+        422,
+        168,
+        "5",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        168,
+        "6",
+        "k",
+        24
+       ],
+       [
+        "t",
+        546,
+        168,
+        "7",
+        "k",
+        24
+       ],
+       [
+        "t",
+        608,
+        168,
+        "8",
+        "k",
+        24
+       ],
+       [
+        "t",
+        484,
+        194,
+        "Length (inches)",
+        "k",
+        19
+       ],
+       [
+        "line",
+        204,
+        88,
+        250,
+        66,
+        "n"
+       ],
+       [
+        "line",
+        204,
+        138,
+        250,
+        116,
+        "n"
+       ],
+       [
+        "path",
+        "M4,154 H300 V200 H4 Z",
+        "r"
+       ],
+       [
+        "t",
+        546,
+        112,
+        "X",
+        "b",
+        32
+       ],
+       [
+        "t",
+        422,
+        112,
+        "X",
+        "b",
+        32
+       ],
+       [
+        "t",
+        546,
+        68,
+        "?",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       640,
+       206
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       340,
+       140,
+       628,
+       140,
+       "k"
+      ],
+      [
+       "line",
+       360,
+       130,
+       360,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       422,
+       130,
+       422,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       484,
+       130,
+       484,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       546,
+       130,
+       546,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       608,
+       130,
+       608,
+       150,
+       "k"
+      ],
+      [
+       "t",
+       360,
+       168,
+       "4",
+       "k",
+       24
+      ],
+      [
+       "t",
+       422,
+       168,
+       "5",
+       "k",
+       24
+      ],
+      [
+       "t",
+       484,
+       168,
+       "6",
+       "k",
+       24
+      ],
+      [
+       "t",
+       546,
+       168,
+       "7",
+       "k",
+       24
+      ],
+      [
+       "t",
+       608,
+       168,
+       "8",
+       "k",
+       24
+      ],
+      [
+       "t",
+       484,
+       194,
+       "Length (inches)",
+       "k",
+       19
+      ],
+      [
+       "path",
+       "M4,54 H150 V202 H4 Z",
+       "r"
+      ]
+     ],
+     "crop": [
+      0,
+      0,
+      640,
+      206
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       340,
+       140,
+       628,
+       140,
+       "k"
+      ],
+      [
+       "line",
+       360,
+       130,
+       360,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       422,
+       130,
+       422,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       484,
+       130,
+       484,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       546,
+       130,
+       546,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       608,
+       130,
+       608,
+       150,
+       "k"
+      ],
+      [
+       "t",
+       360,
+       168,
+       "4",
+       "k",
+       24
+      ],
+      [
+       "t",
+       422,
+       168,
+       "5",
+       "k",
+       24
+      ],
+      [
+       "t",
+       484,
+       168,
+       "6",
+       "k",
+       24
+      ],
+      [
+       "t",
+       546,
+       168,
+       "7",
+       "k",
+       24
+      ],
+      [
+       "t",
+       608,
+       168,
+       "8",
+       "k",
+       24
+      ],
+      [
+       "t",
+       484,
+       194,
+       "Length (inches)",
+       "k",
+       19
+      ],
+      [
+       "line",
+       204,
+       88,
+       250,
+       66,
+       "n"
+      ],
+      [
+       "path",
+       "M4,54 H300 V100 H4 Z",
+       "r"
+      ],
+      [
+       "t",
+       546,
+       112,
+       "X",
+       "b",
+       32
+      ]
+     ],
+     "crop": [
+      0,
+      0,
+      640,
+      206
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       340,
+       140,
+       628,
+       140,
+       "k"
+      ],
+      [
+       "line",
+       360,
+       130,
+       360,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       422,
+       130,
+       422,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       484,
+       130,
+       484,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       546,
+       130,
+       546,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       608,
+       130,
+       608,
+       150,
+       "k"
+      ],
+      [
+       "t",
+       360,
+       168,
+       "4",
+       "k",
+       24
+      ],
+      [
+       "t",
+       422,
+       168,
+       "5",
+       "k",
+       24
+      ],
+      [
+       "t",
+       484,
+       168,
+       "6",
+       "k",
+       24
+      ],
+      [
+       "t",
+       546,
+       168,
+       "7",
+       "k",
+       24
+      ],
+      [
+       "t",
+       608,
+       168,
+       "8",
+       "k",
+       24
+      ],
+      [
+       "t",
+       484,
+       194,
+       "Length (inches)",
+       "k",
+       19
+      ],
+      [
+       "line",
+       204,
+       88,
+       250,
+       66,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       138,
+       250,
+       116,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       188,
+       250,
+       166,
+       "n"
+      ],
+      [
+       "path",
+       "M4,154 H300 V200 H4 Z",
+       "r"
+      ],
+      [
+       "t",
+       546,
+       112,
+       "X",
+       "b",
+       32
+      ],
+      [
+       "t",
+       422,
+       112,
+       "X",
+       "b",
+       32
+      ],
+      [
+       "t",
+       546,
+       82,
+       "X",
+       "b",
+       32
+      ]
+     ],
+     "crop": [
+      0,
+      0,
+      640,
+      206
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       340,
+       140,
+       628,
+       140,
+       "k"
+      ],
+      [
+       "line",
+       360,
+       130,
+       360,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       422,
+       130,
+       422,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       484,
+       130,
+       484,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       546,
+       130,
+       546,
+       150,
+       "k"
+      ],
+      [
+       "line",
+       608,
+       130,
+       608,
+       150,
+       "k"
+      ],
+      [
+       "t",
+       360,
+       168,
+       "4",
+       "k",
+       24
+      ],
+      [
+       "t",
+       422,
+       168,
+       "5",
+       "k",
+       24
+      ],
+      [
+       "t",
+       484,
+       168,
+       "6",
+       "k",
+       24
+      ],
+      [
+       "t",
+       546,
+       168,
+       "7",
+       "k",
+       24
+      ],
+      [
+       "t",
+       608,
+       168,
+       "8",
+       "k",
+       24
+      ],
+      [
+       "t",
+       484,
+       194,
+       "Length (inches)",
+       "k",
+       19
+      ],
+      [
+       "line",
+       204,
+       88,
+       250,
+       66,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       138,
+       250,
+       116,
+       "n"
+      ],
+      [
+       "line",
+       204,
+       188,
+       250,
+       166,
+       "n"
+      ],
+      [
+       "t",
+       546,
+       112,
+       "X",
+       "b",
+       32
+      ],
+      [
+       "t",
+       422,
+       112,
+       "X",
+       "b",
+       32
+      ],
+      [
+       "t",
+       546,
+       82,
+       "X",
+       "b",
+       32
+      ]
+     ],
+     "crop": [
+      0,
+      0,
+      640,
+      206
+     ]
+    }
+   ],
+   "first": true
+  },
+  "ask": "Draw an X for each pencil in the table."
  }
 }

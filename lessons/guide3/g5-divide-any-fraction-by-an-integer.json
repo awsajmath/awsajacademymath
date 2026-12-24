@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Dana shares 3/5 of a cake equally with 4 children.",
+   "say": "Dana shares 3/5 of a cake equally between 4 children.",
    "ask": "What is 3/5 ÷ 4?",
    "look_for": {
     "right": "3/20",
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 4/5 ÷ 3?",
+   "ask": "What is 5/6 ÷ 3?",
    "look_for": {
-    "right": "4/15",
-    "mistake": "Writes 12/15: multiplies the top and the bottom by 3."
+    "right": "5/18",
+    "mistake": "Writes 15/18: multiplies the top and the bottom by 3."
    }
   },
   {

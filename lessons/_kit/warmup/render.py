@@ -409,7 +409,7 @@ def page(title, sub, level, body, key, foot, tag=None):
     lv = f'<span class="lvl">{level}</span>' if level else ''
     top = '' if tag else '<div class="top">Name:<span class="l"></span>Date:<span class="d"></span></div>'
     return (f'<div class="page">{top}{t}{lv}<h1>{esc(title)}</h1><div class="sub">{esc(sub)}</div><div class="rule"></div>'
-            f'{body}' + (f'<div class="foot"><span>{esc(foot)}</span><span>Awsaj Academy</span></div>' if foot is not None else '') + '</div>')
+            f'{body}' + (f'<div class="foot"><span>{esc(foot)}</span></div>' if foot is not None else '') + '</div>')
 
 
 def doc(title, pages):

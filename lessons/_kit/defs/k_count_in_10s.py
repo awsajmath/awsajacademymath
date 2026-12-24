@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Picks 45 or 28 for Ebtisam:</b> “Counting in 10s, the ones digit stays the same.”</li><li><b>13 for 30:</b> stretch the ending: “thir-TY.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames and a tens track on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: full frames and groups, then the tracks. Leave Tariq's balloons and Dawood until counting to 50 is fluent.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 40, 30, 20, 10. Shows: counts back in 10s.</li><li>Saad: 6, 16, 26, 36, 46. Yes, Saad says 26. Shows: sees the pattern, not just reciting.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 40, 30, 20, 10. Shows: counts back in 10s.</li></ul>
 <h4>Show call</h4><p>“4 groups of 10 is equal to 40. True or false?” (True: 10, 20, 30, 40.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ groups of 10. There are ___ in all.” “I have ___ full ten frames. I have ___ in total.”</p><h4>Support</h4><p>Ten frames, bags of 10 counters and a 0 to 50 track on the tables.</p>""",
@@ -114,7 +114,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Count in 10s to 50.", say="“10, 20, 30, what comes next?”", ell="Stretch the ending: “for-TY.”", tier2="Put a full ten frame on each box as you count.",
         watch="Saying 31 (counting on 1). Response: “1 more ten: 40.”", stuck="Gate: if 10 to 50 is not fluent, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="Each full frame or group is 10; count the groups in 10s.", ell="Pre-teach 3 words: ten frame, groups of 10, in all. Sweep both hands round all the frames for “in all”.",
+L["learn_guide"] = _gd(point="Each full frame or group is 10; count the groups in 10s.", ell="Pre-teach 3 words: ten frame, groups of 10, in all. Sweep both hands around all the frames for “in all”.",
                        student="“There are ___ groups of 10. There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: fill real ten frames from bags of 10, touch each frame as you say the ten.")
 for p, g in zip(L["ido"], [
@@ -305,7 +305,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round shape with no corners.", "Circle it."],
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Roll a real circle shape.",
         watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
-        support=_S(["Give a square, triangle and circle block.", "Run a finger round each edge.", "The one with no corners is the circle."],
+        support=_S(["Give a square, triangle and circle block.", "Run a finger around each edge.", "The one with no corners is the circle."],
                    ["Put a dot on each corner.", "The shape with no dots is the circle."], "“A circle is round. No corners.”",
                    [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
     _gd(intro="In this box we count on from 36.", steps=["Read 36, 37, 38.", "Say the next number: 39.", "Write 39."],
@@ -435,3 +435,9 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: will Saad say 26?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 6, 16, 26, 36, 46: the ones digit stays 6.', tool={'k': 'hundred', 'window': [1, 50], 'shade': [6, 16, 26, 36, 46]}),
     ],
 })
+
+# ---- exit ticket 1 checks what the lesson teaches (23 Dec, Intervention audit) ----
+L["exit"][0] = dict(wide=True, prompt="Fill the track. Count in 10s.", work='',
+                    svg=trk([10, None, None, 40, 50], cell=70, h=60, fs=30),
+                    a="20, 30", guide='<div class="gtools" data-tools="[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 50], &quot;shade&quot;: [10, 20, 30, 40, 50]}]"></div><h4>Introduce</h4><p>In this problem we count in 10s.</p><h4>Teaching point</h4><p>Count in 10s on a track. Each box is 1 more ten.</p><h4>ELL access</h4><p>Read the question aloud.</p><h4>Tier 2-3 access</h4><p>Read aloud; allow ten frames.</p><h4>Watch for</h4><p>Writing 11 and 12. Note it; do not correct during the exit ticket.</p><h4>This shows</h4><p>20, 30. Students who write 11, 12 need tomorrow\'s pre-teach.</p><details class="gsupport"><summary>Concrete/visual access</summary><div class="gtools" data-tools="[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 50], &quot;shade&quot;: [10, 20, 30, 40, 50]}]"></div><h5>Concrete (hands-on)</h5><ol><li>Put 1 ten rod down: 10.</li><li>Add 1 rod each step.</li><li>Say the ten for each box: 10, 20, 30, 40, 50.</li></ol><div class="gstool" data-role="concrete" data-best="[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}]"></div><h5>Visual</h5><ol><li>Point to the track on the slide: 10, 40, 50.</li><li>Point down the tens column of a hundred square from 10.</li><li>Write a ten in each empty box.</li></ol><div class="gstool" data-role="visual" data-best="[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 50], &quot;shade&quot;: [10, 40, 50]}]"></div><h5>Teacher words</h5><p>“Count in 10s: 10, 20, 30, 40, 50. The last digit stays 0.”</p></details><div class="gbest" data-src="best" data-best="[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 50], &quot;shade&quot;: [10, 20, 30, 40, 50]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;from&quot;: 0, &quot;ask&quot;: [2]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 50, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 10, &quot;+10&quot;], [10, 20, &quot;+10&quot;], [20, 30, &quot;+10&quot;], [30, 40, &quot;+10&quot;], [40, 50, &quot;+10&quot;]]}]"></div><div class="gnopencil" data-np="{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say the answer.&quot;, &quot;frame&quot;: &quot;20, ___&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 20, 30&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 50], &quot;shade&quot;: [10, 20, 30, 40, 50]}, &quot;key&quot;: &quot;exit-0&quot;}"></div>')
+L["guide"]["Exit"] = L["guide"]["Exit"].replace("50, 40, 30, 20, 10. Shows: counts back in 10s.", "10, 20, 30, 40, 50. Shows: counts in 10s.")

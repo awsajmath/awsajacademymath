@@ -4,8 +4,8 @@ square in the 4 sides hoop), the step page (notes and guidance, key questions, s
 squares and rectangles in different orientations, Bear in a Square, hide and find shapes and sort them into 2 hoops, build
 squares and rectangles with craft sticks) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
-from defs._pk_a import line_of, frame, side, stack, caption, one, hoops2, drawbox, INK
-from defs._pk_b3 import V, opts, shape, outline, SQ, RC
+from defs._pk_a import line_of, frame, side, stack, caption, one, drawbox, INK
+from defs._pk_b3 import V, opts, shape, outline, sort_loose, SQ, RC
 import svg
 
 F = lambda s: frame(s, pad=10)
@@ -98,8 +98,7 @@ L = dict(
              a="the square, the tall rectangle and the wide rectangle",
              notes="Put real shapes on the carpet. A child picks one up and traces it: 'How many sides?' Count together. "
                    "ASK: 'Does it have 4 sides?' Put the 4-sided shapes in a hoop. All say: 'It has 4 sides.'"),
-        dict(prompt="Sort the shapes: 4 sides or not 4 sides.", svg=hoops2(labels=(shape("square", 46), shape("circle", 46)), w=240, h=140,
-                                                                          inside=((shape("rect", 60), shape("square", 54, rot=45)), (shape("circle", 56), shape("tri", 56)))),
+        dict(prompt="Sort the shapes: 4 sides or not 4 sides.", svg=sort_loose(("4 sides", "not 4 sides"), (shape("rect", 76), shape("circle", 72), shape("square", 66, rot=45), shape("tri", 74))),
              a="4 sides: the rectangle and the turned square. Not 4 sides: the circle and the triangle.",
              notes="Lay out 2 hoops. Hold up each shape. Count the sides together, then a child puts it in a hoop. "
                    "ASK: 'Why does it go here?' Frame: 'It has 4 sides.' / 'It does not have 4 sides.'"),
@@ -117,7 +116,7 @@ L = dict(
              a="the square (in the middle)"),
         dict(stars=1, prompt="Color the shapes with 4 sides.", svg=opts(shape("rect", 96, fill=False), shape("circle", 96, col="white"), shape("square", 96, fill=False), write=True),
              a="the rectangle and the square"),
-        dict(stars=2, prompt="Circle the rectangle.", svg=opts(shape("square", 100), shape("tri", 100), shape("tall", 100), write=True),
+        dict(stars=2, prompt="Circle the rectangle.", svg=opts(shape("circle", 80), shape("tri", 100), shape("tall", 100), write=True),
              a="the tall rectangle (on the right)"),
         dict(stars=3, prompt="Draw a shape with 4 sides.", svg=drawbox(320, 200),
              a="a square or a rectangle (4 straight sides)"),
@@ -230,9 +229,9 @@ for p, g in zip(L["youdo"], [
         tell="“There are 2 shapes with 4 sides.”", watch="Coloring only the square. Response: “Count the rectangle's sides. 4, so color it too.”"),
     _gd(intro="In this problem we find the rectangle.",
         steps=["Count the sides of each shape.", "Find 2 long sides and 2 short sides.", "Circle the rectangle."],
-        tools=[{"k": "shapes2d", "shapes": ["square", "triangle", {"name": "rectangle", "rotate": 90}], "show": ["sides"]}],
+        tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", {"name": "rectangle", "rotate": 90}], "show": ["sides"]}],
         point="★★ A tall rectangle is still a rectangle: 2 long sides and 2 short sides.", ell="Frame: “This shape is a rectangle.”", tier2="Match with a real rectangle tile, turned up.",
-        tell="“Look for 2 long sides.”", watch="Circling the square. Response: “Are all the sides the same? Then it is a square.”"),
+        tell="“Look for 2 long sides.”", watch="Circling the triangle. Response: “Count the sides. A triangle has 3. A rectangle has 4.”"),
     _gd(intro="In this problem we draw a shape with 4 sides.",
         steps=["Draw 1 straight side.", "Draw 3 more sides.", "Count the sides: 4."],
         tools=[{"k": "grid", "cols": 10, "rows": 7}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["sides"]}],
@@ -302,7 +301,7 @@ _add26(L, {
         _S(["Put a counter on each side of a shape.", "4 counters? Color it."], ["Count the sides of each shape.", "Color the ones with 4."],
            "“The rectangle has 4 sides. The square has 4 sides.”", [_SH("rectangle", "circle", "square")]),
         _S(["Stand a rectangle tile up tall.", "Lay it on each picture to match."], ["Find 2 long sides and 2 short sides.", "Circle that shape."],
-           "“2 long sides, 2 short sides. It is a rectangle.”", [_SH("square", "triangle", _TALL)]),
+           "“2 long sides, 2 short sides. It is a rectangle.”", [_SH("circle", "triangle", _TALL)]),
         _S(["Make the shape with 4 craft sticks first.", "Then draw along the sticks."], ["Draw 4 dots for corners.", "Join them with 4 straight lines."],
            "“4 straight sides join at 4 corners.”", [{"k": "grid", "cols": 10, "rows": 7}]),
     ],
@@ -397,7 +396,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='point', prompt='Point to the square.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the square (in the middle)', tool={'k': 'shapes2d', 'shapes': ['circle', 'square', 'triangle'], 'show': ['sides']}),
         dict(mode='build', prompt='Use shape blocks to show the shapes with 4 sides.', correct_when='Builds it: the rectangle and the square', tool={'k': 'shapes2d', 'shapes': ['rectangle', 'circle', 'square'], 'show': ['sides']}),
-        dict(mode='point', prompt='Point to the rectangle.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the tall rectangle (on the right)', tool={'k': 'shapes2d', 'shapes': ['square', 'triangle', {'name': 'rectangle', 'rotate': 90}], 'show': ['sides']}),
+        dict(mode='point', prompt='Point to the rectangle.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the tall rectangle (on the right)', tool={'k': 'shapes2d', 'shapes': ['circle', 'triangle', {'name': 'rectangle', 'rotate': 90}], 'show': ['sides']}),
         dict(mode='build', prompt='Use bands on the geoboard to show a shape with 4 sides.', correct_when='Builds it: a square or a rectangle (4 straight sides)', tool={'k': 'geoboard', 'size': 6, 'shapes': [[[0, 0], [2, 0], [2, 2], [0, 2]], [[2, 0], [4, 0], [4, 3], [2, 3]]], 'show': ['sides']}),
     ],
     "exit": [

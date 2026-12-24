@@ -145,13 +145,26 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
-       "form_prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output. In: 10, 9, 8, 7. Out: 8, 7, 6, ___. (a) ___ is the rule. (b) ___ is the missing output. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "subtract 2",
+       "answer": "subtract 2; 5",
        "accept": [
-        "subtract 2"
+        "subtract 2; 5",
+        "−2; 5",
+        "- 2; 5",
+        "-2; 5",
+        "− 2; 5",
+        "minus 2; 5",
+        "take away 2; 5",
+        "subtract 2, 5",
+        "−2, 5",
+        "- 2, 5",
+        "-2, 5",
+        "− 2, 5",
+        "minus 2, 5",
+        "take away 2, 5"
        ],
        "paper_answer": "subtract 2",
        "answer_full": "subtract 2. 5",
@@ -193,13 +206,30 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
-       "form_prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output. In: 2, 3, 4, 5. Out: 10, 15, 20, ___. (a) ___ is the rule. (b) ___ is the missing output. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "multiply by 5",
+       "answer": "multiply by 5; 25",
        "accept": [
-        "multiply by 5"
+        "multiply by 5; 25",
+        "×5; 25",
+        "× 5; 25",
+        "x5; 25",
+        "x 5; 25",
+        "times 5; 25",
+        "*5; 25",
+        "* 5; 25",
+        "multiply 5; 25",
+        "multiply by 5, 25",
+        "×5, 25",
+        "× 5, 25",
+        "x5, 25",
+        "x 5, 25",
+        "times 5, 25",
+        "*5, 25",
+        "* 5, 25",
+        "multiply 5, 25"
        ],
        "paper_answer": "multiply by 5",
        "answer_full": "multiply by 5. 25",
@@ -242,19 +272,13 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle even or odd.",
-       "form_prompt": "Circle even or odd.",
+       "form_prompt": "Even or odd? 3 × 7 is (a) ___ 4 × 7 is (b) ___ 2 × 9 is (c) ___ Type even or odd. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "even",
-        "odd",
-        "even",
-        "odd",
-        "even",
-        "odd"
-       ],
-       "answer": "odd, even, even",
+       "kind": "text",
+       "choices": [],
+       "answer": "odd; even; even",
        "accept": [
+        "odd; even; even",
         "odd, even, even"
        ],
        "paper_answer": "odd, even, even",
@@ -283,7 +307,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-operations-algebra-g3-w01-4",
@@ -295,16 +320,16 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle even or odd.",
-       "form_prompt": "Circle even or odd.",
+       "form_prompt": "Is the product of 7 × 9 even or odd?",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "even",
         "odd"
        ],
-       "answer": "odd, odd: so the product is odd",
+       "answer": "odd",
        "accept": [
-        "odd, odd: so the product is odd"
+        "odd"
        ],
        "paper_answer": "odd, odd: so the product is odd",
        "answer_full": "odd, odd: so the product is odd (63)",
@@ -441,10 +466,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 0. 20; 14",
+       "answer": "20; 20; 14",
        "accept": [
-        "2; 0. 20; 14",
-        "2, 0. 20, 14"
+        "20; 20; 14",
+        "20, 20, 14"
        ],
        "paper_answer": "14 oranges",
        "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
@@ -490,10 +515,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 8. 28; 7",
+       "answer": "28; 28; 7",
        "accept": [
-        "2; 8. 28; 7",
-        "2, 8. 28, 7"
+        "28; 28; 7",
+        "28, 28, 7"
        ],
        "paper_answer": "7 teams",
        "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",

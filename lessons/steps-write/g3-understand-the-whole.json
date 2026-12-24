@@ -12,24 +12,39 @@
    "5 equal parts make 1 whole.",
    "Each part is 1/5."
   ],
-  "answer": "Each part is 1/5."
+  "answer": "Each part is 1/5.",
+  "keep": [{"k": "bar", "rows": [{"n": [5, 1, "", "b"], "shade": 0, "top": "1 whole"}]}, [{"k": "bar", "rows": [{"n": [5, 1, ["1", "2", "3", "4", "5"], "b"], "shade": 0}]}, {"k": "tab", "rows": [["numerator", "?"], ["denominator", "5"]], "first": true}], [{"k": "bar", "rows": [{"n": [5, 1, ["1", "", "", "", ""], "b"], "shade": 1}]}, {"k": "tab", "rows": [["numerator", "1"], ["denominator", "5"]], "first": true}], {"k": "bar", "rows": [{"n": [5, 1, "1/5", "b"], "top": "1 whole"}]}]
  },
  "exit-1": {
   "goal": "We find: what fraction makes 1 whole with 6/10.",
   "steps": [
-   "Count the equal parts in the whole: 10.",
-   "Count the shaded parts: 6.",
-   "Find the parts not shaded: 10 - 6 = 4.",
-   "Keep the denominator: 10.",
-   "So 6/10 + 4/10 = 1."
+   "Count all the equal parts: 10. 1 whole is 10/10.",
+   "Count the shaded parts: 6. This is 6/10.",
+   "The other parts are white. They are tenths too.",
+   "So 10 − 6 = 4. 6/10 + 4/10 = 1."
   ],
-  "why": "6 and 4 make 10, and 10/10 is 1 whole, so 4/10 is missing.",
+  "why": "10/10 is 1 whole. The shaded part and the white part make the whole bar.",
   "say": [
-   "The whole is 10/10.",
+   "10 tenths make 1 whole.",
    "6 and 4 make 10.",
-   "6/10 + 4/10 = 1."
+   "4 tenths more make 1 whole."
   ],
-  "answer": "4/10 makes 1 whole with 6/10."
+  "answer": "4/10 makes 1 whole with 6/10.",
+  "pic": {
+   "fp": "fsiw8t",
+   "make": [
+    ["Fold a paper strip into 10 equal parts. Color 6 parts.", {"k": "bar", "rows": [{"parts": [[10, "1 whole", "w"]]}, {"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color 1 more part. How many tenths are colored now?", {"k": "bar", "rows": [{"parts": [[10, "1 whole", "w"]]}, {"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["7 tenths are colored. The strip is not full. Go on, 1 part at a time. Count the new parts.", {"k": "bar", "rows": [{"parts": [[10, "1 whole", "w"]]}, {"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[6, 9, "? parts"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. Count all the equal parts. How many make 1 whole?", {"k": "own", "marks": [["t", 160.0, 134, "? = 1 whole", "b", 30]], "crop": [0, -4, 320, 154]}],
+    ["There are 10 equal parts. 10 tenths make 1 whole.", {"k": "own", "marks": [["t", 160.0, 134, "10/10 = 1 whole", "b", 30]], "crop": [0, -4, 320, 154]}],
+    ["6 parts are shaded. This is 6/10. Point to the white parts. We must shade them all.", {"k": "own", "marks": [["t", 160.0, 134, "10/10 = 1 whole", "b", 30], ["t", 100.0, 60, "6/10", "n", 40], ["t", 250.0, 60, "?", "n", 40]], "crop": [0, -4, 320, 154]}],
+    ["So count the parts you must shade. Write this fraction.", [{"k": "own", "marks": [["t", 100.0, 60, "6/10", "n", 26], ["t", 250.0, 60, "?", "n", 26]], "h": 150}, {"k": "eq", "rows": ["6/10 + ? = 1"]}]]
+   ]
+  },
+  "fill": ["4/10", "4/10"]
  },
  "ido-0": {
   "goal": "We find: how many equal parts make 1 whole, and what each part is.",
@@ -66,19 +81,38 @@
  "ido-2": {
   "goal": "We find: how many more parts to shade to make 1 whole.",
   "steps": [
-   "Count the equal parts in the whole: 5.",
-   "Count the shaded parts: 3.",
-   "Count the white parts: 2. Shade them.",
-   "The parts are still fifths: 2/5.",
-   "So shade 2 more: 3/5 + 2/5 = 1."
+   "Count all the equal parts: 5. 1 whole is 5/5.",
+   "Count the shaded parts: 3. This is 3/5.",
+   "The other parts are white. They are fifths too.",
+   "So 5 − 3 = 2. Shade 2 more parts: 3/5 + 2/5 = 1."
   ],
-  "why": "3 and 2 make 5, and 5/5 is 1 whole, so 2/5 more fills it.",
+  "why": "5/5 is 1 whole. The shaded part and the white part make the whole bar.",
   "say": [
-   "5 parts make the whole.",
+   "5 fifths make 1 whole.",
    "3 and 2 make 5.",
-   "3/5 and 2/5 make 1 whole."
+   "2 fifths more make 1 whole."
   ],
-  "answer": "Shade 2 more parts: 3/5 + 2/5 = 1."
+  "answer": "Shade 2 more parts: 3/5 + 2/5 = 1.",
+  "pic": {
+   "fp": "705xgp",
+   "make": [
+    ["Fold a paper strip into 5 equal parts. Color 3 parts.", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "w"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color 1 more part. How many fifths are colored now?", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "w"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "g"], [1, "", "w"]]}]}],
+    ["4 fifths are colored. The strip is not full. Go on, 1 part at a time. Count the new parts.", {"k": "bar", "rows": [{"parts": [[5, "1 whole", "w"]]}, {"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "g"], [1, "", "w"]], "under": [[3, 4, "? parts"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. Count all the equal parts. How many make 1 whole?", {"k": "own", "marks": [["t", 140.0, 144, "? = 1 whole", "b", 30]], "crop": [0, -4, 280, 164]}],
+    ["There are 5 equal parts. 5 fifths make 1 whole.", {"k": "own", "marks": [["t", 140.0, 144, "5/5 = 1 whole", "b", 30]], "crop": [0, -4, 280, 164]}],
+    ["3 parts are shaded. This is 3/5. Point to the white parts. We must shade them all.", {"k": "own", "marks": [["t", 140.0, 144, "5/5 = 1 whole", "b", 30], ["t", 88.0, 66, "3/5", "n", 40], ["t", 218.0, 66, "?", "n", 40]], "crop": [0, -4, 280, 164]}],
+    ["So count the parts you must shade. Write this fraction.", [{"k": "own", "marks": [["t", 88.0, 66, "3/5", "n", 26], ["t", 218.0, 66, "?", "n", 26]], "h": 150}, {"k": "eq", "rows": ["3/5 + ? = 1"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 140.0, 144, "5/5 = 1 whole", "b", 30]], "crop": [0, -4, 280, 164]},
+    {"k": "own", "marks": [["t", 140.0, 144, "5/5 = 1 whole", "b", 30], ["t", 88.0, 66, "3/5", "n", 40], ["t", 218.0, 66, "?", "n", 40]], "crop": [0, -4, 280, 164]},
+    {"k": "own", "marks": [["t", 140.0, 144, "5/5 = 1 whole", "b", 30], ["t", 88.0, 66, "3/5", "n", 40], ["t", 218.0, 66, "?", "n", 40]], "crop": [0, -4, 280, 164]},
+    [{"k": "own", "marks": [["fill", 166.0, 10, 52.0, 110, "g"], ["fill", 218.0, 10, 52.0, 110, "g"], ["t", 88.0, 65, "3/5", "n", 34], ["t", 218.0, 65, "2/5", "b", 34]], "h": 190}, {"k": "gk", "p": [["eq", "3/5 + {b:2/5} = 1", 38]]}]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: what fraction is shaded.",
@@ -116,36 +150,74 @@
  "wedo-1": {
   "goal": "We find: how many more parts to shade to make 1 whole.",
   "steps": [
-   "Count the equal parts in the whole: 7.",
-   "Count the shaded parts: 3.",
-   "Count the white parts: 4. Shade them.",
-   "The parts are still sevenths: 4/7.",
-   "So shade 4 more: 3/7 + 4/7 = 1."
+   "Count all the equal parts: 7. 1 whole is 7/7.",
+   "Count the shaded parts: 3. This is 3/7.",
+   "The other parts are white. They are sevenths too.",
+   "So 7 − 3 = 4. Shade 4 more parts: 3/7 + 4/7 = 1."
   ],
-  "why": "3 and 4 make 7, and 7/7 is 1 whole, so 4/7 more fills it.",
+  "why": "7/7 is 1 whole. The shaded part and the white part make the whole bar.",
   "say": [
-   "7 parts make the whole.",
+   "7 sevenths make 1 whole.",
    "3 and 4 make 7.",
-   "3/7 and 4/7 make 1 whole."
+   "4 sevenths more make 1 whole."
   ],
-  "answer": "Shade 4 more parts: 3/7 + 4/7 = 1."
+  "answer": "Shade 4 more parts: 3/7 + 4/7 = 1.",
+  "pic": {
+   "fp": "705xij",
+   "make": [
+    ["Fold a paper strip into 7 equal parts. Color 3 parts.", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "w"]]}, {"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color 1 more part. How many sevenths are colored now?", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "w"]]}, {"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["4 sevenths are colored. The strip is not full. Go on, 1 part at a time. Count the new parts.", {"k": "bar", "rows": [{"parts": [[7, "1 whole", "w"]]}, {"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[3, 6, "? parts"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. Count all the equal parts. How many make 1 whole?", {"k": "own", "marks": [["t", 140.0, 144, "? = 1 whole", "b", 30]], "crop": [0, -4, 280, 164]}],
+    ["There are 7 equal parts. 7 sevenths make 1 whole.", {"k": "own", "marks": [["t", 140.0, 144, "7/7 = 1 whole", "b", 30]], "crop": [0, -4, 280, 164]}],
+    ["3 parts are shaded. This is 3/7. Point to the white parts. We must shade them all.", {"k": "own", "marks": [["t", 140.0, 144, "7/7 = 1 whole", "b", 30], ["t", 65.71428571428572, 66, "3/7", "n", 40], ["t", 195.71428571428572, 66, "?", "n", 40]], "crop": [0, -4, 280, 164]}],
+    ["So count the parts you must shade. Write this fraction.", [{"k": "own", "marks": [["t", 65.71428571428572, 66, "3/7", "n", 26], ["t", 195.71428571428572, 66, "?", "n", 26]], "h": 150}, {"k": "eq", "rows": ["3/7 + ? = 1"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 140.0, 144, "7/7 = 1 whole", "b", 30]], "crop": [0, -4, 280, 164]},
+    {"k": "own", "marks": [["t", 140.0, 144, "7/7 = 1 whole", "b", 30], ["t", 65.71428571428572, 66, "3/7", "n", 40], ["t", 195.71428571428572, 66, "?", "n", 40]], "crop": [0, -4, 280, 164]},
+    {"k": "own", "marks": [["t", 140.0, 144, "7/7 = 1 whole", "b", 30], ["t", 65.71428571428572, 66, "3/7", "n", 40], ["t", 195.71428571428572, 66, "?", "n", 40]], "crop": [0, -4, 280, 164]},
+    [{"k": "own", "marks": [["fill", 121.42857142857144, 10, 37.142857142857146, 110, "g"], ["fill", 158.57142857142858, 10, 37.142857142857146, 110, "g"], ["fill", 195.71428571428572, 10, 37.142857142857146, 110, "g"], ["fill", 232.8571428571429, 10, 37.142857142857146, 110, "g"], ["t", 65.71428571428572, 65, "3/7", "n", 34], ["t", 195.71428571428572, 65, "4/7", "b", 34]], "h": 190}, {"k": "gk", "p": [["eq", "3/7 + {b:4/7} = 1", 38]]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the missing part in the part-whole model.",
   "steps": [
    "The whole is 1, and 1 = 9/9.",
    "One part is 5/9.",
-   "5 and what make 9? 4.",
-   "Keep the denominator: ninths.",
-   "So the missing part is 4/9."
+   "The 2 parts together make 9 ninths.",
+   "So 9 − 5 = 4. The missing part is 4/9."
   ],
-  "why": "5/9 and 4/9 make 9/9, which is 1 whole.",
+  "why": "The 2 parts make the whole. All the parts are ninths.",
   "say": [
-   "The whole is 9/9.",
+   "The whole is 9 ninths.",
    "5 and 4 make 9.",
-   "5/9 and 4/9 make 1 whole."
+   "The missing part is 4 ninths."
   ],
-  "answer": "The missing part is 4/9."
+  "answer": "The missing part is 4/9.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Fold a paper strip into 9 equal parts. How many ninths make 1 whole?", {"k": "bar", "rows": [{"parts": [[9, "1 whole", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 8, "? ninths"]]}]}],
+    ["9 ninths make 1 whole. Color 5 parts. This is 5/9.", {"k": "bar", "rows": [{"parts": [[9, "1 whole = 9/9", "w"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[5, 8, "?"]]}]}],
+    ["Look at the parts with no color. Count them. What fraction are they?", "="]
+   ],
+   "see": [
+    ["Look at the top circle. The whole is 1. How many ninths make 1?", {"k": "own", "marks": [["ring", 76, 0, 134, 132], ["t", 248, 66, "= ?/9", "b", 40]], "crop": [-4, -6, 300, 306]}],
+    ["9 ninths make 1.", {"k": "own", "marks": [["ring", 76, 0, 134, 132], ["t", 248, 66, "= 9/9", "b", 40]], "crop": [-4, -6, 300, 306]}],
+    ["One part is 5/9. Draw a bar with 9 parts. Color 5 parts.", [{"k": "own", "marks": [["ring", 1, 161, 130, 130]], "crop": [-4, -6, 300, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[9, "1 whole = 9/9", "w"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["So count the parts with no color. Write this fraction in the other circle.", [{"k": "own", "marks": [["ring", 155, 161, 130, 130]], "crop": [-4, -6, 300, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[9, "1 whole = 9/9", "w"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[5, 8, "?"]]}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 76, 0, 134, 132], ["t", 248, 66, "= 9/9", "b", 40]], "crop": [-4, -6, 300, 306]},
+    [{"k": "own", "marks": [["ring", 1, 161, 130, 130]], "crop": [-4, -6, 300, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[9, "1 whole = 9/9", "w"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    [{"k": "own", "marks": [["ring", 155, 161, 130, 130]], "crop": [-4, -6, 300, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[9, "1 whole = 9/9", "w"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[5, 8, "?"]]}]}],
+    [{"k": "own", "marks": [["ring", 155, 161, 130, 130], ["t", 220, 198, "4", "b", 32], ["t", 220, 256, "9", "b", 32]], "crop": [-4, -6, 300, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[9, "1 whole = 9/9", "w"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "b"], [1, "1/9", "b"], [1, "1/9", "b"], [1, "1/9", "b"]], "under": [[5, 8, "4/9"]]}]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is Wafa right that the shape shows fourths (quarters)?",
@@ -182,17 +254,33 @@
  "youdo-1": {
   "goal": "We find: the fraction when all the parts are shaded.",
   "steps": [
-   "Count all the squares: 3 rows of 3 is 9.",
-   "Count the shaded squares: 9.",
-   "Denominator 9, numerator 9.",
-   "So 9/9 = 1 whole."
+   "Count all the squares: 3 × 3 = 9.",
+   "Look for white squares. There are none.",
+   "So all 9 of the 9 squares are shaded: 9/9 = 1 whole."
   ],
-  "why": "All 9 equal squares of the grid are shaded, so 9/9 is the whole grid.",
+  "why": "When all the parts are shaded, the top number and the bottom number are the same.",
   "say": [
-   "All the parts make 1 whole.",
-   "9/9 = 1 whole."
+   "9 equal squares.",
+   "All 9 are shaded.",
+   "9 ninths make 1 whole."
   ],
-  "answer": "9/9 = 1 whole."
+  "answer": "9/9 = 1 whole.",
+  "pic": {
+   "fp": "1titeep",
+   "make": [
+    ["Make a big square with small tiles, like the card. How many tiles in all?", {"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3 rows", "top": "3 in each row"}],
+    ["3 × 3 = 9. There are 9 equal tiles. Each tile is 1/9.", {"+": 1}],
+    ["Take 1 tile off. Is the big square still whole?", {"+": 1, "on": 8}],
+    ["Put it back. All the tiles make 1 whole. How many ninths is that?", {"+": 1, "on": 9}]
+   ],
+   "see": [
+    ["Look at the big square. It has 3 rows of 3 small squares. 3 × 3 = ?", {"k": "own", "marks": [["t", 195, 75, "? squares", "b", 30]], "crop": [-60, -4, 300, 158]}],
+    ["3 × 3 = 9. There are 9 equal squares. This is the bottom number.", {"k": "own", "marks": [["t", 195, 75, "9 squares", "b", 30]], "crop": [-60, -4, 300, 158]}],
+    ["Now look for white squares. Are there any squares with no shading?", {"k": "own", "marks": [["t", 195, 75, "9 squares", "b", 30]], "crop": [-60, -4, 300, 158]}],
+    ["So write the shaded squares over all the squares.", [{"k": "own", "crop": [-60, -4, 300, 158], "h": 170}, {"k": "eq", "rows": ["?/9 = 1 whole"]}]]
+   ]
+  },
+  "fill": ["9"]
  },
  "youdo-2": {
   "goal": "We find: all the shapes with equal parts.",
@@ -213,19 +301,38 @@
  "youdo-3": {
   "goal": "We find: how many more parts to shade to make 1 whole.",
   "steps": [
-   "Count the equal parts in the whole: 8.",
-   "Count the shaded parts: 5.",
-   "Count the white parts: 3. Shade them.",
-   "The parts are still eighths: 3/8.",
-   "So shade 3 more: 5/8 + 3/8 = 1."
+   "Count all the equal parts: 8. 1 whole is 8/8.",
+   "Count the shaded parts: 5. This is 5/8.",
+   "The other parts are white. They are eighths too.",
+   "So 8 − 5 = 3. Shade 3 more parts: 5/8 + 3/8 = 1."
   ],
-  "why": "5 and 3 make 8, and 8/8 is 1 whole, so 3/8 more fills it.",
+  "why": "8/8 is 1 whole. The shaded part and the white part make the whole bar.",
   "say": [
-   "8 parts make the whole.",
+   "8 eighths make 1 whole.",
    "5 and 3 make 8.",
-   "5/8 and 3/8 make 1 whole."
+   "3 eighths more make 1 whole."
   ],
-  "answer": "Shade 3 more parts: 5/8 + 3/8 = 1."
+  "answer": "Shade 3 more parts: 5/8 + 3/8 = 1.",
+  "pic": {
+   "fp": "705z7y",
+   "make": [
+    ["Fold a paper strip into 8 equal parts. Color 5 parts.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "w"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Color 1 more part. How many eighths are colored now?", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "w"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["6 eighths are colored. The strip is not full. Go on, 1 part at a time. Count the new parts.", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "w"]]}, {"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "", "w"], [1, "", "w"]], "under": [[5, 7, "? parts"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. Count all the equal parts. How many make 1 whole?", {"k": "own", "marks": [["t", 140.0, 144, "? = 1 whole", "b", 30]], "crop": [0, -4, 280, 164]}],
+    ["There are 8 equal parts. 8 eighths make 1 whole.", {"k": "own", "marks": [["t", 140.0, 144, "8/8 = 1 whole", "b", 30]], "crop": [0, -4, 280, 164]}],
+    ["5 parts are shaded. This is 5/8. Point to the white parts. We must shade them all.", {"k": "own", "marks": [["t", 140.0, 144, "8/8 = 1 whole", "b", 30], ["t", 91.25, 66, "5/8", "n", 40], ["t", 221.25, 66, "?", "n", 40]], "crop": [0, -4, 280, 164]}],
+    ["So count the parts you must shade. Write this fraction.", [{"k": "own", "marks": [["t", 91.25, 66, "5/8", "n", 26], ["t", 221.25, 66, "?", "n", 26]], "h": 150}, {"k": "eq", "rows": ["5/8 + ? = 1"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 140.0, 144, "8/8 = 1 whole", "b", 30]], "crop": [0, -4, 280, 164]},
+    {"k": "own", "marks": [["t", 140.0, 144, "8/8 = 1 whole", "b", 30], ["t", 91.25, 66, "5/8", "n", 40], ["t", 221.25, 66, "?", "n", 40]], "crop": [0, -4, 280, 164]},
+    {"k": "own", "marks": [["t", 140.0, 144, "8/8 = 1 whole", "b", 30], ["t", 91.25, 66, "5/8", "n", 40], ["t", 221.25, 66, "?", "n", 40]], "crop": [0, -4, 280, 164]},
+    [{"k": "own", "marks": [["fill", 172.5, 10, 32.5, 110, "g"], ["fill", 205.0, 10, 32.5, 110, "g"], ["fill", 237.5, 10, 32.5, 110, "g"], ["t", 91.25, 65, "5/8", "n", 34], ["t", 221.25, 65, "3/8", "b", 34]], "h": 190}, {"k": "gk", "p": [["eq", "5/8 + {b:3/8} = 1", 38]]}]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: the missing fractions that make 1 whole.",
@@ -241,23 +348,44 @@
    "2 and 5 make 7.",
    "7 and 5 make 12."
   ],
-  "answer": "The missing fractions are 5/7 and 5/12."
+  "answer": "The missing fractions are 5/7 and 5/12.",
+  "keep": [{"k": "gk", "p": [["fr", [[2, 7, "2/7"]], {}], ["eq", "2/7 + [?] = 1", 38], ["fr", [[7, 12, "7/12"]], {}], ["eq", "1 = 7/12 + [?]", 38]]}, {"k": "gk", "p": [["fr", [[2, 7, "2/7"]], {"g": [5]}], ["eq", "2/7 + {b:5/7} = 1", 38]]}, {"k": "gk", "p": [["fr", [[7, 12, "7/12"]], {"g": [5]}], ["eq", "1 = 7/12 + {b:5/12}", 38]]}, {"k": "gk", "p": [["fr", [[2, 7, "2/7"]], {"g": [5]}], ["eq", "2/7 + {b:5/7} = 1", 38], ["fr", [[7, 12, "7/12"]], {"g": [5]}], ["eq", "1 = 7/12 + {b:5/12}", 38]]}]
  },
  "youdo-5": {
   "goal": "We find: the missing part in the part-whole model.",
   "steps": [
    "The whole is 1, and 1 = 10/10.",
    "Add the parts you know: 3/10 + 2/10 = 5/10.",
-   "5 and what make 10? 5.",
-   "So the missing part is 5/10."
+   "The 3 parts together make 10 tenths.",
+   "So 10 − 5 = 5. The missing part is 5/10."
   ],
-  "why": "3/10 + 2/10 + 5/10 = 10/10, which is 1 whole.",
+  "why": "All the parts together make 10/10, which is 1 whole.",
   "say": [
-   "The whole is 10/10.",
+   "The whole is 10 tenths.",
    "3 and 2 make 5.",
    "5 and 5 make 10."
   ],
-  "answer": "The missing part is 5/10."
+  "answer": "The missing part is 5/10.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Fold a paper strip into 10 equal parts. How many tenths make 1 whole?", {"k": "bar", "rows": [{"parts": [[10, "1 whole", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 9, "? tenths"]]}]}],
+    ["10 tenths make 1 whole. Color 3 parts. Color 2 parts in another color.", {"k": "bar", "rows": [{"parts": [[10, "1 whole", "w"]]}, {"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Look at the parts with no color. Count them. What fraction are they?", {"k": "bar", "rows": [{"parts": [[10, "1 whole", "w"]]}, {"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[5, 9, "?"]]}]}]
+   ],
+   "see": [
+    ["Look at the top circle. The whole is 1. 10 tenths make 1.", {"k": "own", "marks": [["ring", 153, 0, 134, 132], ["t", 334, 66, "= 10/10", "b", 36]], "crop": [-4, -6, 448, 306]}],
+    ["Look at the 2 parts we know. 3/10 + 2/10 = ?", [{"k": "own", "marks": [["ring", 1, 161, 130, 130], ["ring", 309, 161, 130, 130]], "crop": [-4, -6, 448, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "1 whole = 10/10", "w"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "? tenths"]]}]}]],
+    ["3/10 + 2/10 = 5/10. The colored parts are 5 tenths.", [{"k": "own", "marks": [["ring", 1, 161, 130, 130], ["ring", 309, 161, 130, 130]], "crop": [-4, -6, 448, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "1 whole = 10/10", "w"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "5 tenths"]]}]}]],
+    ["So find how many more tenths make 10 tenths. Write the fraction in the middle circle.", [{"k": "own", "marks": [["ring", 155, 161, 130, 130]], "crop": [-4, -6, 448, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "1 whole = 10/10", "w"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "5 tenths"], [5, 9, "?"]]}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 153, 0, 134, 132], ["t", 334, 66, "= 10/10", "b", 36]], "crop": [-4, -6, 448, 306]},
+    [{"k": "own", "marks": [["ring", 1, 161, 130, 130], ["ring", 309, 161, 130, 130]], "crop": [-4, -6, 448, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "1 whole = 10/10", "w"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "5 tenths"]]}]}],
+    [{"k": "own", "marks": [["ring", 155, 161, 130, 130]], "crop": [-4, -6, 448, 306], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "1 whole = 10/10", "w"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "5 tenths"], [5, 9, "?"]]}]}],
+    [{"k": "own", "marks": [["ring", 155, 161, 130, 130], ["t", 220, 198, "5", "b", 34], ["t", 220, 254, "10", "b", 34]], "crop": [-4, -6, 448, 306], "h": 210}, {"k": "bar", "rows": [{"parts": [[10, "1 whole = 10/10", "w"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "5 tenths"], [5, 9, "5/10"]]}]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: all the fractions that could be shaded.",
@@ -275,24 +403,54 @@
    "3 parts are hidden.",
    "It could be 1/6 to 4/6."
   ],
-  "answer": "The shaded part could be 1/6, 2/6, 3/6 or 4/6."
+  "answer": "The shaded part could be 1/6, 2/6, 3/6 or 4/6.",
+  "pic": {
+   "fp": "np9tb3",
+   "make": [
+    ["Fold a strip into 6 equal parts. Color the first part.", {"k": "bar", "rows": [{"parts": [[1, "1/6", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Put a paper note on the next 3 parts. We cannot see these parts.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [3, "note", "n"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Take the note off. Color 1 hidden part. How many sixths are colored now?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[1, 3, "under the note"]]}]}],
+    ["Color the other hidden parts, 1 at a time. Say the fraction each time.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[1, 3, "under the note"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. 1 part is shaded. 2 parts are white. The paint hides 3 parts.", {"k": "own", "crop": [0, -6, 388, 118]}],
+    ["Maybe the 3 hidden parts are all white. What fraction is shaded?", [{"k": "own", "crop": [0, -6, 388, 118], "h": 130}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[1, 3, "under the paint"]]}]}]],
+    ["Maybe 1 hidden part is shaded. What fraction is shaded now?", [{"k": "own", "crop": [0, -6, 388, 118], "h": 130}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[1, 3, "under the paint"]]}]}]],
+    ["Maybe 2 hidden parts are shaded. What fraction is it?", [{"k": "own", "crop": [0, -6, 388, 118], "h": 130}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[1, 3, "under the paint"]]}]}]],
+    ["Maybe all 3 hidden parts are shaded. What fraction is it?", [{"k": "own", "crop": [0, -6, 388, 118], "h": 130}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"]], "under": [[1, 3, "under the paint"]]}]}]],
+    ["So circle every fraction you found.", [{"k": "own", "crop": [0, -6, 388, 118], "h": 130}, {"k": "cards", "items": ["1/6", "2/6", "3/6", "4/6", "5/6"], "w": 5}]]
+   ]
+  }
  },
  "youdo-7": {
-  "goal": "We decide: why Eman is wrong about 4/4.",
+  "goal": "We decide: why is Eman wrong about 4/4?",
   "steps": [
-   "The denominator 4 means 4 equal parts in the whole.",
-   "The numerator 4 means we count 4 parts.",
-   "4 of the 4 parts is all the parts: 1 whole.",
-   "4/4 is equal to 1, not less than 1.",
-   "So Eman is not right. Circle the reason: 4/4 is all 4 parts."
+   "The bottom 4 means 4 equal parts in 1 whole.",
+   "The top 4 means 4 parts are shaded.",
+   "No part is white. Nothing is missing.",
+   "So 4/4 is all 4 parts. It is 1 whole, not less than 1. Circle: 4/4 is all 4 parts."
   ],
-  "why": "4/4 counts all 4 equal parts, so it is 1 whole, not less than 1.",
+  "why": "When we have all the parts, we have 1 whole.",
   "say": [
    "4/4 is all 4 parts.",
-   "4/4 = 1 whole.",
+   "4/4 is 1 whole.",
    "It is not less than 1."
   ],
-  "answer": "Eman is wrong because 4/4 is all 4 parts, which is 1 whole."
+  "answer": "Eman is wrong because 4/4 is all 4 parts, which is 1 whole.",
+  "pic": {
+   "fp": "1akgt79",
+   "make": [
+    ["Put 3 fourth pieces on a whole strip. Is 3/4 less than 1 whole?", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "", "w"]]}]}],
+    ["Yes. There is a gap of 1 part. Put 1 more fourth piece in the gap.", {"k": "bar", "rows": [{"parts": [[4, "1 whole", "w"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"]]}]}],
+    ["Now you have 4 fourths. Is there a gap? What do you tell Eman?", "="]
+   ],
+   "see": [
+    ["Look at the bar. How many equal parts are in 1 whole?", {"k": "own", "marks": [["t", 140, 144, "? equal parts", "b", 30]], "crop": [0, -4, 280, 168]}],
+    ["There are 4 equal parts. This is the bottom number of 4/4.", {"k": "own", "marks": [["t", 140, 144, "4 equal parts", "b", 30]], "crop": [0, -4, 280, 168]}],
+    ["The top 4 means 4 parts are shaded. Look for a white part. Is there one?", {"k": "own", "marks": [["t", 140, 144, "4 equal parts", "b", 30], ["t", 42.5, 66, "1/4", "n", 40], ["t", 107.5, 66, "1/4", "n", 40], ["t", 172.5, 66, "1/4", "n", 40], ["t", 237.5, 66, "1/4", "n", 40]], "crop": [0, -4, 280, 168]}],
+    ["So is 4/4 less than the whole bar? Circle the sentence that tells why Eman is wrong.", [{"k": "own", "marks": [["t", 42.5, 66, "1/4", "n", 28], ["t", 107.5, 66, "1/4", "n", 28], ["t", 172.5, 66, "1/4", "n", 28], ["t", 237.5, 66, "1/4", "n", 28]], "h": 150}, {"k": "cards", "items": ["4/4 is all 4 parts.", "4/4 has 4 on top."]}]]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the total of QR 1, 25 dh and 10 dh.",
@@ -343,19 +501,58 @@
  "warm-1": {
   "goal": "We find: 415 + 286.",
   "steps": [
-   "Write 415 and 286 in a chart, ones under ones.",
-   "Ones: 5 + 6 = 11. Write 1, exchange 10 ones for 1 ten.",
-   "Tens: 1 + 8 + the exchanged 1 = 10. Write 0, exchange 1 hundred.",
-   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "Write 415 and 286 in columns, ones under ones.",
+   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 1 + 8 + the exchanged 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7. Write 7.",
    "So 415 + 286 = 701."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange two times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "415 + 286 = 701."
   ],
   "answer": "415 + 286 = 701."
+ },
+ "pre-1": {
+  "goal": "We find: the unit fraction.",
+  "steps": [
+   "A unit fraction has 1 on top: 1 part.",
+   "1 sixth is 1 part. 4 sixths is 4 parts.",
+   "So 1 sixth is the unit fraction."
+  ],
+  "why": "1 sixth has the numerator 1.",
+  "say": [
+   "A unit fraction is 1 part.",
+   "1 sixth is 1 part.",
+   "Circle 1 sixth."
+  ],
+  "answer": "1 sixth is the unit fraction."
+ },
+ "pre-2": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Equal parts are all the same size.",
+   "Put the smallest part on the biggest part.",
+   "The biggest part is not covered.",
+   "So the answer is No. The parts are not equal."
+  ],
+  "why": "3 parts are not thirds when the parts are different sizes.",
+  "say": [
+   "The parts are different sizes.",
+   "They are not equal."
+  ],
+  "answer": "No, the parts are not equal.",
+  "pic": {
+   "fp": "1wf22eq",
+   "see": [
+    ["Look at the circle. It has 3 parts.", {"k": "own", "crop": [-20, -4, 148, 116]}],
+    ["Trace the smallest part.", {"k": "own", "marks": [["path", "M54 54 L99.7 68.8 A48 48 0 0 1 39.2 99.7 Z", "g"]], "crop": [-20, -4, 148, 116]}],
+    ["Turn the small part and put it on the big part. Do they match?", {"k": "own", "marks": [["path", "M54 54 L99.7 68.8 A48 48 0 0 1 39.2 99.7 Z", "g"], ["path", "M54 54 L39.2 99.7 A48 48 0 0 1 8.3 39.2 Z", "r"], ["t", 28, 28, "?", "b", 34]], "crop": [-20, -4, 148, 116]}],
+    ["So are the parts equal? Circle Yes or No.", [{"k": "own", "marks": [["path", "M54 54 L99.7 68.8 A48 48 0 0 1 39.2 99.7 Z", "g"], ["path", "M54 54 L39.2 99.7 A48 48 0 0 1 8.3 39.2 Z", "r"]], "crop": [-20, -4, 148, 116], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

@@ -76,210 +76,404 @@
   "answer": "45 − 9 = 36."
  },
  "exit-0": {
-  "goal": "We find: the output when 50 goes in.",
+  "goal": "We find: the output for input 50 and rule × 2.",
   "steps": [
-   "The input is 50. The machine does × 2.",
-   "50 × 2 = 100.",
-   "So the output is 100."
+   "The input is 50. It goes into the machine.",
+   "The machine does × 2.",
+   "Work out 50 × 2.",
+   "So 50 × 2 = 100. 100 comes out."
   ],
-  "why": "To find the output, we do the rule to the input.",
+  "why": "The machine does × 2 to every input.",
   "say": [
-   "To find the output,",
-   "I do the rule.",
-   "50 × 2 = 100."
+   "The input is 50.",
+   "The machine does × 2.",
+   "100 comes out."
   ],
   "answer": "50 × 2 = 100. The output is 100.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "mach", "in": "50", "ops": ["?"], "out": "?"}, {"k": "mach", "in": "50", "ops": ["× 2"], "out": "?"}, [{"k": "mach", "in": "50", "ops": ["× 2"], "out": "?", "h": 210}, {"k": "bar", "rows": [{"parts": [[50, "50", "b"], [50, "50", "b"]], "top": "?"}]}], [{"k": "mach", "in": "50", "ops": ["× 2"], "out": "100", "h": 210}, {"k": "eq", "rows": ["50 × 2 = 100"]}]]
  },
  "exit-1": {
-  "goal": "We find: the input when 45 comes out.",
+  "goal": "We find: the input for rule + 9 and output 45.",
   "steps": [
    "The output is 45. Start at the output.",
    "The machine did + 9. The opposite is − 9.",
-   "45 − 9 = 36.",
-   "Check: 36 + 9 = 45.",
-   "So the input is 36."
+   "Work out 45 − 9.",
+   "So 45 − 9 = 36. The input is 36. Check: 36 + 9 = 45."
   ],
-  "why": "− 9 undoes + 9, so it takes us back to the input.",
+  "why": "− 9 undoes + 9. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "45 − 9 = 36."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 36."
   ],
-  "answer": "45 − 9 = 36. The input is 36."
+  "answer": "The input is 36. 45 − 9 = 36."
  },
  "ido-2": {
-  "goal": "We find: the input when 46 comes out.",
+  "goal": "We find: the input. We work backwards.",
   "steps": [
    "The output is 46. Start at the output.",
    "The machine did − 3. The opposite is + 3.",
-   "46 + 3 = 49.",
-   "Check: 49 − 3 = 46.",
-   "So the input is 49."
+   "Work out 46 + 3.",
+   "So 46 + 3 = 49. The input is 49. Check: 49 − 3 = 46."
   ],
-  "why": "+ 3 undoes − 3, so it takes us back to the input.",
+  "why": "+ 3 undoes − 3. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "46 + 3 = 49."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 49."
   ],
-  "answer": "46 + 3 = 49. The input is 49.",
+  "answer": "The input is 49. 46 + 3 = 49.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
   "goal": "We find: the output when 27 goes in.",
   "steps": [
-   "The input is 27. The machine does + 9.",
-   "27 + 9 = 36.",
-   "So the output is 36."
+   "The input is 27. It goes into the machine.",
+   "The machine does + 9.",
+   "Work out 27 + 9.",
+   "So 27 + 9 = 36. 36 comes out."
   ],
-  "why": "To find the output, we do the rule to the input.",
+  "why": "The machine does + 9 to every input.",
   "say": [
-   "To find the output,",
-   "I do the rule.",
-   "27 + 9 = 36."
+   "The input is 27.",
+   "The machine does + 9.",
+   "36 comes out."
   ],
   "answer": "27 + 9 = 36. The output is 36."
  },
  "wedo-1": {
-  "goal": "We find: the input when 32 comes out.",
+  "goal": "We find: the input. We work backwards.",
   "steps": [
    "The output is 32. Start at the output.",
    "The machine did + 15. The opposite is − 15.",
-   "32 − 15 = 17.",
-   "Check: 17 + 15 = 32.",
-   "So the input is 17."
+   "Work out 32 − 15.",
+   "So 32 − 15 = 17. The input is 17. Check: 17 + 15 = 32."
   ],
-  "why": "− 15 undoes + 15, so it takes us back to the input.",
+  "why": "− 15 undoes + 15. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "32 − 15 = 17."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 17."
   ],
-  "answer": "32 − 15 = 17. The input is 17.",
+  "answer": "The input is 17. 32 − 15 = 17.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
   "goal": "We find: the output when 50 goes in.",
   "steps": [
-   "The input is 50. The machine does − 7.",
-   "50 − 7 = 43.",
-   "So the output is 43."
+   "The input is 50. It goes into the machine.",
+   "The machine does − 7.",
+   "Work out 50 − 7.",
+   "So 50 − 7 = 43. 43 comes out."
   ],
-  "why": "To find the output, we do the rule to the input.",
+  "why": "The machine does − 7 to every input.",
   "say": [
-   "To find the output,",
-   "I do the rule.",
-   "50 − 7 = 43."
+   "The input is 50.",
+   "The machine does − 7.",
+   "43 comes out."
   ],
   "answer": "50 − 7 = 43. The output is 43."
  },
  "youdo-3": {
-  "goal": "We find: the input when 21 comes out.",
+  "goal": "We find: the input. We work backwards.",
   "steps": [
    "The output is 21. Start at the output.",
    "The machine did − 2. The opposite is + 2.",
-   "21 + 2 = 23.",
-   "Check: 23 − 2 = 21.",
-   "So the input is 23."
+   "Work out 21 + 2.",
+   "So 21 + 2 = 23. The input is 23. Check: 23 − 2 = 21."
   ],
-  "why": "+ 2 undoes − 2, so it takes us back to the input.",
+  "why": "+ 2 undoes − 2. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "21 + 2 = 23."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 23."
   ],
-  "answer": "21 + 2 = 23. The input is 23.",
+  "answer": "The input is 23. 21 + 2 = 23.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
-  "goal": "We find: the input when 350 comes out.",
+  "goal": "We find: the input. We work backwards.",
   "steps": [
    "The output is 350. Start at the output.",
    "The machine did × 10. The opposite is ÷ 10.",
-   "350 ÷ 10 = 35.",
-   "Check: 35 × 10 = 350.",
-   "So the input is 35."
+   "Work out 350 ÷ 10.",
+   "So 350 ÷ 10 = 35. The input is 35. Check: 35 × 10 = 350."
   ],
-  "why": "÷ 10 undoes × 10, so it takes us back to the input.",
+  "why": "÷ 10 undoes × 10. It takes us back to the input.",
   "say": [
-   "To find the input,",
-   "I do the opposite.",
-   "350 ÷ 10 = 35."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 35."
   ],
-  "answer": "350 ÷ 10 = 35. The input is 35.",
+  "answer": "The input is 35. 350 ÷ 10 = 35.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
-  "goal": "We find: the rule for the machine.",
+  "goal": "We find: the missing function.",
   "steps": [
-   "60 goes in, 75 comes out. 75 − 60 = 15.",
-   "Try + 15: 60 + 15 = 75.",
-   "Check: 112 + 15 = 127. The rule works.",
-   "So the rule is + 15."
+   "First pair: 60 goes in, 75 comes out. 75 is more than 60.",
+   "Find how many more: count on from 60 to 75.",
+   "Check the other pairs: 112 and 127. The same rule must work for every pair.",
+   "So the rule is + 15: 60 + 15 = 75."
   ],
-  "why": "The same rule must work for every pair.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "The rule is the same",
-   "for every input.",
+   "Go from In to Out.",
+   "Check every pair.",
    "The rule is + 15."
   ],
   "answer": "The rule is + 15.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
-  "goal": "We find: the missing numbers. 1 bicycle has 2 wheels, so the rule is × 2.",
+  "goal": "We find: the missing numbers in the bicycle table.",
   "steps": [
-   "2 bicycles: 2 × 2 = 4 wheels.",
-   "5 bicycles: 5 × 2 = 10 wheels.",
-   "18 wheels: go back with ÷ 2. 18 ÷ 2 = 9 bicycles.",
-   "16 bicycles: 16 × 2 = 32 wheels.",
-   "So the missing numbers are 4, 10, 9 and 32."
+   "Each bicycle has 2 wheels. The rule is × 2: bicycles × 2 = wheels.",
+   "Check a pair we know: 1 × 2 = 2.",
+   "Work out 2 × 2, 5 × 2 and 16 × 2.",
+   "For the missing bicycles, go back from 18 wheels: do ÷ 2.",
+   "So 2 × 2 = 4, 5 × 2 = 10, 16 × 2 = 32 and 18 ÷ 2 = 9."
   ],
-  "why": "Wheels = bicycles × 2, and ÷ 2 undoes × 2.",
+  "why": "Wheels are bicycles × 2. To go back from wheels, we do ÷ 2.",
   "say": [
-   "The rule is × 2.",
-   "Divide undoes multiply.",
-   "18 ÷ 2 = 9."
+   "Bicycles × 2 = wheels.",
+   "Go back with ÷ 2.",
+   "4, 10, 9 and 32."
   ],
   "answer": "The missing numbers are 4, 10, 9 and 32.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
-  "goal": "We find: the 4 missing numbers. The rule is + 10.",
+  "goal": "We find: the missing numbers in the function machine.",
   "steps": [
-   "Input 8: 8 + 10 = 18.",
-   "Output 14: go back with − 10. 14 − 10 = 4.",
-   "Input 25: 25 + 10 = 35.",
-   "Output 40: go back with − 10. 40 − 10 = 30.",
-   "So the missing numbers are 18, 4, 35 and 30."
+   "Every input goes through the same machine: + 10.",
+   "For each input, do + 10: 8 and 25.",
+   "For an output with no input, work backwards from 14 and 40: do − 10.",
+   "So 8 + 10 = 18, 25 + 10 = 35, 14 − 10 = 4 and 40 − 10 = 30."
   ],
-  "why": "Forwards we do + 10; backwards − 10 undoes it.",
+  "why": "The machine does + 10. − 10 takes an output back to its input.",
   "say": [
-   "One rule for every row.",
-   "Forwards I add 10.",
-   "Backwards I subtract 10."
+   "Inputs: do + 10.",
+   "Outputs: do − 10.",
+   "18, 4, 35 and 30."
   ],
   "answer": "The missing numbers are 18, 4, 35 and 30.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
-  "goal": "We find: the rule for the machine.",
+  "goal": "We find: the missing function.",
   "steps": [
-   "2 goes in, 10 comes out.",
-   "Try + 8: 2 + 8 = 10.",
-   "But 5 + 8 = 13, not 25.",
-   "Try × 5: 2 × 5 = 10.",
-   "Check: 5 × 5 = 25. 10 × 5 = 50.",
-   "So the rule is × 5."
+   "First pair: 2 goes in, 10 comes out.",
+   "Adding the same number does not fit every pair. Try ×: 2 times what makes 10?",
+   "Check the other pairs: 5 and 25, 10 and 50. The same rule must work for every pair.",
+   "So the rule is × 5: 2 × 5 = 10."
   ],
-  "why": "The rule must work for every pair, not just the first.",
+  "why": "A rule makes the same change for every pair.",
   "say": [
-   "The rule must work",
-   "for every pair.",
+   "Go from In to Out.",
+   "Check every pair.",
    "The rule is × 5."
   ],
   "answer": "The rule is × 5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: what undoes + 9.",
+  "steps": [
+   "Start with 5: 5 + 9 = 14.",
+   "We want to go back from 14 to 5.",
+   "The jump back is the same size, the other way.",
+   "So − 9 undoes + 9: 14 − 9 = 5."
+  ],
+  "why": "Subtracting undoes adding. We are back at the start.",
+  "say": [
+   "Add 9, then go back.",
+   "Same size, other way.",
+   "Subtracting undoes adding."
+  ],
+  "answer": "− 9 undoes + 9.",
+  "pic": {
+   "fp": "1fhf991",
+   "see": [
+    ["Start at 5. Do + 9. We land on 14.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 14], "jumps": [[5, 14, "+ 9"]]}],
+    ["Go back from 14 to 5. The jump back is the same size.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 14], "jumps": [[5, 14, "+ 9"], [14, 5, "?", "b"]]}],
+    ["So write the operation that takes us back to the start.", {"k": "mach", "in": "5", "ops": ["+ 9"], "out": "14", "back": ["?"]}]
+   ]
+  },
+  "fill": ["− 9"]
+ },
+ "pre-2": {
+  "goal": "We find: the missing number in 12 × ? = 84.",
+  "steps": [
+   "Ask: how many 12s make 84?",
+   "Count in 12s: 12, 24, 36, 48, 60, 72, 84.",
+   "Count the 12s you said.",
+   "So 84 ÷ 12 = 7, and 12 × 7 = 84. The missing number is 7."
+  ],
+  "why": "× and ÷ undo each other. 84 ÷ 12 tells how many 12s are in 84.",
+  "say": [
+   "How many 12s make 84?",
+   "84 ÷ 12 is 7."
+  ],
+  "answer": "The missing number is 7.",
+  "pic": {
+   "fp": "yjbbjt",
+   "see": [
+    ["12 × ? = 84 asks: how many 12s make 84? Draw a line from 0 to 84.", {"k": "line", "lo": 0, "hi": 84, "step": 12, "lab": 12}],
+    ["Count in 12s. Draw one jump for each 12 until you land on 84.", {"+": 1, "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"], [36, 48, "12"], [48, 60, "12"], [60, 72, "12"], [72, 84, "12"]]}],
+    ["So count the jumps. Write how many 12s make 84.", [{"k": "line", "lo": 0, "hi": 84, "step": 12, "lab": 12, "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"], [36, 48, "12"], [48, 60, "12"], [60, 72, "12"], [72, 84, "12"]]}, {"k": "eq", "rows": ["12 × ? = 84"]}]]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We decide: which of 9, 13, 21 and 29 are prime?",
+  "steps": [
+   "9 = 3 × 3. It has more than 2 factors. Not prime.",
+   "13 has only the factors 1 and 13. Prime.",
+   "21 = 3 × 7. Not prime.",
+   "29 has only the factors 1 and 29. Prime.",
+   "So circle 13 and 29."
+  ],
+  "why": "A prime number has exactly 2 factors: 1 and itself.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "1 and itself.",
+   "13 and 29 are prime."
+  ],
+  "answer": "13 and 29 are prime numbers.",
+  "pic": {
+   "fp": "1j22jci",
+   "see": [
+    ["Make rows of dots. 9 makes 3 rows of 3. 21 makes 3 rows of 7. Nothing is left over.", [{"k": "arr", "r": 3, "c": 3, "top": "9"}, {"k": "arr", "r": 3, "c": 7, "top": "21"}]],
+    ["Try 13 and 29. Rows of 2, 3 or 5 always leave some over. Only 1 long row works.", [{"k": "tab", "head": ["Dots", "rows of 2", "rows of 3", "rows of 5"], "rows": [["13", "1 left", "1 left", "3 left"], ["29", "1 left", "2 left", "4 left"]], "first": true}, {"k": "arr", "r": 1, "c": 13, "top": "13 in 1 row"}]],
+    ["So circle each number of dots that makes only 1 row.", {"k": "cards", "items": ["9", "13", "21", "29"]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We decide: which of 2, 4, 6 and 9 are common factors of 12 and 18?",
+  "steps": [
+   "Factors of 12: 1, 2, 3, 4, 6, 12.",
+   "Factors of 18: 1, 2, 3, 6, 9, 18.",
+   "4 is only a factor of 12. 9 is only a factor of 18.",
+   "So circle 2 and 6. They are in both lists."
+  ],
+  "why": "A common factor divides both numbers with nothing left over.",
+  "say": [
+   "A common factor is in both lists.",
+   "2 and 6 divide 12.",
+   "2 and 6 divide 18."
+  ],
+  "answer": "2 and 6 are common factors of 12 and 18.",
+  "pic": {
+   "fp": "n6cnwv",
+   "see": [
+    ["12 dots make 1 × 12, 2 × 6 and 3 × 4. The factors of 12 are 1, 2, 3, 4, 6, 12.", [{"k": "arr", "r": 2, "c": 6, "side": "2", "top": "6"}, {"k": "arr", "r": 3, "c": 4, "side": "3", "top": "4"}]],
+    ["18 dots make 1 × 18, 2 × 9 and 3 × 6. The factors of 18 are 1, 2, 3, 6, 9, 18.", [{"k": "arr", "r": 2, "c": 9, "side": "2", "top": "9"}, {"k": "arr", "r": 3, "c": 6, "side": "3", "top": "6"}]],
+    ["So circle each number that is in both lists.", [{"k": "tab", "head": null, "rows": [["12", "1", "2", "3", "4", "6", "12"], ["18", "1", "2", "3", "6", "9", "18"]], "first": true}, {"k": "cards", "items": ["2", "4", "6", "9"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the legs for 3, 5 and 10 dogs, and the rule.",
+  "steps": [
+   "Each dog has 4 legs. Legs = groups of 4.",
+   "3 dogs: 3 × 4 = 12.",
+   "5 dogs: 5 × 4 = 20.",
+   "10 dogs: 10 × 4 = 40.",
+   "So the legs are 12, 20 and 40. The rule is × 4."
+  ],
+  "why": "The rule must work for every number of dogs. Each new dog brings 4 more legs.",
+  "say": [
+   "Each dog has 4 legs.",
+   "We multiply the dogs by 4.",
+   "The rule is times 4."
+  ],
+  "answer": "The missing numbers are 12, 20 and 40. The rule is × 4.",
+  "pic": {
+   "fp": "19dbtzi",
+   "make": [
+    ["Take 1 dog card. Put 4 cubes on it for the legs.", {"k": "grp", "n": 1, "each": 4, "as": "cube", "names": ["1 dog"]}],
+    ["Take 2 dog cards. Put 4 cubes on each card. Count: 4, 8.", {"k": "grp", "n": 2, "each": 4, "as": "cube", "names": "dog"}],
+    ["Take 3 dog cards. Put 4 cubes on the last card too. How many legs now?", {"k": "grp", "n": 3, "each": 4, "as": "cube", "names": "dog", "done": 2}]
+   ],
+   "see": [
+    ["Look at the table. 1 dog has 4 legs. 2 dogs have 8 legs.", {"k": "own", "marks": [["path", "M114,6 H246 V118 H114 Z", "y"], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}],
+    ["Go down from dogs to legs. Find × ? that works for 1 and for 2.", {"k": "own", "marks": [["path", "M114,6 H246 V118 H114 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}],
+    ["3 dogs is 3 groups of 4 legs. Count in fours.", [{"k": "own", "h": 150, "marks": [["path", "M250,6 H314 V118 H250 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}, {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"]], "top": "?", "lab": "3 dogs"}]}]],
+    ["Do the same for 5 dogs and 10 dogs.", [{"k": "own", "h": 150, "marks": [["path", "M318,6 H450 V118 H318 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}, {"k": "bar", "rows": [{"lab": "5 dogs", "n": [5, 4, "4"]}, {"lab": "10 dogs", "n": [10, 4, "4"]}]}]],
+    ["So fill the 3 empty boxes. Then write the rule.", {"k": "own", "marks": [["path", "M250,6 H450 V118 H250 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}]
+   ]
+  },
+  "fill": ["4", "12", "20", "40"],
+  "mid": {"4": [null, "40", "40", "40"]}
+ },
+ "wedo-3": {
+  "goal": "We find: another rule that turns 5 into 15.",
+  "steps": [
+   "Lulwa's rule works: 5 + 10 = 15.",
+   "Try multiplying: 5 × ? = 15.",
+   "Count in fives to 15: 5, 10, 15.",
+   "So 5 × 3 = 15. Another rule is × 3."
+  ],
+  "why": "One pair of numbers can fit more than one rule.",
+  "say": [
+   "5 plus 10 is 15.",
+   "5 times 3 is 15.",
+   "Two rules can fit."
+  ],
+  "answer": "Another rule is × 3, because 5 × 3 = 15.",
+  "pic": {
+   "fp": "ljgfxx",
+   "make": [
+    ["Put out 5 counters. Add 10 more counters. Count them all: 15.", {"k": "arr", "r": 1, "c": 15, "as": "dot", "cuts": [5]}],
+    ["Start again. Put out 1 row of 5 counters.", {"k": "arr", "r": 1, "c": 5, "as": "dot", "side": "5"}],
+    ["Put more rows of 5 under it. Stop at 15 counters. Count your rows.", {"k": "arr", "r": 2, "c": 5, "as": "dot", "side": "? rows"}]
+   ],
+   "see": [
+    ["Look at the machine. 5 goes in. 15 comes out.", {"k": "own", "marks": [["ring", 2, 22, 88, 76], ["ring", 250, 22, 88, 76]]}],
+    ["Check Lulwa's rule. Start at 5. Jump + 10. It lands on 15.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "+ 10", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[5, 15, "+ 10"]], "ring": [15]}]],
+    ["Try groups of 5. Start at 0. Jump 5 each time until you reach 15.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× ?", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [15]}]],
+    ["So count the jumps of 5. Write the new rule: × ?", [{"k": "own", "marks": [["t", 170, 60, "× ?", "r", 30]]}, {"k": "eq", "rows": ["5 × ? = 15"]}]]
+   ]
+  },
+  "fill": ["3", "3"]
+ },
+ "youdo-7": {
+  "goal": "We decide: whose rule turns 6 into 15?",
+  "steps": [
+   "Test Dana: 6 + 9 = 15. This rule works.",
+   "Test Dhiyab: 6 × 2 = 12. Half of 6 is 3.",
+   "12 + 3 = 15. This rule works too.",
+   "So circle Both."
+  ],
+  "why": "One pair of numbers can fit an adding rule and a multiplying rule.",
+  "say": [
+   "6 plus 9 is 15.",
+   "6 times 2.5 is 15.",
+   "Both rules work."
+  ],
+  "answer": "Both are correct: 6 + 9 = 15 and 6 × 2.5 = 15.",
+  "pic": {
+   "fp": "c4ryn3",
+   "make": [
+    ["Dana: put out 6 counters. Add 9 more. Count them all.", {"k": "arr", "r": 1, "c": 15, "as": "dot", "cuts": [6]}],
+    ["Dhiyab: 6 × 2.5 is 6 groups of 2 and a half. First make 6 groups of 2.", {"k": "grp", "n": 6, "each": 2}],
+    ["Each group needs 1 half too. That is 6 halves. Put the halves together. Count everything.", [{"k": "grp", "n": 6, "each": 2}, {"k": "frac", "items": [[6, 2, "6 halves"]], "as": "circle"}]]
+   ],
+   "see": [
+    ["Look at the machine. 6 goes in. 15 must come out.", {"k": "own", "marks": [["ring", 2, 22, 88, 76], ["ring", 250, 22, 88, 76]]}],
+    ["Test Dana's rule. Start at 6. Jump + 9. Look where it lands.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "+ 9", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 6, 10, 15], "jumps": [[6, 15, "+ 9"]]}]],
+    ["Test Dhiyab's rule. Make 6 jumps of 2.5. Look where they land.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× 2.5", "r", 26]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0.0, 2.5, "2.5"], [2.5, 5.0, "2.5"], [5.0, 7.5, "2.5"], [7.5, 10.0, "2.5"], [10.0, 12.5, "2.5"], [12.5, 15.0, "2.5"]]}]],
+    ["So look at both tests. Circle Dana, Dhiyab or Both.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "?", "r", 30]]}, {"k": "cards", "items": [["Dana", "6 + 9"], ["Dhiyab", "6 × 2.5"], "Both"]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 130, "marks": [["t", 170, 60, "+ 9", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 6, 10, 15], "jumps": [[6, 15, "+ 9"]]}],
+    [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× 2.5", "r", 26]]}, {"k": "gk", "p": [["eq", "6 × 2 = 12", 36]]}, {"k": "gk", "p": [["eq", "half of 6 = 3", 36]]}],
+    [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× 2.5", "r", 26]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0.0, 2.5, "2.5"], [2.5, 5.0, "2.5"], [5.0, 7.5, "2.5"], [7.5, 10.0, "2.5"], [10.0, 12.5, "2.5"], [12.5, 15.0, "2.5"]]}],
+    [{"k": "mach", "in": "6", "ops": ["+ 9"], "out": "15"}, {"k": "mach", "in": "6", "ops": ["× 2.5"], "out": "15"}, {"k": "cards", "items": [["Dana", "6 + 9 = 15"], ["Dhiyab", "6 × 2.5 = 15"], "Both"]}]
+   ]
+  }
  }
 }

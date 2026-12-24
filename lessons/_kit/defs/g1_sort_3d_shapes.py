@@ -162,7 +162,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Sorting by color or size. A group with no rule. Formal Venn or Carroll diagrams.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Subtract facts, name a shape, count in 5s, subtract 2-digit numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a cone.</li><li>Faces of a cube: 6.</li><li>Vertices of a square-based pyramid: 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student can not name cube, cuboid, sphere, cylinder, cone and pyramid, or point to a face and a vertex, re-teach with real shapes first (instructional assistant pre-teach: 3 cuboids and a cone, find the odd one out).</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot name cube, cuboid, sphere, cylinder, cone and pyramid, or point to a face and a vertex, re-teach with real shapes first (instructional assistant pre-teach: 3 cuboids and a cone, find the odd one out).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put shapes into groups by a rule</li><li><b>curved surface</b> = a round surface, not flat</li><li><b>odd one out</b> = the one that is different</li></ul>
 <h4>Teacher words</h4><ul><li>“How can you sort these shapes?”</li><li>“Which group does this shape go in? How do you know?”</li><li>“Which shape is the odd one out? Why?”</li><li>“Is there another way to sort them?”</li></ul>
 <h4>Routine</h4><p>Hold it, feel or count, place it, say the rule, check.</p>""",
@@ -172,7 +172,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>The pyramid in 6 or more vertices:</b> “Count: 4 at the bottom and 1 at the top. 5.”</li><li><b>Cube and cuboid in different groups:</b> “Count the faces of both: 6.”</li><li><b>The cube rolls (like a dice):</b> “It tips over. No curved surface, so it does not roll.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real shapes and 2 hoops on every table. Check every student's first ★ problem within 2 minutes. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: odd one out and the curved surface sort, said with the stem. Leave the vertex sort, “make your own rule” and Khadija until one-rule sorting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cube, cuboid, sphere: the sphere is the odd one out, the only one with a curved surface. Shows: sorts by a property and says why.</li><li>The cylinder rolls. Shows: links rolling to a curved surface.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cube, cuboid, sphere: the sphere is the odd one out, the only one with a curved surface. Shows: sorts by a property and says why.</li></ul>
 <h4>Show call</h4><p>Show a cube, a sphere and a cylinder. “Sort these into curved surface and no curved surface. Which is the odd one out, and why?” (The cube: the only one with no curved surface.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ goes in this group because it has ___.” “The ___ is the odd one out because it is the only one that ___.” “I sorted the shapes by ___.”</p><h4>Support</h4><p>Real 3D shapes, 2 hoops or string circles, rule cards, a feely bag.</p>""",

@@ -1,0 +1,32 @@
+/* The Assign panel (assign.js) and its buttons. Colors: handoff/STYLE_GUIDE.md */
+.asg{position:fixed;inset:0;z-index:2147483000;background:rgba(20,16,12,.35);display:grid;place-items:center;padding:14px;color:#1A1614;font:400 16px/1.35 Archivo,"Helvetica Neue",Arial,sans-serif}
+.asg *{box-sizing:border-box}.asg-b{width:min(720px,100%);max-height:100%;display:flex;flex-direction:column;background:#FBF7EF;border:2px solid #1A1614;border-radius:16px;box-shadow:6px 6px 0 #1A1614;overflow:hidden}
+.asg-h{flex:none;display:flex;align-items:center;gap:12px;background:#1A1614;color:#fff;padding:8px 8px 8px 18px}.asg-h b{flex:1;font-size:21px;line-height:1.2}
+.asg-x{width:46px;height:46px;border:0;border-radius:10px;background:none;color:#fff;font-size:22px;cursor:pointer}.asg-x:hover{background:#3B322A}
+.asg-c{padding:16px 18px 18px;overflow:auto}.asg-w{font-size:18px;margin:10px 0}
+.asg-s{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:19px}.asg-g+.asg-s,.asg-all+.asg-s{margin-top:18px}.asg-k{margin-left:auto;font-size:15px;color:#3B322A}
+.asg-n{flex:none;width:32px;height:32px;border-radius:50%;background:#F6C96A;border:1.5px solid #1A1614;display:grid;place-items:center;font:normal 800 17px Archivo,Arial,sans-serif}
+.asg-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.asg-g label{display:flex;align-items:center;gap:12px;min-height:56px;padding:5px 12px;border-radius:12px;border:2px solid #D6CDBD;background:#fff;cursor:pointer;position:relative}
+.asg-g input{position:absolute;opacity:0;width:100%;height:100%;inset:0;margin:0;cursor:pointer}.asg-g label>i{flex:none;width:30px;height:30px;border-radius:8px;border:2px solid #1A1614;background:#fff;display:grid;place-items:center}
+.asg-g label:has(:checked){border-color:#1A1614;background:#FFF4DC}.asg-g label:has(:checked)>i{background:#1A1614}.asg-g label:has(:checked)>i:after{content:"";width:8px;height:15px;border:solid #fff;border-width:0 3.5px 3.5px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.asg-g span b,.asg-all b{display:block;font-size:17px;line-height:1.2}.asg small{display:block;font-size:14px;color:#3B322A}.asg-all{padding:10px 14px;border:2px solid #1A1614;border-radius:12px;background:#FFF4DC}
+.asg-go{display:block;border:0;border-radius:12px;color:#fff;padding:12px 14px;min-height:64px;text-align:center;font:inherit;text-decoration:none;cursor:pointer}.asg-go b{display:block;font-size:19px}.asg-go small{color:#fff}
+.asg-go.see{background:#1F4E8C}.asg-go.goo{background:#2E7D32}.asg-go.frm{background:#5B2A86;grid-column:1/-1}.asg-go:hover{filter:brightness(1.12)}.asg-go:disabled,.asg-go:not([href]):not(button){opacity:.45;cursor:default;filter:none}
+.asg-l{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:8px}.asg-l>*{min-height:44px;display:inline-flex;align-items:center;border:0;background:none;padding:0;font:600 16px Archivo,Arial,sans-serif;color:#1A1614;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.asg-l>:disabled,.asg-l>a:not([href]){opacity:.45;cursor:default}
+.asg :focus-visible,.asg label:has(:focus-visible){outline:3px solid #1565C0;outline-offset:2px}
+.asg-m>*{margin:8px 0 0}.asg-m p{font-size:17px}.asg-m ol{margin:8px 0;padding-left:26px;font-size:17px}.asg-m li{margin:5px 0}.asg-m .bad{color:#B3261E;font-weight:700}
+.asg-open{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:12px;background:#1A1614;color:#FBF7EF;font-weight:700;font-size:17px;text-decoration:none}.asg-os{display:flex;flex-wrap:wrap;gap:8px}.asg-open.lt{background:#fff;color:#1A1614;border:2px solid #1A1614}.asg-u{width:100%;min-height:46px;border:1px solid #D6CDBD;border-radius:10px;padding:0 12px;font:inherit}
+@media (max-width:560px){.asg-g{grid-template-columns:1fr}}
+/* Number Fluency (assign-nf.js): the choices as chips */
+.asg-cs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.asg-nf .asg-s:not(:first-child),.asg-nf+.asg-s{margin-top:16px}.asg-nf .asg-s{margin-bottom:8px}
+.asg-ch{min-height:44px;padding:0 14px;border-radius:10px;border:2px solid #D6CDBD;background:#fff;color:#1A1614;font:600 16px Archivo,Arial,sans-serif;cursor:pointer}.asg-ch:hover{border-color:#1A1614}.asg-ch[aria-pressed=true]{background:#F6C96A;border-color:#1A1614}
+.asg-lb{display:block;font-size:15px;color:#3B322A;margin:8px 0 5px}.asg-r{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.asg select{min-height:46px;max-width:100%;padding:0 10px;border:2px solid #1A1614;border-radius:10px;background:#fff;color:#1A1614;font:600 16px Archivo,Arial,sans-serif}.asg-r select+select{flex:1;min-width:220px}
+.asg-mix{margin-top:8px;max-height:230px;overflow:auto;border:2px solid #D6CDBD;border-radius:12px;background:#fff;padding:6px 12px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.asg-mix>b{grid-column:1/-1;margin:8px 0 2px;font-size:15px}
+.asg-mix label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;cursor:pointer}.asg-mix input{width:24px;height:24px;flex:none;accent-color:#1A1614}@media (max-width:560px){.asg-mix{grid-template-columns:1fr}}
+/* the buttons: on a lesson row, and the fourth part of an assessment's block */
+.ll-lb .ll-gb>.ll-b.ll-asg{background:#1F4E8C;color:#fff;border-color:#1F4E8C;font-weight:700;cursor:pointer}
+button.ab3-p.ab3-assign{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:52px;padding:5px 12px;background:#1F4E8C;color:#fff;border-left:2px solid #1A1614}
+button.ab3-p.ab3-assign:hover{filter:brightness(1.15)}button.ab3-p.ab3-assign:focus-visible{outline:3px solid #F6C96A;outline-offset:-5px}.pc button.ab3-p.ab3-assign{min-height:45px;padding:0 13px}
+.ab3-blk.ab3-4{grid-template-columns:repeat(4,130px)}@media (max-width:700px){.ab3-blk.ab3-4{grid-template-columns:repeat(4,minmax(0,1fr))}}

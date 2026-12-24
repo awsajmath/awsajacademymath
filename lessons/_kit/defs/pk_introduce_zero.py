@@ -5,7 +5,7 @@ guidance, key questions, sentence stems, adult-led learning: Five Little Monkeys
 not zero pictures, a zero hunt, Zero is the Leaves on the Tree) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import frame, side, stack, caption, line_of, numcard, numcards, fiveframe, INK
-from defs._pk_b3 import V, opts, shape, dish, fishbowl, tree, fist, hoops_txt, arrow, dotcard
+from defs._pk_b3 import V, opts, shape, dish, fishbowl, tree, fist, sort_loose, arrow, dotcard
 
 L = dict(
     id="PK_Introduce_zero", warm_h=30, check_h=46,
@@ -39,14 +39,14 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Count back: 3, 2, 1, 0.", svg=stack(*[side(fiveframe(n, "counter", s=56), numcard(n, w=60, h=70, fs=48), gap=24) for n in (3, 2, 1, 0)], gap=12),
-             a="0 monkeys left. “There are zero monkeys.”",
+             a="3, 2, 1, 0: 0 counters left. “There are zero counters.”",
              notes="Sing Five Little Monkeys from 3. Children act the monkeys. Take 1 counter off the five frame each verse. "
-                   "Hold up the numeral each time. At the end ASK: 'How many monkeys now?' All say: 'Zero. There are zero monkeys.'"),
+                   "Hold up the numeral each time. At the end ASK: 'How many counters now?' All say: 'Zero. There are zero counters.'"),
         dict(prompt="Count the dates on each plate. Find zero.", svg=side(dish(3, W=260, H=150), dish(0, W=260, H=150), gap=40),
              a="The empty plate is zero dates. The other plate has 3.",
              notes="Put 3 real dates (or counters) on a plate. Eat or take them one by one: '2, 1, 0. All gone.' "
                    "ASK: 'How many dates?' All say: 'There are zero dates.'"),
-        dict(prompt="Sort: zero or not zero.", svg=hoops_txt(("0", "not 0"), inside=((fiveframe(0, s=36), dish(0, W=110, H=70)), (dotcard(3, s=70), fishbowl(2, 80))), w=270, h=160),
+        dict(prompt="Sort: zero or not zero.", svg=sort_loose(("0", "not 0"), (fiveframe(0, s=28), dotcard(3, s=80), dish(0, W=126, H=80), fishbowl(2, 90))),
              a="0: the empty five frame and the empty plate. Not 0: the 3 dots and the 2 fish.",
              notes="Show picture cards. A child names one and puts it in a hoop. ASK: 'Is it zero? How do you know?' "
                    "Frame: 'I know it is zero because there are none.' / 'It is not zero because I can see ___.'"),
@@ -133,7 +133,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="We count back to zero.",
         steps=["Start with 3 counters.", "Take 1 away. Say 2.", "Take 1 away. Say 1.", "Take 1 away. Say 0."],
         tools=[{"k": "tenframe", "count": 3}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 3}],
-        point="Zero comes after 1 when we count back: the last monkey goes, so none are left.", say="“How many monkeys now? How do you know?”", student="“There are zero monkeys.”",
+        point="Zero comes after 1 when we count back: the last counter goes, so none are left.", say="“How many counters now? How do you know?”", student="“There are zero counters.”",
         ell="Children act the monkeys and sit down.", tier2="Take real counters off the five frame.",
         watch="Stopping at 1. Response: “Take the last one. 1 less than 1 is none: zero.”"),
     _gd(intro="We find zero dates.",
@@ -221,7 +221,7 @@ _add26(L, {
     ],
     "wedo": [
         _S(["Put 3 counters on a five frame.", "Take 1 off each verse: 2, 1, 0.", "Hold up the numeral each time."], ["Point to each five frame.", "Count the counters: 3, 2, 1, 0."],
-           "“3, 2, 1, zero. There are zero monkeys.”", [_TF(3), {"k": "numbertrack", "from": 0, "to": 5, "marker": 3}]),
+           "“3, 2, 1, zero. There are zero counters.”", [_TF(3), {"k": "numbertrack", "from": 0, "to": 5, "marker": 3}]),
         _S(["Put 3 real dates on a plate.", "Take them one by one: 2, 1, 0."], ["Count the dates on each plate: 3 and none.", "Put the 0 card by the empty plate."],
            "“All gone. There are zero dates.”", [{"k": "counters", "n": 3, "color": "red"}, _TF(0)]),
         _S(["Make 2 hoops: 0 and not 0.", "Hold up each card. Can you see any?", "Put it in a hoop."], ["Point to each picture.", "Say “zero” or “not zero”."],
@@ -317,7 +317,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to zero.', correct_when='Points to The tree with no apples. “There are zero apples.”', tool={'k': 'countmat', 'n': 0, 'kind': 'apple', 'layout': 'scatter'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[0, 1, 2], answer=0, correct_when='Shows 0 (the 0 card): 0 monkeys left. “There are zero monkeys.”', tool={'k': 'numbertrack', 'from': 5, 'to': 0, 'marker': 3}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[0, 1, 2], answer=0, correct_when='Shows 0 (the 0 card): 3, 2, 1, 0: 0 counters left. “There are zero counters.”', tool={'k': 'numbertrack', 'from': 5, 'to': 0, 'marker': 3}),
         dict(mode='point', prompt='Point to zero.', correct_when='Points to The empty plate is zero dates. The other plate has 3.', tool={'k': 'tenframe', 'count': 0, 'five': True}),
         dict(mode='sort', prompt='Put each one in its group.', groups={'0': ['empty five frame', 'empty plate'], 'Not 0': ['3 dots', '2 fish']}, correct_when='Moves or points each one to its group: 0: empty five frame, empty plate; Not 0: 3 dots, 2 fish', tool={'k': 'tenframe', 'count': 0, 'five': True}),
     ],

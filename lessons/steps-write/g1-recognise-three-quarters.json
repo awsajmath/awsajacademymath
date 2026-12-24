@@ -16,7 +16,8 @@
    "It is 3 over 4."
   ],
   "answer": "Color 3 of the 4 parts; the fraction is 3/4.",
-  "note": "Answer key is empty; the answer (color 3, write 3 over 4) is taken from the guide."
+  "note": "Answer key is empty; the answer (color 3, write 3 over 4) is taken from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 112, 56, "1", "k", 25], ["t", 112, 112, "2", "k", 25], ["t", 56, 112, "3", "k", 25], ["t", 56, 56, "4", "k", 25]], "h": 300}, {"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "own", "marks": [["t", 112, 56, "1", "k", 25], ["t", 112, 112, "2", "k", 25], ["t", 56, 112, "3", "k", 25], ["t", 56, 56, "4", "k", 25]], "h": 300}, [{"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "gk", "p": [["eq", "?/4", 60]]}], [{"k": "frac", "as": "circle", "items": [[3, 4, "", "b"]]}, {"k": "gk", "p": [["eq", "{b:3/4}", 60]]}]]
  },
  "exit-1": {
   "goal": "We find: how much is not shaded.",
@@ -24,8 +25,7 @@
    "Count all the equal parts: 4.",
    "3 parts are shaded.",
    "Count the parts not shaded: 1.",
-   "1 of 4 equal parts is one fourth.",
-   "So circle a), one fourth."
+   "So 1 of 4 equal parts is one fourth. Circle a."
   ],
   "why": "3 of the 4 equal parts are shaded, so 1 part is left: one fourth.",
   "say": [
@@ -34,7 +34,21 @@
    "1 fourth is not shaded.",
    "I circle a."
   ],
-  "answer": "One fourth is not shaded."
+  "answer": "a) One fourth is not shaded.",
+  "pic": {
+   "fp": "pdl096",
+   "make": [
+    ["Fold a paper circle into 4 equal parts. Color 3 parts.", {"k": "frac", "items": [[3, 4]], "as": "circle"}],
+    ["Point to the part with no color. What part of the circle is it?", [{"k": "frac", "items": [[3, 4]], "as": "circle"}, {"k": "cards", "items": ["a) one fourth", "b) three fourths", "c) one whole"]}]]
+   ],
+   "see": [
+    ["Look at the circle. How many equal parts?", {"k": "own", "marks": [["t", 100, 48, "?", "b", 30], ["t", 100, 100, "?", "b", 30], ["t", 48, 100, "?", "b", 30], ["t", 48, 48, "?", "b", 30]]}],
+    ["There are 4 equal parts.", {"k": "own", "marks": [["t", 100, 48, "1", "b", 30], ["t", 100, 100, "2", "b", 30], ["t", 48, 100, "3", "b", 30], ["t", 48, 48, "4", "b", 30]]}],
+    ["3 parts are shaded. How many parts are not shaded?", [{"k": "own", "marks": [["t", 48, 48, "?", "b", 30]], "h": 230}, {"k": "eq", "rows": ["? of 4 parts not shaded"]}]],
+    ["1 part is not shaded.", [{"k": "own", "marks": [["t", 48, 48, "1", "b", 30]], "h": 230}, {"k": "eq", "rows": ["1 of 4 parts not shaded"]}]],
+    ["So how much is not shaded? Circle a, b or c.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["a) one fourth", "b) three fourths", "c) one whole"]}]]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: how many equal parts the whole has, and how many are shaded.",
@@ -137,8 +151,7 @@
   "steps": [
    "Count the equal parts: 4.",
    "Count the shaded parts: 3.",
-   "3 of 4 equal parts is three fourths.",
-   "So circle three fourths."
+   "So 3 of 4 equal parts is three fourths. Circle three fourths."
   ],
   "why": "3 of the 4 equal parts are shaded, so it is three fourths, not one fourth.",
   "say": [
@@ -146,7 +159,23 @@
    "are shaded.",
    "I circle 3 fourths."
   ],
-  "answer": "Three fourths is shaded."
+  "answer": "Three fourths is shaded.",
+  "pic": {
+   "fp": "j3t4g4",
+   "make": [
+    ["Fold a paper square in half, then in half again. Open it.", {"k": "frac", "items": [[0, 4]], "as": "square"}],
+    ["How many equal parts? Lay the parts on top to check.", [{"k": "frac", "items": [[0, 4]], "as": "square"}, {"k": "eq", "rows": ["? equal parts"]}]],
+    ["There are 4 equal parts. Color 1: one fourth.", [{"k": "frac", "items": [[1, 4]], "as": "square"}, {"k": "eq", "rows": ["4 equal parts"]}]],
+    ["Color more until it matches the card. How many fourths?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["one fourth", "three fourths"]}]]
+   ],
+   "see": [
+    ["Look at the square. How many equal parts?", {"k": "own", "marks": [["t", 46, 46, "?", "b", 30], ["t", 131, 46, "?", "b", 30], ["t", 131, 131, "?", "b", 30], ["t", 46, 131, "?", "b", 30]]}],
+    ["There are 4 equal parts.", {"k": "own", "marks": [["t", 46, 46, "1", "b", 30], ["t", 131, 46, "2", "b", 30], ["t", 131, 131, "3", "b", 30], ["t", 46, 131, "4", "b", 30]]}],
+    ["Now count only the shaded parts. How many?", [{"k": "own", "h": 250}, {"k": "eq", "rows": ["? of 4 equal parts"]}]],
+    ["3 parts are shaded.", [{"k": "own", "marks": [["t", 46, 46, "1", "b", 30], ["t", 131, 46, "2", "b", 30], ["t", 131, 131, "3", "b", 30]], "h": 250}, {"k": "eq", "rows": ["3 of 4 equal parts"]}]],
+    ["So which words fit? Circle them.", [{"k": "own", "h": 250}, {"k": "cards", "items": ["one fourth", "three fourths"]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: three fourths of the bar, and color it.",
@@ -185,8 +214,8 @@
   "goal": "We find: how many of the 4 cubes are red.",
   "steps": [
    "Count all the cubes: 4.",
-   "Count the red cubes: 3.",
-   "Write 3.",
+   "1 cube is blue. The others are red.",
+   "Count the red cubes.",
    "So 3 of the 4 cubes are red: three fourths."
   ],
   "why": "3 of the 4 cubes are red, so three fourths of the cubes are red.",
@@ -194,7 +223,23 @@
    "3 of 4 cubes are red.",
    "That is 3 fourths."
   ],
-  "answer": "3 of the 4 cubes are red."
+  "answer": "3 of the 4 cubes are red.",
+  "pic": {
+   "fp": "12yebxs",
+   "make": [
+    ["Take red and blue cubes. Make this row.", {"k": "own"}],
+    ["Touch each cube. How many cubes in all?", [{"k": "own"}, {"k": "eq", "rows": ["? cubes in all"]}]],
+    ["There are 4 cubes in all.", [{"k": "own"}, {"k": "eq", "rows": ["4 cubes in all"]}]],
+    ["Now touch only the red cubes. How many are red?", [{"k": "own", "marks": [["path", "M0 0H248V88H0Z", "o"]], "crop": [-8, -8, 344, 104]}, {"k": "eq", "rows": ["? red cubes"]}]]
+   ],
+   "see": [
+    ["Look at the row of cubes.", {"k": "own"}],
+    ["Read the sentence. It says 4 cubes. Point to all 4.", {"k": "own", "marks": [["t", 44, 44, "1", "w", 34], ["t", 124, 44, "2", "w", 34], ["t", 204, 44, "3", "w", 34], ["t", 284, 44, "4", "w", 34]]}],
+    ["Now point to the red cubes only. Count them.", {"k": "own", "marks": [["t", 44, 44, "1", "w", 34], ["t", 124, 44, "?", "w", 34], ["t", 204, 44, "?", "w", 34]]}],
+    ["So write how many are red.", [{"k": "own"}, {"k": "eq", "rows": ["? of the 4 cubes are red"]}]]
+   ]
+  },
+  "fill": ["3"]
  },
  "youdo-0": {
   "goal": "We find: how many fourths are shaded.",
@@ -358,5 +403,70 @@
    "A cube has 6 faces."
   ],
   "answer": "A cube has 6 faces."
+ },
+ "warm-3": {
+  "goal": "We find: 2, 4, 6, 8, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "8 and 2 more is 10.",
+   "So the missing number is 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing number is 10."
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 34.",
+  "steps": [
+   "34 is 3 tens and 4 ones.",
+   "10 more is 1 more ten: 4 tens.",
+   "The ones stay the same: 4.",
+   "So 10 more than 34 is 44."
+  ],
+  "why": "10 more changes only the tens digit.",
+  "say": [
+   "10 more is 1 more ten.",
+   "34, 44."
+  ],
+  "answer": "10 more than 34 is 44."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Noor right that this is three fourths?",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "1 of 4 is one fourth, not three fourths.",
+   "So circle False. It is one fourth."
+  ],
+  "why": "Only 1 of the 4 parts is shaded, so it is one fourth.",
+  "say": [
+   "I count the shaded parts.",
+   "1 is shaded: 1 fourth.",
+   "I circle False."
+  ],
+  "answer": "False: one fourth is shaded, not three fourths."
+ },
+ "youdo-9": {
+  "goal": "We find: how many of the 4 cubes are green.",
+  "steps": [
+   "Count all the cubes: 4.",
+   "1 cube is blue. The others are green.",
+   "Count the green cubes.",
+   "So 3 of the 4 cubes are green: three fourths."
+  ],
+  "why": "3 of the 4 cubes are green, so three fourths of the cubes are green.",
+  "say": [
+   "3 of 4 cubes are green.",
+   "That is 3 fourths."
+  ],
+  "answer": "3 of the 4 cubes are green.",
+  "pic": {"fp": "gvsy3z", "make": [["Take green and blue cubes. Make this row.", {"k": "own"}], ["Touch each cube. How many cubes in all?", [{"k": "own"}, {"k": "eq", "rows": ["? cubes in all"]}]], ["There are 4 cubes in all.", [{"k": "own"}, {"k": "eq", "rows": ["4 cubes in all"]}]], ["Now touch only the green cubes. How many are green?", [{"k": "own", "marks": [["path", "M0 0H88V88H0Z", "o"], ["path", "M160 0H328V88H160Z", "o"]], "crop": [-8, -8, 344, 104]}, {"k": "eq", "rows": ["? green cubes"]}]]], "see": [["Look at the row of cubes.", {"k": "own"}], ["Read the sentence. It says 4 cubes. Point to all 4.", {"k": "own", "marks": [["t", 44, 44, "1", "w", 34], ["t", 124, 44, "2", "w", 34], ["t", 204, 44, "3", "w", 34], ["t", 284, 44, "4", "w", 34]]}], ["Now point to the green cubes only. Count them.", {"k": "own", "marks": [["t", 44, 44, "1", "w", 34], ["t", 204, 44, "?", "w", 34], ["t", 284, 44, "?", "w", 34]]}], ["So write how many are green.", [{"k": "own"}, {"k": "eq", "rows": ["? of the 4 cubes are green"]}]]]},
+  "fill": [
+   "3"
+  ]
  }
 }

@@ -93,7 +93,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Stops before the pile is empty:</b> “Keep sharing until none are left.”", "<b>Hides the left over one:</b> “Sometimes there is one left over. That is OK.”"],
     youdo="Read each prompt aloud. Counters, teddies and paper plates on the tables: share real counters, then draw.",
     skip="Protect: share between 2, count each plate. Leave 4 teddies (★★) and left over (★★★) until sharing between 2 is secure.",
-    exit_items=["“Share 8 objects equally between 2. How many each?” (4 each, 8 in all)", "“Share 7 between 2. Any left over?” (3 each, 1 left over)"],
+    exit_items=["“Share 8 objects equally between 2. How many each?” (4 each, 8 in all)"],
     show_call="Give a child 6 objects and 2 teddies: “Share these equally. How many does each teddy get?”",
     stems="“There are ___ in each.” “There are ___ in all.” “There is ___ left over.”",
     support="Cross out each one as you share it. Start with 4 between 2.")
@@ -162,7 +162,7 @@ attach(L,
     ],
     exit=[
         _gd(intro="Share 8 cookies between 2 teddies.",
-            steps=["Share one at a time.", "Draw them on the plates.", "Count each: 4.", "Then share 7 between 2."],
+            steps=["Share one at a time.", "Draw them on the plates.", "Count each: 4."],
             tools=EG(2, 4, "cookies"),
             point="Share equally and count each group; notice a left over.", reveals="Draws 4 and 4; says 3 each, 1 left over for 7.",
             ell="Frame: “There are ___ in each.”", tier2="Allow real counters.",
@@ -242,12 +242,12 @@ L["warm4_guides"] = [
         watch="Saying 1. Response: “Count all the apples now.”", tools=[{"k": "tenframe", "count": 4, "count2": 1}, {"k": "objects", "items": [{"kind": "apple", "n": 4}, {"kind": "apple", "n": 1, "color": "green"}]}],
         support=_S(["Put 4 real apples down. Add 1 more.", "Count them all: 1 to 5."], ["Point to the 4 apples, then the 1 more.", "Count on: 5."],
                    "“1 more came, so now there are 5.”", [{"k": "tenframe", "count": 4, "count2": 1}])),
-    _gd(intro="In this box we find the shorter tower.", steps=["Look at the 3 towers.", "Check the bottoms line up.", "Circle the one that stops first: purple."],
-        point="Line up the bottoms. The shorter tower does not go up as far.", ell="Frame: “The purple tower is shorter.”", tier2="Build the towers with real cubes: 5, 2, 6.",
-        watch="Circling the tallest. Response: “Shorter means not as tall.”",
+    _gd(intro="In this box we find the shortest tower.", steps=["Look at the 3 towers.", "Check the bottoms line up.", "Circle the one that stops first: purple."],
+        point="Line up the bottoms. The shortest tower stops first.", ell="Frame: “The purple tower is the shortest.”", tier2="Build the towers with real cubes: 5, 2, 6.",
+        watch="Circling the tallest. Response: “The shortest is not as tall as the others.”",
         tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "orange", "len": 5, "color": "orange"}, {"name": "purple", "len": 2, "color": "purple"}, {"name": "blue", "len": 6, "color": "blue"}]}],
         support=_S(["Build towers of 5, 2 and 6 cubes on the table.", "Stand them side by side. Which stops first?"], ["Draw a line across the top of the purple tower.", "The others go above it."],
-                   "“Bottoms together. This one stops first, so it is shorter.”",
+                   "“Bottoms together. This one stops first, so it is the shortest.”",
                    [{"k": "unitmeasure", "mode": "height", "items": [{"name": "orange", "len": 5, "color": "orange"}, {"name": "purple", "len": 2, "color": "purple"}, {"name": "blue", "len": 6, "color": "blue"}]}])),
 ]
 
@@ -290,7 +290,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many counters on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'tenframe', 'count': 6}),
         dict(mode='point', prompt='Point to the 2 shapes the cut makes.', correct_when='Points to the 2 triangles', tool={'k': 'shapes2d', 'shapes': ['square', 'triangle', 'triangle'], 'show': ['sides']}),
         dict(mode='hold_up', card='fingers', prompt='Show how many apples on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 apples', tool={'k': 'tenframe', 'count': 4, 'count2': 1}),
-        dict(mode='point', prompt='Point to the shorter tower.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the purple tower (in the middle)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'orange', 'len': 5, 'color': 'orange'}, {'name': 'purple', 'len': 2, 'color': 'purple'}, {'name': 'blue', 'len': 6, 'color': 'blue'}]}),
+        dict(mode='point', prompt='Point to the shortest tower.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the purple tower (in the middle)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'orange', 'len': 5, 'color': 'orange'}, {'name': 'purple', 'len': 2, 'color': 'purple'}, {'name': 'blue', 'len': 6, 'color': 'blue'}]}),
     ],
     "prereq": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it fair?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): yes (2 and 2)', tool={'k': 'matchline', 'a': 2, 'b': 2, 'kind_a': 'apple', 'kind_b': 'apple'}),

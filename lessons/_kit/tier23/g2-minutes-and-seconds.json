@@ -4,7 +4,7 @@
   "e5615c4035": "Smaller: 2 × 10 = 20 first (2 tens). Then 6 tens.",
   "6b3727e75e": "Say it first: the class counts in 5s from 30 to 50 on the clock. Then says the next.",
   "d967d2a754": "Give the first step: 60 + 10 = 70 is written. Student adds the 7 ones.",
-  "ec6e4ec6bb": "Give the fact: day is 12 hours, night is 12 hours, is written. Student does 12 + 12.",
+  "b89d5fd787": "Give the fact: day is 12 hours, night is 12 hours, is written. Student does 12 + 12.",
   "565b1ddc05": "Smaller: count in 10s to 30 first, then on to 60.",
   "662ab5c4cf": "Prerequisite first: 6 + 6 = 12. Then say it as tens: 6 tens + 6 tens.",
   "4b07beb9a6": "Act it out: clap once, then clap while counting to 60. Ask, which was shorter?",
@@ -25,6 +25,9 @@
   "ec4c58f519": "Prerequisite first: 6 + 6 = 12, so 6 tens + 6 tens = 12 tens.",
   "a3bf7f427b": "Choice of 2: show only b and one wrong answer. Give 100 = 60 + 40 first.",
   "68aa275d5d": "Give the first step: 1 minute 34 seconds = 94 seconds is written. Student compares 89 and 94.",
-  "a3fe44e7d1": "Act it out: one child runs for 5 seconds, one for 10. Ask, who finished first?"
+  "a3fe44e7d1": "Act it out: one child runs for 5 seconds, one for 10. Ask, who finished first?",
+  "66985c1f76": "Fewer: compare Noor and Khalid only, 8 and 50. Then place Maryam.",
+  "b2dc32821b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "90b332e828": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

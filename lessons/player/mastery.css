@@ -1,0 +1,86 @@
+/* Mastery Practice (Tim, 23 Dec): the anchor charts, the "Finish it" steps and the printed pages. Used by the lesson's
+   slides (player/mastery.js) and by its paper (lessons/mastery/). Look: handoff/mastery-practice/. */
+@font-face{font-family:Andika;src:url('../player/fonts/andika-latin-400-normal.woff');font-weight:400}
+@font-face{font-family:Andika;src:url('../player/fonts/andika-latin-700-normal.woff');font-weight:700}
+@font-face{font-family:Lexend;src:url('../player/fonts/lexend-latin-400-normal.woff');font-weight:400}
+@font-face{font-family:Lexend;src:url('../player/fonts/lexend-latin-700-normal.woff');font-weight:700}
+.ms{--navy:#14325C;font-family:Andika,sans-serif;color:#111}
+.ms .sfrac,.msp .sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}
+.ms .sfrac>.fn,.ms .sfrac>.fd,.msp .sfrac>.fn,.msp .sfrac>.fd{display:block;padding:0 .12em}.ms .sfrac>.fd,.msp .sfrac>.fd{border-top:.07em solid currentColor}
+.ms-y,.ms-b,.ms-o{border-radius:1mm;padding:0 .8mm;font-weight:700;line-height:1.15;display:inline-block}
+.ms-y{background:#FFE45C}.ms-b{background:#CFE3FA;color:#0D47A1}.ms-o{background:#FFDDBD;color:#8A3B00}
+.ms-r{color:#C0392B;font-weight:700}.ms-g{color:#2E7D32;font-weight:700}
+/* the anchor chart, in mm: 188 mm wide on paper, zoomed on the slide */
+.ms-chart{position:relative;width:188mm;box-sizing:border-box;border:2px solid #14325C;background:#F3F7FC;padding:2.2mm 2.6mm;font:400 11.5pt/1.5 Andika,sans-serif;color:#111;text-align:left}
+.ms-ah{display:flex;align-items:center;gap:3mm;font:700 14pt/1.3 Lexend,sans-serif;color:#14325C}
+.ms-ah small{font:700 8.5pt/1.3 Lexend,sans-serif;letter-spacing:.05em;background:#14325C;color:#fff;border-radius:1mm;padding:.6mm 2mm}
+.ms-ex{font:700 14pt/1.35 Andika,sans-serif;margin-top:1.2mm}.ms-exl{font:700 9pt Lexend,sans-serif;color:#555;letter-spacing:.04em;text-transform:uppercase;margin-right:1mm}
+.ms-chart.in .ms-ex{position:absolute;right:3mm;top:1mm;margin:0}.ms-dg{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm;margin-top:1.8mm}
+.ms-chart.in .ms-dg{margin-top:3.2mm}.ms-chart.in:has(.ms-ex .sfrac) .ms-dg{margin-top:5.6mm}
+.ms-dg>div{background:#fff;border:1.2px solid #9DB4D3;border-radius:1.5mm;padding:1.8mm 2mm;display:flex;flex-direction:column}
+.ms-dg h4{margin:0;font:700 12.5pt/7mm Lexend,sans-serif;display:flex;gap:2mm;align-items:center}
+.ms-dg h4 i{flex:none;width:7mm;height:7mm;border-radius:50%;background:#F6C96A;font:700 11.5pt/7mm Lexend,sans-serif;text-align:center}
+.ms-dg p{margin:1mm 0 1.5mm}.ms-dg p .sfrac,.ms-wo .sfrac{font-size:10pt;font-weight:700}
+.ms-dg svg{width:100%;height:auto;margin-top:auto;display:block;overflow:visible}
+.ms-wo{display:flex;gap:4mm;margin-top:1.8mm;line-height:1.35}.ms-wo>div{flex:1;border-radius:1.5mm;padding:1.2mm 2.4mm}
+.ms-wo .x{background:#FDE9E7;border-left:4px solid #C0392B}.ms-wo .s{background:#E7F3E8;border-left:4px solid #2E7D32}
+/* the check marks and the blank lines */
+.ms-ck{display:grid;gap:.45em;margin:.45em 0 0;font-weight:400}.ms-ck>div{display:flex;gap:.5em;align-items:center}
+.ms-ck i{flex:none;box-sizing:border-box;width:1.3em;height:1.3em;border:.09em solid #111;border-radius:.2em;background:#fff;color:#fff;font:700 1em/1.15em Lexend,sans-serif;text-align:center}
+.ms-ck .d{color:#0D47A1}.ms-ck .d i{background:#2E7D32;border-color:#2E7D32}
+.ms-ln{display:inline-block;min-width:2.6em;border-bottom:.09em solid #111;height:1.25em;line-height:1.25em;vertical-align:-.2em;text-align:center}
+.ms-ln.w{min-width:5.5em}.ms-ln.f{color:#B3261E;font-weight:700;height:auto;padding:0 .3em}
+/* "Write <, > or =." over a comparison */
+.ms-ask{display:block;font-size:.62em;font-weight:600;line-height:1.3;margin-bottom:.3em}
+
+/* ---------- slides ---------- */
+section .ms-cw{position:absolute;left:0;right:0;top:122px;bottom:10px;display:flex;align-items:center;justify-content:center}
+section .ms-cw>.ms-chart{flex:none}
+section .ms-two{position:absolute;left:50px;right:50px;top:124px;bottom:24px;display:grid;grid-template-columns:1fr 1fr;border:4px solid #1F4E8C;background:#fff}
+section .ms-two>div{position:relative;padding:26px 30px;min-width:0}section .ms-two>.ms-l{background:#FFFDF3;border-right:4px solid #1F4E8C;padding-left:106px}
+section .ms-two>.ms-l>.badge{position:absolute;left:28px;top:28px}
+section .ms-two .prompt{margin:0;text-align:left;min-height:0;font-size:58px;line-height:1.25}section .ms-two .prompt.q{font-size:42px;line-height:1.35}
+section .ms-two .prompt .sfrac{font-size:.92em}
+section .ms-two .ms-ck{font-size:42px;line-height:1.2;margin-top:.7em;gap:.6em}
+section .ms-two .wk small{position:absolute;left:22px;top:12px;font:400 24px Andika,sans-serif;color:#555}
+section .ms-two .wk svg{position:absolute;inset:60px 30px 20px;width:calc(100% - 60px);height:calc(100% - 80px)}
+/* a problem with its own picture: the picture fills the space under the words */
+section .ms-art{margin:26px auto 0;text-align:center}section .ms-art svg{height:500px;max-width:1300px}
+section .ms-kp{display:none}section:has(>.answer:not([hidden])) .ms-art:has(.ms-kp)>svg{display:none}section:has(>.answer:not([hidden])) .ms-kp{display:inline}
+section .ms-art .ms-kp:first-child svg{height:400px}
+section .ms-tag{position:absolute;right:20px;top:14px;font:700 24px Lexend,sans-serif;color:#14325C}
+
+/* ---------- paper: A4, front and back for each type ---------- */
+body.msview{margin:0;background:#fff}
+.page.msp{position:relative;font-family:Andika,sans-serif;color:#111;-webkit-print-color-adjust:exact;print-color-adjust:exact;width:210mm;height:296.5mm;box-sizing:border-box;padding:9mm 11mm 7mm;display:flex;flex-direction:column;overflow:hidden;break-after:page;background:#fff}
+.page.msp:last-child{break-after:auto}
+.ms-pn{position:absolute;right:11mm;top:5mm;width:12mm;height:12mm;border-radius:50%;background:#2b6cb0;color:#fff;font:700 17pt/12mm Lexend,sans-serif;text-align:center}
+.ms-nd{display:flex;justify-content:space-between;font-size:10.5pt;padding-right:16mm;margin:3mm 0 1.5mm}.ms-nd span{display:inline-block;border-bottom:1px solid #111}
+.ms-tt{font:700 16pt/1.25 Lexend,sans-serif;text-align:center}.ms-tt small{display:block;font:400 9.5pt Andika,sans-serif;color:#555}
+.ms-bar{background:#14325C;color:#fff;font:700 13pt/1.3 Lexend,sans-serif;padding:1.6mm 3.5mm;margin:2mm 0}.ms-bar.x{background:#444}.ms-bar span{font:400 10pt Andika,sans-serif;margin-left:3mm}
+.ms-sh{font:700 12.5pt Lexend,sans-serif;color:#14325C;margin:2.6mm 0 2mm}.ms-sh small{font:400 11pt Andika,sans-serif;color:#333;margin-left:2mm}
+.ms-pg{flex:1 1 0;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);border:1px solid #1f4e8c}
+.ms-c{position:relative;border:.5px solid #1f4e8c;padding:3.5mm;display:flex;gap:4mm;min-height:0;min-width:0}.ms-c.h{background:#FFFDF3}
+.ms-n{flex:none;width:10mm;height:10mm;border-radius:50%;background:#1f4e8c;color:#fff;font:700 14pt/10mm Lexend,sans-serif;text-align:center}
+.ms-c .bd{flex:1;min-width:0}.ms-c .pr{font:700 24pt/1.25 Andika,sans-serif}.ms-c .pr.q{font-size:14pt;line-height:1.45}.ms-c.h .pr{font-size:17pt}.ms-c.h .pr.q{font-size:13pt;line-height:1.4}
+.ms-c .pr.q .sfrac{font-size:.86em}.ms-c .ms-ck{font-size:13pt;line-height:1.2}.ms-c .ms-ck .sfrac{font-size:.92em}
+.ms-c.wk small{position:absolute;left:3mm;top:2mm;font:400 10.5pt Andika,sans-serif;color:#555}.ms-c.wk{align-items:center;justify-content:center}.ms-c.wk svg{height:86%;max-width:88%;margin-top:3mm}
+.msp.gk .ms-c .pr{font-size:30pt}.msp.gk .ms-c .pr.q{font-size:18pt}.msp.gk .ms-c.h .pr{font-size:22pt}.msp.gk .ms-c.h .pr.q{font-size:15.5pt}.msp.gk .ms-c .ms-ck{font-size:15pt}
+.msp.g1 .ms-c .pr{font-size:27pt}.msp.g1 .ms-c .pr.q{font-size:16pt}.msp.g1 .ms-c.h .pr{font-size:19pt}.msp.g1 .ms-c.h .pr.q{font-size:14pt}.msp.g1 .ms-c .ms-ck{font-size:14pt}
+.ms-ft{font-size:7.5pt;color:#777;padding-top:1.5mm}
+.ms-cut{border-top:2px dashed #777;text-align:center;font-size:9pt;color:#777;margin:7mm 0 5mm}
+.ms-self{font-size:12pt;margin-top:2mm}.ms-self span{margin-right:10mm}.ms-self i{display:inline-block;width:5.5mm;height:5.5mm;border:1.2px solid #111;vertical-align:-1mm;margin-right:2mm}
+.ms-half{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+.ms-key{color:#B3261E;font:700 13pt/1.4 Andika,sans-serif;margin-top:3mm}.ms-key b{font-size:17pt}.ms-key ol{margin:1mm 0 0;padding-left:6mm;font-weight:400}.ms-key .sfrac{font-size:.9em}
+.ms-kt{position:absolute;left:11mm;top:3mm;font:700 9.5pt Lexend,sans-serif;color:#B3261E;letter-spacing:.04em}
+@media screen{body.msview{background:#888}body.msview .page.msp{margin:6mm auto;box-shadow:0 1px 6px rgba(0,0,0,.4)}}
+@media print{.ms-top{display:none!important}}
+@page{size:A4;margin:0}
+/* Show answer in the PDF view: at the foot of the problem, so the problem does not move (magic.js) */
+.ms-c .mg-note{position:absolute;left:4mm;right:16mm;bottom:3mm;text-align:left}
+/* the answer key: the answers written in the steps take more room, so its steps are a little smaller */
+.msp:has(.ms-kt) .ms-c.h .ms-ck{font-size:11pt;line-height:1.12}
+
+.ms-art{text-align:center;margin:2.5mm 0 0 -11mm}.ms-c .ms-art svg{height:46mm;max-width:100%}.ms-c .ms-art.big svg{height:66mm}
+.ms-c.wk .ms-key{margin-top:1mm}.ms-c.wk:has(>.ms-key)>svg{height:66%}.ms-half .ms-c .ms-art svg{height:38mm}.ms-half .ms-c .ms-art.big svg{height:46mm}.msp.iskey .ms-c .ms-art svg,.msp.iskey .ms-c .ms-art.big svg{height:20mm}
+.msp.iskey.gk .ms-c .ms-key b{font-size:15pt}.msp.iskey.gk .ms-c .ms-key ol{font-size:12pt}

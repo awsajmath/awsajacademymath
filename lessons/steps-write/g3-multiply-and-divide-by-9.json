@@ -52,7 +52,7 @@
   "goal": "We find: the time 30 minutes after 4:15.",
   "steps": [
    "Start at 4:15.",
-   "30 minutes: the minute hand goes half way round.",
+   "30 minutes: the minute hand goes half way around.",
    "15 + 30 = 45 minutes. The hour is still 4.",
    "So 30 minutes after 4:15 is 4:45."
   ],
@@ -62,7 +62,8 @@
    "15 + 30 = 45 minutes.",
    "The time is 4:45."
   ],
-  "answer": "30 minutes after 4:15 is 4:45."
+  "answer": "30 minutes after 4:15 is 4:45.",
+  "keep": [0, 1, {"k": "gk", "p": [["clk", 4, 15, {"a": [15, 45]}], ["eq", "15 + 30 = {b:45} minutes", 30]]}, {"k": "gk", "p": [["row", ["clk", 4, 15, {"lab": "4:15"}], ["clk", 4, 45, {"lab": "4:45"}], {"gap": 50}], ["eq", "30 minutes after 4:15 is {b:4:45}", 26]]}]
  },
  "pre-0": {
   "goal": "We find: 4 × 10 = ?",
@@ -148,7 +149,7 @@
   "steps": [
    "27 fish. 9 tanks.",
    "Share equally means divide: 27 ÷ 9.",
-   "Deal 1 fish to each tank, round and round.",
+   "Deal 1 fish to each tank, around and around.",
    "All 27 are gone. Each tank has 3.",
    "So there are 3 fish in each tank."
   ],
@@ -343,7 +344,8 @@
    "8 × 10 = 80.",
    "80 − 8 = 72."
   ],
-  "answer": "8 prisms have 72 edges."
+  "answer": "8 prisms have 72 edges.",
+  "keep": [{"k": "gk", "p": [["row", ["sol", "prism", "1 prism: 9 edges"], ["t", "8 prisms", "n", 32]]]}, [{"k": "grp", "n": 8, "each": 9, "names": "9 edges"}, {"k": "gk", "p": [["eq", "8 × 9 = ?", 36]]}], [{"k": "arr", "r": 8, "c": 10, "hc": [9], "h": 210}, {"k": "gk", "p": [["eq", "80 − 8 = 72", 36]]}], [{"k": "grp", "n": 8, "each": 9, "names": "9 edges"}, {"k": "gk", "p": [["eq", "8 × 9 = {b:72}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the 4 facts in the fact family.",
@@ -360,6 +362,7 @@
    "45 ÷ 5 = 9.",
    "45 ÷ 9 = 5."
   ],
-  "answer": "5 × 9 = 45, 9 × 5 = 45, 45 ÷ 5 = 9, 45 ÷ 9 = 5."
+  "answer": "5 × 9 = 45, 9 × 5 = 45, 45 ÷ 5 = 9, 45 ÷ 9 = 5.",
+  "keep": [[{"k": "arr", "r": 5, "c": 10, "hc": [9], "h": 200}, {"k": "gk", "p": [["eq", "5 × 10 = 50", 30], ["eq", "50 − 5 = 45", 30]]}], [{"k": "arr", "r": 9, "c": 5, "h": 220}, {"k": "gk", "p": [["eq", "9 × 5 = 45", 36]]}], [{"k": "arr", "r": 5, "c": 9, "h": 180}, {"k": "gk", "p": [["eq", "45 ÷ 5 = 9", 32], ["eq", "45 ÷ 9 = 5", 32]]}], [{"k": "arr", "r": 5, "c": 9, "h": 150}, {"k": "gk", "p": [["eq", "5 × 9 = {b:45}", 28], ["eq", "9 × 5 = {b:45}", 28], ["eq", "45 ÷ 5 = {b:9}", 28], ["eq", "45 ÷ 9 = {b:5}", 28]]}]]
  }
 }

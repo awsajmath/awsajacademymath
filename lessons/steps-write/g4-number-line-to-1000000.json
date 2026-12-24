@@ -84,16 +84,16 @@
   "steps": [
    "The arrow is between 35,000 and 40,000.",
    "Halfway is 37,500.",
-   "The arrow is before halfway, near 35,000.",
-   "So the arrow is about 35,000."
+   "The arrow is a little more than 35,000.",
+   "So the arrow is about 35,500."
   ],
-  "why": "The arrow is before halfway, 37,500, so it is a little more than 35,000.",
+  "why": "The arrow is just past 35,000, so the number is a little more than 35,000.",
   "say": [
    "It is between 35,000 and 40,000.",
-   "It is before halfway.",
-   "It is about 35,000."
+   "It is a little more than 35,000.",
+   "It is about 35,500."
   ],
-  "answer": "The arrow is about 35,000.",
+  "answer": "The arrow is about 35,500.",
   "note": "Card note: the arrow in the picture sits near 35,500, but the key says about 35,000."
  },
  "wedo-3": {
@@ -111,22 +111,61 @@
    "Each is 200,000.",
    "Circle False."
   ],
-  "answer": "Circle False. The arrow points to 600,000."
+  "answer": "Circle False. The arrow points to 600,000.",
+  "pic": {
+   "fp": "yyix5c",
+   "make": [
+    ["Take a paper strip. It is the line from 0 to 1,000,000.", {"k": "bar", "rows": [{"top": "1,000,000", "parts": [[5, "", "w"]]}]}],
+    ["Fold it into 5 equal parts, like the 5 spaces on the line. 1,000,000 ÷ 5 = ?", {"k": "bar", "rows": [{"top": "1,000,000", "parts": [[1, "?", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Each part is 200,000. Write it on part 1.", {"k": "bar", "rows": [{"top": "1,000,000", "parts": [[1, "200,000", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["The arrow is at the end of part 3. Count in 200,000s to the end of part 3.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"top": "1,000,000", "parts": [[1, "200,000", "o"], [1, "?", "o"], [1, "?", "o"], [1, "", "w"], [1, "", "w"]]}]}]]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1,000,000. Find the red arrow.", {"k": "own", "marks": [["ring", 384, 24, 41, 82]]}],
+    ["Count the spaces, not the marks. How many equal spaces are there?", {"k": "own", "marks": [["fill", 76.8, 78, 109.3, 16, "o"]]}],
+    ["There are 5 equal spaces. 1,000,000 ÷ 5 = ?", {"k": "own", "marks": [["t", 131.45, 58, "1", "o", 26], ["t", 240.75, 58, "2", "o", 26], ["t", 350.0, 58, "3", "o", 26], ["t", 459.25, 58, "4", "o", 26], ["t", 568.55, 58, "5", "o", 26], ["t", 186.1, 130, "?", "r", 19]]}],
+    ["Each space is 200,000. Write it under the first mark. What comes next?", {"k": "own", "marks": [["t", 186.1, 130, "200,000", "r", 19], ["t", 295.4, 130, "?", "r", 19]]}],
+    ["Next is 400,000. Jump one more space to the arrow.", {"k": "own", "marks": [["t", 186.1, 130, "200,000", "r", 19], ["t", 295.4, 130, "400,000", "r", 19], ["t", 404.6, 130, "?", "r", 19]]}],
+    ["So find the number at the arrow. Is it 750,000? Circle True or False.", [{"k": "own", "marks": [["t", 186.1, 130, "200,000", "r", 19], ["t", 295.4, 130, "400,000", "r", 19], ["t", 404.6, 130, "?", "r", 19]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 384, 24, 41, 82]]},
+    {"k": "own", "marks": [["t", 131.45, 58, "1", "o", 26], ["t", 240.75, 58, "2", "o", 26], ["t", 350, 58, "3", "o", 26], ["t", 459.25, 58, "4", "o", 26], ["t", 568.55, 58, "5", "o", 26], ["t", 186.1, 130, "?", "r", 19]]},
+    {"k": "own", "marks": [["t", 131.45, 58, "1", "o", 26], ["t", 240.75, 58, "2", "o", 26], ["t", 350, 58, "3", "o", 26], ["t", 459.25, 58, "4", "o", 26], ["t", 568.55, 58, "5", "o", 26], ["t", 186.1, 130, "?", "r", 19]]},
+    {"k": "own", "marks": [["t", 186.1, 130, "200,000", "r", 19], ["t", 295.4, 130, "400,000", "r", 19], ["t", 404.6, 130, "?", "r", 19]]},
+    [{"k": "own", "marks": [["t", 186.1, 130, "200,000", "r", 19], ["t", 295.4, 130, "400,000", "r", 19], ["t", 404.6, 130, "600,000", "b", 22]]}, {"k": "cards", "items": ["True", "False"]}]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We find: the midpoint of 400,000 and 500,000.",
   "steps": [
    "The difference is 500,000 − 400,000 = 100,000.",
    "Half of 100,000 is 50,000.",
-   "400,000 + 50,000 = 450,000.",
-   "So circle b) 450,000."
+   "The midpoint is 50,000 past the start.",
+   "So 400,000 + 50,000 = 450,000. Circle b) 450,000."
   ],
   "why": "The midpoint is half the difference past the start.",
   "say": [
    "The midpoint is halfway.",
    "Half of 100,000 is 50,000."
   ],
-  "answer": "Circle b) 450,000."
+  "answer": "Circle b) 450,000.",
+  "pic": {
+   "fp": "1wikxnp",
+   "make": [
+    ["Make a floor number line. Put 400,000 at the start and 500,000 at the end.", {"k": "line", "lo": 400000, "hi": 500000, "step": 10000, "lab": "ends"}],
+    ["Stand at the 2 ends with a partner. Walk to each other, 1 mark at a time.", {"+": 1, "jumps": [[400000, 410000], [500000, 490000]]}],
+    ["Stop where you meet. It is 5 marks from each end. That is the midpoint.", {"+": 1, "jumps": [], "half": 450000, "ask": [450000]}]
+   ],
+   "see": [
+    ["Draw the line. The whole gap is 500,000 − 400,000 = 100,000.", {"k": "line", "lo": 400000, "hi": 500000, "step": 10000, "lab": "ends", "jumps": [[400000, 500000, "100,000"]]}],
+    ["The midpoint cuts the gap in half. Each half is 50,000.", {"k": "line", "lo": 400000, "hi": 500000, "step": 10000, "lab": "ends", "jumps": [[400000, 450000, "50,000"], [450000, 500000, "50,000"]], "half": 450000, "ask": [450000]}],
+    ["Put a) 400,500 on the line. Is it in the middle?", {"k": "line", "lo": 400000, "hi": 500000, "step": 10000, "lab": "ends", "half": 450000, "ask": [450000], "pts": [[400500, "a", "r"]]}],
+    ["Put c) 405,000 on the line. Is it in the middle?", {"k": "line", "lo": 400000, "hi": 500000, "step": 10000, "lab": "ends", "half": 450000, "ask": [450000], "pts": [[405000, "c", "p"]]}],
+    ["So add 50,000 to 400,000. Circle the midpoint.", {"k": "line", "lo": 400000, "hi": 500000, "step": 10000, "lab": "ends", "jumps": [[400000, 450000, "50,000"]], "half": 450000, "ask": [450000]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: what each interval is worth, and the number the arrow points to.",
@@ -182,7 +221,8 @@
   "steps": [
    "The line starts at 0. It ends at 80,000.",
    "Count the intervals: 4.",
-   "So each interval is worth 80,000 ÷ 4 = 20,000."
+   "4 equal intervals share 80,000. Divide: 80,000 ÷ 4.",
+   "So 80,000 ÷ 4 = 20,000. Each interval is worth 20,000."
   ],
   "why": "4 intervals of 20,000 make 80,000.",
   "say": [
@@ -191,7 +231,8 @@
    "Each interval is 20,000."
   ],
   "answer": "Each interval is worth 80,000 ÷ 4 = 20,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 42, 112, 38, 38], ["ring", 582, 112, 114, 38]]}, {"k": "own", "marks": [["path", "M64 68Q133 20 202 68", "o"], ["t", 132.95000000000002, 24, "1", "b", 24], ["path", "M208 68Q278 20 347 68", "o"], ["t", 277.65, 24, "2", "b", 24], ["path", "M353 68Q422 20 492 68", "o"], ["t", 422.35, 24, "3", "b", 24], ["path", "M498 68Q567 20 636 68", "o"], ["t", 567.05, 24, "4", "b", 24]]}, [{"k": "own", "marks": [["path", "M64 68Q133 20 202 68", "o"], ["t", 132.95000000000002, 24, "?", "b", 24], ["path", "M208 68Q278 20 347 68", "o"], ["t", 277.65, 24, "?", "b", 24], ["path", "M353 68Q422 20 492 68", "o"], ["t", 422.35, 24, "?", "b", 24], ["path", "M498 68Q567 20 636 68", "o"], ["t", 567.05, 24, "?", "b", 24]]}, {"k": "bar", "rows": [{"n": [4, 20000, "?", "o"], "top": "80,000"}]}], [{"k": "own", "marks": [["path", "M64 68Q133 20 202 68", "o"], ["t", 132.95000000000002, 24, "20,000", "b", 24], ["path", "M208 68Q278 20 347 68", "o"], ["t", 277.65, 24, "20,000", "b", 24], ["path", "M353 68Q422 20 492 68", "o"], ["t", 422.35, 24, "20,000", "b", 24], ["path", "M498 68Q567 20 636 68", "o"], ["t", 567.05, 24, "20,000", "b", 24]]}, {"k": "eq", "rows": ["80,000 ÷ 4 = 20,000"]}]]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers.",
@@ -256,15 +297,33 @@
    "Each interval is 10,000.",
    "Find the nearest mark."
   ],
-  "answer": "Circle c) 280,000."
+  "answer": "Circle c) 280,000.",
+  "pic": {
+   "fp": "1sc82bu",
+   "make": [
+    ["Take a paper strip. It is the line from 200,000 to 300,000. That is 100,000 long.", {"k": "bar", "rows": [{"top": "100,000", "parts": [[10, "", "w"]]}]}],
+    ["Fold it into 10 equal parts, like the line. 100,000 ÷ 10 = ?", {"k": "bar", "rows": [{"top": "100,000", "parts": [[1, "?", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Each part is 10,000. The middle fold is 5 parts after 200,000. What number is it?", {"k": "bar", "rows": [{"top": "100,000", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 0, "10,000"], [1, 4, "4 more parts"]]}]}],
+    ["The middle is 250,000. Put a finger at the arrow. Is it before or after the middle?", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"top": "100,000", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "200,000 to 250,000"], [5, 9, "250,000 to 300,000"]]}]}]]
+   ],
+   "see": [
+    ["Look at the line. It goes from 200,000 to 300,000. Find the red arrow.", {"k": "own", "marks": [["ring", 504, 24, 41, 82]]}],
+    ["Count the equal spaces. How many are there?", {"k": "own", "marks": [["fill", 68.7, 78, 56.3, 16, "o"]]}],
+    ["There are 10 spaces. The line is 100,000 long. 100,000 ÷ 10 = ?", {"k": "own", "marks": [["t", 96.7, 60, "1", "o", 20], ["t", 152.96, 60, "2", "o", 20], ["t", 209.22, 60, "3", "o", 20], ["t", 265.48, 60, "4", "o", 20], ["t", 321.74, 60, "5", "o", 20], ["t", 378.0, 60, "6", "o", 20], ["t", 434.26, 60, "7", "o", 20], ["t", 490.52, 60, "8", "o", 20], ["t", 546.78, 60, "9", "o", 20], ["t", 603.04, 60, "10", "o", 20]]}],
+    ["Each space is 10,000. The middle mark is 5 spaces after 200,000. What number is it?", {"k": "own", "marks": [["fill", 68.7, 78, 56.3, 16, "o"], ["t", 350.0, 139, "?", "r", 22]]}],
+    ["The middle mark is 250,000. Is the arrow before or after it?", {"k": "own", "marks": [["t", 350.0, 139, "250,000", "r", 22]]}],
+    ["It is after 250,000. Count back from 300,000 in 10,000s: 290,000, ...", {"k": "own", "marks": [["t", 350.0, 139, "250,000", "r", 22], ["t", 579.04, 58, "290,000", "r", 16], ["t", 518.78, 122, "?", "r", 24]], "crop": [0, -6, 700, 172]}],
+    ["So circle the number that is nearest to the arrow.", [{"k": "own", "marks": [["t", 350.0, 139, "250,000", "r", 22]], "h": 150}, {"k": "cards", "items": ["220,000", "250,000", "280,000"]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is the midpoint of 1,000 and 2,000 1,005?",
   "steps": [
    "The difference is 2,000 − 1,000 = 1,000.",
    "Half of 1,000 is 500.",
-   "1,000 + 500 = 1,500.",
-   "So circle False. The midpoint is 1,500."
+   "Noor added 5, not 500.",
+   "So circle False. 1,000 + 500 = 1,500. The midpoint is 1,500."
   ],
   "why": "Half of the difference is 500, not 5.",
   "say": [
@@ -272,7 +331,22 @@
    "Half is 500.",
    "Circle False."
   ],
-  "answer": "Circle False. The midpoint is 1,500."
+  "answer": "Circle False. The midpoint is 1,500.",
+  "pic": {
+   "fp": "cvqc0j",
+   "make": [
+    ["Cut a paper strip. Write 1,000 at one end and 2,000 at the other end.", {"k": "line", "lo": 1000, "hi": 2000, "step": 100, "lab": "ends"}],
+    ["Fold it end to end. The fold is the midpoint.", {"+": 1, "half": 1500, "ask": [1500]}],
+    ["Put a counter at Noor's number, 1,005. Is it on the fold?", {"+": 1, "pts": [[1005, "Noor", "r"]]}]
+   ],
+   "see": [
+    ["Draw the line. The whole gap is 2,000 − 1,000 = 1,000.", {"k": "line", "lo": 1000, "hi": 2000, "step": 100, "lab": "ends", "jumps": [[1000, 2000, "1,000"]]}],
+    ["The midpoint cuts the gap in half. Each half is 500.", {"k": "line", "lo": 1000, "hi": 2000, "step": 100, "lab": "ends", "jumps": [[1000, 1500, "500"], [1500, 2000, "500"]], "half": 1500, "ask": [1500]}],
+    ["Noor says 1,005. That is only 5 past 1,000. Put it on the line.", {"k": "line", "lo": 1000, "hi": 2000, "step": 100, "lab": "ends", "half": 1500, "ask": [1500], "pts": [[1005, "Noor", "r"]]}],
+    ["So circle True or False. Add 500 to 1,000 and write the midpoint.", {"k": "line", "lo": 1000, "hi": 2000, "step": 100, "lab": "ends", "jumps": [[1000, 1500, "500"]], "half": 1500, "ask": [1500]}]
+   ]
+  },
+  "fill": ["1,500"]
  },
  "youdo-8": {
   "goal": "We find: the end point of the line.",
@@ -287,7 +361,29 @@
    "5 intervals of 20,000.",
    "Count up in 20,000s."
   ],
-  "answer": "The end point is 5 × 20,000 = 100,000."
+  "answer": "The end point is 5 × 20,000 = 100,000.",
+  "pic": {
+   "fp": "axyeyf",
+   "make": [
+    ["Take a paper strip. Write 20,000 on it. It is 1 interval.", {"k": "bar", "rows": [{"parts": [[1, "20,000", "o"]]}]}],
+    ["Put 2 strips end to end. 20,000 + 20,000 = ?", {"k": "bar", "rows": [{"parts": [[1, "20,000", "o"], [1, "20,000", "o"]], "under": [[0, 1, "?"]]}]}],
+    ["2 strips are 40,000. Put down 5 strips. Count in 20,000s to the end.", {"k": "bar", "rows": [{"top": "?", "parts": [[1, "20,000", "o"], [1, "20,000", "o"], [1, "20,000", "o"], [1, "20,000", "o"], [1, "20,000", "o"]], "under": [[0, 1, "40,000"]]}]}]
+   ],
+   "see": [
+    ["Look at the line. It starts at 0. The end box is empty.", {"k": "own", "marks": [["ring", 558, 106, 140, 55]]}],
+    ["Each interval is 20,000. Jump 1 interval from 0. Where do you land?", {"k": "own", "marks": [["path", "M70.7,66 Q124.7,14 179.2,66", "r"], ["t", 124.7, 24, "20,000", "r", 18], ["t", 181.2, 136, "?", "r", 22]], "crop": [0, -6, 700, 172]}],
+    ["We land on 20,000. Jump again. Where now?", {"k": "own", "marks": [["path", "M70.7,66 Q124.7,14 179.2,66", "r"], ["path", "M183.2,66 Q237.2,14 291.7,66", "r"], ["t", 124.7, 24, "20,000", "r", 18], ["t", 237.2, 24, "20,000", "r", 18], ["t", 181.2, 136, "20,000", "r", 22], ["t", 293.7, 136, "?", "r", 22]], "crop": [0, -6, 700, 172]}],
+    ["We land on 40,000. How many jumps get you to the end?", {"k": "own", "marks": [["path", "M70.7,66 Q124.7,14 179.2,66", "r"], ["path", "M183.2,66 Q237.2,14 291.7,66", "r"], ["t", 124.7, 24, "20,000", "r", 18], ["t", 237.2, 24, "20,000", "r", 18], ["t", 181.2, 136, "20,000", "r", 22], ["t", 293.7, 136, "40,000", "r", 22]], "crop": [0, -6, 700, 172]}],
+    ["It is 5 jumps of 20,000.", {"k": "own", "marks": [["path", "M70.7,66 Q124.7,14 179.2,66", "r"], ["path", "M183.2,66 Q237.2,14 291.7,66", "r"], ["path", "M295.7,66 Q349.7,14 404.2,66", "r"], ["path", "M408.2,66 Q462.2,14 516.7,66", "r"], ["path", "M520.7,66 Q574.7,14 629.2,66", "r"], ["t", 124.7, 24, "20,000", "r", 18], ["t", 237.2, 24, "20,000", "r", 18], ["t", 349.7, 24, "20,000", "r", 18], ["t", 462.2, 24, "20,000", "r", 18], ["t", 574.7, 24, "20,000", "r", 18], ["t", 181.2, 136, "20,000", "r", 22], ["t", 293.7, 136, "40,000", "r", 22]], "crop": [0, -6, 700, 172]}],
+    ["So find 5 × 20,000. Write the end point in the box.", {"k": "own", "marks": [["path", "M70.7,66 Q124.7,14 179.2,66", "r"], ["path", "M183.2,66 Q237.2,14 291.7,66", "r"], ["path", "M295.7,66 Q349.7,14 404.2,66", "r"], ["path", "M408.2,66 Q462.2,14 516.7,66", "r"], ["path", "M520.7,66 Q574.7,14 629.2,66", "r"], ["t", 124.7, 24, "20,000", "r", 18], ["t", 237.2, 24, "20,000", "r", 18], ["t", 349.7, 24, "20,000", "r", 18], ["t", 462.2, 24, "20,000", "r", 18], ["t", 574.7, 24, "20,000", "r", 18], ["t", 181.2, 136, "20,000", "r", 22], ["t", 293.7, 136, "40,000", "r", 22], ["t", 629, 134, "?", "r", 28]], "crop": [0, -6, 700, 172]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 558, 106, 140, 55]]},
+    {"k": "own", "marks": [["path", "M70.7,66 Q124.7,14 179.2,66", "r"], ["path", "M183.2,66 Q237.2,14 291.7,66", "r"], ["path", "M295.7,66 Q349.7,14 404.2,66", "r"], ["path", "M408.2,66 Q462.2,14 516.7,66", "r"], ["path", "M520.7,66 Q574.7,14 629.2,66", "r"], ["t", 124.7, 24, "1", "r", 24], ["t", 237.2, 24, "2", "r", 24], ["t", 349.7, 24, "3", "r", 24], ["t", 462.2, 24, "4", "r", 24], ["t", 574.7, 24, "5", "r", 24]], "crop": [0, -6, 700, 172]},
+    {"k": "own", "marks": [["path", "M70.7,66 Q124.7,14 179.2,66", "r"], ["path", "M183.2,66 Q237.2,14 291.7,66", "r"], ["path", "M295.7,66 Q349.7,14 404.2,66", "r"], ["path", "M408.2,66 Q462.2,14 516.7,66", "r"], ["path", "M520.7,66 Q574.7,14 629.2,66", "r"], ["t", 124.7, 24, "20,000", "r", 20], ["t", 237.2, 24, "20,000", "r", 20], ["t", 349.7, 24, "20,000", "r", 20], ["t", 462.2, 24, "20,000", "r", 20], ["t", 574.7, 24, "20,000", "r", 20]], "crop": [0, -6, 700, 172]},
+    {"k": "own", "marks": [["path", "M70.7,66 Q124.7,14 179.2,66", "r"], ["path", "M183.2,66 Q237.2,14 291.7,66", "r"], ["path", "M295.7,66 Q349.7,14 404.2,66", "r"], ["path", "M408.2,66 Q462.2,14 516.7,66", "r"], ["path", "M520.7,66 Q574.7,14 629.2,66", "r"], ["t", 124.7, 24, "20,000", "r", 20], ["t", 237.2, 24, "20,000", "r", 20], ["t", 349.7, 24, "20,000", "r", 20], ["t", 462.2, 24, "20,000", "r", 20], ["t", 574.7, 24, "20,000", "r", 20], ["t", 181.2, 136, "20,000", "r", 20], ["t", 293.7, 136, "40,000", "r", 20], ["t", 406.2, 136, "60,000", "r", 20], ["t", 518.7, 136, "80,000", "r", 20], ["t", 629.4, 134, "100,000", "b", 30]], "crop": [0, -6, 700, 172]}
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: the number the arrow points to.",
@@ -376,5 +472,109 @@
    "1,000,000 ÷ 10 = 100,000."
   ],
   "answer": "1,000,000 ÷ 10 = 100,000."
+ },
+ "warm-1": {
+  "goal": "We find: 100 more than 83,950.",
+  "steps": [
+   "83,950 has 9 hundreds.",
+   "1 more hundred makes 10 hundreds.",
+   "Exchange 10 hundreds for 1 thousand. 3 thousands become 4 thousands.",
+   "So 83,950 + 100 = 84,050."
+  ],
+  "why": "10 hundreds are the same as 1 thousand.",
+  "say": [
+   "9 hundreds and 1 more is 10.",
+   "10 hundreds make 1 thousand."
+  ],
+  "answer": "100 more than 83,950 is 84,050.",
+  "pic": {
+   "fp": "vehtmw",
+   "see": [
+    ["Make 83,950 with counters. Look at the hundreds: there are 9.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 3, "H": 9, "T": 5}]}],
+    ["Add 1 more hundred. Now there are 10 hundreds.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 3, "H": 10, "T": 5}], "add": {"H": 1}}],
+    ["So exchange 10 hundreds for 1 thousand. Write the new number.", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 3, "H": 10, "T": 5}], "gone": {"H": 10}}, {"k": "eq", "rows": ["10 hundreds = 1 thousand"]}]]
+   ],
+   "write": [
+    {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 3, "H": 9, "T": 5}]},
+    {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 3, "H": 10, "T": 5}], "add": {"H": 1}},
+    [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 3, "H": 10, "T": 5}], "gone": {"H": 10}}, {"k": "eq", "rows": ["10 hundreds = 1 thousand"]}],
+    [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 4, "T": 5}], "add": {"Th": 1}}, {"k": "gk", "p": [["eq", "83,950 + 100 = {b:84,050}", 34]]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 600 + 350 = ?",
+  "steps": [
+   "Split 350 into 300 and 50.",
+   "600 + 300 = 900.",
+   "Add the 50 last.",
+   "So 900 + 50 = 950. 600 + 350 = 950."
+  ],
+  "why": "Add hundreds to hundreds first, then add the tens.",
+  "say": [
+   "6 hundreds and 3 hundreds: 9 hundreds.",
+   "Then add 50."
+  ],
+  "answer": "600 + 350 = 950.",
+  "pic": {
+   "fp": "cs41dw",
+   "see": [
+    ["Split 350 into 300 and 50. Start at 600 on a number line.", {"k": "line", "lo": 600, "hi": 1000, "step": 50, "lab": 100, "pts": [[600]]}],
+    ["Jump 300: 600 + 300 = 900.", {"+": 1, "jumps": [[600, 900, "+ 300"]]}],
+    ["So jump 50 more. Write where you land.", {"+": 1, "jumps": [[600, 900, "+ 300"], [900, 950, "+ 50"]], "ask": [950]}]
+   ]
+  },
+  "fill": ["950"]
+ },
+ "youdo-9": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The arrow is between 60,000 and 70,000.",
+   "Halfway is 65,000.",
+   "The arrow is a little less than 65,000.",
+   "So the arrow is about 64,500."
+  ],
+  "why": "The arrow is just before 65,000, so the number is a little less than 65,000.",
+  "say": [
+   "It is between 60,000 and 65,000.",
+   "It is a little less than 65,000.",
+   "It is about 64,500."
+  ],
+  "answer": "The arrow is about 64,500.",
+  "note": "The arrow in the picture is at 64,500."
+ },
+ "youdo-10": {
+  "goal": "We find: the midpoint of 800,000 and 900,000.",
+  "steps": [
+   "The difference is 900,000 − 800,000 = 100,000.",
+   "Half of 100,000 is 50,000.",
+   "The midpoint is 50,000 past the start.",
+   "So 800,000 + 50,000 = 850,000. Circle c) 850,000."
+  ],
+  "why": "The midpoint is half the difference past the start.",
+  "say": [
+   "The midpoint is halfway.",
+   "Half of 100,000 is 50,000."
+  ],
+  "answer": "Circle c) 850,000.",
+  "pic": {"fp": "v2f700", "make": [["Make a floor number line. Put 800,000 at the start and 900,000 at the end.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends"}], ["Stand at the 2 ends with a partner. Walk to each other, 1 mark at a time.", {"+": 1, "jumps": [[800000, 810000], [900000, 890000]]}], ["Stop where you meet. It is 5 marks from each end. That is the midpoint.", {"+": 1, "jumps": [], "half": 850000, "ask": [850000]}]], "see": [["Draw the line. The whole gap is 900,000 − 800,000 = 100,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "jumps": [[800000, 900000, "100,000"]]}], ["The midpoint cuts the gap in half. Each half is 50,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "jumps": [[800000, 850000, "50,000"], [850000, 900000, "50,000"]], "half": 850000, "ask": [850000]}], ["Put a) 805,000 on the line. Is it in the middle?", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "half": 850000, "ask": [850000], "pts": [[805000, "a", "r"]]}], ["Put b) 800,500 on the line. Is it in the middle?", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "half": 850000, "ask": [850000], "pts": [[800500, "b", "p"]]}], ["So add 50,000 to 800,000. Circle the midpoint.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "jumps": [[800000, 850000, "50,000"]], "half": 850000, "ask": [850000]}]]}
+ },
+ "youdo-11": {
+  "goal": "We decide: does the arrow point to 240,000?",
+  "steps": [
+   "The line goes from 0 to 300,000.",
+   "Count the intervals: 6.",
+   "300,000 ÷ 6 = 50,000. Each interval is 50,000.",
+   "The arrow is 4 intervals after 0.",
+   "So circle False. The arrow points to 200,000."
+  ],
+  "why": "Yousef counted 5 marks, but there are 6 intervals.",
+  "say": [
+   "Count the intervals: 6.",
+   "Each is 50,000.",
+   "Circle False."
+  ],
+  "answer": "Circle False. The arrow points to 200,000.",
+  "pic": {"fp": "l6nkx3", "make": [["Take a paper strip. It is the line from 0 to 300,000.", {"k": "bar", "rows": [{"top": "300,000", "parts": [[6, "", "w"]]}]}], ["Fold it into 6 equal parts, like the 6 spaces on the line. 300,000 ÷ 6 = ?", {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "?", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}], ["Each part is 50,000. Write it on part 1.", {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "50,000", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}], ["The arrow is at the end of part 4. Count in 50,000s to the end of part 4.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "50,000", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "", "w"], [1, "", "w"]]}]}]]], "see": [["Look at the line. It goes from 0 to 300,000. Find the red arrow.", {"k": "own", "marks": [["ring", 423.3, 24, 41, 82]]}], ["Count the spaces, not the marks. How many equal spaces are there?", {"k": "own", "marks": [["fill", 68.7, 78, 93.8, 16, "o"]]}], ["There are 6 equal spaces. 300,000 ÷ 6 = ?", {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}], ["Each space is 50,000. Write it under the first mark. What comes next?", {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "?", "r", 19]]}], ["Next are 100,000 and 150,000. Jump one more space to the arrow.", {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]]}], ["So find the number at the arrow. Is it 240,000? Circle True or False.", [{"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["ring", 423.3, 24, 41, 82]]}, {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}, {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}, {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]]}, [{"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "200,000", "b", 22]]}, {"k": "cards", "items": ["True", "False"]}]]}
  }
 }

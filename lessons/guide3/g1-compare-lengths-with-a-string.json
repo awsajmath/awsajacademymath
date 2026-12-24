@@ -1,0 +1,230 @@
+{
+ "slug": "g1-compare-lengths-with-a-string",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today a string helps us compare 2 things that cannot move.",
+   "ask": "Which word means goes farther, longer or shorter?",
+   "look_for": {
+    "right": "Longer.",
+    "mistake": "Says shorter."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "What is 8 + 5?",
+   "look_for": {
+    "right": "1: 13 · 2: ribbon · 3: < · 4: 7",
+    "mistake": "Box 3: writes >: looks at the ones, not the tens."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "Which has more tens, 36 or 63?",
+   "look_for": {
+    "right": "1: 13 · 2: ribbon · 3: < · 4: 7",
+    "mistake": "Box 1: writes 12: counts 8 again."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Today we compare 2 things that we cannot put side by side.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to order lengths and heights.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about length.",
+   "ask": "Do they start at the same place?",
+   "look_for": {
+    "right": "5: stick · 6: no · 7: yes",
+    "mistake": "6: says yes: looks only at the other ends."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Tick each answer that matches.",
+   "ask": "Where does the pen start?",
+   "look_for": {
+    "right": "5: stick · 6: no · 7: yes",
+    "mistake": "5: circles crayon: looks at the start, not the end."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The string is as long as the table, and it can move.",
+   "ask": "Is the rug longer than the string?",
+   "look_for": {
+    "right": "Yes. So the rug is longer than the table.",
+    "mistake": "Says we cannot tell: does not use the string."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The string is as long as the shelf.",
+   "ask": "Is the desk longer than the string?",
+   "look_for": {
+    "right": "desk",
+    "mistake": "Circles shelf: does not look at the string."
+   }
+  },
+  {
+   "n": 9,
+   "say": "This time we look for the shorter one.",
+   "ask": "Does the mat stop before the string?",
+   "look_for": {
+    "right": "mat",
+    "mistake": "Circles bench: looks for the longer one."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The string is between them, so compare each one with it.",
+   "ask": "Is the window longer than the string?",
+   "look_for": {
+    "right": "window",
+    "mistake": "Circles picture: finds the shorter one."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Compare each one with the string.",
+   "ask": "Is the crayon shorter than the string?",
+   "look_for": {
+    "right": "ribbon",
+    "mistake": "Circles crayon: finds the shorter one."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The string was on path A, and now it is straight.",
+   "ask": "Is the straight string longer than path B?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Circles B: looks only at how far A goes across."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Use the string to put the shortest first.",
+   "ask": "Which one is shorter than the string?",
+   "look_for": {
+    "right": "B, C, A",
+    "mistake": "Writes A, C, B: starts with the longest."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Sara says the door is longer, so let's check.",
+   "ask": "Is the board longer than the string?",
+   "look_for": {
+    "right": "False. The board is longer than the door.",
+    "mistake": "Says True: does not check the string."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Compare each one with the string.",
+   "ask": "Is the pencil longer than the string?",
+   "look_for": {
+    "right": "longer",
+    "mistake": "Circles shorter: mixes up the 2 words."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Read the word first: shorter.",
+   "ask": "Does the belt stop before the string?",
+   "look_for": {
+    "right": "belt",
+    "mistake": "Circles scarf: finds the longer one."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The string is between them.",
+   "ask": "Which one is shorter than the string?",
+   "look_for": {
+    "right": "stick",
+    "mistake": "Circles leaf: finds the shorter one."
+   }
+  },
+  {
+   "n": 18,
+   "say": "There is no picture, so draw 3 lines to help.",
+   "ask": "Which line is as long as the string?",
+   "look_for": {
+    "right": "rug",
+    "mistake": "Circles door: hears string and picks the match."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How does the string help us?",
+   "look_for": {
+    "right": "1: longer · 2: belt · 3: stick · 4: rug",
+    "mistake": "4: circles door: does not draw the rug longer."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Show me what you learned today on your own.",
+   "ask": "Is the lamp shorter than the string?",
+   "look_for": {
+    "right": "False",
+    "mistake": "Circles True: does not compare with the string."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Both ribbons match the same string.",
+   "ask": "Is the red ribbon as long as the string?",
+   "look_for": {
+    "right": "yes",
+    "mistake": "Says no because the colors are not the same."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The string was on path A, and now it is straight.",
+   "ask": "Is the straight string shorter than path B?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Circles A because it bends."
+   }
+  },
+  {
+   "n": 23,
+   "say": "This time, start with the longest.",
+   "ask": "Which one is longer than the string?",
+   "look_for": {
+    "right": "C, B, A",
+    "mistake": "Writes A, B, C: starts with the shortest."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Look where Hamad starts the string.",
+   "ask": "Where must the string start?",
+   "look_for": {
+    "right": "end; longer",
+    "mistake": "Circles middle: copies what Hamad did."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Show me what you know on your own.",
+   "ask": "Which one is shorter than the string?",
+   "look_for": {
+    "right": "stick",
+    "mistake": "Circles broom: finds the longer one."
+   }
+  }
+ ]
+}

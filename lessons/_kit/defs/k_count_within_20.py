@@ -91,7 +91,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use a number track and a finger. Move the finger one box for each number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number tracks and counters on every table. For the frogs: cross off each frog as you count it.</p>
 <h4>Skip if overloaded</h4><p>Protect: count objects to 20 and count on. Leave counting back from 16 (★★★) until counting on is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Track 16 to 20: says the numbers in order.</li><li>15 on ten frames: counts on from 10.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Track 16 to 20: says the numbers in order.</li></ul>
 <h4>Show call</h4><p>Show a student's 61. “Say the number. Which digit do we write first?” (The 1: the ten.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___.” “The number after ___ is ___.” “The number before ___ is ___.”</p><h4>Support</h4><p>Two ten frames, counters, a 0 to 20 number track, number cards.</p>""",
@@ -209,7 +209,7 @@ _SUP = {
              visual=["Cross off each star as you count.", "Write 8."], say="“1 number for each star. The last number is how many: 8.”",
              tools=[{"k": "objects", "kind": "star", "n": 8}, {"k": "tenframe", "count": 8}]),
         dict(concrete=["Stand on 9 on a floor number track.", "Take 1 step forward.", "Read the number: 10."],
-             visual=["Ring 9 on a track.", "Hop 1 box right: 10. 8 is 1 box left."], say="“After 9 comes 10. 8 comes before 9.”",
+             visual=["Ring 9 on a track.", "Jump 1 box right: 10. 8 is 1 box left."], say="“After 9 comes 10. 8 comes before 9.”",
              tools=[{"k": "numbertrack", "from": 7, "to": 11, "marker": 9}]),
         dict(concrete=["Fill a ten frame with 10 counters.", "Hold up the 10 card next to it.", "Ten has 2 digits: 1 and 0."],
              visual=["Write 1, 10, 0.", "Point to the one with 2 digits: 10."], say="“Ten is 1 and 0 together.”",
@@ -228,7 +228,7 @@ _SUP = {
                    visual=["Cross off each frog as you count.", "Check: every frog has a cross.", "Write 11."], say="“10 and 1 more is 11. Each frog gets one number.”",
                    tools=[{"k": "counters", "n": 11, "rows": 10}, {"k": "tenframe", "count": 10, "count2": 1, "frames": 2}]),
               dict(concrete=["Stand on 15 on a floor track. Step forward: 16.", "Stand on 20. Step back: 19.", "51 and 21 are not next to them."],
-                   visual=["Ring 15 on a track. Hop right: 16.", "Ring 20. Hop left: 19."], say="“After 15 is 16. Before 20 is 19.”",
+                   visual=["Ring 15 on a track. Jump right: 16.", "Ring 20. Jump left: 19."], say="“After 15 is 16. Before 20 is 19.”",
                    tools=[{"k": "numbertrack", "from": 14, "to": 21, "marker": 15}]),
               dict(concrete=["Lay cards 16 down to 10.", "Say each card as you step: 15, 14, 13, 12, 11.", "Circle the cards you said: 15, 13, 12."],
                    visual=["Write 16, 15, 14, 13, 12, 11, 10 on a track.", "Tick each choice that is on the track."], say="“Noor says 15, 14, 13, 12, 11. Not 17 or 19.”",

@@ -81,8 +81,9 @@
   "goal": "We find: 3 groups of 2 = ?",
   "steps": [
    "Each plate has 2.",
-   "Count in 2s, 3 times: 2, 4, 6.",
-   "So 3 groups of 2 = 6."
+   "There are 3 plates. Count in 2s, 3 times.",
+   "2 plates: 2 + 2 = 4.",
+   "So 4 + 2 = 6. 3 groups of 2 = 6."
   ],
   "why": "3 plates of 2 make 6.",
   "say": [
@@ -90,7 +91,17 @@
    "Count in 2s: 2, 4, 6.",
    "3 groups of 2 is 6."
   ],
-  "answer": "3 groups of 2 = 6."
+  "answer": "3 groups of 2 = 6.",
+  "pic": {
+   "fp": "1ktoeou",
+   "see": [
+    ["Look at the 3 plates. Each plate has 2.", {"k": "own"}],
+    ["Look at 2 plates. How many counters?", [{"k": "own", "marks": [["path", "M1 1H128V60H1Z", "o"]]}, {"k": "gk", "p": [["trk", ["2", "?"], {}]]}]],
+    ["2, 4. There are 4 counters.", [{"k": "own", "marks": [["path", "M1 1H128V60H1Z", "o"]]}, {"k": "gk", "p": [["trk", ["2", "4"], {}]]}]],
+    ["So count the last plate too. Write the total.", [{"k": "own", "marks": [["path", "M135 1H195V60H135Z", "o"]]}, {"k": "gk", "p": [["trk", ["2", "4", "?"], {}]]}]]
+   ]
+  },
+  "fill": ["6"]
  },
  "pre-2": {
   "goal": "We decide: is it a row or a column?",
@@ -107,7 +118,16 @@
    "It goes across.",
    "It is a row."
   ],
-  "answer": "It is a row."
+  "answer": "It is a row.",
+  "pic": {
+   "fp": "127y25w",
+   "see": [
+    ["Look at the line of counters.", {"k": "own"}],
+    ["Slide your finger along it. Across or down?", {"k": "own", "marks": [["arrow", 6, 52, 152, 52, "r"]], "crop": [0, 0, 158, 64]}],
+    ["Look: a row goes across. A column goes down.", {"k": "gk", "p": [["row", ["col", ["arr", 1, 4], ["t", "row"]], ["t", "or"], ["col", ["arr", 4, 1], ["t", "column"]]]]}],
+    ["So look at our line again. Write row or column.", [{"k": "own"}, {"k": "cards", "items": ["row", "column"]}]]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: how many apples? We read the rows.",
@@ -163,10 +183,9 @@
  "wedo-1": {
   "goal": "We find: 2 multiplications for the array.",
   "steps": [
-   "Rows: 3 rows of 4.",
-   "Count in 4s, 3 times: 4, 8, 12.",
-   "Columns: 4 columns of 3.",
-   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "Rows: there are 3 rows of 4. That is 3 × 4.",
+   "Columns: there are 4 columns of 3. That is 4 × 3.",
+   "It is the same array. The total is the same.",
    "So 3 × 4 = 12 and 4 × 3 = 12."
   ],
   "why": "One array read two ways. Both are 12.",
@@ -176,24 +195,61 @@
    "3 × 4 = 12.",
    "4 × 3 = 12."
   ],
-  "answer": "3 × 4 = 12 and 4 × 3 = 12."
+  "answer": "3 × 4 = 12 and 4 × 3 = 12.",
+  "pic": {
+   "fp": "8gzwqq",
+   "make": [
+    ["Make the same array with counters.", {"k": "arr", "r": 3, "c": 4}],
+    ["Push the rows apart. How many rows? How many in each?", {"k": "arr", "r": 3, "c": 4, "rcuts": [1, 2]}],
+    ["There are 3 rows of 4.", {"k": "arr", "r": 3, "c": 4, "rcuts": [1, 2], "side": "3 rows", "top": "4 in each row"}],
+    ["Push the columns apart. How many columns? How many in each?", {"k": "arr", "r": 3, "c": 4, "cuts": [1, 2, 3]}]
+   ],
+   "see": [
+    ["Look at the array. It has rows and columns.", {"k": "own"}],
+    ["Look at the rows. How many? How many in each?", [{"k": "own", "marks": [["path", "M4 4H146V38H4Z", "o"], ["path", "M4 40H146V74H4Z", "o"], ["path", "M4 76H146V110H4Z", "o"]], "h": 230}, {"k": "eq", "rows": ["? × ? = ?"]}]],
+    ["There are 3 rows of 4. Write 3 × 4.", [{"k": "own", "marks": [["path", "M4 4H146V38H4Z", "o"], ["path", "M4 40H146V74H4Z", "o"], ["path", "M4 76H146V110H4Z", "o"]], "h": 230}, {"k": "eq", "rows": ["3 × 4 = ?"]}]],
+    ["Now the columns. How many? How many in each?", [{"k": "own", "marks": [["path", "M4 4H38V110H4Z", "p"], ["path", "M40 4H74V110H40Z", "p"], ["path", "M76 4H110V110H76Z", "p"], ["path", "M112 4H146V110H112Z", "p"]], "h": 230}, {"k": "eq", "rows": ["3 × 4 = ?", "? × ? = ?"]}]],
+    ["So write the columns too. Count all the dots.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["3 × 4 = ?", "? × ? = ?"]}]]
+   ]
+  },
+  "fill": ["12", "4", "3", "12"]
  },
  "wedo-2": {
   "goal": "We find: an array for 3 + 3 + 3 + 3 + 3 = 15.",
   "steps": [
-   "Count the 3s: 5.",
-   "Draw 5 rows of 3 dots.",
-   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "Each 3 is one row of 3 dots.",
+   "Draw a row for each 3 in the addition.",
+   "Count the rows.",
    "So the array is 5 rows of 3. 5 × 3 = 15."
   ],
   "why": "Each 3 is one row. 5 rows of 3 make 15.",
   "say": [
    "Each 3 is one row.",
-   "Draw 5 rows of 3.",
-   "Count in 3s to 15.",
+   "There are 5 rows of 3.",
    "5 × 3 = 15."
   ],
-  "answer": "The array is 5 rows of 3. 5 × 3 = 15."
+  "answer": "The array is 5 rows of 3. 5 × 3 = 15.",
+  "pic": {
+   "fp": "t5gpqr",
+   "make": [
+    ["Read the addition. Take a pile of counters.", [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15"]}, {"k": "gk", "p": [["cu", [[15, "r"]], {"per": 8}]]}]],
+    ["Look at the first 3. Put down 1 row of 3.", [{"k": "eq", "rows": ["[3] + 3 + 3 + 3 + 3 = 15"]}, {"k": "arr", "r": 1, "c": 3}]],
+    ["Look at the next 3. Put 1 more row under it.", [{"k": "eq", "rows": ["3 + [3] + 3 + 3 + 3 = 15"]}, {"k": "arr", "r": 2, "c": 3}]],
+    ["Make a row for each 3. How many rows?", [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15", "? × 3 = 15"]}, {"k": "arr", "r": 2, "c": 3}]]
+   ],
+   "see": [
+    ["Read the addition. Look at the empty box.", [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "h": 210}]],
+    ["The first 3 is 1 row. Draw 3 dots.", [{"k": "eq", "rows": ["[3] + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"]], "h": 210}]],
+    ["The next 3 is a new row. Draw it under.", [{"k": "eq", "rows": ["3 + [3] + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"], ["dot", 117, 50, "b"], ["dot", 153, 50, "b"], ["dot", 189, 50, "b"]], "h": 210}]],
+    ["So draw a row for each 3 left. Count the rows.", [{"k": "eq", "rows": ["3 + 3 + [3] + [3] + [3] = 15", "? × 3 = 15"]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"], ["dot", 117, 50, "b"], ["dot", 153, 50, "b"], ["dot", 189, 50, "b"]], "h": 210}]]
+   ],
+   "write": [
+    [{"k": "eq", "rows": ["[3] + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"]], "h": 210}],
+    [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15"]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"], ["dot", 117, 50, "b"], ["dot", 153, 50, "b"], ["dot", 189, 50, "b"], ["dot", 117, 78, "b"], ["dot", 153, 78, "b"], ["dot", 189, 78, "b"], ["dot", 117, 106, "b"], ["dot", 153, 106, "b"], ["dot", 189, 106, "b"], ["dot", 117, 134, "b"], ["dot", 153, 134, "b"], ["dot", 189, 134, "b"]], "h": 210}],
+    [{"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 = 15", "? × 3 = 15"]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"], ["dot", 117, 50, "b"], ["dot", 153, 50, "b"], ["dot", 189, 50, "b"], ["dot", 117, 78, "b"], ["dot", 153, 78, "b"], ["dot", 189, 78, "b"], ["dot", 117, 106, "b"], ["dot", 153, 106, "b"], ["dot", 189, 106, "b"], ["dot", 117, 134, "b"], ["dot", 153, 134, "b"], ["dot", 189, 134, "b"]], "h": 210}],
+    [{"k": "gk", "p": [["eq", "3 + 3 + 3 + 3 + 3 = 15", 30], ["eq", "{b:5} × 3 = 15", 30]]}, {"k": "own", "marks": [["dot", 117, 22, "b"], ["dot", 153, 22, "b"], ["dot", 189, 22, "b"], ["dot", 117, 50, "b"], ["dot", 153, 50, "b"], ["dot", 189, 50, "b"], ["dot", 117, 78, "b"], ["dot", 153, 78, "b"], ["dot", 189, 78, "b"], ["dot", 117, 106, "b"], ["dot", 153, 106, "b"], ["dot", 189, 106, "b"], ["dot", 117, 134, "b"], ["dot", 153, 134, "b"], ["dot", 189, 134, "b"], ["t", 73, 22, "1", "r", 20], ["t", 73, 50, "2", "r", 20], ["t", 73, 78, "3", "r", 20], ["t", 73, 106, "4", "r", 20], ["t", 73, 134, "5", "r", 20]], "h": 210}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: an array for 7 × 3, and the answer.",
@@ -226,7 +282,8 @@
    "5 + 5 = 10.",
    "2 × 5 = 10."
   ],
-  "answer": "There are 10 counters. 2 × 5 = 10."
+  "answer": "There are 10 counters. 2 × 5 = 10.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["arr", 2, 5, {"s": 1}], ["eq", "5 + 5 = {b:10}", 40], ["eq", "2 × 5 = {b:10}", 40]]}]
  },
  "youdo-1": {
   "goal": "We find: 2 + 2 + 2 + 2 = ? and 4 × 2 = ?",
@@ -244,7 +301,8 @@
    "Add the 2s: 8.",
    "4 × 2 = 8."
   ],
-  "answer": "2 + 2 + 2 + 2 = 8. 4 × 2 = 8."
+  "answer": "2 + 2 + 2 + 2 = 8. 4 × 2 = 8.",
+  "keep": [-1, -1, -1, -1, {"k": "gk", "p": [["arr", 2, 4, {"s": 0}], ["eq", "2 + 2 + 2 + 2 = {b:8}", 38], ["eq", "4 × 2 = {b:8}", 38]]}]
  },
  "youdo-2": {
   "goal": "We find: how many eggs?",
@@ -279,7 +337,8 @@
    "2 × 9 = 18.",
    "9 × 2 = 18."
   ],
-  "answer": "2 × 9 = 18 and 9 × 2 = 18."
+  "answer": "2 × 9 = 18 and 9 × 2 = 18.",
+  "keep": [0, {"k": "gk", "p": [["arr", 2, 9, {"s": 1}], ["eq", "9 + 9 = 18", 38]]}, 2, {"k": "gk", "p": [["arr", 2, 9, {"v": 1}], ["trk", ["2", "4", "6", "8", "10", "12", "14", "16", "18"], {"j": "+2"}]]}, {"k": "gk", "p": [["arr", 2, 9, {}], ["eq", "{b:2} × {b:9} = {b:18}", 38], ["eq", "{b:9} × {b:2} = {b:18}", 38]]}]
  },
  "youdo-4": {
   "goal": "We find: which matches the array?",
@@ -303,19 +362,39 @@
  "youdo-5": {
   "goal": "We find: an array for 2 + 2 + 2 = 6.",
   "steps": [
-   "Count the 2s: 3.",
-   "Draw 3 rows of 2 dots.",
-   "Count in 2s, 3 times: 2, 4, 6.",
+   "Each 2 is one row of 2 dots.",
+   "Draw a row for each 2 in the addition.",
+   "Count the rows.",
    "So the array is 3 rows of 2. 3 × 2 = 6."
   ],
   "why": "Each 2 is one row. 3 rows of 2 make 6.",
   "say": [
    "Each 2 is one row.",
-   "Draw 3 rows of 2.",
-   "Count in 2s: 2, 4, 6.",
+   "There are 3 rows of 2.",
    "3 × 2 = 6."
   ],
-  "answer": "The array is 3 rows of 2. 3 × 2 = 6."
+  "answer": "The array is 3 rows of 2. 3 × 2 = 6.",
+  "pic": {
+   "fp": "zk7d3u",
+   "make": [
+    ["Read the addition. Take a pile of counters.", [{"k": "eq", "rows": ["2 + 2 + 2 = 6"]}, {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}]]}]],
+    ["Look at the first 2. Put down 1 row of 2.", [{"k": "eq", "rows": ["[2] + 2 + 2 = 6"]}, {"k": "arr", "r": 1, "c": 2}]],
+    ["Look at the next 2. Put 1 more row under it.", [{"k": "eq", "rows": ["2 + [2] + 2 = 6"]}, {"k": "arr", "r": 2, "c": 2}]],
+    ["Make a row for each 2. How many rows?", [{"k": "eq", "rows": ["2 + 2 + 2 = 6", "? × 2 = 6"]}, {"k": "arr", "r": 2, "c": 2}]]
+   ],
+   "see": [
+    ["Read the addition. Look at the empty box.", [{"k": "eq", "rows": ["2 + 2 + 2 = 6"]}, {"k": "own", "h": 210}]],
+    ["The first 2 is 1 row. Draw 2 dots.", [{"k": "eq", "rows": ["[2] + 2 + 2 = 6"]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"]], "h": 210}]],
+    ["The next 2 is a new row. Draw it under.", [{"k": "eq", "rows": ["2 + [2] + 2 = 6"]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"], ["dot", 135, 58, "b"], ["dot", 171, 58, "b"]], "h": 210}]],
+    ["So draw a row for each 2 left. Count the rows.", [{"k": "eq", "rows": ["2 + 2 + [2] = 6", "? × 2 = 6"]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"], ["dot", 135, 58, "b"], ["dot", 171, 58, "b"]], "h": 210}]]
+   ],
+   "write": [
+    [{"k": "eq", "rows": ["[2] + 2 + 2 = 6"]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"]], "h": 210}],
+    [{"k": "eq", "rows": ["2 + 2 + 2 = 6"]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"], ["dot", 135, 58, "b"], ["dot", 171, 58, "b"], ["dot", 135, 94, "b"], ["dot", 171, 94, "b"]], "h": 210}],
+    [{"k": "eq", "rows": ["2 + 2 + 2 = 6", "? × 2 = 6"]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"], ["dot", 135, 58, "b"], ["dot", 171, 58, "b"], ["dot", 135, 94, "b"], ["dot", 171, 94, "b"]], "h": 210}],
+    [{"k": "gk", "p": [["eq", "2 + 2 + 2 = 6", 30], ["eq", "{b:3} × 2 = 6", 30]]}, {"k": "own", "marks": [["dot", 135, 22, "b"], ["dot", 171, 22, "b"], ["dot", 135, 58, "b"], ["dot", 171, 58, "b"], ["dot", 135, 94, "b"], ["dot", 171, 94, "b"], ["t", 91, 22, "1", "r", 20], ["t", 91, 58, "2", "r", 20], ["t", 91, 94, "3", "r", 20]], "h": 210}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: how many cakes are left?",
@@ -323,8 +402,8 @@
    "We know: 3 rows of 4 cakes. Saad eats 2.",
    "First find all the cakes: 3 × 4.",
    "Count in 4s, 3 times: 4, 8, 12.",
-   "Saad eats 2. Take away: 12 − 2 = 10.",
-   "So 10 cakes are left."
+   "Saad eats 2. Take away: 12 − 2.",
+   "So 10 cakes are left. 12 − 2 = 10."
   ],
   "why": "3 rows of 4 is 12 cakes, and 12 − 2 = 10.",
   "say": [
@@ -333,7 +412,8 @@
    "12 − 2 = 10.",
    "10 cakes are left."
   ],
-  "answer": "10 cakes are left."
+  "answer": "10 cakes are left.",
+  "keep": [0, 2, {"k": "gk", "p": [["arr", 3, 4, {"lab": 1}], ["eq", "3 × 4 = 12", 38]]}, {"k": "gk", "p": [["arr", 3, 4, {"x": 2}], ["eq", "12 − 2 = [?]", 38]]}, {"k": "gk", "p": [["arr", 3, 4, {"x": 2}], ["eq", "12 − 2 = {b:10}", 38]]}]
  },
  "youdo-7": {
   "goal": "We decide: can you see 5 × 4 and 4 × 5 in this array?",
@@ -356,7 +436,7 @@
   "goal": "We find: how many counters?",
   "steps": [
    "Count the rows: 3. Each row has 6.",
-   "Add the rows: 6 + 6 + 6 = 18.",
+   "Add the rows: 6 + 6 = 12. Then add 6 more.",
    "3 rows of 6 is 3 × 6.",
    "So there are 18 counters. 6 + 6 + 6 = 18. 3 × 6 = 18."
   ],
@@ -366,7 +446,8 @@
    "6 + 6 + 6 = 18.",
    "3 × 6 = 18."
   ],
-  "answer": "There are 18 counters. 3 × 6 = 18."
+  "answer": "There are 18 counters. 3 × 6 = 18.",
+  "keep": [{"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "3 rows of 6"}, {"k": "arr", "r": 3, "c": 6, "as": "dot", "hr": [0, 1]}, {"k": "arr", "r": 3, "c": 6, "as": "dot", "rcuts": [1, 2]}, [{"k": "arr", "r": 3, "c": 6, "as": "dot", "rcuts": [1, 2], "h": 150}, {"k": "eq", "rows": ["6 + 6 + 6 = 18", "3 × 6 = 18"], "h": 90}]]
  },
  "exit-1": {
   "goal": "We decide: true or false, for each one.",
@@ -384,5 +465,41 @@
    "True, true, false."
   ],
   "answer": "4 × 2 = 2 × 4 is true, 2 × 5 = 5 + 5 is true, and 3 × 3 = 6 is false."
+ },
+ "youdo-8": {
+  "goal": "We find: an array for 2 + 2 + 2 + 2 + 2 + 2 + 2 = 14.",
+  "steps": [
+   "Each 2 is one row of 2 dots.",
+   "Draw a row for each 2 in the addition.",
+   "Count the rows.",
+   "So the array is 7 rows of 2. 7 × 2 = 14."
+  ],
+  "why": "Each 2 is one row. 7 rows of 2 make 14.",
+  "say": [
+   "Each 2 is one row.",
+   "There are 7 rows of 2.",
+   "7 × 2 = 14."
+  ],
+  "answer": "The array is 7 rows of 2. 7 × 2 = 14.",
+  "pic": {"fp": "6c5ci9", "make": [["Read the addition. Take a pile of counters.", [{"k": "eq", "rows": ["2 + 2 + 2 + 2 + 2 + 2 + 2 = 14"]}, {"k": "gk", "p": [["cu", [[14, "r"]], {"per": 8}]]}]], ["Look at the first 2. Put down 1 row of 2.", [{"k": "eq", "rows": ["[2] + 2 + 2 + 2 + 2 + 2 + 2 = 14"]}, {"k": "arr", "r": 1, "c": 2}]], ["Look at the next 2. Put 1 more row under it.", [{"k": "eq", "rows": ["2 + [2] + 2 + 2 + 2 + 2 + 2 = 14"]}, {"k": "arr", "r": 2, "c": 2}]], ["Make a row for each 2. How many rows?", [{"k": "eq", "rows": ["2 + 2 + 2 + 2 + 2 + 2 + 2 = 14", "? × 2 = 14"]}, {"k": "arr", "r": 2, "c": 2}]]], "see": [["Read the addition. Look at the empty box.", [{"k": "eq", "rows": ["2 + 2 + 2 + 2 + 2 + 2 + 2 = 14"]}, {"k": "own", "h": 210}]], ["The first 2 is 1 row. Draw 2 dots.", [{"k": "eq", "rows": ["[2] + 2 + 2 + 2 + 2 + 2 + 2 = 14"]}, {"k": "own", "marks": [["dot", 135, 20, "b"], ["dot", 171, 20, "b"]], "h": 210}]], ["The next 2 is a new row. Draw it under.", [{"k": "eq", "rows": ["2 + [2] + 2 + 2 + 2 + 2 + 2 = 14"]}, {"k": "own", "marks": [["dot", 135, 20, "b"], ["dot", 171, 20, "b"], ["dot", 135, 40, "b"], ["dot", 171, 40, "b"]], "h": 210}]], ["So draw a row for each 2 left. Count the rows.", [{"k": "eq", "rows": ["2 + 2 + [2] + [2] + [2] + [2] + [2] = 14", "? × 2 = 14"]}, {"k": "own", "marks": [["dot", 135, 20, "b"], ["dot", 171, 20, "b"], ["dot", 135, 40, "b"], ["dot", 171, 40, "b"]], "h": 210}]]], "write": [[{"k": "eq", "rows": ["[2] + 2 + 2 + 2 + 2 + 2 + 2 = 14"]}, {"k": "own", "marks": [["dot", 135, 20, "b"], ["dot", 171, 20, "b"]], "h": 210}], [{"k": "eq", "rows": ["2 + 2 + 2 + 2 + 2 + 2 + 2 = 14"]}, {"k": "own", "marks": [["dot", 135, 20, "b"], ["dot", 171, 20, "b"], ["dot", 135, 40, "b"], ["dot", 171, 40, "b"], ["dot", 135, 60, "b"], ["dot", 171, 60, "b"], ["dot", 135, 80, "b"], ["dot", 171, 80, "b"], ["dot", 135, 100, "b"], ["dot", 171, 100, "b"], ["dot", 135, 120, "b"], ["dot", 171, 120, "b"], ["dot", 135, 140, "b"], ["dot", 171, 140, "b"]], "h": 210}], [{"k": "eq", "rows": ["2 + 2 + 2 + 2 + 2 + 2 + 2 = 14", "? × 2 = 14"]}, {"k": "own", "marks": [["dot", 135, 20, "b"], ["dot", 171, 20, "b"], ["dot", 135, 40, "b"], ["dot", 171, 40, "b"], ["dot", 135, 60, "b"], ["dot", 171, 60, "b"], ["dot", 135, 80, "b"], ["dot", 171, 80, "b"], ["dot", 135, 100, "b"], ["dot", 171, 100, "b"], ["dot", 135, 120, "b"], ["dot", 171, 120, "b"], ["dot", 135, 140, "b"], ["dot", 171, 140, "b"]], "h": 210}], [{"k": "gk", "p": [["eq", "2 + 2 + 2 + 2 + 2 + 2 + 2 = 14", 30], ["eq", "{b:7} × 2 = 14", 30]]}, {"k": "own", "marks": [["dot", 135, 20, "b"], ["dot", 171, 20, "b"], ["dot", 135, 40, "b"], ["dot", 171, 40, "b"], ["dot", 135, 60, "b"], ["dot", 171, 60, "b"], ["dot", 135, 80, "b"], ["dot", 171, 80, "b"], ["dot", 135, 100, "b"], ["dot", 171, 100, "b"], ["dot", 135, 120, "b"], ["dot", 171, 120, "b"], ["dot", 135, 140, "b"], ["dot", 171, 140, "b"], ["t", 91, 20, "1", "r", 18], ["t", 91, 40, "2", "r", 18], ["t", 91, 60, "3", "r", 18], ["t", 91, 80, "4", "r", 18], ["t", 91, 100, "5", "r", 18], ["t", 91, 120, "6", "r", 18], ["t", 91, 140, "7", "r", 18]], "h": 210}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: an array for 6 × 4, and the answer.",
+  "steps": [
+   "6 × 4 means 6 rows of 4. Draw 1 row of 4.",
+   "Draw 6 rows of 4 dots.",
+   "Count in 4s, row by row: 4, 8, 12, 16, 20. 1 more 4.",
+   "So the array is 6 rows of 4. 6 × 4 = 24."
+  ],
+  "why": "6 rows of 4 make 24.",
+  "say": [
+   "6 rows of 4.",
+   "Draw 6 rows of 4.",
+   "Count in 4s to 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "The array is 6 rows of 4. 6 × 4 = 24.",
+  "ask": "Draw an array to show 6 × 4. // 6 × 4 = [24]",
+  "pic": {"fp": "1w4pjbq", "first": true, "make": [["Put 4 counters in a row. This is 1 group of 4.", {"k": "gk", "p": [["arr", 1, 4, {}]]}], ["Make 3 rows of 4. Keep going.", {"k": "gk", "p": [["arr", 3, 4, {}]]}], ["Stop at 6 rows. How many counters?", {"k": "gk", "p": [["arr", 6, 4, {}], ["eq", "6 × 4 = [?]", 36]]}]], "see": [["6 × 4 means 6 rows of 4. Look at the empty box.", {"k": "own", "h": 300}], ["Draw the first row: 4 dots.", {"k": "own", "h": 300, "marks": [["paint", "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1]]}], ["Draw the next rows. Keep them straight.", {"k": "own", "h": 300, "marks": [["paint", "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1]]}], ["So draw 6 rows of 4. Count in 4s and write the total.", {"k": "own", "h": 300, "marks": [["paint", "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1]]}]], "write": [{"k": "own", "h": 300, "marks": [["paint", "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1]]}, {"k": "own", "h": 300, "marks": [["paint", "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1]]}, {"k": "own", "h": 300, "marks": [["paint", "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["t", 250, 18, "4", "n", 26], ["t", 250, 44, "8", "n", 26], ["t", 250, 70, "12", "n", 26], ["t", 250, 96, "16", "n", 26], ["t", 250, 122, "20", "n", 26], ["t", 250, 148, "?", "n", 26]]}, [{"k": "own", "h": 240, "marks": [["paint", "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M61 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M101 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M141 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1], ["paint", "M181 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "b", 1]]}, {"k": "eq", "rows": ["6 × 4 = 24"]}]]}
  }
 }

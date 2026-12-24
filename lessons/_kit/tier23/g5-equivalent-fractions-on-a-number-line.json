@@ -14,7 +14,7 @@
   "837ea7e7a9": "Give the first step: line A, 1 third, is written. Student reads line B.",
   "d4db06c801": "Smaller: 1 half = 2 fourths on 2 lines first. Then 3 fourths and eighths.",
   "7028e407ef": "Give the first step: line A, 2 fifths, is written. Student reads line B.",
-  "b36a081792": "Fewer: do 2 hops only. Say: 5 fifths make 1 whole.",
+  "cb1766cf85": "Fewer: do 2 jumps only. Say: 5 fifths make 1 whole.",
   "06a608366b": "Smaller: a line with 3 gaps and 4 marks first. Count gaps, not marks. Then Amal's line.",
   "e767df6dc5": "Give the first step: line B, 1 half, is written. Student reads line A.",
   "6da6306ab7": "Give the first step: line A, 2 thirds, is written. Student reads line B.",
@@ -24,7 +24,8 @@
   "f0dd2b1e25": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "23665c1217": "Give the fact: the common factor is 2. Student counts 2 eighths, then divides.",
   "ebc97940ec": "Smaller: 2 tenths = 1 fifth first. Then 8 tenths ÷ 2.",
-  "0d7f542157": "Fewer: do 2 hops only. Say: 3 thirds make 1 whole.",
-  "eb9d5a61b0": "Prerequisite first: 1 eighth = 2 sixteenths. Then ask, where is 3 sixteenths?"
+  "72af6bead7": "Fewer: do 2 jumps only. Say: 3 thirds make 1 whole.",
+  "eb9d5a61b0": "Prerequisite first: 1 eighth = 2 sixteenths. Then ask, where is 3 sixteenths?",
+  "90a22e4c9e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

@@ -32,7 +32,7 @@ L = dict(
         dict(q=wq("Write the time.", clock(3, 10, r=96), "{B}"), a="3:10", slide="What time does the clock show?"),
         dict(q=wq("Write the hours in 1 day.", None, "{B} hours"), a="24", slide="How many hours are in 1 day?"),
         dict(q=wq("Circle the morning job.", None, None) + choices(["eat breakfast", "go to bed"]), a="eat breakfast",
-             slide="Which one do you do in the morning?"),
+             slide="Circle the morning job: eat breakfast or go to bed."),
     ],
     intro=dict(
         vocab=[("a.m.", "before 12 noon (the morning)"), ("p.m.", "after 12 noon (the afternoon and evening)"),
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=3, prompt="Order the times. Start with the earliest.", svg=None,
              work=choices(["10:04 p.m.", "7:15 a.m.", "12:10 p.m."]) + fr("{B}, {B}, {B}"), a="7:15 a.m., 12:10 p.m., 10:04 p.m."),
         dict(stars=3, prompt="Mo says: “3:00 a.m. is in the afternoon.” Explain why Mo is wrong.", svg=None,
-             work=fr("a.m. is {B} noon.") + fr("It is in the {B}."), a="before; night (when it is dark)"),
+             work=fr("a.m. is {B} noon.") + fr("It is in the {B}."), a="before; night (morning is right too)"),
     ],
     exit=[
         dict(wide=True, prompt="You eat breakfast at 8:00. Circle a.m. or p.m.", svg=None, work=big("8:00") + AP, a="a.m."),
@@ -195,7 +195,7 @@ DAY = "Lay a day time line strip on the desk: 12 midnight, 12 noon, 12 midnight.
 
 
 def _ap(t, clue, half):
-    return _S([DAY, f"Put the {clue} picture card on it.", f"Is the card before or after 12 noon? So {half}."],
+    return _S([DAY, f"Put the {clue} picture card on it.", f"Is the card before or after 12 noon? So {half}"],
               ["Draw the day line. Color the a.m. half yellow and the p.m. half blue.", f"Draw a dot for {t} ({clue}) on the right half."],
               f"“{clue.capitalize()} is {'before' if half == 'a.m.' else 'after'} noon, so it is {half}.”", [CL(t), TL])
 
@@ -209,7 +209,7 @@ def _order(times, first="earliest"):
 _add_support(L, {
     "prereq": [
         _S(["Set a geared clock to 3:00.", "Turn the minute hand to 2, counting 5, 10.", "Read 3:10."], ["Draw a clock. Write 5, 10 by the 1 and the 2."], "“Short hand: hour. Long hand: count in 5s.”", [CL("3:10")]),
-        _S(["Turn the hour hand of a clock once round: 12 hours.", "Turn it round again: 12 more.", "12 + 12 = 24."], ["Draw the day line: 12 hours, then 12 hours."], "“The hour hand goes round 2 times a day.”", [TL]),
+        _S(["Turn the hour hand of a clock once around: 12 hours.", "Turn it around again: 12 more.", "12 + 12 = 24."], ["Draw the day line: 12 hours, then 12 hours."], "“The hour hand goes around 2 times a day.”", [TL]),
         _S(["Give picture cards: breakfast, bed.", "Put them on a day line strip.", "Breakfast is near the start of the day."], ["Draw a sun by breakfast and a moon by bed."], "“Morning is the start of the day.”", [CL("7:00"), TL]),
     ],
     "ido": [_ap("7:00", "the sun is up", "a.m."), _ap("3:10", "school ends", "p.m."), _order(["10:00", "2:00", "8:00"])],
@@ -239,7 +239,7 @@ L["warm4_guides"] = [
          support=_S(["Make 46 and 37 with base 10.", "13 ones: swap 10 for a rod.", "8 tens, 3 ones: 83."], ["Number line: 46, jump 30 to 76, jump 7 to 83."], "“10 ones make 1 ten.”",
                     [{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[46, 76, "+30"], [76, 83, "+7"]]}])),
     _gd0(intro="Box 4: we tell the time.", steps=["Short hand past 4.", "Long hand on 7: count in 5s, 35.", "4:35."], point="The long hand moves 5 minutes from one number to the next, so 7 numbers is 35 minutes.",
-         ell="Frame: “It is ___.”", tier2="Count in 5s round a clock.", watch="Writing 7:20 (hands mixed). Response: “The short hand is the hour.”", tools=[CL("4:35")],
+         ell="Frame: “It is ___.”", tier2="Count in 5s around a clock.", watch="Writing 7:20 (hands mixed). Response: “The short hand is the hour.”", tools=[CL("4:35")],
          support=_S(["Set a geared clock to 4:00.", "Turn the long hand to 7: 5, 10 ... 35."], ["Draw a clock. Write 5 to 35 by the numbers 1 to 7."], "“Count in 5s to the long hand.”", [CL("4:35")])),
 ]
 
@@ -359,7 +359,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the earliest time.', correct_when='Points to a) 12:13 a.m.', tool={'k': 'clock', 'time': '12:13'}),
         dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['9:20 a.m.', '9:25 a.m.', '9:30 a.m.'], answer='9:25 a.m.', correct_when='Points to or taps 9:25 a.m.: 9:25 a.m.', tool={'k': 'clock', 'time': '9:25'}),
         dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___.', correct_when='Says it (or points while the adult says it): 7:15 a.m., 12:10 p.m., 10:04 p.m.', tool={'k': 'clock', 'time': '7:15'}),
-        dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): before; night (when it is dark)', tool={'k': 'clock', 'time': '3:00'}),
+        dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): before; night (morning is right too)', tool={'k': 'clock', 'time': '3:00'}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to a.m. or p.m.', correct_when='Points to a.m.', tool={'k': 'clock', 'time': '8:00'}),

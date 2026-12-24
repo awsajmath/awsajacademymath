@@ -5,6 +5,7 @@
 | lesson | slide | part | mode | problem |
 |---|---|---|---|---|
 | k-find-a-half-of-a-quantity | 8 | I Do 1 | full | Share 8 candies into 2 equal groups. Find half. Half of 8 is . |
+| k-find-a-half-of-a-quantity | 9 | We Do 1 | full | Circle half of the crayons. Half of 6 is . (moved from doubles-halves, 21 Dec: K "Circle half of the X. Half of n is." reads as its "Color half" twins) |
 | k-find-a-half-of-a-quantity | 10 | We Do 2 | line | Color half of the counters. Half of 4 is . |
 | k-find-a-half-of-a-quantity | 11 | Extra Practice 1 | line | Find half. Half of 10 is . |
 | k-find-a-half-of-a-quantity | 13 | You Do 1 ★ | line | ★ Share 4 cookies into 2 groups. Half of 4 is . |

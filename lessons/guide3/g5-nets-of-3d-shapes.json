@@ -168,17 +168,17 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "How many squares are in the net of a cube?",
    "look_for": {
-    "right": "1: 6 · 2: b) cuboid",
+    "right": "1: 6 · 2: c) triangular prism",
     "mistake": "Says 4: counts the squares around the sides and forgets the top and bottom."
    }
   },
   {
    "n": 20,
-   "say": "The 2 squares are the ends.",
+   "say": "All 4 faces are triangles.",
    "ask": "What shape does it make?",
    "look_for": {
-    "right": "b) cuboid",
-    "mistake": "Chooses cube: sees the 2 squares and forgets a cube has only squares."
+    "right": "d) triangular-based pyramid",
+    "mistake": "Chooses square-based pyramid: sees the 4 triangles and forgets it has a square too."
    }
   },
   {

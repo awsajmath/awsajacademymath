@@ -134,7 +134,7 @@ attach(L, {
         N("In this problem we divide 12 by 4.", "12 shared into 4 equal groups is 3 in each.", ["Share 12 into 4 groups.", "3 in each.", "Write 3."], "Frame: “12 divided by 4 is 3.”",
           "12 counters on 4 plates.", "Writing 8 (12 − 4). Response: “Divide: share into 4 groups.”", tools=[EG(4, 3)],
           stuck="Gate: if division facts are not secure, run the instructional assistant pre-teach (12 counters into equal groups)."),
-        N("In this problem we share 12 onto 3 plates.", "Dealing one at a time makes 3 equal groups of 4.", ["Draw 1 on each plate.", "Go round again.", "Stop at 12: 4 each."],
+        N("In this problem we share 12 onto 3 plates.", "Dealing one at a time makes 3 equal groups of 4.", ["Draw 1 on each plate.", "Go around again.", "Stop at 12: 4 each."],
           "Frame: “4 on each plate.”", "Real counters.", "Drawing 12 on one plate. Response: “Share them.”", tools=[EG(3, 4)]),
         N("In this problem we read the bottom number.", "The bottom number 4 means the whole is in 4 equal parts.", ["Look at the bottom number: 4.", "Write 4."],
           "Frame: “The whole is in 4 equal parts.”", "Fold a paper strip into 4.", "Writing 1 (the top). Response: “The bottom tells the parts.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 1}]),
@@ -234,7 +234,7 @@ def _whole(d, part):
 
 _add_support(L, {
     "prereq": [SC(["Deal 12 counters onto 4 plates.", "Count 1 plate: 3."], ["Draw 4 rings. Share 12 dots."], "“12 shared into 4 equal groups is 3 each.”", [EG(4, 3)]),
-               SC(["Deal 12 counters onto 3 paper plates, 1 at a time.", "Count each plate: 4."], ["Draw 3 plates. Draw dots round and round until 12."], "“Equal groups: the same on each plate.”", [EG(3, 4)]),
+               SC(["Deal 12 counters onto 3 paper plates, 1 at a time.", "Count each plate: 4."], ["Draw 3 plates. Draw dots around and around until 12."], "“Equal groups: the same on each plate.”", [EG(3, 4)]),
                SC(["Fold a paper strip in half, then half again: 4 parts.", "Point to 1 part: 1 quarter."], ["Draw a bar in 4 equal parts. Shade 1."], "“Quarters: 4 equal parts.”",
                   [{"k": "fractionbar", "den": 4, "shaded": 1}])],
     "ido": [_of(4, 12), _of(3, 12),

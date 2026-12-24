@@ -3,8 +3,8 @@
  "scripts": {
   "9e147402ae": "8 × 7 is / *double* 4 × 7. | 28 + 28 = [56]. / 8 × 7 = [56].",
   "eb79106c8d": "1 foot is *12 inches*. / 3 feet is 3 groups of 12. | 3 × 12 = [36]. / 3 feet = [36] inches.",
-  "fd9f2b3b32": "Ones under ones. / I *exchange* 10 ones / for 1 ten. | 5 + 8 = 13. / 2,645 + 1,378 / = [4,023].",
-  "649b94cb52": "I share 6 / into 3 *equal parts*. / 1 third of 6 is 2. | 2 thirds of 6 / is [4].",
+  "fd9f2b3b32": "Ones under ones. / I *exchange* 10 ones / for 1 ten. | 5 + 8 = [13]. / 2,645 + 1,378 / = [4,023].",
+  "649b94cb52": "I share 6 / into 3 *equal parts*. / 1 third of 6 is [2]. | 2 thirds of 6 / is [4].",
   "b27afb8d1d": "*Area* is rows / times squares in a row. | 6 × 4 = [24]. / The area is [24] cm².",
   "569ac4d263": "9 fours is / 10 fours *take away* 1 four. | 40 − 4 = [36]. / 9 × 4 = [36].",
   "12e12f08ca": "*Divide* undoes multiply. | 24 ÷ 6 = [4]. / 6 × [4] = 24.",
@@ -24,6 +24,8 @@
   "fb0c7f54da": "Area is base / times *perpendicular height*. / Not the slant side. | 10 × 6 = [60] cm². / I circle [b].",
   "bd5dd096f0": "Area is base / times *perpendicular height*. | [8] × 6 = 48. / The base is [8] cm.",
   "b4280adcea": "I use the *perpendicular height*, / not the slant side. | 5 × 4 = 20: [true]. / The slant side: [false]. / Same base and height: [true].",
-  "2af01dbe87": "Area is base / times *perpendicular height*. | 8 × 5 = [40] cm². / 6 × 6 = [36] cm². / 40 − 36 = [4] cm² greater."
+  "2af01dbe87": "Area is base / times *perpendicular height*. | 8 × 5 = [40] cm². / 6 × 6 = [36] cm². / [40] − [36] = [4] cm² greater.",
+  "57f47928b0": "Area is base / times *perpendicular height*. | 9 × 4 = [36] cm².",
+  "0ab661ca67": "Area is base / times *perpendicular height*. | 9 × [5] = 45. / The height is [5] cm."
  }
 }

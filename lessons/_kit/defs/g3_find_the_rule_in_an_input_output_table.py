@@ -87,7 +87,7 @@ L["youdo"] += [
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 
 # ---------- custom guide (Guide D format), 3.OA.D.9 / EE.3.OA.8, keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.OA.D.9"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.OA.D.9"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A rule does the same thing to every input: “The rule is ___. Check: ___ → ___.”</p>
@@ -157,7 +157,7 @@ for p, g in zip(L["wedo"], [
         ell="Thumbs up or down, then the frame.", tier2="Check each pair with counters.", watch="Circling Yes after one pair. Response: “Check the next pair.”"),
     _gd(intro="1 table has 4 chairs. How many chairs for 3 and 4 tables?", steps=["1 table → 4 chairs.", "2 tables → 8 chairs.", "The rule is multiply by 4.", "3 × 4 = 12, 4 × 4 = 16."],
         tools=[{"k": "equalgroups", "groups": 4, "each": 4, "item": "chairs"}, {"k": "multchart", "col": 4}], point="Each table adds 4 more chairs, so chairs = tables × 4.", student="“3 tables have 12 chairs.”",
-        ell="Point to the chair picture. Frame: “___ tables have ___ chairs.”", tier2="Draw 4 chairs round each table.",
+        ell="Point to the chair picture. Frame: “___ tables have ___ chairs.”", tier2="Draw 4 chairs around each table.",
         watch="Writing 9, 10 (adds 1). Response: “Each table brings 4 chairs.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -291,11 +291,11 @@ L["warm4_guides"] = [
         support=S(["Build 386 with base 10.", "Add 1 ten rod.", "Read: 396."], ["Draw H T O columns: 3, 8, 6.", "Add 1 to the tens: 3, 9, 6."],
                   "“10 more is 1 more ten.”", "Try 10 more than 45 first.", {"k": "pvchart", "digits": 386})),
     _gd(intro="In this box we tell the time.", steps=["The hour hand is between 3 and 4.", "The minute hand is on 6: 30 minutes.", "Write 3:30, half past 3."],
-        point="The minute hand on 6 is half way round: 30 minutes, half past.", ell="Frame: “It is half past ___.”", tier2="Use a geared clock to make the time.",
+        point="The minute hand on 6 is half way around: 30 minutes, half past.", ell="Frame: “It is half past ___.”", tier2="Use a geared clock to make the time.",
         watch="Writing 6:15 or 4:30. Response: “The short hand is the hour. It has passed 3.”",
         tools=[{"k": "clock", "time": "3:30"}],
-        support=S(["Make 3 o'clock on a geared clock.", "Turn the minute hand half way round: 3:30."], ["Draw a clock. Shade the half from 12 to 6.", "Write 3:30."],
-                  "“Half way round the clock is 30 minutes.”", "Try 3 o'clock first.", {"k": "clock", "time": "3:30"})),
+        support=S(["Make 3 o'clock on a geared clock.", "Turn the minute hand half way around: 3:30."], ["Draw a clock. Shade the half from 12 to 6.", "Write 3:30."],
+                  "“Half way around the clock is 30 minutes.”", "Try 3 o'clock first.", {"k": "clock", "time": "3:30"})),
     _gd(intro="In this box we subtract.", steps=["Count up from 28 to 30: 2.", "Count up from 30 to 73: 43.", "2 + 43 = 45."],
         point="Subtract by counting up: the jumps are the difference.", ell="Frame: “73 − 28 = ___.”", tier2="Use a number line and jump.",
         watch="Writing 55 (bigger take smaller: 8 − 3). Response: “Count up from 28.”",

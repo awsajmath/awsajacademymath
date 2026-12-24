@@ -49,18 +49,36 @@
  "ido-2": {
   "goal": "We find: 3/8 of QR 176.",
   "steps": [
-   "Draw a bar for 176 in 8 equal parts.",
+   "The whole is QR 176. Cut it into 8 equal parts.",
    "Find 1 part: 176 ÷ 8 = 22.",
-   "3/8 is 3 parts: 3 × 22 = 66.",
-   "So 3/8 of QR 176 is QR 66."
+   "3/8 is 3 of these parts.",
+   "So 3 × 22 = 66. 3/8 of QR 176 is QR 66."
   ],
-  "why": "176 ÷ 8 = 22 (160 ÷ 8 = 20 and 16 ÷ 8 = 2), and 3 parts are 3 × 22 = 66.",
+  "why": "We divide to find 1 part. We multiply to find 3 parts.",
   "say": [
    "1 part: 176 ÷ 8 = 22.",
    "3 parts: 3 × 22 = 66.",
-   "3/8 of 176 is 66."
+   "It is QR 66."
   ],
-  "answer": "3/8 of QR 176 is QR 66."
+  "answer": "3/8 of QR 176 is QR 66.",
+  "pic": {
+   "fp": "pk2v20",
+   "make": [
+    ["Show QR 176 with counters: 1 hundred, 7 tens, 6 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 7, "O": 6}]}],
+    ["Exchange the hundred for 10 tens. Exchange 1 ten for 10 ones. Now: 16 tens, 16 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 16, "O": 16}]}],
+    ["Share them into 8 equal rows. How much money goes in each row?", {"k": "pv", "cols": "T O", "cnt": [{"T": 16, "O": 16}, {}, {}, {}, {}, {}, {}, {}, {}]}],
+    ["Each row gets 2 tens and 2 ones. That is QR 22.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 2}, {"T": 2, "O": 2}, {"T": 2, "O": 2}, {"T": 2, "O": 2}, {"T": 2, "O": 2}, {"T": 2, "O": 2}, {"T": 2, "O": 2}, {"T": 2, "O": 2}]}],
+    ["Take 3 of the rows. How many riyals did you take?", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 2}, {"T": 2, "O": 2}, {"T": 2, "O": 2}]}]
+   ],
+   "see": [
+    ["Look at the bar. All of it is QR 176. It is cut into 8 equal parts.", {"k": "own", "marks": [["fill", 8, 81, 61, 70, "w"], ["fill", 73, 81, 61, 70, "w"], ["fill", 138, 81, 61, 70, "w"], ["fill", 203, 81, 61, 70, "w"], ["fill", 268, 81, 61, 70, "w"], ["fill", 333, 81, 61, 70, "w"], ["fill", 398, 81, 61, 70, "w"], ["fill", 463, 81, 61, 70, "w"]]}],
+    ["Find 1 part: 176 ÷ 8 = ?", {"k": "own", "marks": [["fill", 8, 81, 61, 70, "w"], ["fill", 73, 81, 61, 70, "w"], ["fill", 138, 81, 61, 70, "w"], ["fill", 203, 81, 61, 70, "w"], ["fill", 268, 81, 61, 70, "w"], ["fill", 333, 81, 61, 70, "w"], ["fill", 398, 81, 61, 70, "w"], ["fill", 463, 81, 61, 70, "w"], ["t", 38.5, 116, "?", "n", 30], ["t", 103.5, 116, "?", "n", 30], ["t", 168.5, 116, "?", "n", 30], ["t", 233.5, 116, "?", "n", 30], ["t", 298.5, 116, "?", "n", 30], ["t", 363.5, 116, "?", "n", 30], ["t", 428.5, 116, "?", "n", 30], ["t", 493.5, 116, "?", "n", 30]]}],
+    ["176 ÷ 8 = 22. Write 22 in every part.", {"k": "own", "marks": [["fill", 8, 81, 61, 70, "w"], ["fill", 73, 81, 61, 70, "w"], ["fill", 138, 81, 61, 70, "w"], ["fill", 203, 81, 61, 70, "w"], ["fill", 268, 81, 61, 70, "w"], ["fill", 333, 81, 61, 70, "w"], ["fill", 398, 81, 61, 70, "w"], ["fill", 463, 81, 61, 70, "w"], ["t", 38.5, 116, "22", "n", 30], ["t", 103.5, 116, "22", "n", 30], ["t", 168.5, 116, "22", "n", 30], ["t", 233.5, 116, "22", "n", 30], ["t", 298.5, 116, "22", "n", 30], ["t", 363.5, 116, "22", "n", 30], ["t", 428.5, 116, "22", "n", 30], ["t", 493.5, 116, "22", "n", 30]]}],
+    ["3/8 means 3 of the 8 parts. Look at the 3 blue parts.", {"k": "own", "marks": [["path", "M6,79 H201 V153 H6 Z", "r"]]}],
+    ["So add the 3 blue parts. Write how many riyals.", {"k": "own", "marks": [["path", "M6,79 H201 V153 H6 Z", "r"], ["path", "M8,161 V170 H199 V161", "r"], ["t", 103.5, 193, "QR ?", "r", 28]], "crop": [0, 0, 532, 215]}]
+   ]
+  },
+  "fill": ["66"]
  },
  "wedo-0": {
   "goal": "We find: 2/3 of 36.",
@@ -113,19 +131,35 @@
  "wedo-3": {
   "goal": "We find: how much money Dana has now.",
   "steps": [
-   "1/2 of 120: 120 ÷ 2 = 60. 60 is left.",
-   "Draw a new bar for 60 in 4 equal parts.",
-   "1/4 of 60: 60 ÷ 4 = 15. She spends 15.",
-   "60 − 15 = 45.",
-   "So Dana has QR 45 now."
+   "1/2 of 120: 120 ÷ 2 = 60. QR 60 is left.",
+   "1/4 of the 60 that is left: 60 ÷ 4 = 15.",
+   "Take the 15 away from the 60.",
+   "So 60 − 15 = 45. Dana has QR 45 now."
   ],
-  "why": "She spends 60, then 15 of the 60 left: 120 − 60 − 15 = 45.",
+  "why": "The second fraction is of what is left, not of QR 120.",
   "say": [
    "Half of 120 is 60.",
    "1/4 of 60 is 15.",
    "60 − 15 = 45."
   ],
-  "answer": "Dana has QR 45 now."
+  "answer": "Dana has QR 45 now.",
+  "pic": {
+   "fp": "esi8fa",
+   "make": [
+    ["Take QR 120: 12 notes of QR 10.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
+    ["Dana spends 1/2. Share the notes into 2 equal groups. Move 1 group away.", {"k": "grp", "n": 2, "each": 6, "as": "txt", "t": "QR 60", "names": ["left", "spent"], "ring": [0]}],
+    ["Exchange 2 notes of QR 10 for 4 notes of QR 5. Now QR 60 makes 4 equal groups.", {"k": "grp", "n": 4, "each": 0, "as": "txt", "t": "10 + 5", "names": "1/4"}],
+    ["Dana spends 1 of the 4 groups. Count the money that is left.", {"+": 1, "names": ["left", "left", "left", "spent"], "ring": [0, 1, 2]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 120, 1/2 and 1/4 of what is left.", {"k": "story", "nums": ["QR 120", "1/2", "1/4"], "q": "How much does Dana have now?"}],
+    ["Draw a bar for QR 120. Cut it in 2 equal parts. Cross out the half Dana spends.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]], "under": [[0, 0, "left"], [1, 1, "spent"]]}]}],
+    ["Draw a new bar for the QR 60 left. Cut it into 4 equal parts: 60 ÷ 4 = 15.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]]}, {"n": [4, 15, "15", "g"]}]}],
+    ["Dana spends 1/4 of the new bar. Cross out 1 part.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]]}, {"n": [4, 15, "15", "g"], "gone": 1}]}],
+    ["So write how much money is in the 3 parts that are left.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]]}, {"n": [4, 15, "15", "g"], "gone": 1, "under": [[0, 2, "?"]]}]}]
+   ]
+  },
+  "fill": ["45"]
  },
  "youdo-0": {
   "goal": "We find: 1/4 of 28.",
@@ -161,18 +195,35 @@
  "youdo-6": {
   "goal": "We find: how many boys play football.",
   "steps": [
-   "Girls: 540 ÷ 9 = 60. 4 × 60 = 240 girls.",
+   "Girls: 540 ÷ 9 = 60, and 4 × 60 = 240.",
    "Boys: 540 − 240 = 300.",
-   "Half of the boys: 300 ÷ 2 = 150.",
-   "So 150 boys play football."
+   "Half of the boys play football.",
+   "So 300 ÷ 2 = 150. 150 boys play football."
   ],
-  "why": "300 boys, and half of 300 is 150.",
+  "why": "The half is half of the boys, not half of the school.",
   "say": [
    "240 girls.",
    "300 boys.",
-   "Half is 150."
+   "Half of 300 is 150."
   ],
-  "answer": "150 boys play football."
+  "answer": "150 boys play football.",
+  "pic": {
+   "fp": "1dzcntd",
+   "make": [
+    ["Put out 9 plates for 540 students. Share: 540 ÷ 9 = 60 on each plate.", {"k": "grp", "n": 9, "each": 0, "as": "txt", "t": "60"}],
+    ["4/9 are girls. Mark 4 plates for girls. The other 5 plates are boys.", {"+": 1, "names": ["boys", "boys", "boys", "boys", "boys", "girls", "girls", "girls", "girls"], "ring": [0, 1, 2, 3, 4]}],
+    ["Take a paper strip for the boys: 5 × 60 = 300.", {"k": "bar", "rows": [{"top": "300 boys", "parts": [[300, "", "g"]]}]}],
+    ["Fold the strip in half. 1 half is the boys who play football.", {"k": "bar", "rows": [{"top": "300 boys", "n": [2, 150, ["?", ""], "g"], "shade": 1, "under": [[0, 0, "football"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 540, 4/9 and 1/2 of the boys.", {"k": "story", "nums": ["540", "4/9", "1/2"], "q": "How many boys play football?"}],
+    ["Draw a bar for 540 in 9 equal parts. Find 1 part: 540 ÷ 9 = 60.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"]]}]}],
+    ["4 parts are girls. The other 5 parts are boys: 5 × 60 = 300.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"]], "under": [[0, 4, "boys"], [5, 8, "girls"]]}]}],
+    ["Draw a new bar for the 300 boys. Cut it in half.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"]]}, {"n": [2, 150, "", "g"], "shade": 1, "under": [[0, 1, "300 boys"]]}]}],
+    ["So find half of 300. Write how many boys play football.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"]]}, {"n": [2, 150, "", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}]
+   ]
+  },
+  "fill": ["150"]
  },
  "exit-0": {
   "goal": "We find: 3/5 of 200.",
@@ -189,7 +240,8 @@
    "3/5 of 200 is 120."
   ],
   "answer": "3/5 of 200 = 120.",
-  "note": "Exit answer key is empty; 120 is worked out (200 ÷ 5 = 40, 3 × 40)."
+  "note": "Exit answer key is empty; 120 is worked out (200 ÷ 5 = 40, 3 × 40).",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: 5/6 of 240 m.",
@@ -206,7 +258,8 @@
    "5/6 of 240 is 200."
   ],
   "answer": "5/6 of 240 m is 200 m.",
-  "note": "Exit answer key is empty; 200 m is worked out (240 ÷ 6 = 40, 5 × 40)."
+  "note": "Exit answer key is empty; 200 m is worked out (240 ÷ 6 = 40, 5 × 40).",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: 3/4 of 28.",
@@ -245,32 +298,63 @@
   "steps": [
    "Draw a bar for 63 in 7 equal parts.",
    "Find 1 part: 63 ÷ 7 = 9.",
-   "3/7 is 3 parts: 3 × 9 = 27.",
-   "So circle a) 27."
+   "3/7 is 3 parts of 9.",
+   "So 3 × 9 = 27. Circle a) 27."
   ],
-  "why": "1 part is 9, and 3 parts are 27.",
+  "why": "1 part is 9, and we need 3 parts.",
   "say": [
    "1 part: 63 ÷ 7 = 9.",
    "3 parts: 3 × 9 = 27.",
    "3/7 of 63 is 27."
   ],
-  "answer": "3/7 of 63 is a) 27."
+  "answer": "3/7 of 63 is a) 27.",
+  "pic": {
+   "fp": "1v6ff63",
+   "make": [
+    ["Take 63 counters.", {"k": "arr", "r": 3, "c": 21}],
+    ["The bottom number is 7. Share the counters into 7 equal groups: 9 in each.", {"k": "grp", "n": 7, "each": 9, "names": "1/7"}],
+    ["The top number is 3. Take 3 groups. Count the counters in them.", {"+": 1, "ring": [0, 1, 2]}]
+   ],
+   "see": [
+    ["Draw a bar for 63. Cut it into 7 equal parts.", {"k": "bar", "rows": [{"top": "63", "n": [7, 9.0, "", "o"], "shade": 0}]}],
+    ["Find 1 part: 63 ÷ 7 = 9.", {"k": "bar", "rows": [{"top": "63", "n": [7, 9.0, "9", "o"], "shade": 0}]}],
+    ["3/7 is 3 of the parts. Color 3 parts.", {"k": "bar", "rows": [{"top": "63", "n": [7, 9.0, "9", "o"], "shade": 3, "under": [[0, 2, "3/7"]]}]}],
+    ["So find 3 groups of 9. Circle the answer.", [{"k": "bar", "rows": [{"top": "63", "n": [7, 9.0, "9", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}, {"k": "cards", "items": ["a) 27", "b) 9", "c) 21", "d) 147"]}]]
+   ]
+  },
+  "fill": ["27"]
  },
  "youdo-5": {
   "goal": "We find: the missing numerator.",
   "steps": [
    "Draw a bar for 960 in 12 equal parts.",
    "Find 1 part: 960 ÷ 12 = 80.",
-   "How many 80s make 560? 560 ÷ 80 = 7.",
-   "So 7/12 of 960 = 560."
+   "Find how many 80s make 560.",
+   "So 560 ÷ 80 = 7. The missing numerator is 7."
   ],
-  "why": "7 parts of 80 make 560.",
+  "why": "The numerator tells how many parts of 80 make 560.",
   "say": [
    "1 part: 960 ÷ 12 = 80.",
    "560 ÷ 80 = 7.",
    "The numerator is 7."
   ],
-  "answer": "7/12 of 960 = 560."
+  "answer": "7/12 of 960 = 560.",
+  "pic": {
+   "fp": "1kjlbwr",
+   "make": [
+    ["Take 12 cards. Together they are 960. Each card is 960 ÷ 12 = 80.", {"k": "grp", "n": 12, "each": 0, "as": "txt", "t": "80"}],
+    ["Count the cards in 80s: 80, 160, 240 ... Write each total under its card.", {"+": 1, "names": ["80", "160", "240", "", "", "", "", "", "", "", "", ""], "ring": [0, 1, 2]}],
+    ["Keep going until the total is 560. Stop there. Count the cards you used.", {"+": 1, "names": ["80", "160", "240", "...", "...", "...", "560", "", "", "", "", ""], "ring": [0, 1, 2, 3, 4, 5, 6]}]
+   ],
+   "see": [
+    ["The bottom number is 12. Draw a bar for 960 in 12 equal parts.", {"k": "bar", "rows": [{"top": "960", "n": [12, 80, "", "w"]}]}],
+    ["Find 1 part: 960 ÷ 12 = 80.", {"k": "bar", "rows": [{"top": "960", "n": [12, 80, "80", "w"]}]}],
+    ["Use a number line in 80s. Start at 0. Make jumps of 80.", {"k": "line", "lo": 0, "hi": 960, "step": 80, "lab": [0, 80, 160, 240, 560, 960], "jumps": [[0, 80, null], [80, 160, null], [160, 240, null]]}],
+    ["Keep going until you land on 560.", {"k": "line", "lo": 0, "hi": 960, "step": 80, "lab": [0, 80, 160, 240, 560, 960], "jumps": [[0, 80, null], [80, 160, null], [160, 240, null], [240, 320, null], [320, 400, null], [400, 480, null], [480, 560, null]]}],
+    ["So count the jumps. Each jump is 1 part. Write the missing top number.", [{"k": "line", "lo": 0, "hi": 960, "step": 80, "lab": [0, 80, 160, 240, 560, 960], "jumps": [[0, 80, null], [80, 160, null], [160, 240, null], [240, 320, null], [320, 400, null], [400, 480, null], [480, 560, null]]}, {"k": "eq", "rows": ["?/12 of 960 = 560"]}]]
+   ]
+  },
+  "fill": ["7"]
  },
  "youdo-7": {
   "goal": "We decide: true or false for each one.",
@@ -285,7 +369,23 @@
    "3/4 of 20 is 15.",
    "16 is false."
   ],
-  "answer": "2/3 of 18 = 12: True. 3/4 of 20 = 16: False (it is 15)."
+  "answer": "2/3 of 18 = 12: True. 3/4 of 20 = 16: False (it is 15).",
+  "pic": {
+   "fp": "1t1pwvj",
+   "make": [
+    ["Take 18 counters. Share them into 3 equal groups.", {"k": "grp", "n": 3, "each": 6, "names": "1/3"}],
+    ["2/3 is 2 of the groups. Count the counters in 2 groups. Is it 12?", {"+": 1, "ring": [0, 1]}],
+    ["Take 20 counters. Share them into 4 equal groups.", {"k": "grp", "n": 4, "each": 5, "names": "1/4"}],
+    ["3/4 is 3 of the groups. Count the counters in 3 groups. Is it 16?", {"+": 1, "ring": [0, 1, 2]}]
+   ],
+   "see": [
+    ["Look at 2/3 of 18. Draw a bar of 18. Cut it into 3 equal parts: 18 ÷ 3 = 6.", {"k": "bar", "rows": [{"top": "18", "n": [3, 6, "6", "w"]}]}],
+    ["Shade 2 parts. Add them: 6 + 6 = 12. Look at the number on the card.", {"k": "bar", "rows": [{"top": "18", "n": [3, 6, "6", "o"], "shade": 2, "under": [[0, 1, "12"]]}]}],
+    ["Look at 3/4 of 20. Draw a bar of 20. Cut it into 4 equal parts: 20 ÷ 4 = 5.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "5", "w"]}]}],
+    ["Shade 3 parts. Add them: 5 + 5 + 5 = 15. Look at the number on the card.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "5", "g"], "shade": 3, "under": [[0, 2, "15"]]}]}],
+    ["So circle True when the bar and the card match. Circle False when they do not.", {"k": "bar", "rows": [{"lab": "2/3 of 18", "n": [3, 6, "6", "o"], "shade": 2, "under": [[0, 1, "12"]]}, {"lab": "3/4 of 20", "n": [4, 5, "5", "g"], "shade": 3, "under": [[0, 2, "15"]]}]}]
+   ]
+  }
  },
  "warm-1": {
   "goal": "We find: 3 kg = ? g.",
@@ -319,16 +419,86 @@
  "warm-2": {
   "goal": "We find: 11/4 as a mixed number.",
   "steps": [
-   "11 fourths: 4 fourths make 1 whole.",
-   "2 wholes use 8 fourths; 3 fourths are left.",
-   "So 11/4 = 2 3/4."
+   "11/4 is 11 fourths. 4 fourths make 1 whole.",
+   "Shade 11 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fourths left over.",
+   "So 2 full bars and 3 fourths left over. 11/4 = 2 3/4."
   ],
-  "why": "4 fourths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "4 fourths make 1 whole. The full bars are the wholes. The fourths left over are the fraction.",
   "say": [
    "4 fourths make 1 whole.",
-   "2 wholes, 3 left.",
+   "Ring the wholes, count the rest.",
    "11/4 = 2 3/4."
   ],
   "answer": "11/4 = 2 3/4."
+ },
+ "pre-0": {
+  "goal": "We find: 2,100 ÷ 7.",
+  "steps": [
+   "2,100 is 21 hundreds.",
+   "21 ÷ 7 = 3.",
+   "So 21 hundreds ÷ 7 = 3 hundreds. 2,100 ÷ 7 = 300."
+  ],
+  "why": "We divide the hundreds, and they stay hundreds.",
+  "say": [
+   "2,100 is 21 hundreds.",
+   "21 ÷ 7 = 3.",
+   "3 hundreds is 300."
+  ],
+  "answer": "2,100 ÷ 7 = 300.",
+  "pic": {
+   "fp": "1321fop",
+   "see": [
+    ["2,100 is 21 hundreds. Draw 21 counters. Each counter is 1 hundred.", {"k": "arr", "r": 3, "c": 7, "top": "21 hundreds"}],
+    ["Divide by 7: share the 21 counters into 7 equal groups.", {"k": "grp", "n": 7, "each": 3}],
+    ["So look at 1 group. Each counter is still 1 hundred. Choose 30, 300 or 3,000.", [{"k": "grp", "n": 7, "each": 3, "ring": [0]}, {"k": "eq", "rows": ["2,100 ÷ 7 = ?"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 1/3 of 12.",
+  "steps": [
+   "1/3 means 1 of 3 equal parts.",
+   "Share 12 into 3 equal parts.",
+   "So 12 ÷ 3 = 4. 1/3 of 12 is 4."
+  ],
+  "why": "To find 1 third, divide by 3.",
+  "say": [
+   "1 third: divide by 3.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "1/3 of 12 = 4.",
+  "pic": {
+   "fp": "11w5vk3",
+   "see": [
+    ["Draw a bar for 12. Draw 12 dots.", [{"k": "bar", "rows": [{"top": "12", "parts": [[12, "", "w"]]}]}, {"k": "arr", "r": 1, "c": 12}]],
+    ["1/3 means 1 of 3 equal parts. Cut the bar into 3 parts. Share the dots into 3 groups.", [{"k": "bar", "rows": [{"top": "12", "n": [3, 4, "1/3", "o"], "shade": 1}]}, {"k": "grp", "n": 3, "each": 4}]],
+    ["So write how many dots are in 1 group: 12 ÷ 3.", [{"k": "bar", "rows": [{"top": "12", "n": [3, 4, ["?", "", ""], "o"], "shade": 1}]}, {"k": "grp", "n": 3, "each": 4, "ring": [0]}]]
+   ]
+  },
+  "fill": ["4"]
+ },
+ "pre-2": {
+  "goal": "We find: the denominator of 5/6.",
+  "steps": [
+   "The denominator is the bottom number.",
+   "It tells how many equal parts are in the whole.",
+   "So the denominator of 5/6 is 6."
+  ],
+  "why": "The whole has 6 equal parts, and 5 are colored.",
+  "say": [
+   "The denominator is at the bottom.",
+   "6 equal parts."
+  ],
+  "answer": "The denominator is 6.",
+  "pic": {
+   "fp": "uwm3tu",
+   "see": [
+    ["The bottom number tells how many equal parts are in the whole. Draw the bar.", {"k": "frac", "items": [[0, 6]]}],
+    ["The top number, 5, tells how many parts to color. It is the numerator.", {"k": "frac", "items": [[5, 6]]}],
+    ["So count all the equal parts in the bar. Write the bottom number.", [{"k": "frac", "items": [[5, 6]]}, {"k": "eq", "rows": ["5/?"]}]]
+   ]
+  },
+  "fill": ["6"]
  }
 }

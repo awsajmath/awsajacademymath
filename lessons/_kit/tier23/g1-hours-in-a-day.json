@@ -2,13 +2,12 @@
  "slug": "g1-hours-in-a-day",
  "lines": {
   "4cfb8647e5": "Prerequisite first: double 2 is 4 and double 10 is 20. Then double 12.",
-  "78e1e808e9": "Say it first: class counts in 5s round the clock, touching each number, to 60.",
+  "b1327211d9": "Say it first: class counts in 5s around the clock, touching each number, to 60.",
   "bff002e55a": "Smaller: count in 2s from 2 to 10 first. Then 18, 20, 22.",
   "71cd29bab2": "Smaller: 10 less than 14 first (4). Then 10 less than 24.",
   "ed40c79302": "Choice of 2: show 8 o'clock and 3 o'clock. Ask, which hand is on 8?",
-  "c3441f5d6c": "Say it first: class counts in 5s round the clock to 60. Then circle 60.",
   "c1e8326ae8": "Choice of 2: a sun picture and a moon picture. Ask, which is night?",
-  "213fbf676c": "Act it out: turn the hour hand round once (12), then again (12 more). Say 12 + 12 = 24.",
+  "46b5ca135b": "Act it out: turn the hour hand round once (12), then again (12 more). Say 12 + 12 = 24.",
   "45d098f428": "Give the first step: 1 turn is 12 hours is written. Student adds 12 more.",
   "147c6a0588": "Choice of 2: show only 8 in the morning and 12 noon. Then ask, when else is it 8?",
   "09241c297f": "Fewer: do 12 in the day is noon only. Then midnight.",
@@ -24,6 +23,8 @@
   "5eeea50544": "Act it out: clap once. Ask, is it long or short? Then choose hours or seconds.",
   "12785427c1": "Fewer: show a) and b) only. Ask, 2 at night or 2 in the day: when do you sleep?",
   "7bef72e2f0": "Choice of 2: hours or seconds only. Ask, is a school day long or short?",
-  "d98e931449": "Partly done: the hour hand goes round 2 times is written. Student writes 12 + 12 = 24."
+  "6e73b54e09": "Prerequisite first: 12 + 12 = 24. Then ask, true or false, midnight to midnight is 12 hours?",
+  "6fc3121d78": "Say it first: class counts in 5s around the clock to 60. Then circle 60.",
+  "9335629ffc": "Partly done: the hour hand goes around 2 times is written. Student writes 12 + 12 = 24."
  }
 }

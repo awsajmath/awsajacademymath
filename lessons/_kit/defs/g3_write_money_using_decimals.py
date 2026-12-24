@@ -3,7 +3,7 @@ Sources: WRM Year 4 Summer Block 2 (Money) Step 1 teaching slides, worksheet, an
 its Guide D teaching guide (Curriculum Hub). Money is Qatari, not UK or US (Tim, 24 Nov): plain QR notes and plain
 coins labeled with the riyal decimal (0.50, 0.25, 0.10, 0.05, 0.01). QR 1 = 100 dirhams, so 1 dirham is one hundredth
 of a riyal (4.NF.C.6: 45 dh = 45 hundredths of QR 1 = QR 0.45) and dirhams always fill the 2 places after the decimal
-point. This W37 lesson revisits the step (the site also lists it in W22 as "Pounds, tens, ones and pence") with new
+point. This W37 lesson revisits the step (the site also lists it in W22 as "Riyals, tens, ones and dirhams") with new
 numbers, the hundredths-as-a-fraction link, a 0 to QR 1 number line and short money word problems (4.MD.A.2).
 Pictures: money in rows, a money place value chart (QR 10 · QR 1 · 0.10 · 0.01), a hundred square (QR 1), a number
 line. Test formats practised: 4-option multiple choice, circle all that apply, True / False with "Explain why",
@@ -219,10 +219,10 @@ done(L, warm=[
       "7 tenths is 0.7.", "Frame: “7 tenths is 0.___.”", "Shade 7 of 10 parts on a tenths strip.",
       "Writing 7.0 or 0.07. Response: “1 place after the point is tenths.”", [DG(7, grid=10)],
       S(["Fold a strip into 10 parts. Shade 7.", "7 tenths."], ["Draw an O t chart: 0, 7.", "Read: 0.7."], "“7 tenths is 0.7.”", [DG(7, grid=10)])),
-    W("In this box we find the minutes in 1 hour.", ["The minute hand goes all the way round once.", "Count in 5s: 5, 10 … 60.", "60 minutes."],
-      "1 hour is 60 minutes.", "Frame: “1 hour is ___ minutes.”", "Count in 5s round a real clock.",
-      "Writing 100 or 12. Response: “Count the minutes round the clock in 5s.”", [CLK("3:00", "4:00")],
-      S(["Turn the minute hand of a real clock once round.", "Count in 5s: 60."], ["Draw a clock face. Write 5, 10 … by each number.", "The last one is 60."], "“1 hour is 60 minutes.”", [CLK("3:00", "4:00")])),
+    W("In this box we find the minutes in 1 hour.", ["The minute hand goes all the way around once.", "Count in 5s: 5, 10 … 60.", "60 minutes."],
+      "1 hour is 60 minutes.", "Frame: “1 hour is ___ minutes.”", "Count in 5s around a real clock.",
+      "Writing 100 or 12. Response: “Count the minutes around the clock in 5s.”", [CLK("3:00", "4:00")],
+      S(["Turn the minute hand of a real clock once around.", "Count in 5s: 60."], ["Draw a clock face. Write 5, 10 … by each number.", "The last one is 60."], "“1 hour is 60 minutes.”", [CLK("3:00", "4:00")])),
     W("In this box we round 345 to the nearest 10.", ["345 is between 340 and 350.", "The ones digit is 5: halfway rounds up.", "350."],
       "Find the 2 tens on each side. 5 or more rounds up.", "Frame: “345 rounds to ___.”", "Use a number line from 340 to 350.",
       "Writing 340. Response: “345 is exactly halfway. Halfway rounds up.”", [NL(340, 350, 1, labels="ends", marks=[345])],

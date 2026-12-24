@@ -95,7 +95,7 @@
     });
     const yl = sl('You Do', s => s.querySelector('.ylist') && !s.querySelector('.ylist.ans'))[0];
     const lis = yl ? [...yl.querySelectorAll('.ylist > li')] : [];
-    const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !/^Extra Practice/.test(bar(s)));
+    const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !s.dataset.ms && !/^Extra Practice/.test(bar(s)));
     const yd = Object.keys(GP).filter(k => k.startsWith('youdo-') && /^You Do \d+/.test(GP[k].label));
     yd.forEach(k => { const i = num(k, 'You Do'), key = 'youdo-' + k.split('-')[1];
       if (lis.length === yd.length) at[key] = { el: lis[i], kind: 'row' }; else if (single.length === yd.length) at[key] = { el: single[i], kind: 'slide' }; });
@@ -106,6 +106,7 @@
     const xp = Object.keys(GP).filter(k => /^Extra Practice \d+/.test(GP[k].label));
     if (extra.length === xp.length) xp.forEach(k => { const part = k.split('-')[0];
       if (part === 'youdo' || part === 'exit') at[part + '-' + k.split('-')[1]] = { el: extra[num(k, 'Extra Practice')], kind: 'slide' }; });
+    secs.forEach(s => { if (s.dataset.sec === 'Homework' && s.dataset.q) at[s.dataset.q] = { el: s, kind: 'slide' }; });   // homework.js
     return at;
   }
 
@@ -399,7 +400,8 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
       const d = document.createElement('div'); d.className = 'rgw-p'; d.dataset.code = c.p.code; d.dataset.type = c.p.type;
       if (c.j != null) d.dataset.ladderLevel = String(c.j + 1);
       const lvl = !key && c.Ld && c.j != null ? `<div class="rgw-lv">${esc(levelWords(c.Ld, c.j))}${levelLabel(c.Ld, c.j) ? ' · ' + esc(levelLabel(c.Ld, c.j)) : ''}</div>` : '';
-      d.innerHTML = lvl + cardHTML(c.p, key) + (key ? '' : `<div class="rgw-key">${esc(c.p.answer)}</div>`);
+      // the answers slide holds the problem twice: without its answer until Next or Show answer (Tim 23 Dec), then with it
+      d.innerHTML = lvl + (key ? cardHTML(c.p, false) : '') + cardHTML(c.p, key) + (key ? '' : `<div class="rgw-key">${esc(c.p.answer)}</div>`);
       box.appendChild(d);
       fitBox(box, d);
     };
@@ -421,10 +423,10 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   // the card fills what the box has left (its number, buttons and level line keep their room)
   function fitBox(box, d) {
     const go = () => {
-      const wrap = d.querySelector('.rgw-cw'); if (!wrap || !box.clientHeight) return;
+      const wraps = [...d.querySelectorAll('.rgw-cw')]; if (!wraps.length || !box.clientHeight) return;
       const cs = getComputedStyle(box), padL = parseFloat(cs.paddingLeft) || 0, padR = parseFloat(cs.paddingRight) || 0;
-      let used = 0; [...d.children].forEach(k => { if (k !== wrap && getComputedStyle(k).display !== 'none') used += k.offsetHeight + 6; });
-      scaleCard(wrap, box.clientWidth - padL - padR - 8, box.clientHeight - 44 - used);
+      let used = 0; [...d.children].forEach(k => { if (!wraps.includes(k) && getComputedStyle(k).display !== 'none') used += k.offsetHeight + 6; });
+      wraps.forEach(w => scaleCard(w, box.clientWidth - padL - padR - 8, box.clientHeight - 44 - used));
     };
     go(); requestAnimationFrame(go); setTimeout(go, 300);
   }
@@ -464,13 +466,18 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     const wu = P.slides.find(s => s.dataset.sec === 'Warm-up' && s.querySelector('.w4grid') && !s.querySelector('.aval'));
     const cells = wu ? [...wu.querySelectorAll('.w4grid > .wcell')] : [], ans = answersCells();
     // every box of the set, in order: a made problem, or the lesson's own (its words and picture; its answer from the answers slide)
+    // an answer as plain words: a fraction in it reads 1 3/4, not 1 34
+    const ansText = a => { const c = a.cloneNode(true); c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = n.textContent + '/' + d.textContent; });
+      return c.textContent.replace(/^=\s*/, ''); };
     const items = cells.map((cell, i) => {
       const m = ws.find(x => x.n === i), c = m && WS.cur[m.q];
       if (c) return { p: c.p, same: isSame(i) };
-      const cl = cell.cloneNode(true); cl.querySelectorAll('.badge, .pm, .rgb, .rgw-same, .wtag, .rgw-p, button, .answer').forEach(x => x.remove());
-      const own = cl.innerHTML;
+      const cl = cell.cloneNode(true); cl.querySelectorAll('.badge, .pm, .rgb, .rgw-same, .wtag, .rgw-p, button, .answer, .wansv').forEach(x => x.remove());
+      const fi = cl.querySelector('.fillin'); if (fi) cl.innerHTML = fi.innerHTML;   // the slide's own scaled frame stays on the slide
+      cl.querySelectorAll('.wtxt, .wside, .wvis, .wvis > svg, .wvis > img').forEach(x => x.removeAttribute('style'));
+      const own = cl.innerHTML.replace(/\d+<b class="gdp">\.<\/b>\d+/g, '<span class="mglue">$&</span>');   // a decimal stays on one line
       const a = ans[i] && ans[i].querySelector('.aval');
-      return { same: isSame(i), own: own.replace(/<span class="kd ans">[^<]*<\/span>/g, '<span class="kd"></span>'), ans: a ? a.textContent.replace(/^=\s*/, '') : '' };
+      return { same: isSame(i), own: own.replace(/<span class="kd ans">[^<]*<\/span>/g, '<span class="kd"></span>'), ans: a ? ansText(a) : '' };
     });
     // "Fill the page" (Tim, 6 Dec): the set's problems first, then problems like them (the same type and level, in turn)
     // until the page is full (10: 5 rows of 2)
@@ -490,7 +497,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
       (key ? '<span class="rg-keytag">Key</span>' : '') + `<span class="rg-lvl">${esc(WS.level ? 'Level ' + WS.level.n + ' of ' + WS.level.of : WS.k ? (WS.k > 0 ? 'Harder ' : 'Easier ') + Math.abs(WS.k) : 'Lesson level')}</span>` +
       `<h2>Warm-up</h2><div class="rg-sub">${esc(L.title || '')} · ${items.length} problems${items.length > cells.length ? ': the set, then more like it' : ''}</div><div class="rg-sub rg-lvlname">${esc(name)}</div><div class="rg-rule"></div>` +
       `<div class="rg-grid" style="grid-template-rows:repeat(${Math.ceil(items.length / 2)},minmax(0,1fr))">${items.map((it, i) => box(it, i, key)).join('')}</div>` +
-      `<div class="rg-foot"><span>${esc(grade)} · Warm-up${key ? ' · Key' : ''}${WS.made ? ' · set ' + WS.n : ''}</span><span>Awsaj Academy</span></div></div></div>`;
+      `<div class="rg-foot"><span>${esc(grade)} · Warm-up${key ? ' · Key' : ''}${WS.made ? ' · set ' + WS.n : ''}</span></div></div></div>`;
     const css = wu ? [...wu.querySelectorAll('style')].map(s => s.outerHTML).join('') : '';
     const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="${esc(DIR)}">
 <title>${esc(title)}</title><link rel="stylesheet" href="regenview.css">${css}<style>
@@ -498,13 +505,17 @@ html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
 .rgpp-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:14px;padding:10px 18px;background:#fff;border-bottom:1px solid #d6dce6;font:700 18px Lexend,Andika,sans-serif;color:#1F4E8C}
 .rgpp-bar span{flex:1}.rgpp-bar small{font:400 14px Andika,sans-serif;color:#555}
 .rgpp-bar button{font:700 18px Lexend,Andika,sans-serif;min-height:48px;padding:0 22px;border-radius:12px;border:2px solid #1F4E8C;background:#1F4E8C;color:#fff;cursor:pointer}
-.rg-pages{padding:16px}.rg-pages[hidden]{display:none!important}.rgpp-bar .rgpp-ch{background:#fff;color:#1F4E8C}.rgpp-bar .rgpp-ch[aria-pressed=true]{background:#FFF3C4;color:#1F4E8C;border-color:#C48A00}.rgw-own{font-size:20px;text-align:center;padding:8px;zoom:.7;overflow:hidden}.rgw-own svg{max-width:100%;height:auto;max-height:150px}.rgw-own .wtxt{font-size:22px}.rgw-ownans{color:#c62828;font:700 22px Andika,sans-serif;text-align:center}
+.rg-pages{padding:16px}.rg-pages[hidden]{display:none!important}.rgpp-bar .rgpp-ch{background:#fff;color:#1F4E8C}.rgpp-bar .rgpp-ch[aria-pressed=true]{background:#FFF3C4;color:#1F4E8C;border-color:#C48A00}/* the lesson's own problems, copied from the slide: whole on their card (24 Dec: boxes and words ran off the side) */
+.rgw-own{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-size:20px;text-align:center;padding:4px}
+.rgw-own .wtxt{display:block;flex:none;width:100%;margin:0;font-size:22px;font-weight:400;white-space:normal!important}.rgw-own .jbox{--js:40px!important;border-width:2.5px}.rgw-own .jbox>.jd+.jd{border-left-width:2px}
+.rgw-own .fillarea,.rgw-own .fillin{display:contents!important}.rgw-own .mglue{white-space:nowrap}.rgw-own .wside{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%!important;margin:0!important;padding:0!important}.rgw-own .sbelow{font-size:22px!important;margin:0!important;max-width:100%}
+.rgw-own .wvis{max-width:100%;height:auto}.rgw-own .wvis svg,.rgw-own .wvis img{width:auto;max-width:100%!important;height:auto;max-height:170px}.rgw-ownans{color:#c62828;font:700 22px Andika,sans-serif;text-align:center}
 @media print{.rgpp-bar{display:none}html,body{background:#fff}.rg-pages{display:block;padding:0}.rg-pagewrap{--s:1!important;box-shadow:none;page-break-after:always;break-after:page}@page{size:A4;margin:0}}
 </style></head><body><div class="rgpp-bar"><span>Warm-up <small>${esc(name)} · ${esc(L.title || '')} · ${esc(grade)}. The key comes after the problems.</small></span><button type="button" class="rgpp-ch" data-ch="pages" aria-pressed="true">Only these problems</button><button type="button" class="rgpp-ch" data-ch="pagesFill" aria-pressed="false">Fill the page</button><button type="button" onclick="window.print()">Print</button></div>
 <div class="rg-pages" id="pages" data-set="${esc(name)}">${page(false, items)}${page(true, items)}</div>
 <div class="rg-pages" id="pagesFill" data-set="${esc(name)}" hidden>${page(false, fill)}${page(true, fill)}</div>
 <script src="regenview.js"><\/script><script>
-function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','pagesFill'].forEach(function(id){document.getElementById(id).style.setProperty('--s',s.toFixed(3));});AwsajRegenView.fit(document);}
+function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','pagesFill'].forEach(function(id){document.getElementById(id).style.setProperty('--s',s.toFixed(3));});AwsajRegenView.fit(document);[].forEach.call(document.querySelectorAll('.rgw-own'),function(o){if(!o.clientWidth)return;o.style.zoom=1;for(var z=1;z>.5&&(o.scrollWidth>o.clientWidth+1||o.scrollHeight>o.clientHeight+1);)o.style.zoom=z-=.05;});}
 [].forEach.call(document.querySelectorAll('.rgpp-ch'),function(b){b.onclick=function(){[].forEach.call(document.querySelectorAll('.rgpp-ch'),function(x){x.setAttribute('aria-pressed',String(x===b));document.getElementById(x.dataset.ch).hidden=x!==b;});fitAll();};});
 fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
 <\/script></body></html>`;
@@ -532,7 +543,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   const XB = { sel: null, lv: {}, lay: 'sections', left: true, key: false, n: 0 };
   function xbTypes() {
     const seen = new Map();
-    R.list.forEach(m => { const pr = Object.assign({}, m.params); delete pr.tier;
+    R.list.forEach(m => { if (m.part === 'hw') return; const pr = Object.assign({}, m.params); delete pr.tier;
       const k = m.type + '|' + JSON.stringify(pr); if (!seen.has(k)) seen.set(k, { k, type: m.type, params: m.params, part: m.part }); });
     return [...seen.values()];
   }
@@ -621,10 +632,19 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
       return Object.keys(GP).filter(q => GP[q].pid && mine[GP[q].pid]).map(q => { const [type, params, hide] = mine[GP[q].pid];
         return { part: 'q', n: +q.split('-')[1], type, params, hide: hide || '', tier: params.tier, q }; });
     }
+    if (L.mwSheet) return [];   // an MW4K sheet has no lesson problems to match
     const d = await (await fetch(DIR + 'regen_matches.json')).json();
     const ms = ((d && d.lessons) || {})[L.id] || [];
     SPECS = (d && d.specs) || [];
-    return ms.map(([part, n, type, params, hide, lad]) => ({ part, n, type, params, hide: hide || '', tier: params.tier, lad: lad || null, q: QK[part] + '-' + n }));
+    // the homework's questions (homework.js): from the paper's matches, by the question's item id
+    let hw = [];
+    if (window.AwsajHomework && window.AwsajHomework.file) try {
+      const [slug, name] = window.AwsajHomework.file.split('/'), r = await fetch(DIR + 'paper_matches/' + slug + '.json');
+      const mine = r.ok ? (((await r.json()) || {}).papers || {})[name] || {} : {};
+      hw = Object.keys(GP).filter(q => /^hw-/.test(q) && GP[q].pid && mine[GP[q].pid]).map(q => { const [type, params, hide] = mine[GP[q].pid];
+        return { part: 'hw', n: +q.split('-')[1], type, params, hide: hide || '', tier: params.tier, q }; });
+    } catch (e) { }
+    return ms.map(([part, n, type, params, hide, lad]) => ({ part, n, type, params, hide: hide || '', tier: params.tier, lad: lad || null, q: QK[part] + '-' + n })).concat(hw);
   }
   let tries = 0;
   (function wait() {

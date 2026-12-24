@@ -123,7 +123,8 @@
    "The mass is 44 g."
   ],
   "answer": "44 g",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["ring", 180.1, 220.4, 36, 36], ["ring", 126.0, 238.0, 36, 36]]}, [{"k": "own", "marks": [["ring", 180.1, 220.4, 36, 36], ["ring", 126.0, 238.0, 36, 36]], "h": 210}, {"k": "gk", "p": [["nl", 40, 50, 2, {"j": [[40, 42, "+2", 0], [42, 44, "+2", 0], [44, 46, "+2", 0], [46, 48, "+2", 0], [48, 50, "+2", 0]], "m": {}, "l": [40, 50]}]]}], [{"k": "own", "marks": [["ring", 180.1, 220.4, 36, 36]], "h": 210}, {"k": "gk", "p": [["nl", 40, 50, 2, {"j": [[40, 42, "+2"], [42, 44, "+2"]], "m": {"40": "r", "44": "?"}, "l": [40, 50]}]]}], [{"k": "own", "marks": [["ring", 180.1, 220.4, 36, 36]], "h": 210}, {"k": "gk", "p": [["nl", 40, 50, 2, {"j": [[40, 42, "+2", 0], [42, 44, "+2", 0]], "m": {"40": "r", "42": "y", "44": "b"}, "l": [40, 50]}]]}]]
  },
  "ido-1": {
   "goal": "We find: the mass on the scale.",
@@ -221,7 +222,8 @@
    "Ones first, then tens.",
    "36 + 22 = 58."
   ],
-  "answer": "36 + 22 = 58."
+  "answer": "36 + 22 = 58.",
+  "keep": [{"k": "col", "op": "+", "rows": ["36", "22"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["36", "22"], "ans": "?8", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["36", "22"], "ans": "?8", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["36", "22"], "ans": "58", "heads": true}]
  },
  "youdo-5": {
   "goal": "We find: the mass, then circle it in the list.",
@@ -238,5 +240,253 @@
    "The mass is 65 g."
   ],
   "answer": "b) 65 g"
+ },
+ "pre-2": {
+  "goal": "We find: 10, 12, 14, ?",
+  "steps": [
+   "10 to 12 is 2 more.",
+   "Every number goes up 2.",
+   "14 and 2 more is 16.",
+   "So the missing number is 16."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "10, 12, 14, 16."
+  ],
+  "answer": "The missing number is 16."
+ },
+ "youdo-2": {
+  "goal": "We decide: the mass of a paper clip.",
+  "steps": [
+   "A paper clip is very light.",
+   "50 g is like an egg. Too heavy.",
+   "100 g is like a bar of chocolate. Too heavy.",
+   "So circle a) 1 g."
+  ],
+  "why": "1 g is a very small mass, and a clip is very light.",
+  "say": [
+   "A clip is very light.",
+   "1 g is very light."
+  ],
+  "answer": "A paper clip has a mass of about a) 1 g."
+ },
+ "youdo-7": {
+  "goal": "We find: why grams are better than cubes.",
+  "steps": [
+   "Some cubes are big and some are small.",
+   "The number of cubes can change.",
+   "1 gram never changes.",
+   "So cubes can be different sizes. A gram is always the same."
+  ],
+  "why": "Everyone gets the same answer with grams.",
+  "say": [
+   "Cubes can be different sizes.",
+   "A gram is always the same."
+  ],
+  "answer": "Cubes can be different sizes. A gram is always the same.",
+  "keep": [0, {"k": "gk", "p": [["row", ["em", "🧸", null, 70], ["eq", "=", 38], ["sh", "square", {"c": "r", "z": 70, "lab": null}], ["sh", "square", {"c": "r", "z": 70, "lab": null}], ["sh", "square", {"c": "r", "z": 70, "lab": null}], ["t", "3 cubes", "k", 30], {"gap": 14}], ["row", ["em", "🧸", null, 70], ["eq", "=", 38], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["t", "7 cubes", "k", 30], {"gap": 10}]]}, 1, {"k": "gk", "p": [["row", ["sh", "square", {"c": "r", "z": 80, "lab": null}], ["sh", "square", {"c": "b", "z": 36, "lab": null}], ["t", "different sizes", "b", 30], {"gap": 30}], ["row", ["grp", 3, 1, {"t": "1 g", "k": "box", "c": ["g"]}], ["t", "always the same", "b", 30], {"gap": 30}]]}]
+ },
+ "ido-0": {
+  "goal": "We find: the mass of the pencil.",
+  "steps": [
+   "The 2 sides are level. We add the weights.",
+   "10 + 2 = 12.",
+   "So 12 + 1 = 13. The mass is 13 g."
+  ],
+  "why": "Level means both sides have the same mass.",
+  "say": [
+   "The 2 sides are level.",
+   "We add the weights.",
+   "The pencil is 13 g."
+  ],
+  "answer": "The mass of the pencil is 13 g.",
+  "pic": {
+   "fp": "qjs6u0",
+   "make": [
+    ["Put the pencil on the balance. That side goes down.", {"k": "bal", "l": ["pencil"], "r": [], "tilt": "l"}],
+    ["Put 10 g on the other side. Is it level?", {"k": "bal", "l": ["pencil"], "r": ["10 g"], "tilt": "l"}],
+    ["It is not level. Add 2 g.", {"k": "bal", "l": ["pencil"], "r": ["10 g", "2 g"], "tilt": "l"}],
+    ["Add 1 g. Now it is level.", {"k": "bal", "l": ["pencil"], "r": ["10 g", "2 g", "1 g"]}],
+    ["Say 10. Count on 2, then 1. Where do you stop?", "="]
+   ],
+   "see": [
+    ["The 2 sides are level. The pencil and the weights have the same mass.", {"k": "own", "marks": [["line", 8, 187.5, 394, 187.5, "r"]], "crop": [-6, 62, 424, 204]}],
+    ["Start with the biggest weight: 10 g.", [{"k": "own", "marks": [["path", "M171 112H246V190H171Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 10, "10"]]}]],
+    ["Add the 2 g weight. 10 + 2 = ?", [{"k": "own", "marks": [["path", "M252 112H328V190H252Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 12, 15], "jumps": [[0, 10, "10"], [10, 12, "2"]], "ask": [12]}]],
+    ["10 + 2 = 12.", [{"k": "own", "marks": [["path", "M252 112H328V190H252Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 12, 15], "jumps": [[0, 10, "10"], [10, 12, "2"]], "pts": [[12, "", "r"]]}]],
+    ["Add the last weight: 1 g. Where do you stop?", [{"k": "own", "marks": [["path", "M334 112H410V190H334Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 13, 15], "jumps": [[0, 10, "10"], [10, 12, "2"], [12, 13, "1"]], "ask": [13]}]],
+    ["So write the mass of the pencil in grams.", [{"k": "own", "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "eq", "rows": ["10 + 2 + 1 = ? g"]}]]
+   ]
+  },
+  "fill": ["13"]
+ },
+ "wedo-0": {
+  "goal": "We find: the mass of the apple.",
+  "steps": [
+   "The 2 sides are level. We add the weights.",
+   "50 + 20 = 70.",
+   "So 70 + 5 = 75. The mass is 75 g."
+  ],
+  "why": "Level means both sides have the same mass.",
+  "say": [
+   "The 2 sides are level.",
+   "We add the weights.",
+   "The apple is 75 g."
+  ],
+  "answer": "The mass of the apple is 75 g.",
+  "pic": {
+   "fp": "1e9zycb",
+   "make": [
+    ["Put the apple on the balance. That side goes down.", {"k": "bal", "l": ["apple"], "r": [], "tilt": "l"}],
+    ["Put 50 g on the other side. Is it level?", {"k": "bal", "l": ["apple"], "r": ["50 g"], "tilt": "l"}],
+    ["It is not level. Add 20 g.", {"k": "bal", "l": ["apple"], "r": ["50 g", "20 g"], "tilt": "l"}],
+    ["Add 5 g. Now it is level.", {"k": "bal", "l": ["apple"], "r": ["50 g", "20 g", "5 g"]}],
+    ["Say 50. Count on 20, then 5. Where do you stop?", "="]
+   ],
+   "see": [
+    ["The 2 sides are level. The apple and the weights have the same mass.", {"k": "own", "marks": [["line", 8, 187.5, 394, 187.5, "r"]], "crop": [-6, 62, 424, 204]}],
+    ["Start with the biggest weight: 50 g.", [{"k": "own", "marks": [["path", "M171 112H246V190H171Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60, 70, 80], "jumps": [[0, 50, "50"]]}]],
+    ["Add the 20 g weight. 50 + 20 = ?", [{"k": "own", "marks": [["path", "M252 112H328V190H252Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60, 70, 80], "jumps": [[0, 50, "50"], [50, 70, "20"]], "ask": [70]}]],
+    ["50 + 20 = 70.", [{"k": "own", "marks": [["path", "M252 112H328V190H252Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60, 70, 80], "jumps": [[0, 50, "50"], [50, 70, "20"]], "pts": [[70, "", "r"]]}]],
+    ["Add the last weight: 5 g. Where do you stop?", [{"k": "own", "marks": [["path", "M334 112H410V190H334Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60, 75], "jumps": [[0, 50, "50"], [50, 70, "20"], [70, 75, "5"]], "ask": [75]}]],
+    ["So write the mass of the apple in grams.", [{"k": "own", "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "eq", "rows": ["50 + 20 + 5 = ? g"]}]]
+   ]
+  },
+  "fill": ["75"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Eman right that the mass is 4 g?",
+  "steps": [
+   "The pointer is past 10. The mass is more than 10 g.",
+   "Each small mark is 2 g.",
+   "Count on from 10 to the pointer: 2 marks.",
+   "So count 10, 12, 14. The mass is 14 g, not 4 g. Circle False."
+  ],
+  "why": "The pointer is 4 past 10, not on 4.",
+  "say": [
+   "The pointer is past 10.",
+   "Count 10, 12, 14.",
+   "It is 14 g, not 4 g."
+  ],
+  "answer": "False. The mass is 14 g.",
+  "pic": {
+   "fp": "lfuyth",
+   "make": [
+    ["Put a 4 g weight on the scale. Look at the pointer.", {"k": "dial", "max": 100, "step": 2, "lab": 10, "val": 4, "unit": "g"}],
+    ["Take it off. Put Eman's thing on the scale.", {"k": "own", "crop": [-10, -2, 334, 310]}],
+    ["Is the pointer in the same place as for 4 g?", "="]
+   ],
+   "see": [
+    ["Look at the red pointer.", {"k": "own", "marks": [["path", "M144 164L226 96", "r"]], "crop": [-10, -2, 334, 310]}],
+    ["Find 4 g. It is between 0 and 10. Is the pointer there?", {"k": "own", "marks": [["dot", 173.8, 42, "g"], ["t", 180, 20, "4", "g", 24]], "crop": [-10, -2, 334, 310]}],
+    ["No. The pointer is past 10.", {"k": "own", "marks": [["ring", 174, 82, 36, 30]], "crop": [-10, -2, 334, 310]}],
+    ["Each small mark is 2 g. Count on 2 from 10. 10 + 2 = ?", {"k": "own", "marks": [["ring", 174, 82, 36, 30], ["t", 242, 38, "?", "b", 24]], "crop": [-10, -2, 334, 310]}],
+    ["10 + 2 = 12. Go to the next mark. Where is the pointer?", {"k": "own", "marks": [["ring", 174, 82, 36, 30], ["t", 242, 38, "12", "r", 24], ["t", 290, 80, "?", "b", 24]], "crop": [-10, -2, 334, 310]}],
+    ["So circle True or False. Write the mass.", [{"k": "own", "marks": [["ring", 174, 82, 36, 30], ["t", 242, 38, "12", "r", 24], ["t", 290, 80, "?", "b", 24]], "h": 210, "crop": [-10, -2, 334, 310]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["14"]
+ },
+ "youdo-0": {
+  "goal": "We find: the mass of the ball.",
+  "steps": [
+   "The 2 sides are level. We add the weights.",
+   "Add the 2 weights.",
+   "So 10 + 10 = 20. The mass is 20 g."
+  ],
+  "why": "Level means both sides have the same mass.",
+  "say": [
+   "The 2 sides are level.",
+   "We add the weights.",
+   "The ball is 20 g."
+  ],
+  "answer": "The mass of the ball is 20 g.",
+  "pic": {
+   "fp": "1e9zycb",
+   "make": [
+    ["Put the ball on the balance. That side goes down.", {"k": "bal", "l": ["ball"], "r": [], "tilt": "l"}],
+    ["Put 10 g on the other side. Is it level?", {"k": "bal", "l": ["ball"], "r": ["10 g"], "tilt": "l"}],
+    ["It is not level. Add 10 g. Now it is level.", {"k": "bal", "l": ["ball"], "r": ["10 g", "10 g"]}],
+    ["Say 10. Count on 10 more. Where do you stop?", "="]
+   ],
+   "see": [
+    ["The 2 sides are level. The ball and the weights have the same mass.", {"k": "own", "marks": [["line", 8, 187.5, 394, 187.5, "r"]], "crop": [-6, 62, 424, 204]}],
+    ["Start with the first weight: 10 g.", [{"k": "own", "marks": [["path", "M195 98H286V190H195Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20, 25], "jumps": [[0, 10, "10"]]}]],
+    ["Add the last weight: 10 g. Where do you stop?", [{"k": "own", "marks": [["path", "M294 98H385V190H294Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20, 25], "jumps": [[0, 10, "10"], [10, 20, "10"]], "ask": [20]}]],
+    ["So write the mass of the ball in grams.", [{"k": "own", "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "eq", "rows": ["10 + 10 = ? g"]}]]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "youdo-4": {
+  "goal": "We find: the mass of the cup.",
+  "steps": [
+   "The 2 sides are level. We add the weights.",
+   "50 + 10 = 60.",
+   "60 + 2 = 62.",
+   "So 62 + 1 = 63. The mass is 63 g."
+  ],
+  "why": "Level means both sides have the same mass.",
+  "say": [
+   "The 2 sides are level.",
+   "We add the weights.",
+   "The cup is 63 g."
+  ],
+  "answer": "The mass of the cup is 63 g.",
+  "pic": {
+   "fp": "1e9zycb",
+   "make": [
+    ["Put the cup on the balance. That side goes down.", {"k": "bal", "l": ["cup"], "r": [], "tilt": "l"}],
+    ["Put 50 g on the other side. Is it level?", {"k": "bal", "l": ["cup"], "r": ["50 g"], "tilt": "l"}],
+    ["It is not level. Add 10 g and 2 g.", {"k": "bal", "l": ["cup"], "r": ["50 g", "10 g", "2 g"], "tilt": "l"}],
+    ["Add 1 g. Now it is level.", {"k": "bal", "l": ["cup"], "r": ["50 g", "10 g", "2 g", "1 g"]}],
+    ["Say 50. Count on 10, then 2, then 1. Where do you stop?", "="]
+   ],
+   "see": [
+    ["The 2 sides are level. The cup and the weights have the same mass.", {"k": "own", "marks": [["line", 8, 187.5, 394, 187.5, "r"]], "crop": [-6, 62, 424, 204]}],
+    ["Start with 50 g. Add 10 g. 50 + 10 = ?", [{"k": "own", "marks": [["path", "M192 125H255V190H192Z", "g"], ["path", "M258.5 136H321.5V190H258.5Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 50, "hi": 66, "step": 1, "lab": [50, 52, 54, 56, 58, 60, 62, 64, 66], "jumps": [[50, 60, "10"]], "ask": [60], "pts": [[50, "50 g", "r"]]}]],
+    ["50 + 10 = 60.", [{"k": "own", "marks": [["path", "M258.5 136H321.5V190H258.5Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 50, "hi": 66, "step": 1, "lab": [50, 52, 54, 56, 58, 60, 62, 64, 66], "jumps": [[50, 60, "10"]], "pts": [[50, "50 g", "r"], [60, "", "r"]]}]],
+    ["Add the 2 g weight. 60 + 2 = ?", [{"k": "own", "marks": [["path", "M325.5 125H388.5V190H325.5Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 50, "hi": 66, "step": 1, "lab": [50, 52, 54, 56, 58, 60, 62, 64, 66], "jumps": [[50, 60, "10"], [60, 62, "2"]], "ask": [62], "pts": [[50, "50 g", "r"]]}]],
+    ["60 + 2 = 62.", [{"k": "own", "marks": [["path", "M325.5 125H388.5V190H325.5Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 50, "hi": 66, "step": 1, "lab": [50, 52, 54, 56, 58, 60, 62, 64, 66], "jumps": [[50, 60, "10"], [60, 62, "2"]], "pts": [[50, "50 g", "r"], [62, "", "r"]]}]],
+    ["Add the last weight: 1 g. Where do you stop?", [{"k": "own", "marks": [["path", "M258.5 73H321.5V136H258.5Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 50, "hi": 66, "step": 1, "lab": [50, 52, 54, 56, 58, 60, 63, 66], "jumps": [[50, 60, "10"], [60, 62, "2"], [62, 63, "1"]], "ask": [63], "pts": [[50, "50 g", "r"]]}]],
+    ["So write the mass of the cup in grams.", [{"k": "own", "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "eq", "rows": ["50 + 10 + 2 + 1 = ? g"]}]]
+   ]
+  },
+  "fill": ["63"]
+ },
+ "exit-1": {
+  "goal": "We find: the mass of the book.",
+  "steps": [
+   "The 2 sides are level. We add the weights.",
+   "50 + 20 = 70.",
+   "So 70 + 2 = 72. The mass is 72 g."
+  ],
+  "why": "Level means both sides have the same mass.",
+  "say": [
+   "The 2 sides are level.",
+   "We add the weights.",
+   "The book is 72 g."
+  ],
+  "answer": "The mass of the book is 72 g.",
+  "pic": {
+   "fp": "1e9zycb",
+   "make": [
+    ["Put the book on the balance. That side goes down.", {"k": "bal", "l": ["book"], "r": [], "tilt": "l"}],
+    ["Put 50 g on the other side. Is it level?", {"k": "bal", "l": ["book"], "r": ["50 g"], "tilt": "l"}],
+    ["It is not level. Add 20 g.", {"k": "bal", "l": ["book"], "r": ["50 g", "20 g"], "tilt": "l"}],
+    ["Add 2 g. Now it is level.", {"k": "bal", "l": ["book"], "r": ["50 g", "20 g", "2 g"]}],
+    ["Say 50. Count on 20, then 2. Where do you stop?", "="]
+   ],
+   "see": [
+    ["The 2 sides are level. The book and the weights have the same mass.", {"k": "own", "marks": [["line", 8, 187.5, 394, 187.5, "r"]], "crop": [-6, 62, 424, 204]}],
+    ["Start with the biggest weight: 50 g.", [{"k": "own", "marks": [["path", "M171 112H246V190H171Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 50, "hi": 75, "step": 1, "lab": [50, 55, 60, 65, 70, 75], "jumps": [], "pts": [[50, "50 g", "r"]]}]],
+    ["Add the 20 g weight. 50 + 20 = ?", [{"k": "own", "marks": [["path", "M252 112H328V190H252Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 50, "hi": 75, "step": 1, "lab": [50, 55, 60, 65, 70, 75], "jumps": [[50, 70, "20"]], "ask": [70], "pts": [[50, "50 g", "r"]]}]],
+    ["50 + 20 = 70.", [{"k": "own", "marks": [["path", "M252 112H328V190H252Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 50, "hi": 75, "step": 1, "lab": [50, 55, 60, 65, 70, 75], "jumps": [[50, 70, "20"]], "pts": [[50, "50 g", "r"], [70, "", "r"]]}]],
+    ["Add the last weight: 2 g. Where do you stop?", [{"k": "own", "marks": [["path", "M334 112H410V190H334Z", "g"]], "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "line", "lo": 50, "hi": 75, "step": 1, "lab": [50, 55, 60, 65, 72, 75], "jumps": [[50, 70, "20"], [70, 72, "2"]], "ask": [72], "pts": [[50, "50 g", "r"]]}]],
+    ["So write the mass of the book in grams.", [{"k": "own", "h": 165, "crop": [-6, 62, 424, 204]}, {"k": "eq", "rows": ["50 + 20 + 2 = ? g"]}]]
+   ]
+  },
+  "fill": ["72"]
  }
 }

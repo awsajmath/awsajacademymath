@@ -28,6 +28,46 @@
     '#awk-bar b{color:' + RED + ';margin-right:4px}' +
     '@media print{#awk-bar{display:none!important}}';
   document.head.appendChild(css);
+  // the page is taller than its paper, or a box is taller than its row
+  function over(pb) {
+    return pb.scrollHeight > pb.clientHeight + 2 || [].some.call(pb.querySelectorAll('.row'), function (r) { var b = r.getBoundingClientRect().bottom + 3;
+      return [].some.call(r.children, function (c) { return c.getBoundingClientRect().bottom > b; }); });
+  }
+  // no room under the problem (the box or the page would spill): lay the answer over the bottom of its box instead, and
+  // make the problem smaller until the answer covers none of it. A page taller than its paper in the browser is made to fit.
+  function fitAll() {
+    document.querySelectorAll('.pbody').forEach(function (pb) {
+      var as = pb.querySelectorAll('.awk'), bl = pb.querySelectorAll('.blk'), z;
+      as.forEach(function (a) { a.style.display = 'none'; });
+      var hs = [].map.call(bl, function (b) { return Math.min(parseFloat(b.style.height) || 0, pb.clientHeight); });
+      var zoom = function (v) { bl.forEach(function (b, i) { b.style.zoom = v; if (hs[i]) b.style.height = hs[i] / v + 'px'; }); };
+      var tall = pb.scrollHeight > pb.clientHeight + 2;
+      for (z = .97; z > .6 && over(pb); z -= .03) zoom(z);
+      if (!tall && z < .97 && over(pb)) zoom(1);      // smaller does not help here: leave it as it was
+      as.forEach(function (a) { a.style.display = ''; });
+    });
+    document.querySelectorAll('.awk').forEach(function (a) { var c = a.closest('[data-q]'), r = a.getBoundingClientRect(), b = c.getBoundingClientRect();
+      if (r.bottom > b.bottom + 1 || c.scrollHeight > c.clientHeight + 2 || low(a.parentElement, a) > r.top + 4) a.classList.add('ov'); });
+    document.querySelectorAll('.pbody').forEach(function (pb) {
+      for (var i = 0; i < 2; i++) { if (over(pb)) pb.querySelectorAll('.awk:not(.ov)').forEach(function (a) { a.classList.add('ov'); }); pb.querySelectorAll('.awk.ov').forEach(clear); } });
+  }
+  // the lowest word, picture or answer box beside this answer
+  function low(box, a) {
+    var y = 0, w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), n, r = document.createRange();
+    while ((n = w.nextNode())) { if (!n.textContent.trim() || a.contains(n) || n.parentElement.closest('svg,style')) continue;
+      r.selectNodeContents(n); var t = r.getBoundingClientRect(); if (t.height) y = Math.max(y, t.bottom - t.height * .15); }
+    box.querySelectorAll('.vis svg, .vis img, .box, .lc .L').forEach(function (e) { var t = e.getBoundingClientRect(); if (t.height) y = Math.max(y, t.bottom); });
+    return y;
+  }
+  function clear(a) {
+    var box = a.parentElement, z, k, h; if (low(box, a) <= a.getBoundingClientRect().top - 4) return;
+    k = [].filter.call(box.children, function (e) { return e !== a && !e.matches('.num,.dtag,.qtxt'); });
+    if (!box.dataset.awk) { h = box.offsetHeight + 'px'; box.dataset.awk = 1; box.style.boxSizing = 'border-box'; box.style.alignSelf = 'flex-start';
+      box.style.height = box.style.minHeight = box.style.maxHeight = h; box.style.paddingBottom = a.offsetHeight + 10 + 'px'; }
+    k.forEach(function (e) { if (e.matches('.vis')) { e.style.setProperty('min-height', '0', 'important'); e.style.setProperty('height', 'auto', 'important'); } });
+    for (z = .86; z > .44; z -= .06) { k.forEach(function (e) { e.style.zoom = z; }); if (low(box, a) <= a.getBoundingClientRect().top - 4) break; }
+    if (z <= .44) box.querySelectorAll('.qtxt,.qh').forEach(function (e) { e.style.zoom = .8; });
+  }
   function go() {
     document.body.classList.add('awkey');
     document.querySelectorAll('.phead .hdr').forEach(function (h) {
@@ -36,11 +76,9 @@
       var a = D.q[q]; document.querySelectorAll('[data-q="' + q + '"]').forEach(function (c) {
         var d = document.createElement('div'); d.className = 'awk' + (a.length > 90 ? ' l' : a.length > 40 ? ' m' : '');
         d.textContent = a; (c.querySelector('.cband + .cgrid') || c.querySelector(':scope > .mleft') || c).appendChild(d); }); });
-    // no room under the problem (the box or the page would spill): lay the answer over the bottom of its box instead
-    var fit = function (a) { var c = a.closest('[data-q]'), r = a.getBoundingClientRect(), b = c.getBoundingClientRect();
-      if (r.bottom > b.bottom + 1 || c.scrollHeight > c.clientHeight + 2) a.classList.add('ov'); };
-    document.querySelectorAll('.awk').forEach(fit);
-    document.querySelectorAll('.pbody').forEach(function (pb) { if (pb.scrollHeight > pb.clientHeight + 2) pb.querySelectorAll('.awk:not(.ov)').forEach(function (a) { a.classList.add('ov'); }); });
+    // measure only when the sheet's shared style and its fonts are in
+    var ready = function () { (document.fonts && document.fonts.ready || Promise.resolve()).then(fitAll); };
+    if (document.readyState === 'complete') ready(); else window.addEventListener('load', ready);
     var bar = document.createElement('div'); bar.id = 'awk-bar';
     var lk = function (k, label, href) { return '<a href="' + href + '"' + (k === here ? ' class="on"' : '') + '>' + label + '</a>'; };
     bar.innerHTML = '<b>Answer key</b>' +

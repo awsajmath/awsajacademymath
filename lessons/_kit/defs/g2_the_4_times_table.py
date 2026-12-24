@@ -194,7 +194,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is 6 × 4 nearer 12 or 24?” Then explain with doubling.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and the 2s and 4s tracks visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: array to four facts, and double from the 2s. Leave the ★★★ compare and Talal problems until the core facts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 7 array: 4 × 7 = 28 and 28 ÷ 4 = 7 (or the turnarounds). Shows: array to × and inverse ÷.</li><li>8 × 2 = 16, double it: 8 × 4 = 32. Shows: double-double from the 2s.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 7 array: 4 × 7 = 28 and 28 ÷ 4 = 7 (or the turnarounds). Shows: array to × and inverse ÷.</li></ul>
 <h4>Show call</h4><p>Show a 4 × 9 array. “Give me four facts. How do you know?” (4 × 9 = 36, 9 × 4 = 36, 36 ÷ 4 = 9, 36 ÷ 9 = 4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___.” “___ × 4 = ___.” “4 is double 2, so ___ × 4 is double ___ × 2.”</p><h4>Support</h4><p>Keep counters and cubes on the tables to build groups of 4 and arrays.</p>""",
@@ -244,7 +244,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Array to four facts.", say="“Point to a row. Say the fact. Now a column.”", student="“4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4.”",
         ell="Read “÷” as “shared into groups of”. Partners take turns saying one fact each.",
         tier2="Cover the array with paper and reveal one row at a time, counting in 6s, then one column at a time in 4s.",
-        watch="Division facts the wrong way round (4 ÷ 24). Response: “Start with the total, 24.”"),
+        watch="Division facts the wrong way around (4 ÷ 24). Response: “Start with the total, 24.”"),
     _gd(point="Double the 2s fact to get the 4s fact.", say="“11 × 2? Now double it.”", student="“11 × 4 is double 11 × 2, so it is 44.”",
         ell="Frame: “11 × 2 is ___. Double ___ is ___.”",
         tier2="Partition: double 10 is 20, double 1 is 2, so 22. Then double 22 the same way.",
@@ -275,7 +275,7 @@ for p, g in zip(L["youdo"], [
         tell="“All four facts use 4, 5 and 20. ÷ facts start with 20.”",
         ell="Point to rows and columns. Frame: “20 shared into groups of 4 is ___.”",
         tier2="Give a fact family triangle with 20, 4, 5. Cover one number at a time.",
-        watch="Only one or two facts written. Response: “Turn it round. Now start with 20.”",
+        watch="Only one or two facts written. Response: “Turn it around. Now start with 20.”",
         reveals="Whether the student sees the turnaround and the inverse in one array."),
     _gd(point="★★ Double the 2s fact: 9 × 2 = 18, double it.",
         steps="1. Find 9 × 2. 2. Double the answer. 3. Write 9 × 4.",
@@ -366,7 +366,7 @@ TWO = lambda n: [f"Make {n} towers of 2 cubes: {2 * n}.", f"Make {n} more towers
 for p, a in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     ([NL4(4)], ["Make towers of 4 cubes.", "Add one tower at a time: 4, 8, 12, 16."], ["Number line 0 to 16.", "Jump in 4s."], "“Each jump adds 4.”", [NL4(4)]),
     ([{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}], ["Make 6 pairs of socks (or cubes).", "Count in 2s: 12."], ["Draw 6 groups of 2 dots.", "Count in 2s."], "“6 twos is 12.”", [{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}]),
-    ([AR(3, 4)], ["Build 3 rows of 4 counters.", "Count in 4s: 4, 8, 12."], ["Draw a loop round each row.", "Write 4, 8, 12 at the ends."], "“3 rows of 4 is 12.”", [AR(3, 4)]),
+    ([AR(3, 4)], ["Build 3 rows of 4 counters.", "Count in 4s: 4, 8, 12."], ["Draw a loop around each row.", "Write 4, 8, 12 at the ends."], "“3 rows of 4 is 12.”", [AR(3, 4)]),
     ([AR(4, 8), MC4], ["Build 4 rows of 8 counters.", "Count the columns in 4s: 32.", "Share the 32 back into 4 rows: 8 each."], ["Draw the array.", "Loop the rows (4 × 8), then the columns (8 × 4)."], "“One array, 4 facts.”", [AR(4, 8), AR(8, 4)]),
     ([{"k": "numberline", "from": 0, "to": 32, "step": 2, "labels": "all", "marks": [12, 24]}, MC4], TWO(6), ["Draw the 2s track over the 4s track.", "Ring 12 in the 2s and 24 under it."], "“4 is double 2, so 6 × 4 is double 6 × 2.”", DBL(6)),
     ([NL4(12)], ["Make towers of 4 cubes up to 48.", "Count the towers in 4s, finger on each."], ["Number line 0 to 48.", "Jump in 4s. Write each landing."], "“Add 4 each time.”", [NL4(12), {"k": "hundred", "multiples": 4, "window": [1, 50]}]),

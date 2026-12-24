@@ -24,10 +24,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 10 counters.",
+   "example": "Take 10 counters. They are the cookies.",
    "sources": [
     "Check 5",
     "Check 6",
+    "We Do (slide 11)",
     "You Do (slide 20)",
     "You Do (slide 22)",
     "Support line (Student sheet note)"
@@ -108,17 +109,18 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "amount": "2 plates per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 3 counters on one plate and 2 on another.",
+   "example": "Share them into 2 hoops, the same in each.",
    "sources": [
     "Check 5",
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "You Do (slide 22)"
    ]
   },
   {

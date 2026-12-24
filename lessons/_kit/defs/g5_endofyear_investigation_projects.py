@@ -104,7 +104,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will investigate real projects. We plan a party, a survey and a garden."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="An investigation uses math to answer a real question: ask, collect, organize, answer, explain: “I found that ___ because ___.”",
@@ -151,7 +151,7 @@ attach(L, {
     "ido": [
         N("In this problem we find a cost.", "Each of 24 students gets 1 juice: 24 × QR 2.50. 24 × 2 = 48, 24 × 0.50 = 12. QR 60.",
           ["24 × 2 = 48.", "24 × 0.50 = 12.", "48 + 12 = 60."], "Frame: “The juice costs QR 60.”", "Play money: 2 lots of QR 2.50 is QR 5.",
-          "Writing 26.50 (24 + 2.50). Response: “Each student gets 1. How many lots?”", say="“What is our question?”",
+          "Writing 26.50 (24 + 2.50). Response: “Each student gets 1. How many groups?”", say="“What is our question?”",
           tools=[{"k": "column", "op": "x", "a": "24", "b": "2.50"}]),
         N("In this problem we use the budget.", "Budget left: 200 − 60 = 140. 140 ÷ 35 = 4 pizzas. Check: 4 × 35 = 140.", ["200 − 60 = 140.", "140 ÷ 35 = 4.", "Check: 4 × 35 = 140."],
           "Frame: “We can buy 4 pizzas.”", "Count up in 35s: 35, 70, 105, 140.", "Dividing 200 by 35. Response: “Did we spend some money already?”",
@@ -178,7 +178,7 @@ attach(L, {
     "youdo": [
         N("In this problem we find an area.", "6 × 4 = 24 m².", ["Length × width.", "6 × 4 = 24."], "Frame: “The area is 24 m².”", "Squared paper sketch.",
           "Writing 20. Response: “Area is inside: multiply.”", tell="“Write m² for area.”", tools=[GRID]),
-        N("In this problem we find a perimeter.", "6 + 4 + 6 + 4 = 20 m.", ["Add all 4 sides.", "20 m."], "Frame: “The perimeter is 20 m.”", "Trace round the bed.",
+        N("In this problem we find a perimeter.", "6 + 4 + 6 + 4 = 20 m.", ["Add all 4 sides.", "20 m."], "Frame: “The perimeter is 20 m.”", "Trace around the bed.",
           "Writing 24. Response: “Perimeter is around: add the sides.”", tell="“Add all 4 sides.”", tools=[GRID]),
         N("In this problem we find a cost.", "20 m × QR 15 = QR 300.", ["20 × 15 = 300.", "Write QR."], "Frame: “The fence costs QR 300.”", "20 × 10 = 200, 20 × 5 = 100.",
           "Writing 35 (20 + 15). Response: “QR 15 for each meter. How many meters?”", tell="“Each meter costs QR 15.”"),

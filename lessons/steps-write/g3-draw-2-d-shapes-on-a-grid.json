@@ -121,16 +121,17 @@
  "warm-3": {
   "goal": "We find: 260 rounded to the nearest 100.",
   "steps": [
-   "260 is between 200 and 300.",
-   "Mark halfway: 250.",
-   "260 is after halfway.",
-   "260 is nearer 300 than 200.",
+   "Circle the hundreds digit: 2.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "2 hundreds and 1 more is how many? || 3 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 260 rounds to 300."
   ],
   "why": "260 is after halfway, 250, so it is nearer 300.",
   "say": [
-   "260 is between 200 and 300.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "260 rounds to 300."
   ],
   "answer": "260 rounds to 300."
@@ -196,6 +197,391 @@
    "Then notes to QR 5.",
    "QR 3 and 50 dh."
   ],
-  "answer": "QR 3 and 50 dh"
+  "answer": "QR 3 and 50 dh",
+  "keep": [{"k": "open", "stops": ["QR 1 and 50 dh", "QR 5"], "jumps": []}, {"k": "open", "stops": ["QR 1 and 50 dh", "QR 2", "QR 5"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["QR 1 and 50 dh", "QR 2", "QR 5"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 1 and 50 dh", "QR 2", "QR 5"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 3"], [0, 2, "QR 3 and 50 dh", "b"]]}]
+ },
+ "warm-1": {
+  "goal": "We find: 11:40 plus 30 minutes.",
+  "steps": [
+   "Split 30 minutes: 20 and 10.",
+   "11:40 + 20 minutes = 12:00.",
+   "12:00 + 10 minutes = 12:10.",
+   "So 11:40 plus 30 minutes is 12:10."
+  ],
+  "why": "Stop at the next o'clock first. It is easy to count on from there.",
+  "say": [
+   "Start at 11:40.",
+   "Jump 20 to 12:00.",
+   "Jump 10 to 12:10."
+  ],
+  "answer": "11:40 plus 30 minutes is 12:10.",
+  "keep": [{"k": "gk", "p": [["pw", "30", ["20", "10"]], ["t", "minutes", "k", 24]]}, {"k": "open", "stops": ["11:40", "12:00", "?"], "at": [0, 20, 30], "jumps": [[0, 1, "+20 min"]]}, {"k": "open", "stops": ["11:40", "12:00", "12:10"], "at": [0, 20, 30], "jumps": [[0, 1, "+20 min"], [1, 2, "+10 min"]]}, [{"k": "open", "stops": ["11:40", "12:00", "12:10"], "at": [0, 20, 30], "jumps": [[0, 1, "+20 min"], [1, 2, "+10 min"]]}, {"k": "gk", "p": [["eq", "11:40 + 30 minutes = {b:12:10}", 30]]}]]
+ },
+ "ido-0": {
+  "goal": "We find: the name of the shape we draw.",
+  "steps": [
+   "Plot each point: across first, then up.",
+   "Join A, B, C, D and back to A.",
+   "Count: 4 vertices and 4 square corners.",
+   "The sides are 4, 3, 4 and 3 squares long. Opposite sides are equal.",
+   "So it is a rectangle."
+  ],
+  "why": "A rectangle has 4 square corners. The opposite sides are equal.",
+  "say": [
+   "Across first, then up.",
+   "It has 4 vertices.",
+   "It is a rectangle."
+  ],
+  "answer": "It is a rectangle. It has 4 vertices.",
+  "pic": {
+   "fp": "dhy9lz",
+   "make": [
+    ["Use a floor grid. Start at 0. Walk 1 across, then 1 up. Put sticker A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"]], "arrows": [[0, 0, 1, 0], [1, 0, 1, 1]]}],
+    ["Start at 0 again. Walk 1 across, then 5 up. Put sticker B.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"], [1, 5, "B", "o"]], "arrows": [[0, 0, 1, 0], [1, 0, 1, 5]]}],
+    ["C: walk 4 across, then 5 up. D: walk 4 across, then 1 up. Put the stickers.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"], [1, 5, "B", "o"], [4, 5, "C", "o"], [4, 1, "D", "o"]], "arrows": [[0, 0, 4, 0], [4, 0, 4, 5], [0, 0, 4, 0], [4, 0, 4, 1]]}],
+    ["Join the stickers with string: A, B, C, D, and back to A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"], [1, 5, "B", "o"], [4, 5, "C", "o"], [4, 1, "D", "o"]], "arrows": [], "polys": [{"p": [[1, 1], [1, 5], [4, 5], [4, 1]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Now draw it on paper. Go across, then up. Draw a cross at A, B, C and D.", {"k": "own", "marks": [["x", 87.8, 249.39999999999998, 18, 18], ["x", 87.8, 73.39999999999998, 18, 18], ["x", 219.8, 73.39999999999998, 18, 18], ["x", 219.8, 249.39999999999998, 18, 18], ["t", 76.8, 276.4, "A", "b", 24], ["t", 76.8, 64.39999999999998, "B", "b", 24], ["t", 248.8, 64.39999999999998, "C", "b", 24], ["t", 248.8, 276.4, "D", "b", 24]]}],
+    ["Join A, B, C, D in order with a ruler. Then join D to A.", {"k": "own", "marks": [["line", 96.8, 258.4, 96.8, 82.39999999999998, "g"], ["line", 96.8, 82.39999999999998, 228.8, 82.39999999999998, "g"], ["line", 228.8, 82.39999999999998, 228.8, 258.4, "g"], ["line", 228.8, 258.4, 96.8, 258.4, "g"], ["x", 87.8, 249.39999999999998, 18, 18], ["x", 87.8, 73.39999999999998, 18, 18], ["x", 219.8, 73.39999999999998, 18, 18], ["x", 219.8, 249.39999999999998, 18, 18], ["t", 76.8, 276.4, "A", "b", 24], ["t", 76.8, 64.39999999999998, "B", "b", 24], ["t", 248.8, 64.39999999999998, "C", "b", 24], ["t", 248.8, 276.4, "D", "b", 24]]}],
+    ["Put a dot on each vertex (corner). Count them. All the corners are square corners.", {"k": "own", "marks": [["line", 96.8, 258.4, 96.8, 82.39999999999998, "g"], ["line", 96.8, 82.39999999999998, 228.8, 82.39999999999998, "g"], ["line", 228.8, 82.39999999999998, 228.8, 258.4, "g"], ["line", 228.8, 258.4, 96.8, 258.4, "g"], ["path", "M109.8 258.4 L109.8 245.39999999999998 L96.8 245.39999999999998", "r"], ["path", "M109.8 82.39999999999998 L109.8 95.39999999999998 L96.8 95.39999999999998", "r"], ["path", "M215.8 82.39999999999998 L215.8 95.39999999999998 L228.8 95.39999999999998", "r"], ["path", "M215.8 258.4 L215.8 245.39999999999998 L228.8 245.39999999999998", "r"], ["dot", 96.8, 258.4, "o"], ["dot", 96.8, 82.39999999999998, "o"], ["dot", 228.8, 82.39999999999998, "o"], ["dot", 228.8, 258.4, "o"], ["t", 76.8, 276.4, "A", "b", 24], ["t", 76.8, 64.39999999999998, "B", "b", 24], ["t", 248.8, 64.39999999999998, "C", "b", 24], ["t", 248.8, 276.4, "D", "b", 24]]}],
+    ["Count the squares along each side. Which sides are equal?", {"k": "own", "marks": [["line", 96.8, 258.4, 96.8, 82.39999999999998, "g"], ["line", 96.8, 82.39999999999998, 228.8, 82.39999999999998, "g"], ["line", 228.8, 82.39999999999998, 228.8, 258.4, "g"], ["line", 228.8, 258.4, 96.8, 258.4, "g"], ["t", 118.8, 170.39999999999998, "4", "o", 26], ["t", 162.8, 60.39999999999998, "3", "o", 26], ["t", 206.8, 170.39999999999998, "4", "o", 26], ["t", 162.8, 280.4, "3", "o", 26], ["t", 76.8, 276.4, "A", "b", 24], ["t", 76.8, 64.39999999999998, "B", "b", 24], ["t", 248.8, 64.39999999999998, "C", "b", 24], ["t", 248.8, 276.4, "D", "b", 24]]}],
+    ["So think about the corners and the sides. Write the name of the shape.", {"k": "own", "marks": [["line", 96.8, 258.4, 96.8, 82.39999999999998, "g"], ["line", 96.8, 82.39999999999998, 228.8, 82.39999999999998, "g"], ["line", 228.8, 82.39999999999998, 228.8, 258.4, "g"], ["line", 228.8, 258.4, 96.8, 258.4, "g"], ["t", 76.8, 276.4, "A", "b", 24], ["t", 76.8, 64.39999999999998, "B", "b", 24], ["t", 248.8, 64.39999999999998, "C", "b", 24], ["t", 248.8, 276.4, "D", "b", 24]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the name of the shape we draw.",
+  "steps": [
+   "Plot each point: across first, then up.",
+   "Join A, B, C, D and back to A.",
+   "Count: 4 vertices and 4 square corners.",
+   "Each side is 2 squares long. All 4 sides are equal.",
+   "So it is a square."
+  ],
+  "why": "A square has 4 square corners and 4 equal sides.",
+  "say": [
+   "Across first, then up.",
+   "It has 4 vertices.",
+   "It is a square."
+  ],
+  "answer": "It is a square. It has 4 vertices.",
+  "pic": {
+   "fp": "1j7d3sh",
+   "make": [
+    ["Use a floor grid. Start at 0. Walk 2 across, then 1 up. Put sticker A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "o"]], "arrows": [[0, 0, 2, 0], [2, 0, 2, 1]]}],
+    ["Start at 0 again. Walk 4 across, then 1 up. Put sticker B.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "o"], [4, 1, "B", "o"]], "arrows": [[0, 0, 4, 0], [4, 0, 4, 1]]}],
+    ["C: walk 4 across, then 3 up. D: walk 2 across, then 3 up. Put the stickers.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "o"], [4, 1, "B", "o"], [4, 3, "C", "o"], [2, 3, "D", "o"]], "arrows": [[0, 0, 4, 0], [4, 0, 4, 3], [0, 0, 2, 0], [2, 0, 2, 3]]}],
+    ["Join the stickers with string: A, B, C, D, and back to A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "o"], [4, 1, "B", "o"], [4, 3, "C", "o"], [2, 3, "D", "o"]], "arrows": [], "polys": [{"p": [[2, 1], [4, 1], [4, 3], [2, 3]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Now draw it on paper. Go across, then up. Draw a cross at A, B, C and D.", {"k": "own", "marks": [["x", 131.8, 249.39999999999998, 18, 18], ["x", 219.8, 249.39999999999998, 18, 18], ["x", 219.8, 161.39999999999998, 18, 18], ["x", 131.8, 161.39999999999998, 18, 18], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 248.8, 276.4, "B", "b", 24], ["t", 248.8, 152.39999999999998, "C", "b", 24], ["t", 120.80000000000001, 152.39999999999998, "D", "b", 24]]}],
+    ["Join A, B, C, D in order with a ruler. Then join D to A.", {"k": "own", "marks": [["line", 140.8, 258.4, 228.8, 258.4, "g"], ["line", 228.8, 258.4, 228.8, 170.39999999999998, "g"], ["line", 228.8, 170.39999999999998, 140.8, 170.39999999999998, "g"], ["line", 140.8, 170.39999999999998, 140.8, 258.4, "g"], ["x", 131.8, 249.39999999999998, 18, 18], ["x", 219.8, 249.39999999999998, 18, 18], ["x", 219.8, 161.39999999999998, 18, 18], ["x", 131.8, 161.39999999999998, 18, 18], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 248.8, 276.4, "B", "b", 24], ["t", 248.8, 152.39999999999998, "C", "b", 24], ["t", 120.80000000000001, 152.39999999999998, "D", "b", 24]]}],
+    ["Put a dot on each vertex (corner). Count them. All the corners are square corners.", {"k": "own", "marks": [["line", 140.8, 258.4, 228.8, 258.4, "g"], ["line", 228.8, 258.4, 228.8, 170.39999999999998, "g"], ["line", 228.8, 170.39999999999998, 140.8, 170.39999999999998, "g"], ["line", 140.8, 170.39999999999998, 140.8, 258.4, "g"], ["path", "M153.8 258.4 L153.8 245.39999999999998 L140.8 245.39999999999998", "r"], ["path", "M215.8 258.4 L215.8 245.39999999999998 L228.8 245.39999999999998", "r"], ["path", "M215.8 170.39999999999998 L215.8 183.39999999999998 L228.8 183.39999999999998", "r"], ["path", "M153.8 170.39999999999998 L153.8 183.39999999999998 L140.8 183.39999999999998", "r"], ["dot", 140.8, 258.4, "o"], ["dot", 228.8, 258.4, "o"], ["dot", 228.8, 170.39999999999998, "o"], ["dot", 140.8, 170.39999999999998, "o"], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 248.8, 276.4, "B", "b", 24], ["t", 248.8, 152.39999999999998, "C", "b", 24], ["t", 120.80000000000001, 152.39999999999998, "D", "b", 24]]}],
+    ["Count the squares along each side. Which sides are equal?", {"k": "own", "marks": [["line", 140.8, 258.4, 228.8, 258.4, "g"], ["line", 228.8, 258.4, 228.8, 170.39999999999998, "g"], ["line", 228.8, 170.39999999999998, 140.8, 170.39999999999998, "g"], ["line", 140.8, 170.39999999999998, 140.8, 258.4, "g"], ["t", 184.8, 280.4, "2", "o", 26], ["t", 206.8, 214.39999999999998, "2", "o", 26], ["t", 184.8, 148.39999999999998, "2", "o", 26], ["t", 162.8, 214.39999999999998, "2", "o", 26], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 248.8, 276.4, "B", "b", 24], ["t", 248.8, 152.39999999999998, "C", "b", 24], ["t", 120.80000000000001, 152.39999999999998, "D", "b", 24]]}],
+    ["So think about the corners and the sides. Write the name of the shape.", {"k": "own", "marks": [["line", 140.8, 258.4, 228.8, 258.4, "g"], ["line", 228.8, 258.4, 228.8, 170.39999999999998, "g"], ["line", 228.8, 170.39999999999998, 140.8, 170.39999999999998, "g"], ["line", 140.8, 170.39999999999998, 140.8, 258.4, "g"], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 248.8, 276.4, "B", "b", 24], ["t", 248.8, 152.39999999999998, "C", "b", 24], ["t", 120.80000000000001, 152.39999999999998, "D", "b", 24]]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the name of the shape we draw.",
+  "steps": [
+   "Plot each point: across first, then up.",
+   "Join A, B, C, D and back to A.",
+   "Count: 4 vertices and 4 square corners.",
+   "The sides are 4, 2, 4 and 2 squares long. Opposite sides are equal.",
+   "So it is a rectangle."
+  ],
+  "why": "A rectangle has 4 square corners. The opposite sides are equal.",
+  "say": [
+   "Across first, then up.",
+   "It has 4 vertices.",
+   "It is a rectangle."
+  ],
+  "answer": "It is a rectangle. It has 4 vertices.",
+  "pic": {
+   "fp": "16uw3bz",
+   "make": [
+    ["Use a floor grid. Start at 0. Walk 1 across, then 1 up. Put sticker A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"]], "arrows": [[0, 0, 1, 0], [1, 0, 1, 1]]}],
+    ["Start at 0 again. Walk 5 across, then 1 up. Put sticker B.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"], [5, 1, "B", "o"]], "arrows": [[0, 0, 5, 0], [5, 0, 5, 1]]}],
+    ["C: walk 5 across, then 3 up. D: walk 1 across, then 3 up. Put the stickers.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"], [5, 1, "B", "o"], [5, 3, "C", "o"], [1, 3, "D", "o"]], "arrows": [[0, 0, 5, 0], [5, 0, 5, 3], [0, 0, 1, 0], [1, 0, 1, 3]]}],
+    ["Join the stickers with string: A, B, C, D, and back to A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"], [5, 1, "B", "o"], [5, 3, "C", "o"], [1, 3, "D", "o"]], "arrows": [], "polys": [{"p": [[1, 1], [5, 1], [5, 3], [1, 3]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Now draw it on paper. Go across, then up. Draw a cross at A, B, C and D.", {"k": "own", "marks": [["x", 87.8, 249.39999999999998, 18, 18], ["x", 263.8, 249.39999999999998, 18, 18], ["x", 263.8, 161.39999999999998, 18, 18], ["x", 87.8, 161.39999999999998, 18, 18], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 292.8, 152.39999999999998, "C", "b", 24], ["t", 76.8, 152.39999999999998, "D", "b", 24]]}],
+    ["Join A, B, C, D in order with a ruler. Then join D to A.", {"k": "own", "marks": [["line", 96.8, 258.4, 272.8, 258.4, "g"], ["line", 272.8, 258.4, 272.8, 170.39999999999998, "g"], ["line", 272.8, 170.39999999999998, 96.8, 170.39999999999998, "g"], ["line", 96.8, 170.39999999999998, 96.8, 258.4, "g"], ["x", 87.8, 249.39999999999998, 18, 18], ["x", 263.8, 249.39999999999998, 18, 18], ["x", 263.8, 161.39999999999998, 18, 18], ["x", 87.8, 161.39999999999998, 18, 18], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 292.8, 152.39999999999998, "C", "b", 24], ["t", 76.8, 152.39999999999998, "D", "b", 24]]}],
+    ["Put a dot on each vertex (corner). Count them. All the corners are square corners.", {"k": "own", "marks": [["line", 96.8, 258.4, 272.8, 258.4, "g"], ["line", 272.8, 258.4, 272.8, 170.39999999999998, "g"], ["line", 272.8, 170.39999999999998, 96.8, 170.39999999999998, "g"], ["line", 96.8, 170.39999999999998, 96.8, 258.4, "g"], ["path", "M109.8 258.4 L109.8 245.39999999999998 L96.8 245.39999999999998", "r"], ["path", "M259.8 258.4 L259.8 245.39999999999998 L272.8 245.39999999999998", "r"], ["path", "M259.8 170.39999999999998 L259.8 183.39999999999998 L272.8 183.39999999999998", "r"], ["path", "M109.8 170.39999999999998 L109.8 183.39999999999998 L96.8 183.39999999999998", "r"], ["dot", 96.8, 258.4, "o"], ["dot", 272.8, 258.4, "o"], ["dot", 272.8, 170.39999999999998, "o"], ["dot", 96.8, 170.39999999999998, "o"], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 292.8, 152.39999999999998, "C", "b", 24], ["t", 76.8, 152.39999999999998, "D", "b", 24]]}],
+    ["Count the squares along each side. Which sides are equal?", {"k": "own", "marks": [["line", 96.8, 258.4, 272.8, 258.4, "g"], ["line", 272.8, 258.4, 272.8, 170.39999999999998, "g"], ["line", 272.8, 170.39999999999998, 96.8, 170.39999999999998, "g"], ["line", 96.8, 170.39999999999998, 96.8, 258.4, "g"], ["t", 184.8, 280.4, "4", "o", 26], ["t", 250.8, 214.39999999999998, "2", "o", 26], ["t", 184.8, 148.39999999999998, "4", "o", 26], ["t", 118.8, 214.39999999999998, "2", "o", 26], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 292.8, 152.39999999999998, "C", "b", 24], ["t", 76.8, 152.39999999999998, "D", "b", 24]]}],
+    ["So think about the corners and the sides. Write the name of the shape.", {"k": "own", "marks": [["line", 96.8, 258.4, 272.8, 258.4, "g"], ["line", 272.8, 258.4, 272.8, 170.39999999999998, "g"], ["line", 272.8, 170.39999999999998, 96.8, 170.39999999999998, "g"], ["line", 96.8, 170.39999999999998, 96.8, 258.4, "g"], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 292.8, 152.39999999999998, "C", "b", 24], ["t", 76.8, 152.39999999999998, "D", "b", 24]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the name of the shape we draw.",
+  "steps": [
+   "Plot each point: across first, then up.",
+   "Join A to B, B to C and C to A.",
+   "Count: 3 vertices and 3 sides.",
+   "So it is a triangle."
+  ],
+  "why": "A shape with 3 straight sides and 3 vertices is a triangle.",
+  "say": [
+   "Across first, then up.",
+   "It has 3 vertices.",
+   "It is a triangle."
+  ],
+  "answer": "It is a triangle. It has 3 vertices.",
+  "pic": {
+   "fp": "1oetg0q",
+   "make": [
+    ["Use a floor grid. Start at 0. Walk 2 across, then 1 up. Put sticker A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "o"]], "arrows": [[0, 0, 2, 0], [2, 0, 2, 1]]}],
+    ["Start at 0 again. Walk 6 across, then 1 up. Put sticker B.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "o"], [6, 1, "B", "o"]], "arrows": [[0, 0, 6, 0], [6, 0, 6, 1]]}],
+    ["Walk 4 across, then 5 up. Put sticker C.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "o"], [6, 1, "B", "o"], [4, 5, "C", "o"]], "arrows": [[0, 0, 4, 0], [4, 0, 4, 5]]}],
+    ["Join the stickers with string: A, B, C, and back to A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[2, 1, "A", "o"], [6, 1, "B", "o"], [4, 5, "C", "o"]], "arrows": [], "polys": [{"p": [[2, 1], [6, 1], [4, 5]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Now draw it on paper. Go across, then up. Draw a cross at A, B and C.", {"k": "own", "marks": [["x", 131.8, 249.39999999999998, 18, 18], ["x", 307.8, 249.39999999999998, 18, 18], ["x", 219.8, 73.39999999999998, 18, 18], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 336.8, 276.4, "B", "b", 24], ["t", 228.8, 58.39999999999998, "C", "b", 24]]}],
+    ["Join A, B, C in order with a ruler. Then join C to A.", {"k": "own", "marks": [["line", 140.8, 258.4, 316.8, 258.4, "g"], ["line", 316.8, 258.4, 228.8, 82.39999999999998, "g"], ["line", 228.8, 82.39999999999998, 140.8, 258.4, "g"], ["x", 131.8, 249.39999999999998, 18, 18], ["x", 307.8, 249.39999999999998, 18, 18], ["x", 219.8, 73.39999999999998, 18, 18], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 336.8, 276.4, "B", "b", 24], ["t", 228.8, 58.39999999999998, "C", "b", 24]]}],
+    ["Put a dot on each vertex (corner). Count the dots.", {"k": "own", "marks": [["line", 140.8, 258.4, 316.8, 258.4, "g"], ["line", 316.8, 258.4, 228.8, 82.39999999999998, "g"], ["line", 228.8, 82.39999999999998, 140.8, 258.4, "g"], ["dot", 140.8, 258.4, "o"], ["dot", 316.8, 258.4, "o"], ["dot", 228.8, 82.39999999999998, "o"], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 336.8, 276.4, "B", "b", 24], ["t", 228.8, 58.39999999999998, "C", "b", 24]]}],
+    ["Trace each side with a finger: A to B, B to C, C to A. Count the sides.", {"k": "own", "marks": [["line", 140.8, 258.4, 316.8, 258.4, "r"], ["line", 316.8, 258.4, 228.8, 82.39999999999998, "r"], ["line", 228.8, 82.39999999999998, 140.8, 258.4, "r"], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 336.8, 276.4, "B", "b", 24], ["t", 228.8, 58.39999999999998, "C", "b", 24]]}],
+    ["So think about the number of vertices and sides. Write the name of the shape.", {"k": "own", "marks": [["line", 140.8, 258.4, 316.8, 258.4, "g"], ["line", 316.8, 258.4, 228.8, 82.39999999999998, "g"], ["line", 228.8, 82.39999999999998, 140.8, 258.4, "g"], ["t", 120.80000000000001, 276.4, "A", "b", 24], ["t", 336.8, 276.4, "B", "b", 24], ["t", 228.8, 58.39999999999998, "C", "b", 24]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the name of the shape we draw.",
+  "steps": [
+   "Plot each point: across first, then up.",
+   "Join A to B, B to C and C to A.",
+   "Count: 3 vertices and 3 sides.",
+   "So it is a triangle."
+  ],
+  "why": "A shape with 3 straight sides and 3 vertices is a triangle.",
+  "say": [
+   "Across first, then up.",
+   "It has 3 vertices.",
+   "It is a triangle."
+  ],
+  "answer": "It is a triangle. It has 3 vertices.",
+  "pic": {
+   "fp": "16hn74y",
+   "make": [
+    ["Use a floor grid. Start at 0. Walk 1 across, then 1 up. Put sticker A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"]], "arrows": [[0, 0, 1, 0], [1, 0, 1, 1]]}],
+    ["Start at 0 again. Walk 5 across, then 1 up. Put sticker B.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"], [5, 1, "B", "o"]], "arrows": [[0, 0, 5, 0], [5, 0, 5, 1]]}],
+    ["Walk 3 across, then 4 up. Put sticker C.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"], [5, 1, "B", "o"], [3, 4, "C", "o"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 4]]}],
+    ["Join the stickers with string: A, B, C, and back to A.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A", "o"], [5, 1, "B", "o"], [3, 4, "C", "o"]], "arrows": [], "polys": [{"p": [[1, 1], [5, 1], [3, 4]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Now draw it on paper. Go across, then up. Draw a cross at A, B and C.", {"k": "own", "marks": [["x", 87.8, 249.39999999999998, 18, 18], ["x", 263.8, 249.39999999999998, 18, 18], ["x", 175.8, 117.39999999999998, 18, 18], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 184.8, 102.39999999999998, "C", "b", 24]]}],
+    ["Join A, B, C in order with a ruler. Then join C to A.", {"k": "own", "marks": [["line", 96.8, 258.4, 272.8, 258.4, "g"], ["line", 272.8, 258.4, 184.8, 126.39999999999998, "g"], ["line", 184.8, 126.39999999999998, 96.8, 258.4, "g"], ["x", 87.8, 249.39999999999998, 18, 18], ["x", 263.8, 249.39999999999998, 18, 18], ["x", 175.8, 117.39999999999998, 18, 18], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 184.8, 102.39999999999998, "C", "b", 24]]}],
+    ["Put a dot on each vertex (corner). Count the dots.", {"k": "own", "marks": [["line", 96.8, 258.4, 272.8, 258.4, "g"], ["line", 272.8, 258.4, 184.8, 126.39999999999998, "g"], ["line", 184.8, 126.39999999999998, 96.8, 258.4, "g"], ["dot", 96.8, 258.4, "o"], ["dot", 272.8, 258.4, "o"], ["dot", 184.8, 126.39999999999998, "o"], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 184.8, 102.39999999999998, "C", "b", 24]]}],
+    ["Trace each side with a finger: A to B, B to C, C to A. Count the sides.", {"k": "own", "marks": [["line", 96.8, 258.4, 272.8, 258.4, "r"], ["line", 272.8, 258.4, 184.8, 126.39999999999998, "r"], ["line", 184.8, 126.39999999999998, 96.8, 258.4, "r"], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 184.8, 102.39999999999998, "C", "b", 24]]}],
+    ["So think about the number of vertices and sides. Write the name of the shape.", {"k": "own", "marks": [["line", 96.8, 258.4, 272.8, 258.4, "g"], ["line", 272.8, 258.4, 184.8, 126.39999999999998, "g"], ["line", 184.8, 126.39999999999998, 96.8, 258.4, "g"], ["t", 76.8, 276.4, "A", "b", 24], ["t", 292.8, 276.4, "B", "b", 24], ["t", 184.8, 102.39999999999998, "C", "b", 24]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Count the vertices: 1, 2, 3, 4.",
+   "A triangle has 3 vertices. A pentagon has 5 vertices.",
+   "So the shape has 4 vertices. It is a quadrilateral."
+  ],
+  "why": "Quad means 4. Every shape with 4 straight sides is a quadrilateral.",
+  "say": [
+   "It has 4 vertices.",
+   "Quad means 4.",
+   "It is a quadrilateral."
+  ],
+  "answer": "It is a quadrilateral. It has 4 vertices.",
+  "pic": {
+   "fp": "5stv08",
+   "make": [
+    ["Put a counter on 1 corner of the shape. A corner is a vertex.", {"k": "own", "marks": [["dot", 96.8, 258.4, "o"]]}],
+    ["Put a counter on every other vertex. Go around the shape. Count the counters.", {"k": "own", "marks": [["dot", 96.8, 258.4, "o"], ["dot", 272.8, 258.4, "o"], ["dot", 228.8, 126.39999999999998, "o"], ["dot", 140.8, 170.39999999999998, "o"]]}]
+   ],
+   "see": [
+    ["Point to 1 vertex. Two sides meet here. Write 1.", {"k": "own", "marks": [["dot", 96.8, 258.4, "o"], ["t", 76.8, 276.4, "1", "b", 26]]}],
+    ["Go around the shape. Write 2 at the next vertex. Keep counting.", {"k": "own", "marks": [["dot", 96.8, 258.4, "o"], ["dot", 272.8, 258.4, "o"], ["t", 76.8, 276.4, "1", "b", 26], ["t", 292.8, 276.4, "2", "b", 26]]}],
+    ["Read the names. Each name tells how many vertices.", [{"k": "own", "h": 170, "marks": [["dot", 96.8, 258.4, "o"], ["dot", 272.8, 258.4, "o"]]}, {"k": "cards", "items": [["triangle", "3 vertices"], ["quadrilateral", "4 vertices"], ["pentagon", "5 vertices"]], "w": 3}]],
+    ["So count all the vertices. Circle the name with the same number.", [{"k": "own", "marks": [["dot", 96.8, 258.4, "o"], ["dot", 272.8, 258.4, "o"], ["dot", 228.8, 126.39999999999998, "o"], ["dot", 140.8, 170.39999999999998, "o"]]}, {"k": "cards", "items": [["triangle", "3 vertices"], ["quadrilateral", "4 vertices"], ["pentagon", "5 vertices"]], "w": 3}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Saad's shape a rectangle?",
+  "steps": [
+   "Join the points in Saad's order. The lines cross.",
+   "The sides of a rectangle do not cross.",
+   "Join around the outside: (1, 1), (4, 1), (4, 4), (1, 4). This makes a square.",
+   "So Saad's shape is not a rectangle. Circle False."
+  ],
+  "why": "The order matters. Join the vertices one by one around the outside.",
+  "say": [
+   "The lines cross.",
+   "Go around the outside.",
+   "It is False."
+  ],
+  "answer": "False. Saad's lines cross. Join the points in order around the outside to make a square.",
+  "pic": {
+   "fp": "kqqmvh",
+   "make": [
+    ["Put 4 pegs on a geoboard: (1, 1), (4, 4), (4, 1) and (1, 4).", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "", "o"], [4, 4, "", "o"], [4, 1, "", "o"], [1, 4, "", "o"]], "arrows": []}],
+    ["Put string from peg to peg in Saad's order: 1, 2, 3, 4, back to 1. Look at the middle.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "1", "o"], [4, 4, "2", "o"], [4, 1, "3", "o"], [1, 4, "4", "o"]], "arrows": [], "polys": [{"p": [[1, 1], [4, 4], [4, 1], [1, 4]], "c": "g"}]}],
+    ["Now put the string around the outside of the pegs. What is different?", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "", "o"], [4, 4, "", "o"], [4, 1, "", "o"], [1, 4, "", "o"]], "arrows": [], "polys": [{"p": [[1, 1], [4, 1], [4, 4], [1, 4]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Look at Saad's shape. Follow the order: 1, 2, 3, 4, and back to 1.", {"k": "own", "marks": [["dot", 96.8, 258.4, "o"], ["dot", 228.8, 126.39999999999998, "o"], ["dot", 228.8, 258.4, "o"], ["dot", 96.8, 126.39999999999998, "o"], ["t", 76.8, 276.4, "1", "b", 26], ["t", 248.8, 108.39999999999998, "2", "b", 26], ["t", 248.8, 276.4, "3", "b", 26], ["t", 76.8, 108.39999999999998, "4", "b", 26]]}],
+    ["Look inside the ring. The lines cross in the middle.", {"k": "own", "marks": [["ring", 136.8, 166.39999999999998, 52, 52]]}],
+    ["A rectangle has 4 sides around the outside. Its sides do not cross. It has 4 square corners.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "right": [0, 1, 2, 3], "t": "a rectangle"}]}],
+    ["So compare Saad's shape with the rectangle. Circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["sh", "rectangle", {"lab": "a rectangle"}]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways to make the square.",
+  "steps": [
+   "Side AB goes from (3, 1) to (3, 3). It is 2 squares long.",
+   "Every side must be 2 squares long.",
+   "Way 1: go 2 left. 3 − 2 = 1 across. The up numbers stay 1 and 3.",
+   "Way 2: go 2 right. 3 + 2 = 5 across. The up numbers stay 1 and 3.",
+   "So Way 1 is (1, 1) and (1, 3). Way 2 is (5, 1) and (5, 3)."
+  ],
+  "why": "All sides of a square are equal. The square can be on the left or on the right of AB.",
+  "say": [
+   "The side is 2 squares.",
+   "Go 2 left or 2 right.",
+   "There are 2 ways."
+  ],
+  "answer": "Way 1: (1, 1) and (1, 3). Way 2: (5, 1) and (5, 3).",
+  "pic": {
+   "fp": "1k0up8n",
+   "make": [
+    ["Cut out a paper square. Each side is 2 grid squares long.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "grid": true, "t": "paper square: 2 by 2"}]}],
+    ["Put one side of the paper on A and B. The paper goes to the left. Look at the other 2 corners.", {"k": "own", "marks": [["fill", 96.8, 170.39999999999998, 88, 88, "y"]]}],
+    ["Flip the paper over side AB. Now it goes to the right. Look at the other 2 corners.", {"k": "own", "marks": [["fill", 184.8, 170.39999999999998, 88, 88, "y"], ["t", 204.8, 240.4, "A", "n", 24]]}]
+   ],
+   "see": [
+    ["A is (3, 1) and B is (3, 3). Count the squares from A to B: 2 squares.", {"k": "own", "marks": [["line", 184.8, 258.4, 184.8, 170.39999999999998, "r"], ["t", 206.8, 214.39999999999998, "2", "r", 28]]}],
+    ["All 4 sides of a square are equal. Every side must be 2 squares long.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "grid": true, "t": "every side is 2"}]}],
+    ["Way 1: go 2 squares left from A and from B. Read each ringed point: across, then up.", {"k": "own", "marks": [["line", 184.8, 258.4, 184.8, 170.39999999999998, "r"], ["arrow", 184.8, 258.4, 96.8, 258.4, "o"], ["arrow", 184.8, 170.39999999999998, 96.8, 170.39999999999998, "o"], ["ring", 83.8, 245.39999999999998, 26, 26], ["ring", 83.8, 157.39999999999998, 26, 26]]}],
+    ["Way 2: go 2 squares right from A and from B. Read each ringed point.", {"k": "own", "marks": [["line", 184.8, 258.4, 184.8, 170.39999999999998, "r"], ["arrow", 184.8, 258.4, 272.8, 258.4, "o"], ["arrow", 184.8, 170.39999999999998, 272.8, 170.39999999999998, "o"], ["ring", 259.8, 245.39999999999998, 26, 26], ["ring", 259.8, 157.39999999999998, 26, 26]]}],
+    ["So write the 2 new vertices for Way 1. Then write the 2 new vertices for Way 2.", {"k": "own", "marks": [["arrow", 184.8, 258.4, 96.8, 258.4, "o"], ["arrow", 184.8, 170.39999999999998, 96.8, 170.39999999999998, "o"], ["arrow", 184.8, 258.4, 272.8, 258.4, "g"], ["arrow", 184.8, 170.39999999999998, 272.8, 170.39999999999998, "g"], ["ring", 83.8, 245.39999999999998, 26, 26], ["ring", 83.8, 157.39999999999998, 26, 26], ["ring", 259.8, 245.39999999999998, 26, 26], ["ring", 259.8, 157.39999999999998, 26, 26]]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the other 2 vertices of the square.",
+  "steps": [
+   "Side AB goes from (2, 3) to (4, 3). It is 2 squares long.",
+   "Every side must be 2 squares long.",
+   "Go 2 up: 3 + 2 = 5. Or go 2 down: 3 − 2 = 1.",
+   "So the vertices are (2, 5) and (4, 5), or (2, 1) and (4, 1)."
+  ],
+  "why": "All sides of a square are equal. The square can be above or below AB.",
+  "say": [
+   "The side is 2 squares.",
+   "Go 2 up or 2 down.",
+   "Read across, then up."
+  ],
+  "answer": "(2, 5) and (4, 5), or (2, 1) and (4, 1).",
+  "pic": {
+   "fp": "aucypg",
+   "make": [
+    ["Cut out a paper square. Each side is 2 grid squares long.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "grid": true, "t": "paper square: 2 by 2"}]}],
+    ["Put one side of the paper on A and B. The paper goes up. Look at the 2 top corners.", {"k": "own", "marks": [["fill", 140.8, 82.39999999999998, 88, 88, "y"], ["t", 160.8, 152.4, "A", "n", 24]]}],
+    ["Flip the paper over side AB. Now it goes down. This is a square too.", {"k": "own", "marks": [["fill", 140.8, 170.39999999999998, 88, 88, "y"]]}]
+   ],
+   "see": [
+    ["A is (2, 3) and B is (4, 3). Count the squares from A to B: 2 squares.", {"k": "own", "marks": [["line", 140.8, 170.39999999999998, 228.8, 170.39999999999998, "r"], ["t", 184.8, 194.39999999999998, "2", "r", 28]]}],
+    ["All 4 sides of a square are equal. Go 2 squares up from A and from B.", {"k": "own", "marks": [["line", 140.8, 170.39999999999998, 228.8, 170.39999999999998, "r"], ["arrow", 140.8, 170.39999999999998, 140.8, 82.39999999999998, "o"], ["arrow", 228.8, 170.39999999999998, 228.8, 82.39999999999998, "o"], ["ring", 127.80000000000001, 69.39999999999998, 26, 26], ["ring", 215.8, 69.39999999999998, 26, 26]]}],
+    ["You can go 2 squares down too. Choose up or down.", {"k": "own", "marks": [["line", 140.8, 170.39999999999998, 228.8, 170.39999999999998, "r"], ["arrow", 140.8, 170.39999999999998, 140.8, 258.4, "g"], ["arrow", 228.8, 170.39999999999998, 228.8, 258.4, "g"], ["ring", 127.80000000000001, 245.39999999999998, 26, 26], ["ring", 215.8, 245.39999999999998, 26, 26]]}],
+    ["So choose the 2 top rings or the 2 bottom rings. Read across, then up. Write the 2 points.", {"k": "own", "marks": [["line", 140.8, 170.39999999999998, 228.8, 170.39999999999998, "r"], ["arrow", 140.8, 170.39999999999998, 140.8, 82.39999999999998, "o"], ["arrow", 228.8, 170.39999999999998, 228.8, 82.39999999999998, "o"], ["arrow", 140.8, 170.39999999999998, 140.8, 258.4, "g"], ["arrow", 228.8, 170.39999999999998, 228.8, 258.4, "g"], ["ring", 127.80000000000001, 69.39999999999998, 26, 26], ["ring", 215.8, 69.39999999999998, 26, 26], ["ring", 127.80000000000001, 245.39999999999998, 26, 26], ["ring", 215.8, 245.39999999999998, 26, 26]]}]
+   ]
+  },
+  "note": "Two answers are right: the square above AB or the square below AB."
+ },
+ "youdo-5": {
+  "goal": "We find: the 4th vertex of the square.",
+  "steps": [
+   "A to B is 2 squares. B to C is 2 squares.",
+   "All 4 sides must be 2 squares long.",
+   "Go 2 squares up from (1, 1). The across number stays 1.",
+   "So 1 + 2 = 3 up. The 4th vertex is a) (1, 3)."
+  ],
+  "why": "All sides of a square are equal, and all corners are square corners.",
+  "say": [
+   "Every side is 2 squares.",
+   "Go 2 up from A.",
+   "It is a), 1 across, 3 up."
+  ],
+  "answer": "a) (1, 3).",
+  "pic": {
+   "fp": "zhppgp",
+   "make": [
+    ["Cut out a paper square. Each side is 2 grid squares long.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "grid": true, "t": "paper square: 2 by 2"}]}],
+    ["Put 3 corners of the paper on A, B and C. Where is the 4th corner?", {"k": "own", "marks": [["fill", 96.8, 170.39999999999998, 88, 88, "y"], ["t", 116.8, 240.4, "A", "n", 24]]}]
+   ],
+   "see": [
+    ["A to B is 2 squares. B to C is 2 squares. Every side must be 2 squares long.", {"k": "own", "marks": [["line", 96.8, 258.4, 184.8, 258.4, "r"], ["line", 184.8, 258.4, 184.8, 170.39999999999998, "r"], ["t", 140.8, 238.39999999999998, "2", "r", 26], ["t", 204.8, 214.39999999999998, "2", "r", 26]]}],
+    ["Mark the 4 choices on the grid: a (1, 3), b (3, 5), c (2, 3), d (0, 3).", {"k": "own", "marks": [["line", 96.8, 258.4, 184.8, 258.4, "r"], ["line", 184.8, 258.4, 184.8, 170.39999999999998, "r"], ["dot", 96.8, 170.39999999999998, "p"], ["t", 96.8, 148.39999999999998, "a", "p", 24], ["dot", 184.8, 82.39999999999998, "p"], ["t", 184.8, 60.39999999999998, "b", "p", 24], ["dot", 140.8, 170.39999999999998, "p"], ["t", 140.8, 148.39999999999998, "c", "p", 24], ["dot", 52.8, 170.39999999999998, "p"], ["t", 70, 148.39999999999998, "d", "p", 24]]}],
+    ["Look at c. C to c is only 1 square. Look at b. It is above C, on the same line.", {"k": "own", "marks": [["line", 96.8, 258.4, 184.8, 258.4, "r"], ["line", 184.8, 258.4, 184.8, 170.39999999999998, "r"], ["line", 184.8, 170.39999999999998, 140.8, 170.39999999999998, "g"], ["line", 184.8, 170.39999999999998, 184.8, 82.39999999999998, "g"], ["dot", 96.8, 170.39999999999998, "p"], ["t", 96.8, 148.39999999999998, "a", "p", 24], ["dot", 184.8, 82.39999999999998, "p"], ["t", 184.8, 60.39999999999998, "b", "p", 24], ["dot", 140.8, 170.39999999999998, "p"], ["t", 140.8, 148.39999999999998, "c", "p", 24], ["dot", 52.8, 170.39999999999998, "p"], ["t", 70, 148.39999999999998, "d", "p", 24]]}],
+    ["Look at d. C to d is 3 squares. A side must be 2 squares.", {"k": "own", "marks": [["line", 96.8, 258.4, 184.8, 258.4, "r"], ["line", 184.8, 258.4, 184.8, 170.39999999999998, "r"], ["line", 184.8, 170.39999999999998, 52.8, 170.39999999999998, "g"], ["dot", 96.8, 170.39999999999998, "p"], ["t", 96.8, 148.39999999999998, "a", "p", 24], ["dot", 184.8, 82.39999999999998, "p"], ["t", 184.8, 60.39999999999998, "b", "p", 24], ["dot", 140.8, 170.39999999999998, "p"], ["t", 140.8, 148.39999999999998, "c", "p", 24], ["dot", 52.8, 170.39999999999998, "p"], ["t", 70, 148.39999999999998, "d", "p", 24]]}],
+    ["So find the point 2 squares left of C and 2 squares up from A. Circle its letter.", {"k": "own", "marks": [["line", 96.8, 258.4, 184.8, 258.4, "r"], ["line", 184.8, 258.4, 184.8, 170.39999999999998, "r"], ["dot", 96.8, 170.39999999999998, "p"], ["t", 96.8, 148.39999999999998, "a", "p", 24], ["dot", 184.8, 82.39999999999998, "p"], ["t", 184.8, 60.39999999999998, "b", "p", 24], ["dot", 140.8, 170.39999999999998, "p"], ["t", 140.8, 148.39999999999998, "c", "p", 24], ["dot", 52.8, 170.39999999999998, "p"], ["t", 70, 148.39999999999998, "d", "p", 24]]}]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the shape with corners A, B and C.",
+  "steps": [
+   "Plot A (1, 1). Go across 1, then up 1.",
+   "Plot B (3, 4). Go across 3, then up 4.",
+   "Plot C (6, 1). Go across 6, then up 1.",
+   "Join A to B, B to C and C to A. Count the sides.",
+   "So the shape has 3 straight sides. It is a triangle."
+  ],
+  "why": "A shape with 3 straight sides is a triangle.",
+  "say": [
+   "Across first, then up.",
+   "I join the points in order.",
+   "It is a triangle."
+  ],
+  "answer": "It is a triangle.",
+  "keep": [{"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"]], "arrows": [[0, 0, 1, 0], [1, 0, 1, 1]]}, {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 4]]}, {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"], [6, 1, "C (6, 1)"]], "arrows": [[0, 0, 6, 0], [6, 0, 6, 1]]}, {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"], [6, 1, "C (6, 1)"]], "arrows": [], "polys": [{"p": [[1, 1], [3, 4], [6, 1]], "c": "b"}]}, [{"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"], [6, 1, "C (6, 1)"]], "arrows": [], "polys": [{"p": [[1, 1], [3, 4], [6, 1]], "c": "b"}]}, {"k": "gk", "p": [["t", "3 straight sides: triangle", "b", 32]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: D, the 4th vertex of the square. We plot it.",
+  "steps": [
+   "Count the squares from A to B: 4.",
+   "A square has 4 equal sides, so each side is 4.",
+   "Count up 4 squares from A.",
+   "D is level with C: 3 across, 5 up.",
+   "So D is at (3, 5)."
+  ],
+  "why": "D is 4 squares above A and level with C, so all 4 sides are 4 squares long.",
+  "say": [
+   "A square has 4 equal sides.",
+   "Each side is 4 squares.",
+   "D is above A.",
+   "D is at (3, 5)."
+  ],
+  "answer": "D is at (3, 5)."
+ },
+ "youdo-9": {
+  "goal": "We decide: is Khalid's shape a rectangle?",
+  "steps": [
+   "Join the points in Khalid's order. The lines cross.",
+   "The sides of a rectangle do not cross.",
+   "Join around the outside: (1, 2), (6, 2), (6, 5), (1, 5). This makes a rectangle.",
+   "So Khalid's shape is not a rectangle. Circle False."
+  ],
+  "why": "The order matters. Join the vertices one by one around the outside.",
+  "say": [
+   "The lines cross.",
+   "Go around the outside.",
+   "It is False."
+  ],
+  "answer": "False. Khalid's lines cross. Join the points in order around the outside to make a rectangle.",
+  "pic": {"fp": "tyzecj", "make": [["Put 4 pegs on a geoboard: (1, 2), (6, 5), (6, 2) and (1, 5).", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "", "o"], [6, 5, "", "o"], [6, 2, "", "o"], [1, 5, "", "o"]], "arrows": []}], ["Put string from peg to peg in Khalid's order: 1, 2, 3, 4, back to 1. Look at the middle.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "1", "o"], [6, 5, "2", "o"], [6, 2, "3", "o"], [1, 5, "4", "o"]], "arrows": [], "polys": [{"p": [[1, 2], [6, 5], [6, 2], [1, 5]], "c": "g"}]}], ["Now put the string around the outside of the pegs. What is different?", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "", "o"], [6, 5, "", "o"], [6, 2, "", "o"], [1, 5, "", "o"]], "arrows": [], "polys": [{"p": [[1, 2], [6, 2], [6, 5], [1, 5]], "c": "g"}]}]], "see": [["Look at Khalid's shape. Follow the order: 1, 2, 3, 4, and back to 1.", {"k": "own", "marks": [["dot", 96.8, 214.4, "o"], ["dot", 316.8, 82.4, "o"], ["dot", 316.8, 214.4, "o"], ["dot", 96.8, 82.4, "o"], ["t", 76.8, 232.4, "1", "b", 26], ["t", 336.8, 64.4, "2", "b", 26], ["t", 336.8, 232.4, "3", "b", 26], ["t", 76.8, 64.4, "4", "b", 26]]}], ["Look inside the ring. The lines cross in the middle.", {"k": "own", "marks": [["ring", 180.8, 122.4, 52, 52]]}], ["A rectangle has 4 sides around the outside. Its sides do not cross. It has 4 square corners.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "right": [0, 1, 2, 3], "t": "a rectangle"}]}], ["So compare Khalid's shape with the rectangle. Circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["sh", "rectangle", {"lab": "a rectangle"}]]}]]]}
  }
 }

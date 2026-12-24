@@ -90,7 +90,7 @@ L = dict(
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 
 # ---------- custom guide (Guide D format), 3.MD.C.7.A and B / EE.4.MD.3 (referenced), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.MD.C.7"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.MD.C.7"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>The area of a rectangle is rows × squares in each row, so we multiply the side lengths: “There are ___ rows of ___ squares. ___ × ___ = ___ square units.”</p>

@@ -1,9 +1,9 @@
 {
  "slug": "g2-solve-one-step-word-problems-using-bar-models",
  "scripts": {
-  "2cfc939ee1": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 3 × 5 = [15].",
+  "2cfc939ee1": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 3 × 5 = [15].",
   "7db728f8ec": "The digit's *place* / gives its value. | 300 + 60 + 9 / = [369].",
-  "37942812d4": "I count the *biggest coins* first. / Then I count on. | 25, 50, 60, 65. / There are [65] dirhams.",
+  "37942812d4": "I count the *biggest coins* first. / Then I count on. | 25, 50, 60, [65]. / There are [65] dirhams.",
   "a8520e7834": "A *vertex* / is a corner. / A pentagon has 5 sides. | A pentagon has / [5] vertices.",
   "9209fcc769": "The missing part is / whole *take away* part. | 6 and [4] make 10. / 10 − 6 = [4].",
   "1ab330f005": "*Altogether* means / the whole is missing. | The whole is missing, / so I [add].",
@@ -25,6 +25,8 @@
   "3a13344e2f": "72 is the *whole*. / A part is missing, / so I subtract. | I circle [72 − 35 = ?]. / 72 − 35 = [37].",
   "17096b9f9f": "How much longer / is the *gap*. / I subtract. | 45 − 28 = [17]. / The red ribbon is [17] cm longer.",
   "603f7da839": "Tariq's bar is Khawla's bar / *and 19 more*. / The whole is missing, so I add. | 44 + 19 = [63]. / Tariq has [63] books.",
-  "4cd8959862": "61 is the *whole*. / A part is missing, / so I subtract. | [36] + 25 = 61. / 61 − 25 = [36]. / There were [36] apples."
+  "4cd8959862": "61 is the *whole*. / A part is missing, / so I subtract. | [36] + 25 = 61. / 61 − 25 = [36]. / There were [36] apples.",
+  "a628cd53e1": "How many more / is the *gap*. / I subtract. | 85 − 50 = [35]. / Sara needs [35] more dirhams.",
+  "e07f020b3a": "The ? is the *whole*. / The whole is all the parts, / so I add. | 32 + 14 = [46]. / There were [46] boats."
  }
 }

@@ -4,7 +4,7 @@
  "grade": "PK",
  "class_size": 10,
  "manipulatives": [
-  "base10_rods",
+  "number_rods",
   "counters",
   "ten_frames",
   "balance",
@@ -12,13 +12,13 @@
  ],
  "materials": [
   {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "id": "number_rods",
+   "item": "Number rods in colors (white 1, red 2, light green 3, purple 4, yellow 5, dark green 6)",
+   "amount": "1 small set per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
    "print_instead": null,
    "used_in": "lesson",
    "example": "Give 3 rods: purple, red, purple.",

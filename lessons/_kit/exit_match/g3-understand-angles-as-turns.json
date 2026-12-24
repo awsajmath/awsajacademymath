@@ -1,0 +1,122 @@
+{
+ "id": "G3_Understand_angles_as_turns",
+ "module": "g3_understand_angles_as_turns",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"The arrow starts pointing up. It ends pointing left. Write the size and the direction of the turn.\", svg=turn(\"up\", 0.25, False, s=170), work=WR, a=\"a quarter turn counterclockwise\")",
+   "text": [
+    [
+     "counterclockwise",
+     "clockwise"
+    ],
+    [
+     "clockwise",
+     "counterclockwise"
+    ],
+    [
+     "right",
+     "left"
+    ]
+   ],
+   "fix": [
+    [
+     "“1 quarter turn counterclockwise: a quarter turn counterclockwise.”",
+     "“Up to left is 1 quarter turn. It goes the other way from clock hands.”"
+    ]
+   ],
+   "steps_set": {
+    "steps": [
+     "The gray arrow is the start, up. The red arrow is the end, left.",
+     "Follow the blue arrow. Count the quarters: 1.",
+     "Clockwise is the way clock hands go. Counterclockwise is the other way.",
+     "The blue arrow goes the other way.",
+     "So it is a quarter turn counterclockwise."
+    ],
+    "why": "Up to left is 1 of 4 quarters, the other way from clock hands.",
+    "say": [
+     "Size first, then direction.",
+     "Up to left is 1 quarter.",
+     "A quarter turn counterclockwise."
+    ],
+    "answer": "A quarter turn. Direction: counterclockwise."
+   },
+   "g3": {
+    "ask": "Which way is a half turn from north?",
+    "right": "1: a quarter turn counterclockwise · 2: south",
+    "mistake": "Writes clockwise for 1: mixes up the directions."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "turn",
+       0,
+       -90,
+       "1"
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "turn",
+        0,
+        90,
+        "clockwise"
+       ],
+       [
+        "turn",
+        0,
+        -90,
+        "counterclockwise"
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "turn",
+       0,
+       -90,
+       "counterclockwise"
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "turn",
+       0,
+       -90,
+       "quarter turn"
+      ]
+     ]
+    }
+   ],
+   "line": "Quarter turn counterclockwise.",
+   "best": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise",
+     "end": true
+    },
+    {
+     "k": "angle",
+     "deg": 90
+    }
+   ]
+  }
+ }
+}

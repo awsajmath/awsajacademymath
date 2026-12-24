@@ -71,7 +71,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.MD.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A big unit holds many small units, so to change big units into small units we multiply: “1 gallon = 4 quarts, so 3 gallons = 12 quarts.”</p>

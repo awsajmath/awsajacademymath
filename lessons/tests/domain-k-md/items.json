@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.K.MD",
  "name": "Measurement and Data",
  "grade": "K",
@@ -25,7 +25,7 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
@@ -330,13 +330,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 3, bears 2, total 5",
+       "answer": "3; 2; 5",
        "accept": [
-        "balls 3, bears 2, total 5"
+        "3; 2; 5",
+        "3, 2, 5"
        ],
        "paper_answer": "balls 3, bears 2, total 5",
        "answer_full": "balls 3, bears 2, total 5",
@@ -753,13 +754,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "balls 5, bears 2, total 7",
+       "answer": "5; 2; 7",
        "accept": [
-        "balls 5, bears 2, total 7"
+        "5; 2; 7",
+        "5, 2, 7"
        ],
        "paper_answer": "balls 5, bears 2, total 7",
        "answer_full": "balls 5, bears 2, total 7",

@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "4 lots of 25% make 100%.",
+   "say": "4 groups of 25% make 100%.",
    "ask": "What is the total?",
    "look_for": {
     "right": "120",
@@ -96,13 +96,13 @@
    "say": "50% is half and 25% is a fourth.",
    "ask": "How many chose apple and banana?",
    "look_for": {
-    "right": "20; 10 (orange is also 10)",
+    "right": "20; 10; 10",
     "mistake": "Writes 50 and 25: gives the percents, not the number of children."
    }
   },
   {
    "n": 12,
-   "say": "10 lots of 10% make the whole.",
+   "say": "10 groups of 10% make the whole.",
    "ask": "What is the total?",
    "look_for": {
     "right": "90 (10 × 9)",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "5 lots of 20% make the whole.",
+   "say": "5 groups of 20% make the whole.",
    "ask": "What is the total?",
    "look_for": {
     "right": "80 (5 × 16)",

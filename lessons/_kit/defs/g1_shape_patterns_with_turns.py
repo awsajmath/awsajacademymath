@@ -39,7 +39,7 @@ L = dict(
         dict(q=wq("Draw the next shape.", mixpat([("tri", 0), ("arrow", 0), ("tri", 0)], blanks=1, s=50)), a="an arrow", slide="Triangle, arrow, triangle. What comes next?"),
     ],
     intro=dict(
-        vocab=[("turn", "spin round a point"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
+        vocab=[("turn", "spin around a point"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
         svg=tpat("arrow", [0, 90, 180, 270], s=80),
         rule="It is the same arrow each time. It makes a quarter turn clockwise each time. The next arrow points up again.",
         stem="The shape makes a ___ turn ___ each time.",
@@ -70,11 +70,11 @@ L = dict(
         dict(stars=1, wide=True, prompt="Circle the turn.", svg=tpat("house", [0, 180, 0, 180]), work=f'<p class="frame">{pick("quarter turn", "half turn")}</p>',
              a="half turn"),
         dict(stars=2, wide=True, prompt="Complete the sentence.", svg=tpat("tri", [0, 90, 180, 270]), work=fr("The triangle makes a {B} turn {B} each time."),
-             a="quarter; clockwise"),
+             a="quarter; clockwise (or three-quarter; counterclockwise)"),
         dict(stars=2, wide=True, prompt="Draw the next 2 shapes.", svg=tpat("flag", [0, 90, 180], blanks=2), a="the flag turned a quarter turn more (pointing up, pole at the bottom), then the first flag again"),
         dict(stars=2, wide=True, prompt="Circle the turn that is the same as a three-quarter turn clockwise.", work=mc(["a half turn", "a quarter turn counterclockwise", "a full turn"]),
              a="b) a quarter turn counterclockwise"),
-        dict(stars=3, wide=True, prompt="Bilal says: “The squares do not turn.” A square looks the same after a quarter turn. Circle True or False.",
+        dict(stars=3, wide=True, prompt="Bilal says: “We cannot tell if the squares turn.” A square looks the same after a quarter turn. Circle True or False.",
              svg=tpat("square", [0, 90, 180, 270], s=70), work=TF, a="True. A square looks the same, so we cannot see if it turned."),
         dict(stars=3, wide=True, prompt="Make your own pattern. Draw 4 shapes. Each shape makes a half turn.", svg=DRAWP,
              a="any shape drawn up, down, up, down (a half turn each time)"),
@@ -87,7 +87,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will make patterns by turning one shape. We say how far it turns and which way."
-finish_warm(L, WARM4, "Make 10 first with cubes; set half past 9 on a pupil clock; fold a paper circle into 4; take 2 rods away from 5 rods.")
+finish_warm(L, WARM4, "Make 10 first with cubes; set half past 9 on a student clock; fold a paper circle into 4; take 2 rods away from 5 rods.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 4 · Step 5 · Shape patterns with turns"
 L["guide_url"] = "https://drive.google.com/file/d/1btJ_E1Y8Y_w5k-55l7czaqImEhWOcMDp/view"
@@ -99,7 +99,7 @@ L["guide"] = guide(
     strands=["addition (fluency)", "time (last week)", "fractions (last term)", "subtracting tens (last month)"],
     checks=["A half turn.", "A clockwise turn goes the way clock hands go.", "Triangle, arrow, triangle: next is an arrow."],
     gate="if naming turns and clockwise / counterclockwise is not secure, recap the last step (describe turns) first: the whole lesson rests on it.",
-    vocab=[("turn", "spin round a point"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
+    vocab=[("turn", "spin around a point"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
     words=["“Is it a new shape, or the same shape turned?”", "“How far does it turn? Which way?”", "“Turn it again. What comes next?”",
            "“Can you say the same turn another way?”"],
     routine="See it, turn it (a cut-out), say the rule, draw it.",
@@ -133,7 +133,7 @@ attach(L, {
           "Frame: “It is a half turn.”", "Turn your body from facing front to facing back.", "Circling quarter. Response: “Is it facing the other way?”", tools=[{"k": "turns", "start": "up", "turn": "half", "end": True}],
           stuck="Gate: if naming turns is not secure, recap the last step first."),
         N("In this problem we find a clockwise turn.", "Clockwise goes the same way as clock hands.", ["Trace each blue arrow.", "Which goes like a clock?", "Circle A."],
-          "Frame: “A is clockwise.”", "Trace round a clock face with a finger.", "Circling B. Response: “Which way do clock hands go?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}]),
+          "Frame: “A is clockwise.”", "Trace around a clock face with a finger.", "Circling B. Response: “Which way do clock hands go?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}]),
         N("In this problem we continue a pattern of 2 shapes.", "Triangle, arrow, triangle: the 2 shapes take turns.", ["Say the pattern aloud.", "What comes after triangle?", "Draw an arrow."],
           "Frame: “Next is an arrow.”", "Use shape cards.", "Drawing a triangle. Response: “Say it: triangle, arrow, triangle ...”", tools=[PM("AB")]),
     ],
@@ -162,7 +162,7 @@ attach(L, {
           "Drawing the triangle the same way as before. Response: “Does it turn each time?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, PM("AB")]),
     ],
     "youdo": [
-        N("In this problem the arrow makes half turns.", "Up, down, up, down: the next arrow points down.", ["Find the rule: a half turn.", "The last arrow points down.", "Draw it pointing up."],
+        N("In this problem the arrow makes half turns.", "Up, down, up, down: the next arrow points up.", ["Find the rule: a half turn.", "The last arrow points down.", "Draw it pointing up."],
           "Frame: “The arrow makes a half turn each time.”", "Turn a cut-out arrow.", "Drawing it down. Response: “Turn the last arrow.”",
           tell="“Look at the LAST shape. Turn it.”", tools=[{"k": "turns", "start": "down", "turn": "half"}]),
         N("In this problem we choose the next half circle.", "Quarter turns clockwise: up, right, down, then left: A.", ["Find the rule.", "Turn the last one once more.", "Circle A."],
@@ -180,8 +180,8 @@ attach(L, {
         N("In this problem we find another name for a turn.", "★★ A three-quarter turn clockwise lands where a quarter turn counterclockwise does.", ["Turn an arrow 3 quarters clockwise.", "Turn one a quarter the other way.", "They match: circle b."],
           "Read the 3 choices aloud.", "Turn 2 cut-out arrows and compare.", "Circling a. Response: “Turn it and check where it lands.”",
           tell="“Turn it both ways and compare.”", tools=[{"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}]),
-        N("In this problem Bilal says the squares do not turn.", "★★★ A square looks the same after a quarter turn, so turned squares look the same: true. We cannot tell by looking.",
-          ["Turn a cut-out square a quarter turn.", "It looks the same.", "Circle True."], "Frame: “It is true. A square looks the same after a quarter turn.”",
+        N("In this problem Bilal says we cannot tell if the squares turn.", "★★★ A square looks the same after a quarter turn, so we cannot tell by looking: true.",
+          ["Turn a cut-out square a quarter turn.", "It looks the same.", "Circle True."], "Frame: “It is true. We cannot tell. A square looks the same after a quarter turn.”",
           "Mark one corner of a cut-out square, then turn it.", "Circling False. Response: “Turn a square. Does it look different?”", tell="“Try it with a square.”",
           reveals="Sees that some shapes look the same after a turn. Skip if overloaded.", tools=[S2("square", 90)]),
         N("In this problem we make our own pattern.", "★★★ Half turns: the shape faces up, down, up, down.", ["Choose a shape (an arrow is easy).", "Draw it up.", "Draw it down, then up, then down."],
@@ -257,10 +257,10 @@ L["warm4_guides"] = [
           support=S(["Put 7 counters on a ten frame.", "Add 6: 3 fill the frame, 3 go on the next.", "10 and 3 is 13."], ["Draw a number line 5 to 15.", "Jump 3 to 10, then 3 to 13."],
                     "“Make 10 first.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 5, "to": 15, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}])),
     _gd_s(intro="In this box we read half past 9.", steps=["Minute hand on 6: half past.", "Hour hand passed 9.", "Write 9."],
-          point="The minute hand went half way round, so it is half past. The hour hand has passed 9.", ell="Frame: “It is half past ___.”",
-          tier2="Set half past 9 on a pupil clock.", watch="Writing 10. Response: “Has the hour hand reached 10?”", tools=[{"k": "clock", "time": "9:30"}],
+          point="The minute hand went half way around, so it is half past. The hour hand has passed 9.", ell="Frame: “It is half past ___.”",
+          tier2="Set half past 9 on a student clock.", watch="Writing 10. Response: “Has the hour hand reached 10?”", tools=[{"k": "clock", "time": "9:30"}],
           support=S(["Set a geared clock to 9 o’clock.", "Turn the long hand to 6.", "The short hand moves half way to 10."], ["Draw a clock. Shade the right half.", "Draw the short hand between 9 and 10."],
-                    "“Half way round: half past 9.”", [{"k": "clock", "time": "9:30"}])),
+                    "“Half way around: half past 9.”", [{"k": "clock", "time": "9:30"}])),
     _gd_s(intro="In this box we check if 1 quarter is shaded.", steps=["Count the equal parts: 4.", "Count the shaded parts: 1.", "Circle yes."],
           point="A quarter is 1 of 4 equal parts.", ell="Frame: “1 of 4 equal parts is 1 quarter.”", tier2="Fold a paper circle into 4.",
           watch="Circling no. Response: “How many equal parts? How many shaded?”", tools=[{"k": "fractionbar", "den": 4, "shaded": 1}],
@@ -384,7 +384,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the turn arrow to show the next shape.', correct_when='Builds it: an arrow pointing up', tool={'k': 'turns', 'start': 'down', 'turn': 'half'}),
         dict(mode='point', prompt='Point to the shape that comes next.', at=1, correct_when='Points to A', tool={'k': 'turns', 'start': 'down', 'turn': 'quarter', 'dir': 'clockwise'}),
         dict(mode='tap', card='word', prompt='Point to the right turn.', choices=['quarter turn', 'half turn'], answer='half turn', correct_when='Points to or taps half turn: half turn', tool={'k': 'turns', 'start': 'up', 'turn': 'half', 'end': True}),
-        dict(mode='hold_up', card='word', prompt='Show the turn card: quarter, half or full.', choices=['quarter turn', 'half turn', 'full turn'], answer='quarter turn', correct_when='Shows quarter turn: quarter; clockwise', tool={'k': 'turns', 'start': 'up', 'turn': 'quarter', 'dir': 'clockwise', 'end': True}),
+        dict(mode='hold_up', card='word', prompt='Show the turn card: quarter, half or full.', choices=['quarter turn', 'half turn', 'full turn'], answer='quarter turn', correct_when='Shows quarter turn: quarter; clockwise (or three-quarter; counterclockwise)', tool={'k': 'turns', 'start': 'up', 'turn': 'quarter', 'dir': 'clockwise', 'end': True}),
         dict(mode='build', prompt='Use the turn arrow to show the next 2 shapes.', correct_when='Builds it: flag turned to 270 (pointing left), then up again', tool={'k': 'turns', 'start': 'down', 'turn': 'quarter', 'dir': 'clockwise'}),
         dict(mode='tap', card='picture', prompt='Point to the right one.', choices=['a half turn', 'a quarter turn counterclockwise', 'a full turn'], answer='a quarter turn counterclockwise', correct_when='Points to or taps a quarter turn counterclockwise: b) a quarter turn counterclockwise', tool={'k': 'turns', 'start': 'up', 'turn': 'three-quarter', 'dir': 'clockwise', 'end': True}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. A square looks the same, so we cannot see if it turned.', tool={'k': 'shapes2d', 'shapes': [{'name': 'square', 'rotate': 90}]}),

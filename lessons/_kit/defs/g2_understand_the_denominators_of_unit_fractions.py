@@ -151,7 +151,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Fold a paper strip into 2, then 3, then 4 equal parts.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and paper shapes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal parts, count them, denominator, write 1 over the denominator. Leave Wafa's triangle and the draw-your-own (★★★) until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a circle split into 4 equal parts. Shows: makes fourths (assessment item).</li><li>Hexagon in 6 equal parts: denominator 6, 1 sixth. Shows: reads the denominator.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a circle split into 4 equal parts. Shows: makes fourths (assessment item).</li></ul>
 <h4>Show call</h4><p>A shape with 4 parts that are not equal. “Is it split into fourths?” (No: the parts are not equal.)</p>""",
     "Sheet": sheet_guide("“The whole is split into ___ equal parts.” “The denominator is ___.” “The parts must be equal.”",
                          "Fraction strips, paper circles and squares to fold, colored pencils."),
@@ -160,7 +160,7 @@ L["warm_guide"] = warm_guide(["place value (last month)", "subtract (last week)"
                              "Read the boxes aloud. Have base 10, grid paper, plain dirham coins and a real clock on the table.")
 L["learn_guide"] = _gd(intro="In this lesson we will count the equal parts in a whole. The number of equal parts is the denominator.",
     point="A fraction names equal parts of one whole. The denominator says how many equal parts make the whole, so we count ALL of them.",
-    ell="Pre-teach 3 words: whole (sweep a hand round the shape), equal parts (two hands level), denominator (point to the bottom number).",
+    ell="Pre-teach 3 words: whole (sweep a hand around the shape), equal parts (two hands level), denominator (point to the bottom number).",
     student="“The whole is split into ___ equal parts. The denominator is ___.” Choral, partner, alone.",
     tier2="Fold a paper strip into 4 equal parts. Shade 1. Count all 4 parts: the denominator is 4.",
     watch="Students who count only the white parts. Response: “Count ALL the equal parts.”")
@@ -266,7 +266,7 @@ finish(L, {
     "exit": [
         dict(intro="In this problem we draw a circle and split it into fourths.",
              point="Fourths are 4 equal parts: 2 lines through the middle make 4 equal parts.",
-             ell="Read the task aloud once. Show 4 fingers: fourths.", tier2="No prompting. A round lid to draw round is fine.",
+             ell="Read the task aloud once. Show 4 fingers: fourths.", tier2="No prompting. A round lid to draw around is fine.",
              watch="4 parts that are not equal. Note it for tomorrow.", reveals="Makes 4 equal parts of a circle (assessment item).",
              tools=[{"k": "fractioncircles", "den": 4, "shaded": 0}]),
         dict(intro="In this problem we find the denominator of a hexagon.", point="6 equal parts: the denominator is 6, 1 sixth is shaded.",

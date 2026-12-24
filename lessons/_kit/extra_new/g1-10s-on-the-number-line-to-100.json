@@ -1,0 +1,1116 @@
+{
+ "id": "G1_10s_on_the_number_line_to_100",
+ "module": "g1_10s_on_the_number_line_to_100",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Draw arrows to show 60 and 90.\", svg=NL(0, 100, room=58, draw=True), a=\"60: the 6th mark after 0. 90: the 9th mark after 0.\",\n             notes=\"ASK: 'How many jumps of 10 make 60?' (6.) Count the marks together, draw the arrow on the mark, not in a gap. Partners do 90.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 100], &quot;marks&quot;: [60, 90]}]\"></div><h4>Introduce</h4><p>In this problem we draw arrows on 60 and 90.</p><h4>Teaching point</h4><p>60 is 6 tens, so it is 6 intervals from 0.</p><h4>How to do it</h4><ol><li>Start at 0.</li><li>Count 6 jumps of 10: 60. Draw an arrow.</li><li>Count on to 90. Draw an arrow.</li></ol><h4>Teacher words</h4><p>“How many jumps of 10 make 60?”</p><h4>Students say</h4><p>“60 is 6 tens, so it is 6 jumps from 0. 60 is 6 jumps. 90 is 9 jumps.”</p><h4>ELL access</h4><p>Students say: “60 is *6 tens*, / so it is 6 jumps from 0. | 60 is [6] jumps. / 90 is [9] jumps.” Count jumps on fingers.</p><h4>Tier 2-3 access</h4><p>Fewer: draw the arrow on 60 only. Then 90.</p><h4>Watch for</h4><p>Drawing in a gap. Response: “The arrow goes on a mark.”</p><h4>If stuck</h4><p>Reteach the prerequisite: a number in 10s is jumps of 10 from 0. 60 is 6 tens: lay 6 rods along the line.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 100], &quot;marks&quot;: [60, 90]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 10, &quot;shade&quot;: [60, 90]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay 10 base 10 rods along a 0 to 100 line.</li><li>Count in 10s from 0 to 60. Put a counter on that mark.</li><li>Count in 10s from 0 to 90. Put a counter on that mark.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 10}]\"></div><h5>Visual</h5><ol><li>Write the 10s lightly under the marks.</li><li>Draw each arrow on its mark: 60, 90.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 100]}]\"></div><h5>Teacher words</h5><p>“60 is 6 tens, so it is 6 jumps of 10 from 0. Arrows go on marks, not in gaps.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 100], &quot;marks&quot;: [60, 90]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;from&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 0}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put counters on the number line to show 60 and 90.&quot;, &quot;correct_when&quot;: &quot;Builds it: 60: the 6th mark after 0. 90: the 9th mark after 0.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 100]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: where 60 and 90 go on the number line.",
+    "steps": [
+     "There are 10 intervals from 0 to 100. Each interval is 10.",
+     "Count on in 10s from 0 to 60: 6 intervals.",
+     "Count on in 10s from 0 to 90: 9 intervals.",
+     "So draw arrows on the 6th and 9th marks after 0."
+    ],
+    "why": "Each interval is 10, so 60 is 6 intervals after 0.",
+    "say": [
+     "Each interval is 10.",
+     "Count on from 0.",
+     "Draw the arrows."
+    ],
+    "answer": "Draw arrows on the 6th and 9th marks after 0.",
+    "pic": {
+     "fp": "13etc8a",
+     "first": true,
+     "write": [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100,
+       "step": 10,
+       "lab": [
+        0,
+        100
+       ],
+       "jumps": [
+        [
+         0,
+         10,
+         "10"
+        ],
+        [
+         10,
+         20,
+         "10"
+        ],
+        [
+         20,
+         30,
+         "10"
+        ],
+        [
+         30,
+         40,
+         "10"
+        ],
+        [
+         40,
+         50,
+         "10"
+        ],
+        [
+         50,
+         60,
+         "10"
+        ],
+        [
+         60,
+         70,
+         "10"
+        ],
+        [
+         70,
+         80,
+         "10"
+        ],
+        [
+         80,
+         90,
+         "10"
+        ],
+        [
+         90,
+         100,
+         "10"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100,
+       "step": 10,
+       "lab": [
+        0,
+        100,
+        60
+       ],
+       "jumps": [
+        [
+         0,
+         10,
+         "1"
+        ],
+        [
+         10,
+         20,
+         "2"
+        ],
+        [
+         20,
+         30,
+         "3"
+        ],
+        [
+         30,
+         40,
+         "4"
+        ],
+        [
+         40,
+         50,
+         "5"
+        ],
+        [
+         50,
+         60,
+         "6"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100,
+       "step": 10,
+       "lab": [
+        0,
+        100,
+        60,
+        90
+       ],
+       "jumps": [
+        [
+         0,
+         10,
+         "1"
+        ],
+        [
+         10,
+         20,
+         "2"
+        ],
+        [
+         20,
+         30,
+         "3"
+        ],
+        [
+         30,
+         40,
+         "4"
+        ],
+        [
+         40,
+         50,
+         "5"
+        ],
+        [
+         50,
+         60,
+         "6"
+        ],
+        [
+         60,
+         70,
+         "7"
+        ],
+        [
+         70,
+         80,
+         "8"
+        ],
+        [
+         80,
+         90,
+         "9"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -22,
+        700,
+        150
+       ],
+       "marks": [
+        [
+         "arrow",
+         413.20000000000005,
+         14,
+         413.20000000000005,
+         56,
+         "b"
+        ],
+        [
+         "t",
+         413.20000000000005,
+         0,
+         "60",
+         "b",
+         26
+        ],
+        [
+         "arrow",
+         602.8000000000001,
+         14,
+         602.8000000000001,
+         56,
+         "b"
+        ],
+        [
+         "t",
+         602.8000000000001,
+         0,
+         "90",
+         "b",
+         26
+        ]
+       ]
+      }
+     ],
+     "see": [
+      [
+       "Look at the line. It goes from 0 to 100.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -22,
+         700,
+         150
+        ]
+       }
+      ],
+      [
+       "Each jump is 10. Count on from 0 to 60.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         100
+        ],
+        "jumps": [
+         [
+          0,
+          10,
+          "1"
+         ],
+         [
+          10,
+          20,
+          "2"
+         ],
+         [
+          20,
+          30,
+          "3"
+         ],
+         [
+          30,
+          40,
+          "4"
+         ],
+         [
+          40,
+          50,
+          "5"
+         ],
+         [
+          50,
+          60,
+          "6"
+         ]
+        ],
+        "ask": [
+         60
+        ]
+       }
+      ],
+      [
+       "Now count on from 0 to 90.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         100
+        ],
+        "jumps": [
+         [
+          0,
+          10,
+          "1"
+         ],
+         [
+          10,
+          20,
+          "2"
+         ],
+         [
+          20,
+          30,
+          "3"
+         ],
+         [
+          30,
+          40,
+          "4"
+         ],
+         [
+          40,
+          50,
+          "5"
+         ],
+         [
+          50,
+          60,
+          "6"
+         ],
+         [
+          60,
+          70,
+          "7"
+         ],
+         [
+          70,
+          80,
+          "8"
+         ],
+         [
+          80,
+          90,
+          "9"
+         ]
+        ],
+        "ask": [
+         90
+        ]
+       }
+      ],
+      [
+       "So draw 2 arrows, 1 on each mark.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -22,
+         700,
+         150
+        ]
+       }
+      ]
+     ],
+     "make": [
+      [
+       "Hold a counting stick. One end is 0. The other end is 100.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         100
+        ]
+       }
+      ],
+      [
+       "Start at 0. Count on in 10s to 60.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         100
+        ],
+        "jumps": [
+         [
+          0,
+          10,
+          "1"
+         ],
+         [
+          10,
+          20,
+          "2"
+         ],
+         [
+          20,
+          30,
+          "3"
+         ],
+         [
+          30,
+          40,
+          "4"
+         ],
+         [
+          40,
+          50,
+          "5"
+         ],
+         [
+          50,
+          60,
+          "6"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a counter there.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         100
+        ],
+        "jumps": [
+         [
+          0,
+          10,
+          "1"
+         ],
+         [
+          10,
+          20,
+          "2"
+         ],
+         [
+          20,
+          30,
+          "3"
+         ],
+         [
+          30,
+          40,
+          "4"
+         ],
+         [
+          40,
+          50,
+          "5"
+         ],
+         [
+          50,
+          60,
+          "6"
+         ]
+        ],
+        "pts": [
+         [
+          60
+         ]
+        ]
+       }
+      ],
+      [
+       "Now start at 0 again. Count on in 10s to 90.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         100
+        ],
+        "jumps": [
+         [
+          0,
+          10,
+          "1"
+         ],
+         [
+          10,
+          20,
+          "2"
+         ],
+         [
+          20,
+          30,
+          "3"
+         ],
+         [
+          30,
+          40,
+          "4"
+         ],
+         [
+          40,
+          50,
+          "5"
+         ],
+         [
+          50,
+          60,
+          "6"
+         ],
+         [
+          60,
+          70,
+          "7"
+         ],
+         [
+          70,
+          80,
+          "8"
+         ],
+         [
+          80,
+          90,
+          "9"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count jumps of 10 from 0.",
+    "ask": "How many jumps of 10 make 60?",
+    "right": "60: the 6th mark after 0. 90: the 9th mark after 0.",
+    "mistake": "Puts 60 on the 5th mark, counting the 0 mark as 10."
+   },
+   "materials": "10 base 10 rods, 1 number line, 2 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(prompt=\"Dana says: “The arrow is on 50.” Circle True or False.\", svg=NL(30, 90, labels=\"ends\", arrows=[(60, \"\")]), work='<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>' + eq(\"The arrow is on {B}.\"),\n             a=\"False. The line starts at 30. The arrow is on 60.\",\n             notes=\"ASK: 'Does this line start at 0?' (No, 30.) Count on in 10s from 30: 40, 50, 60. SAY: 'Dana thought the middle is always 50. Read the start and the end first.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 90, &quot;step&quot;: 10, &quot;labels&quot;: [30, 90], &quot;marks&quot;: [{&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 60}]\"></div><h4>Introduce</h4><p>In this problem we check Dana. Read the start and the end.</p><h4>Teaching point</h4><p>The middle depends on the start and the end; 50 is only the middle of 0 to 100.</p><h4>How to do it</h4><ol><li>Read the start: 30. Read the end: 90.</li><li>Count on in 10s: 40, 50, 60.</li><li>The arrow is on 60.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Does this line start at 0?”</p><h4>Students say</h4><p>“The line starts at 30, not 0. The arrow is on 60. It is false.”</p><h4>ELL access</h4><p>Students say: “The line *starts* at 30, / not 0. | The arrow is on [60]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: say the start (30) and the end (90). Then count on to the arrow.</p><h4>Watch for</h4><p>Agreeing with Dana. Response: “Read the start. Count on from 30.”</p><h4>If stuck</h4><p>Reteach the prerequisite: read the start first. Count on in 10s from 20 or 40 with rods.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 90, &quot;step&quot;: 10, &quot;labels&quot;: [30, 90], &quot;marks&quot;: [{&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 60, &quot;jumps&quot;: [[30, 40, &quot;+10&quot;], [40, 50, &quot;+10&quot;], [50, 60, &quot;+10&quot;]]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 10, &quot;hide&quot;: [60]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay base 10 rods along the line: 1 rod in each interval from 30.</li><li>Touch each rod and count in 10s from 30.</li><li>Stop at the arrow. Say the number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 6}]\"></div><h5>Visual</h5><ol><li>Point to 30 and 90 at the ends of the line.</li><li>Draw a jump of 10 over each interval.</li><li>Write the 10s under the marks.</li><li>Read the mark under the arrow.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 90, &quot;step&quot;: 10, &quot;labels&quot;: [30, 90], &quot;marks&quot;: [{&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“The start is 30, not 0. Count on in 10s from 30: 40, 50, 60.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 90, &quot;step&quot;: 10, &quot;labels&quot;: [30, 90], &quot;marks&quot;: [{&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 60}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;from&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 0}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. The line starts at 30. The arrow is on 60.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 90, &quot;step&quot;: 10, &quot;labels&quot;: [30, 90], &quot;marks&quot;: [{&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 60}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is the arrow on 50?",
+    "steps": [
+     "The line starts at 30. It ends at 90.",
+     "There are 6 intervals from 30 to 90. Each interval is 10.",
+     "The arrow is 3 jumps of 10 after 30.",
+     "So count on: 40, 50, 60. Circle False. The arrow is on 60."
+    ],
+    "why": "The line starts at 30, not 0, so 3 jumps of 10 land on 60.",
+    "say": [
+     "The line starts at 30.",
+     "Count on 3 tens.",
+     "Circle False."
+    ],
+    "answer": "Circle False. The arrow is on 60.",
+    "pic": {
+     "fp": "1q5y05b",
+     "make": [
+      [
+       "Make this line on the floor. The ends are 30 and 90.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          10,
+          110,
+          48,
+          30
+         ],
+         [
+          "ring",
+          642,
+          110,
+          48,
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 1 rod in each gap. Each rod is 10.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          37.0,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "fill",
+          37.0,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "t",
+          86.66666666666666,
+          103.0,
+          "10",
+          "n",
+          15
+         ],
+         [
+          "fill",
+          142.33333333333331,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "fill",
+          142.33333333333331,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "t",
+          192.0,
+          103.0,
+          "10",
+          "n",
+          15
+         ],
+         [
+          "fill",
+          247.66666666666666,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "fill",
+          247.66666666666666,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "t",
+          297.3333333333333,
+          103.0,
+          "10",
+          "n",
+          15
+         ],
+         [
+          "fill",
+          353.0,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "fill",
+          353.0,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "t",
+          402.66666666666663,
+          103.0,
+          "10",
+          "n",
+          15
+         ],
+         [
+          "fill",
+          458.3333333333333,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "fill",
+          458.3333333333333,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "t",
+          508.0,
+          103.0,
+          "10",
+          "n",
+          15
+         ],
+         [
+          "fill",
+          563.6666666666666,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "fill",
+          563.6666666666666,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "t",
+          613.3333333333333,
+          103.0,
+          "10",
+          "n",
+          15
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 30. Touch each rod and count in 10s. Stop at the arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          37.0,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "fill",
+          37.0,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "t",
+          86.66666666666666,
+          103.0,
+          "10",
+          "n",
+          15
+         ],
+         [
+          "fill",
+          142.33333333333331,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "fill",
+          142.33333333333331,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "t",
+          192.0,
+          103.0,
+          "10",
+          "n",
+          15
+         ],
+         [
+          "fill",
+          247.66666666666666,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "fill",
+          247.66666666666666,
+          93,
+          99.33333333333331,
+          20,
+          "b"
+         ],
+         [
+          "t",
+          297.3333333333333,
+          103.0,
+          "10",
+          "n",
+          15
+         ],
+         [
+          "path",
+          "M34.0 72Q86.65 32 139.3 72",
+          "r"
+         ],
+         [
+          "t",
+          86.66666666666666,
+          40,
+          "+10",
+          "r",
+          17
+         ],
+         [
+          "path",
+          "M139.3 72Q192.0 32 244.7 72",
+          "r"
+         ],
+         [
+          "t",
+          192.0,
+          40,
+          "+10",
+          "r",
+          17
+         ],
+         [
+          "path",
+          "M244.7 72Q297.35 32 350.0 72",
+          "r"
+         ],
+         [
+          "t",
+          297.3333333333333,
+          40,
+          "+10",
+          "r",
+          17
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the ends: 30 and 90.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          10,
+          110,
+          48,
+          30
+         ],
+         [
+          "ring",
+          642,
+          110,
+          48,
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "50 is the middle of a line from 0 to 100. Is our line the same?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           334,
+           6,
+           32,
+           76
+          ]
+         ],
+         "h": 135
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 10,
+         "pts": [
+          [
+           50,
+           "middle",
+           "o"
+          ]
+         ],
+         "ring": [
+          50
+         ],
+         "lab": [
+          0,
+          50,
+          100
+         ]
+        }
+       ]
+      ],
+      [
+       "Now start at 30. Draw a jump of 10 over each gap to the arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M34.0 72Q86.65 32 139.3 72",
+          "r"
+         ],
+         [
+          "t",
+          86.66666666666666,
+          40,
+          "+10",
+          "r",
+          17
+         ],
+         [
+          "path",
+          "M139.3 72Q192.0 32 244.7 72",
+          "r"
+         ],
+         [
+          "t",
+          192.0,
+          40,
+          "+10",
+          "r",
+          17
+         ],
+         [
+          "path",
+          "M244.7 72Q297.35 32 350.0 72",
+          "r"
+         ],
+         [
+          "t",
+          297.3333333333333,
+          40,
+          "+10",
+          "r",
+          17
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the number at the arrow. Circle True or False.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M34.0 72Q86.65 32 139.3 72",
+           "r"
+          ],
+          [
+           "t",
+           86.66666666666666,
+           40,
+           "+10",
+           "r",
+           17
+          ],
+          [
+           "path",
+           "M139.3 72Q192.0 32 244.7 72",
+           "r"
+          ],
+          [
+           "t",
+           192.0,
+           40,
+           "+10",
+           "r",
+           17
+          ],
+          [
+           "path",
+           "M244.7 72Q297.35 32 350.0 72",
+           "r"
+          ],
+          [
+           "t",
+           297.3333333333333,
+           40,
+           "+10",
+           "r",
+           17
+          ],
+          [
+           "t",
+           350.0,
+           118,
+           "?",
+           "r",
+           28
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "60"
+    ]
+   },
+   "g3": {
+    "say": "Check where the line starts.",
+    "ask": "Does this line start at 0?",
+    "right": "False. The line starts at 30. The arrow is on 60.",
+    "mistake": "Agrees with Dana: thinks the middle of a line is always 50."
+   },
+   "materials": "6 base 10 rods"
+  },
+  {
+   "for": "wedo-2",
+   "k": 9,
+   "item": "dict(prompt=\"Write the numbers the arrows point to.\", svg=NL(0, 100, labels=[0, 50, 100], arrows=[(20, None), (70, None)]),\n             work=eq(\"The arrows show {B} and {B}.\"), a=\"20 and 70\",\n             notes=\"ASK: 'Which label helps?' For 20: count on from 0. For 70: count on from 50: 60, 70. Choral after each.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [20, 70]}]\"></div><h4>Introduce</h4><p>In this problem we read 2 arrows.</p><h4>Teaching point</h4><p>Use the nearest label, then count on in 10s.</p><h4>How to do it</h4><ol><li>Find the label before each arrow: 0 or 50.</li><li>Count on in 10s to the arrow.</li><li>Say: “The arrows show 20 and 70.”</li></ol><h4>Teacher words</h4><p>“Which label helps?”</p><h4>Students say</h4><p>“Use the nearest label. Then count on in 10s. The arrows show 20 and 70.”</p><h4>ELL access</h4><p>Students say: “Use the nearest label. / Then *count on* in 10s. | The arrows show / [20] and [70].”</p><h4>Tier 2-3 access</h4><p>Fewer: read the arrow near 0 only. Then the arrow near 50.</p><h4>Watch for</h4><p>Writing 2 and 7. Response: “Each mark is a 10.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in 10s to 100. Lay base 10 rods one at a time: 10, 20, 30.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [{&quot;at&quot;: 20, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 70, &quot;show&quot;: &quot;?&quot;}], &quot;jumps&quot;: [[50, 60, &quot;+10&quot;], [60, 70, &quot;+10&quot;]]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 10, &quot;hide&quot;: [20, 70]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay 10 rods in a row: 1 rod for each interval from 0 to 100.</li><li>Count in 10s from 0 to the first arrow. Say the number.</li><li>Count on in 10s from 50 to the second arrow. Say the number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 10}]\"></div><h5>Visual</h5><ol><li>Write the 10s under the marks.</li><li>Read each arrow.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [{&quot;at&quot;: 20, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 70, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“Use the nearest label, then count on in 10s.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [20, 70]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;from&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 0}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;The arrows show ___ and ....&quot;, &quot;choices&quot;: [29, 30, 31], &quot;answer&quot;: 30, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;The arrows show 30 and ___.&quot;, &quot;choices&quot;: [79, 80, 81], &quot;answer&quot;: 80, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 20 and 70 (or holds up the cards): 20 and 70&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [20, 70]}, &quot;choices&quot;: [19, 20, 21], &quot;answer&quot;: 20, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the numbers the arrows point to.",
+    "steps": [
+     "There are 10 intervals from 0 to 100. Each interval is 10.",
+     "First arrow: count on from 0: 10, 20.",
+     "Second arrow: count on from 50: 60, 70.",
+     "So the arrows point to 20 and 70."
+    ],
+    "why": "Each interval is 10, so count on to each arrow.",
+    "say": [
+     "Each interval is 10.",
+     "Count on to each arrow.",
+     "20 and 70."
+    ],
+    "answer": "The arrows point to 20 and 70."
+   },
+   "g3": {
+    "say": "Use a label you can see to help.",
+    "ask": "What number is the first arrow on?",
+    "right": "20 and 70",
+    "mistake": "Counts from 0 when the labels show a different start."
+   },
+   "materials": "10 base 10 rods, 1 number line"
+  },
+  {
+   "for": "wedo-1",
+   "k": 10,
+   "item": "dict(prompt=\"Fill in the number line.\", svg=NL(10, 100, labels=[10, 20, 60, 100], boxes=[30, 40, 50, 70, 80, 90]), a=\"30, 40, 50 · 70, 80, 90\",\n             notes=\"ASK: 'What is the start?' (10, not 0). 'What is each interval worth?' Partners: A counts on in 10s from 20, B writes. Change over at 60.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [10, 20, 60, 100]}]\"></div><h4>Introduce</h4><p>In this problem the line starts at 10.</p><h4>Teaching point</h4><p>Lines can start after 0. Read the start first.</p><h4>How to do it</h4><ol><li>Read the start: 10.</li><li>Count on in 10s: 20, 30, 40, 50.</li><li>Check: 60 is labeled.</li><li>Count on: 70, 80, 90.</li></ol><h4>Teacher words</h4><p>“What is the start?”</p><h4>Students say</h4><p>“Read the start first. Count on in 10s. 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.”</p><h4>ELL access</h4><p>Students say: “Read the *start* first. / Count on in 10s. | 10, 20, [30], [40], [50], 60, / [70], [80], [90], 100.” Point to the start and say it together.</p><h4>Tier 2-3 access</h4><p>Prerequisite first: point to the start and say 10. Then fill 30, 40 and 50 only.</p><h4>Watch for</h4><p>Writing 20 in the first box (thinking the line starts at 0). Response: “Read the labels.”</p><h4>If stuck</h4><p>Reteach the prerequisite: read the start first. Count on in 10s from 20 or 40 with rods.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [10, 20, 60, 100], &quot;marks&quot;: [{&quot;at&quot;: 30, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 40, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 50, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 70, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 80, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 90, &quot;show&quot;: &quot;?&quot;}], &quot;jumps&quot;: [[10, 20, &quot;+10&quot;], [20, 30, &quot;+10&quot;], [30, 40, &quot;+10&quot;], [40, 50, &quot;+10&quot;], [50, 60, &quot;+10&quot;], [60, 70, &quot;+10&quot;], [70, 80, &quot;+10&quot;], [80, 90, &quot;+10&quot;], [90, 100, &quot;+10&quot;]]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 10, &quot;hide&quot;: [30, 40, 50, 70, 80, 90]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay base 10 rods along the line: 1 rod in each interval from 10 to 100.</li><li>Touch each rod and count on in 10s.</li><li>Write each 10 in its box.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 9}]\"></div><h5>Visual</h5><ol><li>Draw a jump of 10 over each interval.</li><li>Count on in 10s as you draw.</li><li>Write each number in its box. Check it fits the next label.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [10, 20, 60, 100], &quot;marks&quot;: [{&quot;at&quot;: 30, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 40, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 50, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 70, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 80, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 90, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“Each jump is 10. Each mark is 10 more than the one before.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [10, 20, 60, 100]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;from&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 0}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [39, 40, 41], &quot;answer&quot;: 40, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 2nd missing number.&quot;, &quot;choices&quot;: [49, 50, 51], &quot;answer&quot;: 50, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [69, 70, 71], &quot;answer&quot;: 70, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 4th missing number.&quot;, &quot;choices&quot;: [79, 80, 81], &quot;answer&quot;: 80, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 5th missing number.&quot;, &quot;choices&quot;: [89, 90, 91], &quot;answer&quot;: 90, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 30, 40, 50, 70, 80 and 90 (or holds up the cards): 30, 40, 50 \\u00b7 70, 80, 90&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [10, 20, 60, 100]}, &quot;choices&quot;: [29, 30, 31], &quot;answer&quot;: 30, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers.",
+    "steps": [
+     "The marks go up in 10s.",
+     "Count on in 10s from 20: 30, 40, 50, 60, 70, 80, 90.",
+     "So the missing numbers are 30, 40, 50, 70, 80 and 90."
+    ],
+    "why": "Each mark is 10 more than the mark before it.",
+    "say": [
+     "Each interval is 10.",
+     "Count on from 20.",
+     "30, 40, 50, 70, 80 and 90."
+    ],
+    "answer": "The missing numbers are 30, 40, 50, 70, 80 and 90."
+   },
+   "g3": {
+    "say": "Read the start first.",
+    "ask": "What number does this line start at?",
+    "right": "30, 40, 50 · 70, 80, 90",
+    "mistake": "Starts at 0 and writes 20 in the first box."
+   },
+   "materials": "9 base 10 rods"
+  }
+ ]
+}

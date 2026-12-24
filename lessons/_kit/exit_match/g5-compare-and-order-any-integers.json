@@ -1,0 +1,14 @@
+{
+ "id": "G5_Compare_and_order_any_integers",
+ "module": "g5_compare_and_order_any_integers",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ]
+ ],
+ "answers3": {
+  "ask": "Which number is the smallest in problem 2?",
+  "mistake": "Orders by the first digit only and does not count the digits."
+ }
+}

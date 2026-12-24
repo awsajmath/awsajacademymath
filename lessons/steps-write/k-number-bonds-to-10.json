@@ -119,15 +119,31 @@
    "4 and 6 make 10.",
    "4 + 6 = 10."
   ],
-  "answer": "4 and 6 make 10."
+  "answer": "4 and 6 make 10.",
+  "pic": {
+   "fp": "15yi9ur",
+   "make": [
+    ["Build the red part of the tower. Match the card.", {"k": "own", "crop": [-6, -8, 320, 80], "marks": [["fill", 124.8, 0, 190, 40, "w"]]}],
+    ["Put green cubes on it. Stop at 10 cubes.", {"k": "own", "crop": [-6, -8, 320, 80]}],
+    ["Snap it where the color changes. Now you have 2 parts.", [{"k": "own", "crop": [-3, 0, 314, 53.8], "marks": [["fill", 125, -2, 189, 42, "w"], ["t", 64.0, 43.9, "?", "r", 13.200000000000001]]}, {"k": "own", "crop": [123, 0, 314, 53.8], "marks": [["t", 214.0, 43.9, "?", "g", 13.200000000000001]]}]],
+    ["Put it back together. Say the 2 parts of 10.", [{"k": "own", "crop": [-6, -8, 320, 80]}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 44]]}]]
+   ],
+   "see": [
+    ["Look at the tower. It has 10 cubes in 2 colors.", {"k": "own", "crop": [-6, -8, 320, 80]}],
+    ["Count the red cubes. How many?", {"k": "own", "crop": [-6, -8, 320, 80], "marks": [["path", "M6,37 v7 H122 v-7", "r"], ["t", 64.0, 59, "?", "r", 32]]}],
+    ["There are 4 red cubes.", {"k": "own", "crop": [-6, -8, 320, 80], "marks": [["path", "M6,37 v7 H122 v-7", "r"], ["t", 64.0, 59, "4", "r", 32]]}],
+    ["Now count the green cubes. How many?", [{"k": "own", "crop": [-6, -8, 320, 80], "marks": [["path", "M6,37 v7 H122 v-7", "r"], ["t", 64.0, 59, "4", "r", 32], ["path", "M126,37 v7 H302 v-7", "g"], ["t", 214.0, 59, "?", "g", 32]]}, {"k": "gk", "p": [["eq", "{r:4} + [?] = 10", 44]]}]],
+    ["So write the bond.", [{"k": "own", "crop": [-6, -8, 320, 80]}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 44]]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 2 facts for the ten frame",
   "steps": [
-   "Count the red: 7. Count the yellow: 3.",
-   "Red first: 7 + 3 = 10.",
-   "Turn the frame round: yellow first.",
-   "Yellow first: 3 + 7 = 10.",
+   "Count the red: 7.",
+   "Count the yellow: 3.",
+   "Say red first, then yellow.",
+   "Turn the frame around. Say yellow first, then red.",
    "So 7 + 3 = 10 and 3 + 7 = 10."
   ],
   "why": "The parts change places. The whole is still 10.",
@@ -137,7 +153,25 @@
    "7 + 3 = 10.",
    "3 + 7 = 10."
   ],
-  "answer": "The 2 facts are 7 + 3 = 10 and 3 + 7 = 10."
+  "answer": "The 2 facts are 7 + 3 = 10 and 3 + 7 = 10.",
+  "pic": {
+   "fp": "10g0j74",
+   "make": [
+    ["Match the red. Put red counters on a ten frame.", {"k": "own", "crop": [-6, -6, 170, 80], "marks": [["fill", 67, 37, 24, 24, "w"], ["fill", 97, 37, 24, 24, "w"], ["fill", 127, 37, 24, 24, "w"]]}],
+    ["Fill the empty squares with yellow.", {"k": "own", "crop": [-6, -6, 170, 80]}],
+    ["Say red first, then yellow.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "{r:red} + yellow = 10", 40]]}]],
+    ["Turn the frame around. Say yellow first, then red.", {"k": "gk", "p": [["grid", 5, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"], [3, 0, "r"], [4, 0, "r"], [0, 1, "r"], [1, 1, "r"], [2, 1, "r"], [3, 1, "r"], [4, 1, "r"]]}], ["eq", "yellow + {r:red} = 10", 40]]}]
+   ],
+   "see": [
+    ["Look at the ten frame. It is full: 10.", {"k": "own", "crop": [-6, -6, 290, 80]}],
+    ["Count the red counters. How many?", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v30 h-90 v30 h-60 Z", "r"], ["t", 218, 20, "red: ?", "r", 26]]}],
+    ["There are 7 red.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v30 h-90 v30 h-60 Z", "r"], ["t", 218, 20, "red: 7", "r", 26]]}],
+    ["Red first. How many yellow?", [{"k": "own", "crop": [-6, -6, 290, 80], "h": 170, "marks": [["path", "M64,34 h90 v30 h-90 Z", "g"], ["t", 218, 20, "red: 7", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]]}, {"k": "gk", "p": [["eq", "{r:7} + [?] = 10", 44]]}]],
+    ["Turn the frame around. Now yellow is first.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["grid", 5, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"], [3, 0, "r"], [4, 0, "r"], [0, 1, "r"], [1, 1, "r"], [2, 1, "r"], [3, 1, "r"], [4, 1, "r"]]}], ["eq", "[?] + {r:7} = 10", 44]]}]],
+    ["So write the 2 facts.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 36], ["eq", "[?] + [?] = 10", 36]]}]]
+   ]
+  },
+  "fill": ["7", "3", "3", "7"]
  },
  "wedo-0": {
   "goal": "We find: the bond to 10 on the frame",
@@ -153,7 +187,22 @@
    "1 and 9 make 10.",
    "1 + 9 = 10."
   ],
-  "answer": "The bond is 1 + 9 = 10."
+  "answer": "The bond is 1 + 9 = 10.",
+  "pic": {
+   "fp": "guh471",
+   "make": [
+    ["Match the red. Put red counters on a ten frame.", {"k": "own", "crop": [-6, -6, 170, 80], "marks": [["fill", 37, 7, 24, 24, "w"], ["fill", 67, 7, 24, 24, "w"], ["fill", 97, 7, 24, 24, "w"], ["fill", 127, 7, 24, 24, "w"], ["fill", 7, 37, 24, 24, "w"], ["fill", 37, 37, 24, 24, "w"], ["fill", 67, 37, 24, 24, "w"], ["fill", 97, 37, 24, 24, "w"], ["fill", 127, 37, 24, 24, "w"]]}],
+    ["Fill the empty squares with yellow.", {"k": "own", "crop": [-6, -6, 170, 80]}],
+    ["The frame is full: 10. Say how many red and how many yellow.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 44]]}]]
+   ],
+   "see": [
+    ["Look at the ten frame. All 10 squares are full.", {"k": "own", "crop": [-6, -6, 290, 80]}],
+    ["Count the red counters. How many?", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h30 v30 h-30 Z", "r"], ["t", 218, 20, "red: ?", "r", 26]]}],
+    ["There is 1 red.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h30 v30 h-30 Z", "r"], ["t", 218, 20, "red: 1", "r", 26]]}],
+    ["Now find the yellow. How many?", [{"k": "own", "crop": [-6, -6, 290, 80], "h": 170, "marks": [["path", "M154,4 v60 h-150 v-30 h30 v-30 Z", "g"], ["t", 218, 20, "red: 1", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]]}, {"k": "gk", "p": [["eq", "1 + [?] = 10", 44]]}]],
+    ["So write the bond to 10.", [{"k": "own", "crop": [-6, -6, 290, 80], "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 44]]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 2 are red. How many more to make 10?",
@@ -183,15 +232,30 @@
    "The frame is full.",
    "10 + 0 = 10."
   ],
-  "answer": "Yes. 10 + 0 = 10."
+  "answer": "Yes. 10 + 0 = 10.",
+  "pic": {
+   "fp": "1y687dr",
+   "make": [
+    ["Put 10 red counters on a ten frame.", {"k": "own", "crop": [-6, -6, 170, 80]}],
+    ["Hold a yellow counter. Is there an empty square for it?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["cu", [[1, "y"]], {"per": 11, "lab": "yellow"}]]}]],
+    ["Do 10 red and 0 yellow fill the frame?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "{r:10} red + 0 yellow", 38]]}]]
+   ],
+   "see": [
+    ["Look at the ten frame. Point to the 10 red.", {"k": "own", "crop": [-6, -6, 170, 80]}],
+    ["Look for empty squares. How many are empty?", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v60 h-150 Z", "g"], ["t", 218, 34, "empty: ?", "k", 22]]}],
+    ["0 squares are empty.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v60 h-150 Z", "g"], ["t", 218, 34, "empty: 0", "k", 22]]}],
+    ["One part is 10. One part is 0. What is the whole?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["pw", "?", ["10", "0"]]]}]],
+    ["So circle Yes or No. Write the bond.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[?] + [?] = 10", 38]]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: 10 swings, 5 children sit. How many swings are empty?",
   "steps": [
    "There are 10 swings. That is the whole.",
    "5 children sit. That is one part.",
-   "Count the empty squares: 1, 2, 3, 4, 5.",
-   "So 5 swings are empty."
+   "Count the empty swings.",
+   "So 5 + 5 = 10. 5 swings are empty."
   ],
   "why": "5 and 5 make 10.",
   "say": [
@@ -199,7 +263,22 @@
    "5 children sit.",
    "5 and 5 make 10."
   ],
-  "answer": "5 swings are empty."
+  "answer": "5 swings are empty.",
+  "pic": {
+   "fp": "1bqwwxo",
+   "make": [
+    ["Draw 10 boxes in a row. They are the 10 swings.", {"k": "own", "crop": [-6, -6, 320, 90], "marks": [["fill", 5.5, 45.5, 297, 27, "w"], ["path", "M34,45 v28", "k"], ["path", "M64,45 v28", "k"], ["path", "M94,45 v28", "k"], ["path", "M124,45 v28", "k"], ["path", "M154,45 v28", "k"], ["path", "M184,45 v28", "k"], ["path", "M214,45 v28", "k"], ["path", "M244,45 v28", "k"], ["path", "M274,45 v28", "k"]]}],
+    ["Put 5 counters in for the 5 children.", {"k": "own", "crop": [-6, -6, 320, 90]}],
+    ["Point to the swings with no child. How many?", {"k": "own", "crop": [-6, -6, 320, 124], "marks": [["path", "M156,76 v7 H302 v-7", "g"], ["t", 229.0, 98, "?", "g", 32]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 5 children.", {"k": "own", "crop": [-6, -6, 320, 124]}],
+    ["The whole is 10 swings.", {"k": "own", "crop": [-6, -6, 320, 124], "marks": [["path", "M4,4 h300 v40 h-300 Z", "g"]]}],
+    ["One part is 5 children. They sit on 5 swings.", {"k": "own", "crop": [-6, -6, 320, 124], "marks": [["path", "M6,76 v7 H152 v-7", "r"], ["t", 79.0, 98, "5", "r", 32]]}],
+    ["The other part is the empty swings. How many?", [{"k": "own", "crop": [-6, -6, 320, 124], "h": 170, "marks": [["path", "M6,76 v7 H152 v-7", "r"], ["t", 79.0, 98, "5", "r", 32], ["path", "M156,76 v7 H302 v-7", "g"], ["t", 229.0, 98, "?", "g", 32]]}, {"k": "gk", "p": [["pw", "10", ["5", "?"]]]}]],
+    ["So write how many swings are empty.", [{"k": "own", "crop": [-6, -6, 320, 124], "h": 170}, {"k": "gk", "p": [["eq", "5 + [?] = 10", 44]]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the bond to 10 on the frame",
@@ -215,7 +294,22 @@
    "9 and 1 make 10.",
    "9 + 1 = 10."
   ],
-  "answer": "The bond is 9 + 1 = 10."
+  "answer": "The bond is 9 + 1 = 10.",
+  "pic": {
+   "fp": "guh471",
+   "make": [
+    ["Match the red. Put red counters on a ten frame.", {"k": "own", "crop": [-6, -6, 170, 80], "marks": [["fill", 127, 37, 24, 24, "w"]]}],
+    ["Fill the empty squares with yellow.", {"k": "own", "crop": [-6, -6, 170, 80]}],
+    ["The frame is full: 10. Say how many red and how many yellow.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 44]]}]]
+   ],
+   "see": [
+    ["Look at the ten frame. All 10 squares are full.", {"k": "own", "crop": [-6, -6, 290, 80]}],
+    ["Count the red counters. How many?", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v30 h-30 v30 h-120 Z", "r"], ["t", 218, 20, "red: ?", "r", 26]]}],
+    ["There are 9 red.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M4,4 h150 v30 h-30 v30 h-120 Z", "r"], ["t", 218, 20, "red: 9", "r", 26]]}],
+    ["Now find the yellow. How many?", [{"k": "own", "crop": [-6, -6, 290, 80], "h": 170, "marks": [["path", "M124,34 h30 v30 h-30 Z", "g"], ["t", 218, 20, "red: 9", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]]}, {"k": "gk", "p": [["eq", "9 + [?] = 10", 44]]}]],
+    ["So write the bond to 10.", [{"k": "own", "crop": [-6, -6, 290, 80], "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 44]]}]]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: the bond to 10 on the frame",
@@ -231,7 +325,22 @@
    "0 and 10 make 10.",
    "0 + 10 = 10."
   ],
-  "answer": "The bond is 0 + 10 = 10."
+  "answer": "The bond is 0 + 10 = 10.",
+  "pic": {
+   "fp": "guh471",
+   "make": [
+    ["Take red and yellow counters. Look at the card. Do you need red?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["cu", [[1, "r"], [1, "y"]], {"per": 11}]]}]],
+    ["Fill the ten frame. Match the card.", {"k": "own", "crop": [-6, -6, 170, 80]}],
+    ["Say how many red and how many yellow.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 44]]}]]
+   ],
+   "see": [
+    ["Look at the ten frame. All 10 squares are full.", {"k": "own", "crop": [-6, -6, 290, 80]}],
+    ["Look for red counters. How many?", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["t", 218, 20, "red: ?", "r", 26]]}],
+    ["There are no red counters. We write 0.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["t", 218, 20, "red: 0", "r", 26]]}],
+    ["Now find the yellow. How many?", [{"k": "own", "crop": [-6, -6, 290, 80], "h": 170, "marks": [["path", "M4,4 h150 v60 h-150 Z", "g"], ["t", 218, 20, "red: 0", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]]}, {"k": "gk", "p": [["eq", "0 + [?] = 10", 44]]}]],
+    ["So write the bond to 10.", [{"k": "own", "crop": [-6, -6, 290, 80], "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 44]]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the whole is 10. One part is 5. What is the missing part?",
@@ -285,8 +394,8 @@
   "steps": [
    "There are 10 candies. That is the whole.",
    "Saad has 4. Cross out 4.",
-   "Count the rest: 1, 2, 3, 4, 5, 6.",
-   "So Mo has 6 candies."
+   "Count the rest.",
+   "So 4 + 6 = 10. Mo has 6 candies."
   ],
   "why": "4 and 6 make 10.",
   "say": [
@@ -294,15 +403,30 @@
    "Saad has 4.",
    "Mo has 6 candies."
   ],
-  "answer": "Mo has 6 candies."
+  "answer": "Mo has 6 candies.",
+  "pic": {
+   "fp": "e1yrpb",
+   "make": [
+    ["Put 10 counters for the 10 candies.", {"k": "gk", "p": [["cu", [[10, "p"]], {"per": 11}]]}],
+    ["Give 4 to Saad. Move them away.", {"k": "gk", "p": [["row", ["cu", [[4, "p"]], {"per": 11, "lab": "Saad: 4"}], ["cu", [[6, "p"]], {"per": 11, "lab": "Mo: ?"}], {"gap": 50}]]}],
+    ["Count Mo's counters. How many?", {"k": "gk", "p": [["row", ["cu", [[4, "p"]], {"per": 11, "lab": "Saad: 4"}], ["cu", [[6, "p"]], {"per": 11, "lab": "Mo: ?"}], {"gap": 50}], ["eq", "4 + [?] = 10", 44]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 10 candies.", {"k": "own", "crop": [-4, -8, 376, 126]}],
+    ["Cross out Saad's 4 candies.", {"k": "own", "crop": [-4, -8, 376, 126], "marks": [["x", 12, 8, 48, 44], ["x", 86, 8, 48, 44], ["x", 160, 8, 48, 44], ["x", 234, 8, 48, 44]]}],
+    ["The rest are Mo's. How many?", {"k": "own", "crop": [-4, -8, 376, 126], "marks": [["x", 12, 8, 48, 44], ["x", 86, 8, 48, 44], ["x", 160, 8, 48, 44], ["x", 234, 8, 48, 44], ["path", "M298,2 h68 v108 h-364 v-52 h296 Z", "g"]]}],
+    ["The whole is 10. One part is 4. Find the other part.", [{"k": "own", "crop": [-4, -8, 376, 126], "h": 170, "marks": [["x", 12, 8, 48, 44], ["x", 86, 8, 48, 44], ["x", 160, 8, 48, 44], ["x", 234, 8, 48, 44], ["path", "M298,2 h68 v108 h-364 v-52 h296 Z", "g"]]}, {"k": "gk", "p": [["pw", "10", ["4", "?"]]]}]],
+    ["So write how many candies Mo has.", [{"k": "own", "crop": [-4, -8, 376, 126], "h": 170, "marks": [["x", 12, 8, 48, 44], ["x", 86, 8, 48, 44], ["x", 160, 8, 48, 44], ["x", 234, 8, 48, 44]]}, {"k": "gk", "p": [["eq", "4 + [?] = 10", 44]]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: Nasser says 5 + 4 = 10. Is Nasser right?",
   "steps": [
-   "Count the red: 5.",
-   "Count the yellow: 4.",
-   "Is the frame full? No, 1 is empty.",
-   "5 and 4 make 9, not 10.",
+   "There are 5 red and 4 yellow counters.",
+   "1 square is empty.",
+   "5 + 4 = 9. That is not 10.",
+   "Put 1 more yellow counter in.",
    "So no, Nasser is not right. 5 + 5 = 10."
   ],
   "why": "The frame is not full. 5 + 4 = 9.",
@@ -312,29 +436,74 @@
    "I circle No.",
    "5 + 5 = 10."
   ],
-  "answer": "No. 5 + 4 = 9, and 5 + 5 = 10."
+  "answer": "No. 5 + 4 = 9, and 5 + 5 = 10.",
+  "pic": {
+   "fp": "1mikv6g",
+   "make": [
+    ["Put 5 red and 4 yellow counters on a ten frame.", {"k": "own", "crop": [-6, -6, 170, 80]}],
+    ["Is the frame full? Look for an empty square.", {"k": "own", "crop": [-6, -6, 170, 80], "marks": [["path", "M124,34 h30 v30 h-30 Z", "g"]]}],
+    ["Put 1 more yellow counter in. Now count the yellow.", {"k": "gk", "p": [["cu", [[5, "r"], [5, "y"]], {"per": 5}], ["eq", "{r:5} + [?] = 10", 44]]}]
+   ],
+   "see": [
+    ["Look at the frame. Nasser says 5 + 4 = 10.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["t", 218, 34, "5 + 4 = 10", "k", 22]]}],
+    ["Look for empty squares. How many are empty?", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M124,34 h30 v30 h-30 Z", "g"], ["t", 218, 34, "empty: ?", "k", 22]]}],
+    ["1 square is empty.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M124,34 h30 v30 h-30 Z", "g"], ["t", 218, 34, "empty: 1", "k", 22]]}],
+    ["Fill it with yellow. 5 red and how many yellow now?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 160, "marks": [["fill", 125.5, 35.5, 27, 27, "y"], ["path", "M4,34 h150 v30 h-150 Z", "g"]]}, {"k": "gk", "p": [["eq", "{r:5} + [?] = 10", 44]]}]],
+    ["So circle Yes or No for 5 + 4 = 10. Write the missing number.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "5 + [?] = 10", 38]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  "fill": ["5"]
  },
  "youdo-7": {
   "goal": "We find: 2 ways to make 10",
   "steps": [
    "Color 3 squares red.",
-   "Color the rest yellow: 7. The frame is full.",
+   "Color the rest yellow. The frame is full.",
    "On frame 2, color 5 red and 5 yellow.",
    "So 3 + 7 = 10 and 5 + 5 = 10."
   ],
-  "why": "Each frame is full, so each is a bond to 10. Any 2 full frames are right.",
+  "why": "Each frame is full, and each is a bond to 10. Any 2 full frames are right.",
   "say": [
    "2 colors fill the frame.",
    "3 + 7 = 10.",
    "5 + 5 = 10."
   ],
-  "answer": "For example, 3 + 7 = 10 and 5 + 5 = 10."
+  "answer": "For example, 3 + 7 = 10 and 5 + 5 = 10.",
+  "pic": {
+   "fp": "f9aap9",
+   "make": [
+    ["A ten frame has 10 places. Put in 3 red counters.", {"k": "gk", "p": [["cu", [[3, "r"], [7, "e"]], {"per": 5}]]}],
+    ["Fill the rest with yellow. Count the yellow as you go.", {"k": "gk", "p": [["cu", [[3, "r"], [2, "y"], [5, "e"]], {"per": 5}], ["eq", "{r:3} + [?] = 10", 44]]}],
+    ["Clear the frame. Now start with a different number of red.", {"k": "gk", "p": [["cu", [[10, "e"]], {"per": 5}], ["eq", "[?] + [?] = 10", 44]]}]
+   ],
+   "see": [
+    ["Look at the 2 empty frames. Each one holds 10.", {"k": "own", "crop": [-6, -6, 290, 166]}],
+    ["Color 3 squares red in frame 1. How many are left for yellow?", {"k": "own", "crop": [-6, -6, 290, 166], "marks": [["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["t", 218, 20, "red: 3", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]]}],
+    ["Start the yellow. Color every empty square.", {"k": "own", "crop": [-6, -6, 290, 166], "marks": [["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["fill", 95.5, 5.5, 27, 27, "y"], ["fill", 125.5, 5.5, 27, 27, "y"], ["t", 218, 20, "red: 3", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]]}],
+    ["Frame 2: color a different number of red.", {"k": "own", "crop": [-6, -6, 290, 166], "marks": [["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["fill", 95.5, 5.5, 27, 27, "y"], ["fill", 125.5, 5.5, 27, 27, "y"], ["t", 218, 20, "red: 3", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26], ["t", 218, 104, "red: ?", "r", 22], ["t", 218, 134, "yellow: ?", "k", 22]]}],
+    ["So fill both frames your way. Write the 2 bonds.", [{"k": "own", "crop": [-6, -6, 290, 166], "h": 190}, {"k": "gk", "p": [["eq", "[?] + [?] = 10", 36], ["eq", "[?] + [?] = 10", 36]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["t", 218, 20, "red: 3", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]], "crop": [-6, -6, 290, 166]},
+    {"k": "own", "marks": [["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["fill", 95.5, 5.5, 27, 27, "y"], ["fill", 95.5, 5.5, 27, 27, "y"], ["fill", 125.5, 5.5, 27, 27, "y"], ["fill", 125.5, 5.5, 27, 27, "y"], ["fill", 5.5, 35.5, 27, 27, "y"], ["fill", 5.5, 35.5, 27, 27, "y"], ["fill", 35.5, 35.5, 27, 27, "y"], ["fill", 35.5, 35.5, 27, 27, "y"], ["fill", 65.5, 35.5, 27, 27, "y"], ["fill", 65.5, 35.5, 27, 27, "y"], ["fill", 95.5, 35.5, 27, 27, "y"], ["fill", 95.5, 35.5, 27, 27, "y"], ["fill", 125.5, 35.5, 27, 27, "y"], ["fill", 125.5, 35.5, 27, 27, "y"], ["t", 218, 20, "red: 3", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26]], "crop": [-6, -6, 290, 166]},
+    {"k": "own", "marks": [["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["fill", 95.5, 5.5, 27, 27, "y"], ["fill", 95.5, 5.5, 27, 27, "y"], ["fill", 125.5, 5.5, 27, 27, "y"], ["fill", 125.5, 5.5, 27, 27, "y"], ["fill", 5.5, 35.5, 27, 27, "y"], ["fill", 5.5, 35.5, 27, 27, "y"], ["fill", 35.5, 35.5, 27, 27, "y"], ["fill", 35.5, 35.5, 27, 27, "y"], ["fill", 65.5, 35.5, 27, 27, "y"], ["fill", 65.5, 35.5, 27, 27, "y"], ["fill", 95.5, 35.5, 27, 27, "y"], ["fill", 95.5, 35.5, 27, 27, "y"], ["fill", 125.5, 35.5, 27, 27, "y"], ["fill", 125.5, 35.5, 27, 27, "y"], ["t", 218, 20, "red: 3", "r", 26], ["t", 218, 50, "yellow: ?", "k", 26], ["fill", 5.5, 89.5, 27, 27, "r"], ["fill", 5.5, 89.5, 27, 27, "r"], ["fill", 35.5, 89.5, 27, 27, "r"], ["fill", 35.5, 89.5, 27, 27, "r"], ["fill", 65.5, 89.5, 27, 27, "r"], ["fill", 65.5, 89.5, 27, 27, "r"], ["fill", 95.5, 89.5, 27, 27, "r"], ["fill", 95.5, 89.5, 27, 27, "r"], ["fill", 125.5, 89.5, 27, 27, "r"], ["fill", 125.5, 89.5, 27, 27, "r"], ["fill", 5.5, 119.5, 27, 27, "y"], ["fill", 5.5, 119.5, 27, 27, "y"], ["fill", 35.5, 119.5, 27, 27, "y"], ["fill", 35.5, 119.5, 27, 27, "y"], ["fill", 65.5, 119.5, 27, 27, "y"], ["fill", 65.5, 119.5, 27, 27, "y"], ["fill", 95.5, 119.5, 27, 27, "y"], ["fill", 95.5, 119.5, 27, 27, "y"], ["fill", 125.5, 119.5, 27, 27, "y"], ["fill", 125.5, 119.5, 27, 27, "y"], ["t", 218, 104, "red: 5", "r", 26], ["t", 218, 134, "yellow: 5", "k", 26]], "crop": [-6, -6, 290, 166]},
+    [{"k": "own", "marks": [["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 5.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 35.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["fill", 65.5, 5.5, 27, 27, "r"], ["fill", 95.5, 5.5, 27, 27, "y"], ["fill", 95.5, 5.5, 27, 27, "y"], ["fill", 125.5, 5.5, 27, 27, "y"], ["fill", 125.5, 5.5, 27, 27, "y"], ["fill", 5.5, 35.5, 27, 27, "y"], ["fill", 5.5, 35.5, 27, 27, "y"], ["fill", 35.5, 35.5, 27, 27, "y"], ["fill", 35.5, 35.5, 27, 27, "y"], ["fill", 65.5, 35.5, 27, 27, "y"], ["fill", 65.5, 35.5, 27, 27, "y"], ["fill", 95.5, 35.5, 27, 27, "y"], ["fill", 95.5, 35.5, 27, 27, "y"], ["fill", 125.5, 35.5, 27, 27, "y"], ["fill", 125.5, 35.5, 27, 27, "y"], ["fill", 5.5, 89.5, 27, 27, "r"], ["fill", 5.5, 89.5, 27, 27, "r"], ["fill", 35.5, 89.5, 27, 27, "r"], ["fill", 35.5, 89.5, 27, 27, "r"], ["fill", 65.5, 89.5, 27, 27, "r"], ["fill", 65.5, 89.5, 27, 27, "r"], ["fill", 95.5, 89.5, 27, 27, "r"], ["fill", 95.5, 89.5, 27, 27, "r"], ["fill", 125.5, 89.5, 27, 27, "r"], ["fill", 125.5, 89.5, 27, 27, "r"], ["fill", 5.5, 119.5, 27, 27, "y"], ["fill", 5.5, 119.5, 27, 27, "y"], ["fill", 35.5, 119.5, 27, 27, "y"], ["fill", 35.5, 119.5, 27, 27, "y"], ["fill", 65.5, 119.5, 27, 27, "y"], ["fill", 65.5, 119.5, 27, 27, "y"], ["fill", 95.5, 119.5, 27, 27, "y"], ["fill", 95.5, 119.5, 27, 27, "y"], ["fill", 125.5, 119.5, 27, 27, "y"], ["fill", 125.5, 119.5, 27, 27, "y"], ["t", 218, 20, "red: 3", "r", 26], ["t", 218, 50, "yellow: 7", "k", 26], ["t", 218, 104, "red: 5", "r", 26], ["t", 218, 134, "yellow: 5", "k", 26]], "crop": [-6, -6, 290, 166], "h": 230}, {"k": "gk", "p": [["eq", "{b:3} + {b:7} = 10", 36], ["eq", "{b:5} + {b:5} = 10", 36]]}]
+   ]
+  },
+  "note": "Many answers. Any 2 different bonds to 10 are right. 3 red is only a start; students can choose another number."
  },
  "exit-0": {
   "goal": "We find: the whole is 10. One part is 3. What is the other part?",
   "steps": [
    "The whole is 10. One part is 3.",
-   "Use the bond to 10: 3 and 7 make 10.",
+   "Draw 3 dots on a ten frame. Count the empty boxes.",
    "So the other part is 7. 3 + 7 = 10."
   ],
   "why": "3 and 7 are a bond to 10.",
@@ -343,15 +512,16 @@
    "3 is a part.",
    "3 and 7 make 10."
   ],
-  "answer": "The other part is 7."
+  "answer": "The other part is 7.",
+  "keep": [{"k": "gk", "p": [["pw", "10", ["3", "?"]]]}, {"k": "gk", "p": [["tf", 3, 0, {"e": 1}], ["eq", "3 + [?] = 10", 38]]}, {"k": "gk", "p": [["row", ["pw", "10", ["3", "7"]], ["tf", 3, 7], {"gap": 40}], ["eq", "3 + {b:7} = 10", 38]]}]
  },
  "exit-1": {
   "goal": "We decide: 8 and 2 are a bond to 10. True or false?",
   "steps": [
    "Count the red: 8.",
    "Count the yellow: 2.",
-   "Is the frame full? Yes. 8 + 2 = 10.",
-   "So it is true."
+   "Look for empty squares. There are 0.",
+   "So 8 + 2 = 10. It is true."
   ],
   "why": "8 and 2 fill the frame.",
   "say": [
@@ -359,6 +529,60 @@
    "8 + 2 = 10.",
    "It is true."
   ],
-  "answer": "It is true. 8 + 2 = 10."
+  "answer": "It is true. 8 + 2 = 10.",
+  "pic": {
+   "fp": "1brsu5",
+   "make": [
+    ["Put 8 red counters on a ten frame.", {"k": "own", "crop": [-6, -6, 190, 88], "marks": [["fill", 109, 41, 28, 28, "w"], ["fill", 143, 41, 28, 28, "w"]]}],
+    ["Put 2 yellow counters on it.", {"k": "own", "crop": [-6, -6, 190, 88]}],
+    ["Is the frame full?", [{"k": "own", "crop": [-6, -6, 190, 88], "h": 170, "marks": [["path", "M4,4 h170 v68 h-170 Z", "g"]]}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ],
+   "see": [
+    ["Look at the frame. Find 8 red and 2 yellow.", {"k": "own", "crop": [-6, -6, 310, 88], "marks": [["t", 238, 22, "red: 8", "r", 22], ["t", 238, 54, "yellow: 2", "k", 22]]}],
+    ["Look for empty squares. How many are empty?", {"k": "own", "crop": [-6, -6, 310, 88], "marks": [["path", "M4,4 h170 v68 h-170 Z", "g"], ["t", 238, 38, "empty: ?", "k", 22]]}],
+    ["0 squares are empty.", {"k": "own", "crop": [-6, -6, 310, 88], "marks": [["path", "M4,4 h170 v68 h-170 Z", "g"], ["t", 238, 38, "empty: 0", "k", 22]]}],
+    ["So do 8 and 2 make 10? Circle True or False.", [{"k": "own", "crop": [-6, -6, 190, 88], "h": 170}, {"k": "gk", "p": [["eq", "{r:8} + 2 = [?]", 40], ["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how many seats are empty.",
+  "steps": [
+   "There are 10 seats. That is the whole.",
+   "7 children sit. That is one part.",
+   "Count the empty seats.",
+   "So 7 + 3 = 10. 3 seats are empty."
+  ],
+  "why": "7 and 3 make 10.",
+  "say": [
+   "10 is the whole.",
+   "7 children sit.",
+   "7 and 3 make 10."
+  ],
+  "answer": "3 seats are empty.",
+  "pic": {"fp": "19e0dls", "make": [["Draw 10 boxes in a row. They are the 10 seats.", {"k": "own", "crop": [-6, -6, 320, 90], "marks": [["fill", 5.5, 45.5, 297, 27, "w"], ["path", "M34,45 v28", "k"], ["path", "M64,45 v28", "k"], ["path", "M94,45 v28", "k"], ["path", "M124,45 v28", "k"], ["path", "M154,45 v28", "k"], ["path", "M184,45 v28", "k"], ["path", "M214,45 v28", "k"], ["path", "M244,45 v28", "k"], ["path", "M274,45 v28", "k"]]}], ["Put 7 counters in for the 7 children.", {"k": "own", "crop": [-6, -6, 320, 90]}], ["Point to the seats with no child. How many?", {"k": "own", "marks": [["path", "M216,76 v7 H302 v-7", "g"], ["t", 259.0, 98, "?", "g", 32]], "crop": [-6, -6, 320, 124]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to the 7 children.", {"k": "own", "crop": [-6, -6, 320, 124]}], ["The whole is 10 seats.", {"k": "own", "marks": [["path", "M4,4 h300 v40 h-300 Z", "g"]], "crop": [-6, -6, 320, 124]}], ["One part is 7 children. They sit on 7 seats.", {"k": "own", "marks": [["path", "M6,76 v7 H212 v-7", "r"], ["t", 109.0, 98, "7", "r", 32]], "crop": [-6, -6, 320, 124]}], ["The other part is the empty seats. How many?", [{"k": "own", "marks": [["path", "M6,76 v7 H212 v-7", "r"], ["t", 109.0, 98, "7", "r", 32], ["path", "M216,76 v7 H302 v-7", "g"], ["t", 259.0, 98, "?", "g", 32]], "crop": [-6, -6, 320, 124], "h": 170}, {"k": "gk", "p": [["pw", "10", ["7", "?"]]]}]], ["So write how many seats are empty.", [{"k": "own", "crop": [-6, -6, 320, 124], "h": 170}, {"k": "gk", "p": [["eq", "7 + [?] = 10", 44]]}]]]},
+  "ask": "10 seats. 7 children sit on them. How many seats are empty? // [3] seats are empty."
+ },
+ "youdo-9": {
+  "goal": "We decide: is 0 and 10 a bond to 10?",
+  "steps": [
+   "Count the red: 0.",
+   "Count the yellow: 10.",
+   "The frame is full.",
+   "So circle Yes. 0 + 10 = 10."
+  ],
+  "why": "0 and 10 fill the frame. 0 is a part too.",
+  "say": [
+   "0 is a part too.",
+   "The frame is full.",
+   "0 + 10 = 10."
+  ],
+  "answer": "Yes. 0 + 10 = 10.",
+  "pic": {"fp": "ocyidv", "make": [["Put 10 yellow counters on a ten frame.", {"k": "own", "crop": [-6, -6, 170, 80]}], ["Hold a red counter. Is there an empty square for it?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["cu", [[1, "r"]], {"per": 11, "lab": "red"}]]}]], ["Do 0 red and 10 yellow fill the frame?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "0 red + 10 yellow", 38]]}]]], "see": [["Look at the ten frame. Point to the 10 yellow.", {"k": "own", "crop": [-6, -6, 170, 80]}], ["Look for empty squares. How many are empty?", {"k": "own", "marks": [["path", "M4,4 h150 v60 h-150 Z", "g"], ["t", 218, 34, "empty: ?", "k", 22]], "crop": [-6, -6, 290, 80]}], ["0 squares are empty.", {"k": "own", "marks": [["path", "M4,4 h150 v60 h-150 Z", "g"], ["t", 218, 34, "empty: 0", "k", 22]], "crop": [-6, -6, 290, 80]}], ["One part is 0. One part is 10. What is the whole?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["pw", "?", ["0", "10"]]]}]], ["So circle Yes or No. Write the bond.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[?] + [?] = 10", 38]]}]]], "first": true, "write": [{"k": "own", "crop": [-6, -6, 170, 80]}, {"k": "own", "crop": [-6, -6, 170, 80]}, {"k": "own", "marks": [["path", "M4,4 h150 v60 h-150 Z", "g"], ["t", 218, 34, "empty: 0", "k", 22]], "crop": [-6, -6, 290, 80]}, [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"]], ["eq", "[?] + [?] = 10", 38]]}]]},
+  "fill": [
+   "0",
+   "10"
+  ],
+  "ask": "0 red. 10 yellow. Is it a bond to 10? {*Yes|No} // [0] + [10] = 10"
  }
 }

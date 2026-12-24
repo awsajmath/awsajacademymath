@@ -210,21 +210,21 @@
   "answer": "96,121 < 96,211."
  },
  "youdo-2": {
-  "goal": "We find: <, > or = for 726,189 and 725,189.",
+  "goal": "We find: the numbers in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",
-   "The hundred thousands and ten thousands are the same.",
-   "Compare the thousands: 6 and 5.",
-   "6 is greater than 5.",
-   "So write >: 726,189 > 725,189."
+   "6,241 has no ten thousands.",
+   "The others have the same ten thousands. Compare the thousands: 2, 2 and 4.",
+   "62,410 and 62,401 have the same thousands and hundreds. Compare the tens: 1 and 0.",
+   "So 6,241 < 62,401 < 62,410 < 64,210."
   ],
-  "why": "The first different column decides: 6 thousands is more than 5 thousands.",
+  "why": "Start at the left. When the digits are the same, go to the next column.",
   "say": [
+   "Line up the digits.",
    "Start at the left.",
-   "First different column: the thousands.",
-   "726,189 is greater than 725,189."
+   "Same digits? Go to the next column."
   ],
-  "answer": "726,189 > 725,189."
+  "answer": "6,241 < 62,401 < 62,410 < 64,210."
  },
  "exit-0": {
   "goal": "We find: <, > or = for 418,532 and 418,352.",
@@ -260,24 +260,25 @@
    "Same digits? Go to the next column."
   ],
   "answer": "908 < 972 < 9,000 < 90,000.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "youdo-3": {
-  "goal": "We find: the numbers in order, smallest first.",
+  "goal": "We find: <, > or = for 726,189 and 725,189.",
   "steps": [
    "Line up the digits. Start at the left.",
-   "6,241 has no ten thousands.",
-   "The others have the same ten thousands. Compare the thousands: 2, 2 and 4.",
-   "62,410 and 62,401 have the same thousands and hundreds. Compare the tens: 1 and 0.",
-   "So 6,241 < 62,401 < 62,410 < 64,210."
+   "The hundred thousands and ten thousands are the same.",
+   "Compare the thousands: 6 and 5.",
+   "6 is greater than 5.",
+   "So write >: 726,189 > 725,189."
   ],
-  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "why": "The first different column decides: 6 thousands is more than 5 thousands.",
   "say": [
-   "Line up the digits.",
    "Start at the left.",
-   "Same digits? Go to the next column."
+   "First different column: the thousands.",
+   "726,189 is greater than 725,189."
   ],
-  "answer": "6,241 < 62,401 < 62,410 < 64,210."
+  "answer": "726,189 > 725,189."
  },
  "youdo-5": {
   "goal": "We find: all the numbers greater than 50,500.",
@@ -342,15 +343,29 @@
    "34,975 has 5 digits.",
    "It is False."
   ],
-  "answer": "False. 34,975 has 5 digits and 9,345 has 4, so 34,975 is greater."
+  "answer": "False. 34,975 has 5 digits and 9,345 has 4, so 34,975 is greater.",
+  "pic": {
+   "fp": "94kosg",
+   "make": [
+    ["Build 9,345 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 9, "H": 3, "T": 4, "O": 5}]}],
+    ["Build 34,975 under it. Put ones under ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 9, "H": 3, "T": 4, "O": 5}, {"TTh": 3, "Th": 4, "H": 9, "T": 7, "O": 5}]}],
+    ["Look at the ten thousands. 1 ten thousand counter is worth more than 9 thousands. Which row has them?", {"+": 1, "hl": ["TTh"]}]
+   ],
+   "see": [
+    ["Hamad lined up the first digits, 9 and 3. That is the mistake: these columns do not match.", {"k": "tab", "rows": [["9", "3", "4", "5", ""], ["3", "4", "9", "7", "5"]], "ring": [[0, 0], [1, 0]]}],
+    ["Line up the ones. Now the 9 is in the thousands.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["9,345", "34,975"], "ring": [[0, "Th"]]}],
+    ["Start at the greatest place. 34,975 has 3 ten thousands. 9,345 has none.", {"+": 1, "ring": [], "hl": ["TTh"]}],
+    ["Check on a number line. Which number is further right?", {"k": "line", "lo": 0, "hi": 40000, "step": 5000, "lab": 10000, "pts": [[9345, "9,345"], [34975, "34,975", "b"]]}],
+    ["So circle True or False. Write how many digits each number has.", [{"k": "line", "lo": 0, "hi": 40000, "step": 5000, "lab": 10000, "pts": [[9345, "9,345"], [34975, "34,975", "b"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: <, > or = for 4,000 + 10,000 and 13,000.",
   "steps": [
-   "Work out the left side: 4,000 + 10,000 = 14,000.",
-   "Line up the places.",
-   "Ten thousands: 1 and 1. The same.",
-   "Thousands: 4 and 3. 4 thousands is more than 3 thousands.",
+   "Jump 10,000. Then jump 4,000 more: 10,000 + 4,000 = 14,000.",
+   "Mark 13,000 on the line.",
+   "The jumps end at 14,000. It is to the right of 13,000.",
    "So 4,000 + 10,000 > 13,000."
   ],
   "why": "4,000 + 10,000 is 14,000, and 14,000 > 13,000.",
@@ -359,7 +374,27 @@
    "14,000 and 13,000.",
    "14,000 is greater."
   ],
-  "answer": "4,000 + 10,000 > 13,000 (14,000 > 13,000)."
+  "answer": "4,000 + 10,000 > 13,000 (14,000 > 13,000).",
+  "pic": {
+   "fp": "7g7r6e",
+   "make": [
+    ["Take 4 thousands counters and 1 ten thousand counter. This is 4,000 + 10,000.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 4}]}],
+    ["Build 13,000 under it: 1 ten thousand and 3 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 4}, {"TTh": 1, "Th": 3}]}],
+    ["The ten thousands are the same. Compare the thousands. Which row has more?", {"+": 1, "hl": ["Th"]}]
+   ],
+   "see": [
+    ["Work out the left side first. Jump 10,000. Then jump 4,000 more.", {"k": "line", "lo": 0, "hi": 15000, "step": 1000, "lab": 5000, "jumps": [[0, 10000, "10,000"], [10000, 14000, "4,000"]]}],
+    ["Look closer at 10,000 to 15,000. Mark 13,000 on this line.", {"k": "line", "lo": 10000, "hi": 15000, "step": 1000, "lab": [10000, 15000], "jumps": [[10000, 14000, "4,000"]], "pts": [[13000, "13,000", "b"]]}],
+    ["Is the end of the jumps to the right or to the left of 13,000?", "="],
+    ["So write <, > or =. The open side looks at the greater number.", [{"k": "line", "lo": 10000, "hi": 15000, "step": 1000, "lab": [10000, 15000], "jumps": [[10000, 14000, "4,000"]], "pts": [[13000, "13,000", "b"]]}, {"k": "eq", "rows": ["4,000 + 10,000 ? 13,000"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: a digit that makes 6,473 > 6,?73 true.",
@@ -375,15 +410,32 @@
    "The hundreds decide.",
    "0, 1, 2 or 3."
   ],
-  "answer": "The digit can be 0, 1, 2 or 3."
+  "answer": "The digit can be 0, 1, 2 or 3.",
+  "note": "There are 4 right answers: 0, 1, 2 or 3. One digit is enough.",
+  "pic": {
+   "fp": "1u4du4y",
+   "make": [
+    ["Build 6,473. Build 6 thousands, 7 tens and 3 ones under it. Leave the hundreds empty.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 4, "T": 7, "O": 3}, {"Th": 6, "T": 7, "O": 3}], "hl": ["H"]}],
+    ["Try 5 hundreds. Now the bottom number is greater. 5 does not work.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 4, "T": 7, "O": 3}, {"Th": 6, "H": 5, "T": 7, "O": 3}], "hl": ["H"]}],
+    ["Try 4 hundreds. The numbers are the same. 4 does not work.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 4, "T": 7, "O": 3}, {"Th": 6, "H": 4, "T": 7, "O": 3}], "hl": ["H"]}],
+    ["Take hundreds away, 1 at a time. Which numbers of hundreds keep the top number greater?", {"+": 1}]
+   ],
+   "see": [
+    ["Line up the numbers. Start at the left. The thousands are the same: 6.", {"k": "pv", "cols": "Th H T O", "rows": ["6,473", "6,?73"], "hl": ["Th"]}],
+    ["The hundreds are next. They decide. The top number has 4 hundreds.", {"+": 1, "hl": ["H"], "ring": [[0, "H"]]}],
+    ["The bottom number must be left of 6,473. It must be in the yellow part.", {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": [6000, 7000], "shade": [[6000, 6473, "y"]], "pts": [[6473, "6,473"]]}],
+    ["So write a digit for the hundreds that is less than 4.", {"k": "pv", "cols": "Th H T O", "rows": ["6,473", "6,?73"], "hl": ["H"]}]
+   ]
+  },
+  "fill": ["3"]
  },
  "pre-2": {
   "goal": "We find: the value of the 5 in 45,302.",
   "steps": [
    "Write 45,302 in a place value chart.",
    "The 5 is in the thousands place.",
-   "5 thousands is 5,000.",
-   "So the 5 is worth 5,000."
+   "It counts 5 groups of 1,000.",
+   "So 5 × 1,000 = 5,000. The 5 is worth 5,000."
   ],
   "why": "The 5 is in the thousands place, so it is worth 5 thousands.",
   "say": [
@@ -391,7 +443,16 @@
    "It is in the thousands.",
    "It is worth 5,000."
   ],
-  "answer": "The 5 in 45,302 is worth 5,000."
+  "answer": "The 5 in 45,302 is worth 5,000.",
+  "pic": {
+   "fp": "1dc6gqs",
+   "see": [
+    ["Write 45,302 in the chart. One digit goes in each column.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["45,302"]}],
+    ["Find the 5. Read the name at the top of its column: Th, thousands.", {"+": 1, "hl": ["Th"], "ring": [[0, "Th"]]}],
+    ["So write how much 5 thousands are worth.", [{"k": "pv", "cols": "TTh Th H T O", "rows": ["45,302"], "hl": ["Th"], "ring": [[0, "Th"]]}, {"k": "eq", "rows": ["5 thousands = ?"]}]]
+   ]
+  },
+  "fill": ["5,000"]
  },
  "warm-2": {
   "goal": "We find: 700 − 250 = .",
@@ -410,5 +471,39 @@
    "700 − 250 = 450."
   ],
   "answer": "700 − 250 = 450."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Khalid right that 8,612 is greater than 27,430?",
+  "steps": [
+   "Line up the ones, not the first digits.",
+   "Ten thousands: 0 and 2.",
+   "8,612 has 4 digits. 27,430 has 5 digits.",
+   "So circle False. 27,430 is greater."
+  ],
+  "why": "Khalid compared the first digits, not the columns. 27,430 has more digits.",
+  "say": [
+   "Line up the ones.",
+   "27,430 has 5 digits.",
+   "It is False."
+  ],
+  "answer": "False. 27,430 has 5 digits and 8,612 has 4, so 27,430 is greater.",
+  "pic": {"fp": "uivpgg", "make": [["Build 8,612 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 8, "H": 6, "T": 1, "O": 2}]}], ["Build 27,430 under it. Put ones under ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 8, "H": 6, "T": 1, "O": 2}, {"TTh": 2, "Th": 7, "H": 4, "T": 3, "O": 0}]}], ["Look at the ten thousands. 1 ten thousand counter is worth more than 8 thousands. Which row has them?", {"+": 1, "hl": ["TTh"]}]], "see": [["Khalid lined up the first digits, 8 and 2. That is the mistake: these columns do not match.", {"k": "tab", "rows": [["8", "6", "1", "2", ""], ["2", "7", "4", "3", "0"]], "ring": [[0, 0], [1, 0]]}], ["Line up the ones. Now the 8 is in the thousands.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["8,612", "27,430"], "ring": [[0, "Th"]]}], ["Start at the greatest place. 27,430 has 2 ten thousands. 8,612 has none.", {"+": 1, "ring": [], "hl": ["TTh"]}], ["Check on a number line. Which number is further right?", {"k": "line", "lo": 0, "hi": 40000, "step": 5000, "lab": 10000, "pts": [[8612, "8,612"], [27430, "27,430", "b"]]}], ["So circle True or False. Write how many digits each number has.", [{"k": "line", "lo": 0, "hi": 40000, "step": 5000, "lab": 10000, "pts": [[8612, "8,612"], [27430, "27,430", "b"]]}, {"k": "cards", "items": ["True", "False"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the greater number, 68,400 or 61,950.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The ten thousands are the same.",
+   "Compare the thousands: 8 and 1.",
+   "8 is greater than 1.",
+   "So 68,400 is greater. Circle A: 68,400."
+  ],
+  "why": "The first different column decides: 8 thousands is more than 1 thousand.",
+  "say": [
+   "Start at the left.",
+   "First different column: the thousands.",
+   "68,400 is greater."
+  ],
+  "answer": "68,400 is the greater number."
  }
 }

@@ -3,7 +3,7 @@ No White Rose step. Sources: the CCSS standard (interpret division of a whole nu
 with a visual fraction model; use the relationship between multiplication and division: 4 ÷ (1/5) = 20 because
 20 × (1/5) = 4; solve real-world problems, e.g. how many 1/3-cup servings are in 2 cups of raisins). The site data
 refers to M.EE.7.NS.2.b for access ideas; Tier 2 notes use bars cut into unit fractions and counting.
-Pictures: whole bars cut into equal parts and a number line with hops of a unit fraction, our own."""
+Pictures: whole bars cut into equal parts and a number line with jumps of a unit fraction, our own."""
 from lessons import BOX, choices, _gd
 from defs._cc_b5 import (whole_bars, num_line_frac, frame, vis, finish, warm_guide, N, guide, learn_guide)
 
@@ -42,7 +42,7 @@ L = dict(
     ido=[
         dict(prompt="Find how many thirds are in 2.", svg=whole_bars(2, 3), work=frame(f'2 ÷ 1/3 = {BOX}'), a="6"),
         dict(prompt="Find how many quarters are in 3. Then check.", svg=whole_bars(3, 4), work=frame(f'3 ÷ 1/4 = {BOX}') + frame(f'{BOX} × 1/4 = 3'), a="12; 12 × 1/4 = 3"),
-        dict(prompt="Count the hops of 1/5 from 0 to 2.", svg=num_line_frac(2, 5), work=frame(f'2 ÷ 1/5 = {BOX}'), a="10"),
+        dict(prompt="Count the jumps of 1/5 from 0 to 2.", svg=num_line_frac(2, 5), work=frame(f'2 ÷ 1/5 = {BOX}'), a="10"),
     ],
     wedo=[
         dict(prompt="Find how many halves are in 4.", svg=whole_bars(4, 2), work=frame(f'4 ÷ 1/2 = {BOX}'), a="8"),
@@ -55,7 +55,7 @@ L = dict(
         dict(stars=1, prompt="Find how many fifths are in 1.", svg=whole_bars(1, 5), work=frame(f'1 ÷ 1/5 = {BOX}'), a="5"),
         dict(stars=1, prompt="Find how many quarters are in 2.", svg=whole_bars(2, 4), work=frame(f'2 ÷ 1/4 = {BOX}'), a="8"),
         dict(stars=1, prompt="Find how many halves are in 3.", svg=whole_bars(3, 2), work=frame(f'3 ÷ 1/2 = {BOX}'), a="6"),
-        dict(stars=2, wide=True, prompt="Count the hops of 1/3 from 0 to 4.", svg=num_line_frac(4, 3, W=720), work=frame(f'4 ÷ 1/3 = {BOX}'), a="12"),
+        dict(stars=2, wide=True, prompt="Count the jumps of 1/3 from 0 to 4.", svg=num_line_frac(4, 3, W=720), work=frame(f'4 ÷ 1/3 = {BOX}'), a="12"),
         dict(stars=2, prompt="Complete.", work=f'<p class="big">6 ÷ 1/2 = {BOX}</p>', a="12"),
         dict(stars=2, prompt="A ribbon is 3 m long. Each piece is 1/5 m long. Find the number of pieces.", work=frame(f'{BOX} pieces'),
              a="15 pieces (3 ÷ 1/5 = 15)"),
@@ -63,7 +63,7 @@ L = dict(
              a="24 cups (4 ÷ 1/6 = 24)"),
         dict(stars=3, prompt="1. Complete. 2. Circle the greater answer.", work=frame(f'5 ÷ 1/2 = {BOX}') + frame(f'5 ÷ 1/3 = {BOX}') + choices(["5 ÷ 1/2", "5 ÷ 1/3"]),
              a="5 ÷ 1/3 (15 is greater than 10: thirds are smaller, so more fit)"),
-        dict(stars=2, wide=True, prompt="Count the hops of 1/8 from 0 to 2.", svg=num_line_frac(2, 8, W=720), work=frame(f'2 ÷ 1/8 = {BOX}'), a="16"),
+        dict(stars=2, wide=True, prompt="Count the jumps of 1/8 from 0 to 2.", svg=num_line_frac(2, 8, W=720), work=frame(f'2 ÷ 1/8 = {BOX}'), a="16"),
         dict(stars=3, wide=True, prompt="There are 6 cups of rice. Each bowl gets 1/3 cup. Find the number of bowls.", work=frame(f'{BOX} bowls'),
              a="18 bowls (6 ÷ 1/3 = 18)"),
     ],
@@ -73,12 +73,12 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NF.B.7.B, 5.NF.B.7.C"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NF.B.7.B, 5.NF.B.7.C"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="Dividing a whole number by a unit fraction asks how many of that fraction fit: 3 ÷ 1/4 = 12 because 1 whole has 4 quarters.",
     dnm="read ÷ 1/4 as “how many quarters in”. The answer is greater than the whole number. Check with multiplication: 12 × 1/4 = 3.",
-    model="Whole bars side by side, each cut into equal parts; count the parts. Then a number line with hops of the unit fraction.",
+    model="Whole bars side by side, each cut into equal parts; count the parts. Then a number line with jumps of the unit fraction.",
     avoid="“Dividing always makes smaller.” Halving instead (3 ÷ 1/2 is not 1 1/2).",
     strands=["multiply facts", "place value", "time", "measurement"],
     checks=["1 = 4/4.", "3 thirds make 1 whole.", "5 × 3 = 15."],
@@ -86,7 +86,7 @@ L["guide"] = guide(
     vocab=[("divide", "split into equal groups"), ("unit fraction", "a fraction with numerator 1"), ("how many in", "how many groups fit")],
     words=["“How many quarters in 1 whole? In 3 wholes?”", "“Is the answer greater or less than 3? Why?”", "“Check: multiply.”"],
     routine="Read it as “how many ___ in ___?”. Count the parts in 1 whole. Multiply by the wholes. Check with ×.",
-    route=["2 ÷ 1/3: count the thirds in 2 bars.", "3 ÷ 1/4: 3 × 4 = 12, check 12 × 1/4 = 3.", "2 ÷ 1/5 on a number line: count the hops."],
+    route=["2 ÷ 1/3: count the thirds in 2 bars.", "3 ÷ 1/4: 3 × 4 = 12, check 12 × 1/4 = 3.", "2 ÷ 1/5 on a number line: count the jumps."],
     ido_watch=["<b>Answer less than the whole (3 ÷ 1/4 = 3/4):</b> “How many quarters fit? Count them.”"],
     talk="A reads the problem as “how many ___ in ___?”, B counts the parts. Both check with ×.",
     wedo_watch=["<b>4 ÷ 1/2 = 2 (halving):</b> “Not half of 4. How many halves IN 4?”"],
@@ -125,8 +125,8 @@ finish(L, {
         N("We find how many quarters are in 3.", "Each whole has 4 quarters, so 3 wholes have 3 × 4 = 12 quarters.", ["4 quarters in 1 whole.", "3 wholes: 3 × 4 = 12.", "Check: 12 × 1/4 = 3."],
           "Frame: “Check: 12 times 1/4 is 3.”", "Count the quarters on the bars in 4s: 4, 8, 12.",
           "Writing 3/4. Response: “Are the parts small? Do many fit?”", tools=[FB(4, 12, 3), BG(3, 4)], student="“There are 12 quarters in 3.”"),
-        N("We count hops of 1/5 from 0 to 2.", "Each whole is 5 hops of 1/5, so 2 wholes are 10 hops.", ["Count the hops to 1: 5.", "Count on to 2: 10.", "2 ÷ 1/5 = 10."],
-          "Point to each hop and count aloud.", "Put a counter on each hop.", "Counting the ticks (11). Response: “Count the hops, not the lines.”",
+        N("We count jumps of 1/5 from 0 to 2.", "Each whole is 5 jumps of 1/5, so 2 wholes are 10 jumps.", ["Count the jumps to 1: 5.", "Count on to 2: 10.", "2 ÷ 1/5 = 10."],
+          "Point to each jump and count aloud.", "Put a counter on each jump.", "Counting the ticks (11). Response: “Count the jumps, not the lines.”",
           tools=[NL(2, 5)]),
     ],
     "wedo": [
@@ -150,9 +150,9 @@ finish(L, {
         N("We find how many halves are in 3.", "★ Each whole has 2 halves, so 3 wholes have 6.", ["Halves in 1 whole: 2.", "3 wholes: 6."],
           "Frame: “There are ___ halves in 3.”", "Count the halves on the bars.", "Writing 1 1/2 (half of 3). Response: “How many halves IN 3?”",
           tell="“÷ 1/2 is not half. Count the halves.”", tools=[FB(2, 6, 3)]),
-        N("We count hops of 1/3 from 0 to 4.", "★★ 3 hops to each whole: 12.", ["Hops to 1: 3.", "4 wholes: 4 × 3 = 12."],
-          "Point and count the hops.", "Put a counter on each hop.", "Counting ticks (13). Response: “Count the hops.”",
-          tell="“Count the hops, not the lines.”", tools=[NL(4, 3)]),
+        N("We count jumps of 1/3 from 0 to 4.", "★★ 3 jumps to each whole: 12.", ["Jumps to 1: 3.", "4 wholes: 4 × 3 = 12."],
+          "Point and count the jumps.", "Put a counter on each jump.", "Counting ticks (13). Response: “Count the jumps.”",
+          tell="“Count the jumps, not the lines.”", tools=[NL(4, 3)]),
         N("We find 6 ÷ 1/2.", "★★ Each whole has 2 halves, so 6 wholes have 12 halves.", ["Halves in 1 whole: 2.", "6 wholes: 12."],
           "Frame: “There are ___ halves in 6.”", "Draw 6 bars, cut each in 2.", "Writing 3. Response: “Not half of 6. Halves IN 6.”",
           tell="“No picture. Think: how many halves in 1 whole?”", tools=[BG(6, 2)]),
@@ -165,9 +165,9 @@ finish(L, {
         N("We compare 5 ÷ 1/2 and 5 ÷ 1/3.", "★★★ Thirds are smaller, so more fit: 15 is greater than 10.", ["5 ÷ 1/2 = 10.", "5 ÷ 1/3 = 15.", "Circle 5 ÷ 1/3."],
           "Frame: “Thirds are smaller, so more thirds fit.”", "Fold one strip in halves and one in thirds.", "Circling 5 ÷ 1/2 (1/2 is bigger). Response: “Smaller parts: more fit.”",
           tell="“Work out both. Then compare.”", tools=[BG(5, 2), BG(5, 3)]),
-        N("We count hops of 1/8 from 0 to 2.", "★★ Each whole is 8 hops of 1/8, so 2 wholes are 2 × 8 = 16 hops.", ["Hops to 1: 8.", "2 wholes: 2 × 8 = 16."],
-          "Point and count the hops. Frame: “There are ___ eighths in 2.”", "Put a counter on each hop.", "Counting the ticks (17). Response: “Count the hops, not the lines.”",
-          tell="“Count the hops to 1 first.”", tools=[NL(2, 8)]),
+        N("We count jumps of 1/8 from 0 to 2.", "★★ Each whole is 8 jumps of 1/8, so 2 wholes are 2 × 8 = 16 jumps.", ["Jumps to 1: 8.", "2 wholes: 2 × 8 = 16."],
+          "Point and count the jumps. Frame: “There are ___ eighths in 2.”", "Put a counter on each jump.", "Counting the ticks (17). Response: “Count the jumps, not the lines.”",
+          tell="“Count the jumps to 1 first.”", tools=[NL(2, 8)]),
         N("We find how many 1/3-cup bowls are in 6 cups.", "★★★ Each cup fills 3 bowls of 1/3 cup, so 6 cups fill 6 × 3 = 18 bowls.", ["Bowls from 1 cup: 3.", "6 cups: 6 × 3 = 18.", "Check: 18 × 1/3 = 6."],
           "Pre-teach “bowl”. Frame: “There are ___ bowls.”", "Draw 6 bars, cut each in 3.", "Writing 2 (6 ÷ 3). Response: “How many thirds IN 6? Many small parts.”",
           tell="“Find how many bowls from 1 cup first.”", tools=[BG(6, 3, "cups")]),
@@ -215,7 +215,7 @@ _sup(L, {
     "ido": [
         (None, ["Take 2 strips. Fold each into 3 equal parts.", "Count all the thirds: 3, then 6."], ["Draw 2 bars, each cut into 3.", "Number the parts 1 to 6."], "“Division asks: how many thirds fit in 2? 6 fit.”"),
         (None, ["Take 3 strips. Fold each into 4.", "Count the quarters in 4s: 4, 8, 12.", "Put 12 quarters back: they make 3 wholes."], ["Draw 3 bars cut into quarters.", "Write 4 under each bar: 4 + 4 + 4 = 12."], "“Each whole holds 4 quarters. 3 wholes hold 12. Check: 12 quarters is 3.”"),
-        (None, ["Lay 2 paper strips of 1 m end to end on the floor.", "Step in steps of one fifth; count the steps: 10."], ["Draw a number line 0 to 2 in fifths.", "Draw a hop for each fifth. Count the hops: 10."], "“5 hops make 1 whole. 2 wholes is 10 hops.”"),
+        (None, ["Lay 2 paper strips of 1 m end to end on the floor.", "Step in steps of one fifth; count the steps: 10."], ["Draw a number line 0 to 2 in fifths.", "Draw a jump for each fifth. Count the hops: 10."], "“5 jumps make 1 whole. 2 wholes is 10 jumps.”"),
     ],
     "wedo": [
         (None, ["Take 4 strips. Fold each in half.", "Count the halves: 2, 4, 6, 8."], ["Draw 4 bars, each cut in 2.", "Count the parts: 8."], "“Not half of 4. How many halves fit IN 4? 8.”"),
@@ -227,12 +227,12 @@ _sup(L, {
         (None, ["Fold a strip into 5 equal parts.", "Count the fifths: 5."], ["Draw a bar in 5 parts.", "Count the parts."], "“5 fifths fill 1 whole.”"),
         (None, ["Fold 2 strips into quarters.", "Count: 4, 8."], ["Draw 2 bars in quarters.", "Count the parts: 8."], "“4 quarters in each whole, 2 wholes: 8.”"),
         (None, ["Fold 3 strips in half.", "Count the halves: 6."], ["Draw 3 bars cut in 2.", "Count the parts: 6."], "“How many halves fit in 3? 6.”"),
-        (None, ["Lay 4 strips in a line, each folded in 3.", "Put a counter on each third: 12 counters."], ["Number line 0 to 4 in thirds.", "Hop and count: 3, 6, 9, 12."], "“3 hops to each whole. 4 wholes: 12 hops.”"),
+        (None, ["Lay 4 strips in a line, each folded in 3.", "Put a counter on each third: 12 counters."], ["Number line 0 to 4 in thirds.", "Jump and count: 3, 6, 9, 12."], "“3 jumps to each whole. 4 wholes: 12 jumps.”"),
         ([BG(6, 2), FB(2, 12, 6)], ["Take 6 strips. Fold each in half.", "Count the halves: 12."], ["Draw 6 bars cut in 2.", "Count in 2s: 2, 4 ... 12."], "“2 halves in each whole. 6 wholes: 12 halves.”"),
         ([BG(3, 5, "m"), FB(5, 15, 3)], ["Take 3 strips of 1 m (or 3 paper strips).", "Fold each into 5 equal pieces.", "Count the pieces: 15."], ["Draw 3 bars, 1 m each, cut into 5.", "Count: 5, 10, 15."], "“Each meter makes 5 pieces. 3 meters make 15.”"),
         ([BG(4, 6, "L"), FB(6, 24, 4)], ["Use 4 bottles of 1 liter and small cups of one sixth of a liter (or 4 strips folded into 6).", "Count the cups from 1 liter: 6.", "4 liters: 6, 12, 18, 24."], ["Draw 4 bars cut into 6.", "Count in 6s: 24."], "“Each liter fills 6 cups. 4 liters fill 24.”"),
         ([BG(5, 2), BG(5, 3), {"k": "fractionlines", "dens": [2, 3]}], ["Fold 5 strips in halves: 10 parts.", "Fold 5 strips in thirds: 15 parts.", "Compare: thirds are smaller, so more fit."], ["Draw a bar in halves and a bar in thirds.", "The thirds are smaller parts."], "“Smaller parts: more fit. 15 is greater than 10.”"),
-        (None, ["Lay 2 strips in a line, each folded in 8.", "Put a counter on each eighth: 16."], ["Number line 0 to 2 in eighths.", "Hop and count: 8, then 16."], "“8 hops to each whole. 2 wholes: 16 hops.”"),
+        (None, ["Lay 2 strips in a line, each folded in 8.", "Put a counter on each eighth: 16."], ["Number line 0 to 2 in eighths.", "Jump and count: 8, then 16."], "“8 jumps to each whole. 2 wholes: 16 jumps.”"),
         ([BG(6, 3, "cups"), FB(3, 18, 6)], ["Use 6 cups and a third-cup scoop (or 6 strips folded in 3).", "3 scoops from each cup.", "Count: 3, 6 ... 18 bowls."], ["Draw 6 bars cut into 3.", "Count in 3s: 18."], "“Each cup fills 3 bowls. 6 cups fill 18.”"),
     ],
     "exit": [

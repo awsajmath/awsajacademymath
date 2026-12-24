@@ -137,7 +137,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Horizontal or diagonal lines of symmetry (not this step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Review only: add facts, 10 less, subtract tens, count in 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Vertical versus horizontal.</li><li>Matching halves.</li><li>Name a shape: rectangle.</li></ul>
-<div class="dnm"><b>Gate:</b> if children can not tell a vertical line from a horizontal one, the rest fails. Do the building, horizon and lift warm-up (WR slides) until “vertical = up and down” is secure.</div>""",
+<div class="dnm"><b>Gate:</b> if children cannot tell a vertical line from a horizontal one, the rest fails. Do the building, horizon and lift warm-up (WR slides) until “vertical = up and down” is secure.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>symmetrical</b> = the same on both sides</li><li><b>vertical</b> = straight up and down</li><li><b>line of symmetry</b> = the fold line where the halves match</li></ul>
 <h4>Teacher words</h4><ul><li>“Is the line vertical, straight up and down?”</li><li>“Fold on the line. Do both halves match?”</li><li>“Is the shape the same on both sides?”</li><li>“Is the line exactly in the middle?”</li></ul>
 <h4>Routine</h4><p>See it, fold it, say it, draw it.</p>""",
@@ -146,7 +146,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>“Middle line = symmetrical” (Faisal):</b> “Fold on it: do the halves match?”</li><li><b>“It looks the same” (Rashid):</b> “Fold it: is everything on top a match?” The dots do not match.</li><li><b>Line not vertical:</b> “Is it straight up and down? Today only vertical counts.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers, mirrors and cut-out shapes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fold to test, identify, draw a vertical line. Leave the ★★★ complete-the-shape and the 6-sided drawing until the vertical line is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw the vertical line on a rectangle and a triangle. Shows: accurate, central, top-to-bottom line.</li><li>A right-angled triangle: no vertical line of symmetry. Shows: identifies and justifies by folding.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw the vertical line on a rectangle and a triangle. Shows: accurate, central, top-to-bottom line.</li></ul>
 <h4>Show call</h4><p>A square (correct line) and an off-center line on a triangle: “Which has a correct vertical line of symmetry? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“This shape is symmetrical because both sides are the same.” “I know this is a line of symmetry because it folds onto itself.”</p><h4>Support</h4><p>Cut-out shapes to fold, small mirrors, rulers.</p>""",
@@ -207,7 +207,7 @@ for p, g in zip(L["youdo"], [
         watch="Marking C and D because they have a line. Response: “Is it exactly in the middle?”", reveals="Judges a line, not just its presence."),
     _gd(intro="In this problem we complete a shape from its half.", point="★★ Complete a triangle from its half.", steps=_comp, tell="“The other half is a mirror. Same distance from the line.”",
         ell="Frame: “It has ___ sides and ___ vertices.”", tier2="Use a mirror on the line to see the whole shape first.",
-        watch="Copying the half the same way round, not mirrored. Response: “Mirror it: the slope goes the other way.”"),
+        watch="Copying the half the same way around, not mirrored. Response: “Mirror it: the slope goes the other way.”"),
     _gd(intro="In this problem we complete a shape from its half.", point="★★ Complete a pentagon (house) from its half.", steps=_comp, tell="“Count the squares. Make both sides the same.”",
         ell="Name the shape when it is done.", tier2="Put a counter on each vertex of the half, then copy each one across.",
         watch="Counting the line of symmetry as a side. Response: “The dashed line is a fold line, not a side.”"),

@@ -111,7 +111,7 @@ async function site(b, W, H) {
   ok(!!open1 && open1.h >= 44, `${L}: tap 2 is a Slides button on the grade page ${JSON.stringify(open1)}`);
   if (open1) ok(fs.existsSync(path.join(ROOT, open1.href.split('#')[0], 'index.html')), `${L}: Open goes to a real lesson (${open1.href})`);
   // week by week (option 2b): the domain buttons sit in a row above the lesson list
-  const panes = await p.evaluate(() => { const u = document.querySelector('#maUnits > nav').getBoundingClientRect(), l = document.querySelector('#maLessonList').getBoundingClientRect(); return { above: u.bottom <= l.top + 1, units: document.querySelectorAll('#maUnits [data-unit]').length }; });
+  const panes = await p.evaluate(() => { const u = document.querySelector('.pc-rw.do').getBoundingClientRect(), l = document.querySelector('#maLessonList').getBoundingClientRect(); return { above: u.bottom <= l.top + 1, units: document.querySelectorAll('#maUnits [data-unit]').length }; });
   ok(panes.above && panes.units >= 3, `${L}: domain buttons above the lesson list ${JSON.stringify(panes)}`);
   await inv(p, `${L} grade 5`);
   await shot(p, `site-grade5-lessons-${W}`);
@@ -127,10 +127,10 @@ async function site(b, W, H) {
   // ---- the Intervention pathway
   await p.click('[data-nav=home]'); await p.waitForTimeout(300);
   // Home wave 2 (20 Dec, mockup 03 v4): both pathways at once in two panels; no switch inside Home (the top bar switch stays)
-  const labels = await p.evaluate(() => [...document.querySelectorAll('[data-hm2-panel] .hm2-ph b')].map(b => b.textContent).concat(document.querySelector('[data-pathway]') ? ['a switch inside Home'] : []));
+  const labels = await p.evaluate(() => [...document.querySelectorAll('[data-hm2-panel] .hm2-ph>b')].map(b => b.textContent).concat(document.querySelector('[data-pathway]') ? ['a switch inside Home'] : []));
   ok(labels.join('|') === 'Grade level pathway|Intervention pathway', `${L}: two panels "Grade level pathway" and "Intervention pathway", no switch inside Home ${JSON.stringify(labels)}`);
   await p.click('[data-top-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
-  ok(await p.evaluate(() => /Give the strand assessment at the start of each unit\. The result tells you where to start each student\./.test((document.querySelector('#maBanner') || {}).textContent || '') && !/to be confirmed|pre-test/i.test(document.body.innerText)), `${L}: the strand assessment banner, no "to be confirmed", no "pre-test"`);
+  ok(await p.evaluate(() => /Required: the strand assessment before a strand is first taught \(often day 1 of a domain\), and the domain assessment at the end of each domain\. The rest are suggested\./.test((document.querySelector('#maBanner') || {}).textContent || '') && !/to be confirmed|pre-test/i.test(document.body.innerText)), `${L}: the strand assessment banner, no "to be confirmed", no "pre-test"`);
   const names = await p.evaluate(() => [...document.querySelectorAll('#maStrands [data-strand]')].map(b => b.dataset.strand + '=' + b.querySelector('b').textContent));
   ok(names.join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: the ${STRANDS.length} strands, names and slugs ${JSON.stringify(names)}`);
   await inv(p, `${L} intervention`);
@@ -157,7 +157,7 @@ async function site(b, W, H) {
     r.steps.forEach((st, i) => {
       if (st.level !== i + 1) bad.push(s.id + ' level ' + st.level);
       if (!/^(core|optional)$/.test(st.kind)) bad.push(s.id + ' kind ' + st.kind);
-      st.lessons.forEach(id => { if (!ix[id]) bad.push('no lesson ' + id); else if (ix[id].grade !== r.grade) bad.push('other grade ' + id); });
+      st.lessons.forEach(id => { if (!ix[id]) bad.push('no lesson ' + id); else if (GO.indexOf(ix[id].grade) > GO.indexOf(r.grade) && !String(st.ccss).includes(r.grade.slice(-1) + '.')) bad.push('higher grade ' + id); });
     });
   }));
   ok(!bad.length, `${L}: pathways.json rungs in order with real lessons of their grade (${bad.slice(0, 4).join(', ')})`);

@@ -2,10 +2,9 @@
    - "I can" under the slide title: the lesson's objective (its studentIntro "In this lesson we will ..."; else the Title
      slide's "I can"), small, the same place and style in every grade.
    - "Students say" strip at the bottom (Tim, 11 Dec; mockups /mnt/project-files/d0/mockups/students-say-*.png): this
-     problem's sentence from the Guide's ELL access box, numbers bold blue. Before Show answer its answers are blue blanks;
-     after Show answer they fill in (bold blue) and the class echoes the whole sentence. In the sentence an answer is
-     written in square brackets: “I know 9 − 4 = [5], so 19 − 4 = [15].” An old frame's ___ stays a blank; an old full
-     sentence (no blank, no [answer]) gives the answer away, so it shows only after Show answer. No general stem.
+     problem's sentence from the Guide's ELL access box, numbers bold blue. Its answers always show, bold blue (Tim,
+     22 Dec; they were blanks until Show answer before that). In the sentence an answer is written in square brackets:
+     “I know 9 − 4 = [5], so 19 − 4 = [15].” An old frame's ___ stays a blank. No general stem.
      In the PDF view the same sentence is a blue "Students say" card in the Guide panel (guide3.js).
    Both sit in one layer over the slide (#stemLayer, no taps: the pens draw through it). The slide's fill area
    (player.js fillSlide) is told to leave their room (CSS variables on the section), so the problem still fills, large
@@ -74,10 +73,13 @@
     const quotes = [...String(txt || '').matchAll(/[“"]([^”"]{3,300})[”"]/g)].map(m => m[1].trim().replace(/\s+/g, ' ')).filter(q => q !== GEN);
     return quotes.find(x => /_{2,}|\[[^\]]+\]/.test(x)) || quotes[0] || '';
   }
-  // the sentence as HTML: numbers bold blue; [answer] a blank until shown; ___ a blank. '' when there is nothing to show yet
-  // (a full sentence with no blank and no [answer] waits for Show answer: it would give the answer away)
+  // the sentence as HTML: numbers bold blue; [answer] bold blue; ___ a blank. '' when there is no sentence
+  // Tim, 22 Dec: "I want the answer to always be shown on the echo", so every Class echo (ELL box, strip, PDF banner) comes
+  // filled in. false = blanks until Show answer or Next, as from 11 to 22 Dec
+  const ALWAYS = true;
   function sayHtml(q, shown) {
     if (!q) return '';
+    shown = shown || ALWAYS;
     if (!shown && !/_{2,}|\[[^\]]+\]/.test(q)) return '';
     q = q.replace(/\s+/g, ' ');
     const num = t => esc(t).replace(/\d+(?:[.,]\d+)*/g, n => `<span class="st-n">${n}</span>`);
@@ -95,10 +97,13 @@
   }
   const ansOn = () => { try { const A = P && P.answer; return !!(A && A.has && A.has() && A.shown()); } catch (e) { return false; } };
   // Next fills the answers in first (Tim, 11 Dec: "until show answer OR until you click through to the next problem"):
-  // the first Next on a problem whose script still has blanks reveals them; the next Next moves on
+  // the first Next on a problem whose script still has blanks reveals them; the next Next moves on. Off while ALWAYS is
+  // true: nothing is hidden, so Next moves on at once
   let revealedAt = '';
   const where = () => { try { const m = P.nav.mode(); if (m === 'sheet') { const q = P.nav.sheetQ(); return 'sheet:' + (q ? q.q : ''); } return 'slide:' + cur() + ':' + (P.pick ? P.pick() : ''); } catch (e) { return ''; } };
-  const ansShown = () => ansOn() || (revealedAt && revealedAt === where());
+  // a warm-up box shows its answer in the box itself (warmans.js .wshow), so Show answer there fills that box's script
+  const boxOn = () => { try { if (P.nav.mode() !== 'slides') return false; const c = P.slides[cur()].querySelectorAll('.wcell')[Math.max(0, P.pick ? P.pick() : 0)]; return !!c && c.classList.contains('wshow'); } catch (e) { return false; } };
+  const ansShown = () => ansOn() || boxOn() || (revealedAt && revealedAt === where());
   const echoOn = () => sayOn || (!!echoAt && echoAt === where());     // the strip shows: always on, or opened for this problem
 
   let layer, P;
@@ -126,7 +131,9 @@
     const n = (raw.match(/class="gq\b/g) || []).length;
     for (let k = 0; k < Math.max(1, n); k++) if (sayHtml(ellStem(i, k), false)) return true;
     return false; };
-  const topFor = bb => (icanOn ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px';
+  // the Mastery Practice slides fill the slide (anchor chart, work space): no "I can" line there, it sat on the chart's title
+  const icanFor = sec => icanOn && !(sec && sec.dataset.ms);
+  const topFor = (bb, sec) => (icanFor(sec) ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px';
   // every slide that takes stems leaves their room (set before it is filled, so the fill counts it)
   function reserve() {
     (P.slides || []).forEach((sec, i) => {
@@ -134,7 +141,7 @@
       sec.classList.toggle('st', !!u);
       if (!u) { sec.style.removeProperty('--st-top'); sec.style.removeProperty('--st-bot'); return; }
       const bb = barBottom(sec);
-      sec.style.setProperty('--st-top', topFor(bb));     // off: the fill's own top / bottom
+      sec.style.setProperty('--st-top', topFor(bb, sec));     // off: the fill's own top / bottom
       sec.style.setProperty('--st-bot', botFor((sayOn || (echoAt && echoAt.startsWith('slide:' + i + ':'))) && sayNow(i)));
     });
   }
@@ -168,7 +175,7 @@
     const bb = barBottom(sec);
     // the room is the line's own: if it was set aside for another bar height (measured while the slides were hidden),
     // set it again from the bar as drawn and fill the slide again, so the content starts below the line
-    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-top') !== topFor(bb)) { sec.style.setProperty('--st-top', topFor(bb)); try { P.show(cur()); } catch (e) { } }
+    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-top') !== topFor(bb, sec)) { sec.style.setProperty('--st-top', topFor(bb, sec)); try { P.show(cur()); } catch (e) { } }
     const side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
     const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1), sh = sayHtml(st, ansShown());
     const sayV = echoOn();
@@ -177,8 +184,9 @@
     // the strip carries the answer: the green answer banner stays off this slide, so nothing covers the problem
     setHas(sec, !!(sayV && sh));
     layer.hidden = false;
-    layer.innerHTML = (ic && icanOn ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
-      (sayV && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
+    // the strip ends before the slide's Feedback and + buttons (22 px each on screen at any zoom), so it never hides them
+    layer.innerHTML = (ic && icanFor(sec) ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
+      (sayV && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:max(50px, calc(60px * var(--pm-slide-u, 0)));height:${GEO.sayH}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
   }
   // the green answer banner (Show answer) sits at the foot of the slide: the strip then goes just above it
   function sayBottom(sec) {
@@ -195,7 +203,7 @@
       return h && h.nextElementSibling ? sayOf(h.nextElementSibling.textContent) : ''; } catch (e) { return ''; }
   }
   const curStem = () => { const m = P && P.nav ? P.nav.mode() : 'slides'; return m === 'sheet' ? sheetStem() : ellStem(cur(), P.pick ? P.pick() : -1); };
-  const hidden = () => { const q = curStem(); return !!q && /\[[^\]]+\]/.test(q) && !ansShown(); };
+  const hidden = () => { if (ALWAYS) return false; const q = curStem(); return !!q && /\[[^\]]+\]/.test(q) && !ansShown(); };
   function reveal() { revealedAt = where(); draw(); if (window.AwsajGuide3 && window.AwsajGuide3.sched) window.AwsajGuide3.sched(); }
   function refill() { reserve(); try { P.show(cur()); } catch (e) { } draw(); }
   function set(which, v) {
@@ -208,22 +216,26 @@
   // the problem's tools (at most 3), so it is 4th when the row is full. Only on problems that have a script.
   const ICON = '<svg class="gbe-i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>';
   const hasScript = () => { try { return !!curStem(); } catch (e) { return false; } };
+  // the numbers after the best tools: Class echo, then the problem's other tools (.g3xt, guide3.js joinTools)
+  function numTools(row) {
+    let n = row.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)').length;
+    row.querySelectorAll('.gbecho, .g3xt').forEach(b => { const num = b.querySelector('.gbn'); n++; if (num && num.textContent !== String(n)) num.textContent = n; });
+  }
   function chip() {
     const top = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
     document.querySelectorAll('.gbecho').forEach(b => { if (!top || !top.contains(b)) b.remove(); });
     if (!top) return;
     const row = top.querySelector('.gbrow'); if (!row) return;
     let b = row.querySelector('.gbecho');
-    if (!hasScript()) { if (b) b.remove(); return; }
+    if (!hasScript()) { if (b) b.remove(); numTools(row); return; }
     if (!b) {
       b = document.createElement('button'); b.type = 'button'; b.className = 'gbb gbecho';
       b.title = 'Class echo: the teacher says it, the class echoes it. Tap to show or hide it for this problem.';
       b.innerHTML = '<span class="gbn"></span>' + ICON + '<span class="gbt">Class echo</span>';
       b.onclick = e => { e.stopPropagation(); toggleEcho(); };
-      const np = row.querySelector('.gbnp'); np ? row.insertBefore(b, np) : row.appendChild(b);
+      const np = row.querySelector('.g3xt, .gbnp'); np ? row.insertBefore(b, np) : row.appendChild(b);
     }
-    const n = row.querySelectorAll('.gbb:not(.gbecho)').length + 1;
-    const num = b.querySelector('.gbn'); if (num.textContent !== String(n)) num.textContent = n;
+    numTools(row);
     const v = echoOn();
     if (b.classList.contains('on') !== v) b.classList.toggle('on', v);
     if (b.getAttribute('aria-pressed') !== String(v)) b.setAttribute('aria-pressed', String(v));
@@ -234,7 +246,7 @@
     try { P.refit(); } catch (e) { }
     draw(); if (window.AwsajGuide3 && window.AwsajGuide3.sched) window.AwsajGuide3.sched();
   }
-  Object.assign(S, { set, chip, toggleEcho, echoOn: () => echoOn(), hasScript, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw, sayOf, sayHtml, ansShown, reveal, sheetStem });
+  Object.assign(S, { set, chip, numTools, toggleEcho, echoOn: () => echoOn(), hasScript, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw, sayOf, sayHtml, ansShown, reveal, sheetStem });
 
   let tries = 0;
   (function wait() {
@@ -245,7 +257,7 @@
     layer = document.createElement('div'); layer.id = 'stemLayer'; layer.setAttribute('aria-live', 'polite'); layer.hidden = true;
     document.getElementById('stage').appendChild(layer);
     if (on) refill(); else draw();
-    // Next (button, arrow keys, Page Down) first fills in the answers of a script with blanks
+    // Next (button, arrow keys, Page Down) first fills in the answers of a script with blanks (only when ALWAYS is false)
     const wantsReveal = () => { if (!echoOn()) return false; const m = P.nav.mode();
       if (m === 'sheet' ? !(banner && !banner.hidden) : !(document.querySelector('#stemLayer:not([hidden]) .st-say'))) return false; return hidden(); };
     const step0 = P.step;

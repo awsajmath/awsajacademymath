@@ -74,9 +74,9 @@ L = dict(
         dict(stars=2, prompt="Draw over the dashed lines. Count the sides.", svg=dotgrid(6, 5, 38, dashed=[BOXT]), work=fr("{S} sides"), a="a rectangle · 4 sides"),
         dict(stars=2, prompt="Count the sides.", svg=sticks(PENT, 130), work=fr("{S} sides"), a="5 sticks (a pentagon)"),
         dict(stars=2, prompt="Draw a triangle. Use the dots.", svg=dotgrid(5, 4, 40), a="any triangle: 3 straight sides, 3 corners"),
-        dict(stars=3, prompt="Circle True or False. Joud says: “I can build a square with 3 sticks.”", svg=kit(3, 4), work=TF + fr("{S} sticks"),
+        dict(stars=3, prompt="Circle True or False. Joud says: “I can build a square with 3 sticks.”", svg=kit(3, 4), work=TF + fr("A square needs") + fr("{S} sticks."),
              a="False. A square needs 4 sticks."),
-        dict(stars=3, prompt="Draw a shape with 4 sides. It is not a square.", svg=dotgrid(6, 4, 38), a="for example a rectangle 3 dots by 1 dot"),
+        dict(stars=3, prompt="Draw a shape with 4 sides. It is not a square.", svg=dotgrid(6, 4, 38), a="for example a rectangle 3 dots by 2 dots"),
     ],
     exit=[
         dict(wide=True, prompt="1. Count the sides. 2. Circle the shape.", svg=sticks(SQ, 120), work=fr("{S} sides") + choices(["triangle", "square"]), a="4 sticks · square"),
@@ -85,7 +85,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will build shapes with sticks and clay, and draw shapes on dot paper."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · K.G.B.5"
+L["guide_src"] = "Our custom guide (Guide D format) · K.G.B.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We build shapes from sticks (sides) and clay balls (corners), then draw them: “I used ___ sticks and ___ balls. I made a ___.”</p>
@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Calls a rectangle a square:</b> “Are all 4 sides the same?”</li><li><b>Counts a stick twice:</b> “Start at the red stick. Go around once.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep sticks and play dough on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count the sticks, finish a shape, draw over dashed lines. Leave Joud and the “not a square” drawing until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 sticks, square. Shows: links sticks to sides and names the shape.</li><li>Draws a rectangle. Shows: draws 4 straight sides that meet.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 sticks, square. Shows: links sticks to sides and names the shape.</li></ul>
 <h4>Show call</h4><p>Show a drawn triangle with a gap at one corner. “Is it a triangle? How do you know?” (Not yet: the sides must meet.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I used ___ sticks and ___ balls. I made a ___.”</p><h4>Support</h4><p>Real sticks or straws and play dough; dot paper; a shape card to copy.</p>""",
@@ -206,7 +206,7 @@ def BUILD(n, name, kind, extra=None):
 
 add_support(L, {
     "prereq": [
-        S(["Put a circle, a square and a triangle block on the table.", "Run a finger round each. Count the sides.", "Pick the one with 4 sides the same."],
+        S(["Put a circle, a square and a triangle block on the table.", "Run a finger around each. Count the sides.", "Pick the one with 4 sides the same."],
           ["Draw a square.", "Number its 4 sides."], "“A square has 4 straight sides, all the same.”", [ROW3]),
         S(["Lay a straw along each side of a triangle card.", "Count the straws: 3."], ["Draw a triangle.", "Number each side: 1, 2, 3."], "“A side is a straight edge. A triangle has 3.”", [sh("tri")]),
         S(["Put a counter on each corner of a square tile.", "Count the counters: 4."], ["Draw a square.", "Put a dot on each corner. Count: 4."], "“A corner is where 2 sides meet. A square has 4.”", [sh("sq")]),
@@ -226,7 +226,7 @@ add_support(L, {
         BUILD(6, "hexagon", "hex"),
     ],
     "youdo": [
-        S(["Build a triangle with 3 straws.", "Turn it round.", "Count the straws again: still 3."], ["Draw a triangle a new way.", "Number the sides: 3."],
+        S(["Build a triangle with 3 straws.", "Turn it around.", "Count the straws again: still 3."], ["Draw a triangle a new way.", "Number the sides: 3."],
           "“Turning a shape does not change its sides: 3.”", [{"k": "shapes2d", "shapes": [{"name": "triangle", "rotate": 30}], "show": ["sides"]}]),
         S(["Build 2 sides of a triangle with straws.", "Add the 3rd straw to close it."], ["Draw 2 sides of a triangle.", "Draw the 3rd side ball to ball."],
           "“A triangle needs 3 sides that meet.”", [sh("tri")]),
@@ -234,7 +234,7 @@ add_support(L, {
         S(["Make a rectangle on a geoboard, 4 pegs across and 3 down.", "Count the sides: 4."], ["Draw over the dashed lines, dot to dot.", "Number the sides: 1, 2, 3, 4."],
           "“The rectangle has 4 straight sides: 2 long, 2 short.”", [GRID(6, 5), sh("rect")]),
         BUILD(5, "pentagon", "pent"),
-        S(["Put 3 counters on a geoboard or dot paper.", "Stretch a band round all 3."], ["Choose 3 dots that are not in a line.", "Join them with 3 straight lines."],
+        S(["Put 3 counters on a geoboard or dot paper.", "Stretch a band around all 3."], ["Choose 3 dots that are not in a line.", "Join them with 3 straight lines."],
           "“3 straight sides that meet at 3 corners make a triangle.”", [{"k": "dots"}, GRID(5, 4), sh("tri")]),
         S(["Give 3 straws. Try to build a square.", "There is a gap: 1 more straw is needed."], ["Draw a square.", "Number its sides: 4."],
           "“A square has 4 sides, so it needs 4 sticks. Joud is wrong.”", [sh("sq")]),
@@ -266,7 +266,7 @@ L["warm4_guides"] = [
         point="Counting back, each number is 1 less: 18, then 17.", ell="Frame: “20, 19, 18, 17.”",
         tier2="Point along a number track from 20.", watch="Writing 19. Response: “Count back past 18.”",
         tools=[{"k": "numbertrack", "from": 20, "to": 17, "hide": [17]}],
-        support=S(["Show 2 full ten frames: 20.", "Take 1 counter off each time: 19, 18, 17."], ["Draw the track 20, 19, 18, ___.", "Hop back 1 box: 17."],
+        support=S(["Show 2 full ten frames: 20.", "Take 1 counter off each time: 19, 18, 17."], ["Draw the track 20, 19, 18, ___.", "Jump back 1 box: 17."],
                   "“Back 1 is 1 less: 17.”", [{"k": "numbertrack", "from": 20, "to": 17, "hide": [17]}, {"k": "tenframe", "count": 17, "frames": 2}])),
     _gd(intro="In this box we count a full ten frame and 5 more.", steps=["A full frame is 10.", "Count on the 5: 11, 12, 13, 14, 15.", "Write 15."],
         point="A full ten frame is 10, so we count on from 10.", ell="Frame: “10 and 5 is 15.”",

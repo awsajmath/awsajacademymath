@@ -131,22 +131,21 @@
   "answer": "The missing part is 60. 3,472 = 3,000 + 400 + 60 + 12."
  },
  "youdo-1": {
-  "goal": "We find: the missing part in 5,263 = 5,000 + 100 + ? + 13.",
+  "goal": "We decide: true or false for each one.",
   "steps": [
-   "5,263 is 5 thousands, 2 hundreds, 6 tens and 3 ones.",
-   "100 uses 1 hundred. Exchange the other for 10 tens: 16 tens.",
-   "13 needs 13 ones. There are only 3.",
-   "Exchange 1 ten for 10 ones.",
-   "16 tens take away 1 ten leaves 15 tens.",
-   "So 5,263 = 5,000 + 100 + 150 + 13."
+   "20 hundreds = 2,000: True.",
+   "32 tens = 320, not 32: False.",
+   "6,000 + 1,500 = 7,500: True.",
+   "So True, False, True."
   ],
-  "why": "We exchange 1 hundred for 10 tens and 1 ten for 10 ones. The whole stays the same.",
+  "why": "Find the value of each side; the same value is True.",
   "say": [
-   "Exchange, then count the tens.",
-   "Now 15 tens.",
-   "The whole stays 5,263."
+   "Find each value.",
+   "Same value is True.",
+   "True, False, True."
   ],
-  "answer": "The missing part is 150. 5,263 = 5,000 + 100 + 150 + 13."
+  "answer": "True. False (32 tens = 320). True.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[10, "10 hundreds", "r"], [10, "10 hundreds", "r"]]]], {"top": "2,000"}], ["eq", "20 hundreds = 2,000"]]}, {"k": "gk", "p": [["bar", [["", [[10, "10 tens", "r"], [10, "10 tens", "r"], [10, "10 tens", "r"], [2, "2", "b"]]]], {"top": "320"}], ["eq", "32 tens = 320"]]}, {"k": "gk", "p": [["bar", [["", [[6000, "6,000", "r"], [1500, "1,500", "b"]]]], {"top": "7,500"}], ["eq", "7,500 = 6,000 + 1,500"]]}, {"k": "tab", "head": ["number sentence", "True or False"], "rows": [["20 hundreds = 2,000", "True"], ["32 tens = 32", "False"], ["7,500 = 6,000 + 1,500", "True"]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing part in 4,136 = 3,000 + ? + 30 + 6.",
@@ -171,7 +170,7 @@
    "2,339 is 2 thousands, 3 hundreds, 3 tens and 9 ones.",
    "19 needs 19 ones. There are only 9.",
    "Exchange 1 ten for 10 ones.",
-   "3 tens take away 1 ten leaves 2 tens.",
+   "3 tens take away 1 ten. How many tens are left?",
    "So 2,339 = 2,000 + 300 + 20 + 19."
   ],
   "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
@@ -181,7 +180,8 @@
    "The whole stays 2,339."
   ],
   "answer": "The missing part is 20. 2,339 = 2,000 + 300 + 20 + 19.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 3, 9]]]}, {"k": "gk", "p": [["bar", [["need", [[19, "19 ones", "y"]]], ["have", [[9, "9 ones", "r"], [10, "?", "e"]]]]]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 3, 9], {"x": [0, 0, 1, 0], "a": [0, 0, 0, 10]}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 2, 19]]]}, {"k": "eq", "rows": ["2,339 = 2,000 + 300 + 20 + 19"]}]
  },
  "youdo-2": {
   "goal": "We find: 1,000 + 1,300 + 40 + 2 = ?",
@@ -228,7 +228,8 @@
    "Circle False."
   ],
   "answer": "False. 50 tens = 500.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 tens = 100"}]]}, [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "100", "names": ["10 tens", "10 tens", "10 tens", "10 tens", "10 tens"]}, {"k": "gk", "p": [["eq", "50 tens = 5 × 100 = 500", 36]]}], [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "100", "names": ["10 tens", "10 tens", "10 tens", "10 tens", "10 tens"]}, {"k": "gk", "p": [["eq", "50 tens = 500, not 5,000", 34], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  },
  "ido-2": {
   "goal": "We find: the value of 20 hundreds.",
@@ -259,7 +260,8 @@
    "3,200 = 3,200.",
    "302 > 32."
   ],
-  "answer": "=, >"
+  "answer": "=, >",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["row", ["opt", ["32 hundreds"], {"z": 32}], ["eq", "{b:=}", 50], ["opt", ["3,200"], {"z": 32}], {"gap": 16}], ["row", ["opt", ["30 tens + 2 ones"], {"z": 32}], ["eq", "{b:>}", 50], ["opt", ["32"], {"z": 32}], {"gap": 16}]]}]
  },
  "youdo-4": {
   "goal": "We decide: which are equal to 4,600?",
@@ -268,7 +270,7 @@
    "4,000 + 600 = 4,600: yes.",
    "3 thousands and 16 hundreds = 3,000 + 1,600 = 4,600: yes.",
    "460 ones = 460: no.",
-   "So circle the first 3 cards."
+   "So circle 46 hundreds, 4,000 + 600, and 3 thousands and 16 hundreds."
   ],
   "why": "Find the value of each card, then match it to 4,600.",
   "say": [
@@ -277,30 +279,33 @@
    "460 ones is 460."
   ],
   "answer": "46 hundreds, 4,000 + 600, 3 thousands and 16 hundreds (460 ones is only 460).",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [{"k": "gk", "p": [["opt", [["46 hundreds", "now"], "4,000 + 600", "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", ["4,000 + 600", "now"], "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[4000, "4,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", "4,000 + 600", ["3 thousands and 16 hundreds", "now"], "460 ones"], {"w": 700}], ["bar", [["", [[3000, "3,000", "r"], [1600, "1,600", "b"]]]], {"top": "4,600"}]]}, 3, {"k": "gk", "p": [["opt", [["46 hundreds", "now"], ["4,000 + 600", "now"], ["3 thousands and 16 hundreds", "now"], ["460 ones", "dim"]], {"w": 700}], ["eq", "46 hundreds = {b:4,600}", 28], ["eq", "4,000 + 600 = {b:4,600}", 28], ["eq", "3,000 + 1,600 = {b:4,600}", 28]]}]
  },
  "youdo-5": {
-  "goal": "We decide: true or false for each one.",
+  "goal": "We find: the missing part in 5,263 = 5,000 + 100 + ? + 13.",
   "steps": [
-   "20 hundreds = 2,000: True.",
-   "32 tens = 320, not 32: False.",
-   "6,000 + 1,500 = 7,500: True.",
-   "So True, False, True."
+   "5,263 is 5 thousands, 2 hundreds, 6 tens and 3 ones.",
+   "100 uses 1 hundred. Exchange the other for 10 tens: 16 tens.",
+   "13 needs 13 ones. There are only 3.",
+   "Exchange 1 ten for 10 ones.",
+   "16 tens take away 1 ten leaves 15 tens.",
+   "So 5,263 = 5,000 + 100 + 150 + 13."
   ],
-  "why": "Find the value of each side; the same value is True.",
+  "why": "We exchange 1 hundred for 10 tens and 1 ten for 10 ones. The whole stays the same.",
   "say": [
-   "Find each value.",
-   "Same value is True.",
-   "True, False, True."
+   "Exchange, then count the tens.",
+   "Now 15 tens.",
+   "The whole stays 5,263."
   ],
-  "answer": "True. False (32 tens = 320). True."
+  "answer": "The missing part is 150. 5,263 = 5,000 + 100 + 150 + 13."
  },
  "youdo-6": {
   "goal": "We find: 2 new ways to partition 3,472.",
   "steps": [
    "Start: 3,472 = 3,000 + 400 + 70 + 2.",
-   "Join 70 and 2: 3,000 + 400 + 72.",
-   "Exchange 1 thousand for 10 hundreds: 2,000 + 1,400 + 72.",
+   "Way 1: join 70 and 2 to make 72.",
+   "Way 2: exchange 1 thousand for 10 hundreds. Now there are 14 hundreds.",
    "So 3,472 = 3,000 + 400 + 72 and 3,472 = 2,000 + 1,400 + 72."
   ],
   "why": "Joining parts or exchanging keeps the whole at 3,472.",
@@ -309,13 +314,14 @@
    "Or exchange 1 thousand.",
    "Both still make 3,472."
   ],
-  "answer": "For example 3,000 + 400 + 72 and 2,000 + 1,400 + 72"
+  "answer": "For example 3,000 + 400 + 72 and 2,000 + 1,400 + 72",
+  "keep": [0, {"k": "gk", "p": [["pw", "3,472", ["3,000", "400", "72"]], ["t", "70 and 2 join: 72"]]}, 2, {"k": "eq", "rows": ["3,472 = 3,000 + 400 + 72", "3,472 = 2,000 + 1,400 + 72"]}]
  },
  "youdo-7": {
   "goal": "We decide: is 5,000 + 1,400 + 20 + 9 = 51,429?",
   "steps": [
    "5,000 + 1,400 = 6,400.",
-   "6,400 + 20 + 9 = 6,429.",
+   "Add the 20 and the 9 to 6,400.",
    "1,400 is 1 thousand and 4 hundreds, not 14 thousands.",
    "So the total is 6,429: Esraa is not right."
   ],
@@ -325,7 +331,8 @@
    "Add: 6,429.",
    "Esraa is not right."
   ],
-  "answer": "5,000 + 1,400 = 6,400. 6,400 + 29 = 6,429. Esraa is not right: 1,400 is 1 thousand and 4 hundreds, so the total is 6,429."
+  "answer": "5,000 + 1,400 = 6,400. 6,400 + 29 = 6,429. Esraa is not right: 1,400 is 1 thousand and 4 hundreds, so the total is 6,429.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[5000, "5,000", "r"], [1000, "1,000", "b"], [400, "400", "b"]], "top": "6,400"}]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6,400"], ["+ 20", "20"], ["+ 9", "9"], ["total", "????"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["1,400", "1,400"]], "hl": ["Th", "H"]}, {"k": "gk", "p": [["eq", "5,000 + 1,400 + 20 + 9", 32], ["eq", "= {r:6,429}"], ["t", "not 51,429"]]}]
  },
  "warm-3": {
   "goal": "We find: 602 − 245 = .",
@@ -345,5 +352,67 @@
    "602 − 245 = 357."
   ],
   "answer": "602 − 245 = 357."
+ },
+ "pre-1": {
+  "goal": "We find: 30 ones = □ tens.",
+  "steps": [
+   "10 ones make 1 ten.",
+   "Count in tens: 10, 20, 30.",
+   "So 30 ones = 3 tens."
+  ],
+  "why": "10, 20, 30 is 3 groups of 10.",
+  "say": [
+   "10 ones is 1 ten.",
+   "10, 20, 30.",
+   "3 tens."
+  ],
+  "answer": "30 ones = 3 tens.",
+  "keep": [{"k": "gk", "p": [["cu", [[10, "r"]]], ["eq", "10 ones = {r:1} ten"]]}, 1, {"k": "gk", "p": [["b10", 0, 3, 0], ["eq", "30 ones = {r:3} tens"]]}]
+ },
+ "warm-2": {
+  "goal": "We find: 3:45 pm in 24-hour time.",
+  "steps": [
+   "pm is after 12 noon.",
+   "Hours: 12 + 3 = 15.",
+   "The minutes stay 45.",
+   "So 3:45 pm is 15:45."
+  ],
+  "why": "The 24-hour clock keeps counting after 12.",
+  "say": [
+   "pm: add 12 to the hour.",
+   "12 + 3 = 15.",
+   "15:45."
+  ],
+  "answer": "3:45 pm is 15:45.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {"12": "noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r", "15": "b"}, "j": [[12, 15, "+3", 1]], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["eq", "12 + 3 = {b:15}", 36]]}, 1, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "3:45 pm"}], ["dig", "15:45"], {"gap": 70}], ["eq", "3:45 pm = {b:15:45}", 36]]}]
+ },
+ "warm-1": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Fold a paper to make a right-angle checker.",
+   "Put its corner on the dot. Turn it until one edge is on one line.",
+   "Look at the other edge. It is exactly on the other line.",
+   "So the angle fits the checker. Yes, it is a right angle."
+  ],
+  "why": "A right angle can be turned. It is still a right angle.",
+  "say": [
+   "The checker fits both lines.",
+   "It is a right angle."
+  ],
+  "answer": "Yes, it is a right angle.",
+  "pic": {
+   "fp": "jzef7",
+   "see": [
+    ["Look at the angle. Put your finger on the dot. The 2 lines meet there.", {"k": "own", "marks": [["ring", 71, 119, 36, 36]]}],
+    ["Fold a paper 2 times to make a square corner. This is a right-angle checker.", {"k": "own", "marks": [["fill", 250, 80, 70, 70, "y"], ["path", "M250 80H320V150H250Z", "n"], ["path", "M250 134H266V150", "k"]], "crop": [-10, 0, 360, 180]}],
+    ["So put the checker's corner on the dot. Turn it to fit one line. Does the other line fit too?", [{"k": "own", "marks": [["fill", 250, 80, 70, 70, "y"], ["path", "M250 80H320V150H250Z", "n"], ["path", "M250 134H266V150", "k"], ["arrow", 244, 152, 104, 140, "o"]], "crop": [-10, 0, 360, 180], "h": 250}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 250, 80, 70, 70, "y"], ["path", "M250 80H320V150H250Z", "n"], ["path", "M250 134H266V150", "k"]], "crop": [-10, 0, 360, 180]},
+    {"k": "own", "marks": [["path", "M89.0 136.6L149.6 101.6L114.6 41.0L54.0 76.0Z", "n"], ["path", "M102.9 128.6L94.9 114.7L81.0 122.7", "k"], ["path", "M89.0 136.6L199.8 72.6", "g"]], "crop": [-10, 0, 360, 180]},
+    {"k": "own", "marks": [["path", "M89.0 136.6L149.6 101.6L114.6 41.0L54.0 76.0Z", "n"], ["path", "M102.9 128.6L94.9 114.7L81.0 122.7", "k"], ["path", "M89.0 136.6L25.0 25.8", "g"]], "crop": [-10, 0, 360, 180]},
+    [{"k": "own", "marks": [["path", "M89.0 136.6L149.6 101.6L114.6 41.0L54.0 76.0Z", "n"], ["path", "M102.9 128.6L94.9 114.7L81.0 122.7", "k"]], "crop": [-10, 0, 360, 180], "h": 250}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]
+   ]
+  }
  }
 }

@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Estimate with money (US: dollars & cents)",
+  "subtitle": "Estimate with money (riyals and dirhams)",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -21,18 +21,18 @@
   {
    "id": "G3_Estimate_with_money-exit-1",
    "n": 1,
-   "prompt": "Round QR 6 and 55 dh to the nearest riyal.",
+   "prompt": "Round QR 7 and 80 dh to the nearest riyal.",
    "kind": "text",
    "answer_line": "about QR ___",
-   "read_aloud": "Say: \"Round QR 6 and 55 dh to the nearest riyal.\"",
+   "read_aloud": "Say: \"Round QR 7 and 80 dh to the nearest riyal.\"",
    "ccss": "3.NBT.A.1, 4.MD.A.2",
    "source_lesson": {
-    "title": "Estimate with money (US: dollars & cents)",
+    "title": "Estimate with money (riyals and dirhams)",
     "url": "lessons/g3-estimate-with-money-us-dollars-cents/",
     "problem": "Exit 1"
    },
-   "answer": "QR 7",
-   "answer_full": "QR 7",
+   "answer": "QR 8",
+   "answer_full": "QR 8",
    "work": "<p class=\"frame\">about QR <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem we round.",
@@ -49,7 +49,7 @@
    "read_aloud": "Say: \"Estimate: QR 4 and 85 dh + QR 2 and 70 dh. Round to the nearest riyal.\"",
    "ccss": "3.NBT.A.1, 4.MD.A.2",
    "source_lesson": {
-    "title": "Estimate with money (US: dollars & cents)",
+    "title": "Estimate with money (riyals and dirhams)",
     "url": "lessons/g3-estimate-with-money-us-dollars-cents/",
     "problem": "Exit 2"
    },

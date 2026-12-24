@@ -1,0 +1,677 @@
+{
+ "format": "awsaj-fluency-ccss/1",
+ "grade": "G1",
+ "about": "Grade 1 Number Fluency ladder, Common Core order (Tim 20 Dec, option B: core facts first + topic of the week strip). Levels hold only Grade 1 fluency facts (1.OA.C.6 add and subtract within 10, then within 20 with make 10; 1.NBT tens and ones, compare, count to 120, 10 more and 10 less, add and subtract 10s) in the order our Grade 1 calendar teaches them, plus a little Kindergarten review (within 5). No times tables (Grade 3). Built by lessons/_kit/build_nf_ccss.py.",
+ "pace": "Standard",
+ "weeks": 38,
+ "weeks_per_level": 2,
+ "per_level": 40,
+ "per_level_support": 24,
+ "skills": {
+  "G1-c-r5": {
+   "name": "Add and subtract within 5 (review)",
+   "ccss": "K.OA.A.5",
+   "strand": "addsub",
+   "gen": {
+    "kind": "addsub",
+    "max": 5,
+    "ops": [
+     "+",
+     "−"
+    ]
+   },
+   "review": true
+  },
+  "G1-c-tens": {
+   "name": "Tens and ones (to 100)",
+   "ccss": "1.NBT.B.2",
+   "strand": "pv",
+   "gen": {
+    "kind": "tensones"
+   },
+   "lessons": [
+    "g1-recognise-tens-and-ones",
+    "g1-partition-numbers-to-100"
+   ]
+  },
+  "G1-c-cmp": {
+   "name": "Compare numbers to 100 (<, >, =)",
+   "ccss": "1.NBT.B.3",
+   "strand": "pv",
+   "gen": {
+    "kind": "cmp",
+    "lo": 10,
+    "hi": 99
+   },
+   "lessons": [
+    "g1-compare-numbers"
+   ]
+  },
+  "G1-c-c120": {
+   "name": "Count to 120",
+   "ccss": "1.NBT.A.1",
+   "strand": "count",
+   "gen": {
+    "kind": "countseq",
+    "lo": 85,
+    "hi": 120,
+    "both": true
+   },
+   "lessons": [
+    "g1-count-on-to-120"
+   ]
+  },
+  "G1-c-10ml": {
+   "name": "10 more, 10 less",
+   "ccss": "1.NBT.C.5",
+   "strand": "pv",
+   "gen": {
+    "kind": "moreless",
+    "lo": 1,
+    "hi": 99,
+    "by": 10,
+    "step": 3
+   },
+   "lessons": [
+    "g1-10-more-10-less"
+   ]
+  },
+  "G1-c-t10s": {
+   "name": "Add and subtract 10s",
+   "ccss": "1.NBT.C.4, 1.NBT.C.6",
+   "strand": "addsub",
+   "gen": {
+    "kind": "tensas"
+   },
+   "lessons": [
+    "g1-add-and-subtract-10s"
+   ]
+  },
+  "G1-c-as10": {
+   "name": "Add and subtract within 10",
+   "ccss": "1.OA.C.6",
+   "strand": "addsub",
+   "gen": {
+    "kind": "addsub",
+    "max": 10,
+    "ops": [
+     "+",
+     "−"
+    ]
+   },
+   "lessons": [
+    "g1-mixed-addition-and-subtraction"
+   ]
+  },
+  "G1-c-make10": {
+   "name": "Make 10 (7 + □ = 10)",
+   "ccss": "1.OA.C.6",
+   "strand": "addsub",
+   "gen": {
+    "kind": "make",
+    "total": 10
+   },
+   "lessons": [
+    "g1-bonds-to-10"
+   ]
+  },
+  "G1-c-add20": {
+   "name": "Make 10 to add (8 + 5)",
+   "ccss": "1.OA.C.6",
+   "strand": "addsub",
+   "gen": {
+    "kind": "add20"
+   },
+   "lessons": [
+    "g1-add-by-making-10"
+   ]
+  },
+  "G1-c-sub20": {
+   "name": "Subtract across 10 (13 − 5)",
+   "ccss": "1.OA.C.6",
+   "strand": "addsub",
+   "gen": {
+    "kind": "sub20"
+   },
+   "lessons": [
+    "g1-subtract-across-10"
+   ]
+  },
+  "G1-c-miss": {
+   "name": "Missing numbers (□ + 5 = 12)",
+   "ccss": "1.OA.D.8",
+   "strand": "addsub",
+   "gen": {
+    "kind": "miss20"
+   },
+   "lessons": [
+    "g1-missing-number-problems"
+   ]
+  },
+  "G1-c-as20": {
+   "name": "Add and subtract within 20",
+   "ccss": "1.OA.C.6",
+   "strand": "addsub",
+   "gen": {
+    "kind": "addsub20"
+   },
+   "lessons": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ]
+  },
+  "G1-c-dbl": {
+   "name": "Doubles and near doubles (to 20)",
+   "ccss": "1.OA.C.6",
+   "strand": "addsub",
+   "gen": {
+    "kind": "dbl20"
+   },
+   "lessons": [
+    "g1-doubling-and-halving"
+   ]
+  }
+ },
+ "levels": [
+  {
+   "mix": {
+    "G1-c-tens": 26,
+    "G1-c-r5": 14
+   },
+   "new": [
+    "G1-c-tens"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-cmp": 24,
+    "G1-c-tens": 8,
+    "G1-c-r5": 8
+   },
+   "new": [
+    "G1-c-cmp"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-c120": 24,
+    "G1-c-cmp": 6,
+    "G1-c-tens": 6,
+    "G1-c-r5": 4
+   },
+   "new": [
+    "G1-c-c120"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-10ml": 24,
+    "G1-c-c120": 6,
+    "G1-c-tens": 6,
+    "G1-c-r5": 4
+   },
+   "new": [
+    "G1-c-10ml"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-t10s": 24,
+    "G1-c-10ml": 8,
+    "G1-c-c120": 4,
+    "G1-c-cmp": 4
+   },
+   "new": [
+    "G1-c-t10s"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-as10": 26,
+    "G1-c-t10s": 6,
+    "G1-c-10ml": 4,
+    "G1-c-tens": 4
+   },
+   "new": [
+    "G1-c-as10"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-as10": 20,
+    "G1-c-t10s": 8,
+    "G1-c-10ml": 6,
+    "G1-c-cmp": 6
+   },
+   "name": "Practice: add and subtract within 10"
+  },
+  {
+   "mix": {
+    "G1-c-10ml": 12,
+    "G1-c-t10s": 12,
+    "G1-c-tens": 6,
+    "G1-c-as10": 10
+   },
+   "name": "Practice: 10 more, 10 less and 10s"
+  },
+  {
+   "mix": {
+    "G1-c-c120": 12,
+    "G1-c-cmp": 12,
+    "G1-c-as10": 16
+   },
+   "name": "Practice: count to 120 and compare"
+  },
+  {
+   "mix": {
+    "G1-c-make10": 20,
+    "G1-c-as10": 14,
+    "G1-c-t10s": 6
+   },
+   "new": [
+    "G1-c-make10"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-add20": 24,
+    "G1-c-make10": 8,
+    "G1-c-as10": 8
+   },
+   "new": [
+    "G1-c-add20"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-sub20": 24,
+    "G1-c-add20": 8,
+    "G1-c-make10": 4,
+    "G1-c-as10": 4
+   },
+   "new": [
+    "G1-c-sub20"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-miss": 22,
+    "G1-c-sub20": 8,
+    "G1-c-add20": 6,
+    "G1-c-as10": 4
+   },
+   "new": [
+    "G1-c-miss"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-as20": 24,
+    "G1-c-miss": 8,
+    "G1-c-10ml": 4,
+    "G1-c-t10s": 4
+   },
+   "new": [
+    "G1-c-as20"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-t10s": 16,
+    "G1-c-10ml": 10,
+    "G1-c-as20": 10,
+    "G1-c-tens": 4
+   },
+   "name": "Practice: add and subtract 10s"
+  },
+  {
+   "mix": {
+    "G1-c-dbl": 22,
+    "G1-c-as20": 10,
+    "G1-c-miss": 8
+   },
+   "new": [
+    "G1-c-dbl"
+   ]
+  },
+  {
+   "mix": {
+    "G1-c-as10": 18,
+    "G1-c-make10": 12,
+    "G1-c-dbl": 4,
+    "G1-c-add20": 6
+   },
+   "name": "Review: within 10 and make 10"
+  },
+  {
+   "mix": {
+    "G1-c-as20": 12,
+    "G1-c-as10": 8,
+    "G1-c-miss": 6,
+    "G1-c-t10s": 6,
+    "G1-c-10ml": 4,
+    "G1-c-cmp": 4
+   },
+   "name": "Whole year mix"
+  }
+ ],
+ "topic_skills": {
+  "G1-w-b100": {
+   "name": "Bonds to 100 with 10s (30 + □ = 100)",
+   "ccss": "1.NBT.C.4",
+   "strand": "addsub",
+   "gen": {
+    "kind": "t_b100"
+   }
+  },
+  "G1-w-2d1d": {
+   "name": "Add a 1-digit number (34 + 5)",
+   "ccss": "1.NBT.C.4",
+   "strand": "addsub",
+   "gen": {
+    "kind": "t_2d1d"
+   }
+  },
+  "G1-w-shape": {
+   "name": "Shapes: sides, corners, faces and vertices",
+   "ccss": "1.G.A.1",
+   "strand": "pv",
+   "gen": {
+    "kind": "t_shape",
+    "shapes": [
+     "triangle",
+     "square",
+     "rectangle",
+     "circle",
+     "pentagon",
+     "hexagon"
+    ],
+    "solids": [
+     "cube",
+     "cuboid",
+     "square-based pyramid",
+     "triangular prism"
+    ]
+   }
+  },
+  "G1-w-half": {
+   "name": "Halves and quarters",
+   "ccss": "1.G.A.3",
+   "strand": "fdp",
+   "gen": {
+    "kind": "t_halves"
+   }
+  },
+  "G1-w-add3": {
+   "name": "Add three numbers",
+   "ccss": "1.OA.A.2",
+   "strand": "addsub",
+   "gen": {
+    "kind": "t_add3"
+   }
+  },
+  "G1-w-cmps": {
+   "name": "Compare number sentences (<, >, =)",
+   "ccss": "1.OA.D.7",
+   "strand": "addsub",
+   "gen": {
+    "kind": "t_cmpsent"
+   }
+  }
+ },
+ "topics": [
+  {
+   "weeks": [
+    1,
+    1
+   ],
+   "name": "Value of a digit",
+   "ccss": "1.NBT.B.2",
+   "skills": [
+    "G1-x-digit"
+   ]
+  },
+  {
+   "weeks": [
+    2,
+    2
+   ],
+   "name": "Number words",
+   "ccss": "1.NBT.A.1",
+   "skills": [
+    "G1-x-words"
+   ]
+  },
+  {
+   "weeks": [
+    3,
+    3
+   ],
+   "name": "Value of a digit",
+   "ccss": "1.NBT.B.2",
+   "skills": [
+    "G1-x-digit"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    4,
+    4
+   ],
+   "name": "Put in order",
+   "ccss": "1.NBT.B.3",
+   "skills": [
+    "G1-x-order"
+   ]
+  },
+  {
+   "weeks": [
+    5,
+    5
+   ],
+   "name": "Number words",
+   "ccss": "1.NBT.A.1",
+   "skills": [
+    "G1-x-words"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    6,
+    6
+   ],
+   "name": "Bonds to 100 with 10s",
+   "ccss": "1.NBT.C.4",
+   "skills": [
+    "G1-w-b100"
+   ]
+  },
+  {
+   "weeks": [
+    7,
+    8
+   ],
+   "name": "Add a 1-digit number (34 + 5)",
+   "ccss": "1.NBT.C.4",
+   "skills": [
+    "G1-w-2d1d"
+   ]
+  },
+  {
+   "weeks": [
+    9,
+    11
+   ],
+   "name": "Shapes: sides, corners, faces and vertices",
+   "ccss": "1.G.A.1",
+   "skills": [
+    "G1-w-shape"
+   ]
+  },
+  {
+   "weeks": [
+    12,
+    14
+   ],
+   "name": "Halves and quarters",
+   "ccss": "1.G.A.3",
+   "skills": [
+    "G1-w-half"
+   ]
+  },
+  {
+   "weeks": [
+    15,
+    15
+   ],
+   "name": "Put in order",
+   "ccss": "1.NBT.B.3",
+   "skills": [
+    "G1-x-order"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    16,
+    17
+   ],
+   "name": "Tell the time: o'clock and half past",
+   "ccss": "1.MD.B.3",
+   "skills": [
+    "G1-x-clock"
+   ]
+  },
+  {
+   "weeks": [
+    18,
+    22
+   ],
+   "name": "Add three numbers",
+   "ccss": "1.OA.A.2",
+   "skills": [
+    "G1-w-add3"
+   ]
+  },
+  {
+   "weeks": [
+    23,
+    25
+   ],
+   "name": "Compare number sentences",
+   "ccss": "1.OA.D.7",
+   "skills": [
+    "G1-w-cmps"
+   ]
+  },
+  {
+   "weeks": [
+    26,
+    26
+   ],
+   "name": "Tell the time: o'clock and half past",
+   "ccss": "1.MD.B.3",
+   "skills": [
+    "G1-x-clock"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    27,
+    28
+   ],
+   "name": "Value of a digit",
+   "ccss": "1.NBT.B.2",
+   "skills": [
+    "G1-x-digit"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    29,
+    29
+   ],
+   "name": "Bonds to 100 with 10s",
+   "ccss": "1.NBT.C.4",
+   "skills": [
+    "G1-w-b100"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    30,
+    30
+   ],
+   "name": "Compare number sentences",
+   "ccss": "1.OA.D.7",
+   "skills": [
+    "G1-w-cmps"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    31,
+    33
+   ],
+   "name": "Halves and quarters",
+   "ccss": "1.G.A.3",
+   "skills": [
+    "G1-w-half"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    34,
+    35
+   ],
+   "name": "Add a 1-digit number (34 + 5)",
+   "ccss": "1.NBT.C.4",
+   "skills": [
+    "G1-w-2d1d"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    36,
+    36
+   ],
+   "name": "Shapes: sides, corners, faces and vertices",
+   "ccss": "1.G.A.1",
+   "skills": [
+    "G1-w-shape"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    37,
+    37
+   ],
+   "name": "Add three numbers",
+   "ccss": "1.OA.A.2",
+   "skills": [
+    "G1-w-add3"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    38,
+    38
+   ],
+   "name": "Number words",
+   "ccss": "1.NBT.A.1",
+   "skills": [
+    "G1-x-words"
+   ],
+   "review": true
+  }
+ ]
+}

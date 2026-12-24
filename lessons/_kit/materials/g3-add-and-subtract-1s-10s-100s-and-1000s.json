@@ -7,9 +7,7 @@
   "pv_counters",
   "counters",
   "pv_chart",
-  "coins_notes",
-  "number_line",
-  "paper_to_fold"
+  "number_line"
  ],
  "materials": [
   {
@@ -24,32 +22,38 @@
    "used_in": "lesson",
    "example": "Put 2 more thousand counters in the thousands.",
    "sources": [
-    "I Do (slide 8)",
-    "We Do (slide 11)",
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Take 36 counters.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 2",
-    "Check 5",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 14 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange any 10 counters in a place for 1 of the next place.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 10)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "You Do (slide 20)",
+    "... 1 more"
    ]
   },
   {
@@ -68,21 +72,6 @@
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make QR 1,342 with play notes or counters.",
-   "sources": [
-    "You Do (slide 21)"
-   ]
-  },
-  {
    "id": "number_line",
    "item": "Number line",
    "amount": "1 line per student (11 for the class with the teacher set)",
@@ -92,25 +81,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Walk a floor number line from 400 to 500.",
+   "example": "Put a counter on 462 on your desk number line, 400 to 500.",
    "sources": [
     "Warm-up 4",
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "2 pieces per student (22 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Fold 2 same paper strips: one into 5 parts, one into 8 parts.",
-   "sources": [
-    "Warm-up 3"
    ]
   }
  ],

@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>The whole and a part swapped:</b> “The whole goes on top. The parts add up to the whole.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base-10 blocks and a part-whole mat on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: standard partition, part-whole model, addition. Leave the ★★★ problems until standard partitioning is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>518 = 500 + 10 + 8. Shows: partitions into values and writes the addition.</li><li>300. Shows: reads value from the place.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>518 = 500 + 10 + 8. Shows: partitions into values and writes the addition.</li></ul>
 <h4>Show call</h4><p>Show 538 = 500 + 3 + 8 in a part-whole model. “Is this correct? How do you know?” (False: the 3 is worth 30.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ hundreds, ___ tens and ___ ones.” “The ___ is worth ___.” “___ = ___ + ___ + ___.”</p><h4>Support</h4><p>Base-10 blocks, place value counters and a part-whole mat.</p>""",
@@ -145,7 +145,7 @@ for p, g in zip(L["wedo"], [
         ell="Forced choice first: “6 or 60?”", tier2="Put 462 in a place value chart. Point to the 6.", watch="Circling 6. Response: “Which place? Tens. 6 tens is 60.”"),
     _gd(intro="In this problem we find a missing part.", steps=["738: the 3 is in the tens.", "Write 30.", "Check: 700 + 30 + 8 = 738."], tools=[PV(738)],
         point="Missing part by value.", say="“What is the 3 worth?”", student="“The 3 is worth 30.”", ell="Read each sentence aloud.", tier2="Use place value arrow cards: 700, 30, 8.",
-        watch="Writing 3 and 5. Response: “Check: does 700 + 3 + 8 make 738?”"),
+        watch="Writing 3. Response: “Check: does 700 + 3 + 8 make 738?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we fill the part-whole model for 157.", steps=["The 5 is worth 50.", "The 7 is worth 7.", "Write 50 and 7."], tools=[{"k": "partwhole", "whole": 157, "parts": [100, "?", "?"]}],
@@ -159,7 +159,7 @@ for p, g in zip(L["youdo"], [
         watch="Writing 3 + 4. Response: “Count the rods in 10s.”"),
     _gd(intro="In this problem we find a missing part.", steps=["673: the 7 is in the tens.", "The 7 is worth 70.", "Write 70."], tools=[PV(673)],
         point="★★ Missing part by value.", tell="“Check: do the parts make the whole?”", ell="Read each sentence aloud.", tier2="Use arrow cards.",
-        watch="Writing 3 and 7. Response: “Which place is it in?”"),
+        watch="Writing 7. Response: “Which place is it in?”"),
     _gd(intro="In this problem 206 has no tens.", steps=["The 2 is worth 200.", "0 tens: no part.", "The 6 is worth 6.", "Write 206 = 200 + 6."], tools=[PV(206)],
         point="★★ A 0 keeps the place.", tell="“There are 0 tens. Only 2 parts.”", ell="Frame: “There are 0 tens.”", tier2="Build it: 2 flats, 6 cubes.",
         watch="Writing 20 + 6. Response: “The 2 is in the hundreds place.”"),
@@ -255,9 +255,9 @@ L["warm4_guides"] = [
         tier2="Use a double ten frame.", watch="Writing 12. Response: “Count on 6 from 7.”", tools=[{"k": "tenframe", "count": 7, "count2": 6, "frames": 2}],
         support=_S(["Put 7 counters in a ten frame and 6 in another.", "Move 3 to fill the first frame: 10 and 3. 13."], ["Number line 0 to 20: jump 7 to 10, then 10 to 13."], "“Make 10 first.”",
                    [{"k": "tenframe", "count": 7, "count2": 6, "frames": 2}])),
-    _gd(intro="Box 2: we read the clock.", steps=["The minute hand is on 6.", "That is half way round: half past.", "The hour hand is past 3: half past 3."], point="When the minute hand is on 6 it has gone half way round, so it is half past the hour.",
+    _gd(intro="Box 2: we read the clock.", steps=["The minute hand is on 6.", "That is half way around: half past.", "The hour hand is past 3: half past 3."], point="When the minute hand is on 6 it has gone half way around, so it is half past the hour.",
         ell="Frame: “It is half past ___.”", tier2="Use a geared clock.", watch="Choosing 3 o’clock. Response: “Where is the long hand?”", tools=[{"k": "clock", "time": "3:30"}],
-        support=_S(["Set a clock to 3:00.", "Turn the minute hand half way round to 6: half past 3."], ["Draw a clock. Shade half of it from 12 to 6."], "“Half way round is half past.”", [{"k": "clock", "time": "3:30"}])),
+        support=_S(["Set a clock to 3:00.", "Turn the minute hand half way around to 6: half past 3."], ["Draw a clock. Shade half of it from 12 to 6."], "“Half way around is half past.”", [{"k": "clock", "time": "3:30"}])),
     _gd(intro="Box 3: we count dirhams.", steps=["25.", "35.", "40."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dirhams.”",
         tier2="Use play coins.", watch="Writing 3. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 5]}],
         support=_S(["Lay out play coins 25, 10, 5.", "Count on: 25, 35, 40."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [25, 10, 5]}])),

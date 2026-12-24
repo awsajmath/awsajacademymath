@@ -5,7 +5,9 @@
      true or false), assistant pre-teach; More practice (Twinkl search, MW4K sheets, IXL); For me (PD videos, standards).
    The data is one small file per lesson, lessons/player/res/<slug>.json, made by lessons/_kit/build_lesson_res.js from
    the pacing page's own data, so both places list the same files. It is fetched the first time the button is pressed.
-   Every link opens in a new tab. Loaded by nav.js. */
+   IXL skills and MW4K sheets are big picture tiles, 3 across (Tim, 23 Dec, look A): our own example of each IXL skill
+   (home/ixlpics.js, never a picture of IXL's), and the sheet's first page, live from Google Drive.
+   Every link opens in a new tab, except the MW4K sheets: they open in this player (lessons/sheet/). Loaded by nav.js. */
 (function () {
   'use strict';
   if (window.AwsajRes) return;
@@ -25,7 +27,7 @@ html.aplus #aphdr #apRes{color:#1f4e8c;border-color:#1f4e8c}html.aplus #aphdr #a
 /* the Stations timer chip grows when it runs: Resources shows its paperclip only, so the lesson title still fits */
 html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes{min-width:56px;padding-left:10px;padding-right:10px}
 #navbar:has(#stChip:not([data-st=off])) .nb-res .rl{display:none}
-#navResBox{position:fixed;top:62px;right:16px;width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 150px);overflow:auto;z-index:9700;
+#navResBox{position:fixed;top:62px;right:16px;width:min(880px,calc(100vw - 24px));max-height:calc(100vh - 150px);overflow:auto;z-index:9700;
  background:#fff;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none;font:16px Lexend,'Segoe UI',sans-serif;color:#1a1614}
 #navResBox.open{display:block}
 #navResBox .rh{position:sticky;top:0;display:flex;align-items:center;gap:10px;background:#1c1a18;color:#fff;padding:14px 16px;font-weight:800;font-size:20px;border-radius:16px 16px 0 0}
@@ -37,14 +39,29 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.a
 #navResBox .ra:hover{border-color:#1f4e8c;background:#eef4fc}#navResBox .ra.star{background:#1565C0;border-color:#1565C0;color:#fff}
 #navResBox .ra small{font-weight:500;color:#6b6157;font-size:12.5px}
 #navResBox .rnote{border:2px dashed #cfd6e3;border-radius:10px;padding:8px 10px;font-size:14px;color:#4a4038;margin-top:8px}
-#navResBox .rws{display:none;margin-top:8px;flex-direction:column;gap:5px}#navResBox .rws.on{display:flex}
-#navResBox .rws a{font-size:14px;color:#1B5E20;text-decoration:none;border-left:4px solid #2E7D32;padding:4px 8px;background:#f1f8f1;border-radius:4px}
-#navResBox .rws .wl{font-size:12px;font-weight:800;color:#2E7D32;letter-spacing:.06em;margin-top:4px}`;
+#navResBox .px-g{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:640px){#navResBox .px-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#navResBox .rall{margin-top:8px;min-height:44px;border:2px solid #cfd6e3;background:#fff;color:#1a1614;border-radius:10px;padding:6px 14px;font:700 15px Lexend,'Segoe UI',sans-serif;cursor:pointer}#navResBox .rall:hover{border-color:#1f4e8c}`;
   const GROUPS = [['teach', 'White Rose: teach the lesson', '#1565C0'], ['practise', 'White Rose: pupil practice', '#00838F'], ['ta', 'Assistant pre-teach', '#6A1B9A'], ['extra', 'White Rose: extra', '#8A7F6D']];
   // shorter, plain names for the White Rose chips
   const NICE = { '▶ VIDEO': '▶ Video', GUIDE: '★ Guide', SLIDES: 'Slides', PPT: 'PPT', LESSON: 'Lesson', SHEET: 'Sheet', DISPLAY: 'Display', ANSWERS: 'Answers', 'T/F': 'True or false', 'PRE-TEACH': 'Pre-teach', 'TA SHEET': 'TA sheet', 'TA ANS': 'TA answers' };
   const nice = l => NICE[l] || (l.charAt(0) + l.slice(1).toLowerCase());
   const a = (u, label, title, cls) => `<a class="ra${cls ? ' ' + cls : ''}" href="${esc(u)}" target="_blank" rel="noopener noreferrer" title="${esc(title || '')}">${label}</a>`;
+
+  // an MW4K sheet opens in the player (lessons/sheet/), so the pens and tools work on it; Back returns to this slide (Tim, 23 Dec)
+  const sheetUrl = s => { const i = (/\/d\/([^/?#]+)/.exec(s.u) || [])[1]; return i ? DIR + '../sheet/?' + new URLSearchParams({ id: i, t: s.n, g: s.g || '', from: slug }) : s.u; };
+
+  const thumb = s => { const i = (/\/d\/([^/?#]+)/.exec(s.u) || [])[1]; return i ? `https://drive.google.com/thumbnail?id=${i}&sz=w700` : ''; };
+  // the IXL skills of this lesson: [[key, [{n, u, g}]]], this skill first (home/ixl_links.json; the lesson's own file when it is not there)
+  let X = null;
+  function ixlOf(e) {
+    const l = X && X.l[slug], own = (e.ixl || []).filter(x => !/^Search IXL/.test(x.n));
+    if (!l) return own.length ? [['c', own]] : [];
+    return ['c', 'r', 'p'].map(k => [k, (l[k] || []).map(([g, i]) => { const q = (X.s[g] || [])[i]; return q && { n: q[0], u: `https://www.ixl.com/math/${X.g[g]}/${q[1]}`, g }; }).filter(Boolean)]).filter(x => x[1].length);
+  }
+  const KIND = { c: ['this skill', '#2E7D32'], r: ['related skills', '#B26A00'], p: ['skills before this one', '#6A1B9A'] };
+  // one group of tiles: the first 3, then "Show all"
+  const tiles = (head, k, xs, one) => `<div class="rg"><div class="rt" style="color:${KIND[k][1]}">${head}: ${KIND[k][0]} (${xs.length})</div><div class="px-g">${xs.map((x, i) => one(x, i > 2)).join('')}</div>` +
+    (xs.length > 3 ? `<button type="button" class="rall" data-all="${xs.length}">Show all ${xs.length}</button>` : '') + '</div>';
 
   function html(e) {
     let h = '';
@@ -54,12 +71,14 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.a
       h += `<div class="rg"><div class="rt" style="color:${c}">${t}</div><div class="rs">${xs.map(f => a(f.u, esc(nice(f.l)), f.n, f.s ? 'star' : '')).join('')}</div></div>`; });
     if ((e.own || []).length) h += `<div class="rg"><div class="rt" style="color:#1565C0">This lesson's own files</div><div class="rs">${e.own.map(f => a(f.u, esc(f.l), f.n, f.s ? 'star' : '')).join('')}</div></div>`;
     if (!(e.wr || []).length && !(e.own || []).length) h += `<div class="rnote">White Rose has no file for this lesson (it is a CCSS lesson made for this site). Use the practice links below.</div>`;
-    const ws = e.ws || {}, nws = (ws.c || []).length + (ws.p || []).length;
+    const ws = e.ws || {}, P = window.AwsajIxlPics, xl = P ? ixlOf(e) : [], srch = (e.ixl || []).filter(x => !P || (!xl.length && /^Search IXL/.test(x.n))).slice(0, 3);
     h += `<div class="rg"><div class="rt" style="color:#2E7D32">More practice</div><div class="rs">` +
       a(e.tw, 'Twinkl', 'Search Twinkl for this lesson topic (school sign-in)') +
-      (nws ? `<button type="button" class="ra" data-ws>MW4K sheets <small>(${nws})</small></button>` : '') +
-      (e.ixl || []).slice(0, 3).map(x => a(x.u, 'IXL <small>' + esc(x.n.replace(/^Search IXL: /, 'search')) + '</small>', x.n)).join('') + `</div>` +
-      (nws ? `<div class="rws">${[['c', 'This skill'], ['p', 'Skills before this one']].map(([k, t]) => (ws[k] || []).length ? `<div class="wl">${t.toUpperCase()}</div>` + ws[k].map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${esc(s.n)}</a>`).join('') : '').join('')}</div>` : '') + `</div>`;
+      srch.map(x => a(x.u, 'IXL <small>' + esc(x.n.replace(/^Search IXL: /, 'search')) + '</small>', x.n)).join('') + `</div></div>`;
+    xl.forEach(([k, xs]) => { h += tiles('IXL', k, xs, (x, hidden) => P.tile({ u: x.u, n: x.n, g: x.g, hidden, tip: 'IXL: ' + x.n + ' (school sign-in)' })); });
+    ['c', 'r', 'p'].forEach(k => { const xs = ws[k] || []; if (!xs.length) return;
+      h += P ? tiles('MW4K sheets', k, xs, (s, hidden) => P.tile({ u: sheetUrl(s), p: thumb(s), n: s.n, g: s.g, hidden, here: 1 }))
+        : `<div class="rg"><div class="rt" style="color:${KIND[k][1]}">MW4K sheets: ${KIND[k][0]}</div><div class="rs">${xs.map(s => `<a class="ra" href="${esc(sheetUrl(s))}">${esc(s.n)}</a>`).join('')}</div></div>`; });
     const pd = e.pd || [], std = e.std || [];
     if (pd.length || std.length) h += `<div class="rg"><div class="rt" style="color:#8A7F6D">For me</div><div class="rs">` +
       pd.map(p => a(p.u, '▶ ' + esc(p.l.charAt(0) + p.l.slice(1).toLowerCase()), p.n)).join('') +
@@ -70,8 +89,12 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.a
   let data = null, box, btn;
   function load() {
     if (data) return Promise.resolve(data);
-    return fetch(DIR + 'res/' + encodeURIComponent(slug) + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => (data = d));
+    return fetch(DIR + 'res/' + encodeURIComponent(slug) + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => Promise.all([pics(), links()]).then(() => (data = d)));
   }
+  // the drawings and the IXL list, the first time the panel opens
+  const HOME = DIR + '../../home/';
+  const links = () => fetch(HOME + 'ixl_links.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => { X = d; });
+  const pics = () => (window.AwsajIxlPics ? Promise.resolve() : new Promise(ok => { const s = document.createElement('script'); s.src = HOME + 'ixlpics.js'; s.onload = s.onerror = ok; document.head.appendChild(s); })).then(() => window.AwsajIxlPics && window.AwsajIxlPics.load());
   function close() { if (box) box.classList.remove('open'); document.querySelectorAll('.res-btn').forEach(b => b.classList.remove('on')); }
   function open() {
     box.innerHTML = `<div class="rh">${LU('paperclip')} Resources for this lesson<button type="button" class="rx" aria-label="Close">✕</button></div><div class="rb"><div class="rsub">Loading…</div></div>`;
@@ -80,7 +103,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.a
     load().then(d => {
       const b = box.querySelector('.rb'); if (!b) return;
       b.innerHTML = d ? html(d) : '<div class="rnote">No resources were found for this lesson.</div>';
-      const w = b.querySelector('[data-ws]'); if (w) w.onclick = () => b.querySelector('.rws').classList.toggle('on');
+b.onclick = ev => { const w = ev.target.closest('[data-all]'); if (!w) return; const on = w.classList.toggle('on');
+        w.parentNode.querySelectorAll('.px-t').forEach((t, i) => { t.hidden = !on && i > 2; }); w.textContent = on ? 'Show fewer' : 'Show all ' + w.dataset.all; };
     });
   }
   let bound = false;

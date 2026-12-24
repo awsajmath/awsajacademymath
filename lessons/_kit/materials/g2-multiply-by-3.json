@@ -5,13 +5,12 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
-  "base10_rods",
-  "base10_units",
   "cubes",
   "number_line",
-  "number_track",
   "plates",
   "base10_flats",
+  "base10_rods",
+  "base10_units",
   "clock"
  ],
  "materials": [
@@ -27,48 +26,15 @@
    "used_in": "lesson",
    "example": "Put 3 counters on each of 8 plates.",
    "sources": [
-    "Check 6",
+    "Check 5",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 14)",
-    "You Do (slide 15)",
-    "... 8 more"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Lay out 5 ten rods.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 2",
-    "I Do (slide 9)"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Lay 3 rods of 3 cubes in a bar.",
-   "sources": [
-    "Warm-up 2",
-    "I Do (slide 9)"
+    "We Do (slide 13)",
+    "... 12 more"
    ]
   },
   {
@@ -81,12 +47,13 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build towers of 3 cubes.",
+   "example": "Build a tower of 3 cubes for each plate on the slide.",
    "sources": [
-    "Check 5",
-    "Check 7",
+    "You Do (slide 14)",
     "You Do (slide 16)",
+    "1 · ★",
     "3 · ★★",
+    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },
@@ -100,25 +67,16 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Counters, cubes and a 0 to 30 number line on the tables.",
+   "example": "Move a counter 3 jumps of 3 on your desk number line: 9.",
    "sources": [
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "number_track",
-   "item": "Number track",
-   "amount": "1 track per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Jump a counter along a number track in 3s.",
-   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 12)",
     "You Do (slide 15)",
-    "2 · ★"
+    "2 · ★",
+    "You Do (slide 20)",
+    "You Do (slide 22)",
+    "You Do (slide 25)",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -133,14 +91,15 @@
    "used_in": "lesson",
    "example": "Put 3 counters on each of 8 plates.",
    "sources": [
+    "Check 5",
     "Check 6",
+    "Check 7",
     "I Do (slide 8)",
     "We Do (slide 10)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
     "1 · ★",
-    "Exit 1",
-    "You Do (slide 21)",
-    "You Do (slide 23)"
+    "... 4 more"
    ]
   },
   {
@@ -150,6 +109,37 @@
    "per": "student",
    "per_amount": 2,
    "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 1 flat, 4 rods, 9 cubes.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay out 5 ten rods.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",

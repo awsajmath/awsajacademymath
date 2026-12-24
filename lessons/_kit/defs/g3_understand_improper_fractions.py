@@ -13,7 +13,7 @@ import svg
 
 def dnl(d=4, hi=2, w=560, fs=30, hit=5, gap=130):
     """A double number line: two separate lines, the same length, one above the other, lined up at every point.
-    Top line: wholes and mixed numbers (0, 1, 1 1/4, 2). Bottom line: the fractions in d-ths (0/4 ... 8/4).
+    Top line: wholes (0, 1, 2) and a ? at the point to find. Bottom line: the fractions in d-ths (0/4 ... 8/4).
     Dashed links join the points that are equal (each whole, and the point `hit`, drawn in orange)."""
     n, x0 = hi * d, 40
     X = lambda i: x0 + w * i / n
@@ -33,8 +33,7 @@ def dnl(d=4, hi=2, w=560, fs=30, hit=5, gap=130):
         if big:
             b += _t(X(i), y1 - 26, i // d, fs + 4)
         elif i == hit:
-            tk = M(i // d, i % d, d)
-            b += _tok(X(i) - _tok_w(tk, fs) / 2, y1 - 22 - fs * 1.15, tk, fs)
+            b += _t(X(i), y1 - 26, "?", fs + 4, ORANGE)          # the mixed number is the answer
         # bottom: every point in d-ths
         tk = (i, d)
         b += _tok(X(i) - _tok_w(tk, fs * .8) / 2, y2 + 22 + fs * .92, tk, fs * .8)
@@ -224,7 +223,7 @@ for p, g in zip(L["wedo"], [
         steps=["Find 6/6 on the number line: 1 whole.", "Count on 1 more sixth: 7/6.", "7/6 is 1 and 1/6, not 2.", "Circle Disagree."],
         tools=[{"k": "fractionbar", "den": 6, "shaded": 7, "bars": 2}, {"k": "numberline", "from": 0, "to": 2, "den": 6}],
         point="6/6 is 1 whole. 7/6 is only 1 more sixth, not 1 more whole. 2 wholes is 12/6.", say="“Is 7/6 at 2?”", student="“I disagree. 7/6 is 1 and 1/6.”",
-        ell="Thumbs up or down. Frame: “I disagree because ___.”", tier2="Hop on the line from 6/6 one jump.",
+        ell="Thumbs up or down. Frame: “I disagree because ___.”", tier2="Jump on the line from 6/6 one jump.",
         watch="Agreeing with Jassim. Response: “Count on the line: 7/6 is only 1 jump past 1.”"),
     _gd(intro="In this problem we check Jaber. Jaber says there are 2 improper fractions.",
         steps=["Read each fraction.", "Is the numerator the same as or greater than the denominator?", "Yes: it is an improper fraction.", "Count them: 3. Circle No."],

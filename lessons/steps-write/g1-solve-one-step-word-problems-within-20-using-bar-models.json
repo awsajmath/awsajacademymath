@@ -81,8 +81,8 @@
   "steps": [
    "Huda has 6 books first. Now Huda has 11.",
    "The whole is 11. One part is 6.",
-   "Start at 6. Count on to 11: 7, 8, 9, 10, 11.",
-   "That is 5 jumps.",
+   "Start at 6. Jump to 11, 1 at a time. Count the jumps.",
+   "The jumps are the other part.",
    "So 6 + 5 = 11. Huda got 5 books."
   ],
   "why": "6 and 5 make 11, so the missing part is 5 books.",
@@ -92,7 +92,8 @@
    "6 + 5 = 11.",
    "Huda got 5 books."
   ],
-  "answer": "6 + 5 = 11. Huda got 5 books."
+  "answer": "6 + 5 = 11. Huda got 5 books.",
+  "keep": [-1, 0, {"k": "line", "lo": 5, "hi": 12, "jumps": [[6, 7, "1"], [7, 8, "2"], [8, 9, "3"], [9, 10, "4"], [10, 11, "5"]], "pts": [[6, "start", "r"]]}, [{"k": "line", "lo": 5, "hi": 12, "jumps": [[6, 7, "1"], [7, 8, "2"], [8, 9, "3"], [9, 10, "4"], [10, 11, "5"]], "pts": [[6, "start", "r"]]}, {"k": "gk", "p": [["pw", "11", ["6", "?"]]]}], [{"k": "bar", "rows": [{"lab": "in all", "parts": [[11, "11", "y"]]}, {"lab": "parts", "parts": [[6, "6", "b"], [5, "5", "g"]]}]}, {"k": "eq", "rows": ["6 + 5 = 11"]}]]
  },
  "exit-1": {
   "goal": "We find: how many cups are left.",
@@ -127,7 +128,10 @@
    "8 + 5 = 13.",
    "Sara has 13 pens in all."
   ],
-  "answer": "8 + 5 = 13 pens."
+  "answer": "8 + 5 = 13 pens.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[8, "8", "r"], [5, "5", "b"]], "top": "13"}]}, {"k": "eq", "rows": ["8 + 5 = 13"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pens Sara has in all.", "k", 26]}, {"k": "story", "nums": ["8", "5"], "q": "Find how many pens Sara has in all."}, {"k": "bar", "rows": [{"parts": [[8, "8", "r"], [5, "5", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[8, "8", "r"], [5, "5", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["8 + 5 = ?"]}], {"k": "line", "lo": 7, "hi": 14, "step": 1, "lab": 1, "jumps": [[8, 9, "1"], [9, 10, "2"], [10, 11, "3"], [11, 12, "4"], [12, 13, "5"]], "ask": [13], "ring": [8]}, [{"k": "bar", "rows": [{"parts": [[8, "8", "r"], [5, "5", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["8 + 5 = ?"]}]],
+  "makePics": [{"k": "bar", "rows": [{"lab": "red 8", "n": [8, 1, "", "r"]}, {"lab": "blue 5", "n": [5, 1, "", "b"]}]}, {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["8 + 5 = ?"]}]]
  },
  "ido-1": {
   "goal": "We find: how many dates are left.",
@@ -179,7 +183,10 @@
    "9 + 7 = 16.",
    "16 children are on the bus now."
   ],
-  "answer": "9 + 7 = 16 children."
+  "answer": "9 + 7 = 16 children.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [7, "7", "b"]], "top": "16"}]}, {"k": "eq", "rows": ["9 + 7 = 16"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many children are on the bus now.", "k", 26]}, {"k": "story", "nums": ["9", "7"], "q": "Find how many children are on the bus now."}, {"k": "bar", "rows": [{"parts": [[9, "9", "r"], [7, "7", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [7, "7", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 7 = ?"]}], {"k": "line", "lo": 8, "hi": 17, "step": 1, "lab": 1, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"], [13, 14, "5"], [14, 15, "6"], [15, 16, "7"]], "ask": [16], "ring": [9]}, [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [7, "7", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 7 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["cu", [[9, "r"]]]]}, {"k": "gk", "p": [["cu", [[9, "r"], [7, "b"]]]]}, [{"k": "gk", "p": [["cu", [[9, "r"], [7, "b"]]]]}, {"k": "eq", "rows": ["9 + 7 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: how many balloons are left.",
@@ -214,7 +221,9 @@
    "10 + 4 = 14.",
    "Saad has 14 cars."
   ],
-  "answer": "10 + 4 = 14 cars."
+  "answer": "10 + 4 = 14 cars.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Bilal", "parts": [[10, "10", "r"]]}, {"lab": "Saad", "parts": [[10, "10", "r"], [4, "4", "b"]], "under": [[0, 1, "14"]]}]}, {"k": "eq", "rows": ["10 + 4 = 14"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cars Saad has.", "k", 26]}, {"k": "story", "nums": ["10", "4"], "q": "Find how many cars Saad has."}, {"k": "bar", "rows": [{"lab": "Bilal", "parts": [[10, "10", "r"]]}, {"lab": "Saad", "parts": [[10, "10", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Bilal", "parts": [[10, "10", "r"]]}, {"lab": "Saad", "parts": [[10, "10", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["10 + 4 = ?"]}], {"k": "line", "lo": 9, "hi": 15, "step": 1, "lab": 1, "jumps": [[10, 11, "1"], [11, 12, "2"], [12, 13, "3"], [13, 14, "4"]], "ask": [14], "ring": [10]}, [{"k": "bar", "rows": [{"lab": "Bilal", "parts": [[10, "10", "r"]]}, {"lab": "Saad", "parts": [[10, "10", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["10 + 4 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: how many apples there are in all.",
@@ -232,7 +241,9 @@
    "7 + 6 = 13.",
    "There are 13 apples in all."
   ],
-  "answer": "7 + 6 = 13 apples."
+  "answer": "7 + 6 = 13 apples.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[7, "7", "g"], [6, "6", "r"]], "top": "13"}]}, {"k": "eq", "rows": ["7 + 6 = 13"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many apples there are in all.", "k", 26]}, {"k": "story", "nums": ["7", "6"], "q": "Find how many apples there are in all."}, {"k": "bar", "rows": [{"parts": [[7, "7", "g"], [6, "6", "r"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "g"], [6, "6", "r"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 6 = ?"]}], {"k": "line", "lo": 6, "hi": 14, "step": 1, "lab": 1, "jumps": [[7, 8, "1"], [8, 9, "2"], [9, 10, "3"], [10, 11, "4"], [11, 12, "5"], [12, 13, "6"]], "ask": [13], "ring": [7]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "g"], [6, "6", "r"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 6 = ?"]}]]
  },
  "youdo-1": {
   "goal": "We find: how many birds are left.",
@@ -267,7 +278,9 @@
    "5 + 9 = 14.",
    "Rami has 14 cubes in all."
   ],
-  "answer": "5 + 9 = 14 cubes."
+  "answer": "5 + 9 = 14 cubes.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [9, "9", "b"]], "top": "14"}]}, {"k": "eq", "rows": ["5 + 9 = 14"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cubes Rami has in all.", "k", 26]}, {"k": "story", "nums": ["5", "9"], "q": "Find how many cubes Rami has in all."}, {"k": "bar", "rows": [{"parts": [[5, "5", "r"], [9, "9", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [9, "9", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["5 + 9 = ?"]}], {"k": "line", "lo": 8, "hi": 15, "step": 1, "lab": 1, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"], [13, 14, "5"]], "ask": [14], "ring": [9]}, [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [9, "9", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["5 + 9 = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many children are girls.",
@@ -339,10 +352,10 @@
   "goal": "We find: 2 + 3 + 5.",
   "steps": [
    "Add 2 + 3 first: 2 + 3 = 5.",
-   "Start at 5. Count on 5: 6, 7, 8, 9, 10.",
-   "So 2 + 3 + 5 = 10."
+   "Start at 5. Count on 5. Say each number.",
+   "So 6, 7, 8, 9, 10. 2 + 3 + 5 = 10."
   ],
-  "why": "We can add in any order. 2 and 3 make 5, and 5 and 5 make 10.",
+  "why": "We can add in any order. 2 and 3 make 5. Then we count on 5 more.",
   "say": [
    "2 + 3 = 5.",
    "Then count on 5.",
@@ -366,7 +379,8 @@
    "11 + 3 = 14."
   ],
   "answer": "Bar: ? on top, 11 and 3 below. 11 + 3 = 14 pencils.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["There are 11 pencils.", "Ali brings 3 more."], "q": "How many pencils are there now?"}, {"k": "story", "nums": ["11", "3"], "q": "How many pencils are there now?"}, {"k": "own", "marks": [["t", 145, 73, "11", "r", 34], ["t", 325, 73, "3", "b", 34], ["t", 184, 27, "?", "k", 34]]}, [{"k": "own", "marks": [["t", 145, 73, "11", "r", 34], ["t", 325, 73, "3", "b", 34], ["t", 184, 27, "?", "k", 34]]}, {"k": "gk", "p": [["eq", "11 + 3 = ?", 38]]}], [{"k": "own", "marks": [["t", 145, 73, "11", "r", 34], ["t", 325, 73, "3", "b", 34], ["t", 184, 27, "?", "k", 34]]}, {"k": "gk", "p": [["nl", 10, 16, 1, {"j": [[11, 12, "+1"], [12, 13, "+1"], [13, 14, "+1"]], "m": {"11": "r", "14": "?"}, "l": 1}]]}], [{"k": "own", "marks": [["t", 145, 73, "11", "r", 34], ["t", 325, 73, "3", "b", 34], ["t", 184, 27, "14", "b", 34]]}, {"k": "gk", "p": [["eq", "11 + 3 = {b:14}", 38]]}]]
  },
  "youdo-5": {
   "goal": "We find: how many cars there are in all.",
@@ -383,6 +397,64 @@
    "The whole is missing.",
    "7 + 8 = 15."
   ],
-  "answer": "Whole ?, parts 7 and 8. 7 + 8 = 15 cars."
+  "answer": "Whole ?, parts 7 and 8. 7 + 8 = 15 cars.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "15"}]}, {"k": "eq", "rows": ["7 + 8 = 15"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cars there are in all.", "k", 26]}, {"k": "story", "nums": ["7", "8"], "q": "Find how many cars there are in all."}, {"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 8 = ?"]}], {"k": "line", "lo": 7, "hi": 16, "step": 1, "lab": 1, "jumps": [[8, 9, "1"], [9, 10, "2"], [10, 11, "3"], [11, 12, "4"], [12, 13, "5"], [13, 14, "6"], [14, 15, "7"]], "ask": [15], "ring": [8]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 8 = ?"]}]]
+ },
+ "youdo-7": {
+  "goal": "We decide: is 18 + 9 = 27 true for this story?",
+  "steps": [
+   "18 is all the cookies. 9 is one part.",
+   "We need the other part.",
+   "27 is more than all the cookies. It cannot be right.",
+   "Take the eaten cookies away from all the cookies.",
+   "So 18 − 9 = 9. 9 cookies are left. Circle False."
+  ],
+  "why": "The part that is left is less than the whole. We subtract to find it.",
+  "say": [
+   "18 is the whole.",
+   "9 are eaten.",
+   "18 − 9 = 9.",
+   "Rania is not right."
+  ],
+  "answer": "False. 18 − 9 = 9 cookies are left.",
+  "pic": {
+   "fp": "ldvz0",
+   "make": [
+    ["Put out 18 counters. They are the cookies.", {"k": "gk", "p": [["cu", [[18, "o"]], {"lab": "18 cookies"}]]}],
+    ["9 cookies are eaten. Move 9 counters away.", {"k": "gk", "p": [["row", ["cu", [[9, "o"]], {"x": 9, "lab": "9 eaten"}], ["t", "left: ?", "r", 30], {"gap": 50}]]}],
+    ["Look at what is left. Is it more than 18 or fewer than 18?", [{"k": "gk", "p": [["row", ["cu", [[9, "o"]], {"x": 9, "lab": "9 eaten"}], ["t", "left: ?", "r", 30], {"gap": 50}]]}, {"k": "cards", "items": ["more than 18", "fewer than 18"]}]],
+    ["Can 27 cookies be left?", [{"k": "gk", "p": [["cu", [[18, "o"]], {"lab": "18 cookies at the start"}]]}, {"k": "eq", "rows": ["18 + 9 = 27"]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the bar.", {"k": "own"}],
+    ["18 is all the cookies. It is the long bar.", {"k": "own", "marks": [["ring", 2, 2, 304, 50]], "crop": [-6, -6, 320, 112]}],
+    ["9 cookies are eaten. It is one part.", {"k": "own", "marks": [["ring", 2, 50, 153, 48]], "crop": [-6, -6, 320, 112]}],
+    ["The other part is the cookies left. Is it longer or shorter than the 18 bar?", {"k": "own", "marks": [["ring", 153, 50, 153, 48]], "crop": [-6, -6, 320, 112]}],
+    ["The other part is shorter. Fewer than 18 cookies are left.", [{"k": "own", "marks": [["ring", 153, 50, 153, 48]], "crop": [-6, -6, 320, 112], "h": 170}, {"k": "eq", "rows": ["? < 18"]}]],
+    ["So is Rania's number sentence right? Circle True or False. Then write your own.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "18 + 9 = 27", 34], ["opt", ["True", "False"]]]}]]
+   ]
+  },
+  "fill": ["9"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many shells Khalid has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 4.",
+   "Draw a Compare bar. Noor’s bar is 9. Khalid’s bar is the same and 4 more. Khalid’s bar is the ? box.",
+   "Khalid has 4 more: 9 + 4.",
+   "Start at 9. Count on 4.",
+   "So 9 + 4 = 13. Khalid has 13 shells."
+  ],
+  "why": "The bar we find is the other bar and some more. The whole bar is missing. Check: 13 − 4 = 9.",
+  "say": [
+   "The whole is missing.",
+   "9 + 4 = 13.",
+   "Khalid has 13 shells."
+  ],
+  "answer": "9 + 4 = 13 shells.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "13"]]}]}, {"k": "eq", "rows": ["9 + 4 = 13"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many shells Khalid has.", "k", 26]}, {"k": "story", "nums": ["9", "4"], "q": "Find how many shells Khalid has."}, {"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["9 + 4 = ?"]}], {"k": "line", "lo": 8, "hi": 14, "step": 1, "lab": 1, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"]], "ask": [13], "ring": [9]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["9 + 4 = ?"]}]]
  }
 }

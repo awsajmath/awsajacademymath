@@ -276,7 +276,7 @@ def _bag(x, y, w, h, label, col):
 
 
 def objects_hto(h, t, o, per_row=6):
-    """sweets: jars of 100, then smaller jars of 10, then loose sweets; one row per kind, in place value order."""
+    """sweets: jars of 100, then smaller jars of 10, then loose candies; one row per kind, in place value order."""
     b, y, W = "", 4, 0
     if h:
         for i in range(h): b += _bag(4 + (i % per_row) * 72, y + (i // per_row) * 76, 62, 68, "100", "#3f9b3a")

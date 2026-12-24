@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "The lion is 3 times as long as the cat.",
-   "ask": "How long is the lion in meters?",
+   "say": "The dolphin is 4 times as long as the fish.",
+   "ask": "How long is the dolphin in meters?",
    "look_for": {
-    "right": "228 cm = 2.28 m.",
-    "mistake": "Writes 22.8 m: divides 228 by 10, not 100."
+    "right": "232 cm = 2.32 m.",
+    "mistake": "Writes 23.2 m: divides 232 by 10, not 100."
    }
   },
   {
    "n": 20,
    "say": "Change to the same unit first.",
-   "ask": "Is 3 L + 200 mL equal to 203 mL?",
+   "ask": "Is 2 L + 600 mL equal to 602 mL?",
    "look_for": {
-    "right": "True. True. False (3,200 mL).",
-    "mistake": "Circles True for 203 mL: adds 3 + 200 without changing 3 L to 3,000 mL."
+    "right": "True. False (2,600 mL). True.",
+    "mistake": "Circles True for 602 mL: adds 2 + 600 without changing 2 L to 2,000 mL."
    }
   },
   {

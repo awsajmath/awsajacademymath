@@ -12,7 +12,7 @@
   const N = '(\\d{1,3}(?:,\\d{3})+|\\d+)';   // a whole number, with or without commas
   const pickOne = (a, r) => a[Math.floor(r() * a.length)];
   const wpick = (list, r) => { const t = list.reduce((s, x) => s + x.w, 0); let v = r() * t; for (const x of list) { v -= x.w; if (v <= 0) return x; } return list[list.length - 1]; };
-  const lvTag = p => p && p.level ? 'Level ' + p.level : '';
+  const lvTag = p => p && p.level ? ((NP.K.GNAME || {})[p.grade] ? NP.K.GNAME[p.grade] + ' · ' : '') + 'Level ' + p.level : '';   // "Grade 3 · Level 5" (Tim 20 Dec)
   const isLevelName = n => /^Level \d+$/.test(n || '');
 
   /* ---------------------------------------------------------------- reading a fact: its sign, its numbers */
@@ -70,30 +70,32 @@
 .nbfb.c8 .nbfc{padding:2mm 4mm 2.4mm;gap:1mm}.nbfb.c8 .g .h{font-size:11pt;padding-top:3.6mm;line-height:1.4}.nbfb.c8 .n{width:5.6mm;height:5.6mm;font-size:8.5pt;line-height:5.6mm;top:1mm;left:1mm}
 .nbfb.c4 .g .h{font-size:14pt}.nbfc .g .c.lg .h{font-size:10.5pt;line-height:1.3;padding-top:4mm}.nbfc .g .c.lg .db i{width:5mm;height:7.6mm;font-size:12pt;line-height:7.4mm}`,
     plan(picks, opt, K) {
-      const n = [4, 6, 8].includes(+opt.cards) ? +opt.cards : 6;
-      const P = picks.map(p => Object.assign({}, p, { pool: (p.facts || []).filter(f => CARDF(f, K.width, n)) })).filter(p => p.pool.length >= 4);
+      const n0 = [4, 6, 8].includes(+opt.cards) ? +opt.cards : opt.small ? 4 : 6;   // PK4 and K: 4 cards (Tim 20 Dec)
+      const P = picks.map(p => Object.assign({}, p, { pool: (p.facts || []).filter(f => CARDF(f, K.width, n0)) })).filter(p => K.capOf(p.pool) / K.REP >= 4);   // 4 different facts, so a card never repeats one
       if (!P.length) return { ok: false, why: 'Needs 4 or more short facts written in numbers. Clocks, money and pictures do not fit on a small card.' };
-      return { ok: true, n: n * 4, cards: n, P };
+      const n = Math.max(1, Math.min(n0, P.reduce((t, p) => t + Math.floor((K.capOf(p.pool) - 1) / 4), 0), Math.floor((K.capOf(P.flatMap(p => p.pool)) - 1) / 4)));   // each fact at most twice on the sheet, also when two picks share facts
+      return { ok: true, n: n * 4, cards: n, P, short: n < n0, note: n < n0 ? 'Short sheet: these picks have few different facts, so the page has ' + n + (n > 1 ? ' cards' : ' card') + ' (each fact at most twice).' : '' };
     },
     build(ctx, K) {
-      const { pl, r } = ctx, n = pl.cards, seen = new Set(ctx.avoid || []), cards = [];
+      const { pl, r } = ctx, n = pl.cards, seen = new Set(ctx.avoid || []), cards = [], cnt = new Map(), free = f => (cnt.get(kOf(K, f)) || 0) < K.REP;
       for (let c = 0; c < n; c++) {
-        const p = pl.P[c % pl.P.length], by = {};
+        const p = pl.P.map((_, j) => pl.P[(c + j) % pl.P.length]).find(q => q.pool.filter(free).length >= 4) || pl.P[c % pl.P.length], by = {};   // a pick with room left
         p.pool.forEach(f => { const s = signOf(f); (by[s] = by[s] || []).push(f); });
         const signs = OPS.filter(o => by[o]), take = [];
-        const grab = list => { const fresh = K.shuffle(list, r).filter(f => !take.includes(f)); const f = fresh.find(f => !seen.has(kOf(K, f))) || fresh[0]; if (f) { take.push(f); seen.add(kOf(K, f)); } };
+        const grab = (list, last) => { const on = new Set(take.map(f => kOf(K, f))), fresh = K.shuffle(list, r).filter(f => !on.has(kOf(K, f))), ok = fresh.filter(free); const f = ok.find(f => !seen.has(kOf(K, f))) || ok.find(f => !cnt.get(kOf(K, f))) || ok[0] || (last ? fresh[0] : null); if (f) { take.push(f); seen.add(kOf(K, f)); cnt.set(kOf(K, f), (cnt.get(kOf(K, f)) || 0) + 1); } };
         if (signs.length >= 2) signs.forEach(o => grab(by[o]));
-        while (take.length < 4) grab(p.pool);
-        const four = signs.length === 4;
-        cards.push({ p, list: take.slice(0, 4), title: four ? 'One for each operation' : signs.length >= 2 ? 'One for each sign' : isLevelName(p.name) || p.name.length > 28 ? 'Four facts' : p.name });
+        for (let g = 0; take.length < 4 && g < 8; g++) grab(p.pool);
+        const any = pl.P.flatMap(q => q.pool); while (take.length < 4) grab(any.some(f => free(f) && !take.some(x => kOf(K, x) === kOf(K, f))) ? any : p.pool, true);
+        const on = new Set(take.slice(0, 4).map(signOf).filter(Boolean));   // the signs that are really on this card
+        cards.push({ p, list: take.slice(0, 4), title: on.size === 4 ? 'One for each sign' : on.size >= 2 ? 'Look at the sign' : isLevelName(p.name) || p.name.length > 28 ? 'Four facts' : p.name });
       }
       const used = [], secs = [];
       cards.forEach((cd, i) => { secs.push({ L: String(i + 1), name: 'Card ' + (i + 1), from: used.length, to: used.length + 4 }); cd.list.forEach(f => used.push(useOf(K, f))); });
       const o = { title: 'Four-box cards', total: 4, instr: `Cut on the dashed lines. One card for each student.<small>Score: __ / 4 on each card.</small>`, foot: 'Four-box cards',
-        tags: [n + ' cards to cut out', 'All different'].concat(ctx.tags) };
+        tags: [n + (n > 1 ? ' cards' : ' card') + ' to cut out'].concat(n > 1 && new Set(cards.map(c => c.list.map(f => kOf(K, f)).sort().join(' '))).size === n ? ['Each card is different'] : []).concat(ctx.tags) };
       const card = (cd, i, key) => `<div class="nbfc"><div class="nbfh"><b>${i + 1}</b><span>${esc(cd.title)}</span>${lvTag(cd.p) ? `<em>${lvTag(cd.p)}</em>` : ''}</div>
 <div class="nbfn">Name: <i class="ln"></i><span class="sc"><u>${key ? 4 : ''}</u> / 4</span></div>${K.grid(2, cd.list.map((f, j) => K.cell(j + 1, K.inner(f, key), K.width(f) > 40 ? 'lg' : '')), ['1fr', '1fr'], '', false)}</div>`;
-      const mk = key => page(K, Object.assign({}, o, { total: 4 }), `<div class="nbfb c${n}">${cards.map((cd, i) => card(cd, i, key)).join('')}</div>`, key, 'nbcards');
+      const mk = key => page(K, Object.assign({}, o, { total: 4 }), `<div class="nbfb c${n < 4 ? 4 : n}"${n < 4 ? ' style="grid-template-rows:repeat(2,minmax(0,1fr))"' : ''}>${cards.map((cd, i) => card(cd, i, key)).join('')}</div>`, key, 'nbcards');
       return { o, mk, used, secs, raw: true };
     }
   });
@@ -129,8 +131,8 @@
       uniq.forEach(f => { const s = signOf(f); (by[s] = by[s] || []).push(f); });
       const signs = OPS.filter(o => by[o]);
       // the biggest facts first: a random one from the top quarter, not one used in set 1
-      const grab = list => { const s = list.filter(f => !take.includes(f)).sort((a, b) => size(b) - size(a)); if (!s.length) return; const top = s.slice(0, Math.max(2, Math.ceil(s.length / 4)));
-        const f = K.shuffle(top, r).find(f => !seen.has(kOf(K, f))) || K.shuffle(s, r).find(f => !seen.has(kOf(K, f))) || top[0]; take.push(f); seen.add(kOf(K, f)); };
+      const grab = list => { const s = list.filter(f => !take.includes(f)).sort((a, b) => size(b) - size(a)); if (!s.length) return; const top = K.shuffle(s.slice(0, Math.max(2, Math.ceil(s.length / 4))), r);
+        const f = top.find(f => !seen.has(kOf(K, f))) || K.shuffle(s, r).find(f => !seen.has(kOf(K, f))) || top[0]; take.push(f); seen.add(kOf(K, f)); };
       if (signs.length >= 2) signs.forEach(o => grab(by[o]));
       while (take.length < 4) grab(uniq);
       const list = take.slice(0, 4), used = list.map(f => useOf(K, f));
@@ -144,47 +146,55 @@
   /* ================================================================ P19 number chains */
   // what the picks know: the steps (sign and number) and the biggest number used
   function stepsOf(facts) {
-    const S = { '+': new Set(), '−': new Set(), '×': new Set(), '÷': new Set(), double: false, halve: false, max: 0, known: new Set(), starts: new Set() };
+    const S = { '+': new Set(), '−': new Set(), '×': new Set(), '÷': new Set(), double: false, halve: false, max: 0, dmax: 0, hmax: 0, known: new Set(), starts: new Set(), part: {}, tables: new Set() };
     facts.forEach(f => {
       const p = parse(f); if (!p) return;
       S.max = Math.max(S.max, p.a || 0, p.b || 0, p.r || 0);
-      if (p.op === 'double') { S.double = true; S.known.add('double|' + p.a); S.starts.add(p.a); return; }
-      if (p.op === 'halve') { S.halve = true; S.known.add('halve|' + p.a); S.starts.add(p.a); return; }
+      if (p.op === 'double') { S.double = true; S.dmax = Math.max(S.dmax, p.a); S.known.add('double|' + p.a); S.starts.add(p.a); return; }
+      if (p.op === 'halve') { S.halve = true; S.hmax = Math.max(S.hmax, p.a); S.known.add('halve|' + p.a); S.starts.add(p.a); return; }
       if (p.op === '+') { const lo = Math.min(p.a, p.b), hi = Math.max(p.a, p.b); if (lo > 0) S['+'].add(lo); if (hi > 0 && hi % 10 === 0 && lo % 10 === 0) S['+'].add(hi); S.known.add(p.a + '+' + p.b).add(p.b + '+' + p.a); }   // add the small part (both when both are round)
       if (p.op === '−') { p.b > 0 && S['−'].add(p.b); S.known.add(p.a + '−' + p.b); }
-      if (p.op === '×') { [p.a, p.b].forEach(v => v > 1 && S['×'].add(v)); S.known.add(p.a + '×' + p.b).add(p.b + '×' + p.a); }
+      if (p.op === '×') { [p.a, p.b].forEach(v => v > 1 && S['×'].add(v)); S.known.add(p.a + '×' + p.b).add(p.b + '×' + p.a); [[p.a, p.b], [p.b, p.a]].forEach(([t, o]) => { (S.part[t] = S.part[t] || new Set()).add(o); }); }
       if (p.op === '÷') { p.b > 1 && S['÷'].add(p.b); S.known.add(p.a + '÷' + p.b); }
       [p.a, p.b].forEach(v => v > 0 && S.starts.add(v));
     });
+    Object.keys(S.part).forEach(t => { if (S.part[t].size >= 3 && +t <= 10) S.tables.add(+t); });   // a times table the level teaches: 3 or more facts
     return S;
   }
   const hasSteps = S => OPS.some(o => S[o].size) || S.double || S.halve;
   const apply = (v, op, b) => op === '+' ? v + b : op === '−' ? v - b : op === '×' ? v * b : op === '÷' ? v / b : op === 'double' ? v * 2 : v / 2;
+  // Tim 20 Dec: chains use only the level's own signs and numbers. A + or − step adds a number with at most 2
+  // significant digits (+ 300, + 26,000; never + 23,699); × and ÷ stay in the 10 × 10 table unless the level has the fact;
+  // double and halve stay in the level's own range; running totals stay at or under the level's biggest number.
+  const sig2 = b => { let v = b; while (v >= 100 && v % 10 === 0) v /= 10; return v < 100; };
   // one chain of len steps; inv = also use the inverse signs (− for +, ÷ for ×) when the picks have only one way
-  function chain(S, len, r, inv) {
-    const ops = {}; OPS.forEach(o => { ops[o] = [...S[o]]; });
+  // (no longer used: Tim 20 Dec, chains never add a sign the level does not teach). cnt = step counts on the sheet
+  function chain(S, len, r, inv, cnt0) {
+    const ops = {}; OPS.forEach(o => { ops[o] = [...S[o]].filter(b => o === '×' || o === '÷' || sig2(b)); });
     if (inv) { if (!ops['−'].length) ops['−'] = ops['+'].slice(); if (!ops['÷'].length) ops['÷'] = ops['×'].slice(); if (!ops['+'].length) ops['+'] = ops['−'].slice(); if (!ops['×'].length) ops['×'] = ops['÷'].slice(); }
     const dbl = S.double || (inv && S.halve), hlv = S.halve || (inv && S.double);
     const starts = [...S.starts].filter(v => v >= 1 && v <= S.max);
     if (!starts.length) return null;
     for (let tries = 0; tries < 400; tries++) {
-      let v = pickOne(starts, r); const start = v, steps = [], cnt = {};
+      let v = pickOne(starts, r); const start = v, steps = [], cnt = {}, here = {};
       for (let i = 0; i < len; i++) {
         const c = [], last = steps[steps.length - 1];
         const push = (op, b) => { const x = apply(v, op, b); if (!Number.isInteger(x) || x <= 0 || x > S.max || x === v) return; if (last && last.op === op && last.b === b) return;
           const known = S.known.has(op === 'double' || op === 'halve' ? op + '|' + v : v + op + b);
-          if ((op === '×' && !known && !(v <= 12 && b <= 12)) || (op === '÷' && !known && !(b <= 12 && x <= 12))) return;   // × and ÷ only as table facts or facts the picks hold
+          if ((op === '×' && !known && !(v <= 10 && b <= 10 && (S.tables.has(v) || S.tables.has(b)))) || (op === '÷' && !known && !(b <= 10 && x <= 10 && S.tables.has(b)))) return;   // × and ÷ only in the level's own tables (to 10 × 10) or facts the picks hold
+          if ((op === 'double' && !known && v > S.dmax) || (op === 'halve' && !known && v > Math.max(S.hmax, 2 * S.dmax))) return;   // double and halve in the level's own range
+          { const t = stepT(v, { op, b }); if ((cnt0 ? cnt0.get(t) || 0 : 0) + (here[t] || 0) >= 2) return; }   // no step more than twice on the sheet
           c.push({ op, b, x, w: (known ? 6 : 1) / (1 + 2 * (cnt[op] || 0)) / (last && last.op === op ? 3 : 1) }); };
         OPS.forEach(o => ops[o].forEach(b => push(o, b)));
         if (dbl) push('double'); if (hlv) push('halve');
         if (!c.length) break;
-        const s = wpick(c, r); steps.push(s); cnt[s.op] = (cnt[s.op] || 0) + 1; v = s.x;
+        const s = wpick(c, r); steps.push(s); cnt[s.op] = (cnt[s.op] || 0) + 1; here[stepT(v, s)] = (here[stepT(v, s)] || 0) + 1; v = s.x;
       }
-      if (steps.length === len) return { start, steps };
+      if (steps.length === len) { if (cnt0) { let w = start; steps.forEach(s => { const t = stepT(w, s); cnt0.set(t, (cnt0.get(t) || 0) + 1); w = s.x; }); } return { start, steps }; }
     }
     return null;
   }
-  function chainFor(facts, len, r) { const S = stepsOf(facts); if (!hasSteps(S)) return null; return chain(S, len, r, false) || chain(S, len, r, true); }
+  function chainFor(facts, len, r, cnt) { const S = stepsOf(facts); if (!hasSteps(S)) return null; return chain(S, len, r, false, cnt); }
   NP.chainFor = chainFor;   // the board's chain round (numfluency.js) uses the same steps as the paper
   const opText = s => s.op === 'double' ? 'double' : s.op === 'halve' ? 'halve' : s.op + ' ' + fmt(s.b);
   const stepT = (v, s) => s.op === 'double' ? 'Double ' + fmt(v) + ' = □' : s.op === 'halve' ? 'Half of ' + fmt(v) + ' = □' : fmt(v) + ' ' + s.op + ' ' + fmt(s.b) + ' = □';
@@ -217,18 +227,24 @@
     plan(picks, opt, K) {
       const len = [5, 8, 10].includes(+opt.steps) ? +opt.steps : 8, all = picks.flatMap(p => p.facts || []);
       if (!hasSteps(stepsOf(all))) return { ok: false, why: 'Needs whole-number facts like 7 + 5, 6 × 4, double or half.' };
-      if (!chainFor(all, len, K.rng(len * 977 + all.length))) return { ok: false, why: 'The numbers in these facts are too small for a chain of ' + len + ' steps.' };
+      const three = () => { const cnt = new Map(); for (let k = 0; k < 3; k++) { let c = null; for (let t = 0; !c && t < 25; t++) c = chainFor(all, len, K.rng(t * 7919 + k * 131 + len), cnt); if (!c) return false; } return true; };   // three chains, no step more than twice
+      if (!three()) return { ok: false, why: 'These facts do not make a chain of ' + len + ' steps with only this level\'s own signs and numbers.' };
       return { ok: true, n: 3 * len, len };
     },
     build(ctx, K) {
-      const { pl, r, picks } = ctx, len = pl.len, all = picks.flatMap(p => p.facts || []), C = [];
+      const { pl, r, picks } = ctx, len = pl.len, all = picks.flatMap(p => p.facts || []);
+      let C = [], cnt = new Map();
       for (let k = 0; k < 3; k++) {
         const p = picks[k % picks.length];
-        let c = picks.length > 1 ? chainFor(p.facts || [], len, r) : null, who = p;
-        if (!c) { c = chainFor(all, len, r); who = null; }
-        for (let t = 1; !c && t < 25; t++) c = chainFor(all, len, K.rng(t * 7919 + k * 131 + len));   // a few more tries from fixed seeds, so the same code still makes the same page
-        if (!c) return null;
+        let c = picks.length > 1 ? chainFor(p.facts || [], len, r, cnt) : null, who = p;
+        if (!c) { c = chainFor(all, len, r, cnt); who = null; }
+        for (let t = 0; !c && t < 25; t++) c = chainFor(all, len, K.rng(t * 7919 + k * 131 + len), cnt);   // a few more tries from fixed seeds, so the same code still makes the same page
+        if (!c) { C = null; break; }
         C.push(Object.assign(c, { lv: who ? lvTag(who) : picks.length === 1 ? lvTag(picks[0]) : '', L: 'ABC'[k] }));
+      }
+      if (!C) {   // the same fixed seeds as plan(), which found three chains
+        C = []; cnt = new Map();
+        for (let k = 0; k < 3; k++) { let c = null; for (let t = 0; !c && t < 25; t++) c = chainFor(all, len, K.rng(t * 7919 + k * 131 + len), cnt); if (!c) return null; C.push(Object.assign(c, { lv: picks.length === 1 ? lvTag(picks[0]) : '', L: 'ABC'[k] })); }
       }
       const used = [], secs = [];
       C.forEach(c => { let v = c.start; secs.push({ L: c.L, name: 'Chain ' + c.L, from: used.length, to: used.length + len }); c.steps.forEach(s => { used.push({ t: stepT(v, s), a: fmt(s.x) }); v = s.x; }); });
@@ -287,8 +303,9 @@
   // a picture of a + b = c: ten frames to 20, else a bar in two parts
   function pic(K, a, b, c, kind, sub) {
     if (c <= 20) { if (kind === 'double' && a <= 6) return `<span class="dd2">${K.dotsHTML(a)}${K.dotsHTML(a)}</span>`; return sub ? tfN(c, 0, b, c) : tfN(a, kind === 'bond' ? 0 : b, 0, c); }
+    // the ? is always the number the student writes: the whole for a + b and a double, the first part for c − b, the other part for a bond
     const wa = Math.max(18, Math.min(82, Math.round(a / c * 100)));
-    return `<span class="nbbar"><span class="w">${kind === 'add' && !sub ? '?' : fmt(c)}</span><span class="pp"><span style="flex:${wa}">${fmt(a)}</span><span style="flex:${100 - wa}">${kind === 'bond' || sub ? '?' : fmt(b)}</span></span></span>`;
+    return `<span class="nbbar"><span class="w">${kind !== 'bond' && !sub ? '?' : fmt(c)}</span><span class="pp"><span style="flex:${wa}">${sub ? '?' : fmt(a)}</span><span style="flex:${100 - wa}">${kind === 'bond' ? '?' : fmt(b)}</span></span></span>`;
   }
   NP.add({
     id: 'steppr', name: 'Step practice (2 pages)', what: 'First days of a new step. Page 1 with pictures: match, circle, fill in. Page 2 without, then fact families.',
@@ -301,7 +318,7 @@
 .nbmr .dot{width:3mm;height:3mm;border-radius:50%;background:var(--blue);flex:none}
 .nbml{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .nbpairs{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm 7mm;padding:0 8mm}
-.nbpairs.sm{gap:2.5mm 5mm}.nbpairs.sm .nbpr{font-size:13pt;padding:1.6mm 2.4mm}.nbpr{font-size:15pt;text-align:center;padding:2.2mm 3mm;border:2.4px solid transparent;border-radius:50%;white-space:nowrap}.nbpr.yes{border-color:var(--red)}
+.nbpairs.sm{gap:2.5mm 4mm;padding:0 3mm;max-width:100%;box-sizing:border-box}.nbpairs.sm .nbpr{font-size:12.5pt;padding:1.4mm 1.6mm;white-space:normal;line-height:1.15}.nbpr{font-size:15pt;text-align:center;padding:2.2mm 3mm;border:2.4px solid transparent;border-radius:50%;white-space:nowrap}.nbpr.yes{border-color:var(--red)}
 .nbsp .g.nonum .n{display:none}.nbsp .g .pic{padding-top:2.5mm}.nbsp .g .pic .h{font-size:14pt}
 .nbbar{display:flex;flex-direction:column;width:34mm;font:700 11pt Andika;text-align:center}.nbbar .w{border:1.8px solid var(--ink);background:var(--soft);padding:1mm 0}
 .nbbar .pp{display:flex;border:1.8px solid var(--ink);border-top:0}.nbbar .pp span{padding:1mm 0;min-width:0}.nbbar .pp span+span{border-left:1.8px solid var(--ink)}
@@ -321,7 +338,7 @@
     build(ctx, K) {
       const { pl, r } = ctx, { kind, top, name } = pl, sh = a => K.shuffle(a, r);
       // set 2 takes the facts set 1 used last
-      const avoid = new Set(ctx.avoid || []), was = t => avoid.has(fmt(t[0]) + ' + ' + fmt(t[1]) + ' = □|' + fmt(t[2])) || avoid.has(fmt(t[0]) + ' + □ = ' + fmt(t[2]) + '|' + fmt(t[1])) ? 1 : 0;
+      const avoid = new Set(ctx.avoid || []), was = t => avoid.has(fmt(t[0]) + ' + ' + fmt(t[1]) + '|' + fmt(t[2]) + '|') || avoid.has(fmt(t[0]) + ' + □ = ' + fmt(t[2]) + '|' + fmt(t[1]) + '|') ? 1 : 0;
       const pool = sh(pl.tr).sort((x, y) => was(x) - was(y));
       const cyc = (k, n) => Array.from({ length: n }, (_, i) => pool[(k + i) % pool.length]);
       const F = (t, a) => ({ t, a: fmt(a) });
@@ -342,14 +359,14 @@
       const tT = kind === 'double' ? 'Circle the doubles. There are ' + good.length + '.' : 'Circle the pairs that make ' + fmt(T) + '. There are ' + good.length + '.';
       const cQ = c => F(kind === 'double' ? fmt(c.p[0]) + ' and ' + fmt(c.p[1]) + ': a double? Circle □' : fmt(c.p[0]) + ' and ' + fmt(c.p[1]) + ' make ' + fmt(T) + '? Circle □', 'yes');
       // C fill in with a picture
-      let C = cyc(1, 5).map((t, i) => { const sub = subMode && i % 2 === 1;
+      let C = cyc(1, Math.min(5, pool.length)).map((t, i) => { const sub = subMode && i % 2 === 1;
         const q = kind === 'bond' ? F(fmt(t[0]) + ' + □ = ' + fmt(top), t[1]) : kind === 'double' ? F(fmt(t[0]) + ' + ' + fmt(t[0]) + ' = □', t[2]) : sub ? F(fmt(t[2]) + ' − ' + fmt(t[1]) + ' = □', t[0]) : F(fmt(t[0]) + ' + ' + fmt(t[1]) + ' = □', t[2]);
         return { t, q, sub, show: kind === 'bond' ? F(fmt(t[0]) + ' + □', t[1]) : q }; });   // a bond shows "6 + □" under its picture, as the approved page
       { const w = Math.max(...C.map(c => K.width(c.show))); if (w > 32) C = C.slice(0, w > 42 ? 3 : 4); }   // long facts: fewer, wider pictures
       // page 2: D and E, eight each, then two fact families
-      const D = cyc(2, 8).map((t, i) => kind === 'bond' ? [F(fmt(t[0]) + ' + □ = ' + fmt(top), t[1]), F('□ + ' + fmt(t[1]) + ' = ' + fmt(top), t[0]), F(fmt(t[0]) + ' + □ = ' + fmt(top), t[1]), F(fmt(top) + ' = ' + fmt(t[0]) + ' + □', t[1])][i % 4]
+      const D = cyc(2, 8).map((t, i) => kind === 'bond' ? [F(fmt(t[0]) + ' + □ = ' + fmt(top), t[1]), F('□ + ' + fmt(t[1]) + ' = ' + fmt(top), t[0]), F(fmt(t[0]) + ' + □ = ' + fmt(top), t[1]), F(fmt(top) + ' = ' + fmt(t[0]) + ' + □', t[1])][(i + 2 * Math.floor(i / pool.length)) % 4]
         : kind === 'double' ? (i % 2 ? F('Double ' + fmt(t[0]) + ' = □', t[2]) : F(fmt(t[0]) + ' + ' + fmt(t[0]) + ' = □', t[2])) : F(fmt(t[0]) + ' + ' + fmt(t[1]) + ' = □', t[2]));
-      const E = cyc(4, 8).map(t => kind === 'double' ? F('Half of ' + fmt(t[2]) + ' = □', t[0]) : F(fmt(t[2]) + ' − ' + fmt(t[0]) + ' = □', t[1]));
+      const E = cyc(4, Math.min(8, pool.length)).map(t => kind === 'double' ? F('Half of ' + fmt(t[2]) + ' = □', t[0]) : F(fmt(t[2]) + ' − ' + fmt(t[0]) + ' = □', t[1]));
       const fams = []; for (const t of pool.filter(t => kind === 'double' || t[0] !== t[1]).concat(pool)) { if (fams.length === 2) break; if (!fams.some(f => f[2] === t[2] && (f[0] === t[0] || f[0] === t[1]))) fams.push(t); }
       while (fams.length < 2) fams.push(pool[fams.length % pool.length]);
       const famQ = t => kind === 'double' ? [F(fmt(t[0]) + ' + ' + fmt(t[0]) + ' = □', t[2]), F('Double ' + fmt(t[0]) + ' = □', t[2]), F(fmt(t[2]) + ' − ' + fmt(t[0]) + ' = □', t[0]), F('Half of ' + fmt(t[2]) + ' = □', t[0])]
@@ -367,7 +384,7 @@
       const q = (x, key) => K.across(x, key);
       const mw = L => Math.max(16, Math.max(...L.map(x => x.length)) * 3.4 + 5);   // box width (mm) for the longest label
       const cellQ = (i, x, key) => K.cell(i, `<div class="h">${q(x, key)}</div>`);
-      const two = pl.big <= 20 && C.some(c => c.t[2] > 10 && !(kind === 'double' && c.t[0] <= 6));   // two ten frames in a picture
+      const two = C.some(c => c.t[2] > 10 && c.t[2] <= 20 && !(kind === 'double' && c.t[0] <= 6));   // any picture with two frames (picks can mix small and big facts)   // two ten frames in a picture
       const p1 = key => {
         const bw = mw(ml.map(m => m.L)), rw = mw(ml.map(m => fmt(m.R))), bs = w => ` style="width:${w}mm"`;
         const rows = ml.map((m, i) => `<div class="nbmr"><span class="nbmb"${bs(bw)}>${esc(m.L)}</span><i class="dot"></i><span class="gap"></span><i class="dot"></i><span class="nbmb"${bs(rw)}>${esc(fmt(ml[order[i]].R))}</span></div>`).join('');
@@ -376,7 +393,7 @@
         const svg = `<svg class="nbml" viewBox="0 0 100 100" preserveAspectRatio="none" style="left:${bw + 4}mm;width:${118 - bw - rw - 8}mm">${line(0, '#1F4E8C')}${key ? ml.slice(1).map((_, i) => line(i + 1, '#C8102E', 1)).join('') : ''}</svg>`;
         const match = `<div class="nbmatch">${rows}${svg}</div>`;
         const pl8 = Math.max(...circ.map(c => (fmt(c.p[0]) + fmt(c.p[1])).length + 5));
-        const pairs = `<div class="nbpairs${pl8 > 10 ? ' sm' : ''}" style="grid-template-columns:repeat(${pl8 <= 10 ? 4 : pl8 <= 17 ? 3 : 2},1fr)">${circ.map(c => `<span class="nbpr${key && c.yes ? ' yes' : ''}"${key && c.yes ? ' data-k="yes"' : ''}>${fmt(c.p[0])} and ${fmt(c.p[1])}</span>`).join('')}</div>`;
+        const pairs = `<div class="nbpairs${pl8 > 10 ? ' sm' : ''}" style="grid-template-columns:repeat(${pl8 <= 10 ? 4 : pl8 <= 12 ? 3 : 2},minmax(0,1fr))">${circ.map(c => `<span class="nbpr${key && c.yes ? ' yes' : ''}"${key && c.yes ? ' data-k="yes"' : ''}>${fmt(c.p[0])} and ${fmt(c.p[1])}</span>`).join('')}</div>`;
         const fill = K.grid(C.length, C.map((c, i) => K.cell(i + 1, `<div class="pic">${pic(K, c.t[0], c.t[1], c.t[2], kind, c.sub)}<div class="h">${q(c.show, key)}</div></div>`)), ['1fr'], 'nonum', false);
         const oo = Object.assign({}, o, { total: n1, tags: ctx.tags.concat('Page 1 of 2'), instr: kind === 'bond' ? 'Two numbers that make ' + fmt(top) + ' are a bond.' : kind === 'double' ? 'A double is a number added to itself.' : 'Two parts make a whole.', foot: o.foot + ' · page 1 of 2' });
         return page(K, oo, `<div class="sec" style="flex:95 1 0"><div class="band"><span class="L">A</span>${words[0]}<span class="hint">${esc(hintA)}</span><span class="ps"><u>${key ? ml.length - 1 : ''}</u> / ${ml.length - 1}</span></div><div class="nbpan">${match}</div></div>
@@ -385,13 +402,13 @@
       };
       // eight facts in 4 columns; long ones a bit smaller, or 2 columns
       const gridQ = (L, n0, key) => { const w = Math.max(...L.map(x => K.width(x))), cols = w > 47 ? 2 : 4;
-        return K.grid(cols, L.map((x, i) => cellQ(i + n0, x, key)), Array(8 / cols).fill('1fr'), 'insec' + (w > 37 && cols === 4 ? ' sm' : cols === 2 ? ' w2' : ''), false); };
+        return K.grid(cols, L.map((x, i) => cellQ(i + n0, x, key)), Array(Math.max(1, Math.ceil(L.length / cols))).fill('1fr'), 'insec' + (w > 37 && cols === 4 ? ' sm' : cols === 2 ? ' w2' : ''), false); };
       const p2 = key => {
         const fam = FQ.map((qs, k) => { const t = fams[k]; return `<div class="nbfam"><div class="nbtri"><span class="t">${fmt(t[2])}</span><span class="l">${fmt(t[0])}</span><span class="r">${fmt(t[1])}</span></div><div class="nbfl">${qs.map(x => `<div class="h">${q(x, key)}</div>`).join('')}</div></div>`; }).join('');
         const oo = Object.assign({}, o, { pg: o.pg + 1, total: n2, tags: ctx.tags.concat('Page 2 of 2'), instr: 'Now use what you know. No pictures this time.', foot: o.foot + ' · page 2 of 2' });
         const hD = kind === 'bond' ? 'Find the missing number.' : kind === 'double' ? 'Add the number to itself.' : 'Add.', hE = kind === 'bond' || kind === 'add' ? 'Subtract.' : 'Find half.';
         return page(K, oo, `<div class="sec" style="flex:2 1 0">${band('D', words[3], hD, 8, key)}${gridQ(D, 1, key)}</div>
-<div class="sec" style="flex:2 1 0">${band('E', words[4], hE, 8, key)}${gridQ(E, 9, key)}</div>
+<div class="sec" style="flex:2 1 0">${band('E', words[4], hE, E.length, key)}${gridQ(E, 9, key)}</div>
 <div class="sec" style="flex:2.6 1 0">${band('F', words[5], kind === 'double' ? 'One double gives 4 facts.' : 'One fact gives 4 facts.', 8, key)}<div class="nbfams${Math.max(...FQ.flat().map(x => K.width(x))) > 44 ? ' sm' : ''}">${fam}</div></div>`, key, 'nbsp');
       };
       const mk = key => p1(key) + p2(key);

@@ -19,7 +19,7 @@
   {"n": 17, "say": "Let's use the number line to find the start.", "ask": "What is the missing number?", "look_for": {"right": "7. 7 − 2 = 5", "mistake": "Writes 3: takes 2 from 5."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: 2 · 3: 6 · 4: 7", "mistake": "Writes 8 for 1: adds 3 + 5."}},
   {"n": 19, "say": "Show me what you learned today.", "ask": "What is the missing number?", "look_for": {"right": "7. 2 + 7 = 9", "mistake": "Writes 11: adds 2 + 9."}},
-  {"n": 20, "say": "Let's find Esraa's number.", "ask": "What is the number?", "look_for": {"right": "5. 5 + 3 = 8", "mistake": "Writes 11: adds 3 + 8."}},
+  {"n": 20, "say": "Let's find Dana's number.", "ask": "What is the number?", "look_for": {"right": "3. 3 + 4 = 7", "mistake": "Writes 11: adds 4 + 7."}},
   {"n": 21, "say": "Let's find Khadija's number.", "ask": "What is the number?", "look_for": {"right": "2. 2 + 8 = 10", "mistake": "Writes 18: adds 8 + 10."}},
   {"n": 22, "say": "Let's find how many birds flew away.", "ask": "What goes in the box?", "look_for": {"right": "2. 9 − 2 = 7", "mistake": "Writes 16: adds 9 + 7."}}
  ]}

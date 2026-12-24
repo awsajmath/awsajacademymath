@@ -27,6 +27,19 @@
 //  18. Symmetry Show me plans (fold: match / no match; count the lines; draw the line; the circle; sort the shapes; copy
 //     the half on a grid: vertical, horizontal and diagonal lines), the no-plan guard, Try it (tap the line, tap the
 //     shapes, tap squares: a wrong square gets a hint), the fold animated (nothing moves with reduced motion).
+//  19. Tangram Show me plans (count the pieces, 2 triangles join, a new way, cut on the line, the house, the boat's flip,
+//     turn into the square, which piece fits, the flip fit, the sail, your own picture), the no-plan guard (the select-shapes
+//     boat: "the red shape for the bottom"), Try it (real drags snap into the outline, taps turn, Flip, gentle hints, pick,
+//     cut), the moves animated one piece at a time (nothing moves with reduced motion).
+//  20. Picture graph Show me plans (read a row by the key, a part picture, compare 2 rows, the total, draw from a table,
+//     complete the "?" row, how many circles, a half circle), the no-plan guard, the pictures match the problem, Try it (real
+//     taps build a row, the right side of a space makes a half, gentle hints; count by the key, then pick; the longer row;
+//     each row, then the total), new pictures and hops animated (nothing moves with reduced motion).
+//  21. Geoboard Show me plans (perimeter with jump arcs, cm or units; sides and corners / vertices; right angles; the name;
+//     draw a shape; a line N spaces long; 1 horizontal and 1 vertical line), the no-plan guard (the answer is not the band's,
+//     a slanted side with no length, claims, area, a set-up from another problem), Try it (real taps stretch the band, the
+//     first peg closes it, gentle hints "That is 3 by 2. Make it 4 by 2.", a colour swatch), the free board with no plan,
+//     the picture fits its room beside the slide, new parts pop in (nothing moves with reduced motion).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -40,12 +53,13 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'array', 'column', 'partwhole', 'equalgroups', 'multchart',
   'numbertrack', 'areatiles', 'cube', 'shapes2d', 'bundles', 'counters',
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
-  'geoboard', 'clock', 'timeline', 'paperfold', 'coins', 'barbuilder', 'convert',
+  'geoboard', 'clock', 'timeline', 'rounding', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
-  'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
+  // (position is not here: it opens Position scene)
+  'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'volume', 'dice',
   'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge', 'fracamount', 'rodtrain',
-  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide', 'thermometer', 'symmetry'];
+  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide', 'thermometer', 'symmetry', 'tangram', 'picturegraph'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -58,6 +72,7 @@ const PROB = {
   hundred: { k: 'hundred', window: [1, 40], hide: [20], answer: 20 }, decimalgrid: { k: 'decimalgrid', grid: 100, shaded: 75, show: 'hidden', answer: 0.75 },
   countingstick: { k: 'countingstick', step: 11, ask: [2, 4], answer: 44 }, arrowcards: { k: 'arrowcards', n: '?', answer: 67, split: true },
   geoboard: { k: 'geoboard', size: 5, shapes: [[[0, 0], [4, 0], [2, 3]]], show: ['sides'], answer: 3 }, clock: { k: 'clock', time: '8:45', to: '?', answer: '10:10' },
+  rounding: { k: 'rounding', n: '6,482', to: 100, answer: '6,500' },
   timeline: { k: 'timeline', start: '3:25', end: '4:10', ticks: 5, answer: '45 minutes' },
   paperfold: { k: 'paperfold', shape: 'strip', parts: 4, shade: 3, answer: '3/4' }, coins: { k: 'coins', coins: [50, 25, 10], answer: 85 },
   barbuilder: { k: 'barbuilder', story: 'Ali has 386 marbles. Sam has 125 fewer marbles than Ali. How many marbles does Sam have?', target: { mode: 'compare', bars: [{ label: 'Ali', value: 386 }, { label: 'Sam', value: '?' }], diff: 125 }, answer: 261 },
@@ -116,6 +131,8 @@ const PROB = {
   timer: {"k": "timer", "minutes": 5, "left": 2, "answer": 3},
   thermometer: { k: 'thermometer', min: 0, max: 20, step: 2, unit: '°C', value: 14 },
   symmetry: { k: 'symmetry', grid: { cols: 8, rows: 6 }, line: 'v', at: 4, cells: [[1, 1], [2, 1], [3, 2]] },
+  tangram: { k: 'tangram', target: 'house', ask: 'moves', pieces: ['square', 'small triangle'], move: ['slide', 'turn'] },
+  picturegraph: { k: 'picturegraph', cats: ['Class A', 'Class B', 'Class C'], vals: [30, '?', 40], answers: [50], key: 10, unit: 'riyals' },
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
 if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });
@@ -132,9 +149,11 @@ async function open(b, o = {}) {
   const ctx = await b.newContext({ viewport: { width: o.W || 1366, height: o.H || 768 }, deviceScaleFactor: 1, reducedMotion: o.rm ? 'reduce' : 'no-preference' });
   await ctx.addInitScript(() => {
     try { if (!sessionStorage.getItem('ttInit')) { localStorage.clear(); sessionStorage.setItem('ttInit', '1'); }
+      // the tools' own controls are tested here: Try it one step at a time (tryit_*_test.js) is off
+      localStorage.setItem('awsajTK:pref:free', '1');
       localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); } catch (e) { }
   });
-  const p = await ctx.newPage();
+  const p = await ctx.newPage(); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; });   // one press a step; ask_why_test.js checks the questions
   p.errs = [];
   p.on('console', m => { if (m.type() === 'error') p.errs.push(m.text()); });
   p.on('pageerror', e => p.errs.push(String(e)));
@@ -265,7 +284,8 @@ async function load(b) {
     // are its steps (Show steps, Next jump), so they are not on the line at Load (its first jump's start is)
     const cA = ansToks(r.cfg), jl = k === 'numberline' ? (r.cfg.jumps || []).map(j => toks(j[2])).flat() : [];
     const cT = cfgToks(k === 'numberline' ? Object.assign({}, r.cfg, { jumps: (r.cfg.jumps || []).map(j => j.slice(0, 2)) }) : r.cfg);
-    const giv = [...new Set(cT.filter(t => toks(r.question).includes(t) && !cA.includes(t)))], ans = cA.filter(t => !giv.includes(t)); void jl;
+    const qn = toks(/^[★\s]*1\. /.test(r.question) ? r.question.replace(/(^|\s)\d\. (?=[A-Z])/g, ' ') : r.question);   // the numbers of a list (1. Find ... 2. Find ...) are not given numbers
+    const giv = [...new Set(cT.filter(t => qn.includes(t) && !cA.includes(t)))], ans = cA.filter(t => !giv.includes(t)); void jl;
     const out = await p.evaluate(async ([k, C, cfg, giv, ans]) => {
       const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms));
       const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
@@ -426,7 +446,7 @@ async function bundlesDemo(b) {
     ['63 + 29 =', [92], { tens: 9, ones: 2 }, { n: 5, last: '63 + 29 = 92.', ans: '92', tie: true }],
     ['63 − 27 =', [36], { tens: 6, ones: 3 }, { n: 5, last: '63 − 27 = 36.', ans: '36', untie: true }],
     ['34 + 25 =', [], { tens: 3, ones: 4 }, { n: 4, last: '34 + 25 = 59.', ans: '59' }],
-    ['43 + 10 =', [53], { tens: 4, ones: 3 }, { n: 2, last: '43 + 10 = 53.', ans: '53' }],
+    ['43 + 10 =', [53], { tens: 4, ones: 3 }, { n: 3, last: '43 + 10 = 53.', ans: '53' }],
     ['2 tens 6 ones =', [26], { tens: 2, ones: 6 }, { n: 3, last: '2 tens and 6 ones is 26.', ans: '26' }],
     ['Circle the greater number. 47 74', [74], { tens: 4, ones: 7 }, { n: 3, last: '74 is greater.', ans: '&lt;' }],
     ['35 + 21 =', [99], { tens: 3, ones: 5 }, null],
@@ -471,10 +491,10 @@ async function cubeDemo(b) {
   const CASES = [
     ['Tiny says: “The balloon is heavier. It is bigger.” Circle True or False. 2 cubesA5 cubesB True False', [2], [2, 5], { n: 3, last: 'The red tower has 3 more cubes.', ans: '3', pic: 'ring3' }],
     ['Circle the taller tower.', [], [5, 8], { n: 3, last: 'So 8 is taller.', ans: '8', pic: 'ring3' }],
-    ['There are 6 cubes. Add 1 more cube. How many now? 1 more than 6 is .', [7], [6, 7], { n: 2, last: '6 and 1 more is 7. 7 is the next number.', ans: '7', pic: 'drop' }],
-    ['Take 1 cube away. How many now? 1 less than 7 is .', [6], [7], { n: 2, last: '6 are left.', ans: '6', pic: 'off' }],
+    ['There are 6 cubes. Add 1 more cube. How many now? 1 more than 6 is .', [7], [6, 7], { n: 3, last: '6 and 1 more is 7. 7 is the next number.', ans: '7', pic: 'drop' }],
+    ['Take 1 cube away. How many now? 1 less than 7 is .', [6], [7], { n: 3, last: '6 are left.', ans: '6', pic: 'off' }],
     ['Is 17 odd or even?', [], [9, 8], { n: 3, last: '8 pairs, 1 left over. 17 is odd.', ans: 'odd', pic: 'pairs' }],
-    ['Count the cubes. Circle the number. 16 6 10', [], [10, 6], { n: 2, last: '10 and 6 more is 16.', ans: '16', pic: 'count16' }],
+    ['Count the cubes. Circle the number. 16 6 10', [], [10, 6], { n: 3, last: '10 and 6 more is 16.', ans: '16', pic: 'count16' }],
     ['Find how many more like yellow than red. yellow orange red blue', [11, 5, 6], [11, 9, 5, 9], { n: 3, last: 'The blue tower has 6 more cubes.', ans: '6', pic: 'ring6' }],
     ['Tiny says 6 + 7 = 12. Circle True or False. 6 + 7 =', [13], [6, 7], { n: 3, last: '6 + 7 = 13.', ans: '13', pic: 'ten' }],
     ['The cup is the book. Circle the word. above below', [], [3], null],
@@ -494,7 +514,7 @@ async function cubeDemo(b) {
       const pic = {
         ring3: !!(L.ring && L.ring.ids.length === 3 && L.ring.c === 'g' && L.line && L.more && /3 more/.test(L.more.t)),
         ring6: !!(L.ring && L.ring.ids.length === 6 && L.line && L.T.filter(t => t.dim).length === 2),
-        drop: !!(L.from && cubes.some(c => c.s === 'new' && L.from[c.id] === '@above') && lab.join(',') === '1,2,3,4,5,6,7' && L.plus),
+        drop: !!(cubes.some(c => c.s === 'new' && pics.some(D => D && D.from && D.from[c.id] === '@above')) && lab.join(',') === '1,2,3,4,5,6,7' && L.plus),
         off: cubes.filter(c => c.s === 'off').length === 1 && cubes.length === 7 && !!L.plus,
         pairs: !!L.pairs && cubes.length === 17 && cubes.filter(c => c.s === 'left').length === 1 && !!L.ring && /8 pairs and 1 left over/.test((L.note || {}).t || ''),
         count16: L.T.length === 2 && L.T[0].cs.length === 10 && lab.join(',') === '11,12,13,14,15,16' && !!L.T[0].t,
@@ -648,7 +668,7 @@ async function barBuilderDemo(b) {
     // two steps: 13 × 5 is only the first, the answer is the pots
     ['Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', [13, 5, 65, 65, 8, 8, 1, 9], { story: 'Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', target: { mode: 'equal', groups: 13, each: 5, total: '?', unit: 'crayons', answer: 65 } }, null],
     ['The whole is 8. It has 4 equal parts. Find 1 part.', [5], { story: 'The whole is 8. It has 4 equal parts. Find 1 part.', target: { mode: 'equal', groups: 4, each: 2, total: '?', answer: 8 } }, null],
-    ['5 bags of 4 oranges. 6 are eaten. Find how many are left.', [14], { story: '5 bags of 4 oranges. 6 are eaten. Find how many are left.', target: { mode: 'equal', groups: 5, each: 4, total: '?', answer: 20 } }, null],
+    ['5 bags of 4 oranges. 6 are eaten. Find how many are left.', [14], { story: '5 bags of 4 oranges. 6 are eaten. Find how many are left.', target: { mode: 'equal', groups: 5, each: 4, total: '?', answer: 20 } }, { n: 4, last: '= 14', ans: '14' }],   // two steps: 20, then 6 are eaten
     ['Huda carries 2 boxes: 2 kg 400 g and 1 kg 300 g. She takes out 500 g of apples. How much is left?', [], { target: { mode: 'partwhole', whole: '3 kg 700 g', parts: ['500 g', '?'], unit: 'kg' } }, null],
   ];
   for (const [text, ans, cfg, want] of CASES) {
@@ -679,7 +699,7 @@ async function barBuilderDemo(b) {
     ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 220)})`);
     ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
     ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`) && r.firstNoAns, `${tag}: the answer is hidden (box empty) until the last step, then ${want.ans} in blue`);
-    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    if (want.pic) ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
     ok(r.anim, `${tag}: each step after the first glides from the step before`);
   }
   // Try it on the live tool, 45 + 32: 1 pick the bar (a wrong pick: a hint), 2 drop the chips (a wrong box: the chip goes
@@ -1580,7 +1600,758 @@ async function symmetryDemo(b) {
   }
 }
 
+async function tangramDemo(b) {
+  if (!KEYS.includes('tangram')) return;
+  console.log('19. Tangram: Show me plans (count, join, a new way, cut, house, boat, turn, fit, flip fit, the sail, your own), the no-plan guard, Try it (drag, snap, tap to turn, Flip, gentle hints, pick), the moves animated');
+  const { ctx, p } = await open(b); await tool(p, 'tangram');
+  const TG = (target, ask, pieces, move) => Object.assign({ k: 'tangram', target, ask }, pieces ? { pieces } : {}, move ? { move } : {});
+  const ST = ['small triangle', 'small triangle'], LT = ['large triangle', 'large triangle'], FIT = ['square', 'small triangle', 'parallelogram'];
+  // [text, answer (as written), set-up, want: { kind, n, last, eq } or null (no plan)]: the real pk- ★ problems
+  const CASES = [
+    ['I Do Compose shapes Make the triangle. How many pieces?', 'Answer: 2 pieces. “I used 2 shapes to make a triangle.”', TG('triangle', 'pieces', ST, ['slide', 'turn']), { kind: 'count', n: 3, last: 'Count: 1, 2. 2 pieces.', eq: ['2'] }],
+    ['Count the pieces in the square. 123', '', TG('square', 'pieces', LT, ['slide']), { kind: 'count', n: 3, last: 'Count: 1, 2. 2 pieces.', eq: ['2'] }],
+    ['Count the pieces in the square. 123 2', '2', TG('square', 'pieces', LT, ['slide']), { kind: 'count', n: 3, last: '2 pieces.', eq: ['2'] }],
+    ['I Do Decompose shapes Use the 2 triangles. Make a new shape with 3 sides.', 'Answer: a big triangle. “I can make a triangle using 2 triangles.”', TG('triangle', 'shape', ST, ['slide', 'turn']), { kind: 'join', n: 3, last: 'Count the sides: 1, 2, 3. A big triangle.', eq: ['triangle'] }],
+    ['We Do Decompose shapes Find one more way. Make a shape with 4 sides.', 'Answer: a shape with 4 sides that leans (or the rectangle again)', TG('parallelogram', 'sides', ST, ['turn', 'slide']), { kind: 'para', n: 3, last: 'It leans. 4 sides.', eq: ['4 sides'] }],
+    ['You Do Decompose shapes ★★ Circle the shape the 2 triangles make.', 'Answer: the big triangle', TG('triangle', 'shape', ST, ['slide', 'turn']), { kind: 'join', n: 3, last: 'A big triangle.', eq: ['big triangle'] }],
+    ['Cut the rectangle on the line. Circle the shapes you make. ABC', '', TG('rectangle', 'cut', null, ['slide']), { kind: 'cut', n: 3, last: 'Each part has 3 sides. 2 triangles.', eq: ['2 triangles'] }],
+    ['I Do Manipulate shapes Make the house. Slide the square. Turn the triangle.', 'Answer: slide the square into the bottom space; turn the triangle so its point is up, then slide it onto the roof', TG('house', 'moves', ['square', 'small triangle'], ['slide', 'turn']), { kind: 'house', n: 3, last: 'Moves: slide, turn.', eq: ['slide, turn'] }],
+    ['I Do Manipulate shapes Make the boat. Flip the shape.', 'Answer: flip the shape over; then it fits the bottom of the boat', TG('boat', 'moves', ['medium triangle', 'parallelogram'], ['flip']), { kind: 'boat', n: 3, last: 'Flip it over: it fits. Flip.', eq: ['flip'] }],
+    ['We Do Manipulate shapes Make the square. Which way must the triangle go?', 'Answer: turn the triangle so its square corner is at the bottom right', TG('square', 'moves', LT, ['turn']), { kind: 'turnsq', n: 3, last: 'It fits: a square. Turn it.', eq: ['turn'] }],
+    ['We Do Manipulate shapes Which piece fits the space? Circle. ABC', 'Answer: the triangle (turn it to fit)', TG('space', 'fit', FIT, ['turn']), { kind: 'fit', n: 3, last: 'Turn it in: triangle.', eq: ['triangle'] }],
+    ['Circle the shape that fits the space. ABC', '', TG('space', 'fit', FIT, ['turn']), { kind: 'fit', n: 3, last: 'Turn it in: triangle.', eq: ['triangle'] }],
+    ['We Do Manipulate shapes Make your own picture. Tell your partner how you moved each shape.', 'Answer: any picture; the child says “I turned it”, “I slid it” or “I flipped it”', TG('picture', 'free', ['parallelogram', 'medium triangle', 'small triangle', 'square'], ['slide', 'turn', 'flip']), { kind: 'own', n: 3, last: 'Moves: slide, turn, flip.', eq: ['slide, turn, flip'] }],
+    ['Extra Practice Manipulate shapes ★★★ Circle the piece that fits. Flip it.', 'Answer: the blue-green piece (flip it over)', TG('space', 'fit', ['parallelogram', 'square', 'small triangle'], ['flip']), { kind: 'flipfit', n: 4, last: 'Flip it over: it fits. The blue-green piece.', eq: ['blue-green'] }],
+    ['We Do Rotate shapes Turn the sail to make it fit.', 'Answer: turn the triangle so its straight up side is on the mast (a half turn); it fits the sail space', TG('sail', 'moves', ['medium triangle'], ['turn']), { kind: 'sail', n: 3, last: 'A half turn.', eq: ['half turn'] }],
+    // no plan: unclear, not a tangram move, or the plan would not land on the problem's own answer
+    ['We Do Select shapes for a purpose Find the shapes to build the boat.', 'Answer: the red shape for the bottom and the triangle for the sail (not the circle)', { k: 'tangram' }, null],
+    ['Find the shapes to build the boat.', 'Answer: the red shape for the bottom and the triangle for the sail (not the circle)', TG('boat', 'moves', ['medium triangle', 'parallelogram'], ['flip']), null],
+    ['Make the house. Slide the square. Turn the triangle.', 'Answer: flip the square', TG('house', 'moves', ['square', 'small triangle'], ['slide', 'turn']), null],
+    ['Make the boat. Flip the shape.', 'Answer: turn it twice', TG('boat', 'moves', ['medium triangle', 'parallelogram'], ['flip']), null],
+    ['Which piece fits the space? Circle. ABC', 'Answer: the square', TG('space', 'fit', FIT, ['turn']), null],
+    ['Circle the shape that fits the space. ABC', '', TG('fish', 'fit', FIT, ['turn']), null],
+    ['Make the triangle. How many pieces?', 'Answer: 3 pieces', TG('triangle', 'pieces', ST, ['slide']), null],
+    ['Make the triangle. How many pieces?', 'Answer: 2 pieces', TG('square', 'pieces', LT, ['slide']), null],
+    ['Turn the sail to make it fit.', 'Answer: a quarter turn', TG('sail', 'moves', ['medium triangle'], ['turn']), null],
+    ['Cut the rectangle on the line. Circle the shapes you make.', 'Answer: 2 rectangles', TG('rectangle', 'cut'), null],
+    ['How many sides does a triangle have?', '3', TG('triangle', 'sides', ST), null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.tangram, P = { text, ex: TK.probExpr(text), ans: (answer.match(/\d+/g) || []).map(Number), gives: [], answer };
+      const S0 = d.init(cfg, {});
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say)), L = pics[pics.length - 1];
+      const eqA = on => { const e = document.createElement('div'); e.innerHTML = plan.eq(on); return [...e.querySelectorAll('.eq-a')].map(x => x.textContent); };
+      const echo = (() => { const e = document.createElement('div'); e.innerHTML = plan.steps[plan.steps.length - 1].say; const x = e.querySelector('.dm-echo'); return x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : ''; })();
+      const early = pics.slice(0, -1).some(V => V.ro != null || V.boxes) || plan.steps.slice(0, -1).some(st => /dm-a/.test(st.say));
+      // the pieces in each picture are the problem's own (no tray of spare pieces), each piece drawn once
+      const sc = d.scene(L.sc), kinds = sc.pcs.map(q => q.kind).sort().join();
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: eqA(false), eq1: eqA(true), early, echo, kinds, npcs: sc.pcs.length,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), roLast: L.ro != null || !!L.boxes };
+    }, [text, answer, cfg]);
+    const tag = `tangram "${text.slice(0, 44)}" (${cfg.target || '-'}, "${answer.slice(0, 22)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: ${want.kind} (${r.kind})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is plain, at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the strip's answer boxes are empty, then ${JSON.stringify(want.eq)} in blue (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(!r.early && r.roLast, `${tag}: the answer shows only at the last step`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+    ok(r.npcs <= 4, `${tag}: only the pieces the problem needs (${r.kinds})`);
+  }
+  // Try it on the live tool
+  const cfgP = async (cfg, P) => p.evaluate(async ([C, cfg, P]) => {
+    const c = eval(C)('tangram'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+    const S = d.init(cfg, c); Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+    c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); await sleep(80);
+    window.__tgMsgs = []; if (!c.__t0) { c.__t0 = c.toast; c.toast = m => { window.__tgMsgs.push(m); c.__t0(m); }; }
+    return d.summary(c);
+  }, [C, cfg, P]);
+  const state = () => p.evaluate(([C]) => { const c = eval(C)('tangram'), d = c.def; return Object.assign(d.summary(c), { card: [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' '), msgs: (window.__tgMsgs || []).slice(), picks: [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].map(x => x.dataset.cv), flipBtn: !!c.root.querySelector('[data-cc="flip"]') }); }, [C]);
+  // the next right move, in screen pixels
+  const target = () => p.evaluate(([C]) => {
+    const c = eval(C)('tangram'), t = c.def.tryTarget(c); if (!t) return null;
+    const svg = c.v.box.querySelector('svg'), m = svg.getScreenCTM(), px = q => { const pt = svg.createSVGPoint(); pt.x = q[0]; pt.y = q[1]; const r = pt.matrixTransform(m); return [r.x, r.y]; };
+    if (t.cut) { const b = t.el.getBoundingClientRect(); return { cut: true, at: [b.left + b.width / 2, b.top + b.height / 2] }; }
+    return { id: t.id, from: px(t.from), to: px(t.to), flip: t.flip, turns: t.turns };
+  }, [C]);
+  // real mouse moves through the tool's gestures
+  const drag = async (a, z) => { await p.mouse.move(a[0], a[1]); await p.mouse.down(); for (let i = 1; i <= 8; i++) await p.mouse.move(a[0] + (z[0] - a[0]) * i / 8, a[1] + (z[1] - a[1]) * i / 8); await p.mouse.up(); await p.waitForTimeout(160); };
+  const click = async a => { await p.mouse.click(a[0], a[1]); await p.waitForTimeout(160); };
+  // a point on the piece itself (the press lands on it), the nearest to the middle of its box
+  const pieceAt = id => p.evaluate(([C, id]) => {
+    const c = eval(C)('tangram'), e = c.v.box.querySelector(`[data-pc="${id}"]`); if (!e) return null; const b = e.getBoundingClientRect(), pts = [];
+    for (let i = 1; i < 10; i++) for (let j = 1; j < 10; j++) pts.push([b.left + b.width * i / 10, b.top + b.height * j / 10]);
+    pts.sort((u, v) => Math.hypot(u[0] - b.left - b.width / 2, u[1] - b.top - b.height / 2) - Math.hypot(v[0] - b.left - b.width / 2, v[1] - b.top - b.height / 2));
+    return pts.find(q => { const t = document.elementFromPoint(q[0], q[1]); return t && t.closest('[data-pc]') === e; }) || null;
+  }, [C, id]);
+  const pick = v => p.evaluate(async ([C, v]) => { const c = eval(C)('tangram'); const bt = [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].find(x => x.dataset.cv === String(v)); if (bt) bt.click(); await new Promise(r => setTimeout(r, 120)); return !!bt; }, [C, v]);
+  const flipBtn = () => p.evaluate(async ([C]) => { const c = eval(C)('tangram'); const e = c.root.querySelector('[data-cc="flip"]'); if (e) e.click(); await new Promise(r => setTimeout(r, 150)); return !!e; }, [C]);
+  // the house: drag the square in (it snaps); the triangle dropped point down gets the gentle hint; tap it to turn it, then it snaps
+  let s0 = await cfgP(TG('house', 'moves', ['square', 'small triangle'], ['slide', 'turn']), { text: 'Make the house. Slide the square. Turn the triangle.', ans: [], gives: [], answer: 'Answer: slide the square into the bottom space; turn the triangle so its point is up' });
+  const h0 = await state(); let t = await target();
+  ok(s0.kind === 'house' && h0.st === 1 && /Drag the square/.test(h0.card) && !/Yes/.test(h0.card) && t && t.id === 'q', `tangram Try it house: step 1 drags the square, no answer shown (${h0.st}, "${h0.card.slice(0, 80)}", ${t && t.id})`);
+  await drag(t.from, [t.to[0] + 9, t.to[1] - 7]); const h1 = await state();
+  ok(h1.land.q === 'q' && h1.st === 2, `tangram Try it house: a real drag near the space snaps the square in, step 2 (${JSON.stringify(h1.land)}, ${h1.st})`);
+  t = await target(); await drag(t.from, t.to); const h2 = await state();
+  ok(!h2.land.t && /Point it up/.test(h2.hint) && /Point it up/.test(h2.card), `tangram Try it house: the triangle point down does not fit, a gentle hint ("${h2.hint}")`);
+  t = await target(); const turns = t.turns;
+  for (let i = 0; i < turns; i++) await click(await pieceAt('t'));
+  // turned point up on the roof's space: it snaps in
+  const h4 = await state();
+  ok(turns === 2 && h4.land.t === 't' && h4.done && /Yes/.test(h4.card), `tangram Try it house: real taps turn the triangle (${turns} taps), it snaps onto the roof, done (${JSON.stringify(h4.land)}, ${h4.done}, ${h4.msgs.slice(-1)})`);
+  // the boat: the bottom piece leans the wrong way: a drop gets "Press Flip"; Flip, then it snaps
+  s0 = await cfgP(TG('boat', 'moves', ['medium triangle', 'parallelogram'], ['flip']), { text: 'Make the boat. Flip the shape.', ans: [], gives: [], answer: 'Answer: flip the shape over; then it fits the bottom of the boat' });
+  const b0 = await state(); t = await target();
+  ok(s0.kind === 'boat' && b0.flipBtn && t && t.flip, `tangram Try it boat: a Flip control, the piece needs a flip (${b0.flipBtn}, ${t && t.flip})`);
+  await drag(t.from, t.to); const b1 = await state();
+  ok(!b1.land.h && /Press Flip/.test(b1.hint), `tangram Try it boat: dropped unflipped, a gentle hint ("${b1.hint}")`);
+  await flipBtn(); t = await target(); for (let i = 0; i < (t ? t.turns : 0); i++) await click(await pieceAt('h'));
+  t = await target(); if (t) await drag(t.from, t.to); const b2 = await state();
+  ok(b2.land.h === 'h' && b2.done, `tangram Try it boat: Flip, then it snaps in, done (${JSON.stringify(b2.land)}, ${b2.done})`);
+  // which piece fits: the square near the space gets "Count the sides"; the triangle turned fits
+  s0 = await cfgP(TG('space', 'fit', FIT, ['turn']), { text: 'Which piece fits the space? Circle. ABC', ans: [], gives: [], answer: 'Answer: the triangle (turn it to fit)' });
+  t = await target(); const qAt = await pieceAt('q'); await drag(qAt, t.to); const f1 = await state();
+  ok(!Object.keys(f1.land).length && /Count the sides of the space: 3/.test(f1.hint), `tangram Try it fit: the square does not fit, "${f1.hint}" (${JSON.stringify(qAt)} -> ${JSON.stringify(t.to)}, ${JSON.stringify(f1.pos)})`);
+  t = await target(); for (let i = 0; i < t.turns; i++) await click(await pieceAt('t'));
+  t = await target(); if (t) await drag(t.from, t.to); const f2 = await state();
+  ok(f2.land.t === 't' && f2.done, `tangram Try it fit: the triangle, turned, fits (${JSON.stringify(f2.land)}, ${f2.done})`);
+  // how many pieces: build it, then pick (1 is wrong, 2 is right)
+  s0 = await cfgP(TG('triangle', 'pieces', ST, ['slide', 'turn']), { text: 'Make the triangle. How many pieces?', ans: [2], gives: [], answer: 'Answer: 2 pieces.' });
+  for (let k = 0; k < 2; k++) { t = await target(); if (!t) break; for (let i = 0; i < t.turns; i++) await click(await pieceAt(t.id)); t = await target(); if (t) await drag(t.from, t.to); }
+  const c1 = await state(); await pick('1'); const c2 = await state(); await pick('2'); const c3 = await state();
+  ok(Object.keys(c1.land).length === 2 && c1.pick === 'n' && c1.picks.join() === '1,2,3' && !c1.done, `tangram Try it count: both pieces in, then pick how many (${JSON.stringify(c1.land)}, ${c1.picks})`);
+  ok(!c2.done && c2.msgs.length > c1.msgs.length && c3.done, `tangram Try it count: 1 gets a toast, 2 is right (${c2.msgs.slice(-1)} / ${c3.done})`);
+  // the cut: tap the dashed line, then pick triangles
+  s0 = await cfgP(TG('rectangle', 'cut', null, ['slide']), { text: 'Cut the rectangle on the line. Circle the shapes you make. ABC', ans: [], gives: [], answer: '' });
+  t = await target(); if (t && t.cut) await click(t.at); const k1 = await state(); await pick('triangles'); const k2 = await state();
+  ok(s0.kind === 'cut' && k1.cut && k1.pick === 'shape' && k2.done, `tangram Try it cut: a real tap cuts on the line, then triangles (${k1.cut}, ${k2.done})`);
+  // no plan (the select-shapes boat): the free tool, the 7 pieces; a drag moves a piece, Flip is there
+  s0 = await cfgP({ k: 'tangram' }, { text: 'Find the shapes to build the boat.', ans: [], gives: [], answer: 'Answer: the red shape for the bottom and the triangle for the sail (not the circle)' });
+  const n0 = await state(); const rAt = await pieceAt('r'); if (rAt) await drag(rAt, [rAt[0] + 40, rAt[1] + 30]); const n1 = await state();
+  ok(s0.free && n0.sc === 'set7' && n0.flipBtn && n1.pos.r, `tangram no plan: the free tool, 7 pieces, Flip, a drag moves a piece (${n0.sc}, ${n0.flipBtn}, ${!!n1.pos.r})`);
+  ok(!p.errs.length, `tangram plans and Try it: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await p.evaluate(([C]) => { const c = eval(C)('tangram'); if (c.__t0) c.toast = c.__t0; c.dplan = null; c.reset(); }, [C]);
+  await ctx.close();
+  // the pieces move in Show me (Web Animations: slide, turn, flip, one at a time); with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'tangram');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('tangram'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'tangram', target: 'boat', ask: 'moves', pieces: ['medium triangle', 'parallelogram'], move: ['flip'] }, c); Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'Make the boat. Flip the shape.', ans: [], gives: [], answer: 'Answer: flip the shape over' }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(250);
+      const run = () => document.getAnimations().filter(x => x.playState === 'running');
+      const pc = c.v.box.querySelector('[data-pc="h"]');
+      const mid = { anims: run().length, piece: !!(pc && pc.getAnimations().length), arrow: !!c.v.box.querySelector('[data-id^="ar"]') };
+      await sleep(3200);
+      if (nx()) nx().click(); await sleep(250);
+      const pc2 = c.v.box.querySelector('[data-pc="h"]');
+      const land = { anims: run().length, piece: !!(pc2 && pc2.getAnimations().length), tick: !!c.v.box.querySelector('[data-id="tk-h"]') };
+      await sleep(3600);
+      const fin = { anims: run().length };
+      return { sw: !!sw, mid, land, fin };
+    }, [C]);
+    const tag = `tangram Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.anims > 0 && a.mid.piece, `${tag}: the piece slides and turns over to the space (${JSON.stringify(a.mid)})`);
+      ok(a.land.anims > 0 && a.land.piece && a.land.tick, `${tag}: then flips in, a tick on it (${JSON.stringify(a.land)})`);
+      ok(a.fin.anims === 0, `${tag}: then it rests (${JSON.stringify(a.fin)})`);
+    } else ok(a.sw && a.mid.anims === 0 && a.land.anims === 0 && a.land.tick, `${tag}: nothing moves, each step shows at once (${JSON.stringify(a.mid)} ${JSON.stringify(a.land)})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
+async function picturegraphDemo(b) {
+  if (!KEYS.includes('picturegraph')) return;
+  console.log('20. Picture graph: Show me plans (read a row by the key, a part picture, compare 2 rows, the total, draw from a table, complete the "?" row, how many circles, a half circle), the no-plan guard, Try it (tap spaces to build a row, the right side for a half, gentle hints; tap circles to count, then pick; tap the longer row; tap each row, then the total), new pictures and hops animated');
+  const { ctx, p } = await open(b); await tool(p, 'picturegraph');
+  const PG = o => Object.assign({ k: 'picturegraph' }, o);
+  const TEAM = { cats: ['Team A', 'Team B', 'Team C', 'Team D'], key: 4, unit: 'points', mode: 'picture' };
+  const SPORT = PG({ cats: ['Football', 'Swimming', 'Running'], vals: [20, 15, 10], key: 5, unit: 'children', ask: 'draw', row: 'Football' });
+  // [text, answer (as written), set-up, want: { kind, n, last, eq } or null (no plan)]: the real G3 ★ problems
+  const CASES = [
+    ['1 circle = 2 children. How many chose pears? ApplesPearsKey:= 2 children', '', PG({ cats: ['Apples', 'Pears'], vals: [8, 6], key: 2, unit: 'children', row: 'Pears' }), { kind: 'read', n: 2, last: 'Count in 2s: 2, 4, 6. 6 children chose pears.', eq: ['6'] }],
+    ['1 circle = 2 children. How many chose pears? = 6', '= 6', PG({ cats: ['Apples', 'Pears'], vals: [8, 6], key: 2, unit: 'children', row: 'Pears' }), { kind: 'read', n: 2, last: '6 children chose pears.', eq: ['6'] }],
+    ['1 circle = 10 riyals. Ali has 3 circles. How many riyals? AliKey:= 10 riyals', '', PG({ cats: ['Ali'], vals: [30], key: 10, unit: 'riyals' }), { kind: 'read', n: 2, last: 'Count in 10s: 10, 20, 30. Ali has 30 riyals.', eq: ['30'] }],
+    ['How many points did Team C score? Team ATeam BTeam CTeam DKey:= 4 points points', 'Answer: 13', PG(Object.assign({ vals: [6, 6, '?', 7], answers: [13] }, TEAM)), { kind: 'read', n: 3, last: 'A quarter circle is 1 more. Team C has 13 points.', eq: ['13'] }],
+    ['Compare Team A and Team C. Circle. 6 ○ 13 > < =', 'Answer: < (6 is less than 13)', PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), { kind: 'compare', n: 3, last: 'Team C has 7 more. 6 < 13.', eq: ['<'] }],
+    ['How many points did the 4 teams score in all?', 'Answer: 6 + 6 + 13 + 7 = 32 points', PG(Object.assign({ vals: ['?', '?', '?', '?'], answers: [6, 6, 13, 7] }, TEAM)), { kind: 'total', n: 3, last: '6 + 6 = 12. 13 + 7 = 20. 12 + 20 = 32 points.', eq: ['32'] }],
+    ['Draw the picture graph. 1 circle stands for 2 books. NameBooks readSara8Omar6Mariam10 Key:= 2 books Sara: 8 books = circles', 'Answer: 4 circles (8 ÷ 2 = 4). Omar 3 circles, Mariam 5 circles.', PG({ cats: ['Sara', 'Omar', 'Mariam'], vals: [8, 6, 10], key: 2, unit: 'books', ask: 'draw', row: 'Sara' }), { kind: 'draw', n: 3, last: 'Count in 2s: 2, 4, 6, 8. Sara 8: 4 circles.', eq: ['4'] }],
+    ['Draw the picture graph. 1 circle stands for 5 children. SportChildrenFootball20Swimming15Running10 Key:= 5 children Football: circles', 'Answer: 4 circles (20 ÷ 5). Swimming 3 circles, Running 2 circles.', SPORT, { kind: 'draw', n: 3, last: 'Football 20: 4 circles.', eq: ['4'] }],
+    ['★Draw the picture graph. 1 circle stands for 2 stickers.Ali: circles3 circles. Noor 2 circles.', '3 circles. Noor 2 circles.', PG({ cats: ['Ali', 'Noor'], vals: [6, 4], key: 2, unit: 'stickers', ask: 'draw', row: 'Ali' }), { kind: 'draw', n: 3, last: 'Ali 6: 3 circles.', eq: ['3'] }],
+    ['Draw the picture graph. 1 circle stands for 10 riyals. ClassMoney (QR)Class A30Class B50Class C40 Key:= 10 riyals Class B needs circles', 'Answer: 5 circles (50 ÷ 10). Class A 3 circles, Class C 4 circles.', PG({ cats: ['Class A', 'Class B', 'Class C'], vals: [30, '?', 40], answers: [50], key: 10 }), { kind: 'complete', n: 2, last: 'Count in 10s: 10, 20, 30, 40, 50. Class B needs 5 circles.', eq: ['5'] }],
+    ['1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them. Class DKey:= 10 riyals circles', 'Answer: 3 and a half circles (3 circles = 30, half a circle = 5)', PG({ cats: ['Class D'], vals: [35], key: 10, unit: 'riyals' }), { kind: 'circles', n: 3, last: '3 circles and half a circle. 3 and a half.', eq: ['3 and a half'] }],
+    ['1 circle stands for 5 books. Draw the circles for 20 books. AliKey:= 5 books circles', '', PG({ cats: ['Ali'], vals: [20], key: 5, unit: 'books' }), { kind: 'circles', n: 2, last: 'Count in 5s: 5, 10, 15, 20. 20 books is 4 circles.', eq: ['4'] }],
+    ['1 circle stands for 5 shells. Huda has 45 shells. How many circles does Huda need?', 'Answer: 9 (45 ÷ 5)', PG({ cats: ['Huda'], vals: [45], key: 5, unit: 'shells' }), { kind: 'circles', n: 2, last: 'Huda needs 9 circles.', eq: ['9'] }],
+    // no plan: the set-up does not hold the problem's rows, or the plan would not land on the problem's own answer
+    ['1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them.', 'Answer: 3 and a half circles', PG({ key: 10 }), null],
+    ['1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them.', 'Answer: 3 and a half circles', PG({ cats: ['A', 'B', 'C', 'D'], vals: [10, 20, 30, 40], key: 10 }), null],
+    ['1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them.', 'Answer: 4 circles', PG({ cats: ['Class D'], vals: [35], key: 10 }), null],
+    ['1 circle = 10 riyals. Ali has 3 circles. How many riyals?', '', PG({ cats: ['Ali'], vals: [30], key: 5 }), null],
+    ['1 circle = 10 riyals. Ali has 3 circles. How many riyals?', '', PG({ cats: ['Ali'], vals: [40], key: 10 }), null],
+    ['How many points did Team C score?', 'Answer: 12', PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), null],
+    ['Compare Team A and Team C. Circle.', 'Answer: >', PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), null],
+    ['How many points did the 4 teams score in all?', 'Answer: 30 points', PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), null],
+    ['Draw the picture graph. 1 circle stands for 5 children. Football20Swimming15Running10 Football: circles', 'Answer: 20 circles', SPORT, null],
+    ['Draw the picture graph. 1 circle stands for 2 books. Sara8Omar6Mariam10 Sara: 8 books = circles', 'Answer: 4 circles. Omar 4 circles, Mariam 5 circles.', PG({ cats: ['Sara', 'Omar', 'Mariam'], vals: [8, 6, 10], key: 2, unit: 'books' }), null],
+    ['1 circle stands for 5 shells. Huda has 47 shells. How many circles does Huda need?', '', PG({ cats: ['Huda'], vals: [47], key: 5 }), null],
+    ['Which key is best for this data?', 'Answer: 1 circle = 5', PG({ cats: ['A', 'B'], vals: [10, 15], key: 5 }), null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.picturegraph, P = { text, ex: TK.probExpr(text), ans: [], gives: [], answer };
+      const S0 = d.init(cfg, {});
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say)), L = pics[pics.length - 1];
+      const eqA = on => { const e = document.createElement('div'); e.innerHTML = plan.eq(on); return [...e.querySelectorAll('.eq-a')].map(x => x.textContent); };
+      const echo = (() => { const e = document.createElement('div'); e.innerHTML = plan.steps[plan.steps.length - 1].say; const x = e.querySelector('.dm-echo'); return x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : ''; })();
+      const early = pics.slice(0, -1).some(V => V.ro != null || (V.hops || []).some(h => h.blue) || (V.eq || []).length) || plan.steps.slice(0, -1).some(st => /dm-a/.test(st.say));
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: eqA(false), eq1: eqA(true), early, echo,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), ansLast: L.ro != null || (L.eq || []).length > 0, rows: (L.rows || []).length };
+    }, [text, answer, cfg]);
+    const tag = `picturegraph "${text.slice(0, 44)}" (${(cfg.cats || ['-']).join('/').slice(0, 24)}, "${answer.slice(0, 22)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: ${want.kind} (${r.kind})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is plain, at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the strip's answer box is empty, then ${JSON.stringify(want.eq)} in blue (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(!r.early && r.ansLast, `${tag}: the answer shows only at the last step`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // the pictures match the problem (a coin for riyals, a ball for points, a child for children, a pear for the pears row ...)
+  const icons = await p.evaluate(() => { const d = window.AwsajTK.defs.picturegraph, G = (cfg, t) => d.graphOf(d.init(cfg, {}), { text: t || '' });
+    return [G({ cats: ['Ali'], vals: [30], key: 10, unit: 'riyals' }).icon, G({ cats: ['Team A'], vals: [6], key: 4, unit: 'points' }).icon, G({ cats: ['Football'], vals: [20], key: 5, unit: 'children' }).icon,
+      G({ cats: ['Sara'], vals: [8], key: 2, unit: 'books' }).icon, G({ cats: ['Ali'], vals: [6], key: 2, unit: 'stickers' }).icon, G({ cats: ['Huda'], vals: [45], key: 5, unit: 'shells' }).icon,
+      G({ cats: ['Apples', 'Pears'], vals: [8, 6], key: 2, unit: 'children' }).rows.map(r => r.icon).join('+'), G({ cats: ['Class B'], vals: [50], key: 10 }, '1 circle stands for 10 riyals.').icon]; });
+  ok(icons.join() === 'coin,ball,kid,book,sticker,shell,apple+pear,coin', `picturegraph: the pictures match the problem (${icons.join()})`);
+  // Try it on the live tool
+  const cfgP = async (cfg, P) => p.evaluate(async ([C, cfg, P]) => {
+    const c = eval(C)('picturegraph'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+    const S = d.init(cfg, c); Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+    c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); await sleep(80);
+    window.__pgMsgs = []; if (!c.__t0) { c.__t0 = c.toast; c.toast = m => { window.__pgMsgs.push(m); c.__t0(m); }; }
+    return d.summary(c);
+  }, [C, cfg, P]);
+  const state = () => p.evaluate(([C]) => { const c = eval(C)('picturegraph'), d = c.def; return Object.assign(d.summary(c), { card: [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' '), msgs: (window.__pgMsgs || []).slice(), picks: [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].map(x => x.dataset.cv) }); }, [C]);
+  // the next right tap, in screen pixels (its element's middle)
+  const target = () => p.evaluate(([C]) => { const c = eval(C)('picturegraph'), t = c.def.tryTarget(c); if (!t) return null; if (!t.el) return { pick: t.pick }; const r = t.el.getBoundingClientRect(); return { at: [r.left + r.width / 2, r.top + r.height / 2], r: t.r, k: t.k, side: t.side, part: t.part, w: r.width, h: r.height }; }, [C]);
+  const slotAt = (r, k, side) => p.evaluate(([C, r, k, side]) => { const c = eval(C)('picturegraph'), e = c.v.box.querySelector(`[data-slot="${r}:${k}"][data-side="${side}"]`); if (!e) return null; const b = e.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; }, [C, r, k, side]);
+  const rowAt = r => p.evaluate(([C, r]) => { const c = eval(C)('picturegraph'), e = c.v.box.querySelector(`[data-row="${r}"]`); if (!e) return null; const b = e.getBoundingClientRect(); return [b.left + b.width * 0.7, b.top + b.height / 2]; }, [C, r]);
+  const click = async a => { if (!a) { ok(false, 'picturegraph Try it: a space to tap is missing'); return; } await p.mouse.click(a[0], a[1]); await p.waitForTimeout(140); };
+  const pick = v => p.evaluate(async ([C, v]) => { const c = eval(C)('picturegraph'); const bt = [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].find(x => x.dataset.cv === String(v)); if (bt) bt.click(); await new Promise(r => setTimeout(r, 120)); return !!bt; }, [C, v]);
+  const minHit = () => p.evaluate(([C]) => { const c = eval(C)('picturegraph'); return Math.min(...[...c.v.box.querySelectorAll('[data-slot], [data-hit], [data-row]')].map(e => { const b = e.getBoundingClientRect(); return Math.min(b.width * 2, b.height); })); }, [C]);
+  // draw the sports graph: Swimming, Running, then Football; a space too many gets the gentle hint
+  let s0 = await cfgP(SPORT, { text: 'Draw the picture graph. 1 circle stands for 5 children. Football20Swimming15Running10 Football: circles', ans: [], gives: [], answer: 'Answer: 4 circles (20 ÷ 5). Swimming 3 circles, Running 2 circles.' });
+  const d0 = await state();
+  ok(s0.kind === 'draw' && d0.st === 1 && /Row 1 of 3: Swimming is 15 children/.test(d0.card) && !/Yes/.test(d0.card), `picturegraph Try it draw: row 1 of 3 is Swimming, no answer shown (${d0.st}, "${d0.card.slice(-120)}")`);
+  ok(await minHit() >= 30, `picturegraph Try it: each space is a big target (${Math.round(await minHit())} px)`);
+  for (let i = 0; i < 3; i++) { const t = await target(); await click(t.at); }
+  const d1 = await state();
+  ok(JSON.stringify(d1.rows['1']) === '[1,1,1]' && d1.st === 2 && /Running is 10/.test(d1.card), `picturegraph Try it draw: 3 real taps build Swimming, a tick, row 2 (${JSON.stringify(d1.rows)}, ${d1.st})`);
+  await click(await slotAt(2, 0, 'l')); await click(await slotAt(2, 2, 'l')); const dg = await state();
+  ok(/Start at the line/.test(dg.hint), `picturegraph Try it draw: a gap gets "Start at the line" ("${dg.hint}")`);
+  await click(await slotAt(2, 1, 'l'));
+  const d2 = await state();
+  ok(/Running is 10\. Count in 5s: 5, 10\./.test(d2.hint) && /Running is 10\. Count in 5s/.test(d2.card), `picturegraph Try it draw: one circle too many, a gentle hint ("${d2.hint}")`);
+  await click(await slotAt(2, 2, 'l')); const d3 = await state();
+  ok(JSON.stringify(d3.rows['2']) === '[1,1]' && !d3.hint && d3.st === 3, `picturegraph Try it draw: tap it again, it goes; Running is right (${JSON.stringify(d3.rows['2'])}, ${d3.st})`);
+  for (let i = 0; i < 4; i++) { const t = await target(); if (t && t.at) await click(t.at); }
+  const d4 = await state();
+  ok(d4.done && /Yes/.test(d4.card) && JSON.stringify(d4.rows['0']) === '[1,1,1,1]', `picturegraph Try it draw: Football 4 circles, done (${d4.done}, ${d4.msgs.slice(-1)})`);
+  // QR 35: 3 circles, then the right side of the 4th space: a half
+  s0 = await cfgP(PG({ cats: ['Class D'], vals: [35], key: 10, unit: 'riyals' }), { text: '1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them.', ans: [], gives: [], answer: 'Answer: 3 and a half circles' });
+  await click(await slotAt(0, 0, 'l')); await click(await slotAt(0, 1, 'r')); await click(await slotAt(0, 2, 'l'));
+  const h1 = await state();
+  ok(JSON.stringify(h1.rows['0']) === '[1,0.5,1]' && /half circle last/.test(h1.hint), `picturegraph Try it half: a half in the middle gets "Put the half circle last" (${JSON.stringify(h1.rows['0'])}, "${h1.hint}")`);
+  await click(await slotAt(0, 1, 'l')); await click(await slotAt(0, 3, 'r')); const h2 = await state();
+  ok(JSON.stringify(h2.rows['0']) === '[1,1,1,0.5]' && h2.done, `picturegraph Try it half: the right side of a space makes a half; 3 and a half, done (${JSON.stringify(h2.rows['0'])}, ${h2.done})`);
+  // read Team C: tap each circle (4, 8, 12, 13), then pick (12 is wrong, 13 is right)
+  s0 = await cfgP(PG(Object.assign({ vals: [6, 6, '?', 7], answers: [13] }, TEAM)), { text: 'How many points did Team C score?', ans: [13], gives: [], answer: 'Answer: 13' });
+  for (let i = 0; i < 4; i++) { const t = await target(); if (t && t.at) await click(t.at); }
+  const r1 = await state(); await pick('4'); const r2 = await state(); await pick('13'); const r3 = await state();
+  ok(r1.hops === 4 && r1.pick === 'n' && r1.picks.includes('13') && /4 8 12 13/.test(r1.card), `picturegraph Try it read: 4 real taps hop 4, 8, 12, 13, then pick (${r1.hops}, ${r1.picks})`);
+  ok(!r2.done && /Count in 4s/.test(r2.msgs.slice(-1)[0] || '') && r3.done, `picturegraph Try it read: 4 gets a hint, 13 is right (${r2.msgs.slice(-1)} / ${r3.done})`);
+  // compare: the shorter row gets a hint, the longer row shows the bracket; then <
+  s0 = await cfgP(PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), { text: 'Compare Team A and Team C. Circle.', ans: [], gives: [], answer: 'Answer: <' });
+  await click(await rowAt(0)); const c1 = await state(); await click(await rowAt(2)); const c2 = await state(); await pick('>'); const c3 = await state(); await pick('<'); const c4 = await state();
+  ok(/Look where each row ends/.test(c1.hint) && c2.longer && /7 more/.test(c2.card) && c2.picks.join() === '>,<,=', `picturegraph Try it compare: the shorter row, a hint; the longer row, "7 more" (${c1.hint}, ${c2.longer})`);
+  ok(!c3.done && c4.done, `picturegraph Try it compare: > is wrong, < is right (${c4.done})`);
+  // total: tap each row, then 32
+  s0 = await cfgP(PG(Object.assign({ vals: ['?', '?', '?', '?'], answers: [6, 6, 13, 7] }, TEAM)), { text: 'How many points did the 4 teams score in all?', ans: [], gives: [], answer: 'Answer: 6 + 6 + 13 + 7 = 32 points' });
+  for (let i = 0; i < 4; i++) { const t = await target(); if (t && t.at) await click(t.at); }
+  const t1 = await state(); await pick('32'); const t2 = await state();
+  ok(t1.seen.length === 4 && t1.pick === 'n' && t2.done, `picturegraph Try it total: 4 real taps read each row, then 32 (${t1.seen}, ${t2.done})`);
+  // no plan: free; a tap adds a circle, a second tap takes it away
+  s0 = await cfgP(PG({ key: 10 }), { text: 'Which key is best?', ans: [], gives: [], answer: '' });
+  const f0 = await state(); await click(await slotAt(0, 0, 'l')); const f1 = await state(); await click(await slotAt(0, 0, 'l')); const f2 = await state();
+  ok(f0.free && JSON.stringify(f1.rows['0']) === '[1]' && JSON.stringify(f2.rows['0']) === '[]', `picturegraph no plan: free, a tap adds a circle, a tap takes it away (${JSON.stringify(f1.rows)} ${JSON.stringify(f2.rows)})`);
+  ok(!p.errs.length, `picturegraph plans and Try it: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await p.evaluate(([C]) => { const c = eval(C)('picturegraph'); if (c.__t0) c.toast = c.__t0; c.dplan = null; c.reset(); }, [C]);
+  await ctx.close();
+  // Show me: new pictures pop in, the hops come one by one (Web Animations); with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'picturegraph');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('picturegraph'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'picturegraph', cats: ['Class A', 'Class B', 'Class C'], vals: [30, '?', 40], answers: [50], key: 10 }, c); Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'Draw the picture graph. 1 circle stands for 10 riyals. Class A30Class B50Class C40 Class B needs circles', ans: [], gives: [], answer: 'Answer: 5 circles' }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(300);
+      const run = () => document.getAnimations().filter(x => x.playState === 'running' || x.playState === 'pending');
+      const ic = c.v.box.querySelector('[data-id="ic-1-4"]'), hp = c.v.box.querySelector('[data-id="hc-1-4"]');
+      const mid = { anims: run().length, icon: !!(ic && ic.getAnimations().length), hop: !!(hp && hp.getAnimations().length), ro: !!c.v.box.querySelector('[data-id="ro"]') };
+      await sleep(5200);
+      return { sw: !!sw, mid, fin: { anims: run().length } };
+    }, [C]);
+    const tag = `picturegraph Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.anims > 0 && a.mid.icon && a.mid.hop && a.mid.ro, `${tag}: Class B's new circles pop in, the hops come one by one (${JSON.stringify(a.mid)})`);
+      ok(a.fin.anims === 0, `${tag}: then it rests (${JSON.stringify(a.fin)})`);
+    } else ok(a.sw && a.mid.anims === 0 && a.mid.ro, `${tag}: nothing moves, the step shows at once (${JSON.stringify(a.mid)})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
+async function roundingDemo(b) {
+  if (!KEYS.includes('rounding')) return;
+  console.log('22. Rounding: reads the problem (one number, lists, tables, round then + − × ÷), the lesson\'s answer is the judge, Show me plans, Try it by tapping, the rows of the guide, the steps animate');
+  const { ctx, p } = await open(b); await tool(p, 'rounding');
+  // [text, answer, want: { kind, ans: what each number rounds to, n steps, last words } or null: not a rounding problem, or an answer that does not fit]
+  const CASES = [
+    ['Round 6,482 to the nearest 100.', '6,500', { kind: 'one', ans: '6,500', n: 6, last: '6,482 rounds to 6,500.' }],
+    ['Round 6,432 to the nearest 100.', '6,400', { kind: 'one', ans: '6,400', n: 6, last: '6,432 rounds to 6,400.' }],
+    ['Round 6,982 to the nearest 100.', '7,000', { kind: 'one', ans: '7,000', n: 6, last: 'nearer 7,000 than 6,900' }],
+    ['Round 4,650 to the nearest 100.', '4,700', { kind: 'one', ans: '4,700', n: 6, last: 'exactly halfway. 5 goes up.' }],
+    ['Round 67 to the nearest 100.', '100', { kind: 'one', ans: '100', n: 6, last: '67 rounds to 100.' }],
+    ['Round 37 to the nearest 100.', '0', { kind: 'one', ans: '0', n: 6, last: '37 rounds to 0.' }],
+    ['Round 3.96 to the nearest tenth.', '4.0', { kind: 'one', ans: '4.0', n: 6, last: '3.96 rounds to 4.0.' }],
+    ['Round 86 to the nearest 10. 86 is between 80 and 90. It is after halfway. 86 rounds to □', '90', { kind: 'one', ans: '90', n: 6, last: '86 rounds to 90.' }],
+    ['Which hundred is each number closer to? Circle it. 486 is closer to 400 500 219 is closer to 200 300 651 is closer to 600 700', '500 · 200 · 700', { kind: 'list', ans: '500 200 700', n: 3, last: '700.' }],
+    ['Estimate 34 + 44.', '70', { kind: 'est', ans: '30 40', n: 3, last: 'Now add: 30 + 40 = 70.' }],
+    ['Estimate 812 − 389.', '400', { kind: 'est', ans: '800 400', n: 3, last: 'Now subtract: 800 − 400 = 400.' }],
+    ['Estimate 4,812 × 2.', '10,000', { kind: 'est', ans: '5,000 2', n: 3, last: 'the exact answer is less than 10,000' }],
+    ['Round 6,482 to the nearest 100.', '6,400', null],
+    ['Measure the pencil to the nearest centimetre.', '7 cm', null],
+    ['Work out 34 + 44.', '78', null],
+  ];
+  for (const [text, answer, want] of CASES) {
+    const r = await p.evaluate(([text, answer]) => {
+      const TK = window.AwsajTK, d = TK.defs.rounding, rd = window.AwsajRoundRead.read(text, answer); if (!rd) return null;
+      const P = { text, answer, ex: null, ans: [], gives: [] }, S0 = d.init({ k: 'rounding' }, {}), plan = d.demo({ start: JSON.stringify(S0), s: S0, mode: 'show' }, P); if (!plan) return { plan: null };
+      const says = plan.steps.map(st => { const e = document.createElement('div'); e.innerHTML = st.say; return e.textContent.replace(/\s+/g, ' ').trim(); });
+      return { plan: true, kind: plan.kind, ans: plan.rd.items.map(x => x.ansS).join(' '), says, last: says[says.length - 1], anim: plan.steps.every(st => typeof st.anim === 'function') };
+    }, [text, answer]);
+    const tag = `rounding "${text.slice(0, 50)}" (${answer})`;
+    if (!want) { ok(!r, `${tag}: not offered`); continue; }
+    ok(r && r.plan, `${tag}: Show me has a plan`); if (!r || !r.plan) continue;
+    ok(r.kind === want.kind && r.ans === want.ans, `${tag}: ${want.kind}, rounds to ${want.ans} (${r.kind}, ${r.ans})`);
+    ok(r.says.length === want.n, `${tag}: ${want.n} steps (${r.says.length}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!r.says.some(x => /\.\.|NaN|undefined/.test(x)) && r.anim, `${tag}: clean words, every step animates (${r.says.join(' / ').slice(0, 200)})`);
+  }
+  // the table: every digit right of the circle is 0, each place in turn
+  const tb = await p.evaluate(() => { const R = window.AwsajRoundRead; return ['3476.258', '62', '999'].map(n => R.places(n).map(e => R.item(n, e).ansS).join(' ')); });
+  ok(tb[0] === '3,476.26 3,476.3 3,476 3,480 3,500 3,000' && tb[1] === '60 100' && tb[2] === '1,000 1,000', `rounding table: every place (${tb.join(' | ')})`);
+  // Try it: a wrong tap gives a hint and stays; right taps finish
+  const go = await p.evaluate(async () => {
+    const TK = window.AwsajTK, zz = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    window.AwsajAplus.openTool({ k: 'rounding', n: '6,482', to: 100 }); await zz(500); const c = TK.last, d = c.def, msgs = []; const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const try1 = c.v.mrow.querySelector('[data-mode="try"]'); if (c.mode === 'show') try1.click(); await zz(80);
+    const tap = async el => { d.tap(c, el, el.getBoundingClientRect()); await zz(60); };
+    out.big = [...c.v.box.querySelectorAll('[data-hit="d"]')].every(x => x.getBoundingClientRect().width >= 40);
+    const bad = [...c.v.box.querySelectorAll('[data-hit="d"]')].find(x => x !== d.tryTarget(c)); await tap(bad); out.wrong = [d.summary(c).st, msgs.length];
+    for (let i = 0; i < 3; i++) await tap(d.tryTarget(c)); out.done = d.summary(c).done; out.svg = /6,500/.test(c.v.box.textContent);
+    c.toast = t0; return out;
+  });
+  ok(go.big, 'rounding Try it: every digit is a big target');
+  ok(go.wrong[0] === 1 && go.wrong[1] === 1, `rounding Try it: a wrong digit gets one hint and stays (${go.wrong.join(', ')})`);
+  ok(go.done && go.svg, 'rounding Try it: place, neighbor, up the score: 6,500');
+  ok(!p.errs.length, `rounding: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+  // on the lesson: the slide of four problems gives Rounding only to the one that rounds; its chip opens that problem
+  const o = await open(b); await o.p.goto(BASE + 'lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/index.html'); await o.p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && window.AwsajRounding, null, { timeout: 30000 }); await o.p.waitForTimeout(600);
+  await o.p.keyboard.press('ArrowRight'); await o.p.waitForTimeout(400);
+  const rows = await o.p.evaluate(() => [...document.querySelectorAll('#guideBody .gbest:not(.gbest-top)')].map(r => [...r.querySelectorAll('.gbb')].map(x => x.dataset.k).includes('rounding')));
+  ok(rows.join() === 'false,false,false,true', `rounding: only the rounding problem of a warm-up offers it (${rows.join()})`);
+  // the steps move, and with reduced motion nothing does
+  const mv = async rm => { const q = await open(b, { rm }); const v = await q.p.evaluate(async () => { const zz = ms => new Promise(r => setTimeout(r, ms)); localStorage.setItem('awsajTK:mode', '"show"'); window.AwsajAplus.openTool({ k: 'rounding', n: '6,482', to: 100 }); await zz(700); const c = window.AwsajTK.last; if (c.mode !== 'show') c.v.mrow.querySelector('[data-mode="show"]').click(); const n = [];
+    for (let i = 0; i < 5; i++) { c.v.dm.querySelector('[data-dm="next"]').click(); let m = 0; for (let k = 0; k < 5; k++) { await zz(40); m = Math.max(m, c.v.box.querySelector('svg').getAnimations({ subtree: true }).length); } n.push(m); await zz(1300); } return n; }); await q.ctx.close(); return v; };
+  const [a1, a2] = await Promise.all([mv(false), mv(true)]);
+  ok(a1.every(x => x > 0), `rounding: every step moves (${a1.join(', ')})`); ok(a2.every(x => !x), `rounding: reduced motion, nothing moves (${a2.join(', ')})`);
+  ok(!o.p.errs.length, `rounding on a lesson: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`); await o.ctx.close();
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
+async function geoboardDemo(b) {
+  if (!KEYS.includes('geoboard')) return;
+  console.log('21. Geoboard: Show me plans (perimeter with jump arcs, sides and corners, right angles, the name, draw a shape, a line, 1 of each line), the no-plan guard, Try it (real taps stretch the band, the first peg closes it, gentle hints), the picture fits its room, new parts pop in');
+  const { ctx, p } = await open(b); await tool(p, 'geoboard');
+  const GB = (size, ...shapes) => Object.assign({ k: 'geoboard', size }, shapes.length ? { shapes } : {});
+  const R42 = GB(5, [[0, 0], [4, 0], [4, 2], [0, 2]]), SQ3 = GB(5, [[0, 0], [3, 0], [3, 3], [0, 3]]), TRI = GB(5, [[0, 0], [4, 0], [2, 3]]);
+  const HEX = GB(5, [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]), PEN = GB(6, [[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]]);
+  const CASES = [
+    // perimeter (G2 What is perimeter: = 1 cm; units when the problem gives no unit)
+    ['Find the perimeter. = 1 cm', '12 cm (4 + 2 + 4 + 2)', R42, { kind: 'perim', n: 4, last: 'Add all 4 sides: 4 + 2 + 4 + 2. 12 cm.', eq: ['12 cm'], hops: true }],
+    ['What is the perimeter of the square?', '12 units', SQ3, { kind: 'perim', n: 4, last: '3 + 3 + 3 + 3. 12 units.', eq: ['12 units'], hops: true }],
+    // sides and corners (K build and draw shapes; vertices when the problem says vertices)
+    ['Count the sides', '3', TRI, { kind: 'sides', n: 3, last: '3 sides and 3 corners. A triangle.', eq: ['3'] }],
+    ['How many sides and vertices?', '6 sides, 6 vertices', HEX, { kind: 'sides', n: 3, last: '6 sides and 6 vertices. A hexagon.', eq: ['6', '6'] }],
+    ['How many sides?', '5', PEN, { kind: 'sides', n: 3, last: '5 sides and 5 corners. A pentagon.', eq: ['5'] }],
+    // right angles, the name
+    ['How many right angles does a rectangle have?', '4', GB(6, [[0, 0], [4, 0], [4, 2], [0, 2]]), { kind: 'angles', n: 2, last: '4 right angles.', eq: ['4'] }],
+    ['Name the shape.', 'triangle', GB(6, [[0, 0], [4, 0], [2, 3]]), { kind: 'name', n: 3, last: 'It is a triangle.', eq: ['triangle'] }],
+    ['Name the shape.', 'square', SQ3, { kind: 'name', n: 3, last: '4 equal sides, 4 right angles. It is a square.', eq: ['square'] }],
+    ['Name the shape.', 'rectangle', SQ3, { kind: 'name', n: 3, last: 'It is a rectangle.', eq: ['rectangle'], not: /long sides|short sides/ }],
+    // draw a shape, a line, 1 of each line (G2 horizontal and vertical)
+    ['Draw a hexagon.', '', HEX, { kind: 'draw', n: 3, last: '6 sides and 6 corners. A hexagon.', eq: ['6 sides'] }],
+    ['Draw a horizontal line 4 squares long', '', GB(6), { kind: 'line', n: 3, last: 'The band goes across: 1, 2, 3, 4. A horizontal line.', eq: ['horizontal'], hops: true }],
+    ['Draw a vertical line.', '', GB(5), { kind: 'line', n: 3, last: 'A vertical line.', eq: ['vertical'] }],
+    ['Draw 1 horizontal line and 1 vertical line.', '', GB(5), { kind: 'hv', n: 3, last: '1 horizontal line and 1 vertical line.', eq: ['1', '1'] }],
+    ['Find the area.', '8 square units', R42, { kind: 'count', n: 3, last: 'The area is 8 squares.', eq: ['8'] }],
+    // no plan: the answer is not the band's (14 cm), a slanted side with no length, a claim, a set-up from another problem
+    ['Find the perimeter.', '14 cm', R42, null],
+    ['Find the perimeter of the triangle.', '12', TRI, null],
+    ['Esraa says: “Only shape A is a hexagon.” Circle True or False.', 'True', HEX, null],
+    ['4 × 5 cm = 20 cm', '', GB(6), null],
+    ['What is the best name for this shape?', 'rhombus', GB(5, [[2, 0], [4, 2], [2, 4], [0, 2]]), null],
+    ['Make a rectangle with a perimeter of 10 units.', '', GB(5), null],
+    ['Perimeter means: the distance around, or the space inside?', '', GB(5, [[0, 0], [4, 0], [4, 3], [0, 3]]), null],
+    ['Name the shape.', 'pentagon', TRI, null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.geoboard, P = { text, ex: TK.probExpr(text), ans: (answer.match(/\d+/g) || []).map(Number), gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say));
+      const eqA = on => { const e = document.createElement('div'); e.innerHTML = plan.eq(on); return [...e.querySelectorAll('.eq-a')].map(x => x.textContent); };
+      const echo = (() => { const e = document.createElement('div'); e.innerHTML = plan.steps[plan.steps.length - 1].say; const x = e.querySelector('.dm-echo'); return x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : ''; })();
+      // nothing gives the answer away before its step: no sum with the total, no read-out, no blue answer in the words
+      const early = pics.slice(0, -1).some(V => V.ro != null || (V.sum || []).some(([, k]) => k === 'b')) || plan.steps.slice(0, -1).some(st => /dm-a/.test(st.say));
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: eqA(false), eq1: eqA(true), early, echo,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), hops: pics.some(V => (V.hops || []).length > 0), tr: !!plan.tr };
+    }, [text, answer, cfg]);
+    const tag = `geoboard "${text.slice(0, 40)}" (${JSON.stringify(cfg.shapes || cfg.size)}, "${answer.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: ${want.kind} (${r.kind})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    if (want.not) ok(!r.says.some(x => want.not.test(x)), `${tag}: never says ${want.not} (${r.says.join(' / ').slice(0, 200)})`);
+    ok(r.echo && r.echo.split(/[.!?:]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is plain, at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the strip's answer boxes are empty, then ${JSON.stringify(want.eq)} in blue (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(!r.early, `${tag}: the answer shows only at the last step`);
+    if (want.hops) ok(r.hops, `${tag}: jump arcs count the spaces`);
+    ok(r.anim && r.tr, `${tag}: each step after the first animates; Try it has a task`);
+  }
+  // Try it on the live tool: real taps (the mouse, through the tool's gestures)
+  const cfgP = async (cfg, P) => p.evaluate(async ([C, cfg, P]) => {
+    const c = eval(C)('geoboard'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+    const S = d.init(cfg, c); S.col = {}; S.ink = []; S.rev = {}; S.all = false; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+    c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.loaded = true; c.leaveSteps && c.leaveSteps(); c.draw(); await sleep(80);
+    return d.summary(c);
+  }, [C, cfg, P]);
+  const state = () => p.evaluate(([C]) => { const c = eval(C)('geoboard'), d = c.def; return Object.assign(d.summary(c), { card: [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' '), head: c.v.mrow ? (c.root.querySelector('.gbx-eq') || {}).textContent || '' : '', target: d.tryTarget(c) }); }, [C]);
+  const clickPeg = async q => { const r = await p.evaluate(([C, q]) => { const el = eval(C)('geoboard').v.box.querySelector(`[data-peg="${q[0]},${q[1]}"] .gb-phit`); if (!el) return null; const b = el.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; }, [C, q]); if (!r) return false; await p.mouse.click(r[0], r[1]); await p.waitForTimeout(140); return true; };
+  // the rectangle: a 3 by 2 band gets "That is 3 by 2. Make it 4 by 2.", Clear, then the 4 by 2 band is right
+  let s0 = await cfgP(R42, { text: 'Find the perimeter. = 1 cm', ans: [12], gives: [], answer: '12 cm (4 + 2 + 4 + 2)' });
+  const t0 = await state();
+  ok(s0.plan && s0.tr && s0.tr.mode === 'rect' && t0.tryBands.length === 0 && /Make a rectangle: 4 by 2/.test(t0.head) && /Tap pegs to stretch the band/.test(t0.card), `geoboard Try it: an empty board, "Make a rectangle: 4 by 2", the card says to tap pegs ("${t0.head}" / "${t0.card.slice(0, 80)}")`);
+  for (const q of [[0, 0], [3, 0], [3, 2]]) await clickPeg(q); const t1 = await state();
+  ok(t1.tryDraft && t1.tryDraft.length === 3 && t1.tryBands.length === 0, `geoboard Try it: real taps stretch the band peg by peg (${JSON.stringify(t1.tryDraft)})`);
+  for (const q of [[0, 2], [0, 0]]) await clickPeg(q); const t2 = await state();
+  ok(t2.tryBands.length === 1 && !t2.done && t2.hint === 'That is 3 by 2. Make it 4 by 2.' && /That is 3 by 2/.test(t2.card), `geoboard Try it: the first peg closes it; a 3 by 2 band gets a gentle hint ("${t2.hint}")`);
+  await p.evaluate(([C]) => { const c = eval(C)('geoboard'), k = c.v.bar.querySelector('[data-t="clear"]'); if (k) k.click(); }, [C]); await p.waitForTimeout(120);
+  const t3 = await state();
+  for (const q of t3.target || []) await clickPeg(q); const t4 = await state();
+  ok(t3.tryBands.length === 0 && t4.done && /Yes!/.test(t4.card) && /12 cm/.test(t4.head), `geoboard Try it: Clear, then the 4 by 2 band is right: Yes!, the answer in the strip (${t3.tryBands.length}, ${t4.done}, "${t4.head}")`);
+  // a line: 3 spaces gets "That line is 3 spaces. Make it 4."; 4 spaces is right
+  s0 = await cfgP(GB(6), { text: 'Draw a horizontal line 4 squares long', ans: [4], gives: [], answer: '' });
+  await clickPeg([0, 2]); await clickPeg([3, 2]); const u1 = await state();
+  await p.evaluate(([C]) => { const c = eval(C)('geoboard'); c.act(() => { c.s.tr.bands = []; c.s.tr.dr = null; c.s.tr.hint = ''; }); }, [C]); await p.waitForTimeout(80);
+  for (const q of (await state()).target) await clickPeg(q); const u2 = await state();
+  ok(s0.kind === 'line' && u1.hint === 'That line is 3 spaces. Make it 4.' && !u1.done && u2.done, `geoboard Try it line: 2 pegs make a line; 3 spaces gets a hint, 4 is right ("${u1.hint}", ${u2.done})`);
+  // a colour swatch colours the next band
+  await p.evaluate(([C]) => { const c = eval(C)('geoboard'), el = c.v.box.querySelector('[data-sw="purple"]'); if (el) c.def.tap(c, el, el.getBoundingClientRect()); }, [C]); await p.waitForTimeout(80);
+  ok((await state()).pc === 'purple', `geoboard Try it: a colour swatch picks the band's colour`);
+  // no plan: the free board, its old moves (a tap on pegs makes a band)
+  s0 = await cfgP(GB(5), { text: 'Make a rectangle with a perimeter of 10 units.', ans: [10], gives: [], answer: '' });
+  for (const q of [[0, 0], [2, 0], [2, 3], [0, 0]]) await clickPeg(q); const f1 = await state();
+  ok(!s0.plan && f1.bands.length === 1 && f1.bands[0].sides === 3, `geoboard no plan: the free board, taps on pegs make a band (${f1.bands.length}, ${f1.bands[0] && f1.bands[0].sides} sides)`);
+  ok(!p.errs.length, `geoboard plans and Try it: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await p.evaluate(([C]) => { const c = eval(C)('geoboard'); c.dplan = null; c.reset(); }, [C]);
+  await ctx.close();
+  // Show me on a real problem (G2 What is perimeter, slide 21): the picture fits its room beside the slide; step 2's arcs
+  // pop in (Web Animations), with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'geoboard');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('geoboard'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'geoboard', size: 5, shapes: [[[0, 0], [4, 0], [4, 2], [0, 2]]] }, c); S.col = {}; S.ink = []; S.rev = {}; S.all = false; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'Find the perimeter. = 1 cm', ans: [12], gives: [], answer: '12 cm (4 + 2 + 4 + 2)' }); c.stp = null; c.mode = 'try'; c.loaded = true; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(150);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(120);
+      const run = document.getAnimations().filter(x => x.playState === 'running').length, hops = c.v.box.querySelectorAll('[data-id^="h0"], [data-id^="h1"]').length;
+      for (let i = 0; i < 3; i++) { if (nx()) nx().click(); await sleep(60); }
+      await sleep(1500);
+      const svg = c.svg(), sb = svg.getBoundingClientRect(), dm = c.v.dm.getBoundingClientRect(), pic = c.v.pic.getBoundingClientRect();
+      return { sw: !!sw, run, hops, all: !!c.s.all, tall: c.root.classList.contains('wy-tall'), over: sb.bottom > dm.top + 2 && sb.top < dm.bottom && dm.height > 0, svgH: sb.height, picH: pic.height,
+        sum: [...svg.querySelectorAll('[data-id="sum"] text')].map(x => x.textContent).join('').replace(/\s+/g, '') };
+    }, [C]);
+    const tag = `geoboard Show me${rm ? ' (reduced motion)' : ''}`;
+    ok(a.sw && a.hops > 0, `${tag}: step 2 draws jump arcs (${a.hops})`);
+    if (!rm) ok(a.run > 0, `${tag}: new parts pop in (${a.run} running)`); else ok(a.run === 0, `${tag}: nothing moves (${a.run} running)`);
+    ok(a.all && a.sum === '4+2+4+2=12', `${tag}: the last step is the answer, 4 + 2 + 4 + 2 = 12 (${a.sum})`);
+    ok(!a.tall && !a.over, `${tag}: the picture fits its room and never covers the step card (tall ${a.tall}, over ${a.over})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
+// ---------------------------------------------------------------- 22: the multiplication chart and the 1 to 100 chart
+async function chartDemo(b) {
+  if (!KEYS.includes('multchart') && !KEYS.includes('hundred')) return;
+  console.log('22. Multiplication chart and 1 to 100 chart: a Show me plan for every kind of problem, no plan when the numbers do not agree with the answer, each step animates and lands on the still picture');
+  const { ctx, p } = await open(b); if (KEYS.includes('multchart')) await tool(p, 'multchart'); else await tool(p, 'hundred');
+  const M = o => Object.assign({ k: 'multchart' }, o), H = o => Object.assign({ k: 'hundred' }, o);
+  // [text, answer, set-up, want: { kind, n steps, last words, eq answer boxes, blue: the numbers marked blue at the end }]
+  const CASES = [
+    ['7 × 9 =', '', M({ hit: [7, 9] }), { kind: 'mul', n: 3, last: 'So 7 × 9 = 63.', eq: ['63'], blue: [63] }],
+    ['Find the missing number. 6 × ? = 24', '4', M(), { kind: 'miss', n: 3, last: 'So 6 × 4 = 24.', eq: ['4'], blue: [4] }],
+    ['36 ÷ 4 =', '9', M(), { kind: 'div', n: 3, last: 'So 36 ÷ 4 = 9.', eq: ['9'], blue: [9] }],
+    ['26 ÷ 4 =', '6 r 2', M(), { kind: 'rem', n: 4, last: 'So 26 ÷ 4 = 6 r 2.', eq: ['6 r 2'], blue: [6] }],
+    ['4 × 30 =', '120', M(), { kind: 'tens', n: 3, last: '12 × 10 = 120.', eq: ['120'], blue: [12] }],
+    ['5,600 ÷ 80 =', '70', M(), { kind: 'dtens', n: 3, last: 'So 5,600 ÷ 80 = 70.', eq: ['70'], blue: [] }],
+    ['Work out 2 × 9 × 5.', '2 × 5 = 10. 10 × 9 = 90.', M(), { kind: 'chain', n: 4, last: 'So 2 × 9 × 5 = 90.', eq: ['90'], blue: [90] }],
+    ['5 shirts. 2 shorts. How many outfits? ? × ? = ', '5 × 2 = 10', M(), { kind: 'mul', n: 3, last: 'So 5 × 2 = 10.', eq: ['10'], blue: [10] }],
+    ['Circle all the multiples of 9. a) 27b) 36c) 49d) 72', 'a) 27, b) 36 and d) 72', M(), { kind: 'list', n: 3, last: 'The numbers are 27 36 72.', eq: [], blue: [27, 36, 72] }],
+    ['Find the first common multiple of 8 and 12.', '24 (the next is 48)', M(), { kind: 'common', n: 3, last: 'both columns: 24.', eq: ['24'], blue: [24, 24] }],
+    ['Is 24 a multiple of 6?', 'Yes', M(), { kind: 'is', n: 3, last: 'Yes, 24 is a multiple of 6.', eq: ['Yes'], blue: [24] }],
+    ['Is 51 a multiple of 6?', 'No', M(), { kind: 'is', n: 3, last: 'No, 51 is not a multiple of 6.', eq: ['No'], blue: [] }],
+    ['Find all the factor pairs of 24.', '1 × 24, 2 × 12, 3 × 8, 4 × 6', M(), { kind: 'pairs', n: 4, last: 'All the pairs: 1 × 24 2 × 12 3 × 8 4 × 6.', eq: [], blue: [24, 24, 24] }],
+    ['7 × 9 =', '64', M({ hit: [7, 9] }), null],
+    ['Is 24 a multiple of 6?', 'No', M(), null],
+    ['Find the area.', '24 cm²', M(), null],
+    ['Is 96 a multiple of 4?', 'Yes', M(), { kind: 'part', n: 4, last: '20 + 4 = 24. So 96 = 24 × 4. Yes.', eq: ['Yes'], blue: [] }],
+    ['Is 97 a multiple of 4?', 'Yes', M(), null],
+    ['Count in 5s: 5, 10, 15,', '20', H({}), { kind: 'seq', n: 2, last: '15 and 5 more is 20.', eq: [], blue: [20] }],
+    ['Fill in the missing numbers. 605436', '48, 42, 30', H({ multiples: 6 }), { kind: 'seq', n: 4, last: '36 and 6 less is 30.', eq: [], blue: [30, 42, 48] }],
+    ['Start at 71. Subtract 4 each time.', '67, 63, 59', H({}), { kind: 'seq', n: 4, last: '63 and 4 less is 59.', eq: [], blue: [59, 63, 67] }],
+    ['24 + 23 =', '47', H({}), { kind: 'add', n: 4, last: 'So 24 + 23 = 47.', eq: ['47'], blue: [47] }],
+    ['60 − 24 =', '36', H({}), { kind: 'sub', n: 4, last: 'So 60 − 24 = 36.', eq: ['36'], blue: [36] }],
+    ['What is 10 more than 32?', '42', H({}), { kind: 'more', n: 3, last: '10 more than 32 is 42.', eq: ['42'], blue: [42] }],
+    ['I say 10. You say the next number. 10?', '11', H({}), { kind: 'next', n: 3, last: '11 comes after 10.', eq: ['11'], blue: [11] }],
+    ['2 tens and 6 ones. How many?', '26', H({}), { kind: 'place', n: 3, last: '2 tens and 6 ones is 26.', eq: ['26'], blue: [26] }],
+    ['Which number is fifty? Circle. 1550', '', H({}), { kind: 'place', n: 2, last: '5 tens is 50.', eq: ['50'], blue: [50] }],
+    ['Circle the smaller number. 4664', '46', H({}), { kind: 'bigger', n: 3, last: 'So 46 is the smaller number.', eq: ['46'], blue: [46] }],
+    ['Is 38 odd or even?', 'even', H({}), { kind: 'oddeven', n: 3, last: '38 is even.', eq: ['even'], blue: [38] }],
+    ['Circle the multiples of 6: 12, 16, 24, 32, 36', '12, 24, 36', H({}), { kind: 'multiples', n: 3, last: 'Not multiples: 16, 32.', eq: [], blue: [12, 24, 36] }],
+    ['Find the first common multiple of 8 and 12.', '24', H({}), { kind: 'common', n: 3, last: 'In both counts: 24.', eq: ['24'], blue: [24] }],
+    ['Is 24 a multiple of 6?', 'Yes', H({}), { kind: 'is', n: 3, last: 'Yes, 24 is a multiple of 6.', eq: ['Yes'], blue: [24] }],
+    ['Write the prime numbers to 30.', '2, 3, 5, 7, 11, 13, 17, 19, 23, 29', H({}), { kind: 'primes', n: 4, last: 'The prime numbers to 30 are 2 3 5 7 11 13 17 19 23 29.', eq: [], blue: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29] }],
+    ['24 + 23 =', '48', H({}), null],
+    ['Is 38 odd or even?', 'odd', H({}), null],
+    ['Count the dots in the ten frame.', '', H({}), null],
+    ['Circle the bigger number. 3663', '36', H({}), null],
+    // tk/chartplan2.js: the kinds added for the rest of the chart problems (22 Dec)
+    ['True or False? Circle. 9 × 3 = 3 × 9 True False 9 × 4 = 35 True False', 'True; False (36)', M({ col: 9 }), { kind: 'claims', n: 2, last: 'Row 9 and column 4 meet at 36. It is not 35, so 9 × 4 = 35 is False.', eq: [], blue: [36] }],
+    ['Is it true or false? Every even number is divisible by 4.', 'False. 6 is even, but 6 ÷ 4 = 1 r 2.', M(), { kind: 'subset', n: 2, last: 'Now the 4s column. 2 is not there, so it is False.', eq: [], blue: [2] }],
+    ['Divide. 18 ÷ 6 = 72 ÷ 9 =', '', M({ col: 6 }), { kind: 'facts', n: 2, last: 'Read down the 9s column to 72. It is row 8. 72 ÷ 9 = 8.', eq: ['3', '8'], blue: [8] }],
+    ['Is 7,425 divisible by 3, 9 and 5?', 'Yes, yes, yes', M(), { kind: 'rule', n: 4, last: 'The ones digit is 5. Divisible by 5? Yes.', eq: [], blue: [] }],
+    ['Find the common factors of 20 and 32.', '1, 2, 4', M(), { kind: 'comfac', n: 3, last: 'Common factors of 20 and 32: 1 2 4.', eq: ['1, 2, 4'], blue: [4] }],
+    ['Find the common multiples of 4 and 10 to 100.', '20, 40, 60, 80 and 100', M(), { kind: 'common', n: 4, last: 'Common multiples of 4 and 10: 20 40 60 80 100.', eq: ['20, 40, 60, 80, 100'], blue: [20, 40, 60, 80, 100] }],
+    ['Compare. Circle <, > or =. 7 × 5 ? 5 × 8 <>=', '< (7 fives is less than 8 fives)', M({ col: 5 }), { kind: 'compare', n: 3, last: '35 is less than 40. So 7 × 5 < 5 × 8.', eq: ['<'], blue: [] }],
+    ['Complete. ? = 7 × 10', '70', M(), { kind: 'turned', n: 2, last: 'Row 7 and column 10 meet at 70. So 70 = 7 × 10.', eq: ['70'], blue: [70] }],
+    ['For every 1 teacher there are 5 students. There are 3 teachers. How many students?', '15', M(), { kind: 'ratio', n: 3, last: 'Column 3, row 5: 15. So 3 teachers go with 15 students.', eq: ['15'], blue: [15] }],
+    ['Find the rule. Write the missing output. In1234Out102030Rule:', '', M({ col: 10 }), { kind: 'table', n: 3, last: 'Every pair fits. The rule is multiply by 10.', eq: ['multiply by 10'], blue: [10, 20, 30, 40] }],
+    ['Look at the 10 column. Write the last digit of every product.Every product ends in .0', '', M({ col: 10 }), { kind: 'pattern', n: 3, last: 'Every number ends in 0.', eq: [], blue: [] }],
+    ['Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. × = ÷ =', '', M({ col: 4 }), { kind: 'family', n: 3, last: 'row 4: 28 ÷ 7 = 4. In the 4s column it is row 7: 28 ÷ 4 = 7.', eq: ['28'], blue: [4, 7] }],
+    ['248 ÷ 2 =', '124', M(), { kind: 'part', n: 5, last: 'Add the parts: 100 + 20 + 4 = 124. So 248 ÷ 2 = 124.', eq: ['124'], blue: [] }],
+    ['16 × 10 =', '160', M(), { kind: 'split', n: 4, last: 'Add: 100 + 60 = 160. So 16 × 10 = 160.', eq: ['160'], blue: [] }],
+    ['Find 3/5 of 40.', '24', M(), { kind: 'fraction', n: 3, last: 'arts of 8. Row 3 and column 8 meet at 24. So 3/5 of 40 = 24.', eq: ['24'], blue: [24] }],
+    ['Find all the factors of 7 and of 8. Prime or composite?', '7: 1, 7 (prime). 8: 1, 2, 4, 8 (composite).', M(), { kind: 'factors', n: 2, last: 'Look for 8: 1 × 8 2 × 4. 8 has 4 factors: 1, 2, 4, 8. Not prime.', eq: [], blue: [8, 8] }],
+    ['Circle the common factor of 14 and 21.', '5', M(), null],
+    ['Find 3/5 of 40.', '25', M(), null],
+    ['Compare. Circle <, > or =. 7 × 5 ? 5 × 8 <>=', '>', M({ col: 5 }), null],
+    ['Count in 3s from 0. Do you say these numbers? 9: Yes No 11: Yes No', '9: Yes · 11: No', H({ multiples: 3, window: [1, 30], hide: [] }), { kind: 'claims', n: 2, last: '11 is in the 3s count? Count in 3s: 3, 6, 9, 12. We jump over 11. No.', eq: [], blue: [] }],
+    ['Every multiple of 10 is a multiple of 5. True or False', 'True', H(), { kind: 'subset', n: 2, last: 'Are they all in the 5s? Yes. True.', eq: [], blue: [] }],
+    ['Is 7,425 divisible by 3, 9 and 5?', 'Yes, yes, yes', H(), { kind: 'rule', n: 4, last: 'The ones digit is 5. Divisible by 5? Yes.', eq: [], blue: [] }],
+    ['Fill in the 120 chart. 969799106108110116117119', '98, 100 · 107, 109 · 118, 120', H({ end: 120, window: [91, 120], hide: [98, 100, 107, 109, 118, 120] }), { kind: 'fill', n: 4, last: 'After 117 comes 118. After 119 comes 120.', eq: [], blue: [98, 100, 107, 109, 118, 120] }],
+    ['There are 5 bags. Each bag has 10 balloons. How many balloons in all? Count in 10s.', '50', H(), { kind: 'groups', n: 3, last: '5 bags of 10 are 50. So 5 × 10 = 50.', eq: ['50'], blue: [50] }],
+    ['Saad starts at 6 and counts in 10s. Will Saad say 26? 616 Yes No', 'Yes. 6, 16, 26, 36, 46: the ones digit stays 6.', H({ shade: [6, 16, 26, 36, 46], window: [1, 50] }), { kind: 'say', n: 3, last: 'The count lands on 26. Yes.', eq: ['Yes'], blue: [26] }],
+    ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', '30 is wrong. It should be 31.', H({ shade: [22, 25, 28], window: [21, 40] }), { kind: 'wrong', n: 2, last: '30 is not in the count. After 28 comes 31.', eq: ['30'], blue: [30] }],
+    ['Use the cards. Find two pairs that make 100. One card is left over. 3745635564 + = 100 + = 100', '37 + 63 = 100 · 45 + 55 = 100 (64 is left)', H({ window: [31, 100] }), { kind: 'make100', n: 2, last: 'Start at 45. Down 5 rows is 50. On 5 more is 100. So 45 + 55 = 100.', eq: ['37 + 63', '45 + 55'], blue: [100] }],
+    ['Start at 71. Amal counts on from 71. Circle the numbers Amal says. 60 76 80 99', '76, 80, 99', H(), { kind: 'ahead', n: 3, last: 'They say: 76 80 99.', eq: [], blue: [76, 80, 99] }],
+    ['Write the numbers from smallest to greatest. 84, 14, 48', '14, 48, 84', H(), { kind: 'order', n: 3, last: 'Read down the chart: 14 48 84.', eq: ['14, 48, 84'], blue: [14, 48, 84] }],
+    ['Sort the numbers into the Venn diagram. Multiples of 2 and multiples of 9. 4, 9, 14, 18, 27, 36, 40, 45', 'both: 18, 36', H(), { kind: 'venn', n: 4, last: 'Both: 18 36. Only 2s: 4, 14, 40. Only 9s: 9, 27, 45.', eq: [], blue: [18, 36] }],
+    ['Count the money. 50 dh, 25 dh, 10 dh, 5 dh. How much?', '90', H(), { kind: 'money', n: 4, last: 'One 5 dh from 85: 90. We land on 90 dh.', eq: ['90'], blue: [90] }],
+    ['Count back in 10s. Complete the track. 40200', '50, 30, 10', H({ hide: [10, 30, 50] }), { kind: 'seq', n: 4, last: '20 and 10 less is 10.', eq: [], blue: [10, 30, 50] }],
+    ['59 is to the left of the midpoint. Is this correct?', 'No', H(), { kind: 'bigger', n: 3, last: 'On a line, more is to the right. No.', eq: ['No'], blue: [59] }],
+    ['Circle the number that is less. a) 74b) 79c) 77', 'a) 74', H(), { kind: 'order', n: 3, last: 'Read along the row: 74 77 79.', eq: ['74, 77, 79'], blue: [74, 77, 79] }],
+    ['Circle the multiples of 10. How do you know? 7055300806 I know is a multiple of 10 because', '70 and 300. They end in 0.', H({ multiples: 10 }), { kind: 'multiples', n: 3, last: 'Multiples of 10: 70. 300 is past the chart. The ones digit is 0, so it fits.', eq: [], blue: [70] }],
+    ['Estimate where 45 goes on the number line.', '45', H(), null],
+    ['Which pairs have only one common factor? Circle them. 9 and 106 and 87 and 114 and 12', '9 and 10, 7 and 11', M({ col: 3 }), { kind: 'comfac', n: 3, last: 'Common factors of 9 and 10: 1. 9 and 10 share only 1. So do 7 and 11.', eq: ['1'], blue: [1] }],
+    ['Tick the boxes. Number÷ 3?÷ 4?÷ 12?3693', '36: all three. 93: ÷ 3', M({ col: 12 }), { kind: 'is', n: 3, last: '36 is in the column. Yes, 36 is a multiple of 12. 36 is in the 3s, the 4s and the 12s. 93 is only in the 3s.', eq: ['Yes'], blue: [36] }],
+    ['2/5 = 20', '8/20', M({ col: 4 }), { kind: 'mul', n: 3, last: 'Both parts × 4: 2/5 = 8/20.', eq: ['20'], blue: [20] }],
+    ['Two prime numbers add to 30. Find 2 pairs. + = 30 + = 30', '7 + 23, 11 + 19, 13 + 17 (any two).', H({ window: [1, 30] }), { kind: 'primes', n: 4, last: 'Pairs that make 30: 7 + 23 11 + 19 13 + 17.', eq: [], blue: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29] }],
+    ['Every multiple of 5 is a multiple of 10. True or False', 'True', H(), null],
+    // the same problems as the slides give their words now, with spaces between the cards
+    ['Rami counts in 3s. Which number is wrong? 22 25 28 30 34 37 It should be .', '30 is wrong. It should be 31.', H({ shade: [22, 25, 28], window: [21, 40] }), { kind: 'wrong', n: 2, last: '30 is not in the count. After 28 comes 31.', eq: ['30'], blue: [30] }],
+    ['Circle the prime number. 9 15 17 21', '', H({ shade: [9, 15, 17, 21] }), { kind: 'primes', n: 3, last: 'The prime number in the problem is 17.', eq: [], blue: [17] }],
+    ['★★ Write the answers under the line. TO1510+ TO7210−', '25 · 62', H({ shade: [15] }), { kind: 'add', n: 3, last: 'So 15 + 10 = 25. The same way, 72 − 10 = 62: 1 row up.', eq: ['25'], blue: [25] }],
+    ['★★ Circle the number that does not belong. Count in 2s: 2 4 6 9 10 Count in 5s: 15 20 26 30 35', '9 · 26', H({ multiples: 2, window: [1, 10] }), { kind: 'multiples', n: 3, last: '9 does not belong in the 2s. In the 5s, it is 26.', eq: [], blue: [2, 4, 6, 10] }],
+    ['★★★ Find the missing numbers. 48453933', 'Rule: subtract 3. 42 and 36', H({ shade: [48, 45, 42, 39, 36, 33], window: [1, 50] }), { kind: 'seq', n: 3, last: '39 and 3 less is 36.', eq: [], blue: [36, 42] }],
+    ['Count the cubes in 3s. Keep counting.', '18, 21', H({ window: [1, 30], multiples: 3, hide: [18, 21] }), { kind: 'seq', n: 3, last: '18 and 3 more is 21.', eq: [], blue: [18, 21] }],
+    ['★★ Circle all the facts that equal 96. a) 8 × 12 b) 12 × 8 c) 9 × 12 d) 10 × 12', 'a) 8 × 12 and b) 12 × 8', M({ hit: [8, 12] }), { kind: 'mul', n: 3, last: '12 × 8 is 96 too.', eq: ['96'], blue: [96] }],
+    ['Here is an array: 4 groups of 3. Write 4 facts. 4 columns of 3 × = × = ÷ = ÷ =', '4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3', M({ col: 3, hit: [4, 3] }), { kind: 'mul', n: 3, last: 'So 4 × 3 = 12.', eq: ['12'], blue: [12] }],
+    ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', '31 is wrong.', H({ shade: [22, 25, 28], window: [21, 40] }), null],
+  ].filter(c => KEYS.includes(c[2].k));
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs[cfg.k], P = { text, ex: TK.probExpr(text), ans: TK.numsIn(answer), gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = []; S0.rev = S0.rev || {};
+      const plan = d.demo({ start: JSON.stringify(S0), s: S0, mode: 'show' }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), el = document.createElement('div'), txt = h => { el.innerHTML = h.replace(/<br>/g, ' '); return el.textContent.replace(/\s+/g, ' ').trim(); };
+      const blue = () => cfg.k === 'hundred' ? Object.keys(S.sh).filter(v => S.sh[v] === '#1857b8').map(Number)
+        : Object.keys(S.mk || {}).filter(k => S.mk[k] === 'a').map(k => { const [r, c] = k.split('_').map(Number); return r && c ? r * c : r || c; }).concat(S.hit && S.rev.p ? [S.hit[0] * S.hit[1]] : []);
+      const pics = plan.steps.map(st => { st.run(S); return blue(); }), says = plan.steps.map(st => txt(st.say));
+      const eqA = on => { el.innerHTML = plan.eq(on); return [...el.querySelectorAll('.eq-a')].map(x => x.textContent); }, eq0 = eqA(false), eq1 = eqA(true);
+      el.innerHTML = plan.steps[plan.steps.length - 1].say; const x = el.querySelector('.dm-echo');
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0, eq1, blue: pics[pics.length - 1].sort((a, b) => a - b), echo: x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : '' };
+    }, [text, answer, cfg]);
+    const tag = `${cfg.k} "${text.slice(0, 44)}" ("${answer.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (${r.kind})`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && r.n === want.n, `${tag}: ${want.kind}, ${want.n} steps (${r.kind}, ${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last), `${tag}: the last step says "${want.last}" with Why ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?:]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the answer box is empty, then ${JSON.stringify(want.eq)} (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(JSON.stringify(r.blue) === JSON.stringify(want.blue), `${tag}: blue at the end: ${want.blue} (${r.blue})`);
+  }
+  ok(!p.errs.length, `chart plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+  // the live tool: each step moves, then stands exactly as the still picture; with reduced motion nothing moves
+  const LIVE = [['multchart', { k: 'multchart', hit: [7, 9] }, '7 × 9 =', '63'], ['hundred', { k: 'hundred' }, '24 + 23 =', '47']].filter(x => KEYS.includes(x[0]));
+  for (const [k, cfg, text, answer] of LIVE) {
+    const still = [];
+    for (const rm of [true, false]) {
+      const o = await open(b, { rm }); await tool(o.p, k);
+      const a = await o.p.evaluate(async ([C, k, cfg, text, answer]) => {
+        const c = eval(C)(k), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = [];
+        const S = d.init(cfg, c); S.col = {}; S.ink = []; S.rev = S.rev || {}; S.all = false; Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S);
+        c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text, ans: window.AwsajTK.numsIn(answer), gives: [], answer }); c.stp = null; c.mode = 'try'; c.loaded = cfg; c.draw();
+        c.v.mrow.querySelector('[data-mode="show"]').click();
+        for (let i = 0; i < c.dplan.steps.length; i++) {
+          if (i) c.v.dm.querySelector('[data-dm="next"]').click();
+          let run = 0; for (let j = 0; j < 8; j++) { await sleep(50); const svg = c.svg(); run = Math.max(run, svg.getAnimations({ subtree: true }).filter(x => x.playState === 'running').length + svg.querySelectorAll('.mo-x').length); }
+          for (let j = 0; j < 70 && (c.svg().querySelector('.mo-x') || c.svg().getAnimations({ subtree: true }).some(x => x.playState === 'running')); j++) await sleep(60);
+          await sleep(60); const e = c.svg().cloneNode(true);
+          out.push({ run, left: e.querySelectorAll('.mo-x').length, pic: [...e.querySelectorAll('rect, circle, text, path')].map(x => [x.tagName, x.getAttribute('class'), x.getAttribute('fill'), x.textContent, x.style.opacity].join('|')).join('\n') });
+        }
+        return out;
+      }, [C, k, cfg, text, answer]);
+      const tag = `${k} Show me ${text}${rm ? ' (reduced motion)' : ''}`;
+      if (rm) { a.forEach(x => still.push(x.pic)); ok(a.every(x => !x.run), `${tag}: nothing moves (${a.map(x => x.run)})`); }
+      else { ok(a.every(x => x.run > 0), `${tag}: every step moves (${a.map(x => x.run)})`); ok(a.every((x, i) => !x.left && x.pic === still[i]), `${tag}: each step ends on the still picture`); }
+      ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+      await o.ctx.close();
+    }
+  }
+}
+
+// ------------------------------------------------- 23: the zoom number line in blocks (whole numbers, decimals, rounding)
+async function zoomDemo(b) {
+  if (!KEYS.includes('zoomline')) return;
+  console.log('23. Zoom number line: count the tens, open the next ten, count the ones; decimals; rounding; each step moves; no plan when the answer does not fit');
+  const Z = o => Object.assign({ k: 'zoomline' }, o), T = n => Z({ n, from: 0, to: 100, levels: 2, answer: n });
+  // [the problem's words, its answer, the set-up, { kind, steps, last step has, blue answer(s) in the picture }], null = no plan
+  const CASES = [
+    ['Write the number the arrow points to. It is between □ and □. It is □.', 'Between 40 and 50. It is 47.', T(47), { kind: 'tens', n: 4, last: 'The arrow is on 47.', blue: ['47'] }],
+    ['Write the numbers the arrows point to. The arrows show □ and □.', '72 and 78', T(72), { kind: 'tens', n: 4, last: 'The next arrow is on 78.', blue: ['72', '78'] }],
+    ['0 to 100 in 10s. Write the number the arrow points to.', '70', T(70), { kind: 'tens', n: 3, last: 'The arrow is on 70.', blue: ['70'] }],
+    ['Asma says the arrow is on 58. Find the mistake. The arrow is on □.', 'Asma counted in 10s. Each interval is 1, so the arrow is on 31.', Z({ n: 31, from: 28, to: 38, levels: 1 }), { kind: 'tens', n: 3, last: 'The arrow is on 31, not 58.', blue: ['31'] }],
+    ['Estimate the number the arrow points to. It is between □ and □. It is about □.', 'Between 50 and 60. About 58 (57, 58 or 59).', T(58), { kind: 'tens', n: 4, last: 'The arrow is about 58. 57 and 59 are close too.', blue: ['58'] }],
+    ['Amir says: “The arrow is on 28.” Noor says: “The arrow is on 22.” Who is right? Circle the name.', 'Amir. The arrow is past halfway, closer to 30.', T(28), { kind: 'tens', n: 4, last: 'Amir is right.', blue: ['28'] }],
+    ['Draw arrows to show sixty-one and sixty-eight.', '61: 1 mark after 60. 68: 2 marks before 70.', T(61), { kind: 'tens', n: 4, last: 'Draw an arrow at 68.', blue: ['61', '68'] }],
+    ['Draw arrows to estimate 43, 97 and sixty-one.', '43: just past 40. 97: close to 100. 61: just past 60.', T(43), { kind: 'tens', n: 4, last: '61 is just past 60.', blue: ['61'] }],
+    ['Salma spills paint on the number line. The paint covers a number. What can the number be? It could be □ or □.', 'Any 2 numbers between 40 and 60, e.g. 45 and 52.', T(45), { kind: 'tens', n: 3, last: 'Any number between 40 and 60', blue: ['45', '52'] }],
+    ['4 ones, 2 tenths, 3 hundredths. Write the number. □', '4.23', Z({ n: 4.23, from: 4, to: 5 }), { kind: 'place', n: 5, last: '4 + 0.2 + 0.03 = 4.23.', blue: ['4.23'] }],
+    ['Round 384 to the nearest 100. 384 rounds to □.', '400', Z({ n: 384, from: 300, to: 400, showHalf: true, round: '100' }), { kind: 'round', n: 4, last: '384 is after halfway. Round up to 400.', blue: [] }],
+    ['Round 650 to the nearest 100.', '700', Z({ n: 650, round: '100' }), { kind: 'round', n: 4, last: '650 is halfway. Round up to 700.', blue: [] }],
+    ['Round 6.51 to the nearest tenth.', '6.5', Z({ n: 6.51, round: '0.1' }), { kind: 'round', n: 4, last: 'Round down to 6.5.', blue: [] }],
+    ['Round 4,682 to the nearest thousand.', '5,000', Z({ n: 4500, round: '1000' }), { kind: 'round', n: 4, last: '4,682 is after halfway. Round up to 5,000.', blue: [] }],
+    ['Estimate 5,867 − 2,134. Round to the nearest 1,000. □ − □ = □', '6,000 − 2,000 = 4,000', Z({ n: 5867, round: '1000' }), { kind: 'est', n: 5, last: '6,000 − 2,000 = 4,000. So 5,867 − 2,134 is about 4,000.', blue: [] }],
+    ['Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000. 4,996 → □ 2,006 → □', '5,000 ; 2,000', Z({ n: 4996, round: '100' }), { kind: 'est', n: 4, last: '2,006 is before halfway. Round down to 2,000.', blue: [] }],
+    ['Round 7.349. nearest whole number: □ nearest tenth: □ nearest hundredth: □', '7 ; 7.3 ; 7.35', Z({ n: 7.349, round: '1' }), { kind: 'many', n: 4, last: 'Round up to 7.35.', blue: [] }],
+    ['Round each number to the nearest 10. 34 → □ 145 → □ 898 → □', '30 ; 150 ; 900', Z({ n: 145, round: '10' }), { kind: 'many', n: 4, last: '898 is after halfway (895). Round up to 900.', blue: [] }],
+    ['Is 599 closer to 500 or 600?', '600', Z({ n: 599, round: '100' }), { kind: 'round', n: 4, last: 'It is closer to 600.', blue: [] }],
+    ['What number is halfway between 400 and 500?', '450', Z({ n: 450, from: 400, to: 500, round: '100' }), { kind: 'half', n: 3, last: 'Halfway between 400 and 500 is 450.', blue: ['450'] }],
+    ['4,823 is between 4,000 and □ .', '5,000', Z({ n: 4823, from: 4000, to: 5000 }), { kind: 'betw', n: 3, last: '4,823 is past 4,000. It is before 5,000.', blue: [] }],
+    ['Circle the numbers that round to 380. 389 379 371 381 375 385', '379, 381, 375', Z({ n: 371, from: 370, to: 390, round: '10' }), { kind: 'zone', n: 4, last: 'Halfway rounds up: 375 rounds to 380, and 385 rounds to 390.', blue: ['375', '379', '381'] }],
+    ['What is the smallest and the greatest whole number that rounds to 400? smallest □ greatest □', '350 and 449', Z({ n: 350, from: 300, to: 500, round: '100' }), { kind: 'zone', n: 3, last: 'The smallest is 350. The greatest is 449.', blue: ['350', '449'] }],
+    ['Find the greatest whole number that rounds to 70,000 (nearest 10,000).', '74,999', Z({ n: 75000, round: '10000' }), { kind: 'zone', n: 3, last: 'The greatest is 74,999.', blue: ['74,999'] }],
+    ['Circle all the numbers greater than 2.5. 2.48 2.6 2.05 3.1 2.52', '2.6, 3.1, 2.52', Z({ n: 2.5, from: 2, to: 3 }), { kind: 'zone', n: 3, last: '2.6, 3.1, 2.52 are more than 2.5.', blue: ['2.52', '2.6', '3.1'] }],
+    ['Draw an arrow to estimate 7,300. 7,300 is closer to □ than □ .', 'Just left of 7,500. 7,300 is closer to 7,500 than 5,000.', Z({ n: 7300, from: 0, to: 10000 }), { kind: 'about', n: 4, last: '7,300 is closer to 7,500 than 5,000.', blue: null }],
+    ['Estimate 5,867 − 2,134. Round to the nearest 1,000. □ − □ = □', '3,000', Z({ n: 5867, round: '1000' }), null],
+    ['Circle the numbers that round to 380. 389 379 371 381 375 385', '379, 381', Z({ n: 371, from: 370, to: 390, round: '10' }), null],
+    ['Round 384 to the nearest 100. 384 rounds to □.', '300', Z({ n: 384, round: '100' }), null],
+    ['Write the number the arrow points to.', '147', T(47), null],
+  ];
+  const { ctx, p } = await open(b); await tool(p, 'zoomline');
+  for (const [words, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(async ([words, ans, cfg]) => {
+      const TK = window.AwsajTK, NL = window.AwsajNL, keep = NL.problem, d = TK.defs.zoomline, c = TK.live().find(x => x.def === d), sl = ms => new Promise(r => setTimeout(r, ms));
+      NL.problem = () => ({ words, ans, A: NL.numsOf(ans), key: '', el: document.createElement('div') }); let q; try { q = d.fromProb(Object.assign({}, cfg), {}); } finally { NL.problem = keep; }
+      if (!q) return { plan: null };
+      const S = d.init(q, c); S.col = {}; S.ink = []; S.rev = S.rev || {}; S.all = false; Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.loaded = q; c.stp = null; c.mode = 'try'; c.dplan = d.demo(c, {}); if (!c.dplan) return { plan: null };
+      c.draw(); c.v.mrow.querySelector('[data-mode="show"]').click(); const el = document.createElement('div'), txt = h => { el.innerHTML = h.replace(/<br>/g, ' '); return el.textContent.replace(/\s+/g, ' ').trim(); }, out = [], early = [];
+      const blue = () => [...c.v.box.querySelectorAll('.pl-ans text')].map(x => x.textContent);
+      for (let i = 0; i < c.dplan.steps.length; i++) { if (i) c.v.dm.querySelector('[data-dm="next"]').click(); let run = 0; for (let j = 0; j < 5; j++) { await sl(40); const v = c.svg(); run = Math.max(run, v.getAnimations({ subtree: true }).filter(a => a.playState === 'running').length + v.querySelectorAll('.mo-x').length); } out.push(run); if (i === 0) early.push(...blue()); }
+      const svg = c.svg(), vb = svg.viewBox.baseVal, off = [...svg.querySelectorAll('text')].filter(t => { const g = t.getBBox(); return g.x < -2 || g.y < -2 || g.x + g.width > vb.width + 2 || g.y + g.height > vb.height + 2; }).map(t => t.textContent);
+      el.innerHTML = c.dplan.steps[c.dplan.steps.length - 1].say; const e = el.querySelector('.dm-echo');
+      return { plan: 1, kind: c.dplan.kind, n: out.length, still: out.map((x, i) => x ? 0 : i + 1).filter((x, i) => x && i), last: txt(c.dplan.steps[c.dplan.steps.length - 1].say), blue: blue(), early, off, echo: e ? e.textContent.replace(/^\s*Class echo\s*/, '').trim() : '' };
+    }, [words, ans, cfg]);
+    const tag = `zoomline "${words.slice(0, 40)}" ("${ans.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (${r.kind})`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && r.n === want.n, `${tag}: ${want.kind}, ${want.n} steps (${r.kind}, ${r.n})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last), `${tag}: the last step says "${want.last}" with Why ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?:,]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is at most 7 words a chunk ("${r.echo}")`);
+    if (want.blue) ok(JSON.stringify(r.blue) === JSON.stringify(want.blue) && !r.early.length, `${tag}: blue only at the end: ${want.blue} (${r.early} -> ${r.blue})`);
+    ok(!r.still.length, `${tag}: every step moves (${r.still})`); ok(!r.off.length, `${tag}: nothing outside the picture (${r.off})`);
+  }
+  // Try it: a block opens, the arrow moves by the numbers
+  const t = await p.evaluate(() => { const TK = window.AwsajTK, d = TK.defs.zoomline, c = TK.live().find(x => x.def === d), S = d.init({ n: 47, from: 0, to: 100, levels: 1 }, c); Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S, { col: {}, ink: [], rev: S.rev }); c.dplan = null; c.mode = 'try'; c.stp = null; c.draw();
+    d.tap(c, c.svg().querySelector('[data-iv="0_4"]')); const a = c.s.lines.length; d.tap(c, c.svg().querySelector('[data-tick="1_3"]')); const n = c.s.n; d.tap(c, c.svg().querySelector('[data-iv="0_4"]')); return { a, n, z: c.s.lines.length }; });
+  ok(t.a === 2 && t.n === 43 && t.z === 1, `zoomline Try it: tap 40 to 50 opens it, tap 43 moves the arrow, tap again closes (${JSON.stringify(t)})`);
+  ok(!p.errs.length, `zoomline: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
 async function shots(b) {
   if (!SHOTS) return;
   // one tool's shots; a crashed page (a long run) is tried once more
@@ -1603,7 +2374,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await chartDemo(b); await roundingDemo(b); await zoomDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();

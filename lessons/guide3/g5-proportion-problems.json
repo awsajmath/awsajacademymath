@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find the crayons in 1 box first.",
+   "ask": "How many crayons are in 7 boxes?",
    "look_for": {
-    "right": "84",
-    "mistake": "Guesses without looking at the picture."
+    "right": "98",
+    "mistake": "Writes 59: adds 3 because 7 boxes is 3 more than 4 boxes."
    }
   },
   {
    "n": 22,
-   "say": "2 stickers is a fourth of 8 stickers.",
-   "ask": "What do 2 stickers cost?",
+   "say": "4 erasers is a third of 12 erasers.",
+   "ask": "What do 4 erasers cost?",
    "look_for": {
-    "right": "b) QR 1",
-    "mistake": "Chooses a) QR 2: halves QR 4, but 2 stickers are a fourth of 8."
+    "right": "d) QR 2",
+    "mistake": "Chooses a) QR 3: halves QR 6, but 4 erasers are a third of 12."
    }
   },
   {

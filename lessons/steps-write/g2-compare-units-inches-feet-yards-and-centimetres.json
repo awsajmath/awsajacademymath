@@ -101,7 +101,8 @@
    "It is 4 cm long."
   ],
   "answer": "The crayon is 4 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 5, "unit": "cm", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 5, "unit": "cm", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "?"]]}], [{"k": "rule", "hi": 5, "unit": "cm", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"]]}]]
  },
  "pre-1": {
   "goal": "We find: how long the pencil is.",
@@ -117,6 +118,413 @@
    "It is 5 inches long."
   ],
   "answer": "The pencil is 5 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"]]}]]
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 27 = ?",
+  "steps": [
+   "Add the ones: 6 + 7 = 13.",
+   "13 is 1 new ten and 3 ones. Write 3.",
+   "Add the tens: 4 + 2 and the 1 new ten.",
+   "So 46 + 27 = 73."
+  ],
+  "why": "10 ones make 1 new ten. We add it to the tens.",
+  "say": [
+   "Add the ones first.",
+   "10 ones make 1 new ten.",
+   "46 + 27 = 73."
+  ],
+  "answer": "46 + 27 = 73.",
+  "keep": [{"k": "gk", "p": [["tf", 6, 7], ["eq", "6 + 7 = 13", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["", "3"]], {"names": ["new ten", "46", "+ 27", "="], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["?", "3"]], {"names": ["new ten", "46", "+ 27", "="], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["7", "3"]], {"names": ["new ten", "46", "+ 27", "="]}], ["eq", "46 + 27 = {b:73}", 38]]}]
+ },
+ "pre-2": {
+  "goal": "We decide: is 12 inches 1 foot or 1 yard?",
+  "steps": [
+   "1 foot is 1 ruler long. Count the inches on it.",
+   "1 yard is 3 feet: 3 rulers long.",
+   "So circle 1 foot. 12 inches is the same as 1 foot."
+  ],
+  "why": "A yard is 3 times as long as a foot.",
+  "say": [
+   "12 inches make 1 foot.",
+   "3 feet make 1 yard."
+  ],
+  "answer": "12 inches is the same as 1 foot.",
+  "keep": [{"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}]]}, 1, {"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}], ["eq", "12 inches = {b:1 foot}", 32], ["opt", ["1 foot", "1 yard"], {}]]}]
+ },
+ "exit-1": {
+  "goal": "We find: the unit that gives the bigger number.",
+  "steps": [
+   "It is the same pencil, measured 2 times.",
+   "1 centimeter is shorter than 1 inch.",
+   "A smaller unit fits more times along the pencil.",
+   "So circle centimeters."
+  ],
+  "why": "Smaller units: we need more of them.",
+  "say": [
+   "Same pencil, 2 units.",
+   "A centimeter is smaller.",
+   "Smaller unit, bigger number."
+  ],
+  "answer": "Centimeters give the bigger number.",
+  "keep": [-1, {"k": "gk", "p": [["bar", [["inches", [[15, "the same pencil", "y"]]], ["centimeters", [[15, "the same pencil", "y"]]]]]]}, 0, 2, {"k": "gk", "p": [["bar", [["pencil", [[15, "", "y"]]], ["inches", [[2.5, "", "r"], [2.5, "", "r"], [2.5, "", "r"], [2.5, "", "r"], [2.5, "", "r"], [2.5, "", "r"]]], ["cm", [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]]]], ["opt", ["inches", ["centimeters", "now"]]]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["bar", [["pencil", [[15, "", "y"]]], ["6 inches", [[2.5, "1", "r"], [2.5, "2", "r"], [2.5, "3", "r"], [2.5, "4", "r"], [2.5, "5", "r"], [2.5, "6", "r"]]], ["15 cm", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"], [1, "7", "b"], [1, "8", "b"], [1, "9", "b"], [1, "10", "b"], [1, "11", "b"], [1, "12", "b"], [1, "13", "b"], [1, "14", "b"], [1, "15", "b"]]]]]]}, -1]
+ },
+ "ido-2": {
+  "goal": "We find: the units in order, shortest first.",
+  "steps": [
+   "A centimeter is about as wide as a finger. It is the shortest.",
+   "An inch is a little longer: about 2 and a half centimeters.",
+   "A foot is 12 inches: 1 ruler.",
+   "A yard is 3 feet: the longest.",
+   "So the order is centimeter, inch, foot, yard."
+  ],
+  "why": "Each unit is longer than the one before it.",
+  "say": [
+   "Centimeter, then inch.",
+   "Then foot, then yard.",
+   "Shortest to longest."
+  ],
+  "answer": "The order is centimeter, inch, foot, yard.",
+  "keep": [{"k": "gk", "p": [["bar", [["centimeter", [[1, "1 cm", "b"]]], ["inch", [[2.5, "1 inch", "r"]]]], {}], ["t", "shown bigger here", "k", 24]]}, {"k": "gk", "p": [["bar", [["centimeter", [[1, "1 cm", "b"]]], ["inch", [[1, "1 cm", "r"], [1, "1 cm", "r"], [0.5, "half", "r"]]]], {}], ["t", "shown bigger here", "k", 24]]}, {"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}]]}, {"k": "gk", "p": [["bar", [["foot", [[1, "1 foot", "g"]]], ["yard", [[1, "1 foot", "p"], [1, "1 foot", "p"], [1, "1 foot", "p"]]]], {}]]}, {"k": "gk", "p": [["trk", ["centimeter", "inch", "foot", "yard"], {"z": 22, "per": 4}], ["bar", [["centimeter", [[1, "", "b"]]], ["inch", [[2.5, "", "r"]]], ["foot", [[30, "", "g"]]], ["yard", [[90, "", "p"]]]], {}]]}]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Sara's number bigger or smaller?",
+  "steps": [
+   "Ali and Sara measure the same book.",
+   "1 centimeter is shorter than 1 inch.",
+   "A smaller unit fits more times.",
+   "So Sara's number is bigger. Circle bigger."
+  ],
+  "why": "Centimeters are smaller than inches, and more of them fit along the book.",
+  "say": [
+   "Same book, 2 units.",
+   "A centimeter is smaller.",
+   "Smaller unit, bigger number."
+  ],
+  "answer": "Sara's number is bigger than 10."
+ },
+ "youdo-5": {
+  "goal": "We decide: in feet, is the number bigger or smaller?",
+  "steps": [
+   "The door is 2 yards tall.",
+   "1 yard = 3 feet. A foot is smaller than a yard.",
+   "2 yards is 3 + 3 = 6 feet.",
+   "So the number is bigger: 6 is greater than 2. Circle bigger."
+  ],
+  "why": "Feet are smaller than yards, and more of them fit.",
+  "say": [
+   "1 yard is 3 feet.",
+   "2 yards is 6 feet.",
+   "Smaller unit, bigger number."
+  ],
+  "answer": "The number is bigger: 2 yards = 6 feet.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["1 yard", [[3, "1 yard", "r"]]], ["feet", [[1, "1 foot", "b"], [1, "1 foot", "b"], [1, "1 foot", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["yards", [[3, "1 yard", "r"], [3, "1 yard", "r"]]], ["feet", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"]]]]], ["eq", "3 + 3 = 6", 34]]}, {"k": "gk", "p": [["bar", [["yards", [[3, "1 yard", "r"], [3, "1 yard", "r"]]], ["feet", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"]]]]], ["opt", [["bigger", "now"], "smaller"]]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: which is longer, 3 feet or 1 yard.",
+  "steps": [
+   "Change 1 yard to feet: 1 yard = 3 feet.",
+   "Compare 3 feet and 3 feet.",
+   "So circle the same."
+  ],
+  "why": "1 yard is 3 feet long, and the 2 bars match.",
+  "say": [
+   "1 yard is 3 feet.",
+   "3 feet and 3 feet.",
+   "They are the same."
+  ],
+  "answer": "They are the same: 3 feet = 1 yard."
+ },
+ "ido-0": {
+  "goal": "We find: the length of the ribbon in small cubes and in big cubes.",
+  "steps": [
+   "Count the small cubes.",
+   "1 big cube is as long as 2 small cubes.",
+   "Count the big cubes.",
+   "So the ribbon is 8 small cubes long and 4 big cubes long."
+  ],
+  "why": "A big cube is longer than a small cube, so we need fewer big cubes.",
+  "say": [
+   "Big cubes, fewer cubes.",
+   "8 small cubes.",
+   "4 big cubes."
+  ],
+  "answer": "The ribbon is 8 small cubes long and 4 big cubes long.",
+  "pic": {
+   "fp": "c3qp0",
+   "make": [
+    ["Take a ribbon and put it on the table.", {"k": "own", "marks": [["fill", 0, 43, 302, 123, "w"]], "crop": [0, 0, 302, 166]}],
+    ["Put small cubes under the ribbon. Start at the left end. Leave no gaps.", {"k": "own", "marks": [["fill", 117.5, 46, 186, 40, "w"], ["fill", 8, 90, 302, 74, "w"]]}],
+    ["Go on to the other end. Then put big cubes under the small cubes.", {"k": "own", "marks": [["fill", 83.5, 90, 302, 74, "w"]]}]
+   ],
+   "see": [
+    ["Look at the ribbon. There are small cubes under it, then big cubes.", {"k": "own"}],
+    ["Count the small cubes from the left end: 1, 2, 3, ...", {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20]]}],
+    ["Look at 1 big cube. It is as long as 2 small cubes.", {"k": "own", "marks": [["path", "M14,46 h68 v114 h-68 Z", "r"]]}],
+    ["Now count the big cubes from the left end: 1, 2, ...", {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20], ["t", 48, 126, "1", "w", 28], ["t", 116, 126, "2", "w", 28]]}],
+    ["So finish both counts. Write the 2 numbers.", {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20], ["t", 48, 126, "1", "w", 28], ["t", 116, 126, "2", "w", 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20]]},
+    {"k": "own", "marks": [["path", "M14,46 h68 v114 h-68 Z", "r"]]},
+    {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20], ["t", 48, 126, "1", "w", 28], ["t", 116, 126, "2", "w", 28]]},
+    {"k": "own", "marks": [["t", 31, 65, "1", "b", 28], ["t", 65, 65, "2", "b", 28], ["t", 99, 65, "3", "b", 28], ["t", 133, 65, "4", "b", 28], ["t", 167, 65, "5", "b", 28], ["t", 201, 65, "6", "b", 28], ["t", 235, 65, "7", "b", 28], ["t", 269, 65, "8", "b", 28], ["t", 48, 126, "1", "b", 36], ["t", 116, 126, "2", "b", 36], ["t", 184, 126, "3", "b", 36], ["t", 252, 126, "4", "b", 36]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the length of the straw in small cubes and in big cubes.",
+  "steps": [
+   "Count the small cubes.",
+   "1 big cube is as long as 2 small cubes.",
+   "Count the big cubes.",
+   "So the straw is 10 small cubes long and 5 big cubes long."
+  ],
+  "why": "A big cube is longer than a small cube, so we need fewer big cubes.",
+  "say": [
+   "Big cubes, fewer cubes.",
+   "10 small cubes.",
+   "5 big cubes."
+  ],
+  "answer": "The straw is 10 small cubes long and 5 big cubes long.",
+  "pic": {
+   "fp": "517lgw",
+   "make": [
+    ["Take a straw and put it on the table.", {"k": "own", "marks": [["fill", 0, 43, 370, 123, "w"]], "crop": [0, 0, 370, 166]}],
+    ["Put small cubes under the straw. Start at the left end. Leave no gaps.", {"k": "own", "marks": [["fill", 117.5, 46, 254, 40, "w"], ["fill", 8, 90, 370, 74, "w"]]}],
+    ["Go on to the other end. Then put big cubes under the small cubes.", {"k": "own", "marks": [["fill", 83.5, 90, 370, 74, "w"]]}]
+   ],
+   "see": [
+    ["Look at the straw. There are small cubes under it, then big cubes.", {"k": "own"}],
+    ["Count the small cubes from the left end: 1, 2, 3, ...", {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20]]}],
+    ["Look at 1 big cube. It is as long as 2 small cubes.", {"k": "own", "marks": [["path", "M14,46 h68 v114 h-68 Z", "r"]]}],
+    ["Count the big cubes: 1, 2, ... Will this number be bigger or smaller?", {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20], ["t", 48, 126, "1", "w", 28], ["t", 116, 126, "2", "w", 28]]}],
+    ["So finish both counts. Write the 2 numbers.", {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20], ["t", 48, 126, "1", "w", 28], ["t", 116, 126, "2", "w", 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20]]},
+    {"k": "own", "marks": [["path", "M14,46 h68 v114 h-68 Z", "r"]]},
+    {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20], ["t", 48, 126, "1", "w", 28], ["t", 116, 126, "2", "w", 28]]},
+    {"k": "own", "marks": [["t", 31, 65, "1", "b", 28], ["t", 65, 65, "2", "b", 28], ["t", 99, 65, "3", "b", 28], ["t", 133, 65, "4", "b", 28], ["t", 167, 65, "5", "b", 28], ["t", 201, 65, "6", "b", 28], ["t", 235, 65, "7", "b", 28], ["t", 269, 65, "8", "b", 28], ["t", 303, 65, "9", "b", 28], ["t", 337, 65, "10", "b", 28], ["t", 48, 126, "1", "b", 36], ["t", 116, 126, "2", "b", 36], ["t", 184, 126, "3", "b", 36], ["t", 252, 126, "4", "b", 36], ["t", 320, 126, "5", "b", 36]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the length of the crayon in small cubes and in big cubes.",
+  "steps": [
+   "Count the small cubes.",
+   "1 big cube is as long as 2 small cubes.",
+   "Count the big cubes.",
+   "So the crayon is 6 small cubes long and 3 big cubes long."
+  ],
+  "why": "A big cube is longer than a small cube, so we need fewer big cubes.",
+  "say": [
+   "Big cubes, fewer cubes.",
+   "6 small cubes.",
+   "3 big cubes."
+  ],
+  "answer": "The crayon is 6 small cubes long and 3 big cubes long.",
+  "pic": {
+   "fp": "1eb15gy",
+   "make": [
+    ["Take a crayon and put it on the table.", {"k": "own", "marks": [["fill", 0, 43, 234, 123, "w"]], "crop": [0, 0, 234, 166]}],
+    ["Put small cubes under the crayon. Start at the left end. Leave no gaps.", {"k": "own", "marks": [["fill", 117.5, 46, 118, 40, "w"], ["fill", 8, 90, 234, 74, "w"]]}],
+    ["Go on to the other end. Then put big cubes under the small cubes.", {"k": "own", "marks": [["fill", 83.5, 90, 234, 74, "w"]]}]
+   ],
+   "see": [
+    ["Look at the crayon. There are small cubes under it, then big cubes.", {"k": "own"}],
+    ["Count the small cubes from the left end: 1, 2, 3, ...", {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20]]}],
+    ["Look at 1 big cube. It is as long as 2 small cubes.", {"k": "own", "marks": [["path", "M14,46 h68 v114 h-68 Z", "r"]]}],
+    ["Now count the big cubes from the left end: 1, 2, ...", {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20], ["t", 48, 126, "1", "w", 28], ["t", 116, 126, "2", "w", 28]]}],
+    ["So finish both counts. Write the 2 numbers.", {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20], ["t", 48, 126, "1", "w", 28], ["t", 116, 126, "2", "w", 28]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20]]},
+    {"k": "own", "marks": [["path", "M14,46 h68 v114 h-68 Z", "r"]]},
+    {"k": "own", "marks": [["t", 31, 65, "1", "n", 20], ["t", 65, 65, "2", "n", 20], ["t", 99, 65, "3", "n", 20], ["t", 48, 126, "1", "w", 28], ["t", 116, 126, "2", "w", 28]]},
+    {"k": "own", "marks": [["t", 31, 65, "1", "b", 28], ["t", 65, 65, "2", "b", 28], ["t", 99, 65, "3", "b", 28], ["t", 133, 65, "4", "b", 28], ["t", 167, 65, "5", "b", 28], ["t", 201, 65, "6", "b", 28], ["t", 48, 126, "1", "b", 36], ["t", 116, 126, "2", "b", 36], ["t", 184, 126, "3", "b", 36]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the length of the pencil in inches and in cm.",
+  "steps": [
+   "Start at 0 on both rulers.",
+   "Follow the end of the pencil to the inch ruler: 4 inches.",
+   "Follow it to the cm ruler. Find the closest cm mark.",
+   "So the pencil is 4 inches long. It is about 10 cm long."
+  ],
+  "why": "A cm is smaller than an inch, so we need more cm for the same length.",
+  "say": [
+   "Start at 0.",
+   "It is 4 inches long.",
+   "It is about 10 cm long."
+  ],
+  "answer": "The pencil is 4 inches long, or about 10 cm.",
+  "pic": {
+   "fp": "1t09lk2",
+   "make": [
+    ["Put the pencil on the inch side of a ruler. One end is at 0.", {"k": "rule", "hi": 5, "unit": "in", "obj": [0, 4, "pencil"]}],
+    ["Look at the other end. Read the inch mark there.", {"k": "rule", "hi": 5, "unit": "in", "obj": [0, 4, "pencil"], "mark": [[4, "?"]]}],
+    ["Turn the ruler to the cm side. Put the end at 0 again. Read the closest cm mark.", {"k": "rule", "hi": 12, "unit": "cm", "obj": [0, 10.16, "pencil"], "mark": [[10.16, "?"]]}]
+   ],
+   "see": [
+    ["Look at the pencil. There are 2 rulers under it: inches and cm.", {"k": "own"}],
+    ["Find 0 on both rulers. The pencil starts at 0.", {"k": "own", "marks": [["ring", 10, 42, 24, 51], ["ring", 10, 104, 24, 44]]}],
+    ["Look at 1 inch. More than 2 cm fit in 1 inch. A cm is a smaller unit.", {"k": "own", "marks": [["fill", 22, 44, 56, 24, "g"], ["fill", 22, 106, 56, 20, "g"]]}],
+    ["Follow the line from the end down to the inch ruler. Read the number there.", {"k": "own", "marks": [["arrow", 246, 18, 246, 62, "r"]]}],
+    ["So write the inches. Then follow the line to the cm ruler. Write the closest number.", {"k": "own", "marks": [["arrow", 246, 93, 246, 122, "r"]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the length of the marker in inches and in cm.",
+  "steps": [
+   "Start at 0 on both rulers.",
+   "Follow the end of the marker to the inch ruler: 6 inches.",
+   "Follow it to the cm ruler. Find the closest cm mark.",
+   "So the marker is 6 inches long. It is about 15 cm long."
+  ],
+  "why": "A cm is smaller than an inch, so we need more cm for the same length.",
+  "say": [
+   "Start at 0.",
+   "It is 6 inches long.",
+   "It is about 15 cm long."
+  ],
+  "answer": "The marker is 6 inches long, or about 15 cm.",
+  "pic": {
+   "fp": "scf0tn",
+   "make": [
+    ["Put the marker on the inch side of a ruler. One end is at 0.", {"k": "rule", "hi": 7, "unit": "in", "obj": [0, 6, "marker"]}],
+    ["Look at the other end. Read the inch mark there.", {"k": "rule", "hi": 7, "unit": "in", "obj": [0, 6, "marker"], "mark": [[6, "?"]]}],
+    ["Turn the ruler to the cm side. Put the end at 0 again. Read the closest cm mark.", {"k": "rule", "hi": 17, "unit": "cm", "obj": [0, 15.24, "marker"], "mark": [[15.24, "?"]]}]
+   ],
+   "see": [
+    ["Look at the marker. There are 2 rulers under it: inches and cm.", {"k": "own"}],
+    ["Find 0 on both rulers. The marker starts at 0.", {"k": "own", "marks": [["ring", 10, 42, 24, 51], ["ring", 10, 104, 24, 44]]}],
+    ["Look at 1 inch. More than 2 cm fit in 1 inch. A cm is a smaller unit.", {"k": "own", "marks": [["fill", 22, 44, 56, 24, "g"], ["fill", 22, 106, 56, 20, "g"]]}],
+    ["Follow the line from the end down to the inch ruler. Read the number there.", {"k": "own", "marks": [["arrow", 358, 18, 358, 62, "r"]]}],
+    ["So write the inches. Then follow the line to the cm ruler. Write the closest number.", {"k": "own", "marks": [["arrow", 358, 93, 358, 122, "r"]]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the length of the eraser in inches and in cm.",
+  "steps": [
+   "Start at 0 on both rulers.",
+   "Follow the end of the eraser to the inch ruler: 2 inches.",
+   "Follow it to the cm ruler. Find the closest cm mark.",
+   "So the eraser is 2 inches long. It is about 5 cm long."
+  ],
+  "why": "A cm is smaller than an inch, so we need more cm for the same length.",
+  "say": [
+   "Start at 0.",
+   "It is 2 inches long.",
+   "It is about 5 cm long."
+  ],
+  "answer": "The eraser is 2 inches long, or about 5 cm.",
+  "pic": {
+   "fp": "wezol7",
+   "make": [
+    ["Put the eraser on the inch side of a ruler. One end is at 0.", {"k": "rule", "hi": 4, "unit": "in", "obj": [0, 2, "eraser"]}],
+    ["Look at the other end. Read the inch mark there.", {"k": "rule", "hi": 4, "unit": "in", "obj": [0, 2, "eraser"], "mark": [[2, "?"]]}],
+    ["Turn the ruler to the cm side. Put the end at 0 again. Read the closest cm mark.", {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 5.08, "eraser"], "mark": [[5.08, "?"]]}]
+   ],
+   "see": [
+    ["Look at the eraser. There are 2 rulers under it: inches and cm.", {"k": "own"}],
+    ["Find 0 on both rulers. The eraser starts at 0.", {"k": "own", "marks": [["ring", 10, 42, 24, 51], ["ring", 10, 104, 24, 44]]}],
+    ["Look at 1 inch. More than 2 cm fit in 1 inch. A cm is a smaller unit.", {"k": "own", "marks": [["fill", 22, 44, 56, 24, "g"], ["fill", 22, 106, 56, 20, "g"]]}],
+    ["Follow the line from the end down to the inch ruler. Read the number there.", {"k": "own", "marks": [["arrow", 134, 18, 134, 62, "r"]]}],
+    ["So write the inches. Then follow the line to the cm ruler. Write the closest number.", {"k": "own", "marks": [["arrow", 134, 93, 134, 122, "r"]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the length of the glue stick in inches and in cm.",
+  "steps": [
+   "Start at 0 on both rulers.",
+   "Follow the end of the glue stick to the inch ruler: 3 inches.",
+   "Follow it to the cm ruler. Find the closest cm mark.",
+   "So the glue stick is 3 inches long. It is about 8 cm long."
+  ],
+  "why": "A cm is smaller than an inch, so we need more cm for the same length.",
+  "say": [
+   "Start at 0.",
+   "It is 3 inches long.",
+   "It is about 8 cm long."
+  ],
+  "answer": "The glue stick is 3 inches long, or about 8 cm.",
+  "pic": {
+   "fp": "1t03oq4",
+   "make": [
+    ["Put the glue stick on the inch side of a ruler. One end is at 0.", {"k": "rule", "hi": 5, "unit": "in", "obj": [0, 3, "glue stick"]}],
+    ["Look at the other end. Read the inch mark there.", {"k": "rule", "hi": 5, "unit": "in", "obj": [0, 3, "glue stick"], "mark": [[3, "?"]]}],
+    ["Turn the ruler to the cm side. Put the end at 0 again. Read the closest cm mark.", {"k": "rule", "hi": 12, "unit": "cm", "obj": [0, 7.62, "glue stick"], "mark": [[7.62, "?"]]}]
+   ],
+   "see": [
+    ["Look at the glue stick. There are 2 rulers under it: inches and cm.", {"k": "own"}],
+    ["Find 0 on both rulers. The glue stick starts at 0.", {"k": "own", "marks": [["ring", 10, 42, 24, 51], ["ring", 10, 104, 24, 44]]}],
+    ["Look at 1 inch. More than 2 cm fit in 1 inch. A cm is a smaller unit.", {"k": "own", "marks": [["fill", 22, 44, 56, 24, "g"], ["fill", 22, 106, 56, 20, "g"]]}],
+    ["Follow the line from the end down to the inch ruler. Read the number there.", {"k": "own", "marks": [["arrow", 190, 18, 190, 62, "r"]]}],
+    ["So write the inches. Then follow the line to the cm ruler. Write the closest number.", {"k": "own", "marks": [["arrow", 190, 93, 190, 122, "r"]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the length of the ribbon in feet.",
+  "steps": [
+   "The ribbon is 12 inches long.",
+   "A foot ruler is 12 inches long.",
+   "The ribbon and the ruler are the same length.",
+   "So 12 inches = 1 foot. The ribbon is 1 foot long."
+  ],
+  "why": "A foot is a bigger unit. 12 inches fit in it.",
+  "say": [
+   "The ribbon is 12 inches.",
+   "12 inches make 1 foot."
+  ],
+  "answer": "Mariam's ribbon is 1 foot long.",
+  "pic": {
+   "fp": "1tg5ovi",
+   "make": [
+    ["Take a ruler with 12 inches. This ruler is called a foot ruler.", {"k": "rule", "hi": 12, "unit": "in"}],
+    ["Put Mariam's ribbon on the ruler. One end is at 0.", {"k": "rule", "hi": 12, "unit": "in", "obj": [0, 12, "ribbon"]}],
+    ["Look at the other end. How many foot rulers do you need for the ribbon?", {"k": "rule", "hi": 12, "unit": "in", "obj": [0, 12, "ribbon"], "mark": [[12, "end"]]}]
+   ],
+   "see": [
+    ["Look at Mariam's ribbon and the ruler.", {"k": "own"}],
+    ["The ribbon starts at 0 and ends at 12. It is 12 inches long.", {"k": "own", "marks": [["ring", 6, 52, 24, 45], ["ring", 387, 52, 30, 45]]}],
+    ["This ruler is a foot ruler: 12 inches from end to end. Look at both together.", {"k": "own", "marks": [["path", "M18,4 H402 V74 H18 Z", "r"]]}],
+    ["So count the foot rulers under the ribbon. Write the length in feet.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["12 inches = ? foot"]}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the length of the brush in inches and in centimeters.",
+  "steps": [
+   "Look at the start of the brush. It lines up with 0 on each ruler.",
+   "Look at the end of the brush. Read the inches ruler: 5 inches.",
+   "Read the centimeter ruler: about 13 cm.",
+   "So the brush is 5 inches long. That is about 13 cm."
+  ],
+  "why": "The brush has 1 length. Inches are longer than centimeters, so we need fewer inches.",
+  "say": [
+   "Start at 0.",
+   "Read the end of the brush.",
+   "5 inches is about 13 cm."
+  ],
+  "answer": "5 inches and about 13 cm.",
+  "keep": [{"k": "own", "marks": [["ring", 8.0, 65.0, 28, 30], ["ring", 10.0, 124.0, 24, 24]]}, {"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32]]}, {"k": "own", "marks": [["ring", 295.6, 124.0, 26, 24]]}, [{"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32], ["ring", 295.6, 124.0, 26, 24]]}, {"k": "eq", "rows": ["5 inches is about 13 cm"]}]],
+  "pic": {"fp": "13mrahz", "make": [
+    ["Cut a paper strip as long as the brush.", [{"k": "own", "crop": [19, 4, 286, 30]}, {"k": "bar", "rows": [{"parts": [[280, "strip", "y"]]}]}]],
+    ["Put the strip at 0 on the inch ruler. Read its end.", {"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "strip"]}],
+    ["Put the strip at 0 on the cm ruler. Which mark is nearest?", {"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12.7, "strip"]}]], "see": [
+    ["How long is the brush? There are 2 rulers.", {"k": "own"}],
+    ["Look at the start. It is at 0 on both rulers.", {"k": "own", "marks": [["line", 22, 19, 22, 126, "b"], ["ring", 10, 66, 24, 28], ["ring", 10, 126, 24, 24]]}],
+    ["Look at the end on the inch ruler. What number is it?", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["ring", 288, 65, 28, 30]]}, {"k": "eq", "rows": ["? inches"]}]],
+    ["Look at the end on the cm ruler. Which number is nearest?", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["line", 302, 96, 302, 127, "r"], ["ring", 274, 125, 48, 25]]}, {"k": "eq", "rows": ["? cm"]}]],
+    ["So write the inches and the nearest centimeter.", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["line", 302, 96, 302, 127, "r"]]}, {"k": "eq", "rows": ["? inches", "? cm"]}]]]}
  }
 }

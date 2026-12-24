@@ -84,7 +84,8 @@
    "The bucket holds the most."
   ],
   "answer": "B, the bucket, can hold the most water.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [-1, -1, -1]
  },
  "ido-1": {
   "goal": "We decide: which word fits the glass?",
@@ -98,7 +99,21 @@
    "Water to the top is full.",
    "The glass is full."
   ],
-  "answer": "The glass is full."
+  "answer": "The glass is full.",
+  "pic": {
+   "fp": "o8ure6",
+   "make": [
+    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 122, 192, "w"]]}],
+    ["Pour. Make your cup look like the picture.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 193.3, 160, 8.699999999999989, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Touch the top of the cup. Touch the water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 193.3, 160, 8.699999999999989, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["line", 6, 14, 140, 14, "r"]]}]
+   ],
+   "see": [
+    ["Look at the glass. Find the water.", {"k": "own"}],
+    ["Point to the top of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"]]}],
+    ["Point to the water. Does it go to the top?", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"], ["arrow", 73, 100, 73, 22, "n"]]}],
+    ["So circle the word that fits.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["empty", "full"]}]]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We decide: which word fits the glass?",
@@ -113,7 +128,21 @@
    "but not at the top,",
    "is nearly full."
   ],
-  "answer": "The glass is nearly full."
+  "answer": "The glass is nearly full.",
+  "pic": {
+   "fp": "yxvkv4",
+   "make": [
+    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 122, 192, "w"]]}],
+    ["Pour. Make your cup look like the picture.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 167.3, 160, 34.69999999999999, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Touch the top of the cup. Touch the water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 167.3, 160, 34.69999999999999, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["line", 6, 14, 140, 14, "r"], ["line", 12, 50.2, 134, 50.2, "b"]]}]
+   ],
+   "see": [
+    ["Look at the glass. Find the water.", {"k": "own"}],
+    ["Point to the top of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"]]}],
+    ["Point to the water. Is it close to the top?", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"], ["line", 12, 50.2, 134, 50.2, "b"]]}],
+    ["So circle the words that fit.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["nearly empty", "nearly full"]}]]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We decide: which word fits the glass?",
@@ -127,7 +156,21 @@
    "A little water at the bottom",
    "is nearly empty."
   ],
-  "answer": "The glass is nearly empty."
+  "answer": "The glass is nearly empty.",
+  "pic": {
+   "fp": "1elw662",
+   "make": [
+    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 122, 192, "w"]]}],
+    ["Pour. Make your cup look like the picture.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 70.2, 160, 131.8, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Touch the top of the cup. Touch the water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 70.2, 160, 131.8, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["line", 6, 14, 140, 14, "r"], ["line", 12, 177.5, 134, 177.5, "b"]]}]
+   ],
+   "see": [
+    ["Look at the glass. Find the water.", {"k": "own"}],
+    ["Point to the top of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"]]}],
+    ["Point to the water. Is it close to the top or bottom?", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"], ["line", 12, 177.5, 134, 177.5, "b"]]}],
+    ["So circle the words that fit.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["empty", "nearly empty", "nearly full", "full"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is Faisal right that they cannot both be nearly full?",
@@ -142,7 +185,21 @@
    "Both are close to the top,",
    "so both are nearly full."
   ],
-  "answer": "False. Both are close to the top, so both are nearly full."
+  "answer": "False. Both are close to the top, so both are nearly full.",
+  "pic": {
+   "fp": "1eo85qn",
+   "make": [
+    ["Take a short glass and a tall glass.", {"k": "own", "crop": [-4, -6, 256, 262], "marks": [["fill", 12, 30, 86, 118.1, "w"], ["fill", 176, 38, 56, 160.1, "w"]]}],
+    ["Pour water in A. Stop close to the top.", {"k": "own", "crop": [-4, -6, 256, 262], "marks": [["fill", 176, 38, 56, 160.1, "w"]]}],
+    ["Do the same in B. Look at the 2 gaps.", {"k": "own", "crop": [-4, -6, 256, 262]}]
+   ],
+   "see": [
+    ["Read it two times. Look at the 2 glasses.", {"k": "own"}],
+    ["Glass A: is the water close to the top?", {"k": "own", "crop": [-4, -6, 256, 262], "marks": [["line", 4, 14, 106, 14, "r"], ["line", 12, 36, 98, 36, "b"]]}],
+    ["Glass B: is the water close to the top?", {"k": "own", "crop": [-4, -6, 256, 262], "marks": [["line", 4, 14, 106, 14, "r"], ["line", 12, 36, 98, 36, "b"], ["line", 168, 14, 240, 14, "r"], ["line", 176, 43.6, 232, 43.6, "b"]]}],
+    ["So is Faisal right? Circle True or False.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: where to draw the water to make the glass nearly full.",
@@ -158,21 +215,60 @@
    "with a small gap."
   ],
   "answer": "Draw water close to the top, but not to the top.",
-  "note": "Answers vary: water close to the top with a small gap is right."
+  "note": "Any water line close to the top, but not at the top, is right.",
+  "pic": {
+   "fp": "dmgv9q",
+   "make": [
+    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Pour some water. Is it close to the top yet?", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 106.4, 160, 95.6, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 130, 122, 74, "b"]]}],
+    ["Pour more, slowly. Leave a small gap at the top.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 106.4, 160, 95.6, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 130, 122, 74, "b"], ["line", 6, 14, 140, 14, "r"], ["arrow", 73, 122, 73, 62, "b"], ["t", 73, 38, "?", "r", 34]]}]
+   ],
+   "see": [
+    ["Look at the glass. It has no water.", {"k": "own"}],
+    ["Point to the top of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"]]}],
+    ["Go down a little. Leave a small gap.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"], ["arrow", 73, 14, 73, 40, "b"]]}],
+    ["So draw a line there. Color the water under it.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"], ["arrow", 73, 14, 73, 40, "b"], ["t", 73, 120, "?", "b", 50]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"]]},
+    {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"], ["arrow", 73, 14, 73, 40, "b"]]},
+    {"k": "own", "marks": [["line", 12, 40, 134, 40, "b"], ["t", 73, 120, "?", "b", 50]], "crop": [-4, -6, 158, 222]},
+    {"k": "own", "marks": [["fill", 12, 40, 122, 164, "b"], ["line", 12, 40, 134, 40, "b"]], "crop": [-4, -6, 158, 222]}
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We decide: which word fits the glass?",
   "steps": [
-   "Find the water level.",
-   "There is nothing inside.",
-   "So circle empty."
+   "Look inside the glass.",
+   "Go down to the bottom. There is no water.",
+   "So circle empty. The glass is empty."
   ],
   "why": "Nothing inside is empty.",
   "say": [
    "Nothing inside is empty.",
    "The glass is empty."
   ],
-  "answer": "The glass is empty."
+  "answer": "The glass is empty.",
+  "pic": {
+   "fp": "o8ure6",
+   "make": [
+    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Do not pour. Look at the picture: match it.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Put your finger in the cup. Is it wet?", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["arrow", 73.0, 2, 73.0, 174, "r"]]}]
+   ],
+   "see": [
+    ["Look inside the glass.", {"k": "own"}],
+    ["Point to the top of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"]]}],
+    ["Go down to the bottom. Is there any water?", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["arrow", 73.0, 2, 73.0, 190, "r"]]}],
+    ["So circle the word that fits.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["empty", "full"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We decide: which word fits the glass?",
@@ -186,7 +282,21 @@
    "Water to the top is full.",
    "The glass is full."
   ],
-  "answer": "The glass is full."
+  "answer": "The glass is full.",
+  "pic": {
+   "fp": "189jxy7",
+   "make": [
+    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 330, 220], "marks": [["fill", -192, 44, 160, 152, "b"], ["path", "M-194,18 V198 H-30 V34 L-16,18", "n"], ["path", "M-194,58 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 12, 56, 186, "w"]]}],
+    ["Pour. Make your cup look like the picture.", {"k": "own", "crop": [-240, -8, 330, 220], "marks": [["fill", -192, 107.7, 160, 88.3, "b"], ["path", "M-194,18 V198 H-30 V34 L-16,18", "n"], ["path", "M-194,58 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Touch the top of the cup. Touch the water.", {"k": "own", "crop": [-240, -8, 330, 220], "marks": [["fill", -192, 107.7, 160, 88.3, "b"], ["path", "M-194,18 V198 H-30 V34 L-16,18", "n"], ["path", "M-194,58 q-36,0 -36,36 t36,36", "n"], ["line", 6, 14, 74, 14, "r"]]}]
+   ],
+   "see": [
+    ["Look at the glass. Find the water.", {"k": "own"}],
+    ["Point to the top of the glass.", {"k": "own", "crop": [-4, -6, 92, 216], "marks": [["line", 6, 14, 74, 14, "r"]]}],
+    ["Point to the water. Is there a gap at the top?", {"k": "own", "crop": [-4, -6, 92, 216], "marks": [["line", 6, 14, 74, 14, "r"], ["arrow", 40, 100, 40, 22, "n"]]}],
+    ["So circle the word that fits.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["empty", "nearly empty", "nearly full", "full"]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We decide: which word fits the glass?",
@@ -200,14 +310,28 @@
    "Close to the top is nearly full.",
    "The glass is nearly full."
   ],
-  "answer": "The glass is nearly full."
+  "answer": "The glass is nearly full.",
+  "pic": {
+   "fp": "1elw662",
+   "make": [
+    ["Take a clear jug. It has no water yet.", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["fill", 12, 30, 128, 158, "w"]]}],
+    ["Pour in water. Make it look like the picture.", {"k": "own", "crop": [-6, -6, 240, 208]}],
+    ["Touch the top of the jug. Touch the water.", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["line", 4, 28, 146, 28, "r"], ["line", 12, 52.3, 140, 52.3, "b"]]}]
+   ],
+   "see": [
+    ["Look at the jug. Find the water.", {"k": "own"}],
+    ["Point to the top of the jug.", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["line", 4, 28, 146, 28, "r"]]}],
+    ["Point to the water. Is there a gap at the top?", {"k": "own", "crop": [-6, -6, 240, 208], "marks": [["line", 4, 28, 146, 28, "r"], ["line", 12, 52.3, 140, 52.3, "b"]]}],
+    ["So circle the words that fit.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["empty", "nearly empty", "nearly full", "full"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: which glass is nearly empty?",
   "steps": [
-   "Look at A, B and C.",
    "Nearly empty is a little water at the bottom.",
-   "B has a little water at the bottom.",
+   "A: close to the top. C: to the top.",
+   "B: only a little water.",
    "So circle B. It is nearly empty."
   ],
   "why": "A little water at the bottom is nearly empty.",
@@ -215,7 +339,22 @@
    "A little water at the bottom",
    "is nearly empty."
   ],
-  "answer": "B is nearly empty."
+  "answer": "B is nearly empty.",
+  "pic": {
+   "fp": "au0nce",
+   "make": [
+    ["Take 3 clear cups.", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["fill", 12, 5, 99.5, 164, "w"], ["fill", 189, 5, 99.5, 164, "w"], ["fill", 366, 5, 99.5, 164, "w"]]}],
+    ["Pour water. Make your cups look like the picture.", {"k": "own", "crop": [-4, -8, 485.5, 233]}],
+    ["Touch the water in each cup. Which has a little?", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["line", 4, 14, 119.5, 14, "r"], ["line", 12, 39.2, 111.5, 39.2, "b"], ["line", 181, 14, 296.5, 14, "r"], ["line", 189, 152.4, 288.5, 152.4, "b"], ["line", 358, 14, 473.5, 14, "r"]]}]
+   ],
+   "see": [
+    ["Look at the water in each glass.", {"k": "own"}],
+    ["Look at A. Is the water low?", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["line", 4, 14, 119.5, 14, "r"], ["line", 12, 39.2, 111.5, 39.2, "b"]]}],
+    ["Look at B. Is the water low?", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["line", 4, 14, 119.5, 14, "r"], ["line", 12, 39.2, 111.5, 39.2, "b"], ["line", 181, 14, 296.5, 14, "r"], ["line", 189, 152.4, 288.5, 152.4, "b"]]}],
+    ["Look at C. Is the water low?", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["line", 4, 14, 119.5, 14, "r"], ["line", 12, 39.2, 111.5, 39.2, "b"], ["line", 181, 14, 296.5, 14, "r"], ["line", 189, 152.4, 288.5, 152.4, "b"], ["line", 358, 14, 473.5, 14, "r"]]}],
+    ["So circle the glass with only a little water.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: is Lulwa right that the jug has more water?",
@@ -230,7 +369,22 @@
    "A big jug can be empty.",
    "I look inside."
   ],
-  "answer": "False. The jug is empty, so the glass has more water."
+  "answer": "False. The jug is empty, so the glass has more water.",
+  "pic": {
+   "fp": "142un14",
+   "make": [
+    ["Take a big jug and a small glass.", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["fill", 256, 20, 86, 128, "w"]]}],
+    ["Pour water in the glass only.", {"k": "own", "crop": [-6, -6, 370, 222]}],
+    ["Put your hand in the jug. Is there any water?", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["arrow", 65, 24, 65, 130, "r"], ["t", 97, 90, "?", "r", 34]]}]
+   ],
+   "see": [
+    ["Read it two times. Look at the jug and glass.", {"k": "own"}],
+    ["The jug is bigger. Trace it.", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["path", "M0,10 L10,25 V160 H120 V10", "g"]]}],
+    ["Look inside the jug. Do you see water?", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["arrow", 65, 0, 65, 130, "r"]]}],
+    ["Look inside the glass. Do you see water?", {"k": "own", "crop": [-6, -6, 370, 222], "marks": [["arrow", 65, 0, 65, 130, "r"], ["arrow", 301, 0, 301, 66, "r"]]}],
+    ["So is Lulwa right? Circle True or False.", [{"k": "own", "h": 165}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: where to draw the water to make the glass nearly empty.",
@@ -246,14 +400,34 @@
    "at the bottom."
   ],
   "answer": "Draw a little water at the bottom of the glass.",
-  "note": "Answers vary: a little water at the bottom is right."
+  "note": "Any low water line is right. There must be some water.",
+  "pic": {
+   "fp": "ndwuug",
+   "make": [
+    ["Take a clear cup and a jug of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
+    ["Touch the bottom of the cup. The water goes here.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["arrow", 73, 60, 73, 196, "r"]]}],
+    ["Pour very slowly. Stop when you have a little.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["path", "M-14,18 Q14,-4 44,12", "b"], ["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["arrow", 44, 12, 62, 60, "b"], ["t", 73, 180, "?", "r", 34]]}]
+   ],
+   "see": [
+    ["Look at the glass. It has no water.", {"k": "own"}],
+    ["Point to the bottom of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"]]}],
+    ["Go up a little from the bottom.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"], ["arrow", 73, 204, 73, 174, "b"]]}],
+    ["So draw a low line there. Color the water under it.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"], ["arrow", 73, 204, 73, 174, "b"], ["t", 73, 120, "?", "b", 50]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"]]},
+    {"k": "own", "marks": [["line", 12, 174, 134, 174, "b"]], "crop": [-4, -6, 158, 222]},
+    {"k": "own", "marks": [["line", 12, 174, 134, 174, "b"], ["t", 73, 190, "?", "b", 30]], "crop": [-4, -6, 158, 222]},
+    {"k": "own", "marks": [["fill", 12, 174, 122, 30, "b"], ["line", 12, 174, 134, 174, "b"]], "crop": [-4, -6, 158, 222]}
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: which glasses are full?",
   "steps": [
    "Full is water right to the top.",
-   "Look at each glass.",
-   "A: to the top. B: not to the top. C: to the top.",
+   "A: to the top. B: not to the top.",
+   "C: to the top. D: no water.",
    "So circle A and C."
   ],
   "why": "Water to the top is full. More than 1 glass can be full.",
@@ -262,14 +436,27 @@
    "A and C are full."
   ],
   "answer": "A and C are full.",
-  "note": "The guide names A and C as full; B's level is only in the picture."
+  "pic": {
+   "fp": "129nbp5",
+   "make": [
+    ["Take 4 clear cups.", {"k": "own", "crop": [-4, -8, 545.5, 205], "marks": [["fill", 12, 5, 81.5, 136, "w"], ["fill", 156, 5, 81.5, 136, "w"], ["fill", 300, 5, 81.5, 136, "w"]]}],
+    ["Pour water. Make your cups look like the picture.", {"k": "own", "crop": [-4, -8, 545.5, 205]}],
+    ["Touch the top of each cup. Is there water there?", {"k": "own", "crop": [-4, -8, 545.5, 205], "marks": [["line", 4, 14, 101.5, 14, "r"], ["line", 148, 14, 245.5, 14, "r"], ["line", 156, 79.5, 237.5, 79.5, "b"], ["line", 292, 14, 389.5, 14, "r"], ["line", 436, 14, 533.5, 14, "r"]]}]
+   ],
+   "see": [
+    ["Look at the water in each glass.", {"k": "own"}],
+    ["Look at A and B. Is the water at the top?", {"k": "own", "crop": [-4, -8, 545.5, 205], "marks": [["line", 4, 14, 101.5, 14, "r"], ["line", 148, 14, 245.5, 14, "r"], ["line", 156, 79.5, 237.5, 79.5, "b"]]}],
+    ["Look at C and D. Is the water at the top?", {"k": "own", "crop": [-4, -8, 545.5, 205], "marks": [["line", 4, 14, 101.5, 14, "r"], ["line", 148, 14, 245.5, 14, "r"], ["line", 156, 79.5, 237.5, 79.5, "b"], ["line", 292, 14, 389.5, 14, "r"], ["line", 436, 14, 533.5, 14, "r"]]}],
+    ["So circle every glass with water to the top.", {"k": "own"}]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: which glass is nearly full?",
   "steps": [
    "Nearly full is close to the top, but not at the top.",
-   "Look at each glass.",
-   "The water in B is close to the top.",
+   "A: at the top. C: a little at the bottom.",
+   "B: close to the top, with a small gap.",
    "So circle B. It is nearly full."
   ],
   "why": "Close to the top, but not at the top, is nearly full.",
@@ -277,7 +464,22 @@
    "Close to the top is nearly full.",
    "B is nearly full."
   ],
-  "answer": "B is nearly full."
+  "answer": "B is nearly full.",
+  "pic": {
+   "fp": "sb6xn5",
+   "make": [
+    ["Take 3 clear cups.", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["fill", 12, 5, 99.5, 164, "w"], ["fill", 189, 5, 99.5, 164, "w"], ["fill", 366, 5, 99.5, 164, "w"]]}],
+    ["Pour water. Make your cups look like the picture.", {"k": "own", "crop": [-4, -8, 485.5, 233]}],
+    ["Touch the water in each cup. Find a small gap.", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["line", 4, 14, 119.5, 14, "r"], ["line", 181, 14, 296.5, 14, "r"], ["line", 189, 47, 288.5, 47, "b"], ["line", 358, 14, 473.5, 14, "r"], ["line", 366, 147.8, 465.5, 147.8, "b"]]}]
+   ],
+   "see": [
+    ["Look at the water in each glass.", {"k": "own"}],
+    ["Look at A. Is there a gap at the top?", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["line", 4, 14, 119.5, 14, "r"]]}],
+    ["Look at B. Is there a gap at the top?", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["line", 4, 14, 119.5, 14, "r"], ["line", 181, 14, 296.5, 14, "r"], ["line", 189, 47, 288.5, 47, "b"]]}],
+    ["Look at C. Is the gap small or big?", {"k": "own", "crop": [-4, -8, 485.5, 233], "marks": [["line", 4, 14, 119.5, 14, "r"], ["line", 181, 14, 296.5, 14, "r"], ["line", 189, 47, 288.5, 47, "b"], ["line", 358, 14, 473.5, 14, "r"], ["line", 366, 147.8, 465.5, 147.8, "b"]]}],
+    ["So circle the glass with a small gap at the top.", {"k": "own"}]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: 10 and 8 make .",
@@ -290,8 +492,113 @@
   "say": [
    "10 and some ones",
    "is a teen number.",
-   "10 + 8 = 18."
+   "10 and 8 make 18."
   ],
   "answer": "10 and 8 make 18."
+ },
+ "warm-1": {
+  "goal": "We find: how many cubes match the pear.",
+  "steps": [
+   "The scale is level. The 2 sides match.",
+   "Touch and count each cube.",
+   "So the pear is 4 cubes."
+  ],
+  "why": "When the scale is level, both sides have the same mass.",
+  "say": [
+   "The scale is level.",
+   "The pear is 4 cubes."
+  ],
+  "answer": "The pear is 4 cubes.",
+  "pic": {
+   "fp": "1fo572z",
+   "see": [
+    ["Look at the scale. It is level: the 2 sides match.", {"k": "own"}],
+    ["Touch each cube. Count from the bottom.", {"k": "own", "marks": [["t", 225, 102, "1", "b", 24], ["t", 225, 78, "2", "b", 24], ["t", 225, 30, "?", "b", 24]]}],
+    ["So write how many cubes match the pear.", {"k": "own", "marks": [["path", "M174,12 h37 v105 h-37 Z", "y"]]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We decide: which container is the biggest?",
+  "steps": [
+   "Look at A, the cup. Look at B, the glass.",
+   "Look at C, the bucket.",
+   "So circle C. The bucket is the biggest."
+  ],
+  "why": "The biggest container has the most space inside.",
+  "say": [
+   "I look at all 3.",
+   "The bucket is the biggest."
+  ],
+  "answer": "C is the biggest.",
+  "pic": {
+   "fp": "ou56fs",
+   "see": [
+    ["Look at A, B and C.", {"k": "own"}],
+    ["Look at the box around each. Which box is biggest?", {"k": "own", "crop": [0, -4, 398, 178], "marks": [["path", "M6,6 h94 v72 h-94 Z", "r"], ["path", "M149,6 h82 v120 h-82 Z", "r"], ["path", "M276,2 h116 v116 h-116 Z", "r"]]}],
+    ["So circle the letter of the biggest container.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: which glass is full?",
+  "steps": [
+   "Full means water to the top.",
+   "Look at the top of each glass.",
+   "So circle A. Its water is at the top."
+  ],
+  "why": "Water to the top is full.",
+  "say": [
+   "Full: water to the top.",
+   "A is full."
+  ],
+  "answer": "A is full.",
+  "pic": {
+   "fp": "1guw92a",
+   "see": [
+    ["Look at glass A and glass B.", {"k": "own"}],
+    ["Point to the red lines. Is the water at the top?", {"k": "own", "marks": [["line", 4, 14, 88, 14, "r"], ["line", 140, 14, 224, 14, "r"]]}],
+    ["So circle the letter of the full glass.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: which glass is empty?",
+  "steps": [
+   "Empty means nothing inside.",
+   "Look inside each glass.",
+   "So circle B. It has nothing inside."
+  ],
+  "why": "Nothing inside is empty.",
+  "say": [
+   "Empty: nothing inside.",
+   "B is empty."
+  ],
+  "answer": "B is empty.",
+  "pic": {
+   "fp": "1bnco5z",
+   "see": [
+    ["Look at glass A and glass B.", {"k": "own"}],
+    ["Look inside each glass. Do you see water?", {"k": "own", "crop": [0, -6, 232, 180], "marks": [["arrow", 46, 0, 46, 62, "r"], ["arrow", 182, 0, 182, 62, "r"]]}],
+    ["So circle the letter of the empty glass.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: where to draw the water to make the cup nearly full.",
+  "steps": [
+   "Find the top of the cup.",
+   "Go down a little.",
+   "Draw a line there. Color under it.",
+   "So the cup is nearly full: close to the top, with a small gap."
+  ],
+  "why": "Nearly full is close to the top, with a small gap.",
+  "say": [
+   "Nearly full is close to the top,",
+   "with a small gap."
+  ],
+  "answer": "Draw water close to the top, but not to the top.",
+  "note": "Any water line close to the top, but not at the top, is right.",
+  "pic": {"fp": "3dhqux", "make": [["Take a clear cup and a jug of water.", {"k": "own", "marks": [["fill", -192, 8, 160, 152, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"]], "crop": [-240, -30, 476, 206]}], ["Pour some water. Is it close to the top yet?", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"]], "crop": [-240, -30, 476, 206]}], ["Pour more, slowly. Leave a small gap at the top.", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"], ["line", 4, 12, 168, 12, "r"], ["arrow", 86, 90, 86, 56, "b"], ["t", 86, 34, "?", "r", 34]], "crop": [-240, -30, 476, 206]}]], "see": [["Look at the cup. It has no water.", {"k": "own"}], ["Point to the top of the cup.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}], ["Go down a little. Leave a small gap.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}], ["So draw a line there. Color the water under it.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}]], "write": [{"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 12, 40, 160, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["fill", 12, 40, 148, 120, "b"], ["line", 12, 40, 160, 40, "b"]], "crop": [-4, -8, 240, 184]}]}
  }
 }

@@ -1,0 +1,178 @@
+{
+ "id": "G5_Consolidation_of_arithmetic",
+ "module": "g5_consolidation_of_arithmetic",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "cq(\"Find the value.\", \"(9 − 4) × 6 =\", \"30\", stars=1)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 5}]\"></div><h4>Introduce</h4><p>In this problem we do the parentheses first.</p><h4>Teaching point</h4><p>9 − 4 = 5. Then 5 × 6 = 30.</p><h4>How to do it</h4><ol><li>Circle (9 − 4).</li><li>9 − 4 = 5.</li><li>5 × 6 = 30.</li></ol><h4>ELL access</h4><p>Students say: “*Parentheses* first. | 9 − 4 = [5]. / [5] × 6 = [30].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 9 − 4 = 5 is written. Student multiplies by 6.</p><h4>Watch for</h4><p>Doing 4 × 6 first. Response: “What is inside the parentheses? Do it first.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 30 counters.</li><li>Make a row of 9. Take away 4. 5 are left.</li><li>Make 6 rows of 5. Count: 30.</li></ol><h5>Visual</h5><ol><li>Circle the parentheses in color. Write 5 under them.</li></ol><h5>Teacher words</h5><p>“Do the part inside the parentheses first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;expression&quot;, &quot;expr&quot;: &quot;(9 \\u2212 4) \\u00d7 6&quot;, &quot;steps&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}]\"></div>",
+   "steps": {
+    "goal": "We find: the value of (9 − 4) × 6.",
+    "steps": [
+     "Parentheses first: 9 − 4 = 5.",
+     "Now it is 5 × 6.",
+     "So 5 × 6 = 30. (9 − 4) × 6 = 30."
+    ],
+    "why": "Parentheses tell us what to do first.",
+    "say": [
+     "Do the parentheses first.",
+     "9 − 4 = 5.",
+     "5 × 6 = 30."
+    ],
+    "answer": "(9 − 4) × 6 = 30.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make a row of 9 counters. Take away 4. This is 9 − 4.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 9,
+        "on": 5
+       }
+      ],
+      [
+       "× 6 means 6 of these rows. Make 6 rows of 5.",
+       {
+        "k": "arr",
+        "r": 6,
+        "c": 5
+       }
+      ],
+      [
+       "Count all the counters by 5s.",
+       {
+        "k": "eq",
+        "rows": [
+         "5 × 6 = ?"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Circle the parentheses. Do this part first: 9 − 4 = 5.",
+       {
+        "k": "eq",
+        "rows": [
+         "(9 − 4) × 6"
+        ]
+       }
+      ],
+      [
+       "Write 5 in place of (9 − 4).",
+       {
+        "k": "eq",
+        "rows": [
+         "(9 − 4) × 6",
+         "5 × 6"
+        ]
+       }
+      ],
+      [
+       "So draw a bar with 6 parts of 5. Write the value.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "n": [
+            6,
+            5,
+            "5",
+            "o"
+           ],
+           "top": "?"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 × 6 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "eq",
+       "rows": [
+        "(9 − 4) × 6"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "(9 − 4) × 6",
+        "5 × 6"
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           6,
+           5,
+           "5",
+           "o"
+          ],
+          "top": "?"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "5 × 6 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find the value. Look at the parentheses.",
+    "ask": "What do we do first?",
+    "right": "30",
+    "mistake": "Does 4 × 6 first: forgets the parentheses."
+   },
+   "materials": "30 counters"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "cq(\"Find the value.\", \"64 × 35 =\", \"2,240\", stars=2)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: 64, &quot;b&quot;: 35}]\"></div><h4>Introduce</h4><p>In this problem we use long multiplication.</p><h4>Teaching point</h4><p>64 × 5 = 320. 64 × 30 = 1,920. 320 + 1,920 = 2,240. Estimate: 60 × 40 = 2,400.</p><h4>How to do it</h4><ol><li>Row 1: 64 × 5 = 320.</li><li>Row 2: write 0, then 64 × 3 tens = 1,920.</li><li>Add: 320 + 1,920 = 2,240.</li></ol><h4>ELL access</h4><p>Students say: “First × the *ones*. / Then × the *tens*. | 64 × 5 = [320]. / 64 × 30 = [1,920]. / The total is [2,240].”</p><h4>Tier 2-3 access</h4><p>Give the first row: 64 × 5 = 320 is written. Student finds 64 × 30 and adds.</p><h4>Watch for</h4><p>Writing 512 (320 + 192, no 0 in row 2). Response: “We multiply by 30, not 3. Write the 0 first.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 64, &quot;b&quot;: 35}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Draw a big rectangle on grid paper: 64 by 35.</li><li>Cut it into 4 parts: 60 and 4, 30 and 5.</li><li>Write the 4 areas: 1,800, 300, 120 and 20. Add: 2,240.</li></ol><h5>Visual</h5><ol><li>Area model: 60 and 4 across, 30 and 5 down.</li></ol><h5>Teacher words</h5><p>“First multiply by the ones. Then multiply by the tens.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: 64, &quot;b&quot;: 35}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 64, &quot;b&quot;: 35}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5}]\"></div>",
+   "steps": {
+    "goal": "We find: 64 × 35.",
+    "steps": [
+     "35 is 3 tens and 5 ones.",
+     "Multiply by the ones: 64 × 5 = 320.",
+     "Multiply by the tens: 64 × 30 = 1,920.",
+     "So 320 + 1,920 = 2,240. 64 × 35 = 2,240."
+    ],
+    "why": "35 groups of 64 is 5 groups of 64 and 30 groups of 64.",
+    "say": [
+     "64 × 5 = 320.",
+     "64 × 30 = 1,920.",
+     "Add the 2 rows: 2,240."
+    ],
+    "answer": "64 × 35 = 2,240."
+   },
+   "g3": {
+    "say": "Find the value. Use long multiplication.",
+    "ask": "What do we write first in row 2?",
+    "right": "2,240",
+    "mistake": "Writes 512: forgets the 0 in the row of tens."
+   },
+   "materials": "1 sheet of grid paper"
+  }
+ ]
+}

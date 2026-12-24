@@ -19,6 +19,7 @@
   const $ = id => document.getElementById(id);
   const COLORS = [['#E53935', 'Red'], ['#FB8C00', 'Orange'], ['#FDD835', 'Yellow'], ['#43A047', 'Green'], ['#1E88E5', 'Blue'], ['#D81B60', 'Pink']];
   const ANS = '#6A1B9A';                     // the answers' colour: not a pen colour, not a magic colour
+  const TOOL_WORDS = '.wyt .wy-eqn, .wyt .dm-card';      // a kit tool's equation and its step's words
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
   const SHAPES = 'rect,circle,ellipse,polygon,path';
   let mode = null;                           // null, 'color' or 'answer'
@@ -36,6 +37,7 @@
   /* ---------- marks (the same CSS on the page and inside each sheet page's frame) ---------- */
   const MARK_CSS = `.mg-host{position:relative!important}
 .mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
+[data-mg-red] .mg-a{color:#c62828}section[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
@@ -112,6 +114,9 @@
   }, true);
   window.addEventListener('resize', () => { if (mode === 'color') placePal(); });
 
+  // the Both view (coach.js): the slide and the student sheet side by side
+  const bothOn = () => document.documentElement.classList.contains('ly-both') && pmode() !== 'sheet';
+
   /* ---------- where a tap lands: the slide, the You Do pop-up, or a sheet page (inside its frame) ---------- */
   function locate(x, y) {
     const el = document.elementFromPoint(x, y); if (!el) return null;
@@ -123,7 +128,7 @@
     const ps = el.closest('.ps-layer');
     // Magic color anywhere on the step (its picture, the problem's words and boxes), not on its buttons
     if (ps) return !el.closest('.ps-head, .ps-ctl, button') ? { doc: document, x, y, el, kind: 'steps', root: ps } : null;
-    if (pmode() === 'sheet') {
+    if (pmode() === 'sheet' || el.closest('#sheet .spage')) {      // the PDF view, or the sheet beside the slide (Both)
       const pg = el.closest('#sheet .spage'); if (!pg) return null;
       const fr = pg.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return null;
       const r = fr.getBoundingClientRect(); if (!r.width) return null;
@@ -150,19 +155,21 @@
   const TAP_MOUSE = 16, TAP_TOUCH = 30, TAP_MS = 1500, NEAR = [10, 20];
   const UI_SEL = '#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, .rgp-head, .ps-head';
   // player buttons and bars; a kit tool's picture is not one, even where the A+ layout docks the tool inside .ap-ui (Tim 14 Dec item 7)
-  const isUI = el => !!(el && el.closest && el.closest(UI_SEL)) && !el.closest('.wyt .wy-pic');
+  // (its equation and its step card too: Tim 23 Dec, the Magic pen works on every surface students see)
+  const isUI = el => !!(el && el.closest && el.closest(UI_SEL)) && !el.closest('.wyt .wy-pic, ' + TOOL_WORDS);
   let down = null, swallow = null;
   // the box a one-finger drag scrolls (the Steps view, the You Do pop-up, the Regenerate pop-up); the slide and the
   // A+ sheet move with their own camera (aplus.js), so they are left to it
   function scroller(el) {
     for (let e = el; e && e !== document.body && e.nodeType === 1; e = e.parentElement) {
-      if (e.id === 'sheet' || e.id === 'wrap' || e.id === 'stage') return null;
+      if ((e.id === 'sheet' && !bothOn()) || e.id === 'wrap' || e.id === 'stage') return null;
       const cs = getComputedStyle(e);
       if (/(auto|scroll)/.test(cs.overflowY + cs.overflowX) && (e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 2)) return e;
     }
     return null;
   }
   window.addEventListener('pointerdown', e => {
+    if (!e.isTrusted && document.body.classList.contains('mg-drag')) return;      // the press handed to a tool (toolDrag)
     if (!mode || e.button > 0) { down = null; return; }
     if (down && !e.isPrimary) return;                        // a second finger (or a palm) does not undo the first
     // where the finger really is (a touch can be "adjusted" onto a nearby button: e.target may be that button)
@@ -173,11 +180,23 @@
   window.addEventListener('pointermove', e => {
     if (!mode || !down || e.pointerId !== down.id) return;
     const tol = down.type === 'mouse' ? TAP_MOUSE : TAP_TOUCH;
-    if (!down.drag && Math.hypot(e.clientX - down.x, e.clientY - down.y) > tol) down.drag = true;
-    if (down.drag && down.sc) { down.sc.scrollTop -= e.clientY - down.ly; down.sc.scrollLeft -= e.clientX - down.lx; }
+    if (!down.drag && Math.hypot(e.clientX - down.x, e.clientY - down.y) > tol) { down.drag = true; toolDrag(down, e); }
+    if (down.drag && down.sc && !down.tool) { down.sc.scrollTop -= e.clientY - down.ly; down.sc.scrollLeft -= e.clientX - down.lx; }
     down.lx = e.clientX; down.ly = e.clientY;
   }, true);
   window.addEventListener('pointercancel', e => { if (down && e.pointerId === down.id) down = null; }, true);
+  // a drag that starts on a tool's picture is the tool's own: its pieces move with the Magic pen on too (a tap colors them).
+  // The press was held back from the tool (tk.js) until it was clear that it is a drag, so it is given to the tool now
+  function toolDrag(d, e) {
+    const el = document.elementFromPoint(d.x, d.y); if (!el || !el.closest('.wyt .wy-svg')) return;
+    document.body.classList.add('mg-drag');
+    el.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, cancelable: true, composed: true, pointerId: d.id, pointerType: d.type, isPrimary: true, button: 0, buttons: 1, clientX: d.x, clientY: d.y, view: window }));
+    d.tool = true;
+  }
+  const dragEnd = () => { if (document.body.classList.contains('mg-drag')) setTimeout(() => document.body.classList.remove('mg-drag'), 0); };
+  window.addEventListener('pointerup', dragEnd, true); window.addEventListener('pointercancel', dragEnd, true);
+  // a tap with the wand on a tool's picture does not pick its part (no focus frame round it)
+  window.addEventListener('mousedown', e => { if (mode === 'color' && e.target.closest && e.target.closest('.wyt .wy-svg')) e.preventDefault(); }, true);
   // no long-press menu under the wand (a slow, firm tap on a touch board is a long press)
   window.addEventListener('contextmenu', e => { if (mode && e.pointerType !== 'mouse' && !isUI(e.target)) e.preventDefault(); }, true);
   window.addEventListener('pointerup', e => {
@@ -188,7 +207,7 @@
     // the tap is where the finger first touched (a light touch drifts as it lifts)
     const x0 = d.type === 'mouse' ? e.clientX : d.x, y0 = d.type === 'mouse' ? e.clientY : d.y;
     const r0 = tapAt(x0, y0);
-    if (r0) { if (r0 === true) swallow = { t: performance.now(), x: x0, y: y0 }; return; }
+    if (r0 === true) { swallow = { t: performance.now(), x: x0, y: y0 }; return; }
     if (d.type === 'mouse') return;
     // just missed: the nearest thing around the tap (rings of 8 points), as a finger is wider than a thin line
     for (const r of NEAR) for (let k = 0; k < 8; k++) {
@@ -203,13 +222,7 @@
     // a kit tool window (lessons/player/tk): the colour belongs to the tool's part (stable id), so it survives redraws
     if (mode === 'color') {
       const at = document.elementFromPoint(x, y), w = at && at.closest && at.closest('.wyt');
-      if (w && w._tk) {
-        const T = w._tk, id = T.partAt(at);
-        // a closed pen loop drawn on the tool fills first (drawn on top, as on the slides); then the tool's part
-        if (!near && T.inkFillAt && T.inkFillAt(x, y, col)) return true;
-        if (id) { T.setColour(id, T.getColour(id) === col ? null : col); return true; }
-        return near ? false : 'stop';                        // a tap on the tool's own window does nothing else
-      }
+      if (w && w._tk) return toolTap(w._tk, at, x, y, near) || (near ? false : 'stop');   // a tap on the tool's own window does nothing else
       // S13: inside a closed shape the teacher drew with the pen (the slide's ink): that shape fills, under the ink
       if (!near) {
         let inked = false;
@@ -235,7 +248,7 @@
   const stepsOpen = () => { try { return !!(window.AwsajSteps && window.AwsajSteps.state().open); } catch (e) { return false; } };
   const isClear = e => e.target && e.target.closest && e.target.closest('#clear');
   // Clear: the player clears its ink in this same click, then the marks go too (no question; Undo brings both back)
-  window.addEventListener('click', e => { if (isClear(e)) clearHere(); }, false);
+  window.addEventListener('click', e => { if (isClear(e)) { clearHere(); clearTools(); } }, false);
   function visiblePage() {
     const pages = [...document.querySelectorAll('#sheet .spage')], box = $('sheet').getBoundingClientRect(), mid = box.top + box.height / 3;
     let best = 0, bd = 1e9;
@@ -250,8 +263,8 @@
     const rg = rgOpen(); if (rg) { clearAndRemember(rg); return; }
     if (pmode() === 'sheet') { const pg = visiblePage(), fr = pg && pg.querySelector('iframe.hframe'); root = fr && fr.contentDocument && fr.contentDocument.body; }
     else { const pop = $('ydpop'); root = pop && !pop.hidden ? pop : slides[cur()]; }
-    if (!root) return;
-    clearAndRemember(root);
+    if (root) clearAndRemember(root);
+    if (bothOn()) { const pg = visiblePage(), fr = pg && pg.querySelector('iframe.hframe'), b = fr && fr.contentDocument && fr.contentDocument.body; if (b) clearAndRemember(b); }
   }
   function clearAndRemember(root) {
     const u = clearMarks(root); if (!u) return;
@@ -260,6 +273,7 @@
   // every mark in root goes; returns { undo } to put them all back (null: there was none)
   function clearMarks(root) {
     const U = [];
+    moreRoots(root).forEach(m => { const c = clearMarks(m); if (c) U.push(c.undo); });
     root.querySelectorAll('[data-mg-fill]').forEach(m => { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a') || 1; unfill(m); U.push(() => fill(m, c, a)); });
     root.querySelectorAll('[data-mg-on]').forEach(m => U.push(hideSlotU(m)));
     const gone = detach([...root.querySelectorAll('[data-mg="cell"], [data-mg="txt"], [data-mg="note"]')]); if (gone.length) U.push(() => reattach(gone));
@@ -294,6 +308,17 @@
     const p = userPt(el, x, y); if (!p) return false;
     try { return el.isPointInFill(p) || el.isPointInStroke(p); } catch (e) { return false; }
   }
+  // a part of a shape that a clip path hides is not there to tap (the shine of a thermometer's tube runs on, unseen, over its bulb)
+  function cutAway(el, x, y) {
+    for (let p = el; p && p.nodeType === 1 && p.tagName.toLowerCase() !== 'svg'; p = p.parentElement) {
+      const m = /url\(["']?#([^"')]+)/.exec(p.getAttribute('clip-path') || p.style.clipPath || ''), c = m && p.ownerDocument.getElementById(m[1]);
+      if (!c || c.getAttribute('clipPathUnits') === 'objectBoundingBox') continue;
+      const q = userPt(p, x, y), sh = [...c.children].filter(k => k.isPointInFill && !k.hasAttribute('transform'));
+      if (!q || !sh.length || sh.length !== c.children.length || c.hasAttribute('transform')) continue;
+      try { if (!sh.some(k => k.isPointInFill(q))) return true; } catch (e) { /* not drawn: leave it */ }
+    }
+    return false;
+  }
   /* Magic color (Tim, 5 Dec, night): part of a picture (below), else a number or a word under the finger (a number's digits
      are coloured; a word gets a soft highlight, the whole word), else a box (an answer box, a write-in box, any small
      framed box: it is filled). Tap again with the same colour to clear it. */
@@ -301,27 +326,36 @@
     if (colorPicture(ctx)) return true;
     return colorText(ctx) || colorBox(ctx);
   }
+  // the shape under a tap on a problem's other picture: it lives in <aw-more>'s own tree (player.js)
+  const inMore = ctx => { const m = ctx.el.matches && ctx.el.matches('aw-more') && ctx.el.shadowRoot, e = m && m.elementFromPoint(ctx.x, ctx.y); return e && m.contains(e) ? { ...ctx, el: e } : ctx; };
+  const moreRoots = root => [...root.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean);
   function colorPicture(ctx) {
+    ctx = inMore(ctx);
     const svg = outerSvg(ctx.el); if (!svg) return false;
     // a number or a word printed in the picture: its letters take the colour
     const tx = ctx.el.closest('text, tspan');
     if (tx && svg.contains(tx) && tx.textContent.trim() && !tx.dataset.mg && hitsBox(tx, ctx.x, ctx.y)) { toggleFill(ctx, tx); return true; }
-    if (!svg.closest('#stage section, #ydpop, .page, .ps-layer, #rgpop')) return false;
+    if (!ctx.tool && !(svg.getRootNode().host || svg).closest('#stage section, #ydpop, .page, .ps-layer, #rgpop')) return false;
     const sr = svg.getBoundingClientRect(), sa = sr.width * sr.height || 1;
-    const all = [...svg.querySelectorAll(SHAPES)].filter(s => !inDefs(s) && !s.closest('[data-mgk="part"]'));
+    const all = [...svg.querySelectorAll(SHAPES)].filter(s => !inDefs(s) && !s.closest('[data-mgk="part"]') && (!ctx.tool || seen(s)));
     const real = all.filter(s => !s.dataset.mg);
     // every shape under the tap; the smallest one wins (a counter over its ten-frame square, a part under an outline)
     // S13: a part already coloured by a part fill (below) under the tap: tap it again to clear it, or recolour it
     const pf = [...svg.querySelectorAll('g[data-mgk="part"]')].reverse().find(m => m._hit && m._hit(ctx.x, ctx.y));
     if (pf) { togglePart(ctx, pf); return true; }
-    let best = null;
+    let best = null, shine = null;
     for (let i = all.length - 1; i >= 0; i--) {
       const s = all[i];
       const r = s.getBoundingClientRect(), ar = r.width * r.height; if (!r.width && !r.height) continue;
-      if (!hits(s, ctx.x, ctx.y)) continue;
+      if (!hits(s, ctx.x, ctx.y) || cutAway(s, ctx.x, ctx.y)) continue;
       if (real.length >= 3 && ar >= 0.9 * sa) continue;      // a background panel behind the picture
+      // a see-through shine on a tool's counter is not a part of its own
+      // (nor is one straight stroke on a solid part: the vein of a leaf)
+      if (ctx.tool && !best && (faint(s) || oneStroke(s))) { if (!shine) shine = s; continue; }
       if (!best || ar < best.ar * 0.98) best = { s, ar };
+      if (solidAt(s, ctx.x, ctx.y)) break;                    // what lies under a solid shape cannot be seen (Tim 23 Dec: the dot under a counter)
     }
+    if (!best && shine) best = { s: shine };
     if (!best) return false;
     partFill(ctx, svg, best.s, all);
     return true;
@@ -335,6 +369,15 @@
      the tapped shape up to those lines, and put that area in as a coloured picture under the lines (never over them).
      When the area is the whole shape and the shape has its own fill, the shape itself is filled, as before. */
   const PART_K = 2;                                  // the part's picture: 2 pixels for each screen pixel (sharp edges)
+  // a tool's picture has unseen shapes too (the wide touch areas of its handles) and the pen's ink: never coloured
+  const seen = s => { if (s.closest('.wy-ink') || s.dataset.mg) return false; const cs = cssOf(s); return cs.display !== 'none' && cs.visibility !== 'hidden' && (paints(cs, 'fill') || paints(cs, 'stroke')); };
+  const oneStroke = s => /^path$/i.test(s.tagName) && /^\s*M[^a-zA-Z]+[LlHhVv][^a-zA-Z]+$/.test(s.getAttribute('d') || '');
+  const faint = s => { const cs = cssOf(s); return !paints(cs, 'stroke') && (+cs.fillOpacity * +cs.opacity < 0.6 || /rgba\([^)]*,\s*0?\.[0-5]\d*\)$/.test(cs.fill)); };
+  function solidAt(s, x, y) {
+    const cs = cssOf(s); if (cs.fill === 'none' || /^rgba|^url/.test(cs.fill) || +cs.fillOpacity < 0.95 || +cs.opacity < 0.95 || cs.visibility === 'hidden' || cs.display === 'none') return false;
+    for (let p = s.parentElement; p && p.tagName.toLowerCase() !== 'svg'; p = p.parentElement) if (+cssOf(p).opacity < 0.95) return false;
+    const q = userPt(s, x, y); try { return !!q && s.isPointInFill(q); } catch (e) { return false; }
+  }
   const cssOf = el => el.ownerDocument.defaultView.getComputedStyle(el);
   const paints = (cs, k) => cs[k] !== 'none' && !/rgba\([^)]*,\s*0\)$/.test(cs[k]) && +cs[k + 'Opacity'] > 0.05 && +cs.opacity > 0.05;
   const before = (a, b) => !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
@@ -378,18 +421,27 @@
     });
   }
   async function partFill(ctx, svg, s, all) {
+    if (ctx.tool && s.isConnected) ctx.key0 = Object.assign(keyOf(ctx.tool, s), { el: s });
     const sr = svg.getBoundingClientRect(), W = Math.max(1, Math.round(sr.width * PART_K)), H = Math.max(1, Math.round(sr.height * PART_K));
     const sFilled = paints(cssOf(s), 'fill'), sb = s.getBoundingClientRect();
     // the lines that can cut the part: drawn after the tapped shape, or under it when it lets them show (no fill,
     // or a see-through fill: a grid drawn under a pale shape)
     const see = !sFilled || +cssOf(s).fillOpacity < 0.95 || +cssOf(s).opacity < 0.95;
-    const lines = new Set(all.concat([...svg.querySelectorAll('line, polyline')]).filter(el => !inDefs(el) && !(el.dataset && el.dataset.mg) && isLine(el, s) && (el === s || see || before(s, el))));
     // where the colour goes: right after the filled part under the tap, with a copy of that part's outline on top; for
     // an outline with no fill, right after the filled shape under it, else first in the picture (under every line)
     let anchor = s;
-    if (!sFilled) anchor = all.find(el => !(el.dataset && el.dataset.mg) && paints(cssOf(el), 'fill') && hits(el, ctx.x, ctx.y) && el.getBoundingClientRect().width * el.getBoundingClientRect().height <= sb.width * sb.height * 1.02) || null;
+    if (!sFilled) anchor = all.find(el => !(el.dataset && el.dataset.mg) && paints(cssOf(el), 'fill') && hits(el, ctx.x, ctx.y) && el.getBoundingClientRect().width * el.getBoundingClientRect().height <= sb.width * sb.height * 1.02)
+      // an outline drawn on a bigger filled shape (the ring on a coin): right after that shape, or the colour lies under it, unseen
+      || all.slice().reverse().find(el => !(el.dataset && el.dataset.mg) && before(el, s) && paints(cssOf(el), 'fill') && hits(el, ctx.x, ctx.y)) || null;
+    // a solid shape drawn over that one hides it: the colour goes on the solid one (the bulb of a thermometer, over its red line)
+    if (!sFilled && anchor) all.forEach(el => { if (!(el.dataset && el.dataset.mg) && before(anchor, el) && before(el, s) && solidAt(el, ctx.x, ctx.y)) anchor = el; });
+    // a line under the solid shape the colour goes on is hidden by it (the rod under a bead): it cuts nothing
+    const base = anchor && anchor !== s && solidAt(anchor, ctx.x, ctx.y) ? anchor : null;
+    const lines = new Set(all.concat([...svg.querySelectorAll('line, polyline')]).filter(el => !inDefs(el) && !(el.dataset && el.dataset.mg) && isLine(el, s) && (el === s || (base ? before(base, el) : see || before(s, el)))));
     // the lines drawn over the colour: it can go under them, up to their middle (no white seam at the edge)
     const up = new Set([...lines].filter(el => el === s ? (anchor === s || !anchor || before(anchor, s)) : (!anchor || before(anchor, el))));
+    // where the picture stands NOW, with sr: the page can move while the picture is read (a tool that lays itself out again)
+    const par = anchor ? anchor.parentNode : svg, M = par.getScreenCTM && par.getScreenCTM();
     let inA, lnA, upA;
     try { [inA, lnA, upA] = await Promise.all([raster(svg, el => el === s ? 'solid' : null, W, H), raster(svg, el => lines.has(el) ? 'line' : null, W, H), raster(svg, el => up.has(el) ? 'line' : null, W, H)]); }
     catch (e) { toggleFill(ctx, s); return; }
@@ -442,10 +494,10 @@
       if (nb) m[y * bw + x] = Math.min(inA[i], 255 - lnA[i]);
     }
     const doc = svg.ownerDocument, NS = 'http://www.w3.org/2000/svg';
+    if (!M || !par.isConnected) return;
     const gp = doc.createElementNS(NS, 'g'), im = doc.createElementNS(NS, 'image');
     gp.dataset.mg = 'cell'; gp.dataset.mgk = 'part'; gp.style.pointerEvents = 'none'; gp._base = s; gp.appendChild(im);
     gp._m = { m, bw, bh, im };
-    const par = anchor ? anchor.parentNode : svg, M = par.getScreenCTM && par.getScreenCTM(); if (!M) return;
     const I = M.inverse();
     im.setAttribute('transform', `matrix(${I.a} ${I.b} ${I.c} ${I.d} ${I.e} ${I.f})`);
     im.setAttribute('x', sr.left + bx / PART_K); im.setAttribute('y', sr.top + by / PART_K);
@@ -459,6 +511,7 @@
     }
     gp._hit = (x, y) => { const r = im.getBoundingClientRect(); if (!r.width) return false; const px = Math.floor((x - r.left) / r.width * bw), py = Math.floor((y - r.top) / r.height * bh); return px >= 0 && py >= 0 && px < bw && py < bh && m[py * bw + px] > 127; };
     paintPart(gp, col, alpha());
+    if (ctx.tool) { toolPart(ctx, gp, s, anchor); return; }
     if (anchor) anchor.after(gp); else { const f = [...svg.children].find(c => !/^(defs|style|title|desc)$/i.test(c.tagName)); svg.insertBefore(gp, f || null); }
     const p2 = gp.parentNode, nx = gp.nextSibling;
     push(ctx, () => p2.isConnected, () => gp.remove(), () => { if (!gp.isConnected) p2.insertBefore(gp, nx && nx.parentNode === p2 ? nx : null); });
@@ -472,6 +525,7 @@
     im.setAttribute('href', cv.toDataURL()); gp.setAttribute('data-mg-c', c); gp.setAttribute('data-mg-a', a);
   }
   function togglePart(ctx, im) {
+    if (ctx.tool) { toolToggle(ctx.tool, im._mk); return; }
     const was = im.getAttribute('data-mg-c'), wa = +im.getAttribute('data-mg-a'), par = im.parentNode, next = im.nextSibling;
     const gone = was === col, nc = col, na = alpha();
     const put = () => { if (!im.isConnected) par.insertBefore(im, next && next.parentNode === par ? next : null); };
@@ -490,6 +544,10 @@
     s.removeAttribute('data-mg-fill'); s.removeAttribute('data-mg-c'); s.removeAttribute('data-mg-a');
   }
   function toggleFill(ctx, s) {
+    if (ctx.tool) {        // the tool may have drawn its picture again while the part was worked out: its name was taken first
+      const key = s.isConnected ? keyOf(ctx.tool, s) : ctx.key0 && ctx.key0.el === s ? ctx.key0 : null;
+      if (key) toolToggle(ctx.tool, { t: 'fill', key: Object.assign({}, key, { el: null }) }); return;
+    }
     const was = s.getAttribute('data-mg-c'), wa = s.getAttribute('data-mg-a');
     if (was === col) unfill(s); else fill(s, col);
     const now = s.getAttribute('data-mg-c'), na = s.getAttribute('data-mg-a');
@@ -506,10 +564,11 @@
     return null;
   }
   const NO_TEXT = 'svg, script, style, template, button, input, textarea, select, .mg-a, .answer, .badge, .num, .ps-head';
-  function colorText(ctx) {
-    const d = ctx.doc, c = caretAt(d, ctx.x, ctx.y); if (!c || !c.node || c.node.nodeType !== 3) return false;
+  // the number or word under the tap: its text node, where it starts and ends in it, and if it is a number
+  function wordAt(ctx) {
+    const d = ctx.doc, c = caretAt(d, ctx.x, ctx.y); if (!c || !c.node || c.node.nodeType !== 3) return null;
     const n = c.node, t = n.data, par = n.parentNode;
-    if (!par || par.closest(NO_TEXT) || !ctx.root.contains(n)) return false;
+    if (!par || par.closest(NO_TEXT) || !ctx.root.contains(n)) return null;
     // the character really under the finger (the caret is between two of them, or on the nearest one of the line)
     let i = -1; const r = d.createRange();
     for (const k of [c.off, c.off - 1]) {
@@ -517,12 +576,17 @@
       r.setStart(n, k); r.setEnd(n, k + 1);
       const b = r.getBoundingClientRect(); if (b.width && hitsRect(b, ctx.x, ctx.y, 3)) { i = k; break; }
     }
-    if (i < 0) return false;
+    if (i < 0) return null;
     const num = isD(t[i]), inRun = (k, ch) => num ? isD(ch) || (/[.,]/.test(ch) && isD(t[k - 1] || '') && isD(t[k + 1] || ''))
       : isL(ch) || (/['’-]/.test(ch) && isL(t[k - 1] || '') && isL(t[k + 1] || ''));
     let a = i, b = i + 1;
     while (a > 0 && inRun(a - 1, t[a - 1])) a--;
     while (b < t.length && inRun(b, t[b])) b++;
+    return { n, a, b, num, par };
+  }
+  function colorText(ctx) {
+    const w = wordAt(ctx); if (!w) return false;
+    const d = ctx.doc, { n, a, b, num, par } = w, r = d.createRange();
     // tapped again: the word or number is coloured already (its span holds just that word)
     if (par.classList && par.classList.contains('mg-tx')) {
       const was = par.getAttribute('data-mg-c'), wa = +par.getAttribute('data-mg-a');
@@ -557,7 +621,8 @@
 
   // ----- a box: an answer box, a write-in box, a cell of a table, any small framed box -----
   // choice cards too (Yes / No, True / False, A B C, < = >, multiple-choice options): a tap inside the card fills it
-  const BOX_SEL = '.box, .sbox, .jbox, .mg-blank, .cq, .choices .ch, .sch, .pp-choices li, .pp-choices b, .pp-circle > span, .pp-box, .pp-fbox, .rg-ch, .dc, .rg-dc, .bubble, .oval, input, textarea';
+  // a box cut into digit spaces by dashed lines (.jd on the slides, .dc on the sheets): only the space tapped (Tim 23 Dec)
+  const BOX_SEL = '.jbox:not(.ps-abox) > .jd, .box, .sbox, .jbox, .mg-blank, .cq, .choices .ch, .sch, .pp-choices li, .pp-choices b, .pp-circle > span, .pp-box, .pp-fbox, .rg-ch, .dc, .rg-dc, .bubble, .oval, input, textarea';
   const SIDES = ['Top', 'Right', 'Bottom', 'Left'];
   function boxOf(ctx) {
     const rr = ctx.root.getBoundingClientRect(), ra = Math.max(1, rr.width * rr.height), win = ctx.doc.defaultView;
@@ -592,13 +657,202 @@
     e.removeAttribute('data-mg-bg'); e.removeAttribute('data-mg-c'); e.removeAttribute('data-mg-a');
   }
 
+  /* ---------- 🪄 Magic color on the kit tools (lessons/player/tk), in Show me and in Try it (Tim, 23 Dec: "my magic pen is not
+     working on this tool surface", the Bar model) ----------
+     A tap colours, in this order: a closed loop drawn with the pen on the tool; the tool's own part (def.setCol, saved with
+     the tool), when the tool really shows the colour; else whatever shape or number is under the finger, as on a slide. The
+     equation over the picture and the step's words take colours too. A tool draws its picture again at every change, so
+     the colours that are not the tool's own are kept in a list (one for each step of Show me, one for Try it) and put back
+     after each drawing. Undo, Redo, Clear and the Eraser of the pen rail work on them. */
+  const toolOf = T => { if (T._mgFor !== T.start) { T._mgFor = T.start; T._mg = {}; T._mgIds = new Set(); } return T._mg; };
+  const stepKey = T => T.stp ? (T.stp.demo ? 'd' : 's') + T.stp.i : 'try';
+  const toolLive = T => () => !!(T.root && T.root.isConnected);
+  const GEO = ['x', 'y', 'width', 'height', 'cx', 'cy', 'r', 'rx', 'ry', 'x1', 'y1', 'x2', 'y2', 'points', 'd', 'transform'];
+  const ours = e => !!(e.dataset && e.dataset.mg) || !!(e.closest && e.closest('.wy-ink'));
+  const kidsOf = e => [...e.children].filter(c => !ours(c));
+  function geoOf(el, svg) {
+    let k = el.tagName + '|' + (/^(text|tspan)$/.test(el.tagName) ? el.textContent : '');
+    GEO.forEach(a => { const v = el.getAttribute(a); if (v != null) k += '|' + a + v; });
+    for (let p = el.parentElement; p && p !== svg; p = p.parentElement) { const t = p.getAttribute('transform'); if (t) k += '^' + t; }
+    return k;
+  }
+  // how the picture is built (its tags, in order), without our own marks and the ink
+  const builtOf = svg => { const w = e => e.tagName + (e.children.length ? '(' + kidsOf(e).map(w).join() + ')' : ''); return w(svg); };
+  // a shape of the picture, to find again after the tool draws it again: the same shape in the same place, else (the
+  // picture only changed size) the same place in a picture built the same way
+  function keyOf(T, el) {
+    const svg = T.svg(), g = geoOf(el, svg), same = [...svg.querySelectorAll(el.tagName)].filter(e => !ours(e) && geoOf(e, svg) === g);
+    const path = []; for (let e = el; e && e !== svg; e = e.parentElement) path.unshift(kidsOf(e.parentElement).indexOf(e));
+    return { g, n: Math.max(0, same.indexOf(el)), tag: el.tagName, path, built: builtOf(svg) };
+  }
+  function findKey(T, k) {
+    const svg = T.svg(); if (!svg) return null;
+    const same = [...svg.querySelectorAll(k.tag)].filter(e => !ours(e) && geoOf(e, svg) === k.g);
+    if (same[k.n]) return same[k.n];
+    if (builtOf(svg) !== k.built) return null;
+    let e = svg; for (const i of k.path) { e = e && kidsOf(e)[i]; } return e && e.tagName === k.tag ? e : null;
+  }
+  const sameMark = (a, b) => a.t === b.t && (a.t === 'part' ? a === b : a.t === 'fill' ? a.key.g === b.key.g && a.key.n === b.key.n : a.w === b.w && a.text === b.text && String(a.at) === String(b.at));
+  // change the list shown now, and put the change in the player's one history
+  function toolSet(T, k, next) {
+    const M = toolOf(T), was = M[k] || [], put = l => { toolOf(T)[k] = l; toolPaint(T); };
+    put(next); push(null, toolLive(T), () => put(was), () => put(next));
+  }
+  function toolToggle(T, m) {
+    const k = stepKey(T), L = (toolOf(T)[k] || []), i = L.findIndex(x => sameMark(x, m)), c = col, a = alpha();
+    if (i >= 0 && L[i].c === c) return toolSet(T, k, L.filter((x, j) => j !== i));
+    if (i >= 0) return toolSet(T, k, L.map((x, j) => { if (j !== i) return x; const y = Object.assign({}, x, { c, a }); if (y.gp) y.gp = repart(y.gp, y); return y; }));
+    toolSet(T, k, L.concat([Object.assign(m, { c, a })]));
+  }
+  function repart(gp, m) { const g = gp.cloneNode(true); g._m = Object.assign({}, gp._m, { im: g.querySelector('image') }); g._hit = null; g._mk = m; g._src = gp._src || gp; paintPart(g, m.c, m.a); return g; }
+  // a part of a shape (a square of a grid cut by lines): its coloured area, kept with the shape it lies on
+  function toolPart(ctx, gp, s, anchor) {
+    const T = ctx.tool; if (!s.isConnected) return;
+    const at = anchor || s, bb = at.getBBox(), m = { t: 'part', key: keyOf(T, at), under: !!anchor, bb: [bb.x, bb.y, bb.width, bb.height], gp };
+    gp._mk = m; toolToggle(T, m);
+  }
+  function toolStrip(T) {
+    const r = T.root;
+    r.querySelectorAll('.wy-svg [data-mg-fill]').forEach(unfill); r.querySelectorAll('.wy-svg [data-mgk="part"]').forEach(g => g.remove());
+    r.querySelectorAll('.mg-tx').forEach(unwrap); r.querySelectorAll('[data-mg-bg]').forEach(unbox);
+  }
+  const areaOf = (T, w) => T.root.querySelector(w === 'eq' ? '.wy-eqn' : '.dm-card');
+  function toolPaint(T) {
+    if (!T._mgMo) { T._mgMo = new MutationObserver(() => toolPaint(T)); T._mgMo.observe(T.root, { childList: true, subtree: true }); }
+    toolStrip(T);
+    (toolOf(T)[stepKey(T)] || []).forEach(m => { try {
+      if (m.t === 'fill') { const e = findKey(T, m.key); if (e) fill(e, m.c, m.a); }
+      else if (m.t === 'part') {
+        const e = findKey(T, m.key); if (!e) return;
+        const b = e.getBBox(), o = m.bb, sx = o[2] ? b.width / o[2] : 1, sy = o[3] ? b.height / o[3] : 1, g = m.gp;
+        if (Math.abs(sx - 1) + Math.abs(sy - 1) + Math.abs(b.x - o[0]) + Math.abs(b.y - o[1]) > 0.01) g.setAttribute('transform', `translate(${b.x} ${b.y}) scale(${sx} ${sy}) translate(${-o[0]} ${-o[1]})`); else g.removeAttribute('transform');
+        const im = g.querySelector('image'), M = g._m.m, w = g._m.bw, h = g._m.bh;
+        g._hit = (x, y) => { const r = im.getBoundingClientRect(); if (!r.width) return false; const px = Math.floor((x - r.left) / r.width * w), py = Math.floor((y - r.top) / r.height * h); return px >= 0 && py >= 0 && px < w && py < h && M[py * w + px] > 127; };
+        if (m.under) e.after(g); else { const svg = T.svg(); svg.insertBefore(g, [...svg.children].find(c => !/^(defs|style|title|desc)$/i.test(c.tagName)) || null); }
+      } else {
+        const A = areaOf(T, m.w); if (!A || A.textContent !== m.text) return;
+        if (m.t === 'box') { let e = A; m.at.forEach(i => { e = e && e.children[i]; }); if (e && e !== A) box(e, m.c, m.a); return; }
+        const w = document.createTreeWalker(A, NodeFilter.SHOW_TEXT); let p = 0;
+        while (w.nextNode()) { const n = w.currentNode, L = n.data.length; if (m.at[0] >= p && m.at[1] <= p + L) {
+          const r = document.createRange(), sp = document.createElement('span'); r.setStart(n, m.at[0] - p); r.setEnd(n, m.at[1] - p);
+          sp.className = 'mg-tx'; sp.dataset.mgTx = m.num ? 'num' : 'word'; r.surroundContents(sp); paintTx(sp, m.c, m.a); return; } p += L; }
+      }
+    } catch (e) { console.warn('magic tool', e); } });
+    T._mgMo.takeRecords();
+  }
+  // is the colour on what is under the finger? (a tool may keep a colour and not show it there: a part hidden as "?")
+  function colourAt(T, x, y) {
+    const svg = T.svg(), n = parseInt(col.slice(1), 16), rgb = `rgb(${n >> 16 & 255}, ${n >> 8 & 255}, ${n & 255})`; if (!svg) return false;
+    for (const e of [...svg.querySelectorAll(SHAPES + ',text')].reverse()) {
+      const word = /^text$/i.test(e.tagName); if (inDefs(e) || !seen(e) || !(word ? hitsBox(e, x, y) : hits(e, x, y))) continue;
+      const cs = cssOf(e); if (cs.fill === rgb || cs.stroke === rgb) return true;
+      if (!word && solidAt(e, x, y)) return false;            // under a solid shape: not seen
+    }
+    return false;
+  }
+  // a colour can also shade the part (fraction bars, grids). What it changed in the tool is kept, so that taking the
+  // colour off puts the part back as it was, and not shaded in the tool's own colour
+  const plainOf = T => { const o = Object.assign({}, T.s); delete o.col; delete o.ink; try { return JSON.parse(JSON.stringify(o)); } catch (e) { return {}; } };
+  function leaves(a, b, path, out) {
+    if (a && b && typeof a === 'object' && typeof b === 'object') new Set([...Object.keys(a), ...Object.keys(b)]).forEach(k => leaves(a[k], b[k], path.concat(k), out));
+    else if (a !== b) out.push([path, a, b]);
+    return out;
+  }
+  function setNative(T, id, c) {
+    const W = T._mgWas = T._mgFor === T.start && T._mgWas || new Map(), was = plainOf(T), had = T.getColour(id);
+    T.setColour(id, c || null);
+    if (c) { if (!had) W.set(id, leaves(was, plainOf(T), [], [])); return; }
+    let n = 0;
+    (W.get(id) || []).forEach(([path, o, v]) => {
+      let q = T.s; for (const k of path.slice(0, -1)) q = q && q[k]; const k = path[path.length - 1]; if (!q || typeof q !== 'object') return;
+      let x = q[k];
+      if (x === v) x = o;
+      else if (typeof x === 'string' && typeof o === 'string' && x.length === v.length && o.length === v.length) x = [...x].map((ch, i) => v[i] !== o[i] && ch === v[i] ? o[i] : ch).join('');     // one part of a row: "110"
+      if (x === q[k]) return; if (x === undefined) delete q[k]; else q[k] = x; n++;
+    });
+    W.delete(id); if (n) T.draw();
+  }
+  // the tool's own colour on its own part; false when the tool does not show it (a part still hidden as "?")
+  function toolNative(T, id, x, y) {
+    const was = T.getColour(id), c = was === col ? null : col;
+    if (!T.def.setCol) return false;
+    let shown = false;
+    try { setNative(T, id, c); toolStrip(T); shown = !c || colourAt(T, x, y); } catch (e) { console.warn('magic tool', e); }
+    if (!shown) { T.hist.pop(); try { if (was) { T.def.setCol(T, id, was); T.draw(); } else { setNative(T, id, null); T.hist.pop(); } } catch (e) { } toolPaint(T); return false; }
+    toolOf(T); T._mgIds.add(id); toolPaint(T);
+    const set = v => { T._mgIds.add(id); setNative(T, id, v || null); };
+    push(null, toolLive(T), () => set(was), () => set(c));
+    return true;
+  }
+  function toolTap(T, at, x, y, near) {
+    if (!near && T.inkFillAt && T.inkFillAt(x, y, col)) return true;
+    const ctx = { doc: document, x, y, el: at, tool: T, kind: 'tool', root: T.root };
+    const words = at.closest(TOOL_WORDS);
+    if (words) return !near && toolWord(ctx, words);
+    let svg = T.svg(); if (!svg || !at.closest('.wy-pic')) return false;
+    if (!svg.contains(at)) ctx.el = svg;                       // the pen's sheet over the picture
+    // Show me draws its own pictures (not the tool's parts): coloured as on a slide, step by step
+    if (!T.stp) {
+      // the tool's part under the finger, or under a handle that lies over it
+      let id = T.partAt(at);
+      if (!id) for (const e of document.elementsFromPoint(x, y)) if (svg.contains(e) && (id = T.partAt(e))) break;
+      if (id && toolNative(T, id, x, y)) return true;
+      if (id) { svg = T.svg(); ctx.el = svg; }                 // the tool drew its picture again: the shapes are new ones
+    }
+    if (colorPicture(ctx)) return true;
+    // a number or a word printed with no shape round it (a number line's numbers): the letters take the colour
+    const tx = [...svg.querySelectorAll('text')].reverse().find(t => t.textContent.trim() && seen(t) && hitsBox(t, x, y)); if (!tx) return false;
+    toggleFill(ctx, tx); return true;
+  }
+  function toolWord(ctx, A) {
+    const T = ctx.tool, w = A.classList.contains('wy-eqn') ? 'eq' : 'card', text = A.textContent, W = wordAt(ctx);
+    if (W && A.contains(W.n)) {
+      const r = document.createRange(); r.selectNodeContents(A); r.setEnd(W.n, W.a); const a = r.toString().length;
+      toolToggle(T, { t: 'tx', w, text, at: [a, a + W.b - W.a], num: W.num }); return true;
+    }
+    const e = boxOf(ctx); if (!e || e === A || !A.contains(e)) return false;
+    toolStrip(T);                                             // the box's place, without the spans of coloured words
+    const path = []; for (let p = e; p !== A; p = p.parentElement) path.unshift([...p.parentElement.children].indexOf(p));
+    toolToggle(T, { t: 'box', w, text, at: path }); return true;
+  }
+  const toolsOn = () => [...document.querySelectorAll('.wyt')].filter(r => r._tk && r.offsetParent && r.isConnected).map(r => r._tk);
+  // Clear on the pen rail and on the bar: the colours and the pen lines on the open tool go too
+  function clearTools() {
+    toolsOn().forEach(T => {
+      const k = stepKey(T), L = toolOf(T)[k] || []; if (L.length) toolSet(T, k, []);
+      const ids = T.stp ? [] : [...T._mgIds].map(id => [id, T.getColour(id)]).filter(x => x[1]);
+      if (ids.length) { const all = on => ids.forEach(([id, c]) => setNative(T, id, on ? c : null)); all(false); push(null, toolLive(T), () => all(true), () => all(false)); }
+      const ink = T.s.ink || [];
+      if (ink.length && T.setInk) { T.setInk([]); push(null, toolLive(T), () => T.setInk(ink), () => T.setInk([])); }
+    });
+  }
+  // the tool's own Clear and Start again: its colours go with the rest
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.wyt .wy-bar [data-t="clear"], .wyt [data-t="reset"]'), w = b && b.closest('.wyt'), T = w && w._tk; if (!T || !T._mg) return;
+    T._mg = {}; T._mgIds.clear(); if (T._mgMo) toolPaint(T);
+  });
+  // the Eraser over a tool; true when the pointer is on one
+  function eraseTool(x, y, rad) {
+    const at = document.elementFromPoint(x, y), w = at && at.closest && at.closest('.wyt'), T = w && w._tk; if (!T) return false;
+    const k = stepKey(T), L = toolOf(T)[k] || [];
+    if (L.length) {
+      const keep = L.filter(m => { const e = m.t === 'part' ? m.gp.querySelector('image') : m.t === 'fill' ? findKey(T, m.key) : null; return !(e && e.isConnected && hitsRect(e.getBoundingClientRect(), x, y, m.t === 'part' ? 0 : rad || 8)); });
+      if (keep.length < L.length) toolSet(T, k, keep);
+    }
+    if (!T.stp && T._mgIds.size) for (const e of document.elementsFromPoint(x, y)) {
+      const id = T.svg() && T.svg().contains(e) && T.partAt(e), c = id && T._mgIds.has(id) && T.getColour(id); if (!c) continue;
+      setNative(T, id, null); push(null, toolLive(T), () => setNative(T, id, c), () => setNative(T, id, null)); break;
+    }
+    return true;
+  }
+
   /* ---------- the Eraser rubs out Magic color too: every mark under the eraser on this slide, pop-up or sheet page ---------- */
   function eraseRoots(x, y) {
     const out = [];
     const ps = stepsOpen() && document.querySelector('.ps-layer');
     const rg = rgOpen(); if (rg && !ps) return [{ root: rg, x, y }];
     if (ps) { const r = ps.getBoundingClientRect(); if (hitsRect(r, x, y, 0)) out.push({ root: ps, x, y }); return out; }
-    if (pmode() === 'sheet') {
+    if (pmode() === 'sheet' || (bothOn() && x >= $('sheet').getBoundingClientRect().left)) {
       document.querySelectorAll('#sheet .spage').forEach(pg => {
         const fr = pg.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument || !fr.contentDocument.body) return;
         const r = fr.getBoundingClientRect(); if (!r.width || !hitsRect(r, x, y, 0)) return;
@@ -629,10 +883,12 @@
   const eraseR = () => { try { return Math.max(6, (P.penW ? P.penW() : 8) * 1.2); } catch (e) { return 10; } };
   window.addEventListener('pointerdown', e => {
     if (!eraserOn() || e.button > 0) return;
-    const t = e.target; if (!t || !t.matches || !t.matches('#ink, canvas.sink, .ps-layer canvas')) return;
+    const t = e.target, tw = t && t.closest && t.closest('.wyt .wy-pen') && t.closest('.wyt');
+    if (tw && tw._tk) { erasing = e.pointerId; eraseTool(e.clientX, e.clientY, eraseR()); return; }
+    if (!t || !t.matches || !t.matches('#ink, canvas.sink, .ps-layer canvas')) return;
     erasing = e.pointerId; eraseAt(e.clientX, e.clientY, eraseR());
   }, true);
-  window.addEventListener('pointermove', e => { if (erasing === e.pointerId && eraserOn()) eraseAt(e.clientX, e.clientY, eraseR()); }, true);
+  window.addEventListener('pointermove', e => { if (erasing === e.pointerId && eraserOn() && !eraseTool(e.clientX, e.clientY, eraseR())) eraseAt(e.clientX, e.clientY, eraseR()); }, true);
   const stopErase = e => { if (erasing === e.pointerId) erasing = null; };
   window.addEventListener('pointerup', stopErase, true); window.addEventListener('pointercancel', stopErase, true);
 
@@ -655,7 +911,7 @@
   function cellAns(si, k, cls) {             // the answer of the k-th problem box on slide si (its own, or the answer slide's)
     const sl = slides[si]; if (!sl) return '';
     const cells = [...sl.querySelectorAll(PROB_SEL)], c = cells[k];
-    if (c && c.matches('.wcell') && Array.isArray(L.warm4) && L.warm4[k] && L.warm4[k].a != null) return String(L.warm4[k].a);
+    if (c && c.matches('.wcell') && Array.isArray(L.warm4) && L.warm4[k] && L.warm4[k].a != null) return String(L.warm4[k].a).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
     if (c && c.matches('.ecell')) {
       const a = clean(textOf(sl.querySelector('.answer'))), parts = a.split(/\s+\|\s+/);
       return parts.length === cells.length ? parts[k] : cells.length === 1 ? a : '';
@@ -701,21 +957,23 @@
     const k = key20(t); return k ? textIdx.get(k) || '' : '';
   }
   const sameText = (a, b) => { a = key20(a); b = key20(b); if (!a || !b) return true; const n = Math.min(a.length, b.length, 16); return a.slice(0, n) === b.slice(0, n); };
+  const plain = a => String(a || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');   // a warm-up answer is kept as HTML
   function sheetAns(prob) {
     const q = prob.getAttribute('data-q') || '', m = q.match(/^([a-z]+)-(\d+)$/), toc = (window.AwsajNav && window.AwsajNav.toc) || [];
+    if (m && m[1] === 'hw') return String(((L.guideProblems || {})[q] || {}).pans || '');   // Homework (homework.js): the paper's own answer
     const words = prompt(prob);
-    if (m && m[1] === 'warm' && Array.isArray(L.warm4) && L.warm4[+m[2]]) return String(L.warm4[+m[2]].a || '');
+    if (m && m[1] === 'warm' && Array.isArray(L.warm4) && L.warm4[+m[2]]) return plain(L.warm4[+m[2]].a);
     let it = null;
     toc.forEach(pt => pt.items.forEach(x => { if (!it && x.key && x.key === q) it = x; }));
     if (!it && !m) {                         // older sheets: one data-q for the whole part ("warm"): the n-th box
       const same = [...prob.ownerDocument.querySelectorAll(`[data-q="${q}"]`)], n = same.indexOf(prob);
       const items = []; toc.forEach(pt => pt.items.forEach(x => { if (x.key === q) items.push(x); }));
       it = items[n] || null;
-      if (q === 'warm' && Array.isArray(L.warm4) && L.warm4[n]) return String(L.warm4[n].a || '');
+      if (q === 'warm' && Array.isArray(L.warm4) && L.warm4[n]) return plain(L.warm4[n].a);
     }
     if (it && it.slide != null) {
       const a = it.pick != null ? cellAns(it.slide, it.pick) : clean(textOf(slides[it.slide] && slides[it.slide].querySelector('.answer')));
-      if (a && (m && m[1] === 'pre' || sameText(words, slideProblemText(it.slide, it.pick)))) return a;   // a check's slide words differ from the sheet's
+      if (a && (m && /^(pre|mastery)$/.test(m[1]) || sameText(words, slideProblemText(it.slide, it.pick)))) return a;   // a check's slide words differ from the sheet's
     }
     return byText(words);
   }
@@ -732,12 +990,14 @@
     });
   }
   const WHITE = /^(white|#fff|#ffffff)$/i;
-  function svgCells(svg) {                   // write-in cells of a picture students write on (number tracks, part-whole)
+  function svgCells(svg, line) {                   // write-in cells of a picture students write on (number tracks, part-whole)
+    // several pictures joined into one (render_html.py join_svgs): each one keeps its own cells
+    if (svg.hasAttribute('data-pics')) return [...svg.children].flatMap(c => c.tagName.toLowerCase() === 'svg' ? svgCells(c, line) : []);
     const marked = !!svg.querySelector('[data-cell="1"]');
-    if (!marked && !svg.hasAttribute('data-write')) return [];
+    if (!line && !marked && !svg.hasAttribute('data-write')) return [];
     const cells = [...svg.querySelectorAll('rect, circle')].filter(c => {
       if (inDefs(c) || c.dataset.mg) return false;
-      const dc = c.getAttribute('data-cell'); if (dc === '0' || (marked && dc !== '1')) return false;
+      const dc = c.getAttribute('data-cell'); if (line ? dc !== '0' : dc === '0' || (marked && dc !== '1')) return false;   // line: the boxes of a number sentence drawn beside the picture
       if (!marked) {
         if (!WHITE.test(c.getAttribute('fill') || '') || !c.hasAttribute('stroke')) return false;
         if (c.tagName.toLowerCase() === 'rect') { const w = +c.getAttribute('width'), h = +c.getAttribute('height'); if (!(h >= 18 && h <= 160 && w >= 18 && w <= 180 && w / h >= 0.4 && w / h <= 2.6)) return false; }
@@ -750,7 +1010,7 @@
       !texts.some(t => { const cx = t.left + t.width / 2, cy = t.top + t.height / 2; return cx > r.left && cx < r.right && cy > r.top && cy < r.bottom; }));
     if (empty.length > 30) return [];          // a grid to shade or draw on, not answer boxes
     // reading order: rows top to bottom, each row left to right
-    empty.sort((a, b) => Math.abs(a.r.top - b.r.top) > Math.min(a.r.height, b.r.height) / 2 ? a.r.top - b.r.top : a.r.left - b.r.left);
+    empty.sort((a, b) => Math.abs(a.r.top - b.r.top) > Math.min(a.r.height, b.r.height) * 0.55 ? a.r.top - b.r.top : a.r.left - b.r.left);
     return empty.map(e => e.c);
   }
   // the words printed right before and after an answer space on its line ("100 = [ ] tens": "100 =" and "tens")
@@ -809,7 +1069,41 @@
     if (!sheet) wrapBlanks(prob);
     const boxes = [...prob.querySelectorAll(sheet ? '.box, .calcA .cq' : '.sbox, .mg-blank, .box')].filter(b => !b.parentNode.closest('.box, .sbox, .answer, template'));
     const cells = []; prob.querySelectorAll('svg').forEach(s => { if (s.parentElement.closest('svg')) return; cells.push(...svgCells(s)); });
-    return { boxes, cells };
+    // the problem's other pictures (<aw-more>, player.js): each one's cells are a group of their own
+    const more = []; prob.querySelectorAll('aw-more').forEach(m => { if (!m.shadowRoot || m.closest('.answer')) return;
+      m.shadowRoot.querySelectorAll('svg').forEach(s => { if (s.parentElement && s.parentElement.closest('svg')) return; const c = svgCells(s), l = c.length ? [] : svgCells(s, true); if (c.length || l.length) more.push({ svg: s, cells: c.length ? c : l, line: !c.length }); }); });
+    return { boxes, cells, more };
+  }
+  // an answer line drawn as a picture ("4/10 = [ ]/[ ] + [ ]/[ ]", "Each interval is [ ]/[ ]", "[ ], [ ], [ ]"): the answer's own
+  // number sentence, words, fraction or list that fits it. No clear fit: nothing here (never a guess)
+  function lineVals(more, ans, vals) {
+    const clause = ans.split(/\s*[·;|]\s*|\.\s+/).filter(c => nums(c).length);
+    more.forEach((g, gi) => {
+      const items = []; g.svg.querySelectorAll('rect, circle, text').forEach(e => { if (g.cells.includes(e)) items.push({ c: e }); else if (e.tagName.toLowerCase() === 'text' && !e.dataset.mg && e.textContent.trim()) items.push({ t: e.textContent.trim() }); });
+      const n = g.cells.length, put = v => g.cells.forEach((c, i) => vals.set(c, v[i])), one = L => L.length && L.every(v => v.join() === L[0].join()) ? L[0] : null;
+      const inOrder = items.filter(x => x.c).every((x, i) => x.c === g.cells[i] || n > 2);
+      if (items.some(x => x.t && /^\d\.(\s|$)/.test(x.t)) || !inOrder) return;      // "1. [ ]   2. [ ]": two answers, each with its own working
+      // the printed numbers with the spaces between them, as they come in the answer
+      const pat = []; items.forEach(x => { if (x.c) pat.push(x); else fracNums(x.t).forEach(k => pat.push({ k })); });
+      if (pat.some(p => p.k)) {
+        const a = fracNums(ans), hits = [];
+        for (let i = 0; i + pat.length <= a.length; i++) if (pat.every((p, j) => p.c || p.k === a[i + j])) hits.push(g.cells.map(c => a[i + pat.findIndex(p => p.c === c)]));
+        // the answer gives only what goes in the spaces ("8/5 = 1 3/5"): the same order as on the line
+        const m = fracNums(noParen(ans)); if (!hits.length && m.length === n && words(noParen(ans)) <= 1) { let q = 0; items.forEach(x => { if (x.c) vals.set(x.c, m[q++]); }); return; }
+        const v = one(hits); if (v) put(v);
+        return;
+      }
+      const b = n === 2 ? g.cells.map(c => c.getBoundingClientRect()) : null, stack = b && Math.abs(b[0].left - b[1].left) < 4 && b[1].top > b[0].top + 4;
+      if (stack) {                               // one fraction: after the same words, else the only fraction in the answer
+        const A = /\d\s*\/\s*\d/.test(ans) ? flat(ans) : flat(ans).replace(/(\d+) (half|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)s?\b/gi, (x, a, w) => a + '/' + (['half', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'].indexOf(w.toLowerCase()) + 2));   // "5 sevenths"
+        const w = items.filter(x => x.t).map(x => x.t).join(' '), at = w ? A.toLowerCase().indexOf(flat(w).toLowerCase()) : -1;
+        const fr = [...(at < 0 ? A : A.slice(at + flat(w).length)).matchAll(/(\d+)\s*\/\s*(\d+)/g)].map(m => [m[1], m[2]]);
+        const v = at < 0 ? one(fr) : fr[0]; if (v) put(v);
+        return;
+      }
+      const fit = clause.filter(c => nums(c).length === n && !/[=/]/.test(c));   // a list: this picture's own part of the answer
+      if (fit.length && fit.length === more.length) put(nums(fit[gi]));
+    });
   }
   // ----- tokens: numbers (as render_sheet2.annotate_answers), fractions as two numbers, or a short word answer -----
   const NUM = /(^|[^\d/])(\d[\d,]*(?:\.\d+)?(?::\d\d)?)(?![\d/])/g;
@@ -840,35 +1134,156 @@
     }
     return null;
   }
+  // number sentences: "6 + 1 = 7. 7 marbles" gives 6, 1, 7 for "[ ] + [ ] = [ ]", never 1 + 7 = 7 (the page builder has the
+  // same rule: render_sheet2._true_answers)
+  const N1 = '\\d[\\d,]*(?:\\.\\d+)?', SUM1 = N1 + '(?:\\s*[-+×÷]\\s*' + N1 + ')*';
+  const SENT = new RegExp('(?:^|[a-z.:;?!]\\s)\\s*(' + SUM1 + '(?:\\s*=\\s*' + SUM1 + ')+)(?!\\s*[-+×÷=/%²³(]|[\\d,.]*\\d|\\s*r\\b|\\s*\\?|\\s*(?:tens?|ones?|hundreds?|thousands?|tenths?|hundredths?)\\b)', 'gi');
+  function sumOf(x) {                            // × and ÷ first, then + and −
+    const t = x.replace(/,/g, '').match(/\d+(?:\.\d+)?|[-+×÷]/g), s = [+t[0]];
+    for (let i = 1; i < t.length; i += 2) { const v = +t[i + 1]; if (t[i] === '×') s.push(s.pop() * v); else if (t[i] === '÷') s.push(s.pop() / v); else s.push(t[i] === '-' ? -v : v); }
+    return s.reduce((a, b) => a + b, 0);
+  }
+  function badLines(boxes, vals) {               // the lines of these boxes that make a false number sentence
+    const SEL = '.box, .sbox, .mg-blank', lines = new Set(boxes.map(b => b.parentNode.closest('p, .frame, .u, li, .cband, .atxt, .ctxt, .wtxt, .etxt, .say') || b.parentNode));
+    return [...lines].filter(l => {
+      const c = l.cloneNode(true), was = [...l.querySelectorAll(SEL)];
+      [...c.querySelectorAll(SEL)].forEach((x, i) => x.replaceWith(' ' + (/^\d/.test(vals.get(was[i]) || '') ? vals.get(was[i]) : '\u25a1') + ' '));
+      c.querySelectorAll('.jbox').forEach(x => x.replaceWith(' ' + (x.getAttribute('data-an') || x.textContent.replace(/\s+/g, '')) + ' '));      // one box per digit
+      c.querySelectorAll('.sfrac').forEach(x => x.replaceWith(' / ')); c.querySelectorAll('.answer, template, svg').forEach(x => x.remove());
+      const t = flat(textOf(c)); let m; SENT.lastIndex = 0;
+      while ((m = SENT.exec(t))) {
+        const v = m[1].split('=').map(sumOf), q = m[1].replace(/,/g, '').match(/^(\d+)\s*÷\s*(\d+)\s*=\s*(\d+)$/);
+        if (q && Math.floor(q[1] / q[2]) === +q[3]) continue;      // the quotient of a problem with a remainder
+        if (/\bof\s*$/.test(t.slice(0, m.index + m[0].indexOf(m[1])))) continue;                        // "1/4 of 8 = 2"
+        if (!/[-+×÷]/.test(m[1])) return true;                     // "9 = 9" or "5 = 9" is no sentence: the space holds words or letters ("x + 5 = 9")
+        if (v.some(x => Math.abs(x - v[0]) > 1e-9)) return true;
+      }
+      return false;
+    });
+  }
   const cache = new WeakMap();
+  // the words or numbers just left and right of an answer space, on its own line (in a sentence or in a drawing)
+  function sides(s) {
+    if (!(s instanceof SVGElement) && !(s.closest && s.closest('svg'))) { const a = around(s); return [a.before, a.after]; }
+    const sv = s.closest('svg'), r = s.getBoundingClientRect(), near = { l: null, r: null };
+    if (!sv || !r.width) return ['', ''];
+    sv.querySelectorAll('text').forEach(x => { if (x.dataset.mg || !x.textContent.trim()) return; const q = x.getBoundingClientRect(), y = q.top + q.height / 2;
+      if (y < r.top - r.height * .3 || y > r.bottom + r.height * .3) return;
+      if (q.right <= r.left + 2) { if (!near.l || q.right > near.l.e) near.l = { e: q.right, t: x.textContent }; }
+      else if (q.left >= r.right - 2) { if (!near.r || q.left < near.r.e) near.r = { e: q.left, t: x.textContent }; } });
+    return [near.l ? near.l.t : '', near.r ? near.r.t : ''];
+  }
+  // "405 [ ] 450", answer "405 < 450": each space between two values takes the sign only, never a number (null: not a compare problem)
+  const asksSign = prob => /<\s*(,|or)\s*>|>\s*(,|or)\s*<|<\s*(,|or)?\s*=|=\s*,\s*[<>]/.test(prompt(prob));
+  // the sign's circle in a picture whose other spaces are marked ("1/2 = [ ]/8", then "1/2 ( ) 3/8"): svgCells reads the marked ones only
+  const signRings = prob => [...prob.querySelectorAll('svg[data-write] circle:not([data-cell])')].filter(c => c.closest('svg').querySelector('[data-cell="1"]') && !c.dataset.mg && !inDefs(c) && !c.closest('.answer') &&
+    WHITE.test(c.getAttribute('fill') || '') && c.hasAttribute('stroke') && +c.getAttribute('r') >= 12 && sides(c).every(x => /\d/.test(x)));
+  function signsFor(prob, ans, slots) {
+    if (!slots.length) return null;
+    const ask = asksSign(prob), main = flat(noParen(ans || '')), sg = main.match(/[<>=]/g) || [];
+    if (ask && slots.length === 1 && !sg.length && /^(=?\s*\((both|the same)\b|\.\s)/i.test(flat(ans || ''))) return ['='];   // the answer line's "= (both are 6)": its = is not kept
+    const lead = ask && slots.length === 1 && /^([<>=])\s*:/.exec(main); if (lead) return [lead[1]];      // ">: 7 hundreds > 5 hundreds"
+    const sq = x => flat(x).replace(/\s+/g, '').toLowerCase(), parts = main.split(/[<>=]/).map(sq);
+    if (sg.length === slots.length && slots.every((s, i) => {
+      const [a, b] = sides(s).map(sq); if (/[<>=]$/.test(a) || /^[<>=]/.test(b)) return false;
+      if (ask && slots.length === 1) return true;
+      return a && b && parts[i] && parts[i + 1] && (a.endsWith(parts[i]) || parts[i].endsWith(a)) && (b.startsWith(parts[i + 1]) || parts[i + 1].startsWith(b));
+    })) return sg;
+    // one circle for the sign, and spaces for the working ("2/3 = [ ]/6", then "5/6 ( ) 2/3"): the answer's last comparison is the circle's
+    if (!ask) return null;
+    const mid = s => { const [a, b] = sides(s).map(sq); return !!a && /\d/.test(b) && !/[<>=]$/.test(a) && !/^[<>=]/.test(b); };   // between two values
+    const cl = main.split(/\s*(?:,(?!\d)|;|·|\.(?!\d)|\bso\b|\bbecause\b)\s*/).filter(Boolean), at = cl.map(c => (c.match(/[<>=]/g) || []).length === 1).lastIndexOf(true);
+    const one = cl.filter(c => (c.match(/[<>=]/g) || []).length === 1);
+    if (slots.length > 1 && one.length === slots.length && slots.every(mid)) return one.map(c => c.match(/[<>=]/)[0]);      // "19 < 90 · 80 > 9", printed as "8 tens ( ) 9 ones"
+    let ring = slots.length === 1 ? slots.filter(s => { const [a, b] = sides(s).map(sq); return !/[<>=]$/.test(a) && !/^[<>=]/.test(b); }) : slots.filter(s => /^(circle|ellipse)$/i.test(s.tagName)); if (!ring.length) ring = slots.filter(mid);
+    if (at < 0 || ring.length !== 1) return null;
+    const rest = cl.filter((c, i) => i !== at).join(' ; '), fr = x => (x.match(/\d+\s*\/\s*\d+/g) || []).map(sq), said = fr(cl[at]), free = [...new Set(fr(rest))].filter(x => !said.includes(x)), n = nums(rest);
+    return slots.map(s => {
+      if (s === ring[0]) return cl[at].match(/[<>=]/)[0];
+      const sv = s.closest && s.closest('svg'), r = s.getBoundingClientRect();
+      const low = sv && [...sv.querySelectorAll('text')].find(x => { if (x.dataset.mg) return false; const q = x.getBoundingClientRect(), y = q.top + q.height / 2; return Math.abs(q.left + q.width / 2 - r.left - r.width / 2) < r.width / 2 && y > r.bottom && y - r.bottom < r.height * 1.5; });
+      if (low) { const k = free.findIndex(x => x.endsWith('/' + low.textContent.trim())); return k < 0 ? '' : free.splice(k, 1)[0].split('/')[0]; }
+      return slots.length === 2 && n.length ? n[0] : '';      // no clear value: the space stays empty, never a guess
+    });
+  }
   function solve(prob, ans, sheet) {
     if (cache.has(prob)) return cache.get(prob);
     const S = slotsOf(prob, sheet), vals = new Map();
+    S.cells = S.cells.filter(c => c.getAttribute('opacity') !== '0');      // an unseen box only says "no boxes on this drawing"
     const seen = nums(textOf(prob));
     const pre = b => b.getAttribute && b.getAttribute('data-an');
-    S.boxes.forEach(b => { if (pre(b)) vals.set(b, pre(b)); });
+    [...S.boxes, ...S.cells].forEach(b => { if (pre(b)) vals.set(b, pre(b)); });      // the builder wrote the answer on the space
     // a space in a stacked fraction takes the answer's fraction with the same printed part ("2/4 = [ ]/8")
     S.boxes.forEach(b => { if (!vals.has(b) && b.closest('.sfrac')) { const v = byFraction(b, ans || ''); vals.set(b, v || ''); } });
-    const all = [...S.cells, ...S.boxes].filter(b => !b.closest || !b.closest('.sfrac'));   // the picture comes first on the page
-    const tryMap = (list, a) => { const v = assign(list.length, a, seen); if (v) list.forEach((s, i) => { if (!vals.has(s)) vals.set(s, v[i]); }); return !!v; };
-    if (ans && all.length && !all.every(s => vals.has(s))) {
-      if (!tryMap(all, ans)) {
-        const rest = S.boxes.filter(b => !vals.has(b) && !b.closest('.sfrac'));
-        let a2 = noParen(ans); S.boxes.forEach(b => { if (pre(b)) a2 = a2.replace(new RegExp('(^|[^\\d])' + pre(b).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\d])'), '$1 '); });
-        if (S.cells.length && !tryMap(S.cells, ans)) tryMap(S.cells, a2);
-        if (rest.length) tryMap(rest, S.cells.length ? ans : a2) || tryMap(rest, a2);
+    const own = b => S.boxes.includes(b) && !pre(b);
+    if (asksSign(prob)) { const c = signRings(prob).filter(x => !S.cells.includes(x)); if (c.length === 1) S.cells.push(c[0]); }
+    const open = S.more.length ? [] : [...S.cells, ...S.boxes].filter(b => !vals.has(b)), signs = signsFor(prob, ans, open);
+    if (signs) open.forEach((b, i) => vals.set(b, signs[i]));
+    const tryMap = (list, a) => {
+      const v = assign(list.length, a, seen); if (!v) return false;
+      const free = list.filter(s => !vals.has(s)), put = w => list.forEach((s, i) => { if (free.includes(s)) vals.set(s, w[i]); }), bx = free.filter(own);
+      const ok = () => !bx.length || !badLines(bx, vals).length;
+      put(v); if (ok()) return true;
+      const t = nums(a);                         // the numbers next to each other in the answer that make it true
+      for (let i = 0; i + list.length <= t.length; i++) { put(t.slice(i, i + list.length)); if (ok()) return true; }
+      free.forEach(s => vals.delete(s)); return false;
+    };
+    const fill = cells => {
+      const all = [...cells, ...S.boxes].filter(b => !b.closest || !b.closest('.sfrac'));   // the picture comes first on the page
+      if (ans && all.length && !all.every(s => vals.has(s))) {
+        if (!tryMap(all, ans)) {
+          const rest = S.boxes.filter(b => !vals.has(b) && !b.closest('.sfrac'));
+          let a2 = noParen(ans); S.boxes.forEach(b => { if (pre(b)) a2 = a2.replace(new RegExp('(^|[^\\d])' + pre(b).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\d])'), '$1 '); });
+          if (cells.length && !tryMap(cells, ans)) tryMap(cells, a2);
+          if (rest.length) tryMap(rest, cells.length ? ans : a2) || tryMap(rest, a2);
+        }
       }
-    }
-    if (ans) {
-      S.boxes.forEach(b => { if (!vals.has(b)) { const v = byContext(b, ans); if (v) vals.set(b, v); } });
-      const free = S.cells.filter(c => !vals.has(c));
-      if (free.length >= 2 && free.length === S.cells.length && !/\d\s*\/\s*\d/.test(ans)) {      // one number, one digit per cell (a column method)
-        const t = nums(noParen(ans)).filter(x => !seen.includes(x)), dg = t.join('').replace(/\D/g, '');
-        if (dg.length === free.length && t.length <= 3 && words(noParen(ans)) <= 3) free.forEach((c, i) => vals.set(c, dg[i]));
+      if (ans) {
+        S.boxes.forEach(b => { if (!vals.has(b)) { const v = byContext(b, ans); if (v) vals.set(b, v); } });
+        const free = cells.filter(c => !vals.has(c));
+        if (free.length >= 2 && free.length === cells.length && !/\d\s*\/\s*\d/.test(ans)) {      // one number, one digit per cell (a column method)
+          const t = nums(noParen(ans)).filter(x => !seen.includes(x)), dg = t.join('').replace(/\D/g, '');
+          if (dg.length === free.length && t.length <= 3 && words(noParen(ans)) <= 3) free.forEach((c, i) => vals.set(c, dg[i]));
+        }
       }
+    };
+    if (!S.more.length) fill(S.cells);
+    else {
+      if (ans) lineVals(S.more, ans, vals);
+      // the picture's empty parts are the parts of the sum below it ("32 × 3 = [90] + [6] = [96]": 90 and 6)
+      const sum = S.more.find(g => g.line && /^[^+]*(=|^)[^=]*\+[^=]*(=[^=+]*)?$/.test([...g.svg.querySelectorAll('text')].map(t => t.textContent.trim()).join(' ')) && g.cells.every(c => vals.has(c)));
+      if (sum) {
+        const ks = [...sum.svg.querySelectorAll('rect, text')], end = ks.map(k => k.textContent.trim()).lastIndexOf('='), plus = ks.findIndex(k => k.textContent.trim() === '+');
+        const parts = sum.cells.filter(c => end < plus || ks.indexOf(c) < end);
+        if (parts.length === S.cells.length && S.cells.every(c => !vals.has(c))) S.cells.forEach((c, i) => vals.set(c, vals.get(parts[i])));
+      }
+      S.more = S.more.filter(g => !g.line || g.cells.every(c => vals.has(c)));      // a number sentence is filled whole or not at all
+      const left = S.more.flatMap(g => g.cells).filter(c => !vals.has(c)), first = [...S.cells, ...S.boxes].filter(b => !vals.has(b));
+      if (first.length || !left.length) fill(S.cells);
+      if (left.length && !first.every(b => vals.has(b))) { first.forEach(b => vals.delete(b)); fill([...S.cells, ...left]); if (!first.every(b => vals.has(b))) { [...first, ...left].forEach(b => vals.delete(b)); fill(S.cells); } }
+      else if (left.length && !first.length) fill(left);
+      S.cells.concat(left).forEach(c => { if (/=.*\w|\w.*=/.test(vals.get(c) || '')) vals.delete(c); });   // a whole number sentence never goes in one space
+      S.cells = [...S.cells, ...S.more.flatMap(g => g.cells)];
     }
+    badLines(S.boxes.filter(own), vals).forEach(l => S.boxes.forEach(b => { if (own(b) && l.contains(b)) vals.delete(b); }));   // never show a wrong number
+    // a space drawn over (or under) a printed part of a fraction takes only its own part: "[ ]/12" gets 8, not 8/12
+    S.cells.forEach(c => {
+      const m = /^(\d+)\s*\/\s*(\d+)$/.exec(vals.get(c) || ''), sv = m && c.closest('svg'); if (!sv || pre(c)) return;
+      const r = c.getBoundingClientRect(), cx = r.left + r.width / 2; if (!r.width) return;
+      sv.querySelectorAll('text').forEach(x => { if (x.dataset.mg) return; const v = x.textContent.trim(), q = x.getBoundingClientRect(), mid = q.left + q.width / 2, y = q.top + q.height / 2;
+        if (Math.abs(mid - cx) > r.width / 2) return;
+        if (v === m[2] && y > r.bottom && y - r.bottom < r.height * 1.5) vals.set(c, m[1]);
+        else if (v === m[1] && y < r.top && r.top - y < r.height * 1.5) vals.set(c, m[2]); });
+    });
+    // "2/5 = [ ] tenths" takes the number of tenths: 4, not 4/10
+    S.boxes.forEach(b => { const m = /^(\d+)\/(\d+)$/.exec(vals.get(b) || ''), w = m && !(b instanceof SVGElement) && PARTS[m[2]]; if (w && new RegExp('^' + w + '\\b', 'i').test(flat(around(b).after))) vals.set(b, m[1]); });
     const ch = choicesOf(prob, sheet, ans);
     const r = { vals, boxes: S.boxes, cells: S.cells, choices: ch.all, right: ch.right, ans: ans || '' };
+    // a number below 0 keeps its sign ("5 − 8 = [ ]", answer −3): only when the answer's numbers are the spaces' numbers, one by one
+    const fa = flat(noParen(ans || '')), sg = [...fa.matchAll(/(^|[\s,;=])(-?)(\d[\d,]*(?:\.\d+)?)/g)], sl = [...S.boxes, ...S.cells];
+    const one = sg.length === 1;
+    if (sg.some(m => m[2]) && (one || sg.length === sl.length) && nums(fa).length === sg.length && sl.length && sl.every((b, i) => (vals.get(b) || (one ? sg[0][3] : '')) === sg[one ? 0 : i][3].replace(/,$/, '')))
+      sl.forEach((b, i) => { if ((vals.get(b) || (sl.length === 1 && /^-\d[\d,.]*$/.test(fa))) && sg[one ? 0 : i][2] && (b instanceof SVGElement || !/-$/.test(flat(around(b).before)))) vals.set(b, '\u2212' + (vals.get(b) || fa.slice(1))); });
     cache.set(prob, r); return r;
   }
   // ----- choices: the sheet's choice boxes; on the slides, the words of a "Circle ..." problem's frame -----
@@ -895,26 +1310,48 @@
   }
 
   // ----- show / hide -----
-  function fitText(host, span) {
+  function fitText(host, span, inside) {   // inside: words stay inside the box's lines, on more than one line where that is easier to read (Show answer)
     const h = host.clientHeight || 30;
     const around = parseFloat(host.ownerDocument.defaultView.getComputedStyle(host.parentNode).fontSize) || 0;   // the line's own type size
     let fs = Math.max(10, h * 0.78, Math.min(around * 0.8, h * 1.3)); span.style.fontSize = fs + 'px';
     // shrink a long answer to the box's width (measured on screen: the text's own width, not its box's)
     const r = span.ownerDocument.createRange(); r.selectNodeContents(span);
-    const W = host.getBoundingClientRect().width;
-    for (let n = 0; n < 6 && W; n++) { const tw = r.getBoundingClientRect().width; if (tw <= W * 1.1) break; fs *= Math.max(0.5, W * 1.05 / tw); span.style.fontSize = fs + 'px'; }
+    const B = host.getBoundingClientRect(), W = B.width, words = inside && /[a-z]{2}/i.test(span.textContent), max = words ? 0.94 : 1.1, to = words ? 0.92 : 1.05;
+    for (let n = 0; n < 6 && W; n++) { const tw = r.getBoundingClientRect().width; if (tw <= W * max) break; fs *= Math.max(0.5, W * to / tw); span.style.fontSize = fs + 'px'; }
+    if (!words || !/\s/.test(span.textContent) || fs > h * 0.42) return;
+    span.style.whiteSpace = 'normal'; span.style.textAlign = 'center';
+    for (let q = h * 0.42; q > fs * 1.15; q *= 0.92) { span.style.fontSize = q + 'px'; const b = r.getBoundingClientRect(); if (b.width <= W * 0.94 && b.height <= B.height * 0.94) return; }
+    span.style.whiteSpace = ''; span.style.fontSize = fs + 'px';
   }
-  function showSlot(slot, v) {
+  function showSlot(slot, v, like) {            // like: the picture's own numbers set the size (Show answer)
     const d = slot.ownerDocument;
     slot.setAttribute('data-mg-on', '1');
     if (slot instanceof d.defaultView.SVGElement) {
       const t = d.createElementNS('http://www.w3.org/2000/svg', 'text'), bb = slot.getBBox();
       const cx = bb.x + bb.width / 2, cy = bb.y + bb.height / 2;
       t.setAttribute('x', cx); t.setAttribute('y', cy); t.setAttribute('text-anchor', 'middle'); t.setAttribute('dominant-baseline', 'central');
-      t.setAttribute('font-family', 'Andika, sans-serif'); t.setAttribute('font-weight', '700'); t.setAttribute('fill', ANS);
+      t.setAttribute('font-family', 'Andika, sans-serif'); t.setAttribute('font-weight', '700'); t.setAttribute('fill', like ? '#c62828' : ANS);
       if (slot.getAttribute('transform')) t.setAttribute('transform', slot.getAttribute('transform'));
-      let fs = Math.min(bb.height * 0.62, bb.width * 0.62); t.setAttribute('font-size', fs);
+      let fs = Math.min(bb.height * 0.62, bb.width * 0.62); if (like) { const z = [...slot.ownerSVGElement.querySelectorAll('text')].filter(x => !x.dataset.mg && /\d/.test(x.textContent)).map(x => parseFloat(getComputedStyle(x).fontSize) || 0); if (z.length) fs = Math.min(fs, Math.max(...z)); }
+      const fr = like && /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(v);   // 2 3/8 as the pictures print it: the top number over the bottom number
+      if (fr) {
+        const w = Math.max(fr[2].length, fr[3].length) * 0.6 + 0.3, W = (fr[1] ? fr[1].length * 0.6 + 0.15 : 0) + w, z = Math.min(fs, bb.width * 0.86 / W, bb.height * 0.9 / 2.1);
+        if (z > bb.height * 0.2) {
+          const g = d.createElementNS('http://www.w3.org/2000/svg', 'g'), x0 = cx - W * z / 2, xf = x0 + (W - w / 2) * z;
+          const put = (x, y, q, a) => { const e = t.cloneNode(); e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('text-anchor', a || 'middle'); e.setAttribute('font-size', z); e.removeAttribute('transform'); e.dataset.mg = 'txt'; e.textContent = q; g.appendChild(e); };
+          if (fr[1]) put(x0, cy, fr[1], 'start');
+          put(xf, cy - z * 0.56, fr[2]); put(xf, cy + z * 0.58, fr[3]);
+          const ln = d.createElementNS('http://www.w3.org/2000/svg', 'rect'); ln.dataset.mg = 'txt';
+          for (const [k, q] of [['x', xf - w * z / 2], ['y', cy - z * 0.035], ['width', w * z], ['height', z * 0.07], ['fill', '#c62828']]) ln.setAttribute(k, q);
+          g.appendChild(ln); if (slot.getAttribute('transform')) g.setAttribute('transform', slot.getAttribute('transform'));
+          g.dataset.mg = 'txt'; g.style.pointerEvents = 'none'; slot.after(g); slot._mg = g; return;
+        }
+      }
+      t.setAttribute('font-size', fs);
       t.textContent = v; t.dataset.mg = 'txt'; t.style.pointerEvents = 'none'; slot.after(t); slot._mg = t;
+      const sr = slot.getBoundingClientRect();          // the "?" printed in the space goes while its answer shows
+      slot._mgq = [...slot.closest('svg').querySelectorAll('text')].filter(q => { if (q.dataset.mg || q.textContent.trim() !== '?') return false; const r = q.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return x > sr.left && x < sr.right && y > sr.top && y < sr.bottom; });
+      slot._mgq.forEach(q => { q.style.visibility = 'hidden'; });
       const tw = t.getBBox().width; if (tw > bb.width * 0.9) t.setAttribute('font-size', fs * bb.width * 0.88 / tw);
       return;
     }
@@ -926,11 +1363,28 @@
       return;
     }
     slot.classList.add('mg-host');
-    const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); s.textContent = v; slot.appendChild(s); fitText(slot, s); slot._mg = s;
+    const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); s.textContent = v; slot.appendChild(s);
+    if (like && !slot.matches('.mg-blank')) growTo(slot, s, v);
+    fitText(slot, s, like); slot._mg = s;
+  }
+  // a word or a long number in a small box of a sentence: the box gets wider while its answer shows, so the answer is easy to read
+  function growTo(slot, s, v) {
+    const r = slot.getBoundingClientRect(), k = slot.offsetWidth / (r.width || 1); if (!slot.offsetWidth || v.length < 3) return;
+    const h = slot.clientHeight || 30; s.style.fontSize = Math.max(10, h * 0.78, Math.min((parseFloat(getComputedStyle(slot.parentNode).fontSize) || 0) * 0.8, h * 1.3)) + 'px';
+    const g = slot.ownerDocument.createRange(); g.selectNodeContents(s); const need = g.getBoundingClientRect().width * k * 1.08 + 14; if (need <= slot.offsetWidth) return;
+    const old = slot.style.width, sec = slot.closest('section, .ypi') || slot.parentNode, line = slot.parentNode, S = sec.getBoundingClientRect(), top = line.getBoundingClientRect().height;
+    const e = slot.ownerDocument.createRange(); slot._mgw = old;
+    for (const f of [1, 0.85, 0.7, 0.58, 0.47, 0.38]) {   // no room at full size: the widest box that fits, with smaller words
+      if (need * f <= slot.offsetWidth) break;
+      slot.style.width = need * f + 'px'; e.selectNodeContents(line); const b = e.getBoundingClientRect();
+      if (!(b.right > S.right - 4 || b.left < S.left + 4 || b.bottom > S.bottom - 2 || line.getBoundingClientRect().height > top * 1.05)) return;
+      slot.style.width = old;
+    }
+    slot._mgw = undefined;
   }
   function hideSlot(slot) {
-    slot.removeAttribute('data-mg-on');
-    [].concat(slot._mg || []).forEach(x => x.remove()); slot._mg = null;
+    slot.removeAttribute('data-mg-on'); if (slot._mgw !== undefined) { slot.style.width = slot._mgw; slot._mgw = undefined; }
+    [].concat(slot._mg || []).forEach(x => x.remove()); slot._mg = null; (slot._mgq || []).forEach(q => { q.style.visibility = ''; }); slot._mgq = null;
     slot.querySelectorAll && slot.querySelectorAll('.mg-a').forEach(x => x.remove());
     if (slot.nextSibling && slot.nextSibling.dataset && slot.nextSibling.dataset.mg === 'txt') slot.nextSibling.remove();
   }
@@ -1010,7 +1464,7 @@
     const R = solve(prob, ans, sheet);
     // which space was tapped: a box, a cell of the picture, a choice
     let slot = R.boxes.find(b => b === el || b.contains(el)) || (sheet && el.closest('.calcA .cband') ? R.boxes.find(b => b.matches('.cq') && el.closest('.cband').contains(b)) : null);
-    if (!slot && el.closest('svg')) slot = R.cells.find(c => hits(c, ctx.x, ctx.y));
+    if (!slot && el.closest('svg, aw-more')) slot = R.cells.find(c => hits(c, ctx.x, ctx.y));
     if (slot) {
       if (slot.hasAttribute('data-mg-on')) { const v = R.vals.get(slot); hideSlot(slot); push(ctx, () => slot.isConnected, () => showSlot(slot, v), () => hideSlot(slot)); return true; }
       const v = R.vals.get(slot);
@@ -1081,7 +1535,9 @@
   function ansScope() {
     if (isSheet()) {
       if (pdfOnlySheet()) return null;
-      const pg = visiblePage(), fr = pg && pg.querySelector('iframe.hframe'), d = fr && fr.contentDocument;
+      // just after Next the sheet is still scrolling: the answers belong on the page it is going to, not the one it leaves
+      const nav = (window.AwsajPlayer || {}).nav, go = nav && nav.sheetGoing ? nav.sheetGoing() : -1;
+      const pg = (go >= 0 && document.querySelectorAll('#sheet .spage')[go]) || visiblePage(), fr = pg && pg.querySelector('iframe.hframe'), d = fr && fr.contentDocument;
       if (!d || !d.body) return null;
       addCss(d);
       return { kind: 'sheet', root: d.body, probs: [...d.body.querySelectorAll('[data-q]')].filter(q => !q.parentElement.closest('[data-q]')) };
@@ -1089,7 +1545,10 @@
     const pop = $('ydpop');
     if (pop && !pop.hidden) { const r = pop.querySelector('.ypi') || pop; return { kind: 'pop', root: r, probs: [r] }; }
     const sec = slides[cur()]; if (!sec) return null;
-    if (/answers/i.test((sec.querySelector('.bar span') || {}).textContent || '')) return { kind: 'slide', root: sec, probs: [], line: sec.querySelector('.answer') };
+    if (/answers/i.test((sec.querySelector('.bar span') || {}).textContent || '')) {
+      const P = window.AwsajPlayer, st = P && P.answer && P.answer.steps ? P.answer.steps() : [];
+      return { kind: 'slide', root: sec, probs: [], line: sec.querySelector('.answer'), steps: st.length ? st : null };
+    }
     const cells = [...sec.querySelectorAll(PROB_SEL)];
     return { kind: 'slide', root: sec, probs: cells.length ? cells : [sec], line: sec.querySelector('.answer') };
   }
@@ -1102,19 +1561,76 @@
   function ansHas() {
     if (keyUrl()) return onQuestion();
     const S = ansScope(); if (!S) return false;
-    if (S.line && S.kind === 'slide') return true;
+    if (S.steps || (S.line && S.kind === 'slide')) return true;
     return S.probs.some(p => !!probAns(S, p));
   }
   function ansShown() {
     const S = ansScope(); if (!S) return false;
+    if (S.steps) return !S.steps.some(x => x.classList.contains('stephide'));
     if (S.line && S.kind === 'slide') return !S.line.hidden;
     return S.root.getAttribute('data-mg-rev') === '1';
+  }
+  // the spaces of one fraction or mixed number ("5 eighths − 2 eighths = [ ]": 3 eighths; "19/15 = [ ] [ ]/15": 1 and 4). True when all are filled
+  const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?'];
+  function wholeFrac(all, main) {
+    main = main.replace(/[\u00bc-\u00be\u2150-\u215e]/g, c => ' ' + c.normalize('NFKD').replace('\u2044', '/')).replace(/\s+/g, ' ').trim();      // 1⅞
+    const m = main.match(/^((?:(\d+) )?(\d+)\s?\/\s?(\d+))(?: = .*)?$/), w = !m && main.match(/^(\d+) ([a-z]+)(?: = .*)?$/i), wd = w ? PARTS.findIndex(x => x && new RegExp('^' + x + '$', 'i').test(w[2])) : -1;
+    if (!m && !(w && wd > 0) || !all.length || all.some(s => s.hasAttribute('data-an'))) return false;
+    const say = m ? m[1] : w[1] + ' ' + w[2], whole = m ? m[2] : undefined, top = m ? m[3] : w[1], low = m ? m[4] : String(wd);
+    const line = all.filter(s => !(s instanceof SVGElement)), pic = all.filter(s => s instanceof SVGElement), put = [];
+    if (line.length > 1) return false;
+    if (line.length) {
+      const b = line[0], { before, after } = around(b);
+      if (b.closest('.sfrac') || /[\d/]$/.test(flat(before)) || /[a-z\d/]/i.test(flat(after))) return false;
+      put.push([b, say]);
+    }
+    if (pic.length) {
+      const svg = pic[0].closest('svg'); if (pic.some(c => c.closest('svg') !== svg)) return false;
+      const R = pic.map(c => ({ c, r: c.getBoundingClientRect() })).sort((a, b) => a.r.left + a.r.width / 2 - b.r.left - b.r.width / 2), txt = [...svg.querySelectorAll('text')].map(t => t.textContent.trim());
+      if (whole) { const first = R.shift(); if (R.some(x => x.r.left < first.r.right - 2)) return false; put.push([first.c, whole]); }
+      R.sort((a, b) => a.r.top - b.r.top);
+      if (R.length === 2 && Math.abs(R[0].r.left + R[0].r.width / 2 - R[1].r.left - R[1].r.width / 2) < 6) put.push([R[0].c, top], [R[1].c, low]);
+      else if (R.length === 1 && txt.includes(low)) { const d = [...svg.querySelectorAll('text')].find(t => t.textContent.trim() === low && t.getBoundingClientRect().top > R[0].r.top + 4 && Math.abs(t.getBoundingClientRect().left + t.getBoundingClientRect().width / 2 - R[0].r.left - R[0].r.width / 2) < R[0].r.width / 2); if (!d) return false; put.push([R[0].c, top]); }
+      else return false;
+    }
+    put.forEach(([s, v]) => { showSlot(s, v, true); s.setAttribute('data-mg-rev', '1'); });
+    return true;
+  }
+  function cellShow(p) {
+    const a = probAns({ kind: 'slide' }, p); if (!a) return false;
+    const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
+    const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
+    if (pills.length) {
+      const bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
+      const want = main.split(/\s*(?:,(?!\d{3})|;|\band\b)\s*/i).map(norm).filter(Boolean), it = items(a);
+      const right = pills.filter((c, i) => txt[i] && (it.includes(txt[i]) || it.includes(bare(txt[i]))));
+      const got = right.map(c => norm(textOf(c)));
+      if (!right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length) return false;
+      right.forEach(c => c.classList.add('mg-pick')); return true;
+    }
+    if (wholeFrac(slotsIn(p), main)) return true;
+    const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
+    let v = all.map(s => R.vals.get(s) || ''), unit = false;
+    const sign = all.length === 1 && (/^[<>=]$/.test(v[0]) || /<[^<>]*>|compare/i.test(prompt(p))) && (main.match(/[<>=]/g) || []);      // "Write <, > or =": the sign, not a number
+    if (sign) { if (sign.length !== 1) return false; v = [sign[0]]; }
+    else {
+      if (v.some(x => !x) || /[<>]/.test(main)) return false;
+      const w0 = flat(v[0]);
+      const rest = all.length === 1 && main.startsWith(w0) ? main.slice(w0.length).trim() : null;
+      if (rest && /^\d[\d.,]*$/.test(v[0]) && /^(dh|QR|cm|mm|m|km|g|kg|ml|l|L|°C?|%)$/.test(rest) && !/[a-z\d]/i.test(sides(all[0])[1])) { v = [main]; unit = true; }   // "50 dh + 25 dh = [ ]": 75 dh, with its unit
+      const line = all.length === 1 && !(all[0] instanceof SVGElement) ? flat(around(all[0]).after) : '';
+      if (!(unit || rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
+    }
+    all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
+    return true;
   }
   function revealIn(S) {
     let n = 0;
     S.probs.forEach(p => {
       const a = probAns(S, p); if (!a) return;
+      if (S.kind === 'sheet' && /^hw-/.test(p.dataset.q || '') && window.AwsajHomework) { window.AwsajHomework.reveal(p, a); n++; return; }
       const R = solve(p, a, S.kind === 'sheet');
+      if (S.kind === 'slide' && !(R.choices.length && R.right.length) && wholeFrac([...slotsIn(p)], flat(noParen(a)))) { n++; return; }
       const slots = [...R.boxes, ...R.cells].filter(s => { const v = R.vals.get(s); return v != null && v !== ''; });
       slots.forEach(s => { if (!s.hasAttribute('data-mg-on')) showSlot(s, R.vals.get(s)); s.setAttribute('data-mg-rev', '1'); });
       let ringed = false;
@@ -1122,27 +1638,59 @@
         if (S.kind === 'sheet') { R.right.forEach(c => c.classList.add('mg-circ')); ringed = true; }
         else ringed = ringWords(R.choices, R.right).length > 0;
       }
-      if (!slots.length && !ringed) {        // no box to write in: the answer under the problem
+      // boxes with one place for each digit hold their answer already (it shows now): no line too, when they hold all of it
+      const kd = S.kind === 'slide' ? [...p.querySelectorAll('.jbox .kd.ans')].map(k => k.textContent).join('') : '';
+      if (!slots.length && !ringed && !(kd && kd.replace(/\D/g, '') === noParen(a).replace(/\D/g, '') && (noParen(a).match(/[a-z]+/gi) || []).every(w => new RegExp('\\b' + w, 'i').test(textOf(p))))) {        // no box to write in: the answer under the problem
         const d = p.ownerDocument, note = d.createElement('div');
         note.className = 'mg-note'; note.dataset.mg = 'note'; note.textContent = 'Answer: ' + a;
         (p.matches('section') ? (p.querySelector('.u, .frame, .say, p') || p).parentNode : p).appendChild(note);
       }
       n++;
     });
+    if (S.kind === 'slide') S.root.setAttribute('data-mg-red', '1');      // red, as every other answer on a slide (Tim, 23 Dec)
     S.root.setAttribute('data-mg-rev', '1');
     return n;
   }
+  // a slide with its own answer line: its empty part-whole circles, table boxes and fraction boxes fill in too, in the red of
+  // the number boxes (Tim, 23 Dec). Only from the checked list (show_answers.json, checked by tests/show_answers_test.js): Magic answer's own
+  // reading of the answer line is sometimes a guess ("9 in Tens, 4 in Ones. 94" gave 4 and 94), so it is never used here.
+  // {lesson id: {slide key: [value of each space, in reading order; "" stays empty]}}; the key is made from the slide's words and
+  // answer, so an edited problem shows its answer line only, until it is checked again
+  let SHOWN = {};
+  const slideKey = sec => { const t = prompt(sec) + '|' + clean(textOf(sec.querySelector('.answer'))); let h = 5381; for (let i = 0; i < t.length; i++) h = (Math.imul(h, 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+  const slotsIn = sec => { const S = slotsOf(sec, false); return [...S.boxes, ...S.cells, ...S.more.flatMap(m => m.cells)]; };
+  // every drawn box and circle of a slide, in order: a space that is not marked as one is filled by its number in this list
+  const shapesIn = sec => [sec, ...[...sec.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean)].flatMap(r => [...r.querySelectorAll('rect, circle, ellipse')]).filter(e => !e.closest('.answer, [data-mg]'));
+  const SELF = (document.currentScript || {}).src || '';
+  if (SELF && L.id) fetch(new URL('show_answers.json', SELF)).then(r => r.ok ? r.json() : {}).then(d => { SHOWN = d[L.id] || {}; }).catch(() => { });
+  function fillLine(S) {
+    const d = SHOWN[slideKey(S.root)];
+    // boxes that hold their answer (data-an, written by the lesson)
+    const own = [...S.root.querySelectorAll('.sbox[data-an]')].filter(b => !b.closest('.answer'));
+    own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); });
+    if (own.length) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
+    if (!d) return;
+    const v = Array.isArray(d) ? d : d.v, all = slotsIn(S.root); if (all.length !== v.length) return;
+    const fill = (s, x) => { if (!s || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
+    const at = d.at ? shapesIn(S.root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
+    all.forEach((s, i) => fill(s, v[i]));
+    S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1');
+  }
   function hideIn(root) {
-    root.querySelectorAll('[data-mg-rev="1"]').forEach(s => { s.removeAttribute('data-mg-rev'); hideSlot(s); });
+    if (window.AwsajHomework) window.AwsajHomework.hide(root);
+    [root, ...[...root.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean)].forEach(r =>   // the drawings in an aw-more too
+      r.querySelectorAll('[data-mg-rev="1"]').forEach(s => { s.removeAttribute('data-mg-rev'); hideSlot(s); }));
     root.querySelectorAll('[data-mg="note"]').forEach(x => x.remove());
-    root.querySelectorAll('.mg-circ').forEach(x => x.classList.remove('mg-circ'));
+    root.querySelectorAll('.mg-circ, .mg-pick').forEach(x => x.classList.remove('mg-circ', 'mg-pick'));
     root.querySelectorAll('.mg-tok').forEach(unwrap);
-    root.removeAttribute('data-mg-rev');
+    root.removeAttribute('data-mg-rev'); root.removeAttribute('data-mg-red');
   }
   function ansToggle() {
     if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
-    if (S.line && S.kind === 'slide') { S.line.hidden = !S.line.hidden; return !S.line.hidden; }
+    // an answers slide (Warm-up, Check, You Do answers): every answer at once, then all hidden again (Tim 23 Dec)
+    if (S.steps) { const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
+    if (S.line && S.kind === 'slide') { S.line.hidden = !S.line.hidden; if (S.line.hidden) hideIn(S.root); else fillLine(S); return !S.line.hidden; }
     if (S.root.getAttribute('data-mg-rev') === '1') { hideIn(S.root); return false; }
     if (!revealIn(S)) { toast('No answer is stored for this problem.'); return false; }
     if (S.kind === 'sheet') watchSheet(S.root);
@@ -1174,6 +1722,6 @@
     setTimeout(rv, 400);
   }
   window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt,
-    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset }, stepsAnswer, audit, auditSlide, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
+    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
   sync();
 })();

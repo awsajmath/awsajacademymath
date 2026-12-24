@@ -149,7 +149,8 @@
    "Kilo means 1,000."
   ],
   "answer": "1 kilometer = 1,000 meters.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]], "top": "1 km"}]}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": 1, "ask": [1000], "jumps": [[0, 100, ""], [100, 200, ""], [200, 300, ""], [300, 400, ""], [400, 500, ""], [500, 600, ""], [600, 700, ""], [700, 800, ""], [800, 900, ""], [900, 1000, ""]]}, [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": 1, "ring": [1000], "jumps": [[0, 100, ""], [100, 200, ""], [200, 300, ""], [300, 400, ""], [400, 500, ""], [500, 600, ""], [600, 700, ""], [700, 800, ""], [800, 900, ""], [900, 1000, ""]]}, {"k": "gk", "p": [["eq", "1 kilometer = {b:1,000} meters", 36]]}]]
  },
  "wedo-0": {
   "goal": "We decide: the best unit from Doha to Al Khor.",
@@ -180,13 +181,15 @@
    "2,050 is more.",
    "Circle False."
   ],
-  "answer": "Circle False. 2,050 m is longer than 1,750 m."
+  "answer": "Circle False. 2,050 m is longer than 1,750 m.",
+  "keep": [{"k": "gk", "p": [["pw", "2,050 m", ["2,000 m", "50 m"]], ["t", "2 km 50 m"]]}, {"k": "gk", "p": [["pw", "1,750 m", ["1,000 m", "750 m"]], ["t", "1 km 750 m"]]}, {"k": "bar", "rows": [{"parts": [[2050, "2,050 m", "r"]]}, {"parts": [[1750, "1,750 m", "b"]]}]}, {"k": "gk", "p": [["opt", [["True", "dim"], ["False", "now"]]], ["eq", "{r:2,050} m > {b:1,750} m"]]}],
+  "seePics": [-1, -1, -1, -1, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "2 km 50 m = [?] m"], ["eq", "1 km 750 m = [?] m"]]}]
  },
  "youdo-3": {
   "goal": "We decide: >, < or = for each pair.",
   "steps": [
-   "3 km = 3,000 m. Compare 3,000 m and 3,100 m: <.",
-   "4 km 300 m = 4,000 + 300 = 4,300 m. Equal: =.",
+   "3 km = 3,000 m. That is less than 3,100 m.",
+   "4 km 300 m = 4,000 + 300 = 4,300 m. They are the same.",
    "So 3 km < 3,100 m and 4 km 300 m = 4,300 m."
   ],
   "why": "Change km to m first, then compare the numbers.",
@@ -195,7 +198,8 @@
    "Compare.",
    "<, then =."
   ],
-  "answer": "3 km < 3,100 m and 4 km 300 m = 4,300 m."
+  "answer": "3 km < 3,100 m and 4 km 300 m = 4,300 m.",
+  "keep": [{"k": "gk", "p": [["bar", [["3 km", [[3000, "3,000 m", "r"]]], ["", [[3100, "3,100 m", "b"]]]], {}], ["eq", "3,000 m {b:<} 3,100 m", 32]]}, {"k": "gk", "p": [["pw", "4,300 m", ["4,000 m", "300 m"]], ["eq", "4,300 m {b:=} 4,300 m", 32]]}, {"k": "gk", "p": [["bar", [["3 km", [[3000, "3,000 m", "r"]]], ["", [[3100, "3,100 m", "b"]]]], {}], ["eq", "3 km {b:<} 3,100 m", 34], ["eq", "4 km 300 m {b:=} 4,300 m", 34]]}]
  },
  "youdo-6": {
   "goal": "We find: how far Noor runs in total.",
@@ -217,7 +221,7 @@
   "goal": "We decide: which is greater.",
   "steps": [
    "1 km = 1,000 m, so 5 km 600 m = 5,600 m.",
-   "Compare 5,600 m and 5,060 m.",
+   "Compare 5,600 m and 5,060 m. Look at the hundreds.",
    "So circle a) 5 km 600 m. It is greater."
   ],
   "why": "5,600 is more than 5,060.",
@@ -227,7 +231,8 @@
    "Circle a)."
   ],
   "answer": "Circle a) 5 km 600 m. It is greater.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [[{"k": "bar", "rows": [{"lab": "a", "parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [600, "600", "g"]], "top": "5 km 600 m"}]}, {"k": "gk", "p": [["eq", "5,000 + 600 = 5,600 m", 36]]}], [{"k": "bar", "rows": [{"lab": "a", "parts": [[5000, "5,000", "b"], [600, "600", "g"]], "top": "5,600 m"}, {"lab": "b", "parts": [[5000, "5,000", "b"], [60, "", "g"]], "top": "5,060 m"}]}, {"k": "pv", "cols": "Th H T O", "rows": [["a", "5,600"], ["b", "5,060"]], "same": true, "hl": ["H"]}], [{"k": "bar", "rows": [{"lab": "a", "parts": [[5000, "5,000", "b"], [600, "600", "g"]], "top": "5,600 m"}, {"lab": "b", "parts": [[5000, "5,000", "b"], [60, "", "g"]], "top": "5,060 m"}]}, {"k": "gk", "p": [["eq", "5,600 m > 5,060 m", 34], ["opt", [["a) 5 km 600 m", "now"], "b) 5,060 m"], {"per": 4}]]}]]
  },
  "youdo-2": {
   "goal": "We decide: the best unit for a football field.",
@@ -258,7 +263,8 @@
    "Check each one.",
    "False, True, True."
   ],
-  "answer": "Circle False, True, True."
+  "answer": "Circle False, True, True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "1 km = 100 m", 30], {"gap": 30}], ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "2 km = 2,000 m", 30], {"gap": 30}], ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "1,500 m = 1 km 500 m", 30], {"gap": 30}]]]}]
  },
  "youdo-5": {
   "goal": "We find: the lengths in order, shortest first.",
@@ -289,7 +295,8 @@
    "Count on from 650.",
    "350 m more."
   ],
-  "answer": "350 m more make 1 km, because 1 km = 1,000 m."
+  "answer": "350 m more make 1 km, because 1 km = 1,000 m.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1000, "1,000 m", "r"]], "top": "1 km"}]}, {"k": "gk", "p": [["nl", 600, 1000, 50, {"j": [[650, 700, "50", 1]], "m": {"650": "r"}, "l": [600, 700, 800, 900], "n": {"1000": "1 km"}}]]}, {"k": "gk", "p": [["nl", 600, 1000, 50, {"j": [[650, 700, "50", 0], [700, 1000, "300", 1]], "m": {"650": "r"}, "l": [600, 700, 800, 900], "n": {"1000": "1 km"}}]]}, {"k": "bar", "rows": [{"parts": [[650, "650 m", "r"], [350, "350 m", "g"]], "top": "1 km = 1,000 m"}]}]
  },
  "warm-0": {
   "goal": "We find: 6 × 9 = ?",
@@ -310,17 +317,33 @@
   "goal": "We find: 345 + 128.",
   "steps": [
    "Write 345 and 128 in columns, ones under ones.",
-   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. Write 3.",
-   "Tens: 4 + 2 + the exchanged 1 = 7.",
-   "So hundreds: 3 + 1 = 4. 345 + 128 = 473."
+   "Ones: 5 + 8 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 2 + the exchanged 1 = 7. Write 7.",
+   "Hundreds: 3 + 1 = 4. Write 4.",
+   "So 345 + 128 = 473."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "345 + 128 = 473."
   ],
   "answer": "345 + 128 = 473."
+ },
+ "pre-2": {
+  "goal": "We decide: cm, m or km for a pencil.",
+  "steps": [
+   "A pencil is short. It fits in your hand.",
+   "m and km are much too long.",
+   "So circle cm."
+  ],
+  "why": "Centimeters are for short things.",
+  "say": [
+   "A pencil is short.",
+   "Use cm."
+  ],
+  "answer": "Use cm for a pencil.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["em", "✏️", "pencil"], ["opt", ["cm", "m", "km"], {}], {"gap": 50}]]}]
  }
 }

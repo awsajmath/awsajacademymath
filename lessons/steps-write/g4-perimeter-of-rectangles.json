@@ -1,19 +1,26 @@
 {
  "pre-1": {
-  "goal": "We find: 8 + 3 + 8 + 3 = ?",
+  "goal": "We find: 8 + 3 + 8 + 3.",
   "steps": [
    "Add the 8s: 8 + 8 = 16.",
    "Add the 3s: 3 + 3 = 6.",
-   "16 and 4 make 20. 6 is 4 and 2. 20 and 2 make 22.",
-   "So 8 + 3 + 8 + 3 = 22."
+   "So 16 + 6 = 22. 8 + 3 + 8 + 3 = 22."
   ],
-  "why": "8 + 8 = 16 and 3 + 3 = 6. We made 20 first, then 2 more.",
+  "why": "We can add in any order. Put the same numbers together first.",
   "say": [
-   "Add the 8s: 16.",
-   "Add the 3s: 6.",
-   "16 + 6 = 22."
+   "Add the 8s.",
+   "Add the 3s.",
+   "Then add the 2 totals."
   ],
-  "answer": "8 + 3 + 8 + 3 = 22."
+  "answer": "8 + 3 + 8 + 3 = 22.",
+  "pic": {
+   "fp": "yjgqhs",
+   "see": [
+    ["Draw one bar with 4 parts: 8, 3, 8 and 3.", {"k": "bar", "rows": [{"top": "?", "parts": [[8, "8", "o"], [3, "3", "g"], [8, "8", "o"], [3, "3", "g"]]}]}],
+    ["Put the same numbers together. 8 + 8 = 16. 3 + 3 = 6.", {"k": "bar", "rows": [{"top": "?", "parts": [[8, "8", "o"], [8, "8", "o"], [3, "3", "g"], [3, "3", "g"]], "under": [[0, 1, "16"], [2, 3, "6"]]}]}],
+    ["So add 16 and 6. Write the total.", {"+": 1}]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -138,14 +145,15 @@
    "The perimeter is 22 cm."
   ],
   "answer": "The perimeter is 22 cm.",
-  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 4], [7, 4], [7, 0], [0, 0]], "sides": ["7 cm", "4 cm", "7 cm", "4 cm"], "right": [0, 1, 2, 3]}]}, [{"k": "shape", "shapes": [{"p": [[0, 4], [7, 4], [7, 0], [0, 0]], "sides": ["7 cm", "4 cm", "7 cm", "4 cm"], "trace": [0, 1, 2]}]}, {"k": "eq", "rows": ["7 + 4 + 7 = 18"]}], [{"k": "shape", "shapes": [{"p": [[0, 4], [7, 4], [7, 0], [0, 0]], "sides": ["7 cm", "4 cm", "7 cm", "4 cm"], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["18 + 4 = 22"]}]]
  },
  "exit-1": {
   "goal": "We find: the length of 1 side.",
   "steps": [
    "The square has 4 equal sides. They make 36 cm.",
    "Share 36 into 4 equal parts: 36 ÷ 4. Think: 4 × ? = 36.",
-   "Count in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36. Count the jumps.",
    "So 36 ÷ 4 = 9. 1 side is 9 cm."
   ],
   "why": "The 4 sides are equal. Sharing the perimeter into 4 equal parts gives 1 side.",
@@ -155,7 +163,8 @@
    "1 side is 9 cm."
   ],
   "answer": "1 side is 9 cm.",
-  "note": "The answer key is empty. The answer (9 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (9 cm) is worked out from the card's numbers.",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 9], [0, 9]], "sides": ["?", "?", "?", "?"], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "gk", "p": [["t", "perimeter 36 cm", "k", 26]]}], [{"k": "bar", "rows": [{"n": [4, 9, "?", "o"], "top": "36 cm"}]}, {"k": "eq", "rows": ["4 × ? = 36"]}], {"k": "line", "lo": 0, "hi": 36, "step": 4, "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"], [24, 28, "7"], [28, 32, "8"], [32, 36, "?"]]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 9], [0, 9]], "sides": ["9 cm", "9 cm", "9 cm", "9 cm"], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["36 ÷ 4 = 9"]}]]
  },
  "youdo-2": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -328,5 +337,101 @@
   ],
   "answer": "The blue line is 5 cm long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 250 + 500.",
+  "steps": [
+   "Start at 250.",
+   "500 is 5 hundreds. Make 5 jumps of 100.",
+   "Count the jumps: 350, 450, 550, 650, ...",
+   "So 650 + 100 = 750. 250 + 500 = 750."
+  ],
+  "why": "500 is 5 hundreds. Each jump adds 1 hundred. The 50 stays the same.",
+  "say": [
+   "Start at 250.",
+   "Jump 100 five times.",
+   "The last jump lands on 750."
+  ],
+  "answer": "250 + 500 = 750.",
+  "pic": {
+   "fp": "aafy02",
+   "see": [
+    ["Start at 250 on the number line.", {"k": "line", "lo": 200, "hi": 800, "step": 50, "lab": [250, 800], "pts": [[250, null]]}],
+    ["500 is 5 hundreds. Make 5 jumps of 100: 350, 450, 550, 650 ...", {"+": 1, "lab": [250, 350, 450, 550, 650], "jumps": [[250, 350, "+100"], [350, 450, "+100"], [450, 550, "+100"], [550, 650, "+100"], [650, 750, "+100"]], "ask": [750]}],
+    ["So write the number where the last jump lands.", {"+": 1}]
+   ],
+   "w": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "fill": ["750"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is each perimeter right?",
+  "steps": [
+   "5 + 3 + 5 + 3 = 16. The perimeter is 16 cm. True.",
+   "4 + 2 + 4 + 2 = 12. The perimeter is 12 cm, not 6 cm. False.",
+   "4 × 6 = 24. The perimeter is 24 cm. True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "Perimeter is the distance all the way around. We add all 4 sides, not only 2.",
+  "say": [
+   "Add all 4 sides.",
+   "4 + 2 is only 2 sides.",
+   "A square has 4 equal sides."
+  ],
+  "answer": "True. False (it is 12 cm). True.",
+  "pic": {
+   "fp": "n3hasg",
+   "make": [
+    ["Draw a 5 cm by 3 cm rectangle on grid paper. Put a string around all 4 sides. Measure the string.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "sides": ["5 cm", "3 cm", "5 cm", "3 cm"], "grid": true, "trace": [0, 1, 2, 3]}]}],
+    ["Draw a 4 cm by 2 cm rectangle. Go along 2 sides: 4 + 2 = 6. Are you back at the start?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "sides": ["4 cm", "2 cm", "4 cm", "2 cm"], "grid": true, "trace": [0, 1]}]}],
+    ["Go along the other 2 sides too. Now you are back at the start.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "sides": ["4 cm", "2 cm", "4 cm", "2 cm"], "grid": true, "trace": [0, 1, 2, 3]}]}],
+    ["Draw a 6 cm square. Put the string around all 4 sides. Measure it.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "sides": ["6 cm", "6 cm", "6 cm", "6 cm"], "grid": true, "trace": [0, 1, 2, 3]}]}]
+   ],
+   "see": [
+    ["Perimeter is the way all around. Add 4 sides: 5 + 3 + 5 + 3 = 16. The card says 16 cm.", [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "sides": ["5 cm", "3 cm", "5 cm", "3 cm"], "grid": true, "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["5 + 3 + 5 + 3 = 16"]}]],
+    ["Add 4 sides: 4 + 2 + 4 + 2 = 12. The card says 6 cm. That is only 2 sides.", [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "sides": ["4 cm", "2 cm", "4 cm", "2 cm"], "grid": true, "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["4 + 2 + 4 + 2 = 12"]}]],
+    ["A square has 4 equal sides: 4 × 6 = 24. The card says 24 cm.", [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "sides": ["6 cm", "6 cm", "6 cm", "6 cm"], "grid": true, "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["6 + 6 + 6 + 6 = 24"]}]],
+    ["So circle True when the 2 numbers match. Circle False when they do not.", {"k": "tab", "head": ["shape", "all 4 sides", "the card says"], "first": true, "rows": [["5 cm by 3 cm", "16 cm", "16 cm"], ["4 cm by 2 cm", "12 cm", "6 cm"], ["6 cm square", "24 cm", "24 cm"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 2 rectangles with a perimeter of 18 cm.",
+  "steps": [
+   "Half of 18 is 9. Length + width = 9.",
+   "6 + 3 = 9. Check: 6 + 3 + 6 + 3 = 18.",
+   "5 + 4 = 9. Check: 5 + 4 + 5 + 4 = 18.",
+   "So draw 6 cm by 3 cm and 5 cm by 4 cm. 8 by 1 and 7 by 2 work too."
+  ],
+  "why": "Length and width together are half of the way around.",
+  "say": [
+   "Half of 18 is 9.",
+   "Length and width make 9.",
+   "Check all 4 sides."
+  ],
+  "answer": "Any 2 of these: 8 by 1, 7 by 2, 6 by 3, 5 by 4 (in cm).",
+  "pic": {
+   "fp": "1btw34",
+   "make": [
+    ["Cut a string 18 cm long. This is all the way around your rectangle.", {"k": "rule", "hi": 20, "unit": "cm", "obj": [0, 18, "string"]}],
+    ["Fold the string in half. Each half is 9 cm long.", {"k": "rule", "hi": 20, "unit": "cm", "obj": [0, 9, "half the string"]}],
+    ["Half the string makes 1 long side and 1 short side. Bend it at a cm mark you choose.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.4, 0], [6.4, 3.2], [0, 3.2]], "sides": ["? cm", "? cm", "", ""], "trace": [0, 1]}]}],
+    ["Use the other half for the other 2 sides. Then bend the string at a new place.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.4, 0], [6.4, 3.2], [0, 3.2]], "sides": ["? cm", "? cm", "? cm", "? cm"], "trace": [0, 1, 2, 3]}]}]
+   ],
+   "see": [
+    ["Draw a rectangle. Go around it: length, width, length, width. All of it is 18 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.4, 0], [6.4, 3.2], [0, 3.2]], "sides": ["length", "width", "length", "width"], "trace": [0, 1, 2, 3]}]}],
+    ["Cut 18 into 2 equal halves. Each half is 9 cm.", {"k": "bar", "rows": [{"top": "18 cm", "parts": [[9, "9", "o"], [9, "9", "g"]]}]}],
+    ["1 length and 1 width make 1 half. Length + width = 9.", {"k": "shape", "shapes": [{"p": [[0, 0], [6.4, 0], [6.4, 3.2], [0, 3.2]], "sides": ["length", "width", "", ""], "trace": [0, 1]}]}],
+    ["Cut the 9 into 2 parts at any line. One part is the length. The other is the width.", {"k": "bar", "rows": [{"top": "9 cm", "n": [9, 1, "1", "o"]}]}],
+    ["So choose 2 different ways to make 9. Draw each rectangle and label the sides.", {"k": "shape", "shapes": [{"p": [[0, 0], [5.2, 0], [5.2, 3], [0, 3]], "sides": ["? cm", "? cm", "", ""]}, {"p": [[0, 0], [5.2, 0], [5.2, 3], [0, 3]], "sides": ["? cm", "? cm", "", ""], "c": "g"}]}]
+   ]
+  },
+  "note": "Many answers. Whole numbers: 8 by 1, 7 by 2, 6 by 3, 5 by 4. The last See it picture is a sketch, not to scale.",
+  "fill": ["6", "3", "5", "4"]
  }
 }

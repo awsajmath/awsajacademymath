@@ -132,7 +132,7 @@
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
    "1 rod is 10. Count on the cubes from 10.",
-   "So there are 1 ten and 8 ones: 18."
+   "So there is 1 ten and 8 ones: 18."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -140,7 +140,7 @@
    "Then count the ones.",
    "1 ten and 8 ones is 18."
   ],
-  "answer": "There are 1 ten and 8 ones: 18.",
+  "answer": "There is 1 ten and 8 ones: 18.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-4": {
@@ -177,22 +177,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
-  "goal": "We find: 4 ones and 2 tens = ?",
+  "goal": "We find: 2 tens and 4 ones = ?",
   "steps": [
-   "Find the tens: 2 tens is 20.",
-   "Find the ones: 4 ones.",
+   "Count the rods. Each rod is 10: 10, 20.",
+   "Count on the cubes: 21, 22, 23, 24.",
    "Write the tens digit first, then the ones digit.",
-   "So 4 ones and 2 tens = 24."
+   "So 2 tens and 4 ones = 24."
   ],
-  "why": "2 tens is 20. 4 more ones make 24. The tens digit comes first.",
+  "why": "2 tens is 20. 4 more ones make 24.",
   "say": [
-   "Find the tens first.",
+   "Count the tens first.",
    "2 tens is 20.",
    "Then the ones: 4.",
    "The number is 24."
   ],
-  "answer": "4 ones and 2 tens = 24.",
-  "note": "Exit answer key is empty; the answer is worked out from the guide."
+  "answer": "2 tens and 4 ones = 24."
  },
  "youdo-1": {
   "goal": "We find: how many tens and ones?",
@@ -217,7 +216,7 @@
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
    "1 rod is 10. Count on the cubes from 10.",
-   "So there are 1 ten and 6 ones: 16."
+   "So there is 1 ten and 6 ones: 16."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -225,7 +224,7 @@
    "Then count the ones.",
    "1 ten and 6 ones is 16."
   ],
-  "answer": "There are 1 ten and 6 ones: 16.",
+  "answer": "There is 1 ten and 6 ones: 16.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
@@ -307,7 +306,22 @@
    "2 tens and 8 ones is 28."
   ],
   "answer": "There are 2 tens and 8 ones: 28.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "jae6zb",
+   "make": [
+    ["Count 10 cubes. Join them: 1 ten.", {"k": "gk", "p": [["b10", 0, 1, 0]]}],
+    ["Make 1 more ten. Count in 10s: 10, 20.", {"k": "gk", "p": [["b10", 0, 2, 0]]}],
+    ["Put down 1 cube for each single pencil. Count on.", [{"k": "own", "h": 140, "crop": [0, -3, 322, 124], "marks": [["path", "M183.0,0 h128.0 v117 h-128.0 Z", "y"]]}, {"k": "gk", "p": [["b10", 0, 2, 2]]}]]
+   ],
+   "see": [
+    ["Look at the packs and the single pencils.", {"k": "own"}],
+    ["Each pack has 10. Count the packs: 10, 20.", {"k": "own", "crop": [0, 0, 322, 148], "marks": [["t", 39, 132, "10", "b", 26], ["t", 131, 132, "20", "b", 26]]}],
+    ["Count on the single pencils: 21, ...", {"k": "own", "crop": [0, 0, 322, 148], "marks": [["t", 39, 132, "10", "b", 26], ["t", 131, 132, "20", "b", 26], ["t", 194.0, 132, "21", "r", 24], ["t", 303.0, 132, "?", "r", 24]]}],
+    ["So write how many tens and how many ones.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["? tens and ? ones"], "size": 32}]]
+   ]
+  },
+  "fill": ["2", "8"]
  },
  "wedo-0": {
   "goal": "We find: how many pencils in tens and ones?",
@@ -324,7 +338,22 @@
    "3 tens and 7 ones is 37."
   ],
   "answer": "There are 3 tens and 7 ones: 37.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1voip9v",
+   "make": [
+    ["Count 10 cubes. Join them: 1 ten.", {"k": "gk", "p": [["b10", 0, 1, 0]]}],
+    ["Make 2 more tens. Count in 10s: 10, 20, 30.", {"k": "gk", "p": [["b10", 0, 3, 0]]}],
+    ["Put down 1 cube for each single pencil. Count on.", [{"k": "own", "h": 140, "crop": [0, -3, 398, 124], "marks": [["path", "M275.0,0 h112.0 v117 h-112.0 Z", "y"]]}, {"k": "gk", "p": [["b10", 0, 3, 2]]}]]
+   ],
+   "see": [
+    ["Look: 3 packs and some single pencils.", {"k": "own"}],
+    ["Each pack has 10. Count the packs: 10, 20, 30.", {"k": "own", "crop": [0, 0, 398, 148], "marks": [["t", 39, 132, "10", "b", 26], ["t", 131, 132, "20", "b", 26], ["t", 223, 132, "30", "b", 26]]}],
+    ["Count on the single pencils: 31, ...", {"k": "own", "crop": [0, 0, 398, 148], "marks": [["t", 39, 132, "10", "b", 26], ["t", 131, 132, "20", "b", 26], ["t", 223, 132, "30", "b", 26], ["t", 286.0, 132, "31", "r", 24], ["t", 379.0, 132, "?", "r", 24]]}],
+    ["So write how many tens and how many ones.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["3 tens and ? ones"], "size": 32}]]
+   ]
+  },
+  "fill": ["7"]
  },
  "wedo-2": {
   "goal": "We find: the number Aisha's tens and Amir's ones make.",
@@ -341,7 +370,22 @@
    "20 and 3 make 23."
   ],
   "answer": "The number is 23 (2 tens and 3 ones).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1efqf1o",
+   "make": [
+    ["Make 2 tens with cubes for Aisha.", [{"k": "own", "crop": [0, -28, 166, 146], "h": 140, "marks": [["t", 64, -12, "Aisha", "n", 24]]}, {"k": "gk", "p": [["b10", 0, 2, 0]]}]],
+    ["Count in 10s: 10, 20.", {"k": "gk", "p": [["b10", 0, 2, 0], ["trk", ["10", "20"]]]}],
+    ["Put 1 cube for each of Amir's ones. Count on.", [{"k": "own", "h": 140, "marks": [["path", "M172,6 h144 v40 h-144 Z", "y"], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}, {"k": "gk", "p": [["b10", 0, 2, 1]]}]]
+   ],
+   "see": [
+    ["Read it two times. Look at Aisha's tens and Amir's ones.", {"k": "own", "crop": [0, -28, 320, 146], "marks": [["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]]}],
+    ["Each full frame is 10. Count: 10, 20.", {"k": "own", "marks": [["t", 150, 28, "10", "b", 22], ["t", 150, 90, "20", "b", 22], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}],
+    ["Count on Amir's ones: 21, ...", {"k": "own", "marks": [["t", 150, 28, "10", "b", 22], ["t", 150, 90, "20", "b", 22], ["t", 194, 60, "21", "r", 22], ["t", 294, 60, "?", "r", 24], ["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]], "crop": [0, -28, 320, 146]}],
+    ["So write the number they make.", [{"k": "own", "h": 150, "crop": [0, -28, 320, 146], "marks": [["t", 64, -12, "Aisha", "n", 24], ["t", 244, -12, "Amir", "n", 24]]}, {"k": "eq", "rows": ["20 and Amir's ones make ?"], "size": 30}]]
+   ]
+  },
+  "fill": ["23"]
  },
  "youdo-6": {
   "goal": "We find: the number Fatima's tens and Rami's ones make.",
@@ -358,7 +402,23 @@
    "20 and 9 make 29."
   ],
   "answer": "The number is 29 (2 tens and 9 ones).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "aad2cv",
+   "make": [
+    ["Make 2 tens with cubes for Fatima. Count: 10, 20.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["b10", 0, 2, 0]]}]],
+    ["Take 9 single cubes for Rami.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["b10", 0, 0, 9]]}]],
+    ["Put them together. Count on from 20.", {"k": "gk", "p": [["b10", 0, 2, 9]]}]
+   ],
+   "see": [
+    ["Read it two times. Look at Fatima's tens.", {"k": "own"}],
+    ["Each rod is 10. Count: 10, 20.", {"k": "own", "crop": [0, 0, 222, 56], "marks": [["t", 204, 13, "10", "b", 24], ["t", 204, 39, "20", "b", 24]]}],
+    ["Draw 9 ones for Rami.", {"k": "own", "crop": [0, 0, 222, 104], "marks": [["t", 204, 13, "10", "b", 24], ["t", 204, 39, "20", "b", 24], ["fill", 4, 62, 16, 16, "r"], ["fill", 24, 62, 16, 16, "r"], ["fill", 44, 62, 16, 16, "r"], ["fill", 64, 62, 16, 16, "r"], ["fill", 84, 62, 16, 16, "r"], ["fill", 104, 62, 16, 16, "r"], ["fill", 124, 62, 16, 16, "r"], ["fill", 144, 62, 16, 16, "r"], ["fill", 164, 62, 16, 16, "r"], ["path", "M4,62 h16 v16 h-16 Z", "r"], ["path", "M24,62 h16 v16 h-16 Z", "r"], ["path", "M44,62 h16 v16 h-16 Z", "r"], ["path", "M64,62 h16 v16 h-16 Z", "r"], ["path", "M84,62 h16 v16 h-16 Z", "r"], ["path", "M104,62 h16 v16 h-16 Z", "r"], ["path", "M124,62 h16 v16 h-16 Z", "r"], ["path", "M144,62 h16 v16 h-16 Z", "r"], ["path", "M164,62 h16 v16 h-16 Z", "r"]]}],
+    ["Count on from 20: 21, ...", {"k": "own", "crop": [0, 0, 222, 104], "marks": [["t", 204, 13, "10", "b", 24], ["t", 204, 39, "20", "b", 24], ["fill", 4, 62, 16, 16, "r"], ["fill", 24, 62, 16, 16, "r"], ["fill", 44, 62, 16, 16, "r"], ["fill", 64, 62, 16, 16, "r"], ["fill", 84, 62, 16, 16, "r"], ["fill", 104, 62, 16, 16, "r"], ["fill", 124, 62, 16, 16, "r"], ["fill", 144, 62, 16, 16, "r"], ["fill", 164, 62, 16, 16, "r"], ["path", "M4,62 h16 v16 h-16 Z", "r"], ["path", "M24,62 h16 v16 h-16 Z", "r"], ["path", "M44,62 h16 v16 h-16 Z", "r"], ["path", "M64,62 h16 v16 h-16 Z", "r"], ["path", "M84,62 h16 v16 h-16 Z", "r"], ["path", "M104,62 h16 v16 h-16 Z", "r"], ["path", "M124,62 h16 v16 h-16 Z", "r"], ["path", "M144,62 h16 v16 h-16 Z", "r"], ["path", "M164,62 h16 v16 h-16 Z", "r"], ["t", 14, 92, "21", "r", 22], ["t", 172, 92, "?", "r", 22]]}],
+    ["So write the number they make.", [{"k": "own", "crop": [0, 0, 188, 84], "h": 160, "marks": [["fill", 4, 62, 16, 16, "r"], ["fill", 24, 62, 16, 16, "r"], ["fill", 44, 62, 16, 16, "r"], ["fill", 64, 62, 16, 16, "r"], ["fill", 84, 62, 16, 16, "r"], ["fill", 104, 62, 16, 16, "r"], ["fill", 124, 62, 16, 16, "r"], ["fill", 144, 62, 16, 16, "r"], ["fill", 164, 62, 16, 16, "r"], ["path", "M4,62 h16 v16 h-16 Z", "r"], ["path", "M24,62 h16 v16 h-16 Z", "r"], ["path", "M44,62 h16 v16 h-16 Z", "r"], ["path", "M64,62 h16 v16 h-16 Z", "r"], ["path", "M84,62 h16 v16 h-16 Z", "r"], ["path", "M104,62 h16 v16 h-16 Z", "r"], ["path", "M124,62 h16 v16 h-16 Z", "r"], ["path", "M144,62 h16 v16 h-16 Z", "r"], ["path", "M164,62 h16 v16 h-16 Z", "r"]]}, {"k": "eq", "rows": ["20 and 9 make ?"], "size": 32}]]
+   ]
+  },
+  "fill": ["29"]
  },
  "warm-2": {
   "goal": "We decide: which number is bigger, 7 or 4.",
@@ -366,7 +426,7 @@
    "Line up 7 dots and 4 dots, one under the other.",
    "Match each dot with a partner.",
    "3 of the 7 dots have no partner.",
-   "7 is more than 4.",
+   "Which row has dots left over? Look at its number.",
    "So 7 is the bigger number. Circle 7."
   ],
   "why": "The row with dots left over has more, so 7 is bigger.",
@@ -375,6 +435,40 @@
    "7 has dots left over.",
    "7 is bigger than 4."
   ],
-  "answer": "7 is bigger than 4. Circle 7."
+  "answer": "7 is bigger than 4. Circle 7.",
+  "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "7"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "4"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [645, -56, 27, "r"], [785, -56, 27, "r"], [885, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "7"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "4"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [645, -56, 27, "r"], [785, -56, 27, "r"], [885, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -17], [928, -23], [935, -39], [935, -72], [928, -88], [913, -94], [617, -94], [601, -88], [595, -72], [595, -39], [601, -23], [617, -17]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "7"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "4"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [645, -56, 27, "r"], [785, -56, 27, "r"], [885, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -17], [928, -23], [935, -39], [935, -72], [928, -88], [913, -94], [617, -94], [601, -88], [595, -72], [595, -39], [601, -23], [617, -17]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "7"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "4"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [645, -56, 27, "r"], [785, -56, 27, "r"], [885, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[913, -17], [928, -23], [935, -39], [935, -72], [928, -88], [913, -94], [617, -94], [601, -88], [595, -72], [595, -39], [601, -23], [617, -17]], "c": "y"}, {"p": [[245, -83], [245, -220]], "c": "k"}, {"p": [[345, -83], [345, -220]], "c": "k"}, {"p": [[445, -83], [445, -220]], "c": "k"}, {"p": [[545, -83], [545, -220]], "c": "k"}, {"p": [[154, -7], [170, -14], [176, -30], [176, -81], [170, -97], [154, -104], [76, -104], [61, -97], [54, -81], [54, -30], [61, -14], [76, -7]], "c": "y"}, {"p": [[65, -20], [165, -20], [165, -91], [65, -91]], "c": "r", "t": "7"}, {"p": [[65, -213], [165, -213], [165, -283], [65, -283]], "c": "b", "t": "4"}], "cir": [[245, -56, 27, "r"], [345, -56, 27, "r"], [445, -56, 27, "r"], [545, -56, 27, "r"], [645, -56, 27, "r"], [785, -56, 27, "r"], [885, -56, 27, "r"], [245, -248, 29, "b"], [345, -248, 29, "b"], [445, -248, 29, "b"], [545, -248, 29, "b"]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: how to draw 34 in tens and ones.",
+  "steps": [
+   "Say 34. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "Draw a rod for each ten. Draw a cube for each one.",
+   "So draw 3 rods and 4 cubes: 3 tens and 4 ones."
+  ],
+  "why": "34 is 3 tens and 4 ones.",
+  "say": [
+   "A rod for each ten.",
+   "A cube for each one.",
+   "3 rods and 4 cubes."
+  ],
+  "answer": "Draw 3 rods and 4 cubes: 3 tens and 4 ones."
+ },
+ "youdo-8": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "1 rod is 10. Count on the cubes from 10.",
+   "So there is 1 ten and 7 ones: 17."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "1 ten and 7 ones is 17."
+  ],
+  "answer": "There is 1 ten and 7 ones: 17.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

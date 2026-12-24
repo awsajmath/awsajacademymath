@@ -87,7 +87,7 @@ L["guide"] = {
     "Check": """<h4>Prerequisite check</h4><ul><li>After: 19 comes after 18.</li><li>Before: 9 comes before 10.</li><li>1 more within 10: 1 more than 6 is 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if 1 more and 1 less within 10 is not secure, stay there. Run the WRM instructional assistant pre-teach: a ten frame, add or take 1 counter within 10, then count on and back on a track.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>1 more</b> = add 1: the next number (after)</li><li><b>1 less</b> = take 1: the number before</li><li><b>before · after</b>: point left for before, right for after</li></ul>
-<h4>Teacher words</h4><ul><li>“1 more means add one: the next number.”</li><li>“1 less means take one: the number before.”</li><li>“Point to the number. Step one.”</li><li>“Now say it the other way round.”</li></ul>
+<h4>Teacher words</h4><ul><li>“1 more means add one: the next number.”</li><li>“1 less means take one: the number before.”</li><li>“Point to the number. Step one.”</li><li>“Now say it the other way around.”</li></ul>
 <h4>Routine</h4><p>Point to it, step one, say the stem, write the number.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>In a story: 13 balls and 1 more (14); 11 apples, eat 1 (10).</li><li>Then the ten frame in We Do: take 1 counter (1 less than 19 is 18), and say it both ways.</li></ol>
 <h4>Watch for</h4><ul><li><b>Mixes more and less:</b> “More: add one, step right. Less: take one, step left.”</li><li><b>Counts all from 1:</b> “Start at 13. Say 13, then 14.”</li></ul>""",
@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “More or less: which way do we step?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Read every question aloud. Keep counters, ten frames and a 10 to 20 track on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1 more and 1 less with objects and the track, and both stems. Leave Yousef's number and the “1 less than ___ is 1 more than ___” problem until forward 1 more and 1 less is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 more than 17 is 18, 1 less than 20 is 19. Shows: 1 more and 1 less across 20.</li><li>13 is 1 more than 12, 12 is 1 less than 13. Shows: uses both stems.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 more than 17 is 18, 1 less than 20 is 19. Shows: 1 more and 1 less across 20.</li></ul>
 <h4>Show call</h4><p>“1 more than my number is 14. What is my number?” (13.) Then “1 less than my number is 15.” (16.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“1 more than ___ is ___.” “1 less than ___ is ___.” “___ is 1 more than ___.”</p><h4>Support</h4><p>Counters, ten frames and a number track 10 to 20 on the tables.</p>""",
@@ -222,7 +222,7 @@ def _mo(a, less=False, story=None):
     w = "1 less" if less else "1 more"
     con = [f"Build {a} with cubes: a tower of 10 and {a - 10} more." if a > 10 else f"Put {a} cubes in a line.",
            "Take 1 cube away." if less else "Add 1 cube.", f"Count: {b}."]
-    vis = [f"Draw a number track. Ring {a}.", f"Draw 1 hop to the {'left' if less else 'right'}.", f"Write {b}."]
+    vis = [f"Draw a number track. Ring {a}.", f"Draw 1 jump to the {'left' if less else 'right'}.", f"Write {b}."]
     say = (f"“We took 1 away, so there is 1 fewer. {w} than {a} is {b}, the number before.”" if less
            else f"“We added 1, so there is 1 more. {w} than {a} is {b}, the next number.”")
     return dict(concrete=con, visual=vis, say=say, tools=[TF(a), NT(max(a - 3, 0), min(a + 3, 20), marker=a)])
@@ -231,33 +231,33 @@ def _mo(a, less=False, story=None):
 _SUP = {
     "prereq": [
         dict(concrete=["Lay number cards 16 to 20 in a row.", "Point to 18.", "Pick up the next card: 19."],
-             visual=["Draw a track 16 to 20. Ring 18.", "Hop 1 box right: 19."], say="“After means the next number when we count: 18, 19.”",
+             visual=["Draw a track 16 to 20. Ring 18.", "Jump 1 box right: 19."], say="“After means the next number when we count: 18, 19.”",
              tools=[NT(15, 20, marker=18), {"k": "numcards", "from": 15, "to": 20}]),
         dict(concrete=["Lay number cards 7 to 12 in a row.", "Point to 10.", "Pick up the card just before: 9."],
-             visual=["Draw a track 7 to 12. Ring 10.", "Hop 1 box left: 9."], say="“Before means the number we say just before: 9, 10.”",
+             visual=["Draw a track 7 to 12. Ring 10.", "Jump 1 box left: 9."], say="“Before means the number we say just before: 9, 10.”",
              tools=[NT(7, 12, marker=10), {"k": "numcards", "from": 7, "to": 12}]),
         _mo(6),
     ],
     "ido": [_mo(13), _mo(11, less=True)],
     "wedo": [_mo(19, less=True), _mo(12), _mo(20, less=True),
              dict(concrete=["Put a counter on 14 on a floor track.", "1 more than Noor's number is 14, so step 1 back.", "Read the box: 13. Check: 13 and 1 more is 14."],
-                  visual=["Draw a track 10 to 15. Ring 14.", "Draw 1 hop left to 13.", "Write 13."],
+                  visual=["Draw a track 10 to 15. Ring 14.", "Draw 1 jump left to 13.", "Write 13."],
                   say="“14 is 1 more. So Noor's number is 1 less: 13.”", tools=[NT(10, 15, marker=14), TF(13)])],
     "youdo": [_mo(13), _mo(15, less=True), _mo(14), _mo(17), _mo(20, less=True),
               dict(concrete=["Build 15: 1 rod (10) and 5 cubes.", "Take 1 cube: 14. Put it back.", "Add 1 cube: 16."],
-                   visual=["Draw a track 13 to 17. Ring 15.", "Hop left: 14. Hop right: 16.", "Write 14 and 16."],
+                   visual=["Draw a track 13 to 17. Ring 15.", "Jump left: 14. Jump right: 16.", "Write 14 and 16."],
                    say="“Only the ones change. 1 less is 14. 1 more is 16.”", tools=[{"k": "bundles", "tens": 1, "ones": 5}, NT(13, 17, marker=15)]),
               dict(concrete=["Put a counter on 15 on a floor track.", "15 is 1 less than Yousef's number, so step 1 forward.", "Read the box: 16. Check: 1 less than 16 is 15."],
-                   visual=["Draw a track 13 to 17. Ring 15.", "Draw 1 hop right to 16.", "Write 16."],
+                   visual=["Draw a track 13 to 17. Ring 15.", "Draw 1 jump right to 16.", "Write 16."],
                    say="“15 is 1 less. So Yousef's number is 1 more: 16.”", tools=[NT(13, 17, marker=15), TF(16)]),
-              dict(concrete=["Put counters on 10, 11 and 12 on a track.", "Hop from 12 one step left: 11.", "Hop from 10 one step right: 11. Both land on 11."],
-                   visual=["Draw a track 10 to 12.", "Draw a hop left from 12 and a hop right from 10.", "Both hops meet at 11."],
+              dict(concrete=["Put counters on 10, 11 and 12 on a track.", "Jump from 12 one step left: 11.", "Jump from 10 one step right: 11. Both land on 11."],
+                   visual=["Draw a track 10 to 12.", "Draw a jump left from 12 and a jump right from 10.", "Both jumps meet at 11."],
                    say="“1 less than 12 is 11. 1 more than 10 is 11. They are the same.”", tools=[NT(10, 20, marker=11)])],
     "exit": [dict(concrete=["Make 17 with cubes. Add 1: 18.", "Make 20 with cubes. Take 1: 19."],
-                  visual=["On the track, ring 17 and hop right: 18.", "Ring 20 and hop left: 19."],
+                  visual=["On the track, ring 17 and jump right: 18.", "Ring 20 and jump left: 19."],
                   say="“More: add 1, step right. Less: take 1, step left.”", tools=[NT(14, 20, marker=17), TF(20)]),
              dict(concrete=["Make 12 with cubes. Add 1: 13. So 13 is 1 more than 12.", "Take 1 off 13: 12. So 12 is 1 less than 13."],
-                  visual=["Draw a track 11 to 14.", "Ring 12 and 13. Draw a hop each way."],
+                  visual=["Draw a track 11 to 14.", "Ring 12 and 13. Draw a jump each way."],
                   say="“12 and 13 are next to each other. 13 is 1 more. 12 is 1 less.”", tools=[NT(11, 14, marker=12)])],
 }
 for _k, _lst in _SUP.items():

@@ -4,21 +4,31 @@
   "steps": [
    "Read 4, 5, 6.",
    "Each number is 1 more.",
-   "1 more than 6 is 7.",
+   "The next number is 1 more than 6.",
    "So the next number is 7."
   ],
-  "why": "Counting forwards, 7 is 1 more than 6.",
+  "why": "Counting forwards, each number is 1 more.",
   "say": [
    "Each number is 1 more.",
    "4, 5, 6, 7."
   ],
-  "answer": "The next number is 7."
+  "answer": "The next number is 7.",
+  "pic": {
+   "fp": "1d61q7j",
+   "see": [
+    ["Point to each number. Read 4, 5, 6.", {"k": "own"}],
+    ["Look at the counters. Each line is 1 more.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["col", ["cu", [[4, "b"]], {"lab": "4", "per": 11}], ["cu", [[4, "b"], [1, "y"]], {"lab": "5", "per": 11}], ["cu", [[5, "b"], [1, "y"]], {"lab": "6", "per": 11}]]]}]],
+    ["So say 1 more than 6. Write it.", {"k": "own", "marks": [["path", "M39 2Q66.0 -30 93 2", "g"], ["path", "M84 -5L93 2L93 -9", "g"], ["t", 66.0, -23.9, "+1", "g", 18], ["path", "M101 2Q128.0 -30 155 2", "g"], ["path", "M146 -5L155 2L155 -9", "g"], ["t", 128.0, -23.9, "+1", "g", 18], ["path", "M163 2Q190.0 -30 217 2", "g"], ["path", "M208 -5L217 2L217 -9", "g"], ["t", 190.0, -23.9, "+1", "g", 18], ["t", 221, 33, "?", "g", 34]], "crop": [0, -34, 256, 100]}]
+   ]
+  },
+  "fill": ["7"]
  },
  "warm-1": {
   "goal": "We find: the row with more.",
   "steps": [
-   "Match the top and bottom counters 1 to 1.",
-   "The top row has some left over.",
+   "Look at the top row and the bottom row.",
+   "Match them 1 to 1. Draw 4 lines.",
+   "Which row has some left over?",
    "So the top row has more. Circle it."
   ],
   "why": "The top row has counters left over after matching.",
@@ -27,7 +37,21 @@
    "Some are left over.",
    "The top row has more."
   ],
-  "answer": "The top row has more."
+  "answer": "The top row has more.",
+  "pic": {
+   "fp": "19f2jn8",
+   "see": [
+    ["Look at the top row. Look at the bottom row.", {"k": "own"}],
+    ["Match them 1 to 1. Draw 4 lines.", {"k": "own", "marks": [["line", 24, 44, 24, 56, "n"], ["line", 70, 44, 70, 56, "n"], ["line", 116, 44, 116, 56, "n"], ["line", 162, 44, 162, 56, "n"]]}],
+    ["So find the row with some left over. Circle it.", {"k": "own", "marks": [["line", 24, 44, 24, 56, "n"], ["line", 70, 44, 70, 56, "n"], ["line", 116, 44, 116, 56, "n"], ["line", 162, 44, 162, 56, "n"]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the bigger number, 17 or 12.",
@@ -49,8 +73,8 @@
   "goal": "We find: what number is the arrow on?",
   "steps": [
    "Each mark is 10 more.",
-   "Count in 10s to the arrow.",
-   "10, 20, 30, 40, 50, 60, 70.",
+   "Start at 0. Count in 10s to the arrow.",
+   "That is 7 jumps of 10.",
    "So the arrow is on 70."
   ],
   "why": "The arrow is 7 tens from 0, and 7 tens is 70.",
@@ -59,7 +83,16 @@
    "I count in 10s.",
    "The arrow is on 70."
   ],
-  "answer": "The arrow is on 70."
+  "answer": "The arrow is on 70.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Find the arrow on the line.", {"k": "own", "marks": [["fill", 271, 79, 38, 25, "y"], ["ring", 271, 79, 38, 25], ["t", 290, 92.0, "?", "n", 20], ["ring", 274, 4, 32, 52]]}],
+    ["Start at 0. Count in 10s: 10, 20, 30.", {"k": "own", "marks": [["fill", 271, 79, 38, 25, "y"], ["ring", 271, 79, 38, 25], ["t", 290, 92.0, "?", "n", 20], ["ring", 45.0, 79, 34, 25], ["ring", 83.0, 79, 34, 25], ["ring", 121.0, 79, 34, 25]]}],
+    ["So count in 10s to the arrow. Write the number.", {"k": "own", "marks": [["fill", 271, 79, 38, 25, "y"], ["ring", 271, 79, 38, 25], ["t", 290, 92.0, "?", "n", 20], ["ring", 45.0, 79, 34, 25], ["ring", 83.0, 79, 34, 25], ["ring", 121.0, 79, 34, 25], ["ring", 159.0, 79, 34, 25], ["ring", 197.0, 79, 34, 25], ["ring", 235.0, 79, 34, 25]]}]
+   ]
+  },
+  "fill": ["70"]
  },
  "pre-0": {
   "goal": "We find: the whole. The parts are 4 and 2.",
@@ -104,7 +137,8 @@
    "5 and 1 make 6.",
    "It is true."
   ],
-  "answer": "It is True. 6 = 5 + 1."
+  "answer": "It is True. 6 = 5 + 1.",
+  "keep": [0, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[5, 6, "+1"]], "m": {"5": "r", "6": "b"}, "l": 1}]]}, {"k": "gk", "p": [["col", ["cu", [[6, "g"]], {"per": 11}], ["cu", [[5, "r"], [1, "b"]], {"per": 11}]], ["eq", "6 = 6", 38]]}, {"k": "gk", "p": [["col", ["cu", [[6, "g"]], {"per": 11}], ["cu", [[5, "r"], [1, "b"]], {"per": 11}]], ["eq", "6 = 5 + 1", 38], ["eq", "{b:True}", 38]]}]
  },
  "ido-0": {
   "goal": "We find: 1 + 4 = ? We know 4 + 1 = 5.",
@@ -120,39 +154,87 @@
    "The whole stays the same.",
    "So 1 + 4 = 5."
   ],
-  "answer": "1 + 4 = 5."
+  "answer": "1 + 4 = 5.",
+  "pic": {
+   "fp": "1tn6hxy",
+   "make": [
+    ["Put 4 red counters and 1 yellow counter in a line.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "y"]], {"per": 11}]]}],
+    ["Count them all. 4 + 1 = ?", {"k": "gk", "p": [["cu", [[4, "r"], [1, "y"]], {"per": 11}], ["eq", "4 + 1 = [?]"]]}],
+    ["There are 5. 4 + 1 = 5.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "y"]], {"per": 11}], ["eq", "4 + 1 = 5"]]}],
+    ["Turn the line around. Now yellow is first.", {"k": "gk", "p": [["cu", [[1, "y"], [4, "r"]], {"per": 11}], ["eq", "1 + 4"]]}],
+    ["Did we add any? Did we take any away?", {"k": "gk", "p": [["cu", [[4, "r"], [1, "y"]], {"per": 11}], ["cu", [[1, "y"], [4, "r"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Point to 4 red. Point to 1 yellow.", {"k": "own", "marks": [["ring", 5, 5, 222, 54], ["ring", 229, 5, 54, 54]]}],
+    ["Count them all. 4 + 1 = ?", [{"k": "own", "marks": [["ring", 5, 5, 222, 54], ["ring", 229, 5, 54, 54]], "h": 150}, {"k": "gk", "p": [["eq", "4 + 1 = [?]"]]}]],
+    ["There are 5. 4 + 1 = 5.", [{"k": "own", "marks": [["ring", 5, 5, 222, 54], ["ring", 229, 5, 54, 54]], "h": 150}, {"k": "gk", "p": [["eq", "4 + 1 = 5"]]}]],
+    ["Switch the parts: 1 first, then 4.", [{"k": "own", "marks": [["ring", 5, 5, 222, 54], ["ring", 229, 5, 54, 54]], "h": 140}, {"k": "gk", "p": [["pw", "?", ["1", "4"]], ["eq", "1 + 4 = [?]"]]}]],
+    ["So write the whole in 1 + 4.", {"k": "gk", "p": [["cu", [[1, "y"], [4, "r"]], {"per": 11}], ["eq", "1 + 4 = [?]"]]}]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: ? = 5 + 3. The whole goes first.",
   "steps": [
    "The parts are 5 and 3.",
-   "Count on from 5: 6, 7, 8.",
-   "The whole is 8. Write it first.",
+   "Count on 3 from 5 to find the whole.",
+   "Write the whole first.",
    "So 8 = 5 + 3, and 8 = 3 + 5."
   ],
   "why": "5 and 3 make 8, and the whole can go first.",
   "say": [
    "The whole can go first.",
    "5 + 3 = 8.",
-   "So 8 = 5 + 3."
+   "8 = 5 + 3."
   ],
-  "answer": "8 = 5 + 3."
+  "answer": "8 = 5 + 3.",
+  "pic": {
+   "fp": "agj7x9",
+   "make": [
+    ["Put 5 red and 3 yellow counters in a line.", {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"per": 11}]]}],
+    ["Count them all. How many is the whole?", {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"lab": "?", "per": 11}]]}],
+    ["Turn the line around. Is the whole the same?", {"k": "gk", "p": [["cu", [[5, "r"], [3, "y"]], {"lab": "?", "per": 11}], ["cu", [[3, "y"], [5, "r"]], {"lab": "?", "per": 11}]]}]
+   ],
+   "see": [
+    ["Point to the parts: 5 and 3.", {"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40], ["ring", 1, 105, 86, 86], ["ring", 105, 105, 86, 86]]}],
+    ["The whole is all of it. Count on from 5.", [{"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 1, 2, 3, 4, 5], "pts": [[5]], "jumps": [[5, 6, "1"], [6, 7, "2"], [7, 8, "3"]], "ask": [8]}]],
+    ["The whole can go first. Then the 2 parts.", [{"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40]], "h": 150}, {"k": "gk", "p": [["bar", [["", [[5, "5", "r"], [3, "3", "y"]]]], {"top": "?"}], ["eq", "whole = part + part", 34]]}]],
+    ["So write the whole first.", [{"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40]], "h": 170}, {"k": "gk", "p": [["eq", "[?] = 5 + 3"]]}]]
+   ]
+  },
+  "fill": ["8", "8"]
  },
  "wedo-0": {
   "goal": "We find: 4 + 5 = ? We know 5 + 4 = 9.",
   "steps": [
-   "5 + 4 = 9. The whole is 9.",
+   "5 + 4 = 9. The parts are 5 and 4.",
    "Switch the parts: 4 + 5.",
-   "The whole stays 9.",
+   "Same parts, same whole.",
    "So 4 + 5 = 9."
   ],
-  "why": "Same parts in a new order, so the whole is still 9.",
+  "why": "We switched the parts, but the counters are the same, so the whole is still 9.",
   "say": [
    "The parts change places.",
-   "The whole stays 9.",
-   "So 4 + 5 = 9."
+   "The whole stays the same.",
+   "4 + 5 = 9."
   ],
-  "answer": "4 + 5 = 9."
+  "answer": "4 + 5 = 9.",
+  "pic": {
+   "fp": "1xy6pkr",
+   "make": [
+    ["Put 5 red and 4 yellow counters in a line.", {"k": "gk", "p": [["cu", [[5, "r"], [4, "y"]], {"per": 11}]]}],
+    ["Count them all. 5 + 4 = ?", {"k": "gk", "p": [["cu", [[5, "r"], [4, "y"]], {"per": 11}], ["eq", "5 + 4 = [?]"]]}],
+    ["There are 9. 5 + 4 = 9.", {"k": "gk", "p": [["cu", [[5, "r"], [4, "y"]], {"per": 11}], ["eq", "5 + 4 = 9"]]}],
+    ["Turn the line around. Now yellow is first.", {"k": "gk", "p": [["cu", [[4, "y"], [5, "r"]], {"per": 11}], ["eq", "4 + 5"]]}],
+    ["Did we add any? Did we take any away?", {"k": "gk", "p": [["cu", [[5, "r"], [4, "y"]], {"per": 11}], ["cu", [[4, "y"], [5, "r"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Point to the parts: 5 and 4.", {"k": "own", "marks": [["ring", 1, 105, 86, 86], ["ring", 105, 105, 86, 86]]}],
+    ["Point to the whole: 9. 5 + 4 = 9.", [{"k": "own", "marks": [["ring", 53, 1, 86, 86]], "h": 170}, {"k": "gk", "p": [["eq", "5 + 4 = 9"]]}]],
+    ["Switch the parts: 4 first, then 5.", [{"k": "own", "marks": [["ring", 1, 105, 86, 86], ["ring", 105, 105, 86, 86]], "h": 150}, {"k": "gk", "p": [["pw", "?", ["4", "5"]], ["eq", "4 + 5 = [?]"]]}]],
+    ["So write the whole in 4 + 5.", {"k": "gk", "p": [["cu", [[4, "y"], [5, "r"]], {"per": 11}], ["eq", "4 + 5 = [?]"]]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 10 = 6 + ?",
@@ -185,14 +267,28 @@
    "9 is the whole, not 4.",
    "9 = 5 + 4."
   ],
-  "answer": "No. The right fact is 9 = 5 + 4."
+  "answer": "No. The right fact is 9 = 5 + 4.",
+  "pic": {
+   "fp": "164mob8",
+   "make": [
+    ["Put 5 red and 4 yellow counters in a line.", {"k": "gk", "p": [["cu", [[5, "r"], [4, "y"]], {"per": 11}]]}],
+    ["Count them all: 9. The whole is 9.", {"k": "gk", "p": [["cu", [[5, "r"], [4, "y"]], {"lab": "9", "per": 11}]]}],
+    ["Put 4 yellow under the 9. Which is more?", {"k": "gk", "p": [["col", ["cu", [[5, "r"], [4, "y"]], {"lab": "9", "per": 11}], ["cu", [[4, "y"]], {"lab": "4", "per": 11}]]]}]
+   ],
+   "see": [
+    ["Point to the whole: 9.", {"k": "own", "marks": [["ring", 53, 1, 86, 86]]}],
+    ["Point to the parts: 5 and 4.", {"k": "own", "marks": [["ring", 1, 105, 86, 86], ["ring", 105, 105, 86, 86]]}],
+    ["Look at what Bilal writes. 4 goes first.", [{"k": "own", "h": 160}, {"k": "gk", "p": [["row", ["t", "Bilal:", "n"], ["eq", "{r:4} = 9 + 5"]]]}]],
+    ["Compare 4 with 9 and 5. Are they the same?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["bar", [["4", [[4, "4", "r"]]], ["9 + 5", [[9, "9", "b"], [5, "5", "y"]]]]]]}]],
+    ["So is Bilal right? Circle yes or no.", [{"k": "own", "h": 160}, {"k": "gk", "p": [["eq", "{r:4} = 9 + 5"], ["opt", ["Yes", "No"]]]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: both parts are 5. 5 + 5 = ? and ? = 5 + 5",
   "steps": [
    "Both parts are 5.",
-   "Count on from 5: 6, 7, 8, 9, 10.",
-   "The whole is 10.",
+   "Count on 5 from 5 to find the whole.",
    "Switch the parts: still 5 + 5. No new fact.",
    "So 5 + 5 = 10 and 10 = 5 + 5. Only 2 facts."
   ],
@@ -203,31 +299,61 @@
    "10 = 5 + 5.",
    "Only 2 facts."
   ],
-  "answer": "5 + 5 = 10 and 10 = 5 + 5."
+  "answer": "5 + 5 = 10 and 10 = 5 + 5.",
+  "pic": {
+   "fp": "7p61sv",
+   "make": [
+    ["Put 5 red and 5 yellow counters in 2 rows.", {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}], ["cu", [[5, "y"]], {"per": 11}]]}],
+    ["Count on from 5. How many is the whole?", {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}], ["cu", [[5, "y"]], {"lab": "?", "per": 11}]]}],
+    ["Turn it around. Is it still 5 and 5?", {"k": "gk", "p": [["cu", [[5, "y"]], {"per": 11}], ["cu", [[5, "r"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Point to 5 red. Point to 5 yellow.", {"k": "own", "marks": [["ring", 5, 5, 278, 54], ["ring", 5, 61, 278, 54]]}],
+    ["The parts are 5 and 5. Find the whole.", [{"k": "own", "marks": [["ring", 5, 5, 278, 54], ["ring", 5, 61, 278, 54]], "h": 150}, {"k": "gk", "p": [["pw", "?", ["5", "5"]]]}]],
+    ["Switch the parts: 5 and 5 again.", [{"k": "own", "marks": [["ring", 5, 5, 278, 54], ["ring", 5, 61, 278, 54]], "h": 130}, {"k": "gk", "p": [["row", ["pw", "?", ["5", "5"]], ["pw", "?", ["5", "5"]], {"gap": 40}]]}]],
+    ["So write the whole in both facts.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "5 + 5 = [?]"], ["eq", "[?] = 5 + 5"]]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 2 + 4 = ? We know 4 + 2 = 6.",
   "steps": [
-   "4 + 2 = 6. The whole is 6.",
+   "4 + 2 = 6. The parts are 4 and 2.",
    "Switch the parts: 2 + 4.",
-   "The whole stays 6.",
+   "Same parts, same whole.",
    "So 2 + 4 = 6."
   ],
-  "why": "Same parts in a new order, so the whole is still 6.",
+  "why": "We switched the parts, but the counters are the same, so the whole is still 6.",
   "say": [
    "The parts change places.",
-   "The whole stays 6.",
-   "So 2 + 4 = 6."
+   "The whole stays the same.",
+   "2 + 4 = 6."
   ],
-  "answer": "2 + 4 = 6."
+  "answer": "2 + 4 = 6.",
+  "pic": {
+   "fp": "1j1mol",
+   "make": [
+    ["Put 4 red and 2 yellow counters in a line.", {"k": "gk", "p": [["cu", [[4, "r"], [2, "y"]], {"per": 11}]]}],
+    ["Count them all. 4 + 2 = ?", {"k": "gk", "p": [["cu", [[4, "r"], [2, "y"]], {"per": 11}], ["eq", "4 + 2 = [?]"]]}],
+    ["There are 6. 4 + 2 = 6.", {"k": "gk", "p": [["cu", [[4, "r"], [2, "y"]], {"per": 11}], ["eq", "4 + 2 = 6"]]}],
+    ["Turn the line around. Now yellow is first.", {"k": "gk", "p": [["cu", [[2, "y"], [4, "r"]], {"per": 11}], ["eq", "2 + 4"]]}],
+    ["Did we add any? Did we take any away?", {"k": "gk", "p": [["cu", [[4, "r"], [2, "y"]], {"per": 11}], ["cu", [[2, "y"], [4, "r"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Point to the parts: 4 and 2.", {"k": "own", "marks": [["ring", 1, 105, 86, 86], ["ring", 105, 105, 86, 86]]}],
+    ["Point to the whole: 6. 4 + 2 = 6.", [{"k": "own", "marks": [["ring", 53, 1, 86, 86]], "h": 170}, {"k": "gk", "p": [["eq", "4 + 2 = 6"]]}]],
+    ["Switch the parts: 2 first, then 4.", [{"k": "own", "marks": [["ring", 1, 105, 86, 86], ["ring", 105, 105, 86, 86]], "h": 150}, {"k": "gk", "p": [["pw", "?", ["2", "4"]], ["eq", "2 + 4 = [?]"]]}]],
+    ["So write the whole in 2 + 4.", {"k": "gk", "p": [["cu", [[2, "y"], [4, "r"]], {"per": 11}], ["eq", "2 + 4 = [?]"]]}]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: 2 facts with the whole last.",
   "steps": [
    "The whole on top is 3.",
    "The parts below are 2 and 1.",
-   "Parts first, whole last: 2 + 1 = 3.",
-   "Switch the parts: 1 + 2 = 3.",
+   "Write the parts first and the whole last.",
+   "Switch the parts for the second fact.",
    "So 2 + 1 = 3 and 1 + 2 = 3."
   ],
   "why": "2 and 1 make 3, in any order.",
@@ -236,14 +362,30 @@
    "2 + 1 = 3.",
    "1 + 2 = 3."
   ],
-  "answer": "2 + 1 = 3 and 1 + 2 = 3."
+  "answer": "2 + 1 = 3 and 1 + 2 = 3.",
+  "pic": {
+   "fp": "uioz48",
+   "make": [
+    ["Put 2 red counters and 1 yellow counter in a line.", {"k": "gk", "p": [["cu", [[2, "r"], [1, "y"]], {"per": 11}]]}],
+    ["Count them all. The whole is 3.", {"k": "gk", "p": [["cu", [[2, "r"], [1, "y"]], {"lab": "3", "per": 11}]]}],
+    ["Turn the line around. The whole is still 3.", {"k": "gk", "p": [["cu", [[2, "r"], [1, "y"]], {"lab": "3", "per": 11}], ["cu", [[1, "y"], [2, "r"]], {"lab": "3", "per": 11}]]}]
+   ],
+   "see": [
+    ["Point to the whole on top: 3.", {"k": "own", "marks": [["ring", 6, 6, 256, 56]]}],
+    ["Point to the parts below: 2 and 1.", {"k": "own", "marks": [["ring", 6, 66, 169, 56], ["ring", 180, 66, 82, 56]]}],
+    ["The parts go first. The whole goes last.", [{"k": "own"}, {"k": "gk", "p": [["eq", "part + part = whole", 34]]}]],
+    ["Switch the parts for the next fact. Which goes first?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["bar", [["", [[1, "?", "y"], [2, "?", "r"]]]], {"top": "3"}]]}]],
+    ["So write 2 facts. Put 3 last.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[] + [] = []"], ["eq", "[] + [] = []"]]}]]
+   ]
+  },
+  "box": ["2", "1", "3", "1", "2", "3"]
  },
  "youdo-2": {
   "goal": "We find: 2 more facts with the whole first.",
   "steps": [
    "The whole is 3. Write it first.",
-   "3 = 2 + 1.",
-   "Switch the parts: 3 = 1 + 2.",
+   "The parts are 2 and 1. Write them next.",
+   "Switch the parts for the second fact.",
    "So 3 = 2 + 1 and 3 = 1 + 2."
   ],
   "why": "2 and 1 make 3, and the whole can go first.",
@@ -252,7 +394,23 @@
    "3 = 2 + 1.",
    "3 = 1 + 2."
   ],
-  "answer": "3 = 2 + 1 and 3 = 1 + 2."
+  "answer": "3 = 2 + 1 and 3 = 1 + 2.",
+  "pic": {
+   "fp": "2eyap9",
+   "make": [
+    ["Put 2 red counters and 1 yellow counter in a line.", {"k": "gk", "p": [["cu", [[2, "r"], [1, "y"]], {"per": 11}]]}],
+    ["Count them all. The whole is 3.", {"k": "gk", "p": [["cu", [[2, "r"], [1, "y"]], {"lab": "3", "per": 11}]]}],
+    ["Turn the line around. The whole is still 3.", {"k": "gk", "p": [["cu", [[2, "r"], [1, "y"]], {"lab": "3", "per": 11}], ["cu", [[1, "y"], [2, "r"]], {"lab": "3", "per": 11}]]}]
+   ],
+   "see": [
+    ["Point to the whole on top: 3.", {"k": "own", "marks": [["ring", 6, 6, 256, 56]]}],
+    ["Point to the parts below: 2 and 1.", {"k": "own", "marks": [["ring", 6, 66, 169, 56], ["ring", 180, 66, 82, 56]]}],
+    ["The whole goes first. Then the parts.", [{"k": "own"}, {"k": "gk", "p": [["eq", "whole = part + part", 34]]}]],
+    ["Switch the parts for the next fact. Which goes first?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["bar", [["", [[1, "?", "y"], [2, "?", "r"]]]], {"top": "3"}]]}]],
+    ["So write 2 facts. Put 3 first.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[] = [] + []"], ["eq", "[] = [] + []"]]}]]
+   ]
+  },
+  "box": ["3", "2", "1", "3", "1", "2"]
  },
  "youdo-3": {
   "goal": "We find: a fact from the cards 6, 9, 3. The whole goes first.",
@@ -268,7 +426,23 @@
    "6 and 3 make 9.",
    "9 = 6 + 3."
   ],
-  "answer": "9 = 6 + 3."
+  "answer": "9 = 6 + 3.",
+  "pic": {
+   "fp": "1htzbrn",
+   "make": [
+    ["Lay the cards 6, 9 and 3 on the table.", {"k": "cards", "items": ["6", "9", "3"]}],
+    ["Make a line of counters for each card.", {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"lab": "6", "per": 11}], ["cu", [[9, "b"]], {"lab": "9", "per": 11}], ["cu", [[3, "y"]], {"lab": "3", "per": 11}]]]}],
+    ["Push 6 and 3 together. Match them with 9.", {"k": "gk", "p": [["cu", [[6, "r"], [3, "y"]], {"per": 11}], ["cu", [[9, "b"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Point to each card. Say the number.", {"k": "own"}],
+    ["Find the biggest number: 9. It is the whole.", {"k": "own", "marks": [["ring", 74, 2, 62, 78]]}],
+    ["The other 2 cards are the parts.", {"k": "own", "marks": [["ring", 2, 2, 62, 78], ["ring", 146, 2, 62, 78]]}],
+    ["The whole goes first. Then the parts.", [{"k": "own"}, {"k": "gk", "p": [["eq", "whole = part + part", 34]]}]],
+    ["So write the fact. Put the whole first.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[] = [] + []"]]}]]
+   ]
+  },
+  "box": ["9", "6", "3"]
  },
  "exit-0": {
   "goal": "We find: 2 facts with the whole first. Parts 6 and 1, whole 7.",
@@ -284,7 +458,16 @@
    "7 = 6 + 1.",
    "7 = 1 + 6."
   ],
-  "answer": "7 = 6 + 1 and 7 = 1 + 6."
+  "answer": "7 = 6 + 1 and 7 = 1 + 6.",
+  "keep": [{"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = [?] + [?]", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38]]}, {"k": "gk", "p": [["pw", "7", ["1", "6"]], ["eq", "7 = {b:1} + {r:6}", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38], ["eq", "7 = {b:1} + {r:6}", 38]]}],
+  "pic": {"fp": "15kgsdj", "make": [
+    ["Put 6 red counters and 1 yellow counter in a line.", {"k": "gk", "p": [["cu", [[6, "r"], [1, "y"]], {"per": 11}]]}],
+    ["Count them all. The whole is 7.", {"k": "gk", "p": [["cu", [[6, "r"], [1, "y"]], {"per": 11, "lab": "7"}]]}],
+    ["Turn the line around. Is the whole still 7?", {"k": "gk", "p": [["cu", [[6, "r"], [1, "y"]], {"per": 11, "lab": "7"}], ["cu", [[1, "y"], [6, "r"]], {"per": 11, "lab": "?"}]]}]], "see": [
+    ["Look at the whole: 7. Look at the parts: 6 and 1.", {"k": "gk", "p": [["pw", "7", ["6", "1"]]]}],
+    ["Put the whole first. Then the parts.", {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "whole = part + part", 34]]}],
+    ["Turn the parts around. What is the whole now?", {"k": "gk", "p": [["row", ["pw", "7", ["6", "1"]], ["pw", "?", ["1", "6"]], {"gap": 40}]]}],
+    ["So write 2 facts. Put the whole, 7, first each time.", {"k": "gk", "p": [["row", ["pw", "7", ["6", "1"]], ["pw", "7", ["1", "6"]], {"gap": 40}], ["eq", "[] = [] + []", 38], ["eq", "[] = [] + []", 38]]}]]}
  },
  "exit-1": {
   "goal": "We decide: is 3 = 5 + 2 right?",
@@ -301,5 +484,23 @@
    "5 = 3 + 2."
   ],
   "answer": "No. The right fact is 5 = 3 + 2."
+ },
+ "youdo-4": {
+  "goal": "We find: both parts are 4. 4 + 4 = ? and ? = 4 + 4",
+  "steps": [
+   "Both parts are 4.",
+   "Count on 4 from 4 to find the whole.",
+   "Switch the parts: still 4 + 4. No new fact.",
+   "So 4 + 4 = 8 and 8 = 4 + 4. Only 2 facts."
+  ],
+  "why": "The parts are the same, so switching them gives the same fact.",
+  "say": [
+   "The parts are the same.",
+   "4 + 4 = 8.",
+   "8 = 4 + 4.",
+   "Only 2 facts."
+  ],
+  "answer": "4 + 4 = 8 and 8 = 4 + 4.",
+  "pic": {"fp": "1fko4yd", "make": [["Put 4 red and 4 yellow counters in 2 rows.", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]]}], ["Count on from 4. How many is the whole?", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"lab": "?", "per": 11}]]}], ["Turn it around. Is it still 4 and 4?", {"k": "gk", "p": [["cu", [[4, "y"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]]}]], "see": [["Point to 4 red. Point to 4 yellow.", {"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]]}], ["The parts are 4 and 4. Find the whole.", [{"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]], "h": 150}, {"k": "gk", "p": [["pw", "?", ["4", "4"]]]}]], ["Switch the parts: 4 and 4 again.", [{"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]], "h": 130}, {"k": "gk", "p": [["row", ["pw", "?", ["4", "4"]], ["pw", "?", ["4", "4"]], {"gap": 40}]]}]], ["So write the whole in both facts.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "4 + 4 = [?]"], ["eq", "[?] = 4 + 4"]]}]]]}
  }
 }

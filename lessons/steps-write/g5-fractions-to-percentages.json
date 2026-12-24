@@ -172,24 +172,40 @@
    "18/50 is 36/100.",
    "That is 36%."
   ],
-  "answer": "Dana is right: 18/50 = 36/100 = 36%."
+  "answer": "Dana is right: 18/50 = 36/100 = 36%.",
+  "pic": {
+   "fp": "2b0yhl",
+   "make": [
+    ["Take a hundred square. Make pairs of squares: 50 pairs. 1 pair is 1/50.", {"k": "sq100", "n": 2, "names": ["1/50"]}],
+    ["18/50 is 18 pairs. Shade 18 pairs of squares.", {"+": 1, "n": 36, "names": ["18/50"]}],
+    ["Count the shaded squares, not the pairs. Percent means out of 100 squares.", {"+": 1, "names": ["? out of 100"]}]
+   ],
+   "see": [
+    ["18/50 is out of 50. Percent is out of 100. Draw a table for 18/50 and 100.", {"k": "tab", "head": ["", "out of 50", "out of 100"], "rows": [["whole", "50", "100"], ["part", "18", "?"]], "first": true}],
+    ["50 × 2 = 100. The part must be multiplied by 2 too.", {"+": 1, "top": [[1, 2, "× 2"]], "hr": [1]}],
+    ["Juan used 18 out of 100. But the 18 is out of 50. Draw both.", {"k": "sq100", "n": [18, 36], "names": ["18 squares", "18 pairs"]}],
+    ["So circle the name that matches 18 pairs. Explain why.", {"k": "eq", "rows": ["18/50 = ?/100 = ? %"]}]
+   ]
+  },
+  "fill": ["36", "36"]
  },
  "exit-0": {
-  "goal": "We find: 7 tenths as a percentage.",
+  "goal": "We find: 9 tenths as a percentage.",
   "steps": [
-   "7/10: make the denominator 100. 10 × 10 = 100.",
+   "9/10: make the denominator 100. 10 × 10 = 100.",
    "Multiply the top by 10 too.",
    "Percent means out of 100.",
-   "So 7/10 = 70/100 = 70%."
+   "So 9/10 = 90/100 = 90%."
   ],
-  "why": "10 × 10 = 100, so 7 tenths is 70 hundredths.",
+  "why": "10 × 10 = 100, so 9 tenths is 90 hundredths.",
   "say": [
    "Make the denominator 100.",
-   "7 tenths is 70 hundredths.",
-   "That is 70%."
+   "9 tenths is 90 hundredths.",
+   "That is 90%."
   ],
-  "answer": "7/10 = 70/100 = 70%.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "answer": "9/10 = 90/100 = 90%.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: 9 tenths on the hundred square, as a percent.",
@@ -266,7 +282,24 @@
    "40% and 37% is 77%.",
    "The rest is 23%."
   ],
-  "answer": "23% walk."
+  "answer": "23% walk.",
+  "pic": {
+   "fp": "1k4qwq2",
+   "make": [
+    ["Take a hundred square for all the students. 1/5 is 2 columns: 20 squares.", {"k": "sq100", "n": 20, "names": ["1/5"]}],
+    ["2/5 come by car. Color 4 columns orange: 40 squares.", {"+": 1, "n": 40, "names": ["car"]}],
+    ["37% come by bus. Color 37 more squares green.", {"+": 1, "n2": 37, "names": ["car and bus"]}],
+    ["The white squares are the students who walk. Count the white squares.", {"+": 1, "names": ["white: walk"]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2/5 and 37%.", {"k": "story", "nums": ["2/5", "37%"], "q": "What percent of the students walk?"}],
+    ["Draw a bar for all the students: 100%. Cut it into 5 parts of 20%. Car: 2 parts, 40%.", {"k": "bar", "rows": [{"top": "100%", "n": [5, 20, "20%", "o"], "shade": 2, "under": [[0, 1, "car 40%"]]}]}],
+    ["Draw the bus part next to the car part: 37%. The rest walk.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [37, "37%", "g"], [23, "?", "w"]], "under": [[0, 0, "car"], [1, 1, "bus"], [2, 2, "walk"]]}]}],
+    ["Put car and bus together: 40% + 37% = 77%.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [37, "37%", "g"], [23, "?", "w"]], "under": [[0, 1, "77%"], [2, 2, "walk"]]}]}],
+    ["So take 77% away from 100%. Write the percent who walk.", {"k": "bar", "rows": [{"top": "100%", "parts": [[77, "77%", "n"], [23, "?", "w"]], "under": [[0, 0, "car and bus"], [1, 1, "walk"]]}]}]
+   ]
+  },
+  "fill": ["23"]
  },
  "exit-1": {
   "goal": "We find: 3 fifths as a percentage, and the × number.",
@@ -303,18 +336,18 @@
  "warm-3": {
   "goal": "We find: 1,250 + 3,680.",
   "steps": [
-   "Write 1,250 and 3,680 in a chart, ones under ones.",
-   "Ones: 0 + 0 = 0.",
-   "Tens: 5 + 8 = 13. Write 3, exchange 10 tens for 1 hundred.",
-   "Hundreds: 2 + 6 + the exchanged 1 = 9.",
-   "Thousands: 1 + 3 = 4.",
+   "Write 1,250 and 3,680 in columns, ones under ones.",
+   "Ones: 0 + 0 = 0. Write 0.",
+   "Tens: 5 + 8 = 13. Write 3. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 2 + 6 + the exchanged 1 = 9. Write 9.",
+   "Thousands: 1 + 3 = 4. Write 4.",
    "So 1,250 + 3,680 = 4,930."
   ],
-  "why": "10 tens make 1 hundred, so the exchange keeps the total the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 tens make 1 hundred.",
-   "I exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "1,250 + 3,680 = 4,930."
   ],
   "answer": "1,250 + 3,680 = 4,930."
@@ -322,17 +355,76 @@
  "warm-2": {
   "goal": "We find: b in 3b = 21.",
   "steps": [
-   "3b means 3 groups of b.",
    "Undo × 3: share 21 into 3 equal parts.",
-   "21 ÷ 3 = 7. Check: 3 × 7 = 21.",
    "So b = 7."
   ],
-  "why": "Dividing undoes multiplying, so b is 21 ÷ 3.",
+  "why": "Sharing into equal groups undoes multiplying.",
   "say": [
-   "Divide undoes multiply.",
-   "21 ÷ 3 = 7.",
+   "Share into equal groups.",
+   "1 group is the unknown.",
    "b = 7."
   ],
   "answer": "b = 7."
+ },
+ "pre-0": {
+  "goal": "We find: the number that makes 5 × ? = 100.",
+  "steps": [
+   "5 equal parts make 100.",
+   "Divide to find 1 part.",
+   "So 100 ÷ 5 = 20. 5 × 20 = 100."
+  ],
+  "why": "Division finds the missing number in a multiplication.",
+  "say": [
+   "5 equal parts make 100.",
+   "1 part is 20."
+  ],
+  "answer": "5 × 20 = 100.",
+  "pic": {
+   "fp": "yjedf4",
+   "see": [
+    ["Draw a bar for 100.", {"k": "bar", "rows": [{"top": "100", "parts": [[100, "", "w"]]}]}],
+    ["5 × ? = 100 means 5 equal parts make 100. Cut the bar into 5 equal parts.", {"k": "bar", "rows": [{"top": "100", "n": [5, 20, "", "w"]}]}],
+    ["So work out 100 ÷ 5. Write how much is in 1 part.", {"k": "bar", "rows": [{"top": "100", "n": [5, 20, "", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "pre-2": {
+  "goal": "We find: how many eighths are the same as 3 fourths.",
+  "steps": [
+   "4 × 2 = 8. Each fourth is 2 eighths.",
+   "Multiply the top number by 2 too.",
+   "So 3 × 2 = 6. 3 fourths = 6 eighths."
+  ],
+  "why": "The parts are smaller, but the shaded amount is the same.",
+  "say": [
+   "1 fourth is 2 eighths.",
+   "3 fourths is 6 eighths."
+  ],
+  "answer": "3 fourths = 6 eighths.",
+  "pic": {
+   "fp": "p921pt",
+   "see": [
+    ["Draw 1 whole. Cut it into 4 equal parts. Shade 3 fourths.", {"k": "frac", "items": [[3, 4, "3/4"]]}],
+    ["Cut every fourth into 2 equal parts. Now the whole has 8 parts: eighths.", {"k": "frac", "items": [[3, 4, "3/4", "o", 2]]}],
+    ["So count the shaded eighths. Write that number.", {"k": "frac", "items": [[3, 4, "3/4"], [6, 8, "?/8"]]}]
+   ]
+  },
+  "fill": ["6"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "9/10 = 90/100 = 90%, not 9%. False.",
+   "1/5 = 20/100 = 20%. True.",
+   "3/20 = 15/100 = 15%. True.",
+   "So circle False, True, True."
+  ],
+  "why": "Make each fraction hundredths, then read the percent.",
+  "say": [
+   "Make the denominator 100.",
+   "Then read the percent."
+  ],
+  "answer": "9/10 = 9% is false (90%); 1/5 = 20% is true; 3/20 = 15% is true."
  }
 }

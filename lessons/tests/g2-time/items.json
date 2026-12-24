@@ -363,38 +363,37 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.7",
-       "prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
-       "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
+       "prompt": "Noor goes to bed. Circle the time.",
+       "form_prompt": "Noor goes to bed. Circle the time.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "Yes",
-        "No"
+        "8:15 p.m.",
+        "8:15 a.m."
        ],
-       "answer": "No: 5 minutes and 27 seconds",
+       "answer": "8:15 p.m.",
        "accept": [
-        "No: 5 minutes and 27 seconds",
-        "no: 5 minutes and 27 seconds"
+        "8:15 p.m."
        ],
-       "paper_answer": "No: 5 minutes and 27 seconds",
-       "answer_full": "No: 5 minutes and 27 seconds",
+       "paper_answer": "8:15 p.m",
+       "answer_full": "8:15 p.m.",
        "points": 1,
-       "help": "Say: \"Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.\" Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.\" Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No 327 seconds = ___ minutes and ___ seconds",
+       "answer_line": "8:15 p.m. 8:15 a.m.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-6.png",
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "week": "W20",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "sky"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {
@@ -660,31 +659,32 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.7",
-       "prompt": "Write the seconds in 1 minute.",
-       "form_prompt": "Write the seconds in 1 minute. ___ seconds",
+       "prompt": "Write the month after June.",
+       "form_prompt": "Write the month after June.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "60",
+       "answer": "July",
        "accept": [
-        "60"
+        "July",
+        "july"
        ],
-       "paper_answer": "60",
-       "answer_full": "60",
+       "paper_answer": "July",
+       "answer_full": "July",
        "points": 1,
-       "help": "Say: \"Write the seconds in 1 minute.\" Read the answer line: \"blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the seconds in 1 minute.\" Read the answer line: \"blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the month after June.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the month after June.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ seconds",
+       "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-6.png",
+       "image": null,
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "week": "W20",
-        "problem": "You Do 1",
+        "id": "G2_Years_months_and_days",
+        "title": "Years, months and days",
+        "url": "/lessons/g2-years-months-and-days/",
+        "week": "W19",
+        "problem": "You Do 2",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -995,39 +995,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.7",
-       "prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
-       "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No: 5 minutes and 27 seconds",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 5",
        "accept": [
-        "No: 5 minutes and 27 seconds",
-        "no: 5 minutes and 27 seconds"
+        "50; 5",
+        "50, 5"
        ],
-       "paper_answer": "No: 5 minutes and 27 seconds",
-       "answer_full": "No: 5 minutes and 27 seconds",
+       "paper_answer": "50 minutes past 5",
+       "answer_full": "50 minutes past 5",
        "points": 1,
-       "help": "Say: \"Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.\" Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.\" Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No 327 seconds = ___ minutes and ___ seconds",
+       "answer_line": "___ minutes past ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-5.png",
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "week": "W20",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "clk"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "50"
+       }
       }
      ],
      "part1_items": 3,
@@ -1209,35 +1208,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.7",
-       "prompt": "Write the seconds in 1 minute.",
-       "form_prompt": "Write the seconds in 1 minute. ___ seconds",
+       "prompt": "It is morning. Write the time.",
+       "form_prompt": "It is morning. Write the time. ___ a.m.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "time",
        "choices": [],
-       "answer": "60",
+       "answer": "8:55",
        "accept": [
-        "60"
+        "8:55"
        ],
-       "paper_answer": "60",
-       "answer_full": "60",
+       "paper_answer": "8:55 a.m",
+       "answer_full": "8:55 a.m.",
        "points": 1,
-       "help": "Say: \"Write the seconds in 1 minute.\" Read the answer line: \"blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the seconds in 1 minute.\" Read the answer line: \"blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ seconds",
+       "answer_line": "___ a.m.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-5.png",
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "week": "W20",
-        "problem": "You Do 1",
-        "helper": "Constant"
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W19",
+        "problem": "You Do 6",
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "25": "55"
+       }
       }
      ]
     }
@@ -1502,39 +1504,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.7",
-       "prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
-       "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No: 5 minutes and 27 seconds",
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 30",
        "accept": [
-        "No: 5 minutes and 27 seconds",
-        "no: 5 minutes and 27 seconds"
+        "4; 30",
+        "4, 30"
        ],
-       "paper_answer": "No: 5 minutes and 27 seconds",
-       "answer_full": "No: 5 minutes and 27 seconds",
+       "paper_answer": "4:30",
+       "answer_full": "4:30",
        "points": 1,
-       "help": "Say: \"Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.\" Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.\" Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No 327 seconds = ___ minutes and ___ seconds",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-5.png",
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4"
+       }
       }
      ],
      "part1_items": 3,
@@ -1716,35 +1717,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.7",
-       "prompt": "Write the seconds in 1 minute.",
-       "form_prompt": "Write the seconds in 1 minute. ___ seconds",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "60",
+       "answer": "30; 5",
        "accept": [
-        "60"
+        "30; 5",
+        "30, 5"
        ],
-       "paper_answer": "60",
-       "answer_full": "60",
+       "paper_answer": "30 minutes past 5",
+       "answer_full": "30 minutes past 5",
        "points": 1,
-       "help": "Say: \"Write the seconds in 1 minute.\" Read the answer line: \"blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the seconds in 1 minute.\" Read the answer line: \"blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ seconds",
+       "answer_line": "___ minutes past ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-5.png",
        "source_lesson": {
-        "id": "G2_Minutes_and_seconds",
-        "title": "Minutes and seconds",
-        "url": "/lessons/g2-minutes-and-seconds/",
-        "week": "W22",
-        "problem": "You Do 1",
-        "helper": "Constant"
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "clk"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "30"
+       }
       }
      ]
     }
@@ -1825,16 +1829,21 @@
     "review": false,
     "ccss_label": "K.G.B.6",
     "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-    "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+    "form_prompt": "Cut the rectangle on the line. Which shapes do you make? Type A, B or C.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "the 2 triangles",
+    "answer": "B",
     "accept": [
-     "the 2 triangles"
+     "B",
+     "b",
+     "the 2 triangles",
+     "2 triangles",
+     "triangles",
+     "two triangles"
     ],
-    "paper_answer": "the 2 triangles",
-    "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
+    "paper_answer": "B, the 2 triangles",
+    "answer_full": "B, the 2 triangles",
     "points": 1,
     "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1915,8 +1924,12 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "half past 7; 7:30",
+    "answer": "7; 7; 30",
     "accept": [
+     "7; 7; 30",
+     "7, 7, 30",
+     "7; 7:30",
+     "7, 7:30",
      "half past 7; 7:30",
      "half past 7, 7:30"
     ],
@@ -1927,7 +1940,7 @@
     "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "It is half past ___ . ___ : ___",
-    "scoring": "teacher",
+    "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g2-time/img/G2_MD_4-part1-G1-1.png",
     "source_lesson": {

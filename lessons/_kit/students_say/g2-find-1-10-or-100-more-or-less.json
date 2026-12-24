@@ -2,9 +2,9 @@
  "slug": "g2-find-1-10-or-100-more-or-less",
  "scripts": {
   "a48eeb4841": "8 needs 2 / to *make 10*. / 6 is 2 and 4. | 8 + 2 = 10. / 10 + 4 = [14]. / So 6 + 8 = [14].",
-  "4424236236": "The long hand / on 12 is *o'clock*. | The short hand / is on 9. / It is [9 o'clock].",
-  "932655e5aa": "25 and 25 / *make 50*. | 25 + 25 = 50. / 50 + 10 = [60]. / There are [60] dirhams.",
-  "b19bbae621": "I take away *tens*. / The 3 ones stay. | 8 tens − 5 tens / = 3 tens. / So 83 − 50 = [33].",
+  "4424236236": "The long hand / on 12 is *o'clock*. | The short hand / is on [9]. / It is [9 o'clock].",
+  "932655e5aa": "25 and 25 / make [50]. | 25 + 25 = [50]. / [50] + 10 = [60]. / There are [60] dirhams.",
+  "b19bbae621": "I take away *tens*. / The 3 ones stay. | 8 tens − 5 tens / = [3] tens. / So 83 − 50 = [33].",
   "950402ea56": "10 ones make 1 ten. / I *exchange*. | 1 more than 49 / is [50].",
   "818f2206a7": "10 less: / the *tens* digit changes. | 7 tens − 1 ten / = [6] tens. / 10 less than 70 is [60].",
   "12ee687974": "The digit's *place* / gives its value. | 2 hundreds, 4 tens, / 1 one is [241].",
@@ -26,9 +26,10 @@
   "f4c570ca48": "There are 0 tens. / I *exchange* 1 hundred / for 10 tens. | 10 less than 504 / is [494].",
   "440eb89ae7": "100 more adds *1 hundred*. | 100 more than 718 / is [818]. / I circle [hundreds].",
   "821f3a3959": "I work *backwards*. / 10 less undoes 10 more. | 10 less than 297 / is [287]. / 10 more than [287] is 297.",
-  "183fd49f42": "10 ones make 1 ten. / I *exchange*. | 1 more than 459 / is [460], not 4510. / I circle [No].",
+  "183fd49f42": "10 ones make 1 ten. / I *exchange*. | 1 more than 459 / is [460], [not 4510]. / I circle [No].",
   "dab34658e6": "The amount picks / the *column*. | 10 more than 132 / is [142]. / 100 more is [232].",
   "f41863d6fb": "*Less* means take away. | 1 less than 354 / is [353]. / 10 less is [344].",
-  "f7738c6453": "0 ones, 0 tens. / I *count back* 1. | 1 less than 400 / is [399]."
+  "f7738c6453": "0 ones, 0 tens. / I *count back* 1. | 1 less than 400 / is [399].",
+  "c71bb44519": "0 ones, 0 tens. / I *count back* 1. | 1 less than 600 / is [599]."
  }
 }

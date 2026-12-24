@@ -2,13 +2,13 @@
  "pre-1": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The long hand goes around once in 1 hour.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -158,41 +158,70 @@
    "6 quarts = 12 pints."
   ],
   "answer": "6 quarts = 12 pints.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1]
  },
  "ido-1": {
   "goal": "We find: the missing numbers in the table.",
   "steps": [
-   "1 gallon = 4 quarts. Each row adds 4 quarts.",
-   "3 gallons: 3 × 4 = 12 quarts.",
-   "4 gallons: 4 × 4 = 16 quarts.",
-   "So 3 gallons = 12 quarts and 4 gallons = 16 quarts."
+   "1 gallon = 4 quarts. We multiply the gallons by 4.",
+   "3 gallons is 3 groups of 4 quarts.",
+   "4 gallons is 4 groups of 4 quarts.",
+   "So 3 × 4 = 12 and 4 × 4 = 16. 3 gallons = 12 quarts and 4 gallons = 16 quarts."
   ],
-  "why": "Each gallon is 4 quarts, so multiply the gallons by 4.",
+  "why": "Each gallon is 4 quarts. We multiply the gallons by 4.",
   "say": [
-   "1 gallon = 4 quarts.",
+   "1 gallon is 4 quarts.",
    "Multiply by 4.",
-   "12 quarts, 16 quarts."
+   "12 quarts and 16 quarts."
   ],
   "answer": "3 gallons = 12 quarts and 4 gallons = 16 quarts.",
-  "note": "The numbers are only in the picture; taken from the guide and key."
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Put down 1 gallon card. Put 4 quart cards under it. They are the same amount.", {"k": "bar", "rows": [{"lab": "gallons", "parts": [[4, "1 gallon", "y"]]}, {"lab": "quarts", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Put down 1 more gallon card. Put 4 more quart cards under it.", {"k": "bar", "rows": [{"lab": "gallons", "parts": [[4, "1 gallon", "y"], [4, "1 gallon", "y"]]}, {"lab": "quarts", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Go on to 4 gallons. Put 4 quarts under each gallon. Count in 4s.", {"k": "bar", "rows": [{"lab": "gallons", "parts": [[4, "gallon", "y"], [4, "gallon", "y"], [4, "gallon", "y"], [4, "gallon", "y"]]}, {"lab": "quarts", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [4, "?", "w", "d"], [4, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the first row. 1 gallon = 4 quarts. We multiply by 4.", {"k": "own", "marks": [["t", 138, 80, "× 4", "r", 26], ["ring", 4, 56, 336, 48]]}],
+    ["Check the next row: 2 × 4 = 8. The rule works.", {"k": "own", "marks": [["t", 138, 80, "× 4", "r", 26], ["t", 138, 132, "× 4", "r", 26], ["ring", 4, 108, 336, 48]]}],
+    ["Each gallon adds 4 quarts. Count on in 4s on the bottom line.", [{"k": "own", "marks": [], "h": 160}, {"k": "dline", "top": ["gallons", 0, 1, 2, 3, 4], "bot": ["quarts", 0, 4, 8, "?", "?"], "jumps": [[0, 1, "+ 4", "b"], [1, 2, "+ 4", "b"], [2, 3, "+ 4", "b"], [3, 4, "+ 4", "b"]]}]],
+    ["So multiply 3 by 4. Then multiply 4 by 4. Write the quarts.", {"k": "own", "marks": [["t", 138, 80, "× 4", "r", 26], ["t", 138, 132, "× 4", "r", 26], ["t", 138, 184, "× 4", "r", 26], ["t", 138, 236, "× 4", "r", 26], ["ring", 178, 161, 160, 46], ["ring", 178, 213, 160, 46]]}]
+   ]
+  },
+  "box": ["12", "16"]
  },
  "wedo-1": {
   "goal": "We find: the missing numbers in the table.",
   "steps": [
-   "1 pint = 2 cups. Each row adds 2 cups.",
-   "3 pints: 3 × 2 = 6 cups.",
-   "5 pints: 5 × 2 = 10 cups.",
-   "So 3 pints = 6 cups and 5 pints = 10 cups."
+   "1 pint = 2 cups. We multiply the pints by 2.",
+   "3 pints is 3 groups of 2 cups.",
+   "5 pints is 5 groups of 2 cups.",
+   "So 3 × 2 = 6 and 5 × 2 = 10. 3 pints = 6 cups and 5 pints = 10 cups."
   ],
-  "why": "Each pint is 2 cups, so multiply the pints by 2.",
+  "why": "Each pint is 2 cups. We multiply the pints by 2.",
   "say": [
-   "1 pint = 2 cups.",
+   "1 pint is 2 cups.",
    "Multiply by 2.",
-   "6 cups, 10 cups."
+   "6 cups and 10 cups."
   ],
   "answer": "3 pints = 6 cups and 5 pints = 10 cups.",
-  "note": "The numbers are only in the picture; taken from the guide and key."
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Put down 1 pint card. Put 2 cup cards under it. They are the same amount.", {"k": "bar", "rows": [{"lab": "pints", "parts": [[2, "1 pint", "y"]]}, {"lab": "cups", "parts": [[1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Put down 1 more pint card. Put 2 more cup cards under it.", {"k": "bar", "rows": [{"lab": "pints", "parts": [[2, "1 pint", "y"], [2, "1 pint", "y"]]}, {"lab": "cups", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Go on to 5 pints. Put 2 cups under each pint. Count in 2s.", {"k": "bar", "rows": [{"lab": "pints", "parts": [[2, "pint", "y"], [2, "pint", "y"], [2, "pint", "y"], [2, "pint", "y"], [2, "pint", "y"]]}, {"lab": "cups", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [2, "?", "w", "d"], [2, "?", "w", "d"], [2, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the first row. 1 pint = 2 cups. We multiply by 2.", {"k": "own", "marks": [["t", 138, 80, "× 2", "r", 26], ["ring", 4, 56, 336, 48]]}],
+    ["Check the next row: 2 × 2 = 4. The rule works.", {"k": "own", "marks": [["t", 138, 80, "× 2", "r", 26], ["t", 138, 132, "× 2", "r", 26], ["ring", 4, 108, 336, 48]]}],
+    ["Each pint adds 2 cups. Count on in 2s on the bottom line.", [{"k": "own", "marks": [], "h": 160}, {"k": "dline", "top": ["pints", 0, 1, 2, 3, 4, 5], "bot": ["cups", 0, 2, 4, "?", "", "?"], "jumps": [[0, 1, "+ 2", "b"], [1, 2, "+ 2", "b"], [2, 3, "+ 2", "b"], [3, 4, "+ 2", "b"], [4, 5, "+ 2", "b"]]}]],
+    ["So multiply 3 by 2. Then multiply 5 by 2. Write the cups.", {"k": "own", "marks": [["t", 138, 80, "× 2", "r", 26], ["t", 138, 132, "× 2", "r", 26], ["t", 138, 184, "× 2", "r", 26], ["t", 138, 236, "× 2", "r", 26], ["ring", 178, 161, 160, 46], ["ring", 178, 213, 160, 46]]}]
+   ]
+  },
+  "box": ["6", "10"]
  },
  "wedo-3": {
   "goal": "We decide: is 3 quarts = 3 pints right?",
@@ -207,24 +236,56 @@
    "3 groups of 2.",
    "Circle No."
   ],
-  "answer": "Circle No. 3 quarts = 6 pints."
+  "answer": "Circle No. 3 quarts = 6 pints.",
+  "pic": {
+   "fp": "18ml2hk",
+   "make": [
+    ["Take 1 quart carton. Fill it with water.", {"k": "own", "marks": [], "crop": [52, 34, 110, 166]}],
+    ["Pour the water into pint cartons. 1 quart fills 2 pints.", {"k": "own", "marks": [], "crop": [56, 34, 296, 166]}],
+    ["Do this for 3 quarts. Put 2 pint cards under each quart card.", {"k": "bar", "rows": [{"lab": "quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [2, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the picture. 1 quart is the same as 2 pints.", {"k": "own", "marks": [["path", "M62,36 H346 V202 H62 Z", "r"]]}],
+    ["Draw 3 quarts. Draw Eman's 3 pints under them. Start at the same place.", [{"k": "own", "marks": [], "h": 130, "crop": [60, 36, 290, 166]}, {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "Eman", "parts": [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]}]}]],
+    ["1 quart is 2 pints. Put 2 pints under each quart. Go on to the last quart.", [{"k": "own", "marks": [], "h": 130, "crop": [60, 36, 290, 166]}, {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [2, "?", "w", "d"]]}, {"lab": "Eman", "parts": [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]}]}]],
+    ["So decide: is 3 quarts the same as 3 pints? Circle Yes or No.", [{"k": "own", "marks": [], "h": 130, "crop": [60, 36, 290, 166]}, {"k": "gk", "p": [["bar", [["3 quarts", [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]], ["pints", [[1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [2, "?", "e"]]], ["Eman", [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]]]], ["opt", ["Yes", "No"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M62,36 H346 V202 H62 Z", "r"]]},
+    [{"k": "own", "marks": [], "h": 130, "crop": [60, 36, 290, 166]}, {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [2, "?", "w", "d"]]}, {"lab": "Eman", "parts": [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]}]}],
+    [{"k": "own", "marks": [["t", 254.4, 240.3, "6", "b", 40]], "h": 60, "crop": [0, 208, 413, 63]}, {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"]]}, {"lab": "Eman", "parts": [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the missing numbers in the table.",
   "steps": [
-   "1 quart = 2 pints. Each row adds 2 pints.",
-   "2 quarts: 2 × 2 = 4 pints.",
-   "4 quarts: 4 × 2 = 8 pints.",
-   "So 2 quarts = 4 pints and 4 quarts = 8 pints."
+   "1 quart = 2 pints. We multiply the quarts by 2.",
+   "2 quarts is 2 groups of 2 pints.",
+   "4 quarts is 4 groups of 2 pints.",
+   "So 2 × 2 = 4 and 4 × 2 = 8. 2 quarts = 4 pints and 4 quarts = 8 pints."
   ],
-  "why": "Each quart is 2 pints, so multiply the quarts by 2.",
+  "why": "Each quart is 2 pints. We multiply the quarts by 2.",
   "say": [
-   "1 quart = 2 pints.",
+   "1 quart is 2 pints.",
    "Multiply by 2.",
-   "4 pints, 8 pints."
+   "4 pints and 8 pints."
   ],
   "answer": "2 quarts = 4 pints and 4 quarts = 8 pints.",
-  "note": "The numbers are only in the picture; taken from the guide and key."
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Put down 1 quart card. Put 2 pint cards under it. They are the same amount.", {"k": "bar", "rows": [{"lab": "quarts", "parts": [[2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Put down 1 more quart card. Put 2 more pint cards under it.", {"k": "bar", "rows": [{"lab": "quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Go on to 4 quarts. Put 2 pints under each quart. Count in 2s.", {"k": "bar", "rows": [{"lab": "quarts", "parts": [[2, "quart", "y"], [2, "quart", "y"], [2, "quart", "y"], [2, "quart", "y"]]}, {"lab": "pints", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [2, "?", "w", "d"], [2, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the first row. 1 quart = 2 pints. We multiply by 2.", {"k": "own", "marks": [["t", 138, 80, "× 2", "r", 26], ["ring", 4, 56, 336, 48]]}],
+    ["Each quart adds 2 pints. Count on in 2s on the bottom line.", [{"k": "own", "marks": [], "h": 160}, {"k": "dline", "top": ["quarts", 0, 1, 2, 3, 4], "bot": ["pints", 0, 2, "?", "", "?"], "jumps": [[0, 1, "+ 2", "b"], [1, 2, "+ 2", "b"], [2, 3, "+ 2", "b"], [3, 4, "+ 2", "b"]]}]],
+    ["So multiply 2 by 2. Then multiply 4 by 2. Write the pints.", {"k": "own", "marks": [["t", 138, 80, "× 2", "r", 26], ["t", 138, 132, "× 2", "r", 26], ["t", 138, 184, "× 2", "r", 26], ["ring", 178, 109, 160, 46], ["ring", 178, 161, 160, 46]]}]
+   ]
+  },
+  "box": ["4", "8"]
  },
  "exit-1": {
   "goal": "We find: the missing numbers in the table.",
@@ -241,7 +302,16 @@
    "8 quarts, 12 quarts."
   ],
   "answer": "2 gallons = 8 quarts and 3 gallons = 12 quarts.",
-  "note": "The Exit key is empty and the table is only in the picture; the rows (2 and 3 gallons) are taken from the guide's answers 8 and 12."
+  "note": "The Exit key is empty and the table is only in the picture; the rows (2 and 3 gallons) are taken from the guide's answers 8 and 12.",
+  "keep": [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", ""], ["3", ""]], "ring": [[0, 1]]}, [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "?"], ["3", ""]], "side": [[0, 1, "+ 4"]]}, {"k": "gk", "p": [["eq", "2 × 4 = [?]", 34]]}], [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "8"], ["3", "?"]], "side": [[1, 2, "+ 4"]]}, {"k": "gk", "p": [["eq", "3 × 4 = [?]", 34]]}], [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "8"], ["3", "12"]], "ring": [[1, 1], [2, 1]]}, {"k": "gk", "p": [["eq", "{b:8} quarts, {b:12} quarts", 34]]}]],
+  "pic": {"fp": "1tylnj", "make": [
+    ["Each cube is 1 quart. Put 4 cubes in a cup. This is 1 gallon.", [{"k": "grp", "n": 1, "each": 4, "names": ["1 gallon"], "as": "cube"}, {"k": "eq", "rows": ["1 gallon = 4 quarts"]}]],
+    ["Make 1 more gallon. How many quarts are in 2 gallons?", [{"k": "grp", "n": 2, "each": 4, "names": ["1 gallon", "1 gallon"], "as": "cube"}, {"k": "eq", "rows": ["2 gallons = ? quarts"]}]],
+    ["Make 1 more gallon. How many quarts are in 3 gallons?", [{"k": "grp", "n": 3, "each": 4, "names": ["1 gallon", "1 gallon", "1 gallon"], "as": "cube"}, {"k": "eq", "rows": ["3 gallons = ? quarts"]}]]], "see": [
+    ["Read row 1 of the table: 1 gallon is 4 quarts.", {"k": "own", "marks": [["path", "M4 56h336v48h-336Z", "r"]]}],
+    ["Each gallon adds 4 quarts. How many quarts are in 2 gallons?", [{"k": "own", "marks": [["path", "M4 108h336v48h-336Z", "r"], ["t", 257, 132, "?", "r", 34]], "h": 190}, {"k": "dline", "top": ["gallons", 0, 1, 2, 3], "bot": ["quarts", 0, 4, "?", ""], "jumps": [[0, 1, "+ 4", "b"], [1, 2, "+ 4", "b"]]}, {"k": "eq", "rows": ["2 × 4 = ?"]}]],
+    ["Add 4 more. How many quarts are in 3 gallons?", [{"k": "own", "marks": [["path", "M4 160h336v48h-336Z", "r"], ["t", 257, 132, "?", "r", 34], ["t", 257, 184, "?", "r", 34]], "h": 190}, {"k": "dline", "top": ["gallons", 0, 1, 2, 3], "bot": ["quarts", 0, 4, "?", "?"], "jumps": [[0, 1, "+ 4", "b"], [1, 2, "+ 4", "b"], [2, 3, "+ 4", "b"]]}, {"k": "eq", "rows": ["3 × 4 = ?"]}]],
+    ["So write the quarts for 2 gallons and for 3 gallons.", {"k": "own", "marks": [["t", 257, 132, "?", "r", 40], ["t", 257, 184, "?", "r", 40]]}]]}
  },
  "youdo-5": {
   "goal": "We decide: which amount is greater.",
@@ -257,7 +327,22 @@
    "3 quarts = 6 pints.",
    "Circle 10 pints."
   ],
-  "answer": "3 quarts = 6 pints. Circle 10 pints. It is greater."
+  "answer": "3 quarts = 6 pints. Circle 10 pints. It is greater.",
+  "pic": {
+   "fp": "1l6ophl",
+   "make": [
+    ["Put down 1 quart card. Put 2 pint cards under it. They are the same amount.", {"k": "bar", "rows": [{"lab": "1 quart", "parts": [[2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1 pint", "o"], [1, "1 pint", "o"]]}]}],
+    ["Put down 3 quart cards. Put 2 pint cards under each one.", {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Put 10 pint cards in a row under them. Compare the 2 rows of pints.", {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "10 pints", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the box. First we change 3 quarts to pints.", {"k": "own", "marks": [["ring", 211, 3, 87, 54]], "crop": [0, -4, 413, 69]}],
+    ["1 quart = 2 pints. Draw 3 quarts. Put 2 pints under each one.", {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Now draw 10 pints. Start at the same place.", {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "10 pints", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}]}],
+    ["So compare the pints. Circle the greater amount.", [{"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[6, "? pints", "o"]]}, {"lab": "10 pints", "parts": [[10, "10 pints", "g"]]}]}, {"k": "cards", "items": ["3 quarts", "10 pints"]}]]
+   ]
+  },
+  "fill": ["6"]
  },
  "youdo-7": {
   "goal": "We find: how many pints of milk are left.",
@@ -273,7 +358,23 @@
    "Take away 2 pints.",
    "4 pints are left."
   ],
-  "answer": "3 quarts = 6 pints. 6 − 2 = 4 pints are left."
+  "answer": "3 quarts = 6 pints. 6 − 2 = 4 pints are left.",
+  "pic": {
+   "fp": "17zlz17",
+   "make": [
+    ["Take 3 cartons of milk. Each carton is 1 quart.", {"k": "grp", "n": 3, "as": "txt", "t": "1 quart"}],
+    ["Each quart fills 2 pint cartons. Put 2 cubes in each quart: 1 cube is 1 pint.", {"k": "grp", "n": 3, "as": "cube", "names": "1 quart", "each": 2}],
+    ["Put the pints in one row. Mr. Ali uses 2. Take 2 away. Count what is left.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "xo": 2}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3 quarts and 2 pints.", {"k": "story", "nums": ["3 quarts", "2 pints"], "q": "How many pints are left?"}],
+    ["The units are different. Draw 3 quarts first.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}]}],
+    ["1 quart = 2 pints. Draw 2 pints under each quart. Count the pints.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}, {"lab": "pints", "n": [6, 1, "1 pint", "o"]}]}],
+    ["Mr. Ali uses 2 pints. Cross out 2 pints.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}, {"lab": "pints", "n": [6, 1, ["1 pint", "1 pint", "1 pint", "1 pint", "", ""], "o"], "gone": 2, "under": [[4, 5, "used"]]}]}],
+    ["So write how many pints 3 quarts are, then how many are left.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}, {"lab": "pints", "n": [6, 1, ["1 pint", "1 pint", "1 pint", "1 pint", "", ""], "o"], "gone": 2, "under": [[0, 3, "?"], [4, 5, "used"]]}]}]
+   ]
+  },
+  "fill": ["4"]
  },
  "pre-2": {
   "goal": "We decide: which holds more?",
@@ -287,7 +388,15 @@
    "A gallon is a big unit.",
    "The gallon holds more."
   ],
-  "answer": "The gallon holds more."
+  "answer": "The gallon holds more.",
+  "pic": {
+   "fp": "df0q1y",
+   "see": [
+    ["Look at the cup. Think: we fill it with water.", {"k": "own", "marks": [["ring", 132, 95, 64, 60]]}],
+    ["Pour 1 cup of water into the gallon jug. It fills only a small part.", {"k": "own", "marks": [["fill", 11, 140, 106, 7, "b"], ["path", "M160,96 C160,-20 100,-30 78,-14", "r"], ["arrow", 82, -17, 66, 6, "r"], ["path", "M10,140 H117", "b"]], "crop": [0, -34, 206, 218]}],
+    ["So think: can the cup hold all the water from the jug? Circle the one that holds more.", {"k": "own", "marks": [["path", "M66,6 C70,-34 150,-30 158,60", "r"], ["arrow", 157, 56, 160, 96, "r"]], "crop": [0, -34, 206, 218]}]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: <, > or = for 0.6 and 0.45.",
@@ -354,5 +463,28 @@
    "605 − 238 = 367."
   ],
   "answer": "605 − 238 = 367."
+ },
+ "warm-1": {
+  "goal": "We decide: is it a line, a line segment or a ray?",
+  "steps": [
+   "One end stops at point A.",
+   "The other end has an arrow. It goes on forever.",
+   "So it is a ray."
+  ],
+  "why": "A line has 2 arrows. A line segment has 2 ends. A ray has 1 of each.",
+  "say": [
+   "One end stops.",
+   "One end goes on forever.",
+   "It is a ray."
+  ],
+  "answer": "It is a ray.",
+  "pic": {
+   "fp": "1o3cc01",
+   "see": [
+    ["Look at the left end. It stops at point A.", {"k": "own", "marks": [["ring", 26, 57, 28, 27]]}],
+    ["Look at the right end. The arrow means it goes on forever.", {"k": "own", "marks": [["ring", 277, 52, 38, 36]], "crop": [-10, 0, 335, 120]}],
+    ["So find the picture with the same 2 ends. Circle its name.", [{"k": "own", "marks": [], "crop": [0, 20, 320, 80]}, {"k": "own", "marks": [["fill", -20, -20, 360, 180, "w"], ["t", 50, 14, "line", "n", 26], ["arrow", 60, 42, 8, 42, "n"], ["arrow", 40, 42, 96, 42, "n"], ["t", 160, 14, "line segment", "n", 26], ["line", 118, 42, 202, 42, "n"], ["dot", 118, 42, "n"], ["dot", 202, 42, "n"], ["t", 268, 14, "ray", "n", 26], ["arrow", 228, 42, 312, 42, "n"], ["dot", 228, 42, "n"]], "crop": [0, 0, 320, 62]}]]
+   ]
+  }
  }
 }

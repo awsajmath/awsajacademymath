@@ -138,8 +138,8 @@
   "goal": "We find: the number that 1 more makes 5.",
   "steps": [
    "Find 5 on the track.",
-   "Look at the number just before 5.",
-   "Check: 1 more than 4 is 5.",
+   "Our number is just before 5.",
+   "Count back 1 from 5.",
    "So 1 more than 4 is 5. Write 4."
   ],
   "why": "4 comes just before 5, so 1 more than 4 is 5.",
@@ -147,7 +147,22 @@
    "Go back 1 from 5.",
    "1 more than 4 is 5."
   ],
-  "answer": "1 more than 4 is 5."
+  "answer": "1 more than 4 is 5.",
+  "pic": {
+   "fp": "45kdy5",
+   "make": [
+    ["Put 5 counters on a ten frame.", {"k": "gk", "p": [["tf", 5], ["t", "5"]]}],
+    ["Take 1 counter off. Count what is left.", {"k": "gk", "p": [["tf", 5, 0, {"x": 1}]]}],
+    ["Put it back. 1 more makes 5 again.", {"k": "gk", "p": [["tf", 4, 1], ["t", "1 more makes 5"]]}]
+   ],
+   "see": [
+    ["Find 5 on the track.", {"k": "own"}],
+    ["5 is 1 more than our number. Go back 1.", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M175.0 0 Q144.0 -40 113.0 0 M124.0 -5 L113.0 0 L114.0 -12", "r"], ["t", 144.0, -34, "back 1", "r", 18]]}],
+    ["Check: go on 1. Do you land on 5?", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M113.0 0 Q144.0 -40 175.0 0 M164.0 -5 L175.0 0 L174.0 -12", "r"], ["t", 144.0, -34, "1 more", "r", 18]]}],
+    ["So write the missing number.", {"k": "gk", "p": [["eq", "1 more than [?] is 5", 38]]}]
+   ]
+  },
+  "fill": ["4"]
  },
  "youdo-0": {
   "goal": "We find: 1 more than 3.",
@@ -165,20 +180,20 @@
   "answer": "1 more than 3 is 4."
  },
  "exit-0": {
-  "goal": "We find: 1 more than 6.",
+  "goal": "We find: 1 more than 9.",
   "steps": [
-   "Count the counters: 6.",
+   "Count the counters: 9.",
    "Draw 1 more counter.",
-   "Count on: 6, 7.",
-   "So 1 more than 6 is 7."
+   "Count on: 9, 10.",
+   "So 1 more than 9 is 10."
   ],
-  "why": "6 counters and 1 more make 7.",
+  "why": "9 counters and 1 more make 10.",
   "say": [
    "I draw 1 more.",
-   "1 more than 6 is 7."
+   "1 more than 9 is 10."
   ],
-  "answer": "1 more than 6 is 7.",
-  "note": "Exit answer key is empty; 7 is from the guide."
+  "answer": "1 more than 9 is 10.",
+  "note": "Exit answer key is empty; 10 is from the guide."
  },
  "youdo-1": {
   "goal": "We find: 1 more than 7.",
@@ -296,13 +311,28 @@
    "Go back 1 from 9.",
    "1 more than 8 is 9."
   ],
-  "answer": "1 more than 8 is 9."
+  "answer": "1 more than 8 is 9.",
+  "pic": {
+   "fp": "45kdy9",
+   "make": [
+    ["Put 9 counters on a ten frame.", {"k": "gk", "p": [["tf", 9], ["t", "9"]]}],
+    ["Take 1 counter off. Count what is left.", {"k": "gk", "p": [["tf", 9, 0, {"x": 1}]]}],
+    ["Put it back. 1 more makes 9 again.", {"k": "gk", "p": [["tf", 8, 1], ["t", "1 more makes 9"]]}]
+   ],
+   "see": [
+    ["Find 9 on the track.", {"k": "own", "marks": [["ring", 216, 6, 66, 62]]}],
+    ["9 is 1 more than our number. Go back 1.", {"k": "own", "crop": [0, -50, 358, 126], "marks": [["fill", 147, 7, 64, 60, "w"], ["t", 179.0, 37.0, "?", "b", 26], ["ring", 217, 6, 64, 62], ["path", "M245.0 0 Q214.0 -40 183.0 0 M194.0 -5 L183.0 0 L184.0 -12", "r"], ["t", 214.0, -34, "back 1", "r", 18]]}],
+    ["Check: go on 1. Do you land on 9?", {"k": "own", "crop": [0, -50, 358, 126], "marks": [["fill", 147, 7, 64, 60, "w"], ["t", 179.0, 37.0, "?", "b", 26], ["ring", 217, 6, 64, 62], ["path", "M183.0 0 Q214.0 -40 245.0 0 M234.0 -5 L245.0 0 L244.0 -12", "r"], ["t", 214.0, -34, "1 more", "r", 18]]}],
+    ["So write the missing number.", {"k": "gk", "p": [["eq", "1 more than [?] is 9", 38]]}]
+   ]
+  },
+  "fill": ["8"]
  },
  "exit-1": {
   "goal": "We find: the number that 1 more makes 4.",
   "steps": [
    "Think: which number comes before 4?",
-   "Count: 1, 2, 3, 4.",
+   "Count up: 1, 2, ?, 4.",
    "So 1 more than 3 is 4. Write 3."
   ],
   "why": "3 comes just before 4, so 1 more than 3 is 4.",
@@ -310,7 +340,8 @@
    "Go back 1 from 4.",
    "1 more than 3 is 4."
   ],
-  "answer": "1 more than 3 is 4."
+  "answer": "1 more than 3 is 4.",
+  "keep": [0, {"k": "gk", "p": [["trk", ["1", "2", "?", "4"], {"now": 3}]]}, {"k": "gk", "p": [["nl", 0, 6, 1, {"j": [[3, 4, "1 more"]], "m": {"3": "b", "4": "r"}, "l": 1}], ["eq", "1 more than {b:3} is 4.", 34]]}]
  },
  "youdo-10": {
   "goal": "We find: 1 more than 8. Color it.",
@@ -375,7 +406,7 @@
   "steps": [
    "Line up 3 dots and 8 dots, one under the other.",
    "Match each dot with a partner. 5 of the 8 dots have no partner.",
-   "8 is more than 3.",
+   "Which row has dots left over? Look at its number.",
    "So 8 is bigger. Circle 8."
   ],
   "why": "The row with dots left over has more, so its number is bigger.",
@@ -384,6 +415,73 @@
    "5 dots have no partner.",
    "8 is bigger."
   ],
-  "answer": "8 is bigger than 3. Circle 8."
+  "answer": "8 is bigger than 3. Circle 8.",
+  "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "3"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [467, -287], [451, -281], [445, -265], [445, -231], [451, -216], [467, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "3"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [467, -287], [451, -281], [445, -265], [445, -231], [451, -216], [467, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "3"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [467, -287], [451, -281], [445, -265], [445, -231], [451, -216], [467, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "3"}, {"p": [[104, -200], [120, -207], [126, -222], [126, -274], [120, -290], [104, -296], [26, -296], [11, -290], [4, -274], [4, -222], [11, -207], [26, -200]], "c": "y"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}]
+ },
+ "warm-3": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Say 5, 6.",
+   "Count on 1 from 6.",
+   "So the missing number is 7."
+  ],
+  "why": "7 comes after 6 and before 8.",
+  "say": [
+   "5, 6, 7, 8.",
+   "The number is 7."
+  ],
+  "answer": "The missing number is 7.",
+  "pic": {
+   "fp": "1ja5e2t",
+   "see": [
+    ["Point to 5, then 6. Say the numbers.", {"k": "own", "marks": [["ring", 6, 6, 66, 62], ["ring", 76, 6, 66, 62]]}],
+    ["Each number is 1 more. Jump 1 from 6.", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 147, 7, 64, 60, "w"], ["t", 179.0, 37.0, "?", "b", 26], ["ring", 77, 6, 64, 62], ["path", "M43.0 0 Q74.0 -40 105.0 0 M94.0 -5 L105.0 0 L104.0 -12", "r"], ["t", 74.0, -34, "1 more", "r", 17], ["path", "M113.0 0 Q144.0 -40 175.0 0 M164.0 -5 L175.0 0 L174.0 -12", "r"], ["t", 144.0, -34, "1 more", "r", 17]]}],
+    ["So write the number between 6 and 8.", {"k": "own", "marks": [["ring", 146, 6, 66, 62]]}]
+   ]
+  },
+  "box": ["7"]
+ },
+ "pre-0": {
+  "goal": "We find: the number after 4.",
+  "steps": [
+   "Say 2, 3, 4.",
+   "Each number is 1 more. Count on 1 from 4.",
+   "So the next number is 5."
+  ],
+  "why": "1 more than 4 is 5.",
+  "say": [
+   "2, 3, 4, 5.",
+   "After 4 comes 5."
+  ],
+  "answer": "The next number is 5.",
+  "pic": {
+   "fp": "375xzy",
+   "see": [
+    ["Point to 2, 3, 4. Say the numbers.", {"k": "own", "marks": [["ring", 6, 6, 66, 62], ["ring", 76, 6, 66, 62], ["ring", 146, 6, 66, 62]]}],
+    ["Each train is 1 cube more. Make the next train.", {"k": "bar", "rows": [{"lab": "2", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "3", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "g"]]}, {"lab": "4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "g"]]}, {"lab": "", "parts": [[5, "?", "w", "d"]]}]}],
+    ["So write the number that comes after 4.", {"k": "own", "marks": [["ring", 216, 6, 66, 62]]}]
+   ]
+  },
+  "box": ["5"]
+ },
+ "youdo-11": {
+  "goal": "We find: the number that 1 more makes 8.",
+  "steps": [
+   "Find 8 on the track.",
+   "Our number is just before 8.",
+   "Count back 1 from 8.",
+   "So 1 more than 7 is 8. Write 7."
+  ],
+  "why": "7 comes just before 8, so 1 more than 7 is 8.",
+  "say": [
+   "Go back 1 from 8.",
+   "7 comes just before 8."
+  ],
+  "answer": "1 more than 7 is 8.",
+  "pic": {"fp": "45kdy8", "make": [["Put 8 counters on a ten frame.", {"k": "gk", "p": [["tf", 8], ["t", "8"]]}], ["Take 1 counter off. Count what is left.", {"k": "gk", "p": [["tf", 8, 0, {"x": 1}]]}], ["Put it back. 1 more makes 8 again.", {"k": "gk", "p": [["tf", 7, 1], ["t", "1 more makes 8"]]}]], "see": [["Find 8 on the track.", {"k": "own"}], ["8 is 1 more than our number. Go back 1.", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M175.0 0 Q144.0 -40 113.0 0 M124.0 -5 L113.0 0 L114.0 -12", "r"], ["t", 144.0, -34, "back 1", "r", 18]]}], ["Check: go on 1. Do you land on 8?", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M113.0 0 Q144.0 -40 175.0 0 M164.0 -5 L175.0 0 L174.0 -12", "r"], ["t", 144.0, -34, "1 more", "r", 18]]}], ["So write the missing number.", {"k": "gk", "p": [["eq", "1 more than [?] is 8", 38]]}]], "first": true, "write": [{"k": "own"}, {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26]]}, {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M175.0 0 Q144.0 -40 113.0 0 M124.0 -5 L113.0 0 L114.0 -12", "r"], ["t", 144.0, -34, "back 1", "r", 18]]}, {"k": "gk", "p": [["eq", "1 more than [?] is 8", 38]]}]},
+  "fill": [
+   "7"
+  ],
+  "ask": "Use the track. Write the missing number in the box. // 1 more than [7] is 8."
  }
 }

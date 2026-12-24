@@ -1,0 +1,239 @@
+{
+ "slug": "g4-sort-shapes-by-lines-and-angles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we sort shapes by their sides and their corners.",
+   "ask": "What do we call sides that never meet?",
+   "look_for": {
+    "right": "Parallel sides.",
+    "mistake": "Says perpendicular: mixes up the 2 words."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 × 8?",
+   "look_for": {
+    "right": "1: 56 · 2: yes · 3: 6 · 4: 3,550",
+    "mistake": "4: writes 4,450: does not exchange 1 thousand."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What did we multiply 4 by to get 8?",
+   "look_for": {
+    "right": "1: 56 · 2: yes · 3: 6 · 4: 3,550",
+    "mistake": "3: writes 7: adds 4 to the top and the bottom."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we sort shapes by parallel sides, perpendicular sides and right angles.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to tell if a polygon is regular or irregular.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about lines and angles.",
+   "ask": "What does a right angle look like?",
+   "look_for": {
+    "right": "5: yes · 6: yes · 7: no",
+    "mistake": "5: says no because the lines are slanted."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Tick each answer that matches, and fix the others.",
+   "ask": "Does the paper corner fit?",
+   "look_for": {
+    "right": "5: yes · 6: yes · 7: no",
+    "mistake": "7: says yes because the lines cross."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Look at the sides first, and then check each corner.",
+   "ask": "What do perpendicular sides make where they meet?",
+   "look_for": {
+    "right": "A right angle.",
+    "mistake": "Says parallel sides must be flat across the page."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I check the sides first, then the corners.",
+   "ask": "How many times does the paper corner fit?",
+   "look_for": {
+    "right": "1; 2; 2",
+    "mistake": "Counts the slanted side as part of a parallel pair."
+   }
+  },
+  {
+   "n": 9,
+   "say": "I look only at the sides now, not at the corners.",
+   "ask": "Which 2 sides stay the same distance apart?",
+   "look_for": {
+    "right": "A, D",
+    "mistake": "Leaves out D because it has only 1 pair."
+   }
+  },
+  {
+   "n": 10,
+   "say": "This triangle is turned, but I still check each corner.",
+   "ask": "Does turning a shape change its corners?",
+   "look_for": {
+    "right": "yes",
+    "mistake": "Says no because no side is flat."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Corners choose the row, and sides choose the column.",
+   "ask": "Does shape B have a right angle?",
+   "look_for": {
+    "right": "right angle: A | C; no right angle: B, E | D",
+    "mistake": "Puts A in 1 rule only: it fits both rules."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check every corner of each triangle.",
+   "ask": "How many right angles does a right triangle have?",
+   "look_for": {
+    "right": "A, C",
+    "mistake": "Leaves out C because it is turned."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find the partner of each side, straight across the shape.",
+   "ask": "Which side never meets the top side?",
+   "look_for": {
+    "right": "3; 0",
+    "mistake": "Writes 6: counts the sides, not the pairs."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Sara says a triangle can have parallel sides, so let's check.",
+   "ask": "Do the 3 sides meet?",
+   "look_for": {
+    "right": "False. Each side meets the other 2 sides.",
+    "mistake": "Says True: thinks 2 long sides are parallel."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Start at 1 star and go as far as you can.",
+   "ask": "Which sides are across from each other?",
+   "look_for": {
+    "right": "2; 4",
+    "mistake": "Writes 1 pair: checks only the top and the bottom."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check the sides of every shape.",
+   "ask": "Which shape has sides that all meet?",
+   "look_for": {
+    "right": "A, C, D",
+    "mistake": "Leaves out C because it has only 1 pair."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check the sides first, and then check the corners.",
+   "ask": "Does the paper corner fit?",
+   "look_for": {
+    "right": "2; 0; no",
+    "mistake": "Agrees with Hamad: thinks parallel sides make right angles."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Which shape had parallel sides and no right angles?",
+   "look_for": {
+    "right": "1: 2; 4 · 2: A, C, D · 3: 2; 0; no",
+    "mistake": "3: circles yes: does not check the corners."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Show me what you learned today on your own.",
+   "ask": "What are the 2 things we need?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Chooses a shape that fits only 1 of the 2 things."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Omar says a right triangle can have parallel sides, so check each side.",
+   "ask": "Do lines that meet stay the same distance apart?",
+   "look_for": {
+    "right": "False. Each side meets the other 2 sides.",
+    "mistake": "Says True: sees the right angle and mixes up perpendicular and parallel."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Use a paper corner on each triangle.",
+   "ask": "Which corner looks like a square corner?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Guesses from the longest side."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Look for the shape where no sides are parallel.",
+   "ask": "How many parallel pairs does C have?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Writes C: finds the shape with the most pairs."
+   }
+  },
+  {
+   "n": 23,
+   "say": "We need 2 things: 1 parallel pair and 2 right angles.",
+   "ask": "Which shape has 2 pairs of parallel sides?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Writes A: checks only the right angles."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Perpendicular sides meet at a right angle.",
+   "ask": "Which shapes have a right angle?",
+   "look_for": {
+    "right": "A, C",
+    "mistake": "Writes D: thinks perpendicular means parallel."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Draw 1 side first, and then draw 2 right angles.",
+   "ask": "Which 2 sides are parallel in your shape?",
+   "look_for": {
+    "right": "a trapezoid with 2 right angles",
+    "mistake": "Draws a rectangle: that has 2 parallel pairs."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Show me what you know on your own.",
+   "ask": "Does the paper corner fit?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Leaves out C because it is turned."
+   }
+  }
+ ]
+}

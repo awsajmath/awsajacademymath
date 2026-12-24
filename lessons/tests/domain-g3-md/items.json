@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G3.MD",
  "name": "Measurement and Data",
  "grade": "G3",
@@ -25,7 +25,7 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
@@ -993,9 +993,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9 and 7",
+       "answer": "9; 7; >",
        "accept": [
-        "9 and 7"
+        "9; 7; >",
+        "9, 7, >"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",
@@ -1004,7 +1005,7 @@
        "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "A = ___ B = ___ A ___ B",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-4.png",
        "source_lesson": {

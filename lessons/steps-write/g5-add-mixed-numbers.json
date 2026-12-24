@@ -50,7 +50,7 @@
  "exit-0": {
   "goal": "We find: 2 2/3 + 1 1/6.",
   "steps": [
-   "Make the denominators the same: 6.",
+   "2 2/3 is orange. 1 1/6 is green. Make the denominators the same: 6.",
    "2/3 = 4/6.",
    "Wholes: 2 + 1 = 3.",
    "Parts: 4/6 + 1/6 = 5/6.",
@@ -64,7 +64,8 @@
    "The total is 3 5/6."
   ],
   "answer": "2 2/3 + 1 1/6 = 3 5/6.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[40.0, "", "o"], [40.0, "", "o"], [40.0, "", "w"]]}, {"parts": [[120, "1", "g"]]}, {"parts": [[20.0, "", "g"], [20.0, "", "w"], [20.0, "", "w"], [20.0, "", "w"], [20.0, "", "w"], [20.0, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[20.0, "", "o"], [20.0, "", "o"], [20.0, "", "o"], [20.0, "", "o"], [20.0, "", "w"], [20.0, "", "w"]]}, {"parts": [[120, "1", "g"]]}, {"parts": [[20.0, "", "g"], [20.0, "", "w"], [20.0, "", "w"], [20.0, "", "w"], [20.0, "", "w"], [20.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["2/3 = 4/6"]}], [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "g"]]}], "h": 210}, {"k": "eq", "rows": ["2 + 1 = 3"]}], [{"k": "bar", "rows": [{"parts": [[20.0, "", "o"], [20.0, "", "o"], [20.0, "", "o"], [20.0, "", "o"], [20.0, "", "g"], [20.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["4/6 + 1/6 = 5/6"]}], [{"k": "bar", "rows": [{"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "o"]]}, {"parts": [[120, "1", "g"]]}, {"parts": [[20.0, "", "o"], [20.0, "", "o"], [20.0, "", "o"], [20.0, "", "o"], [20.0, "", "g"], [20.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["2 2/3 + 1 1/6 = 3 5/6"]}]]
  },
  "exit-1": {
   "goal": "We find: 7 5/8 + 1 2/3.",
@@ -84,7 +85,8 @@
    "The total is 9 7/24."
   ],
   "answer": "7 5/8 + 1 2/3 = 9 7/24.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[5, 8, "5/8", "o", 3], [2, 3, "2/3", "g", 8]]}, {"k": "frac", "items": [[15, 24, "15/24", "o"], [16, 24, "16/24", "g"]]}, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "g"]]}], "h": 210}, {"k": "eq", "rows": ["7 + 1 = 8"]}], [{"k": "bar", "rows": [{"parts": [[5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"]]}, {"parts": [[5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["15/24 + 16/24 = 31/24"]}], [{"k": "bar", "rows": [{"parts": [[5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"]], "top": "24/24 = 1 whole"}, {"parts": [[5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["31/24 = 1 7/24"]}], [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "g"], [1, "1", "b"]]}], "h": 210}, {"k": "bar", "rows": [{"parts": [[5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "g"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"], [5.0, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["8 + 1 = 9", "7 5/8 + 1 2/3 = 9 7/24"]}]]
  },
  "ido-0": {
   "goal": "We find: 2 1/3 + 1 1/2.",
@@ -272,7 +274,7 @@
   "answer": "5 4/5 + 2 1/3 = 8 2/15."
  },
  "youdo-5": {
-  "goal": "We find: the total distance Ali walks, 1 3/4 + 2 1/3 km.",
+  "goal": "We find: the total distance Ali walks.",
   "steps": [
    "Make the denominators the same: 12.",
    "3/4 = 9/12 and 1/3 = 4/12.",
@@ -293,14 +295,15 @@
  "pre-0": {
   "goal": "We find: 19/15 as a mixed number.",
   "steps": [
-   "19 fifteenths: 15 fifteenths make 1 whole.",
-   "19 − 15 = 4. 4 fifteenths are left.",
-   "So 19/15 = 1 4/15."
+   "19/15 is 19 fifteenths. 15 fifteenths make 1 whole.",
+   "Shade 19 fifteenths on bars of 15 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fifteenths left over.",
+   "So 1 full bar and 4 fifteenths left over. 19/15 = 1 4/15."
   ],
-  "why": "15 fifteenths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "15 fifteenths make 1 whole. The full bars are the wholes. The fifteenths left over are the fraction.",
   "say": [
    "15 fifteenths make 1 whole.",
-   "1 whole, 4 left.",
+   "Ring the wholes, count the rest.",
    "19/15 = 1 4/15."
   ],
   "answer": "19/15 = 1 4/15."
@@ -309,17 +312,16 @@
   "goal": "We find: 36 × 24.",
   "steps": [
    "Write 36 with 24 under it. Line up the ones.",
-   "Ones row: 36 × 4 = 144. Exchange 2 tens.",
-   "Tens row: write 0 first. 36 × 20 = 720.",
-   "Add the 2 rows: 144 + 720 = 864.",
-   "So 36 × 24 = 864."
+   "Ones row: 36 × 4 = 144. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 36 × 20 = 720. Exchange when you get 10 or more.",
+   "Add the 2 rows: 144 + 720.",
+   "So 144 + 720 = 864. 36 × 24 = 864."
   ],
-  "why": "24 is 20 and 4, so 36 × 24 is 36 × 4 plus 36 × 20.",
+  "why": "24 is 20 and 4. 36 × 24 is 36 × 4 plus 36 × 20.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "36 × 24 = 864."
+   "Add the 2 rows."
   ],
   "answer": "36 × 24 = 864."
  },
@@ -352,5 +354,142 @@
    "Then add the numerators."
   ],
   "answer": "11/12"
+ },
+ "youdo-2": {
+  "goal": "We find: 1 1/2 + 2 1/4.",
+  "steps": [
+   "Make the denominators the same: 4.",
+   "1/2 = 2/4.",
+   "Wholes: 1 + 2 = 3.",
+   "Parts: 2/4 + 1/4 = 3/4.",
+   "So 1 1/2 + 2 1/4 = 3 3/4. Circle 3 3/4."
+  ],
+  "why": "Parts must be the same size to add. We add wholes to wholes and parts to parts.",
+  "say": [
+   "Same denominators first.",
+   "Add the wholes.",
+   "Add the parts.",
+   "The total is 3 3/4."
+  ],
+  "answer": "1 1/2 + 2 1/4 = 3 3/4."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 3 17/12 finished?",
+  "steps": [
+   "17/12 is more than 1 whole.",
+   "12/12 = 1. Take 12 twelfths from 17 twelfths: 17/12 = 1 5/12.",
+   "Put the new whole with the 3 wholes.",
+   "So 3 + 1 5/12 = 4 5/12. Majid is not finished. Circle No."
+  ],
+  "why": "In a finished mixed number, the fraction part is less than 1.",
+  "say": [
+   "12 twelfths make 1 whole.",
+   "5 twelfths are left.",
+   "It is 4 and 5 twelfths."
+  ],
+  "answer": "No, Majid is not finished. 3 17/12 = 4 5/12.",
+  "pic": {
+   "fp": "1rk4r9i",
+   "make": [
+    ["Put out 3 whole strips and 17 twelfths.", {"k": "bar", "rows": [{"parts": [[12, "1"], [12, "1"], [12, "1"]], "lab": "wholes"}, {"lab": "twelfths", "n": [17, 1, "", "g"], "under": [[0, 16, "17/12"]]}]}],
+    ["Put 12 twelfths together. They make 1 whole. How many twelfths are left?", {"k": "bar", "rows": [{"parts": [[12, "1"], [12, "1"], [12, "1"]], "lab": "wholes"}, {"lab": "twelfths", "n": [17, 1, "", "g"], "under": [[0, 11, "1 whole"], [12, 16, "?"]]}]}],
+    ["Put the new whole with the 3 wholes. Count the wholes. Then count the twelfths.", {"k": "bar", "rows": [{"parts": [[12, "1"], [12, "1"], [12, "1"], [12, "new", "g"]], "lab": "wholes"}, {"parts": [[5, "?", "g"]], "lab": "twelfths"}]}]
+   ],
+   "see": [
+    ["Look at 17/12. The top number is bigger than the bottom number.", {"k": "own", "marks": [["ring", 42, 8, 69, 106]]}],
+    ["Mark 17/12 on a number line. 12/12 is 1. Is 17/12 more than 1?", {"k": "line", "lo": 0, "hi": 2, "step": 0.08333333333333333, "fmt": "f12", "lab": [0, 1, 2], "pts": [[1.4166666666666667, "17/12", "g"]]}],
+    ["Jump 12/12 to get to 1. How many twelfths are left to jump?", {"k": "line", "lo": 0, "hi": 2, "step": 0.08333333333333333, "fmt": "f12", "lab": [0, 1, 2], "pts": [[1.4166666666666667, "17/12", "g"]], "jumps": [[0, 1, "12/12", "b"], [1, 1.4166666666666667, "?", "b"]]}],
+    ["Put the new 1 with the 3 wholes.", {"k": "bar", "rows": [{"parts": [[12, "1"], [12, "1"], [12, "1"], [12, "1", "g"], [5, "?", "g"]], "under": [[0, 2, "3"], [3, 4, "17/12"]]}]}],
+    ["So count the wholes and write the twelfths. Is Majid finished? Circle Yes or No.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "box": ["4", "5"]
+ },
+ "youdo-6": {
+  "goal": "We find: the perimeter of the triangle.",
+  "steps": [
+   "Wholes: 2 + 1 + 3 = 6.",
+   "Change to twelfths: 1/2 = 6/12, 2/3 = 8/12 and 1/4 = 3/12.",
+   "Parts: 6/12 + 8/12 + 3/12 = 17/12.",
+   "12 twelfths make 1 whole: 17/12 = 1 5/12.",
+   "So 6 + 1 5/12 = 7 5/12. The perimeter is 7 5/12 cm."
+  ],
+  "why": "The perimeter is the length all the way around. We add the 3 sides.",
+  "say": [
+   "The wholes make 6.",
+   "The parts make 17 twelfths.",
+   "The perimeter is 7 5/12 cm."
+  ],
+  "answer": "The perimeter is 7 5/12 cm.",
+  "pic": {
+   "fp": "1yaimyl",
+   "make": [
+    ["Cut 3 paper strips: 2 1/2 cm, 1 2/3 cm and 3 1/4 cm. They are the 3 sides.", {"k": "bar", "rows": [{"parts": [[30, "2 1/2", "o"]]}, {"parts": [[20, "1 2/3", "g"]]}, {"parts": [[39, "3 1/4", "p"]]}]}],
+    ["Put the 3 strips end to end. The long line is the perimeter.", {"k": "bar", "rows": [{"parts": [[30, "2 1/2", "o"], [20, "1 2/3", "g"], [39, "3 1/4", "p"]], "top": "? cm"}]}],
+    ["Cut off the wholes: 2, 1 and 3. Put the small parts together. How long are they?", {"k": "bar", "rows": [{"parts": [[12, "1", "o"], [12, "1", "o"], [12, "1", "g"], [12, "1", "p"], [12, "1", "p"], [12, "1", "p"]], "lab": "wholes"}, {"parts": [[6, "6/12", "o"], [8, "8/12", "g"], [3, "", "p"]], "lab": "parts", "under": [[2, 2, "3/12"]]}]}]
+   ],
+   "see": [
+    ["Read the problem two times. Look at the 3 sides. The perimeter is all the way around.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3.25, 0], [2.1592, 1.2601]], "sides": ["3 1/4", "1 2/3", "2 1/2    "]}]}, {"k": "own", "h": 90}]],
+    ["Add the wholes of the 3 sides: 2 + 1 + 3 = ?", [{"k": "shape", "shapes": [{"p": [[0, 0], [3.25, 0], [2.1592, 1.2601]], "sides": ["3 1/4", "1 2/3", "2 1/2    "]}]}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [1, "1", "g"], [3, "3", "p"]], "top": "?"}]}]],
+    ["2 + 1 + 3 = 6. The wholes make 6.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3.25, 0], [2.1592, 1.2601]], "sides": ["3 1/4", "1 2/3", "2 1/2    "]}]}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [1, "1", "g"], [3, "3", "p"]], "top": "6"}]}]],
+    ["Cut the parts 1/2, 2/3 and 1/4 into twelfths. How many twelfths in each?", {"k": "frac", "items": [[1, 2, "1/2", "o", 6], [2, 3, "2/3", "g", 4], [1, 4, "1/4", "p", 3]]}],
+    ["1/2 = 6/12, 2/3 = 8/12 and 1/4 = 3/12.", {"k": "frac", "items": [[1, 2, "6/12", "o", 6], [2, 3, "8/12", "g", 4], [1, 4, "3/12", "p", 3]]}],
+    ["Put the parts together. 6 + 8 + 3 = ? twelfths", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "top": "?"}]}],
+    ["6 + 8 + 3 = 17 twelfths. 12 of them make 1 whole.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 11, "1 whole"], [12, 16, "?"]], "top": "17/12"}]}],
+    ["So add the new whole to 6. Write the twelfths that are left.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3.25, 0], [2.1592, 1.2601]], "sides": ["3 1/4", "1 2/3", "2 1/2    "]}]}, {"k": "eq", "rows": ["6 + 17/12 = ? cm"]}]]
+   ]
+  },
+  "fill": ["7 5/12"]
+ },
+ "youdo-7": {
+  "goal": "We find: the missing mixed number.",
+  "steps": [
+   "Change to tenths: 1 2/5 = 1 4/10 and 4 1/2 = 4 5/10.",
+   "Wholes: from 1 to 4 is 3.",
+   "Tenths: from 4/10 to 5/10 is 1/10.",
+   "So the missing number is 3 1/10. Check: 1 4/10 + 3 1/10 = 4 5/10."
+  ],
+  "why": "The missing part is the gap from 1 2/5 to 4 1/2. We can count on.",
+  "say": [
+   "Change the parts to tenths.",
+   "Jump 3 wholes, then 1 tenth.",
+   "It is 3 and 1 tenth."
+  ],
+  "answer": "The missing number is 3 1/10. 1 2/5 + 3 1/10 = 4 1/2.",
+  "pic": {
+   "fp": "1rqdw4b",
+   "make": [
+    ["Build 1 2/5 with strips. Build 4 1/2 under it.", {"k": "frac", "items": [[7, 5, "1 2/5", "o"], [9, 2, "4 1/2", "p"]]}],
+    ["Put a 4 1/2 strip under a 1 2/5 strip. The gap is the missing number.", {"k": "bar", "rows": [{"parts": [[14, "1 2/5", "o"], [31, "?", "g", "d"]]}, {"parts": [[45, "4 1/2", "p"]]}]}],
+    ["Cut the parts into tenths: 2/5 = 4/10 and 1/2 = 5/10. Now you can compare them.", {"k": "frac", "items": [[2, 5, "4/10", "o", 2], [1, 2, "5/10", "p", 5]]}]
+   ],
+   "see": [
+    ["Look at the problem. 1 2/5 and the missing number make 4 1/2.", {"k": "own", "marks": [["path", "M152,2 H297 V122 H152 Z", "y"]]}],
+    ["Change the parts to tenths: 2/5 = 4/10 and 1/2 = 5/10.", {"k": "frac", "items": [[2, 5, "4/10", "o", 2], [1, 2, "5/10", "p", 5]]}],
+    ["Mark 1 4/10 and 4 5/10 on a number line.", {"k": "line", "lo": 1, "hi": 5, "step": 0.1, "fmt": "f10", "lab": 1, "pts": [[1.4, "1 4/10", "o"], [4.5, "4 5/10", "p"]]}],
+    ["Jump 1 whole at a time from 1 4/10. How many more wholes can you jump?", {"k": "line", "lo": 1, "hi": 5, "step": 0.1, "fmt": "f10", "lab": 1, "pts": [[1.4, "1 4/10", "o"], [4.5, "4 5/10", "p"]], "jumps": [[1.4, 2.4, "1"], [2.4, 3.4, "1"]]}],
+    ["So count all the wholes you jump. Then count the tenths to 4 5/10.", {"k": "line", "lo": 1, "hi": 5, "step": 0.1, "fmt": "f10", "lab": 1, "pts": [[1.4, "1 4/10", "o"], [4.5, "4 5/10", "p"]], "jumps": [[1.4, 4.5, "?", "b"]]}]
+   ]
+  },
+  "fill": ["3 1/10"]
+ },
+ "youdo-8": {
+  "goal": "We find: 1 4/5 + 3 1/2.",
+  "steps": [
+   "Make the denominators the same: 10.",
+   "4/5 = 8/10 and 1/2 = 5/10.",
+   "Put the wholes together. 1 and 3 make 4 wholes.",
+   "Parts: 8/10 + 5/10 = 13/10.",
+   "13/10 is 1 whole and 3/10. 4 + 1 = 5 wholes.",
+   "So 1 4/5 + 3 1/2 = 5 3/10. It is the same as 53/10."
+  ],
+  "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+  "say": [
+   "Same denominators first.",
+   "Wholes: 4. Parts: 13/10.",
+   "13/10 is 1 3/10.",
+   "The total is 5 3/10."
+  ],
+  "answer": "1 4/5 + 3 1/2 = 5 3/10."
  }
 }

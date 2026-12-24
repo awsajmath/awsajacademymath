@@ -63,18 +63,655 @@
  "warm-2": {
   "goal": "We find: 4.68 rounded to the nearest tenth.",
   "steps": [
-   "Count in tenths: 4.68 is between 4.6 and 4.7.",
-   "Mark halfway: 4.65.",
-   "4.68 is after halfway.",
-   "4.68 is nearer 4.7 than 4.6.",
+   "Circle the tenths digit: 6.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "6 tenths and 1 more is how many? || 7 tenths.",
+   "The digit to the right of the tenths becomes 0, so we leave it off.",
    "So 4.68 rounds to 4.7."
   ],
   "why": "4.68 is after halfway, 4.65, so it is nearer 4.7.",
   "say": [
-   "4.68 is between 4.6 and 4.7.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "4.68 rounds to 4.7."
   ],
   "answer": "4.68 rounds to 4.7."
+ },
+ "pre-1": {
+  "goal": "We find: the ones digit of 5,462.",
+  "steps": [
+   "The ones digit is the last digit on the right.",
+   "Point to each place: 5 thousands, 4 hundreds, 6 tens. Ones are next.",
+   "So the ones digit of 5,462 is 2."
+  ],
+  "why": "The last place on the right in a whole number is the ones.",
+  "say": [
+   "Ones are on the right.",
+   "The ones digit is 2."
+  ],
+  "answer": "The ones digit of 5,462 is 2.",
+  "pic": {
+   "fp": "14fzg4w",
+   "see": [
+    ["Write 5,462 in the chart. One digit goes in each column.", {"k": "pv", "cols": "Th H T O", "rows": ["5,462"]}],
+    ["The ones column, O, is the last column on the right.", {"k": "pv", "cols": "Th H T O", "rows": ["5,462"], "hl": ["O"]}],
+    ["So write the digit in the ones column.", [{"k": "pv", "cols": "Th H T O", "rows": ["5,462"], "hl": ["O"]}, {"k": "eq", "rows": ["ones digit = ?"]}]]
+   ]
+  },
+  "fill": ["2"]
+ },
+ "pre-2": {
+  "goal": "We find: the digit sum of 801.",
+  "steps": [
+   "The digits are 8, 0 and 1.",
+   "8 + 0 = 8. Adding 0 changes nothing.",
+   "So 8 + 0 + 1 = 9."
+  ],
+  "why": "A digit sum adds the digits. It does not use their places.",
+  "say": [
+   "Add the digits.",
+   "8 plus 0 plus 1 is 9."
+  ],
+  "answer": "The digit sum of 801 is 9.",
+  "pic": {
+   "fp": "w3qc2m",
+   "see": [
+    ["Write 801 in the chart. Its digits are 8, 0 and 1.", {"k": "pv", "cols": "H T O", "rows": ["801"]}],
+    ["Draw 801 with counters. Each digit tells how many counters: 8, then 0, then 1.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "O": 1}]}],
+    ["So count all the counters. Write the digit sum.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "O": 1}]}, {"k": "eq", "rows": ["8 + 0 + 1 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: which number is divisible by 4, 92 or 74?",
+  "steps": [
+   "÷ 4 is halve and halve again. The half must be even.",
+   "Half of 92 = 46. 46 is even. Yes.",
+   "Half of 74 = 37. 37 is odd. No.",
+   "So 92 is divisible by 4. 74 is not."
+  ],
+  "why": "An even half can be halved again. That makes 4 equal parts.",
+  "say": [
+   "Halve it.",
+   "Is the half even?",
+   "Even half: divisible by 4."
+  ],
+  "answer": "Half of 92 is 46 and half of 74 is 37. 92 is divisible by 4. 74 is not.",
+  "pic": {
+   "fp": "1jufbzb",
+   "make": [
+    ["Make 92. Exchange 1 ten for 10 ones. Now you can share into 2.", {"k": "pv", "cols": "T O", "cnt": [{"T": 8, "O": 12}], "add": {"O": 10}}],
+    ["Halve it: put the counters in 2 equal rows. Count one row.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 6}, {"T": 4, "O": 6}]}],
+    ["Halve each row again. There are 4 equal rows and nothing is left.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 3}, {"T": 2, "O": 3}, {"T": 2, "O": 3}, {"T": 2, "O": 3}]}],
+    ["Make 74 in 2 equal rows. Can you halve 7 ones again?", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 7}, {"T": 3, "O": 7}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["÷ 4 means: halve, then halve again. An even half can be halved again.", {"k": "bar", "rows": [{"top": "÷ 4", "n": [4, 1, ""], "under": [[0, 1, "half"], [2, 3, "half"]]}]}],
+    ["Halve 92. Half of 80 is 40. Half of 12 is 6.", {"k": "bar", "rows": [{"lab": "92", "n": [2, 46, "40 + 6"]}]}],
+    ["Halve 74. Half of 60 is 30. Half of 14 is 7.", {"k": "bar", "rows": [{"lab": "92", "n": [2, 46, "40 + 6"]}, {"lab": "74", "n": [2, 37, "30 + 7", "g"]}]}],
+    ["So write each half. Is it even? Circle the number that is divisible by 4.", [{"k": "bar", "rows": [{"lab": "92", "n": [2, 46, "40 + 6"]}, {"lab": "74", "n": [2, 37, "30 + 7", "g"]}]}, {"k": "eq", "rows": ["40 + 6 = ?", "30 + 7 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is every even number divisible by 4?",
+  "steps": [
+   "“Every” means all even numbers. One that does not fit is enough for False.",
+   "Try an even number: 6.",
+   "6 ÷ 4 = 1 r 2. 6 is even, but 2 are left over.",
+   "So the sentence is not right. Circle False."
+  ],
+  "why": "One even number that is not divisible by 4 is enough to show it is false.",
+  "say": [
+   "6 is even.",
+   "6 ÷ 4 = 1 r 2.",
+   "It is false."
+  ],
+  "answer": "False. 6 is even, but 6 ÷ 4 = 1 r 2.",
+  "pic": {
+   "fp": "1jkzjq6",
+   "make": [
+    ["Take 8 counters. Make groups of 4. 8 is even, and nothing is left.", {"k": "grp", "n": 2, "each": 4, "as": "dot"}],
+    ["Take 6 counters. Make groups of 2. Nothing is left, and 6 is even.", {"k": "grp", "n": 3, "each": 2, "as": "dot"}],
+    ["Now make groups of 4 with the same 6 counters. Look at what is left over.", {"k": "grp", "n": 1, "each": 4, "as": "dot", "left": 2}]
+   ],
+   "see": [
+    ["Shade the even numbers to 20.", {"k": "sq100", "nums": true, "upto": 20, "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]}],
+    ["Ring the numbers divisible by 4.", {"k": "sq100", "nums": true, "upto": 20, "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20], "ring": [4, 8, 12, 16, 20]}],
+    ["Look at 6. It is shaded. One jump of 4, then only 2 are left.", {"k": "line", "lo": 0, "hi": 8, "step": 1, "ring": [6], "jumps": [[0, 4, "4"], [4, 6, "2 left"]]}],
+    ["So decide: does every shaded number have a ring? Circle True or False.", {"k": "sq100", "nums": true, "upto": 20, "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20], "ring": [4, 8, 12, 16, 20]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We decide: which numbers are divisible by 5?",
+  "steps": [
+   "Divisible by 5: the ones digit is 0 or 5.",
+   "35 ends in 5. Yes. 52 ends in 2. No.",
+   "70 ends in 0. Yes. 91 ends in 1. No.",
+   "125 ends in 5. Yes.",
+   "So circle 35, 70 and 125."
+  ],
+  "why": "Tens and hundreds always divide by 5. Only the ones need a test.",
+  "say": [
+   "Look at the ones digit.",
+   "0 or 5: divisible by 5."
+  ],
+  "answer": "35, 70 and 125 are divisible by 5.",
+  "pic": {
+   "fp": "10ake2x",
+   "make": [
+    ["Take 1 ten: 10 ones. It makes 2 rows of 5. Every ten divides by 5.", {"k": "arr", "r": 2, "c": 5}],
+    ["Make 52. The tens are fine. Look only at the 2 ones. Do they make a 5?", {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}], "hl": ["O"]}],
+    ["Make 125. The hundred and the tens are fine. Look at the 5 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 2, "O": 5}], "hl": ["O"]}],
+    ["Test 35, 70 and 91 the same way. Look only at the ones.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3, "O": 5}, {"T": 7}, {"T": 9, "O": 1}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Shade the multiples of 5. They are in 2 columns: the ones digit is 5 or 0.", {"k": "sq100", "nums": true, "upto": 100, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]}],
+    ["Ring 35, 52, 70 and 91. Which rings are on a shaded square?", {"k": "sq100", "nums": true, "upto": 100, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100], "ring": [35, 52, 70, 91]}],
+    ["125 is more than 100. Look at its ones digit.", {"k": "pv", "cols": "H T O", "rows": ["125"], "hl": ["O"], "ring": [[0, "O"]]}],
+    ["So circle every number with 0 or 5 in the ones.", {"k": "cards", "items": ["35", "52", "70", "91", "125"]}]
+   ]
+  },
+  "note": "The card's choice list runs together in the lesson text (35527091125). The numbers 35, 52, 70, 91, 125 are read from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We decide: which numbers are divisible by 2?",
+  "steps": [
+   "Divisible by 2: the ones digit is 0, 2, 4, 6 or 8.",
+   "46 ends in 6. Yes. 73 ends in 3. No.",
+   "108 ends in 8. Yes. 251 ends in 1. No.",
+   "990 ends in 0. Yes.",
+   "So circle 46, 108 and 990."
+  ],
+  "why": "Tens and hundreds always divide by 2. Only the ones need a test.",
+  "say": [
+   "Look at the ones digit.",
+   "Even ones digit: divisible by 2."
+  ],
+  "answer": "46, 108 and 990 are divisible by 2.",
+  "pic": {
+   "fp": "1xty8q1",
+   "make": [
+    ["Take 1 ten: 10 ones. It makes 2 equal rows. Every ten divides by 2.", {"k": "arr", "r": 2, "c": 5}],
+    ["Make 46. The tens are fine. Put the 6 ones in pairs. Is any one left?", {"k": "pv", "cols": "H T O", "cnt": [{"T": 4, "O": 6}], "hl": ["O"]}],
+    ["Make 73. Put the 3 ones in pairs. Is any one left?", {"k": "pv", "cols": "H T O", "cnt": [{"T": 7, "O": 3}], "hl": ["O"]}],
+    ["Test 108, 251 and 990 the same way. Look only at the ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "O": 8}, {"H": 2, "T": 5, "O": 1}, {"H": 9, "T": 9}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Shade the multiples of 2. The ones digit is 2, 4, 6, 8 or 0.", {"k": "sq100", "nums": true, "upto": 100, "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100]}],
+    ["Ring 46 and 73. Which ring is on a shaded square?", {"k": "sq100", "nums": true, "upto": 100, "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100], "ring": [46, 73]}],
+    ["108, 251 and 990 are more than 100. Look at the ones digits.", {"k": "pv", "cols": "H T O", "rows": ["108", "251", "990"], "hl": ["O"]}],
+    ["So circle every number with 0, 2, 4, 6 or 8 in the ones.", {"k": "cards", "items": ["46", "73", "108", "251", "990"]}]
+   ]
+  },
+  "note": "The card's choice list runs together in the lesson text (4673108251990). The numbers 46, 73, 108, 251, 990 are read from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We decide: which numbers are divisible by 6?",
+  "steps": [
+   "Divisible by 6: even, and the digit sum is in the 3s.",
+   "78: even, 7 + 8 = 15. Yes.",
+   "94: even, but 9 + 4 = 13. No.",
+   "111: odd. No.",
+   "126: even, 1 + 2 + 6 = 9. Yes.",
+   "So circle 78 and 126."
+  ],
+  "why": "6 = 2 × 3. The number must divide by 2 and by 3.",
+  "say": [
+   "Test 1: is it even?",
+   "Test 2: add the digits.",
+   "It must pass both tests."
+  ],
+  "answer": "78 and 126 are divisible by 6.",
+  "pic": {
+   "fp": "16fuyai",
+   "make": [
+    ["Make 1 group of 6: 2 rows of 3. A number divisible by 6 divides by 2 and by 3.", {"k": "arr", "r": 2, "c": 3}],
+    ["Make 78. The 8 ones make pairs: even. Count all the counters: 7 + 8 = 15, in the 3s.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 7, "O": 8}]}],
+    ["Make 94. The 4 ones make pairs: even. Count all the counters: 9 + 4 = 13. Is 13 in the 3s?", {"k": "pv", "cols": "H T O", "cnt": [{"T": 9, "O": 4}]}],
+    ["Make 111, then 126. Do both tests: pairs of ones, and the number of counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 1, "O": 1}, {"H": 1, "T": 2, "O": 6}]}]
+   ],
+   "see": [
+    ["6 = 2 × 3. We need 2 tests. Test 1: is the ones digit even?", {"k": "tab", "head": ["number", "even?", "digit sum", "in the 3s?"], "rows": [["78", "8, yes", "", ""], ["94", "4, yes", "", ""], ["111", "1, no", "", ""], ["126", "6, yes", "", ""]], "hc": [1]}],
+    ["Test 2: add the digits.", {"k": "tab", "head": ["number", "even?", "digit sum", "in the 3s?"], "rows": [["78", "8, yes", "7 + 8 = 15", ""], ["94", "4, yes", "9 + 4 = 13", ""], ["111", "1, no", "1 + 1 + 1 = 3", ""], ["126", "6, yes", "1 + 2 + 6 = 9", ""]], "hc": [2]}],
+    ["Is each digit sum in the 3 times table?", {"k": "tab", "head": ["number", "even?", "digit sum", "in the 3s?"], "rows": [["78", "8, yes", "7 + 8 = 15", "yes"], ["94", "4, yes", "9 + 4 = 13", "no"], ["111", "1, no", "1 + 1 + 1 = 3", "yes"], ["126", "6, yes", "1 + 2 + 6 = 9", "yes"]], "hc": [3]}],
+    ["So circle every number with yes in both tests.", {"k": "cards", "items": ["78", "94", "111", "126"]}]
+   ]
+  },
+  "note": "The card's choice list runs together in the lesson text (7894111126). The numbers 78, 94, 111, 126 are read from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We decide: is every number divisible by 5 also divisible by 10?",
+  "steps": [
+   "“Every” means all of them. One number that does not fit is enough for No.",
+   "Try a number that ends in 5: 15.",
+   "15 ÷ 5 = 3. Nothing is left.",
+   "15 ÷ 10 = 1 r 5. 5 are left over.",
+   "So Dana is not right. Circle No."
+  ],
+  "why": "Numbers that end in 5 divide by 5, but not by 10.",
+  "say": [
+   "15 divides by 5.",
+   "15 does not divide by 10."
+  ],
+  "answer": "No. 15 is divisible by 5 but not by 10.",
+  "pic": {
+   "fp": "wx2184",
+   "make": [
+    ["Take 20 counters. Groups of 5 work, and groups of 10 work too.", {"k": "grp", "n": 2, "each": 10, "as": "dot"}],
+    ["Take 15 counters. Make groups of 5. Nothing is left.", {"k": "grp", "n": 3, "each": 5, "as": "dot"}],
+    ["Now make groups of 10 with the same 15 counters. Look at what is left over.", {"k": "grp", "n": 1, "each": 10, "as": "dot", "left": 5}]
+   ],
+   "see": [
+    ["Shade the numbers divisible by 5.", {"k": "sq100", "nums": true, "upto": 50, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]}],
+    ["Ring the numbers divisible by 10.", {"k": "sq100", "nums": true, "upto": 50, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50], "ring": [10, 20, 30, 40, 50]}],
+    ["Look at 15. It is shaded. One jump of 10, then only 5 are left.", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 5, "ring": [15], "jumps": [[0, 10, "10"], [10, 15, "5 left"]]}],
+    ["So decide: does every shaded number have a ring? Circle Yes or No.", {"k": "sq100", "nums": true, "upto": 50, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50], "ring": [10, 20, 30, 40, 50]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the box sizes that leave no books over.",
+  "steps": [
+   "Ones digit 5 is odd. Boxes of 2: no.",
+   "Ones digit 5. Boxes of 5: yes. Boxes of 10: no.",
+   "Digit sum: 3 + 1 + 5 = 9.",
+   "9 is in the 3s and in the 9s. Boxes of 3 and 9: yes.",
+   "So circle 3, 5 and 9."
+  ],
+  "why": "No books are left over when 315 is divisible by the box size.",
+  "say": [
+   "Look at the ones digit.",
+   "Then add the digits."
+  ],
+  "answer": "Boxes of 3, 5 and 9 leave no books over.",
+  "pic": {
+   "fp": "ekvdxl",
+   "make": [
+    ["Make 315 with counters. Look at the 5 ones first.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 1, "O": 5}], "hl": ["O"]}],
+    ["Put the 5 ones in pairs, for boxes of 2. Look at what is left over.", {"k": "grp", "n": 2, "each": 2, "as": "dot", "left": 1}],
+    ["A hundred is 99 and 1 more. A ten is 9 and 1 more. Take out the 99s and the 9.", {"k": "tab", "rows": [["3 hundreds", "99 + 99 + 99", "3 left"], ["1 ten", "9", "1 left"], ["5 ones", "", "5 left"]], "head": ["counters", "take out", "left"]}],
+    ["Put the ones that are left in rows of 3. Can you make groups of 3? Of 9?", {"k": "arr", "r": 3, "c": 3}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 315 and the box sizes.", {"k": "story", "nums": ["315 books", "2", "3", "5", "9", "10"], "q": "Which sizes leave no books over?"}],
+    ["Boxes of 2, 5 and 10: look at the ones digit. It is 5.", {"k": "pv", "cols": "H T O", "rows": ["315"], "hl": ["O"], "ring": [[0, "O"]]}],
+    ["Boxes of 3 and 9: take out the 99s and the orange 9. The green part is 3 + 1 + 5.", [{"k": "bar", "rows": [{"top": "315", "parts": [[99, "99"], [99, "99"], [99, "99"], [9, "9"], [9, "9", "g"]]}]}, {"k": "eq", "rows": ["left to test: 3 + 1 + 5 = 9"]}]],
+    ["Put the rules in a table. Compare each rule with 315.", {"k": "tab", "head": ["box of", "look for", "315 has"], "rows": [["2", "even ones digit", "ones digit 5"], ["5", "ones digit 0 or 5", "ones digit 5"], ["10", "ones digit 0", "ones digit 5"], ["3", "digit sum in the 3s", "digit sum 9"], ["9", "digit sum in the 9s", "digit sum 9"]]}],
+    ["So circle each box size where 315 fits the rule.", {"k": "cards", "items": ["2", "3", "5", "9", "10"]}]
+   ]
+  },
+  "note": "The card's choice list runs together in the lesson text (235910). The sizes 2, 3, 5, 9, 10 are in the question."
+ },
+ "ido-0": {
+  "goal": "We find: the ones digits of multiples of 10 and of 5.",
+  "steps": [
+   "Multiples of 10: 10, 20, 30.",
+   "They all end in the same digit.",
+   "Multiples of 5: 5, 10, 15, 20, 25, 30.",
+   "They end in one of 2 digits.",
+   "So for ÷ 10 the ones digit is 0. For ÷ 5 it is 0 or 5."
+  ],
+  "why": "Every ten is 2 fives. So only the ones tell us about ÷ 5.",
+  "say": [
+   "Multiples of 10 end in 0.",
+   "Fives end in 0 or 5.",
+   "I look at the ones digit."
+  ],
+  "answer": "÷ 10: the ones digit is 0. ÷ 5: the ones digit is 0 or 5.",
+  "pic": {
+   "fp": "jcym1h",
+   "make": [
+    ["Make 20 with cubes: 2 tens. Break each ten into groups of 5. Do any cubes stay?", {"k": "grp", "n": 4, "each": 5, "as": "cube", "names": "5"}],
+    ["Make 15: 1 ten and 5 ones. Make groups of 5. Do any cubes stay?", {"k": "grp", "n": 3, "each": 5, "as": "cube", "names": "5"}],
+    ["Make 17: 1 ten and 7 ones. Make groups of 5. Do any cubes stay?", {"k": "grp", "n": 3, "each": 5, "as": "cube", "names": "5", "left": 2}],
+    ["The tens always make fives. Look only at the ones. When do no cubes stay?", {"k": "pv", "cols": "T O", "cnt": [{"T": 1, "O": 5}, {"T": 1, "O": 7}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Look at the shaded numbers: 10, 20, 30. They are multiples of 10.", {"k": "own", "marks": []}],
+    ["Look at the last digit of 10, 20 and 30. What is the same?", {"k": "own", "marks": [["line", 423, 38, 433, 38, "r"], ["line", 423, 82, 433, 82, "r"], ["line", 423, 126, 433, 126, "r"], ["arrow", 470, 70, 448, 70, "r"]], "crop": [0, 0, 480, 140]}],
+    ["Look at the ringed numbers. They are multiples of 5. Read them in order.", {"k": "own", "marks": [["path", "M180,2 H224 V138 H180 Z", "p"], ["path", "M400,2 H444 V138 H400 Z", "p"]]}],
+    ["Look at the last digit of each ringed number. Which 2 digits do you see?", {"k": "own", "marks": [["line", 196, 38, 208, 38, "r"], ["line", 203, 82, 213, 82, "r"], ["line", 203, 126, 213, 126, "r"], ["line", 423, 38, 433, 38, "r"], ["line", 423, 82, 433, 82, "r"], ["line", 423, 126, 433, 126, "r"]]}],
+    ["So write the ones digits for ÷ 10 and for ÷ 5.", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["÷ 10:  ones digit ?", "÷ 5:  ones digit ? or ?"], "size": 30}]]
+   ]
+  },
+  "fill": ["0", "0", "5"]
+ },
+ "ido-1": {
+  "goal": "We decide: is 513 divisible by 3? Is it divisible by 9?",
+  "steps": [
+   "Add the digits: 5 + 1 + 3 = 9.",
+   "9 ÷ 3 = 3. The digit sum is divisible by 3.",
+   "9 ÷ 9 = 1. The digit sum is divisible by 9.",
+   "So 513 is divisible by 3 and by 9."
+  ],
+  "why": "Take the nines out of 513. The digit sum is what stays. It tells us about ÷ 3 and ÷ 9.",
+  "say": [
+   "The digit sum is 9.",
+   "9 is divisible by 3.",
+   "9 is divisible by 9."
+  ],
+  "answer": "513 is divisible by 3 and by 9.",
+  "pic": {
+   "fp": "14mhjv6",
+   "make": [
+    ["Make 513 with counters: 5 hundreds, 1 ten, 3 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 1, "O": 3}]}],
+    ["1 hundred is 99 and 1. 1 ten is 9 and 1. Take the nines away. 1 stays.", {"k": "tab", "head": ["1 counter", "take away", "stays"], "rows": [["100", "99", "1"], ["10", "9", "1"]]}],
+    ["1 stays from each counter. How many stay? 5 + 1 + 3 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 1, "O": 3}]}, {"k": "eq", "rows": ["5 + 1 + 3 = ?"]}]],
+    ["9 counters stay. Can you make groups of 9? Can you make groups of 3?", {"k": "arr", "r": 1, "c": 9, "as": "dot"}]
+   ],
+   "see": [
+    ["Look at the digits of 513. Add them. 5 + 1 + 3 = ?", {"k": "own", "marks": [["t", 267.4, 48.2, "?", "r", 34]]}],
+    ["5 + 1 + 3 = 9. Write 9 in the box. This is the digit sum.", {"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]]}],
+    ["Is 9 divisible by 3? Start jumps of 3. Do they land on 9?", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9]}]],
+    ["Is 9 divisible by 9? Look at the nines: 0, 9, 18. Is 9 there?", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 9, "pts": [[9, "digit sum", "r"]]}]],
+    ["So write yes or no for ÷ 3 and for ÷ 9.", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "tab", "head": ["Number", "÷ 3?", "÷ 9?"], "rows": [["513", "?", "?"]], "first": true}]]
+   ]
+  },
+  "fill": [null, null, "Yes", "Yes"]
+ },
+ "ido-2": {
+  "goal": "We decide: is 84 divisible by 6?",
+  "steps": [
+   "The ones digit is 4. 84 is even.",
+   "Add the digits: 8 + 4 = 12.",
+   "12 ÷ 3 = 4. 84 is divisible by 3.",
+   "So both rules work. 84 is divisible by 6."
+  ],
+  "why": "6 = 2 × 3. A number that is divisible by 2 and by 3 is divisible by 6.",
+  "say": [
+   "84 is even.",
+   "The digit sum is 12.",
+   "Both rules work."
+  ],
+  "answer": "84 is even and divisible by 3, so 84 is divisible by 6.",
+  "pic": {
+   "fp": "13rmuoh",
+   "make": [
+    ["Make 84 with cubes: 8 tens and 4 ones. Share into 2 equal groups. Do any cubes stay?", {"k": "gk", "p": [["row", ["b10", 0, 4, 2], {"gap": 60}], ["row", ["b10", 0, 4, 2], {"gap": 60}]]}],
+    ["Now take 84 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 28, "as": "dot", "side": "3 rows"}],
+    ["Now try 6 equal rows. Put 14 in the first row. Keep going. Do they fit?", {"k": "arr", "r": 6, "c": 14, "as": "dot", "on": 14, "side": "6 rows"}]
+   ],
+   "see": [
+    ["Look at the rules. For ÷ 6 we need 2 rules: ÷ 2 and ÷ 3.", {"k": "own", "marks": [["path", "M4,124 H544 V184 H4 Z", "r"]]}],
+    ["Rule 1: look at the ones digit of 84. Is it even?", [{"k": "own", "marks": [["path", "M4,4 H544 V64 H4 Z", "r"]], "h": 150}, {"k": "pv", "cols": "T O", "rows": ["84"], "hl": ["O"]}]],
+    ["Rule 2: add the digits of 84. 8 + 4 = ?", [{"k": "own", "marks": [["path", "M4,64 H544 V124 H4 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["8 + 4 = ?"]}]],
+    ["8 + 4 = 12. Write 12.", [{"k": "own", "marks": [["path", "M4,64 H544 V124 H4 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["8 + 4 = 12"]}]],
+    ["Is 12 divisible by 3? Start jumps of 3. Do they land on 12?", [{"k": "own", "marks": [["path", "M4,64 H544 V124 H4 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12]}]],
+    ["So write yes or no for each rule. ÷ 6 is yes only when both are yes.", [{"k": "own", "marks": [["path", "M4,124 H544 V184 H4 Z", "r"]], "h": 150}, {"k": "tab", "head": ["Number", "Even?", "÷ 3?", "÷ 6?"], "rows": [["84", "?", "?", "?"]], "first": true}]]
+   ]
+  },
+  "fill": [null, null, null, "Yes", "Yes", "Yes"]
+ },
+ "wedo-0": {
+  "goal": "We decide: which numbers are divisible by 9?",
+  "steps": [
+   "63: 6 + 3 = 9.",
+   "9 is divisible by 9. 63: yes.",
+   "57: 5 + 7 = 12.",
+   "12 is not divisible by 9. 57: no.",
+   "So 63 is divisible by 9. 57 is not divisible by 9."
+  ],
+  "why": "Take the nines out. The digit sum is what stays. When it makes full groups of 9, the number does too.",
+  "say": [
+   "The digit sum is 9: yes.",
+   "The digit sum is 12: no.",
+   "12 is not a multiple of 9."
+  ],
+  "answer": "63 is divisible by 9. 57 is not divisible by 9.",
+  "pic": {
+   "fp": "oun89h",
+   "make": [
+    ["Make 63 with counters: 6 tens and 3 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 3}]}],
+    ["1 ten is 9 and 1. Take the nines away. How many stay? 6 + 3 = ?", [{"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 3}]}, {"k": "tab", "head": ["1 counter", "take away", "stays"], "rows": [["10", "9", "1"]]}]],
+    ["6 + 3 = 9. 9 counters stay. Do they make a full group of 9?", {"k": "arr", "r": 1, "c": 9, "as": "dot"}],
+    ["Now make 57. Take the nines away. How many stay? 5 + 7 = ?", [{"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 7}]}, {"k": "tab", "head": ["1 counter", "take away", "stays"], "rows": [["10", "9", "1"]]}]],
+    ["5 + 7 = 12. 12 counters stay. Make a group of 9. Do any stay?", {"k": "arr", "r": 1, "c": 12, "as": "dot", "cuts": [9]}]
+   ],
+   "see": [
+    ["Look at 63. Add the digits. 6 + 3 = ?", {"k": "own", "marks": [["path", "M2,8 H206 V78 H2 Z", "y"], ["t", 178, 46, "?", "r", 30]]}],
+    ["6 + 3 = 9. Is 9 in the nines: 9, 18?", [{"k": "own", "marks": [["path", "M2,8 H206 V78 H2 Z", "y"], ["t", 178, 46, "9", "b", 30]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 9, "pts": [[9, "digit sum", "r"]]}]],
+    ["Look at 57. Add the digits. 5 + 7 = ?", {"k": "own", "marks": [["path", "M252,8 H456 V78 H252 Z", "y"], ["t", 178, 46, "9", "b", 30], ["t", 428, 46, "?", "r", 30]]}],
+    ["5 + 7 = 12. Is 12 in the nines: 9, 18?", [{"k": "own", "marks": [["path", "M252,8 H456 V78 H252 Z", "y"], ["t", 178, 46, "9", "b", 30], ["t", 428, 46, "12", "b", 30]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 9, "pts": [[12, "digit sum", "r"]]}]],
+    ["So write yes or no for 63 and for 57.", [{"k": "own", "marks": [["t", 178, 46, "9", "b", 30], ["t", 428, 46, "12", "b", 30]], "h": 130}, {"k": "tab", "head": ["Number", "÷ 9?"], "rows": [["63", "?"], ["57", "?"]], "first": true}]]
+   ]
+  },
+  "fill": [null, "Yes", "No"]
+ },
+ "wedo-3": {
+  "goal": "We decide: which boxes get a tick for 36 and 93?",
+  "steps": [
+   "36: 3 + 6 = 9. 9 is divisible by 3. Tick ÷ 3.",
+   "93: 9 + 3 = 12. 12 is divisible by 3. Tick ÷ 3.",
+   "36 ÷ 4 = 9. Tick ÷ 4 for 36.",
+   "93 ÷ 4 = 23 r 1. 93 gets no tick for ÷ 4.",
+   "÷ 12 needs both ÷ 3 and ÷ 4.",
+   "So 36 gets 3 ticks: ÷ 3, ÷ 4, ÷ 12. 93 gets 1 tick: ÷ 3."
+  ],
+  "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
+  "say": [
+   "Digit sum for ÷ 3.",
+   "4 equal parts for ÷ 4.",
+   "÷ 12 needs both."
+  ],
+  "answer": "36: ÷ 3, ÷ 4 and ÷ 12. 93: only ÷ 3.",
+  "pic": {
+   "fp": "2v5g0l",
+   "make": [
+    ["Take 36 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 12, "as": "dot", "side": "3 rows"}],
+    ["Now make 4 equal rows with the 36 counters. Do any stay?", {"k": "arr", "r": 4, "c": 9, "as": "dot", "side": "4 rows"}],
+    ["Now start 12 equal groups with the 36 counters. Put 3 in each. Do they fit?", {"k": "grp", "n": 12, "each": 3, "done": 4}],
+    ["Take 93 counters. Make 3 equal rows. Do any stay?", {"k": "arr", "r": 3, "c": 31, "as": "dot", "side": "3 rows"}],
+    ["Now make 4 equal rows with the 93 counters. Do any stay? Look below the rows.", [{"k": "arr", "r": 4, "c": 23, "as": "dot", "side": "4 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]]
+   ],
+   "see": [
+    ["Look at the table. We test 36 and 93 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}],
+    ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"]}]],
+    ["The digit sums are 9 and 12. Do jumps of 3 land on 9? On 12?", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9, 12]}]],
+    ["÷ 4: try to share 36 and 93 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "?"]}, {"lab": "93", "n": [4, 23.25, "?"]}]}]],
+    ["36 makes 4 parts of 9. 93 makes 4 parts of 23, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]],
+    ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}],
+    ["So put a tick in each box that works.", {"k": "own", "marks": []}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"]}],
+    [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9, 12]}],
+    [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}],
+    [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}],
+    {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]},
+    {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: is 7,425 divisible by 3, by 9 and by 5?",
+  "steps": [
+   "Add the digits: 7 + 4 + 2 + 5 = 18.",
+   "18 ÷ 3 = 6. ÷ 3: yes.",
+   "18 ÷ 9 = 2. ÷ 9: yes.",
+   "The ones digit is 5. ÷ 5: yes.",
+   "So 7,425 is divisible by 3, by 9 and by 5."
+  ],
+  "why": "The digit sum tests ÷ 3 and ÷ 9. The ones digit tests ÷ 5.",
+  "say": [
+   "The digit sum is 18.",
+   "18 is divisible by 3 and 9.",
+   "It ends in 5."
+  ],
+  "answer": "7,425 is divisible by 3, by 9 and by 5.",
+  "pic": {
+   "fp": "gybul6",
+   "make": [
+    ["Make 7,425 with counters: 7 thousands, 4 hundreds, 2 tens, 5 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 4, "T": 2, "O": 5}]}],
+    ["1,000 is 999 and 1. Take the nines away. 1 stays from each counter.", {"k": "tab", "head": ["1 counter", "take away", "stays"], "rows": [["1,000", "999", "1"], ["100", "99", "1"], ["10", "9", "1"]]}],
+    ["How many counters stay? 7 + 4 + 2 + 5 = ?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 4, "T": 2, "O": 5}]}, {"k": "eq", "rows": ["7 + 4 + 2 + 5 = ?"]}]],
+    ["18 counters stay. Here is 1 row of 9. Can you finish the next row? Then try rows of 3.", {"k": "arr", "r": 2, "c": 9, "as": "dot", "on": 9}],
+    ["For ÷ 5, look at the ones counters. Do they make a group of 5?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 4, "T": 2, "O": 5}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Look at the digits of 7,425. Add them. 7 + 4 + 2 + 5 = ?", {"k": "own", "marks": [["t", 313.6, 40.4, "?", "r", 28]]}],
+    ["7 + 4 + 2 + 5 = 18. Write 18 in the box.", {"k": "own", "marks": [["t", 313.6, 40.4, "18", "b", 28]]}],
+    ["Is 18 divisible by 3? Start jumps of 3. Do they land on 18?", [{"k": "own", "marks": [["t", 313.6, 40.4, "18", "b", 28]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [18]}]],
+    ["Is 18 divisible by 9? Start jumps of 9. Do they land on 18?", [{"k": "own", "marks": [["t", 313.6, 40.4, "18", "b", 28]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 9, "jumps": [[0, 9, "9"]], "ring": [18]}]],
+    ["Multiples of 5 end in 0 or 5. Look at the ones digit of 7,425.", [{"k": "own", "marks": [["ring", 213, 20, 36, 44], ["t", 313.6, 40.4, "18", "b", 28]], "h": 130}, {"k": "pv", "cols": "Th H T O", "rows": ["7,425"], "hl": ["O"]}]],
+    ["So write yes or no for ÷ 3, ÷ 9 and ÷ 5.", [{"k": "own", "marks": [["t", 313.6, 40.4, "18", "b", 28]], "h": 130}, {"k": "tab", "head": ["Number", "÷ 3?", "÷ 9?", "÷ 5?"], "rows": [["7,425", "?", "?", "?"]], "first": true}]]
+   ]
+  },
+  "fill": [null, null, null, "Yes", "Yes", "Yes"]
+ },
+ "youdo-2": {
+  "goal": "We decide: is 261 divisible by 9, and why?",
+  "steps": [
+   "Add the digits: 2 + 6 + 1 = 9.",
+   "9 ÷ 9 = 1. The digit sum is divisible by 9.",
+   "9 × 9 = 81. 81 ends in 1 and is odd. This shows b and c are wrong.",
+   "So circle a. 261 is divisible by 9."
+  ],
+  "why": "To test for 9 we use the digit sum. The last digit does not tell us.",
+  "say": [
+   "The digit sum is 9.",
+   "9 is divisible by 9.",
+   "I circle a."
+  ],
+  "answer": "a) Yes, 261 is divisible by 9. The digit sum is 9.",
+  "pic": {
+   "fp": "q15boy",
+   "make": [
+    ["Make 261 with counters: 2 hundreds, 6 tens, 1 one.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 6, "O": 1}]}],
+    ["1 hundred is 99 and 1. 1 ten is 9 and 1. Take the nines away. 1 stays.", {"k": "tab", "head": ["1 counter", "take away", "stays"], "rows": [["100", "99", "1"], ["10", "9", "1"]]}],
+    ["1 stays from each counter. How many stay? 2 + 6 + 1 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 6, "O": 1}]}, {"k": "eq", "rows": ["2 + 6 + 1 = ?"]}]],
+    ["2 + 6 + 1 = 9. 9 counters stay. Do they make a full group of 9?", {"k": "arr", "r": 1, "c": 9, "as": "dot"}]
+   ],
+   "see": [
+    ["Look at the digits of 261. Add them. 2 + 6 + 1 = ?", {"k": "own", "marks": [["t", 251, 46, "?", "r", 32]]}],
+    ["2 + 6 + 1 = 9. Is 9 in the nines: 9, 18?", [{"k": "own", "marks": [["t", 251, 46, "9", "b", 32]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 9, "pts": [[9, "digit sum", "r"]]}]],
+    ["Now test b and c. Look at 9 × 9. Does it end in 1? Is it odd?", [{"k": "cards", "items": [["b", "it ends in 1"], ["c", "it is odd"]], "now": [0, 1]}, {"k": "eq", "rows": ["9 × 9 = ?"]}]],
+    ["9 × 9 = 81. It ends in 1 and it is odd, but it is divisible by 9.", [{"k": "cards", "items": [["b", "it ends in 1"], ["c", "it is odd"]], "now": [0, 1]}, {"k": "eq", "rows": ["9 × 9 = 81"]}]],
+    ["So circle a, b or c.", [{"k": "own", "marks": [["t", 251, 46, "9", "b", 32]], "h": 130}, {"k": "cards", "items": ["a) Yes, the digit sum is 9", "b) No, it ends in 1", "c) No, it is odd"], "w": 1}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which boxes get a tick for 84, 156 and 448?",
+  "steps": [
+   "The digit sums are 12, 12 and 16.",
+   "12 ÷ 3 = 4. 84 and 156 get a tick for ÷ 3.",
+   "16 ÷ 3 = 5 r 1. 448 gets no tick for ÷ 3.",
+   "Halve two times: 84, 42, 21. 156, 78, 39. 448, 224, 112.",
+   "No halves are left over. All 3 numbers get a tick for ÷ 4.",
+   "So 84 and 156 get 3 ticks: ÷ 3, ÷ 4, ÷ 12. 448 gets 1 tick: ÷ 4."
+  ],
+  "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
+  "say": [
+   "Digit sum for ÷ 3.",
+   "Halve two times for ÷ 4.",
+   "÷ 12 needs both."
+  ],
+  "answer": "84: ÷ 3, ÷ 4 and ÷ 12. 156: ÷ 3, ÷ 4 and ÷ 12. 448: only ÷ 4.",
+  "pic": {
+   "fp": "2v5g0l",
+   "make": [
+    ["Test ÷ 3. Make 448 with counters. Add the digits: 4 + 4 + 8 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 4, "O": 8}]}, {"k": "eq", "rows": ["4 + 4 + 8 = ?"]}]],
+    ["The digit sum is 16. Take 16 counters. Make 3 equal rows. Do any stay?", [{"k": "arr", "r": 3, "c": 5, "as": "dot", "side": "3 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]],
+    ["Test ÷ 4. Make 84 with cubes. Halve it: 2 equal groups. How many in each?", {"k": "gk", "p": [["row", ["b10", 0, 4, 2], {"gap": 40}], ["row", ["b10", 0, 4, 2], {"gap": 40}]]}],
+    ["42 in each group. Halve each group again. Are the 4 groups equal?", {"k": "gk", "p": [["row", ["b10", 0, 2, 1], ["b10", 0, 2, 1]], ["row", ["b10", 0, 2, 1], ["b10", 0, 2, 1]]]}],
+    ["Now test all 3 numbers in the same 2 ways. ÷ 12 needs both.", {"k": "own", "marks": []}]
+   ],
+   "see": [
+    ["Look at the table. We test 84, 156 and 448 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}],
+    ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V204 H134 Z", "r"]], "h": 160}, {"k": "eq", "rows": ["84:  8 + 4 = ?", "156:  1 + 5 + 6 = ?", "448:  4 + 4 + 8 = ?"], "size": 28}]],
+    ["The digit sums are 12, 12 and 16. Do jumps of 3 land on 12? On 16?", [{"k": "own", "marks": [["path", "M134,54 H230 V204 H134 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}]],
+    ["÷ 4: halve each number. Then halve again.", [{"k": "own", "marks": [["path", "M230,54 H326 V204 H230 Z", "r"]], "h": 160}, {"k": "tab", "head": ["Number", "half", "half again"], "rows": [["84", "?", "?"], ["156", "?", "?"], ["448", "?", "?"]], "first": true}]],
+    ["Look at the halves. Is every number a whole number?", [{"k": "own", "marks": [["path", "M230,54 H326 V204 H230 Z", "r"]], "h": 160}, {"k": "tab", "head": ["Number", "half", "half again"], "rows": [["84", "42", "21"], ["156", "78", "39"], ["448", "224", "112"]], "first": true}]],
+    ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V204 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"], ["arrow", 150, 194, 320, 194, "p"]]}],
+    ["So put a tick in each box that works.", {"k": "own", "marks": []}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M134,54 H230 V204 H134 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "own", "marks": [["path", "M134,54 H230 V204 H134 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "own", "marks": [["path", "M134,54 H230 V204 H134 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "own", "marks": [["path", "M230,54 H326 V204 H230 Z", "r"]], "h": 160}, {"k": "tab", "head": ["Number", "half", "half again"], "rows": [["84", "?", "?"], ["156", "?", "?"], ["448", "?", "?"]], "first": true}],
+    [{"k": "own", "marks": [["path", "M230,54 H326 V204 H230 Z", "r"]], "h": 160}, {"k": "tab", "head": ["Number", "half", "half again"], "rows": [["84", "42", "21"], ["156", "78", "39"], ["448", "224", "112"]], "first": true}],
+    {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"], ["path", "M265,130 l9,10 l18,-22", "b"], ["path", "M361,130 l9,10 l18,-22", "b"], ["path", "M265,180 l9,10 l18,-22", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: is 702 divisible by 3, 6 and 9?",
+  "steps": [
+   "Add the digits of 702: 7 + 0 + 2 = 9.",
+   "÷ 3 and ÷ 9: look at the digit sum. Is 9 in the 3 times table? Is 9 in the 9 times table?",
+   "÷ 6: the number must be even, and ÷ 3 must work. 702 ends in 2.",
+   "So ÷ 3 Yes, ÷ 6 Yes, ÷ 9 Yes: the digit sum is 9 and 702 is even."
+  ],
+  "why": "The digit sum 9 is in the 3 and 9 times tables. 702 is even too, so ÷ 6 works.",
+  "say": [
+   "7 + 0 + 2 = 9.",
+   "702 is even.",
+   "Yes for 3, 6 and 9."
+  ],
+  "answer": "÷ 3 Yes, ÷ 6 Yes, ÷ 9 Yes. The digit sum is 9 and 702 is even.",
+  "keep": [{"k": "eq", "rows": ["7 + 0 + 2 = 9"], "size": 36}, [{"k": "eq", "rows": ["7 + 0 + 2 = 9"], "size": 36}, {"k": "tab", "head": ["rule", "702", "works?"], "rows": [["÷ 3: digit sum in the 3s", "9", "?"], ["÷ 9: digit sum in the 9s", "9", "?"]]}], [{"k": "eq", "rows": ["7 + 0 + 2 = 9"], "size": 36}, {"k": "tab", "head": ["rule", "702", "works?"], "rows": [["÷ 3: digit sum in the 3s", "9", "?"], ["÷ 9: digit sum in the 9s", "9", "?"], ["÷ 6: even, and ÷ 3", "ends in 2", "?"]]}], {"k": "tab", "head": ["rule", "702", "works?"], "rows": [["÷ 3: digit sum in the 3s", "9", "Yes"], ["÷ 9: digit sum in the 9s", "9", "Yes"], ["÷ 6: even, and ÷ 3", "ends in 2", "Yes"]]}]
+ },
+ "exit-1": {
+  "goal": "We decide: is every number ending in 4 divisible by 4?",
+  "steps": [
+   "Read the choices: True, False.",
+   "Test a number that ends in 4: 14.",
+   "Make groups of 4: 14 ÷ 4 = 3 r 2. 2 are left over.",
+   "So circle False. 14 ends in 4, but it is not divisible by 4."
+  ],
+  "why": "One number that does not work is enough. 14 does not work.",
+  "say": [
+   "Test 14.",
+   "14 ÷ 4 = 3 r 2.",
+   "It is False."
+  ],
+  "answer": "False. 14 ends in 4, but 14 ÷ 4 = 3 r 2.",
+  "pic": {
+   "fp": "98mfvz",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 4}]]}, [{"k": "gk", "p": [["cu", [[14, "r"]], {"per": 11}]]}, {"k": "gk", "p": [["eq", "14 ends in 4", 36]]}], [{"k": "grp", "n": 3, "each": 4, "left": 2, "as": "dot"}, {"k": "eq", "rows": ["14 ÷ 4 = 3 r 2"], "size": 36}], [{"k": "grp", "n": 3, "each": 4, "left": 2, "as": "dot"}, {"k": "eq", "rows": ["14 ÷ 4 = 3 r 2"], "size": 36}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: is every number divisible by 3 also divisible by 6?",
+  "steps": [
+   "“Every” means all the numbers divisible by 3. One that does not fit is enough for False.",
+   "Try a number divisible by 3: 9.",
+   "9 ÷ 6 = 1 r 3. 9 is divisible by 3, but 3 are left over.",
+   "So the sentence is not right. Circle False."
+  ],
+  "why": "One number divisible by 3 that is not divisible by 6 is enough to show it is false.",
+  "say": [
+   "9 is divisible by 3.",
+   "9 ÷ 6 = 1 r 3.",
+   "It is false."
+  ],
+  "answer": "False. 9 is divisible by 3, but 9 ÷ 6 = 1 r 3.",
+  "pic": {"fp": "1mbdjpc", "make": [["Take 12 counters. Make groups of 6. 12 is divisible by 3, and nothing is left.", {"k": "grp", "n": 2, "each": 6, "as": "dot"}], ["Take 9 counters. Make groups of 3. Nothing is left, so 9 is divisible by 3.", {"k": "grp", "n": 3, "each": 3, "as": "dot"}], ["Now make groups of 6 with the same 9 counters. Look at what is left over.", {"k": "grp", "n": 1, "each": 6, "as": "dot", "left": 3}]], "see": [["Shade the numbers divisible by 3 to 20.", {"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18]}], ["Ring the numbers divisible by 6.", {"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18], "ring": [6, 12, 18]}], ["Look at 9. It is shaded. One jump of 6, then only 3 are left.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "ring": [9], "jumps": [[0, 6, "6"], [6, 9, "3 left"]]}], ["So decide: does every shaded number have a ring? Circle True or False.", {"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18], "ring": [6, 12, 18]}]], "write": [{"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18], "ring": [6, 12, 18]}, {"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18], "ring": [6, 12, 18]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "ring": [9], "jumps": [[0, 6, "6"], [6, 9, "3 left"]]}, [{"k": "line", "lo": 0, "hi": 12, "step": 1, "ring": [9], "jumps": [[0, 6, "6"], [6, 9, "3 left"]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]},
+  "ask": "Is it true or false? Circle. // Every number divisible by 3 is divisible by 6. {True|*False}"
+ },
+ "youdo-9": {
+  "goal": "We decide: which boxes get a tick for 48 and 69?",
+  "steps": [
+   "48: 4 + 8 = 12. 12 is divisible by 3. Tick ÷ 3.",
+   "69: 6 + 9 = 15. 15 is divisible by 3. Tick ÷ 3.",
+   "48 ÷ 4 = 12. Tick ÷ 4 for 48.",
+   "69 ÷ 4 = 17 r 1. 69 gets no tick for ÷ 4.",
+   "÷ 12 needs both ÷ 3 and ÷ 4.",
+   "So 48 gets 3 ticks: ÷ 3, ÷ 4, ÷ 12. 69 gets 1 tick: ÷ 3."
+  ],
+  "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
+  "say": [
+   "Digit sum for ÷ 3.",
+   "4 equal parts for ÷ 4.",
+   "÷ 12 needs both."
+  ],
+  "answer": "48: ÷ 3, ÷ 4 and ÷ 12. 69: only ÷ 3.",
+  "pic": {"fp": "2v5g0l", "make": [["Take 48 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 16, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 48 counters. Do any stay?", {"k": "arr", "r": 4, "c": 12, "as": "dot", "side": "4 rows"}], ["Now start 12 equal groups with the 48 counters. Put 4 in each. Do they fit?", {"k": "grp", "n": 12, "each": 4, "done": 4}], ["Take 69 counters. Make 3 equal rows. Do any stay?", {"k": "arr", "r": 3, "c": 23, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 69 counters. Do any stay? Look below the rows.", [{"k": "arr", "r": 4, "c": 17, "as": "dot", "side": "4 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]]], "see": [["Look at the table. We test 48 and 69 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}], ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}]], ["The digit sums are 12 and 15. Do jumps of 3 land on 12? On 15?", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}]], ["÷ 4: try to share 48 and 69 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "?"]}, {"lab": "69", "n": [4, 17.25, "?"]}]}]], ["48 makes 4 parts of 12. 69 makes 4 parts of 17, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]], ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}], ["So put a tick in each box that works.", {"k": "own", "marks": []}]], "write": [[{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}], [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}, {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}]}
  }
 }

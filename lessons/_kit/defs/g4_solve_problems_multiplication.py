@@ -7,7 +7,17 @@ import svg
 from lessons import SBOX, lines, choices, yes_no
 from defs._yb18 import gd as _gd
 from defs._g4_fractions import eqm, says, row, col
-from defs._g4_problems import S, bar_model, adjust_bar, BLUE, LORANGE
+from defs._g4_problems import S, bar_model, adjust_bar as _bar, BLUE, LORANGE
+
+
+def adjust_bar(n, m, w=440, h=90):
+    """The area bar; for × 99 the blue part is n × 99, and the bracket shows n × 100 (blue and red together)."""
+    b = _bar(n, m, w, h)
+    if m != 99: return b
+    x, r = 56 + w - 44, 56 + w
+    b = b.replace(f">{n} × 100<", ">#<").replace(f">{n} × 99<", f">{n} × 100<").replace(">#<", f">{n} × 99<")
+    b = b.replace(f"L {x:.1f} {h + 54:.1f} L {x:.1f} {h + 66:.1f}", f"L {r:.1f} {h + 54:.1f} L {r:.1f} {h + 66:.1f}")
+    return b.replace(f'<text x="{(56 + x) / 2:.1f}" y="{h + 92:.1f}"', f'<text x="{(56 + r) / 2:.1f}" y="{h + 92:.1f}"')
 
 ANS = lambda unit: f'<p class="frame" style="line-height:10mm">Answer: {SBOX} {unit}</p>'
 
@@ -252,7 +262,7 @@ L["wedo"][3].update(prompt="12 children raise QR 85 each. 8 children raise QR 40
 L["youdo"][1].update(prompt="Find 32 × 99. Circle the answer.", work=mc(["3,199", "3,168", "3,232", "3,100"]),
                      a="b) 3,168 (3,200 − 32)")
 L["youdo"][6].update(prompt="Is it true or false? Circle.", work=tf_line("45 × 99 = 4,500 − 1"),
-                     a="False. × 99 is × 100, then take away 1 lot of 45: 4,500 − 45 = 4,455.")
+                     a="False. × 99 is × 100, then take away 1 group of 45: 4,500 − 45 = 4,455.")
 L["youdo"][7].update(prompt="A truck goes 123 km a day for 43 days. A train goes 132 km a day for 34 days. Which goes further? How much further?",
                      work=True, a="Truck: 123 × 43 = 5,289 km. Train: 132 × 34 = 4,488 km. The truck goes 801 km further.")
 
@@ -292,7 +302,7 @@ upgrade(L, {
         dict(intro="In this problem we use 21 × 1,000.", tools=[COL("-", 21000, 21)]),
         dict(intro="In this problem we use a factor pair for 8.", tools=[COL("×", 235, 2), COL("×", 470, 4)]),
         dict(intro="In this problem we use a fact we know.", tools=[COL("+", 390, 26)]),
-        dict(intro="In this problem we check if an equation is true.", point="★★★ × 99 means take away 1 lot of 45, not 1: 4,455, so it is false.",
+        dict(intro="In this problem we check if an equation is true.", point="★★★ × 99 means take away 1 group of 45, not 1: 4,455, so it is false.",
              steps=["45 × 100 = 4,500.", "× 99 is 1 lot of 45 less.", "4,500 − 45 = 4,455.", "4,499 is wrong: circle False."],
              tell="“What is taken away: 1 or 1 lot of 45?”", ell="Frame: “It is false because ___.”",
              tier2="Area bar: 100 rows of 45, cross out 1 row of 45.",

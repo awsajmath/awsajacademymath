@@ -277,7 +277,7 @@ warm_guides(L, [
     W("In this box we add 6 and 6.", ["6 + 6 is double 6.", "Show 6 on each ten frame.", "Count: 12."], "Double 6 is 12.",
       "Frame: “6 + 6 = ___.”", "Use two ten frames.", "Writing 11 or 13. Response: “Count both frames again.”", [TF(6, 6)],
       S(["Put 6 counters on each ten frame.", "Move 4 to fill the first frame: 10 and 2."], ["Draw 2 ten frames with 6 dots each.", "Count: 12."], "“6 and 6 is 12.”", [TF(6, 6)])),
-    W("In this box we count the sides.", ["Put a finger on one side.", "Count each side as you go round: 6.", "Write 6 sides."], "This shape (a hexagon) has 6 sides.",
+    W("In this box we count the sides.", ["Put a finger on one side.", "Count each side as you go around: 6.", "Write 6 sides."], "This shape (a hexagon) has 6 sides.",
       "Frame: “The shape has ___ sides.”", "Trace each side with a finger.", "Counting a side twice. Response: “Start at the dot. Stop when you get back.”", [SH2("hexagon", show=["sides"])],
       S(["Give a card hexagon.", "Lay a straw on each side. Count the straws: 6."], ["Mark each side on the picture.", "Count the marks."], "“6 sides.”", [SH2("hexagon", show=["sides"])])),
     W("In this box we add 2 tens to 34.", ["34 is 3 tens and 4 ones.", "Add 2 tens: 5 tens.", "The ones stay 4: 54."], "Adding tens changes only the tens digit.",

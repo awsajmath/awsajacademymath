@@ -227,9 +227,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon, 6",
+       "answer": "hexagon; 6",
        "accept": [
-        "hexagon, 6"
+        "hexagon; 6",
+        "Hexagon; 6",
+        "hexagon; six",
+        "hexagon, 6",
+        "Hexagon, 6",
+        "hexagon, six"
        ],
        "paper_answer": "hexagon, 6",
        "answer_full": "hexagon, 6",
@@ -708,9 +713,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon, 6",
+       "answer": "hexagon; 6",
        "accept": [
-        "hexagon, 6"
+        "hexagon; 6",
+        "Hexagon; 6",
+        "hexagon; six",
+        "hexagon, 6",
+        "Hexagon, 6",
+        "hexagon, six"
        ],
        "paper_answer": "hexagon, 6",
        "answer_full": "hexagon, 6",
@@ -911,10 +921,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A square, B pentagon, C hexagon",
+       "answer": "square; pentagon; hexagon",
        "accept": [
-        "A square, B pentagon, C hexagon",
-        "a square, b pentagon, c hexagon"
+        "square; pentagon; hexagon",
+        "Square; Pentagon; Hexagon",
+        "square, pentagon, hexagon",
+        "Square, Pentagon, Hexagon"
        ],
        "paper_answer": "A square, B pentagon, C hexagon",
        "answer_full": "A square, B pentagon, C hexagon",
@@ -1142,9 +1154,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon, 6",
+       "answer": "hexagon; 6",
        "accept": [
-        "hexagon, 6"
+        "hexagon; 6",
+        "Hexagon; 6",
+        "hexagon; six",
+        "hexagon, 6",
+        "Hexagon, 6",
+        "hexagon, six"
        ],
        "paper_answer": "hexagon, 6",
        "answer_full": "hexagon, 6",
@@ -1345,10 +1362,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A square, B pentagon, C hexagon",
+       "answer": "square; pentagon; hexagon",
        "accept": [
-        "A square, B pentagon, C hexagon",
-        "a square, b pentagon, c hexagon"
+        "square; pentagon; hexagon",
+        "Square; Pentagon; Hexagon",
+        "square, pentagon, hexagon",
+        "Square, Pentagon, Hexagon"
        ],
        "paper_answer": "A square, B pentagon, C hexagon",
        "answer_full": "A square, B pentagon, C hexagon",
@@ -1745,13 +1764,20 @@
     "review": false,
     "ccss_label": "1.G.A.1",
     "prompt": "Kim says it is a square. Circle Yes or No.",
-    "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+    "form_prompt": "Kim says it is a square. Is Kim right? Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___. Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "6",
+    "answer": "No; 6; hexagon",
     "accept": [
-     "6"
+     "No; 6; hexagon",
+     "No, 6, hexagon",
+     "no; 6; hexagon",
+     "no, 6, hexagon",
+     "No; 6; a hexagon",
+     "No, 6, a hexagon",
+     "no; 6; a hexagon",
+     "no, 6, a hexagon"
     ],
     "paper_answer": "No",
     "answer_full": "No. It has 6 sides. It is a hexagon.",
@@ -1786,13 +1812,14 @@
     "review": false,
     "ccss_label": "1.G.A.1",
     "prompt": "How many faces on each?",
-    "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
+    "form_prompt": "How many flat faces on each? A: rectangular prism, (a) ___ flat faces. B: cylinder, (b) ___ flat faces. Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "rectangular prism 6 faces",
+    "answer": "6; 2",
     "accept": [
-     "rectangular prism 6 faces"
+     "6; 2",
+     "6, 2"
     ],
     "paper_answer": "rectangular prism 6 faces",
     "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
@@ -1801,7 +1828,7 @@
     "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "A ___ faces B ___ faces",
-    "scoring": "teacher",
+    "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-G1-2.png",
     "source_lesson": {

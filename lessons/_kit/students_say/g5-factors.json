@@ -3,7 +3,7 @@
  "scripts": {
   "248891156e": "The digit's place / gives its *value*. / 0 holds the tens place. | 4,000 + 300 + 6 / = [4,306].",
   "9dfc78ecf7": "*Ones under ones*, / tens under tens. | 5,316 + 2,450 / = [7,766].",
-  "64ea7c9949": "1 whole is / *8 eighths*. | 3 − 1 = 2. / 2 − 1 eighth / = [1 and 7 eighths].",
+  "64ea7c9949": "1 whole is / *8 eighths*. | 3 − 1 = [2]. / [2] − 1 eighth / = [1 and 7 eighths].",
   "d54b7d8162": "1 liter is / *1,000 milliliters*. | 1,000 − 350 = [650]. / [650] mL are left.",
   "799628e596": "*Multiply* is equal groups. | 3 × 8 = [24].",
   "5cfebe62c2": "Factors come in *pairs*. | [1] × [12], [2] × [6], / or [3] × [4] = 12.",
@@ -16,7 +16,7 @@
   "aff4693ca8": "5 × 5 is / a *square number*. / I write 5 once. | The factors of 25 / are [1], [5] and [25].",
   "9fb57ec777": "A *factor* divides exactly. | 4 × [3] = 12. / So 4 [is] a factor of 12.",
   "ab4da21b8a": "Factors are / *whole numbers*. | 2.5 is [not] a factor. / The factors of 15 are / [1], [3], [5] and [15].",
-  "570795acc6": "The sides of an array / are a *factor pair*. | 2 rows of 8 is 16. / [2] and [8] are factors.",
+  "570795acc6": "The sides of an array / are a *factor pair*. | [2] rows of [8] is 16. / [2] and [8] are factors.",
   "33aa3cefc2": "Factors come in *pairs*. | 2 × [6], 3 × [4]. / The factors of 12 are / 1, 2, 3, [4], [6], 12.",
   "66ec425e99": "A factor *divides exactly*. / None left over. | The factors of 30 here / are [5], [15], [3], / [30] and [2].",
   "87cf969291": "I test *in order*. / I stop when the pairs meet. | 1 × [40], 2 × [20], / 4 × [10], 5 × [8].",
@@ -25,6 +25,9 @@
   "0c4ce23324": "Factors are / *whole numbers*. | 0.5 is [not] a factor. / 11 has only [1] and [11].",
   "b479b01a60": "Every number has *1 and itself* / as factors. | 11 has factors [1] and [11]. / Amir is [not right].",
   "5f43bcde1f": "I list factors / in *pairs*. | 64 has [7] factors. / 48 has [10] factors. / [48] has more.",
-  "13ef31332c": "A number with only *2 factors* / is prime. | 21, 22 and 24 have more. / Eman's number is [23]."
+  "13ef31332c": "A number with only *2 factors* / is prime. | 21, 22 and 24 have more. / Eman's number is [23].",
+  "5530455d93": "A number with only *2 factors* / is prime. | [21], [22] and [24] have more. / Eman's number is [23].",
+  "37ca7895d6": "A *factor* divides exactly. | 7 × [4] = 28. / So 7 [is] a factor of 28.",
+  "b34c91e283": "Factors are / *whole numbers*. | 3.5 is [not] a factor. / The factors of 21 are / [1], [3], [7] and [21]."
  }
 }

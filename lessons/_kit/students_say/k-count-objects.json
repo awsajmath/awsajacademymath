@@ -19,12 +19,13 @@
   "948255a922": "One touch, *one number*. | There are [5] balls.",
   "e0dd5bad43": "*Top row*, then go on / with the bottom row. | There are [7] bears.",
   "88b105c36c": "The *last number* / is the total. | There are [7] crayons / in total.",
-  "0e415d59d9": "Every space / has a counter. / A *full* ten frame is 10. | There are [10] counters.",
+  "0e415d59d9": "Every space / has a counter. / A *full* ten frame is [10]. | There are [10] counters.",
   "11a777172e": "One touch, *one number*. | There are [8] frogs.",
   "cbe26afbc9": "I draw *1 for each* number. / I stop at 6. | I drew [6] counters.",
   "bd4aede4eb": "I count *each group*. | A is [6], B is [7], / C is [8]. / I circle [B].",
-  "78c808165d": "This frame has / only *8 spaces*. | There are [8] cars. / Rami is [not right].",
+  "78c808165d": "This frame has / only [8 spaces]. | There are [8] cars. / Rami is [not right].",
   "6c7cb4b5e0": "I count the *counters*, / not the spaces. | There are [9] counters.",
-  "b129ccf19c": "I draw *1 for each* number. / I stop at 6. | I drew [6] counters."
+  "b129ccf19c": "I draw *1 for each* number. / I stop at 6. | I drew [6] counters.",
+  "94297917b1": "I count the *cars*, / not the spaces. | There are [7] cars. / Noor is [not right]."
  }
 }

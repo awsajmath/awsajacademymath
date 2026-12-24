@@ -1,6 +1,6 @@
 /* One look for every hover explanation (tips.js, Tim 12 Dec): the black tooltip of the lesson sequence bar (seqbar.css #sqTip).
    Any element with a title gets this tip instead of the browser's own small grey box. */
-#awTip{position:fixed;z-index:9600;max-width:300px;background:#1b1b1f;color:#fff;border-radius:10px;padding:8px 12px;
+#awTip{position:fixed;z-index:100050;max-width:300px;background:#1b1b1f;color:#fff;border-radius:10px;padding:8px 12px;
   font:600 13px/1.4 Lexend,'Segoe UI',system-ui,sans-serif;box-shadow:0 6px 16px rgba(0,0,0,.27);pointer-events:none;box-sizing:border-box;
   white-space:pre-line;overflow-wrap:break-word}
 #awTip[hidden]{display:none}

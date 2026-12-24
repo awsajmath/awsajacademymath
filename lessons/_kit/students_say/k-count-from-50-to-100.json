@@ -3,7 +3,7 @@
  "scripts": {
   "bc4fadc408": "The last number / tells *how many*. / 5 and 2 more. | There are [7] counters.",
   "e762f4aeab": "A square has / 4 sides, *all the same*. | The [square] / is in the middle.",
-  "38d676cb52": "Both have *1 ten*. / The ones tell. / 9 is more than 4. | [19] is bigger / than 14.",
+  "38d676cb52": "Both have *1 ten*. / The ones tell. / 9 is [more] than 4. | [19] is bigger / than 14.",
   "30c4db8a10": "In *10s*, / each number is 1 more ten. | 10, 20, 30, [40].",
   "e7f0a93381": "*After* is 1 more. | 43, 44, 45, / [46].",
   "d4ffe57f2f": "*Before* is 1 less. | The number before 40 / is [39].",
@@ -26,6 +26,8 @@
   "f628ec567c": "*After* 57 means / bigger than 57. | I circle [59], [60], / [84] and [100].",
   "e68b3aa0a7": "Along a row, / each box is *1 more*. / Then the next row. | [67], [70], / [76], [79], / [88].",
   "b7c92ea67e": "*After* is 1 more. / I start at 78. | 78, [79], [80], / [81], [82], [83].",
-  "6e2bf0a259": "1 more than 79 / makes a *new ten*. | Noor is [not right]. / After 79 comes [80]."
+  "6e2bf0a259": "1 more than 79 / makes a *new ten*. | Noor is [not right]. / After 79 comes [80].",
+  "5605d001d3": "*Backwards* is / 1 less each time. | 65, 64, 63, / [62], [61], [60].",
+  "c3dd4c7c48": "1 more than 79 / makes a *new ten*. | 77, 78, 79, / [80], 81."
  }
 }

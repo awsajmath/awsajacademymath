@@ -1,0 +1,290 @@
+{
+ "id": "G2_Subtract_two_numbers_across_a_100",
+ "module": "g2_subtract_two_numbers_across_100",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Dana has 647 shells. Dana has 285 more than Omar. Find how many shells Omar has.\", svg=side(cmp(\"Omar\", \"?\", \"Dana\", 647, diff=285, wa=362, wb=647, W=300, lw=86), colm(\"647\", \"285\", \"−\")), work=eqn(\"647 − 285 = {B}\"), a=\"Omar has 362 shells\", notes=\"ASK: 'Who has more?' (Dana). 'Omar has 285 fewer, so subtract.' 7 − 5 = 2. 4 − 8: exchange a hundred, 14 − 8 = 6. 5 − 2 = 3. 362.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 647, &quot;b&quot;: 285}]\"></div><h4>Introduce</h4><p>In this problem we find Omar's shells.</p><h4>Teaching point</h4><p>A comparison bar model: “more than” can mean subtract.</p><h4>How to do it</h4><ol><li>Omar's bar is 285 shorter, so I subtract.</li><li>647 − 285 = 362.</li><li>Omar has 362 shells.</li></ol><h4>Teacher words</h4><p>“Dana has more. Omar has 285 fewer.”</p><h4>Students say</h4><p>“Omar's bar is 285 shorter, so I subtract. 647 − 285 = 362. Omar has 362 shells.”</p><h4>ELL access</h4><p>Students say: “Omar's bar / is *285 shorter*, / so I subtract. | 647 − 285 = [362]. / Omar has [362] shells.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: point to the bars. Ask, who has more? Then 647 − 285.</p><h4>Watch for</h4><p>Adding 647 + 285. Response: “Who has fewer? Find Omar's bar.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Dana&quot;, &quot;value&quot;: 647}, {&quot;label&quot;: &quot;Omar&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 285, &quot;answer&quot;: 362}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 647, &quot;b&quot;: 285}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 647 for Dana: 6 flats, 4 rods, 7 cubes.</li><li>Exchange 1 flat for 10 rods.</li><li>Take away 2 flats, 8 rods and 5 cubes.</li><li>Count what is left for Omar.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 647, &quot;b&quot;: 285, &quot;op&quot;: &quot;-&quot;}]\"></div><h5>Visual</h5><ol><li>Point to Dana's bar: 647.</li><li>Point to the 285 part on Omar's row.</li><li>Point to the ? part.</li><li>Work out 647 − 285.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Dana&quot;, &quot;value&quot;: 647}, {&quot;label&quot;: &quot;Omar&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 285}]\"></div><h5>Teacher words</h5><p>“Dana has more. Omar has 285 fewer: subtract.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 647, &quot;b&quot;: 285, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 647, &quot;b&quot;: 285}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 647}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 647 \\u2212 285 with your number cards.&quot;, &quot;choices&quot;: [361, 362, 363], &quot;answer&quot;: 362, &quot;correct_when&quot;: &quot;Shows 362 (number cards, arrow cards or base ten): Omar has 362 shells&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 647, &quot;b&quot;: 285, &quot;op&quot;: &quot;-&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many shells Omar has.",
+    "steps": [
+     "Omar has 285 fewer shells than Dana: 647 − 285.",
+     "Ones: 7 − 5 = 2.",
+     "Tens: 4 − 8? Not enough. Exchange 1 hundred for 10 tens.",
+     "Tens: 14 − 8 = 6.",
+     "Hundreds: 5 − 2 = 3.",
+     "So 647 − 285 = 362. Omar has 362 shells."
+    ],
+    "why": "The bar we find is shorter. A part of the long bar is missing. Check: 285 + 362 = 647.",
+    "say": [
+     "A part is missing.",
+     "647 − 285 = 362.",
+     "Omar has 362 shells."
+    ],
+    "answer": "Omar has 362 shells.",
+    "ask": "Dana has 647 shells. Dana has 285 more than Omar. Find how many shells Omar has. // 647 − 285 = [362]",
+    "pic": {
+     "fp": "1gr4vrd",
+     "first": true,
+     "make": [
+      [
+       "Make 647 with base ten blocks for Dana.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          6,
+          4,
+          7,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Omar has 285 fewer. We need 8 tens, but there are 4. Exchange 1 hundred for 10 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          5,
+          14,
+          7,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Take away 2 hundreds, 8 tens and 5 ones. How many are left for Omar?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          5,
+          14,
+          7,
+          {
+           "x": [
+            2,
+            8,
+            5
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story. Look at the bars. Who has more shells?",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         400,
+         134
+        ]
+       }
+      ],
+      [
+       "Omar's bar is 285 shorter than Dana's bar. Take 285 away from 647.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          400,
+          134
+         ],
+         "h": 190
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "647 − 285 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Write it in columns. Ones: 7 − 5. Tens: 4 − 8. Are there enough tens?",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "647",
+         "285"
+        ],
+        "heads": true,
+        "hi": [
+         1
+        ],
+        "ans": "?"
+       }
+      ],
+      [
+       "Not enough. Exchange 1 hundred for 10 tens. Now there are 5 hundreds and 14 tens.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "647",
+         "285"
+        ],
+        "heads": true,
+        "hi": [
+         1,
+         2
+        ],
+        "ex": {
+         "2": "5",
+         "1": "14"
+        },
+        "ans": "?"
+       }
+      ],
+      [
+       "So take away the ones, the tens and the hundreds. Write how many Omar has.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "647",
+         "285"
+        ],
+        "heads": true,
+        "ex": {
+         "2": "5",
+         "1": "14"
+        },
+        "ans": "?"
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         400,
+         134
+        ],
+        "h": 190
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "647 − 285 = ?"
+        ]
+       }
+      ],
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "647",
+        "285"
+       ],
+       "heads": true,
+       "hi": [
+        0
+       ],
+       "ans": "__2"
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "647",
+        "285"
+       ],
+       "heads": true,
+       "hi": [
+        1
+       ],
+       "ex": {
+        "2": "5",
+        "1": "14"
+       },
+       "ans": "__2"
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "647",
+        "285"
+       ],
+       "heads": true,
+       "hi": [
+        1
+       ],
+       "ex": {
+        "2": "5",
+        "1": "14"
+       },
+       "ans": "_62"
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "647",
+        "285"
+       ],
+       "heads": true,
+       "hi": [
+        2
+       ],
+       "ex": {
+        "2": "5",
+        "1": "14"
+       },
+       "ans": "362"
+      },
+      [
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "647",
+         "285"
+        ],
+        "heads": true,
+        "ex": {
+         "2": "5",
+         "1": "14"
+        },
+        "ans": "362"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "Omar has 362 shells"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Dana has more, so take away 285 to find Omar's shells.",
+    "ask": "How many shells does Omar have?",
+    "right": "Omar has 362 shells",
+    "mistake": "Adds 647 + 285 = 932."
+   },
+   "materials": "6 base 10 flats, 14 base 10 rods, 7 base 10 unit cubes"
+  }
+ ]
+}

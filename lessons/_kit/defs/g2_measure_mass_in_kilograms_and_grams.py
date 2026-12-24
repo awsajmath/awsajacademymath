@@ -241,7 +241,7 @@ L["warm4_guides"] = [
          tier2="Use 4 hands.", watch="Writing 9. Response: “× means groups.”", tools=[{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}],
          support=_S(["Make 4 towers of 5 cubes.", "Count in 5s: 20."], ["Draw 4 rings of 5 dots."], "“4 fives is 20.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
     _gd0(intro="Box 2: we tell the time.", steps=["The hour hand is just past 6.", "The minute hand is on 3: 15 minutes.", "6:15."], point="The minute hand moves 5 minutes from one number to the next, so 3 numbers is 15 minutes.",
-         ell="Frame: “It is ___ p.m.”", tier2="Count in 5s round a real clock.", watch="Writing 3:30 (reads the hands the wrong way). Response: “The short hand is the hour.”",
+         ell="Frame: “It is ___ p.m.”", tier2="Count in 5s around a real clock.", watch="Writing 3:30 (reads the hands the wrong way). Response: “The short hand is the hour.”",
          tools=[{"k": "clock", "time": "6:15"}],
          support=_S(["Set a geared clock to 6:00.", "Turn the minute hand to 3: 5, 10, 15."], ["Draw a clock. Write 5, 10, 15 by 1, 2, 3."], "“Short hand: hour. Long hand: minutes in 5s.”", [{"k": "clock", "time": "6:15"}])),
     _gd0(intro="Box 3: we subtract 47 from 81.", steps=["81 − 40 = 41.", "41 − 7 = 34."], point="Take away the tens, then the ones; 1 one is not enough for 7, so cross the ten.", ell="Frame: “81 − 47 = ___.”",

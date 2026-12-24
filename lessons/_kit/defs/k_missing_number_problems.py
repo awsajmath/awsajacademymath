@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Answer bigger than the whole (Majid's 14):</b> “Bigger than the whole? Then it cannot be right.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, part-whole mats and number lines on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: part-whole missing parts. Leave the ★★★ thinking problems until the stem is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + ___ = 9: 7. Shows: finds a missing part by counting on.</li><li>9 − ___ = 7: 2. Shows: a First, Then, Now story to a missing part.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + ___ = 9: 7. Shows: finds a missing part by counting on.</li></ul>
 <h4>Show call</h4><p>“6 + ___ = 8. Saad says 14. Do you agree? How do you know?” (No: a part cannot be bigger than the whole. 6 + 2 = 8.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If ___ is the whole and ___ is a part, then the other part must be ___.”</p><h4>Support</h4><p>Counters, part-whole mats and number lines on the tables.</p>""",
@@ -177,7 +177,7 @@ for p, g in zip(L["ido"], [
         steps=["Start on 3.", "Count the jumps to 9: 1, 2, 3, 4, 5, 6.", "6 jumps. Write 6.", "Check: 3 + 6 = 9."],
         tools=[NLF(3, 6)],
         point="The jumps from the part to the whole are the missing part.", say="“How many jumps from 3 to 9?”", student="“3 + 6 = 9.”",
-        ell="Count the jumps aloud together.", tier2="Hop a counter and count the hops.",
+        ell="Count the jumps aloud together.", tier2="Jump a counter and count the jumps.",
         watch="Writing 9 or 12. Response: “Count the jumps, not the numbers.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -221,7 +221,7 @@ for p, g in zip(L["youdo"], [
         watch="Writing 4. Response: “4 are left. How many were eaten?”"),
     _gd(intro="In this problem 4 + ___ = 10 on a number line.", point="★★ Count the jumps from 4 to 10.",
         steps=["Start on 4.", "Count the jumps to 10: 6.", "Write 6.", "Check: 4 + 6 = 10."], tools=[NLF(4, 6)],
-        tell="“Count jumps, not numbers.”", ell="Count the jumps aloud.", tier2="Hop a counter along the line.",
+        tell="“Count jumps, not numbers.”", ell="Count the jumps aloud.", tier2="Jump a counter along the line.",
         watch="Writing 7 (counting 4). Response: “Do not count where you start.”"),
     _gd(intro="In this problem 10 − ___ = 7 on a number line.", point="★★ The jumps back from 10 to 7 are taken away.",
         steps=["Start on 10.", "Count the jumps back to 7: 3.", "Write 3.", "Check: 10 − 3 = 7."], tools=[NLB(10, 3)],
@@ -283,7 +283,7 @@ def PART(w, a, b):
 
 add_support(L, {
     "prereq": [
-        S(["Build a tower of 6 cubes.", "Take 1 cube off.", "Count what is left: 5."], ["Draw a track 4 to 7.", "Ring 6. Hop back 1: 5."], "“1 less is the number before: 5.”",
+        S(["Build a tower of 6 cubes.", "Take 1 cube off.", "Count what is left: 5."], ["Draw a track 4 to 7.", "Ring 6. Jump back 1: 5."], "“1 less is the number before: 5.”",
           [{"k": "numbertrack", "from": 4, "to": 7, "marker": 6}, {"k": "tenframe", "count": 6}]),
         S(["Put 4 red and 2 yellow counters in a row.", "Push them together.", "Count all: 6."], ["Draw 4 dots and 2 dots.", "Count all: 6."], "“4 and 2 make 6 in all.”",
           [PW("?", 4, 2, 6), CT(6)]),
@@ -293,14 +293,14 @@ add_support(L, {
     "ido": [
         S(["Put 8 counters for the birds.", "Take some away until 6 are left.", "Count the ones you took: 2."], ["Draw 8 birds as dots.", "Cross out dots until 6 are left. Count the crossed ones: 2."],
           "“8 is the whole, 6 are left, so 2 flew away.”", [PW(8, 6, "?", 2), CT(8)]),
-        S(["Put a counter on 3 on a floor number line.", "Hop it to 9. Count the hops: 6."], ["Draw a number line 0 to 10.", "Draw jumps from 3 to 9. Count them: 6."],
+        S(["Put a counter on 3 on a floor number line.", "Jump it to 9. Count the hops: 6."], ["Draw a number line 0 to 10.", "Draw jumps from 3 to 9. Count them: 6."],
           "“The jumps from 3 to 9 are the missing part: 6.”", [NLF(3, 6), PW(9, 3, "?", 6)]),
     ],
     "wedo": [
         S(["Put 3 counters for the frogs.", "Add counters one at a time, counting on: 4, 5, 6, 7, 8.", "Count the new counters: 5."], ["Draw 3 dots.", "Draw more dots to 8. Count the new ones: 5."],
           "“3 and 5 more make 8. 5 frogs jumped in.”", [PW(8, 3, "?", 5), {"k": "tenframe", "count": 8}]),
         PART(9, 5, 4),
-        S(["Count 9 counters into the whole.", "Move 5 into one part. 4 are left.", "Try to find 14 counters in 9: you can not."], ["Draw 9 dots. Ring 5. Count the rest: 4."],
+        S(["Count 9 counters into the whole.", "Move 5 into one part. 4 are left.", "Try to find 14 counters in 9: you cannot."], ["Draw 9 dots. Ring 5. Count the rest: 4."],
           "“A part is never bigger than the whole. The part is 4, not 14.”", [PW(9, 5, "?", 4), CT(9)]),
         S(["Count 8 counters: Esraa gets 8.", "Take away the 3 Esraa added.", "Count the rest: 5."], ["Draw 8 dots.", "Cross out 3. Count the rest: 5."],
           "“8 is the whole and 3 is a part, so Esraa's number is 5.”", [PW(8, "?", 3, 5), CT(8)]),
@@ -309,7 +309,7 @@ add_support(L, {
         PART(5, 3, 2),
         S(["Put 6 counters for the apples.", "Take some away until 4 are left.", "Count the ones you took: 2."], ["Draw 6 dots.", "Cross out dots until 4 are left. Count the crossed ones: 2."],
           "“6 is the whole, 4 are left, so 2 were eaten.”", [PW(6, 4, "?", 2), CT(6)]),
-        S(["Put a counter on 4 on a floor number line.", "Hop it to 10. Count the hops: 6."], ["Draw a number line 0 to 10.", "Draw jumps from 4 to 10. Count them: 6."],
+        S(["Put a counter on 4 on a floor number line.", "Jump it to 10. Count the hops: 6."], ["Draw a number line 0 to 10.", "Draw jumps from 4 to 10. Count them: 6."],
           "“The jumps from 4 to 10 are the missing part: 6.”", [NLF(4, 6), {"k": "tenframe", "count": 4}]),
         S(["Put 2 counters and 5 counters on the parts of a mat.", "Push them into the whole: 7.", "Take 2 away again: 5 are left."], ["Draw 2 dots and 5 dots.", "Count all: 7. Write 7 − 2 = 5."],
           "“The box is the whole. 2 and 5 make 7.”", [PW("?", 2, 5, 7), NLB(7, 2)]),
@@ -317,7 +317,7 @@ add_support(L, {
           "“10 is the whole and 8 is a part, so Khadija's number is 2.”", [PW(10, "?", 8, 2), {"k": "tenframe", "count": 8}]),
     ],
     "exit": [
-        S(["Put a counter on 2 on a floor number line.", "Hop it to 9. Count the hops: 7."], ["Draw a number line 0 to 10.", "Draw jumps from 2 to 9. Count them: 7."],
+        S(["Put a counter on 2 on a floor number line.", "Jump it to 9. Count the hops: 7."], ["Draw a number line 0 to 10.", "Draw jumps from 2 to 9. Count them: 7."],
           "“The jumps from 2 to 9 are the missing part: 7.”", [NLF(2, 7)]),
         S(["Put 9 counters for the birds.", "Take some away until 7 are left.", "Count the ones you took: 2."], ["Draw 9 dots.", "Cross out dots until 7 are left. Count the crossed ones: 2."],
           "“9 is the whole, 7 are left, so 2 flew away.”", [PW(9, 7, "?", 2), CT(9)]),

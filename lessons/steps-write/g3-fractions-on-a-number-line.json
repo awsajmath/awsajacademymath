@@ -50,32 +50,31 @@
   "goal": "We find: the fraction for each interval.",
   "steps": [
    "Draw a line from 0 to 1 with 7 equal intervals.",
-   "The 7 intervals are equal. Together they make 1 whole.",
-   "Each one is 1 out of 7.",
-   "So each interval is 1/7."
+   "Count the intervals: 7. Together they make 1 whole.",
+   "So each one is 1 out of 7. Each interval is 1/7."
   ],
-  "why": "The whole from 0 to 1 is split into 7 equal parts, so each part is 1 seventh.",
+  "why": "The whole from 0 to 1 is split into 7 equal parts. Each part is 1 seventh.",
   "say": [
    "7 equal intervals.",
    "They make the whole.",
    "Each interval is 1/7."
   ],
   "answer": "1/7",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 1, "step": 0.14285714285714285, "lab": "ends", "jumps": []}, {"k": "line", "lo": 0, "hi": 1, "step": 0.14285714285714285, "lab": "ends", "jumps": [[0.0, 0.14285714285714285, "1"], [0.14285714285714285, 0.2857142857142857, "2"], [0.2857142857142857, 0.42857142857142855, "3"], [0.42857142857142855, 0.5714285714285714, "4"], [0.5714285714285714, 0.7142857142857143, "5"], [0.7142857142857143, 0.8571428571428571, "6"], [0.8571428571428571, 1.0, "7"]]}, [{"k": "line", "lo": 0, "hi": 1, "step": 0.14285714285714285, "lab": "ends", "jumps": [[0, 0.14285714285714285, "1/7"]]}, {"k": "gk", "p": [["eq", "1 ÷ 7 = {b:1/7}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: how many equal intervals, and the fraction for each.",
   "steps": [
-   "Count the intervals: the gaps from one mark to the next.",
-   "There are 4 equal intervals from 0 to 1.",
-   "They fill 1 whole. Each one is 1 out of 4.",
-   "So there are 4 equal intervals. Each interval is 1/4."
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
+   "The intervals are equal and fill 1 whole, from 0 to 1.",
+   "So there are 4 equal intervals. Each one is 1 out of 4: each interval is 1/4."
   ],
-  "why": "The whole from 0 to 1 is split into 4 equal parts, so each part is 1 fourth.",
+  "why": "The whole from 0 to 1 is split into 4 equal parts. Each part is 1 fourth.",
   "say": [
    "I count the spaces.",
-   "4 equal intervals.",
-   "Each interval is 1/4."
+   "Equal gaps fill 1 whole.",
+   "Each one is 1 out of 4."
   ],
   "answer": "4 equal intervals. Each interval is 1/4.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -83,16 +82,15 @@
  "youdo-0": {
   "goal": "We find: how many equal intervals, and the fraction for each.",
   "steps": [
-   "Count the intervals: the gaps from one mark to the next.",
-   "There are 6 equal intervals from 0 to 1.",
-   "They fill 1 whole. Each one is 1 out of 6.",
-   "So there are 6 equal intervals. Each interval is 1/6."
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
+   "The intervals are equal and fill 1 whole, from 0 to 1.",
+   "So there are 6 equal intervals. Each one is 1 out of 6: each interval is 1/6."
   ],
-  "why": "The whole from 0 to 1 is split into 6 equal parts, so each part is 1 sixth.",
+  "why": "The whole from 0 to 1 is split into 6 equal parts. Each part is 1 sixth.",
   "say": [
    "I count the spaces.",
-   "6 equal intervals.",
-   "Each interval is 1/6."
+   "Equal gaps fill 1 whole.",
+   "Each one is 1 out of 6."
   ],
   "answer": "6 equal intervals. Each interval is 1/6.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -100,16 +98,15 @@
  "ido-1": {
   "goal": "We find: how many marks and how many intervals.",
   "steps": [
-   "Count the marks between 0 and 1. Do not count 0 and 1.",
-   "There are 4 marks.",
-   "Count the gaps from one mark to the next: 5 intervals.",
+   "Count the marks between 0 and 1. Do not count the marks at 0 and 1.",
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
    "So there are 4 marks and 5 intervals. Each interval is 1/5."
   ],
   "why": "There is always 1 more interval than marks in between.",
   "say": [
-   "1 more interval than marks.",
-   "4 marks, 5 intervals.",
-   "Each interval is 1/5."
+   "Do not count the ends.",
+   "Count the gaps.",
+   "1 more interval than marks."
   ],
   "answer": "4 marks. 5 intervals: each is 1/5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -118,30 +115,29 @@
   "goal": "We find: the fraction at the arrow.",
   "steps": [
    "0 to 1 has 4 equal intervals. Each interval is 1 fourth.",
-   "Start at 0. Jump 3 intervals.",
-   "Count on: 1/4, 2/4, 3/4.",
-   "So the arrow is at 3/4."
+   "Start at 0. Count 1 fourth for each jump to the arrow.",
+   "So 1/4, 2/4, 3/4. The arrow is at 3/4."
   ],
-  "why": "The top number counts the jumps of 1 fourth from 0.",
+  "why": "Each jump from 0 is 1 fourth. The count of jumps is the number of fourths.",
   "say": [
    "Each jump is 1 fourth.",
-   "1/4, 2/4, 3/4.",
-   "The arrow is at 3/4."
+   "Jump 3 intervals from 0.",
+   "I touch each mark."
   ],
   "answer": "3/4",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, {"k": "line", "lo": 0, "hi": 1, "step": 0.25, "lab": [0.0, 0.25, 0.5, 0.75, 1.0], "fmt": "f4", "jumps": [[0.0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"]], "ring": [0.75]}]
  },
  "wedo-0": {
   "goal": "We find: the fraction over each interval.",
   "steps": [
-   "Count the intervals from 0 to 1: 3.",
+   "Count the intervals from 0 to 1. Touch each one.",
    "The intervals are equal and make 1 whole.",
-   "Each one is 1 out of 3.",
-   "So write 1/3 over each interval."
+   "So there are 3 intervals. Each one is 1 out of 3. Write 1/3 over each interval."
   ],
-  "why": "Every interval is the same size, so every interval gets the same fraction.",
+  "why": "Every interval is the same size. Every interval gets the same fraction.",
   "say": [
-   "3 equal intervals.",
+   "Count the intervals.",
    "Same size, same fraction.",
    "Each interval is 1/3."
   ],
@@ -151,14 +147,13 @@
  "youdo-1": {
   "goal": "We find: the fraction over each interval.",
   "steps": [
-   "Count the intervals from 0 to 1: 8.",
+   "Count the intervals from 0 to 1. Touch each one.",
    "The intervals are equal and make 1 whole.",
-   "Each one is 1 out of 8.",
-   "So write 1/8 over each interval."
+   "So there are 8 intervals. Each one is 1 out of 8. Write 1/8 over each interval."
   ],
-  "why": "Every interval is the same size, so every interval gets the same fraction.",
+  "why": "Every interval is the same size. Every interval gets the same fraction.",
   "say": [
-   "8 equal intervals.",
+   "Count the intervals.",
    "Same size, same fraction.",
    "Each interval is 1/8."
   ],
@@ -169,17 +164,388 @@
   "goal": "We find: the fraction at the arrow.",
   "steps": [
    "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
-   "Start at 0. Count on to the arrow: 1/5, 2/5, 3/5.",
-   "The arrow is 3 jumps from 0.",
-   "So the arrow is at 3/5."
+   "Start at 0. Count 1 fifth for each jump to the arrow.",
+   "So 1/5, 2/5, 3/5. The arrow is at 3/5."
   ],
-  "why": "The bottom number is all the intervals; the top number is the jumps from 0.",
+  "why": "5 intervals make 1 whole. Each jump from 0 is 1 more fifth.",
   "say": [
    "Each interval is 1 fifth.",
-   "3 jumps from 0.",
-   "The arrow is at 3/5."
+   "Count the jumps from 0.",
+   "I touch each mark."
   ],
   "answer": "3/5",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many marks go between 0 and 1.",
+  "steps": [
+   "Draw a line from 0 to 1 with 5 equal intervals.",
+   "The marks at 0 and 1 are the ends, not inside.",
+   "Count the marks inside, between 0 and 1.",
+   "So 1, 2, 3, 4. You draw 4 marks between 0 and 1."
+  ],
+  "why": "The marks at 0 and 1 are the ends. The marks inside are 1 less than the intervals.",
+  "say": [
+   "Do not count the ends.",
+   "Count the marks inside."
+  ],
+  "answer": "4 marks"
+ },
+ "warm-1": {
+  "goal": "We find: 47 + 47 = ?",
+  "steps": [
+   "Add the tens: 40 + 40 = 80.",
+   "Add the ones: 7 + 7 = 14.",
+   "Put them together: 80 + 14 = 94.",
+   "So 47 + 47 = 94."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "47 + 47 = 94."
+  ],
+  "answer": "47 + 47 = 94."
+ },
+ "youdo-4": {
+  "goal": "We find: the marks between 0 and 1.",
+  "steps": [
+   "2 intervals need 1 mark. The marks are 1 less.",
+   "8 intervals: 8 − 1 = 7 marks.",
+   "10 intervals: 10 − 1 = 9 marks.",
+   "So draw 7 marks for 8 intervals and 9 marks for 10."
+  ],
+  "why": "The last interval ends at 1, and 1 already has a mark.",
+  "say": [
+   "Marks are 1 less.",
+   "8 intervals, 7 marks.",
+   "10 intervals, 9 marks."
+  ],
+  "answer": "8 equal intervals: 7 marks. 10 equal intervals: 9 marks.",
+  "keep": [{"k": "gk", "p": [["t", "2 intervals, 1 mark"], ["nl", 0, 2, 1, {"l": [0], "n": {"2": "1", "1": "mark 1"}}]]}, {"k": "gk", "p": [["t", "8 intervals, 7 marks"], ["nl", 0, 8, 1, {"l": [0], "n": {"8": "1"}}], ["eq", "8 − 1 = {r:7}"]]}, {"k": "gk", "p": [["t", "10 intervals, 9 marks"], ["nl", 0, 10, 1, {"l": [0], "n": {"10": "1"}}], ["eq", "10 − 1 = {r:9}"]]}, {"k": "tab", "head": ["intervals", "marks between"], "rows": [["8", "7"], ["10", "9"]]}]
+ },
+ "pre-0": {
+  "goal": "We find: how many equal parts are in the bar.",
+  "steps": [
+   "The lines cut the bar into spaces.",
+   "Each space is 1 part. All the parts are the same size.",
+   "So count the spaces: 1, 2, 3, 4, 5. There are 5 equal parts."
+  ],
+  "why": "We count the spaces, because each space is a part.",
+  "say": [
+   "I count the spaces.",
+   "There are 5 equal parts."
+  ],
+  "answer": "There are 5 equal parts.",
+  "pic": {
+   "fp": "1mphj6n",
+   "see": [
+    ["Look at the bar. The lines cut it into equal parts. Count the spaces, not the lines.", {"k": "own"}],
+    ["Put a dot in each space. Start at the left.", {"k": "own", "marks": [["dot", 33, 38, "r"], ["dot", 79, 38, "r"]]}],
+    ["So keep going to the end of the bar. Count the dots. Write the number.", {"k": "own", "marks": [["dot", 33, 38, "r"], ["dot", 79, 38, "r"], ["arrow", 102, 38, 228, 38, "o"]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["dot", 33, 38, "r"], ["dot", 79, 38, "r"]]},
+    {"k": "own", "marks": [["t", 33, 38, "1", "b", 26], ["t", 79, 38, "2", "b", 26], ["t", 125, 38, "3", "b", 26], ["t", 171, 38, "4", "b", 26], ["t", 217, 38, "5", "b", 26]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the equal parts: 3. This is the bottom number.",
+   "Count the shaded parts: 1. This is the top number.",
+   "So 1 of 3 equal parts is shaded. The fraction is 1/3."
+  ],
+  "why": "The bottom number tells how many equal parts make the whole.",
+  "say": [
+   "There are 3 equal parts.",
+   "1 part is shaded.",
+   "1 third is shaded."
+  ],
+  "answer": "1/3 is shaded.",
+  "pic": {
+   "fp": "1idyzkw",
+   "see": [
+    ["Look at the bar. All the parts are the same size.", {"k": "own"}],
+    ["Count all the parts. That is the bottom number of the fraction.", [{"k": "own", "marks": [["path", "M10 10H240V66H10Z", "r"]], "h": 150}, {"k": "eq", "rows": ["?/? of the bar is blue"]}]],
+    ["So count the shaded parts for the top number. Write the fraction.", {"k": "own", "marks": [["ring", 22, 18, 53, 40]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Equal parts are all the same size.",
+   "Part 1 is small. Part 2 is bigger. Part 3 is the biggest.",
+   "So the parts are different sizes. The answer is No."
+  ],
+  "why": "We can use fractions only when all the parts are equal.",
+  "say": [
+   "The parts are different sizes.",
+   "They are not equal."
+  ],
+  "answer": "No, the parts are not equal.",
+  "pic": {
+   "fp": "1p2iyzs",
+   "see": [
+    ["Look at the bar. It has 3 parts. Look at the size of each part.", {"k": "own", "marks": [["t", 30, 41, "1", "n"], ["t", 96, 41, "2", "n"], ["t", 192, 41, "3", "n"]]}],
+    ["Cut a strip as big as part 1. Put it on part 1. It fits.", {"k": "own", "marks": [["fill", 8, 8, 45, 66, "o"]]}],
+    ["So put the same strip on part 2 and part 3. Does it fit each one? Circle Yes or No.", [{"k": "own", "marks": [["fill", 56, 8, 46, 66, "o"]], "h": 180}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many marks make 4 equal intervals.",
+  "steps": [
+   "An interval is the space between 2 marks.",
+   "0 and 1 have marks already. They are the ends.",
+   "Draw a mark at each dot. Now there are 4 equal intervals.",
+   "So count the new marks: 1, 2, 3. I drew 3 marks."
+  ],
+  "why": "The ends are there already, so we need 1 mark less than the number of intervals.",
+  "say": [
+   "There are 4 equal intervals.",
+   "I drew 3 marks."
+  ],
+  "answer": "I drew 3 marks, one at each dot.",
+  "pic": {
+   "fp": "4kja1w",
+   "make": [
+    ["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34Z", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Fold it in half. Fold it in half again. Open it. Now it has 4 equal parts.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM114.0 -40v26M194.0 -40v26M274.0 -40v26", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Hold the strip on the line. Draw a mark at the first fold. Then do the other folds.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM114.0 -40v26M194.0 -40v26M274.0 -40v26", "n"], ["line", 114, -14, 114, 18, "r"], ["path", "M114 20V48", "r"]], "crop": [0, -50, 388, 150]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. The dots show where the marks go.", {"k": "own", "marks": [["ring", 102, 32, 24, 24], ["ring", 182, 32, 24, 24], ["ring", 262, 32, 24, 24]]}],
+    ["Draw a mark at the first dot. 0 to this mark is 1 interval.", {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M34 30Q74.0 -14 114 30", "o"], ["t", 74, -10, "1", "o"]], "crop": [0, -50, 388, 150]}],
+    ["Look at the next dots. The spaces are all the same size.", {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M34 30Q74.0 -14 114 30", "o"], ["path", "M114 30Q154.0 -14 194 30", "o"], ["path", "M194 30Q234.0 -14 274 30", "o"], ["path", "M274 30Q314.0 -14 354 30", "o"]], "crop": [0, -50, 388, 150]}],
+    ["So draw a mark at each dot. Count the marks you drew. Do not count 0 and 1.", {"k": "own", "marks": [["path", "M114 20V48", "r"]], "crop": [0, -50, 388, 150]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M34 30Q74.0 -14 114 30", "o"]], "crop": [0, -50, 388, 150]},
+    {"k": "own", "marks": [["ring", 20, 10, 28, 40], ["ring", 340, 10, 28, 40]], "crop": [0, -50, 388, 150]},
+    {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M274 20V48", "r"], ["path", "M34 30Q74.0 -14 114 30", "o"], ["path", "M114 30Q154.0 -14 194 30", "o"], ["path", "M194 30Q234.0 -14 274 30", "o"], ["path", "M274 30Q314.0 -14 354 30", "o"], ["t", 74, -10, "1", "o", 24], ["t", 154, -10, "2", "o", 24], ["t", 234, -10, "3", "o", 24], ["t", 314, -10, "4", "o", 24]], "crop": [0, -50, 388, 150]},
+    {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M274 20V48", "r"], ["t", 114, 2, "1", "b", 28], ["t", 194, 2, "2", "b", 28], ["t", 274, 2, "3", "b", 28]], "crop": [0, -50, 388, 150]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is each interval 1/5?",
+  "steps": [
+   "Count the intervals: 5.",
+   "Fifths must be 5 equal intervals.",
+   "The second interval is much longer than the first. They are not equal.",
+   "So the intervals are not fifths. Mo is not right. Circle No."
+  ],
+  "why": "Counting the parts is not enough. The parts must be equal too.",
+  "say": [
+   "There are 5 intervals.",
+   "The intervals are not equal.",
+   "They are not fifths."
+  ],
+  "answer": "No, Mo is not right. The intervals are not equal.",
+  "pic": {
+   "fp": "1s4bwwz",
+   "make": [
+    ["Cut a paper strip as long as the first interval. Start at 0.", {"k": "own", "marks": [["fill", 34, -26, 38.4, 24, "o"], ["path", "M34 -26h38.4v24h-38.4Z", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Slide the strip to the next interval. Is it the same length?", {"k": "own", "marks": [["fill", 72.4, -26, 38.4, 24, "o"], ["path", "M72.4 -26h38.4v24h-38.4Z", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Slide it to the other intervals. Does it fit each one?", {"k": "own", "marks": [["fill", 168.4, -26, 38.4, 24, "o"], ["path", "M168.4 -26h38.4v24h-38.4Z", "n"], ["fill", 212, -26, 38.4, 24, "o"], ["path", "M212 -26h38.4v24h-38.4Z", "n"], ["fill", 296.4, -26, 38.4, 24, "o"], ["path", "M296.4 -26h38.4v24h-38.4Z", "n"]], "crop": [0, -50, 388, 150]}]
+   ],
+   "see": [
+    ["Look at the line. Mo says each interval is 1/5. Fifths are 5 equal parts.", {"k": "own"}],
+    ["Draw a jump over each interval. There are 5 intervals.", {"k": "own", "marks": [["path", "M34 30Q53.2 -10 72.4 30", "o"], ["path", "M72.4 30Q120.4 -10 168.4 30", "o"], ["path", "M168.4 30Q189.2 -10 210 30", "o"], ["path", "M210 30Q253.2 -10 296.4 30", "o"], ["path", "M296.4 30Q325.2 -10 354 30", "o"]], "crop": [0, -50, 388, 150]}],
+    ["Compare the first interval with the second interval. Look at their sizes.", {"k": "own", "marks": [["fill", 34, 18, 38.4, 32, "o"], ["fill", 72.4, 18, 96, 32, "g"]], "crop": [0, -50, 388, 150]}],
+    ["Look at a line with real fifths under it. All 5 intervals are the same size.", {"k": "own", "marks": [["line", 22, 124, 366, 124, "g"], ["line", 34, 112, 34, 136, "g"], ["line", 98, 112, 98, 136, "g"], ["line", 162, 112, 162, 136, "g"], ["line", 226, 112, 226, 136, "g"], ["line", 290, 112, 290, 136, "g"], ["line", 354, 112, 354, 136, "g"], ["t", 66, 148, "1/5", "g", 20], ["t", 130, 148, "1/5", "g", 20], ["t", 194, 148, "1/5", "g", 20], ["t", 258, 148, "1/5", "g", 20], ["t", 322, 148, "1/5", "g", 20]], "crop": [0, 0, 388, 172]}],
+    ["So decide: are Mo's intervals fifths? Circle Yes or No.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the letter at 2/5.",
+  "steps": [
+   "The line has 5 equal intervals. Each one is 1/5.",
+   "2/5 means 2 jumps of 1/5.",
+   "Start at 0. Jump to 1/5. Jump 1 more time.",
+   "So we stop at 2/5. The letter is A."
+  ],
+  "why": "2/5 is 2 jumps of 1/5 from 0.",
+  "say": [
+   "Each jump is 1 fifth.",
+   "2 jumps is 2 fifths.",
+   "The letter is A."
+  ],
+  "answer": "A shows 2/5.",
+  "pic": {
+   "fp": "lujoxy",
+   "make": [
+    ["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, 142, 420, 30, "w"], ["path", "M34 142H454V172H34Z", "n"]], "crop": [0, 0, 488, 180]}],
+    ["Fold the strip into 5 equal parts. Each part is 1/5.", {"k": "own", "marks": [["fill", 34, 142, 420, 30, "w"], ["path", "M34 142H454V172H34ZM118.0 142v30M202.0 142v30M286.0 142v30M370.0 142v30", "n"]], "crop": [0, 0, 488, 180]}],
+    ["Start at 0. Color 1 part, then 1 more part. Which letter is at the end?", {"k": "own", "marks": [["fill", 34, 142, 420, 30, "w"], ["fill", 34, 142, 84.0, 30, "o"], ["path", "M34 142H454V172H34ZM118.0 142v30M202.0 142v30M286.0 142v30M370.0 142v30", "n"], ["t", 160, 157, "?", "r"]], "crop": [0, 0, 488, 180]}]
+   ],
+   "see": [
+    ["Look at the line. The letters A, B and C are at 3 marks.", {"k": "own"}],
+    ["Each interval is 1/5. Jump 1 interval from 0. Now you are at 1/5.", {"k": "own", "marks": [["path", "M34 76Q76.0 16 118 76", "o"], ["t", 76, 10, "1/5", "o", 26]], "crop": [0, -45, 488, 195]}],
+    ["2/5 is 2 fifths. How many jumps from 0 do we need?", [{"k": "own", "marks": [["path", "M34 76Q76.0 16 118 76", "o"]], "crop": [0, -45, 488, 195], "h": 170}, {"k": "bar", "rows": [{"n": [5, 1, "1/5", "o"], "shade": 2, "under": [[0, 1, "2/5"]]}]}]],
+    ["So make the jumps from 0. Circle the letter where you stop.", {"k": "own", "marks": [["path", "M34 76Q76.0 16 118 76", "o"]], "crop": [0, -45, 488, 195]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M34 76Q76.0 16 118 76", "o"], ["t", 76, 10, "1/5", "o", 26]], "crop": [0, -45, 488, 195]},
+    [{"k": "own", "marks": [["path", "M34 76Q76.0 16 118 76", "o"]], "crop": [0, -45, 488, 195], "h": 170}, {"k": "bar", "rows": [{"n": [5, 1, "1/5", "o"], "shade": 2, "under": [[0, 1, "2/5"]]}]}],
+    {"k": "own", "marks": [["path", "M34 76Q76 16 118 76", "o"], ["path", "M118 76Q160 16 202 76", "o"]], "crop": [0, -45, 488, 195]},
+    {"k": "own", "marks": [["path", "M34 76Q76 16 118 76", "o"], ["path", "M118 76Q160 16 202 76", "o"], ["t", 76, 10, "1/5", "o", 26], ["t", 160, 10, "1/5", "o", 26], ["t", 202, 126, "2/5", "b", 30], ["path", "M194 26h16q14 0 14 14v20q0 14 -14 14h-16q-14 0 -14 -14v-20q0 -14 14 -14Z", "b"]], "crop": [0, -45, 488, 195]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many marks make 3 equal intervals.",
+  "steps": [
+   "0 and 1 have marks already. They are the ends.",
+   "Draw a mark at each dot.",
+   "Count the intervals: 1, 2, 3. They are equal. Each one is 1/3.",
+   "So count the new marks: 1, 2. I drew 2 marks."
+  ],
+  "why": "The ends are there already, so we need 1 mark less than the number of intervals.",
+  "say": [
+   "There are 3 equal intervals.",
+   "I drew 2 marks."
+  ],
+  "answer": "I drew 2 marks, one at each dot. Each interval is 1/3.",
+  "pic": {
+   "fp": "15abaqd",
+   "make": [
+    ["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34Z", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Fold the strip into 3 equal parts. Open it.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM140.66666666666669 -40v26M247.33333333333334 -40v26", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Hold the strip on the line. Draw a mark at the first fold. Then do the other fold.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM140.66666666666669 -40v26M247.33333333333334 -40v26", "n"], ["line", 140.7, -14, 140.7, 18, "r"], ["path", "M140.7 20V48", "r"]], "crop": [0, -50, 388, 150]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. Find the dots under it.", {"k": "own", "marks": [["ring", 128.7, 32, 24, 24], ["ring", 235.3, 32, 24, 24]]}],
+    ["Draw a mark at the first dot. 0 to this mark is 1 interval.", {"k": "own", "marks": [["path", "M140.7 20V48", "r"], ["path", "M34 30Q87.35 -14 140.7 30", "o"], ["t", 87, -10, "1", "o"]], "crop": [0, -50, 388, 150]}],
+    ["Check the spaces. We need 3 intervals. They must be the same size.", {"k": "own", "marks": [["path", "M140.7 20V48", "r"], ["path", "M34 30Q87.35 -14 140.7 30", "o"], ["path", "M140.7 30Q194.0 -14 247.3 30", "o"], ["path", "M247.3 30Q300.65 -14 354 30", "o"]], "crop": [0, -50, 388, 150]}],
+    ["So draw a mark at each dot. Count the marks you drew. Do not count 0 and 1.", {"k": "own", "marks": [["path", "M140.7 20V48", "r"]], "crop": [0, -50, 388, 150]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 20, 10, 28, 40], ["ring", 340, 10, 28, 40]], "crop": [0, -50, 388, 150]},
+    {"k": "own", "marks": [["path", "M140.7 20V48", "r"], ["path", "M247.3 20V48", "r"]], "crop": [0, -50, 388, 150]},
+    {"k": "own", "marks": [["path", "M140.7 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M34 30Q87.3 -14 140.7 30", "o"], ["path", "M140.7 30Q194.0 -14 247.3 30", "o"], ["path", "M247.3 30Q300.6 -14 354 30", "o"], ["t", 87, -10, "1", "o", 24], ["t", 194, -10, "2", "o", 24], ["t", 301, -10, "3", "o", 24]], "crop": [0, -50, 388, 150]},
+    {"k": "own", "marks": [["path", "M140.7 20V48", "r"], ["path", "M247.3 20V48", "r"], ["t", 140.7, 2, "1", "b", 28], ["t", 247.3, 2, "2", "b", 28]], "crop": [0, -50, 388, 150]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: where 5/6 is on the line.",
+  "steps": [
+   "Draw a mark at each dot. There are 5 new marks and 6 equal intervals.",
+   "Each interval is 1/6.",
+   "5/6 means 5 jumps of 1/6 from 0.",
+   "So jump 5 times and write A there. A is on the 5th mark, 1 jump before 1."
+  ],
+  "why": "6/6 is 1 whole. 5/6 is 1 jump less.",
+  "say": [
+   "Each jump is 1 sixth.",
+   "I jump 5 times from 0.",
+   "A is 1 jump before 1."
+  ],
+  "answer": "There are 5 marks, one at each dot. Point A is on the 5th mark from 0.",
+  "pic": {
+   "fp": "mx2mhf",
+   "make": [
+    ["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34Z", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Fold the strip in half. Then fold it into 3. Open it. Now it has 6 equal parts.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM87.33333333333334 -40v26M140.66666666666669 -40v26M194.0 -40v26M247.33333333333334 -40v26M300.6666666666667 -40v26", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Hold the strip on the line. Draw a mark at each fold. The first 2 are done.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM87.33333333333334 -40v26M140.66666666666669 -40v26M194.0 -40v26M247.33333333333334 -40v26M300.6666666666667 -40v26", "n"], ["line", 87.3, -14, 87.3, 18, "r"], ["line", 140.7, -14, 140.7, 18, "r"], ["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"]], "crop": [0, -50, 388, 150]}],
+    ["Start at 0. Color 5 of the 6 parts. The first 2 are done. Where does the color end?", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["fill", 34, -40, 106.66666666666667, 26, "o"], ["path", "M34 -40H354V-14H34ZM87.33333333333334 -40v26M140.66666666666669 -40v26M194.0 -40v26M247.33333333333334 -40v26M300.6666666666667 -40v26", "n"], ["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"]], "crop": [0, -50, 388, 150]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. The dots show where the marks go.", {"k": "own"}],
+    ["Draw a mark at each dot. Now there are 6 equal intervals. Each one is 1/6.", {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["t", 61, -10, "1/6", "o", 22]], "crop": [0, -50, 388, 150]}],
+    ["5/6 is 5 jumps of 1/6. Start at 0. Jump 2 times to get to 2/6.", {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["path", "M87.3 30Q114.0 -10 140.7 30", "o"], ["t", 61, -10, "1", "o"], ["t", 114, -10, "2", "o"]], "crop": [0, -50, 388, 150]}],
+    ["So keep jumping. Stop after 5 jumps. Write A on that mark.", {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["path", "M87.3 30Q114.0 -10 140.7 30", "o"], ["t", 61, -10, "1", "o"], ["t", 114, -10, "2", "o"], ["arrow", 146, -10, 196, -10, "o"]], "crop": [0, -50, 388, 150]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"]], "crop": [0, -50, 388, 150]},
+    {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["t", 61, -10, "1/6", "o", 22]], "crop": [0, -50, 388, 150]},
+    {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["path", "M87.3 30Q114.0 -10 140.7 30", "o"], ["t", 61, -10, "1", "o"], ["t", 114, -10, "2", "o"]], "crop": [0, -50, 388, 150]},
+    {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34 30Q60.6 -10 87.3 30", "o"], ["path", "M87.3 30Q114.0 -10 140.7 30", "o"], ["path", "M140.7 30Q167.3 -10 194 30", "o"], ["path", "M194 30Q220.7 -10 247.3 30", "o"], ["path", "M247.3 30Q274.0 -10 300.6 30", "o"], ["t", 61, -10, "1", "o", 24], ["t", 114, -10, "2", "o", 24], ["t", 167, -10, "3", "o", 24], ["t", 221, -10, "4", "o", 24], ["t", 274, -10, "5", "o", 24], ["t", 300.6, 72, "A", "b", 32]], "crop": [0, -50, 388, 150]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is the dot at 1/6?",
+  "steps": [
+   "Eman counted the marks. There are 6 marks.",
+   "A fraction tells about equal intervals. Count the intervals: 5.",
+   "Each interval is one of 5 equal parts. The dot is 1 interval from 0.",
+   "So the dot is at 1/5, not 1/6. Eman is not right. Circle No."
+  ],
+  "why": "We count the intervals, not the marks.",
+  "say": [
+   "There are 5 equal intervals.",
+   "The dot is 1 jump from 0.",
+   "The dot is at 1 fifth."
+  ],
+  "answer": "No, Eman is not right. There are 5 intervals, so the dot is at 1/5.",
+  "pic": {
+   "fp": "goa20s",
+   "make": [
+    ["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34Z", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Fold the strip at each mark. Open it. The parts are equal.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM98.0 -40v26M162.0 -40v26M226.0 -40v26M290.0 -40v26", "n"]], "crop": [0, -50, 388, 150]}],
+    ["Color the part from 0 to the dot. What fraction of the strip is it?", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["fill", 34, -40, 64.0, 26, "o"], ["path", "M34 -40H354V-14H34ZM98.0 -40v26M162.0 -40v26M226.0 -40v26M290.0 -40v26", "n"], ["t", 66, -27, "?", "r", 22]], "crop": [0, -50, 388, 150]}]
+   ],
+   "see": [
+    ["Look at the line and the dot. Eman counts 6 marks and says 1/6.", {"k": "own", "marks": [["ring", 84, 12, 28, 44]]}],
+    ["This is how Eman counts. Eman counts the marks: 0 and 1 are marks too.", {"k": "own", "marks": [["t", 34, 0, "1", "n", 24], ["t", 98, 0, "2", "n", 24], ["t", 162, 0, "3", "n", 24], ["t", 226, 0, "4", "n", 24], ["t", 290, 0, "5", "n", 24], ["t", 354, 0, "6", "n", 24]], "crop": [0, -20, 388, 120]}],
+    ["A fraction tells about the spaces. Draw a jump over each interval. How many jumps to 1?", {"k": "own", "marks": [["path", "M34 30Q66.0 -10 98 30", "o"], ["path", "M98 30Q130.0 -10 162 30", "o"], ["path", "M162 30Q194.0 -10 226 30", "o"], ["path", "M226 30Q258.0 -10 290 30", "o"], ["path", "M290 30Q322.0 -10 354 30", "o"], ["t", 66, -10, "1", "o"], ["t", 130, -10, "2", "o"]], "crop": [0, -50, 388, 150]}],
+    ["The dot is 1 jump from 0. The number of jumps to 1 is the bottom number.", [{"k": "own", "marks": [["path", "M34 30Q66.0 -10 98 30", "o"]], "crop": [0, -50, 388, 150], "h": 160}, {"k": "eq", "rows": ["the dot is at 1/?"]}]],
+    ["So circle Yes or No. Then write the correct fraction for the dot.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the line that is the odd one out.",
+  "steps": [
+   "Count the intervals on A: 4. A shows fourths.",
+   "Count the intervals on B: 4. B shows fourths too. B is just longer.",
+   "Count the intervals on C: 5. C shows fifths.",
+   "So C is the odd one out."
+  ],
+  "why": "The number of equal intervals gives the fraction. The length of the line does not.",
+  "say": [
+   "A and B show fourths.",
+   "C shows fifths.",
+   "C is the odd one out."
+  ],
+  "answer": "C is the odd one out. It shows fifths. A and B show fourths.",
+  "pic": {
+   "fp": "16jxkgu",
+   "make": [
+    ["Cut 3 strips as long as lines A, B and C. A is short. B is long.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[300, "", "w"]]}, {"lab": "B", "parts": [[460, "", "w"]]}, {"lab": "C", "parts": [[380, "", "w"]]}]}]],
+    ["Put strip A on line A. Fold it at each mark. Do the same with strip B.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"lab": "A", "n": [4, 75, "", "o"]}, {"lab": "B", "n": [4, 115, "", "g"]}, {"lab": "C", "parts": [[380, "", "w"]]}]}]],
+    ["Now fold strip C at each mark on line C. Count the parts of each strip.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"lab": "A", "n": [4, 75, "", "o"]}, {"lab": "B", "n": [4, 115, "", "g"]}, {"lab": "C", "n": [5, 76, "", "p"]}]}]]
+   ],
+   "see": [
+    ["Look at the 3 lines. They all go from 0 to 1. Their lengths are different.", {"k": "own"}],
+    ["Look at line A. Draw a jump over each interval. Count the jumps.", {"k": "own", "marks": [["path", "M160 30Q197.5 -10 235 30", "o"], ["path", "M235 30Q272.5 -10 310 30", "o"], ["path", "M310 30Q347.5 -10 385 30", "o"], ["path", "M385 30Q422.5 -10 460 30", "o"], ["t", 197.5, 58, "1", "o", 22], ["t", 272.5, 58, "2", "o", 22], ["t", 347.5, 58, "3", "o", 22], ["t", 422.5, 58, "4", "o", 22]], "crop": [0, -6, 574, 390]}],
+    ["Look at line B. It is longer. Draw the jumps and count them.", {"k": "own", "marks": [["path", "M160 30Q197.5 -10 235 30", "o"], ["path", "M235 30Q272.5 -10 310 30", "o"], ["path", "M310 30Q347.5 -10 385 30", "o"], ["path", "M385 30Q422.5 -10 460 30", "o"], ["t", 197.5, 58, "1", "o", 22], ["t", 272.5, 58, "2", "o", 22], ["t", 347.5, 58, "3", "o", 22], ["t", 422.5, 58, "4", "o", 22], ["path", "M80 169Q137.5 129 195 169", "o"], ["path", "M195 169Q252.5 129 310 169", "o"], ["path", "M310 169Q367.5 129 425 169", "o"], ["path", "M425 169Q482.5 129 540 169", "o"], ["t", 137.5, 197, "1", "o", 22], ["t", 252.5, 197, "2", "o", 22], ["t", 367.5, 197, "3", "o", 22], ["t", 482.5, 197, "4", "o", 22]], "crop": [0, -6, 574, 390]}],
+    ["Look at line C. Draw the jumps. Finish the count.", {"k": "own", "marks": [["path", "M160 30Q197.5 -10 235 30", "o"], ["path", "M235 30Q272.5 -10 310 30", "o"], ["path", "M310 30Q347.5 -10 385 30", "o"], ["path", "M385 30Q422.5 -10 460 30", "o"], ["t", 197.5, 58, "1", "o", 22], ["t", 272.5, 58, "2", "o", 22], ["t", 347.5, 58, "3", "o", 22], ["t", 422.5, 58, "4", "o", 22], ["path", "M80 169Q137.5 129 195 169", "o"], ["path", "M195 169Q252.5 129 310 169", "o"], ["path", "M310 169Q367.5 129 425 169", "o"], ["path", "M425 169Q482.5 129 540 169", "o"], ["t", 137.5, 197, "1", "o", 22], ["t", 252.5, 197, "2", "o", 22], ["t", 367.5, 197, "3", "o", 22], ["t", 482.5, 197, "4", "o", 22], ["path", "M120 308Q158.0 268 196 308", "o"], ["path", "M196 308Q234.0 268 272 308", "o"], ["path", "M272 308Q310.0 268 348 308", "o"], ["path", "M348 308Q386.0 268 424 308", "o"], ["path", "M424 308Q462.0 268 500 308", "o"], ["t", 158.0, 336, "1", "o", 22], ["t", 234.0, 336, "2", "o", 22]], "crop": [0, -6, 574, 390]}],
+    ["So compare the number of intervals, not the length. Circle the letter that is different.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the letter at 3/8.",
+  "steps": [
+   "The line has 8 equal intervals. Each one is 1/8.",
+   "3/8 means 3 jumps of 1/8.",
+   "Start at 0. Jump to 1/8. Jump 2 more times.",
+   "So we stop at 3/8. The letter is B."
+  ],
+  "why": "3/8 is 3 jumps of 1/8 from 0.",
+  "say": [
+   "Each jump is 1 eighth.",
+   "3 jumps is 3 eighths.",
+   "The letter is B."
+  ],
+  "answer": "B shows 3/8.",
+  "pic": {"fp": "22fu8q", "make": [["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, 142, 420, 30, "w"], ["path", "M34 142H454V172H34Z", "n"]], "crop": [0, 0, 488, 180]}], ["Fold the strip into 8 equal parts. Each part is 1/8.", {"k": "own", "marks": [["fill", 34, 142, 420, 30, "w"], ["path", "M34 142H454V172H34ZM86.5 142v30M139 142v30M191.5 142v30M244 142v30M296.5 142v30M349 142v30M401.5 142v30", "n"]], "crop": [0, 0, 488, 180]}], ["Start at 0. Color 1 part, then 2 more parts. Which letter is at the end?", {"k": "own", "marks": [["fill", 34, 142, 420, 30, "w"], ["fill", 34, 142, 52.5, 30, "o"], ["path", "M34 142H454V172H34ZM86.5 142v30M139 142v30M191.5 142v30M244 142v30M296.5 142v30M349 142v30M401.5 142v30", "n"], ["t", 112.75, 157, "?", "r"], ["t", 165.25, 157, "?", "r"]], "crop": [0, 0, 488, 180]}]], "see": [["Look at the line. The letters A, B and C are at 3 marks.", {"k": "own"}], ["Each interval is 1/8. Jump 1 interval from 0. Now you are at 1/8.", {"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"], ["t", 60.25, 10, "1/8", "o", 26]], "crop": [0, -45, 488, 195]}], ["3/8 is 3 eighths. How many jumps from 0 do we need?", [{"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"]], "crop": [0, -45, 488, 195], "h": 170}, {"k": "bar", "rows": [{"n": [8, 1, "1/8", "o"], "shade": 3, "under": [[0, 2, "3/8"]]}]}]], ["So make the jumps from 0. Circle the letter where you stop.", {"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"]], "crop": [0, -45, 488, 195]}]], "write": [{"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"], ["t", 60.25, 10, "1/8", "o", 26]], "crop": [0, -45, 488, 195]}, [{"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"]], "crop": [0, -45, 488, 195], "h": 170}, {"k": "bar", "rows": [{"n": [8, 1, "1/8", "o"], "shade": 3, "under": [[0, 2, "3/8"]]}]}], {"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"], ["path", "M86.5 76Q112.75 16 139 76", "o"], ["path", "M139 76Q165.25 16 191.5 76", "o"]], "crop": [0, -45, 488, 195]}, {"k": "own", "marks": [["path", "M34 76Q60.25 16 86.5 76", "o"], ["path", "M86.5 76Q112.75 16 139 76", "o"], ["path", "M139 76Q165.25 16 191.5 76", "o"], ["t", 60.25, 10, "1/8", "o", 26], ["t", 112.75, 10, "1/8", "o", 26], ["t", 165.25, 10, "1/8", "o", 26], ["t", 191.5, 126, "3/8", "b", 30], ["path", "M183.5 26h16q14 0 14 14v20q0 14 -14 14h-16q-14 0 -14 -14v-20q0 -14 14 -14Z", "b"]], "crop": [0, -45, 488, 195]}]}
  }
 }

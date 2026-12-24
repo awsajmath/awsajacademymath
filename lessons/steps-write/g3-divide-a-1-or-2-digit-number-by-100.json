@@ -68,21 +68,36 @@
   "answer": "32 ÷ 100 = 0.32."
  },
  "wedo-0": {
-  "goal": "We find: 48 ÷ 100.",
+  "goal": "We decide: is 48 ÷ 100 = 40.08?",
   "steps": [
-   "Write 48 in a place value chart: 4 tens and 8 ones.",
+   "Ahmed moved only the 8. The 4 is still in the tens.",
    "÷ 100: every digit moves 2 places to the right.",
-   "4 tens become 4 tenths. 8 ones become 8 hundredths.",
-   "Write 0 in the ones.",
-   "So 48 ÷ 100 = 0.48."
+   "4 tens become 4 tenths. 8 ones become 8 hundredths. Write 0 in the ones.",
+   "So 48 ÷ 100 = 0.48. No, Ahmed is not correct."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 0.48 × 100 = 48.",
+  "why": "Every digit moves 2 places right, not only the 8. Check: 0.48 × 100 = 48.",
   "say": [
    "÷ 100: 2 places right.",
-   "Write 0 in the ones.",
+   "Every digit moves.",
    "48 ÷ 100 = 0.48."
   ],
-  "answer": "48 ÷ 100 = 0.48."
+  "answer": "No. Ahmed moved only the 8. 48 ÷ 100 = 0.48.",
+  "pic": {
+   "fp": "133iope",
+   "make": [
+    ["Build 48 with counters: 4 tens and 8 ones.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "O": 8}]}],
+    ["Divide by 100. Move the 4 tens 2 places right. They are 4 tenths now.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "O": 8}, {"t": 4}]}],
+    ["Now look at the 8 ones. Move them 2 places right too. Which column do they go in?", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 4, "O": 8}, {"t": 4}], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Read what Ahmed says. We check it: 48 ÷ 100.", {"k": "own", "marks": [["ring", 10, 46, 240, 42]]}],
+    ["Write 48 in the chart. It is 4 tens and 8 ones.", {"k": "pv", "cols": "T O . t h", "rows": ["48"]}],
+    ["Ahmed writes 40.08. Look at each digit. Did the 8 move? Did the 4 move?", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["Ahmed", "40.08"]], "hl": ["T"]}],
+    ["÷ 100: every digit moves 2 places right. The 4 moves from the tens to the tenths.", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["÷ 100", ".4"]], "hl": ["t"], "move": [0, 1]}],
+    ["So move the 8 in the same way. Write 0 in the ones. Write 48 ÷ 100. Circle Yes or No.", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["÷ 100", "0.4?"]], "hl": ["h"]}]
+   ]
+  },
+  "fill": ["8"]
  },
  "wedo-1": {
   "goal": "We find: 90 ÷ 100.",
@@ -133,7 +148,8 @@
    "Write 0 in the ones.",
    "45 ÷ 100 = 0.45."
   ],
-  "answer": "45 ÷ 100 = 0.45."
+  "answer": "45 ÷ 100 = 0.45.",
+  "keep": [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", ""]], "same": true}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", ".??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", ".45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", "0.45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t h", "rows": [["start", "45"], ["÷ 100", "0.45"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 100 = {b:0.45}", 36]]}]]
  },
  "youdo-1": {
   "goal": "We find: 64 ÷ 100.",
@@ -166,7 +182,10 @@
    "0.5 × 100 = 50.",
    "0.29 × 100 = 29."
   ],
-  "answer": "50 and 29."
+  "answer": "50 and 29.",
+  "keep": [{"k": "eq", "rows": ["? ÷ 100 = 0.5", "0.5 × 100 = ?"]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", "50"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.29"], ["× 100", "29"]], "move": [0, 1]}, {"k": "eq", "rows": ["[50] ÷ 100 = 0.5", "0.29 = [29] ÷ 100"]}],
+  "seePics": [{"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", ""]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", "?_"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", "5_"]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.5"], ["× 100", "5?"]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "5?"], ["÷ 100", "0.5"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "0.29"], ["× 100", "??"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "T O . t h", "cnt": [{"t": 5}, {}]}, {"k": "eq", "rows": ["? ÷ 100 = 0.5", "0.5 × 100 = ?"]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 5}, {"T": 1}], "gone": {"t": 1}}, {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 5}, {"T": 5}], "gone": {"t": 5}, "hl": ["T"]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 5}], "rows": ["??"]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 2, "h": 9}, {"T": 2, "O": 9}], "gone": {"t": 2, "h": 9}}]
  },
  "youdo-5": {
   "goal": "We find: all that equal 0.4.",
@@ -183,7 +202,8 @@
    "4 ÷ 100 is 0.04.",
    "Three of them match."
   ],
-  "answer": "Circle 40 ÷ 100, 4 ÷ 10 and 0.40."
+  "answer": "Circle 40 ÷ 100, 4 ÷ 10 and 0.40.",
+  "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", ["40 ÷ 100", "4 ÷ 100", "4 ÷ 10", "0.40"], {}]]}, {"k": "sq100", "n": [40, 40, 40], "names": ["40 ÷ 100", "4 ÷ 10", "0.40"]}]]
  },
  "exit-1": {
   "goal": "We find: the missing number.",
@@ -200,7 +220,8 @@
    "50 ÷ 100 = 0.5."
   ],
   "answer": "50 ÷ 100 = 0.5.",
-  "note": "Exit answer key is empty; 50 is worked out (0.5 × 100)."
+  "note": "Exit answer key is empty; 50 is worked out (0.5 × 100).",
+  "keep": [[{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 100 = 0.5", 36], ["eq", "0.5 × 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", "??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.5 × 100 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", "50"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "[?] ÷ 100 = 0.5", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "0.5"], ["× 100", "50"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "{b:50} ÷ 100 = 0.5", 36]]}]]
  },
  "youdo-3": {
   "goal": "We find: 86 ÷ 100, and circle it.",
@@ -232,7 +253,8 @@
    "45 ÷ 100 = 0.45.",
    "True, false, true."
   ],
-  "answer": "True, False (45 ÷ 100 = 0.45), True."
+  "answer": "True, False (45 ÷ 100 = 0.45), True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["", "True or False"], ["7 ÷ 100 = 0.07", "True"], ["45 ÷ 100 = 4.5", "False"], ["60 ÷ 100 = 0.6", "True"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}]
  },
  "youdo-6": {
   "goal": "We find: the total in dirhams, then in riyals.",

@@ -52,7 +52,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Draw the picture graph. 1 circle stands for 2 books.", wide=True,
-             svg=side(BOOKS, picgraph(["Sara", "Omar", "Mariam"], [8, 6, 10], key=2, what="book", title="Books read"), gap=40),
+             svg=side(BOOKS, picgraph(["Sara", "Omar", "Mariam"], [None, None, None], key=2, what="book", per=6, title="Books read"), gap=40),
              work=frame(f'Sara: 8 books = {BOX} circles'), a="4 circles (8 ÷ 2 = 4). Omar 3 circles, Mariam 5 circles."),
         dict(prompt="Draw the bar for dates: 20 children. The scale counts in 5s.",
              svg=bar_graph(["apple", "banana", "dates"], [15, 25, None], 30, step=5, cw=96, gap=34, ylab="Children", fs=30),
@@ -100,7 +100,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.MD.B.3"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.MD.B.3"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To draw a scaled graph, read the key or the scale, count in 2s, 5s or 10s to the number, and draw that many pictures or a bar up to the number.",

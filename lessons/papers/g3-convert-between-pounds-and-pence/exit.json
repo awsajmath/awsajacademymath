@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Convert between pounds and pence",
+  "subtitle": "Convert between riyals and dirhams",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -21,18 +21,18 @@
   {
    "id": "G3_Convert_between_pounds_and_pence-exit-1",
    "n": 1,
-   "prompt": "Convert QR 3 and 65 dh to dirhams.",
+   "prompt": "Convert QR 7 and 45 dh to dirhams.",
    "kind": "number",
    "answer_line": "___ dh",
-   "read_aloud": "Say: \"Convert QR 3 and 65 dh to dirhams.\"",
+   "read_aloud": "Say: \"Convert QR 7 and 45 dh to dirhams.\"",
    "ccss": "2.MD.C.8, 4.MD.A.1",
    "source_lesson": {
-    "title": "Convert between pounds and pence",
+    "title": "Convert between riyals and dirhams",
     "url": "lessons/g3-convert-between-pounds-and-pence/",
     "problem": "Exit 1"
    },
-   "answer": "365 dh",
-   "answer_full": "365 dh",
+   "answer": "745 dh",
+   "answer_full": "745 dh",
    "work": "<p class=\"frame\"><span class=\"box\"></span> dh</p>",
    "boxes": 3,
    "teacher": {
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"Convert 458 dh to riyals and dirhams.\"",
    "ccss": "2.MD.C.8, 4.MD.A.1",
    "source_lesson": {
-    "title": "Convert between pounds and pence",
+    "title": "Convert between riyals and dirhams",
     "url": "lessons/g3-convert-between-pounds-and-pence/",
     "problem": "Exit 2"
    },

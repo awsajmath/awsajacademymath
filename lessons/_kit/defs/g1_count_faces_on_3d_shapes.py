@@ -70,7 +70,7 @@ L = dict(
     wedo=[
         dict(prompt="Talal says a cube has 3 faces. Agree?", svg=mh(solid("cube", 150, "blue", nums=True), 28),
              work=yes_no() + faces("cube"), a="No. Talal only counted the faces in the picture. A cube has 6 faces.",
-             notes="ASK: 'Do you agree with Talal?' Hand out real cubes. Put a sticky dot on each face as you count: 6. SAY: 'A picture can not show the faces at the back. Count on a real cube.'"),
+             notes="ASK: 'Do you agree with Talal?' Hand out real cubes. Put a sticky dot on each face as you count: 6. SAY: 'A picture cannot show the faces at the back. Count on a real cube.'"),
         dict(prompt="Which 2D shapes are the faces?", svg=solid("prism", 160, "purple"),
              work=frame(f'{BOX} triangles and {BOX} rectangles'), a="2 triangles and 3 rectangles: 5 faces in all.",
              notes="Hold a triangular prism. ASK: 'What shape is this face?' (A triangle.) Turn it: 'And this one?' Print the faces in paint or press them in play dough. Count: 2 triangles and 3 rectangles."),
@@ -125,7 +125,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Only the faces in the picture (Talal: 3):</b> hand them a real cube, count all 6.</li><li><b>A curved surface counted as a face:</b> “Is it flat? A face must be flat.”</li><li><b>A 3D shape named by a face (“a square”):</b> “The face is a square; the whole shape is a cube.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, rectangular prism, pyramid, prism, cylinder, cone, sphere. Sticky dots to mark counted faces.</p>
 <h4>Skip if overloaded</h4><p>Protect: count the faces of a cube and a rectangular prism with a solid, and Khadija's “only shape with 6 faces”. Leave Joud's 10 circle faces and Dawood's stickers until face counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rectangular prism 6 faces, cylinder 2 faces and 1 curved surface. Shows: separates a face from a curved surface.</li><li>A square-based pyramid has 4 faces: false, 5. Shows: the base face is not forgotten.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rectangular prism 6 faces, cylinder 2 faces and 1 curved surface. Shows: separates a face from a curved surface.</li></ul>
 <h4>Show call</h4><p>Hold up a real cube with a sticky dot on the 3 faces you can see: “How many faces have no dot? Prove it by touching each one.” (3: the back, the bottom and one side. 3 + 3 = 6.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“A ___ has ___ faces.” “The 2D shapes that make the faces of a ___ are ___.”</p><h4>Support</h4><p>Real solids, nets, sticky dots, paint or play dough to print faces.</p>""",
@@ -151,14 +151,14 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we count the faces of a rectangular prism.", point="A rectangular prism has 6 faces; the net shows them all flat.", steps="1. Touch a face: 1. 2. Turn the solid. 3. Touch and count each new face. 4. Check with the net: 6.",
         say="“Touch each face once. How many?”", student="“A rectangular prism has 6 faces.”",
         ell="Point to each face on the net and count together.", tier2="Open a real cereal box flat and count the 6 faces.",
-        watch="Counting only the 3 faces in the picture. Response: “Turn it round. Where are the others?”"),
+        watch="Counting only the 3 faces in the picture. Response: “Turn it around. Where are the others?”"),
     _gd(intro="In this problem we count the faces of a pyramid.", point="A square-based pyramid has 5 faces: 1 square and 4 triangles.", say="“Do not forget the face on the bottom.”", student="“The 2D shapes that make the faces are a square and triangles.”",
         ell="Frame: “___ square and ___ triangles.”", tier2="Print each face in paint or play dough.",
         watch="Saying 4 (missing the base). Response: “Turn it over. Is there a flat face underneath?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we check if Talal is right about a cube.", point="A picture shows only 3 faces; a cube has 6.", say="“Do you agree with Talal? Count on a real cube.”", student="“Talal is wrong. A cube has 6 faces.”",
-        ell="Teach “hidden” = at the back, we can not see it.", tier2="Put a sticky dot on each face of a real cube.",
+        ell="Teach “hidden” = at the back, we cannot see it.", tier2="Put a sticky dot on each face of a real cube.",
         watch="Agreeing with Talal. Response: hand them a cube and count all 6.", reveals="Whether students count hidden faces."),
     _gd(intro="In this problem we name the 2D shapes on a prism.", point="Name the 2D shape of each face: 2 triangles and 3 rectangles.", say="“Which 2D shape makes this face?”", student="“The faces are triangles and rectangles.”",
         ell="Word bank: triangle, rectangle, square, circle.", tier2="Press each face into play dough and look at the print.",
@@ -174,7 +174,7 @@ _count = "1. Hold the real solid. 2. Touch a face, put a dot on it. 3. Turn it a
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count the faces of a cube.", point="A cube has 6 faces.", steps=_count, tell="“The picture hides 3 faces. Count them too.”",
         ell="Frame on the board: “A cube has ___ faces.”", tier2="Real cube and 6 sticky dots.",
-        watch="Writing 3. Response: “What about the back, the bottom and the side you can not see?”"),
+        watch="Writing 3. Response: “What about the back, the bottom and the side you cannot see?”"),
     _gd(intro="In this problem we count the faces of a rectangular prism.", point="An upright rectangular prism still has 6 faces.", steps=_count, tell="“Standing up or lying down, count every face.”",
         ell="Students say the stem aloud before writing.", tier2="Use a real box.",
         watch="Writing 4 (only the long faces). Response: “Count the top and the bottom too.”"),
@@ -238,7 +238,7 @@ DOT = ["Hold the real {0}.", "Put a sticky dot on each face.", "Turn it and keep
 dots = lambda name, n: [x.format(name, n) for x in DOT]
 add_support(L, {
     "prereq": [
-        S(["Hold a cube and a box.", "Put one face of each on paper and draw round it.", "Cube: every face is the same square."], ["Draw the faces of each shape.", "Circle the shape with all squares."],
+        S(["Hold a cube and a box.", "Put one face of each on paper and draw around it.", "Cube: every face is the same square."], ["Draw the faces of each shape.", "Circle the shape with all squares."],
           "“All the faces of a cube are the same square.”", [S3("cube", "cuboid", show=("faces2d",))]),
         S(["Make a triangle and a hexagon with straws.", "Count the straws: 3 and 6.", "6 sides is a hexagon."], ["Draw each shape.", "Number the sides."],
           "“A hexagon has 6 sides.”", [{"k": "shapes2d", "shapes": ["triangle", "hexagon"], "show": ["sides"]}]),
@@ -248,17 +248,17 @@ add_support(L, {
     "ido": [
         S(dots("box", 6), ["Open a box out flat.", "Number each face of the net 1 to 6."],
           "“The net shows every face flat. 6 faces.”", [S3("cuboid", show=("faces", "net"))]),
-        S(["Hold a square-based pyramid.", "Stand it on a paper and draw round the base: a square.", "Draw round each side face: 4 triangles.", "Count: 1 + 4 = 5."], ["Draw the net: 1 square, 4 triangles.", "Number the faces 1 to 5."],
+        S(["Hold a square-based pyramid.", "Stand it on a paper and draw around the base: a square.", "Draw around each side face: 4 triangles.", "Count: 1 + 4 = 5."], ["Draw the net: 1 square, 4 triangles.", "Number the faces 1 to 5."],
           "“1 square at the bottom and 4 triangles: 5 faces.”", [S3("square pyramid", show=("faces", "net"))]),
     ],
     "wedo": [
-        S(dots("cube", 6), ["Draw the cube net (a cross of 6 squares).", "Color the 3 faces we can see.", "Count the faces we can not see: 3 more."],
+        S(dots("cube", 6), ["Draw the cube net (a cross of 6 squares).", "Color the 3 faces we can see.", "Count the faces we cannot see: 3 more."],
           "“The picture hides 3 faces. 3 + 3 = 6.”", [S3("cube", show=("faces", "net"))]),
         S(["Press each face of a prism into play dough.", "Look at the prints: 2 triangles, 3 rectangles.", "Count all the prints: 5."], ["Draw the faces as 2D shapes.", "Tally the triangles and rectangles."],
           "“The faces are 2 triangles and 3 rectangles.”", [S3("triangular prism", show=("faces", "faces2d"))]),
         S(["Hold a tin.", "Put a flat hand on the top and bottom: flat.", "Roll the tin: the side is curved."], ["Draw 2 circles for the flat faces.", "Draw the side as a curved strip."],
           "“2 flat faces. The side is curved, so it is not a face.”", [S3("cylinder", show=("faces", "faces2d"))]),
-        S(["Hold a ball, a cone and a tin.", "Stand each on paper and draw round the flat faces.", "Ball: 0. Cone: 1 circle. Tin: 2 circles."], ["Draw a table: shape and circle faces.", "Write 0, 1, 2."],
+        S(["Hold a ball, a cone and a tin.", "Stand each on paper and draw around the flat faces.", "Ball: 0. Cone: 1 circle. Tin: 2 circles."], ["Draw a table: shape and circle faces.", "Write 0, 1, 2."],
           "“The cone has 1 circle face and 1 curved surface.”", [S3("sphere", "cone", "cylinder", show=("faces", "faces2d"))]),
     ],
     "youdo": [
@@ -270,7 +270,7 @@ add_support(L, {
           "“A rectangular prism has 6 faces too. Khadija is wrong.”", [S3("cube", "cuboid")]),
         S(["Put the 4 real solids in a row.", "Dot and count the faces of each.", "Write the number under each."], ["Draw a table: A, B, C, D.", "Write 6, 5, 6, 5."],
           "“Count every face, also the hidden ones.”", [S3("cuboid", "square pyramid", "cube", "triangular prism")]),
-        S(["Hold a tin, a ball and a cone.", "Draw round each flat face on paper.", "Match each to its card."], ["Draw the circle faces of each shape.", "Write A, B or C next to each card."],
+        S(["Hold a tin, a ball and a cone.", "Draw around each flat face on paper.", "Match each to its card."], ["Draw the circle faces of each shape.", "Write A, B or C next to each card."],
           "“Tin: 2 circle faces. Cone: 1. Ball: none.”", [S3("cylinder", "sphere", "cone", show=("faces", "faces2d"))]),
         S(["Get 5 tins.", "Put a counter on each circle face: 2 on each tin.", "Count the counters in 2s: 10."], ["Draw 5 tins.", "Draw 2 circles on each and count in 2s."],
           "“Each tin has 2 circle faces. 5 twos make 10.”", [{"k": "equalgroups", "groups": 5, "each": 2, "total": 10, "item": "circle faces"}, S3("cylinder", "cone", "sphere")]),

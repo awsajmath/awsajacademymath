@@ -31,7 +31,17 @@
    "Add 3 each time.",
    "3, 6, 9, 12, 15."
   ],
-  "answer": "The numbers are 3, 6, 9, 12, 15."
+  "answer": "The numbers are 3, 6, 9, 12, 15.",
+  "pic": {
+   "fp": "xbkmmx",
+   "see": [
+    ["Read the boxes: 3, 6, then 12. 2 boxes are empty.", {"k": "own"}],
+    ["Go from 3 to 6. It is 3 more. Each jump is 3 more.", [{"k": "own", "marks": [["path", "M48,-2 Q88.0,-42 128,-2", "g"], ["path", "M117.0,-11 L128,-2 L130.0,-15", "g"], ["t", 88.0, -35, "+3", "g", 20]], "crop": [-4, -50, 432.0, 116]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 21, "lab": "3 + 3 = 6"}]]}]],
+    ["So jump 3 more each time. Write the missing numbers. Check that 12 fits.", {"k": "own", "marks": [["path", "M48,-2 Q88.0,-42 128,-2", "g"], ["path", "M117.0,-11 L128,-2 L130.0,-15", "g"], ["t", 88.0, -35, "+3", "g", 20], ["path", "M132,-2 Q172.0,-42 212,-2", "g"], ["path", "M201.0,-11 L212,-2 L214.0,-15", "g"], ["t", 172.0, -35, "+3", "g", 20], ["path", "M216,-2 Q256.0,-42 296,-2", "g"], ["path", "M285.0,-11 L296,-2 L298.0,-15", "g"], ["t", 256.0, -35, "+3", "g", 20], ["path", "M300,-2 Q340.0,-42 380,-2", "g"], ["path", "M369.0,-11 L380,-2 L382.0,-15", "g"], ["t", 340.0, -35, "+3", "g", 20], ["t", 214, 32.0, "?", "r", 28], ["t", 382, 32.0, "?", "r", 28]], "crop": [-4, -50, 432.0, 116]}]
+   ]
+  },
+  "fill": ["9", "15"],
+  "mid": {"4": ["15", "15"]}
  },
  "warm-2": {
   "goal": "We find: 14 − 6 = ?",
@@ -100,17 +110,17 @@
   "answer": "6 and 15 are multiples of 3."
  },
  "pre-2": {
-  "goal": "We find: 12 cubes in rings of 3. How many groups of 3?",
+  "goal": "We find: how many groups of 3 in 12.",
   "steps": [
-   "Each ring has 3 cubes.",
-   "Count the rings: 1, 2, 3, 4.",
+   "Draw 12 dots. Ring each 3.",
+   "Count the rings.",
    "So there are 4 groups of 3."
   ],
-  "why": "4 rings of 3 make 12. 4 × 3 = 12.",
+  "why": "Each ring holds 3. The rings are the groups.",
   "say": [
-   "Each ring is a group of 3.",
+   "Each ring has 3.",
    "Count the rings.",
-   "There are 4 groups."
+   "4 groups of 3."
   ],
   "answer": "There are 4 groups of 3."
  },
@@ -118,7 +128,7 @@
   "goal": "We find: 6 children make 3 equal teams. How many in each team?",
   "steps": [
    "6 children. 3 equal teams.",
-   "Deal 1 child to each team, round and round.",
+   "Deal 1 child to each team, around and around.",
    "Stop when all 6 are dealt.",
    "Count 1 team: 2.",
    "So there are 2 children in each team. 6 ÷ 3 = 2."
@@ -217,7 +227,7 @@
   "goal": "We find: share 15 pencils into 3 pots. How many in each pot?",
   "steps": [
    "15 pencils. 3 pots.",
-   "Draw 1 pencil in each pot, round and round.",
+   "Draw 1 pencil in each pot, around and around.",
    "Stop when you have drawn 15.",
    "Count 1 pot: 5.",
    "So there are 5 pencils in each pot. 15 ÷ 3 = 5."
@@ -332,12 +342,11 @@
  "youdo-7": {
   "goal": "We find: 15 boys and 12 girls make teams of 3. How many teams?",
   "steps": [
-   "15 boys and 12 girls make teams of 3.",
+   "There are 15 boys and 12 girls. They make teams of 3.",
    "First find all the children: 15 + 12 = 27.",
-   "Teams of 3 means groups of 3: divide.",
-   "Count up in 3s to 27: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
-   "That is 9 jumps. 27 ÷ 3 = 9.",
-   "So there are 9 teams."
+   "Cut 27 into teams of 3: divide.",
+   "Jump in 3s to 27. Count the jumps.",
+   "So 27 ÷ 3 = 9. There are 9 teams."
   ],
   "why": "27 children in groups of 3 make 9 teams. 9 × 3 = 27.",
   "say": [
@@ -346,38 +355,78 @@
    "27 ÷ 3 = 9.",
    "There are 9 teams."
   ],
-  "answer": "There are 9 teams."
+  "answer": "There are 9 teams.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["", [[15, "15 boys", "r"], [12, "12 girls", "b"]]]], {"top": "27"}]]}, {"k": "gk", "p": [["bar", [["", [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [18, "how many 3s?", "e"]]]], {"top": "27"}]]}, {"k": "gk", "p": [["nl", 0, 27, 3, {"m": {"27": "b"}, "l": 1, "j": [[0, 3, "+3", 1], [3, 6, "+3", 1], [6, 9, "+3", 1], [9, 12, "+3", 1], [12, 15, "+3", 1], [15, 18, "+3", 1], [18, 21, "+3", 1], [21, 24, "+3", 1], [24, 27, "+3", 1]]}]]}, {"k": "gk", "p": [["nl", 0, 27, 3, {"m": {"27": "b"}, "l": 1, "j": [[0, 3, "1", 1], [3, 6, "2", 1], [6, 9, "3", 1], [9, 12, "4", 1], [12, 15, "5", 1], [15, 18, "6", 1], [18, 21, "7", 1], [21, 24, "8", 1], [24, 27, "9", 1]]}], ["eq", "27 ÷ 3 = [9]", 34]]}]
  },
  "exit-0": {
-  "goal": "We find: Ebtisam shares 21 balloons into 3 bags. How many in each bag?",
+  "goal": "We find: Ebtisam shares 12 balloons into 3 bags. How many in each bag?",
   "steps": [
-   "21 balloons. 3 bags.",
-   "Deal 1 balloon to each bag, round and round.",
-   "Stop when all 21 are dealt.",
-   "Count 1 bag: 7.",
-   "So there are 7 balloons in each bag. 21 ÷ 3 = 7."
+   "12 balloons. 3 bags.",
+   "Deal 1 balloon to each bag, around and around.",
+   "Stop when all 12 are dealt.",
+   "Count 1 bag: 4.",
+   "So there are 4 balloons in each bag. 12 ÷ 3 = 4."
   ],
-  "why": "3 bags of 7 make 21. 7 × 3 = 21.",
+  "why": "3 bags of 4 make 12. 4 × 3 = 12.",
   "say": [
    "Share into 3 bags.",
-   "7 in each bag.",
-   "21 ÷ 3 = 7."
+   "4 in each bag.",
+   "12 ÷ 3 = 4."
   ],
-  "answer": "There are 7 balloons in each bag."
+  "answer": "There are 4 balloons in each bag.",
+  "keep": [[{"k": "gk", "p": [["cu", [[12, "r"]], {"per": 11}]]}, {"k": "grp", "n": 3, "each": 0}], [{"k": "gk", "p": [["cu", [[9, "r"]], {"per": 11}]]}, {"k": "grp", "n": 3, "each": 1}], {"k": "grp", "n": 3, "each": 4}, {"k": "grp", "n": 3, "each": 4, "ring": [0]}, [{"k": "grp", "n": 3, "each": 4, "ring": [0]}, {"k": "eq", "rows": ["12 ÷ 3 = 4"]}]]
  },
  "exit-1": {
-  "goal": "We find: how many groups of 3 can be made from 30?",
+  "goal": "We find: how many groups of 3 can be made from 33?",
   "steps": [
-   "Count up in 3s to 30: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
-   "Count the jumps: 10.",
-   "So 10 groups of 3 can be made. 30 ÷ 3 = 10."
+   "Count up in 3s to 33: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33.",
+   "Each jump is 1 group of 3. Count the jumps.",
+   "So 11 groups of 3 can be made. 33 ÷ 3 = 11."
   ],
-  "why": "10 groups of 3 make 30. 10 × 3 = 30.",
+  "why": "11 groups of 3 make 33. 11 × 3 = 33.",
   "say": [
-   "Count in 3s to 30.",
-   "10 jumps.",
-   "30 ÷ 3 = 10."
+   "Count in 3s to 33.",
+   "11 jumps.",
+   "33 ÷ 3 = 11."
   ],
-  "answer": "10 groups of 3 can be made."
+  "answer": "11 groups of 3 can be made.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 33, 3, {"j": [[0, 3, "+3", 0], [3, 6, "+3", 0], [6, 9, "+3", 0], [9, 12, "+3", 0], [12, 15, "+3", 0], [15, 18, "+3", 0], [18, 21, "+3", 0], [21, 24, "+3", 0], [24, 27, "+3", 0], [27, 30, "+3", 0], [30, 33, "+3", 0]], "l": 3}]]}, {"k": "gk", "p": [["nl", 0, 33, 3, {"j": [[0, 3, "1", 0], [3, 6, "2", 0], [6, 9, "3", 0], [9, 12, "4", 0], [12, 15, "5", 0], [15, 18, "6", 0], [18, 21, "7", 0], [21, 24, "8", 0], [24, 27, "9", 0], [27, 30, "10", 0], [30, 33, "11", 0]], "l": 3}], ["eq", "33 ÷ 3 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 33, 3, {"j": [[0, 3, "1", 0], [3, 6, "2", 0], [6, 9, "3", 0], [9, 12, "4", 0], [12, 15, "5", 0], [15, 18, "6", 0], [18, 21, "7", 0], [21, 24, "8", 0], [24, 27, "9", 0], [27, 30, "10", 0], [30, 33, "11", 0]], "l": 3}], ["eq", "33 ÷ 3 = {b:11}", 38]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: how much is in each part when we share 33 into 3 equal parts.",
+  "steps": [
+   "The whole bar is 33.",
+   "It has 3 equal parts.",
+   "33 is 3 tens and 3 ones. Put 1 ten and 1 one in each part.",
+   "So each part is 11. 33 ÷ 3 = 11."
+  ],
+  "why": "3 parts of 11 make 33. 3 × 11 = 33.",
+  "say": [
+   "33 is 3 tens and 3 ones.",
+   "1 ten and 1 one in each part.",
+   "Each part is 11.",
+   "33 ÷ 3 = 11."
+  ],
+  "answer": "Each part is 11.",
+  "ask": "33 is shared into 3 equal parts. Complete the bar model. // 33 ÷ 3 = [11]",
+  "pic": {"fp": "1sk7wpm", "first": true, "make": [["Build 33: 3 rods and 3 cubes.", {"k": "gk", "p": [["b10", 0, 3, 3, {"lab": "33"}]]}], ["Share the rods into 3 equal parts. 1 rod in each.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], {"gap": 70}]]}], ["Now share the cubes too. How much is in each part?", {"k": "gk", "p": [["row", ["b10", 0, 1, 1, {"lab": "?"}], ["b10", 0, 1, 1, {"lab": "?"}], ["b10", 0, 1, 1, {"lab": "?"}], {"gap": 70}]]}]], "see": [["Look at the bar. The whole bar is 33.", {"k": "own", "marks": [["ring", 196, 2, 68, 34]]}], ["The bar has 3 equal parts. How much is in each part?", {"k": "own", "marks": [["t", 86, 88, "?", "r", 30], ["t", 230, 88, "?", "r", 30], ["t", 374, 88, "?", "r", 30]]}], ["Share the 3 tens. Each part gets 1 ten.", [{"k": "own", "h": 150, "marks": [["t", 86, 88, "?", "r", 30], ["t", 230, 88, "?", "r", 30], ["t", 374, 88, "?", "r", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], ["b10", 0, 1, 0, {}], {"gap": 70}]]}]], ["So share the 3 ones too. Write the same number in each box.", [{"k": "own", "h": 150, "marks": [["t", 86, 88, "?", "r", 30], ["t", 230, 88, "?", "r", 30], ["t", 374, 88, "?", "r", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 1, {}], ["b10", 0, 1, 1, {}], ["b10", 0, 1, 1, {}], {"gap": 70}]]}]]], "write": [{"k": "own", "marks": [["ring", 196, 2, 68, 34]]}, {"k": "own", "marks": [["path", "M14 56H446V120H14Z", "y"]]}, [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 1, 1, {}], ["b10", 0, 1, 1, {}], ["b10", 0, 1, 1, {}], {"gap": 70}]]}], [{"k": "own", "h": 150, "marks": [["t", 86, 88, "11", "b", 30], ["t", 230, 88, "11", "b", 30], ["t", 374, 88, "11", "b", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 1, {}], ["b10", 0, 1, 1, {}], ["b10", 0, 1, 1, {}], {"gap": 70}]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: True or False for each one.",
+  "steps": [
+   "Row 1: 6 × 3 = 18. We need 21, so 6 is too small.",
+   "Row 2: 4 × 3 = 12. It fits.",
+   "Row 3: 9 × 3 = 27. It fits.",
+   "So circle False, True, True."
+  ],
+  "why": "4 × 3 = 12 and 9 × 3 = 27. 7 × 3 = 21, so 21 ÷ 3 is 7, not 6.",
+  "say": [
+   "Check with 3 times facts.",
+   "False, true, true.",
+   "21 ÷ 3 = 7, not 6."
+  ],
+  "answer": "False (21 ÷ 3 = 7). True. True.",
+  "ask": "Circle True or False.   21 ÷ 3 = 6 {True|*False} // 12 ÷ 3 = 4 {*True|False}   27 ÷ 3 = 9 {*True|False}",
+  "pic": {"fp": "8dra3c", "first": true, "make": [["Take 21 counters. Make groups of 3. How many groups?", {"k": "gk", "p": [["grp", 7, 3, {"k": "ring"}]]}], ["Take 12 counters. Make groups of 3. How many groups?", {"k": "gk", "p": [["grp", 4, 3, {"k": "ring"}]]}], ["Take 27 counters. Make groups of 3. How many groups?", {"k": "gk", "p": [["grp", 9, 3, {"k": "ring"}]]}]], "see": [["Here are 21 counters in groups of 3. Count the groups. Is it 6?", {"k": "gk", "p": [["grp", 7, 3, {"k": "ring"}], ["eq", "21 ÷ 3 = [?]", 36]]}], ["Here are 12 counters in groups of 3. Is it 4 groups?", {"k": "gk", "p": [["grp", 4, 3, {"k": "ring"}], ["eq", "12 ÷ 3 = [?]", 36]]}], ["Here are 27 counters in groups of 3. Is it 9 groups?", {"k": "gk", "p": [["grp", 9, 3, {"k": "ring"}], ["eq", "27 ÷ 3 = [?]", 36]]}], ["So check each row with a 3 times fact. Circle True or False.", {"k": "eq", "rows": ["? × 3 = 21", "? × 3 = 12", "? × 3 = 27"]}]], "write": [{"k": "gk", "p": [["grp", 6, 3, {"k": "ring"}], ["eq", "6 × 3 = 18", 36]]}, {"k": "gk", "p": [["grp", 4, 3, {"k": "ring"}], ["eq", "4 × 3 = 12", 36]]}, {"k": "gk", "p": [["grp", 9, 3, {"k": "ring"}], ["eq", "9 × 3 = 27", 36]]}, {"k": "gk", "p": [["col", ["row", ["eq", "21 ÷ 3 = 6", 32], ["opt", ["True", ["False", "now"]], {"z": 24}], {"gap": 30}], ["row", ["eq", "12 ÷ 3 = 4", 32], ["opt", [["True", "now"], "False"], {"z": 24}], {"gap": 30}], ["row", ["eq", "27 ÷ 3 = 9", 32], ["opt", [["True", "now"], "False"], {"z": 24}], {"gap": 30}]]]}]}
  }
 }

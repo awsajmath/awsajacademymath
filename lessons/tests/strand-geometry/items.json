@@ -1,5 +1,5 @@
 {
- "about": "Strand placement test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
+ "about": "Strand assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Geometry",
  "slug": "geometry",
  "pass_mark": 2,
@@ -463,27 +463,22 @@
        "id": "GEO-G4-A2",
        "n": 2,
        "ccss": [
-        "4.MD.C.7"
+        "4.G.A.2"
        ],
-       "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle.",
-       "help": "The whole angle is 120 degrees. One part is 45 degrees. How many degrees is the other part?",
-       "kind": "measure",
+       "prompt": "Which one is a right triangle? Write the letter.",
+       "form_prompt": "Which one is a right triangle? Write the letter.",
+       "help": "Look at triangles A, B and C. Which one is a right triangle? Write the letter.",
+       "kind": "text",
        "choices": [],
-       "answer": "75°",
+       "answer": "A",
        "accept": [
-        "75",
-        "75°",
-        "75 °",
-        "75 degrees",
-        "seventy-five",
-        "seventy-five degrees",
-        "seventy five"
+        "A",
+        "a"
        ],
-       "read_aloud": "The whole angle is 120 degrees. One part is 45 degrees. How many degrees is the other part?",
-       "picture": "The lesson picture with new numbers: angle_split([45, 75], unknown=1, whole=\"120°\", R=190): one angle split by a ray into 2 parts, one labeled 45°, the other ?, with an outer arc labeled 120°",
+       "read_aloud": "Look at triangles A, B and C. Which one is a right triangle? Write the letter.",
+       "picture": "3 triangles A, B and C; A has 1 right angle and is turned",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G4-A2.png",
-       "source_lesson": "g4-calculate-angles-around-a-point"
+       "source_lesson": "g4-sort-shapes-by-lines-and-angles"
       },
       {
        "id": "GEO-G4-A3",
@@ -1032,27 +1027,22 @@
        "id": "GEO-G4-B2",
        "n": 2,
        "ccss": [
-        "4.MD.C.7"
+        "4.G.A.2"
        ],
-       "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle.",
-       "help": "The whole angle is 135 degrees. One part is 50 degrees. How many degrees is the other part?",
-       "kind": "measure",
+       "prompt": "Which one is a right triangle? Write the letter.",
+       "form_prompt": "Which one is a right triangle? Write the letter.",
+       "help": "Look at triangles A, B and C. Which one is a right triangle? Write the letter.",
+       "kind": "text",
        "choices": [],
-       "answer": "85°",
+       "answer": "C",
        "accept": [
-        "85",
-        "85°",
-        "85 °",
-        "85 degrees",
-        "eighty-five",
-        "eighty-five degrees",
-        "eighty five"
+        "C",
+        "c"
        ],
-       "read_aloud": "The whole angle is 135 degrees. One part is 50 degrees. How many degrees is the other part?",
-       "picture": "The lesson picture with new numbers: angle_split([50, 85], unknown=1, whole=\"135°\", R=190): one angle split by a ray into 2 parts, one labeled 50°, the other ?, with an outer arc labeled 135°",
+       "read_aloud": "Look at triangles A, B and C. Which one is a right triangle? Write the letter.",
+       "picture": "3 triangles A, B and C; C has 1 right angle and is turned",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G4-B2.png",
-       "source_lesson": "g4-calculate-angles-around-a-point"
+       "source_lesson": "g4-sort-shapes-by-lines-and-angles"
       },
       {
        "id": "GEO-G4-B3",
@@ -1166,5 +1156,5 @@
   }
  },
  "title": "Strand placement test: Geometry",
- "restored": "Tim 16 Dec: the hand-made strand tests of 28 Nov, word for word; only the name (Strand placement test) and CCSS codes on each problem changed. render_strand_test.py skips this strand."
+ "restored": "Tim 16 Dec: the hand-made strand tests of 28 Nov, word for word; only the name (Strand placement test) and CCSS codes on each problem changed. render_strand_test.py skips this strand. 23 Dec: Grade 4 question 17 (missing angle, 4.MD.C.7) is now find the right triangle (4.G.A.2), from a new lesson (Tim)."
 }

@@ -103,7 +103,10 @@
    "It fits the corner.",
    "It is a right angle."
   ],
-  "answer": "The angle is a right angle."
+  "answer": "The angle is a right angle.",
+  "keep": [{"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"]], "crop": [-6.0, -6.0, 206.0, 206.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"], ["t", 97.0, 213.0, "the same as the corner", "b", 30]], "crop": [-25.6, -6.0, 245.1, 232.0]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"], ["t", 97.0, 213.0, "right angle", "b", 30]], "crop": [-6.0, -6.0, 206.0, 232.0]}],
+  "seePics": [{"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"]], "crop": [-6.0, -6.0, 206.0, 206.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"], ["t", 97.0, 213.0, "smaller, the same or bigger?", "r", 30]], "crop": [-57.0, -6.0, 307.9, 232.0]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"], ["t", 97.0, 213.0, "acute, right or obtuse?", "r", 30]], "crop": [-30.8, -6.0, 255.6, 232.0]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M22.0,172.0 L92.0,172.0 L92.0,102.0 L22.0,102.0 Z", "o"]], "crop": [-6.0, -6.0, 206.0, 206.0]}]
  },
  "ido-1": {
   "goal": "We decide: the name of the angle.",
@@ -119,7 +122,10 @@
    "It is smaller than a right angle.",
    "It is acute."
   ],
-  "answer": "The angle is acute."
+  "answer": "The angle is acute.",
+  "keep": [{"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"]], "crop": [-6.0, -6.0, 201.0, 179.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"], ["t", 94.5, 184.3, "smaller than the corner", "b", 30]], "crop": [-16.5, -6.0, 222.1, 201.6]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"], ["t", 94.5, 184.3, "acute", "b", 30]], "crop": [-6.0, -6.0, 201.0, 201.6]}],
+  "seePics": [{"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"]], "crop": [-6.0, -6.0, 201.0, 179.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"], ["t", 94.5, 184.3, "smaller, the same or bigger?", "r", 30]], "crop": [-39.3, -6.0, 267.6, 201.6]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"], ["t", 94.5, 184.3, "acute, right or obtuse?", "r", 30]], "crop": [-16.5, -6.0, 222.1, 201.6]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M22.0,144.9 L85.7,127.8 L68.6,64.0 L4.9,81.2 Z", "o"]], "crop": [-6.0, -6.0, 201.0, 179.0]}]
  },
  "ido-2": {
   "goal": "We decide: the name of the angle.",
@@ -135,7 +141,10 @@
    "It is bigger than a right angle.",
    "It is obtuse."
   ],
-  "answer": "The angle is obtuse."
+  "answer": "The angle is obtuse.",
+  "keep": [{"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"]], "crop": [-6.0, -6.0, 310.0, 162.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"], ["t", 149.0, 167.9, "bigger than the corner", "b", 30]], "crop": [-6.0, -6.0, 310.0, 185.8]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"], ["t", 149.0, 167.9, "obtuse", "b", 30]], "crop": [-6.0, -6.0, 310.0, 185.8]}],
+  "seePics": [{"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"]], "crop": [-6.0, -6.0, 310.0, 162.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"], ["t", 149.0, 167.9, "smaller, the same or bigger?", "r", 30]], "crop": [-6.0, -6.0, 310.0, 185.8]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"], ["t", 149.0, 167.9, "acute, right or obtuse?", "r", 30]], "crop": [-6.0, -6.0, 310.0, 185.8]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M128.1,128.1 L189.2,117.3 L178.4,56.3 L117.3,67.0 Z", "o"]], "crop": [-6.0, -6.0, 310.0, 162.0]}]
  },
  "youdo-0": {
   "goal": "We decide: the name of the angle.",
@@ -196,5 +205,337 @@
    "It is a right angle."
   ],
   "answer": "b) right. The angle is a right angle."
+ },
+ "exit-1": {
+  "goal": "We decide: is an acute angle a greater turn than a right angle?",
+  "steps": [
+   "A right angle is a quarter turn.",
+   "An acute angle opens less than a quarter turn.",
+   "An acute angle is a smaller turn, not a greater turn.",
+   "So circle False."
+  ],
+  "why": "An acute angle fits inside a right angle.",
+  "say": [
+   "A right angle: a quarter turn.",
+   "Acute is less.",
+   "It is False."
+  ],
+  "answer": "False. An acute angle is less than a quarter turn."
+ },
+ "wedo-2": {
+  "goal": "We decide: is an obtuse angle less than a right angle?",
+  "steps": [
+   "A right angle is a quarter turn.",
+   "An obtuse angle opens more than a quarter turn.",
+   "An obtuse angle is greater, not less.",
+   "So circle False."
+  ],
+  "why": "An obtuse angle opens past a right angle.",
+  "say": [
+   "A right angle: a quarter turn.",
+   "Obtuse is greater.",
+   "It is False."
+  ],
+  "answer": "False. An obtuse angle is greater than a right angle."
+ },
+ "pre-0": {
+  "goal": "We find: the angle that is a quarter turn.",
+  "steps": [
+   "A quarter turn is a right angle.",
+   "B opens less than the checker. B is not a quarter turn.",
+   "C opens more than the checker. C is not a quarter turn.",
+   "So both lines of A fit the checker. Circle A."
+  ],
+  "why": "A quarter turn makes a right angle, like the corner of a square.",
+  "say": [
+   "A quarter turn is a right angle.",
+   "I use the checker.",
+   "Both lines must fit."
+  ],
+  "answer": "A is a quarter turn.",
+  "pic": {
+   "fp": "1xd3eqn",
+   "see": [
+    ["Look at the 3 angles: A, B and C. Which one is a quarter turn?", {"k": "own"}],
+    ["The corner of a square is a quarter turn. We use a square as a checker.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 120, "lab": "checker"}], ["ang", 90, {"r": 1, "lab": "quarter turn"}]]]}]],
+    ["Put the checker on angle A. Put one side on one line. Does the other line fit?", {"k": "own", "marks": [["path", "M54.0 122.0L114.0 122.0L114.0 62.0L54.0 62.0Z", "g"]]}],
+    ["Put the checker on angle B. Put one side on one line. Does the other line fit?", {"k": "own", "marks": [["path", "M293.0 115.1L352.1 104.7L341.6 45.6L282.6 56.0Z", "g"]]}],
+    ["Put the checker on angle C. Put one side on one line. Does the other line fit?", {"k": "own", "marks": [["path", "M86.3 330.1L146.3 330.1L146.3 270.1L86.3 270.1Z", "g"]]}],
+    ["So circle the angle where both lines fit the checker.", {"k": "own", "marks": [["path", "M54.0 122.0L114.0 122.0L114.0 62.0L54.0 62.0Z", "g"], ["path", "M293.0 115.1L352.1 104.7L341.6 45.6L282.6 56.0Z", "g"], ["path", "M86.3 330.1L146.3 330.1L146.3 270.1L86.3 270.1Z", "g"]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: all the acute angles.",
+  "steps": [
+   "An acute angle is less than a right angle.",
+   "B fits the checker. It is a right angle.",
+   "D opens more than the checker. It is obtuse.",
+   "A and C are left. Both open less than the checker.",
+   "So A and C are acute. Circle A and C."
+  ],
+  "why": "Acute angles turn less than a right angle.",
+  "say": [
+   "Acute is less than a right angle.",
+   "I test each angle.",
+   "A and C open less."
+  ],
+  "answer": "A and C are the acute angles.",
+  "pic": {
+   "fp": "udnknd",
+   "make": [
+    ["Take a square piece of paper. Its corner is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 130, "lab": "checker"}]]]}],
+    ["Open 2 straws to fit the corner. This is a right angle.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}]}],
+    ["Close the straws a little. Now they open less than a right angle. This is acute.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[50, "", "r"]], "t": "acute angle"}]}],
+    ["Now open the straws more than the corner. Is this angle acute?", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[50, "", "r"]], "t": "acute angle"}, {"parts": [[130, "", "b"]], "t": "?"}]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. We look for acute angles. Acute means less than a right angle.", {"k": "own"}],
+    ["Put the checker on angle A. Does angle A open less than the checker, the same, or more?", {"k": "own", "marks": [["path", "M65.5 112.1L125.5 112.1L125.5 52.1L65.5 52.1Z", "g"]]}],
+    ["Put the checker on angle B. Does angle B open less than the checker, the same, or more?", {"k": "own", "marks": [["path", "M346.7 116.0L403.1 95.5L382.6 39.1L326.2 59.6Z", "g"]]}],
+    ["Put the checker on angle C. Does angle C open less than the checker, the same, or more?", {"k": "own", "marks": [["path", "M77.0 330.0L123.0 291.4L84.4 245.5L38.4 284.0Z", "g"]]}],
+    ["Put the checker on angle D. Does angle D open less than the checker, the same, or more?", {"k": "own", "marks": [["path", "M369.6 308.0L429.6 308.0L429.6 248.0L369.6 248.0Z", "g"]]}],
+    ["So circle all the angles that open less than the checker.", {"k": "own", "marks": [["path", "M65.5 112.1L125.5 112.1L125.5 52.1L65.5 52.1Z", "g"], ["path", "M346.7 116.0L403.1 95.5L382.6 39.1L326.2 59.6Z", "g"], ["path", "M77.0 330.0L123.0 291.4L84.4 245.5L38.4 284.0Z", "g"], ["path", "M369.6 308.0L429.6 308.0L429.6 248.0L369.6 248.0Z", "g"]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the right, acute and obtuse angles in the shape.",
+  "steps": [
+   "a and d fit the checker. They are right angles.",
+   "c opens less than the checker. It is acute.",
+   "b opens more than the checker. It is obtuse.",
+   "So the right angles are a and d, the acute angle is c, and the obtuse angle is b."
+  ],
+  "why": "We compare each angle with a right angle: the same, less or more.",
+  "say": [
+   "a and d are right angles.",
+   "c is acute.",
+   "b is obtuse."
+  ],
+  "answer": "Right angles: a and d. Acute angle: c. Obtuse angle: b.",
+  "pic": {
+   "fp": "115m0n9",
+   "make": [
+    ["Take a square piece of paper. Its corner is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 130, "lab": "checker"}]]]}],
+    ["Open 2 straws to fit the corner. This is a right angle.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}]}],
+    ["Close the straws a little. Now they open less than a right angle. This is acute.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[50, "", "r"]], "t": "acute angle"}]}],
+    ["Open the straws more. Now they open more than a right angle. This is obtuse.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[130, "", "b"]], "t": "obtuse angle"}]}]
+   ],
+   "see": [
+    ["Look at the shape. It has 4 angles: a, b, c and d.", {"k": "own", "crop": [-4, -4, 418, 268]}],
+    ["Put the checker inside corner a. Does angle a open less, the same, or more?", {"k": "own", "marks": [["path", "M30.0 30.0L90.0 30.0L90.0 90.0L30.0 90.0Z", "g"]], "crop": [-4, -4, 418, 268]}],
+    ["Put the checker inside corner b. Does angle b open less, the same, or more?", {"k": "own", "marks": [["path", "M280.0 30.0L220.0 30.0L220.0 90.0L280.0 90.0Z", "g"]], "crop": [-4, -4, 418, 268]}],
+    ["Put the checker inside corner c. Does angle c open less, the same, or more?", {"k": "own", "marks": [["path", "M380.0 230.0L320.0 230.0L320.0 170.0L380.0 170.0Z", "g"]], "crop": [-4, -4, 418, 268]}],
+    ["Put the checker inside corner d. Does angle d open less, the same, or more?", {"k": "own", "marks": [["path", "M30.0 230.0L90.0 230.0L90.0 170.0L30.0 170.0Z", "g"]], "crop": [-4, -4, 418, 268]}],
+    ["So write each letter. Same: right angle. Less: acute angle. More: obtuse angle.", [{"k": "own", "marks": [["path", "M30.0 30.0L90.0 30.0L90.0 90.0L30.0 90.0Z", "g"], ["path", "M280.0 30.0L220.0 30.0L220.0 90.0L280.0 90.0Z", "g"], ["path", "M380.0 230.0L320.0 230.0L320.0 170.0L380.0 170.0Z", "g"], ["path", "M30.0 230.0L90.0 230.0L90.0 170.0L30.0 170.0Z", "g"]], "h": 230, "crop": [-4, -4, 418, 268]}, {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right"}, {"parts": [[50, "", "r"]], "t": "acute"}, {"parts": [[130, "", "b"]], "t": "obtuse"}]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw 2 acute angles.",
+  "steps": [
+   "An acute angle is less than a right angle.",
+   "Draw a line along the dots.",
+   "Draw a second line from the same point. Stay inside the checker.",
+   "Do it again with a new point.",
+   "So both angles open less than the checker. They are acute."
+  ],
+  "why": "An acute angle turns less than a right angle.",
+  "say": [
+   "I draw the first line.",
+   "The second line stays inside.",
+   "My angle is acute."
+  ],
+  "answer": "Draw 2 angles that are each less than a right angle.",
+  "pic": {
+   "fp": "441ebm",
+   "make": [
+    ["Take a square piece of paper. Its corner is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 130, "lab": "checker"}]]]}],
+    ["Open 2 straws to fit the corner. This is a right angle.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}]}],
+    ["Close the straws a little. Now they open less than the corner. This angle is acute.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[70, "", "r"]], "t": "acute angle"}]}],
+    ["Close them more. Is the angle still less than the corner?", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[70, "", "r"]], "t": "acute angle"}, {"parts": [[35, "", "r"]], "t": "?"}]}]
+   ],
+   "see": [
+    ["Look at the dots. We draw 2 acute angles here. Acute means less than a right angle.", {"k": "own"}],
+    ["Put a point on a dot. Draw a line along the dots.", {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"]]}],
+    ["Put the corner of the checker on the point. The sides make a right angle.", {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["path", "M17.0 187.0L119.0 187.0L119.0 85.0L17.0 85.0Z", "g"]]}],
+    ["Your angle must be less. The second line must go inside the checker, in the yellow part.", {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["path", "M17.0 187.0L119.0 187.0L119.0 85.0L17.0 85.0Z", "g"]]}],
+    ["So draw the second line from the point, in the yellow part. Then draw one more angle.", {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["fill", 187, 85, 102, 102, "y"], ["line", 187, 187, 289, 187, "b"], ["dot", 187, 187, "b"]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"]]},
+    {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["path", "M17 187H119V85H17Z", "g"], ["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 85, 85, "b"], ["dot", 17, 187, "b"]]},
+    {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 85, 85, "b"], ["dot", 17, 187, "b"], ["fill", 187, 85, 102, 102, "y"], ["line", 187, 187, 289, 187, "b"], ["line", 187, 187, 289, 119, "b"], ["dot", 187, 187, "b"]]},
+    {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["fill", 187, 85, 102, 102, "y"], ["path", "M17 187H119V85H17Z", "g"], ["path", "M187 187H289V85H187Z", "g"], ["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 85, 85, "b"], ["dot", 17, 187, "b"], ["line", 187, 187, 289, 187, "b"], ["line", 187, 187, 289, 119, "b"], ["dot", 187, 187, "b"]]}
+   ]
+  },
+  "note": "Many answers are possible. Each angle that turns less than a right angle is correct."
+ },
+ "youdo-6": {
+  "goal": "We find: how many right angles and how many obtuse angles.",
+  "steps": [
+   "d and e have a square mark. They are right angles.",
+   "a and c open more than the checker. They are obtuse.",
+   "b opens more than the checker too. It is obtuse.",
+   "So there are 2 right angles and 3 obtuse angles."
+  ],
+  "why": "A right angle fits the checker. An obtuse angle opens more.",
+  "say": [
+   "d and e are right angles.",
+   "a, b and c are obtuse.",
+   "2 right and 3 obtuse."
+  ],
+  "answer": "There are 2 right angles and 3 obtuse angles.",
+  "pic": {
+   "fp": "1qdfep",
+   "make": [
+    ["Take a square piece of paper. Its corner is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 130, "lab": "checker"}]]]}],
+    ["Open 2 straws to fit the corner. This is a right angle.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}]}],
+    ["Open the straws more. Now they open more than a right angle. This is obtuse.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[130, "", "b"]], "t": "obtuse angle"}]}]
+   ],
+   "see": [
+    ["Look at the shape. It has 5 angles: a, b, c, d and e.", {"k": "own", "crop": [-6, 20, 552, 424]}],
+    ["Look at d and e. They have a square mark. What kind of angle has this mark?", {"k": "own", "marks": [["ring", 487, 407, 30, 30], ["ring", 23, 407, 30, 30]], "crop": [-6, 20, 552, 424]}],
+    ["Put the checker inside corner a. Does angle a open less, the same, or more?", {"k": "own", "marks": [["path", "M30.0 190.0L30.0 280.0L120.0 280.0L120.0 190.0Z", "g"]], "crop": [-6, 20, 552, 424]}],
+    ["Put the checker inside corner b. Does angle b open less, the same, or more?", {"k": "own", "marks": [["path", "M270.0 30.0L195.1 79.9L245.0 154.8L319.9 104.9Z", "g"]], "crop": [-6, 20, 552, 424]}],
+    ["Put the checker inside corner c. Does angle c open less, the same, or more?", {"k": "own", "marks": [["path", "M510.0 190.0L510.0 280.0L420.0 280.0L420.0 190.0Z", "g"]], "crop": [-6, 20, 552, 424]}],
+    ["So count the angles that fit the checker. Then count the angles that open more.", {"k": "own", "marks": [["path", "M30.0 190.0L30.0 280.0L120.0 280.0L120.0 190.0Z", "g"], ["path", "M270.0 30.0L195.1 79.9L245.0 154.8L319.9 104.9Z", "g"], ["path", "M510.0 190.0L510.0 280.0L420.0 280.0L420.0 190.0Z", "g"], ["path", "M510.0 430.0L420.0 430.0L420.0 340.0L510.0 340.0Z", "g"], ["path", "M30.0 430.0L120.0 430.0L120.0 340.0L30.0 340.0Z", "g"]], "crop": [-6, 20, 552, 424]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how to draw 2 right angles.",
+  "steps": [
+   "A right angle is a quarter turn.",
+   "Draw a line along the dots.",
+   "From the same point, draw a line straight up the dots.",
+   "Do it again with a new point.",
+   "So both angles fit the checker. Add the square mark to each one."
+  ],
+  "why": "A right angle fits the corner of a square.",
+  "say": [
+   "I draw a line across.",
+   "I draw a line straight up.",
+   "I add the square mark."
+  ],
+  "answer": "Draw 2 angles that are each a quarter turn, with the square mark.",
+  "pic": {
+   "fp": "5ryvau",
+   "make": [
+    ["Take a square piece of paper. Its corner is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 130, "lab": "checker"}]]]}],
+    ["Open 2 straws to fit the corner of the checker. This is a quarter turn.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "quarter turn"}]}],
+    ["Close the straws a little. Do they fit the corner now?", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "quarter turn"}, {"parts": [[70, "", "r"]], "t": "?"}]}]
+   ],
+   "see": [
+    ["Look at the dots. We draw 2 right angles here. A right angle is a quarter turn.", {"k": "own"}],
+    ["Put a point on a dot. Draw a line along the dots.", {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"]]}],
+    ["Put the corner of the checker on the point. Put one side on your line.", {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["path", "M17.0 187.0L119.0 187.0L119.0 85.0L17.0 85.0Z", "g"]]}],
+    ["So draw the second line along the checker. Add the square mark. Then do it again.", {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["path", "M17.0 187.0L119.0 187.0L119.0 85.0L17.0 85.0Z", "g"], ["line", 187, 187, 289, 187, "b"], ["dot", 187, 187, "b"]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"]]},
+    {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 17, 85, "b"], ["dot", 17, 187, "b"]]},
+    {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 17, 85, "b"], ["dot", 17, 187, "b"], ["line", 187, 187, 289, 187, "b"], ["line", 187, 187, 187, 85, "b"], ["dot", 187, 187, "b"]]},
+    {"k": "own", "marks": [["path", "M17 187H119V85H17Z", "g"], ["path", "M187 187H289V85H187Z", "g"], ["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 17, 85, "b"], ["dot", 17, 187, "b"], ["line", 187, 187, 289, 187, "b"], ["line", 187, 187, 187, 85, "b"], ["dot", 187, 187, "b"], ["path", "M17 169H35V187", "r"], ["path", "M187 169H205V187", "r"]]}
+   ]
+  },
+  "note": "Many answers are possible. The angles can be turned any way."
+ },
+ "youdo-5": {
+  "goal": "We find: all the obtuse angles.",
+  "steps": [
+   "An obtuse angle is more than a right angle.",
+   "B opens less than the checker. It is acute.",
+   "D opens a little less than the checker. It is acute.",
+   "A and C are left. Both open more than the checker.",
+   "So A and C are obtuse. Circle A and C."
+  ],
+  "why": "Obtuse angles turn more than a right angle.",
+  "say": [
+   "Obtuse is more than a right angle.",
+   "I test each angle.",
+   "A and C open more."
+  ],
+  "answer": "A and C are the obtuse angles.",
+  "pic": {
+   "fp": "1sf97ye",
+   "make": [
+    ["Take a square piece of paper. Its corner is a right angle. This is your checker.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 130, "lab": "checker"}]]]}],
+    ["Open 2 straws to fit the corner. This is a right angle.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}]}],
+    ["Open the straws more. Now they open more than a right angle. This is obtuse.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[130, "", "b"]], "t": "obtuse angle"}]}],
+    ["Now close the straws. They open less than the corner. Is this angle obtuse?", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right angle"}, {"parts": [[130, "", "b"]], "t": "obtuse angle"}, {"parts": [[50, "", "r"]], "t": "?"}]}]
+   ],
+   "see": [
+    ["Look at the 4 angles. We look for obtuse angles. Obtuse means more than a right angle.", {"k": "own"}],
+    ["Put the checker on angle A. Does angle A open less than the checker, the same, or more?", {"k": "own", "marks": [["path", "M86.7 116.0L145.8 105.6L135.3 46.5L76.3 56.9Z", "g"]]}],
+    ["Put the checker on angle B. Does angle B open less than the checker, the same, or more?", {"k": "own", "marks": [["path", "M337.0 104.2L397.0 104.2L397.0 44.2L337.0 44.2Z", "g"]]}],
+    ["Put the checker on angle C. Does angle C open less than the checker, the same, or more?", {"k": "own", "marks": [["path", "M116.0 300.3L176.0 300.3L176.0 240.3L116.0 240.3Z", "g"]]}],
+    ["Put the checker on angle D. Does angle D open less than the checker, the same, or more?", {"k": "own", "marks": [["path", "M360.7 330.0L412.7 300.0L382.7 248.0L330.7 278.0Z", "g"]]}],
+    ["So circle all the angles that open more than the checker.", {"k": "own", "marks": [["path", "M86.7 116.0L145.8 105.6L135.3 46.5L76.3 56.9Z", "g"], ["path", "M337.0 104.2L397.0 104.2L397.0 44.2L337.0 44.2Z", "g"], ["path", "M116.0 300.3L176.0 300.3L176.0 240.3L116.0 240.3Z", "g"], ["path", "M360.7 330.0L412.7 300.0L382.7 248.0L330.7 278.0Z", "g"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Majid right that B is obtuse?",
+  "steps": [
+   "B has long lines, but the size of an angle is the turn.",
+   "Put the checker on B. B opens less than a right angle.",
+   "An angle less than a right angle is acute.",
+   "So B is acute, not obtuse. Circle False."
+  ],
+  "why": "The size of an angle is the turn, not the length of the lines.",
+  "say": [
+   "Long lines do not matter.",
+   "B turns less than a right angle.",
+   "B is acute."
+  ],
+  "answer": "False. Angle B is acute: the turn matters, not the length of the lines.",
+  "pic": {
+   "fp": "1lsgoi3",
+   "make": [
+    ["Take 2 short straws. Put them on angle B. Open them to fit.", {"k": "own", "marks": [["line", 211, 152.2, 279.93774920429155, 140.05147191441696, "r"], ["line", 211, 152.2, 256.00702700987955, 98.58687175950303, "r"]]}],
+    ["Now take 2 long straws. Put them on angle B too. Open them to fit.", {"k": "own", "marks": [["line", 211, 152.2, 358.7237482949105, 126.16743981660777, "g"], ["line", 211, 152.2, 307.44362930688476, 37.31472519893509, "g"]]}],
+    ["Put the short straws on top of the long straws. Did the turn change?", {"k": "own", "marks": [["line", 211, 152.2, 358.7237482949105, 126.16743981660777, "g"], ["line", 211, 152.2, 307.44362930688476, 37.31472519893509, "g"], ["line", 211, 152.2, 279.93774920429155, 140.05147191441696, "r"], ["line", 211, 152.2, 256.00702700987955, 98.58687175950303, "r"]]}]
+   ],
+   "see": [
+    ["Look at the 2 angles, A and B. Majid says that B is obtuse.", {"k": "own"}],
+    ["Majid looks at the lines. The lines of B are longer than the lines of A.", {"k": "own", "marks": [["line", 57, 151.6, 127, 151.6, "r"], ["line", 57, 151.6, 22, 91, "r"], ["line", 211, 152.2, 378.4, 122.7, "r"], ["line", 211, 152.2, 320.3, 22, "r"]]}],
+    ["But an angle is the turn, not the lines. Look near each corner.", {"k": "own", "marks": [["ring", 24, 120, 62, 50], ["ring", 196, 104, 56, 64]]}],
+    ["Put the checker on angle A. Does A open less or more than a right angle?", {"k": "own", "marks": [["path", "M57.0 151.6L111.0 151.6L111.0 97.6L57.0 97.6Z", "g"]]}],
+    ["Put the checker on angle B. Does B open less or more than a right angle?", {"k": "own", "marks": [["path", "M211.0 152.2L299.6 136.6L284.0 47.9L195.4 63.6Z", "g"]]}],
+    ["So look at the turn of B. Circle True or False. Then write the kind of angle.", [{"k": "own", "marks": [["path", "M211.0 152.2L299.6 136.6L284.0 47.9L195.4 63.6Z", "g"]], "h": 170}, {"k": "cards", "items": ["True", "False", ["acute", "less than right"], ["obtuse", "more than right"]], "w": 2}]]
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We decide: is each angle acute, right or obtuse?",
+  "steps": [
+   "Compare each angle with a right angle (a square corner).",
+   "A is less than a right angle.",
+   "B is the same as a right angle.",
+   "C is greater than a right angle.",
+   "So A is acute, B is right and C is obtuse."
+  ],
+  "why": "Acute is less than a right angle. Obtuse is greater than a right angle.",
+  "say": [
+   "A is acute.",
+   "B is a right angle.",
+   "C is obtuse."
+  ],
+  "answer": "A is acute, B is right, C is obtuse.",
+  "keep": [[{"k": "own", "marks": [["line", 312.5, 132, 312.5, 37, "r"], ["line", 312.5, 132, 407.5, 132, "r"]]}, {"k": "gk", "p": [["t", "red: a right angle", "r", 28]]}], [{"k": "own", "marks": [["line", 57.5, 112.2, 57.5, 17.200000000000003, "r"], ["line", 57.5, 112.2, 152.5, 112.2, "r"], ["ring", 10, 2, 200, 204]]}, {"k": "gk", "p": [["t", "A: smaller", "k", 28]]}], [{"k": "own", "marks": [["line", 312.5, 132, 312.5, 37, "r"], ["line", 312.5, 132, 407.5, 132, "r"], ["ring", 275, 2, 185, 204]]}, {"k": "gk", "p": [["t", "B: the same", "k", 28]]}], [{"k": "own", "marks": [["line", 602.7, 119.3, 602.7, 24.299999999999997, "r"], ["line", 602.7, 119.3, 697.7, 119.3, "r"], ["ring", 505, 2, 226, 204]]}, {"k": "gk", "p": [["t", "C: greater", "k", 28]]}], [{"k": "own"}, {"k": "gk", "p": [["row", ["t", "A", "k", 28], ["opt", [["acute", "now"], "right", "obtuse"], {"per": 4}], {"gap": 20}], ["row", ["t", "B", "k", 28], ["opt", ["acute", ["right", "now"], "obtuse"], {"per": 4}], {"gap": 20}], ["row", ["t", "C", "k", 28], ["opt", ["acute", "right", ["obtuse", "now"]], {"per": 4}], {"gap": 20}]]}]],
+  "pic": {"fp": "1o5mraf", "make": [
+    ["Take a square piece of paper. Its corner is a right angle.", {"k": "gk", "p": [["row", ["sh", "square", {"c": "g", "z": 130, "lab": "checker"}]]]}],
+    ["Open 2 straws less than the corner. This is an acute angle.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right"}, {"parts": [[60, "", "r"]], "t": "acute"}]}],
+    ["Open them more than the corner. This is an obtuse angle.", {"k": "angle", "angles": [{"parts": [[90, "", "g"]], "t": "right"}, {"parts": [[60, "", "r"]], "t": "acute"}, {"parts": [[115, "", "b"]], "t": "obtuse"}]}],
+    ["Fit the straws on A, B and C. Compare each one with the checker.", {"k": "own", "marks": [["line", 57.5, 112.2, 167.5, 112.2, "r"], ["line", 57.5, 112.2, 141.8, 41.5, "r"], ["line", 312.5, 132, 422.5, 132, "r"], ["line", 312.5, 132, 312.5, 22, "r"], ["line", 602.7, 119.3, 712.7, 119.3, "r"], ["line", 602.7, 119.3, 532, 35, "r"]]}]], "see": [
+    ["Look at the 3 angles. We compare each one with a right angle.", {"k": "own"}],
+    ["Put the checker on A. Does A open less, the same or more?", {"k": "own", "marks": [["path", "M57.5 112.2h66v-66h-66Z", "g"]]}],
+    ["Put the checker on B. Does B open less, the same or more?", {"k": "own", "marks": [["path", "M57.5 112.2h66v-66h-66Z", "g"], ["path", "M312.5 132h66v-66h-66Z", "g"]]}],
+    ["Put the checker on C. Does C open less, the same or more?", {"k": "own", "marks": [["path", "M57.5 112.2h66v-66h-66Z", "g"], ["path", "M312.5 132h66v-66h-66Z", "g"], ["path", "M602.7 119.3h66v-66h-66Z", "g"]]}],
+    ["So circle: less is acute, the same is right, more is obtuse.", [{"k": "own", "marks": [["path", "M57.5 112.2h66v-66h-66Z", "g"], ["path", "M312.5 132h66v-66h-66Z", "g"], ["path", "M602.7 119.3h66v-66h-66Z", "g"]], "h": 220}, {"k": "gk", "p": [["row", ["t", "A", "k", 28], ["opt", ["acute", "right", "obtuse"], {"per": 4}], {"gap": 20}], ["row", ["t", "B", "k", 28], ["opt", ["acute", "right", "obtuse"], {"per": 4}], {"gap": 20}], ["row", ["t", "C", "k", 28], ["opt", ["acute", "right", "obtuse"], {"per": 4}], {"gap": 20}]]}]]]}
  }
 }

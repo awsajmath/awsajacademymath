@@ -7,6 +7,7 @@
   "counters",
   "straws",
   "word_cards",
+  "paper_to_fold",
   "ruler",
   "geoboard",
   "grid_paper",
@@ -14,7 +15,6 @@
   "base10_rods",
   "base10_units",
   "cubes",
-  "paper_to_fold",
   "clock",
   "shapes_2d"
  ],
@@ -29,9 +29,8 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 8 rows of 7 counters.",
+   "example": "Put a counter on each side as you count.",
    "sources": [
-    "Warm-up 1",
     "Check 5",
     "We Do (slide 10)",
     "You Do (slide 14)",
@@ -44,19 +43,16 @@
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Build the plus shape with 12 equal straws.",
+   "example": "Join 4 equal straws into a square.",
    "sources": [
     "I Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 17)",
-    "4 · ★★",
     "Support line (Student sheet note)"
    ]
   },
@@ -70,11 +66,28 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Run a finger round each shape card: is there a gap? Is there a curve?",
+   "example": "Run a finger around each shape card.",
    "sources": [
     "I Do (slide 8)",
     "We Do (slide 12)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a paper strip on one side of each shape.",
+   "sources": [
+    "Check 7",
+    "We Do (slide 12)",
+    "Exit 1"
    ]
   },
   {
@@ -104,15 +117,17 @@
    "type": "real",
    "print_instead": "dot paper",
    "used_in": "lesson",
-   "example": "Make the L shape on a geoboard.",
+   "example": "Make a 5 by 2 rectangle on a geoboard.",
    "sources": [
+    "Check 6",
+    "We Do (slide 11)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "You Do (slide 19)",
     "You Do (slide 20)",
     "3 · ★",
-    "6 · ★★",
-    "7 · ★★★",
-    "Support line (Student sheet note)"
+    "4 · ★★",
+    "... 3 more"
    ]
   },
   {
@@ -140,7 +155,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Test each shape card: lay a strip on each side, then a paper corner on each angle.",
+   "example": "Put a paper corner on each angle.",
    "sources": [
     "We Do (slide 12)"
    ]
@@ -185,24 +200,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 12, 8 and 6 with cubes.",
+   "example": "Make 8 cube sticks of 7 cubes.",
    "sources": [
+    "Warm-up 1",
     "Warm-up 3"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put a paper strip on one side of each shape. Mark its length.",
-   "sources": [
-    "Check 7"
    ]
   },
   {
@@ -215,7 +216,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a clock to 4:10. Move the minute hand 4 jumps of 5.",
+   "example": "Set a clock to 4:10.",
    "sources": [
     "Warm-up 2"
    ]

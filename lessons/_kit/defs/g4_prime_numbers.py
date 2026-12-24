@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Counters and a multiplication chart to find pairs.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a multiplication chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: list factors, count them, decide. Leave the ★★★ riddles until factor listing is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>15: 1, 3, 5, 15: composite. Shows: counts factors to classify.</li><li>2. Shows: knows the only even prime.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>15: 1, 3, 5, 15: composite. Shows: counts factors to classify.</li></ul>
 <h4>Show call</h4><p>“Is 1 a prime number?” (No: only one factor.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The only factors of ___ are 1 and ___, so ___ is a prime number.” “___ has more than two factors, so it is composite.”</p><h4>Support</h4><p>Counters, a hundred square and a multiplication chart.</p>""",

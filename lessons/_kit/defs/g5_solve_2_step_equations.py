@@ -50,7 +50,7 @@ L = dict(
              notes="Here 4 was taken away, so we add 4 to both sides: 4t = 40. Then divide by 4: t = 10. Check: 40 − 4 = 36."),
     ],
     wedo=[
-        dict(prompt="Each cup has the same number of counters. There are 16 counters in all. Solve 2y + 4 = 16.",
+        dict(prompt="Each box has the same number of counters. There are 16 counters in all. Solve 2y + 4 = 16.",
              svg=xcubes(2, 4, letter="y", total="= 16"), work=frs("2y = {B}", "y = {B}"), a="12; 6"),
         dict(prompt="The bar model shows 3b + 10 = 46. Solve it.", svg=ebar([("b", 1), ("b", 1), ("b", 1), ("10", 1.2)], "46"),
              work=frs("3b = {B}", "b = {B}"), a="36; 12"),
@@ -62,7 +62,7 @@ L = dict(
         dict(stars=1, prompt="Solve 3x + 2 = 14.", work=frs("3x = {B}", "x = {B}"), a="12; 4"),
         dict(stars=1, prompt="The bar model shows 2a + 9 = 21. Solve it.", svg=ebar([("a", 1), ("a", 1), ("9", 1)], "21"),
              work=frs("2a = {B}", "a = {B}"), a="12; 6"),
-        dict(stars=1, prompt="Each cup has the same number of counters. Solve 3n + 2 = 17.", svg=xcubes(3, 2, letter="n", total="= 17"),
+        dict(stars=1, prompt="Each box has the same number of counters. Solve 3n + 2 = 17.", svg=xcubes(3, 2, letter="n", total="= 17"),
              work=frs("3n = {B}", "n = {B}"), a="15; 5"),
         dict(stars=2, prompt="Solve 10g − 2 = 46.", work=frs("10g = {B}", "g = {B}"), a="48; 4.8"),
         dict(stars=2, prompt="x = 4. Circle all the equations that are true.",
@@ -146,8 +146,8 @@ attach(L, {
           tools=[RT("× 4 − 4", [10])]),
     ],
     "wedo": [
-        N("In this problem we solve with cups.", "2 cups and 4 counters are 16. Take 4 away: 12 counters for 2 cups, so 6 in each cup.",
-          ["16 − 4 = 12.", "2y = 12.", "12 ÷ 2 = 6."], "Frame: “2 cups have ___. 1 cup has ___.”", "Real cups and 16 counters.",
+        N("In this problem we solve with boxes.", "2 boxes and 4 counters are 16. Take 4 away: 12 counters for 2 boxes, so 6 in each box.",
+          ["16 − 4 = 12.", "2y = 12.", "12 ÷ 2 = 6."], "Frame: “2 boxes have ___. 1 box has ___.”", "Real boxes or cups and 16 counters.",
           "Writing 8 (16 ÷ 2). Response: “Take the 4 loose counters away first.”", tools=[CT(16)]),
         N("In this problem we solve from a bar model.", "The bar shows 3b + 10 = 46. Remove the 10: 3b = 36. 3 equal parts: b = 12.",
           ["Read 3b + 10 = 46.", "46 − 10 = 36.", "36 ÷ 3 = 12."], "Frame: “3b + 10 = 46, so 3b = ___.”", "Cover the 10 with a card.",
@@ -165,8 +165,8 @@ attach(L, {
         N("In this problem we use a bar model.", "2a + 9 = 21. Remove 9: 2a = 12. a = 6.", ["21 − 9 = 12.", "12 ÷ 2 = 6."],
           "Frame: “The a parts make ___.”", "Cover the 9 with a card.", "Writing 12 for a. Response: “12 is 2 a parts. What is 1 part?”",
           tell="“Remove the number part. Then share.”", tools=[BAR(21, ["a", "a", 9])]),
-        N("In this problem we solve with cups.", "3 cups and 2 counters are 17. Remove 2: 15. 15 ÷ 3 = 5 in each cup.", ["17 − 2 = 15.", "15 ÷ 3 = 5."],
-          "Frame: “3 cups have ___. 1 cup has ___.”", "Real cups and 17 counters.", "Writing 6.33 (17 ÷ 3). Response: “Take the loose counters away first.”",
+        N("In this problem we solve with boxes.", "3 boxes and 2 counters are 17. Remove 2: 15. 15 ÷ 3 = 5 in each box.", ["17 − 2 = 15.", "15 ÷ 3 = 5."],
+          "Frame: “3 boxes have ___. 1 box has ___.”", "Real boxes or cups and 17 counters.", "Writing 6.33 (17 ÷ 3). Response: “Take the loose counters away first.”",
           tell="“Take away the loose counters first.”", tools=[CT(17)]),
         N("In this problem we add first.", "2 was taken away, so add 2 to both sides: 10g = 48. g = 4.8.", ["46 + 2 = 48.", "48 ÷ 10 = 4.8."],
           "Frame: “First I add ___ to both sides.”", "Forced choice: “Add 2 or subtract 2?”", "Writing 4.4 (46 − 2). Response: “What undoes − 2?”",
@@ -190,9 +190,9 @@ attach(L, {
     "exit": [
         N("In this problem we solve 3b + 4 = 19.", "19 − 4 = 15, 15 ÷ 3 = 5.", ["Subtract 4.", "Divide by 3."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 7.67 or 23. Note it.", reveals="Correct order of inverses."),
-        N("In this problem we solve and check.", "The equation is the other way round: 4b + 2 = 26. 26 − 2 = 24, 24 ÷ 4 = 6. Check: 4 × 6 + 2 = 26.",
+        N("In this problem we solve and check.", "The equation is the other way around: 4b + 2 = 26. 26 − 2 = 24, 24 ÷ 4 = 6. Check: 4 × 6 + 2 = 26.",
           ["Subtract 2.", "Divide by 4.", "Substitute back."], "Read the question aloud.", "Read aloud.", "Writing 7 (added 2) or no check. Note it.",
-          reveals="Solves an equation written the other way round and checks."),
+          reveals="Solves an equation written the other way around and checks."),
     ],
 })
 

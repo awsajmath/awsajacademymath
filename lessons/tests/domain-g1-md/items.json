@@ -25,7 +25,7 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
@@ -80,6 +80,20 @@
      "codes": [
       "1.MD.A.1",
       "2.MD.A.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Compare_lengths_with_a_string",
+     "title": "Compare lengths with a string",
+     "week": "W16",
+     "codes": [
+      "1.MD.A.1"
      ],
      "tested": true,
      "pacings": [
@@ -218,7 +232,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 20,
     "findings": [
      {
       "level": "WARN",
@@ -246,7 +260,13 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.MD Domain pre 6",
+      "where": "DOMAIN.G1.MD Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
      },
@@ -282,7 +302,13 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.MD Domain post 6",
+      "where": "DOMAIN.G1.MD Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 (post) of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
      },
@@ -335,8 +361,8 @@
      "name": "Version A",
      "paper": "domain-g1-md/domain-pre.pdf",
      "key": "domain-g1-md/domain-pre-key.pdf",
-     "pages": 3,
-     "minutes": 14,
+     "pages": 4,
+     "minutes": 15,
      "items": [
       {
        "id": "DOMAIN_G1_MD-domain-pre-1",
@@ -549,6 +575,56 @@
        "id": "DOMAIN_G1_MD-domain-pre-5",
        "n": 5,
        "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Which is longer, the leaf or the stick? Use the string.",
+       "form_prompt": "Which is longer, the leaf or the stick? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "stick",
+       "accept": [
+        "stick"
+       ],
+       "paper_answer": "stick",
+       "answer_full": "stick",
+       "points": 1,
+       "help": "Say: \"Which is longer, the leaf or the stick? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is longer, the leaf or the stick? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "leaf stick",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "You Do 4",
+        "helper": "cmp",
+        "slug": "g1-compare-lengths-with-a-string"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W19"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-6",
+       "n": 6,
+       "ccss": [
         "1.MD.B.3"
        ],
        "review": false,
@@ -558,8 +634,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 7; 7:30",
+       "answer": "7; 7; 30",
        "accept": [
+        "7; 7; 30",
+        "7, 7, 30",
+        "7; 7:30",
+        "7, 7:30",
         "half past 7; 7:30",
         "half past 7, 7:30"
        ],
@@ -570,9 +650,9 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-5.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-6.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -599,8 +679,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-pre-6",
-       "n": 6,
+       "id": "DOMAIN_G1_MD-domain-pre-7",
+       "n": 7,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -624,7 +704,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-7.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -649,8 +729,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-pre-7",
-       "n": 7,
+       "id": "DOMAIN_G1_MD-domain-pre-8",
+       "n": 8,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -674,7 +754,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-7.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-8.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -701,8 +781,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-pre-8",
-       "n": 8,
+       "id": "DOMAIN_G1_MD-domain-pre-9",
+       "n": 9,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -726,7 +806,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-8.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-9.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -760,8 +840,8 @@
      "name": "Version B",
      "paper": "domain-g1-md/domain-post.pdf",
      "key": "domain-g1-md/domain-post-key.pdf",
-     "pages": 3,
-     "minutes": 14,
+     "pages": 4,
+     "minutes": 15,
      "items": [
       {
        "id": "DOMAIN_G1_MD-domain-post-1",
@@ -771,8 +851,8 @@
        ],
        "review": false,
        "ccss_label": "1.MD.A.2",
-       "prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
-       "form_prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+       "prompt": "Joud says: “The pen is 6 cubes long.” Is Joud right? Circle Yes or No.",
+       "form_prompt": "Joud says: “The pen is 6 cubes long.” Is Joud right? Circle Yes or No.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -784,8 +864,8 @@
        "paper_answer": "No",
        "answer_full": "No. The pen does not start level. It is 4 cubes long.",
        "points": 1,
-       "help": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Joud says: “The pen is 6 cubes long.” Is Joud right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Joud says: “The pen is 6 cubes long.” Is Joud right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Yes No",
        "scoring": "auto",
@@ -978,6 +1058,56 @@
        "id": "DOMAIN_G1_MD-domain-post-5",
        "n": 5,
        "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Which is longer, the scarf or the belt? Use the string.",
+       "form_prompt": "Which is longer, the scarf or the belt? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "scarf",
+       "accept": [
+        "scarf"
+       ],
+       "paper_answer": "scarf",
+       "answer_full": "scarf",
+       "points": 1,
+       "help": "Say: \"Which is longer, the scarf or the belt? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is longer, the scarf or the belt? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "scarf belt",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-5.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "You Do 4 (post)",
+        "helper": "cmp",
+        "slug": "g1-compare-lengths-with-a-string"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W19"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-6",
+       "n": 6,
+       "ccss": [
         "1.MD.B.3"
        ],
        "review": false,
@@ -987,8 +1117,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
+        "9; 9; 30",
+        "9, 9, 30",
+        "9; 9:30",
+        "9, 9:30",
         "half past 9; 9:30",
         "half past 9, 9:30"
        ],
@@ -999,9 +1133,9 @@
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It is half past ___ . ___ : ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-5.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-6.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1028,8 +1162,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-post-6",
-       "n": 6,
+       "id": "DOMAIN_G1_MD-domain-post-7",
+       "n": 7,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -1053,7 +1187,7 @@
        "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-6.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-7.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1078,8 +1212,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-post-7",
-       "n": 7,
+       "id": "DOMAIN_G1_MD-domain-post-8",
+       "n": 8,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1103,7 +1237,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-7.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-8.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -1130,8 +1264,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-post-8",
-       "n": 8,
+       "id": "DOMAIN_G1_MD-domain-post-9",
+       "n": 9,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1155,7 +1289,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-8.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-9.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",

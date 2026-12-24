@@ -1,5 +1,5 @@
 {
-  "about": "Awsaj resources that grade teams send for a lesson. They show in the lesson's paperclip under the AWSAJ pill. Applied to index.html by lessons/_kit/patch_site_awsaj.py.",
+  "about": "School resources that grade teams send for a lesson. They show in the lesson's paperclip under the AWSAJ pill. Applied to index.html by lessons/_kit/patch_site_awsaj.py.",
   "lessons": [
     {
       "grade": "G1",

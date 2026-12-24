@@ -216,7 +216,8 @@
    "Then compare the numbers."
   ],
   "answer": "The order is 8 cm, 7 cm, 60 mm.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 1, "1 cm = 10 mm"]}, {"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 8, "8 cm = 80 mm"]}, {"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 7, "7 cm = 70 mm"]}, {"k": "tab", "head": ["Length", "In mm"], "rows": [["60 mm", "60"], ["8 cm", "80"], ["7 cm", "70"]]}, {"k": "bar", "rows": [{"parts": [[80, "80 mm", "r"]]}, {"parts": [[70, "70 mm", "b"]]}, {"parts": [[60, "60 mm", "g"]]}]}, [{"k": "bar", "rows": [{"parts": [[80, "8 cm", "r"]]}, {"parts": [[70, "7 cm", "b"]]}, {"parts": [[60, "60 mm", "g"]]}]}, {"k": "eq", "rows": ["8 cm, 7 cm, 60 mm"]}]]
  },
  "youdo-1": {
   "goal": "We find: <, > or = for 40 mm and 4 cm.",
@@ -262,23 +263,26 @@
    "Difference is longer take away shorter."
   ],
   "answer": "Answers vary. For example, 28 cm − 21 cm = 7 cm.",
-  "note": "Answers vary: each student measures a real book."
+  "note": "Answers vary: each student measures a real book.",
+  "keep": [0, 1, 3, [{"k": "bar", "rows": [{"lab": "length", "parts": [[28, "28 cm", "r"]]}, {"lab": "width", "parts": [[21, "21 cm", "b"], [7, "7 cm", "g"]]}]}, {"k": "gk", "p": [["t", "For example:", "m", 24], ["eq", "28 − 21 = {b:7} cm", 38]]}]]
  },
  "youdo-6": {
-  "goal": "We decide: who is right, 9 cm or 85 mm?",
+  "goal": "We decide: which is longer, 9 cm or 85 mm?",
   "steps": [
-   "Huda compares 9 and 85, but the units are not the same.",
    "1 cm = 10 mm.",
    "9 cm is 9 groups of 10 mm: 90 mm.",
-   "Compare the tens: 9 and 8. 90 is greater than 85.",
+   "Compare in mm: 90 is greater than 85.",
+   "Huda picks the longer length, but the reason is wrong.",
    "So circle 9 cm is longer. 9 cm = 90 mm, and 90 > 85."
   ],
-  "why": "Use the same unit first, then compare the numbers.",
+  "why": "Huda compares 9 and 85, but one is cm and one is mm. Use the same unit first.",
   "say": [
    "Same unit first.",
-   "Then compare the numbers."
+   "9 cm is 90 mm.",
+   "90 is greater than 85."
   ],
-  "answer": "9 cm is longer, because 9 cm = 90 mm and 90 > 85."
+  "answer": "9 cm is longer, because 9 cm = 90 mm and 90 > 85.",
+  "keep": [1, 1, 2, 3, {"k": "gk", "p": [["bar", [["9 cm", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["85 mm", [[85, "85 mm", "b"]]]]], ["eq", "9 cm = {b:90} mm    90 > 85", 32], ["opt", [["9 cm is longer", "now"], ["85 mm is longer", "dim"]]]]}]
  },
  "youdo-4": {
   "goal": "We decide: is 390 mm > 1 m true or false?",
@@ -293,7 +297,8 @@
    "Same unit first.",
    "Then compare the numbers."
   ],
-  "answer": "False. 390 mm is less than 1 m."
+  "answer": "False. 390 mm is less than 1 m.",
+  "keep": [1, 2, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["", "3", "9", "0"], ["1", "0", "0", "0"]], {"hl": 0, "names": ["390", "1,000"]}]]}, {"k": "gk", "p": [["bar", [["390 mm", [[390, "390 mm", "r"]]], ["1 m", [[1000, "1,000 mm", "b"]]]], {}], ["eq", "390 mm {b:<} 1,000 mm", 32], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-5": {
   "goal": "We find: the length, the width and the difference for your desk.",
@@ -309,7 +314,8 @@
    "Difference is longer take away shorter."
   ],
   "answer": "Answers vary: the difference is length − width.",
-  "note": "Answers vary: each student measures a real desk."
+  "note": "Answers vary: each student measures a real desk.",
+  "keep": [0, 1, 3, {"k": "gk", "p": [["t", "Example:", "k", 24], ["bar", [["length", [[120, "120 cm", "r"]]], ["width", [[60, "60 cm", "b"], [60, "difference", "g"]]]], {}], ["eq", "120 − 60 = {b:60} cm", 32], ["t", "length − width = difference", "k", 24]]}]
  },
  "youdo-7": {
   "goal": "We find: how many cm longer the red ribbon is.",
@@ -326,7 +332,9 @@
    "Same unit first.",
    "Then compare the numbers."
   ],
-  "answer": "The red ribbon is 55 cm longer."
+  "answer": "The red ribbon is 55 cm longer.",
+  "keep": [{"k": "cards", "items": [["2 m", "red ribbon"], ["145 cm", "blue ribbon"]]}, {"k": "bar", "rows": [{"parts": [[1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"]], "lab": "cm"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 1, "200 cm"]]}], "fit": true}, 1, {"k": "open", "stops": ["145 cm", "150 cm", "200 cm"], "jumps": [[0, 1, "5"], [1, 2, "50"]]}, {"k": "bar", "rows": [{"parts": [[200, "200 cm", "r"]], "lab": "red ribbon"}, {"parts": [[145, "145 cm", "b"], [55, "55 cm", "y"]], "lab": "blue ribbon"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 1, "?"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[200, "200 cm", "r"]], "lab": "red ribbon"}, {"parts": [[145, "145 cm", "b"], [55, "?", "y", "d"]], "lab": "blue ribbon"}]}, {"k": "open", "stops": ["145 cm", "150 cm", "200 cm"], "jumps": [[0, 1, "?"], [1, 2, "?"]]}, {"k": "eq", "rows": ["200 cm − 145 cm = ? cm"]}]
  },
  "warm-2": {
   "goal": "We find: < or > for 405 and 450.",

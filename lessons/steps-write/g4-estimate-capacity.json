@@ -57,7 +57,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 square cm."
   ],
-  "answer": "The area is 24 square cm."
+  "answer": "The area is 24 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["4 × 6 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["4 × 6 = 24", "Area = 24 square cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",
@@ -93,7 +94,7 @@
    "Change 1 L to mL: 1 L is 1,000 mL.",
    "Draw a bar model. Put 3 equal parts of 200 mL in it.",
    "3 × 200 = 600 mL.",
-   "Take that away: 1,000 − 600 = 400 mL.",
+   "Take that away: 1,000 − 600.",
    "So 400 mL is left in the bottle."
   ],
   "why": "We use the same unit, find what she pours, then take it away.",
@@ -103,7 +104,9 @@
    "1,000 − 600 = 400.",
    "400 mL is left."
   ],
-  "answer": "3 × 200 = 600 mL; 1,000 − 600 = 400 mL."
+  "answer": "3 × 200 = 600 mL; 1,000 − 600 = 400 mL.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]]}, {"parts": [[1, "1,000 mL", "g"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[200, "200 mL", "b"], [200, "200 mL", "b"], [200, "200 mL", "b"], [400, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[200, "200 mL", "b"], [200, "200 mL", "b"], [200, "200 mL", "b"]], "top": "600 mL"}]}, {"k": "bar", "rows": [{"parts": [[600, "600 mL", "b", "x"], [400, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[600, "600 mL", "b", "x"], [400, "400 mL", "y"]], "top": "1,000 mL"}]}],
+  "seePics": [-1, -1, {"k": "eq", "rows": ["3 × 200 mL = ? mL", "1,000 mL − ? mL = ? mL"]}, {"k": "eq", "rows": ["1,000 mL − 600 mL = ? mL"]}]
  },
  "pre-2": {
   "goal": "We find: 250 × 4 = .",
@@ -122,5 +125,404 @@
    "250 × 4 = 1,000."
   ],
   "answer": "250 × 4 = 1,000."
+ },
+ "wedo-2": {
+  "goal": "We decide: the best estimate for a spoon.",
+  "steps": [
+   "500 mL is a small water bottle. Too much.",
+   "50 mL is about 10 spoons. Too much.",
+   "5 L is 10 small water bottles. Too much.",
+   "So circle a) 5 mL. A spoon holds a tiny amount."
+  ],
+  "why": "A spoon is very small, so its capacity is only a few mL.",
+  "say": [
+   "A spoon is very small.",
+   "It holds about 5 mL."
+  ],
+  "answer": "a) 5 mL.",
+  "pic": {
+   "fp": "fai5cv",
+   "make": [
+    ["Take a small jug. Fill a spoon with water 10 times. Pour each one in.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "spoon"}],
+    ["Read the jug. 10 spoons of water make 50 mL.", {"k": "jug", "jugs": [{"max": 100, "step": 10, "lev": 50, "unit": "mL", "t": "10 spoons"}]}],
+    ["Share 50 mL into 10 equal spoons. How much water is in 1 spoon?", {"k": "bar", "rows": [{"n": [10, 5, "?", "w"], "top": "50 mL"}]}]
+   ],
+   "see": [
+    ["500 mL fills a small water bottle. It is too much for a spoon.", {"k": "jug", "jugs": [{"max": 500, "step": 100, "lev": 500, "unit": "mL", "t": "500 mL"}]}],
+    ["50 mL is 10 spoons of water. It is too much for 1 spoon.", {"k": "jug", "jugs": [{"max": 500, "step": 100, "lev": 500, "unit": "mL", "t": "500 mL"}, {"max": 500, "step": 100, "lev": 50, "unit": "mL", "t": "50 mL"}]}],
+    ["5 mL is a tiny amount. It only just covers the bottom.", {"k": "jug", "jugs": [{"max": 500, "step": 100, "lev": 500, "unit": "mL", "t": "500 mL"}, {"max": 500, "step": 100, "lev": 50, "unit": "mL", "t": "50 mL"}, {"max": 500, "step": 100, "lev": 5, "unit": "mL", "t": "5 mL"}]}],
+    ["5 L is very big: 10 bottles of 500 mL. Look at the L.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "500 mL"}],
+    ["So circle the amount that fits in 1 spoon.", {"k": "cards", "items": ["5 mL", "50 mL", "500 mL", "5 L"]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: the best estimate for a bucket.",
+  "steps": [
+   "10 mL is 2 spoons. Too little.",
+   "100 mL is less than a cup. Too little.",
+   "1 L is 1 big bottle. Too little.",
+   "So circle d) 10 L. A bucket holds about 10 big bottles."
+  ],
+  "why": "A bucket is big, so we measure it in liters.",
+  "say": [
+   "A bucket is big.",
+   "It holds about 10 L."
+  ],
+  "answer": "d) 10 L.",
+  "pic": {
+   "fp": "oapc1f",
+   "make": [
+    ["Take an empty bucket and a 1 L bottle. Pour in 1 bottle. The water covers only the bottom.", {"k": "jug", "jugs": [{"max": 10, "step": 1, "lev": 1, "unit": "", "t": "1 bottle", "lab": 100}]}],
+    ["Pour in more bottles. After 5 bottles the bucket is half full.", {"k": "jug", "jugs": [{"max": 10, "step": 1, "lev": 5, "unit": "", "t": "5 bottles", "lab": 100}]}],
+    ["Keep pouring until the bucket is full. Count all the bottles.", {"k": "jug", "jugs": [{"max": 10, "step": 1, "lev": 10, "unit": "", "t": "?", "lab": 100}]}]
+   ],
+   "see": [
+    ["10 mL is 2 spoons of water. Is that enough for a bucket?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 10, "unit": "mL", "t": "10 mL", "lab": 500}]}],
+    ["100 mL is less than 1 small cup of water. Is that enough for a bucket?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 10, "unit": "mL", "t": "10 mL", "lab": 500}, {"max": 1000, "step": 100, "lev": 100, "unit": "mL", "t": "100 mL", "lab": 500}]}],
+    ["1 L is 1 big bottle of water. A bucket is much bigger than 1 bottle.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 10, "unit": "mL", "t": "10 mL", "lab": 500}, {"max": 1000, "step": 100, "lev": 100, "unit": "mL", "t": "100 mL", "lab": 500}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "1 L", "lab": 500}]}],
+    ["10 L is 10 big bottles of water.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "1 L"}],
+    ["So circle the amount that fills a bucket.", {"k": "cards", "items": ["10 mL", "100 mL", "1 L", "10 L"]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: True or False for each statement.",
+  "steps": [
+   "The water inside now is the volume. Capacity is how much it holds when full. False.",
+   "A full jug is full to the top. Its volume is the same as its capacity. True.",
+   "1 L is 1,000 mL. True.",
+   "So circle False, True, True."
+  ],
+  "why": "Volume is what is inside now. Capacity is how much it can hold when it is full.",
+  "say": [
+   "Volume is inside now.",
+   "Capacity is when full.",
+   "1 L is 1,000 mL."
+  ],
+  "answer": "False, True, True.",
+  "pic": {
+   "fp": "633ekn",
+   "make": [
+    ["Take a jug that holds 1,000 mL. Pour in 300 mL. The water inside now is the volume.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 300, "unit": "mL", "t": "now"}]}],
+    ["Fill the jug to the top. How much it holds when it is full is the capacity.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
+    ["Fill a 1 L bottle. Pour it into the empty jug. Which mark does the water reach?", {"k": "jug", "jugs": [{"max": 1, "step": 1, "lev": 1, "unit": "L", "t": "1 L bottle"}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "jug"}]}]
+   ],
+   "see": [
+    ["Statement 1. The volume now is 300 mL. The full jug holds 1,000 mL. Which one is the capacity?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 300, "unit": "mL", "t": "now"}, {"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
+    ["Statement 2. Look at the full jug. Read the volume. Read the capacity. Are they the same?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "full"}]}],
+    ["Statement 3. Match liters and milliliters. Look under 1 L.", {"k": "dline", "top": ["L", 0, "1/2", 1, 2], "bot": ["mL", 0, "500", "1,000", "2,000"], "at": [0, 0.5, 1, 2]}],
+    ["So circle True or False for each statement.", {"k": "tab", "head": ["Statement", "True or False"], "rows": [["Capacity is the water inside now", "?"], ["Full jug: volume = capacity", "?"], ["1,000 mL = 1 L", "?"]]}]
+   ]
+  },
+  "fill": ["✗", "✓", "✓"]
+ },
+ "youdo-5": {
+  "goal": "We decide: the order of bucket, spoon and cup, smallest to largest.",
+  "steps": [
+   "A spoon holds about 5 mL.",
+   "A cup holds about 250 mL.",
+   "A bucket holds about 10 L. That is 10,000 mL.",
+   "So the order is spoon, cup, bucket."
+  ],
+  "why": "Use the same unit, then compare the numbers.",
+  "say": [
+   "A spoon holds the least.",
+   "A bucket holds the most."
+  ],
+  "answer": "spoon, cup, bucket.",
+  "pic": {
+   "fp": "z4r032",
+   "make": [
+    ["Pour 1 spoon of water into a cup. It covers only the bottom. You need many spoons.", {"k": "jug", "jugs": [{"max": 250, "step": 50, "lev": 5, "unit": "mL", "t": "cup"}]}],
+    ["Pour 1 cup of water into a bucket. It covers only the bottom. You need many cups.", {"k": "jug", "jugs": [{"max": 10, "step": 1, "lev": 0.25, "unit": "L", "t": "bucket"}]}],
+    ["Put the word cards on the table. Which one holds the least? Which one holds the most?", {"k": "cards", "items": ["bucket", "spoon", "cup"]}]
+   ],
+   "see": [
+    ["Write about how much each one holds.", {"k": "cards", "items": [["bucket", "10 L"], ["spoon", "5 mL"], ["cup", "250 mL"]]}],
+    ["Use the same unit. 1 L is 1,000 mL, and 10 L is 10,000 mL.", {"k": "tab", "head": ["", "in mL"], "rows": [["bucket", "10,000 mL"], ["spoon", "5 mL"], ["cup", "250 mL"]], "first": true}],
+    ["Put the numbers in a chart. Look at the place where each number starts.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["bucket", "10,000"], ["spoon", "5"], ["cup", "250"]]}],
+    ["So write the 3 names from smallest to largest.", {"k": "tab", "head": ["smallest", "", "largest"], "rows": [["?", "?", "?"]]}]
+   ]
+  },
+  "fill": ["spoon", "cup", "bucket"]
+ },
+ "youdo-7": {
+  "goal": "We find: why Jaber is wrong.",
+  "steps": [
+   "200 mL is inside now. That is the volume.",
+   "The jug is half full. The other half holds 200 mL too.",
+   "Capacity is how much the full jug holds.",
+   "So 200 + 200 = 400. The capacity is about 400 mL, not 200 mL."
+  ],
+  "why": "Volume is what is inside now. Capacity is how much the full jug holds.",
+  "say": [
+   "200 mL is the volume.",
+   "The jug is half full.",
+   "The capacity is about 400 mL."
+  ],
+  "answer": "200 mL is the volume. The capacity is about 400 mL.",
+  "pic": {
+   "fp": "b95prr",
+   "make": [
+    ["Take an empty jug. Pour in 200 mL. The jug is half full.", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 200, "unit": "", "t": "half full", "lab": 1000}]}],
+    ["Look at the empty top half. It is the same size as the bottom half.", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 200, "unit": "", "t": "top half: empty", "lab": 1000}]}],
+    ["Pour in 200 mL more. Now the jug is full. How much water did you pour in all?", {"k": "jug", "jugs": [{"max": 400, "step": 200, "lev": 400, "unit": "", "t": "full: ? mL", "lab": 1000}]}]
+   ],
+   "see": [
+    ["Draw the jug as a bar. Cut it into 2 equal halves.", {"k": "bar", "rows": [{"n": [2, 200, "", "w"], "top": "full jug"}]}],
+    ["Half is full. 200 mL is inside now. That is the volume.", {"k": "bar", "rows": [{"parts": [[200, "200 mL", "o"], [200, "", "w"]], "top": "full jug", "under": [[0, 0, "inside now"]]}]}],
+    ["The other half holds the same: 200 mL more.", {"k": "bar", "rows": [{"parts": [[200, "200 mL", "o"], [200, "200 mL", "w"]], "top": "full jug", "under": [[0, 0, "inside now"]]}]}],
+    ["So write the volume now. Add the 2 halves to find the capacity.", {"k": "bar", "rows": [{"parts": [[200, "200 mL", "o"], [200, "200 mL", "w"]], "top": "?", "under": [[0, 0, "inside now"]]}]}]
+   ]
+  },
+  "fill": ["400 mL"]
+ },
+ "ido-0": {
+  "goal": "We find: about how much the full glass holds.",
+  "steps": [
+   "Half of the glass holds 200 mL.",
+   "2 halves make the full glass.",
+   "So 200 + 200 = 400. The capacity is about 400 mL."
+  ],
+  "why": "Capacity is how much it holds when it is full. 2 halves make 1 full glass.",
+  "say": [
+   "Half is 200 milliliters.",
+   "2 halves make a full glass.",
+   "Full is 400 milliliters."
+  ],
+  "answer": "The capacity is about 400 mL.",
+  "pic": {
+   "fp": "15cz9ro",
+   "make": [
+    ["Pour 200 mL of water into a clear glass. The glass is half full.", {"k": "own", "marks": [["t", 179.2, 396.8, "200 mL", "k", 25]]}],
+    ["Pour 200 mL more. Now the glass is full.", {"k": "own", "marks": [["t", 179.2, 396.8, "200 mL", "k", 25], ["fill", 96.0, 44.8, 166.4, 233.6, "b"], ["t", 179.2, 160.0, "200 mL", "k", 25]]}],
+    ["How much water is in the full glass? Count the 2 parts.", {"k": "own", "marks": [["t", 179.2, 396.8, "200 mL", "k", 25], ["fill", 96.0, 44.8, 166.4, 233.6, "b"], ["t", 179.2, 160.0, "200 mL", "k", 25], ["arrow", 396.8, 512.0, 396.8, 51.2, "g"], ["t", 432.8, 278.4, "?", "k", 25]], "crop": [0, 0, 470, 531]}]
+   ],
+   "see": [
+    ["Look at the glass. The water comes up to the red line. This is half.", {"k": "own", "marks": [["ring", 6.4, 249.60000000000002, 345.6, 57.6]]}],
+    ["Write 200 mL on the water. The empty part is the same height.", {"k": "own", "marks": [["t", 179.2, 396.8, "200 mL", "k", 25], ["t", 179.2, 160.0, "empty", "k", 25]]}],
+    ["Draw a bar for the full glass. Half is 200 mL. The other half is 200 mL too.", [{"k": "own", "marks": [["t", 179.2, 396.8, "200 mL", "k", 15]], "h": 170}, {"k": "bar", "rows": [{"lab": "Full glass", "top": "? mL", "parts": [[200, "200 mL", "b"], [200, "200 mL", "w", "d"]]}]}]],
+    ["So put the 2 halves together. Write how many mL the full glass holds.", [{"k": "own", "marks": [["t", 179.2, 396.8, "200 mL", "k", 15]], "h": 170}, {"k": "eq", "rows": ["half = 200 mL", "full = ? mL"], "size": 28}]]
+   ]
+  },
+  "fill": ["400"]
+ },
+ "ido-1": {
+  "goal": "We find: about how much the bottle holds.",
+  "steps": [
+   "1 cup is 250 mL. The bottle holds 4 cups.",
+   "2 cups are 500 mL. 4 cups are 500 + 500.",
+   "1 L is the same as 1,000 mL.",
+   "So 4 × 250 = 1,000. The capacity is 1,000 mL = 1 L."
+  ],
+  "why": "We know 1 cup. We use it to estimate a bigger container.",
+  "say": [
+   "1 cup is 250 milliliters.",
+   "4 cups are 1,000 milliliters.",
+   "This is 1 liter."
+  ],
+  "answer": "The capacity is about 1,000 mL = 1 L.",
+  "pic": {
+   "fp": "1sng63d",
+   "make": [
+    ["Fill a cup with water. 1 cup holds 250 mL.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["ring", 14, 176, 320, 244], ["fill", 423.3, 122.2, 128.6, 8.6, "w"], ["fill", 417.9, 130.0, 139.5, 8.6, "w"], ["fill", 412.5, 137.8, 150.3, 8.6, "w"], ["fill", 408.4, 145.6, 158.3, 8.6, "w"], ["fill", 405.1, 153.4, 165.0, 8.6, "w"], ["fill", 402.4, 161.2, 170.4, 8.6, "w"], ["fill", 400.6, 169.0, 174.0, 8.6, "w"], ["fill", 399.3, 176.8, 176.6, 8.6, "w"], ["fill", 398.5, 184.6, 178.2, 8.6, "w"], ["fill", 398.7, 192.4, 177.8, 223.6, "w"]], "crop": [-10, 0, 770, 500]}],
+    ["Pour the cup into the bottle. Make a mark at 250 mL.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["fill", 423.3, 122.2, 128.6, 8.6, "w"], ["fill", 417.9, 130.0, 139.5, 8.6, "w"], ["fill", 412.5, 137.8, 150.3, 8.6, "w"], ["fill", 408.4, 145.6, 158.3, 8.6, "w"], ["fill", 405.1, 153.4, 165.0, 8.6, "w"], ["fill", 402.4, 161.2, 170.4, 8.6, "w"], ["fill", 400.6, 169.0, 174.0, 8.6, "w"], ["fill", 399.3, 176.8, 176.6, 8.6, "w"], ["fill", 398.5, 184.6, 178.2, 8.6, "w"], ["fill", 398.7, 192.4, 177.8, 152.4, "w"], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["t", 487.6, 380.4, "1 cup", "k", 20], ["t", 648.8, 344.8, "250 mL", "r", 22]], "crop": [-10, 0, 770, 500]}],
+    ["Pour 1 more cup. Count on: 250, 500. Make a mark.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["fill", 423.3, 122.2, 128.6, 8.6, "w"], ["fill", 417.9, 130.0, 139.5, 8.6, "w"], ["fill", 412.5, 137.8, 150.3, 8.6, "w"], ["fill", 408.4, 145.6, 158.3, 8.6, "w"], ["fill", 405.1, 153.4, 165.0, 8.6, "w"], ["fill", 402.4, 161.2, 170.4, 8.6, "w"], ["fill", 400.6, 169.0, 174.0, 8.6, "w"], ["fill", 399.3, 176.8, 176.6, 8.6, "w"], ["fill", 398.5, 184.6, 178.2, 8.6, "w"], ["fill", 398.7, 192.4, 177.8, 81.4, "w"], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["t", 487.6, 380.4, "1 cup", "k", 20], ["t", 487.6, 309.3, "1 cup", "k", 20], ["t", 648.8, 344.8, "250 mL", "r", 22], ["t", 648.8, 273.8, "500 mL", "r", 22]], "crop": [-10, 0, 770, 500]}],
+    ["Pour cup 3 and cup 4. That is all 4 cups. Count on in 250s.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"], ["t", 487.6, 380.4, "1 cup", "k", 20], ["t", 487.6, 309.3, "1 cup", "k", 20], ["t", 487.6, 238.2, "1 cup", "k", 20], ["t", 487.6, 163.7, "1 cup", "k", 20], ["t", 648.8, 344.8, "250 mL", "r", 22], ["t", 648.8, 273.8, "500 mL", "r", 22], ["t", 648.8, 202.5, "750 mL", "r", 22], ["t", 648.8, 124.8, "? mL", "r", 22]], "crop": [-10, 0, 770, 500]}]
+   ],
+   "see": [
+    ["Look at the cup and the bottle. The cup holds 250 mL. The bottle holds 4 cups.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["t", 487.6, 270.4, "4 cups", "k", 25]], "crop": [-10, 0, 770, 500]}],
+    ["Split the water in the bottle into 4 equal parts. Each part is 1 cup.", {"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 25], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"], ["t", 487.6, 380.4, "1 cup", "k", 20], ["t", 487.6, 309.3, "1 cup", "k", 20], ["t", 487.6, 238.2, "1 cup", "k", 20], ["t", 487.6, 163.7, "1 cup", "k", 20]], "crop": [-10, 0, 770, 500]}],
+    ["Draw a bar with 4 cups. Each cup is 250 mL.", [{"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 15], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"]], "crop": [-10, 0, 770, 500], "h": 170}, {"k": "bar", "rows": [{"lab": "Bottle", "top": "? mL", "parts": [[250, "250", "b"], [250, "250", "b"], [250, "250", "b"], [250, "250", "b"]]}]}]],
+    ["Count on: 1 cup is 250 mL, 2 cups are 500 mL, 3 cups are 750 mL.", [{"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 15], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"]], "crop": [-10, 0, 770, 500], "h": 170}, {"k": "tab", "head": ["Cups", "1", "2", "3", "4"], "rows": [["mL", "250", "500", "750", "?"]], "first": true}]],
+    ["So write the mL for 4 cups. Then write it in liters.", [{"k": "own", "marks": [["t", 150, 310, "250 mL", "k", 15], ["line", 399.2, 344.8, 576.0, 344.8, "n"], ["line", 399.2, 273.8, 576.0, 273.8, "n"], ["line", 399.2, 202.5, 576.0, 202.5, "n"]], "crop": [-10, 0, 770, 500], "h": 170}, {"k": "eq", "rows": ["4 × 250 = ? mL", "? mL = ? L"], "size": 28}]]
+   ]
+  },
+  "fill": ["1,000", "1,000", "1"]
+ },
+ "wedo-0": {
+  "goal": "We find: about how much the full jug holds.",
+  "steps": [
+   "A quarter of the jug holds 100 mL.",
+   "4 quarters make the full jug.",
+   "So 4 × 100 = 400. The capacity is about 400 mL."
+  ],
+  "why": "A quarter is 1 of 4 equal parts. 4 quarters make 1 full jug.",
+  "say": [
+   "1 quarter is 100 milliliters.",
+   "4 quarters make a full jug.",
+   "Full is 400 milliliters."
+  ],
+  "answer": "The capacity is about 400 mL.",
+  "pic": {
+   "fp": "utelg6",
+   "make": [
+    ["Pour 100 mL of water into a clear jug. It is a quarter full.", {"k": "own", "marks": [["t", 168, 429.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
+    ["Pour 100 mL more. Now the jug is 2 quarters full.", {"k": "own", "marks": [["fill", 66, 276.0, 204, 102.0, "b"], ["line", 60, 378.0, 276, 378.0, "n"], ["t", 168, 429.0, "100 mL", "k", 25], ["t", 168, 327.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
+    ["Pour 100 mL again and again, until the jug is full. Count the parts.", {"k": "own", "marks": [["fill", 66, 72.0, 204, 306.0, "b"], ["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 25], ["t", 168, 327.0, "100 mL", "k", 25], ["t", 168, 225.0, "100 mL", "k", 25], ["t", 168, 123.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}]
+   ],
+   "see": [
+    ["Look at the jug. A quarter is 1 of 4 equal parts. 1 part has water.", {"k": "own", "marks": [["ring", 46, 368.0, 244, 124.0]], "crop": [-20, 38, 440, 460]}],
+    ["Draw lines. Split it into 4 equal parts. The water fills 1 part.", {"k": "own", "marks": [["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 25]], "crop": [-20, 38, 440, 460]}],
+    ["Draw a bar for the full jug: 4 equal parts. Each part is 100 mL.", [{"k": "own", "marks": [["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 16]], "crop": [-20, 38, 440, 460], "h": 170}, {"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "100 mL", "b"], [1, "100 mL", "w", "d"], [1, "100 mL", "w", "d"], [1, "100 mL", "w", "d"]]}]}]],
+    ["So count 4 parts of 100 mL. Write the capacity.", [{"k": "own", "marks": [["line", 60, 378.0, 276, 378.0, "n"], ["line", 60, 276.0, 276, 276.0, "n"], ["line", 60, 174.0, 276, 174.0, "n"], ["t", 168, 429.0, "100 mL", "k", 16]], "crop": [-20, 38, 440, 460], "h": 170}, {"k": "eq", "rows": ["4 × 100 = ? mL"], "size": 28}]]
+   ]
+  },
+  "fill": ["400"]
+ },
+ "youdo-3": {
+  "goal": "We find: about how much the full tank holds, in mL and in L.",
+  "steps": [
+   "A quarter of the tank holds 250 mL.",
+   "4 quarters make the full tank.",
+   "1 L is the same as 1,000 mL.",
+   "So 4 × 250 = 1,000. The capacity is about 1,000 mL = 1 L."
+  ],
+  "why": "A quarter is 1 of 4 equal parts. 4 quarters make 1 full tank.",
+  "say": [
+   "1 quarter is 250 milliliters.",
+   "4 quarters are 1,000 milliliters.",
+   "This is 1 liter."
+  ],
+  "answer": "The capacity is about 1,000 mL = 1 L.",
+  "pic": {
+   "fp": "n5nf2t",
+   "make": [
+    ["Pour 250 mL of water into a clear tank. It is a quarter full.", {"k": "own", "marks": [["t", 168, 436.5, "250 mL", "k", 25]], "crop": [-20, 98, 440, 400]}],
+    ["Pour 250 mL more. Now the tank is 2 quarters full.", {"k": "own", "marks": [["fill", 36, 306.0, 264, 87.0, "b"], ["line", 30, 393.0, 306, 393.0, "n"], ["t", 168, 436.5, "250 mL", "k", 25], ["t", 168, 349.5, "250 mL", "k", 25]], "crop": [-20, 98, 440, 400]}],
+    ["Pour 250 mL again and again, until the tank is full. Count the parts.", {"k": "own", "marks": [["fill", 36, 132.0, 264, 261.0, "b"], ["line", 30, 393.0, 306, 393.0, "n"], ["line", 30, 306.0, 306, 306.0, "n"], ["line", 30, 219.0, 306, 219.0, "n"], ["t", 168, 436.5, "250 mL", "k", 25], ["t", 168, 349.5, "250 mL", "k", 25], ["t", 168, 262.5, "250 mL", "k", 25], ["t", 168, 175.5, "250 mL", "k", 25]], "crop": [-20, 98, 440, 400]}]
+   ],
+   "see": [
+    ["Look at the tank. A quarter is 1 of 4 equal parts. 1 part has water.", {"k": "own", "marks": [["ring", 16, 383.0, 304, 109.0]], "crop": [-20, 98, 440, 400]}],
+    ["Draw lines. Split it into 4 equal parts. The water fills 1 part.", {"k": "own", "marks": [["line", 30, 393.0, 306, 393.0, "n"], ["line", 30, 306.0, 306, 306.0, "n"], ["line", 30, 219.0, 306, 219.0, "n"], ["t", 168, 436.5, "250 mL", "k", 25]], "crop": [-20, 98, 440, 400]}],
+    ["Draw a bar for the full tank: 4 equal parts. Each part is 250 mL.", [{"k": "own", "marks": [["line", 30, 393.0, 306, 393.0, "n"], ["line", 30, 306.0, 306, 306.0, "n"], ["line", 30, 219.0, 306, 219.0, "n"], ["t", 168, 436.5, "250 mL", "k", 16]], "crop": [-20, 98, 440, 400], "h": 170}, {"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "250 mL", "b"], [1, "250 mL", "w", "d"], [1, "250 mL", "w", "d"], [1, "250 mL", "w", "d"]]}]}]],
+    ["So count 4 parts of 250 mL. Write the mL. Then write it in liters.", [{"k": "own", "marks": [["line", 30, 393.0, 306, 393.0, "n"], ["line", 30, 306.0, 306, 306.0, "n"], ["line", 30, 219.0, 306, 219.0, "n"], ["t", 168, 436.5, "250 mL", "k", 16]], "crop": [-20, 98, 440, 400], "h": 170}, {"k": "eq", "rows": ["4 × 250 = ? mL", "? mL = ? L"], "size": 28}]]
+   ]
+  },
+  "fill": ["1,000", "1,000", "1"]
+ },
+ "wedo-1": {
+  "goal": "We decide: is it true that B has the greater capacity?",
+  "steps": [
+   "A and B have the same water inside.",
+   "A is nearly full. Only a little more water fits.",
+   "B is less than half full. A lot more water fits.",
+   "So B holds more when it is full. Circle True."
+  ],
+  "why": "Capacity is how much a container holds when it is full, not the water inside now.",
+  "say": [
+   "The water is the same.",
+   "A is nearly full.",
+   "B can hold more."
+  ],
+  "answer": "True. A is nearly full and B is less than half full. B has the greater capacity.",
+  "pic": {
+   "fp": "31ek11",
+   "make": [
+    ["Pour 300 mL of water into a small glass, A. Pour 300 mL into a bucket, B.", {"k": "own", "marks": [["t", 123.2, 217.8, "300 mL", "k", 15], ["t", 474.2, 454.4, "300 mL", "k", 20]], "crop": [20, 20, 640, 580]}],
+    ["Pour more water into A. Stop at the top. Only a little water fits.", {"k": "own", "marks": [["fill", 58.3, 30.8, 129.8, 32.1, "b"], ["t", 123.2, 46.2, "more", "k", 17], ["t", 123.2, 217.8, "300 mL", "k", 15], ["t", 474.2, 454.4, "300 mL", "k", 20]], "crop": [20, 20, 640, 580]}],
+    ["Pour more water into B. Is it full? Can you pour more?", {"k": "own", "marks": [["fill", 58.3, 30.8, 129.8, 32.1, "b"], ["t", 123.2, 46.2, "more", "k", 17], ["fill", 362.2, 316.8, 224.0, 74.2, "b"], ["t", 474.2, 355.2, "more", "k", 20], ["t", 474.2, 220.8, "?", "k", 25], ["t", 123.2, 217.8, "300 mL", "k", 15], ["t", 474.2, 454.4, "300 mL", "k", 20]], "crop": [20, 20, 640, 580]}]
+   ],
+   "see": [
+    ["Look at A and B. They have the same water inside.", {"k": "own", "marks": [["t", 123.2, 217.8, "water", "k", 20], ["t", 474.2, 454.4, "same water", "k", 17]], "crop": [20, 20, 640, 580]}],
+    ["Look at the empty part of A. It is small. A is nearly full.", {"k": "own", "marks": [["ring", 39.6, 19.8, 167.20000000000002, 50.6], ["t", 123.2, 217.8, "water", "k", 20], ["t", 474.2, 454.4, "same water", "k", 17]], "crop": [20, 20, 640, 580]}],
+    ["Look at the empty part of B. Is it bigger or smaller than in A?", {"k": "own", "marks": [["ring", 39.6, 19.8, 167.20000000000002, 50.6], ["ring", 330.2, 108.80000000000001, 288.0, 275.2], ["t", 123.2, 217.8, "water", "k", 20], ["t", 474.2, 454.4, "same water", "k", 17]], "crop": [20, 20, 640, 580]}],
+    ["So decide: does B hold more when it is full? Circle True or False.", [{"k": "own", "marks": [["ring", 39.6, 19.8, 167.20000000000002, 50.6], ["ring", 330.2, 108.80000000000001, 288.0, 275.2]], "crop": [20, 20, 640, 580], "h": 280}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: about how much the full bottle holds.",
+  "steps": [
+   "Half of the bottle holds 300 mL.",
+   "2 halves make the full bottle.",
+   "So 2 × 300 = 600. The capacity is about 600 mL."
+  ],
+  "why": "2 halves make 1 full bottle. The capacity is 2 times the water inside.",
+  "say": [
+   "Half is 300 milliliters.",
+   "2 halves make a full bottle.",
+   "Full is 600 milliliters."
+  ],
+  "answer": "The capacity is about 600 mL.",
+  "pic": {
+   "fp": "wrih2n",
+   "make": [
+    ["Pour 300 mL of water into a clear bottle. The bottle is half full.", {"k": "own", "marks": [["t", 123.2, 294.8, "300 mL", "k", 24]], "crop": [-60, 0, 375, 365]}],
+    ["Pour 300 mL more. Now the bottle is full.", {"k": "own", "marks": [["t", 123.2, 294.8, "300 mL", "k", 24], ["fill", 48.4, 162.8, 149.6, 66.0, "b"], ["fill", 85.8, 83.6, 74.9, 8.8, "b"], ["fill", 75.3, 92.4, 95.7, 8.8, "b"], ["fill", 67.2, 101.2, 112.0, 8.8, "b"], ["fill", 61.0, 110.0, 124.3, 8.8, "b"], ["fill", 56.0, 118.8, 134.4, 8.8, "b"], ["fill", 52.4, 127.6, 141.5, 8.8, "b"], ["fill", 49.8, 136.4, 146.8, 8.8, "b"], ["fill", 48.3, 145.2, 149.9, 8.8, "b"], ["fill", 47.4, 154.0, 151.5, 8.8, "b"], ["fill", 105.6, 26.4, 35.2, 57.2, "b"], ["t", 123.2, 171.6, "300 mL", "k", 24]], "crop": [-60, 0, 375, 365]}],
+    ["How much water is in the full bottle? Count the 2 parts.", [{"k": "own", "marks": [["t", 123.2, 294.8, "300 mL", "k", 24], ["fill", 48.4, 162.8, 149.6, 66.0, "b"], ["fill", 85.8, 83.6, 74.9, 8.8, "b"], ["fill", 75.3, 92.4, 95.7, 8.8, "b"], ["fill", 67.2, 101.2, 112.0, 8.8, "b"], ["fill", 61.0, 110.0, 124.3, 8.8, "b"], ["fill", 56.0, 118.8, 134.4, 8.8, "b"], ["fill", 52.4, 127.6, 141.5, 8.8, "b"], ["fill", 49.8, 136.4, 146.8, 8.8, "b"], ["fill", 48.3, 145.2, 149.9, 8.8, "b"], ["fill", 47.4, 154.0, 151.5, 8.8, "b"], ["fill", 105.6, 26.4, 35.2, 57.2, "b"], ["t", 123.2, 171.6, "300 mL", "k", 24]], "crop": [-60, 0, 375, 365], "h": 280}, {"k": "eq", "rows": ["300 mL + 300 mL = ? mL"], "size": 28}]]
+   ],
+   "see": [
+    ["Look at the bottle. The water comes up to the red line. This is half.", {"k": "own", "marks": [["ring", 6.6000000000000005, 211.20000000000002, 233.20000000000002, 35.2]], "crop": [-60, 0, 375, 365]}],
+    ["Write 300 mL on the water. The empty half holds the same.", {"k": "own", "marks": [["t", 123.2, 294.8, "300 mL", "k", 24], ["t", 123.2, 176.0, "empty", "k", 24]], "crop": [-60, 0, 375, 365]}],
+    ["Draw a bar for the full bottle: 2 equal parts. 1 part is 300 mL.", [{"k": "own", "marks": [["t", 123.2, 294.8, "300 mL", "k", 15]], "crop": [-60, 0, 375, 365], "h": 170}, {"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[300, "300 mL", "b"], [300, "300 mL", "w", "d"]]}]}]],
+    ["So put the 2 halves together. Write the capacity.", [{"k": "own", "marks": [["t", 123.2, 294.8, "300 mL", "k", 15]], "crop": [-60, 0, 375, 365], "h": 170}, {"k": "eq", "rows": ["2 × 300 = ? mL"], "size": 28}]]
+   ]
+  },
+  "fill": ["600"]
+ },
+ "youdo-1": {
+  "goal": "We find: the volume of the water and the capacity of the jug.",
+  "steps": [
+   "5 marks make 500 mL. Each mark is 100 mL.",
+   "The water is 1 mark above 500 mL. This is the volume.",
+   "The top mark shows the capacity.",
+   "So the volume is 500 + 100 = 600 mL. The capacity is 1,000 mL."
+  ],
+  "why": "Volume is the water inside now. Capacity is how much the jug holds when full.",
+  "say": [
+   "The water is at 600 milliliters.",
+   "The full jug holds 1,000 milliliters."
+  ],
+  "answer": "The volume is 600 mL. The capacity is 1,000 mL.",
+  "pic": {
+   "fp": "1nbsrvu",
+   "make": [
+    ["Take a 1,000 mL jug. Pour in water up to 500 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 500}]}],
+    ["Pour in 1 more mark of water. Each mark is 100 mL. Count on from 500.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 600}]}],
+    ["Now fill the jug to the top mark. This is its capacity: how much it holds when full.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "unit": "mL", "lev": 1000}]}]
+   ],
+   "see": [
+    ["Look at the jug. Find the numbers on the side.", {"k": "own", "marks": [["ring", -4, 232, 172, 50], ["ring", -46, 26, 214, 50]], "crop": [-56, 0, 510, 474]}],
+    ["Find what 1 mark is. From 0 to 500 there are 5 marks. Each mark is 100 mL.", {"k": "own", "marks": [["t", 236, 422.6, "100", "r", 20], ["t", 236, 381.2, "200", "r", 20], ["t", 236, 339.8, "300", "r", 20], ["t", 236, 298.4, "400", "r", 20]], "crop": [-56, 0, 510, 474]}],
+    ["Find the top of the water. It is 1 mark above 500. This is the volume.", {"k": "own", "marks": [["ring", 166, 200.60000000000002, 212, 30], ["t", 270, 181.60000000000002, "? mL", "k", 25]], "crop": [-56, 0, 510, 474]}],
+    ["Find the top mark. The full jug holds this much. This is the capacity.", {"k": "own", "marks": [["ring", 166, 35.0, 212, 30]], "crop": [-56, 0, 510, 474]}],
+    ["So write the volume (the water now) and the capacity (the full jug).", [{"k": "own", "marks": [["ring", 166, 200.6, 212, 30], ["ring", 166, 35, 212, 30]], "crop": [-56, 0, 510, 474], "h": 260}, {"k": "eq", "rows": ["Volume: ? mL", "Capacity: ? mL"], "size": 28}]]
+   ]
+  },
+  "fill": ["600", "1,000"]
+ },
+ "exit-0": {
+  "goal": "We find: about how much the glass holds.",
+  "steps": [
+   "The carton fills half of the glass: half is 500 mL.",
+   "2 halves make the whole glass: 500 + 500.",
+   "So the glass holds about 1,000 mL."
+  ],
+  "why": "2 halves make a whole, so double 500.",
+  "say": [
+   "Half is 500 mL.",
+   "Double it.",
+   "About 1,000 mL."
+  ],
+  "answer": "About 1,000 mL",
+  "keep": [{"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "", "w", "d"]], "top": "?"}]}, {"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "500 mL", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "500 mL", "b"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["eq", "500 + 500 = {b:1,000}", 34]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: about how much the bottle holds.",
+  "steps": [
+   "A quarter of the bottle is 150 mL.",
+   "4 quarters make the whole bottle: 4 × 150.",
+   "So the bottle holds about 600 mL."
+  ],
+  "why": "4 quarters make 1 whole, so we multiply 150 by 4.",
+  "say": [
+   "A quarter is 150 mL.",
+   "4 quarters make 1 whole.",
+   "About 600 mL."
+  ],
+  "answer": "About 600 mL",
+  "keep": [{"k": "bar", "rows": [{"lab": "bottle", "parts": [[150, "150 mL", "b"], [450, "", "w", "d"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "bottle", "parts": [[150, "150 mL", "b"], [150, "150 mL", "b"], [150, "150 mL", "b"], [150, "150 mL", "b"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "4 × 150 = [?]", 34]]}], [{"k": "bar", "rows": [{"lab": "bottle", "parts": [[150, "150 mL", "b"], [150, "150 mL", "b"], [150, "150 mL", "b"], [150, "150 mL", "b"]], "top": "600 mL"}]}, {"k": "gk", "p": [["eq", "4 × 150 = {b:600}", 34]]}]]
  }
 }

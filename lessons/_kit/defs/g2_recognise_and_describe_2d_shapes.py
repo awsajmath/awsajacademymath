@@ -73,7 +73,7 @@ L = dict(
         dict(stars=3, prompt="Rashid says: “This is a house.” Write the math name. Explain why.", svg=pshape("pent_house", 100),
              work=fr("It is a {B} because it has {B} straight sides."), a="pentagon, 5"),
         dict(stars=3, prompt="Draw a quadrilateral that is not a square.", svg=dotpaper(7, 5), work="",
-             a="Any closed shape with 4 straight sides that are not all equal (a rectangle, a kite, any 4-sided shape)."),
+             a="Any closed shape with 4 straight sides that is not a square (a rectangle, a rhombus, a kite)."),
     ],
     exit=[
         dict(wide=True, prompt="Name the shape. How do you know?", svg=pshape("hex_L", 60), work=fr("It is a {B}. It has {B} straight sides."),
@@ -104,7 +104,7 @@ L["guide"] = guide(
     ido_watch=["<b>Says “not a pentagon, it is not neat”:</b> “Count the sides. 5 sides is a pentagon.”",
                "<b>Calls the curved shape a triangle:</b> “Are all the sides straight?”"],
     talk="Partner A traces and counts the sides aloud; partner B says the stem “It is a ___ because it has ___ straight sides.” Swap.",
-    wedo_watch=["<b>Only the neat hexagon:</b> “Count the sides of B and C.”", "<b>Counts a side twice:</b> “Start at one vertex; mark it; go round once.”"],
+    wedo_watch=["<b>Only the neat hexagon:</b> “Count the sides of B and C.”", "<b>Counts a side twice:</b> “Start at one vertex; mark it; go around once.”"],
     stuck="Put a dot on the first vertex and tick each side as you count it.",
     indep="Check every student's first ★ problem within 2 minutes. Shape cards on the tables. Read each question aloud.",
     skip="Protect: closed, straight, count the sides, name 3 to 6 sides. Leave Rashid's house and the drawing until naming is secure.",
@@ -115,7 +115,7 @@ L["guide"] = guide(
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: side, vertex, closed.",
                       point="The number of straight sides names the shape, so we count sides, not judge how it looks.",
-                      ell="Trace a side: “side”. Touch a corner: “vertex”. Trace all round: “closed”. Students echo and point.",
+                      ell="Trace a side: “side”. Touch a corner: “vertex”. Trace all around: “closed”. Students echo and point.",
                       student="“This shape is a pentagon because it has 5 straight sides.” Rehearse: choral, partner, on your own.",
                       tier2="Give a shape card; students put a counter on each side as they count.",
                       watch="Students who name by look (“it is not a pentagon, it is crooked”). Response: “Count the sides.”")
@@ -124,7 +124,7 @@ T1 = "“Count the straight sides, then name it.”"
 attach(L, {
     "prereq": [
         N("In this problem we count sides.", "A triangle has 3 straight sides.", ["Trace each side.", "Count: 1, 2, 3.", "Write 3."],
-          "Frame: “A triangle has 3 sides.”", "Trace the sides with a finger.", "Counting a side twice. Response: “Start at one vertex, go round once.”", tools=[SH("triangle")]),
+          "Frame: “A triangle has 3 sides.”", "Trace the sides with a finger.", "Counting a side twice. Response: “Start at one vertex, go around once.”", tools=[SH("triangle")]),
         N("In this problem we count vertices.", "A square has 4 vertices, where the sides meet.", ["Touch each vertex.", "Count 4.", "Write 4."],
           "Frame: “A square has 4 vertices.”", "Put a counter on each vertex.", "Writing 3. Response: “Touch each corner point once.”", tools=[SH("square")]),
         N("In this problem we find a closed shape.", "B is closed: the sides join up. A has a gap.", ["Trace A: a gap.", "Trace B: back to the start.", "Circle b."],
@@ -173,7 +173,7 @@ attach(L, {
         N("In this problem we explain Rashid's name.", "★★★ It has 5 straight sides, so its math name is pentagon.", ["1. Count the sides: 5.", "2. Write pentagon and 5."],
           "Frame: “It is a pentagon because it has 5 straight sides.”", "Trace the sides.", "Writing house. Response: “What is its math name?”",
           tell="“Use the math name.”", reveals="Uses the math name with a reason. Skip if overloaded.", tools=[SH("pentagon")]),
-        N("In this problem we draw a quadrilateral.", "★★★ Any closed shape with 4 straight sides; not a square, so not all sides equal.",
+        N("In this problem we draw a quadrilateral.", "★★★ Any closed shape with 4 straight sides that is not a square.",
           ["1. Choose 4 dots.", "2. Join them with a ruler.", "3. Check: 4 sides, closed."], "Frame: “My shape has 4 straight sides.”",
           "Give the first 2 dots.", "Draws a square. Response: “Make the sides different.”", tell="“Use a ruler. Close the shape.”",
           reveals="Draws to a property. Skip if overloaded.", tools=[DOTS]),
@@ -217,7 +217,7 @@ GEO = lambda: {"k": "grid", "cols": 7, "rows": 5}
 
 def _name(n, name, tool):
     return S([f"Hold a shape card like the picture (or make it on a geoboard).", f"Put a counter on each side as you trace it: {n} counters.", f"{n} straight sides: it is a {name}."],
-             ["Put a dot on one vertex. Tick each side as you go round once.", f"Write {n} by the shape, then the name: {name}."],
+             ["Put a dot on one vertex. Tick each side as you go around once.", f"Write {n} by the shape, then the name: {name}."],
              f"“The number of straight sides gives the name, not how it looks.”", [tool, DOTS])
 
 
@@ -247,7 +247,7 @@ _add_support(L, {
                 "“Square, kite, rectangle and rhombus all have 4 sides: quadrilaterals.”", [SH("square", "kite", "rectangle", "rhombus")]),
               S(["Make a shape with 6 straws on the table.", "Count the sides: 6. It is a hexagon."], ["Draw any shape with 6 straight sides."], "“6 sides is a hexagon.”", [SH("hexagon")]),
               _name(5, "pentagon", SH("pentagon")),
-              S(["Make a 4-sided shape on a geoboard with sides of different lengths.", "Check: 4 sides, closed, not all equal."],
+              S(["Make a 4-sided shape on a geoboard with sides of different lengths.", "Check: 4 sides, closed, not a square."],
                 ["Join 4 dots on dot paper with a ruler.", "Count the sides: 4."], "“Any closed shape with 4 straight sides is a quadrilateral.”", [DOTS, GEO()])],
     "exit": [_name(6, "hexagon", SH("hexagon")), _name(3, "triangle", SH("right triangle"))],
 })
@@ -387,7 +387,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to all the quadrilaterals.', choices=['A', 'B', 'C', 'D', 'E', 'F'], answers=['A', 'B', 'D', 'F'], correct_when='Points to A, B, D and F', tool={'k': 'shapes2d', 'shapes': ['square', 'rectangle'], 'show': ['sides', 'vertices']}),
         dict(mode='say', prompt='Tell me your answer.', frame='b) ___.', correct_when='Says it (or points while the adult says it): b) hexagon', tool={'k': 'shapes2d', 'shapes': ['hexagon'], 'show': ['sides', 'vertices']}),
         dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): pentagon, 5', tool={'k': 'shapes2d', 'shapes': ['pentagon'], 'show': ['sides', 'vertices']}),
-        dict(mode='build', prompt='Use the dot paper to show a quadrilateral that is not a square.', correct_when='Builds it: Any closed shape with 4 straight sides that are not all equal (a rectangle, a kite, any ...', tool={'k': 'dots'}),
+        dict(mode='build', prompt='Use the dot paper to show a quadrilateral that is not a square.', correct_when='Builds it: Any closed shape with 4 straight sides that is not a square (a rectangle, a rhombus, a kite).', tool={'k': 'dots'}),
     ],
     "exit": [
         dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): hexagon, 6', tool={'k': 'shapes2d', 'shapes': ['hexagon'], 'show': ['sides', 'vertices']}),

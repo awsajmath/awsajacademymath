@@ -3,9 +3,9 @@
  "scripts": {
   "964f26a600": "Counting on, / each number is *1 more*. | 15, 16, 17, / [18].",
   "3e85b307fa": "The ends *line up*. / The longer pencil / goes further. | The [top] pencil / is longer.",
-  "1b20a0f731": "Both have *1 ten*. / The ones tell / which is bigger. | 8 is more than 2. / [18] is bigger / than 12.",
-  "0521ae4c38": "A rod is *1 ten*. / Count tens, then ones. | 4 tens and 2 ones / is [42].",
-  "5ed9b21818": "Each row has / *5* spaces. | A full row / is [5].",
+  "1b20a0f731": "Both have *1 ten*. / The ones tell / which is bigger. | 8 is [more] than 2. / [18] is bigger / than 12.",
+  "0521ae4c38": "A rod is *1 ten*. / Count tens, then ones. | [4] tens and [2] ones / is [42].",
+  "5ed9b21818": "Each row has / [5] spaces. | A full row / is [5].",
   "3653d1cb5a": "A full frame / is *10*. | 1 space is empty. / 1 less than 10 / is [9].",
   "6828806177": "2 *parts* / make the whole. | 5 and [2] / make 7.",
   "425252fa49": "*Add* puts 2 parts / together / to make the whole. | 5 and 2 / make [7].",
@@ -23,7 +23,8 @@
   "964a1390fb": "I *count on* / from 5. | 5 + 3 = [8].",
   "d926aa169c": "The *whole* / is both parts. | 4 + 5 = [9]. / The whole is [9].",
   "4f0198025f": "*Pets* means / all of them. | 1 + 4 = [5]. / [5] pets.",
-  "699ac62efc": "I count the picture / to *check*. | 2 + 7 = [9], not 8. / I circle [No].",
-  "2bf39e0812": "*Many* pairs of parts / make 6. | For example, / [2] + [4] = 6."
+  "699ac62efc": "I count the picture / to *check*. | 2 + 7 = [9], [not] 8. / I circle [No].",
+  "2bf39e0812": "*Many* pairs of parts / make 6. | For example, / [2] + [4] = 6.",
+  "83dd5daa85": "The whole is made / from the *parts*. | 3 + 3 = [6]. / Noor is [not right]."
  }
 }

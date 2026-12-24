@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Tilt the shape so the corners are not square.",
-   "ask": "What shape did you draw?",
+   "say": "The sides are equal. Now check the angles too.",
+   "ask": "Are all the angles equal?",
    "look_for": {
-    "right": "a rhombus (equal sides, angles not 90°)",
-    "mistake": "Draws a square, which is regular."
+    "right": "Irregular. The sides are equal but the angles are not (60°, 150°).",
+    "mistake": "Circles regular: checks only the sides, not the angles."
    }
   },
   {

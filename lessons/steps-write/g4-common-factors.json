@@ -64,7 +64,30 @@
    "Both: 1 and 3.",
    "9 only: 9. 15 only: 5, 15."
   ],
-  "answer": "Both: 1 and 3. Factors of 9 only: 9. Factors of 15 only: 5 and 15."
+  "answer": "Both: 1 and 3. Factors of 9 only: 9. Factors of 15 only: 5 and 15.",
+  "pic": {
+   "fp": "1ej4494",
+   "make": [
+    ["Write the numbers on cards. Put 2 hoops on the table. The hoops overlap.", [{"k": "cards", "items": ["1", "3", "5", "9", "15"], "w": 5}, {"k": "own", "marks": []}]],
+    ["Take the card 3. Share 9 counters into 3 cups. Share 15 counters into 3 cups.", {"k": "gk", "p": [["t", "9 counters, 3 cups", "b", 22], ["grp", 3, 3, {"k": "box"}], ["t", "15 counters, 3 cups", "o", 22], ["grp", 3, 5, {"k": "box"}]]}],
+    ["No counters are left. 3 is a factor of 9 and of 15. Put 3 in the middle.", [{"k": "cards", "items": ["1", "3", "5", "9", "15"], "w": 5, "dim": [1]}, {"k": "own", "marks": [["t", 230, 186, "3", "r", 34]]}]],
+    ["Test each card the same way. Put it in one hoop or in the middle.", [{"k": "cards", "items": ["1", "3", "5", "9", "15"], "w": 5, "dim": [1], "now": [0, 2, 3, 4]}, {"k": "own", "marks": [["t", 230, 186, "3", "r", 34]]}]]
+   ],
+   "see": [
+    ["Look at the middle. It is in both circles. A number here is a factor of both.", {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"]]}],
+    ["Write the factor pairs of 9 and of 15. All the numbers in the pairs are factors.", {"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": []}],
+    ["Look for 3. It is in both rows. Write 3 in the middle.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": [[0, 2], [1, 2]]}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 186, "3", "r", 34]]}]],
+    ["Look for 5. It is in the 15 row, not in the 9 row. Write it only in the 15 circle.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": [[1, 2]]}, {"k": "own", "marks": [["t", 230, 186, "3", "r", 34], ["t", 365, 186, "5", "r", 34]]}]],
+    ["So look for each other number in the 2 rows. Write it in the diagram.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": []}, {"k": "own", "marks": [["t", 230, 186, "3", "r", 34], ["t", 365, 186, "5", "r", 34]]}]]
+   ],
+   "write": [
+    {"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": []},
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": []}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 158, "1", "r", 34], ["t", 230, 214, "3", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": [[0, 1]]}, {"k": "own", "marks": [["t", 230, 158, "1", "k", 34], ["t", 230, 214, "3", "k", 34], ["t", 92, 186, "9", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": [[1, 1], [1, 2]]}, {"k": "own", "marks": [["t", 230, 158, "1", "k", 34], ["t", 230, 214, "3", "k", 34], ["t", 92, 186, "9", "k", 34], ["t", 368, 158, "5", "r", 34], ["t", 368, 214, "15", "r", 34]]}],
+    {"k": "own", "marks": [["t", 230, 158, "1", "b", 34], ["t", 230, 214, "3", "b", 34], ["t", 92, 186, "9", "b", 34], ["t", 368, 158, "5", "b", 34], ["t", 368, 214, "15", "b", 34]]}
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: the greatest common factor of 16 and 24.",
@@ -118,7 +141,30 @@
    "12 only: 4, 12.",
    "18 only: 9, 18."
   ],
-  "answer": "Both: 1, 2, 3 and 6. Factors of 12 only: 4 and 12. Factors of 18 only: 9 and 18."
+  "answer": "Both: 1, 2, 3 and 6. Factors of 12 only: 4 and 12. Factors of 18 only: 9 and 18.",
+  "pic": {
+   "fp": "1rcjmev",
+   "make": [
+    ["Write the numbers on cards. Put 2 hoops on the table. The hoops overlap.", [{"k": "cards", "items": ["1", "2", "3", "4", "6", "9", "12", "18"], "w": 8}, {"k": "own", "marks": []}]],
+    ["Take the card 6. Share 12 counters into 6 cups. Share 18 counters into 6 cups.", {"k": "gk", "p": [["t", "12 counters, 6 cups", "b", 22], ["grp", 6, 2, {"k": "box"}], ["t", "18 counters, 6 cups", "o", 22], ["grp", 6, 3, {"k": "box"}]]}],
+    ["No counters are left. 6 is a factor of 12 and of 18. Put 6 in the middle.", [{"k": "cards", "items": ["1", "2", "3", "4", "6", "9", "12", "18"], "w": 8, "dim": [4]}, {"k": "own", "marks": [["t", 230, 186, "6", "r", 34]]}]],
+    ["Test each card the same way. Put it in one hoop or in the middle.", [{"k": "cards", "items": ["1", "2", "3", "4", "6", "9", "12", "18"], "w": 8, "dim": [4], "now": [0, 1, 2, 3, 5, 6, 7]}, {"k": "own", "marks": [["t", 230, 186, "6", "r", 34]]}]]
+   ],
+   "see": [
+    ["Look at the middle. It is in both circles. A number here is a factor of both.", {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"]]}],
+    ["Write the factor pairs of 12 and of 18. All the numbers in the pairs are factors.", {"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": []}],
+    ["Look for 6. It is in both rows. Write 6 in the middle.", [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": [[0, 2], [1, 3]]}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 186, "6", "r", 34]]}]],
+    ["Look for 4. It is in the 12 row, not in the 18 row. Write it only in the 12 circle.", [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": [[0, 3]]}, {"k": "own", "marks": [["t", 230, 186, "6", "r", 34], ["t", 95, 186, "4", "r", 34]]}]],
+    ["So look for each other number in the 2 rows. Write it in the diagram.", [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": []}, {"k": "own", "marks": [["t", 230, 186, "6", "r", 34], ["t", 95, 186, "4", "r", 34]]}]]
+   ],
+   "write": [
+    {"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": []},
+    [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": []}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 108, "1", "r", 34], ["t", 230, 160, "2", "r", 34], ["t", 230, 212, "3", "r", 34], ["t", 230, 264, "6", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": [[0, 1], [0, 3]]}, {"k": "own", "marks": [["t", 230, 108, "1", "k", 34], ["t", 230, 160, "2", "k", 34], ["t", 230, 212, "3", "k", 34], ["t", 230, 264, "6", "k", 34], ["t", 92, 158, "4", "r", 34], ["t", 92, 214, "12", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": [[1, 1], [1, 2]]}, {"k": "own", "marks": [["t", 230, 108, "1", "k", 34], ["t", 230, 160, "2", "k", 34], ["t", 230, 212, "3", "k", 34], ["t", 230, 264, "6", "k", 34], ["t", 92, 158, "4", "k", 34], ["t", 92, 214, "12", "k", 34], ["t", 368, 158, "9", "r", 34], ["t", 368, 214, "18", "r", 34]]}],
+    {"k": "own", "marks": [["t", 230, 108, "1", "b", 34], ["t", 230, 160, "2", "b", 34], ["t", 230, 212, "3", "b", 34], ["t", 230, 264, "6", "b", 34], ["t", 92, 158, "4", "b", 34], ["t", 92, 214, "12", "b", 34], ["t", 368, 158, "9", "b", 34], ["t", 368, 214, "18", "b", 34]]}
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: which pairs have only one common factor?",
@@ -137,7 +183,31 @@
    "Only 1: 7 and 11."
   ],
   "answer": "9 and 10, and 7 and 11, have only one common factor.",
-  "note": "The card's choice list runs together in the lesson text (9 and 106 and 87 and 114 and 12). The pairs 9 and 10, 6 and 8, 7 and 11, 4 and 12 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (9 and 106 and 87 and 114 and 12). The pairs 9 and 10, 6 and 8, 7 and 11, 4 and 12 are read from the guide and key.",
+  "pic": {
+   "fp": "1yvgbek",
+   "make": [
+    ["Put 9 counters in 2s, then 10 counters in 2s. The 9 leaves 1 with no partner.", [{"k": "arr", "r": 2, "c": 5, "on": 9}, {"k": "arr", "r": 2, "c": 5, "on": 10}]],
+    ["Do the same with 6 and 8. Are there any counters with no partner?", [{"k": "arr", "r": 2, "c": 3, "on": 6}, {"k": "arr", "r": 2, "c": 4, "on": 8}]],
+    ["Do the same with 7 and 11.", [{"k": "arr", "r": 2, "c": 4, "on": 7}, {"k": "arr", "r": 2, "c": 6, "on": 11}]],
+    ["Do the same with 4 and 12. Then try groups of 3, 4 and 5 for every pair.", [{"k": "arr", "r": 2, "c": 2, "on": 4}, {"k": "arr", "r": 2, "c": 6, "on": 12}]]
+   ],
+   "see": [
+    ["Write the factors of 9 and 10. The numbers in the middle are factors of both.", {"k": "venn", "a": "factors of 9", "b": "factors of 10", "la": [3, 9], "both": [1], "lb": [2, 5, 10]}],
+    ["Now 6 and 8. Look at the middle. How many numbers are there?", {"k": "venn", "a": "factors of 6", "b": "factors of 8", "la": [3, 6], "both": [1, 2], "lb": [4, 8]}],
+    ["Now 7 and 11. Look at the middle.", {"k": "venn", "a": "factors of 7", "b": "factors of 11", "la": [7], "both": [1], "lb": [11]}],
+    ["Now 4 and 12. Every factor of 4 is in the middle.", {"k": "venn", "a": "factors of 4", "b": "factors of 12", "la": [], "both": [1, 2, 4], "lb": [3, 6, 12]}],
+    ["So circle every pair with only one number in the middle.", {"k": "cards", "items": ["9 and 10", "6 and 8", "7 and 11", "4 and 12"], "w": 2}]
+   ],
+   "write": [
+    {"k": "venn", "a": "factors of 9", "b": "factors of 10", "la": [3, 9], "both": [1], "lb": [2, 5, 10]},
+    {"k": "venn", "a": "factors of 9", "b": "factors of 10", "la": [3, 9], "both": [1], "lb": [2, 5, 10]},
+    {"k": "venn", "a": "factors of 6", "b": "factors of 8", "la": [3, 6], "both": [1, 2], "lb": [4, 8]},
+    {"k": "venn", "a": "factors of 7", "b": "factors of 11", "la": [7], "both": [1], "lb": [11]},
+    {"k": "venn", "a": "factors of 4", "b": "factors of 12", "la": [], "both": [1, 2, 4], "lb": [3, 6, 12]},
+    {"k": "cards", "items": ["9 and 10", "6 and 8", "7 and 11", "4 and 12"], "w": 2, "now": [0, 2]}
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: which bag sizes work for both 20 dates and 28 dates?",
@@ -156,7 +226,23 @@
    "Bags of 2 or 4 work."
   ],
   "answer": "Bags of 2 or 4 work for both.",
-  "note": "The card's choice list runs together in the lesson text (2457). The numbers 2, 4, 5, 7 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (2457). The numbers 2, 4, 5, 7 are read from the guide and key.",
+  "pic": {
+   "fp": "neh9ys",
+   "make": [
+    ["Make lines of 20 and 28 cubes. Cut both into bags of 2. A new color is a new bag.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"]], "lab": "Sara"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"]], "lab": "Omar"}]}],
+    ["Now make bags of 4. Is any cube left over?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "lab": "Sara"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "Omar"}]}],
+    ["Make bags of 5. White cubes are left over.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "Sara"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "Omar"}]}],
+    ["Make bags of 7. White cubes are left over.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "Sara"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "lab": "Omar"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 20 dates and 28 dates.", {"k": "story", "nums": ["20 dates", "28 dates"], "q": "Which bag sizes work for Sara and for Omar?"}],
+    ["Bags of 4: cut both bars into 4s. Each 4 also makes 2 bags of 2.", {"k": "bar", "rows": [{"n": [5, 4, "4", "o"], "lab": "Sara"}, {"n": [7, 4, "4", "g"], "lab": "Omar"}]}],
+    ["Bags of 5: 20 is 4 bags. 28 is 5 bags and 3 left over.", {"k": "bar", "rows": [{"n": [4, 5, "5", "o"], "lab": "Sara"}, {"parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [3, "3", "w"]], "lab": "Omar", "under": [[5, 5, "left"]]}]}],
+    ["Bags of 7: 28 is 4 bags. 20 is 2 bags and 6 left over.", {"k": "bar", "rows": [{"parts": [[7, "7"], [7, "7"], [6, "6", "w"]], "lab": "Sara", "under": [[2, 2, "left"]]}, {"n": [4, 7, "7", "g"], "lab": "Omar"}]}],
+    ["So circle every bag size with none left over for Sara and for Omar.", {"k": "cards", "items": ["2", "4", "5", "7"]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the factors of 6 and 15, and ring the common factors.",
@@ -192,7 +278,30 @@
    "8 only: 4, 8.",
    "14 only: 7, 14."
   ],
-  "answer": "Both: 1 and 2. Factors of 8 only: 4 and 8. Factors of 14 only: 7 and 14."
+  "answer": "Both: 1 and 2. Factors of 8 only: 4 and 8. Factors of 14 only: 7 and 14.",
+  "pic": {
+   "fp": "gy0j4e",
+   "make": [
+    ["Write the numbers on cards. Put 2 hoops on the table. The hoops overlap.", [{"k": "cards", "items": ["1", "2", "4", "7", "8", "14"], "w": 6}, {"k": "own", "marks": []}]],
+    ["Take the card 2. Share 8 counters into 2 cups. Share 14 counters into 2 cups.", {"k": "gk", "p": [["t", "8 counters, 2 cups", "b", 22], ["grp", 2, 4, {"k": "box"}], ["t", "14 counters, 2 cups", "o", 22], ["grp", 2, 7, {"k": "box"}]]}],
+    ["No counters are left. 2 is a factor of 8 and of 14. Put 2 in the middle.", [{"k": "cards", "items": ["1", "2", "4", "7", "8", "14"], "w": 6, "dim": [1]}, {"k": "own", "marks": [["t", 230, 186, "2", "r", 34]]}]],
+    ["Test each card the same way. Put it in one hoop or in the middle.", [{"k": "cards", "items": ["1", "2", "4", "7", "8", "14"], "w": 6, "dim": [1], "now": [0, 2, 3, 4, 5]}, {"k": "own", "marks": [["t", 230, 186, "2", "r", 34]]}]]
+   ],
+   "see": [
+    ["Look at the middle. It is in both circles. A number here is a factor of both.", {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"]]}],
+    ["Write the factor pairs of 8 and of 14. All the numbers in the pairs are factors.", {"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": []}],
+    ["Look for 2. It is in both rows. Write 2 in the middle.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": [[0, 2], [1, 2]]}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 186, "2", "r", 34]]}]],
+    ["Look for 4. It is in the 8 row, not in the 14 row. Write it only in the 8 circle.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": [[0, 2]]}, {"k": "own", "marks": [["t", 230, 186, "2", "r", 34], ["t", 95, 186, "4", "r", 34]]}]],
+    ["So look for each other number in the 2 rows. Write it in the diagram.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": []}, {"k": "own", "marks": [["t", 230, 186, "2", "r", 34], ["t", 95, 186, "4", "r", 34]]}]]
+   ],
+   "write": [
+    {"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": []},
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": []}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 158, "1", "r", 34], ["t", 230, 214, "2", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": [[0, 1], [0, 2]]}, {"k": "own", "marks": [["t", 230, 158, "1", "k", 34], ["t", 230, 214, "2", "k", 34], ["t", 92, 158, "4", "r", 34], ["t", 92, 214, "8", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": [[1, 1], [1, 2]]}, {"k": "own", "marks": [["t", 230, 158, "1", "k", 34], ["t", 230, 214, "2", "k", 34], ["t", 92, 158, "4", "k", 34], ["t", 92, 214, "8", "k", 34], ["t", 368, 158, "7", "r", 34], ["t", 368, 214, "14", "r", 34]]}],
+    {"k": "own", "marks": [["t", 230, 158, "1", "b", 34], ["t", 230, 214, "2", "b", 34], ["t", 92, 158, "4", "b", 34], ["t", 92, 214, "8", "b", 34], ["t", 368, 158, "7", "b", 34], ["t", 368, 214, "14", "b", 34]]}
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We decide: true or false for each common factor claim.",
@@ -210,7 +319,22 @@
    "2 for 9 and 12: false.",
    "5 for 15 and 40: true."
   ],
-  "answer": "True, False, True."
+  "answer": "True, False, True.",
+  "pic": {
+   "fp": "15l4gih",
+   "make": [
+    ["Take 21 and 27 counters. Put 3 in each column. Is any counter left over?", [{"k": "arr", "r": 3, "c": 7}, {"k": "arr", "r": 3, "c": 9}]],
+    ["Take 9 and 12 counters. Put 2 in each column. Look at the last column.", [{"k": "arr", "r": 2, "c": 5, "on": 9}, {"k": "arr", "r": 2, "c": 6, "on": 12}]],
+    ["Take 15 cubes and 40 cubes. Cut both lines into 5s. Is any cube left over?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "lab": "15"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "lab": "40"}]}]
+   ],
+   "see": [
+    ["Sentence 1: count in 3s. Do you land on 21 and on 27?", {"k": "line", "lo": 0, "hi": 30, "step": 3, "jumps": [[0, 3, ""], [3, 6, ""], [6, 9, ""], [9, 12, ""], [12, 15, ""], [15, 18, ""], [18, 21, ""], [21, 24, ""], [24, 27, ""]], "ring": [21, 27]}],
+    ["Sentence 2: count in 2s. Do you land on 9 and on 12?", {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 2, 4, 6, 8, 9, 10, 12], "jumps": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""]], "ring": [9, 12]}],
+    ["Sentence 3: count in 5s. Do you land on 15 and on 40?", {"k": "line", "lo": 0, "hi": 45, "step": 5, "jumps": [[0, 5, ""], [5, 10, ""], [10, 15, ""], [15, 20, ""], [20, 25, ""], [25, 30, ""], [30, 35, ""], [35, 40, ""]], "ring": [15, 40]}],
+    ["So circle True if the first number is a factor of both. If not, circle False.", {"k": "tab", "head": ["", "True or false?"], "rows": [["3: 21 and 27", "?"], ["2: 9 and 12", "?"], ["5: 15 and 40", "?"]]}]
+   ]
+  },
+  "fill": [null, "✓", "✗", "✓"]
  },
  "youdo-3": {
   "goal": "We find: the common factors of 22 and 33.",
@@ -228,7 +352,10 @@
    "Ring the ones in both lists.",
    "Common factors: 1 and 11."
   ],
-  "answer": "The common factors of 22 and 33 are 1 and 11."
+  "answer": "The common factors of 22 and 33 are 1 and 11.",
+  "keep": [{"k": "open", "stops": ["1", "2", "11", "22"], "jumps": [[0, 3, null], [1, 2, null]]}, {"k": "tab", "rows": [["22:", "1", "2", "11", "22"], ["33:", "?", "?", "?", "?"]], "first": true}, {"k": "open", "stops": ["1", "3", "11", "33"], "jumps": [[0, 3, null], [1, 2, null]]}, {"k": "tab", "rows": [["22:", "1", "2", "11", "22"], ["33:", "1", "3", "11", "33"]], "first": true}, 2, [{"k": "tab", "rows": [["22:", "1", "2", "11", "22"], ["33:", "1", "3", "11", "33"]], "first": true, "ring": [[0, 1], [1, 1], [0, 3], [1, 3]]}, {"k": "eq", "rows": ["in both: 1 and 11"]}]],
+  "seePics": [-1, -1, [{"k": "tab", "rows": [["22:", "1", "2", "11", "22"], ["33:", "1", "3", "11", "33"]], "first": true, "ring": [[0, 1], [1, 1]]}, {"k": "eq", "rows": ["in both: 1 and ?"]}]],
+  "makePics": [[{"k": "arr", "r": 1, "c": 22}, {"k": "arr", "r": 2, "c": 11}], [{"k": "arr", "r": 2, "c": 11}, {"k": "tab", "rows": [["22:", "?", "?", "?", "?"]], "first": true}], [{"k": "arr", "r": 1, "c": 33}, {"k": "arr", "r": 3, "c": 11}], [{"k": "tab", "rows": [["22:", "1", "2", "11", "22"], ["33:", "1", "3", "11", "33"]], "first": true}, {"k": "eq", "rows": ["in both: ?"]}]]
  },
  "youdo-4": {
   "goal": "We decide: which is a common factor of 30 and 42?",
@@ -246,7 +373,23 @@
    "6 × 5 = 30.",
    "6 × 7 = 42."
   ],
-  "answer": "b) 6 is the common factor of 30 and 42."
+  "answer": "b) 6 is the common factor of 30 and 42.",
+  "pic": {
+   "fp": "yxi31c",
+   "make": [
+    ["Make lines of 30 and 42 cubes. Cut both into 5s. White cubes are left over.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "lab": "30"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"]], "lab": "42"}]}],
+    ["Try 6s. Look at the end of each line.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "lab": "30"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "42"}]}],
+    ["Try 7s. Look at the end of each line.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"]], "lab": "30"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "lab": "42"}]}],
+    ["Try 10s. Look at the end of each line.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "lab": "30"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"]], "lab": "42"}]}]
+   ],
+   "see": [
+    ["Write all the factors of 30.", {"k": "tab", "rows": [["30", 1, 2, 3, 5, 6, 10, 15, 30]], "first": true}],
+    ["Write all the factors of 42 under them.", {"k": "tab", "rows": [["30", 1, 2, 3, 5, 6, 10, 15, 30], ["42", 1, 2, 3, 6, 7, 14, 21, 42]], "first": true}],
+    ["Look for 5 and 10. Are they in both rows?", {"k": "tab", "rows": [["30", 1, 2, 3, 5, 6, 10, 15, 30], ["42", 1, 2, 3, 6, 7, 14, 21, 42]], "first": true, "ring": [[0, 4], [0, 6]]}],
+    ["Look for 6 and 7. Are they in both rows?", {"k": "tab", "rows": [["30", 1, 2, 3, 5, 6, 10, 15, 30], ["42", 1, 2, 3, 6, 7, 14, 21, 42]], "first": true, "ring": [[0, 5], [1, 4], [1, 5]]}],
+    ["So circle the letter of the number that is in both rows.", {"k": "cards", "items": ["a) 5", "b) 6", "c) 7", "d) 10"]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: the greatest common factor of 27 and 36.",
@@ -264,7 +407,10 @@
    "Ring the ones in both.",
    "The greatest is 9."
   ],
-  "answer": "The common factors of 27 and 36 are 1, 3 and 9, and the greatest is 9."
+  "answer": "The common factors of 27 and 36 are 1, 3 and 9, and the greatest is 9.",
+  "keep": [{"k": "open", "stops": ["1", "3", "9", "27"], "jumps": [[0, 3, null], [1, 2, null]]}, {"k": "tab", "rows": [["27:", "1", "3", "9", "27", "", "", "", "", ""], ["36:", "?", "?", "?", "?", "?", "?", "?", "?", "?"]], "first": true}, {"k": "tab", "rows": [["27:", "1", "3", "9", "27", "", "", "", "", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true}, 2, 3, [{"k": "tab", "rows": [["27:", "1", "3", "9", "27", "", "", "", "", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true, "ring": [[0, 1], [1, 1], [0, 2], [1, 3], [0, 3], [1, 6]]}, {"k": "eq", "rows": ["greatest: 9"]}]],
+  "seePics": [-1, -1, {"k": "tab", "rows": [["27:", "1", "3", "9", "27", "", "", "", "", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true, "ring": [[0, 1], [1, 1], [0, 2], [1, 3], [0, 3], [1, 6]]}, [{"k": "tab", "rows": [["27:", "1", "3", "9", "27", "", "", "", "", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true, "ring": [[0, 1], [1, 1], [0, 2], [1, 3], [0, 3], [1, 6]]}, {"k": "eq", "rows": ["greatest: ?"]}]],
+  "makePics": [[{"k": "arr", "r": 1, "c": 27}, {"k": "arr", "r": 3, "c": 9}], [{"k": "arr", "r": 3, "c": 9}, {"k": "tab", "rows": [["27:", "?", "?", "?", "?"]], "first": true}], [{"k": "arr", "r": 1, "c": 36}, {"k": "arr", "r": 2, "c": 18}, {"k": "arr", "r": 3, "c": 12}], [{"k": "tab", "rows": [["27:", "1", "3", "9", "27", "", "", "", "", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true}, {"k": "eq", "rows": ["in both: ?"]}]]
  },
  "youdo-6": {
   "goal": "We find: the greatest number of bags for 32 dates and 40 apricots.",
@@ -272,17 +418,33 @@
    "The number of bags must divide 32 and 40.",
    "Factors of 32: 1, 2, 4, 8, 16, 32.",
    "Factors of 40: 1, 2, 4, 5, 8, 10, 20, 40.",
-   "Common factors: 1, 2, 4, 8. The greatest is 8 bags.",
-   "Each bag: 32 ÷ 8 = 4 dates. 40 ÷ 8 = 5 apricots.",
-   "So 8 bags, each with 4 dates and 5 apricots."
+   "Find the greatest number in both lists. Divide 32 and 40 by it.",
+   "So there are 8 bags. 32 ÷ 8 = 4 dates and 40 ÷ 8 = 5 apricots in each bag."
   ],
-  "why": "8 is the greatest common factor of 32 and 40, so 8 bags use every date and apricot.",
+  "why": "8 is the greatest common factor of 32 and 40. No dates or apricots are left over.",
   "say": [
-   "I use the greatest common factor.",
-   "8 bags.",
+   "Find the greatest common factor.",
+   "It is 8: make 8 bags.",
    "4 dates and 5 apricots each."
   ],
-  "answer": "There are 8 bags, each with 4 dates and 5 apricots."
+  "answer": "There are 8 bags, each with 4 dates and 5 apricots.",
+  "pic": {
+   "fp": "ua6le4",
+   "make": [
+    ["Take 32 red counters for dates. Take 40 orange counters for apricots.", [{"k": "arr", "r": 2, "c": 16}, {"k": "arr", "r": 2, "c": 20, "c1": "o"}]],
+    ["Make 2 bags. Each row is 1 bag: 16 dates and 20 apricots. None are left over.", [{"k": "arr", "r": 2, "c": 16, "hr": [0, 1]}, {"k": "arr", "r": 2, "c": 20, "c1": "o", "hr": [0, 1]}]],
+    ["Make 4 bags. Each row is 1 bag: 8 dates and 10 apricots. None are left over.", [{"k": "arr", "r": 4, "c": 8, "hr": [0, 1, 2, 3]}, {"k": "arr", "r": 4, "c": 10, "c1": "o", "hr": [0, 1, 2, 3]}]],
+    ["Try more bags. What is the greatest number with no dates and no apricots left over?", {"k": "cards", "items": ["5 bags", "6 bags", "7 bags", "8 bags", "10 bags", "16 bags"], "w": 3}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 32 dates and 40 apricots.", {"k": "story", "nums": ["32 dates", "40 apricots"], "q": "What is the greatest number of bags?"}],
+    ["The number of bags must divide 32. Write the factors of 32.", {"k": "tab", "first": true, "rows": [["32", 1, 2, 4, 8, 16, 32]]}],
+    ["It must divide 40 too. Write the factors of 40.", {"k": "tab", "first": true, "rows": [["32", 1, 2, 4, 8, 16, 32], ["40", 1, 2, 4, 5, 8, 10, 20, 40]]}],
+    ["Ring the numbers in both rows. We want the greatest number of bags.", {"k": "tab", "first": true, "rows": [["32", 1, 2, 4, 8, 16, 32], ["40", 1, 2, 4, 5, 8, 10, 20, 40]], "ring": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 1], [1, 2], [1, 3], [1, 5]]}],
+    ["So write the number of bags. Share both bars. Write what is in 1 bag.", {"k": "bar", "rows": [{"parts": [[4, "?"], [28, "", "w"]], "lab": "dates", "top": "32", "under": [[0, 0, "1 bag"]]}, {"parts": [[5, "?", "g"], [35, "", "w"]], "lab": "apricots", "top": "40", "under": [[0, 0, "1 bag"]]}]}]
+   ]
+  },
+  "fill": ["4", "5"]
  },
  "exit-0": {
   "goal": "We find: the common factors of 20 and 32.",
@@ -301,7 +463,8 @@
    "Common factors: 1, 2 and 4."
   ],
   "answer": "The common factors of 20 and 32 are 1, 2 and 4.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "cards", "items": ["1 × 20", "2 × 10", "4 × 5"], "w": 3}, [{"k": "cards", "items": ["1 × 20", "2 × 10", "4 × 5"], "w": 3}, {"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"]], "first": true}], [{"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"]], "first": true}, {"k": "cards", "items": ["1 × 32", "2 × 16", "4 × 8"], "w": 3}], {"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"], ["32", "1", "2", "4", "8", "16", "32"]], "first": true}, {"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"], ["32", "1", "2", "4", "8", "16", "32"]], "first": true, "ring": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3]]}, [{"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"], ["32", "1", "2", "4", "8", "16", "32"]], "first": true, "ring": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3]]}, {"k": "gk", "p": [["eq", "common factors: {b:1, 2, 4}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: the greatest common factor of 28 and 42.",
@@ -320,7 +483,8 @@
    "The greatest is 14."
   ],
   "answer": "The common factors of 28 and 42 are 1, 2, 7 and 14, and the greatest is 14.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "cards", "items": ["1 × 28", "2 × 14", "4 × 7"], "w": 3}, {"k": "tab", "rows": [["28", "1", "2", "4", "7", "14", "28"]], "first": true}, {"k": "tab", "rows": [["28", "1", "2", "", "4", "", "7", "14", "", "28", ""], ["42", "1", "2", "3", "", "6", "7", "14", "21", "", "42"]], "first": true}, {"k": "tab", "rows": [["28", "1", "2", "", "4", "", "7", "14", "", "28", ""], ["42", "1", "2", "3", "", "6", "7", "14", "21", "", "42"]], "first": true, "ring": [[0, 1], [0, 2], [0, 6], [0, 7], [1, 1], [1, 2], [1, 6], [1, 7]]}, [{"k": "tab", "rows": [["28", "1", "2", "", "4", "", "7", "14", "", "28", ""], ["42", "1", "2", "3", "", "6", "7", "14", "21", "", "42"]], "first": true, "ring": [[0, 1], [0, 2], [0, 6], [0, 7], [1, 1], [1, 2], [1, 6], [1, 7]]}, {"k": "eq", "rows": ["1, 2, 7, 14 → greatest = ?"], "size": 34}], [{"k": "tab", "rows": [["28", "1", "2", "", "4", "", "7", "14", "", "28", ""], ["42", "1", "2", "3", "", "6", "7", "14", "21", "", "42"]], "first": true, "ring": [[0, 7], [1, 7]]}, {"k": "gk", "p": [["eq", "greatest common factor: {b:14}", 36]]}]]
  },
  "youdo-7": {
   "goal": "We decide: do we agree with Mo about the factors of 15 and 45?",
@@ -337,7 +501,24 @@
    "Its factors divide 45 too.",
    "I agree with Mo."
   ],
-  "answer": "Yes, we agree: 15 × 3 = 45, so 1, 3, 5 and 15 are factors of 45 too."
+  "answer": "Yes, we agree: 15 × 3 = 45, so 1, 3, 5 and 15 are factors of 45 too.",
+  "pic": {
+   "fp": "111ro29",
+   "make": [
+    ["Take 15 counters. Put them in 1 row.", {"k": "arr", "r": 1, "c": 15}],
+    ["Make 3 rows of 15. Now there are 45 counters.", {"k": "arr", "r": 3, "c": 15}],
+    ["Cut the rows into 5s. The 5s fit in every row of 15. Do they fit in 45?", {"k": "arr", "r": 3, "c": 15, "cuts": [5, 10]}],
+    ["Now cut the rows into 3s. Do they fit in every row?", {"k": "arr", "r": 3, "c": 15, "cuts": [3, 6, 9, 12]}]
+   ],
+   "see": [
+    ["Write all the factors of 15.", {"k": "cards", "items": ["1", "3", "5", "15"]}],
+    ["Draw 45 as a bar. 15 × 3 = 45. It is 3 parts of 15.", {"k": "bar", "rows": [{"n": [3, 15, "15"], "top": "45"}]}],
+    ["Test 5. It fits 3 times in every 15. Does it fit in 45 with none left?", {"k": "bar", "rows": [{"n": [3, 15, "15"], "top": "45"}, {"n": [9, 5, "5", "g"]}]}],
+    ["Test 3. It fits 5 times in every 15. Does it fit in 45 with none left?", {"k": "bar", "rows": [{"n": [3, 15, "15"], "top": "45"}, {"n": [15, 3, "3", "p"]}]}],
+    ["So decide if every factor of 15 is a factor of 45 too. Circle Yes or No.", {"k": "tab", "head": ["Factor of 15", "Is it a factor of 45?"], "rows": [["1", "?"], ["3", "?"], ["5", "?"], ["15", "?"]]}]
+   ]
+  },
+  "fill": [null, "Yes", "Yes", "Yes", "Yes"]
  },
  "pre-2": {
   "goal": "We decide: is 1 a factor of 13?",
@@ -386,5 +567,96 @@
    "524 − 267 = 257."
   ],
   "answer": "524 − 267 = 257."
+ },
+ "warm-1": {
+  "goal": "We find: how much the 7 is worth in 4,723.",
+  "steps": [
+   "The 7 is in the hundreds place.",
+   "It counts 7 groups of 100.",
+   "So 7 × 100 = 700. The 7 is worth 700."
+  ],
+  "why": "The place of a digit tells how much it is worth.",
+  "say": [
+   "The 7 is in the hundreds.",
+   "7 hundreds is 700."
+  ],
+  "answer": "The 7 is worth 700.",
+  "pic": {
+   "fp": "179aj6o",
+   "see": [
+    ["Write 4,723 in the chart. One digit goes in each column.", {"k": "pv", "cols": "Th H T O", "rows": ["4,723"]}],
+    ["Find the 7. Read the name at the top of its column: H, hundreds.", {"+": 1, "hl": ["H"], "ring": [[0, "H"]]}],
+    ["So write how much 7 hundreds are worth.", [{"k": "pv", "cols": "Th H T O", "rows": ["4,723"], "hl": ["H"], "ring": [[0, "H"]]}, {"k": "eq", "rows": ["7 hundreds = ?"]}]]
+   ]
+  },
+  "fill": ["700"]
+ },
+ "warm-3": {
+  "goal": "We find: the total of the 5 coins.",
+  "steps": [
+   "3 coins of 0.25: 0.25 + 0.25 + 0.25 = 0.75.",
+   "Add 0.10: 0.75 + 0.10 = 0.85.",
+   "So add 0.05: 0.85 + 0.05 = 0.90. The total is QR 0.90."
+  ],
+  "why": "Count the big coins first. Then count on.",
+  "say": [
+   "3 big coins make 0.75.",
+   "Then 0.85.",
+   "The total is QR 0.90."
+  ],
+  "answer": "The total is QR 0.90.",
+  "pic": {
+   "fp": "1s7lygu",
+   "see": [
+    ["Look at the coins. The first 3 coins are 0.25 each. They are the biggest.", {"k": "own", "marks": [["path", "M2,2 H218 V68 H2 Z", "g"]], "crop": [-4, -4, 366, 78]}],
+    ["Jump 0.25 three times, one jump for each coin. You are at 0.75.", [{"k": "own", "marks": [["path", "M2,2 H218 V68 H2 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.25, 0.5, 0.75, 1], "jumps": [[0, 0.25, "0.25"], [0.25, 0.5, "0.25"], [0.5, 0.75, "0.25"]]}]],
+    ["So jump 0.10 for the next coin, then 0.05 for the last coin. Write the total in QR.", [{"k": "own", "marks": [["path", "M223,2 H357 V68 H223 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.25, 0.5, 0.75, 1], "jumps": [[0, 0.25, "0.25"], [0.25, 0.5, "0.25"], [0.5, 0.75, "0.25"], [0.75, 0.85, "0.10"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M2,2 H218 V68 H2 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.25, 0.5, 0.75, 1], "jumps": [[0, 0.25, "0.25"], [0.25, 0.5, "0.25"], [0.5, 0.75, "0.25"]]}],
+    [{"k": "own", "marks": [["path", "M223,2 H288 V68 H223 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.25, 0.5, 0.75, 1], "jumps": [[0, 0.25, "0.25"], [0.25, 0.5, "0.25"], [0.5, 0.75, "0.25"], [0.75, 0.85, "0.10"]]}],
+    [{"k": "own", "marks": [["path", "M292,2 H357 V68 H292 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "open", "stops": ["0.00", "0.25", "0.50", "0.75", "0.85", "0.90"], "at": [0, 2, 4, 6, 7.2, 8.4], "jumps": [[0, 1, "0.25"], [1, 2, "0.25"], [2, 3, "0.25"], [3, 4, "0.10"], [4, 5, "0.05"]]}, {"k": "gk", "p": [["eq", "{b:QR 0.90}", 36]]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: the common factors of 25 and 35.",
+  "steps": [
+   "Factors of 25: 1 × 25 and 5 × 5. The list is 1, 5, 25.",
+   "Factors of 35: 1 × 35 and 5 × 7. The list is 1, 5, 7, 35.",
+   "Look for the numbers in both lists.",
+   "So the common factors are 1 and 5."
+  ],
+  "why": "A common factor is a factor of both numbers. It is in both lists.",
+  "say": [
+   "Factors of 25: 1, 5, 25.",
+   "Factors of 35: 1, 5, 7, 35.",
+   "1 and 5 are in both lists."
+  ],
+  "answer": "The common factors of 25 and 35 are 1 and 5.",
+  "pic": {"first": true, "make": [["Make 25 with counters: 5 rows of 5. So 5 is a factor of 25.", {"k": "arr", "r": 5, "c": 5}], ["Make 35 with counters: 5 rows of 7. So 5 and 7 are factors of 35.", {"k": "arr", "r": 5, "c": 7, "c1": "g"}], ["Both have 5 rows. Can we also make 1 row for both? Which numbers work for 25 and for 35?", [{"k": "arr", "r": 5, "c": 5}, {"k": "arr", "r": 5, "c": 7, "c1": "g"}]]], "see": [["Find pairs that make 25. Write the factors in the left circle.", {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [1, 5, 25], "both": [], "lb": []}], ["Find pairs that make 35. Write the factors in the right circle.", {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [1, 5, 25], "both": [], "lb": [1, 5, 7, 35]}], ["So move the numbers that are in both circles to the middle.", {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [25], "both": ["?", "?"], "lb": [7, 35]}]], "write": [{"k": "eq", "rows": ["1 × 25 = 25", "5 × 5 = 25"]}, {"k": "eq", "rows": ["1 × 35 = 35", "5 × 7 = 35"]}, {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [1, 5, 25], "both": [], "lb": [1, 5, 7, 35]}, {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [25], "both": ["?", "?"], "lb": [7, 35]}]},
+  "ask": "Find the common factors of 25 and 35. // [1 and 5]",
+  "fill": [
+   "1",
+   "5"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: the greatest common factor of 20 and 50.",
+  "steps": [
+   "Factors of 20: 1, 2, 4, 5, 10, 20.",
+   "Factors of 50: 1, 2, 5, 10, 25, 50.",
+   "In both lists: 1, 2, 5 and 10.",
+   "So the greatest number in both lists is 10."
+  ],
+  "why": "The greatest common factor is the greatest number that is a factor of both.",
+  "say": [
+   "List the factors.",
+   "1, 2, 5 and 10 are in both.",
+   "The greatest is 10."
+  ],
+  "answer": "The greatest common factor of 20 and 50 is 10.",
+  "pic": {"first": true, "make": [["Take 20 red cubes and 50 blue cubes. Make rows of 5. No cubes are left over.", [{"k": "arr", "r": 4, "c": 5, "as": "cube", "c1": "r", "top": "20"}, {"k": "arr", "r": 10, "c": 5, "as": "cube", "top": "50"}]], ["Make longer rows: rows of 10. No cubes are left over.", [{"k": "arr", "r": 2, "c": 10, "as": "cube", "c1": "r", "top": "20"}, {"k": "arr", "r": 5, "c": 10, "as": "cube", "top": "50"}]], ["Try rows of 20. Do they work for the 50 cubes?", [{"k": "arr", "r": 1, "c": 20, "as": "cube", "c1": "r", "top": "20"}, {"k": "arr", "r": 3, "c": 20, "on": 50, "as": "cube", "top": "50"}]]], "see": [["Find pairs that make 20. Write all the factors of 20.", {"k": "eq", "rows": ["20: 1, 2, 4, 5, 10, 20"]}], ["Find pairs that make 50. Write all the factors of 50 under it.", {"k": "eq", "rows": ["20: 1, 2, 4, 5, 10, 20", "50: 1, 2, 5, 10, 25, 50"]}], ["Put the numbers that are in both lists in the middle.", {"k": "venn", "a": "factors of 20", "b": "factors of 50", "la": [4, 20], "both": [1, 2, 5, 10], "lb": [25, 50]}], ["So look at the middle. Write the greatest number.", {"k": "venn", "a": "factors of 20", "b": "factors of 50", "la": [4, 20], "both": [1, 2, 5, 10], "lb": [25, 50]}]], "write": [{"k": "eq", "rows": ["20: 1, 2, 4, 5, 10, 20"]}, {"k": "eq", "rows": ["50: 1, 2, 5, 10, 25, 50"]}, {"k": "venn", "a": "factors of 20", "b": "factors of 50", "la": [4, 20], "both": [1, 2, 5, 10], "lb": [25, 50]}, {"k": "venn", "a": "factors of 20", "b": "factors of 50", "la": [4, 20], "both": [1, 2, 5, 10], "lb": [25, 50]}]},
+  "ask": "What is the greatest common factor of 20 and 50? // [10]"
  }
 }

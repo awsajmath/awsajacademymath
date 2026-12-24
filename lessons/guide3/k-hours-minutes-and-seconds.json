@@ -18,8 +18,8 @@
   {"n": 16, "say": "Let's find the unit for lunch.", "ask": "Does eating lunch take seconds, minutes or hours?", "look_for": {"right": "minutes", "mistake": "Circles seconds: thinks lunch is as quick as a clap."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "Which one is the longer time?", "look_for": {"right": "1 minute", "mistake": "Guesses without looking at the picture."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: seconds · 2: hours · 3: minutes · 4: 1 minute", "mistake": "2: circles 1 second: mixes up second and minute."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "Does washing hands take seconds, minutes or hours?", "look_for": {"right": "1: seconds · 2: True", "mistake": "2: circles False: does not know 1 minute is 60 seconds."}},
-  {"n": 20, "say": "Let's find the faster child.", "ask": "Who was faster?", "look_for": {"right": "Ali (9 seconds is less time)", "mistake": "Circles Sara: thinks the bigger number is faster."}},
+  {"n": 19, "say": "Show me what you learned today.", "ask": "Does 1 jump take seconds, minutes or hours?", "look_for": {"right": "1: seconds · 2: True", "mistake": "2: circles False: does not know 1 minute is 60 seconds."}},
+  {"n": 20, "say": "Let's find the faster child.", "ask": "Who was faster?", "look_for": {"right": "Hamad (8 seconds is less time)", "mistake": "Circles Noor: thinks the bigger number is faster."}},
   {"n": 21, "say": "Let's read a stopwatch.", "ask": "How many seconds does it show?", "look_for": {"right": "12", "mistake": "Writes 00: reads the minutes, not the seconds."}},
   {"n": 22, "say": "Let's find the fastest.", "ask": "Who was fastest?", "look_for": {"right": "Sara", "mistake": "Circles Ali: thinks the biggest number is fastest."}},
   {"n": 23, "say": "Let's circle all the things that take seconds.", "ask": "Which things take seconds?", "look_for": {"right": "clap and jump", "mistake": "Circles only clap: stops after one thing."}}

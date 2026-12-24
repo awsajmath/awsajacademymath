@@ -45,7 +45,9 @@
    "1,550 + 1,302 = 2,852.",
    "The school has 2,852 books now."
   ],
-  "answer": "1,550 + 1,302 = 2,852 books."
+  "answer": "1,550 + 1,302 = 2,852 books.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "2,852"}]}, {"k": "eq", "rows": ["1,550 + 1,302 = 2,852"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books the school has now.", "k", 26]}, {"k": "story", "nums": ["1,550", "1,302"], "q": "Find how many books the school has now."}, {"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["1,550 + 1,302 = ?"]}], {"k": "col", "op": "+", "rows": ["1,550", "1,302"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["1,550 + 1,302 = ?"]}]]
  },
  "youdo-6": {
   "goal": "We find: how many points Yusuf scores, then how many points they score altogether.",
@@ -62,7 +64,9 @@
    "Step 1: 1,323 + 230 = 1,553.",
    "Step 2: 1,323 + 1,553 = 2,876."
   ],
-  "answer": "Yusuf: 1,553 points. Altogether: 2,876 points."
+  "answer": "Yusuf: 1,553 points. Altogether: 2,876 points.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "1,553", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 230 = 1,553"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "1,553", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 1,553 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "1,553", "b"]]]], {"right": "2,876"}]]}, {"k": "eq", "rows": ["1,323 + 1,553 = 2,876"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many points Yusuf scores, then how many points they score altogether.", "k", 26]}, {"k": "story", "nums": ["1,323", "230"], "q": "Find how many points Yusuf scores, then how many points they score altogether."}, {"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1323, "1,323", "r"], [230, "230", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["1,323", "230"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1323, "1,323", "r"], [230, "230", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 230 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1323, "1,323", "r"], [230, "230", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 230 = ?", "1,323 + _ = ?"]}]]
  },
  "ido-2": {
   "goal": "We find: how far Omar runs in total.",
@@ -332,17 +336,163 @@
  "warm-1": {
   "goal": "We find: XIV as a number.",
   "steps": [
-   "Split XIV into parts: X and IV.",
-   "X is 10. IV is 5 − 1 = 4.",
-   "Add the parts: 10 + 4 = 14.",
+   "Split XIV: X and IV.",
+   "X is 10.",
+   "IV: I is before V. Subtract: 5 − 1.",
+   "Work out IV. Then add the parts.",
    "So XIV = 14."
   ],
-  "why": "I before V is 1 less than 5, and X after adds 10.",
+  "why": "A smaller letter before a bigger one subtracts. The other parts add.",
   "say": [
    "X is 10.",
-   "I before V is 1 less.",
-   "IV is 4. XIV is 14."
+   "I before V means subtract.",
+   "XIV is 14."
   ],
   "answer": "XIV = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 30 minutes after 4:15.",
+  "steps": [
+   "Start at 4:15.",
+   "Count on 30 minutes in 5s.",
+   "The minute hand goes from the 3 to the 9.",
+   "So 30 minutes after 4:15 is 4:45."
+  ],
+  "why": "After means later. The clock moves on.",
+  "say": [
+   "After means later.",
+   "Now it is 4:45."
+  ],
+  "answer": "30 minutes after 4:15 is 4:45."
+ },
+ "pre-1": {
+  "goal": "We find: the 5 in 2,532 is in which place?",
+  "steps": [
+   "Start at the right. 2 is in the ones.",
+   "3 is in the tens.",
+   "The next digit to the left is 5.",
+   "So the 5 is in the hundreds place."
+  ],
+  "why": "From the right the places are ones, tens, hundreds, thousands.",
+  "say": [
+   "Ones, tens, hundreds, thousands.",
+   "The 5 is in the hundreds."
+  ],
+  "answer": "The 5 is in the hundreds place."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Nouf correct?",
+  "steps": [
+   "125 has 1 hundred, 2 tens and 5 ones.",
+   "Nouf wrote the 1 under the thousands. The digits are not lined up.",
+   "Write 5 under the ones, 2 under the tens and 1 under the hundreds.",
+   "Add each column: 2 + 5 ones, 0 + 2 tens, 7 + 1 hundreds.",
+   "So 5,702 + 125 = 5,827, not 6,952. Circle No."
+  ],
+  "why": "We add ones to ones, tens to tens and hundreds to hundreds.",
+  "say": [
+   "Put ones under ones.",
+   "Then add each column.",
+   "Nouf did not line up the digits."
+  ],
+  "answer": "No. The digits are not lined up. 5,702 + 125 = 5,827.",
+  "pic": {
+   "fp": "1ggt4h7",
+   "make": [
+    ["Make 5,702 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 7, "O": 2}]}],
+    ["Make 125 under it: 1 hundred, 2 tens and 5 ones. There are no thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 7, "O": 2}, {"H": 1, "T": 2, "O": 5}]}],
+    ["Now look at Nouf's 125. Nouf put the 1 under the thousands. Is this the same?", {"k": "own", "marks": [["ring", 35, 86, 42, 40]]}]
+   ],
+   "see": [
+    ["Look at the 5 in 125. It is 5 ones. Did Nouf write it under the ones?", {"k": "own", "marks": [["ring", 135, 86, 42, 40], ["arrow", 190, 104, 220, 104, "r"]]}],
+    ["Write 125 again. Put the 5 under the ones. Then the 2 and the 1.", [{"k": "own", "h": 170, "marks": [["ring", 35, 86, 142, 40]]}, {"k": "pv", "cols": "Th H T O", "rows": ["5,702", "125"], "hl": ["O"]}]],
+    ["Check on a number line. 125 is a small jump. Nouf's 6,952 is too far.", [{"k": "own", "h": 170, "marks": [["ring", 35, 136, 192, 40]]}, {"k": "line", "lo": 5700, "hi": 7000, "step": 100, "lab": [5700, 6000, 6500, 7000], "pts": [[5702, "5,702", "b"], [6952, "6,952", "r"]], "jumps": [[5702, 5827, "+ 125"]]}]],
+    ["So add each column. Start with the ones. Write the sum. Circle Yes or No.", [{"k": "col", "op": "+", "rows": ["5,702", "125"], "ans": "?", "heads": true}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["5,827"]
+ },
+ "wedo-3": {
+  "goal": "We find: the 2 missing digits.",
+  "steps": [
+   "Hundreds: ? + 5 = 9. Think 9 − 5.",
+   "Tens: 3 + ? = 5. Think 5 − 3.",
+   "So 9 − 5 = 4 and 5 − 3 = 2. Write 4 hundreds and 2 tens: 2,431 + 4,526 = 6,957."
+  ],
+  "why": "The total of a column take away the digit we know gives the missing digit.",
+  "say": [
+   "Look at one column.",
+   "Total take away the part.",
+   "That is the missing digit."
+  ],
+  "answer": "The missing digits are 4 (hundreds) and 2 (tens): 2,431 + 4,526 = 6,957.",
+  "pic": {
+   "fp": "39wv4m",
+   "make": [
+    ["Hundreds: put down 5 counters of 100. The total has 9 hundreds.", {"k": "gk", "p": [["pvc", [100], [5]], ["eq", "[?] + 5 = 9"]]}],
+    ["Add more counters of 100 until you have 9. Count how many you add.", {"k": "gk", "p": [["row", ["col", ["t", "5 hundreds"], ["pvc", [100], [5]]], ["col", ["t", "add"], ["t", "?", "r", 60]], ["col", ["t", "9 hundreds"], ["pvc", [100], [9]]]]]}],
+    ["Tens: put down 3 counters of 10. Add more until you have 5.", {"k": "gk", "p": [["pvc", [10], [3]], ["eq", "3 + [?] = 5"]]}]
+   ],
+   "see": [
+    ["Look at the ones: 1 + 6 = ?", {"k": "own", "marks": [["path", "M183 33H229V179H183Z", "b"], ["fill", 186, 134, 40, 42, "w"], ["t", 206, 156, "?", "r", 34]]}],
+    ["1 + 6 = 7. Look at each column the same way.", {"k": "own", "marks": [["path", "M183 33H229V179H183Z", "b"]]}],
+    ["Look at the hundreds. A number and 5 make 9.", {"k": "own", "marks": [["path", "M83 33H129V179H83Z", "b"]]}],
+    ["Draw a bar for the hundreds. The total is 9. One part is 5.", [{"k": "own", "h": 170, "marks": [["path", "M83 33H129V179H83Z", "b"]]}, {"k": "bar", "rows": [{"lab": "Hundreds", "top": "9", "parts": [[4, "?", "y"], [5, "5", "o"]]}]}]],
+    ["Now look at the tens. 3 and a number make 5. Draw a bar.", [{"k": "own", "marks": [["path", "M133 33H179V179H133Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "Tens", "top": "5", "parts": [[3, "3", "o"], [2, "?", "y"]]}]}]],
+    ["So find the 2 missing parts. Write one digit in each empty box.", {"k": "own", "marks": [["t", 106, 56, "?", "r", 34], ["t", 156, 106, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["4", "2"]
+ },
+ "youdo-7": {
+  "goal": "We find: the 2 missing digits.",
+  "steps": [
+   "Ones: 7 + ? = 8. Think 8 − 7.",
+   "Hundreds: ? + 8 = 9. Think 9 − 8.",
+   "So 8 − 7 = 1 and 9 − 8 = 1. Write 1 in the ones and 1 in the hundreds: 5,107 + 3,801 = 8,908."
+  ],
+  "why": "The total of a column take away the digit we know gives the missing digit.",
+  "say": [
+   "Look at one column.",
+   "Total take away the part.",
+   "That is the missing digit."
+  ],
+  "answer": "The missing digits are 1 (hundreds) and 1 (ones): 5,107 + 3,801 = 8,908.",
+  "pic": {
+   "fp": "39wv4m",
+   "make": [
+    ["Ones: put down 7 counters. The total has 8 ones.", {"k": "gk", "p": [["pvc", [1], [7]], ["eq", "7 + [?] = 8"]]}],
+    ["Add counters until you have 8. Count how many you add.", {"k": "gk", "p": [["row", ["col", ["t", "7 ones"], ["pvc", [1], [7]]], ["col", ["t", "add"], ["t", "?", "r", 60]], ["col", ["t", "8 ones"], ["pvc", [1], [8]]]]]}],
+    ["Hundreds: put down 8 counters of 100. How many more make 9?", {"k": "gk", "p": [["pvc", [100], [8]], ["eq", "[?] + 8 = 9"]]}]
+   ],
+   "see": [
+    ["Look at the ones. 7 and a number make 8.", {"k": "own", "marks": [["path", "M183 33H229V179H183Z", "b"]]}],
+    ["Draw a bar for the ones. The total is 8. One part is 7.", [{"k": "own", "h": 170, "marks": [["path", "M183 33H229V179H183Z", "b"]]}, {"k": "bar", "rows": [{"lab": "Ones", "top": "8", "parts": [[7, "7", "o"], [1, "?", "y"]]}]}]],
+    ["Look at the hundreds. A number and 8 make 9.", {"k": "own", "marks": [["path", "M83 33H129V179H83Z", "b"]]}],
+    ["Draw a bar for the hundreds. The total is 9. One part is 8.", [{"k": "own", "h": 170, "marks": [["path", "M83 33H129V179H83Z", "b"]]}, {"k": "bar", "rows": [{"lab": "Hundreds", "top": "9", "parts": [[1, "?", "y"], [8, "8", "o"]]}]}]],
+    ["So find the 2 missing parts. Write one digit in each empty box.", {"k": "own", "marks": [["t", 106, 56, "?", "r", 34], ["t", 206, 106, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["1", "1"]
+ },
+ "youdo-8": {
+  "goal": "We find: the 2 missing digits.",
+  "steps": [
+   "Hundreds: ? + 2 = 5. Think 5 − 2.",
+   "Tens: 2 + ? = 7. Think 7 − 2.",
+   "So 5 − 2 = 3 and 7 − 2 = 5. Write 3 hundreds and 5 tens: 5,324 + 3,253 = 8,577."
+  ],
+  "why": "The total of a column take away the digit we know gives the missing digit.",
+  "say": [
+   "Look at one column.",
+   "Total take away the part.",
+   "That is the missing digit."
+  ],
+  "answer": "The missing digits are 3 (hundreds) and 5 (tens): 5,324 + 3,253 = 8,577.",
+  "pic": {"fp": "39wv4m", "make": [["Hundreds: put down 2 counters of 100. The total has 5 hundreds.", {"k": "gk", "p": [["pvc", [100], [2]], ["eq", "[?] + 2 = 5"]]}], ["Add more counters of 100 until you have 5. Count how many you add.", {"k": "gk", "p": [["row", ["col", ["t", "2 hundreds"], ["pvc", [100], [2]]], ["col", ["t", "add"], ["t", "?", "r", 60]], ["col", ["t", "5 hundreds"], ["pvc", [100], [5]]]]]}], ["Tens: put down 2 counters of 10. Add more until you have 7.", {"k": "gk", "p": [["pvc", [10], [2]], ["eq", "2 + [?] = 7"]]}]], "see": [["Look at the ones: 4 + 3 = ?", {"k": "own", "marks": [["path", "M183 33H229V179H183Z", "b"], ["fill", 186, 134, 40, 42, "w"], ["t", 206, 156, "?", "r", 34]]}], ["4 + 3 = 7. Look at each column the same way.", {"k": "own", "marks": [["path", "M183 33H229V179H183Z", "b"]]}], ["Look at the hundreds. A number and 2 make 5.", {"k": "own", "marks": [["path", "M83 33H129V179H83Z", "b"]]}], ["Draw a bar for the hundreds. The total is 5. One part is 2.", [{"k": "own", "h": 170, "marks": [["path", "M83 33H129V179H83Z", "b"]]}, {"k": "bar", "rows": [{"lab": "Hundreds", "top": "5", "parts": [[3, "?", "y"], [2, "2", "o"]]}]}]], ["Now look at the tens. 2 and a number make 7. Draw a bar.", [{"k": "own", "marks": [["path", "M133 33H179V179H133Z", "b"]], "h": 170}, {"k": "bar", "rows": [{"lab": "Tens", "top": "7", "parts": [[2, "2", "o"], [5, "?", "y"]]}]}]], ["So find the 2 missing parts. Write one digit in each empty box.", {"k": "own", "marks": [["t", 106, 56, "?", "r", 34], ["t", 156, 106, "?", "r", 34]]}]]},
+  "fill": [
+   "3",
+   "5"
+  ]
  }
 }

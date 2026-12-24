@@ -167,7 +167,7 @@ L = dict(
              notes="THINK ALOUD: 'How many groups? 3. How many in each group? 4. Count them all: 12. There are 3 equal groups. There are 4 in each group. There are 12 altogether.'"),
     ],
     wedo=[
-        dict(prompt="The groups look different. Circle equal or unequal.", svg=grp([2, 2, 2, 2, 2], r=13, color=GRN, styles=["dice", "line", "spread", "dice", "line"]),
+        dict(prompt="The groups look different. Circle equal or unequal.", svg=grp([2, 2, 2, 2, 2], r=13, color=GRN, styles=["dice", "line", "spread", "dice", "line"], S=90),
              work=EQ_UNEQ + eq("{B} in each group"), a="Equal. There are 2 in each group.",
              notes="ASK: 'Do they look the same? No. Count each group: 2, 2, 2, 2, 2.' SAY: 'The look does not matter. The number matters. Equal.'"),
         dict(prompt="Draw the missing group. Make the groups equal.", svg=grp([3, 3, 3, None], r=13, color=YEL),
@@ -198,7 +198,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Draw 3 equal groups of 2. Complete the sentences.", work=DRAW + STEM3, a="3 circles with 2 in each · 3 · 2 · 6"),
-        dict(wide=True, prompt="One group is joined. One is spread out. Circle equal or unequal.", svg=grp([3, 3], r=15, color=GRN, styles=["line", "spread"]),
+        dict(wide=True, prompt="One group is joined. One is spread out. Circle equal or unequal.", svg=grp([3, 3], r=15, color=GRN, styles=["line", "spread"], S=112),
              work=EQ_UNEQ + eq("{B} in each group"), a="Equal. There are 3 in each group."),
     ],
 )
@@ -234,7 +234,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says spread-out groups are unequal:</b> count them: 2 each, equal.</li><li><b>Swaps groups and in each (Jassim):</b> “How many plates? Now how many on ONE plate?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: recognize, complete and describe equal groups. Leave the ★★★ “same total” and “explain why” problems until counting each group is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw 3 equal groups of 2: 3, 2, 6. Shows: makes and describes equal groups.</li><li>Joined and spread groups of 3: equal. Shows: beats the look distractor.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw 3 equal groups of 2: 3, 2, 6. Shows: makes and describes equal groups.</li></ul>
 <h4>Show call</h4><p>Jassim: “I see 5 equal groups of 2” beside 2 plates of 5. “Is Jassim correct? How do you know?” (No: 2 equal groups of 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ equal groups. There are ___ in each group. There are ___ altogether.”</p><h4>Support</h4><p>Counters, cubes, paper plates or hoops.</p>""",

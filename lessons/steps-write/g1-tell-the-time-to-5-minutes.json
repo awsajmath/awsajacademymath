@@ -19,11 +19,11 @@
  "warm-2": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 3 and 4. It has gone past 3.",
    "So the time is half past 3."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 3.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -34,11 +34,11 @@
  "pre-2": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
    "The short hand is between 4 and 5. It has gone past 4.",
    "So the time is quarter past 4."
   ],
-  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 4.",
+  "why": "A quarter of the way around is 15 minutes, so it is 15 minutes past 4.",
   "say": [
    "The long hand is on 3.",
    "That means quarter past.",
@@ -198,7 +198,8 @@
    "It is 20 minutes past 3."
   ],
   "answer": "The time is 20 minutes past 3.",
-  "note": "Exit key is empty on the card; the time 3:20 is read from the card’s clock."
+  "note": "Exit key is empty on the card; the time 3:20 is read from the card’s clock.",
+  "keep": [[{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"]], "h": 300}, {"k": "gk", "p": [["trk", ["5", "10", "15", "20"], {}]]}], {"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"], ["ring", 113, 83, 48, 48]]}, [{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:20} minutes past {b:3}", 38]]}]]
  },
  "youdo-4": {
   "goal": "We decide: which time the clock shows.",
@@ -249,5 +250,200 @@
    "Draw 10 minutes to 8."
   ],
   "answer": "The long hand points to 10. The short hand is nearly at 8."
+ },
+ "warm-0": {
+  "goal": "We find: 5, 10, 15, ?, ?",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "15 and 5 more is 20.",
+   "20 and 5 more is 25.",
+   "So the missing numbers are 20 and 25."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The missing numbers are 20 and 25."
+ },
+ "pre-0": {
+  "goal": "We find: 30, 35, 40, ?, ?, ?",
+  "steps": [
+   "30 to 35 is 5 more.",
+   "Every number goes up 5.",
+   "40 and 5 more is 45.",
+   "45 and 5 more is 50.",
+   "50 and 5 more is 55.",
+   "So the missing numbers are 45, 50 and 55."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "30, 35, 40, 45, 50, 55."
+  ],
+  "answer": "The missing numbers are 45, 50 and 55."
+ },
+ "warm-3": {
+  "goal": "We find: half of the shape.",
+  "steps": [
+   "The shape has 2 equal parts.",
+   "Half is 1 of the 2 parts.",
+   "So color 1 part."
+  ],
+  "why": "1 half is 1 of 2 equal parts.",
+  "say": [
+   "2 equal parts.",
+   "Color 1 part.",
+   "That is half."
+  ],
+  "answer": "Color 1 of the 2 equal parts. That is half.",
+  "pic": {
+   "fp": "1om4eio",
+   "see": [
+    ["Look at the shape. How many parts?", {"k": "own"}],
+    ["2 parts. They are the same size.", {"k": "own", "marks": [["t", 54, 44, "1", "b", 40], ["t", 154, 44, "2", "b", 40]]}],
+    ["Half means 1 of 2 equal parts.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["1 half = 1 of 2 equal parts"]}]],
+    ["So color half. Leave the other part white.", {"k": "own"}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 54, 44, "1", "b", 40], ["t", 154, 44, "2", "b", 40]]},
+    [{"k": "own", "h": 150}, {"k": "eq", "rows": ["1 half = 1 of 2 equal parts"]}],
+    {"k": "own", "marks": [["fill", 4, 4, 100, 80, "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: which hand is the minute hand.",
+  "steps": [
+   "The short hand shows the hour.",
+   "The other hand shows the minutes.",
+   "So the minute hand is the long hand."
+  ],
+  "why": "The long hand shows minutes. The short hand shows hours.",
+  "say": [
+   "Short hand: hours.",
+   "Long hand: minutes."
+  ],
+  "answer": "The minute hand is the long hand.",
+  "pic": {
+   "fp": "cri7k3",
+   "see": [
+    ["Look at the clock. Point to the 2 hands.", {"k": "own"}],
+    ["Put a finger on the blue hand. It shows the hour.", {"k": "own", "marks": [["path", "M85.5 96.3L143.7 72.2L150.6 88.8L92.4 112.9Z", "o"]]}],
+    ["Put a finger on the red hand. It shows the minutes.", {"k": "own", "marks": [["path", "M88.0 93.0L153.0 93.0L153.0 107.0L88.0 107.0Z", "o"]]}],
+    ["So look at the red hand again. Is it long or short? Circle it.", [{"k": "own", "marks": [["path", "M88.0 93.0L153.0 93.0L153.0 107.0L88.0 107.0Z", "o"]], "h": 200}, {"k": "cards", "items": ["long hand", "short hand"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is it 2 minutes past 6?",
+  "steps": [
+   "The short hand is just past 6.",
+   "The long hand is on 2.",
+   "Each number is 5 minutes. Count 2 fives.",
+   "So it is 10 minutes past 6. Circle False."
+  ],
+  "why": "The number 2 on the clock means 2 fives, not 2 minutes.",
+  "say": [
+   "Count in 5s: 5, 10.",
+   "It is 10 minutes past 6.",
+   "False."
+  ],
+  "answer": "False. It is 10 minutes past 6.",
+  "pic": {
+   "fp": "oiiawx",
+   "make": [
+    ["Set a toy clock to 6 o’clock.", {"k": "gk", "p": [["clk", 6, 0, {}]]}],
+    ["Move the long hand from 12 to 1. How many minutes?", {"k": "gk", "p": [["clk", 6, 5, {"a": [0, 5], "lab": "? minutes"}]]}],
+    ["5 minutes. Count the small marks to check.", {"k": "gk", "p": [["clk", 6, 5, {"a": [0, 5], "lab": "5 minutes"}]]}],
+    ["Move the long hand to 2. Count in 5s. How many minutes now?", {"k": "gk", "p": [["clk", 6, 10, {"a": [0, 10], "lab": "? minutes"}]]}]
+   ],
+   "see": [
+    ["Look at the clock. Laith says: 2 minutes past 6.", {"k": "own"}],
+    ["Look at the short hand. It is just past 6.", {"k": "own", "marks": [["path", "M110.2 89.0L103.6 151.7L85.7 149.8L92.3 87.1Z", "o"]]}],
+    ["Look at the long hand. It points to the 2.", {"k": "own", "marks": [["path", "M86.1 99.9L142.4 67.4L149.4 79.6L93.1 112.1Z", "o"]]}],
+    ["Jump from 12 to 1. How many minutes?", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 1 151.5 10.8", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 151.5, 10.8, "g"], ["t", 161.0, -5.7, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["1 jump is 5 minutes.", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 1 151.5 10.8", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 151.5, 10.8, "g"], ["t", 161.0, -5.7, "5", "g", 26]], "crop": [-56, -36, 312, 272]}],
+    ["Jump again to 2. Count in 5s.", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 1 189.2 48.5", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 151.5, 10.8, "g"], ["dot", 189.2, 48.5, "g"], ["t", 161.0, -5.7, "5", "g", 26], ["t", 205.7, 39.0, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["So is it 2 minutes past 6? Circle True or False.", [{"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 1 189.2 48.5", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 151.5, 10.8, "g"], ["dot", 189.2, 48.5, "g"], ["t", 168.9, -19.4, "5", "g", 26], ["t", 219.4, 31.1, "?", "b", 26]], "crop": [-80, -52, 360, 304], "h": 250}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["10"]
+ },
+ "youdo-6": {
+  "goal": "We decide: does 4 mean 4 minutes past?",
+  "steps": [
+   "The long hand is on 4.",
+   "Each number is 5 minutes, not 1 minute.",
+   "Count 4 fives.",
+   "So 5, 10, 15, 20. It is 20 minutes past 10. Circle No."
+  ],
+  "why": "The number on the clock tells how many fives.",
+  "say": [
+   "Each number is 5 minutes.",
+   "4 fives is 20.",
+   "Saad is not correct."
+  ],
+  "answer": "No. Each number is 5 minutes. 4 fives is 20. It is 20 minutes past 10.",
+  "pic": {
+   "fp": "itgbf",
+   "make": [
+    ["Set a toy clock to 10 o’clock.", {"k": "gk", "p": [["clk", 10, 0, {}]]}],
+    ["Move the long hand from 12 to 1. How many minutes?", {"k": "gk", "p": [["clk", 10, 5, {"a": [0, 5], "lab": "? minutes"}]]}],
+    ["5 minutes. Each number is 5 more minutes.", {"k": "gk", "p": [["clk", 10, 5, {"a": [0, 5], "lab": "5 minutes"}]]}],
+    ["Move the long hand to 4. Count in 5s. How many minutes?", {"k": "gk", "p": [["clk", 10, 20, {"a": [0, 20], "lab": "? minutes"}]]}]
+   ],
+   "see": [
+    ["Look at the clock. The long hand points to 4.", {"k": "own", "marks": [["path", "M93.1 87.9L149.4 120.4L142.4 132.6L86.1 100.1Z", "o"]]}],
+    ["Saad says 4 minutes. 4 minutes is only here, at the small mark 4.", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 1 141.9 5.9", "r"], ["dot", 141.9, 5.9, "r"], ["t", 149.6, -11.5, "4", "r", 26]], "crop": [-56, -36, 312, 272]}],
+    ["Jump from 12 to 1. How many minutes?", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 1 151.5 10.8", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 151.5, 10.8, "g"], ["t", 161.0, -5.7, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["1 jump is 5 minutes.", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 1 151.5 10.8", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 151.5, 10.8, "g"], ["t", 161.0, -5.7, "5", "g", 26]], "crop": [-56, -36, 312, 272]}],
+    ["Count in 5s to the long hand. How many minutes?", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 1 189.2 151.5", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 151.5, 10.8, "g"], ["dot", 189.2, 48.5, "g"], ["dot", 203.0, 100.0, "g"], ["dot", 189.2, 151.5, "g"], ["t", 161.0, -5.7, "5", "g", 26], ["t", 205.7, 39.0, "10", "g", 26], ["t", 222.0, 100.0, "15", "g", 26], ["t", 205.7, 161.0, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["So is it 4 minutes past? Circle Yes or No. Say why.", [{"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 1 189.2 151.5", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 151.5, 10.8, "g"], ["dot", 189.2, 48.5, "g"], ["dot", 203.0, 100.0, "g"], ["dot", 189.2, 151.5, "g"], ["t", 168.9, -19.4, "5", "g", 26], ["t", 219.4, 31.1, "10", "g", 26], ["t", 237.9, 100.0, "15", "g", 26], ["t", 219.4, 168.9, "?", "b", 26]], "crop": [-80, -52, 360, 304], "h": 250}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["20"]
+ },
+ "youdo-7": {
+  "goal": "We find: 2 ways to say the time.",
+  "steps": [
+   "The long hand is on 9. It is on the left side.",
+   "The short hand is nearly at 6.",
+   "9 to 12 is 1 quarter of the clock.",
+   "Count back in 5s from 12 to 9.",
+   "So it is quarter to 6, or 15 minutes to 6."
+  ],
+  "why": "A quarter of the clock is 3 fives.",
+  "say": [
+   "Quarter to 6.",
+   "5, 10, 15.",
+   "15 minutes to 6."
+  ],
+  "answer": "It is quarter to 6. It is 15 minutes to 6.",
+  "pic": {
+   "fp": "k3gr90",
+   "make": [
+    ["Set a toy clock to 6 o’clock.", {"k": "gk", "p": [["clk", 6, 0, {}]]}],
+    ["Move the long hand back from 12 to 9. The short hand is nearly at 6.", {"k": "gk", "p": [["clk", 5, 45, {}]]}],
+    ["Fold a paper clock into 4 equal parts. How much is 9 to 12?", {"k": "own", "marks": [["path", "M100 100L9.0 100.0A91 91 0 0 1 100.0 9.0Z", "g"], ["line", 100, 8, 100, 192, "g"], ["line", 8, 100, 192, 100, "g"]]}],
+    ["Count back in 5s from 12 to 9. How many minutes to 6?", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 -3.0 100.0", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["t", -22.0, 100.0, "?", "b", 26]], "crop": [-56, -36, 312, 272]}]
+   ],
+   "see": [
+    ["Look at the clock. The short hand is nearly at 6.", {"k": "own", "marks": [["path", "M107.4 87.0L115.3 149.5L97.5 151.7L89.6 89.2Z", "o"]]}],
+    ["Look at the long hand. It is on the left side. Is that past or to?", [{"k": "own", "marks": [["path", "M112.0 107.0L47.0 107.0L47.0 93.0L112.0 93.0Z", "o"], ["line", 100, 12, 100, 190, "g"]], "h": 230}, {"k": "cards", "items": ["past", "to"]}]],
+    ["9 to 12 is 1 quarter of the clock.", {"k": "own", "marks": [["path", "M100 100L9.0 100.0A91 91 0 0 1 100.0 9.0Z", "g"]]}],
+    ["Count back from 12 in 5s. 1 jump is how many minutes?", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 48.5 10.8", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["t", 39.0, -5.7, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["5 minutes. Keep going to 9.", {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 -3.0 100.0", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["t", 39.0, -5.7, "5", "g", 26], ["t", -5.7, 39.0, "10", "g", 26], ["t", -22.0, 100.0, "?", "b", 26]], "crop": [-56, -36, 312, 272]}],
+    ["So write the time 2 ways.", [{"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 -3.0 100.0", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["t", 31.1, -19.4, "5", "g", 26], ["t", -19.4, 31.1, "10", "g", 26], ["t", -37.9, 100.0, "?", "b", 26]], "crop": [-80, -52, 360, 304], "h": 250}, {"k": "eq", "rows": ["quarter _ 6", "_ minutes to 6"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M112.0 107.0L47.0 107.0L47.0 93.0L112.0 93.0Z", "o"], ["line", 100, 12, 100, 190, "g"]]},
+    {"k": "own", "marks": [["path", "M107.4 87.0L115.3 149.5L97.5 151.7L89.6 89.2Z", "o"]]},
+    {"k": "own", "marks": [["path", "M100 100L9.0 100.0A91 91 0 0 1 100.0 9.0Z", "g"]]},
+    {"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 -3.0 100.0", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["t", 39.0, -5.7, "5", "g", 26], ["t", -5.7, 39.0, "10", "g", 26], ["t", -22.0, 100.0, "?", "b", 26]], "crop": [-56, -36, 312, 272]},
+    [{"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 -3.0 100.0", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["t", 31.1, -19.4, "5", "g", 26], ["t", -19.4, 31.1, "10", "g", 26], ["t", -37.9, 100, "15", "b", 26]], "crop": [-80, -52, 360, 304], "h": 250}, {"k": "gk", "p": [["eq", "quarter {b:to} 6", 36], ["eq", "{b:15} minutes to 6", 36]]}]
+   ]
+  }
  }
 }

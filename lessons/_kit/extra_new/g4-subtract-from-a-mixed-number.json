@@ -1,0 +1,910 @@
+{
+ "id": "G4_Subtract_from_a_mixed_number",
+ "module": "g4_subtract_from_a_mixed_number",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Yousef says: “To find 3 7/12 − 2/12, I must change 3 7/12 to an improper fraction.” Is Yousef right?\",\n             svg=work_sub(M(3, 7, 12), (2, 12)), work=choices([\"Yes\", \"No\"]), a=\"No. Keep the whole: 7/12 − 2/12 = 5/12, so 3 5/12.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 43, &quot;bars&quot;: 4}]\"></div><h4>Introduce</h4><p>We check Yousef's idea.</p><h4>Teaching point</h4><p>We only take twelfths, so the whole 3 stays: <span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">12</span></span> − <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span> = <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">12</span></span>, answer <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">12</span></span>. Changing to <span class=\"sfrac\"><span class=\"fn\">43</span><span class=\"fd\">12</span></span> works but is harder.</p><h4>How to do it</h4><ol><li>Look: we take a fraction.</li><li>Keep the whole: 3.</li><li><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">12</span></span> − <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span> = <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">12</span></span>.</li><li>Write <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">12</span></span>. Circle No.</li></ol><h4>ELL access</h4><p>Students say: “I take a *fraction*, / so the *whole stays*. | 7 twelfths − 2 twelfths / = [5 twelfths]. / [3 and 5 twelfths]. I circle [No].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: keep the whole or change to an improper fraction? Do 7 − 2 twelfths first.</p><h4>Watch for</h4><p>Circling Yes. Response: “Do we need to change the whole? Which part changes?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 43, &quot;bars&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3, &quot;to&quot;: 4, &quot;den&quot;: 12, &quot;marks&quot;: [&quot;3 7/12&quot;, &quot;3 5/12&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>We do not need an improper fraction: the whole 3 stays.</li><li>Build <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">12</span></span> with fraction strips: 3 whole strips and <span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">12</span></span>.</li><li>Take away 2 twelfths. The 3 wholes stay.</li><li>Count what is left: <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">12</span></span>.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 12]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 43, &quot;bars&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Draw 4 bars, each cut into 12 equal parts. Shade <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">12</span></span>.</li><li>Cross out <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span> from the right.</li><li>Or: a number line from 3 to 4 in twelfths. Start at <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">12</span></span> and jump back <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span> to <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">12</span></span>.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3, &quot;to&quot;: 4, &quot;den&quot;: 12, &quot;marks&quot;: [&quot;3 7/12&quot;, &quot;3 5/12&quot;]}]\"></div><h5>Teacher words</h5><p>“We take twelfths, so the wholes stay the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 43, &quot;bars&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 4, &quot;den&quot;: 12, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;3 7/12&quot;}], &quot;jumps&quot;: [[&quot;3 7/12&quot;, &quot;3 5/12&quot;, &quot;\\u22122/12&quot;]]}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 12]}]\"></div>",
+   "steps": {
+    "goal": "We decide: must Yousef change 3 7/12?",
+    "steps": [
+     "We only take away twelfths. 7/12 is enough to take 2/12.",
+     "The 3 wholes stay the same.",
+     "So 7/12 − 2/12 = 5/12. 3 5/12 is left. Circle No."
+    ],
+    "why": "When there are enough parts, keep the whole and subtract the fractions.",
+    "say": [
+     "Look at the fractions first.",
+     "7 twelfths is enough.",
+     "Keep the 3 wholes."
+    ],
+    "answer": "No. 3 7/12 − 2/12 = 3 5/12.",
+    "pic": {
+     "fp": "72a9gj",
+     "make": [
+      [
+       "Take 3 whole strips and 7 pieces of 1/12. This is 3 7/12.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "We take away 2/12. Look at the small pieces. Are there enough?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3 7/12",
+          "parts": [
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "take",
+          "parts": [
+           [
+            1,
+            "",
+            "p"
+           ],
+           [
+            1,
+            "",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "There are 7 pieces. 7 is more than 2. Take away 2 of the small pieces. Do you need to cut a whole strip?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3 7/12",
+          "parts": [
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "take",
+          "parts": [
+           [
+            1,
+            "",
+            "p"
+           ],
+           [
+            1,
+            "",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at 3 7/12 − 2/12. We start with 3 wholes and 7/12.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4,
+          2,
+          100,
+          105
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         390,
+         121
+        ]
+       }
+      ],
+      [
+       "Yousef wants to cut the 3 wholes into twelfths. This makes many small parts.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           0,
+           24,
+           40,
+           56
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          390,
+          121
+         ],
+         "h": 120
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "Yousef",
+           "parts": [
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Do we need this? Keep the wholes. Look at the fractions: is 7/12 enough to take away 2/12?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           38,
+           4,
+           64,
+           98
+          ],
+          [
+           "ring",
+           144,
+           4,
+           64,
+           98
+          ]
+         ],
+         "h": 120
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             7,
+             "7/12",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "7 is more than 2. There are enough parts. Take 2/12 from 7/12.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           38,
+           4,
+           64,
+           98
+          ],
+          [
+           "ring",
+           144,
+           4,
+           64,
+           98
+          ]
+         ],
+         "h": 120
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             5,
+             "",
+             "g"
+            ],
+            [
+             2,
+             "",
+             "g",
+             "x"
+            ]
+           ],
+           "under": [
+            [
+             3,
+             3,
+             "?"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So did we have to cut the 3 wholes? Circle Yes or No. Then write what is left.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             5,
+             "",
+             "g"
+            ],
+            [
+             2,
+             "",
+             "g",
+             "x"
+            ]
+           ],
+           "under": [
+            [
+             3,
+             3,
+             "?"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          38,
+          4,
+          64,
+          98
+         ],
+         [
+          "ring",
+          144,
+          4,
+          64,
+          98
+         ]
+        ],
+        "h": 120
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            7,
+            "7/12",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          0,
+          24,
+          40,
+          56
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         390,
+         121
+        ],
+        "h": 120
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            5,
+            "",
+            "g"
+           ],
+           [
+            2,
+            "",
+            "g",
+            "x"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            2,
+            "3 wholes stay"
+           ],
+           [
+            3,
+            3,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          281,
+          53,
+          "3",
+          "b",
+          44
+         ],
+         [
+          "t",
+          341,
+          29,
+          "5",
+          "b",
+          36
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         390,
+         121
+        ],
+        "h": 120
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            5,
+            "",
+            "g"
+           ],
+           [
+            2,
+            "",
+            "g",
+            "x"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            2,
+            "3"
+           ],
+           [
+            3,
+            3,
+            "5/12"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Yousef says: “To find 3 7/12 − 2/12, I must change 3 7/12 to an improper fraction.” Is Yousef right? {Yes|*No}"
+   },
+   "g3": {
+    "say": "7/12 is more than 2/12, so keep the whole and subtract the fractions.",
+    "ask": "Can you take 2/12 from 7/12?",
+    "right": "No. Keep the whole: 7/12 − 2/12 = 5/12, so 3 5/12.",
+    "mistake": "Says Yes: changes 3 7/12 to 43/12 when there is no need."
+   },
+   "materials": "1 set of fraction strips"
+  }
+ ]
+}

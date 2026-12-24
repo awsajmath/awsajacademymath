@@ -22,6 +22,6 @@
   {"n": 20, "say": "Change both prices to dirhams, then compare.", "ask": "Which costs more, the crayons or the game?", "look_for": {"right": "The game. 650 − 165 = 485 dh more (QR 4 and 85 dh).", "mistake": "Says the crayons: thinks riyals are always more."}},
   {"n": 21, "say": "Let's check your You Do answers.", "ask": "Which costs more, the crayons or the game?", "look_for": {"right": "1: 352 dh · 2: QR 7 and 18 dh · 3: 160 dh = QR 1 and 60 dh · 4: QR 6 and 86 dh = 686 dh · 5: QR 4 and 9 dh · 6: b) 550 dh · 7: The game. 650 − 165 = 485 dh more (QR 4 and 85 dh).", "mistake": "2: writes QR 71 and 8 dh."}},
   {"n": 22, "say": "Work alone, then tick how you feel.", "ask": "What is 645 dh in riyals and dirhams?", "look_for": {"right": "1: 224 dh · 2: QR 6 and 45 dh", "mistake": "Writes 26 dh for QR 2 and 24 dh: adds 2 and 24, not 200."}},
-  {"n": 23, "say": "Wafa writes QR 5 and 1 dh as 51 dh.", "ask": "Is Wafa right?", "look_for": {"right": "False. QR 5 is 500 dh, so it is 501 dh.", "mistake": "Says true: thinks QR 5 is 50 dh, not 500 dh."}},
+  {"n": 23, "say": "Yousef writes QR 6 and 2 dh as 62 dh.", "ask": "Is Yousef right?", "look_for": {"right": "False. QR 6 is 600 dh, so it is 602 dh.", "mistake": "Says true: thinks QR 6 is 60 dh, not 600 dh."}},
   {"n": 24, "say": "Think about how many 50 dh coins make QR 1.", "ask": "How many 50 dh coins make QR 3?", "look_for": {"right": "6 coins. 2 coins make QR 1, so QR 3 needs 3 × 2 = 6.", "mistake": "Writes 3 coins: gives one coin for each riyal."}}
  ]}

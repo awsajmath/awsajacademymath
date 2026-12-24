@@ -4,7 +4,7 @@ teaching guide (Curriculum Hub). Ratio compares two amounts by multiplying, not 
 there are ___.” Say it both ways; ring the objects into equal "for every" groups; simplify by dividing both amounts by
 a common factor; a double number line shows the ratio staying the same. No ratio symbol (:) yet (next step).
 Test formats: circle 1 answer (a, b, c, d), True / False, "Explain". Pictures are our own: counters and shapes in
-rows, red rings round each group, double number lines. Year build yb63."""
+rows, red rings around each group, double number lines. Year build yb63."""
 from defs._yb63 import (N, attach, finish_warm, guide, gd, vis, big, fr, frs, choices, TF, wq, Wm, calc, mc, tf_rows,
                         finish, groups, crow, mixed, dnl2, RED, BLU, YEL, GRN, ORANGE, PURP)
 
@@ -55,7 +55,7 @@ L = dict(
              a="For every 2 red, there are 3 blue.", notes="Each ring has 2 red and 3 blue."),
         dict(wide=True, prompt="Complete the double number line.", svg=dnl2(["0", "1", "2", "3"], ["0", "4", None, None], ("horses", "birds")),
              a="8, 12", notes="For every 1 horse there are 4 birds: 2 horses, 8 birds; 3 horses, 12 birds."),
-        dict(prompt="Kamal says: “There is 1 more blue than red, so for every 1 red there is 1 more blue.” Complete the sentence with ratio words.",
+        dict(prompt="Kamal says: “There are 3 more blue than red, so for every 1 red there are 3 more blue.” Complete the sentence with ratio words.",
              svg=crow([(3, RED), (6, BLU)], r=22), work=FE("red", "blue"), a="For every 1 red, there are 2 blue.",
              notes="Ratio is not “how many more”. 3 red, 6 blue: ring 1 red with 2 blue, 3 times."),
         dict(prompt="Circle the sentence that matches.", svg=crow([(2, GRN, "tri"), (8, ORANGE)], r=20),
@@ -106,7 +106,7 @@ L["guide"] = guide(
     words=["“How can you describe the number of A and the number of B?”", "“For every ___, how many ___ are there?”",
            "“How can you ring the counters to make the ratio simpler?”", "“What common factor can you divide both by?”"],
     routine="Count both amounts, ring equal groups, say “for every”, simplify by a common factor, say it the other way.",
-    route=["4 apples, 2 pears: say the sentence.", "Say it the other way round.", "Ring 1 blue + 2 orange groups.",
+    route=["4 apples, 2 pears: say the sentence.", "Say it the other way around.", "Ring 1 blue + 2 orange groups.",
            "Divide both by a common factor (12 and 6 by 6).", "Double number line: the ratio stays the same."],
     ido_watch=["<b>“1 more blue”:</b> “For every red, how MANY blue? Ring them.”", "<b>Swaps the order:</b> “Read the first word first.”"],
     talk="Partner A rings the groups; partner B says the “for every” sentence. Swap and say it the other way.",
@@ -155,7 +155,7 @@ attach(L, {
           "Frame: “For every 1 horse, there are 4 birds.”", "Ring 1 horse + 4 birds 3 times.", "Writing 5, 6 (adding 1). Response: “Add 4 each step.”",
           tools=[{"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3], "outputs": ["?", "?", "?"]}]),
         N("In this problem we fix an additive idea.", "Kamal compares by “more”. Ratio rings 1 red with 2 blue, 3 times.", ["Count: 3 red, 6 blue.", "Ring 1 red + 2 blue.", "For every 1 red, there are 2 blue."],
-          "Frame: “Ratio is how many times, not how many more.”", "Real counters.", "“1 more blue”. Response: “For each red, how many blue?”", tools=[EQG(3, 3)]),
+          "Frame: “Ratio is how many times, not how many more.”", "Real counters.", "“3 more blue”. Response: “For each red, how many blue?”", tools=[EQG(3, 3)]),
         N("In this problem we circle 1 answer.", "2 triangles, 8 circles; divide both by 2: 1 and 4.", ["Count both.", "Divide by 2.", "Circle a)."],
           "Read each choice aloud.", "Ring 1 triangle with 4 circles.", "Choosing b) (8 − 2). Response: “Times, not more.”", tools=[EQG(2, 5)]),
     ],
@@ -204,7 +204,7 @@ def _fe(a, an, b, bn, ga=None):
     g = ga or 1
     return _S([f"Put {a * g} {an} counters and {b * g} {bn} counters on the table.", f"Make cups with {a} {an} and {b} {bn} in each. Keep going until none are left.",
                f"Every cup is the same: for every {a} {an}, there {'is' if b == 1 else 'are'} {b} {bn}."],
-              [f"Draw rings round each group of {a} {an} and {b} {bn}.", "Check: nothing is left outside a ring."], "“For every ___, there are ___. Count inside 1 ring.”",
+              [f"Draw rings around each group of {a} {an} and {b} {bn}.", "Check: nothing is left outside a ring."], "“For every ___, there are ___. Count inside 1 ring.”",
               [EQG(g, a + b), CNT(g * (a + b))])
 
 

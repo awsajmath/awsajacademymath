@@ -210,15 +210,33 @@
   },
   {
    "n": 24,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "How many boxes are needed for 500 cookies?",
+   "say": "Show me what you learned today.",
+   "ask": "How many 18s are in 83?",
    "look_for": {
     "right": "46 r 6",
-    "mistake": "Writing 27 and leaving cookies out."
+    "mistake": "Writes 47: rounds up and loses the remainder."
    }
   },
   {
    "n": 25,
+   "say": "Divide 680 by 13. Use the multiples.",
+   "ask": "How many 13s fit in 68?",
+   "look_for": {
+    "right": "52 r 4",
+    "mistake": "Writes 53 r 9: uses 39 for 30."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find how many full packs the shop can make.",
+   "ask": "Do the last 14 pencils fill a pack?",
+   "look_for": {
+    "right": "26 full packs (430 ÷ 16 = 26 r 14: round down)",
+    "mistake": "Writes 27: counts the pack that is not full."
+   }
+  },
+  {
+   "n": 27,
    "say": "Now try this one on your own.",
    "ask": "How many boxes are needed for all the cookies?",
    "look_for": {

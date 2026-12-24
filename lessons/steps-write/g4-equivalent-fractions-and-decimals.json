@@ -108,7 +108,27 @@
    "1/5 is 0.2."
   ],
   "answer": "The mark shows 1/5 and 0.2.",
-  "note": "The number line is only in the picture; the marks are taken from the guide and key."
+  "note": "The number line is only in the picture; the marks are taken from the guide and key.",
+  "pic": {
+   "fp": "w7o83u",
+   "make": [
+    ["Lay 5 equal strips from 0 to 1. Each strip is 1 fifth.", {"k": "frac", "items": [[5, 5]]}],
+    ["Lay 1 fifth on the card's line. It ends at the first mark.", {"k": "own", "marks": [["fill", 44, 72, 124, 34, "o"], ["path", "M44,72 H168 V106 H44 Z", "n"]]}],
+    ["Put a strip of 10 tenths under it. How many tenths are as long as 1 fifth?", {"k": "frac", "items": [[1, 5], [0, 10]]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. The first mark has 2 empty boxes.", {"k": "own", "marks": [["ring", 122, 10, 92, 170]]}],
+    ["Draw a jump over each gap. There are 5 equal gaps. The mark is after 1 of them.", {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]}],
+    ["Cut each gap in 2 (purple marks). Now 0 to 1 has 10 equal parts. Each part is 1 tenth.", {"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"]]}],
+    ["So write the fraction over the mark. Count the tenths and write the decimal under it.", {"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"], ["t", 168, 43, "?/5"], ["t", 168, 148, "?"], ["path", "M44,88 Q75,66 106,88", "p"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]},
+    {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]},
+    [{"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"]]}, {"k": "eq", "rows": ["1/5 = ?/10"]}],
+    [{"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"], ["t", 168, 43, "1/5", "b", 19], ["t", 168, 148, "0.2", "b", 26], ["path", "M44,88 Q75,66 106,88", "r"], ["path", "M106,88 Q137,66 168,88", "r"]]}, {"k": "eq", "rows": ["1/5 = 2/10 = 0.2"]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: agree or disagree that 3/20 = 0.3?",
@@ -141,7 +161,24 @@
    "1/4 is 0.25. 1/5 is 0.2."
   ],
   "answer": "1/2 = 0.5, 1/4 = 0.25 and 1/5 = 0.2.",
-  "note": "The card's decimal list runs together in the lesson text (\"0.20.250.5\"); read as 0.2, 0.25, 0.5."
+  "note": "The card's decimal list runs together in the lesson text (\"0.20.250.5\"); read as 0.2, 0.25, 0.5.",
+  "pic": {
+   "fp": "1lctfuq",
+   "make": [
+    ["Take a hundred square. Fold it into 2 equal parts. Color 1 part: 1/2. Count the squares.", {"k": "sq100", "n": 50, "names": ["1/2"]}],
+    ["Take a new one. Make 4 equal parts. Color 1 part: 1/4. Count the squares.", {"k": "sq100", "n": [50, 25], "names": ["1/2", "1/4"]}],
+    ["Take a new one. Make 5 equal parts. Color 1 part: 1/5. Count the squares.", {"k": "sq100", "n": [50, 25, 20], "names": ["1/2", "1/4", "1/5"]}],
+    ["Put the 3 decimal cards on the table. Match each card to a hundred square.", [{"k": "sq100", "n": [50, 25, 20], "names": ["1/2", "1/4", "1/5"]}, {"k": "cards", "items": ["0.2", "0.25", "0.5"]}]]
+   ],
+   "see": [
+    ["1/2: cut 100 hundredths into 2 equal parts. Each part is 50 hundredths.", {"k": "bar", "rows": [{"n": [2, 50, "50", "o"], "lab": "1/2", "top": "100 hundredths", "shade": 1}]}],
+    ["1/4: cut 100 hundredths into 4 equal parts. Each part is 25 hundredths.", {"k": "bar", "rows": [{"n": [2, 50, "50", "o"], "lab": "1/2", "top": "100 hundredths", "shade": 1}, {"n": [4, 25, "25", "g"], "lab": "1/4", "shade": 1}]}],
+    ["1/5: cut 100 hundredths into 5 equal parts. Each part is 20 hundredths.", {"k": "bar", "rows": [{"n": [2, 50, "50", "o"], "lab": "1/2", "top": "100 hundredths", "shade": 1}, {"n": [4, 25, "25", "g"], "lab": "1/4", "shade": 1}, {"n": [5, 20, "20", "p"], "lab": "1/5", "shade": 1}]}],
+    ["Put the 3 decimals in a chart. How many hundredths are in each one? 2 tenths is 20 hundredths.", {"k": "pv", "cols": "O . t h", "rows": ["0.2", "0.25", "0.5"], "hl": ["t", "h"]}],
+    ["So write the decimal with the same number of hundredths for each fraction.", {"k": "eq", "rows": ["1/2 = 50 hundredths = ?", "1/4 = 25 hundredths = ?", "1/5 = 20 hundredths = ?"]}]
+   ]
+  },
+  "fill": ["0.5", "0.25", "0.2"]
  },
  "youdo-0": {
   "goal": "We find: 2/5 = ?/10 = ?.",
@@ -162,19 +199,33 @@
  "youdo-1": {
   "goal": "We find: the missing fraction and decimals on the line.",
   "steps": [
-   "The line from 0 to 1 is in fourths.",
-   "The second mark is 2 fourths: half of 1.",
-   "Half is 0.5. One more fourth is 25 hundredths more.",
-   "So 2/4 is at 0.5, and 3/4 is at 0.75."
+   "The line has 4 equal intervals. Each is 1 fourth, or 0.25.",
+   "Fractions: count the fourths. Go on from 1/4.",
+   "Decimals: count on in 0.25. Go on from 0.25.",
+   "So the second mark is 2/4 = 0.5. The third mark is 3/4 = 0.75."
   ],
-  "why": "Fourths above, decimals below: 2 fourths is half, 3 fourths is 75 hundredths.",
+  "why": "Fourths and decimals name the same marks on the line.",
   "say": [
-   "2 fourths is a half.",
-   "Half is 0.5.",
-   "3/4 is 0.75."
+   "Each jump is 1 fourth.",
+   "Each jump is 0.25."
   ],
   "answer": "The missing values are 2/4, 0.5 and 0.75.",
-  "note": "The number line is only in the picture; the boxes are taken from the guide and key."
+  "pic": {
+   "fp": "ibvpjj",
+   "make": [
+    ["Lay 4 equal strips from 0 to 1. Each strip is 1 fourth.", {"k": "frac", "items": [[4, 4]]}],
+    ["Take a hundred square for 1 whole. Color 1 fourth of it: 25 squares, or 0.25.", {"k": "sq100", "n": 25}],
+    ["Lay 2 fourths, then 3 fourths. Each fourth is 0.25 more.", {"k": "bar", "rows": [{"parts": [[25, "0.25", "o"], [25, "0.25", "o"], [50, "", "w"]]}, {"parts": [[25, "0.25", "o"], [25, "0.25", "o"], [25, "0.25", "o"], [25, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the line. The fractions are over it. The decimals are under it.", {"k": "own", "marks": []}],
+    ["Jump over the line in fourths. Count: 1 fourth, 2 fourths.", {"k": "own", "marks": [["path", "M44.0,88 Q121.5,56 199.0,88", "r"], ["path", "M199.0,88 Q276.5,56 354.0,88", "r"]]}],
+    ["Now look under the line. The first mark is 0.25. Each jump adds 0.25.", {"k": "own", "marks": [["path", "M199,104 Q276.5,140 354,104", "p"], ["t", 276.5, 140, "+ 0.25", "p", 19]]}],
+    ["Go on: add 0.25 again to get to the next mark.", {"k": "own", "marks": [["path", "M199,104 Q276.5,140 354,104", "p"], ["t", 276.5, 140, "+ 0.25", "p", 19], ["path", "M354,104 Q431.5,140 509,104", "p"], ["t", 431.5, 140, "+ 0.25", "p", 19]]}],
+    ["So write the missing fraction and the 2 missing decimals.", {"k": "own", "marks": [["t", 354, 43, "?/4"], ["t", 354, 148, "?"], ["t", 509, 148, "?"]]}]
+   ]
+  },
+  "fill": ["2", "0.5", "0.75"]
  },
  "youdo-3": {
   "goal": "We find: 9/20 = ?/100 = ?.",
@@ -205,24 +256,47 @@
    "1/5 is 0.2.",
    "2.50 is 2.5."
   ],
-  "answer": "1/5 = 0.5 is false (1/5 = 0.2); 2.50 = 2.5 is true."
+  "answer": "1/5 = 0.5 is false (1/5 = 0.2); 2.50 = 2.5 is true.",
+  "pic": {
+   "fp": "1jty3bc",
+   "make": [
+    ["Take a hundred square. Make 5 equal parts. Color 1 part for 1/5: 20 squares.", {"k": "sq100", "n": 20, "names": ["1/5"]}],
+    ["Color 0.5 on a new one: 50 squares. Do they cover the same amount?", {"k": "sq100", "n": [20, 50], "names": ["1/5", "0.5"]}],
+    ["Make 2.50 with counters: 2 ones, 5 tenths, 0 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 5}]}],
+    ["Make 2.5 under it: 2 ones, 5 tenths. Are the counters the same?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "t": 5}, {"O": 2, "t": 5}]}]
+   ],
+   "see": [
+    ["1/5: cut 100 hundredths into 5 equal parts of 20. Shade 1 part.", {"k": "bar", "rows": [{"n": [5, 20, "20", "o"], "top": "100", "lab": "1/5", "shade": 1}]}],
+    ["0.5 is 5 tenths: 50 hundredths. Draw it under 1/5. Are they the same length?", {"k": "bar", "rows": [{"n": [5, 20, "20", "o"], "top": "100", "lab": "1/5", "shade": 1}, {"lab": "0.5", "parts": [[50, "50", "g"]]}]}],
+    ["Write 2.50 and 2.5 in a chart. Compare each column.", {"k": "pv", "cols": "O . t h", "rows": ["2.50", "2.5"]}],
+    ["Look at the hundredths. 0 hundredths and an empty place: does the amount change?", {"k": "pv", "cols": "O . t h", "rows": ["2.50", "2.5"], "hl": ["h"]}],
+    ["So circle True or False for each one.", {"k": "cards", "items": ["1/5 = 0.5", "2.50 = 2.5"]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"n": [5, 20, "20", "o"], "top": "100", "lab": "1/5", "shade": 1}, {"lab": "0.5", "parts": [[50, "50", "g"]]}]},
+    {"k": "pv", "cols": "O . t h", "rows": ["2.50", "2.5"]},
+    {"k": "pv", "cols": "O . t h", "rows": ["2.50", "2.5"], "hl": ["h"]},
+    {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["1/5 = 0.5", "False"], ["2.50 = 2.5", "True"]]}
+   ]
+  }
  },
  "exit-0": {
-  "goal": "We find: 1/4 and 3/5 as decimals.",
+  "goal": "We find: 7/20 and 4/5 as decimals.",
   "steps": [
    "Make each denominator 100.",
-   "1/4: 4 × 25 = 100. Multiply the top by 25 too.",
-   "3/5: 5 × 20 = 100. Multiply the top by 20 too.",
-   "So 1/4 = 25/100 = 0.25 and 3/5 = 60/100 = 0.6."
+   "7/20: 20 × 5 = 100. Multiply the top by 5 too.",
+   "4/5: 5 × 20 = 100. Multiply the top by 20 too.",
+   "So 7/20 = 35/100 = 0.35 and 4/5 = 80/100 = 0.8."
   ],
-  "why": "1 fourth is 25 hundredths and 3 fifths is 60 hundredths.",
+  "why": "7 twentieths is 35 hundredths and 4 fifths is 80 hundredths.",
   "say": [
    "Make hundredths first.",
-   "1/4 is 0.25.",
-   "3/5 is 0.6."
+   "7/20 is 0.35.",
+   "4/5 is 0.8."
   ],
-  "answer": "1/4 = 0.25 and 3/5 = 0.6.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "answer": "7/20 = 0.35 and 4/5 = 0.8.",
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-2": {
   "goal": "We find: 4/5 = ?/100 = ?.",
@@ -302,7 +376,27 @@
    "1/5 is 0.2."
   ],
   "answer": "The first mark is 1/5 = 0.2.",
-  "note": "The number line is only in the picture; the mark is taken from the guide and key."
+  "note": "The number line is only in the picture; the mark is taken from the guide and key.",
+  "pic": {
+   "fp": "1jzvalw",
+   "make": [
+    ["Fold a paper strip into 5 equal parts. The whole strip is 1.", {"k": "frac", "items": [[0, 5]]}],
+    ["Cut off 1 part. Lay it on the card's line. It ends at the first mark.", {"k": "own", "marks": [["fill", 44, 72, 124, 34, "o"], ["path", "M44,72 H168 V106 H44 Z", "n"]]}],
+    ["Fold a new strip into 10 equal parts. How many tenths are as long as 1 fifth?", {"k": "frac", "items": [[1, 5], [0, 10]]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. The first mark has 2 empty boxes.", {"k": "own", "marks": [["ring", 122, 10, 92, 170]]}],
+    ["Draw a jump over each gap. There are 5 equal gaps. The mark is after 1 of them.", {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]}],
+    ["Cut each gap in 2 (purple marks). Now 0 to 1 has 10 equal parts. Each part is 1 tenth.", {"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"]]}],
+    ["So write how many fifths over the mark. Count the tenths and write the decimal under it.", {"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"], ["t", 168, 43, "?/5"], ["t", 168, 148, "?"], ["path", "M44,88 Q75,66 106,88", "p"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]},
+    {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]},
+    [{"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"]]}, {"k": "eq", "rows": ["1/5 = ?/10"]}],
+    [{"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"], ["t", 168, 43, "1/5", "b", 19], ["t", 168, 148, "0.2", "b", 26], ["path", "M44,88 Q75,66 106,88", "r"], ["path", "M106,88 Q137,66 168,88", "r"]]}, {"k": "eq", "rows": ["1/5 = 2/10 = 0.2"]}]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -346,5 +440,75 @@
    "56 ÷ 7 = 8."
   ],
   "answer": "56 ÷ 7 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: the fraction equal to 1/2.",
+  "steps": [
+   "The parts are eighths. The whole has 8 parts.",
+   "Half of 8 is 4. 1/2 is 4 parts of 8.",
+   "3/8 is less than 1/2. 5/8 is more than 1/2.",
+   "So circle 4/8."
+  ],
+  "why": "4 of 8 equal parts cover half of the whole.",
+  "say": [
+   "Half of 8 is 4.",
+   "1/2 is equal to 4/8."
+  ],
+  "answer": "4/8 is equal to 1/2.",
+  "pic": {
+   "fp": "rmd70p",
+   "see": [
+    ["Draw a bar. Shade 1/2 of it.", {"k": "frac", "items": [[1, 2, "1/2", "g"]]}],
+    ["Draw the same bar in 8 equal parts. Look where the half ends.", {"k": "frac", "items": [[1, 2, "1/2", "g"], [0, 8, "?/8"]]}],
+    ["So shade each fraction. Circle the one that is as long as 1/2.", {"k": "frac", "items": [[1, 2, "1/2", "g"], [3, 8, "3/8"], [4, 8, "4/8"], [5, 8, "5/8"]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many equal intervals are from 0 to 1.",
+  "steps": [
+   "An interval is the gap between 2 marks.",
+   "Start at 0. Count the gaps, not the marks.",
+   "So count 1, 2, 3, 4. There are 4 equal intervals."
+  ],
+  "why": "Intervals are the gaps between the marks.",
+  "say": [
+   "Count the gaps.",
+   "Do not count the marks."
+  ],
+  "answer": "There are 4 equal intervals from 0 to 1.",
+  "pic": {
+   "fp": "zj02tq",
+   "see": [
+    ["Look at the line from 0 to 1. An interval is the gap between 2 marks.", {"k": "own", "marks": [["ring", 50, 76, 143, 40]]}],
+    ["Draw a jump over each gap. Count: 1, 2 and go on.", {"k": "own", "marks": [["path", "M44.0,88 Q121.5,44 199.0,88", "r"], ["path", "M199.0,88 Q276.5,44 354.0,88", "r"], ["t", 121, 48, "1"], ["t", 276, 48, "2"]]}],
+    ["So count all the gaps, not the marks. Write the number.", {"k": "own", "marks": [["path", "M44.0,88 Q121.5,44 199.0,88", "r"], ["path", "M199.0,88 Q276.5,44 354.0,88", "r"], ["path", "M354.0,88 Q431.5,44 509.0,88", "r"], ["path", "M509.0,88 Q586.5,44 664.0,88", "r"], ["t", 121, 48, "1"], ["t", 276, 48, "2"], ["t", 431, 40, "?"], ["t", 586, 40, "?"]]}]
+   ]
+  },
+  "fill": ["3", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: the decimal for 3/4, 3/5 and 3/10.",
+  "steps": [
+   "Make each one hundredths.",
+   "3/4 = 75 hundredths. 3/5 = 60 hundredths.",
+   "3/10 = 30 hundredths, which is 3 tenths.",
+   "So 3/4 = 0.75, 3/5 = 0.6 and 3/10 = 0.3."
+  ],
+  "why": "3 fourths is 75, 3 fifths is 60 and 3 tenths is 30 hundredths.",
+  "say": [
+   "Make hundredths first.",
+   "3/4 is 0.75.",
+   "3/5 is 0.6. 3/10 is 0.3."
+  ],
+  "answer": "3/4 = 0.75, 3/5 = 0.6 and 3/10 = 0.3.",
+  "note": "The decimals are 0.3, 0.6 and 0.75.",
+  "pic": {"fp": "foilrf", "make": [["Take a hundred square. Fold it into 4 equal parts. Color 3 parts: 3/4. Count the squares.", {"k": "sq100", "n": 75, "names": ["3/4"]}], ["Take a new one. Make 5 equal parts. Color 3 parts: 3/5. Count the squares.", {"k": "sq100", "n": [75, 60], "names": ["3/4", "3/5"]}], ["Take a new one. Make 10 equal parts. Color 3 parts: 3/10. Count the squares.", {"k": "sq100", "n": [75, 60, 30], "names": ["3/4", "3/5", "3/10"]}], ["Put the 3 decimal cards on the table. Match each card to a hundred square.", [{"k": "sq100", "n": [75, 60, 30], "names": ["3/4", "3/5", "3/10"]}, {"k": "cards", "items": ["0.3", "0.6", "0.75"]}]]], "see": [["3/4: cut 100 hundredths into 4 equal parts. Each part is 25 hundredths. Color 3 parts.", {"k": "bar", "rows": [{"n": [4, 25, "25", "o"], "lab": "3/4", "top": "100 hundredths", "shade": 3}]}], ["3/5: cut 100 hundredths into 5 equal parts. Each part is 20 hundredths. Color 3 parts.", {"k": "bar", "rows": [{"n": [4, 25, "25", "o"], "lab": "3/4", "top": "100 hundredths", "shade": 3}, {"n": [5, 20, "20", "g"], "lab": "3/5", "shade": 3}]}], ["3/10: cut 100 hundredths into 10 equal parts. Each part is 10 hundredths. Color 3 parts.", {"k": "bar", "rows": [{"n": [4, 25, "25", "o"], "lab": "3/4", "top": "100 hundredths", "shade": 3}, {"n": [5, 20, "20", "g"], "lab": "3/5", "shade": 3}, {"n": [10, 10, "10", "p"], "lab": "3/10", "shade": 3}]}], ["Put the 3 decimals in a chart. How many hundredths are in each one? 3 tenths is 30 hundredths.", {"k": "pv", "cols": "O . t h", "rows": ["0.3", "0.6", "0.75"], "hl": ["t", "h"]}], ["So write the decimal with the same number of hundredths for each fraction.", {"k": "eq", "rows": ["3/4 = 75 hundredths = ?", "3/5 = 60 hundredths = ?", "3/10 = 30 hundredths = ?"]}]]},
+  "fill": [
+   "0.75",
+   "0.6",
+   "0.3"
+  ],
+  "ask": "Match. Use each decimal once: 0.3, 0.6, 0.75. // 3/4 = [0.75] 3/5 = [0.6] 3/10 = [0.3]"
  }
 }

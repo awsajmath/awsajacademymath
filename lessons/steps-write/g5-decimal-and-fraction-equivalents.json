@@ -136,7 +136,23 @@
    "146/200 is 73/100.",
    "That is 0.73."
   ],
-  "answer": "146/200 = 73/100 = 0.73."
+  "answer": "146/200 = 73/100 = 0.73.",
+  "pic": {
+   "fp": "19dh67t",
+   "make": [
+    ["Take 2 hundred squares: 200 small squares. Color 146 of them.", {"k": "sq100", "n": [100, 46], "names": ["100", "46"]}],
+    ["Move colored squares until both hundred squares have the same number.", {"k": "sq100", "n": [73, 73], "names": ["?", "?"]}],
+    ["Take 1 hundred square. Count the colored squares out of 100.", {"k": "sq100", "n": 73, "names": ["?"]}]
+   ],
+   "see": [
+    ["We want 100 equal parts, but we have 200. Cut 200 into 2 equal parts: 200 ÷ 2 = 100.", {"k": "bar", "rows": [{"n": [2, 100, "100", "o"], "top": "200", "shade": 0}]}],
+    ["Draw 146 under it. Cut it into 2 equal parts too.", {"k": "bar", "rows": [{"n": [2, 100, "100", "o"], "top": "200", "shade": 0}, {"n": [2, 73, "", "o"], "top": "146"}]}],
+    ["One part of 146 goes with one part of 200. Find 146 ÷ 2.", {"k": "bar", "rows": [{"n": [2, 100, "100", "o"], "top": "200", "shade": 0}, {"n": [2, 73, ["?", ""], "o"], "top": "146"}]}],
+    ["Now the bottom number is 100: hundredths. Hundredths go 2 places after the point.", [{"k": "eq", "rows": ["146/200 = ?/100"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"], "hl": ["t", "h"]}]],
+    ["So write the fraction out of 100. Then write the decimal.", {"k": "eq", "rows": ["146/200 = ?/100 = ?"]}]
+   ]
+  },
+  "fill": ["73", "0.73"]
  },
  "wedo-2": {
   "goal": "We find: 1/8 with denominator 1,000, then as a decimal.",
@@ -152,7 +168,24 @@
    "1/8 is 125/1,000.",
    "That is 0.125."
   ],
-  "answer": "1/8 = 125/1,000 = 0.125."
+  "answer": "1/8 = 125/1,000 = 0.125.",
+  "pic": {
+   "fp": "1bfjsar",
+   "make": [
+    ["Take 10 flats of 100 cubes. That is 1,000 cubes: 1 whole.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "100"}],
+    ["Make 8 equal groups. Put 1 flat in each group. 2 flats are left.", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "100"}, {"k": "cards", "items": ["100", "100"]}]],
+    ["Exchange 2 flats for 20 tens. Put 2 tens in each group. 4 tens are left.", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "100 + 20"}, {"k": "cards", "items": ["10", "10", "10", "10"]}]],
+    ["Exchange 4 tens for 40 ones. Put 5 in each group. Count the cubes in 1 group.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "100 + 20 + 5", "ring": [0]}]
+   ],
+   "see": [
+    ["Draw a bar for 1 whole. Cut it into 8 equal parts. Shade 1 part: 1/8.", {"k": "bar", "rows": [{"n": [8, 125, "", "o"], "top": "1 whole", "shade": 1}]}],
+    ["Make the whole 1,000 thousandths. Half is 500. Half of 500 is 250.", {"k": "bar", "rows": [{"n": [2, 500, "500", "o"], "top": "1,000", "shade": 0}, {"n": [4, 250, "250", "o"], "shade": 0}]}],
+    ["Cut each 250 into 2 equal parts. Now there are 8 parts. How many thousandths are in 1 part?", {"k": "bar", "rows": [{"n": [2, 500, "500", "o"], "top": "1,000", "shade": 0}, {"n": [4, 250, "250", "o"], "shade": 0}, {"n": [8, 125, ["?", "", "", "", "", "", "", ""], "o"], "shade": 1}]}],
+    ["Thousandths go 3 places after the point.", {"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}],
+    ["So write 1 part out of 1,000. Then write the decimal.", {"k": "eq", "rows": ["8 × ? = 1,000", "1/8 = ? thousandths = ?"]}]
+   ]
+  },
+  "fill": ["125", "125", "0.125"]
  },
  "wedo-3": {
   "goal": "We decide: is Talal right that 3/100 = 0.3?",
@@ -232,7 +265,24 @@
    "3/8 is 375/1,000.",
    "That is 0.375."
   ],
-  "answer": "3/8 = 375/1,000 = 0.375."
+  "answer": "3/8 = 375/1,000 = 0.375.",
+  "pic": {
+   "fp": "1cq5ef9",
+   "make": [
+    ["Take 10 flats of 100 cubes. That is 1,000 cubes: 1 whole.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "100"}],
+    ["Make 8 equal groups. Put 1 flat in each group. 2 flats are left.", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "100"}, {"k": "cards", "items": ["100", "100"]}]],
+    ["Exchange 2 flats for 20 tens. Put 2 tens in each group. 4 tens are left.", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "100 + 20"}, {"k": "cards", "items": ["10", "10", "10", "10"]}]],
+    ["Exchange 4 tens for 40 ones. Put 5 in each group. Take 3 groups. Count the cubes.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "100 + 20 + 5", "ring": [0, 1, 2]}]
+   ],
+   "see": [
+    ["Draw a bar for 1 whole. Cut it into 8 equal parts. Shade 3 parts: 3/8.", {"k": "bar", "rows": [{"n": [8, 125, "", "o"], "top": "1 whole", "shade": 3}]}],
+    ["Make the whole 1,000 thousandths. Share into 8 parts: 1,000 ÷ 8 = 125.", {"k": "bar", "rows": [{"n": [8, 125, "125", "o"], "top": "1,000", "shade": 3}]}],
+    ["3 parts are shaded. Find 3 × 125.", {"k": "bar", "rows": [{"n": [8, 125, "125", "o"], "top": "1,000", "under": [[0, 2, "?"]], "shade": 3}]}],
+    ["Thousandths go 3 places after the point.", {"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}],
+    ["So write the 3 parts out of 1,000. Then write the decimal.", {"k": "eq", "rows": ["3 × 125 = ?", "3/8 = ? thousandths = ?"]}]
+   ]
+  },
+  "fill": ["375", "375", "0.375"]
  },
  "exit-0": {
   "goal": "We find: 17/20 as a decimal.",
@@ -249,13 +299,14 @@
    "That is 0.85."
   ],
   "answer": "17/20 = 85/100 = 0.85.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[17, 20, "17/20"]]}, [{"k": "eq", "rows": ["20 × 5 = 100", "17/20 = ?/100"]}], [{"k": "eq", "rows": ["17 × 5 = 85", "17/20 = 85/100"]}], [{"k": "sq100", "n": 85}, {"k": "eq", "rows": ["17/20 = 85/100 = 0.85"]}]]
  },
  "exit-1": {
   "goal": "We find: 137/500 as a decimal.",
   "steps": [
    "Make the denominator 1,000: 500 × 2 = 1,000.",
-   "Multiply the top by 2 too.",
+   "Multiply the top by 2 too: 137 × 2 = 274.",
    "Thousandths go 3 places after the point.",
    "So 137/500 = 274/1,000 = 0.274."
   ],
@@ -266,7 +317,17 @@
    "That is 0.274."
   ],
   "answer": "137/500 = 274/1,000 = 0.274.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["500 × 2 = 1,000", "137/500 = ?/1,000"]}, {"k": "eq", "rows": ["137 × 2 = 274", "137/500 = 274/1,000"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}, {"k": "eq", "rows": ["274 thousandths"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.274"]}, {"k": "eq", "rows": ["137/500 = 274/1,000 = 0.274"]}]],
+  "pic": {"fp": "xwv6sm", "make": [
+    ["Take a strip of 500 tiny parts. Color 137 parts.", {"k": "bar", "rows": [{"parts": [[137, "137", "o"], [363, "", "w"]], "top": "500 parts"}]}],
+    ["Cut every part into 2. How many parts now? How many are colored?", {"k": "bar", "rows": [{"parts": [[137, "137", "o"], [363, "", "w"]], "top": "500 parts"}, {"parts": [[137, "?", "o"], [363, "", "w"]], "top": "? parts"}]}],
+    ["274 of 1,000 parts. Now put 274 thousandths on the chart.", [{"k": "bar", "rows": [{"parts": [[137, "274", "o"], [363, "", "w"]], "top": "1,000 parts"}]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}]]], "see": [
+    ["Look at 137/500. A denominator of 1,000 makes it easy to write a decimal.", {"k": "eq", "rows": ["137/500 = ?/1,000"]}],
+    ["Draw 500 and 1,000. 500 times what is 1,000?", [{"k": "bar", "rows": [{"parts": [[500, "500", "o"]]}, {"parts": [[500, "500", "o"], [500, "500", "o"]], "top": "1,000"}]}, {"k": "eq", "rows": ["500 × ? = 1,000"]}]],
+    ["500 × 2 = 1,000. Multiply the top by 2 too.", [{"k": "bar", "rows": [{"parts": [[137, "137", "g"]]}, {"parts": [[137, "137", "g"], [137, "137", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["137 × 2 = ?"]}]],
+    ["137 × 2 = 274. 274 thousandths: the last digit goes in thousandths.", [{"k": "eq", "rows": ["137/500 = 274/1,000"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.??4"], "hl": ["th"]}]],
+    ["So write the other digits. Then write the decimal.", [{"k": "eq", "rows": ["137/500 = 274/1,000 = ?"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.??4"], "hl": ["t", "h"]}]]]}
  },
  "youdo-2": {
   "goal": "We find: 0.7 and 0.07 as fractions.",
@@ -297,7 +358,23 @@
    "0.75 is 75 hundredths.",
    "3/4 is 75 hundredths."
   ],
-  "answer": "a) 3/4 and b) 75/100 are equal to 0.75."
+  "answer": "a) 3/4 and b) 75/100 are equal to 0.75.",
+  "pic": {
+   "fp": "q10iud",
+   "make": [
+    ["Take a hundred square. Color 75 small squares. That is 0.75.", {"k": "sq100", "n": 75, "names": ["0.75"]}],
+    ["Take a 1 whole strip. Put 3 of the 1/4 strips under it. Each one is 25 hundredths.", {"k": "frac", "items": [[1, 1, "1", "w"], [3, 4, "3/4"]]}],
+    ["Put down 7 of the 1/5 strips. Do they go past 1 whole?", {"k": "frac", "items": [[7, 5, "7/5", "g"]]}],
+    ["10 tenths make 1 whole. Put 75 tenths in wholes: 7 wholes and 5 tenths. Is that less than 1?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1", "w"]]}, {"lab": "75/10", "parts": [[1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [0.5, "", "p"]]}]}]
+   ],
+   "see": [
+    ["0.75 is 75 hundredths. Shade 75 squares out of 100.", {"k": "sq100", "n": 75, "names": ["0.75"]}],
+    ["Look at a) 3/4. Cut 100 into 4 equal parts of 25. Shade 3 parts: 25 + 25 + 25.", {"k": "bar", "rows": [{"n": [4, 25, "25", "o"], "top": "100", "under": [[0, 2, "3/4"]], "shade": 3}]}],
+    ["Look at b) 75/100. It is 75 out of 100 equal parts.", {"k": "frac", "items": [[75, 100, "75/100"], [3, 4, "3/4", "g"]]}],
+    ["Look at c) 7/5 and d) 75/10. Is each one more than 1 whole?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1", "w"]]}, {"lab": "7/5", "parts": [[0.2, "", "g"], [0.2, "", "g"], [0.2, "", "g"], [0.2, "", "g"], [0.2, "", "g"], [0.2, "", "g"], [0.2, "", "g"]]}, {"lab": "75/10", "parts": [[1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [1, "1", "p"], [0.5, "", "p"]]}]}],
+    ["So circle every one that is 75 out of 100.", {"k": "cards", "items": ["a) 3/4", "b) 75/100", "c) 7/5", "d) 75/10"]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: is each one true or false?",
@@ -312,7 +389,23 @@
    "Make hundredths first.",
    "Then compare."
   ],
-  "answer": "1/4 = 0.25 is true; 2/5 = 0.25 is false (2/5 = 0.4); 94/200 > 0.37 is true (0.47)."
+  "answer": "1/4 = 0.25 is true; 2/5 = 0.25 is false (2/5 = 0.4); 94/200 > 0.37 is true (0.47).",
+  "pic": {
+   "fp": "99ypyj",
+   "make": [
+    ["Take a hundred square. Cut it into 4 equal parts. Color 1 part: 25 squares. Is it 0.25?", {"k": "sq100", "n": 25, "names": ["1/4"]}],
+    ["Cut a new square into 5 equal parts of 20. Color 2 parts. Hold it next to 0.25.", {"k": "sq100", "n": [40, 25], "names": ["2/5", "0.25"]}],
+    ["Take 2 hundred squares: 200. Color 94, the same number on each. That is 47 on each.", {"k": "sq100", "n": [47, 47], "names": ["47", "47"]}],
+    ["Hold 1 of them next to 0.37. Which has more color?", {"k": "sq100", "n": [47, 37], "names": ["94/200", "0.37"]}]
+   ],
+   "see": [
+    ["1/4: cut 100 into 4 equal parts of 25. Shade 1 part. Is it as long as 0.25?", {"k": "bar", "rows": [{"n": [4, 25, "25", "o"], "top": "100", "lab": "1/4", "shade": 1}, {"lab": "0.25", "parts": [[25, "25", "g"]]}]}],
+    ["2/5: cut 100 into 5 equal parts of 20. Shade 2 parts. Is it as long as 0.25?", {"k": "bar", "rows": [{"n": [5, 20, "20", "o"], "top": "100", "lab": "2/5", "shade": 2}, {"lab": "0.25", "parts": [[25, "25", "g"]]}]}],
+    ["94/200: cut both numbers into 2 equal parts. 200 ÷ 2 = 100 and 94 ÷ 2 = 47. It is 47/100.", {"k": "bar", "rows": [{"n": [2, 100, "100", "o"], "top": "200", "shade": 0}, {"n": [2, 47, "47", "o"], "top": "94"}]}],
+    ["Put 47 hundredths and 0.37 on a number line. Which one is farther right?", {"k": "line", "lo": 0.3, "hi": 0.5, "step": 0.01, "lab": 0.05, "fmt": "d2", "pts": [[0.37, "0.37", "g"], [0.47, "94/200", "o"]]}],
+    ["So circle True or False for each one.", {"k": "cards", "items": ["1/4 = 0.25", "2/5 = 0.25", "94/200 > 0.37"]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: which is greater, 3/5 or 0.58?",
@@ -328,7 +421,22 @@
    "3/5 is 0.6.",
    "0.6 is greater than 0.58."
   ],
-  "answer": "3/5 is greater: 3/5 = 0.6, and 0.6 > 0.58."
+  "answer": "3/5 is greater: 3/5 = 0.6, and 0.6 > 0.58.",
+  "pic": {
+   "fp": "1th3ket",
+   "make": [
+    ["Take a hundred square. Cut it into 5 equal parts of 20.", {"k": "bar", "rows": [{"n": [5, 20, "20", "o"], "top": "100 squares", "shade": 0}]}],
+    ["Color 3 parts: 20, 40, 60 squares. That is 3/5.", {"k": "sq100", "n": 60, "names": ["3/5"]}],
+    ["Color 58 squares on another hundred square. Which one has more color?", {"k": "sq100", "n": [60, 58], "names": ["3/5", "0.58"]}]
+   ],
+   "see": [
+    ["0.58 is 58 hundredths. We need 3/5 in hundredths too. Cut 100 into 5 equal parts of 20.", {"k": "bar", "rows": [{"n": [5, 20, "20", "o"], "top": "100", "shade": 0}]}],
+    ["Shade 3 parts: 20 + 20 + 20 = 60. 3/5 is 60 hundredths.", {"k": "bar", "rows": [{"n": [5, 20, "20", "o"], "top": "100", "under": [[0, 2, "3/5 = 60/100"]], "shade": 3}]}],
+    ["Put 0.58 on a number line in hundredths. It is 2 marks before 0.60.", {"k": "line", "lo": 0.5, "hi": 0.7, "step": 0.01, "lab": 0.05, "fmt": "d2", "pts": [[0.58, "0.58", "g"]]}],
+    ["Put 3/5 at 60 hundredths. Which one is farther right?", {"k": "line", "lo": 0.5, "hi": 0.7, "step": 0.01, "lab": 0.05, "fmt": "d2", "pts": [[0.58, "0.58", "g"], [0.6, "3/5", "o"]]}],
+    ["So write the greater one. Tell how many hundredths each one has.", {"k": "line", "lo": 0.5, "hi": 0.7, "step": 0.01, "lab": 0.05, "fmt": "d2", "pts": [[0.58, "0.58", "g"], [0.6, "3/5", "o"]]}]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 72 ÷ 8 = ?",
@@ -347,16 +455,17 @@
  "warm-3": {
   "goal": "We find: 47,362 rounded to the nearest thousand.",
   "steps": [
-   "47,362 is between 47,000 and 48,000.",
-   "Mark halfway: 47,500.",
-   "47,362 is before halfway.",
-   "47,362 is nearer 47,000 than 48,000.",
+   "Circle the thousands digit: 7.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 7.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 47,362 rounds to 47,000."
   ],
   "why": "47,362 is before halfway, 47,500, so it is nearer 47,000.",
   "say": [
-   "47,362 is between 47,000 and 48,000.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "47,362 rounds to 47,000."
   ],
   "answer": "47,362 rounds to 47,000."

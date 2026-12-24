@@ -1,12 +1,12 @@
 {
  "slug": "pk-explore-length",
  "scripts": {
-  "8c39af5331": "I touch each / dot *once*. | 1, 2, 3, 4, / 5, 6, 7. / [7] dots.",
-  "11180c23b0": "A *pair* is / 2 that match. | The [bottom] pair. / 2 red shoes.",
-  "718eba3ea0": "I touch each / pencil *once*. | 1, 2, 3, 4, / 5, 6, 7. / [7] pencils.",
+  "8c39af5331": "I touch each / dot *once*. | 1, 2, 3, 4, / 5, 6, [7]. / [7] dots.",
+  "11180c23b0": "A *pair* is / 2 that match. | The [bottom] pair. / [2 red shoes].",
+  "718eba3ea0": "I touch each / pencil *once*. | 1, 2, 3, 4, / 5, 6, [7]. / [7] pencils.",
   "d02e4d0f76": "*Next to* means / at the side. | The picture / on the [right]. / The cat is next to the box.",
   "d99f1550b2": "It has *2 ends*. / Where it starts, / where it stops. | I circle / [each end].",
-  "5a2057e2e9": "The *same*: / the ends line up. | They are the same. / [Yes].",
+  "5a2057e2e9": "The *same*: / the ends line up. | They are [the same]. / [Yes].",
   "78db881152": "I look / from *end to end*. | Length is / [how long it is].",
   "273fdb348a": "I look / from *end to end*. | The [ruler] / is long.",
   "d75c0c3e2a": "*Long* is / a lot from end to end. | The [stick] / is long.",

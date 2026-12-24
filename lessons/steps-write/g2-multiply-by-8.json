@@ -16,32 +16,46 @@
   "answer": "5 × 4 = 20."
  },
  "warm-1": {
-  "goal": "We find: count in 10s: 30, 40, 50, ?, ?",
+  "goal": "We find: the next 2 numbers when we count in 10s.",
   "steps": [
    "Each number is 10 more.",
-   "50 + 10 = 60.",
-   "60 + 10 = 70.",
-   "So the numbers are 30, 40, 50, 60, 70."
+   "50 is 5 tens. Add 1 ten.",
+   "Then add 1 more ten.",
+   "So 50 + 10 = 60 and 60 + 10 = 70. Write 60, 70."
   ],
-  "why": "Each jump adds 1 ten, so only the tens digit goes up.",
+  "why": "Each jump adds 1 ten. Only the tens digit goes up.",
   "say": [
    "Add 1 ten each time.",
    "30, 40, 50, 60, 70."
   ],
-  "answer": "The numbers are 30, 40, 50, 60, 70."
+  "answer": "The next numbers are 60 and 70.",
+  "pic": {
+   "fp": "1rupcav",
+   "see": [
+    ["Read the numbers: 30, 40, 50. Two boxes are empty.", {"k": "own", "marks": [["ring", 181, 7, 52, 46], ["ring", 239, 7, 52, 46]]}],
+    ["Look at 30 and 40. Then look at 40 and 50. How many more is each number?", [{"k": "own", "h": 110}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]],
+    ["Each number is 1 ten more. We count in 10s.", [{"k": "own", "h": 110}, {"k": "line", "lo": 20, "hi": 80, "step": 10, "lab": [30, 40, 50], "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}]],
+    ["So jump 10 two more times. Write the 2 numbers.", [{"k": "own", "h": 110}, {"k": "line", "lo": 20, "hi": 80, "step": 10, "lab": [30, 40, 50], "jumps": [[30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]], "ask": [60, 70]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 110}, {"k": "line", "lo": 20, "hi": 80, "step": 10, "lab": [30, 40, 50], "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}],
+    [{"k": "own", "h": 110}, {"k": "line", "lo": 20, "hi": 80, "step": 10, "lab": [30, 40, 50], "jumps": [[30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"]], "ask": [60]}],
+    [{"k": "own", "h": 110}, {"k": "line", "lo": 20, "hi": 80, "step": 10, "lab": [30, 40, 50], "jumps": [[30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]], "ask": [60, 70]}],
+    [{"k": "own", "marks": [["t", 207, 30, "60", "b", 28], ["t", 265, 30, "70", "b", 28]], "h": 120}, {"k": "line", "lo": 20, "hi": 80, "step": 10, "lab": [30, 40, 50, 60, 70], "jumps": [[30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]], "ring": [60, 70]}]
+   ]
+  }
  },
  "warm-2": {
-  "goal": "We find: double 6 = ?",
+  "goal": "We find: double 6.",
   "steps": [
-   "Double means 2 groups of the same number.",
    "Double 6 is 6 + 6.",
-   "Count on 6 from 6: 7, 8, 9, 10, 11, 12.",
-   "So double 6 = 12."
+   "Count 6 dots. Count on 6 more: 7, 8, 9, 10, 11, 12.",
+   "So double 6 is 12."
   ],
   "why": "2 groups of 6 make 12.",
   "say": [
-   "Double is 2 groups.",
-   "6 + 6 = 12.",
+   "Double 6 is 6 + 6.",
+   "6 and 6 more.",
    "Double 6 is 12."
   ],
   "answer": "Double 6 is 12."
@@ -63,19 +77,20 @@
   "answer": "47 + 35 = 82."
  },
  "pre-0": {
-  "goal": "We find: double 4 = ?",
+  "goal": "We find: double 4.",
   "steps": [
    "Double 4 is 4 + 4.",
-   "Count on 4 from 4: 5, 6, 7, 8.",
-   "So double 4 = 8."
+   "Count 4 dots. Then count on 4 more.",
+   "So double 4 is 8."
   ],
   "why": "2 groups of 4 make 8.",
   "say": [
    "Double 4 is 4 + 4.",
-   "4 + 4 = 8.",
+   "4 and 4 more.",
    "Double 4 is 8."
   ],
-  "answer": "Double 4 is 8."
+  "answer": "Double 4 is 8.",
+  "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4}", 44]]}, 0, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
  },
  "pre-1": {
   "goal": "We find: 3 × 4 = ?",
@@ -307,11 +322,11 @@
   "goal": "We decide: which is the same as 7 × 8? Circle a, b or c.",
   "steps": [
    "a) 7 + 8? No. That is adding: 15.",
-   "b) 8 × 7? Yes. Turn the array round.",
+   "b) 8 × 7? Yes. Turn the array around.",
    "c) 7 × 4? No. That is only half of 7 × 8.",
    "So 8 × 7 is the same as 7 × 8. Circle b) 8 × 7."
   ],
-  "why": "7 rows of 8 turned round is 8 rows of 7. Both are 56.",
+  "why": "7 rows of 8 turned around is 8 rows of 7. Both are 56.",
   "say": [
    "Multiply in any order.",
    "7 × 8 = 8 × 7.",
@@ -341,8 +356,8 @@
    "Sara buys 3 boxes. Each box has 8 pens.",
    "First find all the pens: 3 × 8.",
    "Count in 8s, 3 times: 8, 16, 24.",
-   "She gives away 5: 24 − 5 = 19.",
-   "So 19 pens are left."
+   "Sara gives away 5. Take 5 from 24.",
+   "So 24 − 5 = 19. 19 pens are left."
   ],
   "why": "3 × 8 = 24 pens, and 24 − 5 = 19.",
   "say": [
@@ -351,15 +366,16 @@
    "Then take away.",
    "24 − 5 = 19."
   ],
-  "answer": "19 pens are left."
+  "answer": "19 pens are left.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [8, "8", "r"], [8, "8", "r"]]]], {"top": "? pens"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [8, "8", "r"], [8, "8", "r"]]]], {"top": "? pens"}], ["eq", "3 × 8 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 24, 8, {"j": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"]], "m": {"24": "b"}, "l": 8}], ["eq", "3 × 8 = {b:24}", 38]]}, {"k": "gk", "p": [["bar", [["", [[19, "?", "e"], [5, "gives 5", "o"]]]], {"top": "24 pens"}], ["eq", "24 − 5 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[19, "19", "b"], [5, "gives 5", "o"]]]], {"top": "24 pens"}], ["eq", "24 − 5 = {b:19}", 38]]}]
  },
  "exit-0": {
   "goal": "We find: 7 bags, 8 dates in each bag. How many dates?",
   "steps": [
    "7 bags. 8 dates in each bag.",
    "That is 7 groups of 8: 7 × 8.",
-   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
-   "So there are 56 dates. 7 × 8 = 56."
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, ...",
+   "So the next one is 56. There are 56 dates. 7 × 8 = 56."
   ],
   "why": "7 jumps of 8 land on 56.",
   "say": [
@@ -367,7 +383,8 @@
    "Count in 8s.",
    "7 × 8 = 56."
   ],
-  "answer": "There are 56 dates."
+  "answer": "There are 56 dates.",
+  "keep": [{"k": "grp", "n": 7, "each": 8, "as": "dot"}, [{"k": "grp", "n": 7, "each": 8, "as": "dot", "names": ["8", "8", "8", "8", "8", "8", "8"]}, {"k": "eq", "rows": ["7 × 8 = ?"]}], {"k": "grp", "n": 7, "each": 8, "as": "dot", "names": ["8", "16", "24", "32", "40", "48", "?"]}, [{"k": "grp", "n": 7, "each": 8, "as": "dot", "names": ["8", "16", "24", "32", "40", "48", "56"]}, {"k": "gk", "p": [["eq", "7 × 8 = {b:56} dates", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: use 9 × 4 = 36 to find 9 × 8.",

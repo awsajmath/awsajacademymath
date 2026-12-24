@@ -177,7 +177,7 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "False. The groups are not equal. 2 + 3 + 2 +",
+    "right": "False. The groups are not equal. 3 + 2 + 3 = 8.",
     "mistake": "Guesses without looking at the picture."
    }
   },

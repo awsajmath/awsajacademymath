@@ -75,7 +75,7 @@ if __name__ == '__main__':
     js = """const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const pg=await b.newPage();
 for(const [src,out,stem] of %s){await pg.goto('file://'+src);await pg.evaluate(()=>document.fonts.ready);
 await pg.pdf({path:out,format:'A4',printBackground:true,preferCSSPageSize:true,displayHeaderFooter:true,headerTemplate:'<span></span>',
-footerTemplate:'<div style="width:100%%;font-size:8px;color:#6B6158;padding:0 11mm;display:flex;justify-content:space-between;font-family:sans-serif"><span>Awsaj Math · '+(stem=='ccss'?'CCSS':'EE')+' skills tracker</span><span>Page <span class=pageNumber></span> of <span class=totalPages></span></span></div>'});}
+footerTemplate:'<div style="width:100%%;font-size:8px;color:#6B6158;padding:0 11mm;display:flex;justify-content:space-between;font-family:sans-serif"><span>'+(stem=='ccss'?'CCSS':'EE')+' skills tracker</span><span style="font-size:6pt">© 2027 Cultivating the Digital</span><span>Page <span class=pageNumber></span> of <span class=totalPages></span></span></div>'});}
 await b.close()})()""" % json.dumps(jobs)
     open('/tmp/trk-pdf.js', 'w').write(js)
     subprocess.run(['node', '/tmp/trk-pdf.js'], check=True)

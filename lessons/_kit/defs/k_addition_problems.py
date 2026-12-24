@@ -151,7 +151,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use smaller numbers on the ten frame first, then come back to the story.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, two-color counters and number lines on the tables. Read each story aloud, in short parts.</p>
 <h4>Skip if overloaded</h4><p>Protect: read, model and write one-step additions with the stem. Leave the two-step, “how many more” and ★★★ questions until one-step is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Dawood has 5 stickers, Fatima has 3: 5 + 3 = 8. Shows: turns a story into a number sentence.</li><li>6 on a bus, 2 more get on: 6 + 2 = 8. Shows: adds “now” and can use a bond.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Dawood has 5 stickers, Fatima has 3: 5 + 3 = 8. Shows: turns a story into a number sentence.</li></ul>
 <h4>Show call</h4><p>Show 8 + 1 = 9: “Tell me a story that matches this addition.” (Many stories are correct.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“First there are ___, then ___ more.” “___ plus ___ is equal to ___.” “There are ___ in all.”</p><h4>Support</h4><p>Ten frames, two-color counters, cubes and a 0 to 10 number line on the tables.</p>""",
@@ -166,7 +166,7 @@ for p, g in zip(L["prereq"], [
         watch="Writing 8 (adding 3 and 5). Say: “5 is the total. What goes with 3 to make 5?”",
         stuck="Gate: if bonds within 10 are shaky, run the instructional assistant pre-teach (bonds inside 3 + ___ = 5) before the story problems."),
     _gd(point="In all: count both colors.", say="“How many red? How many yellow? How many in all?”",
-        ell="Gesture “in all”: sweep both hands round both colors.", tier2="Touch each counter once. Start from 4 and count on: 5, 6, 7.",
+        ell="Gesture “in all”: sweep both hands around both colors.", tier2="Touch each counter once. Start from 4 and count on: 5, 6, 7.",
         watch="Counting only one color (4). Say: “In all means red and yellow.”"),
     _gd(point="Add on a number line: start at 7, jump 2.", say="“Put your finger on 7. Jump 1, jump 2.”",
         ell="Say the stem: “Start at 7. Count on 2. I land on 9.”", tier2="Count on with fingers from 7: 8, 9. Or use a number line.",
@@ -211,7 +211,7 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(point="Two children: add the 2 parts.", steps="1. Count Majid's candies. 2. Count Joud's candies. 3. Write ___ + ___ = ___.",
         tell="“Count each child's row. Then put them together.”", ell="Read the story aloud. Students point to Majid, then Joud.",
-        tier2="Put a counter on each sweet, then move them onto a ten frame. Use a bond: 6 and 4 make 10.",
+        tier2="Put a counter on each candy, then move them onto a ten frame. Use a bond: 6 and 4 make 10.",
         watch="Writing 6 + 4 = 64 or only 10. Say: “Show me the sentence: part plus part equals total.”"),
     _gd(point="Two hands: add the 2 parts.", steps="1. Count this hand: 6. 2. Count that hand: 1. 3. Add: 6 + 1 = 7.", tell="“There are 2 hands. Count both hands.”",
         ell="Show your two hands: “This hand 6. This hand 1.”", tier2="Hold 6 cubes in one hand and 1 in the other, then put them together.",
@@ -367,13 +367,13 @@ L["warm4_guides"] = [
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
         tier2="Trace each shape with a finger.", watch="Circling the square. Response: “Count the sides: 3 or 4?”",
         tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}],
-        support=S(["Hold a circle, a triangle and a square block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+        support=S(["Hold a circle, a triangle and a square block.", "Run a finger around each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
                   "“3 straight sides: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
     _gd(intro="In this box we count on from 60.", steps=["Say 60, 61, 62.", "Say the next number: 63.", "Circle 63."],
         point="Counting on by ones, the ones go up 1 each time: 62, then 63.", ell="Frame: “60, 61, 62, 63.”",
         tier2="Point along a hundred square row from 60.", watch="Circling 72. Response: “We count by ones. 1 more than 62?”",
         tools=[{"k": "hundred", "window": [51, 70], "hide": [63]}],
-        support=S(["Show 6 tens rods and 2 cubes: 62.", "Add 1 cube: 63."], ["Draw the track 60, 61, 62, ___.", "Hop on 1 box: 63."],
+        support=S(["Show 6 tens rods and 2 cubes: 62.", "Add 1 cube: 63."], ["Draw the track 60, 61, 62, ___.", "Jump on 1 box: 63."],
                   "“1 more than 62 is 63, not 72.”", [{"k": "numbertrack", "from": 60, "to": 64, "hide": [63]}, {"k": "bundles", "tens": 6, "ones": 3}])),
     _gd(intro="In this box we find 1 less than 9.", steps=["Find 9 on the track.", "Step back 1 box.", "Write 8."],
         point="1 less is the number before: 1 step back.", ell="Frame: “1 less than 9 is 8.”",

@@ -233,8 +233,8 @@ def pv_rows(h, t, o, times, r=15, cw=None, gap=6):
 
 def pv_digits(rows, cols=("H", "T", "O"), cw=110, rh=70, fs=42, arrows=False, blank_rows=(), labels=None):
     """a place value chart with rows of digits (each row a dict col -> digit or None for a write-in square).
-    arrows=True: ÷ 10 shown with the hops (Tim, 4 Dec; DESIGN_RULES 4, variant 1b): the chart is drawn by
-    defs/_yb21.pvd(shift=(1, "right")), the leading digit hopping one place right. Never straight arrows."""
+    arrows=True: ÷ 10 shown with the jumps (Tim, 4 Dec; DESIGN_RULES 4, variant 1b): the chart is drawn by
+    defs/_yb21.pvd(shift=(1, "right")), the leading digit jumping one place right. Never straight arrows."""
     if arrows and len(rows) >= 2:
         from defs._yb21 import pvd
         return pvd(list(cols), rows, cw=cw, rh=rh, fs=fs, shift=(1, "right"), labels={1: "÷ 10"})
@@ -263,8 +263,9 @@ def pv_digits(rows, cols=("H", "T", "O"), cw=110, rh=70, fs=42, arrows=False, bl
     return svg._svg(W, H, b)
 
 
-def jumpline(start, jumps, W=560, fs=24, write=False, show_ends=True):
+def jumpline(start, jumps, W=560, fs=24, write=False, show_ends=True, last=None):
     """an open number line from `start`, one arc per jump: jumps = [(size, label)], label None = a write-in box above the arc.
+    last: the label of the last point instead of its number ("?" when it is the answer).
     The end points are labeled (None = blank box under the point when write=True)."""
     tot = sum(j for j, _ in jumps)
     x0, x1, y = 44, W - 44, 120
@@ -296,7 +297,7 @@ def jumpline(start, jumps, W=560, fs=24, write=False, show_ends=True):
         x = X(p)
         b += f'<line x1="{x:.1f}" y1="{y - 14}" x2="{x:.1f}" y2="{y + 14}" stroke="{INK}" stroke-width="3"/>'
         if i == 0 or (show_ends and not write) or (i < len(pts) - 1 and not write):
-            b += T(x, y + 44, f"{p:,}", fs)
+            b += T(x, y + 44, last if last and i == len(pts) - 1 else f"{p:,}", fs)
         elif write:
             b += f'<rect x="{x - 36:.1f}" y="{y + 18}" width="72" height="42" rx="5" fill="#fff" stroke="{INK}" stroke-width="2"/>'
     s = svg._svg(W, y + 66, b)

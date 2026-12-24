@@ -32,6 +32,10 @@
   "b2eb66251e": "Smaller: 10 + 2 first (11, 12), then 10 + 8.",
   "579ba75092": "Smaller: 1 rod and 1 cube (11) first. Then 1 rod and 5 cubes.",
   "cc527617c8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "6a77cf0af2": "Fewer: do 10 + 5 only first. Then add 3 more."
+  "6a77cf0af2": "Fewer: do 10 + 5 only first. Then add 3 more.",
+  "c7daf84251": "Give the first step: the ones, 0 + 6 = 6, is written. Student writes the 1 ten.",
+  "a968c8207a": "Prerequisite first: 1 bundle and 4 straws is fourteen. Then 1 bundle and 3: true or false?",
+  "1eef507ba7": "Choice of 2: show only eighteen and eight. Ask, is it 1 ten and 8 ones, or 8?",
+  "58a233f766": "Prerequisite first: 10 cubes match 1 rod. Then 1 rod and 2 cubes is 12. Then 19."
  }
 }

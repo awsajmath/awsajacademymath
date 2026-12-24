@@ -2,16 +2,17 @@
  "ido-0": {
   "goal": "We find: 130 rounded to the nearest 100.",
   "steps": [
-   "130 is between 100 and 200.",
-   "Mark halfway: 150.",
-   "130 is before halfway.",
-   "130 is closer to 100 than 200.",
+   "Circle the hundreds digit: 1.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 1.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 130 rounds to 100."
   ],
   "why": "130 is before halfway, 150, so it is closer to 100.",
   "say": [
-   "130 is between 100 and 200.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "130 rounds to 100."
   ],
   "answer": "130 rounds to 100."
@@ -19,16 +20,17 @@
  "ido-1": {
   "goal": "We find: 270 rounded to the nearest 100.",
   "steps": [
-   "270 is between 200 and 300.",
-   "Mark halfway: 250.",
-   "270 is after halfway.",
-   "270 is closer to 300 than 200.",
+   "Circle the hundreds digit: 2.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "2 hundreds and 1 more is how many? || 3 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 270 rounds to 300."
   ],
   "why": "270 is after halfway, 250, so it is closer to 300.",
   "say": [
-   "270 is between 200 and 300.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "270 rounds to 300."
   ],
   "answer": "270 rounds to 300."
@@ -36,16 +38,17 @@
  "ido-2": {
   "goal": "We find: 138 rounded to the nearest 100.",
   "steps": [
-   "138 is between 100 and 200.",
-   "Mark halfway: 150.",
-   "138 is before halfway.",
-   "138 is closer to 100 than 200.",
+   "Circle the hundreds digit: 1.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 1.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 138 rounds to 100."
   ],
   "why": "138 is before halfway, 150, so it is closer to 100.",
   "say": [
-   "138 is between 100 and 200.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "138 rounds to 100."
   ],
   "answer": "138 rounds to 100."
@@ -53,16 +56,17 @@
  "wedo-0": {
   "goal": "We find: 460 rounded to the nearest 100.",
   "steps": [
-   "460 is between 400 and 500.",
-   "Mark halfway: 450.",
-   "460 is after halfway.",
-   "460 is nearer 500 than 400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 460 rounds to 500."
   ],
   "why": "460 is after halfway, 450, so it is nearer 500.",
   "say": [
-   "460 is between 400 and 500.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "460 rounds to 500."
   ],
   "answer": "460 rounds to 500."
@@ -70,16 +74,17 @@
  "wedo-1": {
   "goal": "We find: 384 rounded to the nearest 100.",
   "steps": [
-   "384 is between 300 and 400.",
-   "Mark halfway: 350.",
-   "384 is after halfway.",
-   "384 is closer to 400 than 300.",
+   "Circle the hundreds digit: 3.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "3 hundreds and 1 more is how many? || 4 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 384 is between 300 and 400. It rounds to 400."
   ],
   "why": "384 is after halfway, 350, so it is closer to 400.",
   "say": [
-   "384 is between 300 and 400.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "384 rounds to 400."
   ],
   "answer": "384 is between 300 and 400. It rounds to 400."
@@ -87,17 +92,17 @@
  "wedo-2": {
   "goal": "We find: 650 rounded to the nearest 100.",
   "steps": [
-   "650 is between 600 and 700.",
-   "Mark halfway: 650.",
-   "650 is exactly halfway.",
-   "Halfway rounds up to 700.",
+   "Circle the hundreds digit: 6.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "6 hundreds and 1 more is how many? || 7 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 650 is between 600 and 700. It rounds to 700."
   ],
   "why": "650 is exactly halfway between 600 and 700, and halfway rounds up.",
   "say": [
-   "650 is between 600 and 700.",
-   "It is exactly halfway.",
-   "Halfway rounds up.",
+   "5 is 5 or more.",
+   "Up the score.",
    "650 rounds to 700."
   ],
   "answer": "650 is between 600 and 700. It rounds to 700."
@@ -105,16 +110,17 @@
  "wedo-3": {
   "goal": "We find: 31 rounded to the nearest 100.",
   "steps": [
-   "31 is between 0 and 100.",
-   "Mark halfway: 50.",
-   "31 is before halfway.",
-   "31 is closer to 0 than 100.",
+   "There are no hundreds. Write 0 there and circle it.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 0.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 31 rounds to 0."
   ],
   "why": "31 is before halfway, 50, so it is closer to 0.",
   "say": [
-   "31 is between 0 and 100.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "31 rounds to 0."
   ],
   "answer": "31 rounds to 0."
@@ -122,32 +128,37 @@
  "wedo-4": {
   "goal": "We decide: is Dhiyab right that 523 rounds to 520?",
   "steps": [
-   "We round to the nearest 100, so the answer has 00 at the end.",
-   "523 is between 500 and 600.",
-   "Mark halfway: 550. 523 is before halfway.",
+   "We round to the nearest 100, so the answer has 00 at the end. 520 does not.",
+   "Circle the hundreds digit: 5.",
+   "Underline its neighbor: 2. The neighbor decides.",
+   "Look at 2. Is it 4 or less, or 5 or more? || 2 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 5.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So circle No. 523 rounds to 500."
   ],
   "why": "520 is 523 to the nearest 10. To the nearest 100, 523 is nearer 500.",
   "say": [
-   "523 is between 500 and 600.",
-   "It is before halfway.",
+   "2 is 4 or less.",
+   "Let it rest.",
    "523 rounds to 500."
   ],
-  "answer": "No. 523 rounds to 500."
+  "answer": "No. 523 rounds to 500.",
+  "keep": [{"k": "rnd", "rd": {"kind": "one", "it": [["523", 2]]}, "at": "start"}, {"k": "rnd", "rd": {"kind": "one", "it": [["523", 2]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["523", 2]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["523", 2]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["523", 2]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["523", 2]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["523", 2]]}, "at": "end"}]
  },
  "youdo-0": {
   "goal": "We find: 230 rounded to the nearest 100.",
   "steps": [
-   "230 is between 200 and 300.",
-   "Mark halfway: 250.",
-   "230 is before halfway.",
-   "230 is nearer 200 than 300.",
+   "Circle the hundreds digit: 2.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 2.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 230 rounds to 200."
   ],
   "why": "230 is before halfway, 250, so it is nearer 200.",
   "say": [
-   "230 is between 200 and 300.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "230 rounds to 200."
   ],
   "answer": "230 rounds to 200."
@@ -155,16 +166,17 @@
  "youdo-1": {
   "goal": "We find: 580 rounded to the nearest 100.",
   "steps": [
-   "580 is between 500 and 600.",
-   "Mark halfway: 550.",
-   "580 is after halfway.",
-   "580 is nearer 600 than 500.",
+   "Circle the hundreds digit: 5.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "5 hundreds and 1 more is how many? || 6 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 580 rounds to 600."
   ],
   "why": "580 is after halfway, 550, so it is nearer 600.",
   "say": [
-   "580 is between 500 and 600.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "580 rounds to 600."
   ],
   "answer": "580 rounds to 600."
@@ -172,17 +184,17 @@
  "youdo-2": {
   "goal": "We find: 750 rounded to the nearest 100.",
   "steps": [
-   "750 is between 700 and 800.",
-   "Mark halfway: 750.",
-   "750 is exactly halfway.",
-   "Halfway rounds up to 800.",
+   "Circle the hundreds digit: 7.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "7 hundreds and 1 more is how many? || 8 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 750 rounds to 800."
   ],
   "why": "750 is exactly halfway between 700 and 800, and halfway rounds up.",
   "say": [
-   "750 is between 700 and 800.",
-   "It is exactly halfway.",
-   "Halfway rounds up.",
+   "5 is 5 or more.",
+   "Up the score.",
    "750 rounds to 800."
   ],
   "answer": "750 rounds to 800."
@@ -220,38 +232,46 @@
    "Halfway rounds up."
   ],
   "answer": "44 rounds to 0, 250 rounds to 300.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [[{"k": "line", "lo": 0, "hi": 100, "step": 10.0, "lab": [0, 100], "half": 50.0, "pts": [[44, "44", "r"]], "jumps": [[44, 0, ""]], "ring": [0]}, {"k": "gk", "p": [["eq", "halfway: 50", 28]]}], [{"k": "line", "lo": 200, "hi": 300, "step": 10.0, "lab": [200, 300], "half": 250.0, "pts": [[250, "250", "r"]], "jumps": [[250, 300, ""]], "ring": [300]}, {"k": "gk", "p": [["eq", "halfway: 250", 28]]}], [{"k": "tab", "head": ["Number", "Between", "Rounds to"], "rows": [["44", "0 and 100", "0"], ["250", "200 and 300", "300"]], "hc": [2]}, {"k": "gk", "p": [["eq", "44 → {b:0}", 34], ["eq", "250 → {b:300}", 34]]}]]
  },
  "youdo-3": {
   "goal": "We find: each number rounded to the nearest 100.",
   "steps": [
-   "432 is between 400 and 500, before 450. It is nearer 400.",
-   "167 is between 100 and 200, after 150. It is nearer 200.",
-   "819 is between 800 and 900, before 850. It is nearer 800.",
+   "432: circle the hundreds digit, 4. Its neighbor is 3.",
+   "3 is 4 or less. Let it rest. 432 rounds to 400.",
+   "167: circle the hundreds digit, 1. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. 167 rounds to 200.",
+   "819: circle the hundreds digit, 8. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 819 rounds to 800.",
+   "Check on the number line. Each number goes to its nearer end.",
    "So 432 → 400, 167 → 200, 819 → 800."
   ],
   "why": "Each number goes to the nearer hundred.",
   "say": [
-   "Find the two hundreds.",
-   "Mark halfway.",
-   "Go to the nearer one."
+   "Circle the place.",
+   "Underline its neighbor.",
+   "The neighbor decides."
   ],
   "answer": "432 rounds to 400, 167 rounds to 200, 819 rounds to 800."
  },
  "youdo-4": {
   "goal": "We find: each number rounded to the nearest 100.",
   "steps": [
-   "95 is between 0 and 100, after 50. It is nearer 100.",
-   "450 is halfway between 400 and 500. Halfway rounds up.",
-   "909 is between 900 and 1,000, before 950. It is nearer 900.",
+   "95: there are no hundreds, so circle 0. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 95 rounds to 100.",
+   "450: circle the hundreds digit, 4. Its neighbor is 5.",
+   "5 is 5 or more. Up the score. 450 rounds to 500.",
+   "909: circle the hundreds digit, 9. Its neighbor is 0.",
+   "0 is 4 or less. Let it rest. 909 rounds to 900.",
+   "Check on the number line. Each number goes to its nearer end. Halfway goes up.",
    "So 95 → 100, 450 → 500, 909 → 900."
   ],
   "why": "Each number goes to the nearer hundred. 450 is exactly halfway, so it rounds up.",
   "say": [
-   "Find the two hundreds.",
-   "Mark halfway.",
-   "Go to the nearer one.",
-   "Halfway rounds up."
+   "Circle the place.",
+   "Underline its neighbor.",
+   "The neighbor decides."
   ],
   "answer": "95 rounds to 100, 450 rounds to 500, 909 rounds to 900."
  },
@@ -269,7 +289,8 @@
    "It is after halfway.",
    "63 rounds to 100."
   ],
-  "answer": "the number is 63. It rounds to 100."
+  "answer": "The number is 63. It rounds to 100.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "63"}], ["pv", ["Tens", "Ones"], [["6", "3"]]]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "pts": [[63, "63", "r"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[63, "63", "r"]], "half": 50}, {"k": "gk", "p": [["nl", 0, 100, 10, {"l": [0], "m": {"63": "r", "100": "b"}, "j": [[63, 100, "", 1]]}]]}]
  },
  "youdo-6": {
   "goal": "We find: the smallest and the greatest whole numbers that round to 400.",
@@ -284,23 +305,28 @@
    "The smallest is 350.",
    "The greatest is 449."
   ],
-  "answer": "The smallest is 350. The greatest is 449."
+  "answer": "The smallest is 350. The greatest is 449.",
+  "keep": [0, 1, 3, {"k": "gk", "p": [["nl", 300, 500, 10, {"l": [300, 500], "m": {"350": "b", "400": "r", "449": "b"}}], ["eq", "smallest {b:350}     greatest {b:449}", 32]]}]
  },
  "youdo-7": {
   "goal": "We decide: is Omar right that 40 cannot be rounded to the nearest 100?",
   "steps": [
-   "40 is between 0 and 100.",
-   "Mark halfway: 50. 40 is before halfway.",
-   "40 is nearer 0.",
+   "There are no hundreds. Write 0 there and circle it.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 0.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So circle No. 40 rounds to 0."
   ],
   "why": "Every number can be rounded: 40 is nearer 0 than 100.",
   "say": [
-   "40 is between 0 and 100.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "40 rounds to 0."
   ],
-  "answer": "No. 40 rounds to 0."
+  "answer": "No. 40 rounds to 0.",
+  "keep": [{"k": "rnd", "rd": {"kind": "one", "it": [["40", 2]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["40", 2]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["40", 2]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["40", 2]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["40", 2]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["40", 2]]}, "at": "end"}],
+  "seePics": [-1, -1, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "pts": [[40, "40", "r"]], "jumps": [[40, 0, "?"], [40, 100, "?"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "40 rounds to [?]"]]}]
  },
  "warm-2": {
   "goal": "We find: the fraction that is shaded.",
@@ -349,5 +375,120 @@
    "The desk is 28 cm longer."
   ],
   "answer": "28 cm."
+ },
+ "pre-1": {
+  "goal": "We find: the tens in 384.",
+  "steps": [
+   "Write 384 in a place value chart.",
+   "Read each column: 3 hundreds, 8 tens, 4 ones.",
+   "So the tens digit in 384 is 8."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the tens column.",
+   "The tens digit in 384 is 8."
+  ],
+  "answer": "The tens digit in 384 is 8.",
+  "keep": [0, {"k": "gk", "p": [["tbl", [["Hundreds", "Tens", "Ones"], ["3", "8", "4"], ["3 hundreds", "8 tens", "4 ones"]], {}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "8", "4"]], {"hl": 1}], ["eq", "tens digit: {b:8}", 36]]}]
+ },
+ "pre-0": {
+  "goal": "We find: 270 is between 200 and which hundred?",
+  "steps": [
+   "270 has 2 hundreds. The hundred before is 200.",
+   "The next hundred is 3 hundreds.",
+   "So 270 is between 200 and 300."
+  ],
+  "why": "270 is more than 200 and less than 300.",
+  "say": [
+   "2 hundreds is 200.",
+   "3 hundreds is 300."
+  ],
+  "answer": "270 is between 200 and 300.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 200, 300, 10, {"l": [], "m": {"200": "b", "270": "r", "300": "b"}}]]}]
+ },
+ "pre-2": {
+  "goal": "We find: how a multiple of 100 ends.",
+  "steps": [
+   "Count in hundreds: 100, 200, 300.",
+   "Each one has 0 tens and 0 ones.",
+   "So a multiple of 100 ends in 00."
+  ],
+  "why": "Full hundreds have no tens and no ones left over.",
+  "say": [
+   "100, 200, 300.",
+   "0 tens and 0 ones.",
+   "It ends in 00."
+  ],
+  "answer": "A multiple of 100 ends in 00."
+ },
+ "warm-1": {
+  "goal": "We find: 14 − 9 = ?",
+  "steps": [
+   "Juice is 14. Water is 9. Find the gap.",
+   "Count on from 9: 10, 11, 12, 13, 14. How many jumps?",
+   "So 14 − 9 = 5. 5 more chose juice."
+  ],
+  "why": "9 + 5 = 14, so the gap is 5.",
+  "say": [
+   "Start at 9.",
+   "Count on 5 to 14.",
+   "5 more chose juice."
+  ],
+  "answer": "5 more chose juice.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["juice", [[14, "14", "r"]]], ["water", [[9, "9", "b"], [5, "5 more", "g"]]]], {}], ["nl", 0, 20, 1, {"m": {"9": "b", "14": "r"}, "j": [[9, 14, "+5"]], "l": [0, 5, 20]}], ["eq", "14 − 9 = {b:5}", 38]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 850 rounded to the nearest 100.",
+  "steps": [
+   "850 is between 800 and 900.",
+   "Mark halfway: 850.",
+   "850 is exactly halfway.",
+   "Halfway rounds up to 900.",
+   "So 850 is between 800 and 900. It rounds to 900."
+  ],
+  "why": "850 is exactly halfway between 800 and 900, and halfway rounds up.",
+  "say": [
+   "850 is between 800 and 900.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "850 rounds to 900."
+  ],
+  "answer": "850 is between 800 and 900. It rounds to 900.",
+  "ask": "Round 850 to the nearest 100. // 850 is between [800] and [900]. 850 rounds to [900]."
+ },
+ "youdo-9": {
+  "goal": "We find: 27 rounded to the nearest 100.",
+  "steps": [
+   "27 is between 0 and 100.",
+   "Mark halfway: 50.",
+   "27 is before halfway.",
+   "27 is closer to 0 than 100.",
+   "So 27 rounds to 0."
+  ],
+  "why": "27 is before halfway, 50, so it is closer to 0.",
+  "say": [
+   "27 is between 0 and 100.",
+   "It is before halfway.",
+   "27 rounds to 0."
+  ],
+  "answer": "27 rounds to 0."
+ },
+ "youdo-10": {
+  "goal": "We decide: is Aisha right that 842 rounds to 840?",
+  "steps": [
+   "We round to the nearest 100, so the answer has 00 at the end. 840 does not.",
+   "842 is between 800 and 900.",
+   "Mark halfway: 850. 842 is before halfway.",
+   "So circle No. 842 rounds to 800."
+  ],
+  "why": "840 is 842 to the nearest 10. To the nearest 100, 842 is nearer 800.",
+  "say": [
+   "842 is between 800 and 900.",
+   "It is before halfway.",
+   "842 rounds to 800."
+  ],
+  "answer": "No. 842 rounds to 800.",
+  "ask": "Aisha says 842 rounded to the nearest 100 is 840. Is Aisha correct? {Yes|*No} // 842 rounds to [800]",
+  "pic": {"fp": "13pjdte", "first": true, "make": [["Make a paper strip from 800 to 900.", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [], "lab": "ends"}], ["Fold it in half. The fold is halfway: 850.", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [], "lab": [800, 850, 900], "half": 850}], ["Put a counter on 842. Is it before or after the fold?", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850}]], "see": [["Read what Aisha says. Is 840 a hundred? Hundreds end in 00.", {"k": "cards", "items": [["840", "ends in ?"], ["800", "ends in 00"], ["900", "ends in 00"]]}], ["Draw a line from 800 to 900. These are the 2 hundreds.", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [], "lab": "ends"}], ["Mark halfway: 850. Mark 842.", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850}], ["Is 842 before or after halfway? Which hundred is nearer?", "="], ["So write the nearer hundred. Circle Yes or No.", [{"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850}, {"k": "cards", "items": ["Yes", "No"]}]]], "write": [{"k": "cards", "items": [["840", "ends in 40"], ["800", "ends in 00"], ["900", "ends in 00"]], "dim": [0]}, {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": "ends"}, {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850}, {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850, "jumps": [[842, 800, ""]], "ring": [800]}]}
  }
 }

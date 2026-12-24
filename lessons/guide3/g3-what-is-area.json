@@ -19,11 +19,11 @@
   {"n": 17, "say": "Squares must touch on a full side.", "ask": "What is your answer?", "look_for": {"right": "Any shape of 8 whole squares joined side to side, for example 2 rows of 4.", "mistake": "Shading 7 or 9."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "How did you count the shaded shape?", "look_for": {"right": "1: 9 square units · 2: 12 square units · 3: 26 square units · 4: Any shape of 8 whole squares joined side to side, for example 2 rows of 4.", "mistake": "Draws 8 squares that touch only at the corners."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is the area of the shape?", "look_for": {"right": "8 square units", "mistake": "Writes 7 or 9: misses a square or counts one twice."}},
-  {"n": 20, "say": "Count the squares in each shape.", "ask": "Which shape has an area of 5?", "look_for": {"right": "a", "mistake": "Picks the widest shape, not the one with 5 squares."}},
+  {"n": 20, "say": "Count the squares in each shape.", "ask": "Which shape has an area of 7?", "look_for": {"right": "c", "mistake": "Picks a, the widest shape, not the one with 7 squares."}},
   {"n": 21, "say": "Count the squares in A and B.", "ask": "Which shape has the greater area?", "look_for": {"right": "B, 9 squares", "mistake": "Picks A because it is longer."}},
   {"n": 22, "say": "There can be more than 1 answer.", "ask": "Which shapes have an area of 6?", "look_for": {"right": "a and c", "mistake": "Circles only a: stops at the first shape with 6 squares."}},
   {"n": 23, "say": "Count A and B first, then read each line.", "ask": "What is the area of B?", "look_for": {"right": "True, False, True", "mistake": "Circles True for line 2: does not count B."}},
   {"n": 24, "say": "Talal says a longer shape always has a greater area.", "ask": "Is Talal right?", "look_for": {"right": "No: A covers 7 squares and B covers 9.", "mistake": "Agrees with Talal and does not count the squares."}},
   {"n": 25, "say": "Count the squares in A and B.", "ask": "Which has the greater area?", "look_for": {"right": "A (10 squares)", "mistake": "Circles B because it looks taller."}},
-  {"n": 26, "say": "Count shape A, then shape B.", "ask": "Which shape has the greater area?", "look_for": {"right": "6 and 8, so A < B", "mistake": "Writes A > B: the sign faces the wrong way."}}
+  {"n": 26, "say": "Count shape A, then shape B.", "ask": "Which shape has the greater area?", "look_for": {"right": "12 and 10, so A > B", "mistake": "Writes A < B: the sign faces the wrong way."}}
  ]}

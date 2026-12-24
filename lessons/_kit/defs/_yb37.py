@@ -86,7 +86,7 @@ def ctr(cx, cy, v, r=22, fs=None):
 
 
 def ctr_array(rows, cols, v=1, r=24, gap=14, ring_rows=False):
-    """an array of place value counters: rows x cols, every counter worth v. ring_rows: a dashed ring round each row
+    """an array of place value counters: rows x cols, every counter worth v. ring_rows: a dashed ring around each row
     (equal groups for division)."""
     s = 2 * r + gap
     w, h = cols * s + gap, rows * s + gap

@@ -215,13 +215,14 @@
    "10 less than 109 is 99."
   ],
   "answer": "10 less than 109 is 99.",
-  "note": "Exit answer key is empty; 99 is from the guide."
+  "note": "Exit answer key is empty; 99 is from the guide.",
+  "keep": [[{"k": "gk", "p": [["b10", 1, 0, 9]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "0", "9"]], {"hl": 1}]]}], {"k": "gk", "p": [["b10", 0, 10, 9]]}, {"k": "gk", "p": [["b10", 0, 10, 9, {"x": [0, 1, 0]}]]}, [{"k": "gk", "p": [["b10", 0, 9, 9]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["0", "9", "9"]], {"hl": [0, 1, 2]}]]}], [{"k": "gk", "p": [["b10", 0, 9, 9]]}, {"k": "eq", "rows": ["109 − 10 = 99"]}]]
  },
  "exit-1": {
   "goal": "We find: the number 1 less than 699, and the digit that changes.",
   "steps": [
    "1 less: take away 1 one.",
-   "9 ones − 1 one = 8 ones.",
+   "Only the ones change: 9 ones − 1 one.",
    "The hundreds and tens stay.",
    "So 698 is 1 less than 699. Circle ones."
   ],
@@ -232,7 +233,8 @@
    "The ones digit changes."
   ],
   "answer": "698 is 1 less than 699. The ones digit changes.",
-  "note": "Exit answer key is empty; 698 and ones are from the guide."
+  "note": "Exit answer key is empty; 698 and ones are from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 6, 9, 9, {"x": [0, 0, 1]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["6", "9", "9"], ["", "", "?"]], {"hl": 2, "names": ["699", "1 less"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["6", "9", "9"], ["6", "9", "?"]], {"hl": [0, 1], "names": ["699", "1 less"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["6", "9", "9"], ["6", "9", "8"]], {"hl": 2, "names": ["699", "1 less"]}]]}]
  },
  "youdo-2": {
   "goal": "We find: 100 more than 362.",
@@ -378,5 +380,44 @@
    "It is 9 o’clock."
   ],
   "answer": "The time is 9 o’clock. Circle 9 o’clock."
+ },
+ "warm-2": {
+  "goal": "We find: how many dirhams there are.",
+  "steps": [
+   "25 + 25 = 50.",
+   "There is one more coin: 10 dirhams.",
+   "So 50 + 10 = 60. There are 60 dirhams."
+  ],
+  "why": "Two 25 dh coins make 50, and 10 more is easy to add.",
+  "say": [
+   "25 and 25 is 50.",
+   "50 and 10 is 60."
+  ],
+  "answer": "There are 60 dirhams.",
+  "pic": {
+   "fp": "1kjnzy4",
+   "see": [
+    ["Look at the 3 coins. Read each one: 25 dh, 25 dh, 10 dh.", {"k": "own"}],
+    ["Count the big coins first: 25, 50.", {"k": "own", "marks": [["t", 36, 86, "25", "g", 26], ["t", 110, 86, "50", "g", 26]], "crop": [-6, -8, 232, 112]}],
+    ["So count on 10 more from 50. Write how many dirhams.", {"k": "own", "marks": [["t", 36, 86, "25", "g", 26], ["t", 110, 86, "50", "g", 26], ["t", 182, 86, "?", "r", 26], ["ring", 151, 4, 62, 62]], "crop": [-6, -8, 232, 112]}]
+   ]
+  },
+  "fill": ["60"]
+ },
+ "youdo-8": {
+  "goal": "We find: 1 less than 600.",
+  "steps": [
+   "600 has 0 ones and 0 tens.",
+   "Start at 600. Count back 1.",
+   "We go back past a hundred: 5 hundreds, 9 tens, 9 ones.",
+   "So 1 less than 600 is 599."
+  ],
+  "why": "Just before 600 comes 599, so all three digits change.",
+  "say": [
+   "0 ones, 0 tens.",
+   "I count back 1.",
+   "1 less than 600 is 599."
+  ],
+  "answer": "1 less than 600 is 599."
  }
 }

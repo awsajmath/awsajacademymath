@@ -1,7 +1,7 @@
 """Shared helpers for batch yb20 (G2 fractions: numerators, the whole, fractions on a number line, counting in
 fractions; G3: partition shapes, count beyond 1, efficient multiplication, the whole, multiply by 10 and by 100).
 Not a lesson (leading underscore). Imports finished helpers (never edits them) and adds:
-  fnl      a 0 to `hi` fraction number line: stacked labels, write-in boxes, lettered points, an arrow, hops,
+  fnl      a 0 to `hi` fraction number line: stacked labels, write-in boxes, lettered points, an arrow, jumps,
            a halfway mark, a blank line (only 0 and 1) or wrong (uneven) marks
   vcol     a vertical (column) calculation: digits right-aligned in place value columns, write-in answer row
   pvx      two place value charts with counters, before and after x 10 or x 100, and an arrow between
@@ -44,8 +44,8 @@ def fnl(d, hi=1, w=560, fs=26, labels="all", boxes=(), letters=None, arrow=None,
     boxes: tick numbers that get a stacked write-in box (box over a bar over box) under the line.
     letters: {tick: "A"} lettered points (dot on the line, letter above).
     arrow: a tick with a red arrow down onto the line.
-    hops: (from_tick, to_tick) pairs drawn as jumps above the line (back=True: arrowheads point left).
-    hop_label: (n, d) written over each hop.
+    jumps: (from_tick, to_tick) pairs drawn as jumps above the line (back=True: arrowheads point left).
+    hop_label: (n, d) written over each jump.
     half: an orange mark and "halfway" over the middle of 0 to 1.
     blank: only 0 and 1 (and the whole numbers) are drawn: students draw the ticks.
     uneven: inner tick positions (0..1) for a WRONG drawing (parts not equal).

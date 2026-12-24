@@ -225,7 +225,7 @@ SUP = {
               _S(["Walk to each point on a floor grid.", "4th quadrant: right and down: (3, −2) and (5, −1)."], ["Sort the 4 cards by their signs: (+, −) goes in the 4th."],
                  "“4th: x positive, y negative.”", XY_T([(3, -2), (-3, 2), (5, -1), (-1, -1)])),
               _S(["Walk to M: left 5, down 2. Walk to N: right 4, up 4."], ["Draw the arrows from 0 to each point."], "“Start at 0 each time.”", XY_T([(-5, -2), (4, 4)])),
-              _S(["Put 4 counters on the grid at A, B, C, D.", "Stretch a band round them: 6 across, 4 up and down, square corners."], ["Join the crosses with a ruler. Count the sides: 6 and 4."],
+              _S(["Put 4 counters on the grid at A, B, C, D.", "Stretch a band around them: 6 across, 4 up and down, square corners."], ["Join the crosses with a ruler. Count the sides: 6 and 4."],
                  "“Square corners, 2 long and 2 short sides: a rectangle.”", XY_T([(-3, 2), (3, 2), (3, -2), (-3, -2)])),
               _S(["Walk to R: left 2, then up 4.", "Walk to (4, −2): right 4, down 2. A different place."], ["Draw both points. They are not the same."], "“x first: across.”", XY_T([(-2, 4), (4, -2)]))],
     "exit": [_read("T", -3, -4), _quad(2, -6)],

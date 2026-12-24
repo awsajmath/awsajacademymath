@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Divide a few even numbers by 4 to check.",
-   "ask": "Is 6 divisible by 4?",
+   "say": "Divide a few numbers from the 3 times table by 6 to check.",
+   "ask": "Is 9 divisible by 6?",
    "look_for": {
-    "right": "False. 6 is even, but 6 ÷ 4 = 1 r 2.",
-    "mistake": "Saying True: thinks every even number is divisible by 4."
+    "right": "False. 9 is divisible by 3, but 9 ÷ 6 = 1 r 3.",
+    "mistake": "Saying True: thinks every number divisible by 3 is divisible by 6."
    }
   },
   {
    "n": 22,
    "say": "For 12, the number must pass the rule for 3 and the rule for 4.",
-   "ask": "Is 93 divisible by 4?",
+   "ask": "Is 69 divisible by 4?",
    "look_for": {
-    "right": "36: ÷3 ✓, ÷4 ✓, ÷12 ✓. 93: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
-    "mistake": "Ticks 93 for 12 because it divides by 3."
+    "right": "48: ÷3 ✓, ÷4 ✓, ÷12 ✓. 69: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
+    "mistake": "Ticks 69 for 12 because it divides by 3."
    }
   },
   {

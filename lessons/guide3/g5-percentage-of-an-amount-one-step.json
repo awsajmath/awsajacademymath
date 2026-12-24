@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Think how many lots of 25% make 100%.",
+   "say": "Think how many groups of 25% make 100%.",
    "ask": "Which finds 25% of 640?",
    "look_for": {
     "right": "b) 640 ÷ 4 = 160",
@@ -213,7 +213,7 @@
    "say": "Find 10% of 150 first.",
    "ask": "What is 20% of 150?",
    "look_for": {
-    "right": "15; 30. 20% is 2 lots of 10%, so 15 × 2 = 30. 150 ÷ 20 = 7.5 is only 5%.",
+    "right": "15; 30. 20% is 2 groups of 10%, so 15 × 2 = 30. 150 ÷ 20 = 7.5 is only 5%.",
     "mistake": "Writing 7.5 by dividing by 20."
    }
   }

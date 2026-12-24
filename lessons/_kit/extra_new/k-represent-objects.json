@@ -1,0 +1,460 @@
+{
+ "id": "K_Represent_objects",
+ "module": "k_represent_objects",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Circle the ten frame that shows 7.\", svg=lettered([TF_(7, 40), TF_(8, 40)], gap=40), a=\"A\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem we find the frame that shows 7.</p><h4>Teaching point</h4><p>A has 5 and 2 (7); B has 5 and 3 (8).</p><h4>How to do it</h4><ol><li>Count frame A.</li><li>Count frame B.</li><li>Circle A.</li></ol><h4>Teacher words</h4><p>“Count each frame. Which shows 7?”</p><h4>ELL access</h4><p>Students say: “5 on top. / I count the *bottom* row. | A is 5 and 2, [7]. / B is 5 and 3, [8]. / Frame [A] shows 7.”</p><h4>Tier 2-3 access</h4><p>Smaller: find the frame that shows 5 first. Then 7.</p><h4>Watch for</h4><p>Circling B. Response: “Count the counters in B.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 5 on top. Fill the top row of a ten frame with real counters and say 5, then count on.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Copy frames A and B with counters.</li><li>Count each frame.</li><li>Find the frame with 7.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 0, &quot;frames&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Point to frames A and B on the slide.</li><li>Count the empty boxes in each frame.</li><li>Circle the frame that shows 7.</li></ol><h5>Teacher words</h5><p>“A full frame is 10. 3 empty spaces means 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}, {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 7, &quot;b&quot;: 8, &quot;kind_a&quot;: &quot;counter&quot;, &quot;kind_b&quot;: &quot;counter&quot;, &quot;spread&quot;: &quot;even&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the ten frame that shows 7.&quot;, &quot;at&quot;: 2, &quot;correct_when&quot;: &quot;Points to A&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the ten frame that shows 7.",
+    "steps": [
+     "Frame B: the top row is 5. Count on: 6, 7, 8.",
+     "Frame B shows 8. That is not 7.",
+     "Frame A: the top row is 5. Count on.",
+     "So A shows 7. Circle A."
+    ],
+    "why": "7 is 3 less than a full frame, so it has 3 empty boxes.",
+    "say": [
+     "Count each frame.",
+     "A is 7. B is 8.",
+     "Circle A."
+    ],
+    "answer": "Circle frame A. It shows 7.",
+    "pic": {
+     "fp": "78b9xk",
+     "make": [
+      [
+       "Copy frame A with counters. How many?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "A",
+          "k",
+          28
+         ],
+         [
+          "tf",
+          5,
+          2
+         ],
+         [
+          "eq",
+          "[?]",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Copy frame B. Fill the top row first.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "B",
+          "k",
+          28
+         ],
+         [
+          "tf",
+          5,
+          0
+         ],
+         [
+          "cu",
+          [
+           [
+            3,
+            "b"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put in the others. Start at 5. Count on.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "B",
+          "k",
+          28
+         ],
+         [
+          "tf",
+          5,
+          0
+         ],
+         [
+          "cu",
+          [
+           [
+            3,
+            "b"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ],
+         [
+          "eq",
+          "5, 6, [?]",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Frame B has 8. Is that 7?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "B",
+          "k",
+          28
+         ],
+         [
+          "tf",
+          5,
+          3
+         ],
+         [
+          "eq",
+          "8",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to frame A. Point to frame B.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Frame A: the top row is 5. Count on.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,4 h200 v80 h-200 Z",
+          "b"
+         ],
+         [
+          "t",
+          184,
+          24,
+          "5",
+          "w",
+          24
+         ],
+         [
+          "t",
+          24,
+          64,
+          "6",
+          "w",
+          24
+         ],
+         [
+          "t",
+          64,
+          64,
+          "?",
+          "w",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Frame B: the top row is 5. Count on.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M252,4 h200 v80 h-200 Z",
+          "b"
+         ],
+         [
+          "t",
+          432,
+          24,
+          "5",
+          "w",
+          24
+         ],
+         [
+          "t",
+          272,
+          64,
+          "6",
+          "w",
+          24
+         ],
+         [
+          "t",
+          312,
+          64,
+          "7",
+          "w",
+          24
+         ],
+         [
+          "t",
+          352,
+          64,
+          "?",
+          "w",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Frame B shows 8. Is it 7?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M252,4 h200 v80 h-200 Z",
+          "b"
+         ],
+         [
+          "t",
+          432,
+          24,
+          "5",
+          "w",
+          24
+         ],
+         [
+          "t",
+          272,
+          64,
+          "6",
+          "w",
+          24
+         ],
+         [
+          "t",
+          312,
+          64,
+          "7",
+          "w",
+          24
+         ],
+         [
+          "t",
+          352,
+          64,
+          "8",
+          "w",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the frame that shows 7.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M252,4 h200 v80 h-200 Z",
+         "b"
+        ],
+        [
+         "t",
+         432,
+         24,
+         "5",
+         "w",
+         24
+        ],
+        [
+         "t",
+         272,
+         64,
+         "6",
+         "w",
+         24
+        ],
+        [
+         "t",
+         312,
+         64,
+         "7",
+         "w",
+         24
+        ],
+        [
+         "t",
+         352,
+         64,
+         "8",
+         "w",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M252,4 h200 v80 h-200 Z",
+         "b"
+        ],
+        [
+         "t",
+         432,
+         24,
+         "5",
+         "w",
+         24
+        ],
+        [
+         "t",
+         272,
+         64,
+         "6",
+         "w",
+         24
+        ],
+        [
+         "t",
+         312,
+         64,
+         "7",
+         "w",
+         24
+        ],
+        [
+         "t",
+         352,
+         64,
+         "8",
+         "w",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4,4 h200 v80 h-200 Z",
+         "b"
+        ],
+        [
+         "t",
+         184,
+         24,
+         "5",
+         "w",
+         24
+        ],
+        [
+         "t",
+         24,
+         64,
+         "6",
+         "w",
+         24
+        ],
+        [
+         "t",
+         64,
+         64,
+         "?",
+         "w",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -4,
+        464,
+        140
+       ],
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         204,
+         128,
+         "b"
+        ],
+        [
+         "t",
+         184,
+         24,
+         "5",
+         "w",
+         24
+        ],
+        [
+         "t",
+         24,
+         64,
+         "6",
+         "w",
+         24
+        ],
+        [
+         "t",
+         64,
+         64,
+         "7",
+         "w",
+         24
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's find the frame that shows 7.",
+    "ask": "Which ten frame shows 7?",
+    "right": "A",
+    "mistake": "Circles B: B has 8, that is 1 too many."
+   },
+   "materials": "15 counters, 2 ten frames"
+  }
+ ]
+}

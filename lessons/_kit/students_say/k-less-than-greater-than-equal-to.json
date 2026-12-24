@@ -19,14 +19,16 @@
   "9c27758987": "The *greater* number / has more. | 5 is [greater than] 3.",
   "c4bd4a825e": "*Equal to* means / the same amount. | 6 is [equal to] 6.",
   "2453c4d6a3": "The sign *opens* / to the greater number. | 4 is [equal to] 4. / 3 is [less than] 7.",
-  "0d8c2ed8e2": "4 is taller, / so 2 is *less*. | 2 is [less than] 4.",
-  "c60f000852": "4 is taller, / so 1 is *less*. | 1 is [less than] 4.",
+  "0d8c2ed8e2": "4 is taller, / so 2 is [less]. | 2 is [less than] 4.",
+  "c60f000852": "4 is taller, / so 1 is [less]. | 1 is [less than] 4.",
   "77b41f55be": "Five is 5. / *Equal* means / the same amount. | Five is [equal to] 5. / 8 is [greater than] 2.",
   "7a2cccac7e": "Numbers *before* / are less. | 0 is [less than] 3. / 9 is [less than] 10.",
-  "be10268773": "7 is taller than 4, / so 7 is *greater*. | 7 is greater than 4. / It is [true].",
+  "be10268773": "7 is taller than 4, / so 7 is [greater]. | 7 is [greater] than 4. / It is [true].",
   "203a5dcfd8": "Numbers *after* 6 / are greater. | [7] and [9] / are greater than 6.",
   "72b6971af3": "Same height / is *equal to*. | 2 is [equal to] 2.",
-  "1182174068": "*Greater than* / is this sign: >. | 5 is greater than 2. / 5 [>] 2.",
-  "03be5310ec": "4 comes *before* 7 / when we count. | [4] is less / than 7."
+  "1182174068": "*Greater than* / is this sign: [>]. | 5 is greater than 2. / 5 [>] 2.",
+  "03be5310ec": "4 comes *before* 7 / when we count. | [4] is less / than 7.",
+  "74ca6d9f62": "I check / *each card*. | 2 is [less than] 7. / I circle [2 < 7].",
+  "5b1be2b873": "The *taller* tower / has more. | 5 is [greater than] 4."
  }
 }

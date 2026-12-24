@@ -26,6 +26,7 @@
   "b74a61bc32": "Smaller: draw 1 more for 11 first. Then 6 more for 16.",
   "635cff3d8b": "Fewer: check A and C only. Ask, which is not 16?",
   "7a754b3b58": "Say it first: 16 is 10 and 6. Then fill 10 + ? = 16.",
-  "e037bf9fe7": "Say it first: 15 is 10 and 5. Then fill 10 + ? = 15."
+  "e037bf9fe7": "Say it first: 15 is 10 and 5. Then fill 10 + ? = 15.",
+  "d232c7d39a": "Prerequisite first: 12 is 10 and 2. Then 14 is 10 and ?"
  }
 }

@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "The big bar must be copies of the small bar.",
-   "ask": "Which bars show 12 is 3 times as many as 4?",
+   "ask": "Which bars show 24 is 3 times as many as 8?",
    "look_for": {
-    "right": "A. 12 = 3 × 4. B shows 3 more, not 3 times as many.",
-    "mistake": "Picks B because it has a 3."
+    "right": "B. 24 = 3 × 8. A shows 3 more, not 3 times as many.",
+    "mistake": "Picks A because it has a 3."
    }
   },
   {

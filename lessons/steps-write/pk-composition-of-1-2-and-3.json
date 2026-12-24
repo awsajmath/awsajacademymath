@@ -1,0 +1,503 @@
+{
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger. Count. How many?",
+   "So 3 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 fingers."
+  ],
+  "answer": "There are 3 fingers up.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-30, -24, 170, 170]},
+    {"k": "own", "crop": [-30, -24, 170, 170], "marks": [["t", 33, -1, "1", "k", 30], ["t", 56, -9, "2", "k", 30], ["t", 82, -1, "?", "k", 30]]},
+    {"k": "own", "crop": [-30, -24, 170, 170], "marks": [["t", 33, -1, "1", "k", 30], ["t", 56, -9, "2", "k", 30], ["t", 82, -1, "3", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the small teddy.",
+  "steps": [
+   "Look at the 2 teddies.",
+   "Look at the top. Which is small?",
+   "So this teddy is small. Circle it."
+  ],
+  "why": "Small means not big.",
+  "say": [
+   "This teddy is big.",
+   "This teddy is small."
+  ],
+  "answer": "The teddy on the right is small.",
+  "pic": {
+   "fp": "9v2gfm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -2, 318, 164]},
+    {"k": "own", "crop": [-6, -2, 318, 164], "marks": [["line", 20, 9, 138, 9, "o"], ["line", 226, 75, 298, 75, "o"], ["arrow", 150, 156, 150, 12], ["arrow", 218, 156, 218, 78]]},
+    {"k": "own", "crop": [-6, -2, 318, 164], "marks": [["path", "M242 71h40a14 14 0 0 1 14 14v59a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-59a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many chicks there are.",
+  "steps": [
+   "Look at the chicks.",
+   "Touch each chick. Count. How many?",
+   "So there are 3 chicks. Circle 3."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 chicks."
+  ],
+  "answer": "There are 3 chicks.",
+  "pic": {
+   "fp": "1o758kd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -4, 284, 196]},
+    {"k": "own", "crop": [-8, -4, 284, 196], "marks": [["t", 51, 87, "1", "k", 27], ["t", 135, 87, "2", "k", 27], ["t", 219, 87, "?", "k", 27]]},
+    {"k": "own", "crop": [-8, -4, 284, 196], "marks": [["t", 51, 87, "1", "k", 27], ["t", 135, 87, "2", "k", 27], ["t", 219, 87, "3", "b", 35], ["path", "M207 98h50a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the plate with more apples.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Match 1 apple to 1 apple. Which has more?",
+   "So 3 is more than 1. Circle it."
+  ],
+  "why": "More means some are left with no match.",
+  "say": [
+   "3 apples and 1 apple.",
+   "3 is more than 1."
+  ],
+  "answer": "The plate on the left has more. It has 3 apples.",
+  "pic": {
+   "fp": "w9gucj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 406, 130]},
+    {"k": "own", "crop": [-8, -6, 406, 162], "marks": [["line", 164, 61, 278, 61, "o"], ["ring", 10, 28, 102, 58]]},
+    {"k": "own", "crop": [-8, -6, 406, 162], "marks": [["t", 89, 137, "3", "k", 30], ["t", 301, 137, "1", "k", 30], ["path", "M12 -1h153a14 14 0 0 1 14 14v91a14 14 0 0 1 -14 14h-153a14 14 0 0 1 -14 -14v-91a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "Look at the cubes.",
+   "Touch each cube. Count. How many?",
+   "So there are 3 cubes."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 cubes."
+  ],
+  "answer": "There are 3 cubes.",
+  "pic": {
+   "fp": "12ajho6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-20, -4, 288, 122]},
+    {"k": "own", "crop": [-20, -4, 288, 122], "marks": [["t", 44, 101, "1", "k", 30], ["t", 124, 101, "2", "k", 30], ["t", 204, 101, "?", "k", 30]]},
+    {"k": "own", "crop": [-20, -4, 288, 122], "marks": [["t", 44, 101, "1", "k", 30], ["t", 124, 101, "2", "k", 30], ["t", 204, 101, "3", "b", 38]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many dots we see.",
+  "steps": [
+   "Look at the dots.",
+   "Put up 1 finger for each dot.",
+   "So there are 2 dots. Show 2 fingers."
+  ],
+  "why": "We match 1 finger to 1 dot.",
+  "say": [
+   "1 dot and 1 dot.",
+   "I see 2."
+  ],
+  "answer": "There are 2 dots. We show 2 fingers.",
+  "pic": {
+   "fp": "19379fk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 166, 166]},
+    {"k": "own", "crop": [-4, -4, 166, 166], "marks": [["oval", 39, 64, 30, 30], ["oval", 89, 64, 30, 30], ["t", 79, 112, "?", "k", 30]]},
+    [{"k": "own", "crop": [-4, -4, 166, 166], "marks": [["t", 79, 112, "2", "b", 44]], "h": 300}, {"k": "own", "crop": [0, 3000, 624, 272], "marks": [["paint", "M262 3200v70h84v-70Z", "o"], ["paint", "M252 3034h2a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-2a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "o"], ["paint", "M286 3018h2a14 14 0 0 1 14 14v104a14 14 0 0 1 -14 14h-2a14 14 0 0 1 -14 -14v-104a14 14 0 0 1 14 -14Z", "o"], ["paint", "M268 3126h72a34 34 0 0 1 34 34v36a34 34 0 0 1 -34 34h-72a34 34 0 0 1 -34 -34v-36a34 34 0 0 1 34 -34Z", "o"], ["paint", "M320 3122h2a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-2a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "o"], ["paint", "M354 3122h2a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-2a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "o"], ["paint", "M245 3176h78a13 13 0 0 1 13 13v2a13 13 0 0 1 -13 13h-78a13 13 0 0 1 -13 -13v-2a13 13 0 0 1 13 -13Z", "o"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many sheep are in each field.",
+  "steps": [
+   "Here are 2 sheep and 2 fields.",
+   "Count the sheep here. How many?",
+   "1 is here. How many are here?",
+   "So 2 is made up of 1 and 1."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "1 here.",
+   "1 there.",
+   "2 is 1 and 1."
+  ],
+  "answer": "1 and 1. 2 is made up of 1 and 1.",
+  "pic": {
+   "fp": "1udk3ln",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 522, 139.34615384615384]},
+    {"k": "own", "crop": [-8, -8, 522, 179.40384615384616], "marks": [["ring", -2, 16, 242, 115], ["t", 119, 153, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 522, 179.40384615384616], "marks": [["ring", 266, 16, 242, 115], ["t", 119, 153, "1", "k", 34], ["t", 387, 153, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 522, 248.0], "marks": [["line", 119, 170.56730769230768, 236.92000000000002, 201.51923076923077, "k"], ["line", 387, 170.56730769230768, 269.08, 201.51923076923077, "k"], ["t", 119, 153, "1", "b", 38], ["t", 387, 153, "1", "b", 38], ["t", 253.0, 219.9230769230769, "2", "k", 38]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many sheep are in each field.",
+  "steps": [
+   "Here are 3 sheep and 2 fields.",
+   "Count the sheep here. How many?",
+   "2 are here. How many are here?",
+   "So 3 is made up of 2 and 1."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "2 here.",
+   "1 there.",
+   "3 is 2 and 1."
+  ],
+  "answer": "2 and 1. 3 is made up of 2 and 1.",
+  "pic": {
+   "fp": "14npch1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 522, 139.34615384615384]},
+    {"k": "own", "crop": [-8, -8, 522, 179.40384615384616], "marks": [["ring", -2, 16, 242, 115], ["t", 86, 153, "1", "k", 26], ["t", 152, 153, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 522, 179.40384615384616], "marks": [["ring", 266, 16, 242, 115], ["t", 119, 153, "2", "k", 34], ["t", 387, 153, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 522, 248.0], "marks": [["line", 119, 170.56730769230768, 236.92000000000002, 201.51923076923077, "k"], ["line", 387, 170.56730769230768, 269.08, 201.51923076923077, "k"], ["t", 119, 153, "2", "b", 38], ["t", 387, 153, "1", "b", 38], ["t", 253.0, 219.9230769230769, "3", "k", 38]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many sheep are in each field.",
+  "steps": [
+   "All 3 sheep are in 1 field.",
+   "Count the sheep here. How many?",
+   "3 are here. How many are here?",
+   "So 0 are here. 3 and 0 make 3."
+  ],
+  "why": "0 can be a part. It means none.",
+  "say": [
+   "3 here.",
+   "0 there.",
+   "3 is 3 and 0."
+  ],
+  "answer": "0 sheep are in the other field. 3 is made up of 3 and 0.",
+  "pic": {
+   "fp": "1wgnfg4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 522, 139.34615384615384]},
+    {"k": "own", "crop": [-8, -8, 522, 179.40384615384616], "marks": [["ring", -2, 16, 242, 115], ["t", 58, 153, "1", "k", 26], ["t", 121, 153, "2", "k", 26], ["t", 183, 153, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 522, 179.40384615384616], "marks": [["ring", 266, 16, 242, 115], ["t", 119, 153, "3", "k", 34], ["t", 387, 153, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 522, 248.0], "marks": [["line", 119, 170.56730769230768, 236.92000000000002, 201.51923076923077, "k"], ["line", 387, 170.56730769230768, 269.08, 201.51923076923077, "k"], ["t", 119, 153, "3", "b", 38], ["t", 387, 153, "0", "b", 38], ["t", 253.0, 219.9230769230769, "3", "k", 38]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many sheep are in the other field.",
+  "steps": [
+   "There are 3 sheep. 1 is here.",
+   "Count the sheep here. How many?",
+   "So 3 is made up of 1 and 2."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "1 here.",
+   "2 there.",
+   "3 is 1 and 2."
+  ],
+  "answer": "2 sheep are in the other field. 3 is made up of 1 and 2.",
+  "pic": {
+   "fp": "j3lzrh",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 522, 196], "marks": [["ring", -2, 16, 242, 115]]},
+    {"k": "own", "crop": [-8, -8, 522, 196], "marks": [["ring", 266, 16, 242, 115]]},
+    {"k": "own", "crop": [-8, -8, 522, 256], "marks": [["fill", 362, 131, 50, 50, "w"], ["fill", 100, 136, 38, 36, "w"], ["line", 119, 173.56730769230768, 236.92000000000002, 204.51923076923077, "k"], ["line", 387, 173.56730769230768, 269.08, 204.51923076923077, "k"], ["t", 119, 156, "1", "b", 38], ["t", 387, 156, "2", "b", 38], ["t", 253.0, 222.9230769230769, "3", "k", 38]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many bags are in each hoop.",
+  "steps": [
+   "Look at the 3 beanbags.",
+   "Count the bags here. How many?",
+   "1 is here. How many are here?",
+   "So 3 is made up of 1 and 2."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "1 here.",
+   "2 there.",
+   "3 is 1 and 2."
+  ],
+  "answer": "1 and 2. 3 is made up of 1 and 2.",
+  "pic": {
+   "fp": "5uwp46",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 532, 149.4102564102564]},
+    {"k": "own", "crop": [-8, -8, 532, 184.75641025641025], "marks": [["ring", 92, 46, 54, 46], ["t", 119, 158, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 532, 184.75641025641025], "marks": [["ring", 340, 46, 114, 46], ["t", 119, 158, "1", "k", 34], ["t", 367, 158, "1", "k", 26], ["t", 426, 158, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 532, 254.66666666666666], "marks": [["line", 119, 175.90384615384616, 240.0, 207.44871794871796, "k"], ["line", 394, 175.90384615384616, 273.0, 207.44871794871796, "k"], ["t", 119, 158, "1", "b", 38], ["t", 394, 158, "2", "b", 38], ["t", 256.5, 226.2051282051282, "3", "k", 38]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many are red and yellow.",
+  "steps": [
+   "Look at the 3 counters.",
+   "Count the red. How many?",
+   "1 is red. Count the yellow.",
+   "So 3 is made up of 1 and 2."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "1 is red.",
+   "2 are yellow.",
+   "3 is 1 and 2."
+  ],
+  "answer": "1 is red and 2 are yellow. 3 is made up of 1 and 2.",
+  "pic": {
+   "fp": "1neb6tz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 364, 118.33333333333333]},
+    {"k": "own", "crop": [-8, -8, 364, 142.83333333333334], "marks": [["ring", 9, 9, 90, 90], ["t", 54, 122, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 364, 142.83333333333334], "marks": [["ring", 129, 9, 210, 90], ["t", 54, 122, "1", "k", 34], ["t", 174, 122, "1", "k", 26], ["t", 294, 122, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 364, 190.66666666666669], "marks": [["line", 54, 134.25, 133.2, 155.83333333333334, "k"], ["line", 234, 134.25, 154.8, 155.83333333333334, "k"], ["t", 54, 122, "1", "b", 38], ["t", 234, 122, "2", "b", 38], ["t", 144.0, 168.66666666666669, "3", "k", 38]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: how many apples each child gets.",
+  "steps": [
+   "Here are 3 children and 3 apples.",
+   "Give 1 apple to each child.",
+   "How many apples does each child get?",
+   "So 3 is made up of 1 and 1 and 1."
+  ],
+  "why": "A whole can have 3 parts.",
+  "say": [
+   "1 and 1 and 1.",
+   "The whole is 3."
+  ],
+  "answer": "Each child gets 1 apple. 3 is made up of 1 and 1 and 1.",
+  "pic": {
+   "fp": "61zai6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -4, 474, 250]},
+    {"k": "own", "crop": [-8, -4, 474, 250], "marks": [["arrow", 52, 160, 52, 116], ["arrow", 222, 160, 222, 116], ["arrow", 392, 160, 392, 116]]},
+    {"k": "own", "crop": [-8, -4, 474, 280], "marks": [["arrow", 52, 160, 52, 116], ["arrow", 222, 160, 222, 116], ["arrow", 392, 160, 392, 116], ["t", 59, 256, "1", "k", 30], ["t", 229, 256, "1", "k", 30], ["t", 399, 256, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -4, 474, 352], "marks": [["arrow", 52, 160, 52, 116], ["arrow", 222, 160, 222, 116], ["arrow", 392, 160, 392, 116], ["line", 59, 275.86615384615385, 208.6, 307.3446153846154, "k"], ["line", 229, 275.86615384615385, 229.0, 307.3446153846154, "k"], ["line", 399, 275.86615384615385, 249.4, 307.3446153846154, "k"], ["t", 59, 258, "1", "b", 38], ["t", 229, 258, "1", "b", 38], ["t", 399, 258, "1", "b", 38], ["t", 229.0, 326.0615384615385, "3", "k", 38]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Count all the apples. How many?",
+   "So there are 3 apples. Circle 3."
+  ],
+  "why": "The whole is both parts together.",
+  "say": [
+   "1 and 2.",
+   "Count them all.",
+   "The whole is 3."
+  ],
+  "answer": "There are 3 apples. 1 and 2 make 3.",
+  "pic": {
+   "fp": "qobf13",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 386, 238.4]},
+    {"k": "own", "crop": [-8, -8, 386, 238.4], "marks": [["t", 84, 122, "1", "k", 26], ["t", 259.4, 122, "2", "k", 26], ["t", 312.6, 122, "?", "k", 20]]},
+    {"k": "own", "crop": [-8, -8, 386, 238.4], "marks": [["t", 84, 122, "1", "k", 26], ["t", 259.4, 122, "2", "k", 26], ["t", 312.6, 122, "3", "b", 34], ["path", "M256 132h54a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how to put 3 sheep in 2 fields.",
+  "steps": [
+   "Here are 2 empty fields.",
+   "Draw some sheep in 1 field.",
+   "Draw the rest here. Count. How many?",
+   "So 2 and 1 make 3. Here is 1 way."
+  ],
+  "why": "We can put 3 in 2 parts.",
+  "say": [
+   "2 here.",
+   "1 there.",
+   "3 is 2 and 1."
+  ],
+  "answer": "3 is made up of 2 and 1.",
+  "pic": {"fp": "1hlxofp", "first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 662, 145]}, {"k": "own", "crop": [-8, -8, 662, 185.3397435897436], "marks": [["line", 102.7, 93.9, 102.7, 110.9, "k"], ["line", 111.2, 93.9, 111.2, 110.9, "k"], ["line", 126.5, 93.9, 126.5, 110.9, "k"], ["line", 135.0, 93.9, 135.0, 110.9, "k"], ["paint", "M140.1 82.0A9.2 9.2 0 0 1 133.6 92.2A9.2 9.2 0 0 1 118.0 96.5A9.2 9.2 0 0 1 102.4 92.2A9.2 9.2 0 0 1 95.9 82.0A9.2 9.2 0 0 1 102.4 71.8A9.2 9.2 0 0 1 118.0 67.5A9.2 9.2 0 0 1 133.6 71.8A9.2 9.2 0 0 1 140.1 82.0Z", "w"], ["path", "M84.9 76.9a6.8 9.5 0 1 0 13.6 0a6.8 9.5 0 1 0 -13.6 0Z", "k"], ["path", "M88.60000000000001 76.9a3.1 4.3 0 1 0 6.2 0a3.1 4.3 0 1 0 -6.2 0Z", "k"], ["line", 188.7, 93.9, 188.7, 110.9, "k"], ["line", 197.2, 93.9, 197.2, 110.9, "k"], ["line", 212.5, 93.9, 212.5, 110.9, "k"], ["line", 221.0, 93.9, 221.0, 110.9, "k"], ["paint", "M226.1 82.0A9.2 9.2 0 0 1 219.6 92.2A9.2 9.2 0 0 1 204.0 96.5A9.2 9.2 0 0 1 188.4 92.2A9.2 9.2 0 0 1 181.9 82.0A9.2 9.2 0 0 1 188.4 71.8A9.2 9.2 0 0 1 204.0 67.5A9.2 9.2 0 0 1 219.6 71.8A9.2 9.2 0 0 1 226.1 82.0Z", "w"], ["path", "M170.89999999999998 76.9a6.8 9.5 0 1 0 13.6 0a6.8 9.5 0 1 0 -13.6 0Z", "k"], ["path", "M174.6 76.9a3.1 4.3 0 1 0 6.2 0a3.1 4.3 0 1 0 -6.2 0Z", "k"]]}, {"k": "own", "crop": [-8, -8, 662, 185.3397435897436], "marks": [["line", 102.7, 93.9, 102.7, 110.9, "k"], ["line", 111.2, 93.9, 111.2, 110.9, "k"], ["line", 126.5, 93.9, 126.5, 110.9, "k"], ["line", 135.0, 93.9, 135.0, 110.9, "k"], ["paint", "M140.1 82.0A9.2 9.2 0 0 1 133.6 92.2A9.2 9.2 0 0 1 118.0 96.5A9.2 9.2 0 0 1 102.4 92.2A9.2 9.2 0 0 1 95.9 82.0A9.2 9.2 0 0 1 102.4 71.8A9.2 9.2 0 0 1 118.0 67.5A9.2 9.2 0 0 1 133.6 71.8A9.2 9.2 0 0 1 140.1 82.0Z", "w"], ["path", "M84.9 76.9a6.8 9.5 0 1 0 13.6 0a6.8 9.5 0 1 0 -13.6 0Z", "k"], ["path", "M88.60000000000001 76.9a3.1 4.3 0 1 0 6.2 0a3.1 4.3 0 1 0 -6.2 0Z", "k"], ["line", 188.7, 93.9, 188.7, 110.9, "k"], ["line", 197.2, 93.9, 197.2, 110.9, "k"], ["line", 212.5, 93.9, 212.5, 110.9, "k"], ["line", 221.0, 93.9, 221.0, 110.9, "k"], ["paint", "M226.1 82.0A9.2 9.2 0 0 1 219.6 92.2A9.2 9.2 0 0 1 204.0 96.5A9.2 9.2 0 0 1 188.4 92.2A9.2 9.2 0 0 1 181.9 82.0A9.2 9.2 0 0 1 188.4 71.8A9.2 9.2 0 0 1 204.0 67.5A9.2 9.2 0 0 1 219.6 71.8A9.2 9.2 0 0 1 226.1 82.0Z", "w"], ["path", "M170.89999999999998 76.9a6.8 9.5 0 1 0 13.6 0a6.8 9.5 0 1 0 -13.6 0Z", "k"], ["path", "M174.6 76.9a3.1 4.3 0 1 0 6.2 0a3.1 4.3 0 1 0 -6.2 0Z", "k"], ["line", 482.7, 93.9, 482.7, 110.9, "k"], ["line", 491.2, 93.9, 491.2, 110.9, "k"], ["line", 506.5, 93.9, 506.5, 110.9, "k"], ["line", 515.0, 93.9, 515.0, 110.9, "k"], ["paint", "M520.1 82.0A9.2 9.2 0 0 1 513.6 92.2A9.2 9.2 0 0 1 498.0 96.5A9.2 9.2 0 0 1 482.4 92.2A9.2 9.2 0 0 1 475.9 82.0A9.2 9.2 0 0 1 482.4 71.8A9.2 9.2 0 0 1 498.0 67.5A9.2 9.2 0 0 1 513.6 71.8A9.2 9.2 0 0 1 520.1 82.0Z", "w"], ["path", "M464.8 76.9a6.8 9.5 0 1 0 13.6 0a6.8 9.5 0 1 0 -13.6 0Z", "k"], ["path", "M468.5 76.9a3.1 4.3 0 1 0 6.2 0a3.1 4.3 0 1 0 -6.2 0Z", "k"], ["t", 118, 154, "1", "k", 30], ["t", 204, 154, "2", "k", 30], ["t", 498, 154, "?", "k", 30]]}, {"k": "own", "crop": [-8, -8, 662, 272.3333333333333], "marks": [["line", 102.7, 93.9, 102.7, 110.9, "k"], ["line", 111.2, 93.9, 111.2, 110.9, "k"], ["line", 126.5, 93.9, 126.5, 110.9, "k"], ["line", 135.0, 93.9, 135.0, 110.9, "k"], ["paint", "M140.1 82.0A9.2 9.2 0 0 1 133.6 92.2A9.2 9.2 0 0 1 118.0 96.5A9.2 9.2 0 0 1 102.4 92.2A9.2 9.2 0 0 1 95.9 82.0A9.2 9.2 0 0 1 102.4 71.8A9.2 9.2 0 0 1 118.0 67.5A9.2 9.2 0 0 1 133.6 71.8A9.2 9.2 0 0 1 140.1 82.0Z", "w"], ["path", "M84.9 76.9a6.8 9.5 0 1 0 13.6 0a6.8 9.5 0 1 0 -13.6 0Z", "k"], ["path", "M88.60000000000001 76.9a3.1 4.3 0 1 0 6.2 0a3.1 4.3 0 1 0 -6.2 0Z", "k"], ["line", 188.7, 93.9, 188.7, 110.9, "k"], ["line", 197.2, 93.9, 197.2, 110.9, "k"], ["line", 212.5, 93.9, 212.5, 110.9, "k"], ["line", 221.0, 93.9, 221.0, 110.9, "k"], ["paint", "M226.1 82.0A9.2 9.2 0 0 1 219.6 92.2A9.2 9.2 0 0 1 204.0 96.5A9.2 9.2 0 0 1 188.4 92.2A9.2 9.2 0 0 1 181.9 82.0A9.2 9.2 0 0 1 188.4 71.8A9.2 9.2 0 0 1 204.0 67.5A9.2 9.2 0 0 1 219.6 71.8A9.2 9.2 0 0 1 226.1 82.0Z", "w"], ["path", "M170.89999999999998 76.9a6.8 9.5 0 1 0 13.6 0a6.8 9.5 0 1 0 -13.6 0Z", "k"], ["path", "M174.6 76.9a3.1 4.3 0 1 0 6.2 0a3.1 4.3 0 1 0 -6.2 0Z", "k"], ["line", 482.7, 93.9, 482.7, 110.9, "k"], ["line", 491.2, 93.9, 491.2, 110.9, "k"], ["line", 506.5, 93.9, 506.5, 110.9, "k"], ["line", 515.0, 93.9, 515.0, 110.9, "k"], ["paint", "M520.1 82.0A9.2 9.2 0 0 1 513.6 92.2A9.2 9.2 0 0 1 498.0 96.5A9.2 9.2 0 0 1 482.4 92.2A9.2 9.2 0 0 1 475.9 82.0A9.2 9.2 0 0 1 482.4 71.8A9.2 9.2 0 0 1 498.0 67.5A9.2 9.2 0 0 1 513.6 71.8A9.2 9.2 0 0 1 520.1 82.0Z", "w"], ["path", "M464.8 76.9a6.8 9.5 0 1 0 13.6 0a6.8 9.5 0 1 0 -13.6 0Z", "k"], ["path", "M468.5 76.9a3.1 4.3 0 1 0 6.2 0a3.1 4.3 0 1 0 -6.2 0Z", "k"], ["line", 156, 176.27884615384616, 304.72, 215.53205128205127, "k"], ["line", 494, 176.27884615384616, 345.28, 215.53205128205127, "k"], ["t", 156, 154, "2", "b", 38], ["t", 494, 154, "1", "b", 38], ["t", 325.0, 238.87179487179486, "3", "k", 38]]}]},
+  "note": "Other answers are right too: 1 and 2, 3 and 0, or 0 and 3."
+ },
+ "youdo-2": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Count all the apples. How many?",
+   "So there are 3 apples. Circle 3."
+  ],
+  "why": "The whole is both parts together.",
+  "say": [
+   "2 and 1.",
+   "Count them all.",
+   "The whole is 3."
+  ],
+  "answer": "There are 3 apples. 2 and 1 make 3.",
+  "pic": {
+   "fp": "qobf13",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 386, 238.4]},
+    {"k": "own", "crop": [-8, -8, 386, 238.4], "marks": [["t", 57.4, 122, "1", "k", 26], ["t", 110.6, 122, "2", "k", 26], ["t", 286, 122, "?", "k", 20]]},
+    {"k": "own", "crop": [-8, -8, 386, 238.4], "marks": [["t", 57.4, 122, "1", "k", 26], ["t", 110.6, 122, "2", "k", 26], ["t", 286, 122, "3", "b", 34], ["path", "M256 132h54a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how to draw 3 dots in 2 hoops.",
+  "steps": [
+   "Here are 2 empty hoops.",
+   "Draw some dots in 1 hoop.",
+   "Draw the rest here. Count. How many?",
+   "So 2 and 1 make 3. Here is 1 way."
+  ],
+  "why": "We can put 3 in 2 parts.",
+  "say": [
+   "2 here.",
+   "1 there.",
+   "3 is 2 and 1."
+  ],
+  "answer": "3 is made up of 2 and 1.",
+  "pic": {
+   "fp": "65l0hc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 582, 160]},
+    {"k": "own", "crop": [-8, -8, 582, 196.51923076923077], "marks": [["paint", "M77 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M143 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1]]},
+    {"k": "own", "crop": [-8, -8, 582, 196.51923076923077], "marks": [["paint", "M77 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M143 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M417 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["t", 97, 168, "1", "k", 30], ["t", 163, 168, "2", "k", 30], ["t", 437, 168, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 582, 273.0], "marks": [["paint", "M77 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M143 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M417 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["line", 130, 187.58653846153845, 265.08, 222.09615384615384, "k"], ["line", 437, 187.58653846153845, 301.92, 222.09615384615384, "k"], ["t", 130, 168, "2", "b", 38], ["t", 437, 168, "1", "b", 38], ["t", 283.5, 242.6153846153846, "3", "k", 38]]}
+   ]
+  },
+  "note": "Other answers are right too: 1 and 2, 3 and 0, or 0 and 3."
+ },
+ "youdo-3": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Count all the apples. How many?",
+   "So there are 2 apples. Circle 2."
+  ],
+  "why": "The whole is both parts together.",
+  "say": [
+   "1 and 1.",
+   "Count them all.",
+   "The whole is 2."
+  ],
+  "answer": "There are 2 apples. 1 and 1 make 2.",
+  "pic": {"fp": "qobf13", "first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 386, 238.4]}, {"k": "own", "crop": [-8, -8, 386, 238.4], "marks": [["t", 84, 122, "1", "k", 26], ["t", 286, 122, "?", "k", 20]]}, {"k": "own", "crop": [-8, -8, 386, 238.4], "marks": [["t", 84, 122, "1", "k", 26], ["t", 286, 122, "2", "b", 34], ["path", "M158 132h54a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: 2 parts of 3.",
+  "steps": [
+   "Here are 3 counters.",
+   "Color some red. How many are red?",
+   "Color the rest yellow. How many?",
+   "So 1 and 2 make 3. Here is 1 way."
+  ],
+  "why": "The 2 parts together make the whole.",
+  "say": [
+   "1 is red.",
+   "2 are yellow.",
+   "3 is 1 and 2."
+  ],
+  "answer": "3 is made up of 1 and 2.",
+  "pic": {
+   "fp": "er3x7r",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 326, 90]},
+    {"k": "own", "crop": [-14, -6, 326, 110], "marks": [["paint", "M11 39a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "r", 1], ["t", 39, 86, "?", "k", 30]]},
+    {"k": "own", "crop": [-14, -6, 326, 110], "marks": [["paint", "M11 39a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "r", 1], ["paint", "M121 39a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "y", 1], ["paint", "M231 39a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "y", 1], ["t", 39, 86, "1", "k", 34], ["t", 149, 86, "1", "k", 30], ["t", 259, 86, "?", "k", 30]]},
+    {"k": "own", "crop": [-14, -6, 326, 148], "marks": [["paint", "M11 39a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "r", 1], ["paint", "M121 39a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "y", 1], ["paint", "M231 39a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "y", 1], ["line", 39, 96.97115384615384, 111.6, 116.30128205128206, "k"], ["line", 204, 96.97115384615384, 131.4, 116.30128205128206, "k"], ["t", 39, 86, "1", "b", 38], ["t", 204, 86, "2", "b", 38], ["t", 121.5, 127.7948717948718, "3", "k", 38]]}
+   ]
+  },
+  "note": "Another answer is right too: 2 red and 1 yellow."
+ },
+ "youdo-5": {
+  "goal": "We find: a new way to make 3.",
+  "steps": [
+   "Here are 2 empty plates.",
+   "Draw some dots on 1 plate.",
+   "Draw the rest here. Count. How many?",
+   "So 2 and 1 make 3. Here is 1 way."
+  ],
+  "why": "We can put 3 in 2 parts.",
+  "say": [
+   "2 here.",
+   "1 there.",
+   "3 is 2 and 1."
+  ],
+  "answer": "3 is made up of 2 and 1.",
+  "pic": {
+   "fp": "ch4b19",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 372, 170]},
+    {"k": "own", "crop": [-8, -8, 372, 191.1153846153846], "marks": [["paint", "M41 79a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "b", 1], ["paint", "M87 79a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "b", 1]]},
+    {"k": "own", "crop": [-8, -8, 372, 191.1153846153846], "marks": [["paint", "M41 79a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "b", 1], ["paint", "M87 79a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "b", 1], ["paint", "M262 79a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "b", 1], ["t", 56, 170, "1", "k", 30], ["t", 102, 170, "2", "k", 30], ["t", 277, 170, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 372, 240.0], "marks": [["paint", "M41 79a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "b", 1], ["paint", "M87 79a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "b", 1], ["paint", "M262 79a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "b", 1], ["line", 79, 182.51923076923077, 166.12, 204.57692307692307, "k"], ["line", 277, 182.51923076923077, 189.88, 204.57692307692307, "k"], ["t", 79, 170, "2", "b", 38], ["t", 277, 170, "1", "b", 38], ["t", 178.0, 217.69230769230768, "3", "k", 38]]}
+   ]
+  },
+  "note": "Any way to make 3 is right if it is not the same as the 2-star problem."
+ }
+}

@@ -287,8 +287,8 @@
  "exit-0": {
   "goal": "We find: the number shown.",
   "steps": [
-   "Count the counters in each column. Write each count in its box.",
-   "Ones: 3. Tenths: 0. Hundredths: 8.",
+   "Count the counters in each column.",
+   "Ones: 3. Tenths: 0. Hundredths: 8. Write each count in its box.",
    "No tenths: write 0. The 0 holds the place.",
    "Put the decimal point after the ones.",
    "So the number is 3.08."
@@ -301,7 +301,8 @@
    "The number is 3.08."
   ],
   "answer": "The number is 3.08.",
-  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (3 ones, 0 tenths, 8 hundredths, as the card's teaching point says)."
+  "note": "Empty Exit key; the answer is worked out from the card. The counters are only in the card's picture (3 ones, 0 tenths, 8 hundredths, as the card's teaching point says).",
+  "keep": [{"k": "own", "marks": [["ring", 6, 46, 116, 116], ["ring", 126, 46, 116, 116], ["ring", 246, 46, 116, 116]]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["3", "0", "8"]], {}]]}], [{"k": "own", "marks": [["ring", 126, 46, 116, 116]], "h": 230}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["3", "0", "8"]], {"hl": 1}]]}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["3", "0", "8"]], {"pt": 0}]]}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "3 ones and 8 hundredths = {b:3.08}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 7 tenths and 4 hundredths as hundredths.",
@@ -318,7 +319,8 @@
    "It is 74 hundredths."
   ],
   "answer": "7 tenths and 4 hundredths = 74 hundredths.",
-  "note": "Empty Exit key; the answer is worked out from the card."
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "sq100", "n": 74}, [{"k": "sq100", "n": 70, "n2": 4}, {"k": "gk", "p": [["eq", "10, 20, 30, 40, 50, 60, 70", 34]]}], [{"k": "sq100", "n": 70, "n2": 4}, {"k": "gk", "p": [["eq", "70,  71,  72,  73,  [?]", 36]]}], [{"k": "sq100", "n": 70, "n2": 4}, {"k": "gk", "p": [["eq", "70 + 4 = {b:74} hundredths", 36]]}]]
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
@@ -350,5 +352,84 @@
    "3 fourths is greater."
   ],
   "answer": "3 fourths (circle 3 fourths)."
+ },
+ "warm-1": {
+  "goal": "We find: the number halfway between 400 and 500.",
+  "steps": [
+   "From 400 to 500 is 100.",
+   "Half of 100 is 50.",
+   "So 400 + 50 = 450."
+  ],
+  "why": "450 is 50 from 400 and 50 from 500.",
+  "say": [
+   "Half of 100 is 50.",
+   "400 + 50 = 450."
+  ],
+  "answer": "450 is halfway between 400 and 500."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Rashid right that 3.50 is not the same as 3.5?",
+  "steps": [
+   "3.50 has 3 ones, 5 tenths and 0 hundredths.",
+   "3.5 has 3 ones and 5 tenths.",
+   "0 hundredths adds nothing.",
+   "So 3.50 = 3.5. Circle Disagree."
+  ],
+  "why": "A 0 at the end of a decimal means no hundredths. The number stays the same.",
+  "say": [
+   "0 hundredths adds nothing.",
+   "3.50 equals 3.5.",
+   "I disagree with Rashid."
+  ],
+  "answer": "Disagree. 0 hundredths adds nothing, so 3.50 = 3.5.",
+  "pic": {
+   "fp": "3amfi7",
+   "make": [
+    ["Make 3.5 with counters. Put 3 counters in the ones and 5 in the tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "t": 5}]}],
+    ["Now make 3.50 under it: 3 ones, 5 tenths and 0 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "t": 5}, {"O": 3, "t": 5}]}],
+    ["Look at the 2 rows. Does one row have more counters?", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the chart on the card. Read the columns: ones, tenths, hundredths.", {"k": "own"}],
+    ["Count the counters in each column. How many are there?", {"k": "own", "marks": [["t", 59, 186, "?", "r", 26], ["t", 169, 186, "?", "r", 26], ["t", 279, 186, "?", "r", 26]], "crop": [0, 0, 338, 206]}],
+    ["There are 3 ones, 5 tenths and 0 hundredths.", {"k": "own", "marks": [["t", 59, 186, "3", "r", 26], ["t", 169, 186, "5", "r", 26], ["t", 279, 186, "0", "r", 26]], "crop": [0, 0, 338, 206]}],
+    ["Write 3.50 and 3.5 in a chart. Look at the hundredths. What is different?", [{"k": "own", "h": 150}, {"k": "pv", "cols": "O . t h", "rows": ["3.50", "3.5"], "hl": ["h"]}]],
+    ["Now look at 0.5 and 0.50. 5 full columns are 50 small squares.", {"k": "sq100", "n": [50, 50], "names": ["0.5", "0.50"]}],
+    ["So does the 0 at the end change the number? Circle Agree or Disagree.", [{"k": "pv", "cols": "O . t h", "rows": ["3.50", "3.5"], "hl": ["h"]}, {"k": "cards", "items": ["Agree", "Disagree"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the greatest number with the cards 0, 3 and 6.",
+  "steps": [
+   "The ones place has the greatest value.",
+   "6 is the greatest digit. Put 6 in the ones.",
+   "3 is greater than 0. Put 3 in the tenths.",
+   "So 0 goes in the hundredths. The greatest number is 6.30."
+  ],
+  "why": "The greatest digit goes in the place with the greatest value.",
+  "say": [
+   "6 goes in the ones.",
+   "3 goes in the tenths.",
+   "0 goes in the hundredths."
+  ],
+  "answer": "The greatest number is 6.30.",
+  "pic": {
+   "fp": "a0lb65",
+   "make": [
+    ["Make number cards 0, 3 and 6. Put them on the table.", {"k": "cards", "items": ["0", "3", "6"]}],
+    ["Make a number. Try 0 in the ones: 0.36. This is less than 1.", {"k": "pv", "cols": "O . t h", "rows": ["0.36"], "hl": ["O"]}],
+    ["Try 3 in the ones: 3.06. This is greater. Can you make a greater number?", {"k": "pv", "cols": "O . t h", "rows": ["0.36", "3.06"], "hl": ["O"]}]
+   ],
+   "see": [
+    ["Look at the 3 cards: 0, 3 and 6. Each card goes in one column.", {"k": "own"}],
+    ["Look at the 3 columns. Which place has the greatest value?", {"k": "own", "marks": [["t", 54, 170, "1", "b", 32], ["t", 154, 170, "0.1", "b", 32], ["t", 254, 170, "0.01", "b", 32]]}],
+    ["The ones place has the greatest value. 1 is greater than 0.1 and 0.01.", {"k": "own", "marks": [["path", "M4 90H104V208H4Z", "r"], ["t", 54, 170, "1", "b", 32], ["t", 154, 170, "0.1", "b", 32], ["t", 254, 170, "0.01", "b", 32]]}],
+    ["Look at the cards. Find the greatest digit. Put it in the ones.", {"k": "own", "marks": [["path", "M4 90H104V208H4Z", "r"], ["path", "M-1 -1H199V77H-1Z", "o"], ["t", 54, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}],
+    ["Look at the 2 cards that are left. Put the greater digit in the tenths.", {"k": "own", "marks": [["path", "M104 90H204V208H104Z", "r"], ["t", 54, 170, "?", "r", 40], ["t", 154, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}],
+    ["So put the last card in the hundredths. Write your number.", {"k": "own", "marks": [["path", "M204 90H304V208H204Z", "r"], ["t", 54, 170, "?", "r", 40], ["t", 154, 170, "?", "r", 40], ["t", 254, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}]
+   ]
+  },
+  "fill": ["6", "3", "0"]
  }
 }

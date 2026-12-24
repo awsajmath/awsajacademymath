@@ -16,38 +16,40 @@
   "answer": "6 + 6 = 12."
  },
  "exit-0": {
-  "goal": "We find: the addition for 3 groups of 6.",
+  "goal": "We find: the addition for 2 groups of 7.",
   "steps": [
-   "There are 3 equal groups. Each group has 6.",
-   "Write one 6 for each group: 6 + 6 + 6.",
-   "Count in 6s: 6, 12, 18.",
-   "So 6 + 6 + 6 = 18."
+   "There are 2 equal groups. Each group has 7.",
+   "Write one 7 for each group: 7 + 7.",
+   "Count in 7s: 7, ...",
+   "So 7 + 7 = 14."
   ],
-  "why": "Each 6 is one group, so counting in 6s adds all the groups.",
+  "why": "Each 7 is one group, so counting in 7s adds all the groups.",
   "say": [
-   "One 6 for each group.",
-   "3 groups of 6.",
-   "Count in 6s: 6, 12, 18."
+   "One 7 for each group.",
+   "2 groups of 7.",
+   "Count in 7s: 7, 14."
   ],
-  "answer": "6 + 6 + 6 = 18",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "7 + 7 = 14",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["grp", 2, 7, {"k": "ring"}]]}, [{"k": "gk", "p": [["grp", 2, 7, {"k": "ring"}]]}, {"k": "gk", "p": [["eq", "7 + 7 = [?]", 38]]}], {"k": "gk", "p": [["grp", 2, 7, {"k": "ring", "lab": ["7", "?"]}]]}, [{"k": "gk", "p": [["grp", 2, 7, {"k": "ring", "lab": ["7", "14"]}]]}, {"k": "gk", "p": [["eq", "7 + 7 = {b:14}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: the addition for the groups in the picture.",
   "steps": [
-   "There are 3 equal groups. Each group has 5.",
-   "Write one 5 for each group: 5 + 5 + 5.",
-   "Count in 5s: 5, 10, 15.",
-   "So 5 + 5 + 5 = 15."
+   "There are 4 equal groups. Each group has 4.",
+   "Write one 4 for each group: 4 + 4 + 4 + 4.",
+   "Count in 4s: 4, 8, 12, ...",
+   "So 4 + 4 + 4 + 4 = 16."
   ],
-  "why": "Each 5 is one group, so counting in 5s adds all the groups.",
+  "why": "Each 4 is one group, so counting in 4s adds all the groups.",
   "say": [
-   "One 5 for each group.",
-   "3 groups of 5.",
-   "Count in 5s: 5, 10, 15."
+   "One 4 for each group.",
+   "4 groups of 4.",
+   "Count in 4s: 4, 8, 12, 16."
   ],
-  "answer": "5 + 5 + 5 = 15",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "4 + 4 + 4 + 4 = 16",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": "4"}]]}, {"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": "4"}], ["eq", "4 + 4 + 4 + 4", 38]]}, {"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": ["4", "8", "12", "?"]}], ["eq", "4 + 4 + 4 + 4 = [?]", 38]]}, {"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": ["4", "8", "12", "16"]}], ["eq", "4 + 4 + 4 + 4 = {b:16}", 38]]}]
  },
  "ido-0": {
   "goal": "We find: how many groups of 6, and how many cakes in all.",
@@ -55,7 +57,7 @@
    "Each box has 6. There are 3 boxes.",
    "There are 3 equal groups of 6.",
    "Write one 6 for each box: 6 + 6 + 6.",
-   "Count in 6s: 6, 12, 18.",
+   "Count in 6s: 6, 12. Then 6 more.",
    "So 3 equal groups of 6. 6 + 6 + 6 = 18."
   ],
   "why": "Each 6 is one box, so counting in 6s adds all the boxes.",
@@ -65,14 +67,16 @@
    "6 + 6 + 6 = 18."
   ],
   "answer": "3 equal groups of 6 · 6 + 6 + 6 = 18",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "ring": [0, 1, 2], "names": ["6", "6", "6"]}, [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "names": ["6", "6", "6"]}, {"k": "eq", "rows": ["6 + 6 + 6"]}], 1, [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "names": ["6", "12", "18"]}, {"k": "eq", "rows": ["3 groups of 6", "6 + 6 + 6 = 18"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "names": ["6", "12", " "]}, {"k": "eq", "rows": ["6, 12, ?"]}], [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "names": ["6", "12", " "]}, {"k": "eq", "rows": ["6 + 6 + 6 = ?"]}]]
  },
  "wedo-0": {
   "goal": "We find: the addition for the towers of 5.",
   "steps": [
    "Each tower has 5. There are 4 towers.",
    "Write one 5 for each tower: 5 + 5 + 5 + 5.",
-   "Count in 5s: 5, 10, 15, 20.",
+   "Count in 5s: 5, 10, 15. Then 5 more.",
    "So 5 + 5 + 5 + 5 = 20."
   ],
   "why": "Each 5 is one tower, so counting in 5s adds all the towers.",
@@ -82,14 +86,16 @@
    "Count in 5s: 5, 10, 15, 20."
   ],
   "answer": "5 + 5 + 5 + 5 = 20",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, [{"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "r", "names": ["5", "5", "5", "5"]}, {"k": "eq", "rows": ["5 + 5 + 5 + 5"]}], 1, [{"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "r", "names": ["5", "10", "15", "20"]}, {"k": "eq", "rows": ["5 + 5 + 5 + 5 = 20"], "size": 36}]],
+  "seePics": [-1, [{"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "r", "names": ["5", "10", "15", " "]}, {"k": "eq", "rows": ["5, 10, 15, ?"]}], [{"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "r", "names": ["5", "10", "15", " "]}, {"k": "eq", "rows": ["5 + 5 + 5 + 5 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: the addition for the fingers.",
   "steps": [
    "There are 3 hands. Each hand has 5 fingers.",
    "Write one 5 for each hand: 5 + 5 + 5.",
-   "Count in 5s: 5, 10, 15.",
+   "Count in 5s: 5, 10. Then 5 more.",
    "So 5 + 5 + 5 = 15."
   ],
   "why": "Each 5 is one hand, so counting in 5s adds all the hands.",
@@ -99,7 +105,9 @@
    "Count in 5s: 5, 10, 15."
   ],
   "answer": "5 + 5 + 5 = 15",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "ring": [0], "names": ["1", "2", "3"]}, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "names": ["5", "5", "5"]}, {"k": "eq", "rows": ["5 + 5 + 5"]}], 1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "names": ["5", "10", "15"]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15"], "size": 36}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["5, 10, ?"]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}]]
  },
  "wedo-2": {
   "goal": "We find: how many dirhams Majid has.",
@@ -123,7 +131,7 @@
   "steps": [
    "There are 4 equal groups. Each group has 2.",
    "Write one 2 for each group: 2 + 2 + 2 + 2.",
-   "Count in 2s: 2, 4, 6, 8.",
+   "Count in 2s: 2, 4, 6. Then 2 more.",
    "So 4 equal groups of 2. 2 + 2 + 2 + 2 = 8."
   ],
   "why": "Each 2 is one group, so counting in 2s adds all the groups.",
@@ -133,14 +141,16 @@
    "Count in 2s: 2, 4, 6, 8."
   ],
   "answer": "4 equal groups of 2 · 2 + 2 + 2 + 2 = 8",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, [{"k": "grp", "n": 4, "each": 2, "as": "dot", "c": "g", "names": ["2", "2", "2", "2"]}, {"k": "eq", "rows": ["2 + 2 + 2 + 2"]}], 1, [{"k": "grp", "n": 4, "each": 2, "as": "dot", "c": "g", "names": ["2", "4", "6", "8"]}, {"k": "eq", "rows": ["4 groups of 2", "2 + 2 + 2 + 2 = 8"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 4, "each": 2, "as": "dot", "c": "g", "names": ["2", "4", "6", " "]}, {"k": "eq", "rows": ["2, 4, 6, ?"]}], [{"k": "grp", "n": 4, "each": 2, "as": "dot", "c": "g", "names": ["2", "4", "6", " "]}, {"k": "eq", "rows": ["2 + 2 + 2 + 2 = ?"]}]]
  },
  "youdo-1": {
   "goal": "We find: the addition for the groups in the picture.",
   "steps": [
    "There are 2 equal groups. Each group has 6.",
    "Write one 6 for each group: 6 + 6.",
-   "Count in 6s: 6, 12.",
+   "Count in 6s: 6. Then 6 more.",
    "So 6 + 6 = 12."
   ],
   "why": "Each 6 is one group, so counting in 6s adds all the groups.",
@@ -150,7 +160,9 @@
    "Count in 6s: 6, 12."
   ],
   "answer": "6 + 6 = 12",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "ring": [0], "names": ["1", "2"]}, [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "names": ["6", "6"]}, {"k": "eq", "rows": ["6 + 6"]}], 1, [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "names": ["6", "12"]}, {"k": "eq", "rows": ["6 + 6 = 12"], "size": 36}]],
+  "seePics": [-1, [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "names": ["6", " "]}, {"k": "eq", "rows": ["6, ?"]}], [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "names": ["6", " "]}, {"k": "eq", "rows": ["6 + 6 = ?"]}]]
  },
  "youdo-2": {
   "goal": "We find: 10 + 10 + 10 = .",
@@ -198,5 +210,279 @@
    "16 dirhams."
   ],
   "answer": "16 dirhams"
+ },
+ "warm-1": {
+  "goal": "We find: 60 + ? = 100",
+  "steps": [
+   "60 is 6 tens. 100 is 10 tens.",
+   "6 + 4 = 10. We need 4 tens.",
+   "So 60 + 40 = 100."
+  ],
+  "why": "60 and 40 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 40.",
+   "60 + 40 = 100."
+  ],
+  "answer": "60 + 40 = 100."
+ },
+ "warm-2": {
+  "goal": "We find: 1 more than 45.",
+  "steps": [
+   "Start at 45.",
+   "Count on 1: 45, 46.",
+   "So 1 more than 45 is 46."
+  ],
+  "why": "46 comes just after 45.",
+  "say": [
+   "1 more: 45 + 1.",
+   "1 more than 45 is 46."
+  ],
+  "answer": "1 more than 45 is 46."
+ },
+ "ido-1": {
+  "goal": "We find: 3 + 3 + 3 + 3 + 3 = ?",
+  "steps": [
+   "Count the 3s. There are 5.",
+   "Draw 5 circles, one for each 3.",
+   "Draw 3 dots in each circle.",
+   "Count in 3s: 3, 6, 9, 12, 15.",
+   "So the picture shows 5 equal groups of 3."
+  ],
+  "why": "Each 3 in the addition is one group.",
+  "say": [
+   "Each 3 is one group.",
+   "5 equal groups of 3.",
+   "That makes 15."
+  ],
+  "answer": "There are 5 equal groups of 3."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + 5 + 5 = ?",
+  "steps": [
+   "5 + 5 = 10.",
+   "10 + 5 = 15.",
+   "So 5 + 5 + 5 = 15. Circle 15."
+  ],
+  "why": "There are 3 groups of 5.",
+  "say": [
+   "Count in 5s.",
+   "5, 10, 15."
+  ],
+  "answer": "5 + 5 + 5 = 15."
+ },
+ "youdo-6": {
+  "goal": "We find: which additions make 12?",
+  "steps": [
+   "6 + 6 = 12. Yes.",
+   "4 + 4 = 8, and 8 + 4 = 12. Yes.",
+   "5 + 5 = 10. No.",
+   "3, 6, 9, 12: 3 + 3 + 3 + 3 = 12. Yes.",
+   "So circle 6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3."
+  ],
+  "why": "12 can be made with different equal groups.",
+  "say": [
+   "2 sixes make 12.",
+   "3 fours make 12.",
+   "4 threes make 12.",
+   "2 fives make 10."
+  ],
+  "answer": "6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3 make 12.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["6 + 6 = 12", "now"], ["4 + 4 + 4 = 12", "now"], ["5 + 5 = 10", "dim"], ["3 + 3 + 3 + 3 = 12", "now"]], {"per": 2}]]}]
+ },
+ "youdo-7": {
+  "goal": "We decide: are 2, 2, 2 and 3 equal groups?",
+  "steps": [
+   "Equal groups have the same number every time.",
+   "The first 3 groups have 2.",
+   "The last group has 3. 3 is not 2.",
+   "So circle No. One group has 3, not 2."
+  ],
+  "why": "All the groups must have the same number.",
+  "say": [
+   "Equal groups are all the same.",
+   "One group has 3, not 2.",
+   "They are not equal groups."
+  ],
+  "answer": "No. One group has 3, not 2.",
+  "keep": [{"k": "gk", "p": [["row", ["grp", 3, 2, {}], ["grp", 1, 3, {}], {"gap": 14}], ["opt", ["Yes", "No"], {}]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {}], ["grp", 1, 3, {}], {"gap": 14}]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {"lab": ["2", "2", "2"]}], ["grp", 1, 3, {"lab": ["?"]}], {"gap": 14}]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {"lab": ["2", "2", "2"]}], ["grp", 1, 3, {"lab": ["3"]}], {"gap": 14}]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {"lab": ["2", "2", "2"]}], ["grp", 1, 3, {"lab": ["3"]}], {"gap": 14}], ["opt", ["Yes", "No"], {}]]}]
+ },
+ "pre-0": {
+  "goal": "We find: how many are in each group.",
+  "steps": [
+   "There are 4 groups.",
+   "Look at 1 group. Touch each dot.",
+   "The groups are equal. Each group has the same number.",
+   "So count 1 group: 1, 2, 3. There are 3 in each group."
+  ],
+  "why": "Equal groups all have the same number in them.",
+  "say": [
+   "4 equal groups.",
+   "3 in each group."
+  ],
+  "answer": "There are 3 in each group.",
+  "pic": {
+   "fp": "1hflh9c",
+   "see": [
+    ["Point to each group. There are 4 groups.", {"k": "own", "crop": [-5, -5, 172, 172], "marks": [["path", "M-0.8999999999999986 38.6a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"], ["path", "M84.3 38.6a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"], ["path", "M-0.8999999999999986 123.8a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"], ["path", "M84.3 123.8a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"]]}],
+    ["Look at 1 group. Touch each dot in it.", {"k": "own", "crop": [-5, -5, 172, 172], "marks": [["path", "M-0.8999999999999986 38.6a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"]]}],
+    ["So count the dots in 1 group. Write the number.", "="]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the next 2 numbers when we count in 2s.",
+  "steps": [
+   "Read: 2, 4, 6. Each number is 2 more.",
+   "Start at 6. Jump 2.",
+   "Then jump 2 again.",
+   "So 6 + 2 = 8 and 8 + 2 = 10. The numbers are 8 and 10."
+  ],
+  "why": "Counting in 2s adds 2 each time.",
+  "say": [
+   "Count in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing numbers are 8 and 10.",
+  "pic": {
+   "fp": "1dzy5n8",
+   "see": [
+    ["Read the numbers: 2, 4, 6. Each number is 2 more.", {"k": "own", "marks": [["ring", 4, 4, 206, 54]]}],
+    ["Start at 6. Draw 2 more jumps of 2.", {"k": "own", "marks": [["path", "M41 -2Q72 -34 103 -2", "r"], ["path", "M95 -8L103 -2L104 -12", "r"], ["t", 72.0, -29.0, "+2", "r", 20], ["path", "M111 -2Q142 -34 173 -2", "r"], ["path", "M165 -8L173 -2L174 -12", "r"], ["t", 142.0, -29.0, "+2", "r", 20], ["path", "M181 -2Q212 -34 243 -2", "r"], ["path", "M235 -8L243 -2L244 -12", "r"], ["t", 212.0, -29.0, "+2", "r", 20], ["path", "M251 -2Q282 -34 313 -2", "r"], ["path", "M305 -8L313 -2L314 -12", "r"], ["t", 282.0, -29.0, "+2", "r", 20], ["t", 247, 31, "?", "g", 32], ["t", 317, 31, "?", "g", 32]], "crop": [0, -36, 354, 98]}],
+    ["So write the 2 numbers in the empty boxes.", {"k": "own", "marks": [["ring", 214, 4, 66, 54], ["ring", 284, 4, 66, 54]]}]
+   ]
+  },
+  "box": ["8", "10"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is 5 + 5 the same as 2 + 2 + 2 + 2 + 2?",
+  "steps": [
+   "Count the top picture in 5s: 2 groups of 5.",
+   "5 + 5 = 10.",
+   "Count the bottom picture in 2s: 2, 4, 6, 8, 10.",
+   "So the totals are the same. Circle True. Both make 10."
+  ],
+  "why": "Different equal groups can make the same total.",
+  "say": [
+   "2 groups of 5 is 10.",
+   "5 groups of 2 is 10.",
+   "It is true."
+  ],
+  "answer": "True. Both make 10.",
+  "pic": {
+   "fp": "16rv2fj",
+   "make": [
+    ["Make 2 towers of 5 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "cuts": [5], "top": "5 + 5"}],
+    ["Make 5 towers of 2 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "cuts": [2, 4, 6, 8], "top": "2 + 2 + 2 + 2 + 2"}],
+    ["Put 1 counter for each cube. Is one line longer?", {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"]], {"per": 11}], ["cu", [[2, "r"], [2, "b"], [2, "r"], [2, "b"], [2, "r"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Look at the 2 pictures: groups of 5 and groups of 2.", {"k": "own"}],
+    ["Draw a bar with 2 parts of 5.", [{"k": "own", "marks": [["ring", 2, 2, 156, 72]], "h": 140}, {"k": "bar", "rows": [{"lab": "5 + 5", "parts": [[5, "5"], [5, "5"]], "top": "?"}]}]],
+    ["Draw a bar with 5 parts of 2 under it.", [{"k": "own", "marks": [["ring", 0, 80, 372, 76]], "h": 140, "crop": [-4, 0, 380, 160]}, {"k": "bar", "rows": [{"lab": "5 + 5", "parts": [[5, "5"], [5, "5"]], "top": "?"}, {"lab": "2s", "parts": [[2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"]], "under": [[0, 4, "?"]]}]}]],
+    ["Look at the ends of the bars. Count each bar.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "5 + 5", "parts": [[5, "5"], [5, "5"]], "top": "?"}, {"lab": "2s", "parts": [[2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"]], "under": [[0, 4, "?"]]}]}]],
+    ["So circle True or False. Write what both make.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the addition that matches the picture.",
+  "steps": [
+   "Count the plates: 3 plates.",
+   "Count the dots on 1 plate: 4.",
+   "Write one number for each plate.",
+   "So 3 plates of 4 is 4 + 4 + 4. Circle 4 + 4 + 4."
+  ],
+  "why": "The addition has one number for each group.",
+  "say": [
+   "3 groups.",
+   "4 in each group.",
+   "4 + 4 + 4."
+  ],
+  "answer": "The addition 4 + 4 + 4 matches the picture.",
+  "pic": {
+   "fp": "q6wmqc",
+   "make": [
+    ["Put out 3 plates.", {"k": "grp", "n": 3, "each": 4, "done": 0}],
+    ["Put 4 counters on each plate.", {"k": "grp", "n": 3, "each": 4}],
+    ["Put a number card under each plate. How many are on it?", {"k": "grp", "n": 3, "each": 4, "names": "?"}]
+   ],
+   "see": [
+    ["Count the plates: 1, 2, 3.", {"k": "own", "marks": [["t", 38.6, 92, "1", "b", 20], ["t", 123.8, 92, "2", "b", 20], ["t", 209, 92, "3", "b", 20]], "crop": [0, 0, 248, 106]}],
+    ["Count the dots on 1 plate: 1, 2, 3, 4.", {"k": "own", "crop": [-5, -5, 258, 88], "marks": [["path", "M-0.8999999999999986 38.6a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"]]}],
+    ["Look at 4 + 4. It is only 2 plates of 4.", [{"k": "own", "h": 120}, {"k": "grp", "n": 2, "each": 4, "names": "4"}]],
+    ["Look at 3 + 3 + 3. It is 3 plates of 3.", [{"k": "own", "h": 120}, {"k": "grp", "n": 3, "each": 3, "names": "3"}]],
+    ["So circle the addition that matches the plates.", [{"k": "own"}, {"k": "cards", "items": ["4 + 4 + 4", "3 + 3 + 3", "3 + 4", "4 + 4"], "w": 4}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many 10 dh coins and 5 dh coins make 20 dh.",
+  "steps": [
+   "1. Count in 10s to 20: 10 + 10 = 20.",
+   "2. Count in 5s to 20: 5 + 5 + 5 + 5 = 20.",
+   "Now count the coins in each line.",
+   "So 2 coins of 10 dh make 20 dh. 4 coins of 5 dh make 20 dh."
+  ],
+  "why": "A 5 dh coin is smaller in value, so we need more coins.",
+  "say": [
+   "10 + 10 = 20. 2 coins.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "4 coins of 5 dh."
+  ],
+  "answer": "2 coins of 10 dh make 20 dh, and 4 coins of 5 dh make 20 dh.",
+  "pic": {
+   "fp": "1fnny58",
+   "make": [
+    ["Take 10 dh coins one by one. Count in 10s. Stop at 20.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"]]]}],
+    ["Now take 5 dh coins. Count in 5s. Stop at 20.", {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c5", "c5"]]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to each coin.", {"k": "own"}],
+    ["Draw a bar for 20 dh.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}]}]],
+    ["Cut a bar of 20 into parts of 10. Start with 1 part.", [{"k": "own", "marks": [["ring", 4, 5, 60, 60]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "?", "w", "d"]]}]}]],
+    ["Cut a bar of 20 into parts of 5. Start with 1 part.", [{"k": "own", "marks": [["ring", 140, 5, 58, 60]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "?", "w", "d"]]}, {"lab": "2.", "parts": [[5, "5", "g"], [15, "?", "w", "d"]]}]}]],
+    ["So finish each bar. Count the parts. Write how many coins.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "?", "w", "d"]]}, {"lab": "2.", "parts": [[5, "5", "g"], [15, "?", "w", "d"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 4, 5, 60, 60]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "10"]]}]}],
+    [{"k": "own", "marks": [["ring", 140, 5, 58, 60]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "10"]]}, {"lab": "2.", "parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"]]}]}],
+    [{"k": "own", "marks": [], "h": 110}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "10"]], "under": [[0, 1, "? coins"]]}, {"lab": "2.", "parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"]], "under": [[0, 3, "? coins"]]}]}],
+    [{"k": "own", "marks": [], "h": 110}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "10"]], "under": [[0, 1, "2 coins"]]}, {"lab": "2.", "parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"]], "under": [[0, 3, "4 coins"]]}]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how many dirhams Noor has.",
+  "steps": [
+   "Noor has 6 coins. Each coin is 10 dh.",
+   "Draw a number line from 0. Make 6 jumps of 10.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60.",
+   "So 10 + 10 + 10 + 10 + 10 + 10 = 60. Noor has 60 dirhams."
+  ],
+  "why": "Each coin is a group of 10, so we count in 10s.",
+  "say": [
+   "Each coin is 10.",
+   "I count in 10s.",
+   "10, 20, 30, 40, 50, 60.",
+   "Noor has 60 dirhams."
+  ],
+  "answer": "10 + 10 + 10 + 10 + 10 + 10 = 60 · 60 dirhams"
+ },
+ "youdo-9": {
+  "goal": "We decide: is 5 + 5 + 5 the same as 3 + 3 + 3 + 3 + 3?",
+  "steps": [
+   "Count the top picture in 5s: 3 groups of 5.",
+   "5 + 5 + 5 = 15.",
+   "Count the bottom picture in 3s: 3, 6, 9, 12, 15.",
+   "So the totals are the same. Circle True. Both make 15."
+  ],
+  "why": "Different equal groups can make the same total.",
+  "say": [
+   "3 groups of 5 is 15.",
+   "5 groups of 3 is 15.",
+   "It is true."
+  ],
+  "answer": "True. Both make 15.",
+  "pic": {"fp": "1wjc371", "make": [["Make 3 towers of 5 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "cuts": [5, 10], "top": "5 + 5 + 5"}], ["Make 5 towers of 3 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "cuts": [3, 6, 9, 12], "top": "3 + 3 + 3 + 3 + 3"}], ["Put 1 counter for each cube. Is one line longer?", {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"], [5, "r"]], {"per": 16}], ["cu", [[3, "r"], [3, "b"], [3, "r"], [3, "b"], [3, "r"]], {"per": 16}]]}]], "see": [["Look at the 2 pictures: groups of 5 and groups of 3.", {"k": "own"}], ["Draw a bar with 3 parts of 5.", [{"k": "own", "marks": [["ring", 2, 2, 240, 72]], "h": 140}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}]}]], ["Draw a bar with 5 parts of 3 under it.", [{"k": "own", "marks": [["ring", 0, 80, 372, 76]], "h": 140, "crop": [-4, 0, 380, 160]}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}, {"lab": "3s", "parts": [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"]], "under": [[0, 4, "?"]]}]}]], ["Look at the ends of the bars. Count each bar.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}, {"lab": "3s", "parts": [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"]], "under": [[0, 4, "?"]]}]}]], ["So circle True or False. Write what both make.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]]}
  }
 }

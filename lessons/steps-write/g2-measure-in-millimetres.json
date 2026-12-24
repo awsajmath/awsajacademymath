@@ -28,7 +28,8 @@
    "1 centimeter = 10 millimeters."
   ],
   "answer": "1 centimeter = 10 millimeters.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 110, 12, 60, 30]], "crop": [19, 8, 245, 108]}, {"k": "own", "marks": [["t", 41, 68, "1", "r", 38], ["t", 63, 68, "2", "r", 38], ["t", 85, 68, "3", "r", 38], ["t", 107, 68, "4", "r", 38], ["t", 129, 68, "5", "r", 38], ["t", 151, 68, "6", "r", 38], ["t", 173, 68, "7", "r", 38], ["t", 195, 68, "8", "r", 38], ["t", 217, 68, "9", "r", 38], ["t", 239, 68, "?", "r", 38]], "crop": [19, 8, 245, 108]}, [{"k": "own", "marks": [["t", 41, 68, "1", "b", 38], ["t", 63, 68, "2", "b", 38], ["t", 85, 68, "3", "b", 38], ["t", 107, 68, "4", "b", 38], ["t", 129, 68, "5", "b", 38], ["t", 151, 68, "6", "b", 38], ["t", 173, 68, "7", "b", 38], ["t", 195, 68, "8", "b", 38], ["t", 217, 68, "9", "b", 38], ["t", 239, 68, "10", "b", 38]], "crop": [19, 8, 245, 108]}, {"k": "gk", "p": [["eq", "1 cm = {b:10} mm", 34]]}]]
  },
  "youdo-2": {
   "goal": "We decide: which is longer: 1 mm or 1 cm?",
@@ -91,7 +92,8 @@
    "It is 75 mm long."
   ],
   "answer": "The line is 75 mm long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "own", "marks": [["ring", 24, 44, 48, 32]], "crop": [0, -34, 492, 142]}, {"k": "gk", "p": [["t", "1 cm = 10 mm", "k", 30]]}], {"k": "own", "marks": [["ring", 320, 72, 28, 32], ["dot", 26, 22, "r"]], "crop": [0, -34, 492, 142]}, {"k": "own", "marks": [["path", "M26,18 Q180,-14 334,18", "o"], ["t", 180, -14, "7 cm = 70 mm", "k", 28]], "crop": [0, -34, 492, 142]}, {"k": "own", "marks": [["ring", 322, 73, 24, 30], ["line", 338.4, 48, 338.4, 59.6, "r"], ["line", 342.8, 48, 342.8, 59.6, "r"], ["line", 347.2, 48, 347.2, 59.6, "r"], ["line", 351.6, 48, 351.6, 59.6, "r"], ["line", 356.0, 48, 356.0, 59.6, "r"], ["t", 338.4, 66, "1", "r", 21], ["t", 342.8, 66, "2", "r", 21], ["t", 347.2, 66, "3", "r", 21], ["t", 351.6, 66, "4", "r", 21], ["t", 358.0, 75, "?", "r", 21]], "crop": [318, 30, 56, 76]}, [{"k": "own", "marks": [["path", "M26,18 Q180,-14 334,18", "o"], ["t", 180, -14, "70 mm", "k", 28], ["path", "M334,18 Q345,-6 356,18", "b"], ["t", 352, -14, "5 mm", "b", 28]], "crop": [0, -34, 492, 142]}, {"k": "gk", "p": [["eq", "70 + 5 = {b:75} mm", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: how long the green line is in mm.",
@@ -213,5 +215,358 @@
   ],
   "answer": "The orange line is 46 mm long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 10 more than 45.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "4 tens and 1 more is 5 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 45 is 55."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 45 + 10.",
+   "10 more than 45 is 55."
+  ],
+  "answer": "10 more than 45 is 55."
+ },
+ "warm-3": {
+  "goal": "We find: 36 + 47 = ?",
+  "steps": [
+   "Add the tens: 30 + 40 = 70.",
+   "Add the ones: 6 + 7 = 13.",
+   "Put them together: 70 + 13.",
+   "So 36 + 47 = 83."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "36 + 47 = 83."
+  ],
+  "answer": "36 + 47 = 83.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["4", "7"]], {"names": [" ", "+"], "hl": 0}], ["eq", "30 + 40 = {b:70}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["4", "7"]], {"names": [" ", "+"], "hl": 1}], ["eq", "6 + 7 = {b:13}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["4", "7"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 13 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["4", "7"], ["8", "3"]], {"names": [" ", "+", "="]}], ["eq", "70 + 13 = {b:83}", 38]]}]
+ },
+ "pre-2": {
+  "goal": "We find: 40, 50, 60, ?",
+  "steps": [
+   "40 to 50 is 10 more.",
+   "Every number goes up 10.",
+   "60 and 10 more is 70.",
+   "So the missing number is 70."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "40, 50, 60, 70."
+  ],
+  "answer": "The missing number is 70."
+ },
+ "pre-1": {
+  "goal": "We decide: is a pencil about 1 m or 15 cm?",
+  "steps": [
+   "1 m is as long as a meter stick.",
+   "A pencil fits in your hand. It is much shorter than 1 m.",
+   "So circle 15 cm. A pencil is about 15 cm."
+  ],
+  "why": "A pencil is short, and 15 cm is short.",
+  "say": [
+   "1 m is a meter stick.",
+   "A pencil is short.",
+   "A pencil is about 15 cm."
+  ],
+  "answer": "A pencil is about 15 cm.",
+  "keep": [{"k": "gk", "p": [["bar", [["1 m", [[100, "1 m", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["1 m", [[100, "1 m", "b"]]], ["pencil", [[15, "?", "e"]]]], {}]]}, {"k": "gk", "p": [["bar", [["1 m", [[100, "1 m", "b"]]], ["pencil", [[15, "", "r"]]]], {}], ["opt", ["1 m", "15 cm"], {}]]}]
+ },
+ "ido-2": {
+  "goal": "We find: the length that arrow A points to.",
+  "steps": [
+   "Each small space is 1 mm.",
+   "Find 10 mm on the line.",
+   "From 10 mm to A there are 5 small spaces.",
+   "So 10 + 5 = 15. A = 15 mm."
+  ],
+  "why": "We do not count from 0 again. We start at 10 and count on.",
+  "say": [
+   "Each space is 1 mm.",
+   "Start at 10 mm.",
+   "5 more is 15 mm."
+  ],
+  "answer": "A = 15 mm.",
+  "pic": {
+   "fp": "1ybh37m",
+   "make": [
+    ["Take a ruler. Put a finger on 0. Each small space is 1 mm.", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "mark": [[0, "0 mm"]]}],
+    ["Slide the finger to 1 cm. How many mm is that?", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "mark": [[0, "0 mm"], [1, "? mm"]]}],
+    ["It is 10 mm. Go on 1 mm at a time.", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "mark": [[0, "0 mm"], [1, "10 mm"]]}],
+    ["Arrow A is on the longer mark. Slide the finger to it. Keep counting the mm.", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "mark": [[1, "10 mm"], [1.5, "A"]]}]
+   ],
+   "see": [
+    ["Look at the line. Find arrow A. It is between 10 mm and 20 mm.", {"k": "own", "marks": [["ring", 412, 4, 54, 64]]}],
+    ["Start at 10 mm. How many small spaces are there up to A?", {"k": "own", "marks": [["fill", 268, 24, 64, 27, "w"], ["path", "M300,70 Q365.0,34 430,70", "r"], ["t", 365, 34, "?", "r", 24]]}],
+    ["There are 5 small spaces. That is 5 mm.", {"k": "own", "marks": [["fill", 268, 24, 64, 27, "w"], ["path", "M300,70 Q313.0,38 326,70", "r"], ["t", 313.0, 40.0, "1", "r", 20], ["path", "M326,70 Q339.0,38 352,70", "r"], ["t", 339.0, 40.0, "2", "r", 20], ["path", "M352,70 Q365.0,38 378,70", "r"], ["t", 365.0, 40.0, "3", "r", 20], ["path", "M378,70 Q391.0,38 404,70", "r"], ["t", 391.0, 40.0, "4", "r", 20], ["path", "M404,70 Q417.0,38 430,70", "r"], ["t", 417.0, 40.0, "5", "r", 20]]}],
+    ["So put 10 mm and 5 mm together. Write the length for A.", {"k": "own", "marks": [["path", "M40,122 V134 H298 V122", "b"], ["path", "M302,122 V134 H430 V122", "r"], ["t", 170, 152, "10 mm", "b", 22], ["t", 365, 152, "5 mm", "r", 22], ["t", 492, 24, "?", "r", 24]], "crop": [0, 0, 600, 168]}]
+   ]
+  },
+  "fill": ["15"]
+ },
+ "wedo-1": {
+  "goal": "We find: the lengths that arrows B and C point to.",
+  "steps": [
+   "Each small space is 1 mm.",
+   "Find B: there are 4 small spaces from 0. B = 4 mm.",
+   "Find C: start at 20 mm. Go back 1 space.",
+   "So 20 − 1 = 19. B = 4 mm and C = 19 mm."
+  ],
+  "why": "Start at the number that is near the arrow. Then count 1 mm for each space.",
+  "say": [
+   "B is 4 spaces from 0.",
+   "C is 1 before 20.",
+   "4 mm and 19 mm."
+  ],
+  "answer": "B = 4 mm and C = 19 mm.",
+  "pic": {
+   "fp": "12xzjjv",
+   "make": [
+    ["Take a ruler. Put a finger on 0. Each small space is 1 mm.", {"k": "rule", "hi": 3, "unit": "cm", "mm": true, "mark": [[0, "0 mm"]]}],
+    ["B is close to 0. Slide the finger 1 mm at a time. Count to B.", {"k": "rule", "hi": 3, "unit": "cm", "mm": true, "mark": [[0, "0 mm"], [0.4, "B"]]}],
+    ["C is close to 2 cm. Put the finger on 2. How many mm is that?", {"k": "rule", "hi": 3, "unit": "cm", "mm": true, "mark": [[2, "? mm"]]}],
+    ["2 cm is 20 mm. Start there. Slide the finger back to the place of C. Count the mm.", [{"k": "rule", "hi": 3, "unit": "cm", "mm": true, "mark": [[2, "20 mm"]]}, {"k": "own", "marks": [["ring", 516, 92, 90, 32]], "crop": [0, 0, 630, 130]}]]
+   ],
+   "see": [
+    ["Look at the 2 arrows. B is near 0 mm. C is near 20 mm.", {"k": "own", "marks": [["ring", 144, 2, 32, 27], ["ring", 534, 2, 32, 27]]}],
+    ["Find B. Start at 0. Jump 1 mm at a time: 1, 2, ...", {"k": "own", "marks": [["fill", 4, 24, 72, 27, "w"], ["path", "M40,70 Q53.0,38 66,70", "r"], ["t", 53.0, 40.0, "1", "r", 20], ["path", "M66,70 Q79.0,38 92,70", "r"], ["t", 79.0, 40.0, "2", "r", 20], ["t", 124, 104, "?", "r", 20]]}],
+    ["Find C. Start at 20 mm. How many spaces do you go back?", {"k": "own", "marks": [["ring", 516, 92, 90, 32], ["fill", 538, 27, 56, 24, "w"], ["path", "M560,70 Q547.0,38 534,70", "r"], ["t", 592, 48, "?", "r", 20]], "crop": [0, 0, 630, 130]}],
+    ["C is 1 space back from 20 mm.", {"k": "own", "marks": [["ring", 516, 92, 90, 32], ["fill", 538, 27, 56, 24, "w"], ["path", "M560,70 Q547.0,38 534,70", "r"], ["t", 550, 40, "1", "r", 20]], "crop": [0, 0, 630, 130]}],
+    ["So count the spaces from 0 to B. Then go 1 back from 20. Write B and C.", {"k": "own", "marks": [["fill", 538, 27, 56, 24, "w"], ["fill", 4, 24, 72, 27, "w"], ["path", "M40,70 Q53.0,38 66,70", "r"], ["t", 53.0, 40.0, "1", "r", 20], ["path", "M66,70 Q79.0,38 92,70", "r"], ["t", 79.0, 40.0, "2", "r", 20], ["t", 124, 104, "?", "r", 20], ["path", "M560,70 Q547.0,38 534,70", "r"], ["t", 550, 40, "1", "r", 20]], "crop": [0, 0, 630, 130]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 4, 24, 72, 27, "w"], ["path", "M40,70 Q53.0,38 66,70", "r"], ["t", 53.0, 40, "1", "r", 20]], "crop": [0, 0, 630, 150]},
+    {"k": "own", "marks": [["fill", 4, 24, 72, 27, "w"], ["path", "M40,70 Q53.0,38 66,70", "r"], ["t", 53.0, 40, "1", "r", 20], ["path", "M66,70 Q79.0,38 92,70", "r"], ["t", 79.0, 40, "2", "r", 20], ["path", "M92,70 Q105.0,38 118,70", "r"], ["t", 105.0, 40, "3", "r", 20], ["path", "M118,70 Q131.0,38 144,70", "r"], ["t", 131.0, 40, "4", "r", 20], ["t", 144, 134, "B = 4 mm", "b", 24]], "crop": [0, 0, 630, 150]},
+    {"k": "own", "marks": [["fill", 4, 24, 72, 27, "w"], ["path", "M40,70 Q53.0,38 66,70", "r"], ["t", 53.0, 40, "1", "r", 20], ["path", "M66,70 Q79.0,38 92,70", "r"], ["t", 79.0, 40, "2", "r", 20], ["path", "M92,70 Q105.0,38 118,70", "r"], ["t", 105.0, 40, "3", "r", 20], ["path", "M118,70 Q131.0,38 144,70", "r"], ["t", 131.0, 40, "4", "r", 20], ["t", 144, 134, "B = 4 mm", "b", 24], ["fill", 538, 27, 56, 24, "w"], ["ring", 516, 92, 90, 32], ["path", "M560,70 Q547,38 534,70", "r"], ["t", 592, 48, "?", "r", 20]], "crop": [0, 0, 630, 150]},
+    {"k": "own", "marks": [["fill", 4, 24, 72, 27, "w"], ["path", "M40,70 Q53.0,38 66,70", "r"], ["t", 53.0, 40, "1", "r", 20], ["path", "M66,70 Q79.0,38 92,70", "r"], ["t", 79.0, 40, "2", "r", 20], ["path", "M92,70 Q105.0,38 118,70", "r"], ["t", 105.0, 40, "3", "r", 20], ["path", "M118,70 Q131.0,38 144,70", "r"], ["t", 131.0, 40, "4", "r", 20], ["t", 144, 134, "B = 4 mm", "b", 24], ["fill", 538, 27, 56, 24, "w"], ["path", "M560,70 Q547,38 534,70", "r"], ["t", 549, 40, "1", "r", 20], ["t", 520, 134, "C = 19 mm", "b", 24]], "crop": [0, 0, 630, 150]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the lengths that arrows A and B point to.",
+  "steps": [
+   "Each small space is 1 mm. The longer mark is 5 mm.",
+   "Find A: 5 + 3 = 8. A = 8 mm.",
+   "Find B: start at 10 mm. There are 3 more spaces.",
+   "So 10 + 3 = 13. A = 8 mm and B = 13 mm."
+  ],
+  "why": "Start at 5 or 10. Then count 1 mm for each small space.",
+  "say": [
+   "Each space is 1 mm.",
+   "A is 5 and 3 more.",
+   "B is 10 and 3 more."
+  ],
+  "answer": "A = 8 mm and B = 13 mm.",
+  "pic": {
+   "fp": "12aopnd",
+   "make": [
+    ["Take a ruler. Slide a finger from 0 to the first longer mark. How many mm?", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "mark": [[0, "0 mm"], [0.5, "? mm"]]}],
+    ["It is 5 mm. Go on 1 mm at a time to A. Count the mm.", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "mark": [[0.5, "5 mm"], [0.8, "A"]]}],
+    ["Now put the finger on 1 cm. How many mm is that?", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "mark": [[1, "? mm"], [1.3, "B"]]}],
+    ["It is 10 mm. Go on 1 mm at a time to B. Count the mm.", {"k": "rule", "hi": 2, "unit": "cm", "mm": true, "mark": [[1, "10 mm"], [1.3, "B"]]}]
+   ],
+   "see": [
+    ["Look at the 2 arrows. A is before 10 mm. B is after 10 mm.", {"k": "own", "marks": [["ring", 248, 2, 32, 27], ["ring", 378, 2, 32, 27]]}],
+    ["Find A. The longer mark before it is 5 mm. Count on: 6, 7, ...", {"k": "own", "marks": [["fill", 268, 24, 64, 27, "w"], ["t", 170, 104, "5", "b", 20], ["path", "M170,70 Q183.0,38 196,70", "r"], ["t", 183.0, 40.0, "6", "r", 20], ["path", "M196,70 Q209.0,38 222,70", "r"], ["t", 209.0, 40.0, "7", "r", 20], ["t", 230, 104, "?", "r", 20]]}],
+    ["Find B. Start at 10 mm. How many small spaces are there up to B?", {"k": "own", "marks": [["fill", 268, 24, 64, 27, "w"], ["path", "M300,70 Q339.0,36 378,70", "r"], ["t", 339, 36, "?", "r", 24]]}],
+    ["There are 3 small spaces. That is 3 mm.", {"k": "own", "marks": [["fill", 268, 24, 64, 27, "w"], ["path", "M300,70 Q313.0,38 326,70", "r"], ["t", 313.0, 40.0, "1", "r", 20], ["path", "M326,70 Q339.0,38 352,70", "r"], ["t", 339.0, 40.0, "2", "r", 20], ["path", "M352,70 Q365.0,38 378,70", "r"], ["t", 365.0, 40.0, "3", "r", 20]]}],
+    ["So write A. Then count on 3 from 10 mm and write B.", {"k": "own", "marks": [["fill", 268, 24, 64, 27, "w"], ["t", 170, 104, "5", "b", 20], ["path", "M170,70 Q183.0,38 196,70", "r"], ["t", 183.0, 40.0, "6", "r", 20], ["path", "M196,70 Q209.0,38 222,70", "r"], ["t", 209.0, 40.0, "7", "r", 20], ["t", 230, 104, "?", "r", 20], ["path", "M300,70 Q313.0,38 326,70", "r"], ["t", 313.0, 40.0, "1", "r", 20], ["path", "M326,70 Q339.0,38 352,70", "r"], ["t", 339.0, 40.0, "2", "r", 20], ["path", "M352,70 Q365.0,38 378,70", "r"], ["t", 365.0, 40.0, "3", "r", 20]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 170, 104, "5", "b", 20]], "crop": [0, 0, 630, 150]},
+    {"k": "own", "marks": [["fill", 268, 24, 64, 27, "w"], ["t", 170, 104, "5", "b", 20], ["path", "M170,70 Q183.0,38 196,70", "r"], ["t", 183.0, 40, "6", "r", 20], ["path", "M196,70 Q209.0,38 222,70", "r"], ["t", 209.0, 40, "7", "r", 20], ["path", "M222,70 Q235.0,38 248,70", "r"], ["t", 235.0, 40, "8", "r", 20], ["t", 222, 134, "A = 8 mm", "b", 24]], "crop": [0, 0, 630, 150]},
+    {"k": "own", "marks": [["fill", 268, 24, 64, 27, "w"], ["t", 170, 104, "5", "b", 20], ["path", "M170,70 Q183.0,38 196,70", "r"], ["t", 183.0, 40, "6", "r", 20], ["path", "M196,70 Q209.0,38 222,70", "r"], ["t", 209.0, 40, "7", "r", 20], ["path", "M222,70 Q235.0,38 248,70", "r"], ["t", 235.0, 40, "8", "r", 20], ["t", 222, 134, "A = 8 mm", "b", 24], ["path", "M300,70 Q339,36 378,70", "r"], ["t", 339, 36, "?", "r", 24]], "crop": [0, 0, 630, 150]},
+    {"k": "own", "marks": [["fill", 268, 24, 64, 27, "w"], ["t", 170, 104, "5", "b", 20], ["path", "M170,70 Q183.0,38 196,70", "r"], ["t", 183.0, 40, "6", "r", 20], ["path", "M196,70 Q209.0,38 222,70", "r"], ["t", 209.0, 40, "7", "r", 20], ["path", "M222,70 Q235.0,38 248,70", "r"], ["t", 235.0, 40, "8", "r", 20], ["t", 222, 134, "A = 8 mm", "b", 24], ["path", "M300,70 Q313.0,38 326,70", "r"], ["t", 313.0, 40, "1", "r", 20], ["path", "M326,70 Q339.0,38 352,70", "r"], ["t", 339.0, 40, "2", "r", 20], ["path", "M352,70 Q365.0,38 378,70", "r"], ["t", 365.0, 40, "3", "r", 20], ["t", 392, 134, "B = 13 mm", "b", 24]], "crop": [0, 0, 630, 150]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is the line 62 mm long?",
+  "steps": [
+   "The line ends at 62 mm.",
+   "It starts at 1 cm. 1 cm = 10 mm.",
+   "Joud read only the end. Take the first 10 mm away.",
+   "So 62 − 10 = 52. Circle No. The line is 52 mm long."
+  ],
+  "why": "The length goes from the start to the end. This line does not start at 0.",
+  "say": [
+   "The line starts at 10 mm.",
+   "It ends at 62 mm.",
+   "62 − 10 = 52."
+  ],
+  "answer": "No. The line starts at 10 mm, not 0. It is 52 mm long.",
+  "pic": {
+   "fp": "jtmh38",
+   "make": [
+    ["Cut a paper strip as long as the line. Lay it on the ruler where the line is.", {"k": "own", "marks": [["fill", 70, 34, 228.8, 14, "o"]]}],
+    ["Joud read only the end, 62 mm. Where does the strip start?", {"k": "own", "marks": [["fill", 70, 34, 228.8, 14, "o"], ["ring", 59, 74, 24, 26]]}],
+    ["It starts at 1 cm. That is 10 mm, not 0.", {"k": "own", "marks": [["fill", 70, 34, 228.8, 14, "o"], ["t", 70, 8, "10 mm", "r", 23]], "crop": [0, -10, 404, 118]}],
+    ["Slide the strip back until it starts at 0. Read the end now.", {"k": "own", "marks": [["fill", 70, 34, 228.8, 14, "o"], ["arrow", 68, 41, 28, 41, "r"], ["t", 30, 18, "slide", "r", 23]]}]
+   ],
+   "see": [
+    ["Look at the line and the ruler. Find the start and the end of the line.", {"k": "own", "marks": [["dot", 70, 22, "r"], ["dot", 298.8, 22, "r"]]}],
+    ["The end is at 62 mm. The start is at 1 cm. How many mm is 1 cm?", {"k": "own", "marks": [["t", 70, -8, "?", "r", 23], ["t", 298.8, -8, "62 mm", "b", 23], ["dot", 70, 22, "r"], ["dot", 298.8, 22, "r"]], "crop": [0, -24, 404, 132]}],
+    ["The start is at 10 mm. The line does not start at 0.", {"k": "own", "marks": [["t", 70, -8, "10 mm", "r", 23], ["t", 298.8, -8, "62 mm", "b", 23], ["dot", 70, 22, "r"], ["dot", 298.8, 22, "r"]], "crop": [0, -24, 404, 132]}],
+    ["From 0 to 10 there is no line. We must not count this part.", {"k": "own", "marks": [["t", 70, -8, "10 mm", "r", 23], ["t", 298.8, -8, "62 mm", "b", 23], ["dot", 70, 22, "r"], ["dot", 298.8, 22, "r"], ["x", 28, 24, 40, 22]], "crop": [0, -24, 404, 132]}],
+    ["So take the 10 mm away from 62 mm. Write the length. Circle Yes or No.", [{"k": "own", "marks": [["t", 70, -8, "10 mm", "r", 23], ["t", 298.8, -8, "62 mm", "b", 23], ["t", 184, 2, "?", "r", 20], ["dot", 70, 22, "r"], ["dot", 298.8, 22, "r"], ["x", 28, 24, 40, 22]], "crop": [0, -24, 404, 132]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "fill": ["52"]
+ },
+ "wedo-3": {
+  "goal": "We find: where a line of 68 mm ends.",
+  "steps": [
+   "Put 0 on the dot.",
+   "60 mm = 6 cm. Go to 6 on the ruler.",
+   "Count on 8 small spaces: 60 + 8 = 68.",
+   "So make a mark at 68 mm. Join the dot and the mark."
+  ],
+  "why": "10 mm make 1 cm, so we jump 6 cm first. Then we count single mm.",
+  "say": [
+   "Start at the dot.",
+   "6 cm is 60 mm.",
+   "8 more is 68 mm."
+  ],
+  "answer": "The line goes from 0 to 68 mm. That is 6 cm and 8 small spaces.",
+  "pic": {
+   "fp": "opeu85",
+   "make": [
+    ["Take a paper strip and a ruler. Put the end of the strip on 0.", {"k": "own", "marks": [["fill", 26, 56, 330, 13, "o"]], "crop": [0, -14, 404, 144]}],
+    ["68 mm is 60 mm and 8 mm. How many cm is 60 mm?", {"k": "own", "marks": [["fill", 26, 56, 330, 13, "o"], ["t", 90, 8, "60 mm = ? cm", "b", 22]], "crop": [0, -14, 404, 144]}],
+    ["60 mm is 6 cm. Put a finger on 6.", {"k": "own", "marks": [["fill", 26, 56, 330, 13, "o"], ["t", 90, 8, "60 mm = 6 cm", "b", 22], ["ring", 275.0, 95, 30, 30]], "crop": [0, -14, 404, 144]}],
+    ["Count 8 small marks more. Cut the strip there. Lay it at the dot.", {"k": "own", "marks": [["fill", 26, 56, 330, 13, "o"], ["t", 90, 8, "60 mm = 6 cm", "b", 22], ["ring", 275.0, 95, 30, 30], ["arrow", 290.0, 46, 314.0, 46, "r"], ["t", 308.0, 30, "8 more", "r", 22]], "crop": [0, -14, 404, 144]}]
+   ],
+   "see": [
+    ["Look at the dot. It is above 0 on the ruler. The line starts here.", {"k": "own", "marks": [["ring", 13, 35, 26, 26]], "crop": [0, -14, 404, 144]}],
+    ["Each cm is 10 mm. How many cm make 60 mm?", {"k": "own", "marks": [["path", "M26,66 Q48.0,38 70,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["t", 92, 44, "?", "b", 20]], "crop": [0, -14, 404, 144]}],
+    ["6 cm make 60 mm. Now we are at 6 on the ruler.", {"k": "own", "marks": [["path", "M26.0,66 Q48.0,38 70.0,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["path", "M70.0,66 Q92.0,38 114.0,66", "b"], ["t", 92.0, 37.3, "10", "b", 21], ["path", "M114.0,66 Q136.0,38 158.0,66", "b"], ["t", 136.0, 37.3, "10", "b", 21], ["path", "M158.0,66 Q180.0,38 202.0,66", "b"], ["t", 180.0, 37.3, "10", "b", 21], ["path", "M202.0,66 Q224.0,38 246.0,66", "b"], ["t", 224.0, 37.3, "10", "b", 21], ["path", "M246.0,66 Q268.0,38 290.0,66", "b"], ["t", 268.0, 37.3, "10", "b", 21], ["ring", 275.0, 95, 30, 30]], "crop": [0, -14, 404, 144]}],
+    ["68 mm is 8 mm more. Look closely after 6. Each colored space is 1 mm.", {"k": "own", "marks": [["fill", 290.0, 70, 4.4, 14, "r"], ["fill", 294.4, 70, 4.4, 14, "g"], ["t", 292.2, 64, "1", "r", 22], ["t", 296.59999999999997, 64, "2", "g", 22], ["t", 306.8, 62, "?", "r", 20]], "crop": [256.0, 46, 112, 80]}],
+    ["So count on to 68. Make a mark. Join the dot and the mark with a ruler.", {"k": "own", "marks": [["path", "M26.0,66 Q48.0,38 70.0,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["path", "M70.0,66 Q92.0,38 114.0,66", "b"], ["t", 92.0, 37.3, "10", "b", 21], ["path", "M114.0,66 Q136.0,38 158.0,66", "b"], ["t", 136.0, 37.3, "10", "b", 21], ["path", "M158.0,66 Q180.0,38 202.0,66", "b"], ["t", 180.0, 37.3, "10", "b", 21], ["path", "M202.0,66 Q224.0,38 246.0,66", "b"], ["t", 224.0, 37.3, "10", "b", 21], ["path", "M246.0,66 Q268.0,38 290.0,66", "b"], ["t", 268.0, 37.3, "10", "b", 21], ["fill", 290.0, 70, 4.4, 14, "r"], ["fill", 294.4, 70, 4.4, 14, "g"], ["t", 333.2, 40, "?", "r", 20]], "crop": [0, -14, 404, 144]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 13, 35, 26, 26]], "crop": [0, -14, 404, 144]},
+    {"k": "own", "marks": [["path", "M26.0,66 Q48.0,38 70.0,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["path", "M70.0,66 Q92.0,38 114.0,66", "b"], ["t", 92.0, 37.3, "10", "b", 21], ["path", "M114.0,66 Q136.0,38 158.0,66", "b"], ["t", 136.0, 37.3, "10", "b", 21], ["path", "M158.0,66 Q180.0,38 202.0,66", "b"], ["t", 180.0, 37.3, "10", "b", 21], ["path", "M202.0,66 Q224.0,38 246.0,66", "b"], ["t", 224.0, 37.3, "10", "b", 21], ["path", "M246.0,66 Q268.0,38 290.0,66", "b"], ["t", 268.0, 37.3, "10", "b", 21], ["ring", 275.0, 95, 30, 30]], "crop": [0, -14, 404, 144]},
+    {"k": "own", "marks": [["fill", 290.0, 70, 4.4, 14, "r"], ["fill", 294.4, 70, 4.4, 14, "g"], ["t", 292.2, 64, "1", "r", 22], ["t", 296.59999999999997, 64, "2", "g", 22], ["t", 306.8, 62, "?", "r", 20]], "crop": [256.0, 46, 112, 80]},
+    {"k": "own", "marks": [["line", 26, 48, 325.20000000000005, 48, "b"], ["line", 325.20000000000005, 36, 325.20000000000005, 70, "r"], ["t", 175.6, 26, "68 mm", "b", 26]], "crop": [0, -14, 404, 144]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: where a line of 39 mm ends.",
+  "steps": [
+   "Put 0 on the dot.",
+   "30 mm = 3 cm. Go to 3 on the ruler.",
+   "Count on 9 small spaces: 30 + 9 = 39.",
+   "So make a mark at 39 mm. Join the dot and the mark."
+  ],
+  "why": "10 mm make 1 cm, so we jump 3 cm first. Then we count single mm.",
+  "say": [
+   "Start at the dot.",
+   "3 cm is 30 mm.",
+   "9 more is 39 mm."
+  ],
+  "answer": "The line goes from 0 to 39 mm. That is 3 cm and 9 small spaces.",
+  "pic": {
+   "fp": "1qg4je8",
+   "make": [
+    ["Take a paper strip and a ruler. Put the end of the strip on 0.", {"k": "own", "marks": [["fill", 26, 56, 242, 13, "o"]], "crop": [0, -14, 316, 144]}],
+    ["39 mm is 30 mm and 9 mm. How many cm is 30 mm?", {"k": "own", "marks": [["fill", 26, 56, 242, 13, "o"], ["t", 90, 8, "30 mm = ? cm", "b", 22]], "crop": [0, -14, 316, 144]}],
+    ["30 mm is 3 cm. Put a finger on 3.", {"k": "own", "marks": [["fill", 26, 56, 242, 13, "o"], ["t", 90, 8, "30 mm = 3 cm", "b", 22], ["ring", 143.0, 95, 30, 30]], "crop": [0, -14, 316, 144]}],
+    ["Count 9 small marks more. Cut the strip there. Lay it at the dot.", {"k": "own", "marks": [["fill", 26, 56, 242, 13, "o"], ["t", 90, 8, "30 mm = 3 cm", "b", 22], ["ring", 143.0, 95, 30, 30], ["arrow", 158.0, 46, 182.0, 46, "r"], ["t", 176.0, 30, "9 more", "r", 22]], "crop": [0, -14, 316, 144]}]
+   ],
+   "see": [
+    ["Look at the dot. It is above 0 on the ruler. The line starts here.", {"k": "own", "marks": [["ring", 13, 35, 26, 26]], "crop": [0, -14, 316, 144]}],
+    ["Each cm is 10 mm. How many cm make 30 mm?", {"k": "own", "marks": [["path", "M26,66 Q48.0,38 70,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["t", 92, 44, "?", "b", 20]], "crop": [0, -14, 316, 144]}],
+    ["3 cm make 30 mm. Now we are at 3 on the ruler.", {"k": "own", "marks": [["path", "M26.0,66 Q48.0,38 70.0,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["path", "M70.0,66 Q92.0,38 114.0,66", "b"], ["t", 92.0, 37.3, "10", "b", 21], ["path", "M114.0,66 Q136.0,38 158.0,66", "b"], ["t", 136.0, 37.3, "10", "b", 21], ["ring", 143.0, 95, 30, 30]], "crop": [0, -14, 316, 144]}],
+    ["39 mm is 9 mm more. Look closely after 3. Each colored space is 1 mm.", {"k": "own", "marks": [["fill", 158.0, 70, 4.4, 14, "r"], ["fill", 162.4, 70, 4.4, 14, "g"], ["t", 160.2, 64, "1", "r", 22], ["t", 164.6, 64, "2", "g", 22], ["t", 174.8, 62, "?", "r", 20]], "crop": [124.0, 46, 112, 80]}],
+    ["So count on to 39. Make a mark. Join the dot and the mark with a ruler.", {"k": "own", "marks": [["path", "M26.0,66 Q48.0,38 70.0,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["path", "M70.0,66 Q92.0,38 114.0,66", "b"], ["t", 92.0, 37.3, "10", "b", 21], ["path", "M114.0,66 Q136.0,38 158.0,66", "b"], ["t", 136.0, 37.3, "10", "b", 21], ["fill", 158.0, 70, 4.4, 14, "r"], ["fill", 162.4, 70, 4.4, 14, "g"], ["t", 203.6, 40, "?", "r", 20]], "crop": [0, -14, 316, 144]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 13, 35, 26, 26]], "crop": [0, -14, 316, 144]},
+    {"k": "own", "marks": [["path", "M26.0,66 Q48.0,38 70.0,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["path", "M70.0,66 Q92.0,38 114.0,66", "b"], ["t", 92.0, 37.3, "10", "b", 21], ["path", "M114.0,66 Q136.0,38 158.0,66", "b"], ["t", 136.0, 37.3, "10", "b", 21], ["ring", 143.0, 95, 30, 30]], "crop": [0, -14, 316, 144]},
+    {"k": "own", "marks": [["fill", 158.0, 70, 4.4, 14, "r"], ["fill", 162.4, 70, 4.4, 14, "g"], ["t", 160.2, 64, "1", "r", 22], ["t", 164.6, 64, "2", "g", 22], ["t", 174.8, 62, "?", "r", 20]], "crop": [124.0, 46, 112, 80]},
+    {"k": "own", "marks": [["line", 26, 48, 197.60000000000002, 48, "b"], ["line", 197.60000000000002, 36, 197.60000000000002, 70, "r"], ["t", 111.8, 26, "39 mm", "b", 26]], "crop": [0, -14, 316, 144]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many millimeters are in 9 cm.",
+  "steps": [
+   "1 cm = 10 mm.",
+   "9 cm is 9 groups of 10 mm.",
+   "Count in 10s, one 10 for each cm.",
+   "So 9 × 10 = 90. The line is 90 mm long."
+  ],
+  "why": "Each cm is 10 mm, so 9 cm is 9 tens of mm.",
+  "say": [
+   "1 cm is 10 mm.",
+   "9 cm is 9 tens.",
+   "9 tens is 90 mm."
+  ],
+  "answer": "The line is 90 mm long.",
+  "pic": {
+   "fp": "131texk",
+   "make": [
+    ["Cut a paper strip 9 cm long. Lay it on the ruler from 0 to 9.", {"k": "own", "marks": [["fill", 26, 34, 396, 14, "o"]]}],
+    ["Look at 1 cm of the strip. How many small spaces are under it?", {"k": "own", "marks": [["fill", 26, 34, 44, 14, "g"], ["ring", 24, 46, 48, 24]]}],
+    ["There are 10 small spaces. 1 cm is 10 mm. Fold the strip at each cm.", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["fill", 26, 34, 396, 14, "o"], ["line", 70, 34, 70, 48, "n"], ["line", 114, 34, 114, 48, "n"], ["line", 158, 34, 158, 48, "n"], ["line", 202, 34, 202, 48, "n"], ["line", 246, 34, 246, 48, "n"], ["line", 290, 34, 290, 48, "n"], ["line", 334, 34, 334, 48, "n"], ["line", 378, 34, 378, 48, "n"], ["t", 48, 16, "10 mm", "r", 20], ["fill", 27, 20, 1, 1, "w"]]}],
+    ["Touch each part. Count in 10s: 10, 20, 30, ...", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["fill", 26, 34, 396, 14, "o"], ["line", 70, 34, 70, 48, "n"], ["line", 114, 34, 114, 48, "n"], ["line", 158, 34, 158, 48, "n"], ["line", 202, 34, 202, 48, "n"], ["line", 246, 34, 246, 48, "n"], ["line", 290, 34, 290, 48, "n"], ["line", 334, 34, 334, 48, "n"], ["line", 378, 34, 378, 48, "n"], ["t", 48, 18, "10", "r", 23], ["t", 92, 18, "20", "r", 23], ["t", 136, 18, "30", "r", 23], ["t", 180, 18, "?", "r", 20]]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 9 cm.", {"k": "own", "marks": [["dot", 26, 22, "r"], ["dot", 422, 22, "r"]]}],
+    ["Look at 1 cm on the ruler. How many mm is it?", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48, 22, "?", "r", 20]]}],
+    ["1 cm is 10 mm. Each jump of 1 cm is 10 mm more.", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22]]}],
+    ["So keep jumping in 10s to 9 cm. Write how many mm.", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22], ["path", "M70,48 Q92.0,20 114,48", "r"], ["t", 92.0, 18.6, "20", "r", 22], ["path", "M114,48 Q136.0,20 158,48", "r"], ["t", 136.0, 18.6, "30", "r", 22], ["t", 180, 24, "?", "r", 20]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22]]},
+    {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22], ["path", "M70,48 Q92,20 114,48", "r"], ["t", 92.0, 18.6, "10", "r", 22], ["path", "M114,48 Q136,20 158,48", "r"], ["t", 136.0, 18.6, "10", "r", 22], ["path", "M158,48 Q180,20 202,48", "r"], ["t", 180.0, 18.6, "10", "r", 22], ["path", "M202,48 Q224,20 246,48", "r"], ["t", 224.0, 18.6, "10", "r", 22], ["path", "M246,48 Q268,20 290,48", "r"], ["t", 268.0, 18.6, "10", "r", 22], ["path", "M290,48 Q312,20 334,48", "r"], ["t", 312.0, 18.6, "10", "r", 22], ["path", "M334,48 Q356,20 378,48", "r"], ["t", 356.0, 18.6, "10", "r", 22], ["path", "M378,48 Q400,20 422,48", "r"], ["t", 400.0, 18.6, "10", "r", 22]]},
+    {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22], ["path", "M70,48 Q92.0,20 114,48", "r"], ["t", 92.0, 18.6, "20", "r", 22], ["path", "M114,48 Q136.0,20 158,48", "r"], ["t", 136.0, 18.6, "30", "r", 22], ["t", 180, 24, "?", "r", 20]]},
+    {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22], ["path", "M70,48 Q92,20 114,48", "r"], ["t", 92.0, 18.6, "20", "r", 22], ["path", "M114,48 Q136,20 158,48", "r"], ["t", 136.0, 18.6, "30", "r", 22], ["path", "M158,48 Q180,20 202,48", "r"], ["t", 180.0, 18.6, "40", "r", 22], ["path", "M202,48 Q224,20 246,48", "r"], ["t", 224.0, 18.6, "50", "r", 22], ["path", "M246,48 Q268,20 290,48", "r"], ["t", 268.0, 18.6, "60", "r", 22], ["path", "M290,48 Q312,20 334,48", "r"], ["t", 312.0, 18.6, "70", "r", 22], ["path", "M334,48 Q356,20 378,48", "r"], ["t", 356.0, 18.6, "80", "r", 22], ["path", "M378,48 Q400,20 422,48", "r"], ["t", 400.0, 18.6, "90", "b", 22]]}
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: is the line 67 mm long?",
+  "steps": [
+   "The line ends at 67 mm.",
+   "It starts at 2 cm. 2 cm = 20 mm.",
+   "Joud read only the end. Take the first 20 mm away.",
+   "So 67 − 20 = 47. Circle No. The line is 47 mm long."
+  ],
+  "why": "The length goes from the start to the end. This line does not start at 0.",
+  "say": [
+   "The line starts at 20 mm.",
+   "It ends at 67 mm.",
+   "67 − 20 = 47."
+  ],
+  "answer": "No. The line starts at 20 mm, not 0. It is 47 mm long.",
+  "pic": {"fp": "18u9uxr", "make": [["Cut a paper strip as long as the line. Lay it on the ruler where the line is.", {"k": "own", "marks": [["fill", 114, 34, 206.8, 14, "o"]]}], ["Joud read only the end, 67 mm. Where does the strip start?", {"k": "own", "marks": [["fill", 114, 34, 206.8, 14, "o"], ["ring", 103, 74, 24, 26]]}], ["It starts at 2 cm. That is 20 mm, not 0.", {"k": "own", "marks": [["fill", 114, 34, 206.8, 14, "o"], ["t", 114, 8, "20 mm", "r", 23]], "crop": [0, -10, 404, 118]}], ["Slide the strip back until it starts at 0. Read the end now.", {"k": "own", "marks": [["fill", 114, 34, 206.8, 14, "o"], ["arrow", 112, 41, 28, 41, "r"], ["t", 52, 18, "slide", "r", 23]]}]], "see": [["Look at the line and the ruler. Find the start and the end of the line.", {"k": "own", "marks": [["dot", 114, 22, "r"], ["dot", 320.8, 22, "r"]]}], ["The end is at 67 mm. The start is at 2 cm. How many mm is 2 cm?", {"k": "own", "marks": [["t", 114, -8, "?", "r", 23], ["t", 320.8, -8, "67 mm", "b", 23], ["dot", 114, 22, "r"], ["dot", 320.8, 22, "r"]], "crop": [0, -24, 404, 132]}], ["The start is at 20 mm. The line does not start at 0.", {"k": "own", "marks": [["t", 114, -8, "20 mm", "r", 23], ["t", 320.8, -8, "67 mm", "b", 23], ["dot", 114, 22, "r"], ["dot", 320.8, 22, "r"]], "crop": [0, -24, 404, 132]}], ["From 0 to 20 there is no line. We must not count this part.", {"k": "own", "marks": [["t", 114, -8, "20 mm", "r", 23], ["t", 320.8, -8, "67 mm", "b", 23], ["dot", 114, 22, "r"], ["dot", 320.8, 22, "r"], ["x", 28, 24, 84, 22]], "crop": [0, -24, 404, 132]}], ["So take the 20 mm away from 67 mm. Write the length. Circle Yes or No.", [{"k": "own", "marks": [["t", 114, -8, "20 mm", "r", 23], ["t", 320.8, -8, "67 mm", "b", 23], ["t", 217, 2, "?", "r", 20], ["dot", 114, 22, "r"], ["dot", 320.8, 22, "r"], ["x", 28, 24, 84, 22]], "crop": [0, -24, 404, 132]}, {"k": "cards", "items": ["Yes", "No"]}]]]},
+  "fill": [
+   "47"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: where a line of 57 mm ends.",
+  "steps": [
+   "Put 0 on the dot.",
+   "50 mm = 5 cm. Go to 5 on the ruler.",
+   "Count on 7 small spaces: 50 + 7 = 57.",
+   "So make a mark at 57 mm. Join the dot and the mark."
+  ],
+  "why": "10 mm make 1 cm, so we jump 5 cm first. Then we count single mm.",
+  "say": [
+   "Start at the dot.",
+   "5 cm is 50 mm.",
+   "7 more is 57 mm."
+  ],
+  "answer": "The line goes from 0 to 57 mm. That is 5 cm and 7 small spaces.",
+  "pic": {"fp": "kekk3w", "make": [["Take a paper strip and a ruler. Put the end of the strip on 0.", {"k": "own", "marks": [["fill", 26, 56, 330, 13, "o"]], "crop": [0, -14, 404, 144]}], ["57 mm is 50 mm and 7 mm. How many cm is 50 mm?", {"k": "own", "marks": [["fill", 26, 56, 330, 13, "o"], ["t", 90, 8, "50 mm = ? cm", "b", 22]], "crop": [0, -14, 404, 144]}], ["50 mm is 5 cm. Put a finger on 5.", {"k": "own", "marks": [["fill", 26, 56, 330, 13, "o"], ["t", 90, 8, "50 mm = 5 cm", "b", 22], ["ring", 231.0, 95, 30, 30]], "crop": [0, -14, 404, 144]}], ["Count 7 small marks more. Cut the strip there. Lay it at the dot.", {"k": "own", "marks": [["fill", 26, 56, 330, 13, "o"], ["t", 90, 8, "50 mm = 5 cm", "b", 22], ["ring", 231.0, 95, 30, 30], ["arrow", 246.0, 46, 270.0, 46, "r"], ["t", 264.0, 30, "7 more", "r", 22]], "crop": [0, -14, 404, 144]}]], "see": [["Look at the dot. It is above 0 on the ruler. The line starts here.", {"k": "own", "marks": [["ring", 13, 35, 26, 26]], "crop": [0, -14, 404, 144]}], ["Each cm is 10 mm. How many cm make 50 mm?", {"k": "own", "marks": [["path", "M26,66 Q48.0,38 70,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["t", 92, 44, "?", "b", 20]], "crop": [0, -14, 404, 144]}], ["5 cm make 50 mm. Now we are at 5 on the ruler.", {"k": "own", "marks": [["path", "M26.0,66 Q48.0,38 70.0,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["path", "M70.0,66 Q92.0,38 114.0,66", "b"], ["t", 92.0, 37.3, "10", "b", 21], ["path", "M114.0,66 Q136.0,38 158.0,66", "b"], ["t", 136.0, 37.3, "10", "b", 21], ["path", "M158.0,66 Q180.0,38 202.0,66", "b"], ["t", 180.0, 37.3, "10", "b", 21], ["path", "M202.0,66 Q224.0,38 246.0,66", "b"], ["t", 224.0, 37.3, "10", "b", 21], ["ring", 231.0, 95, 30, 30]], "crop": [0, -14, 404, 144]}], ["57 mm is 7 mm more. Look closely after 5. Each colored space is 1 mm.", {"k": "own", "marks": [["fill", 246.0, 70, 4.4, 14, "r"], ["fill", 250.4, 70, 4.4, 14, "g"], ["t", 248.2, 64, "1", "r", 22], ["t", 252.6, 64, "2", "g", 22], ["t", 262.8, 62, "?", "r", 20]], "crop": [212.0, 46, 112, 80]}], ["So count on to 57. Make a mark. Join the dot and the mark with a ruler.", {"k": "own", "marks": [["path", "M26.0,66 Q48.0,38 70.0,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["path", "M70.0,66 Q92.0,38 114.0,66", "b"], ["t", 92.0, 37.3, "10", "b", 21], ["path", "M114.0,66 Q136.0,38 158.0,66", "b"], ["t", 136.0, 37.3, "10", "b", 21], ["path", "M158.0,66 Q180.0,38 202.0,66", "b"], ["t", 180.0, 37.3, "10", "b", 21], ["path", "M202.0,66 Q224.0,38 246.0,66", "b"], ["t", 224.0, 37.3, "10", "b", 21], ["fill", 246.0, 70, 4.4, 14, "r"], ["fill", 250.4, 70, 4.4, 14, "g"], ["t", 289.2, 40, "?", "r", 20]], "crop": [0, -14, 404, 144]}]], "write": [{"k": "own", "marks": [["ring", 13, 35, 26, 26]], "crop": [0, -14, 404, 144]}, {"k": "own", "marks": [["path", "M26.0,66 Q48.0,38 70.0,66", "b"], ["t", 48.0, 37.3, "10", "b", 21], ["path", "M70.0,66 Q92.0,38 114.0,66", "b"], ["t", 92.0, 37.3, "10", "b", 21], ["path", "M114.0,66 Q136.0,38 158.0,66", "b"], ["t", 136.0, 37.3, "10", "b", 21], ["path", "M158.0,66 Q180.0,38 202.0,66", "b"], ["t", 180.0, 37.3, "10", "b", 21], ["path", "M202.0,66 Q224.0,38 246.0,66", "b"], ["t", 224.0, 37.3, "10", "b", 21], ["ring", 231.0, 95, 30, 30]], "crop": [0, -14, 404, 144]}, {"k": "own", "marks": [["fill", 246.0, 70, 4.4, 14, "r"], ["fill", 250.4, 70, 4.4, 14, "g"], ["t", 248.2, 64, "1", "r", 22], ["t", 252.6, 64, "2", "g", 22], ["t", 262.8, 62, "?", "r", 20]], "crop": [212.0, 46, 112, 80]}, {"k": "own", "marks": [["line", 26, 48, 276.8, 48, "b"], ["line", 276.8, 36, 276.8, 70, "r"], ["t", 151.4, 26, "57 mm", "b", 26]], "crop": [0, -14, 404, 144]}]}
  }
 }

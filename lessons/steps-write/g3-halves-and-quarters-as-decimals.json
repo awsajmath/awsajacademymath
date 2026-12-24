@@ -85,7 +85,29 @@
    "50 and 25 is 75.",
    "3/4 is 0.75."
   ],
-  "answer": "50/100 + 25/100 = 75/100, so 3/4 = 0.75."
+  "answer": "50/100 + 25/100 = 75/100, so 3/4 = 0.75.",
+  "pic": {
+   "fp": "vjtbu2",
+   "make": [
+    ["Take a hundred square. Color 1 half. This is 50 small squares: 50/100.", {"k": "sq100", "n": [50], "names": ["1 half"]}],
+    ["Color 1 fourth more. This is 25 small squares: 25/100.", {"k": "sq100", "n": [50], "names": ["1 half + 1 fourth"], "n2": 25}],
+    ["Now 3 fourths have color. How many small squares have color?", {"k": "sq100", "n": [50], "names": ["? hundredths"], "n2": 25}]
+   ],
+   "see": [
+    ["Look at the hundred square. Blue is 1 half: 50/100. Yellow is 1 fourth: 25/100.", {"k": "own", "marks": [["t", 222, 70, "50/100", "b", 22], ["t", 222, 116, "25/100", "o", 22]], "crop": [-4, -4, 270, 186]}],
+    ["Look at the full columns first. How many full columns have color?", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 89, "?", "r", 30]], "crop": [-4, -4, 270, 186]}],
+    ["7 full columns have color. Each column has 10 squares. 7 × 10 = ?", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 70, "7 columns", "r", 22], ["t", 222, 116, "? squares", "r", 22]], "crop": [-4, -4, 270, 186]}],
+    ["7 × 10 = 70. The full columns have 70 squares.", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 70, "7 columns", "r", 22], ["t", 222, 116, "70 squares", "r", 22]], "crop": [-4, -4, 270, 186]}],
+    ["Now look at the last yellow column. It is not full. How many squares have color?", {"k": "own", "marks": [["path", "M4 4H123V174H4Z", "r"], ["t", 222, 70, "70 squares", "r", 22], ["path", "M123 4H140V89H123Z", "g"], ["t", 222, 116, "? squares", "g", 22]], "crop": [-4, -4, 270, 186]}],
+    ["So add 70 and 5. Write the hundredths. Then write the decimal for 3/4.", {"k": "own", "marks": [["t", 222, 40, "70 + 5", "r", 22], ["t", 222, 92, "?/100", "r", 26], ["t", 222, 146, "3/4 = ?", "r", 26]], "crop": [-4, -4, 270, 186]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 270, 186], "marks": [["t", 222, 70, "1 half", "b", 22], ["t", 222, 116, "1 fourth", "o", 22]]},
+    {"k": "own", "marks": [["t", 222, 70, "50/100", "b", 22], ["t", 222, 116, "25/100", "o", 22]], "crop": [-4, -4, 270, 186]},
+    {"k": "own", "crop": [-4, -4, 270, 186], "marks": [["t", 222, 60, "50 + 25", "r", 24], ["t", 222, 116, "?/100", "r", 28]]},
+    [{"k": "own", "crop": [-4, -4, 270, 186], "h": 170, "marks": [["t", 222, 70, "50/100", "b", 22], ["t", 222, 116, "25/100", "o", 22]]}, {"k": "gk", "p": [["eq", "50/100 + 25/100 = {b:75/100}", 34], ["eq", "3/4 = {b:0.75}", 34]]}]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the decimal at each arrow, A, B and C.",
@@ -102,7 +124,26 @@
    "Then 0.75."
   ],
   "answer": "A = 0.25, B = 0.5 and C = 0.75.",
-  "note": "The arrows are only in the picture; their places are taken from the guide and key."
+  "note": "The arrows are only in the picture; their places are taken from the guide and key.",
+  "pic": {
+   "fp": "1vqlulr",
+   "make": [
+    ["Take a paper strip. It is 1 whole. It goes from 0 to 1.", {"k": "bar", "rows": [{"parts": [[1, "1 whole", "y"]]}]}],
+    ["Fold it in half. Open it. Write B on the fold.", {"k": "bar", "rows": [{"n": [2, 1, "1/2", "y"], "under": [[0, 0, "from 0 to B"]]}]}],
+    ["Fold it in half two times. Now there are 4 equal parts. Each part is 1/4.", {"k": "bar", "rows": [{"n": [2, 2, "1/2", "y"]}, {"n": [4, 1, "1/4", "y"]}]}],
+    ["Put the strip under the number line. The folds are at A, B and C.", {"k": "own", "marks": [["path", "M34 150H177V208H34Z", "o"], ["path", "M177 150H320V208H177Z", "o"], ["path", "M320 150H463V208H320Z", "o"], ["path", "M463 150H606V208H463Z", "o"], ["t", 105.5, 179, "1/4", "n", 22], ["t", 248.5, 179, "1/4", "n", 22], ["t", 391.5, 179, "1/4", "n", 22], ["t", 534.5, 179, "1/4", "n", 22]], "crop": [0, 0, 640, 216]}]
+   ],
+   "see": [
+    ["Look at the number line. It goes from 0 to 1. Look at arrows A, B and C.", {"k": "own", "crop": [0, 0, 640, 190]}],
+    ["Count the jumps from 0 to 1. How many equal parts are there?", {"k": "own", "marks": [["path", "M34.0 93Q62.6 128 91.2 93", "o"], ["path", "M91.2 93Q119.80000000000001 128 148.4 93", "o"], ["path", "M148.4 93Q177.0 128 205.6 93", "o"], ["path", "M205.6 93Q234.2 128 262.8 93", "o"], ["path", "M262.8 93Q291.40000000000003 128 320.0 93", "o"], ["path", "M320.0 93Q348.6 128 377.2 93", "o"], ["path", "M377.2 93Q405.8 128 434.4 93", "o"], ["path", "M434.4 93Q463.0 128 491.6 93", "o"], ["path", "M491.6 93Q520.2 128 548.8 93", "o"], ["path", "M548.8 93Q577.4 128 606.0 93", "o"]], "crop": [0, 0, 640, 190]}],
+    ["There are 10 equal parts. Each part is 1 tenth: 0.1.", {"k": "own", "marks": [["path", "M34.0 93Q62.6 128 91.2 93", "o"], ["t", 91.2, 134, "0.1", "o", 26]], "crop": [0, 0, 640, 190]}],
+    ["Look at B. It is halfway from 0 to 1. Count the tenths to B.", {"k": "own", "marks": [["path", "M34.0 93Q62.6 128 91.2 93", "o"], ["path", "M91.2 93Q119.80000000000001 128 148.4 93", "o"], ["path", "M148.4 93Q177.0 128 205.6 93", "o"], ["path", "M205.6 93Q234.2 128 262.8 93", "o"], ["path", "M262.8 93Q291.40000000000003 128 320.0 93", "o"], ["t", 320.0, 134, "?", "r", 32]], "crop": [0, 0, 640, 190]}],
+    ["Look at A. It is halfway from 0.2 to 0.3. This is halfway from 20 to 30 hundredths.", {"k": "own", "marks": [["t", 124.4, 130, "0.20", "b", 24], ["t", 229.6, 130, "0.30", "b", 24], ["t", 177, 164, "?", "r", 32], ["line", 177, 86, 177, 144, "r"]], "crop": [0, 0, 640, 190]}],
+    ["Look at C. It is halfway from 0.7 to 0.8. This is halfway from 70 to 80 hundredths.", {"k": "own", "marks": [["t", 410.4, 130, "0.70", "b", 24], ["t", 515.6, 130, "0.80", "b", 24], ["t", 463, 164, "?", "r", 32], ["line", 463, 86, 463, 146, "r"]], "crop": [0, 0, 640, 190]}],
+    ["So write the decimals for A, B and C.", {"k": "own", "marks": [["t", 177, 134, "?", "r", 32], ["t", 320, 134, "?", "r", 32], ["t", 463, 134, "?", "r", 32]], "crop": [0, 0, 640, 190]}]
+   ]
+  },
+  "fill": ["0.25", "0.5", "0.75"]
  },
  "wedo-1": {
   "goal": "We decide: is Jaber right that 1/4 = 0.4?",
@@ -210,13 +251,14 @@
    "50 and 25 is 75.",
    "3/4 is 0.75."
   ],
-  "answer": "3/4 = 1/2 + 1/4 = 50/100 + 25/100 = 75/100 = 0.75."
+  "answer": "3/4 = 1/2 + 1/4 = 50/100 + 25/100 = 75/100 = 0.75.",
+  "keep": [0, 2, 3, {"k": "gk", "p": [["grid", 10, 10, {"f": [[0, 0, "o"], [0, 1, "o"], [0, 2, "o"], [0, 3, "o"], [0, 4, "o"], [0, 5, "o"], [0, 6, "o"], [0, 7, "o"], [0, 8, "o"], [0, 9, "o"], [1, 0, "o"], [1, 1, "o"], [1, 2, "o"], [1, 3, "o"], [1, 4, "o"], [1, 5, "o"], [1, 6, "o"], [1, 7, "o"], [1, 8, "o"], [1, 9, "o"], [2, 0, "o"], [2, 1, "o"], [2, 2, "o"], [2, 3, "o"], [2, 4, "o"], [2, 5, "o"], [2, 6, "o"], [2, 7, "o"], [2, 8, "o"], [2, 9, "o"], [3, 0, "o"], [3, 1, "o"], [3, 2, "o"], [3, 3, "o"], [3, 4, "o"], [3, 5, "o"], [3, 6, "o"], [3, 7, "o"], [3, 8, "o"], [3, 9, "o"], [4, 0, "o"], [4, 1, "o"], [4, 2, "o"], [4, 3, "o"], [4, 4, "o"], [4, 5, "o"], [4, 6, "o"], [4, 7, "o"], [4, 8, "o"], [4, 9, "o"], [5, 0, "g"], [5, 1, "g"], [5, 2, "g"], [5, 3, "g"], [5, 4, "g"], [6, 0, "g"], [6, 1, "g"], [6, 2, "g"], [6, 3, "g"], [6, 4, "g"], [7, 0, "g"], [7, 1, "g"], [7, 2, "g"], [7, 3, "g"], [7, 4, "g"], [8, 0, "g"], [8, 1, "g"], [8, 2, "g"], [8, 3, "g"], [8, 4, "g"], [9, 0, "g"], [9, 1, "g"], [9, 2, "g"], [9, 3, "g"], [9, 4, "g"]]}], ["eq", "50/100 + 25/100 = {b:75/100} = {b:0.75}", 36]]}]
  },
  "exit-0": {
   "goal": "We find: 1/2, 1/4 and 3/4 as decimals.",
   "steps": [
-   "Use a hundred square: 100 small squares.",
-   "1/2 is 50 squares. 1/4 is 25 squares.",
+   "1/2 is half of the 100 squares: 50 squares.",
+   "1/4: split 100 squares into 4 equal parts. Each part is 25 squares.",
    "3/4 is 3 groups of 25 squares.",
    "So 1/2 = 0.5, 1/4 = 0.25 and 3/4 = 0.75."
   ],
@@ -227,14 +269,15 @@
    "3/4 is 0.75."
   ],
   "answer": "1/2 = 0.5, 1/4 = 0.25 and 3/4 = 0.75.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 0, "names": ["100 small squares"]}, {"k": "sq100", "n": [50, 25], "names": ["1/2", "1/4"]}, [{"k": "sq100", "n": 75, "names": ["3/4"]}, {"k": "gk", "p": [["eq", "25 + 25 + 25 = 75", 36]]}], {"k": "sq100", "n": [50, 25, 75], "names": ["1/2 = 0.5", "1/4 = 0.25", "3/4 = 0.75"]}]
  },
  "exit-1": {
   "goal": "We find: 0.25 as a fraction.",
   "steps": [
-   "0.25 is 2 tenths and 5 hundredths: 25 hundredths.",
-   "Split 100 squares into 4 equal parts: 25 squares each.",
-   "25 squares is 1 of the 4 parts.",
+   "Shade 0.25 on a hundred square: 2 columns and 5 small squares.",
+   "Count the shaded squares: 10, 20, then 5 more. That is 25 squares.",
+   "4 equal parts of 25 make 100 squares. 25 squares is 1 of the 4 parts.",
    "So 0.25 = 25/100 = 1/4."
   ],
   "why": "25 hundredths is 1 of 4 equal parts of 100.",
@@ -243,7 +286,8 @@
    "25 hundredths is 1/4."
   ],
   "answer": "0.25 = 25/100 = 1/4.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [[{"k": "sq100", "n": 25}, {"k": "gk", "p": [["eq", "25 hundredths", 36]]}], [{"k": "sq100", "n": 25}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25", "w"], [25, "25", "w"], [25, "25", "w"], [25, "25", "w"]], "top": "100 squares"}]}], [{"k": "sq100", "n": 25}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25", "o"], [25, "25", "w"], [25, "25", "w"], [25, "25", "w"]], "top": "100 squares"}]}], [{"k": "sq100", "n": 25}, {"k": "eq", "rows": ["0.25 = 25/100 = 1/4"], "size": 36}]]
  },
  "youdo-4": {
   "goal": "We decide: which are equal to 1/2?",
@@ -260,7 +304,8 @@
    "1 half is 50 hundredths."
   ],
   "answer": "0.5, 50/100 and 5/10 are equal to 1/2.",
-  "note": "The card's choice list runs together in the lesson text (\"0.50.250100 510 0.12\"); read with the guide and key as 0.5, 0.2, 50/100, 5/10, 0.12."
+  "note": "The card's choice list runs together in the lesson text (\"0.50.250100 510 0.12\"); read with the guide and key as 0.5, 0.2, 50/100, 5/10, 0.12.",
+  "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", [["0.5", "now"], ["0.2", "dim"], ["50/100", "now"], ["5/10", "now"], ["0.12", "dim"]], {}]]}, {"k": "sq100", "n": [50, 50, 50], "names": ["0.5", "50/100", "5/10"]}]]
  },
  "youdo-5": {
   "goal": "We decide: is each one true or false?",
@@ -292,7 +337,8 @@
    "1/4 is QR 0.25.",
    "QR 0.75 is left."
   ],
-  "answer": "Omar spends QR 0.25, and QR 0.75 is left."
+  "answer": "Omar spends QR 0.25, and QR 0.75 is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "r"]], "top": "QR 1"}]}, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [25, "25 dh", "w"], [25, "25 dh", "w"], [25, "25 dh", "w"]], "top": "QR 1 = 100 dh"}]}, {"k": "bar", "rows": [{"parts": [[25, "spent", "r"], [75, "left: ?", "y", "d"]], "top": "QR 1 = 100 dh"}]}, {"k": "bar", "rows": [{"parts": [[25, "QR 0.25", "r"], [75, "left: QR 0.75", "g"]], "top": "QR 1"}]}]
  },
  "warm-0": {
   "goal": "We find: 7 × 6 = ?",

@@ -4,10 +4,10 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "number_line",
   "paper_to_fold",
   "thermometer",
-  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
@@ -15,6 +15,26 @@
   "plates"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 8 counters on a ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "Check 6",
+    "4 · ★★★",
+    "You Do (slide 22)",
+    "You Do (slide 24)"
+   ]
+  },
   {
    "id": "number_line",
    "item": "Number line",
@@ -32,23 +52,23 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 13)",
     "We Do (slide 14)",
     "1 · ★",
-    "... 12 more"
+    "2 · ★",
+    "... 10 more"
    ]
   },
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "2 pieces per student (22 for the class with the teacher set)",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cut 2 red paper strips: 18 and 24 long on a number line.",
+   "example": "Lay a paper strip number line 0 to 20 beside the thermometer.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -85,23 +105,6 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 8 counters on a ten frame.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 4",
-    "Check 6"
-   ]
-  },
-  {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
    "amount": "5 rods per student (55 for the class with the teacher set)",
@@ -111,25 +114,27 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 25 and 18 with tens rods and cubes.",
+   "example": "Put out 5 ten rods.",
    "sources": [
     "Warm-up 3",
+    "Check 5",
     "Check 7"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "15 units per student (165 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 25 and 18 with tens rods and cubes.",
+   "example": "Build 18 with ten rods and cubes.",
    "sources": [
     "Warm-up 3",
+    "Check 5",
     "Check 7"
    ]
   },
@@ -145,8 +150,7 @@
    "used_in": "warm-up or check only",
    "example": "Put 14 cubes in a line.",
    "sources": [
-    "Warm-up 2",
-    "Check 5"
+    "Warm-up 2"
    ]
   },
   {

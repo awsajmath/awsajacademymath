@@ -30,7 +30,17 @@
    "It is a pentagon."
   ],
   "answer": "It has 5 sides, so it is a pentagon.",
-  "note": "Answer key is blank; answer (5 sides, pentagon) taken from the guide."
+  "note": "Answer key is blank; answer (5 sides, pentagon) taken from the guide.",
+  "keep": [{"k": "own", "marks": [["dot", 31.1, 18, "g"]]}, {"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["dot", 31.1, 18, "g"], ["t", 97.76, 43.35, "1", "n", 34], ["t", 160.52, 82.57499999999999, "2", "n", 34], ["t", 129.16, 129.14999999999998, "3", "n", 34]]}, {"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["line", 83.4, 161.8, 18, 103, "r"], ["line", 18, 103, 31.1, 18, "r"], ["dot", 31.1, 18, "g"], ["t", 97.76, 43.35, "1", "n", 34], ["t", 160.52, 82.57499999999999, "2", "n", 34], ["t", 129.16, 129.14999999999998, "3", "n", 34], ["t", 61.160000000000004, 121.80000000000001, "4", "n", 34], ["t", 40.24, 67.875, "5", "n", 34]]}, {"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["line", 83.4, 161.8, 18, 103, "r"], ["line", 18, 103, 31.1, 18, "r"], ["dot", 31.1, 18, "g"], ["t", 97.76, 43.35, "1", "n", 34], ["t", 160.52, 82.57499999999999, "2", "n", 34], ["t", 129.16, 129.14999999999998, "3", "n", 34], ["t", 61.160000000000004, 121.80000000000001, "4", "n", 34], ["t", 40.24, 67.875, "5", "n", 34]]}, {"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["line", 83.4, 161.8, 18, 103, "r"], ["line", 18, 103, 31.1, 18, "r"], ["dot", 31.1, 18, "g"], ["t", 97.76, 43.35, "1", "n", 34], ["t", 160.52, 82.57499999999999, "2", "n", 34], ["t", 129.16, 129.14999999999998, "3", "n", 34], ["t", 61.160000000000004, 121.80000000000001, "4", "n", 34], ["t", 40.24, 67.875, "5", "n", 34]]}],
+  "pic": {"fp": "5rqo8n", "make": [
+    ["Put 1 straw on 1 side of the shape.", {"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"]], "h": 280}],
+    ["Put 1 straw on each side. Go all the way around.", {"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["line", 83.4, 161.8, 18, 103, "r"], ["line", 18, 103, 31.1, 18, "r"]], "h": 280}],
+    ["Put 1 counter on each straw. Count the counters.", {"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["line", 83.4, 161.8, 18, 103, "r"], ["line", 18, 103, 31.1, 18, "r"], ["dot", 96.5, 27.8, "b"], ["dot", 174.9, 80.1, "b"], ["dot", 135.7, 142.2, "b"], ["dot", 50.7, 132.4, "b"], ["dot", 24.6, 60.5, "b"], ["t", 96.5, 44.2, "1", "n", 28], ["t", 153.7, 82.4, "2", "n", 28], ["t", 125.1, 127.7, "3", "n", 28], ["t", 63.1, 120.6, "4", "n", 28], ["t", 47, 72, "?", "n", 28]], "h": 280}]], "see": [
+    ["How many sides does the shape have?", {"k": "own", "h": 300}],
+    ["Put a dot at 1 corner. Start here.", {"k": "own", "marks": [["dot", 31.1, 18, "g"]], "h": 300}],
+    ["Mark each side as you count: 1, 2, 3.", {"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["dot", 31.1, 18, "g"], ["t", 96.5, 44.2, "1", "n", 28], ["t", 153.7, 82.4, "2", "n", 28], ["t", 125.1, 127.7, "3", "n", 28]], "h": 300}],
+    ["Keep going. Stop at the dot. What is the last number?", {"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["line", 83.4, 161.8, 18, 103, "r"], ["line", 18, 103, 31.1, 18, "r"], ["dot", 31.1, 18, "g"], ["t", 96.5, 44.2, "1", "n", 28], ["t", 153.7, 82.4, "2", "n", 28], ["t", 125.1, 127.7, "3", "n", 28], ["t", 63.1, 120.6, "4", "n", 28], ["t", 47, 72, "?", "n", 28]], "h": 300}],
+    ["So write how many sides. Then write the name.", [{"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["line", 83.4, 161.8, 18, 103, "r"], ["line", 18, 103, 31.1, 18, "r"], ["dot", 31.1, 18, "g"]], "h": 230}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["?", "?"]]}]]]}
  },
  "exit-1": {
   "goal": "We decide: is Khadija right that it is a square?",
@@ -53,12 +63,12 @@
  "ido-0": {
   "goal": "We find: the number of sides of each shape.",
   "steps": [
-   "Put a finger on a corner. Trace and count each side.",
+   "Start at the dot. Trace and count each side.",
    "Square: 4 sides.",
    "Pentagon: 5 sides.",
    "Triangle: 3 sides.",
    "Hexagon: 6 sides.",
-   "So square 4, pentagon 5, triangle 3, hexagon 6 sides."
+   "So square 4, pentagon 5, triangle 3. A hexagon has 6 sides."
   ],
   "why": "We counted each straight side once, and 6 sides names the hexagon.",
   "say": [
@@ -67,7 +77,38 @@
    "Square 4, pentagon 5,",
    "triangle 3, hexagon 6."
   ],
-  "answer": "Square 4, pentagon 5, triangle 3 and hexagon 6: a hexagon has 6 sides."
+  "answer": "Square 4, pentagon 5, triangle 3 and hexagon 6: a hexagon has 6 sides.",
+  "pic": {
+   "fp": "1gxz63x",
+   "make": [
+    ["Make the square with straws. 1 straw is 1 side.", {"k": "own", "marks": [["fill", -4, -4, 608, 204, "w"], ["path", "M25.8 8.0L124.2 8.0", "o"], ["path", "M135.0 18.8L135.0 117.2", "b"], ["path", "M124.2 128.0L25.8 128.0", "g"], ["path", "M15.0 117.2L15.0 18.8", "p"]], "crop": [-20, -20, 190, 170]}],
+    ["Put a counter on each straw. Count: 1, 2, ...", {"k": "own", "marks": [["fill", -4, -4, 608, 204, "w"], ["path", "M25.8 8.0L124.2 8.0", "o"], ["path", "M135.0 18.8L135.0 117.2", "b"], ["path", "M124.2 128.0L25.8 128.0", "g"], ["path", "M15.0 117.2L15.0 18.8", "p"], ["dot", 75.0, 8.0, "r"], ["t", 75.0, -7.0, "1", "r", 26], ["dot", 135.0, 68.0, "r"], ["t", 150.0, 68.0, "2", "r", 26]], "crop": [-20, -20, 190, 170]}],
+    ["Make the other 3 shapes with straws. Count the straws.", {"k": "own", "marks": [["fill", -4, -4, 608, 204, "w"], ["path", "M230.4 14.8L279.6 50.6", "o"], ["path", "M282.9 60.9L264.2 118.7", "b"], ["path", "M255.4 125.1L194.6 125.1", "g"], ["path", "M185.8 118.7L167.1 60.9", "p"], ["path", "M170.4 50.6L219.6 14.8", "p"], ["path", "M380.4 25.4L429.6 110.6", "o"], ["path", "M424.2 120.0L325.8 120.0", "b"], ["path", "M320.4 110.6L369.6 25.4", "g"], ["path", "M500.4 16.0L549.6 16.0", "o"], ["path", "M557.7 20.7L582.3 63.3", "b"], ["path", "M582.3 72.7L557.7 115.3", "g"], ["path", "M549.6 120.0L500.4 120.0", "p"], ["path", "M492.3 115.3L467.7 72.7", "o"], ["path", "M467.7 63.3L492.3 20.7", "b"]], "crop": [150, -6, 450, 146]}]
+   ],
+   "see": [
+    ["Look at the 4 shapes. Point to each one.", {"k": "own"}],
+    ["Square: start at the dot. Trace each side and count.", {"k": "own", "marks": [["line", 15.0, 8.0, 135.0, 8.0, "r"], ["line", 135.0, 8.0, 135.0, 128.0, "r"], ["t", 75.0, -8.0, "1", "r", 28], ["t", 151.0, 68.0, "2", "r", 28], ["dot", 15.0, 8.0, "n"]], "crop": [-14, -24, 628, 226]}],
+    ["Pentagon: start at the dot. Trace each side and count.", {"k": "own", "marks": [["line", 225.0, 10.9, 285.0, 54.5, "r"], ["line", 285.0, 54.5, 262.1, 125.1, "r"], ["t", 264.4, 19.8, "1", "r", 28], ["t", 288.8, 94.7, "2", "r", 28], ["dot", 225.0, 10.9, "n"]], "crop": [-14, -24, 628, 226]}],
+    ["Do the same for the triangle and the hexagon.", {"k": "own", "marks": [["line", 375.0, 16.0, 435.0, 120.0, "r"], ["t", 418.9, 60.0, "1", "r", 28], ["dot", 375.0, 16.0, "n"], ["line", 495.0, 16.0, 555.0, 16.0, "r"], ["t", 525.0, 0.0, "1", "r", 28], ["dot", 495.0, 16.0, "n"]], "crop": [-14, -24, 628, 226]}],
+    ["So write each number in its box. Then finish the sentence.", [{"k": "own", "marks": [["ring", 49, 135, 52, 52], ["ring", 199, 135, 52, 52], ["ring", 349, 135, 52, 52], ["ring", 499, 135, 52, 52]]}, {"k": "eq", "rows": ["A _ has _ sides."], "size": 34}]]
+   ],
+   "w": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    4
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 15, 8, "n"], ["dot", 225, 10.9, "n"], ["dot", 375, 16, "n"], ["dot", 495, 16, "n"]], "crop": [-14, -24, 628, 226]},
+    {"k": "own", "marks": [["line", 15, 8, 135, 8, "r"], ["t", 75.0, 26.0, "1", "r", 24], ["line", 135, 8, 135, 128, "r"], ["t", 117.0, 68.0, "2", "r", 24], ["line", 135, 128, 15, 128, "r"], ["t", 75.0, 110.0, "3", "r", 24], ["line", 15, 128, 15, 8, "r"], ["t", 33.0, 68.0, "4", "r", 24], ["dot", 15, 8, "n"], ["t", 75, 161, "4", "b", 30]], "crop": [-14, -24, 628, 226]},
+    {"k": "own", "marks": [["line", 225, 10.9, 285, 54.5, "r"], ["t", 244.4, 47.3, "1", "r", 24], ["line", 285, 54.5, 262.1, 125.1, "r"], ["t", 256.4, 84.2, "2", "r", 24], ["line", 262.1, 125.1, 187.9, 125.1, "r"], ["t", 225.0, 107.1, "3", "r", 24], ["line", 187.9, 125.1, 165, 54.5, "r"], ["t", 193.6, 84.2, "4", "r", 24], ["line", 165, 54.5, 225, 10.9, "r"], ["t", 205.6, 47.3, "5", "r", 24], ["dot", 225, 10.9, "n"], ["t", 75, 161, "4", "b", 30], ["t", 225, 161, "5", "b", 30]], "crop": [-14, -24, 628, 226]},
+    {"k": "own", "marks": [["line", 375, 16, 435, 120, "r"], ["t", 389.4, 77.0, "1", "r", 24], ["line", 435, 120, 315, 120, "r"], ["t", 375.0, 102.0, "2", "r", 24], ["line", 315, 120, 375, 16, "r"], ["t", 360.6, 77.0, "3", "r", 24], ["dot", 375, 16, "n"], ["t", 75, 161, "4", "b", 30], ["t", 225, 161, "5", "b", 30], ["t", 375, 161, "3", "b", 30]], "crop": [-14, -24, 628, 226]},
+    {"k": "own", "marks": [["line", 495, 16, 555, 16, "r"], ["t", 525.0, 34.0, "1", "r", 24], ["line", 555, 16, 585, 68, "r"], ["t", 554.4, 51.0, "2", "r", 24], ["line", 585, 68, 555, 120, "r"], ["t", 554.4, 85.0, "3", "r", 24], ["line", 555, 120, 495, 120, "r"], ["t", 525.0, 102.0, "4", "r", 24], ["line", 495, 120, 465, 68, "r"], ["t", 495.6, 85.0, "5", "r", 24], ["line", 465, 68, 495, 16, "r"], ["t", 495.6, 51.0, "6", "r", 24], ["dot", 495, 16, "n"], ["t", 75, 161, "4", "b", 30], ["t", 225, 161, "5", "b", 30], ["t", 375, 161, "3", "b", 30], ["t", 525, 161, "6", "b", 30]], "crop": [-14, -24, 628, 226]},
+    [{"k": "own", "marks": [["t", 75, 161, "4", "b", 30], ["t", 225, 161, "5", "b", 30], ["t", 375, 161, "3", "b", 30], ["t", 525, 161, "6", "b", 30]], "crop": [-14, -24, 628, 226]}, {"k": "gk", "p": [["eq", "A {b:hexagon} has {b:6} sides.", 34]]}]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: how many sides this shape has.",
@@ -109,7 +150,7 @@
   "steps": [
    "Put a dot at one corner.",
    "Mark each side as you count.",
-   "Go all the way round the edge.",
+   "Go all the way around the edge.",
    "Stop when you get back to the dot.",
    "Count the marks: 12.",
    "So this shape has 12 sides."
@@ -179,33 +220,75 @@
   "goal": "We find: the number of sides and the name.",
   "steps": [
    "Put a dot at one corner.",
-   "Mark and count each side: 4.",
-   "The 4 sides are the same length.",
-   "Turned, it is still a square.",
-   "So a square has 4 sides."
+   "Trace each side. Count until you are back at the dot.",
+   "The sides are the same length. The corners are square corners.",
+   "So it has 4 sides. A square has 4 sides."
   ],
-  "why": "It has 4 equal straight sides, so it is a square, even when turned.",
+  "why": "A turned square is still a square. It has 4 equal sides and square corners.",
   "say": [
-   "Turned, a square",
-   "is still a square.",
+   "I count each side once.",
+   "Turned, a square is still a square.",
    "A square has 4 sides."
   ],
-  "answer": "A square has 4 sides."
+  "answer": "A square has 4 sides.",
+  "pic": {
+   "fp": "w66emo",
+   "make": [
+    ["Make the shape with straws. 1 straw is 1 side.", {"k": "own", "marks": [["fill", -10, -10, 220, 220, "w"], ["path", "M105.2 25.2L170.8 90.8", "o"], ["path", "M170.8 105.2L105.2 170.8", "b"], ["path", "M90.8 170.8L25.2 105.2", "g"], ["path", "M25.2 90.8L90.8 25.2", "p"]], "crop": [-24, -24, 244, 244]}],
+    ["Put a counter on each straw. Count: 1, 2, ...", {"k": "own", "marks": [["fill", -10, -10, 220, 220, "w"], ["path", "M105.2 25.2L170.8 90.8", "o"], ["path", "M170.8 105.2L105.2 170.8", "b"], ["path", "M90.8 170.8L25.2 105.2", "g"], ["path", "M25.2 90.8L90.8 25.2", "p"], ["dot", 138.0, 58.0, "r"], ["t", 150.0, 46.0, "1", "r", 26], ["dot", 138.0, 138.0, "r"], ["t", 150.0, 150.0, "2", "r", 26]], "crop": [-24, -24, 244, 244]}],
+    ["Go all the way around. How many straws did you use?", [{"k": "own", "marks": [["fill", -10, -10, 220, 220, "w"], ["path", "M105.2 25.2L170.8 90.8", "o"], ["path", "M170.8 105.2L105.2 170.8", "b"], ["path", "M90.8 170.8L25.2 105.2", "g"], ["path", "M25.2 90.8L90.8 25.2", "p"], ["dot", 138.0, 58.0, "r"], ["t", 150.0, 46.0, "1", "r", 26], ["dot", 138.0, 138.0, "r"], ["t", 150.0, 150.0, "2", "r", 26]], "crop": [-24, -24, 244, 244], "h": 300}, {"k": "eq", "rows": ["? straws"], "size": 34}]]
+   ],
+   "see": [
+    ["Look at the shape. Put a dot at one corner.", {"k": "own", "marks": [["dot", 98.0, 18.0, "n"]], "crop": [-24, -24, 244, 244]}],
+    ["Trace from the dot. Count each side: 1, 2, ...", {"k": "own", "marks": [["line", 98.0, 18.0, 178.0, 98.0, "r"], ["line", 178.0, 98.0, 98.0, 178.0, "r"], ["t", 150.0, 46.0, "1", "r", 28], ["t", 150.0, 150.0, "2", "r", 28], ["dot", 98.0, 18.0, "n"]], "crop": [-24, -24, 244, 244]}],
+    ["Keep going around. Stop at the dot.", {"k": "own", "marks": [["line", 98.0, 18.0, 178.0, 98.0, "r"], ["line", 178.0, 98.0, 98.0, 178.0, "r"], ["t", 150.0, 46.0, "1", "r", 28], ["t", 150.0, 150.0, "2", "r", 28], ["dot", 98.0, 18.0, "n"], ["ring", 83.0, 3.0, 30, 30]], "crop": [-24, -24, 244, 244]}],
+    ["Turn the page a little. Which of these shapes is it?", [{"k": "own", "crop": [-24, -24, 244, 244], "h": 190}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "triangle", "z": 96}], ["sh", "square", {"lab": "square", "z": 96}], ["sh", "pentagon", {"lab": "pentagon", "z": 96}], ["sh", "hexagon", {"lab": "hexagon", "z": 96}]]]}]],
+    ["So write the name. Then write how many sides.", [{"k": "own", "crop": [-24, -24, 244, 244], "h": 230}, {"k": "eq", "rows": ["A _ has _ sides."], "size": 34}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 98.0, 18.0, "n"]], "crop": [-24, -24, 244, 244]},
+    {"k": "own", "marks": [["line", 98.0, 18.0, 178.0, 98.0, "r"], ["line", 178.0, 98.0, 98.0, 178.0, "r"], ["t", 150.0, 46.0, "1", "r", 28], ["t", 150.0, 150.0, "2", "r", 28], ["dot", 98.0, 18.0, "n"]], "crop": [-24, -24, 244, 244]},
+    [{"k": "own", "crop": [-24, -24, 244, 244], "h": 190}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "triangle", "z": 96}], ["sh", "square", {"lab": "square", "z": 96}], ["sh", "pentagon", {"lab": "pentagon", "z": 96}], ["sh", "hexagon", {"lab": "hexagon", "z": 96}]]]}],
+    [{"k": "own", "marks": [["line", 98, 18, 178, 98, "r"], ["t", 152.1, 43.9, "1", "r", 28], ["line", 178, 98, 98, 178, "r"], ["t", 152.1, 152.1, "2", "r", 28], ["line", 98, 178, 18, 98, "r"], ["t", 43.9, 152.1, "3", "r", 28], ["line", 18, 98, 98, 18, "r"], ["t", 43.9, 43.9, "4", "r", 28], ["dot", 98, 18, "n"]], "crop": [-24, -24, 244, 244], "h": 250}, {"k": "gk", "p": [["eq", "A {b:square} has {b:4} sides.", 34]]}]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the number of sides and the name.",
   "steps": [
    "Put a dot at the start corner.",
-   "Mark and count each side: 6.",
-   "6 sides is a hexagon.",
-   "So a hexagon has 6 sides."
+   "Trace each side. Count until you are back at the dot.",
+   "Use the number to find the name.",
+   "So it has 6 sides. A hexagon has 6 sides."
   ],
-  "why": "It has 6 straight sides, and 6 sides is a hexagon.",
+  "why": "The number of sides tells the name. 6 sides is a hexagon.",
   "say": [
    "I mark each side as I count.",
+   "6 sides is a hexagon.",
    "A hexagon has 6 sides."
   ],
-  "answer": "A hexagon has 6 sides."
+  "answer": "A hexagon has 6 sides.",
+  "pic": {
+   "fp": "w66emo",
+   "make": [
+    ["Make the shape with straws. 1 straw is 1 side.", {"k": "own", "marks": [["fill", -10, -10, 210, 230, "w"], ["path", "M98.2 21.8L158.6 56.7", "o"], ["path", "M165.2 68.2L165.2 137.9", "b"], ["path", "M158.6 149.3L98.2 184.2", "g"], ["path", "M85.0 184.2L24.6 149.3", "p"], ["path", "M18.0 137.8L18.0 68.1", "o"], ["path", "M24.6 56.7L85.0 21.8", "b"]], "crop": [-24, -24, 231, 254]}],
+    ["Put a counter on each straw. Count: 1, 2, ...", {"k": "own", "marks": [["fill", -10, -10, 210, 230, "w"], ["path", "M98.2 21.8L158.6 56.7", "o"], ["path", "M165.2 68.2L165.2 137.9", "b"], ["path", "M158.6 149.3L98.2 184.2", "g"], ["path", "M85.0 184.2L24.6 149.3", "p"], ["path", "M18.0 137.8L18.0 68.1", "o"], ["path", "M24.6 56.7L85.0 21.8", "b"], ["dot", 128.4, 39.2, "r"], ["t", 136.9, 24.5, "1", "r", 26], ["dot", 165.2, 103.0, "r"], ["t", 182.2, 103.0, "2", "r", 26]], "crop": [-24, -24, 231, 254]}],
+    ["Go all the way around. How many straws did you use?", [{"k": "own", "marks": [["fill", -10, -10, 210, 230, "w"], ["path", "M98.2 21.8L158.6 56.7", "o"], ["path", "M165.2 68.2L165.2 137.9", "b"], ["path", "M158.6 149.3L98.2 184.2", "g"], ["path", "M85.0 184.2L24.6 149.3", "p"], ["path", "M18.0 137.8L18.0 68.1", "o"], ["path", "M24.6 56.7L85.0 21.8", "b"], ["dot", 128.4, 39.2, "r"], ["t", 136.9, 24.5, "1", "r", 26], ["dot", 165.2, 103.0, "r"], ["t", 182.2, 103.0, "2", "r", 26]], "crop": [-24, -24, 231, 254], "h": 300}, {"k": "eq", "rows": ["? straws"], "size": 34}]]
+   ],
+   "see": [
+    ["Look at the shape. Put a dot at one corner.", {"k": "own", "marks": [["dot", 91.6, 18.0, "n"]], "crop": [-24, -24, 231, 254]}],
+    ["Trace from the dot. Count each side: 1, 2, ...", {"k": "own", "marks": [["line", 91.6, 18.0, 165.2, 60.5, "r"], ["line", 165.2, 60.5, 165.2, 145.5, "r"], ["t", 136.9, 24.5, "1", "r", 28], ["t", 182.2, 103.0, "2", "r", 28], ["dot", 91.6, 18.0, "n"]], "crop": [-24, -24, 231, 254]}],
+    ["Keep going around. Stop at the dot.", {"k": "own", "marks": [["line", 91.6, 18.0, 165.2, 60.5, "r"], ["line", 165.2, 60.5, 165.2, 145.5, "r"], ["t", 136.9, 24.5, "1", "r", 28], ["t", 182.2, 103.0, "2", "r", 28], ["dot", 91.6, 18.0, "n"], ["ring", 76.6, 3.0, 30, 30]], "crop": [-24, -24, 231, 254]}],
+    ["Look at these names. Which shape has the same number of sides?", [{"k": "own", "crop": [-24, -24, 231, 254], "h": 190}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "triangle", "z": 96}], ["sh", "square", {"lab": "square", "z": 96}], ["sh", "pentagon", {"lab": "pentagon", "z": 96}], ["sh", "hexagon", {"lab": "hexagon", "z": 96}]]]}]],
+    ["So write the name. Then write how many sides.", [{"k": "own", "crop": [-24, -24, 231, 254], "h": 230}, {"k": "eq", "rows": ["A _ has _ sides."], "size": 34}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 91.6, 18.0, "n"]], "crop": [-24, -24, 231, 254]},
+    {"k": "own", "marks": [["line", 91.6, 18.0, 165.2, 60.5, "r"], ["line", 165.2, 60.5, 165.2, 145.5, "r"], ["t", 136.9, 24.5, "1", "r", 28], ["t", 182.2, 103.0, "2", "r", 28], ["dot", 91.6, 18.0, "n"]], "crop": [-24, -24, 231, 254]},
+    [{"k": "own", "crop": [-24, -24, 231, 254], "h": 190}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "triangle", "z": 96}], ["sh", "square", {"lab": "square", "z": 96}], ["sh", "pentagon", {"lab": "pentagon", "z": 96}], ["sh", "hexagon", {"lab": "hexagon", "z": 96}]]]}],
+    [{"k": "own", "marks": [["line", 91.6, 18, 165.2, 60.5, "r"], ["t", 138.4, 21.9, "1", "r", 28], ["line", 165.2, 60.5, 165.2, 145.5, "r"], ["t", 185.2, 103.0, "2", "r", 28], ["line", 165.2, 145.5, 91.6, 188, "r"], ["t", 138.4, 184.1, "3", "r", 28], ["line", 91.6, 188, 18, 145.5, "r"], ["t", 44.8, 184.1, "4", "r", 28], ["line", 18, 145.5, 18, 60.5, "r"], ["t", -2.0, 103.0, "5", "r", 28], ["line", 18, 60.5, 91.6, 18, "r"], ["t", 44.8, 21.9, "6", "r", 28], ["dot", 91.6, 18, "n"]], "crop": [-24, -24, 231, 254], "h": 250}, {"k": "gk", "p": [["eq", "A {b:hexagon} has {b:6} sides.", 34]]}]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We decide: is Amal right that it is a triangle?",
@@ -262,38 +345,73 @@
  "youdo-6": {
   "goal": "We find: the order of the letters, fewest sides first.",
   "steps": [
-   "Count the sides of each shape. Write each number.",
-   "A 6, B 5, C 8, D 3.",
-   "D has the fewest: 3.",
-   "Then B 5, then A 6, then C 8.",
+   "Count the sides of each shape.",
+   "A has 6, B has 5, C has 8 and D has 3.",
+   "Put the numbers in order: 3, 5, 6, 8.",
    "So the order is D, B, A, C."
   ],
-  "why": "3, 5, 6, 8 goes from fewest to most sides: D, B, A, C.",
+  "why": "3 is the fewest and 8 is the most. The letters follow the numbers.",
   "say": [
-   "I count the sides, then I order.",
-   "A 6, B 5,",
-   "C 8, D 3.",
-   "Order: D, B, A, C."
+   "I count the sides of each shape.",
+   "Then I order the numbers.",
+   "The order is D, B, A, C."
   ],
-  "answer": "A has 6, B 5, C 8 and D 3 sides, so the order is D, B, A, C."
+  "answer": "D (3), B (5), A (6), C (8).",
+  "pic": {
+   "fp": "zhbinl",
+   "make": [
+    ["Trace shape A. Take 1 cube for each side.", [{"k": "own", "marks": [["line", 63.0, 88.0, 113.0, 88.0, "r"], ["line", 113.0, 88.0, 113.0, 138.0, "r"], ["t", 88.0, 76.0, "1", "r", 24], ["t", 125.0, 113.0, "2", "r", 24], ["dot", 63.0, 88.0, "n"]], "h": 200, "crop": [-14, 0, 150, 144]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [4, "?", "w", "d"]]}]}]],
+    ["Make a cube train for each shape: A, B, C and D.", [{"k": "own", "h": 210}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "B", "parts": [[8, "?", "w", "d"]]}, {"lab": "C", "parts": [[8, "?", "w", "d"]]}, {"lab": "D", "parts": [[8, "?", "w", "d"]]}]}]],
+    ["Line up your trains. Find the shortest one first.", "="]
+   ],
+   "see": [
+    ["Look at shapes A, B, C and D.", {"k": "own"}],
+    ["Count the sides of A. Do not miss the short sides.", {"k": "own", "marks": [["line", 63.0, 88.0, 113.0, 88.0, "r"], ["line", 113.0, 88.0, 113.0, 138.0, "r"], ["t", 88.0, 77.0, "1", "r", 22], ["t", 124.0, 113.0, "2", "r", 22], ["dot", 63.0, 88.0, "n"]], "crop": [-14, 0, 532, 206]}],
+    ["Count the sides of B, C and D the same way.", {"k": "own", "marks": [["line", 189.0, 40.4, 239.0, 76.8, "r"], ["t", 220.5, 49.7, "1", "r", 22], ["dot", 189.0, 40.4, "n"], ["line", 365.0, 67.3, 365.0, 108.7, "r"], ["t", 376.0, 88.0, "1", "r", 22], ["dot", 365.0, 67.3, "n"], ["line", 441.0, 44.7, 491.0, 131.3, "r"], ["t", 477.3, 81.5, "1", "r", 22], ["dot", 441.0, 44.7, "n"]], "crop": [-14, 0, 532, 206]}],
+    ["Write each number in its box. Look for the smallest number.", {"k": "own", "marks": [["ring", 37, 145, 52, 52], ["ring", 163, 145, 52, 52], ["ring", 289, 145, 52, 52], ["ring", 415, 145, 52, 52]], "crop": [-14, 0, 532, 206]}],
+    ["So write the letters in order. Start with the fewest sides.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["row", ["t", "fewest"], ["trk", ["", "", "", ""]], ["t", "most"]]]}]]
+   ]
+  },
+  "box": ["6", "5", "8", "3", "D", "B", "A", "C"]
  },
  "youdo-7": {
   "goal": "We find: 3 shapes that use all 15 sticks.",
   "steps": [
    "1 stick is 1 side.",
    "Each shape needs 3 or more sticks.",
-   "Try 3 pentagons: 5 + 5 + 5.",
-   "5 + 5 + 5 = 15. No sticks are left.",
-   "So draw 3 pentagons: 5 + 5 + 5 = 15."
+   "Try 3 shapes that are the same. Share 15 sticks into 3 equal groups.",
+   "So 5 + 5 + 5 = 15. Draw 3 pentagons."
   ],
-  "why": "Each pentagon uses 5 sticks, and 5 + 5 + 5 = 15, so all 15 are used.",
+  "why": "A pentagon has 5 sides. 3 pentagons use all 15 sticks.",
   "say": [
    "1 stick is 1 side.",
-   "Each shape needs 3 or more.",
-   "5 + 5 + 5 = 15.",
+   "5 and 5 and 5 make 15.",
    "3 pentagons use 15 sticks."
   ],
-  "answer": "For example, 3 pentagons: 5 + 5 + 5 = 15 (3 + 4 + 8 also works)."
+  "answer": "For example, 3 pentagons: 5 + 5 + 5 = 15.",
+  "pic": {
+   "fp": "ujq4wf",
+   "make": [
+    ["Take 15 sticks. 1 stick is 1 side.", {"k": "own", "crop": [-4, -4, 374, 144]}],
+    ["Make 1 shape. This triangle uses 3 sticks.", [{"k": "own", "marks": [["x", 9, 30, 12, 70], ["x", 33, 30, 12, 70], ["x", 57, 30, 12, 70]], "crop": [-4, -4, 374, 144], "h": 190}, {"k": "gk", "p": [["row", ["sh", "triangle", {"z": 110, "c": "b"}]]]}]],
+    ["Make another shape. This square uses 4 more sticks.", [{"k": "own", "marks": [["x", 9, 30, 12, 70], ["x", 33, 30, 12, 70], ["x", 57, 30, 12, 70], ["x", 81, 30, 12, 70], ["x", 105, 30, 12, 70], ["x", 129, 30, 12, 70], ["x", 153, 30, 12, 70]], "crop": [-4, -4, 374, 144], "h": 190}, {"k": "gk", "p": [["row", ["sh", "triangle", {"z": 110, "c": "b"}], ["sh", "square", {"z": 110, "c": "o"}]]]}]],
+    ["Use all the sticks that are left for shape 3.", [{"k": "own", "marks": [["x", 9, 30, 12, 70], ["x", 33, 30, 12, 70], ["x", 57, 30, 12, 70], ["x", 81, 30, 12, 70], ["x", 105, 30, 12, 70], ["x", 129, 30, 12, 70], ["x", 153, 30, 12, 70], ["path", "M171 2H362V134H171Z", "g"]], "crop": [-4, -4, 374, 144], "h": 190}, {"k": "gk", "p": [["row", ["sh", "triangle", {"z": 110, "c": "b"}], ["sh", "square", {"z": 110, "c": "o"}], ["t", "and ?", "n", 40]], ["eq", "3 + 4 + [?] = 15", 36]]}]]
+   ],
+   "see": [
+    ["Look at the sticks. There are 15. Each stick is 1 side.", {"k": "own", "crop": [-4, -4, 374, 144]}],
+    ["Ring the sticks for shape 1. Use 3 or more. This one has 4.", [{"k": "own", "marks": [["path", "M3 2H98V134H3Z", "b"]], "crop": [-4, -4, 374, 144], "h": 200}, {"k": "eq", "rows": ["4 + _ + _ = 15"]}]],
+    ["Ring the sticks for shape 2. This one has 5.", [{"k": "own", "marks": [["path", "M3 2H98V134H3Z", "b"], ["path", "M99 2H218V134H99Z", "b"]], "crop": [-4, -4, 374, 144], "h": 200}, {"k": "eq", "rows": ["4 + 5 + _ = 15"]}]],
+    ["Look at the sticks that are left. They make shape 3.", [{"k": "own", "marks": [["path", "M3 2H98V134H3Z", "b"], ["path", "M99 2H218V134H99Z", "b"], ["path", "M219 2H362V134H219Z", "n"]], "crop": [-4, -4, 374, 144], "h": 200}, {"k": "eq", "rows": ["4 + 5 + ? = 15"]}]],
+    ["So choose your own 3 shapes. Draw them. Write the sides.", [{"k": "own", "crop": [-4, -4, 374, 144], "h": 200}, {"k": "eq", "rows": ["_ + _ + _ = 15"]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 374, 144]},
+    [{"k": "own", "crop": [-4, -4, 374, 144], "h": 200}, {"k": "eq", "rows": ["_ + _ + _ = 15"]}],
+    [{"k": "own", "marks": [["path", "M3 2h119v132h-119Z", "b"], ["path", "M123 2h119v132h-119Z", "b"], ["path", "M243 2h119v132h-119Z", "b"]], "crop": [-4, -4, 374, 144], "h": 200}, {"k": "eq", "rows": ["_ + _ + _ = 15"]}],
+    [{"k": "gk", "p": [["row", ["sh", "pentagon", {"n": 1, "lab": "5 sides", "z": 150}], ["sh", "pentagon", {"n": 1, "lab": "5 sides", "z": 150}], ["sh", "pentagon", {"n": 1, "lab": "5 sides", "z": 150}]], ["eq", "{b:5} + {b:5} + {b:5} = 15", 38]]}]
+   ]
+  },
+  "note": "Many answers: 3 + 4 + 8, 4 + 5 + 6 or 3 + 6 + 6 are also right."
  },
  "warm-0": {
   "goal": "We find: 14 − 6 = ?",
@@ -358,5 +476,70 @@
    "53 is greater."
   ],
   "answer": "53 is the greater number."
+ },
+ "pre-0": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Trace the edge. It is curved all the way around.",
+   "A square and a triangle have straight sides. This shape has none.",
+   "So the shape is a circle."
+  ],
+  "why": "A circle has a curved edge and no straight sides.",
+  "say": [
+   "The edge is curved.",
+   "It has no straight sides.",
+   "It is a circle."
+  ],
+  "answer": "The shape is a circle.",
+  "pic": {
+   "fp": "2drduw",
+   "see": [
+    ["Look at the shape. Trace the edge with a finger.", {"k": "own", "marks": [["path", "M8 60A52 52 0 1 1 112 60A52 52 0 1 1 8 60Z", "r"]], "crop": [-4, -4, 128, 128]}],
+    ["A square and a triangle have straight sides. Does this shape?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["sh", "square", {"lab": "square", "z": 100}], ["sh", "triangle", {"lab": "triangle", "z": 100}]]]}]],
+    ["So read the 3 names. Circle the name of this shape.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["circle", "square", "triangle"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the curved line.",
+  "steps": [
+   "A straight line stays on the ruler.",
+   "A curved line bends away from the ruler.",
+   "So line A bends. Circle A."
+  ],
+  "why": "A curved line bends. A straight line does not.",
+  "say": [
+   "Line B is straight.",
+   "Line A bends.",
+   "Line A is curved."
+  ],
+  "answer": "Line A is the curved line.",
+  "pic": {
+   "fp": "1uq6v2z",
+   "see": [
+    ["Look at the 2 lines. Trace A. Then trace B.", {"k": "own", "crop": [-4, 0, 248, 166]}],
+    ["Put a ruler at each line. Does the line stay on the ruler?", {"k": "own", "marks": [["fill", 38, 52, 196, 26, "y"], ["path", "M38 52H234V78H38Z", "n"], ["line", 52, 53, 52, 63, "n"], ["line", 66, 53, 66, 63, "n"], ["line", 80, 53, 80, 63, "n"], ["line", 94, 53, 94, 63, "n"], ["line", 108, 53, 108, 68, "n"], ["line", 122, 53, 122, 63, "n"], ["line", 136, 53, 136, 63, "n"], ["line", 150, 53, 150, 63, "n"], ["line", 164, 53, 164, 63, "n"], ["line", 178, 53, 178, 68, "n"], ["line", 192, 53, 192, 63, "n"], ["line", 206, 53, 206, 63, "n"], ["line", 220, 53, 220, 63, "n"], ["fill", 38, 122, 196, 26, "y"], ["path", "M38 122H234V148H38Z", "n"], ["line", 52, 123, 52, 133, "n"], ["line", 66, 123, 66, 133, "n"], ["line", 80, 123, 80, 133, "n"], ["line", 94, 123, 94, 133, "n"], ["line", 108, 123, 108, 138, "n"], ["line", 122, 123, 122, 133, "n"], ["line", 136, 123, 136, 133, "n"], ["line", 150, 123, 150, 133, "n"], ["line", 164, 123, 164, 133, "n"], ["line", 178, 123, 178, 138, "n"], ["line", 192, 123, 192, 133, "n"], ["line", 206, 123, 206, 133, "n"], ["line", 220, 123, 220, 133, "n"]], "crop": [-4, 0, 248, 166]}],
+    ["So circle the letter of the line that bends.", {"k": "own", "crop": [-4, 0, 248, 166]}]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Yousef right that it is a rectangle?",
+  "steps": [
+   "Put a dot at one corner.",
+   "Count each side until you are back at the dot: 5.",
+   "A rectangle has just 4 sides.",
+   "A shape with 5 sides is a pentagon.",
+   "So circle No. It has 5 sides. It is a pentagon."
+  ],
+  "why": "It has 5 sides, so it is a pentagon, even if it looks like a rectangle.",
+  "say": [
+   "I count, I do not guess.",
+   "It has 5 sides.",
+   "It is a pentagon."
+  ],
+  "answer": "No, it is not a rectangle: it has 5 sides, so it is a pentagon.",
+  "ask": "Yousef says it is a rectangle. Circle Yes or No. {Yes|*No} // It has [5] sides. It is a [pentagon].",
+  "pic": {"fp": "vofofd", "first": true, "make": [["Make the shape with straws. Use 1 straw for each side.", {"k": "own", "crop": [-16, -16, 278, 194]}], ["Touch each straw and count.", {"k": "own", "marks": [["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "?", "o", 22], ["t", 109, 162, "?", "o", 22], ["t", 0, 81, "?", "o", 22]], "crop": [-16, -16, 278, 194]}], ["Now make a rectangle with straws. Count its sides.", [{"k": "own", "crop": [-16, -16, 278, 194], "h": 170}, {"k": "gk", "p": [["sh", "rectangle", {"n": 1, "z": 150, "c": "m"}]]}]]], "see": [["Look at the shape. One corner is cut off.", {"k": "own", "marks": [["ring", 186, 96, 56, 60]], "crop": [-16, -16, 278, 194]}], ["Put a dot at one corner. Start there.", {"k": "own", "marks": [["dot", 18, 18, "g"]], "crop": [-16, -16, 278, 194]}], ["Go along each side and count. Stop at the dot.", {"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "?", "o", 22], ["t", 109, 162, "?", "o", 22], ["t", 0, 81, "?", "o", 22]], "crop": [-16, -16, 278, 194]}], ["A rectangle has 4 sides. Compare it with the shape.", [{"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "?", "o", 22], ["t", 109, 162, "?", "o", 22], ["t", 0, 81, "?", "o", 22]], "crop": [-16, -16, 278, 194], "h": 170}, {"k": "gk", "p": [["sh", "rectangle", {"n": 1, "z": 150, "c": "m"}]]}]], ["So is it a rectangle? Circle Yes or No. Write how many sides.", [{"k": "own", "marks": [["dot", 18, 18, "g"]], "crop": [-16, -16, 278, 194], "h": 190}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "It has [?] sides.", 30]]}]]], "write": [{"k": "own", "marks": [["dot", 18, 18, "g"]], "crop": [-16, -16, 278, 194]}, {"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "3", "b", 26], ["t", 109, 162, "4", "b", 26], ["t", 0, 81, "5", "b", 26]], "crop": [-16, -16, 278, 194]}, [{"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "3", "b", 26], ["t", 109, 162, "4", "b", 26], ["t", 0, 81, "5", "b", 26]], "crop": [-16, -16, 278, 194], "h": 180}, {"k": "gk", "p": [["sh", "rectangle", {"n": 1, "z": 150, "c": "m"}]]}], {"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "3", "b", 26], ["t", 109, 162, "4", "b", 26], ["t", 0, 81, "5", "b", 26], ["t", 115, 81, "5 sides: pentagon", "b", 30]], "crop": [-16, -16, 278, 194]}, [{"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "3", "b", 26], ["t", 109, 162, "4", "b", 26], ["t", 0, 81, "5", "b", 26]], "crop": [-16, -16, 278, 194], "h": 190}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "{b:5} sides: {b:pentagon}", 30]]}]]}
  }
 }

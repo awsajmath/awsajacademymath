@@ -24,7 +24,7 @@
   {"n": 22, "say": "Let's draw 1 counter for each ball.", "ask": "How many counters do you need?", "look_for": {"right": "8 counters: 5 on top, 3 below", "mistake": "Draws 7: misses a ball."}},
   {"n": 23, "say": "Let's count a big domino.", "ask": "How many dots in all?", "look_for": {"right": "11", "mistake": "Writes 10: misses 1 dot."}},
   {"n": 24, "say": "Now try this one on your own.", "ask": "How many counters?", "look_for": {"right": "5", "mistake": "Guesses without looking at the picture."}},
-  {"n": 25, "say": "Let's find the frame that shows 9.", "ask": "Which ten frame shows 9?", "look_for": {"right": "B", "mistake": "Circles A: A has 8, one space is still empty."}},
+  {"n": 25, "say": "Let's find the frame that shows 7.", "ask": "Which ten frame shows 7?", "look_for": {"right": "A", "mistake": "Circles B: B has 8, that is 1 too many."}},
   {"n": 26, "say": "Let's check if the frame is full.", "ask": "Is the ten frame full?", "look_for": {"right": "Yes. 10 counters fill the ten frame.", "mistake": "Circles No: does not match each cookie to a counter."}},
   {"n": 27, "say": "Let's check what Maha says.", "ask": "Is Maha right?", "look_for": {"right": "False. It shows 8.", "mistake": "Circles True: misses 1 counter in the bottom row."}}
  ]}

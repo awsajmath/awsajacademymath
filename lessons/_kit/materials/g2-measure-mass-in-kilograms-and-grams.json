@@ -4,8 +4,9 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "pv_counters",
   "counters",
-  "paper_to_fold",
+  "plates",
   "balance",
   "weights",
   "base10_flats",
@@ -16,6 +17,25 @@
  ],
  "materials": [
   {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay out 10 hundreds counters to make 1,000.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "Exit 1",
+    "You Do (slide 23)"
+   ]
+  },
+  {
    "id": "counters",
    "item": "Two-color counters",
    "amount": "10 counters per student (110 for the class with the teacher set)",
@@ -25,27 +45,28 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a counter on each mark: 100, 200, 300.",
+   "example": "Put a hundreds counter on each part: 10 counters, 1,000 g.",
    "sources": [
+    "I Do (slide 9)",
     "We Do (slide 13)",
     "You Do (slide 18)",
-    "4 · ★★★"
+    "4 · ★★★",
+    "You Do (slide 23)"
    ]
   },
   {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Take a strip 1 kg long. Fold it into 10 equal parts.",
+   "example": "Draw a 0 to 4 kg dial on one paper plate.",
    "sources": [
-    "I Do (slide 9)",
-    "You Do (slide 23)"
+    "You Do (slide 25)"
    ]
   },
   {
@@ -58,17 +79,17 @@
    "type": "real",
    "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "lesson",
-   "example": "Put 3 hundred-gram weights on a scale.",
+   "example": "Put 100 g weights on a scale one at a time.",
    "sources": [
     "Check 5",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "... 9 more"
+    "You Do (slide 16)",
+    "... 8 more"
    ]
   },
   {
@@ -81,33 +102,32 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share 10 hundred-gram weights onto the 5 parts: 2 each, 200 g.",
+   "example": "A kitchen scale, a 1 kg bag, ten 100 g weights, a 1 kg number-line strip.",
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 14)",
+    "You Do (slide 15)",
     "You Do (slide 16)",
-    "... 10 more"
+    "You Do (slide 17)",
+    "... 8 more"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "10 flats per student (110 for the class with the teacher set)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay out 10 hundreds flats: 1,000.",
+   "example": "Lay out 6 flats: 600.",
    "sources": [
-    "Warm-up 4",
-    "Check 6"
+    "Warm-up 4"
    ]
   },
   {
@@ -120,7 +140,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 81 with 8 rods and 1 cube.",
+   "example": "Build 81: 8 rods and 1 cube.",
    "sources": [
     "Warm-up 3"
    ]
@@ -135,7 +155,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Exchange a rod for 10 cubes; take away 7: 34.",
+   "example": "Exchange a rod for 10 cubes.",
    "sources": [
     "Warm-up 3"
    ]
@@ -143,16 +163,17 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 4 towers of 5 cubes.",
+   "example": "Take away 7 cubes: 34.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 1",
+    "Warm-up 3"
    ]
   },
   {

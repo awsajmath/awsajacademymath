@@ -32,8 +32,8 @@
  "exit-0": {
   "goal": "We find: 20 ÷ 1 and 9 ÷ 9.",
   "steps": [
-   "20 ÷ 1: 1 group holds all 20. The number stays the same.",
-   "9 ÷ 9: there is 1 group of 9 in 9.",
+   "20 ÷ 1: put 20 in 1 group. How many are in the group?",
+   "9 ÷ 9: put 9 in groups of 9. How many groups?",
    "So 20 ÷ 1 = 20 and 9 ÷ 9 = 1."
   ],
   "why": "1 × 20 = 20 and 1 × 9 = 9.",
@@ -42,14 +42,15 @@
    "9 ÷ 9 = 1."
   ],
   "answer": "20 ÷ 1 = 20 and 9 ÷ 9 = 1.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "grp", "n": 1, "each": 20, "as": "dot", "names": ["1 group"]}, {"k": "gk", "p": [["eq", "20 ÷ 1 = [?]", 36]]}], [{"k": "grp", "n": 1, "each": 9, "as": "dot", "names": ["1 group of 9"]}, {"k": "gk", "p": [["eq", "9 ÷ 9 = [?]", 36]]}], {"k": "gk", "p": [["eq", "20 ÷ 1 = {b:20}", 48], ["eq", "9 ÷ 9 = {b:1}", 48]]}]
  },
  "exit-1": {
   "goal": "We decide: is 1 ÷ 5 the same as 5 ÷ 1? We explain.",
   "steps": [
    "5 ÷ 1: share 5 into 1 group. The group has 5.",
-   "1 ÷ 5: share 1 thing between 5. Nobody gets a whole one.",
-   "1 ÷ 5 is not 5.",
+   "1 ÷ 5: share 1 thing between 5. Each one gets 1/5, not a whole.",
+   "Compare the 2 answers: 5 and 1/5.",
    "So circle No. In division, order matters."
   ],
   "why": "5 ÷ 1 = 5, but 1 shared by 5 is less than 1 each.",
@@ -59,7 +60,8 @@
    "I circle No."
   ],
   "answer": "No. 5 ÷ 1 = 5, but 1 ÷ 5 is not 5. Order matters in division.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "grp", "n": 1, "each": 5, "as": "dot", "names": ["1 group"]}, {"k": "gk", "p": [["eq", "5 ÷ 1 = 5", 36]]}], [{"k": "frac", "items": [[1, 5, "1/5", "r"]]}, {"k": "gk", "p": [["t", "1 thing cut into 5 parts", "k", 26]]}, {"k": "eq", "rows": ["1 ÷ 5 = 1/5"], "size": 36}], [{"k": "eq", "rows": ["5 ÷ 1 = 5", "1 ÷ 5 = 1/5"], "size": 36}, {"k": "gk", "p": [["t", "5 and 1/5 are not the same", "k", 28]]}], [{"k": "eq", "rows": ["5 ÷ 1 = 5", "1 ÷ 5 = 1/5"], "size": 36}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  },
  "ido-0": {
   "goal": "We find: 6 ÷ 1 two ways.",
@@ -276,10 +278,111 @@
   ],
   "why": "The parts are the same size, so more shaded parts means a greater fraction.",
   "say": [
-   "Same denominator: same size parts.",
+   "Same denominator: same-size parts.",
    "More parts is more.",
    "5 eighths is greater."
   ],
   "answer": "5 eighths is greater."
+ },
+ "wedo-1": {
+  "goal": "We find: all the divisions with an answer of 1.",
+  "steps": [
+   "5 ÷ 5: 1 group of 5. The answer is 1. Yes.",
+   "9 ÷ 1: 9 groups of 1. The answer is 9. No.",
+   "12 ÷ 12: 1 group of 12. The answer is 1. Yes.",
+   "6 ÷ 2: 3 groups of 2. The answer is 3. No.",
+   "So circle 5 ÷ 5 and 12 ÷ 12."
+  ],
+  "why": "A number divided by itself is 1.",
+  "say": [
+   "5 ÷ 5 = 1.",
+   "12 ÷ 12 = 1.",
+   "A number ÷ itself is 1."
+  ],
+  "answer": "Circle 5 ÷ 5 and 12 ÷ 12.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["5 ÷ 5", "9 ÷ 1", "12 ÷ 12", "6 ÷ 2"], {}], ["row", ["col", ["grp", 1, 5, {"lab": "1 group of 5"}], ["eq", "5 ÷ 5 = {b:1}", 30]], ["col", ["grp", 1, 12, {"lab": "1 group of 12"}], ["eq", "12 ÷ 12 = {b:1}", 30]], {"gap": 70}]]}]
+ },
+ "youdo-2": {
+  "goal": "We find: Noor's mistake.",
+  "steps": [
+   "The whole is 14 cards. The whole comes first.",
+   "Each child gets 1 card. We divide by 1.",
+   "Noor wrote 1 first. 1 ÷ 14 means 1 card for 14 children.",
+   "So the numbers are in the wrong order. It should be 14 ÷ 1 = 14."
+  ],
+  "why": "In a division, the whole comes first. A number ÷ 1 is the same number.",
+  "say": [
+   "The whole comes first.",
+   "14 cards, 1 for each child.",
+   "14 ÷ 1 = 14."
+  ],
+  "answer": "The numbers are in the wrong order. The whole comes first: 14 ÷ 1 = 14.",
+  "pic": {"fp": "4tm4by", "make": [["Take 14 counters. They are Noor's 14 cards.", {"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}], ["Give 1 card to each child. Draw a ring around each child's card. Count the rings.", {"k": "grp", "n": 14, "each": 1}], ["Now try 1 ÷ 14. Take 1 paper card. Cut it into 14 equal pieces. Is this Noor's story?", {"k": "frac", "items": [[1, 14]]}]], "see": [["Read the story two times. Look at what Noor writes: 1 ÷ 14.", {"k": "own"}], ["Draw the 14 cards. The 14 cards are the whole. Each child gets 1.", {"k": "bar", "rows": [{"top": "14 cards", "n": [14, 1, "1"]}]}], ["Noor writes 1 ÷ 14. That means 1 card is shared by 14 children.", {"k": "bar", "rows": [{"top": "1 card", "n": [14, 1, ""], "shade": 1, "under": [[0, 0, "1 child"]]}]}], ["So write the whole first. Then write how many each child gets. Explain Noor's mistake.", {"k": "eq", "rows": ["1 ÷ 14 = 14", ["? ÷ ? = ?", "whole ÷ cards for each child"]]}]]},
+  "fill": [
+   "14",
+   "1",
+   "14"
+  ]
+ },
+ "youdo-4": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "Divide by 1: the number stays the same. 18 ÷ 1 = 18.",
+   "A number divided by itself is 1. 15 ÷ 15 = 1.",
+   "So the missing numbers are 18 and 15."
+  ],
+  "why": "Check: 18 × 1 = 18 and 1 × 15 = 15.",
+  "say": [
+   "18 ÷ 1 = 18.",
+   "15 ÷ 15 = 1."
+  ],
+  "answer": "18 ÷ 1 = 18 and 15 ÷ 15 = 1.",
+  "keep": [{"k": "gk", "p": [["eq", "{b:18} ÷ 1 = 18", 36], ["bar", [["", [[18, "18", "r"]]]], {"top": "18"}]]}, {"k": "gk", "p": [["eq", "15 ÷ {b:15} = 1", 36], ["bar", [["", [[15, "15", "b"]]]], {"top": "15"}]]}, {"k": "gk", "p": [["eq", "{b:18} ÷ 1 = 18", 36], ["bar", [["", [[18, "1 group of 18", "r"]]]]], ["eq", "15 ÷ {b:15} = 1", 36], ["bar", [["", [[15, "1 group of 15", "b"]]]]]]}]
+ },
+ "youdo-5": {
+  "goal": "We find: how many children get a card.",
+  "steps": [
+   "There are 16 cards.",
+   "Each child gets 1 card: groups of 1.",
+   "16 ÷ 1 = 16.",
+   "So 16 children get a card."
+  ],
+  "why": "16 groups of 1 make 16.",
+  "say": [
+   "Groups of 1.",
+   "16 ÷ 1 = 16.",
+   "16 children get a card."
+  ],
+  "answer": "16 children get a card."
+ },
+ "youdo-6": {
+  "goal": "We find: 30 ÷ 1 ÷ 6.",
+  "steps": [
+   "30 ÷ 1 = 30. The number stays the same.",
+   "30 ÷ 6: count in 6s: 6, 12, 18, 24, 30.",
+   "That is 5 counts: 30 ÷ 6 = 5.",
+   "So 30 ÷ 1 ÷ 6 = 5."
+  ],
+  "why": "Check: 6 × 5 = 30.",
+  "say": [
+   "30 ÷ 1 = 30.",
+   "30 ÷ 6 = 5."
+  ],
+  "answer": "30 ÷ 1 ÷ 6 = 5.",
+  "keep": [1, {"k": "gk", "p": [["nl", 0, 30, 1, {"l": [0, 6, 12, 18, 24, 30], "j": [[0, 6, "+6", 1], [6, 12, "+6", 1], [12, 18, "+6", 1], [18, 24, "+6", 1], [24, 30, "+6", 1]]}], ["eq", "30 ÷ 6 = [?]", 38]]}, 2, [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]], "top": "30"}]}, {"k": "gk", "p": [["eq", "30 ÷ 1 = 30", 32], ["eq", "30 ÷ 6 = 5", 32], ["eq", "30 ÷ 1 ÷ 6 = {b:5}", 38]]}]]
+ },
+ "youdo-7": {
+  "goal": "We find: 13 ÷ 1 = ?",
+  "steps": [
+   "Share 13 into 1 group.",
+   "All 13 go in the group.",
+   "So 13 ÷ 1 = 13."
+  ],
+  "why": "A number divided by 1 stays the same.",
+  "say": [
+   "1 group gets all of them.",
+   "13 ÷ 1 = 13."
+  ],
+  "answer": "13 ÷ 1 = 13."
  }
 }

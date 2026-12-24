@@ -16,18 +16,18 @@
  "warm-3": {
   "goal": "We find: 3,425 + 2,750.",
   "steps": [
-   "Write 3,425 and 2,750 in a chart, ones under ones.",
-   "Ones: 5 + 0 = 5.",
-   "Tens: 2 + 5 = 7.",
-   "Hundreds: 4 + 7 = 11. Write 1, exchange 10 hundreds for 1 thousand.",
-   "Thousands: 3 + 2 + the exchanged 1 = 6.",
+   "Write 3,425 and 2,750 in columns, ones under ones.",
+   "Ones: 5 + 0 = 5. Write 5.",
+   "Tens: 2 + 5 = 7. Write 7.",
+   "Hundreds: 4 + 7 = 11. Write 1. Exchange 10 hundreds for 1 thousand: a small 1 under the thousands.",
+   "Thousands: 3 + 2 + the exchanged 1 = 6. Write 6.",
    "So 3,425 + 2,750 = 6,175."
   ],
-  "why": "10 hundreds make 1 thousand, so the exchange keeps the total the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 hundreds make 1 thousand.",
-   "I exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "3,425 + 2,750 = 6,175."
   ],
   "answer": "3,425 + 2,750 = 6,175."
@@ -36,85 +36,91 @@
   "goal": "We find: the volume of 4 cm × 3 cm × 2 cm.",
   "steps": [
    "1 layer: 4 × 3 = 12 cubes.",
-   "There are 2 layers.",
-   "12 × 2 = 24.",
-   "So the volume is 24 cm³."
+   "There are 2 layers. Multiply by 2: 12 × 2.",
+   "So 12 × 2 = 24. The volume is 24 cm³."
   ],
-  "why": "Volume counts the cubes: 1 layer, times the number of layers.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Volume counts the cubes.",
+   "1 layer, times the layers.",
    "4 × 3 = 12.",
    "12 × 2 = 24 cm³."
   ],
-  "answer": "The volume is 24 cm³."
+  "answer": "The volume is 24 cm³.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "warm-2": {
   "goal": "We find: the volume of a 6 cm by 4 cm by 2 cm cuboid.",
   "steps": [
    "1 layer: 6 × 4 = 24 cubes.",
-   "There are 2 layers.",
-   "24 × 2 = 48.",
-   "So the volume is 48 cm³."
+   "There are 2 layers. Multiply by 2: 24 × 2.",
+   "So 24 × 2 = 48. The volume is 48 cm³."
   ],
-  "why": "Volume counts the cubes: 1 layer, times the number of layers.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Volume counts the cubes.",
+   "1 layer, times the layers.",
    "6 × 4 = 24.",
    "24 × 2 = 48 cm³."
   ],
-  "answer": "The volume is 48 cm³."
+  "answer": "The volume is 48 cm³.",
+  "keep": [[{"k": "box", "l": 6, "w": 4, "h": 1, "cubes": true}, {"k": "eq", "rows": ["6 × 4 = 24"], "size": 36}], [{"k": "box", "l": 6, "w": 4, "h": 2, "cubes": true}, {"k": "eq", "rows": ["24 × 2 = ?"], "size": 36}], [{"k": "box", "l": 6, "w": 4, "h": 2, "cubes": true}, {"k": "eq", "rows": ["24 × 2 = 48"], "size": 34}]]
  },
  "exit-0": {
   "goal": "We find: how many children had school lunch on Thursday.",
   "steps": [
-   "Blue is school lunch. Find the Thu blue bar.",
-   "The scale goes up in 2s.",
+   "Look at the key. Blue is School lunch.",
+   "Find the Thu blue bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale.",
    "The top is halfway between 14 and 16.",
-   "Halfway is 1 more than 14: 14 + 1 = 15.",
-   "So 15 children had school lunch on Thursday."
+   "Halfway is 1 more than 14.",
+   "So 14 + 1 = 15. 15 children had school lunch on Thursday."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 2 is 1.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
-   "Blue is school lunch.",
-   "Halfway between 14 and 16",
-   "is 15."
+   "The scale goes up in 2s.",
+   "It is halfway between 14 and 16.",
+   "14 + 1 = 15."
   ],
   "answer": "15 children had school lunch on Thursday.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 194, 30, 166, 32]]}, {"k": "own", "marks": [["ring", 194, 30, 166, 32], ["ring", 532, 68, 46, 190]]}, {"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"]]}, {"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"], ["ring", 32, 52, 34, 25], ["ring", 32, 76, 34, 25]]}, [{"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"], ["ring", 32, 52, 34, 25], ["ring", 32, 76, 34, 25]]}, {"k": "gk", "p": [["eq", "14 + 1 = [?]", 38]]}], [{"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"], ["t", 20, 76, "15", "b", 22]]}, {"k": "gk", "p": [["eq", "14 + 1 = {b:15} children", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: the difference between adults and children in April.",
   "steps": [
-   "Find the Adults bar and the Children bar for Apr.",
-   "The scale goes up in 200s.",
-   "Adults is 900 and Children is 600.",
-   "Subtract: 900 − 600 = 300.",
-   "So the difference is 300 visitors."
+   "Look at the key. Blue is Adults. Orange is Children.",
+   "Find the 2 Apr bars. The scale goes up in 200s. Halfway is 200 ÷ 2 = 100 more.",
+   "Look across from the top of each bar: Adults is 900 and Children is 600.",
+   "The Adults bar is taller. Find the gap between the 2 bars.",
+   "Subtract: 900 − 600.",
+   "So 900 − 600 = 300. The difference is 300 visitors."
   ],
-  "why": "The difference is the gap between the 2 bars, so we subtract.",
+  "why": "The gap between the tops of the 2 bars is the difference.",
   "say": [
-   "I read both April bars.",
-   "Then I subtract.",
-   "900 − 600 = 300."
+   "Adults is 900.",
+   "Children is 600.",
+   "900 − 600 = 300.",
+   "The difference is 300 visitors."
   ],
   "answer": "900 − 600 = 300 visitors.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 194.0, 28.1, 129.8, 34], ["ring", 364.0, 28.1, 157.1, 34]]}, [{"k": "own", "h": 290, "marks": [["ring", 512.0, 79.0, 50.0, 179.0], ["ring", 558.0, 136.0, 50.0, 122.0], ["dot", 70.0, 83.7, "r"], ["t", 101.2, 69.1, "900", "r", 22]]}, {"k": "eq", "rows": ["200 ÷ 2 = 100"]}], {"k": "own", "h": 290, "marks": [["ring", 512.0, 79.0, 50.0, 179.0], ["ring", 558.0, 136.0, 50.0, 122.0], ["arrow", 514.0, 83.0, 70.2, 83.0], ["arrow", 560.0, 140.0, 70.2, 140.0], ["t", 537.0, 100.7, "900", "k", 19], ["t", 583.0, 157.7, "600", "k", 19]]}, {"k": "own", "h": 290, "marks": [["t", 537.0, 100.7, "900", "k", 19], ["t", 583.0, 157.7, "600", "k", 19], ["line", 516.0, 140.0, 604.0, 140.0, "b"], ["ring", 513.0, 80.0, 48.0, 63.0], ["t", 589.2, 111.5, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 537.0, 100.7, "900", "k", 19], ["t", 583.0, 157.7, "600", "k", 19], ["line", 516.0, 140.0, 604.0, 140.0, "b"], ["ring", 513.0, 80.0, 48.0, 63.0], ["t", 589.2, 111.5, "?", "r", 30]]}, {"k": "eq", "rows": ["900 − 600 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 537.0, 100.7, "900", "k", 19], ["t", 583.0, 157.7, "600", "k", 19], ["line", 516.0, 140.0, 604.0, 140.0, "b"], ["ring", 513.0, 80.0, 48.0, 63.0], ["t", 589.2, 111.5, "300", "r", 30]]}, {"k": "eq", "rows": ["900 − 600 = 300"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 194.0, 28.1, 129.8, 34], ["ring", 364.0, 28.1, 157.1, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 512.0, 79.0, 50.0, 179.0], ["ring", 558.0, 136.0, 50.0, 122.0]]}, {"k": "own", "h": 290, "marks": [["ring", 512.0, 79.0, 50.0, 179.0], ["ring", 558.0, 136.0, 50.0, 122.0], ["arrow", 514.0, 83.0, 70.2, 83.0], ["arrow", 560.0, 140.0, 70.2, 140.0], ["t", 537.0, 100.7, "900", "k", 19], ["t", 583.0, 157.7, "600", "k", 19]]}, [{"k": "own", "h": 290, "marks": [["t", 537.0, 100.7, "900", "k", 19], ["t", 583.0, 157.7, "600", "k", 19], ["line", 516.0, 140.0, 604.0, 140.0, "b"], ["ring", 513.0, 80.0, 48.0, 63.0], ["t", 589.2, 111.5, "?", "r", 30]]}, {"k": "eq", "rows": ["900 − 600 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 537.0, 100.7, "900", "k", 19], ["t", 583.0, 157.7, "600", "k", 19], ["line", 516.0, 140.0, 604.0, 140.0, "b"], ["ring", 513.0, 80.0, 48.0, 63.0], ["t", 589.2, 111.5, "?", "r", 30]]}, {"k": "eq", "rows": ["900 − 600 = ?"]}]]
  },
  "ido-0": {
   "goal": "We find: how many children had school lunch on Tuesday.",
   "steps": [
-   "Blue is school lunch. Find the Tue blue bar.",
-   "The scale goes up in 2s.",
+   "Look at the key. Blue is School lunch.",
+   "Find the Tue blue bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale.",
    "The top is halfway between 12 and 14.",
-   "Halfway is 1 more than 12: 12 + 1 = 13.",
-   "So 13 children had school lunch on Tuesday."
+   "Halfway is 1 more than 12.",
+   "So 12 + 1 = 13. 13 children had school lunch on Tuesday."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 2 is 1.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
-   "Blue is school lunch.",
-   "It stops halfway",
-   "between 12 and 14.",
-   "The bar is 13."
+   "The scale goes up in 2s.",
+   "It is halfway between 12 and 14.",
+   "12 + 1 = 13."
   ],
   "answer": "13 children had school lunch on Tuesday.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -122,32 +128,37 @@
  "ido-2": {
   "goal": "We find: how many more children had school lunch than home lunch on Tuesday.",
   "steps": [
+   "Look at the key. Blue is School lunch. Orange is Home lunch.",
    "Find the 2 Tue bars. The scale goes up in 2s.",
-   "School lunch is 13 and Home lunch is 7.",
-   "How many more: subtract. 13 − 7 = 6.",
-   "So 6 more children had school lunch on Tuesday."
+   "Look across from the top of each bar: School lunch is 13 and Home lunch is 7.",
+   "The School lunch bar is taller. Find the extra part.",
+   "Subtract: 13 − 7.",
+   "So 13 − 7 = 6. 6 more children had school lunch than home lunch on Tuesday."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "I read both bars.",
-   "How many more: subtract.",
-   "13 − 7 = 6."
+   "School lunch is 13.",
+   "Home lunch is 7.",
+   "13 − 7 = 6.",
+   "6 more had school lunch."
   ],
   "answer": "13 − 7 = 6 more children.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 194.0, 28.1, 211.7, 34], ["ring", 364.0, 28.1, 184.4, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 310.4, 106.9, 41.6, 211.1], ["ring", 348.0, 200.6, 41.6, 117.4]]}, {"k": "own", "h": 290, "marks": [["ring", 310.4, 106.9, 41.6, 211.1], ["ring", 348.0, 200.6, 41.6, 117.4], ["arrow", 312.4, 110.9, 71.4, 110.9], ["arrow", 350.0, 204.6, 71.4, 204.6], ["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25]]}, {"k": "own", "h": 290, "marks": [["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25], ["line", 314.4, 204.6, 385.6, 204.6, "b"], ["ring", 311.4, 107.9, 39.6, 99.7], ["t", 384.8, 157.8, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25], ["line", 314.4, 204.6, 385.6, 204.6, "b"], ["ring", 311.4, 107.9, 39.6, 99.7], ["t", 384.8, 157.8, "?", "r", 30]]}, {"k": "eq", "rows": ["13 − 7 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25], ["line", 314.4, 204.6, 385.6, 204.6, "b"], ["ring", 311.4, 107.9, 39.6, 99.7], ["t", 384.8, 157.8, "6", "r", 30]]}, {"k": "eq", "rows": ["13 − 7 = 6"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 194.0, 28.1, 211.7, 34], ["ring", 364.0, 28.1, 184.4, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 310.4, 106.9, 41.6, 211.1], ["ring", 348.0, 200.6, 41.6, 117.4]]}, {"k": "own", "h": 290, "marks": [["ring", 310.4, 106.9, 41.6, 211.1], ["ring", 348.0, 200.6, 41.6, 117.4], ["arrow", 312.4, 110.9, 71.4, 110.9], ["arrow", 350.0, 204.6, 71.4, 204.6], ["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25], ["line", 314.4, 204.6, 385.6, 204.6, "b"], ["ring", 311.4, 107.9, 39.6, 99.7], ["t", 384.8, 157.8, "?", "r", 30]]}, {"k": "eq", "rows": ["13 − 7 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 331.2, 131.8, "13", "k", 25], ["t", 368.8, 225.5, "7", "k", 25], ["line", 314.4, 204.6, 385.6, 204.6, "b"], ["ring", 311.4, 107.9, 39.6, 99.7], ["t", 384.8, 157.8, "?", "r", 30]]}, {"k": "eq", "rows": ["13 − 7 = ?"]}]]
  },
  "pre-0": {
   "goal": "We find: how many children chose apples.",
   "steps": [
-   "Find the Apples bar. The scale goes up in 2s.",
-   "Read across from the top of the bar to the scale.",
-   "The top is right on 8.",
+   "Find the Apples bar.",
+   "The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 8 children chose apples."
   ],
   "why": "We read the scale numbers, not the count of lines.",
   "say": [
-   "The scale counts in 2s.",
-   "I read across from the bar.",
+   "The scale goes up in 2s.",
+   "I read across from the top.",
    "8 children chose apples."
   ],
   "answer": "8 children chose apples.",
@@ -156,17 +167,16 @@
  "wedo-0": {
   "goal": "We find: how many children visited the museum in February.",
   "steps": [
-   "Orange is children. Find the Feb orange bar.",
-   "The scale goes up in 200s.",
-   "Read across from the top of the bar to the scale.",
-   "The top is right on 1,000.",
+   "Look at the key. Orange is Children.",
+   "Find the Feb orange bar. The scale goes up in 200s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 1,000 children visited the museum in February."
   ],
-  "why": "The top of the bar lines up with its number on the scale.",
+  "why": "The key tells which color to read. The scale gives the number.",
   "say": [
-   "The scale goes up in 200s.",
-   "The February children bar",
-   "is 1,000."
+   "Orange is Children.",
+   "I read across from the top.",
+   "The bar is 1,000."
   ],
   "answer": "1,000 children visited the museum in February.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -174,51 +184,55 @@
  "wedo-1": {
   "goal": "We find: the difference between adults and children in March.",
   "steps": [
-   "Find the Adults bar and the Children bar for Mar.",
-   "The scale goes up in 200s.",
-   "Adults is 700 and Children is 500.",
-   "Subtract: 700 − 500 = 200.",
-   "So the difference is 200 visitors."
+   "Look at the key. Blue is Adults. Orange is Children.",
+   "Find the 2 Mar bars. The scale goes up in 200s. Halfway is 200 ÷ 2 = 100 more.",
+   "Look across from the top of each bar: Adults is 700 and Children is 500.",
+   "The Adults bar is taller. Find the gap between the 2 bars.",
+   "Subtract: 700 − 500.",
+   "So 700 − 500 = 200. The difference is 200 visitors."
   ],
-  "why": "The difference is the gap between the 2 bars, so we subtract.",
+  "why": "The gap between the tops of the 2 bars is the difference.",
   "say": [
-   "I read both March bars.",
-   "Then I subtract.",
-   "700 − 500 = 200."
+   "Adults is 700.",
+   "Children is 500.",
+   "700 − 500 = 200.",
+   "The difference is 200 visitors."
   ],
   "answer": "700 − 500 = 200 visitors.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 194.0, 28.1, 129.8, 34], ["ring", 364.0, 28.1, 157.1, 34]]}, [{"k": "own", "h": 290, "marks": [["ring", 372.0, 135.0, 50.0, 183.0], ["ring", 418.0, 185.0, 50.0, 133.0], ["dot", 70.0, 139.7, "r"], ["t", 106.8, 122.5, "700", "r", 22]]}, {"k": "eq", "rows": ["200 ÷ 2 = 100"]}], {"k": "own", "h": 290, "marks": [["ring", 372.0, 135.0, 50.0, 183.0], ["ring", 418.0, 185.0, 50.0, 133.0], ["arrow", 374.0, 139.0, 71.4, 139.0], ["arrow", 420.0, 189.0, 71.4, 189.0], ["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19]]}, {"k": "own", "h": 290, "marks": [["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19], ["line", 376.0, 189.0, 464.0, 189.0, "b"], ["ring", 373.0, 136.0, 48.0, 56.0], ["t", 339.2, 164.0, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19], ["line", 376.0, 189.0, 464.0, 189.0, "b"], ["ring", 373.0, 136.0, 48.0, 56.0], ["t", 339.2, 164.0, "?", "r", 30]]}, {"k": "eq", "rows": ["700 − 500 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19], ["line", 376.0, 189.0, 464.0, 189.0, "b"], ["ring", 373.0, 136.0, 48.0, 56.0], ["t", 339.2, 164.0, "200", "r", 30]]}, {"k": "eq", "rows": ["700 − 500 = 200"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 194.0, 28.1, 129.8, 34], ["ring", 364.0, 28.1, 157.1, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 372.0, 135.0, 50.0, 183.0], ["ring", 418.0, 185.0, 50.0, 133.0]]}, {"k": "own", "h": 290, "marks": [["ring", 372.0, 135.0, 50.0, 183.0], ["ring", 418.0, 185.0, 50.0, 133.0], ["arrow", 374.0, 139.0, 71.4, 139.0], ["arrow", 420.0, 189.0, 71.4, 189.0], ["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19]]}, [{"k": "own", "h": 290, "marks": [["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19], ["line", 376.0, 189.0, 464.0, 189.0, "b"], ["ring", 373.0, 136.0, 48.0, 56.0], ["t", 339.2, 164.0, "?", "r", 30]]}, {"k": "eq", "rows": ["700 − 500 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19], ["line", 376.0, 189.0, 464.0, 189.0, "b"], ["ring", 373.0, 136.0, 48.0, 56.0], ["t", 339.2, 164.0, "?", "r", 30]]}, {"k": "eq", "rows": ["700 − 500 = ?"]}]]
  },
  "wedo-3": {
   "goal": "We find: how tall to draw each Class B bar.",
   "steps": [
-   "The scale goes up in 2s.",
-   "Blue 6 is on the scale: draw from 0 up to 6.",
-   "Yellow 9 is halfway between 8 and 10: draw up to 9.",
-   "Green 10 is on the scale: draw from 0 up to 10.",
-   "Red 7 is halfway between 6 and 8: draw up to 7.",
-   "So the Class B bars go up to 6, 9, 10 and 7."
+   "Look at the key. Class B is orange.",
+   "The scale goes up in 2s. Blue 6 and Green 10 are on the scale.",
+   "Yellow 9 is halfway between 8 and 10.",
+   "Red 7 is halfway between 6 and 8.",
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw the Class B bars: Blue 6, Yellow 9, Green 10 and Red 7."
   ],
   "why": "A number between 2 marks on the scale sits halfway between them.",
   "say": [
    "The scale goes up in 2s.",
    "9 is halfway between 8 and 10.",
-   "Bars to 6, 9, 10 and 7."
+   "7 is halfway between 6 and 8."
   ],
   "answer": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8)."
  },
  "youdo-0": {
   "goal": "We find: how many Grade 4 students chose football.",
   "steps": [
-   "Blue is Grade 4. Find the Football blue bar.",
-   "The scale goes up in 2s.",
-   "Read across from the top of the bar: it is on 14.",
+   "Look at the key. Blue is Grade 4.",
+   "Find the Football blue bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 14 Grade 4 students chose football."
   ],
-  "why": "The key tells us which color to read, then the scale gives the number.",
+  "why": "The key tells which color to read. The scale gives the number.",
   "say": [
    "Blue is Grade 4.",
-   "I read across from the bar.",
+   "I read across from the top.",
    "The bar is 14."
   ],
   "answer": "14 Grade 4 students chose football.",
@@ -227,15 +241,15 @@
  "youdo-1": {
   "goal": "We find: how many Grade 5 students chose basketball.",
   "steps": [
-   "Orange is Grade 5. Find the Basketball orange bar.",
-   "The scale goes up in 2s.",
-   "Read across from the top of the bar: it is on 12.",
+   "Look at the key. Orange is Grade 5.",
+   "Find the Basketball orange bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 12 Grade 5 students chose basketball."
   ],
-  "why": "The key tells us which color to read, then the scale gives the number.",
+  "why": "The key tells which color to read. The scale gives the number.",
   "say": [
    "Orange is Grade 5.",
-   "I read across from the bar.",
+   "I read across from the top.",
    "The bar is 12."
   ],
   "answer": "12 Grade 5 students chose basketball.",
@@ -244,54 +258,265 @@
  "youdo-3": {
   "goal": "We find: how many more Grade 4 than Grade 5 students chose swimming.",
   "steps": [
+   "Look at the key. Blue is Grade 4. Orange is Grade 5.",
    "Find the 2 Swimming bars. The scale goes up in 2s.",
-   "Grade 4 is 10 and Grade 5 is 6.",
-   "How many more: subtract. 10 − 6 = 4.",
-   "So 4 more Grade 4 students chose swimming."
+   "Look across from the top of each bar: Grade 4 is 10 and Grade 5 is 6.",
+   "The Grade 4 bar is taller. Find the extra part.",
+   "Subtract: 10 − 6.",
+   "So 10 − 6 = 4. Grade 4 has 4 more students for swimming."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "I read both bars.",
-   "How many more: subtract.",
-   "10 − 6 = 4."
+   "Grade 4 is 10.",
+   "Grade 5 is 6.",
+   "10 − 6 = 4.",
+   "4 more in Grade 4."
   ],
   "answer": "10 − 6 = 4 more students.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 154.0, 28.8, 134.8, 34], ["ring", 324.0, 28.8, 134.8, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8]]}, {"k": "own", "h": 290, "marks": [["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8], ["arrow", 330.0, 142.8, 70.5, 142.8], ["arrow", 370.0, 195.2, 70.5, 195.2], ["t", 350.0, 161.2, "10", "k", 25], ["t", 390.0, 213.6, "6", "k", 25]]}, {"k": "own", "h": 290, "marks": [["t", 350.0, 161.2, "10", "k", 25], ["t", 390.0, 213.6, "6", "k", 25], ["line", 332.0, 195.2, 408.0, 195.2, "b"], ["ring", 329.0, 139.8, 42.0, 58.4], ["t", 299.5, 169.0, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 350.0, 161.2, "10", "k", 25], ["t", 390.0, 213.6, "6", "k", 25], ["line", 332.0, 195.2, 408.0, 195.2, "b"], ["ring", 329.0, 139.8, 42.0, 58.4], ["t", 299.5, 169.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 6 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 350.0, 161.2, "10", "k", 25], ["t", 390.0, 213.6, "6", "k", 25], ["line", 332.0, 195.2, 408.0, 195.2, "b"], ["ring", 329.0, 139.8, 42.0, 58.4], ["t", 299.5, 169.0, "4", "r", 30]]}, {"k": "eq", "rows": ["10 − 6 = 4"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 154.0, 28.8, 134.8, 34], ["ring", 324.0, 28.8, 134.8, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8]]}, {"k": "own", "h": 290, "marks": [["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8], ["arrow", 330.0, 142.8, 70.5, 142.8], ["arrow", 370.0, 195.2, 70.5, 195.2], ["t", 350.0, 161.2, "10", "k", 25], ["t", 390.0, 213.6, "6", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["t", 350.0, 161.2, "10", "k", 25], ["t", 390.0, 213.6, "6", "k", 25], ["line", 332.0, 195.2, 408.0, 195.2, "b"], ["ring", 329.0, 139.8, 42.0, 58.4], ["t", 299.5, 169.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 6 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 350.0, 161.2, "10", "k", 25], ["t", 390.0, 213.6, "6", "k", 25], ["line", 332.0, 195.2, 408.0, 195.2, "b"], ["ring", 329.0, 139.8, 42.0, 58.4], ["t", 299.5, 169.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 6 = ?"]}]]
  },
  "youdo-5": {
   "goal": "We find: how many students chose running in all.",
   "steps": [
+   "Look at the key. Blue is Grade 4. Orange is Grade 5.",
    "Find the 2 Running bars. The scale goes up in 2s.",
-   "Grade 4 is 6 and Grade 5 is 9.",
-   "In all means add: 6 + 9 = 15.",
-   "So 15 students chose running in all."
+   "Look across from the top of each bar: Grade 4 is 6 and Grade 5 is 9.",
+   "Put the 2 bars together: 6 + 9.",
+   "So 6 + 9 = 15. 15 students chose running in all."
   ],
-  "why": "In all means we put both grades together.",
+  "why": "Both grades together make all the students who chose running.",
   "say": [
-   "In all means add.",
-   "6 + 9 = 15."
+   "I put the 2 bars together.",
+   "6 + 9 = 15.",
+   "15 students chose running."
   ],
   "answer": "6 + 9 = 15 students.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 154.0, 28.8, 134.8, 34], ["ring", 324.0, 28.8, 134.8, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 448.0, 191.2, 44.0, 86.8], ["ring", 488.0, 151.9, 44.0, 126.1]]}, {"k": "own", "h": 290, "marks": [["ring", 448.0, 191.2, 44.0, 86.8], ["ring", 488.0, 151.9, 44.0, 126.1], ["arrow", 450.0, 195.2, 70.5, 195.2], ["arrow", 490.0, 155.9, 70.5, 155.9], ["t", 470.0, 213.6, "6", "k", 25], ["t", 510.0, 174.3, "9", "k", 25]]}, [{"k": "own", "h": 240, "marks": [["t", 470.0, 217.4, "6", "k", 25], ["t", 510.0, 178.1, "9", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "b"], [9, "9", "o"]], "top": "?"}]}], [{"k": "own", "h": 240, "marks": [["t", 470.0, 217.4, "6", "k", 25], ["t", 510.0, 178.1, "9", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "b"], [9, "9", "o"]], "top": "15"}]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 154.0, 28.8, 134.8, 34], ["ring", 324.0, 28.8, 134.8, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 448.0, 191.2, 44.0, 86.8], ["ring", 488.0, 151.9, 44.0, 126.1]]}, {"k": "own", "h": 290, "marks": [["ring", 448.0, 191.2, 44.0, 86.8], ["ring", 488.0, 151.9, 44.0, 126.1], ["arrow", 450.0, 195.2, 70.5, 195.2], ["arrow", 490.0, 155.9, 70.5, 155.9], ["t", 470.0, 213.6, "6", "k", 25], ["t", 510.0, 174.3, "9", "k", 25]]}, [{"k": "own", "h": 240, "marks": [["t", 470.0, 217.4, "6", "k", 25], ["t", 510.0, 178.1, "9", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "b"], [9, "9", "o"]], "top": "?"}]}], [{"k": "own", "h": 240, "marks": [["t", 470.0, 217.4, "6", "k", 25], ["t", 510.0, 178.1, "9", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "b"], [9, "9", "o"]], "top": "?"}]}]]
  },
  "youdo-6": {
   "goal": "We find: how many more students chose football than swimming.",
   "steps": [
-   "Find the Football and Swimming bars for both grades. The scale goes up in 2s.",
-   "Football: Grade 4 is 14 and Grade 5 is 10.",
-   "Swimming: Grade 4 is 10 and Grade 5 is 6.",
-   "Football: 14 + 10 = 24. Swimming: 10 + 6 = 16.",
-   "Subtract: 24 − 16 = 8.",
-   "So 8 more students chose football than swimming."
+   "Look at the key. Blue is Grade 4. Orange is Grade 5.",
+   "Find the Football bars and the Swimming bars. The scale goes up in 2s.",
+   "Put the 2 Football bars together: 14 + 10 = 24.",
+   "Put the 2 Swimming bars together: 10 + 6 = 16.",
+   "Football has more. Find the extra part: 24 − 16.",
+   "So 24 − 16 = 8. 8 more students chose football than swimming."
   ],
-  "why": "We find each total first, then the difference between the 2 totals.",
+  "why": "We find each total first. Then we find the extra part.",
   "say": [
-   "I add each pair.",
+   "I add each pair of bars.",
    "14 + 10 = 24.",
    "10 + 6 = 16.",
    "24 − 16 = 8 more."
   ],
   "answer": "Football 14 + 10 = 24. Swimming 10 + 6 = 16. 24 − 16 = 8 more students.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 290, "marks": [["ring", 154.0, 28.8, 134.8, 34], ["ring", 324.0, 28.8, 134.8, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 88.0, 86.2, 44.0, 191.8], ["ring", 128.0, 138.8, 44.0, 139.2], ["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8]]}, [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"]], "under": [[0, 1, "16"]]}]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"], [8, "?", "w", "d"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"], [8, "8", "w", "d"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = 8"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 154.0, 28.8, 134.8, 34], ["ring", 324.0, 28.8, 134.8, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 88.0, 86.2, 44.0, 191.8], ["ring", 128.0, 138.8, 44.0, 139.2], ["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8]]}, {"k": "own", "h": 290, "marks": [["ring", 88.0, 86.2, 44.0, 191.8], ["ring", 128.0, 138.8, 44.0, 139.2], ["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8], ["arrow", 90.0, 90.2, 70.5, 90.2], ["arrow", 130.0, 142.8, 70.5, 142.8], ["arrow", 330.0, 142.8, 70.5, 142.8], ["arrow", 370.0, 195.2, 70.5, 195.2], ["t", 110.0, 108.6, "14", "k", 25], ["t", 150.0, 161.2, "10", "k", 25], ["t", 350.0, 161.2, "10", "k", 25], ["t", 390.0, 213.6, "6", "k", 25]]}, [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "?"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"]], "under": [[0, 1, "?"]]}]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"], [8, "?", "w", "d"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"], [8, "?", "w", "d"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = ?"]}]]
+ },
+ "pre-1": {
+  "goal": "We find: the next number in 2s.",
+  "steps": [
+   "4 to 6 is a jump of 2.",
+   "Keep the same jump. Add 2 to 6.",
+   "So 6 + 2 = 8. Write 8."
+  ],
+  "why": "The numbers on a scale go up in equal jumps.",
+  "say": [
+   "Count in 2s.",
+   "Each jump is 2."
+  ],
+  "answer": "The next number is 8.",
+  "pic": {
+   "fp": "lklrmt",
+   "see": [
+    ["Draw a scale in 2s. Find 4. Jump 2 to 6.", {"k": "line", "lo": 0, "hi": 10, "step": 2, "ask": [], "jumps": [[4, 6, "+ 2"]], "lab": [0, 2, 4, 6, 10]}],
+    ["Jump 2 more. Where do you land?", {"k": "line", "lo": 0, "hi": 10, "step": 2, "ask": [8], "jumps": [[4, 6, "+ 2"], [6, 8, "+ 2"]], "lab": [0, 2, 4, 6, 10]}],
+    ["So add 2 to 6. Write the number.", [{"k": "line", "lo": 0, "hi": 10, "step": 2, "ask": [8], "jumps": [[4, 6, "+ 2"], [6, 8, "+ 2"]], "lab": [0, 2, 4, 6, 10]}, {"k": "eq", "rows": ["6 + 2 = ?"]}]]
+   ]
+  },
+  "fill": ["8", "8"]
+ },
+ "pre-2": {
+  "goal": "We find: how many more 13 is than 8.",
+  "steps": [
+   "Put 8 under 13. 8 match 8.",
+   "Take the 8 away from 13.",
+   "So 13 − 8 = 5. 13 is 5 more than 8."
+  ],
+  "why": "How many more means the difference between the 2 numbers.",
+  "say": [
+   "Match the 8.",
+   "Count the extra ones."
+  ],
+  "answer": "13 is 5 more than 8.",
+  "pic": {
+   "fp": "lkjy8x",
+   "see": [
+    ["Draw 13 squares. Draw 8 squares under them. Start at the same place.", {"k": "bar", "rows": [{"lab": "13", "n": [13, 1, "", "o"]}, {"lab": "8", "n": [8, 1, "", "g"]}]}],
+    ["Match 8 with 8. They are the same.", {"k": "bar", "rows": [{"lab": "13", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "8", "n": [8, 1, "", "g"], "under": [[0, 7, "8 match"]]}]}],
+    ["So count the squares with no partner. Write how many more.", [{"k": "bar", "rows": [{"lab": "13", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[8, 12, "?"]]}, {"lab": "8", "n": [8, 1, "", "g"]}]}, {"k": "eq", "rows": ["13 − 8 = ?"]}]]
+   ]
+  },
+  "fill": ["5", "5"]
+ },
+ "wedo-2": {
+  "goal": "We decide: is each line on the museum scale worth 1?",
+  "steps": [
+   "The numbers go up in 200s: 0, 200, 400.",
+   "There is 1 light line halfway between 2 numbers.",
+   "Find half of 200.",
+   "So 200 ÷ 2 = 100. Each line is worth 100, not 1. Circle False."
+  ],
+  "why": "Read 2 numbers on the scale. Then share the jump between the spaces.",
+  "say": [
+   "Read the numbers on the scale.",
+   "They go up in 200s.",
+   "Find the light line."
+  ],
+  "answer": "False. The numbers go up in 200s. The light lines are worth 100.",
+  "pic": {
+   "fp": "1f3ku0b",
+   "make": [
+    ["Make the museum scale on the floor. Walk along it. Read each number.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 200, 400, 600, 800, 1000]}],
+    ["Stand on 0. Jump to 200. How many spaces did you go over?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "jumps": [[0, 200, "2 spaces"]], "lab": [0, 200, 400, 600, 800, 1000]}],
+    ["Put an empty card on the light line between 0 and 200. Is it worth 1?", {"k": "line", "lo": 0, "hi": 400, "step": 100, "ask": [100], "lab": [0, 200, 400]}]
+   ],
+   "see": [
+    ["Draw the museum scale. Read the numbers: 0, 200, 400, 600, 800, 1,000.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "vert": true, "lab": [0, 200, 400, 600, 800, 1000]}],
+    ["Jump from one number to the next. Each jump is 200.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "vert": true, "jumps": [[0, 200, "+ 200"], [200, 400, "+ 200"], [400, 600, "+ 200"], [600, 800, "+ 200"], [800, 1000, "+ 200"]], "lab": [0, 200, 400, 600, 800, 1000]}],
+    ["Look at the light line between 0 and 200. It is halfway. What is it worth?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "vert": true, "ask": [100], "jumps": [[0, 200, "+ 200"]], "lab": [0, 200, 400, 600, 800, 1000]}],
+    ["If each line is worth 1, the scale looks like this. Is it the museum scale?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "vert": true, "jumps": [[0, 1, "+ 1"], [1, 2, "+ 1"], [2, 3, "+ 1"], [3, 4, "+ 1"], [4, 5, "+ 1"], [5, 6, "+ 1"], [6, 7, "+ 1"], [7, 8, "+ 1"], [8, 9, "+ 1"], [9, 10, "+ 1"]], "lab": 1}],
+    ["So find half of 200. Circle True or False.", [{"k": "line", "lo": 0, "hi": 400, "step": 100, "ask": [100], "jumps": [[0, 200, "+ 200"]], "lab": [0, 200, 400]}, {"k": "eq", "rows": ["200 ÷ 2 = ?"]}]]
+   ]
+  },
+  "fill": ["100", "100"]
+ },
+ "ido-1": {
+  "goal": "We find: the day when the most children had home lunch.",
+  "steps": [
+   "Orange is home lunch. Look only at the orange bars.",
+   "Read 4 of the bars: Sun 8, Tue 7, Wed 10, Thu 5.",
+   "So Mon is 11. It is the most. Circle Mon."
+  ],
+  "why": "The tallest bar shows the most. The key tells us which bars to read.",
+  "say": [
+   "Orange is home lunch.",
+   "I read only the orange bars.",
+   "The tallest one is the most."
+  ],
+  "answer": "Mon. 11 children had home lunch.",
+  "pic": {
+   "fp": "y4sc7h",
+   "make": [
+    ["Look at the orange bars. Build a cube train for Sun, Tue and Thu: 8, 7 and 5 cubes.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Sun", "n": [8, 1, "", "o"]}, {"lab": "Tue", "n": [7, 1, "", "o"]}, {"lab": "Thu", "n": [5, 1, "", "o"]}]}]],
+    ["Now start the trains for Mon and Wed. Read their orange bars. Finish both trains.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Sun", "n": [8, 1, "", "o"]}, {"lab": "Mon", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1.4, "?", "w"]]}, {"lab": "Tue", "n": [7, 1, "", "o"]}, {"lab": "Wed", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1.4, "?", "w"]]}, {"lab": "Thu", "n": [5, 1, "", "o"]}]}]]
+   ],
+   "see": [
+    ["Look at the graph and its key. Orange is home lunch. Blue is school lunch.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["ring", 364, 28, 184, 36]]}],
+    ["Cover the blue bars. We need only the orange bars.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["ring", 364, 28, 184, 36], ["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"]]}],
+    ["Read the short orange bars. Sun is 8, Tue is 7, Thu is 5.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"], ["t", 145, 172, "8", "r", 26], ["t", 369, 188, "7", "r", 26], ["t", 593, 219, "5", "r", 26]]}],
+    ["Mon and Wed are the tall ones. Put a ruler on the top of Wed: 10. Look at Mon.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"], ["line", 70, 157.8, 630, 157.8, "r"], ["t", 481, 140, "10", "r", 26], ["t", 257, 122, "?", "r", 26]]}],
+    ["So find the tallest orange bar. Circle its day.", [{"k": "own", "marks": [["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"]], "h": 230}, {"k": "cards", "items": ["Sun", "Mon", "Tue", "Wed", "Thu"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the sport that the most Grade 5 students chose.",
+  "steps": [
+   "Orange is Grade 5. Look only at the orange bars.",
+   "Read 3 of the bars: football 10, swimming 6, running 9.",
+   "So basketball is 12. It is the most. Circle Basketball."
+  ],
+  "why": "The tallest bar shows the most. The key tells us which bars to read.",
+  "say": [
+   "Orange is Grade 5.",
+   "I read only the orange bars.",
+   "The tallest one is the most."
+  ],
+  "answer": "Basketball. 12 Grade 5 students chose it.",
+  "pic": {
+   "fp": "9wklxj",
+   "make": [
+    ["Look at the orange bars. Build cube trains for swimming and running: 6 and 9 cubes.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Swimming", "n": [6, 1, "", "o"]}, {"lab": "Running", "n": [9, 1, "", "o"]}]}]],
+    ["Now start football and basketball. Read their orange bars. Finish both trains.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Football", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1.4, "?", "w"]]}, {"lab": "Basketball", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1.4, "?", "w"]]}, {"lab": "Swimming", "n": [6, 1, "", "o"]}, {"lab": "Running", "n": [9, 1, "", "o"]}]}]]
+   ],
+   "see": [
+    ["Look at the graph and its key. Orange is Grade 5.", {"k": "own", "marks": [["ring", 322, 28, 130, 36]]}],
+    ["Cover the blue bars. We need only the orange bars.", {"k": "own", "marks": [["ring", 322, 28, 130, 36], ["fill", 90, 88.2, 39, 184.8, "w"], ["fill", 210, 167, 39, 106, "w"], ["fill", 330, 140.8, 39, 132.2, "w"], ["fill", 450, 193.2, 39, 79.8, "w"]]}],
+    ["Read the short orange bars. Swimming is 6. Running is halfway from 8 to 10: 9.", {"k": "own", "marks": [["fill", 90, 88.2, 39, 184.8, "w"], ["fill", 210, 167, 39, 106, "w"], ["fill", 330, 140.8, 39, 132.2, "w"], ["fill", 450, 193.2, 39, 79.8, "w"], ["t", 390, 178, "6", "r", 24], ["t", 510, 138, "9", "r", 24]]}],
+    ["Put a ruler on the top of football: 10. Look at basketball.", {"k": "own", "marks": [["fill", 90, 88.2, 39, 184.8, "w"], ["fill", 210, 167, 39, 106, "w"], ["fill", 330, 140.8, 39, 132.2, "w"], ["fill", 450, 193.2, 39, 79.8, "w"], ["line", 70, 142.8, 550, 142.8, "r"], ["t", 150, 126, "10", "r", 24], ["t", 270, 96, "?", "r", 24]]}],
+    ["So find the tallest orange bar. Circle the sport.", [{"k": "own", "marks": [["fill", 90, 88.2, 39, 184.8, "w"], ["fill", 210, 167, 39, 106, "w"], ["fill", 330, 140.8, 39, 132.2, "w"], ["fill", 450, 193.2, 39, 79.8, "w"]], "h": 230}, {"k": "cards", "items": ["Football", "Basketball", "Swimming", "Running"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the sport with a difference of 3 between the grades.",
+  "steps": [
+   "Football: 14 − 10 = 4. No.",
+   "Basketball: 12 − 8 = 4. No.",
+   "Swimming: 10 − 6 = 4. No.",
+   "So running is 9 − 6 = 3. Circle d) Running."
+  ],
+  "why": "The difference is how much taller one bar is than the other bar.",
+  "say": [
+   "I read both bars.",
+   "I subtract to find the difference.",
+   "Running has a difference of 3."
+  ],
+  "answer": "d) Running, because 9 − 6 = 3.",
+  "pic": {
+   "fp": "1toy82j",
+   "make": [
+    ["Football: make a blue train of 14 and an orange train of 10. Count the extra cubes: 4.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[10, 13, "extra"]]}, {"lab": "Grade 5", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}]],
+    ["Basketball: make a blue train of 8 and an orange train of 12. Count the extra cubes: 4.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "Grade 5", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[8, 11, "extra"]]}]}]],
+    ["Swimming: finish trains of 10 and 6. Running: finish trains of 6 and 9. Count the extra cubes.", [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"lab": "Swim: G4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [4, "?", "w", "d"]]}, {"lab": "Swim: G5", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "Run: G4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "Run: G5", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [3, "?", "w", "d"]]}]}]]
+   ],
+   "see": [
+    ["Look at the graph. Each sport has 2 bars: blue for Grade 4, orange for Grade 5.", {"k": "own", "marks": [["ring", 152, 28, 300, 36]]}],
+    ["Read the 2 football bars: 14 and 10. The difference is 14 − 10 = 4. Not 3.", [{"k": "own", "marks": [["ring", 84, 82, 92, 194]], "h": 200}, {"k": "tab", "head": ["Sport", "Grade 4", "Grade 5", "Difference"], "rows": [["Football", "14", "10", "4"]]}]],
+    ["Read the 2 basketball bars: 8 and 12. The difference is 12 − 8 = 4. Not 3.", [{"k": "own", "marks": [["ring", 204, 108, 92, 168]], "h": 200}, {"k": "tab", "head": ["Sport", "Grade 4", "Grade 5", "Difference"], "rows": [["Football", "14", "10", "4"], ["Basketball", "8", "12", "4"]]}]],
+    ["Read the swimming bars and the running bars. Write the numbers in the table.", [{"k": "own", "marks": [["ring", 324, 134, 92, 142], ["ring", 444, 147, 92, 129]], "h": 200}, {"k": "tab", "head": ["Sport", "Grade 4", "Grade 5", "Difference"], "rows": [["Football", "14", "10", "4"], ["Basketball", "8", "12", "4"], ["Swimming", "10", "6", "?"], ["Running", "6", "9", "?"]]}]],
+    ["So find the last 2 differences. Circle the sport with a difference of 3.", [{"k": "tab", "head": ["Sport", "Grade 4", "Grade 5", "Difference"], "rows": [["Football", "14", "10", "4"], ["Basketball", "8", "12", "4"], ["Swimming", "10", "6", "?"], ["Running", "6", "9", "?"]]}, {"k": "cards", "items": ["a) Football", "b) Basketball", "c) Swimming", "d) Running"]}]]
+   ]
+  },
+  "fill": ["4", "3"],
+  "mid": {"3": ["4", null]}
+ },
+ "youdo-7": {
+  "goal": "We decide: why is Mo wrong?",
+  "steps": [
+   "Blue is Grade 4. The blue swimming bar is at 10.",
+   "Orange is Grade 5. The orange swimming bar is at 6.",
+   "So 10 is more than 6. Grade 4 has more. Mo is wrong."
+  ],
+  "why": "Read both bars and compare the numbers. The taller bar shows more students.",
+  "say": [
+   "Grade 4 is 10.",
+   "Grade 5 is 6.",
+   "More Grade 4 students chose swimming."
+  ],
+  "answer": "Grade 4: 10. Grade 5: 6. Grade 4 has more, so Mo is wrong.",
+  "pic": {
+   "fp": "1i54z8y",
+   "make": [
+    ["Read the 2 swimming bars. Take 1 blue cube for each Grade 4 student. Start like this.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [7, "?", "w"]]}]}]],
+    ["Take 1 orange cube for each Grade 5 student. Start both trains at the same place.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [7, "?", "w"]]}, {"lab": "Grade 5", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [3, "?", "w"]]}]}]],
+    ["Finish both trains. Which train is longer? How many cubes are in each one?", {"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[10, "? cubes", "b"]]}, {"lab": "Grade 5", "parts": [[6, "? cubes", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the graph. Find the swimming bars. Blue is Grade 4. Orange is Grade 5.", {"k": "own", "marks": [["ring", 152, 28, 300, 36], ["ring", 324, 134, 92, 142]]}],
+    ["Put a ruler on the top of the blue bar. Go left to the scale. Read Grade 4.", {"k": "own", "marks": [["line", 70, 142.8, 368, 142.8, "r"], ["ring", 34, 128, 32, 29]]}],
+    ["Put a ruler on the top of the orange bar. Go left to the scale. Read Grade 5.", {"k": "own", "marks": [["line", 70, 195.2, 408, 195.2, "r"], ["ring", 34, 181, 32, 29]]}],
+    ["Mo says the orange bar is taller. Compare the tops of the 2 bars.", [{"k": "own", "marks": [["line", 70, 142.8, 368, 142.8, "r"], ["line", 70, 195.2, 408, 195.2, "r"]], "h": 230}, {"k": "cards", "items": ["Mo: Grade 5 > Grade 4"]}]],
+    ["So write the 2 numbers. Write which grade has more.", [{"k": "own", "marks": [["ring", 324, 134, 92, 142]], "h": 230}, {"k": "tab", "head": ["Grade 4", "Grade 5", "Grade with more"], "rows": [["?", "?", "?"]]}]]
+   ]
+  },
+  "fill": ["10", "6", "4"]
  }
 }

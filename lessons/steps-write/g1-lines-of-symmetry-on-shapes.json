@@ -48,8 +48,8 @@
   "goal": "We find: the vertical line of symmetry on each shape.",
   "steps": [
    "A vertical line goes straight down.",
-   "Rectangle: fold left onto right. The halves fit exactly, corner on corner.",
-   "Triangle: fold left onto right. The halves fit exactly, corner on corner.",
+   "Rectangle: picture the left half folding over the right half. Do the halves fit, corner on corner?",
+   "Triangle: do the same. Do the halves fit, corner on corner?",
    "So draw a line straight down the middle of each shape. Both sides are the same."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that match.",
@@ -59,17 +59,18 @@
    "Both sides are the same."
   ],
   "answer": "A vertical line straight down the middle of the rectangle and of the triangle. Both sides are the same.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["arrow", 126, 20, 126, 138, "b"]]}, {"k": "own", "marks": [["ring", 8, 8, 86, 140], ["fill", 18, 18, 32.75, 120, "y"], ["arrow", 34, 78, 67, 78, "b"]]}, {"k": "own", "marks": [["ring", 158, 8, 131, 140], ["path", "M223.5,18 L169,138 L223.5,138 Z", "y"], ["arrow", 203, 108, 244, 108, "b"]]}, {"k": "own", "marks": [["line", 50.75, 8, 50.75, 148, "r"], ["line", 223.5, 8, 223.5, 148, "r"]]}]
  },
  "exit-1": {
   "goal": "We decide: does this triangle have a vertical line of symmetry.",
   "steps": [
    "Picture a line straight down the middle of the triangle.",
    "Picture the left part folding over that line.",
-   "Check each corner and each edge. The 2 parts do not fit exactly.",
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
    "So circle No. When I fold it, the sides do not match."
   ],
-  "why": "A line of symmetry needs 2 halves that fit exactly; these do not.",
+  "why": "A line of symmetry needs 2 halves that fit exactly. These do not.",
   "say": [
    "I fold on the line.",
    "The two sides do not match.",
@@ -82,7 +83,7 @@
   "steps": [
    "The dashed line cuts the oval into 2 parts.",
    "Picture the left part folding over the dashed line.",
-   "Check all around the edge. The 2 parts fit exactly.",
+   "Check all around the edge. Do the 2 parts fit exactly?",
    "So circle Yes. It is symmetrical because both sides are the same."
   ],
   "why": "When 2 halves fit exactly on a fold, the line is a line of symmetry.",
@@ -97,13 +98,13 @@
   "goal": "We decide: are the two halves the same.",
   "steps": [
    "Flip the left half over in your mind.",
-   "Put it on the right half. They fit exactly.",
+   "Put it on the right half. Do they fit exactly?",
    "So yes, the halves are the same. One is a mirror of the other."
   ],
   "why": "A flipped half that fits exactly is the mirror of the other half.",
   "say": [
-   "Flip one half over.",
-   "The halves match like a mirror.",
+   "I flip one half over.",
+   "It fits on the other half.",
    "Yes, they are the same."
   ],
   "answer": "Yes (one is a mirror of the other)."
@@ -113,14 +114,14 @@
   "steps": [
    "The dashed line cuts the shape into 2 parts.",
    "Picture the left part folding over the dashed line.",
-   "Check each corner and each edge. The 2 parts do not fit exactly.",
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
    "So circle No. The two sides are not the same."
   ],
-  "why": "A line in the middle is not always a line of symmetry; the halves must match.",
+  "why": "A line in the middle is not always a line of symmetry. The halves must match.",
   "say": [
    "Middle is not enough.",
    "The halves must match.",
-   "No, the sides are not the same."
+   "The sides are not the same."
   ],
   "answer": "No. The two sides are not the same."
  },
@@ -128,9 +129,9 @@
   "goal": "We find: the vertical line of symmetry on each shape.",
   "steps": [
    "A vertical line goes straight down.",
-   "House: fold left onto right from the top vertex. The halves fit exactly.",
-   "Rhombus: fold left onto right from the top vertex. The halves fit exactly.",
-   "So draw a line straight down the middle of each shape, top vertex to bottom."
+   "House: picture the left half folding over the right half. Do the halves fit, corner on corner?",
+   "Rhombus: do the same. Do the halves fit, corner on corner?",
+   "So draw a line straight down the middle of each shape, from the top vertex to the bottom."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that fit exactly.",
   "say": [
@@ -144,8 +145,8 @@
   "goal": "We find: the vertical line of symmetry on each shape.",
   "steps": [
    "A vertical line goes straight down.",
-   "Trapezoid: fold left onto right. The halves fit exactly, corner on corner.",
-   "Kite: fold left onto right. The halves fit exactly, corner on corner.",
+   "Trapezoid: picture the left half folding over the right half. Do the halves fit, corner on corner?",
+   "Kite: do the same. Do the halves fit, corner on corner?",
    "So draw a vertical line down the middle of each shape."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that fit exactly.",
@@ -160,8 +161,8 @@
   "goal": "We find: the vertical line of symmetry on each shape.",
   "steps": [
    "A vertical line goes straight down.",
-   "Hexagon: fold left onto right. The halves fit exactly, corner on corner.",
-   "Pentagon: fold left onto right. The halves fit exactly, corner on corner.",
+   "Hexagon: picture the left half folding over the right half. Do the halves fit, corner on corner?",
+   "Pentagon: do the same. Do the halves fit, corner on corner?",
    "So draw a vertical line down the middle of each shape."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that fit exactly.",
@@ -176,51 +177,384 @@
   "goal": "We find: the whole shape, and its sides and vertices.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
-   "Count the squares from each vertex straight across to the line.",
-   "Count the same number of squares on the other side. Mark a new vertex.",
-   "Join the vertices. The slope goes the other way.",
+   "Count the squares from the other vertex across to the line.",
+   "Count the same number on the other side. Mark the new vertex.",
+   "Join the new vertex to the half with a ruler.",
+   "Count the sides. Then count the vertices.",
    "So it is a triangle with 3 sides and 3 vertices."
   ],
   "why": "Each new vertex is the same distance from the line as its partner.",
   "say": [
-   "I draw the same",
-   "on the other side.",
+   "I draw the same shape.",
+   "It is on the other side.",
    "It is a triangle."
   ],
-  "answer": "A triangle: 3 sides and 3 vertices."
+  "answer": "A triangle: 3 sides and 3 vertices.",
+  "keep": [{"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 177.0, "o"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 177.0, 102, 177.0], ["t", 147.0, 164.4, "1", "k", 24], ["t", 117.0, 164.4, "2", "k", 24]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 177.0, 102, 177.0], ["t", 147.0, 164.4, "1", "k", 24], ["t", 117.0, 164.4, "2", "k", 24], ["arrow", 102, 177.0, 42.0, 177.0], ["t", 87.0, 164.4, "1", "k", 24], ["t", 57.0, 164.4, "2", "k", 24], ["dot", 42.0, 177.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,177.0 L102.0,177.0", "r"], ["dot", 42.0, 177.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,177.0 L102.0,177.0", "r"], ["t", 102.0, 187.8, "1", "b", 22], ["t", 62.0, 98.0, "2", "b", 22], ["t", 142.0, 98.0, "?", "r", 22], ["dot", 162.0, 177.0, "r"], ["dot", 42.0, 177.0, "r"], ["dot", 102.0, 27.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,177.0 L102.0,177.0", "r"], ["t", 102.0, 187.8, "1", "b", 22], ["t", 62.0, 98.0, "2", "b", 22], ["t", 142.0, 98.0, "3", "b", 22], ["dot", 162.0, 177.0, "r"], ["dot", 42.0, 177.0, "r"], ["dot", 102.0, 27.0, "r"], ["t", 102.0, 225.9, "triangle: 3 sides, 3 vertices", "b", 30]], "crop": [-68.0, -8.0, 340.0, 247.8]}],
+  "seePics": [{"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 177.0, "o"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["t", 124.5, 14.4, "stays", "b", 22], ["t", 124.5, 164.4, "stays", "b", 22]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 177.0, 102, 177.0], ["t", 147.0, 164.4, "1", "k", 24], ["t", 117.0, 164.4, "2", "k", 24]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 177.0, 102, 177.0], ["t", 147.0, 164.4, "1", "k", 24], ["t", 117.0, 164.4, "2", "k", 24], ["arrow", 102, 177.0, 42.0, 177.0], ["t", 87.0, 164.4, "?", "r", 24], ["t", 57.0, 164.4, "?", "r", 24]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 177.0, 102, 177.0], ["t", 147.0, 164.4, "1", "k", 24], ["t", 117.0, 164.4, "2", "k", 24], ["arrow", 102, 177.0, 42.0, 177.0], ["t", 87.0, 164.4, "1", "k", 24], ["t", 57.0, 164.4, "2", "k", 24], ["dot", 42.0, 177.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,177.0", "r"], ["t", 72.0, 177.0, "?", "r", 30], ["dot", 42.0, 177.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,177.0", "r"], ["t", 102.0, 187.8, "1", "b", 22], ["t", 62.0, 98.0, "2", "b", 22], ["t", 142.0, 98.0, "?", "r", 22], ["dot", 162.0, 177.0, "r"], ["dot", 42.0, 177.0, "r"], ["dot", 102.0, 27.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,177.0", "r"], ["t", 72.0, 177.0, "?", "r", 30], ["dot", 42.0, 177.0, "r"], ["t", 102.0, 225.9, "? sides and ? vertices", "r", 30]], "crop": [-28.9, -8.0, 261.8, 247.8]}]
  },
  "youdo-5": {
   "goal": "We find: the whole shape, and its sides and vertices.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
-   "Count the squares from each vertex straight across to the line.",
-   "Count the same number of squares on the other side. Mark a new vertex.",
-   "Join the vertices. The dashed line is not a side.",
+   "Take 1 other vertex. Count the squares across to the line.",
+   "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.",
+   "Join the new vertices in order with a ruler.",
+   "Count the sides. Then count the vertices.",
    "So it is a pentagon with 5 sides and 5 vertices."
   ],
   "why": "Each new vertex is the same distance from the line as its partner.",
   "say": [
-   "I draw the same",
-   "on the other side.",
+   "I draw the same shape.",
+   "It is on the other side.",
    "It is a pentagon."
   ],
-  "answer": "A pentagon: 5 sides and 5 vertices."
+  "answer": "A pentagon: 5 sides and 5 vertices.",
+  "keep": [{"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 87.0, "o"], ["dot", 162.0, 177.0, "o"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 87.0, "o"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 87.0, 102, 87.0], ["t", 147.0, 74.4, "1", "k", 24], ["t", 117.0, 74.4, "2", "k", 24]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 87.0, "o"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 87.0, 102, 87.0], ["t", 147.0, 74.4, "1", "k", 24], ["t", 117.0, 74.4, "2", "k", 24], ["arrow", 102, 87.0, 42.0, 87.0], ["t", 87.0, 74.4, "1", "k", 24], ["t", 57.0, 74.4, "2", "k", 24], ["dot", 42.0, 87.0, "r"], ["dot", 42.0, 177.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,87.0 L42.0,177.0 L102.0,177.0", "r"], ["dot", 42.0, 87.0, "r"], ["dot", 42.0, 177.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,87.0 L42.0,177.0 L102.0,177.0", "r"], ["t", 172.8, 132.0, "1", "b", 22], ["t", 102.0, 187.8, "2", "b", 22], ["t", 31.2, 132.0, "3", "b", 22], ["t", 64.4, 49.4, "4", "b", 22], ["t", 139.6, 49.4, "?", "r", 22], ["dot", 162.0, 87.0, "r"], ["dot", 162.0, 177.0, "r"], ["dot", 42.0, 177.0, "r"], ["dot", 42.0, 87.0, "r"], ["dot", 102.0, 27.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,87.0 L42.0,177.0 L102.0,177.0", "r"], ["t", 172.8, 132.0, "1", "b", 22], ["t", 102.0, 187.8, "2", "b", 22], ["t", 31.2, 132.0, "3", "b", 22], ["t", 64.4, 49.4, "4", "b", 22], ["t", 139.6, 49.4, "5", "b", 22], ["dot", 162.0, 87.0, "r"], ["dot", 162.0, 177.0, "r"], ["dot", 42.0, 177.0, "r"], ["dot", 42.0, 87.0, "r"], ["dot", 102.0, 27.0, "r"], ["t", 102.0, 225.9, "pentagon: 5 sides, 5 vertices", "b", 30]], "crop": [-68.0, -8.0, 340.0, 247.8]}],
+  "seePics": [{"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 87.0, "o"], ["dot", 162.0, 177.0, "o"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["t", 124.5, 14.4, "stays", "b", 22], ["t", 124.5, 164.4, "stays", "b", 22]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 87.0, "o"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 87.0, 102, 87.0], ["t", 147.0, 74.4, "1", "k", 24], ["t", 117.0, 74.4, "2", "k", 24]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 87.0, "o"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 87.0, 102, 87.0], ["t", 147.0, 74.4, "1", "k", 24], ["t", 117.0, 74.4, "2", "k", 24], ["arrow", 102, 87.0, 42.0, 87.0], ["t", 87.0, 74.4, "?", "r", 24], ["t", 57.0, 74.4, "?", "r", 24]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,27.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,177.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 87.0, "o"], ["dot", 162.0, 177.0, "o"], ["arrow", 162.0, 87.0, 102, 87.0], ["t", 147.0, 74.4, "1", "k", 24], ["t", 117.0, 74.4, "2", "k", 24], ["arrow", 102, 87.0, 42.0, 87.0], ["t", 87.0, 74.4, "1", "k", 24], ["t", 57.0, 74.4, "2", "k", 24], ["dot", 42.0, 87.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["dot", 162.0, 87.0, "o"], ["dot", 162.0, 177.0, "o"], ["dot", 42.0, 87.0, "r"], ["dot", 42.0, 177.0, "r"], ["arrow", 162.0, 87.0, 42.0, 87.0], ["arrow", 162.0, 177.0, 42.0, 177.0]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,87.0 L42.0,177.0", "r"], ["t", 72.0, 177.0, "?", "r", 30], ["dot", 42.0, 87.0, "r"], ["dot", 42.0, 177.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,87.0 L42.0,177.0", "r"], ["t", 172.8, 132.0, "1", "b", 22], ["t", 102.0, 187.8, "2", "b", 22], ["t", 31.2, 132.0, "3", "b", 22], ["t", 64.4, 49.4, "4", "b", 22], ["t", 139.6, 49.4, "?", "r", 22], ["dot", 162.0, 87.0, "r"], ["dot", 162.0, 177.0, "r"], ["dot", 42.0, 177.0, "r"], ["dot", 42.0, 87.0, "r"], ["dot", 102.0, 27.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,27.0 L42.0,87.0 L42.0,177.0", "r"], ["t", 72.0, 177.0, "?", "r", 30], ["dot", 42.0, 87.0, "r"], ["dot", 42.0, 177.0, "r"], ["t", 102.0, 225.9, "? sides and ? vertices", "r", 30]], "crop": [-28.9, -8.0, 261.8, 247.8]}]
  },
  "youdo-6": {
   "goal": "We find: the whole shape, and its sides and vertices.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
-   "Count the squares from each vertex straight across to the line.",
-   "Count the same number of squares on the other side. Mark a new vertex.",
-   "Join the vertices. Copy the vertices one at a time.",
+   "Take 1 other vertex. Count the squares across to the line.",
+   "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.",
+   "Join the new vertices in order with a ruler.",
+   "Count the sides. Then count the vertices.",
    "So it is a T shape with 8 sides and 8 vertices."
   ],
   "why": "Each new vertex is the same distance from the line as its partner.",
   "say": [
-   "I draw the same",
-   "on the other side.",
+   "I draw the same shape.",
+   "It is on the other side.",
    "It is a T shape."
   ],
-  "answer": "A T shape: 8 sides and 8 vertices."
+  "answer": "A T shape: 8 sides and 8 vertices.",
+  "keep": [{"k": "own", "marks": [["path", "M90.6,42.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,162.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 42.0, "o"], ["dot", 162.0, 72.0, "o"], ["dot", 132.0, 72.0, "o"], ["dot", 132.0, 162.0, "o"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,42.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,162.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 42.0, "o"], ["dot", 162.0, 72.0, "o"], ["dot", 132.0, 72.0, "o"], ["dot", 132.0, 162.0, "o"], ["arrow", 162.0, 42.0, 102, 42.0], ["t", 147.0, 29.4, "1", "k", 24], ["t", 117.0, 29.4, "2", "k", 24]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,42.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,162.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 42.0, "o"], ["dot", 162.0, 72.0, "o"], ["dot", 132.0, 72.0, "o"], ["dot", 132.0, 162.0, "o"], ["arrow", 162.0, 42.0, 102, 42.0], ["t", 147.0, 29.4, "1", "k", 24], ["t", 117.0, 29.4, "2", "k", 24], ["arrow", 102, 42.0, 42.0, 42.0], ["t", 87.0, 29.4, "1", "k", 24], ["t", 57.0, 29.4, "2", "k", 24], ["dot", 42.0, 42.0, "r"], ["dot", 42.0, 72.0, "r"], ["dot", 72.0, 72.0, "r"], ["dot", 72.0, 162.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,42.0 L42.0,42.0 L42.0,72.0 L72.0,72.0 L72.0,162.0 L102.0,162.0", "r"], ["dot", 42.0, 42.0, "r"], ["dot", 42.0, 72.0, "r"], ["dot", 72.0, 72.0, "r"], ["dot", 72.0, 162.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,42.0 L42.0,42.0 L42.0,72.0 L72.0,72.0 L72.0,162.0 L102.0,162.0", "r"], ["t", 172.8, 57.0, "1", "b", 22], ["t", 147.0, 82.8, "2", "b", 22], ["t", 142.8, 117.0, "3", "b", 22], ["t", 102.0, 172.8, "4", "b", 22], ["t", 61.2, 117.0, "5", "b", 22], ["t", 57.0, 82.8, "6", "b", 22], ["t", 31.2, 57.0, "7", "b", 22], ["t", 102.0, 31.2, "?", "r", 22], ["dot", 162.0, 42.0, "r"], ["dot", 162.0, 72.0, "r"], ["dot", 132.0, 72.0, "r"], ["dot", 132.0, 162.0, "r"], ["dot", 72.0, 162.0, "r"], ["dot", 72.0, 72.0, "r"], ["dot", 42.0, 72.0, "r"], ["dot", 42.0, 42.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,42.0 L42.0,42.0 L42.0,72.0 L72.0,72.0 L72.0,162.0 L102.0,162.0", "r"], ["t", 172.8, 57.0, "1", "b", 22], ["t", 147.0, 82.8, "2", "b", 22], ["t", 142.8, 117.0, "3", "b", 22], ["t", 102.0, 172.8, "4", "b", 22], ["t", 61.2, 117.0, "5", "b", 22], ["t", 57.0, 82.8, "6", "b", 22], ["t", 31.2, 57.0, "7", "b", 22], ["t", 102.0, 31.2, "8", "b", 22], ["dot", 162.0, 42.0, "r"], ["dot", 162.0, 72.0, "r"], ["dot", 132.0, 72.0, "r"], ["dot", 132.0, 162.0, "r"], ["dot", 72.0, 162.0, "r"], ["dot", 72.0, 72.0, "r"], ["dot", 42.0, 72.0, "r"], ["dot", 42.0, 42.0, "r"], ["t", 102.0, 225.9, "T shape: 8 sides, 8 vertices", "b", 30]], "crop": [-62.4, -8.0, 328.8, 247.8]}],
+  "seePics": [{"k": "own", "marks": [["path", "M90.6,42.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,162.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 42.0, "o"], ["dot", 162.0, 72.0, "o"], ["dot", 132.0, 72.0, "o"], ["dot", 132.0, 162.0, "o"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,42.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,162.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["t", 124.5, 29.4, "stays", "b", 22], ["t", 124.5, 149.4, "stays", "b", 22]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,42.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,162.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 42.0, "o"], ["dot", 162.0, 72.0, "o"], ["dot", 132.0, 72.0, "o"], ["dot", 132.0, 162.0, "o"], ["arrow", 162.0, 42.0, 102, 42.0], ["t", 147.0, 29.4, "1", "k", 24], ["t", 117.0, 29.4, "2", "k", 24]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,42.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,162.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 42.0, "o"], ["dot", 162.0, 72.0, "o"], ["dot", 132.0, 72.0, "o"], ["dot", 132.0, 162.0, "o"], ["arrow", 162.0, 42.0, 102, 42.0], ["t", 147.0, 29.4, "1", "k", 24], ["t", 117.0, 29.4, "2", "k", 24], ["arrow", 102, 42.0, 42.0, 42.0], ["t", 87.0, 29.4, "?", "r", 24], ["t", 57.0, 29.4, "?", "r", 24]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M90.6,42.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["path", "M90.6,162.0 a11.4,11.4 0 1 0 22.8,0 a11.4,11.4 0 1 0 -22.8,0", "b"], ["dot", 162.0, 42.0, "o"], ["dot", 162.0, 72.0, "o"], ["dot", 132.0, 72.0, "o"], ["dot", 132.0, 162.0, "o"], ["arrow", 162.0, 42.0, 102, 42.0], ["t", 147.0, 29.4, "1", "k", 24], ["t", 117.0, 29.4, "2", "k", 24], ["arrow", 102, 42.0, 42.0, 42.0], ["t", 87.0, 29.4, "1", "k", 24], ["t", 57.0, 29.4, "2", "k", 24], ["dot", 42.0, 42.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["dot", 162.0, 42.0, "o"], ["dot", 162.0, 72.0, "o"], ["dot", 132.0, 72.0, "o"], ["dot", 132.0, 162.0, "o"], ["dot", 42.0, 42.0, "r"], ["dot", 42.0, 72.0, "r"], ["dot", 72.0, 72.0, "r"], ["dot", 72.0, 162.0, "r"], ["arrow", 162.0, 42.0, 42.0, 42.0], ["arrow", 162.0, 72.0, 42.0, 72.0], ["arrow", 132.0, 72.0, 72.0, 72.0], ["arrow", 132.0, 162.0, 72.0, 162.0]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,42.0 L42.0,42.0 L42.0,72.0 L72.0,72.0 L72.0,162.0", "r"], ["t", 87.0, 162.0, "?", "r", 30], ["dot", 42.0, 42.0, "r"], ["dot", 42.0, 72.0, "r"], ["dot", 72.0, 72.0, "r"], ["dot", 72.0, 162.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,42.0 L42.0,42.0 L42.0,72.0 L72.0,72.0 L72.0,162.0", "r"], ["t", 172.8, 57.0, "1", "b", 22], ["t", 147.0, 82.8, "2", "b", 22], ["t", 142.8, 117.0, "3", "b", 22], ["t", 102.0, 172.8, "4", "b", 22], ["t", 61.2, 117.0, "5", "b", 22], ["t", 57.0, 82.8, "6", "b", 22], ["t", 31.2, 57.0, "7", "b", 22], ["t", 102.0, 31.2, "?", "r", 22], ["dot", 162.0, 42.0, "r"], ["dot", 162.0, 72.0, "r"], ["dot", 132.0, 72.0, "r"], ["dot", 132.0, 162.0, "r"], ["dot", 72.0, 162.0, "r"], ["dot", 72.0, 72.0, "r"], ["dot", 42.0, 72.0, "r"], ["dot", 42.0, 42.0, "r"]], "crop": [-8.0, -8.0, 220.0, 220.0]}, {"k": "own", "marks": [["path", "M102.0,42.0 L42.0,42.0 L42.0,72.0 L72.0,72.0 L72.0,162.0", "r"], ["t", 87.0, 162.0, "?", "r", 30], ["dot", 42.0, 42.0, "r"], ["dot", 42.0, 72.0, "r"], ["dot", 72.0, 72.0, "r"], ["dot", 72.0, 162.0, "r"], ["t", 102.0, 225.9, "? sides and ? vertices", "r", 30]], "crop": [-28.9, -8.0, 261.8, 247.8]}]
+ },
+ "warm-3": {
+  "goal": "We find: 43, 53, ?",
+  "steps": [
+   "43 to 53 is 10 more.",
+   "Every number goes up 10.",
+   "53 and 10 more is 63.",
+   "So the missing number is 63."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "43, 53, 63."
+  ],
+  "answer": "The missing number is 63."
+ },
+ "pre-0": {
+  "goal": "We decide: is the line vertical or horizontal?",
+  "steps": [
+   "Horizontal means flat, side to side.",
+   "Vertical means straight up and down.",
+   "So the line goes up and down. It is vertical."
+  ],
+  "why": "Vertical is up and down. Horizontal is side to side.",
+  "say": [
+   "Up and down.",
+   "The line is vertical."
+  ],
+  "answer": "The line is vertical.",
+  "pic": {
+   "fp": "5sjyyg",
+   "see": [
+    ["Look at the line.", {"k": "own"}],
+    ["The floor is flat, side to side. That is horizontal.", {"k": "own", "marks": [["fill", -90, 0, 300, 120, "w"], ["line", -30, 56, 150, 56, "b"], ["t", 60, 86, "horizontal", "b", 22]], "crop": [-60, 0, 240, 120]}],
+    ["A door edge goes up and down. That is vertical.", {"k": "own", "marks": [["fill", -90, 0, 300, 120, "w"], ["path", "M-30 8H20V112H-30Z", "n"], ["dot", 10, 62, "n"], ["line", 20, 8, 20, 112, "r"], ["t", 90, 60, "vertical", "r", 22]], "crop": [-60, 0, 240, 120]}],
+    ["Trace this line with a finger. Which way do you go?", {"k": "own", "marks": [["dot", 60, 10, "r"], ["dot", 60, 110, "r"]]}],
+    ["So is the line vertical or horizontal? Circle.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["vertical", "horizontal"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is the shape a rectangle or a circle?",
+  "steps": [
+   "The shape has 4 straight sides.",
+   "A circle has no straight sides.",
+   "So it is a rectangle."
+  ],
+  "why": "A rectangle has 4 straight sides. A circle is round.",
+  "say": [
+   "4 straight sides.",
+   "It is a rectangle."
+  ],
+  "answer": "It is a rectangle.",
+  "pic": {
+   "fp": "15nt2jj",
+   "see": [
+    ["Look at the shape. Trace around it.", {"k": "own"}],
+    ["Count the straight sides.", {"k": "own", "marks": [["line", 18, 18, 118, 18, "r"], ["line", 118, 18, 118, 68, "r"], ["line", 118, 68, 18, 68, "r"], ["line", 18, 68, 18, 18, "r"], ["t", 68, 43, "? sides", "b", 18]]}],
+    ["There are 4 straight sides: 2 long and 2 short.", {"k": "own", "marks": [["line", 18, 18, 118, 18, "r"], ["line", 118, 18, 118, 68, "r"], ["line", 118, 68, 18, 68, "r"], ["line", 18, 68, 18, 18, "r"], ["t", 68, 43, "4 sides", "r", 18]]}],
+    ["Now look at a circle. Does it have straight sides?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["sh", "circle", {"z": 120}]]}]],
+    ["So what is this shape called? Circle.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["rectangle", "circle"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the shapes with a vertical line of symmetry.",
+  "steps": [
+   "Draw a line down the middle of each shape.",
+   "A: the 2 sides do not match. No.",
+   "B: the 2 sides match. Yes.",
+   "C: the 2 sides match. Yes.",
+   "So color B and C."
+  ],
+  "why": "A line of symmetry makes 2 sides that match when we fold.",
+  "say": [
+   "Fold down the middle.",
+   "Do the 2 sides match?",
+   "B and C match."
+  ],
+  "answer": "B and C have a vertical line of symmetry. A does not.",
+  "pic": {
+   "fp": "1c0hp8g",
+   "make": [
+    ["Cut out shape A. Fold it down the middle.", {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"]], "crop": [0, -6, 140, 126]}],
+    ["The red line shows the left side folded over. Does it match?", {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M70 58L120 8V108H70Z", "r"]], "crop": [0, -6, 140, 126]}],
+    ["Cut out shape B. Fold it down the middle. Does it match?", {"k": "own", "marks": [["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"]], "crop": [140, -6, 140, 126]}],
+    ["Cut out shape C. Fold it down the middle. Does it match?", {"k": "own", "marks": [["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"]], "crop": [280, -6, 140, 126]}]
+   ],
+   "see": [
+    ["Look at the 3 shapes: A, B and C.", {"k": "own"}],
+    ["Draw a line down the middle of each shape.", {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"]], "crop": [0, -4, 420, 182]}],
+    ["Think: fold A on the line. Do the 2 sides match?", {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"], ["path", "M12 2H128V114H12Z", "b"]], "crop": [0, -4, 420, 182]}],
+    ["Think: fold B on the line. Do the 2 sides match?", {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"], ["path", "M152 0H268V118H152Z", "b"]], "crop": [0, -4, 420, 182]}],
+    ["Think: fold C on the line. Do the 2 sides match?", {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"], ["path", "M292 2H408V114H292Z", "b"]], "crop": [0, -4, 420, 182]}],
+    ["So color the box if the 2 sides match.", {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"]], "crop": [0, -4, 420, 182]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"]], "crop": [0, -4, 420, 182]},
+    {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"], ["path", "M12 2H128V114H12Z", "b"]], "crop": [0, -4, 420, 182]},
+    {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"], ["path", "M152 0H268V118H152Z", "b"]], "crop": [0, -4, 420, 182]},
+    {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"], ["path", "M292 2H408V114H292Z", "b"]], "crop": [0, -4, 420, 182]},
+    {"k": "own", "marks": [["path", "M70 0V8M70 14V22M70 28V36M70 42V50M70 56V64M70 70V78M70 84V92M70 98V106M70 112V114", "r"], ["path", "M210 0V8M210 14V22M210 28V36M210 42V50M210 56V64M210 70V78M210 84V92M210 98V106M210 112V114", "r"], ["path", "M350 0V8M350 14V22M350 28V36M350 42V50M350 56V64M350 70V78M350 84V92M350 98V106M350 112V114", "r"], ["fill", 207, 123, 40, 40, "b"], ["fill", 347, 123, 40, 40, "b"], ["fill", 207, 123, 40, 40, "b"], ["fill", 347, 123, 40, 40, "b"]], "crop": [0, -4, 420, 182]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: are both lines right?",
+  "steps": [
+   "Both lines are vertical.",
+   "Yellow shape: the 2 sides match.",
+   "Blue shape: the 2 sides match.",
+   "So Yes, both lines are right."
+  ],
+  "why": "Different shapes can have a vertical line of symmetry.",
+  "say": [
+   "Both lines are vertical.",
+   "The 2 sides match.",
+   "Both are right."
+  ],
+  "answer": "Yes. Both lines are vertical and both sides are equal.",
+  "pic": {
+   "fp": "72ikz4",
+   "make": [
+    ["Copy the yellow shape on squared paper. Cut it out.", {"k": "own", "crop": [0, 0, 180, 180]}],
+    ["Fold it on the line. Do the 2 sides match?", {"k": "own", "marks": [["line", 90, 6, 90, 174, "r"]], "crop": [0, 0, 180, 180]}],
+    ["Copy the blue shape. Cut it out.", {"k": "own", "crop": [210, 0, 180, 180]}],
+    ["Fold it on the line. Do the 2 sides match?", {"k": "own", "marks": [["line", 300, 6, 300, 174, "r"]], "crop": [210, 0, 180, 180]}]
+   ],
+   "see": [
+    ["Look at the 2 shapes. Trace each line. Is it vertical?", {"k": "own", "marks": [["line", 90, 6, 90, 174, "r"], ["line", 300, 6, 300, 174, "r"]]}],
+    ["Yellow shape: count the squares from the line to each corner.", {"k": "own", "marks": [["arrow", 90, 190, 25, 190, "r"], ["arrow", 90, 190, 155, 190, "r"], ["t", 56, 210, "?", "b", 22], ["t", 124, 210, "?", "b", 22]], "crop": [0, 0, 390, 226]}],
+    ["It is 2 and a half squares on the left and on the right.", {"k": "own", "marks": [["arrow", 90, 190, 25, 190, "r"], ["arrow", 90, 190, 155, 190, "r"], ["t", 90, 210, "2 and a half each side", "r", 15]], "crop": [0, 0, 390, 226]}],
+    ["Blue shape: count the squares from the line to each side.", {"k": "own", "marks": [["arrow", 300, 190, 248, 190, "r"], ["arrow", 300, 190, 352, 190, "r"], ["t", 270, 210, "?", "b", 22], ["t", 330, 210, "?", "b", 22]], "crop": [0, 0, 390, 226]}],
+    ["It is 2 squares on the left and on the right.", {"k": "own", "marks": [["arrow", 300, 190, 248, 190, "r"], ["arrow", 300, 190, 352, 190, "r"], ["t", 270, 210, "2", "r", 22], ["t", 330, 210, "2", "r", 22]], "crop": [0, 0, 390, 226]}],
+    ["So are both lines right? Circle Yes or No.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is the picture symmetrical?",
+  "steps": [
+   "The shape matches on both sides.",
+   "Red is across from yellow at the top.",
+   "Yellow is across from red at the bottom.",
+   "So No, Rashid is not right. The dots do not match."
+  ],
+  "why": "All of the picture must match, the shape and the colors.",
+  "say": [
+   "The shape matches.",
+   "The dots do not match."
+  ],
+  "answer": "No. The shape is symmetrical, but the dots do not match.",
+  "pic": {
+   "fp": "1d8x24h",
+   "make": [
+    ["Draw the shape on paper. Color the 4 dots.", {"k": "own"}],
+    ["Fold the paper on the line. Do the edges match?", {"k": "own", "marks": [["line", 135, -6, 135, 265.7, "r"], ["path", "M135 30L240 106.3L199.9 229.7H70.1L30 106.3Z", "b"]]}],
+    ["Look at the top left dot. Which dot does it land on?", {"k": "own", "marks": [["arrow", 110, 134.9, 158, 134.9, "n"]]}],
+    ["Look at the 2 bottom dots. Are they the same color?", {"k": "own", "marks": [["arrow", 119, 190.1, 150, 190.1, "n"]]}]
+   ],
+   "see": [
+    ["Look at the picture. It has a shape and 4 dots.", {"k": "own"}],
+    ["Trace the shape. Do the left and right sides match?", {"k": "own", "marks": [["path", "M135 30L240 106.3L199.9 229.7H70.1L30 106.3Z", "b"]]}],
+    ["Start at the top red dot. Go across the line. What color?", {"k": "own", "marks": [["arrow", 110, 134.9, 158, 134.9, "n"]]}],
+    ["Start at the bottom yellow dot. Go across. What color?", {"k": "own", "marks": [["arrow", 119, 190.1, 150, 190.1, "n"]]}],
+    ["So is the picture the same on both sides? Circle.", [{"k": "own", "h": 240}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the shapes with a vertical line of symmetry.",
+  "steps": [
+   "Draw a line down the middle of each shape.",
+   "A and B: the 2 sides match. Yes.",
+   "C: the 2 sides do not match. No.",
+   "D and E: the 2 sides match. Yes.",
+   "F: the 2 sides do not match. No.",
+   "So color A, B, D and E."
+  ],
+  "why": "A line of symmetry makes 2 sides that match when we fold.",
+  "say": [
+   "Fold down the middle.",
+   "Do the 2 sides match?",
+   "A, B, D and E match."
+  ],
+  "answer": "A, B, D and E have a vertical line of symmetry. C and F do not.",
+  "pic": {
+   "fp": "1c0hp8g",
+   "make": [
+    ["Cut out shapes A and B. Fold each one down the middle.", {"k": "own", "marks": [["path", "M77 24V32M77 38V46M77 52V60M77 66V74M77 80V88M77 94V102M77 108V112", "r"], ["path", "M231 -6V2M231 8V16M231 22V30M231 36V44M231 50V58M231 64V72M231 78V86M231 92V100M231 106V114M231 120V128M231 134V142", "r"]], "crop": [0, -18, 308, 216]}],
+    ["Cut out shapes C and D. Fold each one down the middle.", {"k": "own", "marks": [["path", "M385 -6V2M385 8V16M385 22V30M385 36V44M385 50V58M385 64V72M385 78V86M385 92V100M385 106V114M385 120V128M385 134V142", "r"], ["path", "M539 -6V2M539 8V16M539 22V30M539 36V44M539 50V58M539 64V72M539 78V86M539 92V100M539 106V114M539 120V128M539 134V142", "r"]], "crop": [308, -18, 308, 216]}],
+    ["The red line shows C folded over. Does it match?", {"k": "own", "marks": [["path", "M385 -6V2M385 8V16M385 22V30M385 36V44M385 50V58M385 64V72M385 78V86M385 92V100M385 106V114M385 120V128M385 134V142", "r"], ["path", "M539 -6V2M539 8V16M539 22V30M539 36V44M539 50V58M539 64V72M539 78V86M539 92V100M539 106V114M539 120V128M539 134V142", "r"], ["path", "M385 68L445 8V128H385Z", "r"]], "crop": [308, -18, 308, 216]}],
+    ["Fold E and F down the middle. Do the sides match?", {"k": "own", "marks": [["path", "M693 -6V2M693 8V16M693 22V30M693 36V44M693 50V58M693 64V72M693 78V86M693 92V100M693 106V114M693 120V128M693 134V142", "r"], ["path", "M847 17V25M847 31V39M847 45V53M847 59V67M847 73V81M847 87V95M847 101V109M847 115V119", "r"]], "crop": [616, -18, 308, 216]}]
+   ],
+   "see": [
+    ["Look at the 6 shapes.", {"k": "own"}],
+    ["Draw a line down the middle of A and B. Do the sides match?", [{"k": "own", "h": 110}, {"k": "own", "marks": [["path", "M77 24V32M77 38V46M77 52V60M77 66V74M77 80V88M77 94V102M77 108V112", "r"], ["path", "M231 -6V2M231 8V16M231 22V30M231 36V44M231 50V58M231 64V72M231 78V86M231 92V100M231 106V114M231 120V128M231 134V142", "r"]], "crop": [0, -18, 308, 216], "h": 230}]],
+    ["Now C and D. Do the 2 sides match?", [{"k": "own", "h": 110}, {"k": "own", "marks": [["path", "M385 -6V2M385 8V16M385 22V30M385 36V44M385 50V58M385 64V72M385 78V86M385 92V100M385 106V114M385 120V128M385 134V142", "r"], ["path", "M539 -6V2M539 8V16M539 22V30M539 36V44M539 50V58M539 64V72M539 78V86M539 92V100M539 106V114M539 120V128M539 134V142", "r"]], "crop": [308, -18, 308, 216], "h": 230}]],
+    ["Now E and F. Do the 2 sides match?", [{"k": "own", "h": 110}, {"k": "own", "marks": [["path", "M693 -6V2M693 8V16M693 22V30M693 36V44M693 50V58M693 64V72M693 78V86M693 92V100M693 106V114M693 120V128M693 134V142", "r"], ["path", "M847 17V25M847 31V39M847 45V53M847 59V67M847 73V81M847 87V95M847 101V109M847 115V119", "r"]], "crop": [616, -18, 308, 216], "h": 230}]],
+    ["So color the box if the 2 sides match.", {"k": "own", "marks": [["path", "M77 24V32M77 38V46M77 52V60M77 66V74M77 80V88M77 94V102M77 108V112", "r"], ["path", "M231 -6V2M231 8V16M231 22V30M231 36V44M231 50V58M231 64V72M231 78V86M231 92V100M231 106V114M231 120V128M231 134V142", "r"], ["path", "M385 -6V2M385 8V16M385 22V30M385 36V44M385 50V58M385 64V72M385 78V86M385 92V100M385 106V114M385 120V128M385 134V142", "r"], ["path", "M539 -6V2M539 8V16M539 22V30M539 36V44M539 50V58M539 64V72M539 78V86M539 92V100M539 106V114M539 120V128M539 134V142", "r"], ["path", "M693 -6V2M693 8V16M693 22V30M693 36V44M693 50V58M693 64V72M693 78V86M693 92V100M693 106V114M693 120V128M693 134V142", "r"], ["path", "M847 17V25M847 31V39M847 45V53M847 59V67M847 73V81M847 87V95M847 101V109M847 115V119", "r"]], "crop": [0, -18, 924, 216]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M77 24V32M77 38V46M77 52V60M77 66V74M77 80V88M77 94V102M77 108V112", "r"], ["path", "M231 -6V2M231 8V16M231 22V30M231 36V44M231 50V58M231 64V72M231 78V86M231 92V100M231 106V114M231 120V128M231 134V142", "r"], ["path", "M385 -6V2M385 8V16M385 22V30M385 36V44M385 50V58M385 64V72M385 78V86M385 92V100M385 106V114M385 120V128M385 134V142", "r"], ["path", "M539 -6V2M539 8V16M539 22V30M539 36V44M539 50V58M539 64V72M539 78V86M539 92V100M539 106V114M539 120V128M539 134V142", "r"], ["path", "M693 -6V2M693 8V16M693 22V30M693 36V44M693 50V58M693 64V72M693 78V86M693 92V100M693 106V114M693 120V128M693 134V142", "r"], ["path", "M847 17V25M847 31V39M847 45V53M847 59V67M847 73V81M847 87V95M847 101V109M847 115V119", "r"]], "crop": [0, -18, 924, 216]},
+    [{"k": "own", "h": 110}, {"k": "own", "marks": [["path", "M77 24V32M77 38V46M77 52V60M77 66V74M77 80V88M77 94V102M77 108V112", "r"], ["path", "M231 -6V2M231 8V16M231 22V30M231 36V44M231 50V58M231 64V72M231 78V86M231 92V100M231 106V114M231 120V128M231 134V142", "r"]], "crop": [0, -18, 308, 216], "h": 230}],
+    [{"k": "own", "h": 110}, {"k": "own", "marks": [["path", "M385 -6V2M385 8V16M385 22V30M385 36V44M385 50V58M385 64V72M385 78V86M385 92V100M385 106V114M385 120V128M385 134V142", "r"], ["path", "M539 -6V2M539 8V16M539 22V30M539 36V44M539 50V58M539 64V72M539 78V86M539 92V100M539 106V114M539 120V128M539 134V142", "r"]], "crop": [308, -18, 308, 216], "h": 230}],
+    [{"k": "own", "h": 110}, {"k": "own", "marks": [["path", "M539 -6V2M539 8V16M539 22V30M539 36V44M539 50V58M539 64V72M539 78V86M539 92V100M539 106V114M539 120V128M539 134V142", "r"], ["path", "M693 -6V2M693 8V16M693 22V30M693 36V44M693 50V58M693 64V72M693 78V86M693 92V100M693 106V114M693 120V128M693 134V142", "r"]], "crop": [462, -18, 308, 216], "h": 230}],
+    [{"k": "own", "h": 110}, {"k": "own", "marks": [["path", "M693 -6V2M693 8V16M693 22V30M693 36V44M693 50V58M693 64V72M693 78V86M693 92V100M693 106V114M693 120V128M693 134V142", "r"], ["path", "M847 17V25M847 31V39M847 45V53M847 59V67M847 73V81M847 87V95M847 101V109M847 115V119", "r"]], "crop": [616, -18, 308, 216], "h": 230}],
+    [{"k": "own", "marks": [["path", "M77 24V32M77 38V46M77 52V60M77 66V74M77 80V88M77 94V102M77 108V112", "r"], ["path", "M231 -6V2M231 8V16M231 22V30M231 36V44M231 50V58M231 64V72M231 78V86M231 92V100M231 106V114M231 120V128M231 134V142", "r"], ["path", "M385 -6V2M385 8V16M385 22V30M385 36V44M385 50V58M385 64V72M385 78V86M385 92V100M385 106V114M385 120V128M385 134V142", "r"], ["path", "M539 -6V2M539 8V16M539 22V30M539 36V44M539 50V58M539 64V72M539 78V86M539 92V100M539 106V114M539 120V128M539 134V142", "r"], ["path", "M693 -6V2M693 8V16M693 22V30M693 36V44M693 50V58M693 64V72M693 78V86M693 92V100M693 106V114M693 120V128M693 134V142", "r"], ["path", "M847 17V25M847 31V39M847 45V53M847 59V67M847 73V81M847 87V95M847 101V109M847 115V119", "r"], ["fill", 74, 143, 40, 40, "b"], ["fill", 228, 143, 40, 40, "b"], ["fill", 536, 143, 40, 40, "b"], ["fill", 690, 143, 40, 40, "b"], ["fill", 74, 143, 40, 40, "b"], ["fill", 228, 143, 40, 40, "b"], ["fill", 536, 143, 40, 40, "b"], ["fill", 690, 143, 40, 40, "b"]], "crop": [0, -18, 462, 216], "h": 200}, {"k": "own", "marks": [["path", "M77 24V32M77 38V46M77 52V60M77 66V74M77 80V88M77 94V102M77 108V112", "r"], ["path", "M231 -6V2M231 8V16M231 22V30M231 36V44M231 50V58M231 64V72M231 78V86M231 92V100M231 106V114M231 120V128M231 134V142", "r"], ["path", "M385 -6V2M385 8V16M385 22V30M385 36V44M385 50V58M385 64V72M385 78V86M385 92V100M385 106V114M385 120V128M385 134V142", "r"], ["path", "M539 -6V2M539 8V16M539 22V30M539 36V44M539 50V58M539 64V72M539 78V86M539 92V100M539 106V114M539 120V128M539 134V142", "r"], ["path", "M693 -6V2M693 8V16M693 22V30M693 36V44M693 50V58M693 64V72M693 78V86M693 92V100M693 106V114M693 120V128M693 134V142", "r"], ["path", "M847 17V25M847 31V39M847 45V53M847 59V67M847 73V81M847 87V95M847 101V109M847 115V119", "r"], ["fill", 74, 143, 40, 40, "b"], ["fill", 228, 143, 40, 40, "b"], ["fill", 536, 143, 40, 40, "b"], ["fill", 690, 143, 40, 40, "b"], ["fill", 74, 143, 40, 40, "b"], ["fill", 228, 143, 40, 40, "b"], ["fill", 536, 143, 40, 40, "b"], ["fill", 690, 143, 40, 40, "b"]], "crop": [462, -18, 462, 216], "h": 200}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the lines that are correct.",
+  "steps": [
+   "A and B: the line is in the middle. The sides match. Yes.",
+   "C and D: the line is not in the middle. No.",
+   "E: the 2 sides match. Yes.",
+   "F: the 2 sides do not match. No.",
+   "So color A, B and E."
+  ],
+  "why": "The line must make 2 sides that match when we fold.",
+  "say": [
+   "Is it in the middle?",
+   "Do the 2 sides match?",
+   "A, B and E are correct."
+  ],
+  "answer": "A, B and E are correct. C, D and F are not.",
+  "pic": {
+   "fp": "1kmv7cc",
+   "make": [
+    ["Cut out A and B. Fold each one on the line.", {"k": "own", "crop": [0, -22, 308, 220]}],
+    ["Cut out C and D. Fold each one on the line.", {"k": "own", "crop": [308, -22, 308, 220]}],
+    ["The red line shows C folded over. Does it match?", {"k": "own", "marks": [["path", "M361.5 29.2L390.2 55V128H361.5Z", "r"]], "crop": [308, -22, 308, 220]}],
+    ["Cut out E and F. Fold them. Do the 2 sides match?", {"k": "own", "crop": [616, -22, 308, 220]}]
+   ],
+   "see": [
+    ["Look at the 6 shapes. Joud drew a line on each one.", {"k": "own"}],
+    ["A and B: start at the line. Is it as far left as right?", [{"k": "own", "h": 110}, {"k": "own", "marks": [["arrow", 77, 68, 17, 68, "r"], ["arrow", 77, 68, 137, 68, "r"], ["arrow", 231, 118, 176.5, 118, "r"], ["arrow", 231, 118, 285.5, 118, "r"]], "crop": [0, -22, 308, 220], "h": 230}]],
+    ["C and D: start at the line. Is it as far left as right?", [{"k": "own", "h": 110}, {"k": "own", "marks": [["arrow", 361.5, 90, 332.8, 90, "r"], ["arrow", 361.5, 90, 437.2, 90, "r"], ["arrow", 566, 68, 479, 68, "r"], ["arrow", 566, 68, 599, 68, "r"]], "crop": [308, -22, 308, 220], "h": 230}]],
+    ["Look at E and F. Do the 2 sides match?", [{"k": "own", "h": 110}, {"k": "own", "crop": [616, -22, 308, 220], "h": 230}]],
+    ["So color the box if the line makes 2 matching sides.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "h": 110}, {"k": "own", "marks": [["arrow", 77, 68, 17, 68, "r"], ["arrow", 77, 68, 137, 68, "r"], ["arrow", 231, 118, 176.5, 118, "r"], ["arrow", 231, 118, 285.5, 118, "r"]], "crop": [0, -22, 308, 220], "h": 230}],
+    [{"k": "own", "h": 110}, {"k": "own", "marks": [["arrow", 361.5, 90, 332.8, 90, "r"], ["arrow", 361.5, 90, 437.2, 90, "r"], ["arrow", 566, 68, 479, 68, "r"], ["arrow", 566, 68, 599, 68, "r"]], "crop": [308, -22, 308, 220], "h": 230}],
+    [{"k": "own", "h": 110}, {"k": "own", "crop": [616, -22, 308, 220], "h": 230}],
+    [{"k": "own", "h": 110}, {"k": "own", "crop": [616, -22, 308, 220], "h": 230}],
+    [{"k": "own", "marks": [["fill", 74, 143, 40, 40, "b"], ["fill", 228, 143, 40, 40, "b"], ["fill", 690, 143, 40, 40, "b"], ["fill", 74, 143, 40, 40, "b"], ["fill", 228, 143, 40, 40, "b"], ["fill", 690, 143, 40, 40, "b"]], "crop": [0, -22, 462, 220], "h": 200}, {"k": "own", "marks": [["fill", 74, 143, 40, 40, "b"], ["fill", 228, 143, 40, 40, "b"], ["fill", 690, 143, 40, 40, "b"], ["fill", 74, 143, 40, 40, "b"], ["fill", 228, 143, 40, 40, "b"], ["fill", 690, 143, 40, 40, "b"]], "crop": [462, -22, 462, 220], "h": 200}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a shape with 6 sides and this line of symmetry.",
+  "steps": [
+   "Draw 3 sides on the left. Start and stop on the line.",
+   "Draw 3 matching sides on the right.",
+   "Check: the 2 sides match when we fold.",
+   "So 3 + 3 = 6. The shape has 6 sides."
+  ],
+  "why": "Each side on the left has a matching side on the right.",
+  "say": [
+   "3 sides on the left.",
+   "3 sides on the right.",
+   "3 + 3 = 6."
+  ],
+  "answer": "One answer: a hexagon with its middle on the line, the same on both sides.",
+  "pic": {
+   "fp": "1h72hd",
+   "make": [
+    ["Fold squared paper on the line.", {"k": "own", "marks": [["fill", 103, 0, 101, 204, "w"], ["line", 102, 6, 102, 198, "b"]]}],
+    ["Start on the fold. Draw 3 sides. Stop on the fold.", {"k": "own", "marks": [["fill", 103, 0, 101, 204, "w"], ["line", 102, 6, 102, 198, "b"], ["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["t", 62, 44, "1", "r", 20], ["t", 28, 102, "2", "r", 20], ["t", 62, 160, "3", "r", 20]]}],
+    ["Cut on the red line. Do not cut the fold.", {"k": "own", "marks": [["fill", 103, 0, 101, 204, "w"], ["line", 102, 6, 102, 198, "b"], ["path", "M102 42L42 72V132L102 162", "r"]]}],
+    ["Open the paper. Count all the sides.", {"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["t", 62, 44, "1", "r", 20], ["t", 28, 102, "2", "r", 20], ["t", 62, 160, "3", "r", 20], ["t", 148, 102, "?", "b", 28]]}]
+   ],
+   "see": [
+    ["Look at the line. It is the line of symmetry.", {"k": "own", "marks": [["line", 102, 6, 102, 198, "b"]]}],
+    ["Draw 3 sides on the left. Start and stop on the line.", {"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["t", 62, 44, "1", "r", 20], ["t", 28, 102, "2", "r", 20], ["t", 62, 160, "3", "r", 20]]}],
+    ["Now the right side. How many squares across is the first corner?", {"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["dot", 42, 72, "r"], ["arrow", 102, 72, 46, 72, "b"], ["t", 74, 86, "?", "b", 18]]}],
+    ["It is 2 squares. Go 2 squares to the right too.", {"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["dot", 42, 72, "r"], ["arrow", 102, 72, 46, 72, "b"], ["t", 74, 88, "2", "b", 18], ["dot", 162, 72, "r"], ["arrow", 102, 72, 158, 72, "b"], ["t", 132, 88, "2", "b", 18]]}],
+    ["Draw the first side on the right.", {"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["line", 102, 42, 162, 72, "r"], ["dot", 162, 72, "r"]]}],
+    ["So draw the other sides to match. Count: is it 6?", {"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["line", 102, 42, 162, 72, "r"], ["t", 140, 140, "?", "b", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["t", 62, 44, "1", "r", 20], ["t", 28, 102, "2", "r", 20], ["t", 62, 160, "3", "r", 20]]},
+    {"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["line", 102, 42, 162, 72, "b"], ["line", 162, 72, 162, 132, "b"], ["line", 162, 132, 102, 162, "b"]]},
+    {"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["line", 102, 42, 162, 72, "b"], ["line", 162, 72, 162, 132, "b"], ["line", 162, 132, 102, 162, "b"], ["dot", 42, 72, "r"], ["arrow", 102, 72, 46, 72, "b"], ["t", 74, 88, "2", "b", 18], ["dot", 162, 72, "r"], ["arrow", 102, 72, 158, 72, "b"], ["t", 132, 88, "2", "b", 18]]},
+    [{"k": "own", "marks": [["line", 102, 42, 42, 72, "r"], ["line", 42, 72, 42, 132, "r"], ["line", 42, 132, 102, 162, "r"], ["t", 62, 44, "1", "r", 20], ["t", 28, 102, "2", "r", 20], ["t", 62, 160, "3", "r", 20], ["line", 102, 42, 162, 72, "b"], ["line", 162, 72, 162, 132, "b"], ["line", 162, 132, 102, 162, "b"], ["t", 142, 44, "4", "b", 20], ["t", 176, 102, "5", "b", 20], ["t", 142, 160, "6", "b", 20]], "h": 290}, {"k": "gk", "p": [["eq", "3 + 3 = {b:6} sides", 36]]}]
+   ]
+  },
+  "note": "Many answers are possible. Check 6 sides, and that both halves match on the line."
+ },
+ "youdo-8": {
+  "goal": "We decide: are both lines right?",
+  "steps": [
+   "Both lines are vertical.",
+   "Yellow shape: the 2 sides match.",
+   "Blue shape: the 2 sides match.",
+   "So Yes, both lines are right."
+  ],
+  "why": "Different shapes can have a vertical line of symmetry.",
+  "say": [
+   "Both lines are vertical.",
+   "The 2 sides match.",
+   "Both are right."
+  ],
+  "answer": "Yes. Both lines are vertical and both sides are equal.",
+  "pic": {"fp": "10egnq8", "make": [["Copy the yellow shape on squared paper. Cut it out.", {"k": "own", "crop": [0, 0, 180, 180]}], ["Fold it on the line. Do the 2 sides match?", {"k": "own", "marks": [["line", 90, 6, 90, 174, "r"]], "crop": [0, 0, 180, 180]}], ["Copy the blue shape. Cut it out.", {"k": "own", "crop": [210, 0, 180, 180]}], ["Fold it on the line. Do the 2 sides match?", {"k": "own", "marks": [["line", 300, 6, 300, 174, "r"]], "crop": [210, 0, 180, 180]}]], "see": [["Look at the 2 shapes. Trace each line. Is it vertical?", {"k": "own", "marks": [["line", 90, 6, 90, 174, "r"], ["line", 300, 6, 300, 174, "r"]]}], ["Yellow shape: count the squares from the line to each bottom corner.", {"k": "own", "marks": [["arrow", 90, 190, 38, 190, "r"], ["arrow", 90, 190, 142, 190, "r"], ["t", 60, 210, "?", "b", 22], ["t", 120, 210, "?", "b", 22]], "crop": [0, 0, 390, 226]}], ["It is 2 squares on the left and on the right.", {"k": "own", "marks": [["arrow", 90, 190, 38, 190, "r"], ["arrow", 90, 190, 142, 190, "r"], ["t", 60, 210, "2", "r", 22], ["t", 120, 210, "2", "r", 22]], "crop": [0, 0, 390, 226]}], ["Blue shape: count the squares from the line to each side.", {"k": "own", "marks": [["arrow", 300, 190, 235, 190, "r"], ["arrow", 300, 190, 365, 190, "r"], ["t", 266, 210, "?", "b", 22], ["t", 334, 210, "?", "b", 22]], "crop": [0, 0, 390, 226]}], ["It is 2 and a half squares on the left and on the right.", {"k": "own", "marks": [["arrow", 300, 190, 235, 190, "r"], ["arrow", 300, 190, 365, 190, "r"], ["t", 300, 210, "2 and a half each side", "r", 15]], "crop": [0, 0, 390, 226]}], ["So are both lines right? Circle Yes or No.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: is the picture symmetrical?",
+  "steps": [
+   "The shape matches on both sides.",
+   "Red is across from red at the top. They match.",
+   "Blue is across from yellow at the bottom.",
+   "So circle No. The dots do not match."
+  ],
+  "why": "All of the picture must match, the shape and the colors.",
+  "say": [
+   "The shape matches.",
+   "The bottom dots do not match."
+  ],
+  "answer": "No. The shape is symmetrical, but the bottom dots do not match.",
+  "pic": {"fp": "1d8x24h", "make": [["Draw the shape on paper. Color the 4 dots.", {"k": "own"}], ["Fold the paper on the line. Do the edges match?", {"k": "own", "marks": [["line", 135, -3.5, 135, 245.3, "r"], ["path", "M187.5 30L240 120.9L187.5 211.9H82.5L30 120.9L82.5 30Z", "b"]]}], ["Look at the top left dot. Which dot does it land on?", {"k": "own", "marks": [["arrow", 112, 78.9, 158, 78.9, "n"]]}], ["Look at the 2 bottom dots. Are they the same color?", {"k": "own", "marks": [["arrow", 112, 162.9, 158, 162.9, "n"]]}]], "see": [["Look at the picture. It has a shape and 4 dots.", {"k": "own"}], ["Trace the shape. Do the left and right sides match?", {"k": "own", "marks": [["path", "M187.5 30L240 120.9L187.5 211.9H82.5L30 120.9L82.5 30Z", "b"]]}], ["Start at the top red dot on the left. Go across the line. What color?", {"k": "own", "marks": [["arrow", 112, 78.9, 158, 78.9, "n"]]}], ["Start at the bottom blue dot. Go across. What color?", {"k": "own", "marks": [["arrow", 112, 162.9, 158, 162.9, "n"]]}], ["So is the picture the same on both sides? Circle Yes or No.", [{"k": "own", "h": 240}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M187.5 30L240 120.9L187.5 211.9H82.5L30 120.9L82.5 30Z", "b"]]}, {"k": "own", "marks": [["arrow", 112, 78.9, 158, 78.9, "n"]]}, {"k": "own", "marks": [["arrow", 112, 162.9, 158, 162.9, "n"]]}, [{"k": "own", "marks": [["arrow", 112, 162.9, 158, 162.9, "n"]], "h": 240}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]},
+  "ask": "Rashid says this picture is symmetrical. Is Rashid right? Circle Yes or No. {Yes|*No} // The dots do not [match]."
  }
 }

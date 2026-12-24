@@ -12,7 +12,7 @@ R = {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}
 WARM4 = [
     calc("6 × 7 =", "42", "Multiply", "fluency"),
     Wm(wq("Find the area. 1 square = 1 square cm.", gridshape([(0, 0), (4, 0), (4, 3), (0, 3)]), "{B} square cm"), "12 square cm",
-       "Count the squares: 4 rows of 3? 3 rows of 4.", "Area", "last week"),
+       "Count the squares: 3 rows of 4.", "Area", "last week"),
     calc("43 × 3 =", "129", "Multiply 2-digit by 1-digit", "last month"),
     Wm(wq("Round 4,362 to the nearest 100.", None, "{B}"), "4,400", "Round 4,362 to the nearest 100.", "Rounding", "last term"),
 ]
@@ -169,7 +169,7 @@ attach(L, {
           tell="“Write the unit: cm.”", tools=[G(12, 3)]),
         N("In this problem the rectangle is a garden.", "Draw it, label 15 m and 6 m, then 2 × (15 + 6) = 42 m.",
           ["Draw a rectangle on the grid.", "Label 15 m and 6 m.", "2 × (15 + 6) = 42 m."], "Pre-teach “garden”, “long”, “wide”. Frame: “The perimeter is ___ m.”",
-          "Draw it with the student; label the sides together.", "Writing 21 m. Response: “That is half way round.”",
+          "Draw it with the student; label the sides together.", "Writing 21 m. Response: “That is half way around.”",
           tell="“Draw it first. The unit is m.”", tools=[G(15, 6)]),
         N("In this problem we check 3 statements.", "7 + 3 is only half; 2 × (7 + 3) = 20 is the perimeter.",
           ["Work out 2 × (7 + 3) = 20.", "Check each line.", "Circle True or False."], "Read each line aloud. Frame: “This is true because ___.”",
@@ -209,7 +209,7 @@ def per(l, w, unit="cm", extra=None):
     p = 2 * (l + w)
     return S([f"Make the rectangle with straws or strips: 2 of {l} {unit} and 2 of {w} {unit}.", f"Lay them end to end in a line: {l} + {w} + {l} + {w}.", f"Measure the line: {p} {unit}."],
              [f"Draw the rectangle on grid paper. Write {l}, {w}, {l}, {w} on the sides.", f"Tick each side as you add. Or: {l} + {w} = {l + w}, double it: {p}."],
-             "“Perimeter is all the way round. Opposite sides are equal.”", [GRID(l, w) if l <= 20 else BAR([l, w, l, w], unit=unit), BAR([l, w, l, w], unit=unit)], extra)
+             "“Perimeter is all the way around. Opposite sides are equal.”", [GRID(l, w) if l <= 20 else BAR([l, w, l, w], unit=unit), BAR([l, w, l, w], unit=unit)], extra)
 
 
 def width(p, l, unit="cm"):

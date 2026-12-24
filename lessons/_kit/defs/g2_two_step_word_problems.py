@@ -31,7 +31,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'<div class="vis">{bm("?", [40, 25], W=220, h=40)}</div><p class="big">? = {SBOX}</p>', a="65", slide="The parts are 40 and 25. What is the whole?"),
-        dict(q=f'“How many are left?”<p class="frame">{pick("add", "subtract")}</p>', a="subtract", slide="How many are left? Add or subtract?"),
+        dict(q=f'10 birds are in a tree. 4 fly away. How many are left? Circle.<p class="frame">{pick("add", "subtract")}</p>', a="subtract", slide="10 birds are in a tree. 4 fly away. How many are left? Add or subtract?"),
         dict(q=f'<p class="big">70 − 30 = {SBOX}</p>', a="40", slide="70 − 30 = ___"),
     ],
     intro=dict(
@@ -87,13 +87,13 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-             work=OPS() + S1() + S2(), a="−, + · 46 − 18 = 28 · 28 + 25 = 53"),
+             work=OPS() + S1() + S2() + eqn("Answer: {B} books"), a="−, + · 46 − 18 = 28 · 28 + 25 = 53"),
         dict(wide=True, prompt="Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
              work=OPS() + S1() + S2(), a="+, + · 34 + 15 = 49 · 34 + 49 = 83"),
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.OA.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.OA.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Split a two-step story into Step 1 and Step 2, name the operation for each, and use the Step 1 answer in Step 2: “First I ___ because ___. Then I ___ because ___.”</p>
@@ -477,7 +477,7 @@ set_best(L, {
     ],
     "prereq": [
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}, {"k": "barbuilder", "story": "The parts are 40 and 25. What is the whole?", "target": {"mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, {"k": "barbuilder", "story": "How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, {"k": "barbuilder", "story": "10 birds are in a tree. 4 fly away. How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}],
         [{"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}, {"k": "pvchart", "digits": 70}],
     ],
     "ido": [
@@ -513,7 +513,7 @@ set_support_tools(L, {
     ],
     "prereq": [
         ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}, [{"k": "barbuilder", "story": "The parts are 40 and 25. What is the whole?", "target": {"mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}]),
-        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, [{"k": "barbuilder", "story": "How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}]),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, [{"k": "barbuilder", "story": "10 birds are in a tree. 4 fly away. How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}]),
         ({"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}, {"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}),
     ],
     "ido": [

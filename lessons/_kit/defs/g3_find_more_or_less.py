@@ -23,7 +23,7 @@ L = dict(
     ccss="2.NBT.B.8, 4.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 8",
     prereq=[
-        dict(q=f'Write the <b>hundreds</b> digit of 3,615.<p class="frame">{BOX}</p>', a="6", slide="How many hundreds are in 3,615?"),
+        dict(q=f'Write the <b>hundreds</b> digit of 3,615.<p class="frame">{BOX}</p>', a="6", slide="What is the hundreds digit of 3,615?"),
         dict(q=f'Find 10 more than 132.<p class="frame">{BOX}</p>', a="142", slide="10 more than 132 = ___"),
         dict(q=f'Ten tens make one…{choices(["ten", "hundred"])}', a="hundred", slide="Ten tens make one ten or one hundred?"),
     ],
@@ -109,7 +109,7 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(intro='In this warm-up we practice 4 skills from before.', steps=['Read each box aloud.', 'Students do box 1 and box 2.', 'Then box 3 and box 4.', 'Check the answers together.'], point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.", tier2="Read the boxes aloud. Have a multiplication chart, base 10 blocks and a clock face.")
 for p, g in zip(L["prereq"], [
-    _gd(intro='In this problem we find the hundreds digit.', steps=['Say the places: thousands, hundreds, tens, ones.', 'Point to the hundreds.', 'Write 6.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3615}], point="Read a 4-digit number: 3,615 has 6 hundreds.", say="“How many thousands, hundreds, tens and ones in 3,615?”", ell="Point to each digit and say its place name: “thousands, hundreds, tens, ones”.", tier2="Build 3,615 with counters on a chart, place by place.", watch="Answering 600 or 36. Response: “How many hundred counters? Just count them: 6.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach and build numbers in the chart before more or less."),
+    _gd(intro='In this problem we find the hundreds digit.', steps=['Say the places: thousands, hundreds, tens, ones.', 'Point to the hundreds.', 'Write 6.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 3615}], point="Read a 4-digit number: the hundreds digit of 3,615 is 6.", say="“Which digit of 3,615 is in the hundreds place?”", ell="Point to each digit and say its place name: “thousands, hundreds, tens, ones”.", tier2="Build 3,615 with counters on a chart, place by place.", watch="Answering 600 or 36. Response: “We want 1 digit. Point to the hundreds place: 6.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach and build numbers in the chart before more or less."),
     _gd(intro='In this problem we find 10 more than 132.', steps=['10 lives in the tens.', 'Add 1 ten: 3 tens become 4.', 'Write 142.'], tools=[{'k': 'pvchart', 'digits': 132}, {'k': 'numberline', 'from': 130, 'to': 145, 'jumps': [[132, 142, '+10']]}], point="10 more to 1,000 (Y3).", say="“10 more: which place changes?”", ell="Frame: “10 more than ___ is ___.”", tier2="Base 10: add one rod to 1 flat, 3 rods, 2 cubes.", watch="Writing 133 (changing the ones). Response: “10 lives in the tens place.”"),
     _gd(intro='In this problem we exchange 10 tens.', steps=['Count 10 tens: 10, 20 … 100.', '10 tens make 1 hundred.', 'Circle hundred.'], tools=[{'k': 'pvchart', 'digits': 100}, {'k': 'bundles', 'tens': 10, 'ones': 0}], point="Exchange: ten tens make one hundred.", say="“Ten tens make one…?”", ell="Teach “exchange = swap”. Gesture: hand over 10, take back 1.", tier2="Lay 10 rods next to 1 flat: they are the same size.", watch="Saying “ten” or “one thousand”. Response: “Count the rods in 10s: 10, 20 … 100.”"),
 ]): p["guide"] = g
@@ -191,7 +191,7 @@ ONE = lambda n, amt, more, res, ex=None: S(
     "Use a number line: jump " + ("on " if more else "back ") + f"{amt:,} from {n:,}.", [PV(n), PV(res)])
 _SUP = {
     "prereq": [
-        S(["Build 3,615 with counters: 3 thousands, 6 hundreds, 1 ten, 5 ones.", "Count the hundred counters: 6."], ["Write 3,615 in a Th H T O chart.", "Circle the digit under H."], "“The hundreds digit tells how many hundreds.”", "Say the places left to right first.", [PV(3615)]),
+        S(["Build 3,615 with counters: 3 thousands, 6 hundreds, 1 ten, 5 ones.", "Count the hundred counters: 6."], ["Write 3,615 in a Th H T O chart.", "Circle the digit under H."], "“Find the hundreds place. Read the digit there.”", "Say the places left to right first.", [PV(3615)]),
         ONE(132, 10, True, 142),
         S(["Count out 10 ten rods.", "Lay them next to 1 hundred flat: same size."], ["Draw 10 tens in a row.", "Ring them all: 1 hundred."], "“10 tens make 1 hundred.”", "Count in 10s to 100.", [{"k": "bundles", "tens": 10, "ones": 0}]),
     ],

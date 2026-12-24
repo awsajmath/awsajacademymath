@@ -90,7 +90,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Picks 30 + 70 as the odd one:</b> “Check the bond to 10 for each: 2 + 9 is 11.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep tens rods and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the bond off rods and the rekenrek, and ___ + ___ = 100. Leave the pattern and own bonds (★★★) until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40 + 60 = 100, 4 tens + 6 tens. Shows: reads and states the tens bond.</li><li>80 + 20 = 100. Shows: maps the bond to 10 to 100 with reasons.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40 + 60 = 100, 4 tens + 6 tens. Shows: reads and states the tens bond.</li></ul>
 <h4>Show call</h4><p>Ebtisam says: “2 + 8 = 10, so 2 + 80 = 100.” “Do you agree? Fix it.” (No: 20 + 80 = 100.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If ___ + ___ = 10, then ___ + ___ = 100.”</p><h4>Support</h4><p>Tens rods, a rekenrek or hundred square, a bonds to 10 strip.</p>""",

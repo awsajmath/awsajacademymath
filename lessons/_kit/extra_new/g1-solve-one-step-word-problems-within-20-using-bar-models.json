@@ -1,0 +1,270 @@
+{
+ "id": "G1_Word_problems_within_20_bar_models",
+ "module": "g1_word_problems_within_20_bar_models",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Noor has 9 shells. Khalid has 4 more shells than Noor. Find how many shells Khalid has.\", svg=cmp(\"Noor\", 9, \"Khalid\", \"?\", diff=4, W=BW, wb=13), work=EQ(9, \"+\", 4), a=\"9 + 4 = 13 shells\", notes=\"ASK: “Who has more?” (Khalid.) Khalid's bar is Noor's bar and 4 more. Add: 9 + 4 = 13.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Noor&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Khalid&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem Khalid has 4 more shells than Noor.</p><h4>Teaching point</h4><p>Compare: Khalid's bar is Noor's 9 and 4 more, so we add to find the bigger amount.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 9 and 4.</li><li>Draw a Compare bar.</li><li>Write 9 + 4 = ?</li><li>Solve: 9 + 4 = 13.</li><li>Check: 13 − 4 = 9.</li><li>Why? Point to the longer bar.</li></ol><h4>Teacher words</h4><p>“Who has more?”</p><h4>Students say</h4><p>“Khalid has Noor's 9 and 4 more. 9 + 4 = 13. Khalid has 13 shells.”</p><h4>ELL access</h4><p>Students say: “Khalid has / Noor's 9 / and *4 more*. | 9 + 4 = [13]. / Khalid has [13] shells.”</p><h4>Tier 2-3 access</h4><p>Smaller: Noor has 3, Khalid has 1 more first. Then 9 and 4 more.</p><h4>Watch for</h4><p>Writing 5 (subtracts). Response: “Khalid has more. Add.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Noor&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Khalid&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 4}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;count2&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9, 13], &quot;jumps&quot;: [[9, 13, &quot;+4&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 9 cubes for Noor.</li><li>Make a tower of 9 cubes for Khalid.</li><li>Add 4 more cubes to Khalid's tower.</li><li>Count Khalid's tower.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [9, 9]}]\"></div><h5>Visual</h5><ol><li>Point to Noor's bar: 9.</li><li>Point to the dashed box: 4 more.</li><li>Point to Khalid's bar: 9 and 4 more.</li><li>Count on 4 from 9.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Noor&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Khalid&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 4}]\"></div><h5>Teacher words</h5><p>“Khalid has the same as Noor and 4 more, so we add: 9 + 4 = 13 shells.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Noor&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Khalid&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 4}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;Noor has 9 shells. Khalid has 4 more shells than Noor. Find how many shells Khalid has.&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Noor&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Khalid&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 4}}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [9, 13], &quot;jumps&quot;: [[9, 13, &quot;+4&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show how many shells with your number cards.&quot;, &quot;choices&quot;: [12, 13, 14], &quot;answer&quot;: 13, &quot;correct_when&quot;: &quot;Shows 13 after the steps: 9 + 4 = 13 shells&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Noor&quot;, &quot;value&quot;: 9}, {&quot;label&quot;: &quot;Khalid&quot;, &quot;value&quot;: &quot;?&quot;}], &quot;diff&quot;: 4}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many shells Khalid has.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 9 and 4.",
+     "Draw a Compare bar. Noor’s bar is 9. Khalid’s bar is the same and 4 more. Khalid’s bar is the ? box.",
+     "Khalid has 4 more: 9 + 4.",
+     "Start at 9. Count on 4.",
+     "So 9 + 4 = 13. Khalid has 13 shells."
+    ],
+    "why": "The bar we find is the other bar and some more. The whole bar is missing. Check: 13 − 4 = 9.",
+    "say": [
+     "The whole is missing.",
+     "9 + 4 = 13.",
+     "Khalid has 13 shells."
+    ],
+    "answer": "9 + 4 = 13 shells.",
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Noor",
+         "parts": [
+          [
+           9,
+           "9",
+           "r"
+          ]
+         ]
+        },
+        {
+         "lab": "Khalid",
+         "parts": [
+          [
+           9,
+           "9",
+           "r"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           1,
+           "13"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + 4 = 13"
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many shells Khalid has.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "9",
+       "4"
+      ],
+      "q": "Find how many shells Khalid has."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Noor",
+        "parts": [
+         [
+          9,
+          "9",
+          "r"
+         ]
+        ]
+       },
+       {
+        "lab": "Khalid",
+        "parts": [
+         [
+          9,
+          "9",
+          "r"
+         ],
+         [
+          4,
+          "4",
+          "b"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "?"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Noor",
+         "parts": [
+          [
+           9,
+           "9",
+           "r"
+          ]
+         ]
+        },
+        {
+         "lab": "Khalid",
+         "parts": [
+          [
+           9,
+           "9",
+           "r"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           1,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + 4 = ?"
+       ]
+      }
+     ],
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "1"
+       ],
+       [
+        10,
+        11,
+        "2"
+       ],
+       [
+        11,
+        12,
+        "3"
+       ],
+       [
+        12,
+        13,
+        "4"
+       ]
+      ],
+      "ask": [
+       13
+      ],
+      "ring": [
+       9
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Noor",
+         "parts": [
+          [
+           9,
+           "9",
+           "r"
+          ]
+         ]
+        },
+        {
+         "lab": "Khalid",
+         "parts": [
+          [
+           9,
+           "9",
+           "r"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           1,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + 4 = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Khalid has more, so add.",
+    "ask": "What is 9 + 4?",
+    "right": "9 + 4 = 13 shells",
+    "mistake": "Writes 5, taking away."
+   },
+   "materials": "22 linking cubes"
+  }
+ ]
+}

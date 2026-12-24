@@ -184,27 +184,27 @@
   {
    "n": 21,
    "say": "Halfway goes to the next multiple.",
-   "ask": "Which numbers round to 650?",
+   "ask": "Which numbers round to 830?",
    "look_for": {
-    "right": "653, 645, 648",
-    "mistake": "Circles 655: forgets that halfway rounds up, so 655 goes to 660."
+    "right": "828, 825, 831",
+    "mistake": "Circles 835: forgets that halfway rounds up, so 835 goes to 840."
    }
   },
   {
    "n": 22,
-   "say": "Find the 2 multiples of 1,000 that 4,725 is between.",
-   "ask": "Is Fatima right?",
+   "say": "Find the 2 multiples of 1,000 that 7,638 is between.",
+   "ask": "Is Khalid right?",
    "look_for": {
-    "right": "False. 4,725 rounds to 5,000.",
+    "right": "False. 7,638 rounds to 8,000.",
     "mistake": "Circles True: changes only one digit."
    }
   },
   {
    "n": 23,
    "say": "Only the rounding place changes; the rest become zeros.",
-   "ask": "What is 547,639 to the nearest 10, 100 and 1,000?",
+   "ask": "What is 326,482 to the nearest 10, 100 and 1,000?",
    "look_for": {
-    "right": "547,640; 547,600; 548,000",
+    "right": "326,480; 326,500; 326,000",
     "mistake": "Changes the other digits too."
    }
   },

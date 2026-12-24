@@ -17,15 +17,17 @@
   "81d5b1d437": "*3 fourths* is / 3 of 4 equal parts. | I color / [any 3] parts.",
   "c6d439135a": "I count the / *shaded* parts. | 2 are shaded: / [2 fourths]. / It is [false].",
   "1df7c9d60a": "4 cubes are 4 *equal parts*. / I count the red ones. | [3] fourths / of the cubes are red.",
-  "0a1f61ac82": "3 of 4 *equal parts* / are shaded. | It is / [3] fourths.",
+  "0a1f61ac82": "[3] of 4 *equal parts* / are shaded. | It is / [3] fourths.",
   "2cb65b4aa5": "*3 fourths* is / 3 of 4 equal parts. | I color / [any 3] parts.",
   "20ba024b5f": "Fourths must be / *equal parts*. / Then count 3 shaded. | I circle / [A] and [C].",
-  "d443afb1b6": "3 fourths and 1 fourth / make the *whole*. | [1 fourth] / is not shaded. / I circle [a].",
+  "d443afb1b6": "3 fourths and [1 fourth] / make the *whole*. | [1 fourth] / is not shaded. / I circle [a].",
   "2cd7247d13": "*3 fourths* is / 3 of 4 equal parts. | I color [3] parts. / It is [3] over [4].",
-  "561587ca12": "4 fourths make / *1 whole*. | All 4 are shaded. / I circle [d], / [1 whole].",
+  "561587ca12": "4 fourths make / [1 whole]. | All 4 are shaded. / I circle [d], / [1 whole].",
   "b1741f74d9": "3 of the 4 *equal parts* / are shaded. | I circle [c], / [3 fourths].",
   "a1546c5610": "Bottom: *equal parts*. / Top: shaded parts. | It is / [3] over [4].",
   "0b2c0022fa": "Fourths must be / *equal parts*. | The parts are / not [equal].",
-  "16ed3666cc": "3 fourths and 1 fourth / make the *whole*. | [1 fourth] / is not shaded. / I circle [a]."
+  "16ed3666cc": "3 fourths and [1 fourth] / make the *whole*. | [1 fourth] / is not shaded. / I circle [a].",
+  "645f5a849a": "I count the / *shaded* parts. | 1 is shaded: / [1 fourth]. / It is [false].",
+  "c42adf58a3": "4 cubes are 4 *equal parts*. / I count the green ones. | [3] fourths / of the cubes are green."
  }
 }

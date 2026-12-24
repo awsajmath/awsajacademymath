@@ -53,18 +53,17 @@
    "Find Pear along the bottom.",
    "The scale goes up in 1s.",
    "Find 5 on the scale.",
-   "Go across from 5 to the Pear bar.",
+   "Go across from 5 to the Pear bar. The top of the bar goes there.",
    "So draw the Pear bar from 0 up to 5."
   ],
   "why": "The top of the bar meets the number on the scale.",
   "say": [
-   "I find 5",
-   "on the scale.",
-   "The Pear bar",
-   "reaches 5."
+   "I find 5 on the scale.",
+   "The Pear bar reaches 5."
   ],
   "answer": "The Pear bar goes from 0 up to 5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 262.0, 248.0, 72, 34]]}, {"k": "own", "marks": [["ring", 38, 6, 30, 246]]}, {"k": "own", "marks": [["ring", 37.0, 39.0, 30, 32]]}, {"k": "own", "marks": [["arrow", 72, 54.7, 244, 54.7, "r"], ["line", 250, 54.7, 350, 54.7, "b"]]}, {"k": "own", "marks": [["fill", 246, 54.7, 104, 183.3, "b"], ["path", "M246,238 V54.7 H350 V238 Z", "b"]]}]
  },
  "ido-0": {
   "goal": "We find: how tall to draw the Green bar.",
@@ -72,15 +71,13 @@
    "Find Green along the bottom.",
    "The scale goes up in 1s.",
    "Find 3 on the scale.",
-   "Go across from 3 to the Green bar.",
+   "Go across from 3 to the Green bar. The top of the bar goes there.",
    "So draw the Green bar from 0 up to 3."
   ],
   "why": "The top of the bar meets the number on the scale.",
   "say": [
-   "I find 3",
-   "on the scale.",
-   "The Green bar",
-   "reaches 3."
+   "I find 3 on the scale.",
+   "The Green bar reaches 3."
   ],
   "answer": "The Green bar goes from 0 up to 3."
  },
@@ -90,15 +87,13 @@
    "Find Fish along the bottom.",
    "The scale goes up in 1s.",
    "Find 4 on the scale.",
-   "Go across from 4 to the Fish bar.",
+   "Go across from 4 to the Fish bar. The top of the bar goes there.",
    "So draw the Fish bar from 0 up to 4."
   ],
   "why": "The top of the bar meets the number on the scale.",
   "say": [
-   "I find 4",
-   "on the scale.",
-   "The Fish bar",
-   "reaches 4."
+   "I find 4 on the scale.",
+   "The Fish bar reaches 4."
   ],
   "answer": "The Fish bar goes from 0 up to 4."
  },
@@ -108,15 +103,13 @@
    "Find Blue along the bottom.",
    "The scale goes up in 1s.",
    "Find 2 on the scale.",
-   "Go across from 2 to the Blue bar.",
+   "Go across from 2 to the Blue bar. The top of the bar goes there.",
    "So draw the Blue bar from 0 up to 2."
   ],
   "why": "The top of the bar meets the number on the scale.",
   "say": [
-   "I find 2",
-   "on the scale.",
-   "The Blue bar",
-   "reaches 2."
+   "I find 2 on the scale.",
+   "The Blue bar reaches 2."
   ],
   "answer": "The Blue bar goes from 0 up to 2."
  },
@@ -128,13 +121,12 @@
    "Apple: find 5 on the scale.",
    "Pear: find 2 on the scale.",
    "Plum: find 4 on the scale.",
-   "So draw each bar from 0 up to its number."
+   "So draw each bar from 0 up to its number: Apple 5, Pear 2 and Plum 4."
   ],
   "why": "Each row of the table gives the height of one bar.",
   "say": [
    "Each row is one bar.",
-   "Apple 5, Pear 2,",
-   "Plum 4."
+   "Apple 5, Pear 2, Plum 4."
   ],
   "answer": "Bars to 5, 2 and 4: Apple 5, Pear 2 and Plum 4."
  },
@@ -146,13 +138,12 @@
    "Sun: find 3 on the scale.",
    "Rain: find 5 on the scale.",
    "Wind: find 1 on the scale.",
-   "So draw each bar from 0 up to its number."
+   "So draw each bar from 0 up to its number: Sun 3, Rain 5 and Wind 1."
   ],
   "why": "Each row of the table gives the height of one bar.",
   "say": [
    "Each row is one bar.",
-   "Sun 3, Rain 5,",
-   "Wind 1."
+   "Sun 3, Rain 5, Wind 1."
   ],
   "answer": "Bars to 3, 5 and 1: Sun 3, Rain 5 and Wind 1."
  },
@@ -161,14 +152,15 @@
   "steps": [
    "Read the table: Red 3, Blue 6, Yellow 4 and Green 1.",
    "The scale goes up in 1s.",
-   "For each bar, find its number on the scale.",
-   "So draw each bar from 0 up to its number."
+   "Find each number on the scale.",
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw each bar from 0 up to its number: Red 3, Blue 6, Yellow 4 and Green 1."
   ],
   "why": "Each row of the table gives the height of one bar.",
   "say": [
    "Each row is one bar.",
-   "Red 3, Blue 6,",
-   "Yellow 4, Green 1."
+   "Red 3 and Blue 6.",
+   "Yellow 4 and Green 1."
   ],
   "answer": "Bars to 3, 6, 4 and 1: Red 3, Blue 6, Yellow 4 and Green 1."
  },
@@ -177,14 +169,15 @@
   "steps": [
    "Read the table: Blue 6, Yellow 7, Green 5 and Red 2.",
    "The scale goes up in 1s.",
-   "For each bar, find its number on the scale.",
-   "So draw each bar from 0 up to its number."
+   "Find each number on the scale.",
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw each bar from 0 up to its number: Blue 6, Yellow 7, Green 5 and Red 2."
   ],
   "why": "Each row of the table gives the height of one bar.",
   "say": [
    "Each row is one bar.",
-   "Blue 6, Yellow 7,",
-   "Green 5, Red 2."
+   "Blue 6 and Yellow 7.",
+   "Green 5 and Red 2."
   ],
   "answer": "Bars to 6, 7, 5 and 2: Blue 6, Yellow 7, Green 5 and Red 2."
  },
@@ -194,16 +187,16 @@
    "Find Car along the bottom.",
    "The scale goes up in 2s.",
    "7 is not a number on the scale.",
-   "Count in 2s: 7 is between 6 and 8.",
-   "So draw the Car bar from 0 up to halfway between 6 and 8."
+   "7 is between 6 and 8.",
+   "So draw the Car bar halfway between 6 and 8, from 0 up to 7."
   ],
   "why": "Halfway between 6 and 8 is 7, because 7 is 1 more than 6.",
   "say": [
    "The scale goes up in 2s.",
-   "7 is halfway",
-   "between 6 and 8."
+   "7 is halfway between 6 and 8."
   ],
-  "answer": "A bar up to 7, halfway between 6 and 8."
+  "answer": "A bar up to 7, halfway between 6 and 8.",
+  "keep": [{"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36]]}, {"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36], ["ring", 26.0, 2.0, 42, 262.0]]}, {"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36], ["ring", 39.4, 95.7, 25.6, 28.6], ["ring", 39.4, 49.7, 25.6, 28.6]]}, {"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36], ["ring", 39.4, 95.7, 25.6, 28.6], ["ring", 39.4, 49.7, 25.6, 28.6], ["dot", 70.0, 87.0, "r"], ["t", 90.8, 87.0, "7", "r", 30]]}, {"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36], ["ring", 39.4, 95.7, 25.6, 28.6], ["ring", 39.4, 49.7, 25.6, 28.6], ["dot", 70.0, 87.0, "r"], ["fill", 246.0, 87.0, 104.0, 161.0, "b"], ["path", "M246.0 248.03999999999996L246.0 87.03999999999999L350.0 87.03999999999999L350.0 248.03999999999996z", "k"], ["t", 298.0, 104.3, "7", "k", 25]]}]
  },
  "youdo-4": {
   "goal": "We find: how tall to draw the Run bar.",
@@ -211,47 +204,50 @@
    "Find Run along the bottom.",
    "The scale goes up in 2s.",
    "5 is not a number on the scale.",
-   "Count in 2s: 5 is between 4 and 6.",
-   "So draw the Run bar from 0 up to halfway between 4 and 6."
+   "5 is between 4 and 6.",
+   "So draw the Run bar halfway between 4 and 6, from 0 up to 5."
   ],
   "why": "Halfway between 4 and 6 is 5, because 5 is 1 more than 4.",
   "say": [
    "The scale goes up in 2s.",
-   "5 is halfway",
-   "between 4 and 6."
+   "5 is halfway between 4 and 6."
   ],
-  "answer": "A bar up to 5, halfway between 4 and 6."
+  "answer": "A bar up to 5, halfway between 4 and 6.",
+  "keep": [{"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36]]}, {"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36], ["ring", 26.0, 2.0, 42, 262.0]]}, {"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36], ["ring", 39.4, 141.7, 25.6, 28.6], ["ring", 39.4, 95.7, 25.6, 28.6]]}, {"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36], ["ring", 39.4, 141.7, 25.6, 28.6], ["ring", 39.4, 95.7, 25.6, 28.6], ["dot", 70.0, 133.0, "r"], ["t", 90.8, 133.0, "5", "r", 30]]}, {"k": "own", "h": 340, "marks": [["ring", 264.3, 256.6, 67.5, 36], ["ring", 39.4, 141.7, 25.6, 28.6], ["ring", 39.4, 95.7, 25.6, 28.6], ["dot", 70.0, 133.0, "r"], ["fill", 246.0, 133.0, 104.0, 115.0, "b"], ["path", "M246.0 248.03999999999996L246.0 133.04L350.0 133.04L350.0 248.03999999999996z", "k"], ["t", 298.0, 150.3, "5", "k", 25]]}]
  },
  "exit-1": {
   "goal": "We find: how many more chose Red than Blue.",
   "steps": [
-   "Find the Red bar and the Blue bar.",
-   "The scale goes up in 1s.",
-   "Red is 7 and Blue is 4.",
-   "How many more means subtract: 7 − 4 = 3.",
-   "So 3 more chose Red than Blue."
+   "Find the Red bar and the Blue bar. The scale goes up in 1s.",
+   "Look across from the top of each bar: Red is 7 and Blue is 4.",
+   "The Red bar is taller. Find the extra part.",
+   "Subtract: 7 − 4.",
+   "So 7 − 4 = 3. 3 more chose Red than Blue."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more means difference.",
+   "Red is 7.",
+   "Blue is 4.",
    "7 − 4 = 3.",
-   "3 more chose red."
+   "3 more chose Red."
   ],
-  "answer": "3 more children chose Red than Blue."
+  "answer": "7 − 4 = 3. 3 more children chose Red than Blue.",
+  "keep": [{"k": "own", "h": 290, "marks": [["path", "M102.0 39.0L214.0 39.0L214.0 222.0L102.0 222.0z", "o"], ["path", "M242.0 114.0L354.0 114.0L354.0 222.0L242.0 222.0z", "o"]]}, {"k": "own", "h": 290, "marks": [["path", "M102.0 39.0L214.0 39.0L214.0 222.0L102.0 222.0z", "o"], ["path", "M242.0 114.0L354.0 114.0L354.0 222.0L242.0 222.0z", "o"], ["arrow", 104.0, 43.0, 69.5, 43.0], ["arrow", 244.0, 118.0, 69.5, 118.0], ["t", 158.0, 58.5, "7", "k", 25], ["t", 298.0, 133.5, "4", "k", 25]]}, {"k": "own", "h": 290, "marks": [["t", 158.0, 58.5, "7", "k", 25], ["t", 298.0, 133.5, "4", "k", 25], ["line", 106.0, 118.0, 350.0, 118.0, "b"], ["path", "M103.0 40.0L213.0 40.0L213.0 121.0L103.0 121.0z", "o"], ["t", 237.3, 80.5, "?", "r", 30]]}, [{"k": "own", "h": 290, "marks": [["t", 158.0, 58.5, "7", "k", 25], ["t", 298.0, 133.5, "4", "k", 25], ["line", 106.0, 118.0, 350.0, 118.0, "b"], ["path", "M103.0 40.0L213.0 40.0L213.0 121.0L103.0 121.0z", "o"], ["t", 237.3, 80.5, "?", "r", 30]]}, {"k": "eq", "rows": ["7 − 4 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 158.0, 58.5, "7", "k", 25], ["t", 298.0, 133.5, "4", "k", 25], ["line", 106.0, 118.0, 350.0, 118.0, "b"], ["path", "M103.0 40.0L213.0 40.0L213.0 121.0L103.0 121.0z", "o"], ["t", 237.3, 80.5, "3", "r", 30]]}, {"k": "eq", "rows": ["7 − 4 = 3"]}]],
+  "seePics": [{"k": "own", "h": 290, "marks": [["path", "M102.0 39.0L214.0 39.0L214.0 222.0L102.0 222.0z", "o"], ["path", "M242.0 114.0L354.0 114.0L354.0 222.0L242.0 222.0z", "o"]]}, {"k": "own", "h": 290, "marks": [["path", "M102.0 39.0L214.0 39.0L214.0 222.0L102.0 222.0z", "o"], ["path", "M242.0 114.0L354.0 114.0L354.0 222.0L242.0 222.0z", "o"], ["arrow", 104.0, 43.0, 69.5, 43.0], ["arrow", 244.0, 118.0, 69.5, 118.0], ["t", 158.0, 58.5, "7", "k", 25], ["t", 298.0, 133.5, "4", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["t", 158.0, 58.5, "7", "k", 25], ["t", 298.0, 133.5, "4", "k", 25], ["line", 106.0, 118.0, 350.0, 118.0, "b"], ["path", "M103.0 40.0L213.0 40.0L213.0 121.0L103.0 121.0z", "o"], ["t", 237.3, 80.5, "?", "r", 30]]}, {"k": "eq", "rows": ["7 − 4 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 158.0, 58.5, "7", "k", 25], ["t", 298.0, 133.5, "4", "k", 25], ["line", 106.0, 118.0, 350.0, 118.0, "b"], ["path", "M103.0 40.0L213.0 40.0L213.0 121.0L103.0 121.0z", "o"], ["t", 237.3, 80.5, "?", "r", 30]]}, {"k": "eq", "rows": ["7 − 4 = ?"]}]]
  },
  "pre-2": {
   "goal": "We find: the number for the Red bar.",
   "steps": [
    "Find the Red bar.",
    "The scale goes up in 1s.",
-   "Look across from the top of the bar to the scale.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So Red is 5."
   ],
   "why": "The scale number across from the bar top tells how many.",
   "say": [
-   "I read across",
-   "from the top of the bar.",
-   "5 children chose red."
+   "I find the Red bar.",
+   "I read across from the top.",
+   "Red is 5."
   ],
   "answer": "Red is 5."
  },
@@ -260,15 +256,14 @@
   "steps": [
    "Find the Dog bar.",
    "The scale goes up in 1s.",
-   "Look across from the top of the bar to the scale.",
-   "The top is right on 7.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 7 children chose Dog."
   ],
   "why": "The scale number across from the bar top tells how many.",
   "say": [
-   "I read across",
-   "from the top of the bar.",
-   "7 children chose dog."
+   "The scale goes up in 1s.",
+   "I read across from the top.",
+   "7 children chose Dog."
   ],
   "answer": "7 children chose Dog."
  },
@@ -287,5 +282,197 @@
    "There are 9 tally marks."
   ],
   "answer": "There are 9 tally marks."
+ },
+ "pre-0": {
+  "goal": "We find: 2, 4, ?, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "4 and 2 more is 6.",
+   "6 and 2 more is 8.",
+   "So the missing numbers are 6 and 8."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The missing numbers are 6 and 8."
+ },
+ "wedo-2": {
+  "goal": "We decide: does all the data fit on a scale from 0 to 5?",
+  "steps": [
+   "The greatest total is 9.",
+   "The scale stops at 5.",
+   "9 is greater than 5. The bar for 9 does not fit.",
+   "So circle False."
+  ],
+  "why": "The scale must go up to the greatest total or past it.",
+  "say": [
+   "The greatest total is 9.",
+   "The scale stops at 5.",
+   "9 does not fit."
+  ],
+  "answer": "False. 9 is greater than 5."
+ },
+ "warm-1": {
+  "goal": "We find: how many children are in the Cat row.",
+  "steps": [
+   "The key says 1 circle = 1 child.",
+   "Find the Cat row, not the Dog row.",
+   "Count each circle in the row.",
+   "So count 1, 2, 3, 4. The Cat row shows 4 children."
+  ],
+  "why": "Each circle is 1 child, and we count the circles in the Cat row.",
+  "say": [
+   "1 circle is 1 child.",
+   "1, 2, 3, 4.",
+   "The Cat row shows 4."
+  ],
+  "answer": "The Cat row shows 4 children.",
+  "pic": {
+   "fp": "nm2bbr",
+   "see": [
+    ["Find the Cat row. Put your finger on the word Cat.", {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"]]}],
+    ["Read the key. 1 circle is 1 child.", {"k": "own", "marks": [["path", "M42,125 h268 v47 h-268 Z", "r"]], "crop": [0, 0, 428, 176]}],
+    ["So count the circles in the Cat row. Write how many children.", {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"], ["t", 152, 35, "1", "n", 24], ["t", 200, 35, "2", "n", 24]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M42,125 h268 v47 h-268 Z", "r"]], "crop": [0, 0, 428, 176]},
+    {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"]]},
+    {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"], ["t", 152, 35, "1", "n", 24], ["t", 200, 35, "2", "n", 24]]},
+    {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"], ["t", 152, 35, "1", "b", 30], ["t", 200, 35, "2", "b", 30], ["t", 248, 35, "3", "b", 30], ["t", 296, 35, "4", "b", 30]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers on the scale.",
+  "steps": [
+   "Start at 0 at the bottom.",
+   "The scale goes up in 2s. Add 2 for each line.",
+   "0 + 2 = 2. 2 + 2 = 4. 4 + 2 = 6.",
+   "Go up 2 more lines and add 2 each time.",
+   "So the numbers are 2, 4, 6, 8, 10."
+  ],
+  "why": "The lines are the same space apart, and each line is 2 more.",
+  "say": [
+   "Start at 0.",
+   "Count in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing numbers are 2, 4, 6, 8 and 10.",
+  "pic": {
+   "fp": "nog4un",
+   "make": [
+    ["Take 2 cubes. Join them. Count: 2.", {"k": "arr", "r": 1, "c": 2, "as": "cube", "top": "2"}],
+    ["Add 2 more cubes. How many now?", {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "2, ?", "cuts": [2]}],
+    ["Now there are 4.", {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "2, 4", "cuts": [2]}],
+    ["Keep adding 2 cubes. Count in 2s each time.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "2, 4, ?", "cuts": [2, 4]}]
+   ],
+   "see": [
+    ["Look at the scale on the side of the graph. It starts at 0. The boxes are empty.", {"k": "own", "marks": [["ring", 38, 232, 30, 34]], "crop": [-66, -2, 460, 300]}],
+    ["The scale goes up in 2s. Go up 1 line from 0. 0 + 2 = ?", {"k": "own", "marks": [["path", "M6,242 Q-24,226.0 6,210", "g"], ["path", "M-7,214 L6,210 L4,223", "g"], ["t", -36, 226.0, "+2", "g", 22], ["t", 37, 202, "?", "r", 26]], "crop": [-66, -2, 460, 300]}],
+    ["0 + 2 = 2. Write 2 in the box.", {"k": "own", "marks": [["path", "M6,242 Q-24,226.0 6,210", "g"], ["path", "M-7,214 L6,210 L4,223", "g"], ["t", -36, 226.0, "+2", "g", 22], ["t", 37, 202, "2", "g", 26]], "crop": [-66, -2, 460, 300]}],
+    ["Go up 1 more line. Add 2 again.", {"k": "own", "marks": [["path", "M6,242 Q-24,226.0 6,210", "g"], ["path", "M-7,214 L6,210 L4,223", "g"], ["t", -36, 226.0, "+2", "g", 22], ["path", "M6,196 Q-24,180.0 6,164", "g"], ["path", "M-7,168 L6,164 L4,177", "g"], ["t", -36, 180.0, "+2", "g", 22], ["t", 37, 202, "2", "g", 26], ["t", 37, 156, "?", "r", 26]], "crop": [-66, -2, 460, 300]}],
+    ["So add 2 for each line. Write a number in every box, up to the top.", {"k": "own", "marks": [["path", "M6,242 Q-24,226.0 6,210", "g"], ["path", "M-7,214 L6,210 L4,223", "g"], ["t", -36, 226.0, "+2", "g", 22], ["path", "M6,196 Q-24,180.0 6,164", "g"], ["path", "M-7,168 L6,164 L4,177", "g"], ["t", -36, 180.0, "+2", "g", 22], ["path", "M6,150 Q-24,134.0 6,118", "g"], ["path", "M-7,122 L6,118 L4,131", "g"], ["t", -36, 134.0, "+2", "g", 22], ["path", "M6,104 Q-24,88.0 6,72", "g"], ["path", "M-7,76 L6,72 L4,85", "g"], ["t", -36, 88.0, "+2", "g", 22], ["path", "M6,58 Q-24,42.0 6,26", "g"], ["path", "M-7,30 L6,26 L4,39", "g"], ["t", -36, 42.0, "+2", "g", 22], ["t", 37, 202, "2", "g", 26], ["t", 37, 156, "?", "r", 26], ["t", 37, 110, "?", "r", 26], ["t", 37, 64, "?", "r", 26], ["t", 37, 18, "?", "r", 26]], "crop": [-66, -2, 460, 300]}]
+   ]
+  },
+  "fill": ["4", "6", "8", "10"]
+ },
+ "wedo-3": {
+  "goal": "We decide: must the bars be the same width?",
+  "steps": [
+   "The height of a bar tells the number.",
+   "A wide bar looks bigger, but the number does not change.",
+   "This is not fair. People can read the graph wrong.",
+   "So the bars must be the same width. Circle True."
+  ],
+  "why": "Only the height shows the total. The width must not change.",
+  "say": [
+   "The height shows the number.",
+   "The width stays the same.",
+   "It is true."
+  ],
+  "answer": "True. Only the height shows the total, and the bars are the same width.",
+  "pic": {
+   "fp": "1hhtc6",
+   "make": [
+    ["Make a tower of 5 cubes. It shows 5 votes.", {"k": "own", "marks": [["fill", -10, -10, 460, 290, "w"], ["path", "M110,190 h36 v36 h-36 Z", "b"], ["path", "M110,154 h36 v36 h-36 Z", "b"], ["path", "M110,118 h36 v36 h-36 Z", "b"], ["path", "M110,82 h36 v36 h-36 Z", "b"], ["path", "M110,46 h36 v36 h-36 Z", "b"], ["t", 128, 246, "5 votes", "b", 22]]}],
+    ["Make a wide tower next to it. It is also 5 high. It shows 5 votes too.", {"k": "own", "marks": [["fill", -10, -10, 460, 290, "w"], ["path", "M110,190 h36 v36 h-36 Z", "b"], ["path", "M110,154 h36 v36 h-36 Z", "b"], ["path", "M110,118 h36 v36 h-36 Z", "b"], ["path", "M110,82 h36 v36 h-36 Z", "b"], ["path", "M110,46 h36 v36 h-36 Z", "b"], ["t", 128, 246, "5 votes", "b", 22], ["path", "M240,190 h36 v36 h-36 Z", "o"], ["path", "M276,190 h36 v36 h-36 Z", "o"], ["path", "M240,154 h36 v36 h-36 Z", "o"], ["path", "M276,154 h36 v36 h-36 Z", "o"], ["path", "M240,118 h36 v36 h-36 Z", "o"], ["path", "M276,118 h36 v36 h-36 Z", "o"], ["path", "M240,82 h36 v36 h-36 Z", "o"], ["path", "M276,82 h36 v36 h-36 Z", "o"], ["path", "M240,46 h36 v36 h-36 Z", "o"], ["path", "M276,46 h36 v36 h-36 Z", "o"], ["t", 276, 246, "5 votes", "o", 22]]}],
+    ["The wide tower looks bigger, but the number is the same. Is this fair?", {"k": "own", "marks": [["fill", -10, -10, 460, 290, "w"], ["path", "M110,190 h36 v36 h-36 Z", "b"], ["path", "M110,154 h36 v36 h-36 Z", "b"], ["path", "M110,118 h36 v36 h-36 Z", "b"], ["path", "M110,82 h36 v36 h-36 Z", "b"], ["path", "M110,46 h36 v36 h-36 Z", "b"], ["t", 128, 246, "5 votes", "b", 22], ["path", "M240,190 h36 v36 h-36 Z", "o"], ["path", "M276,190 h36 v36 h-36 Z", "o"], ["path", "M240,154 h36 v36 h-36 Z", "o"], ["path", "M276,154 h36 v36 h-36 Z", "o"], ["path", "M240,118 h36 v36 h-36 Z", "o"], ["path", "M276,118 h36 v36 h-36 Z", "o"], ["path", "M240,82 h36 v36 h-36 Z", "o"], ["path", "M276,82 h36 v36 h-36 Z", "o"], ["path", "M240,46 h36 v36 h-36 Z", "o"], ["path", "M276,46 h36 v36 h-36 Z", "o"], ["t", 276, 246, "5 votes", "o", 22]]}]
+   ],
+   "see": [
+    ["Look at the 3 bars: A, B and C.", {"k": "own"}],
+    ["Read how high each bar goes. A is 3, B is 5, C is 2. The height tells the number.", {"k": "own", "marks": [["t", 141, 103, "3", "r", 26], ["t", 247, 37, "5", "r", 26], ["t", 353, 136, "2", "r", 26]]}],
+    ["Look across each bar, from side to side. This is the width. Compare the 3 widths.", {"k": "own", "marks": [["arrow", 141, 103, 109, 103, "r"], ["arrow", 247, 37, 215, 37, "r"], ["arrow", 353, 136, 321, 136, "r"], ["arrow", 141, 103, 173, 103, "r"], ["arrow", 247, 37, 279, 37, "r"], ["arrow", 353, 136, 385, 136, "r"]]}],
+    ["Look at a wide A. It is still 3 high. But it looks bigger than B.", {"k": "own", "marks": [["fill", 76, 118, 132, 100, "r"], ["path", "M76,118 h132 v100 h-132 Z", "r"], ["t", 141, 103, "3", "r", 26], ["t", 247, 37, "5", "r", 26]]}],
+    ["So think: is it fair when 1 bar is wider? Circle True or False.", [{"k": "own", "marks": [["arrow", 141, 103, 109, 103, "r"], ["arrow", 247, 37, 215, 37, "r"], ["arrow", 353, 136, 321, 136, "r"], ["arrow", 141, 103, 173, 103, "r"], ["arrow", 247, 37, 279, 37, "r"], ["arrow", 353, 136, 385, 136, "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the wrong bar on Laith's graph.",
+  "steps": [
+   "Bus: the table says 4 and the bar shows 4. It matches.",
+   "Car: the table says 6 and the bar shows 6. It matches.",
+   "Walk: the table says 3.",
+   "So the Walk bar is wrong. It shows 5, not 3. Circle Walk."
+  ],
+  "why": "Each bar must be as high as the number in the table.",
+  "say": [
+   "The table says 3.",
+   "The bar shows 5.",
+   "The Walk bar is wrong."
+  ],
+  "answer": "The Walk bar is wrong. It shows 5, but the table says 3.",
+  "pic": {
+   "fp": "h1t9ru",
+   "make": [
+    ["Read the table. Make a tower of cubes for each row: Bus 4, Car 6, Walk 3.", {"k": "bar", "rows": [{"lab": "Bus", "n": [4, 1, "", "b"]}, {"lab": "Car", "n": [6, 1, "", "o"]}, {"lab": "Walk", "n": [3, 1, "", "g"]}]}],
+    ["Stand the Bus tower and the Car tower by the bars. They are the same height.", {"k": "own", "marks": [["path", "M341,215.1 h15 v32.86 h-15 Z", "p"], ["path", "M341,182.3 h15 v32.86 h-15 Z", "p"], ["path", "M341,149.4 h15 v32.86 h-15 Z", "p"], ["path", "M341,116.6 h15 v32.86 h-15 Z", "p"], ["path", "M425,215.1 h15 v32.86 h-15 Z", "p"], ["path", "M425,182.3 h15 v32.86 h-15 Z", "p"], ["path", "M425,149.4 h15 v32.86 h-15 Z", "p"], ["path", "M425,116.6 h15 v32.86 h-15 Z", "p"], ["path", "M425,83.7 h15 v32.86 h-15 Z", "p"], ["path", "M425,50.8 h15 v32.86 h-15 Z", "p"]], "crop": [-2, -2, 622, 298]}],
+    ["Now stand the Walk tower by the Walk bar. Is it the same height?", [{"k": "own", "marks": [["path", "M341,215.1 h15 v32.86 h-15 Z", "p"], ["path", "M341,182.3 h15 v32.86 h-15 Z", "p"], ["path", "M341,149.4 h15 v32.86 h-15 Z", "p"], ["path", "M341,116.6 h15 v32.86 h-15 Z", "p"], ["path", "M425,215.1 h15 v32.86 h-15 Z", "p"], ["path", "M425,182.3 h15 v32.86 h-15 Z", "p"], ["path", "M425,149.4 h15 v32.86 h-15 Z", "p"], ["path", "M425,116.6 h15 v32.86 h-15 Z", "p"], ["path", "M425,83.7 h15 v32.86 h-15 Z", "p"], ["path", "M425,50.8 h15 v32.86 h-15 Z", "p"], ["arrow", 516, -12, 516, 140, "p"]], "crop": [-2, -18, 622, 314]}, {"k": "bar", "rows": [{"lab": "Walk", "n": [3, 1, "", "g"]}]}]]
+   ],
+   "see": [
+    ["Look at the table and the graph. They must show the same numbers.", {"k": "own", "crop": [-2, -2, 622, 298]}],
+    ["Check Bus. The table says 4. The bar goes up to 4. It matches.", {"k": "own", "marks": [["path", "M4,54 h238 v46 h-238 Z", "r"], ["line", 338, 116.6, 358, 116.6, "r"], ["ring", 310, 100, 28, 32]], "crop": [-2, -2, 622, 298]}],
+    ["Check Car. The table says 6. The bar goes up to 6. It matches.", {"k": "own", "marks": [["path", "M4,104 h238 v46 h-238 Z", "r"], ["line", 338, 50.9, 442, 50.9, "r"], ["ring", 310, 34, 28, 32]], "crop": [-2, -2, 622, 298]}],
+    ["So check Walk. Read the table, then read the bar. Circle the bar that does not match.", {"k": "own", "marks": [["path", "M4,154 h238 v46 h-238 Z", "r"], ["t", 558, 170, "?", "r", 26]], "crop": [-2, -2, 622, 298]}]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "youdo-7": {
+  "goal": "We find: how many votes in all, and how many more chose Yellow than Red.",
+  "steps": [
+   "Read the bars: Blue 6, Yellow 7, Green 5, Red 2.",
+   "For question 1, add: 6 + 7 = 13. 13 + 5 = 18. Then add 2.",
+   "For question 2, take the Red votes away from the Yellow votes.",
+   "So 18 + 2 = 20 votes in all. 7 − 2 = 5 more chose Yellow."
+  ],
+  "why": "In all means add every bar. How many more means find the difference.",
+  "say": [
+   "In all means add.",
+   "How many more means subtract.",
+   "20 votes. 5 more for Yellow."
+  ],
+  "answer": "There are 20 votes in all. 5 more people chose Yellow than Red.",
+  "pic": {
+   "fp": "p6epw5",
+   "make": [
+    ["Make a tower of cubes for each color: 6, 7, 5 and 2.", {"k": "bar", "rows": [{"lab": "Blue", "n": [6, 1, "", "b"]}, {"lab": "Yellow", "n": [7, 1, "", "y"]}, {"lab": "Green", "n": [5, 1, "", "g"]}, {"lab": "Red", "n": [2, 1, "", "r"]}]}],
+    ["Join Blue and Yellow: 6 + 7 = ?", {"k": "bar", "rows": [{"top": "?", "parts": [[6, "6", "b"], [7, "7", "y"]]}, {"parts": [[5, "5", "g"]]}, {"parts": [[2, "2", "r"]]}]}],
+    ["Join Blue and Yellow: 6 + 7 = 13. Then join Green and Red too. Count all the cubes.", {"k": "bar", "rows": [{"top": "13", "parts": [[6, "6", "b"], [7, "7", "y"]]}, {"parts": [[5, "5", "g"]]}, {"parts": [[2, "2", "r"]]}]}],
+    ["Stand Yellow next to Red. Find the extra yellow cubes.", {"k": "bar", "rows": [{"lab": "Yellow", "n": [7, 1, "", "y"]}, {"lab": "Red", "n": [2, 1, "", "r"]}]}]
+   ],
+   "see": [
+    ["Look at the graph. How many votes does each bar show?", {"k": "own", "marks": [["t", 129, 54, "?", "r", 18], ["t", 223, 25, "?", "r", 18], ["t", 317, 83, "?", "r", 18], ["t", 411, 169, "?", "r", 18]]}],
+    ["Blue has 6, Yellow has 7, Green has 5 and Red has 2.", {"k": "own", "marks": [["t", 129, 62, "6", "r", 24], ["t", 223, 33, "7", "r", 24], ["t", 317, 91, "5", "r", 24], ["t", 411, 177, "2", "r", 24]]}],
+    ["Question 1 asks for all the votes. Jump 6, then 7. 6 + 7 = ?", [{"k": "own", "marks": [["t", 129, 62, "6", "r", 24], ["t", 223, 33, "7", "r", 24], ["t", 317, 91, "5", "r", 24], ["t", 411, 177, "2", "r", 24]], "h": 170}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 6], "ask": [13], "jumps": [[0, 6, "Blue"], [6, 13, "Yellow"]]}]],
+    ["6 + 7 = 13. Jump 5 more, then 2 more. Where do you land?", [{"k": "own", "marks": [["t", 129, 62, "6", "r", 24], ["t", 223, 33, "7", "r", 24], ["t", 317, 91, "5", "r", 24], ["t", 411, 177, "2", "r", 24]], "h": 170}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 6, 13], "ask": [20], "jumps": [[0, 6, "Blue"], [6, 13, "Yellow"], [13, 18, "Green"], [18, 20, "Red"]]}]],
+    ["Question 2 is about Yellow and Red. Draw a line from the top of Red to Yellow.", {"k": "own", "marks": [["t", 223, 33, "7", "r", 24], ["t", 411, 177, "2", "r", 24], ["line", 188, 190.5, 446, 190.5, "r"]]}],
+    ["The part of Yellow over the line is the extra part.", {"k": "own", "marks": [["t", 223, 33, "7", "r", 24], ["t", 411, 177, "2", "r", 24], ["line", 188, 190.5, 446, 190.5, "r"], ["path", "M188,46.8 h70 v143.7 h-70 Z", "r"], ["t", 223, 118, "?", "r", 28]]}],
+    ["So write the 2 answers.", [{"k": "own", "marks": [["t", 129, 62, "6", "r", 24], ["t", 223, 33, "7", "r", 24], ["t", 317, 91, "5", "r", 24], ["t", 411, 177, "2", "r", 24]], "h": 200}, {"k": "eq", "rows": ["6 + 7 + 5 + 2 = ?", "7 − 2 = ?"]}]]
+   ]
+  }
  }
 }

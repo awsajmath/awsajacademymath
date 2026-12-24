@@ -49,9 +49,9 @@
        "title": "Count vertices on 2D shapes"
       },
       {
-       "slug": "g1-sort-2d-shapes",
-       "id": "G1_Sort_2D_shapes",
-       "title": "Sort 2D shapes"
+       "slug": "g1-draw-2d-shapes",
+       "id": "G1_Draw_2D_shapes",
+       "title": "Draw 2D shapes"
       }
      ],
      "gate": {
@@ -96,7 +96,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 4
      },
      "items": [
       {
@@ -299,23 +299,23 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Order by number of sides. Fewest first.",
-       "form_prompt": "Order by number of sides. Fewest first. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Draw a square.",
+       "form_prompt": "Draw a square. A square has (a) ___ sides and (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0; 3; 4; 5; 8",
+       "answer": "4; 4",
        "accept": [
-        "0; 3; 4; 5; 8",
-        "0, 3, 4, 5, 8"
+        "4; 4",
+        "4, 4"
        ],
-       "paper_answer": "E",
-       "answer_full": "E (0), D (3), B (4), A (5), C (8)",
+       "paper_answer": "e.g",
+       "answer_full": "e.g. 3 by 3 squares. A square has 4 sides and 4 vertices.",
        "points": 1,
-       "help": "Order by number of sides. Fewest first.",
-       "read_aloud": "Order by number of sides. Fewest first.",
+       "help": "Draw a square. How many sides and how many vertices?",
+       "read_aloud": "Draw a square. How many sides and how many vertices?",
        "model_boxes": false,
-       "answer_line": "fewest: ___ ___ ___ ___ ___",
+       "answer_line": "___ sides and ___ vertices",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -324,13 +324,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G1_Sort_2D_shapes",
-        "title": "Sort 2D shapes",
-        "url": "/lessons/g1-sort-2d-shapes/",
-        "slug": "g1-sort-2d-shapes",
+        "id": "G1_Draw_2D_shapes",
+        "title": "Draw 2D shapes",
+        "url": "/lessons/g1-draw-2d-shapes/",
+        "slug": "g1-draw-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "pics"
+        "problem": "You Do 1",
+        "helper": "paper"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -348,22 +348,23 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Draw 2 different shapes with 4 sides.",
-       "form_prompt": "Draw 2 different shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares.",
+       "form_prompt": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. A rectangle has (a) ___ sides and (b) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "4; 4",
        "accept": [
-        "1"
+        "4; 4",
+        "4, 4"
        ],
-       "paper_answer": "e.g. a square and a rectangle",
-       "answer_full": "e.g. a square and a rectangle (each has 4 vertices)",
+       "paper_answer": "a 6 by 2 rectangle",
+       "answer_full": "a 6 by 2 rectangle. A rectangle has 4 sides and 4 vertices.",
        "points": 1,
-       "help": "Draw 2 different shapes with 4 sides.",
-       "read_aloud": "Draw 2 different shapes with 4 sides.",
+       "help": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. How many sides and how many vertices?",
+       "read_aloud": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. How many sides and how many vertices?",
        "model_boxes": false,
-       "answer_line": "They have ___ vertices.",
+       "answer_line": "___ sides and ___ vertices",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -372,12 +373,12 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G1_Sort_2D_shapes",
-        "title": "Sort 2D shapes",
-        "url": "/lessons/g1-sort-2d-shapes/",
-        "slug": "g1-sort-2d-shapes",
+        "id": "G1_Draw_2D_shapes",
+        "title": "Draw 2D shapes",
+        "url": "/lessons/g1-draw-2d-shapes/",
+        "slug": "g1-draw-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 6",
+        "problem": "You Do 2",
         "helper": "paper"
        },
        "how": "as in the lesson, no number to change",
@@ -407,19 +408,19 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g1-make-patterns-with-2d-and-3d-shapes",
-       "id": "G1_Make_patterns_with_2D_and_3D_shapes",
-       "title": "Make patterns with 2D and 3D shapes"
+       "slug": "g1-sort-2d-shapes",
+       "id": "G1_Sort_2D_shapes",
+       "title": "Sort 2D shapes"
       },
       {
-       "slug": "g1-compose-and-recompose-shapes",
-       "id": "G1_Compose_and_recompose_shapes",
-       "title": "Compose and recompose shapes"
+       "slug": "g1-count-faces-on-3d-shapes",
+       "id": "G1_Count_faces_on_3D_shapes",
+       "title": "Count faces on 3D shapes"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -456,12 +457,6 @@
         "where": "quiz-path-geometry-g1 W02 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-g1 W02 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -476,26 +471,29 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "What is the 10th shape? Circle its name.",
-       "form_prompt": "What is the 10th shape? Circle its name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "pyramid",
-        "cone",
-        "rectangular prism"
-       ],
-       "answer": "cone",
+       "prompt": "Order by number of sides. Fewest first. Write the letters.",
+       "form_prompt": "Order by number of sides. Fewest first. Write the letters. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "E; D; B; A; C",
        "accept": [
-        "cone"
+        "E; D; B; A; C",
+        "e; d; b; a; c",
+        "E, D, B, A, C",
+        "e, d, b, a, c",
+        "E D B A C",
+        "e d b a c",
+        "EDBAC",
+        "edbac"
        ],
-       "paper_answer": "cone",
-       "answer_full": "cone (positions 1, 4, 7, 10 are cones)",
+       "paper_answer": "E",
+       "answer_full": "E (0), D (3), B (4), A (5), C (8)",
        "points": 1,
-       "help": "What is the 10th shape? Circle its name.",
-       "read_aloud": "What is the 10th shape? Circle its name.",
+       "help": "Order by number of sides. Fewest first. Write the letters.",
+       "read_aloud": "Order by number of sides. Fewest first. Write the letters.",
        "model_boxes": false,
-       "answer_line": "pyramid cone rectangular prism",
+       "answer_line": "fewest: ___ ___ ___ ___ ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -504,15 +502,15 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
-        "title": "Make patterns with 2D and 3D shapes",
-        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
-        "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "slug": "g1-sort-2d-shapes",
         "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": "strip"
+        "problem": "You Do 5",
+        "helper": "pics"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -526,27 +524,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.2"
+        "1.G.A.1"
        ],
-       "prompt": "What is the next shape? Circle its name.",
-       "form_prompt": "What is the next shape? Circle its name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "sphere",
-        "cube"
-       ],
-       "answer": "cube",
+       "prompt": "Draw 2 different shapes with 4 sides.",
+       "form_prompt": "Draw 2 different shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "cube"
+        "1"
        ],
-       "paper_answer": "cube",
-       "answer_full": "cube",
+       "paper_answer": "e.g. a square and a rectangle",
+       "answer_full": "e.g. a square and a rectangle (each has 4 vertices)",
        "points": 1,
-       "help": "What is the next shape? Circle its name. Is it sphere or cube?",
-       "read_aloud": "What is the next shape? Circle its name. Is it sphere or cube?",
+       "help": "Draw 2 different shapes with 4 sides.",
+       "read_aloud": "Draw 2 different shapes with 4 sides.",
        "model_boxes": false,
-       "answer_line": "sphere cube",
+       "answer_line": "They have ___ vertices.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -555,16 +550,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
-        "title": "Make patterns with 2D and 3D shapes",
-        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
-        "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "slug": "g1-sort-2d-shapes",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "strip"
+        "problem": "You Do 6",
+        "helper": "paper"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -577,28 +572,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.2"
+        "1.G.A.1"
        ],
-       "prompt": "Find the missing shape. Circle its name.",
-       "form_prompt": "Find the missing shape. Circle its name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "sphere",
-        "cylinder",
-        "cone"
-       ],
-       "answer": "sphere",
+       "prompt": "Write the sorting rule.",
+       "form_prompt": "Write the sorting rule. ___ and ___ (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "sphere"
+        "1"
        ],
-       "paper_answer": "sphere",
-       "answer_full": "sphere",
+       "paper_answer": "squares and circles (or: 4 sides and 0 sides)",
+       "answer_full": "squares and circles (or: 4 sides and 0 sides)",
        "points": 1,
-       "help": "Find the missing shape. Circle its name. Is it sphere, cylinder or cone?",
-       "read_aloud": "Find the missing shape. Circle its name. Is it sphere, cylinder or cone?",
+       "help": "Write the sorting rule.",
+       "read_aloud": "Write the sorting rule.",
        "model_boxes": false,
-       "answer_line": "sphere cylinder cone",
+       "answer_line": "________ and ________",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -607,15 +598,15 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
-        "title": "Make patterns with 2D and 3D shapes",
-        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
-        "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "slug": "g1-sort-2d-shapes",
         "week": "Week 2",
-        "problem": "You Do 4",
-        "helper": "strip"
+        "problem": "You Do 3",
+        "helper": "hp"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
@@ -629,24 +620,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.G.A.2"
+        "1.G.A.1"
        ],
-       "prompt": "Draw a line on the dashed lines. Show 2 half circles.",
-       "form_prompt": "Draw a line on the dashed lines. Show 2 half circles. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "prompt": "How many faces?",
+       "form_prompt": "How many faces? ___ faces",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "1 line across the middle",
-       "answer_full": "1 line across the middle (or 1 line from top to bottom): 2 half circles.",
+       "paper_answer": "A cube has 6 faces",
+       "answer_full": "A cube has 6 faces.",
        "points": 1,
-       "help": "Draw a line on the dashed lines. Show 2 half circles.",
-       "read_aloud": "Draw a line on the dashed lines. Show 2 half circles.",
+       "help": "How many faces?",
+       "read_aloud": "How many faces?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ faces",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -655,13 +646,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G1_Compose_and_recompose_shapes",
-        "title": "Compose and recompose shapes",
-        "url": "/lessons/g1-compose-and-recompose-shapes/",
-        "slug": "g1-compose-and-recompose-shapes",
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "slug": "g1-count-faces-on-3d-shapes",
         "week": "Week 2",
-        "problem": "You Do 6",
-        "helper": "tiles"
+        "problem": "You Do 1",
+        "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -677,24 +668,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.G.A.2"
+        "1.G.A.1"
        ],
-       "prompt": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.",
-       "form_prompt": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "How many faces?",
+       "form_prompt": "How many faces? ___ faces",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "1 line across the middle",
-       "answer_full": "1 line across the middle (the trapezoid). 2 lines from the center in the other half (3 triangles).",
+       "paper_answer": "A rectangular prism has 6 faces",
+       "answer_full": "A rectangular prism has 6 faces.",
        "points": 1,
-       "help": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.",
-       "read_aloud": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.",
+       "help": "How many faces?",
+       "read_aloud": "How many faces?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ faces",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -703,13 +694,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G1_Compose_and_recompose_shapes",
-        "title": "Compose and recompose shapes",
-        "url": "/lessons/g1-compose-and-recompose-shapes/",
-        "slug": "g1-compose-and-recompose-shapes",
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "slug": "g1-count-faces-on-3d-shapes",
         "week": "Week 2",
-        "problem": "You Do 7",
-        "helper": "tiles"
+        "problem": "You Do 2",
+        "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -725,24 +716,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.B.5"
+        "1.G.A.1"
        ],
-       "prompt": "Count the cubes.",
-       "form_prompt": "Count the cubes.",
-       "form": "as on paper",
+       "prompt": "How many faces?",
+       "form_prompt": "How many faces? ___ faces",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "4",
        "accept": [
         "4"
        ],
-       "paper_answer": "4 cubes",
-       "answer_full": "4 cubes",
+       "paper_answer": "A triangular pyramid has 4 faces",
+       "answer_full": "A triangular pyramid has 4 faces.",
        "points": 1,
-       "help": "Count the cubes. What number is missing in box?",
-       "read_aloud": "Count the cubes. What number is missing in box?",
+       "help": "How many faces?",
+       "read_aloud": "How many faces?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ faces",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -751,16 +742,16 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G1_Compose_and_recompose_shapes",
-        "title": "Compose and recompose shapes",
-        "url": "/lessons/g1-compose-and-recompose-shapes/",
-        "slug": "g1-compose-and-recompose-shapes",
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "slug": "g1-count-faces-on-3d-shapes",
         "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": "cubes"
+        "problem": "You Do 3",
+        "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -779,21 +770,26 @@
      "key": "quiz-path-geometry-g1/w03-key.pdf",
      "html": "quiz-path-geometry-g1/w03.html",
      "key_html": "quiz-path-geometry-g1/w03-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g1-language-of-position",
-       "id": "G1_Language_of_position",
-       "title": "Language of position"
+       "slug": "g1-count-edges-on-3d-shapes",
+       "id": "G1_Count_edges_on_3D_shapes",
+       "title": "Count edges on 3D shapes"
       },
       {
-       "slug": "g1-describe-turns",
-       "id": "G1_Describe_turns",
-       "title": "Describe turns"
+       "slug": "g1-count-vertices-on-3d-shapes",
+       "id": "G1_Count_vertices_on_3D_shapes",
+       "title": "Count vertices on 3D shapes"
+      },
+      {
+       "slug": "g1-sort-3d-shapes",
+       "id": "G1_Sort_3D_shapes",
+       "title": "Sort 3D shapes"
       }
      ],
      "gate": {
@@ -838,7 +834,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -847,24 +843,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "1.G.A.1"
        ],
-       "prompt": "Circle the thing to the left of the ball.",
-       "form_prompt": "Circle the thing to the left of the ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "How many edges?",
+       "form_prompt": "How many edges? A cube has ___ edges.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "12",
        "accept": [
-        "1"
+        "12"
        ],
-       "paper_answer": "the apple",
-       "answer_full": "the apple",
+       "paper_answer": "A cube has 12 edges",
+       "answer_full": "A cube has 12 edges.",
        "points": 1,
-       "help": "Circle the thing to the left of the ball.",
-       "read_aloud": "Circle the thing to the left of the ball.",
+       "help": "How many edges?",
+       "read_aloud": "How many edges?",
        "model_boxes": false,
-       "answer_line": "apple car",
+       "answer_line": "A cube has ___ edges.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -873,13 +869,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G1_Language_of_position",
-        "title": "Language of position",
-        "url": "/lessons/g1-language-of-position/",
-        "slug": "g1-language-of-position",
+        "id": "G1_Count_edges_on_3D_shapes",
+        "title": "Count edges on 3D shapes",
+        "url": "/lessons/g1-count-edges-on-3d-shapes/",
+        "slug": "g1-count-edges-on-3d-shapes",
         "week": "Week 3",
         "problem": "You Do 1",
-        "helper": "row"
+        "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -895,24 +891,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "1.G.A.1"
        ],
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "How many edges?",
+       "form_prompt": "How many edges does a rectangular prism have? It has ___ edges.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "12",
        "accept": [
-        "1"
+        "12"
        ],
-       "paper_answer": "above",
-       "answer_full": "above",
+       "paper_answer": "12 edges",
+       "answer_full": "12 edges",
        "points": 1,
-       "help": "Circle the word.",
-       "read_aloud": "Circle the word.",
+       "help": "How many edges?",
+       "read_aloud": "How many edges?",
        "model_boxes": false,
-       "answer_line": "The cat is above below the dog.",
+       "answer_line": "It has ___ edges.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -921,13 +917,13 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G1_Language_of_position",
-        "title": "Language of position",
-        "url": "/lessons/g1-language-of-position/",
-        "slug": "g1-language-of-position",
+        "id": "G1_Count_edges_on_3D_shapes",
+        "title": "Count edges on 3D shapes",
+        "url": "/lessons/g1-count-edges-on-3d-shapes/",
+        "slug": "g1-count-edges-on-3d-shapes",
         "week": "Week 3",
         "problem": "You Do 2",
-        "helper": "shelf"
+        "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -943,24 +939,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.1"
+        "1.G.A.1"
        ],
-       "prompt": "Circle the animal between the cat and the frog.",
-       "form_prompt": "Circle the animal between the cat and the frog. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "How many vertices?",
+       "form_prompt": "How many vertices? ___ vertices",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5"
        ],
-       "paper_answer": "the bird",
-       "answer_full": "the bird",
+       "paper_answer": "A square-based pyramid has 5 vertices",
+       "answer_full": "A square-based pyramid has 5 vertices.",
        "points": 1,
-       "help": "Circle the animal between the cat and the frog.",
-       "read_aloud": "Circle the animal between the cat and the frog.",
+       "help": "How many vertices?",
+       "read_aloud": "How many vertices?",
        "model_boxes": false,
-       "answer_line": "cat bird frog",
+       "answer_line": "___ vertices",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -969,13 +965,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Language_of_position",
-        "title": "Language of position",
-        "url": "/lessons/g1-language-of-position/",
-        "slug": "g1-language-of-position",
+        "id": "G1_Count_vertices_on_3D_shapes",
+        "title": "Count vertices on 3D shapes",
+        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "slug": "g1-count-vertices-on-3d-shapes",
         "week": "Week 3",
-        "problem": "You Do 3",
-        "helper": "row"
+        "problem": "Exit ticket 1",
+        "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -988,6 +984,354 @@
       {
        "id": "quiz-path-geometry-g1-w03-4",
        "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Choose a word. Complete the sentence.",
+       "form_prompt": "Choose a word. Complete the sentence. A cylinder has ___ vertices than a cube.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "more",
+        "fewer"
+       ],
+       "answer": "fewer",
+       "accept": [
+        "fewer"
+       ],
+       "paper_answer": "A cylinder has fewer vertices than a cube",
+       "answer_full": "A cylinder has fewer vertices than a cube (0 and 8).",
+       "points": 1,
+       "help": "Choose a word. Complete the sentence. Is it more or fewer?",
+       "read_aloud": "Choose a word. Complete the sentence. Is it more or fewer?",
+       "model_boxes": false,
+       "answer_line": "more fewer A cylinder has ________ vertices than a cube.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w03.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_3D_shapes",
+        "title": "Count vertices on 3D shapes",
+        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "slug": "g1-count-vertices-on-3d-shapes",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": "mh"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g1-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Which group does this prism go in? Circle it.",
+       "form_prompt": "Which group does this prism go in? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "6 or more vertices",
+        "fewer than 6 vertices"
+       ],
+       "answer": "6 or more vertices",
+       "accept": [
+        "6 or more vertices"
+       ],
+       "paper_answer": "6 or more vertices",
+       "answer_full": "6 or more vertices (a triangular prism has 6)",
+       "points": 1,
+       "help": "Which group does this prism go in? Circle it.",
+       "read_aloud": "Which group does this prism go in? Circle it.",
+       "model_boxes": false,
+       "answer_line": "6 or more vertices fewer than 6 vertices",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "slug": "g1-sort-3d-shapes",
+        "week": "Week 3",
+        "problem": "You Do 6",
+        "helper": "vsolid"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g1-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle the odd one out.",
+       "form_prompt": "A is a cube, B is a rectangular prism, C is a sphere. Which is the odd one out? Type A, B or C: (a) ___ It is the only one with a (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "C; curved surface",
+       "accept": [
+        "C; curved surface",
+        "C;curved surface",
+        "C, curved surface",
+        "C; curved face",
+        "C;curved face",
+        "C, curved face",
+        "C; round surface",
+        "C;round surface",
+        "C, round surface",
+        "C; curve",
+        "C;curve",
+        "C, curve",
+        "c; curved surface",
+        "c;curved surface",
+        "c, curved surface",
+        "c; curved face",
+        "c;curved face",
+        "c, curved face",
+        "c; round surface",
+        "c;round surface",
+        "c, round surface",
+        "c; curve",
+        "c;curve",
+        "c, curve"
+       ],
+       "paper_answer": "C, the sphere",
+       "answer_full": "C, the sphere. It is the only one with a curved surface.",
+       "points": 1,
+       "help": "Circle the odd one out. Is it A, B or C?",
+       "read_aloud": "Circle the odd one out. Is it A, B or C?",
+       "model_boxes": false,
+       "answer_line": "A B C It is the only one with a ________.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w03.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "slug": "g1-sort-3d-shapes",
+        "week": "Week 3",
+        "problem": "Exit ticket 1",
+        "helper": "vsolids"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
+     "block": null,
+     "subtitle": "Geometry pathway · review day",
+     "paper": "quiz-path-geometry-g1/w04.pdf",
+     "key": "quiz-path-geometry-g1/w04-key.pdf",
+     "html": "quiz-path-geometry-g1/w04.html",
+     "key_html": "quiz-path-geometry-g1/w04-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-compose-and-recompose-shapes",
+       "id": "G1_Compose_and_recompose_shapes",
+       "title": "Compose and recompose shapes"
+      },
+      {
+       "slug": "g1-describe-turns",
+       "id": "G1_Describe_turns",
+       "title": "Describe turns"
+      },
+      {
+       "slug": "g1-describe-movement",
+       "id": "G1_Describe_movement",
+       "title": "Describe movement"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g1 W04 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g1 W04 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g1 W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g1 W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g1 W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g1 W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-path-geometry-g1-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Draw a line on the dashed lines. Show 2 half circles.",
+       "form_prompt": "Draw a line on the dashed lines. Show 2 half circles. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 line across the middle",
+       "answer_full": "1 line across the middle (or 1 line from top to bottom): 2 half circles.",
+       "points": 1,
+       "help": "Draw a line on the dashed lines. Show 2 half circles.",
+       "read_aloud": "Draw a line on the dashed lines. Show 2 half circles.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w04.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "slug": "g1-compose-and-recompose-shapes",
+        "week": "Week 4",
+        "problem": "You Do 6",
+        "helper": "tiles"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g1-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.",
+       "form_prompt": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 line across the middle",
+       "answer_full": "1 line across the middle (the trapezoid). 2 lines from the center in the other half (3 triangles).",
+       "points": 1,
+       "help": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.",
+       "read_aloud": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w04.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "slug": "g1-compose-and-recompose-shapes",
+        "week": "Week 4",
+        "problem": "You Do 7",
+        "helper": "tiles"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g1-w04-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1016,15 +1360,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-g1/w03.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-geometry-g1/w04.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/g1-describe-turns/",
         "slug": "g1-describe-turns",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 2",
         "helper": "clock_dir"
        },
@@ -1037,21 +1381,25 @@
        }
       },
       {
-       "id": "quiz-path-geometry-g1-w03-5",
-       "n": 5,
+       "id": "quiz-path-geometry-g1-w04-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.G.A.1"
        ],
        "prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after. Which way does it point after the turn? Type left, right, up or down.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the arrow points right",
+       "answer": "right",
        "accept": [
-        "the arrow points right"
+        "right",
+        "to the right",
+        "the right",
+        "it points right",
+        "it points to the right"
        ],
        "paper_answer": "the arrow points right",
        "answer_full": "the arrow points right (back where it started)",
@@ -1064,15 +1412,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-g1/w03.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-geometry-g1/w04.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/g1-describe-turns/",
         "slug": "g1-describe-turns",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 3",
         "helper": "before_after"
        },
@@ -1085,42 +1433,92 @@
        }
       },
       {
-       "id": "quiz-path-geometry-g1-w03-6",
+       "id": "quiz-path-geometry-g1-w04-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The counter moves to the star. Circle the direction.",
+       "form_prompt": "The counter moves to the star. Circle the direction.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "right",
+       "answer_full": "right",
+       "points": 1,
+       "help": "The counter moves to the star. Circle the direction.",
+       "read_aloud": "The counter moves to the star. Circle the direction.",
+       "model_boxes": false,
+       "answer_line": "3 squares left right",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G1_Describe_movement",
+        "title": "Describe movement",
+        "url": "/lessons/g1-describe-movement/",
+        "slug": "g1-describe-movement",
+        "week": "Week 4",
+        "problem": "You Do 1",
+        "helper": "G"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g1-w04-6",
        "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "True or false? A full turn ends where it started.",
-       "form_prompt": "True or false? A full turn ends where it started.",
+       "prompt": "The counter moves to the star. How many squares down?",
+       "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "True",
+       "answer": "3",
        "accept": [
-        "True",
-        "true"
+        "3"
        ],
-       "paper_answer": "True",
-       "answer_full": "True",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "True or false? A full turn ends where it started.",
-       "read_aloud": "True or false? A full turn ends where it started.",
+       "help": "The counter moves to the star. How many squares down?",
+       "read_aloud": "The counter moves to the star. How many squares down?",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "___ squares down",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w04.html",
+        "cell": "youdo-5"
+       },
        "source_lesson": {
-        "id": "G1_Describe_turns",
-        "title": "Describe turns",
-        "url": "/lessons/g1-describe-turns/",
-        "slug": "g1-describe-turns",
-        "week": "Week 3",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "id": "G1_Describe_movement",
+        "title": "Describe movement",
+        "url": "/lessons/g1-describe-movement/",
+        "slug": "g1-describe-movement",
+        "week": "Week 4",
+        "problem": "You Do 2",
+        "helper": "G"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1139,12 +1537,8 @@
  "strand_name": "Geometry",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "g1-draw-2d-shapes",
-  "g1-count-faces-on-3d-shapes",
-  "g1-count-edges-on-3d-shapes",
-  "g1-count-vertices-on-3d-shapes",
-  "g1-sort-3d-shapes",
-  "g1-describe-movement",
+  "g1-make-patterns-with-2d-and-3d-shapes",
+  "g1-language-of-position",
   "g1-describe-movement-and-turns",
   "g1-shape-patterns-with-turns"
  ],

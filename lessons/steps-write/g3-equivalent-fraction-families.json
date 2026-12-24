@@ -2,18 +2,26 @@
  "pre-1": {
   "goal": "We find: how many equal parts, and how many are shaded.",
   "steps": [
-   "Count all the equal parts: 6.",
-   "Count the shaded parts: 2.",
+   "Count all the equal parts.",
+   "Count only the shaded parts.",
    "So there are 6 equal parts, and 2 are shaded (2/6)."
   ],
-  "why": "The whole has 6 equal parts and 2 of them are shaded, so it shows 2/6.",
+  "why": "The whole has 6 equal parts and 2 of them are shaded. It shows 2/6.",
   "say": [
-   "I count all the parts,",
-   "then the shaded parts.",
    "6 equal parts.",
-   "2 are shaded."
+   "2 parts are shaded.",
+   "This is 2 sixths."
   ],
-  "answer": "There are 6 equal parts, and 2 are shaded."
+  "answer": "There are 6 equal parts, and 2 are shaded.",
+  "pic": {
+   "fp": "jzohmv",
+   "see": [
+    ["Look at the bar. All the parts are the same size.", {"k": "own"}],
+    ["Point to each part and count: 1, 2, 3. Go on to the end.", {"k": "own", "marks": [["t", 33, 32, "1", "n", 24], ["t", 80, 32, "2", "n", 24], ["t", 127, 32, "3", "n", 24]]}],
+    ["So write how many parts in all. Then count only the shaded parts and write that number.", [{"k": "own"}, {"k": "eq", "rows": ["? equal parts", "? shaded"]}]]
+   ]
+  },
+  "fill": ["6", "2"]
  },
  "warm-3": {
   "goal": "We find: the number for 5 hundreds, 2 tens, 4 ones.",
@@ -63,8 +71,8 @@
   "goal": "We find: 2/3 = ?/9.",
   "steps": [
    "Split the top bar into 3 equal parts. Shade 2.",
-   "Split each part of the bottom bar into 3: 9 parts.",
-   "Count the parts up to the gold line: 6 ninths.",
+   "Split each third into 3 equal parts. The bottom bar has 9 parts.",
+   "Shade the same length. Count the shaded ninths.",
    "So 2/3 = 6/9."
   ],
   "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
@@ -74,7 +82,8 @@
    "2 thirds = 6 ninths."
   ],
   "answer": "2/3 = 6/9.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[2, 3, "2/3", "b"]]}, {"k": "frac", "items": [[2, 3, "2/3", "b"], [0, 9, "?/9", "b"]]}, {"k": "frac", "items": [[2, 3, "2/3", "b"], [6, 9, "?/9", "b"]]}, [{"k": "frac", "items": [[2, 3, "2/3", "b"], [6, 9, "6/9", "b"]]}, {"k": "gk", "p": [["eq", "2/3 = {b:6/9}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: one fraction equal to 4/6.",
@@ -92,15 +101,16 @@
    "6 × 2 = 12."
   ],
   "answer": "4/6 = 8/12 (2/3 is also correct).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[4, 6, "4/6", "b"]]}, {"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "?", "b"]]}, [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "?", "b"]]}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 36}], [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "?", "b"]]}, {"k": "eq", "rows": ["4 × 2 = 8", "6 × 2 = 12"], "size": 36}], [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "8/12", "b"]]}, {"k": "gk", "p": [["eq", "4/6 = {b:8/12}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: 3/5 = ?/10.",
   "steps": [
    "Split the top bar into 5 equal parts. Shade 3.",
    "Split each part of the bottom bar into 2: 10 parts.",
-   "Count the parts up to the gold line: 6 tenths.",
-   "So 3/5 = 6/10."
+   "Count the parts on the bottom bar, up to the gold line.",
+   "So it is 6 tenths: 3/5 = 6/10."
   ],
   "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
   "say": [
@@ -109,7 +119,8 @@
    "3 fifths = 6 tenths."
   ],
   "answer": "3/5 = 6/10.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 1, {"k": "frac", "items": [[3, 5, "3/5", "b"], [6, 10, "6/10", "b"]]}]
  },
  "ido-1": {
   "goal": "We find: 3/5 = ?/15.",
@@ -133,8 +144,8 @@
   "steps": [
    "Split the top bar into 4 equal parts. Shade 1.",
    "Split each part of the bottom bar into 3: 12 parts.",
-   "Count the parts up to the gold line: 3 twelfths.",
-   "So 1/4 = 3/12."
+   "Count the parts on the bottom bar, up to the gold line.",
+   "So it is 3 twelfths: 1/4 = 3/12."
   ],
   "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
   "say": [
@@ -143,7 +154,8 @@
    "1 fourth = 3 twelfths."
   ],
   "answer": "1/4 = 3/12.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 1, {"k": "frac", "items": [[1, 4, "1/4", "b"], [3, 12, "3/12", "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: 2/4 = ?/8 = ?/12.",
@@ -316,5 +328,171 @@
    "604 − 258 = 346."
   ],
   "answer": "604 − 258 = 346."
+ },
+ "pre-0": {
+  "goal": "We decide: do 1/2 and 2/4 have the same amount shaded?",
+  "steps": [
+   "The 2 bars are the same length.",
+   "1/2 is 1 of 2 equal parts. 2/4 is 2 of 4 equal parts.",
+   "Look where the shading ends on each bar. It is the same place.",
+   "So yes. 1/2 = 2/4."
+  ],
+  "why": "Equivalent fractions show the same amount of the whole.",
+  "say": [
+   "The bars are the same length.",
+   "The shading ends in the same place.",
+   "1 half equals 2 fourths."
+  ],
+  "answer": "Yes, 1/2 and 2/4 have the same amount shaded: 1/2 = 2/4.",
+  "pic": {
+   "fp": "nigdxv",
+   "see": [
+    ["Look at the 2 bars. They are the same length. The top bar shows 1/2. The bottom bar shows 2/4.", {"k": "own"}],
+    ["Look at the shaded parts. Top: 1 of 2 parts. Bottom: 2 of 4 parts.", {"k": "own", "marks": [["ring", 7, 7, 116, 56], ["ring", 7, 91, 116, 56]]}],
+    ["So draw a line down from the end of the top shading. Then circle Yes or No.", [{"k": "own", "marks": [["line", 120, 0, 120, 78, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the denominator in 3/5.",
+  "steps": [
+   "The top number tells the shaded parts.",
+   "The bottom number tells all the equal parts. It is the denominator.",
+   "So the denominator is 5."
+  ],
+  "why": "The denominator tells how many equal parts the whole has.",
+  "say": [
+   "The denominator is the bottom number.",
+   "It counts all the equal parts.",
+   "The denominator is 5."
+  ],
+  "answer": "The denominator is 5.",
+  "pic": {
+   "fp": "dp0e9c",
+   "see": [
+    ["Look at 3/5. It has a top number and a bottom number.", {"k": "own", "h": 230}],
+    ["Look at the bar for 3/5. The top number tells the shaded parts.", [{"k": "own", "marks": [["ring", 18, 14, 39, 42]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "3 shaded parts"]]}]}]],
+    ["So count all the equal parts. This number is the denominator. Write it.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "? equal parts in all"]]}]}]]
+   ]
+  },
+  "fill": ["5"]
+ },
+ "wedo-3": {
+  "goal": "We decide: is 2/5 equal to 2/4?",
+  "steps": [
+   "The bars are the same length.",
+   "Both have 2 shaded parts, but the parts are not the same size.",
+   "1 fifth is smaller than 1 fourth.",
+   "So no, Ali is not right. 2/5 is less than 2/4. The shaded amounts are different."
+  ],
+  "why": "The same numerator does not mean the same amount. Look at the size of the parts too.",
+  "say": [
+   "Fifths are smaller than fourths.",
+   "2 fifths is less than 2 fourths.",
+   "The shaded amounts are different."
+  ],
+  "answer": "No. The shaded amounts are different: 2/5 is less than 2/4.",
+  "pic": {
+   "fp": "15yo9t8",
+   "make": [
+    ["Fold a paper strip into 5 equal parts. Color 2 parts. This is 2/5.", {"k": "frac", "items": [[2, 5, "2/5"]]}],
+    ["Fold a strip of the same length into 4 equal parts. Color 2 parts. This is 2/4.", {"k": "frac", "items": [[2, 5, "2/5"], [2, 4, "2/4"]]}],
+    ["Look at the end of the color on each strip. Is it the same place?", [{"k": "frac", "items": [[2, 5, "2/5"], [2, 4, "2/4"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "see": [
+    ["Look at the 2 bars. They are the same length. The top bar shows 2/5. The bottom bar shows 2/4.", {"k": "own"}],
+    ["Look at 1 part of each bar. Is 1 fifth the same size as 1 fourth?", {"k": "own", "marks": [["ring", 8, 8, 68, 44], ["ring", 8, 82, 84, 44]]}],
+    ["Draw a line down from the end of the top shading. Look at the bottom shading.", {"k": "own", "marks": [["line", 138, 2, 138, 132, "r"]]}],
+    ["So circle Yes or No. Then finish the sentence with one word.", [{"k": "own", "marks": [["line", 138, 2, 138, 132, "r"]], "h": 170}, {"k": "cards", "items": ["Yes", "No", ["same", "shaded amounts"], ["different", "shaded amounts"]], "w": 4}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: Mariam's mistake.",
+  "steps": [
+   "Mariam split the shaded third in 2. The other thirds are not split.",
+   "The 4 parts are not equal. They are not fourths.",
+   "Split every third in 2. Now there are 6 equal parts.",
+   "So Mariam split only one part. 1/3 = 2/6."
+  ],
+  "why": "To make an equivalent fraction, we split every part in the same way.",
+  "say": [
+   "Split every third in 2.",
+   "Now all the parts are equal.",
+   "1 third equals 2 sixths."
+  ],
+  "answer": "Mariam split only one part. Split every third: 1/3 = 2/6.",
+  "pic": {
+   "fp": "1jt4p0v",
+   "make": [
+    ["Fold a paper strip into thirds. Color 1 third.", {"k": "frac", "items": [[1, 3]]}],
+    ["Fold only the colored third in 2, like Mariam. Are all the parts equal?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [2, "", "w"], [2, "", "w"]]}]}],
+    ["Now fold the next third in 2 too. Which third do you still need to fold?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [2, "?", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at Mariam's bar. The shaded third has a dashed line. Look at the other thirds.", {"k": "own", "marks": [["ring", 3, 3, 116, 62]]}],
+    ["Mariam counts 4 parts and says 2/4. Are the 4 parts the same size?", {"k": "own", "marks": [["t", 33, 34, "1", "n", 24], ["t", 88, 34, "2", "n", 24], ["t", 171, 34, "3", "n", 24], ["t", 281, 34, "4", "n", 24]]}],
+    ["Compare with a real 2/4. Fourths are 4 equal parts. The shading is not the same.", {"k": "bar", "rows": [{"lab": "Mariam", "parts": [[1, "", "o"], [1, "", "o"], [2, "", "w"], [2, "", "w"]]}, {"lab": "2/4", "parts": [[1.5, "", "g"], [1.5, "", "g"], [1.5, "", "w"], [1.5, "", "w"]]}]}],
+    ["Split the next third in 2 too. Every third must be split.", {"k": "own", "marks": [["line", 171, 6, 171, 62, "r"]]}],
+    ["So choose the mistake. Then split the last third and write the number in the box.", [{"k": "own", "marks": [["line", 171, 6, 171, 62, "r"]], "h": 170}, {"k": "cards", "items": ["Mariam split only one part.", "Mariam shaded too much."], "w": 1}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 3, 3, 116, 62]]},
+    {"k": "bar", "rows": [{"lab": "Mariam", "parts": [[1, "", "o"], [1, "", "o"], [2, "", "w"], [2, "", "w"]]}, {"lab": "2/4", "parts": [[1.5, "", "g"], [1.5, "", "g"], [1.5, "", "w"], [1.5, "", "w"]]}]},
+    {"k": "own", "marks": [["line", 171, 6, 171, 62, "r"], ["line", 281, 6, 281, 62, "r"]]},
+    [{"k": "own", "marks": [["line", 171, 6, 171, 62, "r"], ["line", 281, 6, 281, 62, "r"], ["t", 217, 104.5, "2", "b", 27]], "h": 170}, {"k": "cards", "items": ["Mariam split only one part.", "Mariam shaded too much."], "w": 1, "now": [0]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: can we find all the equivalent fractions with halves only?",
+  "steps": [
+   "Start with 1/3. Halves give 6 parts, then 12 parts, then 24 parts.",
+   "Halves never give 9 parts.",
+   "Split each third into 3 parts. Now there are 9 equal parts.",
+   "So no, Amir is not right. 1/3 = 3/9 comes from splitting each part into 3."
+  ],
+  "why": "We can split each part into 2, 3, 4 or more equal parts.",
+  "say": [
+   "Halves give 6, 12 and 24 parts.",
+   "Splitting into 3 gives 9 parts.",
+   "1 third equals 3 ninths."
+  ],
+  "answer": "No. 1/3 = 3/9 comes from splitting each part into 3, not in half.",
+  "pic": {
+   "fp": "el6sx9",
+   "make": [
+    ["Fold a strip into thirds. Color 1 third.", {"k": "frac", "items": [[1, 3, "1/3"]]}],
+    ["Fold each third in half. There are 6 parts now.", {"k": "frac", "items": [[1, 3, "1/3"], [2, 6, "2/6"]]}],
+    ["Fold each part in half again. There are 12 parts now.", {"k": "frac", "items": [[1, 3, "1/3"], [2, 6, "2/6"], [4, 12, "4/12"]]}],
+    ["Take a new thirds strip. Fold each third into 3 parts. Count all the parts.", {"k": "frac", "items": [[1, 3, "1/3"], [1, 3, "?", "o", 3]]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. The same amount is shaded: 1/3.", {"k": "own", "marks": [["ring", 3, 3, 116, 52], ["ring", 3, 63, 116, 52]]}],
+    ["Look at the bottom bar. How many parts are in each third?", {"k": "own", "marks": [["t", 24, 89, "1", "n", 22], ["t", 61, 89, "2", "n", 22], ["t", 98, 89, "3", "n", 22]]}],
+    ["Amir splits each part in half. 3 parts become 6. 6 parts become 12.", {"k": "frac", "items": [[1, 3, "1/3"], [2, 6, "2/6"], [4, 12, "4/12"]]}],
+    ["Look at Amir's numbers of parts. The bottom bar has 9 parts. Is 9 here?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["3", "6", "12", "24"], {"j": "× 2"}]]}]],
+    ["So circle Yes or No. Then count the shaded ninths and write the number in the box.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  },
+  "box": ["3"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is 3/6 equal to 3/4?",
+  "steps": [
+   "The bars are the same length.",
+   "Both have 3 shaded parts, but the parts are not the same size.",
+   "1 sixth is smaller than 1 fourth.",
+   "So circle No and different. 3/6 is less than 3/4."
+  ],
+  "why": "The same numerator does not mean the same amount. Look at the size of the parts too.",
+  "say": [
+   "Sixths are smaller than fourths.",
+   "3 sixths is less than 3 fourths.",
+   "The shaded amounts are different."
+  ],
+  "answer": "No. The shaded amounts are different: 3/6 is less than 3/4.",
+  "pic": {"fp": "nami9p", "first": true, "make": [["Fold a paper strip into 6 equal parts. Color 3 parts. This is 3/6.", {"k": "frac", "items": [[3, 6, "3/6"]]}], ["Fold a strip of the same length into 4 equal parts. Color 3 parts. This is 3/4.", {"k": "frac", "items": [[3, 6, "3/6"], [3, 4, "3/4"]]}], ["Look at the end of the color on each strip. Is it the same place?", {"k": "frac", "items": [[3, 6, "3/6"], [3, 4, "3/4"]]}]], "see": [["Look at the 2 bars. They are the same length. The top bar shows 3/6. The bottom bar shows 3/4.", {"k": "own"}], ["Look at 1 part of each bar. Is 1 sixth the same size as 1 fourth?", {"k": "own", "marks": [["ring", 8, 8, 57, 44], ["ring", 8, 82, 84, 44]]}], ["Draw a line down from the end of the top shading. Look at the bottom shading.", {"k": "own", "marks": [["line", 170, 2, 170, 132, "r"]]}], ["So circle Yes or No. Then finish the sentence with one word.", {"k": "own", "marks": [["line", 170, 2, 170, 132, "r"]]}]], "write": [{"k": "own"}, {"k": "own", "marks": [["ring", 8, 8, 57, 44], ["ring", 8, 82, 84, 44]]}, {"k": "own", "marks": [["ring", 8, 8, 57, 44], ["ring", 8, 82, 84, 44]]}, {"k": "own", "marks": [["line", 170, 2, 170, 132, "r"]]}]},
+  "ask": "Yousef says 3/6 is equal to 3/4. Do you agree? {Yes|*No} // The shaded amounts are {the same|*different}"
  }
 }

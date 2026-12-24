@@ -210,6 +210,24 @@
   },
   {
    "n": 24,
+   "say": "Do not work it out. Write the sign.",
+   "ask": "Which number is the same?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Writes >: mixes up the signs."
+   }
+  },
+  {
+   "n": 25,
+   "say": "All 3 start with 7,350. Find the greatest answer.",
+   "ask": "Do we want to take away more or less?",
+   "look_for": {
+    "right": "b) 7,350 − 2,040",
+    "mistake": "Circles c: thinks a greater number taken away gives a greater answer."
+   }
+  },
+  {
+   "n": 26,
    "say": "Taking away more leaves less.",
    "ask": "Is 2,168 − 437 greater than 2,168 − 435?",
    "look_for": {

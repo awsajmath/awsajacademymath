@@ -47,63 +47,67 @@
   "answer": "4 + 6 = 10."
  },
  "exit-0": {
-  "goal": "We find: 10 − 6 = ? and 50 − 6.",
+  "goal": "We find: 10 − 6 and 50 − 6.",
   "steps": [
-   "10 − 6: start at 10. Jump back 6: 4.",
+   "10 − 6: start at 10. Jump back 6.",
    "50 − 6: start at 50. Jump back 6, the same jump.",
-   "The ones are 4. There is 1 ten fewer: the 40s.",
+   "The ones are the same in both answers.",
    "So 10 − 6 = 4 and 50 − 6 = 44."
   ],
-  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
   "say": [
    "The bond to 10 gives the ones.",
    "There is 1 ten fewer.",
    "50 − 6 = 44."
   ],
-  "answer": "10 − 6 = 4, so 50 − 6 = 44.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "10 − 6 = 4 and 50 − 6 = 44.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[10, 4, "−6", 1]], "m": {"4": "?"}, "l": [0, 10]}]]}, {"k": "gk", "p": [["nl", 40, 50, 1, {"j": [[50, 44, "−6", 1]], "m": {"44": "?"}, "l": [40, 50]}]]}, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[10, 4, "−6", 1]], "m": {"4": "?"}, "l": [0, 10]}], ["nl", 40, 50, 1, {"j": [[50, 44, "−6", 1]], "m": {"44": "?"}, "l": [40, 50]}]]}, {"k": "eq", "rows": ["10 − 6 = 4", "50 − 6 = 44"]}]
  },
  "ido-0": {
-  "goal": "We find: 10 − 4 = ? and 20 − 4.",
+  "goal": "We find: 10 − 4 and 20 − 4.",
   "steps": [
-   "10 − 4: start at 10. Jump back 4: 6.",
+   "10 − 4: start at 10. Jump back 4.",
    "20 − 4: start at 20. Jump back 4, the same jump.",
-   "One frame changes. The other ten is still full: 1 ten and 6.",
+   "Both jumps are the same: back 4.",
    "So if 10 − 4 = 6, then 20 − 4 = 16."
   ],
-  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
   "say": [
    "The bond to 10 gives the ones.",
    "There is 1 ten fewer.",
    "20 − 4 = 16."
   ],
-  "answer": "If 10 − 4 = 6, then 20 − 4 = 16."
+  "answer": "If 10 − 4 = 6, then 20 − 4 = 16.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["t", "10 − 4", "k", 28], ["nl", 5, 11, 1, {"j": [[10, 6, "−4", 1]], "m": {"10": "r", "6": "b"}, "w": 500}]], ["row", ["t", "20 − 4", "k", 28], ["nl", 15, 21, 1, {"j": [[20, 16, "−4", 1]], "m": {"20": "r", "16": "b"}, "w": 500}]]]]}]
  },
  "warm-3": {
   "goal": "We find: 47 + 6.",
   "steps": [
-   "Start at 47. 47 needs 3 to make 50.",
-   "6 is 3 and 3. Jump 3 to 50.",
-   "Then jump 3 more: 50 + 3 = 53.",
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "Start at 47. Jump 3 to 50.",
+   "Then jump 3 more.",
    "So 47 + 6 = 53."
   ],
-  "why": "We made the next ten first: 47 + 3 = 50. Then 3 more is 53.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "47 needs 3 to make 50.",
    "6 is 3 and 3.",
-   "50 + 3 = 53."
+   "47 + 6 = 53."
   ],
-  "answer": "47 + 6 = 53."
+  "answer": "47 + 6 = 53.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [3] = 50", 38]]}, {"k": "gk", "p": [["pw", "6", ["3", "3"]]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 1]], "m": {"47": "r", "50": "k"}}]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "b"}}], ["eq", "{r:47} + {b:6} = [53]", 40]]}]
  },
  "wedo-0": {
-  "goal": "We find: 10 − 4 = ? and 80 − 4.",
+  "goal": "We find: 10 − 4 and 80 − 4.",
   "steps": [
-   "10 − 4: start at 10. Jump back 4: 6.",
+   "10 − 4: start at 10. Jump back 4.",
    "80 − 4: start at 80. Jump back 4, the same jump.",
-   "The ones are 6. There is 1 ten fewer: the 70s.",
+   "The ones are the same in both answers.",
    "So if 10 − 4 = 6, then 80 − 4 = 76."
   ],
-  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
   "say": [
    "The bond to 10 gives the ones.",
    "There is 1 ten fewer.",
@@ -112,54 +116,54 @@
   "answer": "If 10 − 4 = 6, then 80 − 4 = 76."
  },
  "youdo-0": {
-  "goal": "We find: 20 − 2 = ? and 20 − 8.",
+  "goal": "We find: 20 − 2 and 20 − 8.",
   "steps": [
    "20 − 2: start at 20. Jump back 2.",
-   "10 − 2 = 8. One ten stays: 18.",
    "20 − 8: start at 20. Jump back 8.",
-   "10 − 8 = 2. One ten stays: 12.",
+   "Look where you land each time.",
    "So 20 − 2 = 18 and 20 − 8 = 12."
   ],
-  "why": "We take from one full ten. The other ten stays full.",
+  "why": "We start at 20 each time. The bigger jump lands on the smaller number.",
   "say": [
-   "The bond to 10 gives the ones.",
-   "There is 1 ten fewer.",
+   "I jump back on the number line.",
    "20 − 2 = 18.",
    "20 − 8 = 12."
   ],
-  "answer": "20 − 2 = 18. 20 − 8 = 12."
+  "answer": "20 − 2 = 18. 20 − 8 = 12.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["t", "20 − 2", "k", 28], ["nl", 11, 21, 1, {"j": [[20, 18, "−2", 1]], "m": {"20": "r", "18": "b"}, "w": 500}]], ["row", ["t", "20 − 8", "k", 28], ["nl", 11, 21, 1, {"j": [[20, 12, "−8", 1]], "m": {"20": "r", "12": "b"}, "w": 500}]]]]}]
  },
  "youdo-1": {
-  "goal": "We find: 40 − 1 = ? and 40 − 4.",
+  "goal": "We find: 40 − 1 and 40 − 4.",
   "steps": [
-   "40 − 1: start at 40. Jump back 1: 39.",
-   "40 − 4: start at 40. Jump back 4: 39, 38, 37, 36.",
+   "40 − 1: start at 40. Jump back 1.",
+   "40 − 4: start at 40. Jump back 4.",
+   "Look where you land each time.",
    "So 40 − 1 = 39 and 40 − 4 = 36."
   ],
-  "why": "Going back from 40 takes us into the 30s.",
+  "why": "Each jump back takes away 1. Going back from 40 takes us into the 30s.",
   "say": [
-   "I count back",
-   "on the number line.",
+   "I count back on the number line.",
    "40 − 1 = 39.",
    "40 − 4 = 36."
   ],
-  "answer": "40 − 1 = 39. 40 − 4 = 36."
+  "answer": "40 − 1 = 39. 40 − 4 = 36.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["t", "40 − 1", "k", 28], ["nl", 35, 41, 1, {"j": [[40, 39, "−1", 1]], "m": {"40": "r", "39": "b"}, "w": 500}]], ["row", ["t", "40 − 4", "k", 28], ["nl", 35, 41, 1, {"j": [[40, 36, "−4", 1]], "m": {"40": "r", "36": "b"}, "w": 500}]]]]}]
  },
  "youdo-2": {
-  "goal": "We find: 10 − 6 = ? and 70 − 6.",
+  "goal": "We find: 10 − 6 and 70 − 6.",
   "steps": [
-   "10 − 6: start at 10. Jump back 6: 4.",
+   "10 − 6: start at 10. Jump back 6.",
    "70 − 6: start at 70. Jump back 6, the same jump.",
-   "The ones are 4. There is 1 ten fewer: the 60s.",
-   "So 10 − 6 = 4, so 70 − 6 = 64."
+   "The ones are the same in both answers.",
+   "So 10 − 6 = 4 and 70 − 6 = 64."
   ],
-  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
   "say": [
    "The bond to 10 gives the ones.",
    "There is 1 ten fewer.",
    "70 − 6 = 64."
   ],
-  "answer": "10 − 6 = 4, so 70 − 6 = 64."
+  "answer": "10 − 6 = 4 and 70 − 6 = 64."
  },
  "warm-2": {
   "goal": "We find: 10 dh + 10 dh + 5 dh = ?",
@@ -174,5 +178,172 @@
    "25 dirhams."
   ],
   "answer": "25 dirhams"
+ },
+ "pre-2": {
+  "goal": "We find: the tens in 50.",
+  "steps": [
+   "Write 50 in a place value chart.",
+   "Look at the tens column.",
+   "So 50 has 5 tens."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the tens column.",
+   "50 has 5 tens."
+  ],
+  "answer": "50 has 5 tens.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 5, 0], ["t", "5 tens"]]}]
+ },
+ "exit-1": {
+  "goal": "We find: which one is wrong, and 30 − 9 = ?",
+  "steps": [
+   "40 − 9 = 31 is right.",
+   "39 is more than 30. Take away must make 30 smaller.",
+   "30 is 2 tens and 10 ones. 10 − 9 = 1.",
+   "So 30 − 9 = 39 is wrong. 30 − 9 = 21."
+  ],
+  "why": "Take away makes a number smaller.",
+  "say": [
+   "Take away makes it smaller.",
+   "39 is more than 30.",
+   "30 − 9 = 21."
+  ],
+  "answer": "30 − 9 = 39 is wrong. 30 − 9 = 21.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 2, 10, {"x": [0, 0, 9]}], ["eq", "10 − 9 = 1", 38]]}, {"k": "gk", "p": [["tbl", [["40 − 9 = 31", "right"], ["30 − 9 = 39", "wrong"]], {"hl": [[1, 1]]}], ["nl", 20, 40, 1, {"j": [[30, 21, "−9"]], "m": {"30": "r", "21": "b"}, "l": 10}], ["eq", "30 − 9 = {b:21}", 38]]}]
+ },
+ "warm-1": {
+  "goal": "We find: the day after Monday.",
+  "steps": [
+   "Say the days in order. Start at Sunday.",
+   "Sunday is before Monday.",
+   "So circle Tuesday. Tuesday comes after Monday."
+  ],
+  "why": "The days always come in the same order.",
+  "say": [
+   "Sunday, Monday, Tuesday.",
+   "Tuesday is after Monday."
+  ],
+  "answer": "Tuesday comes after Monday.",
+  "keep": [{"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {"now": 0}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "Tuesday"], {}]]}]
+ },
+ "wedo-1": {
+  "goal": "We find: Tamim’s mistake, 20 − 7 and 30 − 7.",
+  "steps": [
+   "20 is 1 ten and 10 ones. 10 − 7 = 3.",
+   "1 ten and 3 ones: 20 − 7 = 13.",
+   "30 is 2 tens and 10 ones. 10 − 7 = 3.",
+   "2 tens and 3 ones: 30 − 7 = 23.",
+   "So Tamim forgot 1 ten was opened. The answers are 13 and 23."
+  ],
+  "why": "We open 1 ten, so there is 1 ten fewer.",
+  "say": [
+   "Take away makes it smaller.",
+   "20 − 7 = 13.",
+   "30 − 7 = 23."
+  ],
+  "answer": "Tamim forgot there is 1 ten fewer. 20 − 7 = 13 and 30 − 7 = 23."
+ },
+ "youdo-3": {
+  "goal": "We find: Amal’s mistake and 50 − 4.",
+  "steps": [
+   "56 is more than 50. Take away must make 50 smaller.",
+   "50 is 4 tens and 10 ones.",
+   "10 − 4 = 6 ones.",
+   "Now we have 4 tens and 6 ones.",
+   "So Amal kept 5 tens, but 1 ten was opened. 50 − 4 = 46."
+  ],
+  "why": "We open 1 ten, so 4 tens stay.",
+  "say": [
+   "Take away makes it smaller.",
+   "10 − 4 = 6.",
+   "50 − 4 = 46."
+  ],
+  "answer": "Amal did not take away a ten. 50 − 4 = 46.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 4, 10], ["t", "4 tens and 10 ones"]]}, {"k": "gk", "p": [["b10", 0, 4, 10, {"x": [0, 0, 4]}], ["eq", "10 − 4 = 6", 34]]}, {"k": "gk", "p": [["b10", 0, 4, 6], ["eq", "50 − 4 = [?]", 34]]}, {"k": "gk", "p": [["b10", 0, 4, 6], ["eq", "50 − 4 = [46]", 34]]}]
+ },
+ "wedo-2": {
+  "goal": "We find: how many candies Dana gives, and how many are left.",
+  "steps": [
+   "6 packs of 10 are 60 candies.",
+   "3 + 4 = 7. Dana gives 7 candies.",
+   "10 − 7 = 3. Take 7 from 1 pack.",
+   "So 60 − 7 = 53. There are 53 candies left."
+  ],
+  "why": "First find how many Dana gives. Then take it from 1 ten.",
+  "say": [
+   "3 and 4 make 7.",
+   "60 take away 7.",
+   "53 candies are left."
+  ],
+  "answer": "Dana gives 7 candies. 60 − 7 = 53 candies are left.",
+  "pic": {
+   "fp": "154asuc",
+   "make": [
+    ["Put 1 rod for each pack of 10. How many candies?", {"k": "gk", "p": [["b10", 0, 6, 0, {}]]}],
+    ["6 rods are 60 candies.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}]]}],
+    ["Exchange 1 rod for 10 cubes.", {"k": "gk", "p": [["b10", 0, 5, 10, {"lab": "60"}]]}],
+    ["Give Jassim 3 cubes and Khadija 4 cubes. How many cubes is that?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 rods"}], ["b10", 0, 0, 3, {"lab": "Jassim"}], ["b10", 0, 0, 4, {"lab": "Khadija"}], {"gap": 50}]]}],
+    ["Dana gave 7 cubes. Look at your rods and cubes. How many are left?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 rods"}], ["t", "and ? cubes", "b", 26], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 6 packs.", {"k": "own"}],
+    ["Count the packs in tens. How many candies?", {"k": "own", "marks": [["t", 144, 80, "? candies", "b", 30]], "crop": [0, 0, 288, 98]}],
+    ["6 packs are 60 candies.", {"k": "own", "marks": [["t", 144, 80, "60 candies", "b", 30]], "crop": [0, 0, 288, 98]}],
+    ["Dana gives 3 and 4. 3 + 4 = ?", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "gives", "parts": [[3, "3", "r"], [4, "4", "g"]], "top": "?"}]}]],
+    ["3 + 4 = 7. Dana gives 7 candies.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "gives", "parts": [[3, "3", "r"], [4, "4", "g"]], "top": "7"}]}]],
+    ["Open the last pack of 10. Take 7 from it.", [{"k": "own", "marks": [["ring", 241, 1, 46, 58]], "h": 120}, {"k": "bar", "rows": [{"lab": "last pack", "parts": [[7, "7", "r"], [3, "?", "w"]], "top": "10"}]}]],
+    ["So write how many are left.", [{"k": "own", "marks": [["ring", 241, 1, 46, 58]], "h": 120}, {"k": "eq", "rows": ["3 + 4 = 7", "60 − 7 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many pens Rashid buys, and how many are left.",
+  "steps": [
+   "5 boxes of 10 are 50 pens.",
+   "Take 6 from 1 box: 10 − 6 = 4.",
+   "4 full boxes and 4 pens stay.",
+   "So 50 − 6 = 44. There are 44 pens left."
+  ],
+  "why": "We open 1 ten to take 6 away. The other tens stay full.",
+  "say": [
+   "5 tens are 50.",
+   "50 take away 6.",
+   "44 pens are left."
+  ],
+  "answer": "Rashid buys 50 pens. 50 − 6 = 44 pens are left.",
+  "pic": {
+   "fp": "ff0hzk",
+   "make": [
+    ["Put 1 rod for each box of 10. How many pens?", {"k": "gk", "p": [["b10", 0, 5, 0, {}]]}],
+    ["5 rods are 50 pens.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}]]}],
+    ["Exchange 1 rod for 10 cubes.", {"k": "gk", "p": [["b10", 0, 4, 10, {"lab": "50"}]]}],
+    ["Give 6 cubes to Joud. How many pens are left?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 rods"}], ["b10", 0, 0, 6, {"lab": "Joud: 6"}], ["t", "? cubes", "b", 26], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to the 5 boxes.", {"k": "own"}],
+    ["Count the boxes in tens. How many pens?", {"k": "own", "marks": [["t", 120, 78, "? pens", "b", 30]], "crop": [0, 0, 240, 94]}],
+    ["5 boxes are 50 pens.", {"k": "own", "marks": [["t", 120, 78, "50 pens", "b", 30]], "crop": [0, 0, 240, 94]}],
+    ["Rashid gives 6 pens. Open the last box of 10.", [{"k": "own", "marks": [["ring", 193, 1, 46, 58]], "h": 130}, {"k": "bar", "rows": [{"lab": "last box", "parts": [[10, "10", "y"]]}]}]],
+    ["Take 6 pens from the last box. 10 − 6 = ?", [{"k": "own", "marks": [["ring", 193, 1, 46, 58]], "h": 130}, {"k": "bar", "rows": [{"lab": "last box", "parts": [[6, "6", "r"], [4, "?", "w"]], "top": "10"}]}]],
+    ["So count the full boxes and the pens in the last box. Write how many are left.", [{"k": "own", "marks": [["ring", 193, 1, 46, 58]], "h": 130}, {"k": "eq", "rows": ["50 − 6 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many dates Maryam gives, and how many are left.",
+  "steps": [
+   "7 packs of 10 are 70 dates.",
+   "2 + 6 = 8. Maryam gives 8 dates.",
+   "10 − 8 = 2. Take 8 from 1 pack.",
+   "So 70 − 8 = 62. There are 62 dates left."
+  ],
+  "why": "First find how many Maryam gives. Then take it from 1 ten.",
+  "say": [
+   "2 and 6 make 8.",
+   "70 take away 8.",
+   "62 dates are left."
+  ],
+  "answer": "Maryam gives 8 dates. 70 − 8 = 62 dates are left.",
+  "pic": {"fp": "1lhtteq", "make": [["Put 1 rod for each pack of 10. How many dates?", {"k": "gk", "p": [["b10", 0, 7, 0, {}]]}], ["7 rods are 70 dates.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "70"}]]}], ["Exchange 1 rod for 10 cubes.", {"k": "gk", "p": [["b10", 0, 6, 10, {"lab": "70"}]]}], ["Give Hamad 2 cubes and Aisha 6 cubes. How many cubes is that?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 rods"}], ["b10", 0, 0, 2, {"lab": "Hamad"}], ["b10", 0, 0, 6, {"lab": "Aisha"}], {"gap": 50}]]}], ["Maryam gave 8 cubes. Look at your rods and cubes. How many are left?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 rods"}], ["t", "and ? cubes", "b", 26], {"gap": 40}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to the 7 packs.", {"k": "own"}], ["Count the packs in tens. How many dates?", {"k": "own", "marks": [["t", 168, 80, "? dates", "b", 30]], "crop": [0, 0, 336, 98]}], ["7 packs are 70 dates.", {"k": "own", "marks": [["t", 168, 80, "70 dates", "b", 30]], "crop": [0, 0, 336, 98]}], ["Maryam gives 2 and 6. 2 + 6 = ?", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "gives", "parts": [[2, "2", "r"], [6, "6", "g"]], "top": "?"}]}]], ["2 + 6 = 8. Maryam gives 8 dates.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "gives", "parts": [[2, "2", "r"], [6, "6", "g"]], "top": "8"}]}]], ["Open the last pack of 10. Take 8 from it.", [{"k": "own", "marks": [["ring", 289, 1, 46, 58]], "h": 120}, {"k": "bar", "rows": [{"lab": "last pack", "parts": [[8, "8", "r"], [2, "?", "w"]], "top": "10"}]}]], ["So write how many are left.", [{"k": "own", "marks": [["ring", 289, 1, 46, 58]], "h": 120}, {"k": "eq", "rows": ["2 + 6 = 8", "70 − 8 = ?"]}]]]}
  }
 }

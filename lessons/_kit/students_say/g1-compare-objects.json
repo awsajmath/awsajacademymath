@@ -17,15 +17,19 @@
   "e6b138f419": "Same digits, / different *places*. / I compare the tens first. | 4 tens is less / than 5 tens. / 45 [<] 54.",
   "15f5a1b6c8": "Tens are worth more. / I compare / the *tens* first. | Noor has [42]. / Rami has [39]. / Noor has more: [False].",
   "a94b4a1b10": "A rod is *1 ten*. / The tens are the same. / I compare the ones. | 16 is [1] ten, [6] ones. / 12 is [1] ten, [2] ones. / 16 > 12.",
-  "71a9b139db": "*1 ten* is more / than 7 ones. | 10 [>] 7.",
-  "9c5ddcb6ef": "I compare / the *tens* first. | 2 tens is less / than 3 tens. / 26 [<] 31.",
-  "44d2917059": "*Equal* means / the same amount. / The pictures look different. | A is [15]. B is [15]. / 15 [=] 15.",
-  "705c8369fd": "I compare / the *tens* first. | 5 tens is greater / than 4 tens. / 53 [>] 47.",
-  "7c0225b62d": "A bag is *1 ten*. / I compare / the *tens* first. | A is [41]. B is [37]. / 41 [>] 37.",
+  "71a9b139db": "*1 ten* is [more] / than 7 ones. | 10 [>] 7.",
+  "9c5ddcb6ef": "I compare / the *tens* first. | 2 tens is [less] / than 3 tens. / 26 [<] 31.",
+  "44d2917059": "*Equal* means / the same amount. / The pictures look different. | A is [15]. B is [15]. / [15] [=] [15].",
+  "705c8369fd": "I compare / the *tens* first. | 5 tens is [greater] / than 4 tens. / 53 [>] 47.",
+  "7c0225b62d": "A bag is *1 ten*. / I compare / the *tens* first. | A is [41]. B is [37]. / [41] [>] [37].",
   "bd1e0f22f1": "A bag is *1 ten*. / I compare / the *tens* first. | Rami has [24]. / Salma has [18]. / [Salma] has fewer.",
-  "9946e9aee7": "A rod is *1 ten*. / I compare / the *tens* first. | 11 is [1] ten, [1] one. / 21 is [2] tens, [1] one. / 11 < 21.",
-  "cb92961ecf": "More ones / is not more. / I compare the *tens* first. | 3 tens is greater / than 2 tens. / 30 > 29. I circle [No].",
-  "c151b4b0a8": "More pieces / is not more. / I compare the *tens* first. | 4 tens is greater / than 3 tens. / [Sara] has more.",
-  "2a5eaadb15": "10 ones make *1 ten*. / I compare / the tens first. | 25 [<] 52. / 40 ones is 4 tens. / 4 tens [=] 40 ones."
+  "9946e9aee7": "A rod is *1 ten*. / I compare / the *tens* first. | 11 is [1] ten, [1] one. / 21 is [2] tens, [1] one. / 11 [<] 21.",
+  "cb92961ecf": "More ones / is [not] more. / I compare the *tens* first. | 3 tens is [greater] / than 2 tens. / 30 [>] 29. I circle [No].",
+  "c151b4b0a8": "More pieces / is not more. / I compare the *tens* first. | 4 tens is [greater] / than 3 tens. / [Sara] has more.",
+  "2a5eaadb15": "10 ones make *1 ten*. / I compare / the tens first. | 25 [<] 52. / 40 ones is [4] tens. / 4 tens [=] 40 ones.",
+  "46019a9008": "A rod is *1 ten*. / The tens are the same. / I compare the ones. | 17 is [1] ten, [7] ones. / 14 is [1] ten, [4] ones. / 17 > 14.",
+  "9aecbeb911": "Tens are worth more. / I compare / the *tens* first. | Dana has [44]. / Ali has [37]. / Dana has more: [False].",
+  "87faa274d7": "Same digits, / different *places*. / I compare the tens first. | 6 tens is more / than 3 tens. / 63 [>] 36.",
+  "a018296c11": "I compare / the *tens* first. | 47 is less than 50. / [Yousef] has fewer."
  }
 }

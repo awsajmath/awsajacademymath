@@ -107,12 +107,12 @@ L = dict(
         vocab=[("groups of", "equal groups: 5 × 4 is 5 groups of 4"), ("factor", "a number we multiply"), ("commutative", "swap the order, same answer")],
         svg=compare(array(2, 4, r=11, gap=30), "2 × 4", array(4, 2, r=11, gap=30, color=BLUE), "4 × 2", gap=70),
         rule="Turn the array: 2 × 4 = 4 × 2. Swap the factors, the answer stays the same. Same factor? Compare the other number.",
-        stem="___ groups of ___. The factors are the same the other way round, so they are equal.",
+        stem="___ groups of ___. The factors are the same the other way around, so they are equal.",
     ),
     ido=[
         dict(prompt="Write &lt;, &gt; or =.", svg=roomy(compare(array(4, 3), "4 × 3", array(3, 4, color=BLUE), "3 × 4")),
              work=cmp("4 × 3", "3 × 4"), a="4 × 3 = 3 × 4 (12 = 12)",
-             notes="DO: Point to the rows. SAY: '4 groups of 3.' Then the other array: '3 groups of 4.' Turn the first array (or rotate your hand). SAY: 'It is the same array turned round. The factors are the same, just swapped. So they are equal.' Write =. ASK: 'Did we need to work it out?' (No.)"),
+             notes="DO: Point to the rows. SAY: '4 groups of 3.' Then the other array: '3 groups of 4.' Turn the first array (or rotate your hand). SAY: 'It is the same array turned around. The factors are the same, just swapped. So they are equal.' Write =. ASK: 'Did we need to work it out?' (No.)"),
         dict(prompt="Write &lt;, &gt; or =.", svg=roomy(compare(array(2, 6, color=GRN), "2 × 6", array(2, 7, color=GRN), "7 × 2")),
              work=cmp("2 × 6", "7 × 2"), a="2 × 6 < 7 × 2 (12 < 14)",
              notes="THINK ALOUD: 'Is there a factor that is the same? Yes, 2. So I compare the other numbers: 6 groups of 2 and 7 groups of 2. 7 groups of 2 is more.' Write <. SAY: 'The picture of 2 × 6 is not smaller by luck: it has one fewer column of 2.'"),
@@ -123,7 +123,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", svg=roomy(compare(array(3, 5, color=RED), "3 × 5", array(5, 3, color=RED), "5 × 3", gap=90)),
              work=cmp("3 × 5", "5 × 3"), a="3 × 5 = 5 × 3 (15 = 15)",
-             notes="ASK: 'Which side has more?' Some will say the taller one. Count both together: 15 and 15. Partners say: 'The factors are the same the other way round, so they are equal.'"),
+             notes="ASK: 'Which side has more?' Some will say the taller one. Count both together: 15 and 15. Partners say: 'The factors are the same the other way around, so they are equal.'"),
         dict(prompt="Write &lt;, &gt; or =.", svg=roomy(compare(array(5, 6, r=10, gap=26), "5 × 6", array(4, 6, r=10, gap=26, color=BLUE), "4 × 6")),
              work=cmp("5 × 6", "4 × 6"), a="5 × 6 > 4 × 6 (30 > 24)",
              notes="ASK: 'Which factor is the same?' (6). 'So compare the other one: 5 groups of 6 or 4 groups of 6?' Cold call one student to say the sentence: '5 groups of 6 is more than 4 groups of 6.'"),
@@ -172,7 +172,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 1 · Step 3 · Reasoning about multiplication"
 L["guide_url"] = "https://drive.google.com/file/d/1v2XmVX4zc4eVN4Ef5bhJ-A7eGKnB-h2V/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Students compare multiplications and divisions by reasoning about their structure, often without working the answers out: “___ groups of ___ … the factors are the same but the other way round, so they are equal.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Students compare multiplications and divisions by reasoning about their structure, often without working the answers out: “___ groups of ___ … the factors are the same but the other way around, so they are equal.”</p>
 <div class="dnm"><b>Do not miss:</b> reason, do not always calculate. Use commutativity (4 × 5 = 5 × 4) and the same factor (compare the other number). Same whole shared into more parts gives smaller parts.</div>
 <h4>Key model</h4><p>Arrays turned round to show a × b = b × a; bar models for division shares.</p>
 <h4>Avoid</h4><p>Formal column multiplication (a later step). Accepting “it looks bigger”.</p>""",
@@ -189,10 +189,10 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “&lt;, &gt; or =?” first, then “How do you know without calculating?” Or give both totals (20 and 20) and ask students to name the structure.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and cubes on the tables to build arrays.</p>
 <h4>Skip if overloaded</h4><p>Protect: commutativity (a × b = b × a) and same-factor comparison. Leave the division problems and the ★★★ missing numbers until multiplication comparison is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 5 = 5 × 4. Shows: uses commutativity to reason.</li><li>20 ÷ 4 &gt; 20 ÷ 5. Shows: reasons about division shares (same whole, fewer parts, bigger share).</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 5 = 5 × 4. Shows: uses commutativity to reason.</li></ul>
 <h4>Show call</h4><p>Display 8 × 3 ◯ 3 × 8. “Which sign? Can you decide without calculating? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“There are ___ groups of ___.” “The factors are the same the other way round, so they are equal.” “7 groups of 2 is more than 6 groups of 2.” “Same whole, more parts, so each part is smaller.”</p><h4>Support</h4><p>Counters or cubes to build and turn arrays.</p>""",
+<h4>Sentence stems</h4><p>“There are ___ groups of ___.” “The factors are the same the other way around, so they are equal.” “7 groups of 2 is more than 6 groups of 2.” “Same whole, more parts, so each part is smaller.”</p><h4>Support</h4><p>Counters or cubes to build and turn arrays.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a clock and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
@@ -212,13 +212,13 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Turn an array round: the total stays the same, so a × b = b × a.",
                        ell="Pre-teach 3 words only: groups of, factor, commutative. Say each word, students repeat, point to the arrays.",
-                       student="“___ groups of ___. The factors are the same the other way round, so they are equal.” Rehearse: choral, partner, on your own.",
+                       student="“___ groups of ___. The factors are the same the other way around, so they are equal.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build the array in counters, then turn it so students SEE it is the same before writing a sign.")
 for p, g in zip(L["ido"], [
     _gd(point="Commutativity: 4 × 3 = 3 × 4.", say="“Read it as groups of. Are the factors the same, just swapped?”",
-        student="“4 groups of 3 and 3 groups of 4. The factors are the same the other way round, so they are equal.”",
+        student="“4 groups of 3 and 3 groups of 4. The factors are the same the other way around, so they are equal.”",
         ell="Point to the rows, say “4 groups of 3”, then compare. Pre-teach the signs: “less than”, “greater than”, “equal to”.",
-        tier2="Build 4 rows of 3 counters on paper and turn the paper round.",
+        tier2="Build 4 rows of 3 counters on paper and turn the paper around.",
         watch="“This side has more” (judging by shape). Response: “Turn the array. Count both.”"),
     _gd(point="Same factor: compare the other number.", say="“Same number here, so compare the other one.”",
         student="“7 groups of 2 is more than 6 groups of 2.”",
@@ -232,7 +232,7 @@ for p, g in zip(L["ido"], [
         watch="Thinks 15 ÷ 3 &lt; 15 ÷ 5 (“5 is bigger”). Response: “Same 15, fewer parts, so each part is bigger.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Commutativity with an array turned round.", say="“Which side has more? Count both.”", student="“The factors are the same the other way round, so they are equal.”",
+    _gd(point="Commutativity with an array turned around.", say="“Which side has more? Count both.”", student="“The factors are the same the other way around, so they are equal.”",
         ell="Partners say the stem together, then one alone.",
         tier2="Build 3 × 5 with counters and turn it.",
         watch="Choosing the taller array as bigger. Response: “Count both. Same counters, just turned.”"),
@@ -255,7 +255,7 @@ for p, g in zip(L["wedo"], [
         reveals="Whether students use structure, not just facts. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Commutativity: arrays turned round.",
+    _gd(point="Commutativity: arrays turned around.",
         steps="1. Read both sides as “groups of”. 2. Are the factors the same, swapped? 3. Then write =.",
         tell="“Look at the numbers, not the shape. Same factors swapped means equal.”",
         ell="Frame: “3 groups of 6 and 6 groups of 3 are ___.”",
@@ -292,7 +292,7 @@ for p, g in zip(L["youdo"], [
         ell="Pre-teach “bowl”, “plate” and “share”. Frame: “A ___ has more because ___.”",
         tier2="Deal 12 counters into 4 bowls, then 3 plates.",
         watch="Choosing bowl because 4 is more. Response: “Count what is in one bowl and one plate.”"),
-    _gd(point="★★★ Laith judges by the first number.", student="“Laith is wrong. The factors are the same the other way round, so they are equal.”",
+    _gd(point="★★★ Laith judges by the first number.", student="“Laith is wrong. The factors are the same the other way around, so they are equal.”",
         steps="1. Read both as “groups of”. 2. Are the factors swapped? 3. Work out both to check. 4. Is Laith correct?",
         tell="“The first number does not decide. Check both totals.”",
         ell="Pre-teach “correct” = right. Frame: “Laith is not correct because ___.”",
@@ -309,7 +309,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="4 × 5 ◯ 5 × 4 and explain.",
-        ell="Students use the stem: “The factors are the same the other way round, so ___.”",
+        ell="Students use the stem: “The factors are the same the other way around, so ___.”",
         tier2="Allow counters to build both arrays.",
         watch="Writing &gt; because 5 × 4 looks longer. Response: “Count both arrays.”",
         reveals="Uses commutativity to reason: the factors are swapped, so they are equal."),
@@ -366,12 +366,12 @@ def _add(p, tools, concrete, visual, say, stools):
 TURN = lambda r, c: [f"Build {r} rows of {c} counters on a tray.", "Turn the tray a quarter turn.", f"Now it is {c} rows of {r}: the same counters."]
 for p, a in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     ([{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}], ["Make 5 cups with 4 counters each.", "5 cups is 5 groups, 4 in each."], ["Draw 5 circles with 4 dots each."], "“5 × 4 is 5 groups of 4, not 5 + 4.”", [{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}]),
-    ([AR(2, 5)], ["Build 2 rows of 5 counters.", "Count the rows: 2. Count one row: 5."], ["Draw a loop round each row.", "2 loops of 5: 2 × 5."], "“2 rows of 5 is 2 × 5.”", [AR(2, 5)]),
+    ([AR(2, 5)], ["Build 2 rows of 5 counters.", "Count the rows: 2. Count one row: 5."], ["Draw a loop around each row.", "2 loops of 5: 2 × 5."], "“2 rows of 5 is 2 × 5.”", [AR(2, 5)]),
     ([AR(4, 5), MCH(5)], ["Make 4 rows of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw a 4 by 5 array.", "Count in 5s down the rows."], "“4 fives is 20.”", [AR(4, 5)]),
     ([AR(4, 3), AR(3, 4)], TURN(4, 3), ["Draw the 4 by 3 array.", "Draw it again turned: 3 by 4.", "Count both: 12 and 12."], "“Same factors swapped: equal.”", [AR(4, 3), AR(3, 4)]),
     ([AR(2, 6), AR(2, 7)], ["Build 6 columns of 2 and 7 columns of 2.", "Put them side by side.", "The 7 columns have 1 more column: more."], ["Draw both arrays.", "Cross off column by column: one column is left on 7 × 2."], "“Same factor 2. 6 groups or 7 groups: 7 is more.”", [AR(2, 6), AR(2, 7)]),
     ([SH(15, 3), SH(15, 5)], ["Share 15 counters onto 3 plates: 5 each.", "Share 15 counters onto 5 plates: 3 each.", "Compare one plate from each."], ["Draw 2 bars of 15.", "Split one into 3 parts and one into 5 parts.", "The 3 parts are bigger."], "“Same whole. Fewer parts, bigger parts.”", [SH(15, 3), SH(15, 5)]),
-    ([AR(3, 5), AR(5, 3)], TURN(3, 5), ["Draw the 3 by 5 array.", "Draw the 5 by 3 array.", "Count both: 15 and 15."], "“Turned round, same counters: equal.”", [AR(3, 5), AR(5, 3)]),
+    ([AR(3, 5), AR(5, 3)], TURN(3, 5), ["Draw the 3 by 5 array.", "Draw the 5 by 3 array.", "Count both: 15 and 15."], "“Turned around, same counters: equal.”", [AR(3, 5), AR(5, 3)]),
     ([AR(5, 6), AR(4, 6)], ["Build 5 rows of 6 and 4 rows of 6.", "Line them up: one has an extra row of 6."], ["Draw both arrays.", "Cover the matching rows: 1 row of 6 is left."], "“Same factor 6. 5 groups is more than 4 groups.”", [AR(5, 6), AR(4, 6)]),
     ([SH(18, 2), SH(18, 3)], ["Share 18 counters onto 2 plates: 9 each.", "Share 18 onto 3 plates: 6 each.", "Compare one plate from each."], ["Draw 2 bars of 18.", "Split into 2 parts and 3 parts.", "Write 9 and 6 in the parts."], "“Fewer parts, so each part is bigger.”", [SH(18, 2), SH(18, 3)]),
     ([AR(3, 8), MCH(8)], ["Build 3 rows of 8.", "Build fewer rows of 8: 2, 1 or 0.", "Compare: 3 rows is more."], ["Draw 3 rows of 8.", "Draw 2 rows of 8 in the box."], "“8 × ___ must be fewer groups of 8 than 3.”", [AR(3, 8), AR(2, 8)]),

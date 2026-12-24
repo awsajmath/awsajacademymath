@@ -2,13 +2,13 @@
  "warm-1": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The long hand goes around once in 1 hour.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -49,7 +49,7 @@
    "Line up 6 dots and 2 dots, one under the other.",
    "Match each dot with a partner.",
    "4 of the 6 dots have no partner.",
-   "The 2 row runs out first. 2 is less than 6.",
+   "Which row runs out first? Look at its number.",
    "So 2 is the smaller number. Circle 2."
   ],
   "why": "The row that runs out first has fewer dots, so 2 is less.",
@@ -58,7 +58,8 @@
    "2 runs out first.",
    "2 is smaller than 6."
   ],
-  "answer": "2 is smaller than 6. Circle 2."
+  "answer": "2 is smaller than 6. Circle 2.",
+  "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "6"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "2"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [695, -56, 27, "r"], [835, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "6"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "2"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [695, -56, 27, "r"], [835, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[863, -17], [878, -23], [885, -39], [885, -72], [878, -88], [863, -94], [467, -94], [451, -88], [445, -72], [445, -39], [451, -23], [467, -17]], "c": "y"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "6"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "2"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [695, -56, 27, "r"], [835, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[863, -17], [878, -23], [885, -39], [885, -72], [878, -88], [863, -94], [467, -94], [451, -88], [445, -72], [445, -39], [451, -23], [467, -17]], "c": "y"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "6"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "2"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [695, -56, 27, "r"], [835, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[863, -17], [878, -23], [885, -39], [885, -72], [878, -88], [863, -94], [467, -94], [451, -88], [445, -72], [445, -39], [451, -23], [467, -17]], "c": "y"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[115, -20], [215, -20], [215, -91], [115, -91]], "c": "r", "t": "6"}, {"p": [[204, -200], [220, -207], [226, -222], [226, -274], [220, -290], [204, -296], [126, -296], [111, -290], [104, -274], [104, -222], [111, -207], [126, -200]], "c": "y"}, {"p": [[115, -213], [215, -213], [215, -283], [115, -283]], "c": "b", "t": "2"}], "cir": [[295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [695, -56, 27, "r"], [835, -56, 27, "r"], [295, -248, 29, "b"], [395, -248, 29, "b"]]}]
  },
  "warm-3": {
   "goal": "We find: 615 − 238 = .",
@@ -81,16 +82,17 @@
  "exit-0": {
   "goal": "We find: the 2 missing numbers between 0 and −3.",
   "steps": [
-   "The numbers count back: 1, 0. Each one is 1 less.",
-   "1 less than 0 is −1.",
-   "1 less than −1 is −2. Then comes −3.",
-   "So the missing numbers are −1 and −2."
+   "Read the numbers you know in order: 1, 0, −3.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 1, 0, −1, −2, −3. The missing numbers are −1 and −2."
   ],
-  "why": "Counting back, each number is 1 less, even past 0.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "I count back.",
-   "After 0 comes −1.",
-   "1, 0, −1, −2, −3."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1 and −2."
   ],
   "answer": "−1, −2",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -98,64 +100,75 @@
  "exit-1": {
   "goal": "We find: the 2 missing numbers when we count on from −3.",
   "steps": [
-   "The numbers count on. Each one is 1 more.",
-   "1 more than −3 is −2.",
-   "Then −1, then 0.",
-   "1 more than 0 is 1.",
-   "So the missing numbers are −2 and 1."
+   "Read the numbers you know in order: −3, −1, 0.",
+   "The numbers go up 1 for each box.",
+   "Count up 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −3, −2, −1, 0, 1. The missing numbers are −2 and 1."
   ],
-  "why": "Counting on, each number is 1 more, even past 0.",
+  "why": "Each box is 1 more than the one before, even past 0.",
   "say": [
-   "Each number is 1 more.",
-   "−3, −2, −1, 0, 1."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−2 and 1."
   ],
   "answer": "−2, 1",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "pic": {
+   "fp": "iht449",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "line", "lo": -3, "hi": 1, "step": 1, "ask": [-2, 1]}, {"k": "line", "lo": -3, "hi": 1, "step": 1, "ask": [-2, 1], "jumps": [[-3, -2, "+1"], [-2, -1, "+1"], [-1, 0, "+1"], [0, 1, "+1"]]}, {"k": "line", "lo": -3, "hi": 1, "step": 1, "ask": [1], "jumps": [[-3, -2, "+1"], [-2, -1, "+1"], [-1, 0, "+1"], [0, 1, "+1"]]}, {"k": "line", "lo": -3, "hi": 1, "step": 1, "ask": [1], "jumps": [[-3, -2, "+1"], [-2, -1, "+1"], [-1, 0, "+1"], [0, 1, "+1"]], "ring": [-2]}, [{"k": "line", "lo": -3, "hi": 1, "step": 1, "jumps": [[-3, -2, "+1"], [-2, -1, "+1"], [-1, 0, "+1"], [0, 1, "+1"]], "ring": [-2, 1]}, {"k": "gk", "p": [["eq", "−3, {b:−2}, −1, 0, {b:1}", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: the 2 missing numbers from 0 down to −3.",
   "steps": [
-   "3, 2, 1, 0: each number is 1 less.",
-   "Keep the same jump past 0.",
-   "1 less than 0 is −1. 1 less than −1 is −2.",
-   "So the missing numbers are −1 and −2."
+   "Read the numbers you know in order: 3, 2, 1, 0, −3.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 3, 2, 1, 0, −1, −2, −3. The missing numbers are −1 and −2."
   ],
-  "why": "Each jump back is 1 less, and below 0 the numbers are negative.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "Each jump back is 1 less.",
-   "After 0 comes −1.",
-   "3, 2, 1, 0, −1, −2, −3."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1 and −2."
   ],
   "answer": "−1, −2"
  },
  "ido-1": {
   "goal": "We find: the temperature after it gets 4 degrees colder.",
   "steps": [
-   "Start at 2 °C on the thermometer.",
-   "Colder means go down. Jump down 1 degree at a time.",
-   "2 jumps: 1, 0. We are at 0 °C.",
-   "2 more jumps: −1, −2. That is 4 jumps in all.",
-   "So the temperature is −2 °C."
+   "Read the story two times.",
+   "Circle 2 and 4.",
+   "Start at 2 on the thermometer line. Colder means go down.",
+   "Jump down to 0 first: 2 jumps of 1 degree.",
+   "4 is 2 and 2. Jump down 2 more, 1 at a time, below 0.",
+   "So −1, −2. The temperature is −2 °C."
   ],
-  "why": "Colder means down the thermometer, 1 degree for each jump.",
+  "why": "Down means count back. 2 jumps reach 0, then the rest go below 0.",
   "say": [
-   "Colder means count down.",
-   "4 jumps down from 2.",
-   "2, 1, 0, −1, −2."
+   "I jump down to 0.",
+   "Then I jump past 0.",
+   "The temperature is −2 °C."
   ],
-  "answer": "The temperature is −2 °C."
+  "answer": "The temperature is −2 °C.",
+  "keep": [{"k": "own", "marks": [], "crop": [0.0, 0.0, 596.0, 108.0]}, {"k": "story", "nums": ["2 °C", "4 degrees colder"], "q": "What is the temperature now?"}, {"k": "line", "lo": -4, "hi": 4, "step": 1, "lab": 1, "vert": true, "jumps": [], "pts": [[2, "start", "r"]]}, {"k": "line", "lo": -4, "hi": 4, "step": 1, "lab": 1, "vert": true, "jumps": [[2, 1, ""], [1, 0, ""]], "pts": [[2, "start", "r"]]}, {"k": "line", "lo": -4, "hi": 4, "step": 1, "lab": 1, "vert": true, "jumps": [[2, 1, ""], [1, 0, ""], [0, -1, ""], [-1, -2, ""]], "pts": [[2, "start", "r"]], "ask": [-2]}, {"k": "line", "lo": -4, "hi": 4, "step": 1, "lab": 1, "vert": true, "jumps": [[2, 1, ""], [1, 0, ""], [0, -1, ""], [-1, -2, ""]], "pts": [[2, "start", "r"], [-2, "now", "b"]]}],
+  "seePics": [-1, {"k": "story", "nums": ["2 °C", "4 degrees colder"], "q": "What is the temperature now?"}, {"k": "line", "lo": -4, "hi": 4, "step": 1, "lab": 1, "vert": true, "jumps": [], "pts": [[2, "start", "r"]]}, {"k": "line", "lo": -4, "hi": 4, "step": 1, "lab": 1, "vert": true, "jumps": [], "pts": [[2, "start", "r"]]}, {"k": "line", "lo": -4, "hi": 4, "step": 1, "lab": 1, "vert": true, "jumps": [[2, 1, ""], [1, 0, ""]], "pts": [[2, "start", "r"]]}, {"k": "line", "lo": -4, "hi": 4, "step": 1, "lab": 1, "vert": true, "jumps": [[2, 1, ""], [1, 0, ""], [0, -1, ""], [-1, -2, ""]], "pts": [[2, "start", "r"]], "ask": [-2]}, {"k": "line", "lo": -4, "hi": 4, "step": 1, "lab": 1, "vert": true, "jumps": [[2, 1, ""], [1, 0, ""], [0, -1, ""], [-1, -2, ""]], "pts": [[2, "start", "r"]], "ask": [-2]}]
  },
  "pre-2": {
   "goal": "We find: 1 less than 1.",
   "steps": [
    "Start at 1 on the number line.",
-   "Jump down 1.",
-   "So 1 less than 1 is 0."
+   "Jump left 1.",
+   "So you land on 0. 1 less than 1 is 0."
   ],
-  "why": "1 take away 1 leaves nothing, and nothing is 0.",
+  "why": "1 take away 1 leaves nothing. Nothing is 0.",
   "say": [
    "Start at 1.",
-   "Jump down 1.",
+   "Jump left 1.",
    "1 less than 1 is 0."
   ],
   "answer": "0"
@@ -163,16 +176,17 @@
  "wedo-0": {
   "goal": "We find: the 2 missing numbers between 1 and −2.",
   "steps": [
-   "The numbers count back: 2, 1. Each one is 1 less.",
-   "1 less than 1 is 0. Never skip 0.",
-   "1 less than 0 is −1. Then comes −2.",
-   "So the missing numbers are 0 and −1."
+   "Read the numbers you know in order: 2, 1, −2, −3.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 2, 1, 0, −1, −2, −3. The missing numbers are 0 and −1."
   ],
-  "why": "Counting back, each number is 1 less, and 0 comes between 1 and −1.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "I count down 1.",
-   "Never skip 0.",
-   "2, 1, 0, −1, −2."
+   "The step is 1.",
+   "Do not skip 0.",
+   "0 and −1."
   ],
   "answer": "0, −1",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -180,17 +194,17 @@
  "wedo-1": {
   "goal": "We find: the 3 missing numbers when we count on from −4 to 2.",
   "steps": [
-   "The numbers count on. Each one is 1 more.",
-   "1 more than −4 is −3. Then −2.",
-   "1 more than −2 is −1. Then 0.",
-   "1 more than 0 is 1. Then 2.",
-   "So the missing numbers are −3, −1 and 1."
+   "Read the numbers you know in order: −4, −2, 0, 2.",
+   "The numbers go up 1 for each box.",
+   "Count up 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −4, −3, −2, −1, 0, 1, 2. The missing numbers are −3, −1 and 1."
   ],
-  "why": "Counting on, each number is 1 more, even past 0.",
+  "why": "Each box is 1 more than the one before, even past 0.",
   "say": [
-   "Each number is 1 more.",
-   "−4, −3, −2, −1.",
-   "0, 1, 2."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−3, −1 and 1."
   ],
   "answer": "−3, −1, 1",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -198,17 +212,17 @@
  "wedo-3": {
   "goal": "We find: the 2 missing numbers on the vertical line.",
   "steps": [
-   "Up the line the numbers get greater. Down the line they get less.",
-   "Start at the top: 2. 1 less is 1. Then 0.",
-   "Below 0: −1. 1 less than −1 is −2.",
-   "Then −3 and −4 at the bottom.",
-   "So the missing numbers are 1 and −2."
+   "Read the numbers you know: −4, −3, −1, 0, 2.",
+   "Each mark is 1 more than the mark below it.",
+   "Fill each box from the mark next to it: 1 more going up, 1 less going down.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 2, 1, 0, −1, −2, −3, −4. The missing numbers are 1 and −2."
   ],
-  "why": "Each mark is 1 less than the mark above it, even below 0.",
+  "why": "Each mark is 1 more than the mark below it, even below 0.",
   "say": [
-   "Greater numbers are at the top.",
-   "2, 1, 0, −1, −2.",
-   "Then −3, −4."
+   "The step is 1.",
+   "Do not skip 0.",
+   "1 and −2."
   ],
   "answer": "1 and −2",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -216,16 +230,17 @@
  "youdo-0": {
   "goal": "We find: the 2 missing numbers between 1 and −2.",
   "steps": [
-   "The numbers count back: 3, 2, 1. Each one is 1 less.",
-   "1 less than 1 is 0. Do not skip 0.",
-   "1 less than 0 is −1. Then comes −2.",
-   "So the missing numbers are 0 and −1."
+   "Read the numbers you know in order: 3, 2, 1, −2.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 3, 2, 1, 0, −1, −2. The missing numbers are 0 and −1."
   ],
-  "why": "Counting back, each number is 1 less, and 0 comes after 1.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "I count back.",
-   "After 1 comes 0.",
-   "3, 2, 1, 0, −1, −2."
+   "The step is 1.",
+   "Do not skip 0.",
+   "0 and −1."
   ],
   "answer": "0, −1",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -233,16 +248,17 @@
  "youdo-1": {
   "goal": "We find: the 2 missing numbers on the number line.",
   "steps": [
+   "Read the numbers you know: −5, −3, −2, 0, 1, 2, 3.",
    "Each mark is 1 more than the mark to its left.",
-   "Right after −5 comes −4. Then −3, −2.",
-   "1 less than 0 is −1. So −1 is just left of 0.",
-   "So the missing numbers are −1 and −4."
+   "Fill each box from the mark next to it: 1 more going right, 1 less going left.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −5, −4, −3, −2, −1, 0, 1, 2, 3. The missing numbers are −1 and −4."
   ],
-  "why": "Left of 0 each mark is 1 less, so the numbers are negative.",
+  "why": "Each mark is 1 more than the mark to its left, on both sides of 0.",
   "say": [
-   "Left of 0 is negative.",
-   "−5, −4, −3, −2.",
-   "−1, then 0."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1 and −4."
   ],
   "answer": "−1 and −4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -250,16 +266,17 @@
  "youdo-2": {
   "goal": "We find: the 2 missing numbers when we count on from −5.",
   "steps": [
-   "The numbers count on: −5, −4. Each one is 1 more.",
-   "1 more than −4 is −3. Then −2.",
-   "1 more than −2 is −1. Then 0.",
-   "So the missing numbers are −3 and −1."
+   "Read the numbers you know in order: −5, −4, −2, 0.",
+   "The numbers go up 1 for each box.",
+   "Count up 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −5, −4, −3, −2, −1, 0. The missing numbers are −3 and −1."
   ],
-  "why": "Counting on, each number is 1 more, so the numbers get closer to 0.",
+  "why": "Each box is 1 more than the one before, even past 0.",
   "say": [
-   "Each number is 1 more.",
-   "−5, −4, −3.",
-   "−2, −1, 0."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−3 and −1."
   ],
   "answer": "−3, −1",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -267,15 +284,17 @@
  "youdo-3": {
   "goal": "We find: the next 2 numbers in the count.",
   "steps": [
-   "−6, −7, −8, −9: the numbers go down.",
-   "Each number is 1 less than the number before.",
-   "1 less than −9 is −10. 1 less than −10 is −11.",
-   "So the next numbers are −10 and −11."
+   "Read the numbers you know in order: −6, −7, −8, −9.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −8, −9, −10, −11. The next 2 numbers are −10 and −11."
   ],
-  "why": "The count goes down by 1 each time, so each number is 1 less.",
+  "why": "Each box is 1 less than the one before, below 0 too.",
   "say": [
-   "The numbers go down by 1.",
-   "−8, −9, −10, −11."
+   "The step is 1.",
+   "Each box is 1 less.",
+   "−10 and −11."
   ],
   "answer": "−10, −11",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -283,18 +302,166 @@
  "youdo-4": {
   "goal": "We find: the temperature after it gets 5 degrees colder.",
   "steps": [
-   "Start at 1 °C on the thermometer.",
-   "Colder means go down. Jump down 1 degree at a time.",
-   "1 jump takes us to 0 °C.",
-   "4 more jumps: −1, −2, −3, −4. That is 5 jumps in all.",
-   "So the temperature is −4 °C."
+   "Read the story two times.",
+   "Circle 1 and 5.",
+   "Start at 1 on the thermometer line. Colder means go down.",
+   "Jump down to 0 first: 1 jump of 1 degree.",
+   "5 is 1 and 4. Jump down 4 more, 1 at a time, below 0.",
+   "So −1, −2, −3, −4. The temperature is −4 °C."
   ],
-  "why": "Colder means down the thermometer, 1 degree for each jump.",
+  "why": "Down means count back. 1 jump reaches 0, then the rest go below 0.",
   "say": [
-   "Colder means count down.",
-   "5 jumps down from 1.",
-   "1, 0, −1, −2, −3, −4."
+   "I jump down to 0.",
+   "Then I jump past 0.",
+   "The temperature is −4 °C."
   ],
-  "answer": "The temperature is −4 °C."
+  "answer": "The temperature is −4 °C.",
+  "keep": [{"k": "own", "marks": [], "crop": [0.0, 0.0, 462.0, 112.0]}, {"k": "story", "nums": ["1 °C", "5 degrees colder"], "q": "What is the temperature now?"}, {"k": "line", "lo": -5, "hi": 2, "step": 1, "lab": 1, "vert": true, "jumps": [], "pts": [[1, "start", "r"]]}, {"k": "line", "lo": -5, "hi": 2, "step": 1, "lab": 1, "vert": true, "jumps": [[1, 0, ""]], "pts": [[1, "start", "r"]]}, {"k": "line", "lo": -5, "hi": 2, "step": 1, "lab": 1, "vert": true, "jumps": [[1, 0, ""], [0, -1, ""], [-1, -2, ""], [-2, -3, ""], [-3, -4, ""]], "pts": [[1, "start", "r"]], "ask": [-4]}, {"k": "line", "lo": -5, "hi": 2, "step": 1, "lab": 1, "vert": true, "jumps": [[1, 0, ""], [0, -1, ""], [-1, -2, ""], [-2, -3, ""], [-3, -4, ""]], "pts": [[1, "start", "r"], [-4, "now", "b"]]}],
+  "seePics": [-1, {"k": "story", "nums": ["1 °C", "5 degrees colder"], "q": "What is the temperature now?"}, {"k": "line", "lo": -5, "hi": 2, "step": 1, "lab": 1, "vert": true, "jumps": [], "pts": [[1, "start", "r"]]}, {"k": "line", "lo": -5, "hi": 2, "step": 1, "lab": 1, "vert": true, "jumps": [], "pts": [[1, "start", "r"]]}, {"k": "line", "lo": -5, "hi": 2, "step": 1, "lab": 1, "vert": true, "jumps": [[1, 0, ""]], "pts": [[1, "start", "r"]]}, {"k": "line", "lo": -5, "hi": 2, "step": 1, "lab": 1, "vert": true, "jumps": [[1, 0, ""], [0, -1, ""], [-1, -2, ""], [-2, -3, ""], [-3, -4, ""]], "pts": [[1, "start", "r"]], "ask": [-4]}, {"k": "line", "lo": -5, "hi": 2, "step": 1, "lab": 1, "vert": true, "jumps": [[1, 0, ""], [0, -1, ""], [-1, -2, ""], [-2, -3, ""], [-3, -4, ""]], "pts": [[1, "start", "r"]], "ask": [-4]}]
+ },
+ "wedo-2": {
+  "goal": "We decide: does Jassim count back correctly?",
+  "steps": [
+   "Count back in 1s from 3: 3, 2, 1, 0, −1, −2.",
+   "Jassim says 3, 2, 1, −1, −2. Jassim does not say 0.",
+   "So Jassim is not right. Circle False."
+  ],
+  "why": "0 is a number between 1 and −1. We must count it.",
+  "say": [
+   "After 1 comes 0.",
+   "After 0 comes −1.",
+   "Jassim did not say 0."
+  ],
+  "answer": "False. Jassim skipped 0: 3, 2, 1, 0, −1, −2.",
+  "pic": {
+   "fp": "1s72321",
+   "make": [
+    ["Stand on 3 on the floor line. Step back and say Jassim's numbers: 3, 2, 1.", {"k": "line", "lo": -3, "hi": 4, "step": 1, "jumps": [[3, 2, ""], [2, 1, ""]], "pts": [[1, "you"]]}],
+    ["Jassim says −1 next. Go from 1 to −1. How many marks do you move?", {"+": 1, "jumps": [[3, 2, ""], [2, 1, ""], [1, -1, "?"]], "pts": [[-1, "you"]]}],
+    ["Go back to 1. Take only 1 step. Where are you now?", {"+": 1, "jumps": [[3, 2, ""], [2, 1, ""], [1, 0, ""]], "pts": [[0, "you"]], "ask": [0]}]
+   ],
+   "see": [
+    ["Draw a number line. Put a dot on each number Jassim says: 3, 2, 1, −1, −2.", {"k": "line", "lo": -3, "hi": 4, "step": 1, "pts": [[3, null], [2, null], [1, null], [-1, null], [-2, null]]}],
+    ["Draw a jump from dot to dot. Count how long each jump is.", {"+": 1, "jumps": [[3, 2, "1"], [2, 1, "1"], [1, -1, "2"], [-1, -2, "1"]]}],
+    ["Look at the long jump. Which number has no dot?", {"+": 1, "ask": [0]}],
+    ["So check: is every jump 1 long? Circle True or False.", [{"k": "line", "lo": -3, "hi": 4, "step": 1, "pts": [[3, null], [2, null], [1, null], [-1, null], [-2, null]], "jumps": [[3, 2, "1"], [2, 1, "1"], [1, -1, "2"], [-1, -2, "1"]], "ask": [0]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  },
+  "fill": ["0"]
+ },
+ "youdo-5": {
+  "goal": "We find: the number that is 6 back from 4.",
+  "steps": [
+   "4 back from 4 is 0.",
+   "6 is 4 and 2. There are 2 more to count.",
+   "So 2 back from 0 is −2. Circle a) −2."
+  ],
+  "why": "The count goes on past 0. The numbers left of 0 are negative.",
+  "say": [
+   "4 back is 0.",
+   "2 more to count.",
+   "We land on −2."
+  ],
+  "answer": "6 back from 4 is −2.",
+  "pic": {
+   "fp": "13m4eob",
+   "make": [
+    ["Stand on 4 on the floor line.", {"k": "line", "lo": -3, "hi": 5, "step": 1, "pts": [[4, "you"]]}],
+    ["Step back and count your steps: 1, 2, 3, 4. You are on 0.", {"+": 1, "jumps": [[4, 3, "1"], [3, 2, "2"], [2, 1, "3"], [1, 0, "4"]], "pts": [[0, "you"]]}],
+    ["Do not stop at 0. Take steps 5 and 6. What number is under your feet?", {"+": 1, "jumps": [[4, 3, "1"], [3, 2, "2"], [2, 1, "3"], [1, 0, "4"], [0, -1, "5"], [-1, -2, "6"]], "pts": [[-2, "you"]], "ask": [-2]}]
+   ],
+   "see": [
+    ["Start at 4. 0 is 4 jumps away.", {"k": "line", "lo": -3, "hi": 5, "step": 1, "pts": [[4, "start"]]}],
+    ["Cut the 6 into 2 parts: 4 to get to 0, and 2 more.", {"k": "bar", "rows": [{"top": "6", "parts": [[4, "4", "o"], [2, "2", "g"]]}]}],
+    ["Jump back 4. You are on 0.", {"k": "line", "lo": -3, "hi": 5, "step": 1, "jumps": [[4, 0, "back 4"]]}],
+    ["Jump back the 2 that are left. Now you are to the left of 0.", {"+": 1, "jumps": [[4, 0, "back 4"], [0, -2, "back 2"]], "ask": [-2]}],
+    ["So circle the number where you land.", [{"k": "line", "lo": -3, "hi": 5, "step": 1, "jumps": [[4, 0, "back 4"], [0, -2, "back 2"]], "ask": [-2]}, {"k": "cards", "items": ["a) −2", "b) 2", "c) −1"]}]]
+   ]
+  },
+  "fill": ["−2"]
+ },
+ "youdo-6": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "Count back from 0: the next number is −1. True.",
+   "1 less than −3 is −4, not −2. False.",
+   "From −5 to 0 there are 5 jumps. True.",
+   "So circle True, False, True."
+  ],
+  "why": "On the number line, less means further left.",
+  "say": [
+   "Less means go left.",
+   "1 less than −3 is −4.",
+   "−5 is 5 jumps from 0."
+  ],
+  "answer": "True, False (1 less than −3 is −4), True.",
+  "pic": {
+   "fp": "10wu377",
+   "make": [
+    ["Stand on 0 on the floor line. Count back: take 1 step. Is it −1?", {"k": "line", "lo": -6, "hi": 2, "step": 1, "pts": [[0, "you"]], "jumps": [[0, -1, ""]]}],
+    ["Stand on −3. Take 1 step to the left for 1 less. Read the number under you.", {"+": 1, "pts": [[-3, "you"]], "jumps": [[-3, -4, ""]], "ask": [-4]}],
+    ["Stand on −5. Walk to 0. Count your steps.", {"k": "line", "lo": -6, "hi": 2, "step": 1, "pts": [[-5, "you"]], "jumps": [[-5, -4, ""], [-4, -3, ""], [-3, -2, ""], [-2, -1, ""], [-1, 0, ""]]}]
+   ],
+   "see": [
+    ["Count back from 0: draw 1 jump to the left.", {"k": "line", "lo": -6, "hi": 2, "step": 1, "jumps": [[0, -1, "1 back"]]}],
+    ["1 less than −3 is −2. Less means go left. Draw 1 jump left from −3. Is it −2?", {"+": 1, "jumps": [[-3, -4, "1 less"]], "pts": [[-3, null]], "ask": [-4]}],
+    ["−5 is 5 away from 0. Draw the jumps from −5 to 0. Count them.", {"k": "line", "lo": -6, "hi": 2, "step": 1, "jumps": [[-5, -4, ""], [-4, -3, ""], [-3, -2, ""], [-2, -1, ""], [-1, 0, ""]], "pts": [[-5, null], [0, null]]}],
+    ["So check each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "Check"], "rows": [["1 less than 0 is −1.", "count back 1 from 0"], ["1 less than −3 is −2.", "1 jump left from −3"], ["−5 is 5 away from 0.", "jumps from −5 to 0"]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 5 back from 3, and what it means.",
+  "steps": [
+   "Count back from 3 to 0: 2, 1, 0. That is 3 counts.",
+   "5 − 3 = 2, and 2 counts are left.",
+   "So 2 more back from 0 is −2. Amira owes QR 2."
+  ],
+  "why": "A number below 0 can show money that we owe.",
+  "say": [
+   "3 back from 3 is 0.",
+   "2 more back is −2.",
+   "Amira owes 2 riyals."
+  ],
+  "answer": "Count back: 3, 2, 1, 0, −1, −2. Amira ends at −2 and owes QR 2.",
+  "pic": {
+   "fp": "sxfvso",
+   "make": [
+    ["Take 3 notes of QR 1. This is Amira's money.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1"]}],
+    ["Amira must pay QR 5. Draw 5 circles. Put your 3 notes in. How many circles are empty?", {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "QR 1", "done": 3}],
+    ["Now stand on 3 on the floor line. Take 5 steps back. Where do you stop?", {"k": "line", "lo": -3, "hi": 4, "step": 1, "jumps": [[3, 2, "1"], [2, 1, "2"], [1, 0, "3"], [0, -1, "4"], [-1, -2, "5"]], "ask": [-2]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 3 and QR 5.", {"k": "story", "nums": ["QR 3", "QR 5"], "q": "Count back 5 from 3. What does it mean?"}],
+    ["Start at 3. That is Amira's money. Jump back 3 to pay all of it. Amira has 0.", {"k": "line", "lo": -3, "hi": 4, "step": 1, "jumps": [[3, 0, "pay 3"]], "pts": [[3, null]]}],
+    ["Amira must pay 5. 3 is paid. Jump back 2 more.", {"+": 1, "jumps": [[3, 0, "pay 3"], [0, -2, "2 more"]], "ask": [-2]}],
+    ["Look at the left of 0. A number here means money Amira must still pay.", {"+": 1, "shade": [[-3, 0, "y"]]}],
+    ["So write the number where you land. Then write what Amira owes.", [{"k": "line", "lo": -3, "hi": 4, "step": 1, "jumps": [[3, 0, "pay 3"], [0, -2, "2 more"]], "pts": [[3, null]], "ask": [-2], "shade": [[-3, 0, "y"]]}, {"k": "eq", "rows": ["Amira owes QR ?"]}]]
+   ]
+  },
+  "fill": ["−2", "2"]
+ },
+ "pre-0": {
+  "goal": "We find: the next number when we count back.",
+  "steps": [
+   "We count back in 1s: 5, 4, 3, 2.",
+   "Each number is 1 less.",
+   "So 2 − 1 = 1. The next number is 1."
+  ],
+  "why": "Counting back 1 is the same as taking away 1.",
+  "say": [
+   "Each number is 1 less.",
+   "1 less than 2 is 1."
+  ],
+  "answer": "The next number is 1.",
+  "pic": {
+   "fp": "lku4bl",
+   "see": [
+    ["Say the numbers: 5, 4, 3, 2. Each number is 1 less.", {"k": "own", "marks": [["path", "M45,0 Q74.0,-20 103,0", "r"], ["t", 74.0, -24, "− 1", "r", 18], ["path", "M115,0 Q144.0,-20 173,0", "r"], ["t", 144.0, -24, "− 1", "r", 18], ["path", "M185,0 Q214.0,-20 243,0", "r"], ["t", 214.0, -24, "− 1", "r", 18]], "crop": [0, -40, 358, 112]}],
+    ["Go from 2 to the empty box. Jump back 1 more.", {"k": "own", "marks": [["path", "M45,0 Q74.0,-20 103,0", "r"], ["t", 74.0, -24, "− 1", "r", 18], ["path", "M115,0 Q144.0,-20 173,0", "r"], ["t", 144.0, -24, "− 1", "r", 18], ["path", "M185,0 Q214.0,-20 243,0", "r"], ["t", 214.0, -24, "− 1", "r", 18], ["path", "M255,0 Q284.0,-20 313,0", "r"], ["t", 284.0, -24, "− 1", "r", 18]], "crop": [0, -40, 358, 112]}],
+    ["So write the number that is 1 less than 2.", {"k": "own", "marks": [["path", "M45,0 Q74.0,-20 103,0", "r"], ["t", 74.0, -24, "− 1", "r", 18], ["path", "M115,0 Q144.0,-20 173,0", "r"], ["t", 144.0, -24, "− 1", "r", 18], ["path", "M185,0 Q214.0,-20 243,0", "r"], ["t", 214.0, -24, "− 1", "r", 18], ["path", "M255,0 Q284.0,-20 313,0", "r"], ["t", 284.0, -24, "− 1", "r", 18], ["t", 319, 35, "?", "r", 34]], "crop": [0, -40, 358, 112]}]
+   ]
+  },
+  "fill": ["1"]
  }
 }

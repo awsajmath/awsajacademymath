@@ -129,38 +129,38 @@
   },
   {
    "n": 15,
-   "say": "Think about what part of a full turn 12 to 6 is.",
-   "ask": "How many degrees does the hand turn?",
+   "say": "A quarter turn is 90°. A half turn is 2 quarter turns.",
+   "ask": "How many degrees is a half turn?",
    "look_for": {
-    "right": "180°",
-    "mistake": "Writes 30: counts minutes."
+    "right": "90°; 180°",
+    "mistake": "Writes 25 and 50: thinks a full turn is 100°."
    }
   },
   {
    "n": 16,
-   "say": "Turn clockwise: north, east, south, west.",
-   "ask": "How many degrees does Sara turn?",
+   "say": "Count the quarter turns from 12 to 9.",
+   "ask": "How many degrees does the minute hand turn?",
    "look_for": {
     "right": "270°",
-    "mistake": "Writes 90: turns counterclockwise."
+    "mistake": "Writes 90°: turns the hand backward from 12 to 9."
    }
   },
   {
    "n": 17,
-   "say": "A full turn is 360°.",
-   "ask": "Which ones are true?",
+   "say": "Compare each angle with 90°.",
+   "ask": "Is 45° less than 90° or greater than 90°?",
    "look_for": {
     "right": "acute, right, obtuse, obtuse",
-    "mistake": "Circles True for 300°."
+    "mistake": "Calls 179° acute: does not compare with 90°."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "How many degrees is a quarter turn?",
+   "say": "Add the 2 turns. Then name the turn.",
+   "ask": "How many degrees does Mo turn in all?",
    "look_for": {
-    "right": "270°",
-    "mistake": "Writes 25 and 50: uses 100 as the full turn."
+    "right": "270°: a three-quarter turn",
+    "mistake": "Writes 180°: uses only the second turn."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "Which angles are acute, right or obtuse?",
+   "ask": "How many quarter turns from 12 to 6?",
    "look_for": {
-    "right": "89° acute, 91° obtuse, 174° obtuse, 90° right",
-    "mistake": "Names 89° or 91° as right."
+    "right": "180° · 270°",
+    "mistake": "Writes 30: gives the minutes, not the degrees."
    }
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Think about what part of a full turn 12 to 6 is.",
+   "say": "Think about what part of a full turn 3 to 9 is.",
    "ask": "How many degrees does the hand turn?",
    "look_for": {
     "right": "180°",
