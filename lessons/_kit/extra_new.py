@@ -133,6 +133,7 @@ def fresh_page(x, ps, hs):
         c = W._paint_order(W._chrome_borders(R2._cap_minh_cells(R2._paper_minh(c))))
         c = ''.join(s if s.startswith('<') else re.sub(r'(?<![\d/.,])(\d{1,2})/(\d{1,3})(?![\d/])', r'<span class="sfrac"><span class="fn">\1</span><span class="fd">\2</span></span>', s)
                     for s in re.split(r'(<svg.*?</svg>|<[^>]*>)', c, flags=re.S))      # fractions stacked, as on the other sheets
+        c = re.sub(r'(?<=\d[a-z]) ([+\u2212]) (?=\d)', '\u00a0\\1\u00a0', c)                # "3k + 5" stays on one line
         h = top * hs[n]; m = re.search(r'<svg\b[^>]*viewBox="[-\d.]+ [-\d.]+ ([\d.]+) ([\d.]+)"', c)
         if m:                                                      # the picture fills the room under the words and over the answer line
             w0, h0 = float(m.group(1)), float(m.group(2)); side = 'mstep' in c[:200]; lines = len(re.findall(r'<p class="[^"]*frame', c))
