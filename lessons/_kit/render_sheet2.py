@@ -44,6 +44,7 @@ html, body { margin: 0; padding: 0; background: #fff; }
 .pfoot .pnslot { visibility: hidden; }
 .pbody { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
 .pfoot { flex: none; display: flex; justify-content: space-between; font: 7.5pt Andika, sans-serif; color: #777; padding-top: 1.5mm; }
+.page::after { content: "© 2027 Cultivating the Digital"; position: absolute; left: 0; right: 0; bottom: 3mm; text-align: center; font: 6pt Arial, "Liberation Sans", sans-serif; color: #666; pointer-events: none; }
 .blk { flex: none; }
 .fill .blk.grow { flex: 1 1 auto; }
 .blk.grow { display: flex; flex-direction: column; min-height: 0; }
@@ -1083,8 +1084,8 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
     head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
-            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]} · Awsaj Academy</small></div>')
-    foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", ""), "Awsaj Academy") if x and x.strip())}</span>'
+            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]}</small></div>')
+    foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", "")) if x and x.strip())}</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))

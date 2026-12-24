@@ -75,7 +75,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.G.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.G.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Split a rectangle with lines across (rows) and lines down (columns) into same-size squares, then count by adding the rows: “There are ___ rows of ___. That is ___ squares.”</p>

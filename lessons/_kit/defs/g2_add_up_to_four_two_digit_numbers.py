@@ -94,7 +94,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.NBT.B.6"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.NBT.B.6"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Add up to four 2-digit numbers by adding the tens, then the ones (looking for a 10), then putting them together: “Tens: ___. Ones: ___. ___ + ___ = ___.”</p>

@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, ESTIMATE family (estimating on a number line).
+/* Elementary Math: Regenerate engine, ESTIMATE family (estimating on a number line).
  *
  *   est_arrow  : "What number could the arrow show?"  a line with its 2 end labels and a halfway mark, one arrow,
  *                lettered choices A, B, C of numbers; exactly one is near the arrow, the others are past the end,

@@ -131,7 +131,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.NBT.B.6"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.NBT.B.6"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To divide with an area model, the divisor is the side. Split the area into easy place value parts, take each part away, and add the parts on top.",

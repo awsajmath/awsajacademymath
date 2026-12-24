@@ -85,7 +85,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.B.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.MD.B.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Draw two bars, find the dashed gap and write an equation with ?: longer − shorter = difference, or shorter + difference = longer: “The ___ is ___ cm longer than the ___.”</p>

@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Counting and Place Value pilot.
+/* Elementary Math: Regenerate engine, Counting and Place Value pilot.
  *
  * Standalone. The core has no DOM dependency: it returns plain objects and
  * SVG strings, so it runs the same in node and in the browser.

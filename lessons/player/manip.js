@@ -11,7 +11,7 @@
   const C = { red: '#d84a3a', yel: '#f6c343', blue: '#3c78c8', grn: '#3e9a54', ink: '#222', pale: '#f4f6fa' };
   const svg = (body, title) => `<svg class="mp-page" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm" font-family="Lexend,Andika,sans-serif">` +
     `<text x="105" y="14" text-anchor="middle" font-size="7" font-weight="700" fill="${C.ink}">${title}</text>` +
-    `<text x="200" y="290" text-anchor="end" font-size="3" fill="#888">Awsaj Academy · print at 100% (actual size)</text>${body}</svg>`;
+    `<text x="200" y="290" text-anchor="end" font-size="3" fill="#888">print at 100% (actual size)</text><text x="105" y="294.4" text-anchor="middle" font-size="2.1" fill="#666">© 2027 Cultivating the Digital</text>${body}</svg>`;
   const rect = (x, y, w, h, o) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${(o && o.f) || 'none'}" stroke="${(o && o.s) || C.ink}" stroke-width="${(o && o.sw) || 0.5}"${o && o.r ? ` rx="${o.r}"` : ''}${o && o.d ? ' stroke-dasharray="2 1.5"' : ''}/>`;
   const txt = (x, y, t, s, o) => `<text x="${x}" y="${y}" font-size="${s || 4}" text-anchor="${(o && o.a) || 'middle'}" font-weight="${(o && o.b) ? 700 : 400}" fill="${(o && o.f) || C.ink}">${t}</text>`;
   const line = (x1, y1, x2, y2, w) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${C.ink}" stroke-width="${w || 0.5}"/>`;
@@ -139,6 +139,7 @@
   const CSS = `.mp-pg{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden;background:#fff}.mp-pg svg{display:block}
 .mp-pg.mp-land svg{transform:translateX(210mm) rotate(90deg);transform-origin:0 0}
 .mp-list{width:210mm;min-height:297mm;box-sizing:border-box;padding:16mm 16mm;break-after:page;page-break-after:always;background:#fff;font:11pt Lexend,sans-serif;color:#111}
+.mp-list{position:relative}.mp-list::after{content:"© 2027 Cultivating the Digital";position:absolute;left:0;right:0;bottom:3mm;text-align:center;font-size:6pt;color:#666}
 .mp-list h1{margin:0;font:700 20pt Lexend,sans-serif;color:#1F4E8C}.mp-sub{color:#555;margin:2mm 0 6mm}
 .mp-list table{width:100%;border-collapse:collapse}.mp-list th{text-align:left;border-bottom:2px solid #333;padding:2mm}.mp-list td{border-bottom:1px solid #ccc;padding:3mm 2mm;vertical-align:middle}
 .mp-kit{margin-top:3mm;color:#333}.mp-kit a{color:#1F4E8C;word-break:break-all}.mp-tick{width:8mm}.mp-tick::before{content:"";display:inline-block;width:5mm;height:5mm;border:1.5px solid #333;border-radius:1mm}.mp-note{color:#555;margin-top:6mm}`;

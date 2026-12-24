@@ -1,4 +1,4 @@
-"""G5 · Volume of composite solids. Custom CCSS lesson (Awsaj supplement, W24): 5.MD.C.5, 5.MD.C.5.C.
+"""G5 · Volume of composite solids. Custom CCSS lesson (Our supplement, W24): 5.MD.C.5, 5.MD.C.5.C.
 No White Rose step. Sources: the CCSS standard 5.MD.C.5.C ("Recognize volume as additive. Find volumes of solid figures
 composed of two non-overlapping right rectangular prisms by adding the volumes of the non-overlapping parts") and the EE
 M.EE.5.MD.5.a ("Determine the volume of a rectangular prism by counting units of measure (unit cubes)") for the Tier 2
@@ -117,7 +117,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.MD.C.5, 5.MD.C.5.C"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.MD.C.5, 5.MD.C.5.C"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A composite solid is 2 rectangular prisms put together: “Split it, find each volume, then add.”</p>

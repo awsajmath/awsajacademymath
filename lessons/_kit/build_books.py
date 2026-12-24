@@ -299,11 +299,11 @@ def cover_html(PAC, G, gname, unit=None, units=None):
 .foot {{ position: absolute; left: 16mm; right: 16mm; bottom: 14mm; display: flex; justify-content: space-between; font-size: 9pt; color: #777; }}
 .shapes {{ top: 24mm; }}
 </style></head><body><div class="page"><div class="band"></div><div class="band2"></div>{SHAPES}
-<div class="wrap"><div class="kick">Awsaj Academy · Math</div><div class="grade">{esc(gname)}</div>
+<div class="wrap"><div class="kick">Elementary Math · Math</div><div class="grade">{esc(gname)}</div>
 <div class="lab">{esc(label)}</div><div class="title">{esc(title)}</div><div class="sub">{sub}</div>
 <div class="ican"><div class="kick">{"Common Core standards" if unit else "Units"}</div>{codes}{pw}</div></div>
 <div class="owner"><div><b>Name:</b><span class="l"></span></div><div><b>Class:</b><span class="l" style="flex:.6"></span><b>Teacher:</b><span class="l"></span></div></div>
-<div class="foot"><span>{ready} lesson{"s" if ready != 1 else ""} in this book{f" · {soon} coming soon" if soon else ""}</span><span>Awsaj Academy · {esc(gname)} Math</span></div>
+<div class="foot"><span>{ready} lesson{"s" if ready != 1 else ""} in this book{f" · {soon} coming soon" if soon else ""}</span><span>Elementary Math · {esc(gname)} Math</span></div>
 </div></body></html>"""
 
 
@@ -358,12 +358,12 @@ def toc_html(PAC, G, gname, units, pages, year):
             lab = 'Enrichment' if u['kind'] == 'enrich' else f"Unit {u['n']}"
             p = pages.get(('u', u['n']), '000') if pages is not None else '000'
             body += f'<tr class="uh"><td></td><td colspan="2">{esc(lab)} · {esc(u["name"])}</td><td class="pg">{p}</td></tr>' + rows_html(u, pages)
-        head = f'<div class="kick">Awsaj Academy · {esc(gname)} · The whole year</div><h1>Contents</h1>'
+        head = f'<div class="kick">Elementary Math · {esc(gname)} · The whole year</div><h1>Contents</h1>'
     else:
         u = units[0]
         wk, dates = week_span(PAC, u['a'], u['z'])
         lab = 'Enrichment' if u['kind'] == 'enrich' else f"Unit {u['n']}"
-        head = (f'<div class="kick">Awsaj Academy · {esc(gname)} · {esc(lab)}</div><h1>Contents</h1>'
+        head = (f'<div class="kick">Elementary Math · {esc(gname)} · {esc(lab)}</div><h1>Contents</h1>'
                 f'<div class="sub">{esc(u["name"])} · {esc(wk)}{" · " + esc(dates) if dates else ""}</div>')
         body = rows_html(u, pages)
     return f"""<html><head><style>{BASE_CSS}{TOC_CSS}</style></head><body><div class="tocwrap">{head}
@@ -396,7 +396,7 @@ def divider_html(PAC, G, gname, u, pages):
 .li span {{ flex: 1; }} .li i {{ font: 700 .9em Lexend, sans-serif; font-style: normal; color: {NAVY}; }}
 .li.soon {{ color: #a3a3a3; }} .li.soon i {{ font: italic 400 .85em Andika, sans-serif; color: #a3a3a3; }} .li.soon b {{ color: #b8c4d4; }}
 </style></head><body><div class="page"><div class="big"></div>{SHAPES}
-<div class="kick">Awsaj Academy · {esc(gname)}</div><div class="lab">{esc(lab)}</div><div class="title">{esc(u["name"])}</div>
+<div class="kick">Elementary Math · {esc(gname)}</div><div class="lab">{esc(lab)}</div><div class="title">{esc(u["name"])}</div>
 <div class="sub">{esc(wk)}{" · " + esc(dates) if dates else ""}</div>{chips(G, u)}
 <div class="lessons">{li}</div></div></body></html>"""
 
@@ -413,7 +413,7 @@ def section_html(gname, u, pages):
 .li {{ display: flex; gap: 3mm; padding: 1.4mm 0; border-bottom: 1px solid #ece6f3; font-size: 11pt; }}
 .li span {{ flex: 1; }} .li i {{ font: 700 10.5pt Lexend, sans-serif; font-style: normal; color: {PURPLE}; }}
 </style></head><body><div class="page"><div class="big"></div>
-<div class="kick" style="color:{PURPLE}">Awsaj Academy · {esc(gname)} · {esc(lab)}</div><div class="title">Extra Practice</div>
+<div class="kick" style="color:{PURPLE}">Elementary Math · {esc(gname)} · {esc(lab)}</div><div class="title">Extra Practice</div>
 <div class="sub">{esc(u["name"])}: more problems for each lesson, for early finishers or another day.</div>{li}</div></body></html>"""
 
 
@@ -615,7 +615,7 @@ def _make_book(path, PAC, G, gname, units, year):
             par = outline_units.get(('x', b['item'].get('_u')))
             w.add_outline_item(b['title'], b['start'] - 1, parent=par)
     lab = 'The whole year' if year else ('Enrichment' if units[0]['kind'] == 'enrich' else f"Unit {units[0]['n']}") + ' · ' + units[0]['name']
-    w.add_metadata({'/Title': f'Awsaj Academy · {gname} Math · {lab}', '/Author': 'Awsaj Academy'})
+    w.add_metadata({'/Title': f'Elementary Math · {gname} Math · {lab}', '/Author': 'Elementary Math'})
     w.page_mode = '/UseOutlines'
     try:
         w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
@@ -683,7 +683,7 @@ h2 {{ font-size: 21px; margin: 26px 0 10px; color: var(--navy); }}
 .bar i {{ display: block; height: 100%; background: #2E7D32; }}
 .meta {{ margin-top: 4px; font-size: 13.5px; font-weight: 700; color: var(--navy); }}
 .foot {{ margin-top: 30px; font-size: 13px; color: var(--ink2); }}
-</style></head><body><header><div class="in"><div class="kick">Awsaj Academy · Math</div><h1>Printable math books</h1>
+</style></head><body><header><div class="in"><div class="kick">Elementary Math · Math</div><h1>Printable math books</h1>
 <p>One student book per unit, and one for the whole year, made from the lessons built so far. Print double-sided
 (flip on long edge): every lesson starts on a right-hand page. Lessons not built yet are listed as “coming soon”.</p>
 <nav>{nav}</nav></div></header><main>{secs}

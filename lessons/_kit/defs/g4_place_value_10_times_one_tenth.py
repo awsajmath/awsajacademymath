@@ -96,7 +96,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.NBT.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.NBT.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A digit is worth 10 times as much one place to the left and one tenth as much one place to the right: “The 3 in 300 is 10 times the 3 in 30.”</p>

@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, HEAVIER / LIGHTER WITHOUT A BALANCE (PK and K, L4 round 3):
+/* Elementary Math: Regenerate engine, Measurement strand, HEAVIER / LIGHTER WITHOUT A BALANCE (PK and K, L4 round 3):
  * which is heavy (light)? two pictures to circle, or a child holding one thing in each hand.
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.

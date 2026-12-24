@@ -93,7 +93,7 @@ L["youdo"] += [
 ]
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.C.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A number pattern follows a rule; start at the first term and apply the same rule every time to find the next terms: “The rule is ___. The next number is ___ because ___.”</p>

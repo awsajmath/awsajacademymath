@@ -91,7 +91,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.OA.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.OA.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Draw a bar model for a one-step story, put ? where the unknown is, and choose: whole missing, add; part missing, subtract: “The whole is ___. The parts are ___ and ___.”</p>

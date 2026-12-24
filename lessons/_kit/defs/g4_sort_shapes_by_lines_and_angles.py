@@ -163,7 +163,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will sort shapes. We look at the sides, then we look at the corners."
 finish_warm(L, WARM4, "Give a 7 by 8 array for box 1, a paper corner for box 2, fraction strips for box 3 and a place value chart for box 4.")
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.G.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.G.A.2"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To sort a shape, check 2 things in order: first the sides (which ones are parallel?), then the corners (which ones are right angles?): “This shape has 1 pair of parallel sides and 2 right angles.”",

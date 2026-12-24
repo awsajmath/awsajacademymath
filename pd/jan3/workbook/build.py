@@ -86,8 +86,8 @@ PG = dict(p1=3, p2=4, p3=6, p4=7, p5=8, p6=9, p7=12, p8=14, p9=14, guides=15, ga
           glesson=21, gplayer=22, gtools=23, grun=24, gteach=25, gstart=26, answers=27, exit=28)
 
 # ------------------------------------------------------------------------------------------------ cover
-page('''<div class="kick">Awsaj Academy · Professional learning · 2026-27</div>
-<h1>Teaching<br>Awsaj Math<br><i>with the</i> Awsaj site</h1>
+page('''<div class="kick">Elementary Math · Professional learning · 2026-27</div>
+<h1>Teaching<br>Elementary Math<br><i>with the</i> site</h1>
 <p class="lede">Participant workbook for teachers and instructional assistants. Keep it beside you today and in your first weeks.</p>
 <p class="date">SUNDAY · JANUARY 3, 2027 · TWO SESSIONS</p>
 <div class="sw"><span style="background:#F2C8A0"></span><span style="background:#F6C96A"></span><span style="background:#E86A5C"></span><span style="background:#9AB88B"></span><span style="background:#7A9AC2"></span><span style="background:#C291B8"></span><span style="background:#8B7FC0"></span></div>
@@ -130,7 +130,7 @@ page(head('Today', 'Two sessions, nine parts', 'Session 1 is the big picture, wi
 # ------------------------------------------------------------------------------------------------ part 1 (page 3: the deck says "workbook, page 3")
 page(head('Part 1 · The curriculum', 'One site, <i>everything in one place</i>',
           'Every lesson, sheet and assessment for PK4 to Grade 5 is on one site. Home shows your groups today, then every grade and strand.') +
-     talk(['What do <b>you</b> want from a math curriculum?', 'What gets in the way of teaching math well here at Awsaj?', 'What do your students need most in math?']) +
+     talk(['What do <b>you</b> want from a math curriculum?', 'What gets in the way of teaching math well at our school?', 'What do your students need most in math?']) +
      '<div style="display:grid;grid-template-columns:60% 1fr;gap:12px;align-items:start">' +
      '<div>' + shotp('v2-home.png', (0, 0, 1600, 620), [(1, 1370, 38), (2, 480, 108), (3, 1562, 164), (4, 1346, 245), (5, 560, 245), (5, 330, 452)]) + '<div style="height:5px"></div>' + shotp('v2-lessonpop.png', (446, 192, 1406, 446), [(3, 690, 424)]) + '</div>' +
      '<div><div class="lab" style="margin-top:0">On the screen</div>' +
@@ -567,12 +567,12 @@ for k, v in PG.items():
            'gassess': 'guide-assessments', 'ggroups': 'guide-groups', 'gunits': 'guide-units', 'glesson': 'guide-lesson', 'gplayer': 'guide-player',
            'gtools': 'guide-tools', 'grun': 'guide-run', 'gteach': 'guide-teach', 'gstart': 'guide-start', 'answers': 'answers', 'exit': 'exit'}[k]
     assert ids.index(pid) + 1 == v, (k, v, ids.index(pid) + 1)
-out = ['<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Teaching Awsaj Math with the Awsaj site · Workbook · January 3</title>'
+out = ['<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Teaching Elementary Math with the site · Workbook · January 3</title>'
        '<link rel="stylesheet" href="workbook.css"></head><body>']
 n = 0
 for pid, cls, body, foot, g in PAGES:
     n += 1
-    ft = (f'<div class="foot"><span><b>Awsaj Academy</b> · Math PD · January 3</span><span class="pn" data-pn="{n}">{n}</span></div>' if foot else '')
+    ft = (f'<div class="foot"><span><b>Elementary Math</b> · Math PD · January 3</span><span class="pn" data-pn="{n}">{n}</span></div>' if foot else '')
     out.append(f'<section class="page {cls}" id="{pid}" data-n="{n}"' + (f' data-g="{g}"' if g else '') + f'>{body}{ft}</section>')
 out.append('''<script>
 // ?solo=<guide id>: that guide sheet alone (an onboarding guide is 2 pages: the poster, landscape, then the checklist);

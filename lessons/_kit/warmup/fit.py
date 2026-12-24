@@ -1131,9 +1131,9 @@ def paper_fit(P):
     g = str(p.get('grade') or '').upper()
     young = g in ('PK', 'K')
     secs = P.get('sections') or []
-    # the title's small line: subtitle · Awsaj Academy · the read-aloud note (Lexend 9 pt, the page's width)
+    # the title's small line: subtitle · the read-aloud note (Lexend 9 pt, the page's width)
     note = 'The teacher reads every question aloud.' if (p.get('read_aloud_all') or young) else 'You may ask for any question to be read aloud.'
-    small = ' · '.join(x for x in (p.get('subtitle') or '', p.get('unit') or '', 'Awsaj Academy') if x) + ' · ' + note
+    small = ' · '.join(x for x in (p.get('subtitle') or '', p.get('unit') or '') if x) + ' · ' + note
     room = CAL['room'] - CAL['small_line'] * nlines(small, BODY_W, 'lexend-400', 9)
     blocks, grids, gfs = [], [], []
     for s in secs:

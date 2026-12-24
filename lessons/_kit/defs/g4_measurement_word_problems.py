@@ -107,7 +107,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.MD.A.2"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="Measurement word problems use the same plan every time: read, draw a bar model or a number line, choose the operation, answer with the unit.",

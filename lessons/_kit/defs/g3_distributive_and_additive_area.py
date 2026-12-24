@@ -93,7 +93,7 @@ L = dict(
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 
 # ---------- custom guide (Guide D format), 3.MD.C.7.C and D / EE.4.MD.3 (referenced), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.MD.C.7"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.MD.C.7"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Split a shape into 2 rectangles, find each area and add: “Area A is ___. Area B is ___. ___ + ___ = ___ square units.”</p>

@@ -80,7 +80,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.D.9"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.MD.D.9"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A line plot shows each length as one X above its number; stack the Xs and count them: “___ objects are ___ inches long.”</p>

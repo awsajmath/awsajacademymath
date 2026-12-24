@@ -436,14 +436,14 @@ def page(i, g):
     nxt = G[i + 1] if i + 1 < len(G) else None
     nav = ('<a class="nb" href="%s.html">‹ %d</a>' % (prev[1], prev[0]) if prev else '<span class="nb off">‹</span>') + \
           ('<a class="nb" href="%s.html">%d ›</a>' % (nxt[1], nxt[0]) if nxt else '<span class="nb off">›</span>')
-    return HEAD.format(title=f'Guide {n}: {fun} | Awsaj Academy Math') + f"""
+    return HEAD.format(title=f'Guide {n}: {fun} | Elementary Math') + f"""
 <body class="guide" style="--gc:{COL[n]}">
-<header class="top"><a class="brand" href="index.html"><span class="logo">A</span><span><b>Awsaj Academy Math</b><small class="mono">Reference guides</small></span></a>
+<header class="top"><a class="brand" href="index.html"><span class="logo">E</span><span><b>Elementary Math</b><small class="mono">Reference guides</small></span></a>
 <nav>{nav}<a class="btn" href="{slug}.pdf" download>PDF</a><button class="btn" type="button" onclick="print()">Print</button><a class="btn" href="index.html">All guides</a></nav></header>
 <main class="sheet">
 <div class="hero"><span class="disc">{n}</span><div><p class="mono kick">Guide {n} · {html.escape(title)}</p><h1 class="serif">{html.escape(fun)}</h1><p class="sub">{sub}</p></div></div>
 <div class="cols">{body}</div>
-<p class="foot mono">Awsaj Academy Math · Guide {n} of {len(G)} · {DATE}</p>
+<p class="foot mono">Elementary Math · Guide {n} of {len(G)} · {DATE}</p>
 </main>
 <script src="../../lessons/player/fullscreen-link.js" defer></script>
 <script src="../../lessons/player/sitefb.js" defer></script>
@@ -452,9 +452,9 @@ def page(i, g):
 def index():
     cards = ''.join(f"""<li style="--gc:{COL[n]}"><a class="card" href="{slug}.html"><span class="disc">{n}</span><span><b class="serif">{html.escape(fun)}</b><small>{html.escape(title)}</small><em>{sub}</em></span></a><a class="pdf mono" href="{slug}.pdf" download>PDF</a></li>"""
                     for n, slug, fun, title, sub, _ in G)
-    return HEAD.format(title='Reference guides | Awsaj Academy Math') + f"""
+    return HEAD.format(title='Reference guides | Elementary Math') + f"""
 <body class="index">
-<header class="top"><a class="brand" href="../../"><span class="logo">A</span><span><b>Awsaj Academy Math</b><small class="mono">Home</small></span></a>
+<header class="top"><a class="brand" href="../../"><span class="logo">E</span><span><b>Elementary Math</b><small class="mono">Home</small></span></a>
 <nav><a class="btn" href="awsaj-math-reference-guides.pdf" download>The booklet (PDF)</a><a class="btn" href="../leaders/">Teacher leader PD</a></nav></header>
 <main class="wide">
 <p class="mono kick">Reference guides · {DATE}</p>

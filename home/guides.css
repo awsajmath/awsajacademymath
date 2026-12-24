@@ -119,7 +119,9 @@
 .awg-wh{font:600 12px "JetBrains Mono",monospace!important;letter-spacing:.1em;text-transform:uppercase;color:#6B6158}
 .awg-tick{display:flex;align-items:center;gap:6px;font-weight:700;font-size:15px}.awg-tick i{width:24px;height:24px;border:2px solid var(--ink);border-radius:4px}
 .awg-notes{margin-top:16px;border:2px solid var(--ink);border-radius:10px;padding:10px 16px}.awg-notes b{font-weight:800}.awg-notes i{display:block;border-bottom:1.5px solid #D6CDBD;height:32px}
-@media print{.awg-noprint{display:none!important}body{background:#fff!important;margin:0}.awg-sheets{background:none;padding:0;gap:0;display:block}.awg-sheet{box-shadow:none;break-after:page;padding:0}.awg-land{width:auto;height:188mm}.awg-port{width:auto;height:271mm}}
+@media print{.awg-noprint{display:none!important}body{background:#fff!important;margin:0}.awg-sheets{background:none;padding:0;gap:0;display:block}.awg-sheet{box-shadow:none;break-after:page;padding:0 0 3.5mm}.awg-land{width:auto;height:188mm}.awg-port{width:auto;height:271mm;display:flex;flex-direction:column;overflow:hidden}.awg-port .awg-notes{flex:0 1 auto;min-height:0;overflow:hidden}.awg-sheet:last-of-type{break-after:auto}}
+/* the tiny copyright line (Tim, 24 Dec) */
+.awg-sheet{position:relative}.awg-sheet::after{content:"\00a9  2027 Cultivating the Digital";position:absolute;left:0;right:0;bottom:0;text-align:center;font:6pt Arial,"Liberation Sans",sans-serif;color:#666}
 /* the Guides button beside How this works (Your path on Home) */
 .aw-how.awg-gb::before{content:"\2261";font-size:17px}
 .hm2-path .aw-how.awg-gb{margin-left:auto}.hm2-path .aw-how.awg-gb + .aw-how{margin-left:8px}

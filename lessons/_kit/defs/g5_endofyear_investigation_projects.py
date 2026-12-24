@@ -104,7 +104,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will investigate real projects. We plan a party, a survey and a garden."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="An investigation uses math to answer a real question: ask, collect, organize, answer, explain: “I found that ___ because ___.”",

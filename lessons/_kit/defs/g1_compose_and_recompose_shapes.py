@@ -126,7 +126,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will join shapes to make a new shape, then join those shapes to make another shape."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.G.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 1.G.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We compose: join shapes side to side to make a composite shape, then join composite shapes to make a new shape: “I joined ___ and ___. I made a ___.”</p>

@@ -1,4 +1,4 @@
-"""Publish lessons to the Awsaj site in the shared-player format.
+"""Publish lessons to the site in the shared-player format.
 
     python3 render_site.py                 # every lesson in lessons.py
     python3 render_site.py G4_Multiples    # one lesson by id

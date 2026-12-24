@@ -76,7 +76,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.A.3.A"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.A.3.A"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="A decimal can be written in digits (2.345), in words (2 and 345 thousandths) and in expanded form (2 + 0.3 + 0.04 + 0.005).",

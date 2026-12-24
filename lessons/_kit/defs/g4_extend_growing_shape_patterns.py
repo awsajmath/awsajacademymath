@@ -83,7 +83,7 @@ L = dict(
 )
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.C.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>In a growing shape pattern, find what is added each step, then add it again to draw or work out the next step: “Each step adds ___ squares. Step ___ has ___ squares.”</p>

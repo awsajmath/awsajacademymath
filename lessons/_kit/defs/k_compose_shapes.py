@@ -112,7 +112,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will join small shapes to make a larger shape."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · K.G.B.6"
+L["guide_src"] = "Our custom guide (Guide D format) · K.G.B.6"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Small shapes joined side to side make a larger shape: “___ and ___ make a ___.”</p>

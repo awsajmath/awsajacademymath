@@ -1,4 +1,4 @@
-"""G5 · Fraction line plots. Custom CCSS lesson (Awsaj supplement, W25): 5.MD.B.2.
+"""G5 · Fraction line plots. Custom CCSS lesson (Our supplement, W25): 5.MD.B.2.
 No White Rose step. Sources: the CCSS standard 5.MD.B.2 ("Make a line plot to display a data set of measurements in
 fractions of a unit (1/2, 1/4, 1/8). Use operations on fractions for this grade to solve problems involving information
 presented in line plots", e.g. find the amount each beaker holds if the total is shared equally) and the EE
@@ -132,7 +132,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.MD.B.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.MD.B.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A line plot shows data on a fraction number line: “Each X is one piece of data.” We count X's and add or subtract the fractions to answer questions.</p>

@@ -189,7 +189,7 @@ if 'function SupportPillBase({p})' not in app:
                       'function SupportPillBase({p}){', 1)
 # 2. CCSS build list rows ("#27 Odd and even numbers"): Standards tab, Overview, Common Core page
 insert('React.createElement("span",{style:{fontWeight:600}},r.t),', 'React.createElement(ReadyChip,{g:r.g,t:r.t}),')
-# 3. Overview "CCSS SUMMARY": the Awsaj supplement lessons named inline
+# 3. Overview "CCSS SUMMARY": the Our supplement lessons named inline
 insert('agg.sups.map((s,i)=>React.createElement("span",{key:i},i>0?" · ":"",s.title," ",', 'React.createElement(ReadyChip,{g:grade.id,t:s.title,style:{marginLeft:0,marginRight:4}}),')
 
 # ---- READY popup (Tim, 24 Nov): every ▶ READY badge and ▶ chip opens 3 big choices: Presentation (slides),

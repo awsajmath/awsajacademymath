@@ -45,7 +45,7 @@ else:
     k = app.index('function ResBadge(')
     app = app[:k] + CODE + app[k:]
 
-# ResBadge passes the lesson's Awsaj resources to its popup
+# ResBadge passes the lesson's School resources to its popup
 P = 'React.createElement(ResPanel,{anchor:pop.ref.current,items:items,title:title,'
 ADD = 'awsaj:awsajFor(pillTag?RES_TAG_GRADE[pillTag]:gradeId,title),'
 if P + ADD not in app:

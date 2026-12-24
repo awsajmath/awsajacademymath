@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guides · Awsaj Math</title>
+<title>Guides · Elementary Math</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="home/fonts.css">
 <style>
@@ -38,13 +38,13 @@
 (function () {
   var q = new URLSearchParams(location.search), pr = q.get('print'), view = document.getElementById('view'), G = window.AwsajGuides;
   function topbar() {
-    return '<header id="gTop"><a class="logo" href="index.html" data-route=""><i>A</i>Awsaj Math</a>' +
+    return '<header id="gTop"><a class="logo" href="index.html" data-route=""><i>E</i>Elementary Math</a>' +
       '<a class="tb" href="index.html" data-route=\'{"p":"track"}\'>My Teaching</a><a class="tb" href="index.html" data-route=\'{"p":"assess"}\'>Assessments</a>' +
       '<a class="tb on" href="guides.html" aria-current="page">Guides</a><span class="sp"></span><a class="tb" href="index.html" data-route="">Back to the website</a></header>';
   }
   if (!G) { view.innerHTML = '<p style="padding:20px">The guides did not load. Refresh the page.</p>'; return; }
   if (pr) {
-    document.title = 'Guides PDF · Awsaj Math';
+    document.title = 'Guides PDF · Elementary Math';
     view.innerHTML = '<div class="pbar awg-noprint">Poster and checklist pages. Print, or choose Save as PDF. <button type="button" class="k" id="pNow">Print / Save as PDF</button><a href="guides.html">Back to the Guides</a></div><div class="awg-sheets" id="sheets"></div>';
     G.sheets(document.getElementById('sheets'), pr);
     document.getElementById('pNow').onclick = function () { window.print(); };

@@ -116,7 +116,7 @@ L = dict(
 )
 
 # ---------- Guide D (custom, 3.G.A.2), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.G.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.G.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A shape can be split into parts with equal areas, and each part is a unit fraction of the whole: “The shape is split into ___ equal parts. Each part is """ + U1 + """ of the area.”</p>

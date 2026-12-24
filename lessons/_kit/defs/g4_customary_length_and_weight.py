@@ -85,7 +85,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.MD.A.1"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="A big customary unit is made of small units: 1 foot = 12 inches, 1 yard = 3 feet, 1 pound = 16 ounces; to change big to small, multiply.",

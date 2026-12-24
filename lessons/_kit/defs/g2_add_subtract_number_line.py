@@ -106,7 +106,7 @@ L = dict(
 )
 
 # ---------- Guide (Awsaj custom, Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.B.6, 2.NBT.B.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.MD.B.6, 2.NBT.B.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To add or subtract on a number line, start at the first number, split the other number into tens and ones, and jump the tens first, then the ones: “Start at ___. Jump ___ tens and ___ ones. I land on ___.”</p>

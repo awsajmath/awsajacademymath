@@ -83,7 +83,7 @@ L = dict(
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 
 # ---------- custom guide (Guide D format), 3.MD.A.2 / EE.3.MD.2, keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.MD.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.MD.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We read scales for mass and jugs for liquid volume, and estimate with the right unit: “The mass is ___ g. The liquid volume is ___ mL.”</p>

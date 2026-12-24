@@ -171,7 +171,7 @@ L = dict(
     exit=[dict(P(X[0]), wide=False), dict(P(X[1]), wide=False)],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 6.EE.B.7 (key lesson in Grade 5)"
+L["guide_src"] = "Our custom guide (Guide D format) · 6.EE.B.7 (key lesson in Grade 5)"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To solve a one-step equation, draw the bar model (the whole on top, the parts under it), use the inverse to find n, then check by putting n back in.",
