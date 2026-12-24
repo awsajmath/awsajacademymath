@@ -345,14 +345,14 @@
    "make": [
     ["Take a strip. One side says 5 miles. The other side says 8 km.", {"k": "cards", "items": [["5 miles", "one side"], ["8 km", "other side"]]}],
     ["Day 1 is 15 miles. Put 3 strips: 5, 10, 15 miles. Turn them over to read the km.", {"k": "bar", "rows": [{"lab": "miles", "n": [3, 8, "5 miles", "o"]}, {"lab": "km", "n": [3, 8, "8 km", "g"]}]}],
-    ["Day 2 is 32 km. Put 4 more strips of 8 km. Count all the km.", {"k": "bar", "rows": [{"top": "?", "parts": [[8, "8 km", "g"], [8, "8 km", "g"], [8, "8 km", "g"], [8, "8 km", "p"], [8, "8 km", "p"], [8, "8 km", "p"], [8, "8 km", "p"]], "under": [[0, 2, "day 1"], [3, 6, "day 2"]]}]}]
+    ["Day 2 is 32 km. Put 4 more strips of 8 km. Count all the km.", {"k": "bar", "rows": [{"top": "?", "parts": [[8, "8 km", "g"], [8, "8 km", "g"], [8, "8 km", "g"], [8, "8 km", "p"], [8, "8 km", "p"], [8, "8 km", "p"], [8, "8 km", "p"]], "under": [[0, 2, "Monday"], [3, 6, "Tuesday"]]}]}]
    ],
    "see": [
     ["Read the story two times. Circle 15 miles and 32 km.", {"k": "story", "nums": ["15 miles", "32 km"], "q": "What is the total in km?"}],
     ["The units are different. Change miles to km. Every 5 miles is about 8 km.", {"k": "dline", "top": ["miles", 0, 5, 10, 15], "bot": ["km", 0, 8, "", ""], "jumps": [[0, 1, "+ 5"], [0, 1, "+ 8", "b"]]}],
     ["15 miles is 3 jumps of 5 miles. 3 × 8 = 24 km.", {"k": "dline", "top": ["miles", 0, 5, 10, 15], "bot": ["km", 0, 8, 16, 24], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 5"], [2, 3, "+ 5"], [0, 1, "+ 8", "b"], [1, 2, "+ 8", "b"], [2, 3, "+ 8", "b"]]}],
-    ["Now both days are in km. Draw day 1 and day 2 in one bar.", {"k": "bar", "rows": [{"top": "?", "parts": [[24, "24 km", "g"], [32, "32 km", "p"]], "under": [[0, 0, "day 1"], [1, 1, "day 2"]]}]}],
-    ["So add the 2 parts and write the total.", [{"k": "bar", "rows": [{"parts": [[24, "24 km", "g"], [32, "32 km", "p"]], "under": [[0, 0, "day 1"], [1, 1, "day 2"]]}]}, {"k": "eq", "rows": ["24 + 32 = ? km"]}]]
+    ["Now both days are in km. Draw Monday and Tuesday in one bar.", {"k": "bar", "rows": [{"top": "?", "parts": [[24, "24 km", "g"], [32, "32 km", "p"]], "under": [[0, 0, "Monday"], [1, 1, "Tuesday"]]}]}],
+    ["So add the 2 parts and write the total.", [{"k": "bar", "rows": [{"parts": [[24, "24 km", "g"], [32, "32 km", "p"]], "under": [[0, 0, "Monday"], [1, 1, "Tuesday"]]}]}, {"k": "eq", "rows": ["24 + 32 = ? km"]}]]
    ]
   },
   "fill": ["56"]

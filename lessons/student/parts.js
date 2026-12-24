@@ -4,12 +4,14 @@
    Every card comes from the papers the site already has, with no answers: sheet.html and extra.html (drawn from their PDFs, the
    html only says where each card is), Mastery Practice and Homework (they have no PDF, so their page is drawn from its html).
    Only cards ([data-q]) are taken, so nothing round them, such as Homework's answer strip, can reach a student.
-   AwsajParts.load({ l: slug, p: ['youdo', ...] } or { t: 'folder/form' }) -> { title, items }; pdf(set, ink) -> Blob. */
+   Number Fluency (24 Dec): fluency.js makes the sheets; they are cut here, a few rows or one problem at a time.
+   AwsajParts.load({ l: slug, p: ['youdo', ...] } or { t: 'folder/form' } or { f, x, n, d, day }) -> { title, items }; pdf(set, ink) -> Blob. */
 (function () {
   'use strict';
   if (window.AwsajParts) return;
   const HERE = document.currentScript.src.replace(/parts\.js.*$/, ''), ROOT = new URL('../../', HERE).href;
   const PARTS = [   // key, name, color (the lesson player's), the card keys it takes
+    ['fluency', 'Daily fluency', '#6A3FA0', /^$/],
     ['warm', 'Warm-up', '#D9731A', /^(warm|pre)-/], ['ido', 'I Do and We Do', '#1F5FA8', /^(learn|ido|wedo)\b/], ['youdo', 'You Do', '#C0392B', /^youdo-/],
     ['exit', 'Exit ticket', '#4A4F5A', /^exit-/], ['extra', 'Extra Practice', '#C0392B', /./], ['mastery', 'Mastery Practice', '#14325C', /./], ['hw', 'Homework', '#1E6B2E', /./]];
   const LESSON = /^(pk|k|g[1-5])-[a-z0-9-]+$/, TEST = /^[a-z0-9-]+\/(?!.*key$)[A-Za-z0-9-]+$/;
@@ -85,14 +87,40 @@
     });
     return out;
   }
+  /* ---- a Number Fluency page, cut for the screen: sel = one card for each of these (a problem, a card, a chain); else bands of
+     whole rows, about half as tall as they are wide, so a Chromebook shows them large. full: the PDF keeps the sheet as it prints */
+  async function sheets(html, part, sel, full, half) {
+    const f = document.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1; f.style.cssText = 'position:fixed;left:-3000px;top:0;width:1000px;height:1400px;border:0;visibility:hidden';
+    const loaded = new Promise(r => { f.onload = r; }); f.srcdoc = html; document.body.append(f); await loaded;
+    const d = f.contentDocument; await Promise.all([...d.fonts].map(x => x.load().catch(() => 0))); await d.fonts.ready;
+    let css; const out = [];
+    [...d.querySelectorAll('.sheet')].forEach((pg, i) => {
+      const P = pg.getBoundingClientRect(), memo = {}, page = s => memo[s] || (memo[s] = (css = css || styles(d)).then(t => drawHtml(pg, s, t))), from = half ? pg.querySelector('.half') : pg, tall = P.width * .47;
+      const put = (x, y, r, b) => out.push({ part, q: 'nf', pg: i, x: x - P.left - 3, y: y - P.top - 3, w: r - x + 6, h: b - y + 6, pw: P.width, ph: P.height, page, full, keep: half ? from.getBoundingClientRect().bottom - P.top : 0 });
+      if (sel) return from.querySelectorAll(sel).forEach(e => { const R = e.getBoundingClientRect(), k = sel === '.c' ? 5 : 0; put(R.left + k, R.top + k, R.right - k, R.bottom - k); });   // a problem: without its neighbors' lines
+      const at = []; (function walk(e) { const R = e.getBoundingClientRect(); if (!R.width || !R.height || e.matches('.top, .head, .foot, .adult') || (e.matches('.instr') && /^Cut/.test(e.textContent))) return; if (e !== from && (R.height <= tall || !e.children.length || e.matches('.c, .card, .nbpan, .nbfams'))) at.push(R); else [...e.children].forEach(walk); })(from);
+      const rows = []; at.sort((a, b) => a.top - b.top).forEach(R => { const l = rows[rows.length - 1]; if (l && R.top < l.b - 3) l.b = Math.max(l.b, R.bottom); else rows.push({ t: R.top, b: R.bottom }); });
+      const x = Math.min(...at.map(R => R.left)), r = Math.max(...at.map(R => R.right)), bands = [];
+      rows.forEach(w => { const l = bands[bands.length - 1]; if (l && (w.b - l.t <= tall || l.b - l.t < 130)) l.b = w.b; else bands.push({ t: w.t, b: w.b }); });
+      bands.slice(1).forEach((b, k) => { if (b.b - b.t < 60) { bands[k].b = b.b; b.no = 1; } }); bands.filter(b => !b.no).forEach(b => put(x, b.t + 3, r, b.b));   // not the line above the first band
+    });
+    return out;
+  }
+  const nf = () => (window.AwsajPartsNF ? Promise.resolve() : script(HERE + 'fluency.js')).then(() => window.AwsajPartsNF);
   const drawCard = async (it, s) => { const pg = await it.page(s), c = canvas(it.w * s, it.h * s); const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(pg, -it.x * s, -it.y * s); return c; };
 
   // the paper's title, without its small print (grade, school, pacing); an assessment keeps its version
   const titleOf = h => { const t = new DOMParser().parseFromString(h, 'text/html').querySelector('.title'); if (!t) return ''; const v = t.querySelector('.frm'), f = v ? ', ' + v.textContent.trim() : ''; t.querySelectorAll('small, .gchip, .trk').forEach(x => x.remove()); return t.textContent.replace(/\s+/g, ' ').trim() + f; };
 
   async function load(req) {
-    const items = []; let title = '';
-    if (req.t) {
+    const items = []; let title = '', word = '';
+    if (req.f) {
+      const B = await (await nf()).build(req, req.key); title = B.title; word = B.word;
+      for (let i = 0; i < B.days.length; i++) {
+        if (req.day && +req.day !== i + 1) continue;
+        const a = await sheets(B.days[i], { key: 'd' + (i + 1), name: B.days.length > 1 ? 'Day ' + (i + 1) : 'Number Fluency', color: '#1F4E8C' }, B.sel, true, B.half); a.forEach(it => { it.pg += i * 100; }); items.push(...a);
+      }
+    } else if (req.t) {
       if (!TEST.test(req.t)) throw new Error('This link is not complete. Ask your teacher for a new one.');
       const u = ROOT + 'lessons/tests/' + req.t, res = await fetch(u + '.html'), h = res.ok ? await res.text() : '';
       title = titleOf(h) || 'Assessment';
@@ -105,6 +133,7 @@
       const h = await fetch(L + S + '/sheet.html').then(r => r.text()); title = titleOf(h);
       const sh = want.filter(p => /^(warm|ido|youdo|exit)$/.test(p[0])), has = k => want.find(p => p[0] === k);
       const jobs = [];
+      if (has('fluency')) jobs.push(nf().then(N => N.daily(S)).then(D => (D ? sheets(D.html, of(has('fluency')), D.sel) : [])));
       if (sh.length) { const pt = sh.map(p => [p[3], of(p)]); jobs.push(cards(L + S + '/sheet.html', L + S + '/sheet.pdf', q => (pt.find(x => x[0].test(q)) || [])[1])); }
       const one = (k, url, pdf) => { const p = has(k); if (p) { const o = of(p); jobs.push(cards(url, pdf, () => o)); } };
       one('extra', L + S + '/extra.html', L + S + '/extra.pdf');
@@ -114,7 +143,7 @@
     }
     items.forEach((it, i) => { it.id = it.part.key + ':' + (it.q || it.pg) + ':' + i; it.draw = s => drawCard(it, s); });
     if (!items.length) throw new Error('There are no problems in this part yet.');
-    return { title, items };
+    return { title, items, word };
   }
 
   /* ---- the PDF: A4 pages, a name line, a color bar for each part, every card at its real size and place */
@@ -122,7 +151,7 @@
   // ink(ctx, item): draws the student's writing on a card, in the card's own units
   async function pdf(set, ink, onPage) {
     const rows = []; let last;
-    set.items.forEach(it => { if (last && last.part === it.part && last.page === it.page && last.pg === it.pg && it.y < last.b - 8 && !it.whole) { last.its.push(it); last.t = Math.min(last.t, it.y); last.b = Math.max(last.b, it.y + it.h); } else rows.push(last = { part: it.part, page: it.page, pg: it.pg, its: [it], t: it.y, b: it.y + it.h, whole: it.whole }); });
+    set.items.forEach(it => { if (last && last.part === it.part && last.page === it.page && last.pg === it.pg && (it.full || it.y < last.b - 8) && !it.whole) { last.its.push(it); last.t = Math.min(last.t, it.y); last.b = Math.max(last.b, it.y + it.h); } else rows.push(last = { part: it.part, page: it.page, pg: it.pg, its: [it], t: it.y, b: it.y + it.h, whole: it.whole, full: it.full }); });
     const out = []; let c, g, y, part;
     const flush = async () => { if (c) out.push(await new Promise(r => c.toBlob(r, 'image/jpeg', .9))); };
     const fresh = async bare => { await flush(); c = canvas(W * S, H * S); g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.scale(S, S); y = bare ? 0 : M; };
@@ -130,6 +159,11 @@
     for (const r of rows) {
       const it0 = r.its[0], h = r.b - r.t;
       if (r.whole) { await fresh(true); const k = Math.min(W / it0.w, H / it0.h); g.save(); g.scale(k, k); g.drawImage(await it0.draw(S), 0, 0, it0.w, it0.h); if (ink) ink(g, it0); g.restore(); continue; }
+      if (r.full) {   // a Number Fluency sheet keeps its own page; the half-page homework prints two copies, a student needs one
+        await fresh(true); const k = W / it0.pw, p = await it0.page(S), hh = it0.keep || it0.ph; g.drawImage(p, 0, 0, p.width, hh * S, 0, 0, W, hh * k);
+        if (ink) for (const it of r.its) { g.save(); g.scale(k, k); g.translate(it.x, it.y); ink(g, it); g.restore(); }
+        if (onPage) onPage(out.length + 1); continue;
+      }
       if (!c) { await fresh(); g.fillStyle = '#111'; g.textBaseline = 'alphabetic'; g.font = '400 16px Lexend, Arial, sans-serif'; if (!ink) { g.fillText('Name:', M, y + 14); g.fillRect(M + 52, y + 16, 300, 1); g.fillText('Date:', 480, y + 14); g.fillRect(526, y + 16, 180, 1); y += 34; }
         g.font = '700 23px Lexend, Arial, sans-serif'; g.textAlign = 'center'; g.fillText(set.title, W / 2, y + 22, W - 2 * M); g.textAlign = 'left'; y += 40; }
       const head = part === r.part ? 0 : 42, room = H - M - 60, k = Math.min(1, room / (h + 42));
@@ -158,6 +192,6 @@
     const b = new Blob(bits, { type: 'application/pdf' }); b.pages = jpgs.length; return b;
   }
   const save = (blob, name) => { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name.replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); };
-  const link = o => HERE + (o.t ? '?t=' + o.t : '?l=' + o.l + '&p=' + PARTS.map(p => p[0]).filter(k => o.p.includes(k)).join(','));
-  window.AwsajParts = { PARTS, load, pdf, save, link };
+  const link = o => HERE + (o.f ? '?f=' + o.f + '&x=' + o.x + '&n=' + o.n + (o.d > 1 ? '&d=' + o.d : '') : o.t ? '?t=' + o.t : '?l=' + o.l + '&p=' + PARTS.map(p => p[0]).filter(k => o.p.includes(k)).join(','));
+  window.AwsajParts = { PARTS, load, pdf, save, link, nf };
 })();
