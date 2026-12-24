@@ -148,7 +148,7 @@ def g4sym(slug, r):
     B = BB; D = lambda x, y, a, b: (x, y, a, b); iso = [(0, 0), (6, 0), (5, 2), (1, 2)]
     t1 = ty('How many lines of symmetry?', chMany(reg_(6), 'a regular hexagon'), [howmany(B['rhomb'], 'rhombus', 1), howmany(reg_(5), 'regular pentagon')], [howmany(B['arrow'], 'arrow'), howmany(reg_(8), 'regular octagon'), howmany(Rc(5, 3), 'rectangle', draw=True), howmany(Rc(4, 4), 'square', draw=True)])
     t2 = ty('Is it a line of symmetry?', chFold(Rc(6, 3), D(0, 0, 2, 1), 'Is it a line of symmetry?', 'a rectangle and a diagonal', 'The 2 parts can have the same size and still not match.', '“I fold it. The corners stick out. No.”'),
-            [isline(B['kite'], V(2), 1), isline(B['para'], D(0, 0, 2, 1))], [isline(B['hex'], Hz(2)), isline(B['trap'], Hz(1.5)), one1(iso, 'trapezoid'), one1([(3, 0), (4, 1), (3, 4), (2, 1)][::1], 'kite')])
+            [isline(B['kite'], V(2), 1), isline(B['para'], D(0, 0, 2, 1))], [isline(B['hex'], Hz(2)), isline(B['trap'], Hz(1.5)), one1(iso, 'trapezoid'), one1([(0, 0), (4, 0), (2, 4)], 'isosceles triangle')])
     t3 = ty('Make it symmetrical', chShade([(1, 4), (2, 3), (3, 4), (4, 5)], 'h', 8, 6), [shade([(2, 3), (3, 3), (3, 4)], 'h', 8, 6, 1), shade([(1, 3), (2, 4), (3, 4), (4, 3), (5, 5)], 'h', 8, 6)], [pattern([(1, 3), (2, 4), (4, 4), (5, 3)], 'h', 8, 6, ((4, 1), (4, 0))), pattern([(0, 1), (2, 4), (1, 3), (3, 3)], 'd', 5, 5), shade([(0, 4), (1, 3), (0, 2), (2, 4)], 'd', 5, 5), shade([(3, 0), (2, 1), (1, 1), (0, 3), (3, 4)], 'v', 8, 5)])
     return [t1, t2, t3], [howmany(B['tent'], 'triangle', draw=True), shade([(2, 3), (3, 4), (4, 4), (5, 3), (6, 5)], 'h', 8, 6)]
 # ------------------------------------------------------------------ reflection

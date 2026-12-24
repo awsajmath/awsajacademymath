@@ -40,7 +40,9 @@
   const cell = (p, key, h) => `<div class="ms-c${h ? ' h' : ''}" data-q="${p.id}"><span class="ms-n">${p.n}</span><div class="bd"><div class="pr${cls(p)}">${words(p.prompt)}</div>${h ? '' : art(p, key)}` +
     (h ? steps(p, key) : key ? `<div class="ms-key"><b>${p.ans}</b><ol>${p.ck.map(c => `<li>${c.replace(/\[\[(?:w\|)?(.*?)\]\]/g, '$1')}</li>`).join('')}</ol></div>` : '') +
     '</div></div>';
-  const work = (p, key) => `<div class="ms-c wk"><small>${key ? 'Answer' : 'Work here'}</small>${key ? `${p.key || ''}<div class="ms-key"><b>${p.ans}</b></div>` : p.pic || p.art || ''}</div>`;
+  // a tall or square picture (a grid, a graph) uses the whole height of the box, so its numbers are easy to read
+  const tall = s => { const v = !s ? 0 : /viewBox="[\d.-]+ [\d.-]+ ([\d.]+) ([\d.]+)"/.exec(s); return v && v[1] / v[2] < 1.5 ? ' tall' : ''; };
+  const work = (p, key) => `<div class="ms-c wk${key || p.pic ? '' : tall(p.art)}"><small>${key ? 'Answer' : 'Work here'}</small>${key ? `${p.key || ''}<div class="ms-key"><b>${p.ans}</b></div>` : p.pic || p.art || ''}</div>`;
   function pages(key) {
     const N = total * 2 + 1, out = [];
     const page = (k, body, x) => out.push(`<div class="page msp ${esc(M.cls)}${key ? ' iskey' : ''}">${key ? '<div class="ms-kt">TEACHER ANSWER KEY</div>' : ''}<div class="ms-pn">${k}</div>${key || x ? '<div style="height:8mm;flex:none"></div>' : NAME}` +
