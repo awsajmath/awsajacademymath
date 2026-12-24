@@ -36,7 +36,7 @@
 ${o.fields ? '<div class="flds">Skill: <i class="ln" style="width:62mm"></i><span class="dt">Level:</span><i class="ln" style="width:18mm"></i></div>' : ''}
 <div class="instr">${o.instr}</div>`;
   }
-  const foot = o => `<div class="foot"><span>Number Fluency · ${o.foot || o.title}${o.code ? ' · code ' + o.code : ''}</span><span>Awsaj Academy</span></div>`;
+  const foot = o => `<div class="foot"><span>Number Fluency · ${o.foot || o.title}${o.code ? ' · code ' + o.code : ''}</span></div>`;
   const sheet = (o, body, cls) => `<section class="sheet${cls ? ' ' + cls : ''}">${head(o)}<div class="body">${body}</div>${foot(o)}</section>`;
   const TPL = { tags: ['Answers only', 'Works for any skill'], fields: true };
 

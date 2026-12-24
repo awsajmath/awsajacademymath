@@ -261,6 +261,16 @@
         (menu && ok && rowOpen[k] ? `<div class="pm-sub">${body()}</div>` : ''); };
     const sw = (k, t) => `<label class="pm-chip"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span>${t}</span></label>`;
     let h = `<div class="nph"><b>${LU('printer')} Print</b><button class="npx" data-x="1" title="Close (Esc)" aria-label="Close">${LU('x')}</button></div><div class="npb">`;
+    // Number Fluency is on the screen: its own sheets come first, the lesson's papers under them (Tim 24 Dec)
+    const NF = window.AwsajNF, np = NF && NF.prints && NF.prints();
+    if (np) {
+      const nb = ([k, t, s]) => `<button class="pm-nfb" data-nfp="${k}">${LU('printer')}<span><b>${esc(t)}</b><small>${esc(np.days > 1 && k !== 'ans' ? 'A new page each day' : s)}</small></span></button>`;
+      h += `<div class="pm-nf" role="group" aria-label="Number Fluency sheets"><div class="pm-nfh">${LU('zap')}<span><b>Number Fluency</b><small>${esc(np.title)} · new problems of the same kind</small></span></div>` +
+        (np.main.length ? `<div class="pm-nfg">${np.main.map(nb).join('')}</div>` : '<div class="npnote">Loading the sheets…</div>') +
+        `<div class="pm-nfo"><span>Days</span><span class="pm-nfd" role="group" aria-label="How many days">${[1, 2, 3, 4, 5, 10].map(v => `<button data-nfd="${v}" class="${v === np.days ? 'on' : ''}" aria-pressed="${v === np.days}">${v}</button>`).join('')}</span><button class="pm-nfk${np.key ? ' on' : ''}" data-nfk="1" aria-pressed="${np.key}">${LU(np.key ? 'check' : 'x', 'lu-s')} Answer key</button></div>` +
+        (np.more.length ? `<button class="pm-nfm" data-dd="nf" aria-expanded="${!!ddOpen.nf}">More kinds of sheet ${LU(ddOpen.nf ? 'chevron-up' : 'chevron-down', 'lu-s')}</button>${ddOpen.nf ? `<div class="pm-nfg">${np.more.map(nb).join('')}</div>` : ''}` : '') +
+        `</div><div class="pm-mh">This lesson’s papers</div>`;
+    }
     // the Short lesson (short.js): when it is on, its set comes first (teaching slides, assistant pages, student sheets)
     const SH = window.AwsajShort; if (SH && (SH.on() || (SH.menu && SH.menu())) && SH.printRows) h += SH.printRows();
     h += dd('stu', 'users', 'For students', 'Sheets, practice, cards');
@@ -313,6 +323,8 @@
     const b = e.target.closest('button'); if (!b) return;
     /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
     if (b.dataset.x) return POP ? POP.close() : closeAll();
+    if (b.dataset.nfp) { closeAll(); return window.AwsajNF.print(b.dataset.nfp); }
+    if (b.dataset.nfd || b.dataset.nfk) { window.AwsajNF.printSet(b.dataset.nfd ? 'days' : 'key', b.dataset.nfd); return renderPrint(); }
     if (b.dataset.shortgo) { closeAll(); return window.AwsajShort.print(b.dataset.shortgo); }
     if (b.dataset.shortset) { closeAll(); return window.AwsajShort.open(); }
     if (b.dataset.build) { closeAll(); return window.AwsajRegen && window.AwsajRegen.xpBuilder(); }
