@@ -12,7 +12,8 @@
   const A = window.AwsajMastery = { data: M };
   // (nothing of the page is changed when a lesson has no window.MASTERY)
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const GN = M.grade === 'K' ? 'Kindergarten' : 'Grade ' + M.grade;
+  const PK = M.grade === 'PK';      // Pre-K: 1 Finish it and 2 On your own for each type, big, and the teacher reads the words
+  const GN = PK ? 'Pre-K' : M.grade === 'K' ? 'Kindergarten' : 'Grade ' + M.grade;
   const total = M.types.length;
   // a blank line [[answer]] ([[w|answer]]: a long one); show = write the answer on it
   const blanks = (h, show) => String(h).replace(/\[\[(w\|)?(.*?)\]\]/g, (_, w, a) => `<span class="ms-ln${w ? ' w' : ''}${show ? ' f' : ''}">${show ? a : ''}</span>`);
@@ -48,10 +49,10 @@
     const page = (k, body, x) => out.push(`<div class="page msp ${esc(M.cls)}${key ? ' iskey' : ''}">${key ? '<div class="ms-kt">TEACHER ANSWER KEY</div>' : ''}<div class="ms-pn">${k}</div>${key || x ? '<div style="height:8mm;flex:none"></div>' : NAME}` +
       (x ? '' : `<div class="ms-tt">${esc(M.title)}<small>${GN} · ${M.std ? esc(M.std) + ' · ' : ''}Awsaj Academy</small></div>`) + `${body}<div class="ms-ft">Awsaj Academy · Mastery Practice · ${esc(M.title)} · page ${k} of ${N}</div></div>`);
     M.types.forEach((t, i) => {
-      page(2 * i + 1, bar('Mastery Practice', `Type ${i + 1} of ${total}, front: read the chart, then finish it.`) + `<div data-q="mchart-${i + 1}">${t.chart}</div>` + '<div class="ms-sh">Finish it<small>Some steps are done. Do the next step. Check it off ✓</small></div>' +
+      page(2 * i + 1, bar('Mastery Practice', `Type ${i + 1} of ${total}, ${PK ? 'front: look at the chart, then finish it. The teacher reads the words.' : 'front: read the chart, then finish it.'}`) + `<div data-q="mchart-${i + 1}">${t.chart}</div>` + '<div class="ms-sh">Finish it<small>Some steps are done. Do the next step. Check it off ✓</small></div>' +
         `<div class="ms-pg">${t.finish.map(p => cell(p, key, true) + work(p, key)).join('')}</div>`);
-      page(2 * i + 2, bar('Mastery Practice', `Type ${i + 1} of ${total}, back: on your own.`) + '<div class="ms-sh">On your own<small>Use the same steps. Show your work.</small></div>' +
-        `<div class="ms-pg">${t.own.map(p => cell(p, key)).join('')}</div>`);
+      page(2 * i + 2, bar('Mastery Practice', `Type ${i + 1} of ${total}, back: on your own.${PK ? ' The teacher reads the words.' : ''}`) + '<div class="ms-sh">On your own<small>Use the same steps. Show your work.</small></div>' +
+        `<div class="ms-pg own">${t.own.map(p => cell(p, key)).join('')}</div>`);
     });
     // the exit ticket: 2 to a page (one, on the key); only the first copy carries the problem keys
     const slip = b => `<div class="ms-half">${key ? '' : NAME}${bar('Mastery exit ticket', esc(M.title) + '. On your own.', true)}<div class="ms-pg">${M.exit.map(p => { const c = cell(p, key); return b ? c.replace(/ data-q="[^"]*"/, '') : c; }).join('')}</div>` +
