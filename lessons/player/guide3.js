@@ -761,7 +761,23 @@
   }
   let lastWhere = '';
   const shapeTries = new WeakMap();
+  // The card is built again on every step, and the panel is short for a moment: without this it jumps up (Tim, 24 Dec).
+  // On the same problem the step arrows stay where they were on the screen, else (no arrows in view) the panel keeps its scroll.
+  let held = null;
+  const barTop = gb => { const b = gb.querySelector('.g3steps'); if (!b) return null;
+    const r = b.getBoundingClientRect(), g = gb.getBoundingClientRect(); return r.height && r.bottom > g.top && r.top < g.bottom ? r.top - g.top : null; };
   function render() {
+    const gb = $('guideBody'); if (!gb) return;
+    const was = held || { top: gb.scrollTop, bar: barTop(gb), where: lastWhere }; held = null;
+    draw();
+    if (!gb.querySelector(':scope > .g3')) { if (gb.querySelector('.gblk')) held = was; return; }      // not shaped yet: the next draw puts it back
+    if (was.where !== lastWhere) return;
+    gb.scrollTop = was.top;
+    const b = was.bar === null ? null : gb.querySelector('.g3steps');
+    if (b) { const k = gb.offsetHeight ? gb.getBoundingClientRect().height / gb.offsetHeight || 1 : 1;       // the page zoom
+      gb.scrollTop += (b.getBoundingClientRect().top - gb.getBoundingClientRect().top - was.bar) / k; }
+  }
+  function draw() {
     const gb = $('guideBody'), guide = $('guide'); if (!gb || !guide) return;
     const fk = document.activeElement && document.activeElement.closest && document.activeElement.closest('#guide .g3as') ? document.activeElement.dataset.sec : '';
     restore();
@@ -784,7 +800,7 @@
     // the whole guide, the title slide, a note with nothing to show in the three lines: the guide as before
     if (!L || !(L.say || L.ask || L.ok || L.no || bar) || !guide.classList.contains('open')) { supEmpty(h); if (mo) mo.takeRecords(); return; }
     gb.classList.add('g3on'); guide.classList.add('g3act');
-    const where = (N().cur ? N().cur() : '') + ':' + (P.pick ? P.pick() : '') + ':' + (N().mode ? N().mode() : '');
+    const where = (N().cur ? N().cur() : '') + ':' + (P.pick ? P.pick() : '') + ':' + (N().mode ? N().mode() : '') + ':' + (SG.q || '');
     if (where !== lastWhere) { lastWhere = where; gb.scrollTop = 0; }       // a new slide or problem: the lines from the top
     const card = document.createElement('div'); card.className = 'g3';
     const label = h.multi ? txt(h.host.querySelector('.gqh')).replace(/💬/g, '').trim() : '';
