@@ -431,5 +431,36 @@
    ]
   },
   "fill": ["6", "3", "0"]
+ },
+ "youdo-8": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Ones: 2. Tenths: 5. Hundredths: 1.",
+   "Put the decimal point after the ones.",
+   "So the number is 2.51."
+  ],
+  "why": "Each count is the digit in its column: 2 ones, 5 tenths and 1 hundredth is 2.51.",
+  "say": [
+   "Count each column.",
+   "Point after the ones.",
+   "The number is 2.51."
+  ],
+  "answer": "The number is 2.51."
+ },
+ "youdo-9": {
+  "goal": "We find: 5 tenths as hundredths.",
+  "steps": [
+   "Shade 5 tenths on a hundred square: 5 columns.",
+   "Each column is 10 hundredths. Count the small squares in 10s, one column at a time.",
+   "So 5 tenths = 50 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths, so 5 tenths is 50 hundredths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "Count in 10s.",
+   "It is 50 hundredths."
+  ],
+  "answer": "5 tenths = 50 hundredths."
  }
 }

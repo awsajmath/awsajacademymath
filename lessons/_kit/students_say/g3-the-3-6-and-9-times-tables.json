@@ -24,6 +24,8 @@
   "e334e15358": "*Multiply*, / then *subtract*. | 7 × 6 = [42]. / [42] − 12 = [30] muffins.",
   "993bac4610": "9 × 3 = 27. / I *double*, then *triple*. | 9 × 6 = [54]. / 9 × 9 = [81].",
   "516f777db9": "*Divide undoes multiply*. / [3] × 6 = 18. / [8] × 9 = 72. | 18 ÷ 6 = [3]. / 72 ÷ 9 = [8].",
-  "2c389c7c7a": "6s are *double* the 3s, / not half. | Double 24 is [48]. / So 6 × 8 = [48]."
+  "2c389c7c7a": "6s are *double* the 3s, / not half. | Double 24 is [48]. / So 6 × 8 = [48].",
+  "f0e1469fec": "3 × 3 = 9. / I *double*, then *triple*. | 3 × 6 = [18]. / 3 × 9 = [27].",
+  "b39e11f637": "*Divide undoes multiply*. / [4] × 6 = 24. / [5] × 9 = 45. | 24 ÷ 6 = [4]. / 45 ÷ 9 = [5]."
  }
 }

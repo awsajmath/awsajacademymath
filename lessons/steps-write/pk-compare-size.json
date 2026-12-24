@@ -421,5 +421,35 @@
     {"k": "own", "crop": [-10, -46, 296, 326], "marks": [["path", "M122 -4h32a14 14 0 0 1 14 14v252a14 14 0 0 1 -14 14h-32a14 14 0 0 1 -14 -14v-252a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: the small star.",
+  "steps": [
+   "Look at the 2 stars.",
+   "Which star takes up less space?",
+   "So the small star is here. Circle it."
+  ],
+  "why": "Small means it takes up less space.",
+  "say": [
+   "This star is big.",
+   "This star is small."
+  ],
+  "answer": "The small star is on the left.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-10, 0, 316, 162]}, {"k": "own", "crop": [-10, 0, 316, 162], "marks": [["path", "M15 78h50a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"], ["path", "M156 2h122a14 14 0 0 1 14 14v116a14 14 0 0 1 -14 14h-122a14 14 0 0 1 -14 -14v-116a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-10, 0, 316, 162], "marks": [["path", "M15 78h50a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: the big fish.",
+  "steps": [
+   "Look at the 2 fish.",
+   "Which fish takes up more space?",
+   "So the big fish is here. Circle it."
+  ],
+  "why": "Big means it takes up more space.",
+  "say": [
+   "This fish is small.",
+   "This fish is big."
+  ],
+  "answer": "The big fish is on the left.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-6, -2, 328, 172]}, {"k": "own", "crop": [-6, -2, 328, 172], "marks": [["path", "M14 38h130a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "y"], ["path", "M242 97h56a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-6, -2, 328, 172], "marks": [["path", "M14 38h130a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}]}
  }
 }

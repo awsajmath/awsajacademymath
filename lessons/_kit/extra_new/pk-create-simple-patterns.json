@@ -1,0 +1,176 @@
+{
+ "id": "PK_Create_simple_patterns",
+ "module": "pk_create_simple_patterns",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"Color the pattern. Keep it going.\", svg=train([RED, BLU], s=74, blanks=4, write=True), stars=1, a=\"red, blue, red, blue, red, blue\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h4>Introduce</h4><p>This pattern starts with red, blue. Keep it going.</p><h4>Teaching point</h4><p>Red, blue is the part that repeats. After blue comes red again.</p><h4>How to do it</h4><ol><li>Say it: red, blue.</li><li>Color the next cube red.</li><li>Then blue. Again and again.</li></ol><h4>ELL access</h4><p>Students say: “I say the *pattern*. / It goes again and again. | Red, blue, / [red, blue], [red, blue].”</p><h4>Tier 2-3 access</h4><p>Smaller: color only the next 2 cubes. Say each color as you go.</p><h4>Watch for</h4><p>Coloring blue after blue. Response: “Read it aloud. Red, blue ... what comes next?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a cube train: red, blue.</li><li>Add red, blue again and again.</li><li>Then color the same.</li></ol><h5>Visual</h5><ol><li>Touch each cube and say the color.</li><li>Color the next one.</li></ol><h5>Teacher words</h5><p>“Red, blue, again and again.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;blue&quot;}]}, {&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;AB&quot;, &quot;items&quot;: &quot;colors&quot;, &quot;blanks&quot;: 0, &quot;repeats&quot;: 3}, {&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;AB&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;blanks&quot;: 0, &quot;repeats&quot;: 3}]\"></div>",
+   "steps": {
+    "goal": "We find: the colors that come next.",
+    "steps": [
+     "Say the first 2 colors: red, blue.",
+     "Red, blue. What comes next?",
+     "So color red, blue, red, blue."
+    ],
+    "why": "Red, blue goes again and again in the same order.",
+    "say": [
+     "Red, blue.",
+     "Red, blue again and again."
+    ],
+    "answer": "The pattern is red, blue, red, blue, red, blue.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own"
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         189,
+         41,
+         "?",
+         "k",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "paint",
+         "M152 4h74v74h-74Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M226 4h74v74h-74Z",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M300 4h74v74h-74Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M374 4h74v74h-74Z",
+         "b",
+         1
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Say the pattern. Color the next cubes to keep it going.",
+    "ask": "What comes after blue?",
+    "right": "red, blue, red, blue, red, blue",
+    "mistake": "Colors 2 blue cubes together."
+   },
+   "materials": "3 red cubes, 3 blue cubes, 1 red crayon, 1 blue crayon"
+  },
+  {
+   "for": "wedo-1",
+   "k": 1,
+   "item": "dict(prompt=\"Circle the mistake.\", svg=row([\"star\", \"flower\", \"star\", \"flower\", \"flower\"], s=80, write=True), stars=2, a=\"the second flower in a row (the 5th picture)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;AB&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;things&quot;: [&quot;star&quot;, &quot;flower&quot;], &quot;len&quot;: 5, &quot;mistake&quot;: 5}]\"></div><h4>Introduce</h4><p>This pattern has a mistake. Find it.</p><h4>Teaching point</h4><p>The part star, flower repeats. Two flowers together is the mistake.</p><h4>How to do it</h4><ol><li>Read it: star, flower ...</li><li>Stop at flower, flower.</li><li>Circle the extra flower.</li></ol><h4>ELL access</h4><p>Students say: “Star, flower, / star, flower. / A *mistake* breaks it. | [Flower, flower] is wrong. / [The last flower].”</p><h4>Tier 2-3 access</h4><p>Smaller: show only star, flower, flower. Read it aloud and stop at flower, flower.</p><h4>Watch for</h4><p>Circling a star. Response: “Read again: after flower comes ...? Star. Where does it break?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;AB&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;things&quot;: [&quot;star&quot;, &quot;flower&quot;], &quot;len&quot;: 5, &quot;mistake&quot;: 5}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay star and flower cards like the picture.</li><li>Read along. Stop at flower, flower.</li></ol><h5>Visual</h5><ol><li>Touch each picture and say it.</li><li>Circle the second flower.</li></ol><h5>Teacher words</h5><p>“After flower comes star. Flower, flower is the mistake.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;AB&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;things&quot;: [&quot;star&quot;, &quot;flower&quot;], &quot;len&quot;: 5, &quot;mistake&quot;: 5}, {&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;AB&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;blanks&quot;: 0, &quot;repeats&quot;: 3}, {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;red&quot;}]}]\"></div>",
+   "steps": {
+    "goal": "We find: the mistake in the pattern.",
+    "steps": [
+     "Point and say each picture.",
+     "Star, flower goes again. What is wrong?",
+     "So 1 flower is extra. Circle it."
+    ],
+    "why": "Star, flower goes again and again. Two flowers together is a mistake.",
+    "say": [
+     "Star, flower, star, flower.",
+     "1 flower is extra."
+    ],
+    "answer": "The last flower is the mistake. It is extra.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -46,
+        490,
+        140
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -46,
+        490,
+        140
+       ],
+       "marks": [
+        [
+         "ring",
+         3,
+         -1,
+         184,
+         88
+        ],
+        [
+         "ring",
+         199,
+         -1,
+         184,
+         88
+        ],
+        [
+         "t",
+         436,
+         -24,
+         "?",
+         "k",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -46,
+        490,
+        140
+       ],
+       "marks": [
+        [
+         "path",
+         "M407 0h58a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Read the pattern aloud. Circle the mistake.",
+    "ask": "What comes after flower?",
+    "right": "The second flower in a row",
+    "mistake": "Circles a star: does not read the pattern in order."
+   },
+   "materials": "2 star cards, 3 flower cards"
+  }
+ ]
+}
