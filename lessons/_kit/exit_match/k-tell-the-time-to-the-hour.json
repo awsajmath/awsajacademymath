@@ -11,7 +11,34 @@
     "ask": "What time is it?",
     "right": "7",
     "mistake": "Says 12 o’clock: reads the long hand."
-   }
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "clk",
+       7,
+       0,
+       {
+        "r": 100
+       }
+      ],
+      [
+       "t",
+       "7 o’clock",
+       "b",
+       34
+      ]
+     ]
+    }
+   ]
   }
  }
 }

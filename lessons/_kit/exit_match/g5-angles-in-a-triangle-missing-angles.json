@@ -9,7 +9,7 @@
  ],
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Find d. Write the reason.\", svg=on_line([118], [\"118°\", \"d\"], R=170), work=fr(\"d = \" + DEG + \" because angles on a straight {B} add to 180°.\"), a=\"d = 62°; line\")",
+   "item": "dict(wide=True, prompt=\"Find d. Write the reason.\", svg=on_line([118], [\"118°\", \"d\"], R=170), work=AN(fr(\"d = \" + DEG + \" because angles on a straight {B} add to 180°.\"), \"62\", \"line\"), a=\"d = 62°; line\")",
    "num": {
     "137": "118",
     "43": "62"

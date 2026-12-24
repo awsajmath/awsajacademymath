@@ -9,7 +9,7 @@
  ],
  "new": {
   "exit-1": {
-   "item": "dict(wide=True, prompt=\"Find the answer. Do × before +.\", work=fr(\"3/4 + 3/4 × 4 = {B}\"), a=\"3 3/4\")",
+   "item": "dict(wide=True, prompt=\"Find the answer. Do × before +.\", work=AN(fr(\"3/4 + 3/4 × 4 = {B}\"), \"3 3/4\"), a=\"3 3/4\")",
    "num": {
     "2": "3",
     "3": "4",

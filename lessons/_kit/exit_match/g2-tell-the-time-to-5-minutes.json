@@ -33,7 +33,63 @@
     "right": "Long hand on 4. Short hand between 8 and 9.",
     "mistake": "Puts the long hand on 2: thinks 20 minutes means the number 2."
    },
-   "keep": null
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "clk",
+       12,
+       20,
+       {
+        "a": [
+         0,
+         20
+        ],
+        "lab": "20 minutes past",
+        "r": 100
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "clk",
+       8,
+       20,
+       {
+        "lab": "a little past 8",
+        "r": 100
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "clk",
+        8,
+        20,
+        {
+         "r": 100
+        }
+       ],
+       [
+        "dig",
+        "8:20"
+       ]
+      ]
+     ]
+    }
+   ]
   }
  }
 }

@@ -14,7 +14,64 @@
     "mistake": "Says odd: counts one plate as 6.",
     "say": "Share 10 counters between the 2 plates."
    },
-   "keep": null
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       2,
+       3,
+       {
+        "k": "ring"
+       }
+      ],
+      [
+       "t",
+       "1 here, 1 there",
+       "k",
+       30
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       2,
+       5,
+       {
+        "k": "ring",
+        "lab": "5"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       2,
+       5,
+       {
+        "k": "ring",
+        "lab": "5"
+       }
+      ],
+      [
+       "t",
+       "10 is even",
+       "b",
+       34
+      ]
+     ]
+    }
+   ]
   }
  }
 }

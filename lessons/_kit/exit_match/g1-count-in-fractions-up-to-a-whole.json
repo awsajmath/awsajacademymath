@@ -3,7 +3,7 @@
  "module": "g1_count_in_fractions_up_to_a_whole",
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"Write the fractions.\", svg=fbar_col(5, [1, 2, 3, 4, 5], w=54, h=110, gap=24), work=OLD[\"work\"].replace(\"</p>\", \" &nbsp; \" + OLD[\"work\"].split(\" &nbsp; \")[-1]).replace(\">4<\", \">5<\"), a=\"1 fifth, 2 fifths, 3 fifths, 4 fifths, 5 fifths (5 fifths = 1 whole)\")",
+   "item": "dict(wide=True, prompt=\"Write the fractions.\", svg=fbar_col(5, [1, 2, 3, 4, 5], w=54, h=110, gap=24), work=AN(OLD[\"work\"].replace(\"</p>\", \" &nbsp; \" + OLD[\"work\"].split(\" &nbsp; \")[-1]).replace(\">4<\", \">5<\"), \"1\", \"2\", \"3\", \"4\", \"5\"), a=\"1 fifth, 2 fifths, 3 fifths, 4 fifths, 5 fifths (5 fifths = 1 whole)\")",
    "num": {
     "4": "5"
    },
