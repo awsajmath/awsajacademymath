@@ -303,7 +303,7 @@ async function teachParts(b) {
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-hw-lesson]'); await p.waitForTimeout(800);
   const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb') && !r.querySelector('.ll-none')).map(r => [...r.querySelectorAll('.ll-lb > .awp-t, .ll-lb .ll-gb > *:not(.ll-sup)')].map(e => e.textContent.trim()).join('|')));
   // 19 Dec (mockup 07 B): the shared row in three groups, TEACH · PRACTICE · HELP
-  const ROW = /^Taught\|(PDF\|)?Slides\|(Fluency\|)?Print\|HW( \u00B7 coming)?\|(Extra Practice( \u00B7 coming)?\|)?(Mastery( Practice)?( \u00B7 coming)?\|)?Group\|More resources$/u;   // u flag: the "·" of "HW · coming" (W3 Fixes)
+  const ROW = /^Taught\|(PDF\|)?Slides\|(Fluency\|)?Print\|HW( \u00B7 coming)?\|(Extra( Practice)?( \u00B7 coming)?\|)?(Mastery( Practice)?( \u00B7 coming)?\|)?(Assign\|)?Group\|More resources$/u;   // u flag: the "·" of "HW · coming" (W3 Fixes)
   ok(ROW.test('Taught|PDF|Slides|Print|HW \u00B7 coming|Extra Practice \u00B7 coming|Mastery \u00B7 coming|Group|More resources'), 'the lesson-row pattern reads "HW · coming"');
   ok(L.length > 5 && L.every(x => ROW.test(x)), 'lesson rows: Taught | PDF | Slides | Fluency | Print | HW | Extra Practice | Mastery Practice | Group | More resources (Taught: the class Progress store, progress_store.js) ' + L[0]);
   const hw = await p.evaluate(() => { const a = document.querySelector('#maLessonList a[data-hw-lesson]'); return a ? a.getAttribute('href') : ''; });
