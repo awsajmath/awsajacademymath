@@ -5214,7 +5214,7 @@
      the walk, with the type's own picture; the See it steps say the same words, so they wait behind "More steps" (the long
      version). Steps that belong together share one card. Make it is one card on the first We Do, else it is behind "More
      steps" too. The engine draws each step as before (show, paintPre, paintKnow); shortLook puts the cards on top. */
-  const SHORT = /^(tell-time|pictogram-tally|bar-model-word-problem|powers-of-10|add-sub-one-place|(add|subtract)-2-digit-exchange|add-sub-2-digit-no-exchange|column-subtract|make-10-to-add|tens-ones|place-value-3-4-digit|compare-multi-digit)$/;
+  const SHORT = /^(tell-time|pictogram-tally|bar-model-word-problem|powers-of-10|add-sub-one-place|(add|subtract)-2-digit-exchange|add-sub-2-digit-no-exchange|column-subtract|make-10-to-add|tens-ones|place-value-3-4-digit|compare-multi-digit|times-table-array|money-calculation|count-money|count-sequence|quick-fact|doubles-halves|share-group-divide)$/;
   // a step that goes on the card of the next one / of the one before
   const SH_NEXT = [/^Read (it|the (story|problem)) (two|2) times/, /“to” side\.$/, /^10+ times the size means/, /^Each (X|dot|gate|tally|block|square|circle|star|picture) (is|=|means) /, /^Write the hour, then :/, /^\d+ \S+ show \d+ \S+\.$/, /^(Add|Take away|Subtract|Find the difference|Find what is left)[^=]*: \d[\d,]* [+−] \d[\d,]*( [+−] \d[\d,]*)*\.$/, /^Line up the digits/, /^Build \d[\d,]*\.?$/, /^Draw a number line\. Start at/, /^\d+ is \d+ and \d+\.$/, /^Split \d+ into \d+ and \d+\.$/, /^Start at \d+\.$/, /= \?$/];
   const SH_MAX = 6, SH_BARE = /^\d[\d,]*\.?( \d+ (tens?|ones?|hundreds?)\.)?$/, SH_COUNT = /\d[\d,]*\.?$/;
