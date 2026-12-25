@@ -42,7 +42,7 @@
 #maTop .sb-menu[hidden]{display:none}
 #maTop .sb-menu a{display:flex;align-items:center;gap:8px;width:100%;min-height:48px;padding:0 16px;border-radius:12px;color:var(--ink,#1A1614);text-decoration:none;font-size:17px;font-weight:600;box-sizing:border-box}
 #maTop .sb-menu a:hover{background:var(--bg,#FBF7EF)}#maTop .sb-menu a.sb-pd{border-top:1px solid var(--line,#E5DED1);border-radius:0}
-#maTop .sb-sp{flex:1}
+#maTop .sb-sp{flex:1 1 50px;min-width:50px;height:50px}
 #maTop .sb-ts{display:inline-flex;gap:3px;margin-left:auto;align-items:center}
 #maTop .sb-ts button{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;min-width:52px;min-height:50px;font-weight:700;cursor:pointer;line-height:1;border:1px solid var(--line-2,#D6CDBD);background:var(--paper,#fff);color:var(--ink-2,#3B322A);border-radius:10px;padding:0 10px}
 #maTop .sb-ts button:disabled{opacity:.35;cursor:default}#maTop .sb-ts .sb-rs{min-width:0;border:0;background:transparent;font-size:14px}
@@ -54,7 +54,8 @@
 .ma-crumbs a:hover{color:#1F4E8C}.ma-crumbs a:focus-visible{outline:3px solid #1F4E8C;outline-offset:2px;border-radius:4px}
 .ma-crumbs [aria-current]{font-weight:800}
 @media (max-width:1440px){#maTop{padding-left:16px;padding-right:16px;gap:6px}}
-@media (max-width:1420px){#maTop .sb-brand{display:none}#maTop [data-nav=track]>svg,#maTop [data-nav=assess]>svg,#maTop [data-nav=fluency]>svg{display:none}}
+@media (max-width:1580px){#maTop .sb-brand{display:none}#maTop [data-nav=track]>svg,#maTop [data-nav=assess]>svg,#maTop [data-nav=fluency]>svg{display:none}}
+@media (max-width:1340px){#maTop .sb-b{padding:0 8px}}
 @media (max-width:700px){#maTop .ma-toppw{flex:1 1 100%;order:5}#maTop .ma-toppw button{font-size:14px;padding:0 6px}}`;
 
   function mount(o) {
@@ -98,6 +99,8 @@
     document.addEventListener('pointerdown', e => { if (!menu.hidden && !bar.querySelector('.sb-more').contains(e.target)) close(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { close(); mb.focus(); } });
     // A- / A+ : the site's text size (index.html TextSize: localStorage awsaj_textzoom, the page zoomed)
+    // the search box fills the free room (Tim, 25 Dec: "Yes, on every page"): home/search.js
+    { const sp = bar.querySelector('.sb-sp'), put = () => window.AwsajSearch && window.AwsajSearch.mount(sp); if (window.AwsajSearch) put(); else { const sc = document.createElement('script'); sc.src = root + 'home/search.js'; sc.onload = put; document.head.appendChild(sc); } }
     const ts = bar.querySelector('.sb-ts');
     const draw = () => {
       let z = parseFloat(get('awsaj_textzoom', '1')); if (STEPS.indexOf(z) < 0) z = 1; const i = STEPS.indexOf(z);
