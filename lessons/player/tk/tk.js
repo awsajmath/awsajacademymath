@@ -1117,7 +1117,45 @@
     }
     // the words up to the end of the line that asks: what comes after it would say more than the question
     let h = t.html; const i = h.indexOf('data-slot'), e = h.indexOf('<br>', i); if (e > 0) h = h.slice(0, e);
+    h = hideSaid(h, t.slots, String(inPart(ctx.part, probInfo).text || ''));
     return (M[k] = h.replace(/<span data-slot="\d+"><\/span>/g, '<b class="dm-q">?</b>'));
+  }
+  /* The question must not say its own answer (audit 06-R2: "3 of the 4 equal parts are shaded: ?", "3 + 2 = 5. 3/7 + 2/7 = ?").
+     taskOf keeps a number the class has met before; here it is a ? too where the words use it as the answer: a sum's result, the
+     parts counted, the last number of a skip count, the jumps counted. A number in a sum (6 − 0 = ?) stays, and so does
+     "The last number is 5. There are ?": to say how many after a count is the thing to learn in Pre-K. */
+  const FRW = '(?:hal(?:f|ves)|thirds?|fourths?|quarters?|fifths?|sixths?|sevenths?|eighths?|ninths?|tenths?|elevenths?|twelfths?|[a-z]+teenths?|[a-z]+tieths?|hundredths?)';
+  const SAID_AFTER = new RegExp('^ (?:(?:more )?jumps?\\b|of (?:the )?[\\d▢]+ (?:equal parts|cubes|is\\b|are shaded))'), SAID_FR = new RegExp('^ ' + FRW + '\\b');
+  function hideSaid(html, slots, prob) {
+    // "12 is greater than 6: 12 ? 6": the word is the sign
+    if (slots.some(s => s.opts && s.opts.includes('<'))) html = html.replace(/([\d.,]*\d) is (greater|less|more) than ([\d.,]*\d)(?=(?:<[^>]*>)*[:.] (?:<[^>]*>|So |\s)*\1(?:<[^>]*>|\s)*<span data-slot="\d+"><\/span>(?:<[^>]*>|\s)*\3(?![\d]|[.,]\d))/g, '$1 is <b class="dm-q">?</b> than $3');
+    const V = new Set(slots.filter(s => !s.opts && !s.say).map(s => s.a)); if (!V.size) return html;
+    const el = document.createElement('div'); el.innerHTML = html;
+    const parts = []; let full = '';
+    const walk = n => n.childNodes.forEach(c => {
+      if (c.nodeType === 3) { const x = c.textContent.replace(/\s/g, ' '); parts.push([c, full.length]); full += x; } else if (c.nodeType !== 1) return;
+      else if (c.matches('[data-slot]')) full += '▢'; else if (c.matches('.fr')) full += c.querySelector('[data-slot]') ? '▢' : '¤'; else walk(c);
+    });
+    walk(el);
+    const first = full.indexOf('▢'), given = new Set(prob.match(NUMT) || []), hasFr = !!el.querySelector('.fr [data-slot]') || new RegExp('▢ ' + FRW).test(full);
+    const says = (m, i) => {
+      const was = full.slice(0, i), then = full.slice(i + m.length);
+      if (/[+−×÷/]\s*$/.test(was) || /^(?:\/| ?(?:[a-z]+ ?)?[+−×÷=])/i.test(then)) return false;           // a number in the sum, or a part of 1/9
+      const eq = was.match(/([^.:;=]*)=\s*(?:QR )?$/); if (eq) return !eq[1].includes('▢');              // the result (5 × ? = 50 keeps its 50)
+      if (SAID_AFTER.test(then)) return true;
+      if (hasFr && (/(?:^|[ :])[\d▢]+ of (?:the )?$/.test(was) && /^ (?:equal parts|are shaded)/.test(then) || /\bparts? of $/.test(was) || /^ parts? of [\d▢]/.test(then))) return true;
+      if (hasFr && SAID_FR.test(then) && !/take away $/i.test(was)) return true;
+      if (/\b(?:ends|meet) at $/.test(was)) return !was.includes('▢');
+      const L = was.match(/(\d+), (\d+), $/); if (L && !/^(?:,| …| or\b)/.test(then) && !/factor|greatest/i.test(full)) { const d = L[2] - L[1]; return d > 1 && +m.replace(/,/g, '') - L[2] === d; }
+      const J = was.match(/(\d+), (\d+) … $/); if (J) { const d = J[2] - J[1]; return d > 1 && !((+m.replace(/,/g, '') - J[2]) % d); }      // 9, 18, 27 … 90
+      return i > first && !given.has(m);
+    };
+    parts.forEach(([c, at]) => {
+      const x = c.textContent; let out = '', last = 0;
+      x.replace(NUMT, (m, i) => { if (V.has(m) && says(m, at + i)) { out += esc(x.slice(last, i)) + '<b class="dm-q">?</b>'; last = i + m.length; } return m; });
+      if (last) { const s = document.createElement('span'); s.innerHTML = out + esc(x.slice(last)); c.replaceWith(...s.childNodes); }
+    });
+    return el.innerHTML;
   }
   const endOf = say => { const i = String(say).search(/<span class="dm-(?:whyl|echo)">/); return i < 0 || askOff() ? [say, ''] : [say.slice(0, i), say.slice(i)]; };
   function clearPh(st) { st.ask = st.wait = st.why = false; clearTimeout(st.wt); }
@@ -1306,6 +1344,12 @@
   const guided = ctx => !!(ctx.dplan && !ctx.dplan.sheetOwn && !ownTry(ctx.def, ctx.dplan) && !ctx.free && !LS.get(K_PREF + 'free', 0));
   const CHOICE = [[/^(true|false)$/i, ['True', 'False']], [/^(yes|no)$/i, ['Yes', 'No']], [/^[<>=]$/, ['<', '=', '>']], [/^(agree|disagree)$/i, ['Agree', 'Disagree']], [/^(odd|even)$/i, ['odd', 'even']],
     [/^(more|less)$/i, ['more', 'less']], [/^(greater|smaller)$/i, ['greater', 'smaller']], [/^(longer|shorter)$/i, ['longer', 'shorter']], [/^(heavier|lighter)$/i, ['heavier', 'lighter']]];
+  function signSlot(a, w, seen, box) {
+    if (!/^[^<>=+−×÷]*\d[^<>=+−×÷]*[<>][^<>=+−×÷]*\d[^<>=+−×÷]*$/.test(w) || a.querySelector('.fr') || (w.match(NUMT) || []).some(m => !seen.has(m))) return false;
+    const T = []; (function walk(n) { n.childNodes.forEach(c => c.nodeType === 3 ? T.push(c) : walk(c)); })(a);
+    const c = T.find(x => /[<>]/.test(x.textContent)), g = c && c.textContent.match(/[<>]/), s = document.createElement('span'); if (!g) return false;
+    s.innerHTML = esc(c.textContent.slice(0, g.index)) + box(g[0], { opts: ['<', '=', '>'], own: 1 }) + esc(c.textContent.slice(g.index + 1)); c.replaceWith(...s.childNodes); return true;
+  }
   // a step's task: its words with the numbers it works out as boxes. { html, slots: [{ a, opts, say, v }], move, ... }; no slots and no move: read it
   function taskOf(ctx, k, plain0) {      // plain0: Show me's question, from the step's own words
     const p = ctx.dplan, st = p.steps[k], last = k === p.steps.length - 1, slots = [];
@@ -1326,6 +1370,8 @@
     if (A.length) {
       A.forEach(a => {
         const w = a.textContent.trim();
+        // Show me: "7 < 10" with both numbers given asks for the sign, not for the numbers
+        if (plain0 && signSlot(a, w, seen, box)) return;
         if (/\d/.test(w)) return fill(a, (m, fr) => slots.length < 6 || slots.some(s => s.a === m && !s.own) ? box(m, fr ? { own: 1 } : null) : m);
         const c = CHOICE.find(x => x[0].test(w)); if (slots.length >= 6) return;
         a.innerHTML = c ? box(c[1].find(o => o.toLowerCase() === w.toLowerCase()), { opts: c[1], own: 1 }) : box(w, { say: 1, own: 1 });
