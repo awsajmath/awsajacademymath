@@ -1,0 +1,198 @@
+{
+ "id": "G3_Multiply_and_divide_by_9",
+ "module": "g3_multiply_and_divide_by_9",
+ "more": true,
+ "h": [
+  0.2,
+  0.2,
+  0.6
+ ],
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"There are 9 chairs in a row. How many chairs are in 3 rows?\", svg=None, stars=1, work=fr(\"3 × 9 = {B}\"), calc=False, a=\"27\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 10, &quot;split&quot;: 9, &quot;showTotal&quot;: true, &quot;label&quot;: &quot;Array: 3 rows of 10, take 1 from each&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find chairs in 3 rows.</p><h4>Teaching point</h4><p>3 rows of 9: 3 × 10 = 30, take away 3: 27.</p><h4>How to do it</h4><ol><li>3 rows. 9 chairs in each row.</li><li>3 × 10 = 30.</li><li>Take away 1 for each row: 30 − 3 = 27.</li></ol><h4>ELL access</h4><p>Students say: “9 is *1 less* than 10. | 3 × 10 = [30]. / [30] − 3 = [27]. / 3 × 9 = [27] chairs.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 3 × 10 = 30 is written. Student takes away 3.</p><h4>Watch for</h4><p>Writing 12 (3 + 9). Response: “3 groups of 9.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 10, &quot;split&quot;: 9, &quot;showTotal&quot;: true, &quot;label&quot;: &quot;Array: 3 rows of 10, take 1 from each&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 3 cube sticks of 9, 1 for each row.</li><li>Count in 9s: 9, 18, 27.</li></ol><h5>Visual</h5><ol><li>Draw 3 rows of 10 dots.</li><li>Cross out 1 dot in each row.</li><li>Count what is left.</li></ol><h5>Teacher words</h5><p>“3 rows of 9 chairs is 3 × 9.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 10, &quot;split&quot;: 9, &quot;showTotal&quot;: true, &quot;label&quot;: &quot;Array: 3 rows of 10, take 1 from each&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 9}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 9}]\"></div>",
+   "steps": {
+    "goal": "We find: how many chairs are in 3 rows?",
+    "steps": [
+     "9 chairs in each row. There are 3 rows.",
+     "3 rows of 9: 3 × 9.",
+     "9 is 1 less than 10. 3 × 10 = 30.",
+     "Take 1 from each row: 30 − 3 = 27.",
+     "So there are 27 chairs in 3 rows."
+    ],
+    "why": "3 × 10 = 30, and 1 less for each of 3 rows is 27.",
+    "say": [
+     "3 rows of 9.",
+     "3 × 10 = 30.",
+     "30 − 3 = 27."
+    ],
+    "answer": "There are 27 chairs in 3 rows.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 3 rows of 10 cubes. How many cubes?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 10,
+        "as": "cube",
+        "top": "10 in each row"
+       }
+      ],
+      [
+       "Each row needs only 9. Take 1 cube from each row.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 10,
+        "as": "cube",
+        "cuts": [
+         9
+        ]
+       }
+      ],
+      [
+       "Count what is left: 9, 18 ... How many chairs?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 9,
+        "as": "cube",
+        "top": "9 in each row"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 3 rows of 10 dots. That is easy to count.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 10,
+        "top": "10 in each row"
+       }
+      ],
+      [
+       "Take 1 dot from each row. How many do we take away?",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 10,
+        "cuts": [
+         9
+        ]
+       }
+      ],
+      [
+       "So how many are left?",
+       [
+        {
+         "k": "arr",
+         "r": 3,
+         "c": 9,
+         "top": "9 in each row"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "30 − 3 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 9,
+       "top": "9 chairs in each row"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 9,
+       "top": "3 × 9"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 10,
+       "top": "3 × 10 = 30"
+      },
+      [
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 10,
+        "cuts": [
+         9
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "30 − 3 = 27"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 9,
+        "top": "27 chairs"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "3 × 9 = 27"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "There are 3 rows with 9 chairs in each. How many chairs?",
+    "ask": "What is 3 × 10? How many do we take away?",
+    "right": "27",
+    "mistake": "Adds 3 + 9 and writes 12."
+   },
+   "materials": "27 linking cubes"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(prompt=\"There are 54 pens. 9 pens are in each box. How many boxes?\", svg=None, stars=2, work=fr(\"54 ÷ 9 = {B}\"), calc=False, a=\"6\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 54, &quot;each&quot;: 9, &quot;groups&quot;: &quot;?&quot;, &quot;answer&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we group into 9s.</p><h4>Teaching point</h4><p>Boxes of 9: how many 9s in 54? 6 × 9 = 54, so 6 boxes.</p><h4>How to do it</h4><ol><li>54 pens in all. 9 in each box.</li><li>Think: ___ × 9 = 54.</li><li>6 × 9 = 54, so 54 ÷ 9 = 6.</li></ol><h4>ELL access</h4><p>Students say: “I make *groups* of 9. / How many 9s make 54? | [6] × 9 = 54, / so 54 ÷ 9 = [6]. / There are [6] boxes.”</p><h4>Tier 2-3 access</h4><p>Smaller: 18 pens in boxes of 9 first (2 boxes). Then 54.</p><h4>Watch for</h4><p>Writing 45 (54 − 9). Response: “How many boxes, not how many pens are left?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 54, &quot;each&quot;: 9, &quot;groups&quot;: &quot;?&quot;, &quot;answer&quot;: 6}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a printed array of 54 dots in rows of 9.</li><li>Each row is 1 box of 9.</li><li>Count the boxes.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 54 split into parts of 9.</li><li>Count the parts.</li></ol><h5>Teacher words</h5><p>“We group 54 pens into 9s. 6 × 9 = 54, so 6 boxes.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 54, &quot;each&quot;: 9, &quot;groups&quot;: &quot;?&quot;, &quot;answer&quot;: 6}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 9, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 9}]\"></div>",
+   "steps": {
+    "goal": "We find: how many boxes?",
+    "steps": [
+     "54 pens. 9 in each box.",
+     "Make groups of 9: 54 ÷ 9.",
+     "Count up in 9s: 9, 18, 27, 36, 45, 54.",
+     "That is 6 groups.",
+     "So there are 6 boxes."
+    ],
+    "why": "6 × 9 = 54, so 54 pens fill 6 boxes of 9.",
+    "say": [
+     "54 pens, 9 in each box.",
+     "Count up in 9s to 54.",
+     "That is 6 boxes."
+    ],
+    "answer": "There are 6 boxes."
+   },
+   "g3": {
+    "say": "There are 54 pens, 9 in each box. How many boxes?",
+    "ask": "How many 9s make 54?",
+    "right": "6",
+    "mistake": "Takes away 9 and writes 45."
+   },
+   "materials": "54 counters"
+  }
+ ]
+}

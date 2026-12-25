@@ -1,0 +1,184 @@
+{
+ "id": "PK_Use_3_D_shapes_for_tasks",
+ "module": "pk_use_3_d_shapes_for_tasks",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the best shape for the bottom of a tower.\", svg=row_fit([sh(\"cone\", \"green\", 130), sh(\"cube\", \"blue\", 130), sh(\"sphere\", \"red\", 130)], cw=110, ch=110, gap=30), stars=1, a=\"the cube (it has a flat top and a flat bottom)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;, &quot;cube&quot;, &quot;sphere&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we choose the bottom of a tower.</p><h4>Teaching point</h4><p>The bottom needs a flat top and a flat bottom. A cube has flat faces, so it stays still.</p><h4>How to do it</h4><ol><li>Look at each shape.</li><li>Which one has a flat top and a flat bottom?</li><li>Circle the cube.</li></ol><h4>ELL access</h4><p>Students say: “A cube has / *flat faces*. | I circle / the [cube].”</p><h4>Tier 2-3 access</h4><p>Act it out: put a real block on each shape. Ask, does it stay?</p><h4>Watch for</h4><p>Circling the cone. Response: “Can a block sit on the point?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;, &quot;cube&quot;, &quot;sphere&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a cone, a cube and a ball on the table.</li><li>Try to put a block on top of each one.</li><li>Which one works?</li></ol><h5>Visual</h5><ol><li>Point to the top of each shape.</li><li>Find the flat top. Circle the cube.</li></ol><h5>Teacher words</h5><p>“A cube has a flat top and a flat bottom, so it holds the tower.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;, &quot;cube&quot;, &quot;sphere&quot;]}, {&quot;k&quot;: &quot;venn&quot;, &quot;rules&quot;: [&quot;rolls&quot;, &quot;stacks&quot;], &quot;items&quot;: [&quot;cone&quot;, &quot;cube&quot;, &quot;sphere&quot;], &quot;type&quot;: &quot;venn&quot;}, {&quot;k&quot;: &quot;shapehunt&quot;, &quot;mode&quot;: &quot;3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;cone&quot;, &quot;sphere&quot;], &quot;objects&quot;: [&quot;dice&quot;, &quot;party hat&quot;, &quot;ball&quot;], &quot;ask&quot;: &quot;cube&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: the best shape for the bottom of a tower.",
+    "steps": [
+     "Look at the 3 shapes.",
+     "A block goes on top. Which top is flat?",
+     "So the cube is best. Circle it."
+    ],
+    "why": "A cube has flat faces. It stays still and blocks sit on it.",
+    "say": [
+     "A cube has flat faces.",
+     "It is best for the bottom."
+    ],
+    "answer": "The cube is best for the bottom. It has a flat top and a flat bottom.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        -10,
+        418,
+        138
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        -10,
+        418,
+        138
+       ],
+       "marks": [
+        [
+         "oval",
+         46,
+         1,
+         26,
+         26,
+         "r"
+        ],
+        [
+         "path",
+         "M155 33L187 14L242 26L209 46Z",
+         "g"
+        ],
+        [
+         "oval",
+         316,
+         1,
+         46,
+         26,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        -10,
+        418,
+        138
+       ],
+       "marks": [
+        [
+         "path",
+         "M161 5h76a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "We want to build a tower. Which shape goes at the bottom?",
+    "ask": "Which shape has a flat top?",
+    "right": "The cube",
+    "mistake": "Circles the cone: its bottom is flat but its top is a point."
+   },
+   "materials": "1 cone, 1 cube, 1 ball, 1 block"
+  },
+  {
+   "for": "wedo-1",
+   "k": 1,
+   "item": "dict(prompt=\"Circle the shape that does not stack.\", svg=row_fit([sh(\"cube\", \"yellow\", 130), sh(\"cuboid\", \"blue\", 130), sh(\"sphere\", \"red\", 130)], cw=110, ch=110, gap=30), stars=2, a=\"the sphere (it is curved all over, so it rolls)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;cuboid&quot;, &quot;sphere&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find the shape that does not stack.</p><h4>Teaching point</h4><p>Flat faces stack. A sphere is curved all over, so it rolls away.</p><h4>How to do it</h4><ol><li>Look at each shape.</li><li>Find the one with no flat faces.</li><li>Circle the sphere.</li></ol><h4>ELL access</h4><p>Students say: “A shape with / no *flat faces* / does not stack. | I circle / the [sphere].”</p><h4>Tier 2-3 access</h4><p>Act it out: try to stack 2 balls, then 2 blocks. Ask, which does not stack?</p><h4>Watch for</h4><p>Circling a shape that stacks. Response: “Does not stack. Which one rolls away?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;cuboid&quot;, &quot;sphere&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Try to stack 2 cubes. Try to stack 2 boxes.</li><li>Try to stack 2 balls. What happens?</li></ol><h5>Visual</h5><ol><li>Point to the flat faces.</li><li>Circle the shape with no flat faces.</li></ol><h5>Teacher words</h5><p>“A sphere has no flat faces, so it does not stack.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;cuboid&quot;, &quot;sphere&quot;]}, {&quot;k&quot;: &quot;venn&quot;, &quot;rules&quot;: [&quot;rolls&quot;, &quot;stacks&quot;], &quot;items&quot;: [&quot;cube&quot;, &quot;cuboid&quot;, &quot;sphere&quot;], &quot;type&quot;: &quot;venn&quot;}, {&quot;k&quot;: &quot;shapehunt&quot;, &quot;mode&quot;: &quot;3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;sphere&quot;], &quot;objects&quot;: [&quot;ball&quot;, &quot;dice&quot;], &quot;ask&quot;: &quot;sphere&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: the shape that does not stack.",
+    "steps": [
+     "Look at the 3 shapes.",
+     "Flat faces stack. Which has no flat faces?",
+     "So the sphere does not stack. Circle it."
+    ],
+    "why": "A sphere is curved all over, so it rolls away.",
+    "say": [
+     "A sphere rolls.",
+     "It does not stack."
+    ],
+    "answer": "The sphere does not stack. It rolls away.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        -10,
+        418,
+        138
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        -10,
+        418,
+        138
+       ],
+       "marks": [
+        [
+         "path",
+         "M16 34L69 47L69 104L16 91Z",
+         "r"
+        ],
+        [
+         "path",
+         "M154 42L224 56L224 90L154 76Z",
+         "r"
+        ],
+        [
+         "t",
+         339,
+         60,
+         "?",
+         "k",
+         40
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        -10,
+        418,
+        138
+       ],
+       "marks": [
+        [
+         "path",
+         "M301 5h76a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Which shape does not stack?",
+    "ask": "Which shape has no flat faces?",
+    "right": "The sphere",
+    "mistake": "Circles a shape that stacks: misses the word not."
+   },
+   "materials": "2 cubes, 2 small boxes, 2 balls"
+  }
+ ]
+}

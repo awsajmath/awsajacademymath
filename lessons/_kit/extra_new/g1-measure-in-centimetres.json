@@ -1,0 +1,544 @@
+{
+ "id": "G1_Measure_in_centimetres",
+ "module": "g1_measure_in_centimetres",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"How many cubes long is the glue stick?\", svg=hm(\"glue\", 9, ask=\"len\"), stars=1, wide=True, a=\"9 cubes\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;glue stick&quot;, &quot;len&quot;: 9, &quot;color&quot;: &quot;yellow&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we measure a glue stick.</p><h4>Teaching point</h4><p>Line up the first cube, then count each cube. 9 cubes fit under the glue stick.</p><h4>How to do it</h4><ol><li>Check: the first cube lines up with the start.</li><li>Touch each cube once and count: 9.</li><li>Write 9.</li></ol><h4>ELL access</h4><p>Students say: “The first cube / is at the *start*. / Count each cube once. | The glue stick is / [9] cubes long.”</p><h4>Tier 2-3 access</h4><p>Smaller: measure a strip 3 cubes long first. Then the glue stick.</p><h4>Watch for</h4><p>Writing 8 or 10. Response: “Touch each cube once. Say the numbers.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;glue stick&quot;, &quot;len&quot;: 9, &quot;color&quot;: &quot;yellow&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a cube train as long as the glue stick in the picture.</li><li>Check that both ends line up.</li><li>Count the cubes.</li></ol><h5>Visual</h5><ol><li>Put a finger on the first cube.</li><li>Touch each cube once to the end.</li></ol><h5>Teacher words</h5><p>“The cubes are the same size and they touch. 9 cubes fit, so it is 9 cubes long.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;glue stick&quot;, &quot;len&quot;: 9, &quot;color&quot;: &quot;yellow&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}, {&quot;k&quot;: &quot;numrods&quot;, &quot;rods&quot;: [9]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 1, &quot;&quot;], [1, 2, &quot;&quot;], [2, 3, &quot;&quot;], [3, 4, &quot;&quot;], [4, 5, &quot;&quot;], [5, 6, &quot;&quot;], [6, 7, &quot;&quot;], [7, 8, &quot;&quot;], [8, 9, &quot;&quot;]]}]\"></div>",
+   "steps": {
+    "goal": "We find: how many cubes long the glue stick is.",
+    "steps": [
+     "The cubes start at one end of the glue stick. There are no gaps.",
+     "Touch each cube under the glue stick once and count.",
+     "So there are 9 cubes. The glue stick is 9 cubes long."
+    ],
+    "why": "The cubes are all the same size with no gaps. The count is the length.",
+    "say": [
+     "Start at one end.",
+     "No gaps.",
+     "It is 9 cubes long."
+    ],
+    "answer": "The glue stick is 9 cubes long."
+   },
+   "g3": {
+    "say": "How many cubes long is the glue stick? Count the cubes.",
+    "ask": "Where does the first cube start?",
+    "right": "9 cubes",
+    "mistake": "Counts a cube two times or misses one."
+   },
+   "materials": "9 linking cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 1,
+   "item": "dict(prompt=\"Draw a line 3 cubes long. Start at the dot.\", svg=draw_on(10), stars=2, wide=True, a=\"A straight line from the dot along 3 cubes.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;line&quot;, &quot;len&quot;: 3, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we draw a line 3 cubes long.</p><h4>Teaching point</h4><p>Start at the dot. Stop at the end of cube 3.</p><h4>How to do it</h4><ol><li>Put your pencil on the dot.</li><li>Draw along the cubes.</li><li>Stop after cube 3.</li></ol><h4>ELL access</h4><p>Students say: “I start / at the *dot*. / I stop after cube 3. | My line is / [3] cubes long.”</p><h4>Tier 2-3 access</h4><p>Partly done: a small mark shows the end of cube 3. Student draws from the dot to the mark.</p><h4>Watch for</h4><p>Stopping after 2 or 4 cubes. Response: “Count the cubes under your line.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;line&quot;, &quot;len&quot;: 3, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a row of 10 cubes on the table.</li><li>Put the pencil at the start of the first cube.</li><li>Draw along the cubes. Stop after cube 3.</li></ol><h5>Visual</h5><ol><li>Point to cube 3 in the picture.</li><li>Draw from the dot to the end of cube 3.</li></ol><h5>Teacher words</h5><p>“Start at the dot and stop after 3 cubes, so the line is 3 cubes long.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;line&quot;, &quot;len&quot;: 3, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}, {&quot;k&quot;: &quot;numrods&quot;, &quot;rods&quot;: [3]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 1, &quot;&quot;], [1, 2, &quot;&quot;], [2, 3, &quot;&quot;]]}]\"></div>",
+   "steps": {
+    "goal": "We find: where to stop for a line 3 cubes long.",
+    "steps": [
+     "Start at the dot.",
+     "Count 3 cubes along the row.",
+     "Find the end of cube 3.",
+     "So draw a straight line from the dot to the end of cube 3."
+    ],
+    "why": "The line starts with the first cube and stops with the last cube.",
+    "say": [
+     "Start at the dot.",
+     "Count 3 cubes.",
+     "Stop after cube 3."
+    ],
+    "answer": "A straight line from the dot along 3 cubes.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 3 cubes. Put them in a row.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         556,
+         122
+        ],
+        "marks": [
+         [
+          "fill",
+          14,
+          6,
+          524,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          18,
+          34,
+          16,
+          30,
+          "w"
+         ],
+         [
+          "fill",
+          177.5,
+          64,
+          364,
+          56,
+          "w"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a paper strip on top. Start at the first cube.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         556,
+         122
+        ],
+        "marks": [
+         [
+          "fill",
+          14,
+          6,
+          524,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          18,
+          34,
+          16,
+          30,
+          "w"
+         ],
+         [
+          "fill",
+          177.5,
+          64,
+          364,
+          56,
+          "w"
+         ],
+         [
+          "fill",
+          26,
+          22,
+          260,
+          18,
+          "y"
+         ],
+         [
+          "path",
+          "M26 22H286V40H26Z",
+          "n"
+         ]
+        ]
+       }
+      ],
+      [
+       "Mark the strip at the end of cube 3.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         556,
+         122
+        ],
+        "marks": [
+         [
+          "fill",
+          14,
+          6,
+          524,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          18,
+          34,
+          16,
+          30,
+          "w"
+         ],
+         [
+          "fill",
+          177.5,
+          64,
+          364,
+          56,
+          "w"
+         ],
+         [
+          "fill",
+          26,
+          22,
+          260,
+          18,
+          "y"
+         ],
+         [
+          "path",
+          "M26 22H286V40H26Z",
+          "n"
+         ],
+         [
+          "line",
+          176,
+          12,
+          176,
+          116,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Cut on the mark. Now the strip is 3 cubes long.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         556,
+         122
+        ],
+        "marks": [
+         [
+          "fill",
+          14,
+          6,
+          524,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          18,
+          34,
+          16,
+          30,
+          "w"
+         ],
+         [
+          "fill",
+          177.5,
+          64,
+          364,
+          56,
+          "w"
+         ],
+         [
+          "fill",
+          26,
+          22,
+          150,
+          18,
+          "y"
+         ],
+         [
+          "path",
+          "M26 22H176V40H26Z",
+          "n"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Put your pencil on the blue dot.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         556,
+         122
+        ],
+        "marks": [
+         [
+          "ring",
+          12,
+          19,
+          28,
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "We need 3 cubes. Count: 1, 2 ... Where do you stop?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         556,
+         122
+        ],
+        "marks": [
+         [
+          "t",
+          51,
+          91,
+          "1",
+          "n",
+          26
+         ],
+         [
+          "t",
+          101,
+          91,
+          "2",
+          "n",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Stop at the end of cube 3.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         556,
+         122
+        ],
+        "marks": [
+         [
+          "t",
+          51,
+          91,
+          "1",
+          "n",
+          26
+         ],
+         [
+          "t",
+          101,
+          91,
+          "2",
+          "n",
+          26
+         ],
+         [
+          "t",
+          151,
+          91,
+          "3",
+          "n",
+          26
+         ],
+         [
+          "line",
+          176,
+          12,
+          176,
+          116,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw a straight line from the dot to the red mark.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         556,
+         122
+        ],
+        "marks": [
+         [
+          "line",
+          176,
+          12,
+          176,
+          116,
+          "r"
+         ],
+         [
+          "arrow",
+          26,
+          33,
+          96,
+          33,
+          "b"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        556,
+        122
+       ],
+       "marks": [
+        [
+         "ring",
+         12,
+         19,
+         28,
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        556,
+        122
+       ],
+       "marks": [
+        [
+         "t",
+         51,
+         91,
+         "1",
+         "n",
+         26
+        ],
+        [
+         "t",
+         101,
+         91,
+         "2",
+         "n",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        556,
+        122
+       ],
+       "marks": [
+        [
+         "t",
+         51,
+         91,
+         "1",
+         "n",
+         26
+        ],
+        [
+         "t",
+         101,
+         91,
+         "2",
+         "n",
+         26
+        ],
+        [
+         "t",
+         151,
+         91,
+         "3",
+         "n",
+         26
+        ],
+        [
+         "line",
+         176,
+         12,
+         176,
+         116,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        556,
+        122
+       ],
+       "marks": [
+        [
+         "line",
+         176,
+         12,
+         176,
+         116,
+         "r"
+        ],
+        [
+         "line",
+         26,
+         33,
+         176,
+         33,
+         "b"
+        ],
+        [
+         "dot",
+         26,
+         33,
+         "b"
+        ],
+        [
+         "t",
+         51,
+         91,
+         "1",
+         "n",
+         26
+        ],
+        [
+         "t",
+         101,
+         91,
+         "2",
+         "n",
+         26
+        ],
+        [
+         "t",
+         151,
+         91,
+         "3",
+         "n",
+         26
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Draw a line 3 cubes long. Start at the dot.",
+    "ask": "Where does your line stop?",
+    "right": "A straight line from the dot to the end of cube 3",
+    "mistake": "Stops after 2 or 4 cubes."
+   },
+   "materials": "10 linking cubes, 1 pencil"
+  }
+ ]
+}

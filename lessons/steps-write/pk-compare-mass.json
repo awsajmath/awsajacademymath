@@ -426,5 +426,37 @@
    ]
   },
   "note": "Any heavy thing drawn on the low side is right."
+ },
+ "youdo-4": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look at the leaf and the brick.",
+   "Look at the balance. Which side is down?",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Look at the balance.",
+   "The brick side is down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier than the leaf.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-4.3, 0, 338.6, 187]}, {"k": "own", "crop": [-4.3, 0, 338.6, 187], "marks": [["oval", 0, 97, 136, 26], ["oval", 194, 137, 136, 26]]}, {"k": "own", "crop": [-4.3, 0, 338.6, 187], "marks": [["path", "M224 100h76a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: which one is lighter.",
+  "steps": [
+   "Look at the flower and the melon.",
+   "Look at the balance. Which side is up?",
+   "So the flower is lighter. Circle it."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "Look at the balance.",
+   "The flower side is up.",
+   "The flower is lighter."
+  ],
+  "answer": "The flower is lighter than the melon.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-4.3, 0, 338.6, 187]}, {"k": "own", "crop": [-4.3, 0, 338.6, 187], "marks": [["oval", 0, 97, 136, 26], ["oval", 194, 137, 136, 26]]}, {"k": "own", "crop": [-4.3, 0, 338.6, 187], "marks": [["path", "M34 26h68a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}]}
  }
 }
