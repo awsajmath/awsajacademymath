@@ -6,6 +6,7 @@ html.cu-on #stage section.cu-n1 .badge::after{content:var(--cun);font-size:var(-
 /* the lesson parts row */
 #partbar .pb-cu{font:600 12px/1.1 Archivo,Lexend,sans-serif;color:#3B322A;white-space:nowrap}
 #partbar .pb-full{display:inline-flex;align-items:center;text-decoration:none}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp.g-cu .pb-part.here{padding-bottom:0!important}
 /* Did the group pass? */
 #cuEnd{position:fixed;inset:0;z-index:2400;display:flex;padding:14px;box-sizing:border-box;background:rgba(26,22,20,.55);font-family:Archivo,Lexend,sans-serif;color:#1A1614;overflow:auto}
 #cuEnd[hidden]{display:none}
