@@ -1,0 +1,3 @@
+# papers where the new problem gets a page of its own (the PDF printer stacks the choice boxes of a neighbour, so its row may not get shorter)
+k-recognise-numbers-as-words/extra.html
+g1-count-in-2s-5s-and-10s/extra.html

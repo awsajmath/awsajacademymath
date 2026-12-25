@@ -1874,8 +1874,8 @@
    "slide": 16,
    "p": "The token faces up. Write 2 different routes to the house.",
    "lines": [
-    "{Move 2 squares. Turn right. Move 2 squares.}",
-    "{Turn right. Move 2 squares. Turn left. Move 2 squares.}"
+    "Move {2} squares. Turn {right}. Move {2} squares.",
+    "Turn {right}. Move {2} squares. Turn {left}. Move {2} squares."
    ],
    "draw": {
     "pic": "A grid 5 squares long and 4 squares tall. A token with an arrow that points up is in the bottom left square. A house is 2 squares up and 2 squares to the right of the token. Finished: 2 routes from the token to the house: up 2 then right 2, and right 2 then up 2."

@@ -134,7 +134,7 @@ def main():
         was = {tuple(j[:2]): open(os.path.join(LES, j[0], j[1]), encoding='utf-8').read() for j in jobs}
         for j in jobs: os.makedirs(os.path.dirname(keep(j)), exist_ok=True); open(keep(j), 'w', encoding='utf-8').write(was[tuple(j[:2])])
         for j in jobs: place(j)
-        over = {tuple(j[:3]) for j in jobs} if own else lines(jobs); over |= set() if own else balance(jobs); over |= {tuple(j[:3]) for j in jobs if squeezed(j, was[tuple(j[:2])])}; again = [j for j in jobs if tuple(j[:3]) in over ]
+        over = {tuple(j[:3]) for j in jobs} if own else lines(jobs); over |= set() if own else balance(jobs); OWN = open(os.path.join(HERE, 'own_page.txt'), encoding='utf-8').read().split('\n'); over |= {tuple(j[:3]) for j in jobs if f'{j[0]}/{j[1]}' in OWN}; over |= {tuple(j[:3]) for j in jobs if squeezed(j, was[tuple(j[:2])])}; again = [j for j in jobs if tuple(j[:3]) in over ]
         for j in again:
             p = os.path.join(LES, j[0], j[1]); x = was[tuple(j[:2])]
             open(p, 'w', encoding='utf-8').write(own_page(x, j[2], j[1]))

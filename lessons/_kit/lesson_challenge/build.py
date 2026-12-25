@@ -18,6 +18,7 @@ for p in (B, HERE):
     if p not in sys.path: sys.path.append(p)          # at the end: mastery/ and challenge/ have files of the same names
 
 APPLIED = os.path.join(HERE, 'applied.json')
+SIGNS = ('+', '−', '×', '÷', '<', '>', '=')
 READY = os.path.join(HERE, 'ready.json.gz')                          # the same problems as the def files have them, for change()
 PARTS = {'y': 'You Do', 'e': 'Extra Practice'}
 YOUNG = ('PK4', 'Kindergarten', 'Grade 1', 'Grade 2')                 # their Guide has a No writing card
@@ -68,7 +69,7 @@ def cut(l, most=27):
     """a line too wide for a slide, in two parts at a good place: after the arrow, between two sentences, before the last ="""
     if width(l) <= most: return [l]
     for at in (r' {3,}', r'(?<=[.;]) | · ', r' (?=and )', r'(?<=→) ', r'(?<=[,:]) ', r' (?=has |is worth )', r' (?==)'):
-        P = [m.end() for m in re.finditer(at, l) if min(width(l[:m.end()]), width(l[m.end():])) >= width(l) * .2]
+        P = [m.end() for m in re.finditer(at, l) if l[:m.end()].count('{') == l[:m.end()].count('}') and min(width(l[:m.end()]), width(l[m.end():])) >= width(l) * .2]
         if '==' in at and width(l) < 40: P = P[1:]
         if P: break
     else: return [l]
@@ -94,14 +95,18 @@ def slide_body(d, svg):
     return pic
 
 
+def print_lines(d, grade='', half=False):
+    L = d.get('lines') or []; P = [re.split(r' · ', l) if grade in YOUNG and width(l) > 30 and ' · ' in l and not choices(l) else cut(l, (26 if half else 32) if grade in YOUNG else 36) for l in L]
+    return sum(P, []) if sum(map(len, P)) <= (4 if grade in YOUNG and not any('/' in l for l in L) else 3) else L
+
+
 def print_work(d, grade='', half=False):
     """the printed lines, as the def files write them"""
     def box(x):
         if not x: return '<span class="box" data-aw="3"></span>'
         return f'<span class="box" data-an="{x}"></span>' if NUM.fullmatch(x) and ':' not in x else f'<span class="box" data-aw="{min(14, max(1 if x in "<>=+−×÷" else 3, len(x)))}"></span>'
     out = ''
-    L = d.get('lines') or []; P = [re.split(r' · ', l) if grade in YOUNG and width(l) > 30 and ' · ' in l and not choices(l) else cut(l, (26 if half else 32) if grade in YOUNG else 36) for l in L]
-    for l in sum(P, []) if sum(map(len, P)) <= (4 if grade in YOUNG and not any('/' in l for l in L) else 3) else L:
+    for l in print_lines(d, grade, half):
         if choices(l): out += '<p class="choices">' + ''.join(f'<span class="ch">{esc(x.strip())}</span>' for x in l.split(' · ')) + '</p>'
         else: out += f'<p class="frame">{boxed(l, box, "")}</p>'
     return out
@@ -265,6 +270,8 @@ def item(slug, k, d, grade):
          'lc_say': d['also'], 'lc_row': (' · '.join(x.rstrip('.') for x in s) + '. ' if s else '') + ('' if s and len(d['also']) > 45 else d['also'])}
     if svg: p['svg'] = svg
     p['lc_boxes'] = [x.strip() for l in d.get('lines') or [] for x in re.findall(r'\{([^{}]*)\}', l)]
+    word = lambda x: not NUM.fullmatch(x.strip()) and x.strip() not in SIGNS
+    p['lc_words'] = [(n, width(re.sub(r'\{([^{}]*)\}', lambda m: '' if word(m[1]) else m[0], l))) for l in print_lines(d, grade, k == 'e') for n in [sum(map(word, re.findall(r'\{([^{}]*)\}', l)))] if n]
     if k == 'e': p['extra'] = True
     R.GRADE = was
     return p, svg, marks
@@ -370,9 +377,9 @@ def printed(q, p, num, wide, grade, EM, R2, W):
     """the printed cell, with its stars, and its picture as large as the cell and `room` (px, the height of its row) let it"""
     c = W._paint_order(W._chrome_borders(R2._cap_minh_cells(R2._paper_minh(EM.built(q, p, num, 'youdo', wide, R2, grade)))))
     if 'class="stars"' not in c: c = re.sub(r'(<span class="num">\d+</span>)', r'\1<span class="stars">★★★</span>', c, count=1)
-    c = crop_cards(c if wide else tall_boxes(c)); n = iter(p.get('lc_boxes') or [])
+    c = crop_cards(c if wide else tall_boxes(c)); n = iter(p.get('lc_boxes') or []); cap = max(26, min([((172 if wide else 78) - 4.6 * t) / k for k, t in p.get('lc_words') or []], default=80))      # so that a line with 2 word boxes stays 1 line
     def box(m):                                                        # a box for a word: the same length in the whole problem (its length may not give the word away), one line high; for a sign: a small square
-        x = next(n, ''); w = 13 if x in ('+', '−', '×', '÷', '<', '>', '=') else min(80, max([26] + [4.4 * len(y) + 8 for y in p.get('lc_boxes') or [] if not NUM.fullmatch(y)]))
+        x = next(n, ''); w = 13 if x in SIGNS else min(80, cap, max([26] + [4.4 * len(y) + 8 for y in p.get('lc_boxes') or [] if not NUM.fullmatch(y)]))
         return f'{m[1]}height:13.00mm;width:{w:.2f}mm' if 'wbx' in m[1] else m[0]
     c = re.sub(r'(<span class="box[^"]*"[^>]*?style=")[^"]*', box, c)
     def close(m):                                                      # lines close together: the page's own line height leaves twice the room a box needs
