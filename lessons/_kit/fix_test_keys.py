@@ -179,11 +179,29 @@ def same_pictures(s, k):
     return k
 
 
+LINE = re.compile(r'<p class="ans\b[^>]*>.*?</p>', re.S)
+
+
+def words(x):
+    """the words of an answer line, without what is in its boxes."""
+    for a, z in reversed(boxes(x)): x = x[:a] + '_' + x[z:]
+    return plain(x)
+
+
+def same_line(c, pairs):
+    """a key whose answer line still asks the old question ("47,500 mm = __ m") takes the student's new line, blank: fill() writes the answer."""
+    for old, new in pairs or []:
+        if not (LINE.fullmatch(old) and LINE.fullmatch(new)) or words(old) == words(new): continue
+        c = LINE.sub(lambda m: new if words(m.group(0)) == words(old) else m.group(0), c)
+    return c
+
+
 def key_cell(c, e, done=False):
     if not done:                                                       # the page already has the new wording: its key too
         c = student(c, e.get('student'), False)
         c = student(c, e.get('student_key'), False)
     else: c = student(c, [p for p in e.get('student') or [] if SIZE.match(p[0])], False)     # only the size, which the builder may have changed
+    if e.get('fill'): c = same_line(c, e.get('student'))
     if 'mark' in e: c = mark(c, e['mark'])
     if e.get('fill'): c = fill(c, e['fill'])
     if e.get('pic'): c = pic(c, e['pic'])
