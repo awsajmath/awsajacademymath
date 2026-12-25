@@ -28,21 +28,21 @@ class Eq(G):
     sa = property(lambda s: str(s.t) if s.f in ('toM', 'toA') else s.a)
     def fin(s): return {'desc': f'So there are {s.a}', 'st': f'So {s.a}', 'toM': f'So {s.p} = {s.a}', 'toA': f'So {s.x} = {s.a}', 'gA': f'So {s.g} is {s.a}', 'gM': f'So {s.g} is {s.a}'}.get(s.f) or s.fill(s.a)
     def how(s):
-        k, n, t = s.k, s.n, s.t; f = s.f; w = f'Count in {n}s, {k} times: [[{t}]]'
-        if f == 'sum': return [f'There are {k} groups of [[{n}]].', w, f'So {s.p} = [[{t}]]'] if k < 6 else [f'There are {k} groups of [[{n}]].', w]
-        if f == 'mul': return [f'That is {k} {"group" if k == 1 else "groups"} of [[{n}]].', w, f'So {s.x} = [[{t}]]']
-        if f == 'mA': return [f'How many {n}s make {t}?', f'Count in {n}s to {t}. I say [[{k}]] {"number" if k == 1 else "numbers"}.', f'So [[{k}]] × {n} = {t}']
-        if f == 'mB': return [f'Share {t} into {k} equal groups.', f'Each group has [[{n}]].', f'So {k} × [[{n}]] = {t}']
-        c = {'toM': [f'Count the {n}s. How many? [[{k}]]', f'That is {k} groups of [[{n}]].', f'Write: [[{s.x}]]'], 'gM': [f'There are [[{k}]] groups.', f'Each group has [[{n}]].', f'Write: [[{s.x}]]'],
-             'toA': [f'{s.x} is {k} groups of [[{n}]].', f'Write the {n} [[{k}]] times.', f'Write: [[{s.p}]]'], 'gA': [f'Each group has [[{n}]].', f'Write {n}: [[{k}]] times', f'Write: [[{s.p}]]'],
-             'desc': [f'There are [[{k}]] groups.', f'Each group has [[{n}]].', f'Write: [[{s.a}]]'], 'st': [f'There are [[{k}]] groups.', f'Each group has [[{n}]].', f'Write: [[{s.a}]]']}[f]; return c
+        k, n, t = s.k, s.n, s.t; f = s.f; w = f'Count by {n}s, {k} times: [[{t}]]'; one = f'{gr(k)} of [[{n}]]'
+        if f == 'sum': return [f'Look for the groups: {one}', w, f'Write the total: {s.p} = [[{t}]]' if k < 6 else f'Write the total: [[{t}]]']
+        if f == 'mul': return [f'Look for the groups: {one}', w, f'Write the total: {s.x} = [[{t}]]']
+        if f == 'mA': return [f'Say the question: how many {n}s make {t}?', f'Make the groups: put [[{n}]] in each group', f'Count the groups: [[{k}]] × {n} = {t}']
+        if f == 'mB': return [f'Say the question: {gr(k)} of what make {t}?', f'Share equally: put {t} into [[{k}]] groups', f'Count 1 group: {k} × [[{n}]] = {t}']
+        c = {'toM': [f'Count the numbers: I see {n} [[{k}]] times', f'Say the groups: {one}', f'Write ×: [[{s.x}]]'], 'gM': [f'Count the groups: [[{k}]]', f'Look in 1 group: [[{n}]]', f'Write ×: [[{s.x}]]'],
+             'toA': [f'Read the groups: {one}', f'Write each group: {n}, [[{k}]] times', f'Put + between them: [[{s.p}]]'], 'gA': [f'Read the groups: {one}', f'Write each group: {n}, [[{k}]] times', f'Put + between them: [[{s.p}]]'],
+             'desc': [f'Count the groups: [[{k}]]', f'Look in 1 group: [[{n}]]', f'Write the equal groups: [[{s.a}]]'], 'st': [f'Count the groups: [[{k}]] groups of [[{n}]]', f'Write ×: [[{s.x}]]', f'Find the total: {s.x} = [[{t}]]']}[f]; return c
     def say(s):
-        k, n = s.k, s.n; return {'mA': f'{s.t} is how many groups of {n}? / I count in {n}s.', 'mB': f'{s.t} is {k} equal groups. / I find how many are in 1 group.', 'desc': f'I count the groups first. / Then I count how many are in 1 group.'}.get(s.f, f'There are {k} equal {"group" if k == 1 else "groups"} of {n}. / So I count in {n}s.' if s.e else f'× means “groups of”. / {s.x} means {s.g}.' if s.f in ('toM', 'gM', 'st', 'toA') else f'Each group has {n}. / So I write {n} for each group.')
+        k, n = s.k, s.n; return {'mA': f'{s.t} is how many groups of {n}? / I count in {n}s.', 'mB': f'{s.t} is {k} equal groups. / I find how many are in 1 group.', 'desc': f'I count the groups first. / Then I count how many are in 1 group.'}.get(s.f, f'There are {k} equal {"group" if k == 1 else "groups"} of {n}. / So I count by {n}s.' if s.e else f'× means “groups of”. / {s.x} means {s.g}.' if s.f in ('toM', 'gM', 'st', 'toA') else f'Each group has {n}. / So I write {n} for each group.')
     def cv(s):
         k, n = s.k, s.n
         if s.f == 'mA': return ([f'Take {s.t} counters.', f'Make groups of {n}.', 'Count the groups.'], [f'Draw {n} dots in a ring.', f'Draw more rings. Stop at {s.t} dots.', 'Count the rings.'])
         if s.f == 'mB': return ([f'Take {s.t} counters.', f'Share them into {k} groups.', 'Count 1 group.'], [f'Draw {k} rings.', f'Share {s.t} dots into the rings.', 'Count the dots in 1 ring.'])
-        return ([f'Make {k} equal {"group" if k == 1 else "groups"} of {n}.', 'Check that each group has the same number.', f'Count in {n}s.' if s.f not in ('desc',) else 'Say how many groups and how many in each group.'], [f'Draw {s_(k, "ring")}.', f'Draw {n} dots in each ring.', f'Count in {n}s.' if s.f != 'desc' else 'Count the rings. Count the dots in 1 ring.'])
+        return ([f'Make {k} equal {"group" if k == 1 else "groups"} of {n}.', 'Check that each group has the same number.', f'Count by {n}s.' if s.f not in ('desc',) else 'Say how many groups and how many in each group.'], [f'Draw {s_(k, "ring")}.', f'Draw {n} dots in each ring.', f'Count by {n}s.' if s.f != 'desc' else 'Count the rings. Count the dots in 1 ring.'])
     def tools(s):
         k, n, t = s.k, s.n, s.t
         if s.f == 'mA': return [eg('?', n, total=t, answer=k), bar(mode='group', total=t, each=n, groups='?', answer=k), dict(k='sharemat', mode='group', total=t, each=n)]
@@ -55,19 +55,18 @@ class Eq(G):
         if s.f == 'mA': return big(f'{t}', 60, 40) + cap(f'groups of {n}'), s.pc() + cap(s.fin())
         if s.f == 'mB': return groups(k, 0, 6, 98, None, None) + cap(f'share {t}'), s.pc() + cap(s.fin())
         a = {'sum': s.fin(), 'mul': s.fin(), 'desc': s.a, 'st': s.a}.get(s.f, s.a); return s.pc(), s.pc() + cap(a)
-    def pic1(s): return s.figs()[0]
     def cards(s):
         k, n, t, f = s.k, s.n, s.t, s.f; gs = f'{{o:{gr(k)}}}'; ln = lambda *a, z=26: lines(*a, z=z, y=56, g=50)
         if f in ('sum', 'mul'):
             c1 = ('Look for the groups', f'{{b:{n}}} is there {{o:{k} times}}. So there are {gs} of {{b:{n}}}.' if f == 'sum' else f'{{o:{k}}} × {{b:{n}}} means {gs} of {{b:{n}}}.', s.pc(10, 112))
-            return [c1, (f'Count in {n}s', f'Say {k} numbers: {steps_(k, n)}.', hop(k, n)), ('Write the total', f'{s.e} = {{y:{t}}}. {{g:✓}}', ln((s.e, '#111'), (f'= {t}', '#111', 1)))], (f'Add all {k} numbers. Do not stop at {n * (k - 1)}.' if f == 'sum' else f'{s.x} is <b>not</b> {k + n}. × does not mean +.'), f'“{gr(k)} of {n} is {t}.”'
-        if f == 'mA': return [('Say the question', f'How many groups of {{b:{n}}} make {{y:{t}}}?', big(f'? × {n} = {t}', 78, 30)), ('Make the groups', f'Make groups of {{b:{n}}} until you have {t}.', s.pc(10, 112)), ('Count the groups', f'There are {gs}. So {{y:{k}}} × {n} = {t}. {{g:✓}}', hop(k, n))], f'The missing number is <b>not</b> {t - n}. We count groups, we do not subtract.', f'“{t} is {gr(k)} of {n}. So {s.x} = {t}.”'
+            return [c1, (f'Count by {n}s', f'Say {k} numbers: {steps_(k, n)}.', hop(k, n)), ('Write the total', f'{s.e} = {{y:{t}}}. {{g:✓}}', ln((s.e, '#111'), (f'= {t}', '#111', 1)))], (f'Add all {k} numbers. Do not stop at {n * (k - 1)}.' if f == 'sum' else f'{s.x} is <b>not</b> {k + n}. × does not mean +.'), f'“{gr(k)} of {n} is {t}.”'
+        if f == 'mA': return [('Say the question', f'How many groups of {{b:{n}}} make {{y:{t}}}?', big(f'? × {n} = {t}', 78, 30)), ('Make the groups', f'Make groups of {{b:{n}}} until you have {t}.', s.pc(10, 112)), ('Count the groups', f'There are {gs}. So {{y:{k}}} × {n} = {t}. {{g:✓}}', ln((gr(k), OR), (f'{k} × {n} = {t}', '#111', 1)))], f'The missing number is <b>not</b> {t - n}. We count groups, we do not subtract.', f'“{t} is {gr(k)} of {n}. So {s.x} = {t}.”'
         if f == 'mB': return [('Say the question', f'{gs} make {{y:{t}}}. How many are in each group?', big(f'{k} × ? = {t}', 78, 30)), ('Share equally', f'Share {t} into {gs}.', s.pc(10, 112)), ('Count 1 group', f'Each group has {{b:{n}}}. So {k} × {{y:{n}}} = {t}. {{g:✓}}', ln((f'{k} × {n}', '#111'), (f'= {t}', '#111', 1)))], f'All the groups must be the same size.', f'“{t} shared into {gr(k)} is {n} in each group.”'
         c1 = ('Count the groups', f'There are {gs}.', s.pc(10, 112)); c2 = ('Look in 1 group', f'Each group has {{b:{n}}}.', groups(k, n, 10, 112, lit=0))
-        if f == 'desc': return [c1, c2, ('Say the equal groups', f'{{o:{k}}} equal groups of {{b:{n}}}. {{g:✓}}', ln((f'{k} equal groups', OR), (f'of {n}', BL), z=26))], f'Say the number of groups first. This is <b>not</b> {n} groups of {k}.' if k != n else 'Count the groups. Then count 1 group.', f'“There are {k} equal groups of {n}.”'
-        if f == 'st': return [('Count the groups', f'There are {gs}. Each group has {{b:{n}}}.', s.pc(10, 112)), ('Write ×', f'× means “groups of”. {gs} of {{b:{n}}} is {{o:{k}}} × {{b:{n}}}.', ln((s.g, '#111'), (s.x, '#111', 1))), ('Find the total', f'Count in {n}s: {steps_(k, n)}. So {s.x} = {{y:{t}}}. {{g:✓}}', ln((s.x, '#111'), (f'= {t}', '#111', 1)))], f'Do not write {k} + {n}. We have {k} groups, not {k} more.', f'“{gr(k)} of {n}. {s.x} = {t}.”'
+        if f == 'desc': return [c1, c2, ('Write the equal groups', f'{{o:{k}}} equal groups of {{b:{n}}}. {{g:✓}}', ln((f'{k} equal groups', OR), (f'of {n}', BL), z=26))], f'Say the number of groups first. This is <b>not</b> {n} groups of {k}.' if k != n else 'Count the groups. Then count 1 group.', f'“There are {k} equal groups of {n}.”'
+        if f == 'st': return [('Count the groups', f'There are {gs}. Each group has {{b:{n}}}.', s.pc(10, 112)), ('Write ×', f'× means “groups of”. {gs} of {{b:{n}}} is {{o:{k}}} × {{b:{n}}}.', ln((s.g, '#111'), (s.x, '#111', 1))), ('Find the total', f'Count by {n}s: {steps_(k, n)}. So {s.x} = {{y:{t}}}. {{g:✓}}', ln((s.x, '#111'), (f'= {t}', '#111', 1)))], f'Do not write {k} + {n}. We have {k} groups, not {k} more.', f'“{gr(k)} of {n}. {s.x} = {t}.”'
         if f in ('toM', 'gM'): return [(('Count the numbers', f'I see {{b:{n}}} {{o:{k} times}}.', ln((s.p, BL), z=28)) if f == 'toM' else c1), ('Say the groups', f'That is {gs} of {{b:{n}}}.' if f == 'toM' else f'Each group has {{b:{n}}}.', s.pc(10, 112) if f == 'toM' else groups(k, n, 10, 112, lit=0)), ('Write ×', f'× means “groups of”. Write {{o:{k}}} × {{b:{n}}}. {{g:✓}}', ln((s.g, '#111'), (s.x, '#111', 1)))], f'{s.p if f == "toM" else s.g} is <b>not</b> {n} × {n}. Count the groups.' if k != n else 'The first number is the number of groups.', f'“{gr(k)} of {n} is {k} times {n}.”'
-        return [('Read the groups', f'{s.x} means {gs} of {{b:{n}}}.' if f == 'toA' else f'There are {gs}. Each group has {{b:{n}}}.', s.pc(10, 112)), ('Write 1 number for each group', f'Write {{b:{n}}} {{o:{k} times}}.', groups(k, n, 10, 112, num=True)), ('Put + between them', f'{{y:{s.p}}}. {{g:✓}}', ln((s.x if f == 'toA' else s.g, '#111'), (s.p, '#111', 1), z=28))], f'{s.x if f == "toA" else s.g} is <b>not</b> {k} + {n}. Write {n} for each group.', f'“{gr(k)} of {n} is {plus(k, n).replace("+", "plus")}.”'
+        return [('Read the groups', f'{s.x} means {gs} of {{b:{n}}}.' if f == 'toA' else f'There are {gs}. Each group has {{b:{n}}}.', s.pc(10, 112)), ('Write each group', f'Write {{b:{n}}} {{o:{k} times}}.', groups(k, n, 10, 112, num=True)), ('Put + between them', f'{{y:{s.p}}}. {{g:✓}}', ln((s.x if f == 'toA' else s.g, '#111'), (s.p, '#111', 1), z=28))], f'{s.x if f == "toA" else s.g} is <b>not</b> {k} + {n}. Write {n} for each group.', f'“{gr(k)} of {n} is {plus(k, n).replace("+", "plus")}.”'
     fix = 'Count the groups again.'
     def wrong(s):
         k, n = s.k, s.n
@@ -97,7 +96,7 @@ class Link(G):
     def show(s): return s.fill('?')
     def sq(s): return f'{s.t} ÷ {s.m} = ?'
     def fin(s): return f'So {s.fill(s.a)}'
-    def how(s): return [f'{s.l} = [[{s.t}]]', f'Count in {s.m}s to {s.t}. I say [[{s.r}]] {"number" if s.r == 1 else "numbers"}.', f'So {s.l} = [[{s.r}]] × {s.m}']
+    def how(s): return [f'Find the side you know: {s.l} = [[{s.t}]]', 'Change 10s and 5s: 1 ten is [[2]] fives', f'Count the groups: {s.l} = [[{s.r}]] × {s.m}']
     def say(s): return '1 ten is the same as 2 fives. / ' + (f'So {2 * s.k} fives is {s_(s.k, "ten")}.' if s.b else f'So {s_(s.k, "ten")} is {2 * s.k} fives.')
     def cv(s): return ([f'Take {s.k} of the 10 dh coins.', 'Change each 10 dh coin for 2 coins of 5 dh.', 'Count the 5 dh coins.'], [f'Draw a bar with {s_(s.k, "part")} of 10.', 'Cut each part into 2 fives.', 'Count the fives.'])
     def tools(s): return [eg('?', s.m, total=s.t, answer=s.r), bar(mode='group', total=s.t, each=s.m, groups='?', answer=s.r), dict(k='array', rows=s.r, cols=s.m)]
@@ -106,7 +105,7 @@ class Link(G):
         return o + (''.join(rect(10 + i * w / 2, w / 2, y + 46, 38, LO if n > 1 else YE, 5, OR, min(19, w * .45)) for i in range(2 * k)) if n else '')
     def figs(s): return s.bars(0), s.bars() + tx(110, 128, s.fill(s.a), 21)
     def cards(s):
-        k = s.k; return [('Find the side you know', f'{{b:{s.l}}} = {{y:{s.t}}}.', lines((s.l, BL), (f'= {s.t}', '#111', 1), z=30, y=54, g=50)), ('Change 10s and 5s', '{b:1 ten} is the same as {o:2 fives}.', s.bars(y=26)), ('Count the ' + ('10s' if s.b else '5s'), f'{s.t} is {{y:{s.r}}} groups of {s.m}. So {s.l} = {s.a} × {s.m}. {{g:✓}}', lines((s.l, BL), (f'= {s.a} × {s.m}', '#111', 1), z=30, y=54, g=50))], f'The missing number is <b>not</b> {s.t}. {s.t} is the total.', f'“{s_(k, "ten")} is the same as {2 * k} fives.”'
+        k = s.k; return [('Find the side you know', f'{{b:{s.l}}} = {{y:{s.t}}}.', lines((s.l, BL), (f'= {s.t}', '#111', 1), z=30, y=54, g=50)), ('Change 10s and 5s', '{b:1 ten} is the same as {o:2 fives}.', s.bars(y=26)), ('Count the groups', f'{s.t} is {{y:{s.r}}} {"group" if s.r == 1 else "groups"} of {s.m}. So {s.l} = {s.a} × {s.m}. {{g:✓}}', lines((s.l, BL), (f'= {s.a} × {s.m}', '#111', 1), z=30, y=54, g=50))], f'The missing number is <b>not</b> {s.t}. {s.t} is the total.', f'“{s_(k, "ten")} is the same as {2 * k} fives.”'
 
 
 # ------------------------------------------------------------------ sharing and grouping
@@ -123,14 +122,14 @@ class Dv(G):
     def sq(s): return f'{s.r_} × {s.b} = ?' if s.f == 'st' else f'{s.x} = ?'
     def fin(s): return s.fill(s.a)
     def how(s):
-        A, b, r = s.A, s.b, s.r_; n = 'number' if r == 1 else 'numbers'
-        if s.f == 'st': return [f'There are {r} {"group" if r == 1 else "groups"} of [[{b}]].', f'Count in {b}s, {r} {"time" if r == 1 else "times"}: [[{A}]]', f'So [[{A}]] ÷ {b} = {r}']
-        if s.g: return [f'Make groups of [[{b}]].', f'Count in {b}s to {A}. I say [[{r}]] {n}.', f'So {s.x} = [[{r}]]']
-        return [f'Share {A} into [[{b}]] equal groups.', f'Each group has [[{r}]].', f'So {s.x} = [[{r}]]']
+        A, b, r = s.A, s.b, s.r_
+        if s.f == 'st': return [f'Read the groups: {gr(r)} of [[{b}]]', f'Put them together: count by {b}s to [[{A}]]', f'Write the total: [[{A}]] ÷ {b} = {r}']
+        if s.g: return [f'Take the total: [[{A}]]', f'Make groups of [[{b}]]', f'Count the groups: {s.x} = [[{r}]]']
+        return [f'Take the total: [[{A}]]', f'Share equally: into [[{b}]] groups', f'Count 1 group: {s.x} = [[{r}]]']
     def say(s): return f'I put the groups back together. / {gr(s.r_)} of {s.b} is {s.A}.' if s.f == 'st' else f'I make groups of {s.b}. / I count the groups.' if s.g else f'I share {s.A} equally. / I put the same number in each group.'
     def cv(s):
         A, b, r = s.A, s.b, s.r_
-        if s.f == 'st': return ([f'Make {gr(r)} of {b}.', 'Put them together.', 'Count all.'], [f'Draw {s_(r, "ring")}.', f'Draw {b} dots in each ring.', f'Count in {b}s.'])
+        if s.f == 'st': return ([f'Make {gr(r)} of {b}.', 'Put them together.', 'Count all.'], [f'Draw {s_(r, "ring")}.', f'Draw {b} dots in each ring.', f'Count by {b}s.'])
         return ([f'Take {A} counters.', f'Make groups of {b}.', 'Count the groups.'], [f'Draw {b} dots in a ring.', f'Draw more rings. Stop at {A} dots.', 'Count the rings.']) if s.g else ([f'Take {A} counters.', f'Share them into {b} groups. Put 1 in each group, again and again.', 'Count 1 group.'], [f'Draw {b} rings.', f'Share {A} dots into the rings.', 'Count the dots in 1 ring.'])
     def tools(s):
         A, b, r = s.A, s.b, s.r_
@@ -149,7 +148,7 @@ class Dv(G):
         return s.loose() + c(f'{s.A} in groups of {s.b}' if s.g else f'{s.A} into {s.b} groups'), s.pc() + c(s.fin())
     def cards(s):
         A, b, r = s.A, s.b, s.r_; L_ = lambda: lines((s.x, '#111'), (f'= {r}', '#111', 1), z=30, y=56, g=50)
-        if s.f == 'st': return [('Read the groups', f'{{o:{r} groups}} of {{b:{b}}} came from the total.', groups(r, b, 10, 112)), ('Put them together', f'Count in {b}s, {r} times: {steps_(r, b)}.', hop(r, b)), ('Write the total', f'{{y:{A}}} ÷ {b} = {r}. {{g:✓}}', lines((f'{r} × {b} = {A}', '#111'), (s.fin(), '#111', 1), z=26, y=54, g=52))], f'The missing number is the total. It is the greatest number here, <b>not</b> {r}.', f'“{r} groups of {b} is {A}. So {A} divided by {b} is {r}.”'
+        if s.f == 'st': return [('Read the groups', f'{{o:{r} groups}} of {{b:{b}}} came from the total.', groups(r, b, 10, 112)), ('Put them together', f'Count by {b}s, {r} times: {steps_(r, b)}.', hop(r, b)), ('Write the total', f'{{y:{A}}} ÷ {b} = {r}. {{g:✓}}', lines((f'{r} × {b} = {A}', '#111'), (s.fin(), '#111', 1), z=26, y=54, g=52))], f'The missing number is the total. It is the greatest number here, <b>not</b> {r}.', f'“{r} groups of {b} is {A}. So {A} divided by {b} is {r}.”'
         if s.g: return [('Take the total', f'Start with {{b:{A}}}.', s.loose(16)), ('Make groups', f'Put {{b:{b}}} in each group until you have none left.', groups(r, b, 10, 112)), ('Count the groups', f'There are {{y:{r} groups}}. {s.x} = {{y:{r}}}. {{g:✓}}', L_())], f'Each group must have {b}. Count the <b>groups</b>, not the counters.', f'“{A} is {gr(r)} of {b}. So {A} divided by {b} is {r}.”'
         return [('Take the total', f'Start with {{b:{A}}}.', s.loose(16)), ('Share equally', f'Share them into {{o:{b} groups}}. Put 1 in each group, again and again.', groups(b, r, 10, 112)), ('Count 1 group', f'Each group has {{y:{r}}}. {s.x} = {{y:{r}}}. {{g:✓}}', L_())], 'Each group must have the same number.', f'“{A} shared into {b} equal groups is {r} in each group.”'
     fix = 'Make the groups again.'
@@ -168,7 +167,7 @@ class Db(G):
     def claim(s, who, v): return f'{who} says {s.e[0].lower() + s.e[1:]} is {v}.'
     solve = property(lambda s: f'{s.v} ÷ 2 = [[{s.r}]]' if s.h else f'{s.n} + {s.n} = [[{s.r}]]'); eqn = property(lambda s: s.solve.replace('[[', '').replace(']]', ''))
     def sq(s): return f'{s.v} ÷ 2 = ?' if s.h else f'{s.n} + {s.n} = ?'
-    def how(s): return [f'Share {s.v} into [[2]] equal groups.', f'Each group has [[{s.n}]].', f'So half of {s.v} is [[{s.n}]].'] if s.h else [f'That is 2 groups of [[{s.n}]].', f'{s.n} + {s.n} = [[{s.r}]]', f'So double {s.n} is [[{s.r}]].']
+    def how(s): return [f'Take the number: [[{s.v}]]', f'Make 2 equal groups: [[{s.n}]] and [[{s.n}]]', f'Count 1 group: half of {s.v} is [[{s.a}]]'] if s.h else [f'Take the number: draw [[{s.n}]] dots', f'Draw the same again: {s.n} and [[{s.n}]]', f'Add them: {s.n} + {s.n} = [[{s.a}]]']
     def say(s): return f'Half means 1 of 2 equal groups. / {s.n} and {s.n} make {s.v}.' if s.h else f'Double means 2 times the number. / {s.n} and {s.n} make {s.r}.'
     def cv(s): return ([f'Take {s.v} cubes.', 'Share them into 2 equal towers.', 'Count 1 tower.'], [f'Draw {s.v} dots in 2 equal rows.', 'Put a ring around 1 row.', 'Count the ring.']) if s.h else ([f'Make a tower of {s.n} cubes.', 'Make 1 more tower the same.', 'Count all the cubes.'], [f'Draw {s.n} dots.', f'Draw {s.n} more dots under them.', 'Count all the dots.'])
     def tools(s): return [bar(mode='share', total=s.v, groups=2, each='?', answer=s.n), eg(2, '?', total=s.v, answer=s.n), dict(k='sharemat', total=s.v, groups=2)] if s.h else [dict(k='tenframe', count=s.n, count2=s.n) if s.n < 11 else b10(s.n, s.n, '+'), eg(2, s.n), bar(mode='equal', groups=2, each=s.n, total='?', answer=s.r)]
@@ -180,7 +179,7 @@ class Db(G):
     def cards(s):
         n, t = s.n, 2 * s.n
         if s.h: return [('Take the number', f'Start with {{b:{t}}}.', big(str(t), 84, 50, BL)), ('Make 2 equal groups', f'Share {t} into {{o:2 equal groups}}.', s.dots()), ('Count 1 group', f'Each group has {n}. Half of {t} is {{y:{n}}}. {{g:✓}}', lines((f'{t} ÷ 2', '#111'), (f'= {n}', '#111', 1), z=30, y=56, g=50))], f'Half of {t} is <b>not</b> {t - 2}. Do not take away 2.' if t != 4 else 'The 2 groups must be equal.', f'“{n} and {n} make {t}. So half of {t} is {n}.”'
-        return [('Take the number', f'Draw {{b:{n}}} dots.', s.dots(False, 60)), ('Make 1 more the same', f'Draw {{o:{n} more}}. Now there are 2 equal groups.', s.dots(y=46)), ('Add them', f'{{b:{n}}} + {{o:{n}}} = {{y:{t}}}. {{g:✓}}', lines((f'{n} + {n}', '#111'), (f'= {t}', '#111', 1), z=30, y=56, g=50))], f'Double {n} is <b>not</b> {n + 2}. Do not add 2.', f'“Double {n} is {n} and {n}. That is {t}.”'
+        return [('Take the number', f'Draw {{b:{n}}} dots.', s.dots(False, 60)), ('Draw the same again', f'Draw {{o:{n} more}}. Now there are 2 equal groups.', s.dots(y=46)), ('Add them', f'{{b:{n}}} + {{o:{n}}} = {{y:{t}}}. {{g:✓}}', lines((f'{n} + {n}', '#111'), (f'= {t}', '#111', 1), z=30, y=56, g=50))], f'Double {n} is <b>not</b> {n + 2}. Do not add 2.', f'“Double {n} is {n} and {n}. That is {t}.”'
     fix = 'Use 2 equal groups.'
     def wrong(s): return (str(s.v - 2), 'took away 2') if s.h and s.v - 2 != s.n else (str(s.n + 2), 'added 2') if not s.h and s.n != 2 else ('', '')
 
@@ -197,7 +196,7 @@ class Same(G):
     def sq(s): return f'{s.c} ___ {s.L[s.o]}'
     sa = property(lambda s: f'{s.c} {"=" if s.y else ">" if s.c > s.L[s.o] else "<"} {s.L[s.o]}')
     def fin(s): return s.a[:-1]
-    def how(s): return [f'Write each number: [[{", ".join(map(str, s.L))}]]', f'All the same? [[{"Yes" if s.y else "No"}]]', f'Answer: [[{s.a}]]']
+    def how(s): return [f'Count each group: [[{", ".join(map(str, s.L))}]]', f'Compare the numbers: all the same? [[{"Yes" if s.y else "No"}]]', f'Answer: [[{s.a}]]']
     def say(s): return 'Equal groups have the same number in each group. / ' + (f'Each group has {s.c}.' if s.y else f'One group has {s.L[s.o]}, not {s.c}.')
     def cv(s): return (['Make each group with cubes.', 'Put the towers side by side.', 'See if they are the same height.'], [f'Draw {len(s.L)} rings.', 'Draw the dots in each ring.', 'Count each ring.'])
     def tools(s): return [dict(k='compare', a=s.c, b=s.L[s.o]), bar(mode='equal', groups=len(s.L), each=s.c, total='?', answer=len(s.L) * s.c) if s.y else nl0(0, 10)]

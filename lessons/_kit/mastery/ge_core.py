@@ -74,7 +74,7 @@ def tens2(n, y=30, lit=None, mark=True, s=0):
     for v in (a, a + 10): o += (hl(X(v) - 17, y + 12, 34, 24) if v == lit else '') + tx(X(v), y + 31, v, 19)
     return o + (f'<circle cx="{X(n)}" cy="{y}" r="6" fill="{BL}"/>' + tx(X(n), y - 16, n, 19, BL) if mark else '')
 def tline(lit=(), q=(), y=60, lo=0, hi=100, mark=None):
-    """a number line that counts in tens"""
+    """a number line that counts by tens"""
     k = (hi - lo) // 10; X = lambda v: 14 + 192 * (v - lo) / (hi - lo); z = 14 if k > 7 else 17; o = f'<path d="M6 {y}H214" stroke="#222" stroke-width="2.2"/>'
     for v in range(lo, hi + 1, 10): o += f'<path d="M{X(v):.1f} {y - 7}v14" stroke="#222" stroke-width="2"/>' + (hl(X(v) - (13 if k < 8 else 9.5), y + 11, 26 if k < 8 else 19, 21) if v in lit or v in q else '') + tx(round(X(v), 1), y + 27, '?' if v in q else v, z if v < 100 else min(z, 12.5))
     return o + (f'<circle cx="{X(mark):.1f}" cy="{y}" r="6" fill="{BL}"/>' + tx(round(X(mark), 1), y - 16, mark, 19, BL) if mark is not None else '')
@@ -96,15 +96,15 @@ def sa(s, p):
     return p
 def prob(s, done=0, pic=False):
     p = sa(s, decops.prob(s, done))
-    if pic: p['pic'] = svg(130, s.pic1() if hasattr(s, 'pic1') else s.figs()[0])
+    if pic: p['pic'] = svg(130, s.work1() if hasattr(s, 'work1') else s.cards()[0][0][2])          # step 1 is done, so its picture is there, the same as on the chart
     return p
 def right(s, who, ok, done=0):
     """s.claim(who, v) = its own words; s.solve = its own Solve line; s.verd = its own true sentence (default "The number is ...")"""
-    if s.fin().endswith(f'= {s.a}') and not hasattr(s, 'claim'): return decops.right(s, who, ok, done)
+    if s.fin().endswith(f'= {s.a}') and not hasattr(s, 'claim'): p = decops.right(s, who, ok, done); p['how'][0] = p['how'][0].replace('Solve: ', 'Solve it yourself: ', 1); return p
     w, why = s.wrong(); y = 'My answer is the same.' if ok else f'{who} {why}.'; f = lambda v: s.fill(v); v = s.a if ok else w; V = getattr(s, 'verd', f'The number is {s.a}.')
     q = s.claim(who, v) if hasattr(s, 'claim') else f'{s.fill("___")}. {who} says the missing number is {v}.' if s.blank else f'{who} says {f(v)}.'
     e = f'{who} is {"right" if ok else "not right"}.'
-    p = P(f'{q} Is {who} right?', [f'Solve: {getattr(s, "solve", None) or f("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'{"Yes" if ok else "No"}. {V} {y}',
+    p = P(f'{q} Is {who} right?', [f'Solve it yourself: {getattr(s, "solve", None) or f("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'{"Yes" if ok else "No"}. {V} {y}',
           [c for c in s.tools() if ok or c['k'] != getattr(s, 'rt_skip', '')], (s.swhy, f'{V} / {who} is [{"right" if ok else "not right"}].'), s.cv(), q=True, done=done)
     return fig(sa(s, summed(p, s.sq(), s.a, (f'{"Yes" if ok else "No"}. {V} {e}' if hasattr(s, 'verd') else f'The number is {s.a}. {e}' if hasattr(s, 'claim') else f'So {f(s.a)}. {e}'))), *s.figs())
 
@@ -124,6 +124,7 @@ class Wd(W):
         if o == '×': s.e = f'{b} × {qr(s.A, s.u)}'
     def sq(s): return f'{int(s.B)} × {int(s.A)} = ?' if s.o == '×' else W.sq(s)
     def lv(s): return 0
+    def how(s): return ['Read and color.', f'{s.N}: {s.e} = [[{qr(s.r, s.u)}]]', f'Write the unit: [[{s.a}]]']
     def tools(s):
         A, B, r = int(s.A), int(s.B), int(s.r); o = s.o
         if o in '+-':
@@ -134,11 +135,11 @@ class Wd(W):
         if o == '×': return [eg(B, A), bar(mode='equal', groups=B, each=A, total='?', answer=r), dict(k='array', rows=B, cols=A)]
         return [bar(mode='share', total=A, groups=B, each='?', answer=r), eg(B, '?', total=A, answer=r), dict(k='sharemat', total=A, groups=B)]
 class Wc(Wd):
-    """equal groups, counted in 2s, 3s, 5s or 10s (no × sign yet)"""
-    def __init__(s, a, b, t): Wd.__init__(s, a, b, '×', t); s.e = f'{b} groups of {a}'; s.c = f'Count in {a}s'
-    def how(s): return ['Read and color.', f'{s.c}, {int(s.B)} times: [[{int(s.r)}]]', f'Unit: [[{s.a}]]']
-    def why(s): return f'There are {int(s.B)} equal groups of {int(s.A)}. / So I count in {int(s.A)}s.'
-    def cv(s): a, b = int(s.A), int(s.B); return ([f'Make {b} equal groups of {a}.', f'Touch each group. Count in {a}s.', 'Say the last number.'], [f'Draw {b} rings.', f'Draw {a} dots in each ring.', f'Count in {a}s. Write each number.'])
+    """equal groups, counted by 2s, 3s, 5s or 10s (no × sign yet)"""
+    def __init__(s, a, b, t): Wd.__init__(s, a, b, '×', t); s.e = f'{b} groups of {a}'; s.c = f'Count by {a}s'
+    def how(s): return ['Read and color.', f'{s.c}, {int(s.B)} times: [[{int(s.r)}]]', f'Write the unit: [[{s.a}]]']
+    def why(s): return f'There are {int(s.B)} equal groups of {int(s.A)}. / So I count by {int(s.A)}s.'
+    def cv(s): a, b = int(s.A), int(s.B); return ([f'Make {b} equal groups of {a}.', f'Touch each group. Count by {a}s.', 'Say the last number.'], [f'Draw {b} rings.', f'Draw {a} dots in each ring.', f'Count by {a}s. Write each number.'])
     def tools(s): a, b, r = int(s.A), int(s.B), int(s.r); return [eg(b, a), dict(k='countingstick', step=a, **{'from': 0}), dict(k='array', rows=b, cols=a)][:: 2 if b > 10 else 1]
     def chart(s, name):
         a, b = int(s.A), int(s.B); t = f'There are {{o:{b} groups}}, so say {b} numbers: {", ".join(str(a * i) for i in range(1, b))}, {{y:{int(s.r)}}}.'
@@ -155,8 +156,11 @@ class Wg(Wd):
         return ''.join(rect(110 - L / 2 + i * c, c, y, 38, LO, B if c > 17 or not i else '', OR, min(19, c / len(str(B)) * 1.5)) for i in range(r)) + top(110 - L / 2, 110 + L / 2, y - 6, int(s.A)) + tx(110, y + 60, f'{r} parts', 17, '#111')
     def chart(s, name):
         A, B, R = int(s.A), int(s.B), s.a
-        return chart(name, s.words(True), [('Read and color', f'Color the {{b:whole}} and {{o:how many in each group}}. Draw 1 part.', svg(130, s.bar())), ('Divide', f'Make groups of {{o:{B}}} until you have {{b:{A}}}. Count the {{y:groups}}.', svg(130, s.bar(q=False))), ('Write the unit', f'Look at the question again. The answer is {{y:{R}}}. {{g:✓}}', svg(130, lines((s.e, '#111'), (f'= {R}', '#111', 1), z=26, y=50, g=50)))], f'Do not stop at the number. Write the unit: {R}.', f'“{A} is {int(s.r)} groups of {B}. The answer is {R}.”')
-def word(s, done=0): return decops.word(s, done)
+        return chart(name, s.words(True), [('Read and color', f'Color the {{b:whole}} and {{o:how many in each group}}. Draw 1 part.', svg(130, s.bar())), (s.N, f'Make groups of {{o:{B}}} until you have {{b:{A}}}. Count the {{y:groups}}.', svg(130, s.bar(q=False))), ('Write the unit', f'Look at the question again. The answer is {{y:{R}}}. {{g:✓}}', svg(130, lines((s.e, '#111'), (f'= {R}', '#111', 1), z=26, y=50, g=50)))], f'Do not stop at the number. Write the unit: {R}.', f'“{A} is {int(s.r)} groups of {B}. The answer is {R}.”')
+def word(s, done=0):
+    p = decops.word(s, done)
+    if done: p['pic'] = svg(130, s.bar())          # "Read and color" is done, so the bar of the chart is there
+    return p
 
 class W2(G):
     """two steps with + and −: a o1 b, then o2 c. t = (story, question, unit); {{a}} {{b}} {{c}}"""
@@ -169,7 +173,7 @@ class W2(G):
     def words(s, c):
         g = dict(a=('b', s.A), b=('o', s.B), c=('r', s.C)); f = lambda x: re.sub(r'(QR )?\{([abc])\}( (?:dh|kg|cm|mL|m|L|g)\b)?', lambda m: (lambda v: '{' + g[m[2]][0] + ':' + v + '}' if c else v)((m[1] or '') + str(g[m[2]][1]) + (m[3] or '')), x)
         return f(s.t[0]) + ' ' + ('{y:' + s.t[1] + '}' if c else s.t[1])
-    def how(s): return [f'First: {s.e1} = [[{s.m}]]', f'Then: {s.e2} = [[{s.r}]]', f'Unit: [[{s.a}]]']
+    def how(s): return ['Read and color.', f'Do step 1: {s.e1} = [[{s.m}]]', f'Do step 2: {s.e2} = [[{s.a}]]']
     def tools(s):
         L = [s.A, s.m, s.r]; t = [bar(mode='partwhole', whole='?', parts=[s.m, s.C], answer=s.r) if s.o2 == '+' else bar(mode='partwhole', whole=s.m, parts=[s.C, '?'], answer=s.r)]
         return t + ([col(s.o2, s.m, s.C)] if s.m > 9 and s.C > 9 and (s.m % 10 or s.C % 10) else [pw('?', [s.m, s.C], s.r) if s.o2 == '+' else pw(s.m, [s.C, '?'], s.r)]) + [nl([s.m, s.r], None if s.m > 20 else 0, None if s.m > 20 else max(20, s.r))]
@@ -185,7 +189,7 @@ class W2(G):
     def figs(s): return s.road(0, 50), s.road(2, 50)
     def chart(s):
         w = lambda o: 'add' if o == '+' else 'subtract'
-        return chart(s.name, s.words(True), [('Read and color', 'Color the {b:first number}. What happens {o:first}? What happens {r:next}?', svg(130, s.road(0))), (f'Step 1: {w(s.o1)}', f'{{b:{s.A}}} {"+" if s.o1 == "+" else M} {{o:{s.B}}} = {{y:{s.m}}}.', svg(130, s.road(1))), (f'Step 2: {w(s.o2)}', f'{s.m} {"+" if s.o2 == "+" else M} {{r:{s.C}}} = {{y:{s.r}}}. The answer is {s.a}. {{g:✓}}', svg(130, s.road(2, 50)))], f'Do not stop at {s.m}. There is one more step.', f'“First I {w(s.o1)}. Then I {w(s.o2)}. The answer is {s.a}.”')
+        return chart(s.name, s.words(True), [('Read and color', 'Color the {b:first number}. What happens {o:first}? What happens {r:next}?', svg(130, s.road(0))), ('Do step 1', f'First {w(s.o1)}. {{b:{s.A}}} {"+" if s.o1 == "+" else M} {{o:{s.B}}} = {{y:{s.m}}}.', svg(130, s.road(1))), ('Do step 2', f'Then {w(s.o2)}. {s.m} {"+" if s.o2 == "+" else M} {{r:{s.C}}} = {{y:{s.r}}}. The answer is {s.a}. {{g:✓}}', svg(130, s.road(2, 50)))], f'Do not stop at {s.m}. There is one more step.', f'“First I {w(s.o1)}. Then I {w(s.o2)}. The answer is {s.a}.”')
 class W3(W2):
     """3 parts to add; 2 of them make 10. L = the 3 numbers in the order of the story"""
     name = 'Solve a word problem'
@@ -194,11 +198,12 @@ class W3(W2):
     def ok(s): return s.m == 10 and s.r < 21 and len(set(s.L)) == 3
     def key(s): return tuple(sorted(s.L))
     def words(s, c): g = s.g; f = lambda m: '{' + g[m[1]][0] + ':' + str(g[m[1]][1]) + '}' if c else str(g[m[1]][1]); return re.sub(r'\{([abc])\}', f, s.t[0]) + ' ' + ('{y:' + s.t[1] + '}' if c else s.t[1])
-    def how(s): return [f'Find a 10: {s.A} + [[{s.B}]] = 10', f'Then: 10 + {s.C} = [[{s.r}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Look for a 10: {s.A} + [[{s.B}]] = 10', f'Add the other number: 10 + {s.C} = [[{s.r}]]', f'Write the unit: [[{s.a}]]']
     def chart(s):
         return chart(s.name, s.words(True), [('Look for a 10', f'{{b:{s.A}}} + {{o:{s.B}}} = 10. Add these first.', svg(130, s.road(1))), ('Add the other number', f'10 + {{r:{s.C}}} = {{y:{s.r}}}.', svg(130, s.road(2, 50))), ('Write the unit', f'The question asks for {{y:{s.u}}}. The answer is {s.a}. {{g:✓}}', svg(130, lines((f'{s.L[0]} + {s.L[1]} + {s.L[2]}', '#111'), (f'= {s.a}', '#111', 1), z=26, y=50, g=50)))], 'Add all 3 numbers. Do not stop at 10.', f'“{s.A} and {s.B} make 10. 10 and {s.C} make {s.r}.”')
 def word2(s, done=0):
     p = P(s.words(bool(done)), s.how(), s.a, s.tools(), (f'I add 3 numbers. / {s.A} and {s.B} make 10, so I add them first.' if isinstance(s, W3) else f'The story has 2 steps. / First I {"add" if s.o1 == "+" else "subtract"}. Then I {"add" if s.o2 == "+" else "subtract"}.', f'{s.e2} = [{s.r}]. / The answer is [{s.a}].'), s.cv(), q=True, done=done)
+    if done: p['pic'] = svg(130, s.road(int(isinstance(s, W3))))
     return fig(summed(p, f'{s.e2} = ?', str(s.r), f'{s.e1} = {s.m}. Then {s.e2} = {s.r}.'), *s.figs())
 
 
@@ -238,6 +243,8 @@ class L:
     def words(s, pool, mk, name='Solve a word problem', keep=False, cf=None):
         """pool = stories (or (sign, story)); mk(story, sign) makes the problem"""
         p = list(pool); keep or s.r.shuffle(p); assert len(p) > 6, (s.slug, len(p)); x = [s.pick(lambda t=t: mk(t), cf if i == 0 and cf else (lambda z: True)) for i, t in enumerate(p[:7])]; s.left = p[7:]
+        if len({getattr(v, 'N', '') for v in x}) > 1:          # + and − (or × and ÷) in one set: one name for the step, so that the steps follow the cards
+            for v in x: v.N = 'Work it out'
         two = isinstance(x[0], W2); x[0].name = name if two and name != 'Solve a word problem' else getattr(x[0], 'name', name); w = word2 if two else word; return s.type(name, x[0].chart() if two else x[0].chart(name), [w(x[1], 1), w(x[2], 0)], [w(v) for v in x[3:]])
     def done(s, types, ex):
         for p in [p for t in types for p in [*t['finish'], *t['own']]] + ex: p['tools'] = p['tools'][:3]

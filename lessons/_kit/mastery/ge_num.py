@@ -28,7 +28,7 @@ def two(a, b, sign='', y=24, h=56):
 class Seq(G):
     """5 numbers with the same jump k; hide = which places are not there"""
     q = 'm'
-    def __init__(s, a, k, hide=(3, 4), n=5): s.v = [a + k * i for i in range(n)]; s.k, s.h = k, hide; s.i = hide[0]; s.a = ', '.join(str(s.v[i]) for i in hide); s.e = ''; s.d = abs(k); s.w = 'more' if k > 0 else 'less'; s.title = 'Find the missing number' if len(hide) == 1 else ('Count on' if k > 0 else 'Count back') + (f' in {s.d}s' if s.d < 4 else ''); s.r = s.v[s.i]
+    def __init__(s, a, k, hide=(3, 4), n=5): s.v = [a + k * i for i in range(n)]; s.k, s.h = k, hide; s.i = hide[0]; s.a = ', '.join(str(s.v[i]) for i in hide); s.e = ''; s.d = abs(k); s.w = 'more' if k > 0 else 'less'; s.title = 'Find the missing number' if len(hide) == 1 else ('Count on' if k > 0 else 'Count back') + (f' by {s.d}s' if s.d < 4 else ''); s.r = s.v[s.i]
     def ok(s): return min(s.v) >= 0 and max(s.v) <= 120
     def key(s): return s.v[0], s.k, s.h
     def lv(s): return s.d * 0 + max(s.v)
@@ -40,11 +40,11 @@ class Seq(G):
     def fin(s): return f'So the {"missing number is" if len(s.h) == 1 else "next 2 numbers are"} {s.a}'
     S = property(lambda s: '+' if s.k > 0 else M)
     def how(s):
-        a = s.v[s.i - 1]; r = s.v[s.i]; z = [f'Each number is [[{s.d}]] {s.w}.', f'{"Next" if len(s.h) > 1 else f"After {a}"}: {a} {s.S} {s.d} = [[{r}]]']
-        return z + ([f'Then: {r} {s.S} {s.d} = [[{s.v[s.i + 1]}]]'] if len(s.h) > 1 else [f'Check: {r} {s.S} {s.d} = [[{s.v[s.i + 1]}]]'] if s.i + 1 < len(s.v) else [])
-    def say(s): return f'Each number is {s.d} {s.w}. / So I count {"on" if s.k > 0 else "back"} in {s.d}s.'
+        a = s.v[s.i - 1]; r = s.v[s.i]; z = [f'Find the jump: [[{s.d}]] {s.w}', f'Make the next jump: {a} {s.S} {s.d} = [[{r}]]']
+        return z + ([f'Jump again: {r} {s.S} {s.d} = [[{s.v[s.i + 1]}]]'] if len(s.h) > 1 else [f'Check: {r} {s.S} {s.d} = [[{s.v[s.i + 1]}]]'] if s.i + 1 < len(s.v) else [])
+    def say(s): return f'Each number is {s.d} {s.w}. / So I count {"on" if s.k > 0 else "back"} by {s.d}s.'
     def cv(s):
-        r = {1: 'Use a number track.', 2: 'Put counters in 2s.', 3: 'Put cubes in towers of 3.', 5: 'Put counters in 5s.', 10: 'Use tens rods.'}[s.d]
+        r = {1: 'Use a number track.', 2: 'Put counters in groups of 2.', 3: 'Put cubes in towers of 3.', 5: 'Put counters in groups of 5.', 10: 'Use tens rods.'}[s.d]
         return ([r, f'Start at {s.v[0]}.', f'{"Put 1 more" if s.d == 1 and s.k > 0 else f"Add {s.d}" if s.k > 0 else f"Take away {s.d}"} each time. Say the number.'], ['Draw a number line.', f'Start at {s.v[0]}. Jump {"on" if s.k > 0 else "back"} {s.d} each time.', 'Write the number where you land.'])
     def tools(s):
         d = s.d; lo, hi = min(s.v), max(s.v); a, r = s.v[s.i - 1], s.v[s.i]; q = {1: 10, 2: 10, 3: 15, 5: 25, 10: 50}[d]; L_ = lo // q * q if d != 3 else lo // 3 * 3 // 15 * 15; H_ = -(-hi // q) * q; H_ = H_ if H_ > L_ else H_ + q; H_ = H_ if (H_ - L_) // d > 8 else H_ + q
@@ -58,12 +58,11 @@ class Seq(G):
             if 0 < i <= n: o += arc(round(x - g + 2, 1), round(x - 3, 1), y - 21, True, s.S + str(s.d), RE)
         return o
     def figs(s): return s.path(0, s.h), s.path(len(s.v) - 1, (), lit=s.h)
-    def pic1(s): return s.path(s.i - 1 or 1, s.h) if s.i > 1 else s.path(0, s.h)
     def cards(s):
         V, i, d = s.v, s.i, s.d; a, r = V[i - 1], V[i]; j = 0 if i > 1 else i + 1; f = 'Count on' if s.k > 0 else 'Count back'
         c = [('Find the jump', f'{{b:{V[j]}}} to {{b:{V[j + 1]}}} is {{r:{d} {s.w}}}. Each jump is the same.', s.path(i - 1, s.h) if i > 1 else s.path(0, s.h)), ('Make the next jump', f'{{b:{a}}} {s.S} {{r:{d}}} = {{y:{r}}}.', s.path(i, s.h[1:], lit=(i,)))]
         c += [('Jump again', f'{r} {s.S} {{r:{d}}} = {{y:{V[i + 1]}}}. {{g:✓}}', s.path(i + 1, (), lit=s.h))] if len(s.h) > 1 else [('Check', f'{{y:{r}}} {s.S} {{r:{d}}} = {V[i + 1]}. It fits. {{g:✓}}', s.path(i + 1, (), lit=s.h))]
-        w, why = s.wrong(); return c, f'{f} in {d}s each time. After {a} comes {r}, <b>not</b> {s.bad(i)}.', f'“{f} in {d}s: {", ".join(map(str, V))}.”'
+        w, why = s.wrong(); return c, f'{f} by {d}s each time. After {a} comes {r}, <b>not</b> {s.bad(i)}.', f'“{f} by {d}s: {", ".join(map(str, V))}.”'
     def bad(s, i):
         a = s.v[i - 1]; k = s.k
         if s.d == 1: return a + (11 if k > 0 else -10 if a >= 10 else -2) if (a % 10 == (9 if k > 0 else 0)) else a + 2 * k
@@ -77,7 +76,7 @@ class SeqR(Seq):
     fix = 'Make the same jump each time.'
     def __init__(s, a, k): Seq.__init__(s, a, k, (3,), 4); s.a = str(s.v[3]); s.solve = f'{s.v[2]} {s.S} {s.d} = [[{s.a}]]'; s.eqn = f'{s.v[2]} {s.S} {s.d} = {s.a}'
     def key(s): return s.v[0], s.k
-    def claim(s, who, v): return f'{who} counts {"" if s.k > 0 else "back "}in {s.d}s: {", ".join(map(str, s.v[:3]))}, {v}.'
+    def claim(s, who, v): return f'{who} counts {"" if s.k > 0 else "back "}by {s.d}s: {", ".join(map(str, s.v[:3]))}, {v}.'
     def fill(s, v): return f'{", ".join(map(str, s.v[:3]))}, {v}'
     def sq(s): return s.eqn.replace(f'= {s.a}', '= ?')
     def tools(s): return Seq.tools(s)[:2]
@@ -94,7 +93,7 @@ class Btw(G):
     def text(s): return f'Which 2 tens is {s.n} between?'
     def show(s): return f'{s.n} is between ? and ?'
     def fin(s): return f'{s.n} is between {s.a}'
-    def how(s): return [f'{s.n} has {s.n // 10} {"ten" if s.n < 20 else "tens"}. The ten before is [[{s.lo}]].', f'The ten after is [[{s.hi}]].', f'So {s.n} is between {s.lo} and [[{s.hi}]].']
+    def how(s): return [f'Look at the tens: the ten before is [[{s.lo}]]', f'Find the next ten: [[{s.hi}]]', f'Put it on the line: between {s.lo} and [[{s.hi}]]']
     def say(s): return f'{s.n} is more than {s.lo}. / {s.n} is less than {s.hi}.'
     def cv(s): return ([f'Make {s.n} with base 10.', f'Take away the ones. Now you have {s.lo}.', f'Put 1 more ten. Now you have {s.hi}.'], ['Draw a line with 10 small spaces.', f'Write {s.lo} and {s.hi} at the ends.', f'Mark {s.n}.'])
     def tools(s): return [nl0(0, 100, 10), b10(s.lo, 10)]
@@ -107,7 +106,7 @@ class Btw(G):
         return o + (f'<circle cx="{X_(s.n):.1f}" cy="{y}" r="6" fill="{BL}"/>' + tx(round(X_(s.n), 1), y - 16, s.n, 20, BL) if m else '')
     def figs(s): return s.line(True, False), s.line(True, True, lit=(s.lo, s.hi))
     def cards(s):
-        t = s.n // 10; return [('Look at the tens', f'{{b:{s.n}}} has {{y:{tens(t)}}}. So the ten before is {{y:{s.lo}}}.', TOx(t, s.n % 10, 16, (0,))), ('Find the next ten', f'1 more ten is {{y:{s.hi}}}.', tline((s.lo, s.hi), y=54, lo=max(0, s.lo - 10), hi=min(100, s.hi + 10) if s.lo else 30)), ('Put it on the line', f'{{b:{s.n}}} is {s.n % 10} after {s.lo}. {{g:✓}}', s.line(lit=(s.lo, s.hi)))], f'{s.n} is <b>not</b> between {s.hi} and {s.hi + 10}. It has only {tens(t)}.' if s.hi < 100 else f'{s.n} is less than 100, so 100 is the ten after it.', f'“{s.n} is between {s.lo} and {s.hi}.”'
+        t = s.n // 10; return [('Look at the tens', f'{{b:{s.n}}} has {{y:{tens(t)}}}. So the ten before is {{y:{s.lo}}}.', TOx(t, s.n % 10, 16, (0,))), ('Find the next ten', f'1 more ten is {{y:{s.hi}}}.', tline((s.lo, s.hi), y=54, lo=max(0, s.lo - 10), hi=min(100, s.hi + 10) if s.lo else 30)), ('Put it on the line', f'{{b:{s.n}}} is between {{y:{s.lo}}} and {{y:{s.hi}}}. {{g:✓}}', s.line(lit=(s.lo, s.hi)))], f'{s.n} is <b>not</b> between {s.hi} and {s.hi + 10}. It has only {tens(t)}.' if s.hi < 100 else f'{s.n} is less than 100, so 100 is the ten after it.', f'“{s.n} is between {s.lo} and {s.hi}.”'
 class Near(Btw):
     title = 'Find the closer ten'
     def __init__(s, n): Btw.__init__(s, n); u = n % 10; s.c = s.lo if u < 5 else s.hi; s.far = s.hi if u < 5 else s.lo; s.x, s.y = min(u, 10 - u), max(u, 10 - u); s.a = str(s.c)
@@ -116,7 +115,7 @@ class Near(Btw):
     show = text; q = True
     def fin(s): return f'{s.n} is closer to {s.a}'
     def sq(s): return f'Round {s.n} to the nearest 10.'
-    def how(s): return [f'The 2 tens are {s.lo} and [[{s.hi}]].', f'To {s.c}: [[{s.x}]]. To {s.far}: {s.y}.', f'So {s.n} is closer to [[{s.c}]].']
+    def how(s): return [f'Find the 2 tens: {s.lo} and [[{s.hi}]]', f'Count to each ten: [[{s.x}]] to {s.c}, {s.y} to {s.far}', f'Choose the closer ten: [[{s.c}]]']
     def say(s): return f'{s.n} is only {s.x} from {s.c}. / It is {s.y} from {s.far}.'
     def cv(s): return ([f'Make {s.n} with base 10.', f'Find how many you need to get to {s.hi}. Find how many you take away to get to {s.lo}.', 'Choose the smaller number.'], ['Draw a line with 10 small spaces.', f'Write {s.lo} and {s.hi} at the ends. Mark {s.n}.', 'Count the spaces to each end.'])
     def tools(s): return [nl0(s.lo, s.hi, 1), dict(k='rounding', n=s.n, to=10)]
@@ -135,7 +134,7 @@ class Half(Btw):
     def text(s): return f'Which number is halfway between {s.lo} and {s.hi}?'
     show = text
     def fin(s): return f'{s.n} is halfway between {s.lo} and {s.hi}'
-    def how(s): return [f'From {s.lo} to {s.hi} is [[{2 * s.d}]].', f'Half of {2 * s.d} is [[{s.d}]].', f'{s.lo} + {s.d} = [[{s.n}]]']
+    def how(s): return [f'Look at the ends: {s.lo} to {s.hi} is [[{2 * s.d}]]', f'Find the middle: half of {2 * s.d} is [[{s.d}]]', f'Name the number: {s.lo} + {s.d} = [[{s.n}]]']
     def say(s): return f'Halfway is in the middle. / It is {s.d} from {s.lo} and {s.d} from {s.hi}.'
     def cv(s): return ([f'Put a card with {s.lo} and a card with {s.hi} on the ends of a string.', 'Fold the string in half.', f'Put the card {s.n} on the fold.'], [f'Draw a line from {s.lo} to {s.hi}.', 'Mark the middle.', f'Count from {s.lo}: it is {s.n}.'])
     def tools(s): u = 1 if 2 * s.d <= 20 else 10; return [nl0(s.lo, s.hi, u), nl([s.lo, s.n, s.hi], s.lo, s.hi, u)][:1] + [b10(s.lo, s.d, '+') if s.lo else pw(s.hi, [s.d, '?'], s.d)]
@@ -163,8 +162,8 @@ class Cmp(G):
     def fin(s): return s.a
     def how(s):
         A, B, g = s.A, s.B, s.g; t, u = A // 10, B // 10
-        if A == B: return [f'Tens: {t} and {u} are [[the same]].', f'Ones: {A % 10} and {B % 10} are [[the same]].', f'So {A} [[=]] {B}']
-        return [f'Tens: {t} and {u} are the same.', f'Ones: {A % 10} [[{g}]] {B % 10}', f'So {A} [[{g}]] {B}'] if s.T else [f'Tens: {t} [[{g}]] {u}', f'So {A} [[{g}]] {B}']
+        if A == B: return [f'Compare the tens: {t} and {u} are [[the same]]', f'Compare the ones: {A % 10} and {B % 10} are [[the same]]', f'Write the sign: {A} [[=]] {B}']
+        return [f'Compare the tens: {t} and {u} are [[the same]]', f'Compare the ones: {A % 10} [[{g}]] {B % 10}', f'Write the sign: {A} [[{g}]] {B}'] if s.T else [f'Make both numbers: {A} and {B}', f'Compare the tens: {t} [[{g}]] {u}', f'Write the sign: {A} [[{g}]] {B}']
     def say(s): t, u = s.A // 10, s.B // 10; return ('The tens and the ones are the same.' if s.A == s.B else f'The tens are the same. / {ones(s.A % 10)} is {WD[s.g].replace("less", "less")} {ones(s.B % 10)}.') if s.T else f'I look at the tens first. / {tens(t)} is {WD[s.g]} {tens(u)}.'
     def cv(s): return ([f'Make {s.A} and {s.B} with base 10.', 'Compare the tens rods first.', 'If the tens are the same, compare the ones.'], [f'Draw the tens and ones for {s.A}.', f'Draw the tens and ones for {s.B}.', 'Compare the tens, then the ones.'])
     def tools(s): lo, hi = sorted((s.A, s.B)); L_, H_ = lo // 10 * 10, -(-hi // 10) * 10; H_ = H_ if H_ > L_ else L_ + 10; return [dict(k='compare', a=s.A, b=s.B), nl0(L_, H_, 1 if H_ - L_ <= 30 else 10), bar(mode='compare', a=s.A, b=s.B)][::1 if s.A != s.B else 2]
@@ -189,8 +188,9 @@ class CmpS(G):
     def sq(s): return f'{s.x} ___ {s.y}'
     def fin(s): return s.a
     def how(s):
-        if s.same: return [f'Both sides have [[{s.c}]].', f'Other parts: {s.p} [[{s.g}]] {s.q_}', f'So {s.l} [[{s.g}]] {s.m}']
-        return [f'{s.l} = [[{s.x}]]'] * isinstance(s.L, tuple) + [f'{s.m} = [[{s.y}]]'] * isinstance(s.R, tuple) + [f'{s.x} [[{s.g}]] {s.y}', f'So {s.l} [[{s.g}]] {s.m}'][(1 if isinstance(s.L, tuple) and isinstance(s.R, tuple) and 0 else 0):]
+        if s.same: return [f'Find the same part: [[{s.c}]]', f'Compare the other parts: {s.p} [[{s.g}]] {s.q_}', f'Write the sign: {s.l} [[{s.g}]] {s.m}']
+        e = lambda t, w, v: f'{w} = [[{v}]]' if isinstance(t, tuple) else f'[[{v}]]'
+        return ['Find the left side: ' + e(s.L, s.l, s.x), 'Find the right side: ' + e(s.R, s.m, s.y), f'Compare: {s.x} [[{s.g}]] {s.y}']
     def say(s): return f'Both sides have {s.c}. / So I compare {s.p} and {s.q_}.' if s.same else f'I find each side first. / Then I compare {s.x} and {s.y}.'
     def cv(s): return ([f'Make {s.l} with cubes.', f'Make {s.m} with cubes.', 'Put the towers side by side.'], [f'Draw a bar for {s.l}.', f'Draw a bar for {s.m} under it.', 'See which bar is longer.'])
     def tools(s): return [dict(k='compare', a=s.x, b=s.y), nl0(min(s.x, s.y) // 10 * 10, max(-(-max(s.x, s.y) // 10) * 10, min(s.x, s.y) // 10 * 10 + 10), 1), bar(mode='compare', a=s.x, b=s.y)][::1 if s.l.count('+') and s.m.count('+') else 2][:2]
@@ -218,7 +218,7 @@ class Ord(G):
     def show(s): return ', '.join(f'{v}{s.u}' for v in s.L)
     def sq(s): return f'Put the numbers in order from {"greatest to smallest" if s.dn else "smallest to greatest"}: ' + ', '.join(map(str, s.L))
     def fin(s): return f'The order is {s.a}'
-    def how(s): return [f'The {s.w[0]} is [[{s.o[0]}{s.u}]].', f'The {s.w[1]} is [[{s.o[2]}{s.u}]].', f'Write: [[{s.a}]]']
+    def how(s): return [f'Compare the tens: {s.L[0] // 10}, {s.L[1] // 10} and [[{s.L[2] // 10}]]', f'Find the {s.w[0]}: [[{s.o[0]}{s.u}]]', f'Put them in order: [[{s.a}]]']
     def say(s): t = [v // 10 for v in s.o]; return f'I look at the tens first. / {"The tens are the same for 2 numbers, so I look at the ones too." if len(set(t)) < 3 else f"{s.o[0]} has the {"most" if s.dn else "fewest"} tens."}'
     def cv(s): return ([f'Make {s.L[0]}, {s.L[1]} and {s.L[2]} with base 10.', 'Compare the tens, then the ones.', f'Put them in a line from {s.w[0]} to {s.w[1]}.'], ['Draw a number line.', f'Mark {s.L[0]}, {s.L[1]} and {s.L[2]}.', f'Read from {"right to left" if s.dn else "left to right"}.'])
     def tools(s): lo, hi = min(s.L) // 10 * 10, -(-max(s.L) // 10) * 10; return [nl0(lo, hi, 10 if hi - lo > 30 else 1), dict(HU)] if not s.dn else [nl0(lo, hi, 10 if hi - lo > 30 else 1), dict(k='compare', a=s.o[0], b=s.o[1])]
@@ -248,7 +248,7 @@ class Who(G):
     sa = property(lambda s: s.a if len(s.L) == 2 else ', '.join(map(str, sorted(s.L))))
     def fin(s): return f'So {s.a} {s.vb} {s.m} {s.u}'
     def how(s):
-        A = s.L; return [f'Compare: {A[0]} [[{sg(*A)}]] {A[1]}', f'The {"smaller" if s.f else "greater"} number is [[{s.v}]].', f'Name: [[{s.a}]]'] if len(A) == 2 else [f'In order: [[{", ".join(map(str, sorted(A)))}]]', f'Name: [[{s.a}]]']
+        A = s.L; return ['Write each name.', 'Compare: ' + (f'{A[0]} [[{sg(*A)}]] {A[1]}' if len(A) == 2 else f'[[{", ".join(map(str, sorted(A)))}]]'), f'Write the name: [[{s.a}]]']
     def say(s): return f'{s.v} is the {("smaller" if s.f else "greater") if len(s.L) == 2 else ("smallest" if s.f else "greatest")} number. / So {s.a} {s.vb} {s.m}.'
     def cv(s): return (['Make each number with base 10.', 'Compare the tens, then the ones.', 'Say the name.'], ['Draw a number line.', 'Mark each number. Write the name next to it.', f'Find the number that is farthest to the {"left" if s.f else "right"}.'])
     def tools(s): lo, hi = min(s.L) // 10 * 10, -(-max(s.L) // 10) * 10; hi = max(hi, lo + 10); n_ = nl0(lo, hi, 1 if hi - lo <= 30 else 10); return [dict(k='compare', a=s.L[0], b=s.L[1]), bar(mode='compare', a=s.L[0], b=s.L[1])] if len(s.L) == 2 else [dict(HU), (lambda A: dict(k='compare', a=A[0], b=A[1]))(sorted(s.L)[:2] if s.f else sorted(s.L)[-2:])]
@@ -259,7 +259,7 @@ class Who(G):
     def figs(s): return s.tab(), s.tab(True)
     def cards(s):
         A = s.L; g = ("smaller" if s.f else "greater") if len(A) == 2 else ("smallest" if s.f else "greatest")
-        return [('Write each name', 'Put each name with its number.', s.tab()), ('Compare the numbers', f'Tens first, then ones. The {g} number is {{y:{s.v}}}.', lines((X(f'{A[0]} {sg(*A)} {A[1]}') if len(A) == 2 else ', '.join(map(str, sorted(A))), '#111'), z=32, y=74)), ('Write the name', f'{s.v} goes with {{y:{s.a}}}. {{g:✓}}', s.tab(True))], f'The question asks <b>who</b>. Write the name, not the number.', f'“{s.v} is the {g} number. So {s.a} {s.vb} {s.m}.”'
+        return [('Write each name', 'Put each name with its number.', s.tab()), ('Compare', f'Tens first, then ones. The {g} number is {{y:{s.v}}}.', lines((X(f'{A[0]} {sg(*A)} {A[1]}') if len(A) == 2 else ', '.join(map(str, sorted(A))), '#111'), z=32, y=74)), ('Write the name', f'{s.v} goes with {{y:{s.a}}}. {{g:✓}}', s.tab(True))], f'The question asks <b>who</b>. Write the name, not the number.', f'“{s.v} is the {g} number. So {s.a} {s.vb} {s.m}.”'
 
 
 # ------------------------------------------------------------------ tens and ones
@@ -279,9 +279,9 @@ class TO(G):
     def fin(s): return {'num': s.fill(s.n), 'to': f'So {s.n} = {s.a}', 'grp': f'So {s.n} is {s.a}', 'st': f'So the answer is {s.a}'}[s.m]
     def how(s):
         t, u, n = s.t, s.u, s.n
-        if s.m == 'num': return [f'{tens(t)} is [[{t * 10}]].', f'{ones(u)} is [[{u}]].', f'{t * 10} + {u} = [[{n}]]']
-        if s.m == 'st': return [f'{t} groups of 10 is [[{t * 10}]].', f'{t * 10} + {u} = [[{n}]]', f'Unit: [[{s.a}]]']
-        return [f'The tens digit is [[{t}]].', f'The ones digit is [[{u}]].', f'Write: [[{s.a}]]'] if s.m == 'to' else [f'{n} is {t * 10} and [[{u}]].', f'{t * 10} is [[{t}]] groups of 10.', f'Write: [[{s.a}]]']
+        if s.m == 'num': return [f'Count the tens: {tens(t)} is [[{t * 10}]]', f'Count the ones: [[{u}]]', f'Write the number: {t * 10} + {u} = [[{n}]]']
+        if s.m == 'st': return [f'Count the tens: {t} groups of 10 is [[{t * 10}]]', f'Count the ones: [[{u}]] more', f'Put them together: {t * 10} + {u} = [[{s.a}]]']
+        return [f'Look at the places in {n}.', f'Read the tens: [[{t}]] {"ten" if t == 1 else "tens"}', f'Read the ones: [[{u}]] {"one" if u == 1 else "ones"}'] if s.m == 'to' else [f'Make groups of 10 from {n} straws.', f'Count the groups: [[{t}]] {"group" if t == 1 else "groups"} of 10', f'Count what is left: [[{u}]] {"one" if u == 1 else "ones"}']
     def say(s): return f'I count the tens first. / Then I count the ones.' if s.m in ('num', 'st') else f'The {s.t} means {tens(s.t)}. / The {s.u} means {ones(s.u)}.'
     def cv(s): w = 'straws' if s.m == 'grp' else 'base 10'; return ([f'Take {tens(s.t)} and {ones(s.u)} of {w}.' if s.m != 'grp' else f'Take {s.n} straws.', f'Count the tens: {", ".join(str(10 * i) for i in range(1, s.t + 1))}.' if s.m != 'grp' else 'Put a band on each group of 10.', f'Count on the ones to {s.n}.' if s.m != 'grp' else 'Count the groups. Count the straws that are left.'], [f'Draw {s.t} long lines for the tens.' if s.t > 1 else 'Draw 1 long line for the ten.', f'Draw {s.u} small dots for the ones.' if s.u > 1 else 'Draw 1 small dot for the one.', f'Write {s.n} in a T O chart.'])
     def tools(s): return [b10(s.t * 10, s.u, '+'), bnd(s.n), pw('?', [s.t * 10, s.u], s.n)] if s.m == 'st' else [b10(s.n), bnd(s.n), arrow(s.n)] if s.m in ('to', 'grp') else [pw('?', [s.t * 10, s.u], s.n), arrow(s.n), bnd(s.n)]
@@ -292,7 +292,7 @@ class TO(G):
             c = [('Count the tens', f'{{b:{tens(t)}}} is {{b:{t * 10}}}.' if s.m == 'num' else f'{{b:{t} groups of 10}} is {{b:{t * 10}}}.', bl(0)), ('Count the ones', f'{{o:{ones(u)}}} is {{o:{u}}}.' if s.m == 'num' else f'There are {{o:{u} more}}.', bl(1)), ('Write the number' if s.m == 'num' else 'Put them together', f'{{b:{t * 10}}} + {{o:{u}}} = {{y:{n}}}. {{g:✓}}' if s.m == 'num' else f'{{b:{t * 10}}} + {{o:{u}}} = {{y:{n}}}. The answer is {s.a}. {{g:✓}}', TOx(t, u))]
             return c, f'Tens go first. The number is <b>not</b> {u}{t}.' if s.m == 'num' and u != t else f'Each group has 10. Do not add {t} and {u}.', f'“{tens(t)} and {ones(u)} is {n}.”'
         if s.m == 'to': c = [('Look at the places', f'{{b:{t}}} is in the tens place. {{o:{u}}} is in the ones place.', TOx(t, u)), ('Read the tens', f'{{b:{t}}} means {{b:{tens(t)}}}. That is {t * 10}.', bl(0)), ('Read the ones', f'{{o:{u}}} means {{o:{ones(u)}}}. {{g:✓}}', bl(1))]
-        else: c = [('Make groups of 10', f'Count 10 straws. Put a band on them. Do it again.', blocks(24, [(1, 0, B5, 0, 0, '1 group of 10')], h=70)), ('Count the groups', f'{n} makes {{b:{t} groups of 10}}.', bl(0)), ('Count what is left', f'{{o:{ones(u)}}} {"is" if u == 1 else "are"} left. {{g:✓}}', bl(1))]
+        else: c = [('Make groups of 10', f'Count 10 straws. Put a band on them. Do it again and again.', blocks(24, [(t, 0, B5), (0, u, O5)], h=70, gap=30, lab=False)), ('Count the groups', f'{n} makes {{b:{t} groups of 10}}.', bl(0)), ('Count what is left', f'{{o:{ones(u)}}} {"is" if u == 1 else "are"} left. {{g:✓}}', bl(1))]
         return c, f'The {t} is {tens(t)}. It is worth {t * 10}, <b>not</b> {t}.', f'“{n} is {tens(t)} and {ones(u)}.”'
     fix = 'Tens go first, then ones.'
     def wrong(s): return (f'{s.u}{s.t}', 'turned the digits around') if s.u != s.t else ('', '')
@@ -320,10 +320,10 @@ class Sp(G):
     def fin(s): return s.fill(s.a)
     def how(s):
         w, A, B = s.w, s.A, s.B; t, u = divmod(w, 10)
-        if s.f == 'jo': return [f'{A} is [[{A // 10}]] {"ten" if A == 10 else "tens"}. {B} is [[{B}]] {"one" if B == 1 else "ones"}.', f'Write the tens digit, then the ones digit: [[{w}]]']
-        if s.f == 'ex': return [f'The {t} is {tens(t)}: [[{A}]]', f'The {u} is {ones(u)}: [[{B}]]', f'So {w} = [[{s.a}]]']
-        if s.std: return [f'{w} is {tens(t)} and [[{u}]] {"one" if u == 1 else "ones"}.', f'Check: {A} + [[{B}]] = {w}'] if s.f == 0 else [f'{w} is [[{t}]] {"ten" if t == 1 else "tens"} and {ones(u)}.', f'Check: [[{A}]] + {B} = {w}']
-        x = A // 10; return [f'{w} is {t} tens and {ones(u)}.', f'Use {tens(x)}. {tens(t - x).capitalize()} {"is" if t - x == 1 else "are"} left: [[{(t - x) * 10}]]', f'{(t - x) * 10} + {u} = [[{B}]]'] if s.f == 0 else [f'{B} is {tens(B // 10)} and {ones(u)}.', f'{w} has {t} tens. {t} {M} {B // 10} = [[{x}]]', f'So the first part is [[{A}]].']
+        if s.f == 'jo': return [f'Look at the tens: {A} is [[{A // 10}]] {"ten" if A == 10 else "tens"}', f'Look at the ones: {B} is [[{B}]] {"one" if B == 1 else "ones"}', f'Write the number: [[{w}]]']
+        if s.f == 'ex': return [f'Look at the places in {w}.', f'Write the value: {tens(t)} is [[{A}]]', f'Add the values: {w} = [[{s.a}]]']
+        if s.std: return [f'Make the number: {w}', f'Split it: {A} and [[{B}]]' if s.f == 0 else f'Split it: [[{A}]] and {B}', f'Find the missing part: [[{s.a}]]']
+        return [f'Make the number: {w}', f'Move {B if s.f else A} to one side.', f'Count what is left: [[{s.a}]]']
     def say(s): return f'{s.w} has {tens(s.w // 10)} and {ones(s.w % 10)}. / ' + (f'{s.A} and {s.B} make {s.w}.')
     def cv(s): return ([f'Make {s.w} with base 10.', f'Move {tens(s.A // 10)} to one side.', 'Count what is left.'], ['Draw a part-whole model.', f'Write {s.w} at the top.', f'Write {s.A} in one part and {s.B} in the other part.']) if s.f != 'jo' else ([f'Take {tens(s.A // 10)}.', f'Take {ones(s.B)}.', 'Say the number.'], ['Draw a T O chart.', f'Write {s.A // 10} in the tens and {s.B} in the ones.', 'Read the number.'])
     def tools(s):
@@ -361,8 +361,8 @@ class WN(G):
     T1 = property(lambda s: s.n < 20 or not s.u)
     def how(s):
         t, u = s.t, s.u; T_ = TN[t]
-        if s.f == 'w': return [f'{s.n} is {tens(t)} and {ones(u)}.', f'The word is [[{s.w}]].'] if s.n < 20 else [f'{tens(t)} is [[{T_}]].', 'There are no ones.', f'The word is [[{s.w}]].'] if not u else [f'{tens(t)} is [[{T_}]].', f'{ones(u)} is [[{ON[u]}]].', f'Put a hyphen between them: [[{s.w}]]']
-        return [f'{s.w.capitalize()} is {tens(t)} and [[{u}]] {"one" if u == 1 else "ones"}.', f'So the number is [[{s.n}]].'] if s.n < 20 or not u else [f'{T_.capitalize()} is [[{t}]] tens.', f'{ON[u].capitalize()} is [[{u}]] {"one" if u == 1 else "ones"}.', f'So the number is [[{s.n}]].']
+        if s.f == 'w': return [f'Look at the tens: {tens(t)} is [[{T_}]]', f'Look at the ones: {ones(u)} is [[{ON[u]}]]' if u else 'Look at the ones: there are [[0]]', f'Write the word: [[{s.w}]]']
+        return [f'Read the first word: {T_} is [[{t}]] tens', f'Read the next word: {ON[u]} is [[{u}]] {"one" if u == 1 else "ones"}' if u else 'Read the next word: no word means [[0]] ones', f'Write the digits: [[{s.n}]]']
     def say(s): return f'{s.n} has {tens(s.t)}' + (f' and {ones(s.u)}.' if s.u else ' and no ones.') + (f' / I say {TN[s.t]}' + (f' and then {ON[s.u]}.' if s.u else '.') if s.n > 19 else f' / I say {s.w}.')
     def cv(s): return ([f'Make {s.n} with base 10.', 'Say the tens. Then say the ones.', 'Find the word cards.'], ['Draw a T O chart.', f'Write {s.t} in the tens and {s.u} in the ones.', 'Write the word for each part.'])
     def tools(s): return [b10(s.n), arrow(s.n) if s.u else pv(s.n), pv(s.n) if s.u else bnd(s.n)][:3 if s.u else 2]
@@ -371,13 +371,20 @@ class WN(G):
     def figs(s): return TOx(s.t, s.u), TOx(s.t, s.u, 6, h=50) + lines((s.w if s.f == 'w' else f'{s.w}', '#111', 1), z=22, y=118)
     def cards(s):
         t, u, n = s.t, s.u, s.n; c1 = ('Look at the tens', f'{{b:{tens(t)}}} is {{b:{TN[t]}}}.', TOx(t, u, 16, (0,))); c2 = ('Look at the ones', f'{{o:{ones(u)}}} is {{o:{ON[u]}}}.', TOx(t, u, 16, (1,)))
-        if s.f == 'w': return [c1, c2, ('Write both words', f'Put a small line between them: {{y:{s.w}}}. {{g:✓}}', lines((s.w, '#111', 1), z=26, y=76))], f'We say the tens first. {n} is <b>not</b> {wd(u * 10 + t)}.', f'“{n} is {s.w}.”'
+        if s.f == 'w': return [c1, c2, ('Write the word', f'Put a small line between the 2 words: {{y:{s.w}}}. {{g:✓}}', lines((s.w, '#111', 1), z=26, y=76))], f'We say the tens first. {n} is <b>not</b> {wd(u * 10 + t)}.', f'“{n} is {s.w}.”'
         return [('Read the first word', f'{{b:{TN[t]}}} is {{b:{tens(t)}}}.', lines((TN[t], BL), (f'{t}0', BL), z=30, y=54, g=50)), ('Read the next word', f'{{o:{ON[u]}}} is {{o:{ones(u)}}}.', lines((ON[u], OR), (u, OR), z=30, y=54, g=50) if 0 else lines((ON[u], OR), (str(u), OR), z=30, y=54, g=50)), ('Write the digits', f'{{b:{t}}} in the tens. {{o:{u}}} in the ones. {{g:✓}}', TOx(t, u))], f'{s.w.capitalize()} is <b>not</b> {t}0{u}. Write 2 digits only.', f'“{s.w.capitalize()} is {tens(t)} and {ones(u)}.”'
     fix = 'Read the tens word first.'
     def wrong(s):
         if 12 < s.n < 20: return f'{s.u}0', f'mixed up {s.w} and {TN[s.u]}'
         if s.n > 20 and s.u and s.n % 4 == 1: return f'{s.t}0{s.u}', 'wrote the 0 too'
         return (f'{s.u}{s.t}', 'turned the digits around') if s.u and s.n > 20 and s.u != s.t else ('', '')
+
+
+def f20(n): return frame(6, 46, [B5] * 10, 21) + ''.join(dot(126 + 19 * (i % 5), 57 + 21 * (i // 5), '', O5, 7.5) for i in range(n - 10))
+class W20(WN):
+    """the words from eleven to twenty: 10 and more"""
+    def how(s): return [f'Think 10 and more: {s.n if s.f == "w" else s.w} is 10 and [[{s.n - 10}]]', f'Listen for teen: [[{"Yes" if 12 < s.n < 20 else "No"}]]', f'Write it: [[{s.a}]]']
+    def work1(s): return f20(s.n)
 
 
 # ------------------------------------------------------------------ odd and even
@@ -394,7 +401,8 @@ class Od(G):
     def fill(s, v): return f'{s.n} is {v}'
     def claim(s, who, v): return f'{who} says {s.n} is {v}.'
     def fin(s): return f'{s.n} is {s.a}'
-    def how(s): return [f'Make pairs. How many are left over? [[{s.n % 2}]]', f'So {s.n} is [[{s.a}]].'] if s.n < 10 else [f'Look at the ones digit: [[{s.n % 10}]]', f'{"Even" if s.a == "even" else "Odd"} numbers end in {s.EV if s.a == "even" else s.OD}.', f'So {s.n} is [[{s.a}]].']
+    def how(s): return [f'Look at the ones: [[{s.n % 10}]]', f'Make pairs: [[{s.n % 2}]] left over', f'Say odd or even: {s.n} is [[{s.a}]]']
+    def work1(s): return TOx(s.n // 10 or '', s.n % 10, 16, (1,))
     def say(s): return f'{s.n} makes pairs with {"none" if s.a == "even" else "1"} left over. / So {s.n} is {s.a}.' if s.n < 20 else f'{s.n} ends in {s.n % 10}. / So {s.n} is {s.a}.'
     def cv(s): return ([f'Take {s.n} counters.' if s.n < 21 else f'Make {s.n} with base 10. Look at the ones.', 'Put them in pairs.', 'See if 1 is left over.'], [f'Draw {s.n % 10 if s.n > 20 else s.n} dots in 2 rows.' if s.n % 10 or s.n < 21 else 'Write the ones digit: 0.', 'Join the pairs.', 'If 1 is alone, the number is odd.'])
     def tools(s): t = dict(k='sorter', items=[s.n], groups=['odd', 'even'], sort='even'); return [t, b10(s.n), dict(HU)] if s.n > 10 else [dict(k='tenframe', count=s.n), t]
@@ -418,13 +426,14 @@ class Evs(Od):
     def text(s): return f'Find the {s.w} numbers: <br>' + ', '.join(map(str, s.L))
     show = text
     def fin(s): return f'The {s.w} numbers are {s.a}'
-    def how(s): return ['Ones digits: ' + ', '.join(str(v % 10) for v in s.L), f'{s.w.capitalize()} numbers end in {s.EV if s.w == "even" else s.OD}.', f'Write: [[{s.a}]]']
+    def how(s): return [f'Look at the ones: {", ".join(str(v % 10) for v in s.L[:3])} and [[{s.L[3] % 10}]]', f'Use the list: {"0, 2, 4, 6, 8" if s.w == "even" else "1, 3, 5, 7, 9"}', f'Write the numbers: [[{s.a}]]']
+    def work1(s): return s.cards()[0][0][2]
     def say(s): return f'{s.w.capitalize()} numbers end in {s.EV if s.w == "even" else s.OD}. / So I look at the ones digit only.'
     def cv(s): return (['Write each number on a card.', 'Look at the ones digit.', 'Make 2 piles: odd and even.'], ['Write the numbers.', 'Put a line under each ones digit.', f'Put a ring around the {s.w} numbers.'])
     def tools(s): return [dict(k='sorter', items=s.L, groups=['odd', 'even'], sort='even'), dict(HU)]
     def bx(s, m, y=40): return ''.join(rect(8 + 52 * i, 48, y, 42, YE if m and v in s.o else '#fff', v, '#111', 22) for i, v in enumerate(s.L))
     def figs(s): return s.bx(0), s.bx(1) + tx(110, 112, f'{s.w}: {s.a}', 20)
-    def cards(s): return [('Look at the ones', 'Look at the last digit of each number.', s.bx(0) + ''.join(f'<path d="M{34 + 52 * i} 76h12" stroke="{RE}" stroke-width="3"/>' for i in range(4))), ('Think of pairs', f'{s.w.capitalize()} numbers end in {s.EV if s.w == "even" else s.OD}.', lines(('even: 0 2 4 6 8', '#111', *([1] if s.w == 'even' else [])), ('odd: 1 3 5 7 9', '#111', *([1] if s.w == 'odd' else [])), z=22, y=54, g=48)), ('Write the numbers', f'{{y:{s.o[0]}}} and {{y:{s.o[1]}}} are {s.w}. {{g:✓}}', s.bx(1))], f'Do not look at the first digit. {s.o[0]} is {s.w} because it ends in {s.o[0] % 10}.', f'“{s.o[0]} and {s.o[1]} are {s.w}.”'
+    def cards(s): return [('Look at the ones', 'Look at the last digit of each number.', s.bx(0) + ''.join(f'<path d="M{34 + 52 * i} 76h12" stroke="{RE}" stroke-width="3"/>' for i in range(4))), ('Use the list', f'{s.w.capitalize()} numbers end in {s.EV if s.w == "even" else s.OD}.', lines(('even: 0 2 4 6 8', '#111', *([1] if s.w == 'even' else [])), ('odd: 1 3 5 7 9', '#111', *([1] if s.w == 'odd' else [])), z=22, y=54, g=48)), ('Write the numbers', f'{{y:{s.o[0]}}} and {{y:{s.o[1]}}} are {s.w}. {{g:✓}}', s.bx(1))], f'Do not look at the first digit. {s.o[0]} is {s.w} because it ends in {s.o[0] % 10}.', f'“{s.o[0]} and {s.o[1]} are {s.w}.”'
 
 
 # ------------------------------------------------------------------ the stories
@@ -444,9 +453,9 @@ def lesson(slug):
     cross = lambda s: any(x // 10 != y // 10 for x, y in zip(s.v, s.v[1:])) and s.v[2] % 10 == (9 if s.k > 0 else 0)
     def stories(cls, pool, name=None, **k): p = pool[:]; L.r.shuffle(p); return L.three([lambda S_=S_: cls(S_) for S_ in p], name=name, **k)
     if t == '10s-on-the-number-line-to-100':
-        a, b = mis([10], 0, 61), mis([-10], 40, 101); ty = [L.three(a), L.three(b, name='Count back in 10s'), L.rt(lambda: C([sr([10], 0, 61), sr([-10], 50, 101)])(), lambda s: s.k > 0)]; ex = [prob(L.pick(a)), prob(L.pick(b))]
+        a, b = mis([10], 0, 61), mis([-10], 40, 101); ty = [L.three(a), L.three(b, name='Count back by 10s'), L.rt(lambda: C([sr([10], 0, 61), sr([-10], 50, 101)])(), lambda s: s.k > 0)]; ex = [prob(L.pick(a)), prob(L.pick(b))]
     elif t == '10s-and-1s-on-the-number-line-to-100':
-        a, b = mis([1], 20, 96), seq([-1], 24, 100); g = lambda s: any(v % 10 == 0 for v in s.v[1:]); ty = [L.three(a, lambda s: s.v[0] % 10 < 5, f=lambda s: s.v[0] % 10 != 0), L.three(b, name='Count back in 1s', f=lambda s: s.v[3] % 10 in (0, 9) or s.v[4] % 10 == 9), L.rt(lambda: C([sr([1], 20, 97), sr([-1], 23, 99)])(), lambda s: s.k > 0, f=lambda s: s.v[2] % 10 == (9 if s.k > 0 else 0))]; ex = [prob(L.pick(a)), prob(L.pick(b, lambda s: s.v[3] % 10 == 9))]
+        a, b = mis([1], 20, 96), seq([-1], 24, 100); g = lambda s: any(v % 10 == 0 for v in s.v[1:]); ty = [L.three(a, lambda s: s.v[0] % 10 < 5, f=lambda s: s.v[0] % 10 != 0), L.three(b, name='Count back by 1s', f=lambda s: s.v[3] % 10 in (0, 9) or s.v[4] % 10 == 9), L.rt(lambda: C([sr([1], 20, 97), sr([-1], 23, 99)])(), lambda s: s.k > 0, f=lambda s: s.v[2] % 10 == (9 if s.k > 0 else 0))]; ex = [prob(L.pick(a)), prob(L.pick(b, lambda s: s.v[3] % 10 == 9))]
     elif t == 'count-in-2s-5s-and-10s':
         a, b = [seq([k], *q) for k, q in zip((5, 2, 10, 5, 2, 10, 5), ((5, 30), (6, 20), (10, 50), (30, 70), (22, 40), (20, 61), (20, 80)))], [seq([-k], *q) for k, q in zip((5, 2, 10, 5, 2, 10, 5), ((25, 50), (12, 30), (50, 90), (40, 90), (30, 60), (60, 101), (55, 101)))]
         ty = [L.three(a, name='Count on'), L.three(b, name='Count back'), L.words(MUL, mul([2, 5, 10]), 'Count equal groups')]; ex = [prob(L.pick(seq([5, 2], 10, 40))), prob(L.pick(seq([-10], 50, 101)))]
@@ -479,8 +488,8 @@ def lesson(slug):
         z = lambda f: lambda: (lambda w: Sp(w, R(1, w // 10) * 10, f))(n2(31)); g = lambda s: 3 < s.w // 10 < 8 and s.w // 10 - s.A // 10 > 1
         ty = [L.three(z(0), g), L.three(z(1), g), L.words(PART, lambda S_: (lambda w: Wd(w, R(1, w // 10) * 10, '-', S_) if w % 10 else None)(n2(31)))]; ex = [prob(L.pick(z(0))), prob(L.pick(z(1)))]
     elif t == 'numbers-to-20':
-        z = lambda f: lambda: (lambda w: Sp(w, 10, f))(R(11, 20)); w = [lambda f=f: WN(R(11, 21), f) for f in 'wnwnnww']; ty = [L.three(z('jo'), lambda s: s.w > 12), L.three([z(0)] * 7, lambda s: s.w > 12, 'Find the ones'), L.type('Number words', None, None, None)]
-        x = [L.pick(lambda: WN(R(13, 20), 'w'))] + [L.pick(k) for k in w[1:]]; W1 = x[0]; ty[2] = L.type('Number words to 20', chart('Number words to 20', str(W1.n), [('Look at the ones', f'{{b:{W1.n}}} is 10 and {{o:{W1.u}}}.', svg(140, frame(6, 46, [B5] * 10, 21) + ''.join(dot(126 + 19 * (i % 5), 57 + 21 * (i // 5), '', O5, 7.5) for i in range(W1.u)))), ('Think of the word', 'Most of these words end in {y:teen}. Teen means 1 ten.', svg(140, lines(('thirteen, fourteen', '#111'), ('fifteen, sixteen', '#111'), ('seventeen, eighteen', '#111'), ('nineteen', '#111'), z=18, y=32, g=30))), ('Write the word', f'{W1.n} is {{y:{W1.w}}}. {{g:✓}}', svg(140, lines((str(W1.n), BL), (W1.w, '#111', 1), z=30, y=54, g=50)))], 'Eleven and twelve do not end in teen. Learn these 2 words.', f'“{W1.n} is {W1.w}.”'), [prob(x[1], 1, True), prob(x[2])], [prob(v) for v in x[3:]]); ex = [prob(L.pick(z('jo'))), prob(L.pick(lambda: WN(R(11, 20), 'w')))]
+        z = lambda f: lambda: (lambda w: Sp(w, 10, f))(R(11, 20)); w = [lambda f=f: W20(R(11, 21), f) for f in 'wnwnnww']; ty = [L.three(z('jo'), lambda s: s.w > 12), L.three([z(0)] * 7, lambda s: s.w > 12, 'Find the ones'), L.type('Number words', None, None, None)]
+        x = [L.pick(lambda: W20(R(13, 20), 'w'))] + [L.pick(k) for k in w[1:]]; W1 = x[0]; ty[2] = L.type('Number words to 20', chart('Number words to 20', str(W1.n), [('Think 10 and more', f'{W1.n} is {{b:10}} and {{o:{W1.u}}}.', svg(140, f20(W1.n))), ('Listen for teen', 'Most of these words end in {y:teen}. Teen means 1 ten.', svg(140, lines(('thirteen, fourteen', '#111'), ('fifteen, sixteen', '#111'), ('seventeen, eighteen', '#111'), ('nineteen', '#111'), z=18, y=32, g=30))), ('Write it', f'{W1.n} is {{y:{W1.w}}}. {{g:✓}}', svg(140, lines((str(W1.n), BL), (W1.w, '#111', 1), z=30, y=54, g=50)))], 'Eleven and twelve do not end in teen. Learn these 2 words.', f'“{W1.n} is {W1.w}.”'), [prob(x[1], 1, True), prob(x[2])], [prob(v) for v in x[3:]]); ex = [prob(L.pick(z('jo'))), prob(L.pick(lambda: W20(R(11, 20), 'w')))]
     elif t == 'write-numbers-to-100-in-words':
         a, b = (lambda: WN(n2(20), 'w')), (lambda: WN(n2(20), 'n')); g = lambda s: s.n > 30 and s.u > 1 and s.u != s.t; ty = [L.three([a, a, a, lambda: WN(R(2, 10) * 10, 'w'), a, a, a], g), L.three(b, g, f=lambda s: s.u), L.rt(lambda: WN(n2(13), 'n'), lambda s: s.n > 30)]; ex = [prob(L.pick(a)), prob(L.pick(b))]
     elif t == 'odd-and-even-numbers':
