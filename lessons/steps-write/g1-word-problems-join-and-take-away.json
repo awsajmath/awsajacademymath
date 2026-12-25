@@ -1,0 +1,3096 @@
+{
+ "warm-0": {
+  "goal": "We find: 10 + 5 = ?",
+  "steps": [
+   "Start at 10.",
+   "Count on 5: 11, 12, 13, 14, 15.",
+   "So 10 + 5 = 15."
+  ],
+  "why": "10 and 5 ones make 15.",
+  "say": [
+   "10 and 5 make 15.",
+   "10 + 5 = 15."
+  ],
+  "answer": "10 + 5 = 15."
+ },
+ "warm-1": {
+  "goal": "We find: 3 tens and 6 ones.",
+  "steps": [
+   "3 tens is 30.",
+   "Count on 6 ones.",
+   "So 3 tens and 6 ones is 36."
+  ],
+  "why": "We write the tens first, then the ones.",
+  "say": [
+   "3 tens is 30.",
+   "3 tens and 6 ones is 36."
+  ],
+  "answer": "3 tens and 6 ones is 36."
+ },
+ "warm-2": {
+  "goal": "We decide: <, > or = for 58 and 85.",
+  "steps": [
+   "58 has 5 tens. 85 has 8 tens.",
+   "5 tens is less than 8 tens.",
+   "So 58 < 85."
+  ],
+  "why": "The number with fewer tens is less.",
+  "say": [
+   "Compare the tens first.",
+   "58 is less than 85."
+  ],
+  "answer": "58 < 85."
+ },
+ "warm-3": {
+  "goal": "We find: 6 + 2 + 4 = ?",
+  "steps": [
+   "Make 10 first: 6 + 4 = 10.",
+   "Count on 2: 11, 12.",
+   "So 6 + 2 + 4 = 12."
+  ],
+  "why": "We can add in any order. 6 and 4 make 10.",
+  "say": [
+   "6 + 4 = 10.",
+   "10 and 2 is 12."
+  ],
+  "answer": "6 + 2 + 4 = 12."
+ },
+ "pre-0": {
+  "goal": "We find: the missing part of 9.",
+  "steps": [
+   "The whole is 9. One part is 6.",
+   "Start at 6. Count on to 9.",
+   "So the missing part is 3. 6 + 3 = 9."
+  ],
+  "why": "6 and 3 make 9.",
+  "say": [
+   "6 and 3 make 9.",
+   "The missing part is 3."
+  ],
+  "answer": "6 + 3 = 9. The missing part is 3."
+ },
+ "pre-1": {
+  "goal": "We find: 7 + 5 = ?",
+  "steps": [
+   "Start at 7.",
+   "7 and 3 make 10. 5 is 3 and 2.",
+   "10 and 2 more is 12.",
+   "So 7 + 5 = 12."
+  ],
+  "why": "We made 10 first. 10 and 2 make 12.",
+  "say": [
+   "7 and 3 make 10.",
+   "5 is 3 and 2.",
+   "10 and 2 is 12."
+  ],
+  "answer": "7 + 5 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 13 − 5 = ?",
+  "steps": [
+   "Start at 13.",
+   "5 is 3 and 2. Jump back 3 to 10.",
+   "Jump back 2 more.",
+   "So 13 − 5 = 8."
+  ],
+  "why": "We got to 10 first. Check: 8 + 5 = 13.",
+  "say": [
+   "Back 3 to 10.",
+   "Back 2 more is 8.",
+   "13 − 5 = 8."
+  ],
+  "answer": "13 − 5 = 8."
+ },
+ "ido-0": {
+  "goal": "We find: how many shells Noor found.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 12.",
+   "Draw a Put together bar. The whole is 12. One part is 7. The other part is the ? box.",
+   "7 and what make 12? Start at 7. Count on to 12.",
+   "So 7 + 5 = 12. Noor found 5 shells."
+  ],
+  "why": "A part is missing. We count on from 7 to 12. Check: 7 + 5 = 12.",
+  "say": [
+   "A part is missing.",
+   "7 + 5 = 12.",
+   "Noor found 5 shells."
+  ],
+  "answer": "7 + 5 = 12. Noor found 5 shells.",
+  "pic": {
+   "fp": "67k3pa",
+   "first": true,
+   "make": [
+    [
+     "Put out 12 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          12,
+          "b"
+         ]
+        ],
+        {
+         "lab": "12"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Move 7 to one side. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the other part. How many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "7",
+       "12"
+      ],
+      "q": "Find how many shells Noor found."
+     }
+    ],
+    [
+     "Draw the bar. The whole is 12. One part is 7.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 7. Jump to 12, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "b"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 5 = 12"
+     ]
+    }
+   ]
+  ]
+ },
+ "ido-1": {
+  "goal": "We find: how many grapes Adam ate.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 13 and 7.",
+   "Draw a Take away bar. The whole is 13. One part is 7. The other part is the ? box.",
+   "7 and what make 13? Start at 7. Count on to 13.",
+   "So 13 − 6 = 7. Adam ate 6 grapes."
+  ],
+  "why": "A part is missing. We count on from 7 to 13. Check: 7 + 6 = 13.",
+  "say": [
+   "A part is missing.",
+   "13 − 6 = 7.",
+   "Adam ate 6 grapes."
+  ],
+  "answer": "13 − 6 = 7. Adam ate 6 grapes.",
+  "pic": {
+   "fp": "19o450z",
+   "first": true,
+   "make": [
+    [
+     "Put out 13 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          13,
+          "b"
+         ]
+        ],
+        {
+         "lab": "13"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Move 7 to one side. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the other part. How many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "13",
+       "7"
+      ],
+      "q": "Find how many grapes Adam ate."
+     }
+    ],
+    [
+     "Draw the bar. The whole is 13. One part is 7.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "?",
+          "b"
+         ],
+         [
+          7,
+          "7",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 7. Jump to 13, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 6 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "ido-2": {
+  "goal": "We find: how many balloons Maryam had at first.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 4 and 7.",
+   "Draw a Take away bar. The parts are 4 and 7. The whole at first is the ? box.",
+   "Add the parts: 7 + 4.",
+   "Start at 7. Count on 4.",
+   "So 11 − 4 = 7. Maryam had 11 balloons at first."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 11 − 7 = 4.",
+  "say": [
+   "The whole is missing.",
+   "7 + 4 = 11.",
+   "Maryam had 11 balloons at first."
+  ],
+  "answer": "11 − 4 = 7. Maryam had 11 balloons at first.",
+  "pic": {"fp": "4xfyyl", "first": true, "make": [["Put 4 blue counters. This is one part.", {"k": "gk", "p": [["cu", [[4, "b"]], {"lab": "4"}]]}], ["Put 7 yellow counters. This is the other part.", {"k": "gk", "p": [["row", ["cu", [[4, "b"]], {"lab": "4"}], ["cu", [[7, "y"]], {"lab": "7"}], {"gap": 40}]]}], ["Put the 2 parts together. How many in all?", {"k": "gk", "p": [["cu", [[4, "b"], [7, "y"]], {"lab": "?"}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?", {"k": "story", "nums": ["4", "7"], "q": "Find how many balloons Maryam had at first."}], ["Draw the bar. The ? is on the whole.", {"k": "bar", "rows": [{"parts": [[4, "4", "b"], [7, "7", "y"]], "top": "?"}]}], ["Add the parts. 7 + 4 = ?", [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [7, "7", "y"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 4 = ?"]}]], ["Start at 7. Count on 4. Where do we stop?", {"k": "line", "lo": 6, "hi": 12, "step": 1, "lab": 1, "jumps": [[7, 8, "1"], [8, 9, "2"], [9, 10, "3"], [10, 11, "4"]], "ring": [7], "ask": [11]}]]},
+  "keep": [0, 0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [7, "7", "y"]], "top": "11"}]}, {"k": "eq", "rows": ["11 − 4 = 7"]}]]
+ },
+ "wedo-0": {
+  "goal": "We find: how many children are in the pool now.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 6.",
+   "Draw a Put together bar. The parts are 8 and 6. The whole is the ? box.",
+   "Add the parts: 8 + 6.",
+   "Start at 8. Count on 6.",
+   "So 8 + 6 = 14. There are 14 children in the pool now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 14 − 6 = 8.",
+  "say": [
+   "The whole is missing.",
+   "8 + 6 = 14.",
+   "There are 14 children in the pool now."
+  ],
+  "answer": "8 + 6 = 14. There are 14 children in the pool now."
+ },
+ "wedo-1": {
+  "goal": "We find: how many birds were in the tree at first.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 14.",
+   "Draw a Put together bar. The whole is 14. One part is 5. The other part is the ? box.",
+   "5 and what make 14? Start at 5. Count on to 14.",
+   "So 9 + 5 = 14. 9 birds were in the tree at first."
+  ],
+  "why": "A part is missing. We count on from 5 to 14. Check: 5 + 9 = 14.",
+  "say": [
+   "A part is missing.",
+   "9 + 5 = 14.",
+   "9 birds were in the tree at first."
+  ],
+  "answer": "9 + 5 = 14. 9 birds were in the tree at first.",
+  "pic": {"fp": "si92js", "first": true, "make": [["Put out 14 counters. This is the whole.", {"k": "gk", "p": [["cu", [[14, "b"]], {"lab": "14"}]]}], ["Move 5 to one side. This is the part we know.", {"k": "gk", "p": [["row", ["cu", [[5, "b"]], {"lab": "5"}], ["cu", [[9, "y"]], {"lab": "?"}], {"gap": 50}]]}], ["Count the other part. How many?", {"k": "gk", "p": [["row", ["cu", [[5, "b"]], {"lab": "5"}], ["cu", [[9, "y"]], {"lab": "?"}], {"gap": 50}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?", {"k": "story", "nums": ["5", "14"], "q": "Find how many birds were in the tree at first."}], ["Draw the bar. The whole is 14. One part is 5.", {"k": "bar", "rows": [{"parts": [[9, "?", "b"], [5, "5", "y"]], "top": "14"}]}], ["Start at 5. Jump to 14, 1 at a time. How many jumps?", {"k": "line", "lo": 4, "hi": 15, "step": 1, "lab": 1, "jumps": [[5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""], [9, 10, ""], [10, 11, ""], [11, 12, ""], [12, 13, ""], [13, 14, ""]], "ring": [5, 14]}]]},
+  "keep": [0, 0, 1, 2, [{"k": "bar", "rows": [{"parts": [[9, "9", "b"], [5, "5", "y"]], "top": "14"}]}, {"k": "eq", "rows": ["9 + 5 = 14"]}]]
+ },
+ "wedo-2": {
+  "goal": "We find: how many cars came.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 17.",
+   "Draw a Put together bar. The whole is 17. One part is 9. The other part is the ? box.",
+   "9 and what make 17? Start at 9. Count on to 17.",
+   "So 9 + 8 = 17. 8 cars came."
+  ],
+  "why": "A part is missing. We count on from 9 to 17. Check: 9 + 8 = 17.",
+  "say": [
+   "A part is missing.",
+   "9 + 8 = 17.",
+   "8 cars came."
+  ],
+  "answer": "9 + 8 = 17. 8 cars came.",
+  "pic": {
+   "fp": "u15mdu",
+   "first": true,
+   "make": [
+    [
+     "Put out 17 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          17,
+          "b"
+         ]
+        ],
+        {
+         "lab": "17"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Move 9 to one side. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the other part. How many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "9",
+       "17"
+      ],
+      "q": "Find how many cars came."
+     }
+    ],
+    [
+     "Draw the bar. The whole is 17. One part is 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          8,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "17"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 9. Jump to 17, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 18,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ],
+       [
+        16,
+        17,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       17
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         8,
+         "8",
+         "y"
+        ]
+       ],
+       "top": "17"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 8 = 17"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many cupcakes are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 16 and 7.",
+   "Draw a Take away bar. The whole is 16. One part is 7. The other part is the ? box.",
+   "Take the part from the whole: 16 − 7.",
+   "So 16 − 7 = 9. 9 cupcakes are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 9 = 16.",
+  "say": [
+   "A part is missing.",
+   "16 − 7 = 9.",
+   "9 cupcakes are left."
+  ],
+  "answer": "16 − 7 = 9. 9 cupcakes are left."
+ },
+ "youdo-0": {
+  "goal": "We find: how many ducks are on the pond now.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 5.",
+   "Draw a Put together bar. The parts are 6 and 5. The whole is the ? box.",
+   "Add the parts: 6 + 5.",
+   "Start at 6. Count on 5.",
+   "So 6 + 5 = 11. There are 11 ducks on the pond now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 11 − 5 = 6.",
+  "say": [
+   "The whole is missing.",
+   "6 + 5 = 11.",
+   "There are 11 ducks on the pond now."
+  ],
+  "answer": "6 + 5 = 11. There are 11 ducks on the pond now."
+ },
+ "youdo-1": {
+  "goal": "We find: how many pencils Dana has left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 14 and 6.",
+   "Draw a Take away bar. The whole is 14. One part is 6. The other part is the ? box.",
+   "Take the part from the whole: 14 − 6.",
+   "So 14 − 6 = 8. Dana has 8 pencils left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 8 = 14.",
+  "say": [
+   "A part is missing.",
+   "14 − 6 = 8.",
+   "Dana has 8 pencils left."
+  ],
+  "answer": "14 − 6 = 8. Dana has 8 pencils left."
+ },
+ "youdo-2": {
+  "goal": "We find: how many stickers Ali got.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 12.",
+   "Draw a Put together bar. The whole is 12. One part is 9. The other part is the ? box.",
+   "9 and what make 12? Start at 9. Count on to 12.",
+   "So 9 + 3 = 12. Ali got 3 stickers."
+  ],
+  "why": "A part is missing. We count on from 9 to 12. Check: 9 + 3 = 12.",
+  "say": [
+   "A part is missing.",
+   "9 + 3 = 12.",
+   "Ali got 3 stickers."
+  ],
+  "answer": "9 + 3 = 12. Ali got 3 stickers.",
+  "pic": {
+   "fp": "1mbr0sb",
+   "first": true,
+   "make": [
+    [
+     "Put out 12 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          12,
+          "b"
+         ]
+        ],
+        {
+         "lab": "12"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Move 9 to one side. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the other part. How many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "9",
+       "12"
+      ],
+      "q": "Find how many stickers Ali got."
+     }
+    ],
+    [
+     "Draw the bar. The whole is 12. One part is 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          3,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 9. Jump to 12, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         3,
+         "3",
+         "y"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 3 = 12"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 2 parts that make 11.",
+  "steps": [
+   "The whole is 11.",
+   "Pick a number for the first part.",
+   "Count on from that number to 11. That is the other part.",
+   "So one way is 11 − 4 = 7. There are more ways."
+  ],
+  "why": "Many pairs of parts make 11.",
+  "say": [
+   "The whole is 11.",
+   "4 and 7 make 11.",
+   "There is more than one way."
+  ],
+  "answer": "One way: 11 − 4 = 7. Another way: 11 − 5 = 6.",
+  "pic": {
+   "fp": "4v5f5t",
+   "first": true,
+   "make": [
+    [
+     "Put out 11 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          11,
+          "b"
+         ]
+        ],
+        {
+         "lab": "11"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break them into 2 parts. You choose where.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           4,
+           "b"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count each part. Can you find a new way?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "11 is the whole. The 2 parts are missing.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "?",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "11"
+       }
+      ]
+     }
+    ],
+    [
+     "Pick 1 part. We pick 4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "11"
+       }
+      ]
+     }
+    ],
+    [
+     "4 and what make 11? Count the jumps.",
+     {
+      "k": "line",
+      "lo": 3,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        4,
+        5,
+        ""
+       ],
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ]
+      ],
+      "ring": [
+       4,
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         4,
+         "4",
+         "b"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ],
+       "top": "11"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 4 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-4": {
+  "goal": "We find: how many children were on the bus at first.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 5.",
+   "Draw a Take away bar. The parts are 8 and 5. The whole at first is the ? box.",
+   "Add the parts: 8 + 5.",
+   "Start at 8. Count on 5.",
+   "So 13 − 8 = 5. 13 children were on the bus at first."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 13 − 5 = 8.",
+  "say": [
+   "The whole is missing.",
+   "8 + 5 = 13.",
+   "13 children were on the bus at first."
+  ],
+  "answer": "13 − 8 = 5. 13 children were on the bus at first.",
+  "pic": {
+   "fp": "17pi28s",
+   "first": true,
+   "make": [
+    [
+     "Put 8 blue counters. This is one part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          8,
+          "b"
+         ]
+        ],
+        {
+         "lab": "8"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 5 yellow counters. This is the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "5"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the 2 parts together. How many in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          8,
+          "b"
+         ],
+         [
+          5,
+          "y"
+         ]
+        ],
+        {
+         "lab": "?"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "8",
+       "5"
+      ],
+      "q": "Find how many children were on the bus at first."
+     }
+    ],
+    [
+     "Draw the bar. The ? is on the whole.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          5,
+          "5",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Add the parts. 8 + 5 = ?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "8",
+           "b"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + 5 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 8. Count on 5. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        "1"
+       ],
+       [
+        9,
+        10,
+        "2"
+       ],
+       [
+        10,
+        11,
+        "3"
+       ],
+       [
+        11,
+        12,
+        "4"
+       ],
+       [
+        12,
+        13,
+        "5"
+       ]
+      ],
+      "ring": [
+       8
+      ],
+      "ask": [
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   3,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 8 = 5"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-5": {
+  "goal": "We find: how many fish were in the tank at first.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 15.",
+   "Draw a Put together bar. The whole is 15. One part is 7. The other part is the ? box.",
+   "7 and what make 15? Start at 7. Count on to 15.",
+   "So 8 + 7 = 15. 8 fish were in the tank at first."
+  ],
+  "why": "A part is missing. We count on from 7 to 15. Check: 7 + 8 = 15.",
+  "say": [
+   "A part is missing.",
+   "8 + 7 = 15.",
+   "8 fish were in the tank at first."
+  ],
+  "answer": "8 + 7 = 15. 8 fish were in the tank at first.",
+  "pic": {
+   "fp": "1wew8ff",
+   "first": true,
+   "make": [
+    [
+     "Put out 15 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          15,
+          "b"
+         ]
+        ],
+        {
+         "lab": "15"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Move 7 to one side. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the other part. How many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "7",
+       "15"
+      ],
+      "q": "Find how many fish were in the tank at first."
+     }
+    ],
+    [
+     "Draw the bar. The whole is 15. One part is 7.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "?",
+          "b"
+         ],
+         [
+          7,
+          "7",
+          "y"
+         ]
+        ],
+        "top": "15"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 7. Jump to 15, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 16,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       15
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ],
+       "top": "15"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 7 = 15"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-6": {
+  "goal": "We find: how many apples fell.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 17 and 9.",
+   "Draw a Take away bar. The whole is 17. One part is 9. The other part is the ? box.",
+   "9 and what make 17? Start at 9. Count on to 17.",
+   "So 17 − 8 = 9. 8 apples fell."
+  ],
+  "why": "A part is missing. We count on from 9 to 17. Check: 9 + 8 = 17.",
+  "say": [
+   "A part is missing.",
+   "17 − 8 = 9.",
+   "8 apples fell."
+  ],
+  "answer": "17 − 8 = 9. 8 apples fell.",
+  "pic": {
+   "fp": "wkj969",
+   "first": true,
+   "make": [
+    [
+     "Put out 17 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          17,
+          "b"
+         ]
+        ],
+        {
+         "lab": "17"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Move 9 to one side. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the other part. How many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "17",
+       "9"
+      ],
+      "q": "Find how many apples fell."
+     }
+    ],
+    [
+     "Draw the bar. The whole is 17. One part is 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "?",
+          "b"
+         ],
+         [
+          9,
+          "9",
+          "y"
+         ]
+        ],
+        "top": "17"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 9. Jump to 17, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 18,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ],
+       [
+        16,
+        17,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       17
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "y"
+        ]
+       ],
+       "top": "17"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "17 − 8 = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Sara right?",
+  "steps": [
+   "The whole is 13. One part is 8.",
+   "Sara added the 2 numbers. A part cannot be more than 13.",
+   "Start at 8. Count on to 13.",
+   "So circle False. 8 + 5 = 13. Omar got 5 balls."
+  ],
+  "why": "The ? is a part, so it is less than the whole.",
+  "say": [
+   "13 is the whole.",
+   "8 and 5 make 13.",
+   "Sara is not right."
+  ],
+  "answer": "False. 8 + 5 = 13. Omar got 5 balls.",
+  "pic": {
+   "fp": "bb317l",
+   "first": true,
+   "make": [
+    [
+     "Put 8 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          8,
+          "b"
+         ]
+        ],
+        {
+         "lab": "8"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 13 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          8,
+          "b"
+         ],
+         [
+          5,
+          "y"
+         ]
+        ],
+        {
+         "lab": "13 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Look at the bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is a part. Can a part be more than the whole?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 8. Jump to 13, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       8,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 5 = 13"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 parts that make 13.",
+  "steps": [
+   "The whole is 13.",
+   "Pick a number for the first part.",
+   "Count on from that number to 13. That is the other part.",
+   "So one way is 5 + 8 = 13. There are more ways."
+  ],
+  "why": "Many pairs of parts make 13.",
+  "say": [
+   "The whole is 13.",
+   "5 and 8 make 13.",
+   "There is more than one way."
+  ],
+  "answer": "One way: 5 + 8 = 13. Another way: 6 + 7 = 13.",
+  "pic": {
+   "fp": "1bw0hw2",
+   "first": true,
+   "make": [
+    [
+     "Put out 13 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          13,
+          "b"
+         ]
+        ],
+        {
+         "lab": "13"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break them into 2 parts. You choose where.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           5,
+           "b"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count each part. Can you find a new way?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "13 is the whole. The 2 parts are missing.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "?",
+          "b"
+         ],
+         [
+          8,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "Pick 1 part. We pick 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5",
+          "b"
+         ],
+         [
+          8,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "5 and what make 13? Count the jumps.",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       5,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         5,
+         "5",
+         "b"
+        ],
+        [
+         8,
+         "8",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 8 = 13"
+     ]
+    }
+   ]
+  ]
+ },
+ "exit-0": {
+  "goal": "We find: how many beads Lina got.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 13.",
+   "Draw a Put together bar. The whole is 13. One part is 6. The other part is the ? box.",
+   "6 and what make 13? Start at 6. Count on to 13.",
+   "So 6 + 7 = 13. Lina got 7 beads."
+  ],
+  "why": "A part is missing. We count on from 6 to 13. Check: 6 + 7 = 13.",
+  "say": [
+   "A part is missing.",
+   "6 + 7 = 13.",
+   "Lina got 7 beads."
+  ],
+  "answer": "6 + 7 = 13. Lina got 7 beads.",
+  "pic": {
+   "fp": "ujw2fm",
+   "first": true,
+   "make": [
+    [
+     "Put out 13 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          13,
+          "b"
+         ]
+        ],
+        {
+         "lab": "13"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Move 6 to one side. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the other part. How many?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "6",
+       "13"
+      ],
+      "q": "Find how many beads Lina got."
+     }
+    ],
+    [
+     "Draw the bar. The whole is 13. One part is 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 6. Jump to 13, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       6,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 7 = 13"
+     ]
+    }
+   ]
+  ]
+ },
+ "exit-1": {
+  "goal": "We find: how many cups there were at first.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 3 and 9.",
+   "Draw a Take away bar. The parts are 3 and 9. The whole at first is the ? box.",
+   "Add the parts: 9 + 3.",
+   "Start at 9. Count on 3.",
+   "So 12 − 3 = 9. There were 12 cups at first."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 12 − 9 = 3.",
+  "say": [
+   "The whole is missing.",
+   "9 + 3 = 12.",
+   "There were 12 cups at first."
+  ],
+  "answer": "12 − 3 = 9. There were 12 cups at first.",
+  "pic": {
+   "fp": "ii5h00",
+   "first": true,
+   "make": [
+    [
+     "Put 3 blue counters. This is one part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          3,
+          "b"
+         ]
+        ],
+        {
+         "lab": "3"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 9 yellow counters. This is the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           3,
+           "b"
+          ]
+         ],
+         {
+          "lab": "3"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           9,
+           "y"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the 2 parts together. How many in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          3,
+          "b"
+         ],
+         [
+          9,
+          "y"
+         ]
+        ],
+        {
+         "lab": "?"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
+     {
+      "k": "story",
+      "nums": [
+       "3",
+       "9"
+      ],
+      "q": "Find how many cups there were at first."
+     }
+    ],
+    [
+     "Draw the bar. The ? is on the whole.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "3",
+          "b"
+         ],
+         [
+          9,
+          "9",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Add the parts. 9 + 3 = ?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           3,
+           "3",
+           "b"
+          ],
+          [
+           9,
+           "9",
+           "y"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + 3 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 9. Count on 3. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "1"
+       ],
+       [
+        10,
+        11,
+        "2"
+       ],
+       [
+        11,
+        12,
+        "3"
+       ]
+      ],
+      "ring": [
+       9
+      ],
+      "ask": [
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   0,
+   1,
+   2,
+   3,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         3,
+         "3",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "y"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 − 3 = 9"
+     ]
+    }
+   ]
+  ]
+ }
+}

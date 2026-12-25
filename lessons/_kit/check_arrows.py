@@ -17,6 +17,8 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
+import jump_heads
+
 NUM = re.compile(r'-?\d*\.?\d+(?:e-?\d+)?')
 
 
@@ -228,6 +230,7 @@ def check_svg(s, fixes=None):
 
 def fix_svg(s):
     """the svg with every faulty arrowhead redrawn: tip on the end of its line, pointing along the line there."""
+    s = jump_heads.fix(s)                                   # the jumps on a number line first
     fixes = []
     check_svg(s, fixes)
     for old, new in fixes:

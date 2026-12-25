@@ -75,7 +75,15 @@ OLD_BADGE = ('(()=>{const cl=customLesson(pillTag?RES_TAG_GRADE[pillTag]:gradeId
              'style:{display:"inline-flex",alignItems:"center",fontSize:8.5,fontWeight:700,letterSpacing:"0.06em",lineHeight:1,padding:"3px 6px",borderRadius:4,'
              'color:"#fff",background:"#2E7D32",border:"1px solid #1B5E20",textDecoration:"none",whiteSpace:"nowrap"}},"▶ READY");})(),')
 
+old = re.search(r'const US_OLD=(\{.*?\});', app)          # new US title -> the title the site's lookup uses as its key
+if old:
+    old = json.loads(old[1]); reg = {(g + '|' + old.get(k, k)): v for g, k, v in ((*x.split('|', 1), v) for x, v in reg.items())}
 DATA = '/*CUSTOM_LESSONS*/' + json.dumps(reg, ensure_ascii=False) + '/*END_CUSTOM_LESSONS*/'
+if old and '/*CUSTOM_LESSONS*/' in app:
+    # The site's own code has moved on since (US words, bigger letters, 25 Dec): writing the blocks below over it broke the
+    # worksheet and resource lookups. A new lesson only needs its line in the list.
+    app = re.sub(r'/\*CUSTOM_LESSONS\*/.*?/\*END_CUSTOM_LESSONS\*/', lambda m: DATA, app, flags=re.S)
+    open(site, 'w', encoding='utf-8').write(s[:a0] + app + s[a1:]); print('linked', len(reg), 'customized lessons into', site); sys.exit()
 if '/*CUSTOM_LESSONS*/' in app:
     app = re.sub(r'/\*CUSTOM_LESSONS\*/.*?/\*END_CUSTOM_LESSONS\*/', lambda m: DATA, app, flags=re.S)
     # upgrade an older site: READY opens a menu (slides or student page); Play slides opens the slides

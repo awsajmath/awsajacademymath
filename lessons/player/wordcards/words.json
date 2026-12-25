@@ -1,0 +1,52 @@
+{
+ "about": "Word cards (Tim, 25 Dec). words: one card a word (ar, tr = the lessons' own Arabic); pic = its picture in flat.js / solid.js; audio true = audio/en-<id>.mp3 and audio/ar-<id>.mp3 are there; forms = the spellings that are highlighted. units: a word wall. lessons: each lesson's own key words. skip: a word not to highlight on a slide whose words hold the given text (the card would give the answer, or the word means something else).",
+ "words": {
+  "side": {"w": "side", "ar": "ضلع", "tr": "dil'", "m": "one straight part of a 2D shape", "say": "A triangle has 3 sides.", "forms": ["side", "sides"], "pic": "side"},
+  "vertex": {"w": "vertex", "ar": "رأس", "tr": "ra's", "m": "a corner point (more than one: vertices)", "say": "A triangle has 3 vertices.", "forms": ["vertex", "vertices"], "pic": "vertex"},
+  "2d-shape": {"w": "2D shape", "ar": "شكل ثنائي الأبعاد", "tr": "shakl thuna'i al-ab'ad", "m": "a flat shape", "say": "A circle is a 2D shape.", "forms": ["2D shape", "2D shapes"], "pic": "shape2d"},
+  "straight": {"w": "straight", "ar": "مستقيم", "tr": "mustaqim", "m": "not curved, not bent", "say": "The red line is straight.", "forms": ["straight"], "pic": "straight"},
+  "face": {"w": "face", "ar": "وجه", "tr": "wajh", "m": "a flat surface on a 3D shape", "say": "This face is a square.", "forms": ["face", "faces"], "pic": "face"},
+  "flat": {"w": "flat", "ar": "مسطح", "tr": "musattah", "m": "not curved", "say": "The top is flat.", "forms": ["flat"], "pic": "flat"},
+  "curved-surface": {"w": "curved surface", "ar": "سطح منحن", "tr": "sath munhani", "m": "a round surface, not flat", "say": "A curved surface can roll.", "forms": ["curved surface", "curved surfaces"], "pic": "curved"},
+  "edge": {"w": "edge", "ar": "حرف", "tr": "harf", "m": "where 2 surfaces meet", "say": "The red line is an edge.", "forms": ["edge", "edges"], "pic": "edge"},
+  "3d-shape": {"w": "3D shape", "ar": "شكل ثلاثي الأبعاد", "tr": "shakl thulathi al-ab'ad", "m": "a solid shape you can hold", "say": "A cube is a 3D shape.", "forms": ["3D shape", "3D shapes"], "pic": "shape3d"},
+  "solid": {"w": "solid", "ar": "مجسم", "tr": "mujassam", "m": "it takes up space", "say": "A cube is a solid.", "forms": ["solid", "solids"], "pic": "solid"},
+  "sort": {"w": "sort", "ar": "تصنيف", "tr": "tasnif", "m": "put shapes into groups", "say": "Sort the shapes by sides.", "forms": ["sort", "sorted", "sorts"], "pic": "sort"},
+  "group": {"w": "group", "ar": "مجموعة", "tr": "majmu'a", "m": "shapes that are the same in one way", "say": "This is a group of triangles.", "forms": ["group", "groups"], "pic": "group"},
+  "rule": {"w": "rule", "ar": "قاعدة", "tr": "qa'ida", "m": "what is the same in a group", "say": "The rule is 4 sides.", "forms": ["rule"], "pic": "rule"},
+  "odd-one-out": {"w": "odd one out", "ar": "المختلف عن الباقي", "tr": "al-mukhtalif 'an al-baqi", "m": "the one that is different", "say": "The triangle is the odd one out.", "forms": ["odd one out"], "pic": "odd"},
+  "compose": {"w": "compose", "ar": "تركيب", "tr": "tarkib", "m": "join shapes to make a new shape", "say": "Compose a square from 2 triangles.", "forms": ["compose", "composed"], "pic": "compose"},
+  "composite-shape": {"w": "composite shape", "ar": "شكل مركب", "tr": "shakl murakkab", "m": "a shape made of smaller shapes", "say": "A square and a triangle make this shape.", "forms": ["composite shape", "composite shapes"], "pic": "composite"},
+  "half-circle": {"w": "half circle", "ar": "نصف دائرة", "tr": "nisf da'ira", "m": "1 of 2 equal parts of a circle", "say": "2 half circles make a circle.", "forms": ["half circle", "half circles"], "pic": "half"},
+  "turn": {"w": "turn", "ar": "دوران", "tr": "dawaran", "m": "spin around a point", "say": "The arrow turns around the dot.", "forms": ["turn", "turns", "turned"], "pic": "turn"},
+  "clockwise": {"w": "clockwise", "ar": "في اتجاه عقارب الساعة", "tr": "fi ittijah 'aqarib as-sa'a", "m": "the way clock hands go", "say": "Turn clockwise.", "forms": ["clockwise"], "pic": "cw"},
+  "counterclockwise": {"w": "counterclockwise", "ar": "عكس اتجاه عقارب الساعة", "tr": "'aks ittijah 'aqarib as-sa'a", "m": "the other way from clock hands", "say": "Turn counterclockwise.", "forms": ["counterclockwise"], "pic": "ccw"}
+ },
+ "units": {"G1.G.1": {"name": "Shape words", "grade": "Grade 1", "words": ["side", "vertex", "2d-shape", "straight", "face", "flat", "curved-surface", "edge", "3d-shape", "solid", "sort", "group", "rule", "odd-one-out", "compose", "composite-shape", "half-circle", "turn", "clockwise", "counterclockwise"]}},
+ "lessons": {
+  "g1-count-sides-on-2d-shapes": ["side", "straight", "2d-shape"],
+  "g1-count-vertices-on-2d-shapes": ["vertex", "side"],
+  "g1-draw-2d-shapes": ["side", "vertex", "straight"],
+  "g1-sort-2d-shapes": ["sort", "group", "rule"],
+  "g1-count-faces-on-3d-shapes": ["face", "flat", "curved-surface"],
+  "g1-count-edges-on-3d-shapes": ["edge", "face", "vertex"],
+  "g1-count-vertices-on-3d-shapes": ["vertex", "edge", "face"],
+  "g1-sort-3d-shapes": ["sort", "curved-surface", "odd-one-out"],
+  "g1-recognise-2d-and-3d-shapes": ["2d-shape", "3d-shape", "solid"],
+  "g1-compose-and-recompose-shapes": ["compose", "composite-shape", "half-circle"],
+  "g1-shape-patterns-with-turns": ["turn", "clockwise", "counterclockwise"]
+ },
+ "skip": {
+  "side": ["A triangle has"],
+  "vertex": ["A triangle has"],
+  "face": ["All the faces are squares"],
+  "edge": ["Which cube shows its edges?"],
+  "flat": ["Flat or curved? Count."],
+  "curved-surface": ["Flat or curved? Count.", "Circle the shapes with a curved surface.", "How have the shapes been sorted?"],
+  "rule": ["Write the sorting rule."],
+  "3d-shape": ["Circle the 3D shape."],
+  "half-circle": ["Circle the shape the 2 half circles make.", "Circle the shape the 2 quarter circles make.", "Show 1 half circle", "Show 2 half circles"],
+  "clockwise": ["the same as a quarter turn counterclockwise"],
+  "counterclockwise": ["the same as a three-quarter turn clockwise"]
+ }
+}

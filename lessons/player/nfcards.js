@@ -18,6 +18,12 @@
   const C = (x, y, r, f, o) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${o || ''}/>`, X = (x, y, r) => `<path d="M${x - r} ${y - r}L${x + r} ${y + r}M${x + r} ${y - r}L${x - r} ${y + r}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`;
 
   /* ---- pictures */
+  // the arrowhead of a jump drawn M x1 y1 Q cx cy x2 y2, sw wide: its tip on the end of the curve (or `over` past it), pointing
+  // the way the curve comes in (the same head as lessons/_kit/jump_heads.py). open: two lines in place of a triangle
+  const jumpHead = (x1, y1, cx, cy, x2, y2, sw, over, open) => { const L = Math.min(Math.max(Math.min(4.2 * sw, 9 + 2.2 * sw), 9), Math.max(Math.abs(x2 - x1) * .45, 5)); let t = 1, dx = 0, dy = 0, d = 0;
+    while (t > .02 && d < L) { t -= .02; const u = 1 - t; dx = x2 - (u * u * x1 + 2 * t * u * cx + t * t * x2); dy = y2 - (u * u * y1 + 2 * t * u * cy + t * t * y2); d = Math.hypot(dx, dy); }
+    dx /= d || 1; dy /= d || 1; const x = x2 + dx * (over || 0), y = y2 + dy * (over || 0), p = k => `${(x - dx * L + dy * L * k).toFixed(1)},${(y - dy * L - dx * L * k).toFixed(1)}`, tip = `${x.toFixed(1)},${y.toFixed(1)}`;
+    return open ? `M${p(.5)} L${tip} L${p(-.5)}` : `M${tip} L${p(.5)} L${p(-.5)} Z`; };
   // ten frames: a blue, then b orange; cross: how many of the last ones are taken away; n: spaces (5, 10 or 20)
   function frame(a, b, o) {
     o = o || {}; b = b || 0; const n = o.n || (a + b > 10 ? 20 : 10), s = n === 20 ? 38 : 58, r = s * .36; let h = '';
@@ -43,7 +49,7 @@
     o = o || {}; const w = 340, n = stops.length, lo = Math.min(...stops), hi = Math.max(...stops), z = Math.min(21, 300 / sum(stops.map(x => N(x).length + 1)) * 1.6), pad = Math.max(34, Math.max(N(stops[0]).length, N(stops[n - 1]).length) * z * .31 + 3), P = i => pad + (o.real ? (stops[i] - lo) / (hi - lo) : i / (n - 1)) * (w - 2 * pad);
     let h = `<line x1="6" y1="74" x2="${w - 6}" y2="74" stroke="${INK}" stroke-width="3"/>`;
     stops.forEach((v, i) => { h += `<line x1="${P(i)}" y1="66" x2="${P(i)}" y2="82" stroke="${INK}" stroke-width="3"/>` + (o.hide === i ? T(P(i), 106, '?', 24, DO) : T(P(i), 106, N(v), z, o.ans === i ? '#0D47A1' : INK)); });
-    (jumps || []).forEach(j => { const a = P(j[0]), b = P(j[1]), m = (a + b) / 2, up = Math.min(44, 18 + Math.abs(b - a) * .3); h += `<path d="M${a} 64Q${m} ${64 - up * 1.5} ${b} 64" fill="none" stroke="${OR}" stroke-width="4"/><path d="M${b - (b > a ? 9 : -9)} 54L${b} 64L${b + (b > a ? 3 : -3)} 52" fill="none" stroke="${OR}" stroke-width="4"/>` + (j[2] ? T(m, 64 - up * .75 - 8, j[2], 19, DO) : ''); });
+    (jumps || []).forEach(j => { const a = P(j[0]), b = P(j[1]), m = (a + b) / 2, up = Math.min(44, 18 + Math.abs(b - a) * .3); h += `<path d="M${a} 64Q${m} ${64 - up * 1.5} ${b} 64" fill="none" stroke="${OR}" stroke-width="4"/><path d="${jumpHead(a, 64, m, 64 - up * 1.5, b, 64, 4, 0, 1)}" fill="none" stroke="${OR}" stroke-width="4"/>` + (j[2] ? T(m, 64 - up * .75 - 8, j[2], 19, DO) : ''); });
     if (o.dot != null) h += C(P(0) + (o.dot - lo) / (hi - lo) * (P(n - 1) - P(0)), 74, 8, BL) + T(P(0) + (o.dot - lo) / (hi - lo) * (P(n - 1) - P(0)), 50, N(o.dot), 21, DB);
     return svg(w, 116, h);
   }

@@ -1,0 +1,239 @@
+{
+ "slug": "g1-word-problems-join-and-take-away",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve stories where some more come or some go away.",
+   "ask": "If some birds fly away, are there more or fewer birds?",
+   "look_for": {
+    "right": "Fewer birds.",
+    "mistake": "Says more: mixes up the 2 words."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "What is 10 + 5?",
+   "look_for": {
+    "right": "1: 15 · 2: 36 · 3: < · 4: 12",
+    "mistake": "Box 2: writes 63, putting the ones first."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "Which has fewer tens, 58 or 85?",
+   "look_for": {
+    "right": "1: 15 · 2: 36 · 3: < · 4: 12",
+    "mistake": "Box 3: writes >, looking at the ones first."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we solve a join or a take away story.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find a missing number so both sides of = are equal.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about parts.",
+   "ask": "What goes with 6 to make 9?",
+   "look_for": {
+    "right": "5: 3 · 6: 12 · 7: 8",
+    "mistake": "5: writes 15, adding."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Check off each answer that matches.",
+   "ask": "What is 13 − 5?",
+   "look_for": {
+    "right": "5: 3 · 6: 12 · 7: 8",
+    "mistake": "7: writes 18, adding."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Tell the story in order: at first, then, now.",
+   "ask": "Which number is the whole?",
+   "look_for": {
+    "right": "11 is the whole.",
+    "mistake": "Says 7, the first number in the story."
+   }
+  },
+  {
+   "n": 8,
+   "say": "12 is the whole, so find the missing part.",
+   "ask": "What goes with 7 to make 12?",
+   "look_for": {
+    "right": "7 + ? = 12 · ? = 5 shells",
+    "mistake": "Writes 19, adding."
+   }
+  },
+  {
+   "n": 9,
+   "say": "13 is the whole, so find the missing part.",
+   "ask": "What goes with 7 to make 13?",
+   "look_for": {
+    "right": "13 − ? = 7 · ? = 6 grapes",
+    "mistake": "Writes 20, adding."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Some went away, but the whole at first is missing, so add.",
+   "ask": "What is 7 + 4?",
+   "look_for": {
+    "right": "? − 4 = 7 · ? = 11 balloons",
+    "mistake": "Writes 3, taking away."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What is 8 + 6?",
+   "look_for": {
+    "right": "Amna: 8 + 6 = 14 children",
+    "mistake": "Hamad: takes away the 6."
+   }
+  },
+  {
+   "n": 12,
+   "say": "14 is the whole, so find the missing part.",
+   "ask": "What goes with 5 to make 14?",
+   "look_for": {
+    "right": "? + 5 = 14 · ? = 9 birds",
+    "mistake": "Writes 19, adding."
+   }
+  },
+  {
+   "n": 13,
+   "say": "17 is the whole, so find the missing part.",
+   "ask": "What goes with 9 to make 17?",
+   "look_for": {
+    "right": "9 + ? = 17 · ? = 8 cars",
+    "mistake": "Writes 26, adding."
+   }
+  },
+  {
+   "n": 14,
+   "say": "16 is the whole, so find the missing part.",
+   "ask": "What is 16 − 7?",
+   "look_for": {
+    "right": "16 − 7 = 9 cupcakes",
+    "mistake": "Writes 23, adding."
+   }
+  },
+  {
+   "n": 15,
+   "say": "The whole is missing, so add.",
+   "ask": "What is 6 + 5?",
+   "look_for": {
+    "right": "6 + 5 = 11 ducks",
+    "mistake": "Writes 1, taking away."
+   }
+  },
+  {
+   "n": 16,
+   "say": "12 is the whole, so find the missing part.",
+   "ask": "What goes with 9 to make 12?",
+   "look_for": {
+    "right": "9 + ? = 12 · ? = 3 stickers",
+    "mistake": "Writes 21, adding."
+   }
+  },
+  {
+   "n": 17,
+   "say": "There is more than one right answer here.",
+   "ask": "What is one part you could pick?",
+   "look_for": {
+    "right": "Parts that make 11, like 4 and 7",
+    "mistake": "Writes 2 parts that do not make 11."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Was the missing number the whole or a part?",
+   "look_for": {
+    "right": "1: 6 + 5 = 11 ducks · 2: 9 + ? = 12 · ? = 3 stickers · 3: More than one answer. One way: 11 − 4 = 7.",
+    "mistake": "Adds every number in the story."
+   }
+  },
+  {
+   "n": 19,
+   "say": "13 is the whole, so find the missing part.",
+   "ask": "What goes with 6 to make 13?",
+   "look_for": {
+    "right": "6 + ? = 13 · ? = 7 beads",
+    "mistake": "Writes 19, adding."
+   }
+  },
+  {
+   "n": 20,
+   "say": "14 is the whole, so find the missing part.",
+   "ask": "What is 14 − 6?",
+   "look_for": {
+    "right": "14 − 6 = 8 pencils",
+    "mistake": "Writes 20, adding."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Some went away, but the whole at first is missing, so add.",
+   "ask": "What is 8 + 5?",
+   "look_for": {
+    "right": "? − 8 = 5 · ? = 13 children",
+    "mistake": "Writes 3, taking away."
+   }
+  },
+  {
+   "n": 22,
+   "say": "15 is the whole, so find the missing part.",
+   "ask": "What goes with 7 to make 15?",
+   "look_for": {
+    "right": "? + 7 = 15 · ? = 8 fish",
+    "mistake": "Writes 22, adding."
+   }
+  },
+  {
+   "n": 23,
+   "say": "17 is the whole, so find the missing part.",
+   "ask": "What goes with 9 to make 17?",
+   "look_for": {
+    "right": "17 − ? = 9 · ? = 8 apples",
+    "mistake": "Writes 26, adding."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Sara added the 2 numbers, so let's check.",
+   "ask": "Can a part be more than the whole?",
+   "look_for": {
+    "right": "False · 8 + 5 = 13",
+    "mistake": "Agrees with Sara: adds every number in the story."
+   }
+  },
+  {
+   "n": 25,
+   "say": "There is more than one right answer here.",
+   "ask": "What is one part you could pick?",
+   "look_for": {
+    "right": "Parts that make 13, like 5 and 8",
+    "mistake": "Writes 2 parts that do not make 13."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Some went away, but the whole at first is missing, so add.",
+   "ask": "What is 9 + 3?",
+   "look_for": {
+    "right": "? − 3 = 9 · ? = 12 cups",
+    "mistake": "Writes 6, taking away."
+   }
+  }
+ ]
+}
