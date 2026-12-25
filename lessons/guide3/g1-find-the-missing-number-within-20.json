@@ -1,0 +1,239 @@
+{
+ "slug": "g1-find-the-missing-number-within-20",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find the missing number in a number sentence.",
+   "ask": "Which is all of it, the whole or a part?",
+   "look_for": {
+    "right": "The whole.",
+    "mistake": "Says a part: mixes up the 2 words."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "What is 10 + 4?",
+   "look_for": {
+    "right": "1: 14 · 2: 16 · 3: < · 4: 13",
+    "mistake": "Box 3: writes >, looking at the ones first."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "Which has fewer tens, 47 or 74?",
+   "look_for": {
+    "right": "1: 14 · 2: 16 · 3: < · 4: 13",
+    "mistake": "Box 4: writes 10 and forgets the 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Today we find the missing number in an add or subtract sentence.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to subtract across 10.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about parts.",
+   "ask": "What goes with 5 to make 8?",
+   "look_for": {
+    "right": "5: 3 · 6: 14 · 7: True",
+    "mistake": "5: writes 13, adding."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Check off each answer that matches.",
+   "ask": "What does = mean?",
+   "look_for": {
+    "right": "5: 3 · 6: 14 · 7: True",
+    "mistake": "7: circles False because the total is first."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the whole first, then look for the missing number.",
+   "ask": "If a part is missing, what do we do?",
+   "look_for": {
+    "right": "We count on from the part to the whole.",
+    "mistake": "Adds the 2 numbers when a part is missing."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The whole is 11, so find the missing part.",
+   "ask": "What goes with 8 to make 11?",
+   "look_for": {
+    "right": "8 + 3 = 11 · ? = 3",
+    "mistake": "Writes 19, adding the 2 numbers."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The whole is 12, so find the missing part.",
+   "ask": "What goes with 7 to make 12?",
+   "look_for": {
+    "right": "12 − 5 = 7 · ? = 5",
+    "mistake": "Writes 19, adding the 2 numbers."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The question mark is on the whole, so add.",
+   "ask": "What is 9 + 4?",
+   "look_for": {
+    "right": "13 − 4 = 9 · ? = 13",
+    "mistake": "Writes 5, taking away."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What goes with 9 to make 14?",
+   "look_for": {
+    "right": "Amna: 9 + 5 = 14 · ? = 5",
+    "mistake": "Saad: adds 9 and 14."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The whole is 13, so find the missing part.",
+   "ask": "What goes with 6 to make 13?",
+   "look_for": {
+    "right": "7 + 6 = 13 · ? = 7",
+    "mistake": "Writes 19, adding the 2 numbers."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The whole is 15, so find the missing part.",
+   "ask": "What goes with 8 to make 15?",
+   "look_for": {
+    "right": "15 − 7 = 8 · ? = 7",
+    "mistake": "Writes 23, adding the 2 numbers."
+   }
+  },
+  {
+   "n": 14,
+   "say": "The question mark is on the whole, so add.",
+   "ask": "What is 6 + 5?",
+   "look_for": {
+    "right": "11 − 5 = 6 · ? = 11",
+    "mistake": "Writes 1, taking away."
+   }
+  },
+  {
+   "n": 15,
+   "say": "The whole is 10, so find the missing part.",
+   "ask": "What goes with 7 to make 10?",
+   "look_for": {
+    "right": "7 + 3 = 10 · ? = 3",
+    "mistake": "Writes 17, adding the 2 numbers."
+   }
+  },
+  {
+   "n": 16,
+   "say": "The whole is 11, so find the missing part.",
+   "ask": "What goes with 9 to make 11?",
+   "look_for": {
+    "right": "11 − 2 = 9 · ? = 2",
+    "mistake": "Writes 20, adding the 2 numbers."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The question mark is on the whole, so add.",
+   "ask": "What is 5 + 3?",
+   "look_for": {
+    "right": "5 = 8 − 3 · ? = 8",
+    "mistake": "Writes 2, taking away."
+   }
+  },
+  {
+   "n": 18,
+   "say": "There is more than one right answer here.",
+   "ask": "What is one part you could pick?",
+   "look_for": {
+    "right": "Numbers that make 12, like 5 and 7",
+    "mistake": "Thinks only one answer is right."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Was the missing number the whole or a part?",
+   "look_for": {
+    "right": "1: 7 + 3 = 10 · ? = 3 · 2: 11 − 2 = 9 · ? = 2 · 3: 5 = 8 − 3 · ? = 8 · 4: More than one answer. One way: 5 + 7 = 12.",
+    "mistake": "Adds the 2 numbers they see every time."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The whole is 12, so find the missing part.",
+   "ask": "What goes with 9 to make 12?",
+   "look_for": {
+    "right": "9 + 3 = 12 · ? = 3",
+    "mistake": "Writes 21, adding the 2 numbers."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The whole is 16, so find the missing part.",
+   "ask": "What goes with 10 to make 16?",
+   "look_for": {
+    "right": "10 + 6 = 16 · ? = 6",
+    "mistake": "Writes 26, adding the 2 numbers."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The whole is 17, so find the missing part.",
+   "ask": "What goes with 9 to make 17?",
+   "look_for": {
+    "right": "8 + 9 = 17 · ? = 8",
+    "mistake": "Writes 26, adding the 2 numbers."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The question mark is on the whole, so add.",
+   "ask": "What is 8 + 7?",
+   "look_for": {
+    "right": "15 − 7 = 8 · ? = 15",
+    "mistake": "Writes 1, taking away."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Rami added the 2 numbers, so let's check.",
+   "ask": "Can a part be more than the whole?",
+   "look_for": {
+    "right": "no · 6 + 8 = 14",
+    "mistake": "Agrees with Rami: adds 14 and 6."
+   }
+  },
+  {
+   "n": 25,
+   "say": "There is more than one right answer here.",
+   "ask": "How many could go away?",
+   "look_for": {
+    "right": "Parts that make 14, like 14 − 5 = 9",
+    "mistake": "Writes 2 parts that do not make 14."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The question mark is on the whole, so add.",
+   "ask": "What is 10 + 6?",
+   "look_for": {
+    "right": "16 − 6 = 10 · ? = 16",
+    "mistake": "Writes 4, taking away."
+   }
+  }
+ ]
+}

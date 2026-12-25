@@ -637,6 +637,17 @@
    "enrichment": true
   },
   {
+   "id": "G1_Find_the_missing_number_within_20",
+   "grade": "G1",
+   "title": "Find the missing number within 20",
+   "path": "lessons/g1-find-the-missing-number-within-20/",
+   "sheet": "lessons/g1-find-the-missing-number-within-20/sheet.pdf",
+   "extra": "lessons/g1-find-the-missing-number-within-20/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · the missing number in one number sentence",
+   "ccss": "1.OA.D.8"
+  },
+  {
    "id": "G1_Find_the_whole",
    "grade": "G1",
    "title": "Find the whole",
@@ -1188,6 +1199,39 @@
    "ccss": "1.G.A.1"
   },
   {
+   "id": "G1_Word_problems_how_many_more_how_many_fewer",
+   "grade": "G1",
+   "title": "Word problems: how many more, how many fewer",
+   "path": "lessons/g1-word-problems-how-many-more-how-many-fewer/",
+   "sheet": "lessons/g1-word-problems-how-many-more-how-many-fewer/sheet.pdf",
+   "extra": "lessons/g1-word-problems-how-many-more-how-many-fewer/extra.pdf",
+   "slides": 25,
+   "wrm": "Custom CCSS lesson · compare stories",
+   "ccss": "1.OA.A.1"
+  },
+  {
+   "id": "G1_Word_problems_join_and_take_away",
+   "grade": "G1",
+   "title": "Word problems: join and take away",
+   "path": "lessons/g1-word-problems-join-and-take-away/",
+   "sheet": "lessons/g1-word-problems-join-and-take-away/sheet.pdf",
+   "extra": "lessons/g1-word-problems-join-and-take-away/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · join and take away stories",
+   "ccss": "1.OA.A.1"
+  },
+  {
+   "id": "G1_Word_problems_put_together_and_take_apart",
+   "grade": "G1",
+   "title": "Word problems: put together and take apart",
+   "path": "lessons/g1-word-problems-put-together-and-take-apart/",
+   "sheet": "lessons/g1-word-problems-put-together-and-take-apart/sheet.pdf",
+   "extra": "lessons/g1-word-problems-put-together-and-take-apart/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · put together and take apart stories",
+   "ccss": "1.OA.A.1"
+  },
+  {
    "id": "G1_Word_problems_within_20_bar_models",
    "grade": "G1",
    "title": "Solve one-step word problems within 20 using bar models",
@@ -1642,6 +1686,17 @@
    "slides": 24,
    "wrm": "Custom CCSS lesson · #9",
    "ccss": "2.NBT.B.6"
+  },
+  {
+   "id": "G2_Add_within_20_pick_a_fast_way",
+   "grade": "G2",
+   "title": "Add within 20: pick a fast way",
+   "path": "lessons/g2-add-within-20-pick-a-fast-way/",
+   "sheet": "lessons/g2-add-within-20-pick-a-fast-way/sheet.pdf",
+   "extra": "lessons/g2-add-within-20-pick-a-fast-way/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · fast ways to add within 20",
+   "ccss": "2.OA.B.2"
   },
   {
    "id": "G2_Apply_number_bonds_within_10",
@@ -2823,6 +2878,17 @@
    "wrm": "WRM Year 3 · Summer Block 3 · Step 12",
    "ccss": "2.MD.C.7, 3.MD.A.1",
    "enrichment": true
+  },
+  {
+   "id": "G2_Subtract_within_20_think_of_the_add_fact",
+   "grade": "G2",
+   "title": "Subtract within 20: think of the add fact",
+   "path": "lessons/g2-subtract-within-20-think-of-the-add-fact/",
+   "sheet": "lessons/g2-subtract-within-20-think-of-the-add-fact/sheet.pdf",
+   "extra": "lessons/g2-subtract-within-20-think-of-the-add-fact/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · use add facts to subtract within 20",
+   "ccss": "2.OA.B.2"
   },
   {
    "id": "G2_Two_step_word_problems",

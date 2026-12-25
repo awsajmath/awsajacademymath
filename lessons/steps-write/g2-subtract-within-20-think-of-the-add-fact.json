@@ -1,0 +1,4637 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 4 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 4: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 fill the ten frame.",
+  "say": [
+   "6 and 4 make 10.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: the number after 60.",
+  "steps": [
+   "The numbers go up by 10.",
+   "Start at 60. Jump 10 more.",
+   "So 70 comes next."
+  ],
+  "why": "We add 10 each time.",
+  "say": [
+   "Count in 10s.",
+   "60, 70."
+  ],
+  "answer": "70 comes next.",
+  "pic": {
+   "fp": "1htndet",
+   "first": true,
+   "see": [
+    [
+     "How many more each time?",
+     {
+      "k": "line",
+      "lo": 30,
+      "hi": 60,
+      "step": 10,
+      "lab": 10,
+      "jumps": [
+       [
+        40,
+        50,
+        "+10"
+       ],
+       [
+        50,
+        60,
+        "+10"
+       ]
+      ],
+      "ring": [
+       40,
+       50,
+       60
+      ]
+     }
+    ],
+    [
+     "Start at 60. Jump 10 more. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 30,
+      "hi": 80,
+      "step": 10,
+      "lab": 10,
+      "jumps": [
+       [
+        60,
+        70,
+        "+10"
+       ]
+      ],
+      "ring": [
+       40,
+       50,
+       60
+      ],
+      "ask": [
+       70
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   {
+    "k": "eq",
+    "rows": [
+     "40, 50, 60, 70"
+    ]
+   }
+  ]
+ },
+ "warm-2": {
+  "goal": "We find: 8 tens and 3 ones.",
+  "steps": [
+   "8 tens is 80.",
+   "Count on 3 ones.",
+   "So 8 tens and 3 ones is 83."
+  ],
+  "why": "We write the tens first, then the ones.",
+  "say": [
+   "8 tens is 80.",
+   "8 tens and 3 ones is 83."
+  ],
+  "answer": "8 tens and 3 ones is 83."
+ },
+ "warm-3": {
+  "goal": "We decide: <, > or = for 29 and 92.",
+  "steps": [
+   "29 has 2 tens. 92 has 9 tens.",
+   "2 tens is less than 9 tens.",
+   "So 29 < 92."
+  ],
+  "why": "The number with fewer tens is less.",
+  "say": [
+   "Compare the tens first.",
+   "29 is less than 92."
+  ],
+  "answer": "29 < 92."
+ },
+ "pre-0": {
+  "goal": "We find: the missing part of 10.",
+  "steps": [
+   "The whole is 10. One part is 7.",
+   "Start at 7. Count on to 10.",
+   "So the missing part is 3. 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10.",
+  "say": [
+   "7 and 3 make 10.",
+   "The missing part is 3."
+  ],
+  "answer": "7 + 3 = 10. The missing part is 3."
+ },
+ "pre-1": {
+  "goal": "We find: 8 + 4 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 4 is 2 and 2.",
+   "10 and 2 more is 12.",
+   "So 8 + 4 = 12."
+  ],
+  "why": "We made 10 first. 10 and 2 make 12.",
+  "say": [
+   "8 and 2 make 10.",
+   "4 is 2 and 2.",
+   "10 and 2 is 12."
+  ],
+  "answer": "8 + 4 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: the whole in the bar model.",
+  "steps": [
+   "The long bar on top is all of it.",
+   "9 and 6 are the parts.",
+   "So the whole is 15."
+  ],
+  "why": "9 and 6 make 15.",
+  "say": [
+   "The top bar is the whole.",
+   "The whole is 15."
+  ],
+  "answer": "The whole is 15."
+ },
+ "ido-0": {
+  "goal": "We find: 13 − 8 = ?",
+  "steps": [
+   "The whole is 13. One part is 8.",
+   "Think of the add fact: 8 + ? = 13.",
+   "8 and what make 13? Count on if you need to.",
+   "So 8 + 5 = 13 and 13 − 8 = 5."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "8 and 5 make 13.",
+   "So 13 − 8 = 5."
+  ],
+  "answer": "8 + 5 = 13, so 13 − 8 = 5.",
+  "pic": {
+   "fp": "1ih0kff",
+   "first": true,
+   "make": [
+    [
+     "Put out 13 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          13,
+          "b"
+         ]
+        ],
+        {
+         "lab": "13"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 8. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "8 and what make 13? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 13 is the whole. 8 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 8 + ? = 13",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "8",
+           "b"
+          ],
+          [
+           5,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "13"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + ? = 13"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 8. Jump to 13. How many jumps?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       8,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 5 = 13",
+      "13 − 8 = 5"
+     ]
+    }
+   ]
+  ]
+ },
+ "ido-1": {
+  "goal": "We find: 11 − 9 = ?",
+  "steps": [
+   "The whole is 11. One part is 9.",
+   "Think of the add fact: 9 + ? = 11.",
+   "9 and what make 11? Count on if you need to.",
+   "So 9 + 2 = 11 and 11 − 9 = 2."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "9 and 2 make 11.",
+   "So 11 − 9 = 2."
+  ],
+  "answer": "9 + 2 = 11, so 11 − 9 = 2.",
+  "pic": {
+   "fp": "1bp7jln",
+   "first": true,
+   "make": [
+    [
+     "Put out 11 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          11,
+          "b"
+         ]
+        ],
+        {
+         "lab": "11"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 9. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           2,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "9 and what make 11? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           2,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 11 is the whole. 9 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          2,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "11"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 9 + ? = 11",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           9,
+           "9",
+           "b"
+          ],
+          [
+           2,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "11"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + ? = 11"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 9. Jump to 11. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         2,
+         "2",
+         "y"
+        ]
+       ],
+       "top": "11"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 2 = 11",
+      "11 − 9 = 2"
+     ]
+    }
+   ]
+  ]
+ },
+ "ido-2": {
+  "goal": "We find: 16 − 7 = ?",
+  "steps": [
+   "The whole is 16. One part is 7.",
+   "Think of the add fact: 7 + ? = 16.",
+   "7 and what make 16? Count on if you need to.",
+   "So 7 + 9 = 16 and 16 − 7 = 9."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "7 and 9 make 16.",
+   "So 16 − 7 = 9."
+  ],
+  "answer": "7 + 9 = 16, so 16 − 7 = 9.",
+  "pic": {
+   "fp": "1pw4ecd",
+   "first": true,
+   "make": [
+    [
+     "Put out 16 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          16,
+          "b"
+         ]
+        ],
+        {
+         "lab": "16"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 7. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           9,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "7 and what make 16? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           9,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 16 is the whole. 7 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "b"
+         ],
+         [
+          9,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "16"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 7 + ? = 16",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "b"
+          ],
+          [
+           9,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "16"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 + ? = 16"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 7. Jump to 16. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 17,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       16
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "y"
+        ]
+       ],
+       "top": "16"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 9 = 16",
+      "16 − 7 = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-0": {
+  "goal": "We find: 12 − 5 = ?",
+  "steps": [
+   "The whole is 12. One part is 5.",
+   "Think of the add fact: 5 + ? = 12.",
+   "5 and what make 12? Count on if you need to.",
+   "So 5 + 7 = 12 and 12 − 5 = 7."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "5 and 7 make 12.",
+   "So 12 − 5 = 7."
+  ],
+  "answer": "5 + 7 = 12, so 12 − 5 = 7.",
+  "pic": {
+   "fp": "1y9bzal",
+   "first": true,
+   "make": [
+    [
+     "Put out 12 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          12,
+          "b"
+         ]
+        ],
+        {
+         "lab": "12"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 5. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           5,
+           "b"
+          ]
+         ],
+         {
+          "lab": "5"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "5 and what make 12? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           5,
+           "b"
+          ]
+         ],
+         {
+          "lab": "5"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 12 is the whole. 5 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 5 + ? = 12",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "5",
+           "b"
+          ],
+          [
+           7,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "12"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 + ? = 12"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 5. Jump to 12. How many jumps?",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ]
+      ],
+      "ring": [
+       5,
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         5,
+         "5",
+         "b"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 7 = 12",
+      "12 − 5 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 15 − 9 = ?",
+  "steps": [
+   "The whole is 15. One part is 9.",
+   "Think of the add fact: 9 + ? = 15.",
+   "9 and what make 15? Count on if you need to.",
+   "So 9 + 6 = 15 and 15 − 9 = 6."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "9 and 6 make 15.",
+   "So 15 − 9 = 6."
+  ],
+  "answer": "9 + 6 = 15, so 15 − 9 = 6.",
+  "pic": {
+   "fp": "1eaeryb",
+   "first": true,
+   "make": [
+    [
+     "Put out 15 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          15,
+          "b"
+         ]
+        ],
+        {
+         "lab": "15"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 9. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "9 and what make 15? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 15 is the whole. 9 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          6,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "15"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 9 + ? = 15",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           9,
+           "9",
+           "b"
+          ],
+          [
+           6,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "15"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + ? = 15"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 9. Jump to 15. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 16,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       15
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         6,
+         "6",
+         "y"
+        ]
+       ],
+       "top": "15"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 6 = 15",
+      "15 − 9 = 6"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We decide: which add fact helps with 14 − 6?",
+  "steps": [
+   "14 is the whole. 6 is one part.",
+   "In 14 + 6 = 20 the whole is 20. It does not help.",
+   "In 6 + 8 = 14 the whole is 14. It helps.",
+   "So 6 + 8 = 14 and 14 − 6 = 8."
+  ],
+  "why": "The helping fact has the same whole and the same part.",
+  "say": [
+   "14 is the whole.",
+   "6 and 8 make 14.",
+   "14 − 6 = 8."
+  ],
+  "answer": "6 + 8 = 14 helps. 14 − 6 = 8.",
+  "pic": {
+   "fp": "1tjmb2z",
+   "first": true,
+   "make": [
+    [
+     "Put 6 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "b"
+         ]
+        ],
+        {
+         "lab": "6"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 14 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "b"
+         ],
+         [
+          8,
+          "y"
+         ]
+        ],
+        {
+         "lab": "14 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. Which number is the whole?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          8,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 14 + 6 = 20. Is 14 the whole here?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          14,
+          "14",
+          "b"
+         ],
+         [
+          6,
+          "6",
+          "y"
+         ]
+        ],
+        "top": "20"
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 6 + 8 = 14. Is 14 the whole here?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          8,
+          "8",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         8,
+         "8",
+         "y"
+        ]
+       ],
+       "top": "14"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 8 = 14",
+      "14 − 6 = 8"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We decide: is Hamad right?",
+  "steps": [
+   "The whole is 17. One part is 9.",
+   "Check the add fact: is 9 + 8 the same as 17?",
+   "Start at 9. Count on to 17.",
+   "So circle True. 9 + 8 = 17 and 17 − 9 = 8."
+  ],
+  "why": "The add fact shows if the subtract fact is right.",
+  "say": [
+   "9 and 8 make 17.",
+   "17 − 9 = 8.",
+   "Hamad is right."
+  ],
+  "answer": "True. 17 − 9 = 8.",
+  "pic": {
+   "fp": "1hxfa",
+   "first": true,
+   "make": [
+    [
+     "Put 9 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ]
+        ],
+        {
+         "lab": "9"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 17 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ],
+         [
+          8,
+          "y"
+         ]
+        ],
+        {
+         "lab": "17 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The whole is 17. One part is 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          8,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "17"
+       }
+      ]
+     }
+    ],
+    [
+     "What is 9 + 8? Is it 17?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           9,
+           "9",
+           "b"
+          ],
+          [
+           8,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "17"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + 8 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 9. Jump to 17, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 18,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ],
+       [
+        16,
+        17,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       17
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         8,
+         "8",
+         "y"
+        ]
+       ],
+       "top": "17"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 8 = 17",
+      "17 − 9 = 8"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 11 − 6 = ?",
+  "steps": [
+   "The whole is 11. One part is 6.",
+   "Think of the add fact: 6 + ? = 11.",
+   "6 and what make 11? Count on if you need to.",
+   "So 6 + 5 = 11 and 11 − 6 = 5."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "6 and 5 make 11.",
+   "So 11 − 6 = 5."
+  ],
+  "answer": "6 + 5 = 11, so 11 − 6 = 5.",
+  "pic": {
+   "fp": "1s4trjz",
+   "first": true,
+   "make": [
+    [
+     "Put out 11 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          11,
+          "b"
+         ]
+        ],
+        {
+         "lab": "11"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 6. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "6 and what make 11? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 11 is the whole. 6 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "11"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 6 + ? = 11",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6",
+           "b"
+          ],
+          [
+           5,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "11"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 + ? = 11"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 6. Jump to 11. How many jumps?",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ]
+      ],
+      "ring": [
+       6,
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ],
+       "top": "11"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 5 = 11",
+      "11 − 6 = 5"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: 12 − 9 = ?",
+  "steps": [
+   "The whole is 12. One part is 9.",
+   "Think of the add fact: 9 + ? = 12.",
+   "9 and what make 12? Count on if you need to.",
+   "So 9 + 3 = 12 and 12 − 9 = 3."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "9 and 3 make 12.",
+   "So 12 − 9 = 3."
+  ],
+  "answer": "9 + 3 = 12, so 12 − 9 = 3.",
+  "pic": {
+   "fp": "1ccicot",
+   "first": true,
+   "make": [
+    [
+     "Put out 12 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          12,
+          "b"
+         ]
+        ],
+        {
+         "lab": "12"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 9. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "9 and what make 12? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 12 is the whole. 9 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          3,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 9 + ? = 12",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           9,
+           "9",
+           "b"
+          ],
+          [
+           3,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "12"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + ? = 12"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 9. Jump to 12. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         3,
+         "3",
+         "y"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 3 = 12",
+      "12 − 9 = 3"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 13 − 4 = ?",
+  "steps": [
+   "The whole is 13. One part is 4.",
+   "Think of the add fact: 4 + ? = 13.",
+   "4 and what make 13? Count on if you need to.",
+   "So 4 + 9 = 13 and 13 − 4 = 9."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "4 and 9 make 13.",
+   "So 13 − 4 = 9."
+  ],
+  "answer": "4 + 9 = 13, so 13 − 4 = 9.",
+  "pic": {
+   "fp": "a82gln",
+   "first": true,
+   "make": [
+    [
+     "Put out 13 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          13,
+          "b"
+         ]
+        ],
+        {
+         "lab": "13"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 4. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           4,
+           "b"
+          ]
+         ],
+         {
+          "lab": "4"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           9,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "4 and what make 13? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           4,
+           "b"
+          ]
+         ],
+         {
+          "lab": "4"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           9,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 13 is the whole. 4 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "b"
+         ],
+         [
+          9,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 4 + ? = 13",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           9,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "13"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + ? = 13"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 4. Jump to 13. How many jumps?",
+     {
+      "k": "line",
+      "lo": 3,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        4,
+        5,
+        ""
+       ],
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       4,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         4,
+         "4",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 + 9 = 13",
+      "13 − 4 = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 2 subtract facts with the answer 6.",
+  "steps": [
+   "Pick a part. We pick 8.",
+   "8 and 6 make the whole.",
+   "Take the 8 away from the whole. 6 is left.",
+   "So one fact is 14 − 8 = 6. Another is 10 − 4 = 6."
+  ],
+  "why": "The add fact gives the whole. Then we take away the part we picked.",
+  "say": [
+   "8 and 6 make 14.",
+   "14 − 8 = 6."
+  ],
+  "answer": "One way: 14 − 8 = 6 and 10 − 4 = 6.",
+  "pic": {
+   "fp": "y077v2",
+   "first": true,
+   "make": [
+    [
+     "Put 6 yellow counters. This is the part that is left.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "y"
+         ]
+        ],
+        {
+         "lab": "6"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Pick another part. We pick 8 blue. How many in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take the blue counters away. What is left?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "x": 8,
+          "lab": "take away 8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "One part is 6. Pick the other part. We pick 8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          6,
+          "6",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "8 + 6 = ? Find the whole.",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 15,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        "1"
+       ],
+       [
+        9,
+        10,
+        "2"
+       ],
+       [
+        10,
+        11,
+        "3"
+       ],
+       [
+        11,
+        12,
+        "4"
+       ],
+       [
+        12,
+        13,
+        "5"
+       ],
+       [
+        13,
+        14,
+        "6"
+       ]
+      ],
+      "ring": [
+       8
+      ],
+      "ask": [
+       14
+      ]
+     }
+    ],
+    [
+     "The whole is 14. Take away 8. What is left?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "8",
+           "b"
+          ],
+          [
+           6,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "14"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "14 − 8 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   {
+    "k": "eq",
+    "rows": [
+     "14 − 8 = 6",
+     "10 − 4 = 6"
+    ]
+   }
+  ]
+ },
+ "youdo-4": {
+  "goal": "We find: 14 − 7 = ?",
+  "steps": [
+   "The whole is 14. One part is 7.",
+   "Think of the add fact: 7 + ? = 14.",
+   "7 and what make 14? Count on if you need to.",
+   "So 7 + 7 = 14 and 14 − 7 = 7."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "7 and 7 make 14.",
+   "So 14 − 7 = 7."
+  ],
+  "answer": "7 + 7 = 14, so 14 − 7 = 7.",
+  "pic": {
+   "fp": "1olis61",
+   "first": true,
+   "make": [
+    [
+     "Put out 14 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          14,
+          "b"
+         ]
+        ],
+        {
+         "lab": "14"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 7. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "7 and what make 14? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 14 is the whole. 7 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 7 + ? = 14",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "b"
+          ],
+          [
+           7,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "14"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 + ? = 14"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 7. Jump to 14. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 15,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       14
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "b"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ],
+       "top": "14"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 7 = 14",
+      "14 − 7 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-5": {
+  "goal": "We find: 17 − 8 = ?",
+  "steps": [
+   "The whole is 17. One part is 8.",
+   "Think of the add fact: 8 + ? = 17.",
+   "8 and what make 17? Count on if you need to.",
+   "So 8 + 9 = 17 and 17 − 8 = 9."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "8 and 9 make 17.",
+   "So 17 − 8 = 9."
+  ],
+  "answer": "8 + 9 = 17, so 17 − 8 = 9.",
+  "pic": {
+   "fp": "a82gpf",
+   "first": true,
+   "make": [
+    [
+     "Put out 17 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          17,
+          "b"
+         ]
+        ],
+        {
+         "lab": "17"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 8. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           9,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "8 and what make 17? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           9,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 17 is the whole. 8 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          9,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "17"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 8 + ? = 17",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "8",
+           "b"
+          ],
+          [
+           9,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "17"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + ? = 17"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 8. Jump to 17. How many jumps?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 18,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ],
+       [
+        16,
+        17,
+        ""
+       ]
+      ],
+      "ring": [
+       8,
+       17
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "y"
+        ]
+       ],
+       "top": "17"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 9 = 17",
+      "17 − 8 = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-6": {
+  "goal": "We find: 15 − 8 = ?",
+  "steps": [
+   "The whole is 15. One part is 8.",
+   "Think of the add fact: 8 + ? = 15.",
+   "8 and what make 15? Count on if you need to.",
+   "So 8 + 7 = 15 and 15 − 8 = 7."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "8 and 7 make 15.",
+   "So 15 − 8 = 7."
+  ],
+  "answer": "8 + 7 = 15, so 15 − 8 = 7.",
+  "pic": {
+   "fp": "a82gnl",
+   "first": true,
+   "make": [
+    [
+     "Put out 15 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          15,
+          "b"
+         ]
+        ],
+        {
+         "lab": "15"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 8. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "8 and what make 15? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 15 is the whole. 8 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "15"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 8 + ? = 15",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "8",
+           "b"
+          ],
+          [
+           7,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "15"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + ? = 15"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 8. Jump to 15. How many jumps?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 16,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ]
+      ],
+      "ring": [
+       8,
+       15
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ],
+       "top": "15"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 7 = 15",
+      "15 − 8 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Lina right?",
+  "steps": [
+   "The whole is 12. One part is 7.",
+   "Check the add fact: is 7 + 6 the same as 12?",
+   "Start at 7. Count on to 12.",
+   "So circle False. 7 + 5 = 12 and 12 − 7 = 5."
+  ],
+  "why": "The add fact shows if the subtract fact is right.",
+  "say": [
+   "7 and 5 make 12.",
+   "12 − 7 = 5.",
+   "Lina is not right."
+  ],
+  "answer": "False. 12 − 7 = 5.",
+  "pic": {
+   "fp": "tw4oi5",
+   "first": true,
+   "make": [
+    [
+     "Put 7 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          7,
+          "b"
+         ]
+        ],
+        {
+         "lab": "7"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 12 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          7,
+          "b"
+         ],
+         [
+          5,
+          "y"
+         ]
+        ],
+        {
+         "lab": "12 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The whole is 12. One part is 7.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "What is 7 + 6? Is it 12?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "b"
+          ],
+          [
+           5,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "12"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 + 6 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 7. Jump to 12, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "b"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 5 = 12",
+      "12 − 7 = 5"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 subtract facts with 14, 9 and 5.",
+  "steps": [
+   "14 is the whole. 9 and 5 are the parts.",
+   "Take away one part. The other part is left.",
+   "Take away the other part.",
+   "So 14 − 9 = 5 and 14 − 5 = 9."
+  ],
+  "why": "The whole and the parts stay the same.",
+  "say": [
+   "14 is the whole.",
+   "14 − 9 = 5.",
+   "14 − 5 = 9."
+  ],
+  "answer": "14 − 9 = 5 and 14 − 5 = 9.",
+  "pic": {
+   "fp": "clcpex",
+   "first": true,
+   "make": [
+    [
+     "Put 9 blue and 5 yellow counters. The whole is 14.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "5"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away the 9 blue counters. What is left?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "x": 9
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put them back. Take away the 5 yellow counters. What is left?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "x": 5
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. Which number is the whole?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          5,
+          "5",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 9. Which part is left?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           9,
+           "9",
+           "b"
+          ],
+          [
+           5,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "14"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "14 − 9 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Take away 5. Which part is left?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           9,
+           "?",
+           "b"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ]
+         ],
+         "top": "14"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "14 − 5 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   {
+    "k": "eq",
+    "rows": [
+     "14 − 9 = 5",
+     "14 − 5 = 9"
+    ]
+   }
+  ]
+ },
+ "exit-0": {
+  "goal": "We find: 13 − 9 = ?",
+  "steps": [
+   "The whole is 13. One part is 9.",
+   "Think of the add fact: 9 + ? = 13.",
+   "9 and what make 13? Count on if you need to.",
+   "So 9 + 4 = 13 and 13 − 9 = 4."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "9 and 4 make 13.",
+   "So 13 − 9 = 4."
+  ],
+  "answer": "9 + 4 = 13, so 13 − 9 = 4.",
+  "pic": {
+   "fp": "1czt5rz",
+   "first": true,
+   "make": [
+    [
+     "Put out 13 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          13,
+          "b"
+         ]
+        ],
+        {
+         "lab": "13"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 9. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           4,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "9 and what make 13? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           4,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 13 is the whole. 9 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          4,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 9 + ? = 13",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           9,
+           "9",
+           "b"
+          ],
+          [
+           4,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "13"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + ? = 13"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 9. Jump to 13. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         4,
+         "4",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 4 = 13",
+      "13 − 9 = 4"
+     ]
+    }
+   ]
+  ]
+ },
+ "exit-1": {
+  "goal": "We find: 16 − 8 = ?",
+  "steps": [
+   "The whole is 16. One part is 8.",
+   "Think of the add fact: 8 + ? = 16.",
+   "8 and what make 16? Count on if you need to.",
+   "So 8 + 8 = 16 and 16 − 8 = 8."
+  ],
+  "why": "Adding and subtracting use the same whole and the same parts.",
+  "say": [
+   "8 and 8 make 16.",
+   "So 16 − 8 = 8."
+  ],
+  "answer": "8 + 8 = 16, so 16 − 8 = 8.",
+  "pic": {
+   "fp": "1kewzox",
+   "first": true,
+   "make": [
+    [
+     "Put out 16 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          16,
+          "b"
+         ]
+        ],
+        {
+         "lab": "16"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 8. Move them to one side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "8 and what make 16? Count the other part.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. 16 is the whole. 8 is one part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          8,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "16"
+       }
+      ]
+     }
+    ],
+    [
+     "Think of the add fact. 8 + ? = 16",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "8",
+           "b"
+          ],
+          [
+           8,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "16"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + ? = 16"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 8. Jump to 16. How many jumps?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 17,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ]
+      ],
+      "ring": [
+       8,
+       16
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         8,
+         "8",
+         "y"
+        ]
+       ],
+       "top": "16"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 8 = 16",
+      "16 − 8 = 8"
+     ]
+    }
+   ]
+  ]
+ }
+}

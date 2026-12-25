@@ -1136,9 +1136,9 @@
        "title": "Apply number bonds within 10"
       },
       {
-       "slug": "g2-add-and-subtract-1s",
-       "id": "G2_Add_and_subtract_1s",
-       "title": "Add and subtract 1s"
+       "slug": "k-find-and-make-number-bonds-to-20",
+       "id": "K_Find_and_make_number_bonds_to_20",
+       "title": "Find and make number bonds to 20"
       }
      ],
      "gate": {
@@ -1171,7 +1171,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1235,24 +1235,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.NBT.B.7"
+        "2.OA.B.2"
        ],
-       "prompt": "Start at 186. Count back 4. Where do you end?",
-       "form_prompt": "Start at 186. Count back 4. Where do you end?",
+       "prompt": "Complete the bar model.",
+       "form_prompt": "Complete the bar model. 9 and ___ make 20.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "182",
+       "answer": "11",
        "accept": [
-        "182"
+        "11"
        ],
-       "paper_answer": "182",
-       "answer_full": "182",
+       "paper_answer": "11",
+       "answer_full": "11",
        "points": 1,
-       "help": "Start at 186. Count back 4. Where do you end? What number is missing in box?",
-       "read_aloud": "Start at 186. Count back 4. Where do you end? What number is missing in box?",
+       "help": "Complete the bar model.",
+       "read_aloud": "Complete the bar model.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "9 and ___ make 20.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1261,21 +1261,19 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g2-add-and-subtract-1s/",
-        "slug": "g2-add-and-subtract-1s",
+        "id": "K_Find_and_make_number_bonds_to_20",
+        "title": "Find and make number bonds to 20",
+        "url": "/lessons/k-find-and-make-number-bonds-to-20/",
+        "slug": "k-find-and-make-number-bonds-to-20",
         "week": "W05",
-        "problem": "You Do 5",
-        "helper": "line10"
+        "problem": "Exit ticket 2",
+        "helper": "B2"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "5": "4",
-        "486": "186",
-        "480": "180",
-        "481": "182"
+        "8": "9",
+        "12": "11"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1348,22 +1346,22 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Break apart 67 a different way.",
-       "form_prompt": "Break apart 67 a different way. 67 = 50 + ___",
-       "form": "as on paper",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "17",
+       "answer": "1",
        "accept": [
-        "17"
+        "1"
        ],
-       "paper_answer": "17",
-       "answer_full": "17",
+       "paper_answer": "True; False",
+       "answer_full": "True; False (35); True",
        "points": 1,
-       "help": "Break apart 67 a different way. What number is missing in 67 equals 50 plus box?",
-       "read_aloud": "Break apart 67 a different way. What number is missing in 67 equals 50 plus box?",
+       "help": "Circle True or False.",
+       "read_aloud": "Circle True or False.",
        "model_boxes": false,
-       "answer_line": "67 = 50 + ___",
+       "answer_line": "45 = 30 + 15 True False 45 = 20 + 15 True False 45 = 35 + 10 True False",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1374,7 +1372,7 @@
         "url": "/lessons/g2-partition-numbers-to-100/",
         "slug": "g2-partition-numbers-to-100",
         "week": "W01",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 8",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1386,7 +1384,7 @@
        }
       }
      ],
-     "topic": "Number bonds to 10; add and subtract 1s"
+     "topic": "Number bonds to 10 and to 20"
     },
     "w06": {
      "name": "Week 6 quiz",
@@ -1399,37 +1397,36 @@
      "html": "quiz-g2-essential/w06.html",
      "key_html": "quiz-g2-essential/w06-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g2-add-and-subtract-10s",
-       "id": "G2_Add_and_subtract_10s",
-       "title": "Add and subtract 10s"
+       "slug": "k-near-doubles",
+       "id": "K_Near_doubles",
+       "title": "Near doubles"
       },
       {
-       "slug": "g2-add-1s-across-a-10",
-       "id": "G2_Add_1s_across_a_10",
-       "title": "Add 1s across a 10"
+       "slug": "g2-add-within-20-pick-a-fast-way",
+       "id": "G2_Add_within_20_pick_a_fast_way",
+       "title": "Add within 20: pick a fast way"
       },
       {
-       "slug": "g2-subtract-1s-across-a-10",
-       "id": "G2_Subtract_1s_across_a_10",
-       "title": "Subtract 1s across a 10"
+       "slug": "g2-subtract-within-20-think-of-the-add-fact",
+       "id": "G2_Subtract_within_20_think_of_the_add_fact",
+       "title": "Subtract within 20: think of the add fact"
+      },
+      {
+       "slug": "g2-add-and-subtract-1s",
+       "id": "G2_Add_and_subtract_1s",
+       "title": "Add and subtract 1s"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 3,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W06",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
        {
         "level": "WARN",
         "where": "quiz-g2-essential W06 1",
@@ -1438,25 +1435,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W06 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W06 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W06 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g2-essential W06 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W06 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -1471,50 +1456,51 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.NBT.B.5",
-        "2.NBT.B.8"
+        "2.OA.B.2"
        ],
-       "prompt": "Eman makes this number. Eman takes away 4 tens. Complete.",
-       "form_prompt": "Eman makes this number. Eman takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "463; 423",
+       "prompt": "Circle all the near doubles.",
+       "form_prompt": "Circle all the near doubles.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "5 + 5",
+        "6 + 7",
+        "1 + 4",
+        "2 + 3"
+       ],
+       "answer": "6 + 7; 2 + 3",
        "accept": [
-        "463; 423",
-        "463;423",
-        "463, 423"
+        "6 + 7",
+        "2 + 3"
        ],
-       "paper_answer": "423",
-       "answer_full": "463 · 463 − 40 = 423",
+       "paper_answer": "2 + 3 and 6 + 7",
+       "answer_full": "2 + 3 and 6 + 7",
        "points": 1,
-       "help": "Eman makes this number. Eman takes away 4 tens. Complete. What numbers are missing in the number sentence?",
-       "read_aloud": "Eman makes this number. Eman takes away 4 tens. Complete. What numbers are missing in the number sentence?",
+       "help": "Circle all the near doubles. Is it 5 + 5, 6 + 7, 1 + 4 or 2 + 3?",
+       "read_aloud": "Circle all the near doubles. Is it 5 + 5, 6 + 7, 1 + 4 or 2 + 3?",
        "model_boxes": false,
-       "answer_line": "___ − 40 = ___",
+       "answer_line": "5 + 5 6 + 7 1 + 4 2 + 3",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w06.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Add_and_subtract_10s",
-        "title": "Add and subtract 10s",
-        "url": "/lessons/g2-add-and-subtract-10s/",
-        "slug": "g2-add-and-subtract-10s",
+        "id": "K_Near_doubles",
+        "title": "Near doubles",
+        "url": "/lessons/k-near-doubles/",
+        "slug": "k-near-doubles",
         "week": "W06",
-        "problem": "You Do 3",
-        "helper": "roomy"
+        "problem": "You Do 5",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g2-essential-w06-2",
@@ -1522,24 +1508,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.NBT.B.5"
+        "2.OA.B.2"
        ],
-       "prompt": "Use 2 jumps: 348 + 7.",
-       "form_prompt": "Use 2 jumps: 348 + 7. 348 + 7 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "5 + 6: use a double.",
+       "form_prompt": "5 + 6: use a double. 5 + 5 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "355",
+       "answer": "1; 11",
        "accept": [
-        "355"
+        "1; 11",
+        "1, 11"
        ],
-       "paper_answer": "+2 to 350, +5 to 355",
-       "answer_full": "+2 to 350, +5 to 355. 355.",
+       "paper_answer": "5 + 5 + 1 = 11",
+       "answer_full": "5 + 5 + 1 = 11",
        "points": 1,
-       "help": "Use 2 jumps: 348 + 7. What is 348 plus 7?",
-       "read_aloud": "Use 2 jumps: 348 + 7. What is 348 plus 7?",
-       "model_boxes": true,
-       "answer_line": "348 + 7 = ___",
+       "help": "5 + 6: use a double. What numbers are missing in the number sentence?",
+       "read_aloud": "5 + 6: use a double. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "5 + 5 + ___ = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1548,17 +1535,20 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Add_1s_across_a_10",
-        "title": "Add 1s across a 10",
-        "url": "/lessons/g2-add-1s-across-a-10/",
-        "slug": "g2-add-1s-across-a-10",
+        "id": "G2_Add_within_20_pick_a_fast_way",
+        "title": "Add within 20: pick a fast way",
+        "url": "/lessons/g2-add-within-20-pick-a-fast-way/",
+        "slug": "g2-add-within-20-pick-a-fast-way",
         "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "J"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "8": "5",
+        "9": "6"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1570,24 +1560,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.NBT.B.5"
+        "2.OA.B.2"
        ],
-       "prompt": "Use 2 jumps: 452 − 6.",
-       "form_prompt": "Use 2 jumps: 452 − 6. 452 − 6 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Think of the add fact. Then subtract.",
+       "form_prompt": "Think of the add fact. Then subtract. 3 + (a) ___ = 11 11 − 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "446",
+       "answer": "8; 8",
        "accept": [
-        "446"
+        "8; 8",
+        "8, 8"
        ],
-       "paper_answer": "−2 to 450, −4 to 446",
-       "answer_full": "−2 to 450, −4 to 446. 446.",
+       "paper_answer": "8",
+       "answer_full": "8 (3 + 8 = 11 and 11 − 3 = 8)",
        "points": 1,
-       "help": "Use 2 jumps: 452 − 6. What is 452 minus 6?",
-       "read_aloud": "Use 2 jumps: 452 − 6. What is 452 minus 6?",
-       "model_boxes": true,
-       "answer_line": "452 − 6 = ___",
+       "help": "Think of the add fact. Then subtract. What number is missing in 3 plus box equals 11? What is 11 minus 3?",
+       "read_aloud": "Think of the add fact. Then subtract. What number is missing in 3 plus box equals 11? What is 11 minus 3?",
+       "model_boxes": false,
+       "answer_line": "3 + ___ = 11 11 − 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1596,17 +1587,20 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Subtract_1s_across_a_10",
-        "title": "Subtract 1s across a 10",
-        "url": "/lessons/g2-subtract-1s-across-a-10/",
-        "slug": "g2-subtract-1s-across-a-10",
+        "id": "G2_Subtract_within_20_think_of_the_add_fact",
+        "title": "Subtract within 20: think of the add fact",
+        "url": "/lessons/g2-subtract-within-20-think-of-the-add-fact/",
+        "slug": "g2-subtract-within-20-think-of-the-add-fact",
         "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "J"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "16": "11",
+        "8": "3"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1615,6 +1609,59 @@
       {
        "id": "quiz-g2-essential-w06-4",
        "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Start at 186. Count back 4. Where do you end?",
+       "form_prompt": "Start at 186. Count back 4. Where do you end?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "182",
+       "accept": [
+        "182"
+       ],
+       "paper_answer": "182",
+       "answer_full": "182",
+       "points": 1,
+       "help": "Start at 186. Count back 4. Where do you end? What number is missing in box?",
+       "read_aloud": "Start at 186. Count back 4. Where do you end? What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w06.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g2-add-and-subtract-1s/",
+        "slug": "g2-add-and-subtract-1s",
+        "week": "W06",
+        "problem": "You Do 5",
+        "helper": "line10"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "4",
+        "486": "186",
+        "480": "180",
+        "481": "182"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w06-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 4,
@@ -1646,7 +1693,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w06.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
@@ -1666,8 +1713,8 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w06-5",
-       "n": 5,
+       "id": "quiz-g2-essential-w06-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 2,
@@ -1699,7 +1746,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w06.html",
-        "cell": "youdo-4"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G2_Represent_numbers_to_1000",
@@ -1719,7 +1766,7 @@
        }
       }
      ],
-     "topic": "Add and subtract 10s; add and subtract across a 10"
+     "topic": "Add and subtract within 20; add and subtract 1s"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -1732,51 +1779,119 @@
      "html": "quiz-g2-essential/w07.html",
      "key_html": "quiz-g2-essential/w07-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g2-add-and-subtract-10s",
+       "id": "G2_Add_and_subtract_10s",
+       "title": "Add and subtract 10s"
+      },
       {
        "slug": "g2-add-and-subtract-100s",
        "id": "G2_Add_and_subtract_100s",
        "title": "Add and subtract 100s"
       },
       {
-       "slug": "g2-add-two-numbers-no-exchange",
-       "id": "G2_Add_two_numbers_no_exchange",
-       "title": "Add two numbers (no exchange)"
+       "slug": "g2-add-1s-across-a-10",
+       "id": "G2_Add_1s_across_a_10",
+       "title": "Add 1s across a 10"
       },
       {
-       "slug": "g2-subtract-two-numbers-no-exchange",
-       "id": "G2_Subtract_two_numbers_no_exchange",
-       "title": "Subtract two numbers (no exchange)"
+       "slug": "g2-subtract-1s-across-a-10",
+       "id": "G2_Subtract_1s_across_a_10",
+       "title": "Subtract 1s across a 10"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W07",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "where": "quiz-g2-essential W07 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W07 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
         "where": "quiz-g2-essential W07 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W07 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g2-essential-w07-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.5",
+        "2.NBT.B.8"
+       ],
+       "prompt": "Eman makes this number. Eman takes away 4 tens. Complete.",
+       "form_prompt": "Eman makes this number. Eman takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "463; 423",
+       "accept": [
+        "463; 423",
+        "463;423",
+        "463, 423"
+       ],
+       "paper_answer": "423",
+       "answer_full": "463 · 463 − 40 = 423",
+       "points": 1,
+       "help": "Eman makes this number. Eman takes away 4 tens. Complete. What numbers are missing in the number sentence?",
+       "read_aloud": "Eman makes this number. Eman takes away 4 tens. Complete. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "___ − 40 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w07.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g2-add-and-subtract-10s/",
+        "slug": "g2-add-and-subtract-10s",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "roomy"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w07-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1804,7 +1919,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w07.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
@@ -1828,78 +1943,29 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w07-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.B.7"
-       ],
-       "prompt": "Work out 355 + 442.",
-       "form_prompt": "Work out 355 + 442. 355 + 442 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "797",
-       "accept": [
-        "797"
-       ],
-       "paper_answer": "797",
-       "answer_full": "797",
-       "points": 1,
-       "help": "Work out 355 + 442. What is 355 plus 442?",
-       "read_aloud": "Work out 355 + 442. What is 355 plus 442?",
-       "model_boxes": false,
-       "answer_line": "355 + 442 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Add_two_numbers_no_exchange",
-        "title": "Add two numbers (no exchange)",
-        "url": "/lessons/g2-add-two-numbers-no-exchange/",
-        "slug": "g2-add-two-numbers-no-exchange",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "345": "355",
-        "432": "442",
-        "777": "797"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g2-essential-w07-3",
        "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.5"
        ],
-       "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. 744 − 221 = ___",
-       "form": "rephrased",
+       "prompt": "Use 2 jumps: 348 + 7.",
+       "form_prompt": "Use 2 jumps: 348 + 7. 348 + 7 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "523",
+       "answer": "355",
        "accept": [
-        "523"
+        "355"
        ],
-       "paper_answer": "523",
-       "answer_full": "523",
+       "paper_answer": "+2 to 350, +5 to 355",
+       "answer_full": "+2 to 350, +5 to 355. 355.",
        "points": 1,
-       "help": "Complete the column subtraction.",
-       "read_aloud": "Complete the column subtraction.",
-       "model_boxes": false,
-       "answer_line": null,
+       "help": "Use 2 jumps: 348 + 7. What is 348 plus 7?",
+       "read_aloud": "Use 2 jumps: 348 + 7. What is 348 plus 7?",
+       "model_boxes": true,
+       "answer_line": "348 + 7 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1908,21 +1974,17 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Subtract_two_numbers_no_exchange",
-        "title": "Subtract two numbers (no exchange)",
-        "url": "/lessons/g2-subtract-two-numbers-no-exchange/",
-        "slug": "g2-subtract-two-numbers-no-exchange",
+        "id": "G2_Add_1s_across_a_10",
+        "title": "Add 1s across a 10",
+        "url": "/lessons/g2-add-1s-across-a-10/",
+        "slug": "g2-add-1s-across-a-10",
         "week": "W07",
-        "problem": "You Do 1",
-        "helper": "cm"
+        "problem": "Exit ticket 1",
+        "helper": "J"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "231": "221",
-        "764": "744",
-        "533": "523"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1931,32 +1993,27 @@
       {
        "id": "quiz-g2-essential-w07-4",
        "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 6,
-        "gap": 1,
-        "lesson": "G2_Subtract_1s_across_a_10"
-       },
+       "section": "week",
+       "review_of": null,
        "ccss": [
         "2.NBT.B.5"
        ],
-       "prompt": "24 − 6. Take the ones first.",
-       "form_prompt": "24 − 6. Take the ones first. 24 − 4 = (a) ___ 20 − 2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Use 2 jumps: 452 − 6.",
+       "form_prompt": "Use 2 jumps: 452 − 6. 452 − 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "20; 18",
+       "answer": "446",
        "accept": [
-        "20; 18",
-        "20, 18"
+        "446"
        ],
-       "paper_answer": "18",
-       "answer_full": "20; 18",
+       "paper_answer": "−2 to 450, −4 to 446",
+       "answer_full": "−2 to 450, −4 to 446. 446.",
        "points": 1,
-       "help": "24 − 6. Take the ones first. What is 24 minus 4? What is 20 minus 2?",
-       "read_aloud": "24 − 6. Take the ones first. What is 24 minus 4? What is 20 minus 2?",
-       "model_boxes": false,
-       "answer_line": "24 − 4 = ___ 20 − 2 = ___",
+       "help": "Use 2 jumps: 452 − 6. What is 452 minus 6?",
+       "read_aloud": "Use 2 jumps: 452 − 6. What is 452 minus 6?",
+       "model_boxes": true,
+       "answer_line": "452 − 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1969,9 +2026,9 @@
         "title": "Subtract 1s across a 10",
         "url": "/lessons/g2-subtract-1s-across-a-10/",
         "slug": "g2-subtract-1s-across-a-10",
-        "week": "W06",
-        "problem": "You Do 2",
-        "helper": "tframes"
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "J"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1984,6 +2041,62 @@
       {
        "id": "quiz-g2-essential-w07-5",
        "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 1,
+        "lesson": "K_Near_doubles"
+       },
+       "ccss": [
+        "2.OA.B.2"
+       ],
+       "prompt": "Circle all the near doubles.",
+       "form_prompt": "Circle all the near doubles.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "5 + 5",
+        "6 + 7",
+        "1 + 4",
+        "2 + 3"
+       ],
+       "answer": "6 + 7; 2 + 3",
+       "accept": [
+        "6 + 7",
+        "2 + 3"
+       ],
+       "paper_answer": "2 + 3 and 6 + 7",
+       "answer_full": "2 + 3 and 6 + 7",
+       "points": 1,
+       "help": "Circle all the near doubles. Is it 5 + 5, 6 + 7, 1 + 4 or 2 + 3?",
+       "read_aloud": "Circle all the near doubles. Is it 5 + 5, 6 + 7, 1 + 4 or 2 + 3?",
+       "model_boxes": false,
+       "answer_line": "5 + 5 6 + 7 1 + 4 2 + 3",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "K_Near_doubles",
+        "title": "Near doubles",
+        "url": "/lessons/k-near-doubles/",
+        "slug": "k-near-doubles",
+        "week": "W06",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       },
+       "multi": true
+      },
+      {
+       "id": "quiz-g2-essential-w07-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 3,
@@ -2036,7 +2149,7 @@
        }
       }
      ],
-     "topic": "Add and subtract with no exchange; 100s"
+     "topic": "Add and subtract 10s and 100s; across a 10"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2048,12 +2161,22 @@
      "key": "quiz-g2-essential/w08-key.pdf",
      "html": "quiz-g2-essential/w08.html",
      "key_html": "quiz-g2-essential/w08-key.html",
-     "pages": 2,
-     "minutes": 8,
+     "pages": 3,
+     "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g2-add-two-numbers-no-exchange",
+       "id": "G2_Add_two_numbers_no_exchange",
+       "title": "Add two numbers (no exchange)"
+      },
+      {
+       "slug": "g2-subtract-two-numbers-no-exchange",
+       "id": "G2_Subtract_two_numbers_no_exchange",
+       "title": "Subtract two numbers (no exchange)"
+      },
       {
        "slug": "g2-add-two-numbers-across-a-10",
        "id": "G2_Add_two_numbers_across_a_10",
@@ -2072,26 +2195,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 3,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W08",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W08 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W08 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
        {
         "level": "WARN",
         "where": "quiz-g2-essential W08 4",
@@ -2103,15 +2208,125 @@
         "where": "quiz-g2-essential W08 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W08 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 4
      },
      "items": [
       {
        "id": "quiz-g2-essential-w08-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "477",
+       "accept": [
+        "477"
+       ],
+       "paper_answer": "477",
+       "answer_full": "477",
+       "points": 1,
+       "help": "Complete the column addition.",
+       "read_aloud": "Complete the column addition.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w08.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Add_two_numbers_no_exchange",
+        "title": "Add two numbers (no exchange)",
+        "url": "/lessons/g2-add-two-numbers-no-exchange/",
+        "slug": "g2-add-two-numbers-no-exchange",
+        "week": "W08",
+        "problem": "You Do 3",
+        "helper": "cm"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "205": "105",
+        "362": "372",
+        "567": "477"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w08-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. 744 − 221 = ___",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "523",
+       "accept": [
+        "523"
+       ],
+       "paper_answer": "523",
+       "answer_full": "523",
+       "points": 1,
+       "help": "Complete the column subtraction.",
+       "read_aloud": "Complete the column subtraction.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w08.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Subtract_two_numbers_no_exchange",
+        "title": "Subtract two numbers (no exchange)",
+        "url": "/lessons/g2-subtract-two-numbers-no-exchange/",
+        "slug": "g2-subtract-two-numbers-no-exchange",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "cm"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "231": "221",
+        "764": "744",
+        "533": "523"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w08-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2159,8 +2374,8 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w08-2",
-       "n": 2,
+       "id": "quiz-g2-essential-w08-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2190,7 +2405,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w08.html",
-        "cell": "youdo-1"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Subtract_two_2digit_across_10",
@@ -2210,8 +2425,8 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w08-3",
-       "n": 3,
+       "id": "quiz-g2-essential-w08-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2238,7 +2453,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w08.html",
-        "cell": "youdo-2"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_across_a_10",
@@ -2258,61 +2473,64 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w08-4",
-       "n": 4,
+       "id": "quiz-g2-essential-w08-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 6,
         "gap": 2,
-        "lesson": "G2_Add_1s_across_a_10"
+        "lesson": "G2_Subtract_within_20_think_of_the_add_fact"
        },
        "ccss": [
-        "2.NBT.B.5"
+        "2.OA.B.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 47 + 6 = ___ Type the 3 answers in order, with a ; between them.",
+       "prompt": "Think of the add fact. Then subtract.",
+       "form_prompt": "Think of the add fact. Then subtract. 7 + (a) ___ = 13 13 − 7 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "50; 53; 53",
+       "answer": "6; 6",
        "accept": [
-        "50; 53; 53",
-        "50, 53, 53"
+        "6; 6",
+        "6, 6"
        ],
-       "paper_answer": "50; 53",
-       "answer_full": "50; 53. 47 + 6 = 53.",
+       "paper_answer": "6",
+       "answer_full": "6 (7 + 6 = 13 and 13 − 7 = 6)",
        "points": 1,
-       "help": "Complete. What is 47 plus 6?",
-       "read_aloud": "Complete. What is 47 plus 6?",
+       "help": "Think of the add fact. Then subtract. What number is missing in 7 plus box equals 13? What is 13 minus 7?",
+       "read_aloud": "Think of the add fact. Then subtract. What number is missing in 7 plus box equals 13? What is 13 minus 7?",
        "model_boxes": false,
-       "answer_line": "47 + 6 = ___",
+       "answer_line": "7 + ___ = 13 13 − 7 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w08.html",
-        "cell": "youdo-3"
+        "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G2_Add_1s_across_a_10",
-        "title": "Add 1s across a 10",
-        "url": "/lessons/g2-add-1s-across-a-10/",
-        "slug": "g2-add-1s-across-a-10",
+        "id": "G2_Subtract_within_20_think_of_the_add_fact",
+        "title": "Subtract within 20: think of the add fact",
+        "url": "/lessons/g2-subtract-within-20-think-of-the-add-fact/",
+        "slug": "g2-subtract-within-20-think-of-the-add-fact",
         "week": "W06",
         "problem": "You Do 1",
-        "helper": "J"
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "11": "13",
+        "6": "7"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-g2-essential-w08-5",
-       "n": 5,
+       "id": "quiz-g2-essential-w08-7",
+       "n": 7,
        "section": "review",
        "review_of": {
         "week": 4,
@@ -2344,7 +2562,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w08.html",
-        "cell": "youdo-4"
+        "cell": "youdo-6"
        },
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
@@ -2364,7 +2582,7 @@
        }
       }
      ],
-     "topic": "Add and subtract across a 10"
+     "topic": "Add and subtract with and without an exchange"
     },
     "w09": {
      "name": "Week 9 quiz",
@@ -2400,7 +2618,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
@@ -2413,16 +2631,10 @@
         "where": "quiz-g2-essential W09 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W09 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2583,46 +2795,47 @@
        "review_of": {
         "week": 8,
         "gap": 1,
-        "lesson": "G1_Subtract_two_2digit_across_10"
+        "lesson": "G2_Add_two_numbers_no_exchange"
        },
        "ccss": [
-        "2.NBT.B.5"
+        "2.NBT.B.7"
        ],
-       "prompt": "Exchange 1 ten for 10 ones. Draw it. Work out 52 − 27.",
-       "form_prompt": "Exchange 1 ten for 10 ones. Draw it. Work out 52 − 27. 52 − 27 = ___",
+       "prompt": "Work out 355 + 442.",
+       "form_prompt": "Work out 355 + 442. 355 + 442 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "25",
+       "answer": "797",
        "accept": [
-        "25"
+        "797"
        ],
-       "paper_answer": "25",
-       "answer_full": "25 (4 tens and 12 ones, take away 2 tens 7 ones)",
+       "paper_answer": "797",
+       "answer_full": "797",
        "points": 1,
-       "help": "Exchange 1 ten for 10 ones. Draw it. Work out 52 − 27. What is 52 minus 27?",
-       "read_aloud": "Exchange 1 ten for 10 ones. Draw it. Work out 52 − 27. What is 52 minus 27?",
+       "help": "Work out 355 + 442. What is 355 plus 442?",
+       "read_aloud": "Work out 355 + 442. What is 355 plus 442?",
        "model_boxes": false,
-       "answer_line": "52 − 27 = ___",
+       "answer_line": "355 + 442 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w09.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Subtract_two_2digit_across_10",
-        "title": "Subtract two 2-digit numbers (across a 10)",
-        "url": "/lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
-        "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+        "id": "G2_Add_two_numbers_no_exchange",
+        "title": "Add two numbers (no exchange)",
+        "url": "/lessons/g2-add-two-numbers-no-exchange/",
+        "slug": "g2-add-two-numbers-no-exchange",
         "week": "W08",
-        "problem": "You Do 2",
-        "helper": "replace"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "345": "355",
+        "432": "442",
+        "777": "797"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2635,27 +2848,27 @@
        "review_of": {
         "week": 5,
         "gap": 4,
-        "lesson": "G2_Add_and_subtract_1s"
+        "lesson": "K_Find_and_make_number_bonds_to_20"
        },
        "ccss": [
-        "2.NBT.B.7"
+        "2.OA.B.2"
        ],
-       "prompt": "Start at 466. Count back 4. Where do you end?",
-       "form_prompt": "Start at 466. Count back 4. Where do you end?",
+       "prompt": "Complete the bar model.",
+       "form_prompt": "Complete the bar model. 6 and ___ make 20.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "462",
+       "answer": "14",
        "accept": [
-        "462"
+        "14"
        ],
-       "paper_answer": "462",
-       "answer_full": "462",
+       "paper_answer": "14",
+       "answer_full": "14",
        "points": 1,
-       "help": "Start at 466. Count back 4. Where do you end? What number is missing in box?",
-       "read_aloud": "Start at 466. Count back 4. Where do you end? What number is missing in box?",
+       "help": "Complete the bar model.",
+       "read_aloud": "Complete the bar model.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "6 and ___ make 20.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2664,21 +2877,19 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G2_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g2-add-and-subtract-1s/",
-        "slug": "g2-add-and-subtract-1s",
+        "id": "K_Find_and_make_number_bonds_to_20",
+        "title": "Find and make number bonds to 20",
+        "url": "/lessons/k-find-and-make-number-bonds-to-20/",
+        "slug": "k-find-and-make-number-bonds-to-20",
         "week": "W05",
-        "problem": "You Do 5",
-        "helper": "line10"
+        "problem": "Exit ticket 2",
+        "helper": "B2"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "5": "4",
-        "486": "466",
-        "480": "460",
-        "481": "462"
+        "8": "6",
+        "12": "14"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2698,7 +2909,7 @@
      "key": "quiz-g2-essential/w10-key.pdf",
      "html": "quiz-g2-essential/w10.html",
      "key_html": "quiz-g2-essential/w10-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -2712,7 +2923,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -2737,16 +2948,10 @@
         "where": "quiz-g2-essential W10 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W10 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2862,43 +3067,50 @@
        "review_of": {
         "week": 6,
         "gap": 4,
-        "lesson": "G2_Subtract_1s_across_a_10"
+        "lesson": "G2_Subtract_within_20_think_of_the_add_fact"
        },
        "ccss": [
-        "2.NBT.B.5"
+        "2.OA.B.2"
        ],
-       "prompt": "Does 561 − 3 cross a 10? Circle Yes or No.",
-       "form_prompt": "Does 561 − 3 cross a 10? Circle Yes or No. Yes No 561 − 3 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Think of the add fact. Then subtract.",
+       "form_prompt": "Think of the add fact. Then subtract. 7 + (a) ___ = 15 15 − 7 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "558",
+       "answer": "8; 8",
        "accept": [
-        "558"
+        "8; 8",
+        "8, 8"
        ],
-       "paper_answer": "Yes: there is only 1 one",
-       "answer_full": "Yes: there is only 1 one. 561 − 1 = 560, 560 − 2 = 558.",
+       "paper_answer": "8",
+       "answer_full": "8 (7 + 8 = 15 and 15 − 7 = 8)",
        "points": 1,
-       "help": "Does 561 − 3 cross a 10? Circle Yes or No. What is 561 minus 3?",
-       "read_aloud": "Does 561 − 3 cross a 10? Circle Yes or No. What is 561 minus 3?",
+       "help": "Think of the add fact. Then subtract. What number is missing in 7 plus box equals 15? What is 15 minus 7?",
+       "read_aloud": "Think of the add fact. Then subtract. What number is missing in 7 plus box equals 15? What is 15 minus 7?",
        "model_boxes": false,
-       "answer_line": "Yes No 561 − 3 = ___",
+       "answer_line": "7 + ___ = 15 15 − 7 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w10.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G2_Subtract_1s_across_a_10",
-        "title": "Subtract 1s across a 10",
-        "url": "/lessons/g2-subtract-1s-across-a-10/",
-        "slug": "g2-subtract-1s-across-a-10",
+        "id": "G2_Subtract_within_20_think_of_the_add_fact",
+        "title": "Subtract within 20: think of the add fact",
+        "url": "/lessons/g2-subtract-within-20-think-of-the-add-fact/",
+        "slug": "g2-subtract-within-20-think-of-the-add-fact",
         "week": "W06",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "12": "15",
+        "9": "7"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2931,7 +3143,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -2960,6 +3172,12 @@
        {
         "level": "WARN",
         "where": "quiz-g2-essential W11 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W11 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -3081,28 +3299,28 @@
        "review_of": {
         "week": 7,
         "gap": 4,
-        "lesson": "G2_Add_and_subtract_100s"
+        "lesson": "G2_Subtract_1s_across_a_10"
        },
        "ccss": [
-        "2.NBT.B.7",
-        "2.NBT.B.8"
+        "2.NBT.B.5"
        ],
-       "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. The whole is 972. One part is 772. What is the other part? Type the number.",
+       "prompt": "24 − 6. Take the ones first.",
+       "form_prompt": "24 − 6. Take the ones first. 24 − 4 = (a) ___ 20 − 2 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "200",
+       "answer": "20; 18",
        "accept": [
-        "200"
+        "20; 18",
+        "20, 18"
        ],
-       "paper_answer": "200",
-       "answer_full": "200",
+       "paper_answer": "18",
+       "answer_full": "20; 18",
        "points": 1,
-       "help": "Complete the part-whole model.",
-       "read_aloud": "Complete the part-whole model.",
+       "help": "24 − 6. Take the ones first. What is 24 minus 4? What is 20 minus 2?",
+       "read_aloud": "24 − 6. Take the ones first. What is 24 minus 4? What is 20 minus 2?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "24 − 4 = ___ 20 − 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3111,21 +3329,17 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Add_and_subtract_100s",
-        "title": "Add and subtract 100s",
-        "url": "/lessons/g2-add-and-subtract-100s/",
-        "slug": "g2-add-and-subtract-100s",
+        "id": "G2_Subtract_1s_across_a_10",
+        "title": "Subtract 1s across a 10",
+        "url": "/lessons/g2-subtract-1s-across-a-10/",
+        "slug": "g2-subtract-1s-across-a-10",
         "week": "W07",
-        "problem": "You Do 4",
-        "helper": "part_whole"
+        "problem": "You Do 2",
+        "helper": "tframes"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "572": "772",
-        "872": "972",
-        "300": "200"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -3163,7 +3377,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -3200,16 +3414,10 @@
         "where": "quiz-g2-essential W12 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W12 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -3367,43 +3575,50 @@
        "review_of": {
         "week": 8,
         "gap": 4,
-        "lesson": "G1_Subtract_two_2digit_across_10"
+        "lesson": "G2_Subtract_two_numbers_no_exchange"
        },
        "ccss": [
-        "2.NBT.B.5"
+        "2.NBT.B.7"
        ],
-       "prompt": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made?",
-       "form_prompt": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. This is a mistake. Work it out correctly. 65 − 29 = ___",
-       "form": "as on paper",
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. 985 − 805 = ___",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "36",
+       "answer": "180",
        "accept": [
-        "36"
+        "180"
        ],
-       "paper_answer": "Joud did 9 − 5, not 5 − 9",
-       "answer_full": "Joud did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36",
+       "paper_answer": "180",
+       "answer_full": "180",
        "points": 1,
-       "help": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made? What is 65 minus 29?",
-       "read_aloud": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made? What is 65 minus 29?",
+       "help": "Complete the column subtraction.",
+       "read_aloud": "Complete the column subtraction.",
        "model_boxes": false,
-       "answer_line": "65 − 29 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G1_Subtract_two_2digit_across_10",
-        "title": "Subtract two 2-digit numbers (across a 10)",
-        "url": "/lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
-        "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
-        "week": "W08",
-        "problem": "Exit ticket 2",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g2-essential/w12.html",
+        "cell": "youdo-3"
        },
-       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Subtract_two_numbers_no_exchange",
+        "title": "Subtract two numbers (no exchange)",
+        "url": "/lessons/g2-subtract-two-numbers-no-exchange/",
+        "slug": "g2-subtract-two-numbers-no-exchange",
+        "week": "W08",
+        "problem": "You Do 3",
+        "helper": "cm"
+       },
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "605": "805",
+        "975": "985",
+        "370": "180"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5897,7 +6112,7 @@
       {
        "slug": "g1-interpret-pictograms-1-1",
        "id": "G1_Interpret_pictograms_1_1",
-       "title": "Interpret pictograms (1-1)"
+       "title": "Interpret picture graphs (1-1)"
       },
       {
        "slug": "g2-interpret-bar-charts",
@@ -5982,7 +6197,7 @@
        },
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "slug": "g1-interpret-pictograms-1-1",
         "week": "W23",
