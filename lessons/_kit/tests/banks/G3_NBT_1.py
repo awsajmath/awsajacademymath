@@ -10,8 +10,8 @@ BANK = {
         Q("2.NBT.A.1", "What number is shown?", svg=b10(3, 2, 8, s=8), work=frame(B(328)), wrong=[("823", "read the ones first")]),
         Q("2.NBT.A.1", "Write the number.", work=frame("5 hundreds, 0 tens, 9 ones = ", B(509)), wrong=[("59", "left out the zero tens")]),
     ],
-    "Partition numbers to 1,000": [
-        Q("2.NBT.A.3", "Partition 746.", work=frame("746 = ", B(700), " + ", B(40), " + ", B(6)),
+    "Break apart numbers to 1,000": [
+        Q("2.NBT.A.3", "Break apart 746.", work=frame("746 = ", B(700), " + ", B(40), " + ", B(6)),
           wrong=[("7 + 4 + 6", "wrote the digits, not their values")]),
         Q("2.NBT.A.3", "Fill in.", work=frame("538 = 500 + ", B(30), " + 8"), wrong=[("3", "wrote the digit, not its value")]),
     ],

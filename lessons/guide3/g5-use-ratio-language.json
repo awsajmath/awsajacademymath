@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Which number divides both 10 and 15?",
    "look_for": {
     "right": "5: 3 · 6: 4 · 7: 5",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 30 ÷ 5?",
    "look_for": {
     "right": "1: For every 2 red, there is 1 yellow. · 2: 6",

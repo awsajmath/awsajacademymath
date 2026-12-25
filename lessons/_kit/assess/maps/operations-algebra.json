@@ -540,7 +540,7 @@
    ],
    "tag": "variant",
    "confidence": "medium",
-   "note": "Belongs in Multiplication and Division (see strand_moves). Duplicates g3-multiply-a-2-digit-number-by-a-1-digit-number (partition, multiply each part, add)."
+   "note": "Belongs in Multiplication and Division (see strand_moves). Duplicates g3-multiply-a-2-digit-number-by-a-1-digit-number (break apart, multiply each part, add)."
   },
   {
    "slug": "g3-find-the-rule-in-an-input-output-table",
@@ -603,7 +603,7 @@
    ],
    "tag": "key",
    "confidence": "high",
-   "note": "Arrays show the commutative property; x1 and x0 the identity; partitioning the distributive."
+   "note": "Arrays show the commutative property; x1 and x0 the identity; breaking apart the distributive."
   },
   {
    "slug": "g3-two-step-word-problems-with-the-four-operations",
@@ -1160,13 +1160,13 @@
    "slug": "g5-generate-two-sequences-using-two-different-rules",
    "old": "requires g5-form-ordered-pairs-from-corresponding-terms",
    "new": "g4-follow-a-given-rule-to-extend-a-number-pattern, g5-1-step-function-machines",
-   "why": "Backwards: students make the two sequences first, then pair the terms."
+   "why": "Backward: students make the two sequences first, then pair the terms."
   },
   {
    "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
    "old": "requires g4-find-emergent-features-e-g-units-digit-cycle",
    "new": "g3-find-the-rule-in-an-input-output-table, g3-patterns-on-the-multiplication-table",
-   "why": "Backwards: follow the rule first, then look for extra features."
+   "why": "Backward: follow the rule first, then look for extra features."
   },
   {
    "slug": "g4-extend-growing-shape-patterns",
@@ -1196,7 +1196,7 @@
    "slug": "g5-1-step-function-machines",
    "old": "requires g5-write-and-interpret-numerical-expressions...",
    "new": "g4-follow-a-given-rule-to-extend-a-number-pattern, g3-find-the-rule-in-an-input-output-table, g4-inverse-operations-addition-and-subtraction",
-   "why": "A function machine is a rule; working backwards is the inverse."
+   "why": "A function machine is a rule; working backward is the inverse."
   },
   {
    "slug": "g3-find-the-rule-in-an-input-output-table",

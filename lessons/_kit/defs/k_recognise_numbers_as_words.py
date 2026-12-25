@@ -224,7 +224,7 @@ add_support(L, {
 L["warm4_guides"] = [
     WG("In this box we count cubes.", ["Touch each cube.", "Say one number for each.", "Write 3."], "The last number we say is how many: 3.",
        "Frame: “There are 3 cubes.”", "Use 3 real cubes.", "Counting a cube twice. Response: “Touch each one once.”", [{"k": "objects", "kind": "cube", "n": 3, "color": "yellow"}],
-       S(["Put 3 cubes in a line.", "Move each as you count."], ["Draw 3 squares.", "Tick each one."], "“The last number tells how many.”", [TF_T(3)])),
+       S(["Put 3 cubes in a line.", "Move each as you count."], ["Draw 3 squares.", "Check off each one."], "“The last number tells how many.”", [TF_T(3)])),
     WG("In this box we find the triangle.", ["Look at the 3 shapes.", "Count the sides.", "Circle the shape with 3 sides."], "A triangle has 3 straight sides and 3 corners.",
        "Frame: “This is a triangle.”", "Trace each shape with a finger.", "Circling the square. Response: “Count the sides.”",
        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],

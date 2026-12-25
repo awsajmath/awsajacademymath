@@ -791,7 +791,7 @@
         h("button", { type: "button", className: "pg-btn pri", onClick: function () { Store.replace(inS[0]); incoming = null; inS[1](null); } }, "Use the link's groups here"),
         h("button", { type: "button", className: "pg-btn", onClick: function () { incoming = null; inS[1](null); } }, "Keep what is here")) : null,
       !s.groups.length ? h("div", { className: "pg-empty" }, h("h3", { className: "serif" }, "Set up your groups"),
-        h("p", null, "Type your name, tick the grades you teach, and make your instructional groups. Each group follows the grade level pathway or an intervention strand. This page then shows each group's week, how far it is, and its assessment days."),
+        h("p", null, "Type your name, check off the grades you teach, and make your instructional groups. Each group follows the grade level pathway or an intervention strand. This page then shows each group's week, how far it is, and its assessment days."),
         h("p", null, "Everything is saved in this browser only. There is no sign-in, and no student names are kept."),
         h("div", { className: "mt-acts" }, h("button", { type: "button", className: "pg-btn pri big", "data-mt-start": 1, onClick: function () { setupS[1](true); } }, "Set up my groups"),
           h("button", { type: "button", className: "pg-btn", "data-mt-how": "start", onClick: function () { guideS[1](true); } }, "How grouping works")))

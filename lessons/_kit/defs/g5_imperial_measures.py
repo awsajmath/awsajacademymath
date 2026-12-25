@@ -1,4 +1,4 @@
-"""Grade 5 · Imperial measures (the US customary units: feet and inches, pounds and ounces, gallons and pints).
+"""Grade 5 · Customary measures (the US customary units: feet and inches, pounds and ounces, gallons and pints).
 Sources: WRM Y6 Autumn Block 5 (Converting units) Step 5 teaching slides, worksheet, answers, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). The key facts 1 foot = 12 inches, 1 pound = 16 ounces, 1 gallon = 8 pints are
 exact; 1 inch ≈ 2.5 cm is approximate (the only ≈ fact). Convert by scaling a ratio table: big to small, multiply;
@@ -25,7 +25,7 @@ L = dict(
     id="G5_Imperial_measures", warm_h=30, check_h=46,
     tools=["convert", "multchart", "barmodel", "grid"],
     grade="Grade 5",
-    title="Imperial measures",
+    title="Customary measures",
     ican="I can convert feet, inches, pounds, ounces, gallons and pints.",
     ccss="5.MD.A.1",
     wrm="WRM Year 6 · Autumn Block 5 · Step 5",
@@ -35,16 +35,16 @@ L = dict(
         dict(q=wq("Circle the metric unit.", None, None) + choices(["foot", "centimeter", "pound"]), a="centimeter", slide="Which is metric: foot, centimeter or pound?"),
     ],
     intro=dict(
-        vocab=[("imperial units", "feet, inches, pounds, ounces, gallons, pints"), ("ounce (oz)", "16 ounces = 1 pound (lb)"),
+        vocab=[("customary units", "feet, inches, pounds, ounces, gallons, pints"), ("ounce (oz)", "16 ounces = 1 pound (lb)"),
                ("pint", "8 pints = 1 gallon")],
         svg=facts_box(FACTS),
         rule="1 foot = 12 inches. 1 pound = 16 ounces. 1 gallon = 8 pints. 1 inch ≈ 2.5 cm. Big unit to small unit: multiply. Small unit to big unit: divide.",
         stem="There are ___ ___ in 1 ___, so ___ ___ = ___ ___.",
     ),
     ido=[
-        dict(prompt="Circle all the imperial units.", wide=True, svg=None, work=choices(["gram", "pound", "ounce", "liter", "inch", "kilometer"]),
+        dict(prompt="Circle all the customary units.", wide=True, svg=None, work=choices(["gram", "pound", "ounce", "liter", "inch", "kilometer"]),
              a="pound, ounce, inch",
-             notes="Metric units go in 10s, 100s and 1,000s (gram, liter, kilometer). Imperial units are pound, ounce, inch."),
+             notes="Metric units go in 10s, 100s and 1,000s (gram, liter, kilometer). Customary units are pound, ounce, inch."),
         dict(prompt="Convert 10 feet to inches. Use the table.", svg=TBL("feet", "inches", [[1, 12], [2, 24], [10, None]]), work=fr("10 feet = {B} inches"), a="120",
              notes="1 foot = 12 inches. 10 feet is 10 times as many: 12 × 10 = 120. Do the same to both columns."),
         dict(prompt="Convert 240 ounces to pounds. Use the table.", svg=TBL("pounds", "ounces", [[1, 16], [10, 160], [5, 80], [None, 240]]),
@@ -79,23 +79,23 @@ L = dict(
         dict(wide=True, prompt="1 pound = 16 ounces. Convert 160 ounces to pounds.", svg=None, work=fr("160 ounces = {B} pounds"), a="10"),
     ],
 )
-L["student_intro"] = "In this lesson we will learn the imperial units and convert between them."
+L["student_intro"] = "In this lesson we will learn the customary units and convert between them."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, the 5 miles ≈ 8 km bars for box 2, place value counters for box 3 and a meter stick for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 5 · Step 5 · Imperial measures"
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 5 · Step 5 · Customary measures"
 L["guide_url"] = "https://drive.google.com/file/d/1st5kkkmB-s6RzkBK8sjovh-DMfExeiRb/view"
 L["guide"] = guide(
-    one="We learn the imperial key facts and convert with them by scaling a ratio table: “There are ___ [small units] in 1 [big unit], so ___ [big] = ___ [small].”",
+    one="We learn the customary key facts and convert with them by scaling a ratio table: “There are ___ [small units] in 1 [big unit], so ___ [big] = ___ [small].”",
     dnm="scale both columns of the table the same way: big to small, multiply; small to big, divide. 1 inch ≈ 2.5 cm is the only approximate fact; the others are exact.",
     model="A ratio table (feet | inches) scaled by × 2, × 5, × 10, and the fact box: 12 inches, 16 ounces, 8 pints, 2.5 cm.",
     avoid="Calling every conversion approximate; adding units; stones (not a US unit).",
     strands=["multiply (fluency)", "miles and kilometers (last week)", "divide (last term)", "convert metric units (last month)"],
     checks=["12 × 5 = 60.", "16 × 3 = 48.", "A centimeter is metric."],
-    gate="if students cannot scale both columns of a ratio table, stop: build the feet and inches table (× 2, × 5) before any imperial calculation.",
-    vocab=[("imperial units", "feet, inches, pounds, ounces, gallons, pints"), ("ounce (oz)", "16 ounces = 1 pound"), ("pint", "8 pints = 1 gallon")],
+    gate="if students cannot scale both columns of a ratio table, stop: build the feet and inches table (× 2, × 5) before any customary calculation.",
+    vocab=[("customary units", "feet, inches, pounds, ounces, gallons, pints"), ("ounce (oz)", "16 ounces = 1 pound"), ("pint", "8 pints = 1 gallon")],
     words=["“How many inches in 1 foot? So in 5 feet?”", "“Which fact is approximate?”", "“Is this multiplying up or dividing down?”"],
     routine="Read it, find the fact, say the scale factor, scale both, check: more small units, fewer big units.",
-    route=["Name the imperial units; sort metric and imperial.", "The 4 key facts; only inch to cm is ≈.",
+    route=["Name the customary units; sort metric and customary.", "The 4 key facts; only inch to cm is ≈.",
            "Ratio table: feet to inches, scale both.", "Both directions: 240 ounces to pounds (divide by 16).",
            "Feet and inches: 5 feet 8 inches = 60 + 8 = 68 inches; then about 170 cm.", "Compare and solve problems (tank, height)."],
     ido_watch=["<b>Uses the wrong factor (12 for pounds):</b> “Which fact do you need? Point to it.”",
@@ -109,13 +109,13 @@ L["guide"] = guide(
     exits=["84: scales big to small (× 7).", "10: divides small to big (÷ 16)."],
     show="Show 240 ounces. “Which fact? Do we multiply or divide? How do you know?”",
     stems="“There are ___ ___ in 1 ___, so ___ ___ = ___ ___.” “I scaled both numbers by ___.” “1 inch is approximately 2.5 cm.”",
-    support="A fact box, ratio tables, a ruler in inches and cm, a measuring jug, a multiplication chart.",
+    support="A fact box, ratio tables, a ruler in inches and cm, a measuring pitcher, a multiplication chart.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: imperial units, ounce, pint.",
-                      point="Each imperial unit has its own number of small units, so we must pick the right fact before we scale.",
-                      ell="Show a real ruler (inches), a scale (pounds) and a jug (pints). Point and say each unit; students echo.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: customary units, ounce, pint.",
+                      point="Each customary unit has its own number of small units, so we must pick the right fact before we scale.",
+                      ell="Show a real ruler (inches), a scale (pounds) and a pitcher (pints). Point and say each unit; students echo.",
                       student="“There are 16 ounces in 1 pound.” Rehearse: choral, partner, on your own.",
-                      tier2="Match each fact card to a real object: ruler, scale, jug.",
+                      tier2="Match each fact card to a real object: ruler, scale, pitcher.",
                       watch="Students who mix the factors 12, 16 and 8. Response: “Which unit? Find its fact.”")
 
 attach(L, {
@@ -125,11 +125,11 @@ attach(L, {
         N("In this problem we multiply 16 by 3.", "10 × 3 = 30 and 6 × 3 = 18; 30 + 18 = 48.", ["10 × 3 = 30.", "6 × 3 = 18.", "Add: 48."],
           "Frame: “16 × 3 = 48.”", "Use base 10.", "Writing 19. Response: “3 groups of 16.”", tools=[{"k": "array", "rows": 3, "cols": 16, "split": 10}]),
         N("In this problem we find a metric unit.", "Metric units are based on 10s: centimeter.", ["Read the 3 words.", "Which is metric?", "Circle centimeter."],
-          "Frame: “A centimeter is a metric unit.”", "Sort word cards into metric and imperial.", "Circling foot. Response: “Which goes in 10s and 100s?”"),
+          "Frame: “A centimeter is a metric unit.”", "Sort word cards into metric and customary.", "Circling foot. Response: “Which goes in 10s and 100s?”"),
     ],
     "ido": [
-        N("In this problem we sort units.", "Metric units go in 10s, 100s and 1,000s; imperial units (pound, ounce, inch) do not.",
-          ["Read each unit.", "Metric: gram, liter, kilometer.", "Circle pound, ounce, inch."], "Frame: “A pound is an imperial unit.”",
+        N("In this problem we sort units.", "Metric units go in 10s, 100s and 1,000s; customary units (pound, ounce, inch) do not.",
+          ["Read each unit.", "Metric: gram, liter, kilometer.", "Circle pound, ounce, inch."], "Frame: “A pound is a customary unit.”",
           "Sort word cards.", "Circling liter. Response: “Liter goes with milliliter: 1,000. Metric.”", say="“Where have you seen these units?”"),
         N("In this problem we scale a table.", "10 feet is 10 times 1 foot, so 12 × 10 = 120 inches.", ["Find the fact: 1 foot = 12 inches.", "Factor: × 10.", "12 × 10 = 120."],
           "Frame: “There are 12 inches in 1 foot, so 10 feet = 120 inches.”", "Use a real ruler.", "Writing 22 (10 + 12). Response: “Multiply both.”",
@@ -168,7 +168,7 @@ attach(L, {
           tell="“Do step 1, then step 2.”", reveals="Fraction then conversion. Skip if overloaded.", tools=[GP("gallons", "pints", 8, [1, 4]), GR]),
         N("In this problem we do 2 steps.", "5 × 12 + 2 = 62 inches; 62 × 2.5 = 155 cm (approximately).", ["5 × 12 = 60; + 2 = 62.", "62 × 2.5 ≈ 155."],
           "Frame: “Sara is about 155 cm tall.”", "Use 62 × 2 = 124 and 62 × 0.5 = 31.", "Writing 52 × 2.5. Response: “Change the feet to inches first.”",
-          tell="“Do step 1, then step 2. Use ≈ for cm.”", reveals="Chains imperial to metric. Skip if overloaded.", tools=[CT("ft-in", [1, 5]), GR]),
+          tell="“Do step 1, then step 2. Use ≈ for cm.”", reveals="Chains customary to metric. Skip if overloaded.", tools=[CT("ft-in", [1, 5]), GR]),
         N("In this problem we convert pounds to ounces.", "7 pounds is 7 times 1 pound: 16 × 7 = 112.", ["Fact: 1 pound = 16 ounces.", "Factor: × 7.", "16 × 7 = 112."],
           "Frame: “7 pounds = 112 ounces.”", "16 × 7 as 10 × 7 + 6 × 7.", "Writing 23 (16 + 7). Response: “Multiply both.”", tell="“Big to small: multiply.”",
           tools=[CT("lb-oz", [1, 7])]),
@@ -210,11 +210,11 @@ _SUP = {
     "prereq": [
         _S(["Make 5 rows of 12 counters.", "Split each row after 10: 50 and 10.", "60."], ["Draw a 5 by 12 array split at 10."], "“5 groups of 12.”", [{"k": "array", "rows": 5, "cols": 12, "split": 10}]),
         _S(["Make 3 groups of 16 with base-10: 3 tens and 3 groups of 6 ones.", "30 + 18 = 48."], ["Draw 3 bars of 16."], "“3 groups of 16.”", [BM(3, 16, "")]),
-        _S(["Show a meter stick (cm) and a foot ruler.", "The meter stick goes in 10s and 100s: metric."], ["Sort word cards: metric / imperial."], "“Centimeters are metric.”", [{"k": "ruler", "unit": "cm", "length": 30}]),
+        _S(["Show a meter stick (cm) and a foot ruler.", "The meter stick goes in 10s and 100s: metric."], ["Sort word cards: metric / customary."], "“Centimeters are metric.”", [{"k": "ruler", "unit": "cm", "length": 30}]),
     ],
     "ido": [
-        _S(["Show real things: a scale in pounds, a ruler in inches, a liter bottle, a gram weight.", "Sort them into metric and imperial."], ["Draw a 2-column table: metric, imperial.", "Write each unit in its column."],
-           "“Imperial units: pound, ounce, inch.”", [{"k": "ruler", "unit": "in", "length": 12}]),
+        _S(["Show real things: a scale in pounds, a ruler in inches, a liter bottle, a gram weight.", "Sort them into metric and customary."], ["Draw a 2-column table: metric, customary.", "Write each unit in its column."],
+           "“Customary units: pound, ounce, inch.”", [{"k": "ruler", "unit": "in", "length": 12}]),
         _UP(10, "foot", 12, "inches", RUL, [CT("ft-in", [1, 2, 10]), BM(10, 12, "inches")]),
         _DN(240, 16, "pounds", "ounces", BAG, [CT("lb-oz", [1, 5, 10, 15]), {"k": "barmodel", "mode": "group", "total": 240, "each": 16, "groups": 15}]),
     ],

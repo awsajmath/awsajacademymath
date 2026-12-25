@@ -1,8 +1,8 @@
-"""Grade 1 · Interpret pictograms (1-1).
+"""Grade 1 · Interpret picture graphs (1-1).
 Sources: WRM Y2 Summer Block 3 (Statistics) Step 5 teaching slides, worksheet, answers, true or false, TA pre-teach and
-its Guide D teaching guide (Curriculum Hub). Read a 1-to-1 pictogram: count a row for its total, compare 2 rows with
+its Guide D teaching guide (Curriculum Hub). Read a 1-to-1 picture graph: count a row for its total, compare 2 rows with
 the gap (how many more or fewer is the difference, not add), find most and least, and the total of all rows. Test
-formats added: circle all that apply, explain why, how many in all (1.MD.C.4). Pictures are our own pictograms with
+formats added: circle all that apply, explain why, how many in all (1.MD.C.4). Pictures are our own picture graphs with
 a key. Year build yb52 (24 Nov)."""
 from lessons import yes_no
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, fr, wq, Wm, calc, choices, balance, pictogram, SC,
@@ -159,7 +159,7 @@ attach(L, {
           "Frame: “No. 6 − 1 = 5.”", "Cube towers.", "Agreeing with Tariq. Response: “Count the gap.”", tell="“Check with the gap.”",
           tools=[CMP(6, 1, "yellow", "green")]),
         N("In this problem we find the whole class.", "★★★ Add every row: 6 + 1 + 2 + 5 = 14.", ["Write each row: 6, 1, 2, 5.", "6 + 1 = 7.", "2 + 5 = 7.", "7 + 7 = 14."],
-          "Frame: “There are 14 children in the class.”", "Number track.", "Missing a row. Response: “Tick each row as you add.”",
+          "Frame: “There are 14 children in the class.”", "Number track.", "Missing a row. Response: “Check off each row as you add.”",
           tell="“The class is every row.”", reveals="Totals a pictogram. Skip if overloaded.", tools=[PT([6, 1, 2, 5])]),
         N("In this problem we add 2 rows.", "★★★ Yellow 6 + purple 5 = 11.", ["Yellow 6.", "Purple 5.", "6 + 5 = 11."], "Frame: “11 children chose yellow or purple.”",
           "Double 5 and 1 more.", "Adding all rows. Response: “Only yellow and purple.”", tell="“Read the 2 colors first.”",

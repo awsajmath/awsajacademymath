@@ -262,7 +262,7 @@
     const key = b.dataset.ck, done = ckDone(key);
     pop = document.createElement('div'); pop.className = 'as-pop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Assessment checklist');
     pop.innerHTML = `<b class="as-ph">Assess this unit</b>` + items.map((x, i) => `<label class="as-pi as-${esc(x.kind || 'unit')}"><input type="checkbox" data-i="${i}"${done.includes(x.label) ? ' checked' : ''}><span>${esc(x.label)}${x.when ? `<small>${esc(x.when)}</small>` : ''}</span>` +
-      (x.href ? `<a href="${esc(url(x.href))}" target="_blank" rel="noreferrer">Open</a>` : '') + '</label>').join('') + '<p class="as-pn">Ticks are saved on this device only.</p>';
+      (x.href ? `<a href="${esc(url(x.href))}" target="_blank" rel="noreferrer">Open</a>` : '') + '</label>').join('') + '<p class="as-pn">Check marks are saved on this device only.</p>';
     document.body.appendChild(pop);
     // the website zooms its page (html 90%, A- / A+ on the body): our px are zoomed, the button's rect is not
     const z = (parseFloat(getComputedStyle(document.documentElement).zoom) || 1) * (parseFloat(getComputedStyle(document.body).zoom) || 1);

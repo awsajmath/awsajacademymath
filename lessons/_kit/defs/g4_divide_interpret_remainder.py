@@ -111,8 +111,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide (Guide D format), 4.OA.A.3 ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.A.3"
+# ---------- Our custom guide (Guide D format), 4.OA.A.3 ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.A.3"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Divide, then read the question again to decide what the remainder means: round up, drop it, the answer, or share it. “The remainder is ___, so the answer is ___ because ___.”</p>

@@ -1,6 +1,6 @@
 """Grade 3 · Calculate with money (riyals and dirhams) (3.OA.D.8, 4.MD.A.2), taught in Qatari money (QR 3 and 19 dh), no decimal point in Grade 3 (Tim, 27 Nov).
 Sources: WRM Y4 Summer Block 2 (Money) Step 5 teaching slides, worksheet, answers, true or false, TA pre-teach and its
-Guide D teaching guide (Curriculum Hub). Add and subtract amounts by partitioning into riyals and dirhams and putting
+Guide D teaching guide (Curriculum Hub). Add and subtract amounts by breaking apart into riyals and dirhams and putting
 them back together (exchange 100 dh for QR 1), count up on a number line to subtract or find change, bar models for a
 missing part. Pictures redrawn: part-whole bars, count-up number lines, shop items with price tags, H T O columns in
 dirhams. Test formats added: column addition / subtraction, 3-option multiple choice, true or false with "Explain why",
@@ -81,13 +81,13 @@ finish_warm(L, WARM4, "Double 6 × 4 for 6 × 8; find 347 on a number line from 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 2 · Step 5 · Calculate with money"
 L["guide_url"] = "https://drive.google.com/file/d/1jedA_zntolNwTcz61F2cCS2aJZd8JIYR/view"
 L["guide"] = guide(
-    one="We add and subtract money by partitioning into riyals and dirhams, working on each part and putting them back together, or by counting up on a number line: “QR ___ + QR ___ = QR ___, and ___ dh + ___ dh = ___ dh, so the total is QR ___.”",
+    one="We add and subtract money by breaking apart into riyals and dirhams, working on each part and putting them back together, or by counting up on a number line: “QR ___ + QR ___ = QR ___, and ___ dh + ___ dh = ___ dh, so the total is QR ___.”",
     dnm="100 dh make QR 1: 65 dh + 50 dh = 115 dh = QR 1 and 15 dh, so QR 3 and 115 dh is QR 4 and 15 dh. To subtract from a whole riyal amount, count up.",
     model="Plain notes and coins on a part-whole mat, a bar model, a count-up number line (to the next 10 dh, the next riyal, then on).",
     avoid="Leaving 100 dh or more in the dirhams, or dropping the exchanged riyal (QR 5 and 10 dh for QR 6 and 10 dh). “Bigger take smaller” in the dirhams. Lining up digits without place value.",
     strands=["multiplication (fluency)", "place value (last term)", "subtraction (last month)", "division (last term)"],
     checks=["135 dh = QR 1 and 35 dh.", "QR 1 more than QR 5 and 42 dh is QR 6 and 42 dh.", "82 − 55 = 27."],
-    gate="if converting dirhams to riyals (135 dh = QR 1 and 35 dh) is shaky, exchanges fail: run the instructional assistant pre-teach (convert and partition) first.",
+    gate="if converting dirhams to riyals (135 dh = QR 1 and 35 dh) is shaky, exchanges fail: run the instructional assistant pre-teach (convert and break apart) first.",
     vocab=[("total", "all the amounts added together"), ("change", "the money you get back"), ("difference", "how much more one amount is")],
     words=["“Add the riyals. Add the dirhams. Put them together.”", "“Is it 100 dirhams or more? Exchange for QR 1.”",
            "“Count up: to the next 10 dirhams, to the next riyal, then on.”", "“Which part is missing? Whole take part.”"],
@@ -102,7 +102,7 @@ L["guide"] = guide(
                 "<b>Adds whole and part:</b> “The whole is the top bar. Whole take part.”"],
     stuck="Build it with notes and coins: exchange a QR 1 note for 100 dh of coins when the dirhams run out or pass 100.",
     indep="Check every student's first ★ problem within 2 minutes. Keep notes, coins and number lines on the tables. Read each question aloud.",
-    skip="Protect: add and subtract by partitioning. Leave the ★★★ change problem until 1-step problems are secure.",
+    skip="Protect: add and subtract by breaking apart. Leave the ★★★ change problem until 1-step problems are secure.",
     exits=["QR 2 and 36 dh + QR 1 and 42 dh = QR 3 and 78 dh: adds riyals and dirhams.", "QR 6 − QR 3 and 45 dh = QR 2 and 55 dh: counts up to subtract from a whole."],
     show="Show QR 4 and 70 dh + QR 1 and 60 dh = QR 5 and 130 dh. “Is this right? Why not?” (130 dh = QR 1 and 30 dh: QR 6 and 30 dh.)",
     stems="“QR ___ + QR ___ = QR ___.” “___ dh + ___ dh = ___ dh.” “I count up ___, ___ and ___.”",

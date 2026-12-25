@@ -502,7 +502,7 @@
   "fill": ["39"]
  },
  "youdo-7": {
-  "goal": "We decide: which formulae are right for a square with side t?",
+  "goal": "We decide: which formulas are right for a square with side t?",
   "steps": [
    "P = 4t: 4 equal sides, t + t + t + t = 4t. Yes.",
    "A = t × t: area is side × side. Yes.",
@@ -517,7 +517,7 @@
   ],
   "answer": "P = 4t and A = t × t are right.",
   "pic": {
-   "fp": "1sg1fan",
+   "fp": "6w4g1e",
    "make": [
     ["Make a square with 4 sticks of 3 cm. Here t = 3.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3 cm", "3 cm", "3 cm", "3 cm"]}]}],
     ["Walk your finger around it: 3 + 3 + 3 + 3. That is P.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3 cm", "3 cm", "3 cm", "3 cm"], "trace": [0, 1, 2, 3], "in": "P"}]}],

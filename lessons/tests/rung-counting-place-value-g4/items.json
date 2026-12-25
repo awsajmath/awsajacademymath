@@ -48,7 +48,7 @@
     },
     {
      "id": "G4_Partition_numbers_to_1000000",
-     "title": "Partition numbers to 1,000,000",
+     "title": "Break apart numbers to 1,000,000",
      "week": "W00",
      "codes": [
       "4.NBT.A.2"
@@ -413,7 +413,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
+        "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
         "week": "W00",
         "problem": "Exit ticket 2",
@@ -459,7 +459,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
+        "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
         "week": "W00",
         "problem": "You Do 4",
@@ -956,7 +956,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
+        "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
         "week": "W00",
         "problem": "Exit ticket 2",
@@ -1002,7 +1002,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
+        "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
         "week": "W00",
         "problem": "You Do 4",
@@ -1510,7 +1510,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-5.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
+        "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
         "week": "W00",
         "problem": "Exit ticket 2",
@@ -1556,7 +1556,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-6.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
+        "title": "Break apart numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
         "week": "W00",
         "problem": "You Do 4",
@@ -1874,7 +1874,7 @@
   {
    "skill": 3,
    "step": "g4-partition-numbers-to-1000000",
-   "title": "Partition numbers to 1,000,000",
+   "title": "Break apart numbers to 1,000,000",
    "ccss": "4.NBT.A.2",
    "role": "key skill",
    "lessons": [

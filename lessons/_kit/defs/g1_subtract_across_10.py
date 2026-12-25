@@ -1,6 +1,6 @@
 """Grade 1 · Subtract across 10. Support block lesson (G2 W05).
 Sources: WRM Y2 Autumn Block 2 (Addition and subtraction) Step 10 teaching slides, worksheet and its Guide D teaching
-guide (Curriculum Hub). Get to 10 first: partition the number we subtract, take away the part that reaches 10, then
+guide (Curriculum Hub). Get to 10 first: break apart the number we subtract, take away the part that reaches 10, then
 take away the rest (14 − 6: 14 − 4 = 10, 10 − 2 = 8). Ten frames with counters crossed out, part-whole models and
 number lines with backward jumps. Pictures are our own. CCSS test item (1.OA.C.6): add and subtract within 20 in the
 column (vertical) format (6 + 2, 7 − 4, 14 − 8). Test formats: column facts, True / False with "Explain", a missing
@@ -52,14 +52,14 @@ L = dict(
                ("get to 10", "take away the ones first to land on 10")],
         svg=svg.side_by_side(TF_(14, 6, 40), pw_split(6, 4, 2, r=34), gap=40),
         rule="14 − 6: take 4 to get to 10. Then take 2 more. 14 − 4 = 10, 10 − 2 = 8.",
-        stem="I need to subtract ___ to get to 10. I partition ___ into ___ and ___. I subtract ___ more.",
+        stem="I need to subtract ___ to get to 10. I break apart ___ into ___ and ___. I subtract ___ more.",
     ),
     ido=[
         dict(prompt="Find 18 − 8. What do you notice?", svg=TF_(18, 8), work=eq("18 − 8 = {S}"), a="10",
              notes="Cross out the 8 ones. 1 full ten is left: 10. Take away the ones and you land on 10."),
         dict(prompt="Find 14 − 6. Get to 10 first.", svg=svg.stack(TF_(14, 6), pw_split(6, 4, 2, r=28), gap=14),
              work=eqs("14 − 4 = {S}", "10 − 2 = {S}"), a="14 − 4 = 10, 10 − 2 = 8",
-             notes="Partition 6 into 4 and 2. Take 4 to get to 10. Then take 2 more: 8."),
+             notes="Break apart 6 into 4 and 2. Take 4 to get to 10. Then take 2 more: 8."),
         dict(prompt="Find 13 − 7 on the number line.", svg=bridge_line(5, 13, hops=[(13, 10), (10, 6)], unit=56, ring=10),
              work=eqs("13 − 3 = {S}", "10 − 4 = {S}"), a="13 − 3 = 10, 10 − 4 = 6",
              notes="Jump back 3 to 10. 7 is 3 and 4, so jump back 4 more: 6."),
@@ -67,7 +67,7 @@ L = dict(
     wedo=[
         dict(prompt="Find 12 − 4. Get to 10 first.", svg=svg.stack(TF_(12, 0), pw_split(4, 2, None, r=28), gap=14),
              work=eqs("12 − 2 = {S}", "10 − {S} = {S}"), a="12 − 2 = 10, 10 − 2 = 8"),
-        dict(prompt="Find 12 − 8. Partition 8.", svg=pw_split(8, 2, None, r=34),
+        dict(prompt="Find 12 − 8. Break apart 8.", svg=pw_split(8, 2, None, r=34),
              work=eqs("12 − 2 = 10", "10 − {S} = {S}"), a="6; 10 − 6 = 4. 12 − 8 = 4"),
         dict(wide=True, prompt="Find 16 − 7. Draw the jumps.", svg=jl(8, 16),
              work=eqs("16 − 6 = {S}", "10 − 1 = {S}"), a="16 − 6 = 10, 10 − 1 = 9"),
@@ -76,13 +76,13 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Find 15 − 7. Get to 10 first.", svg=TF_(15, 0), work=eqs("15 − 5 = {S}", "10 − 2 = {S}"), a="10; 8"),
-        dict(stars=1, prompt="Find 11 − 4. Partition 4.", svg=pw_split(4, 1, None, r=30), work=eqs("11 − 1 = {S}", "10 − {S} = {S}"),
+        dict(stars=1, prompt="Find 11 − 4. Break apart 4.", svg=pw_split(4, 1, None, r=30), work=eqs("11 − 1 = {S}", "10 − {S} = {S}"),
              a="10; 10 − 3 = 7"),
         dict(stars=1, wide=True, prompt="Find 14 − 5. Draw the jumps.", svg=jl(8, 14), work=eq("14 − 5 = {B}"), a="9"),
         dict(stars=2, prompt="Complete. What do you notice?", work=eqs("11 − 4 = {B}", "13 − 6 = {B}", "15 − 8 = {B}"), calc=False, a="7 · 7 · 7. The answers are all 7."),
         dict(stars=2, prompt="Subtract.", svg=vfacts([(14, 8, "−"), (12, 5, "−"), (16, 9, "−")], gap=40), a="6 · 7 · 7"),
         dict(stars=2, prompt="Eman sees 15 birds. Some fly away. Now there are 7. How many fly away?", work=eq("15 − {B} = 7"), a="8"),
-        dict(stars=3, prompt="Amir finds 17 − 8. Amir partitions 8 into 7 and 1. Is Amir right? Circle True or False.",
+        dict(stars=3, prompt="Amir finds 17 − 8. Amir breaks apart 8 into 7 and 1. Is Amir right? Circle True or False.",
              work=TF + eq("17 − 8 = {B}"), a="True. 17 − 7 = 10, 10 − 1 = 9."),
         dict(stars=3, prompt="Sara has 12 stickers. Sara gives 3 to Ali. Then Sara gives 5 to Mona. How many stickers are left?",
              work=fr("{B} stickers"), a="4 stickers (12 − 3 = 9, 9 − 5 = 4)", multistep=True),
@@ -98,7 +98,7 @@ finish_warm(L, WARM4, "Give a ten frame for boxes 1 and 2, a part-whole model fo
 L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 2 · Step 10 · Subtract across 10"
 L["guide_url"] = "https://drive.google.com/file/d/18KoOAsZrLv3JSrcAZFvPTuu1MfeeknVu/view"
 L["guide"] = guide(
-    one="To subtract across 10 we get to 10 first: partition the number we subtract, take away the part that reaches 10, then take away the rest.",
+    one="To subtract across 10 we get to 10 first: break apart the number we subtract, take away the part that reaches 10, then take away the rest.",
     dnm="take away the ones to land on 10, then subtract the rest FROM 10. Both steps go down: the answer is less than the start.",
     model="Two ten frames with the counters crossed out, a part-whole model for the number we subtract, and a number line with 2 backward jumps.",
     avoid="Counting back in ones only; adding the second part (10 + 6); splitting the number we subtract into parts that do not reach 10.",
@@ -109,8 +109,8 @@ L["guide"] = guide(
            ("get to 10", "take away the ones first to land on 10")],
     words=["“Take away the ones. Where do we land?”", "“How many do we need to subtract to get to 10?”",
            "“How many more do we still need to subtract?”", "“Is the answer less than the start?”"],
-    routine="Partition the number we subtract, take away to 10, take away the rest, check the answer is smaller.",
-    route=["18 − 8 = 10: taking away the ones lands on 10.", "14 − 6: partition 6 into 4 and 2.", "14 − 4 = 10, then 10 − 2 = 8.",
+    routine="Break apart the number we subtract, take away to 10, take away the rest, check the answer is smaller.",
+    route=["18 − 8 = 10: taking away the ones lands on 10.", "14 − 6: break apart 6 into 4 and 2.", "14 − 4 = 10, then 10 − 2 = 8.",
            "The same on a number line: 13 − 7 as −3, then −4.", "Spot Joud's mistake: both steps go down."],
     ido_watch=["<b>Wrong split (13 − 9 as 7 and 2):</b> “How many gets you to 10 exactly? 3. Then 6.”",
                "<b>Counts back in ones and loses count:</b> “Jump to 10 first.”"],
@@ -118,22 +118,22 @@ L["guide"] = guide(
     wedo_watch=["<b>Agrees with Joud:</b> “Can 13 − 9 be more than 13?”", "<b>Writes 10 − 4 = 14:</b> “We take away. Go down.”"],
     stuck="Use 2 ten frames and real counters. Take the ones away first, then take from the full ten.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. The stickers problem has a grid to work on.",
-    skip="Protect: partition, get to 10, take the rest. Leave the ★★★ problems until the 2 steps are secure.",
+    skip="Protect: break apart, get to 10, take the rest. Leave the ★★★ problems until the 2 steps are secure.",
     exits=["13 − 3 = 10, 10 − 2 = 8.", "6 + 2 = 8, 7 − 4 = 3, 17 − 9 = 8 in columns."],
     show="Show Joud's working: 13 − 3 = 10, 10 + 6 = 16. “How do you know Joud is wrong? Fix it.”",
-    stems="“I need to subtract ___ to get to 10.” “I partition ___ into ___ and ___.” “I subtract ___ more.”",
+    stems="“I need to subtract ___ to get to 10.” “I break apart ___ into ___ and ___.” “I subtract ___ more.”",
     support="2 ten frames and counters, a part-whole model, a number line 0 to 20, a rekenrek.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: subtract, partition and get to 10.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: subtract, break apart and get to 10.",
                       point="14 − 6: 14 is 10 and 4. Take the 4 ones away and 10 is left. 6 is 4 and 2, so we still take 2 from the 10: 8.",
-                      ell="Point to the crossed-out counters: “take away”. Point to the part-whole: “partition 6 into 4 and 2”. Students echo.",
+                      ell="Point to the crossed-out counters: “take away”. Point to the part-whole: “break apart 6 into 4 and 2”. Students echo.",
                       student="“I need to subtract 4 to get to 10. Then I subtract 2 more.” Choral, partner, alone.",
                       tier2="Real counters on 2 ten frames: remove the 4 loose ones, then 2 from the full frame.",
                       watch="Students who write 10 + 2. Response: “We take away. Does it get bigger or smaller?”")
 
 attach(L, {
     "prereq": [
-        N("In this problem we partition 5.", "5 is 4 and 1: the 2 parts make the whole.", ["Look at the whole: 5.", "1 part is 4.", "4 and 1 make 5."],
+        N("In this problem we break apart 5.", "5 is 4 and 1: the 2 parts make the whole.", ["Look at the whole: 5.", "1 part is 4.", "4 and 1 make 5."],
           "Frame: “5 is 4 and ___.”", "5 counters: move 4 away.", "Writing 9 (added). Response: “The parts make 5.”", tools=[PW(5, [4, 1])]),
         N("In this problem we find a bond to 10.", "8 and 2 make 10, so 10 = 2 + 8.", ["Show 8 on a ten frame.", "Count the empty boxes: 2."],
           "Frame: “8 and ___ make 10.”", "Ten frame with 8.", "Writing 18. Response: “Count the empty boxes.”", tools=[TEN(8)]),
@@ -144,7 +144,7 @@ attach(L, {
         N("In this problem we land on 10.", "18 is 10 and 8. Take the 8 ones and the full ten is left: 10.", ["Cross out 8 ones.", "Count what is left: 10."],
           "Frame: “18 − 8 = ___.”", "Real counters on 2 ten frames.", "Crossing out from the full frame. Response: “Take the loose ones first.”",
           say="“Take away the ones. Where do we land?”", tools=[TEN(18)]),
-        N("In this problem we get to 10 first.", "6 is 4 and 2. 14 − 4 = 10. Then 10 − 2 = 8.", ["Partition 6: 4 and 2.", "14 − 4 = 10.", "10 − 2 = 8."],
+        N("In this problem we get to 10 first.", "6 is 4 and 2. 14 − 4 = 10. Then 10 − 2 = 8.", ["Break apart 6: 4 and 2.", "14 − 4 = 10.", "10 − 2 = 8."],
           "Frame: “I need to subtract 4 to get to 10.”", "Cross out the 4 ones, then 2 from the ten.", "Writing 10 + 2 = 12. Response: “Both steps take away.”",
           tools=[TEN(14), PW(6, [4, 2])]),
         N("In this problem we jump back on a number line.", "From 13 jump back 3 to 10. 7 is 3 and 4, so jump back 4 more: 6.",
@@ -152,10 +152,10 @@ attach(L, {
           "One jump of 7 counted wrong. Response: “Stop at 10 first.”", tools=[NLT(0, 20, jumps=[[13, 10], [10, 6]])]),
     ],
     "wedo": [
-        N("In this problem we subtract 4 from 12.", "12 is 10 and 2. 4 is 2 and 2. 12 − 2 = 10, 10 − 2 = 8.", ["Partition 4: 2 and 2.", "12 − 2 = 10.", "10 − 2 = 8."],
-          "Frame: “I partition 4 into ___ and ___.”", "Ten frames with real counters.", "Partitioning 4 as 3 and 1. Response: “What gets you to 10 exactly?”",
+        N("In this problem we subtract 4 from 12.", "12 is 10 and 2. 4 is 2 and 2. 12 − 2 = 10, 10 − 2 = 8.", ["Break apart 4: 2 and 2.", "12 − 2 = 10.", "10 − 2 = 8."],
+          "Frame: “I break apart 4 into ___ and ___.”", "Ten frames with real counters.", "Breaking apart 4 as 3 and 1. Response: “What gets you to 10 exactly?”",
           tools=[TEN(12), PW(4, [2, 2])]),
-        N("In this problem we partition 8.", "12 − 2 = 10, so 8 is 2 and 6. 10 − 6 = 4.", ["8 is 2 and 6.", "12 − 2 = 10.", "10 − 6 = 4."],
+        N("In this problem we break apart 8.", "12 − 2 = 10, so 8 is 2 and 6. 10 − 6 = 4.", ["8 is 2 and 6.", "12 − 2 = 10.", "10 − 6 = 4."],
           "Frame: “I need to subtract ___ more.”", "Part-whole with counters.", "Writing 12 − 8 = 6. Response: “6 is the part. What is 10 − 6?”",
           tools=[PW(8, [2, 6])]),
         N("In this problem we draw the jumps.", "16 − 6 = 10, then 10 − 1 = 9. Jump back 6, then 1.", ["Draw −6 to 10.", "Draw −1.", "Land on 9."],
@@ -168,8 +168,8 @@ attach(L, {
         N("In this problem we get to 10 first.", "15 − 5 = 10, then 10 − 2 = 8, because 7 is 5 and 2.", ["15 − 5 = 10.", "10 − 2 = 8."],
           "Frame: “I need to subtract ___ to get to 10.”", "Ten frames with counters.", "Writing 12. Response: “Both steps take away.”",
           tell="“Take the ones first.”", tools=[TEN(15)]),
-        N("In this problem we partition 4.", "11 − 1 = 10. 4 is 1 and 3, so 10 − 3 = 7.", ["Partition 4: 1 and 3.", "11 − 1 = 10.", "10 − 3 = 7."],
-          "Frame: “I partition 4 into 1 and ___.”", "Part-whole with counters.", "Writing 10 − 4 = 6. Response: “You took 1 already. How many more?”",
+        N("In this problem we break apart 4.", "11 − 1 = 10. 4 is 1 and 3, so 10 − 3 = 7.", ["Break apart 4: 1 and 3.", "11 − 1 = 10.", "10 − 3 = 7."],
+          "Frame: “I break apart 4 into 1 and ___.”", "Part-whole with counters.", "Writing 10 − 4 = 6. Response: “You took 1 already. How many more?”",
           tell="“How many left to take?”", tools=[PW(4, [1, 3])]),
         N("In this problem we use a number line.", "14 − 4 = 10, then 10 − 1 = 9.", ["Jump back 4 to 10.", "Jump back 1.", "Write 9."],
           "Frame: “14 − 5 = ___.”", "Finger on the line.", "Landing on 10 and stopping. Response: “5 is 4 and 1. Jump 1 more.”",
@@ -192,7 +192,7 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we get to 10 first.", "13 − 3 = 10, 10 − 2 = 8.", ["Get to 10.", "Take the rest."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 10 + 2. Note it.", reveals="Partition to 10 and 2-step recording."),
+          "Read aloud; no prompting.", "Writing 10 + 2. Note it.", reveals="Break apart to 10 and 2-step recording."),
         N("In this problem we add and subtract in columns.", "6 + 2 = 8. 7 − 4 = 3. 17 − 9 = 8.", ["Read the sign.", "Work it out.", "Write under the line."],
           "Read the signs aloud.", "Read aloud.", "Adding in the − columns. Note it.", reveals="Column format within 20."),
     ],

@@ -74,7 +74,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Find how many shells are 5/8 inch long.", svg=P(0, 1, 8, [E(3), E(5), E(5), E(5), E(6), E(7)]),
              work=frame(f'{BOX} shells'), a="3 shells"),
-        dict(stars=1, wide=True, prompt="Show the data on the line plot.", svg=show([E(1, 2), E(2, 2), E(2, 2), E(3, 2), E(4, 2), E(2, 2)], 0, 2, 2, "Juice in jugs (liters)", caption="Juice (liters)", W=480, fixed=True),
+        dict(stars=1, wide=True, prompt="Show the data on the line plot.", svg=show([E(1, 2), E(2, 2), E(2, 2), E(3, 2), E(4, 2), E(2, 2)], 0, 2, 2, "Juice in pitchers (liters)", caption="Juice (liters)", W=480, fixed=True),
              a="1/2: 1 X · 1: 3 X · 1 1/2: 1 X · 2: 1 X"),
         dict(stars=1, wide=True, prompt="Find the difference between the longest and the shortest.",
              svg=diff(P(0, 1, 8, [E(3), E(4), E(5), E(5), E(7)], W=560), 8), a="7/8 − 3/8 = 4/8 inch"),
@@ -100,7 +100,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.B.4"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.MD.B.4"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Show each measurement as an X on a fraction scale, then add or subtract from the plot: “The longest is ___. The shortest is ___. The difference is ___.”</p>
@@ -174,7 +174,7 @@ finish(L, {
         dict(intro="Find how many shells are 5/8 inch long.", point="3 X marks above 5/8.", steps=["1. Find 5/8.", "2. Count the X marks.", "3. Write 3."],
              tell="“Count one column.”", ell="Frame: “___ shells are 5/8 inch long.”", tier2="Touch each X.", watch="Writing 5. Response: “Count the X marks.”", tools=[LPD(0, 1, 8, ["3/8", "5/8", "5/8", "5/8", "6/8", "7/8"], "Shells (inches)")]),
         dict(intro="Show the juice data on the line plot.", point="1 gets 3 X marks.", steps=["1. Read a value.", "2. Find it on the scale.", "3. Draw an X.", "4. Cross it off."],
-             tell="“6 values, so 6 X marks.”", ell="Frame: “___ jugs have ___ liters.”", tier2="Cover the list; show one value at a time.", watch="Putting 1 1/2 above 1. Response: “Read the label under it.”", tools=[LPD(0, 2, 2, [], "Juice in jugs (liters)"), NL(0, 2, 2)]),
+             tell="“6 values, so 6 X marks.”", ell="Frame: “___ pitchers have ___ liters.”", tier2="Cover the list; show one value at a time.", watch="Putting 1 1/2 above 1. Response: “Read the label under it.”", tools=[LPD(0, 2, 2, [], "Juice in pitchers (liters)"), NL(0, 2, 2)]),
         dict(intro="Find the difference between the longest and the shortest.", point="7/8 − 3/8 = 4/8.", steps=["1. Longest: farthest right.", "2. Shortest: farthest left.", "3. Subtract."],
              tell="“Longest minus shortest.”", ell="Frame: “___ − ___ = ___.”", tier2="Finger on each end X.", watch="Adding. Response: “Difference means subtract.”", tools=[NL(0, 1, 8, ["3/8", "7/8"])]),
         dict(intro="Show the seed data on the line plot.", point="4/8 gets 3 X marks.", steps=["1. Read a value.", "2. Find it on the eighths scale.", "3. Draw an X.", "4. Cross it off."],
@@ -284,7 +284,7 @@ _add_support(L, {
     "youdo": [
         _sup(["Put a cube on every X above 5/8.", "Count the cubes: 3."], ["Circle the 5/8 column. Count the X marks."], "“Count the X marks in one column.”",
              [LPD(0, 1, 8, ["3/8", "5/8", "5/8", "5/8", "6/8", "7/8"])]),
-        _plot(0, 2, 2, ["1/2", "2/2", "2/2", "3/2", "4/2", "2/2"], "Juice in jugs (liters)", "liter"),
+        _plot(0, 2, 2, ["1/2", "2/2", "2/2", "3/2", "4/2", "2/2"], "Juice in pitchers (liters)", "liter"),
         _diff(0, 1, 8, ["3/8", "4/8", "5/8", "5/8", "7/8"], "7/8", "3/8", "4/8"),
         _plot(0, 1, 8, ["2/8", "4/8", "4/8", "5/8", "7/8", "4/8"], "Seed lengths (inches)", "inch"),
         _sup(["Take 4 strips of 2/8 (2 eighth pieces each), one for each eraser.", "Put them end to end: 8 eighth pieces.", "8 eighths fill 1 whole bar: 1 inch."],
@@ -357,7 +357,7 @@ _sb(L, {
     ],
     "youdo": [
         [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["3/8", "5/8", "5/8", "5/8", "6/8", "7/8"], "title": "Shells (inches)"}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "all"}, {"k": "tally", "cats": ["3/8", "5/8", "6/8", "7/8"], "counts": [1, 3, 1, 1]}],
-        [{"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": [], "title": "Juice in jugs (liters)"}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 2, "labels": "all", "marks": []}, {"k": "fractionstrips", "dens": [1, 2]}],
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": [], "title": "Juice in pitchers (liters)"}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 2, "labels": "all", "marks": []}, {"k": "fractionstrips", "dens": [1, 2]}],
         [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["3/8", "7/8"]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["3/8", "4/8", "5/8", "5/8", "7/8"], "title": ""}, {"k": "fractionstrips", "dens": [1, 8], "line": "3/8"}],
         [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": [], "title": "Seed lengths (inches)"}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": []}, {"k": "fractionstrips", "dens": [1, 8]}],
         [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["8/8"]}, {"k": "fractionstrips", "dens": [1, 8], "line": "8/8"}, {"k": "fractionbar", "den": 8, "shaded": 8, "labelParts": True}],
@@ -396,7 +396,7 @@ _sst(L, {
     ],
     "youdo": [
         ({"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["3/8", "5/8", "5/8", "5/8", "6/8", "7/8"], "title": ""}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["3/8", "5/8", "5/8", "5/8", "6/8", "7/8"], "title": "Shells (inches)"}),
-        ([{"k": "fractionstrips", "dens": [1, 2]}, {"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": ["1/2", "2/2", "2/2", "3/2", "4/2", "2/2"], "title": "Juice in jugs (liters)"}], {"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": ["1/2", "2/2", "2/2", "3/2", "4/2", "2/2"], "title": "Juice in jugs (liters)"}),
+        ([{"k": "fractionstrips", "dens": [1, 2]}, {"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": ["1/2", "2/2", "2/2", "3/2", "4/2", "2/2"], "title": "Juice in pitchers (liters)"}], {"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": ["1/2", "2/2", "2/2", "3/2", "4/2", "2/2"], "title": "Juice in pitchers (liters)"}),
         ([{"k": "fractionstrips", "dens": [1, 8], "line": "3/8"}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["3/8", "7/8"]}], {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["3/8", "7/8"]}),
         ([{"k": "fractionstrips", "dens": [1, 8]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "4/8", "4/8", "5/8", "7/8", "4/8"], "title": "Seed lengths (inches)"}], {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "4/8", "4/8", "5/8", "7/8", "4/8"], "title": "Seed lengths (inches)"}),
         ([{"k": "fractionstrips", "dens": [1, 8], "line": "8/8"}, {"k": "fractionbar", "den": 8, "shaded": 8, "labelParts": True}], {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "jumps": [[0, "2/8", "2/8"], ["2/8", "4/8", "2/8"], ["4/8", "6/8", "2/8"], ["6/8", "8/8", "2/8"]]}),

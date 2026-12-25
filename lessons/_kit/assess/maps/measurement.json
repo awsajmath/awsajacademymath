@@ -4821,7 +4821,7 @@
    "slug": "g4-calculate-with-timetables",
    "old": "requires g4-convert-between-metric-and-imperial-units, g3-convert-from-the-24-hour-clock, g4-read-and-interpret-timetables | chain g3-convert-from-the-24-hour-clock > g2-days-and-hours > g1-minutes-in-an-hour > k-compare-lengths-and-heights > pk-compare-height",
    "new": "requires g4-read-and-interpret-timetables, g3-convert-from-the-24-hour-clock, g2-hours-and-minutes-use-start-and-end-times | ladder pk-talk-about-time > k-hours-minutes-and-seconds > g1-minutes-in-an-hour > g2-hours-and-minutes-use-start-and-end-times > g3-convert-to-the-24-hour-clock > GAP:gap-g3-elapsed-time",
-   "why": "Old first link was metric-imperial conversion; chain ended in comparing heights. Now timetables, 24-hour clock and elapsed time."
+   "why": "Old first link was metric-imperial conversion; chain ended in comparing heights. Now schedules, 24-hour clock and elapsed time."
   },
   {
    "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",

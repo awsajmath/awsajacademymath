@@ -1,4 +1,4 @@
-"""Shared helpers for year batch yb75 (K W03: 1 less; G1 W03: add and subtract 1s; G2 W03: partition numbers to 100;
+"""Shared helpers for year batch yb75 (K W03: 1 less; G1 W03: add and subtract 1s; G2 W03: break apart numbers to 100;
 G3 W03: the 9, 3 6 and 9, 7 (multiply and divide by 7, 7 times-table) and 11 times-tables; G4 W03: compare and order
 numbers to 1,000,000, round within 1,000,000). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb64 / yb66 note and sheet helpers and adds big, plain pictures:

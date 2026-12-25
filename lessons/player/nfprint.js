@@ -60,12 +60,13 @@
   const isCmp = f => /^[<>=]$/.test(f.a);
   const FRT = /(\d+|□)\/(\d+|□)/g;   // "3/4", "□/8", "2/□" in a prompt: drawn stacked
   const isFrA = v => /^\d+\/\d+$/.test(v);
+  const ansLen = v => /^(odd|even)$/.test(v) ? 4 : v.length;   // odd and even: one box size, so the box does not give the answer away
   function box(a, key) {
     const v = String(a), plain = v.replace(/,/g, '');
     if (isFrA(v)) { const [n, d] = v.split('/'); return `<span class="fr fb"><b>${box(n, key)}</b><b>${box(d, key)}</b></span>`; }   // a fraction answer: top box over bottom box
     if (/^\d{1,2}:\d\d$/.test(v)) return `<span class="db">${v.split('').map(d => d === ':' ? '<b class="co">:</b>' : `<i>${key ? d : ''}</i>`).join('')}</span>`;
     if (/^\d+$/.test(plain)) return `<span class="db">${plain.split('').map(d => `<i>${key ? d : ''}</i>`).join('')}</span>`;
-    return `<span class="db t" style="min-width:${Math.max(11, v.length * 3.4 + 4)}mm"><i>${key ? esc(v) : ''}</i></span>`;
+    return `<span class="db t" style="min-width:${Math.max(11, ansLen(v) * 3.4 + 4)}mm"><i>${key ? esc(v) : ''}</i></span>`;
   }
   const cmp = (a, key) => `<span class="cmp">${key ? esc(a) : ''}</span>`;
   const frac = (n, d) => `<span class="fr"><b>${esc(n)}</b><b>${esc(d)}</b></span>`;
@@ -120,7 +121,7 @@
     let w = 1.1 * (promptOf(f).match(FRT) || []).length + (isFrA(String(f.a)) ? 2 : 0);   // a stacked fraction has a little room on each side
     for (const ch of t) w += CW[ch] || (/[A-Z]/.test(ch) ? 3.0 : 2.75);
     const v = fa;
-    return w + (isCmp(f) ? 11.6 : /^[\d,]+$/.test(v) ? dig * 6.3 + 3.5 : Math.max(11, v.length * 3.4 + 4) + 2);
+    return w + (isCmp(f) ? 11.6 : /^[\d,]+$/.test(v) ? dig * 6.3 + 3.5 : Math.max(11, ansLen(v) * 3.4 + 4) + 2);
   }
   // columns from the 60th-percentile width; a longer fact takes 2 (or more) columns
   const COLW = { 4: 38, 3: 53.5, 2: 84.5, 1: 177 };
@@ -166,7 +167,7 @@
         const pool = P[k] || P[0]; let best = null, low = Infinity;
         for (const f of pool) {
           const key = keyOf(f), sp = spanOf(f, cols), on = uses(key); if (on >= REP) continue;
-          const c = (sp > s || rowMin(f) > (m || 99) ? 1e6 : 0) + on * 1e4 + (last && last.a === f.a ? 5e3 : 0) + (was.get(key) || 0) * 10 + (sp === s ? 0 : 1);
+          const c = (sp > s || rowMin(f) > (m || 99) ? 1e6 : 0) + on * 1e4 + (last && last.a === f.a && !anyOrder(f) ? 5e3 : 0) + (was.get(key) || 0) * 10 + (sp === s ? 0 : 1);
           if (c < low) { low = c; best = f; }
         }
         if (!best) return null;
@@ -201,6 +202,13 @@
   const roomIn = pool => !SHEET || pool.some(f => uses(keyOf(f)) < REP);
   // how many problems a set of facts can give on one sheet (each different fact at most twice)
   const capOf = facts => REP * new Set(facts.map(keyOf)).size;
+  // a skill with only 2 or 3 different answers (odd or even; < > =): the rule "not the same answer twice in a row" would make
+  // the answers take turns, odd, even, odd, even, and give them away (Tim 24 Dec). With opt.mix they come in any order;
+  // the sheet code says so, and older codes still rebuild the sheet as it was printed.
+  let MIX = false;
+  const anyOrder = f => MIX && /^(odd|even|[<>=])$/.test(f.a);
+  // what to write, for a page of one such skill
+  const writeWhat = list => list.every(f => /^(odd|even)$/.test(f.a)) ? 'Write odd or even in each box.' : list.every(isCmp) ? 'Write &lt;, &gt; or = in each circle.' : 'Solve. Write one digit in each space.';
   function draw(pools, n, r, avoid, order) {
     const P = pools.map(f => shuffle(f, r)), at = P.map(() => 0), out = [], seen = new Set(avoid || []);
     for (let i = 0; i < n; i++) {
@@ -215,7 +223,7 @@
         const f = P[k][at[k]++], key = keyOf(f);
         const last = out[out.length - 1];
         if (uses(key) >= REP) continue;
-        if ((seen.has(key) && tries < pool.length) || (last && last.a === f.a && tries < pool.length - 1 && pool.length > 2)) continue;
+        if ((seen.has(key) && tries < pool.length) || (last && last.a === f.a && !anyOrder(f) && tries < pool.length - 1 && pool.length > 2)) continue;
         seen.add(key); pick = Object.assign({ k }, f);
       }
       if (!pick) { const ok = pool.filter(f => uses(keyOf(f)) < REP); if (!ok.length) break; pick = Object.assign({ k }, ok[Math.floor(r() * ok.length)]); }
@@ -292,7 +300,7 @@ ${many ? '' : tags}</div>
   }
   // opt.topic (CCSS ladders, Tim 20 Dec option B): the topic of the week as a short strip in the foot, beside the ladder's facts
   const topicFoot = t => t ? `<span class="tw"><b>Topic of the week</b> ${esc(t.weeks)}: ${esc(t.name)}${t.ex && t.ex.length ? ' · Try ' + esc(t.ex[0]) : ''}</span>` : '';
-  const foot = (o, key) => `<div class="foot"><span class="fl"><span>Number Fluency · ${esc(o.foot)}</span><span>&nbsp;· code ${esc(o.code)}${key ? ' · answer key' : ''}</span></span>${o.topic ? topicFoot(o.topic) : '<span>Awsaj Academy</span>'}</div>`;
+  const foot = (o, key) => `<div class="foot"><span class="fl"><span>Number Fluency · ${esc(o.foot)}</span><span>&nbsp;· code ${esc(o.code)}${key ? ' · answer key' : ''}</span></span>${o.topic ? topicFoot(o.topic) : ''}</div>`;
   const sheet = (o, body, key) => `<section class="sheet${key ? ' key' : ''}">${head(o, key)}<div class="body">${body}</div>${foot(o, key)}</section>`;
   const cell = (n, h, cls, span) => `<div class="c${cls ? ' ' + cls : ''}"${span > 1 ? ` style="grid-column:span ${span}"` : ''}><b class="n">${n}</b>${h}</div>`;
   function grid(cols, cells, rowH, cls, flex) {
@@ -422,8 +430,8 @@ ${many ? '' : tags}</div>
 
   /* ---------------------------------------------------------------- build the sheets */
   function build(type, picks, opt, setNo, avoid) {
-    SHEET = new Map();   // a new sheet: count each fact (no fact more than twice)
-    try { return build1(type, picks, opt, setNo, avoid); } finally { SHEET = null; }
+    SHEET = new Map(); MIX = !!opt.mix;   // a new sheet: count each fact (no fact more than twice)
+    try { return build1(type, picks, opt, setNo, avoid); } finally { SHEET = null; MIX = false; }
   }
   function build1(type, picks, opt, setNo, avoid) {
     const pl = plan(type, picks, opt); if (!pl.ok) return null;
@@ -469,7 +477,7 @@ ${many ? '' : tags}</div>
       shape = rowsA.map(rw => { const m = rowH(rw); return rw.map(x => ({ k: x.f.k || 0, s: x.s, m })); });
       const cells = rowsA.flat(), list = cells.map(x => x.f); used.push(...list);
       const hs = heights(rowsA, space);
-      o = { title: one ? (/^Level \d+$/.test(names[0]) ? 'Fluency facts' : names[0]) : 'Mixed review', instr: (mixed ? 'Look at each problem. Pick your method. Solve.' : 'Solve. Write one digit in each space.') + go, foot: one ? names[0] : 'Mixed review' };
+      o = { title: one ? (/^Level \d+$/.test(names[0]) ? 'Fluency facts' : names[0]) : 'Mixed review', instr: (mixed ? 'Look at each problem. Pick your method. Solve.' : writeWhat(list)) + go, foot: one ? names[0] : 'Mixed review' };
       mk = key => grid(pl.cols, cells.map((x, i) => cell(i + 1, inner(x.f, key), width(x.f) > 177 ? 'wrap' : '', x.s)), hs, '', false);
       }
     } else if (type === 'stacked') {
@@ -585,6 +593,7 @@ html,body{background:#E9E6DF}
 body{font-family:Andika,'DejaVu Sans',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 @page{size:A4;margin:0}
 .tools{padding:10px;font:15px Lexend,system-ui;text-align:center}.tools button{font:700 16px Lexend,system-ui;padding:10px 18px;border-radius:10px;border:2px solid #1F4E8C;background:#1F4E8C;color:#fff;cursor:pointer}
+.sheet:after{content:'© 2027 Cultivating the Digital';position:absolute;left:0;right:0;bottom:4.2mm;text-align:center;font:400 6pt/2.2mm Lexend,sans-serif;color:#666}
 .sheet{width:210mm;height:297mm;margin:0 auto 10px;padding:9mm 12mm 7mm;display:flex;flex-direction:column;page-break-after:always;break-after:page;overflow:hidden;position:relative;background:#fff}
 @media print{html,body{background:#fff}.tools{display:none}.sheet{margin:0}}
 .top{display:flex;justify-content:space-between;align-items:flex-start;height:11mm}
@@ -682,6 +691,6 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 
   // the kit the page files build with
   const K = { esc, rng, shuffle, draw, keyOf, box, cmp, frac, across, inner, promptOf, isCmp, isVert, VERT, vf, divOf, ldiv, gPic, width, rowMin, colsFor, spanOf, pack, heights, rowH, units,
-    head, foot, sheet, cell, grid, sec, rowsH, levelTag, GNAME, want, BODY, TIMES, BOLT, WATCH, tf, dotsHTML, picKind, picFact, capOf, REP, SMALL_N };
+    head, foot, sheet, cell, grid, sec, rowsH, levelTag, GNAME, want, BODY, TIMES, BOLT, WATCH, tf, dotsHTML, picKind, picFact, capOf, writeWhat, REP, SMALL_N };
   window.AwsajNFPrint = { TYPES, plan, doc, open, add, K, fitFor, smallGrade, NOTFOR, _internal: { promptOf, picKind, divOf, isVert, colsFor } };
 })();

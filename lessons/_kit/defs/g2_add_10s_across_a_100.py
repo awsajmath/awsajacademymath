@@ -88,16 +88,16 @@ L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 7 · Add 10s ac
 L["guide_url"] = "https://drive.google.com/file/d/1dkJPxm3XCGeXgXKjQbk5dxkH7QKumy2s/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Adding tens can cross a hundred, so the hundreds digit changes too; jump to the next hundred (or just past it) first, then add the rest: “I add ___ to get to ___. Then I add ___ more.”</p>
-<div class="dnm"><b>Do not miss:</b> 10 tens make 1 hundred. Partition the tens so the first jump lands just past the hundred (60 = 30 + 30: 270 to 300 to 330). Keep the ones (278 + 60 = 338).</div>
+<div class="dnm"><b>Do not miss:</b> 10 tens make 1 hundred. Break apart the tens so the first jump lands just past the hundred (60 = 30 + 30: 270 to 300 to 330). Keep the ones (278 + 60 = 338).</div>
 <h4>Key model</h4><p>A number line with two jumps, backed by base 10 (10 rods swap for 1 flat).</p>
 <h4>Avoid</h4><p>The column method. Thinking “adding tens only changes the tens”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, fractions, time, multiply.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 100 in tens: 70 + 30.</li><li>Count in 10s past a hundred: 290, 300, 310.</li><li>Partition a multiple of 10: 50 = 20 + 30.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 100 in tens: 70 + 30.</li><li>Count in 10s past a hundred: 290, 300, 310.</li><li>Break apart a multiple of 10: 50 = 20 + 30.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 100 are not automatic, students cannot see the jump to the next hundred. Run the instructional assistant pre-teach first (bonds to 10, then bonds to 100 with base 10).</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = 100, 200, 300 are multiples of 100</li><li><b>partition</b> = split a number: 60 = 30 + 30</li><li><b>count on</b> = start at a number and keep going</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = 100, 200, 300 are multiples of 100</li><li><b>break apart</b> = split a number: 60 = 30 + 30</li><li><b>count on</b> = start at a number and keep going</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the next hundred after 270?”</li><li>“How many tens get us there? How many are left?”</li><li>“What changed: just the tens, or the hundreds too?”</li></ul>
 <h4>Routine</h4><p>Read it, model the two jumps, say the stem, solve it, say what changed. Choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Count on in 10s past a hundred on a track (270 to 330).</li><li>Find the next hundred.</li><li>Partition the tens so the first jump crosses it (50 = 20 + 30).</li><li>Jump, then add the rest.</li><li>Say which digits changed.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Count on in 10s past a hundred on a track (270 to 330).</li><li>Find the next hundred.</li><li>Break apart the tens so the first jump crosses it (50 = 20 + 30).</li><li>Jump, then add the rest.</li><li>Say which digits changed.</li></ol>
 <h4>Watch for</h4><ul><li><b>Stops at the hundred (270 + 60 = 300):</b> “How many tens are still to add?”</li><li><b>Hundreds digit not changed (330 written as 230):</b> “10 tens make 1 hundred.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the first jump (“+ 20 to 603”), partner B says the rest (“+ 30 to 633”). Swap.</p>
 <h4>Watch for</h4><ul><li><b>Wrong split (50 = 10 + 40 from 583):</b> “What must the first jump be to get past 600?”</li><li><b>Agrees with Amir:</b> “Check 271 + 50. Did the hundreds change?”</li></ul>
@@ -113,10 +113,10 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read the boxes aloud. Help: make 10 (9 + 1 + 6); fold a paper strip; a clock to move the hands; count in 3s on fingers.")
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: multiple, partition, count on.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: multiple, break apart, count on.",
     point="Adding tens can go past a hundred. 10 tens make 1 hundred, so the hundreds digit changes too.",
     say="“What is the next hundred? How many tens to get there?”",
-    ell="Pre-teach 3 words only. Point to 100, 200, 300 on a line: “multiples of 100”. Split a rod pile in two: “partition”.",
+    ell="Pre-teach 3 words only. Point to 100, 200, 300 on a line: “multiples of 100”. Split a rod pile in two: “break apart”.",
     student="“I add ___ to get to ___. Then I add ___ more.” Rehearse: choral, partner, on your own.",
     tier2="Model before procedure: count rods past 10 tens and swap them for a flat. Keep a 10s track on the board all lesson.")
 for p, g in zip(L["prereq"], [
@@ -131,9 +131,9 @@ for p, g in zip(L["prereq"], [
         point="Count in 10s across a hundred.", say="“What comes after 290?”",
         ell="Frame: “10 more than 290 is ___.”", tier2="Count rods aloud: 28 tens, 29 tens, 30 tens.",
         watch="Writing 2,100 or 200. Response: “290 and 10 more. 29 tens and 1 ten is 30 tens: 300.”"),
-    _gd(intro="In this problem we partition 50.", steps=["The whole is 50. One part is 20.", "50 − 20 = 30.", "Write 30."],
+    _gd(intro="In this problem we break apart 50.", steps=["The whole is 50. One part is 20.", "50 − 20 = 30.", "Write 30."],
         tools=[{"k": "partwhole", "whole": 50, "parts": [20, "?"]}],
-        point="Partition a multiple of 10 into two parts.", say="“50 is 20 and what?”",
+        point="Break apart a multiple of 10 into two parts.", say="“50 is 20 and what?”",
         ell="Frame: “50 is 20 and ___.”", tier2="5 rods: move 2 rods away, count the rest.",
         watch="Writing 70 (adds). Response: “The whole is 50. The parts are smaller.”"),
 ]): p["guide"] = g
@@ -147,9 +147,9 @@ for p, g in zip(L["ido"], [
         tier2="Count rods aloud. At 300, swap 10 rods for a flat.",
         watch="Stopping at 300. Response: “That is 3 tens. We add 6 tens. Keep counting.”"),
     _gd(intro="In this problem we jump past the next hundred to work out 583 + 50.",
-        steps=["The next hundred is 600.", "Partition 50: 20 and 30.", "Jump + 20: 603.", "Jump + 30: 633."],
+        steps=["The next hundred is 600.", "Break apart 50: 20 and 30.", "Jump + 20: 603.", "Jump + 30: 633."],
         tools=[nl_tool(580, 640, [(583, 603), (603, 633)], labels=[583, 603, 633]), {"k": "partwhole", "whole": 50, "parts": [20, 30]}],
-        point="Partition the tens so the first jump goes just past the hundred.", say="“How many tens to get past 600? How many are left?”",
+        point="Break apart the tens so the first jump goes just past the hundred.", say="“How many tens to get past 600? How many are left?”",
         student="“I add 20 to get to 603. Then I add 30 more.”",
         ell="Point to 600 on the line. Frame: “The next hundred is ___.”",
         tier2="Give the first jump (+ 20). Ask only “How many are left?”",
@@ -205,7 +205,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we jump past 600 to work out 560 + 90.",
         steps=["The first jump is + 40: 560 to 600.", "90 is 40 and 50.", "Jump + 50: 650.", "Write 650."],
         tools=[nl_tool(560, 660, [(560, 600), (600, 650)])],
-        point="Partition 90 so the first jump lands on 600.", tell="“The first jump gets to the hundred. How much is left?”",
+        point="Break apart 90 so the first jump lands on 600.", tell="“The first jump gets to the hundred. How much is left?”",
         ell="Frame: “I add 40 to get to 600. Then I add ___ more.”", tier2="Part-whole: 90 = 40 + ___.",
         watch="Writing 600 (stops). Response: “We added 40. 50 more to go.”"),
     _gd(intro="In this problem we jump past 400 to work out 384 + 60.",

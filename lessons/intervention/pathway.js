@@ -75,7 +75,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (step === 'ask') host.innerHTML = `<p class="gb-q">Taught for which class?</p><div class="gb-cl" role="group" aria-label="Taught for which class?">` +
         L.map(c => `<label><input type="checkbox" value="${esc(c.id)}"${(on.length ? on.includes(c) : cur && c.id === cur.id) ? ' checked' : ''}><span>${esc(c.name)}</span>${cur && c.id === cur.id ? '<small>open now</small>' : ''}</label>`).join('') +
         `</div><div class="gb-bt"><button type="button" class="gb-sv" data-mark-save>Save</button><button type="button" class="gb-op" data-mark-back>Cancel</button></div>` +
-        `<p class="gb-fine">Tick one or more. Each class's Progress page shows it too.${on.length ? ' Untick a class to undo.' : ''}</p>`;
+        `<p class="gb-fine">Check one or more. Each class's Progress page shows it too.${on.length ? ' Untick a class to undo.' : ''}</p>`;
       else if (step === 'none') host.innerHTML = `<p class="gb-setup" role="status">Set up a class on the Progress page to mark lessons taught.</p><div class="gb-bt">${typeof AP().pageUrl === 'function' ? `<a class="ll-b gb-sv" href="${esc(AP().pageUrl())}" data-progress-page>Open the Progress page</a>` : ''}<button type="button" class="gb-op" data-mark-back>OK</button></div>`;
       else host.innerHTML = `<div class="gb-bt">` + (o.key ? `<button type="button" class="gb-mk${mine ? ' on' : ''}" data-mark aria-pressed="${mine}" aria-label="${mine ? 'Taught. Tap to undo or change the class' : 'Mark as taught'}">${mine ? 'Taught ✓' : 'Mark as taught'}</button>` : '') + (o.open || '') + `</div>` +
         (msg || on.length ? `<p class="gb-fine" role="status">${esc(msg || 'Taught for ' + on.map(c => c.name).join(', ') + '. Tap “' + (mine ? 'Taught ✓' : 'Mark as taught') + '” to undo or change the class.')}</p>` : '');
@@ -106,9 +106,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (step === 'ask') host.innerHTML = (label ? `<p class="gb-lab">${esc(label)}</p>` : '') + `<p class="gb-q">Given for which instructional group?</p><div class="gb-cl" role="group" aria-label="Given for which instructional group?">` +
         L.map(x => `<label><input type="checkbox" value="${esc(x.id)}"${(on.length ? on.some(y => y.id === x.id) : x.id === c.id) ? ' checked' : ''}><span>${esc(x.name)}</span>${x.id === c.id ? '<small>open now</small>' : ''}</label>`).join('') +
         `</div><div class="gb-bt"><button type="button" class="gb-sv" data-give-save>Save</button><button type="button" class="gb-op" data-give-back>Cancel</button></div>` +
-        `<p class="gb-fine">Tick one or more. Each instructional group's Progress page shows it too.${on.length ? ' Untick a group to undo.' : ''}</p>`;
+        `<p class="gb-fine">Check one or more. Each instructional group's Progress page shows it too.${on.length ? ' Untick a group to undo.' : ''}</p>`;
       else host.innerHTML = (label ? `<p class="gb-lab">${esc(label)}</p>` : '') + `<div class="gb-bt"><button type="button" class="gb-mk${mine ? ' on' : ''}" data-give aria-pressed="${mine}">${mine ? 'Given ✓' : 'Mark as given'}</button></div>` +
-        `<p class="gb-fine" role="status">${esc(msg || (on.length ? 'Given for ' + on.map(x => x.name).join(', ') + '. Only a tick: no dates and no scores are kept.' : 'Only a tick: no names, no dates and no scores are kept.'))}</p>`; };
+        `<p class="gb-fine" role="status">${esc(msg || (on.length ? 'Given for ' + on.map(x => x.name).join(', ') + '. Only a check mark: no dates and no scores are kept.' : 'Only a check mark: no names, no dates and no scores are kept.'))}</p>`; };
     host.onclick = e => { const t = e.target.closest ? e.target.closest('[data-give],[data-give-save],[data-give-back]') : null; if (!t || !host.contains(t)) return; e.preventDefault(); e.stopPropagation();
       const focus = sel => { const f = host.querySelector(sel); if (f) f.focus({ preventScroll: true }); };
       if (t.hasAttribute('data-give')) { draw('ask'); focus('input'); return; }
@@ -370,7 +370,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       // the grade level row (Tim 16 Dec): green PDF, Slides, Print, Group, HW (print view), Extra Practice (its slides), More resources
       const PDF = (l.sheet ? lb(p + '#sheet' + pw, 'play', 'PDF', 'The student sheet PDF, in the lesson', 'll-pdf', ` data-sheet-lesson="${esc(l.path)}"`) : ''),
         SLIDES = lb(p + '#slides' + pw, 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`),
-        PRINT = lb(p + '#print', 'print', 'Print', 'Print: tick the parts you want, then print or save as PDF', '', ` data-print-lesson="${esc(l.path)}"`),
+        PRINT = lb(p + '#print', 'print', 'Print', 'Print: check off the parts you want, then print or save as PDF', '', ` data-print-lesson="${esc(l.path)}"`),
         NF = (ctx.nf && ctx.nf[k] ? '' : `<a class="ll-b ll-nf" href="${esc(p + '?nf=1#slides' + pw)}" target="_blank" rel="noreferrer" title="Number Fluency: a 2 minute class round of this lesson's facts (This lesson's mix)" data-nf-lesson="${esc(l.path)}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="${NF_ZAP}"/></svg>Fluency</a>`),
         GROUP = lb(p + 'group.html', 'group', 'Group', 'Group view: one page for the adult leading one group', '', ` data-group-view="${esc(l.path)}"`),
         HW = (hw ? lb(root + 'lessons/paper/?src=' + encodeURIComponent(hw) + '&print=sheet.html', 'sheet', 'HW', "Homework: this lesson's homework paper, ready to print or save as PDF", '', ` data-hw-lesson="${esc(l.path)}"`)
@@ -387,7 +387,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       // the standard lesson row in three labeled groups (Tim, 19 Dec, mockup 07 B; the same as index.html maRowGroups):
       // TEACH (PDF, Slides, Fluency) · PRACTICE (Print, HW, Extra Practice, Mastery Practice) · HELP (Group, More resources, support chips)
       const G = (k, label, html) => `<span class="ll-g ll-g-${k}" role="group" aria-label="${label}"><small class="ll-gl" aria-hidden="true">${label.toUpperCase()}</small><span class="ll-gb">${html}</span></span>`;
-      const teach = PDF + SLIDES + NF, ASG = asg ? `<button type="button" class="ll-b ll-asg" data-assign-lesson="${esc(l.path)}" title="Assign: tick the parts, then send them to Seesaw or Google Classroom">Assign</button>` : '',
+      const teach = PDF + SLIDES + NF, ASG = asg ? `<button type="button" class="ll-b ll-asg" data-assign-lesson="${esc(l.path)}" title="Assign: check off the parts, then send them to Seesaw or Google Classroom">Assign</button>` : '',
         practice = PRINT + HW + XP + MS + ASG, help = GROUP + MR + (sup || '');
       return G('teach', 'Teach', teach) + G('practice', 'Practice', practice) + G('help', 'Help', help);
     };
@@ -671,7 +671,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const open = !!el.__paceOpen, lab = mode === 'grade' ? (GNAME[G] || G) + ' calendar' : mode === 'path' ? 'The pathway itself' : 'My own dates';
       const head = `<div class="pwp-ck mono"><span>${g ? esc(g.name) + ' · ' : ''}Countdown</span><button type="button" class="pwp-pace" data-pw-pace aria-expanded="${open}" aria-haspopup="true">Pacing with: <b>${esc(lab)}</b>${ic('chevron-down', 16)}</button></div>`;
       let big;
-      if (R.na) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>No school calendar here.</i><small>The countdown uses the site's school calendar. <a href="${esc(ctx.root + 'index.html')}">Open Awsaj Math</a>, or pick My own dates.</small></span></div>`;
+      if (R.na) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>No school calendar here.</i><small>The countdown uses the site's school calendar. <a href="${esc(ctx.root + 'index.html')}">Open Elementary Math</a>, or pick My own dates.</small></span></div>`;
       else if (R.wait) big = `<p class="pwp-wait">Counting the school days…</p>`;
       else if (R.ask) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>Pick your stop day.</i><small>Open Pacing with and choose the start and stop dates.</small></span></div>`;
       else { const n = R.n, w = Math.floor(n / 5), d = n % 5;
@@ -880,7 +880,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const body = document.body, slug = body.dataset.strand || '', up = body.dataset.up || '', ROOT = up + '../../';
   // the full-screen link (../player/fullscreen-link.js): the new tab keeps the Critical path / Full chain view and the open grade
   if (window.AwsajFullLink) window.AwsajFullLink.keepKeys([/^awsajPathway:(view|step:)/]);
-  // the site top bar + breadcrumb (R06 A, Tim, 20 Dec: replaces the old big pathway switch and the Awsaj Math / All strands buttons): strandbar.js
+  // the site top bar + breadcrumb (R06 A, Tim, 20 Dec: replaces the old big pathway switch and the Elementary Math / All strands buttons): strandbar.js
   const top = '';
   { const sb = document.createElement('script'); sb.src = up + 'strandbar.js'; sb.onload = () => window.AwsajStrandBar && window.AwsajStrandBar.mount({ root: ROOT, up, slug }); document.head.appendChild(sb); }
   // lessons/tests/assess.js: which assessment when, and the test files that exist (lessons/tests/index.json)

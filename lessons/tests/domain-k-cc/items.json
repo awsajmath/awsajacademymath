@@ -128,7 +128,7 @@
     },
     {
      "id": "K_Count_backwards_within_10",
-     "title": "Count backwards within 10",
+     "title": "Count backward within 10",
      "week": "W03",
      "codes": [
       "K.CC.A.1"
@@ -525,7 +525,7 @@
       "level": "WARN",
       "where": "DOMAIN.K.CC Domain",
       "rule": "sampled",
-      "msg": "\"Count backwards within 10\" (K_Count_backwards_within_10, W03) has no item: the exam samples the lessons"
+      "msg": "\"Count backward within 10\" (K_Count_backwards_within_10, W03) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -1025,8 +1025,8 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track. Type the 2 answers in order, with a ; between them.",
+       "prompt": "Count forward. Complete the number track.",
+       "form_prompt": "Count forward. Complete the number track. Type the 2 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -1038,8 +1038,8 @@
        "paper_answer": "30, 31",
        "answer_full": "30, 31",
        "points": 1,
-       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count forward. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forward. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1574,8 +1574,8 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track. Type the 2 answers in order, with a ; between them.",
+       "prompt": "Count forward. Complete the number track.",
+       "form_prompt": "Count forward. Complete the number track. Type the 2 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -1587,8 +1587,8 @@
        "paper_answer": "20, 21",
        "answer_full": "20, 21",
        "points": 1,
-       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count forward. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forward. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

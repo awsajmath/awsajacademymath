@@ -22,7 +22,7 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake.",
-   "ask": "What is the volume of a 5 cm by 2 cm by 3 cm cuboid?",
+   "ask": "What is the volume of a 5 cm by 2 cm by 3 cm rectangular prism?",
    "look_for": {
     "right": "1: 48 · 2: 5 · 3: 30 cubic cm · 4: 6 tenths",
     "mistake": "Adding the sides: 10."
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Why is a = 71°?",
    "look_for": {
     "right": "5: 43° · 6: 71° · 7: 60°",
@@ -75,10 +75,10 @@
   },
   {
    "n": 9,
-   "say": "Angle a is vertically opposite 50°.",
+   "say": "Angle a is opposite 50°.",
    "ask": "What is a?",
    "look_for": {
-    "right": "a = 50° (vertically opposite); b = 180 − 90 − 50 = 40° (triangle)",
+    "right": "a = 50° (vertical angles); b = 180 − 90 − 50 = 40° (triangle)",
     "mistake": "Writing a = 130° from the straight line fact."
    }
   },
@@ -114,7 +114,7 @@
    "say": "Find a first, then use the triangle to find b.",
    "ask": "What is a?",
    "look_for": {
-    "right": "a = 70° (vertically opposite); b = 180 − 60 − 70 = 50°",
+    "right": "a = 70° (vertical angles); b = 180 − 60 − 70 = 50°",
     "mistake": "Writes a = 110°: uses the straight line fact."
    }
   },
@@ -141,7 +141,7 @@
    "say": "Look at the two lines that make angle a.",
    "ask": "Which reason goes with a?",
    "look_for": {
-    "right": "b) vertically opposite angles are equal",
+    "right": "b) vertical angles are equal",
     "mistake": "Choosing the straight line fact."
    }
   },
@@ -168,13 +168,13 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What reason goes with a = 75°?",
    "look_for": {
-    "right": "1: b = 60° · 2: b) vertically opposite angles are equal · 3: b = 70°; c = 60° · 4: b = 65°; c = 25°",
+    "right": "1: b = 60° · 2: b) vertical angles are equal · 3: b = 70°; c = 60° · 4: b = 65°; c = 25°",
     "mistake": "Writing \"triangle\" as the reason for every step."
    }
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is d?",
    "look_for": {
     "right": "d = 62°; line",

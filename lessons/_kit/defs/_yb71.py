@@ -4,7 +4,7 @@ arithmetic, problem solving across strands, end-of-year investigation projects, 
 Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb67 / yb66 note and sheet helpers and adds big, plain pictures: a number line with a paint spill on it,
 two number lines stacked (0 to 10 above 10 to 20), solids built from unit cubes (yb54), nets drawn on a square grid
-(cube, cuboid, triangular prism, square-based pyramid, tetrahedron, and shapes that are NOT nets), 3D solids (g1 shapes),
+(cube, rectangular prism, triangular prism, square-based pyramid, tetrahedron, and shapes that are NOT nets), 3D solids (g1 shapes),
 pie charts with percentage labels and a key, a thermometer pair, and a "compare" row (2 calculations with a circle
 between). Every picture uses svg._svg."""
 import math

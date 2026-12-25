@@ -106,7 +106,7 @@ L["guide"] = guide(
     routine="Say the sentence, point to each color, write the first amount first, read it with “to”.",
     route=["Counters: say the “for every” sentence.", "Write 3 : 2, read “3 to 2”.", "Swap the order: 2 : 3 compares the other way.",
            "Three parts: 3 : 5 : 2.", "Scale: 4 : 5 = 8 : 10 on a double number line."],
-    ido_watch=["<b>Reads 2 : 3 as a decimal:</b> “The colon means to: 2 to 3.”", "<b>Order backwards:</b> “Which did we name first?”"],
+    ido_watch=["<b>Reads 2 : 3 as a decimal:</b> “The colon means to: 2 to 3.”", "<b>Order backward:</b> “Which did we name first?”"],
     talk="Partner A says the sentence; partner B writes the ratio and reads it with “to”. Swap.",
     wedo_watch=["<b>Adds to scale (4 : 5 to 8 : 9):</b> “4 × 2 = 8, so 5 × 2 = 10.”", "<b>Says 2 : 3 = 3 : 2:</b> “Which color comes first?”"],
     stuck="Give 1 : 2 with two counters, then build up to the problem's numbers.",

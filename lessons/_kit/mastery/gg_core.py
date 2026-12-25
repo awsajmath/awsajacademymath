@@ -21,7 +21,8 @@ def ask(t):
 class Q:
     """t words, st steps, a answer, fin 'the sentence that ends with the answer', sm (bare sum, its answer), T tools, sy why, mk/se
     (Make it, See it), F (before, after); for a chart: title, ex, C cards, bad, say; w = (a usual wrong answer, why), fix"""
-    q = False; lv = 0; w = None; pic = ''; bold = None
+    q = False; lv = 0; w = None; pic = ''; bold = None; drawn = ''          # drawn = what the student draws in step 1: it is in Work here when step 1 is ticked
+   
     t, two, ex = (property(lambda s, k=k, d=d: ask(s.__dict__.get(k, d)), lambda s, v, k=k: s.__dict__.__setitem__(k, v)) for k, d in (('t', ''), ('two', None), ('ex', '')))
     def __init__(s, **d):
         s.__dict__.update(d)
@@ -40,10 +41,10 @@ def bars1(s):
     T = [t for t in s.T if not (t['k'] == 'barmodel' and t.get('groups') == 1)]; T = T if len(T) > 1 else s.T
     return [dict(t, fits=f'{s.sm[0]} = ?') if t['k'] == 'barmodel' and (s.t.startswith('Write <') or 'Use a.m. or p.m.' in s.t) else t for t in T]
 def prob(s, done=0, pic=False):
-    s.T = bars1(s); return finish(s, P(s.two if done and s.two else s.t, s.st, s.a, s.T, (s.sy, dot_(s.eqn(f'[{s.a}]'))), (s.mk, s.se), q=s.q, done=done, pic=svg(100, s.pic) if pic and s.pic else ''), dot_(s.fin))
+    s.T = bars1(s); return finish(s, P(s.two if done and s.two else s.t, s.st, s.a, s.T, (s.sy, dot_(s.eqn(f'[{s.a}]'))), (s.mk, s.se), q=s.q, done=done, pic=svg(130, s.drawn) if done and s.drawn else svg(100, s.pic) if pic and s.pic else ''), dot_(s.fin))
 def right(s, who, ok, done=0):
     w, why = s.w; assert w != s.a, s.fin; y = 'My answer is the same.' if ok else f'{who} {why}.'
-    p = P(f'{who} says {dot_(s.eqn(s.a if ok else w))} Is {who} right?', [f'Solve: {s.eqn("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {dot_(s.fin)}' if ok else f'No. {dot_(s.fin)} {y}',
+    p = P(f'{who} says {dot_(s.eqn(s.a if ok else w))} Is {who} right?', [f'Solve it yourself: {s.eqn("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {dot_(s.fin)}' if ok else f'No. {dot_(s.fin)} {y}',
           s.T, ('I solve it myself. / Then I compare.', f'{dot_(s.eqn("[" + s.a + "]"))} / {who} is [{"right" if ok else "not right"}].'), (s.mk, s.se), q=True, done=done)
     return finish(s, p, f'So {dot_(s.fin)} {who} is {"right" if ok else "not right"}.' if '=' in s.fin else p['ans'])
 def chA(s): return chart(s.title, s.ex or s.t, [(t, w, svg(140, v)) for t, w, v in s.C], s.bad, s.say)
@@ -61,6 +62,16 @@ def array(n, k, cut=None, x=14, y=8, W=130, H=116, c=(B5, O5), labels=None):
         X = x + q * k + 8; z = lambda t: min(17, (214 - X) / len(t) / .55); f = lambda t, a, b, C: f(t.split()[-1], a, b, C) if z(t) < 13 and ' ' in t else tx((X + 214) / 2, y + q * (a + b) / 2 + 6 + (3 if a else 0), t, round(z(t), 1), C)
         o += f(labels[0], 0, cut or n, BL) + (f(labels[1], cut, n, OR) if cut else '')
     return o
+def rings(n, k, W=212, H=126, c=(LB, B5), foot=None):
+    """n rings with k dots in each: equal groups"""
+    m = {1: 1, 2: 2, 3: 3, 4: 2, 5: 3, 6: 3, 8: 4, 9: 3, 10: 5}.get(k, 4); R = -(-k // m); H -= 20 if foot else 0
+    # the number of rings side by side that makes the dots biggest
+    q, per = max((min((W / p - 8) / (m + .6), (H / -(-n // p) - 8) / (R + .6), 21), p) for p in range(1, n + 1)); w, h = q * (m + .6), q * (R + .6); rows = -(-n // per); o = ''
+    for i in range(n):
+        r = i // per; N = min(per, n - r * per); x = 110 + (i % per - (N - 1) / 2) * (w + 8); y = 2 + H / 2 + (r - (rows - 1) / 2) * (h + 8)
+        o += f'<rect x="{x - w / 2:.1f}" y="{y - h / 2:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{min(w, h) * .4:.1f}" fill="#fff" stroke="{BL}" stroke-width="2"/>'
+        for j in range(k): a, b = divmod(j, m); L = min(m, k - a * m); o += f'<circle cx="{x + (b - (L - 1) / 2) * q:.1f}" cy="{y + (a - (R - 1) / 2) * q:.1f}" r="{q * .36:.1f}" fill="{O5}" stroke="#222" stroke-width="1"/>'
+    return o + (tx(110, H + 20, foot, 17) if foot else '')
 def bar(k, each, whole, q=None, y=50, foot=None, c=LB):
     """k equal parts with the whole over them; q = 'e' or 'w': the number we do not know"""
     w = 200 / k; t = '?' if q == 'e' else str(each); z = min(20, w / max(1, len(t)) * 1.35)
@@ -128,7 +139,7 @@ def story(t, op, a, b, col=None, why=None):
     else: mk = [f'Make {n_(a)} with 10s and 1s blocks.', f'{"Add" if op == "+" else "Take away"} {n_(b)}.', 'Read the number you have now.']; se = ['Draw a bar with 2 parts.', f'Write {n_(a)} and {n_(b)} on it.', 'Put ? on the part you do not know.']
     col = col or {'+': 'Color the {b:first amount} and the {o:second amount}. Draw a bar.', '-': 'Color the {b:whole amount} and the {o:part} we know. Draw a bar.', '>': 'Color the {b:bigger} and the {o:smaller} amount. Draw 2 bars.', '×': 'Color the {b:groups} and {o:how many in each}. Draw equal parts.', '÷': 'Color the {b:whole} and the {o:number we divide by}.'}[op]
     why = why or {'+': 'We put 2 amounts together, so we {y:add}.', '-': 'We know the whole and one part, so we {y:subtract}.', '>': 'We want the {y:difference}, so we subtract.', '×': 'The groups are equal, so we {y:multiply}.', '÷': 'The groups are equal, so we {y:divide}.'}[op]
-    return Q(t=words(t, a, b, False), two=words(t, a, b, True), q=True, st=['Read and color.', f'{N}: {e} = [[{n_(r)}]]', f'Unit: [[{A}]]'], a=A, fin=f'The answer is {A}', sm=(e, n_(r)), T=TO('-' if op == '>' else op, a, b, r), sy=WHY[op], mk=mk, se=se, F=F, title='Solve a word problem',
+    return Q(t=words(t, a, b, False), two=words(t, a, b, True), q=True, st=['Read and color.', f'{N}: {e} = [[{n_(r)}]]', f'Write the unit: [[{A}]]'], a=A, fin=f'The answer is {A}', sm=(e, n_(r)), T=TO('-' if op == '>' else op, a, b, r), sy=WHY[op], mk=mk, se=se, F=F, title='Solve a word problem',
              C=[('Read and color', col, F[0]), (N, why, lines((e, '#111'), (f'= {n_(r)}', '#111', 1), z=28, y=50, g=50)), ('Write the unit', f'Look at the question again. The answer is {{y:{A}}}. {{g:✓}}', F[1])], bad=f'Do not stop at the number. Write {A}.' if u != 'QR' else f'Do not forget the money. Write {A}.', say=f'“{e} = {n_(r)}. The answer is {A}.”', key=('W', op, a, b))
 def bars(op, a, b, r):
     if op == '+': return two_bar(a, b, r, 54, 'w'), two_bar(a, b, r, 54)

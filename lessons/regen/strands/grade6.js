@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Grade 6 enrichment (Tim, 5 Dec: "Easier / Harder: a full ladder for every problem",
+/* Elementary Math: Regenerate engine, Grade 6 enrichment (Tim, 5 Dec: "Easier / Harder: a full ladder for every problem",
  * "for G5 and other top-of-strand problems, Grade 6 CCSS standards ... tag each with its 6.x code").
  *
  * These types are the top Enrichment levels of the ladders (lessons/regen/ladder.js): no lesson problem is matched to
@@ -279,7 +279,7 @@
       return out({
         prompt: 'Find ' + e + ' when x = ' + v.x + '.', frame: e + ' = []',
         steps: [{ text: 'Put ' + v.x + ' in place of x.', change: sub, say: v.a + 'x means ' + v.a + ' times x.' },
-          { text: 'Brackets and powers first, then multiply, then add.', change: 'order of operations', say: 'Follow the order of operations.' },
+          { text: 'Parentheses and powers first, then multiply, then add.', change: 'order of operations', say: 'Follow the order of operations.' },
           { text: 'Write the value.', change: e + ' = ' + v.val, say: 'The value is ' + v.val + '.' }],
         mistake: v.wrong + ' = ' + why + '.'
       }, num(v.val));

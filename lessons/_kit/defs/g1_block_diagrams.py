@@ -86,7 +86,7 @@ L["guide"] = guide(
     one="A block diagram shows data as columns of blocks, and each block is 1, so we read the top of a column across to the scale: “There are ___ blocks shaded. This means ___ children chose ___.”",
     dnm="1 block is 1. Read the TOP of the column across to the scale; do not count the lines. A column of 0 has nothing shaded. How many more is the gap: subtract.",
     model="The column of blocks itself: build it with cubes and line the top up with the scale.",
-    avoid="Counting grid lines. Pictograms where 1 picture is many (a later grade).",
+    avoid="Counting grid lines. Picture graphs where 1 picture is many (a later grade).",
     strands=["addition (fluency)", "data (last week)", "subtraction (last month)", "doubles (last term)"],
     checks=["A column of 6 blocks.", "The tallest tower.", "9 − 7 = 2."],
     gate="the lesson rests on 1 block is 1. If that is not secure, run the instructional assistant pre-teach: count blocks with a finger, then read the scale.",

@@ -30,7 +30,7 @@ L = dict(
     prereq=[
         calc("10 × 7 =", "70", "Multiply by 10", "check"),
         calc("1 × 7 =", "7", "Multiply by 1", "check"),
-        dict(q="Partition 44." + fr("44 = {B} + {B}"), a="40 + 4", slide="44 = ___ + ___"),
+        dict(q="Break apart 44." + fr("44 = {B} + {B}"), a="40 + 4", slide="44 = ___ + ___"),
     ],
     intro=dict(
         vocab=[("partition", "split into parts: 11 = 10 + 1"), ("multiple", "a number in the 11s: 11, 22, 33"),
@@ -98,7 +98,7 @@ L["guide"] = guide(
     support="Counters, place value counters, a multiplication chart, an 11s number track.",
 )
 finish_warm(L, WARM4, "Multiplication chart for boxes 1 and 4; base 10 for box 2; a number line in 10s for box 3.")
-L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, multiple and pattern.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, multiple and pattern.",
                       point="Each row of 11 is 10 red and 1 blue. 4 rows is 4 tens and 4 ones: 40 + 4 = 44.",
                       ell="Point to red: “10 lots”. Point to blue: “1 lot”. Students echo the stem.",
                       student="“11 × 4 = 10 × 4 + 1 × 4 = 44.” Choral, partner, alone.",
@@ -114,7 +114,7 @@ _NOTES = {
           "Place value counters.", "Writing 17. Response: “7 tens.”", stuck="Gate: if × 10 is not secure, use place value counters first.", tools=[MC_T(10), {"k": "bundles", "tens": 7, "ones": 0}]),
         N("In this problem we multiply by 1.", "1 group of 7 is 7. × 1 keeps the number the same.", ["1 group of 7.", "Write 7."], "Frame: “1 × 7 = 7.”", "7 counters.",
           "Writing 8. Response: “1 group of 7.”", tools=[EQG_T(1, 7)]),
-        N("In this problem we partition.", "44 is 4 tens and 4 ones: 44 = 40 + 4. 11 × 4 makes the same parts.", ["Tens: 40.", "Ones: 4."], "Frame: “44 = 40 + 4.”",
+        N("In this problem we break apart.", "44 is 4 tens and 4 ones: 44 = 40 + 4. 11 × 4 makes the same parts.", ["Tens: 40.", "Ones: 4."], "Frame: “44 = 40 + 4.”",
           "Base 10.", "Writing 4 + 4. Response: “4 tens is 40.”", tools=[{"k": "partwhole", "whole": 44, "parts": [40, 4]}, {"k": "pvchart", "digits": 44}]),
     ],
     "ido": [

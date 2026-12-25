@@ -1,9 +1,9 @@
-"""Grade 2 · Draw pictograms.
+"""Grade 2 · Draw picture graphs.
 Sources: WRM Y3 Summer Block 5 (Statistics) Step 2 teaching slides, worksheet, answers, true or false, TA pre-teach and
-its Guide D teaching guide (Curriculum Hub). Draw pictograms from a table with a key of 1, 2, 5 or 10 (half symbols),
+its Guide D teaching guide (Curriculum Hub). Draw picture graphs from a table with a key of 1, 2, 5 or 10 (half symbols),
 find the key from a row, choose a sensible key, and draw from clues. CCSS test type added (gaps_by_lesson.md, MD test
 Q11, 2.MD.D.10): draw a picture graph from a table (1 symbol = 1 vote), then find how many voted and how many more, in
-We Do and You Do. Pictures are our own pictograms with a key and a data column. Year build yb52 (24 Nov)."""
+We Do and You Do. Pictures are our own picture graphs with a key and a data column. Year build yb52 (24 Nov)."""
 from lessons import yes_no
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, fr, wq, Wm, calc, choices, pictogram, CT, CMP)
 
@@ -106,7 +106,7 @@ L["guide"] = guide(
     gate="if skip counting by 2, 5 and 10 is not secure, practice on a number track first (instructional assistant pre-teach: laps with a key of 5).",
     vocab=[("key", "tells what 1 symbol is worth"), ("symbol", "the picture we draw again and again"), ("half symbol", "half of the key")],
     words=["“What key will you use? Why?”", "“How many symbols for ___? Skip count to check.”", "“Is there a leftover? Is it half the key?”",
-           "“What is the same and what is different about the 2 pictograms?”"],
+           "“What is the same and what is different about the 2 picture graphs?”"],
     routine="Write the key, skip count each value, draw a symbol at each count, check by reading it back.",
     route=["Draw with key 1 (a symbol for each one).", "Same data with key 2: fewer symbols, half symbols.", "Find the key from a row (8 is 4 symbols: key 2).",
            "Draw a picture graph, then answer total and how many more.", "Choose a sensible key.", "Draw from clues (twice as many, half as many)."],
@@ -214,7 +214,7 @@ def _sup(L, sups):
 
 
 def _pg(cats, vals, key, unit, sym="circle"):
-    """support card: draw a pictogram of vals with key (1 symbol = key)"""
+    """support card: draw a picture graph of vals with key (1 symbol = key)"""
     eg = next((v for v in vals if v % key), vals[0])
     half = eg % key
     return _S([f"For each row, make the number with cubes in towers of {key}." if key > 1 else "For each row, put 1 cube for each one.",
@@ -289,7 +289,7 @@ L["warm4_guides"] = [
 ]
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# The pictogram with its key first, then the tally, then counting in steps of the key.
+# The picture graph with its key first, then the tally, then counting in steps of the key.
 from lessons import set_best, set_support_tools  # noqa: E402
 set_best(L, {
     "warm": [

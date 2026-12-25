@@ -33,7 +33,7 @@ SKILLS = {
     'mul21': '2-digit × 1-digit, no exchange',
     'mul21x': '2-digit × 1-digit, with an exchange',
     'div21': '2-digit ÷ 1-digit, no exchange',
-    'divflex': '2-digit ÷ 1-digit by flexible partitioning',
+    'divflex': '2-digit ÷ 1-digit by breaking apart in different ways',
     'remainder': '2-digit ÷ 1-digit with a remainder: the quotient, the remainder, or a choice',
 }
 REVIEW = {'doubles': 'K', 'groups': 'G1', 'tables': 'G2'}
@@ -103,7 +103,7 @@ def tables_of(title, default=(2, 5, 10)):
 
 
 # ---------------------------------------------------------------- skill from the lesson title
-RULES = [('remainder', 'remainder'), ('flexible partition', 'divflex'), ('divide a 2-digit', 'div21'), ('divide 2-digit', 'div21'),
+RULES = [('remainder', 'remainder'), ('different ways to break apart', 'divflex'), ('divide a 2-digit', 'div21'), ('divide 2-digit', 'div21'),
          ('2-digit number by a 1-digit number - with exchange', 'mul21x'), ('multiply a 2-digit', 'mul21'),
          ('how many ways', 'ways'), ('link multiplication', 'link'), ('related calculations', 'link'), ('reasoning about multiplication', 'compare'),
          ('scaling', 'scale'), ('sharing and grouping', 'share'), ('doubling', 'double'), ('halving', 'double'),
@@ -700,8 +700,8 @@ def _mul21_item(grade, level, rng, a, k, pic, skill):
     return mk(skill, grade, level, f'{a} × {k} =', dig(a * k), P.b10_groups(t, o, k) if pic else '', read=f'{a} times {k} equals what?',
               mistakes=(f'{t * k}{o * k}: wrote the ones without exchanging 10 ones for a ten. ' if ex else '') + f'{a + k}: added.',
               say=f'Multiply the ones, then the tens. {"Exchange 10 ones for 1 ten." if ex else ""}'.strip(),
-              stuck=f'Build {a} with tens and ones {k} times; count the tens, then the ones (partition into tens and ones).',
-              steps=[(f'Partition {a} into {t * 10} and {o}.', f'{a} = {t * 10} + {o}'), ('Multiply the ones.', f'{o} × {k} = {o * k}'),
+              stuck=f'Build {a} with tens and ones {k} times; count the tens, then the ones (break apart into tens and ones).',
+              steps=[(f'Break apart {a} into {t * 10} and {o}.', f'{a} = {t * 10} + {o}'), ('Multiply the ones.', f'{o} × {k} = {o * k}'),
                      ('Multiply the tens.', f'{t * 10} × {k} = {t * 10 * k}'), ('Add the parts.', f'{t * 10 * k} + {o * k} = {a * k}')],
               calc=dict(v='mul', a=a, b=k, pic=pic), focus=pic)
 
@@ -725,7 +725,7 @@ def g_mul21(grade, level, sup, rng, title, exch=False):
     t, o = divmod(a, 10)
     return mk(sk, grade, level, f'There are {k} {box} with {a} {kind} in each. How many {kind}?', dig(a * k),
               mistakes=f'{a + k}: added. {t * k * 10 + (o * k) % 10}: lost the exchanged ten.' if exch else f'{a + k}: added the numbers.',
-              say=f'{k} {box} of {a}: {a} × {k}.', stuck=f'Partition {a} into tens and ones and multiply each part (2-digit × 1-digit).',
+              say=f'{k} {box} of {a}: {a} × {k}.', stuck=f'Break apart {a} into tens and ones and multiply each part (2-digit × 1-digit).',
               steps=[(f'{k} groups of {a}.', f'{a} × {k}'), ('Multiply the ones, then the tens.', f'{o} × {k} = {o * k}, {t * 10} × {k} = {t * 10 * k}'),
                      ('Add the parts.', f'{t * 10 * k} + {o * k} = {a * k}')],
               calc=dict(v='mul', a=a, b=k))
@@ -747,15 +747,15 @@ def g_div21(grade, level, sup, rng, title):
                   calc=dict(v='b10share'))
     if rng.random() < .6:
         return mk('div21', grade, level, f'{n} ÷ {d} =', dig(q), read=f'{n} divided by {d} equals what?',
-                  mistakes=f'{n - d}: subtracted. {o}{t}: wrote the digits the wrong way round.', say=f'Partition {n} into {t * d * 10} and {o * d}. Divide each part by {d}.',
-                  stuck=f'Build {n} with tens and ones and share them into {d} groups (partition to divide).',
-                  steps=[(f'Partition {n}.', f'{n} = {t * d * 10} + {o * d}'), (f'Divide each part by {d}.', f'{t * d * 10} ÷ {d} = {t * 10}, {o * d} ÷ {d} = {o}'),
+                  mistakes=f'{n - d}: subtracted. {o}{t}: wrote the digits the wrong way round.', say=f'Break apart {n} into {t * d * 10} and {o * d}. Divide each part by {d}.',
+                  stuck=f'Build {n} with tens and ones and share them into {d} groups (break apart to divide).',
+                  steps=[(f'Break apart {n}.', f'{n} = {t * d * 10} + {o * d}'), (f'Divide each part by {d}.', f'{t * d * 10} ÷ {d} = {t * 10}, {o * d} ÷ {d} = {o}'),
                          ('Add the answers.', f'{t * 10} + {o} = {q}')],
                   calc=dict(v='div', a=n, b=d), focus=False)
     return mk('div21', grade, level, f'Share {n} dates equally into {d} bags. How many in each bag?', dig(q),
               mistakes=f'{d}: wrote the number of bags. {n - d}: subtracted.', say=f'{n} ÷ {d}: share the tens, then the ones.',
               stuck=f'Build {n} with tens and ones and share them onto {d} plates (sharing).',
-              steps=[(f'Partition {n}.', f'{t * d * 10} + {o * d}'), (f'Share each part into {d}.', f'{t * 10} and {o}'), (f'{q} in each bag.', q)],
+              steps=[(f'Break apart {n}.', f'{t * d * 10} + {o * d}'), (f'Share each part into {d}.', f'{t * 10} and {o}'), (f'{q} in each bag.', q)],
               calc=dict(v='div', a=n, b=d))
 
 
@@ -771,15 +771,15 @@ def g_divflex(grade, level, sup, rng, title):
         return mk('divflex', grade, level, f'{n} ÷ {d} =', dig(q), P.part_whole(str(n), str(p1), str(p2)),
                   read=f'{n} is {p1} and {p2}. {n} divided by {d} equals what?',
                   mistakes=f'{p1 // d}: divided only the first part. {p2 // d}: divided only the second part.',
-                  say=f'Divide each part by {d}, then add.', stuck=f'Count in {d}s to {p1} and to {p2} (flexible partitioning).',
+                  say=f'Divide each part by {d}, then add.', stuck=f'Count in {d}s to {p1} and to {p2} (breaking apart in different ways).',
                   steps=[(f'{n} = {p1} + {p2}: both are in the {d}s count.', f'{p1} + {p2}'), (f'{p1} ÷ {d} = {p1 // d}.', p1 // d), (f'{p2} ÷ {d} = {p2 // d}.', p2 // d),
                          ('Add the answers.', f'{p1 // d} + {p2 // d} = {q}')],
                   calc=dict(v='pw_div', d=d))
     if v < .6:
         return mk('divflex', grade, level, f'{n} ÷ {d} =', dig(q), read=f'{n} divided by {d} equals what?',
                   mistakes=f'{n // 10 // d}{n % 10 // d if n % 10 >= d else ""}: divided the tens and ones without exchanging. {n - d}: subtracted.',
-                  say=f'Partition {n} into 2 numbers in the {d}s count: {p1} and {p2}.', stuck=f'Partition {n} into {p1} and {p2} and divide each part (flexible partitioning).',
-                  steps=[(f'Partition {n} into {p1} and {p2}.', f'{p1} + {p2}'), (f'Divide each part by {d}.', f'{p1 // d} and {p2 // d}'), ('Add.', f'{p1 // d} + {p2 // d} = {q}')],
+                  say=f'Break apart {n} into 2 numbers in the {d}s count: {p1} and {p2}.', stuck=f'Break apart {n} into {p1} and {p2} and divide each part (breaking apart in different ways).',
+                  steps=[(f'Break apart {n} into {p1} and {p2}.', f'{p1} + {p2}'), (f'Divide each part by {d}.', f'{p1 // d} and {p2 // d}'), ('Add.', f'{p1 // d} + {p2 // d} = {q}')],
                   calc=dict(v='div', a=n, b=d), focus=False)
     t10 = (n // 10) * 10
     wrong = [f'{t10} and {n - t10}']

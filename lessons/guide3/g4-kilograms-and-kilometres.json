@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many cm are in 1 m?",
    "look_for": {
     "right": "5: 6,000 · 6: 4 · 7: 100",

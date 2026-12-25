@@ -286,7 +286,7 @@
    "fp": "16lqqlf",
    "make": [
     ["Pour 1/2 liter of water into each of 3 cups.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 0.5, "unit": "L", "lab": 1, "t": "1/2 L"}, {"max": 1, "step": 0.5, "lev": 0.5, "unit": "L", "lab": 1, "t": "1/2 L"}, {"max": 1, "step": 0.5, "lev": 0.5, "unit": "L", "lab": 1, "t": "1/2 L"}]}],
-    ["Pour cup 1 and cup 2 into a 1 liter jug. The jug is full.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 1, "unit": "L", "lab": 1, "t": "cups 1 and 2"}, {"max": 1, "step": 0.5, "lev": 0.5, "unit": "L", "lab": 1, "t": "cup 3"}]}],
+    ["Pour cup 1 and cup 2 into a 1 liter pitcher. The pitcher is full.", {"k": "jug", "jugs": [{"max": 1, "step": 0.5, "lev": 1, "unit": "L", "lab": 1, "t": "cups 1 and 2"}, {"max": 1, "step": 0.5, "lev": 0.5, "unit": "L", "lab": 1, "t": "cup 3"}]}],
     ["Cup 3 is still here. How much water is there in all?", "="]
    ],
    "see": [
@@ -392,8 +392,8 @@
    "fp": "a32fwu",
    "make": [
     ["Fill 4 bottles with 1/4 liter of juice each.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}]}],
-    ["Pour 2 bottles into a 1 liter jug.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.5, "unit": "L", "lab": 1, "t": "jug"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "bottle 3"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "bottle 4"}]}],
-    ["Pour in bottle 3. How full will the jug be after bottle 4?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.75, "unit": "L", "lab": 1, "t": "jug"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "bottle 4"}]}]
+    ["Pour 2 bottles into a 1 liter pitcher.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.5, "unit": "L", "lab": 1, "t": "pitcher"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "bottle 3"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "bottle 4"}]}],
+    ["Pour in bottle 3. How full will the pitcher be after bottle 4?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.75, "unit": "L", "lab": 1, "t": "pitcher"}, {"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "bottle 4"}]}]
    ],
    "see": [
     ["Look at 1/4 on the line. Count the X's above it.", {"k": "own", "marks": [["ring", 96, 34, 40, 106], ["ring", 98, 159, 36, 40]], "crop": [0, 0, 392, 225]}],

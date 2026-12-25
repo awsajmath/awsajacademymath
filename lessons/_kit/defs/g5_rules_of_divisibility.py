@@ -2,7 +2,7 @@
 Sources: WRM Y6 Autumn Block 2 (Four operations) Step 4 teaching slides, worksheet, TA pre-teach, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a hundred square with multiples of 5 and 10,
 a divisibility rules card (ones digit rules blue, digit sum rules green, combined rules orange), digit sums with
-write-in boxes, and tick tables. The rule for 7 is not taught (as in WRM)."""
+write-in boxes, and check tables. The rule for 7 is not taught (as in WRM)."""
 from lessons import BOX, SBOX, choices, yes_no, lines
 from defs._yb18 import gd as _gd
 from defs._g4_problems import S
@@ -11,7 +11,7 @@ from defs._w10_g4g5 import grid100, rules_card, digit_sum, tick_table
 
 
 def ticks(nums, divs):
-    """a tick table: one row per number, one empty column per divisor."""
+    """a check mark table: one row per number, one empty column per divisor."""
     td = 'style="border:1.5px solid #555;padding:1.5mm 3mm;text-align:center;min-width:13mm;height:8mm"'
     th = 'style="border:1.5px solid #555;padding:1.5mm 3mm;background:#eef5fb"'
     head = f'<tr><th {th}>Number</th>' + "".join(f'<th {th}>÷ {d}?</th>' for d in divs) + '</tr>'
@@ -75,7 +75,7 @@ L = dict(
         dict(prompt="Fatima says: “4 is divisible by 2, so any number divisible by 2 is divisible by 4.” Do you agree?",
              work=yes_no() + lines(1), a="No. 6 is divisible by 2 but not by 4.",
              notes="ASK: 'Find an even number that is not divisible by 4.' 6, 10, 14. 'Divisible by 4 means divisible by 2. Not the other way.'"),
-        dict(prompt="Tick the boxes.",
+        dict(prompt="Check the boxes.",
              svg=tick_table([36, 93], [3, 4, 12]), work="", a="36: ÷3 ✓, ÷4 ✓, ÷12 ✓. 93: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
              notes="Cold call one box at a time. 'For 12, which two rules?' ÷3 and ÷4. 36: both, so ✓. 93: odd, so not ÷4, so not ÷12."),
     ],
@@ -88,7 +88,7 @@ L = dict(
              svg=digit_sum(261), work=yes_no(), a="2 + 6 + 1 = 9. Yes (261 = 9 × 29)."),
         dict(stars=2, prompt="Check 7,425 for 3, for 9 and for 5.",
              svg=digit_sum(7425, fs=28), work=S("÷ 3? □   ÷ 9? □   ÷ 5? □"), a="Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes."),
-        dict(stars=2, prompt="Tick the boxes.",
+        dict(stars=2, prompt="Check the boxes.",
              svg=tick_table([84, 156, 448], [3, 4, 12]), work="", a="84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗."),
         dict(stars=2, prompt="Circle the numbers divisible by 6.",
              work=choices([78, 94, 111, 126]), a="78 and 126 (even, and the digit sum is divisible by 3)."),
@@ -182,7 +182,7 @@ for p, g in zip(L["wedo"], [
         tier2="Give choices: 6, 8, 12. Which is not ÷4?",
         watch="Agreeing because 4 ÷ 2 works. “Test 6.”", reveals="Understands one-way rules."),
     _gd(point="÷12 = ÷3 AND ÷4.", say="“For 12, which two rules?”",
-        ell="Teach “tick” ✓ and “cross” ✗. Say each box: “36 is divisible by 3: tick.”",
+        ell="Teach “check” ✓ and “cross” ✗. Say each box: “36 is divisible by 3: check.”",
         tier2="Cover the ÷12 column until ÷3 and ÷4 are done.",
         watch="Using ÷2 and ÷6 for 12. “Use 3 and 4: they share no factor.”"),
 ]): p["guide"] = g
@@ -208,10 +208,10 @@ for p, g in zip(L["youdo"], [
         ell="Point to the card row for each divisor before answering.", tier2="Do one divisor at a time; cover the others.",
         watch="Using the digit sum for 5. “For 5, look at the ones digit.”"),
     _gd(point="★★ ÷12 needs ÷3 and ÷4.",
-        steps="1. ÷3: digit sum. 2. ÷4: halve, even? 3. ÷12: tick only if both are ticked.",
-        tell="“Fill ÷3 and ÷4 first. ÷12 needs both ticks.”",
-        ell="Say each box aloud: “84, divisible by 3: tick.”", tier2="Do one row at a time; cover the rest.",
-        watch="Ticking ÷12 for 448 because it is ÷4. “Is 448 ÷3? 4 + 4 + 8 = 16.”"),
+        steps="1. ÷3: digit sum. 2. ÷4: halve, even? 3. ÷12: check only if both are checked.",
+        tell="“Fill ÷3 and ÷4 first. ÷12 needs both tick marks.”",
+        ell="Say each box aloud: “84, divisible by 3: check.”", tier2="Do one row at a time; cover the rest.",
+        watch="Checking off ÷12 for 448 because it is ÷4. “Is 448 ÷3? 4 + 4 + 8 = 16.”"),
     _gd(point="★★ ÷6: even AND digit sum ÷3.",
         steps="1. Even? 2. Digit sum ÷3? 3. Both yes: circle it.",
         tell="“Two rules for 6. Look out: 111 has digit sum 3 but is odd.”",
@@ -275,7 +275,7 @@ upgrade(L, {
         dict(intro="In this problem we halve to test for 4.", steps=["Halve 92: 46. Even: yes.", "Halve 74: 37. Odd: no."], tools=[MC(4)]),
         dict(intro="In this problem we check a sentence about even numbers.", point="Divisible by 4 means divisible by 2, but not the other way: 6 is even and not divisible by 4.",
              steps=["Find an even number: 6.", "6 ÷ 4 = 1 r 2.", "Not every even number works: False."], tools=[MC(4)]),
-        dict(intro="In this problem we tick a table for 3, 4 and 12.", steps=["Test ÷ 3 with the digit sum.", "Test ÷ 4 by halving.", "÷ 12 needs both."], tools=[MC(12)]),
+        dict(intro="In this problem we check a table for 3, 4 and 12.", steps=["Test ÷ 3 with the digit sum.", "Test ÷ 4 by halving.", "÷ 12 needs both."], tools=[MC(12)]),
     ],
     "youdo": [
         dict(intro="In this problem we circle numbers divisible by 5.", tools=[HUN(multiples=5)]),
@@ -286,7 +286,7 @@ upgrade(L, {
              tier2="Digit sum boxes: write 2, 6, 1 in boxes and add.",
              watch="Circling c) (thinking odd numbers are never divisible). Response: “Odd numbers can be ÷ 9. Add the digits.”", tools=[MC(9)]),
         dict(intro="In this problem we test 7,425 with three rules.", tools=[MC(9)]),
-        dict(intro="In this problem we tick a table for 3, 4 and 12.", tools=[MC(12)]),
+        dict(intro="In this problem we check a table for 3, 4 and 12.", tools=[MC(12)]),
         dict(intro="In this problem we find numbers divisible by 6.", tools=[MC(6)]),
         dict(intro="In this problem we check Dana's idea.", tools=[HUN(multiples=5)]),
         dict(intro="In this problem we pack 315 books in boxes.", tools=[MC(9)]),
@@ -355,7 +355,7 @@ _add_support(L, {
     "youdo": [
         OD([35, 52, 70, 91, 125], 5, "“Ones digit 0 or 5: divisible by 5.”"), OD([46, 73, 108, 251, 990], 2, "“Even ones digit: divisible by 2.”"),
         DS(261, 9, "“2 + 6 + 1 = 9: divisible by 9.”"), DS(7425, 9, "“Digit sum 18: ÷ 3 and ÷ 9. Ones digit 5: ÷ 5.”"),
-        _S(["Test each number: digit sum for 3, halve twice for 4.", "Tick 12 only when 3 and 4 both work."], ["Table with ticks; 448: 4 + 4 + 8 = 16, not ÷ 3."], "“12 needs ÷ 3 and ÷ 4.”", [MC(12), PV4(448)]),
+        _S(["Test each number: digit sum for 3, halve twice for 4.", "Check 12 only when 3 and 4 both work."], ["Table with tick marks; 448: 4 + 4 + 8 = 16, not ÷ 3."], "“12 needs ÷ 3 and ÷ 4.”", [MC(12), PV4(448)]),
         _S(["For each number: is it even? Is the digit sum ÷ 3?", "Put a counter in each box that is yes. 2 counters: ÷ 6."], ["2-box checklist for 78, 94, 111, 126."], "“6 needs even AND ÷ 3.”",
            [MC(6), HUN(multiples=6)]),
         _S(["Make 15 counters. Share into 5s: yes. Share into 10s: 5 left over."], ["Hundred square: the 5s and the 10s. 15, 25, 35 are 5s but not 10s."], "“One example that breaks it is enough.”",

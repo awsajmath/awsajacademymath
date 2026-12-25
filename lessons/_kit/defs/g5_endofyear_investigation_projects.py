@@ -104,7 +104,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will investigate real projects. We plan a party, a survey and a garden."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="An investigation uses math to answer a real question: ask, collect, organize, answer, explain: “I found that ___ because ___.”",
@@ -254,7 +254,7 @@ _support(L, {
                [{"k": "column", "op": "x", "a": "24", "b": "2.50"}, {"k": "barmodel", "mode": "equal", "groups": 24, "each": 2.5, "total": "?", "unit": "QR"}]),
             SC(["Play money: QR 200. Take QR 60 for the juice: QR 140 left.", "Make piles of QR 35 from QR 140: 4 piles."], ["Bar: 200 = 60 + 140.", "Bar of 140 cut into parts of 35: 4 parts."],
                "“First the money left, then how many pizzas fit.”", [{"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [60, "?"], "unit": "QR"}, {"k": "barmodel", "mode": "group", "total": 140, "each": 35, "groups": "?"}]),
-            SC(["Take 24 cubes.", "Build a cuboid 2 long, 3 wide, 4 tall. Then try 1 by 4 by 6."], ["Draw each box with its layers: 2 × 3 = 6 in a layer, 4 layers = 24."],
+            SC(["Take 24 cubes.", "Build a rectangular prism 2 long, 3 wide, 4 tall. Then try 1 by 4 by 6."], ["Draw each box with its layers: 2 × 3 = 6 in a layer, 4 layers = 24."],
                "“Volume is length × width × height. Many boxes hold 24 cubes.”", [{"k": "volume", "l": 2, "w": 3, "h": 4, "layers": True}, {"k": "volume", "l": 1, "w": 4, "h": 6}])],
     "wedo": [_frac(12, 24, "1 half"), _frac(6, 24, "1 quarter"),
              SC(["Make cube towers: 12, 6, 4 and 2 for the 4 sports.", "The tallest tower is football."], ["Draw a bar graph of the table.", "The tallest bar shows the most."],

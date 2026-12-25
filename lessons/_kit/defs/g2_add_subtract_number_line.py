@@ -52,9 +52,9 @@ L = dict(
              slide="Jump +1 from 37. Where do you land?"),
     ],
     intro=dict(
-        vocab=[("jump", "a move along the number line"), ("forwards", "+ : jump to bigger numbers"), ("backwards", "− : jump to smaller numbers")],
+        vocab=[("jump", "a move along the number line"), ("forward", "+ : jump to bigger numbers"), ("backward", "− : jump to smaller numbers")],
         svg=ones_line(40, 70, jumps=hops(41, [10, 10, 1]), dots=[41], draw=True),
-        rule="Start at the first number. Split the other number into tens and ones. Jump the tens first, then the ones. + jumps forwards. − jumps backwards.",
+        rule="Start at the first number. Split the other number into tens and ones. Jump the tens first, then the ones. + jumps forward. − jumps backward.",
         stem="Start at ___. Jump ___ tens and ___ ones. I land on ___.",
     ),
     ido=[
@@ -63,7 +63,7 @@ L = dict(
              notes="SAY: 'Start at 34. Put a dot.' 'Split 23: 2 tens and 3 ones.' Draw two big jumps: '+10 to 44, +10 to 54.' Then three small jumps: '55, 56, 57.' SAY: 'I land on 57. 34 + 23 = 57.' Point out: tens first, big jumps; ones next, small jumps."),
         dict(wide=True, prompt="68 − 25 = ?", svg=ones_line(40, 70, jumps=hops(68, [-10, -10, -1, -1, -1, -1, -1]), dots=[68], draw=True),
              work=jump_frame("68 − 25"), a="2 tens and 5 ones · 68, 58, 48, 47, 46, 45, 44, 43 · 68 − 25 = 43",
-             notes="SAY: 'Minus means jump backwards, to the smaller numbers.' Start at 68. 'Split 25: 2 tens and 5 ones.' Jump back 10: 58, 48. Then back 1 five times: 47, 46, 45, 44, 43. SAY: 'I land on 43.'"),
+             notes="SAY: 'Minus means jump backward, to the smaller numbers.' Start at 68. 'Split 25: 2 tens and 5 ones.' Jump back 10: 58, 48. Then back 1 five times: 47, 46, 45, 44, 43. SAY: 'I land on 43.'"),
     ],
     wedo=[
         dict(prompt="Find 41 + 23. Draw the jumps.", svg=half_line(40, 70, 41),
@@ -71,13 +71,13 @@ L = dict(
              notes="ASK: 'Where do we start?' (41.) 'Split 23?' (2 tens, 3 ones.) Partner A draws the tens jumps saying each landing; partner B draws the ones. Check: 41 + 23 = 64."),
         dict(prompt="Find 74 − 12. Draw the jumps back.", svg=half_line(50, 80, 74),
              work=frame(f'74 − 12 = {BOX}'), a="1 ten and 2 ones · 64, 63, 62 · 74 − 12 = 62",
-             notes="ASK: 'Forwards or backwards?' (Backwards, it is minus.) 'Split 12?' (1 ten, 2 ones.) Jump back to 64, then 63, 62. Partners say the stem: 'Start at 74. Jump 1 ten and 2 ones back. I land on 62.'"),
+             notes="ASK: 'Forward or backward?' (Backward, it is minus.) 'Split 12?' (1 ten, 2 ones.) Jump back to 64, then 63, 62. Partners say the stem: 'Start at 74. Jump 1 ten and 2 ones back. I land on 62.'"),
         dict(prompt="Write the number sentence for these jumps.", svg=ones_line(30, 60, jumps=hops(57, [-10, -10, -1, -1]), dots=[57], draw=True, W=440, fs=24),
              work=frame(f'{BOX} − {BOX} = {BOX}'), a="57 − 22 = 35",
              notes="ASK: 'Which way are the jumps going?' (Back, so minus.) 'How many tens? Ones?' (2 tens, 2 ones: 22.) 'Where did we land?' (35.) Cold call the sentence: 57 − 22 = 35."),
         dict(prompt="Bilal has 52 riyals. Bilal gets 20 riyals more. Draw the jumps.", svg=half_line(50, 80, 52),
              work=frame(f'52 + 20 = {BOX} riyals'), a="2 jumps of 10: 62, 72 · 52 + 20 = 72 riyals",
-             notes="ASK: 'Does Bilal get more or less money?' (More, so add, jump forwards.) '20 is 2 tens and 0 ones.' Jump 62, 72. SAY: 'Bilal has 72 riyals.'"),
+             notes="ASK: 'Does Bilal get more or less money?' (More, so add, jump forward.) '20 is 2 tens and 0 ones.' Jump 62, 72. SAY: 'Bilal has 72 riyals.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Find 32 + 20.", svg=ones_line(30, 60, jumps=hops(32, [10, 10]), dots=[32], draw=True, W=440, fs=24),
@@ -93,7 +93,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Find 49 − 21. Draw the jumps back.", svg=draw_line(20, 50, 49),
              work=jump_frame("49 − 21"), a="2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28"),
         dict(stars=3, prompt="Saad drew these jumps for 65 − 13. Is Saad correct?", svg=ones_line(50, 80, jumps=hops(65, [10, 1, 1, 1]), dots=[65], W=440, fs=24),
-             work=yes_no() + frame(f'65 − 13 = {BOX}'), a="No. Saad jumped forwards to 78 (that is 65 + 13). Jump back: 55, 54, 53, 52 · 65 − 13 = 52"),
+             work=yes_no() + frame(f'65 − 13 = {BOX}'), a="No. Saad jumped forward to 78 (that is 65 + 13). Jump back: 55, 54, 53, 52 · 65 − 13 = 52"),
         dict(stars=3, wide=True, prompt="Find 38 + 25. Draw the jumps.", svg=draw_line(30, 70, 38),
              work=jump_frame("38 + 25"), a="2 tens and 5 ones · 48, 58, 59, 60, 61, 62, 63 · 38 + 25 = 63"),
     ],
@@ -106,29 +106,29 @@ L = dict(
 )
 
 # ---------- Guide (Awsaj custom, Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.B.6, 2.NBT.B.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.MD.B.6, 2.NBT.B.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To add or subtract on a number line, start at the first number, split the other number into tens and ones, and jump the tens first, then the ones: “Start at ___. Jump ___ tens and ___ ones. I land on ___.”</p>
-<div class="dnm"><b>Do not miss:</b> + jumps forwards (to bigger numbers), − jumps backwards. A jump of 10 keeps the ones digit: 34, 44, 54, because only the tens change.</div>
+<div class="dnm"><b>Do not miss:</b> + jumps forward (to bigger numbers), − jumps backward. A jump of 10 keeps the ones digit: 34, 44, 54, because only the tens change.</div>
 <h4>Key model</h4><p>A number line with a mark for every 1 and labeled tens. Big arcs for 10, small arcs for 1. A dot shows the start.</p>
 <h4>Standards</h4><p>2.MD.B.6: represent sums and differences within 100 on a number line diagram. 2.NBT.B.5: add and subtract within 100 using place value.</p>
 <h4>Avoid</h4><p>Counting every 1 from the start (34, 35, 36 …). Regrouping algorithms; this lesson is about jumps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply (fluency), time (earlier grade), fractions (last month), the 4 times table (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add 10 to a number that is not a ten: 44 + 10 = 54.</li><li>Put tens and ones together: 20 + 3 = 23.</li><li>One jump of +1 on a number line.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot count on in 10s from a number that is not a ten (24, 34, 44), the tens jumps fail. Practice on the hundred square first: put a finger on 24 and move down one row each time.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>jump</b> = a move along the number line</li><li><b>forwards</b> = + (to bigger numbers)</li><li><b>backwards</b> = − (to smaller numbers)</li></ul>
-<h4>Teacher words</h4><ul><li>“Where do we start? Put a dot.”</li><li>“How many tens? How many ones?”</li><li>“Forwards or backwards? How do you know?”</li><li>“Where did you land?”</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>jump</b> = a move along the number line</li><li><b>forward</b> = + (to bigger numbers)</li><li><b>backward</b> = − (to smaller numbers)</li></ul>
+<h4>Teacher words</h4><ul><li>“Where do we start? Put a dot.”</li><li>“How many tens? How many ones?”</li><li>“Forward or backward? How do you know?”</li><li>“Where did you land?”</li></ul>
 <h4>Routine</h4><p>Dot the start, split the number, jump tens, jump ones, write the landing. Rehearse the stem: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Put a dot on the start number.</li><li>Split the other number into tens and ones.</li><li>Draw the big jumps of 10, saying each landing.</li><li>Draw the small jumps of 1.</li><li>Say and write the answer.</li></ol>
-<h4>Watch for</h4><ul><li><b>Counts the start as a jump:</b> “The dot is where we stand. The first jump lands on the next number.”</li><li><b>Jumps forwards for −:</b> “Minus goes back, to the smaller numbers.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Counts the start as a jump:</b> “The dot is where we stand. The first jump lands on the next number.”</li><li><b>Jumps forward for −:</b> “Minus goes back, to the smaller numbers.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A draws the tens jumps and says each landing; partner B draws the ones jumps; both say the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>Jumps of 10 drawn as 10 small jumps:</b> “One big jump is 10. Use the labeled tens to check.”</li><li><b>Mixes tens and ones:</b> “Tens first, all of them. Then ones.”</li></ul>
 <h4>If stuck</h4><p>Build the second number with rods and cubes. Move one rod for each big jump and one cube for each small jump.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the hundred square and the Learn line on display.</p>
-<h4>Skip if overloaded</h4><p>Protect: tens jumps forwards and back, then tens and ones. Leave the ★★★ crossing a ten and Saad's error until jumps without crossing are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 + 25 = 68. Shows: tens then ones forwards.</li><li>86 − 34 = 52. Shows: tens then ones backwards.</li></ul>
-<h4>Show call</h4><p>Show a student's 58 − 14 drawn forwards, landing on 72. “Which way should the jumps go? How do you know?” (Back: 48, 47, 46, 45, 44, so 58 − 14 = 44.)</p>""",
+<h4>Skip if overloaded</h4><p>Protect: tens jumps forward and back, then tens and ones. Leave the ★★★ crossing a ten and Saad's error until jumps without crossing are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 + 25 = 68. Shows: tens then ones forward.</li><li>86 − 34 = 52. Shows: tens then ones backward.</li></ul>
+<h4>Show call</h4><p>Show a student's 58 − 14 drawn forward, landing on 72. “Which way should the jumps go? How do you know?” (Back: 48, 47, 46, 45, 44, so 58 − 14 = 44.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Start at ___. Jump ___ tens and ___ ones. I land on ___.”</p><h4>Support</h4><p>Rods and cubes on the tables; a hundred square to check each jump of 10.</p>
 <h4>SPED access (EE.2.MD.6: use a number line to add one more unit)</h4><p>Access version: jumps of +1 and +10 only, on a floor number line or a number path. Students step one more each time and say where they land.</p>""",
@@ -152,14 +152,14 @@ for p, g in zip(L["prereq"], [
         point="A 2-digit number is tens and ones: 23 is 2 tens and 3 ones. We use this to split numbers into jumps.", say="“20 is how many tens? 3 is how many ones?”", ell="Frame: “2 tens and 3 ones is ___.”",
         tier2="Build 23 with 2 rods and 3 cubes.", watch="Writing 203. Response: “20 and 3 more. Count on 3 from 20: 21, 22, 23.”"),
     _gd(intro="In this problem we make one jump of +1.",
-        steps=["Find the dot: 37.", "Make one small jump forwards.", "Read where you land: 38."],
+        steps=["Find the dot: 37.", "Make one small jump forward.", "Read where you land: 38."],
         tools=[{"k": "numberline", "from": 35, "to": 40, "labels": "all", "jumps": [[37, 38, "+1"]], "marks": [37]}],
-        point="One jump of +1 lands on the next number, because + means forwards.", say="“Start at the dot. One small jump. Where do you land?”", ell="Teach “jump” with a hand jump.",
+        point="One jump of +1 lands on the next number, because + means forward.", say="“Start at the dot. One small jump. Where do you land?”", ell="Teach “jump” with a hand jump.",
         tier2="Jump a finger from 37 to 38.", watch="Counting the dot as 1 and answering 37. Response: “The dot is where we stand. Jump to the next mark.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: jump, forwards, backwards.",
-                       point="Start at the first number. Jump the tens, then the ones. + forwards, − backwards. Tens first is quicker, because one big jump is 10 small jumps.",
-                       ell="Pre-teach 3 words only: jump, forwards, backwards. Jump a hand forwards for + and backwards for −.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: jump, forward, backward.",
+                       point="Start at the first number. Jump the tens, then the ones. + forward, − backward. Tens first is quicker, because one big jump is 10 small jumps.",
+                       ell="Pre-teach 3 words only: jump, forward, backward. Jump a hand forward for + and backward for −.",
                        student="“Start at ___. Jump ___ tens and ___ ones. I land on ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model with rods and cubes first: one rod for each big jump, one cube for each small jump. EE.2.MD.6 access: one more unit at a time on a floor number line.")
 for p, g in zip(L["ido"], [
@@ -176,7 +176,7 @@ for p, g in zip(L["ido"], [
         point="Subtract with jumps back: taking away makes the number smaller, so we jump to the left.",
         say="“Minus means jump back. 58, 48. Then 47, 46, 45, 44, 43.”", student="“Start at 68. Jump 2 tens and 5 ones back. I land on 43.”",
         ell="Gesture: hand moves left for “back”. Students copy.", tier2="Cover the numbers above 68 with paper so only “back” is possible.",
-        watch="Jumping forwards to 93. Response: “Minus goes back, to the smaller numbers.”"),
+        watch="Jumping forward to 93. Response: “Minus goes back, to the smaller numbers.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we draw the jumps for 41 + 23.",
@@ -190,7 +190,7 @@ for p, g in zip(L["wedo"], [
         steps=["The dot is on 74.", "12 = 1 ten and 2 ones.", "Draw 1 big jump back: 64.", "Draw 2 small jumps back: 63, 62."],
         tools=[{"k": "numberline", "from": 50, "to": 80, "labels": [50, 60, 70, 74, 80], "marks": [74], "jumps": [[74, 64, "−10"], [64, 63, "−1"], [63, 62, "−1"]], "answer": 62}],
         point="Students draw jumps back: 74 − 12. Minus takes away, so the landing number is smaller.",
-        say="“Forwards or backwards? How do you know?”", student="“It is minus, so I jump back.”", ell="Frame: “It is minus, so I jump ___.”",
+        say="“Forward or backward? How do you know?”", student="“It is minus, so I jump back.”", ell="Frame: “It is minus, so I jump ___.”",
         tier2="Forced choice: point left or right before drawing.", watch="Starting at 12. Response: “Start at the first number, 74.”"),
     _gd(intro="In this problem we read the jumps and write the number sentence.",
         steps=["Find the dot: 57.", "The jumps go back, so it is minus.", "Count: 2 big jumps, 2 small jumps: 22.", "Read where it lands: 35."],
@@ -199,9 +199,9 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “The jumps go back, so it is minus.”", tier2="Count the big jumps, then the small jumps, writing 2 and 2 under them.",
         watch="Writing 57 + 22. Response: “Look at the arrows: they point back.”"),
     _gd(intro="In this problem we find how many riyals Bilal has now.",
-        steps=["Put together: add, jump forwards.", "20 = 2 tens.", "Draw 2 big jumps: 62, 72.", "Write 72 riyals."],
+        steps=["Put together: add, jump forward.", "20 = 2 tens.", "Draw 2 big jumps: 62, 72.", "Write 72 riyals."],
         tools=[{"k": "numberline", "from": 50, "to": 80, "labels": [50, 52, 60, 70, 80], "marks": [52], "jumps": [[52, 62, "+10"], [62, 72, "+10"]], "answer": 72}, {"k": "coins", "bills": [10, 10], "coins": [], "price": "QR 52"}],
-        point="A money story is an addition on the line: Bilal gets more, so we jump forwards.", say="“Does Bilal get more or less money? So forwards or backwards?”", student="“Bilal has 72 riyals.”",
+        point="A money story is an addition on the line: Bilal gets more, so we jump forward.", say="“Does Bilal get more or less money? So forward or backward?”", student="“Bilal has 72 riyals.”",
         ell="Pre-teach “gets more” = add. Show a QR 10 note: 10 riyals.", tier2="Use 2 play QR 10 notes: one big jump for each note.",
         watch="Drawing 20 small jumps. Response: “20 riyals is 2 tens: 2 big jumps.”"),
 ]): p["guide"] = g
@@ -215,7 +215,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we draw 2 jumps of 10 from 14.",
         steps=["Start at the dot: 14.", "20 = 2 tens.", "Draw 2 big jumps: 24, 34.", "Write 34."],
         tools=[{"k": "numberline", "from": 10, "to": 40, "labels": [10, 14, 20, 30, 40], "marks": [14], "jumps": [[14, 24, "+10"], [24, 34, "+10"]], "answer": 34}],
-        point="Draw tens jumps forwards: 14 + 20. The ones digit stays 4, because we only add tens.",
+        point="Draw tens jumps forward: 14 + 20. The ones digit stays 4, because we only add tens.",
         tell="“Say each landing: 24, 34. The ones digit stays 4.”", ell="Frame: “Start at 14. Jump 2 tens. I land on ___.”", tier2="Give 2 rods to move.",
         watch="Landing on 20 and 30. Response: “From 14, +10 is 24.”"),
     _gd(intro="In this problem we draw 2 jumps of 10 back from 56.",
@@ -223,7 +223,7 @@ for p, g in zip(L["youdo"], [
         tools=[{"k": "numberline", "from": 30, "to": 60, "labels": [30, 40, 50, 56, 60], "marks": [56], "jumps": [[56, 46, "−10"], [46, 36, "−10"]], "answer": 36}],
         point="Draw tens jumps back: 56 − 20. Taking away tens makes the tens digit smaller.",
         tell="“Minus: jump back to smaller numbers.”", ell="Frame: “I jump back to ___.”", tier2="Hundred square: up 2 rows from 56.",
-        watch="Jumping forwards to 76. Response: “Minus goes back.”"),
+        watch="Jumping forward to 76. Response: “Minus goes back.”"),
     _gd(intro="In this problem we read the jumps and write the number sentence.",
         steps=["Find the start: 23.", "Count tens jumps (3) and ones jumps (2).", "Write the number added: 32.", "Write the landing: 55."],
         tools=[{"k": "numberline", "from": 20, "to": 60, "labels": [20, 23, 30, 40, 50, 60], "marks": [23], "jumps": [[23, 33, "+10"], [33, 43, "+10"], [43, 53, "+10"], [53, 54, "+1"], [54, 55, "+1"]], "answer": 55}],
@@ -233,7 +233,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we draw the jumps for 37 + 22.",
         steps=["Dot on 37.", "22 = 2 tens, 2 ones.", "Big jumps: 47, 57.", "Small jumps: 58, 59.", "Write 59."],
         tools=[{"k": "numberline", "from": 30, "to": 60, "labels": [30, 37, 40, 50, 60], "marks": [37], "jumps": [[37, 47, "+10"], [47, 57, "+10"], [57, 58, "+1"], [58, 59, "+1"]], "answer": 59}, {"k": "bundles", "tens": 2, "ones": 2}],
-        point="★★ Tens then ones forwards: 37 + 22. Split 22 so each jump has one size.",
+        point="★★ Tens then ones forward: 37 + 22. Split 22 so each jump has one size.",
         tell="“Tens first, then ones. Check: 47, 57, then 58, 59.”", ell="Stem: “Start at ___. Jump ___ tens and ___ ones.”", tier2="Rods and cubes for 22.",
         watch="Jumping 2 tens only and forgetting the ones (57). Response: “22 has 2 ones too.”"),
     _gd(intro="In this problem we draw the jumps back for 49 − 21.",
@@ -243,9 +243,9 @@ for p, g in zip(L["youdo"], [
         tell="“Look out: which way do you jump for minus?”", ell="Frame: “I land on ___.”", tier2="Cover the numbers above 49.",
         watch="Answering 38 (jumping back only 1 ten). Response: “21 is 2 tens. Say each landing: 39, 29, 28.”"),
     _gd(intro="In this problem we check Saad's jumps for 65 − 13.",
-        steps=["Is it + or −? Minus: jump back.", "Look at Saad's jumps: they go forwards.", "Circle No.", "Jump back 1 ten, 3 ones: 55, 54, 53, 52. Write 52."],
+        steps=["Is it + or −? Minus: jump back.", "Look at Saad's jumps: they go forward.", "Circle No.", "Jump back 1 ten, 3 ones: 55, 54, 53, 52. Write 52."],
         tools=[{"k": "numberline", "from": 50, "to": 80, "labels": [50, 60, 65, 70, 80], "marks": [65], "jumps": [[65, 55, "−10"], [55, 54, "−1"], [54, 53, "−1"], [53, 52, "−1"]], "answer": 52}],
-        point="★★★ Saad jumped forwards for minus. Taking away must give a smaller number.",
+        point="★★★ Saad jumped forward for minus. Taking away must give a smaller number.",
         tell="“Check the sign first. Minus goes back.”", ell="Frame: “Saad is wrong because Saad jumped ___.”", tier2="Forced choice: “Is 65 − 13 more or less than 65?” Then redraw the jumps back.",
         watch="Agreeing with Saad. Response: “Taking away makes it smaller. Is 78 smaller than 65?”", reveals="Direction of + and −. Skip if overloaded."),
     _gd(intro="In this problem we draw the jumps for 38 + 25. The ones jumps go past 60.",
@@ -259,11 +259,11 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we draw the jumps for 43 + 25.",
         steps=["Dot on 43.", "25 = 2 tens, 5 ones.", "Big jumps: 53, 63.", "Small jumps: 64, 65, 66, 67, 68."],
         point="Add with tens then ones: 43 + 25 = 68.", ell="Read the problem aloud; point to the dot.", tier2="Allow rods and cubes for 25.",
-        watch="Landing on 50, 60 (jumping to tens). Response: “From 43, +10 is 53.”", reveals="Tens then ones forwards."),
+        watch="Landing on 50, 60 (jumping to tens). Response: “From 43, +10 is 53.”", reveals="Tens then ones forward."),
     _gd(intro="In this problem we draw the jumps back for 86 − 34.",
         steps=["Dot on 86.", "34 = 3 tens, 4 ones.", "Big jumps back: 76, 66, 56.", "Small jumps back: 55, 54, 53, 52."],
         point="Subtract with tens then ones: 86 − 34 = 52.", ell="Frame: “It is minus, so I jump back.”", tier2="Allow the hundred square to check tens jumps.",
-        watch="Jumping forwards. Response: “Minus goes back.”", reveals="Tens then ones backwards. Students who jump forwards need tomorrow's small group."),
+        watch="Jumping forward. Response: “Minus goes back.”", reveals="Tens then ones backward. Students who jump forward need tomorrow's small group."),
 ]): p["guide"] = g
 
 # ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
@@ -476,7 +476,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [22, 23, 24], 'answer': 23, 'card': 'number'}, {'prompt': '23 + ___ = ....', 'choices': [31, 32, 33], 'answer': 32, 'card': 'number'}, {'prompt': '23 + 32 = ___.', 'choices': [54, 55, 56], 'answer': 55, 'card': 'number'}], correct_when='Says it (or holds up the number cards): 23 + 32 = 55', tool={'k': 'numberline', 'from': 20, 'to': 60, 'labels': [20, 23, 30, 40, 50, 60], 'marks': [23], 'jumps': [[23, 33, '+10'], [33, 43, '+10'], [43, 53, '+10'], [53, 54, '+1'], [54, 55, '+1']], 'answer': 55}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 37 + 22 with your number cards.', choices=[58, 59, 60], answer=59, correct_when='Shows 59 (the number cards): 2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59', tool={'k': 'numberline', 'from': 30, 'to': 60, 'labels': [30, 37, 40, 50, 60], 'marks': [37], 'jumps': [[37, 47, '+10'], [47, 57, '+10'], [57, 58, '+1'], [58, 59, '+1']], 'answer': 59}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 49 − 21 with your number cards.', choices=[27, 28, 29], answer=28, correct_when='Shows 28 (the number cards): 2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28', tool={'k': 'numberline', 'from': 20, 'to': 50, 'labels': [20, 30, 40, 49, 50], 'marks': [49], 'jumps': [[49, 39, '−10'], [39, 29, '−10'], [29, 28, '−1']], 'answer': 28}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Saad correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Saad jumped forwards to 78 (that is 65 + 13). Jump back: 55, 54, 53, 52 · 65 − 13 = 52', tool={'k': 'numberline', 'from': 50, 'to': 80, 'labels': [50, 60, 65, 70, 80], 'marks': [65], 'jumps': [[65, 55, '−10'], [55, 54, '−1'], [54, 53, '−1'], [53, 52, '−1']], 'answer': 52}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Saad correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Saad jumped forward to 78 (that is 65 + 13). Jump back: 55, 54, 53, 52 · 65 − 13 = 52', tool={'k': 'numberline', 'from': 50, 'to': 80, 'labels': [50, 60, 65, 70, 80], 'marks': [65], 'jumps': [[65, 55, '−10'], [55, 54, '−1'], [54, 53, '−1'], [53, 52, '−1']], 'answer': 52}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 38 + 25 with your number cards.', choices=[62, 63, 64], answer=63, correct_when='Shows 63 (the number cards): 2 tens and 5 ones · 48, 58, 59, 60, 61, 62, 63 · 38 + 25 = 63', tool={'k': 'numberline', 'from': 30, 'to': 70, 'labels': [30, 38, 40, 50, 60, 70], 'marks': [38], 'jumps': [[38, 48, '+10'], [48, 58, '+10'], [58, 59, '+1'], [59, 60, '+1'], [60, 61, '+1'], [61, 62, '+1'], [62, 63, '+1']], 'answer': 63}),
     ],
     "exit": [

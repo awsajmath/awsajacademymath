@@ -143,18 +143,18 @@
  "wedo-1": {
   "goal": "We find: 2 names for this triangle.",
   "steps": [
-   "Look at the square mark: 1 right angle. Right-angled.",
+   "Look at the square mark: 1 right angle. Right.",
    "Look at the side marks: 2 equal sides. Isosceles.",
-   "So it is right-angled and isosceles."
+   "So it is right and isosceles."
   ],
   "why": "It has a right angle and 2 equal sides, so both names fit.",
   "say": [
    "The square mark",
    "shows a right angle.",
    "2 marks show 2 equal sides.",
-   "Right-angled and isosceles."
+   "Right and isosceles."
   ],
-  "answer": "It is a right-angled isosceles triangle."
+  "answer": "It is a right isosceles triangle."
  },
  "wedo-2": {
   "goal": "We decide: where each triangle goes: equilateral, isosceles or scalene.",
@@ -176,7 +176,7 @@
   "answer": "Equilateral: B; isosceles: C; scalene: A and D."
  },
  "wedo-3": {
-  "goal": "We find: a way to draw a right-angled triangle on the grid.",
+  "goal": "We find: a way to draw a right triangle on the grid.",
   "steps": [
    "Pick a dot on the grid.",
    "Use a ruler. Draw across 4 squares.",

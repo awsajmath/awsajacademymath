@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, the difficulty ladder (Tim, 5 Dec: "Easier / Harder: a full ladder for every problem").
+/* Elementary Math: Regenerate engine, the difficulty ladder (Tim, 5 Dec: "Easier / Harder: a full ladder for every problem").
  *
  * Every problem with Regenerate buttons climbs a ladder of levels, one level per press:
  *   Prerequisite levels  the skills this one builds on (the pathway's "Builds on" chain, the lesson's own Check), easiest first

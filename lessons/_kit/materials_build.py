@@ -11,7 +11,7 @@ Writes lessons/_kit/materials/<slug>.json and lessons/_kit/materials/index.json.
 Amounts are per student (Tim, 8 Dec: 10 students a class, per student,
 class = 10 student sets + 1 teacher demo set). The per-student amount is the
 largest single build one student makes in the lesson, rounded up to a tidy
-number. Real-only objects (balance, jug, meter stick) are per group of 3 or 4.
+number. Real-only objects (balance, pitcher, meter stick) are per group of 3 or 4.
 
 Run:  python3 -I lessons/_kit/materials_build.py
 """
@@ -93,14 +93,14 @@ ITEMS = [
      'real', 'picture card of the scale (no real weighing)', 'group', 1, 'scale', 1, 1),
     ('weights', 'Weights or mass objects (1 kg, 100 g ...)', r'\bweights?\b|\b\d+ ?(?:kg|g) (?:weights?|masses?|bags?)',
      'real', None, 'group', 1, 'set', 1, 1),
-    ('containers', 'Jugs, cups and containers with water or rice',
-     r'\bjugs?\b|containers?|bottles?|measuring (?:cups?|jugs?|cylinders?)|\bbuckets?\b|\bwater\b|\brice\b',
-     'real', 'picture card of the jug scale', 'group', 2, 'containers', 1, 4),
+    ('containers', 'Pitchers, cups and containers with water or rice',
+     r'\bjugs?\b|containers?|bottles?|measuring (?:cups?|pitchers?|cylinders?)|\bbuckets?\b|\bwater\b|\brice\b',
+     'real', 'picture card of the pitcher scale', 'group', 2, 'containers', 1, 4),
     ('thermometer', 'Thermometer', r'thermomet(?:er|ers)', 'print', 'paper thermometer with a sliding strip', 'class', 1, 'thermometer', 1, 1),
     ('shapes_2d', '2D shapes (pattern blocks, shape cut-outs)',
      r'pattern blocks?|2-?d shapes?|plastic shapes?|shape pieces?|tangrams?|attribute blocks?|real shapes?|shape tiles?',
      'print', 'shape cards cut on straight lines', 'student', 6, 'shapes', 1, 12),
-    ('shapes_3d', '3D shapes (solids)', r'3-?d shapes?|\bsolids?\b|cuboids?|cylinders?|\bcones?\b|spheres?|pyramids?|prisms?',
+    ('shapes_3d', '3D shapes (solids)', r'3-?d shapes?|\bsolids?\b|rectangular prisms?|cylinders?|\bcones?\b|spheres?|pyramids?|prisms?',
      'real', 'nets printed on card', 'group', 6, 'shapes', 1, 10),
     ('geoboard', 'Geoboard and bands', r'geoboards?', 'real', 'dot paper', 'student', 1, 'board', 1, 1),
     ('tiles', 'Square tiles', r'square tiles?|\btiles?\b(?! cards?)', 'print', 'square tile cards', 'student', 12, 'tiles', 6, 48),

@@ -437,7 +437,7 @@
   }
  },
  "wedo-0": {
-  "goal": "We find: how to draw a right-angled triangle with short sides of 5 and 3 squares.",
+  "goal": "We find: how to draw a right triangle with short sides of 5 and 3 squares.",
   "steps": [
    "Put a dot where 2 grid lines cross. This is the right angle.",
    "Count 5 squares along. Draw the side.",
@@ -450,9 +450,9 @@
    "Count 3 up from the same dot.",
    "Join the 2 ends."
   ],
-  "answer": "A right-angled triangle with short sides of 5 squares and 3 squares.",
+  "answer": "A right triangle with short sides of 5 squares and 3 squares.",
   "pic": {
-   "fp": "nhepjj",
+   "fp": "drexqd",
    "make": [
     ["Cut a paper rectangle 5 squares by 3 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "y", "grid": true, "sides": ["5", "", "", "3"]}]}],
     ["Fold a paper two times to make a square corner. Check one corner of the rectangle with it.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "c": "y", "grid": true, "sides": ["5", "", "", "3"], "right": [0]}, {"p": [[0, 0], [1.5, 0], [1.5, 1.5], [0, 1.5]], "c": "w", "right": [0], "t": "paper corner"}]}],
@@ -474,7 +474,7 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: how to draw a right-angled triangle with short sides of 4 and 6 squares.",
+  "goal": "We find: how to draw a right triangle with short sides of 4 and 6 squares.",
   "steps": [
    "Put a dot where 2 grid lines cross. This is the right angle.",
    "Count 4 squares along. Draw the side.",
@@ -487,9 +487,9 @@
    "Count 6 up from the same dot.",
    "Join the 2 ends."
   ],
-  "answer": "A right-angled triangle with short sides of 4 squares and 6 squares.",
+  "answer": "A right triangle with short sides of 4 squares and 6 squares.",
   "pic": {
-   "fp": "1pjxgs3",
+   "fp": "1ftxoyx",
    "make": [
     ["Cut a paper rectangle 4 squares by 6 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 6], [0, 6]], "c": "y", "grid": true, "sides": ["4", "", "", "6"]}]}],
     ["Fold a paper two times to make a square corner. Check one corner of the rectangle with it.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 6], [0, 6]], "c": "y", "grid": true, "sides": ["4", "", "", "6"], "right": [0]}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "w", "right": [0], "t": "paper corner"}]}],

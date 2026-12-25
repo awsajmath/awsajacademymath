@@ -51,7 +51,7 @@ def main():
     # every file here with a lessons() of its own: a new family of problems is a new file, nothing to add here
     for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '*.py'))):
         n = os.path.basename(f)[:-3]
-        if n in ('build', 'content', 'draw', 'order'): continue
+        if n in ('build', 'check_steps', 'content', 'draw', 'order'): continue
         for slug, l in importlib.import_module(n).lessons().items():
             assert slug not in LESSONS, f'{slug} is in two files'
             LESSONS[slug] = l

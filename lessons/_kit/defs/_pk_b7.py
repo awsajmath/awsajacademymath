@@ -666,7 +666,7 @@ def wb(key, when):
         "heavier": ("Circle the <b>heavier</b> one.", A.balance("feather", "brick", heavy="right", s=96), "the brick (its side is down)", "Mass"),
         "double": ("Circle the double.", opts(B4.ladybug(3, 2, s=150), B4.ladybug(3, 3, s=150), gap=40), "the ladybug with 3 and 3 (on the right)", "Doubles"),
         "full": ("Circle the full glass.", opts(B4.vessel("glass", 0.2, 1.1), B4.vessel("glass", 1.0, 1.1), gap=60), "the full glass (on the right)", "Capacity"),
-        "empty": ("Circle the <b>empty</b> jug.", opts(B4.vessel("jug", 0.6, 1.0), B4.vessel("jug", 0.0, 1.0), B4.vessel("jug", 1.0, 1.0), gap=24), "the empty jug (in the middle)", "Capacity"),
+        "empty": ("Circle the <b>empty</b> pitcher.", opts(B4.vessel("jug", 0.6, 1.0), B4.vessel("jug", 0.0, 1.0), B4.vessel("jug", 1.0, 1.0), gap=24), "the empty pitcher (in the middle)", "Capacity"),
         "taller": ("Circle the taller tower.", A.side(B1.tower(4, s=48), B1.tower(7, s=48, col=GRN), gap=90, valign="bottom"), "the green tower (on the right)", "Height"),
         "shorter": ("Circle the <b>shorter</b> tower.", A.side(B1.tower(8, s=40, col=GRN), B1.tower(5, s=40), B1.tower(9, s=40, col=ORG), gap=60, valign="bottom"), "the blue tower (in the middle)", "Height"),
         "longer": ("Circle the longer ribbon.", A.stack(A.frame(B4.thing("ribbon", 200), pad=10), A.frame(B4.thing("ribbon", 340, col=RED), pad=10), gap=30), "the red ribbon (at the bottom)", "Length"),

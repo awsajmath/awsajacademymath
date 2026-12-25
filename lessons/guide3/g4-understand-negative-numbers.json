@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What comes after 3, 2, 1?",
    "look_for": {
     "right": "5: 0 · 6: 6 °C · 7: 0",

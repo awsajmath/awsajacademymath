@@ -323,7 +323,7 @@
   "pic": {
    "fp": "1iepan5",
    "make": [
-    ["Take 2 gallon jugs of juice. 1 gallon is 4 quarts.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 4, "t": "1 gallon = 4 quarts"}, {"max": 4, "step": 1, "lev": 4, "t": "1 gallon = 4 quarts"}]}],
+    ["Take 2 gallon pitchers of juice. 1 gallon is 4 quarts.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 4, "t": "1 gallon = 4 quarts"}, {"max": 4, "step": 1, "lev": 4, "t": "1 gallon = 4 quarts"}]}],
     ["Pour each gallon into 4 quart jars. That is 8 quarts.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "1 quart"}],
     ["Pour each quart into 2 pint jars. Count the pints in 2s.", {"k": "grp", "n": 8, "each": 2, "names": "1 quart", "c": "g"}]
    ],

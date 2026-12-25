@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 25 + 10?", "look_for": {"right": "1: 6 · 2: 85 · 3: 35 dirhams · 4: 64", "mistake": "Box 2: circles 58, looking at the 8."}},
   {"n": 4, "say": "Today we subtract a 2-digit number and exchange 1 ten for 10 ones.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add two 3-digit numbers and exchange 10 tens for 1 hundred.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about ones.", "ask": "What is 13 − 3?", "look_for": {"right": "5: 10 · 6: 10 · 7: 9", "mistake": "7: circles 11, taking 5 from 6."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 15 − 6?", "look_for": {"right": "5: 10 · 6: 10 · 7: 9", "mistake": "5: circles 16, adding."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 15 − 6?", "look_for": {"right": "5: 10 · 6: 10 · 7: 9", "mistake": "5: circles 16, adding."}},
   {"n": 7, "say": "Not enough ones, so exchange 1 ten for 10 ones.", "ask": "What is 43 − 16?", "look_for": {"right": "27. Exchange, then 13 − 6 = 7.", "mistake": "Writes 33, taking 3 from 6."}},
   {"n": 8, "say": "34 is still 34 after the exchange.", "ask": "How many ones are there after the exchange?", "look_for": {"right": "34 = 2 tens and 14 ones · 34 − 5 = 29", "mistake": "Writes 31, taking 4 from 5."}},
   {"n": 9, "say": "We cannot take 6 from 3, so exchange.", "ask": "What is 13 − 6?", "look_for": {"right": "7 ones · 43 − 16 = 27", "mistake": "Writes 33, taking 3 from 6."}},

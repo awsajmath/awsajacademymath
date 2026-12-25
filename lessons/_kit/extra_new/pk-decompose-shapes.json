@@ -1,0 +1,241 @@
+{
+ "id": "PK_Decompose_shapes",
+ "module": "pk_decompose_shapes",
+ "more": true,
+ "h": [
+  0.4,
+  0.36,
+  0.24
+ ],
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Cut on the line. Circle the shapes you make.\", svg=stack(cut(\"sq_v\", 170, BLU), grid2([TWO_RECT, TWO_TRI, TWO_CIRC], gap=16), gap=20), stars=1, a=\"the 2 rectangles (top left)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;folds&quot;: [&quot;half&quot;], &quot;cut&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we cut the square down the middle.</p><h4>Teaching point</h4><p>A square cut down the middle makes 2 rectangles. Each piece has 2 long sides and 2 short sides.</p><h4>How to do it</h4><ol><li>Look at the line: down the middle.</li><li>Think: cut it.</li><li>Circle the 2 rectangles.</li></ol><h4>ELL access</h4><p>Students say: “I *cut* down the middle. | 2 long sides, / 2 short sides. / [2 rectangles].”</p><h4>Tier 2-3 access</h4><p>Act it out: child cuts a paper square on the line, then finds the matching picture.</p><h4>Watch for</h4><p>Circling the triangles. Response: “Count the sides of 1 piece: 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;rectangle&quot;, &quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut a paper square on the line down the middle.</li><li>Count the sides of each piece: 4.</li></ol><h5>Visual</h5><ol><li>Trace the line with a finger.</li><li>Circle the 2 rectangles.</li></ol><h5>Teacher words</h5><p>“A cut down the middle makes 2 rectangles.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;folds&quot;: [&quot;half&quot;], &quot;cut&quot;: true}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;rectangle&quot;, &quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 2}]\"></div>",
+   "steps": {
+    "goal": "We find: the shapes we make when we cut.",
+    "steps": [
+     "Look at the line on the square.",
+     "Trace 1 piece. Count the sides. How many?",
+     "So we make 2 rectangles. Circle them."
+    ],
+    "why": "Each piece has 2 long sides and 2 short sides.",
+    "say": [
+     "I cut on the line.",
+     "1, 2, 3, 4 sides.",
+     "I made 2 rectangles."
+    ],
+    "answer": "We make 2 rectangles.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        516,
+        490
+       ],
+       "marks": [
+        [
+         "ring",
+         210,
+         0,
+         33,
+         184
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        516,
+        490
+       ],
+       "marks": [
+        [
+         "path",
+         "M141.5 10h85v170h-85Z",
+         "r"
+        ],
+        [
+         "t",
+         184,
+         26,
+         "1",
+         "k",
+         30
+        ],
+        [
+         "t",
+         210,
+         95,
+         "2",
+         "k",
+         30
+        ],
+        [
+         "t",
+         184,
+         164,
+         "3",
+         "k",
+         30
+        ],
+        [
+         "t",
+         158,
+         95,
+         "?",
+         "k",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        516,
+        490
+       ],
+       "marks": [
+        [
+         "line",
+         226.5,
+         10,
+         226.5,
+         180,
+         "r"
+        ],
+        [
+         "path",
+         "M16 221h129a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at the line. What shapes do we make when we cut?",
+    "ask": "How many sides does each piece have?",
+    "right": "The 2 rectangles",
+    "mistake": "Circles the triangles: does not look at where the line goes."
+   },
+   "materials": "1 paper square, 1 pair of scissors"
+  },
+  {
+   "for": "wedo-2",
+   "k": 1,
+   "item": "dict(prompt=\"Circle the shape the 2 rectangles make.\", svg=stack(pieces(\"2rect\", 130, 26, PU), grid2([shp(\"circle\", 120, PU), shp(\"square\", 130, PU), shp(\"hex\", 130, PU)]), gap=24), stars=2, a=\"the square\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;, &quot;rectangle&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we join the 2 rectangles.</p><h4>Teaching point</h4><p>2 rectangles join side by side to make a square: 4 sides, all the same.</p><h4>How to do it</h4><ol><li>Look at the 2 rectangles.</li><li>Push the long sides together in your head.</li><li>Circle the shape they make.</li></ol><h4>ELL access</h4><p>Students say: “2 rectangles *join*. / 4 sides, all the same. | [A square].”</p><h4>Tier 2-3 access</h4><p>Act it out: child pushes 2 paper rectangles together, then finds the picture.</p><h4>Watch for</h4><p>Circling the circle or the hexagon. Response: “Are the sides of our pieces straight? Count the sides: 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;, &quot;rectangle&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 2 paper rectangles side by side. Long sides touch.</li><li>Count the sides of the new shape: 4.</li></ol><h5>Visual</h5><ol><li>Point to each choice.</li><li>Count the sides. Circle the one with 4 sides the same.</li></ol><h5>Teacher words</h5><p>“2 rectangles join to make a square.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;, &quot;rectangle&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 5, &quot;shapes&quot;: [[[0, 0], [2, 0], [2, 4], [0, 4]], [[2, 0], [4, 0], [4, 4], [2, 4]]], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 2}]\"></div>",
+   "steps": {
+    "goal": "We find: the shape the 2 rectangles make.",
+    "steps": [
+     "Look at the 2 rectangles on top.",
+     "Put the red sides together. What shape?",
+     "So they make a square. Circle it."
+    ],
+    "why": "2 rectangles can join to make 1 square.",
+    "say": [
+     "I join 2 rectangles.",
+     "I made a square."
+    ],
+    "answer": "The 2 rectangles make the square.",
+    "pic": {
+     "first": true,
+     "see": [],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        371,
+        546
+       ],
+       "marks": [
+        [
+         "path",
+         "M100 1h50a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z",
+         "y"
+        ],
+        [
+         "path",
+         "M207 1h50a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        371,
+        546
+       ],
+       "marks": [
+        [
+         "line",
+         158,
+         8,
+         158,
+         138,
+         "r"
+        ],
+        [
+         "line",
+         200,
+         8,
+         200,
+         138,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        371,
+        546
+       ],
+       "marks": [
+        [
+         "line",
+         272,
+         191,
+         272,
+         321,
+         "r"
+        ],
+        [
+         "path",
+         "M204 173h137a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-137a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Push the 2 rectangles together. What shape do they make?",
+    "ask": "How many sides does the new shape have?",
+    "right": "The square",
+    "mistake": "Circles the hexagon: does not count the sides."
+   },
+   "materials": "2 paper rectangles"
+  }
+ ]
+}

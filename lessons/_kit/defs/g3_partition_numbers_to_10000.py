@@ -1,7 +1,7 @@
-"""G3 · Partition numbers to 10,000. Year build yb61 (G3 W30).
+"""G3 · Break apart numbers to 10,000. Year build yb61 (G3 W30).
 Sources: WRM Y4 Autumn Block 1 Step 6 teaching slides, worksheet, TA pre-teach, TA worksheet, answers, true or false
-and its Guide D teaching guide (Curriculum Hub). Standard partition only (thousands + hundreds + tens + ones);
-flexible partitions are the next step. Pictures are our own: base-10 and place value counters on a Th | H | T | O
+and its Guide D teaching guide (Curriculum Hub). Standard way to break apart only (thousands + hundreds + tens + ones);
+different ways to break apart are the next step. Pictures are our own: base-10 and place value counters on a Th | H | T | O
 chart, gray counters (the column gives the value), and part-whole models.
 CCSS test format (4.NBT.A.2, scaled to 4 digits): expanded form, word form and standard form."""
 from lessons import yes_no, lines
@@ -30,8 +30,8 @@ L = dict(
     id="G3_Partition_numbers_to_10000", warm_h=30, check_h=46,
     tools=["pvchart", "pv100", "pv10", "partwhole", "flat"],
     grade="Grade 3",
-    title="Partition numbers to 10,000",
-    ican="I can partition a 4-digit number into thousands, hundreds, tens and ones.",
+    title="Break apart numbers to 10,000",
+    ican="I can break apart a 4-digit number into thousands, hundreds, tens and ones.",
     ccss="4.NBT.A.2",
     wrm="WRM Year 4 · Autumn Block 1 · Step 6",
     prereq=[
@@ -43,7 +43,7 @@ L = dict(
         vocab=[("partition", "split a number into parts"), ("value", "what a digit is worth in its column"),
                ("expanded form", "the number written as its parts: 2,000 + 100 + 40 + 4")],
         svg=chart(2, 1, 4, 4, foot=["2,000", "100", "40", "4"], cw=140),
-        rule="Partition a number into thousands, hundreds, tens and ones. 2,144 = 2,000 + 100 + 40 + 4.",
+        rule="Break apart a number into thousands, hundreds, tens and ones. 2,144 = 2,000 + 100 + 40 + 4.",
         stem="There are ___ thousands, ___ hundreds, ___ tens and ___ ones, so ___ = ___ + ___ + ___ + ___.",
     ),
     ido=[
@@ -89,9 +89,9 @@ L = dict(
              work=mc(["9,000 + 100 + 80", "9,000 + 100 + 8", "900 + 100 + 8", "9,000 + 10 + 8"]), a="b) 9,000 + 100 + 8"),
     ],
 )
-L["student_intro"] = "In this lesson we will partition a 4-digit number into thousands, hundreds, tens and ones."
+L["student_intro"] = "In this lesson we will break apart a 4-digit number into thousands, hundreds, tens and ones."
 
-L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 1 · Step 6 · Partition numbers to 10,000"
+L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 1 · Step 6 · Break apart numbers to 10,000"
 L["guide_url"] = "https://drive.google.com/file/d/1MgxlMGeFeYmyubKe6rL9rbyi3tcPkgHD/view"
 L["guide"] = guide(
     one="A 4-digit number is the total of its thousands, hundreds, tens and ones: “There are ___ thousands, ___ hundreds, ___ tens and ___ ones, so ___ = ___ + ___ + ___ + ___.”",
@@ -115,14 +115,14 @@ L["guide"] = guide(
                 "<b>Word form: says “four hundred and seventy two thousand”:</b> “Say the thousands first, then the rest: three thousand, four hundred seventy-two.”"],
     stuck="Cover all but one column. Ask the value of that column only. Then join the parts.",
     indep="Check every student's first ★ problem within 2 minutes. Keep counters and a chart on every table. Read each question aloud.",
-    skip="Protect: build, count the columns, write Th + H + T + O, including a 0 case. Leave the ★★★ problems until the standard partition is secure.",
+    skip="Protect: build, count the columns, write Th + H + T + O, including a 0 case. Leave the ★★★ problems until the standard way to break apart is secure.",
     exits=["8,294 = 8,000 + 200 + 90 + 4: expanded form.", "9,108 = 9,000 + 100 + 8: value of each digit with a 0 ten."],
     show="Show a part-whole model: 8,000, 600, 40 and 1. “Does it show 8,641? How do you know?” (Yes: the order of the parts does not matter.)",
     stems="“There are ___ thousands, ___ hundreds, ___ tens and ___ ones.” “The 3 is worth 300 because it is in the hundreds column.” “6,038 = 6,000 + 30 + 8.”",
     support="Place value counters, base-10, a Th | H | T | O chart mat, mini whiteboards.",
 )
 finish_warm(L, WARM4, "Counters in 8 groups of 6 for box 1; a paper right-angle checker for box 2; a clock for box 3; walk around the rectangle and add each side for box 4.")
-L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, value and expanded form.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, value and expanded form.",
                       point="Each digit is worth its digit times its column: 2 thousands is 2,000. The number is the total of the column values, so we can write it as parts.",
                       ell="Point to each column and chorus its name. Frame: “The ___ is worth ___ because it is in the ___ column.”",
                       student="“There are 2 thousands, 1 hundred, 4 tens and 4 ones, so 2,144 = 2,000 + 100 + 40 + 4.” Choral, partner, alone.",
@@ -160,7 +160,7 @@ SUP = {
 
 _NOTES = {
     "prereq": [
-        N("In this problem we partition a 3-digit number.", "342 is 3 hundreds, 4 tens and 2 ones: the missing part is 4 tens, 40.",
+        N("In this problem we break apart a 3-digit number.", "342 is 3 hundreds, 4 tens and 2 ones: the missing part is 4 tens, 40.",
           ["Say the parts: 300, 40, 2.", "300 and 2 are given.", "Write 40."], "Frame: “342 = 300 + 40 + 2.”",
           "Build 342 with base-10.", "Writing 4. Response: “The 4 is in the tens. What is it worth?”", tools=[PV(342)]),
         N("In this problem we find the value of a digit.", "The 2 is in the thousands column, so it is worth 2,000.",
@@ -172,7 +172,7 @@ _NOTES = {
           stuck="Gate: if column values are not secure, label a chart and use counters first.", tools=[PV(4315)]),
     ],
     "ido": [
-        N("In this problem we partition 2,144.", "Each column gives a part: 2 thousands is 2,000, 1 hundred is 100, 4 tens is 40, 4 ones is 4.",
+        N("In this problem we break apart 2,144.", "Each column gives a part: 2 thousands is 2,000, 1 hundred is 100, 4 tens is 40, 4 ones is 4.",
           ["Count the thousand cubes: 2,000.", "Flats: 100. Rods: 40. Cubes: 4.", "Write the 4 parts with +."], "Frame: “There are ___ thousands … so 2,144 = ___ + ___ + ___ + ___.”",
           "Build it with real base-10 or counters.", "Writing 2 + 1 + 4 + 4. Response: “What is each part worth?”",
           say="“How many thousands? What are they worth?”", tools=[PV(2144)]),
@@ -202,7 +202,7 @@ _NOTES = {
           "Write the parts in a blank chart.", "Writing 800020063. Response: “One digit for each column.”", tools=[PV(8263)]),
     ],
     "youdo": [
-        N("In this problem we partition 2,156.", "★ Count each column of base-10 and write its value.",
+        N("In this problem we break apart 2,156.", "★ Count each column of base-10 and write its value.",
           ["2 thousand cubes: 2,000.", "1 flat: 100. 5 rods: 50. 6 cubes: 6.", "Write 100, 50, 6."], "Frame: “There are 1 hundred, 5 tens and 6 ones.”",
           "Use base-10.", "Writing 1, 5, 6. Response: “What is a flat worth?”", tell="“Write what each column is worth.”", tools=[PV(2156)]),
         N("In this problem we complete a part-whole model.", "★ 3,421 is 3 thousands, 4 hundreds, 2 tens, 1 one: 3,000, 400, 20, 1.",
@@ -265,7 +265,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we find the perimeter.", steps=["Write each side: 6, 3, 6, 3.", "Add: 6 + 3 + 6 + 3 = 18.", "Write 18 cm."], point="Perimeter is the distance all around: add all 4 sides.",
        ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger around the sides.", watch="Writing 9 (2 sides) or 18 square cm. Response: “All 4 sides. Perimeter is in cm.”",
        tools=[{"k": "grid", "cols": 6, "rows": 3}],
-       support=S(["Lay a string around the rectangle.", "Measure the string: 18 cm."], ["Write the length on every side.", "Tick each side as you add."], "“All the way around: 4 sides.”",
+       support=S(["Lay a string around the rectangle.", "Measure the string: 18 cm."], ["Write the length on every side.", "Check off each side as you add."], "“All the way around: 4 sides.”",
                  "Double 6 + 3 = 9.", [{"k": "grid", "cols": 6, "rows": 3}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

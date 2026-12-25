@@ -87,7 +87,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Finding the fraction of the number given (6 ÷ 5 × 2). Ask: “Is 6 the whole or a part?”</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), time (last term), column addition (last month), factors (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>6 × 5 = 30.</li><li>20 ÷ 2 = 10.</li><li>1/4 of 20 = 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if fraction of an amount is not secure, reteach it with a bar model first: today runs it backwards.</div>""",
+<div class="dnm"><b>Gate:</b> if fraction of an amount is not secure, reteach it with a bar model first: today runs it backward.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of the amount</li><li><b>equal parts</b> = parts all the same size</li><li><b>unit fraction</b> = 1 part of the whole</li></ul>
 <h4>Teacher words</h4><ul><li>“Is this number the whole or a part?”</li><li>“If 1 part is 5, what are all the other parts?”</li><li>“Will the whole be greater or less than 5?”</li></ul>
 <h4>Routine</h4><p>Draw the bar → label the known parts → find 1 part (÷ numerator) → write it in every part → whole (× denominator) → check: is the whole greater?</p>""",
@@ -257,7 +257,7 @@ _add_support(L, {
               _sup(["Do each row with cubes on a paper strip.", "1 fifth is 4: 5 parts of 4 is 20. True.", "2 thirds is 12: 1 part 6, 3 parts 18. False.", "3 quarters is 9: 1 part 3, 4 parts 12. True."],
                    ["Draw 3 bars: 5 parts, 3 parts, 4 parts.", "Write 1 part in every part. Multiply."],
                    "“Find 1 part first in each one.”", [BMW(5, 4), BMW(3, 6), BMW(4, 3)]),
-              _sup(["Use a jug strip in 4 equal parts. 3 parts are drunk.", "1 part is left: 100 ml.", "4 parts: 100 × 4 = 400 ml."],
+              _sup(["Use a pitcher strip in 4 equal parts. 3 parts are drunk.", "1 part is left: 100 ml.", "4 parts: 100 × 4 = 400 ml."],
                    ["Draw a bar with 4 parts. Cross out 3. Write 100 ml in the last part.", "Write 100 in every part: 400 ml."],
                    "“The 100 ml is the 1 part left.”", [BMW(4, 100), FB(4, 3)]),
               _sup(["A: put 30 cubes on 3 parts: 10 each. 4 parts: 40.", "B: put 30 cubes on 5 parts: 6 each. 6 parts: 36.", "Compare 40 and 36."],

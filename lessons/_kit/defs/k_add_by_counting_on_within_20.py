@@ -148,7 +148,7 @@ attach(L, {
           "Writing 6 again. Response: “What comes after 6?”", tools=[{"k": "numbertrack", "from": 0, "to": 10}]),
         N("In this problem we count on from 6.", "We keep going from 6: each number is 1 more.",
           ["Touch 6.", "Say 7, 8.", "The next number is 9.", "Write 9."],
-          "Choral count with a clap on each number.", "Point to each tick as you count.",
+          "Choral count with a clap on each number.", "Point to each tick mark as you count.",
           "Starting again at 1. Response: “Start at 8. What comes next?”", tools=[NL(5, 10)],
           stuck="Gate: if counting on is not secure, run the instructional assistant pre-teach first."),
         N("In this problem we count a ten frame.", "The top row is 5, so we count on from 5.",
@@ -157,7 +157,7 @@ attach(L, {
           "Counting every counter from 1. Response: “The top row is 5. Start there.”", tools=[TFR(7)]),
     ],
     "ido": [
-        N("In this problem cars park in a car park.", "First 5, then 3 more: we keep the 5 and count on the 3.",
+        N("In this problem cars park in a parking lot.", "First 5, then 3 more: we keep the 5 and count on the 3.",
           ["Touch the red: 5.", "Count on the yellow: 6, 7, 8.", "Now there are 8.", "5 + 3 = 8."],
           "Act it out: 5 toy cars, then 3 more.", "Real ten frame with red and yellow counters.",
           "Counting all 8 from 1. Response: “We know there are 5. Count on.”", say="“First 5. Then 3 more. Now 8.”",

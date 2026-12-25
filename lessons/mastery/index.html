@@ -21,11 +21,14 @@
   var q = new URLSearchParams(location.search), l = q.get('l') || '', key = q.has('key'), top_ = document.getElementById('top');
   var msg = function (t) { document.getElementById('pages').textContent = t; window.__report = { pages: 0 }; };
   if (!/^(pk|k|g[1-5])-[a-z0-9-]+$/.test(l)) return msg('Choose a lesson first.');
+  // a teacher who opens this address gets the same pages in the lesson player, where every problem has Feedback, Show me, Steps
+  // and its tools (Tim, 24 Dec). This plain page stays for printing (&print), for the answer key, and for the player itself.
+  if (!key && !q.has('print') && window.parent === window) return location.replace('../' + l + '/#mastery&sheet');
   var load = function (src, then) { var s = document.createElement('script'); s.src = src; s.onload = then; s.onerror = function () { msg('This lesson has no Mastery Practice yet.'); }; document.head.appendChild(s); };
   load('../' + l + '/mastery.js', function () { load('../player/mastery.js', function () {
     var M = window.AwsajMastery, p = M.pages(key); document.getElementById('pages').innerHTML = p.join('');
     document.title = 'Mastery Practice' + (key ? ' answer key' : '') + ' · ' + M.data.title;
-    top_.innerHTML = '<button class="p" type="button">Print or save as PDF</button><a class="' + (key ? '' : 'on') + '" href="?l=' + l + '">Student pages</a><a class="' + (key ? 'on' : '') + '" href="?l=' + l + '&amp;key">Answer key</a><a href="../' + l + '/">Open the lesson</a><small>' + (key ? 'For the teacher' : 'Print on both sides: the front is the chart, the back is on your own') + '</small>';
+    top_.innerHTML = '<button class="p" type="button">Print or save as PDF</button><a class="' + (key ? '' : 'on') + '" href="?l=' + l + '&amp;print">Student pages</a><a class="' + (key ? 'on' : '') + '" href="?l=' + l + '&amp;key">Answer key</a><a href="../' + l + '/#mastery&amp;sheet">Open with tools</a><small>' + (key ? 'For the teacher' : 'Print on both sides: the front is the chart, the back is on your own') + '</small>';
     top_.querySelector('button').onclick = function () { print(); };
     (document.fonts && document.fonts.ready || Promise.resolve()).then(function () { window.__report = { pages: p.length }; });
   }); });

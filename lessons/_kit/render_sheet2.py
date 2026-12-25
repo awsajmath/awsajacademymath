@@ -44,6 +44,7 @@ html, body { margin: 0; padding: 0; background: #fff; }
 .pfoot .pnslot { visibility: hidden; }
 .pbody { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
 .pfoot { flex: none; display: flex; justify-content: space-between; font: 7.5pt Andika, sans-serif; color: #777; padding-top: 1.5mm; }
+.page::after { content: "© 2027 Cultivating the Digital"; position: absolute; left: 0; right: 0; bottom: 3mm; text-align: center; font: 6pt Arial, "Liberation Sans", sans-serif; color: #666; pointer-events: none; }
 .blk { flex: none; }
 .fill .blk.grow { flex: 1 1 auto; }
 .blk.grow { display: flex; flex-direction: column; min-height: 0; }
@@ -454,10 +455,10 @@ def grid_digits(html):
 
 # multiplication and division worked out in a written method (column multiplication, short division, DMSB long division):
 # Grade 3 and up only (GRADE is set by build_html). Facts, ×/÷ by 10, 100 and 1,000 or multiples of them, and guided
-# strategy frames (3 or more blanks, "use it", partition, double and halve) are mental or already set out: no grid.
+# strategy frames (3 or more blanks, "use it", break apart, double and halve) are mental or already set out: no grid.
 GRADE = ''
 MD_RE = re.compile(r'(?<![\d,.$×÷/])(\$?\d[\d,]*(?:\.\d+)?)(?![\d¹²³⁴⁵⁶])\s*([×÷])\s*(\$?\d[\d,]*(?:\.\d+)?)(?![\d,.¹²³⁴⁵⁶]|\s*[×÷])')
-MENTAL_RE = re.compile(r'\b(?:use it|use this|use the facts?|partition|double|halve|halving|doubling|mental|estimate|without|do not|'
+MENTAL_RE = re.compile(r'\b(?:use it|use this|use the facts?|break apart|double|halve|halving|doubling|mental|estimate|without|do not|'
                        r'area model|array|counters?|one place at a time|split|factor pair|which|more or less|compare|efficient|how do you know)\b|[<>]|&lt;|&gt;', re.I)
 METHOD_RE = re.compile(r'\b(?:column method|column multiplication|short division|long division|DMSB|written method)\b', re.I)
 
@@ -1056,7 +1057,7 @@ def _paper_minh(html):
 
 def _cap_minh_cells(html):
     """_cap_minh, but a picture marked data-fullw (defs/_pic_size.focus_on_paper, g2-sheet-pictures 5 Dec) in a
-    full-width cell keeps its min-height up to 170 mm wide, so a ruler, line plot or pair of jugs the def asks to print
+    full-width cell keeps its min-height up to 170 mm wide, so a ruler, line plot or pair of pitchers the def asks to print
     large is not cut back to a half cell's width. Every other picture is capped as before."""
     if 'data-fullw' not in html: return _cap_minh(html)
     cuts = [m.start() for m in re.finditer(r'<div (?:data-q="[^"]*" )?class="(?:[a-z]+ )*cell\b', html)]
@@ -1083,8 +1084,8 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
     head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
-            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]} · Awsaj Academy</small></div>')
-    foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", ""), "Awsaj Academy") if x and x.strip())}</span>'
+            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]}</small></div>')
+    foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", "")) if x and x.strip())}</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))

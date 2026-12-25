@@ -44,7 +44,7 @@
     },
     {
      "id": "G2_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
+     "title": "Break apart numbers to 100",
      "week": "W01",
      "codes": [
       "2.NBT.A.1",
@@ -88,7 +88,7 @@
     },
     {
      "id": "G2_Partition_numbers_to_1000",
-     "title": "Partition numbers to 1,000",
+     "title": "Break apart numbers to 1,000",
      "week": "W02",
      "codes": [
       "2.NBT.A.1",
@@ -103,7 +103,7 @@
     },
     {
      "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-     "title": "Flexible partitioning of numbers to 1,000",
+     "title": "Break apart numbers to 1,000 in different ways",
      "week": "W02",
      "codes": [
       "2.NBT.A.3"
@@ -673,7 +673,7 @@
       "level": "WARN",
       "where": "DOMAIN.G2.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the exam samples the lessons"
+      "msg": "\"Break apart numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -685,13 +685,13 @@
       "level": "WARN",
       "where": "DOMAIN.G2.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 1,000\" (G2_Partition_numbers_to_1000, W02) has no item: the exam samples the lessons"
+      "msg": "\"Break apart numbers to 1,000\" (G2_Partition_numbers_to_1000, W02) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the exam samples the lessons"
+      "msg": "\"Break apart numbers to 1,000 in different ways\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",

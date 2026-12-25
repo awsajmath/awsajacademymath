@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 1/2 × 3/5?",
    "look_for": {
     "right": "5: 4/3 = 1 1/3 · 6: 6/3 = 2 · 7: 3/10",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is the perimeter?",
    "look_for": {
     "right": "1: 4 1/2 m (1 1/2 + 3/4 = 2 1/4 ; 2 1/4 × 2) · 2: 3 3/4",

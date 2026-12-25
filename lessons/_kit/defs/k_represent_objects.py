@@ -202,7 +202,7 @@ add_support(L, {
     "prereq": [
         S(["Build cube towers of 5, 6 and 7 in a row.", "Build the next tower: 1 more cube. Count: 8."], ["Draw the track 5, 6, 7, ___.", "Jump a finger on 1 box: 8."],
           "“After 7 comes 8. Each number is 1 more.”", [NT(5, 8, hide=[8], marker=7)]),
-        S(["Put 5 counters on a ten frame, top row.", "Touch each counter and count: 5."], ["Draw a ten frame. Draw 5 dots on the top row.", "Tick each dot as you count."],
+        S(["Put 5 counters on a ten frame, top row.", "Touch each counter and count: 5."], ["Draw a ten frame. Draw 5 dots on the top row.", "Check off each dot as you count."],
           "“A full top row is 5.”", [TFK(5)]),
         S(["Put out 4 counters, 1 at a time: 1, 2, 3, 4.", "Stop at 4."], ["Draw 1 circle for each number you say.", "Stop at 4. Count the circles."],
           "“1 circle for each number. The last number is 4.”", [CT(4), {"k": "dotcards", "n": 4, "layout": "line"}]),
@@ -223,7 +223,7 @@ add_support(L, {
     ],
     "youdo": [
         S(["Put 1 counter on each star.", "Slide them to the top row: 5."], ["Draw a line from each star to a box.", "Count the dots: 5."], "“5 stars, 5 counters: the top row.”", [OB("star", 5), TFK(5)]),
-        S(["Copy the frame with 3 counters.", "Touch each counter: 1, 2, 3."], ["Draw 3 dots in a row.", "Tick each dot as you count."], "“Count the counters, not the empty spaces.”", [TFK(3)]),
+        S(["Copy the frame with 3 counters.", "Touch each counter: 1, 2, 3."], ["Draw 3 dots in a row.", "Check off each dot as you count."], "“Count the counters, not the empty spaces.”", [TFK(3)]),
         S(["Make 6 and 4 on two ten frames.", "Count each frame."], ["Draw both frames.", "Ring the frame with a full top row and 1 more: 6."], "“5 and 1 more is 6.”", [TFK(6), TFK(4)]),
         S(["Put a counter on each dot: 6 and 3.", "Count on from 6: 7, 8, 9."], ["Draw the domino 6 | 3.", "Count on from 6: 7, 8, 9."], "“Start at 6. Count on 3 more: 9.”", [DOT(6, 3)]),
         S(["Put 1 counter on each of 8 balls.", "Move them to the frame: 5 on top, 3 below."], ["Draw a ten frame.", "Draw 5 dots on top and 3 below. Count: 8."], "“5 and 3 more is 8.”", [OB("ball", 8), TFK(8)]),
@@ -242,7 +242,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count stars.", steps=["Touch each star.", "Say one number for each star.", "Write the last number: 7."],
         point="The last number we say tells how many: 7.", ell="Frame: “There are 7 stars.”", tier2="Put a counter on each star as you count.",
         watch="Counting a star twice. Response: “Touch each star once.”", tools=[{"k": "objects", "kind": "star", "n": 7}],
-        support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Tick each dot as you count."], "“The last number tells how many.”",
+        support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Check off each dot as you count."], "“The last number tells how many.”",
                   [{"k": "objects", "kind": "star", "n": 7}, TFK(7)])),
     _gd(intro="In this box we count the corners of a square.", steps=["Put a finger on 1 corner.", "Go around the square. Count each corner.", "Write 4."],
         point="A square has 4 corners, where 2 sides meet.", ell="Frame: “A square has 4 corners.”", tier2="Hold a square block. Touch each corner.",

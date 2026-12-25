@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "How many parts does 2 : 3 have altogether?",
    "look_for": {
     "right": "5: a) 3/4 · 6: 2 : 5 · 7: 5",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What fraction is blue?",
    "look_for": {
     "right": "5; 2/5",

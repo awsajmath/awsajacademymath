@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer that matches.",
+   "say": "Check off each answer that matches.",
    "ask": "Where does the pen start?",
    "look_for": {
     "right": "5: stick · 6: no · 7: yes",

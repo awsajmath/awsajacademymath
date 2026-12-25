@@ -1,5 +1,5 @@
 """G4 · Add to a mixed number. WRM Y5 Autumn Block 4 (Fractions A) Step 12.
-Sources: the step's Guide D teaching guide, teaching slides (partition 1 1/3 = 1 + 1/3; 2 3/5 + 5; 4 1/7 + 4/7;
+Sources: the step's Guide D teaching guide, teaching slides (break apart 1 1/3 = 1 + 1/3; 2 3/5 + 5; 4 1/7 + 4/7;
 2 1/3 + 5/9; 5 3/10 + 1/5; 1 1/3 + 5/6 crossing a whole) and worksheet (part-whole, bars, Ahmed's error, missing numbers).
 Adding two mixed numbers is the next step. Pictures are our own: whole bars and a part bar for each mixed number."""
 from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2,
@@ -34,7 +34,7 @@ L = dict(
         vocab=[("mixed number", "a whole number and a fraction: 2 3/5"), ("whole", "1 full shape, bar or amount"),
                ("denominator", "the bottom number: the equal parts in 1 whole")],
         svg=stack(mixbars(M(2, 3, 5), unit=150), E(M(2, 3, 5), "=", "2", "+", (3, 5), fs=34)),
-        rule="Partition the mixed number: the whole and the fraction. Add the wholes. Add the fractions.",
+        rule="Break apart the mixed number: the whole and the fraction. Add the wholes. Add the fractions.",
         stem="I add the wholes: ___. I add the fractions: ___. The total is ___.",
     ),
     ido=[
@@ -71,18 +71,18 @@ markall(L)
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 12 · Add to a mixed number"
 L["guide_url"] = "https://drive.google.com/file/d/1ckNYCS4AP20SiQLmzv6LYwvR56Y6BdHz/view"
 L["guide"] = guide(
-    one="Partition the mixed number into its whole and its fraction, add the wholes, then add the fractions: “I add the whole numbers first, then add the fraction back on.”",
+    one="Break apart the mixed number into its whole and its fraction, add the wholes, then add the fractions: “I add the whole numbers first, then add the fraction back on.”",
     dnm="keep the parts apart: wholes with wholes, fractions with fractions. Keep the whole number (4 2/9 + 5/9 = 4 7/9, not 7/9). Make the denominators the same before adding fractions.",
     model="Fraction bars: one full bar for each whole, then a part bar for the fraction. Adding a whole adds full bars; adding a fraction adds parts.",
     avoid="Adding two mixed numbers (next lesson). Adding the denominators. Adding a whole number to the numerator.",
     strands=["multiply facts", "number patterns", "area by counting squares", "subtract 3-digit numbers"],
-    checks=["Partition: 2 1/3 = 2 + 1/3.", "Add the same denominator: 1/5 + 3/5.", "Equivalent fractions: 1/5 = 2/10."],
+    checks=["Break apart: 2 1/3 = 2 + 1/3.", "Add the same denominator: 1/5 + 3/5.", "Equivalent fractions: 1/5 = 2/10."],
     gate="if adding fractions with the same denominator is not secure, add 2 + 1/4, then 2 1/4 + 2/4 on bars first (instructional assistant pre-teach).",
     vocab=[("mixed number", "a whole number and a fraction: 2 3/5"), ("whole", "1 full shape, bar or amount"),
            ("denominator", "the bottom number: the equal parts in 1 whole")],
-    words=["“Partition the mixed number. What is the whole? What is the fraction?”", "“Add the whole numbers first. Then add the fraction.”",
+    words=["“Break apart the mixed number. What is the whole? What is the fraction?”", "“Add the whole numbers first. Then add the fraction.”",
            "“Are the denominators the same?”", "“Is the fraction part greater than 1?”"],
-    routine="Partition, add the wholes, add the fractions, recombine. Choral, partner, alone.",
+    routine="Break apart, add the wholes, add the fractions, recombine. Choral, partner, alone.",
     route=["2 3/5 + 5: add the wholes, keep 3/5.", "4 1/7 + 4/7: keep 4, add the sevenths.", "2 1/3 + 5/9: change 1/3 to 3/9, then add."],
     ido_watch=["<b>Adding 5 to the numerator</b> (2 8/5): “5 is wholes. Add it to the 2.”",
                "<b>Dropping the whole</b>: “Where did the 4 go?”"],
@@ -109,7 +109,7 @@ L["learn_guide"] = learn_guide(
 
 finish(L, {
     "prereq": [
-        n_gen("We partition 2 1/3.", "2 1/3 is 2 wholes and 1/3: 2 1/3 = 2 + 1/3.", ["Find the whole number: 2.", "Find the fraction: 1/3.", "Write 2."],
+        n_gen("We break apart 2 1/3.", "2 1/3 is 2 wholes and 1/3: 2 1/3 = 2 + 1/3.", ["Find the whole number: 2.", "Find the fraction: 1/3.", "Write 2."],
               "Frame: “The whole is ___. The fraction is ___.”", "Bars: 2 full bars and 1 third.", "Writing 21. Response: “The big number is the wholes.”",
               [tools_mx(2, 1, 3)], you=False, stuck="Gate: if this is not secure, build mixed numbers with strips first."),
         n_gen("We add fifths.", "Same denominator: 1 + 3 = 4, so 4/5.", ["Both are fifths.", "1 + 3 = 4.", "Write 4/5."],

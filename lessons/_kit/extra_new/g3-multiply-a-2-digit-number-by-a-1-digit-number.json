@@ -630,20 +630,20 @@
   {
    "for": "wedo-3",
    "k": 1,
-   "item": "dict(prompt=\"Pens cost QR 4 each. 67 pens are sold. How much money is that?\", work=fr(f\"QR {BOX}\"),\n             a=\"67 × 4: 7 × 4 = 28, 60 × 4 = 240, 28 + 240 = 268. QR 268.\",\n             notes=\"ASK: “Add or multiply? Why?” (67 groups of 4.) Partition: 7 × 4 = 28, 60 × 4 = 240. 268. Answer in riyals: QR 268.\")",
+   "item": "dict(prompt=\"Pens cost QR 4 each. 67 pens are sold. How much money is that?\", work=fr(f\"QR {BOX}\"),\n             a=\"67 × 4: 7 × 4 = 28, 60 × 4 = 240, 28 + 240 = 268. QR 268.\",\n             notes=\"ASK: “Add or multiply? Why?” (67 groups of 4.) Break apart: 7 × 4 = 28, 60 × 4 = 240. 268. Answer in riyals: QR 268.\")",
    "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;67&quot;, &quot;b&quot;: &quot;4&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;67&quot;, &quot;b&quot;: &quot;4&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 4, &quot;b&quot;: 67, &quot;split&quot;: &quot;place&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find the money for 67 pens.</p><h4>Teaching point</h4><p>67 pens at QR 4 is 67 groups of 4: 28 + 240 = 268.</p><h4>How to do it</h4><ol><li>Choose multiply: 67 × 4.</li><li>7 × 4 = 28.</li><li>60 × 4 = 240.</li><li>QR 268.</li></ol><h4>ELL access</h4><p>Students say: “67 pens of QR 4 / is *67 groups* of 4. | 7 × 4 = [28]. / 60 × 4 = [240]. / [28] + [240] = QR [268].”</p><h4>Tier 2-3 access</h4><p>Smaller: 7 pens first (7 × 4 = 28). Then 67 pens.</p><h4>Watch for</h4><p>Adding 67 + 4. Response: “67 groups of 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;67&quot;, &quot;b&quot;: &quot;4&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 67 with 6 ten counters and 7 one counters.</li><li>Count the ones 4 times.</li><li>Count the tens 4 times.</li><li>Add the parts.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 4 equal parts of 67.</li><li>Find 7 × 4 and 60 × 4.</li><li>Add the parts.</li></ol><h5>Teacher words</h5><p>“67 pens at QR 4 each is 67 groups of 4. Multiply.”</p><h5>More ideas</h5><p>Count in 4s for 7 pens first: 28.</p></details>",
    "steps": {
     "goal": "We find: how much money 67 pens at QR 4 make.",
     "steps": [
      "The story is 67 × 4.",
-     "Partition 67: 60 + 7.",
+     "Break apart 67: 60 + 7.",
      "7 × 4 = 28. 60 × 4 = 240.",
      "28 + 240 = 268.",
      "So the pens make QR 268."
     ],
     "why": "Multiplying each part by 4 and adding gives the same as multiplying all of 67.",
     "say": [
-     "Partition 67: 60 + 7.",
+     "Break apart 67: 60 + 7.",
      "Multiply each part by 4.",
      "Add the parts: 268."
     ],

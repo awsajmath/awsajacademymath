@@ -1,9 +1,9 @@
-"""Shared helpers for year batch yb63 (G4 W31: calculate with timetables, count through zero in 1s, compare and order
+"""Shared helpers for year batch yb63 (G4 W31: calculate with schedules, count through zero in 1s, compare and order
 negative numbers; G5 W31: use ratio language, introduction to the ratio symbol, ratio and fractions, square and cube
 numbers; K W32: count in 5s, recognise equal groups, sort 3-D shapes). Not a lesson (the leading underscore keeps it
 from auto-loading).
 Re-exports the yb58 / yb48 note and sheet helpers and adds big, plain pictures: number lines through zero (the true
-minus sign), thermometers in degrees Celsius, bus timetables, time lines with jumps to the next o'clock, square dot
+minus sign), thermometers in degrees Celsius, bus schedules, time lines with jumps to the next o'clock, square dot
 arrays, cubes built from small cubes, two-color counter rows with rings around each "for every" group, ratio bars,
 and hands of 5 fingers. Every picture uses svg._svg (width, height, viewBox)."""
 import svg
@@ -160,9 +160,9 @@ def cards(vals, w=92, h=70, gap=18, fs=32):
     return nc(svg._svg(len(vals) * (w + gap) - gap + 8, h + 8, b))
 
 
-# ---------------------------------------------------------------- timetables and time lines (G4)
+# ---------------------------------------------------------------- schedules and time lines (G4)
 def ttable(head, rows, cw0=185, cw=132, rh=58, fs=34, hfill="#dcebfa"):
-    """a timetable: head = ["", "Bus 1", "Bus 2"], rows = [["School", "08:10", "08:40"], ...]. '' = the bus does
+    """a schedule: head = ["", "Bus 1", "Bus 2"], rows = [["School", "08:10", "08:40"], ...]. '' = the bus does
     not stop there (a gray cell); '?' = a red ? to find."""
     nc_ = len(head)
     widths = [cw0] + [cw] * (nc_ - 1)

@@ -2,7 +2,7 @@
 
 The base module (cpv.py) picks a skill from words in the title, so most Grade 4 lessons got a question from another
 lesson: "Compare and order negative numbers" and "Count through zero" asked "9 less than 7", the basic-facts lesson
-(90 x 50, 300 / 30) asked 56 x 1,000, "Place value: 10 times and one tenth" asked 9 x 10, "Partition numbers to
+(90 x 50, 300 / 30) asked 56 x 1,000, "Place value: 10 times and one tenth" asked 9 x 10, "Break apart numbers to
 1,000,000" used 4-digit numbers, and "Round to the nearest 10, 100 or 1,000" asked for the nearest 10,000. Every
 lesson here has its own skill, at the lesson's own size of numbers (its exit ticket):
 
@@ -13,9 +13,9 @@ lesson here has its own skill, at the lesson's own size of numbers (its exit tic
   negread    read a negative temperature; which is colder; count back past 0
   mul10fact  multiples of 10 from a basic fact: 70 x 60, 3 x 400, 2,400 / 60
   tentimes   10 times and one tenth of a value; how many tens or hundreds are in a number
-  numbers4   the value of a digit; partition; write the number from a place value chart
+  numbers4   the value of a digit; break apart; write the number from a place value chart
   readwrite  the number for the words (circle it); expanded form to standard form
-  partition4 a missing part of a partition; parts to standard form
+  partition4 a missing part of a way to break apart; parts to standard form
   numline4   the number at the arrow, or what each interval is worth
   round4     round to the lesson's places (10, 100, 1,000 ... 100,000)
   roman4     Roman numerals to 1,000 (Support: to 100 with a key)
@@ -41,9 +41,9 @@ SKILLS = {
     'negread': 'read a negative temperature; which is colder; count back past 0',
     'mul10fact': 'multiply and divide multiples of 10 from a basic fact',
     'tentimes': '10 times, 100 times and one tenth of a number; how many tens in a number',
-    'numbers4': 'the value of a digit; partition; write the number from a place value chart',
+    'numbers4': 'the value of a digit; break apart; write the number from a place value chart',
     'readwrite': 'the number for the words; expanded form to standard form',
-    'partition4': 'a missing part of a partition; parts to standard form',
+    'partition4': 'a missing part of a way to break apart; parts to standard form',
     'numline4': 'the number at the arrow, or what each interval is worth',
     'round4': 'round to the nearest 10, 100, 1,000, 10,000 or 100,000',
     'roman4': 'Roman numerals to 1,000',

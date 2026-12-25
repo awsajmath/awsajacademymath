@@ -327,11 +327,11 @@
    "list": true
   },
   "pre-0": {
-   "intro": "Count the faces of a cuboid.",
+   "intro": "Count the faces of a rectangular prism.",
    "steps": [
     "Touch each face once.",
     "Count: top, bottom, front, back, left, right.",
-    "A cuboid has 6 faces."
+    "A rectangular prism has 6 faces."
    ],
    "from": "written"
   },
@@ -2528,7 +2528,7 @@
    "from": "written"
   },
   "pre-1": {
-   "intro": "In this problem we partition 537.",
+   "intro": "In this problem we break apart 537.",
    "steps": [
     "537 is 500 + 30 + 7.",
     "Exchange 1 hundred for 10 tens: 400 + 130 + 7.",
@@ -3016,7 +3016,7 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we partition a fraction to jump to the next whole.",
+   "intro": "In this problem we break apart a fraction to jump to the next whole.",
    "list": true
   },
   "wedo-3": {
@@ -3557,7 +3557,7 @@
    "from": "written"
   },
   "pre-2": {
-   "intro": "In this problem we partition 73.",
+   "intro": "In this problem we break apart 73.",
    "steps": [
     "73 = 60 + 13.",
     "Check: 60 + 13 = 73.",
@@ -3791,7 +3791,7 @@
  },
  "g3-flexibly-partition-decimals": {
   "exit-0": {
-   "intro": "Partition 0.62 in 2 ways.",
+   "intro": "Break apart 0.62 in 2 ways.",
    "steps": [
     "0.62 is 6 tenths and 2 hundredths.",
     "One way: 0.6 + 0.02 = 0.62.",
@@ -3801,7 +3801,7 @@
    "from": "written"
   },
   "pre-0": {
-   "intro": "We partition 68.",
+   "intro": "We break apart 68.",
    "steps": [
     "68 is 6 tens and 8 ones.",
     "6 tens is 60.",
@@ -3959,7 +3959,7 @@
    "from": "written"
   },
   "pre-1": {
-   "intro": "In this problem we partition 34.",
+   "intro": "In this problem we break apart 34.",
    "steps": [
     "The first digit tells the tens: 3.",
     "The second digit tells the ones: 4.",
@@ -5125,7 +5125,7 @@
  },
  "g4-decimals-up-to-2-decimal-places": {
   "wedo-0": {
-   "intro": "In this problem we partition 0.83.",
+   "intro": "In this problem we break apart 0.83.",
    "steps": [
     "Count the tenths counters: 8. They are 80 hundredths.",
     "Count the hundredths counters: 3.",
@@ -5135,7 +5135,7 @@
    "from": "written"
   },
   "wedo-1": {
-   "intro": "In this problem we partition 0.83 another way.",
+   "intro": "In this problem we break apart 0.83 another way.",
    "steps": [
     "Start with 8 tenths and 3 hundredths.",
     "Change 1 tenth into 10 hundredths.",
@@ -5312,12 +5312,12 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we find how many minibuses are needed.",
+   "intro": "In this problem we find how many vans are needed.",
    "steps": [
     "6 students are left.",
-    "They need 1 more minibus.",
+    "They need 1 more van.",
     "254 ÷ 8 = 31 r 6.",
-    "32 minibuses are needed."
+    "32 vans are needed."
    ],
    "from": "Students say"
   },
@@ -6269,7 +6269,7 @@
    "from": "written"
   },
   "pre-2": {
-   "intro": "In this problem we partition 8,030.",
+   "intro": "In this problem we break apart 8,030.",
    "steps": [
     "8,030 has 8 thousands, 0 hundreds, 3 tens, 0 ones.",
     "8 thousands is 8,000. 3 tens is 30.",
@@ -7242,7 +7242,7 @@
    "from": "written"
   },
   "wedo-1": {
-   "intro": "In this problem we partition 0.137 another way.",
+   "intro": "In this problem we break apart 0.137 another way.",
    "steps": [
     "0.137 is 1 tenth, 3 hundredths and 7 thousandths.",
     "Change 1 hundredth into 10 thousandths.",
@@ -7274,7 +7274,7 @@
  },
  "g4-thousandths-as-fractions": {
   "exit-0": {
-   "intro": "In this problem we partition 243 thousandths.",
+   "intro": "In this problem we break apart 243 thousandths.",
    "steps": [
     "243 thousandths = 0.243.",
     "The tenths digit is 2, the hundredths digit is 4, the thousandths digit is 3.",
@@ -7424,7 +7424,7 @@
    "intro": "In this problem we find the output.",
    "steps": [
     "The input is 50. The rule is × 2.",
-    "Run forwards: 50 × 2 = 100.",
+    "Run forward: 50 × 2 = 100.",
     "The output is 100."
    ],
    "from": "written"
@@ -7433,7 +7433,7 @@
    "intro": "In this problem we find the input.",
    "steps": [
     "The output is 45. The rule is + 9.",
-    "Run backwards with the inverse: − 9.",
+    "Run backward with the inverse: − 9.",
     "45 − 9 = 36.",
     "The input is 36."
    ],
@@ -7460,7 +7460,7 @@
    "from": "Students say"
   },
   "ido-2": {
-   "intro": "In this problem we find the input. We work backwards.",
+   "intro": "In this problem we find the input. We work backward.",
    "steps": [
     "To find the input, I do the inverse.",
     "Add undoes subtract.",
@@ -7549,7 +7549,7 @@
   "exit-0": {
    "intro": "In this problem we find the output.",
    "steps": [
-    "Run forwards in order. Input 3.",
+    "Run forward in order. Input 3.",
     "Step 1: 3 × 5 = 15.",
     "Step 2: 15 + 4 = 19.",
     "So the output is 19."
@@ -7559,7 +7559,7 @@
   "exit-1": {
    "intro": "In this problem we find the input.",
    "steps": [
-    "Run backwards from the output 51.",
+    "Run backward from the output 51.",
     "Undo − 4 first: 51 + 4 = 55.",
     "Then undo × 5: 55 ÷ 5 = 11.",
     "The input is 11."
@@ -8827,10 +8827,10 @@
   "exit-0": {
    "intro": "In this problem we add 57 + 35 and say our strategy.",
    "steps": [
-    "Partition 35 into 30 and 5.",
+    "Break apart 35 into 30 and 5.",
     "57 + 30 = 87.",
     "87 + 5 = 92.",
-    "57 + 35 = 92. I used partitioning."
+    "57 + 35 = 92. I used breaking apart."
    ],
    "from": "written"
   },
@@ -8915,7 +8915,7 @@
    "from": "written"
   },
   "youdo-0": {
-   "intro": "In this problem we partition to add 25 + 48.",
+   "intro": "In this problem we break apart to add 25 + 48.",
    "list": true,
    "so": "So 20 + 40 = 60, 5 + 8 = 13, and 25 + 48 = 73."
   },

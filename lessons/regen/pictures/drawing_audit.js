@@ -310,7 +310,7 @@ function pageCheck(batch) {
         const ax = +arrow.el.getAttribute('x1'), a0 = labs[0], a1 = labs[labs.length - 1];
         const v = a0.v + (ax - a0.x) / (a1.x - a0.x) * (a1.v - a0.v);
         if (Math.abs(v - num(ans)) > 1e-6 * Math.max(1, Math.abs(v))) add('count', 'the arrow is at ' + v + ', the answer is ' + ans);
-        if (!ticks.some((x) => Math.abs(x - ax) < 0.01)) add('count', 'the arrow is not on a tick');
+        if (!ticks.some((x) => Math.abs(x - ax) < 0.01)) add('count', 'the arrow is not on a tick mark');
       }
     } else if (/hops/.test(label)) {
       const d = big().filter((t) => /^\d$/.test(t.textContent)).sort((a, b) => a.getBBox().x - b.getBBox().x).map((t) => t.textContent).join('');

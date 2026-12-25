@@ -7,13 +7,13 @@ Each lesson gets a skill that matches what its page teaches (lessons/_kit/defs/g
              eighths, G5: quarters, eighths, liters and kilograms): how many at a length, how many longer than, the most
              common length, longest minus shortest, the total of one column
   barcmp     Comparison, sum and difference (3.MD.B.3): a bar chart: how many more, how many fewer, two together, in all
-  charts     Interpret charts (3.MD.B.3): a scaled pictogram or bar chart (bank/stats.py readpicto and readbar at G3)
+  charts     Interpret charts (3.MD.B.3): a scaled picture graph or bar chart (bank/stats.py readpicto and readbar at G3)
   drawline   Draw line graphs: the missing number on the scale, the best scale for the data, circle the right point
   readline   Interpret line graphs: read a value, when was it, how much warmer / how much it grew, when was it hottest
 Support: smaller numbers, fewer points, every scale line labeled, 2 options where there is a choice.
 
 Line graphs are drawn so their labels print at 3.5 mm or more (stats_grade_g3_draw.py, min_h_mm 40). solve() reads the
-drawing back (points against the printed scale, X marks over the printed tick labels, bars against the scale) and works
+drawing back (points against the printed scale, X marks over the printed check labels, bars against the scale) and works
 the answer out again.
 """
 from fractions import Fraction as Fr
@@ -29,7 +29,7 @@ G = I.G_ORDER
 SKILLS = {
     'fracplot': 'a line plot of lengths in halves, quarters or eighths: how many, the most, longest minus shortest, a total',
     'barcmp': 'a bar chart: how many more, how many fewer, two together, how many in all',
-    'charts': 'read a scaled pictogram or bar chart (key or scale of 2, 5, 10)',
+    'charts': 'read a scaled picture graph or bar chart (key or scale of 2, 5, 10)',
     'drawline': 'drawing a line graph: the missing scale number, the best scale, circle the right point',
     'readline': 'read a line graph: a value, when, how much warmer or how much it grew, the hottest',
     'drawscaled': 'draw a scaled picture graph or bar graph (key or scale of 2, 5, 10): the row of circles, how many circles, the scale',
@@ -514,9 +514,9 @@ def barcmp(grade, level, rng, kinds=None):
               tier2='Lay a ruler across from the top of each bar to the scale. Write the number on the bar.')
 
 
-# ---------------------------------------------------------------- interpret charts: pictograms and bar charts
+# ---------------------------------------------------------------- interpret charts: picture graphs and bar charts
 def charts(grade, level, rng):
-    """a pictogram (the base skill) or a bar chart read off its scale (drawn as barcmp draws it, a little shorter)."""
+    """a picture graph (the base skill) or a bar chart read off its scale (drawn as barcmp draws it, a little shorter)."""
     if rng.random() < .5: return base.readpicto(grade, level, rng)
     return barcmp(grade, level, rng, kinds=['read', 'read', 'more'] if level == 'Support' else ['read', 'more', 'total'])
 

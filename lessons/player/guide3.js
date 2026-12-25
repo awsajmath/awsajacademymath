@@ -154,7 +154,7 @@
       if (cs.length === ps.length && cs[k]) out.ans = [...cs[k].querySelectorAll('.aval')].map(a => txt(a).replace(/^=\s*/, '')).join(' · '); }
     return out;
   }
-  const TASK_RE = /^(circle|count|find|write|draw|complete|read|trace|match|colou?r|show|make|order|compare|fill|label|measure|sort|shade|tick|point|tap|use|work|solve|add|subtract|share|put|choose|mark|split|estimate|partition|round|calculate|double|halve|take|build|look|name|say|tell|move|cross|join|group|check|fold|cut|roll|spin|hold|place|give)\b/i;
+  const TASK_RE = /^(circle|count|find|write|draw|complete|read|trace|match|colou?r|show|make|order|compare|fill|label|measure|sort|shade|tick|point|tap|use|work|solve|add|subtract|share|put|choose|mark|split|estimate|(?:partition|break (?:it |them )?apart)|round|calculate|double|halve|take|build|look|name|say|tell|move|cross|join|group|check|fold|cut|roll|spin|hold|place|give)\b/i;
   function correctWhen(host) {
     for (const n of host.querySelectorAll('.gnopencil[data-np]')) { try { const o = JSON.parse(n.dataset.np); if (o && o.correct_when) return String(o.correct_when); } catch (e) { } }
     const cw = host.querySelector('.np-cw'); return cw ? txt(cw).replace(/^Correct when:\s*/i, '') : '';
@@ -196,7 +196,7 @@
   }
 
   /* ---------- the three lines ---------- */
-  const CHECKING = /^(mark your (own )?work|check your answers|check each box|let.s check (our|your|each)|tick each answer you got)/i;
+  const CHECKING = /^(mark your (own )?work|check your answers|check each box|let.s check (our|your|each)|(?:tick|check(?: off)?) each answer you got)/i;
   const NO_FILL = /^(guesses without looking at the picture|answers without counting or checking|skips a step: read, circle, draw, write, solve)\.?$/i, ASK_FILL = /^what (is (the|your) answer( to problem \d+)?|do (you|we) do first)\?$/i;
   const answersSlide = sl => /\banswers\b/i.test(txt(sl.querySelector('.bar > span, .bar, h1, h2'))) || !!sl.querySelector('.acell, .ylist .a');
   function lines(h, made) {           // made: the lines made from the lesson's data only (no guide3 file), for the coverage counts
@@ -866,7 +866,7 @@
       const names = gs.map(g => GROUPS.find(G => G[0] === g)[1]);
       let gh = `<div class="g3grp">Your groups: <b>${esc(names.join(' · '))}</b> <button type="button" class="g3chg" aria-expanded="${groupPick}">(change)</button></div>`;
       if (groupPick) gh += '<div class="g3gpick" role="group" aria-label="Your groups">' + GROUPS.map(G => `<label class="g3mi"><input type="checkbox" data-grp="${G[0]}"${gs.includes(G[0]) ? ' checked' : ''}><span><b>${G[2]}</b></span></label>`).join('') +
-        '<p class="g3gh">None ticked shows both. Saved on this device.</p><button type="button" class="g3mdone">Done</button>' +
+        '<p class="g3gh">None checked shows both. Saved on this device.</p><button type="button" class="g3mdone">Done</button>' +
         '<a class="g3setup" href="../../index.html#setup">Class setup</a></div>';
       up.innerHTML = gh;
     }

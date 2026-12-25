@@ -233,7 +233,7 @@ _sup(L, {
         S(["Build 0.299 and 0.312 with counters, one under the other.", "Count the tenths counters: 2 and 3."],
           ["Write both in a chart. Ring the tenths."], "“3 tenths are more than 2 tenths.”", [PV("0.299"), PV("0.312")]),
         S(["Tape a number line 3.620 to 3.640 on the floor.", "Stand on each letter. Who is furthest right?"],
-          ["Read each point: count the ticks in thousandths from 3.62."], "“Further right is greater.”",
+          ["Read each point: count the tick marks in thousandths from 3.62."], "“Further right is greater.”",
           [NLd(3.62, 3.64, 0.001, [3.624, 3.628, 3.631, 3.639])], ptools=[NLd(3.62, 3.64, 0.001, [3.624, 3.628, 3.631, 3.639])]),
     ],
     "youdo": [
@@ -280,7 +280,7 @@ L["warm4_guides"] = [
         tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}],
         support=dict(concrete=["Share 18 counters into 3 cups.", "Count 1 cup."], visual=["Draw a bar of 18 in 3 equal parts."],
                      say="“3 equal parts of 18 are 6 each.”", tools=[{"k": "equalgroups", "groups": 3, "each": 6, "total": 18}])),
-    _gd(intro="In this box we multiply 46 × 3.", steps=["Partition 46: 40 and 6.", "40 × 3 = 120. 6 × 3 = 18.", "120 + 18 = 138."],
+    _gd(intro="In this box we multiply 46 × 3.", steps=["Break apart 46: 40 and 6.", "40 × 3 = 120. 6 × 3 = 18.", "120 + 18 = 138."],
         point="We multiply each part of 46 by 3, then add the parts.", ell="Frame: “46 × 3 = ___.”",
         tier2="Build 3 groups of 46 with base 10 blocks.", watch="Writing 128 (forgot to exchange). Response: “18 ones: exchange 10 ones.”",
         tools=[{"k": "column", "op": "x", "a": 46, "b": 3}],

@@ -127,8 +127,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide (Guide D format), 4.NF.B.3.b ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.NF.B.3.b"
+# ---------- Our custom guide (Guide D format), 4.NF.B.3.b ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 4.NF.B.3.b"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A fraction can be broken into smaller fractions with the same denominator in more than one way, and each way is written as an addition: “3/8 is the same as 1/8 + 2/8.”</p>

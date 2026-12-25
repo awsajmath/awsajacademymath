@@ -108,7 +108,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Base 10 set out in a Tens / Ones chart.</p>
 <h4>Avoid</h4><p>The column method with carrying, and any example where the ones make 10 or more. That is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Spaced review: addition facts, tens and ones (last week), compare numbers (last month), subtraction facts (last term).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Partition: 42 is 4 tens and 2 ones.</li><li>Add tens: 3 tens + 4 tens = 7 tens.</li><li>Add a multiple of 10: 42 + 30 = 72.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Break apart: 42 is 4 tens and 2 ones.</li><li>Add tens: 3 tens + 4 tens = 7 tens.</li><li>Add a multiple of 10: 42 + 30 = 72.</li></ul>
 <div class="dnm"><b>Gate:</b> if adding tens to tens (3 tens + 4 tens, 30 + 40) is shaky, stop and run the instructional assistant pre-teach first: make 42, then add 3 tens to get 72.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = a rod worth ten</li><li><b>ones</b> = single cubes</li><li><b>altogether</b> = the total</li></ul>
 <h4>Teacher words</h4><ul><li>“Add the ones to the ones. How many ones altogether?”</li><li>“Now add the tens to the tens. How many tens?”</li><li>“So how many tens and how many ones? What is the whole?”</li><li>“Does the order matter? Which number will you start with?”</li></ul>
@@ -131,7 +131,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     ell="Point to the key words: tens, ones, greater.",
     tier2="Read every box aloud. Help: make 10 for 8 + 7 (8 + 2 + 5); count back to 10 for 16 − 9 (16 − 6 − 3); count the rods in tens; compare the tens digits first.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Partition a 2-digit number into tens and ones.", say="“42 is how many tens and ones?”",
+    _gd(point="Break apart a 2-digit number into tens and ones.", say="“42 is how many tens and ones?”",
         ell="Hold up a rod (“ten”) and a cube (“one”). Frame: “42 is ___ tens and ___ ones.”",
         tier2="Make 42 with 4 rods and 2 cubes.",
         watch="Writing 2 tens 4 ones. Response: “Count the rods first. How many tens?”"),

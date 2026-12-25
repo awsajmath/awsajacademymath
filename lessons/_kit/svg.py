@@ -388,7 +388,7 @@ def lift_numbers(body):
 
 
 def clock_numbers(cx, cy, r, tick, fs=None):
-    """the numbers 1 to 12 just inside the hour ticks, sized to the face so they never crowd, drawn over the hands
+    """the numbers 1 to 12 just inside the hour tick marks, sized to the face so they never crowd, drawn over the hands
     with a white edge so a hand never hides a number (shared by the clock helpers)."""
     fs = fs or r * 0.24
     rn = r - tick - fs * 0.72 - 2
@@ -462,7 +462,7 @@ def dot_array(rows, cols, r=11, gap=30, color="#2f6fd1"):
 def arc_head(cx, cy, x2, y2, col, L=13, W=7):
     """Arrowhead for a quadratic jump arc 'M x1 y1 Q cx cy x2 y2': the tip sits exactly on the end point (x2, y2) and
     the head points along the curve's own direction there (from the control point to the end), so it lines up with
-    the arc and lands on the tick. Returns an SVG polygon."""
+    the arc and lands on the tick mark. Returns an SVG polygon."""
     import math
     dx, dy = x2 - cx, y2 - cy
     d = math.hypot(dx, dy) or 1

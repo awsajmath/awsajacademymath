@@ -31,7 +31,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'<div class="vis">{bm("?", [40, 25], W=220, h=40)}</div><p class="big">? = {SBOX}</p>', a="65", slide="The parts are 40 and 25. What is the whole?"),
-        dict(q=f'“How many are left?”<p class="frame">{pick("add", "subtract")}</p>', a="subtract", slide="How many are left? Add or subtract?"),
+        dict(q=f'10 birds are in a tree. 4 fly away. How many are left? Circle.<p class="frame">{pick("add", "subtract")}</p>', a="subtract", slide="10 birds are in a tree. 4 fly away. How many are left? Add or subtract?"),
         dict(q=f'<p class="big">70 − 30 = {SBOX}</p>', a="40", slide="70 − 30 = ___"),
     ],
     intro=dict(
@@ -93,7 +93,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.OA.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.OA.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Split a two-step story into Step 1 and Step 2, name the operation for each, and use the Step 1 answer in Step 2: “First I ___ because ___. Then I ___ because ___.”</p>
@@ -220,9 +220,9 @@ for p, g in zip(L["youdo"], [
         reveals="Plans two steps with a different first step."),
     _gd(point="Work back: undo each step.",
         steps="1. Undo “20 fly away”: + 20. 2. Undo “16 come”: − 16.",
-        tell="“Go backwards: do the opposite.”",
+        tell="“Go backward: do the opposite.”",
         ell="Teach “at first” and “work back”.",
-        tier2="Act it out backwards with counters.",
+        tier2="Act it out backward with counters.",
         watch="Doing 41 + 16 − 20. Response: “Undo the last step first.”",
         reveals="Uses inverse operations to find the start."),
 ]): p["guide"] = g
@@ -346,7 +346,7 @@ upgrade(L, {
              tier2="Base 10: exchange a ten for 62 − 25.", watch="Circling False without working. Response: “Show both steps on the grid first.”",
              tools=[COL(62, 25, "-"), COL(37, 14, "+")]),
         dict(intro="In this problem we find the empty seats.", tools=[PW(90, [38, 27, "?"], "seats"), COL(38, 27, "+")]),
-        dict(intro="In this problem we work back and explain.", tell="“Go backwards. Undo the last step first. Then say why.”",
+        dict(intro="In this problem we work back and explain.", tell="“Go backward. Undo the last step first. Then say why.”",
              ell="Frame: “I add 20 because ___. I subtract 16 because ___.”",
              tools=[{"k": "numberline", "from": 40, "to": 65, "step": 1, "labels": "ends", "open": True, "jumps": [[41, 61, "+20"], [61, 45, "−16"]]}]),
     ],
@@ -443,7 +443,7 @@ _add_support(L, {
         _two(62, "-", 25, "+", 14, "people"),
         _S(["Make 38 and 27 with base 10: 65 people.", "Make 90 seats with 9 rods.", "Take 65 away: 25 empty."], ["Bar of 90 cut into 38, 27 and ?.", "38 + 27 = 65. 90 − 65 = 25."], "“All the people first. Then the empty seats.”",
            [PW(90, [38, 27, "?"], "seats"), COL(38, 27, "+")]),
-        _S(["Put 41 counters on a roof picture.", "Bring back the 20 that flew away: 61.", "Send away the 16 that came: 45."], ["Number line from 41: jump +20 to 61, then −16 to 45."], "“Go backwards. Do the opposite.”",
+        _S(["Put 41 counters on a roof picture.", "Bring back the 20 that flew away: 61.", "Send away the 16 that came: 45."], ["Number line from 41: jump +20 to 61, then −16 to 45."], "“Go backward. Do the opposite.”",
            [{"k": "numberline", "from": 40, "to": 65, "step": 1, "labels": "ends", "open": True, "jumps": [[41, 61, "+20"], [61, 45, "−16"]]}]),
     ],
     "exit": [_two(46, "-", 18, "+", 25, "books"), _cmp("Sara", 34, "Amy", 15, "beads")],
@@ -477,7 +477,7 @@ set_best(L, {
     ],
     "prereq": [
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}, {"k": "barbuilder", "story": "The parts are 40 and 25. What is the whole?", "target": {"mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, {"k": "barbuilder", "story": "How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, {"k": "barbuilder", "story": "10 birds are in a tree. 4 fly away. How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}],
         [{"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}, {"k": "pvchart", "digits": 70}],
     ],
     "ido": [
@@ -513,7 +513,7 @@ set_support_tools(L, {
     ],
     "prereq": [
         ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}, [{"k": "barbuilder", "story": "The parts are 40 and 25. What is the whole?", "target": {"mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}]),
-        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, [{"k": "barbuilder", "story": "How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}]),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, [{"k": "barbuilder", "story": "10 birds are in a tree. 4 fly away. How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}]),
         ({"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}, {"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}),
     ],
     "ido": [

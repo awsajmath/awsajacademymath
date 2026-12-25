@@ -43,10 +43,10 @@
   {
    "id": "G3_12_times_table_and_division_facts-exit-2",
    "n": 2,
-   "prompt": "Find 11 × 12. Partition 12 into 10 and 2.",
+   "prompt": "Find 11 × 12. Break apart 12 into 10 and 2.",
    "kind": "text",
    "answer_line": "11 × 10 + 11 × 2\n= ___ + ___ = ___",
-   "read_aloud": "Say: \"Find 11 × 12. Partition 12 into 10 and 2.\"",
+   "read_aloud": "Say: \"Find 11 × 12. Break apart 12 into 10 and 2.\"",
    "ccss": "3.OA.B.6, 3.OA.C.7",
    "source_lesson": {
     "title": "12 times-table and division facts",
@@ -57,7 +57,7 @@
    "answer_full": "110 + 22 = 132",
    "work": "<p class=\"frame\">11 × 10 + 11 × 2</p><p class=\"frame\">= <span class=\"box\"></span> + <span class=\"box\"></span> = <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we partition 11 × 12.",
+    "introduce": "In this problem we break apart 11 × 12.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
    }

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is the rule for squares and circles?",
    "look_for": {
     "right": "5: 34 · 6: × 2 · 7: 24 cm²",
@@ -210,7 +210,7 @@
   },
   {
    "n": 24,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is c when h = 5?",
    "look_for": {
     "right": "1: 2k + 3 · 2: 45; 48",

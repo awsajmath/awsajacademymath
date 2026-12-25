@@ -4,7 +4,7 @@
   "statistics-data",
   "measurement"
  ],
- "about": "Coverage rules for the chart types (lessons/regen/strands/charts.js): problems that READ a bar chart, a block diagram, a pictogram or tally marks. An add-on rules file: coverage_strands.load_rules puts these rules first in each strand named in addon_for. Every rule reads the words (anchored on the whole row) and, but for tally marks alone, the picture's own text (pic): a bar chart's scale, a pictogram's key, a tally chart's heading. Tiny, True or False and two-question problems are left out. Params: charts_params.py (the lesson's own chart). G5 double bar charts (_yb56.dbar: two series and a key) read as chart_bar with S.f 'd'; round 3 adds its most, difference of g, use both grades, Mo's claim and draw the bars (teacher-checked).",
+ "about": "Coverage rules for the chart types (lessons/regen/strands/charts.js): problems that READ a bar chart, a block diagram, a picture graph or tally marks. An add-on rules file: coverage_strands.load_rules puts these rules first in each strand named in addon_for. Every rule reads the words (anchored on the whole row) and, but for tally marks alone, the picture's own text (pic): a bar chart's scale, a picture graph's key, a tally chart's heading. Tiny, True or False and two-question problems are left out. Params: charts_params.py (the lesson's own chart). G5 double bar charts (_yb56.dbar: two series and a key) read as chart_bar with S.f 'd'; round 3 adds its most, difference of g, use both grades, Mo's claim and draw the bars (teacher-checked).",
  "rules": [
   {
    "type": "chart_bar",

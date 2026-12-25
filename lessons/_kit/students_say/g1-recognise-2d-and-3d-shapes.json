@@ -21,10 +21,10 @@
   "4f911f9607": "A cube is [solid]. / Solid is 3D. | It is [true].",
   "17ce3e8c53": "Flat is *2D*. / Solid is *3D*. | 2D: [A], [C]. / 3D: [B], [D].",
   "972fd6a684": "Solid is *3D*. | [B], [the cylinder], / is 3D.",
-  "92b9fb2e83": "*3D* shapes: / cube, cuboid, pyramid. | Cuboid is [C]. / Cube is [A]. / Pyramid is [B].",
+  "92b9fb2e83": "*3D* shapes: / cube, rectangular prism, pyramid. | Rectangular prism is [C]. / Cube is [A]. / Pyramid is [B].",
   "a42892e1e8": "Flat is *2D*. / Solid is *3D*. | 2D: [B], [D], [F]. / 3D: [A], [C], [E].",
   "f26e173fb7": "A *triangle* has 3 sides. / Turned, it is / still a triangle. | I circle [A], [B] / and [D].",
-  "e06332aba4": "I *tick* each one / as I count it. | Triangles [5], circles [4], / squares [3], rectangles [2].",
-  "d9e2332d48": "I *tick* each one / as I count it. | Triangles [5], circles [4], / squares [3], rectangles [2]."
+  "e06332aba4": "I *check* each one / as I count it. | Triangles [5], circles [4], / squares [3], rectangles [2].",
+  "d9e2332d48": "I *check* each one / as I count it. | Triangles [5], circles [4], / squares [3], rectangles [2]."
  }
 }

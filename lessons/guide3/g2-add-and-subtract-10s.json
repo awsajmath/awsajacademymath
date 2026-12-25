@@ -17,7 +17,7 @@
   {"n": 15, "say": "Check Khawla's answer with base 10.", "ask": "What is 487 − 50?", "look_for": {"right": "No · 437 (50 is 5 tens, not 5 ones)", "mistake": "Agrees with Khawla's 482: takes 5 ones, not 5 tens."}},
   {"n": 16, "say": "Look at the tens digit in each one.", "ask": "What is 736 − 30?", "look_for": {"right": "706 · 987", "mistake": "Writes 433 for 736 − 30: takes 3 hundreds, not 3 tens."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "Is Khawla correct that 487 − 50 = 482?", "look_for": {"right": "1: 176 · 2: No · 437 (50 is 5 tens, not 5 ones) · 3: 706 · 987", "mistake": "Taking 5 ones, not 5 tens."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 368 − 50?", "look_for": {"right": "563 · 318", "mistake": "Writing 363: taking 5 ones."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 368 − 50?", "look_for": {"right": "563 · 318", "mistake": "Writing 363: taking 5 ones."}},
   {"n": 19, "say": "Change only the tens digit.", "ask": "What is 412 − 10?", "look_for": {"right": "452 · 402", "mistake": "Writing 42 and dropping the 0."}},
   {"n": 20, "say": "Take away 4 tens from the number.", "ask": "What is 463 − 40?", "look_for": {"right": "463 · 463 − 40 = 423", "mistake": "Writes 459: takes away 4 ones, not 4 tens."}},
   {"n": 21, "say": "Look at the tens digit to find what changed.", "ask": "What is the missing number in 487 − ___ = 417?", "look_for": {"right": "295 · 70", "mistake": "Answering 7 instead of 70."}},

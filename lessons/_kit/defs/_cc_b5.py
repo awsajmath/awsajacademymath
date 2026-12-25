@@ -139,7 +139,7 @@ def conv_table(head, rows, hw=130, cw=96, rh=66, fs=32, **kw):
 
 
 def yard_bar(yards=1, ft_w=130, h=50, inches=False):
-    """1 yard = 3 feet: for each yard a row: the yard bar over its 3 foot parts (12 inch ticks per foot when inches=True)."""
+    """1 yard = 3 feet: for each yard a row: the yard bar over its 3 foot parts (12 inch tick marks per foot when inches=True)."""
     W = 3 * ft_w + 12
     b = ""
     for r in range(yards):
@@ -326,7 +326,7 @@ def whole_bars(wholes, d, shade_all=False, uw=None, W=None, h=None, label=True, 
 
 
 def num_line_frac(wholes, d, W=380, jumps=True, fs=28):
-    """a number line 0 to `wholes`, ticks at every 1/d, whole numbers labeled, jumps of 1/d drawn above (red)."""
+    """a number line 0 to `wholes`, tick marks at every 1/d, whole numbers labeled, jumps of 1/d drawn above (red)."""
     x0, x1 = 20, W - 20
     n = wholes * d
     step = (x1 - x0) / n
@@ -425,7 +425,7 @@ def tag(text, w=200, h=56, fs=24, fill="#fff3c4"):
 
 
 def jug(ml, cap=1000, w=120, h=170, lab=None):
-    """a measuring jug with a liquid level (mL) and a scale every 250 mL."""
+    """a measuring pitcher with a liquid level (mL) and a scale every 250 mL."""
     x0, y0 = 30, 10
     s = f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="8" fill="white" stroke="{INK}" stroke-width="2.4"/>'
     lv = h * ml / cap

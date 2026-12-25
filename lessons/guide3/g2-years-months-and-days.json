@@ -20,7 +20,7 @@
   {"n": 18, "say": "Use your knuckles to find the days in each month.", "ask": "Which months have 30 days?", "look_for": {"right": "April and June", "mistake": "Circles July: does not check, and July has 31 days."}},
   {"n": 19, "say": "Each week has 7 days, so count in 7s.", "ask": "Is 5 weeks more or less than 30 days?", "look_for": {"right": "35 days; more than 30 days", "mistake": "Circles less: compares 5 and 30."}},
   {"n": 20, "say": "Let's check your You Do answers.", "ask": "Is 5 weeks more or less than 30 days?", "look_for": {"right": "1: 12 · 2: July · 3: 28 days · 4: April and June · 5: 35 days; more", "mistake": "Circles less: compares 5 and 30."}},
-  {"n": 21, "say": "Work alone, then tick how you feel.", "ask": "Is 5 weeks more or less than 1 month?", "look_for": {"right": "1: 365; 366 · 2: > (5 weeks = 35 days)", "mistake": "Swaps 365 and 366."}},
+  {"n": 21, "say": "Work alone, then check how you feel.", "ask": "Is 5 weeks more or less than 1 month?", "look_for": {"right": "1: 365; 366 · 2: > (5 weeks = 35 days)", "mistake": "Swaps 365 and 366."}},
   {"n": 22, "say": "Find 15 in June, then go straight up to the day.", "ask": "What day is June 15?", "look_for": {"right": "Tuesday", "mistake": "Writes Monday: reads the column to the left."}},
   {"n": 23, "say": "Think about what a leap year changes.", "ask": "How many days are in February in a leap year?", "look_for": {"right": "b) 29", "mistake": "Circles 28: forgets the extra day."}},
   {"n": 24, "say": "Count the days in 4 weeks, then check January on the chart.", "ask": "Why is Nasser wrong?", "look_for": {"right": "28; 31", "mistake": "Writes 30 for January: does not check the chart."}}

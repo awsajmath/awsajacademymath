@@ -2,7 +2,7 @@
 No White Rose step exists. Sources: the CCSS standard 4.MD.A.1 (know relative sizes of units in one system; express a
 measurement in a larger unit in terms of a smaller unit; record equivalents in a two-column table) and its Essential
 Element M.EE.4.MD.1 (identify the smaller unit that makes up a larger unit) for the Tier 2 notes. Facts used:
-1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 2 cups. Pictures: plain drawn containers (gallon jug, quart and pint
+1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 2 cups. Pictures: plain drawn containers (gallon pitcher, quart and pint
 cartons, cup) in rows with an equals sign, and two-column conversion tables to complete."""
 from lessons import BOX, SBOX, choices, _gd
 from defs._cc_b4 import (eqs, col, side, containers as C, dtable, calc_frames as CF, figure, xeq, frame, finish, sheet_guide, warm_guide)
@@ -71,7 +71,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.MD.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A big unit holds many small units, so to change big units into small units we multiply: “1 gallon = 4 quarts, so 3 gallons = 12 quarts.”</p>
@@ -80,7 +80,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Small to big conversions with remainders; fluid ounces (Grade 5).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, geometry, subtract, decimals.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Multiply by 4.</li><li>A unit fact we know: 1 hour = 60 minutes.</li><li>Which holds more.</li></ul>
-<div class="dnm"><b>Gate:</b> if “holds more” is not secure, pour water from a gallon jug into quart cartons first.</div>""",
+<div class="dnm"><b>Gate:</b> if “holds more” is not secure, pour water from a gallon pitcher into quart cartons first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>capacity</b> = how much a container holds</li><li><b>convert</b> = change to a different unit</li><li><b>gallon</b> = the biggest unit here: 1 gallon = 4 quarts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many quarts fill 1 gallon? 4.”</li><li>“Big unit to small unit: multiply.”</li></ul>
 <h4>Routine</h4><p>Say the fact, multiply, write the unit. Chant: “1 gallon, 4 quarts. 1 quart, 2 pints. 1 pint, 2 cups.” Choral, partner, alone.</p>""",
@@ -109,14 +109,14 @@ NOTES = {
              ell="Frame: “4 × 5 = ___.”", tier2="Multiplication chart.", watch="Writing 9. Response: “Times, not plus.”", tools=[MC(4, 5)]),
         dict(intro="We recall a unit fact.", point="1 hour = 60 minutes.", steps=["Think of the clock.", "1 hour = 60 minutes."],
              ell="Frame: “1 hour = ___ minutes.”", tier2="Show a clock.", watch="Writing 100. Response: “Count the minutes around the clock.”", tools=[{"k": "clock", "time": "1:00", "to": "2:00"}]),
-        dict(intro="We find the one that holds more.", point="A gallon holds more than a cup.", steps=["Look at the size.", "The gallon jug is bigger.", "Circle gallon."],
+        dict(intro="We find the one that holds more.", point="A gallon holds more than a cup.", steps=["Look at the size.", "The gallon pitcher is bigger.", "Circle gallon."],
              ell="Gesture big and small. Frame: “The ___ holds more.”", tier2="Real jug and cup.", watch="Circling cup. Response: “Which one holds more water?”", tools=[JUG],
              stuck="Gate: pour water to compare."),
     ],
     "ido": [
         dict(intro="We find how many quarts are in 1 gallon.", point="1 gallon = 4 quarts.", steps=["Look at the picture.", "Count the quart cartons: 4.", "1 gallon = 4 quarts."],
              say="“4 quarts fill 1 gallon.”", student="“1 gallon = 4 quarts.”",
-             ell="Point and count. Frame: “1 gallon = ___ quarts.”", tier2="Pour 4 quarts into a gallon jug.",
+             ell="Point and count. Frame: “1 gallon = ___ quarts.”", tier2="Pour 4 quarts into a gallon pitcher.",
              watch="Writing 1. Response: “Count the quarts.”", tools=[CV, JUG]),
         dict(intro="We complete a gallons and quarts table.", point="Each gallon adds 4 quarts: 12, 16.", steps=["1 gallon = 4 quarts.", "3 × 4 = 12.", "4 × 4 = 16."],
              say="“Each row: gallons × 4.”", student="“3 gallons = 12 quarts.”",
@@ -133,7 +133,7 @@ NOTES = {
         dict(intro="We complete a pints and cups table.", point="× 2: 6 and 10.", steps=["1 pint = 2 cups.", "3 × 2 = 6.", "5 × 2 = 10."],
              ell="Frame: “___ pints = ___ cups.”", tier2="Count in 2s.", watch="Writing 8 for 5 pints (next row pattern). Response: “Look at the pints: 5.”", tools=[MC(2, 5)]),
         dict(intro="We convert 2 gallons to quarts.", point="2 × 4 = 8 quarts.", steps=["Fact: 1 gallon = 4 quarts.", "2 × 4 = 8.", "8 quarts."],
-             ell="Frame: “2 gallons = ___ quarts.”", tier2="Draw 2 jugs, 4 quarts each.", watch="Writing 6 (adding). Response: “Multiply by 4.”", tools=[CV]),
+             ell="Frame: “2 gallons = ___ quarts.”", tier2="Draw 2 pitchers, 4 quarts each.", watch="Writing 6 (adding). Response: “Multiply by 4.”", tools=[CV]),
         dict(intro="We check what Eman says.", point="3 quarts = 6 pints, not 3.", steps=["Fact: 1 quart = 2 pints.", "3 × 2 = 6.", "Circle No."],
              say="“Is a quart the same as a pint?”", student="“No. 3 quarts = 6 pints.”",
              ell="Frame: “I do not agree because ___.”", tier2="Show 1 quart = 2 pint cartons.", watch="Agreeing. Response: “1 quart is 2 pints.”", tools=[CV]),
@@ -198,11 +198,11 @@ SUP = {
         _sup(["Make 4 groups of 5 cubes.", "Count in 5s: 5, 10, 15, 20."], ["Draw a 4 by 5 array. Count the dots: 20."], "“4 groups of 5 is 20.”", TOOLS["prereq"][0]),
         _sup(["Move the minute hand of a clock once around, from 1:00 to 2:00.", "Count the minutes in 5s: 60."], ["Draw a clock face. Write 5, 10, ... 60 around it."],
              "“The minute hand goes all the way around in 1 hour: 60 minutes.”", [{"k": "clock", "time": "1:00", "to": "2:00"}]),
-        _sup(["Fill a cup with water. Pour cups into a gallon jug: it takes many cups.", "The gallon holds more."], ["Draw a big jug and a small cup side by side."],
+        _sup(["Fill a cup with water. Pour cups into a gallon pitcher: it takes many cups.", "The gallon holds more."], ["Draw a big pitcher and a small cup side by side."],
              "“The gallon is bigger. It holds more water.”", TOOLS["prereq"][2]),
     ],
     "ido": [
-        _sup(["Fill 4 quart cartons with water.", "Pour them into a gallon jug: it is full.", "4 quarts fill 1 gallon."], ["Draw 1 gallon jug = 4 quart cartons.", "Count the cartons: 4."],
+        _sup(["Fill 4 quart cartons with water.", "Pour them into a gallon pitcher: it is full.", "4 quarts fill 1 gallon."], ["Draw 1 gallon pitcher = 4 quart cartons.", "Count the cartons: 4."],
              "“4 quarts fill 1 gallon.”", TOOLS["ido"][0]),
         _sup(["Put 4 quart cards under each gallon card: 1, 2, 3, 4 gallons.", "Count the quart cards in 4s: 4, 8, 12, 16."], ["Draw the table. Each row: 4 more quarts.", "3 × 4 = 12, 4 × 4 = 16."],
              "“Each gallon is 4 quarts. Count in 4s.”", TOOLS["ido"][1]),

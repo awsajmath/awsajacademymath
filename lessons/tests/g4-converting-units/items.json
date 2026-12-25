@@ -68,7 +68,7 @@
     },
     {
      "id": "G4_Convert_between_metric_and_imperial_units",
-     "title": "Convert between metric and imperial units",
+     "title": "Convert between metric and customary units",
      "week": "W31",
      "codes": [
       "4.MD.A.1",
@@ -78,7 +78,7 @@
     },
     {
      "id": "G4_Calculate_with_timetables",
-     "title": "Calculate with timetables",
+     "title": "Calculate with schedules",
      "week": "W31",
      "codes": [
       "4.MD.A.2"
@@ -357,7 +357,7 @@
        "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
-        "title": "Convert between metric and imperial units",
+        "title": "Convert between metric and customary units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
         "week": "W31",
         "problem": "You Do 3",
@@ -374,8 +374,8 @@
        ],
        "review": false,
        "ccss_label": "4.MD.A.2",
-       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
-       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
+       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the trip is.",
+       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the trip is. The trip is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -387,16 +387,16 @@
        "paper_answer": "1 h 17 min",
        "answer_full": "1 h 17 min",
        "points": 1,
-       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the trip is.\" Point to the picture. Read the answer line: \"The trip is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the trip is.\" Point to the picture. Read the answer line: \"The trip is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The journey is ___ h ___ min.",
+       "answer_line": "The trip is ___ h ___ min.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
-        "title": "Calculate with timetables",
+        "title": "Calculate with schedules",
         "url": "/lessons/g4-calculate-with-timetables/",
         "week": "W31",
         "problem": "Exit ticket 1",
@@ -607,7 +607,7 @@
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
-        "title": "Convert between metric and imperial units",
+        "title": "Convert between metric and customary units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
         "week": "W31",
         "problem": "You Do 3",
@@ -645,7 +645,7 @@
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
-        "title": "Calculate with timetables",
+        "title": "Calculate with schedules",
         "url": "/lessons/g4-calculate-with-timetables/",
         "week": "W31",
         "problem": "You Do 1",
@@ -702,7 +702,7 @@
     },
     {
      "id": "G4_Convert_between_metric_and_imperial_units",
-     "title": "Convert between metric and imperial units",
+     "title": "Convert between metric and customary units",
      "week": "W31",
      "codes": [
       "4.MD.A.1",
@@ -712,7 +712,7 @@
     },
     {
      "id": "G4_Calculate_with_timetables",
-     "title": "Calculate with timetables",
+     "title": "Calculate with schedules",
      "week": "W32",
      "codes": [
       "4.MD.A.2"
@@ -991,7 +991,7 @@
        "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
-        "title": "Convert between metric and imperial units",
+        "title": "Convert between metric and customary units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
         "week": "W31",
         "problem": "You Do 3",
@@ -1008,8 +1008,8 @@
        ],
        "review": false,
        "ccss_label": "4.MD.A.2",
-       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
-       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
+       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the trip is.",
+       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the trip is. The trip is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -1021,16 +1021,16 @@
        "paper_answer": "1 h 17 min",
        "answer_full": "1 h 17 min",
        "points": 1,
-       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the trip is.\" Point to the picture. Read the answer line: \"The trip is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the trip is.\" Point to the picture. Read the answer line: \"The trip is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The journey is ___ h ___ min.",
+       "answer_line": "The trip is ___ h ___ min.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
-        "title": "Calculate with timetables",
+        "title": "Calculate with schedules",
         "url": "/lessons/g4-calculate-with-timetables/",
         "week": "W32",
         "problem": "Exit ticket 1",
@@ -1234,7 +1234,7 @@
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
-        "title": "Convert between metric and imperial units",
+        "title": "Convert between metric and customary units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
         "week": "W31",
         "problem": "You Do 3",
@@ -1272,7 +1272,7 @@
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
-        "title": "Calculate with timetables",
+        "title": "Calculate with schedules",
         "url": "/lessons/g4-calculate-with-timetables/",
         "week": "W32",
         "problem": "You Do 1",

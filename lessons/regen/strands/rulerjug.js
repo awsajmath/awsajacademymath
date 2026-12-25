@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, the picture kinds (L4): measure with a RULER, read a JUG, a
+/* Elementary Math: Regenerate engine, Measurement strand, the picture kinds (L4): measure with a RULER, read a JUG, a
  * kitchen SCALE (dial) or a THERMOMETER.
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
@@ -324,7 +324,7 @@
         g += '<line data-v="mark" x1="' + x0 + '" y1="' + r1(y) + '" x2="' + (x0 + 36) + '" y2="' + r1(y) + '" stroke="' + INK + '" stroke-width="3"/>';
         if (S.labels.indexOf(val) >= 0) g += num(x0 - 10, y + fs * 0.36, fmt(val) + ' mL', fs, ' font-weight="700" fill="' + INK + '" text-anchor="end"');
       }
-      return svg(x0 + w + 64, bot + 10, body + '<g data-part="scale">' + g + '</g>', 'a measuring jug');
+      return svg(x0 + w + 64, bot + 10, body + '<g data-part="scale">' + g + '</g>', 'a measuring pitcher');
     }
     var X0 = 76, Y0 = 20, W = 170, Hh = 230, top = Y0 + 20, sh2 = Hh - 30, bot2 = Y0 + Hh;
     body += handle(X0 + W, Y0, Hh, 60);
@@ -337,7 +337,7 @@
       if (Math.abs(vv / S.every - Math.round(vv / S.every)) < 1e-9) g += num(X0 - 10, yy + 8, String(vv), 24, ' font-weight="700" fill="' + INK + '" text-anchor="end"');
     }
     g += txt(X0 + W / 2, bot2 + 30, 'mL', 22, ' font-weight="700" fill="' + INK + '" text-anchor="middle"');
-    return svg(X0 + W + 64, bot2 + 40, body + '<g data-part="scale">' + g + '</g>', 'a measuring jug');
+    return svg(X0 + W + 64, bot2 + 40, body + '<g data-part="scale">' + g + '</g>', 'a measuring pitcher');
   }
   function handle(x, y0, h, k) {
     var d = 'M' + x + ' ' + (y0 + 40) + ' C' + (x + k) + ' ' + (y0 + 40) + ' ' + (x + k) + ' ' + r1(y0 + h * 0.55) + ' ' + x + ' ' + r1(y0 + h * 0.6);
@@ -349,7 +349,7 @@
     return { style: 'g3', max: mx, major: 100, minor: 50, every: ev };
   }
   D.rj_jug = {
-    label: 'Read a measuring jug: Read the liquid volume. [] mL', grades: ['G3', 'G4'], defaults: { G3: 1, G4: 1 },
+    label: 'Read a measuring pitcher: Read the liquid volume. [] mL', grades: ['G3', 'G4'], defaults: { G3: 1, G4: 1 },
     tiers: readTiers,
     pick: function (r, t, P) {
       var S = jugScale(P), ok = spots(Object.assign({ full: false }, S), SPOT[t.af]);
@@ -357,7 +357,7 @@
     },
     build: function (v) {
       var S = v.S, numbers = S.style === 'g4' ? 'Only 500 and 1,000 have numbers.' : 'The numbers go up in ' + S.every + 's.';
-      return readCore(S, v.v, v.af, 'mL', { prompt: v.ask === 'jug' ? 'Read the jug.' : v.ask === 'full' ? 'Read the jug. The jug holds 1,000 mL when full.' : 'Read the liquid volume.',
+      return readCore(S, v.v, v.af, 'mL', { prompt: v.ask === 'jug' ? 'Read the pitcher.' : v.ask === 'full' ? 'Read the pitcher. The pitcher holds 1,000 mL when full.' : 'Read the liquid volume.',
         pic: jugPic(S, v.v), frame: v.ask === 'full' ? 'Volume: [] mL' : '[] mL', numbers: numbers, look: 'Look at the top of the water.', say: 'The liquid volume is' });
     }
   };
@@ -453,8 +453,8 @@
   D.rj_jug.demo = [
     { label: 'G3 Read the liquid volume (numbers every 200 mL)', params: { grade: 'G3', max: 1000, every: 200, af: 'box', tier: 1 },
       values: { S: jugScale({ max: 1000, every: 200 }), v: 600, af: 'box', ask: 'liquid' }, src: 'G3_Measure_and_estimate_mass_and_liquid_volume, I Do 2: Read the liquid volume. [] mL (600 mL)' },
-    { label: 'G4 Read the jug (numbers only at 500 and 1,000 mL)', params: { grade: 'G4', style: 'g4', ask: 'jug', af: 'box', tier: 1 },
-      values: { S: jugScale({ style: 'g4' }), v: 600, af: 'box', ask: 'jug' }, src: 'G4_Estimate_capacity, You Do 2: Read the jug. (600 mL)' }
+    { label: 'G4 Read the pitcher (numbers only at 500 and 1,000 mL)', params: { grade: 'G4', style: 'g4', ask: 'jug', af: 'box', tier: 1 },
+      values: { S: jugScale({ style: 'g4' }), v: 600, af: 'box', ask: 'jug' }, src: 'G4_Estimate_capacity, You Do 2: Read the pitcher. (600 mL)' }
   ];
   D.rj_scale.demo = [{ label: 'G3 Read the mass (numbers every 200 g)', params: { grade: 'G3', max: 1000, every: 200, af: 'box', tier: 1 },
     values: { S: dialScale({ max: 1000, every: 200 }), v: 400, af: 'box' }, src: 'G3_Measure_and_estimate_mass_and_liquid_volume, I Do 1: Read the mass. [] g (400 g)' }];

@@ -244,7 +244,7 @@ def NAME(v):
 
 def COUNT(v, mix):
     n = mix.count(v)
-    return S([f"Sort the play notes into piles by number.", f"Count the QR {v} pile: {n}."], [f"Put a tick on each QR {v} note.", f"Count the ticks: {n}."],
+    return S([f"Sort the play notes into piles by number.", f"Count the QR {v} pile: {n}."], [f"Put a tick mark on each QR {v} note.", f"Count the tick marks: {n}."],
              f"“Only the QR {v} notes. There are {n}.”", [BILLS(*mix)])
 
 

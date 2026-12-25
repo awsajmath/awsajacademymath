@@ -77,7 +77,7 @@ add(2, 'guide-2-pick-your-path', 'Pick your path', 'The two pathways, units and 
 <li><b>The lessons</b>, in order (open the row to see them).</li>
 <li><b>Last day, STOP</b>: the rung post-assessment.</li>
 </ol>
-<p>Each rung has a <b>Checklist</b> (0 of 3) to tick as you go.</p>
+<p>Each rung has a <b>Checklist</b> (0 of 3) to check off as you go.</p>
 <h2>4. The sequence bar</h2>
 <p>At the foot of every lesson: the units in order, a dot per lesson and a big ring for this one. The diamonds:</p>
 <table class="grid">
@@ -146,23 +146,23 @@ add(3, 'guide-3-show-what-you-know', 'Show what you know', 'Assessments: what, w
 
 # ---------------------------------------------------------------- 4
 add(4, 'guide-4-hot-off-the-press', 'Hot off the press', 'Printing',
- 'Tick the parts you want; they open as one document in a new tab, ready to print or save as a PDF.', f"""
+ 'Check off the parts you want; they open as one document in a new tab, ready to print or save as a PDF.', f"""
 <h2>1. Today's pack: the quick way</h2>
 <ul>
-<li>Home, the Today card: <b>Print today's pack</b>. Tick the parts once (Warm-up, Sheet, Exit ticket, Extra Practice); it remembers them.</li>
+<li>Home, the Today card: <b>Print today's pack</b>. Check off the parts once (Warm-up, Sheet, Exit ticket, Extra Practice); it remembers them.</li>
 <li><b>Print this week's pack</b>: all 5 lessons in one PDF.</li>
 </ul>
 <h2>2. The print checklist</h2>
 <ol>
 <li>In a lesson: <b>Print</b> at the top right, or <b>Shift+P</b>. On your grade page: <b>Print</b> on the lesson's row.</li>
-<li>Pick a preset: <b>Lesson only</b>, <b>Everything</b>, or <b>Clear</b> (it unticks every part) and tick your own.</li>
+<li>Pick a preset: <b>Lesson only</b>, <b>Everything</b>, or <b>Clear</b> (it unchecks every part) and check your own.</li>
 <li><b>Student pages</b>: Warm-up, I Do, We Do, You Do, Exit ticket. When the lesson has them: No writing access answer cards and Concrete/visual pages.</li>
 <li><b>Teacher wording</b>: <b>Core only</b> or <b>Everything</b>, as <b>Cards</b> (2 per row) or a <b>Table</b> (a row per problem).</li>
 <li><b>Open in new tab</b>, then print or save as a PDF.</li>
 </ol>
-<h2>3. What each tick prints</h2>
+<h2>3. What each check prints</h2>
 <table class="grid">
-<tr><th>Tick</th><th>What you get</th></tr>
+<tr><th>Check</th><th>What you get</th></tr>
 <tr><td><b>Warm-up / prerequisites</b></td><td>The warm-up and the "what do I already know?" check.</td></tr>
 <tr><td><b>Lesson (student sheet)</b></td><td>I Do, We Do, You Do and the exit ticket.</td></tr>
 <tr><td><b>Extra Practice</b></td><td>More problems for early finishers or another day.</td></tr>
@@ -178,7 +178,7 @@ add(4, 'guide-4-hot-off-the-press', 'Hot off the press', 'Printing',
 <tr><td><b>Homework, quizzes, assessments</b></td><td>The paper player: <b>Print</b> or <b>Print key</b>. Homework: <b>HW</b> on the lesson's row.</td></tr>
 <tr><td><b>No writing access cards</b></td><td>More (…), <b>Answer cards</b> (Guide 6).</td></tr>
 </table>
-<div class="tips"><b>Tips.</b> Lesson only is the usual daily pick. Your ticks are remembered on this device, so check them before you print. Today's pack has no homework yet: print it from <b>HW</b>. The Options buttons and your pen never print.</div>
+<div class="tips"><b>Tips.</b> Lesson only is the usual daily pick. Your choices are remembered on this device, so check them before you print. Today's pack has no homework yet: print it from <b>HW</b>. The Options buttons and your pen never print.</div>
 """)
 
 # ---------------------------------------------------------------- 5
@@ -410,8 +410,8 @@ add(10, 'guide-10-cheat-codes', 'Cheat codes', 'Shortcuts and common mistakes',
 <li><b>Your writing stays.</b> Ink is saved per lesson in this browser; the next class sees it. Tap Pen again, then Clear.</li>
 <li><b>Clear has no "Are you sure?"</b> Ctrl+Z or Undo brings it back.</li>
 <li><b>Magic marks are not saved.</b> They vanish on reload.</li>
-<li><b>Two Clears.</b> The print checklist's Clear unticks parts; it does not touch your ink.</li>
-<li><b>Settings live on one device.</b> Pins, pen size, panel folds, text size, timer plan and print ticks stay in this browser.</li>
+<li><b>Two Clears.</b> The print checklist's Clear unchecks parts; it does not touch your ink.</li>
+<li><b>Settings live on one device.</b> Pins, pen size, panel folds, text size, timer plan and print choices stay in this browser.</li>
 <li><b>Caps Lock.</b> With it on, P opens Print instead of the pen, and A, N, G do nothing.</li>
 <li><b>Arrows go by problem.</b> On a slide with boxes, → goes to the next box. Space or Next for the next slide.</li>
 <li><b>Show answer on a warm-up shows all four.</b> One box only: its Options, Answer.</li>
@@ -436,14 +436,14 @@ def page(i, g):
     nxt = G[i + 1] if i + 1 < len(G) else None
     nav = ('<a class="nb" href="%s.html">‹ %d</a>' % (prev[1], prev[0]) if prev else '<span class="nb off">‹</span>') + \
           ('<a class="nb" href="%s.html">%d ›</a>' % (nxt[1], nxt[0]) if nxt else '<span class="nb off">›</span>')
-    return HEAD.format(title=f'Guide {n}: {fun} | Awsaj Academy Math') + f"""
+    return HEAD.format(title=f'Guide {n}: {fun} | Elementary Math') + f"""
 <body class="guide" style="--gc:{COL[n]}">
-<header class="top"><a class="brand" href="index.html"><span class="logo">A</span><span><b>Awsaj Academy Math</b><small class="mono">Reference guides</small></span></a>
+<header class="top"><a class="brand" href="index.html"><span class="logo">E</span><span><b>Elementary Math</b><small class="mono">Reference guides</small></span></a>
 <nav>{nav}<a class="btn" href="{slug}.pdf" download>PDF</a><button class="btn" type="button" onclick="print()">Print</button><a class="btn" href="index.html">All guides</a></nav></header>
 <main class="sheet">
 <div class="hero"><span class="disc">{n}</span><div><p class="mono kick">Guide {n} · {html.escape(title)}</p><h1 class="serif">{html.escape(fun)}</h1><p class="sub">{sub}</p></div></div>
 <div class="cols">{body}</div>
-<p class="foot mono">Awsaj Academy Math · Guide {n} of {len(G)} · {DATE}</p>
+<p class="foot mono">Elementary Math · Guide {n} of {len(G)} · {DATE}</p>
 </main>
 <script src="../../lessons/player/fullscreen-link.js" defer></script>
 <script src="../../lessons/player/sitefb.js" defer></script>
@@ -452,9 +452,9 @@ def page(i, g):
 def index():
     cards = ''.join(f"""<li style="--gc:{COL[n]}"><a class="card" href="{slug}.html"><span class="disc">{n}</span><span><b class="serif">{html.escape(fun)}</b><small>{html.escape(title)}</small><em>{sub}</em></span></a><a class="pdf mono" href="{slug}.pdf" download>PDF</a></li>"""
                     for n, slug, fun, title, sub, _ in G)
-    return HEAD.format(title='Reference guides | Awsaj Academy Math') + f"""
+    return HEAD.format(title='Reference guides | Elementary Math') + f"""
 <body class="index">
-<header class="top"><a class="brand" href="../../"><span class="logo">A</span><span><b>Awsaj Academy Math</b><small class="mono">Home</small></span></a>
+<header class="top"><a class="brand" href="../../"><span class="logo">E</span><span><b>Elementary Math</b><small class="mono">Home</small></span></a>
 <nav><a class="btn" href="awsaj-math-reference-guides.pdf" download>The booklet (PDF)</a><a class="btn" href="../leaders/">Teacher leader PD</a></nav></header>
 <main class="wide">
 <p class="mono kick">Reference guides · {DATE}</p>

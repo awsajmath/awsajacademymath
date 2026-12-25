@@ -159,7 +159,7 @@ def named(rows, lw=80):
 
 
 def pick_pair(a, b):
-    """two calculations to choose between (circle or tick one)."""
+    """two calculations to choose between (circle or check one)."""
     return f'<p class="choices"><span class="ch">{a}</span> <span class="ch">{b}</span></p>'
 
 

@@ -108,7 +108,7 @@ L = dict(
     wedo=[
         dict(prompt="2 apples. 1 more. How many now?", svg=_plus1(fiveframe(2, "apple", s=110), "apple", s=96),
              a="3. “1 more than 2 is 3.”",
-             notes="ASK: 'How many apples?' (2) 'If we put 1 more, how many?' A child adds a real counter on the class five frame. Count forwards from 2: '2 ... 3.' "
+             notes="ASK: 'How many apples?' (2) 'If we put 1 more, how many?' A child adds a real counter on the class five frame. Count forward from 2: '2 ... 3.' "
                    "A child points to 3 on the number track. All say: '1 more than 2 is 3.'"),
         dict(prompt="4 balls. 1 more. How many now?", svg=_plus1(fiveframe(4, "ball", s=110), "ball", s=96),
              a="5. The five frame is full. “1 more than 4 is 5.”",
@@ -147,7 +147,7 @@ L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · 
 L["guide_url"] = "https://drive.google.com/file/d/1XFYM9h3oRpqJ9NjtZj1XJBJYRFq7LJNB/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>1 more is the next number when we count. Children put 1 more and say: “1 more than ___ is ___.”</p>
-<div class="dnm"><b>Do not miss:</b> count forwards from the number you have. Do not start again from 1.</div>
+<div class="dnm"><b>Do not miss:</b> count forward from the number you have. Do not start again from 1.</div>
 <h4>Key model</h4><p>A five frame and a 1 to 5 number track side by side: put 1 more counter, step one place along.</p>
 <h4>Avoid</h4><p>The + and = signs and number sentences. Numbers past 5.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number, shape, position, mass.</p>""",
@@ -155,8 +155,8 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if a child cannot say the number after 1, 2, 3 and 4, pause. Chant 1 to 5 on a floor track, stopping and saying the next number.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>1 more</b> = the next number when we count</li><li><b>next</b> = the number just after: 1 more</li><li><b>now</b> = how many there are after</li></ul>
 <h4>Teacher words</h4><ul><li>“How many now?”</li><li>“What is 1 more than ___?”</li><li>“Which number comes next?”</li></ul>
-<h4>Routine</h4><p>Say how many, put 1 more, count forwards, point to the next number, say the stem.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>3 strawberries, put 1 more: count forwards, 4.</li><li>1 counter, put 1 more: 2.</li><li>Step along the track each time.</li></ol>
+<h4>Routine</h4><p>Say how many, put 1 more, count forward, point to the next number, say the stem.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>3 strawberries, put 1 more: count forward, 4.</li><li>1 counter, put 1 more: 2.</li><li>Step along the track each time.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts from 1 again:</b> “We know there are 3. Start at 3: 3 ... 4.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>1 more than 2 and 4 on the five frame, a staircase of cube towers with one missing, then The Very Hungry Caterpillar with cubes.</p>
 <h4>Watch for</h4><ul><li><b>Adds 2 by mistake:</b> “1 more is just one. Show me 1 finger.”</li></ul>""",
@@ -193,7 +193,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: 1 more, next, now."
                        tier2="Add a real counter to a five frame and step one place on a floor track.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we put 1 more strawberry. There are 3.",
-        steps=["Count the strawberries: 1, 2, 3.", "Put 1 more in the next box.", "Count forwards: 3 ... 4.", "Say: “1 more than 3 is 4.”"],
+        steps=["Count the strawberries: 1, 2, 3.", "Put 1 more in the next box.", "Count forward: 3 ... 4.", "Say: “1 more than 3 is 4.”"],
         tools=[{"k": "tenframe", "count": 3}, {"k": "numbertrack", "from": 1, "to": 5, "marker": 3}],
         point="1 more makes the group 1 bigger. We already have 3, so we count on from 3: 4.", say="“Don't start again. We know there are 3. 1 more: 3 ... 4.”", student="“1 more than 3 is 4.”",
         ell="Show 3 fingers, put 1 more up: “1 more. Now 4.”", tier2="Add a real strawberry or counter to the five frame. Point: 3 here, 1 more here, 4 now.",
@@ -207,7 +207,7 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we put 1 more apple. There are 2.",
-        steps=["Count the apples: 1, 2.", "Put 1 more counter in the next box.", "Count forwards: 2 ... 3.", "Say: “1 more than 2 is 3.”"],
+        steps=["Count the apples: 1, 2.", "Put 1 more counter in the next box.", "Count forward: 2 ... 3.", "Say: “1 more than 2 is 3.”"],
         tools=[{"k": "tenframe", "count": 2}, {"k": "numbertrack", "from": 1, "to": 5, "marker": 2}],
         point="1 more than 2 is 3. One more apple makes the group 1 bigger, so it is the next number.", say="“How many now? How do you know?”", student="“1 more than 2 is 3.”",
         ell="Frame: “1 more than ___ is ___ because we put 1 more.”", tier2="Put 1 more real counter. Point to the 2, then the new one: “2 ... 3.”",
@@ -225,7 +225,7 @@ for p, g in zip(L["wedo"], [
         ell="Point along the towers: 1, 2, ?, 4, 5.", tier2="Build the towers with real cubes.",
         watch="Building 4 cubes. Response: “Stand it next to the 2. Is it just 1 cube taller? 1 more than 2 is 3.”"),
     _gd(intro="In this problem we find how many on day 4. The caterpillar eats 1 more each day.",
-        steps=["Count each day: 1, 2, 3.", "Day 4 is 1 more than 3.", "Count forwards: 3 ... 4.", "Say: “1 more than 3 is 4.”"],
+        steps=["Count each day: 1, 2, 3.", "Day 4 is 1 more than 3.", "Count forward: 3 ... 4.", "Say: “1 more than 3 is 4.”"],
         tools=[{"k": "tenframe", "count": 3}, {"k": "numbertrack", "from": 1, "to": 5, "hide": [4], "marker": 3}],
         point="The caterpillar eats 1 more each day, so each day is the next number: 1, 2, 3, then 4.", say="“The caterpillar ate 1 more. How many on day 4? How do you know?”", student="“1 more than 3 is 4.”",
         ell="Say the days and show fingers: 1, 2, 3, 4.", tier2="Build each day with cubes.",
@@ -233,13 +233,13 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we draw 1 more date. There are 3.",
-        steps=["Count the dates: 3.", "Draw 1 more date.", "Count forwards: 3 ... 4."],
+        steps=["Count the dates: 3.", "Draw 1 more date.", "Count forward: 3 ... 4."],
         tools=[{"k": "tenframe", "count": 3}, {"k": "numbertrack", "from": 1, "to": 5, "marker": 3}],
         point="Draw 1 more: the dish gets 1 bigger. 3 dates, 1 more: 4.", ell="Frame: “Now there are 4 dates.”", tier2="Put 1 more real counter on the dish first.",
         tell="“Draw just one. 1 more is one.”",
         watch="Drawing 2 or more. Response: “1 more is just one. Count from 3: 4. Cross out the extra.”"),
     _gd(intro="In this problem we find 1 more than 2.",
-        steps=["Count the balls: 2.", "1 more: count forwards, 2 ... 3.", "Find the 3 card.", "Circle 3."],
+        steps=["Count the balls: 2.", "1 more: count forward, 2 ... 3.", "Find the 3 card.", "Circle 3."],
         tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 2}, {"k": "tenframe", "count": 2}],
         point="2 balls and 1 more is 3. On the track, 1 more is one step along.", ell="Frame: “1 more than 2 is 3.”", tier2="Put a finger on 2, then step one place.",
         tell="“The next number.”",
@@ -251,11 +251,11 @@ for p, g in zip(L["youdo"], [
         tell="“1 more than 3 is 4.”",
         watch="Circling the 5 (more). Response: “Count it: 5. Is that 1 more than 3? 3 ... 4 ... 5. That is 2 more.”"),
     _gd(intro="In this problem we draw 1 more flower. There are 4.",
-        steps=["Count the flowers: 4.", "Draw 1 more flower.", "Count forwards: 4 ... 5."],
+        steps=["Count the flowers: 4.", "Draw 1 more flower.", "Count forward: 4 ... 5."],
         tools=[{"k": "tenframe", "count": 4}, {"k": "numbertrack", "from": 1, "to": 5, "marker": 4}],
         point="★★★ 1 more than 4 is 5. One more flower is the next number.", ell="Frame: “Now there are 5 flowers.”", tier2="Count 4 real flowers or counters, put 1 more.",
-        tell="“Count forwards from 4.”",
-        watch="Counting from 1 every time. Response: “We know there are 4. Start at 4. 1 more: 5.”", reveals="Counts forwards from 4 to find 1 more. Skip if overloaded."),
+        tell="“Count forward from 4.”",
+        watch="Counting from 1 every time. Response: “We know there are 4. Start at 4. 1 more: 5.”", reveals="Counts forward from 4 to find 1 more. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we put 1 more counter. There are 3.",
@@ -304,19 +304,19 @@ NT5 = lambda m, **k: {"k": "numbertrack", "from": 1, "to": 5, "marker": m, **k}
 FG = lambda n: {"k": "fingers", "n": n}
 _add26(L, {
     "prereq": [
-        (None, None, _S(["Put a counter on each strawberry.", "Count the counters: 1, 2, 3, 4."], ["Draw 4 dots.", "Tick each dot as you count."],
+        (None, None, _S(["Put a counter on each strawberry.", "Count the counters: 1, 2, 3, 4."], ["Draw 4 dots.", "Check off each dot as you count."],
                         "“One number for each strawberry. The last number is how many: 4.”", [{"k": "counters", "n": 4, "color": "red"}, FG(4)])),
         (None, None, _S(["Show 1, 2, 3 fingers.", "Put up 1 more finger. Count: 4."], ["Point to 1, 2, 3 on the track.", "Step 1 box along: 4."],
                         "“The next number is 1 more: after 3 comes 4.”", [NT5(3, hide=[4]), FG(3)])),
     ],
     "ido": [
-        (None, None, _S(["Put 3 counters on a five frame.", "Put 1 more in the next box.", "Count forwards from 3: 4."], ["Point to 3 on the track.", "Step 1 box along: 4."],
+        (None, None, _S(["Put 3 counters on a five frame.", "Put 1 more in the next box.", "Count forward from 3: 4."], ["Point to 3 on the track.", "Step 1 box along: 4."],
                         "“We already have 3. 1 more: 3 ... 4.”", [TF5(3), NT5(3)])),
         (None, None, _S(["Put 1 counter on a five frame.", "Put 1 more. Count: 2."], ["Show 1 finger. Put up 1 more: 2.", "Step from 1 to 2 on the track."],
                         "“1 more than 1 is 2: the next number.”", [TF5(1), FG(1)])),
     ],
     "wedo": [
-        (None, None, _S(["Put 2 counters on a five frame.", "Put 1 more. Count forwards: 2 ... 3."], ["Point to 2 on the track.", "Step 1 box along: 3."],
+        (None, None, _S(["Put 2 counters on a five frame.", "Put 1 more. Count forward: 2 ... 3."], ["Point to 2 on the track.", "Step 1 box along: 3."],
                         "“1 more apple makes the group 1 bigger: 3.”", [TF5(2), NT5(2)])),
         (None, None, _S(["Put 4 counters on a five frame.", "Find the gap: 1 box.", "Put 1 more. It is full: 5."], ["Point to 4 on the track.", "Step 1 box along: 5."],
                         "“4 and 1 more fills the five frame. Full is 5.”", [TF5(4), NT5(4)])),
@@ -334,7 +334,7 @@ _add26(L, {
         (None, None, _S(["Make 3 counters. Put 1 more: 4.", "Match your 4 counters to each group of ducks.", "The group that matches is 1 more."],
                         ["Point to 3 on the track.", "Step 1 box along: 4. Find the group of 4."], "“1 more than 3 is 4, not 5.”",
                         [TF5(3), {"k": "dotcards", "n": 4}, NT5(3)])),
-        (None, None, _S(["Put 4 flowers or counters in a cup.", "Put 1 more. Count forwards from 4: 5."], ["Show 4 fingers. Put up 1 more: 5.", "Draw 1 more flower."],
+        (None, None, _S(["Put 4 flowers or counters in a cup.", "Put 1 more. Count forward from 4: 5."], ["Show 4 fingers. Put up 1 more: 5.", "Draw 1 more flower."],
                         "“We know 4. 1 more: 5.”", [TF5(4), FG(4)])),
     ],
     "exit": [
@@ -347,7 +347,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 3."],
           point="We see 3 dots in a line on the dice. The last number we say tells how many.", ell="Frame: “There are 3 dots.”", tier2="Put a counter on each dot.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 3}],
-          support=_S(["Put 3 counters on the dots.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."],
+          support=_S(["Put 3 counters on the dots.", "Move each one as you count: 1, 2, 3."], ["Draw 3 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 3.”", [{"k": "dotcards", "n": 3}, {"k": "dice", "n": 1, "value": 3}])),
     _gd26(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the shape with 3 corners."],
           point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 corners.”", tier2="Trace each shape with a finger.",
@@ -498,7 +498,7 @@ def _more1(n, kind, plural, at):
                 svg=_w(stack(side(line_of(kind, n, s=78, gap=20), one(kind, 78, "#3f9b3a"), gap=40), numcards([n, n + 1, n + 2], w=70, h=84, fs=54, gap=24), gap=24)),
                 a=f"{n + 1}")
     note = dict(intro=f"In this problem there {'are' if n > 1 else 'is'} {n} {plural if n > 1 else kind} and 1 more.", point=f"★ {n} and 1 more is {n + 1}. 1 more is the next number.",
-                steps=[f"Count: {', '.join(str(i + 1) for i in range(n))}.", f"1 more: count forwards, {n} ... {n + 1}.", f"Circle {n + 1}."],
+                steps=[f"Count: {', '.join(str(i + 1) for i in range(n))}.", f"1 more: count forward, {n} ... {n + 1}.", f"Circle {n + 1}."],
                 tell="“Do not start again. Count on 1.”", ell=f"Frame: “1 more than {n} is {n + 1}.”", tier2=f"Put {n} counters down. Add 1. Count all.",
                 watch=f"Circling {n}. Response: “There is 1 more {kind}. Count all of them: {n + 1}.”",
                 stuck="Reteach the prerequisite: say the next number: point to a number on a 1 to 5 track and step 1 box along.",

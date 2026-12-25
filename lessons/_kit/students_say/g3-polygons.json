@@ -5,7 +5,7 @@
   "20666fac6c": "I *count on* / in minutes. | 4:20, [4:30]. / 20 minutes after 4:10 / is [4:30].",
   "7dc580b746": "I add in *any order*. / 12 and 8 make [20]. | 12 + 8 = [20]. / [20] + 6 = [26].",
   "54413c79bf": "10 ones or more? / I *exchange* 10 ones / for 1 ten. | 3 + 9 = [12]. / 60 + 20 + 10 = [90]. / 63 + 29 = [92].",
-  "c5ac5164ab": "I tick *each side*. | A hexagon has [6] sides.",
+  "c5ac5164ab": "I check *each side*. | A hexagon has [6] sides.",
   "ba2206d062": "I add *all 4* sides. | 5 + 2 + 5 + 2 / = [14] cm.",
   "b32f627e68": "A square has / 4 *equal sides*. | I circle [B].",
   "367f11af5a": "*Regular* means equal sides / and equal angles. | It is regular when / all the [sides] / and all the [angles] are equal.",
@@ -24,6 +24,8 @@
   "61c2c5c299": "Not a quadrilateral: / *not 4* sides. | For example, / a [triangle] and a [pentagon].",
   "adfde771b2": "The number of *sides* / gives the name. | 8 sides: [octagon]. / Its sides are [equal].",
   "e7a0a81cd7": "*Regular*: all sides / are 5 cm. | 5 × 5 = [25] cm.",
-  "bb521dc389": "*Regular*: all sides / are 4 inches. | 8 × 4 = [32] inches."
+  "bb521dc389": "*Regular*: all sides / are 4 inches. | 8 × 4 = [32] inches.",
+  "cf47adc3d5": "I count the *straight sides*. | [5] straight sides: / it is a [pentagon].",
+  "3ad3503b1a": "*Regular*: all sides / are 7 cm. | 3 × 7 = [21] cm."
  }
 }

@@ -1,5 +1,5 @@
 """Shared helpers for year batch yb77 (K W01 count objects from a larger group; G2 W01 represent numbers to 100;
-G4 W02 10/100/1,000/10,000/100,000 more or less, compare and order to 100,000, number line to 1,000,000, partition to
+G4 W02 10/100/1,000/10,000/100,000 more or less, compare and order to 100,000, number line to 1,000,000, break apart to
 1,000,000; G5 W02 add and subtract integers, compare and order any integers, number line to 10,000,000, round any
 integer). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb66 note and sheet helpers and adds big, plain pictures: a place value chart with any columns (digits or
@@ -116,7 +116,7 @@ def nl(lo, hi, n, labels="ends", arrows=(), boxes=(), w=700, fs=None, small=0, m
     labels: "ends" (only the ends), "all" (every mark), or a set of mark indexes to label.
     arrows: values to point at with a red arrow from above (an arrow at a value between marks is fine).
     arrow_labels: letters over the arrows (e.g. "A"). boxes: mark indexes with an empty answer box under them.
-    small: small ticks inside each interval (e.g. 1 = one midpoint tick). hl: (i, j) shade intervals i..j in blue."""
+    small: small tick marks inside each interval (e.g. 1 = one midpoint check). hl: (i, j) shade intervals i..j in blue."""
     fs = fs or (24 if max(len(fmt(lo)), len(fmt(hi))) > 7 else 27)
     mg = max(60, max(len(fmt(int(lo))), len(fmt(int(hi)))) * fs * 0.3 + 12)
     x0, x1 = mg, w - mg

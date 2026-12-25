@@ -1,4 +1,4 @@
-"""G2 · Partition the whole (support block, G2 W08).
+"""G2 · Break apart the whole (support block, G2 W08).
 Sources: WRM Y3 Summer Block 1 (Fractions B) Step 3 teaching slides and its Guide D teaching guide (Curriculum Hub;
 site Grade 2 resources, block 8 step 3). Pictures are redrawn (defs/_yb24.py, defs/_g3_fractions.py): bars split into
 equal parts with the parts of 1 whole in different colors, fraction part-whole models with 1 as the whole, and
@@ -18,7 +18,7 @@ L = dict(
     id="G2_Partition_the_whole", warm_h=30, check_h=48,
     tools=["fractionbar", "partwhole", "barmodel", "numberline"],
     grade="Grade 2",
-    title="Partition the whole",
+    title="Break apart the whole",
     ican="I can split 1 whole into fraction parts and find the missing part.",
     ccss="4.NF.B.3",
     wrm="WRM Year 3 · Summer Block 1 · Step 3",
@@ -82,7 +82,7 @@ L["warm4"] = [
 L["student_intro"] = "In this lesson we will split 1 whole into fraction parts. We find the part that is missing to make 1 whole."
 
 # ---------- Guide D (Y3 Sum B1 Step 3), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 1 · Step 3 · Partition the whole"
+L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 1 · Step 3 · Break apart the whole"
 L["guide_url"] = "https://drive.google.com/file/d/1o_TU-d2nBuvbKZFv2ipk3j2ZhDMFY4VO/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A whole can be split into fraction parts that add back to 1 whole; when the numerator and the denominator are the same, the fraction is 1: “The whole is divided into ___ equal parts. 1 = ___ + ___.”</p>
@@ -92,10 +92,10 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiplication facts (fluency), money (last term), place value (last month), fractions (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bond: 10 = 6 + 4.</li><li>Name a shaded fraction: 2 fifths.</li><li>Count the equal parts: 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if number bonds are not secure, students cannot find the missing part. Run a part-whole model with 10 and a part of 6, then 7, before the main task.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it: 1</li><li><b>partition</b> = split into parts</li><li><b>denominator</b> = how many equal parts in 1 whole</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it: 1</li><li><b>break apart</b> = split into parts</li><li><b>denominator</b> = how many equal parts in 1 whole</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts is the whole split into?”</li><li>“What do you notice when the numerator and the denominator are the same?”</li><li>“You have ___ sevenths. How many more to make a whole?”</li></ul>
 <h4>Routine</h4><p>Read it, shade it, say “shaded, not shaded”, write the sum.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>All 4 quarters shaded: 4/4 = 1.</li><li>Partition 1 into 1 third and 2 thirds; say it both ways.</li><li>Mo and Dana: find the missing part to make 1.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>All 4 quarters shaded: 4/4 = 1.</li><li>Break apart 1 into 1 third and 2 thirds; say it both ways.</li><li>Mo and Dana: find the missing part to make 1.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writing the same fraction as the missing part (3/7 + 3/7):</b> “Shade 3. How many parts are left?”</li><li><b>Adding the denominators (3/7 + 4/7 = 7/14):</b> “Same parts, so the denominator stays. Add only the numerators.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the shaded parts, partner B counts the parts not shaded; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Says 6/6 is not 1:</b> “Every part is shaded. That is the whole.”</li><li><b>Missing a way with quarters:</b> “Start at 1 quarter and go in order.”</li></ul>
@@ -112,7 +112,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier, 3 and 4 harder.",
     ell="Read each box aloud once. Point to the key word.", tier2="Multiplication chart, play dirham coins, base 10 for 604, fraction strips.",
     watch="Students who stop at box 1. Response: “Do box 2 next. Then try box 3.”")
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, partition, denominator.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, break apart, denominator.",
     point="1 whole is all its equal parts, so the numerators of the parts add to the denominator: 3 sevenths + 4 sevenths is 7 sevenths, 1 whole.",
     ell="Pre-teach: whole (hands around the full bar), partition (cut the bar with your hand), denominator (point to the bottom number).",
     student="“I have 3 sevenths, so I need 4 more sevenths to make 1 whole.” Choral, partner, alone.",

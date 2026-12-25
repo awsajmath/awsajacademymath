@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many vertices does a hexagon have?",
    "look_for": {
     "right": "5: 6 vertices · 6: 5 sides · 7: B",

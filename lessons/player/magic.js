@@ -1288,7 +1288,7 @@
   }
   // ----- choices: the sheet's choice boxes; on the slides, the words of a "Circle ..." problem's frame -----
   function items(ans) {
-    const o = noParen(ans).split(/\s*(?:,(?!\d{3})|·|;|\||\band\b|\bor\b|\.(?=\s|$))\s*/i).map(norm).map(s => s.replace(/^(circle|tick|choose)\s+/, '')).filter(Boolean);
+    const o = noParen(ans).split(/\s*(?:,(?!\d{3})|·|;|\||\band\b|\bor\b|\.(?=\s|$))\s*/i).map(norm).map(s => s.replace(/^(circle|(?:tick|check(?: off)?)|choose)\s+/, '')).filter(Boolean);
     return o.concat(o.map(s => s.replace(/^(the|a|an)\s+/, '')).filter(s => !o.includes(s)));   // "the pear" is the choice "pear"
   }
   function choicesOf(prob, sheet, ans) {
@@ -1304,7 +1304,7 @@
       }
       return { all, right };
     }
-    if (!ans || !/\b(circle|choose|tick|which|pick|true or false|yes or no|odd one)\b/i.test(prompt(prob))) return { all: [], right: [] };
+    if (!ans || !/\b(circle|choose|(?:tick|check(?: off)?)|which|pick|true or false|yes or no|odd one)\b/i.test(prompt(prob))) return { all: [], right: [] };
     const frames = [...prob.querySelectorAll('.frame')].filter(f => !f.querySelector('.sbox, .mg-blank'));
     return { all: frames, right: frames.length ? it : [] };
   }

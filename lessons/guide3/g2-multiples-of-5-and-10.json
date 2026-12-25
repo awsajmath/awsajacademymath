@@ -21,7 +21,7 @@
   {"n": 19, "say": "Count in 5s along the track to find the mistake.", "ask": "What should 469 be?", "look_for": {"right": "469 should be 470", "mistake": "Circles 475: sees the jump from 469 to 475 is not 5."}},
   {"n": 20, "say": "Look at the ones digit of each number.", "ask": "Where does 60 go in the sort?", "look_for": {"right": "35, 45 · 60, 100 · 82, 17", "mistake": "Putting 60 in 5s, not 10s."}},
   {"n": 21, "say": "Let's check your You Do answers.", "ask": "Where does 60 go in the sort?", "look_for": {"right": "1: 20, 25, 35, 40 · 2: 30, 50, 60, 80 · 3: 0 · 5 or 0 · 4: 15, 40, 65, 90 · 40 and 90 · 5: 469 should be 470 · 6: 35, 45 · 60, 100 · 82, 17", "mistake": "Putting 60 in 5s, not 10s."}},
-  {"n": 22, "say": "Work alone, then tick how you feel.", "ask": "Is 90 a multiple of 5?", "look_for": {"right": "Yes and yes. The ones digit is 0.", "mistake": "Says no for 5: thinks multiples of 5 must end in 5."}},
+  {"n": 22, "say": "Work alone, then check how you feel.", "ask": "Is 90 a multiple of 5?", "look_for": {"right": "Yes and yes. The ones digit is 0.", "mistake": "Says no for 5: thinks multiples of 5 must end in 5."}},
   {"n": 23, "say": "Look at the ones digits of 35 and 80.", "ask": "Is 35 a multiple of 10?", "look_for": {"right": "False · True (35 ends in 5, so it is not a multiple of 10)", "mistake": "Saying both are true."}},
   {"n": 24, "say": "Count the 10 dh coins first, then the 5 dh coins.", "ask": "How much money is there?", "look_for": {"right": "65 dirhams (50 + 15)", "mistake": "Writes 80: counts all 8 coins in 10s."}},
   {"n": 25, "say": "Check what each coin is worth before you count.", "ask": "How much money is there?", "look_for": {"right": "40 dirhams", "mistake": "Writes 50: counts the 5 dh coins as 10 dh."}},

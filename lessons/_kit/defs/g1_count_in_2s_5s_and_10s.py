@@ -28,7 +28,7 @@ L = dict(
     tools=["hundred", "numberline", "cube", "counters", "rod"],
     grade="Grade 1",
     title="Count in 2s, 5s and 10s",
-    ican="I can count forwards and backwards in 2s, 5s and 10s.",
+    ican="I can count forward and backward in 2s, 5s and 10s.",
     ccss="1.NBT.A.1, 2.NBT.A.2",
     wrm="WRM Year 2 · Autumn Block 1 · Step 15",
     warm_domains=["Subtract", "Height", "Data", "Shapes"],
@@ -83,7 +83,7 @@ L = dict(
         dict(stars=2, prompt="Count back in 5s. Fill in the missing numbers.", work=f'<div class="vis">{trk([55, 50, None, None, 35, None], **T)}</div>', a="45, 40, 30"),
         dict(stars=2, prompt="Circle the number that does not belong.",
              work=f'<p class="frame">Count in 2s:</p>{choices([2, 4, 6, 9, 10])}<p class="frame">Count in 5s:</p>{choices([15, 20, 26, 30, 35])}', a="9 · 26"),
-        dict(stars=3, prompt="Count in 10s from 37, forwards and backwards.", work=eqs("37, {S}, {S}, {S}", "37, {S}, {S}, {S}"), a="47, 57, 67 · 27, 17, 7"),
+        dict(stars=3, prompt="Count in 10s from 37, forward and backward.", work=eqs("37, {S}, {S}, {S}", "37, {S}, {S}, {S}"), a="47, 57, 67 · 27, 17, 7"),
         dict(stars=3, prompt="Mariam counts in 5s from 0. Does Mariam say 32? Circle Yes or No. Then write why.", work=yes_no() + lines(1),
              a="No. Counting in 5s from 0, every number ends in 5 or 0. 32 ends in 2."),
     ],
@@ -206,7 +206,7 @@ L["warm4"] = [
     dict(q=f'Count the tens and ones.{svg.base10(3, 5)}<p class="frame">{BOX}</p>', a="35", slide="Count the tens and ones: 3 tens and 5 ones.",
          strand="Place value", when="last month", calc=False),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
 ]
-L["student_intro"] = "In this lesson we will count in 2s, 5s and 10s. We will count forwards and backwards."
+L["student_intro"] = "In this lesson we will count in 2s, 5s and 10s. We will count forward and backward."
 
 # ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
 def S(concrete, visual, say, tools, ideas=None):

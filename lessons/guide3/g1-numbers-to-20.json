@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "Which is greater, 6 or 9?", "look_for": {"right": "1: 7 · 2: 8 · 3: 10 · 4: 9", "mistake": "Box 4: circles 6: thinks the first number is the greater one."}},
   {"n": 4, "say": "Look at our path: today we read, write and make numbers to 20.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to read, write and make numbers to 20.", "mistake": "Talks about the warm-up, not today’s lesson."}},
   {"n": 5, "say": "Show me what you already know about numbers.", "ask": "What comes after 14?", "look_for": {"right": "5: 7, 9 · 6: 15 · 7: 7", "mistake": "5: writes 8, 9, skipping 7."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What comes after 8?", "look_for": {"right": "5: 7, 9 · 6: 15 · 7: 7", "mistake": "7: writes 70 for seven."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What comes after 8?", "look_for": {"right": "5: 7, 9 · 6: 15 · 7: 7", "mistake": "7: writes 70 for seven."}},
   {"n": 7, "say": "A teen number is 1 ten and some ones.", "ask": "How many ones are there after the full ten?", "look_for": {"right": "6 ones. 1 ten and 6 ones is 16.", "mistake": "Writes 61 for 16: puts the ones first."}},
   {"n": 8, "say": "Say each number as you go.", "ask": "What comes after 14?", "look_for": {"right": "13, 15, 18", "mistake": "Skips a number on the track."}},
   {"n": 9, "say": "Count the dots, then write the numeral and the word.", "ask": "How many dots are there?", "look_for": {"right": "6, six", "mistake": "Writes the word sicks."}},

@@ -1144,7 +1144,7 @@
           h("div", { className: "hm-gcl" }, L.map(function (g) { return h("label", { key: g.id }, h("input", { type: "checkbox", checked: !!pick[g.id], value: g.id, onChange: function (ev) { var d = Object.assign({}, pick); d[g.id] = ev.target.checked; setPick(d); } }),
             h("span", null, g.name), g.id === cur ? h("small", null, "open now") : null); })),
           h("div", { className: "hm-gbt" }, h("button", { type: "button", className: "hm-btn pri", "data-give-save": 1, onClick: save }, "Save"), h("button", { type: "button", className: "hm-btn", onClick: function () { setOpen(false); } }, "Cancel")),
-          h("p", { className: "hm-gfine", role: "status" }, msg || "Tick one or more. Untick a group to undo. Only “given” is kept: no names, no scores."))
+          h("p", { className: "hm-gfine", role: "status" }, msg || "Check one or more. Untick a group to undo. Only “given” is kept: no names, no scores."))
           : h(React.Fragment, null, h("p", { className: "hm-gq" }, "Make an instructional group first."),
             h("p", { className: "hm-gfine" }, "An instructional group is one group you teach. Give it a name on the Progress page; then each assessment you mark shows there."),
             h("div", { className: "hm-gbt" }, P.pageUrl ? h("a", { className: "hm-btn pri", href: P.pageUrl() }, "Open the Progress page") : null, h("button", { type: "button", className: "hm-btn", onClick: function () { setOpen(false); } }, "OK")))) : null);
@@ -1599,9 +1599,10 @@
   function Foot(props) {
     var P = [["howto", "How we teach"], ["ccss", "Common Core coverage"], ["fluency", "Fluency Up!"], ["boost", "Power Up!"], ["assess", "Assessments"], ["track", "My Teaching"]];
     return h("footer", { className: "hm2-foot", "data-hm2-foot": 1 },
-      h("span", { className: "hm2-fa" }, h("i", null, "A"), h("span", { className: "mono" }, "Awsaj Academy \u00b7 Doha \u00b7 SPED / ELL \u00b7 2026-2027")),
+      h("span", { className: "hm2-fa" }, h("i", null, "E"), h("span", { className: "mono" }, "Elementary Math \u00b7 Doha \u00b7 SPED / ELL \u00b7 2026-2027")),
       h("nav", { "aria-label": "Across the whole curriculum" }, P.map(function (x) { return h("button", { key: x[0], type: "button", "data-hm2-page": x[0], onClick: function () { props.onGo({ p: x[0] }); window.scrollTo(0, 0); } }, x[1]); }),
-        h("a", { href: "about.html", className: "hm2-about", "data-hm2-about": 1 }, "About this site \u203a")));
+        h("a", { href: "about.html", className: "hm2-about", "data-hm2-about": 1 }, "About this site \u203a")),
+      h("small", { className: "hm2-copy" }, "\u00a9 2027 Cultivating the Digital"));
   }
 
   // ---------- the set-up writes: My Teaching's store, and the old awsaj_class kept in sync for older code

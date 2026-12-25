@@ -48,7 +48,7 @@ L = dict(
     ido=[
         dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(P("4sq", 240), hand(4, 200), gap=80),
              a="4. “I can see 4 without counting.”",
-             notes="DO: Show a real paper plate with 4 dots like a dice for 2 seconds, then hide it. SAY: 'How many dots? Don't count. Show me on your fingers.' "
+             notes="DO: Show a real paper plate with 4 dots like a die for 2 seconds, then hide it. SAY: 'How many dots? Don't count. Show me on your fingers.' "
                    "Show the slide. SAY: 'I saw 2 at the top and 2 at the bottom. That is 4. I did not count. I can subitize 4.' Children show 4 fingers. All say: 'I can see 4 without counting.'"),
         dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(P("5line", 260), hand(5, 200), gap=70),
              a="5. A line of 5 dots.",
@@ -106,7 +106,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>subitize</b> = see how many in a flash</li><li><b>without counting</b> = no touching, no 1, 2, 3</li><li><b>same</b> = the same number</li></ul>
 <h4>Teacher words</h4><ul><li>“How many? Show me on your fingers.”</li><li>“How did you see it?”</li><li>“Where are the 2? Where are the 3?”</li></ul>
 <h4>Routine</h4><p>Flash, hide, fingers up, say how you saw it, then count once to check.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Flash 4 like a dice: 2 and 2.</li><li>Flash 5 in a line: 3 and 2.</li><li>Show the hand with the same number.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Flash 4 like a die: 2 and 2.</li><li>Flash 5 in a line: 3 and 2.</li><li>Show the hand with the same number.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts each dot:</b> flash faster. “What groups did you see?”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Flash plates of 4 and 5 in new arrangements, match numerals to plates, find a partner with the same plate, then bean-bag swat on numeral cards 1 to 5.</p>
 <h4>Watch for</h4><ul><li><b>Thinks a new arrangement is a new number:</b> “Different place, same number.” Count once to check.</li></ul>""",
@@ -237,7 +237,7 @@ _add26(L, {
            "“I see 4, so I go to 4.”", [_F(4, "scatter"), {"k": "numcards", "from": 1, "to": 5}]),
     ],
     "youdo": [
-        _S(["Make 3 plates: 4, 5 like a dice, 5 in a line.", "Look at each: is it 4?"], ["Look at each plate.", "Color the one you see as 4."],
+        _S(["Make 3 plates: 4, 5 like a die, 5 in a line.", "Look at each: is it 4?"], ["Look at each plate.", "Color the one you see as 4."],
            "“4 in a diamond is still 4.”", [_F(4), _F(5)]),
         _S(["Make a plate of 5 (a cross) and a plate of 3 (a line).", "Show the same on your fingers."], ["Look at a plate. Show fingers.", "Draw a line to the hand that matches."],
            "“The cross is 5, a whole hand. The line is 3.”", [_F(5), _F(3, "line"), _FG(5)]),
@@ -346,14 +346,14 @@ from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
 # decision 7: a partly worked We Do 1 (the I Do type): the first plate is done (5 dots, 5 fingers); children show the second plate
 add_problem(L, "wedo", dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(frame(side(P("5dice", 190), hand(5, 150), gap=24), pad=10), P("4sq", 220), gap=80),
                             a="4. “I can see 4 without counting.”",
-                            notes="Partly worked: the first plate is done: 5 dots, 5 fingers. Flash the second plate (4 like a dice) for 2 seconds. Children show 4 fingers and say the stem."),
+                            notes="Partly worked: the first plate is done: 5 dots, 5 fingers. Flash the second plate (4 like a die) for 2 seconds. Children show 4 fingers and say the stem."),
             dict(intro="In this problem we finish the last step.", point="The first plate is done: 5. We look at the next plate and just know: 2 and 2 is 4.",
                  steps=["Point to the first plate and hand: “5 dots. 5 fingers.”", "Flash the second plate for 2 seconds.", "Children show 4 fingers. All say: “I can see 4 without counting.”"],
                  say="“This one is done: 5. Look at the next plate. Do not count. How many?”", student="“4. I can see 4 without counting.”",
-                 ell="Frame: “I can see ___ without counting.”", tier2="Flash a real plate with 4 counters like a dice.",
+                 ell="Frame: “I can see ___ without counting.”", tier2="Flash a real plate with 4 counters like a die.",
                  watch="Showing 5 (copies the first plate). Response: “Look again. 2 on top, 2 below.”",
                  stuck="Reteach the prerequisite: see 1, 2 and 3 without counting. Flash dot plates of 2 and 3, then 2 and 2.", tools=[_F(4, "dice", [2, 2]), _FG(4)]),
-            _S(["Put 4 counters on a plate like a dice.", "Show it for 2 seconds. Hide it.", "Show 4 fingers."], ["Point to the first plate and hand: 5 and 5.", "Look at the next plate: 2 and 2."],
+            _S(["Put 4 counters on a plate like a die.", "Show it for 2 seconds. Hide it.", "Show 4 fingers."], ["Point to the first plate and hand: 5 and 5.", "Look at the next plate: 2 and 2."],
                "“2 on top and 2 below. I just know: 4.”", [_F(4), _FG(4)]),
             best=[FD(4, "dice", parts=[2, 2]), DC(4, "dice", parts=[2, 2]), FG(4)], tools=(FG(4), DC(4, "dice", parts=[2, 2])),
             nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[3, 4, 5], answer=4,

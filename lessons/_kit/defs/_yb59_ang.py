@@ -2,7 +2,7 @@
 angles in polygons). Not a lesson (the leading underscore keeps it from auto-loading).
 Every angle is drawn to its true size: a polygon is built from its interior angles (and some side lengths), so a
 quadrilateral marked 120° really has a 120° corner. Pictures: angles around a point (rays from one dot, each angle
-with its own arc and label, right angles as squares), polygons with interior angle arcs, equal-side ticks, parallel
+with its own arc and label, right angles as squares), polygons with interior angle arcs, equal-side tick marks, parallel
 arrows and the triangles from one vertex, and shapes that meet at a point. Every picture uses svg._svg."""
 import math
 import svg
@@ -151,7 +151,7 @@ def poly(angles=None, lens=None, pts=None, labels=None, s=180, fs=44, fill="#cfe
          vlabels=None, rot=0, arcs=True, write=False, vdots=False):
     """a polygon drawn to its true angles, about s px per unit of length. angles + lens (see build) or pts (math
     coords). labels: one per vertex (number = degrees, letter / '?' = red unknown, None = no label).
-    ticks: groups of side indexes with equal-length ticks [(0, 2), (1, 3)]; side i joins vertex i and i + 1.
+    tick marks: groups of side indexes with equal-length tick marks [(0, 2), (1, 3)]; side i joins vertex i and i + 1.
     par: groups of parallel sides with arrows. diags: a vertex index: dashed lines from it to every other vertex
     (the triangles). vlabels: letters at the vertices (outside). rot: turn the whole shape (degrees)."""
     P = pts or build(angles, lens)

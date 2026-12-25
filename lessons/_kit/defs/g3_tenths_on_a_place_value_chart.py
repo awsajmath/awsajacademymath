@@ -332,7 +332,7 @@ done(L, warm=[
     W("In this box we find the perimeter of a rectangle 8 cm by 3 cm.", ["Label all 4 sides: 8, 3, 8, 3.", "Add them: 8 + 3 + 8 + 3.", "22 cm."],
       "Perimeter is the distance all the way around.", "Frame: “The perimeter is ___ cm.”", "Draw the rectangle on cm grid paper and count around the edge.",
       "Writing 11 (2 sides) or 24 (the area). Response: “Walk a finger around the edge.”", [GRID(8, 3)],
-      S(["Make the rectangle with straws: 2 of 8 cm and 2 of 3 cm.", "Lay them end to end: 22 cm."], ["Draw the rectangle. Write 8, 3, 8, 3 on the sides.", "Tick each side as you add it."], "“All 4 sides.”", [GRID(8, 3)])),
+      S(["Make the rectangle with straws: 2 of 8 cm and 2 of 3 cm.", "Lay them end to end: 22 cm."], ["Draw the rectangle. Write 8, 3, 8, 3 on the sides.", "Check off each side as you add it."], "“All 4 sides.”", [GRID(8, 3)])),
 ], sup={
     "prereq": [
         S(["Fold a strip into 10 parts. Shade 7.", "7 tenths: 0.7."], ["Draw an O t chart: 0, 7.", "Read: 0.7."], "“7 tenths is 0.7.”", [DG(7, grid=10), OT("0.7")]),

@@ -1,11 +1,11 @@
-"""Statistics bank (warmups-all): tally charts, pictograms, bar charts, line plots and two-way tables, as the G2 lessons
-teach them, plus long-term review of sorting and counting (K), tally charts and pictograms (G1) and bar charts (G2).
+"""Statistics bank (warmups-all): tally charts, picture graphs, bar charts, line plots and two-way tables, as the G2 lessons
+teach them, plus long-term review of sorting and counting (K), tally charts and picture graphs (G1) and bar charts (G2).
 Contract: bank/__init__.py. Drawings and the code that reads them back: bank/stats_draw.py.
 
 Question types are adapted from our own lessons (defs/g2_*.py: read a value, how many more, the total, the most; the
-missing scale number; the pictogram row for a number) and from the usual daily-review styles; numbers, words and
+missing scale number; the picture graph row for a number) and from the usual daily-review styles; numbers, words and
 drawings are our own. solve() reads the data back out of the drawing (bar heights against the drawn scale, symbols x
-the key, tally marks, X marks over a tick, the printed table cells, the objects of each kind), checks it is the data the
+the key, tally marks, X marks over a check mark, the printed table cells, the objects of each kind), checks it is the data the
 item was made from, and works the answer out again.
 """
 import math
@@ -15,8 +15,8 @@ from . import stats_draw as D
 
 SKILLS = {
     'tally': 'read a tally chart: how many, how many more, the total',
-    'readpicto': 'read a pictogram with a key (1, 2, 5, 10; half symbols): how many, how many more, the total, the most',
-    'drawpicto': 'circle the pictogram row that shows a number (the key)',
+    'readpicto': 'read a picture graph with a key (1, 2, 5, 10; half symbols): how many, how many more, the total, the most',
+    'drawpicto': 'circle the picture graph row that shows a number (the key)',
     'readbar': 'read a bar chart (scale in 1s, 2s, 5s, 10s): how many, how many more, the total, the most',
     'scale': 'the missing number on a bar chart scale',
     'lineplot': 'read a line plot of lengths: how many, the most, how many more, the total',
@@ -31,7 +31,7 @@ G = I.G_ORDER
 def skill_of(title, grade):
     t = title.lower()
     rules = [('two-way', 'twoway'), ('two way', 'twoway'), ('line plot', 'lineplot'), ('draw bar', 'scale'),
-             ('bar', 'readbar'), ('block diagram', 'readbar'), ('draw pictogram', 'drawpicto'), ('pictogram', 'readpicto'),
+             ('bar', 'readbar'), ('block diagram', 'readbar'), ('draw picture graph', 'drawpicto'), ('pictogram', 'readpicto'),
              ('picture graph', 'readpicto'), ('tally', 'tally'), ('collect', 'tally'), ('table', 'twoway'), ('sort', 'sort')]
     for k, v in rules:
         if k in t: return v
@@ -209,7 +209,7 @@ def tally(grade, level, rng):
                steps, dict(q, cats=cats, vals=vals))
 
 
-# ---------------------------------------------------------------- pictogram
+# ---------------------------------------------------------------- picture graph
 def _picto_data(gi, sup, rng, n):
     if gi <= 2 and sup: key, half = 1, False
     elif gi <= 2: key, half = rng.choice([1, 2]), False

@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Count backwards within 10",
+  "subtitle": "Count backward within 10",
   "grade": "K",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Count back from 5. Write the numbers.\" Point to the picture.",
    "ccss": "",
    "source_lesson": {
-    "title": "Count backwards within 10",
+    "title": "Count backward within 10",
     "url": "lessons/k-count-backwards-within-10/",
     "problem": "Exit 1"
    },
@@ -52,7 +52,7 @@
    "read_aloud": "Say: \"What comes before 8?\"",
    "ccss": "",
    "source_lesson": {
-    "title": "Count backwards within 10",
+    "title": "Count backward within 10",
     "url": "lessons/k-count-backwards-within-10/",
     "problem": "Exit 2"
    },

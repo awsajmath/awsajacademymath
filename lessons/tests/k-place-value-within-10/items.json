@@ -88,7 +88,7 @@
     },
     {
      "id": "K_Count_backwards_within_10",
-     "title": "Count backwards within 10",
+     "title": "Count backward within 10",
      "week": "W03",
      "codes": [
       "K.CC.A.1"
@@ -417,7 +417,7 @@
        "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
+        "title": "Count backward within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "week": "W03",
         "problem": "Exit ticket 1",
@@ -754,7 +754,7 @@
        "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
+        "title": "Count backward within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "week": "W03",
         "problem": "You Do 4",
@@ -955,7 +955,7 @@
     },
     {
      "id": "K_Count_backwards_within_10",
-     "title": "Count backwards within 10",
+     "title": "Count backward within 10",
      "week": "W03",
      "codes": [
       "K.CC.A.1"
@@ -1284,7 +1284,7 @@
        "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
+        "title": "Count backward within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "week": "W03",
         "problem": "Exit ticket 1",
@@ -1621,7 +1621,7 @@
        "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
+        "title": "Count backward within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "week": "W03",
         "problem": "You Do 4",
@@ -1822,7 +1822,7 @@
     },
     {
      "id": "K_Count_backwards_within_10",
-     "title": "Count backwards within 10",
+     "title": "Count backward within 10",
      "week": "W04",
      "codes": [
       "K.CC.A.1"
@@ -2090,7 +2090,7 @@
        "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
+        "title": "Count backward within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "week": "W04",
         "problem": "Exit ticket 1",
@@ -2427,7 +2427,7 @@
        "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
+        "title": "Count backward within 10",
         "url": "/lessons/k-count-backwards-within-10/",
         "week": "W04",
         "problem": "You Do 4",

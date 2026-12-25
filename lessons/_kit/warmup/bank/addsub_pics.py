@@ -163,7 +163,7 @@ def count_groups(s):
 
 # ---------------------------------------------------------------- number line with jumps
 def jump_line(marks, jumps, unknown=None, tick=1, w=340, fs=28, labels=True):
-    """A number line from min(marks) to max(marks): ticks every `tick`, the marks labeled underneath (the unknown one
+    """A number line from min(marks) to max(marks): tick marks every `tick`, the marks labeled underneath (the unknown one
     as a box with ?; a label too close to the one before drops to a second row), and jumps [(from, to, label)] as
     orange arcs above with their labels (label '' = no label). Compact: about 1.7 wide to 1 high."""
     lo, hi = min(marks), max(marks)

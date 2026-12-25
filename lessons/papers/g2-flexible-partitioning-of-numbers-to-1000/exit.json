@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Flexible partitioning of numbers to 1,000",
+  "subtitle": "Break apart numbers to 1,000 in different ways",
   "grade": "G2",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "2.NBT.A.3",
    "source_lesson": {
-    "title": "Flexible partitioning of numbers to 1,000",
+    "title": "Break apart numbers to 1,000 in different ways",
     "url": "lessons/g2-flexible-partitioning-of-numbers-to-1000/",
     "problem": "Exit 1"
    },
@@ -52,7 +52,7 @@
    "read_aloud": "Say: \"Circle True or False. 400 + 50 + 4 = 300 + 150 + 4\"",
    "ccss": "2.NBT.A.3",
    "source_lesson": {
-    "title": "Flexible partitioning of numbers to 1,000",
+    "title": "Break apart numbers to 1,000 in different ways",
     "url": "lessons/g2-flexible-partitioning-of-numbers-to-1000/",
     "problem": "Exit 2"
    },
@@ -60,7 +60,7 @@
    "answer_full": "True. Both make 454.",
    "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
    "teacher": {
-    "introduce": "In this problem we check if two partitions are equal.",
+    "introduce": "In this problem we check if two ways to break apart are equal.",
     "say": "“Read it yourself. Add each side.”",
     "ell": "Read the prompt aloud.",
     "tier2": "Allow blocks.",

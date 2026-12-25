@@ -229,7 +229,7 @@ def _add26(L, cards):
 
 _add26(L, {
     "prereq": [
-        _S(["Put 5 real shells in a line.", "Move each shell into a five frame box as you count.", "The frame is full: 5."], ["Point to each shell.", "Tick each one as you count."],
+        _S(["Put 5 real shells in a line.", "Move each shell into a five frame box as you count.", "The frame is full: 5."], ["Point to each shell.", "Check off each one as you count."],
            "“One number for each shell. The last number is how many: 5.”", [TF5(5), FG(5)]),
         _S(["Show 4 fingers.", "Put 4 counters next to each card.", "Which card matches?"], ["Point to each card and say it.", "Find the card that says four."],
            "“This numeral says 4: as many as 4 fingers.”", [{"k": "numcards", "from": 1, "to": 5}, FG(4)]),
@@ -270,7 +270,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Say the last number: 3."],
           point="The last number we say tells how many: 3.", ell="Frame: “There are 3 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 3}],
-          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1, 2, 3."], ["Point to each dot.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1, 2, 3."], ["Point to each dot.", "Check off each dot as you count."],
                      "“The last number is how many: 3.”", [{"k": "dotcards", "n": 3}, FG(3)])),
     _gd26(intro="In this box we find the small apple.", steps=["Look at the 2 apples.", "Find the small one.", "Circle it."],
           point="Small means less big. We compare the 2 apples.", ell="Frame: “This apple is small.”", tier2="Hold a big and a small real apple side by side.",

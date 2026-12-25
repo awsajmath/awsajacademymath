@@ -19,7 +19,7 @@
   {"n": 17, "say": "A multiple of 2 has an even ones digit.", "ask": "Which numbers are multiples of 2?", "look_for": {"right": "38, 102, 636", "mistake": "Circles an odd number: looks at the first digit, not the ones."}},
   {"n": 18, "say": "Add the two odd numbers, then check the ones digit.", "ask": "Is Rashid correct?", "look_for": {"right": "8 · 16 · Yes, both answers are even", "mistake": "Says No: thinks odd + odd is odd, without trying 3 + 5."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "Is odd + odd a multiple of 2?", "look_for": {"right": "1: 8, 10, 14, 16 · 2: 14, 10, 8, 4 · 3: 38, 102, 636 · 4: 8 · 16 · Yes, both answers are even", "mistake": "4: says no: thinks odd + odd is odd, without trying 3 + 5."}},
-  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "What is the next multiple of 2 after 30?", "look_for": {"right": "32 · 28", "mistake": "Writes 31 and 29: counts in 1s, not 2s."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "What is the next multiple of 2 after 30?", "look_for": {"right": "32 · 28", "mistake": "Writes 31 and 29: counts in 1s, not 2s."}},
   {"n": 21, "say": "Count on 2 and back 2.", "ask": "What is the next multiple of 2?", "look_for": {"right": "300 · 296", "mistake": "Writing 299: adding 1."}},
   {"n": 22, "say": "Look only at the ones digit.", "ask": "Is 285 even or odd?", "look_for": {"right": "Even: 518, 34, 400 · Odd: 63, 7, 285", "mistake": "Sorting 285 as even because of the 8."}},
   {"n": 23, "say": "Count the groups, then the total.", "ask": "How many groups of 2 are there?", "look_for": {"right": "6 × 2 = 12", "mistake": "Writing 6 as the total."}},

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 10% as a fraction?",
    "look_for": {
     "right": "5: 312 · 6: 5 · 7: 1 tenth (1 over 10)",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 25% of 240?",
    "look_for": {
     "right": "1: 60; 24 · 2: 38; 76",

@@ -25,7 +25,7 @@ FIXES = {
         (rf'(points to {BOX}\. ){BOX} × 5 = ({BOX}) minutes\.', r'\1I count in 5s: \2 minutes.')],
     # g3-9-times-table-and-division-facts keeps "Treble": the Same / Easier / Harder rules read that prompt (lessons/regen/strands/multdiv_rules.json)
     'pk-subitise-0-to-5': [(r'<b>subitise</b>', '<b>subitize</b>'), (r'("w": ")subitise(")', r'\1subitize\2')],
-    'pk-bonds-to-10-2-parts': [(r'car parks', 'parking lots'), (r'car park', 'parking lot')],
+    'pk-bonds-to-10-2-parts': [(r'car parks', 'parking lots'), (r'parking lot', 'parking lot')],
     'g4-subtract-whole-numbers-with-more-than-four-digits': [(r'on a holiday', 'on a trip')],
     'k-addition-add-together': CANDY + UNIT, 'k-addition-problems': CANDY + UNIT, 'k-number-bonds-to-10': CANDY + UNIT,
     'g5-solve-multi-step-problems': CANDY + UNIT, 'k-add-equal-groups': CANDY + UNIT,

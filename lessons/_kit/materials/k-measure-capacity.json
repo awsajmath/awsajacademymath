@@ -58,15 +58,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "3 per group of 3 or 4 (12 for the class with the teacher set)",
    "per": "group",
    "per_amount": 3,
    "class_total": 12,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Put 5 cups by each of 3 jugs.",
+   "example": "Put 5 cups by each of 3 pitchers.",
    "sources": [
     "Check 5",
     "Check 7",
@@ -133,7 +133,7 @@
  "screen_tools": [
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "counters",
@@ -144,6 +144,6 @@
    "name": "Unit cubes / cube towers"
   }
  ],
- "support_line": "Plastic cups (all the same), a jug, a bucket, a bottle, water or rice, a tray, cubes to tally.",
+ "support_line": "Plastic cups (all the same), a pitcher, a bucket, a bottle, water or rice, a tray, cubes to tally.",
  "problems_scanned": 34
 }

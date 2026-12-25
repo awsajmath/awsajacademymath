@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 9 + 4?", "look_for": {"right": "1: the square (on the right) · 2: 13 · 3: 40 · 4: 25", "mistake": "Box 3: circles 30 because 38 starts with 3."}},
   {"n": 4, "say": "Look at our path: today we compare two numbers using <, > and =.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to compare two groups of objects.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about tens.", "ask": "How many tens are in 45?", "look_for": {"right": "5: 4 tens 5 ones · 6: 33 · 7: 20", "mistake": "7: circles 14 because 4 is bigger than 0."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Which is greater, 14 or 20?", "look_for": {"right": "5: 4 tens 5 ones · 6: 33 · 7: 20", "mistake": "6: reads the arrow one mark off and writes 32 or 34."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Which is greater, 14 or 20?", "look_for": {"right": "5: 4 tens 5 ones · 6: 33 · 7: 20", "mistake": "6: reads the arrow one mark off and writes 32 or 34."}},
   {"n": 7, "say": "Compare the tens first, then the ones.", "ask": "Which is greater, 63 or 36?", "look_for": {"right": "63. 6 tens is more than 3 tens.", "mistake": "Compares the ones and says 36."}},
   {"n": 8, "say": "6 tens is more than 2 tens.", "ask": "How many tens are in 65?", "look_for": {"right": "65 > 25", "mistake": "Writes =: sees 5 ones in both and stops."}},
   {"n": 9, "say": "Compare the tens first.", "ask": "How many tens are in 81?", "look_for": {"right": "False. 81 has 8 tens, 18 has 1 ten. 81 > 18.", "mistake": "Agrees with Wafa and compares the ones."}},

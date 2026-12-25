@@ -3,10 +3,10 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we learn to read a timetable and find how long a journey takes.",
+   "say": "Today we learn to read a schedule and find how long a trip takes.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learn to read a timetable and find how long a journey takes.",
+    "right": "We learn to read a schedule and find how long a trip takes.",
     "mistake": "Subtracts times like whole numbers: 920 − 840 = 80 minutes."
    }
   },
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we read a timetable and find how long a journey takes.",
+   "say": "Look at our path: today we read a schedule and find how long a trip takes.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to solve word problems about distance, time, mass, money and capacity.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 09:50 + 20 minutes?",
    "look_for": {
     "right": "5: 10:10 · 6: 6 · 7: a) 5 pm",
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How long is the journey from 10:48 to 12:05?",
+   "ask": "How long is the trip from 10:48 to 12:05?",
    "look_for": {
     "right": "1: 1 h 17 min · 2: 08:23 (Bus B)",
     "mistake": "Writes 1 h 57 min: subtracts 1205 − 1048 like whole numbers."

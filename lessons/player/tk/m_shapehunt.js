@@ -23,7 +23,7 @@
   const aan = w => (/^[aeiou]/i.test(w) ? 'an ' : 'a ') + w;
   const T3 = () => window.AwsajTools3d || {};
   const D2R = Math.PI / 180, YAW = -32 * D2R, PITCH = 22 * D2R;
-  const US = t => String(t).replace(/\bcuboid\b/gi, 'rectangular prism');
+  const US = t => String(t).replace(/\b(?:cuboid|rectangular prism)\b/gi, 'rectangular prism');
   const SW = `stroke="${INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"`;
 
   /* ---------------- which shape each thing is */
@@ -263,13 +263,13 @@
     if (one === 'cube' && /this is a square/.test(q)) return T(`${Q('No')}. It is a ${Q('cube')}, a 3D shape.`, 'A square is flat. A cube is solid.', 'A square is flat. A cube is solid.', `A square? ${Q('No')}, a ${Q('cube')}`);
     if (one === 'cube' && /a cube is a 3d shape/.test(q)) return T(`It is solid, not flat. A cube is a 3D shape: ${Q('True')}.`, '3D shapes are solid.', 'A cube is a 3D shape.', `A cube is a 3D shape: ${Q('True')}`);
     if (one === 'cube' && /2d or 3d/.test(q)) return T(`The cube is solid: ${Q('3D')}. Its square face is flat: ${Q('2D')}.`, 'A flat shape is 2D. A solid shape is 3D.', 'Flat is 2D. Solid is 3D.', `Square: ${Q('2D')} Cube: ${Q('3D')}`);
-    if (one === 'cylinder' && /circle the 3d shape/.test(q)) return T(`The tin is a ${Q('cylinder')}. It is solid, so it is 3D.`, '3D shapes are solid, not flat.', 'A cylinder is a 3D shape.', `The ${Q('cylinder')} is 3D`);
+    if (one === 'cylinder' && /circle the 3d shape/.test(q)) return T(`The can is a ${Q('cylinder')}. It is solid, so it is 3D.`, '3D shapes are solid, not flat.', 'A cylinder is a 3D shape.', `The ${Q('cylinder')} is 3D`);
     if (s.ask >= 0 && s.shapes[s.ask].key === 'sphere') {
       if (/at least 1 vertex/.test(q)) return T(`A sphere has no vertices. So the answer is ${Q('False')}.`, 'It is round all over. It has no corners.', 'A sphere has 0 vertices.', `All have a vertex: ${Q('False')}`);
       if (/how many edges/.test(q)) return T(`A sphere has ${Q('0')} edges and ${Q('0')} vertices.`, 'It is round all over.', 'A sphere has 0 edges and 0 vertices.');
       if (/roll/.test(q)) return T(`A ${Q('sphere')} rolls.`, 'It has a curved surface.', 'A sphere rolls.');
     }
-    if (/which print goes/.test(q)) { if (!keys.includes('cylinder') || !keys.includes('cuboid')) return null; return T(`The tin prints a ${Q('circle')}. The box prints a ${Q('rectangle')}.`, 'The print is the shape of the face.', 'The flat face makes the print.'); }
+    if (/which print goes/.test(q)) { if (!keys.includes('cylinder') || !keys.includes('cuboid')) return null; return T(`The can prints a ${Q('circle')}. The box prints a ${Q('rectangle')}.`, 'The print is the shape of the face.', 'The flat face makes the print.'); }
     return null;
   }
   function plan(s, P) {
@@ -277,7 +277,7 @@
     const j = askOf(s, I.low); if (j >= 0 && s.objs.some(o => o.want === j)) s.ask = j;
     const t = tail(s, I); if (t === 'no') return null; const p = plan0(s); if (!p) return null;
     if (j >= 0) { const f = p.steps[0].run; p.steps[0].run = S => { S.ask = j; f(S); }; }
-    if (t) { const L = p.steps[p.steps.length - 1], head = L.say.split('<span class="dm-whyl"')[0]; L.say = (/^It is|^The tin is/.test(t.t) || /tin prints/.test(t.t) || s.ask >= 0 ? '' : '') + (/^The tin (is|prints)/.test(t.t) ? '' : head + ' ') + t.t + EQ.end(t.why, t.echo);
+    if (t) { const L = p.steps[p.steps.length - 1], head = L.say.split('<span class="dm-whyl"')[0]; L.say = (/^It is|^The (?:tin|can) is/.test(t.t) || /(?:tin|can) prints/.test(t.t) || s.ask >= 0 ? '' : '') + (/^The (?:tin|can) (is|prints)/.test(t.t) ? '' : head + ' ') + t.t + EQ.end(t.why, t.echo);
       p.eq = d => `<span class="eq-op">${esc((t.e || t.t.replace(/\.$/, '')).replace(/<[^>]*>/g, m => /class="dm-a"/.test(m) ? '\u0001' : '\u0002')).replace(/\u0001[^\u0002]*\u0002/g, m => '</span>' + EQ.a(m.slice(1, -1), d) + '<span class="eq-op">')}</span>`; }
     return p;
   }

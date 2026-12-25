@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "How do you write 23 out of 100 as a decimal?",
    "look_for": {
     "right": "5: 2 · 6: 0.23 · 7: 60 ( 6/10 = 60/100 )",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is each of the 5 parts worth?",
    "look_for": {
     "right": "1: 54%. 46%. · 2: 40% (each part is 20%).",

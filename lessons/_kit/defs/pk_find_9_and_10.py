@@ -268,7 +268,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 6."],
         point="The last number we say tells how many: 6.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
         watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 6}],
-        support=_S(["Put a counter on each dot.", "Count: 1 to 6."], ["Draw 6 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 6.”",
+        support=_S(["Put a counter on each dot.", "Count: 1 to 6."], ["Draw 6 dots like the dice.", "Check off each dot as you count."], "“The last number tells how many: 6.”",
                    [{"k": "dotcards", "n": 6}, {"k": "fingers", "n": 6}])),
     _gd(intro="In this box we find the day picture.", steps=["Look at the 2 skies.", "Find the sun.", "Circle the day picture."],
         point="In the day the sky is light and we see the sun.", ell="Frame: “It is day. I see the sun.”", tier2="Show a day photo and a night photo.",

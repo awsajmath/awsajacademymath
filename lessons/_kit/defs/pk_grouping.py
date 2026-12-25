@@ -1,9 +1,9 @@
 """PK4 · Grouping (W33).
-Sources: WRM Reception Summer Block 4 (Sharing and grouping) Step 4: the teaching slides (biscuits that need buttons:
-6 buttons, 3 on each biscuit: 2 groups of 3; 9 buttons in 3s: 3 groups; 8 buttons in 2s: 4 groups; your turn:
-The Gingerbread Man, biscuits and raisins), the step page (notes and guidance, key questions, sentence stems,
+Sources: WRM Reception Summer Block 4 (Sharing and grouping) Step 4: the teaching slides (cookies that need buttons:
+6 buttons, 3 on each cookie: 2 groups of 3; 9 buttons in 3s: 3 groups; 8 buttons in 2s: 4 groups; your turn:
+The Gingerbread Man, cookies and raisins), the step page (notes and guidance, key questions, sentence stems,
 adult-led ideas: relay teams of 4, 3 seeds in each plant pot, 12 cubes in towers of 2) and its Guide D teaching
-guide (leftovers: 7 seeds in pots of 3). All pictures are redrawn; buttons are raisins on round biscuits."""
+guide (leftovers: 7 seeds in pots of 3). All pictures are redrawn; buttons are raisins on round cookies."""
 from lessons import _gd
 from defs._pk_a import side, stack, frame, numcards, balance, dice, choose
 from defs._w07_k import _w
@@ -276,7 +276,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
         point="The last number we say tells how many: 4.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
         watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 4}],
-        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3, 4."], ["Draw 4 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 4.”",
+        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3, 4."], ["Draw 4 dots like the dice.", "Check off each dot as you count."], "“The last number tells how many: 4.”",
                    [{"k": "dotcards", "n": 4}, {"k": "fingers", "n": 4}])),
     _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Find 3 sides and 3 corners.", "Circle the triangle."],
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle.” Trace 3 sides in the air.", tier2="Feel a triangle card and count the corners.",

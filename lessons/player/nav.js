@@ -261,6 +261,16 @@
         (menu && ok && rowOpen[k] ? `<div class="pm-sub">${body()}</div>` : ''); };
     const sw = (k, t) => `<label class="pm-chip"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span>${t}</span></label>`;
     let h = `<div class="nph"><b>${LU('printer')} Print</b><button class="npx" data-x="1" title="Close (Esc)" aria-label="Close">${LU('x')}</button></div><div class="npb">`;
+    // Number Fluency is on the screen: its own sheets come first, the lesson's papers under them (Tim 24 Dec)
+    const NF = window.AwsajNF, np = NF && NF.prints && NF.prints();
+    if (np) {
+      const nb = ([k, t, s]) => `<button class="pm-nfb" data-nfp="${k}">${LU('printer')}<span><b>${esc(t)}</b><small>${esc(np.days > 1 && k !== 'ans' ? 'A new page each day' : s)}</small></span></button>`;
+      h += `<div class="pm-nf" role="group" aria-label="Number Fluency sheets"><div class="pm-nfh">${LU('zap')}<span><b>Number Fluency</b><small>${esc(np.title)} · new problems of the same kind</small></span></div>` +
+        (np.main.length ? `<div class="pm-nfg">${np.main.map(nb).join('')}</div>` : '<div class="npnote">Loading the sheets…</div>') +
+        `<div class="pm-nfo"><span>Days</span><span class="pm-nfd" role="group" aria-label="How many days">${[1, 2, 3, 4, 5, 10].map(v => `<button data-nfd="${v}" class="${v === np.days ? 'on' : ''}" aria-pressed="${v === np.days}">${v}</button>`).join('')}</span><button class="pm-nfk${np.key ? ' on' : ''}" data-nfk="1" aria-pressed="${np.key}">${LU(np.key ? 'check' : 'x', 'lu-s')} Answer key</button></div>` +
+        (np.more.length ? `<button class="pm-nfm" data-dd="nf" aria-expanded="${!!ddOpen.nf}">More kinds of sheet ${LU(ddOpen.nf ? 'chevron-up' : 'chevron-down', 'lu-s')}</button>${ddOpen.nf ? `<div class="pm-nfg">${np.more.map(nb).join('')}</div>` : ''}` : '') +
+        `</div><div class="pm-mh">This lesson’s papers</div>`;
+    }
     // the Short lesson (short.js): when it is on, its set comes first (teaching slides, assistant pages, student sheets)
     const SH = window.AwsajShort; if (SH && (SH.on() || (SH.menu && SH.menu())) && SH.printRows) h += SH.printRows();
     h += dd('stu', 'users', 'For students', 'Sheets, practice, cards');
@@ -273,7 +283,7 @@
       const RG = window.AwsajRegen;
       if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
       // Mastery Practice (mastery.js): its pages open in a new tab, to print there; the answer key is at the foot of the panel
-      if (L.masteryHtml) h += `<a class="pm-build" style="text-decoration:none" href="${esc(L.masteryHtml)}" target="_blank" rel="noopener">${LU('file-text')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a>`;
+      if (L.masteryHtml) h += `<a class="pm-build" style="text-decoration:none" href="${esc(L.masteryHtml)}&amp;print" target="_blank" rel="noopener">${LU('file-text')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a>`;
       // Homework (homework.js): the paper opens in a new tab, to print there
       const HW = window.AwsajHomework, hw = HW && HW.print;
       if (hw) h += `<a class="pm-build" style="text-decoration:none" href="${esc(hw)}" target="_blank" rel="noopener">${LU('house')}<span><b>Homework</b><small>The homework paper, to send home</small></span>${LU('external-link', 'lu-s')}</a>`;
@@ -292,7 +302,7 @@
       h += row('mats', 'list', 'Materials list', 'What to get ready: manipulatives and how many', '', null);
     }
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
-    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? (POP ? 'See the pages, then print or save as PDF' : 'Opens in a new tab: print or save as PDF there') : 'Tick at least one row'}</small></button>`;
+    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is checked<small>${n ? (POP ? 'See the pages, then print or save as PDF' : 'Opens in a new tab: print or save as PDF there') : 'Check at least one row'}</small></button>`;
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
     // the warm-up and exit ticket as papers of their own (partbar.js finds them); the lesson's own are in the Student sheet's Parts
     if (L.warmPaper || L.exitPaper) h += `<div class="pp-more">On their own: ${[open(L.warmPaper, 'Quick facts warm-up'), open(L.exitPaper, 'Exit ticket')].filter(Boolean).join(' · ')}</div>`;
@@ -313,6 +323,8 @@
     const b = e.target.closest('button'); if (!b) return;
     /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
     if (b.dataset.x) return POP ? POP.close() : closeAll();
+    if (b.dataset.nfp) { closeAll(); return window.AwsajNF.print(b.dataset.nfp); }
+    if (b.dataset.nfd || b.dataset.nfk) { window.AwsajNF.printSet(b.dataset.nfd ? 'days' : 'key', b.dataset.nfd); return renderPrint(); }
     if (b.dataset.shortgo) { closeAll(); return window.AwsajShort.print(b.dataset.shortgo); }
     if (b.dataset.shortset) { closeAll(); return window.AwsajShort.open(); }
     if (b.dataset.build) { closeAll(); return window.AwsajRegen && window.AwsajRegen.xpBuilder(); }

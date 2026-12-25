@@ -244,7 +244,7 @@ _sup26(L, {
            ["Draw a line from each counter to one on the other plate.", "Every counter has a partner: yes."],
            "“Every counter has a partner, so the plates are the same.”", [_EG(6)]),
         _S(["Make a line of 6 counters and a line of 5.", "Touch and count each line.", "Put the card 6 by the line of 6."],
-           ["Tick each counter as you count.", "Write the number under each group: 6 and 5."],
+           ["Check off each counter as you count.", "Write the number under each group: 6 and 5."],
            "“The last number we say tells how many.”", [{"k": "counters", "n": 6, "color": "red", "rows": 3}, {"k": "counters", "n": 5, "color": "yellow", "rows": 3}]),
     ],
     "ido": [
@@ -291,7 +291,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots on the dice.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 6."],
           point="The last number we say tells how many. 6 dots: 2 rows of 3.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Counting a dot twice and saying 7. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 6}],
-          support=_S(["Put a counter on each of the 6 dots.", "Move each one off as you count: 1 to 6."], ["Draw the 6 dots.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each of the 6 dots.", "Move each one off as you count: 1 to 6."], ["Draw the 6 dots.", "Check off each dot as you count."],
                      "“The last number tells how many: 6.”", [{"k": "dotcards", "n": 6}, {"k": "counters", "n": 6, "color": "red", "rows": 3}])),
     _gd26(intro="In this box we find the full glass.", steps=["Look at the water in each glass.", "Find the glass with water to the top.", "Circle it."],
           point="Full means the water is at the top. The other glass is nearly empty.", ell="Frame: “This glass is full.” Hand flat at the top: full.", tier2="Fill a real cup to the top, and one only a little.",

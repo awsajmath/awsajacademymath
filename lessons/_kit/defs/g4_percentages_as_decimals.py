@@ -283,7 +283,7 @@ L["warm4_guides"] = [
         support=dict(concrete=["Build 460 and 350 with base 10 blocks.", "Put the rods together: 11 tens. Exchange 10 tens for 1 hundred."],
                      visual=["Number line: 460 + 300 = 760, + 50 = 810."], say="“10 tens make 1 hundred.”",
                      tools=[{"k": "numberline", "from": 450, "to": 850, "step": 50, "marks": [460, 810], "jumps": [[460, 760, "+ 300"], [760, 810, "+ 50"]]}])),
-    _gd(intro="In this box we multiply 34 × 3.", steps=["Partition 34: 30 and 4.", "30 × 3 = 90. 4 × 3 = 12.", "90 + 12 = 102."],
+    _gd(intro="In this box we multiply 34 × 3.", steps=["Break apart 34: 30 and 4.", "30 × 3 = 90. 4 × 3 = 12.", "90 + 12 = 102."],
         point="We multiply each part of 34 by 3, then add the parts.", ell="Frame: “34 × 3 = ___.”",
         tier2="Build 3 groups of 34 with base 10 blocks.", watch="Writing 92 (lost the exchange). Response: “12 ones: exchange 10 ones.”",
         tools=[{"k": "column", "op": "x", "a": 34, "b": 3}],

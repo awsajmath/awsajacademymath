@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "How many tenths are in 3.1?",
    "look_for": {
     "right": "5: 31 · 6: tenth · 7: 0.5 (5 tenths is more than 4 tenths)",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 12.25 + 3.09?",
    "look_for": {
     "right": "15.34",

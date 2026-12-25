@@ -16,7 +16,7 @@
   {"n": 14, "say": "Jump to 650 first, then add the rest.", "ask": "What is 645 + 7?", "look_for": {"right": "+5 to 650, +2 to 652. 652.", "mistake": "Writes 6,412: writes 12 ones without making a new ten."}},
   {"n": 15, "say": "Add the 6 dh first, then add the 5 dh.", "ask": "How much money does Amna have now?", "look_for": {"right": "63; 63 + 5 = 68. 68 dh.", "mistake": "Writes 63 dh: stops after adding the 6 dh."}},
   {"n": 16, "say": "Let's check your You Do answers.", "ask": "What is 47 + 6?", "look_for": {"right": "1: 50; 53. 47 + 6 = 53. · 2: +5 to 650, +2 to 652. 652. · 3: 63; 63 + 5 = 68. 68 dh.", "mistake": "Writes 63 dh for 3: stops after adding the 6 dh."}},
-  {"n": 17, "say": "Work alone, then tick how you feel.", "ask": "What is 348 + 7?", "look_for": {"right": "+2 to 350, +5 to 355. 355.", "mistake": "Writes 3415: makes 15 ones but does not exchange 10 ones for a ten."}},
+  {"n": 17, "say": "Work alone, then check how you feel.", "ask": "What is 348 + 7?", "look_for": {"right": "+2 to 350, +5 to 355. 355.", "mistake": "Writes 3415: makes 15 ones but does not exchange 10 ones for a ten."}},
   {"n": 18, "say": "Fill the ten first, then add the rest.", "ask": "What is 58 + 5?", "look_for": {"right": "60; 63", "mistake": "Writes 513: writes 5 tens and 13 ones without making a new ten."}},
   {"n": 19, "say": "Jump to 80 first, then add the rest.", "ask": "What is 73 + 9?", "look_for": {"right": "+7, +2. 82.", "mistake": "Writing +9 on the first jump."}},
   {"n": 20, "say": "8 + 5 crosses a ten, so the tens digit changes.", "ask": "What is 378 + 5?", "look_for": {"right": "b) 383", "mistake": "Circles 3,713: writes 7 tens and 13 ones without making a new ten."}},

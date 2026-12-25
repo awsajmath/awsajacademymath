@@ -14,9 +14,9 @@ Q = lambda ang, lens, labels, s=155, **k: poly(ang, lens, labels=labels, s=s, **
 
 WARM4 = [
     calc("12 × 8 =", "96", "Multiplication facts", "fluency"),
-    Wm(wq("2 lines cross. One angle is 40°. Find the vertically opposite angle.", None, "{B}°"), "40", "Find the angle vertically opposite 40°.",
+    Wm(wq("2 lines cross. One angle is 40°. Find the vertical angle.", None, "{B}°"), "40", "Find the angle opposite 40°.",
        "Angles", "last week"),
-    Wm(wq("Find the volume. The cuboid is 5 cm by 3 cm by 2 cm.", None, "{B} cm³"), "30", "Find the volume: 5 cm × 3 cm × 2 cm.", "Volume", "last month"),
+    Wm(wq("Find the volume. The rectangular prism is 5 cm by 3 cm by 2 cm.", None, "{B} cm³"), "30", "Find the volume: 5 cm × 3 cm × 2 cm.", "Volume", "last month"),
     Wm(wq("Find 3/4 of 20.", None, "{B}"), "15", "Find 3 quarters of 20.", "Fractions of an amount", "last term"),
 ]
 
@@ -277,15 +277,15 @@ L["warm4_guides"] = [
         tools=[{"k": "multchart", "col": 8, "hit": [12, 8]}, {"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}],
         support=_S(["Build 8 rows of 12 cubes.", "Split each row into 10 and 2.", "Count 80 and 16: 96."], ["Draw an area model 12 by 8. Split 12 into 10 and 2.", "80 + 16 = 96."],
                    "“12 is 10 and 2, so 12 eights is 10 eights and 2 eights.”", [{"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}])),
-    _gd(intro="We find a vertically opposite angle.", steps=["Find the angle across the cross.", "Vertically opposite angles are equal.", "Write 40."],
+    _gd(intro="We find a vertical angle.", steps=["Find the angle across the cross.", "Vertical angles are equal.", "Write 40."],
         point="Each angle and its neighbor make a straight line, 180°, so the 2 opposite angles are both 180 − 140 = 40.",
-        ell="Frame: “Vertically opposite angles are equal.”", tier2="Cross 2 straws and point to the opposite angle.", watch="Writing 140. Response: “That one is next to 40. Which one is across?”",
+        ell="Frame: “Vertical angles are equal.”", tier2="Cross 2 straws and point to the opposite angle.", watch="Writing 140. Response: “That one is next to 40. Which one is across?”",
         tools=[AN(40)], support=_S(["Cross 2 straws. Make one angle 40°.", "Turn the straws: the angle across the cross is the same size."],
                                    ["Draw 2 crossing lines. Color 40° and the angle across it the same color."], "“Across the cross, the angles match.”", [AN(40), AN(140)])),
-    _gd(intro="We find the volume of a cuboid.", steps=["1 layer: 5 × 3 = 15 cubes.", "2 layers: 15 × 2 = 30.", "Write 30 cm³."], point="Volume counts the cubes inside: one layer, then the number of layers.",
+    _gd(intro="We find the volume of a rectangular prism.", steps=["1 layer: 5 × 3 = 15 cubes.", "2 layers: 15 × 2 = 30.", "Write 30 cm³."], point="Volume counts the cubes inside: one layer, then the number of layers.",
         ell="Frame: “The volume is ___ cubic centimeters.”", tier2="Build it with cubes.", watch="Adding 5 + 3 + 2 = 10. Response: “Count the cubes in 1 layer.”",
         tools=[{"k": "volume", "l": 5, "w": 3, "h": 2, "layers": True}],
-        support=_S(["Build a layer of 5 by 3 cubes: 15.", "Put a second layer on top: 30 cubes."], ["Draw the cuboid. Draw the layer lines.", "15 + 15 = 30."],
+        support=_S(["Build a layer of 5 by 3 cubes: 15.", "Put a second layer on top: 30 cubes."], ["Draw the rectangular prism. Draw the layer lines.", "15 + 15 = 30."],
                    "“1 layer is 15 cubes. 2 layers are 30 cubes.”", [{"k": "volume", "l": 5, "w": 3, "h": 2, "layers": True}])),
     _gd(intro="We find a fraction of an amount.", steps=["Share 20 into 4 equal parts: 5 each.", "Take 3 parts: 3 × 5.", "Write 15."], point="The denominator 4 shares 20 into 4 equal parts; the numerator 3 takes 3 of them.",
         ell="Frame: “3 fourths of 20 is ___.”", tier2="Share 20 counters into 4 groups.", watch="Writing 5 (only 1 part). Response: “How many parts do we take? 3.”",

@@ -3,10 +3,10 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we learn to count forwards and backwards in multiples through zero.",
+   "say": "Today we learn to count forward and backward in multiples through zero.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learn to count forwards and backwards in multiples through zero.",
+    "right": "We learn to count forward and backward in multiples through zero.",
     "mistake": "Copies the positive numbers: counts 9, 5, 1, −1, −5."
    }
   },
@@ -30,10 +30,10 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we count forwards and backwards in multiples through zero.",
+   "say": "Look at our path: today we count forward and backward in multiples through zero.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to count forwards and backwards through zero in 1s.",
+    "right": "We learned to count forward and backward through zero in 1s.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the missing number in 2, 1, 0, ___?",
    "look_for": {
     "right": "5: −1 · 6: 9 · 7: 5",
@@ -105,14 +105,14 @@
    "say": "Look at how the numbers change each time.",
    "ask": "What are the next 3 numbers?",
    "look_for": {
-    "right": "−28, −30, −32; backwards (decreasing)",
-    "mistake": "Circles forwards: thinks −26 is bigger than −24."
+    "right": "−28, −30, −32; backward (decreasing)",
+    "mistake": "Circles forward: thinks −26 is bigger than −24."
    }
   },
   {
    "n": 13,
    "say": "Find the jump between each pair of numbers, also through 0.",
-   "ask": "Does the count go forwards in 3s?",
+   "ask": "Does the count go forward in 3s?",
    "look_for": {
     "right": "True: +3 each time, through 0.",
     "mistake": "Circles False: thinks the jump changes at 0."

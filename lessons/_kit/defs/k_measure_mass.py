@@ -252,7 +252,7 @@ for p, s in zip(L["prereq"], [
 for p, s in zip(L["ido"], [lvl("apple", 3), lvl("bottle", 9)]): _set(p, support=s)
 for p, s in zip(L["wedo"], [lvl("book", 6), tilt("apple", 2), draw("car", 5), heavier("pencil", 2, "book", 7)]): _set(p, support=s)
 four = _S(["Put a cup with 4 cubes on 3 scales.", "Look at each scale: level or tipped?", "Only a level scale shows the mass: A and C."],
-          ["Draw a tick under each level scale and a cross under the tipped one."], "“A tipped scale shows heavier, not the mass. Level scales A and C show 4 cubes.”",
+          ["Draw a tick mark under each level scale and a cross under the tipped one."], "“A tipped scale shows heavier, not the mass. Level scales A and C show 4 cubes.”",
           [SC(["cup"], ["cube"] * 4), SC(["ball"], ["cube"] * 4)])
 ali = _S(["Balance a book with 7 cubes: level.", "Take away 2 cubes: 5 are left.", "Watch: the book side goes down."],
          ["Draw the scale tipped to the book side. Cross out 2 cubes."], "“The book still has the mass of 7 cubes. 5 cubes are lighter, so the book side goes down.”",

@@ -146,7 +146,7 @@
       {
        "slug": "g2-partition-numbers-to-100",
        "id": "G2_Partition_numbers_to_100",
-       "title": "Partition numbers to 100"
+       "title": "Break apart numbers to 100"
       },
       {
        "slug": "g2-hundreds",
@@ -242,7 +242,7 @@
        },
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "slug": "g2-partition-numbers-to-100",
         "week": "W02",
@@ -481,7 +481,7 @@
       {
        "slug": "g2-partition-numbers-to-1000",
        "id": "G2_Partition_numbers_to_1000",
-       "title": "Partition numbers to 1,000"
+       "title": "Break apart numbers to 1,000"
       },
       {
        "slug": "g2-hundreds-tens-and-ones",
@@ -558,7 +558,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
+        "title": "Break apart numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
         "slug": "g2-partition-numbers-to-1000",
         "week": "W03",
@@ -707,7 +707,7 @@
        },
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g2-partition-numbers-to-100/",
         "slug": "g2-partition-numbers-to-100",
         "week": "W02",
@@ -5786,7 +5786,7 @@
       {
        "slug": "g1-interpret-pictograms-1-1",
        "id": "G1_Interpret_pictograms_1_1",
-       "title": "Interpret pictograms (1-1)"
+       "title": "Interpret picture graphs (1-1)"
       },
       {
        "slug": "g2-interpret-bar-charts",
@@ -5877,7 +5877,7 @@
        },
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "slug": "g1-interpret-pictograms-1-1",
         "week": "W23",

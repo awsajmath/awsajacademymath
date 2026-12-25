@@ -3,8 +3,8 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we read a timetable and find how long a trip takes.",
-   "ask": "How do we follow one bus on a timetable?",
+   "say": "Today we read a schedule and find how long a trip takes.",
+   "ask": "How do we follow one bus on a schedule?",
    "look_for": {
     "right": "Read down its column.",
     "mistake": "Reads across a row: that is one stop, not one bus."
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we read a timetable and find how long a trip takes.",
+   "say": "Look at our path: today we read a schedule and find how long a trip takes.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to find the area of a compound shape.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How long is it from 8:15 to 8:50?",
    "look_for": {
     "right": "5: 60 · 6: 35 · 7: Break",

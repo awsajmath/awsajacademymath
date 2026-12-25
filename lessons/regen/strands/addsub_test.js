@@ -64,7 +64,7 @@ module.exports = {
       const l0 = labels[0], l1 = labels[labels.length - 1], val = (x) => l0.v + (x - l0.x) * (l1.v - l0.v) / (l1.x - l0.x);
       const unit = u * (l1.x - l0.x) / (l1.v - l0.v); // one hop
       const ticks = [...svg.matchAll(/<line x1="([\d.]+)" y1="[\d.]+" x2="\1" y2="[\d.]+" stroke="#222"/g)].length;
-      H.ok(ticks === (l1.v - l0.v) / u + 1, 'addsub_numberline: one tick for each 1 (or each 10)');
+      H.ok(ticks === (l1.v - l0.v) / u + 1, 'addsub_numberline: one tick mark for each 1 (or each 10)');
       const sx = +/<g data-part="start"><circle cx="([\d.]+)"/.exec(svg)[1];
       H.ok(Math.abs(val(sx) - a) < 0.02 * u, 'addsub_numberline: the dot is on the start number'); // positions are rounded to 0.01 px
       const hops = [...svg.matchAll(/<g data-part="hop"><path d="M([\d.]+) [\d.]+ Q[\d. ]+ ([\d.]+) [\d.]+"[^>]*\/><polygon points="[\d.,]+ [\d.,]+ ([\d.]+),/g)].map((x) => ({ a: +x[1], b: +x[2], tip: +x[3] }));

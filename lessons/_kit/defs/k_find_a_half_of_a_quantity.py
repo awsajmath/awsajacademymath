@@ -289,7 +289,7 @@ set_best(L, {
         [{"k": "fingers", "n": 6}, {"k": "tenframe", "count": 6}, {"k": "flashdots", "n": 6, "style": "fingers", "seconds": 2}],
     ],
     "ido": [
-        [{"k": "fractionofset", "total": 8, "num": 1, "den": 2, "answer": 4}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "unit": "sweets"}, {"k": "equalgroups", "groups": 2, "each": 4, "total": "?", "answer": 8}],
+        [{"k": "fractionofset", "total": 8, "num": 1, "den": 2, "answer": 4}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "unit": "candies"}, {"k": "equalgroups", "groups": 2, "each": 4, "total": "?", "answer": 8}],
     ],
     "wedo": [
         [{"k": "fractionofset", "total": 6, "num": 1, "den": 2, "answer": 3}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": "?", "unit": "crayons"}, {"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6}],
@@ -367,7 +367,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'fingers', 'n': 6}),
     ],
     "ido": [
-        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): Half of 8 is 4.', tool={'k': 'barmodel', 'mode': 'share', 'total': 8, 'groups': 2, 'each': '?', 'unit': 'sweets'}),
+        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): Half of 8 is 4.', tool={'k': 'barmodel', 'mode': 'share', 'total': 8, 'groups': 2, 'each': '?', 'unit': 'candies'}),
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): Circle 3. Half of 6 is 3.', tool={'k': 'barmodel', 'mode': 'share', 'total': 6, 'groups': 2, 'each': '?', 'unit': 'crayons'}),

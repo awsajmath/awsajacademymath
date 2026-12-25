@@ -39,7 +39,7 @@ def shape(pts, u, labels=(), fs=28, fill=FILL, pad=10, dashed=(), regions=(), he
     """pts: corners in units (x right, y down). labels: one per side (side i runs pts[i] -> pts[i+1]); None for no label;
     a number gets the unit, text is printed as it is ('?', 'a'). dashed: [(p, q)] lines in units (a split line).
     regions: [(x, y, 'A')] in units. height: (top, foot, label) a dashed perpendicular height with a right-angle mark at
-    the foot. ra: corner indexes with a right-angle mark. ticks: side indexes with an equal-side tick."""
+    the foot. ra: corner indexes with a right-angle mark. tick marks: side indexes with an equal-side tick mark."""
     P = [(x * u, y * u) for x, y in pts]
     n = len(P)
     area2 = sum(P[i][0] * P[(i + 1) % n][1] - P[(i + 1) % n][0] * P[i][1] for i in range(n))
@@ -295,7 +295,7 @@ def dnl(top_u, bot_u, top_vals, bot_vals, W=380, fs=24):
 
 
 def regular(n, side, u, fs=28, unit='cm', show='side'):
-    """a regular polygon with sides of `side` units drawn to scale, a tick on every side; show 'side' labels one side."""
+    """a regular polygon with sides of `side` units drawn to scale, a tick mark on every side; show 'side' labels one side."""
     R = side / (2 * math.sin(math.pi / n))
     rot = math.pi / 2 + math.pi / n
     pts = [(R * math.cos(rot + 2 * math.pi * k / n), R * math.sin(rot + 2 * math.pi * k / n)) for k in range(n)]

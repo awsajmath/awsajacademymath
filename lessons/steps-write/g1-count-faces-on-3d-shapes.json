@@ -367,7 +367,7 @@
   "pic": {
    "fp": "1qh697t",
    "make": [
-    ["Take a tin. Put your hand on the top.", {"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 1 122 32.4A54 18.4 0 0 1 14 32.4Z", "r"]], "crop": [-30, 0, 196, 188]}],
+    ["Take a can. Put your hand on the top.", {"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 1 122 32.4A54 18.4 0 0 1 14 32.4Z", "r"]], "crop": [-30, 0, 196, 188]}],
     ["Draw around the top. What shape is it?", [{"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 1 122 32.4A54 18.4 0 0 1 14 32.4Z", "r"]], "crop": [-30, 0, 196, 188]}, {"k": "gk", "p": [["sh", "circle"]]}]],
     ["Slide your hand around the side. Does it bend?", {"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 0 122 32.4V155.4A54 18.4 0 0 1 14 155.4Z", "g"], ["arrow", 20, 105, 116, 105]], "crop": [-30, 0, 196, 188]}]
    ],
@@ -397,9 +397,9 @@
   "pic": {
    "fp": "16yr9k0",
    "make": [
-    ["Take a ball, a cone and a tin.", {"k": "own"}],
+    ["Take a ball, a cone and a can.", {"k": "own"}],
     ["Stand the cone on paper. Draw around it.", [{"k": "own", "marks": [["path", "M204 141A42 13.4 0 0 1 288 141A42 13.4 0 0 1 204 141Z", "r"]], "crop": [162, 0, 168, 176]}, {"k": "gk", "p": [["sh", "circle"]]}]],
-    ["Try the ball and the tin. How many circles each?", [{"k": "own"}, {"k": "tab", "head": ["A", "B", "C"], "rows": [["?", "?", "?"]]}]]
+    ["Try the ball and the can. How many circles each?", [{"k": "own"}, {"k": "tab", "head": ["A", "B", "C"], "rows": [["?", "?", "?"]]}]]
    ],
    "see": [
     ["Look at A. Can you find a flat face?", {"k": "own", "crop": [-2, 0, 168, 176]}],
@@ -460,8 +460,8 @@
   "pic": {
    "fp": "1x00i9k",
    "make": [
-    ["Take a tin, a ball and a cone.", {"k": "own"}],
-    ["Draw around the flat faces of the tin.", [{"k": "own", "marks": [["path", "M64.5 61.5A39.6 13.5 0 0 1 143.7 61.5A39.6 13.5 0 0 1 64.5 61.5Z", "r"], ["path", "M64.5 151.7A39.6 13.5 0 0 1 143.7 151.7A39.6 13.5 0 0 1 64.5 151.7Z", "b"]], "crop": [9, 0, 190, 185]}, {"k": "gk", "p": [["row", ["sh", "circle"], ["sh", "circle"], {"gap": 30}]]}]],
+    ["Take a can, a ball and a cone.", {"k": "own"}],
+    ["Draw around the flat faces of the can.", [{"k": "own", "marks": [["path", "M64.5 61.5A39.6 13.5 0 0 1 143.7 61.5A39.6 13.5 0 0 1 64.5 61.5Z", "r"], ["path", "M64.5 151.7A39.6 13.5 0 0 1 143.7 151.7A39.6 13.5 0 0 1 64.5 151.7Z", "b"]], "crop": [9, 0, 190, 185]}, {"k": "gk", "p": [["row", ["sh", "circle"], ["sh", "circle"], {"gap": 30}]]}]],
     ["Try the ball. Try the cone. How many circles?", {"k": "own", "crop": [200, 0, 424, 185]}]
    ],
    "see": [

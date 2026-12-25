@@ -146,7 +146,7 @@
 
   // ------------------------------------------------------------ 3. partition (Tiny writes the digits, not their values)
   Regen.register('tiny_partition', {
-    label: "Find the mistake: partition", grades: ['K', 'G1', 'G2', 'G3'],
+    label: "Find the mistake: break apart", grades: ['K', 'G1', 'G2', 'G3'],
     defaults: { K: 1, G1: 1, G2: 1, G3: 3 },
     tiers: function () {
       return [{ D: 2, lo: 11, hi: 19, kind: 'digits', simple: 1 }, { D: 2, lo: 21, hi: 99, kind: 'digits', simple: 1 }, { D: 2, lo: 21, hi: 99, kind: 'flex' },
@@ -203,10 +203,10 @@
       };
     },
     demo: [
-      { label: 'K, the parts of 32', params: { grade: 'K' }, values: { n: 32, kind: 'digits', pic: true }, src: 'KG · Partition into tens and ones · We Do 4: "Talal says: The parts of 32 are 3 and 2." (exact)' },
-      { label: 'G1, 56 = 40 + ?', params: { grade: 'G1', tier: 2 }, values: { n: 56, kind: 'flex', pic: false }, src: 'Grade 1 · Flexibly partition numbers to 100 · We Do 4: "Bilal says: 56 = 40 + 6." (exact)' },
-      { label: 'G2, 43 = 4 + 3', params: { grade: 'G2' }, values: { n: 43, kind: 'digits', pic: true }, src: 'Grade 2 · Partition numbers to 100 · We Do 5: "Talal says: 43 = 4 + 3." (exact)' },
-      { label: 'G3, 435 = 4 + 3 + 5', params: { grade: 'G3' }, values: { n: 435, kind: 'digits', pic: true }, src: 'Grade 3 · Partition numbers to 1,000 · You Do 8: "Nasser says 435 = 4 + 3 + 5." (exact)' }]
+      { label: 'K, the parts of 32', params: { grade: 'K' }, values: { n: 32, kind: 'digits', pic: true }, src: 'KG · Break apart into tens and ones · We Do 4: "Talal says: The parts of 32 are 3 and 2." (exact)' },
+      { label: 'G1, 56 = 40 + ?', params: { grade: 'G1', tier: 2 }, values: { n: 56, kind: 'flex', pic: false }, src: 'Grade 1 · Break apart numbers to 100 in different ways · We Do 4: "Bilal says: 56 = 40 + 6." (exact)' },
+      { label: 'G2, 43 = 4 + 3', params: { grade: 'G2' }, values: { n: 43, kind: 'digits', pic: true }, src: 'Grade 2 · Break apart numbers to 100 · We Do 5: "Talal says: 43 = 4 + 3." (exact)' },
+      { label: 'G3, 435 = 4 + 3 + 5', params: { grade: 'G3' }, values: { n: 435, kind: 'digits', pic: true }, src: 'Grade 3 · Break apart numbers to 1,000 · You Do 8: "Nasser says 435 = 4 + 3 + 5." (exact)' }]
   });
 
   // ------------------------------------------------------------ 4. round
@@ -413,7 +413,7 @@
     },
     demo: [
       { label: 'PK, 10 to 13', params: { grade: 'PK', step: 1 }, values: { seq: [9, 10, 11, 12, 13, 14], gap: 3, back: false, step: 1 }, src: 'PK4 · Continue patterns beyond 10 · We Do 5: "Eman counts: 10, 11, 13. Fix it." (modeled)' },
-      { label: 'K, count back', params: { grade: 'K', step: 1, tier: 3 }, values: { seq: [7, 6, 5, 4, 3, 2], gap: 3, back: true, step: 1 }, src: 'KG · Count backwards within 10 · We Do 4: "Majid counts back: 6, 5, 3, 2." (modeled)' },
+      { label: 'K, count back', params: { grade: 'K', step: 1, tier: 3 }, values: { seq: [7, 6, 5, 4, 3, 2], gap: 3, back: true, step: 1 }, src: 'KG · Count backward within 10 · We Do 4: "Majid counts back: 6, 5, 3, 2." (modeled)' },
       { label: 'K, 87 to 92', params: { grade: 'K', step: 1 }, values: { seq: [87, 88, 89, 90, 91, 92], gap: 3, back: false, step: 1 }, src: 'KG · Count from 50 to 100 · We Do 4: "Wafa counts from 87 to 92: 87, 88, 89, 91, 92." (exact)' },
       { label: 'G2, count in 50s', params: { grade: 'G2', step: 50 }, values: { seq: [800, 850, 900, 950, 1000, 1050], gap: 4, back: false, step: 50 }, src: 'Grade 2 · Count in 50s (modeled)' }]
   });

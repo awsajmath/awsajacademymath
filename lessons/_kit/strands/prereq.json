@@ -2509,7 +2509,7 @@
   },
   {
    "step": "k-count-backwards-within-10",
-   "title": "Count backwards within 10",
+   "title": "Count backward within 10",
    "unit": "K.CC.1",
    "strand": "Counting and Place Value",
    "grade": "K",
@@ -3229,7 +3229,7 @@
   },
   {
    "step": "k-partition-into-tens-and-ones",
-   "title": "Partition into tens and ones",
+   "title": "Break apart into tens and ones",
    "unit": "K.NBT.1",
    "strand": "Counting and Place Value",
    "grade": "K",
@@ -3324,7 +3324,7 @@
   },
   {
    "step": "k-describe-position-forwards-and-backwards",
-   "title": "Describe position - forwards and backwards",
+   "title": "Describe position - forward and backward",
    "unit": "K.G.3",
    "strand": "Geometry",
    "grade": "K",
@@ -4545,7 +4545,7 @@
   },
   {
    "step": "g1-partition-numbers-to-100",
-   "title": "Partition numbers to 100",
+   "title": "Break apart numbers to 100",
    "unit": "G1.NBT.1",
    "strand": "Counting and Place Value",
    "grade": "G1",
@@ -4602,7 +4602,7 @@
   },
   {
    "step": "g1-flexibly-partition-numbers-to-100",
-   "title": "Flexibly partition numbers to 100",
+   "title": "Break apart numbers to 100 in different ways",
    "unit": "G1.NBT.1",
    "strand": "Counting and Place Value",
    "grade": "G1",
@@ -5974,7 +5974,7 @@
   },
   {
    "step": "g1-draw-pictograms-1-1",
-   "title": "Draw pictograms (1-1)",
+   "title": "Draw picture graphs (1-1)",
    "unit": "G1.MD.5",
    "strand": "Statistics and Data",
    "grade": "G1",
@@ -6003,7 +6003,7 @@
   },
   {
    "step": "g1-interpret-pictograms-1-1",
-   "title": "Interpret pictograms (1-1)",
+   "title": "Interpret picture graphs (1-1)",
    "unit": "G1.MD.5",
    "strand": "Statistics and Data",
    "grade": "G1",
@@ -6801,7 +6801,7 @@
   },
   {
    "step": "g2-partition-numbers-to-100",
-   "title": "Partition numbers to 100",
+   "title": "Break apart numbers to 100",
    "unit": "G2.NBT.1",
    "strand": "Counting and Place Value",
    "grade": "G2",
@@ -6931,7 +6931,7 @@
   },
   {
    "step": "g2-partition-numbers-to-1000",
-   "title": "Partition numbers to 1,000",
+   "title": "Break apart numbers to 1,000",
    "unit": "G2.NBT.1",
    "strand": "Counting and Place Value",
    "grade": "G2",
@@ -6964,7 +6964,7 @@
   },
   {
    "step": "g2-flexible-partitioning-of-numbers-to-1000",
-   "title": "Flexible partitioning of numbers to 1,000",
+   "title": "Break apart numbers to 1,000 in different ways",
    "unit": "G2.NBT.1",
    "strand": "Counting and Place Value",
    "grade": "G2",
@@ -8855,7 +8855,7 @@
   },
   {
    "step": "g2-interpret-pictograms",
-   "title": "Interpret pictograms",
+   "title": "Interpret picture graphs",
    "unit": "G2.MD.5",
    "strand": "Statistics and Data",
    "grade": "G2",
@@ -8885,7 +8885,7 @@
   },
   {
    "step": "g2-draw-pictograms",
-   "title": "Draw pictograms",
+   "title": "Draw picture graphs",
    "unit": "G2.MD.5",
    "strand": "Statistics and Data",
    "grade": "G2",
@@ -9259,7 +9259,7 @@
   },
   {
    "step": "g3-partition-numbers-to-1000",
-   "title": "Partition numbers to 1,000",
+   "title": "Break apart numbers to 1,000",
    "unit": "G3.NBT.1",
    "strand": "Counting and Place Value",
    "grade": "G3",
@@ -10155,7 +10155,7 @@
   },
   {
    "step": "g3-partition-decimals",
-   "title": "Partition decimals",
+   "title": "Break apart decimals",
    "unit": null,
    "strand": "Fractions, Decimals and Percentages",
    "grade": "G3",
@@ -10193,7 +10193,7 @@
   },
   {
    "step": "g3-flexibly-partition-decimals",
-   "title": "Flexibly partition decimals",
+   "title": "Break apart decimals in different ways",
    "unit": null,
    "strand": "Fractions, Decimals and Percentages",
    "grade": "G3",
@@ -13044,7 +13044,7 @@
   },
   {
    "step": "g4-partition-numbers-to-1000000",
-   "title": "Partition numbers to 1,000,000",
+   "title": "Break apart numbers to 1,000,000",
    "unit": "G4.NBT.1",
    "strand": "Counting and Place Value",
    "grade": "G4",
@@ -16587,7 +16587,7 @@
   },
   {
    "step": "g4-convert-between-metric-and-imperial-units",
-   "title": "Convert between metric and imperial units",
+   "title": "Convert between metric and customary units",
    "unit": "G4.MD.3",
    "strand": "Measurement",
    "grade": "G4",
@@ -16626,7 +16626,7 @@
   },
   {
    "step": "g4-calculate-with-timetables",
-   "title": "Calculate with timetables",
+   "title": "Calculate with schedules",
    "unit": "G4.MD.3",
    "strand": "Measurement",
    "grade": "G4",
@@ -17671,7 +17671,7 @@
   },
   {
    "step": "g4-read-and-interpret-timetables",
-   "title": "Read and interpret timetables",
+   "title": "Read and interpret schedules",
    "unit": "G4.MD.2",
    "strand": "Statistics and Data",
    "grade": "G4",
@@ -20304,7 +20304,7 @@
   },
   {
    "step": "g5-imperial-measures",
-   "title": "Imperial measures",
+   "title": "Customary measures",
    "unit": "G5.MD.1",
    "strand": "Measurement",
    "grade": "G5",
@@ -20528,7 +20528,7 @@
   },
   {
    "step": "g5-volume-of-a-cuboid",
-   "title": "Volume of a cuboid",
+   "title": "Volume of a rectangular prism",
    "unit": "G5.MD.2",
    "strand": "Measurement",
    "grade": "G5",

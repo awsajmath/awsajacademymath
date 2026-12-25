@@ -21,10 +21,10 @@
   {
    "id": "G2_Measure_capacity_and_volume_in_millilitres-exit-1",
    "n": 1,
-   "prompt": "The jug has 10 equal parts. Read the volume.",
+   "prompt": "The pitcher has 10 equal parts. Read the volume.",
    "kind": "number",
    "answer_line": "___ mL",
-   "read_aloud": "Say: \"The jug has 10 equal parts. Read the volume.\" Point to the picture.",
+   "read_aloud": "Say: \"The pitcher has 10 equal parts. Read the volume.\" Point to the picture.",
    "ccss": "2.MD.B.6, 3.MD.A.2",
    "source_lesson": {
     "title": "Measure capacity and volume in milliliters",

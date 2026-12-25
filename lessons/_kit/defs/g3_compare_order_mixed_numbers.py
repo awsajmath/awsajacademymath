@@ -195,7 +195,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Read mixed numbers from bars, then compare.",
         steps="1. Count the full bars. 2. Count the halves in the last bar. 3. Write both. 4. Write &lt; or &gt;.",
         tell="“Count the full bars first. Is the last bar full?”", ell="Frame: “___ wholes and 1 half.”",
-        tier2="Tick each full bar as you count it.", watch="Writing 7/2. Response: “Write it as wholes and a half.”"),
+        tier2="Check off each full bar as you count it.", watch="Writing 7/2. Response: “Write it as wholes and a half.”"),
     _gd(point="Same wholes on bars: compare the fractions.",
         steps="1. Wholes: 1 and 1. 2. Compare 4/5 and 2/5. 3. Write &gt;.",
         tell="“The wholes are the same. Look at the last bar.”", ell="Frame: “The wholes are the same, so I compare ___.”",
@@ -325,7 +325,7 @@ _SUP = {
           "“Same size parts. 5 parts is more than 3 parts.”", "Use 8 cubes: 3 red, then 5 red.", [{"k": "fractionlines", "dens": [8], "marks": ["3/8", "5/8"]}]),
         S(["Make a tower of 7 cubes and a tower of 4 cubes.", "Put the open hand mouth toward the taller tower."], ["Draw a number line 0 to 10.", "Mark 4 and 7. 7 is further right."],
           "“7 is greater than 4. The open side faces 7.”", "Read it aloud with a partner.", [{"k": "compare", "a": 7, "b": 4}]),
-        S(["Take 3 paper strips cut into quarters.", "Shade 2 whole strips and 1 quarter.", "Count: 2 wholes and 1 quarter."], ["Tick each full bar.", "Count the parts in the last bar."],
+        S(["Take 3 paper strips cut into quarters.", "Shade 2 whole strips and 1 quarter.", "Count: 2 wholes and 1 quarter."], ["Check off each full bar.", "Count the parts in the last bar."],
           "“Full bars are wholes. The last bar shows the fraction.”", "Say it: “2 and 1 quarter.”", [{"k": "mixedfrac", "whole": 2, "num": 1, "den": 4}]),
     ],
     "ido": [
@@ -352,7 +352,7 @@ _SUP = {
           "2 and 9 tenths is 1 tenth less than 3.", [{"k": "fractionlines", "dens": [10], "to": 4, "marks": ["3 1/10", "2 9/10"]}]),
     ],
     "youdo": [
-        S(["Make each row with half strips.", "Count the full strips, then the half."], ["Tick each full bar.", "Write wholes and 1 half for each row.", "Compare the wholes."],
+        S(["Make each row with half strips.", "Count the full strips, then the half."], ["Check off each full bar.", "Write wholes and 1 half for each row.", "Compare the wholes."],
           "“3 and 1 half. 2 and 1 half. 3 wholes is more.”", "Say each number aloud before you write.", [{"k": "mixedfrac", "whole": 3, "num": 1, "den": 2}, {"k": "mixedfrac", "whole": 2, "num": 1, "den": 2}]),
         S(["Make 1 and 4 fifths and 1 and 2 fifths with strips.", "The 1 whole strips match.", "Compare 4 fifths and 2 fifths."], ["Cover the whole bars.", "Compare the last bars."],
           "“Same wholes: 4 fifths is more than 2 fifths.”", "Count the shaded parts in each last bar.", [{"k": "fractionlines", "dens": [5], "to": 2, "marks": ["1 4/5", "1 2/5"]}]),

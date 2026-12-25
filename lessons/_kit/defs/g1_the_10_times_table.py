@@ -46,7 +46,7 @@ L = dict(
         dict(prompt="Complete the bar model.", svg=bar10(7, whole=None), work=fr("7 × 10 = {B}"), a="70 (the whole is 70)",
              notes="7 parts of 10. Count in 10s: 70. Write 70 at the top."),
         dict(prompt="Find the missing number.", work=big("{B} × 10 = 80"), a="8", notes="How many 10s make 80? Count in 10s to 80: 8 tens."),
-        dict(prompt="Khadija is 7 years old. Gran is 10 times as old. How old is Gran?", svg=bar10(7, whole=""), work=fr("7 × 10 = {B}"), a="70 years old",
+        dict(prompt="Khadija is 7 years old. Grandma is 10 times as old. How old is Grandma?", svg=bar10(7, whole=""), work=fr("7 × 10 = {B}"), a="70 years old",
              notes="10 times as old means 10 groups of 7, or 7 groups of 10. 7 × 10 = 70."),
     ],
     youdo=[
@@ -62,7 +62,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="How many cookies are there?", svg=jars(4), work=fr("4 × 10 = {B}"), a="40"),
-        dict(wide=True, prompt="Khadija is 6. Gran is 10 times as old. How old is Gran?", work=fr("6 × 10 = {B}"), a="60 years old"),
+        dict(wide=True, prompt="Khadija is 6. Grandma is 10 times as old. How old is Grandma?", work=fr("6 × 10 = {B}"), a="60 years old"),
     ],
 )
 L["student_intro"] = "In this lesson we will use the 10 times-table. We will count in 10s to find the answer."
@@ -131,8 +131,8 @@ attach(L, {
           tools=[{"k": "barmodel", "mode": "equal", "groups": 7, "each": 10, "total": "?"}]),
         N("In this problem we find how many 10s.", "80 is 8 tens, so 8 × 10 = 80.", ["Count in 10s to 80.", "Count your fingers: 8.", "Write 8."],
           "Frame: “8 tens make 80.”", "Count rods until you reach 80.", "Writing 80 or 70. Response: “How many 10s?”", tools=[NL(8), MC]),
-        N("In this problem Gran is 10 times as old as Khadija.", "10 times as old means 10 groups of 7. That is the same as 7 groups of 10: 70.",
-          ["Khadija is 7.", "10 times means × 10.", "7 × 10 = 70."], "Pre-teach “10 times as old”. Frame: “Gran is 70 years old.”",
+        N("In this problem Grandma is 10 times as old as Khadija.", "10 times as old means 10 groups of 7. That is the same as 7 groups of 10: 70.",
+          ["Khadija is 7.", "10 times means × 10.", "7 × 10 = 70."], "Pre-teach “10 times as old”. Frame: “Grandma is 70 years old.”",
           "Show 7 rods: 7 groups of 10.", "Writing 17 (adding 10). Response: “10 times, not 10 more.”", tools=[{"k": "barmodel", "mode": "equal", "groups": 7, "each": 10}]),
     ],
     "youdo": [
@@ -161,7 +161,7 @@ attach(L, {
     "exit": [
         N("In this problem we count jars of 10.", "4 jars of 10: 40.", ["Count the jars.", "Count in 10s.", "Write 40."], "Read the question aloud.", "Read aloud.",
           "Writing 14. Note it; do not correct now.", reveals="Counts groups of 10."),
-        N("In this problem Gran is 10 times as old.", "6 × 10 = 60.", ["6 groups of 10.", "Write 60."], "Read the question aloud.", "Read aloud.",
+        N("In this problem Grandma is 10 times as old.", "6 × 10 = 60.", ["6 groups of 10.", "Write 60."], "Read the question aloud.", "Read aloud.",
           "Writing 16. Note it for tomorrow.", reveals="Understands “10 times as old”."),
     ],
 })

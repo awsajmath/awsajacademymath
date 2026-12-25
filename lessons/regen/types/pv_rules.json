@@ -1,5 +1,5 @@
 {
- "note": "L2 round 1 (11 Dec): types in pv.js, and new wordings for count and numwords. check: a test in coverage.py CHECKS on the problem and its answer (the parts are place values, or a flexible partition).",
+ "note": "L2 round 1 (11 Dec): types in pv.js, and new wordings for count and numwords. check: a test in coverage.py CHECKS on the problem and its answer (the parts are place values, or a different ways to break apart).",
  "rules": [
   {
    "type": "pv_parts",
@@ -107,7 +107,7 @@
   },
   {
    "type": "pv_missing",
-   "match": "^(?:1 ten is broken into 10 ones\\. Complete\\.|Count\\. Complete\\.|Complete\\.|Break 1 ten into 10 ones\\. Partition \\d+ a new way\\.|Partition \\d+ a different way\\.|Exchange 1 ten for 10 ones\\. Complete\\.|Exchange 1 thousand for 10 hundreds\\. Complete\\.|Count the tens and ones\\. Complete\\.) \\| [\\d,]+ = (?:[\\d,]+ \\+ |\\+ )*(?:[\\d,]+)?(?: \\+ [\\d,]+)*\\s*\\+?\\s*$",
+   "match": "^(?:1 ten is broken into 10 ones\\. Complete\\.|Count\\. Complete\\.|Complete\\.|Break 1 ten into 10 ones\\. Break apart \\d+ a new way\\.|Break apart \\d+ a different way\\.|Exchange 1 ten for 10 ones\\. Complete\\.|Exchange 1 thousand for 10 hundreds\\. Complete\\.|Count the tens and ones\\. Complete\\.) \\| [\\d,]+ = (?:[\\d,]+ \\+ |\\+ )*(?:[\\d,]+)?(?: \\+ [\\d,]+)*\\s*\\+?\\s*$",
    "grades": "G1 G2 G3 G4 G5",
    "check": "flex_part",
    "params": {

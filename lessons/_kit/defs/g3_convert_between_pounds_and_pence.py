@@ -91,7 +91,7 @@ L["guide"] = guide(
     avoid="A digit trick without the meaning (QR 2 and 15 dh is not 20015 dh): always say “QR 1 is 100 dh”. Writing riyals and dirhams as one number with a dot: Grade 3 writes “QR 3 and 87 dh”.",
     strands=["multiplication (fluency)", "time (last week)", "rounding (last month)", "addition (last term)"],
     checks=["522 = 500 + 22.", "300 ÷ 100 = 3.", "QR 1 = 100 dh."],
-    gate="if students cannot split 522 into 500 + 22 or do not know QR 1 = 100 dh, run the instructional assistant pre-teach (partition, × and ÷ 100) first.",
+    gate="if students cannot split 522 into 500 + 22 or do not know QR 1 = 100 dh, run the instructional assistant pre-teach (break apart, × and ÷ 100) first.",
     vocab=[("riyal", "QR; 1 riyal is 100 dirhams"), ("dirham", "dh; 100 dirhams make QR 1"), ("convert", "change to another unit")],
     words=["“How many dirhams in QR 1? So in QR 4?”", "“Split it: the riyals and the dirhams.”",
            "“How many hundreds? That is the riyals. What is left? That is the dirhams.”", "“5 dirhams or 50 dirhams? How do you know?”"],

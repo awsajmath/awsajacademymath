@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, round 1: the kinds that need no new picture
+/* Elementary Math: Regenerate engine, Measurement strand, round 1: the kinds that need no new picture
  * (strand id measurement in lessons/intervention/pathways.json; its time and money lessons included), and the mean
  * (strand statistics-data).
  *

@@ -1,7 +1,7 @@
 """Drawings for the Grade 1 measure lessons that measure_grade_g1.py makes itself: a thermometer in °C, meter sticks
 laid end to end under an object, and an object along a meter tape; and the code that READS them back, so solve() works
 each answer out from the picture. Our own SVG (no White Rose, Corbett or K5 Learning art).
-Markers: thermometer ticks <line class="tk" data-y>, labels <text class="s">, liquid <rect class="liq" data-y>;
+Markers: thermometer tick marks <line class="tk" data-y>, labels <text class="s">, liquid <rect class="liq" data-y>;
 meter sticks <rect class="stick">, the object <rect class="obj">, tape labels <text class="tl">.
 """
 import re

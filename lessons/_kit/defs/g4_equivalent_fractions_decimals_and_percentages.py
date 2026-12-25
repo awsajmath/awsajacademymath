@@ -147,7 +147,7 @@ L["guide"]["Warm-up"] = ("<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, 
 L["warm_guide"] = warm_guide("Multiplication chart for box 1; a hundred square for boxes 2 and 3; grid paper for box 4.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: equivalent, percentage and hundredth.",
                        point="1 amount has 3 names. 25 of 100 squares is 25/100, 0.25 and 25%: they are equivalent because the shaded part is the same.",
-                       ell="Point to the shaded squares: “25 hundredths, zero point two five, 25 percent.” Students echo. “Per cent” = “out of 100”.",
+                       ell="Point to the shaded squares: “25 hundredths, zero point two five, 25 percent.” Students echo. “Percent” = “out of 100”.",
                        student="“1/4 = 25/100 = 0.25 = 25%.” Choral, partner, alone.",
                        tier2="Shade 1 quarter of a paper hundred square (25 squares). Label it 3 ways on sticky notes.",
                        watch="Thinking 1/4 and 25% are different amounts. Response: “Shade both. Is the same part shaded?”")

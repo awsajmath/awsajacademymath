@@ -2,7 +2,7 @@
 Sources: WRM Year 5 Autumn Block 1 (Place value) Step 2 teaching slides, worksheet, answers and its Guide D teaching
 guide (Curriculum Hub). A 4-digit number on a place value chart (Th H T O) with counters; the value of a digit comes
 from its place; adding or taking away 1, 10, 100 or 1,000 changes one place (two when it crosses a 9); the 0
-placeholder; partition 2,607 = 2,000 + 600 + 7. Simplified for Grade 4 (SPED / ELL). Test formats practised:
+placeholder; break apart 2,607 = 2,000 + 600 + 7. Simplified for Grade 4 (SPED / ELL). Test formats practised:
 4-option multiple choice, circle all that apply, True / False, "Explain", a 2-step word problem with its own working
 grid. Year build yb78."""
 import svg
@@ -94,7 +94,7 @@ L["guide"] = guide(
     words=["“What number is shown? How do you know?”", "“What is the value of this digit? Which place is it in?”", "“We add 100. Which place changes?”"],
     routine="Read it, put it on the chart, change one place, say which place changed, read it again.",
     route=["Read 5,442 from counters.", "3,741 + 100: one more hundred.", "3,711 − 10: the tens are empty, write 0.",
-           "The value of the 7 in 3 numbers.", "Partition 2,607.", "2,950 + 100 crosses into the thousands."],
+           "The value of the 7 in 3 numbers.", "Break apart 2,607.", "2,950 + 100 crosses into the thousands."],
     ido_watch=["<b>Writes 371 for 3,711 − 10:</b> “Which place is empty? Write 0 there.”", "<b>Says “7” for the value:</b> “Which place? So it is worth ___.”"],
     talk="Partner A changes the chart, partner B says which place changed and reads the new number.",
     wedo_watch=["<b>Writes 2,1050:</b> “10 hundreds make 1 thousand. Exchange.”", "<b>Agrees with Yousef:</b> “Build 6,500. Are the 0s needed?”"],
@@ -137,7 +137,7 @@ attach(L, {
         N("In this problem we find the value of the 7.", "Same digit, 3 places: thousands 7,000, tens 70, hundreds 700.",
           ["Find the 7.", "Name its place.", "Write its value."], "Frame: “The 7 is in the ___ place, so it is worth ___.”",
           "Write each number in a chart first.", "Writing 7 every time. Response: “Which place?”", tools=[PVT(7692, C4)]),
-        N("In this problem we partition 2,607.", "2,607 is 2 thousands, 6 hundreds, 0 tens, 7 ones: 2,000 + 600 + 7.",
+        N("In this problem we break apart 2,607.", "2,607 is 2 thousands, 6 hundreds, 0 tens, 7 ones: 2,000 + 600 + 7.",
           ["Read each place.", "The 6 is in the hundreds: 600.", "No tens: no part."], "Frame: “2,607 = 2,000 + ___ + 7.”",
           "Part-whole model with counters.", "Writing 60. Response: “Which place is the 6 in?”", tools=[{"k": "partwhole", "whole": 2607, "parts": [2000, 600, 7]}]),
         N("In this problem we cross a 9.", "9 hundreds + 1 hundred = 10 hundreds = 1 thousand. So the thousands change too: 3,050.",

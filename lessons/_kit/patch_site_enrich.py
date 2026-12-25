@@ -95,7 +95,7 @@ GORD = {'PK': -1, 'K': 0, 'G1': 1, 'G2': 2, 'G3': 3, 'G4': 4, 'G5': 5}
 # built lessons of the grade, the grade's domains interleaved in teaching order).
 REVIEW = {
     # G5 pie charts out of the enrichment weeks (W36-W38): data and graphing that IS Grade 5 CCSS, both built
-    'G5': [('Fraction line plots', None),           # 5.MD.B.2 line plots with fractions (Awsaj lesson, the G5 data standard)
+    'G5': [('Fraction line plots', None),           # 5.MD.B.2 line plots with fractions (our lesson, the G5 data standard)
            ('The first quadrant', None),            # 5.G.A.2 graph points to show real-world data
            # G5 Circles out (W37 standard; review 6, Tim 27 Nov): the G5 shape standard instead
            ('Classify two-dimensional figures in a hierarchy', None)],   # 5.G.B.3, 5.G.B.4
@@ -128,7 +128,7 @@ RENAME = {
     ('G1', 7): f'Mass, capacity and temperature ({DNG})',
     ('G1', 8): 'Fractions (skip the thirds, three quarters and counting in fractions questions)',
     ('G1', 9): 'Time (skip the quarter past, quarter to and 5-minute questions: Grade 2)',
-    ('G1', 10): 'Statistics (skip the pictograms with 2, 5 and 10: Grade 3)',
+    ('G1', 10): 'Statistics (skip the picture graphs with 2, 5 and 10: Grade 3)',
     ('G2', 4): f'Multiplication and division B ({DNG})',
     ('G2', 5): 'Length and perimeter (skip the perimeter and conversion questions: Grade 3-4)',
     ('G2', 6): f'Fractions A ({DNG})',

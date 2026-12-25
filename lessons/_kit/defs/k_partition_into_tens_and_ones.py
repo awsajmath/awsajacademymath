@@ -1,4 +1,4 @@
-"""Kindergarten · Partition into tens and ones.
+"""Kindergarten · Break apart into tens and ones.
 Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 5 teaching slides, worksheet, answers, instructional assistant pre-teach and its
 Guide D teaching guide (Curriculum Hub). A 2-digit number splits by VALUE into its tens and its ones in a part-whole
 model: 47 is 40 and 7 (not 4 and 7); the parts can be drawn either way round and the whole stays the same. No addition
@@ -41,8 +41,8 @@ L = dict(
     id="K_Partition_into_tens_and_ones", warm_h=30, check_h=48,
     tools=["bundles", "partwhole", "pvchart", "rod", "cube"],
     grade="Kindergarten",
-    title="Partition into tens and ones",
-    ican="I can partition a number into tens and ones.",
+    title="Break apart into tens and ones",
+    ican="I can break apart a number into tens and ones.",
     ccss="K.NBT.A.1, 1.NBT.B.2",
     wrm="WRM Year 1 · Spring Block 3 · Step 5",
     prereq=[
@@ -53,11 +53,11 @@ L = dict(
     intro=dict(
         vocab=[("partition", "split into parts"), ("tens", "the ten rods"), ("ones", "the single cubes")],
         svg=svg.side_by_side(TO(4, 7, s=18), P(47, 40, 7, r=40), gap=40),
-        rule="Partition 47 into tens and ones. 4 tens is 40. 7 ones is 7. 47 is the whole. 40 and 7 are the parts.",
+        rule="Break apart 47 into tens and ones. 4 tens is 40. 7 ones is 7. 47 is the whole. 40 and 7 are the parts.",
         stem="___ is the whole. ___ is a part and ___ is a part.",
     ),
     ido=[
-        dict(wide=True, prompt="Partition 47 into tens and ones. Write the parts.", svg=both(4, 7, 47, None, None),
+        dict(wide=True, prompt="Break apart 47 into tens and ones. Write the parts.", svg=both(4, 7, 47, None, None),
              work=fr("{B} is a part and {B} is a part."), a="40 and 7",
              notes="Move the 4 tens to one part: 40. Move the 7 ones to the other part: 7. 47 is the whole."),
         dict(wide=True, prompt="The parts are 1 and 30. Find the whole.", svg=both(3, 1, None, 1, 30), work=fr("{B} is the whole."), a="31",
@@ -66,18 +66,18 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="How many tens? How many ones?", svg=TO(1, 6, s=26), work=TEN1, a="1 ten 6 ones (16)",
              notes="This is an assessment question. 1 rod is 1 ten. Count the cubes: 6 ones."),
-        dict(wide=True, prompt="Partition 35 into tens and ones.", svg=both(3, 5, 35, None, None, orient="up"), a="30 and 5",
+        dict(wide=True, prompt="Break apart 35 into tens and ones.", svg=both(3, 5, 35, None, None, orient="up"), a="30 and 5",
              notes="The whole is at the bottom this time. 3 tens is 30. 5 ones is 5."),
         dict(wide=True, prompt="Talal says: “The parts of 32 are 3 and 2.” Circle True or False.", svg=P(32, 3, 2, orient="right", r=40),
              work=TF + fr("The parts are {B} and {B}."), a="False. 30 and 2.",
              notes="3 tens is worth 30, not 3. The parts are 30 and 2."),
-        dict(wide=True, prompt="Partition 50 into tens and ones.", svg=both(5, 0, 50, None, None), a="50 and 0",
+        dict(wide=True, prompt="Break apart 50 into tens and ones.", svg=both(5, 0, 50, None, None), a="50 and 0",
              notes="5 tens is 50. There are no ones: 0. The parts are 50 and 0."),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="Partition 28 into tens and ones.", svg=both(2, 8, 28, None, None), a="20 and 8"),
+        dict(stars=1, wide=True, prompt="Break apart 28 into tens and ones.", svg=both(2, 8, 28, None, None), a="20 and 8"),
         dict(stars=1, wide=True, prompt="How many tens? How many ones?", svg=TO(1, 4, s=26), work=TEN1, a="1 ten 4 ones (14)"),
-        dict(stars=1, wide=True, prompt="Partition 41 into tens and ones.", svg=both(4, 1, 41, None, None, orient="up"), a="40 and 1"),
+        dict(stars=1, wide=True, prompt="Break apart 41 into tens and ones.", svg=both(4, 1, 41, None, None, orient="up"), a="40 and 1"),
         dict(stars=2, prompt="Find the missing part.", svg=P(23, 20, None), a="3"),
         dict(stars=2, prompt="Circle the parts of 36.", work=mc(["3 and 6", "30 and 6", "60 and 3"]), a="b) 30 and 6"),
         dict(stars=3, prompt="Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?", work=mc(["Noor", "Rami", "both"]),
@@ -86,18 +86,18 @@ L = dict(
              a="2 rods and 6 cubes; 20 and 6"),
     ],
     exit=[
-        dict(wide=True, prompt="Partition 35 into tens and ones.", svg=P(35, None, None), work=fr("{B} tens and {B} ones"), a="30 and 5; 3 tens and 5 ones"),
+        dict(wide=True, prompt="Break apart 35 into tens and ones.", svg=P(35, None, None), work=fr("{B} tens and {B} ones"), a="30 and 5; 3 tens and 5 ones"),
         dict(wide=True, prompt="Find the whole.", svg=P(None, 4, 30), a="34"),
     ],
 )
-L["student_intro"] = "In this lesson we will partition numbers into tens and ones. 47 is 40 and 7."
+L["student_intro"] = "In this lesson we will break apart numbers into tens and ones. 47 is 40 and 7."
 finish_warm(L, WARM4, "Touch each apple once; point along a number track; turn your arm a quarter turn; count on 3 from 4 with cubes.")
 
-L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 3 · Step 5 · Partition into tens and ones"
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 3 · Step 5 · Break apart into tens and ones"
 L["guide_url"] = "https://drive.google.com/file/d/1zMoCH2bBV6SDQMN_kqMXgyMuND8YGlds/view"
 L["guide"] = guide(
     one="A 2-digit number splits into its tens and its ones in a part-whole model, and the whole stays the same whichever way around the parts are: “___ is the whole. ___ is a part and ___ is a part.”",
-    dnm="partition by VALUE: 35 is 30 and 5, not 3 and 5. Find the whole first: it is not always at the top.",
+    dnm="break apart by VALUE: 35 is 30 and 5, not 3 and 5. Find the whole first: it is not always at the top.",
     model="Base 10 (ten rods and cubes) moved into a part-whole model.",
     avoid="Writing an addition sentence (30 + 5 = 35): not needed yet. “The tens always go on the left.”",
     strands=["counting (last week)", "counting (last week)", "position (last week)", "addition (last month)"],
@@ -117,14 +117,14 @@ L["guide"] = guide(
                 "<b>Leaves a part empty for 50:</b> “There are no ones. Write 0.”"],
     stuck="Use a smaller number first (12: 10 and 2, as in the instructional assistant pre-teach), then go back to the lesson number.",
     indep="Check every student's first ★ problem within 2 minutes. Keep rods, cubes and a part-whole mat on the tables. Read each question aloud.",
-    skip="Protect: build, partition by value, say the stems. Leave Noor and Rami and the drawing problem (★★★) until value is secure.",
-    exits=["35: 30 and 5, 3 tens and 5 ones. Partitions by value.", "4 and 30: the whole is 34. Finds the whole when the parts are swapped."],
+    skip="Protect: build, break apart by value, say the stems. Leave Noor and Rami and the drawing problem (★★★) until value is secure.",
+    exits=["35: 30 and 5, 3 tens and 5 ones. Breaks apart by value.", "4 and 30: the whole is 34. Finds the whole when the parts are swapped."],
     show="Show a part-whole model with parts 4 and 30. “What is the whole? How do you know?” (34, whichever way around.)",
     stems="“There are ___ tens. There are ___ ones. The number is ___.” “___ is the whole. ___ is a part and ___ is a part.”",
     support="Ten rods and cubes, a part-whole mat, ten frames.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, tens, ones.",
-                      point="Partition means split into parts. A ten rod is worth 10, so 4 rods make the part 40, not 4. The parts together are the whole.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, tens, ones.",
+                      point="Break apart means split into parts. A ten rod is worth 10, so 4 rods make the part 40, not 4. The parts together are the whole.",
                       ell="Hold a rod: “ten.” Hold a cube: “one.” Pull them apart into 2 circles: “partition.” Students echo.",
                       student="“47 is the whole. 40 is a part and 7 is a part.” Rehearse: choral, partner, on your own.",
                       tier2="Build the number in the whole circle of a mat. Slide the rods to one part and the cubes to the other.")
@@ -139,10 +139,10 @@ attach(L, {
           "Frame: “6 and 4 make 10.”", "10 counters: move 6 to one part.", "Writing 16. Response: “The parts make the whole: 10.”", tools=[PWT(10, 6, 4)]),
         N("In this problem we count the ones in 1 ten.", "A ten rod is 10 ones stuck together.", ["Count the cubes in the rod.", "Write 10."],
           "Frame: “1 ten is 10 ones.”", "Build a rod from 10 cubes.", "Writing 1. Response: “Count the cubes in the rod.”", tools=[BU(1, 0)],
-          stuck="Gate: if a rod is counted as 1, count it in ones to 10 before partitioning."),
+          stuck="Gate: if a rod is counted as 1, count it in ones to 10 before breaking apart."),
     ],
     "ido": [
-        N("In this problem we partition 47.", "Each rod is worth 10, so the 4 rods make the part 40; the 7 cubes make the part 7. Together they are the whole, 47.",
+        N("In this problem we break apart 47.", "Each rod is worth 10, so the 4 rods make the part 40; the 7 cubes make the part 7. Together they are the whole, 47.",
           ["Build 47: 4 rods, 7 cubes.", "Move the tens to one part: 40.", "Move the ones to the other part: 7.", "Say the stem."],
           "Point: whole, part, part. Frame: “47 is the whole. 40 is a part and 7 is a part.”", "Build 47 on a part-whole mat and slide the pieces.",
           "Writing 4 and 7. Response: “Count the tens: 10, 20, 30, 40.”", say="“What is the whole? What are the parts?”",
@@ -156,24 +156,24 @@ attach(L, {
         N("In this problem we count 1 ten and 6 ones. This is an assessment question.", "A teen number is 1 ten and some ones: 1 rod and 6 cubes is 16.",
           ["Count the rods: 1 ten.", "Count the cubes: 6 ones.", "Write 1 and 6."], "Frame: “1 ten 6 ones.”",
           "Lay a real rod and 6 cubes on the picture.", "Writing 7. Response: “The rod is 1 ten.”", tools=[BU(1, 6)]),
-        N("In this problem we partition 35. The whole is at the bottom.", "The whole can be at the top or the bottom. 3 tens is 30 and 5 ones is 5.",
+        N("In this problem we break apart 35. The whole is at the bottom.", "The whole can be at the top or the bottom. 3 tens is 30 and 5 ones is 5.",
           ["Find the whole: 35.", "Tens part: 30.", "Ones part: 5."], "Frame: “35 is the whole. 30 is a part and 5 is a part.”",
           "Turn a part-whole mat upside down and build 35.", "Writing 3 and 5. Response: “3 tens is 30.”", tools=[BU(3, 5), PWT(35, 30, 5)]),
         N("In this problem Talal says the parts of 32 are 3 and 2.", "3 tens is worth 30, not 3, so Talal is wrong. The parts are 30 and 2.",
           ["3 and 2 make 5, not 32.", "Circle False.", "Write 30 and 2."], "Frame: “Talal is wrong. The parts are 30 and 2.”",
           "Build 32 with rods and cubes. Count the tens in 10s.", "Circling True. Response: “Do 3 and 2 make 32?”", tools=[BU(3, 2), PWT(32, 30, 2)]),
-        N("In this problem we partition 50.", "5 tens is 50 and there are no ones, so the ones part is 0.",
+        N("In this problem we break apart 50.", "5 tens is 50 and there are no ones, so the ones part is 0.",
           ["Count the rods: 10, 20, 30, 40, 50.", "Tens part: 50.", "Ones part: 0."], "Frame: “50 is a part and 0 is a part.”",
           "Build 50 with 5 rods: no cubes.", "Leaving the ones part empty. Response: “How many ones? 0.”", tools=[BU(5, 0), PWT(50, 50, 0)]),
     ],
     "youdo": [
-        N("In this problem we partition 28.", "2 tens is 20, 8 ones is 8.", ["Count the rods: 10, 20.", "Write 20 in one part.", "Write 8 in the other part."],
+        N("In this problem we break apart 28.", "2 tens is 20, 8 ones is 8.", ["Count the rods: 10, 20.", "Write 20 in one part.", "Write 8 in the other part."],
           "Frame: “20 is a part and 8 is a part.”", "Rods and cubes on a mat.", "Writing 2 and 8. Response: “Count the rods in 10s.”",
           tell="“Write what the rods are worth.”", tools=[BU(2, 8), PWT(28, 20, 8)]),
         N("In this problem we count 1 ten and 4 ones. This is an assessment question.", "1 rod is 1 ten; 4 cubes are 4 ones: 14.",
           ["Count the rods: 1.", "Count the cubes: 4.", "Write 1 and 4."], "Frame: “1 ten 4 ones.”", "A real rod and 4 cubes.",
           "Writing 10 and 4. Response: “How many rods? 1 ten.”", tell="“Count the rods, then the cubes.”", tools=[BU(1, 4)]),
-        N("In this problem we partition 41. The whole is at the bottom.", "4 tens is 40, 1 one is 1.", ["Find the whole: 41.", "Tens part: 40.", "Ones part: 1."],
+        N("In this problem we break apart 41. The whole is at the bottom.", "4 tens is 40, 1 one is 1.", ["Find the whole: 41.", "Tens part: 40.", "Ones part: 1."],
           "Frame: “40 is a part and 1 is a part.”", "Turn the mat; build 41.", "Writing 4 and 1. Response: “4 tens is 40.”",
           tell="“The whole is at the bottom. Find it first.”", tools=[BU(4, 1), PWT(41, 40, 1)]),
         N("In this problem 23 is the whole and 20 is a part.", "★★ 20 is 2 tens; the other part is the ones: 3.", ["23 is 2 tens and 3 ones.", "20 is the tens part.", "Write 3."],
@@ -182,17 +182,17 @@ attach(L, {
         N("In this problem we circle the parts of 36.", "★★ 36 is 3 tens and 6 ones: 30 and 6.", ["3 tens is 30.", "6 ones is 6.", "Circle b."],
           "Read the 3 choices aloud.", "Build 36 with rods and cubes.", "Circling a (3 and 6). Response: “3 tens is worth 30.”",
           tell="“Think: what are the tens worth?”", tools=[BU(3, 6)]),
-        N("In this problem Noor and Rami partition 28.", "★★★ 2 tens is worth 20, so Rami is right: 28 is 20 and 8.", ["Build 28.", "2 rods are 20.", "Circle Rami."],
+        N("In this problem Noor and Rami break apart 28.", "★★★ 2 tens is worth 20, so Rami is right: 28 is 20 and 8.", ["Build 28.", "2 rods are 20.", "Circle Rami."],
           "Frame: “Rami is right because 2 tens is 20.”", "Build 28 with rods and cubes.", "Circling Noor. Response: “Do 2 and 8 make 28?”",
           tell="“Check: do the parts make the whole?”", reveals="Digit vs value. Skip if overloaded.", tools=[BU(2, 8), PWT(28, 20, 8)]),
         N("In this problem we draw 26 and write the parts.", "★★★ 26 is 2 tens and 6 ones: draw 2 rods and 6 cubes; the parts are 20 and 6.",
           ["Draw 2 long rods.", "Draw 6 small squares.", "Write 20 and 6 in the parts."], "Frame: “26 is the whole. 20 is a part and 6 is a part.”",
           "Build it first, then draw.", "Drawing 26 squares. Response: “Draw a rod for each 10.”", tell="“A long rod for each ten.”",
-          reveals="Builds and partitions a number. Skip if overloaded.", tools=[BU(2, 6), PWT(26, 20, 6)]),
+          reveals="Builds and breaks apart a number. Skip if overloaded.", tools=[BU(2, 6), PWT(26, 20, 6)]),
     ],
     "exit": [
-        N("In this problem we partition 35.", "30 and 5; 3 tens and 5 ones.", ["Write 30 and 5 in the parts.", "Write 3 and 5 in the sentence."],
-          "Read the question aloud.", "Read aloud; allow rods and cubes.", "Writing 3 and 5 in the parts. Note it.", reveals="Partitions by value.", tools=[BU(3, 5), PWT(35, 30, 5)]),
+        N("In this problem we break apart 35.", "30 and 5; 3 tens and 5 ones.", ["Write 30 and 5 in the parts.", "Write 3 and 5 in the sentence."],
+          "Read the question aloud.", "Read aloud; allow rods and cubes.", "Writing 3 and 5 in the parts. Note it.", reveals="Breaks apart by value.", tools=[BU(3, 5), PWT(35, 30, 5)]),
         N("In this problem the parts are 4 and 30.", "30 and 4 make 34.", ["Find the tens part: 30.", "Write 34."],
           "Read the question aloud.", "Read aloud.", "Writing 43. Note it.", reveals="Finds the whole when the parts are swapped.", tools=[BU(3, 4), PWT(34, 4, 30)]),
     ],
@@ -272,7 +272,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count apples.", steps=["Touch each apple once.", "Say one number for each apple.", "Write the last number: 6."],
         point="The last number we say tells how many: 6.", ell="Frame: “There are 6 apples.”", tier2="Put a counter on each apple as you count.",
         watch="Counting an apple twice. Response: “Touch each apple once.”", tools=[{"k": "objects", "kind": "apple", "n": 6}],
-        support=S(["Put 6 counters in a line.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+        support=S(["Put 6 counters in a line.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Check off each dot as you count."],
                   "“The last number tells how many: 6.”", [{"k": "objects", "kind": "apple", "n": 6}, {"k": "tenframe", "count": 6}])),
     _gd(intro="In this box we find the number after 19.", steps=["Read 17, 18, 19.", "Say the next number.", "Write 20."],
         point="After 19 comes 20: 10 ones make a new ten, so we have 2 tens.", ell="Frame: “After 19 comes 20.”", tier2="Point along a number track.",
@@ -373,21 +373,21 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='say', prompt='Tell me how many ones.', frame='1 ten ___ ones', correct_when='Says it (or points while the adult says it): 1 ten 6 ones (16)', tool={'k': 'bundles', 'tens': 1, 'ones': 6}),
-        dict(mode='build', prompt='Use counters on the part-whole model to partition 35 into tens and ones.', correct_when='Builds it: 30 and 5', tool={'k': 'partwhole', 'whole': 35, 'parts': ['?', '?'], 'answers': [30, 5]}),
+        dict(mode='build', prompt='Use counters on the part-whole model to break apart 35 into tens and ones.', correct_when='Builds it: 30 and 5', tool={'k': 'partwhole', 'whole': 35, 'parts': ['?', '?'], 'answers': [30, 5]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Talal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 30 and 2.', tool={'k': 'partwhole', 'whole': 32, 'parts': [30, 2]}),
-        dict(mode='build', prompt='Use counters on the part-whole model to partition 50 into tens and ones.', correct_when='Builds it: 50 and 0', tool={'k': 'partwhole', 'whole': 50, 'parts': [50, '?'], 'answer': 0}),
+        dict(mode='build', prompt='Use counters on the part-whole model to break apart 50 into tens and ones.', correct_when='Builds it: 50 and 0', tool={'k': 'partwhole', 'whole': 50, 'parts': [50, '?'], 'answer': 0}),
     ],
     "youdo": [
-        dict(mode='build', prompt='Use counters on the part-whole model to partition 28 into tens and ones.', correct_when='Builds it: 20 and 8', tool={'k': 'partwhole', 'whole': 28, 'parts': ['?', '?'], 'answers': [20, 8]}),
+        dict(mode='build', prompt='Use counters on the part-whole model to break apart 28 into tens and ones.', correct_when='Builds it: 20 and 8', tool={'k': 'partwhole', 'whole': 28, 'parts': ['?', '?'], 'answers': [20, 8]}),
         dict(mode='say', prompt='Tell me how many ones.', frame='1 ten ___ ones', correct_when='Says it (or points while the adult says it): 1 ten 4 ones (14)', tool={'k': 'bundles', 'tens': 1, 'ones': 4}),
-        dict(mode='build', prompt='Use counters on the part-whole model to partition 41 into tens and ones.', correct_when='Builds it: 40 and 1', tool={'k': 'partwhole', 'whole': 41, 'parts': ['?', '?'], 'answers': [40, 1]}),
+        dict(mode='build', prompt='Use counters on the part-whole model to break apart 41 into tens and ones.', correct_when='Builds it: 40 and 1', tool={'k': 'partwhole', 'whole': 41, 'parts': ['?', '?'], 'answers': [40, 1]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'partwhole', 'whole': 23, 'parts': [20, '?'], 'answer': 3}),
         dict(mode='point', prompt='Point to the parts of 36.', correct_when='Points to b) 30 and 6', tool={'k': 'partwhole', 'whole': 36, 'parts': [30, 6]}),
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to b) Rami', tool={'k': 'arrowcards', 'n': 28, 'split': True}),
         dict(mode='say', prompt='Say the answer.', frame='2 rods and 6 cubes; 20 and ___', correct_when='Says it (or points while the adult says it): 2 rods and 6 cubes; 20 and 6', tool={'k': 'base10', 'a': 26, 'op': 'show', 'cols': ['T', 'O']}),
     ],
     "exit": [
-        dict(mode='build', prompt='Use counters on the part-whole model to partition 35 into tens and ones.', correct_when='Builds it: 30 and 5; 3 tens and 5 ones', tool={'k': 'partwhole', 'whole': 35, 'parts': ['?', '?'], 'answers': [30, 5]}),
+        dict(mode='build', prompt='Use counters on the part-whole model to break apart 35 into tens and ones.', correct_when='Builds it: 30 and 5; 3 tens and 5 ones', tool={'k': 'partwhole', 'whole': 35, 'parts': ['?', '?'], 'answers': [30, 5]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[33, 34, 35], answer=34, correct_when='Shows the 34 card: 34', tool={'k': 'partwhole', 'whole': '?', 'parts': [4, 30], 'answer': 34}),
     ],
 })
@@ -404,10 +404,10 @@ def _both(t, o, whole, a, b, r=58, s=18):
     return W(svg.side_by_side(TO(t, o, s=s), pwm(whole, a, b, orient="down", r=r, fs=40, write=None in (whole, a, b)), gap=50))
 
 
-_NP = lambda n: dict(mode='build', prompt=f'Use counters on the part-whole model to partition {n} into tens and ones.', correct_when=f'Builds it: {n // 10 * 10} and {n % 10}',
+_NP = lambda n: dict(mode='build', prompt=f'Use counters on the part-whole model to break apart {n} into tens and ones.', correct_when=f'Builds it: {n // 10 * 10} and {n % 10}',
                      tool={'k': 'partwhole', 'whole': n, 'parts': ['?', '?']})
 # decision 7: a partly worked We Do 1 (the I Do 1 type): the tens part of 26 is written; students write the ones part
-add_problem(L, "wedo", dict(wide=True, prompt="Partition 26 into tens and ones. Write the parts.", svg=_both(2, 6, 26, 20, None, r=46, s=15),
+add_problem(L, "wedo", dict(wide=True, prompt="Break apart 26 into tens and ones. Write the parts.", svg=_both(2, 6, 26, 20, None, r=46, s=15),
                             work=fr("20 is a part and {B} is a part."), a="20 and 6", notes="Partly worked: the tens part, 20, is written. Students write the ones part, 6."),
             dict(intro="In this problem we finish the last step.", point="The 2 rods are worth 20: that part is done. The 6 cubes are the other part: 6.",
                  steps=["Read the tens part: 2 rods, 20.", "Count the cubes: 6.", "Students write 6 in the empty part and on the line."],
@@ -416,10 +416,10 @@ add_problem(L, "wedo", dict(wide=True, prompt="Partition 26 into tens and ones. 
                  watch="Writing 26 or 2. Response: “Count only the cubes.”",
                  stuck="Reteach the prerequisite: count the ones. Lay 6 real cubes on the picture and touch each one.", tools=[BU(26), PWT(26, 20, 6)]),
             PART(26), best=[PW(26, 20, "?", answer=6), B10(26), BU(26)], tools=(PMT(26, 20, 6, hide="part"), P(26, 20, 6)), nopencil=_NP(26), at=0)
-# decision 7: 3 ★ problems of one type in a row (partition into tens and ones: the I Do 1 type): 28, 41 and a new 34.
+# decision 7: 3 ★ problems of one type in a row (break apart into tens and ones: the I Do 1 type): 28, 41 and a new 34.
 move(L, "youdo", 1, 2)          # "How many tens? How many ones?" (14) follows as the 4th ★
-add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Partition 34 into tens and ones.", svg=_both(3, 4, 34, None, None), a="30 and 4"),
-            dict(intro="In this problem we partition 34.", point="★ 3 tens is 30, 4 ones is 4.", steps=["Count the rods: 10, 20, 30.", "Write 30 in one part.", "Write 4 in the other part."],
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Break apart 34 into tens and ones.", svg=_both(3, 4, 34, None, None), a="30 and 4"),
+            dict(intro="In this problem we break apart 34.", point="★ 3 tens is 30, 4 ones is 4.", steps=["Count the rods: 10, 20, 30.", "Write 30 in one part.", "Write 4 in the other part."],
                  tell="“Write what the rods are worth.”", ell="Frame: “30 is a part and 4 is a part.”", tier2="Rods and cubes on a mat.",
                  watch="Writing 3 and 4. Response: “Count the rods in 10s.”",
                  stuck="Reteach the prerequisite: count rods in 10s. Touch each rod: 10, 20, 30.", tools=[BU(34), PWT(34, 30, 4)]),
@@ -437,4 +437,4 @@ fill_teacher(L, {
               (None, _V), (None, _V), (None, "Reteach the prerequisite: draw a ten. Draw 1 long rod next to a real rod of 10 cubes.")],
     "exit": [("“Read it yourself. Write the parts.”", _V), ("“Read it yourself. Find the whole.”", _W)],
 })
-for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Partition into tens and ones" problems
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Break apart into tens and ones" problems

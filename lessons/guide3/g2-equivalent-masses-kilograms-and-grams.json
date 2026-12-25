@@ -18,7 +18,7 @@
   {"n": 16, "say": "Add the weights, then count on to 1,000 g.", "ask": "How many more grams make 1 kg?", "look_for": {"right": "500 g", "mistake": "Writes 1,500 g: adds 1,000 and 500, not counts on."}},
   {"n": 17, "say": "Read the scale, then count on to 1,000 g.", "ask": "How many more grams make 1 kg?", "look_for": {"right": "250 g", "mistake": "Writes 750 g: gives the mass on the scale, not the part."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "How many more grams make 1 kg in problem 3?", "look_for": {"right": "1: 1,000 · 2: 500 g · 3: 250 g", "mistake": "Writing 750: the total, not the part."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is 400 g + ___ = 1 kg?", "look_for": {"right": "600", "mistake": "Writes 1,400: adds 400 + 1,000, not counts on to 1,000."}},
+  {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is 400 g + ___ = 1 kg?", "look_for": {"right": "600", "mistake": "Writes 1,400: adds 400 + 1,000, not counts on to 1,000."}},
   {"n": 20, "say": "Share 1,000 g into 5 equal parts.", "ask": "How many grams is 1 fifth of a kilogram?", "look_for": {"right": "200", "mistake": "Writes 5: thinks 1 fifth means 5 grams."}},
   {"n": 21, "say": "Add the weights and check for 1,000 g.", "ask": "Do the weights make 1 kg?", "look_for": {"right": "Yes (500 + 500 = 1,000)", "mistake": "Circles No: thinks it takes more than 2 weights to make 1 kg."}},
   {"n": 22, "say": "Count on from 400 to 1,000.", "ask": "What is 400 g + ___ = 1 kg?", "look_for": {"right": "600", "mistake": "Writes 1,400: adds 400 + 1,000, not counts on to 1,000."}},

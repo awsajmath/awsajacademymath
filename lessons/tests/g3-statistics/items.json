@@ -1842,12 +1842,12 @@
      "G1": {
       "slug": "g1-interpret-pictograms-1-1",
       "lesson": "G1_Interpret_pictograms_1_1",
-      "title": "Interpret pictograms (1-1)"
+      "title": "Interpret picture graphs (1-1)"
      },
      "G2": {
       "slug": "g2-interpret-pictograms",
       "lesson": "G2_Interpret_pictograms",
-      "title": "Interpret pictograms"
+      "title": "Interpret picture graphs"
      }
     }
    }
@@ -2047,7 +2047,7 @@
     "image": "/lessons/tests/g3-statistics/img/G3_MD_5-part1-G1-2.png",
     "source_lesson": {
      "id": "G1_Interpret_pictograms_1_1",
-     "title": "Interpret pictograms (1-1)",
+     "title": "Interpret picture graphs (1-1)",
      "url": "/lessons/g1-interpret-pictograms-1-1/",
      "week": "W00",
      "problem": "Exit ticket 1",
@@ -2129,7 +2129,7 @@
     "image": "/lessons/tests/g3-statistics/img/G3_MD_5-part1-G2-2.png",
     "source_lesson": {
      "id": "G2_Interpret_pictograms",
-     "title": "Interpret pictograms",
+     "title": "Interpret picture graphs",
      "url": "/lessons/g2-interpret-pictograms/",
      "week": "W00",
      "problem": "Exit ticket 1",

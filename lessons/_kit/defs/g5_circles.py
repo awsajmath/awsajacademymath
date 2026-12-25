@@ -277,7 +277,7 @@ SUP = {
     ],
     "wedo": [
         _S(["Fold a paper circle to find its center. Put a dot there.", "Lay a straw from the dot to the edge: a radius.", "Check A, B and C: start at the dot? stop at the edge? A and C do."],
-           ["Draw the 3 circles. Ring the center dot in each.", "Tick a line only if it touches the ring and the edge."], "“A radius starts at the center.”", [SH]),
+           ["Draw the 3 circles. Ring the center dot in each.", "Check a line only if it touches the ring and the edge."], "“A radius starts at the center.”", [SH]),
         _S(["Cut paper strips to stand for each length: radius 8 and 16, diameter 8.4 and 14.", "Radius to diameter: lay 2 strips end to end.", "Diameter to radius: fold in half."],
            ["Draw × 2 arrows from Radius to Diameter, ÷ 2 arrows back.", "8 → 16; 4.2 ← 8.4; 16 → 32; 7 ← 14."], "“Bigger column is × 2, smaller column is ÷ 2.”",
            [TAB_T(["1", "2", "3", "4"], [["8 cm", "16 cm"], ["4.2 m", "8.4 m"], ["16 km", "32 km"], ["7 mm", "14 mm"]]), DBL(8, "cm"), HLF(8.4, "m")]),
@@ -287,7 +287,7 @@ SUP = {
         _r2d(4, "cm"),
         _d2r(12, "m"),
         _S(["Find the center dot of each circle.", "Lay a ruler on each green line. Does the ruler cover the dot?", "Only B goes through the center."],
-           ["Draw each circle. Ring the dot.", "Tick the line that crosses the ring: B."], "“A diameter goes through the center.”", [SH]),
+           ["Draw each circle. Ring the dot.", "Check off the line that crosses the ring: B."], "“A diameter goes through the center.”", [SH]),
         _S(["Paper strips stand for the lengths. 3.5 km: lay 2 strips of 3.5 end to end: 7.", "9 mm: fold a 9 strip in half: 4.5.", "12.6 cm: fold in half: 6.3. 4 cm: 2 strips: 8."],
            ["Draw × 2 and ÷ 2 arrows beside the table.", "Draw a bar of 9 split in 2: 4.5 each."], "“Radius × 2 is the diameter. Diameter ÷ 2 is the radius.”",
            [TAB_T(["1", "2", "3", "4"], [["3.5 km", "7 km"], ["4.5 mm", "9 mm"], ["6.3 cm", "12.6 cm"], ["4 cm", "8 cm"]]), HLF(9, "mm")]),

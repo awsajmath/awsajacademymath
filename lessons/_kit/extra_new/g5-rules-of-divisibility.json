@@ -249,17 +249,17 @@
   {
    "for": "wedo-3",
    "k": 1,
-   "item": "dict(prompt=\"Tick the boxes.\", svg=tick_table([48, 69], [3, 4, 12]), work=\"\", a=\"48: ÷3 ✓, ÷4 ✓, ÷12 ✓. 69: ÷3 ✓, ÷4 ✗, ÷12 ✗.\",\n notes=\"Cold call one box at a time. 'For 12, which two rules?' ÷3 and ÷4. 48: both, so ✓. 69: odd, so not ÷4, so not ÷12.\")",
-   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 12}]\"></div><h4>Introduce</h4><p>In this problem we tick a table for 3, 4 and 12.</p><h4>Teaching point</h4><p>÷12 = ÷3 AND ÷4.</p><h4>How to do it</h4><ol><li>Test ÷ 3 with the digit sum.</li><li>Test ÷ 4 by halving.</li><li>÷ 12 needs both.</li></ol><h4>Teacher words</h4><p>“For 12, which two rules?”</p><h4>ELL access</h4><p>Students say: “For 12, / it must pass / *both* 3 and 4. | 48: [yes], [yes], [yes]. / 69: [yes], [no], [no].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 48 only. Fill 3 and 4 first, then 12.</p><h4>Watch for</h4><p>Using ÷2 and ÷6 for 12. “Use 3 and 4: they share no factor.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 16}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 23}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 48 counters: rows of 3 work, rows of 4 work, rows of 12 work.</li><li>Make 69: rows of 3 work; rows of 4 leave 1.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 48, &quot;rows&quot;: 12}]\"></div><h5>Visual</h5><ol><li>Arrays 3 × 16 and 4 × 12 for 48.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 16}]\"></div><h5>Teacher words</h5><p>“12 needs ÷ 3 and ÷ 4 both.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 12}, {&quot;k&quot;: &quot;hundred&quot;, &quot;start&quot;: 1, &quot;end&quot;: 100, &quot;multiples&quot;: 12}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 16}]\"></div>",
+   "item": "dict(prompt=\"Check the boxes.\", svg=tick_table([48, 69], [3, 4, 12]), work=\"\", a=\"48: ÷3 ✓, ÷4 ✓, ÷12 ✓. 69: ÷3 ✓, ÷4 ✗, ÷12 ✗.\",\n notes=\"Cold call one box at a time. 'For 12, which two rules?' ÷3 and ÷4. 48: both, so ✓. 69: odd, so not ÷4, so not ÷12.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 12}]\"></div><h4>Introduce</h4><p>In this problem we check a table for 3, 4 and 12.</p><h4>Teaching point</h4><p>÷12 = ÷3 AND ÷4.</p><h4>How to do it</h4><ol><li>Test ÷ 3 with the digit sum.</li><li>Test ÷ 4 by halving.</li><li>÷ 12 needs both.</li></ol><h4>Teacher words</h4><p>“For 12, which two rules?”</p><h4>ELL access</h4><p>Students say: “For 12, / it must pass / *both* 3 and 4. | 48: [yes], [yes], [yes]. / 69: [yes], [no], [no].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 48 only. Fill 3 and 4 first, then 12.</p><h4>Watch for</h4><p>Using ÷2 and ÷6 for 12. “Use 3 and 4: they share no factor.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 16}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 23}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 48 counters: rows of 3 work, rows of 4 work, rows of 12 work.</li><li>Make 69: rows of 3 work; rows of 4 leave 1.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 48, &quot;rows&quot;: 12}]\"></div><h5>Visual</h5><ol><li>Arrays 3 × 16 and 4 × 12 for 48.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 16}]\"></div><h5>Teacher words</h5><p>“12 needs ÷ 3 and ÷ 4 both.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 12}, {&quot;k&quot;: &quot;hundred&quot;, &quot;start&quot;: 1, &quot;end&quot;: 100, &quot;multiples&quot;: 12}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 16}]\"></div>",
    "steps": {
-    "goal": "We decide: which boxes get a tick for 48 and 69?",
+    "goal": "We decide: which boxes get a check mark for 48 and 69?",
     "steps": [
-     "48: 4 + 8 = 12. 12 is divisible by 3. Tick ÷ 3.",
-     "69: 6 + 9 = 15. 15 is divisible by 3. Tick ÷ 3.",
-     "48 ÷ 4 = 12. Tick ÷ 4 for 48.",
-     "69 ÷ 4 = 17 r 1. 69 gets no tick for ÷ 4.",
+     "48: 4 + 8 = 12. 12 is divisible by 3. Check ÷ 3.",
+     "69: 6 + 9 = 15. 15 is divisible by 3. Check ÷ 3.",
+     "48 ÷ 4 = 12. Check ÷ 4 for 48.",
+     "69 ÷ 4 = 17 r 1. 69 gets no tick mark for ÷ 4.",
      "÷ 12 needs both ÷ 3 and ÷ 4.",
-     "So 48 gets 3 ticks: ÷ 3, ÷ 4, ÷ 12. 69 gets 1 tick: ÷ 3."
+     "So 48 gets 3 tick marks: ÷ 3, ÷ 4, ÷ 12. 69 gets 1 tick mark: ÷ 3."
     ],
     "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
     "say": [
@@ -528,7 +528,7 @@
        }
       ],
       [
-       "So put a tick in each box that works.",
+       "So put a check mark in each box that works.",
        {
         "k": "own",
         "marks": []
@@ -768,7 +768,7 @@
     "say": "For 12, the number must pass the rule for 3 and the rule for 4.",
     "ask": "Is 69 divisible by 4?",
     "right": "48: ÷3 ✓, ÷4 ✓, ÷12 ✓. 69: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
-    "mistake": "Ticks 69 for 12 because it divides by 3."
+    "mistake": "Tick marks 69 for 12 because it divides by 3."
    },
    "materials": "69 counters"
   }

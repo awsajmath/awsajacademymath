@@ -41,7 +41,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A 1 L jug with 100 mL marks, a meter stick, a place value chart with tenths.",
+   "example": "A 1 L pitcher with 100 mL marks, a meter stick, a place value chart with tenths.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -86,13 +86,13 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "4 per group of 3 or 4 (16 for the class with the teacher set)",
    "per": "group",
    "per_amount": 4,
    "class_total": 16,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
    "example": "Count 8 liter bottles in 1,000s.",
    "sources": [
@@ -172,7 +172,7 @@
   },
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "ruler",
@@ -183,6 +183,6 @@
    "name": "Place value chart (with counters / disks)"
   }
  ],
- "support_line": "A 1 L jug with 100 mL marks, a meter stick, a place value chart with tenths.",
+ "support_line": "A 1 L pitcher with 100 mL marks, a meter stick, a place value chart with tenths.",
  "problems_scanned": 35
 }

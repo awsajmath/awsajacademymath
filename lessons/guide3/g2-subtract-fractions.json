@@ -17,7 +17,7 @@
   {"n": 15, "say": "The whole take away the part gives the other part.", "ask": "What is the missing part?", "look_for": {"right": "1/5", "mistake": "Writes 7/5: adds the whole and the part."}},
   {"n": 16, "say": "Work out the right side first.", "ask": "What is the missing numerator?", "look_for": {"right": "3", "mistake": "Writes 5: gives 3/9 + 2/9, not the missing numerator."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "What is the missing numerator in problem 3?", "look_for": {"right": "1: 2/5 · 2: 1/5 · 3: 3", "mistake": "Writes 5 for 3: works out 8 − 3 and misses the + 2/9."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 6/8 − 2/8?", "look_for": {"right": "4/8", "mistake": "Writes 4/0: subtracts the denominators too."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 6/8 − 2/8?", "look_for": {"right": "4/8", "mistake": "Writes 4/0: subtracts the denominators too."}},
   {"n": 19, "say": "The whole take away the part gives the other part.", "ask": "What is the missing part?", "look_for": {"right": "7/12", "mistake": "Writes 13/12: adds the whole and the part."}},
   {"n": 20, "say": "Take away the numerators only.", "ask": "What is 6/8 − 1/8?", "look_for": {"right": "5/8", "mistake": "Writes 5/0: subtracts the denominators too."}},
   {"n": 21, "say": "Find the gap between the two bars.", "ask": "What is the difference?", "look_for": {"right": "4/7", "mistake": "Writes 8/7: adds the bars instead of finding the gap."}},

@@ -385,7 +385,7 @@
     if ([10, 20, 100, 1000].includes(W)) return skip('a bond');
     // a place value split (57 = 50 + ?, 522 = 500 + ?, 36 − ? = 30) or a lesson that partitions (53 = 40 + ?): its own steps
     const tp = n => Math.pow(10, String(n).length);
-    if (K % tp(x) === 0 || x % tp(K) === 0 || /\b(partition|split|break|tens and ones|place value)/i.test(P)) return skip('a tens-and-ones split');
+    if (K % tp(x) === 0 || x % tp(K) === 0 || /\b((?:partition|break (?:it |them )?apart)|split|break|tens and ones|place value)/i.test(P)) return skip('a tens-and-ones split');
     const u = '?', sent = { 'a?c': `${fmt(e.k)} + ${u} = ${fmt(e.r)}`, '?bc': `${u} + ${fmt(e.k)} = ${fmt(e.r)}`, 'c=a?': `${fmt(e.r)} = ${fmt(e.k)} + ${u}`, 'c=?b': `${fmt(e.r)} = ${u} + ${fmt(e.k)}`, 'a-?c': `${fmt(e.k)} − ${u} = ${fmt(e.r)}`, 'c=a-?': `${fmt(e.r)} = ${fmt(e.k)} − ${u}` }[e.form];
     const filled = sent.replace(u, fmt(x)), check = e.op === '+' ? filled : `${fmt(K)} + ${fmt(x)} = ${fmt(W)}`;
     return { W, K, x, op: e.op, form: e.form, sent, filled, check, word: wp };
@@ -856,7 +856,7 @@
     if (/compare|greater|less|smallest|greatest|largest|order|<|>/.test(low) && cmpNums.length >= 2 && cmpNums.length <= 4 && cmpNums.every(x => x >= 10))
       return { kind: 'pv', list: cmpNums, ans: A, sign: signAns ? signAns[0] : null };
     // place value: one number (tens and ones, partition, digit value, write the number)
-    if (/tens|ones|hundreds|thousands|digit|value|partition|write the number|place/.test(allLow)) {
+    if (/tens|ones|hundreds|thousands|digit|value|(?:partition|break (?:it |them )?apart)|write the number|place/.test(allLow)) {
       if (src.from === 'write') { const w = pvWrite(src, P, A); if (w && (src.pvType || !w.none)) return w.none ? { kind: 'words', ans: ansCore(A), html: '' } : w; }
       const n = ints(an.length ? an : pn).concat(ints(nums(S))).find(x => x >= 10 && x < 1e6);
       if (n != null) return { kind: 'pv', list: [n], ans: A, blocks: n < 1000, hide: !pn.some(x => near(x, n)) };
@@ -1559,7 +1559,7 @@
     }
     if (N == null || N < 1 || N >= 1000 || !Number.isInteger(N)) return null;
     if (nums(P).some(x => near(x, N))) return null;
-    if (/compare|greater|less|round|partition|value of|digit|more than|fewer|order|biggest|smallest|\d\s*[+×÷−-]\s*\d|which number is (not|shown in)|true or false|odd|even/.test(low)) return null;
+    if (/compare|greater|less|round|(?:partition|break (?:it |them )?apart)|value of|digit|more than|fewer|order|biggest|smallest|\d\s*[+×÷−-]\s*\d|which number is (not|shown in)|true or false|odd|even/.test(low)) return null;
     // the places the problem states ("4 hundreds", "3 hundred-counters, 0 ten-counters, 6 one-counters")
     const stated = [...low.matchAll(/(\d+)\s+(hundred|ten|one)s?(?:[- ]counters?)?\b/g)];
     const sum = stated.reduce((a, x) => a + +x[1] * ({ hundred: 100, ten: 10, one: 1 })[x[2]], 0);
@@ -1898,7 +1898,7 @@
       const t = raw.toLowerCase(), tn = norm(raw);
       let r = byLabel(quoted(raw)); if (r.length) return r;
       // a word or number after the verb ("Circle 5", "Find the word for 3" -> labels "3" or "three")
-      const after = /\b(?:circle|find|choose|point to|tick|colou?r|ring|pick|show)\s+(?:the\s+)?(?:word\s+for\s+|number\s+)?([a-z0-9]+)/.exec(tn);
+      const after = /\b(?:circle|find|choose|point to|(?:tick|check(?: off)?)|colou?r|ring|pick|show)\s+(?:the\s+)?(?:word\s+for\s+|number\s+)?([a-z0-9]+)/.exec(tn);
       if (after) { r = byLabel(numWords([after[1]])); if (r.length) return r; }
       r = byLabel(nums(raw).map(String).concat((tn.match(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten)\b/g) || []))); if (r.length && r.length < all.length) return r;
       r = most(t); if (r.length) return r;
@@ -1914,7 +1914,7 @@
       return [];
     };
     // a solid's flat drawing is not its name (a cuboid was named "rectangle", 22 Dec)
-    const SOLID = /\b(solids?|3d|3-d|cubes?|cuboids?|cones?|pyramids?|prisms?|cylinders?|spheres?)\b/i.test(steps.map(s => s.text || '').join(' '));
+    const SOLID = /\b(solids?|3d|3-d|cubes?|(?:cuboid|rectangular prism)s?|cones?|pyramids?|prisms?|cylinders?|spheres?)\b/i.test(steps.map(s => s.text || '').join(' '));
     // "Name each angle", "Name the parts": the shapes' names are written only when the steps or the answer say one of them (an
     // angle's dot was named "circle" and its letter card "rectangle", 23 Dec)
     const SAID = noVerb((steps.map(x => x.text || '').join('. ') + '. ' + (ans || '')).toLowerCase()), NAMED = O.some(o => o.shape && new RegExp('\\b' + o.shape + 's?\\b').test(SAID));
@@ -1933,8 +1933,8 @@
       // "Write each count" is about a number already found, not "count these"
       if (/\bcount/.test(t.replace(/\b(?:each|the|your|its|this|that) counts?\b/g, ''))) { const sh = byKind(t).length ? byKind(t) : /\b(them|these|those)\b/.test(t) && lastRing.length > 1 && !lastP ? lastRing : byShape(t);
         a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : countAll(raw, t); }
-      else if (cp && /\b(circle|find|choose|point|tick|ring|pick|look|show|which|where|colou?r)\b/.test(t)) a = { type: 'ring', objs: cp.objs, p: cp.p };
-      else if (/\b(circle|find|choose|point to|tick|colou?r|ring|pick|which|match|is it)\b/.test(t)) { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; else if (/\bpoint to the parts|each\b/.test(t)) a = { type: 'all', objs: all }; }
+      else if (cp && /\b(circle|find|choose|point|(?:tick|check(?: off)?)|ring|pick|look|show|which|where|colou?r)\b/.test(t)) a = { type: 'ring', objs: cp.objs, p: cp.p };
+      else if (/\b(circle|find|choose|point to|(?:tick|check(?: off)?)|colou?r|ring|pick|which|match|is it)\b/.test(t)) { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; else if (/\bpoint to the parts|each\b/.test(t)) a = { type: 'all', objs: all }; }
       else if (/\b(name)\b/.test(t)) a = { type: SOLID || (!NAMED && !/\bshapes?\b/.test(t)) ? 'all' : 'name', objs: all };
       else if (/\b(look|read|say|each|all|see)\b/.test(t)) { const r = target(raw, k); a = r.length ? { type: 'ring', objs: r } : { type: 'all', objs: all }; }
       else { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; }
@@ -2054,7 +2054,7 @@
     if (BRIDGE != null) return BRIDGE;
     const h1 = document.querySelector('#stage section[data-sec="Title"] h1, h1'), ican = document.querySelector('.ican, .stem-ican');
     const t = [(location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '', document.title, h1 ? h1.textContent : '', ican ? ican.textContent : ''].join(' ').toLowerCase().replace(/-/g, ' ');
-    BRIDGE = /bridg|make (a )?(10|ten)\b|making (a )?(10|ten)\b|(across|through|crossing|cross) (a |the )?(10|ten)\b|(across|through) (tens|10s)\b|number bonds? to 10.*(add|subtract)|partition(ing)? to (10|ten)\b/.test(t);
+    BRIDGE = /bridg|make (a )?(10|ten)\b|making (a )?(10|ten)\b|(across|through|crossing|cross) (a |the )?(10|ten)\b|(across|through) (tens|10s)\b|number bonds? to 10.*(add|subtract)|(?:partition|break (?:it |them )?apart)(ing)? to (10|ten)\b/.test(t);
     return BRIDGE;
   }
   // hops for a ± b: the place-value chunks of b, biggest first (45 + 28: +20 then +8); a missing part: from a to the whole
@@ -2530,13 +2530,13 @@
     const all = tx.join(' '), last = tx[tx.length - 1];
     if (/^(?:Split 1 |Ring (?:a|each) group|Count in \d|Count the (?:hundred|ten|thousand)|10 )|\beach (?:ring|strip|thousand|hundred) is\b|\bexchange/i.test(tx[0]) || /\bexchange\b/i.test(all)) return { none: true };
     let list = tx.map(t => new RegExp('^' + N0 + ': the \\d is ').exec(t)).filter(Boolean).map(m => v(m[1])), m;
-    if (!list.length && (m = new RegExp('^(?:Write|Say|Partition|Read|Split|Look at|Find the \\d in) ' + N0 + '\\b').exec(tx[0])) && v(m[1]) >= 10) list = [v(m[1])];
+    if (!list.length && (m = new RegExp('^(?:Write|Say|Break apart|Read|Split|Look at|Find the \\d in) ' + N0 + '\\b').exec(tx[0])) && v(m[1]) >= 10) list = [v(m[1])];
     if (!list.length && (m = new RegExp('\\bnum(?:ber|eral)s? (?:is|are) ' + N0 + '(?: and ' + N0 + ')?').exec(last))) list = [m[1], m[2]].filter(Boolean).map(v);
     if (!list.length && /^(?:Millions|(?:Ten |Hundred )?thousands|Hundreds|Tens): \d/i.test(tx[0])) list = nums(A).slice(0, 1);
     if (!list.length && /^\d[\d,]* is \d (?:thousands?|hundreds?|tens?)\b/i.test(tx[0]) && (m = new RegExp('= ' + N0 + '\\.?$').exec(last)) && !/\+[^=]*$/.test(last)) list = [v(m[1])];
     if (!list.length && (m = new RegExp('(?:^|[.:] )' + N0 + ' =').exec(P))) list = [v(m[1])];   // "5,830 = 5,000 + 800 + □": the whole number
     list = list.filter(x => Number.isInteger(x) && x >= 10 && x < 1e7); if (!list.length || list.length > 3) return null;
-    const D = String(Math.max(...list)).length, pn = nums(P), hide = (!list.every(n => pn.some(x => near(x, n))) && !new RegExp('^(?:Write|Say|Partition|Read|Split|Look at) ' + N0 + '\\b').test(tx[0])) || /^(?:Four|[A-Z][a-z]+(?: [a-z]+)* (?:million|thousand)):/.test(tx[0]);
+    const D = String(Math.max(...list)).length, pn = nums(P), hide = (!list.every(n => pn.some(x => near(x, n))) && !new RegExp('^(?:Write|Say|Break apart|Read|Split|Look at) ' + N0 + '\\b').test(tx[0])) || /^(?:Four|[A-Z][a-z]+(?: [a-z]+)* (?:million|thousand)):/.test(tx[0]);
     const COL = { million: 6, 'hundred thousand': 5, 'ten thousand': 4, thousand: 3, hundred: 2, ten: 1, one: 0 };
     let row = 0, groups = 0; const seen = {}, steps = tx.map((t, k) => { const now = new Set(), vals = new Set(), L = t.toLowerCase();
       const wr = /\bwrite ((?:\d, )+\d)/i.exec(t), nm = list.findIndex(n => new RegExp('(^|[^\\d,])' + fmt(n) + '(?![\\d]|,\\d)').test(t)); if (list.length > 1 && k < tx.length - 1) { const q = wr ? list.indexOf(+wr[1].replace(/\D/g, '')) : nm; if (q >= 0) row = q; }
@@ -3179,7 +3179,11 @@
     c.querySelectorAll('.sbox, .jbox, .kd, .prompt .ms-ln').forEach(b => b.replaceWith(' □ '));
     c.querySelectorAll('.sch, .spick').forEach(x => x.after(' '));   // choice chips side by side: "heavier lighter", not "heavierlighter"
     c.querySelectorAll(SKIP).forEach(x => x.remove());
-    if (!raw) { c.querySelectorAll('.wansv').forEach(x => x.remove()); fracNodes(c); }   // not the answer view a cell may show ("(74 < 94)")
+    if (!raw) {
+      c.querySelectorAll('.wansv').forEach(x => x.remove());   // not the answer view a cell may show ("(74 < 94)")
+      fracNodes(c);
+      c.querySelectorAll('.mglue').forEach(x => x.replaceWith(...x.childNodes));   // the player's no-break wrap can start inside a decimal: 0.<348 = 0>.3
+    }
     return (raw ? cleanRaw : clean)(c.innerHTML.replace(/<\/(div|p|li)>/g, ' ')).replace(/★/g, '').replace(/(^|[.?!:]\s)\d{1,2}\.(?=\s)/g, '$1 ').replace(/\s+/g, ' ').trim();   // no list numbers ("1." at the start or after a sentence; keep "than 45.")
   }
   // the problem's answer boxes, in the order of its □ (the joined digit box, its key in data-an)
@@ -3715,7 +3719,7 @@
     try { if (!window.AWSAJ_NLGUARD_OFF && !words && model && model.kind === 'parts' && model.parts.some(p => p && p.vis === 'hops') && !src.example) {
       const keyN = nums(src.keys && src.keys.length ? src.keys.join(' ') : ansNums(src.answer)), land = [];
       model.parts.forEach(p => { if (p && p.vis === 'hops') { land.push(p.ans, p.end, p.start); (p.hops || []).forEach(h => land.push(h.to, h.size)); } });
-      const other = /\b(ten[- ]?frames?|bar model|the bar|top bar|clock|o'clock|minutes?|angles?|degrees?|tally|domino(es)?|charts?|graphs?|pictograms?|triangles?)\b|°/i.test(src.steps.map(x => x.text + ' ' + (x.change || '')).join(' ') + ' ' + src.prompt);
+      const other = /\b(ten[- ]?frames?|bar model|the bar|top bar|clock|o'clock|minutes?|angles?|degrees?|tally|domino(es)?|charts?|graphs?|(?:pictogram|picture graph)s?|triangles?)\b|°/i.test(src.steps.map(x => x.text + ' ' + (x.change || '')).join(' ') + ' ' + src.prompt);
       const lands = keyN.length && keyN.every(n => land.some(x => x != null && near(x, n)));
       const own = cardPicHTML(it);   // only when the card has its own picture to show instead (never a blank side)
       // a number line only where the lesson's method is one (quality check round 3, 11 Dec: 20 of 40 runs drew a line for a
@@ -3870,12 +3874,12 @@
   const mathOnly = x => /\d/.test(x) && /[+−\-×x÷=<>]/.test(x) && (x.match(/[A-Za-z]{2,}/g) || []).filter(w => !/^(mL|L|kg|g|cm|mm|m|km|min|h|s|p|AED|fils|cents?)$/i.test(w)).length === 0;
   const YESNO = /^(is|are|does|do|did|can|will|has|have|was|were|could|should)\b/i;
   // lower case the first word only when it is an ordinary word: a name keeps its capital ("So Eva's number is 11", S16)
-  const LOWOK = /^(what|which|who|whom|whose|when|where|why|how|is|are|does|do|did|can|will|has|have|had|was|were|could|should|would|the|a|an|this|that|these|those|there|it|its|they|we|you|he|she|his|her|their|our|your|my|each|every|all|some|many|much|one|two|three|four|five|six|seven|eight|nine|ten|find|work|count|circle|shade|draw|show|measure|read|tell|match|sort|make|double|halve|halving|colou?r|order|round|estimate|share|split|add|subtract|multiply|divide|write|complete|fill|use|look|compare|choose|pick|put|start|in|on|at|of|to|for|from|by|with|if|then|so|and|or|but|not|no|yes|true|false|more|less|fewer|greater|smaller|larger|half|quarter|fourth|third|tick|label|join|name|list|explain|mark|check|solve|calculate|plot|partition|skip|jump|hop|take|give|buy|pay|cut|fold|build|model|convert|rewrite|simplify|describe|sketch|trace|cross|ring|underline|copy|record|say|think|decide|help|total|altogether|now|after|before|here|both|half|then|first|next|last|number|numbers)$/i;
+  const LOWOK = /^(what|which|who|whom|whose|when|where|why|how|is|are|does|do|did|can|will|has|have|had|was|were|could|should|would|the|a|an|this|that|these|those|there|it|its|they|we|you|he|she|his|her|their|our|your|my|each|every|all|some|many|much|one|two|three|four|five|six|seven|eight|nine|ten|find|work|count|circle|shade|draw|show|measure|read|tell|match|sort|make|double|halve|halving|colou?r|order|round|estimate|share|split|add|subtract|multiply|divide|write|complete|fill|use|look|compare|choose|pick|put|start|in|on|at|of|to|for|from|by|with|if|then|so|and|or|but|not|no|yes|true|false|more|less|fewer|greater|smaller|larger|half|quarter|fourth|third|tick|label|join|name|list|explain|mark|check|solve|calculate|plot|(?:partition|break (?:it |them )?apart)|skip|jump|hop|take|give|buy|pay|cut|fold|build|model|convert|rewrite|simplify|describe|sketch|trace|cross|ring|underline|copy|record|say|think|decide|help|total|altogether|now|after|before|here|both|half|then|first|next|last|number|numbers)$/i;
   const lowF = x => { const w = (/^[A-Za-z]+/.exec(x) || [''])[0]; return !w || LOWOK.test(w) || !/^[A-Z]/.test(w) ? x.replace(/^./, c => c.toLowerCase()) : x; };
   // the claim of a true or false problem ("Saad says: “900 g is heavier than 1 kg.”" gives "900 g is heavier than 1 kg")
   function tfStmt(P) {
     const t = clean(P).replace(/true or false\??/ig, ' ').replace(/\b(true|false)\b/ig, ' ').replace(/□/g, ' ').replace(/^.*?\bsays?:\s*/i, '').replace(/[“”"]/g, '');
-    return (qParts(t).sen.find(x => /[A-Za-z]{3,}|\d/.test(x) && !/^(circle|write|tick|explain)\b/i.test(x)) || '').replace(/[.?]$/, '').trim();
+    return (qParts(t).sen.find(x => /[A-Za-z]{3,}|\d/.test(x) && !/^(circle|write|(?:tick|check(?: off)?)|explain)\b/i.test(x)) || '').replace(/[.?]$/, '').trim();
   }
   /* one Why prompt at the end of every run, answered by pointing (Tim, 6 Dec: "Point to the 10 we made.") */
   /* the Why fits the steps (Tim, 11 Dec): "Point to one jump of 8" on a doubling run, "Point to one group" on a ruler.
@@ -5286,7 +5290,7 @@
      it opens the matching slide problem (the sheet's data-q is the slide problem's key, as regenbtns.js maps them) in
      the pop-up; a sheet problem with no slide problem is built from its own data (the lesson's paper item, its guide
      steps, its Regenerate match). */
-  const SQ = /^(warm|pre|ido|wedo|youdo|exit|q|hw)-\d+$/;
+  const SQ = /^(warm|pre|ido|wedo|youdo|exit|q|hw|mastery)-\d+$/;
   const SH = { items: {}, own: {} };
   const frames = () => (P && P.sheetPages ? P.sheetPages() : []).map(pg => pg && pg.el && pg.el.querySelector('iframe.hframe')).filter(Boolean);
   function sheetHost(q) {

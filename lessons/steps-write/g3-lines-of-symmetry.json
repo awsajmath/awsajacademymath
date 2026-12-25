@@ -249,7 +249,7 @@
  "pre-2": {
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
-   "Tick each side as you count.",
+   "Check off each side as you count.",
    "Count: 1, 2, 3, 4, 5.",
    "So a pentagon has 5 sides."
   ],

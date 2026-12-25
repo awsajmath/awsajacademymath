@@ -75,26 +75,26 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.G.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.G.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Split a rectangle with lines across (rows) and lines down (columns) into same-size squares, then count by adding the rows: “There are ___ rows of ___. That is ___ squares.”</p>
 <div class="dnm"><b>Do not miss:</b> the squares must be the same size; lines go from side to side; count row by row (repeated addition).</div>
-<h4>Key model</h4><p>A rectangle with tick marks on its sides; join the ticks with a ruler to make rows and columns.</p>
+<h4>Key model</h4><p>A rectangle with tick marks on its sides; join the tick marks with a ruler to make rows and columns.</p>
 <h4>Avoid</h4><p>Counting squares one by one with no rows. Freehand lines that make different sizes.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: time, tally marks, money, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count squares in a rectangle.</li><li>Repeated addition: 4 + 4 + 4.</li><li>Same size or not.</li></ul>
 <div class="dnm"><b>Gate:</b> if 4 + 4 + 4 is not secure, count each row with counters first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>row</b> = squares going across</li><li><b>column</b> = squares going down</li><li><b>square</b> = 4 sides the same length</li></ul>
 <h4>Teacher words</h4><ul><li>“Rows go across. Columns go down.”</li><li>“Same size? Check each square.”</li></ul>
-<h4>Routine</h4><p>Join the ticks across, then down, count one row, add the rows. Choral, partner, alone.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Count a finished rectangle: 2 rows of 4 = 8.</li><li>Draw the lines from the ticks, then count: 3 rows of 3 = 9.</li></ol>
-<h4>Watch for</h4><ul><li><b>Lines that miss the ticks</b>: “Use a ruler. Tick to tick.”</li></ul>""",
+<h4>Routine</h4><p>Join the tick marks across, then down, count one row, add the rows. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Count a finished rectangle: 2 rows of 4 = 8.</li><li>Draw the lines from the tick marks, then count: 3 rows of 3 = 9.</li></ol>
+<h4>Watch for</h4><ul><li><b>Lines that miss the tick marks</b>: “Use a ruler. Tick mark to tick mark.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A draws the lines, B checks “same size?” and says “___ rows of ___”.</p>
 <h4>Watch for</h4><ul><li><b>Counts the lines, not the squares</b>: “Count the spaces between the lines.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers and square tiles on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: draw rows and columns from ticks and count. Leave the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 rows and 4 columns: 8 squares. Shows: partitions and counts.</li><li>4 rows of 3 = 12. Shows: counts by rows.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: draw rows and columns from check marks and count. Leave the ★★★ problems for later.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 rows and 4 columns: 8 squares. Shows: breaks apart and counts.</li><li>4 rows of 3 = 12. Shows: counts by rows.</li></ul>
 <h4>Show call</h4><p>Show a rectangle with uneven columns. “Are these same-size squares? How do you know?”</p>""",
     "Sheet": sheet_guide("“There are ___ rows of ___.” “___ + ___ + ___ = ___ squares.”", "Rulers, square tiles, grid paper."),
 }
@@ -105,7 +105,7 @@ L["learn_guide"] = _gd(
     ell="Pre-teach row, column, square: sweep a hand across for row, down for column. Frame: “There are ___ rows of ___.”",
     student="“___ rows of ___ is ___ squares.” Choral, partner, alone.",
     tier2="No EE for 2.G.A.2 in the site data. Access: cover the rectangle with real square tiles, one row at a time, then count each row.",
-    watch="Students who draw parts that are not the same size. Response: “Use the ticks and a ruler.”")
+    watch="Students who draw parts that are not the same size. Response: “Use the tick marks and a ruler.”")
 
 finish(L, {
     "prereq": [
@@ -129,11 +129,11 @@ finish(L, {
              say="“Rows go across. How many in each row?”", student="“There are 2 rows of 4. That is 8 squares.”",
              ell="Sweep a hand across for “row”. Frame: “There are ___ rows of ___.”", tier2="Cover all but one row with paper.",
              watch="Writing 4 rows of 2 (columns). Response: “Rows go across. Sweep your hand across.”", tools=GR(2, 4)),
-        dict(intro="We draw the lines, then count.", point="Join the ticks across and down: each row then has 3 same-size squares, so 3 + 3 + 3 = 9.",
-             steps=["Join the ticks across with a ruler.", "Join the ticks down.", "Check: same size.", "Count: 3 + 3 + 3 = 9."],
-             say="“Tick to tick, side to side.”", student="“3 rows of 3 is 9 squares.”",
+        dict(intro="We draw the lines, then count.", point="Join the tick marks across and down: each row then has 3 same-size squares, so 3 + 3 + 3 = 9.",
+             steps=["Join the tick marks across with a ruler.", "Join the tick marks down.", "Check: same size.", "Count: 3 + 3 + 3 = 9."],
+             say="“Tick mark to tick mark, side to side.”", student="“3 rows of 3 is 9 squares.”",
              ell="Gesture across, then down. Frame: “I draw a line from ___ to ___.”", tier2="Lay 9 square tiles on the rectangle first.",
-             watch="Freehand lines that make different sizes. Response: “Use the ruler and the ticks.”", tools=GR(3, 3)),
+             watch="Freehand lines that make different sizes. Response: “Use the ruler and the tick marks.”", tools=GR(3, 3)),
     ],
     "wedo": [
         dict(intro="We count the rows and the squares.", point="Every row has 5 squares, so add the rows: 5 + 5 + 5 = 15.",
@@ -149,7 +149,7 @@ finish(L, {
              ell="Frame: “The parts are not the same size.”", tier2="Measure two parts with a strip of paper.",
              watch="Circling Yes. Response: “Is the first part as wide as the last part?”"),
         dict(intro="We draw the rows, then count.", point="Lines across make 4 rows; each row has 2 squares, so 2 + 2 + 2 + 2 = 8.",
-             steps=["Join the ticks across: 3 lines.", "Count one row: 2.", "2 + 2 + 2 + 2 = 8."],
+             steps=["Join the tick marks across: 3 lines.", "Count one row: 2.", "2 + 2 + 2 + 2 = 8."],
              ell="Frame: “There are 4 rows of ___.”", tier2="Count on in 2s.",
              watch="Drawing lines down. Response: “Across makes rows.”", tools=GR(4, 2)),
     ],
@@ -160,7 +160,7 @@ finish(L, {
              tier2="Cover one row.", watch="Writing 5 rows of 2. Response: “Sweep across: how many rows?”", tools=GR(2, 5)),
         dict(intro="Draw 2 rows and 2 columns.", point="2 rows, each with 2 same-size squares: 2 + 2 = 4.",
              steps=["1. One line across.", "2. One line down.", "3. Count."],
-             tell="“Tick to tick with a ruler.”", ell="Frame: “There are ___ squares.”",
+             tell="“Tick mark to tick mark with a ruler.”", ell="Frame: “There are ___ squares.”",
              tier2="Tiles first.", watch="Writing 2. Response: “Count the squares, not the lines.”", tools=GR(2, 2)),
         dict(intro="Count the rows and the squares.", point="Every row has 2 squares, so add the rows: 2 + 2 + 2 = 6.",
              steps=["1. Count the rows.", "2. Count one row.", "3. Add the rows."],
@@ -168,14 +168,14 @@ finish(L, {
              tier2="Count on in 2s.", watch="Writing 2 rows of 3. Response: “Rows go across.”", tools=GR(3, 2)),
         dict(intro="Draw 3 rows and 4 columns.", point="3 rows, each with 4 same-size squares: 4 + 4 + 4 = 12.",
              steps=["1. Two lines across.", "2. Three lines down.", "3. 4 + 4 + 4 = 12."],
-             tell="“Use every tick.”", ell="Frame: “3 rows of 4 is ___.”",
-             tier2="Tiles first.", watch="Missing a line. Response: “Each tick needs a line.”", tools=GR(3, 4)),
+             tell="“Use every tick mark.”", ell="Frame: “3 rows of 4 is ___.”",
+             tier2="Tiles first.", watch="Missing a line. Response: “Each tick mark needs a line.”", tools=GR(3, 4)),
         dict(intro="Check: same-size squares?", point="All the parts have the same size and 4 equal sides, so Yes.",
              steps=["1. Look at each square.", "2. Same size?", "3. Circle."],
              tell="“Check the rows and the columns.”", ell="Frame: “The squares are the same size.”",
              tier2="Lay a tile on two squares.", watch="Circling No because there are many squares. Response: “Same size, not same number.”"),
         dict(intro="Draw the columns, then count.", point="Lines down make 3 columns, so each of the 4 rows has 3 squares: 3 + 3 + 3 + 3 = 12.",
-             steps=["1. Join the ticks down: 2 lines.", "2. Count one row: 3.", "3. 3 + 3 + 3 + 3 = 12."],
+             steps=["1. Join the tick marks down: 2 lines.", "2. Count one row: 3.", "3. 3 + 3 + 3 + 3 = 12."],
              tell="“Down makes columns.”", ell="Frame: “There are 4 rows of ___.”",
              tier2="Count on in 3s.", watch="Drawing lines across. Response: “The rows are there. Draw down.”", tools=GR(4, 3)),
         dict(intro="Draw the tiles on the tray.", point="Each row has 5 tiles, so add the 3 rows: 5 + 5 + 5 = 15 tiles.",
@@ -192,7 +192,7 @@ finish(L, {
     "exit": [
         dict(intro="Draw 2 rows and 4 columns.", point="2 rows, each with 4 same-size squares: 4 + 4 = 8.",
              ell="Read aloud. Gesture across and down.", tier2="Allow tiles.",
-             watch="Uneven squares. Response: “Use the ticks.”", reveals="Partitions and counts.", tools=GR(2, 4)),
+             watch="Uneven squares. Response: “Use the tick marks.”", reveals="Breaks apart and counts.", tools=GR(2, 4)),
         dict(intro="Count the rows and the squares.", point="Every row has 3 squares, so add the 4 rows: 3 + 3 + 3 + 3 = 12.",
              ell="Frame: “There are ___ rows of ___.”", tier2="Cover all but one row.",
              watch="Writing 3 rows of 4. Response: “Rows go across.”", reveals="Counts by rows.", tools=GR(4, 3)),

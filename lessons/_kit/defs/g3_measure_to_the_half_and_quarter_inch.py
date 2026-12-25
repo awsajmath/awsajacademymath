@@ -82,7 +82,7 @@ L = dict(
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 
 # ---------- custom guide (Guide D format), 3.MD.B.4 / EE.3.MD.4, keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.MD.B.4"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.MD.B.4"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We line up the end with 0, find the last inch mark, then count halves or quarters: “The ___ is ___ inches long.”</p>

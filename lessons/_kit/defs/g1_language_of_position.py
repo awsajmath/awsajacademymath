@@ -177,7 +177,7 @@ attach(L, {
         N("In this problem we follow 4 clues.", "Do the clue we know first: green at the bottom, yellow on top; then red below yellow; blue fills the gap.",
           ["Color the bottom green.", "Color the top yellow.", "Red goes below yellow.", "Blue is between green and red."],
           "Read each clue aloud; point to the cube.", "Build it with real cubes first.", "Coloring red at the bottom. Response: “Below yellow: just under it.”",
-          tell="“Do 1 clue at a time. Tick each clue.”", reveals="Follows several position clues. Skip if overloaded.", tools=[{"k": "cube"}]),
+          tell="“Do 1 clue at a time. Check off each clue.”", reveals="Follows several position clues. Skip if overloaded.", tools=[{"k": "cube"}]),
         N("In this problem we use 2 clues.", "Right of the circle: C, D, E. Left of the star: A, B, C. Both: C.", ["Find the circle. Look right.", "Find the star. Look left.", "Circle C."],
           "Frame: “The square is between the circle and the star.”", "Cover the shapes that do not fit.", "Circling D. Response: “Is D left of the star?”",
           tell="“The shape must fit both clues.”", reveals="Reasons with 2 clues. Skip if overloaded.", tools=[S2("triangle", "circle", "square", "star")]),

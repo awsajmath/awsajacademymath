@@ -1,6 +1,6 @@
 """Grade 3 · Interpret charts.
 Sources: WRM Y4 Summer Block 5 (Statistics) Step 1 teaching slides, worksheet, answers, TA pre-teach and its Guide D
-teaching guide (Curriculum Hub). Read the key of a picture graph (WRM: pictogram) or the scale of a bar graph (WRM:
+teaching guide (Curriculum Hub). Read the key of a picture graph (WRM: picture graph) or the scale of a bar graph (WRM:
 bar chart) FIRST: 1 symbol is not 1; part symbols are fractions of the key (half of 4 is 2, 3 quarters of 4 is 3);
 a bar can end between 2 gridlines (between 2 and 4 is 3). Then find totals and compare. Support-block lesson; the
 CCSS domain test item for 3.MD.B.3 is added: draw a scaled bar graph (scale of 2) from a table, then find the total.
@@ -182,8 +182,8 @@ attach(L, {
           "Dots first, then bars.", "Bars for odd numbers on the wrong line. Response: “Halfway between.”", tell="“The scale goes up in 2s.”",
           reveals="Draws a scaled bar graph. Skip if overloaded.", tools=[{"k": "barchart", "cats": ["Cats", "Dogs", "Fish", "Birds"], "vals": [0, 0, 0, 0], "step": 2, "max": 12, "axis": "Children"}]),
         N("In this problem we find the total from the table.", "★★★ Add all 4: 11 + 9 = 20, 6 + 3 = 9, 20 + 9 = 29.", ["1. Make 10s: 11 + 9.", "2. 6 + 3.", "3. Add the 2 totals."],
-          "Frame: “There are 29 children in all.”", "Column addition on the grid.", "Adding only 3 numbers. Response: “Tick each number as you add it.”",
-          tell="“Tick each number you add.”", reveals="Adds a data set. Skip if overloaded.", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet"}, {"k": "column", "op": "+", "a": 20, "b": 9}]),
+          "Frame: “There are 29 children in all.”", "Column addition on the grid.", "Adding only 3 numbers. Response: “Check off each number as you add it.”",
+          tell="“Check off each number you add.”", reveals="Adds a data set. Skip if overloaded.", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet"}, {"k": "column", "op": "+", "a": 20, "b": 9}]),
         N("In this problem we read a key of 2.", "1 circle = 2: 5 circles are 2, 4, 6, 8, 10.", ["1. Read the key: 2.", "2. Count the circles in 2s."], "Frame: “1 circle stands for 2 children.”",
           "Write 2 in each circle.", "Writing 5. Response: " + TK, tell=TK, tools=[{"k": "barchart", "mode": "picture", "cats": ["Art", "Music", "PE"], "vals": [6, 10, 4], "key": 2}]),
         N("In this problem we read a scale in 5s.", "The scale goes up in 5s; the water bar ends on 35.", ["1. Read the scale: 0, 5, 10.", "2. Lay a ruler across.", "3. Read 35."],
@@ -235,7 +235,7 @@ _SUP = {
         S([KEYC(2), "Dates: 6. Pears: 4.", "Line them up: 2 more."], ["Line up the 2 rows.", "Count the extra circle: 1 circle is 2."], "“1 extra circle is 2 more children.”", "Read both rows first, then subtract.", [PG(["Apples", "Pears", "Dates"], [8, 4, 6], 2)]),
         S(["Build cube towers: 6, 11, 3, 9.", "Stand each tower by the scale.", "Draw each bar to the top of its tower."], ["Put a dot at each height first.", "11: halfway between 10 and 12.", "Draw the bars with a ruler."],
           "“Odd numbers are halfway between 2 lines.”", "Draw Cats 6 first: it is on a line.", [BG(["Cats", "Dogs", "Fish", "Birds"], [6, 11, 3, 9], 2, 12)]),
-        S(["Take cubes: 6, 11, 3 and 9.", "Make 10s: 11 + 9 = 20. 6 + 3 = 9.", "Count all: 29."], ["Tick each number as you add it.", "Add in columns: 20 + 9."], "“Add all 4 numbers. Tick each one.”", "Add 2 at a time.",
+        S(["Take cubes: 6, 11, 3 and 9.", "Make 10s: 11 + 9 = 20. 6 + 3 = 9.", "Count all: 29."], ["Check off each number as you add it.", "Add in columns: 20 + 9."], "“Add all 4 numbers. Check off each one.”", "Add 2 at a time.",
           [{"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet", "totals": "cols", "hideTotals": True}]),
         S([KEYC(2), "Music: 2, 4, 6, 8, 10."], ["Write 2 in each music circle.", "Count in 2s."], "“1 circle is 2 children.”", "Count the PE row first: 2, 4.", [PG(["Art", "Music", "PE"], [6, 10, 4], 2)]),
         S(["Build cube towers: 20, 15, 35.", "Stand them by the scale."], ["Lay a ruler across from the top of the water bar.", "Read the scale: 35."], "“The scale goes up in 5s.”", "Count up in 5s with a finger.", [BG(["Milk", "Juice", "Water"], [20, 15, 35], 5, 40)]),

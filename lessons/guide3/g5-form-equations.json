@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 3 × 7 + 2?",
    "look_for": {
     "right": "5: 2x + 3 · 6: 3 · 7: 23",
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What equation does the bar model show?",
    "look_for": {
     "right": "1: 5b = 35 · 2: 4m + 3 = 23",

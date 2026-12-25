@@ -166,7 +166,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count the equal parts and the shaded parts.",
         point="Count all the equal parts, then the shaded parts.", say="“How many equal parts? How many shaded?”",
         ell="Frame: “There are ___ equal parts. ___ are shaded.”",
-        tier2="Touch and count each part; tick each shaded part.",
+        tier2="Touch and count each part; check off each shaded part.",
         watch="Counting only the white parts (4). Response: “All the parts first: 6. Then the shaded: 2.”"),
     _gd(intro="In this problem we find the denominator.",
         point="The denominator is the bottom number: how many equal parts.", say="“Top is shaded, bottom is all the parts.”",
@@ -192,7 +192,7 @@ for p, g in zip(L["ido"], [
         point="Split EVERY part, not only the shaded one.", say="“Every quarter gets two lines.”",
         student="“If I divide each part into 3 equal parts, 1/4 is equivalent to 3/12.”",
         ell="Frame: “1/4 is equivalent to ___.”",
-        tier2="Tick each quarter once it has its dashed lines.",
+        tier2="Check off each quarter once it has its dashed lines.",
         watch="Splitting only the shaded quarter (writing 3/6). Response: “Split ALL the parts the same way, then recount.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -318,12 +318,12 @@ _SUP = {
     "prereq": [
         S(["Take a halves strip and a quarters strip.", "Shade 1 half and 2 quarters.", "Lay one on the other: the same length."], ["Draw 2 bars the same length.", "Shade 1 of 2 and 2 of 4.", "Draw a line down: the shading ends in the same place."],
           "“Equivalent means the same amount.”", "Fold a paper strip in half, then in half again.", [FB(2, 1), FB(4, 2)]),
-        S(["Put 6 cubes in a row. Make 2 of them red.", "Count all: 6. Count red: 2."], ["Number each part 1 to 6.", "Tick the shaded parts."],
+        S(["Put 6 cubes in a row. Make 2 of them red.", "Count all: 6. Count red: 2."], ["Number each part 1 to 6.", "Check off the shaded parts."],
           "“All the equal parts first, then the shaded parts.”", "Touch each part as you count.", [FB(6, 2)]),
         S(["Shade 3 parts of a fifths strip.", "Count all the parts: 5. That is the denominator."], ["Draw a bar in 5 parts. Shade 3.", "Write 5 under the line: all the parts."],
           "“The bottom number tells how many equal parts in 1 whole.”", "Point: top is shaded, bottom is all.", [FB(5, 3)]),
     ],
-    "ido": [SPL(5, 3, 2), SPL(5, 3, 3, "Keep the bar split in 2 next to it: 6 tenths and 9 fifteenths are the same amount."), SPL(4, 1, 3, "Tick each quarter once it has its 2 dashed lines.")],
+    "ido": [SPL(5, 3, 2), SPL(5, 3, 3, "Keep the bar split in 2 next to it: 6 tenths and 9 fifteenths are the same amount."), SPL(4, 1, 3, "Check off each quarter once it has its 2 dashed lines.")],
     "wedo": [
         SPL(4, 2, 2, "Then split each quarter into 3: 6 of 12."),
         S(["Lay thirds, sixths and twelfths strips under each other.", "Shade 2 thirds.", "Shade sixths and twelfths up to the same place: 4 and 8."], ["Draw a ruler line down from the end of 2 thirds.", "Count the parts before the line in each row."],

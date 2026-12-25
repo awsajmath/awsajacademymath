@@ -64,28 +64,28 @@ L = dict(
              svg=share(4, 1, 0, pile=(1, 2), cw=110, r=15),
              work=choices(["Agree", "Disagree"]) + frame(f'52 ÷ 4 = {BOX}'), a="Disagree. Exchange the ten for 10 ones: 12 ones, 3 in each row. 52 ÷ 4 = 13.",
              notes="ASK: 'What is left?' (1 ten and 2 ones.) SAY: 'Exchange the ten for 10 ones. Now 12 ones.' Share: 3 in each row. One row: 1 ten and 3 ones, 13."),
-        dict(prompt="Talal partitions 57 into 30 and 27 to divide by 3. Complete.", svg=pwd(57, [30, 27], 3),
+        dict(prompt="Talal breaks apart 57 into 30 and 27 to divide by 3. Complete.", svg=pwd(57, [30, 27], 3),
              a="10 + 9 = 19. 57 ÷ 3 = 19",
              notes="ASK: 'Why 30 and 27, not 50 and 7?' (30 and 27 are both in the 3 times table.) 30 ÷ 3 = 10, 27 ÷ 3 = 9, 10 + 9 = 19."),
-        dict(prompt="Amir partitions 68 into 60 and 8 to divide by 4. Complete.", svg=pwd(68, [60, 8], 4),
+        dict(prompt="Amir breaks apart 68 into 60 and 8 to divide by 4. Complete.", svg=pwd(68, [60, 8], 4),
              a="15 + 2 = 17. 68 ÷ 4 = 17",
              notes="60 ÷ 4: 6 tens into 4 rows, 1 ten each, 2 tens left, exchange: 20 ones, 5 each. So 15. 8 ÷ 4 = 2. 15 + 2 = 17. Partners check: 4 × 17 = 68."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete. Find 86 ÷ 2.", svg=pwd(86, [80, 6], 2), a="40 + 3 = 43"),
         dict(stars=1, prompt="Read one row. Find 48 ÷ 4.", svg=share(4, 1, 2, cw=120, r=16, ring=0), work=frame(f'48 ÷ 4 = {BOX}'), a="12"),
-        dict(stars=1, prompt="Partition 69. Then divide by 3.", svg=pwd(69, [None, None], 3), a="60 and 9. 20 + 3 = 23"),
+        dict(stars=1, prompt="Break apart 69. Then divide by 3.", svg=pwd(69, [None, None], 3), a="60 and 9. 20 + 3 = 23"),
         dict(stars=2, prompt="Complete. Find 72 ÷ 3.", svg=pwd(72, [60, 12], 3), a="20 + 4 = 24"),
         dict(stars=2, prompt="Share 92 into 4 rows. Draw the counters.", svg=share(4, 0, 0, blank=True, pile=(9, 2), cw=110, r=14),
              work=frame(f'92 ÷ 4 = {BOX}'), a="23: 2 tens and 3 ones in each row (exchange 1 ten for 10 ones)"),
         dict(stars=2, prompt="Khadija has 84 beads. Khadija shares them equally between 6 friends. How many beads does each friend get?",
              svg=pwd(84, [None, None], 6), work=frame(f'{BOX} beads'), a="14 beads (60 and 24: 10 + 4)"),
         dict(stars=3, prompt="Write &lt;, &gt; or =.", work=frame(f'90 ÷ 6 = {BOX}') + frame(f'64 ÷ 4 = {BOX}') + big('90 ÷ 6 ◯ 64 ÷ 4'), a="15 and 16. 15 < 16, so 90 ÷ 6 < 64 ÷ 4."),
-        dict(stars=3, prompt="Which partition makes 78 ÷ 6 easier? Circle it.", work=choices(["70 and 8", "60 and 18"]) + frame(f'78 ÷ 6 = {BOX}'),
+        dict(stars=3, prompt="Which way to break apart makes 78 ÷ 6 easier? Circle it.", work=choices(["70 and 8", "60 and 18"]) + frame(f'78 ÷ 6 = {BOX}'),
              a="60 and 18 (both in the 6 times table). 10 + 3 = 13"),
     ],
     exit=[
-        dict(wide=True, prompt="Partition 63. Then divide by 3.", svg=pwd(63, [None, None], 3), a="60 and 3. 20 + 1 = 21"),
+        dict(wide=True, prompt="Break apart 63. Then divide by 3.", svg=pwd(63, [None, None], 3), a="60 and 3. 20 + 1 = 21"),
         dict(wide=True, prompt="Complete. Find 54 ÷ 3.", svg=pwd(54, [30, 24], 3), a="10 + 8 = 18"),
     ],
 )
@@ -99,9 +99,9 @@ L["guide"] = {
 <h4>Key model</h4><p>Place value counters shared into a Tens | Ones chart (one row per group), next to a part-whole model with ÷ on each part.</p>
 <h4>Avoid</h4><p>Short division notation. It is a later step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add and subtract (fluency), place value (last week), fractions (last month), money (last term).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Partition: 84 = 80 + 4.</li><li>Divide a multiple of 10: 80 ÷ 4 = 20.</li><li>1 ten = 10 ones.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Break apart: 84 = 80 + 4.</li><li>Divide a multiple of 10: 80 ÷ 4 = 20.</li><li>1 ten = 10 ones.</li></ul>
 <div class="dnm"><b>Gate:</b> if 1 ten = 10 ones is not secure, the leftover-ten problems (52 ÷ 4, 96 ÷ 4) will stall. Run the instructional assistant pre-teach: swap 1 ten counter for 10 ones with real counters.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divide</b> = share equally into groups</li><li><b>exchange</b> = swap 1 ten for 10 ones</li><li><b>partition</b> = split a number into parts</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divide</b> = share equally into groups</li><li><b>exchange</b> = swap 1 ten for 10 ones</li><li><b>break apart</b> = split a number into parts</li></ul>
 <h4>Teacher words</h4><ul><li>“One row for each group. Share the tens equally.”</li><li>“Now share the ones. How many in one row?”</li><li>“A ten is left over. Exchange it for 10 ones.”</li></ul>
 <h4>Routine</h4><p>Read it, share it (tens, then ones), exchange if needed, read one row, check with ×.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>84 ÷ 4: no exchange. Share tens, share ones, read one row: 21.</li><li>96 ÷ 4: 1 ten left. Exchange it: 16 ones. 24.</li><li>51 ÷ 3: 2 tens left. Exchange: 21 ones. 17.</li></ol>
@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>No-exchange first (66 ÷ 3). Forced choice: “Does the ten share equally? Yes or no?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters and a Tens | Ones chart on the tables; multiplication chart on show.</p>
 <h4>Skip if overloaded</h4><p>Protect: share tens, share ones, exchange a leftover ten. Leave the ★★★ compare and choose-a-partition problems until the counters method is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>63 ÷ 3 = 21. Shows: partitions and divides each part (no exchange).</li><li>54 ÷ 3 = 18. Shows: divides a partition that needs an exchange.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>63 ÷ 3 = 21. Shows: breaks apart and divides each part (no exchange).</li><li>54 ÷ 3 = 18. Shows: divides a way to break apart that needs an exchange.</li></ul>
 <h4>Show call</h4><p>“Ali says 75 ÷ 5 cannot be done: 2 tens are left over.” “What should Ali do?” (Exchange: 25 ones, 5 each, 15.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tens ÷ ___ = ___ tens each.” “A ten is left, so I exchange it for 10 ones.”</p><h4>Support</h4><p>Place value counters, a Tens | Ones chart and a multiplication chart.</p>""",
@@ -122,11 +122,11 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read the boxes aloud. Have base 10 blocks, fraction strips and play dirham coins.")
 L["learn_guide"] = _gd(intro="In this lesson we will divide a 2-digit number. We share the tens first, then the ones.",
     point="Dividing is sharing equally. One row of the chart is one group, so one row shows the answer. Tens are shared first because they are the biggest part.",
-    ell="Pre-teach 3 words: divide, exchange, partition. Gesture: deal cards for “share equally”, swap hands for “exchange”.",
+    ell="Pre-teach 3 words: divide, exchange, break apart. Gesture: deal cards for “share equally”, swap hands for “exchange”.",
     student="“___ tens ÷ ___ = ___ tens each. ___ ones ÷ ___ = ___ ones each.” Rehearse: choral, partner, alone.",
     tier2="Deal real place value counters into rows before any picture. Keep the chart and the part-whole model side by side.")
 for p, g in zip(L["prereq"], [
-    _gd(intro="In this problem we partition 84 into tens and ones.",
+    _gd(intro="In this problem we break apart 84 into tens and ones.",
         steps=["Read the whole: 84.", "One part is 80: 8 tens.", "The other part is the ones: 4."],
         tools=[PW(84, [80, "?"]), PVC(84)],
         point="84 is 8 tens and 4 ones: 80 + 4.", say="“84 is 80 and how many more?”",
@@ -186,8 +186,8 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we divide 57 by 3 with a part-whole model.",
         steps=["57 = 30 + 27.", "30 ÷ 3 = 10.", "27 ÷ 3 = 9.", "10 + 9 = 19."],
         tools=[PW(57, [30, 27]), {"k": "multchart", "col": 3}],
-        point="Choose parts that are in the 3 times table. 50 and 7 do not divide by 3, 30 and 27 do.", say="“Why 30 and 27?”", student="“I partition 57 into 30 and 27 to divide by 3.”",
-        ell="Frame: “I partition ___ into ___ and ___.”", tier2="Read down the 3s column of the chart to find 27.",
+        point="Choose parts that are in the 3 times table. 50 and 7 do not divide by 3, 30 and 27 do.", say="“Why 30 and 27?”", student="“I break apart 57 into 30 and 27 to divide by 3.”",
+        ell="Frame: “I break apart ___ into ___ and ___.”", tier2="Read down the 3s column of the chart to find 27.",
         watch="Adding wrong (10 + 9 = 109). Response: “Add the two answers: 10 + 9.”"),
     _gd(intro="In this problem we finish Amir's work: 68 ÷ 4.",
         steps=["68 = 60 + 8.", "60 ÷ 4 = 15.", "8 ÷ 4 = 2.", "15 + 2 = 17."],
@@ -209,10 +209,10 @@ for p, g in zip(L["youdo"], [
         point="One row is one group, so one row is the answer.",
         tell="“Read just one row.”", ell="Frame: “One group has ___ ten and ___ ones.”",
         tier2="Cover all but the ringed row.", watch="Writing 48. Response: “That is all the rows. Read one row.”"),
-    _gd(intro="In this problem we partition 69, then divide by 3.",
-        steps=["Partition 69: 60 and 9.", "60 ÷ 3 = 20.", "9 ÷ 3 = 3.", "20 + 3 = 23."],
+    _gd(intro="In this problem we break apart 69, then divide by 3.",
+        steps=["Break apart 69: 60 and 9.", "60 ÷ 3 = 20.", "9 ÷ 3 = 3.", "20 + 3 = 23."],
         tools=[PW(69, [60, 9]), PVC(69)],
-        point="Tens and ones both divide by 3, so tens and ones is a good partition.",
+        point="Tens and ones both divide by 3, so tens and ones is a good way to break apart.",
         tell="“Write the parts first: tens and ones.”", ell="Frame: “69 is ___ and ___.”",
         tier2="Build 69 with counters and split tens from ones.", watch="Writing 6 and 9. Response: “6 tens is 60.”"),
     _gd(intro="In this problem we divide 72 by 3. The parts are 60 and 12.",
@@ -220,7 +220,7 @@ for p, g in zip(L["youdo"], [
         tools=[PW(72, [60, 12]), PVC(72)],
         point="★★ 72 = 60 + 12 because 70 does not share into 3 equally: 1 ten was exchanged.",
         tell="“Look: 12 ones. A ten was exchanged.”", ell="Frame: “12 ones ÷ 3 = ___ ones.”",
-        tier2="Share 7 ten counters into 3 rows; exchange the 1 left.", watch="Partitioning 70 + 2. Response: “Does 70 share into 3 equally?”"),
+        tier2="Share 7 ten counters into 3 rows; exchange the 1 left.", watch="Breaking apart 70 + 2. Response: “Does 70 share into 3 equally?”"),
     _gd(intro="In this problem we share 92 into 4 rows.",
         steps=["Share the 9 tens: 2 in each row.", "Exchange the 1 ten left: 12 ones.", "Share 12 ones: 3 in each row.", "Read one row: 23."],
         tools=[PVC(92), SH(92, 4, 23)],
@@ -228,11 +228,11 @@ for p, g in zip(L["youdo"], [
         tell="“Look out: 1 ten is left. Exchange it.”", ell="Frame: “A ten is left, so I exchange it for 10 ones.”",
         tier2="Use real counters on the chart first, then draw.", watch="Answer 22 r 1 ten. Response: “Exchange the ten for 10 ones.”"),
     _gd(intro="In this problem Khadija shares 84 beads between 6 friends.",
-        steps=["Divide: 84 ÷ 6.", "Partition 84: 60 and 24.", "60 ÷ 6 = 10. 24 ÷ 6 = 4.", "10 + 4 = 14 beads."],
+        steps=["Divide: 84 ÷ 6.", "Break apart 84: 60 and 24.", "60 ÷ 6 = 10. 24 ÷ 6 = 4.", "10 + 4 = 14 beads."],
         tools=[SH(84, 6, 14), PW(84, [60, 24]), {"k": "multchart", "col": 6}],
         point="★★ Share equally means divide. Choose parts in the 6 times table.",
         tell="“Share equally: that means divide.”", ell="Pre-teach “equally” (the same for each). Frame: “Each friend gets ___ beads.”",
-        tier2="Give the parts 60 and 24.", watch="Partitioning 80 + 4. Response: “Does 80 divide by 6?”"),
+        tier2="Give the parts 60 and 24.", watch="Breaking apart 80 + 4. Response: “Does 80 divide by 6?”"),
     _gd(intro="In this problem we compare two divisions.",
         steps=["Work out 90 ÷ 6 = 15.", "Work out 64 ÷ 4 = 16.", "Compare: 15 is less than 16.", "Write <."],
         tools=[PW(90, [60, 30]), PW(64, [40, 24])],
@@ -240,27 +240,27 @@ for p, g in zip(L["youdo"], [
         tell="“Work out both sides first.”", ell="Frame: “___ is greater than ___.”",
         tier2="Give a multiplication chart.", watch="Choosing > because 90 > 64. Response: “Compare the answers, not the first numbers.”",
         reveals="Divides fluently and compares."),
-    _gd(intro="In this problem we choose a good partition for 78 ÷ 6.",
+    _gd(intro="In this problem we choose a good way to break apart for 78 ÷ 6.",
         steps=["Check 70 and 8: does 70 divide by 6? No.", "Check 60 and 18: both are in the 6 times table.", "60 ÷ 6 = 10. 18 ÷ 6 = 3.", "10 + 3 = 13."],
         tools=[PW(78, [60, 18]), {"k": "multchart", "col": 6}],
-        point="★★★ The best partition uses multiples of the divisor.", student="“60 and 18, because both divide by 6.”",
+        point="★★★ The best way to break apart uses multiples of the divisor.", student="“60 and 18, because both divide by 6.”",
         tell="“Look for numbers in the 6 times table.”", ell="Frame: “I choose ___ because ___.”",
         tier2="Read down the 6s column on the chart.", watch="Circling 70 and 8. Response: “Is 70 in the 6 times table?”",
-        reveals="Flexible partitioning."),
+        reveals="Breaking apart in different ways."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we partition 63, then divide by 3.",
+    _gd(intro="In this problem we break apart 63, then divide by 3.",
         steps=["60 and 3.", "60 ÷ 3 = 20. 3 ÷ 3 = 1.", "20 + 1 = 21."],
         tools=[PW(63, [60, 3]), PVC(63)],
-        point="Partition and divide each part (no exchange).", ell="Read the prompt aloud once.",
+        point="Break apart and divide each part (no exchange).", ell="Read the prompt aloud once.",
         tier2="Counters allowed; no adult prompting.", watch="Writing 2 + 1 = 3. Response: note who loses the tens.",
         reveals="Shares tens and ones without an exchange."),
     _gd(intro="In this problem we divide 54 by 3. The parts are 30 and 24.",
         steps=["30 ÷ 3 = 10.", "24 ÷ 3 = 8.", "10 + 8 = 18."],
         tools=[PW(54, [30, 24]), PVC(54)],
-        point="Divide a partition that came from an exchange.", ell="Read the prompt aloud once.",
+        point="Divide parts that came from an exchange.", ell="Read the prompt aloud once.",
         tier2="Counters allowed; no adult prompting.", watch="Writing 10 + 8 = 108. Note who joins the digits.",
-        reveals="Uses an exchange partition (24 ones)."),
+        reveals="Uses parts from an exchange (24 ones)."),
 ]): p["guide"] = g
 
 
@@ -314,7 +314,7 @@ SUP = {
           ["Ring one row.", "Write 12."], "“One row is one group. Read one row.”", "Point and count with a partner.", PVC(48), EQ(4, 12)),
         S(["Build 69.", "Split tens and ones: 60 and 9.", "Deal each into 3 rows."],
           ["Draw the part-whole: 60 and 9.", "60 ÷ 3 = 20, 9 ÷ 3 = 3.", "23."],
-          "“Partition into tens and ones. Divide each part.”", "Try 36 ÷ 3 first.", PW(69, [60, 9]), PVC(69)),
+          "“Break apart into tens and ones. Divide each part.”", "Try 36 ÷ 3 first.", PW(69, [60, 9]), PVC(69)),
         S(["Build 72. Deal 7 tens into 3 rows: 1 ten left.", "Swap it for 10 ones: 12 ones.", "Deal 12 ones: 4 each. One row: 24."],
           ["Draw the part-whole: 60 and 12.", "60 ÷ 3 = 20, 12 ÷ 3 = 4.", "24."],
           "“70 does not share into 3, so we use 60 and 12.”", "Try 63 ÷ 3 first.", PW(72, [60, 12]), PVC(72)),
@@ -329,7 +329,7 @@ SUP = {
           "“Compare the answers, not the starting numbers.”", "Try 40 ÷ 2 ◯ 60 ÷ 2 first.", PW(90, [60, 30]), PW(64, [40, 24])),
         S(["Build 78.", "Try 70 and 8: deal 70 into 6. It does not share equally.", "Try 60 and 18: both share. 10 + 3 = 13."],
           ["Draw both part-wholes.", "Cross out 70 and 8.", "60 ÷ 6 = 10, 18 ÷ 6 = 3."],
-          "“A good partition uses numbers in the 6 times table.”", "Read down the 6s column first.", PW(78, [60, 18]), {"k": "multchart", "col": 6}),
+          "“A good way to break apart uses numbers in the 6 times table.”", "Read down the 6s column first.", PW(78, [60, 18]), {"k": "multchart", "col": 6}),
     ],
     "exit": [
         S(["Build 63.", "Split 60 and 3.", "Deal each into 3 rows: 21."], ["Draw the part-whole: 60 and 3.", "20 + 1 = 21."],
@@ -344,7 +344,7 @@ for _sec, _lst in SUP.items():
 
 L["warm4_guides"] = [
     _gd(intro="In this box we add.", steps=["Add the tens: 40 + 30 = 70.", "Add the ones: 6 + 8 = 14.", "70 + 14 = 84."],
-        point="Partition into tens and ones, then add the parts.", ell="Frame: “46 + 38 = ___.”", tier2="Use base 10 to build both numbers.",
+        point="Break apart into tens and ones, then add the parts.", ell="Frame: “46 + 38 = ___.”", tier2="Use base 10 to build both numbers.",
         watch="Writing 74 (forgets the exchanged ten). Response: “6 + 8 is 14: 1 ten and 4 ones.”",
         tools=[{"k": "column", "op": "+", "a": 46, "b": 38}, {"k": "numberline", "from": 40, "to": 90, "step": 2, "jumps": [[46, 76, "+30"], [76, 84, "+8"]]}],
         support=S(["Build 46 and 38 with base 10.", "Join the ones: 14. Exchange 10 ones for 1 ten.", "Count: 84."],

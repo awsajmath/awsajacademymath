@@ -106,7 +106,7 @@
       var pat = v.pat || P.pat || 'GG___', step = P.step || 1, back = P.dir === 'back', q = P.q || 'fill', vals = v.vals;
       var cells = vals.map(function (x, i) { return pat[i] === '_' ? null : x; });
       var ans = vals.filter(function (x, i) { return pat[i] === '_'; }).map(fmt), given = vals.filter(function (x, i) { return pat[i] !== '_'; }).map(fmt);
-      var prompt = { less: '1 less each time. Write the numbers.', tens: 'Count in tens. Complete the track.', back: 'This track counts backwards. Complete it.', fill: 'Fill in the track.' }[q];
+      var prompt = { less: '1 less each time. Write the numbers.', tens: 'Count in tens. Complete the track.', back: 'This track counts backward. Complete it.', fill: 'Fill in the track.' }[q];
       var sayAns = null;
       if (q === 'say') {
         var fb = pat.indexOf('_');
@@ -186,8 +186,8 @@
         mistake: 'Counting up: the ' + (obj === 'counters' ? 'frames have' : 'towers get') + ' 1 less each time, so the numbers go down.', meta: { n: v.n, max: v.n } };
     },
     demo: [
-      { label: 'K, 4, 3, [], []', params: { grade: 'K', obj: 'cubes', len: 4, given: 2, tier: 0 }, values: { n: 4 }, src: 'KG · Count backwards within 10 · You Do 1: "Count the cubes. Write the numbers." 4, 3, _, _' },
-      { label: 'K, ten frames 4, 3, 2', params: { grade: 'K', obj: 'counters', len: 3, given: 0, tier: 0 }, values: { n: 4 }, src: 'KG · Count backwards within 10 · We Do 3: "Count the counters. Write the numbers."' }]
+      { label: 'K, 4, 3, [], []', params: { grade: 'K', obj: 'cubes', len: 4, given: 2, tier: 0 }, values: { n: 4 }, src: 'KG · Count backward within 10 · You Do 1: "Count the cubes. Write the numbers." 4, 3, _, _' },
+      { label: 'K, ten frames 4, 3, 2', params: { grade: 'K', obj: 'counters', len: 3, given: 0, tier: 0 }, values: { n: 4 }, src: 'KG · Count backward within 10 · We Do 3: "Count the counters. Write the numbers."' }]
   });
 
   // ======================================================================== fl_table
@@ -728,7 +728,7 @@
         frame.push(fmt(x.n) + ' = ' + parts.map(function (p, i) { return x.gaps.indexOf(i) >= 0 ? '[]' : fmt(p); }).join(' + '));
         ans = x.gaps.map(function (i) { return fmt(parts[i]); });
         prompt = 'Complete.';
-        steps = [st('Partition ' + fmt(x.n) + ' by place.', parts.map(fmt).join(' + '), 'Each digit makes one part.'),
+        steps = [st('Break apart ' + fmt(x.n) + ' by place.', parts.map(fmt).join(' + '), 'Each digit makes one part.'),
           st('Find the parts that are missing.', ans.join(', '), 'Say the value of each digit.')];
         mistake = ans.map(function (a) { return a.replace(/[,0]+$/, '').replace(/,/g, ''); }).join(', ') + ' = wrote the digit, not its value.';
       } else if (f === 'flex') {
@@ -754,10 +754,10 @@
         meta: { n: L[0].n, max: Math.max.apply(null, L.map(function (x) { return x.n; })) } };
     },
     demo: [
-      { label: 'G4, 52,318', params: { grade: 'G4', form: 'gaps', gaps: 2, tier: 1 }, values: { lines: [{ n: 52318, gaps: [1, 3] }] }, src: 'Grade 4 · Partition numbers to 1,000,000 · You Do 3: "Complete. 52,318 = 50,000 + _ + 300 + _ + 8"' },
-      { label: 'G2, find the whole', params: { grade: 'G2', form: 'whole', lines: 2, tier: 3 }, values: { lines: [{ n: 705, order: [0, 1] }, { n: 462, order: [1, 2, 0] }] }, src: 'Grade 2 · Partition numbers to 1,000 · You Do 8: "Find the whole." _ = 700 + 5, _ = 60 + 2 + 400' },
+      { label: 'G4, 52,318', params: { grade: 'G4', form: 'gaps', gaps: 2, tier: 1 }, values: { lines: [{ n: 52318, gaps: [1, 3] }] }, src: 'Grade 4 · Break apart numbers to 1,000,000 · You Do 3: "Complete. 52,318 = 50,000 + _ + 300 + _ + 8"' },
+      { label: 'G2, find the whole', params: { grade: 'G2', form: 'whole', lines: 2, tier: 3 }, values: { lines: [{ n: 705, order: [0, 1] }, { n: 462, order: [1, 2, 0] }] }, src: 'Grade 2 · Break apart numbers to 1,000 · You Do 8: "Find the whole." _ = 700 + 5, _ = 60 + 2 + 400' },
       { label: 'G2, 40 + 7 + 900', params: { grade: 'G2', form: 'numeral', tier: 2 }, values: { lines: [{ n: 947, order: [1, 2, 0] }] }, src: 'Grade 2 · Read and write numbers to 1,000 · You Do 7: "Write the numeral for 40 + 7 + 900."' },
-      { label: 'G2, 62 two ways', params: { grade: 'G2', form: 'flex', lines: 2, tier: 0 }, values: { lines: [{ n: 62, a: 50, b: 12, box: 0 }, { n: 62, a: 30, b: 32, box: 1 }] }, src: 'Grade 2 · Partition numbers to 100 · You Do 7: "Find the missing numbers." 62 = 50 + _, 62 = _ + 32' }]
+      { label: 'G2, 62 two ways', params: { grade: 'G2', form: 'flex', lines: 2, tier: 0 }, values: { lines: [{ n: 62, a: 50, b: 12, box: 0 }, { n: 62, a: 30, b: 32, box: 1 }] }, src: 'Grade 2 · Break apart numbers to 100 · You Do 7: "Find the missing numbers." 62 = 50 + _, 62 = _ + 32' }]
   });
 
   if (root && root.AwsajRegenView && root.AwsajRegenView.strand) TYPES.forEach(function (t) { root.AwsajRegenView.strand(t, true); });

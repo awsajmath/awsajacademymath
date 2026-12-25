@@ -5,12 +5,12 @@
   {
    "for": "wedo-2",
    "k": 0,
-   "item": "dict(prompt=\"Partition the mixed number. Multiply each part.\", svg=\"\",\n             work=PART(2, 2, 3, 2), a=\"2 × 2 = 4; 2/3 × 2 = 4/3 = 1 1/3; 2 2/3 × 2 = 5 1/3\")",
-   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 2, &quot;den&quot;: 3}]\"></div><h4>Introduce</h4><p>We find 2 and 2 thirds × 2 by partitioning.</p><h4>Teaching point</h4><p>2 × 2 = 4; 2 thirds × 2 = 4 thirds = 1 and 1 third; 4 + 1 and 1 third = 5 and 1 third.</p><h4>How to do it</h4><ol><li>Multiply the whole: 4.</li><li>Multiply the thirds: 4 thirds = 1 and 1 third.</li><li>Add: 5 and 1 third.</li></ol><h4>ELL access</h4><p>Students say: “I multiply the *whole*, / then the fraction. / Then I add. | 2 × 2 = [4]. / 2 thirds × 2 = [1 1/3]. / 4 + 1 1/3 = [5 1/3].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 2 × 2 = 4 is written. Student does 2 thirds × 2, then adds.</p><h4>Watch for</h4><p>Writing 4 and 4 thirds. Response: “Convert 4 thirds first.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 2, &quot;den&quot;: 3}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, &quot;4/3&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> with fraction strips: 2 whole bars and <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span>.</li><li>Make it 2 times.</li><li>Wholes: 2 × 2 = 4. Parts: 2 × <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> = <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">3</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span>.</li><li>Put them together.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 3]}]\"></div><h5>Visual</h5><ol><li>Part-whole model: <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> split into 2 and <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span>.</li><li>Multiply each part by 2, then add.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 2, &quot;den&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Multiply the wholes, multiply the fraction, then add them.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 4, &quot;bars&quot;: 2}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 2, &quot;den&quot;: 3, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;4/3&quot;]}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 2, &quot;den&quot;: 3}]\"></div>",
+   "item": "dict(prompt=\"Break apart the mixed number. Multiply each part.\", svg=\"\",\n             work=PART(2, 2, 3, 2), a=\"2 × 2 = 4; 2/3 × 2 = 4/3 = 1 1/3; 2 2/3 × 2 = 5 1/3\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 2, &quot;den&quot;: 3}]\"></div><h4>Introduce</h4><p>We find 2 and 2 thirds × 2 by breaking apart.</p><h4>Teaching point</h4><p>2 × 2 = 4; 2 thirds × 2 = 4 thirds = 1 and 1 third; 4 + 1 and 1 third = 5 and 1 third.</p><h4>How to do it</h4><ol><li>Multiply the whole: 4.</li><li>Multiply the thirds: 4 thirds = 1 and 1 third.</li><li>Add: 5 and 1 third.</li></ol><h4>ELL access</h4><p>Students say: “I multiply the *whole*, / then the fraction. / Then I add. | 2 × 2 = [4]. / 2 thirds × 2 = [1 1/3]. / 4 + 1 1/3 = [5 1/3].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 2 × 2 = 4 is written. Student does 2 thirds × 2, then adds.</p><h4>Watch for</h4><p>Writing 4 and 4 thirds. Response: “Convert 4 thirds first.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 2, &quot;den&quot;: 3}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, &quot;4/3&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> with fraction strips: 2 whole bars and <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span>.</li><li>Make it 2 times.</li><li>Wholes: 2 × 2 = 4. Parts: 2 × <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> = <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">3</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span>.</li><li>Put them together.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 3]}]\"></div><h5>Visual</h5><ol><li>Part-whole model: <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> split into 2 and <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span>.</li><li>Multiply each part by 2, then add.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 2, &quot;den&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Multiply the wholes, multiply the fraction, then add them.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 4, &quot;bars&quot;: 2}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 2, &quot;den&quot;: 3, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;4/3&quot;]}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 2, &quot;den&quot;: 3}]\"></div>",
    "steps": {
     "goal": "We find: 2 2/3 × 2.",
     "steps": [
-     "Partition 2 2/3 into 2 and 2/3. 2 2/3 × 2 is 2 groups of 2 2/3.",
+     "Break apart 2 2/3 into 2 and 2/3. 2 2/3 × 2 is 2 groups of 2 2/3.",
      "Multiply the wholes: 2 groups of 2 is 4.",
      "Multiply the fraction: 2/3 × 2 = 4/3.",
      "3 thirds make 1 whole: 4/3 = 1 1/3.",
@@ -19,13 +19,13 @@
     ],
     "why": "2 2/3 is 2 and 2/3. We multiply each part, then add the parts.",
     "say": [
-     "Partition the mixed number.",
+     "Break apart the mixed number.",
      "Multiply each part.",
      "Add the parts."
     ],
     "answer": "Wholes: 4. Fraction: 4/3 = 1 1/3. 2 2/3 × 2 is 5 1/3.",
     "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-    "ask": "Partition the mixed number. Multiply each part. // 2 × 2 = [4], 2/3 × 2 = [4/3], 2 2/3 × 2 = [5 1/3]"
+    "ask": "Break apart the mixed number. Multiply each part. // 2 × 2 = [4], 2/3 × 2 = [4/3], 2 2/3 × 2 = [5 1/3]"
    },
    "g3": {
     "say": "Multiply the 2 and the 2/3.",
@@ -38,28 +38,28 @@
   {
    "for": "wedo-3",
    "k": 1,
-   "item": "dict(prompt=\"How many tins does the cat eat in 6 weeks?\", svg=story([\"A cat eats\", (\"m\", 4, 1, 2)], [\"tins of food a week.\"], fs=34),\n             work=True, a=\"4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 tins\")",
-   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 1, &quot;den&quot;: 2}]\"></div><h4>Introduce</h4><p>We find the tins in 6 weeks.</p><h4>Teaching point</h4><p>2 steps: 4 and 1 half × 6: 4 × 6 = 24, 1 half × 6 = 3, total 27 tins.</p><h4>How to do it</h4><ol><li>Write 4 and 1 half × 6.</li><li>Multiply the whole: 24.</li><li>Multiply the half: 6 halves = 3.</li><li>Add: 27 tins.</li></ol><h4>ELL access</h4><p>Students say: “6 weeks of 4 and 1 half. / I multiply the *whole*, / then the half. | 4 × 6 = [24]. / 1 half × 6 = [3]. / [24] + [3] = [27] tins.”</p><h4>Tier 2-3 access</h4><p>Smaller: 4 tins × 6 weeks first (24). Then 1 half × 6.</p><h4>Watch for</h4><p>Writing 24. Response: “What about the half tins?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 1, &quot;den&quot;: 2}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: &quot;4 1/2&quot;, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 27}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> paper tins for 1 week.</li><li>Make 6 weeks: 6 × 4 = 24 whole tins, 6 halves = 3 tins.</li><li>24 + 3 = 27 tins.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 9, &quot;bars&quot;: 5}]\"></div><h5>Visual</h5><ol><li>Bar model: 6 bars of <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: &quot;4 1/2&quot;, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 27}]\"></div><h5>Teacher words</h5><p>“6 weeks: 6 groups of <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 9, &quot;bars&quot;: 5}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 5, &quot;den&quot;: 2, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;9/2&quot;]}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 1, &quot;den&quot;: 2}]\"></div>",
+   "item": "dict(prompt=\"How many cans does the cat eat in 6 weeks?\", svg=story([\"A cat eats\", (\"m\", 4, 1, 2)], [\"cans of food a week.\"], fs=34),\n             work=True, a=\"4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 cans\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 1, &quot;den&quot;: 2}]\"></div><h4>Introduce</h4><p>We find the cans in 6 weeks.</p><h4>Teaching point</h4><p>2 steps: 4 and 1 half × 6: 4 × 6 = 24, 1 half × 6 = 3, total 27 cans.</p><h4>How to do it</h4><ol><li>Write 4 and 1 half × 6.</li><li>Multiply the whole: 24.</li><li>Multiply the half: 6 halves = 3.</li><li>Add: 27 cans.</li></ol><h4>ELL access</h4><p>Students say: “6 weeks of 4 and 1 half. / I multiply the *whole*, / then the half. | 4 × 6 = [24]. / 1 half × 6 = [3]. / [24] + [3] = [27] cans.”</p><h4>Tier 2-3 access</h4><p>Smaller: 4 cans × 6 weeks first (24). Then 1 half × 6.</p><h4>Watch for</h4><p>Writing 24. Response: “What about the half cans?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 1, &quot;den&quot;: 2}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: &quot;4 1/2&quot;, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 27}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> paper cans for 1 week.</li><li>Make 6 weeks: 6 × 4 = 24 whole cans, 6 halves = 3 cans.</li><li>24 + 3 = 27 cans.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 9, &quot;bars&quot;: 5}]\"></div><h5>Visual</h5><ol><li>Bar model: 6 bars of <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: &quot;4 1/2&quot;, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 27}]\"></div><h5>Teacher words</h5><p>“6 weeks: 6 groups of <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 9, &quot;bars&quot;: 5}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 5, &quot;den&quot;: 2, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;9/2&quot;]}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 1, &quot;den&quot;: 2}]\"></div>",
    "steps": {
-    "goal": "We find: how many tins the cat eats in 6 weeks.",
+    "goal": "We find: how many cans the cat eats in 6 weeks.",
     "steps": [
-     "1 week is 4 whole tins and 1 half tin.",
-     "Whole tins for 6 weeks: 6 × 4 = 24.",
-     "Half tins for 6 weeks: 6 × 1/2 = 3.",
-     "So 24 + 3 = 27. The cat eats 27 tins."
+     "1 week is 4 whole cans and 1 half can.",
+     "Whole cans for 6 weeks: 6 × 4 = 24.",
+     "Half cans for 6 weeks: 6 × 1/2 = 3.",
+     "So 24 + 3 = 27. The cat eats 27 cans."
     ],
     "why": "4 1/2 is 4 and 1/2. We multiply both parts by 6.",
     "say": [
      "6 times 4 is 24.",
      "6 halves make 3.",
-     "The cat eats 27 tins."
+     "The cat eats 27 cans."
     ],
-    "answer": "The cat eats 27 tins in 6 weeks.",
+    "answer": "The cat eats 27 cans in 6 weeks.",
     "pic": {
      "fp": "1eribx6",
      "make": [
       [
-       "Cut paper tins. Put 4 whole tins and 1 half tin down for week 1.",
+       "Cut paper cans. Put 4 whole cans and 1 half can down for week 1.",
        {
         "k": "own",
         "marks": [
@@ -194,7 +194,7 @@
        }
       ],
       [
-       "Do the same for 6 weeks. Count only the whole tins. How many?",
+       "Do the same for 6 weeks. Count only the whole cans. How many?",
        {
         "k": "own",
         "marks": [
@@ -939,7 +939,7 @@
        }
       ],
       [
-       "There are 24 whole tins. Now take the 6 half tins. Put 2 halves together. How many tins do they make?",
+       "There are 24 whole cans. Now take the 6 half cans. Put 2 halves together. How many cans do they make?",
        {
         "k": "own",
         "marks": [
@@ -1684,7 +1684,7 @@
        }
       ],
       [
-       "The halves make 3 tins. Put them with the 24 whole tins. How many tins now?",
+       "The halves make 3 cans. Put them with the 24 whole cans. How many cans now?",
        [
         {
          "k": "own",
@@ -2434,14 +2434,14 @@
      ],
      "see": [
       [
-       "Read about the cat. It eats 4 1/2 tins of food in 1 week.",
+       "Read about the cat. It eats 4 1/2 cans of food in 1 week.",
        {
         "k": "own",
         "marks": []
        }
       ],
       [
-       "Draw 1 week: 4 whole tins and 1 half tin.",
+       "Draw 1 week: 4 whole cans and 1 half can.",
        [
         {
          "k": "own",
@@ -2583,7 +2583,7 @@
        ]
       ],
       [
-       "Draw 6 weeks. Look at the whole tins: 4 tins, 6 times. 6 × 4 = ?",
+       "Draw 6 weeks. Look at the whole cans: 4 cans, 6 times. 6 × 4 = ?",
        [
         {
          "k": "own",
@@ -3336,7 +3336,7 @@
        ]
       ],
       [
-       "24 whole tins. Now look at the half tins: 1/2, 6 times. 6 × 1/2 = ?",
+       "24 whole cans. Now look at the half cans: 1/2, 6 times. 6 × 1/2 = ?",
        [
         {
          "k": "own",
@@ -4089,7 +4089,7 @@
        ]
       ],
       [
-       "2 halves make 1 tin, so 6 halves make 3 tins.",
+       "2 halves make 1 can, so 6 halves make 3 cans.",
        [
         {
          "k": "own",
@@ -4842,7 +4842,7 @@
        ]
       ],
       [
-       "So add the whole tins and the tins from the halves. Write how many in 6 weeks.",
+       "So add the whole cans and the cans from the halves. Write how many in 6 weeks.",
        [
         {
          "k": "own",
@@ -5599,12 +5599,12 @@
     }
    },
    "g3": {
-    "say": "The cat eats 4 1/2 tins each week.",
-    "ask": "How many tins in 6 weeks?",
-    "right": "4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 tins",
+    "say": "The cat eats 4 1/2 cans each week.",
+    "ask": "How many cans in 6 weeks?",
+    "right": "4 × 6 = 24; 1/2 × 6 = 3; 24 + 3 = 27 cans",
     "mistake": "Writing 24 1/2 by not multiplying the half."
    },
-   "materials": "24 paper tins, 6 half paper tins"
+   "materials": "24 paper cans, 6 half paper cans"
   }
  ]
 }

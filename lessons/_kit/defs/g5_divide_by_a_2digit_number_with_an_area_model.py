@@ -145,7 +145,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.B.6"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.B.6"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To divide by a 2-digit number with an area model, list easy multiples of the divisor, then take away place value parts: hundreds, tens, ones. The parts on top add to the quotient.",

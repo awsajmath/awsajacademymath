@@ -286,7 +286,7 @@ warm(L, [
     W("In this box we count the sides of a hexagon.", ["Put a dot on one side.", "Count each side once, round the shape.", "Stop at the dot: 6."],
       "A hexagon has 6 straight sides.", "Frame: “A hexagon has ___ sides.”", "Give a real hexagon block. Trace each side with a finger.",
       "Counting a side twice. Response: “Mark where you start.”", [SH2(["hexagon"])],
-      S(["Hold a hexagon pattern block.", "Touch each side as you count: 6."], ["Draw the hexagon. Tick each side as you count."],
+      S(["Hold a hexagon pattern block.", "Touch each side as you count: 6."], ["Draw the hexagon. Check off each side as you count."],
         "“Mark the start. Count each side once.”", [SH2(["hexagon"])])),
     W("In this box we add 36 and 47.", ["Ones: 6 + 7 = 13.", "Exchange 10 ones for 1 ten. Write 3.", "Tens: 3 + 4 + 1 = 8. Write 83."],
       "13 ones is 1 ten and 3 ones, so the tens get 1 more.", "Frame: “13 ones is 1 ten and 3 ones.”", "Build both numbers with base 10.",

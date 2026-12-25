@@ -439,5 +439,43 @@
    ]
   },
   "fill": ["20"]
+ },
+ "youdo-8": {
+  "goal": "We decide: <, > or = for half an hour and 40 minutes.",
+  "steps": [
+   "Change half an hour to minutes: 30 minutes.",
+   "Compare 30 and 40.",
+   "30 is less than 40.",
+   "So half an hour < 40 minutes."
+  ],
+  "why": "Half an hour is 30 minutes, and 30 is less than 40.",
+  "say": [
+   "Half an hour is 30 minutes.",
+   "30 is less than 40.",
+   "Half an hour < 40 minutes."
+  ],
+  "answer": "half an hour < 40 minutes.",
+  "pic": {"first": true, "make": [["Make 3 rods for half an hour. How many minutes is that?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "half an hour"}]]}], ["Make 4 rods for 40 minutes.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "half an hour"}], ["b10", 0, 4, 0, {"lab": "40 minutes"}]]}], ["Line them up. Which is shorter?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "half an hour"}], ["b10", 0, 4, 0, {"lab": "40 minutes"}]]}]], "see": [["Look at the clock. How many minutes are in half an hour?", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 30], "lab": "half an hour"}]]}], ["Draw a bar for half an hour: 30 minutes.", {"k": "bar", "rows": [{"lab": "half an hour", "parts": [[30, "30 minutes", "r"]]}]}], ["Draw a bar for 40 minutes. Which bar is shorter?", {"k": "bar", "rows": [{"lab": "half an hour", "parts": [[30, "30 minutes", "r"]]}, {"lab": "40 minutes", "parts": [[40, "40 minutes", "b"]]}]}]], "write": [{"k": "gk", "p": [["clk", 12, 0, {"a": [0, 30], "lab": "half an hour"}]]}, {"k": "bar", "rows": [{"lab": "half an hour", "parts": [[30, "30 minutes", "r"]]}, {"lab": "40 minutes", "parts": [[40, "40 minutes", "b"]]}]}, {"k": "bar", "rows": [{"lab": "half an hour", "parts": [[30, "30 minutes", "r"]]}, {"lab": "40 minutes", "parts": [[40, "40 minutes", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "half an hour", "parts": [[30, "30 minutes", "r"]]}, {"lab": "40 minutes", "parts": [[40, "40 minutes", "b"]]}]}, {"k": "eq", "rows": ["half an hour < 40 minutes"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 95 minutes as 1 hour and some minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "The whole is 95 minutes.",
+   "Take away 60 for the hour.",
+   "So 95 − 60 = 35. It is 1 hour and 35 minutes."
+  ],
+  "why": "60 + 35 = 95, so 95 minutes is 1 hour and 35 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "95 − 60 = 35.",
+   "1 hour and 35 minutes."
+  ],
+  "answer": "95 minutes is 1 hour and 35 minutes.",
+  "pic": {"first": true, "make": [["Build 95 with 9 rods and 5 cubes.", {"k": "gk", "p": [["b10", 0, 9, 5, {"lab": "95 minutes"}]]}], ["1 hour is 60 minutes. How many rods make 60?", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 60], "lab": "60 minutes"}], ["b10", 0, 9, 5, {"lab": "95 minutes"}]]}], ["6 rods make 60. Take 1 rod away. Keep going until you take 6.", {"k": "gk", "p": [["b10", 0, 9, 5, {"lab": "95 minutes", "x": [0, 1, 0]}]]}], ["Count what is left. How many minutes?", {"k": "gk", "p": [["eq", "1 hour + [?] minutes", 34], ["b10", 0, 9, 5, {"lab": "take 6 rods away", "x": [0, 6, 0]}]]}]], "see": [["Look at the bar. The whole is 95 minutes.", {"k": "own", "marks": [["path", "M4 4H524V68H4Z", "r"]]}], ["This part is 60 minutes. How many hours is that?", [{"k": "own", "marks": [["path", "M4 78H332V142H4Z", "r"]]}, {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 60]}]]}]], ["60 minutes is 1 hour. Now look at the other part.", [{"k": "own", "marks": [["path", "M332 78H524V142H332Z", "r"]]}, {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 60], "lab": "1 hour"}]]}]], ["Start at 60. Jump to 95. How big is the jump?", [{"k": "own", "marks": [["path", "M332 78H524V142H332Z", "r"]], "h": 130}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": 10, "pts": [[60, "1 hour", "r"], [95, "95", "b"]], "jumps": [[60, 95, "?", "b"]]}]], ["So write how many minutes are left after 1 hour.", [{"k": "own", "marks": [["path", "M332 78H524V142H332Z", "r"]], "h": 130}, {"k": "eq", "rows": ["95 − 60 = ?"]}]]]},
+  "fill": [
+   "35",
+   "35"
+  ]
  }
 }

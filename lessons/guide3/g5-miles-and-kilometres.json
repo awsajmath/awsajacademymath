@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What does ≈ mean?",
    "look_for": {
     "right": "5: 20 · 6: 32 · 7: approximately equal to",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 20 miles in km?",
    "look_for": {
     "right": "1: 32 · 2: 45",

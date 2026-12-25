@@ -5,7 +5,7 @@ guide (Curriculum Hub). Volume is how much liquid is in a container now; capacit
 scale, count the equal parts between 2 numbers, share the number by the parts to find 1 interval (1,000 ÷ 10 = 100,
 1,000 ÷ 4 = 250, 200 ÷ 10 = 20), then count up to the liquid; halfway between 2 marks is half an interval. Stay in mL
 (liters and mL together is the next step). The site lists no CCSS code for this support lesson; we label it 2.MD.B.6
-(read a number-line scale) and 3.MD.A.2. Pictures are our own measuring jugs. Test formats practiced: multiple choice,
+(read a number-line scale) and 3.MD.A.2. Pictures are our own measuring pitchers. Test formats practiced: multiple choice,
 True / False with "Explain", shade a scale, a 2-step problem with its own working grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, jugw, W)
 
@@ -16,9 +16,9 @@ _K = [0]
 
 
 def J(v, maxv=1000, n=10, labels=None, write=False):
-    """a measuring jug in mL (room on the left for "1,000 mL"); write=True: students shade it."""
+    """a measuring pitcher in mL (room on the left for "1,000 mL"); write=True: students shade it."""
     _K[0] += 1
-    s = jugw(v, maxv=maxv, n=n, labels=labels, fs=30, h=300, w=140 + _K[0])   # 1 px apart: each jug sized on its own
+    s = jugw(v, maxv=maxv, n=n, labels=labels, fs=30, h=300, w=140 + _K[0])   # 1 px apart: each pitcher sized on its own
     return W(s) if write else s
 
 
@@ -64,7 +64,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Read the volume.", svg=J(600, n=5, labels=[5]), work=ML, a="600 mL"),
         dict(wide=True, prompt="Read the volume.", svg=J(80, maxv=200, labels=[5, 10]), work=ML, a="80 mL"),
-        dict(wide=True, prompt="Shade the jug to show 300 mL.", svg=J(None, labels=[5, 10], write=True), work="", a="Shade up to the 3rd mark (300 mL)."),
+        dict(wide=True, prompt="Shade the pitcher to show 300 mL.", svg=J(None, labels=[5, 10], write=True), work="", a="Shade up to the 3rd mark (300 mL)."),
         dict(wide=True, prompt="Fatima says: “Every mark is 100 mL, so the volume is 200 mL.” Circle True or False. Explain.", svg=J(500, n=4, labels=[4]),
              work=TF + fr("Each interval is {B} mL."), a="250 · False: each interval is 250 mL, so the volume is 500 mL"),
     ],
@@ -74,15 +74,15 @@ L = dict(
         dict(wide=True, stars=1, prompt="Find what each interval is worth.", svg=J(None, n=5, labels=[5]), work=fr("1,000 mL ÷ 5 = {B} mL"), a="200 mL"),
         dict(wide=True, stars=2, prompt="Read the volume.", svg=J(500, n=4, labels=[4]), work=ML, a="500 mL"),
         dict(wide=True, stars=2, prompt="Read the volume.", svg=J(140, maxv=200, labels=[5, 10]), work=ML, a="140 mL"),
-        dict(stars=2, prompt="A jug shows 1,000 mL in 4 equal parts. Circle what each interval is worth.",
+        dict(stars=2, prompt="A pitcher shows 1,000 mL in 4 equal parts. Circle what each interval is worth.",
              work=mc(["100 mL", "250 mL", "400 mL", "4 mL"]), a="b) 250 mL"),
         dict(wide=True, stars=3, prompt="The liquid is halfway between 2 marks. Read the volume.", svg=J(500, n=5, labels=[5]), work=ML,
              a="500 mL (halfway between 400 and 600)"),
-        dict(stars=3, prompt="A jug has 1,000 mL of water. Ali pours 300 mL into a glass. Then he pours 200 mL into a cup. Find how much water is left.",
+        dict(stars=3, prompt="A pitcher has 1,000 mL of water. Ali pours 300 mL into a glass. Then he pours 200 mL into a cup. Find how much water is left.",
              work=ML, a="500 mL (1,000 take away 300 is 700; 700 take away 200 is 500)", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="The jug has 10 equal parts. Read the volume.", svg=J(400, labels=[10]), work=ML, a="400 mL"),
+        dict(wide=True, prompt="The pitcher has 10 equal parts. Read the volume.", svg=J(400, labels=[10]), work=ML, a="400 mL"),
         dict(wide=True, prompt="Read the volume.", svg=J(70, maxv=200, labels=[5, 10]), work=ML, a="70 mL (halfway between 60 and 80)"),
     ],
 )
@@ -94,7 +94,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1oliriOSS51IuKvyptTtRTAlGdbPNH
 L["guide"] = guide(
     one="To read a scale, first find how much 1 interval is worth, then count up in that amount: “The scale is split into ___ equal parts, so each interval is ___ mL.”",
     dnm="not every mark is 100 mL: count the equal parts and share the number (1,000 ÷ 4 = 250). Halfway is half of 1 interval.",
-    model="A measuring jug scale as a number line standing up: label the marks, count the gaps, value 1 gap before reading.",
+    model="A measuring pitcher scale as a number line standing up: label the marks, count the gaps, value 1 gap before reading.",
     avoid="Liters and mL together (next step); counting the marks as the answer; “taller holds more”.",
     strands=["multiplication facts (fluency)", "divide (last week)", "order numbers (last month)", "add 2-digit numbers (last term)"],
     checks=["1 liter = 1,000 mL.", "1,000 ÷ 10 = 100.", "Count in 50s."],
@@ -104,7 +104,7 @@ L["guide"] = guide(
            "“Now count up in ___ mL to the liquid.”", "“Is this the volume in it, or the capacity it can hold?”"],
     routine="Find 2 numbers. Count the equal parts between them. Divide to find 1 interval. Count up to the liquid. Say mL.",
     route=["Volume and capacity; 1,000 mL = 1 liter.", "10 parts: 1,000 ÷ 10 = 100 mL each.", "4 parts: 1,000 ÷ 4 = 250 mL each.",
-           "Halfway between marks: half an interval (650 mL).", "A different scale: 200 mL in 10 parts (20 each).", "Shade a jug to a volume."],
+           "Halfway between marks: half an interval (650 mL).", "A different scale: 200 mL in 10 parts (20 each).", "Shade a pitcher to a volume."],
     ido_watch=["<b>Reads 300 for 750 mL (counted marks):</b> “Count up in 250s, not in 1s.”", "<b>Says 600 or 700 for 650:</b> “Halfway is half of 100.”"],
     talk="Partner A says how many parts and what 1 interval is worth. Partner B counts up to the liquid. Swap.",
     wedo_watch=["<b>Reads 8 or 800 on the 200 mL beaker:</b> “The top is 200. 200 ÷ 10?”", "<b>Agrees with Fatima:</b> “Count the parts: 4. 1,000 ÷ 4?”"],
@@ -112,16 +112,16 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. The water problem has a grid to work on.",
     skip="Protect: find 1 interval and count up. Leave halfway (★★★ 7) and the 2-step problem (★★★ 8) until whole intervals are secure.",
     exits=["400 mL (10 parts of 100).", "70 mL (20 each, halfway between 60 and 80)."],
-    show="Show a jug from 0 to 1,000 mL in 4 equal parts, liquid at the 3rd mark. “What is 1 interval? What is the volume?” 250 mL; 750 mL.",
+    show="Show a pitcher from 0 to 1,000 mL in 4 equal parts, liquid at the 3rd mark. “What is 1 interval? What is the volume?” 250 mL; 750 mL.",
     stems="“The scale has ___ equal parts.” “Each interval is ___ mL.” “The volume is ___ mL.” “1,000 mL is 1 liter.”",
-    support="Measuring jugs and beakers, water or rice, a vertical number line, sticky notes to label marks.",
+    support="Measuring pitchers and beakers, water or rice, a vertical number line, sticky notes to label marks.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: volume, capacity and interval.",
-                      point="The jug can hold 1,000 mL: that is its capacity. The water in it now is the volume. 10 equal intervals share 1,000 mL, so each one is 100 mL, and the water is at 400 mL.",
+                      point="The pitcher can hold 1,000 mL: that is its capacity. The water in it now is the volume. 10 equal intervals share 1,000 mL, so each one is 100 mL, and the water is at 400 mL.",
                       ell="Point to the top: “capacity”. Point to the water: “volume”. Point to a gap: “interval”. Students echo and point.",
                       student="“The scale has 10 equal parts, so each interval is 100 mL.” Choral, partner, alone.",
-                      tier2="Write the value on every mark of a paper jug before reading the water.",
-                      watch="Students who call the volume the capacity. Response: “Is the jug full? In it now is the volume.”")
+                      tier2="Write the value on every mark of a paper pitcher before reading the water.",
+                      watch="Students who call the volume the capacity. Response: “Is the pitcher full? In it now is the volume.”")
 
 attach(L, {
     "prereq": [
@@ -150,7 +150,7 @@ attach(L, {
           "Frame: “5 equal parts, so each interval is 200 mL.”", "Count in 200s.", "Reading 300. Response: “Each mark is 200.”", tools=[JG(600, 1000, 200)]),
         N("In this problem the top is 200 mL.", "200 mL in 10 parts: 20 mL each. The water is at the 4th mark: 80 mL.", ["Top: 200.", "200 ÷ 10 = 20.", "20, 40, 60, 80."],
           "Frame: “Each interval is 20 mL.”", "Count in 20s on fingers.", "Reading 400 or 8. Response: “What is the top number?”", tools=[JG(80, 200, 20)]),
-        N("In this problem we shade a jug.", "Each interval is 100 mL. 300 mL is the 3rd mark. Shade from the bottom up to it.",
+        N("In this problem we shade a pitcher.", "Each interval is 100 mL. 300 mL is the 3rd mark. Shade from the bottom up to it.",
           ["Interval: 100 mL.", "300 is the 3rd mark.", "Shade up to it."], "Frame: “300 mL is the 3rd mark.”",
           "Finger walk 100, 200, 300.", "Shading from the top. Response: “Liquid fills from the bottom.”", tools=[JG(300)]),
         N("In this problem we check Fatima's idea.", "4 parts share 1,000: 250 each. The water is at the 2nd mark: 500 mL, not 200.",
@@ -179,7 +179,7 @@ attach(L, {
           "Frame: “Halfway between 400 and 600 is ___.”", "Number line 400 to 600.", "Writing 400 or 450. Response: “Half of 200?”",
           tell="“Half of 1 interval.”", tools=[JG(500, 1000, 200)], reveals="Reads between marks."),
         N("In this problem we do 2 steps.", "1,000 − 300 = 700. 700 − 200 = 500 mL left.", ["1. 1,000 − 300 = 700.", "2. 700 − 200 = 500.", "3. 500 mL."],
-          "Frame: “First ___ mL is left. Then ___ mL is left.”", "Draw a jug and shade it down.", "Writing 500 + ... or 1,500 (added). Response: “Pours out: is there more or less?”",
+          "Frame: “First ___ mL is left. Then ___ mL is left.”", "Draw a pitcher and shade it down.", "Writing 500 + ... or 1,500 (added). Response: “Pours out: is there more or less?”",
           tell="“Write each step on the grid.”", tools=[JG(500)], reveals="Solves a 2-step volume problem."),
     ],
     "exit": [
@@ -206,7 +206,7 @@ def _add_support(L, cards):
 
 
 VNL = lambda top, st, v: {"k": "numberline", "from": 0, "to": top, "step": st, "labels": "all", "marks": [v]}
-RD = lambda v, top=1000, parts=10: _S([f"Put a sticky note on every mark of a real jug ({top:,} mL top, {parts} parts).", f"Write the value on each: {top // parts}, {2 * top // parts} ...",
+RD = lambda v, top=1000, parts=10: _S([f"Put a sticky note on every mark of a real pitcher ({top:,} mL top, {parts} parts).", f"Write the value on each: {top // parts}, {2 * top // parts} ...",
                                        f"Pour water to {v} mL and read the note."],
                                       [f"Draw the scale as a number line from 0 to {top:,}.", f"Each gap is {top:,} ÷ {parts} = {top // parts} mL.", f"Count up to the water: {v} mL."],
                                       f"“Each interval is {top // parts} mL. Count up to the water.”", [JG(v, top, top // parts), VNL(top, top // parts, v)])
@@ -217,7 +217,7 @@ IV = lambda parts: _S([f"Cut a 1,000 mL paper strip into {parts} equal parts.", 
                       "“Share the number between the parts.”", [{"k": "barmodel", "mode": "share", "total": 1000, "groups": parts, "each": "?"}])
 _add_support(L, {
     "prereq": [
-        _S(["Pour a 1 liter bottle into a jug marked in mL.", "Read the top: 1,000 mL."], ["Draw 10 boxes of 100 mL in a bar.", "Count in 100s to 1,000."], "“1 liter is 1,000 mL.”",
+        _S(["Pour a 1 liter bottle into a pitcher marked in mL.", "Read the top: 1,000 mL."], ["Draw 10 boxes of 100 mL in a bar.", "Count in 100s to 1,000."], "“1 liter is 1,000 mL.”",
            [{"k": "convert", "pair": "l-ml", "rows": [1]}, JG(1000)]),
         _S(["Put 10 hundred flats in a row: 1,000.", "Share them into 10 groups: 1 flat each, 100."], ["Draw a bar of 1,000 in 10 parts.", "Each part: 100."], "“1,000 shared into 10 is 100.”",
            [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 10, "each": "?"}]),
@@ -229,7 +229,7 @@ _add_support(L, {
              _S(["Put a sticky note on each of the 4 marks.", "Write 250, 500, 750, 1,000.", "The water is at 500."], ["Draw a bar of 1,000 in 4 parts: 250 each.", "Count 250, 500."],
                 "“Count the parts first. Every mark is 250.”", [JG(500, 1000, 250), {"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": "?"}])],
     "youdo": [RD(300), RD(800), IV(5), RD(500, 1000, 4), RD(140, 200, 10), IV(4), HF(500, 400, 600, 1000, 5),
-              _S(["Fill a jug to 1,000 mL.", "Pour 300 mL into a glass: 700 left.", "Pour 200 mL into a cup: 500 left."], ["Draw a bar of 1,000.", "Cut off 300, then 200.", "The rest: 500."],
+              _S(["Fill a pitcher to 1,000 mL.", "Pour 300 mL into a glass: 700 left.", "Pour 200 mL into a cup: 500 left."], ["Draw a bar of 1,000.", "Cut off 300, then 200.", "The rest: 500."],
                  "“Pours out: the water gets less.”", [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [300, 200, "?"], "unit": "mL", "answer": 500}, JG(500)])],
     "exit": [RD(400), HF(70, 60, 80, 200, 10)],
 })
@@ -283,7 +283,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[500, 600, 700], answer=600, correct_when='Shows 600 mL (number cards, arrow cards or base ten): 600 mL', tool={'k': 'jug', 'value': 600, 'max': 1000, 'step': 200, 'minor': 1, 'unit': 'ml'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[70, 80, 90], answer=80, correct_when='Shows 80 mL (the number cards): 80 mL', tool={'k': 'jug', 'value': 80, 'max': 200, 'step': 20, 'minor': 1, 'unit': 'ml'}),
-        dict(mode='build', prompt='Use the jug to show 300 mL.', correct_when='Builds it: Shade up to the 3rd mark (300 mL).', tool={'k': 'jug', 'value': 300, 'max': 1000, 'step': 100, 'minor': 1, 'unit': 'ml'}),
+        dict(mode='build', prompt='Use the pitcher to show 300 mL.', correct_when='Builds it: Shade up to the 3rd mark (300 mL).', tool={'k': 'jug', 'value': 300, 'max': 1000, 'step': 100, 'minor': 1, 'unit': 'ml'}),
         dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): 250 · False: each interval is 250 mL, so the volume is 500 mL', tool={'k': 'jug', 'value': 500, 'max': 1000, 'step': 250, 'minor': 1, 'unit': 'ml'}),
     ],
     "youdo": [

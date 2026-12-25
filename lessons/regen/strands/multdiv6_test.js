@@ -50,7 +50,7 @@ const solve = {
       H.ok(Number.isInteger(u), 'multistep: the price of 1 is whole');
       ans = /^1 [a-z]+: QR \[\]/.test(f) ? [u, u * k] : [u, u, u * k];
       sc = n >= 10 ? 4 : u >= 100 ? 3 : u >= 13 ? 2 : 1;
-    } else if ((m = /^A (?:car park|cinema) has (\d+) rows of (\d+) [a-z]+\. ([\d,]+) [a-z ]+\.$/.exec(st))) {
+    } else if ((m = /^A (?:parking lot|movie theater) has (\d+) rows of (\d+) [a-z]+\. ([\d,]+) [a-z ]+\.$/.exec(st))) {
       // ---- rows × seats, then the empty ones
       const a = +m[1], b = +m[2], t = a * b, full = N(m[3]);
       H.ok(full < t, 'multistep: fewer full than all');

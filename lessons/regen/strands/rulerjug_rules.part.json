@@ -1,6 +1,6 @@
 {
  "strand": "measurement",
- "about": "Coverage rules for the Measurement strand's picture kinds (lessons/regen/strands/rulerjug.js): measure with a ruler, read a jug, a kitchen scale or a thermometer. Each rule reads the words (pattern) and the picture's own labels (pic): a ruler numbered from 0, a jug, a dial, a thermometer. First match wins; case-insensitive words; read after measure_rules.json (the rows it matches are not counted twice by build_regen_matches.py).",
+ "about": "Coverage rules for the Measurement strand's picture kinds (lessons/regen/strands/rulerjug.js): measure with a ruler, read a pitcher, a kitchen scale or a thermometer. Each rule reads the words (pattern) and the picture's own labels (pic): a ruler numbered from 0, a pitcher, a dial, a thermometer. First match wins; case-insensitive words; read after measure_rules.json (the rows it matches are not counted twice by build_regen_matches.py).",
  "rules": [
   {
    "type": "rj_ruler",
@@ -26,9 +26,9 @@
   {
    "type": "rj_jug",
    "grades": "G3 G4",
-   "pattern": "^Read the (?:liquid volume|jug)\\.(?: The jug holds 1,000 mL when full\\.)? \\| (?:mL|Volume: mL Capacity: mL)$",
+   "pattern": "^Read the (?:liquid volume|pitcher)\\.(?: The pitcher holds 1,000 mL when full\\.)? \\| (?:mL|Volume: mL Capacity: mL)$",
    "pic": "^(?:(?:\\d+ )+(?:500|1000) mL|500 mL 1,000 mL)$",
-   "note": "Read the liquid volume. | mL (numbers every 200 or 100 mL); Read the jug. (500 mL and 1,000 mL only)"
+   "note": "Read the liquid volume. | mL (numbers every 200 or 100 mL); Read the pitcher. (500 mL and 1,000 mL only)"
   },
   {
    "type": "rj_scale",

@@ -3,7 +3,7 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today we use a function machine to find the output, and we work backwards to find the input.",
+   "say": "Today we use a function machine to find the output, and we work backward to find the input.",
    "ask": "What does a machine do to a number that goes in?",
    "look_for": {
     "right": "It does the same rule to every number, like × 6.",
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "How can you check that 12 × 7 = 84?",
    "look_for": {
     "right": "5: 36 · 6: − 9 · 7: 7",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "We know the output is 46, so we work backwards with the inverse.",
+   "say": "We know the output is 46, so we work backward with the inverse.",
    "ask": "What is the input?",
    "look_for": {
     "right": "49",
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 50 × 2?",
    "look_for": {
     "right": "100",

@@ -25,7 +25,7 @@
    "type": "real",
    "print_instead": "cube nets or 1 cm squares",
    "used_in": "lesson",
-   "example": "Centimeter cubes, inch cubes, the volume explorer tool, a cuboid to pull apart.",
+   "example": "Centimeter cubes, inch cubes, the volume explorer tool, a rectangular prism to pull apart.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -63,7 +63,7 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Centimeter cubes, inch cubes, the volume explorer tool, a cuboid to pull apart.",
+   "example": "Centimeter cubes, inch cubes, the volume explorer tool, a rectangular prism to pull apart.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -190,6 +190,6 @@
    "name": "Multiplication chart"
   }
  ],
- "support_line": "Centimeter cubes, inch cubes, the volume explorer tool, a cuboid to pull apart.",
+ "support_line": "Centimeter cubes, inch cubes, the volume explorer tool, a rectangular prism to pull apart.",
  "problems_scanned": 37
 }

@@ -1,11 +1,11 @@
-"""Drawings for the Measurement bank (bank/measure.py): rulers, clocks, scales, jugs, balances, coins and notes, bar
+"""Drawings for the Measurement bank (bank/measure.py): rulers, clocks, scales, pitchers, balances, coins and notes, bar
 models, shapes with labeled sides, tables and time lines. All our own SVG (no White Rose, Corbett or K5 Learning art).
 
 Rules (warmups-all brief, picture rules): the reading is exact (an object ends exactly on its length, a pointer exactly
 on its mark); labels are 20 or more in the drawing's own units on drawings about 300 to 500 wide; nothing runs past the
 viewBox; drawings are wider than tall (about 1.4 to 3.5 to 1) so they fill a warm-up or homework card.
 The parts that solve() reads back carry a class: clock hands 'hh' / 'mh', ruler labels 'rl' and the object 'obj',
-scale labels 'sl' and the pointer 'ptr', jug labels 'jl' and the water 'water', coin and note labels 'cn',
+scale labels 'sl' and the pointer 'ptr', pitcher labels 'jl' and the water 'water', coin and note labels 'cn',
 grid shapes 'gp' (with data-cell, the size of one square)."""
 import math
 import os
@@ -90,7 +90,7 @@ def obj(kind, x0, x1, y, h):
 
 # ---------------------------------------------------------------- rulers
 def ruler_pic(n, length, kind='pencil', start=0, minor=None, unit_txt='cm', guides=False, label_every=1, W=380, mult=1):
-    """a ruler 0..n with the object from `start` to `start + length` above it (in ruler units). minor: ticks per unit
+    """a ruler 0..n with the object from `start` to `start + length` above it (in ruler units). minor: tick marks per unit
     (10 = millimeters, 2 = half units). mult: the label of mark v is v * mult (10: a mm ruler, or a tape in 10 cm)."""
     m = 30
     ppu = (W - 2 * m) / n
@@ -114,7 +114,7 @@ def ruler_pic(n, length, kind='pencil', start=0, minor=None, unit_txt='cm', guid
 
 
 def parcel(text, W=170, H=120):
-    """a parcel with a mass tag (all options the same size)."""
+    """a package with a mass tag (all options the same size)."""
     b = (f'<rect x="6" y="8" width="158" height="106" rx="6" fill="#d7a86e" stroke="{INK}" stroke-width="3"/>'
          f'<line x1="85" y1="8" x2="85" y2="114" stroke="#8d5a2b" stroke-width="6"/>'
          f'<rect x="16" y="36" width="138" height="50" rx="6" fill="white" stroke="{INK}" stroke-width="2"/>'
@@ -236,9 +236,9 @@ def kg_lab(v):
     return f'{kg} kg' if not g else (f'{kg} kg {g} g' if kg else f'{g} g')
 
 
-# ---------------------------------------------------------------- jugs and glasses
+# ---------------------------------------------------------------- pitchers and glasses
 def jug(value, maxv, n, labels, unit='mL', lab=None, w=150, h=230, fs=32):
-    """a wide measuring jug, scale on the left side: 0..maxv in n intervals; water up to value. labels: mark
+    """a wide measuring pitcher, scale on the left side: 0..maxv in n intervals; water up to value. labels: mark
     indexes to number."""
     lab = lab or (lambda v: f'{fmt(v)} {unit}')
     x0 = round(max(len(lab(maxv * k / n)) for k in labels) * fs * .56 + 18) if labels else 30
@@ -290,7 +290,7 @@ def container(kind, s=1.0):
     elif kind == 'spoon':
         b = (f'<ellipse cx="62" cy="100" rx="34" ry="22" fill="#cfd8dc" {k}/>'
              f'<rect x="94" y="95" width="96" height="10" rx="5" fill="#cfd8dc" {k}/>')
-    else:   # teapot / jug
+    else:   # teapot / pitcher
         b = (f'<path d="M50,60 L150,60 L160,160 L40,160 Z" fill="#ffcdd2" {k}/>'
              f'<path d="M150,75 Q190,80 182,120 Q176,140 155,140" fill="none" {k}/>'
              f'<path d="M50,60 L30,45" {k}/>')
@@ -489,7 +489,7 @@ def unit_bars(k, big, small, W=380):
 
 
 def mm_zoom(k, W=380):
-    """k centimeters drawn big, each with its 10 millimeter ticks (1 cm = 10 mm)."""
+    """k centimeters drawn big, each with its 10 millimeter tick marks (1 cm = 10 mm)."""
     m = 24
     pc = (W - 2 * m) / k
     b = f'<rect x="{m - 10}" y="10" width="{W - 2 * m + 20}" height="70" rx="6" fill="#fdf3c4" stroke="{INK}" stroke-width="2"/>'
@@ -589,7 +589,7 @@ def cells_strip(n, per_row, labels=None, fill='#fff3c4', cw=None, ch=46, W=460, 
 
 
 def time_line(h, start_m, W=400):
-    """a time line from h:00 to (h+1):00, a tick every 5 minutes, labeled every 15; a green dot at the start."""
+    """a time line from h:00 to (h+1):00, a check off every 5 minutes, labeled every 15; a green dot at the start."""
     m = 40
     X = lambda mm: m + (W - 2 * m) * mm / 60
     y = 50

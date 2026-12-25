@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 70 − 30?", "look_for": {"right": "1: 15 · 2: 47 · 3: 40 · 4: 40", "mistake": "Box 3: writes 31, counting in 1s."}},
   {"n": 4, "say": "Look at our path: today we find 1 third of a shape.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find a fourth of an amount.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about parts.", "ask": "How many equal parts are there?", "look_for": {"right": "5: no · 6: yes · 7: 3", "mistake": "5: says yes without checking the sizes."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Is 1 half shaded?", "look_for": {"right": "5: no · 6: yes · 7: 3", "mistake": "7: counts 2 parts, missing one."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Is 1 half shaded?", "look_for": {"right": "5: no · 6: yes · 7: 3", "mistake": "7: counts 2 parts, missing one."}},
   {"n": 7, "say": "1 of 3 equal parts is a third.", "ask": "Is 1 of 3 unequal parts a third?", "look_for": {"right": "No. The parts must be equal.", "mistake": "Says yes because there are 3 parts."}},
   {"n": 8, "say": "Let's check the parts are equal, then count them.", "ask": "How many equal parts are there?", "look_for": {"right": "3 equal parts. 1 third.", "mistake": "Writes 2 in the box: counts only the parts that are not shaded."}},
   {"n": 9, "say": "Look at the size of each part.", "ask": "Are the 3 parts equal?", "look_for": {"right": "No. There are 3 parts, but they are not equal.", "mistake": "Says Yes because there are 3 parts."}},

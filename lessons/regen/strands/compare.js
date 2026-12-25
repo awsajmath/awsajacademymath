@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, PK and K picture comparisons with NO numbers (L4): which is
+/* Elementary Math: Regenerate engine, Measurement strand, PK and K picture comparisons with NO numbers (L4): which is
  * longer or shorter, taller or shorter, holds more.
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
@@ -235,7 +235,7 @@
         LN(x0 + k, bt, x0 + k - 6, base, INK, 4) + LN(x1 - k, bt, x1 - k + 6, base, INK, 4) };
     }
   };
-  var CNOUN = { glass: 'glass', cup: 'cup', bucket: 'bucket', jug: 'jug', bottle: 'bottle', bowl: 'bowl', tub: 'tub' };
+  var CNOUN = { glass: 'glass', cup: 'cup', bucket: 'bucket', jug: 'pitcher', bottle: 'bottle', bowl: 'bowl', tub: 'tub' };
   // the space inside: its area times its width (a round container's volume, up to a constant)
   function area(p) { var a = 0; for (var i = 0; i < p.length; i++) { var q = p[(i + 1) % p.length]; a += p[i][0] * q[1] - q[0] * p[i][1]; } return Math.abs(a) / 2; }
   function volume(p) { var xs = p.map(function (q) { return q[0]; }); return area(p) * (Math.max.apply(null, xs) - Math.min.apply(null, xs)); }

@@ -874,7 +874,7 @@
 ],
 "grade": "G4",
 "key": "G1_Shape_patterns_with_turns|Exit ticket 2",
-"note": "Equivalent turns (1/4 anticlockwise = 3/4 clockwise) is G4",
+"note": "Equivalent turns (1/4 counterclockwise = 3/4 clockwise) is G4",
 "verdict": "off_grade"
 },
 "g1shapepatternswithturns|You Do 1": {
@@ -919,7 +919,7 @@
 ],
 "grade": "G4",
 "key": "g1-shape-patterns-with-turns|You Do 6",
-"note": "Equivalent turns (3/4 clockwise = 1/4 anticlockwise) is G4",
+"note": "Equivalent turns (3/4 clockwise = 1/4 counterclockwise) is G4",
 "verdict": "off_grade"
 },
 "g1unitfractions|Exit ticket 2": {
@@ -1716,7 +1716,7 @@
 ],
 "grade": "G1",
 "key": "G2_Partition_numbers_to_100|Exit ticket 1",
-"note": "2-digit tens and ones (70 + 4, partition 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
+"note": "2-digit tens and ones (70 + 4, break apart 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
 "verdict": "too_easy"
 },
 "g2partitionnumbersto100|You Do 1": {
@@ -1725,7 +1725,7 @@
 ],
 "grade": "G1",
 "key": "G2_Partition_numbers_to_100|You Do 1",
-"note": "2-digit tens and ones (70 + 4, partition 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
+"note": "2-digit tens and ones (70 + 4, break apart 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
 "verdict": "too_easy"
 },
 "g2partitionnumbersto100|You Do 5": {
@@ -1734,7 +1734,7 @@
 ],
 "grade": "G1",
 "key": "G2_Partition_numbers_to_100|You Do 5",
-"note": "2-digit tens and ones (70 + 4, partition 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
+"note": "2-digit tens and ones (70 + 4, break apart 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
 "verdict": "too_easy"
 },
 "g2partitionnumbersto100|You Do 6": {
@@ -1743,7 +1743,7 @@
 ],
 "grade": "G1",
 "key": "G2_Partition_numbers_to_100|You Do 6",
-"note": "2-digit tens and ones (70 + 4, partition 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
+"note": "2-digit tens and ones (70 + 4, break apart 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
 "verdict": "too_easy"
 },
 "g2recogniseanddescribe2dshapes|Exit ticket 2": {
@@ -2580,7 +2580,7 @@
 ],
 "grade": "G4",
 "key": "g3-divide-a-2-digit-number-by-a-1-digit-number-1|You Do 1",
-"note": "86 / 2 by partitioning is 2-digit by 1-digit division.",
+"note": "86 / 2 by breaking apart is 2-digit by 1-digit division.",
 "verdict": "off_grade"
 },
 "g3dividea2digitnumberbya1digitnumber1|You Do 2": {
@@ -2598,7 +2598,7 @@
 ],
 "grade": "G4",
 "key": "g3-divide-a-2-digit-number-by-a-1-digit-number-1|You Do 3",
-"note": "69 / 3 by partitioning is 2-digit by 1-digit division.",
+"note": "69 / 3 by breaking apart is 2-digit by 1-digit division.",
 "verdict": "off_grade"
 },
 "g3dividea2digitnumberbya1digitnumber1|You Do 4": {
@@ -2607,7 +2607,7 @@
 ],
 "grade": "G4",
 "key": "g3-divide-a-2-digit-number-by-a-1-digit-number-1|You Do 4",
-"note": "72 / 3 by partitioning is 2-digit by 1-digit division.",
+"note": "72 / 3 by breaking apart is 2-digit by 1-digit division.",
 "verdict": "off_grade"
 },
 "g3divideby10|Exit ticket 1": {
@@ -2796,7 +2796,7 @@
 ],
 "grade": "G2",
 "key": "g3-partition-numbers-to-1000|You Do 4",
-"note": "Partitioning 491 into H T O is G2.",
+"note": "Breaking apart 491 into H T O is G2.",
 "verdict": "too_easy"
 },
 "g3polygons|Exit ticket 1": {
@@ -4260,7 +4260,7 @@
 ],
 "grade": "G2",
 "key": "G5_Mental_calculations_and_estimation|You Do 1",
-"note": "Partitioning to add 2-digit numbers is G2.",
+"note": "Breaking apart to add 2-digit numbers is G2.",
 "verdict": "too_easy"
 },
 "g5mentalcalculationsandestimation|You Do 2": {
@@ -4566,7 +4566,7 @@
 ],
 "grade": "G4",
 "key": "G5_Numbers_to_1000000|Exit ticket 2",
-"note": "Whole-number partitioning is G4.",
+"note": "Whole-number breaking apart is G4.",
 "verdict": "too_easy"
 },
 "g5numbersto1000000|You Do 1": {

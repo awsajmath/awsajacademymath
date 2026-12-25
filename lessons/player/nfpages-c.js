@@ -36,7 +36,7 @@
 ${o.fields ? '<div class="flds">Skill: <i class="ln" style="width:62mm"></i><span class="dt">Level:</span><i class="ln" style="width:18mm"></i></div>' : ''}
 <div class="instr">${o.instr}</div>`;
   }
-  const foot = o => `<div class="foot"><span>Number Fluency · ${o.foot || o.title}${o.code ? ' · code ' + o.code : ''}</span><span>Awsaj Academy</span></div>`;
+  const foot = o => `<div class="foot"><span>Number Fluency · ${o.foot || o.title}${o.code ? ' · code ' + o.code : ''}</span></div>`;
   const sheet = (o, body, cls) => `<section class="sheet${cls ? ' ' + cls : ''}">${head(o)}<div class="body">${body}</div>${foot(o)}</section>`;
   const TPL = { tags: ['Answers only', 'Works for any skill'], fields: true };
 
@@ -98,7 +98,7 @@ ${o.fields ? '<div class="flds">Skill: <i class="ln" style="width:62mm"></i><spa
       });
       if (open) body += '</div>';
       return sheet({ title: 'Level map', teacher: true, pg: pi + 1, tags: ['Every skill, every level', `${nSk} skills`, LV], foot: 'Level map · ' + LV,
-        instr: 'Circle the level each group is on. Tick a level at the goal: 90% right.' }, body, 'lm');
+        instr: 'Circle the level each group is on. Check a level at the goal: 90% right.' }, body, 'lm');
     });
   }
 
@@ -140,6 +140,7 @@ html,body{background:#E9E6DF}
 body{font-family:Andika,'DejaVu Sans',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 @page{size:A4;margin:0}
 .tools{padding:10px;font:15px Lexend,system-ui;text-align:center}.tools button{font:700 16px Lexend,system-ui;padding:10px 18px;border-radius:10px;border:2px solid #1F4E8C;background:#1F4E8C;color:#fff;cursor:pointer}
+.sheet:after{content:'© 2027 Cultivating the Digital';position:absolute;left:0;right:0;bottom:4.2mm;text-align:center;font:400 6pt/2.2mm Lexend,sans-serif;color:#666}
 .sheet{width:210mm;height:297mm;margin:0 auto 10px;padding:9mm 12mm 7mm;display:flex;flex-direction:column;page-break-after:always;break-after:page;overflow:hidden;position:relative;background:#fff}
 @media print{html,body{background:#fff}.tools{display:none}.sheet{margin:0}}
 .top{display:flex;justify-content:space-between;align-items:flex-start;height:11mm}

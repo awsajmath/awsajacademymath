@@ -117,7 +117,7 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if students cannot count a set one by one and keep track, give them squares to move and cross off as they count.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>area</b> = the space a flat shape covers</li><li><b>unit square</b> = 1 square we count with</li><li><b>shape</b> = a flat figure</li></ul>
 <h4>Teacher words</h4><ul><li>“Put your hand flat on the shape. That space is its area.”</li><li>“Are there any gaps? Do any squares overlap?”</li></ul>
-<h4>Routine</h4><p>Look at the squares → count each square once (tick or dot it) → say “The area is ___ square units.”</p>""",
+<h4>Routine</h4><p>Look at the squares → count each square once (check or dot it) → say “The area is ___ square units.”</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Count the squares in an L shape: 7 square units.</li><li>The same 4 squares in 3 shapes: the area stays 4.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counting a square twice:</b> “Put a dot in each square as you count.”</li><li><b>Different shape = different area:</b> “Count them. Is it still 4?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A counts the squares and dots each one. B checks and says the stem “The area is ___ square units.” Swap.</p>
@@ -240,7 +240,7 @@ def cmp2(a, b, cols, rows, extra=None):
 
 done(L, warm=[
     wmul(7, 4),
-    W("In this box we multiply 23 × 3.", ["Partition 23 into 20 and 3.", "20 × 3 = 60. 3 × 3 = 9.", "60 + 9 = 69."],
+    W("In this box we multiply 23 × 3.", ["Break apart 23 into 20 and 3.", "20 × 3 = 60. 3 × 3 = 9.", "60 + 9 = 69."],
       "Multiply the tens and the ones, then add.", "Frame: “23 × 3 is 3 groups of 23.”", "Build 3 groups of 23 with base 10 blocks.",
       "Writing 29 or 609. Response: “20 × 3 is 60. Then add 9.”", [COL("x", 23, 3)],
       S(["Build 23 three times with base 10 blocks.", "Tens: 6 tens = 60. Ones: 9. 69."], ["Draw 3 rows: 2 tens and 3 ones in each.", "60 + 9 = 69."], "“3 groups of 23. Tens, then ones.”", [COL("x", 23, 3), PV(69, ["T", "O"])])),

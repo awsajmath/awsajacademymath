@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 96 ÷ 3?",
    "look_for": {
     "right": "5: 12 · 6: 10 · 7: 32",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 7.32 ÷ 3?",
    "look_for": {
     "right": "1: 2.44 · 2: 20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger.",

@@ -21,10 +21,10 @@
   {
    "id": "G4_Thousandths_as_fractions-exit-1",
    "n": 1,
-   "prompt": "Partition 243/1000.",
+   "prompt": "Break apart 243/1000.",
    "kind": "text",
    "answer_line": "243/1000 = ___ /10 + ___ /100 + ___ /1000",
-   "read_aloud": "Say: \"Partition 243/1000.\"",
+   "read_aloud": "Say: \"Break apart 243/1000.\"",
    "ccss": "4.NF.C.6, 5.NBT.A.3",
    "source_lesson": {
     "title": "Thousandths as fractions",
@@ -35,7 +35,7 @@
    "answer_full": "2/10 + 4/100 + 3/1000",
    "work": "<p class=\"big\">243/1000 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">10</span></span> + <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">100</span></span> + <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">1000</span></span></p>",
    "teacher": {
-    "introduce": "In this problem we partition 243 thousandths.",
+    "introduce": "In this problem we break apart 243 thousandths.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
    }

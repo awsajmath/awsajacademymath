@@ -10,7 +10,7 @@
   "2511000269": "Squares in a partition / must be the *same size*. | [One is thin, one is wide]. / I circle [No].",
   "006df8ba68": "*Rows* go across. / *Columns* go down. / All squares are the same size. | Columns go [down].",
   "afa405da6d": "*Rows* go across. / Every row has 4 / same-size squares. | 2 rows of 4. / 4 + 4 = [8] squares.",
-  "96946c9430": "I join the ticks / *across* and *down*. / Same-size squares. | 3 rows of 3. / 3 + 3 + 3 = [9].",
+  "96946c9430": "I join the tick marks / *across* and *down*. / Same-size squares. | 3 rows of 3. / 3 + 3 + 3 = [9].",
   "ca7d27b7aa": "Every *row* has 5 squares. / I add the rows. | [3] rows of [5]. / 5 + 5 + 5 = [15].",
   "96f012d848": "Lines across make *rows*. / Lines down make *columns*. | 2 rows of 3. / 3 + 3 = [6] squares.",
   "2d8c72347d": "Squares must be / the *same size*. | These parts are different sizes. / I circle [No].",

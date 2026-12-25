@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What number is at the arrow?",
    "look_for": {
     "right": "5: 4.15 · 6: Yes · 7: 5",

@@ -701,7 +701,7 @@
   // standing things (animals, people, toys): their side picture, smaller, as a map sign
   const STAND = ['cow', 'sheep', 'hen', 'dog', 'cat', 'ducks', 'duck', 'bird', 'wolf', 'giraffe', 'camel', 'girl', 'grandma', 'teddy'];
 
-  const ALIAS = { girls: 'girl', boy: 'girl', kid: 'girl', child: 'girl', granny: 'grandma', 'grandma\'s house': 'grandma', 'palm trees': 'palms', 'palm tree': 'palms', palm: 'palms', trees: 'forest', woods: 'forest', puppy: 'dog', kitten: 'cat', chicken: 'hen', bear: 'teddy', 'teddy bear': 'teddy', cubes: 'cube', blocks: 'block', 'car park': 'parking lot', field: 'soccer field', 'football field': 'soccer field', store: 'shop', lake: 'pond', mug: 'cup', bale: 'hay', rock: 'cave', sofa: 'bench', seat: 'bench', desk: 'table', chair: 'bench' };
+  const ALIAS = { girls: 'girl', boy: 'girl', kid: 'girl', child: 'girl', granny: 'grandma', 'grandma\'s house': 'grandma', 'palm trees': 'palms', 'palm tree': 'palms', palm: 'palms', trees: 'forest', woods: 'forest', puppy: 'dog', kitten: 'cat', chicken: 'hen', bear: 'teddy', 'teddy bear': 'teddy', cubes: 'cube', blocks: 'block', 'parking lot': 'parking lot', field: 'soccer field', 'football field': 'soccer field', store: 'shop', lake: 'pond', mug: 'cup', bale: 'hay', rock: 'cave', sofa: 'bench', seat: 'bench', desk: 'table', chair: 'bench' };
   // a name -> { k: the drawing, c: a colour word or null }
   function kindOf(name) {
     let n = String(name == null ? '' : name).trim().toLowerCase(), c = null;

@@ -21,10 +21,10 @@
   {
    "id": "G5_Volume_counting_cubes-exit-1",
    "n": 1,
-   "prompt": "A cuboid has 9 cubes in each layer. It has 2 layers. Find the volume.",
+   "prompt": "A rectangular prism has 9 cubes in each layer. It has 2 layers. Find the volume.",
    "kind": "text",
    "answer_line": "___ cm³",
-   "read_aloud": "Say: \"A cuboid has 9 cubes in each layer. It has 2 layers. Find the volume.\"",
+   "read_aloud": "Say: \"A rectangular prism has 9 cubes in each layer. It has 2 layers. Find the volume.\"",
    "ccss": "5.MD.C.3, 5.MD.C.4",
    "source_lesson": {
     "title": "Volume - counting cubes",

@@ -111,8 +111,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide (Guide D format), 4.OA.A.1 ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.A.1"
+# ---------- Our custom guide (Guide D format), 4.OA.A.1 ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A multiplication equation is also a comparison: 35 = 5 × 7 means 35 is 5 times as many as 7, and 7 times as many as 5. “___ is ___ times as many as ___.”</p>

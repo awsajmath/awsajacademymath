@@ -195,7 +195,7 @@ def skill_of(title):
              ('more or less', 'moreless'), ('1 more', 'moreless'), ('1 less', 'moreless'), ('more, 1 less', 'moreless'),
              ('number line', 'numline'), ('estimate', 'numline'), ('integers', 'compare'), ('compare', 'compare'),
              ('fewer', 'compare'), ('less than', 'compare'), ('order', 'order'), ('count in', 'seq'), ('count on', 'seq'),
-             ('counting', 'seq'), ('pattern', 'seq'), ('20, 30', 'seq'), ('count from', 'seq'), ('backwards', 'seq'),
+             ('counting', 'seq'), ('pattern', 'seq'), ('20, 30', 'seq'), ('count from', 'seq'), ('backward', 'seq'),
              ('tens to 100', 'seq'), ('partition', 'partition'), ('expanded', 'partition'), ('sort', 'oddone'),
              ('match', 'oddone'), ('identify a set', 'oddone'), ('composition', 'compose'), ('bonds', 'compose'),
              ('double', 'compose'), ('combine', 'compose'), ('arrangements', 'compose'), ('pairs', 'compose'),

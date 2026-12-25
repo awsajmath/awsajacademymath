@@ -184,7 +184,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Count the towers. 2. Count cubes in one tower. 3. Add 3 for each tower. 4. Write 4 × 3.",
         tell="“Write one 3 for each tower. Touch the tower as you write.”",
         ell="Pre-teach “tower” by building one. Frame: “4 towers of 3 is ___.”",
-        tier2="Build 4 towers of 3 cubes and tick each tower as they write a 3.",
+        tier2="Build 4 towers of 3 cubes and check off each tower as they write a 3.",
         watch="3 + 3 + 3 + 3 = 9 (missing a 3). Response: “Count your 3s. Are there 4 of them?”"),
     _gd(point="★★ Bar model: 7 parts of 4.",
         steps="1. Count the parts. 2. Read the number in each part. 3. Count in 4s: “parts × 4 = total.”",

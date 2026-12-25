@@ -132,9 +132,9 @@
   "answer": "3 × 12 = 36."
  },
  "ido-1": {
-  "goal": "We find: 6 × 12 = ? (partition 12 into 10 and 2)",
+  "goal": "We find: 6 × 12 = ? (break apart 12 into 10 and 2)",
   "steps": [
-   "Partition 12 into 10 and 2.",
+   "Break apart 12 into 10 and 2.",
    "6 × 10 = 60.",
    "6 × 2 = 12.",
    "60 + 12 = 72.",
@@ -306,7 +306,7 @@
  "youdo-4": {
   "goal": "We find: 9 × 12 = 9 × 10 + 9 × 2 = ?",
   "steps": [
-   "Partition 12 into 10 and 2.",
+   "Break apart 12 into 10 and 2.",
    "9 × 10 = 90.",
    "9 × 2 = 18.",
    "90 + 18 = 108.",
@@ -400,7 +400,7 @@
  "exit-1": {
   "goal": "We find: 11 × 12 = 11 × 10 + 11 × 2 = ?",
   "steps": [
-   "Partition 12 into 10 and 2.",
+   "Break apart 12 into 10 and 2.",
    "11 × 10 = 110.",
    "11 × 2 = 22.",
    "110 + 22 = 132.",

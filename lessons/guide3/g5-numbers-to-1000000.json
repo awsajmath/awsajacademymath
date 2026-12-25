@@ -30,10 +30,10 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we read, show and partition numbers to 1,000,000.",
+   "say": "Look at our path: today we read, show and break apart numbers to 1,000,000.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We will learn to read, show and partition numbers to 1,000,000.",
+    "right": "We will learn to read, show and break apart numbers to 1,000,000.",
     "mistake": "Talks about the warm-up, not today’s lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is the value of the 3 in 42,305?",
    "look_for": {
     "right": "5: 31,043 · 6: 2,000 · 7: 300",
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Write one part for each digit that is not 0.",
-   "ask": "How do you partition 352,140?",
+   "ask": "How do you break apart 352,140?",
    "look_for": {
     "right": "300,000 + 50,000 + 2,000 + 100 + 40",
     "mistake": "Writing 3 + 5 + 2 + 1 + 4."
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is the value of the 4 in 472,692?",
    "look_for": {
     "right": "1: 400,000 · 2: 4,000 and 800",

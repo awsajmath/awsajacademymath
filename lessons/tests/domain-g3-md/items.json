@@ -477,7 +477,7 @@
     },
     {
      "id": "G2_Draw_pictograms",
-     "title": "Draw pictograms",
+     "title": "Draw picture graphs",
      "week": "W29",
      "codes": [
       "3.MD.B.3"
@@ -503,7 +503,7 @@
     },
     {
      "id": "G2_Interpret_pictograms",
-     "title": "Interpret pictograms",
+     "title": "Interpret picture graphs",
      "week": "W29",
      "codes": [
       "3.MD.B.3"
@@ -806,13 +806,13 @@
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
-      "msg": "\"Draw pictograms\" (G2_Draw_pictograms, W29) has no item: the exam samples the lessons"
+      "msg": "\"Draw picture graphs\" (G2_Draw_pictograms, W29) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
-      "msg": "\"Interpret pictograms\" (G2_Interpret_pictograms, W29) has no item: the exam samples the lessons"
+      "msg": "\"Interpret picture graphs\" (G2_Interpret_pictograms, W29) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",

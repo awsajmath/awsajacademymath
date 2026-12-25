@@ -17,7 +17,7 @@
   {"n": 15, "say": "Jump to 400 first, then add the rest.", "ask": "What is 384 + 60?", "look_for": {"right": "+20 to 404 · +40 to 444 · 444", "mistake": "Writes 344: makes 14 tens but keeps 3 hundreds."}},
   {"n": 16, "say": "Find the digit that makes the sum 812.", "ask": "How many tens do we add to 772 to make 812?", "look_for": {"right": "4 (772 + 40 = 812)", "mistake": "Circles 3: 772 + 30 is only 802, not 812."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "What is 384 + 60?", "look_for": {"right": "1: 11 tens · 311 · 2: +20 to 404 · +40 to 444 · 444 · 3: 4 (772 + 40 = 812)", "mistake": "1: writes 211: makes 11 tens but keeps 2 hundreds."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 376 + 50?", "look_for": {"right": "+30 to 406 · +20 to 426 · 426", "mistake": "Writes 326: makes 12 tens but forgets to move 1 hundred."}},
+  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 376 + 50?", "look_for": {"right": "+30 to 406 · +20 to 426 · 426", "mistake": "Writes 326: makes 12 tens but forgets to move 1 hundred."}},
   {"n": 19, "say": "Let's add 4 tens to 683 and see which digits change.", "ask": "What is 683 + 40?", "look_for": {"right": "723 · No: the hundreds changed too", "mistake": "Writing 623 and keeping 6 hundreds."}},
   {"n": 20, "say": "Count on one more 10 from 490.", "ask": "What comes after 490?", "look_for": {"right": "500", "mistake": "Circling 491 (adding 1) or 4100."}},
   {"n": 21, "say": "Jump to 600 first, then add the rest.", "ask": "What is 560 + 90?", "look_for": {"right": "+50 · 650", "mistake": "Writing 600 and stopping at the hundred."}},

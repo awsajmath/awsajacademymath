@@ -90,7 +90,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.A.2, 2.MD.A.3"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.MD.A.2, 2.MD.A.3"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Measure one object in two units and see the rule: “A small unit gives a big number. A big unit gives a small number.”</p>

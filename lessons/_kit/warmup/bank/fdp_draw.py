@@ -186,7 +186,7 @@ def eq_lines(d1, k, d2, W=420, fs=30):
 
 
 def jug(d, k, W=460, H=230, fs=26):
-    """A 1 liter jug drawn on its side of the card: the top line is 1 liter, d equal parts marked, water up to mark k."""
+    """A 1 liter pitcher drawn on its side of the card: the top line is 1 liter, d equal parts marked, water up to mark k."""
     wd, ht = 150, 170
     x0, y0 = 120, 40
     bot = y0 + ht

@@ -1311,7 +1311,7 @@
      "why": "2D shapes cannot show this problem; 3D shapes is in the row"
     }
    ],
-   "pre": "\"></div><h5>Teacher words</h5><p>“Tin: 2 circle faces. Cone: 1. Ball: none.”</p></details>",
+   "pre": "\"></div><h5>Teacher words</h5><p>“Can: 2 circle faces. Cone: 1. Ball: none.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -1376,7 +1376,7 @@
      "why": "no steps on this problem"
     }
    ],
-   "pre": "/div><h5>Teacher words</h5><p>“Each tin has 2 circle faces. 5 twos make 10.”</p></details>",
+   "pre": "/div><h5>Teacher words</h5><p>“Each can has 2 circle faces. 5 twos make 10.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q"
   },
   {
@@ -2230,7 +2230,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": " [1]}]\"></div><h5>Teacher words</h5><p>“It faces down, so forwards is down.”</p></details>",
+   "pre": " [1]}]\"></div><h5>Teacher words</h5><p>“It faces down, so forward is down.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   },
   {
@@ -2326,7 +2326,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": "Teacher words</h5><p>“Forwards is the way it faces. Here it is down. False.”</p></details>",
+   "pre": "Teacher words</h5><p>“Forward is the way it faces. Here it is down. False.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -2408,7 +2408,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": "r words</h5><p>“Backwards is the other way from the arrow: 2 squares right.”</p></details>",
+   "pre": "r words</h5><p>“Backward is the other way from the arrow: 2 squares right.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
   },
   {
@@ -2424,7 +2424,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": "cher words</h5><p>“It faces up, so 2 forwards is also 2 up. Both are right.”</p></details>",
+   "pre": "cher words</h5><p>“It faces up, so 2 forward is also 2 up. Both are right.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   }
  ],
@@ -2464,7 +2464,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": "uot;}]\"></div><h5>Teacher words</h5><p>“1 forwards, turn right, 3 forwards.”</p></details>",
+   "pre": "uot;}]\"></div><h5>Teacher words</h5><p>“1 forward, turn right, 3 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -2481,7 +2481,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": "h5>Teacher words</h5><p>“First 2 forwards. Then turn left. Then 3 forwards.”</p></details>",
+   "pre": "h5>Teacher words</h5><p>“First 2 forward. Then turn left. Then 3 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -2569,7 +2569,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": "5>Teacher words</h5><p>“First 2 forwards. Then turn right. Then 3 forwards.”</p></details>",
+   "pre": "5>Teacher words</h5><p>“First 2 forward. Then turn right. Then 3 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -2586,7 +2586,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": "quot;clockwise&quot;}]\"></div><h5>Teacher words</h5><p>“3 squares forwards.”</p></details>",
+   "pre": "quot;clockwise&quot;}]\"></div><h5>Teacher words</h5><p>“3 squares forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -2603,7 +2603,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": "uot;}]\"></div><h5>Teacher words</h5><p>“1 forwards, turn right, 2 forwards.”</p></details>",
+   "pre": "uot;}]\"></div><h5>Teacher words</h5><p>“1 forward, turn right, 2 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -2658,7 +2658,7 @@
      "why": "squares moved on a grid, not a turn; gridmap is already on these lessons"
     }
    ],
-   "pre": "quot;}]\"></div><h5>Teacher words</h5><p>“2 forwards, turn left, 2 forwards.”</p></details>",
+   "pre": "quot;}]\"></div><h5>Teacher words</h5><p>“2 forward, turn left, 2 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -4183,7 +4183,7 @@
      "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
-   "pre": "her words</h5><p>“The pattern goes cone, cuboid, pyramid. Next is a cuboid.”</p></details>",
+   "pre": "her words</h5><p>“The pattern goes cone, rectangular prism, pyramid. Next is a rectangular prism.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   },
   {
@@ -6212,7 +6212,7 @@
      "why": "2D shapes cannot show this problem; 3D shapes is in the row"
     }
    ],
-   "pre": "/div><h5>Teacher words</h5><p>“A cube has square faces. A cuboid is longer.”</p></details>",
+   "pre": "/div><h5>Teacher words</h5><p>“A cube has square faces. A rectangular prism is longer.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;match&quot;, &quot;prompt&quot;: "
   },
   {
@@ -15429,7 +15429,7 @@
     }
    ],
    "pre": ";, &quot;parts&quot;: [90, &quot;?&quot;], &quot;unit&quot;: &quot;minutes&quot;}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem Amna watches a film, then does homework.</p><h4>Teach"
+   "post": "<h4>Introduce</h4><p>In this problem Amna watches a movie, then does homework.</p><h4>Teach"
   },
   {
    "q": "smd-22dec youdo-7",
@@ -22585,7 +22585,7 @@
      "why": "the set-up showed another shape than the problem"
     }
    ],
-   "pre": "des, so 6 numbers.”</p><h5>More ideas</h5><p>Tick each number as you add it.</p></details>",
+   "pre": "des, so 6 numbers.”</p><h5>More ideas</h5><p>Check off each number as you add it.</p></details>",
    "post": ""
   },
   {
@@ -22778,7 +22778,7 @@
      "why": "the set-up showed another shape than the problem"
     }
    ],
-   "pre": " cm.”</p><h5>More ideas</h5><p>Partner A says each side, partner B ticks it.</p></details>",
+   "pre": " cm.”</p><h5>More ideas</h5><p>Partner A says each side, partner B checks it.</p></details>",
    "post": ""
   },
   {
@@ -27210,7 +27210,7 @@
     }
    ],
    "pre": "&quot;: &quot;volume&quot;, &quot;l&quot;: 2, &quot;w&quot;: 2, &quot;h&quot;: 3}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem we compare 2 cuboids.</p><h4>Teaching point</h4><p>A:"
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 rectangular prisms.</p><h4>Teaching point</h4><p>A:"
   },
   {
    "q": "smd-22dec wedo-2",
@@ -30043,7 +30043,7 @@
      "why": "another tool of this row works the problem; this one cannot show it"
     }
    ],
-   "pre": "[1000]}]\"></div><h5>Teacher words</h5><p>“Check each sentence with the jug.”</p></details>",
+   "pre": "[1000]}]\"></div><h5>Teacher words</h5><p>“Check each sentence with the pitcher.”</p></details>",
    "post": ""
   },
   {
@@ -31936,7 +31936,7 @@
      "why": "opened without steps on this problem"
     }
    ],
-   "pre": "\"></div><h5>Teacher words</h5><p>“Work backwards: undo the last step first.”</p></details>",
+   "pre": "\"></div><h5>Teacher words</h5><p>“Work backward: undo the last step first.”</p></details>",
    "post": ""
   },
   {
@@ -34504,7 +34504,7 @@
       "ticks": 5
      },
      "new": null,
-     "why": "two journeys to compare; the table is in the row"
+     "why": "two trips to compare; the table is in the row"
     }
    ],
    "pre": "acher words</h5><p>“We compare how long each trip takes, not the end times.”</p></details>",
@@ -36066,7 +36066,7 @@
      "why": "the set-up showed another shape than the problem"
     }
    ],
-   "pre": "iv><h5>Teacher words</h5><p>“Split for area. Tick every side for perimeter.”</p></details>",
+   "pre": "iv><h5>Teacher words</h5><p>“Split for area. Check off every side for perimeter.”</p></details>",
    "post": ""
   },
   {
@@ -36133,7 +36133,7 @@
      "why": "the set-up showed another shape than the problem"
     }
    ],
-   "pre": "iv><h5>Teacher words</h5><p>“Split for area. Tick every side for perimeter.”</p></details>",
+   "pre": "iv><h5>Teacher words</h5><p>“Split for area. Check off every side for perimeter.”</p></details>",
    "post": ""
   },
   {
@@ -36310,7 +36310,7 @@
      "why": "the set-up showed another shape than the problem"
     }
    ],
-   "pre": "iv><h5>Teacher words</h5><p>“Split for area. Tick every side for perimeter.”</p></details>",
+   "pre": "iv><h5>Teacher words</h5><p>“Split for area. Check off every side for perimeter.”</p></details>",
    "post": ""
   },
   {
@@ -37348,7 +37348,7 @@
      "why": "count equal sides of 1 shape; nothing to sort"
     }
    ],
-   "pre": "t;]}]\"></div><h5>Teacher words</h5><p>“Ticks show sides of the same length.”</p></details>",
+   "pre": "t;]}]\"></div><h5>Teacher words</h5><p>“Tick marks show sides of the same length.”</p></details>",
    "post": ""
   },
   {
@@ -40263,7 +40263,7 @@
      "why": "another tool of this row works the problem; this one cannot show it"
     }
    ],
-   "pre": ", 4]}]\"></div><h5>Teacher words</h5><p>“Imperial units: pound, ounce, inch.”</p></details>",
+   "pre": ", 4]}]\"></div><h5>Teacher words</h5><p>“Customary units: pound, ounce, inch.”</p></details>",
    "post": ""
   },
   {
@@ -46110,7 +46110,7 @@
      "why": "another tool of this row works the problem; this one cannot show it"
     }
    ],
-   "pre": "eacher words</h5><p>“3 cups of water fill the jug, so the jug holds 3 cups.”</p></details>",
+   "pre": "eacher words</h5><p>“3 cups of water fill the pitcher, so the pitcher holds 3 cups.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -46846,7 +46846,7 @@
      "why": "another tool of this row works the problem; this one cannot show it"
     }
    ],
-   "pre": "]\"></div><h5>Teacher words</h5><p>“Each cup goes in the jug. How many cups?”</p></details>",
+   "pre": "]\"></div><h5>Teacher words</h5><p>“Each cup goes in the pitcher. How many cups?”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -48319,7 +48319,7 @@
       "outline": "hexagon"
      },
      "new": null,
-     "why": "Pattern blocks cannot show this problem; Partition is in the row"
+     "why": "Pattern blocks cannot show this problem; Break apart is in the row"
     }
    ],
    "pre": "“The dashed lines show where the pieces join. 6 triangles make the hexagon.”</p></details>",
@@ -48385,7 +48385,7 @@
       "set": "tangram"
      },
      "new": null,
-     "why": "Pattern blocks cannot show this problem; Partition is in the row"
+     "why": "Pattern blocks cannot show this problem; Break apart is in the row"
     }
    ],
    "pre": ">“The dashed lines show where the pieces join. 2 triangles make the square.”</p></details>",
@@ -49999,7 +49999,7 @@
      "why": "no steps on this problem"
     }
    ],
-   "pre": "words</h5><p>“Forwards is the way each one faces. They face different ways.”</p></details>",
+   "pre": "words</h5><p>“Forward is the way each one faces. They face different ways.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
@@ -50399,7 +50399,7 @@
      "why": "the cube numbers are made up; no cups are counted in the problem"
     }
    ],
-   "pre": "<h5>Teacher words</h5><p>“The jug can hold more. It has a greater capacity.”</p></details>",
+   "pre": "<h5>Teacher words</h5><p>“The pitcher can hold more. It has a greater capacity.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   },
   {
@@ -50471,7 +50471,7 @@
      "why": "another tool of this row works the problem; this one cannot show it"
     }
    ],
-   "pre": "5><p>“Bigger is not more water. The jug is empty. The glass has more water.”</p></details>",
+   "pre": "5><p>“Bigger is not more water. The pitcher is empty. The glass has more water.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -53368,7 +53368,7 @@
       ]
      },
      "new": null,
-     "why": "Pattern blocks cannot show this problem; Partition is in the row"
+     "why": "Pattern blocks cannot show this problem; Break apart is in the row"
     }
    ],
    "pre": "div><h5>Teacher words</h5><p>“4 equal parts. Each part is a fourth.”</p><h5>More ideas</h5><p>Fold a paper circle or square in half, then in half again, to make true quarters to compare.</p></details>",
@@ -53388,7 +53388,7 @@
       ]
      },
      "new": null,
-     "why": "Pattern blocks cannot show this problem; Partition is in the row"
+     "why": "Pattern blocks cannot show this problem; Break apart is in the row"
     },
     {
      "old": {
@@ -54580,7 +54580,7 @@
      "why": "no steps on this problem"
     }
    ],
-   "pre": "]\"></div><h5>Teacher words</h5><p>“A cube is like a dice: all square faces.”</p></details>",
+   "pre": "]\"></div><h5>Teacher words</h5><p>“A cube is like a die: all square faces.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
@@ -56451,7 +56451,7 @@
      "why": "2D shapes cannot show this problem; 3D shapes is in the row"
     }
    ],
-   "pre": "/h5><p>“The same: a curved surface and circle faces. The tin is a cylinder.”</p></details>",
+   "pre": "/h5><p>“The same: a curved surface and circle faces. The can is a cylinder.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q"
   },
   {
@@ -56768,7 +56768,7 @@
      "why": "another tool of this row works the problem; this one cannot show it"
     }
    ],
-   "pre": " &quot;n&quot;: 3}]\"></div><h5>Teacher words</h5><p>“3 stones fill the jug.”</p></details>",
+   "pre": " &quot;n&quot;: 3}]\"></div><h5>Teacher words</h5><p>“3 stones fill the pitcher.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   }
  ],
@@ -56918,7 +56918,7 @@
      "why": "the 3rd container (3 cups) is missing"
     }
    ],
-   "pre": ";: true}]\"></div><h5>Teacher words</h5><p>“The jug has the most cupfuls: 4.”</p></details>",
+   "pre": ";: true}]\"></div><h5>Teacher words</h5><p>“The pitcher has the most cupfuls: 4.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   },
   {
@@ -58087,7 +58087,7 @@
       "big": true
      },
      "new": null,
-     "why": "Pattern blocks cannot show this problem; Partition is in the row"
+     "why": "Pattern blocks cannot show this problem; Break apart is in the row"
     }
    ],
    "pre": "s&quot;]}]\"></div><h5>Teacher words</h5><p>“3 lines make 4 small triangles.”</p></details>",
@@ -61014,7 +61014,7 @@
      "why": "no steps on this problem"
     }
    ],
-   "pre": "<h5>Teacher words</h5><p>“More stones fit in the big jug, so it holds more.”</p></details>",
+   "pre": "<h5>Teacher words</h5><p>“More stones fit in the big pitcher, so it holds more.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
@@ -62660,7 +62660,7 @@
      "why": "2D shapes cannot show this problem; 3D shapes is in the row"
     }
    ],
-   "pre": "ot;]}]\"></div><h5>Teacher words</h5><p>“Rectangle faces, so it is a cuboid.”</p></details>",
+   "pre": "ot;]}]\"></div><h5>Teacher words</h5><p>“Rectangle faces, so it is a rectangular prism.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q"
   },
   {
@@ -62754,7 +62754,7 @@
      "why": "2D shapes cannot show this problem; 3D shapes is in the row"
     }
    ],
-   "pre": ">Teacher words</h5><p>“The tin prints a circle. The box prints a rectangle.”</p></details>",
+   "pre": ">Teacher words</h5><p>“The can prints a circle. The box prints a rectangle.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   },
   {
@@ -62798,7 +62798,7 @@
      "why": "2D shapes cannot show this problem; 3D shapes is in the row"
     }
    ],
-   "pre": "uot;]}]\"></div><h5>Teacher words</h5><p>“The flat top of a tin is a circle.”</p></details>",
+   "pre": "uot;]}]\"></div><h5>Teacher words</h5><p>“The flat top of a can is a circle.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   },
   {
@@ -65087,10 +65087,10 @@
        "faces"
       ]
      },
-     "why": "the answer is the cuboid, the set-up a cube"
+     "why": "the answer is the rectangular prism, the set-up a cube"
     }
    ],
-   "pre": "s</h5><p>“A cuboid is like a box: flat faces, and it is longer than a cube.”</p></details>",
+   "pre": "s</h5><p>“A rectangular prism is like a box: flat faces, and it is longer than a cube.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q"
   },
   {
@@ -65114,7 +65114,7 @@
      "why": "match each thing to its shape; roll and stack do not answer it"
     }
    ],
-   "pre": "r words</h5><p>“A can is a cylinder. A ball is a sphere. A box is a cuboid.”</p></details>",
+   "pre": "r words</h5><p>“A can is a cylinder. A ball is a sphere. A box is a rectangular prism.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;match&quot;, &quot;prompt&quot;: "
   }
  ],
@@ -67508,7 +67508,7 @@
       "type": "venn"
      },
      "new": null,
-     "why": "best shape for the bottom: the cylinder stacks too, so the 2 rules do not pick the cuboid"
+     "why": "best shape for the bottom: the cylinder stacks too, so the 2 rules do not pick the rectangular prism"
     }
    ],
    "pre": "ords</h5><p>“The box has a flat top and a flat bottom, so the tower stands.”</p></details>",

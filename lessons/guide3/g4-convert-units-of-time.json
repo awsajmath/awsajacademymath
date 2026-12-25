@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is the missing number in 1 hour = ___ minutes?",
    "look_for": {
     "right": "5: 60 · 6: 60 · 7: 7",

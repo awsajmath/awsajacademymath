@@ -250,7 +250,7 @@
   ],
   "answer": "83 hundredths = 70 hundredths + 13 hundredths. 0.83 = 7 tenths and 13 hundredths.",
   "pic": {
-   "fp": "8qsz7o",
+   "fp": "zghmic",
    "make": [
     ["Build 0.83: 8 tenths and 3 hundredths.", {"k": "pv", "cols": "O . t h", "cnt": [{"t": 8, "h": 3}]}],
     ["Take 1 tenth away. Now there are 7 tenths.", {"+": 1, "gone": {"t": 1}}],

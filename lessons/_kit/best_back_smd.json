@@ -2307,7 +2307,7 @@
  "g1-count-edges-on-3d-shapes": [
   {
    "q": "smd-back-22dec pre-0",
-   "pre": "\"></div><h5>Teacher words</h5><p>“A face is a flat surface. A cuboid has 6.”</p></details>",
+   "pre": "\"></div><h5>Teacher words</h5><p>“A face is a flat surface. A rectangular prism has 6.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -2369,7 +2369,7 @@
        "Find the faces 2 at a time. {Top and bottom}: 2.",
        "|Front and back|: 2 more.",
        "~Left and right~: 2 more.",
-       "2 + 2 + 2 = [6] faces. // Every face has a partner on the other side. // A cuboid has *6* faces."
+       "2 + 2 + 2 = [6] faces. // Every face has a partner on the other side. // A rectangular prism has *6* faces."
       ],
       "eq": [
        "Faces:",
@@ -2682,7 +2682,7 @@
      "task": {
       "t": "faces",
       "list": [
-       "cuboid blue",
+       "rectangular prism blue",
        "cylinder orange"
       ]
      }
@@ -2727,7 +2727,7 @@
      ],
      "task": {
       "t": "faces",
-      "solid": "cuboid orange"
+      "solid": "rectangular prism orange"
      }
     }
    ]
@@ -2772,7 +2772,7 @@
       "t": "pick",
       "items": [
        "cube orange",
-       "cuboid blue"
+       "rectangular prism blue"
       ],
       "by": "name",
       "want": "cube",
@@ -3030,7 +3030,7 @@
      ],
      "task": {
       "t": "faces",
-      "solid": "cuboid tall blue"
+      "solid": "rectangular prism tall blue"
      }
     }
    ]
@@ -3156,7 +3156,7 @@
      "task": {
       "t": "faces",
       "list": [
-       "cuboid pink",
+       "rectangular prism pink",
        "pyramid blue",
        "cube purple",
        "triprism green"
@@ -3167,7 +3167,7 @@
   },
   {
    "q": "smd-back-22dec youdo-5",
-   "pre": "\"></div><h5>Teacher words</h5><p>“Tin: 2 circle faces. Cone: 1. Ball: none.”</p></details>",
+   "pre": "\"></div><h5>Teacher words</h5><p>“Can: 2 circle faces. Cone: 1. Ball: none.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -4585,7 +4585,7 @@
  "g1-describe-movement": [
   {
    "q": "smd-back-22dec exit-1",
-   "pre": " [1]}]\"></div><h5>Teacher words</h5><p>“It faces down, so forwards is down.”</p></details>",
+   "pre": " [1]}]\"></div><h5>Teacher words</h5><p>“It faces down, so forward is down.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -4752,7 +4752,7 @@
   },
   {
    "q": "smd-back-22dec wedo-2",
-   "pre": "Teacher words</h5><p>“Forwards is the way it faces. Here it is down. False.”</p></details>",
+   "pre": "Teacher words</h5><p>“Forward is the way it faces. Here it is down. False.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -4769,7 +4769,7 @@
       "F1"
      ],
      "ask": "dir",
-     "also": "*False*: forwards is not always up."
+     "also": "*False*: forward is not always up."
     },
     {
      "k": "sorter",
@@ -4779,7 +4779,7 @@
       "→"
      ],
      "groups": [
-      "forwards is up",
+      "forward is up",
       "not up"
      ],
      "answers": [
@@ -4793,27 +4793,27 @@
        [
         "word ↑",
         0,
-        "It faces up. Forwards is up"
+        "It faces up. Forward is up"
        ],
        [
         "word ↓",
         1,
-        "Our counter faces down. Forwards is down"
+        "Our counter faces down. Forward is down"
        ],
        [
         "word →",
         1,
-        "It faces right. Forwards is right"
+        "It faces right. Forward is right"
        ]
       ],
       "boxes": [
-       "forwards is up",
+       "forward is up",
        "not up"
       ],
-      "ask": "Forwards is [the way it faces]. Look at 3 counters.",
-      "fin": "Forwards is not always up: [False].",
-      "why": "Forwards is the way it faces.",
-      "echo": "Down is <b>forwards</b> here. It is <b>false</b>.",
+      "ask": "Forward is [the way it faces]. Look at 3 counters.",
+      "fin": "Forward is not always up: [False].",
+      "why": "Forward is the way it faces.",
+      "echo": "Down is <b>forward</b> here. It is <b>false</b>.",
       "eq": [
        "Always up?",
        "False"
@@ -4922,7 +4922,7 @@
   },
   {
    "q": "smd-back-22dec youdo-4",
-   "pre": "r words</h5><p>“Backwards is the other way from the arrow: 2 squares right.”</p></details>",
+   "pre": "r words</h5><p>“Backward is the other way from the arrow: 2 squares right.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -4944,7 +4944,7 @@
   },
   {
    "q": "smd-back-22dec youdo-6",
-   "pre": "cher words</h5><p>“It faces up, so 2 forwards is also 2 up. Both are right.”</p></details>",
+   "pre": "cher words</h5><p>“It faces up, so 2 forward is also 2 up. Both are right.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -4961,7 +4961,7 @@
       "F2"
      ],
      "ask": "dir",
-     "also": "*Both* are right: 2 squares up is 2 squares forwards here."
+     "also": "*Both* are right: 2 squares up is 2 squares forward here."
     }
    ]
   },
@@ -5313,7 +5313,7 @@
   },
   {
    "q": "smd-back-22dec exit-1",
-   "pre": "uot;}]\"></div><h5>Teacher words</h5><p>“1 forwards, turn right, 3 forwards.”</p></details>",
+   "pre": "uot;}]\"></div><h5>Teacher words</h5><p>“1 forward, turn right, 3 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -5351,7 +5351,7 @@
      ],
      "data": [
       [
-       "1 square forwards",
+       "1 square forward",
        "up"
       ],
       [
@@ -5359,7 +5359,7 @@
        "right"
       ],
       [
-       "3 squares forwards",
+       "3 squares forward",
        "right"
       ]
      ],
@@ -5373,7 +5373,7 @@
       "rows": [
        [
         "1",
-        "1 square forwards@1",
+        "1 square forward@1",
         "up@1"
        ],
        [
@@ -5383,7 +5383,7 @@
        ],
        [
         "3",
-        "3 squares forwards@3",
+        "3 squares forward@3",
         "right@3"
        ]
       ],
@@ -5396,9 +5396,9 @@
       ],
       "say": [
        "Start: it faces {up}. Write 1 step in each row.",
-       "Step 1: move |1 square| forwards. It still faces up, so it goes up.",
+       "Step 1: move |1 square| forward. It still faces up, so it goes up.",
        "Step 2: ~turn right~. A turn does not move it. Now it faces right.",
-       "Step 3: move |3 squares| forwards. It still faces right, so it goes right.",
+       "Step 3: move |3 squares| forward. It still faces right, so it goes right.",
        "The route is [1 square, turn right, 3 squares]. // The turn changes the way it faces. // Move, *turn*, move."
       ],
       "eq": [
@@ -5411,7 +5411,7 @@
   },
   {
    "q": "smd-back-22dec ido-0",
-   "pre": "h5>Teacher words</h5><p>“First 2 forwards. Then turn left. Then 3 forwards.”</p></details>",
+   "pre": "h5>Teacher words</h5><p>“First 2 forward. Then turn left. Then 3 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -5449,7 +5449,7 @@
      ],
      "data": [
       [
-       "2 squares forwards",
+       "2 squares forward",
        "right"
       ],
       [
@@ -5457,7 +5457,7 @@
        "up"
       ],
       [
-       "3 squares forwards",
+       "3 squares forward",
        "up"
       ]
      ],
@@ -5471,7 +5471,7 @@
       "rows": [
        [
         "1",
-        "2 squares forwards@1",
+        "2 squares forward@1",
         "right@1"
        ],
        [
@@ -5481,7 +5481,7 @@
        ],
        [
         "3",
-        "3 squares forwards@3",
+        "3 squares forward@3",
         "up@3"
        ]
       ],
@@ -5494,9 +5494,9 @@
       ],
       "say": [
        "Start: it faces {right}. Write 1 step in each row.",
-       "Step 1: move |2 squares| forwards. It still faces right, so it goes right.",
+       "Step 1: move |2 squares| forward. It still faces right, so it goes right.",
        "Step 2: ~turn left~. A turn does not move it. Now it faces up.",
-       "Step 3: move |3 squares| forwards. It still faces up, so it goes up.",
+       "Step 3: move |3 squares| forward. It still faces up, so it goes up.",
        "The route is [2 squares, turn left, 3 squares]. // The turn changes the way it faces. // Move, *turn*, move."
       ],
       "eq": [
@@ -5542,7 +5542,7 @@
      ],
      "data": [
       [
-       "1 square forwards",
+       "1 square forward",
        "right"
       ],
       [
@@ -5550,7 +5550,7 @@
        "up"
       ],
       [
-       "2 squares forwards",
+       "2 squares forward",
        "up"
       ]
      ],
@@ -5564,7 +5564,7 @@
       "rows": [
        [
         "1",
-        "1 square forwards@1",
+        "1 square forward@1",
         "right@1"
        ],
        [
@@ -5574,7 +5574,7 @@
        ],
        [
         "3",
-        "2 squares forwards@3",
+        "2 squares forward@3",
         "up@3"
        ]
       ],
@@ -5587,9 +5587,9 @@
       ],
       "say": [
        "Start: it faces {right}. Write 1 step in each row.",
-       "Step 1: move |1 square| forwards. It still faces right, so it goes right.",
+       "Step 1: move |1 square| forward. It still faces right, so it goes right.",
        "Step 2: ~turn left~. A turn does not move it. Now it faces up.",
-       "Step 3: move |2 squares| forwards. It still faces up, so it goes up.",
+       "Step 3: move |2 squares| forward. It still faces up, so it goes up.",
        "Draw it: [right 1 square, then up 2 squares]. // The turn changes the way it faces. // Move, *turn*, move."
       ],
       "eq": [
@@ -5638,7 +5638,7 @@
   },
   {
    "q": "smd-back-22dec wedo-2",
-   "pre": "5>Teacher words</h5><p>“First 2 forwards. Then turn right. Then 3 forwards.”</p></details>",
+   "pre": "5>Teacher words</h5><p>“First 2 forward. Then turn right. Then 3 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -5676,7 +5676,7 @@
      ],
      "data": [
       [
-       "2 squares forwards",
+       "2 squares forward",
        "up"
       ],
       [
@@ -5684,7 +5684,7 @@
        "right"
       ],
       [
-       "3 squares forwards",
+       "3 squares forward",
        "right"
       ]
      ],
@@ -5698,7 +5698,7 @@
       "rows": [
        [
         "1",
-        "2 squares forwards@1",
+        "2 squares forward@1",
         "up@1"
        ],
        [
@@ -5708,7 +5708,7 @@
        ],
        [
         "3",
-        "3 squares forwards@3",
+        "3 squares forward@3",
         "right@3"
        ]
       ],
@@ -5721,9 +5721,9 @@
       ],
       "say": [
        "Start: it faces {up}. Write 1 step in each row.",
-       "Step 1: move |2 squares| forwards. It still faces up, so it goes up.",
+       "Step 1: move |2 squares| forward. It still faces up, so it goes up.",
        "Step 2: ~turn right~. A turn does not move it. Now it faces right.",
-       "Step 3: move |3 squares| forwards. It still faces right, so it goes right.",
+       "Step 3: move |3 squares| forward. It still faces right, so it goes right.",
        "The route is [2 squares, turn right, 3 squares]. // The turn changes the way it faces. // Move, *turn*, move."
       ],
       "eq": [
@@ -5736,7 +5736,7 @@
   },
   {
    "q": "smd-back-22dec youdo-0",
-   "pre": "quot;clockwise&quot;}]\"></div><h5>Teacher words</h5><p>“3 squares forwards.”</p></details>",
+   "pre": "quot;clockwise&quot;}]\"></div><h5>Teacher words</h5><p>“3 squares forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -5758,7 +5758,7 @@
   },
   {
    "q": "smd-back-22dec youdo-3",
-   "pre": "uot;}]\"></div><h5>Teacher words</h5><p>“1 forwards, turn right, 2 forwards.”</p></details>",
+   "pre": "uot;}]\"></div><h5>Teacher words</h5><p>“1 forward, turn right, 2 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -5796,7 +5796,7 @@
      ],
      "data": [
       [
-       "1 square forwards",
+       "1 square forward",
        "up"
       ],
       [
@@ -5804,7 +5804,7 @@
        "right"
       ],
       [
-       "2 squares forwards",
+       "2 squares forward",
        "right"
       ]
      ],
@@ -5818,7 +5818,7 @@
       "rows": [
        [
         "1",
-        "1 square forwards@1",
+        "1 square forward@1",
         "up@1"
        ],
        [
@@ -5828,7 +5828,7 @@
        ],
        [
         "3",
-        "2 squares forwards@3",
+        "2 squares forward@3",
         "right@3"
        ]
       ],
@@ -5841,9 +5841,9 @@
       ],
       "say": [
        "Start: it faces {up}. Write 1 step in each row.",
-       "Step 1: move |1 square| forwards. It still faces up, so it goes up.",
+       "Step 1: move |1 square| forward. It still faces up, so it goes up.",
        "Step 2: ~turn right~. A turn does not move it. Now it faces right.",
-       "Step 3: move |2 squares| forwards. It still faces right, so it goes right.",
+       "Step 3: move |2 squares| forward. It still faces right, so it goes right.",
        "The route is [1 square, turn right, 2 squares]. // The turn changes the way it faces. // Move, *turn*, move."
       ],
       "eq": [
@@ -5894,7 +5894,7 @@
      ],
      "data": [
       [
-       "2 squares forwards",
+       "2 squares forward",
        "up"
       ],
       [
@@ -5902,7 +5902,7 @@
        "right"
       ],
       [
-       "3 squares forwards",
+       "3 squares forward",
        "right"
       ]
      ],
@@ -5916,7 +5916,7 @@
       "rows": [
        [
         "1",
-        "2 squares forwards@1",
+        "2 squares forward@1",
         "up@1"
        ],
        [
@@ -5926,7 +5926,7 @@
        ],
        [
         "3",
-        "3 squares forwards@3",
+        "3 squares forward@3",
         "right@3"
        ]
       ],
@@ -5939,9 +5939,9 @@
       ],
       "say": [
        "Start: it faces {up}. Write 1 step in each row.",
-       "Step 1: move |2 squares| forwards. It still faces up, so it goes up.",
+       "Step 1: move |2 squares| forward. It still faces up, so it goes up.",
        "Step 2: ~turn right~. A turn does not move it. Now it faces right.",
-       "Step 3: move |3 squares| forwards. It still faces right, so it goes right.",
+       "Step 3: move |3 squares| forward. It still faces right, so it goes right.",
        "Draw it: [up 2 squares, then right 3 squares] to the star. // The turn changes the way it faces. // Move, *turn*, move."
       ],
       "eq": [
@@ -5968,7 +5968,7 @@
   },
   {
    "q": "smd-back-22dec youdo-6",
-   "pre": "quot;}]\"></div><h5>Teacher words</h5><p>“2 forwards, turn left, 2 forwards.”</p></details>",
+   "pre": "quot;}]\"></div><h5>Teacher words</h5><p>“2 forward, turn left, 2 forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -6006,7 +6006,7 @@
      ],
      "data": [
       [
-       "2 squares forwards",
+       "2 squares forward",
        "right"
       ],
       [
@@ -6014,7 +6014,7 @@
        "up"
       ],
       [
-       "2 squares forwards",
+       "2 squares forward",
        "up"
       ]
      ],
@@ -6028,7 +6028,7 @@
       "rows": [
        [
         "1",
-        "2 squares forwards@1",
+        "2 squares forward@1",
         "right@1"
        ],
        [
@@ -6038,7 +6038,7 @@
        ],
        [
         "3",
-        "2 squares forwards@3",
+        "2 squares forward@3",
         "up@3"
        ]
       ],
@@ -6051,9 +6051,9 @@
       ],
       "say": [
        "Start: it faces {right}. Write 1 step in each row.",
-       "Step 1: move |2 squares| forwards. It still faces right, so it goes right.",
+       "Step 1: move |2 squares| forward. It still faces right, so it goes right.",
        "Step 2: ~turn left~. A turn does not move it. Now it faces up.",
-       "Step 3: move |2 squares| forwards. It still faces up, so it goes up.",
+       "Step 3: move |2 squares| forward. It still faces up, so it goes up.",
        "The route is [2 squares, turn left, 2 squares]. // The turn changes the way it faces. // Move, *turn*, move."
       ],
       "eq": [
@@ -6111,7 +6111,7 @@
        "up"
       ],
       [
-       "2 squares forwards",
+       "2 squares forward",
        "up"
       ],
       [
@@ -6119,7 +6119,7 @@
        "right"
       ],
       [
-       "2 squares forwards",
+       "2 squares forward",
        "right"
       ]
      ],
@@ -6138,7 +6138,7 @@
        ],
        [
         "2",
-        "2 squares forwards@2",
+        "2 squares forward@2",
         "up@2"
        ],
        [
@@ -6148,7 +6148,7 @@
        ],
        [
         "4",
-        "2 squares forwards@4",
+        "2 squares forward@4",
         "right@4"
        ]
       ],
@@ -6163,9 +6163,9 @@
       "say": [
        "Start: it faces {right}. Write 1 step in each row.",
        "Step 1: |turn left|. A turn does not move it. Now it faces up.",
-       "Step 2: move ~2 squares~ forwards. It still faces up, so it goes up.",
+       "Step 2: move ~2 squares~ forward. It still faces up, so it goes up.",
        "Step 3: |turn right|. A turn does not move it. Now it faces right.",
-       "Step 4: move ~2 squares~ forwards. It still faces right, so it goes right.",
+       "Step 4: move ~2 squares~ forward. It still faces right, so it goes right.",
        "It goes up 2, then right 2. That is the house: [Yes]. // The turn changes the way it faces. // Up 2, right 2: *yes*."
       ],
       "eq": [
@@ -6277,7 +6277,7 @@
   },
   {
    "q": "smd-back-22dec wedo-0",
-   "pre": ";}]\"></div><h5>Teacher words</h5><p>“It faces up and moves down: backwards.”</p></details>",
+   "pre": ";}]\"></div><h5>Teacher words</h5><p>“It faces up and moves down: backward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -6295,9 +6295,9 @@
      ],
      "ask": "dir",
      "thing": "token",
-     "also": "That is *backwards*.",
+     "also": "That is *backward*.",
      "lb": "It moves:",
-     "v": "backwards"
+     "v": "backward"
     },
     {
      "k": "datatable",
@@ -6342,11 +6342,11 @@
        "Compare 2 ways: the way the token faces and the way it moves.",
        "The token faces |up|.",
        "It moves ~down~.",
-       "Not the same way: it moves [backwards]. // Forwards is the way it faces. // It faces up and goes down: *backwards*."
+       "Not the same way: it moves [backward]. // Forward is the way it faces. // It faces up and goes down: *backward*."
       ],
       "eq": [
        "It moves",
-       "backwards"
+       "backward"
       ]
      }
     }
@@ -6354,7 +6354,7 @@
   },
   {
    "q": "smd-back-22dec youdo-2",
-   "pre": "\"></div><h5>Teacher words</h5><p>“It faces left and moves right: backwards.”</p></details>",
+   "pre": "\"></div><h5>Teacher words</h5><p>“It faces left and moves right: backward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -6372,9 +6372,9 @@
      ],
      "ask": "dir",
      "thing": "token",
-     "also": "That is *backwards*.",
+     "also": "That is *backward*.",
      "lb": "It moves:",
-     "v": "backwards"
+     "v": "backward"
     },
     {
      "k": "datatable",
@@ -6419,11 +6419,11 @@
        "Compare 2 ways: the way the token faces and the way it moves.",
        "The token faces |left|.",
        "It moves ~right~.",
-       "Not the same way: it moves [backwards]. // Forwards is the way it faces. // It faces left and goes right: *backwards*."
+       "Not the same way: it moves [backward]. // Forward is the way it faces. // It faces left and goes right: *backward*."
       ],
       "eq": [
        "It moves",
-       "backwards"
+       "backward"
       ]
      }
     }
@@ -7063,7 +7063,7 @@
        "it has this",
        "missing"
       ],
-      "ask": "Check each part. Does the pictogram [have it]?",
+      "ask": "Check each part. Does the picture graph [have it]?",
       "fin": "Circle [a key].",
       "why": "A key says how many 1 symbol shows.",
       "echo": "A <b>key</b> is missing.",
@@ -10859,7 +10859,7 @@
        [
         "1 L",
         "jug",
-        "a measuring jug"
+        "a measuring pitcher"
        ]
       ],
       "th": [
@@ -10874,14 +10874,14 @@
         "p": "bottle",
         "n": "a big bottle",
         "i": 1,
-        "why": "A big bottle fills the jug 1 time.",
+        "why": "A big bottle fills the pitcher 1 time.",
         "v": "1 liter"
        },
        {
         "p": "bath",
         "n": "a bath",
         "i": 1,
-        "why": "A bath needs many jugs of water.",
+        "why": "A bath needs many pitchers of water.",
         "v": "too big"
        }
       ],
@@ -13099,7 +13099,7 @@
       "t": "pick",
       "items": [
        "cube yellow",
-       "cuboid tall pink",
+       "rectangular prism tall pink",
        "triangle pink",
        "pyramid pink"
       ],
@@ -13118,7 +13118,7 @@
       "t": "pick",
       "items": [
        "cube yellow",
-       "cuboid tall pink",
+       "rectangular prism tall pink",
        "triangle pink",
        "pyramid pink"
       ],
@@ -13173,7 +13173,7 @@
   },
   {
    "q": "smd-back-22dec youdo-2",
-   "pre": "/div><h5>Teacher words</h5><p>“A cube has square faces. A cuboid is longer.”</p></details>",
+   "pre": "/div><h5>Teacher words</h5><p>“A cube has square faces. A rectangular prism is longer.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;match&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -13191,10 +13191,10 @@
       "left": [
        "cube yellow",
        "pyramid pink",
-       "cuboid green"
+       "rectangular prism green"
       ],
       "right": [
-       "cuboid",
+       "rectangular prism",
        "cube",
        "pyramid"
       ],
@@ -13266,7 +13266,7 @@
        "rectangle green",
        "sphere blue",
        "triangle down yellow",
-       "cuboid purple",
+       "rectangular prism purple",
        "hexagon pink"
       ],
       "by": "dim",
@@ -15345,7 +15345,7 @@
        "sphere green",
        "triprism purple",
        "tripyramid yellow",
-       "cuboid pink"
+       "rectangular prism pink"
       ],
       "by": "tri",
       "boxes": [
@@ -15373,7 +15373,7 @@
        "sphere green",
        "triprism purple",
        "tripyramid yellow",
-       "cuboid pink"
+       "rectangular prism pink"
       ],
       "by": "surface",
       "boxes": [
@@ -15404,7 +15404,7 @@
       "t": "twin",
       "items": [
        "cube yellow",
-       "cuboid blue"
+       "rectangular prism blue"
       ]
      }
     }
@@ -15482,7 +15482,7 @@
       "A cube",
       "B cylinder",
       "C sphere",
-      "D cuboid",
+      "D rectangular prism",
       "E cone"
      ],
      "data": [
@@ -15522,7 +15522,7 @@
         "yes@1"
        ],
        [
-        "D cuboid",
+        "D rectangular prism",
         "no@1"
        ],
        [
@@ -15564,7 +15564,7 @@
       "B sphere",
       "C pyramid",
       "D cylinder",
-      "E cuboid",
+      "E rectangular prism",
       "F cone"
      ],
      "data": [
@@ -15622,7 +15622,7 @@
         "yes@1"
        ],
        [
-        "E cuboid",
+        "E rectangular prism",
         "no@1",
         "no@1"
        ],
@@ -15660,7 +15660,7 @@
      "cats": [
       "A cube",
       "B pyramid",
-      "C cuboid",
+      "C rectangular prism",
       "D tri. pyramid",
       "E prism"
      ],
@@ -15699,7 +15699,7 @@
         ]
        ],
        [
-        "C cuboid",
+        "C rectangular prism",
         [
          [
           6,
@@ -15778,7 +15778,7 @@
        "only flat faces"
       ],
       "yes": "A cone bends round",
-      "fin": "Tick this one",
+      "fin": "Check this one",
       "wh": "The side of a cone is curved.",
       "echo": "The <b>cone</b> can go in the group.",
       "eq": "Goes in the group:",
@@ -15885,7 +15885,7 @@
       "cylinder",
       "cube",
       "pyramid",
-      "cuboid"
+      "rectangular prism"
      ],
      "data": [
       [
@@ -15938,7 +15938,7 @@
         "no@1"
        ],
        [
-        "cuboid",
+        "rectangular prism",
         "does not roll",
         "no@1"
        ]
@@ -15951,7 +15951,7 @@
       ],
       "say": [
        "A shape rolls when it has a {curved surface}. Check Khawla's groups.",
-       "The sphere and cylinder are |curved|. The pyramid and cuboid are |flat|. Those are right.",
+       "The sphere and cylinder are |curved|. The pyramid and rectangular prism are |flat|. Those are right.",
        "The cube has ~only flat faces~, but it is with \"rolls\".",
        "[No]. The [cube] is in the wrong group. // A cube has 6 flat faces, so it does not roll. // The *cube* does not roll."
       ],
@@ -21130,9 +21130,9 @@
       ],
       "say": [
        "Make {fives} and make {tens} from each number.",
-       "35 is 7 fives. It is 3 tens and 5 left. Tick |5s only|.",
-       "80 is 16 fives and 8 tens. Tick ~both~.",
-       "65 is 13 fives. It is 6 tens and 5 left. Tick [5s only]. // 35 and 65 have 5 left. 80 has 0 left. // Ends in 0: *both*. Ends in 5: *5s only*."
+       "35 is 7 fives. It is 3 tens and 5 left. Check |5s only|.",
+       "80 is 16 fives and 8 tens. Check ~both~.",
+       "65 is 13 fives. It is 6 tens and 5 left. Check [5s only]. // 35 and 65 have 5 left. 80 has 0 left. // Ends in 0: *both*. Ends in 5: *5s only*."
       ],
       "eq": [
        "35, 80, 65:",
@@ -21905,7 +21905,7 @@
   {
    "q": "smd-back-22dec wedo-0",
    "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 700, &quot;max&quot;: 1000, &quot;step&quot;: 100, &quot;unit&quot;: &quot;ml&quot;}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem we pour 2 jugs together.</p><h4>Teaching point</h4><p>Each mark is 50 mL. 450 + 250 = 700 mL.</p><h4>How to do it</h4><ol><li>Read A: 450 mL.</li><li>Read B: 250 m",
+   "post": "<h4>Introduce</h4><p>In this problem we pour 2 pitchers together.</p><h4>Teaching point</h4><p>Each mark is 50 mL. 450 + 250 = 700 mL.</p><h4>How to do it</h4><ol><li>Read A: 450 mL.</li><li>Read B: 250 m",
    "add": [
     {
      "k": "partwhole",
@@ -21922,8 +21922,8 @@
       "mL"
      ],
      "rows": [
-      "jug A",
-      "jug B",
+      "pitcher A",
+      "pitcher B",
       "in all"
      ],
      "data": [
@@ -21937,20 +21937,20 @@
        "?"
       ]
      ],
-     "corner": "Jug",
+     "corner": "Pitcher",
      "work": {
       "do": "table",
       "head": [
-       "Jug",
+       "Pitcher",
        "mL"
       ],
       "rows": [
        [
-        "jug A",
+        "pitcher A",
         "450 mL"
        ],
        [
-        "jug B",
+        "pitcher B",
         "250 mL"
        ],
        [
@@ -21964,8 +21964,8 @@
        2
       ],
       "say": [
-       "Jug A has {450 mL}.",
-       "Jug B has |250 mL|. Pour A into B, so add.",
+       "Pitcher A has {450 mL}.",
+       "Pitcher B has |250 mL|. Pour A into B, so add.",
        "450 + 250 = 700. There are [700 mL] in all. // Pouring together means add. // The total is *700 mL*."
       ],
       "eq": [
@@ -23460,7 +23460,7 @@
   {
    "q": "smd-back-22dec pre-2",
    "pre": "0, &quot;max&quot;: 500, &quot;step&quot;: 100, &quot;unit&quot;: &quot;ml&quot;}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem we read a jug.</p><h4>Teaching point</h4><p>Each long",
+   "post": "<h4>Introduce</h4><p>In this problem we read a pitcher.</p><h4>Teaching point</h4><p>Each long",
    "add": [
     {
      "k": "datatable",
@@ -23512,10 +23512,10 @@
       "say": [
        "Each long mark is {100 mL} more.",
        "The water is at the 3rd long mark. Count in 100s: |100, 200|.",
-       "100, 200, 300. The water is at [300 mL]. // Each long mark adds 100 mL. // The jug has *300 mL*."
+       "100, 200, 300. The water is at [300 mL]. // Each long mark adds 100 mL. // The pitcher has *300 mL*."
       ],
       "eq": [
-       "The jug:",
+       "The pitcher:",
        "300 mL"
       ]
      }
@@ -23548,11 +23548,11 @@
        "?"
       ]
      ],
-     "corner": "On the jug",
+     "corner": "On the pitcher",
      "work": {
       "do": "table",
       "head": [
-       "On the jug",
+       "On the pitcher",
        "mL"
       ],
       "rows": [
@@ -23577,10 +23577,10 @@
       "say": [
        "The water is above {200 mL}.",
        "It is halfway to 300 mL. A space is 100 mL. Half is |50 mL|.",
-       "200 + 50 = 250. The water is at [250 mL]. // Halfway from 200 to 300 is 50 more. // The jug has *250 mL*."
+       "200 + 50 = 250. The water is at [250 mL]. // Halfway from 200 to 300 is 50 more. // The pitcher has *250 mL*."
       ],
       "eq": [
-       "The jug:",
+       "The pitcher:",
        "250 mL"
       ]
      }
@@ -23590,7 +23590,7 @@
   {
    "q": "smd-back-22dec youdo-0",
    "pre": "0, &quot;max&quot;: 500, &quot;step&quot;: 100, &quot;unit&quot;: &quot;ml&quot;}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem we read a jug.</p><h4>Teaching point</h4><p>The water",
+   "post": "<h4>Introduce</h4><p>In this problem we read a pitcher.</p><h4>Teaching point</h4><p>The water",
    "add": [
     {
      "k": "datatable",
@@ -23650,10 +23650,10 @@
       "say": [
        "Each long mark is {100 mL} more.",
        "The water is at the 4th long mark. Count in 100s: |100, 200, 300|.",
-       "100, 200, 300, 400. The water is at [400 mL]. // Each long mark adds 100 mL. // The jug has *400 mL*."
+       "100, 200, 300, 400. The water is at [400 mL]. // Each long mark adds 100 mL. // The pitcher has *400 mL*."
       ],
       "eq": [
-       "The jug:",
+       "The pitcher:",
        "400 mL"
       ]
      }
@@ -29129,7 +29129,7 @@
      ],
      "task": {
       "t": "faces",
-      "solid": "cuboid blue",
+      "solid": "rectangular prism blue",
       "name": 1
      }
     }
@@ -29378,7 +29378,7 @@
      ],
      "task": {
       "t": "straws",
-      "solid": "cuboid blue"
+      "solid": "rectangular prism blue"
      }
     }
    ]
@@ -36381,7 +36381,7 @@
      ],
      "task": {
       "t": "faces",
-      "solid": "cuboid blue",
+      "solid": "rectangular prism blue",
       "ev": 1
      }
     }
@@ -36445,7 +36445,7 @@
      ],
      "task": {
       "t": "faces",
-      "solid": "cuboid orange"
+      "solid": "rectangular prism orange"
      }
     }
    ]
@@ -36763,7 +36763,7 @@
      "task": {
       "t": "faces",
       "list": [
-       "cuboid blue",
+       "rectangular prism blue",
        "pyramid green"
       ],
       "evs": 1
@@ -36791,7 +36791,7 @@
        "cone orange",
        "pyramid green",
        "sphere purple",
-       "cuboid yellow"
+       "rectangular prism yellow"
       ],
       "by": "surface",
       "want": "only flat"
@@ -54740,7 +54740,7 @@
        [
         "the angles",
         "1 is a right angle@2",
-        "right-angled@2"
+        "right@2"
        ]
       ],
       "hl": [
@@ -54751,11 +54751,11 @@
       "say": [
        "A triangle can have {2 names}: one for its sides and one for its angles.",
        "2 sides are |equal|: isosceles.",
-       "1 angle is a ~square corner~. The triangle is [right-angled] and [isosceles]. // One name tells the angles. One name tells the sides. // *Right-angled* and *isosceles*."
+       "1 angle is a ~square corner~. The triangle is [right] and [isosceles]. // One name tells the angles. One name tells the sides. // *Right* and *isosceles*."
       ],
       "eq": [
        "The 2 names:",
-       "right-angled, isosceles"
+       "right, isosceles"
       ]
      }
     }
@@ -55080,7 +55080,7 @@
   },
   {
    "q": "smd-back-22dec youdo-3",
-   "pre": "ot;size&quot;: 6, &quot;shapes&quot;: [[[0, 0], [4, 0], [2, 3]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Visual</h5><ol><li>Trace it. Tick the straight sides: only 2.</li><li>A triangle needs 3 straight sides.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Teacher words</h5><p>“Triangle sides are straight.”</p></details>",
+   "pre": "ot;size&quot;: 6, &quot;shapes&quot;: [[[0, 0], [4, 0], [2, 3]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Visual</h5><ol><li>Trace it. Check off the straight sides: only 2.</li><li>A triangle needs 3 straight sides.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Teacher words</h5><p>“Triangle sides are straight.”</p></details>",
    "post": "",
    "add": [
     {
@@ -55370,7 +55370,7 @@
   },
   {
    "q": "smd-back-22dec exit-1",
-   "pre": "uot;size&quot;: 6, &quot;shapes&quot;: [[[0, 0], [4, 0], [2, 3]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw it. Tick the straight sides: only 2.</li><li>A triangle needs 3 straight sides.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Teacher words</h5><p>“Triangle sides are straight.”</p></details>",
+   "pre": "uot;size&quot;: 6, &quot;shapes&quot;: [[[0, 0], [4, 0], [2, 3]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw it. Check off the straight sides: only 2.</li><li>A triangle needs 3 straight sides.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Teacher words</h5><p>“Triangle sides are straight.”</p></details>",
    "post": "",
    "add": [
     {
@@ -56661,7 +56661,7 @@
      ],
      "task": {
       "t": "faces",
-      "solid": "cuboid blue",
+      "solid": "rectangular prism blue",
       "ev": 1
      }
     }
@@ -56854,7 +56854,7 @@
      ],
      "task": {
       "t": "faces",
-      "solid": "cuboid blue",
+      "solid": "rectangular prism blue",
       "name": 1
      }
     }
@@ -57311,7 +57311,7 @@
      ],
      "task": {
       "t": "faces",
-      "solid": "cuboid blue",
+      "solid": "rectangular prism blue",
       "ev": 1
      }
     }
@@ -59984,7 +59984,7 @@
   {
    "q": "smd-back-22dec youdo-5",
    "pre": "tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 12, &quot;b&quot;: 8}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem we compare 2 cuboids.</p><h4>Teaching point</h4><p>A:",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 rectangular prisms.</p><h4>Teaching point</h4><p>A:",
    "add": [
     {
      "k": "volume",
@@ -60528,7 +60528,7 @@
         "know": 3,
         "tail": [
          "We count ",
-         "backwards"
+         "backward"
         ]
        }
       ]
@@ -63402,7 +63402,7 @@
   },
   {
    "q": "smd-back-22dec youdo-4",
-   "pre": "[1000]}]\"></div><h5>Teacher words</h5><p>“Check each sentence with the jug.”</p></details>",
+   "pre": "[1000]}]\"></div><h5>Teacher words</h5><p>“Check each sentence with the pitcher.”</p></details>",
    "post": "",
    "add": [
     {
@@ -63604,7 +63604,7 @@
     {
      "k": "barchart",
      "cats": [
-      "jug"
+      "pitcher"
      ],
      "vals": [
       1000
@@ -63634,7 +63634,7 @@
       ],
       "max": 1000,
       "say": [
-       "The bar is the jug. It goes up to {1,000 mL} when full.",
+       "The bar is the pitcher. It goes up to {1,000 mL} when full.",
        "The water goes up to |600 mL|. This is the volume.",
        "There is space for ~400 mL~ more. Volume [600 mL]. Capacity [1,000 mL]. // Volume is the water now. Capacity is all it can hold. // Volume *600* mL, capacity *1,000* mL."
       ],
@@ -63801,16 +63801,16 @@
       "th": [
        {
         "p": "jug",
-        "n": "a jug",
+        "n": "a pitcher",
         "i": 0,
-        "why": "4 cups fill 1 jug: 250 × 4.",
+        "why": "4 cups fill 1 pitcher: 250 × 4.",
         "v": "1,000 cm³"
        },
        {
         "p": "bucket",
         "n": "a bucket",
         "i": 0,
-        "why": "3 jugs fill 1 bucket: 1,000 × 3.",
+        "why": "3 pitchers fill 1 bucket: 1,000 × 3.",
         "v": "3,000 cm³"
        }
       ],
@@ -63821,7 +63821,7 @@
       "show": "about 3,000 cm³",
       "cap": 1,
       "s1": "We know: 1 cup holds about [y:250 cm³].",
-      "w": "First find the jug. Then find the bucket.",
+      "w": "First find the pitcher. Then find the bucket.",
       "echo": "About *3,000 cm³*."
      }
     }
@@ -64800,9 +64800,9 @@
       ],
       "max": 22,
       "say": [
-       "Think of a tall building. The car park is on floor −3. The blue line is {floor 0}.",
+       "Think of a tall building. The parking lot is on floor −3. The blue line is {floor 0}.",
        "From floor −3 up to floor 0: |3| floors.",
-       "From floor 0 up to floor 18: ~18~ floors. 3 + 18 = [21]. It is [21 floors] up. // The car park is below floor 0, so add the 2 parts. // *21* floors up."
+       "From floor 0 up to floor 18: ~18~ floors. 3 + 18 = [21]. It is [21 floors] up. // The parking lot is below floor 0, so add the 2 parts. // *21* floors up."
       ],
       "eq": [
        "Floors up:",
@@ -75295,7 +75295,7 @@
  "g5-add-and-subtract-simple-fractions": [
   {
    "q": "smd-back-22dec warm-2",
-   "pre": "}]\"></div><h5>Teacher words</h5><p>“Along the corridor, then up the stairs.”</p></details>",
+   "pre": "}]\"></div><h5>Teacher words</h5><p>“Along the hallway, then up the stairs.”</p></details>",
    "post": "",
    "add": [
     {
@@ -76687,7 +76687,7 @@
   },
   {
    "q": "smd-back-22dec pre-2",
-   "pre": "t;]}]\"></div><h5>Teacher words</h5><p>“Ticks show sides of the same length.”</p></details>",
+   "pre": "t;]}]\"></div><h5>Teacher words</h5><p>“Tick marks show sides of the same length.”</p></details>",
    "post": "",
    "add": [
     {
@@ -76864,7 +76864,7 @@
  "g5-compare-and-order-denominator": [
   {
    "q": "smd-back-22dec warm-2",
-   "pre": "}]\"></div><h5>Teacher words</h5><p>“Along the corridor, then up the stairs.”</p></details>",
+   "pre": "}]\"></div><h5>Teacher words</h5><p>“Along the hallway, then up the stairs.”</p></details>",
    "post": "",
    "add": [
     {
@@ -78618,7 +78618,7 @@
  "g5-equivalent-fractions-and-simplifying": [
   {
    "q": "smd-back-22dec warm-1",
-   "pre": "}]\"></div><h5>Teacher words</h5><p>“Along the corridor, then up the stairs.”</p></details>",
+   "pre": "}]\"></div><h5>Teacher words</h5><p>“Along the hallway, then up the stairs.”</p></details>",
    "post": "",
    "add": [
     {
@@ -80091,7 +80091,7 @@
   {
    "q": "smd-back-22dec youdo-7",
    "pre": "ray&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem we circle all the right formulae.</p><h4>Teaching poi",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the right formulas.</p><h4>Teaching poi",
    "add": [
     {
      "k": "datatable",
@@ -80258,7 +80258,7 @@
  "g5-imperial-measures": [
   {
    "q": "smd-back-22dec ido-0",
-   "pre": ", 4]}]\"></div><h5>Teacher words</h5><p>“Imperial units: pound, ounce, inch.”</p></details>",
+   "pre": ", 4]}]\"></div><h5>Teacher words</h5><p>“Customary units: pound, ounce, inch.”</p></details>",
    "post": "",
    "add": [
     {
@@ -89925,7 +89925,7 @@
   },
   {
    "q": "smd-back-22dec warm-3",
-   "pre": "</div><h5>Teacher words</h5><p>“Each tick is 1 more. 7 jumps after 10 is 17.”</p></details>",
+   "pre": "</div><h5>Teacher words</h5><p>“Each tick mark is 1 more. 7 jumps after 10 is 17.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -90148,7 +90148,7 @@
   },
   {
    "q": "smd-back-22dec warm-1",
-   "pre": "eacher words</h5><p>“3 cups of water fill the jug, so the jug holds 3 cups.”</p></details>",
+   "pre": "eacher words</h5><p>“3 cups of water fill the pitcher, so the pitcher holds 3 cups.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -90897,7 +90897,7 @@
   },
   {
    "q": "smd-back-22dec warm-2",
-   "pre": "]\"></div><h5>Teacher words</h5><p>“Each cup goes in the jug. How many cups?”</p></details>",
+   "pre": "]\"></div><h5>Teacher words</h5><p>“Each cup goes in the pitcher. How many cups?”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -93127,7 +93127,7 @@
   },
   {
    "q": "smd-back-22dec wedo-3",
-   "pre": "s</h5><p>“Forwards is the way it faces. This bus faces ←, so Amal is wrong.”</p></details>",
+   "pre": "s</h5><p>“Forward is the way it faces. This bus faces ←, so Amal is wrong.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -93145,7 +93145,7 @@
      ],
      "ask": "dir",
      "thing": "bus",
-     "also": "*False*: forwards is not always to the right."
+     "also": "*False*: forward is not always to the right."
     },
     {
      "k": "sorter",
@@ -93154,8 +93154,8 @@
       "←"
      ],
      "groups": [
-      "forwards is right",
-      "forwards is left"
+      "forward is right",
+      "forward is left"
      ],
      "answers": [
       0,
@@ -93167,22 +93167,22 @@
        [
         "word →",
         0,
-        "It faces right. Forwards is right"
+        "It faces right. Forward is right"
        ],
        [
         "word ←",
         1,
-        "Our bus faces left. Forwards is left"
+        "Our bus faces left. Forward is left"
        ]
       ],
       "boxes": [
-       "forwards is right",
-       "forwards is left"
+       "forward is right",
+       "forward is left"
       ],
-      "ask": "Forwards is [the way it faces]. Look at 2 buses.",
+      "ask": "Forward is [the way it faces]. Look at 2 buses.",
       "fin": "Our bus goes left, not right: [False].",
-      "why": "Forwards is the way it faces.",
-      "echo": "Left can be <b>forwards</b>. It is <b>false</b>.",
+      "why": "Forward is the way it faces.",
+      "echo": "Left can be <b>forward</b>. It is <b>false</b>.",
       "eq": [
        "Always right?",
        "False"
@@ -93195,7 +93195,7 @@
   },
   {
    "q": "smd-back-22dec youdo-0",
-   "pre": "t;: 1}]\"></div><h5>Teacher words</h5><p>“Same way as the arrow is forwards.”</p></details>",
+   "pre": "t;: 1}]\"></div><h5>Teacher words</h5><p>“Same way as the arrow is forward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -93213,9 +93213,9 @@
      ],
      "ask": "dir",
      "thing": "car",
-     "also": "That is *forwards*.",
+     "also": "That is *forward*.",
      "lb": "It moves:",
-     "v": "forwards"
+     "v": "forward"
     },
     {
      "k": "datatable",
@@ -93260,11 +93260,11 @@
        "Compare 2 ways: the way the car faces and the way it moves.",
        "The car faces |right|.",
        "It moves ~right~.",
-       "The same way: it moves [forwards]. // Forwards is the way it faces. // It faces right and goes right: *forwards*."
+       "The same way: it moves [forward]. // Forward is the way it faces. // It faces right and goes right: *forward*."
       ],
       "eq": [
        "It moves",
-       "forwards"
+       "forward"
       ]
      }
     }
@@ -93272,7 +93272,7 @@
   },
   {
    "q": "smd-back-22dec youdo-1",
-   "pre": "></div><h5>Teacher words</h5><p>“The other way from the arrow is backwards.”</p></details>",
+   "pre": "></div><h5>Teacher words</h5><p>“The other way from the arrow is backward.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -93290,9 +93290,9 @@
      ],
      "ask": "dir",
      "thing": "car",
-     "also": "That is *backwards*.",
+     "also": "That is *backward*.",
      "lb": "It moves:",
-     "v": "backwards"
+     "v": "backward"
     },
     {
      "k": "datatable",
@@ -93337,11 +93337,11 @@
        "Compare 2 ways: the way the car faces and the way it moves.",
        "The car faces |left|.",
        "It moves ~right~.",
-       "Not the same way: it moves [backwards]. // Forwards is the way it faces. // It faces left and goes right: *backwards*."
+       "Not the same way: it moves [backward]. // Forward is the way it faces. // It faces left and goes right: *backward*."
       ],
       "eq": [
        "It moves",
-       "backwards"
+       "backward"
       ]
      }
     }
@@ -93349,7 +93349,7 @@
   },
   {
    "q": "smd-back-22dec youdo-7",
-   "pre": "words</h5><p>“Forwards is the way each one faces. They face different ways.”</p></details>",
+   "pre": "words</h5><p>“Forward is the way each one faces. They face different ways.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -93415,10 +93415,10 @@
        1
       ],
       "say": [
-       "Both move {forwards}. Forwards is the way each one faces.",
+       "Both move {forward}. Forward is the way each one faces.",
        "The car faces right, so it goes |right|.",
        "The bus faces left, so it goes ~left~.",
-       "Right is not left. Circle [No]. // Forwards is the way each one faces. // *No*: they face different ways."
+       "Right is not left. Circle [No]. // Forward is the way each one faces. // *No*: they face different ways."
       ],
       "eq": [
        "The same way?",
@@ -94093,7 +94093,7 @@
   },
   {
    "q": "smd-back-22dec wedo-0",
-   "pre": "<h5>Teacher words</h5><p>“The jug can hold more. It has a greater capacity.”</p></details>",
+   "pre": "<h5>Teacher words</h5><p>“The pitcher can hold more. It has a greater capacity.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -94114,9 +94114,9 @@
       "do": "boxes",
       "items": [
        [
-        "word jug",
+        "word pitcher",
         0,
-        "The jug is big. It can hold a lot"
+        "The pitcher is big. It can hold a lot"
        ],
        [
         "word cup",
@@ -94129,12 +94129,12 @@
        "holds less"
       ],
       "ask": "Think of filling each one with water.",
-      "fin": "Circle [B: the jug].",
-      "why": "It takes many full cups to fill the jug.",
-      "echo": "The <b>jug</b> can hold more.",
+      "fin": "Circle [B: the pitcher].",
+      "why": "It takes many full cups to fill the pitcher.",
+      "echo": "The <b>pitcher</b> can hold more.",
       "eq": [
        "Holds more:",
-       "the jug"
+       "the pitcher"
       ],
       "hot": 0
      }
@@ -94233,7 +94233,7 @@
   },
   {
    "q": "smd-back-22dec youdo-5",
-   "pre": "5><p>“Bigger is not more water. The jug is empty. The glass has more water.”</p></details>",
+   "pre": "5><p>“Bigger is not more water. The pitcher is empty. The glass has more water.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -94255,14 +94255,14 @@
      "units": true,
      "job": {
       "ask": "claim",
-      "head": "Jug has more?",
+      "head": "Pitcher has more?",
       "win": [
        1
       ],
       "say": [
-       "Look inside. The jug has [no water]. The glass has water.",
+       "Look inside. The pitcher has [no water]. The glass has water.",
        "The glass has more water.",
-       "A big jug can be empty.",
+       "A big pitcher can be empty.",
        "<b>Empty</b> means no water."
       ],
       "t": "water"
@@ -98859,7 +98859,7 @@
        "hexagon white",
        "triprism white",
        "triangle white",
-       "cuboid white"
+       "rectangular prism white"
       ],
       "by": "kind",
       "boxes": [
@@ -102428,7 +102428,7 @@
   },
   {
    "q": "smd-back-22dec ido-0",
-   "pre": "/h5><p>“The same: a curved surface and circle faces. The tin is a cylinder.”</p></details>",
+   "pre": "/h5><p>“The same: a curved surface and circle faces. The can is a cylinder.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q",
    "add": [
     {
@@ -102450,14 +102450,14 @@
        "surface",
        "flat faces"
       ],
-      "s0": "Look at the tin and the cylinder. What is the same?",
-      "res": "The tin is a cylinder",
+      "s0": "Look at the can and the cylinder. What is the same?",
+      "res": "The can is a cylinder",
       "eq": [
-       "The tin is",
+       "The can is",
        "a cylinder"
       ],
       "why": "It has a curved surface and circle faces.",
-      "echo": "This tin <b>is a cylinder</b>."
+      "echo": "This can <b>is a cylinder</b>."
      }
     }
    ]
@@ -102644,7 +102644,7 @@
  "pk-combine-2-groups": [
   {
    "q": "smd-back-22dec warm-2",
-   "pre": " &quot;n&quot;: 3}]\"></div><h5>Teacher words</h5><p>“3 stones fill the jug.”</p></details>",
+   "pre": " &quot;n&quot;: 3}]\"></div><h5>Teacher words</h5><p>“3 stones fill the pitcher.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -103452,7 +103452,7 @@
  "pk-compare-capacity-spring": [
   {
    "q": "smd-back-22dec exit-0",
-   "pre": ";: true}]\"></div><h5>Teacher words</h5><p>“The jug has the most cupfuls: 4.”</p></details>",
+   "pre": ";: true}]\"></div><h5>Teacher words</h5><p>“The pitcher has the most cupfuls: 4.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -113824,7 +113824,7 @@
       "t": "pick",
       "items": [
        "cube red",
-       "cuboid orange",
+       "rectangular prism orange",
        "cone blue"
       ],
       "by": "face",
@@ -113850,7 +113850,7 @@
       "i": 2,
       "names": [
        "cube",
-       "cuboid",
+       "rectangular prism",
        "cone"
       ],
       "ask": "A face of the cube is a square. Now find who has a [circle].",
@@ -113950,7 +113950,7 @@
      ],
      "task": {
       "t": "face",
-      "solid": "cuboid orange",
+      "solid": "rectangular prism orange",
       "want": "rectangle"
      }
     }
@@ -114028,7 +114028,7 @@
        "cube red",
        "cylinder yellow",
        "cone blue",
-       "cuboid orange"
+       "rectangular prism orange"
       ],
       "by": "face",
       "want": "squares",
@@ -114056,7 +114056,7 @@
        "cube",
        "cylinder",
        "cone",
-       "cuboid"
+       "rectangular prism"
       ],
       "ask": "The print is a [square]. Who has a square face?",
       "no": [
@@ -114093,7 +114093,7 @@
        "cube red",
        "cylinder yellow",
        "cone blue",
-       "cuboid orange"
+       "rectangular prism orange"
       ],
       "by": "face",
       "want": [
@@ -114240,7 +114240,7 @@
       "left": [
        "cube red",
        "cylinder yellow",
-       "cuboid orange"
+       "rectangular prism orange"
       ],
       "right": [
        "rectangle",
@@ -114426,7 +114426,7 @@
   },
   {
    "q": "smd-back-22dec ido-1",
-   "pre": "ot;]}]\"></div><h5>Teacher words</h5><p>“Rectangle faces, so it is a cuboid.”</p></details>",
+   "pre": "ot;]}]\"></div><h5>Teacher words</h5><p>“Rectangle faces, so it is a rectangular prism.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q",
    "add": [
     {
@@ -114439,7 +114439,7 @@
      ],
      "task": {
       "t": "faces",
-      "solid": "cuboid orange",
+      "solid": "rectangular prism orange",
       "name": 1,
       "nm": "cuboid"
      }
@@ -114612,7 +114612,7 @@
   },
   {
    "q": "smd-back-22dec wedo-3",
-   "pre": ">Teacher words</h5><p>“The tin prints a circle. The box prints a rectangle.”</p></details>",
+   "pre": ">Teacher words</h5><p>“The can prints a circle. The box prints a rectangle.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -114628,7 +114628,7 @@
       "t": "match",
       "left": [
        "cylinder green",
-       "cuboid orange"
+       "rectangular prism orange"
       ],
       "right": [
        "rectangle",
@@ -114702,7 +114702,7 @@
   },
   {
    "q": "smd-back-22dec youdo-1",
-   "pre": "uot;]}]\"></div><h5>Teacher words</h5><p>“The flat top of a tin is a circle.”</p></details>",
+   "pre": "uot;]}]\"></div><h5>Teacher words</h5><p>“The flat top of a can is a circle.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -114746,15 +114746,15 @@
        "B",
        "C"
       ],
-      "ask": "Look at the [flat face] of the tin. Which shape is it?",
+      "ask": "Look at the [flat face] of the can. Which shape is it?",
       "no": [
        "4 sides, not round",
        "3 sides, not round"
       ],
       "yes": "It is round: a circle",
       "fin": "Circle this one",
-      "wh": "The flat face of the tin is a circle.",
-      "echo": "The tin has a <b>circle</b> face.",
+      "wh": "The flat face of the can is a circle.",
+      "echo": "The can has a <b>circle</b> face.",
       "eq": "The flat face:",
       "res": "C, the circle"
      }
@@ -114803,7 +114803,7 @@
      ],
      "task": {
       "t": "face",
-      "solid": "cuboid orange",
+      "solid": "rectangular prism orange",
       "print": 1,
       "want": "rectangle",
       "as": "box"
@@ -122258,7 +122258,7 @@
  "pk-recognise-and-name-3-d-shapes": [
   {
    "q": "smd-back-22dec youdo-3",
-   "pre": "r words</h5><p>“A can is a cylinder. A ball is a sphere. A box is a cuboid.”</p></details>",
+   "pre": "r words</h5><p>“A can is a cylinder. A ball is a sphere. A box is a rectangular prism.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;match&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -122282,7 +122282,7 @@
       ],
       "right": [
        "sphere",
-       "cuboid tall",
+       "rectangular prism tall",
        "cylinder"
       ],
       "by": "solid"
@@ -127735,7 +127735,7 @@
        [
         "cuboid",
         0,
-        "The cuboid has flat faces. It stays"
+        "The rectangular prism has flat faces. It stays"
        ],
        [
         "cylinder",
@@ -127753,12 +127753,12 @@
        "rolls off"
       ],
       "ask": "Choose shapes for a tower. A shape needs flat faces to stack.",
-      "fin": "Draw a tower of [cubes and cuboids]. This is one way.",
+      "fin": "Draw a tower of [cubes and rectangular prisms]. This is one way.",
       "why": "Flat faces go on top of flat faces.",
-      "echo": "My tower has <b>cubes</b> and <b>cuboids</b>.",
+      "echo": "My tower has <b>cubes</b> and <b>rectangular prisms</b>.",
       "eq": [
        "My tower:",
-       "cubes and cuboids"
+       "cubes and rectangular prisms"
       ],
       "hot": 0
      }
@@ -127786,7 +127786,7 @@
      "task": {
       "t": "pick",
       "items": [
-       "cuboid orange",
+       "rectangular prism orange",
        "cylinder purple",
        "pyramid pink",
        "sphere red"

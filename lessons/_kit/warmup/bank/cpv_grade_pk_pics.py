@@ -174,7 +174,7 @@ def scatter(kind, n, s=50, places=None):
 
 
 def plate_dots(n, col=RED, R=78, two=None):
-    """dots on a round plate, in a dice pattern (0 to 6), or a 2-color plate: two=(a, b) as 2 dice patterns side by side."""
+    """dots on a round plate, in a die pattern (0 to 6), or a 2-color plate: two=(a, b) as 2 dice patterns side by side."""
     P = {1: [(1, 1)], 2: [(0, 0), (2, 2)], 3: [(0, 0), (1, 1), (2, 2)], 4: [(0, 0), (2, 0), (0, 2), (2, 2)],
          5: [(0, 0), (2, 0), (1, 1), (0, 2), (2, 2)], 6: [(0, 0), (2, 0), (0, 1), (2, 1), (0, 2), (2, 2)]}
     if two:

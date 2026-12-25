@@ -1110,7 +1110,7 @@
 ],
 [
 3,
-"Count backwards within 10",
+"Count backward within 10",
 [
 "K.CC.A.1"
 ]
@@ -1396,7 +1396,7 @@
 ],
 [
 12,
-"Partition into tens and ones",
+"Break apart into tens and ones",
 [
 "K.NBT.A.1",
 "1.NBT.B.2"
@@ -1404,7 +1404,7 @@
 ],
 [
 13,
-"Partition into tens and ones",
+"Break apart into tens and ones",
 [
 "K.NBT.A.1",
 "1.NBT.B.2"
@@ -1543,7 +1543,7 @@
 ],
 [
 18,
-"Describe position - forwards and backwards",
+"Describe position - forward and backward",
 [
 "K.G.A.1"
 ]
@@ -1943,7 +1943,7 @@
 ],
 [
 33,
-"Describe position - forwards and backwards",
+"Describe position - forward and backward",
 [
 "K.G.A.1"
 ]
@@ -2119,7 +2119,7 @@
 ],
 [
 2,
-"Partition numbers to 100",
+"Break apart numbers to 100",
 [
 "1.NBT.B.2"
 ]
@@ -2134,7 +2134,7 @@
 ],
 [
 2,
-"Flexibly partition numbers to 100",
+"Break apart numbers to 100 in different ways",
 [
 "1.NBT.B.2"
 ]
@@ -2286,7 +2286,7 @@
 ],
 [
 8,
-"Partition numbers to 100",
+"Break apart numbers to 100",
 [
 "1.NBT.B.2"
 ]
@@ -2615,7 +2615,7 @@
 ],
 [
 18,
-"Draw pictograms (1-1)",
+"Draw picture graphs (1-1)",
 [
 "1.MD.C.4",
 "2.MD.D.10"
@@ -2623,7 +2623,7 @@
 ],
 [
 18,
-"Interpret pictograms (1-1)",
+"Interpret picture graphs (1-1)",
 [
 "1.MD.C.4",
 "2.MD.D.10"
@@ -2828,7 +2828,7 @@
 ],
 [
 28,
-"Flexibly partition numbers to 100",
+"Break apart numbers to 100 in different ways",
 [
 "1.NBT.B.2"
 ]
@@ -3071,7 +3071,7 @@
 ],
 [
 38,
-"Partition numbers to 100",
+"Break apart numbers to 100",
 [
 "1.NBT.B.2"
 ]
@@ -3097,7 +3097,7 @@
 ],
 [
 1,
-"Partition numbers to 100",
+"Break apart numbers to 100",
 [
 "2.NBT.A.1",
 "1.NBT.B.2"
@@ -3120,7 +3120,7 @@
 ],
 [
 2,
-"Partition numbers to 1,000",
+"Break apart numbers to 1,000",
 [
 "2.NBT.A.1",
 "2.NBT.A.3"
@@ -3128,7 +3128,7 @@
 ],
 [
 2,
-"Flexible partitioning of numbers to 1,000",
+"Break apart numbers to 1,000 in different ways",
 [
 "2.NBT.A.3"
 ]
@@ -3375,7 +3375,7 @@
 ],
 [
 9,
-"Partition numbers to 100",
+"Break apart numbers to 100",
 [
 "2.NBT.A.1",
 "1.NBT.B.2"
@@ -3752,14 +3752,14 @@
 ],
 [
 22,
-"Interpret pictograms (1-1)",
+"Interpret picture graphs (1-1)",
 [
 "2.MD.D.10"
 ]
 ],
 [
 22,
-"Draw pictograms (1-1)",
+"Draw picture graphs (1-1)",
 [
 "2.MD.D.10"
 ]
@@ -4044,7 +4044,7 @@
 ],
 [
 32,
-"Flexible partitioning of numbers to 1,000",
+"Break apart numbers to 1,000 in different ways",
 [
 "2.NBT.A.3"
 ]
@@ -4058,7 +4058,7 @@
 ],
 [
 32,
-"Partition numbers to 1,000",
+"Break apart numbers to 1,000",
 [
 "2.NBT.A.1",
 "2.NBT.A.3"
@@ -4174,14 +4174,14 @@
 ],
 [
 35,
-"Draw pictograms (1-1)",
+"Draw picture graphs (1-1)",
 [
 "2.MD.D.10"
 ]
 ],
 [
 36,
-"Interpret pictograms (1-1)",
+"Interpret picture graphs (1-1)",
 [
 "2.MD.D.10"
 ]
@@ -5136,14 +5136,14 @@
 ],
 [
 29,
-"Draw pictograms",
+"Draw picture graphs",
 [
 "3.MD.B.3"
 ]
 ],
 [
 29,
-"Interpret pictograms",
+"Interpret picture graphs",
 [
 "3.MD.B.3"
 ]
@@ -5534,7 +5534,7 @@
 ],
 [
 2,
-"Partition numbers to 1,000,000",
+"Break apart numbers to 1,000,000",
 [
 "4.NBT.A.2"
 ]
@@ -6350,7 +6350,7 @@
 ],
 [
 29,
-"Read and interpret timetables",
+"Read and interpret schedules",
 [
 "4.MD.A.2"
 ]
@@ -6419,7 +6419,7 @@
 ],
 [
 31,
-"Convert between metric and imperial units",
+"Convert between metric and customary units",
 [
 "4.MD.A.1"
 ]
@@ -6433,7 +6433,7 @@
 ],
 [
 31,
-"Calculate with timetables",
+"Calculate with schedules",
 [
 "4.MD.A.2"
 ]
@@ -7248,7 +7248,7 @@
 ],
 [
 19,
-"Volume of a cuboid",
+"Volume of a rectangular prism",
 [
 "5.MD.C.5"
 ]
@@ -7303,7 +7303,7 @@
 ],
 [
 21,
-"Volume of a cuboid",
+"Volume of a rectangular prism",
 [
 "5.MD.C.5"
 ]

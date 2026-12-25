@@ -370,7 +370,7 @@ SUPPORT = {
                "“How a group looks does not change how many.”", [EG(5, 2)]),
              S_eq(4, 3), S_cnt([5, 5, 4, 5], "C has 4: not equal to the others."), S_eq(2, 5)],
     "youdo": [S_eq(4, 2), S_eq(3, 5), S_eq(5, 2),
-              S(["Build each set with cubes on plates.", "Count each plate in A, then B, then C.", "Keep the sets where every plate matches."], ["Write the number under each plate.", "Tick the sets where all the numbers are the same."],
+              S(["Build each set with cubes on plates.", "Count each plate in A, then B, then C.", "Keep the sets where every plate matches."], ["Write the number under each plate.", "Check off the sets where all the numbers are the same."],
                 "“A set is equal only if every group has the same number.”", [EG(3, 4), EG(4, 2), {"k": "counters", "n": 7}]),
               S_eq(2, 4), S_eq(2, 5),
               S(["Make 4 groups of 2 cubes. Count all: 8.", "Push them together and make 2 groups of 4.", "Count all again: 8."], ["Draw 4 circles of 2 and 2 circles of 4.", "Write the total under each: 8."],

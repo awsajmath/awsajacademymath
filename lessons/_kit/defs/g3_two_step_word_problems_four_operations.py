@@ -108,7 +108,7 @@ L = dict(
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 
 # ---------- custom guide (Guide D format), 3.OA.D.8 / EE.3.OA.7, keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.OA.D.8"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.OA.D.8"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A two-step problem needs 2 calculations: find the hidden number first, then answer the question: “First I ___. Then I ___. The answer is ___.”</p>

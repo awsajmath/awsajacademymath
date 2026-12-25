@@ -86,7 +86,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.NF.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.NF.C.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Rename the tenths as hundredths, then add the hundredths: “3 tenths = 30 hundredths. 30 hundredths + 4 hundredths = 34 hundredths.”</p>

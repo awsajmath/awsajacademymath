@@ -1,7 +1,7 @@
 """G3 · Efficient multiplication.
 Sources: WRM Y4 Spring Block 1 Step 15 teaching slides, worksheet, answers and its Guide D teaching guide
 (Curriculum Hub). Numbers are made smaller for Grade 3 (teens × 1-digit and facts to 10 × 10): the same methods
-(partition, adjust from a known fact, double, double and halve, ×10 then halve). Pictures are redrawn: counter arrays
+(break apart, adjust from a known fact, double, double and halve, ×10 then halve). Pictures are redrawn: counter arrays
 split into colored parts or with columns crossed out, speech bubbles and a double-and-halve diagram."""
 from lessons import SBOX, BOX, choices, lines, _gd, money_svg
 from defs._w07_g3 import arr, talk, dh, chain, row, clock
@@ -35,11 +35,11 @@ L = dict(
     intro=dict(
         vocab=[("efficient", "the fewest, easiest steps"), ("partition", "split a number into parts"), ("factor", "a number you multiply")],
         svg=arr(6, 8, rsplit=5, left=[("5", 0, 5), ("1", 5, 6)], top=[("8", 0, 8)]),
-        rule="There is more than one way to multiply. Partition, double, or use a fact you know and adjust. Choose the way with the fewest, easiest steps.",
+        rule="There is more than one way to multiply. Break apart, double, or use a fact you know and adjust. Choose the way with the fewest, easiest steps.",
         stem="The most efficient method is ___ because it has fewer, easier steps.",
     ),
     ido=[
-        dict(prompt="Work out 6 × 8. Partition 6 into 5 and 1.", svg=arr(6, 8, rsplit=5, left=[("5", 0, 5), ("1", 5, 6)], top=[("8", 0, 8)]),
+        dict(prompt="Work out 6 × 8. Break apart 6 into 5 and 1.", svg=arr(6, 8, rsplit=5, left=[("5", 0, 5), ("1", 5, 6)], top=[("8", 0, 8)]),
              work=F_(f"5 × 8 = {BOX}", f"1 × 8 = {BOX}", f"{BOX} + {BOX} = {BOX}"), a="40 + 8 = 48",
              notes="DO: Point to the blue rows. SAY: '6 rows of 8. I split the 6 into 5 and 1.' 5 × 8 = 40 (blue), 1 × 8 = 8 (orange). 'Add the parts: 40 + 8 = 48.' ASK: 'Did the array change?' (No. Same 48 counters.)"),
         dict(prompt="Work out 6 × 8 another way. 8 is 4 and 4.", svg=arr(6, 8, split=4, top=[("4", 0, 4), ("4", 4, 8)], left=[("6", 0, 6)]),
@@ -50,7 +50,7 @@ L = dict(
              notes="THINK ALOUD: 'I know 6 × 10 = 60. That is 2 columns too many.' Point to the red frame: 6 × 2 = 12. '60 take away 12 is 48.' ASK: 'Three ways, same answer. Which had the fewest, easiest steps for you?'"),
     ],
     wedo=[
-        dict(prompt="Work out 7 × 6. Partition 7 into 5 and 2.", svg=arr(7, 6, rsplit=5, left=[("5", 0, 5), ("2", 5, 7)], top=[("6", 0, 6)]),
+        dict(prompt="Work out 7 × 6. Break apart 7 into 5 and 2.", svg=arr(7, 6, rsplit=5, left=[("5", 0, 5), ("2", 5, 7)], top=[("6", 0, 6)]),
              work=F_(f"5 × 6 = {BOX}", f"2 × 6 = {BOX}", f"{BOX} + {BOX} = {BOX}"), a="30 + 12 = 42",
              notes="Partner A says the blue part (5 × 6 = 30), partner B the orange part (2 × 6 = 12). Both add: 42. ASK: 'Why 5 and 2?' (Easy facts.)"),
         dict(prompt="Work out 4 × 9. Use 4 × 10.", svg=arr(4, 10, cross=1, top=[("10", 0, 10)], left=[("4", 0, 4)]),
@@ -65,7 +65,7 @@ L = dict(
              notes="SAY: 'Halve 12: 6. Double 5: 10. 6 × 10 is easy: 60.' Check on the array if needed: 12 columns of 5 cut in half and stacked make 6 columns of 10."),
     ],
     youdo=[
-        dict(stars=1, prompt="Work out 18 × 4. Partition 18 into 10 and 8.", svg=arr(4, 18, split=10, r=8, gap=22, top=[("10", 0, 10), ("8", 10, 18)], left=[("4", 0, 4)]),
+        dict(stars=1, prompt="Work out 18 × 4. Break apart 18 into 10 and 8.", svg=arr(4, 18, split=10, r=8, gap=22, top=[("10", 0, 10), ("8", 10, 18)], left=[("4", 0, 4)]),
              work=F_(f"10 × 4 = {BOX} &nbsp; 8 × 4 = {BOX}", f"{BOX} + {BOX} = {BOX}"), a="40 + 32 = 72"),
         dict(stars=1, prompt="Work out 7 × 9. Use 7 × 10.", svg=arr(7, 10, cross=1, r=9, gap=24, top=[("10", 0, 10)], left=[("7", 0, 7)]),
              work=F_(f"7 × 10 = {BOX}", f"{BOX} − 7 = {BOX}"), a="70 − 7 = 63"),
@@ -86,7 +86,7 @@ L = dict(
              a="50 + 30 = 80 and 8 × 10 = 80. Either, with a reason (e.g. halve and double is one easy step)."),
     ],
     exit=[
-        dict(prompt="Work out 17 × 4. Partition 17 into 10 and 7.", work=F_(f"10 × 4 = {BOX} &nbsp; 7 × 4 = {BOX}", f"{BOX} + {BOX} = {BOX}"),
+        dict(prompt="Work out 17 × 4. Break apart 17 into 10 and 7.", work=F_(f"10 × 4 = {BOX} &nbsp; 7 × 4 = {BOX}", f"{BOX} + {BOX} = {BOX}"),
              a="40 + 28 = 68"),
         dict(prompt="Work out 26 × 5. Do 26 × 10, then halve.", work=F_(f"26 × 10 = {BOX}", f"Half of {BOX} = {BOX}"), a="260, half is 130"),
     ],
@@ -98,22 +98,22 @@ L["guide_url"] = "https://drive.google.com/file/d/1Sq1Cpj6jpHnAMQOmekcyQSntaMCP-
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A multiplication can be worked out in more than one way; students choose the way with the fewest, easiest steps: “The most efficient method is ___ because it has fewer, easier steps.”</p>
 <div class="dnm"><b>Do not miss:</b> same answer, different routes. When you adjust from a fact (6 × 10 − 12), take away the right amount: the extra groups, not 1.</div>
-<h4>Key model</h4><p>A counter array: split it (partition), halve it and double (factor), or add columns and cross them out (adjust).</p>
+<h4>Key model</h4><p>A counter array: split it (break apart), halve it and double (factor), or add columns and cross them out (adjust).</p>
 <h4>Avoid</h4><p>Forcing one method for every question. Column multiplication (W18). Doubling AND halving the same number.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: add 2-digit numbers, place value, money in QR, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× 10 facts: 8 × 10 = 80.</li><li>Doubling: double 16 = 32.</li><li>Factor pairs: 8 = 2 × 4.</li></ul>
-<div class="dnm"><b>Gate:</b> if × 10 facts and doubling are not secure, students cannot choose between methods. Secure one reliable method (partition with an array) first, then compare.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>efficient</b> = the fewest, easiest steps</li><li><b>partition</b> = split a number into parts</li><li><b>factor</b> = a number you multiply</li></ul>
-<h4>Teacher words</h4><ul><li>“How else could you work this out?”</li><li>“Can you partition, double, or adjust from a fact you know?”</li><li>“Which way has fewer, easier steps?”</li><li>“14 tens is 140. Half of 14 tens is 7 tens: 70.”</li></ul>
+<div class="dnm"><b>Gate:</b> if × 10 facts and doubling are not secure, students cannot choose between methods. Secure one reliable method (break apart with an array) first, then compare.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>efficient</b> = the fewest, easiest steps</li><li><b>break apart</b> = split a number into parts</li><li><b>factor</b> = a number you multiply</li></ul>
+<h4>Teacher words</h4><ul><li>“How else could you work this out?”</li><li>“Can you break apart, double, or adjust from a fact you know?”</li><li>“Which way has fewer, easier steps?”</li><li>“14 tens is 140. Half of 14 tens is 7 tens: 70.”</li></ul>
 <h4>Routine</h4><p>Read it, show it on the array, say the method, solve it, say why it is efficient.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>One fact, 6 × 8, three ways on the array.</li><li>Partition: 5 × 8 + 1 × 8.</li><li>Double: 6 × 4, then double.</li><li>Adjust: 6 × 10 − 6 × 2.</li><li>Ask: “Which had the fewest, easiest steps?”</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>One fact, 6 × 8, three ways on the array.</li><li>Break apart: 5 × 8 + 1 × 8.</li><li>Double: 6 × 4, then double.</li><li>Adjust: 6 × 10 − 6 × 2.</li><li>Ask: “Which had the fewest, easiest steps?”</li></ol>
 <h4>Watch for</h4><ul><li><b>6 × 10 − 2 = 58:</b> “2 columns of 6 are gone. Take away 12.”</li><li><b>Adding the factors:</b> “5 × 8 and 1 × 8. Multiply each part, then add.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A works one part, partner B the other; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Halving both numbers in 12 × 5:</b> “Halve ONE, double the OTHER.”</li><li><b>14 × 10 = 104:</b> “14 tens. Count in tens on the hundred square.”</li></ul>
-<h4>If stuck</h4><p>Forced choice: “Partition or adjust, which is quicker here?” Use the array.</p>""",
+<h4>If stuck</h4><p>Forced choice: “Break apart or adjust, which is quicker here?” Use the array.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a multiplication chart on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: partition with an array and compare two methods. Leave × 10 then halve and the ★★★ problems until partition is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>17 × 4 = 40 + 28 = 68. Shows: partition and add the parts.</li><li>26 × 5: 260, half is 130. Shows: × 10 then halve.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: break apart with an array and compare two methods. Leave × 10 then halve and the ★★★ problems until break apart is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>17 × 4 = 40 + 28 = 68. Shows: break apart and add the parts.</li><li>26 × 5: 260, half is 130. Shows: × 10 then halve.</li></ul>
 <h4>Show call</h4><p>Show Sara's work: “7 × 8 = 7 × 10 − 7 = 63.” “What went wrong?” (2 columns of 7 are extra: 70 − 14 = 56.)</p>""",
     "Sheet": sheet_guide("“___ × ___ = ___ + ___ = ___.” “The most efficient method is ___ because it has fewer, easier steps.”", "Counters for arrays, a multiplication chart, a hundred square."),
 }
@@ -127,7 +127,7 @@ L["warm_guide"] = warm_guide(["add 2-digit numbers", "place value", "money in QR
                              "Read the boxes aloud. Have base ten blocks, plain QR notes and coins, a real clock.")
 L["learn_guide"] = _gd(intro="In this lesson we will work out a multiplication in different ways. We choose the way with the fewest, easiest steps.",
     point="Same answer, different routes: an array can be split, halved and doubled, or made bigger and then trimmed, and the total number of counters never changes.",
-    ell="Pre-teach 3 words: efficient (fewest steps: show 1 finger vs 3 fingers), partition (split with a hand), factor (point to each number in 6 × 8).",
+    ell="Pre-teach 3 words: efficient (fewest steps: show 1 finger vs 3 fingers), break apart (split with a hand), factor (point to each number in 6 × 8).",
     student="“The most efficient method is ___ because it has fewer, easier steps.”",
     tier2="Build 6 × 8 with counters. Lay a ruler to split it 5 rows and 1 row; count each part.",
     watch="Students who add the factors (5 + 8). Response: “Multiply each part, then add the parts.”")
@@ -143,9 +143,9 @@ _NOTES = {
              tier2="Share 8 counters into 2 rows.", watch="Writing 6 (adds). Response: “2 TIMES what is 8?”", tools=AR(2, 4)),
     ],
     "ido": [
-        dict(intro="In this problem we partition 6 into 5 and 1.", point="6 rows of 8 split into 5 rows and 1 row. 40 and 8 make the same 48 counters.",
+        dict(intro="In this problem we break apart 6 into 5 and 1.", point="6 rows of 8 split into 5 rows and 1 row. 40 and 8 make the same 48 counters.",
              steps=["Split the array: 5 rows and 1 row.", "5 × 8 = 40. 1 × 8 = 8.", "Add the parts: 40 + 8 = 48."],
-             say="“Can you partition the 6?”", student="“6 × 8 = 40 + 8 = 48.”",
+             say="“Can you break apart the 6?”", student="“6 × 8 = 40 + 8 = 48.”",
              ell="Point to each colored part as you say it.", tier2="Build the array with counters; slide 1 row apart.",
              watch="Adding 5 + 8. Response: “Multiply each part, then add.”", tools=[SPL(8, 6, 5, "Array: 6 × 8, split 5 and 1")]),
         dict(intro="In this problem we double.", point="8 columns is 4 columns twice, so 6 × 8 is double 6 × 4.",
@@ -160,7 +160,7 @@ _NOTES = {
              watch="60 − 2 = 58. Response: “2 columns of 6 are gone: 12.”", tools=[SPL(6, 10, 8)]),
     ],
     "wedo": [
-        dict(intro="In this problem we partition 7 into 5 and 2.", point="7 rows split into 5 rows and 2 rows: 30 + 12 = 42.",
+        dict(intro="In this problem we break apart 7 into 5 and 2.", point="7 rows split into 5 rows and 2 rows: 30 + 12 = 42.",
              steps=["5 × 6 = 30.", "2 × 6 = 12.", "30 + 12 = 42."],
              ell="Partners: A does 5 × 6, B does 2 × 6.", tier2="Counters in 2 colors.",
              watch="Writing 30 + 2. Response: “2 rows of 6, not 2.”", tools=[SPL(6, 7, 5, "Array: 7 × 6, split 5 and 2")]),
@@ -168,7 +168,7 @@ _NOTES = {
              steps=["4 × 10 = 40.", "Take away 1 column of 4.", "40 − 4 = 36."],
              ell="Frame: “4 × 10 is ___, take away ___.”", tier2="Remove 1 column of counters.",
              watch="40 − 1 = 39. Response: “One column has 4 counters.”", tools=[SPL(4, 10, 9)]),
-        dict(intro="In this problem we compare two ways.", point="Omar partitions (50 + 20); Ebtisam does 14 × 10 and halves (140, then 70). Both are 70.",
+        dict(intro="In this problem we compare two ways.", point="Omar breaks apart (50 + 20); Ebtisam does 14 × 10 and halves (140, then 70). Both are 70.",
              steps=["Omar: 10 × 5 = 50, 4 × 5 = 20, 50 + 20 = 70.", "Ebtisam: 14 × 10 = 140, half is 70.", "Same answer."],
              ell="Frame: “___ worked out ___.”", tier2="Do Omar's way with counters first.",
              watch="14 × 10 = 104. Response: “14 tens. Count in tens.”", tools=[SPL(5, 14, 10), HALF(140)]),
@@ -178,7 +178,7 @@ _NOTES = {
              watch="Halving both. Response: “Halve ONE, double the OTHER.”", tools=[SPL(5, 12, 6), SPL(10, 6, 0, "Array: 6 × 10")]),
     ],
     "youdo": [
-        dict(intro="Partition 18 into 10 and 8.", point="18 columns split into 10 and 8: 40 + 32 = 72.",
+        dict(intro="Break apart 18 into 10 and 8.", point="18 columns split into 10 and 8: 40 + 32 = 72.",
              steps=["1. 10 × 4 = 40.", "2. 8 × 4 = 32.", "3. 40 + 32 = 72."],
              tell="“Multiply each part. Then add.”", ell="Frame: “10 × 4 is ___. 8 × 4 is ___.”",
              tier2="Use the array; cover one part.", watch="Writing 40 + 8. Response: “8 columns of 4: 32.”", tools=[SPL(4, 18, 10)]),
@@ -207,13 +207,13 @@ _NOTES = {
              tell="“Take away one group of 15.”", ell="Frame: “150 take away ___.”",
              tier2="Use a number line to jump back 15.", watch="150 − 9 = 141. Response: “The extra group is 15, not 9.”", reveals="Adjusts from a fact with bigger numbers.", tools=[SPL(15, 10, 9, "Array: 15 rows of 10, 1 column extra"), NLJ(130, 150, 5, [[150, 135, "−15"]], [150])]),
         dict(intro="Work out 16 × 5 two ways and choose.", point="50 + 30 = 80 and 8 × 10 = 80. Any choice with a reason.",
-             steps=["1. Partition: 10 × 5 + 6 × 5 = 50 + 30.", "2. Halve and double: 8 × 10.", "3. Circle a way.", "4. Write why."],
+             steps=["1. Break apart: 10 × 5 + 6 × 5 = 50 + 30.", "2. Halve and double: 8 × 10.", "3. Circle a way.", "4. Write why."],
              tell="“Same answer both ways. Which was easier?”", ell="Frame: “I like ___ because ___.”",
              tier2="Do one way only; then compare with a partner.", watch="No reason. Response: “Count the steps.”", reveals="Chooses and explains an efficient method.", tools=[SPL(5, 16, 10), SPL(10, 8, 0, "Array: 8 × 10")]),
     ],
     "exit": [
-        dict(intro="Partition 17 into 10 and 7.", point="40 + 28 = 68.", ell="Read the task aloud once.", tier2="No prompting.",
-             watch="40 + 7 = 47. Note it for tomorrow.", reveals="Partitions and adds the parts.", tools=[SPL(4, 17, 10)]),
+        dict(intro="Break apart 17 into 10 and 7.", point="40 + 28 = 68.", ell="Read the task aloud once.", tier2="No prompting.",
+             watch="40 + 7 = 47. Note it for tomorrow.", reveals="Breaks apart and adds the parts.", tools=[SPL(4, 17, 10)]),
         dict(intro="Multiply by 10, then halve.", point="26 × 10 = 260; half is 130.", ell="Read the task aloud once.", tier2="No prompting.",
              watch="Half of 260 = 103. Note it for tomorrow.", reveals="Uses × 10 then halve for × 5.", tools=[HALF(260)]),
     ],

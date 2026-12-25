@@ -60,7 +60,7 @@
    "work": "<p class=\"frame\">The input is <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem we find the input.",
-    "ell": "Point to the red arrows and say “backwards, last box first” once before they start.",
+    "ell": "Point to the red arrows and say “backward, last box first” once before they start.",
     "tier2": "Cover box 1 so they undo − 4 first."
    }
   }

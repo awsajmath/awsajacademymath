@@ -368,7 +368,7 @@
   ],
   "answer": "4 circles = 8.",
   "pic": {
-   "fp": "1pxzkmk",
+   "fp": "15gix6t",
    "see": [
     ["Look at the picture graph. Count the circles.", [{"k": "own"}, {"k": "eq", "rows": ["? circles"]}]],
     ["There are 4 circles.", [{"k": "own"}, {"k": "eq", "rows": ["4 circles"]}]],

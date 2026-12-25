@@ -126,7 +126,7 @@ L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 7 · Order frac
 L["guide_url"] = "https://drive.google.com/file/d/1KwK869yzJGllIcEwpdtnv7cKzYoHgpSB/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To order three or more fractions below 1, make them comparable (common denominator or common numerator), then read them along a number line: “When fractions have the same denominator, the fractions are in the order of the numerators.”</p>
-<div class="dnm"><b>Do not miss:</b> convert first, then order. Omar orders by the raw denominators (1/10 &gt; 2/5 &gt; 1/2), which is exactly backwards.</div>
+<div class="dnm"><b>Do not miss:</b> convert first, then order. Omar orders by the raw denominators (1/10 &gt; 2/5 &gt; 1/2), which is exactly backward.</div>
 <h4>Key model</h4><p>A 0 to 1 number line and aligned bars to place each fraction.</p>
 <h4>Avoid</h4><p>Ordering before converting. Fractions greater than 1 (next step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, fractions, money, subtract.</p>""",
@@ -175,7 +175,7 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="We mark fractions on a line and order them.", point="Same denominator on a number line: 2/8, 5/8, 7/8.", say="“Where does each fraction sit on the line?”", ell="Partners point and say: “2 eighths, 5 eighths, 7 eighths.”",
-        tier2="Count the jumps from 0 for each fraction.", watch="Marking 2/8 at the second tick from 1. “Count from 0.”"),
+        tier2="Count the jumps from 0 for each fraction.", watch="Marking 2/8 at the second tick mark from 1. “Count from 0.”"),
     _gd(intro="We order fractions with the same numerator, greatest first.", point="Same numerator, descending: 3/5, 3/8, 3/10.", say="“What is the same?”", ell="Choral: “Same numerator, the greater denominator is smaller.”",
         tier2="Quick bars: fifths, eighths, tenths.", watch="Ordering by the denominators 10, 8, 5. “Tenths are the smallest parts.”"),
     _gd(intro="We use the bars to make twelfths, then order.", point="Convert to twelfths using the bars, then order: 5/6, 3/4, 7/12.", say="“6 × what = 12? 4 × what = 12?”",
@@ -189,7 +189,7 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="Circle the fractions on the line. Write them in order.", point="Same denominator on a number line: 3/8, 5/8, 7/8.", steps="1. Count jumps from 0 to find each fraction. 2. Circle it. 3. Read the line left to right. 4. Write smallest first.",
         tell="“Count the jumps from 0. Left is smaller, right is greater.”", ell="Say each fraction as you circle it.",
-        tier2="Finger on 0, jump one eighth at a time.", watch="Counting from 1 backwards. “Always start at 0.”"),
+        tier2="Finger on 0, jump one eighth at a time.", watch="Counting from 1 backward. “Always start at 0.”"),
     _gd(intro="Shade the bars. Write the fractions in order.", point="Shade, then order same numerators: 2/7, 2/5, 2/3.", steps="1. Shade 2 parts in each bar. 2. Find the shortest shaded part. 3. Write it first. 4. Then the next, then the longest.",
         tell="“Same top number? The bar with the smallest parts is the smallest.”", ell="Frame: “2/7 is the smallest because ___.”",
         tier2="Shade, then put a finger at the end of each shaded part.", watch="Writing 2/3, 2/5, 2/7. “Smallest first: which shaded part is shortest?”"),

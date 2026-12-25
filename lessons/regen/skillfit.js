@@ -1,4 +1,4 @@
-/* Awsaj Academy: the skill-fit check of the Extra practice sheet (Tim, 13 Dec: "every problem on the sheet practices the
+/* Elementary Math: the skill-fit check of the Extra practice sheet (Tim, 13 Dec: "every problem on the sheet practices the
  * lesson's skill, at the lesson's level").
  *
  * The lesson's skill is read from its OWN taught problems (I Do, We Do, You Do: their words and answers), its title and its
@@ -340,7 +340,7 @@
     var ml = /\b(?:\d+ )?(halves|thirds|quarters|fourths|fifths|sixths|eighths)((, | and |, and )(?:\d+ )?(halves|thirds|quarters|fourths|fifths|sixths|eighths))+/.exec(t);
     if (ml) R.denList = ml[0].match(/halves|thirds|quarters|fourths|fifths|sixths|eighths/g).map(function (w) { return FL[w]; });
     // counting back (not "on and back"); counting "from 50 to 100"
-    if (/count(ing|s)? back|backwards/.test(t) && !/forwards|and back|on and back/.test(t)) R.back = true;
+    if (/count(ing|s)? back|backwards?/.test(t) && !/forwards?|and back|on and back/.test(t)) R.back = true;
     var mf = /\bfrom (\d+) to (\d+)\b/.exec(String(title || '').toLowerCase());
     if (mf && +mf[1] >= 10 && /count/.test(t)) R.from = +mf[1];
     var mb = /\b(beyond|count(ing)? past) (\d+)\b/.exec(String(title || '').toLowerCase() + ' . ' + String(ican || '').toLowerCase());
@@ -589,7 +589,7 @@
     var nn = P.nums.concat(pn).filter(function (v) { return v === Math.floor(v); });
     var mx = nn.length ? Math.max.apply(null, nn) : 0;
     if (N.max && mx > N.max && !(over.max && mx <= over.max)) why.push(mx + ' is past ' + N.max);
-    if (N.back && !/back|before|backwards/i.test(text)) why.push('not counting back');
+    if (N.back && !/back|before|backwards?/i.test(text)) why.push('not counting back');
     if (N.from && mx < N.from) why.push('its numbers are below ' + N.from);
     if (/^(PK|K)$/.test(sig.grade)) {
       if (N.takeAway && (/\b(added|in all|more)\b|\+/.test(text) && !/take|taken|left|−/.test(text))) why.push('adds; the lesson takes away');

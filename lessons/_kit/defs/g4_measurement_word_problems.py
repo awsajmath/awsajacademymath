@@ -3,7 +3,7 @@ No White Rose step. Sources: the CCSS standard (use the four operations to solve
 intervals of time, liquid volumes, masses of objects and money, including simple fractions or decimals; represent
 measurement quantities with diagrams such as number lines with a measurement scale) and its EE M.EE.4.MD.2 (tell time,
 solve problems with elapsed time to the hour) for the Tier 2 notes. Money is Qatari (Tim, 24 Nov): from Grade 3 riyals
-with dirhams written "QR 4.50". Pictures: bar models, open time number lines, a measuring jug and price tags, our own."""
+with dirhams written "QR 4.50". Pictures: bar models, open time number lines, a measuring pitcher and price tags, our own."""
 from lessons import BOX, choices, _gd
 from defs._cc_b5 import (open_line, tag, jug, rect_sides, frame, vis, finish, warm_guide, N, guide, learn_guide, hstack)
 from defs._g2_w09 import bm as _bm
@@ -65,7 +65,7 @@ L = dict(
     ido=[
         dict(multistep=False, prompt="Omar walks 650 m to school. Then Omar walks 650 m home. Find the total distance.", svg=bm("?", [650, 650]),
              work=frame(f'650 + 650 = {BOX} m'), a="1,300 m"),
-        dict(multistep=False, prompt="A film starts at 4:15 p.m. It is 1 hour 30 minutes long. Find the end time.",
+        dict(multistep=False, prompt="A movie starts at 4:15 p.m. It is 1 hour 30 minutes long. Find the end time.",
              svg=open_line([("4:15", 0), ("5:15", 60), ("5:45", 90)], ["1 hour", "30 min"]), work=frame(f'{BOX} p.m.'), a="5:45 p.m."),
         dict(multistep=False, prompt="A notebook costs QR&nbsp;4.50. A pen costs QR&nbsp;2.25. Find the total cost.", svg=vstack(tag("QR 4.50"), tag("QR 2.25")),
              work=frame(f'QR {BOX}'), a="QR 6.75"),
@@ -73,7 +73,7 @@ L = dict(
     wedo=[
         dict(multistep=True, prompt="A bag of flour has a mass of 2&nbsp;kg. Sara uses 750 g. Find the mass left.", svg=bm("2,000 g", [750, "?"], widths=[750, 1250]),
              work=frame(f'2,000 − 750 = {BOX} g'), a="1,250 g (2 kg = 2,000 g)"),
-        dict(multistep=True, prompt="A jug holds 2 L of water. Each cup holds 250 mL. Find the number of cups you can fill.",
+        dict(multistep=True, prompt="A pitcher holds 2 L of water. Each cup holds 250 mL. Find the number of cups you can fill.",
              svg=bm("2 L = 2,000 mL", [250, 250, 250, "…"], widths=[1, 1, 1, 1.6]),
              work=frame(f'{BOX} cups'), a="8 cups (2,000 ÷ 250 = 8)"),
         dict(multistep=False, prompt="Ali has QR&nbsp;10. Ali buys juice for QR&nbsp;3.75. Find the change.", svg=bm("QR 10", ["QR 3.75", "?"], widths=[3.75, 6.25]),
@@ -100,14 +100,14 @@ L = dict(
              work=frame(f'cost: QR&nbsp;{BOX}') + frame(f'change: QR&nbsp;{BOX}'), a="cost QR 13 · change QR 7 (6.50 × 2 = 13, 20 − 13 = 7)"),
     ],
     exit=[
-        dict(wide=True, multistep=True, prompt="A jug has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.",
+        dict(wide=True, multistep=True, prompt="A pitcher has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.",
              work=frame(f'{BOX} mL'), a="400 mL (3 × 200 = 600, 1,000 − 600 = 400)"),
         dict(multistep=False, prompt="School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
              work=frame(f'{BOX} a.m.'), a="6:55 a.m."),
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.A.2"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.MD.A.2"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="Measurement word problems use the same plan every time: read, draw a bar model or a number line, choose the operation, answer with the unit.",
@@ -130,13 +130,13 @@ L["guide"] = guide(
     exits=["1,000 − 3 × 200 = 400 mL. Shows: two steps with capacity.", "7:15 back 20 minutes = 6:55 a.m. Shows: time across the hour."],
     show="“A box has a mass of 3 kg. Another box is 1,500 g. Find the total mass in grams.” (4,500 g.)",
     stems="“I know ___. I need to find ___. I will ___.” “The answer is ___ (unit).”",
-    support="Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring jug.",
+    support="Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring pitcher.",
 )
 L["warm_guide"] = warm_guide(["multiply facts", "rounding", "subtract", "area"], "Give a multiplication chart for box 1 and a 460 to 470 number line for box 2.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will solve word problems about measures.",
     point="Read, draw, choose the operation, answer with the unit.",
-    ell="Pre-teach distance, mass, capacity with objects: a ruler, a bag, a jug. Frame: “I know ___. I need to find ___.”",
+    ell="Pre-teach distance, mass, capacity with objects: a ruler, a bag, a pitcher. Frame: “I know ___. I need to find ___.”",
     student="“I know ___. I need to find ___. I will ___.” Choral, partner, alone.",
     tier2="EE M.EE.4.MD.2 (tell time, elapsed time to the hour): start time problems with whole hours on a real clock.",
     watch="Choosing the operation from one key word only. Response: “Draw it first. Then choose.”")
@@ -155,8 +155,8 @@ finish(L, {
         N("We find how far Omar walks.", "The bar shows 2 parts and an unknown whole, so we add.", ["Draw the bar: 650 and 650.", "650 + 650 = 1,300.", "Write 1,300 m."],
           "Pre-teach “to school” and “home” with gestures. Frame: “Omar walks ___ m.”", "Double 650: 600 + 600 and 50 + 50.",
           "Writing 1,300 with no unit. Response: “1,300 what?”", tools=[PW("?", [650, 650], "m", 1300)], say="“What do we know? What do we need?”"),
-        N("We find when the film ends.", "The time line shows the time passing: jump 1 hour, then 30 minutes.", ["Start at 4:15.", "Jump 1 hour: 5:15.", "Jump 30 minutes: 5:45 p.m."],
-          "Pre-teach “lasts”. Frame: “The film ends at ___.”", "Use a real clock and move the hands.", "Writing 4:45 (only 30 minutes). Response: “1 hour AND 30 minutes.”",
+        N("We find when the movie ends.", "The time line shows the time passing: jump 1 hour, then 30 minutes.", ["Start at 4:15.", "Jump 1 hour: 5:15.", "Jump 30 minutes: 5:45 p.m."],
+          "Pre-teach “lasts”. Frame: “The movie ends at ___.”", "Use a real clock and move the hands.", "Writing 4:45 (only 30 minutes). Response: “1 hour AND 30 minutes.”",
           tools=[CL("4:15", "5:45"), {"k": "numberline", "from": 0, "to": 90, "open": True, "jumps": [[0, 60, "1 hour"], [60, 90, "30 min"]]}]),
         N("We find the total cost.", "Total cost means both prices together, so we add.", ["Add the riyals: 4 + 2 = 6.", "Add the dirhams: 50 + 25 = 75 dirhams.", "Total: QR 6.75."],
           "Pre-teach “costs” and “total”. Frame: “The total is QR ___.”", "Play money: QR notes and dh coins.", "Writing QR 6.57. Response: “Line up the decimal points.”",
@@ -167,7 +167,7 @@ finish(L, {
           "Partners: “First I change kg to g.”", "Use the fact card.", "2 − 750 or 750 − 2. Response: “Change 2 kg to grams first.”",
           tools=[PW(2000, [750, "?"], "g", 1250)]),
         N("We find how many cups of 250 mL in 2 L.", "We ask how many 250s fit in 2,000: that is division.", ["2 L = 2,000 mL.", "How many 250s in 2,000?", "4 in 1 L, so 8 in 2 L."],
-          "Pre-teach “holds” and “fill”. Frame: “I can fill ___ cups.”", "Count in 250s: 250, 500, 750, 1,000.", "Writing 4 (only 1 L). Response: “The jug holds 2 L.”",
+          "Pre-teach “holds” and “fill”. Frame: “I can fill ___ cups.”", "Count in 250s: 250, 500, 750, 1,000.", "Writing 4 (only 1 L). Response: “The pitcher holds 2 L.”",
           tools=[GP(2000, 250, "mL")]),
         N("We find Ali's change.", "The bar shows a part (QR 3.75) taken from the whole (QR 10), so we subtract.", ["Change is money back.", "QR 10.00 − QR 3.75 = QR 6.25.", "Write QR 6.25."],
           "Pre-teach “change” = money back. Frame: “Ali gets QR ___ change.”", "Count up with play money: 3.75 to 4, then to 10.",
@@ -182,7 +182,7 @@ finish(L, {
         N("We find the mass of 4 apples.", "★ The bar shows 4 equal parts of 150, so we multiply.", ["150 × 4 = 600.", "Write 600 g."], "Frame: “4 apples are ___ g.”",
           "Double 150 twice: 300, 600.", "Writing 154.", tell="“4 apples, all the same: multiply.”", tools=[EQ(4, 150, "g")]),
         N("We find how much water is left.", "★ Same unit first (1 L = 1,000 mL); the bar shows a part taken away.", ["1 L = 1,000 mL.", "1,000 − 400 = 600 mL."],
-          "Pre-teach “drinks” and “left”. Frame: “___ mL is left.”", "Use the jug picture from We Do.", "1 − 400. Response: “Change 1 L to mL.”",
+          "Pre-teach “drinks” and “left”. Frame: “___ mL is left.”", "Use the pitcher picture from We Do.", "1 − 400. Response: “Change 1 L to mL.”",
           tell="“Look out: L and mL. Make them match.”", tools=[PW(1000, [400, "?"], "mL", 600)]),
         N("We find how long lunch is.", "★★ 12:00 is a friendly time: jump to it, then on to 12:15.", ["11:40 to 12:00: 20 minutes.", "12:00 to 12:15: 15 minutes.", "20 + 15 = 35 minutes."],
           "Frame: “Lunch is ___ minutes long.”", "Use a real clock.", "1,215 − 1,140 = 75. Response: “Jump to 12:00 first.”",
@@ -262,7 +262,7 @@ _add_support(L, {
         _sup(["2 kg is 2 bags of 1,000 g. Open 1 bag.", "Take 750 g from it: 250 g left in it.", "1,000 + 250 = 1,250 g."],
              ["Bar: 2,000 g on top, 750 and ? below.", "Count on from 750 to 1,000 (250), then to 2,000 (1,000): 1,250."], "“Same units first: 2 kg = 2,000 g.”",
              [PW(2000, [750, "?"], "g", 1250), NLT(750, 2000, [[750, 1000, "250"], [1000, 2000, "1,000"]])]),
-        _sup(["Fill a 250 mL cup from a 1 L jug: 4 cups empty it.", "2 L is 2 jugs: 4 + 4 = 8 cups."], ["Bar: 2,000 mL in parts of 250. Count in 250s: 8 parts."],
+        _sup(["Fill a 250 mL cup from a 1 L pitcher: 4 cups empty it.", "2 L is 2 pitchers: 4 + 4 = 8 cups."], ["Bar: 2,000 mL in parts of 250. Count in 250s: 8 parts."],
              "“How many 250s fit in 2,000?”", [GP(2000, 250, "ml"), JUG(2000, 2000, 250)]),
         _sup(["Put out QR 10.", "Pay QR 3.75: change a QR 1 note for 100 dh, pay 75 dh and QR 3.", "Count what is left: QR 6 and 25 dh."],
              ["Number line: count up from 3.75 to 4 (0.25), then to 10 (6). 6.25."], "“Change is money back: subtract.”",
@@ -274,7 +274,7 @@ _add_support(L, {
         _sup(["Use 2 strips of 25 km.", "Put them end to end: 50 km."], ["Bar: ? on top, 25 and 25 below."], "“There and back: add.”", [PW("?", [25, 25], "km", 50)]),
         _sup(["Put 4 cards of 150 g in a row.", "150 + 150 = 300. 300 + 300 = 600 g."], ["Bar: 4 equal parts of 150 g."], "“4 equal apples: multiply.”",
              [EQ(4, 150, "g"), {"k": "scale", "mode": "dial", "value": 600, "max": 1000, "step": 100, "unit": "g"}]),
-        _sup(["Fill a jug to 1,000 mL (1 L).", "Pour out 400 mL.", "Read the jug: 600 mL."], ["Bar: 1,000 mL on top, 400 and ? below."],
+        _sup(["Fill a pitcher to 1,000 mL (1 L).", "Pour out 400 mL.", "Read the pitcher: 600 mL."], ["Bar: 1,000 mL on top, 400 and ? below."],
              "“1 L is 1,000 mL. Take away what Hana drinks.”", [JUG(1000), PW(1000, [400, "?"], "ml", 600)]),
         _sup(["Set a clock to 11:40.", "Move to 12:00: 20 minutes.", "Move to 12:15: 15 more. 20 + 15 = 35."],
              ["Time line: 11:40, jump 20 to 12:00, jump 15 to 12:15."], "“Jump to the next hour first.”",
@@ -292,7 +292,7 @@ _add_support(L, {
              [EQ(2, 6.5, "QR"), PW(20, [13, "?"], "QR", 7)]),
     ],
     "exit": [
-        _sup(["Fill a jug to 1,000 mL.", "Pour 3 cups of 200 mL: 600 mL out.", "Read the jug: 400 mL left."],
+        _sup(["Fill a pitcher to 1,000 mL.", "Pour 3 cups of 200 mL: 600 mL out.", "Read the pitcher: 400 mL left."],
              ["Bar: 1,000 mL on top; 200, 200, 200 and ? below."], "“Find the 3 cups, then what is left.”",
              [JUG(1000), PW(1000, [200, 200, 200, "?"], "ml", 400)]),
         _sup(["Set a clock to 7:15.", "Move back 15 minutes: 7:00.", "Move back 5 more: 6:55."], ["Time line: 7:15 back to 7:00 (15), back to 6:55 (5)."],
@@ -347,7 +347,7 @@ _sb(L, {
     ],
     "wedo": [
         [{"k": "barmodel", "mode": "partwhole", "whole": 2000, "parts": [750, "?"], "unit": "g", "answer": 1250}, {"k": "barbuilder", "story": "A bag of flour has a mass of 2 kg. Sara uses 750 g. Find the mass left.", "target": {"mode": "partwhole", "whole": 2000, "parts": [750, "?"], "unit": "g", "answer": 1250}}, {"k": "numberline", "from": 750, "to": 2000, "open": True, "jumps": [[750, 1000, "250"], [1000, 2000, "1,000"]]}],
-        [{"k": "barmodel", "mode": "group", "total": 2000, "each": 250, "groups": "?", "unit": "mL", "answer": 8}, {"k": "barbuilder", "story": "A jug holds 2 L of water. Each cup holds 250 mL. Find the number of cups you can fill.", "target": {"mode": "group", "total": 2000, "each": 250, "groups": "?", "unit": "mL", "answer": 8}}, {"k": "numberline", "from": 0, "to": 2000, "step": 250, "labels": "all", "marks": [2000]}],
+        [{"k": "barmodel", "mode": "group", "total": 2000, "each": 250, "groups": "?", "unit": "mL", "answer": 8}, {"k": "barbuilder", "story": "A pitcher holds 2 L of water. Each cup holds 250 mL. Find the number of cups you can fill.", "target": {"mode": "group", "total": 2000, "each": 250, "groups": "?", "unit": "mL", "answer": 8}}, {"k": "numberline", "from": 0, "to": 2000, "step": 250, "labels": "all", "marks": [2000]}],
         [{"k": "coins", "bills": [1, 5, 10], "coins": [50, 25], "price": "QR 3.75"}, {"k": "barbuilder", "story": "Ali has QR 10. Ali buys juice for QR 3.75. Find the change.", "target": {"mode": "partwhole", "whole": 10, "parts": [3.75, "?"], "unit": "QR", "answer": 6.25}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3.75, "?"], "unit": "QR", "answer": 6.25}],
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 45, "total": "?", "unit": "minutes", "answer": 180}, {"k": "barbuilder", "story": "Football practice is 45 minutes each day. Find the total minutes in 4 days.", "target": {"mode": "equal", "groups": 4, "each": 45, "total": "?", "unit": "minutes", "answer": 180}}, {"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}],
     ],
@@ -362,7 +362,7 @@ _sb(L, {
         [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 6.5, "total": "?", "unit": "QR", "answer": 13.0}, {"k": "barbuilder", "story": "Omar has QR 20. Omar buys 2 books. Each book costs QR 6.50. 1. Find the total cost. 2. Find the change.", "target": {"mode": "equal", "groups": 2, "each": 6.5, "total": "?", "unit": "QR", "answer": 13.0}}],
     ],
     "exit": [
-        [{"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barbuilder", "story": "A jug has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.", "target": {"mode": "partwhole", "whole": 1000, "parts": [200, 200, 200, "?"], "unit": "ml", "answer": 400}}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [1000]}],
+        [{"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barbuilder", "story": "A pitcher has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.", "target": {"mode": "partwhole", "whole": 1000, "parts": [200, 200, 200, "?"], "unit": "ml", "answer": 400}}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [1000]}],
         [{"k": "clock", "time": "6:55", "to": "7:15"}, {"k": "timeline", "start": "6:55", "end": "7:15", "ticks": 5}],
     ],
 })

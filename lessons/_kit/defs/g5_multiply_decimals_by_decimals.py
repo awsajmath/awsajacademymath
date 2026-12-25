@@ -95,8 +95,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.B.7"
+# ---------- Our custom guide (Guide D format), keyed to problem types ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.B.7"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Multiply two decimals with a hundredths grid (one factor as columns, one as rows, the overlap is the product), then with a whole-number fact: tenths × tenths = hundredths. “___ tenths × ___ tenths = ___ hundredths.”</p>

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "How many tens are in 300?",
    "look_for": {
     "right": "5: 340 · 6: 50 · 7: 30",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 5,241 × 100?",
    "look_for": {
     "right": "1: 524,100; 5,241 · 2: No. 4,600 and 920. × 10 twice is × 100.",
@@ -228,7 +228,7 @@
   },
   {
    "n": 26,
-   "say": "Work backwards.",
+   "say": "Work backward.",
    "ask": "What times 100 makes 52,000?",
    "look_for": {
     "right": "520; 3,060",

@@ -98,7 +98,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Pour 100 mL cups into a 1 L jug until it is full.",
+   "example": "Pour 100 mL cups into a 1 L pitcher until it is full.",
    "sources": [
     "Check 6",
     "Check 7",
@@ -113,15 +113,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
    "per": "group",
    "per_amount": 2,
    "class_total": 8,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Pour 2 bottles of 500 mL into a 1 L jug.",
+   "example": "Pour 2 bottles of 500 mL into a 1 L pitcher.",
    "sources": [
     "Check 6",
     "Check 7",
@@ -215,7 +215,7 @@
  "screen_tools": [
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "barmodel",
@@ -234,6 +234,6 @@
    "name": "Grid paper"
   }
  ],
- "support_line": "A 1 L jug, 100 mL cups, water, a 1,000 bar mat, base ten flats.",
+ "support_line": "A 1 L pitcher, 100 mL cups, water, a 1,000 bar mat, base ten flats.",
  "problems_scanned": 36
 }

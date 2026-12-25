@@ -200,7 +200,7 @@ for p, g in zip(L["youdo"], [
         tell="“Say how many places before you write.”",
         ell="Say the stem for each line.", tier2="Place value chart for each line.",
         watch="Writing 2,653 for 26.53 × 10. “× 10 is 1 place: 265.3.”"),
-    _gd(point="★★ Missing numbers: work backwards.",
+    _gd(point="★★ Missing numbers: work backward.",
         steps="1. Compare the digits. 2. Count how many places they moved. 3. 1 place: × 10. 2: × 100. 3: × 1,000.",
         tell="“The digits are the same. How many places did they move?”",
         ell="Frame: “The digits moved ___ places, so it is × ___.”", tier2="Write both numbers on one chart.",

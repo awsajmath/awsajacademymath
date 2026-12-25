@@ -242,7 +242,7 @@
     ["5.5 × ? = 5,500. Count how many places each digit moved left.", {"k": "pv", "cols": "Th H T O . t h th", "rows": ["5.5", "5,500"], "move": [0, 1]}],
     ["1 place is × 10. 2 places is × 100. 3 places is × 1,000. Match your count.", {"k": "tab", "head": ["Digits move left", "Multiply by"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]]}],
     ["1.03 × 100: every digit moves 2 places left.", {"k": "pv", "cols": "Th H T O . t h th", "rows": ["1.03", "???"], "move": [0, 1]}],
-    ["? × 10 = 30.44. Work backwards: ÷ 10 moves every digit 1 place right.", {"k": "pv", "cols": "Th H T O . t h th", "rows": ["30.44", "?.???"], "move": [0, 1]}],
+    ["? × 10 = 30.44. Work backward: ÷ 10 moves every digit 1 place right.", {"k": "pv", "cols": "Th H T O . t h th", "rows": ["30.44", "?.???"], "move": [0, 1]}],
     ["So write the 3 missing numbers.", {"k": "eq", "rows": ["5.5 × ? = 5,500", "1.03 × 100 = ?", "? × 10 = 30.44"]}]
    ]
   }

@@ -100,13 +100,13 @@ L = dict(
         dict(prompt="Sort: curved surface or no curved surface.", wide=True,
              svg=sortpic(["cube", "cylinder", "sphere", "cuboid", "cone"], ["curved surface", "no curved surface"]),
              a="curved surface: B, C, E · no curved surface: A, D",
-             notes="SAY: 'Our rule: does the shape have a curved surface?' Feel a real tin: the side is curved. Point to A, the cube: all faces flat, so no curved surface. Write A in that hoop. Do B to E. Students say: 'The cone goes in this group because it has a curved surface.'"),
+             notes="SAY: 'Our rule: does the shape have a curved surface?' Feel a real can: the side is curved. Point to A, the cube: all faces flat, so no curved surface. Write A in that hoop. Do B to E. Students say: 'The cone goes in this group because it has a curved surface.'"),
         dict(prompt="Circle the odd one out.", svg=vsolids(["cylinder", "tall", "cylinder", "cylinder"], 90, ["green", "green", "green", "green"]),
-             work=choices(["A", "B", "C", "D"]) + frame(f'The odd one out is the {GAP}.'), a="B. The odd one out is the cuboid. It is the only one with no curved surface.",
-             notes="ASK: 'What is the same about 3 of the shapes?' They are cylinders: they have a curved surface. SAY: 'The cuboid is the odd one out because it is the only one with no curved surface.' ASK: 'Is there another answer?' (D is lying down, but it is still a cylinder.)"),
+             work=choices(["A", "B", "C", "D"]) + frame(f'The odd one out is the {GAP}.'), a="B. The odd one out is the rectangular prism. It is the only one with no curved surface.",
+             notes="ASK: 'What is the same about 3 of the shapes?' They are cylinders: they have a curved surface. SAY: 'The rectangular prism is the odd one out because it is the only one with no curved surface.' ASK: 'Is there another answer?' (D is lying down, but it is still a cylinder.)"),
     ],
     wedo=[
-        dict(prompt="Tick the shape that can go in the group.", svg=svg.side_by_side(shoops(["has a curved surface"], [["sphere", "cylinder"]], w=280, h=200, write=False),
+        dict(prompt="Check off the shape that can go in the group.", svg=svg.side_by_side(shoops(["has a curved surface"], [["sphere", "cylinder"]], w=280, h=200, write=False),
                                                                          vsolids(["pyramid", "cone", "tetra"], 80, ["red", "yellow", "blue"]), gap=30),
              work=choices(["A", "B", "C"]), a="B, the cone",
              notes="ASK: 'What is the rule for this group?' A curved surface. Feel each shape: the pyramids have flat faces only. The cone has a curved surface, so it goes in the group."),
@@ -117,11 +117,11 @@ L = dict(
         dict(prompt="Sort: fewer than 6 faces or 6 faces.", wide=True,
              svg=sortpic(["cube", "pyramid", "cuboid", "tetra", "prism"], ["fewer than 6 faces", "6 faces"]),
              a="fewer than 6 faces: B, D, E · 6 faces: A, C",
-             notes="Count the faces of each shape with a real one: cube 6, pyramid 5, cuboid 6, triangle-based pyramid 4, prism 5. ASK: 'Why are the cube and the cuboid in the same group again?' They both have 6 faces, 12 edges and 8 vertices."),
+             notes="Count the faces of each shape with a real one: cube 6, pyramid 5, rectangular prism 6, triangle-based pyramid 4, prism 5. ASK: 'Why are the cube and the rectangular prism in the same group again?' They both have 6 faces, 12 edges and 8 vertices."),
         dict(prompt="Sort: rolls or does not roll.", wide=True,
              svg=sortpic(["cube", "sphere", "pyramid", "cylinder", "cuboid", "cone"], ["rolls", "does not roll"]),
              a="rolls: B, D, F · does not roll: A, C, E",
-             notes="Try it with real shapes on a tray. SAY: 'A shape rolls on its curved surface.' Sphere, cylinder and cone roll. Cube, pyramid and cuboid only slide: all their faces are flat. ASK: 'Which shapes can also stack?' (The cylinder: on its flat face.)"),
+             notes="Try it with real shapes on a tray. SAY: 'A shape rolls on its curved surface.' Sphere, cylinder and cone roll. Cube, pyramid and rectangular prism only slide: all their faces are flat. ASK: 'Which shapes can also stack?' (The cylinder: on its flat face.)"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the odd one out.", svg=mh(vsolids(["pyramid", "pyramid", "pyramid", "cone"], 90, ["blue", "blue", "blue", "blue"]), 30),
@@ -140,7 +140,7 @@ L = dict(
         dict(stars=3, wide=True, prompt="Make your own rule. Write the labels. Sort.",
              svg=sortpic(["cube", "pyramid", "sphere", "prism", "tetra", "cuboid"], [None, None]),
              a="e.g. has a triangle face: B, D, E · no triangle face: A, C, F (or curved surface: C · no curved surface: A, B, D, E, F)"),
-        dict(wide=True, stars=3, prompt="Khadija asks: “Why are the cube and the cuboid always in the same group?” Complete.",
+        dict(wide=True, stars=3, prompt="Khadija asks: “Why are the cube and the rectangular prism always in the same group?” Complete.",
              svg=vsolids(["cube", "cuboid"], 110, ["yellow", "blue"], letters=False, names=True),
              work=frame(f'They both have {BOX} faces.') + frame(f'They both have {BOX} vertices.'), a="They both have 6 faces and 8 vertices (and 12 edges)."),
     ],
@@ -162,17 +162,17 @@ L["guide"] = {
 <h4>Avoid</h4><p>Sorting by color or size. A group with no rule. Formal Venn or Carroll diagrams.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Subtract facts, name a shape, count in 5s, subtract 2-digit numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a cone.</li><li>Faces of a cube: 6.</li><li>Vertices of a square-based pyramid: 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot name cube, cuboid, sphere, cylinder, cone and pyramid, or point to a face and a vertex, re-teach with real shapes first (instructional assistant pre-teach: 3 cuboids and a cone, find the odd one out).</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot name cube, rectangular prism, sphere, cylinder, cone and pyramid, or point to a face and a vertex, re-teach with real shapes first (instructional assistant pre-teach: 3 rectangular prisms and a cone, find the odd one out).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put shapes into groups by a rule</li><li><b>curved surface</b> = a round surface, not flat</li><li><b>odd one out</b> = the one that is different</li></ul>
 <h4>Teacher words</h4><ul><li>“How can you sort these shapes?”</li><li>“Which group does this shape go in? How do you know?”</li><li>“Which shape is the odd one out? Why?”</li><li>“Is there another way to sort them?”</li></ul>
 <h4>Routine</h4><p>Hold it, feel or count, place it, say the rule, check.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Sort by one clear rule: curved surface or no curved surface.</li><li>Odd one out: name the rule that makes it different.</li></ol>
 <h4>Watch for</h4><ul><li><b>Sorting by color:</b> “Color is not about the shape. Feel it: flat or curved?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A places a shape in a hoop, partner B says the rule with the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>The pyramid in 6 or more vertices:</b> “Count: 4 at the bottom and 1 at the top. 5.”</li><li><b>Cube and cuboid in different groups:</b> “Count the faces of both: 6.”</li><li><b>The cube rolls (like a dice):</b> “It tips over. No curved surface, so it does not roll.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>The pyramid in 6 or more vertices:</b> “Count: 4 at the bottom and 1 at the top. 5.”</li><li><b>Cube and rectangular prism in different groups:</b> “Count the faces of both: 6.”</li><li><b>The cube rolls (like a die):</b> “It tips over. No curved surface, so it does not roll.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real shapes and 2 hoops on every table. Check every student's first ★ problem within 2 minutes. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: odd one out and the curved surface sort, said with the stem. Leave the vertex sort, “make your own rule” and Khadija until one-rule sorting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cube, cuboid, sphere: the sphere is the odd one out, the only one with a curved surface. Shows: sorts by a property and says why.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cube, rectangular prism, sphere: the sphere is the odd one out, the only one with a curved surface. Shows: sorts by a property and says why.</li></ul>
 <h4>Show call</h4><p>Show a cube, a sphere and a cylinder. “Sort these into curved surface and no curved surface. Which is the odd one out, and why?” (The cube: the only one with no curved surface.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ goes in this group because it has ___.” “The ___ is the odd one out because it is the only one that ___.” “I sorted the shapes by ___.”</p><h4>Support</h4><p>Real 3D shapes, 2 hoops or string circles, rule cards, a feely bag.</p>""",
@@ -185,7 +185,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the cone.", steps=["Look at A, B and C.", "A cone has 1 circle face and a point.", "Circle B."],
         tools=[T3("cylinder", "cone", "pyramid")],
         point="Name a cone.", say="“Which is a cone? How do you know?”", ell="Point to each shape as you say its name.",
-        tier2="Hold a real cone, tin and pyramid.", watch="Choosing the pyramid (it has a point too). Response: “Is the bottom a circle or a square?”",
+        tier2="Hold a real cone, can and pyramid.", watch="Choosing the pyramid (it has a point too). Response: “Is the bottom a circle or a square?”",
         stuck="Gate: if naming 3D shapes is not secure, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we count the faces of a cube.", steps=["Touch a face.", "Turn the cube and touch each new face.", "Count: 6."],
         tools=[S3("cube", ["faces"])],
@@ -198,7 +198,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: sort, curved surface, odd one out.",
                        point="We sort by a rule about the shape: something we can feel or count.",
-                       ell="Pre-teach 3 words: sort, curved surface, odd one out. Run a finger over a tin (curved) and a box (flat); chorus each word.",
+                       ell="Pre-teach 3 words: sort, curved surface, odd one out. Run a finger over a can (curved) and a box (flat); chorus each word.",
                        student="“The ___ goes in this group because it has ___.” Rehearse: choral, partner, on your own.",
                        tier2="Real shapes and 2 labeled hoops on the table; place, then say.")
 for p, g in zip(L["ido"], [
@@ -211,8 +211,8 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we find the odd one out.",
         steps=["Look at all 4 shapes.", "What is the same about 3 of them?", "Find the one that is different.", "Say why."],
         tools=[T3("cylinder", "cuboid")],
-        point="The odd one out is the only one that is different: the cuboid has no curved surface.", say="“What is the same about 3 of the shapes?”",
-        student="“The cuboid is the odd one out because it is the only one with no curved surface.”",
+        point="The odd one out is the only one that is different: the rectangular prism has no curved surface.", say="“What is the same about 3 of the shapes?”",
+        student="“The rectangular prism is the odd one out because it is the only one with no curved surface.”",
         ell="Teach “odd one out” = the one that is different.", tier2="Real cylinders and one box; feel each.",
         watch="Choosing D because it lies down. Response: “Turn it up. Is it still a cylinder?”"),
 ]): p["guide"] = g
@@ -232,7 +232,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we sort shapes by faces.",
         steps=["Count the faces of each shape.", "Is it 6? Write it in 6 faces.", "Fewer? Write it in fewer than 6 faces."],
         tools=[T3("cube", "pyramid", "cuboid", "tetra", "prism")],
-        point="Sort by counting faces; the cube and the cuboid both have 6.", say="“Why are the cube and the cuboid together again?”", student="“They both have 6 faces.”",
+        point="Sort by counting faces; the cube and the rectangular prism both have 6.", say="“Why are the cube and the rectangular prism together again?”", student="“They both have 6 faces.”",
         ell="Frame: “The ___ has ___ faces.”", tier2="Sticky dots on each face of real shapes.",
         watch="Putting the prism in 6 faces. Response: “Count: 2 triangles and 3 rectangles. 5.”"),
     _gd(intro="In this problem we sort shapes: rolls or does not roll.",
@@ -240,7 +240,7 @@ for p, g in zip(L["wedo"], [
         tools=[T3("cube", "sphere", "pyramid", "cylinder", "cuboid", "cone")],
         point="A shape rolls on a curved surface; flat faces only slide.", say="“Why does it roll?”", student="“The sphere rolls because it has a curved surface.”",
         ell="Act out “roll” and “slide” with real shapes.", tier2="Test every shape on a tray.",
-        watch="Saying the cube rolls (like a dice in a game). Response: “It tips over. It does not roll: no curved surface.”"),
+        watch="Saying the cube rolls (like a die in a game). Response: “It tips over. It does not roll: no curved surface.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the odd one out.", steps=["Look at all 4 shapes.", "What is the same about 3?", "Circle the one that is different."],
@@ -278,9 +278,9 @@ for p, g in zip(L["youdo"], [
         point="★★★ Choose a rule, label the hoops, sort.", tell="“Pick a rule you can feel or count.”",
         ell="Frame: “I sorted the shapes by ___.”", tier2="Offer 2 rule cards: curved surface, triangle face.",
         watch="Sorting by color. Response: “Now sort by a rule about the shape.”", reveals="More than one answer. Skip if overloaded."),
-    _gd(intro="In this problem we explain why the cube and cuboid go together.", steps=["Count the faces of each: 6.", "Count the vertices of each: 8.", "Write the numbers."],
+    _gd(intro="In this problem we explain why the cube and rectangular prism go together.", steps=["Count the faces of each: 6.", "Count the vertices of each: 8.", "Write the numbers."],
         tools=[T3("cube", "cuboid")],
-        point="★★★ A cube and a cuboid have the same number of faces, edges and vertices.", tell="“Count both shapes. Are the numbers the same?”",
+        point="★★★ A cube and a rectangular prism have the same number of faces, edges and vertices.", tell="“Count both shapes. Are the numbers the same?”",
         ell="Frame: “They both have ___ faces.”", tier2="Hold a real cube and a box together.",
         watch="Saying “they are the same shape”. Response: “Not the same shape. What numbers are the same?”", reveals="Skip if overloaded."),
 ]): p["guide"] = g
@@ -288,7 +288,7 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find the odd one out and say why.", steps=["Look at the 3 shapes.", "Circle the odd one out.", "Write why."],
         tools=[T3("cube", "cuboid", "sphere")],
         point="The sphere is the only one with a curved surface.", reveals="C. Sorts by a property and says why.", ell="Read the words aloud.",
-        tier2="Allow real shapes on the desk.", watch="Choosing the cube or cuboid by size. Note it for tomorrow."),
+        tier2="Allow real shapes on the desk.", watch="Choosing the cube or rectangular prism by size. Note it for tomorrow."),
     _gd(intro="In this problem we find the shape that rolls.", steps=["Look at each shape.", "Which has a curved surface?", "Circle it."],
         tools=[T3("cuboid", "cylinder", "pyramid")],
         point="A shape with a curved surface rolls.", reveals="B. Links rolling to a curved surface.", ell="Act out “roll”.",
@@ -328,14 +328,14 @@ add_support(L, {
     ],
     "ido": [
         _hoops("curved surface", "no curved surface", "can it roll? Feel for a curved part.", ["cube", "cylinder", "sphere", "cuboid", "cone"], ["faces"]),
-        _odd(["cylinder", "cuboid"], "cuboid", "3 have a curved surface. The cuboid has only flat faces."),
+        _odd(["cylinder", "cuboid"], "cuboid", "3 have a curved surface. The rectangular prism has only flat faces."),
     ],
     "wedo": [
         _hoops("rolls", "does not roll", "push it gently on the table.", ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"]),
         S(["Put out the shapes in their groups.", "Count the vertices of each shape again.", "The pyramid has 5: it moves to fewer than 6."], ["Write the vertices under each shape.", "Check each one with the rule."],
           "“Check every shape with the rule.”", [SH3(["sphere", "cylinder", "cube", "square pyramid", "triangular prism"], show=["vertices"])]),
         _hoops("fewer than 6 faces", "6 faces", "put a sticky note on each face and count.", ["cube", "square pyramid", "cuboid", "triangular pyramid", "triangular prism"], ["faces"]),
-        S(["Look at the group: what is the same?", "Each one has a point at the top.", "Test A, B and C: the cone has a point."], ["Write the rule under the group.", "Tick the shape that follows it."],
+        S(["Look at the group: what is the same?", "Each one has a point at the top.", "Test A, B and C: the cone has a point."], ["Write the rule under the group.", "Check off the shape that follows it."],
           "“Find the rule first.”", [SH3(["square pyramid", "cone", "triangular pyramid"], show=["vertices"])]),
     ],
     "youdo": [
@@ -351,7 +351,7 @@ add_support(L, {
           [SH3("triangular prism", show=["vertices"])]),
         S(["Put out the 6 shapes.", "Pick a rule: a triangle face? A curved surface?", "Test each shape and sort it."], ["Draw 2 hoops. Write your rule on one, “not” on the other."],
           "“Choose a rule. Test every shape.”", [SH3(["cube", "square pyramid", "sphere", "triangular prism", "triangular pyramid", "cuboid"], show=["faces"])]),
-        S(["Hold a cube and a cuboid.", "Count the faces: 6 and 6.", "Count the vertices: 8 and 8."], ["Draw both. Write faces and vertices under each."], "“Both have 6 faces and 8 vertices.”",
+        S(["Hold a cube and a rectangular prism.", "Count the faces: 6 and 6.", "Count the vertices: 8 and 8."], ["Draw both. Write faces and vertices under each."], "“Both have 6 faces and 8 vertices.”",
           [SH3(["cube", "cuboid"], show=["faces", "vertices"])]),
     ],
     "exit": [
@@ -390,33 +390,33 @@ _sb(L, {
         [{"k": "tenframe", "count": 8, "count2": 5, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 5], "answer": 13}],
     ],
     "prereq": [
-        [{"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "can"]}],
         [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}],
         [{"k": "shapes3d", "shape": "square pyramid", "show": ["vertices"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid"], "objects": ["box"]}],
     ],
     "ido": [
-        [{"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere", "cuboid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cylinder", "sphere"], "objects": ["ball", "box", "dice", "party hat", "tin"]}, {"k": "venn", "rules": ["curved surface"], "items": ["cube", "cylinder", "sphere", "cuboid", "cone"], "type": "carroll"}],
-        [{"k": "shapes3d", "shapes": ["cylinder", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cuboid"], "objects": ["box", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere", "cuboid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cylinder", "sphere"], "objects": ["ball", "box", "dice", "party hat", "can"]}, {"k": "venn", "rules": ["curved surface"], "items": ["cube", "cylinder", "sphere", "cuboid", "cone"], "type": "carroll"}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cuboid"], "objects": ["box", "can"]}],
     ],
     "wedo": [
-        [{"k": "shapes3d", "shapes": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "square pyramid"], "objects": ["ball", "box", "dice", "party hat", "tin"]}, {"k": "sorter", "items": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"], "groups": ["rolls", "does not roll"]}],
-        [{"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "triangular prism"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder", "cube"], "objects": ["ball", "box", "dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "square pyramid"], "objects": ["ball", "box", "dice", "party hat", "can"]}, {"k": "sorter", "items": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"], "groups": ["rolls", "does not roll"]}],
+        [{"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "triangular prism"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder", "cube"], "objects": ["ball", "box", "dice", "can"]}],
         [{"k": "shapes3d", "shapes": ["cube", "square pyramid", "cuboid", "triangular pyramid", "triangular prism"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "square pyramid", "cuboid"], "objects": ["box", "dice"]}, {"k": "sorter", "items": ["cube", "square pyramid", "cuboid", "triangular pyramid", "triangular prism"], "groups": ["fewer than 6 faces", "6 faces"]}],
         [{"k": "shapes3d", "shapes": ["square pyramid", "cone", "triangular pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone", "triangular pyramid"], "objects": ["box", "party hat"]}],
     ],
     "youdo": [
         [{"k": "shapes3d", "shapes": ["square pyramid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone"], "objects": ["box", "party hat"]}],
         [{"k": "shapes3d", "shapes": ["cube", "sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere"], "objects": ["ball", "dice"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder", "cube", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cube", "cone"], "objects": ["box", "dice", "party hat", "tin"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}],
-        [{"k": "shapes3d", "shapes": ["cylinder", "sphere", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "sphere", "cone"], "objects": ["ball", "party hat", "tin"]}],
-        [{"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder", "cube"], "objects": ["ball", "box", "dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cube", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cube", "cone"], "objects": ["box", "dice", "party hat", "can"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "sphere", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "sphere", "cone"], "objects": ["ball", "party hat", "can"]}],
+        [{"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder", "cube"], "objects": ["ball", "box", "dice", "can"]}],
         [{"k": "shapes3d", "shapes": ["triangular prism"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["triangular prism"], "objects": ["box"]}],
         [{"k": "shapes3d", "shapes": ["cube", "square pyramid", "sphere", "triangular prism", "triangular pyramid", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "square pyramid", "sphere"], "objects": ["ball", "box", "dice"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}],
         [{"k": "shapes3d", "shapes": ["cube", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid"], "objects": ["box", "dice"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}],
     ],
     "exit": [
         [{"k": "shapes3d", "shapes": ["cube", "cuboid", "sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid", "sphere"], "objects": ["ball", "box", "dice"]}],
-        [{"k": "shapes3d", "shapes": ["cuboid", "cylinder", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid", "cylinder", "square pyramid"], "objects": ["box", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cuboid", "cylinder", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid", "cylinder", "square pyramid"], "objects": ["box", "can"]}],
     ],
 })
 _sst(L, {
@@ -427,13 +427,13 @@ _sst(L, {
         ({"k": "tenframe", "count": 8, "count2": 5, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}),
     ],
     "prereq": [
-        ({"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "can"]}),
         ({"k": "shapes3d", "shapes": ["cube"], "show": ["faces"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
         ({"k": "shapes3d", "shapes": ["square pyramid"], "show": ["vertices"]}, {"k": "shapes3d", "shape": "square pyramid", "show": ["vertices"]}),
     ],
     "ido": [
         ({"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere", "cuboid", "cone"], "show": ["faces"]}, {"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere", "cuboid", "cone"]}),
-        ({"k": "shapes3d", "shapes": ["cylinder", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cuboid"], "objects": ["box", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cuboid"], "objects": ["box", "can"]}),
     ],
     "wedo": [
         ({"k": "shapes3d", "shapes": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"]}, {"k": "sorter", "items": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"], "groups": ["rolls", "does not roll"]}),
@@ -445,15 +445,15 @@ _sst(L, {
         ({"k": "shapes3d", "shapes": ["square pyramid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone"], "objects": ["box", "party hat"]}),
         ({"k": "shapes3d", "shapes": ["cube", "sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere"], "objects": ["ball", "dice"]}),
         ({"k": "shapes3d", "shapes": ["cylinder", "cube", "cone", "square pyramid"], "show": ["faces"]}, {"k": "shapes3d", "shapes": ["cylinder", "cube", "cone", "square pyramid"]}),
-        ({"k": "shapes3d", "shapes": ["cylinder", "sphere", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "sphere", "cone"], "objects": ["ball", "party hat", "tin"]}),
-        ({"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder", "cube"], "objects": ["ball", "box", "dice", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "sphere", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "sphere", "cone"], "objects": ["ball", "party hat", "can"]}),
+        ({"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder", "cube"], "objects": ["ball", "box", "dice", "can"]}),
         ({"k": "shapes3d", "shapes": ["triangular prism"], "show": ["vertices"]}, {"k": "shapes3d", "shapes": ["triangular prism"]}),
         ({"k": "shapes3d", "shapes": ["cube", "square pyramid", "sphere", "triangular prism", "triangular pyramid", "cuboid"], "show": ["faces"]}, {"k": "shapes3d", "shapes": ["cube", "square pyramid", "sphere", "triangular prism", "triangular pyramid", "cuboid"]}),
         ({"k": "shapes3d", "shapes": ["cube", "cuboid"], "show": ["faces", "vertices"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
     ],
     "exit": [
         ({"k": "shapes3d", "shapes": ["cube", "cuboid", "sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid", "sphere"], "objects": ["ball", "box", "dice"]}),
-        ({"k": "shapes3d", "shapes": ["cuboid", "cylinder", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid", "cylinder", "square pyramid"], "objects": ["box", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cuboid", "cylinder", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid", "cylinder", "square pyramid"], "objects": ["box", "can"]}),
     ],
 })
 
@@ -474,7 +474,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='sort', prompt='Sort the shapes into the groups.', groups={'curved surface': ['B', 'C', 'E'], 'no curved surface': ['A', 'D']}, correct_when='Sorts: curved surface: B, C, E · no curved surface: A, D', tool={'k': 'shapes3d', 'shapes': ['cube', 'cylinder', 'sphere', 'cuboid', 'cone']}),
-        dict(mode='point', prompt='Point to the odd one out.', at=2, correct_when='Points to B. The odd one out is the cuboid. It is the only one with no curved surface.', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cuboid']}),
+        dict(mode='point', prompt='Point to the odd one out.', at=2, correct_when='Points to B. The odd one out is the rectangular prism. It is the only one with no curved surface.', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cuboid']}),
     ],
     "wedo": [
         dict(mode='sort', prompt='Sort the shapes into the groups.', groups={'rolls': ['B', 'D', 'F'], 'does not roll': ['A', 'C', 'E']}, correct_when='Sorts: rolls: B, D, F · does not roll: A, C, E', tool={'k': 'shapes3d', 'shapes': ['cube', 'sphere', 'square pyramid', 'cylinder', 'cuboid', 'cone']}),

@@ -7,7 +7,7 @@ Keyed by (lesson id, problem label), the lesson problem the item is made from:
                choice item). Only the item gets split; the lesson itself is unchanged.
     fix        the choice item: the key and `accept` become the exact choice text (`multi`: every right choice, for
                "circle all" questions, which the Form makes a checkbox question), and `mistakes` names the common
-               mistake behind each wrong choice. The key page prints them after the answer, in brackets.
+               mistake behind each wrong choice. The key page prints them after the answer, in parentheses.
 Every fixed item prints its choices as option 5 (DESIGN_RULES 2): a blue letter circle, then the bare choice, one per
 line at the bottom of the card. Number answers of split items get one box per digit (DESIGN_RULES 1).
 """
@@ -173,7 +173,7 @@ def _nbt_mistakes(ch, it):
 
 
 def _val(e):
-    """the value of an expression with ×, ÷, +, − and brackets (order of operations), to check the G5 key."""
+    """the value of an expression with ×, ÷, +, − and parentheses (order of operations), to check the G5 key."""
     from fractions import Fraction
     s = e.replace('×', '*').replace('÷', '/').replace('−', '-')
     s = re.sub(r'(\d+)', r'Fraction(\1)', s)

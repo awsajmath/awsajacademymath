@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "Which is longest: 1 cm, 1 m or 1 mm?",
    "look_for": {
     "right": "5: 3,400 · 6: 25 · 7: 1 m",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 1.5 m in cm?",
    "look_for": {
     "right": "1: 4,000 m. 9 m. · 2: 1.5 m = 150 cm. 1.5 m is greater.",

@@ -100,7 +100,7 @@
     var words = Ld && Ld.keyWords && Ld.keyWords.length ? Ld.keyWords.map(function (k) { return k.w; }).join(", ") : "";
     var lessonRt = [["Start", "Warm-up on the board, about 4 minutes"], ["Learn", "I Do with the model" + (words ? "; words: " + words : "")], ["Together", "We Do: partners take turns, say the stem"], ["Alone", "You Do: check each first ★ problem"], ["Check", "Exit ticket"], ["Done", "Collect the exit tickets: they sort tomorrow's groups"]];
     var smallSay = Pd ? sayLines(Pd, 4) : [];
-    var smallRt = [["Start", "Sit at the table. Whiteboards and pens out."], ["Model", "Do one problem with the slides. Read the SAY lines."], ["Together", "3 problems: each child says the stem, then writes."], ["Alone", "2 problems each, on whiteboards."], ["Stuck", Pd ? ifStuck(Pd) : "Point to the first step and say it together."], ["Done", "Tick the group page: got it / not yet."]];
+    var smallRt = [["Start", "Sit at the table. Whiteboards and pens out."], ["Model", "Do one problem with the slides. Read the SAY lines."], ["Together", "3 problems: each child says the stem, then writes."], ["Alone", "2 problems each, on whiteboards."], ["Stuck", Pd ? ifStuck(Pd) : "Point to the first step and say it together."], ["Done", "Check off the group page: got it / not yet."]];
     var wu = paper(pj, "warmup"), hw = paper(pj, "homework");
     var ixl = typeof ixlForLesson === "function" && gid ? ixlForLesson(gid, L.title).slice(0, 2) : [];
     var WORK = {

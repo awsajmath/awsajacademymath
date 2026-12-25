@@ -1,0 +1,628 @@
+{
+ "id": "G3_Polygons",
+ "module": "g3_polygons",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(prompt=\"Count the sides. Write the name.\", svg=pshape(\"pent_irr\", 80), stars=1, work=fr(\"It is a {B}.\"), a=\"pentagon (5 straight sides)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;pentagon&quot;, &quot;regular&quot;: false}], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we name a shape with sides that are not equal.</p><h4>Teaching point</h4><p>5 straight sides: a pentagon. The sides do not need to be equal.</p><h4>How to do it</h4><ol><li>Mark each side as you count: 5.</li><li>Write pentagon.</li></ol><h4>ELL access</h4><p>Students say: “I count the *straight sides*. | [5] straight sides: / it is a [pentagon].”</p><h4>Tier 2-3 access</h4><p>Partly done: 3 sides are marked. Student marks the other 2 and counts.</p><h4>Watch for</h4><p>Saying it is not a pentagon because it looks different. Response: “Count the sides. Any closed shape with 5 straight sides is a pentagon.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;pentagon&quot;, &quot;regular&quot;: false}], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a shape with 5 sides on a geoboard.</li><li>Put a counter on each side as you count.</li></ol><h5>Visual</h5><ol><li>Point to each side.</li><li>Number the sides, starting at 1.</li></ol><h5>Teacher words</h5><p>“5 straight sides: a pentagon. It is irregular, but it is still a pentagon.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;pentagon&quot;, &quot;regular&quot;: false}], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 6, &quot;shapes&quot;: [[[1, 0], [4, 1], [4, 4], [1, 4], [0, 2]]], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div>",
+   "steps": {
+    "goal": "We find: the name of the shape.",
+    "steps": [
+     "Start at the top. Number the sides: 1, 2, 3.",
+     "Go on around the shape: 4, 5.",
+     "Look at the table. The number of sides tells the name.",
+     "So 5 straight sides: it is a pentagon."
+    ],
+    "why": "It has 5 straight sides. The sides are not equal, but it is still a pentagon.",
+    "say": [
+     "I count the sides.",
+     "5 straight sides.",
+     "It is a pentagon."
+    ],
+    "answer": "It is a pentagon.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make this shape on a geoboard with a rubber band.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         164,
+         136
+        ],
+        "marks": [
+         [
+          "dot",
+          62,
+          18,
+          "g"
+         ],
+         [
+          "dot",
+          146,
+          34,
+          "g"
+         ],
+         [
+          "dot",
+          126,
+          114,
+          "g"
+         ],
+         [
+          "dot",
+          38,
+          118,
+          "g"
+         ],
+         [
+          "dot",
+          18,
+          62,
+          "g"
+         ],
+         [
+          "path",
+          "M62 18L146 34L126 114L38 118L18 62Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a counter on one side. Go around. One counter on each side.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         164,
+         136
+        ],
+        "marks": [
+         [
+          "dot",
+          104.0,
+          26.0,
+          "r"
+         ],
+         [
+          "dot",
+          136.0,
+          74.0,
+          "r"
+         ],
+         [
+          "dot",
+          82.0,
+          116.0,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep going to the start. Then count the counters.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         164,
+         136
+        ],
+        "marks": [
+         [
+          "dot",
+          104.0,
+          26.0,
+          "r"
+         ],
+         [
+          "dot",
+          136.0,
+          74.0,
+          "r"
+         ],
+         [
+          "dot",
+          82.0,
+          116.0,
+          "r"
+         ],
+         [
+          "dot",
+          28.0,
+          90.0,
+          "r"
+         ],
+         [
+          "dot",
+          40.0,
+          40.0,
+          "r"
+         ],
+         [
+          "t",
+          82,
+          70,
+          "?",
+          "r",
+          24
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the shape. All its sides are straight.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         164,
+         136
+        ]
+       }
+      ],
+      [
+       "Start at the top. Number each side.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         164,
+         136
+        ],
+        "marks": [
+         [
+          "t",
+          96.2,
+          39.0,
+          "1",
+          "r",
+          22
+         ],
+         [
+          "t",
+          118.6,
+          72.6,
+          "2",
+          "r",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Go on around the shape.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         164,
+         136
+        ],
+        "marks": [
+         [
+          "t",
+          96.2,
+          39.0,
+          "1",
+          "r",
+          22
+         ],
+         [
+          "t",
+          118.6,
+          72.6,
+          "2",
+          "r",
+          22
+         ],
+         [
+          "t",
+          80.8,
+          102.0,
+          "3",
+          "r",
+          22
+         ],
+         [
+          "t",
+          43.0,
+          83.8,
+          "4",
+          "r",
+          22
+         ],
+         [
+          "t",
+          51.4,
+          48.8,
+          "?",
+          "r",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "So count all the sides. Find the number in the table. Write the name.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          0,
+          164,
+          136
+         ],
+         "marks": [
+          [
+           "t",
+           96.2,
+           39.0,
+           "1",
+           "r",
+           22
+          ],
+          [
+           "t",
+           118.6,
+           72.6,
+           "2",
+           "r",
+           22
+          ],
+          [
+           "t",
+           80.8,
+           102.0,
+           "3",
+           "r",
+           22
+          ],
+          [
+           "t",
+           43.0,
+           83.8,
+           "4",
+           "r",
+           22
+          ]
+         ],
+         "h": 165
+        },
+        {
+         "k": "tab",
+         "head": [
+          "Sides",
+          "Name"
+         ],
+         "rows": [
+          [
+           "3",
+           "triangle"
+          ],
+          [
+           "4",
+           "quadrilateral"
+          ],
+          [
+           "5",
+           "pentagon"
+          ],
+          [
+           "6",
+           "hexagon"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        164,
+        136
+       ],
+       "marks": [
+        [
+         "t",
+         96.2,
+         39.0,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "t",
+         118.6,
+         72.6,
+         "2",
+         "r",
+         22
+        ],
+        [
+         "t",
+         80.8,
+         102.0,
+         "3",
+         "r",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        164,
+        136
+       ],
+       "marks": [
+        [
+         "t",
+         96.2,
+         39.0,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "t",
+         118.6,
+         72.6,
+         "2",
+         "r",
+         22
+        ],
+        [
+         "t",
+         80.8,
+         102.0,
+         "3",
+         "r",
+         22
+        ],
+        [
+         "t",
+         43.0,
+         83.8,
+         "4",
+         "r",
+         22
+        ],
+        [
+         "t",
+         51.4,
+         48.8,
+         "5",
+         "r",
+         22
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         164,
+         136
+        ],
+        "marks": [
+         [
+          "t",
+          96.2,
+          39.0,
+          "1",
+          "r",
+          22
+         ],
+         [
+          "t",
+          118.6,
+          72.6,
+          "2",
+          "r",
+          22
+         ],
+         [
+          "t",
+          80.8,
+          102.0,
+          "3",
+          "r",
+          22
+         ],
+         [
+          "t",
+          43.0,
+          83.8,
+          "4",
+          "r",
+          22
+         ],
+         [
+          "t",
+          51.4,
+          48.8,
+          "5",
+          "r",
+          22
+         ]
+        ],
+        "h": 165
+       },
+       {
+        "k": "tab",
+        "head": [
+         "Sides",
+         "Name"
+        ],
+        "rows": [
+         [
+          "3",
+          "triangle"
+         ],
+         [
+          "4",
+          "quadrilateral"
+         ],
+         [
+          "5",
+          "pentagon"
+         ],
+         [
+          "6",
+          "hexagon"
+         ]
+        ],
+        "hc": [
+         0
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         164,
+         136
+        ],
+        "marks": [
+         [
+          "t",
+          96.2,
+          39.0,
+          "1",
+          "r",
+          22
+         ],
+         [
+          "t",
+          118.6,
+          72.6,
+          "2",
+          "r",
+          22
+         ],
+         [
+          "t",
+          80.8,
+          102.0,
+          "3",
+          "r",
+          22
+         ],
+         [
+          "t",
+          43.0,
+          83.8,
+          "4",
+          "r",
+          22
+         ],
+         [
+          "t",
+          51.4,
+          48.8,
+          "5",
+          "r",
+          22
+         ]
+        ],
+        "h": 165
+       },
+       {
+        "k": "tab",
+        "head": [
+         "Sides",
+         "Name"
+        ],
+        "rows": [
+         [
+          "3",
+          "triangle"
+         ],
+         [
+          "4",
+          "quadrilateral"
+         ],
+         [
+          "5",
+          "pentagon"
+         ],
+         [
+          "6",
+          "hexagon"
+         ]
+        ],
+        "hc": [
+         0
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Count the sides. Write the name. // It is a [pentagon]"
+   },
+   "g3": {
+    "say": "Count the straight sides. What is the name of this shape?",
+    "ask": "How many straight sides do you count?",
+    "right": "pentagon",
+    "mistake": "Thinks only a regular shape is a pentagon."
+   },
+   "materials": "1 geoboard, 1 rubber band, 5 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"A regular triangle has sides of 7 cm. Find the perimeter.\", svg=pshape([(0.8, 0), (1.6, 1.3856), (0, 1.3856)], 100, ticks=True, labels=[7, None, None], fs=46), stars=2, work=fr(\"{B} cm\"), a=\"21\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find the perimeter of a regular triangle.</p><h4>Teaching point</h4><p>Regular: all 3 sides are 7 cm. 3 × 7 = 21 cm.</p><h4>How to do it</h4><ol><li>Regular: every side is 7 cm.</li><li>Count the sides: 3.</li><li>3 × 7 = 21.</li></ol><h4>ELL access</h4><p>Students say: “*Regular*: all sides / are 7 cm. | 3 × 7 = [21] cm.”</p><h4>Tier 2-3 access</h4><p>Partly done: 7 cm is written on all 3 sides. Student adds 7 + 7 + 7.</p><h4>Watch for</h4><p>Writing 7 or 10 (3 + 7). Response: “3 sides of 7: go all the way around.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut 3 paper strips, each 7 cm long.</li><li>Make a triangle with the strips.</li><li>Put the strips end to end. Measure them all.</li></ol><h5>Visual</h5><ol><li>Write 7 cm on every side.</li><li>Go around and count in 7s.</li></ol><h5>Teacher words</h5><p>“3 equal sides of 7 cm: 3 × 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 7, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 21, &quot;unit&quot;: &quot;cm&quot;}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: the perimeter of the triangle.",
+    "steps": [
+     "It is regular, so all 3 sides are 7 cm.",
+     "3 sides of 7 cm: 3 × 7.",
+     "Count in 7s, 3 jumps: 7, 14, 21.",
+     "So 3 × 7 = 21. The perimeter is 21 cm."
+    ],
+    "why": "All 3 sides are the same length. 3 sides of 7 is 3 × 7.",
+    "say": [
+     "All the sides are equal.",
+     "Count in 7s, 3 jumps.",
+     "The perimeter is 21 cm."
+    ],
+    "answer": "The perimeter is 21 cm."
+   },
+   "g3": {
+    "say": "All the sides are 7 cm. How far is it all the way around?",
+    "ask": "How many equal sides are there?",
+    "right": "21",
+    "mistake": "Writes 7: counts only one side."
+   },
+   "materials": "3 paper strips, 1 ruler"
+  }
+ ]
+}

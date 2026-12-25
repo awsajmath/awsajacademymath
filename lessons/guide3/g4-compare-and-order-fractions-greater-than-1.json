@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many wholes in 9/4?",
    "look_for": {
     "right": "5: 14/10 · 6: 2 ( 9/4 = 2 1/4 ) · 7: 9/7 < 11/7",

@@ -19,7 +19,7 @@
   "863ea3622a": "*Two steps* can be / the same as one step. / I check with an input. | × 5, × 2 = [× 10]. / + 12, − 2 = [+ 10]. / × 8, ÷ 2 = [× 4].",
   "7fa9587817": "I do the first box, / then the *next box*. | 3 × 5 = [15]. / 15 + 4 = [19]. / The output is [19].",
   "66c8ba1329": "I do the first box, / then the *next box*. | 13 − 3 = [10]. / 10 ÷ 2 = [5]. / The output is [5].",
-  "b49b9b1d69": "The *same machine* / works on every row. / The last row goes backwards. | The outputs are [9], [29] and [44]. / 39 − 4 = 35. / 35 ÷ 5 = [7].",
+  "b49b9b1d69": "The *same machine* / works on every row. / The last row goes backward. | The outputs are [9], [29] and [44]. / 39 − 4 = 35. / 35 ÷ 5 = [7].",
   "1ef0419a74": "To find the *input*, / I *undo the last box* first. | 40 ÷ 4 = [10]. / 10 + 3 = [13]. / The input is [13].",
   "da7209ce5c": "The same steps / in a different *order* / can change the output. | 1 × 5 + 2 = [7]. / (1 + 2) × 5 = [15]. / Talal is [not correct].",
   "ccff2501f1": "Each ticket is QR 3. / I *multiply*, then add / the QR 2 delivery. | 4 × 3 = [12]. / 12 + 2 = [14]. / Ali pays QR [14].",
@@ -32,7 +32,7 @@
   "eaf97aa2a7": "To find the *input*, / I *undo the last box* first. | 19 − 4 = [15]. / [15] ÷ 3 = [5]. / The input is [5].",
   "a630fd0c03": "I do the first box, / then the *next box*. | 3 × 5 = [15]. / [15] + 4 = [19]. / The output is [19].",
   "6142c13e27": "I do the first box, / then the *next box*. | 13 − 3 = [10]. / [10] ÷ 2 = [5]. / The output is [5].",
-  "50e82a8bbb": "The *same machine* / works on every row. / The last row goes backwards. | The outputs are [9], [29] and [44]. / 39 − 4 = [35]. / [35] ÷ 5 = [7].",
+  "50e82a8bbb": "The *same machine* / works on every row. / The last row goes backward. | The outputs are [9], [29] and [44]. / 39 − 4 = [35]. / [35] ÷ 5 = [7].",
   "4b42988e03": "To find the *input*, / I *undo the last box* first. | 40 ÷ 4 = [10]. / [10] + 3 = [13]. / The input is [13].",
   "4f3e0c0cfe": "Each ticket is QR 3. / I *multiply*, then add / the QR 2 delivery. | 4 × 3 = [12]. / [12] + 2 = [14]. / Ali pays QR [14].",
   "7493a647e8": "To find the *input*, / I *undo the last box* first. | 51 + 4 = [55]. / [55] ÷ 5 = [11]. / The input is [11]."

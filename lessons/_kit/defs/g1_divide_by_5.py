@@ -222,7 +222,7 @@ SUP = {
           ["Draw a bar of 25 in 5 parts: 5 in each.", "Cross out 2 from one part: 3 left."], "“First share, then take away from 1 child.”",
           [{"k": "barmodel", "mode": "share", "total": 25, "groups": 5, "each": "?"}, EG(5, 5)]),
         S(["Make each fact with counters in groups of 5.", "20: 4 groups (true). 50: 10 groups (true).", "15: 3 groups, not 5. 40: 8 groups, not 9."],
-          ["Count the jumps of 5 on a number line for each fact.", "Tick the true ones."], "“Count the groups of 5. Does it match?”", [NL(10), MC5]),
+          ["Count the jumps of 5 on a number line for each fact.", "Check off the true ones."], "“Count the groups of 5. Does it match?”", [NL(10), MC5]),
     ],
     "exit": [GRP(20), SHR(40, "pencils")],
 }

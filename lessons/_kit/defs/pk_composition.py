@@ -238,7 +238,7 @@ _add26(L, {
     "prereq": [
         (None, _S(["Flash a plate with 3 dots.", "Children show 3 fingers. Then check: touch and count."], ["Draw the 3 dots.", "Join them: a triangle shape is 3."],
                   "“3 dots make a triangle shape. I can see 3.”", [{"k": "dotcards", "n": 3, "flash": 1.5}, {"k": "fingers", "n": 3}])),
-        (None, _S(["Put a counter on each apple.", "Count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."], "“The last number is how many: 5.”",
+        (None, _S(["Put a counter on each apple.", "Count: 1 to 5."], ["Draw 5 dots.", "Check off each dot as you count."], "“The last number is how many: 5.”",
                   [{"k": "counters", "n": 5, "color": "red"}, {"k": "tenframe", "count": 5, "frames": 1}])),
     ],
     "ido": [
@@ -272,9 +272,9 @@ _add26(L, {
 
 L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1 to 5.", "Say 5."],
-          point="5 dots on a dice: 4 corners and 1 in the middle. The last number is how many.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          point="5 dots on a die: 4 corners and 1 in the middle. The last number is how many.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 5}],
-          support=_S(["Put a counter on each dot.", "Count: 1 to 5."], ["Draw 5 dots like a dice.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each dot.", "Count: 1 to 5."], ["Draw 5 dots like a die.", "Check off each dot as you count."],
                      "“4 corners and 1 in the middle: 5.”", [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
     _gd26(intro="In this box we find 0.", steps=["Look at the 3 number cards.", "Find 0: none.", "Circle it."],
           point="0 means none: nothing is there.", ell="Frame: “This is 0. Zero means none.”", tier2="Show an empty plate: 0.",

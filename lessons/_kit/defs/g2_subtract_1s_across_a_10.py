@@ -103,9 +103,9 @@ L["guide"] = guide(
     support="Ten frames and counters, base 10, a blank number line, a part-whole mat.",
 )
 finish_warm(L, WARM4, "Ten frames for box 1; base 10 for box 2; a place value chart for box 3; coins and notes for box 4.")
-L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, multiple of 10, number line.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: break apart, multiple of 10, number line.",
                       point="When the ones run out we must use a ten. Jumping back to the multiple of 10 uses up the ones; the rest comes from the ten.",
-                      ell="Point to 240: “240 is a multiple of 10.” Split 8 cubes into 5 and 3: “partition”. Choral, partner, alone.",
+                      ell="Point to 240: “240 is a multiple of 10.” Split 8 cubes into 5 and 3: “break apart”. Choral, partner, alone.",
                       student="“I subtract 5 to get to 240. Then I subtract 3 more.”",
                       tier2="Ten frames: cross out the ones first, then from the full frame. Then the number line.",
                       watch="Students who take 5 from 8 (95 − 8 = 93). Response: “Can we take 8 ones from 5 ones?”")
@@ -114,7 +114,7 @@ attach(L, {
     "prereq": [
         N("In this problem we find the ten just before.", "36 is 6 more than 30, so 36 − 6 = 30.", ["Look at the ones: 6.", "Take them all away.", "Write 6."],
           "Frame: “36 − ___ = 30.”", "Ten frames: 3 full frames and 6 more.", "Writing 3. Response: “Take away all the ones.”", tools=[TF_T(10, 6)]),
-        N("In this problem we partition 8.", "8 is 5 and 3: the parts make the whole.", ["Start at 5.", "Count on to 8: 3.", "Write 3."],
+        N("In this problem we break apart 8.", "8 is 5 and 3: the parts make the whole.", ["Start at 5.", "Count on to 8: 3.", "Write 3."],
           "Frame: “8 is 5 and ___.”", "8 cubes; break off 5.", "Writing 13. Response: “The parts make 8.”", tools=[PW_T(8, [5, "?"])]),
         N("In this problem we subtract from a ten.", "50 − 3: take 3 from a ten, 7 is left: 47.", ["10 − 3 = 7.", "4 tens are left.", "47."],
           "Frame: “50 − 3 = ___.”", "5 full ten frames; cross out 3.", "Writing 53. Response: “Subtract makes it less.”",
@@ -135,7 +135,7 @@ attach(L, {
         N("In this problem we subtract 7 from 43.", "Only 3 ones, so take the 3 (40), then 4 more from a ten: 36.", ["43 − 3 = 40.", "7 = 3 + 4.", "40 − 4 = 36."],
           "Partners say the 2 steps.", "Ten frames.", "Writing 44 (7 − 3). Response: “Can we take 7 ones from 3 ones?”", tools=[TF_T(10, 3)]),
         N("In this problem we complete the jumps.", "341 is 1 more than 340, so 5 splits into 1 and 4: 336.", ["Ten before: 340.", "Jump 1: −1.", "Jump 2: −4.", "End: 336."],
-          "Frame: “I subtract 1 to get to 340.”", "Label every tick together.", "Writing 346. Response: “Subtract: go back.”",
+          "Frame: “I subtract 1 to get to 340.”", "Label every tick mark together.", "Writing 346. Response: “Subtract: go back.”",
           tools=[NL_T(336, 341, 1, jumps=[[341, 340, "−1"], [340, 336, "−4"]])]),
         N("In this problem we circle all that cross a 10.", "The ones run out when there are fewer ones than we take: 5 < 8, 3 < 5, 2 < 6. 238 − 7 has 8 ones, enough.",
           ["Look at the ones digit.", "Is it less than the number we take?", "Circle a), b) and d)."], "Frame: “The ones run out because ___.”",
@@ -148,10 +148,10 @@ attach(L, {
         N("In this problem we take from a ten.", "4 ones run out, so take 4 (20), then 2 from a ten: 18.", ["24 − 4 = 20.", "6 = 4 + 2.", "20 − 2 = 18."],
           "Frame: “24 − 4 = 20.”", "Ten frames.", "Writing 22 (6 − 4). Response: “Can we take 6 from 4?”", tell="“Take the ones first.”", tools=[TF_T(10, 4)]),
         N("In this problem we write the jumps.", "371 is 1 more than 370, so 4 is 1 and 3: 367.", ["Ten before: 370.", "−1.", "4 = 1 + 3.", "370 − 3 = 367."],
-          "Frame: “I subtract 1 to get to 370.”", "Count the ticks back to 370.", "Writing −4 on jump 1. Response: “Stop at 370.”",
+          "Frame: “I subtract 1 to get to 370.”", "Count the tick marks back to 370.", "Writing −4 on jump 1. Response: “Stop at 370.”",
           tell="“The first jump stops at a 10.”", tools=[NL_T(367, 371, 1)]),
         N("In this problem we write the jumps and the numbers.", "526 is 6 more than 520, so 9 is 6 and 3: 517.", ["Write 520.", "−6.", "−3.", "Write 517."],
-          "Frame: “I subtract 6 to get to 520. Then I subtract 3 more.”", "Number line with every tick labeled.", "Writing 500. Response: “The ten just before 526 is 520.”",
+          "Frame: “I subtract 6 to get to 520. Then I subtract 3 more.”", "Number line with every tick mark labeled.", "Writing 500. Response: “The ten just before 526 is 520.”",
           tell="“The ten just before 526 is 520.”", tools=[NL_T(517, 526, 1)]),
         N("In this problem we choose the answer.", "254 − 4 = 250, then 3 more: 247.", ["254 − 4 = 250.", "250 − 3 = 247.", "Circle b)."],
           "Frame: “254 − 7 = ___.”", "Number line.", "Circling 253 (7 − 4). Response: “Do the ones run out?”", tell="“Check the tens digit.”",
@@ -170,7 +170,7 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we subtract with 2 jumps.", "452 is 2 more than 450, so 6 = 2 + 4: 446.", ["Find 450.", "−2, −4."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 454 or 456. Note it.", reveals="Partitions and bridges back through the ten."),
+          "Read aloud; no prompting.", "Writing 454 or 456. Note it.", reveals="Breaks apart and bridges back through the ten."),
         N("In this problem we decide if it crosses a 10.", "561 has 1 one, and we take 3, so the ones run out: 558.", ["Check the ones."], "Read the question aloud.",
           "Read aloud.", "Circling No. Note it.", reveals="Checks if the ones run out."),
     ],

@@ -218,7 +218,7 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
   module.exports.params.multdiv_lines = [{},
     { tpl: 'd × c = d × b × B = B × a = B', cls: 'a:0:0,b:0:0,c:1:0,d:3:0', cons: 'a*b=c', lead: 'Use a factor pair of {c}. Complete.', blk: 'iii', c: 0, grades: ['G3'] },
     { tpl: 'd ÷ B = a / B ÷ 10 = b / c ÷ 100 = B', cls: 'a:4:-3,b:4:-2,c:4:-1,d:4:0', cons: 'a*1000=d', lead: 'Find the missing numbers.', blk: 'idd', c: 0, grades: ['G5'] },
-    { tpl: 'a × c = B / 1 × c = B / B + B = B', cls: 'a:0:0,b:1:0,c:1:0', cons: 'a+1=b', lead: 'Work out {b} × {c}. Partition {b} into {a} and 1.', blk: 'iiiii', c: 0, grades: ['G3'] },
+    { tpl: 'a × c = B / 1 × c = B / B + B = B', cls: 'a:0:0,b:1:0,c:1:0', cons: 'a+1=b', lead: 'Work out {b} × {c}. Break apart {b} into {a} and 1.', blk: 'iiiii', c: 0, grades: ['G3'] },
     { tpl: 'd ÷ b = B / e ÷ b = B / f ÷ b = B', cls: 'a:0:0,b:0:0,c:3:0,d:3:1,e:3:2,f:5:0', cons: 'a*b=c;c+e=f;c*10=d;c*100=e;d*10=e', lead: '{c} ÷ {b} = {a}. Use it.', blk: 'iii', c: 0, grades: ['G4'] },
     { tpl: 'a × c = B / B × b = B', cls: 'a:0:0,b:0:0,c:0:0', cons: '', lead: 'Write the multiplications for the arrays.', blk: 'iii', c: 0, grades: ['G3'] },
     { tpl: 'd ÷ b = B / d ÷ a = B', cls: 'a:1:0,b:1:0,c:3:0,d:3:1', cons: 'a*b=c;c*10=d', lead: 'Use {a} × {b} = {c}.', blk: 'ii', c: 0, grades: ['G5'] },

@@ -2791,9 +2791,9 @@
    "choices": [],
    "picture": "A big part-whole model: whole 36 in the top circle, parts 30 and an empty circle below",
    "read_aloud": "The whole is 36. One part is 30. Find the missing part.",
-   "role": "Prerequisite step: partition a 2-digit number into tens and ones",
+   "role": "Prerequisite step: break apart a 2-digit number into tens and ones",
    "source_lesson": "g2-partition-numbers-to-100",
-   "source_title": "Partition numbers to 100",
+   "source_title": "Break apart numbers to 100",
    "source_problem": "You Do 2",
    "def_module": "g2_partition_numbers_to_100",
    "lesson_id": "G2_Partition_numbers_to_100",
@@ -2832,9 +2832,9 @@
    "choices": [],
    "picture": "A big part-whole model: whole 54 in the top circle, parts 50 and an empty circle below",
    "read_aloud": "The whole is 54. One part is 50. Find the missing part.",
-   "role": "Prerequisite step: partition a 2-digit number into tens and ones",
+   "role": "Prerequisite step: break apart a 2-digit number into tens and ones",
    "source_lesson": "g2-partition-numbers-to-100",
-   "source_title": "Partition numbers to 100",
+   "source_title": "Break apart numbers to 100",
    "source_problem": "You Do 2",
    "def_module": "g2_partition_numbers_to_100",
    "lesson_id": "G2_Partition_numbers_to_100",
@@ -9352,7 +9352,7 @@
    "lesson_id": "G5_Volume_counting_cubes",
    "lesson_url": "../../g5-volume-counting-cubes/",
    "lesson_visual": "g5-volume-counting-cubes, I Do 1; defs/g5_volume_counting_cubes.py, layers(3, 2, 3, s=30, gap=30, across=True): prism of unit cubes beside its layers pulled apart in a row. Item: layers(4, 2, 2, s=30, gap=30, across=True)",
-   "changed_in_rework": "New numbers: 3 by 2 by 2 (12 cubes) was Prereq 1 of Volume of a cuboid; CCSS was 5.MD.C.4",
+   "changed_in_rework": "New numbers: 3 by 2 by 2 (12 cubes) was Prereq 1 of Volume of a rectangular prism; CCSS was 5.MD.C.4",
    "render": {
     "svg": "layers(4, 2, 2, s=30, gap=30, across=True)"
    },
@@ -9396,7 +9396,7 @@
    "read_aloud": "The prism is 7 centimeters long, 2 centimeters wide and 3 centimeters high. What is the volume?",
    "role": "Core of the grade's units: volume with length times width times height",
    "source_lesson": "g5-volume-of-a-cuboid",
-   "source_title": "Volume of a cuboid",
+   "source_title": "Volume of a rectangular prism",
    "source_problem": "I Do 2",
    "def_module": "g5_volume_of_a_cuboid",
    "lesson_id": "G5_Volume_of_a_cuboid",
@@ -9547,7 +9547,7 @@
    "read_aloud": "The prism is 6 meters long, 2 meters wide and 4 meters high. What is the volume?",
    "role": "Core of the grade's units: volume with length times width times height",
    "source_lesson": "g5-volume-of-a-cuboid",
-   "source_title": "Volume of a cuboid",
+   "source_title": "Volume of a rectangular prism",
    "source_problem": "I Do 2",
    "def_module": "g5_volume_of_a_cuboid",
    "lesson_id": "G5_Volume_of_a_cuboid",
@@ -10747,7 +10747,7 @@
    "def_module": "g3_quadrilaterals",
    "lesson_id": "G3_Quadrilaterals",
    "lesson_url": "../../g3-quadrilaterals/",
-   "lesson_visual": "g3-quadrilaterals, Prereq 2; defs/g3_quadrilaterals.py, qshape(\"rectangle\", 90, marks=False): one quadrilateral, pale fill, no ticks or right-angle marks",
+   "lesson_visual": "g3-quadrilaterals, Prereq 2; defs/g3_quadrilaterals.py, qshape(\"rectangle\", 90, marks=False): one quadrilateral, pale fill, no tick marks or right-angle marks",
    "changed_in_rework": "CCSS now 3.G.A.1 as in the lesson; Visual matched to lesson (source moved from You Do 3 to Prereq 2: same helper, size and no marks, only the shape changed: 2 right angles in place of 4; no checker drawn)",
    "render": {
     "svg": "qshape('dtrap', 90, marks=False)"
@@ -10782,7 +10782,7 @@
     "rectangle",
     "rhombus"
    ],
-   "picture": "The lesson picture with a new shape: qshape(\"tallrect\", 120): a tall rectangle standing up, with equal-side ticks and a right-angle square at every corner, no lengths",
+   "picture": "The lesson picture with a new shape: qshape(\"tallrect\", 120): a tall rectangle standing up, with equal-side tick marks and a right-angle square at every corner, no lengths",
    "read_aloud": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
    "role": "Core of the grade's units: classify quadrilaterals by sides and angles",
    "source_lesson": "g3-quadrilaterals",
@@ -10791,8 +10791,8 @@
    "def_module": "g3_quadrilaterals",
    "lesson_id": "G3_Quadrilaterals",
    "lesson_url": "../../g3-quadrilaterals/",
-   "lesson_visual": "g3-quadrilaterals, I Do 2; defs/g3_quadrilaterals.py, qshape(\"rectangle\", 120): one wide rectangle, pale fill, with equal-side ticks and right-angle squares",
-   "changed_in_rework": "Picture now the lesson's ticks and right-angle squares (no cm lengths); a tall rectangle in place of the lesson's wide one",
+   "lesson_visual": "g3-quadrilaterals, I Do 2; defs/g3_quadrilaterals.py, qshape(\"rectangle\", 120): one wide rectangle, pale fill, with equal-side tick marks and right-angle squares",
+   "changed_in_rework": "Picture now the lesson's tick marks and right-angle squares (no cm lengths); a tall rectangle in place of the lesson's wide one",
    "render": {
     "svg": "qshape('tallrect', 120)"
    },
@@ -10876,7 +10876,7 @@
    "def_module": "g3_quadrilaterals",
    "lesson_id": "G3_Quadrilaterals",
    "lesson_url": "../../g3-quadrilaterals/",
-   "lesson_visual": "g3-quadrilaterals, Prereq 2; defs/g3_quadrilaterals.py, qshape(\"rectangle\", 90, marks=False): one quadrilateral, pale fill, no ticks or right-angle marks",
+   "lesson_visual": "g3-quadrilaterals, Prereq 2; defs/g3_quadrilaterals.py, qshape(\"rectangle\", 90, marks=False): one quadrilateral, pale fill, no tick marks or right-angle marks",
    "changed_in_rework": "New item: the house-shaped pentagon is not in the lessons; Visual matched to lesson (same helper, size and no marks, a tall rectangle in place of the wide one; the earlier turned square and drawn checker removed)",
    "render": {
     "svg": "qshape('tallrect', 90, marks=False)"
@@ -10911,7 +10911,7 @@
     "rectangle",
     "rhombus"
    ],
-   "picture": "The lesson picture, turned: qshape(\"rhombus\", 130, rot=90): a rhombus turned to stand up, with an equal-side tick on all 4 sides and no right-angle marks",
+   "picture": "The lesson picture, turned: qshape(\"rhombus\", 130, rot=90): a rhombus turned to stand up, with an equal-side tick mark on all 4 sides and no right-angle marks",
    "read_aloud": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
    "role": "Core of the grade's units: classify quadrilaterals by sides and angles",
    "source_lesson": "g3-quadrilaterals",
@@ -10920,8 +10920,8 @@
    "def_module": "g3_quadrilaterals",
    "lesson_id": "G3_Quadrilaterals",
    "lesson_url": "../../g3-quadrilaterals/",
-   "lesson_visual": "g3-quadrilaterals, I Do 3; defs/g3_quadrilaterals.py, qshape(\"rhombus\", 130): one slanted rhombus, pale fill, with 4 equal-side ticks",
-   "changed_in_rework": "Picture now the lesson's ticks (no cm or degree labels); the rhombus is turned so it is not the lesson's own picture",
+   "lesson_visual": "g3-quadrilaterals, I Do 3; defs/g3_quadrilaterals.py, qshape(\"rhombus\", 130): one slanted rhombus, pale fill, with 4 equal-side tick marks",
+   "changed_in_rework": "Picture now the lesson's tick marks (no cm or degree labels); the rhombus is turned so it is not the lesson's own picture",
    "render": {
     "svg": "qshape('rhombus', 130, rot=90)"
    },
@@ -12948,16 +12948,16 @@
    ],
    "kind": "time",
    "choices": [],
-   "picture": "A train timetable grid, no heading row, stations down and trains across: Al Bahar 07:45, 08:05, 08:45, 09:05; Souq Road 08:14, -, 09:14, 09:36; Park 08:38, 08:57, 09:38, 09:59; Museum 08:55, -, -, 10:15; City Center 09:20, 09:31, 10:22, 10:34 (a dash means the train does not stop)",
-   "read_aloud": "Look at the timetable. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
-   "role": "Core of the grade's units: read a timetable and find a duration",
+   "picture": "A train schedule grid, no heading row, stations down and trains across: Al Bahar 07:45, 08:05, 08:45, 09:05; Souq Road 08:14, -, 09:14, 09:36; Park 08:38, 08:57, 09:38, 09:59; Museum 08:55, -, -, 10:15; City Center 09:20, 09:31, 10:22, 10:34 (a dash means the train does not stop)",
+   "read_aloud": "Look at the schedule. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
+   "role": "Core of the grade's units: read a schedule and find a duration",
    "source_lesson": "g4-read-and-interpret-timetables",
-   "source_title": "Read and interpret timetables",
+   "source_title": "Read and interpret schedules",
    "source_problem": "You Do 7",
    "def_module": "g4_read_and_interpret_timetables",
    "lesson_id": "G4_Read_and_interpret_timetables",
    "lesson_url": "../../g4-read-and-interpret-timetables/",
-   "lesson_visual": "g4-read-and-interpret-timetables, You Do 7; defs/g4_read_and_interpret_timetables.py, train() in defs/_yb59_tab.py (TRAIN grid): a timetable grid with no heading row, 5 stations down, 4 trains across, 24-hour times, a dash where a train does not stop",
+   "lesson_visual": "g4-read-and-interpret-timetables, You Do 7; defs/g4_read_and_interpret_timetables.py, train() in defs/_yb59_tab.py (TRAIN grid): a schedule grid with no heading row, 5 stations down, 4 trains across, 24-hour times, a dash where a train does not stop",
    "changed_in_rework": "Rewritten in the lesson's layout earlier. Visual matched to lesson: now the lesson's full 5-station, 4-train grid with dashes in the same places, new times; number line removed (not in the lesson problem)",
    "render": {
     "svg": "tab(None, [['Al Bahar', '07:45', '08:05', '08:45', '09:05'], ['Souq Road', '08:14', '–', '09:14', '09:36'], ['Park', '08:38', '08:57', '09:38', '09:59'], ['Museum', '08:55', '–', '–', '10:15'], ['City Center', '09:20', '09:31', '10:22', '10:34']], cw=[100] * 5, rh=54, fs=36, pad=24)",
@@ -12967,7 +12967,7 @@
    },
    "gform": {
     "prompt": "Find how long the 07:45 train takes from Al Bahar to City Center.",
-    "help": "Look at the timetable. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
+    "help": "Look at the schedule. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
     "rephrased": false
    }
   },
@@ -13095,16 +13095,16 @@
    ],
    "kind": "time",
    "choices": [],
-   "picture": "A train timetable grid, no heading row, stations down and trains across: Al Bahar 09:20, 09:50, 10:20, 10:40; Souq Road 09:49, -, 10:51, 11:12; Park 10:11, 10:34, 11:14, 11:35; Museum 10:27, -, -, 11:52; City Center 10:48, 11:15, 12:06, 12:10 (a dash means the train does not stop)",
-   "read_aloud": "Look at the timetable. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
-   "role": "Core of the grade's units: read a timetable and find a duration",
+   "picture": "A train schedule grid, no heading row, stations down and trains across: Al Bahar 09:20, 09:50, 10:20, 10:40; Souq Road 09:49, -, 10:51, 11:12; Park 10:11, 10:34, 11:14, 11:35; Museum 10:27, -, -, 11:52; City Center 10:48, 11:15, 12:06, 12:10 (a dash means the train does not stop)",
+   "read_aloud": "Look at the schedule. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
+   "role": "Core of the grade's units: read a schedule and find a duration",
    "source_lesson": "g4-read-and-interpret-timetables",
-   "source_title": "Read and interpret timetables",
+   "source_title": "Read and interpret schedules",
    "source_problem": "You Do 7",
    "def_module": "g4_read_and_interpret_timetables",
    "lesson_id": "G4_Read_and_interpret_timetables",
    "lesson_url": "../../g4-read-and-interpret-timetables/",
-   "lesson_visual": "g4-read-and-interpret-timetables, You Do 7; defs/g4_read_and_interpret_timetables.py, train() in defs/_yb59_tab.py (TRAIN grid): a timetable grid with no heading row, 5 stations down, 4 trains across, 24-hour times, a dash where a train does not stop",
+   "lesson_visual": "g4-read-and-interpret-timetables, You Do 7; defs/g4_read_and_interpret_timetables.py, train() in defs/_yb59_tab.py (TRAIN grid): a schedule grid with no heading row, 5 stations down, 4 trains across, 24-hour times, a dash where a train does not stop",
    "changed_in_rework": "Rewritten in the lesson's layout earlier. Visual matched to lesson: now the lesson's full 5-station, 4-train grid with dashes in the same places, new times; number line removed (not in the lesson problem)",
    "render": {
     "svg": "tab(None, [['Al Bahar', '09:20', '09:50', '10:20', '10:40'], ['Souq Road', '09:49', '–', '10:51', '11:12'], ['Park', '10:11', '10:34', '11:14', '11:35'], ['Museum', '10:27', '–', '–', '11:52'], ['City Center', '10:48', '11:15', '12:06', '12:10']], cw=[100] * 5, rh=54, fs=36, pad=24)",
@@ -13114,7 +13114,7 @@
    },
    "gform": {
     "prompt": "Find how long the 09:50 train takes from Al Bahar to City Center.",
-    "help": "Look at the timetable. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
+    "help": "Look at the schedule. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
     "rephrased": false
    }
   },

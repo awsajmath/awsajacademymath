@@ -3,7 +3,7 @@ Sources: the step's teaching slides, worksheet (2/5 × 4 on bars, patterns in 1/
 the calculations, answers in simplest form, missing numbers, Tamim's dog food, towers of gray and red blocks), TA
 pre-teach, true or false and its Guide D teaching guide (Curriculum Hub).
 Core idea (Guide D): fraction × integer is repeated addition: multiply the numerator, keep the denominator, then
-simplify or write a mixed number (2/5 × 4 = 8/5 = 1 3/5). A mixed number × integer: partition, multiply the whole and
+simplify or write a mixed number (2/5 × 4 = 8/5 = 1 3/5). A mixed number × integer: break apart, multiply the whole and
 the fraction, recombine (2 1/5 × 3 = 6 + 3/5 = 6 3/5). Fraction × fraction is the next step. Pictures are our own:
 fraction bars, stacked equations, word problems drawn with stacked fractions. Year build yb35."""
 from defs._yb35 import (BOX, choices, fin, N, guide, learn_guide, warm_guide, calc, bigs, mc, FB, MIXT, story)
@@ -50,7 +50,7 @@ L = dict(
     ido=[
         dict(prompt="Find 2/5 × 4. Use the bars. Write the answer 2 ways.", svg=_gb(5, 4, 2),
              work=V((2, 5), "×", "4", "=", FB_, "=", MB), a="8/5 = 1 3/5"),
-        dict(prompt="Find 2 1/5 × 3. Partition the mixed number. Multiply each part.", svg=BAR(5, 11, n=3, w=360, h=34),
+        dict(prompt="Find 2 1/5 × 3. Break apart the mixed number. Multiply each part.", svg=BAR(5, 11, n=3, w=360, h=34),
              work=PART(2, 1, 5, 3), a="2 × 3 = 6; 1/5 × 3 = 3/5; 2 1/5 × 3 = 6 3/5"),
     ],
     wedo=[
@@ -58,10 +58,10 @@ L = dict(
              work=V((3, 4), "×", "2", "=", FB_, "=", MB), a="6/4 = 1 2/4 = 1 1/2"),
         dict(prompt="Write the answer as a mixed number in simplest form.", svg="",
              work=V((5, 12), "×", "4", "=", FB_, "=", MB), a="20/12 = 1 8/12 = 1 2/3"),
-        dict(prompt="Partition the mixed number. Multiply each part.", svg="",
+        dict(prompt="Break apart the mixed number. Multiply each part.", svg="",
              work=PART(1, 1, 2, 3), a="1 × 3 = 3; 1/2 × 3 = 3/2 = 1 1/2; 1 1/2 × 3 = 4 1/2"),
-        dict(prompt="How many tins does the dog eat in 4 weeks?", svg=story(["A dog eats", ("m", 3, 1, 2)], ["tins of food a week."], fs=34),
-             work=True, a="3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 tins"),
+        dict(prompt="How many cans does the dog eat in 4 weeks?", svg=story(["A dog eats", ("m", 3, 1, 2)], ["cans of food a week."], fs=34),
+             work=True, a="3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 cans"),
     ],
     youdo=[
         dict(stars=1, prompt="Find the product.", svg="", work=V((2, 7), "×", "3", "=", FB_), a="6/7"),
@@ -70,7 +70,7 @@ L = dict(
         dict(stars=1, prompt="Find the product.", svg="", work=V("4", "×", (2, 9), "=", FB_), a="8/9"),
         dict(stars=2, prompt="Circle the answer.", svg=E((3, 4), "×", "6", "=", "?"), work=mc(["4 1/2", "3/24", "18/24", "3 1/4"]),
              a="a) 4 1/2 (18/4 = 4 2/4 = 4 1/2)"),
-        dict(stars=2, prompt="Partition the mixed number. Multiply each part.", svg="", work=PART(2, 2, 5, 3),
+        dict(stars=2, prompt="Break apart the mixed number. Multiply each part.", svg="", work=PART(2, 2, 5, 3),
              a="2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5; 7 1/5"),
         dict(stars=2, prompt="Write the answer in simplest form.", svg="", work=V((2, 9), "×", "3", "=", FB_, "=", FB_), a="6/9 = 2/3"),
         dict(stars=3, prompt="True or false? Explain why.", svg=E((3, 8), "×", "4", "=", ("m", 1, 1, 2)),
@@ -90,7 +90,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1FdTMejHLxyKQUI7WqWjvoXME5Sn5k
 L["guide"] = guide(
     one="Fraction × integer is repeated addition of the fraction: multiply the numerator, keep the denominator, then simplify or convert: “4 lots of 2 fifths is 8 fifths.”",
     dnm="the denominator never changes (2/5 × 4 is 8/5, not 8/20). For a mixed number, multiply BOTH the whole and the fraction (2 1/5 × 3 = 6 3/5, not 6 1/5).",
-    model="Fraction bars (one bar per whole), then a 3-line partition for mixed numbers: whole × integer, fraction × integer, total.",
+    model="Fraction bars (one bar per whole), then a 3-line break apart for mixed numbers: whole × integer, fraction × integer, total.",
     avoid="Multiplying the denominator. Multiplying only the whole part of a mixed number. Fraction × fraction (next step).",
     strands=["multiply facts", "simplest form", "add decimals", "add fractions"],
     checks=["2/7 + 2/7 + 2/7 = 6/7.", "13/5 = 2 3/5.", "4 × 1/6 = 4/6."],
@@ -98,15 +98,15 @@ L["guide"] = guide(
     vocab=[("integer", "a whole number, like 4"), ("mixed number", "a whole number and a fraction: 1 and 3 fifths"),
            ("simplest form", "the numerator and denominator cannot be divided by the same number")],
     words=["“How many lots of 2 fifths?”", "“The parts stay fifths.”", "“Is it more than 1 whole? Convert it.”", "“Can you simplify?”"],
-    routine="Say it in words, multiply the numerator, keep the denominator, convert, simplify. Mixed numbers: partition first.",
+    routine="Say it in words, multiply the numerator, keep the denominator, convert, simplify. Mixed numbers: break apart first.",
     route=["2/5 × 4 on bars: 8 fifths = 8/5 = 1 3/5.", "2 1/5 × 3: 2 × 3 = 6, 1/5 × 3 = 3/5, total 6 3/5."],
     ido_watch=["<b>8/20</b>: “Did the parts change size? Count the fifths.”", "<b>2 1/5 × 3 = 6 1/5</b>: “Multiply the fraction too.”"],
     talk="Partner A multiplies the whole, partner B multiplies the fraction; then put them together. Swap.",
-    wedo_watch=["<b>Leaves 6/4</b>: “Is it more than 1? Simplest form?”", "<b>12 tins</b> (forgot the half): “3 1/2 is 3 and 1 half. Multiply both.”"],
+    wedo_watch=["<b>Leaves 6/4</b>: “Is it more than 1? Simplest form?”", "<b>12 cans</b> (forgot the half): “3 1/2 is 3 and 1 half. Multiply both.”"],
     stuck="Draw one bar per whole; shade the fraction once per lot; count wholes and parts.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and the Mixed numbers tool ready.",
-    skip="Protect: fraction × integer with conversion; mixed number × integer by partitioning. Leave the true or false and the tower problem until this is secure.",
-    exits=["3/7 × 4 = 12/7 = 1 5/7. Shows: numerator rule and converting.", "1 3/4 × 3 = 3 + 9/4 = 5 1/4. Shows: partitions a mixed number."],
+    skip="Protect: fraction × integer with conversion; mixed number × integer by breaking apart. Leave the true or false and the tower problem until this is secure.",
+    exits=["3/7 × 4 = 12/7 = 1 5/7. Shows: numerator rule and converting.", "1 3/4 × 3 = 3 + 9/4 = 5 1/4. Shows: breaks apart a mixed number."],
     show="True or false: “2/5 × 4 = 8/20.” (False: 4 lots of 2 fifths is 8 fifths.)",
     stems="“___ lots of ___ fifths is ___ fifths.” · “I multiply the whole: ___. I multiply the fraction: ___. Total: ___.”",
     support="Fraction strips, the Mixed numbers tool, multiplication chart, grid paper.",
@@ -136,8 +136,8 @@ fin(L, {
           ["Shade 2 fifths, 4 times: 8 fifths.", "Write 8/5.", "1 full bar = 5 fifths; 3 fifths more.", "Write 1 3/5."],
           "Read it as “4 lots of 2 fifths”.", "Fraction strips: 2 fifths, 4 times.", "Writing 8/20. Response: “Count the fifths. Did the size change?”",
           say="“The parts stay fifths. How many fifths?”", student="“2/5 × 4 = 8/5 = 1 3/5.”", tools=[FB(5, 8, 2), MIXT(8, 5)]),
-        N("We find 2 1/5 × 3 by partitioning.", "2 1/5 is 2 and 1/5. 2 × 3 = 6; 1/5 × 3 = 3/5; together 6 3/5.",
-          ["Partition: 2 and 1/5.", "Multiply the whole: 2 × 3 = 6.", "Multiply the fraction: 1/5 × 3 = 3/5.", "Put them together: 6 3/5."],
+        N("We find 2 1/5 × 3 by breaking apart.", "2 1/5 is 2 and 1/5. 2 × 3 = 6; 1/5 × 3 = 3/5; together 6 3/5.",
+          ["Break apart: 2 and 1/5.", "Multiply the whole: 2 × 3 = 6.", "Multiply the fraction: 1/5 × 3 = 3/5.", "Put them together: 6 3/5."],
           "Frame: “I multiply the whole: ___. I multiply the fraction: ___.”", "Mixed numbers tool: 2 1/5 three times.",
           "Writing 6 1/5. Response: “Did you multiply the fraction too?”", say="“Multiply each part.”", student="“2 1/5 × 3 = 6 3/5.”", tools=[{"k": "mixedfrac", "whole": 2, "num": 1, "den": 5}]),
     ],
@@ -146,13 +146,13 @@ fin(L, {
           "Partners: A converts, B simplifies.", "Fraction strips.", "Stopping at 6/4. Response: “Mixed number, simplest form.”", tools=[MIXT(6, 4)]),
         N("We find 5/12 × 4 in simplest form.", "20 twelfths = 1 8/12 = 1 2/3.", ["5 × 4 = 20: 20/12.", "12 twelfths = 1: 1 8/12.", "Divide 8 and 12 by 4: 1 2/3."],
           "Frame: “20 twelfths is ___ whole and ___ twelfths.”", "Multiplication chart for 20 ÷ 4.", "Writing 20/48. Response: “Twelfths stay twelfths.”", tools=[MIXT(20, 12)]),
-        N("We find 1 1/2 × 3 by partitioning.", "1 × 3 = 3; 1/2 × 3 = 3/2 = 1 1/2; 3 + 1 1/2 = 4 1/2.",
+        N("We find 1 1/2 × 3 by breaking apart.", "1 × 3 = 3; 1/2 × 3 = 3/2 = 1 1/2; 3 + 1 1/2 = 4 1/2.",
           ["Multiply the whole: 3.", "Multiply the half: 3/2 = 1 1/2.", "Add: 4 1/2."], "Frame: “3 and 1 1/2 is ___.”",
           "Draw 3 lots of 1 1/2 as bars.", "Writing 3 3/2. Response: “Convert 3/2 first.”", tools=[{"k": "mixedfrac", "whole": 1, "num": 1, "den": 2}]),
-        N("We find the tins in 4 weeks.", "2 steps: 3 1/2 × 4: 3 × 4 = 12, 1/2 × 4 = 2, total 14 tins.",
-          ["Write 3 1/2 × 4.", "Multiply the whole: 12.", "Multiply the half: 4 halves = 2.", "Add: 14 tins."],
-          "Pre-teach “a week”. Frame: “In 4 weeks the dog eats ___ tins.”", "Draw 4 rows of 3 tins and a half tin.",
-          "Writing 12. Response: “What about the half tins?”", tools=[{"k": "mixedfrac", "whole": 3, "num": 1, "den": 2}]),
+        N("We find the cans in 4 weeks.", "2 steps: 3 1/2 × 4: 3 × 4 = 12, 1/2 × 4 = 2, total 14 cans.",
+          ["Write 3 1/2 × 4.", "Multiply the whole: 12.", "Multiply the half: 4 halves = 2.", "Add: 14 cans."],
+          "Pre-teach “a week”. Frame: “In 4 weeks the dog eats ___ cans.”", "Draw 4 rows of 3 cans and a half can.",
+          "Writing 12. Response: “What about the half cans?”", tools=[{"k": "mixedfrac", "whole": 3, "num": 1, "den": 2}]),
     ],
     "youdo": [
         N("Find 2/7 × 3.", "3 lots of 2 sevenths is 6 sevenths.", ["1. Multiply the numerator: 6.", "2. Keep 7.", "3. Write 6/7."],
@@ -181,8 +181,8 @@ fin(L, {
     "exit": [
         N("Find 3/7 × 4.", "3 sevenths 4 times is 12 sevenths: 12/7 = 1 5/7.", ["Multiply the numerator.", "Convert."], "Read the task aloud once.", "No prompting.",
           "Writing 12/28. Note it for tomorrow.", reveals="Numerator rule and conversion.", tools=[{"k": "fractionbar", "den": 7, "shaded": 12, "bars": 2}, MIXT(12, 7)]),
-        N("Find 1 3/4 × 3.", "1 × 3 = 3; 3/4 × 3 = 9/4 = 2 1/4; 3 + 2 1/4 = 5 1/4.", ["Partition.", "Multiply both parts.", "Recombine."], "Read the task aloud once.", "No prompting.",
-          "Writing 3 9/4 or 3 3/4. Note it for tomorrow.", reveals="Partitions a mixed number.", tools=[{"k": "mixedfrac", "whole": 1, "num": 3, "den": 4}]),
+        N("Find 1 3/4 × 3.", "1 × 3 = 3; 3/4 × 3 = 9/4 = 2 1/4; 3 + 2 1/4 = 5 1/4.", ["Break apart.", "Multiply both parts.", "Recombine."], "Read the task aloud once.", "No prompting.",
+          "Writing 3 9/4 or 3 3/4. Note it for tomorrow.", reveals="Breaks apart a mixed number.", tools=[{"k": "mixedfrac", "whole": 1, "num": 3, "den": 4}]),
     ],
 })
 
@@ -223,7 +223,7 @@ def MF(n, d, k):
 
 
 def MM(w, n, d, k):
-    """support: w n/d × k by partitioning."""
+    """support: w n/d × k by breaking apart."""
     t = n * k
     ww, r = divmod(t, d)
     return _sup([f"Make {w} n/d with fraction strips: {w} whole bar{'s' if w > 1 else ''} and {n}/{d}.".replace("n/d", f"{n}/{d}"), f"Make it {k} times.",
@@ -242,7 +242,7 @@ _cards("prereq", [
 ])
 _cards("ido", [MF(2, 5, 4), MM(2, 1, 5, 3)])
 _cards("wedo", [MF(3, 4, 2), MF(5, 12, 4), MM(1, 1, 2, 3),
-                _sup(["Take 3 1/2 paper tins for 1 week.", "Make 4 weeks: 4 × 3 = 12 whole tins, 4 halves = 2 tins.", "12 + 2 = 14 tins."],
+                _sup(["Take 3 1/2 paper cans for 1 week.", "Make 4 weeks: 4 × 3 = 12 whole cans, 4 halves = 2 cans.", "12 + 2 = 14 cans."],
                      ["Bar model: 4 bars of 3 1/2."], "“4 weeks: 4 lots of 3 1/2.”", [{"k": "mixedfrac", "whole": 3, "num": 1, "den": 2}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": "3 1/2", "total": "?", "answer": 14}])])
 _cards("youdo", [MF(2, 7, 3), MF(3, 5, 2), MF(2, 9, 4), MF(3, 4, 6), MM(2, 2, 5, 3), MF(2, 9, 3), MF(3, 8, 4),
                  _sup(["Gray: 4 blocks of 2 1/4: 4 × 2 = 8 and 4 quarters = 1. 9 cm.", "Red: 2 blocks of 1 1/2: 2 + 1 = 3 cm.", "Stack them: 9 + 3 = 12 cm."],

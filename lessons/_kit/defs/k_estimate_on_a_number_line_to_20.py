@@ -258,7 +258,7 @@ L["warm4_guides"] = [
        S(["Hold a circle, square and triangle block.", "Count the sides of each."], ["Draw a triangle.", "Number its 3 sides."], "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
     WG("In this box we count counters.", ["Touch each counter.", "Say one number for each.", "Write 7."], "The last number we say is how many: 7. A full row is 5, and 2 more.",
        "Frame: “There are 7 counters.”", "Put real counters on a ten frame.", "Counting the empty boxes. Response: “Count only the counters.”", [{"k": "tenframe", "count": 7}],
-       S(["Put 7 counters on a ten frame.", "Say 5 for the full row, then 6, 7."], ["Draw 7 dots on a ten frame.", "Tick each one."], "“5 and 2 more is 7.”", [{"k": "tenframe", "count": 7}])),
+       S(["Put 7 counters on a ten frame.", "Say 5 for the full row, then 6, 7."], ["Draw 7 dots on a ten frame.", "Check off each one."], "“5 and 2 more is 7.”", [{"k": "tenframe", "count": 7}])),
     WG("In this box we find 1 more than 6.", ["Find 6 on the track.", "Step on 1 box.", "Write 7."], "1 more is the next number: 7.",
        "Frame: “1 more than 6 is 7.”", "Add 1 cube to a tower of 6.", "Writing 5. Response: “More is bigger. Step on.”", [NTR(4, 8, marker=6, hide=[7])],
        S(["Build a tower of 6 cubes.", "Add 1. Count: 7."], ["Draw 6 dots and 1 more.", "Count all: 7."], "“1 more makes 1 bigger.”", [{"k": "objects", "kind": "cube", "n": 6}])),

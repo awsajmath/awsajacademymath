@@ -21,10 +21,10 @@
   {
    "id": "G2_Multiply_a_2digit_number_by_a_1digit_number_no_exchange-exit-1",
    "n": 1,
-   "prompt": "Find 23 × 2. Partition.",
+   "prompt": "Find 23 × 2. Break apart.",
    "kind": "text",
    "answer_line": "2 × 20 = ___    2 × 3 = ___    23 × 2 = ___",
-   "read_aloud": "Say: \"Find 23 × 2. Partition.\"",
+   "read_aloud": "Say: \"Find 23 × 2. Break apart.\"",
    "ccss": "3.OA.B.5, 4.NBT.B.5",
    "source_lesson": {
     "title": "Multiply a 2-digit number by a 1-digit number - no exchange",
@@ -35,7 +35,7 @@
    "answer_full": "40; 6; 46",
    "work": "<p class=\"frame\">2 × 20 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;2 × 3 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;23 × 2 = <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we partition 23.",
+    "introduce": "In this problem we break apart 23.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
    }

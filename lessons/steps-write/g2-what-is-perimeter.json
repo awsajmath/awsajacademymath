@@ -34,7 +34,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 3, 2, 3, 2.",
-   "Tick each side as you add it: 3 + 2 = 5. 5 + 3 = 8.",
+   "Check off each side as you add it: 3 + 2 = 5. 5 + 3 = 8.",
    "So 8 + 2 = 10. The perimeter is 10 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
@@ -64,7 +64,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 1, 1, 2, 1, 3, 2.",
-   "Tick each side as you add it: 1 + 1 = 2. 2 + 2 = 4.",
+   "Check off each side as you add it: 1 + 1 = 2. 2 + 2 = 4.",
    "Keep going: 4 + 1 = 5. 5 + 3 = 8.",
    "So 8 + 2 = 10. The perimeter is 10 cm."
   ],
@@ -142,7 +142,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 2, 2, 2, 2.",
-   "Tick each side as you add it: 2 + 2 = 4. 4 + 2 = 6.",
+   "Check off each side as you add it: 2 + 2 = 4. 4 + 2 = 6.",
    "So 6 + 2 = 8. The perimeter is 8 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
@@ -157,7 +157,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 4, 2, 4, 2.",
-   "Tick each side as you add it: 4 + 2 = 6. 6 + 4 = 10.",
+   "Check off each side as you add it: 4 + 2 = 6. 6 + 4 = 10.",
    "So 10 + 2 = 12. The perimeter is 12 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",

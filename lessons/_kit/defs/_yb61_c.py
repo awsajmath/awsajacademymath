@@ -44,7 +44,7 @@ def draw_box(w=560, h=200):
 
 
 def jline(to, step, jumps=0, labels="steps", unit=None, w=640, fs=26, back=False, box_at=None):
-    """a number line from 0 to `to`, ticks every 1 (to <= 30) or every step, labels at every `step`;
+    """a number line from 0 to `to`, tick marks every 1 (to <= 30) or every step, labels at every `step`;
     `jumps` arcs of `step` drawn from 0 (or back from `to` when back=True), each marked with +step / -step."""
     x0, x1 = 26, w - 26
     y = 120

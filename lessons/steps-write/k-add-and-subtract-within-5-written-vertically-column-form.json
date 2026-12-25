@@ -360,7 +360,7 @@
   ],
   "answer": "The next number is 50.",
   "pic": {
-   "fp": "1e20udt",
+   "fp": "3uikfu",
    "see": [
     ["Point to 47, 48, 49. Say them.", {"k": "own", "marks": [["ring", 4, 4, 168, 56]]}],
     ["49 is 4 tens and 9 ones. Add 1 more.", {"k": "gk", "p": [["b10", 0, 4, 9, {"a": [0, 0, 1], "lab": "?"}]]}],

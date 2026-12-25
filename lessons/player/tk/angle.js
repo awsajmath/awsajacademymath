@@ -121,10 +121,10 @@
     { const m2 = Q.match(/2 angles marked ([a-z]) add to (\d+)°/); if (m2) {
       const S0 = +m2[2], h = S0 / 2, f = 180 - h, n = m2[1], z = n === 'a' ? 'b' : 'a'; if (h % 1 || !has(h) || !has(f)) return null;
       const C = (t0, t1, c0) => ({ cross: h, sec: [{ c: c0 || 'y', t: t0 }, { c: t1 === z ? 'w' : 'b', t: t1 }, { c: c0 || 'y', t: t0 }, { c: 'w', t: '' }] });
-      return fan([{ say: `The 2 angles ${y(n)} face each other. They are equal.`, D: C(n, z), mo: ['rays', 'sec:0', 'sec:2'] }, { say: `Together they are ${y(S0 + '°')}. ${S0} ÷ 2 = ${o(h + '°')}. So ${n} = ${h}°.`, D: C(dg(h), z, 'o'), mo: ['lab:0', 'lab:2'] }, { say: `${n} and ${z} make a straight line: 180 − ${h} = ${f}. So ${a(`${n} = ${h}°, ${z} = ${f}°`)}.` + SM.end('Vertically opposite angles are equal.', 'Facing: equal. Next to: add to <b>180</b>.'), D: C(dg(h), dg(f), 'o'), mo: ['sec:1'] }], 'crossing lines', eqT(`${n}, ${z}`, `${h}°, ${f}°`));
+      return fan([{ say: `The 2 angles ${y(n)} face each other. They are equal.`, D: C(n, z), mo: ['rays', 'sec:0', 'sec:2'] }, { say: `Together they are ${y(S0 + '°')}. ${S0} ÷ 2 = ${o(h + '°')}. So ${n} = ${h}°.`, D: C(dg(h), z, 'o'), mo: ['lab:0', 'lab:2'] }, { say: `${n} and ${z} make a straight line: 180 − ${h} = ${f}. So ${a(`${n} = ${h}°, ${z} = ${f}°`)}.` + SM.end('Vertical angles are equal.', 'Facing: equal. Next to: add to <b>180</b>.'), D: C(dg(h), dg(f), 'o'), mo: ['sec:1'] }], 'crossing lines', eqT(`${n}, ${z}`, `${h}°, ${f}°`));
     } }
     /* crossing lines */
-    if (/vertically opposite|opposite angles/.test(title + Q) && !/triangle|parallelogram|quadrilateral/.test(Q + title) || /^\D*\d+°[a-z]{2,3}\s*$/.test(L) && /find [a-z](,| and)/.test(Q)) {
+    if (/vertically opposite|vertical|opposite angles|(angle|is) opposite \d/.test(title + Q) && !/triangle|parallelogram|quadrilateral/.test(Q + (/(angle|is) opposite \d/.test(Q) ? '' : title)) || /^\D*\d+°[a-z]{2,3}\s*$/.test(L) && /find [a-z](,| and)/.test(Q)) {
       const k = K0[0]; if (k && (K0.length === 1 || /opposite \d+°/.test(Q)) && !/straight line/.test(Q)) {
         const nm = (L.match(/°\s*([a-z]{2,3})\s*$/) || ['', ''])[1].split(''), f = 180 - k, one = !nm.length, X = [k, f, k, f], ask = one ? [2] : nm.map((_, i) => i + 1).filter(i => new RegExp(`\\b${nm[i - 1]}\\b`).test(Q.split('find')[1] || ''));
         if (!ask.length || ask.some(i => !has(X[i]))) return null;
@@ -134,7 +134,7 @@
         if (ask.includes(2)) { sh.push(2); S.push({ say: `${one ? 'The angle across' : lb(2)} faces ${k}°. Angles that face each other are equal: ${one ? '' : lb(2) + ' = '}${g(dg(k))}.`, D: C(sh.slice()), mo: ['sec:2'] }); }
         if (nx.length > 1) { sh.push(3); S.push({ say: `${lb(3)} faces ${lb(1)}. They are equal: ${lb(3)} = ${o(dg(f))}.`, D: C(sh.slice()), mo: ['sec:3'] }); }
         const res = one ? dg(k) : ask.map(i => `${lb(i)} = ${X[i]}°`).join(', '), rs2 = ask.map(i => X[i] + '°').join(', ');
-        S.push({ say: `${one ? 'The angle is ' : ''}${a(res)}.` + SM.end('Vertically opposite angles are equal.', one ? `It is also <b>${k}</b> degrees.` : 'Facing: equal. Next to: add to <b>180</b>.'), D: { ...C(sh), ans: 1 }, mo: ['light'] });
+        S.push({ say: `${one ? 'The angle is ' : ''}${a(res)}.` + SM.end('Vertical angles are equal.', one ? `It is also <b>${k}</b> degrees.` : 'Facing: equal. Next to: add to <b>180</b>.'), D: { ...C(sh), ans: 1 }, mo: ['light'] });
         return fan(S, 'crossing lines', eqT(one ? 'Opposite angle' : ask.map(lb).join(', '), one ? res : rs2));
       }
     }
@@ -143,10 +143,10 @@
       const m = L.match(/(?:(\d+)°)?\s*(bc|ba)(\d+)°/); if (m) {
         const ext = +m[3], cr = m[2] === 'ba', v1 = cr ? ext : 180 - ext, k = m[1] ? +m[1] : 90, v2 = 180 - v1 - k, n1 = cr ? 'a' : 'b', n2 = cr ? 'b' : 'c', only1 = !/find c|then find b|c = °/.test(Q) || /which fact|says: “b/.test(Q);
         const T = o1 => ({ tri: [k, v1, v2], ext: cr ? 'x' : 'l', el: dg(ext), tl: [dg(k), n1, n2], tc: ['y', 'w', 'w'], ...o1 });
-        if (cr && !/vertically|opposite/.test(I.answer + H) || !has(v1) || !only1 && !has(v2)) return null;
+        if (cr && !/vertical|opposite/.test(I.answer + H) || !has(v1) || !only1 && !has(v2)) return null;
         let ver = ''; if (cl.length || /says/.test(Q)) { if (/says: “b/.test(Q)) return null; ver = verdict(I, cl[0] === v2); }
         const S = [{ say: `Look at ${n1} first. It is ${cr ? 'across from' : 'next to'} ${y(dg(ext))}.`, D: T({}), mo: ['shape'] },
-          { say: cr ? `${n1} faces ${ext}°. Vertically opposite angles are equal: ${n1} = ${only1 ? a(dg(v1)) : o(dg(v1))}.` : `They make a straight line. 180 − ${ext} = ${only1 ? a(dg(v1)) : o(dg(v1))}. So ${n1} = ${v1}°.`, D: T({ tl: [dg(k), dg(v1), n2], tc: ['y', only1 ? 'b' : 'o', 'w'] }), mo: ['tri:1'] }];
+          { say: cr ? `${n1} faces ${ext}°. Vertical angles are equal: ${n1} = ${only1 ? a(dg(v1)) : o(dg(v1))}.` : `They make a straight line. 180 − ${ext} = ${only1 ? a(dg(v1)) : o(dg(v1))}. So ${n1} = ${v1}°.`, D: T({ tl: [dg(k), dg(v1), n2], tc: ['y', only1 ? 'b' : 'o', 'w'] }), mo: ['tri:1'] }];
         if (only1) S[1].say = `Use this fact: angles on a straight line add to 180°. 180 − ${ext} = ${a(dg(v1))}.${/which fact/.test(Q) ? ` ${a('Circle a).')}` : /says/.test(Q) ? ` The number is right. The reason is wrong. ${a('False')}.` : ''}` + SM.end(`${ext} + ${v1} = 180.`, `Next to each other: add to <b>180</b>.`);
         else S.push({ say: `Now the triangle. Its 3 angles add to 180°. We know ${k}° and ${v1}°: ${k} + ${v1} = ${g(k + v1 + '°')}.`, D: T({ tl: [dg(k), dg(v1), n2], tc: ['g', 'g', 'w'] }), mo: ['tri:0', 'tri:1'] },
           { say: `180 − ${k + v1} = ${v2}. So ${n1} = ${a(dg(v1))} and ${n2} = ${a(dg(v2))}.${ver}` + SM.end(`${k} + ${v1} + ${v2} = 180.`, `The 3 angles make <b>180</b> degrees.`), D: T({ tl: [dg(k), dg(v1), dg(v2)], tc: ['g', 'g', 'b'] }), mo: ['tri:2'] });
@@ -256,7 +256,7 @@
       return fan([{ say: `All the way around is ${y('360°')}.`, D: m.D(0), mo: ['whole'] }, { say: `We know ${o(dg(k))}. 360 − ${k} = ${r}° is left.`, D: m.D(1), mo: ['sec:0'] },
         { say: `2 equal angles share ${r}°. ${r} ÷ 2 = ${a(dg(v))}.` + SM.end(`${k} + ${v} + ${v} = 360.`, `Each angle is <b>${v}</b> degrees.`), D: { ...m.D(1, [{ a: k, b: k + v, c: 'b', t: dg(v) }, { a: k + v, b: 360, c: 'b', t: dg(v) }]), rays }, mo: ['sec:1', 'sec:2'] }], 'around a point', eqT(`(360 − ${k}) ÷ 2`, dg(v))); }
     // reflex from the small angle; 360 = the 4 corners of a quadrilateral
-    const refl = Q.match(/small angle is (\d+)°/), quad = /parallelogram|quadrilateral/.test(Q + title) && !/vertically/.test(Q);
+    const refl = Q.match(/small angle is (\d+)°/), quad = /parallelogram|quadrilateral/.test(Q + title) && !/vertical|(angle|is) opposite \d/.test(Q);
     const one1 = Q.match(/one (?:part )?is (\d+)°/) || Q.match(/^(\d+)° and [a-z] are on/);
     let ks = meet ? [90, 60, 60] : /circle the fact you use/.test(Q) ? K0.slice(0, 1) : one1 ? [+one1[1]] : refl ? [+refl[1]] : K0.slice(), T = 0;
     if (meet) T = 360;
@@ -329,7 +329,7 @@
       return fan([{ say: dr3 ? `Draw 3 angles. Compare each one with a square corner: ${y('90°')}.` : `Compare each angle with a square corner: ${y('90°')}.`, D: C(0), mo: ['cards'] }].concat(ord.map((k, i) => ({ say: `${W[k][0].toUpperCase() + W[k].slice(1)}: ${one && i === ord.length - 1 ? a(k) : o(k)}. ${V.filter(x => kind(x) === k).map(dg).join(' and ')}.${i === ord.length - 1 ? `${one ? ` Circle ${a(res)}.` : tf ? ` The answers are ${a(res)}.` : ''}` + SM.end('A right angle is 90°. We compare with 90.', `${cap(k)}: <b>${W[k]}</b>.`) : ''}`, D: C(i + 1), mo: ['name:' + k] }))), 'name a list', eqT(one ? cap(one) : 'The names', res));
     }
     /* one angle and a square corner */
-    if (d >= 360 || /draw 2 (?!acute|right)|rays|rhombus|pentagon|regular|sum|parallelogram|quadrilateral|vertically|triangle|horizontal|which tool/.test(Q)) return null;
+    if (d >= 360 || /draw 2 (?!acute|right)|rays|rhombus|pentagon|regular|sum|parallelogram|quadrilateral|vertical|(?:angle|is) opposite \d|triangle|horizontal|which tool/.test(Q)) return null;
     let D1 = d; const inT = all.filter(x => x < 360 && x !== 90 || (x === 90 && !/right angle \(90/.test(Q)));
     const isR = /is this (not )?a right angle|not a right angle|circle all the right angles|which (is the|angle is a) right angle|which angle is a quarter/.test(Q) || /is not a right angle/.test(Q);
     const bigger = /bigger than 90|(greater|bigger) than a right|greater than or|less than or greater|bigger or smaller/.test(Q), nameQ = /acute|obtuse|right obtuse|reflex|right angle/.test(Q);

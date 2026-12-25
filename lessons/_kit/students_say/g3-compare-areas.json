@@ -18,7 +18,7 @@
   "e8e72299bc": "More squares means / a *greater area*. | A is [6]. B is [8]. / I circle [B].",
   "db591a00fe": "Fewer squares means / a *smaller area*. | A is [7]. B is [5]. / I circle [B].",
   "cac1335674": "I count *row by row*, / then add the rows. | 3 + 5 + 8 = [16]. / 7 + 5 + 2 = [14]. / 16 + 14 = [30] square units.",
-  "24af7c22df": "Each plan is 25 squares. / I count the *green* squares. | High Street is [22]. / Main Road is [19]. / [22] − [19] = [3] square units.",
+  "24af7c22df": "Each plan is 25 squares. / I count the *green* squares. | Main Street is [22]. / Main Road is [19]. / [22] − [19] = [3] square units.",
   "724e6d11be": "More squares means / a *greater area*. | A is [9]. B is [7]. / 9 > 7, so A [>] B.",
   "926d3c8e75": "Longer does not mean / a *greater area*. | A is [8]. B is [9]. / I circle [B].",
   "803eaf1f85": "More squares means / a *greater area*. | 2 × 5 = [10]. / 3 × 4 = [12]. / [10 < 12], so A [<] B.",

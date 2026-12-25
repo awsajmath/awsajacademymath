@@ -233,7 +233,7 @@ def _len(a, b):
 
 SUP = {
     "prereq": [_S(["Walk a floor grid from 0: 3 left, 2 up."], ["Draw the 2 arrows: across, then up."], "“Across first.”", CT([(-3, 2)])),
-               _S(["Fold a paper rectangle in half both ways: the opposite sides match."], ["Mark the equal sides with the same tick."], "“Opposite sides are equal.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
+               _S(["Fold a paper rectangle in half both ways: the opposite sides match."], ["Mark the equal sides with the same tick mark."], "“Opposite sides are equal.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
                _len(-1, 4)],
     "ido": [_hline(3, 1), _cross(3, -2), _corner((-3, 4), (4, -2), (-3, -2))],
     "wedo": [_vline(2, 1),

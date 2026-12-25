@@ -43,10 +43,10 @@
   {
    "id": "G3_Hundredths_as_decimals-exit-2",
    "n": 2,
-   "prompt": "Partition 0.36 into tenths and hundredths.",
+   "prompt": "Break apart 0.36 into tenths and hundredths.",
    "kind": "text",
    "answer_line": "0.36 = ___ + 0.06",
-   "read_aloud": "Say: \"Partition 0.36 into tenths and hundredths.\"",
+   "read_aloud": "Say: \"Break apart 0.36 into tenths and hundredths.\"",
    "ccss": "3.NF.A.1, 4.NF.C.6",
    "source_lesson": {
     "title": "Hundredths as decimals",
@@ -57,7 +57,7 @@
    "answer_full": "0.3",
    "work": "<p class=\"frame\">0.36 = <span class=\"box\"></span> + 0.06</p>",
    "teacher": {
-    "introduce": "In this problem we partition 0.36.",
+    "introduce": "In this problem we break apart 0.36.",
     "ell": "Read the prompt aloud once.",
     "tier2": "Hundred square allowed; no adult prompting."
    }

@@ -366,9 +366,9 @@
   "pic": {
    "fp": "1ylqka6",
    "make": [
-    ["Fill jugs with 2 3/8 liters. 8 eighths is 1 liter.", {"k": "jug", "jugs": [{"max": 8, "step": 1, "lab": 2, "lev": 8, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 8, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 3, "unit": "eighths"}]}],
-    ["Pour out 9/8 liters. First pour out 8 eighths: 1 full jug.", {"k": "jug", "jugs": [{"max": 8, "step": 1, "lab": 2, "lev": 8, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 0, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 3, "unit": "eighths"}]}],
-    ["The last jug has 3 eighths. Pour out 1 eighth more. How much juice will be left?", "="]
+    ["Fill pitchers with 2 3/8 liters. 8 eighths is 1 liter.", {"k": "jug", "jugs": [{"max": 8, "step": 1, "lab": 2, "lev": 8, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 8, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 3, "unit": "eighths"}]}],
+    ["Pour out 9/8 liters. First pour out 8 eighths: 1 full pitcher.", {"k": "jug", "jugs": [{"max": 8, "step": 1, "lab": 2, "lev": 8, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 0, "unit": "eighths"}, {"max": 8, "step": 1, "lab": 2, "lev": 3, "unit": "eighths"}]}],
+    ["The last pitcher has 3 eighths. Pour out 1 eighth more. How much juice will be left?", "="]
    ],
    "see": [
     ["Read the story two times. Point to 2 3/8 and 9/8.", {"k": "own", "marks": [["ring", 170, 1, 92, 96], ["ring", 108, 112, 42, 100]]}],

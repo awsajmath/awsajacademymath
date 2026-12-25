@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 5 out of 20 as a fraction?",
    "look_for": {
     "right": "5: 360 · 6: 10 · 7: 1/4",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 360 ÷ 24?",
    "look_for": {
     "right": "15°. red 120°, blue 150°, green 90°.",

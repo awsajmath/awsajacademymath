@@ -1,4 +1,4 @@
-/* Awsaj Math: keep the site working when a school network drops the connection (Tim, 15 Dec 2026).
+/* Elementary Math: keep the site working when a school network drops the connection (Tim, 15 Dec 2026).
 
    On the school Promethean board (Chromebox, QF network) the site often fails with "awsajmath.github.io unexpectedly
    closed the connection" (ERR_CONNECTION_CLOSED): something on the network cuts the link part way. Nothing on a page can
@@ -72,7 +72,7 @@ function droppedPage(url) {
   var back = BACKUP;
   try { var p = new URL(url); back = BACKUP + (p.pathname.indexOf(HERE) === 0 ? p.pathname.slice(HERE.length) : p.pathname.replace(/^\//, '')) + p.search; } catch (e) {}
   var html = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
-    '<title>Connection dropped · Awsaj Math</title><style>' +
+    '<title>Connection dropped · Elementary Math</title><style>' +
     'body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:#f4f7fb;color:#1f2a44;display:flex;min-height:100vh;align-items:center;justify-content:center}' +
     '.box{background:#fff;border-radius:16px;box-shadow:0 4px 18px rgba(0,0,0,.08);padding:36px 44px;max-width:560px;text-align:center}' +
     'h1{font-size:28px;margin:0 0 12px;color:#1d4ed8}p{font-size:19px;line-height:1.45;margin:10px 0}' +

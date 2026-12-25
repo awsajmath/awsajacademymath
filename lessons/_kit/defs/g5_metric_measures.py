@@ -140,7 +140,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we choose a unit of capacity.", "A glass holds a small amount: mL (about 200 mL). A liter is a big bottle.",
-          "1. Small or big amount? 2. Circle mL.", "Frame: “The best unit is mL because a glass is small.”", "Pour a glass into a 1 L jug.",
+          "1. Small or big amount? 2. Circle mL.", "Frame: “The best unit is mL because a glass is small.”", "Pour a glass into a 1 L pitcher.",
           "Circling L. Response: “How many glasses fill 1 L?”", tools=[JUG(200)]),
         N("In this problem we choose the best estimate.", "A door is a bit taller than a grown-up: about 2 m.",
           "1. Picture the door. 2. Try each unit. 3. Circle 2 m.", "Read each choice aloud.", "Stand by the door with a meter stick.",
@@ -232,8 +232,8 @@ _add_support(L, {
            "“Light things: small units. Very heavy things: big units.”", [{"k": "scale", "mode": "dial", "value": 150, "max": 1000, "step": 100, "unit": "g"}, T_KG]),
     ],
     "wedo": [
-        _S(["Fill a glass with water.", "Pour it into a 1 L jug.", "It fills only a little: about 200 mL."],
-           ["Draw a 1 L jug with marks every 100 mL.", "Shade the glass of water: 200 mL."],
+        _S(["Fill a glass with water.", "Pour it into a 1 L pitcher.", "It fills only a little: about 200 mL."],
+           ["Draw a 1 L pitcher with marks every 100 mL.", "Shade the glass of water: 200 mL."],
            "“A glass holds a small amount, so we use mL.”", [JUG(200), CV("l-ml", [1])]),
         _S(["Hold a meter stick by the door.", "Count: 1 meter, 2 meters.", "The door is about 2 m tall."],
            ["Draw a door and a child next to it.", "Mark 1 m and 2 m up the side."],
@@ -272,8 +272,8 @@ _add_support(L, {
            "“A good unit gives a sensible number.”", [T_KG, CV("kg-g", [1, 1000])]),
     ],
     "exit": [
-        _S(["Fill a glass with water.", "Pour it into a 1 L jug: a small amount."],
-           ["Draw a 1 L jug, shade 200 mL."], "“A glass holds a small amount: mL.”", [JUG(200)]),
+        _S(["Fill a glass with water.", "Pour it into a 1 L pitcher: a small amount."],
+           ["Draw a 1 L pitcher, shade 200 mL."], "“A glass holds a small amount: mL.”", [JUG(200)]),
         _S(["Walk 100 big steps outside: about 100 m.", "1 km is 10 of those."],
            ["Draw a number line 0 to 1,000 m.", "Mark 100 m for the field."], "“A field is about 100 m. 1 km is 1,000 m.”",
            [CV("km-m", [1]), {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [100]}]),
@@ -308,7 +308,7 @@ L["warm4_guides"] = [
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# convert doublenumberline jug scale ruler datatable numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+# convert doublenumberline pitcher scale ruler datatable numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
 from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
 _sb(L, {
     "warm": [

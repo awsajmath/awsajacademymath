@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 93 ÷ 3?",
    "look_for": {
     "right": "5: 8 · 6: 10 · 7: 31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)",

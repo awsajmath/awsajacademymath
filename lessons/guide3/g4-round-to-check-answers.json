@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 3,845 to the nearest 1,000?",
    "look_for": {
     "right": "5: 4,000 · 6: 3,800 · 7: b) 12,000",

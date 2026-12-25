@@ -146,7 +146,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>An upside-down triangle: count 3 sides, name it.</li><li>Find the squares: one is turned. Square and rectangle: both 4 sides; the square's sides are all the same.</li></ol>
 <h4>Watch for</h4><ul><li><b>Rejects the turned square:</b> turn the card back. “Still 4 sides, all the same.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points to a shape. B counts the sides and says the stem. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Oval ticked as a circle:</b> “Is it round all the way, or stretched?”</li><li><b>House called a triangle:</b> “Count the sides: 5.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Oval checked as a circle:</b> “Is it round all the way, or stretched?”</li><li><b>House called a triangle:</b> “Count the sides: 5.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a named shape card of each shape on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: name circle, triangle, square, rectangle. Leave Laith and the cube face until the 4 names are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A turned square: 4 sides, square. Shows: names in any turn.</li></ul>

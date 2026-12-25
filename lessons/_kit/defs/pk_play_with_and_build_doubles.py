@@ -2,7 +2,7 @@
 Sources: WRM Reception Summer Block 4 (Sharing and grouping) Step 6: the teaching slides (double bingo: a numeral
 card 10, 4, 8, 6; which number doubled makes it? double 5 is 10, double 2 is 4, double 4 is 8, double 3 is 6; your
 turn: double bingo with cubes to help), the step page (notes and guidance, key questions, sentence stems, adult-led
-ideas: a 1 to 5 spinner and towers or blank dominoes, caterpillar doubles with a dice, a doubles town) and its Guide D
+ideas: a 1 to 5 spinner and towers or blank dominoes, caterpillar doubles with a die, a doubles town) and its Guide D
 teaching guide (exit: show double 4; this is 6, which number was doubled?). All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import side, stack, frame, numcard, numcards, dice, pkpic, line_of
@@ -122,7 +122,7 @@ L["guide"] = {
 <h4>Resources</h4><p>Multilink cubes, ten frames and counters, dominoes, a 1 to 5 dice or spinner, bingo boards (1, 2, 3, 4), numeral cards 2 to 10, a caterpillar track (2, 4, 6, 8, 10).</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>5 and 5 on a ten frame: double 5 is 10.</li><li>Card 4: split into 2 equal towers: double 2 is 4.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adds 2 different numbers:</b> “A double is the same number. Make the towers the same.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Ladybug spots (double 3), double bingo with card 8 (4), caterpillar doubles with a dice (double 1).</p>
+    "We Do": """<h4>Whole-class activities</h4><p>Ladybug spots (double 3), double bingo with card 8 (4), caterpillar doubles with a die (double 1).</p>
 <h4>Watch for</h4><ul><li><b>Confuses double with 1 more:</b> “Double 4 is not 5. It is 4 and 4.”</li><li><b>Guesses the number doubled:</b> “Build it. Split it into 2 equal towers.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Cubes and dominoes on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: build a double and say “Double ___ is ___”. Leave working back from 10 (★★★) until doubles to 6 are secure.</p>""",
@@ -288,7 +288,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Say the last number: 5."],
           point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot as you count.",
           watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 5}],
-          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Point to each dot.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Point to each dot.", "Check off each dot as you count."],
                      "“The last number is how many: 5.”", [{"k": "dotcards", "n": 5}, FG(5)])),
     _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Find 4 straight sides, all the same.", "Circle the square."],
           point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square.”",

@@ -93,7 +93,7 @@ L["guide"] = gdict(
     dnm="the ten crossings: after 19 comes 20, after 29 comes 30. Never “twenty-ten”.",
     model="“I count, you count” out loud, and a hundred square (1 to 30) to point along the rows.",
     avoid="Making children read or write 2-digit numbers: the pattern is heard and pointed to.",
-    warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: count 6 counters (fluency), the night sky (time), the empty jug (capacity), 16 as 10 and 6 (numbers to 20).",
+    warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: count 6 counters (fluency), the night sky (time), the empty pitcher (capacity), 16 as 10 and 6 (numbers to 20).",
     check=["Count on from 18: what comes next?", "Say what comes after 9."],
     gate="if a child cannot count past 20 (Step 5), secure that first. The pattern only makes sense once the count flows past 20.",
     words=[("after", "the next number"), ("before", "the number just before"), ("pattern", "it happens again: 1, 2, 3 then 21, 22, 23")],
@@ -111,7 +111,7 @@ L["guide"] = gdict(
     support="Count real objects (snack-time fruit onto a ten frame) so each number goes with a thing.",
     resources="WRM Reception Summer Block 1 Step 6 slides and adult-led ideas (I count you count, snack-time counting, a number shape line, a chalk hundred square with covered numbers). Materials: a hundred square, sticky notes to cover numbers, a number track 1 to 40, ten frames, counters, crayons.",
 )
-L["warm_guide"] = warm_guide("Read each box aloud. Help: touch each counter; show a day and night photo; pour water into a jug.")
+L["warm_guide"] = warm_guide("Read each box aloud. Help: touch each counter; show a day and night photo; pour water into a pitcher.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: after, before, pattern.", point="After 19 comes 20. After 29 comes 30.",
                        ell="Pre-teach: after (step forward), before (step back), pattern (say 1, 2, 3 then 21, 22, 23).",
                        student="“The number that comes after ___ is ___.” Rehearse: choral, partner, on your own.",
@@ -269,10 +269,10 @@ L["warm4_guides"] = [
         watch="Circling the sun. Response: “Is it dark? Do we see the moon?”", tools=[{"k": "clock", "time": "8:00"}],
         support=_S(["Turn off the lights: dark like night.", "Hold up a sun card and a moon card."], ["Point to the sun picture: day.", "Point to the moon picture: night."],
                    "“Dark sky, moon and stars: night.”", [{"k": "clock", "time": "8:00"}])),
-    _gd(intro="In this box we find the empty jug.", steps=["Look at the 3 jugs.", "Find the one with no water.", "Circle it."],
-        point="Empty means nothing inside.", ell="Frame: “This jug is empty.”", tier2="Show a real empty jug and a full jug.",
-        watch="Circling the half-full jug. Response: “Is there any water in it?”", tools=[{"k": "jug", "scale": False, "jugs": [0.5, 0, 1.0]}],
-        support=_S(["Pour water into 2 real jugs. Leave 1 with none.", "Tip each jug: does water come out?"], ["Point to each jug.", "Circle the one with no water."],
+    _gd(intro="In this box we find the empty pitcher.", steps=["Look at the 3 pitchers.", "Find the one with no water.", "Circle it."],
+        point="Empty means nothing inside.", ell="Frame: “This pitcher is empty.”", tier2="Show a real empty pitcher and a full pitcher.",
+        watch="Circling the half-full pitcher. Response: “Is there any water in it?”", tools=[{"k": "jug", "scale": False, "jugs": [0.5, 0, 1.0]}],
+        support=_S(["Pour water into 2 real pitchers. Leave 1 with none.", "Tip each pitcher: does water come out?"], ["Point to each pitcher.", "Circle the one with no water."],
                    "“No water at all: empty.”", [{"k": "jug", "scale": False, "jugs": [0.5, 0, 1.0]}])),
     _gd(intro="In this box we count 10 and 6 more.", steps=["The yellow cubes are 10.", "Count on the blue cubes: 11 to 16.", "Circle 16."],
         point="10 yellow cubes and 6 more make 16: 10 and 6.", ell="Frame: “10 and 6 is 16.”", tier2="Build the stick with real cubes.",
@@ -317,7 +317,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Show how many counters on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'tenframe', 'count': 6}),
         dict(mode='point', prompt='Point to the night sky.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the dark sky with the moon (on the right)', tool={'k': 'clock', 'time': '8:00'}),
-        dict(mode='point', prompt='Point to the empty jug.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the empty jug (in the middle)', tool={'k': 'jug', 'scale': False, 'jugs': [0.5, 0, 1.0]}),
+        dict(mode='point', prompt='Point to the empty pitcher.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the empty pitcher (in the middle)', tool={'k': 'jug', 'scale': False, 'jugs': [0.5, 0, 1.0]}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many cubes.', choices=[15, 16, 17], answer=16, correct_when='Points to or taps 16: 16 (10 and 6)', tool={'k': 'tenframe', 'count': 10, 'count2': 6}),
     ],
     "prereq": [

@@ -58,7 +58,7 @@
    "answer_full": "36 ÷ 4 = 9 cm",
    "work": "<p class=\"frame\">1 side = <span class=\"box\"></span> cm</p>",
    "teacher": {
-    "introduce": "In this problem we work backwards.",
+    "introduce": "In this problem we work backward.",
     "ell": "Read aloud.",
     "tier2": "Read aloud."
    }

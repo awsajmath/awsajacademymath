@@ -303,7 +303,7 @@ done(L, warm=[
     W("In this box we count the sides of a pentagon.", ["Put a finger on one side.", "Count each side as you go around: 5.", "A pentagon has 5 sides."],
       "A pentagon has 5 straight sides.", "Frame: “A pentagon has ___ sides.”", "Make a pentagon with 5 straws.",
       "Counting a side twice. Response: “Put a dot on the side you start on.”", [SH("pentagon")],
-      S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Tick each side as you count.", "5 ticks."], "“Penta means 5.”", [SH("pentagon")])),
+      S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Check off each side as you count.", "5 tick marks."], "“Penta means 5.”", [SH("pentagon")])),
 ], sup={
     "prereq": [
         S(["Count 10 hundred flats.", "Stack them: the same as 1 thousand cube."], ["Draw 1,000 in a Th H T O chart.", "Swap the thousand for 10 hundreds."], "“1 thousand is 10 hundreds.”", [PV(1000, TH)]),

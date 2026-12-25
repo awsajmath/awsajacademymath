@@ -74,7 +74,7 @@ SKILLS = {
     'g4decseq': 'the next term of a decimal sequence',
     'g4thpv': 'thousandths on a place value chart: write the number',
     'g4thdec': 'thousandths as decimals',
-    'g4thfrac': 'thousandths as fractions; partition a number of thousandths',
+    'g4thfrac': 'thousandths as fractions; break apart a number of thousandths',
     'g4cmpdecsame': 'compare decimals with the same number of decimal places (<, > or =)',
     'g4cmpdecany': 'compare and order decimals with up to 3 decimal places',
     'g4round1': 'round to 1 decimal place',
@@ -649,7 +649,7 @@ def mixedop(skill, g, level, rng):
              f'{int(f1 * d) - int(f2 * d)}/{d}: dropped the whole number.')
     return mk(skill, g, level, word, ans(res), pic, read=f'{words(txt(t1))} {"plus" if add else "minus"} {words(txt(t2))}. What is the answer?',
               mis=wrong + (f' Forgot to change {ORD[min(t1[2], t2[2])][1]} to {ORD[d][1]}.' if t1[2] != t2[2] else ''),
-              say=f'Same denominators first. Then {lead}.', stuck=f'Partition the mixed numbers into wholes and parts on bars. Reteach: {"add" if add else "subtract"} with mixed numbers.',
+              say=f'Same denominators first. Then {lead}.', stuck=f'Break apart the mixed numbers into wholes and parts on bars. Reteach: {"add" if add else "subtract"} with mixed numbers.',
               ell='Point: "wholes", "fractions". Students say the mixed numbers: "2 and 3 fifths".', t2=f'Use fraction bars in {ORD[d][1]}: whole bars for the wholes.',
               calc=dict(k='fop', terms=[list(t1), list(t2)], ops=[op], mixed=True), steps=conv + body)
 
@@ -725,7 +725,7 @@ def mulfr(skill, g, level, rng):
               stuck=f'Write it as an addition: {" + ".join([txt(t)] * min(k, 4))}{" ..." if k > 4 else ""}. Reteach: multiply fractions by a whole number.',
               ell=f'Say "{k} groups of {words(txt(t))}". Students repeat and count the parts.', t2='Use fraction pieces: make the same piece ' + str(k) + ' times.',
               calc=dict(k='mul', t=list(t), by=k, mixed=True),
-              steps=([S('Partition the mixed number.', f'{k} × {t[0]} = {k * t[0]}, {k} × {t[1]}/{d} = {k * t[1]}/{d}')] if t[0] else
+              steps=([S('Break apart the mixed number.', f'{k} × {t[0]} = {k * t[0]}, {k} × {t[1]}/{d} = {k * t[1]}/{d}')] if t[0] else
                      [S('Multiply the numerator.', f'{k} × {t[1]} = {k * t[1]}'), S(f'The denominator stays {d}.', f'{k * t[1]}/{d}')])
               + [S('The answer.', res)])
 
@@ -1165,9 +1165,9 @@ def thou(skill, g, level, rng):
     num = t * 100 + h * 10 + th
     parts = [('f', num, 1000), '=', ('f', t, 10), '+', ('f', h, 100), '+', ('f', '?', 1000)]
     return mk(skill, g, level, 'Complete.', ans(f'{th}/1000'), expr(parts, 38), read=f'{num} thousandths equals {fw(t, 10)} plus {fw(h, 100)} plus what?',
-              mis=f'{h * 10 + th}/1000: kept the hundredths too.', say='Partition: tenths, hundredths, thousandths.', stuck='Write the number in a place value chart. Reteach: thousandths as fractions.',
+              mis=f'{h * 10 + th}/1000: kept the hundredths too.', say='Break apart: tenths, hundredths, thousandths.', stuck='Write the number in a place value chart. Reteach: thousandths as fractions.',
               calc=dict(k='miss_sum', whole=[0, num, 1000], parts=[[0, t, 10], [0, h, 100]], den=1000),
-              steps=[S('Partition the number.', f'{t}/10 + {h}/100 + {th}/1000'), S('The missing part.', f'{th}/1000')], **common)
+              steps=[S('Break apart the number.', f'{t}/10 + {h}/100 + {th}/1000'), S('The missing part.', f'{th}/1000')], **common)
 
 
 def cmpdec(skill, g, level, rng):

@@ -46,7 +46,7 @@
    "n": 2,
    "prompt": "A net has 3 rectangles and 2 triangles. Which 3D shape does it make? Circle.",
    "kind": "text",
-   "answer_line": "a) cube b) cuboid c) triangular prism",
+   "answer_line": "a) cube b) rectangular prism c) triangular prism",
    "read_aloud": "Say: \"A net has 3 rectangles and 2 triangles. Which 3D shape does it make? Circle.\"",
    "ccss": "6.G.A.4",
    "source_lesson": {
@@ -56,7 +56,7 @@
    },
    "answer": "c) triangular prism",
    "answer_full": "c) triangular prism",
-   "work": "<p class=\"choices\"><span class=\"ch\">a) cube</span><span class=\"ch\">b) cuboid</span><span class=\"ch\">c) triangular prism</span></p>",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) cube</span><span class=\"ch\">b) rectangular prism</span><span class=\"ch\">c) triangular prism</span></p>",
    "teacher": {
     "introduce": "In this problem we match faces to a shape.",
     "ell": "Read the question aloud.",

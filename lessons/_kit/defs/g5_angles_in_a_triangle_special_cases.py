@@ -280,7 +280,7 @@ _add_support(L, {
 })
 
 L["warm4_guides"] = [
-    _gd(intro="In this box we multiply 12 × 8.", steps=["Partition 12: 10 and 2.", "10 × 8 = 80 and 2 × 8 = 16.", "80 + 16 = 96."],
+    _gd(intro="In this box we multiply 12 × 8.", steps=["Break apart 12: 10 and 2.", "10 × 8 = 80 and 2 × 8 = 16.", "80 + 16 = 96."],
         point="12 groups of 8 is 10 groups of 8 and 2 more groups of 8.", ell="Frame: “12 times 8 is ___.”", tier2="Multiplication chart: column 8, down to row 12.",
         watch="Writing 86 or 98. Response: “10 eights is 80. 2 eights is 16.”", tools=[{"k": "multchart", "col": 8, "hit": [12, 8]}, {"k": "array", "rows": 12, "cols": 8}],
         support=_S(["Make 12 rows of 8 counters.", "Split off 10 rows: 80. 2 rows: 16."], ["Draw a 12 by 8 array. Split it into 10 rows and 2 rows."], "“12 × 8 is 10 × 8 and 2 × 8.”",

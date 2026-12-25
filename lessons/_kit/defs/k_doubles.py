@@ -132,7 +132,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “There are ___.” “___ is smaller.”",
-    tier2="Touch each cube once; trace each shape; find both numbers on a number track; count forwards on the hundred square from 77.")
+    tier2="Touch each cube once; trace each shape; find both numbers on a number track; count forward on the hundred square from 77.")
 TFK = lambda n: {"k": "tenframe", "count": n}
 DOTS = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "domino", "parts": [a, b]}
 FING = lambda n: {"k": "fingers", "n": n}
@@ -273,7 +273,7 @@ def add_support(L, cards):
 TWO = lambda n: {"k": "counters", "n": 2 * n, "rows": n}
 add_support(L, {
     "prereq": [
-        S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."],
+        S(["Put a counter on each dot.", "Move each counter as you count: 1 to 5."], ["Draw 5 dots.", "Check off each dot as you count."],
           "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}]),
         S(["Put 4 red counters in a row.", "Put 1 yellow counter at the end.", "Count them all: 5."], ["Draw 4 dots and 1 dot.", "Count all the dots: 5."],
           "“4 and 1 more is 5. We count them all.”", [{"k": "counters", "n": 5}, TFK(5)]),
@@ -321,7 +321,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count cubes.", steps=["Touch each cube once.", "Say one number for each cube.", "Write the last number: 6."],
         point="The last number we say tells how many: 6.", ell="Frame: “There are 6 cubes.”", tier2="Build the same tower with real cubes. Count them.",
         watch="Counting a cube twice. Response: “Touch each cube once.”", tools=[CUBE6],
-        support=S(["Build a tower of 6 cubes.", "Take each cube off as you count: 1 to 6."], ["Draw 6 squares in a tower.", "Tick each one as you count."],
+        support=S(["Build a tower of 6 cubes.", "Take each cube off as you count: 1 to 6."], ["Draw 6 squares in a tower.", "Check off each one as you count."],
                   "“The last number tells how many: 6.”", [CUBE6])),
     _gd(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Find 4 straight sides, all the same.", "Circle the square."],
         point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",

@@ -2,7 +2,7 @@
 G4 W24: translation; K W25: compare groups by matching, compare capacity; G2 W25: collect and represent data, draw bar
 charts, two-way tables, make 3D shapes). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb48 / yb47 / yb40 note and sheet helpers and adds big, plain pictures: bar graphs (to read or to draw
-on), picture graphs, quadrilaterals with equal-side ticks, right-angle marks and parallel arrows, translation grids,
+on), picture graphs, quadrilaterals with equal-side tick marks, right-angle marks and parallel arrows, translation grids,
 straw-and-clay-ball skeletons of 3D shapes, matching rows (K) and containers with the cups that fill them (K).
 Every picture uses svg._svg."""
 import math
@@ -138,7 +138,7 @@ def _rot(pts, deg):
 
 
 def qshape(kind, s=120, rot=0, marks=True, par=False, fill=None, sw=4, label=None, fs=30):
-    """a polygon (QPTS kind) about s px per unit. marks: equal-side ticks and right-angle squares. par: parallel arrows.
+    """a polygon (QPTS kind) about s px per unit. marks: equal-side tick marks and right-angle squares. par: parallel arrows.
     'circle', 'open' and 'curved' come from _yb47.shape."""
     if kind in ("circle", "open", "curved"):
         return shape2(kind, s * 0.95)

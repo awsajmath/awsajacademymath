@@ -2,7 +2,7 @@
 Sources: WRM Y3 Summer Block 5 (Statistics) Step 5 teaching slides, worksheet, answers, true / false and its Guide D
 teaching guide (Curriculum Hub). Collect data with one clear question and set choices; make 1 tally mark for each
 answer in groups of 5; then show the totals as a picture graph (key: 1 circle = 1 child) or a bar graph. One key for
-the whole graph; a total of 0 gets no pictures. Fixed words: tally chart, picture graph, bar graph (not pictogram or
+the whole graph; a total of 0 gets no pictures. Fixed words: tally chart, picture graph, bar graph (not picture graph or
 bar chart). Simplified for Grade 2 (SPED / ELL). CCSS test type added (gaps_by_lesson, G2 MD test Q11, 2.MD.D.10):
 draw a picture graph from a table, then the total and how many more (You Do, with a working grid). Test formats: True /
 False, "Explain". Year build yb55. The site lists this title in G2 W25."""
@@ -96,7 +96,7 @@ L["guide"] = guide(
     one="Collect data with 1 question and set choices, make 1 tally mark for each answer in groups of 5, then show the totals in a picture graph or bar graph.",
     dnm="1 mark for each answer, cross each one off so none is counted twice. One key for the whole picture graph. A total of 0 gets no pictures.",
     model="Tally chart (groups of 5) next to a picture graph with the key 1 circle = 1 child.",
-    avoid="“pictogram” and “bar chart” (say picture graph and bar graph); open questions with no set choices; a different key for each row.",
+    avoid="“picture graph” and “bar chart” (say picture graph and bar graph); open questions with no set choices; a different key for each row.",
     strands=["addition facts (fluency)", "picture graphs (last week)", "money (last month)", "add 2-digit numbers (last term)"],
     checks=["Reads 11 in tally marks.", "Counts in 5s.", "Reads a picture graph."],
     gate="if tally marks in groups of 5 are not secure, tally a set of shapes together, crossing each one off.",
@@ -247,7 +247,7 @@ close_gaps(L, {
 ])
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# The tally chart first, then the bar graph of the same counts, then a pictogram.
+# The tally chart first, then the bar graph of the same counts, then a picture graph.
 from lessons import set_best, set_support_tools  # noqa: E402
 set_best(L, {
     "warm": [

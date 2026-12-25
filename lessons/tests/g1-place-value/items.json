@@ -68,7 +68,7 @@
     },
     {
      "id": "G1_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
+     "title": "Break apart numbers to 100",
      "week": "W02",
      "codes": [
       "1.NBT.B.2"
@@ -87,7 +87,7 @@
     },
     {
      "id": "G1_Flexibly_partition_numbers_to_100",
-     "title": "Flexibly partition numbers to 100",
+     "title": "Break apart numbers to 100 in different ways",
      "week": "W02",
      "codes": [
       "1.NBT.B.2",
@@ -211,13 +211,13 @@
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G1_Partition_numbers_to_100, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Break apart numbers to 100\" (G1_Partition_numbers_to_100, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Flexibly partition numbers to 100\" (G1_Flexibly_partition_numbers_to_100, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Break apart numbers to 100 in different ways\" (G1_Flexibly_partition_numbers_to_100, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -981,7 +981,7 @@
     },
     {
      "id": "G1_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
+     "title": "Break apart numbers to 100",
      "week": "W02",
      "codes": [
       "1.NBT.B.2"
@@ -1000,7 +1000,7 @@
     },
     {
      "id": "G1_Flexibly_partition_numbers_to_100",
-     "title": "Flexibly partition numbers to 100",
+     "title": "Break apart numbers to 100 in different ways",
      "week": "W03",
      "codes": [
       "1.NBT.B.2",
@@ -1263,7 +1263,7 @@
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W02",
         "problem": "You Do 7",
@@ -1306,7 +1306,7 @@
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Flexibly_partition_numbers_to_100",
-        "title": "Flexibly partition numbers to 100",
+        "title": "Break apart numbers to 100 in different ways",
         "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
         "week": "W03",
         "problem": "Exit ticket 2",
@@ -1606,7 +1606,7 @@
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W02",
         "problem": "You Do 7",
@@ -1649,7 +1649,7 @@
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Flexibly_partition_numbers_to_100",
-        "title": "Flexibly partition numbers to 100",
+        "title": "Break apart numbers to 100 in different ways",
         "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
         "week": "W03",
         "problem": "Exit ticket 2",

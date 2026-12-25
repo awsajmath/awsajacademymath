@@ -391,6 +391,7 @@
 .hm2-fa{display:flex;align-items:center;gap:10px;margin-right:auto}
 .hm2-fa i{display:grid;place-items:center;width:28px;height:28px;border-radius:5px;background:#1A1614;color:#F6C96A;font-weight:800;font-style:normal}
 .hm2-fa .mono{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.hm2-copy{flex-basis:100%;text-align:center;font-size:11px;color:var(--ink-3)}
 .hm2-foot nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .hm2-foot nav button{font:inherit;font-size:15.5px;font-weight:600;background:none;border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px;padding:0 8px}
 .hm2-about{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2.5px solid #2E7D32;border-radius:999px;font-weight:800;color:var(--ink);text-decoration:underline;text-underline-offset:3px;margin-left:6px}

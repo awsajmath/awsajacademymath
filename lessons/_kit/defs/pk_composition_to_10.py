@@ -1,7 +1,7 @@
 """PK4 · Composition to 10 (Spring Block 5, Step 7).
 Sources: WRM Reception Spring Block 5 (Building 9 and 10) Step 7: the teaching slides (turn over two dot cards that total
 each number: 7, 10, 6, 9, 8), the step page (key questions, sentence stems, adult-led ideas: collect two dot plates that
-total a spinner number, dough domino biscuits with up to 10 sprinkles, a magic number card game, the hidden bottom of a
+total a spinner number, dough domino cookies with up to 10 sprinkles, a magic number card game, the hidden bottom of a
 dice) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_b5 import (V, finish, dotgroups, tenframe, domino, sandtimer, whole_parts, numcard, numcards, qbox, side, stack,
@@ -106,7 +106,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Dot plates (two parts) and a part-whole picture; a ten frame to check.</p>
 <h4>Avoid</h4><p>The + and = signs. Making children find every way at once.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Two picture boxes, easy then harder. Read each one aloud; children point, then circle. Rotate: time, compare numbers.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>How many dots? (5 on a dice face)</li><li>Count the dots on both plates (4 and 3).</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>How many dots? (5 on a die face)</li><li>Count the dots on both plates (4 and 3).</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot read a dot plate to 6, flash dot plates 1 to 6 and count to confirm before this lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of the whole</li><li><b>make</b> = two parts make the whole</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What are the parts?”</li><li>“If ___ is a part, then the other part must be ___.”</li></ul>

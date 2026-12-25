@@ -78,15 +78,15 @@
   "steps": [
    "Look at the 2 shapes.",
    "Look at the top. Which is flat?",
-   "So the cuboid is best. Circle it."
+   "So the rectangular prism is best. Circle it."
   ],
   "why": "A flat top is good to build on. A point is not.",
   "say": [
    "A cone has a point.",
-   "A cuboid is flat.",
-   "Put the cuboid at the bottom."
+   "A rectangular prism is flat.",
+   "Put the rectangular prism at the bottom."
   ],
-  "answer": "The cuboid is best for the bottom. It is flat on top.",
+  "answer": "The rectangular prism is best for the bottom. It is flat on top.",
   "pic": {
    "fp": "1vo3ht1",
    "first": true,

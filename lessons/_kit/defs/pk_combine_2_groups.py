@@ -74,8 +74,8 @@ L = dict(
 L["warm4"] = [
     W("How many fingers?", hand(5, s=140), "5", "How many fingers?", "Number", "fluency"),
     W("Circle the double.", stack(_pair(die(2, s=70), die(1, s=70)), _pair(die(2, s=70), die(2, s=70)), gap=14), "the bottom pair (2 and 2)", "Circle the double.", "Number", "last week"),
-    W("How many stones fill the jug? Circle.", side(jug(3, "stone", per=1, us=80, w=110, h=170), _nums(2, 3, 4), gap=24),
-      "3", "How many stones fill the jug? Circle the number.", "Capacity", "last month"),
+    W("How many stones fill the pitcher? Circle.", side(jug(3, "stone", per=1, us=80, w=110, h=170), _nums(2, 3, 4), gap=24),
+      "3", "How many stones fill the pitcher? Circle the number.", "Capacity", "last month"),
     W("Circle the <b>day</b> picture.", side(sky(False, s=130), sky(True, s=130), gap=30), "the picture on the right (the sun)", "Circle the day picture.", "Time", "last term"),
 ]
 L["student_intro"] = "In this lesson we will put 2 groups together and find how many in all."
@@ -111,7 +111,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Children point first, then circle. Help: show 5 fingers; count each dice; drop real stones in a jug; look out of the window.")
+    tier2="Read every box aloud. Children point first, then circle. Help: show 5 fingers; count each dice; drop real stones in a pitcher; look out of the window.")
 L["learn_guide"] = _gd(intro="In this lesson we will put 2 groups together and find how many in all.",
                        point="Count each group, then count all of them.",
                        ell="Pre-teach 3 words: group (circle a group with your hand), in all (gather 2 piles into your arms), how many (open hands).",
@@ -248,11 +248,11 @@ L["warm4_guides"] = [
           watch="Circling 2 and 1. Response: “Are they the same?”", tools=[{"k": "dice", "n": 2, "values": [2, 2], "doubles": True}],
           support=_S(["Make 2 dots and 2 dots with counters.", "Make 2 dots and 1 dot.", "Which pair is the same?"], ["Draw a line from each dot to a dot on the other dice.", "None left over: a double."],
                      "“Same on both sides: a double.”", [{"k": "dice", "n": 2, "values": [2, 2], "doubles": True}, {"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}])),
-    _gd26(intro="In this box we count how many stones fill the jug.", steps=["Look at the jug.", "Count the stones: 3.", "Circle 3."],
-          point="We count the stones that fill the jug: 3 stones.", ell="Frame: “3 stones fill the jug.”", tier2="Drop real stones in a cup and count.",
+    _gd26(intro="In this box we count how many stones fill the pitcher.", steps=["Look at the pitcher.", "Count the stones: 3.", "Circle 3."],
+          point="We count the stones that fill the pitcher: 3 stones.", ell="Frame: “3 stones fill the pitcher.”", tier2="Drop real stones in a cup and count.",
           watch="Circling 4. Response: “Touch each stone once.”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}, {"k": "counters", "n": 3}],
           support=_S(["Drop stones into a small cup until it is full.", "Tip them out and count: 3."], ["Point to each stone in the picture.", "Count: 3."],
-                     "“3 stones fill the jug.”", [{"k": "counters", "n": 3}])),
+                     "“3 stones fill the pitcher.”", [{"k": "counters", "n": 3}])),
     _gd26(intro="In this box we find the day picture.", steps=["Look at the 2 pictures.", "Find the sun.", "Circle the day picture."],
           point="In the day we see the sun. At night we see the moon.", ell="Frame: “This is day. I see the sun.”", tier2="Look out of the window.",
           watch="Circling the moon. Response: “What do we see in the day?”", tools=[{"k": "clock", "time": "10:00", "digital": False}],

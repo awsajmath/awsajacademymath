@@ -1,6 +1,6 @@
 """Shared helpers for year batch yb44 (G1 and G2 W20: tell the time to 5 minutes, and the other yb44 lessons).
 Not a lesson (the leading underscore keeps it from auto-loading).
-Clock pictures for SPED / ELL students: a big plain analog face (12 numbers, minute ticks, a short thick hour hand,
+Clock pictures for SPED / ELL students: a big plain analog face (12 numbers, minute tick marks, a short thick hour hand,
 a long blue minute hand), an optional ring of minute labels (5, 10, 15 ... 55) outside the face, a blank face to draw
 the hands on (marked data-write), and a plain digital display. Every picture uses svg._svg (width, height, viewBox)."""
 import math

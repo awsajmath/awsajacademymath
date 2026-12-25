@@ -88,7 +88,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.D.9"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.MD.D.9"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Measure each object to the nearest unit and write each length in its row of a table: “The ___ is about ___ inches. I write ___ in the table.”</p>
@@ -254,11 +254,11 @@ sup(L, {
     ],
     "ido": [_meas([("A pencil", 6), ("B crayon", 3), ("C eraser", 2)], "in"),
             _read(["pencil", "crayon", "eraser"], [6, 3, 2], "in", "Line up the strips: the pencil strip is longest.", "the pencil (6) is longest"),
-            S(["Give 4 children a card each: 9, 9, 10, 9.", "Stand up if your card says 9: 3 children."], ["Tick each 9 in the table. Count the ticks: 3."],
+            S(["Give 4 children a card each: 9, 9, 10, 9.", "Stand up if your card says 9: 3 children."], ["Check off each 9 in the table. Count the check marks: 3."],
               "“Touch each 9 and count.”", [TABLE([_IN], ["Omar", "Sara", "Ali", "Noor"], [[9], [9], [10], [9]], corner="Name"), TALLY(["9 inches", "10 inches"], [3, 1])])],
     "wedo": [_meas([("A ribbon", 8), ("B stick", 5), ("C glue", 7)], "cm"),
              _read(["Omar", "Sara", "Ali", "Noor"], [5, 7, 4, 7], "in", "Line up the strips: Ali’s strip is shortest.", "Ali (4) is shortest", "Name"),
-             S(["Give 4 children a card each: 5, 7, 4, 7.", "Stand up if your card says 7: 2 children."], ["Tick each 7 in the table. Count: 2."], "“Touch each 7 and count.”",
+             S(["Give 4 children a card each: 5, 7, 4, 7.", "Stand up if your card says 7: 2 children."], ["Check off each 7 in the table. Count: 2."], "“Touch each 7 and count.”",
                [TABLE([_IN], ["Omar", "Sara", "Ali", "Noor"], [[5], [7], [4], [7]], corner="Name")]),
              S(["Write each length on a sticky note: 6, 4, 6, 5, 6.", "Sort the notes into piles: 4, 5 and 6.", "Count each pile: 1, 1, 3."],
                ["Make a tally for 4, 5 and 6. Then write the totals."], "“Sort, then count each pile.”",

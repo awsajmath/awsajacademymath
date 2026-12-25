@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 15 in 5s?", "look_for": {"right": "1: 15 · 2: 80 g · 3: b) 20 · 4: 11", "mistake": "Box 2: writes 20 g, taking away."}},
   {"n": 4, "say": "Look at our path: today we measure volume in liters.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure volume in milliliters.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about volume.", "ask": "What is the volume in milliliters?", "look_for": {"right": "5: 40 mL · 6: b) 8 · 7: A", "mistake": "7: picks B, mixing up full and empty."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What comes after 6 in 2s?", "look_for": {"right": "5: 40 mL · 6: b) 8 · 7: A", "mistake": "5: writes 50 mL, reading the line above the water."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What comes after 6 in 2s?", "look_for": {"right": "5: 40 mL · 6: b) 8 · 7: A", "mistake": "5: writes 50 mL, reading the line above the water."}},
   {"n": 7, "say": "Find what each line is worth, then read the water level.", "ask": "If each line is 2 L, what are 3 lines?", "look_for": {"right": "6 L. 2, 4, 6.", "mistake": "Says 3 L, counting each line as 1."}},
   {"n": 8, "say": "Find what each line is worth.", "ask": "Which line is the water on?", "look_for": {"right": "2 L", "mistake": "Writes 3 L, reading the line above the water."}},
   {"n": 9, "say": "Count in 2s up the lines.", "ask": "What is each line worth?", "look_for": {"right": "2 L; 8 L", "mistake": "Writes 4 L, counting each line as 1."}},

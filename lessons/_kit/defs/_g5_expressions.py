@@ -1,4 +1,4 @@
-"""Shared drawings for the G5 order-of-operations / expressions lessons: color-coded brackets (each nesting layer its
+"""Shared drawings for the G5 order-of-operations / expressions lessons: color-coded parentheses (each nesting layer its
 own color, with a tinted band behind it), numbered step badges under the operations in the order they are done,
 and step-by-step "ladders". Not a lesson (the leading underscore stops auto-loading).
 
@@ -144,7 +144,7 @@ def _tw(t, fs):
 
 
 def expr(s, fs=40, steps=False, step_nums=None, bands=True, blank_answer=False, pad=8):
-    """an expression with color-coded brackets. bands: a tinted band behind each bracket layer.
+    """an expression with color-coded parentheses. bands: a tinted band behind each bracket layer.
     steps: numbered orange badges under each operation in the order it is worked out (step_nums: override list
     of (op_token_index, label), label None = blank circle). blank_answer: add '= [box]' at the end."""
     toks = tokens(s)
@@ -293,7 +293,7 @@ def planner(steps, answer=None, unit="", fs=24, bw=250):
 
 # ---------------------------------------------------------------- priority pyramid and counter arrays
 def pyramid(hi=None, w=250, h=200, labels=True):
-    """WRM's priority pyramid: brackets (top) · powers · × ÷ · + − (bottom). hi = level to circle:
+    """WRM's priority pyramid: parentheses (top) · powers · × ÷ · + − (bottom). hi = level to circle:
     'b', 'p', 'x' or '+'."""
     levels = [("b", "( )", "#cfe0f8", LAYER["("][0]), ("p", "powers", "#fbe3b0", "#8a5a00"),
               ("x", "×  ÷", "#e6d7f3", "#5b2a86"), ("+", "+  −", "#cdeccf", "#1d6b33")]

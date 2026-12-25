@@ -297,9 +297,9 @@ _add26(L, {
 
 L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1 to 6.", "Say 6."],
-          point="6 is 3 and 3 on a dice. One number for each dot; the last number is how many.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
+          point="6 is 3 and 3 on a die. One number for each dot; the last number is how many.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
           watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 6}],
-          support=_S(["Put a counter on each dot.", "Count: 1 to 6."], ["Draw 6 dots: 3 and 3.", "Tick each dot as you count."],
+          support=_S(["Put a counter on each dot.", "Count: 1 to 6."], ["Draw 6 dots: 3 and 3.", "Check off each dot as you count."],
                      "“3 and 3 is 6.”", [{"k": "dotcards", "n": 6}, {"k": "fingers", "n": 6}])),
     _gd26(intro="In this box we find 1 more than 4.", steps=["Count the apples: 4.", "1 more comes.", "Count: 5."],
           point="1 more is the next number: after 4 comes 5.", ell="Frame: “4 and 1 more is 5.”", tier2="Put 4 real counters on a five frame and add 1.",

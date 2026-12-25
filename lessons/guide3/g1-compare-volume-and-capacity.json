@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 30 + 20?", "look_for": {"right": "1: 15 · 2: 50 · 3: 3 vertices · 4: A", "mistake": "Box 4: picks a shape with 4 parts that are not equal."}},
   {"n": 4, "say": "Look at our path: today we compare how much is in a container.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use a balance to find which is heavier or lighter.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "Which glass is full?", "look_for": {"right": "5: A · 6: B · 7: >", "mistake": "C: writes <: points the small end at 7, not 4."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "Which glass has more?", "look_for": {"right": "5: A · 6: B · 7: >", "mistake": "B: picks A: looks at the empty part, not the water."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "Which glass has more?", "look_for": {"right": "5: A · 6: B · 7: >", "mistake": "B: picks A: looks at the empty part, not the water."}},
   {"n": 7, "say": "Volume is how much is in it, and capacity is the most it holds.", "ask": "Which holds more, a cup or a bucket?", "look_for": {"right": "The bucket. It has the greater capacity.", "mistake": "Says the cup because it is full: mixes up volume and capacity."}},
   {"n": 8, "say": "Look at how high the liquid is.", "ask": "Is the glass full, half full or empty?", "look_for": {"right": "half full", "mistake": "Circles full because there is some water."}},
   {"n": 9, "say": "Look at how high the water is in each glass.", "ask": "Is the volume in A more or less than in B?", "look_for": {"right": "more", "mistake": "Picks the glass that looks bigger."}},

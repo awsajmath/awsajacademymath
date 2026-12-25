@@ -1,6 +1,6 @@
 """PK4 · Recognize and name 3-D shapes (Spring Block 6, Step 1).
 Sources: WRM Reception Spring Block 6 (Explore 3-D shape) Step 1: the teaching slides (a cube, cone, cylinder, sphere,
-pyramid and cuboid: "This shape is a ___. It has flat faces / a curved surface."; sort into spheres and cubes), the step
+pyramid and rectangular prism: "This shape is a ___. It has flat faces / a curved surface."; sort into spheres and cubes), the step
 page (notes and guidance, key questions, sentence stems, adult-led activities: name and describe real solids, Circle!
 Sphere! and Changes, Changes, match a crisp tube or cereal box to a solid, tidy-up by shape) and its Guide D teaching
 guide. All pictures are redrawn."""
@@ -43,8 +43,8 @@ L = dict(
              notes="Hold up a real cube. SAY: 'This is a cube. I can hold it: it is solid.' Rub each face: 'Flat face, flat face.' "
                    "Put it down: 'It stacks. It does not roll.' All say: 'This shape is a cube. It has flat faces.'"),
         dict(prompt="Find the shape name. Explain how you know.", svg=named("cuboid", "blue", "cuboid"),
-             a="“This shape is a cuboid. It has flat faces.”",
-             notes="Hold up a real cuboid and a cereal box. SAY: 'This is a cuboid. It is like a box.' Rub the faces: 'flat faces'. "
+             a="“This shape is a rectangular prism. It has flat faces.”",
+             notes="Hold up a real rectangular prism and a cereal box. SAY: 'This is a rectangular prism. It is like a box.' Rub the faces: 'flat faces'. "
                    "ASK: 'Is it the same as the cube?' (it is longer) All say the stem."),
     ],
     wedo=[
@@ -74,7 +74,7 @@ L = dict(
              a="the sphere and the cylinder"),
         dict(stars=3, prompt="Match each thing to its shape.", svg=match_cols([obj("can"), obj("ball"), obj("box")],
                                                                                [solid3("sphere", 120, "blue"), solid3("tall", 120, "blue"), solid3("cylinder", 120, "blue")]),
-             a="can to cylinder, ball to sphere, box to cuboid"),
+             a="can to cylinder, ball to sphere, box to rectangular prism"),
     ],
     exit=[
         dict(wide=True, prompt="1. Find the sphere. 2. Explain: roll or stack?",
@@ -95,7 +95,7 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 6 · Step 1 · Recognize and name 3-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/18U0RUtA1ARVPnUhbc8nTo8kzABWfTgHq/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Children name solid shapes (cube, cuboid, cylinder, pyramid, cone, sphere) and say: “This shape is a ___. It has flat faces / a curved surface.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Children name solid shapes (cube, rectangular prism, cylinder, pyramid, cone, sphere) and say: “This shape is a ___. It has flat faces / a curved surface.”</p>
 <div class="dnm"><b>Do not miss:</b> 3-D shapes are solid: you can hold them. 2-D shapes are flat.</div>
 <h4>Key model</h4><p>Real solid shapes to hold, roll and stack, plus everyday objects (a ball, a box, a tube).</p>
 <h4>Avoid</h4><p>Counting faces, edges or vertices. Nets. 2-D names for solids (“circle” for a sphere).</p>""",
@@ -104,8 +104,8 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if a child cannot tell flat from round, run their finger over a flat face, then a curved surface, before naming shapes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>solid</b> = you can hold it</li><li><b>flat face</b> = a flat side (rub it)</li><li><b>curved surface</b> = a round part (it rolls)</li></ul>
 <h4>Teacher words</h4><ul><li>“What is this shape? How do you know?”</li><li>“Does it have flat faces or a curved surface?”</li><li>“Does it roll? Does it stack?”</li></ul>
-<h4>Resources</h4><p>A set of real 3-D shapes (cube, cuboid, cylinder, cone, sphere, pyramid), everyday objects (ball, cereal box, chip tube, party hat), 2 hoops, a feely bag; books Circle! Sphere! and Changes, Changes.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Hold a cube: name it, rub the flat faces.</li><li>Hold a cuboid and a box: flat faces, longer.</li></ol>
+<h4>Resources</h4><p>A set of real 3-D shapes (cube, rectangular prism, cylinder, cone, sphere, pyramid), everyday objects (ball, cereal box, chip tube, party hat), 2 hoops, a feely bag; books Circle! Sphere! and Changes, Changes.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Hold a cube: name it, rub the flat faces.</li><li>Hold a rectangular prism and a box: flat faces, longer.</li></ol>
 <h4>Watch for</h4><ul><li><b>Calls a cube a “square”:</b> “A square is flat. This is solid: a cube.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Sphere, cylinder, cone and pyramid: hold, rub, roll or stack, name; then sort into spheres and cubes.</p>
 <h4>Watch for</h4><ul><li><b>Calls a sphere a “circle”:</b> “A circle is flat. This is a sphere.”</li></ul>""",
@@ -145,12 +145,12 @@ for p, g in zip(L["ido"], [
         point="A cube has flat faces that are all squares, so it stacks.", say="“What is this shape? How do you know?”", student="“This shape is a cube. It has flat faces.”",
         ell="Frame: “This shape is a ___.”", tier2="Hold a real cube; build a tower of 2.",
         watch="Calling it a square. Response: “A square is flat. This is solid: a cube.”"),
-    _gd(intro="In this problem we name the cuboid.",
-        steps=["Hold the cuboid and a box.", "Rub the faces: flat.", "It is longer than a cube.", "Say: “This shape is a cuboid.”"],
+    _gd(intro="In this problem we name the rectangular prism.",
+        steps=["Hold the rectangular prism and a box.", "Rub the faces: flat.", "It is longer than a cube.", "Say: “This shape is a rectangular prism.”"],
         tools=[{"k": "shapes3d", "shapes": ["cuboid", "cube"]}],
-        point="A cuboid is like a box: flat faces, like the cube, but some faces are longer.", say="“Is it the same as the cube? What is different?”", student="“This shape is a cuboid. It has flat faces.”",
-        ell="Point to a box in the room: “cuboid”.", tier2="Put a cube and a cuboid side by side.",
-        watch="Calling it a rectangle. Response: “A rectangle is flat. This is a cuboid.”"),
+        point="A rectangular prism is like a box: flat faces, like the cube, but some faces are longer.", say="“Is it the same as the cube? What is different?”", student="“This shape is a rectangular prism. It has flat faces.”",
+        ell="Point to a box in the room: “rectangular prism”.", tier2="Put a cube and a rectangular prism side by side.",
+        watch="Calling it a rectangle. Response: “A rectangle is flat. This is a rectangular prism.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we name the sphere.",
@@ -201,7 +201,7 @@ for p, g in zip(L["youdo"], [
         tell="“There are 2 shapes that roll.”",
         watch="Circling only the sphere. Response: “Can a cylinder roll? Try it.”"),
     _gd(intro="In this problem we match things to their shapes.",
-        steps=["Look at the can: a cylinder.", "Join the can to the cylinder.", "Join the ball to the sphere.", "Join the box to the cuboid."],
+        steps=["Look at the can: a cylinder.", "Join the can to the cylinder.", "Join the ball to the sphere.", "Join the box to the rectangular prism."],
         tools=[{"k": "shapes3d", "shapes": ["cylinder", "sphere", "cuboid"]}],
         point="★★★ Everyday objects are 3-D shapes. Look at the faces: flat or curved, and a point?", ell="Frame: “The ___ is a ___.”", tier2="Match real objects to real solids first.",
         tell="“Join each thing to the shape that is the same.”",
@@ -248,10 +248,10 @@ _add26(L, {
            "“A circle is round. It has no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}]),
     ],
     "ido": [
-        _S(["Hold a real cube or a dice.", "Rub each face: flat.", "Stack 2 cubes: they stack."], ["Point to each flat face in the picture.", "Count the faces you can see: 3."],
+        _S(["Hold a real cube or a die.", "Rub each face: flat.", "Stack 2 cubes: they stack."], ["Point to each flat face in the picture.", "Count the faces you can see: 3."],
            "“A cube has flat faces, all squares. It stacks.”", [S3("cube", show=["faces", "faces2d"])]),
-        _S(["Hold a cube and a cereal box.", "Rub the faces: flat.", "Put them side by side: the box is longer."], ["Point to the long faces of the cuboid.", "Compare with the cube: all squares."],
-           "“A cuboid is like a box: flat faces, and it is longer than a cube.”", [S3("cuboid", "cube", show=["faces"])]),
+        _S(["Hold a cube and a cereal box.", "Rub the faces: flat.", "Put them side by side: the box is longer."], ["Point to the long faces of the rectangular prism.", "Compare with the cube: all squares."],
+           "“A rectangular prism is like a box: flat faces, and it is longer than a cube.”", [S3("cuboid", "cube", show=["faces"])]),
     ],
     "wedo": [
         _S(["Pass around a ball.", "Feel all over: no flat part.", "Roll it."], ["Trace the round edge of the sphere picture.", "No corners, no flat faces."],
@@ -266,15 +266,15 @@ _add26(L, {
     "youdo": [
         _S(["Put a cube, a can and a cone on the table.", "Find the one with 2 flat ends and a round side."], ["Point to each shape.", "Find 2 flat circle ends: the cylinder."],
            "“2 flat faces and a curved surface: a cylinder.”", [S3("cube", "cylinder", "cone")]),
-        _S(["Put a can, a pyramid and a dice on the table.", "Find the one with all flat square faces."], ["Point to each shape.", "Find the one like a dice: the cube."],
+        _S(["Put a can, a pyramid and a die on the table.", "Find the one with all flat square faces."], ["Point to each shape.", "Find the one like a die: the cube."],
            "“All flat faces, all squares: a cube.”", [S3("cylinder", "square pyramid", "cube")]),
-        _S(["Put a ball, a dice, a box and a can on a slope.", "Push each one gently.", "Which ones roll?"], ["Point to each shape.", "Find a curved surface: the sphere and the cylinder."],
+        _S(["Put a ball, a die, a box and a can on a slope.", "Push each one gently.", "Which ones roll?"], ["Point to each shape.", "Find a curved surface: the sphere and the cylinder."],
            "“A curved surface can roll.”", [S3("sphere", "cube", "cuboid", "cylinder")]),
         _S(["Hold a real can, ball and box.", "Put each next to the block that has the same shape."], ["Point to the can, then the cylinder.", "Draw a line from each thing to its shape."],
-           "“A can is a cylinder. A ball is a sphere. A box is a cuboid.”", [S3("cylinder", "sphere", "cuboid")]),
+           "“A can is a cylinder. A ball is a sphere. A box is a rectangular prism.”", [S3("cylinder", "sphere", "cuboid")]),
     ],
     "exit": [
-        _S(["Put a dice, a can, a ball and a cone on the table.", "Roll each one.", "Find the one that rolls every way: the ball."], ["Point to each shape.", "Find the one round all over."],
+        _S(["Put a die, a can, a ball and a cone on the table.", "Roll each one.", "Find the one that rolls every way: the ball."], ["Point to each shape.", "Find the one round all over."],
            "“A sphere has a curved surface, so it rolls.”", [S3("cube", "cylinder", "sphere", "cone")]),
     ],
 })
@@ -350,7 +350,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='say', prompt='Point to the shape name and tell me how you know.', frame='This shape is a cube. It has flat ___.', correct_when='Says it (or points while the adult says it): “This shape is a cube. It has flat faces.”', tool={'k': 'shapes3d', 'shapes': ['cube'], 'show': ['faces']}),
-        dict(mode='say', prompt='Point to the shape name and tell me how you know.', frame='This shape is a cuboid. It has flat ___.', correct_when='Says it (or points while the adult says it): “This shape is a cuboid. It has flat faces.”', tool={'k': 'shapes3d', 'shape': 'cube', 'show': ['faces']}),
+        dict(mode='say', prompt='Point to the shape name and tell me how you know.', frame='This shape is a rectangular prism. It has flat ___.', correct_when='Says it (or points while the adult says it): “This shape is a rectangular prism. It has flat faces.”', tool={'k': 'shapes3d', 'shape': 'cube', 'show': ['faces']}),
     ],
     "wedo": [
         dict(mode='say', prompt='Point to the shape name and tell me how you know.', frame='This shape is a sphere. It has a curved ___.', correct_when='Says it (or points while the adult says it): “This shape is a sphere. It has a curved surface.”', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube']}),
@@ -362,7 +362,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the cylinder.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the cylinder (in the middle)', tool={'k': 'shapes3d', 'shapes': ['cube', 'cylinder', 'cone']}),
         dict(mode='point', prompt='Point to the cube.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the cube (on the right)', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'square pyramid', 'cube']}),
         dict(mode='point', prompt='Point to the shapes that roll.', correct_when='Points to the sphere and the cylinder', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cuboid', 'cylinder']}),
-        dict(mode='match', prompt='Move each one to its match.', pairs=[['can', 'cylinder'], ['ball', 'sphere'], ['box', 'cuboid']], correct_when='Moves or points each one to its match: can to cylinder; ball to sphere; box to cuboid', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'sphere', 'cuboid']}),
+        dict(mode='match', prompt='Move each one to its match.', pairs=[['can', 'cylinder'], ['ball', 'sphere'], ['box', 'cuboid']], correct_when='Moves or points each one to its match: can to cylinder; ball to sphere; box to rectangular prism', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'sphere', 'cuboid']}),
     ],
     "exit": [
         dict(mode='say', prompt='Point to the sphere and tell me: roll or stack?', frame='It is ___.', correct_when='Says it (or points while the adult says it): the sphere: it rolls (a curved surface)', tool={'k': 'shapes3d', 'shapes': ['cube', 'cylinder', 'sphere', 'cone']}),

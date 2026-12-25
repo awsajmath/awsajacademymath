@@ -19,7 +19,7 @@ FAMS = [  # (family, helper-name pattern); first match wins
     ('money', r'coin|note|money|cash|purse|price|wallet'),
     ('thermometers', r'therm|temp'),
     ('rulers', r'ruler|measure_line|tape_measure|cm_|length'),
-    ('scales', r'scale|balance|weigh|mass|kg|jug|beaker|capacity|cylinder|volume'),
+    ('scales', r'scale|balance|weigh|mass|kg|pitcher|beaker|capacity|cylinder|volume'),
     ('graphs', r'graph|chart(?!_pv)|pict|tally|dbar|bars?_?chart|line_g|table_bar|pgraph|pic_'),
     ('placevalue', r'pv|place|gattegno|hto|column'),
     ('base10', r'base10|base_10|b10|rod|flat|dienes|cubes?\b|stick|bundle|pack|unifix|tower'),

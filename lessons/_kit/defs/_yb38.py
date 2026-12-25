@@ -20,7 +20,7 @@ WATER = "#8cc8f0"
 
 
 def jug(*a, **k):
-    """a measuring jug (defs._cc_b3.jug) marked as a plain picture (no write-in cells)."""
+    """a measuring pitcher (defs._cc_b3.jug) marked as a plain picture (no write-in cells)."""
     return nc(_jug(*a, **k))
 ICONS = set("apple clip melon book rice cup bucket bottle spoon pencil bag eraser tank dropper car chair pool can".split())
 
@@ -203,7 +203,7 @@ def groups4(counts, kind="counter", s=40, per=2, empty=False):
 
 # ---------------------------------------------------------------- containers (G1, G2)
 def glass(level, kind="glass", s=1.0, label=None, fs=30, liquid=WATER):
-    """a container with water. level 0 (empty) to 1 (full). kind: glass, tall, wide, tank, bottle, jug, cup, bucket,
+    """a container with water. level 0 (empty) to 1 (full). kind: glass, tall, wide, tank, bottle, pitcher, cup, bucket,
     bath, spoon, kettle, mug. Returns an svg."""
     dims = {"glass": (90, 140), "tall": (60, 190), "wide": (150, 100), "tank": (200, 130), "bottle": (80, 180),
             "jug": (110, 150), "cup": (80, 80), "bucket": (130, 130), "bath": (260, 110), "spoon": (120, 40),

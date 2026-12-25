@@ -53,7 +53,7 @@
  "wedo-0": {
   "goal": "We find: 500 + 200, then 523 + 200.",
   "steps": [
-   "Partition 523: 500, 20 and 3.",
+   "Break apart 523: 500, 20 and 3.",
    "Add 200 to the 500: 500 + 200 = 700.",
    "Put it back together: 700, 20 and 3.",
    "So 500 + 200 = 700 and 523 + 200 = 723."

@@ -254,7 +254,7 @@
   ],
   "answer": "Tennis has 1 circle, rugby has 3 and football has 4.",
   "pic": {
-   "fp": "kss3hm",
+   "fp": "1yzf70n",
    "make": [
     ["Snap 5 cubes together. This tower of 5 is 1 circle.", {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "1 circle"}],
     ["Rugby is 15. Take 15 cubes.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "top": "15 votes"}],
@@ -291,7 +291,7 @@
   ],
   "answer": "Apple has 3 circles, banana has 1 and a half and pear has 2.",
   "pic": {
-   "fp": "4k27od",
+   "fp": "9tx60w",
    "make": [
     ["Apple is 6. Take 6 cubes.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "6 children"}],
     ["Snap off a tower of 2. Go on. Each tower is 1 circle.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "cuts": [2], "top": "6 children"}],
@@ -328,7 +328,7 @@
   ],
   "answer": "Red has 2 circles, blue has 4 and green has half a circle.",
   "pic": {
-   "fp": "1mk65uh",
+   "fp": "9wn2z2",
    "make": [
     ["Red is 20. Take 20 cubes.", {"k": "arr", "r": 1, "c": 20, "as": "cube", "top": "20 votes"}],
     ["Snap off a tower of 10. Go on. Each tower is 1 circle.", {"k": "arr", "r": 1, "c": 20, "as": "cube", "cuts": [10], "top": "20 votes"}],
@@ -365,7 +365,7 @@
   ],
   "answer": "Dog has 2 circles, cat has 3 and a half and fish has 1.",
   "pic": {
-   "fp": "wurehz",
+   "fp": "1jwe242",
    "make": [
     ["Dog is 4. Take 4 cubes.", {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "4 pets"}],
     ["Snap off a tower of 2. Go on. Each tower is 1 circle.", {"k": "arr", "r": 1, "c": 4, "as": "cube", "cuts": [2], "top": "4 pets"}],
@@ -472,7 +472,7 @@
   ],
   "answer": "Sun has 3 circles, cloud has 2 and rain has 1.",
   "pic": {
-   "fp": "wwmbpb",
+   "fp": "1jy8zbe",
    "make": [
     ["Look at 1 gate. Take 5 cubes. Snap them into 1 tower.", [{"k": "own", "marks": [["path", "M199 254H253V302H199Z", "r"]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "1 gate = 5 days"}]],
     ["Make 1 tower of 5 for each gate in the cloud row.", [{"k": "own", "marks": [["path", "M168.5 194H222.5V242H168.5Z", "r"]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "first gate"}]],

@@ -256,7 +256,7 @@ for p, g in zip(L["youdo"], [
     dict(intro="In this problem we decide true or false.", point="0.6 = 60/100 is true (6 columns). 0.06 is 6 hundredths, not 6 tenths: false.",
          steps=["1. 0.6 = 6 tenths = 60 hundredths. True.", "2. 0.06 = 6 hundredths.", "3. 6/10 is 6 tenths. False."], tell="“Shade each one in your head: columns or squares?”",
          ell="Frame: “It is false because ___.”", tier2="Shade on grids.", watch="True for both. Response: “Is 0.06 columns or squares?”", reveals="Knows tenths and hundredths.", tools=[DG_T(60), DG_T(6)]),
-    dict(intro="In this problem we partition 4.27.", point="4.27 = 4 ones, 2 tenths and 7 hundredths = 4 + 0.2 + 0.07.",
+    dict(intro="In this problem we break apart 4.27.", point="4.27 = 4 ones, 2 tenths and 7 hundredths = 4 + 0.2 + 0.07.",
          steps=["1. Write each digit in the chart.", "2. 4 ones.", "3. 2 tenths.", "4. 7 hundredths."], tell="“One digit in each place.”",
          ell="Point to each place and say its name.", tier2="Place value counters.", watch="Writing 27 hundredths. Response: “Each place gets its own digit.”", reveals="Reads the place of each digit.", tools=[PV_T("4.27", D3)]),
 ]): p["g"] = g

@@ -98,7 +98,7 @@ def clocks_on_paper(L, mm=45, maxw=170):
 
 
 # ---------------------------------------------------------------- g2-sheet-pictures (5 Dec)
-# The picture a child reads (jug, dial, ruler, line plot, sort table, clock) is the largest thing on its card
+# The picture a child reads (pitcher, dial, ruler, line plot, sort table, clock) is the largest thing on its card
 # (DESIGN_RULES 3b). These give chosen problem pictures a minimum printed height with paper(); for a wide picture
 # (wide=True) the problem also gets a full-width cell, where the sheet keeps the size up to that width
 # (render_sheet2._cap_minh_cells, only pictures marked data-fullw). The sheet planner then gives the picture its room: a problem may move to

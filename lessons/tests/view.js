@@ -74,7 +74,7 @@
   @media print{.av-bar{display:none}}`;
 
   const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
-  document.title = name + ' \u00b7 Awsaj Math';
+  document.title = name + ' \u00b7 Elementary Math';
   const LAB = { paper: 'Paper', board: 'On the board', key: 'Key', keyboard: 'Key on the board' };
   const TIPS = { paper: 'Paper: the paper to print for each student (PDF)', board: 'On the board: the questions one at a time, with no answers',
     key: 'Key: the answer key (PDF)', keyboard: 'Key on the board: go over the key one question at a time (Show answer, step by step)' };

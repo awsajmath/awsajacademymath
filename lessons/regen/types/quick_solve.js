@@ -91,7 +91,7 @@ const solve = {
   qk_count(p, H) {
     const lines = p.frame.split('\n');
     if (lines.length === 2) {
-      const m = /^Count in ([\d,]+)s from ([\d,]+), forwards and backwards\.$/.exec(p.prompt);
+      const m = /^Count in ([\d,]+)s from ([\d,]+), forwards? and backwards?\.$/.exec(p.prompt);
       H.ok(!!m, 'qk_count both: the question');
       const s = num(m[1]), a = num(m[2]);
       H.ok(lines.every((l) => l === H.fmt(a) + ', [], [], []'), 'qk_count both: 2 lines from the start number');
@@ -118,7 +118,7 @@ const solve = {
     H.ok(cells.length === 6 && cells.slice(3).every((c) => c === '?') && cells.slice(0, 3).every((c) => /^\d+$/.test(c)), 'qk_track: 3 numbers, then 3 empty cells');
     const seq = cells.slice(0, 3).map(Number), dir = seq[1] - seq[0];
     H.ok(Math.abs(dir) === 1 && seq[2] - seq[1] === dir, 'qk_track: 1 more or 1 less each time');
-    const back = dir < 0, way = back ? 'backwards' : 'forwards';
+    const back = dir < 0, way = back ? 'backward' : 'forward';
     H.ok(new RegExp('^(?:[A-Z][a-z]+ counts ' + way + ' from ' + seq[0] + '\\. Fill the 3 empty boxes\\.|Count ' + way + ' from ' + seq[0] + '\\.|Count ' + way + '\\. Complete the track\\.)$').test(p.prompt), 'qk_track: the question says the way');
     const blanks = [1, 2, 3].map((i) => seq[2] + i * dir), all = seq.concat(blanks);
     H.ok(Math.min(...all) >= 0, 'qk_track: no numbers under 0');

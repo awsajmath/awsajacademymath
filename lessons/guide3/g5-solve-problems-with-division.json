@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Check your answers and tick the ones you got right.",
+   "say": "Check your answers and check the ones you got right.",
    "ask": "What is 84 ÷ 4?",
    "look_for": {
     "right": "5: 100 · 6: 30 · 7: 21",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 68 ÷ 4?",
    "look_for": {
     "right": "200; 17; 217",
@@ -213,8 +213,8 @@
    "say": "Divide 768 by 24.",
    "ask": "What is 24 × 30?",
    "look_for": {
-    "right": "32 coaches",
-    "mistake": "Writing 31 coaches: stops at 744."
+    "right": "32 buses",
+    "mistake": "Writing 31 buses: stops at 744."
    }
   }
  ]

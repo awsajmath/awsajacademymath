@@ -3,7 +3,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 5, 3, 5, 3.",
-   "Tick each side as you add it: 5 + 3 = 8. 8 + 5 = 13.",
+   "Check off each side as you add it: 5 + 3 = 8. 8 + 5 = 13.",
    "So 13 + 3 = 16. The perimeter is 16 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
@@ -270,7 +270,7 @@
  "pre-1": {
   "goal": "We find: 2 × 14 = .",
   "steps": [
-   "Partition 14: 10 + 4.",
+   "Break apart 14: 10 + 4.",
    "10 × 2 = 20.",
    "4 × 2 = 8.",
    "Add the parts: 20 + 8 = 28.",
@@ -278,7 +278,7 @@
   ],
   "why": "14 is 10 and 4, so 2 groups of 14 are 2 groups of 10 and 2 groups of 4.",
   "say": [
-   "Partition 14 into 10 and 4.",
+   "Break apart 14 into 10 and 4.",
    "Multiply each part by 2.",
    "20 + 8 = 28."
   ],
@@ -287,7 +287,7 @@
  "warm-2": {
   "goal": "We find: 43 × 3 = .",
   "steps": [
-   "Partition 43: 40 + 3.",
+   "Break apart 43: 40 + 3.",
    "40 × 3 = 120.",
    "3 × 3 = 9.",
    "Add the parts: 120 + 9 = 129.",
@@ -295,7 +295,7 @@
   ],
   "why": "43 is 40 and 3, so 3 groups of 43 are 3 groups of 40 and 3 groups of 3.",
   "say": [
-   "Partition 43 into 40 and 3.",
+   "Break apart 43 into 40 and 3.",
    "Multiply each part by 3.",
    "120 + 9 = 129."
   ],

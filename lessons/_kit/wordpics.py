@@ -84,8 +84,8 @@ PICS = {
     'on': TABLE + '<rect x="40" y="36" width="22" height="22" fill="#111"/>',
     'under': TABLE + '<rect x="40" y="66" width="22" height="22" fill="#111"/>',
     'up': _arrow(50, 88, 50, 14), 'down': _arrow(50, 12, 50, 86), 'left': _arrow(88, 50, 12, 50), 'right': _arrow(12, 50, 88, 50),
-    'forwards': _arrow(14, 50, 86, 50) + '<rect x="14" y="62" width="30" height="16" rx="5" fill="#111"/>',
-    'backwards': _arrow(86, 50, 14, 50) + '<rect x="56" y="62" width="30" height="16" rx="5" fill="#111"/>',
+    'forward': _arrow(14, 50, 86, 50) + '<rect x="14" y="62" width="30" height="16" rx="5" fill="#111"/>',
+    'backward': _arrow(86, 50, 14, 50) + '<rect x="56" y="62" width="30" height="16" rx="5" fill="#111"/>',
     'before': '<circle cx="22" cy="50" r="14" fill="#111"/>' + _arrow(42, 50, 66, 50) + f'<circle cx="82" cy="50" r="12" fill="none" {S}/>',
     'after': f'<circle cx="18" cy="50" r="12" fill="none" {S}/>' + _arrow(34, 50, 58, 50) + '<circle cx="78" cy="50" r="14" fill="#111"/>',
     'first': '<rect x="8" y="40" width="22" height="22" fill="#111"/>' + ''.join(f'<rect x="{38 + i * 20}" y="44" width="14" height="14" fill="none" {S}/>' for i in range(3)),
@@ -103,7 +103,7 @@ def _poly(n, r=34, cx=50, cy=52, rot=-90):
 
 
 def _spin(cw):
-    """clockwise / counterclockwise: a clock face (12 at the top, 4 ticks) with a thick curved arrow round it, its head
+    """clockwise / counterclockwise: a clock face (12 at the top, 4 tick marks) with a thick curved arrow round it, its head
     pointing the way the hands go (clockwise) or the other way."""
     import math as _m
     r, cx, cy = 40, 50, 50

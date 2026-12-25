@@ -2,7 +2,7 @@
 Sources: WRM Y4 Summer Block 4 (Shape) Step 1 teaching slides, worksheet, answers, true / false and its Guide D teaching
 guide (Curriculum Hub). An angle is an amount of turn. Describe a turn by its size (quarter, half, three-quarter, full)
 and its direction (clockwise, counterclockwise), with arrows, people facing compass directions and the minute hand of a
-clock. US word: counterclockwise (WRM: anticlockwise). Simplified for Grade 3 (SPED / ELL). Test formats practised:
+clock. US word: counterclockwise (WRM: counterclockwise). Simplified for Grade 3 (SPED / ELL). Test formats practised:
 4-option multiple choice, "circle all that apply", True / False, "Explain", a 2-step turn problem with its own working
 grid. Year build yb48."""
 from defs._yb48 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, W, calc, mc, rect, turn, arrow,
@@ -108,7 +108,7 @@ L["guide"] = guide(
     one="An angle is an amount of turn. Describe a turn by its size and direction: “The ___ has made a ___ turn ___.”",
     dnm="give BOTH the size and the direction. A half turn ends in the same place either way; a quarter turn does not.",
     model="An arrow on a turning circle; students stand and turn with it; the minute hand of a clock.",
-    avoid="Degrees (G4); left and right as turn words (use clockwise and counterclockwise); “anticlockwise” (US: counterclockwise).",
+    avoid="Degrees (G4); left and right as turn words (use clockwise and counterclockwise); “counterclockwise” (US: counterclockwise).",
     strands=["multiply (fluency)", "area (last week)", "multiply tens (last month)", "rounding (last term)"],
     checks=["Names the way an arrow points.", "Finds a right angle.", "4 quarters make 1 whole."],
     gate="if clockwise is new, turn a real clock's hands and say “clockwise” every time first.",
@@ -164,7 +164,7 @@ _NOTES = {
         N("In this problem the turn is big.", "3 quarter turns clockwise: three-quarter turn.", ["Count the quarters: 3.", "Clockwise."],
           "Frame: “It makes a three-quarter turn clockwise.”", "Count each quarter aloud.", "Saying quarter turn counterclockwise. Response: “Follow the arc.”", tools=[TT("right", "three-quarter", "clockwise")]),
         N("In this problem the arrow turns back.", "Left to down, against the clock: a quarter turn counterclockwise.", ["Count: 1 quarter.", "Counterclockwise."],
-          "Frame: “It makes a quarter turn counterclockwise.”", "Turn a clock hand backwards.", "Saying clockwise. Response: “Is that the way a clock turns?”", tools=[TT("left", "quarter", "counterclockwise")]),
+          "Frame: “It makes a quarter turn counterclockwise.”", "Turn a clock hand backward.", "Saying clockwise. Response: “Is that the way a clock turns?”", tools=[TT("left", "quarter", "counterclockwise")]),
         N("In this problem the minute hand turns.", "12 to 6 is half way around: a half turn.", ["Start at 12.", "End at 6.", "Circle half turn."],
           "Frame: “12 to 6 is a half turn.”", "Move a clock hand from 12 to 6.", "Circling quarter. Response: “How far around is 6?”", tools=[{"k": "clock", "time": "12:00", "to": "12:30"}]),
         N("In this problem we check Saad's idea.", "A half turn either way ends facing the opposite way: True.", ["Do it clockwise.", "Do it counterclockwise.", "Circle True."],
@@ -232,12 +232,12 @@ _SUP = {
     ],
     "ido": [
         TC("up", "quarter", "clockwise", "right", "Turn a clock hand from 12 to 3 the same way.", TT("up", "quarter", "clockwise")),
-        TC("up", "half", "counterclockwise", "down", "Students turn their arm backwards, against the clock.", TT("up", "half", "counterclockwise")),
+        TC("up", "half", "counterclockwise", "down", "Students turn their arm backward, against the clock.", TT("up", "half", "counterclockwise")),
         FC("north", "quarter", "clockwise", "east", "Put N E S W signs on the classroom walls.", TT("up", "quarter", "clockwise", around=NESW)),
     ],
     "wedo": [
         TC("right", "three-quarter", "clockwise", "up", "Count each quarter aloud as you turn.", TT("right", "three-quarter", "clockwise")),
-        TC("left", "quarter", "counterclockwise", "down", "Turn a clock hand backwards one quarter.", TT("left", "quarter", "counterclockwise")),
+        TC("left", "quarter", "counterclockwise", "down", "Turn a clock hand backward one quarter.", TT("left", "quarter", "counterclockwise")),
         SP(["Move the minute hand of a clock from 12 to 3, 6.", "Count the quarters: 2."], ["Shade the clock face from 12 to 6: half of it."],
            "“12 to 6 is half way around: a half turn.”", "12 to 3 is a quarter turn. 12 to 6 is 2 quarters.", [{"k": "clock", "time": "12:00", "to": "12:30"}]),
         SP(["Point an arrow card up. Turn it a half turn clockwise: down.", "Point it up again. Turn a half turn counterclockwise: down."], ["Draw both arcs on one circle.", "Both end at the bottom."],

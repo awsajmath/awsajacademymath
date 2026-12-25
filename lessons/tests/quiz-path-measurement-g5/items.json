@@ -749,7 +749,7 @@
       {
        "slug": "g5-volume-of-a-cuboid",
        "id": "G5_Volume_of_a_cuboid",
-       "title": "Volume of a cuboid"
+       "title": "Volume of a rectangular prism"
       },
       {
        "slug": "g5-volume-of-composite-solids",
@@ -844,7 +844,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
-        "title": "Volume of a cuboid",
+        "title": "Volume of a rectangular prism",
         "url": "/lessons/g5-volume-of-a-cuboid/",
         "slug": "g5-volume-of-a-cuboid",
         "week": "Week 3",
@@ -904,7 +904,7 @@
        },
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
-        "title": "Volume of a cuboid",
+        "title": "Volume of a rectangular prism",
         "url": "/lessons/g5-volume-of-a-cuboid/",
         "slug": "g5-volume-of-a-cuboid",
         "week": "Week 3",

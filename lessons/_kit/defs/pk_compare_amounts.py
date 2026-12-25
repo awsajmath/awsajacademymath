@@ -259,7 +259,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1, 2.", "There are 2."],
           point="One number for each dot. The last number tells how many: 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
           watch="Saying 3. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 2}],
-          support=_S(["Put 2 counters on the dots.", "Count them: 1, 2."], ["Draw 2 dots.", "Tick each one as you count."], "“The last number tells how many: 2.”",
+          support=_S(["Put 2 counters on the dots.", "Count them: 1, 2."], ["Draw 2 dots.", "Check off each one as you count."], "“The last number tells how many: 2.”",
                      [{"k": "dotcards", "n": 2}, {"k": "fingers", "n": 2}])),
     _gd26(intro="In this box we find the odd one out.", steps=["Look at the 4 pictures.", "3 are cats. 1 is not.", "Circle the fish."],
           point="The odd one out is not the same as the others: 3 cats and 1 fish.", ell="Frame: “The fish is the odd one out.”", tier2="Put 3 toy cats and 1 toy fish on the table.",

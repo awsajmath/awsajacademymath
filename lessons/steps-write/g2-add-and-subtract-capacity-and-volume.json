@@ -65,9 +65,9 @@
  "pre-0": {
   "goal": "We find: the volume of water.",
   "steps": [
-   "Find 0 at the bottom of the jug and the first labeled mark, 500 mL. There are 5 small steps between them.",
+   "Find 0 at the bottom of the pitcher and the first labeled mark, 500 mL. There are 5 small steps between them.",
    "5 steps make 500 mL. Count in 100s up to 500. Each step is 100 mL.",
-   "Start at 0, the bottom of the jug. Count on 4 steps of 100 mL.",
+   "Start at 0, the bottom of the pitcher. Count on 4 steps of 100 mL.",
    "So 100, 200, 300, 400. The volume is 400 mL."
   ],
   "why": "The 5 equal steps share 500 mL. We count on from the last label.",
@@ -339,22 +339,22 @@
   "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "?", "?"]], "first": true}, {"k": "eq", "rows": ["5 L 800 mL", "− 2 L 300 mL", "= ? L ? mL"]}]
  },
  "youdo-6": {
-  "goal": "We find: how much more is in jug M.",
+  "goal": "We find: how much more is in pitcher M.",
   "steps": [
    "Draw 2 bars from the same start: 700 mL and 300 mL.",
    "The extra part of the longer bar is the difference.",
    "Think in hundreds: 7 hundreds − 3 hundreds = 4 hundreds.",
-   "So jug M has 400 mL more."
+   "So pitcher M has 400 mL more."
   ],
   "why": "The gap between the bars is how much more.",
   "say": [
    "How much more: subtract.",
    "7 − 3 = 4.",
-   "Jug M has 400 mL more."
+   "Pitcher M has 400 mL more."
   ],
   "answer": "700 mL − 300 mL = 400 mL more.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Jug M"}, {"parts": [[300, "300 mL", "b"]], "lab": "Jug N"}]}, 0, {"k": "gk", "p": [["b10", 7, 0, 0, {"x": [3, 0, 0], "lab": "7 hundreds − 3 hundreds = 4 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Jug M"}, {"parts": [[300, "300 mL", "b"], [400, "400 mL", "y"]], "lab": "Jug N"}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Jug M"}, {"parts": [[300, "300 mL", "b"], [400, "?", "y", "d"]], "lab": "Jug N"}]}, {"k": "gk", "p": [["b10", 7, 0, 0, {"x": [3, 0, 0], "lab": "7 hundreds − 3 hundreds"}]]}, {"k": "eq", "rows": ["700 mL − 300 mL = ? mL"]}]
+  "keep": [{"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Pitcher M"}, {"parts": [[300, "300 mL", "b"]], "lab": "Pitcher N"}]}, 0, {"k": "gk", "p": [["b10", 7, 0, 0, {"x": [3, 0, 0], "lab": "7 hundreds − 3 hundreds = 4 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Pitcher M"}, {"parts": [[300, "300 mL", "b"], [400, "400 mL", "y"]], "lab": "Pitcher N"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Pitcher M"}, {"parts": [[300, "300 mL", "b"], [400, "?", "y", "d"]], "lab": "Pitcher N"}]}, {"k": "gk", "p": [["b10", 7, 0, 0, {"x": [3, 0, 0], "lab": "7 hundreds − 3 hundreds"}]]}, {"k": "eq", "rows": ["700 mL − 300 mL = ? mL"]}]
  },
  "pre-1": {
   "goal": "We find: how many milliliters are in 1 liter.",

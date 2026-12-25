@@ -35,7 +35,7 @@
     if (/hour|minute|second|day|week|month|year/.test(t)) return 'Time facts';
     if (/\d (cm|mm|m|km|g|kg|mL|L)\b/.test(t)) return 'Convert units';
     if (/\./.test(t + f.a)) return 'Decimals';
-    if (/□/.test(t)) { const m = /= (\d[\d,]*)$/.exec(t); if (m && /\+/.test(t) && /^(10|20|100)$/.test(m[1])) return 'Bonds to ' + m[1]; return /^[\d,]+ = /.test(t) ? 'Partition' : 'Missing number'; }
+    if (/□/.test(t)) { const m = /= (\d[\d,]*)$/.exec(t); if (m && /\+/.test(t) && /^(10|20|100)$/.test(m[1])) return 'Bonds to ' + m[1]; return /^[\d,]+ = /.test(t) ? 'Break apart' : 'Missing number'; }
     if (/÷/.test(t) || f.f) return 'Division facts';
     if (/×/.test(t)) { const n = (t.match(/\d[\d,]*/g) || []).map(s => +s.replace(/,/g, '')); return n.every(x => x <= 12) ? 'Times tables' : 'Multiply'; }
     if ((t.match(/\+/g) || []).length > 1) return 'Add';
@@ -185,6 +185,7 @@
     id: 'hwhalf', name: 'Half-page homework', what: '10 or 12 problems, two copies on each A4 to cut apart. "An adult at home saw this." No timer.',
     sketch: '<i style="width:9px;height:5px"></i>'.repeat(6) + '<b style="height:0;background:none;border-top:1.5px dashed #1F4E8C"></b>' + '<i style="width:9px;height:5px"></i>'.repeat(6),
     css: `.sheet.halves{padding:7mm 12mm 6mm}
+.sheet.halves:after{content:none}.sheet.halves .half:after{content:'© 2027 Cultivating the Digital';flex:none;text-align:center;font:400 6pt/2.2mm Lexend,sans-serif;color:#666;padding-top:.6mm}
 .sheet.halves .half{flex:1 1 0;display:flex;flex-direction:column;min-height:0}
 .half .top{height:10mm}.half .nd{padding-top:3mm}.half .pg{width:10mm;height:10mm;line-height:10mm;font-size:13pt}
 .half h1{font-size:16pt;margin:.5mm 0 1.2mm}.half .head{padding:1mm 0 2mm}
@@ -213,7 +214,7 @@
       let list = take(K, ctx, pools, pl.n);
       if (!ctx.opt.order && pools.length > 1) list = K.shuffle(list, ctx.r);
       const t = title1(ctx), rows = Math.ceil(pl.n / pl.cols);
-      const o = { title: 'Homework mix', instr: 'Try all ' + pl.n + '. No timer. Write one digit in each space.', foot: 'Homework mix', time: '', tags: shortTags(ctx, 2), npages: 1 };
+      const o = { title: 'Homework mix', instr: 'Try all ' + pl.n + '. No timer. ' + K.writeWhat(list).replace('Solve. ', ''), foot: 'Homework mix', time: '', tags: shortTags(ctx, 2), npages: 1 };
       if (t) o.title = 'Homework: ' + t;
       const half = key => `<div class="half">${K.head(o, key)}${K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), Array(rows).fill('1fr'), 'hw', true)}${ctx.opt.fold && !key ? `<div class="fold"><span class="fl">Fold this strip under, then check your answers</span><div class="fa">${list.map((f, i) => `<span><b>${i + 1}</b> ${K.esc(f.a)}</span>`).join('')}</div></div>` : ''}<div class="adult"><div>${key ? '' : 'An adult at home saw this: <i class="ln"></i>'}</div><span>Number Fluency · code ${K.esc(o.code)}${key ? ' · answer key' : ''}</span></div></div>`;
       return {

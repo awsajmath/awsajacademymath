@@ -50,7 +50,7 @@ def plates(a, b_, names=None, R=62, gap=50, write=False, fruit="date"):
 
 
 def mark(ok, x, y):
-    """a big green tick or red cross."""
+    """a big green check or red cross."""
     if ok:
         return f'<path d="M{x - 18} {y} l12 14 l26 -30" fill="none" stroke="{GREEN}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
     return (f'<path d="M{x - 16} {y - 16} l32 32 M{x + 16} {y - 16} l-32 32" fill="none" stroke="{RED}" stroke-width="7" stroke-linecap="round"/>')
@@ -159,7 +159,7 @@ L = dict(
 )
 L["prereq"][1]["q"] = f'Count the dates.{vis(svg._svg(140, 140, _plate(70, 70, 5, 62)))}{big("{B}")}'
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · pre-teaches 1.G.A.3 (K.G.B.6)"
+L["guide_src"] = "Our custom guide (Guide D format) · pre-teaches 1.G.A.3 (K.G.B.6)"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Equal parts are the same size; equal groups have the same number. Look, then say “equal” or “not equal”.</p>

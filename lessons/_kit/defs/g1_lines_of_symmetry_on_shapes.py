@@ -83,7 +83,7 @@ L = dict(
         dict(prompt="Find the shapes with a vertical line of symmetry. Color the box.",
              svg=pics([dict(p=RIGHT_TRI, fill="blue"), dict(p=CROSS, fill="orange"), dict(p=ISO, fill="green")], size=100, per=3, box="side", gap=40),
              a="B and C (the cross and the triangle). A has no vertical line of symmetry.",
-             notes="Fold each paper shape on a vertical line. The right-angled triangle: the halves do not match. The cross and the triangle: they match. ASK: 'What happens if you turn A around?' (It still has no vertical line of symmetry.)"),
+             notes="Fold each paper shape on a vertical line. The right triangle: the halves do not match. The cross and the triangle: they match. ASK: 'What happens if you turn A around?' (It still has no vertical line of symmetry.)"),
     ],
     wedo=[
         dict(prompt="Faisal drew this line. Is it a line of symmetry? Circle Yes or No.", svg=pic(PARA, 175, "green", vline=1.3, write=False),
@@ -173,8 +173,8 @@ for p, g in zip(L["ido"], [
         ell="Echo the stem twice: choral, then partners.", tier2="Fold a paper oval for real.",
         watch="Saying yes before folding. Response: “Fold it first, then tell me.”"),
     _gd(intro="In this problem we find shapes with a vertical line of symmetry.", point="Some shapes have a vertical line of symmetry and some do not.", steps="1. Find the middle. 2. Fold on a vertical line. 3. Do the halves match? 4. Color the box.", say="“Does it fold onto itself?”",
-        student="“The right-angled triangle has no vertical line of symmetry.”", ell="Forced choice: “Match or no match?”", tier2="Fold real cut-outs of all three shapes.",
-        watch="Marking the right-angled triangle because it is a triangle. Response: “Fold it. Do the halves match?”"),
+        student="“The right triangle has no vertical line of symmetry.”", ell="Forced choice: “Match or no match?”", tier2="Fold real cut-outs of all three shapes.",
+        watch="Marking the right triangle because it is a triangle. Response: “Fold it. Do the halves match?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we check Faisal's line.", point="A line in the middle is not always a line of symmetry.", say="“Fold on Faisal's line. Do the halves match?”", student="“Faisal is wrong. Both sides are not the same.”",
@@ -221,7 +221,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we draw lines of symmetry on 2 shapes.", point="Draw an accurate vertical line on a rectangle and a triangle.", ell="Read the prompt aloud and gesture “vertical”.", tier2="Allow a ruler and a mirror.",
         watch="Off-center lines. Response tomorrow: dot the top and bottom middle, then join.", reveals="Can draw an accurate vertical line."),
-    _gd(intro="In this problem we check a triangle for a line of symmetry.", point="A right-angled triangle has no vertical line of symmetry.", ell="Frame given on the sheet.", tier2="Allow a cut-out to fold.",
+    _gd(intro="In this problem we check a triangle for a line of symmetry.", point="A right triangle has no vertical line of symmetry.", ell="Frame given on the sheet.", tier2="Allow a cut-out to fold.",
         watch="Saying yes because it is a triangle. Response: fold it in front of the student.", reveals="Identifies and justifies by folding."),
 ]): p["guide"] = g
 

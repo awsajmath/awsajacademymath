@@ -19,7 +19,7 @@
   {"n": 17, "say": "Line up each object with 0 on the ruler.", "ask": "How long is object C?", "look_for": {"right": "A 4 · B 7 · C 9", "mistake": "Writes 10 for C: reads the end of the ruler, not the object."}},
   {"n": 18, "say": "Count how many children write each length.", "ask": "What length do most children write?", "look_for": {"right": "24 inches (3 children)", "mistake": "Writes 25: picks the biggest number, not the most common."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "What length do most children write?", "look_for": {"right": "1: A straw 4 · B crayon 3 · 2: ribbon (10 cm) · 3: A 4 · B 7 · C 9 · 4: 24 inches (3 children)", "mistake": "Writing 25: the biggest."}},
-  {"n": 20, "say": "Work alone, then tick how you feel.", "ask": "How long is the crayon?", "look_for": {"right": "A pencil 5 · B crayon 4", "mistake": "Writes 3 for B: reads the mark before, not the nearest inch."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "How long is the crayon?", "look_for": {"right": "A pencil 5 · B crayon 4", "mistake": "Writes 3 for B: reads the mark before, not the nearest inch."}},
   {"n": 21, "say": "Find the marker's row, then read across.", "ask": "How long is the marker?", "look_for": {"right": "5 inches", "mistake": "Writing 7: the first row."}},
   {"n": 22, "say": "Count each length and cross it off as you go.", "ask": "How many are 3 inches?", "look_for": {"right": "3: 3 · 4: 1 · 5: 1", "mistake": "Writes 2 for 3 inches: misses one of the three 3s."}},
   {"n": 23, "say": "Find both lengths in the table, then take away.", "ask": "How much longer is Mariam's ribbon?", "look_for": {"right": "2 inches (8 − 6)", "mistake": "Writes 14: adds 8 and 6 instead of taking away."}},

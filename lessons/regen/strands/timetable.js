@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, TIMETABLES AND TIME LINES (L4 round 3, G3 and G4; all times are
+/* Elementary Math: Regenerate engine, Measurement strand, TIMETABLES AND TIME LINES (L4 round 3, G3 and G4; all times are
  * 24-hour as in the lessons, except the G3 "1:40 p.m." time line, which keeps its p.m.).
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
@@ -128,7 +128,7 @@
       }
       if (okTable(cols) && Math.max.apply(null, cols.map(function (cl) { return cl[ns - 1]; })) < 22 * 60) return cols;
     }
-    throw new Error('timetable: no table');
+    throw new Error('schedule: no table');
   }
   function range(a, b) { var o = []; for (var i = a; i <= b; i++) o.push(i); return o; }
   // honest: each column goes down in time; each row goes up from left to right (no train passes another); first row full
@@ -185,8 +185,8 @@
     });
     return { w: W, h: H, body: '<g data-part="ttable" data-look="yb59">' + b + '</g>' };
   }
-  function tablePic(net, cols, ring) { var d = drawTable(net, cols, ring); return svg(d.w, d.h, d.body, 'a ' + (NETS[net].word) + ' timetable'); }
-  function lead(N) { return N.look === 'yb63' ? 'Use the ' + N.name + ' timetable. ' : ''; }
+  function tablePic(net, cols, ring) { var d = drawTable(net, cols, ring); return svg(d.w, d.h, d.body, 'a ' + (NETS[net].word) + ' schedule'); }
+  function lead(N) { return N.look === 'yb63' ? 'Use the ' + N.name + ' schedule. ' : ''; }
 
   // ================================================================ the lessons' time lines
   // 'or' (_yb63.tline): times placed by the square root of their minutes; orange arcs with a label ('?' red); blanks = an
@@ -283,7 +283,7 @@
   // own question), ring (a red ring on the cell to start from, as the lesson's I Do), tier (0 abc, 1 box, 2 line)
   function baseQ(N) { return N.look === 'yb63' ? 'col' : 'first'; }
   D.tt_read = {
-    label: 'Read a time from the timetable: Train 2 gets to the Museum at [][]:[][].', grades: ['G4'],
+    label: 'Read a time from the schedule: Train 2 gets to the Museum at [][]:[][].', grades: ['G4'],
     defaults: { G4: 1 }, formLadder: true,
     tiers: formTiers,
     pick: function (r, t, P) {
@@ -453,7 +453,7 @@
     return choices3([durText(d, fw), '', d], wr);
   }
   D.tt_long = {
-    label: 'How long from the timetable: Bus B from School to the Library. [] minutes', grades: ['G4'],
+    label: 'How long from the schedule: Bus B from School to the Library. [] minutes', grades: ['G4'],
     defaults: { G4: 1 }, formLadder: true,
     tiers: formTiers,
     pick: function (r, t, P) {
@@ -663,7 +663,7 @@
   var READ_SBUS = [['06:40', '06:52', '07:05', '07:15'], ['07:00', '07:12', '07:25', '07:35'], ['07:20', '07:32', '07:45', '07:55']].map(function (c) { return c.map(M); });
   D.tt_read.demo = [
     { label: 'Calculate You Do 2: Train 2 to the Museum', params: { grade: 'G4', net: 'metro', q: 'col', tier: 1 },
-      values: { net: 'metro', cols: CALC_METRO, af: 'box', q: 'col', c: 1, a: 0, b: 2, ans: M('10:48') }, src: 'G4_Calculate_with_timetables You Do 2: Use the metro timetable. Find when Train 2 gets to the Museum. (10:48)' },
+      values: { net: 'metro', cols: CALC_METRO, af: 'box', q: 'col', c: 1, a: 0, b: 2, ans: M('10:48') }, src: 'G4_Calculate_with_timetables You Do 2: Use the metro schedule. Find when Train 2 gets to the Museum. (10:48)' },
     { label: 'Calculate I Do 2: Bus B leaves School at 08:10', params: { grade: 'G4', net: 'bus', q: 'leaves', tier: 1 },
       values: { net: 'bus', cols: CALC_BUS, af: 'box', q: 'leaves', c: 1, a: 0, b: 2, ans: M('08:37') }, src: 'G4_Calculate_with_timetables I Do 2: Bus B leaves School at 08:10. Find when it gets to the Park. (08:37)' },
     { label: 'Read I Do 1: the 12:30 bus to the Pool', params: { grade: 'G4', net: 'rbus', q: 'first', ring: 1, tier: 1 },

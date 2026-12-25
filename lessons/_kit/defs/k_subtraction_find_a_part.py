@@ -38,7 +38,7 @@ W4, WARM = w4([
          strand="Length", when="last term"),
     dict(q=f'Circle the <b>smaller</b> number.{choices([14, 11])}', a="11", slide="Circle the smaller number: 14 or 11.",
          strand="Compare", when="last month"),
-    dict(q=f'Count backwards.{big("12, 11, {B}")}', a="10", slide="Count backwards: 12, 11, ___",
+    dict(q=f'Count backward.{big("12, 11, {B}")}', a="10", slide="Count backward: 12, 11, ___",
          strand="Counting", when="last month"),
 ])
 
@@ -148,7 +148,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Help: trace each shape with a finger; line up 2 real pencils; find 11 and 14 on a number track; count backwards on a number track.")
+    tier2="Read every box aloud. Help: trace each shape with a finger; line up 2 real pencils; find 11 and 14 on a number track; count backward on a number track.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the other part of 6.", steps=["The whole is 6.", "One part is 4.", "4 and 2 make 6.", "Write 2."],
         tools=[PW(6, [4, None]), {"k": "counters", "n": 6}],
@@ -288,7 +288,7 @@ add_support(L, {
         C(6, 4, "“4 and 2 make 6, so the other part is 2.”"),
         S(["Put 9 counters on the top circle of a mat.", "Split them: 5 in one part, 4 in the other.", "The 9 is all of them: the whole."], ["Draw the model.", "Color the top circle: it joins both parts."],
           "“The whole is all of it. It is the biggest number.”", [PW(9, [5, 4]), DC(5, 4)]),
-        S(["Build a tower: 2 red cubes and 3 green cubes.", "Snap off the green part. Count: 3."], ["Draw the tower.", "Tick each green cube as you count: 3."], "“Count only the green part: 3.”",
+        S(["Build a tower: 2 red cubes and 3 green cubes.", "Snap off the green part. Count: 3."], ["Draw the tower.", "Check off each green cube as you count: 3."], "“Count only the green part: 3.”",
           [{"k": "objects", "items": [{"kind": "cube", "n": 2, "color": "red"}, {"kind": "cube", "n": 3, "color": "green"}]}]),
     ],
     "ido": [
@@ -339,7 +339,7 @@ L["warm4_guides"] = [
         watch="Circling 14. Response: “Which has fewer ones?”", tools=[{"k": "compare", "a": 14, "b": 11}, NT(10, 15)],
         support=S(["Build 11: a ten frame full and 1. Build 14: a ten frame full and 4.", "Compare the ones: 1 is fewer."], ["Draw 2 cube towers: 11 and 14.", "Ring the shorter: 11."],
                   "“Same tens. Fewer ones makes 11 smaller.”", [{"k": "tenframe", "frames": 2, "count": 10, "count2": 1}, {"k": "compare", "a": 14, "b": 11}])),
-    _gd(intro="In this box we count backwards from 12.", steps=["Say 12, 11.", "1 less each time.", "Write 10."],
+    _gd(intro="In this box we count backward from 12.", steps=["Say 12, 11.", "1 less each time.", "Write 10."],
         point="Counting back, each number is 1 less: after 11 comes 10.", ell="Frame: “12, 11, 10.”", tier2="Point back along a number track.",
         watch="Writing 1 or 01. Response: “1 less than 11 is 10.”", tools=[NT(12, 8, hide=[10], marker=11)],
         support=S(["Build a tower of 12 cubes.", "Take 1 off: 11. Take 1 off: 10."], ["Draw the track 12, 11, ___.", "Jump back 1 box: 10."], "“Back 1 box is 1 less.”", [NT(12, 8, hide=[10], marker=11)])),

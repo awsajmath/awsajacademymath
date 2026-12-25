@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 7/10 − 3/10?",
    "look_for": {
     "right": "5: 4/10 · 6: 6/8 · 7: 3",

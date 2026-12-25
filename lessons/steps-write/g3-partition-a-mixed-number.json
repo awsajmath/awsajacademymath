@@ -165,10 +165,10 @@
   ],
   "answer": "The parts are 3 and 1/4: 3 1/4 = 3 + 1/4.",
   "pic": {
-   "fp": "cn0g7j",
+   "fp": "197bkic",
    "make": [
     ["Build 3 1/4. Put down 3 whole circles and 1 fourth.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle"}],
-    ["Partition means split into parts. Put the wholes together. How many wholes?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}],
+    ["Break apart means split into parts. Put the wholes together. How many wholes?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}],
     ["There are 3 wholes. This is the whole number part.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}, {"k": "eq", "rows": ["3 + ?/?"]}]],
     ["Look at the piece that is left. What fraction is it?", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [3]}, {"k": "eq", "rows": ["3 + ?/?"]}]]
    ],
@@ -183,7 +183,7 @@
   "fill": ["1/4", "1", "4"]
  },
  "ido-2": {
-  "goal": "We find: 2 ways to partition 4 2/5.",
+  "goal": "We find: 2 ways to break apart 4 2/5.",
   "steps": [
    "4 2/5 is 4 wholes and 2 fifths.",
    "First way: take all 4 wholes. The fraction is left.",
@@ -199,7 +199,7 @@
   ],
   "answer": "4 2/5 = 4 + 2/5 and 4 2/5 = 3 + 1 2/5.",
   "pic": {
-   "fp": "zsbbqy",
+   "fp": "186nx4t",
    "make": [
     ["Build 4 2/5. Put down 4 whole circles and 2 fifths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle"}],
     ["First way: put all 4 wholes in one part. What is left?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3]}],
@@ -267,7 +267,7 @@
   ],
   "answer": "The parts are 5 and 6/7: 5 6/7 = 5 + 6/7.",
   "pic": {
-   "fp": "cn0g7j",
+   "fp": "197bkic",
    "make": [
     ["Build 5 6/7. Put down 5 whole circles and 6 sevenths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [6, 7, "", "g"]], "as": "circle"}],
     ["Put the wholes together. How many wholes are there?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [6, 7, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3, 4]}],
@@ -501,7 +501,7 @@
   "fill": ["2 7/9", "7"]
  },
  "youdo-6": {
-  "goal": "We decide: who partitions 6 4/7 correctly?",
+  "goal": "We decide: who breaks apart 6 4/7 correctly?",
   "steps": [
    "Jassim: 6 + 4/7 = 6 4/7.",
    "Saad: add the wholes first. 2 + 4 = 6.",
@@ -516,7 +516,7 @@
   ],
   "answer": "Both are right: 6 + 4/7 = 6 4/7 and 2 + 4 4/7 = 6 4/7.",
   "pic": {
-   "fp": "lrc0jt",
+   "fp": "1gpflmm",
    "make": [
     ["Build 6 4/7 with 6 whole circles and 4 sevenths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [4, 7, "", "g"]], "as": "circle"}],
     ["Split it like Jassim: 6 wholes in one part, 4 sevenths in the other. Is any piece left out?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [4, 7, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3, 4, 5]}],
@@ -581,7 +581,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: 3 different ways to partition 2 5/8.",
+  "goal": "We find: 3 different ways to break apart 2 5/8.",
   "steps": [
    "2 5/8 is 2 wholes and 5 eighths.",
    "First way: take 2 wholes. The 5 eighths are left.",
@@ -597,7 +597,7 @@
   ],
   "answer": "For example: 2 + 5/8, 1 + 1 5/8 and 2 1/8 + 4/8.",
   "pic": {
-   "fp": "e4ce2p",
+   "fp": "15ylif3",
    "make": [
     ["Build 2 5/8 with 2 whole circles and 5 eighths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [5, 8, "", "g"]], "as": "circle"}],
     ["One way: put the 2 wholes in one part. What is left?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [5, 8, "", "g"]], "as": "circle", "ring": [0, 1]}],

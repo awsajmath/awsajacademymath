@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 9 + 6?", "look_for": {"right": "1: 15 · 2: 1 half · 3: 20, 25 · 4: 50", "mistake": "Box 2: says 1 quarter when 2 equal parts show a half."}},
   {"n": 4, "say": "Today we count notes and coins to find how much money.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count coins to find how much money.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about money.", "ask": "How many dirhams make QR 1?", "look_for": {"right": "5: 2 coins · 6: 100 dh · 7: 100", "mistake": "5: writes 50 coins, mixing up coins and value."}},
-  {"n": 6, "say": "Tick each answer that matches.", "ask": "What comes after 75 in 25s?", "look_for": {"right": "5: 2 coins · 6: 100 dh · 7: 100", "mistake": "7: writes 80, counting in 5s."}},
+  {"n": 6, "say": "Check off each answer that matches.", "ask": "What comes after 75 in 25s?", "look_for": {"right": "5: 2 coins · 6: 100 dh · 7: 100", "mistake": "7: writes 80, counting in 5s."}},
   {"n": 7, "say": "Count the notes first, then make QR 1 with the coins.", "ask": "What do 2 coins of 50 dh make?", "look_for": {"right": "QR 1. 50 + 50 = 100 dh.", "mistake": "Counts each coin as QR 1."}},
   {"n": 8, "say": "Notes first, then make QR 1 with the coins.", "ask": "How much do the notes make?", "look_for": {"right": "QR 7", "mistake": "Writes QR 8: counts each 50 dh coin as QR 1."}},
   {"n": 9, "say": "Check if the coins make QR 1.", "ask": "How much do the notes and coins make?", "look_for": {"right": "QR 16", "mistake": "Writes QR 19: counts each 25 dh coin as QR 1."}},

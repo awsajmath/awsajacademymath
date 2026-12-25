@@ -308,7 +308,7 @@ add_support(L, {
           ["Draw the model: 5 on top, 2 and 3 below.", "Write 2 + 3 and 3 + 2.", "Cross out 2 of 5 dots: 3 left."],
           "“The parts make the whole. The whole take away a part leaves the other part.”", [PW(5, 2, 3), BM(5, 2, 3)]),
         S(["Put 9 counters on a part-whole mat: 5 in one part, 4 in the other.", "Say each fact as you move them.", "Lay 8 fact cards in 2 columns. Count: 8."],
-          ["Draw the model: 9 on top, 5 and 4 below.", "Write 4 add facts on the left, 4 subtract facts on the right.", "Tick each fact: 1 to 8."],
+          ["Draw the model: 9 on top, 5 and 4 below.", "Write 4 add facts on the left, 4 subtract facts on the right.", "Check off each fact: 1 to 8."],
           "“Same 3 numbers, 8 facts. 4 add and 4 subtract.”", [PW(9, 5, 4), FF(9, 5, 4)]),
     ],
     "wedo": [
@@ -339,7 +339,7 @@ add_support(L, {
         S(["Lay out the cards 4, 6 and 10.", "Count out 10 counters: the biggest card is the whole.", "Take away 4: 6 left. Take away 6: 4 left."],
           ["Draw the model with the 3 cards.", "Write 10 − 4 = 6 and 10 − 6 = 4."], "“The biggest number is the whole: 10.”", [PW(10, 4, 6), CT(10, 5)]),
         S(["Put 1 red and 3 yellow counters for the T-shirts.", "Say the 4 add facts as you move them.", "Say the 4 subtract facts as you cover a part."],
-          ["Draw the model: 4, 1 and 3.", "Write 4 add facts and 4 subtract facts.", "Tick each fact: 1 to 8."], "“1, 3 and 4 make 8 facts. Count them to check.”",
+          ["Draw the model: 4, 1 and 3.", "Write 4 add facts and 4 subtract facts.", "Check off each fact: 1 to 8."], "“1, 3 and 4 make 8 facts. Count them to check.”",
           [PW(4, 1, 3), FF(4, 1, 3)]),
     ],
     "exit": [
@@ -354,7 +354,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count birds.", steps=["Touch each bird once.", "Say one number for each bird.", "Write the last number: 6."],
         point="The last number we say tells how many: 6.", ell="Frame: “There are 6 birds.”", tier2="Put a counter on each bird as you count.",
         watch="Counting a bird twice. Response: “Touch each bird once.”", tools=[CT(6, 3)],
-        support=S(["Put 6 counters in 2 rows of 3.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+        support=S(["Put 6 counters in 2 rows of 3.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Check off each dot as you count."],
                   "“The last number tells how many: 6.”", [CT(6, 3), {"k": "tenframe", "count": 6}])),
     _gd(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Find 4 straight sides, all the same.", "Circle the square."],
         point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",

@@ -245,7 +245,7 @@ L = dict(
 )
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.OA.C.3"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.OA.C.3"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Make pairs: if every object has a partner the number is even, and if 1 is left over it is odd. An even number shares into 2 equal groups, so it is a double: “___ is even. ___ = ___ + ___.”</p>

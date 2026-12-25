@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "Is 4 a factor of 30?",
    "look_for": {
     "right": "5: 1, 3, 5, 15 · 6: No: 30 ÷ 4 = 7 r 2 · 7: Yes: 1 × 13 = 13",

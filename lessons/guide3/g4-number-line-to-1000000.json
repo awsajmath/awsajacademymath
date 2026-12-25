@@ -33,7 +33,7 @@
    "say": "Look at our path: today we read and place numbers on a number line to 1,000,000.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to partition numbers to 1,000,000 in different ways.",
+    "right": "We learned to break apart numbers to 1,000,000 in different ways.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "What is 1,000,000 ÷ 10?",
    "look_for": {
     "right": "5: 10,000 · 6: 5,000 · 7: 100,000",

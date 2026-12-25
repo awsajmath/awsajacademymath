@@ -29,15 +29,15 @@
   },
   {
    "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
+   "item": "Pitchers, cups and containers with water or rice",
    "amount": "4 per group of 3 or 4 (16 for the class with the teacher set)",
    "per": "group",
    "per_amount": 4,
    "class_total": 16,
    "type": "real",
-   "print_instead": "picture card of the jug scale",
+   "print_instead": "picture card of the pitcher scale",
    "used_in": "lesson",
-   "example": "Fill a 1,000 mL jug to 600 mL. Read the water: 600 mL (volume).",
+   "example": "Fill a 1,000 mL pitcher to 600 mL. Read the water: 600 mL (volume).",
    "sources": [
     "Check 5",
     "Check 7",
@@ -81,7 +81,7 @@
  "screen_tools": [
   {
    "id": "jug",
-   "name": "Measuring jug"
+   "name": "Measuring pitcher"
   },
   {
    "id": "convert",
@@ -92,6 +92,6 @@
    "name": "Bar model (tape diagram)"
   }
  ],
- "support_line": "Real containers, a 1 L bottle, a 250 mL cup, a measuring jug, water or rice.",
+ "support_line": "Real containers, a 1 L bottle, a 250 mL cup, a measuring pitcher, water or rice.",
  "problems_scanned": 34
 }

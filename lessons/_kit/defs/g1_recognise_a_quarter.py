@@ -262,7 +262,7 @@ SUPPORT = {
                "“Any 1 of the 4 equal parts is a quarter.”", [SH("square"), FB(4)]),
              S_q("circle")],
     "youdo": [S_q("circle"), S_q("rectangle"), S_q("square"),
-              S(["Make each shape from paper.", "Fold or cut it into its parts.", "Check: 4 parts? Same size? 1 colored? Keep those."], ["Write the number of parts under each shape.", "Tick the shapes with 4 equal parts."],
+              S(["Make each shape from paper.", "Fold or cut it into its parts.", "Check: 4 parts? Same size? 1 colored? Keep those."], ["Write the number of parts under each shape.", "Check off the shapes with 4 equal parts."],
                 "“A quarter needs 4 parts AND equal parts.”", [SH("square", "rectangle"), FB(4), FB(3)]),
               S(["Fold a paper strip into 4.", "Color every part.", "All 4 parts: the whole strip."], ["Draw a bar in 4 parts.", "Shade all 4.", "Write 4 of 4 = 1 whole."],
                 "“4 quarters shaded is all of it: one whole.”", [FB(4, 4)]),

@@ -254,7 +254,7 @@ add_support(L, {
     "youdo": [
         S(["Lay cards 0 to 10; turn 3, 6, 8 face down.", "Count along and turn each card up."], ["Draw the line.", "Write each number as you count on."], "“Say every number as you touch it.”", [TRKT(0, 10, hide=[3, 6, 8])]),
         S(["Put a counter on 16 on a floor number line.", "Step 1 forward: 17."], ["Draw 1 jump from 16.", "Write 17."], "“1 more goes forward: 17.”", [NT(10, 20, marks=[16], jumps=[[16, 17, "+1"]]), RK(16)]),
-        S(["Put 8 crayons in a line.", "Move each one as you count: 8."], ["Draw 8 lines for the crayons.", "Tick each one."], "“Touch each crayon once. The last number is 8.”", [{"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}]),
+        S(["Put 8 crayons in a line.", "Move each one as you count: 8."], ["Draw 8 lines for the crayons.", "Check off each one."], "“Touch each crayon once. The last number is 8.”", [{"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}]),
         S(ARROW(10, 13), ARROWV(10, 13), "“From 10: 11, 12, 13.”", [NT(10, 20, marks=[13]), RK(13)]),
         S(["Put 14 crayons in rows: 10 and 4.", "Count the 10, then count on: 11, 12, 13, 14."], ["Draw 2 ten frames: 10 dots and 4 dots.", "Count on from 10: 14."], "“A ten and 4 more is 14.”", [{"k": "tenframe", "count": 14, "frames": 2}, {"k": "counters", "n": 14}]),
         S(["Put a counter on 19 on a floor number line.", "Step 1 back: 18."], ["Draw 1 jump back from 19.", "Write 18."], "“1 less goes back: 18.”", [NT(10, 20, marks=[19], jumps=[[19, 18, "-1"]]), RK(19)]),
@@ -262,7 +262,7 @@ add_support(L, {
         S(ARROW(10, 17), ["Draw the line. Find 15 in the middle.", "Count on 2 marks: 16, 17."], "“The arrow is on 17, not 16.”", [NT(10, 20, marks=[15, 17]), RK(17)]),
     ],
     "exit": [
-        S(["Put 9 crayons in a line.", "Move each one as you count: 9."], ["Draw 9 lines for the crayons.", "Tick each one."], "“The last number is how many: 9.”", [{"k": "counters", "n": 9}]),
+        S(["Put 9 crayons in a line.", "Move each one as you count: 9."], ["Draw 9 lines for the crayons.", "Check off each one."], "“The last number is how many: 9.”", [{"k": "counters", "n": 9}]),
         S(["Put a counter on 14 on a floor number line.", "Step 1 forward: 15. Go back to 14, step 1 back: 13."], ["Draw the line.", "Draw 1 jump forward and 1 jump back from 14."], "“1 more is 15. 1 less is 13.”", [NT(10, 20, marks=[14], jumps=[[14, 15, "+1"], [14, 13, "-1"]]), RK(14)]),
     ],
 })
@@ -270,7 +270,7 @@ add_support(L, {
 L["warm4_guides"] = [
     WG("In this box we count counters.", ["Touch each counter.", "Say one number for each.", "Write 9."], "The last number we say is how many: 9. 1 box is empty.",
        "Frame: “There are 9 counters.”", "Put real counters on a ten frame.", "Writing 10. Response: “Count the counters, not the boxes.”", [{"k": "tenframe", "count": 9}],
-       S(["Put 9 counters on a ten frame.", "Say 5 for the full row, then 6 to 9."], ["Draw 9 dots on a ten frame.", "Tick each one."], "“1 box is empty: 9.”", [{"k": "tenframe", "count": 9}])),
+       S(["Put 9 counters on a ten frame.", "Say 5 for the full row, then 6 to 9."], ["Draw 9 dots on a ten frame.", "Check off each one."], "“1 box is empty: 9.”", [{"k": "tenframe", "count": 9}])),
     WG("In this box we find what comes next.", ["Say 11, 12, 13.", "Say the next number: 14.", "Write 14."], "Each box is 1 more: 13, then 14.",
        "Frame: “After 13 comes 14.”", "Point along a number track.", "Writing 41. Response: “1 ten and 4 ones: 14.”", [TRKT(10, 15, hide=[14])],
        S(["Build 13: a ten frame and 3 more.", "Add 1 counter: 14."], ["Draw the track 11 to 14.", "Jump 1 box from 13."], "“1 more than 13 is 14.”", [{"k": "tenframe", "count": 14, "frames": 2}])),

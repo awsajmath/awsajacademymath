@@ -2,7 +2,7 @@
 Sources: WRM Y5 Summer Block 6 (Volume) Step 2 teaching slides, worksheet, answers, true or false, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). Volume = the space a shape takes up, counted in same-size cubes (1 cm³). Count
 the cubes in each shape, then compare: more same-size cubes = greater volume. Taller is not always greater. Count a
-cuboid layer by layer: cubes in 1 layer × the number of layers. Pictures are our own: solids built from unit cubes.
+rectangular prism layer by layer: cubes in 1 layer × the number of layers. Pictures are our own: solids built from unit cubes.
 CCSS test types added (5.MD.C.3 / C.4): count unit cubes in a solid, a prism in cubic inches by layers, give lengths
 for a given volume. Test formats practised: <, > or =, multiple choice, True / False with "Explain", multi-step
 problems with their own working grid. Year build yb71."""
@@ -17,7 +17,7 @@ VOL = lambda l, w, h: {"k": "volume", "l": l, "w": w, "h": h}
 CMP = lambda a, b: {"k": "compare", "a": a, "b": b}
 CM3 = "cm³"
 
-# shapes (x right, y back, z up); every cube visible unless a cuboid
+# shapes (x right, y back, z up); every cube visible unless a rectangular prism
 L5 = sh((0, 0, 0, 3, 1, 1), (0, 0, 1, 1, 1, 3))                    # 5
 L7 = sh((0, 0, 0, 4, 1, 1), (0, 0, 1, 1, 1, 3), (3, 0, 1, 4, 1, 2))  # 7
 T6 = sh((0, 0, 0, 1, 1, 6))                                          # tall tower 6
@@ -116,7 +116,7 @@ L["guide"] = guide(
            "“How many cubes in 1 layer? How many layers?”"],
     routine="Touch and count each cube once. Write the volume in cm³. Compare the 2 numbers. Say the stem.",
     route=["Build 2 shapes with real cubes: which has more?", "Count pictures of shapes: 1 cube = 1 cm³.", "Taller is not always greater: count.",
-           "Same number of cubes, different shape: equal volume.", "Cuboids: 1 layer × the number of layers.", "Different-size cubes: we cannot compare by counting."],
+           "Same number of cubes, different shape: equal volume.", "Rectangular prisms: 1 layer × the number of layers.", "Different-size cubes: we cannot compare by counting."],
     ido_watch=["<b>Says the tall tower is greater:</b> “Count the cubes. 6 or 8?”", "<b>Counts only the cubes on top:</b> “How many layers are there?”"],
     talk="Partner A counts shape A. Partner B counts shape B. Together: say the stem and write <, > or =.",
     wedo_watch=["<b>Writes < for 2 shapes of 6:</b> “Count again. Same number of cubes?”", "<b>Agrees with Joud:</b> “Are the cubes the same size?”"],
@@ -194,7 +194,7 @@ attach(L, {
           reveals="Reasons about volume between 2 values."),
         N("In this problem we find lengths for a volume.", "Length × width × height = 24. 4 × 3 × 2 = 24, so 4 cm, 3 cm and 2 cm works.",
           ["Think: which 3 numbers multiply to 24?", "Try 4 × 3 = 12, then × 2 = 24.", "Write the 3 lengths."], "Frame: “4 × 3 × 2 = 24.”",
-          "Build 24 cubes into a cuboid.", "Writing 3 numbers that add to 24. Response: “Volume is length × width × height.”",
+          "Build 24 cubes into a rectangular prism.", "Writing 3 numbers that add to 24. Response: “Volume is length × width × height.”",
           tell="“Multiply the 3 lengths. Check you get 24.”", reveals="Works back from a volume.", tools=[{"k": "volume", "l": 4, "w": 3, "h": 2}]),
     ],
     "exit": [

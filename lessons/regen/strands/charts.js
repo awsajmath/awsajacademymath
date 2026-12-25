@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, charts (Statistics and Data): problems that READ a bar chart, a block diagram, a
+/* Elementary Math: Regenerate engine, charts (Statistics and Data): problems that READ a bar chart, a block diagram, a
  * pictogram or tally marks / a tally chart.
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
@@ -985,7 +985,7 @@
   }
   var D = {
     chart_bar: def('chart_bar', 'Read a bar chart', ['G1', 'G2', 'G3', 'G4', 'G5']),
-    chart_pict: def('chart_pict', 'Read a pictogram', ['G1', 'G2', 'G3']),
+    chart_pict: def('chart_pict', 'Read a picture graph', ['G1', 'G2', 'G3']),
     chart_tally: def('chart_tally', 'Count tally marks; read a tally chart', ['G1', 'G2', 'G3'])
   };
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });

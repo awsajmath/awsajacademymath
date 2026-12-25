@@ -96,9 +96,9 @@ def seq(terms, steps=None, fs=40, bw=None, bh=74, gap=64, step_fs=24):
 
 
 def dline(lo, hi, step, marks=(), jumps=(), labels="ends", fs=24, Wd=620, blank=(), dp=1):
-    """a decimal number line lo..hi with ticks every `step`; labels 'ends', 'all' or a list of values;
+    """a decimal number line lo..hi with tick marks every `step`; labels 'ends', 'all' or a list of values;
     marks: values with an orange dot; jumps: [(a, b, label)] red arcs above (label None = write-in box);
-    blank: values with a write-in box under the tick."""
+    blank: values with a write-in box under the check mark."""
     n = round((hi - lo) / step)
     x0, x1 = 30, Wd - 30
     X = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
@@ -529,8 +529,8 @@ def n_mix(a, b, you=True, tools=None, **kw):
     A = fs_(a)
     if r["kind"] == "whole":
         Bt = str(b)
-        pt = f"Partition {A} into {w1} and {n1}/{d1}. Add the wholes: {w1} + {b} = {r['W']}. The fraction stays {n1}/{d1}. Answer {mtxt(r['W'], n1, d1)}."
-        st = [f"Partition: {A} = {w1} + {n1}/{d1}.", f"Add the wholes: {w1} + {b} = {r['W']}.", f"Keep {n1}/{d1}: write {mtxt(r['W'], n1, d1)}."]
+        pt = f"Break apart {A} into {w1} and {n1}/{d1}. Add the wholes: {w1} + {b} = {r['W']}. The fraction stays {n1}/{d1}. Answer {mtxt(r['W'], n1, d1)}."
+        st = [f"Break apart: {A} = {w1} + {n1}/{d1}.", f"Add the wholes: {w1} + {b} = {r['W']}.", f"Keep {n1}/{d1}: write {mtxt(r['W'], n1, d1)}."]
         ell = f"Frame: “The whole is ___. The fraction is ___.” Point to {w1}, then to {n1}/{d1}."
         tier2 = f"Bars: {w1} full bars and {n1}/{d1}; add {b} more full bars, then count the full bars."
         watch = f"Adding {b} to the numerator ({w1} {n1 + b}/{d1}). Response: “{b} is wholes. Add it to the wholes.”"
@@ -547,7 +547,7 @@ def n_mix(a, b, you=True, tools=None, **kw):
             conv_t.append(f"{bn}/{bd} = {r['y']}/{D}")
         ct = (" Make the denominators the same: " + ", ".join(conv_t) + ".") if conv_t else ""
         if mixed2:
-            pt = (f"Partition both. Wholes: {w1} + {b[1]} = {r['W0']}.{ct} Parts: {r['x']}/{D} + {r['y']}/{D} = {r['s']}/{D}. "
+            pt = (f"Break apart both. Wholes: {w1} + {b[1]} = {r['W0']}.{ct} Parts: {r['x']}/{D} + {r['y']}/{D} = {r['s']}/{D}. "
                   f"Recombine: {mtxt(r['W0'], r['s'], D)}.")
             st = [f"Add the wholes: {w1} + {b[1]} = {r['W0']}."]
         else:
@@ -782,7 +782,7 @@ def coord(x, y, label, xmax=6, ymax=5, cell=34):
 
 def fl(d, hi=1, w=210, fs=34, k=None, box=True, lab=(), name=None, mixed=False, given=None):
     """a fraction number line 0..hi in steps of 1/d: whole numbers labeled, fraction labels at the steps in lab,
-    tick k marked (orange dot and arrow) with a write-in fraction under it (box=True), or a given label (given=(n, d)).
+    check k marked (orange dot and arrow) with a write-in fraction under it (box=True), or a given label (given=(n, d)).
     name: a letter on the left (A, B) for a pair of lines. mixed=True writes labels past 1 as mixed numbers."""
     n = d * hi
     x0 = 30 + (40 if name else 0)

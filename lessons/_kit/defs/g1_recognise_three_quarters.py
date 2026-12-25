@@ -236,7 +236,7 @@ SUPPORT = {
              S(["Make a row of 3 red cubes and 1 blue cube.", "Count all: 4. Count red: 3.", "3 of the 4 cubes are red."], ["Draw 4 squares.", "Color 3 red.", "Write 3 of 4."],
                "“The 4 cubes are the whole. 3 of them is three quarters.”", [{"k": "objects", "items": [{"kind": "cube", "n": 3, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}]}, FB(3)])],
     "youdo": [S34("rectangle"), S34("square"), S34("rectangle", 4),
-              S(["Make each shape from paper.", "Check: 4 equal parts? 3 colored?", "Keep the ones with both."], ["Write the parts and shaded parts under each shape.", "Tick 4 equal parts and 3 shaded."],
+              S(["Make each shape from paper.", "Check: 4 equal parts? 3 colored?", "Keep the ones with both."], ["Write the parts and shaded parts under each shape.", "Check 4 equal parts and 3 shaded."],
                 "“Three quarters needs 4 EQUAL parts and 3 shaded.”", [FB(3), FC(3), FB(2)]),
               S34("triangle"), S34("rectangle"),
               S(["Fold a strip into 4. Color 3 parts.", "Count the white part: 1.", "Put a finger on it: one quarter."], ["Draw the bar.", "Shade 3. Write 1 on the white part."],

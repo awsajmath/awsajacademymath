@@ -328,7 +328,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count.", steps=["Touch each one once.", "Say one number for each.", "Write the last number: 8."],
         point="The last number we say tells how many: 8.", ell="Frame: “There are 8.”", tier2="Put a counter on each one as you count.",
         watch="Counting one twice. Response: “Touch each one once.”", tools=[{"k": "tenframe", "count": 8}],
-        support=S(["Put 8 counters in a line.", "Move each one as you count: 1 to 8."], ["Draw 8 dots.", "Tick each dot as you count."],
+        support=S(["Put 8 counters in a line.", "Move each one as you count: 1 to 8."], ["Draw 8 dots.", "Check off each dot as you count."],
                   "“The last number tells how many: 8.”", [{"k": "tenframe", "count": 8}, CT(8)])),
     _gd(intro="In this box we find the longer line.", steps=["Look at the left ends: they line up.", "Look at the right ends.", "Circle the one that goes further."],
         point="When the ends line up, the longer line goes further at the other end.", ell="Frame: “The top line is longer.”",

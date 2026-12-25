@@ -1,4 +1,4 @@
-/* Awsaj Math: a lesson's small data files served as one file per lesson (Tim, 13 Dec: the site must stay under Cloudflare's
+/* Elementary Math: a lesson's small data files served as one file per lesson (Tim, 13 Dec: the site must stay under Cloudflare's
    19,000-file limit, so the weekly quizzes fit).
 
    The builders still write one small file per lesson, and those files stay on GitHub:

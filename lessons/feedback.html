@@ -211,7 +211,7 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
   // export the notes that match the filters: text for Claude, JSON, CSV
   const shown = () => { const f = F(); return (state === 'ok' ? rows : []).concat(localRows).filter(r => match(r, f)); };
   function digest(list) {
-    const out = ['# Awsaj lesson feedback (' + list.length + ' notes, exported ' + new Date().toISOString().slice(0, 16).replace('T', ' ') + ')', ''];
+    const out = ['# our lesson feedback (' + list.length + ' notes, exported ' + new Date().toISOString().slice(0, 16).replace('T', ' ') + ')', ''];
     const by = new Map(); list.forEach(r => { const k = (r.grade ? r.grade + ' · ' : '') + (r.title || r.lesson || 'site'); if (!by.has(k)) by.set(k, []); by.get(k).push(r); });
     [...by.keys()].sort().forEach(k => {
       out.push('## ' + k + (by.get(k)[0].lesson ? ' (' + by.get(k)[0].lesson + ')' : ''));

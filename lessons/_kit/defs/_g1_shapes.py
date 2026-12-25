@@ -1,6 +1,6 @@
 """Shared drawings for the G1 shape lessons (WRM Y2 Autumn Block 3, Steps 3 to 8).
 Big flat 2D shapes (with vertex rings, symmetry lines, dots), squared and dotty drawing grids, sorting hoops,
-and clean 3D solids (cube, cuboid, pyramids, prism drawn from real 3D points with the visible faces shaded;
+and clean 3D solids (cube, rectangular prism, pyramids, prism drawn from real 3D points with the visible faces shaded;
 cylinder, cone and sphere drawn by hand). No gradients or ids, so a picture can appear many times on one page."""
 import math
 import svg
@@ -296,7 +296,7 @@ VIEW = dict(cube=(-32, 22), cuboid=(-28, 22), tall=(-32, 18), pyramid=(-22, 16),
 
 
 def solid(kind, size=150, color="blue", nums=False, hidden=True, write=False, yaw=None, pitch=None, pad=14):
-    """a clean 3D solid. kind: cube, cuboid, tall (upright cuboid), pyramid (square based), tetra (triangular based),
+    """a clean 3D solid. kind: cube, rectangular prism, tall (upright rectangular prism), pyramid (square based), tetra (triangular based),
     prism (triangular), cylinder, cone, sphere. Visible faces shaded by the light; hidden edges dashed.
     nums=True numbers the faces you can see."""
     base = SOLID_COL.get(color, color)
@@ -423,11 +423,11 @@ def solids(kinds, size=110, colors=None, letters=True, box=None, gap=36, write=N
 
 
 def net_cube(cell=56, color="blue", nums=True, kind="cube"):
-    """the net of a cube (cross) or a cuboid (long rectangles), faces numbered 1 to 6."""
+    """the net of a cube (cross) or a rectangular prism (long rectangles), faces numbered 1 to 6."""
     base = SOLID_COL.get(color, color)
     if kind == "cube":
         R = [(1, 0, 1, 1), (0, 1, 1, 1), (1, 1, 1, 1), (2, 1, 1, 1), (3, 1, 1, 1), (1, 2, 1, 1)]
-    else:   # cuboid: 4 long faces in a column-like strip + 2 small ends
+    else:   # rectangular prism: 4 long faces in a column-like strip + 2 small ends
         R = [(0.6, 0, 1.6, 0.8), (0, 0.8, 0.6, 1.0), (0.6, 0.8, 1.6, 1.0), (2.2, 0.8, 0.6, 1.0), (0.6, 1.8, 1.6, 0.8), (0.6, 2.6, 1.6, 1.0)]
     m = 6
     body = ""

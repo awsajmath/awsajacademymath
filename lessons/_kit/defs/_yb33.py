@@ -53,7 +53,7 @@ def parts(t):
 
 # ---------------------------------------------------------------- the arithmetic
 def calc(a, b, op="−"):
-    """a op b for whole / fraction / mixed a and b, by the partition method in the common denominator.
+    """a op b for whole / fraction / mixed a and b, by the way to break apart method in the common denominator.
     -> dict(D, x, y, w1, w2, brk (a whole was broken), cross (the parts passed 1), W, n (the answer W n/D),
     f1, f2 (the multipliers))."""
     w1, n1, d1 = parts(a)
@@ -329,7 +329,7 @@ def n_sub(a, b, you=True, **kw):
     if isinstance(b, int):
         pt = (f"{A} is {w1} wholes and {n1}/{d1}. We take away {b} whole{'s' if b > 1 else ''}, so only the wholes change: "
               f"{w1} − {b} = {w1 - b}. The {n1}/{d1} stays. {A} − {b} = {res}.")
-        st = [f"Partition: {A} = {w1} + {n1}/{d1}.", f"Take the wholes: {w1} − {b} = {w1 - b}.", f"Keep {n1}/{d1}. Write {res}."]
+        st = [f"Break apart: {A} = {w1} + {n1}/{d1}.", f"Take the wholes: {w1} − {b} = {w1 - b}.", f"Keep {n1}/{d1}. Write {res}."]
         ell = "Frame: “I subtract the wholes. The fraction stays the same.” Point to the whole, then to the fraction."
         t2 = f"Bars: cross out {b} whole bar{'s' if b > 1 else ''}. Count what is left: {res}."
         wa = f"Taking {b} from the numerator ({w1} {n1 - b}/{d1}). Response: “{b} is wholes. Take it from the wholes.”"
@@ -351,7 +351,7 @@ def n_sub(a, b, you=True, **kw):
         wa = (f"Taking the smaller fraction from the bigger one ({mt(w1, r['y'] - r['x'], D)}). Response: “Can you take {r['y']} from {r['x']}? "
               f"No. Break a whole first.”")
     elif not r["brk"]:
-        pt = (f"Partition both. Wholes: {w1} − {w2} = {w1 - w2}. {ctext}Parts: {r['x']}/{D} − {r['y']}/{D} = {r['n']}/{D}. "
+        pt = (f"Break apart both. Wholes: {w1} − {w2} = {w1 - w2}. {ctext}Parts: {r['x']}/{D} − {r['y']}/{D} = {r['n']}/{D}. "
               f"Put them back together: {res}.")
         st = [f"Wholes: {w1} − {w2} = {w1 - w2}."] + ([f"Change: {', '.join(conv)}."] if conv else []) + \
              [f"Parts: {r['x']} − {r['y']} = {r['n']}. Keep {D}.", f"Write {res}."]

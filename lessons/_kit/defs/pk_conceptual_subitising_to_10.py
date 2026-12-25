@@ -59,7 +59,7 @@ L = dict(
                    "'I see 6 and 3. There are 9 in all.' Count to check."),
         dict(prompt="Find the small groups. Explain what you see.", svg=dotgroups([5, 2], r=24, step=52, gap=110),
              a="“I see 5 and 2. There are 7 in all.”",
-             notes="Flash the dots. Some children may see 5 as a dice pattern. ASK: 'Did anyone see it a different way?' "
+             notes="Flash the dots. Some children may see 5 as a die pattern. ASK: 'Did anyone see it a different way?' "
                    "Accept '5 and 2' or '4 and 3': the whole is 7 both ways."),
         dict(prompt="Find the small groups. Explain what you see.", svg=dotgroups([9, 1], r=22, step=48, gap=110),
              a="“I see 9 and 1. There are 10 in all.”",
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Dot pictures with two clear groups, flashed for a few seconds; a ten frame with two colors.</p>
 <h4>Avoid</h4><p>Counting every dot from 1 as the first strategy. The + and = signs.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Two picture boxes, easy then harder. Read each one aloud; children point, then circle. Rotate: shapes, length.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Say how many dots on a dice face without counting (4).</li><li>How many red dots? (a part)</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Say how many dots on a die face without counting (4).</li><li>How many red dots? (a part)</li></ul>
 <div class="dnm"><b>Gate:</b> if a child must count 3 or 4 dots one by one, practice dice and finger patterns to 5 before this lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = a small group</li><li><b>whole</b> = all of them together</li><li><b>in all</b> = the whole: all counted</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“What is the whole? What are the parts?”</li></ul>
@@ -195,7 +195,7 @@ for p, g in zip(L["youdo"], [
         tools=[PW(10, 5, 5), TF(10)],
         point="★★★ Make 10 from two parts: any 2 groups that are 10 in all.", ell="Frame: “I see ___ and ___. There are 10 in all.”", tier2="Use 10 counters in two colors first.",
         tell="“Leave a gap between your 2 groups.”", watch="Drawing 10 in one group. Response: “That is the whole. Make 2 groups for 2 parts.”",
-        reveals="Can partition 10 into two parts. Skip if overloaded."),
+        reveals="Can break apart 10 into two parts. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Say the parts and the whole.",
@@ -394,7 +394,7 @@ add_problem(L, "youdo", dict(stars=1, prompt="Count all the dots. Circle the num
             dict(intro="Two groups of dots. How many in all?", steps=["See the parts: 4 and 5.", "Put them together: 9.", "Circle 9."],
                  tools=[PW(9, 4, 5), TF(4, 5)], point="★ See the small groups 4 and 5, then put them together: 9 in all.", ell="Frame: “I see 4 and 5. There are 9 in all.”",
                  tier2="Copy the dots with counters.", tell="“Find the small groups first.”", watch="Circling 8. Response: “Count all the dots to check: 9.”",
-                 stuck="Reteach the prerequisite: see 4 and 5 without counting. Flash a dice of 4 and a dice of 5. Say each one."),
+                 stuck="Reteach the prerequisite: see 4 and 5 without counting. Flash a die of 4 and a die of 5. Say each one."),
             _see(4, 5), best=_SB(9, 4), tools=_SS(9, 4),
             nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many dots.', choices=[8, 9, 10], answer=9,
                           correct_when='Points to or taps 9: 9 (4 and 5)', tool={'k': 'dotcards', 'n': 9, 'layout': 'frame', 'parts': [4, 5], 'flash': 3}), at=2)
@@ -402,7 +402,7 @@ finish(L)                       # flatten the new pictures like the rest
 _S5 = "Reteach the prerequisite: see small groups to 5 without counting. Flash dice faces 1 to 5. Say each one."
 _P2 = "Reteach the prerequisite: put 2 groups together. Make 4 and 2 with counters. Push them together and count: 6."
 fill_teacher(L, {
-    "prereq": [(None, "Reteach the prerequisite: see 1 to 5 on a dice. Flash dice faces and say each one."), (None, None)],
+    "prereq": [(None, "Reteach the prerequisite: see 1 to 5 on a die. Flash dice faces and say each one."), (None, None)],
     "ido": [(None, _S5), (None, "Reteach the prerequisite: 4 and 4 make 8. Show 4 fingers on each hand.")],
     "wedo": [(None, None), (None, _P2), (None, _S5), (None, "Reteach the prerequisite: 9 and 1 more is 10. Fill a ten frame with 9 counters, add 1."),
              (None, "Reteach the prerequisite: a full row of a ten frame is 5. Fill the top row and count: 5.")],

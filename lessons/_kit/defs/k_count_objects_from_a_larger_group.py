@@ -257,7 +257,7 @@ _support(L, {
                [CT(7), {"k": "numbertrack", "from": 1, "to": 7, "marker": 5}]),
              ALL(6, "bears", OB("teddy", 6))],
     "youdo": [OUT(4, 7, "balls", OB("ball", 7)), ONLY(5, "red", "yellow", 8, CUBES(5, 3)), ALL(7, "apples", OB("apple", 7)),
-              S(["Fill a ten frame: 6 red and 3 yellow counters.", "Lift off only the yellow ones: 1, 2, 3."], ["Put a tick on each yellow counter.", "Count the ticks: 3."],
+              S(["Fill a ten frame: 6 red and 3 yellow counters.", "Lift off only the yellow ones: 1, 2, 3."], ["Put a tick mark on each yellow counter.", "Count the tick marks: 3."],
                 "“Only yellow. Skip the red.”", [{"k": "dotcards", "n": 9, "parts": [6, 3], "layout": "frame"}]),
               OUT(6, 9, "cars", OB("car", 9)), OUT(2, 6, "frogs", CT(6), left=True),
               S(["Put 7 cubes on the table.", "Count out 4: 1, 2, 3, 4. Stop.", "Noor takes 7: too many."], ["Draw a ring around 4 cubes.", "Cross out the 3 Noor did not need."],

@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "say": "Tick each answer you got right.",
+   "say": "Check off each answer you got right.",
    "ask": "How many more does Dana have?",
    "look_for": {
     "right": "5: 5,105 · 6: 15 · 7: 280",

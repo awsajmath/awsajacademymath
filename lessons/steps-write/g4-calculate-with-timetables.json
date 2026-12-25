@@ -86,14 +86,14 @@
   "keep": [{"k": "open", "stops": ["10:45", "11:00", "11:10"], "at": [0.0, 60.0, 100.0]}, {"k": "open", "stops": ["10:45", "11:00", "11:10"], "at": [0.0, 60.0, 100.0], "jumps": [[0, 1, "15 min"]]}, {"k": "open", "stops": ["10:45", "11:00", "11:10"], "at": [0.0, 60.0, 100.0], "jumps": [[0, 1, "15 min"], [1, 2, "10 min"]]}, {"k": "open", "stops": ["10:45", "11:00", "11:10"], "at": [0.0, 60.0, 100.0], "jumps": [[0, 1, "15 min"], [1, 2, "10 min"], [0, 2, "?", "b"]]}, {"k": "open", "stops": ["10:45", "11:00", "11:10"], "at": [0.0, 60.0, 100.0], "jumps": [[0, 1, "15 min"], [1, 2, "10 min"], [0, 2, "25 min", "b"]]}]
  },
  "exit-0": {
-  "goal": "We find: how long the journey is.",
+  "goal": "We find: how long the trip is.",
   "steps": [
    "Start at 10:48. Jump to the o’clock first.",
    "Jump to 11:00: 12 minutes.",
    "Jump to 12:00: 1 hour.",
    "Jump to 12:05: 5 minutes.",
    "Add the minutes: 12 + 5 = 17. Then add 1 hour.",
-   "So the journey is 1 h 17 min."
+   "So the trip is 1 h 17 min."
   ],
   "why": "The jumps 12 minutes + 1 hour + 5 minutes make 1 h 17 min.",
   "say": [
@@ -101,7 +101,7 @@
    "Jump to the o’clock first.",
    "It is 1 h 17 min."
   ],
-  "answer": "The journey is 1 h 17 min.",
+  "answer": "The trip is 1 h 17 min.",
   "note": "Exit answer key is empty; 1 h 17 min is from the guide.",
   "keep": [{"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [], "at": [0, 3, 9, 10.5]}, {"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"]], "at": [0, 3, 9, 10.5]}, {"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"]], "at": [0, 3, 9, 10.5]}, {"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"], [2, 3, "5 min"]], "at": [0, 3, 9, 10.5]}, [{"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"], [2, 3, "5 min"]], "at": [0, 3, 9, 10.5]}, {"k": "eq", "rows": ["12 + 5 = 17 min", "1 h + 17 min = ?"], "size": 30}], [{"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"], [2, 3, "5 min"]], "at": [0, 3, 9, 10.5]}, {"k": "eq", "rows": ["1 h 17 min"]}]]
  },
@@ -249,7 +249,7 @@
  "youdo-4": {
   "goal": "We find: the train that does not stop at the Airport.",
   "steps": [
-   "Find the Airport row in the timetable.",
+   "Find the Airport row in the schedule.",
    "Train 1 stops at 10:02. Train 2 stops at 10:32.",
    "One box in the row is gray. It has no time.",
    "So Train 3 does not stop at the Airport. Circle c)."
@@ -262,9 +262,9 @@
   ],
   "answer": "c) Train 3 does not stop at the Airport.",
   "pic": {
-   "fp": "17h16pi",
+   "fp": "q8x6jk",
    "make": [
-    ["Put the metro timetable on the table. Each column is 1 train.", {"k": "tab", "head": ["", "Train 1", "Train 2", "Train 3"], "rows": [["Al Wakra", "09:50", "10:20", "10:50"], ["Airport", "10:02", "10:32", ""], ["Museum", "10:18", "10:48", "11:16"], ["Stadium", "10:35", "11:05", "11:33"]], "first": true}],
+    ["Put the metro schedule on the table. Each column is 1 train.", {"k": "tab", "head": ["", "Train 1", "Train 2", "Train 3"], "rows": [["Al Wakra", "09:50", "10:20", "10:50"], ["Airport", "10:02", "10:32", ""], ["Museum", "10:18", "10:48", "11:16"], ["Stadium", "10:35", "11:05", "11:33"]], "first": true}],
     ["Find the Airport. Put your ruler under its row.", {"+": 1, "hr": [1]}],
     ["Touch each box in the row. A time means the train stops. A gray or empty box means no stop.", {"+": 1, "ring": [[1, 1], [1, 2], [1, 3]]}]
    ],
@@ -383,7 +383,7 @@
    "The box for Bus C has no time.",
    "So Bus C does not stop there. Circle this card."
   ],
-  "why": "No time in the timetable means the bus does not stop at that place.",
+  "why": "No time in the schedule means the bus does not stop at that place.",
   "say": [
    "The box is gray.",
    "There is no time.",
@@ -391,7 +391,7 @@
   ],
   "answer": "Bus C does not stop at the Souq.",
   "pic": {
-   "fp": "106b3vg",
+   "fp": "7e1f0m",
    "make": [
     ["Find Souq at the side of the table. Put a green paper strip under this row.", {"k": "own", "marks": [["fill", -4, 177, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
     ["Move your finger along the row. Read each time out loud.", {"k": "own", "marks": [["fill", -4, 177, 596, 9, "g"], ["arrow", 130, 171, 440, 171, "r"]], "crop": [-8, -2, 605, 308]}],
@@ -421,7 +421,7 @@
   ],
   "answer": "Bus B gets to the Park at 08:37.",
   "pic": {
-   "fp": "1wnkvaz",
+   "fp": "1a54408",
    "make": [
     ["Find Park at the side of the table. Put a green paper strip under this row.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
     ["Put your finger on Park. Move it to the right.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"], ["arrow", 150, 229, 299, 229, "r"]], "crop": [-8, -2, 605, 308]}],
@@ -453,7 +453,7 @@
   "pic": {
    "fp": "1x6ysdg",
    "make": [
-    ["Use the bus timetable. Put a green paper strip under the School row.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
+    ["Use the bus schedule. Put a green paper strip under the School row.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
     ["Laila comes at 08:00. Bus A left at 07:45. Cover the Bus A column.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"], ["fill", 189, 4, 132, 290, "w"]], "crop": [-8, -2, 605, 308]}],
     ["Look at the School row again. Find the first time after 08:00.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"], ["fill", 189, 4, 132, 290, "w"], ["arrow", 150, 113, 440, 113, "r"]], "crop": [-8, -2, 605, 308]}],
     ["Stay in the column of that bus. Move your finger down to the Library row.", {"k": "own", "marks": [["fill", 189, 4, 132, 290, "w"], ["ring", 7, 241, 180, 48]], "crop": [-8, -2, 605, 308]}]
@@ -483,7 +483,7 @@
   ],
   "answer": "The duration is 45 minutes.",
   "pic": {
-   "fp": "2btuhw",
+   "fp": "amu9nb",
    "make": [
     ["Train 1 leaves Al Wakra at 09:50. Set a clock to 09:50.", {"k": "gk", "p": [["row", ["clk", 9, 50, {"r": 80, "lab": "09:50"}]]]}],
     ["Turn to the next hour, 10:00. Count the minutes: 10 min.", {"k": "gk", "p": [["row", ["clk", 9, 50, {"r": 80, "lab": "09:50"}], ["clk", 10, 0, {"r": 80, "a": [50, 60], "lab": "10:00"}]]]}],
@@ -514,7 +514,7 @@
   ],
   "answer": "Train 2 gets to the Museum at 10:48.",
   "pic": {
-   "fp": "1kekhz0",
+   "fp": "42vac2",
    "make": [
     ["Find Museum at the side of the table. Put a green paper strip under this row.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
     ["Put your finger on Museum. Move it to the right.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"], ["arrow", 150, 229, 299, 229, "r"]], "crop": [-8, -2, 605, 308]}],
@@ -545,9 +545,9 @@
   ],
   "answer": "Train 2 is the latest train. It takes 45 minutes, from 10:20 to 11:05.",
   "pic": {
-   "fp": "g97khl",
+   "fp": "26icfa",
    "make": [
-    ["Use the metro timetable. Put a green paper strip under the Stadium row.", {"k": "own", "marks": [["fill", -4, 293, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
+    ["Use the metro schedule. Put a green paper strip under the Stadium row.", {"k": "own", "marks": [["fill", -4, 293, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
     ["Sara must be there by 11:10. Train 3 comes at 11:33. This is too late. Cover it.", {"k": "own", "marks": [["fill", -4, 293, 596, 9, "g"], ["fill", 453, 4, 132, 290, "w"]], "crop": [-8, -2, 605, 308]}],
     ["Look at the trains that are left. Find the latest time in the Stadium row.", {"k": "own", "marks": [["fill", -4, 293, 596, 9, "g"], ["fill", 453, 4, 132, 290, "w"], ["arrow", 150, 283, 440, 283, "r"]], "crop": [-8, -2, 605, 308]}],
     ["Move your finger up to Al Wakra. Read when that train leaves. Write 2 times on cards.", [{"k": "own", "marks": [["fill", 453, 4, 132, 290, "w"], ["ring", 7, 67, 180, 48], ["ring", 7, 241, 180, 48]], "crop": [-8, -2, 605, 308]}, {"k": "cards", "items": [["?", "leaves"], ["?", "gets there"]]}]]
@@ -594,7 +594,7 @@
    "Read down to the Library."
   ],
   "answer": "The next bus is Bus C. It gets to the Library at 09:20.",
-  "pic": {"fp": "zhof3a", "make": [["Use the bus timetable. Put a green paper strip under the School row.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}], ["Yousef comes at 08:20. Bus A and Bus B have left. Cover the 2 columns.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"], ["fill", 189, 4, 264, 290, "w"]], "crop": [-8, -2, 605, 308]}], ["Look at the School row again. Find the first time after 08:20.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"], ["fill", 189, 4, 264, 290, "w"], ["arrow", 150, 113, 572, 113, "r"]], "crop": [-8, -2, 605, 308]}], ["Stay in the column of that bus. Move your finger down to the Library row.", {"k": "own", "marks": [["fill", 189, 4, 264, 290, "w"], ["ring", 7, 241, 180, 48]], "crop": [-8, -2, 605, 308]}]], "see": [["Read it two times. Teacher reads, class says it back. Yousef is at School. It is 08:20.", {"k": "own", "marks": [["ring", 7, 67, 180, 48]], "crop": [-8, -2, 605, 308]}], ["Look at the School row. These are the times the buses leave.", {"k": "own", "marks": [["path", "M7,66 H582 V116 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}], ["Draw a time line. Put Yousef at 08:20. Put the buses A, B and C on it.", [{"k": "own", "h": 130, "marks": [["ring", 199, 69, 112, 44], ["ring", 331, 69, 112, 44], ["ring", 463, 69, 112, 44]], "crop": [-8, -2, 605, 122]}, {"k": "line", "lo": 460, "hi": 525, "step": 5, "fmt": "t", "lab": [465, 490, 500, 520], "pts": [[465, "A", "o"], [500, "Yousef", "r"], [490, "B", "o"], [520, "C", "o"]]}]], ["The next bus is the first one after Yousef. Find it on the line.", [{"k": "own", "h": 130, "marks": [["path", "M7,66 H582 V116 H7 Z", "g"]], "crop": [-8, -2, 605, 122]}, {"k": "line", "lo": 460, "hi": 525, "step": 5, "fmt": "t", "lab": [465, 490, 500, 520], "pts": [[465, "A", "n"], [500, "Yousef", "r"], [490, "B", "n"], [520, "C", "o"]], "shade": [[500, 525, "y"]]}]], ["So write the next bus. Go down its column to the Library. Write the time.", {"k": "own", "marks": [["path", "M7,66 H582 V116 H7 Z", "g"], ["path", "M7,240 H582 V290 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}]]},
+  "pic": {"fp": "zhof3a", "make": [["Use the bus schedule. Put a green paper strip under the School row.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}], ["Yousef comes at 08:20. Bus A and Bus B have left. Cover the 2 columns.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"], ["fill", 189, 4, 264, 290, "w"]], "crop": [-8, -2, 605, 308]}], ["Look at the School row again. Find the first time after 08:20.", {"k": "own", "marks": [["fill", -4, 119, 596, 9, "g"], ["fill", 189, 4, 264, 290, "w"], ["arrow", 150, 113, 572, 113, "r"]], "crop": [-8, -2, 605, 308]}], ["Stay in the column of that bus. Move your finger down to the Library row.", {"k": "own", "marks": [["fill", 189, 4, 264, 290, "w"], ["ring", 7, 241, 180, 48]], "crop": [-8, -2, 605, 308]}]], "see": [["Read it two times. Teacher reads, class says it back. Yousef is at School. It is 08:20.", {"k": "own", "marks": [["ring", 7, 67, 180, 48]], "crop": [-8, -2, 605, 308]}], ["Look at the School row. These are the times the buses leave.", {"k": "own", "marks": [["path", "M7,66 H582 V116 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}], ["Draw a time line. Put Yousef at 08:20. Put the buses A, B and C on it.", [{"k": "own", "h": 130, "marks": [["ring", 199, 69, 112, 44], ["ring", 331, 69, 112, 44], ["ring", 463, 69, 112, 44]], "crop": [-8, -2, 605, 122]}, {"k": "line", "lo": 460, "hi": 525, "step": 5, "fmt": "t", "lab": [465, 490, 500, 520], "pts": [[465, "A", "o"], [500, "Yousef", "r"], [490, "B", "o"], [520, "C", "o"]]}]], ["The next bus is the first one after Yousef. Find it on the line.", [{"k": "own", "h": 130, "marks": [["path", "M7,66 H582 V116 H7 Z", "g"]], "crop": [-8, -2, 605, 122]}, {"k": "line", "lo": 460, "hi": 525, "step": 5, "fmt": "t", "lab": [465, 490, 500, 520], "pts": [[465, "A", "n"], [500, "Yousef", "r"], [490, "B", "n"], [520, "C", "o"]], "shade": [[500, 525, "y"]]}]], ["So write the next bus. Go down its column to the Library. Write the time.", {"k": "own", "marks": [["path", "M7,66 H582 V116 H7 Z", "g"], ["path", "M7,240 H582 V290 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}]]},
   "ask": "Yousef is at School at 08:20. Find the next bus. Find when it gets to the Library. // Next bus: [C]. It gets to the Library at [09:20]."
  },
  "youdo-9": {

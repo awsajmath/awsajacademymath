@@ -152,7 +152,7 @@ attach(L, {
         N("In this problem we change 4 weeks to days.", "4 rows of 7: 4 × 7 = 28 days.", ["4 weeks.", "4 × 7.", "Write 28."],
           "Frame: “7 × 4 = 28 days in 4 weeks.”", "Count in 7s.", "Writing 11. Response: “4 groups of 7.”", tell="“Count in 7s.”", tools=[CV([4])]),
         N("In this problem we circle all that fit.", "April and June have 30 days; May and July have 31.", ["Find each month on the chart.", "Read the days.", "Circle the 30s."],
-          "Frame: “April has 30 days.”", "Tick each month on the chart.", "Circling one only. Response: “Circle all that fit.”", tell="“There can be more than 1 answer.”"),
+          "Frame: “April has 30 days.”", "Check off each month on the chart.", "Circling one only. Response: “Circle all that fit.”", tell="“There can be more than 1 answer.”"),
         N("In this problem we read a calendar.", "15 is in the Tue column, so June 15 is a Tuesday.", ["Find 15.", "Go up to the day name.", "Write Tuesday."],
           "Frame: “June 15 is a Tuesday.”", "Slide a finger up from 15.", "Writing Monday. Response: “Go straight up.”", tell="“Go straight up to the day.”", tools=[{"k": "calendar", "month": "June", "start": "Tuesday", "days": 30, "highlight": [15]}]),
         N("In this problem we use leap years.", "In a leap year February has 1 extra day: 28 + 1 = 29.", ["February has 28 days.", "Leap year: 1 more.", "Circle 29."],

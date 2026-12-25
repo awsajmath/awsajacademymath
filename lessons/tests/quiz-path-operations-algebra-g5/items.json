@@ -731,8 +731,8 @@
        "ccss": [
         "1.OA.D.8"
        ],
-       "prompt": "Find the input. Work backwards.",
-       "form_prompt": "Find the input. Work backwards. The input is ___",
+       "prompt": "Find the input. Work backward.",
+       "form_prompt": "Find the input. Work backward. The input is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -743,8 +743,8 @@
        "paper_answer": "11 + 3 = 14",
        "answer_full": "11 + 3 = 14",
        "points": 1,
-       "help": "Find the input. Work backwards. What is the input?",
-       "read_aloud": "Find the input. Work backwards. What is the input?",
+       "help": "Find the input. Work backward. What is the input?",
+       "read_aloud": "Find the input. Work backward. What is the input?",
        "model_boxes": false,
        "answer_line": "The input is ___",
        "scoring": "auto",

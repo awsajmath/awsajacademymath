@@ -206,7 +206,7 @@
   "keep": [-1, -1, -1]
  },
  "youdo-4": {
-  "goal": "We decide: which parcel is heavier?",
+  "goal": "We decide: which package is heavier?",
   "steps": [
    "Read the scale for A: 300 g.",
    "Read the scale for B: 700 g.",

@@ -1,7 +1,7 @@
 """Grade 5 · Place value - integers and decimals (G5 W05).
 Sources: WRM Year 6 Spring Block 3 (Decimals) Step 2 teaching slides and its Guide D teaching guide (Curriculum Hub).
 Each digit's value is set by its column: tens, ones, tenths, hundredths, thousandths. Read counters and digits in a
-Tens . Ones . Tenths . Hundredths . Thousandths chart, give the value of a digit, partition, exchange (13 hundredths =
+Tens . Ones . Tenths . Hundredths . Thousandths chart, give the value of a digit, break apart, exchange (13 hundredths =
 1 tenth and 3 hundredths), and see that a 0 at the end adds no value (2.5 = 2.50). Test formats practised: 4-option
 multiple choice, "circle all that apply", True / False, "Explain". Simplified for Grade 5 (SPED / ELL). Year build yb73."""
 from defs._yb73 import (N, attach, finish_warm, guide, gd, big, fr, frs, Wm, calc, mc, tf_rows, dchart, num_digits,
@@ -86,8 +86,8 @@ L["guide"] = guide(
     vocab=[("decimal point", "the dot between the ones and the tenths"), ("place value", "the value a digit has because of its column"),
            ("digit", "one of the symbols 0 to 9")],
     words=["“Which column is the digit in?”", "“What is it worth?”", "“Does the 0 change the value?”"],
-    routine="Find the decimal point → name the columns → say each digit's value → write or partition.",
-    route=["Counters in a T O . Tth Hth Thth chart: 23.507.", "Value of each digit in 43.027.", "Partition: 36.205 = 30 + 6 + 0.2 + 0.005.",
+    routine="Find the decimal point → name the columns → say each digit's value → write or break apart.",
+    route=["Counters in a T O . Tth Hth Thth chart: 23.507.", "Value of each digit in 43.027.", "Break apart: 36.205 = 30 + 6 + 0.2 + 0.005.",
            "Exchange: 13 hundredths = 1 tenth and 3 hundredths.", "2.5 and 2.50: same value."],
     ido_watch=["<b>Says the 2 in 43.027 is 2 tenths:</b> “Which column? Count from the decimal point.”", "<b>Writes 23507:</b> “Where is the decimal point? After the ones.”"],
     talk="Partner A points to a digit. Partner B says: “The ___ is in the ___ column. It is worth ___.” Swap.",
@@ -143,7 +143,7 @@ attach(L, {
           "Frame: “The number is ___.”", "Write each digit in a chart first.", "Writing 5.38. Response: “5 tens, not 5 ones.”", tell="“Use the chart.”", tools=[PVD("50.38")]),
         N("In this problem we find the value of the 8.", "The 8 is in the hundredths column: 0.08.", ["Find the 8.", "Hundredths.", "0.08."], "Frame: “The 8 is worth ___.”",
           "Chart mat.", "Writing 0.8. Response: “Count the columns after the decimal point.”", tell="“Count from the decimal point.”", tools=[PVD("2.381")]),
-        N("In this problem we partition.", "36.205: the 2 is 2 tenths, 0.2. 8.47: 4 tenths and 7 hundredths: 0.4 + 0.07.", ["Find the missing digits.", "Write their values."],
+        N("In this problem we break apart.", "36.205: the 2 is 2 tenths, 0.2. 8.47: 4 tenths and 7 hundredths: 0.4 + 0.07.", ["Find the missing digits.", "Write their values."],
           "Frame: “The 2 is worth ___.”", "Chart and digit cards.", "Writing 2. Response: “2 what?”", tell="“Write the value, not the digit.”", tools=[PVD("36.205")]),
         N("In this problem we choose the answer.", "In 1.256 the 6 is the 3rd digit after the decimal point: thousandths.", ["Check each number.", "Count 3 places after the point.", "Circle c)."],
           "Frame: “The 6 is in the ___ column.”", "Chart for each number.", "Circling 2.165 (6 hundredths). Response: “Count the places after the point.”",
@@ -199,7 +199,7 @@ _SUP = {
         _PV("14.062", "Count each column", "14.062"),
         _PV("50.38", "Put 5 tens, 0 ones, 3 tenths, 8 hundredths", "50.38"),
         _PV("2.381", "Find the 8: hundredths", "0.08"),
-        _PV("36.205", "Partition by columns", "30 + 6 + 0.2 + 0.005; 8.47 = 8 + 0.4 + 0.07"),
+        _PV("36.205", "Break apart by columns", "30 + 6 + 0.2 + 0.005; 8.47 = 8 + 0.4 + 0.07"),
         _S(["Make each number on a mat.", "Look in the thousandths column for a 6.", "1.256."], ["Write the 4 numbers in one chart, one under another.", "Look down the thousandths column."],
            "“Thousandths is the 3rd place after the point.”", [PVD("1.256"), PVD("2.165")]),
         _S(["Make 4.3 with counters.", "Make 4.30 and 4.300: the same counters.", "4.03 has the 3 in the hundredths: different."], ["Write each number in one chart. Compare column by column."],

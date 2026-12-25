@@ -247,7 +247,7 @@ _add26(L, {
                 ["Loop the red dots and the yellow dots on each plate.", "Both plates: 2 and 3, 5."],
                 "“I see 2 and 3 on both. Moving the dots does not change how many.”",
                 [{"k": "dotcards", "n": 5, "layout": "dice", "parts": [2, 3], "flash": 2}, {"k": "dotcards", "n": 5, "layout": "scatter", "parts": [2, 3]}]),
-             _S(["Make 5 like a dice with 1 color of counters.", "Cover the middle counter: 4 corners. Lift: 4 and 1."],
+             _S(["Make 5 like a die with 1 color of counters.", "Cover the middle counter: 4 corners. Lift: 4 and 1."],
                 ["Loop the 4 corners. Loop the middle: 1.", "4 and 1: 5."],
                 "“I see 4 and 1. There are 5 in all.” Other groups are fine: 2 and 3.",
                 [{"k": "dotcards", "n": 5, "layout": "dice", "flash": 2}, {"k": "partwhole", "whole": 5, "parts": [4, 1]}])],

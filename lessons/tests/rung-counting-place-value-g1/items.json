@@ -49,7 +49,7 @@
     },
     {
      "id": "G1_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
+     "title": "Break apart numbers to 100",
      "week": "W00",
      "codes": [
       "1.NBT.B.2"
@@ -374,7 +374,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W00",
         "problem": "You Do 7",
@@ -421,7 +421,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W00",
         "problem": "You Do 8",
@@ -809,7 +809,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W00",
         "problem": "You Do 7",
@@ -856,7 +856,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W00",
         "problem": "You Do 8",
@@ -1245,7 +1245,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-5.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W00",
         "problem": "You Do 7",
@@ -1292,7 +1292,7 @@
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-6.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
+        "title": "Break apart numbers to 100",
         "url": "/lessons/g1-partition-numbers-to-100/",
         "week": "W00",
         "problem": "You Do 8",
@@ -1514,7 +1514,7 @@
   {
    "skill": 3,
    "step": "g1-partition-numbers-to-100",
-   "title": "Partition numbers to 100",
+   "title": "Break apart numbers to 100",
    "ccss": "1.NBT.B.2",
    "role": "key skill",
    "lessons": [

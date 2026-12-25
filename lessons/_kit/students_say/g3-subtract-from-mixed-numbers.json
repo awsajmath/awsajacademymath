@@ -15,17 +15,17 @@
   "b4de86bae1": "I take a *whole*, / so the *fraction stays*. | 2 − 1 = [1]. / 2 and 2 fifths − 1 / = [1 and 2 fifths].",
   "848b5b0774": "I take a *fraction*, / so the *whole stays*. | 5 − 3 = [2]. / 1 and 5 sevenths − 3 sevenths / = [1 and 2 sevenths].",
   "885fc0703a": "4 eighths is not enough. / I *break a whole*: / 1 whole is 8 eighths. | 4 + 8 = [12] eighths. / [12] − 7 = [5] eighths. / I write [1 and 5 eighths].",
-  "4aae119870": "I *partition* 5 sixths / into 2 sixths and 3 sixths. | Jump back 2 sixths to [4]. / Then back 3 sixths / to [3 and 3 sixths].",
+  "4aae119870": "I *break apart* 5 sixths / into 2 sixths and 3 sixths. | Jump back 2 sixths to [4]. / Then back 3 sixths / to [3 and 3 sixths].",
   "a4892fbc44": "I take *wholes*, / so the *fraction stays*. | 4 − 2 = [2]. / 4 and 1 third − 2 / = [2 and 1 third].",
   "9c895704e0": "I take *all the wholes*. / Only the fraction is left. | 2 − 2 = [0] wholes. / 2 and 5 eighths − 2 / = [5 eighths].",
   "36bf3c5a61": "Whole or fraction? / I *decide first*. / Then I know what stays. | Take 2 sevenths: [3 and 3 sevenths]. / Take 5 wholes: [4 and 4 ninths].",
-  "940368c0f8": "I *partition* 7 ninths / into 2 ninths and 5 ninths. | Take 2 ninths: [2]. / Take 5 ninths: / [1 and 4 ninths].",
+  "940368c0f8": "I *break apart* 7 ninths / into 2 ninths and 5 ninths. | Take 2 ninths: [2]. / Take 5 ninths: / [1 and 4 ninths].",
   "7c202ea46c": "Take wholes: / the *fraction stays*. / Take a fraction: the *whole stays*. | Take 3: [1 and 5 sixths]. / Take 3 sixths: [4 and 2 sixths].",
   "f462b29315": "I take a *fraction*, / so the *whole stays*. | 7 − 4 = [3]. / 2 and 7 eighths − 4 eighths / = [2 and 3 eighths].",
   "7f0c506307": "3 eighths is not enough. / I *break a whole*. | 3 eighths, then 3 more. / 2 and 3 eighths − 6 eighths / = [1 and 5 eighths].",
-  "60dbebae38": "I *partition* 4 fifths: / 2 fifths and 2 fifths. | Take 2 fifths: [4]. / It is [3 and 3 fifths] m.",
+  "60dbebae38": "I *break apart* 4 fifths: / 2 fifths and 2 fifths. | Take 2 fifths: [4]. / It is [3 and 3 fifths] m.",
   "5f754209cc": "I *count up* across 3. | Up to 3: [1] sixteenth. / Then [8] sixteenths more. / The missing part is [9 sixteenths].",
-  "08497f80bc": "I *partition* 4 fifths / into 3 fifths and 1 fifth. | Take 3 fifths: [2]. / Take 1 fifth: / [1 and 4 fifths].",
-  "e860a3cce0": "I *partition* 6 sevenths / into 2 sevenths and 4 sevenths. | Jump back 2 sevenths to [3]. / Then back 4 sevenths / to [2 and 3 sevenths]."
+  "08497f80bc": "I *break apart* 4 fifths / into 3 fifths and 1 fifth. | Take 3 fifths: [2]. / Take 1 fifth: / [1 and 4 fifths].",
+  "e860a3cce0": "I *break apart* 6 sevenths / into 2 sevenths and 4 sevenths. | Jump back 2 sevenths to [3]. / Then back 4 sevenths / to [2 and 3 sevenths]."
  }
 }

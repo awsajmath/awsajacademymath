@@ -104,7 +104,7 @@ L["guide"] = guide(
     exits=["Monday → Tuesday: tomorrow on the strip.", "Friday and Saturday: the weekend."],
     show="Show the strip with Wednesday as today. “What was yesterday? What is tomorrow?” (Tuesday, Thursday.)",
     stems="“___ comes before ___.” “___ comes after ___.” “Today is ___, so yesterday was ___ and tomorrow is ___.”",
-    support="Day cards, a week strip, the class timetable, a days of the week song.",
+    support="Day cards, a week strip, the class schedule, a days of the week song.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: week, yesterday and tomorrow.",
                       point="The days always come in the same order, so if we know today we can find yesterday (one back) and tomorrow (one on).",

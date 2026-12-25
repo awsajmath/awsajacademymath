@@ -6245,5 +6245,6 @@
     ]
    ]
   }
- }
+ },
+ "exit-1": {"goal": "We find: the number with 6 tens and 7 ones.", "steps": ["6 tens is 60.", "7 ones is 7.", "So 60 + 7 = 67. The number is 67."], "why": "The tens and the ones make the number.", "say": ["6 tens is 60.", "60 and 7 is 67.", "The number is 67."], "answer": "The number is 67.", "pic": {"fp": "rhc45y", "first": true, "see": [["Show 6 tens. Count in 10s: 10, 20, 30, ...", {"k": "gk", "p": [["b10", 0, 6, 0, {}]]}], ["Put 7 ones next to the tens. What is the number?", {"k": "gk", "p": [["b10", 0, 6, 7, {}]]}]], "write": [{"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}]]}, {"k": "gk", "p": [["b10", 0, 6, 7, {}]]}, {"k": "gk", "p": [["b10", 0, 6, 7, {"lab": "67"}]]}]}}
 }

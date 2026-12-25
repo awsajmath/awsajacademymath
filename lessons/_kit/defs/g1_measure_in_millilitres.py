@@ -270,7 +270,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[59, 60, 61], answer=60, correct_when='Shows 60 (the number cards): 60 mL', tool={'k': 'jug', 'value': 60, 'max': 100, 'step': 10, 'minor': 1, 'unit': 'ml'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[24, 25, 26], answer=25, correct_when='Shows 25 (the number cards): 25 mL', tool={'k': 'jug', 'value': 25, 'max': 100, 'step': 10, 'minor': 2, 'unit': 'ml'}),
-        dict(mode='build', prompt='Use water in the jug to show 70 mL.', correct_when='Builds it: A line on the 70 mark', tool={'k': 'jug', 'value': 70, 'max': 100, 'step': 10, 'minor': 1, 'unit': 'ml'}),
+        dict(mode='build', prompt='Use water in the pitcher to show 70 mL.', correct_when='Builds it: A line on the 70 mark', tool={'k': 'jug', 'value': 70, 'max': 100, 'step': 10, 'minor': 1, 'unit': 'ml'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': '___ mL.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 15 and 15 (or holds up the cards): 15; 15 mL', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5']]}),
     ],
     "youdo": [
@@ -279,7 +279,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['5 mL', '50 mL', '15 mL'], answer='50 mL', correct_when='Points to or taps 50 mL: b) 50 mL', tool={'k': 'jug', 'value': 50, 'max': 100, 'step': 10, 'minor': 1, 'unit': 'ml'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[64, 65, 66], answer=65, correct_when='Shows 65 (the number cards): 65 mL', tool={'k': 'jug', 'value': 65, 'max': 100, 'step': 10, 'minor': 1, 'unit': 'ml'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15 mL', tool={'k': 'jug', 'value': 15, 'max': 100, 'step': 10, 'minor': 2, 'unit': 'ml'}),
-        dict(mode='build', prompt='Use water in the jug to show 40 mL.', correct_when='Builds it: A line on the 40 mark', tool={'k': 'jug', 'value': 40, 'max': 100, 'step': 10, 'minor': 1, 'unit': 'ml'}),
+        dict(mode='build', prompt='Use water in the pitcher to show 40 mL.', correct_when='Builds it: A line on the 40 mark', tool={'k': 'jug', 'value': 40, 'max': 100, 'step': 10, 'minor': 1, 'unit': 'ml'}),
         dict(mode='point', prompt='Point to the beaker with more water.', at=2, correct_when='Points to B (75 mL)', tool={'k': 'jug', 'value': 55, 'max': 100, 'step': 10, 'minor': 2, 'unit': 'ml'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Each line is worth ___.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': 'The volume is ___ mL.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 5 and 25 (or holds up the cards): 5; 25', tool={'k': 'jug', 'value': 25, 'max': 100, 'step': 10, 'minor': 2, 'unit': 'ml'}),
     ],

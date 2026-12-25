@@ -424,12 +424,12 @@
       {
        "slug": "g1-draw-pictograms-1-1",
        "id": "G1_Draw_pictograms_1_1",
-       "title": "Draw pictograms (1-1)"
+       "title": "Draw picture graphs (1-1)"
       },
       {
        "slug": "g1-interpret-pictograms-1-1",
        "id": "G1_Interpret_pictograms_1_1",
-       "title": "Interpret pictograms (1-1)"
+       "title": "Interpret picture graphs (1-1)"
       }
      ],
      "gate": {
@@ -467,8 +467,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Complete the pictogram. Use the numbers.",
-       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete the picture graph. Use the numbers.",
+       "form_prompt": "Complete the picture graph. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -479,8 +479,8 @@
        "paper_answer": "cat 2, dog 3 circles",
        "answer_full": "cat 2, dog 3 circles",
        "points": 1,
-       "help": "Complete the pictogram. Use the numbers.",
-       "read_aloud": "Complete the pictogram. Use the numbers.",
+       "help": "Complete the picture graph. Use the numbers.",
+       "read_aloud": "Complete the picture graph. Use the numbers.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -492,7 +492,7 @@
        },
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "Week 2",
@@ -540,7 +540,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "Week 2",
@@ -565,8 +565,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Complete the pictogram. Use the tally chart.",
-       "form_prompt": "Complete the pictogram. Use the tally chart. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete the picture graph. Use the tally chart.",
+       "form_prompt": "Complete the picture graph. Use the tally chart. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -577,8 +577,8 @@
        "paper_answer": "pencil 3, eraser 5, ruler 4 circles",
        "answer_full": "pencil 3, eraser 5, ruler 4 circles",
        "points": 1,
-       "help": "Complete the pictogram. Use the tally chart.",
-       "read_aloud": "Complete the pictogram. Use the tally chart.",
+       "help": "Complete the picture graph. Use the tally chart.",
+       "read_aloud": "Complete the picture graph. Use the tally chart.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -590,7 +590,7 @@
        },
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
+        "title": "Draw picture graphs (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "Week 2",
@@ -648,7 +648,7 @@
        },
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "slug": "g1-interpret-pictograms-1-1",
         "week": "Week 2",
@@ -700,7 +700,7 @@
        },
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "slug": "g1-interpret-pictograms-1-1",
         "week": "Week 2",
@@ -752,7 +752,7 @@
        },
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
+        "title": "Interpret picture graphs (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "slug": "g1-interpret-pictograms-1-1",
         "week": "Week 2",

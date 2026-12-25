@@ -677,13 +677,13 @@ def _dp(s):
 # (kind, grades, pattern on the words) ; the tier comes from story_params below
 STORY_PATTERNS = [
     ("add", "G4 G5", r"^%s eats %s of a bar\. %s eats %s of a bar\. Find how much they eat in all\." % (_NAME, _FX, _NAME, _FX)),
-    ("add", "G4 G5", r"^A jug has %s (?:liter|l|L)\. %s adds %s (?:liter|l|L)\. Find the total\." % (_FX, _NAME, _FX)),
+    ("add", "G4 G5", r"^A pitcher has %s (?:liter|l|L)\. %s adds %s (?:liter|l|L)\. Find the total\." % (_FX, _NAME, _FX)),
     ("add", "G4 G5", r"^%s (?:walks|runs) %s km(?: to school)?\. Then (?:%s|he|she) (?:walks|runs) %s km(?: more| to the park)?\. Find (?:how far %s (?:walks|runs)|the total distance)\." % (_NAME, _FX, _NAME, _FX, _NAME)),
     ("add", "G4 G5", r"^A red ribbon is %s m\. A blue ribbon is %s m\. Find the total length\." % (_FX, _FX)),
     ("add", "G4 G5", r"^%s reads %s of a book on Monday\. %s reads %s on Tuesday\. Find how much %s reads in all\." % (_NAME, _FX, _NAME, _FX, _NAME)),
     ("add", "G4 G5", r"^%s drinks %s l of milk and %s l of water\. Find how much she drinks in all\." % (_NAME, _FX, _FX)),
     ("sub", "G4 G5", r"^%s has %s liters of juice\. %s pours out %s liters\. Find how much juice is left\." % (_NAME, _FX, _NAME, _FX)),
-    ("sub", "G4 G5", r"^A (?:bag|jug) has %s (?:kg|l|liter) of (?:rice|juice|dog food)\. (?:%s|The dog) (?:uses|pours out|eats|drinks) %s (?:kg|l|liter)\. Find how much is left\." % (_FX, _NAME, _FX)),
+    ("sub", "G4 G5", r"^A (?:bag|pitcher) has %s (?:kg|l|liter) of (?:rice|juice|dog food)\. (?:%s|The dog) (?:uses|pours out|eats|drinks) %s (?:kg|l|liter)\. Find how much is left\." % (_FX, _NAME, _FX)),
     ("sub", "G4 G5", r"^%s has %s bags of sugar\. %s uses %s of a bag\. Find how much is left\." % (_NAME, _FX, _NAME, _FX)),
     ("diff", "G4 G5", r"^%s walks %s km to school\. %s walks %s km\. How much further does %s walk\?" % (_NAME, _FX, _NAME, _FX, _NAME)),
     ("diff", "G4 G5", r"^A plant is %s in tall\. Another plant is %s in tall\. Find how much taller the first plant is\." % (_FX, _FX)),
@@ -696,7 +696,7 @@ STORY_PATTERNS = [
     ("whole", "G1 G4 G5", r"^%s runs (\d+) m\. That is (\d+/\d+) of the race\. Find the length of the race\." % _NAME),
     ("whole", "G1 G4 G5", r"^%s has run (\d+/\d+) of a race\. She has run ([\d,]+) m\. How long is the race\?" % _NAME),
     ("whole", "G1 G4 G5", r"^(1/\d+) of the people in a town voted\. ([\d,]+) people voted\. Find how many people are in the town\."),
-    ("times", "G4 G5", r"^%s drinks (\d+/\d+) of a jug each day\. He drinks for (\d+) days\. How much does he drink\?" % _NAME),
+    ("times", "G4 G5", r"^%s drinks (\d+/\d+) of a pitcher each day\. He drinks for (\d+) days\. How much does he drink\?" % _NAME),
     ("times", "G4 G5", r"^%s uses (\d+/\d+) of a cup of rice for 1 pot\. She makes (\d+) pots\. How many cups of rice does she use\? Write a mixed number\." % _NAME),
     ("times", "G4 G5", r"^%s has (\d+) bottles of juice\. Each bottle has (1/\d+) liter\. How many liters altogether\? Write a mixed number\." % _NAME),
     ("times", "G4 G5", r"^A ribbon is (\d+ \d+/\d+) m long\. %s needs (\d+) ribbons\. Find how many meters of ribbon %s needs\." % (_NAME, _NAME)),
@@ -730,7 +730,7 @@ STORY_PICS = [
     ("add", r"^How (?:much does %s drink|far does %s walk) in all\? \|" % (_NAME, _NAME), r"^%s (?:drinks|walks) \d+ \d+(?: \d+)? (?:cup|km)[^.]*\. (?:Then )?%s (?:drinks|walks) \d+ \d+(?: \d+)? (?:cup|km)[^.]*\.$" % (_NAME, _NAME)),
     ("diff", r"^How much taller is the (?:first plant|sunflower)\? \|", r"^(?:Plant A|A sunflower) is \d+ \d+ \d+ (?:inches|feet) tall\. (?:Plant B|A rose) is \d+ \d+ \d+ (?:inches|feet) tall\.$"),
     ("diff", r"^How much more water than milk does %s drink\? \|" % _NAME, r"^Milk: \d+ \d+ cup\. Water: \d+ \d+ cup\.$"),
-    ("times", r"^How many tins does the dog eat in (\d+) weeks\? \|", r"^A dog eats \d+ \d+ \d+ tins of food a week\.$"),
+    ("times", r"^How many cans does the dog eat in (\d+) weeks\? \|", r"^A dog eats \d+ \d+ \d+ cans of food a week\.$"),
     ("area", r"^Find the area of the rectangle\. \| m²", r"^\d+ \d+ m \d+ \d+ m$"),
 ]
 
@@ -838,8 +838,8 @@ FRAME_PATTERNS = [
     ("fdec", "G4 G5", r"^Write (\d+)/(\d+) as (?:tenths|hundredths) and as a decimal\. \| \d+/\d+ = (10|100) =$"),
     ("fdec", "G4 G5", r"^8 does not go into 100\. Make the denominator 1,000\. \| %s = (1,000) =$" % _ST),
     ("part", "G3 G4", r"^(?:Partition(?: \d+/\d+(?: into tenths and hundredths)?)?\.|\d+ hundredths is \d tenths and \d hundredths\. Complete\.) \| %s = 10 \+ 100(?: \+ 1000)?$" % _ST),
-    ("partalt", "G3 G4", r"^Partition (\d+)/(\d+) another way\. Complete\. \| \d+/\d+ = \d/10 \+ \d/100 \+ 1000$"),
-    ("partalt", "G3 G4", r"^Partition (0\.\d+) another way\. Complete\. \| 0\.\d+ = 0\.\d \+ 0\.0\d \+$"),
+    ("partalt", "G3 G4", r"^Break apart (\d+)/(\d+) another way\. Complete\. \| \d+/\d+ = \d/10 \+ \d/100 \+ 1000$"),
+    ("partalt", "G3 G4", r"^Break apart (0\.\d+) another way\. Complete\. \| 0\.\d+ = 0\.\d \+ 0\.0\d \+$"),
     ("sumdec", "G4 G5", r"^Write the sum as a decimal\. \| (\d+ \d+(?: \+ \d+ \d+)+) =$"),
     ("expand", "G4 G5", r"^Complete the expanded form of (\d+\.\d+)\. \| \d+\.\d+ = \d+ × 1 \+ × 1/10 \+ × 1/100(?: \+ × 1/1000)?$"),
     ("expand", "G4 G5", r"^Write (\d+\.\d+) in expanded form with fractions\. \| \d+ × 1 \+ × 1/10 \+ × 1/100(?: \+ × 1/1000)?$"),
@@ -2109,7 +2109,7 @@ def idea_level(t, text, answer, pic, Q):
         if m:
             a, b, c, d = (int(x) for x in m.groups())
             return dict(tier=1 if a == c == 1 else 3 if any(a * c % p == 0 and b * d % p == 0 for p in (2, 3, 5, 7)) else 2, key=None)
-    if t == "fractions_times_whole" and re.search(r"Partition the mixed number", text):
+    if t == "fractions_times_whole" and re.search(r"Break apart the mixed number", text):
         return dict(order="xk", kind="mixed", tier=4, key=None)
     if t == "fractions_times_whole" and text.startswith("Write the answer as a mixed number"):
         return dict(order="xk", kind="non", tier=3, key=None)

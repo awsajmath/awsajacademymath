@@ -93,7 +93,7 @@ L["youdo"] += [
 ]
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.C.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A number pattern follows a rule; start at the first term and apply the same rule every time to find the next terms: “The rule is ___. The next number is ___ because ___.”</p>
@@ -183,7 +183,7 @@ for p, g in zip(L["youdo"], [
         tier2="Finger on each jump.", watch="Jumping 1. Response: “The rule is 2.”"),
     _gd(point="★★ Subtract 7 rule.",
         steps="1. 70 − 7 = 63. 2. 63 − 7 = 56. 3. 56 − 7 = 49.",
-        tell="“Use your 7 times table backwards.”", ell="Frame: “70 minus 7 is ___.”",
+        tell="“Use your 7 times table backward.”", ell="Frame: “70 minus 7 is ___.”",
         tier2="Multiplication chart: the 7s column.", watch="Writing 64. Response: “70 − 7: back 7, not 6.”"),
     _gd(point="★★ Find the rule, then extend.",
         steps="1. Find each jump: + 3. 2. Check every jump. 3. 12 + 3 = 15. 4. 15 + 3 = 18.",
@@ -318,7 +318,7 @@ SUPP = {
     "wedo": [HOP(18, 8, 5, 15, 60), HOP(60, -10, 4, 10, 60, "“− 10: the tens digit goes down by 1.”"),
              SP(["Put counters on 27, 25, 23, 21 on a number line.", "Count the gap each time: 2 back."], ["Write − 2 on each arc.", "Jump on: 19, 17."], "“Find the jump, check it every time, then use it.”", [JL(27, -2, 5, 15, 28)]),
              SP(["Jump + 5 from 5 on a number line: 10, 15, 20.", "Put a red counter on 21: it is not a landing."], ["Write the jump on each arc: 5, 5, 6.", "The 6 is wrong: 15 + 5 = 20."], "“Check every jump against the rule.”", [JL(5, 5, 3, 0, 25)])],
-    "youdo": [HOP(5, 5, 4, 0, 30), HOP(40, -2, 3, 30, 42, "“The 4th number is 3 jumps from 40.”"), HOP(12, 2, 4, 10, 22), HOP(77, -7, 4, 45, 80, "“− 7 each time: the 7s backwards.”"),
+    "youdo": [HOP(5, 5, 4, 0, 30), HOP(40, -2, 3, 30, 42, "“The 4th number is 3 jumps from 40.”"), HOP(12, 2, 4, 10, 22), HOP(77, -7, 4, 45, 80, "“− 7 each time: the 7s backward.”"),
               SP(["Put counters on 3, 6, 9, 12 on a number line.", "Each gap is 3: jump on to 15, 18."], ["Write + 3 on each arc. Draw 2 more jumps."], "“Find the jump, then keep going.”", [JL(3, 3, 5, 0, 20)]),
               SP(["Jump each pattern on a number line.", "Put a red counter where a jump is the wrong size."], ["Write the jump on each arc: 30 to 27 is 3, 27 to 23 is 4."], "“One wrong jump makes it False.”", [JL(30, -3, 3, 18, 32), RT("× 2", (1, 2, 4, 8))]),
               SP(["Put counters on 48 and 45: the gap is 3.", "Jump back 3 from 45: 42, 39, 36, 33."], ["Draw − 3 jumps from 48 to 33. Fill the gaps."], "“Find the rule from 2 numbers side by side.”", [JL(48, -3, 5, 30, 50)]),

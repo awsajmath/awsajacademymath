@@ -73,7 +73,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Use the basic fact, then say the place: “9 × 5 = 45, so 9 tens × 5 tens = 45 hundreds = 4,500.”</p>

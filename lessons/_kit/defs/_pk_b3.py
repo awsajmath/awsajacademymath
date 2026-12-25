@@ -226,7 +226,7 @@ def blank(w=100, h=120):
 
 
 def dotcard(n, s=120, col=None):
-    """a square card with n dots in a dice pattern; 0 = an empty card."""
+    """a square card with n dots in a die pattern; 0 = an empty card."""
     return dice(n, s=s, col=col or RED, face=PAPER) if n else blank(s, s)
 
 
@@ -241,7 +241,7 @@ LAY = {0: [], 1: [(0, 0)], 2: [(-0.55, 0), (0.55, 0)], 3: [(0, -0.6), (-0.6, 0.4
 
 
 def dplate(n=None, pts=None, cols=None, s=160):
-    """a paper plate with dots. pts in units -1..1 (default: a dice pattern for n); cols: one color per dot."""
+    """a paper plate with dots. pts in units -1..1 (default: a die pattern for n); cols: one color per dot."""
     pts = pts if pts is not None else LAY[n]
     cols = cols or [RED] * len(pts)
     r = s / 2

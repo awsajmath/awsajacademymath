@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, BALANCES (mass, L4 round 2): "which is heavier / lighter?" on
+/* Elementary Math: Regenerate engine, Measurement strand, BALANCES (mass, L4 round 2): "which is heavier / lighter?" on
  * a balance, and "how many cubes balance?".
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
