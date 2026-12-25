@@ -9,7 +9,7 @@ const esc = s => s.replace(/[.\/]/g, '\\$&'), has = (t, r) => new RegExp(`(?<![\
 (async () => {
   const b = await chromium.launch();
   for (const slug of SL) {
-    const p = await b.newPage({ viewport: { width: 1366, height: 768 } }), errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => /cpa pic|motion/i.test(m.text()) && errs.push(m.text()));
+    const p = await b.newPage({ viewport: { width: 1366, height: 768 } }), errs = []; await p.addInitScript(() => { window.AWSAJ_STEPS_LONG = true; }); p.on('pageerror', e => errs.push(e.message)); p.on('console', m => /cpa pic|motion/i.test(m.text()) && errs.push(m.text()));
     const r = await p.goto(`http://localhost:${port}/lessons/${slug}/index.html?layout=aplus&bar=simple`); if (!r.ok()) { console.log('  (no lesson ' + slug + ')'); await p.close(); continue; }
     await p.waitForFunction(() => window.AwsajSteps && AwsajSteps.ready && AwsajSteps.list().length && window.AwsajCPATypes, null, { timeout: 60000 });
     const list = await p.evaluate(() => AwsajSteps.list().map(x => x.q)); let asked = 0;
