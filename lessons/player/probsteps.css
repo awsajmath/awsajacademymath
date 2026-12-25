@@ -464,3 +464,8 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-big .cpa-fold{display:none}
 .ps-short .ps-know .cpa-why>b{font-size:max(14px,.8em)}
 .ps-layer.ps-short:focus{outline:none}
+/* two pictures (Part 1, Part 2): both keep their whole drawing, one above the other */
+.ps-layer.ps-new.ps-short:not(.ps-all) .ps-parts > .ps-part:not(:only-child):has(svg){flex:1 1 0;max-height:none}
+.ps-layer.ps-new.ps-short:not(.ps-all) .ps-parts > .ps-part.ps-cur:not(:only-child):has(svg){flex:1.4 1 0}
+.ps-layer.ps-new.ps-short:not(.ps-all) .ps-parts > .ps-part:not(:only-child) > .ps-vis > svg{min-height:0}
+.ps-short .ps-ctight .ps-card:not(.ps-cnow) .ps-cm:has(+ .ps-cm){margin-right:.9em}
