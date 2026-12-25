@@ -10,7 +10,7 @@
   {"n": 8, "say": "I jump the spaces from 3 to 4.", "ask": "How many equal intervals?", "look_for": {"right": "5 intervals; each is 1/5.", "mistake": "Says 1 fourth: counts 4 marks, not 5 gaps."}},
   {"n": 9, "say": "I find the whole number just before the arrow.", "ask": "How many fourths after 3?", "look_for": {"right": "3 1/4", "mistake": "Says 1 1/4: counts from 2, not 3."}},
   {"n": 10, "say": "5 3/8 is 3 jumps after 5; the midpoint is 4 jumps.", "ask": "Is 5 3/8 left or right of the midpoint?", "look_for": {"right": "Left: 5 3/8 is 3 intervals after 5; the midpoint is 4.", "mistake": "Says right: thinks 3 eighths is more than half."}},
-  {"n": 11, "say": "Let's count on in thirds.", "ask": "What comes after 2?", "look_for": {"right": "1 1/3, 1 2/3, 2 1/3, 2 2/3", "mistake": "Writes 1 1/3 after 2: forgets the whole number changed."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What comes after 2?", "look_for": {"right": "Aisha: 1 1/3, 1 2/3, 2 1/3, 2 2/3", "mistake": "Nasser: forgets the whole number is now 2."}},
   {"n": 12, "say": "Let's find the whole number before each arrow.", "ask": "Did the second arrow pass 7?", "look_for": {"right": "6 4/6 and 7 1/6", "mistake": "Writes 6 7/6: does not pass 7."}},
   {"n": 13, "say": "5 3/4 starts at 5, and 6 1/4 starts at 6.", "ask": "How many jumps after 5?", "look_for": {"right": "Arrows at the 3rd mark after 5 and the 1st mark after 6.", "mistake": "Puts the 5 3/4 arrow 3 jumps after 6."}},
   {"n": 14, "say": "Dhiyab says the line shows thirds: there are 3 marks between 4 and 5.", "ask": "Is Dhiyab right?", "look_for": {"right": "No: 4 intervals, so fourths.", "mistake": "Says yes: counts the marks, not the gaps."}},

@@ -30,6 +30,7 @@
   "46019a9008": "A rod is *1 ten*. / The tens are the same. / I compare the ones. | 17 is [1] ten, [7] ones. / 14 is [1] ten, [4] ones. / 17 > 14.",
   "9aecbeb911": "Tens are worth more. / I compare / the *tens* first. | Dana has [44]. / Ali has [37]. / Dana has more: [False].",
   "87faa274d7": "Same digits, / different *places*. / I compare the tens first. | 6 tens is more / than 3 tens. / 63 [>] 36.",
-  "a018296c11": "I compare / the *tens* first. | 47 is less than 50. / [Yousef] has fewer."
+  "a018296c11": "I compare / the *tens* first. | 47 is less than 50. / [Yousef] has fewer.",
+  "43d0f9b959": "A bag is *1 ten*. / I compare / the *tens* first. | 3 tens is greater / than 2 tens. / [Noor] has more."
  }
 }

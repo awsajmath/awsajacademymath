@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Find the step on the number line, then jump again.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are the next 2 terms?",
    "look_for": {
-    "right": "1.8, 2.0",
-    "mistake": "Writes 1.10 for 2.0: does not exchange 10 tenths."
+    "right": "Amna: 1.8, 2.0",
+    "mistake": "Yousef: does not exchange 10 tenths for 1 one."
    }
   },
   {

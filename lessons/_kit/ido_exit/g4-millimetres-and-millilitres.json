@@ -1,0 +1,17 @@
+{"id": "G4_Millimetres_and_millilitres", "module": "g4_millimetres_and_millilitres",
+ "gap": "The Exit changes 47,500 mm to a decimal, 47.5 m. The I Do only gives a whole number of meters.",
+ "new": {"ido-1": {
+  "item": "dict(prompt=\"Convert 24,500 mm to meters.\", svg=table([\"m\", \"mm\"], [[1, \"1,000\"], [24, \"24,000\"], [\"?\", \"24,500\"]]), work=AN(fr(\"24,500 mm = {B} m\"), \"24.5\"), a=\"24.5 m\", notes=\"24,500 ÷ 1,000 = 24.5. The 500 mm is half a meter.\")",
+  "g": {"intro": "In this problem we convert mm to m. The answer is a decimal.", "teach": "24,500 mm is 24 m and 500 mm more. 500 mm is half of 1 m, so it is 24.5 m.",
+   "how": ["Small to big: ÷ 1,000.", "Every digit moves 3 places to the right.", "24,500 ÷ 1,000 = 24.5."],
+   "say": "Small unit to big unit, / I *divide* by 1,000. | 24,500 ÷ 1,000 = [24.5]. / 24,500 mm = [24.5] m.",
+   "tier": "Smaller: 1,500 mm = 1.5 m first. Then 24,500 mm.", "watch": "Writing 245. Response: “Divide by 1,000: move 3 places, not 2.”",
+   "concrete": ["Lay a meter stick. It is 1,000 mm.", "Find 500 mm on it: halfway, 0.5 m.", "24 sticks and 1 half stick: 24.5 m."],
+   "visual": ["Write 24,500 on a place value chart.", "Move every digit 3 places to the right: 24.5."], "words": "How many full meters? How much of the next meter?",
+   "best": [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O", "t"], "digits": 24500}, {"k": "convert", "from": "m", "to": "mm", "factor": 1000, "rows": [1, 2, 3, 4]}, {"k": "ratiotable", "rows": ["m", "mm"], "pairs": [[1, 1000], [2, 2000], [24, 24000]]}]},
+  "g3": {"say": "Small unit to big unit: divide by 1,000. The digits move 3 places to the right.", "ask": "How many meters is 24,500 mm?", "right": "24.5 m", "mistake": "Writes 245 m: moves the digits only 2 places."},
+  "steps": {"goal": "We find: 24,500 mm = ? m.", "steps": ["1,000 mm = 1 m. Small to big: divide by 1,000.", "Write 24,500 in a place value chart.", "÷ 1,000: every digit moves 3 places to the right.", "So 24,500 mm = 24.5 m."],
+   "why": "24 m is 24,000 mm. 500 mm more is half a meter. Check: 24.5 × 1,000 = 24,500.", "say": ["1,000 mm = 1 m.", "Small to big: divide.", "24,500 mm = 24.5 m."], "answer": "24,500 mm = 24.5 m.",
+   "keep": [{"k": "tab", "head": ["m", "mm"], "rows": [["1", "1,000"], ["?", "24,500"]], "side": [], "top": [[1, 0, "÷ 1,000"]]}, {"k": "pv", "cols": "TTh Th H T O t", "rows": ["24500", ""], "same": true}, {"k": "pv", "cols": "TTh Th H T O t", "rows": ["24500", "24.5"], "move": [0, 1], "same": true}, {"k": "eq", "rows": ["24,500 mm = 24.5 m"]}]},
+  "materials": "1 meter stick, 1 place value chart"
+ }}}

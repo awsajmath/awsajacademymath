@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "A fourth of 12 is less than 12.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What are 1/4 × 12 and 1/4 of 12?",
    "look_for": {
-    "right": "3. 3.",
-    "mistake": "Writes 48: multiplies 4 × 12."
+    "right": "Amna: 3. 3.",
+    "mistake": "Hamad: multiplies by 4, not by 1/4."
    }
   },
   {

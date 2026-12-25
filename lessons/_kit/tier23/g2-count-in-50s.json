@@ -32,6 +32,7 @@
   "033af88f2b": "Prerequisite first: 5 + 5 = 10. Then 5 tens + 5 tens = 10 tens.",
   "90e8395b44": "Give the first step: each step is 50 is written. Student counts from 300 to the arrow.",
   "ea4ce19bea": "Pattern first: count back in 5s from 75 to 45. Then in 50s from 750.",
-  "a36c37b9d0": "Smaller: 2 coins first (100 dh). Then 4 coins, then 8."
+  "a36c37b9d0": "Smaller: 2 coins first (100 dh). Then 4 coins, then 8.",
+  "b3e46f5346": "Give the first step: 50, 100, 150, 200 is said. Student says 50 more."
  }
 }

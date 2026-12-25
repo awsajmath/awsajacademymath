@@ -853,7 +853,10 @@ def build(L, youdo=None, extra=None, exits=None):
         return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b>' + gside(f'<div class="prompt">{esc(st)}{pr}</div>', fitwrap(body)),
                      teacher_notes(p), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
-    for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
+    for i, p in enumerate(L["wedo"]):
+        S.append(prob("We Do", i + 1, p))
+        if i == 0 and p.get("talk"):          # Talk first (Tim, 25 Dec): two students' answers under the problem
+            import talk_first; S[-1]["html"] = talk_first.section(S[-1]["html"], p["talk"]["slug"], p["talk"])
     def yrow(p):                            # the problem itself after the instruction (Tim, 4 Dec)
         if p.get("big"): return f'<span class="yw">{esc(p["big"])}</span>'
         w = lines_html(plain(mark_choices(_wk(p)))).replace("<br>", " &nbsp; ")

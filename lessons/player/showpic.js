@@ -1,7 +1,7 @@
 /* Show answer finishes the picture (Tim, 25 Dec): the hands on the clock, the bars, the lines that match, the shaded parts, and a red
    ring round the right choice. magic.js calls draw() when Show answer opens on a slide and clear() when it closes.
    The marks and choices are made ahead of time by lessons/_kit/show_pics/build_show_pics.js, one file for each grade:
-     showpic/<grade>.json = {lesson id: {key: {m: [marks], n: which picture (0), u: one line-width unit, p: [right choices], x: [crossed out]}}}
+     showpic/<grade>.json = {lesson id: {key: {m: [marks], n: which picture (0), u: one line-width unit, more: [[picture, marks, unit]] for an exit ticket with 2 pictures, p: [right choices], x: [crossed out]}}}
    The key is made from the slide's words, its answer, its choices and its pictures, so a changed slide shows no old marks:
    run the build again. Marks are in the picture's own viewBox units (the "own" marks of cpa_types.js, plus hand, hub and c). */
 'use strict';
@@ -75,9 +75,10 @@
   function draw(sec, slideKey) {
     const d = DATA && DATA[slideKey + '.' + hash(sec)]; if (!d) return false;
     if (d.m && !sec.querySelector('g[data-mg="pic"]')) {
-      const v = pics(sec)[d.n || 0];
-      if (v) {
-        const g = document.createElementNS(NS, 'g'); g.setAttribute('data-mg', 'pic'); g.setAttribute('pointer-events', 'none'); g.innerHTML = svgOf(d.m, d.u || 1);
+      const all = pics(sec);
+      for (const [n, marks, u] of [[d.n || 0, d.m, d.u], ...(d.more || [])]) {
+        const v = all[n]; if (!v) continue;
+        const g = document.createElementNS(NS, 'g'); g.setAttribute('data-mg', 'pic'); g.setAttribute('pointer-events', 'none'); g.innerHTML = svgOf(marks, u || 1);
         v.setAttribute('data-mg-over', JSON.stringify([v.getAttribute('style'), v.getAttribute('viewBox')])); v.style.overflow = 'visible'; v.appendChild(g);
         // a number that Show answer has just written in its box is not written twice (nor hidden under a white patch)
         const full = [...v.querySelectorAll('[data-mg-on]')].map(b => b.getBoundingClientRect()), inside = (x, y, b) => x > b.left && x < b.right && y > b.top && y < b.bottom, mid = e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };

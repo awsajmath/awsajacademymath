@@ -29,6 +29,7 @@
   "f4d552d1c5": "Each coin / is a *group of 10*. / I count in 10s. | 10, 20, 30, 40, 50, [60]. / Noor has [60] dirhams.",
   "6015d98158": "Different *equal groups* / can make the same total. | Both make [15]. / It is [true].",
   "c531c00a53": "One 7 / for *each group*. | 2 groups of 7. / 7 + 7 = [14].",
-  "35ba0f626a": "One 4 / for *each group*. | 4 groups of 4. / 4 + 4 + 4 + 4 = [16]."
+  "35ba0f626a": "One 4 / for *each group*. | 4 groups of 4. / 4 + 4 + 4 + 4 = [16].",
+  "b466b3e192": "Equal towers / are *equal groups*. | 4 groups of 5. / 5 + 5 + 5 + 5 / = [20]."
  }
 }

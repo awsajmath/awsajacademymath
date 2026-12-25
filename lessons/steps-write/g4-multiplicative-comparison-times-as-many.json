@@ -191,21 +191,23 @@
   "keep": [{"k": "eq", "rows": ["puppy: 9 pounds", "big dog: 4 times as much"], "size": 30}, {"k": "story", "nums": ["9 pounds", "4 times"], "q": "How much does the big dog weigh?"}, {"k": "bar", "rows": [{"lab": "puppy", "parts": [[9, "9", "r"]]}, {"lab": "big dog", "parts": [[36, "?", "w", "d"]]}]}, {"k": "bar", "rows": [{"lab": "puppy", "parts": [[9, "9", "r"]]}, {"lab": "big dog", "parts": [[9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "puppy", "parts": [[9, "9", "r"]]}, {"lab": "big dog", "parts": [[9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["d = 4 × 9"]}], [{"k": "bar", "rows": [{"lab": "puppy", "parts": [[9, "9", "r"]]}, {"lab": "big dog", "parts": [[9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"]], "top": "36"}]}, {"k": "eq", "rows": ["d = 4 × 9 = 36"]}]]
  },
  "ido-2": {
-  "goal": "We find: the equation for 24 is 6 times as many as 4.",
+  "goal": "We find: how much money Jaber has.",
   "steps": [
-   "Draw a bar for 4.",
-   "Draw 6 bars of 4. Together they make 24.",
-   "The big number = how many times × the small number.",
-   "So the equation is 24 = 6 × 4."
+   "Read the story two times.",
+   "Circle 8 and 4 times.",
+   "Draw a bar for Khadija: QR 8.",
+   "Draw 4 bars the same size for Jaber.",
+   "4 bars of 8 is 4 × 8.",
+   "So j = 4 × 8 = 32. Jaber has QR 32."
   ],
-  "why": "6 bars of 4 make the long bar for 24.",
+  "why": "4 times as much means 4 equal bars of QR 8.",
   "say": [
-   "6 bars of 4 make 24.",
-   "24 = 6 × 4."
+   "4 times as much is 4 bars.",
+   "4 × 8 = 32.",
+   "Jaber has QR 32."
   ],
-  "answer": "24 = 6 × 4",
-  "keep": [0, 1, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": [["big = times × small"], "24 = ? × ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": ["24 = 6 × 4"]}]],
-  "seePics": [-1, -1, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": [["big = times × small"], "24 = ? × ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": ["24 = ? × 4"]}]]
+  "answer": "j = 4 × 8 = 32. Jaber has QR 32.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Khadija", "parts": [[8, "QR 8", "r"]]}, {"lab": "Jaber", "n": [4, 8, "8", "b"], "under": [[0, 3, "QR 32"]]}]}, {"k": "eq", "rows": ["j = 4 × 8 = 32"]}]]
  },
  "wedo-0": {
   "goal": "We find: how many times as many 10 is as 2.",
@@ -244,23 +246,21 @@
   "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Pen", "parts": [[4, "QR 4", "r"]]}, {"lab": "Book", "n": [5, 4, "4", "b"], "under": [[0, 4, "QR 20"]]}]}, {"k": "eq", "rows": ["b = 5 × 4 = 20"]}]]
  },
  "youdo-4": {
-  "goal": "We find: how much money Jaber has.",
+  "goal": "We find: the equation for 24 is 6 times as many as 4.",
   "steps": [
-   "Read the story two times.",
-   "Circle 8 and 4 times.",
-   "Draw a bar for Khadija: QR 8.",
-   "Draw 4 bars the same size for Jaber.",
-   "4 bars of 8 is 4 × 8.",
-   "So j = 4 × 8 = 32. Jaber has QR 32."
+   "Draw a bar for 4.",
+   "Draw 6 bars of 4. Together they make 24.",
+   "The big number = how many times × the small number.",
+   "So the equation is 24 = 6 × 4."
   ],
-  "why": "4 times as much means 4 equal bars of QR 8.",
+  "why": "6 bars of 4 make the long bar for 24.",
   "say": [
-   "4 times as much is 4 bars.",
-   "4 × 8 = 32.",
-   "Jaber has QR 32."
+   "6 bars of 4 make 24.",
+   "24 = 6 × 4."
   ],
-  "answer": "j = 4 × 8 = 32. Jaber has QR 32.",
-  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Khadija", "parts": [[8, "QR 8", "r"]]}, {"lab": "Jaber", "n": [4, 8, "8", "b"], "under": [[0, 3, "QR 32"]]}]}, {"k": "eq", "rows": ["j = 4 × 8 = 32"]}]]
+  "answer": "24 = 6 × 4",
+  "keep": [0, 1, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": [["big = times × small"], "24 = ? × ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": ["24 = 6 × 4"]}]],
+  "seePics": [-1, -1, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": [["big = times × small"], "24 = ? × ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": ["24 = ? × 4"]}]]
  },
  "youdo-7": {
   "goal": "We find: both missing numbers for 56.",

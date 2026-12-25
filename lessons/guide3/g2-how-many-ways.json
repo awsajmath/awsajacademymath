@@ -10,7 +10,7 @@
   {"n": 8, "say": "For every hat there are 2 scarves.", "ask": "How many ways are there?", "look_for": {"right": "6 ways. 2 + 2 + 2 = 6. 3 × 2 = 6.", "mistake": "Answering 5: adding 3 + 2."}},
   {"n": 9, "say": "For every hat there are 3 scarves.", "ask": "How many ways are there?", "look_for": {"right": "For every hat, there are 3 scarves. 4 × 3 = 12 ways.", "mistake": "Answering 7: adding 4 + 3."}},
   {"n": 10, "say": "Find the number that makes 8 × ___ = 24.", "ask": "How many sauces are there?", "look_for": {"right": "3 sauces (8 × 3 = 24)", "mistake": "Answering 16: working out 24 − 8."}},
-  {"n": 11, "say": "Match each fruit with each drink, so we miss none.", "ask": "How many ways are there?", "look_for": {"right": "For every fruit, there are 2 drinks. 4 × 2 = 8 ways.", "mistake": "Missing a way, like banana and milk."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many ways are there?", "look_for": {"right": "Reem: For every fruit, there are 2 drinks. 4 × 2 = 8 ways.", "mistake": "Saad: adds the groups, not multiplies."}},
   {"n": 12, "say": "For every shirt there are 2 shorts.", "ask": "How many outfits are there?", "look_for": {"right": "3 × 2 = 6 outfits", "mistake": "Writing 5: adding."}},
   {"n": 13, "say": "Let's check Mo: match each shirt with each pair of shorts.", "ask": "Is Mo correct?", "look_for": {"right": "No. For every shirt there are 3 shorts. 4 × 3 = 12 outfits.", "mistake": "Circles Yes: adds 4 + 3 like Mo instead of multiplying."}},
   {"n": 14, "say": "Find the number that makes 2 × ___ = 10.", "ask": "How many fillings are there?", "look_for": {"right": "5 fillings (2 × 5 = 10)", "mistake": "Writing 8: working out 10 − 2."}},

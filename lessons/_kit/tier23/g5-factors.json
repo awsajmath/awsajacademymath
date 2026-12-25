@@ -27,6 +27,7 @@
   "5f43bcde1f": "Fewer: list the factors of 48 only, with pairs given: 1 × 48, 2 × 24.",
   "13ef31332c": "Choice of 2: 22 or 23. Ask, which has only 1 and itself?",
   "37ca7895d6": "Choice of 2: 7 × 4 or 7 × 5, which makes 28?",
-  "b34c91e283": "Choice of 2: is 3.5 a whole number, yes or no? Then say the factors of 21."
+  "b34c91e283": "Choice of 2: is 3.5 a whole number, yes or no? Then say the factors of 21.",
+  "d3b94362c4": "Give the first step: 2 × 10 is written. Student finds 4 × ? = 20."
  }
 }

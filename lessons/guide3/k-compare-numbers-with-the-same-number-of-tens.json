@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's find the greater number.", "ask": "What is the greater number?", "look_for": {"right": "55 is greater than 52.", "mistake": "Writes 52 is greater than 55."}},
   {"n": 9, "say": "Let's compare straws.", "ask": "Which sign: <, > or =?", "look_for": {"right": "68 > 66", "mistake": "Writes 68 < 66: turns the sign the wrong way."}},
   {"n": 10, "say": "Let's find equal numbers.", "ask": "Which sign: <, > or =?", "look_for": {"right": "55 = 55", "mistake": "Writes < or >: does not see they are the same."}},
-  {"n": 11, "say": "Let's compare 43 and 47.", "ask": "Which sign: <, > or =?", "look_for": {"right": "43 < 47", "mistake": "Writes 43 > 47: turns the sign the wrong way."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which sign: <, > or =?", "look_for": {"right": "Yousef: 43 < 47", "mistake": "Aisha: turns the sign the wrong way."}},
   {"n": 12, "say": "Let's compare without a picture.", "ask": "Which sign: <, > or =?", "look_for": {"right": "26 < 29 · 93 > 92", "mistake": "Writes = for 26 and 29: looks at the tens only."}},
   {"n": 13, "say": "Let's check Amna's rule.", "ask": "Is Amna right?", "look_for": {"right": "True. 34 and 36 both have 3 tens. 4 ones < 6 ones.", "mistake": "Circles False: thinks we compare the tens."}},
   {"n": 14, "say": "Let's choose the number that is less.", "ask": "Which number is less?", "look_for": {"right": "a) 74", "mistake": "Circles 79: picks the greatest number."}},

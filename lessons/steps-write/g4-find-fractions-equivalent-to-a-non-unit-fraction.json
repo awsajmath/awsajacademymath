@@ -106,21 +106,19 @@
   "answer": "2/3 = 4/6"
  },
  "ido-2": {
-  "goal": "We find: 3/5 with top and bottom multiplied by 3.",
+  "goal": "We find: the missing numbers in 3/7 = 6/? and 5/8 = ?/48.",
   "steps": [
-   "Multiply the numerator by 3: 3 × 3 = 9.",
-   "Multiply the denominator by 3 too: 5 × 3 = 15.",
-   "The parts are smaller, and there are more of them.",
-   "So 3/5 = 9/15."
+   "3/7 = 6/?: 3 × 2 = 6, so 7 × 2 = 14.",
+   "5/8 = ?/48: 8 × 6 = 48, so 5 × 6 = 30.",
+   "So 3/7 = 6/14 and 5/8 = 30/48."
   ],
-  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "why": "Multiplying top and bottom by the same number keeps the amount the same.",
   "say": [
-   "Multiply top and bottom by 3.",
-   "3 × 3 = 9.",
-   "5 × 3 = 15.",
-   "3 fifths = 9 fifteenths."
+   "Find the multiplier first.",
+   "Times 2, then times 6.",
+   "3/7 = 6/14, 5/8 = 30/48."
   ],
-  "answer": "3/5 = 9/15"
+  "answer": "3/7 = 6/14 and 5/8 = 30/48"
  },
  "pre-1": {
   "goal": "We find: the missing numerator in 1/2 = ?/4.",
@@ -172,19 +170,21 @@
   "answer": "18/21 = 6/7"
  },
  "wedo-3": {
-  "goal": "We find: the missing numbers in 3/7 = 6/? and 5/8 = ?/48.",
+  "goal": "We find: 3/5 with top and bottom multiplied by 3.",
   "steps": [
-   "3/7 = 6/?: 3 × 2 = 6, so 7 × 2 = 14.",
-   "5/8 = ?/48: 8 × 6 = 48, so 5 × 6 = 30.",
-   "So 3/7 = 6/14 and 5/8 = 30/48."
+   "Multiply the numerator by 3: 3 × 3 = 9.",
+   "Multiply the denominator by 3 too: 5 × 3 = 15.",
+   "The parts are smaller, and there are more of them.",
+   "So 3/5 = 9/15."
   ],
-  "why": "Multiplying top and bottom by the same number keeps the amount the same.",
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
   "say": [
-   "Find the multiplier first.",
-   "Times 2, then times 6.",
-   "3/7 = 6/14, 5/8 = 30/48."
+   "Multiply top and bottom by 3.",
+   "3 × 3 = 9.",
+   "5 × 3 = 15.",
+   "3 fifths = 9 fifteenths."
   ],
-  "answer": "3/7 = 6/14 and 5/8 = 30/48"
+  "answer": "3/5 = 9/15"
  },
  "youdo-0": {
   "goal": "We find: the missing numerator in 2/3 = ?/9.",

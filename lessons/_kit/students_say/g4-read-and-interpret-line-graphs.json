@@ -26,6 +26,7 @@
   "85081a1472": "I check each sentence / on the *graph*. | London is warmer: [False]. / Doha is 35 °C: [True]. / Both go up: [False].",
   "7a898f47e6": "June is *half* of 3,000. / 3,000 ÷ 2 = [1,500]. | 2,500 + 3,000 + [1,500] / = [7,000] cars.",
   "56cf3ef1d6": "I *read off* week 2: / up, then across. | At week 2 it is [35] cm, / not 40. / I circle [No].",
-  "450e029ed2": "I check each sentence / on the *graph*. | Week 4 is 70, not 60. / [a], [c] and [d] / are true."
+  "450e029ed2": "I check each sentence / on the *graph*. | Week 4 is 70, not 60. / [a], [c] and [d] / are true.",
+  "0bb0fd4bd5": "I *read off* each minute. / Then I subtract. | 70 − 60 = [10]."
  }
 }

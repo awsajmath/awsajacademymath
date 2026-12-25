@@ -170,31 +170,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: if the 2 sets are the same.",
+  "goal": "We find: if this is a lunch set.",
   "steps": [
-   "Look at the 2 lunch boxes.",
-   "Draw a line. Sandwich to sandwich.",
-   "Match the apple and the drink. All matched?",
-   "So yes, the 2 sets are the same."
+   "Name each thing in the box.",
+   "A ball, a pencil. Do we eat them?",
+   "So no. It is not a lunch set."
   ],
-  "why": "Each thing has a match in the other box.",
+  "why": "We do not eat a ball or a pencil.",
   "say": [
-   "Sandwich, apple, drink.",
-   "Each thing has a match.",
-   "The sets are the same."
+   "We eat a sandwich.",
+   "We do not eat these.",
+   "Not a lunch set."
   ],
-  "answer": "Yes. Both sets have a sandwich, an apple and a drink.",
-  "pic": {
-   "fp": "1ek1lt1",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -52, 648, 238]},
-    {"k": "own", "crop": [-4, -52, 648, 238], "marks": [["path", "M53 40Q223.0 -20 393 40", "o"]]},
-    {"k": "own", "crop": [-4, -52, 648, 238], "marks": [["path", "M53 40Q223.0 -20 393 40", "o"], ["path", "M152 38Q322.0 -80 492 38", "r"], ["path", "M258 34Q428.0 -118 598 34", "p"]]},
-    {"k": "own", "crop": [-4, -52, 648, 238], "marks": [["path", "M53 40Q223.0 -20 393 40", "o"], ["path", "M152 38Q322.0 -80 492 38", "r"], ["path", "M258 34Q428.0 -118 598 34", "p"], ["path", "M36 34h222a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-222a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"], ["path", "M376 34h222a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-222a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "No. We do not eat a ball or a pencil.",
+  "pic": {"fp": "13bd39z", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, 14, 388, 210]}, {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["path", "M161 42h58a12 12 0 0 1 12 12v50a12 12 0 0 1 -12 12h-58a12 12 0 0 1 -12 -12v-50a12 12 0 0 1 12 -12Z", "y"], ["path", "M305.5 36h23.0a11.5 11.5 0 0 1 11.5 11.5v57.0a11.5 11.5 0 0 1 -11.5 11.5h-23.0a11.5 11.5 0 0 1 -11.5 -11.5v-57.0a11.5 11.5 0 0 1 11.5 -11.5Z", "y"]]}, {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["x", 154, 50, 72, 64], ["x", 291, 46, 52, 68]]}]}
  },
  "wedo-0": {
   "goal": "We find: the lunch box that is a set.",
@@ -222,29 +211,21 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: if this is a lunch set.",
+  "goal": "We find: if the 2 sets are the same.",
   "steps": [
-   "Name each thing in the box.",
-   "A ball, a pencil. Do we eat them?",
-   "So no. It is not a lunch set."
+   "Look at the 2 lunch boxes.",
+   "Draw a line. Sandwich to sandwich.",
+   "Match the apple and the drink. All matched?",
+   "So yes, the 2 sets are the same."
   ],
-  "why": "We do not eat a ball or a pencil.",
+  "why": "Each thing has a match in the other box.",
   "say": [
-   "We eat a sandwich.",
-   "We do not eat these.",
-   "Not a lunch set."
+   "Sandwich, apple, drink.",
+   "Each thing has a match.",
+   "The sets are the same."
   ],
-  "answer": "No. We do not eat a ball or a pencil.",
-  "pic": {
-   "fp": "13bd39z",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 14, 388, 210]},
-    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["path", "M161 42h58a12 12 0 0 1 12 12v50a12 12 0 0 1 -12 12h-58a12 12 0 0 1 -12 -12v-50a12 12 0 0 1 12 -12Z", "y"], ["path", "M305.5 36h23.0a11.5 11.5 0 0 1 11.5 11.5v57.0a11.5 11.5 0 0 1 -11.5 11.5h-23.0a11.5 11.5 0 0 1 -11.5 -11.5v-57.0a11.5 11.5 0 0 1 11.5 -11.5Z", "y"]]},
-    {"k": "own", "crop": [-4, 14, 388, 210], "marks": [["x", 154, 50, 72, 64], ["x", 291, 46, 52, 68]]}
-   ]
-  }
+  "answer": "Yes. Both sets have a sandwich, an apple and a drink.",
+  "pic": {"fp": "1ek1lt1", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, -52, 648, 238]}, {"k": "own", "crop": [-4, -52, 648, 238], "marks": [["path", "M53 40Q223.0 -20 393 40", "o"]]}, {"k": "own", "crop": [-4, -52, 648, 238], "marks": [["path", "M53 40Q223.0 -20 393 40", "o"], ["path", "M152 38Q322.0 -80 492 38", "r"], ["path", "M258 34Q428.0 -118 598 34", "p"]]}, {"k": "own", "crop": [-4, -52, 648, 238], "marks": [["path", "M53 40Q223.0 -20 393 40", "o"], ["path", "M152 38Q322.0 -80 492 38", "r"], ["path", "M258 34Q428.0 -118 598 34", "p"], ["path", "M36 34h222a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-222a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"], ["path", "M376 34h222a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-222a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-2": {
   "goal": "We find: the thing that is missing.",

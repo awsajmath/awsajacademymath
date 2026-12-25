@@ -397,46 +397,23 @@
   "fill": ["46"]
  },
  "ido-1": {
-  "goal": "We find: 589 ÷ 19.",
+  "goal": "We find: the missing number in 594 ÷ ? = 22.",
   "steps": [
-   "58 ÷ 19: 3 × 19 = 57. Write 3 in the tens place.",
-   "Subtract: 58 − 57 = 1.",
-   "Bring down the 9. Now we have 19.",
-   "19 is 1 group of 19. Nothing is left.",
-   "So write 1 in the ones place. 589 ÷ 19 = 31."
+   "594 ÷ ? = 22 means ? × 22 = 594. Divide 594 by 22.",
+   "59 ÷ 22: 2 × 22 = 44. Write 2 in the tens place.",
+   "59 − 44 = 15. Bring down the 4: 154.",
+   "154 ÷ 22: 7 × 22 = 154. Write 7 in the ones place.",
+   "So 594 ÷ 22 = 27, and 594 ÷ 27 = 22."
   ],
-  "why": "The 1 ten that is left goes with the 9 ones to make 19 ones.",
+  "why": "Division facts come in pairs: 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Check: 22 × 27 = 594.",
   "say": [
-   "30 groups of 19 make 570.",
-   "1 more group makes 19.",
-   "31 groups in all."
+   "The whole is 594.",
+   "Divide it by 22.",
+   "The missing number is 27."
   ],
-  "answer": "589 ÷ 19 = 31.",
-  "pic": {
-   "fp": "lut6nv",
-   "make": [
-    ["Show 589 with place value counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}]}],
-    ["Take away 30 groups of 19: 19 × 30 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}]}, {"k": "eq", "rows": ["19 × 30 = ?"]}]],
-    ["19 × 30 = 570. Take away 5 hundreds and 7 tens. What is left?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}], "gone": {"H": 5, "T": 7}}, {"k": "eq", "rows": ["19 × 30 = 570"]}]],
-    ["19 is left. How many more groups of 19 can you make?", {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 9}]}]
-   ],
-   "see": [
-    ["Look at the first digits: 58 tens. Find the biggest multiple of 19 that is not more than 58.", {"k": "own", "marks": [["fill", 163, 83.6, 46, 46, "w"], ["t", 186, 106.6, "?", "r", 30], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30]], "crop": [0, -2, 461, 177]}],
-    ["57 fits. It is 3 × 19. Write 3 in the tens place.", {"k": "own", "marks": [["ring", 154, 3, 77, 56], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30]], "crop": [0, -2, 461, 177]}],
-    ["Take 57 tens from 58 tens. 58 − 57 = ?", {"k": "own", "marks": [["ring", 110, 135, 102, 98], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["fill", 163, 239.6, 46, 46, "w"], ["fill", 215, 239.6, 46, 46, "w"], ["t", 186, 262.6, "?", "r", 30]], "crop": [0, -2, 461, 293]}],
-    ["58 − 57 = 1. 1 ten is left.", {"k": "own", "marks": [["ring", 110, 135, 102, 98], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["fill", 215, 239.6, 46, 46, "w"]], "crop": [0, -2, 461, 293]}],
-    ["Bring down the 9 ones. 1 ten and 9 ones make 19.", {"k": "own", "marks": [["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["arrow", 256, 181, 256, 240, "b"], ["ring", 162, 239, 102, 48]], "crop": [0, -2, 461, 293]}],
-    ["The bar shows the same thing: 570 is gone and 19 is left.", {"k": "bar", "rows": [{"top": "589", "parts": [[570, "570", "o"], [19, "19", "g"]], "under": [[0, 0, "19 × 30"], [1, 1, "19 × ?"]]}]}],
-    ["So find how many 19s make 19. Add it to 30 and write the answer.", [{"k": "own", "h": 200, "marks": [["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30]], "crop": [0, -2, 461, 293]}, {"k": "eq", "rows": ["589 ÷ 19 = 30 + ?"]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 154, 3, 77, 56], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30]], "crop": [0, -2, 461, 177]},
-    {"k": "own", "marks": [["ring", 110, 135, 102, 98], ["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["fill", 215, 239.6, 46, 46, "w"]], "crop": [0, -2, 461, 293]},
-    {"k": "own", "marks": [["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["arrow", 256, 181, 256, 240, "b"], ["ring", 162, 239, 102, 48]], "crop": [0, -2, 461, 293]},
-    {"k": "own", "marks": [["fill", 215, 83.6, 46, 46, "w"], ["t", 238, 106.6, "?", "r", 30], ["arrow", 256, 181, 256, 240, "b"], ["ring", 162, 239, 102, 48]], "crop": [0, -2, 461, 293]},
-    {"k": "own", "marks": []}
-   ]
-  }
+  "answer": "The missing number is 27: 594 ÷ 27 = 22.",
+  "pic": {"make": [["Put 12 counters in groups of 3. There are 4 groups. 12 ÷ 3 = 4.", {"k": "grp", "n": 4, "each": 3, "as": "dot"}], ["Now put the 12 counters in groups of 4. How many groups? 12 ÷ 4 = ?", {"k": "grp", "n": 3, "each": 4, "as": "dot"}], ["12 ÷ ? = 4 has the same answer as 12 ÷ 4. So what can we do for 594 ÷ ? = 22?", {"k": "tab", "head": ["missing number", "divide"], "rows": [["12 ÷ ? = 4", "12 ÷ 4"], ["594 ÷ ? = 22", "594 ÷ ?"]]}]], "see": [["594 is the whole. Draw it as groups of 22. How many groups?", {"k": "bar", "rows": [{"top": "594", "parts": [[60, "22", "o"], [60, "22", "o"], [60, "22", "o"], [300, "? groups of 22 in all", "w", "d"]]}]}], ["Look at 59 tens. Which multiple of 22 is the biggest one up to 59?", {"k": "tab", "head": ["groups of 22", "total"], "rows": [["1 × 22", "22"], ["2 × 22", "44"], ["3 × 22", "66"]], "hl": []}], ["44 fits. It is 2 × 22. Take away 44 from 59. What is left?", [{"k": "tab", "head": ["groups of 22", "total"], "rows": [["1 × 22", "22"], ["2 × 22", "44"], ["3 × 22", "66"]], "hl": [[1, 0], [1, 1]]}, {"k": "eq", "rows": ["59 − 44 = ?"], "size": 36}]], ["15 is left. Bring down the 4. Now we have 154. How many 22s make 154?", [{"k": "bar", "rows": [{"top": "154", "parts": [[60, "22", "o"], [60, "22", "o"], [300, "? groups of 22 in all", "w", "d"]]}]}, {"k": "eq", "rows": ["154 ÷ 22 = ?"], "size": 36}]]]},
+  "keep": [{"k": "eq", "rows": ["594 ÷ ? = 22", "594 ÷ 22 = ?"], "size": 36}, {"k": "tab", "head": ["groups of 22", "total"], "rows": [["1 × 22", "22"], ["2 × 22", "44"], ["3 × 22", "66"]], "hl": [[1, 0], [1, 1]]}, {"k": "eq", "rows": ["59 − 44 = 15", "Bring down 4: 154"], "size": 36}, {"k": "tab", "head": ["groups of 22", "total"], "rows": [["1 × 22", "22"], ["2 × 22", "44"], ["3 × 22", "66"], ["4 × 22", "88"], ["5 × 22", "110"], ["6 × 22", "132"], ["7 × 22", "154"]], "hl": [[6, 0], [6, 1]]}, {"k": "eq", "rows": ["594 ÷ 22 = 27", "594 ÷ 27 = 22"], "size": 36}]
  },
  "ido-2": {
   "goal": "We find: 4,320 ÷ 32.",

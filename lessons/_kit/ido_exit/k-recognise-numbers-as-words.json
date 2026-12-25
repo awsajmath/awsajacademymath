@@ -1,0 +1,11 @@
+{
+ "id": "K_Recognise_numbers_as_words",
+ "module": "k_recognise_numbers_as_words",
+ "gap": "The Exit and every You Do ask students to write the numeral for a word. The I Do only matches and circles.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

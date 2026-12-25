@@ -234,19 +234,22 @@
   "answer": "70 + 30 = 100."
  },
  "ido-1": {
-  "goal": "We decide: inches or feet for a classroom door?",
+  "goal": "We find: about how tall a teacher is.",
   "steps": [
-   "1 inch is about 1 paper clip. 1 foot is a long ruler.",
-   "A door is a big thing.",
-   "Big things need the longer unit.",
-   "So circle feet."
+   "5 cm is about as long as a finger. Too short.",
+   "5 inches is about as long as a hand. Too short.",
+   "5 meters is taller than the room. Too tall.",
+   "So a teacher is about 5 feet tall. Circle 5 feet."
   ],
-  "why": "With inches we would count too many.",
+  "why": "5 feet is 5 rulers, end to end. That is about as tall as a teacher.",
   "say": [
-   "A door is big.",
-   "Big things: feet."
+   "5 inches is too short.",
+   "5 meters is too tall.",
+   "A teacher is about 5 feet tall."
   ],
-  "answer": "Feet is the better unit for a classroom door."
+  "answer": "5 feet",
+  "keep": [[{"k": "bar", "rows": [{"parts": [[5, "", "r"]], "lab": "5 cm"}]}, {"k": "gk", "p": [["opt", [["5 cm", "dim"], "5 inches", "5 feet", "5 meters"], {"per": 4}]]}], [{"k": "bar", "rows": [{"parts": [[5, "", "r"]], "lab": "5 cm"}, {"parts": [[12.7, "", "g"]], "lab": "5 inches"}]}, {"k": "gk", "p": [["opt", [["5 cm", "dim"], ["5 inches", "dim"], "5 feet", "5 meters"], {"per": 4}]]}], [{"k": "bar", "rows": [{"parts": [[5, "", "r"]], "lab": "5 cm"}, {"parts": [[12.7, "", "g"]], "lab": "5 inches"}, {"parts": [[152, "", "b"]], "lab": "5 feet"}, {"parts": [[500, "", "y"]], "lab": "5 meters"}]}, {"k": "gk", "p": [["opt", [["5 cm", "dim"], ["5 inches", "dim"], "5 feet", ["5 meters", "dim"]], {"per": 4}]]}], [{"k": "bar", "rows": [{"parts": [[5, "", "r"]], "lab": "5 cm"}, {"parts": [[12.7, "", "g"]], "lab": "5 inches"}, {"parts": [[152, "", "b"]], "lab": "5 feet"}, {"parts": [[500, "", "y"]], "lab": "5 meters"}]}, {"k": "gk", "p": [["opt", [["5 cm", "dim"], ["5 inches", "dim"], ["5 feet", "now"], ["5 meters", "dim"]], {"per": 4}]]}]],
+  "pic": {"first": true, "make": [["Look at 5 cm and 5 inches. Hold them up to a teacher.", {"k": "bar", "rows": [{"parts": [[5, "", "r"]], "lab": "5 cm"}, {"parts": [[12.7, "", "g"]], "lab": "5 inches"}, {"parts": [[152, "", "w"]], "lab": "teacher"}]}], ["Hold 5 rulers end to end, from the floor up. Each ruler is 1 foot.", {"k": "bar", "rows": [{"lab": "teacher", "parts": [[5, "?", "w"]]}, {"lab": "rulers", "parts": [[1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"]]}]}]], "see": [["Draw a bar for the teacher. Draw 1 ruler. It is 1 foot.", {"k": "bar", "rows": [{"lab": "teacher", "parts": [[5, "?", "w"]]}, {"lab": "rulers", "parts": [[1, "1 foot", "o"], [4, "", "w"]]}]}], ["Draw more rulers. How many rulers so far?", {"k": "bar", "rows": [{"lab": "teacher", "parts": [[5, "?", "w"]]}, {"lab": "rulers", "parts": [[1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"], [2, "", "w"]]}]}], ["So go on to the top. Which unit fits: cm, inches, feet or meters?", {"k": "bar", "rows": [{"lab": "teacher", "parts": [[5, "?", "w"]]}, {"lab": "rulers", "parts": [[1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"]]}]}]]}
  },
  "pre-1": {
   "goal": "We find: the start number on a ruler.",

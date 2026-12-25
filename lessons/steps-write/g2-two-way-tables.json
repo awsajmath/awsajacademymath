@@ -119,21 +119,24 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}]
  },
  "ido-1": {
-  "goal": "We find: the total for Swim.",
+  "goal": "We find: how many chose Swim, and how many more than Run.",
   "steps": [
-   "Find the Swim row: 5 and 4.",
-   "The total is all the parts put together.",
-   "Add: 5 + 4.",
-   "So 5 + 4 = 9. The Swim total is 9."
+   "8 + 7 = 15. This is Swim.",
+   "3 + 6 = 9. This is Run.",
+   "How many more? Subtract Run from Swim.",
+   "So 15 − 9 = 6. 15 children chose Swim. 6 more chose Swim than Run."
   ],
-  "why": "A total is the whole, so we add the parts in the row.",
+  "why": "First add each row. Then compare the two totals.",
   "say": [
-   "The total is the whole.",
-   "5 + 4 = 9.",
-   "The Swim total is 9."
+   "8 + 7 = 15.",
+   "3 + 6 = 9.",
+   "15 − 9 = 6."
   ],
-  "answer": "5 + 4 = 9. The Swim total is 9.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "1. 15 children chose Swim. 2. 6 more chose Swim than Run.",
+  "pic": {"fp": "rsuvk2", "make": [["Make the Swim row with counters. Put 8 red for the boys and 7 blue for the girls.", {"k": "gk", "p": [["tf", 8, 7]]}], ["2 blue counters fill the first ten. 8 + 7 = ? How many children chose Swim?", {"k": "gk", "p": [["tf", 8, 7]]}], ["Now make the Run row. Put 3 red for the boys and 6 blue for the girls. How many?", {"k": "gk", "p": [["row", ["t", "Run", "n", 24], ["cu", [[3, "r"], [6, "b"]], {"per": 11}]]]}], ["3 + 6 = 9. Line up the 2 rows, Swim on top. How many more are in the Swim row?", {"k": "gk", "p": [["col", ["cu", [[8, "r"], [7, "b"]], {"per": 16}], ["cu", [[3, "r"], [6, "b"]], {"per": 16}]]]}]], "see": [["Question 1 is about Swim. Find the Swim row: 8 boys and 7 girls.", {"k": "own", "marks": [["path", "M3,57 H387 V109 H3 Z", "r"]]}], ["Add the 2 numbers in the Swim row. 8 + 7 = ? Write it for question 1.", [{"k": "own", "marks": [["path", "M3,57 H387 V109 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Swim", "top": "?", "parts": [[8, "8", "b"], [7, "7", "b"]]}]}]], ["Question 2 is about Swim and Run. Find the Run row. 3 + 6 = ?", [{"k": "own", "marks": [["path", "M3,111 H387 V163 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Run", "top": "?", "parts": [[3, "3", "g"], [6, "6", "g"]]}]}]], ["3 + 6 = 9. 9 children chose Run.", [{"k": "own", "marks": [["path", "M3,111 H387 V163 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Run", "top": "9", "parts": [[3, "3", "g"], [6, "6", "g"]]}]}]], ["So compare the 2 rows. Write how many more children chose Swim than Run.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Swim", "parts": [[8, "8", "b"], [7, "7", "b"]]}, {"lab": "Run", "parts": [[9, "9", "g"], [6, "? more", "w", "d"]]}]}]]]},
+  "fill": [
+   "6"
+  ]
  },
  "ido-2": {
   "goal": "We find: the missing number.",
@@ -369,37 +372,21 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how many chose Swim, and how many more than Run.",
+  "goal": "We find: the total for Swim.",
   "steps": [
-   "8 + 7 = 15. This is Swim.",
-   "3 + 6 = 9. This is Run.",
-   "How many more? Subtract Run from Swim.",
-   "So 15 − 9 = 6. 15 children chose Swim. 6 more chose Swim than Run."
+   "Find the Swim row: 5 and 4.",
+   "The total is all the parts put together.",
+   "Add: 5 + 4.",
+   "So 5 + 4 = 9. The Swim total is 9."
   ],
-  "why": "First add each row. Then compare the two totals.",
+  "why": "A total is the whole, so we add the parts in the row.",
   "say": [
-   "8 + 7 = 15.",
-   "3 + 6 = 9.",
-   "15 − 9 = 6."
+   "The total is the whole.",
+   "5 + 4 = 9.",
+   "The Swim total is 9."
   ],
-  "answer": "1. 15 children chose Swim. 2. 6 more chose Swim than Run.",
-  "pic": {
-   "fp": "rsuvk2",
-   "make": [
-    ["Make the Swim row with counters. Put 8 red for the boys and 7 blue for the girls.", {"k": "gk", "p": [["tf", 8, 7]]}],
-    ["2 blue counters fill the first ten. 8 + 7 = ? How many children chose Swim?", {"k": "gk", "p": [["tf", 8, 7]]}],
-    ["Now make the Run row. Put 3 red for the boys and 6 blue for the girls. How many?", {"k": "gk", "p": [["row", ["t", "Run", "n", 24], ["cu", [[3, "r"], [6, "b"]], {"per": 11}]]]}],
-    ["3 + 6 = 9. Line up the 2 rows, Swim on top. How many more are in the Swim row?", {"k": "gk", "p": [["col", ["cu", [[8, "r"], [7, "b"]], {"per": 16}], ["cu", [[3, "r"], [6, "b"]], {"per": 16}]]]}]
-   ],
-   "see": [
-    ["Question 1 is about Swim. Find the Swim row: 8 boys and 7 girls.", {"k": "own", "marks": [["path", "M3,57 H387 V109 H3 Z", "r"]]}],
-    ["Add the 2 numbers in the Swim row. 8 + 7 = ? Write it for question 1.", [{"k": "own", "marks": [["path", "M3,57 H387 V109 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Swim", "top": "?", "parts": [[8, "8", "b"], [7, "7", "b"]]}]}]],
-    ["Question 2 is about Swim and Run. Find the Run row. 3 + 6 = ?", [{"k": "own", "marks": [["path", "M3,111 H387 V163 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Run", "top": "?", "parts": [[3, "3", "g"], [6, "6", "g"]]}]}]],
-    ["3 + 6 = 9. 9 children chose Run.", [{"k": "own", "marks": [["path", "M3,111 H387 V163 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Run", "top": "9", "parts": [[3, "3", "g"], [6, "6", "g"]]}]}]],
-    ["So compare the 2 rows. Write how many more children chose Swim than Run.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Swim", "parts": [[8, "8", "b"], [7, "7", "b"]]}, {"lab": "Run", "parts": [[9, "9", "g"], [6, "? more", "w", "d"]]}]}]]
-   ]
-  },
-  "fill": ["6"]
+  "answer": "5 + 4 = 9. The Swim total is 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
   "goal": "We decide: is the Girls total 9?",

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Read the key and draw 1 circle for each one.", "ask": "What does 1 circle show?", "look_for": {"right": "1 circle shows 1 sock.", "mistake": "Draws circles of different sizes."}},
   {"n": 8, "say": "Use the numbers to draw the circles.", "ask": "How many circles for spotted socks?", "look_for": {"right": "spotted 5, striped 4, plain 6 circles", "mistake": "Writes the number 5 in the box, not 5 circles."}},
   {"n": 9, "say": "Count the animals, then draw the circles.", "ask": "How many cats are there?", "look_for": {"right": "cat 4, dog 6, bird 3 circles", "mistake": "Says 5 dogs: misses one dog in the long line."}},
-  {"n": 10, "say": "Count the tally, then draw the circles.", "ask": "How many tally marks for apple?", "look_for": {"right": "apple 7, banana 3, pear 5 circles", "mistake": "Counts a group of 5 tally marks as 1."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many tally marks for apple?", "look_for": {"right": "Talal: apple 7, banana 3, pear 5 circles", "mistake": "Reem: counts a group of 5 as 1."}},
   {"n": 11, "say": "Look at the tennis row and count the squares.", "ask": "How many squares are in the tennis row?", "look_for": {"right": "0 children", "mistake": "Says 1 because the row has a name."}},
   {"n": 12, "say": "1 circle is 1 vote.", "ask": "How many circles for yellow?", "look_for": {"right": "blue 6, yellow 7, green 5 circles", "mistake": "Draws 6 circles for yellow: stops one short of 7."}},
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many circles for red?", "look_for": {"right": "4 circles", "mistake": "Draws 1 circle for the whole group."}},

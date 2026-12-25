@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count 2 hundreds, 5 tens and 9 ones.", "ask": "What are 2 hundreds worth?", "look_for": {"right": "259 = 200 + 50 + 9", "mistake": "Writes 2 + 5 + 9: uses the digits, not their values."}},
   {"n": 9, "say": "I put the hundreds first, then the tens and ones.", "ask": "Which part is the hundreds?", "look_for": {"right": "182 = 100 + 80 + 2", "mistake": "Writes 1 + 8 + 2: uses the digits, not their values."}},
   {"n": 10, "say": "609 has 0 tens, so I write 600 + 9.", "ask": "How many tens in 609?", "look_for": {"right": "609 = 600 + 9", "mistake": "Writes 60 + 9: misses the hundreds."}},
-  {"n": 11, "say": "Let's write the value of each part of 538.", "ask": "What are 5 hundreds worth?", "look_for": {"right": "538 = 500 + 30 + 8", "mistake": "Writes 5 + 3 + 8: uses the digits."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What are 5 hundreds worth?", "look_for": {"right": "Nasser: 538 = 500 + 30 + 8", "mistake": "Mariam: uses the digits, not their values."}},
   {"n": 12, "say": "Let's read the number on each counter.", "ask": "What is each counter worth?", "look_for": {"right": "425 = 400 + 20 + 5", "mistake": "Writes 11: counts every counter as 1, not by its value."}},
   {"n": 13, "say": "Let's find the missing parts of 735.", "ask": "What is the 3 worth?", "look_for": {"right": "30 and 5: 735 = 700 + 30 + 5", "mistake": "Writes 3 and 5: forgets 3 tens is 30."}},
   {"n": 14, "say": "Let's count the hundreds, tens and ones.", "ask": "How many tens are there?", "look_for": {"right": "631 = 600 + 30 + 1", "mistake": "Writes 6 + 3 + 1: counts the blocks, not their values."}},

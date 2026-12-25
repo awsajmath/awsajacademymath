@@ -1,0 +1,11 @@
+{
+ "id": "PK_Find_2_D_shapes_within_3_D_shapes",
+ "module": "pk_find_2_d_shapes_within_3_d_shapes",
+ "gap": "The Exit and You Do 1 give a print and ask which 3-D shape made it. Both I Do problems only go from the 3-D shape to its face.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-2"
+  ]
+ ]
+}

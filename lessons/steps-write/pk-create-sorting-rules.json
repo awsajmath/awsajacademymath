@@ -173,28 +173,19 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the rule for this set.",
+  "goal": "We find: the one that does not belong.",
   "steps": [
-   "Look at all the buttons in the set.",
-   "Count the holes in each button. How many?",
-   "So the rule is: all have 2 holes."
+   "Look at the 4 things. Say each name.",
+   "Is it a fruit? Touch each one.",
+   "So the car is not a fruit. Circle it."
   ],
-  "why": "The colors are different, but each button has 2 holes.",
+  "why": "The other 3 are fruit. We can eat them.",
   "say": [
-   "1, 2. Two holes.",
-   "My rule is: all have 2 holes."
+   "Fruit, fruit, fruit.",
+   "The car is not a fruit."
   ],
-  "answer": "My rule is: all the buttons have 2 holes.",
-  "pic": {
-   "fp": "1qkq9u4",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 352, 202]},
-    {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["oval", 31, 88, 34, 22], ["oval", 115, 88, 34, 22], ["oval", 199, 86, 34, 22], ["oval", 283, 88, 34, 22], ["t", 60, 144, "?", "k", 32], ["t", 135, 144, "?", "k", 32], ["t", 213, 144, "?", "k", 32], ["t", 288, 144, "?", "k", 32]]},
-    {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["t", 60, 144, "2", "b", 38], ["t", 135, 144, "2", "b", 38], ["t", 213, 144, "2", "b", 38], ["t", 288, 144, "2", "b", 38]]}
-   ]
-  }
+  "answer": "The car does not belong. It is not a fruit.",
+  "pic": {"fp": "11kvv0t", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 570, 176]}, {"k": "own", "crop": [-6, -6, 570, 176], "marks": [["t", 60, 144, "?", "k", 32], ["t", 206, 144, "?", "k", 32], ["t", 352, 144, "?", "k", 32], ["t", 498, 144, "?", "k", 32]]}, {"k": "own", "crop": [-6, -6, 570, 176], "marks": [["t", 60, 144, "fruit", "k", 30], ["t", 206, 144, "fruit", "k", 30], ["t", 352, 144, "fruit", "k", 30], ["path", "M449 -2h98a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We find: the rule for this set.",
@@ -246,28 +237,19 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: the one that does not belong.",
+  "goal": "We find: the rule for this set.",
   "steps": [
-   "Look at the 4 things. Say each name.",
-   "Is it a fruit? Touch each one.",
-   "So the car is not a fruit. Circle it."
+   "Look at all the buttons in the set.",
+   "Count the holes in each button. How many?",
+   "So the rule is: all have 2 holes."
   ],
-  "why": "The other 3 are fruit. We can eat them.",
+  "why": "The colors are different, but each button has 2 holes.",
   "say": [
-   "Fruit, fruit, fruit.",
-   "The car is not a fruit."
+   "1, 2. Two holes.",
+   "My rule is: all have 2 holes."
   ],
-  "answer": "The car does not belong. It is not a fruit.",
-  "pic": {
-   "fp": "11kvv0t",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 570, 176]},
-    {"k": "own", "crop": [-6, -6, 570, 176], "marks": [["t", 60, 144, "?", "k", 32], ["t", 206, 144, "?", "k", 32], ["t", 352, 144, "?", "k", 32], ["t", 498, 144, "?", "k", 32]]},
-    {"k": "own", "crop": [-6, -6, 570, 176], "marks": [["t", 60, 144, "fruit", "k", 30], ["t", 206, 144, "fruit", "k", 30], ["t", 352, 144, "fruit", "k", 30], ["path", "M449 -2h98a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "My rule is: all the buttons have 2 holes.",
+  "pic": {"fp": "1qkq9u4", "first": true, "see": [], "write": [{"k": "own", "crop": [-2, -2, 352, 202]}, {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["oval", 31, 88, 34, 22], ["oval", 115, 88, 34, 22], ["oval", 199, 86, 34, 22], ["oval", 283, 88, 34, 22], ["t", 60, 144, "?", "k", 32], ["t", 135, 144, "?", "k", 32], ["t", 213, 144, "?", "k", 32], ["t", 288, 144, "?", "k", 32]]}, {"k": "own", "crop": [-2, -2, 352, 202], "marks": [["t", 60, 144, "2", "b", 38], ["t", 135, 144, "2", "b", 38], ["t", 213, 144, "2", "b", 38], ["t", 288, 144, "2", "b", 38]]}]}
  },
  "wedo-3": {
   "goal": "We find: the button that can go in the set.",

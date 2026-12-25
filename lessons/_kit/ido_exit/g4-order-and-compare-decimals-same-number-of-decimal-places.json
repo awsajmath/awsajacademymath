@@ -1,0 +1,307 @@
+{
+ "id": "G4_Order_and_compare_decimals_same_number_of_decimal_places",
+ "module": "g4_order_and_compare_decimals_same_number_of_decimal_places",
+ "gap": "The Exit puts 4 decimals in order and compares equal decimals (0.4 and 0.40). The I Do problems only compare 2 numbers that are not equal.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"Write &gt;, &lt; or =. Then write the 4 numbers in ascending order.\", svg=pvrows([\"0.500\", \"0.518\", \"0.481\", \"0.516\"], zeros={0: [\"h\", \"th\"]}, cw=130, rh=32, fs=24), work=AN((fr(\"0.5 {B} 0.500\") + fr(\"{B}, {B}, {B}, {B}\")).replace(\"<p class=\\\"frame\\\"\", \"<p class=\\\"frame\\\" style=\\\"line-height:10mm;font-size:12pt\\\"\"), \"=\", \"0.481\", \"0.5\", \"0.516\", \"0.518\"), a=\"0.5 = 0.500. 0.481, 0.5, 0.516, 0.518\", notes=\"0.5 = 0.500: the red 0s do not change the value. Tenths: 4 is less than 5, so 0.481 is first. Hundredths: 0 then 1 and 1. Thousandths: 6 then 8.\")",
+   "g": {
+    "intro": "In this problem we order 4 decimals. One has fewer digits.",
+    "teach": "0.5 = 0.500, so we can line up all the digits. 0.481 is first: 4 tenths. Then 0.500, 0.516, 0.518.",
+    "how": [
+     "Write 0.5 as 0.500. They are equal.",
+     "Tenths: 0.481 has 4, so it is the smallest.",
+     "Hundredths: 0.500 has 0, so it is next.",
+     "Thousandths: 6 is less than 8. 0.516, then 0.518."
+    ],
+    "say": "0.5 is [equal] to 0.500. / *Ascending* means / smallest first. | [0.481], [0.5], / [0.516], [0.518].",
+    "tier": "Fewer: order 0.5, 0.481 and 0.518 first. Then put in 0.516.",
+    "watch": "Putting 0.5 first because it has fewer digits. Response: “Write 0.5 as 0.500. How many tenths?”",
+    "concrete": [
+     "Write the 4 numbers on cards.",
+     "Put 5 tenths counters on the chart: 0.5 and 0.500 look the same.",
+     "Sort the cards: tenths, then hundredths, then thousandths."
+    ],
+    "visual": [
+     "Draw the chart. Write 1 number in each row.",
+     "Number line 0.48 to 0.52: mark all 4."
+    ],
+    "words": "Put a 0 in each empty place. The value stays the same.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0.48,
+      "to": 0.52,
+      "step": 0.01,
+      "marks": [
+       0.481,
+       0.5,
+       0.516,
+       0.518
+      ],
+      "decimals": 3
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "0.500"
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "rows": [
+       "0.500",
+       "0.518",
+       "0.481",
+       "0.516"
+      ],
+      "data": [
+       [
+        0,
+        5,
+        0,
+        0
+       ],
+       [
+        0,
+        5,
+        1,
+        8
+       ],
+       [
+        0,
+        4,
+        8,
+        1
+       ],
+       [
+        0,
+        5,
+        1,
+        6
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "0.5 = 0.500. Now all 4 numbers have 3 decimal places.",
+    "ask": "What is the order from smallest?",
+    "right": "0.481, 0.5, 0.516, 0.518",
+    "mistake": "Puts 0.5 first: thinks fewer digits is less."
+   },
+   "steps": {
+    "goal": "We find: >, < or = for 0.5 and 0.500, then the order.",
+    "steps": [
+     "Write 0.5 as 0.500. The 0s do not change the value: 0.5 = 0.500.",
+     "Compare the tenths: 0.481 has 4 tenths. It is the smallest.",
+     "Compare the hundredths of the other 3: 0.500 has 0. It is next.",
+     "Compare the thousandths of 0.518 and 0.516: 6 is less than 8.",
+     "So the order is 0.481, 0.5, 0.516, 0.518."
+    ],
+    "why": "0.5 is 5 tenths. 0.500 is 5 tenths, 0 hundredths and 0 thousandths. It is the same number.",
+    "say": [
+     "0.5 = 0.500.",
+     "Start at the left.",
+     "Same digits? Go to the next column."
+    ],
+    "answer": "0.5 = 0.500. The order is 0.481, 0.5, 0.516, 0.518.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put 5 tenths on the chart. This is 0.5.",
+       {
+        "k": "pv",
+        "cols": "O . t h th",
+        "cnt": [
+         {
+          "t": 5
+         }
+        ]
+       }
+      ],
+      [
+       "Write 0 in the empty hundredths and thousandths. Did the value change?",
+       {
+        "k": "pv",
+        "rows": [
+         "0.5",
+         "0.500"
+        ],
+        "cols": "O . t h th",
+        "hl": [
+         "h",
+         "th"
+        ]
+       }
+      ],
+      [
+       "No. Now write the 4 numbers on cards. Look at the tenths.",
+       {
+        "k": "cards",
+        "items": [
+         "0.500",
+         "0.518",
+         "0.481",
+         "0.516"
+        ],
+        "w": 4
+       }
+      ],
+      [
+       "Which card has only 4 tenths? Put it first.",
+       {
+        "k": "cards",
+        "items": [
+         "0.500",
+         "0.518",
+         "0.481",
+         "0.516"
+        ],
+        "w": 4,
+        "now": [
+         2
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Write the 4 numbers in 1 chart. Start at the tenths.",
+       {
+        "k": "pv",
+        "rows": [
+         "0.500",
+         "0.518",
+         "0.481",
+         "0.516"
+        ],
+        "cols": "O . t h th",
+        "hl": [
+         "t"
+        ]
+       }
+      ],
+      [
+       "0.481 has 4 tenths. It is first. Now look at the hundredths.",
+       {
+        "k": "pv",
+        "rows": [
+         "0.500",
+         "0.518",
+         "0.516"
+        ],
+        "cols": "O . t h th",
+        "hl": [
+         "h"
+        ]
+       }
+      ],
+      [
+       "0.500 has 0 hundredths. It is next. Now look at the thousandths.",
+       {
+        "k": "pv",
+        "rows": [
+         "0.518",
+         "0.516"
+        ],
+        "cols": "O . t h th",
+        "hl": [
+         "th"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "0.5",
+         "0.500"
+        ],
+        "cols": "O . t h th"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "0.5 = 0.500"
+        ]
+       }
+      ],
+      {
+       "k": "pv",
+       "rows": [
+        "0.500",
+        "0.518",
+        "0.481",
+        "0.516"
+       ],
+       "cols": "O . t h th",
+       "hl": [
+        "t"
+       ]
+      },
+      {
+       "k": "pv",
+       "rows": [
+        "0.500",
+        "0.518",
+        "0.516"
+       ],
+       "cols": "O . t h th",
+       "hl": [
+        "h"
+       ]
+      },
+      {
+       "k": "pv",
+       "rows": [
+        "0.518",
+        "0.516"
+       ],
+       "cols": "O . t h th",
+       "hl": [
+        "th"
+       ]
+      },
+      [
+       {
+        "k": "pv",
+        "rows": [
+         "0.481",
+         "0.500",
+         "0.516",
+         "0.518"
+        ],
+        "cols": "O . t h th"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "0.481 < 0.5 < 0.516 < 0.518"
+        ],
+        "size": 30
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "4 number cards, 1 place value chart",
+   "show": [
+    "="
+   ]
+  }
+ }
+}

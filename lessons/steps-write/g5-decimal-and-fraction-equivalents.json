@@ -91,20 +91,23 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-2": {
-  "goal": "We find: 2/5 as a decimal, with denominator 100.",
+  "goal": "We find: 4/5 and 123/500 as decimals.",
   "steps": [
-   "2/5 is 2 fifths.",
-   "Make the denominator 100: 5 × 20 = 100.",
-   "Multiply the top by 20 too.",
-   "So 2/5 = 40/100 = 0.40 = 0.4."
+   "4/5: 5 × 20 = 100. Multiply the top by 20 too.",
+   "4 × 20 = 80. 80 hundredths is 0.80 = 0.8.",
+   "123/500: 500 × 2 = 1,000. Multiply the top by 2 too.",
+   "123 × 2 = 246. We have 246 thousandths.",
+   "So 4/5 = 80/100 = 0.8 and 123/500 = 246/1000 = 0.246."
   ],
-  "why": "5 × 20 = 100, so 2 fifths is 40 hundredths.",
+  "why": "We multiply the top and the bottom by the same number, so the value stays the same.",
   "say": [
-   "Make the denominator 100.",
-   "2/5 is 40/100.",
-   "That is 0.4."
+   "Make 100 or 1,000.",
+   "Do the same to the top.",
+   "Read the decimal."
   ],
-  "answer": "2/5 = 40/100 = 0.4."
+  "answer": "4/5 = 80/100 = 0.8 and 123/500 = 246/1000 = 0.246.",
+  "pic": {"make": [["Take a fifths strip. 4 of the 5 parts are 4/5.", {"k": "frac", "items": [[4, 5, "4/5"]]}], ["1 part covers 20 squares of a hundred square. How many squares do 4 parts cover?", [{"k": "sq100", "n": 20, "names": ["1/5 = 20/100"]}, {"k": "eq", "rows": ["4 × 20 = ?"], "size": 36}]], ["Now 123/500. Put counters for 246 thousandths on the chart.", {"k": "pv", "cols": "O t h th", "cnt": [{"t": 2, "h": 4, "th": 6}]}]], "see": [["4/5: what number times 5 makes 100?", {"k": "tab", "head": ["", "fraction", "hundredths"], "rows": [["top", "4", "?"], ["bottom", "5", "100"]], "first": true}], ["5 × 20 = 100. Multiply the top by 20 too. 4 × 20 = ?", {"k": "tab", "head": ["", "fraction", "hundredths"], "rows": [["top", "4", "?"], ["bottom", "5", "100"]], "first": true, "top": [[1, 2, "× 20"]]}], ["123/500: 500 does not go into 100. What number times 500 makes 1,000?", {"k": "tab", "head": ["", "fraction", "thousandths"], "rows": [["top", "123", "?"], ["bottom", "500", "1,000"]], "first": true}], ["500 × 2 = 1,000. Multiply the top by 2 too. 123 × 2 = ?", {"k": "tab", "head": ["", "fraction", "thousandths"], "rows": [["top", "123", "?"], ["bottom", "500", "1,000"]], "first": true, "top": [[1, 2, "× 2"]]}], ["Thousandths have 3 decimal places. Put the 3 digits in t, h and th.", {"k": "pv", "cols": "O t h th", "rows": ["0.___"], "hl": ["t", "h", "th"]}]]},
+  "keep": [{"k": "tab", "head": ["", "fraction", "hundredths"], "rows": [["top", "4", "?"], ["bottom", "5", "100"]], "first": true, "top": [[1, 2, "× 20"]]}, {"k": "sq100", "n": 80, "names": ["80 of 100 = 0.8"]}, {"k": "tab", "head": ["", "fraction", "thousandths"], "rows": [["top", "123", "?"], ["bottom", "500", "1,000"]], "first": true, "top": [[1, 2, "× 2"]]}, {"k": "tab", "head": ["", "fraction", "thousandths"], "rows": [["top", "123", "246"], ["bottom", "500", "1,000"]], "first": true, "top": [[1, 2, "× 2"]]}, {"k": "eq", "rows": ["4/5 = 80/100 = 0.8", "123/500 = 246/1000 = 0.246"], "size": 34}]
  },
  "wedo-0": {
   "goal": "We find: 7/20 as a decimal.",

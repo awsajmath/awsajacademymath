@@ -54,23 +54,22 @@
   "answer": "2/5 + 4/5 = 6/5 = 1 1/5"
  },
  "ido-1": {
-  "goal": "We find: 3/8 + 3/8 + 7/8.",
+  "goal": "We find: 2 − 3/8.",
   "steps": [
-   "Draw 2 bars, each in 8 equal parts. Shade 3 eighths in orange.",
-   "Shade 3 eighths more in green and 7 eighths more in purple, next to the orange parts.",
-   "The parts are all eighths. Add the numerators. The denominator stays 8.",
-   "8 eighths make 1 whole. Ring the full bar.",
-   "So 3 + 3 + 7 = 13: 3/8 + 3/8 + 7/8 = 13/8 = 1 5/8."
+   "Draw 2 bars for 2 wholes. Split each bar into 8 equal parts.",
+   "1 whole is 8/8. Cross out 3/8 of the second bar.",
+   "Count the parts left in the second bar: 8 − 3 = 5.",
+   "Count the full bars that are left: 1.",
+   "So 1 whole and 5 eighths are left: 2 − 3/8 = 1 5/8."
   ],
-  "why": "The parts are all eighths. We count them, and the denominator stays 8. 8 eighths make 1 whole.",
+  "why": "1 whole is 8 eighths. We can take eighths away from it.",
   "say": [
-   "Eighths stay eighths.",
-   "I add the numerators.",
-   "The denominator stays 8.",
-   "8 eighths make 1 whole."
+   "1 whole is 8 eighths.",
+   "Cross out 3 eighths.",
+   "1 whole and 5 eighths are left."
   ],
-  "answer": "3/8 + 3/8 + 7/8 = 13/8 = 1 5/8",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "2 − 3/8 = 1 5/8",
+  "pic": {"first": 1, "make": [["Put down 2 whole strips. Each one is 8 eighths.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}], ["Take 3 eighths away from the second strip. How many eighths are left there?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"]]}]}], ["5 eighths are left. How many whole strips are left?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": ""}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"]], "lab": "5/8"}]}]], "see": [["Draw 2 bars. Cut each bar into 8 equal parts.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}], ["Cross out 3 eighths of the second bar. 8 − 3 = ?", [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"]]}]}, {"k": "eq", "rows": ["8 − 3 = ?"]}]], ["5 eighths are left there. Now look at the first bar. Is it full?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": ""}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"]], "lab": "5/8"}]}]], "write": [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"]]}]}, {"k": "eq", "rows": ["8/8 − 3/8 = ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": ""}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"]], "lab": "5/8"}]}, {"k": "eq", "rows": ["8/8 − 3/8 = 5/8"]}], {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "1"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"]], "lab": "5/8"}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "1"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"]], "lab": "5/8"}]}, {"k": "eq", "rows": ["2 − 3/8 = 1 5/8"]}]]}
  },
  "ido-2": {
   "goal": "We find: 11/8 − 2/8.",

@@ -1,0 +1,139 @@
+{
+ "id": "G1_Measure_in_centimetres",
+ "module": "g1_measure_in_centimetres",
+ "gap": "In the Exit's second question the line starts over cube 3, not at the first cube. In every I Do the object starts at the first cube.",
+ "new": {
+  "ido-1": {
+   "item": "dict(wide=True, prompt=\"The brush starts over cube 2. How many cubes long is it?\", svg=hm(\"brush\", 10, start=1, n=12, ask=\"len\"), work=\"\", a=\"10 cubes\", notes=\"Point to the start of the brush: over cube 2. Cube 1 is not under the brush. Count only the green cubes: 1 to 10.\")",
+   "g": {
+    "intro": "In this problem the brush starts over cube 2.",
+    "teach": "The length is the cubes under the brush only. We do not count cube 1 or cube 12.",
+    "how": [
+     "Find the start of the brush: over cube 2.",
+     "Cross out the gray cubes.",
+     "Count only the green cubes: 1 to 10.",
+     "Write 10."
+    ],
+    "say": "I count only / the cubes *under* / the brush. | It is [10] cubes long.",
+    "tier": "Give the first step: cross out cube 1 and cube 12. Student counts the green cubes.",
+    "watch": "Writing 11. Response: “Is cube 1 under the brush?”",
+    "concrete": [
+     "Put 12 cubes in a row.",
+     "Lay a brush over cubes 2 to 11.",
+     "Take away cube 1 and cube 12. Count the cubes left: 10."
+    ],
+    "visual": [
+     "Point to the 2 dashed lines: the start and the end.",
+     "Make a dot on each cube between the lines.",
+     "Count the dots: 10."
+    ],
+    "words": "Where does the brush start? Count from there: 1, 2, 3.",
+    "best": [
+     {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "brush",
+        "len": 10,
+        "color": "blue"
+       }
+      ],
+      "unit": "cubes",
+      "units": true
+     },
+     {
+      "k": "numrods",
+      "rods": [
+       10
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 12,
+      "labels": "all",
+      "jumps": [
+       [
+        1,
+        2,
+        ""
+       ],
+       [
+        2,
+        3,
+        ""
+       ],
+       [
+        3,
+        4,
+        ""
+       ],
+       [
+        4,
+        5,
+        ""
+       ],
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Start where the brush starts. Count only the cubes under it.",
+    "ask": "Is cube 1 under the brush?",
+    "right": "10 cubes",
+    "mistake": "Writes 11: counts cube 1 too."
+   },
+   "steps": {
+    "goal": "We find: how many cubes long the brush is.",
+    "steps": [
+     "The brush starts over cube 2, not cube 1.",
+     "Cube 1 and cube 12 are not under the brush.",
+     "Count only the green cubes. Touch each one once.",
+     "So the brush is 10 cubes long, not 11."
+    ],
+    "why": "We count only the cubes under the brush.",
+    "say": [
+     "Look under the brush.",
+     "Count the green cubes.",
+     "It is 10 cubes long."
+    ],
+    "answer": "The brush is 10 cubes long."
+   },
+   "materials": "12 same-size cubes, 1 paintbrush",
+   "show": [
+    "10"
+   ]
+  }
+ }
+}

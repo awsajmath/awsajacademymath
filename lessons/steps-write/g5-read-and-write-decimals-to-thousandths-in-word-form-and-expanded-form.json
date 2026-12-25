@@ -67,22 +67,28 @@
   "answer": "456 thousandths (four hundred fifty-six thousandths); 0.456 = 0.4 + 0.05 + 0.006."
  },
  "ido-1": {
-  "goal": "We find: 3.27 in word form and in expanded form.",
+  "boxes": [
+   "4",
+   "6",
+   "2",
+   "462"
+  ],
+  "goal": "We find: 7.462 in expanded form with fractions, then in words.",
   "steps": [
-   "Write 3.27 in a place value chart.",
-   "Say the whole number before the point. Then say \"and\".",
-   "Say the digits after the point as one number. The last digit is in the hundredths: say \"hundredths\".",
-   "Expanded form: the 3 is in the ones, the 2 in the tenths, the 7 in the hundredths.",
-   "Write each value: 0, the decimal point, a 0 for each empty place, then the digit.",
-   "So 3.27 is three and twenty-seven hundredths, and 3.27 = 3 + 0.2 + 0.07."
+   "Write 7.462 in a place value chart.",
+   "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
+   "Write each missing digit in its box.",
+   "Words: say the whole number, then \"and\".",
+   "Say the digits after the point as one number, then \"thousandths\".",
+   "So the boxes are 4, 6 and 2. In words: seven and four hundred sixty-two thousandths."
   ],
-  "why": "\"And\" stands for the decimal point. Each digit is worth that many of its column.",
+  "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
   "say": [
+   "Each digit times its place.",
    "Whole number, then \"and\".",
-   "Then say \"hundredths\".",
-   "3 + 0.2 + 0.07."
+   "Then say \"thousandths\"."
   ],
-  "answer": "3 and 27 hundredths (three and twenty-seven hundredths); 3.27 = 3 + 0.2 + 0.07."
+  "answer": "7.462 = 7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1000. Seven and four hundred sixty-two thousandths."
  },
  "ido-2": {
   "goal": "We find: 5 + 0.3 + 0.008 as one number.",
@@ -267,23 +273,22 @@
   "answer": "3 + 0.4 + 0.06 = 3.46."
  },
  "youdo-4": {
-  "boxes": ["4", "6", "2", "462"],
-  "goal": "We find: 7.462 in expanded form with fractions, then in words.",
+  "goal": "We find: 3.27 in word form and in expanded form.",
   "steps": [
-   "Write 7.462 in a place value chart.",
-   "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
-   "Write each missing digit in its box.",
-   "Words: say the whole number, then \"and\".",
-   "Say the digits after the point as one number, then \"thousandths\".",
-   "So the boxes are 4, 6 and 2. In words: seven and four hundred sixty-two thousandths."
+   "Write 3.27 in a place value chart.",
+   "Say the whole number before the point. Then say \"and\".",
+   "Say the digits after the point as one number. The last digit is in the hundredths: say \"hundredths\".",
+   "Expanded form: the 3 is in the ones, the 2 in the tenths, the 7 in the hundredths.",
+   "Write each value: 0, the decimal point, a 0 for each empty place, then the digit.",
+   "So 3.27 is three and twenty-seven hundredths, and 3.27 = 3 + 0.2 + 0.07."
   ],
-  "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
+  "why": "\"And\" stands for the decimal point. Each digit is worth that many of its column.",
   "say": [
-   "Each digit times its place.",
    "Whole number, then \"and\".",
-   "Then say \"thousandths\"."
+   "Then say \"hundredths\".",
+   "3 + 0.2 + 0.07."
   ],
-  "answer": "7.462 = 7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1000. Seven and four hundred sixty-two thousandths."
+  "answer": "3 and 27 hundredths (three and twenty-seven hundredths); 3.27 = 3 + 0.2 + 0.07."
  },
  "youdo-5": {
   "goal": "We find: 8.502 in expanded form.",

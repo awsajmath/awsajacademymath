@@ -175,30 +175,19 @@
   }
  },
  "ido-1": {
-  "goal": "We find: the shape of the faces on the cylinder.",
+  "goal": "We find: the shape that made the print.",
   "steps": [
-   "Look at the cylinder.",
-   "Touch the flat face on top.",
-   "Put it in paint. Print it. What shape?",
-   "So the flat faces are circles."
+   "Look at the print. What shape is it?",
+   "A square. Which shape has a square face?",
+   "So the cube made it. Circle the cube."
   ],
-  "why": "The flat ends of a cylinder are circles. The side is curved.",
+  "why": "A cube has square faces, so it makes a square print.",
   "say": [
-   "Touch the flat end.",
-   "The print is a circle."
+   "The print is a square.",
+   "The cube made it."
   ],
-  "answer": "The flat faces on the cylinder are circles.",
-  "pic": {
-   "fp": "1ne089y",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, 0, 490, 252], "marks": [["fill", 338, 30, 141, 190, "w"], ["t", 408.5, 125.0, "?", "k", 60]]},
-    {"k": "own", "crop": [0, 0, 490, 252], "marks": [["fill", 338, 30, 141, 190, "w"], ["t", 408.5, 125.0, "?", "k", 60], ["path", "M14.0 39.7a75.6 25.7 0 1 0 151.2 0a75.6 25.7 0 1 0 -151.2 0Z", "y"]]},
-    {"k": "own", "crop": [0, 0, 490, 252], "marks": [["fill", 338, 30, 141, 190, "w"], ["t", 408.5, 125.0, "?", "k", 60], ["paint", "M14.0 39.7a75.6 25.7 0 1 0 151.2 0a75.6 25.7 0 1 0 -151.2 0Z", "b", 1]]},
-    {"k": "own", "crop": [0, 0, 490, 252], "marks": [["paint", "M14.0 39.7a75.6 25.7 0 1 0 151.2 0a75.6 25.7 0 1 0 -151.2 0Z", "b", 1], ["path", "M351 31h118a14 14 0 0 1 14 14v168a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-168a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The cube made the print. Its faces are squares.",
+  "pic": {"fp": "1299v7s", "first": true, "see": [], "write": [{"k": "own", "crop": [0, -8, 608, 304], "marks": [["path", "M243 -3h122a14 14 0 0 1 14 14v122a14 14 0 0 1 -14 14h-122a14 14 0 0 1 -14 -14v-122a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [0, -8, 608, 304], "marks": [["path", "M17.3 267.2L74.5 280.6L74.5 218.1L17.3 204.7Z", "y"], ["path", "M191.0 194.1a33.2 11.3 0 1 0 66.4 0a33.2 11.3 0 1 0 -66.4 0Z", "y"], ["path", "M342.5 267.4a41.4 13.2 0 1 0 82.8 0a41.4 13.2 0 1 0 -82.8 0Z", "y"], ["path", "M495.4 250.7L570.4 265.7L570.4 228.6L495.4 213.7Z", "y"]]}, {"k": "own", "crop": [0, -8, 608, 304], "marks": [["path", "M20 174h87a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-87a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-0": {
   "goal": "We find: the shape of the faces on the rectangular prism.",
@@ -254,28 +243,20 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: the shape that made the print.",
+  "goal": "We find: the shape of the faces on the cylinder.",
   "steps": [
-   "Look at the print. What shape is it?",
-   "A square. Which shape has a square face?",
-   "So the cube made it. Circle the cube."
+   "Look at the cylinder.",
+   "Touch the flat face on top.",
+   "Put it in paint. Print it. What shape?",
+   "So the flat faces are circles."
   ],
-  "why": "A cube has square faces, so it makes a square print.",
+  "why": "The flat ends of a cylinder are circles. The side is curved.",
   "say": [
-   "The print is a square.",
-   "The cube made it."
+   "Touch the flat end.",
+   "The print is a circle."
   ],
-  "answer": "The cube made the print. Its faces are squares.",
-  "pic": {
-   "fp": "1299v7s",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, -8, 608, 304], "marks": [["path", "M243 -3h122a14 14 0 0 1 14 14v122a14 14 0 0 1 -14 14h-122a14 14 0 0 1 -14 -14v-122a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [0, -8, 608, 304], "marks": [["path", "M17.3 267.2L74.5 280.6L74.5 218.1L17.3 204.7Z", "y"], ["path", "M191.0 194.1a33.2 11.3 0 1 0 66.4 0a33.2 11.3 0 1 0 -66.4 0Z", "y"], ["path", "M342.5 267.4a41.4 13.2 0 1 0 82.8 0a41.4 13.2 0 1 0 -82.8 0Z", "y"], ["path", "M495.4 250.7L570.4 265.7L570.4 228.6L495.4 213.7Z", "y"]]},
-    {"k": "own", "crop": [0, -8, 608, 304], "marks": [["path", "M20 174h87a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-87a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The flat faces on the cylinder are circles.",
+  "pic": {"fp": "1ne089y", "first": true, "see": [], "write": [{"k": "own", "crop": [0, 0, 490, 252], "marks": [["fill", 338, 30, 141, 190, "w"], ["t", 408.5, 125.0, "?", "k", 60]]}, {"k": "own", "crop": [0, 0, 490, 252], "marks": [["fill", 338, 30, 141, 190, "w"], ["t", 408.5, 125.0, "?", "k", 60], ["path", "M14.0 39.7a75.6 25.7 0 1 0 151.2 0a75.6 25.7 0 1 0 -151.2 0Z", "y"]]}, {"k": "own", "crop": [0, 0, 490, 252], "marks": [["fill", 338, 30, 141, 190, "w"], ["t", 408.5, 125.0, "?", "k", 60], ["paint", "M14.0 39.7a75.6 25.7 0 1 0 151.2 0a75.6 25.7 0 1 0 -151.2 0Z", "b", 1]]}, {"k": "own", "crop": [0, 0, 490, 252], "marks": [["paint", "M14.0 39.7a75.6 25.7 0 1 0 151.2 0a75.6 25.7 0 1 0 -151.2 0Z", "b", 1], ["path", "M351 31h118a14 14 0 0 1 14 14v168a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-168a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-3": {
   "goal": "We find: 2 shapes that make this print.",

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Look at the bars: how many twelfths fit under one sixth.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What fraction is equal to 1/6?",
    "look_for": {
-    "right": "1/6 = 2/12",
-    "mistake": "Writes 1/12: changes only the bottom."
+    "right": "Hessa: 1/6 = 2/12",
+    "mistake": "Khalid: changes only the denominator."
    }
   },
   {

@@ -1,0 +1,11 @@
+{
+ "id": "G3_Perimeter_of_polygons",
+ "module": "g3_perimeter_of_polygons",
+ "gap": "The Exit gives a rectangle's perimeter and length and asks for the width. No I Do doubles the length, subtracts and then halves.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-2"
+  ]
+ ]
+}

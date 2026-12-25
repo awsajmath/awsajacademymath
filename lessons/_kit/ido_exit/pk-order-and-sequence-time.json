@@ -1,0 +1,336 @@
+{
+ "id": "PK_Order_and_sequence_time",
+ "module": "pk_order_and_sequence_time",
+ "gap": "The Exit also asks which day comes after Tuesday. I Do 2 only finds a day. No I Do finds the day after.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Find the day after Sunday.\", svg=week({0: \"ball\"}, s=96, qmark=1), a=\"Monday. After Sunday comes Monday.\", notes=\"Point to Sunday: 'On Sunday we play with a ball.' Sing the days and stop: 'Sunday, ...?' Step your finger 1 day along: 'Monday.' All say: 'After Sunday comes Monday.'\")",
+   "g": {
+    "intro": "In this problem we find the day after Sunday.",
+    "teach": "After means the next day. The days always come in the same order.",
+    "how": [
+     "Find Sunday.",
+     "Step 1 day along.",
+     "Say: “After Sunday comes Monday.”"
+    ],
+    "say": "*After* means / the next day. | After Sunday / comes [Monday].",
+    "tier": "Easier: say the days with the teacher. Stop after 2 days: Sunday, Monday.",
+    "watch": "Saying Saturday. Response: “Saturday is before Sunday. After means the next day.”",
+    "concrete": [
+     "Lay 7 day cards on the floor.",
+     "Stand on Sunday.",
+     "Step 1 card along: Monday."
+    ],
+    "visual": [
+     "Point to Sunday on the week strip.",
+     "Draw 1 jump to the next day."
+    ],
+    "words": "Here is Sunday. Which day comes next?",
+    "best": [
+     {
+      "k": "sequencecards",
+      "cards": [
+       "Sunday",
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "mode": "week",
+      "find": "Monday"
+     },
+     {
+      "k": "calendar",
+      "month": "November",
+      "weekStart": "Sunday"
+     },
+     {
+      "k": "timeline",
+      "start": "7:00",
+      "end": "19:00",
+      "ticks": 60,
+      "task": {
+       "t": "line",
+       "a": 0,
+       "b": 6,
+       "tick": 1,
+       "pts": [
+        [
+         0,
+         "Sun",
+         "",
+         "y"
+        ],
+        [
+         1,
+         "Mon",
+         "",
+         "a"
+        ],
+        [
+         2,
+         "Tue",
+         "",
+         "w"
+        ],
+        [
+         3,
+         "Wed",
+         "",
+         "w"
+        ],
+        [
+         4,
+         "Thu",
+         "",
+         "w"
+        ],
+        [
+         5,
+         "Fri",
+         "",
+         "w"
+        ],
+        [
+         6,
+         "Sat",
+         "",
+         "w"
+        ]
+       ],
+       "hops": [
+        [
+         0,
+         1,
+         "the day after",
+         "g"
+        ]
+       ],
+       "steps": [
+        {
+         "say": "Start at [y:Sunday].",
+         "p": 1,
+         "j": 0
+        },
+        {
+         "say": "Jump 1 day more. The day after Sunday is [a:Monday].",
+         "p": 2,
+         "j": 1,
+         "on": 1,
+         "why": "After means the next day.",
+         "echo": "After Sunday comes *Monday*."
+        },
+        {
+         "say": "Then the other days come, in the same order.",
+         "p": 7,
+         "j": 1,
+         "on": 1
+        }
+       ],
+       "ans": [
+        "Monday"
+       ],
+       "h": "After Sunday:",
+       "show": "Monday"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "After means the next day.",
+    "ask": "Which day comes after Sunday?",
+    "right": "Monday. After Sunday comes Monday.",
+    "mistake": "Says Saturday: goes back 1 day."
+   },
+   "steps": {
+    "goal": "We find: the day after Sunday.",
+    "steps": [
+     "Find Sunday. Point to it.",
+     "Step 1 day on. What day is it?",
+     "So after Sunday comes Monday."
+    ],
+    "why": "After means the next day.",
+    "say": [
+     "Sunday, Monday.",
+     "After Sunday comes Monday."
+    ],
+    "answer": "After Sunday comes Monday.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -52,
+       692,
+       204
+      ],
+      "marks": [
+       [
+        "ring",
+        7,
+        2,
+        90,
+        143
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -52,
+       692,
+       204
+      ],
+      "marks": [
+       [
+        "ring",
+        7,
+        2,
+        90,
+        143
+       ],
+       [
+        "path",
+        "M52 -2Q100 -52 148 -2M145.4 -13.7L148 -2L136.4 -5",
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -6,
+       -52,
+       692,
+       204
+      ],
+      "marks": [
+       [
+        "path",
+        "M52 -2Q100 -52 148 -2M145.4 -13.7L148 -2L136.4 -5",
+        "o"
+       ],
+       [
+        "fill",
+        106,
+        52,
+        84,
+        84,
+        "w"
+       ],
+       [
+        "t",
+        148,
+        94,
+        "Mon",
+        "b",
+        30
+       ],
+       [
+        "ring",
+        103,
+        2,
+        90,
+        143,
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "keep": [
+    {
+     "k": "own",
+     "crop": [
+      -6,
+      -52,
+      692,
+      204
+     ],
+     "marks": [
+      [
+       "ring",
+       7,
+       2,
+       90,
+       143
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -6,
+      -52,
+      692,
+      204
+     ],
+     "marks": [
+      [
+       "ring",
+       7,
+       2,
+       90,
+       143
+      ],
+      [
+       "path",
+       "M52 -2Q100 -52 148 -2M145.4 -13.7L148 -2L136.4 -5",
+       "o"
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -6,
+      -52,
+      692,
+      204
+     ],
+     "marks": [
+      [
+       "path",
+       "M52 -2Q100 -52 148 -2M145.4 -13.7L148 -2L136.4 -5",
+       "o"
+      ],
+      [
+       "fill",
+       106,
+       52,
+       84,
+       84,
+       "w"
+      ],
+      [
+       "t",
+       148,
+       94,
+       "Mon",
+       "b",
+       30
+      ],
+      [
+       "ring",
+       103,
+       2,
+       90,
+       143,
+       "b"
+      ]
+     ]
+    }
+   ],
+   "materials": "7 day cards, 1 ball",
+   "show": {
+    "v": [],
+    "at": {
+     "5": "Mon"
+    }
+   }
+  }
+ }
+}

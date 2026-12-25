@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "7 halves make 3 wholes and 1 half.",
-   "ask": "What is 7 × 1/2?",
+   "say": "15 eighths is more than 1 whole.",
+   "ask": "What is 15 × 1/8, written 2 ways?",
    "look_for": {
-    "right": "7/2 = 3 1/2",
-    "mistake": "Writes 7/14: multiplies the denominator too."
+    "right": "15/8 = 1 7/8",
+    "mistake": "Writes 15/24: multiplies the denominator too."
    }
   },
   {
    "n": 10,
-   "say": "Count the shaded parts: each one is 1/10.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4 × 1/10?",
    "look_for": {
-    "right": "4/10",
-    "mistake": "Writes 4/40: multiplies the denominator too."
+    "right": "Omar: 4/10",
+    "mistake": "Amna: multiplies the denominator too."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "15 eighths is more than 1 whole.",
-   "ask": "What is 15 × 1/8, written 2 ways?",
+   "say": "7 halves make 3 wholes and 1 half.",
+   "ask": "What is 7 × 1/2?",
    "look_for": {
-    "right": "15/8 = 1 7/8",
-    "mistake": "Writes 15/24: multiplies the denominator too."
+    "right": "7/2 = 3 1/2",
+    "mistake": "Writes 7/14: multiplies the denominator too."
    }
   },
   {

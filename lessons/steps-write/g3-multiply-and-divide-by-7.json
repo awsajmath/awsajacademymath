@@ -126,22 +126,22 @@
   "answer": "7 + 7 + 7 + 7 = 28 and 4 × 7 = 28."
  },
  "ido-1": {
-  "goal": "We find: 7 × 6 by splitting 7 into 5 + 2.",
+  "goal": "We find: 7 × 11 and 77 ÷ 7.",
   "steps": [
-   "Split 7 groups of 6 into 5 groups and 2 groups.",
-   "Red: 5 × 6 = 30.",
-   "Blue: 2 × 6 = 12.",
-   "7 × 6 is 30 + 12. Add: 42.",
-   "So 5 × 6 = 30, 2 × 6 = 12, and 30 + 12 = 42."
+   "Split 7 rows into 5 rows and 2 rows.",
+   "Red: 5 × 11 = 55. Blue: 2 × 11 = 22.",
+   "Add: 55 + 22 = 77. 7 × 11 = 77.",
+   "77 ÷ 7: share 77 into 7 equal rows. How many are in each row?",
+   "So 7 × 11 = 77 and 77 ÷ 7 = 11."
   ],
-  "why": "5 sixes and 2 sixes make 7 sixes: 30 + 12 = 42.",
+  "why": "Divide undoes multiply. 7 rows of 11 make 77, so 77 ÷ 7 = 11.",
   "say": [
    "Split 7 into 5 and 2.",
-   "5 × 6 = 30.",
-   "2 × 6 = 12.",
-   "30 + 12 = 42."
+   "55 + 22 = 77.",
+   "77 ÷ 7 = 11."
   ],
-  "answer": "5 × 6 = 30, 2 × 6 = 12, and 30 + 12 = 42."
+  "answer": "5 × 11 = 55, 2 × 11 = 22, 7 × 11 = 77 and 77 ÷ 7 = 11.",
+  "keep": [[{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210}, {"k": "gk", "p": [["eq", "7 = 5 + 2", 36]]}], [{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210}, {"k": "gk", "p": [["eq", "5 × 11 = {b:55}", 30], ["eq", "2 × 11 = {b:22}", 30]]}], [{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210}, {"k": "gk", "p": [["eq", "55 + 22 = {b:77}", 30], ["eq", "7 × 11 = {b:77}", 30]]}], [{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210, "hr": [0]}, {"k": "gk", "p": [["eq", "77 ÷ 7 = [?]", 36]]}], [{"k": "arr", "r": 7, "c": 11, "rcuts": [5], "h": 210}, {"k": "gk", "p": [["eq", "7 × 11 = {b:77}", 30], ["eq", "77 ÷ 7 = {b:11}", 30]]}]]
  },
  "wedo-0": {
   "goal": "We find: the days in 3 weeks.",

@@ -10,7 +10,7 @@
   {"n": 8, "say": "All 4 fourths are shaded, so it is 1 whole.", "ask": "What is 4/4?", "look_for": {"right": "4/4 = 1", "mistake": "Saying 4 fourths is 4."}},
   {"n": 9, "say": "Count the parts that are not shaded.", "ask": "What makes 1 whole with 1/3?", "look_for": {"right": "2/3", "mistake": "Writing 2/6: adding the denominators."}},
   {"n": 10, "say": "7 sevenths make 1 whole, so 7 − 3 is 4.", "ask": "What fraction does Dana eat?", "look_for": {"right": "4/7", "mistake": "Writes 3/7: copies Mo's part, not finds the rest."}},
-  {"n": 11, "say": "Count the fifths that are missing.", "ask": "What is the missing part?", "look_for": {"right": "3/5", "mistake": "Writes 3/3: counts the missing parts but uses them as the denominator."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is the missing part?", "look_for": {"right": "Mariam: 3/5", "mistake": "Yousef: writes the missing parts as the denominator."}},
   {"n": 12, "say": "Think how many eighths make 1 whole.", "ask": "What is the missing part?", "look_for": {"right": "3/8", "mistake": "Writes 5/8: copies the part that is given."}},
   {"n": 13, "say": "Count the shaded sixths in the bar.", "ask": "Is 6/6 = 1 true?", "look_for": {"right": "True: all 6 sixths make 1 whole.", "mistake": "Circling False because 6 is not 1."}},
   {"n": 14, "say": "The numerators must add to 4.", "ask": "What are the ways to make 1 with fourths?", "look_for": {"right": "1/4 + 3/4, 2/4 + 2/4, 3/4 + 1/4", "mistake": "Stops after 1/4 + 3/4: misses 2/4 + 2/4 and 3/4 + 1/4."}},

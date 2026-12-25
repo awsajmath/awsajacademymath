@@ -196,30 +196,20 @@
   "note": "Other ways to share 10 are right too."
  },
  "ido-1": {
-  "goal": "We find: a different way to make 10.",
+  "goal": "We find: how many more make 10.",
   "steps": [
-   "Now 10 strawberries go a different way.",
-   "Count each plate. How many?",
-   "So 8 and 2 make 10."
+   "Look at the box. Find the empty holes.",
+   "Count the empty holes. How many?",
+   "So 4 more make 10."
   ],
-  "why": "No strawberries come or go, so it is still 10.",
+  "why": "The box has 10 holes. 6 are full and 4 are empty.",
   "say": [
-   "8 and 2.",
-   "It is still 10.",
-   "8 and 2 make 10."
+   "6 are full.",
+   "4 are empty.",
+   "6 and 4 make 10."
   ],
-  "answer": "8 and 2 make 10. 8 and 2 are the 2 parts of 10.",
-  "pic": {
-   "fp": "1hu6l68",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -4, 458, 228], "h": 260},
-    {"k": "own", "crop": [-6, -4, 458, 228], "marks": [["t", 62, 64, "1", "k", 24], ["t", 104, 60, "2", "k", 24], ["t", 146, 64, "3", "k", 24], ["t", 59, 98, "4", "k", 24], ["t", 104, 94, "5", "k", 24], ["t", 148, 98, "6", "k", 24], ["t", 82, 122, "7", "k", 24], ["t", 125, 122, "?", "k", 18], ["t", 300, 64, "1", "k", 24], ["t", 342, 60, "?", "k", 18]], "h": 260},
-    [{"k": "own", "crop": [-6, -4, 458, 228], "marks": [["t", 104, 196, "8", "b", 38], ["t", 342, 196, "2", "b", 38]], "h": 260}, {"k": "own", "crop": [0, 3000, 624, 156], "marks": [["paint", "M137 3008h70v70h-70Z", "w", 1], ["paint", "M207 3008h70v70h-70Z", "w", 1], ["paint", "M277 3008h70v70h-70Z", "w", 1], ["paint", "M347 3008h70v70h-70Z", "w", 1], ["paint", "M417 3008h70v70h-70Z", "w", 1], ["paint", "M137 3078h70v70h-70Z", "w", 1], ["paint", "M207 3078h70v70h-70Z", "w", 1], ["paint", "M277 3078h70v70h-70Z", "w", 1], ["paint", "M347 3078h70v70h-70Z", "w", 1], ["paint", "M417 3078h70v70h-70Z", "w", 1], ["paint", "M147 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M217 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M287 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M357 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M427 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M147 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M217 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M287 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M357 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "y", 1], ["paint", "M427 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "y", 1]]}]
-   ]
-  },
-  "note": "Other parts of 10 are right too, like 7 and 3."
+  "answer": "4 more make 10. 6 and 4 make 10.",
+  "pic": {"fp": "au33im", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, -4, 362, 164], "marks": [["ring", 80, 82, 262, 58]]}, {"k": "own", "crop": [-4, -4, 362, 164], "marks": [["t", 111, 111, "1", "k", 28], ["t", 177, 111, "2", "k", 28], ["t", 243, 111, "3", "k", 28], ["t", 309, 111, "?", "k", 21]]}, {"k": "own", "crop": [-4, -4, 362, 164], "marks": [["t", 111, 111, "1", "k", 28], ["t", 177, 111, "2", "k", 28], ["t", 243, 111, "3", "k", 28], ["t", 309, 111, "4", "b", 36]]}]}
  },
  "wedo-1": {
   "goal": "We find: the part that goes with 5.",
@@ -272,29 +262,21 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: how many more make 10.",
+  "goal": "We find: a different way to make 10.",
   "steps": [
-   "Look at the box. Find the empty holes.",
-   "Count the empty holes. How many?",
-   "So 4 more make 10."
+   "Now 10 strawberries go a different way.",
+   "Count each plate. How many?",
+   "So 8 and 2 make 10."
   ],
-  "why": "The box has 10 holes. 6 are full and 4 are empty.",
+  "why": "No strawberries come or go, so it is still 10.",
   "say": [
-   "6 are full.",
-   "4 are empty.",
-   "6 and 4 make 10."
+   "8 and 2.",
+   "It is still 10.",
+   "8 and 2 make 10."
   ],
-  "answer": "4 more make 10. 6 and 4 make 10.",
-  "pic": {
-   "fp": "au33im",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 362, 164], "marks": [["ring", 80, 82, 262, 58]]},
-    {"k": "own", "crop": [-4, -4, 362, 164], "marks": [["t", 111, 111, "1", "k", 28], ["t", 177, 111, "2", "k", 28], ["t", 243, 111, "3", "k", 28], ["t", 309, 111, "?", "k", 21]]},
-    {"k": "own", "crop": [-4, -4, 362, 164], "marks": [["t", 111, 111, "1", "k", 28], ["t", 177, 111, "2", "k", 28], ["t", 243, 111, "3", "k", 28], ["t", 309, 111, "4", "b", 36]]}
-   ]
-  }
+  "answer": "8 and 2 make 10. 8 and 2 are the 2 parts of 10.",
+  "pic": {"fp": "1hu6l68", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, -4, 458, 228], "h": 260}, {"k": "own", "crop": [-6, -4, 458, 228], "marks": [["t", 62, 64, "1", "k", 24], ["t", 104, 60, "2", "k", 24], ["t", 146, 64, "3", "k", 24], ["t", 59, 98, "4", "k", 24], ["t", 104, 94, "5", "k", 24], ["t", 148, 98, "6", "k", 24], ["t", 82, 122, "7", "k", 24], ["t", 125, 122, "?", "k", 18], ["t", 300, 64, "1", "k", 24], ["t", 342, 60, "?", "k", 18]], "h": 260}, [{"k": "own", "crop": [-6, -4, 458, 228], "marks": [["t", 104, 196, "8", "b", 38], ["t", 342, 196, "2", "b", 38]], "h": 260}, {"k": "own", "crop": [0, 3000, 624, 156], "marks": [["paint", "M137 3008h70v70h-70Z", "w", 1], ["paint", "M207 3008h70v70h-70Z", "w", 1], ["paint", "M277 3008h70v70h-70Z", "w", 1], ["paint", "M347 3008h70v70h-70Z", "w", 1], ["paint", "M417 3008h70v70h-70Z", "w", 1], ["paint", "M137 3078h70v70h-70Z", "w", 1], ["paint", "M207 3078h70v70h-70Z", "w", 1], ["paint", "M277 3078h70v70h-70Z", "w", 1], ["paint", "M347 3078h70v70h-70Z", "w", 1], ["paint", "M417 3078h70v70h-70Z", "w", 1], ["paint", "M147 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M217 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M287 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M357 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M427 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M147 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M217 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M287 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M357 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "y", 1], ["paint", "M427 3113a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "y", 1]]}]]},
+  "note": "Other parts of 10 are right too, like 7 and 3."
  },
  "wedo-4": {
   "goal": "We find: 2 parts for 10 cars.",

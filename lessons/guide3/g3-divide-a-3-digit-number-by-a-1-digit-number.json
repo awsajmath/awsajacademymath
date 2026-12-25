@@ -9,7 +9,7 @@
   {"n": 7, "say": "Split into parts you can divide, divide each part, then add.", "ask": "What do we do after we divide each part?", "look_for": {"right": "Add the answers together.", "mistake": "Divides only the first part."}},
   {"n": 8, "say": "I divide 800, 40 and 4 by 4, one part at a time.", "ask": "What is 800 ÷ 4?", "look_for": {"right": "200 + 10 + 1 = 211", "mistake": "Writes 2 + 1 + 1: uses digits, not values."}},
   {"n": 9, "say": "4 cannot share 500 into whole hundreds, so I use 400.", "ask": "Can 4 divide 70 into equal tens?", "look_for": {"right": "100 + 40 + 4 = 144", "mistake": "Splits 576 into 500 + 70 + 6, then cannot share 70 into 4 equal groups of tens."}},
-  {"n": 10, "say": "Split 639 into hundreds, tens and ones.", "ask": "What is 600 ÷ 3?", "look_for": {"right": "200 + 10 + 3 = 213", "mistake": "Writes 23: forgets 600 ÷ 3 is 200."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 600 ÷ 3?", "look_for": {"right": "Hamad: 200 + 10 + 3 = 213", "mistake": "Fatima: thinks 600 ÷ 3 is 20."}},
   {"n": 11, "say": "Use 300 + 150 + 6 to divide by 3.", "ask": "What is 15 tens ÷ 3?", "look_for": {"right": "100 + 50 + 2 = 152", "mistake": "Writes 5 for 150 ÷ 3: forgets it is 5 tens."}},
   {"n": 12, "say": "This time a part has some left over.", "ask": "What is 8 ÷ 3?", "look_for": {"right": "200 + 10 + 2 r 2 = 212 r 2", "mistake": "Writes 212 and forgets the remainder."}},
   {"n": 13, "say": "In this problem we divide 486 by 2.", "ask": "What is 486 ÷ 2?", "look_for": {"right": "400 + 80 + 6: 200 + 40 + 3 = 243", "mistake": "Writes 24 + 3."}},

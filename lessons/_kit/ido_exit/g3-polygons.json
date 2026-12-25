@@ -1,0 +1,85 @@
+{
+ "id": "G3_Polygons",
+ "module": "g3_polygons",
+ "gap": "The Exit asks for the name of a polygon and the perimeter of a regular polygon. No I Do names a polygon or finds a perimeter.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"This shape is regular. Name it. Then find the perimeter.\", svg=pshape(\"hexagon\", 119, ticks=True, labels=[3] + [None] * 5, fs=46), work=AN(frs(\"It is a {B}.\", \"{B} × 3 = {B} cm\"), \"hexagon\", \"6\", \"18\"), a=\"hexagon; 6 × 3 = 18 cm\", notes=\"6 sides: hexagon. All the sides AND all the angles are equal: regular. 6 equal sides of 3 cm: 6 × 3 = 18 cm.\")",
+   "g": {
+    "intro": "In this problem we name a polygon. Then we find its perimeter.",
+    "teach": "6 sides: a hexagon. Regular means equal sides AND equal angles, so every side is 3 cm: 6 × 3 = 18 cm.",
+    "how": [
+     "Count the sides: 6. It is a hexagon.",
+     "Regular: all the sides are equal. Every side is 3 cm.",
+     "Perimeter: 6 sides of 3 cm. 6 × 3 = 18 cm."
+    ],
+    "say": "It has [6] sides. / It is a [hexagon]. | *Regular*: every side is 3 cm. / Perimeter: all the way around. / 6 × 3 = [18] cm.",
+    "tier": "First: put a finger on 1 side. Count each side once.",
+    "watch": "Writing 9 cm (6 + 3). Response: “Every side is 3 cm. How many sides?”",
+    "concrete": [
+     "Lay 6 straws of 3 cm around a hexagon.",
+     "Put the straws end to end in a line.",
+     "Count in 3s along the line: 18 cm."
+    ],
+    "visual": [
+     "Write 1 to 6 on the sides.",
+     "Write 3 on every side.",
+     "Count in 3s around the shape: 18."
+    ],
+    "words": "How many sides? How long is each side? So what is the total?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "hexagon"
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 6,
+      "cols": 3,
+      "showTotal": true
+     },
+     {
+      "k": "countingstick",
+      "step": 3,
+      "ask": [
+       6
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count the sides to name the shape. Then I multiply for the perimeter.",
+    "ask": "How many sides of 3 cm?",
+    "right": "hexagon; 6 × 3 = 18 cm",
+    "mistake": "Writes 9 cm: adds 6 + 3 and does not multiply."
+   },
+   "steps": {
+    "goal": "We find: the name of the shape and its perimeter.",
+    "steps": [
+     "Count the sides: 6. A shape with 6 sides is a hexagon.",
+     "It is regular. All the sides are equal: 3 cm each.",
+     "The perimeter is all the way around. 6 sides of 3 cm: 6 × 3.",
+     "Count in 3s, 6 jumps: 3, 6, 9, 12, 15 and 1 more.",
+     "So it is a hexagon. The perimeter is 18 cm."
+    ],
+    "why": "All 6 sides are 3 cm. 6 sides of 3 is 6 × 3.",
+    "say": [
+     "6 sides: a hexagon.",
+     "Regular: all sides are equal.",
+     "6 × 3 = 18 cm."
+    ],
+    "answer": "It is a hexagon. 6 × 3 = 18 cm."
+   },
+   "materials": "6 straws of 3 cm",
+   "show": [
+    "hexagon"
+   ]
+  }
+ }
+}

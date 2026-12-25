@@ -128,8 +128,8 @@ def steps_of(s, it, seen=None):
     if 'keep' in it:
         s.pop('pic', None); s.pop('keep', None)
         if it['keep']: s['keep'] = it['keep']
-    for k in ('keep', 'pic'):                                      # rings and lines drawn on the old picture have the old places
-        if k in s and 'keep' not in it and '"own"' in json.dumps(s[k]): del s[k]
+    for k in ('keep', 'pic'):                                      # rings and lines drawn on the old picture have the old places (Steps written by hand were drawn on the new one)
+        if k in s and 'keep' not in it and not it.get('steps') and '"own"' in json.dumps(s[k]): del s[k]
     if 'pic' in s: s['pic'].pop('fp', None)
     return s
 

@@ -32,19 +32,21 @@
   "answer": "1 km = 1,000 m."
  },
  "ido-1": {
-  "goal": "We find: 6 m = ? cm.",
+  "goal": "We find: 12.5 m = ? cm.",
   "steps": [
-   "1 m = 100 cm.",
-   "m to cm is big to small, so multiply.",
-   "So 6 m = 6 × 100 = 600 cm."
+   "1 m = 100 cm. Big to small: multiply by 100.",
+   "Write 12.5 in a place value chart.",
+   "× 100: every digit moves 2 places to the left.",
+   "The ones place is empty. Write 0.",
+   "So 12.5 m = 1,250 cm."
   ],
-  "why": "Each m is 100 cm. Check: 600 ÷ 100 = 6.",
+  "why": "12 m is 1,200 cm. Half a meter is 50 cm. 1,200 + 50 = 1,250.",
   "say": [
    "1 m = 100 cm.",
    "Big to small: multiply.",
-   "6 m = 600 cm."
+   "12.5 m = 1,250 cm."
   ],
-  "answer": "6 m = 600 cm."
+  "answer": "12.5 m = 1,250 cm."
  },
  "ido-2": {
   "goal": "We find: 4,000 mm = ? m.",

@@ -23,6 +23,8 @@
   "8c668ea46f": "Choice of 2: m or km. Ask, can you walk it in 1 minute?",
   "4c3ec49174": "Fewer: check the first fact only. Say 1 km = 1,000 m first.",
   "6c2fcc4ad2": "Give the first step: all 3 are written in meters (1,200, 900, 2,000). Student orders them.",
-  "08baaa55bb": "Prerequisite first: 65 + ? = 100. Then 650 + ? = 1,000."
+  "08baaa55bb": "Prerequisite first: 65 + ? = 100. Then 650 + ? = 1,000.",
+  "88555e721d": "Choice of 2: m or km. Ask, a short walk or a long drive?",
+  "8a815e725a": "Give the first step: 6 km = 6,000 m is written. Student adds 200, then compares."
  }
 }
