@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "16 is 8 × 2, so put the 2 and 6 together.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 2 × 6?",
    "look_for": {
-    "right": "12; 96",
-    "mistake": "Writing 8 for 2 × 6: adds."
+    "right": "Noor: 12; 96",
+    "mistake": "Saad: adds 2 + 6 and does not multiply."
    }
   },
   {

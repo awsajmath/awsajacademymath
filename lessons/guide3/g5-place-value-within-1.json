@@ -75,29 +75,29 @@
   },
   {
    "n": 9,
-   "say": "10 counters make 1 counter to the left.",
-   "ask": "10 thousandths make how many hundredths?",
-   "look_for": {
-    "right": "1; 1; 1",
-    "mistake": "Says 10: copies the 10 instead of exchanging 10 counters for 1."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Count the counters in each column.",
-   "ask": "What is the number?",
-   "look_for": {
-    "right": "0.063. There are no tenths, so we write 0 in the tenths.",
-    "mistake": "Writes 0.63: leaves out the 0 tenths, so the 6 moves into the tenths."
-   }
-  },
-  {
-   "n": 11,
    "say": "Write one part for each digit.",
    "ask": "How do you break apart 0.381?",
    "look_for": {
     "right": "0.3 + 0.08 + 0.001",
     "mistake": "Writes 0.3 + 0.8 + 0.1: gives every digit a tenths value."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "Saad: 0.063. There are no tenths, so we write 0 in the tenths.",
+    "mistake": "Amna: leaves out the 0 tenths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "10 counters make 1 counter to the left.",
+   "ask": "10 thousandths make how many hundredths?",
+   "look_for": {
+    "right": "1; 1; 1",
+    "mistake": "Says 10: copies the 10 instead of exchanging 10 counters for 1."
    }
   },
   {

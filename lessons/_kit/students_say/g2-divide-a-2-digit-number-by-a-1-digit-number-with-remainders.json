@@ -29,6 +29,8 @@
   "2b7a6a32e0": "I jump in 3s to 24. / What is left is the *remainder*. | 25 ÷ 3 = [8] r [1].",
   "f69a382375": "I jump in 4s to 20. / What is left is the *remainder*. | 22 ÷ 4 = [5] r [2].",
   "6825b378ea": "I jump in 3s to 18. / What is left is the *remainder*. | 20 ÷ 3 = [6] r [2].",
-  "27a5debe23": "The *remainder* is / less than 5. | [7] makes another group. / I circle [b]."
+  "27a5debe23": "The *remainder* is / less than 5. | [7] makes another group. / I circle [b].",
+  "372a40de60": "The *remainder* is / less than 5. | 3 groups of 5 is 15. / 17 ÷ 5 = [3] r [2].",
+  "af61093d73": "3 left makes / *1 more group*. | The remainder is / less than 3. / 16 ÷ 3 = [5] r [1]."
  }
 }

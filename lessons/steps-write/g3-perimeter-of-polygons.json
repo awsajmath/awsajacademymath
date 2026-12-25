@@ -45,20 +45,19 @@
   "answer": "The perimeter is 29 cm."
  },
  "ido-2": {
-  "goal": "We find: the missing side.",
+  "goal": "We find: the width of the rectangle.",
   "steps": [
-   "Add the sides you know: 9 + 5 = 14. 14 + 6 = 20.",
-   "Keep going: 20 + 4 = 24. 24 + 10 = 34.",
-   "The perimeter is 38 cm. Take 34 away from 38.",
-   "So 38 − 34 = 4. The missing side is 4 cm."
+   "The 2 long sides: 9 + 9 = 18 cm.",
+   "Take them from the perimeter: 30 − 18 = 12 cm. That is the other 2 sides.",
+   "So half of 12 is 6. The width is 6 cm."
   ],
-  "why": "The perimeter is all the sides added. Take away the sides we know. What is left is the missing side.",
+  "why": "The perimeter is 2 long sides and 2 short sides. Take away the 2 sides we know. Half of what is left is 1 side.",
   "say": [
-   "Add the sides we know.",
-   "Take that from the perimeter.",
-   "The missing side is 4 cm."
+   "Take away the 2 sides we know.",
+   "Halve what is left.",
+   "The width is 6 cm."
   ],
-  "answer": "The missing side is 4 cm."
+  "answer": "The width is 6 cm."
  },
  "wedo-0": {
   "goal": "We find: the perimeter of the pentagon.",
@@ -93,19 +92,20 @@
   "answer": "The perimeter is 30 cm."
  },
  "wedo-2": {
-  "goal": "We find: the width of the rectangle.",
+  "goal": "We find: the missing side.",
   "steps": [
-   "The 2 long sides: 9 + 9 = 18 cm.",
-   "Take them from the perimeter: 30 − 18 = 12 cm. That is the other 2 sides.",
-   "So half of 12 is 6. The width is 6 cm."
+   "Add the sides you know: 9 + 5 = 14. 14 + 6 = 20.",
+   "Keep going: 20 + 4 = 24. 24 + 10 = 34.",
+   "The perimeter is 38 cm. Take 34 away from 38.",
+   "So 38 − 34 = 4. The missing side is 4 cm."
   ],
-  "why": "The perimeter is 2 long sides and 2 short sides. Take away the 2 sides we know. Half of what is left is 1 side.",
+  "why": "The perimeter is all the sides added. Take away the sides we know. What is left is the missing side.",
   "say": [
-   "Take away the 2 sides we know.",
-   "Halve what is left.",
-   "The width is 6 cm."
+   "Add the sides we know.",
+   "Take that from the perimeter.",
+   "The missing side is 4 cm."
   ],
-  "answer": "The width is 6 cm."
+  "answer": "The missing side is 4 cm."
  },
  "youdo-0": {
   "goal": "We find: the perimeter of the triangle.",

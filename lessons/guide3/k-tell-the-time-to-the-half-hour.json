@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: half past, halfway, hour hand.", "ask": "What does “half past” mean?", "look_for": {"right": "Half past means the minute hand points to 6.", "mistake": "Says half past 2 for half past 1."}},
   {"n": 8, "say": "Let's read the time on the clock.", "ask": "What time is it?", "look_for": {"right": "1 and 2; half past 1", "mistake": "Says half past 2: reads the next number."}},
   {"n": 9, "say": "Let's read the time on the clock.", "ask": "What time is it?", "look_for": {"right": "7", "mistake": "Writes 8: reads the next number."}},
-  {"n": 10, "say": "Let's find half past 3.", "ask": "Which clock shows half past 3?", "look_for": {"right": "A", "mistake": "Circles B (3 o’clock)."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which clock shows half past 3?", "look_for": {"right": "Reem: A", "mistake": "Nasser: picks 3 o’clock, not half past 3."}},
   {"n": 11, "say": "Let's read the time on the clock.", "ask": "What time is it?", "look_for": {"right": "9", "mistake": "Writes 10: reads the next number."}},
   {"n": 12, "say": "Let's draw half past 2.", "ask": "Where do the hands go?", "look_for": {"right": "minute hand to 6; hour hand halfway between 2 and 3", "mistake": "Puts the short hand on 2: forgets it moves halfway."}},
   {"n": 13, "say": "Jassim says half past 2.", "ask": "Is Jassim right?", "look_for": {"right": "False. It is half past 1.", "mistake": "Circles True: reads the next number, 2."}},

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "E and F are on a vertical line, so G has the same x.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the x-coordinate of E and F?",
    "look_for": {
-    "right": "(2, 1)",
-    "mistake": "Writing (1, 2): swaps x and y."
+    "right": "Reem: (2, 1)",
+    "mistake": "Jassim: swaps x and y."
    }
   },
   {

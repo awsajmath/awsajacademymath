@@ -29,6 +29,7 @@
   "790a9be014": "33 shared into / 3 *equal parts*. | 3 × [11] = 33. / Each part is [11].",
   "7a095c573d": "*Divide undoes multiply*. / I check with 3 times facts. | [False], [true], [true]. / 21 ÷ 3 = [7], not 6.",
   "dd3519576b": "*Share* into 3 bags. | [4] × 3 = 12. / 12 ÷ 3 = [4].",
-  "f275ffd7a5": "How many *groups of 3* / make 33? | [11] × 3 = 33. / 33 ÷ 3 = [11]."
+  "f275ffd7a5": "How many *groups of 3* / make 33? | [11] × 3 = 33. / 33 ÷ 3 = [11].",
+  "b5d50571df": "Each jump is 3. / I count the *jumps*. | [8] jumps. / 24 ÷ 3 = [8] boxes."
  }
 }

@@ -126,23 +126,19 @@
   "answer": "Yes, it is a right angle."
  },
  "ido-1": {
-  "goal": "We decide: the name of the angle.",
+  "goal": "We decide: the name of the angle between the hands at 4 o'clock.",
   "steps": [
-   "Put a paper corner on the angle, one side on a line.",
-   "An acute angle is smaller than a right angle. An obtuse angle is bigger.",
-   "The other line opens past the paper corner. The angle is bigger.",
+   "Put a paper corner at the middle of the clock, one side on the minute hand.",
+   "The hour hand is outside the paper corner. The angle is bigger.",
    "So the angle is obtuse. Circle obtuse."
   ],
-  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "why": "The angle between the hands is bigger than a square corner.",
   "say": [
    "Check with a paper corner.",
    "It is bigger than a right angle.",
    "It is obtuse."
   ],
-  "answer": "The angle is obtuse.",
-  "keep": [{"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"]], "crop": [-12.5, -6.0, 320.2, 150.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "bigger than the corner", "b", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "obtuse", "b", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}],
-  "seePics": [{"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"]], "crop": [-12.5, -6.0, 320.2, 150.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "smaller or bigger?", "r", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "acute or obtuse?", "r", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}],
-  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"]], "crop": [-12.5, -6.0, 320.2, 150.0]}]
+  "answer": "The angle is obtuse."
  },
  "youdo-0": {
   "goal": "We decide: the name of the angle.",
@@ -207,19 +203,23 @@
   "keep": [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"]]}, {"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]]}, [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]], "h": 300}, {"k": "gk", "p": [["opt", [["acute", "now"], "obtuse"], {"per": 4}]]}]]
  },
  "youdo-4": {
-  "goal": "We decide: the name of the angle between the hands at 4 o'clock.",
+  "goal": "We decide: the name of the angle.",
   "steps": [
-   "Put a paper corner at the middle of the clock, one side on the minute hand.",
-   "The hour hand is outside the paper corner. The angle is bigger.",
+   "Put a paper corner on the angle, one side on a line.",
+   "An acute angle is smaller than a right angle. An obtuse angle is bigger.",
+   "The other line opens past the paper corner. The angle is bigger.",
    "So the angle is obtuse. Circle obtuse."
   ],
-  "why": "The angle between the hands is bigger than a square corner.",
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
   "say": [
    "Check with a paper corner.",
    "It is bigger than a right angle.",
    "It is obtuse."
   ],
-  "answer": "The angle is obtuse."
+  "answer": "The angle is obtuse.",
+  "keep": [{"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"]], "crop": [-12.5, -6.0, 320.2, 150.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "bigger than the corner", "b", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "obtuse", "b", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}],
+  "seePics": [{"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"]], "crop": [-12.5, -6.0, 320.2, 150.0]}, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "acute: smaller", "from": 0}, {"parts": [[90, ""]], "t": "right angle", "from": 0}, {"parts": [[130, ""]], "t": "obtuse: bigger", "from": 0}]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "smaller or bigger?", "r", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"], ["t", 147.6, 156.3, "acute or obtuse?", "r", 30]], "crop": [-12.5, -6.0, 320.2, 174.6]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M131.2,114.0 L193.2,114.0 L193.2,52.0 L131.2,52.0 Z", "o"]], "crop": [-12.5, -6.0, 320.2, 150.0]}]
  },
  "youdo-5": {
   "goal": "We decide: True or False for each sentence.",

@@ -34,6 +34,7 @@
   "2ef175ea8e": "60 is *6 tens*, / so it is 6 jumps from 0. | 60 is [6] jumps. / 90 is [9] jumps.",
   "cf04097f5e": "The line *starts* at 30, / not 0. | The arrow is on [60]. / It is [false].",
   "5ef507830c": "Use the nearest label. / Then *count on* in 10s. | The arrows show / [20] and [70].",
-  "ca13cfa365": "Read the *start* first. / Count on in 10s. | 10, 20, [30], [40], [50], 60, / [70], [80], [90], 100."
+  "ca13cfa365": "Read the *start* first. / Count on in 10s. | 10, 20, [30], [40], [50], 60, / [70], [80], [90], 100.",
+  "aa8441561d": "Each *interval* is worth 10. / Count on from 60. | 70, 80. / The arrow / is pointing to [80]."
  }
 }

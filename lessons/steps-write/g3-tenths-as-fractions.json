@@ -49,19 +49,19 @@
   "fill": ["3", "10"]
  },
  "ido-1": {
-  "goal": "We find: the fraction that is shaded.",
+  "goal": "We find: the shaded and not shaded fractions.",
   "steps": [
-   "1 whole is split into 10 equal parts.",
-   "Each part is 1 tenth.",
+   "The bar has 10 equal parts: each part is 1 tenth.",
    "Count the shaded parts.",
-   "So 1/10 is shaded. Each part is 1/10."
+   "Count the parts that are not shaded.",
+   "So shaded 4/10 and not shaded 6/10."
   ],
-  "why": "10 equal parts: each part is 1 tenth.",
+  "why": "4 tenths and 6 tenths make 10 tenths, the whole.",
   "say": [
-   "10 equal parts.",
-   "Each part is 1/10."
+   "Each part is 1 tenth.",
+   "4 and 6 make 10."
   ],
-  "answer": "1/10 is shaded. Each part is 1/10.",
+  "answer": "Shaded 4/10 and not shaded 6/10.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-2": {
@@ -134,19 +134,19 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-2": {
-  "goal": "We find: the shaded and not shaded fractions.",
+  "goal": "We find: the fraction that is shaded.",
   "steps": [
-   "The bar has 10 equal parts: each part is 1 tenth.",
-   "Count the shaded parts.",
-   "Count the parts that are not shaded.",
-   "So shaded 4/10 and not shaded 6/10."
-  ],
-  "why": "4 tenths and 6 tenths make 10 tenths, the whole.",
-  "say": [
+   "1 whole is split into 10 equal parts.",
    "Each part is 1 tenth.",
-   "4 and 6 make 10."
+   "Count the shaded parts.",
+   "So 1/10 is shaded. Each part is 1/10."
   ],
-  "answer": "Shaded 4/10 and not shaded 6/10.",
+  "why": "10 equal parts: each part is 1 tenth.",
+  "say": [
+   "10 equal parts.",
+   "Each part is 1/10."
+  ],
+  "answer": "1/10 is shaded. Each part is 1/10.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-3": {

@@ -82,21 +82,21 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "ido-1": {
-  "goal": "We find: what 10 counters make in the next column to the left.",
+  "goal": "We find: 0.381 split by place value.",
   "steps": [
-   "Ring 10 thousandths. Exchange the ring for a counter in the hundredths column.",
-   "Count the hundredths counters.",
-   "Do the same for 10 hundredths: the ring goes to the tenths column.",
-   "Do the same for 10 tenths: the ring goes to the ones column.",
-   "So 10 thousandths = 1 hundredth, 10 hundredths = 1 tenth and 10 tenths = 1 one."
+   "Write 0.381 in a place value chart.",
+   "The 3 is in the tenths: write 0, the point, then the digit.",
+   "The 8 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
+   "The 1 is in the thousandths: write 0, the point, two 0s, then the digit.",
+   "So 0.381 = 0.3 + 0.08 + 0.001."
   ],
-  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "why": "Each digit is worth that many of its column: 0.381 = 0.3 + 0.08 + 0.001.",
   "say": [
-   "Ring 10 counters.",
-   "The ring goes one column left.",
-   "Each time it makes 1."
+   "Find each digit's column.",
+   "Write each value.",
+   "0.381 = 0.3 + 0.08 + 0.001."
   ],
-  "answer": "1; 1; 1."
+  "answer": "0.381 = 0.3 + 0.08 + 0.001."
  },
  "wedo-0": {
   "goal": "We find: the number shown.",
@@ -119,21 +119,21 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-1": {
-  "goal": "We find: 0.381 split by place value.",
+  "goal": "We find: what 10 counters make in the next column to the left.",
   "steps": [
-   "Write 0.381 in a place value chart.",
-   "The 3 is in the tenths: write 0, the point, then the digit.",
-   "The 8 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
-   "The 1 is in the thousandths: write 0, the point, two 0s, then the digit.",
-   "So 0.381 = 0.3 + 0.08 + 0.001."
+   "Ring 10 thousandths. Exchange the ring for a counter in the hundredths column.",
+   "Count the hundredths counters.",
+   "Do the same for 10 hundredths: the ring goes to the tenths column.",
+   "Do the same for 10 tenths: the ring goes to the ones column.",
+   "So 10 thousandths = 1 hundredth, 10 hundredths = 1 tenth and 10 tenths = 1 one."
   ],
-  "why": "Each digit is worth that many of its column: 0.381 = 0.3 + 0.08 + 0.001.",
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
   "say": [
-   "Find each digit's column.",
-   "Write each value.",
-   "0.381 = 0.3 + 0.08 + 0.001."
+   "Ring 10 counters.",
+   "The ring goes one column left.",
+   "Each time it makes 1."
   ],
-  "answer": "0.381 = 0.3 + 0.08 + 0.001."
+  "answer": "1; 1; 1."
  },
  "wedo-2": {
   "goal": "We find: 0.208 in the place value chart.",

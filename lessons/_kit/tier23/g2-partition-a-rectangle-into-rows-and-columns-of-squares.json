@@ -24,6 +24,7 @@
   "4a52e619dc": "Point: point to 2 squares. Ask, are they the same size? Then check the rest.",
   "8a9806775d": "Partly done: 1 line down is drawn. Student draws the second, then counts 3 + 3 + 3 + 3.",
   "85c3b28ce9": "Smaller: count 2 rows of 4 first (8). Ask, how many rows are there? Then add all 4.",
-  "606a1a5137": "Smaller: 2 rows of 3 first (6). Then add 2 more rows."
+  "606a1a5137": "Smaller: 2 rows of 3 first (6). Then add 2 more rows.",
+  "77b0e6ec7a": "Smaller: 2 rows of 5 first (10). Then add the third row."
  }
 }

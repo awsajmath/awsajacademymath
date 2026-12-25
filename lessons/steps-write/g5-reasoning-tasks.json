@@ -98,35 +98,21 @@
   "keep": [[{"k": "pv", "cols": "O . t h", "rows": ["0.6", "0.58"]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 4}]]}], {"k": "pv", "cols": "O . t h", "rows": ["0.60", "0.58"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.60", "0.58"], "hl": ["t"]}, [{"k": "pv", "cols": "O . t h", "rows": ["0.60", "0.58"], "hl": ["t"], "h": 230}, {"k": "gk", "p": [["eq", "0.60 > 0.58", 36]]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
  },
  "youdo-4": {
-  "goal": "We decide: is Eman right that 0.25 is greater than 0.3?",
+  "goal": "We decide: does multiplying always make a number bigger?",
   "steps": [
-   "Write 0.3 as 0.30.",
-   "Tenths: 2 and 3. 2 tenths is less than 3 tenths.",
-   "25 and 3 are not the right things to compare.",
-   "So circle False. 0.3 > 0.25."
+   "6 × 2 = 12. It is bigger.",
+   "6 × 1 = 6. It is the same.",
+   "6 × 0.5 = 3. It is smaller.",
+   "So circle False. 6 × 0.5 = 3 is an example that is not bigger."
   ],
-  "why": "0.3 = 0.30, and 30 hundredths is more than 25 hundredths.",
+  "why": "1 example that does not work is enough to show \"not always\".",
   "say": [
-   "Write 0.3 as 0.30.",
-   "3 tenths is more.",
-   "It is False."
+   "6 times 1 is still 6.",
+   "Half of 6 is 3.",
+   "It is not always bigger."
   ],
-  "answer": "False. 0.3 = 0.30, and 30 hundredths is more than 25 hundredths.",
-  "pic": {
-   "fp": "1wwj011",
-   "make": [
-    ["Shade 0.25 on a hundred square. That is 25 hundredths: 25 squares.", {"k": "sq100", "n": [25, 0], "names": ["0.25", "0.3"]}],
-    ["Shade 0.3 on another one. That is 3 tenths: 3 full columns.", {"+": 1, "n": [25, 30]}],
-    ["Count the squares: 25 and 30. Which amount covers more?", {"+": 1, "n": [25, 30], "names": ["25 squares", "30 squares"]}]
-   ],
-   "see": [
-    ["Write 0.25 and 0.3 in the chart. Line up the decimal points.", {"k": "pv", "cols": "O . t h", "rows": ["0.25", "0.3"]}],
-    ["3 tenths are 30 hundredths. Write 0.3 as 0.30.", {"+": 1, "rows": ["0.25", "0.30"], "ring": [[1, "h"]]}],
-    ["Compare the tenths first: 2 tenths and 3 tenths.", {"+": 1, "rows": ["0.25", "0.30"], "hl": ["t"], "ring": []}],
-    ["Put both numbers on a line. Which one is further to the right?", {"k": "line", "lo": 0, "hi": 0.5, "step": 0.05, "lab": 0.1, "fmt": "d1", "pts": [[0.25, "0.25", "r"], [0.3, "0.30", "g"]]}],
-    ["So is Eman right? Circle True or False. Write why.", {"k": "pv", "cols": "O . t h", "rows": ["0.25", "0.30"], "hl": ["t"]}]
-   ]
-  }
+  "answer": "False. 6 × 1 = 6 and 6 × 0.5 = 3 are not bigger.",
+  "pic": {"fp": "dv8k0i", "make": [["Make a row of 6 cubes.", {"k": "arr", "r": 1, "c": 6, "as": "cube"}], ["6 × 2 is 2 rows of 6. That is 12 cubes. It is bigger.", {"k": "arr", "r": 2, "c": 6, "as": "cube"}], ["6 × 1 is 1 row of 6. How many cubes now? Is it bigger?", {"k": "arr", "r": 1, "c": 6, "as": "cube"}], ["6 × 0.5 is half of the row. That is 3 cubes. Is it bigger?", {"k": "arr", "r": 1, "c": 6, "as": "cube", "on": 3}]], "see": [["Mark 6 on a number line. We multiply 6 by different numbers.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[6, "start", "b"]]}], ["6 × 2 = 12. The product is to the right of 6. It is bigger.", {"+": 1, "jumps": [[6, 12, "× 2"]]}], ["6 × 1 = 6. The product stays at 6. It is the same.", {"+": 1, "jumps": [], "pts": [[6, "6 × 1 = 6", "b"]]}], ["6 × 0.5 = 3. Half of 6 is to the left of 6. Is it bigger?", {"+": 1, "jumps": [[6, 3, "× 0.5"]], "pts": [[6, "start", "b"]]}], ["So does multiplying always make a number bigger? Circle True or False. Write 1 example.", {"+": 1, "jumps": [[6, 12, "× 2"], [6, 3, "× 0.5"]]}]]}
  },
  "warm-3": {
   "goal": "We find: 3 eighths + 4 eighths.",
@@ -231,36 +217,21 @@
   }
  },
  "ido-1": {
-  "goal": "We decide: does multiplying always make a number bigger?",
+  "goal": "We decide: is Eman right that 0.25 is greater than 0.3?",
   "steps": [
-   "6 × 2 = 12. It is bigger.",
-   "6 × 1 = 6. It is the same.",
-   "6 × 0.5 = 3. It is smaller.",
-   "So circle False. 6 × 0.5 = 3 is an example that is not bigger."
+   "Write 0.3 as 0.30.",
+   "Tenths: 2 and 3. 2 tenths is less than 3 tenths.",
+   "25 and 3 are not the right things to compare.",
+   "So circle False. 0.3 > 0.25."
   ],
-  "why": "1 example that does not work is enough to show \"not always\".",
+  "why": "0.3 = 0.30, and 30 hundredths is more than 25 hundredths.",
   "say": [
-   "6 times 1 is still 6.",
-   "Half of 6 is 3.",
-   "It is not always bigger."
+   "Write 0.3 as 0.30.",
+   "3 tenths is more.",
+   "It is False."
   ],
-  "answer": "False. 6 × 1 = 6 and 6 × 0.5 = 3 are not bigger.",
-  "pic": {
-   "fp": "dv8k0i",
-   "make": [
-    ["Make a row of 6 cubes.", {"k": "arr", "r": 1, "c": 6, "as": "cube"}],
-    ["6 × 2 is 2 rows of 6. That is 12 cubes. It is bigger.", {"k": "arr", "r": 2, "c": 6, "as": "cube"}],
-    ["6 × 1 is 1 row of 6. How many cubes now? Is it bigger?", {"k": "arr", "r": 1, "c": 6, "as": "cube"}],
-    ["6 × 0.5 is half of the row. That is 3 cubes. Is it bigger?", {"k": "arr", "r": 1, "c": 6, "as": "cube", "on": 3}]
-   ],
-   "see": [
-    ["Mark 6 on a number line. We multiply 6 by different numbers.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[6, "start", "b"]]}],
-    ["6 × 2 = 12. The product is to the right of 6. It is bigger.", {"+": 1, "jumps": [[6, 12, "× 2"]]}],
-    ["6 × 1 = 6. The product stays at 6. It is the same.", {"+": 1, "jumps": [], "pts": [[6, "6 × 1 = 6", "b"]]}],
-    ["6 × 0.5 = 3. Half of 6 is to the left of 6. Is it bigger?", {"+": 1, "jumps": [[6, 3, "× 0.5"]], "pts": [[6, "start", "b"]]}],
-    ["So does multiplying always make a number bigger? Circle True or False. Write 1 example.", {"+": 1, "jumps": [[6, 12, "× 2"], [6, 3, "× 0.5"]]}]
-   ]
-  }
+  "answer": "False. 0.3 = 0.30, and 30 hundredths is more than 25 hundredths.",
+  "pic": {"fp": "1wwj011", "make": [["Shade 0.25 on a hundred square. That is 25 hundredths: 25 squares.", {"k": "sq100", "n": [25, 0], "names": ["0.25", "0.3"]}], ["Shade 0.3 on another one. That is 3 tenths: 3 full columns.", {"+": 1, "n": [25, 30]}], ["Count the squares: 25 and 30. Which amount covers more?", {"+": 1, "n": [25, 30], "names": ["25 squares", "30 squares"]}]], "see": [["Write 0.25 and 0.3 in the chart. Line up the decimal points.", {"k": "pv", "cols": "O . t h", "rows": ["0.25", "0.3"]}], ["3 tenths are 30 hundredths. Write 0.3 as 0.30.", {"+": 1, "rows": ["0.25", "0.30"], "ring": [[1, "h"]]}], ["Compare the tenths first: 2 tenths and 3 tenths.", {"+": 1, "rows": ["0.25", "0.30"], "hl": ["t"], "ring": []}], ["Put both numbers on a line. Which one is further to the right?", {"k": "line", "lo": 0, "hi": 0.5, "step": 0.05, "lab": 0.1, "fmt": "d1", "pts": [[0.25, "0.25", "r"], [0.3, "0.30", "g"]]}], ["So is Eman right? Circle True or False. Write why.", {"k": "pv", "cols": "O . t h", "rows": ["0.25", "0.30"], "hl": ["t"]}]]}
  },
  "ido-2": {
   "goal": "We find: the odd one out.",

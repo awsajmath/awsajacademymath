@@ -29,6 +29,7 @@
   "7b6928969c": "A rod is *1 ten*. / Count the *value*, / not the pieces. | [8] tens and [6] ones / is [86], not 14.",
   "748a476616": "A bundle is *1 ten*. / Count tens, then ones. | [5] tens and [4] ones / is [54].",
   "c84f025d72": "A bundle is 10 straws. / A bundle is *1 ten*. | [4] tens and [3] ones / is [43].",
-  "411a818b33": "A rod is *1 ten*. / A cube is 1 one. | [6] tens and [5] ones / is [65]."
+  "411a818b33": "A rod is *1 ten*. / A cube is 1 one. | [6] tens and [5] ones / is [65].",
+  "9be41c6fd5": "2 full frames / are *2 tens*: 10, 20. / Then count on the ones. | 2 tens and 6 ones / is [26]."
  }
 }

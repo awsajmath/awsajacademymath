@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the cubes in each shape.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "Which sign goes between A and B?",
    "look_for": {
-    "right": "=",
-    "mistake": "Writes >: thinks the full box looks bigger, and does not count."
+    "right": "Amna: =",
+    "mistake": "Saad: looks and does not count."
    }
   },
   {

@@ -29,6 +29,8 @@
   "e23509b7f2": "A column is *1 tenth*. / 1 square is 1 hundredth. | [2] columns and [3] squares. / [23] hundredths = [0.23].",
   "f6a557612b": "I make the *denominator 1,000*. / 8 × 125 = 1,000. | 1 × 125 = [125]. / 125 thousandths = [0.125].",
   "f33499e161": "I make the *denominator 1,000*. / 8 × 125 = 1,000. | 3 × 125 = [375]. / [375] thousandths = [0.375].",
-  "5a3b7a5c1f": "I make the *denominator 1,000*. / 500 × 2 = 1,000. | 137 × 2 = [274]. / [274] thousandths = [0.274]."
+  "5a3b7a5c1f": "I make the *denominator 1,000*. / 500 × 2 = 1,000. | 137 × 2 = [274]. / [274] thousandths = [0.274].",
+  "4174285125": "I make the *denominator 100*. / 20 × 5 = 100. | 7 × 5 = [35]. / 7 twentieths = [35] hundredths / = [0.35].",
+  "be5d1a0081": "I do the same / to the *top* and the *bottom*. | 4 × 20 = [80]. / 80 hundredths = [0.8]. / 123 × 2 = [246]. / 246 thousandths = [0.246]."
  }
 }

@@ -8,9 +8,9 @@
   {"n": 6, "say": "Check off each answer that matches.", "ask": "How many counters are on each plate?", "look_for": {"right": "5: 8 · 6: 9 · 7: 3", "mistake": "7: writes 12, the total, not each plate."}},
   {"n": 7, "say": "Count in 3s by adding 3 each time.", "ask": "What comes after 9 in 3s?", "look_for": {"right": "12. 9 + 3 = 12.", "mistake": "Says 11, adding 2."}},
   {"n": 8, "say": "Each tower has 3 more.", "ask": "What comes after 15 in 3s?", "look_for": {"right": "18, 21", "mistake": "Writes 16, 17, counting in 1s."}},
-  {"n": 9, "say": "Each jump on the line is 3.", "ask": "What comes after 6 in 3s?", "look_for": {"right": "9, 12, 15", "mistake": "Counts the marks, not the jumps, and writes 7."}},
+  {"n": 9, "say": "Take away 3 each time.", "ask": "What is 3 less than 48?", "look_for": {"right": "45, 42, 39, 36, 33, 30", "mistake": "Counts up instead of back."}},
   {"n": 10, "say": "From 36, count 37, 38, 39.", "ask": "What comes after 36 in 3s?", "look_for": {"right": "39, 42, 45", "mistake": "Writes 40, jumping to the next 10."}},
-  {"n": 11, "say": "Touch the last tower and say 3 more.", "ask": "What is 3 more than 15?", "look_for": {"right": "18", "mistake": "Writes 16, adding 1."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 3 more than 15?", "look_for": {"right": "Talal: 18", "mistake": "Mariam: adds 1, not 3."}},
   {"n": 12, "say": "Add 3 each time.", "ask": "What comes after 6 in 3s?", "look_for": {"right": "9, 12, 15, 18, 21, 24", "mistake": "Writes 8, adding 2."}},
   {"n": 13, "say": "Take away 3 each time.", "ask": "What is 3 less than 36?", "look_for": {"right": "33, 30, 27, 24, 21, 18", "mistake": "Counts up instead of back."}},
   {"n": 14, "say": "Count in 3s and touch each one.", "ask": "What comes after 15 in 3s?", "look_for": {"right": "18", "mistake": "Picks 17, adding 2."}},
@@ -30,5 +30,5 @@
   {"n": 28, "say": "Circle the 2s, then the 3s, and find both.", "ask": "Is 6 in both counts?", "look_for": {"right": "6, 12, 18", "mistake": "Lists all the numbers in the 2s count."}},
   {"n": 29, "say": "Check each jump and add 3.", "ask": "What is 40 + 3?", "look_for": {"right": "42 is wrong. It should be 43.", "mistake": "Says 46 is wrong because 42 looks right."}},
   {"n": 30, "say": "Count in 3s and touch each one.", "ask": "What comes after 24 in 3s?", "look_for": {"right": "27", "mistake": "Picks 26, adding 2."}},
-  {"n": 31, "say": "Take away 3 each time.", "ask": "What is 3 less than 48?", "look_for": {"right": "45, 42, 39, 36, 33, 30", "mistake": "Counts up instead of back."}}
+  {"n": 31, "say": "Each jump on the line is 3.", "ask": "What comes after 6 in 3s?", "look_for": {"right": "9, 12, 15", "mistake": "Counts the marks, not the jumps, and writes 7."}}
  ]}

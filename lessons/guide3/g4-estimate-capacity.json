@@ -75,20 +75,20 @@
   },
   {
    "n": 9,
-   "say": "The bottle holds 4 cups, and each cup holds 250 mL.",
-   "ask": "What is the capacity of the bottle?",
+   "say": "The water is 1 of 4 equal parts, so multiply by 4.",
+   "ask": "What is the capacity of the tank?",
    "look_for": {
-    "right": "1,000 mL = 1 L",
-    "mistake": "Writes 254 mL: adds instead of multiplying."
+    "right": "8,000 mL = 8 L",
+    "mistake": "Writes 4,000 mL: doubles, as if it is half full."
    }
   },
   {
    "n": 10,
-   "say": "A quarter full means the pitcher holds 4 times as much.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the capacity of the pitcher?",
    "look_for": {
-    "right": "400 mL",
-    "mistake": "Writes 200 mL: doubles instead of multiplying by 4."
+    "right": "Noor: 400 mL",
+    "mistake": "Ali: doubles, as if it is half full."
    }
   },
   {

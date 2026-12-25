@@ -1,0 +1,463 @@
+{
+ "id": "G5_Convert_metric_measures",
+ "module": "g5_convert_metric_measures",
+ "gap": "The Exit asks which of 2 lengths in different units is greater. No I Do changes to the same unit to compare.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Which is greater: 45 cm or 4.2 m? Use the same unit.\", svg=ladder([\"m\", \"cm\"], [100], w=400), work=AN(frs(\"4.2 m = {B} cm\", \"{B} is greater.\"), \"420\", \"4.2 m\"), a=\"4.2 m = 420 cm. 4.2 m is greater.\", notes=\"420 cm > 45 cm, so 4.2 m is greater.\")",
+   "g": {
+    "intro": "In this problem we compare 2 lengths in different units.",
+    "teach": "Change to the same unit first. m to cm is big to small, so × 100: 4.2 m = 420 cm.",
+    "how": [
+     "The units are different: cm and m.",
+     "4.2 × 100 = 420, so 4.2 m = 420 cm.",
+     "Compare 420 cm and 45 cm.",
+     "420 cm is more, so 4.2 m is greater."
+    ],
+    "say": "Big unit to small unit: / I *multiply* by 100. | 4.2 m = [420] cm. / 420 cm is *greater* than 45 cm. / [4.2 m] is greater.",
+    "tier": "Smaller: 1 m = 100 cm. Which is greater, 45 cm or 1 m? Then 4.2 m.",
+    "watch": "Saying 45 cm because 45 is more than 4.2. Response: “Are the units the same? Change m to cm first.”",
+    "concrete": [
+     "Lay 4 meter sticks end to end. Add 20 cm: 4.2 m.",
+     "Lay a 45 cm strip next to them.",
+     "45 cm is not even half of 1 stick."
+    ],
+    "visual": [
+     "Draw a long bar for 420 cm and a short bar for 45 cm.",
+     "Write × 100 on the arrow from m to cm."
+    ],
+    "words": "Can I compare cm with m? No. First I make the units the same.",
+    "best": [
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 5,
+       "step": 1,
+       "label": "m"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 500,
+       "step": 100,
+       "label": "cm"
+      },
+      "pairs": [
+       [
+        1,
+        100
+       ],
+       [
+        4.2,
+        420
+       ]
+      ]
+     },
+     {
+      "k": "convert",
+      "pair": "m-cm",
+      "rows": [
+       1,
+       4.2
+      ]
+     },
+     {
+      "k": "ratiotable",
+      "rows": [
+       "m",
+       "cm"
+      ],
+      "pairs": [
+       [
+        1,
+        100
+       ],
+       [
+        4,
+        400
+       ],
+       [
+        4.2,
+        420
+       ]
+      ],
+      "moves": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "The units are different. I change meters to centimeters first. Then I compare.",
+    "ask": "How many cm is 4.2 m?",
+    "right": "420 cm, so 4.2 m is greater.",
+    "mistake": "Says 45 cm is greater: compares 45 and 4.2, not the units."
+   },
+   "steps": {
+    "goal": "We decide which is greater: 45 cm or 4.2 m.",
+    "steps": [
+     "The units are different. Change m to cm. 1 m = 100 cm.",
+     "Big to small: × 100. Each digit of 4.2 moves 2 places left.",
+     "4.2 m = 420 cm. Now compare 420 cm and 45 cm.",
+     "So 420 cm > 45 cm. 4.2 m is greater."
+    ],
+    "why": "We can compare numbers only when the unit is the same.",
+    "say": [
+     "Use the same unit.",
+     "4.2 m is 420 cm.",
+     "4.2 m is greater."
+    ],
+    "answer": "4.2 m = 420 cm. 4.2 m is greater.",
+    "keep": [
+     {
+      "k": "cards",
+      "items": [
+       [
+        "1 m",
+        "100 cm"
+       ],
+       [
+        "4.2 m",
+        "? cm"
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O . t",
+      "rows": [
+       [
+        "m",
+        "4.2"
+       ],
+       [
+        "cm",
+        "???"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "4.2 m",
+        "parts": [
+         [
+          100,
+          "100",
+          "o"
+         ],
+         [
+          100,
+          "100",
+          "o"
+         ],
+         [
+          100,
+          "100",
+          "o"
+         ],
+         [
+          100,
+          "100",
+          "o"
+         ],
+         [
+          20,
+          "20",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "45 cm",
+        "parts": [
+         [
+          45,
+          "45",
+          "g"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "4.2 m = 420 cm",
+       "420 cm > 45 cm"
+      ]
+     }
+    ],
+    "pic": {
+     "make": [
+      [
+       "Lay 4 meter sticks end to end. Add 20 cm more. How many cm is this?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "4.2 m",
+          "parts": [
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            20,
+            "20",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Lay a 45 cm strip under the sticks. Does it reach the end of 1 stick?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "4.2 m",
+          "parts": [
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            20,
+            "20",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "45 cm",
+          "parts": [
+           [
+            45,
+            "45",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the units. They are not the same. Change m to cm.",
+       {
+        "k": "cards",
+        "items": [
+         [
+          "1 m",
+          "100 cm"
+         ],
+         [
+          "4.2 m",
+          "? cm"
+         ]
+        ]
+       }
+      ],
+      [
+       "Big to small: × 100. How many places do the digits move?",
+       {
+        "k": "pv",
+        "cols": "H T O . t",
+        "rows": [
+         [
+          "m",
+          "4.2"
+         ],
+         [
+          "cm",
+          "???"
+         ]
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "Now both are in cm. Which bar is longer?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "4.2 m",
+          "parts": [
+           [
+            100,
+            "100",
+            "o"
+           ],
+           [
+            100,
+            "100",
+            "o"
+           ],
+           [
+            100,
+            "100",
+            "o"
+           ],
+           [
+            100,
+            "100",
+            "o"
+           ],
+           [
+            20,
+            "20",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "45 cm",
+          "parts": [
+           [
+            45,
+            "45",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "cards",
+       "items": [
+        [
+         "1 m",
+         "100 cm"
+        ],
+        [
+         "4.2 m",
+         "? cm"
+        ]
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O . t",
+       "rows": [
+        [
+         "m",
+         "4.2"
+        ],
+        [
+         "cm",
+         "???"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "4.2 m",
+         "parts": [
+          [
+           100,
+           "100",
+           "o"
+          ],
+          [
+           100,
+           "100",
+           "o"
+          ],
+          [
+           100,
+           "100",
+           "o"
+          ],
+          [
+           100,
+           "100",
+           "o"
+          ],
+          [
+           20,
+           "20",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "45 cm",
+         "parts": [
+          [
+           45,
+           "45",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4.2 m = 420 cm",
+        "420 cm > 45 cm"
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "5 meter sticks, 1 paper strip 45 cm long",
+   "show": [
+    "4.2 m"
+   ]
+  }
+ }
+}

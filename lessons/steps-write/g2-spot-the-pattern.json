@@ -149,20 +149,21 @@
   "answer": "367 comes out. 317 + 50 = 367."
  },
  "wedo-2": {
-  "goal": "We find: the number that went in.",
+  "goal": "We find: each difference, and which digit changes.",
   "steps": [
-   "The output is 895. Start at the output.",
-   "The machine did + 50. The opposite is − 50.",
-   "Work out 895 − 50.",
-   "So 895 − 50 = 845. The input is 845. Check: 845 + 50 = 895."
+   "666 − 2 = 664. The ones digit changes.",
+   "666 − 20 = 646. The tens digit changes.",
+   "666 − 200 = 466. The hundreds digit changes.",
+   "So 664, 646, 466. The ones change, then the tens, then the hundreds."
   ],
-  "why": "− 50 undoes + 50. It takes us back to the input.",
+  "why": "6 − 2 = 4 each time, but in a different column.",
   "say": [
-   "Start at the output.",
-   "Do the opposite.",
-   "The input is 845."
+   "2 ones: the ones change.",
+   "2 tens: the tens change.",
+   "2 hundreds: the hundreds change."
   ],
-  "answer": "The input is 845. 895 − 50 = 845."
+  "answer": "664, the ones digit changes. 646, the tens digit changes. 466, the hundreds digit changes.",
+  "pic": {"fp": "z652uf", "make": [["Build 666 with counters.", {"k": "own"}], ["For − 2, point to 2 ones counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [0]}]], ["Go back to 666. For − 20, point to 2 tens counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [1]}]], ["Go back to 666. For − 200, point to 2 hundreds counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [2]}]], ["Take them away, one group at a time. Read each number. Which digit changes?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"]}]]], "see": [["Look at the counters. 666 has 6 hundreds, 6 tens and 6 ones.", {"k": "own"}], ["Look at − 2. It is 2 ones. 6 ones − 2 ones = ?", [{"k": "own", "marks": [["path", "M213,39 H313 V173 H213 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 ones − 2 ones = ? ones"]}]], ["6 ones − 2 ones = 4 ones. The tens and hundreds stay the same.", [{"k": "own", "marks": [["path", "M213,39 H313 V173 H213 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 ones − 2 ones = 4 ones"]}]], ["Look at − 20. It is 2 tens. Which column changes?", [{"k": "own", "marks": [["path", "M109,39 H209 V173 H109 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 tens − 2 tens = ? tens"]}]], ["Look at − 200. It is 2 hundreds. Which column changes?", [{"k": "own", "marks": [["path", "M5,39 H105 V173 H5 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 hundreds − 2 hundreds = ? hundreds"]}]], ["So write the 3 answers. Say which digit changes each time.", [{"k": "own", "h": 200}, {"k": "eq", "rows": ["666 − 2 = ?", "666 − 20 = ?", "666 − 200 = ?"]}]]]}
  },
  "youdo-7": {
   "goal": "We find: the number after each step and the output.",
@@ -348,38 +349,20 @@
   }
  },
  "ido-1": {
-  "goal": "We find: each difference, and which digit changes.",
+  "goal": "We find: the number that went in.",
   "steps": [
-   "666 − 2 = 664. The ones digit changes.",
-   "666 − 20 = 646. The tens digit changes.",
-   "666 − 200 = 466. The hundreds digit changes.",
-   "So 664, 646, 466. The ones change, then the tens, then the hundreds."
+   "The output is 895. Start at the output.",
+   "The machine did + 50. The opposite is − 50.",
+   "Work out 895 − 50.",
+   "So 895 − 50 = 845. The input is 845. Check: 845 + 50 = 895."
   ],
-  "why": "6 − 2 = 4 each time, but in a different column.",
+  "why": "− 50 undoes + 50. It takes us back to the input.",
   "say": [
-   "2 ones: the ones change.",
-   "2 tens: the tens change.",
-   "2 hundreds: the hundreds change."
+   "Start at the output.",
+   "Do the opposite.",
+   "The input is 845."
   ],
-  "answer": "664, the ones digit changes. 646, the tens digit changes. 466, the hundreds digit changes.",
-  "pic": {
-   "fp": "z652uf",
-   "make": [
-    ["Build 666 with counters.", {"k": "own"}],
-    ["For − 2, point to 2 ones counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [0]}]],
-    ["Go back to 666. For − 20, point to 2 tens counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [1]}]],
-    ["Go back to 666. For − 200, point to 2 hundreds counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [2]}]],
-    ["Take them away, one group at a time. Read each number. Which digit changes?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"]}]]
-   ],
-   "see": [
-    ["Look at the counters. 666 has 6 hundreds, 6 tens and 6 ones.", {"k": "own"}],
-    ["Look at − 2. It is 2 ones. 6 ones − 2 ones = ?", [{"k": "own", "marks": [["path", "M213,39 H313 V173 H213 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 ones − 2 ones = ? ones"]}]],
-    ["6 ones − 2 ones = 4 ones. The tens and hundreds stay the same.", [{"k": "own", "marks": [["path", "M213,39 H313 V173 H213 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 ones − 2 ones = 4 ones"]}]],
-    ["Look at − 20. It is 2 tens. Which column changes?", [{"k": "own", "marks": [["path", "M109,39 H209 V173 H109 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 tens − 2 tens = ? tens"]}]],
-    ["Look at − 200. It is 2 hundreds. Which column changes?", [{"k": "own", "marks": [["path", "M5,39 H105 V173 H5 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 hundreds − 2 hundreds = ? hundreds"]}]],
-    ["So write the 3 answers. Say which digit changes each time.", [{"k": "own", "h": 200}, {"k": "eq", "rows": ["666 − 2 = ?", "666 − 20 = ?", "666 − 200 = ?"]}]]
-   ]
-  }
+  "answer": "The input is 845. 895 − 50 = 845."
  },
  "youdo-0": {
   "goal": "We find: each sum, and what we notice.",

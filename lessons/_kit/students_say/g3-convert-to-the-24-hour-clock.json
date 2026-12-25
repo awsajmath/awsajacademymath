@@ -31,6 +31,7 @@
   "056d2412e8": "a.m.: the *hour stays*. / I write 4 digits. | The clock shows [10:25]. / [10:25] a.m. is [10:25].",
   "82edd646c2": "p.m.: I *add 12* / to the hour. | 9 + 12 = [21]. / 9:10 p.m. is [21:10]. / I circle [c].",
   "b4a1604344": "p.m.: I *add 12* / to the hour. | 3 + 12 = [15]. / 3:45 p.m. is [15:45]. / It is [false].",
-  "2d585c5765": "*Add the hours*, / then the minutes. | 10 + 4 = [14]. / 30 + 15 = [45]. / It ends at [14:45]."
+  "2d585c5765": "*Add the hours*, / then the minutes. | 10 + 4 = [14]. / 30 + 15 = [45]. / It ends at [14:45].",
+  "91de713478": "p.m.: I *add 12* / to the hour. / The minutes stay. | 3 + 12 = [15]. / 3:15 p.m. is [15:15]."
  }
 }

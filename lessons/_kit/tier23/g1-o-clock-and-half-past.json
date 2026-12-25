@@ -24,6 +24,7 @@
   "a84f298676": "Fewer: check A and B only. Ask, is the long hand on 6?",
   "f3aab74cef": "Prerequisite first: show 12 o’clock. Turn to half past 12 and ask, which number did the hour hand pass?",
   "5934a26a63": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "78efd96035": "Choice of 2: show only b and c. Ask, which number has the hour hand passed?"
+  "78efd96035": "Choice of 2: show only b and c. Ask, which number has the hour hand passed?",
+  "2d447e820e": "Choice of 2: show only A and B. Ask, which hour hand has passed 7?"
  }
 }

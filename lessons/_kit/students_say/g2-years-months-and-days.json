@@ -26,6 +26,7 @@
   "4ca85155a3": "Each *column* / is a day of the week. | 15 is under [Tue]. / June 15 is a [Tuesday].",
   "7707da36ef": "A *leap year* has / 1 extra day. | 28 + 1 = [29]. / I circle [b].",
   "ced55994a1": "1 week is *7 days*. / I change weeks to days. | 4 × 7 = [28]. / January has [31] days. / [31] is more than [28].",
-  "d04891de38": "A *leap year* has / 1 extra day. | 365 + 1 = [366]. / It is [true]."
+  "d04891de38": "A *leap year* has / 1 extra day. | 365 + 1 = [366]. / It is [true].",
+  "e096e1fd11": "1 week is / *7 days*. | 7, 14, [21]. / 3 × 7 = [21]. / 3 weeks is [21] days."
  }
 }

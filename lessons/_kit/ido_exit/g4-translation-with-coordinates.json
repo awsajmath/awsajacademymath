@@ -1,0 +1,491 @@
+{
+ "id": "G4_Translation_with_coordinates",
+ "module": "g4_translation_with_coordinates",
+ "gap": "Exit question 2 moves left and down, so we subtract. All the I Do problems move only right and up.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Move B 2 left and 4 down. Write the new coordinates.\", svg=grid_plus(12, 10, cell=26, pts=[(9, 7, \"B\")], write=True), work=f'<div class=\"vis\">{pbox(\"\", bh=64, fs=32)}</div>', a=\"(7, 3)\", notes=\"Left 2: x gets smaller, 9 − 2 = 7. Down 4: y gets smaller, 7 − 4 = 3. The new point is (7, 3).\")",
+   "g": {
+    "intro": "In this problem we slide left and down.",
+    "teach": "Left makes x smaller: 9 − 2 = 7. Down makes y smaller: 7 − 4 = 3.",
+    "how": [
+     "Read B: (9, 7).",
+     "Left 2: x is 9 − 2 = 7.",
+     "Down 4: y is 7 − 4 = 3.",
+     "Write (7, 3)."
+    ],
+    "say": "*Left*: x gets smaller. / *Down*: y gets smaller. | 9 − 2 = [7]. / 7 − 4 = [3]. / The new point is [(7, 3)].",
+    "tier": "Fewer: 2 squares left only (7, 7). Then 4 squares down.",
+    "watch": "Writing (11, 11). Response: “That is right and up. Left and down: subtract.”",
+    "concrete": [
+     "Put a counter on (9, 7) on a grid mat.",
+     "Slide it 2 left. x is now 7.",
+     "Slide it 4 down. y is now 3. Read (7, 3)."
+    ],
+    "visual": [
+     "Draw an arrow 2 left on the grid.",
+     "Draw an arrow 4 down.",
+     "Write 9 − 2 = 7 and 7 − 4 = 3."
+    ],
+    "words": "Left and down: do the numbers get bigger or smaller?",
+    "best": [
+     {
+      "k": "gridmap",
+      "size": 13,
+      "start": [
+       9,
+       7
+      ],
+      "coords": true,
+      "mode": "arrows",
+      "route": "2 left, 4 down"
+     },
+     {
+      "k": "datatable",
+      "cols": [
+       "x",
+       "y"
+      ],
+      "rows": [
+       "start",
+       "after the move"
+      ],
+      "data": [
+       [
+        9,
+        7
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "answers": [
+       7,
+       3
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 12,
+      "step": 1,
+      "jumps": [
+       [
+        9,
+        7,
+        "− 2"
+       ]
+      ],
+      "marks": [
+       {
+        "at": 7,
+        "show": "?"
+       }
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Left makes x smaller. Down makes y smaller. So we subtract.",
+    "ask": "What are the new coordinates?",
+    "right": "(7, 3)",
+    "mistake": "Writes (11, 11): adds, as if it moves right and up."
+   },
+   "steps": {
+    "goal": "We find: the new coordinates after 2 left and 4 down.",
+    "steps": [
+     "Find B: 9 across, 7 up. B is (9, 7).",
+     "2 left changes the x-coordinate: 9 − 2 = 7.",
+     "4 down changes the y-coordinate: 7 − 4 = 3.",
+     "So the new coordinates are (7, 3)."
+    ],
+    "why": "Left and down go toward 0, so the numbers get smaller.",
+    "say": [
+     "Left: x gets smaller.",
+     "Down: y gets smaller.",
+     "The new point is (7, 3)."
+    ],
+    "answer": "(7, 3)",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Put a counter on (9, 7) on a grid mat.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         12
+        ],
+        "y": [
+         0,
+         10
+        ],
+        "pts": [
+         [
+          9,
+          7,
+          "B",
+          "b"
+         ]
+        ],
+        "arrows": []
+       }
+      ],
+      [
+       "Slide it 2 squares left. What is x now?",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         12
+        ],
+        "y": [
+         0,
+         10
+        ],
+        "pts": [
+         [
+          9,
+          7,
+          "B",
+          "b"
+         ],
+         [
+          7,
+          7,
+          "",
+          "g"
+         ]
+        ],
+        "arrows": [
+         [
+          9,
+          7,
+          7,
+          7,
+          "2"
+         ]
+        ]
+       }
+      ],
+      [
+       "Slide it 4 squares down. What is y now?",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         12
+        ],
+        "y": [
+         0,
+         10
+        ],
+        "pts": [
+         [
+          9,
+          7,
+          "B",
+          "b"
+         ],
+         [
+          7,
+          3,
+          "?",
+          "r"
+         ]
+        ],
+        "arrows": [
+         [
+          9,
+          7,
+          7,
+          7,
+          "2"
+         ],
+         [
+          7,
+          7,
+          7,
+          3,
+          "4"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Find B: 9 across, 7 up.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         12
+        ],
+        "y": [
+         0,
+         10
+        ],
+        "pts": [
+         [
+          9,
+          7,
+          "B",
+          "b"
+         ]
+        ],
+        "arrows": []
+       }
+      ],
+      [
+       "Draw an arrow 2 left. x gets smaller.",
+       [
+        {
+         "k": "grid",
+         "x": [
+          0,
+          12
+         ],
+         "y": [
+          0,
+          10
+         ],
+         "pts": [
+          [
+           9,
+           7,
+           "B",
+           "b"
+          ]
+         ],
+         "arrows": [
+          [
+           9,
+           7,
+           7,
+           7,
+           "2"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "9 − 2 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So draw an arrow 4 down. y gets smaller.",
+       [
+        {
+         "k": "grid",
+         "x": [
+          0,
+          12
+         ],
+         "y": [
+          0,
+          10
+         ],
+         "pts": [
+          [
+           9,
+           7,
+           "B",
+           "b"
+          ],
+          [
+           7,
+           3,
+           "?",
+           "r"
+          ]
+         ],
+         "arrows": [
+          [
+           9,
+           7,
+           7,
+           7,
+           "2"
+          ],
+          [
+           7,
+           7,
+           7,
+           3,
+           "4"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "7 − 4 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        12
+       ],
+       "y": [
+        0,
+        10
+       ],
+       "pts": [
+        [
+         9,
+         7,
+         "B",
+         "b"
+        ]
+       ],
+       "arrows": []
+      },
+      [
+       {
+        "k": "grid",
+        "x": [
+         0,
+         12
+        ],
+        "y": [
+         0,
+         10
+        ],
+        "pts": [
+         [
+          9,
+          7,
+          "B",
+          "b"
+         ]
+        ],
+        "arrows": [
+         [
+          9,
+          7,
+          7,
+          7,
+          "2"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "9 − 2 = 7"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "grid",
+        "x": [
+         0,
+         12
+        ],
+        "y": [
+         0,
+         10
+        ],
+        "pts": [
+         [
+          9,
+          7,
+          "B",
+          "b"
+         ],
+         [
+          7,
+          3,
+          "",
+          "r"
+         ]
+        ],
+        "arrows": [
+         [
+          9,
+          7,
+          7,
+          7,
+          "2"
+         ],
+         [
+          7,
+          7,
+          7,
+          3,
+          "4"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "7 − 4 = 3"
+        ]
+       }
+      ],
+      {
+       "k": "grid",
+       "x": [
+        0,
+        12
+       ],
+       "y": [
+        0,
+        10
+       ],
+       "pts": [
+        [
+         9,
+         7,
+         "B",
+         "b"
+        ],
+        [
+         7,
+         3,
+         "(7, 3)",
+         "r"
+        ]
+       ],
+       "arrows": [
+        [
+         9,
+         7,
+         7,
+         7,
+         "2"
+        ],
+        [
+         7,
+         7,
+         7,
+         3,
+         "4"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "1 coordinate grid mat, 1 counter",
+   "show": [
+    "7",
+    "3"
+   ]
+  }
+ }
+}

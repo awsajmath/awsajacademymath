@@ -28,6 +28,7 @@
   "30166425cf": "A *square* has / 4 equal sides. / Each side is 2 squares. | Up: [(2, 5)] and [(4, 5)]. / Down: [(2, 1)] and [(4, 1)].",
   "d7270a9c93": "I jump to / the *next o'clock* first. | 11:40 + 20 minutes / = [12:00]. / Lunch ends at [12:10].",
   "89d2981dfc": "A *square* has / 4 equal sides. / Each side is 4 squares. | D is above A, / level with C. / D is at [(3, 5)].",
-  "84c10d4619": "I join in order / *around* the shape. | Khalid's lines cross. / It is [false]. / In order, it is a [rectangle]."
+  "84c10d4619": "I join in order / *around* the shape. | Khalid's lines cross. / It is [false]. / In order, it is a [rectangle].",
+  "90986b48ea": "A *square* has / 4 equal sides. | Each side is / [2] squares. / It is a [square]."
  }
 }

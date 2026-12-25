@@ -35,6 +35,7 @@
   "c7ae8cbf26": "Count in *3s*: / add 3 each time. | 12, 15, [18], [21], [24], / [27], [30], [33], 36.",
   "e6ba06e2e6": "Each step must be *+3*. | 40 + 3 = [43]. / So [42] is wrong.",
   "45645dfd32": "Count in *3s*. / Each 3s number / is colored. | 21, 24, [27]. / Yousef misses [27].",
-  "fc57b4f7a4": "Count *back* in 3s: / take away 3 each time. | 51, 48, [45], [42], [39], / [36], [33], [30], 27."
+  "fc57b4f7a4": "Count *back* in 3s: / take away 3 each time. | 51, 48, [45], [42], [39], / [36], [33], [30], 27.",
+  "210a35db28": "Each tower is *3 more*. / The last tower / is 3 more. | 3, 6, 9, 12, 15, / [18]."
  }
 }

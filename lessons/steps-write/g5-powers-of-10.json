@@ -83,20 +83,23 @@
   "answer": "256 × 100 = 25,600 and 256 × 1,000 = 256,000."
  },
  "ido-1": {
-  "goal": "We find: one-tenth the size of 48,310.",
+  "goal": "We find: one-tenth of 37,480. Then we compare 52 × 10 × 10 with 52 × 20.",
   "steps": [
-   "One-tenth the size means ÷ 10.",
-   "Write 48,310 in a place value chart.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "So one-tenth the size of 48,310 is 4,831."
+   "One-tenth the size means ÷ 10. Every digit moves 1 place right: 3,748.",
+   "52 × 10 = 520. Every digit moves 1 place left.",
+   "× 10 again: 520 × 10 = 5,200. That is 2 places left in all.",
+   "52 × 20: 52 × 2 = 104, and 104 × 10 = 1,040.",
+   "So 3,748 is one-tenth of 37,480. 5,200 and 1,040 are not the same: circle No."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 4,831 × 10 = 48,310.",
+  "why": "10 × 10 = 100, so × 10 twice is × 100, not × 20.",
   "say": [
    "÷ 10: 1 place right.",
-   "The digits move.",
-   "48,310 ÷ 10 = 4,831."
+   "× 10 twice is × 100.",
+   "× 100 is not × 20."
   ],
-  "answer": "One-tenth the size of 48,310 is 4,831."
+  "answer": "3,748 is one-tenth the size of 37,480. No: 52 × 10 × 10 = 5,200 and 52 × 20 = 1,040.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["37,480", ["÷ 10", "3,748"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"], ["× 10", "5,200"]], "move": [1, 2]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 2", "104"], ["× 10", "1,040"]], "move": [1, 2]}, [{"k": "eq", "rows": ["52 × 10 × 10 = 5,200", "52 × 20 = 1,040"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]],
+  "pic": {"make": [["Make 37,480 with digit cards. Slide every card 1 place right. What is the number?", {"k": "pv", "cols": "TTh Th H T O", "rows": ["37,480", ["÷ 10", "????"]], "move": [0, 1]}], ["Make 52. × 10: move every counter 1 place left. Do it again. How many places left in all?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {"H": 5, "T": 2}, {"Th": 5, "H": 2}]}]], "see": [["10 × 10 = 100, and 10 + 10 = 20. Are they the same?", {"k": "sq100", "n": [100, 20], "names": ["10 × 10", "10 + 10"]}], ["Write 52. Do × 10 two times. What is the number?", {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"], ["× 10", "????"]], "move": [1, 2]}]], "write": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["37,480", ["÷ 10", "3,748"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 10", "520"], ["× 10", "5,200"]], "move": [1, 2]}, {"k": "pv", "cols": "Th H T O", "rows": ["52", ["× 2", "104"], ["× 10", "1,040"]], "move": [1, 2]}, [{"k": "eq", "rows": ["52 × 10 × 10 = 5,200", "52 × 20 = 1,040"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]]}
  },
  "wedo-1": {
   "goal": "We find: 78,500 ÷ 100.",

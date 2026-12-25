@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the cm along every edge of the shape.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is the perimeter?",
    "look_for": {
-    "right": "22 cm",
-    "mistake": "Writes 18: misses some short sides."
+    "right": "Omar: 22 cm",
+    "mistake": "Sara: misses 2 short sides."
    }
   },
   {

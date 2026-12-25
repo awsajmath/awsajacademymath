@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Line up the digits and start with the ones.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 8,113 + 3,926?",
    "look_for": {
-    "right": "12,039",
-    "mistake": "Writes 11,039: forgets the exchanged 1 thousand."
+    "right": "Dana: 12,039",
+    "mistake": "Majid: forgets the exchanged 1 thousand."
    }
   },
   {

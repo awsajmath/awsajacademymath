@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: estimate, halfway and closer to.", "ask": "What does “estimate” mean?", "look_for": {"right": "Estimate means a good guess.", "mistake": "Thinks an estimate must be the exact number."}},
   {"n": 8, "say": "Let's use 4 and 9 to place 24 and 29.", "ask": "Where do 24 and 29 go?", "look_for": {"right": "24 is a little left of 25. 29 is close to 30.", "mistake": "Puts 24 right of 25: forgets 4 is less than 5."}},
   {"n": 9, "say": "Let's draw an arrow to 32.", "ask": "What number is halfway?", "look_for": {"right": "Halfway is 35. 32 goes left of halfway, near 30.", "mistake": "Puts 32 right of 35: does not compare 32 and 35."}},
-  {"n": 10, "say": "Let's draw an arrow to 47.", "ask": "Does 47 go left or right of 45?", "look_for": {"right": "right of halfway, between 45 and 50", "mistake": "Puts 47 left of 45: does not compare 47 and 45."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Does 47 go left or right of 45?", "look_for": {"right": "Saad: right of halfway, between 45 and 50", "mistake": "Sara: does not compare 47 and 45."}},
   {"n": 11, "say": "Let's find the arrow for 24.", "ask": "Which arrow shows 24?", "look_for": {"right": "C (21 is B, 28 is A)", "mistake": "Circles B at 21: puts 24 too close to 20."}},
   {"n": 12, "say": "Let's find Mariam's number.", "ask": "What could Mariam's number be?", "look_for": {"right": "41, 42, 43 or 44 (between 40 and 45)", "mistake": "Writes 45 or 48: misses that the arrow is before 45."}},
   {"n": 13, "say": "The arrow is close to 40, so let's estimate.", "ask": "What number could it be?", "look_for": {"right": "about 39 (accept 38 or 39)", "mistake": "Writes 40: reads close to 40 as on 40."}},

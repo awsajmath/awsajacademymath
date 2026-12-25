@@ -25,6 +25,7 @@
   "8f1fb33bc1": "Choice of 2: compare only 100,010 and 100,001. Point to the tens.",
   "113368cc85": "Fewer: do the first and last only. Count the digits in each number first.",
   "8c7c4bf89f": "Choice of 2: for 43_,500 > 438,500, try 7 or 9. Ask, which makes it true?",
-  "e46384c0d2": "Smaller: compare 240 and 420 first. Then 318,240 and 318,420."
+  "e46384c0d2": "Smaller: compare 240 and 420 first. Then 318,240 and 318,420.",
+  "4c3b42838c": "Give the first step: point to the thousands, 2 and 6. Student says which is less."
  }
 }

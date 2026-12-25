@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's learn 3 words: above, below, top.", "ask": "What does “above” mean?", "look_for": {"right": "Above means higher than.", "mistake": "Says above means lower."}},
   {"n": 8, "say": "Let's look at the star and the square.", "ask": "Is it above or below?", "look_for": {"right": "above", "mistake": "Says “above” with no thing."}},
   {"n": 9, "say": "Let's look at the circle and the heart.", "ask": "Is it above or below?", "look_for": {"right": "below", "mistake": "Circles above: looks at the heart, not the circle."}},
-  {"n": 10, "say": "Let's use a cube tower.", "ask": "Is it above or below?", "look_for": {"right": "below", "mistake": "Circles above (blue is above green)."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Is it above or below?", "look_for": {"right": "Hamad: below", "mistake": "Hessa: looks at the green cube, not the red."}},
   {"n": 11, "say": "Let's use a shelf.", "ask": "Is it above or below?", "look_for": {"right": "below", "mistake": "Circles above: looks at the book, not the cup."}},
   {"n": 12, "say": "Let's choose the right word.", "ask": "Is it below or behind?", "look_for": {"right": "below", "mistake": "Circles behind: mixes up behind and below."}},
   {"n": 13, "say": "Let's draw a circle below the square.", "ask": "Can you draw a circle below the square?", "look_for": {"right": "a circle under the square", "mistake": "Draws it beside the square."}},

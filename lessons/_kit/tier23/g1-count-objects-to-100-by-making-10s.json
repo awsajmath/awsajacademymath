@@ -31,6 +31,7 @@
   "fe4ee5ac16": "Prerequisite first: 9 groups of 10 is 90; 1 more group is 100. Then ask, is it 910?",
   "aca95854a7": "Prerequisite first: count the 3 bundles in tens: 30. Then ask, is it 73 or 37?",
   "95a8c466e7": "Fewer: count only the 5 full rows: 50. Then add the part row of 6.",
-  "0a7a00e0fc": "Give the first step: count the loops together, 10, 20, 30, 40, 50. Student counts on 8."
+  "0a7a00e0fc": "Give the first step: count the loops together, 10, 20, 30, 40, 50. Student counts on 8.",
+  "bd1387df6b": "Smaller: 2 groups of 10 and 7 more first (27). Then 47."
  }
 }

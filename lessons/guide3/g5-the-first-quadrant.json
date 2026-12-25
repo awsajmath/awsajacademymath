@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Read each point across, then up.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "How far across is C?",
    "look_for": {
-    "right": "A (6, 8) · B (3, 4) · C (0, 3)",
-    "mistake": "Writing C (3, 0): swaps x and y."
+    "right": "Nasser: A (6, 8) · B (3, 4) · C (0, 3)",
+    "mistake": "Sara: swaps x and y."
    }
   },
   {

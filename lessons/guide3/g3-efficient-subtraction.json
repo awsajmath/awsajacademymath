@@ -10,7 +10,7 @@
   {"n": 8, "say": "The numbers are close, so I count on from 2,990.", "ask": "How far is it to 3,000, then to 3,008?", "look_for": {"right": "18", "mistake": "Writes 10: uses only the first jump."}},
   {"n": 9, "say": "I take 1 cube off each tower.", "ask": "Does the gap change?", "look_for": {"right": "2, 2, 2: the difference stays the same.", "mistake": "Thinks the difference gets smaller each time."}},
   {"n": 10, "say": "I take 1 from both numbers, so there are no exchanges.", "ask": "What is 699 − 347?", "look_for": {"right": "352", "mistake": "Takes 1 from 700 only and gets 351."}},
-  {"n": 11, "say": "Count on from 696 to 704.", "ask": "How far is it from 696 to 700?", "look_for": {"right": "+4, +4: 8", "mistake": "Writes 4: uses only one jump."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How far is it from 696 to 700?", "look_for": {"right": "Aisha: +4, +4: 8", "mistake": "Hamad: uses only one jump."}},
   {"n": 12, "say": "Take 1 from both numbers, then subtract.", "ask": "What is 1,652 − 1?", "look_for": {"right": "5,899 − 1,651 = 4,248", "mistake": "Adds 1 to 1,652 and writes 1,653."}},
   {"n": 13, "say": "1,999 is 1 less than 2,000.", "ask": "Did we take away too many or too few?", "look_for": {"right": "5,385, then 5,386", "mistake": "Subtracts 1 at the end and writes 5,384."}},
   {"n": 14, "say": "Both numbers are 1 less on the right side.", "ask": "Is the gap different?", "look_for": {"right": "True: both are 1 less, so the difference is the same, 2,262.", "mistake": "Circles False because the numbers look different."}},

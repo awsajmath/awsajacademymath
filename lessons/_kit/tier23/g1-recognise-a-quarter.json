@@ -27,6 +27,7 @@
   "0ff185ac7b": "Choice of 2: show this shape and one with 4 equal parts. Ask, which shows 1 fourth?",
   "4201fe6936": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "d266b6f162": "Prerequisite first: show 1 fourth of a circle, then turn the circle. Ask, is it still 1 of 4?",
-  "25f1c71ca2": "Choice of 2: show only one fourth and one half. Ask, how many equal parts?"
+  "25f1c71ca2": "Choice of 2: show only one fourth and one half. Ask, how many equal parts?",
+  "0371a93203": "Prerequisite first: count the 4 equal parts together. Then color 1."
  }
 }

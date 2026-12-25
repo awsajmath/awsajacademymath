@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Divide each place in turn.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 4,862 ÷ 2?",
    "look_for": {
-    "right": "2,431",
-    "mistake": "Starts with the ones and writes the digits backward."
+    "right": "Hamad: 2,431",
+    "mistake": "Mariam: writes the digits backward."
    }
   },
   {

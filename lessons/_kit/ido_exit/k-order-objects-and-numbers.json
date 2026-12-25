@@ -1,0 +1,101 @@
+{
+ "id": "K_Order_objects_and_numbers",
+ "module": "k_order_objects_and_numbers",
+ "gap": "The Exit, You Do 2 and You Do 3 all order from smallest to greatest. The I Do shows only greatest to smallest.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Order the cube trains from smallest to greatest.\", svg=trains([7, 1, 5]), work=AN(ORD, \"1\", \"5\", \"7\"), a=\"1, 5, 7\", notes=\"The shortest train is 1: smallest. The longest is 7: greatest. 5 goes between: 1, 5, 7.\")",
+   "g": {
+    "intro": "In this problem we order cube trains. The smallest goes first.",
+    "teach": "The shortest train is 1 (smallest). The longest is 7 (greatest). 5 is between: 1, 5, 7.",
+    "how": [
+     "Find the shortest train: 1. Write it first.",
+     "Find the longest train: 7. Write it last.",
+     "5 goes between.",
+     "Say: “1, 5, 7.”"
+    ],
+    "say": "The shortest train / is the *smallest*. | The longest train / is the greatest. | In order: / [1], [5], [7].",
+    "tier": "Fewer: order 2 trains first, 1 and 7. Then put 5 between.",
+    "watch": "Writing 7, 1, 5 (as on the page). Response: “Smallest first. Which train is shortest?”",
+    "concrete": [
+     "Build cube trains of 7, 1 and 5.",
+     "Line them up at one end.",
+     "Move the shortest to the top and the longest to the bottom. Read: 1, 5, 7."
+    ],
+    "visual": [
+     "Point to the shortest train: 1.",
+     "Point to the next one: 5.",
+     "Point to the longest train: 7."
+    ],
+    "words": "Smallest first. I look for the shortest train. Then the longest. The last one goes between.",
+    "best": [
+     {
+      "k": "unitmeasure",
+      "mode": "height",
+      "unit": "cubes",
+      "units": true,
+      "items": [
+       {
+        "name": "7 cubes",
+        "len": 7,
+        "color": "green"
+       },
+       {
+        "name": "1 cube",
+        "len": 1,
+        "color": "yellow"
+       },
+       {
+        "name": "5 cubes",
+        "len": 5,
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "marks": [
+       7,
+       1,
+       5
+      ]
+     },
+     {
+      "k": "cube",
+      "towers": [
+       1,
+       5,
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Smallest first. I find the shortest train, then the longest.",
+    "ask": "Which number goes first?",
+    "right": "1, 5, 7",
+    "mistake": "Writes 7, 5, 1: starts with the greatest."
+   },
+   "steps": {
+    "goal": "We find: the numbers in order, smallest first.",
+    "steps": [
+     "Look at the trains: 7, 1 and 5.",
+     "The train of 1 is the shortest. 1 goes first.",
+     "The train of 7 is the longest. 7 goes last.",
+     "5 goes between.",
+     "So, smallest first: 1, 5, 7."
+    ],
+    "why": "A shorter train has fewer cubes, so its number is smaller.",
+    "say": [
+     "Smallest first.",
+     "5 is between.",
+     "1, 5, 7."
+    ],
+    "answer": "1, 5, 7"
+   },
+   "materials": "13 cubes to build trains of 7, 1 and 5"
+  }
+ }
+}

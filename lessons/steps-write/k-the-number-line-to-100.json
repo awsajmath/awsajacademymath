@@ -82,20 +82,21 @@
   "answer": "The missing numbers are 30, 50, 70 and 90."
  },
  "ido-1": {
-  "goal": "We find: the missing numbers.",
+  "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "Each mark is 1 more.",
-   "Count on from 53: 54, 55, 56, 57, 58.",
-   "Keep going: 59, 60, 61, 62, 63.",
-   "So the missing numbers are 54, 55, 62 and 63."
+   "First arrow: count on from 72: 73.",
+   "Second arrow: 6 marks after 73 is 79.",
+   "Third arrow: count on from 79: 80, 81.",
+   "So the arrows point to 73, 79 and 81."
   ],
-  "why": "Each mark is 1 more than the mark before it.",
+  "why": "Each mark is 1 more, so count on to each arrow.",
   "say": [
    "Each mark is 1 more.",
-   "Count on from 53.",
-   "54, 55, 62 and 63."
+   "Count on to each arrow.",
+   "73, 79 and 81."
   ],
-  "answer": "The missing numbers are 54, 55, 62 and 63."
+  "answer": "The arrows point to 73, 79 and 81."
  },
  "ido-2": {
   "goal": "We find: the missing numbers. And what the line goes up in.",
@@ -114,21 +115,20 @@
   "answer": "The missing numbers are 10, 20, 30 and 40. It goes up in 10s."
  },
  "wedo-1": {
-  "goal": "We find: the numbers the arrows point to.",
+  "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
-   "First arrow: count on from 72: 73.",
-   "Second arrow: 6 marks after 73 is 79.",
-   "Third arrow: count on from 79: 80, 81.",
-   "So the arrows point to 73, 79 and 81."
+   "Count on from 53: 54, 55, 56, 57, 58.",
+   "Keep going: 59, 60, 61, 62, 63.",
+   "So the missing numbers are 54, 55, 62 and 63."
   ],
-  "why": "Each mark is 1 more, so count on to each arrow.",
+  "why": "Each mark is 1 more than the mark before it.",
   "say": [
    "Each mark is 1 more.",
-   "Count on to each arrow.",
-   "73, 79 and 81."
+   "Count on from 53.",
+   "54, 55, 62 and 63."
   ],
-  "answer": "The arrows point to 73, 79 and 81."
+  "answer": "The missing numbers are 54, 55, 62 and 63."
  },
  "wedo-3": {
   "goal": "We decide: is 21 left of the midpoint?",

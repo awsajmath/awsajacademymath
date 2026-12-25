@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Share the 9 parts between 3.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What is 9/10 ÷ 3?",
    "look_for": {
-    "right": "3/10",
-    "mistake": "Writes 3/30: divides the top by 3 and also multiplies the bottom by 3."
+    "right": "Saad: 3/10",
+    "mistake": "Dana: divides the top and multiplies the bottom too."
    }
   },
   {

@@ -36,22 +36,25 @@
   "answer": "370,000 rounds to 400,000."
  },
  "ido-1": {
-  "goal": "We find: 350,931 rounded to the nearest 100,000.",
+  "goal": "We find: 547,639 rounded to the nearest 100, 1,000, 10,000 and 100,000.",
   "steps": [
-   "Circle the hundred thousands digit: 3.",
-   "Underline its neighbor: 5. The neighbor decides.",
-   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
-   "3 hundred thousands and 1 more is how many? || 4 hundred thousands.",
-   "Every digit to the right of the hundred thousands becomes 0.",
-   "So 350,931 rounds to 400,000."
+   "Nearest 100: circle the hundreds digit, 6. Its neighbor is 3.",
+   "3 is 4 or less. Let it rest. The digits to the right become 0: 547,600.",
+   "Nearest 1,000: circle the thousands digit, 7. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. The digits to the right become 0: 548,000.",
+   "Nearest 10,000: circle the ten thousands digit, 4. Its neighbor is 7.",
+   "7 is 5 or more. Up the score. The digits to the right become 0: 550,000.",
+   "Nearest 100,000: circle the hundred thousands digit, 5. Its neighbor is 4.",
+   "4 is 4 or less. Let it rest. The digits to the right become 0: 500,000.",
+   "Check on the number line. 547,639 goes to the nearer end each time.",
+   "So 547,639 rounds to 547,600 (nearest 100), 548,000 (nearest 1,000), 550,000 (nearest 10,000) and 500,000 (nearest 100,000)."
   ],
-  "why": "350,931 is after halfway, 350,000, so it is nearer 400,000.",
+  "why": "547,639 is before halfway for the nearest 100 and 100,000; after halfway for the nearest 1,000 and 10,000.",
   "say": [
-   "5 is 5 or more.",
-   "Up the score.",
-   "350,931 rounds to 400,000."
+   "Circle the place.",
+   "The neighbor decides."
   ],
-  "answer": "350,931 rounds to 400,000."
+  "answer": "547,639 rounds to 547,600 (nearest 100), 548,000 (nearest 1,000), 550,000 (nearest 10,000) and 500,000 (nearest 100,000)."
  },
  "wedo-0": {
   "goal": "We find: 620,000 rounded to the nearest 100,000.",
@@ -90,25 +93,22 @@
   "answer": "704,872 rounds to 700,000."
  },
  "wedo-2": {
-  "goal": "We find: 547,639 rounded to the nearest 100, 1,000, 10,000 and 100,000.",
+  "goal": "We find: 350,931 rounded to the nearest 100,000.",
   "steps": [
-   "Nearest 100: circle the hundreds digit, 6. Its neighbor is 3.",
-   "3 is 4 or less. Let it rest. The digits to the right become 0: 547,600.",
-   "Nearest 1,000: circle the thousands digit, 7. Its neighbor is 6.",
-   "6 is 5 or more. Up the score. The digits to the right become 0: 548,000.",
-   "Nearest 10,000: circle the ten thousands digit, 4. Its neighbor is 7.",
-   "7 is 5 or more. Up the score. The digits to the right become 0: 550,000.",
-   "Nearest 100,000: circle the hundred thousands digit, 5. Its neighbor is 4.",
-   "4 is 4 or less. Let it rest. The digits to the right become 0: 500,000.",
-   "Check on the number line. 547,639 goes to the nearer end each time.",
-   "So 547,639 rounds to 547,600 (nearest 100), 548,000 (nearest 1,000), 550,000 (nearest 10,000) and 500,000 (nearest 100,000)."
+   "Circle the hundred thousands digit: 3.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "3 hundred thousands and 1 more is how many? || 4 hundred thousands.",
+   "Every digit to the right of the hundred thousands becomes 0.",
+   "So 350,931 rounds to 400,000."
   ],
-  "why": "547,639 is before halfway for the nearest 100 and 100,000; after halfway for the nearest 1,000 and 10,000.",
+  "why": "350,931 is after halfway, 350,000, so it is nearer 400,000.",
   "say": [
-   "Circle the place.",
-   "The neighbor decides."
+   "5 is 5 or more.",
+   "Up the score.",
+   "350,931 rounds to 400,000."
   ],
-  "answer": "547,639 rounds to 547,600 (nearest 100), 548,000 (nearest 1,000), 550,000 (nearest 10,000) and 500,000 (nearest 100,000)."
+  "answer": "350,931 rounds to 400,000."
  },
  "wedo-3": {
   "goal": "We find: 82,519 rounded to the nearest 1,000.",

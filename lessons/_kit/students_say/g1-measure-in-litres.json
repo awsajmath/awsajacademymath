@@ -26,6 +26,8 @@
   "5a0f4d25c6": "*Halfway* between / 30 and 40 / is [35]. | The volume is [35] L.",
   "5601219573": "Each bottle / is *10 L*. / I count in 10s. | 10, 20, [30]. / 3 bottles is [30] L.",
   "bd5d45b8ef": "10 L in 5 lines, / so each line / is *2 L*. | [6] L, / so it is [false].",
-  "4f9fadfa80": "Half full is 4 L. / *Full* is 2 halves. | 4 + 4 = [8]. / The capacity is [8] L."
+  "4f9fadfa80": "Half full is 4 L. / *Full* is 2 halves. | 4 + 4 = [8]. / The capacity is [8] L.",
+  "7170a21683": "The numbers / *jump by 5*. | Each line is [5] L. / The volume is [15] L.",
+  "6a25e3291b": "A bucket holds a *lot* of water. / I use [liters]. | Each line is [2] L. / The volume is [8] L."
  }
 }

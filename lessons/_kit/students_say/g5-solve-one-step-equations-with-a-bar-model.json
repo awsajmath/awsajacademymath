@@ -27,6 +27,7 @@
   "c403abaca1": "n is the whole. / Multiply *undoes* divide. | n = 9 × 5 = [45]. / Check: [45] ÷ 5 = 9.",
   "f258e6c0b5": "40 is the whole. / Divide *undoes* multiply. | n = 40 ÷ 5 = [8]. / Check: 5 × [8] = 40.",
   "38d26e48ec": "*Put it back in*. / 16 + 6 is [not] 10. | 10 − 6 = [4]. / Luay is [not right].",
-  "c41c962f33": "34 is the whole. / Subtract *undoes* add. | n = 34 − 8 = [26]. / Check: [26] + 8 = 34."
+  "c41c962f33": "34 is the whole. / Subtract *undoes* add. | n = 34 − 8 = [26]. / Check: [26] + 8 = 34.",
+  "8071284a2b": "15 is the whole. / Subtract *undoes* add. | n = 15 − 6 = [9]. / Check: [9] + 6 = 15."
  }
 }

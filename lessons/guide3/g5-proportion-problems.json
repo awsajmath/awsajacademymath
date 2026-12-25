@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "6 books is 3 times 2 books.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What do 6 books cost?",
    "look_for": {
-    "right": "QR 54",
-    "mistake": "Writing QR 22 by adding 4."
+    "right": "Saad: QR 54",
+    "mistake": "Amna: adds 4 to both lines."
    }
   },
   {

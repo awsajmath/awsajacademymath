@@ -82,19 +82,23 @@
   "fill": ["15", "30", "45", "60"]
  },
  "ido-1": {
-  "goal": "We find: the minutes in half an hour.",
+  "goal": "We find: the minutes in half an hour and in a quarter of an hour.",
   "steps": [
-   "Draw a clock. Shade half of it: 12 around to the 6.",
-   "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.",
-   "So there are 30 minutes in half an hour."
+   "Half an hour is 12 around to the 6.",
+   "Count in 5s to the 6: 5, 10, 15, 20, 25, 30.",
+   "A quarter of an hour is half of that: 12 around to the 3.",
+   "Count in 5s to the 3: 5, 10, 15.",
+   "So half an hour is 30 minutes. A quarter of an hour is 15 minutes."
   ],
-  "why": "The long hand moves 30 minutes from the 12 to the 6.",
+  "why": "4 quarters make 1 hour: 15 + 15 + 15 + 15 = 60.",
   "say": [
-   "Half an hour.",
-   "12 around to the 6.",
-   "It is 30 minutes."
+   "Half an hour: 30 minutes.",
+   "A quarter: 12 to the 3.",
+   "It is 15 minutes."
   ],
-  "answer": "There are 30 minutes in half an hour."
+  "answer": "Half an hour is 30 minutes. A quarter of an hour is 15 minutes.",
+  "pic": {"first": true, "make": [["Set a toy clock. Point the long hand to 12.", {"k": "gk", "p": [["clk", 12, 0, {}]]}], ["Move the long hand halfway around, to the 6. Count in 5s.", {"k": "gk", "p": [["clk", 12, 30, {"a": [0, 30]}]]}], ["Go back to 12. Move it to the 3. Count in 5s.", {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15]}]]}]], "see": [["Half an hour is 12 around to the 6. How many minutes?", {"k": "gk", "p": [["clk", 12, 30, {"a": [0, 30], "lab": "? minutes"}]]}], ["A quarter is half of that: 12 around to the 3. How many minutes?", {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "? minutes"}]]}]]},
+  "keep": [{"k": "gk", "p": [["clk", 12, 30, {"a": [0, 30], "lab": "half an hour"}]]}, {"k": "gk", "p": [["clk", 12, 30, {"a": [0, 30]}], ["trk", ["5", "10", "15", "20", "25", "30"], {}]]}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "a quarter of an hour"}]]}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15]}], ["trk", ["5", "10", "15"], {}]]}, {"k": "gk", "p": [["row", ["clk", 12, 30, {"a": [0, 30], "lab": "half: 30 minutes"}], ["clk", 12, 15, {"a": [0, 15], "lab": "a quarter: 15 minutes"}], {"gap": 40}]]}]
  },
  "ido-2": {
   "goal": "We find: 1 hour and 20 minutes in minutes.",

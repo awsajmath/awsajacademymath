@@ -1686,8 +1686,8 @@
    "test_week": "W18",
    "lessons": [
     {
-     "id": "K_Describe_turns",
-     "title": "Describe turns",
+     "id": "K_Describe_position_above_and_below",
+     "title": "Describe position - above and below",
      "week": "W17",
      "codes": [
       "K.G.A.1"
@@ -1711,32 +1711,23 @@
       "K.G.A.1"
      ],
      "tested": true
-    },
-    {
-     "id": "K_Describe_position_above_and_below",
-     "title": "Describe position - above and below",
-     "week": "W18",
-     "codes": [
-      "K.G.A.1"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
       "where": "K.G.3 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Describe_turns as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Describe_turns as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Describe_position_above_and_below as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1764,27 +1755,15 @@
      },
      {
       "level": "WARN",
-      "where": "K.G.3 Essential pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Essential pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Describe_position_above_and_below as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "K.G.3 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Describe_turns as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Describe_position_above_and_below as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 7 of K_Describe_turns as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Describe_position_above_and_below as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1809,18 +1788,6 @@
       "where": "K.G.3 Essential post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Essential post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Describe_position_above_and_below as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Essential post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Describe_position_above_and_below as the lesson has it"
      }
     ]
    },
@@ -1829,8 +1796,8 @@
      "name": "Version A",
      "paper": "k-position-and-direction/essential-pre.pdf",
      "key": "k-position-and-direction/essential-pre-key.pdf",
-     "pages": 5,
-     "minutes": 8,
+     "pages": 4,
+     "minutes": 6,
      "items": [
       {
        "id": "K_G_3-essential-pre-1",
@@ -1840,8 +1807,8 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "The yellow cube is ___ the green cube. Circle the word.",
-       "form_prompt": "The yellow cube is ___ the green cube. Circle the word.",
+       "prompt": "The heart is ___ the star. Circle the word.",
+       "form_prompt": "The heart is ___ the star. Circle the word.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -1852,8 +1819,8 @@
        "paper_answer": "above",
        "answer_full": "above",
        "points": 1,
-       "help": "Say: \"The yellow cube is ___ the green cube. Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The yellow cube is ___ the green cube. Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "above below",
        "scoring": "auto",
@@ -1863,9 +1830,9 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
-        "problem": "You Do 3",
-        "helper": "tower"
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "stack_v"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1878,32 +1845,32 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "The car moves forward to the dot. How many squares?",
-       "form_prompt": "The car moves forward to the dot. How many squares? ___ squares",
-       "form": "as on paper",
+       "prompt": "Draw a square below the triangle.",
+       "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "a square under the triangle",
+       "answer_full": "a square under the triangle",
        "points": 1,
-       "help": "Say: \"The car moves forward to the dot. How many squares?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The car moves forward to the dot. How many squares?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ squares",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-2.png",
        "source_lesson": {
-        "id": "K_Describe_position_forwards_and_backwards",
-        "title": "Describe position - forward and backward",
-        "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W18",
-        "problem": "You Do 3",
-        "helper": "track"
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "draw_space"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2041,22 +2008,12 @@
        "review": false,
        "ccss_label": "K.G.A.1",
        "prompt": "The bus moves 2 squares forward. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forward. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
+       "form_prompt": "The bus moves 2 squares forward. Draw a dot where it stops.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "a dot in the 3rd square",
        "accept": [
-        "3",
-        "three",
-        "3rd",
-        "third",
-        "the 3rd",
-        "square 3",
-        "3rd square",
-        "the 3rd square",
-        "third square",
-        "the third square",
         "a dot in the 3rd square"
        ],
        "paper_answer": "a dot in the 3rd square",
@@ -2079,17 +2036,28 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
+      }
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 8"
+    },
+    "post": {
+     "name": "Version B",
+     "paper": "k-position-and-direction/essential-post.pdf",
+     "key": "k-position-and-direction/essential-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
       {
-       "id": "K_G_3-essential-pre-7",
-       "n": 7,
+       "id": "K_G_3-essential-post-1",
+       "n": 1,
        "ccss": [
         "K.G.A.1"
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "The heart is ___ the star. Circle the word.",
-       "form_prompt": "The heart is ___ the star. Circle the word.",
+       "prompt": "The triangle is ___ the star. Circle the word.",
+       "form_prompt": "The triangle is ___ the star. Circle the word.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -2100,117 +2068,20 @@
        "paper_answer": "above",
        "answer_full": "above",
        "points": 1,
-       "help": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-7.png",
-       "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": "stack_v"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_3-essential-pre-8",
-       "n": 8,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Draw a square below the triangle.",
-       "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "a square under the triangle",
-       "answer_full": "a square under the triangle",
-       "points": 1,
-       "help": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-8.png",
-       "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
-        "problem": "Exit ticket 2",
-        "helper": "draw_space"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ],
-     "part1_items": 2,
-     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
-    },
-    "post": {
-     "name": "Version B",
-     "paper": "k-position-and-direction/essential-post.pdf",
-     "key": "k-position-and-direction/essential-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
-     "items": [
-      {
-       "id": "K_G_3-essential-post-1",
-       "n": 1,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "The bus moves 3 squares backward. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 3 squares backward. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6",
-        "six",
-        "6th",
-        "sixth",
-        "the 6th",
-        "square 6",
-        "6th square",
-        "the 6th square",
-        "sixth square",
-        "the sixth square",
-        "a dot in the 6th square"
-       ],
-       "paper_answer": "a dot in the 6th square",
-       "answer_full": "a dot in the 6th square",
-       "points": 1,
-       "help": "Say: \"The bus moves 3 squares backward. Draw a dot where it stops.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The bus moves 3 squares backward. Draw a dot where it stops.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-1.png",
        "source_lesson": {
-        "id": "K_Describe_position_forwards_and_backwards",
-        "title": "Describe position - forward and backward",
-        "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W18",
-        "problem": "You Do 5",
-        "helper": "track"
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "stack_v"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2223,32 +2094,32 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "The heart moves to the dot. How many squares does it move to the right?",
-       "form_prompt": "The heart moves to the dot. How many squares does it move to the right? ___ squares",
+       "prompt": "The apple is ___ the cup. Circle the word.",
+       "form_prompt": "The apple is ___ the cup. Circle the word.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "below",
        "accept": [
-        "3"
+        "below"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "below",
+       "answer_full": "below",
        "points": 1,
-       "help": "Say: \"The heart moves to the dot. How many squares does it move to the right?\" Point to the picture. Read the answer line: \"blank squares\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The heart moves to the dot. How many squares does it move to the right?\" Point to the picture. Read the answer line: \"blank squares\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ squares",
+       "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-2.png",
        "source_lesson": {
-        "id": "K_Describe_position_left_and_right",
-        "title": "Describe position - left and right",
-        "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W18",
-        "problem": "You Do 6",
-        "helper": "track"
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "week": "W17",
+        "problem": "You Do 2",
+        "helper": "shelf"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2421,82 +2292,6 @@
         "week": "W18",
         "problem": "You Do 2",
         "helper": "track"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_3-essential-post-7",
-       "n": 7,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "The triangle is ___ the star. Circle the word.",
-       "form_prompt": "The triangle is ___ the star. Circle the word.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "above",
-       "accept": [
-        "above"
-       ],
-       "paper_answer": "above",
-       "answer_full": "above",
-       "points": 1,
-       "help": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "above below",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-7.png",
-       "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
-        "problem": "You Do 1",
-        "helper": "stack_v"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_3-essential-post-8",
-       "n": 8,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "The apple is ___ the cup. Circle the word.",
-       "form_prompt": "The apple is ___ the cup. Circle the word.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "below",
-       "accept": [
-        "below"
-       ],
-       "paper_answer": "below",
-       "answer_full": "below",
-       "points": 1,
-       "help": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "above below",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-8.png",
-       "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
-        "problem": "You Do 2",
-        "helper": "shelf"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count the squares that are not shaded.",
+   "say": "Talk to your partner about who is right and why.",
    "ask": "What do we add to 0.35 to make 1?",
    "look_for": {
-    "right": "0.65",
-    "mistake": "Writes 0.75: makes each digit add to 10."
+    "right": "Talal: 0.65",
+    "mistake": "Dana: makes each digit add to 10."
    }
   },
   {

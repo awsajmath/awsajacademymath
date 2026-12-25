@@ -151,21 +151,24 @@
   }
  },
  "ido-1": {
-  "goal": "We find: double, then double again: 7 × 4.",
+  "goal": "We find: 4 rows of 7, and 2 multiplication facts.",
   "steps": [
-   "Double 7: 7 + 7 = 14. That is 7 × 2.",
-   "Double again: 14 + 14 = 28.",
-   "Doubling twice is × 4.",
-   "So 7 × 2 = 14 and 7 × 4 = 28."
+   "1 row is 7. Double 7 for 2 rows: 14.",
+   "Double again for 4 rows: 14 + 14 = 28.",
+   "Look at the rows: 4 rows of 7. 4 × 7 = 28.",
+   "Look at the columns: 7 columns of 4. 7 × 4 = 28.",
+   "So 4 × 7 = 28 and 7 × 4 = 28."
   ],
-  "why": "4 is 2 twos, so we double twice: 7, 14, 28.",
+  "why": "4 rows is 2 rows, two times. The rows and the columns are the same 28 counters.",
   "say": [
-   "× 4 is double, double again.",
    "Double 7 is 14.",
    "Double 14 is 28.",
-   "7 × 4 = 28."
+   "4 × 7 and 7 × 4 are 28."
   ],
-  "answer": "7 × 2 = 14 and 7 × 4 = 28."
+  "answer": "7 → 14 → 28. 4 × 7 = 28 and 7 × 4 = 28.",
+  "keep": [{"k": "arr", "r": 2, "c": 7, "as": "dot", "top": "2 rows = 14"}, {"k": "arr", "r": 4, "c": 7, "as": "dot", "rcuts": [2], "top": "14 + 14 = 28"}, {"k": "arr", "r": 4, "c": 7, "as": "dot", "rcuts": [1, 2, 3], "top": "4 × 7"}, {"k": "arr", "r": 4, "c": 7, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6], "top": "7 × 4"}, [{"k": "arr", "r": 4, "c": 7, "as": "dot", "h": 150}, {"k": "eq", "rows": ["4 × 7 = 28", "7 × 4 = 28"], "h": 90}]],
+  "ask": "Double 7 for 2 rows. Double again for 4 rows. // [4] × [7] = [28] // [7] × [4] = [28]",
+  "pic": {"first": true, "make": [["Put 7 counters in 1 row.", {"k": "arr", "r": 1, "c": 7, "as": "dot"}], ["Make 1 more row. That is double 7. How many?", {"k": "arr", "r": 2, "c": 7, "as": "dot", "top": "2 rows"}], ["Make 2 more rows. That is double again. How many?", {"k": "arr", "r": 4, "c": 7, "as": "dot", "rcuts": [2], "top": "4 rows"}]], "see": [["Look at the top 2 rows. Double 7.", {"k": "arr", "r": 4, "c": 7, "as": "dot", "rcuts": [2]}], ["Look at the rows. How many rows? How many in each row?", {"k": "arr", "r": 4, "c": 7, "as": "dot", "rcuts": [1, 2, 3]}], ["So look at the columns. How many columns? How many in each?", {"k": "arr", "r": 4, "c": 7, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6]}]]}
  },
  "wedo-0": {
   "goal": "We find: the missing numbers when we count in 4s, and 5 × 4.",

@@ -1,0 +1,11 @@
+{
+ "id": "G5_Reasoning_tasks",
+ "module": "g5_reasoning_tasks",
+ "gap": "The Exit asks if 0.6 is greater than 0.58. No I Do compares decimals of different lengths.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-4"
+  ]
+ ]
+}
