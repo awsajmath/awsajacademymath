@@ -24,7 +24,8 @@
   if (window.AwsajShortPrint) return;
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const strip = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+  // tags out; a bare < or > stays ("Write < or >.")
+  const strip = s => String(s || '').replace(/<\/?[a-z][^>]*>/gi, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
   const svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
   // the label pictures (Lucide: rotate-ccw, presentation, pencil, house)
   const ICON = {
@@ -79,7 +80,7 @@
   }
   const slideBox = (html, styles, wpx) => { const k = wpx / 1600; return `<div class="shw" style="width:${wpx}px;height:${Math.round(900 * k)}px"><div class="shs" style="transform:scale(${k})">${printSlide(html, styles)}</div></div>`; };
   // the Class echo line: "*word*" bold, "[x]" bold green (an answer), " / " an echo chunk break
-  const echoHtml = s => esc(s).replace(/\*([^*]+)\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]/g, '<b class="g">$1</b>').replace(/\s+\/\s+/g, ' <i class="cb">/</i> ');
+  const echoHtml = s => esc(String(s == null ? '' : s).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')).replace(/\*([^*]+)\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]/g, '<b class="g">$1</b>').replace(/\s+\/\s+/g, ' <i class="cb">/</i> ');
 
   /* ------------------------------------------------------------------ a page laid out in a hidden frame
      sheet.html (a lesson's sheet) or a paper (lessons/paper/?src=...&print=sheet.html: it sets window.__done) */
@@ -117,12 +118,14 @@
 
   // the text of an element, its text pieces kept apart ("270." then "280" is not "270.280")
   const textOf = el => { const out = [], tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n; while ((n = tw.nextNode())) out.push(n.nodeValue); return out.join(' ').replace(/\s+/g, ' ').trim(); };
+  // an element's text on one line: a stacked fraction is "1/3", never "13" (short.js has the same for the answers)
+  const flat = el => (window.AwsajShort && AwsajShort.flat ? AwsajShort.flat(el) : el.textContent);
   /* ------------------------------------------------------------------ the guide's words for one problem */
   function guideLines(M, key) {
     const g = (M.L.guideProblems || {})[key] || {}, h = g.html || '';
     const sec = name => { const m = h.match(new RegExp('<h4>' + name + '</h4>\\s*(<(?:p|ol|ul)>[\\s\\S]*?</(?:p|ol|ul)>)', 'i')); return m ? m[1] : ''; };
-    const steps = (sec('How to do it').match(/<li>([\s\S]*?)<\/li>/g) || []).map(x => strip(x));
-    const one = n => strip(sec(n)).replace(/^[“"]|[”"]$/g, '');
+    const steps = (sec('How to do it').match(/<li>([\s\S]*?)<\/li>/g) || []).map((x, i) => strip(x).replace(new RegExp('^' + (i + 1) + '\\.\\s+'), ''));   // the list numbers them already
+    const one = n => { const t = strip(sec(n)); return /^[“"][^“"]*[”"]$/.test(t) ? t.slice(1, -1) : t; };
     return { intro: strip(sec('Introduce')) || strip(g.intro || ''), point: one('Teaching point'), steps, ask: one('Teacher words'), say: one('Students say'), watch: one('Watch for'), label: g.label || '' };
   }
   const nums = s => new Set((String(s || '').replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(?:\.\d+)?/g) || []).map(Number));
@@ -363,10 +366,10 @@ ${main}
   /* ------------------------------------------------------------------ folded pages */
   const FOLD_CSS = `
 .fold{font:14px/1.35 Lexend,sans-serif;color:#1a1614}
-.fold .top{position:absolute;left:0;top:0;width:210mm;height:148.5mm;transform:rotate(180deg);padding:7mm 8mm 5mm;box-sizing:border-box;display:flex;flex-direction:column}
+.fold>.top{position:absolute;left:0;top:0;width:210mm;height:148.5mm;transform:rotate(180deg);padding:7mm 8mm 5mm;box-sizing:border-box;display:flex;flex-direction:column}
 .fold .sth{display:flex;justify-content:space-between;font:700 10px Lexend,sans-serif;letter-spacing:.08em;color:#555;margin-bottom:2.5mm;flex:none}
 .fold .fl{position:absolute;left:0;right:0;top:148.5mm;border-top:1.5px dashed #888;text-align:center;z-index:2}.fold .fl span{position:relative;top:-9px;background:#fff;padding:0 8px;font-size:11px;color:#777}
-.fold .bot{position:absolute;left:0;top:148.5mm;width:210mm;height:148.5mm;padding:6mm 9mm 6mm;box-sizing:border-box;display:flex;flex-direction:column}
+.fold>.bot{position:absolute;left:0;top:148.5mm;width:210mm;height:148.5mm;padding:6mm 9mm 6mm;box-sizing:border-box;display:flex;flex-direction:column}
 .fold .fms{flex:1;display:grid;gap:3mm;min-height:0}
 .fold .fms.n1{grid-template-columns:1fr}.fold .fms.n2{grid-template-columns:1fr 1fr}.fold .fms.n3{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}.fold .fms.n3 .fm:first-child{grid-column:1 / -1}.fold .fms.n4{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
 .fold .fm{position:relative;border:1px solid #d6dbe4;border-radius:2mm;overflow:hidden;display:flex;align-items:center;justify-content:center;min-height:0;min-width:0}
@@ -381,7 +384,7 @@ ${main}
 .fold .strip span.now{background:#1f5fa8;color:#fff}.fold .strip span.done{border-color:#999;color:#888}.fold .strip i{font-style:normal;color:#555;font-weight:700}
 .fold .strip.review span{border-color:#b8561a;color:#b8561a}.fold .strip.review span.now{background:#b8561a;color:#fff}.fold .strip.review span.done{border-color:#999;color:#888}
 .fold .strip.practice span{border-color:#6b4fbb;color:#6b4fbb}.fold .strip.practice span.now{background:#6b4fbb;color:#fff}
-.fold .bh{display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:2mm;flex:none}.fold .bh b{font-size:16px}.fold .bs{color:#555}
+.fold .bh{display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:2mm;flex:none}.fold .bh b{font-size:16px;white-space:nowrap}.fold .bs{color:#555}
 .fold .pp{color:#fff;border-radius:999px;padding:1px 10px;font-weight:700;font-size:12px;display:inline-flex;align-items:center;gap:4px}.fold .pp svg{width:12px;height:12px}
 .pp.review{background:#b8561a}.pp.teach{background:#1f5fa8}.pp.practice{background:#6b4fbb}.pp.home{background:#2e7d32}
 .fold .its{flex:1;display:flex;flex-direction:column;gap:2mm;overflow:hidden;min-height:0}
@@ -432,7 +435,7 @@ document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=functio
         c.style.width = wpx + 'px'; c.style.height = 'auto'; c.style.minHeight = '0';
         const n = c.querySelector('.num'); if (n) n.textContent = it.order;
         out.push({ html: `<div class="shsh ${esc(R.bodyClass)}"><div class="page fmpage"><div class="pbody fmbody"><div class="${esc(blk ? blk.className : 'blk')} fmblk"><div class="${esc(row ? row.className : 'row')} fmrow">${c.outerHTML}</div></div></div></div></div>`, text: (() => { const t = c.cloneNode(true); $$('.num, .dtag', t).forEach(x => x.remove()); return textOf(t); })(),
-          prompt: (() => { const q = c.querySelector('.prompt, .qtxt, .cq, .ptxt, .q'); const t = (q || c).cloneNode(true); $$('.num, .dtag, svg, .vis, .st, .stars', t).forEach(x => x.remove()); return t.textContent.replace(/★/g, '').replace(/\s+/g, ' ').trim(); })(), num: !n });
+          prompt: (() => { const q = c.querySelector('.prompt, .qtxt, .cq, .ptxt, .q'); const t = (q || c).cloneNode(true); $$('.num, .dtag, svg, .vis, .st, .stars', t).forEach(x => x.remove()); return flat(t).replace(/★/g, '').replace(/\s+/g, ' ').trim(); })(), num: !n });
       } else if (it.slide) out.push({ html: slideBox(it.slide, styles, 700), text: '', num: true });
       else out.push({ html: '', text: '', num: true });
     }
@@ -445,8 +448,10 @@ document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=functio
       const M = r.lesson, pages = X.rowPages ? X.rowPages(r, '') : [];
       const its = pages.flatMap(p => p.items.map(x => Object.assign({ slide: p.items.length > 1 ? null : p.html }, x)));
       const keys = r.keys.length ? r.keys : its.map(x => x.key);
+      // one line on the exit slide holds the answers of all its problems: "5 sevenths | 5"
+      const ex = r.id === 'exit' && its[0] ? String(its[0].answer || '').split(/\s+\|\s+/) : [], split = keys.length > 1 && ex.length === keys.length;
       keys.forEach((k, j) => { const it = its.find(x => x.key === k) || its[j] || { key: k, label: X.labelOf(M, k, k), answer: '', say: '', then: '' };
-        out.push({ M, key: k, row: r, label: X.labelOf(M, k, it.label || r.name), answer: it.answer, say: it.say, then: it.then, ks: it.ks || '', slide: it.slide || (r.idx[j] != null && M.list[r.idx[j]] ? M.list[r.idx[j]].el.outerHTML : null) }); });
+        out.push({ M, key: k, row: r, label: X.labelOf(M, k, it.label || r.name), answer: split ? ex[j] : it.answer, say: it.say, then: it.then, ks: it.ks || '', slide: it.slide || (r.idx[j] != null && M.list[r.idx[j]] ? M.list[r.idx[j]].el.outerHTML : null) }); });
     });
     return out;
   }
@@ -478,7 +483,7 @@ document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=functio
     const top = `<div class="sth"><span>STUDENTS' SIDE · ${esc(WORD[part].toUpperCase())} · ${esc(fp.title.toUpperCase())}</span><span>PRINTS UPSIDE DOWN</span></div>` +
       `<div class="fms n${Math.min(4, its.length)}">${models.map((m, j) => `<div class="fm">${m.num ? `<span class="bn fo">${j + 1}</span>` : ''}<div class="fmi">${m.html}</div></div>`).join('')}</div>`;
     const where = fp.lesson && fp.lesson !== all.lesson0 ? ' · ' + esc(fp.lesson.title) + ' (' + esc(fp.lesson.grade) + ')' : '';
-    const bot = `<div class="strip ${part}" data-strip="1">${strip}</div><div class="bh"><span class="pp ${part}">${ICON[part]}${WORD[part]}</span><b>Your side</b><span class="bs">${esc(fp.title)} · ${its.length} ${its.length === 1 ? 'problem' : 'problems'}${fp.min ? ' · about ' + fp.min + ' minutes' : ''} · page ${k + 1} of ${all.length}${where}</span></div>` +
+    const bot = `<div class="strip ${part}" data-strip="1">${strip}</div><div class="bh"><span class="pp ${part}">${ICON[part]}${WORD[part]}</span><b>Small group instruction</b><span class="bs">Your side · ${esc(fp.title)} · ${its.length} ${its.length === 1 ? 'problem' : 'problems'}${fp.min ? ' · about ' + fp.min + ' minutes' : ''} · page ${k + 1} of ${all.length}${where}</span></div>` +
       (part !== 'teach' ? `<div class="rt"><b>Every problem:</b> 1 Point to it. 2 Say each line; the group echoes. 3 Students write on their own paper.</div>` : '') +
       `<div class="its" data-n="${its.length}">${its.map((it, j) => adultItem(it, models[j], part)).join('')}</div>`;
     return `<div class="fold" data-fold="${part}" data-page="${k + 1}" data-of="${all.length}" data-keys="${esc(its.map(x => x.key).join(','))}"><div class="top">${top}</div><div class="fl"><span>fold here</span></div><div class="bot">${bot}</div></div>`;
