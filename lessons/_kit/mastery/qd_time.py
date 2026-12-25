@@ -1,4 +1,4 @@
-"""Mastery Practice: timetables, Grade 4 (2 lessons). Rows are stops, columns are buses. 2 timetables are read; on 2 the student draws
+"""Mastery Practice: timetables (schedules), Grade 4 (2 lessons). Rows are stops, columns are buses. 2 timetables are read; on 2 the student draws
 the hands of a clock, the jumps on a time line, or writes the time that is missing. g = dict(bus (Bus or Train), S (stops), C (names), t [row][column] minutes)."""
 from qd_base import *
 from decimals import summed
@@ -52,8 +52,9 @@ class B_:
     def tl(s, a, b, clk_=False): return dict(k='timeline', start=hm(a), end=hm(b), ticks=5, **({'clock': True} if clk_ else {}))
     def ck(s, t): return dict(k='clock', time=f'{(t // 60 - 1) % 12 + 1}:{t % 60:02d}')
     CV = (['Put a counter on the name of the stop.', 'Slide it across to the bus.', 'Read the time.'], ['Put a finger on the stop.', 'Put a finger on the bus.', 'Move both fingers until they meet.'])
-    def end(s, p, g, plain, col, draw, t, short, big=True):
+    def end(s, p, g, plain, col, draw, t, short, big=True, st=''):
         """plain: the timetable to read. draw: a clock with no hands under it"""
+        p['st'] = st
         if draw: A = tt(g, hands(None), 118, **plain); Z = tt(g, hands(t, True), 118, **{**plain, **col})
         else: A = tt(g, **plain); Z = tt(g, **{**plain, **col})
         p['fig'] = [tt(g, hands(None), 118, **{**plain, **{k: v for k, v in col.items() if k in ('row', 'col')}}) if draw else tt(g, **{**plain, **{k: v for k, v in col.items() if k in ('row', 'col')}}), Z]; return art(p, A, Z, short, big)
@@ -61,21 +62,21 @@ class B_:
     # ---- read a time
     def arr_(s, g, draw=False, done=0):
         i, j = g['x'][1:3]; t = g['t'][i][j]; n = s.N(g, j)
-        p = P(f'Find the time {n} gets to {s.P(g, i)}.{" Draw it on the clock." if draw else ""}', [f'Find {n} at the top', f'Find {g["S"][i]} at the side', s.HD(t) if draw else f'Write: [[{hm(t)}]]'], hm(t), [s.tool(g)] + ([s.ck(t)] if 1 else []), (f'I find {n} and {g["S"][i]}. / I look where they meet.', f'It is [{hm(t)}].'), s.CV, q=True, done=done)
-        return s.end(p, g, {}, dict(row=i, col=j, lit={(i, j): RE}), draw, t, hm(t))
+        p = P(f'Find the time {n} gets to {s.P(g, i)}.{" Draw it on the clock." if draw else ""}', [f'Look at the top: find {n}', f'Look at the side: find {g["S"][i]}', s.HD(t) if draw else f'Read the time: [[{hm(t)}]]'], hm(t), [s.tool(g)] + ([s.ck(t)] if 1 else []), (f'I find {n} and {g["S"][i]}. / I look where they meet.', f'It is [{hm(t)}].'), s.CV, q=True, done=done)
+        return s.end(p, g, {}, dict(row=i, col=j, lit={(i, j): RE}), draw, t, hm(t), st=tt(g, col=j))
     def darr(s, g, done=0): return s.arr_(g, True, done)
     def next_(s, g, draw=False, done=0):
         i, j, now, k = g['x'][1:5]; u, t = g['t'][i][j], g['t'][k][j]; w = s.who[s.i % len(s.who)]; b = g['bus'].lower(); L = ', '.join(hm(x) for x in g['t'][i])
-        p = P(f'{w} is at {s.P(g, i)} at {hm(now)} and takes the next {b}. Find the time it gets to {s.P(g, k)}.' + ' Draw it on the clock.' * bool(draw), [f'{g["S"][i]}, after {hm(now)}: [[{hm(u)}]]', f'That is [[{s.N(g, j)}]]. Go down to {g["S"][k]}', s.HD(t) if draw else f'Write: [[{hm(t)}]]'], hm(t), [s.tool(g), s.ck(t)], (f'The next {b} leaves at {hm(u)}. / I stay on {s.N(g, j)}.', f'It gets there at [{hm(t)}].'), s.CV, q=True, done=done)
-        return s.end(p, g, {}, dict(row=i, col=j, lit={(i, j): OR, (k, j): RE}), draw, t, hm(t))
+        p = P(f'{w} is at {s.P(g, i)} at {hm(now)} and takes the next {b}. Find the time it gets to {s.P(g, k)}.' + ' Draw it on the clock.' * bool(draw), [f'Find the stop: {g["S"][i]}', f'Find the first time after {hm(now)}: [[{hm(u)}]]', s.HD(t) if draw else f'Go down to {g["S"][k]}: [[{hm(t)}]]'], hm(t), [s.tool(g), s.ck(t)], (f'The next {b} leaves at {hm(u)}. / I stay on {s.N(g, j)}.', f'It gets there at [{hm(t)}].'), s.CV, q=True, done=done)
+        return s.end(p, g, {}, dict(row=i, col=j, lit={(i, j): OR, (k, j): RE}), draw, t, hm(t), st=tt(g, row=i))
     def dnext(s, g, done=0): return s.next_(g, True, done)
     def late(s, g, draw=False, done=0):
         i, j, by, k = g['x'][1:5]; t = g['t'][k][j]; w = s.who[s.i % len(s.who)]; b = g['bus'].lower(); e = g['t'][i][j]
-        p = P(f'{w} must be at {s.P(g, i)} by {hm(by)}. ' + f'Find the time of the latest {b} from {s.P(g, k)}.' + ' Draw it on the clock.' * bool(draw), [f'{g["S"][i]}, before {hm(by)}: [[{hm(e)}]]', f'Stay on [[{s.N(g, j)}]]. Go up to {g["S"][k]}', s.HD(t) if draw else f'Write: [[{hm(t)}]]'], hm(t), [s.tool(g), s.ck(t)], (f'{s.N(g, j)} gets there at {hm(e)}. / That is before {hm(by)}.', f'It leaves at [{hm(t)}].'), s.CV, q=True, done=done)
-        return s.end(p, g, {}, dict(row=i, col=j, lit={(i, j): OR, (k, j): RE}), draw, t, hm(t))
+        p = P(f'{w} must be at {s.P(g, i)} by {hm(by)}. ' + f'Find the time of the latest {b} from {s.P(g, k)}.' + ' Draw it on the clock.' * bool(draw), [f'Find the stop: {g["S"][i]}', f'Find the last good time: [[{hm(e)}]]', s.HD(t) if draw else f'Go up to {g["S"][k]}: [[{hm(t)}]]'], hm(t), [s.tool(g), s.ck(t)], (f'{s.N(g, j)} gets there at {hm(e)}. / That is before {hm(by)}.', f'It leaves at [{hm(t)}].'), s.CV, q=True, done=done)
+        return s.end(p, g, {}, dict(row=i, col=j, lit={(i, j): OR, (k, j): RE}), draw, t, hm(t), st=tt(g, row=i))
     def dlate(s, g, done=0): return s.late(g, True, done)
     # ---- how long
-    def steps(s, a, b): h = -(-a // 60) * 60; return ([f'{hm(a)} to {hm(h)}: [[{h - a}]] minutes', f'{hm(h)} to {hm(b)}: [[{b - h}]] minutes', f'Add: {h - a} + {b - h} = [[{b - a}]] minutes'], (h - a, b - h)) if a < h < b else ([f'It leaves at [[{hm(a)}]]. It gets there at [[{hm(b)}]]', f'Subtract the minutes: {b % 60 or 60} − {a % 60} = [[{b - a}]]', f'Write: [[{MI(b - a)}]]'], None)
+    def steps(s, a, b): h = -(-a // 60) * 60; return ([f'Read 2 times: [[w|{hm(a)}, {hm(b)}]]', f'Jump to the o’clock: [[w|{h - a} min, {b - h} min]]', f'Add the jumps: {h - a} + {b - h} = [[{b - a}]]'], (h - a, b - h)) if a < h < b else ([f'Read 2 times: [[w|{hm(a)}, {hm(b)}]]', f'Look at the minutes: [[{b % 60 or 60} and {a % 60}]]', f'Subtract: {b % 60 or 60} − {a % 60} = [[{b - a}]]'], None)
     def long(s, g, draw=False, done=0):
         i, k, j = g['x'][1:4]; a, b = g['t'][i][j], g['t'][k][j]; d = b - a; how, J = s.steps(a, b); n = s.N(g, j)
         p = P(f'Find how long {n} takes from {s.P(g, i)} to {s.P(g, k)}.{" Draw the jumps on the time line." if draw else ""}', how, MI(d), [s.tl(a, b), s.tool(g)], (f'{n} leaves at {hm(a)}. / It gets there at {hm(b)}.', f'It takes [{d}] minutes.'), s.CV, q=True, done=done)
@@ -84,17 +85,17 @@ class B_:
         C = dict(row=None, col=j, lit={(i, j): OR, (k, j): BL}); L = lambda q: (lambda y: line(a, b, y, q))
         if draw: A = tt(g, L(None), 100); Z = tt(g, L(1), 100, **C); p['fig'] = [tt(g, L(None), 100, col=j), Z]
         else: A = tt(g); Z = tt(g, L(1), 100, **C) if J else tt(g, **C); p['fig'] = [tt(g, col=j), Z]
-        return art(p, A, Z, str(d), True)
+        A = low(A) if draw else A; p['st'] = low(tt(g, L(None), 100, **C)) if draw else tt(g, **C); return art(p, A, Z, str(d), True)
     def dlong(s, g, done=0): return s.long(g, True, done)
     # ---- the time that is missing
     def miss(s, g, draw=False, done=0):
         i, k, j, back = g['x'][1:5]; a, b = g['t'][i][j], g['t'][k][j]; d = b - a; n = s.N(g, j); H = {(i if back else k, j)}; t = a if back else b; u = b if back else a; h = b // 60 * 60 if back else -(-a // 60) * 60; x = a < h < b
-        q = (f'{n} got to {s.P(g, k)} at {hm(b)}. It left {s.P(g, i)} {d} minutes earlier. Find the time it left.' if back else f'{n} leaves {s.P(g, i)} at {hm(a)}. The trip takes {d} minutes. Find the time it gets to {s.P(g, k)}.') + ('' if not draw else ' Draw it on the clock.' if draw == 1 else ' Write it in the timetable.')
-        if x and not back: how = [f'Up to {hm(h)}: [[{h - a}]] minutes', f'{d} − {h - a} = [[{d - h + a}]] more minutes']
+        q = (f'{n} got to {s.P(g, k)} at {hm(b)}. It left {s.P(g, i)} {d} minutes earlier. Find the time it left.' if back else f'{n} leaves {s.P(g, i)} at {hm(a)}. The trip takes {d} minutes. Find the time it gets to {s.P(g, k)}.') + ('' if not draw else ' Draw it on the clock.' if draw == 1 else ' Write it in the schedule.')
+        if x and not back: how = [f'Read the start: [[{hm(a)}]]', f'Add to the o’clock: [[{h - a}]] min', f'Add the rest: [[{b - h}]] min, [[{hm(b)}]]'][:2 if draw else 3]
         elif x: how = [f'Back to {hm(h)}: [[{b - h}]] minutes', f'{d} − {b - h} = [[{d - b + h}]] more minutes']
         else: how = [f'It {"gets there" if back else "leaves"} at [[{hm(u)}]]', f'{"Go back" if back else "Add"} {d} minutes: {u % 60} {"−" if back else "+"} {d} = [[{t % 60 if t % 60 or back else 60}]]']
-        p = P(q, how + [s.HD(t) if draw == 1 else f'Write: [[{hm(t)}]]'], hm(t), [s.tl(a, b, True), s.ck(t)], (f'It {"gets there" if back else "leaves"} at {hm(u)}. / I {"go back" if back else "add"} {d} minutes.', f'It is [{hm(t)}].'), s.CV, q=True, done=done)
-        return s.end(p, g, dict(hide=H), dict(hide=(), col=j, lit={(i, j): RE if back else OR, (k, j): OR if back else RE}), draw == 1, t, hm(t))
+        p = P(q, how + ([s.HD(t)] if draw == 1 else [] if x and not back else [f'Write: [[{hm(t)}]]']), hm(t), [s.tl(a, b, True), s.ck(t)], (f'It {"gets there" if back else "leaves"} at {hm(u)}. / I {"go back" if back else "add"} {d} minutes.', f'It is [{hm(t)}].'), s.CV, q=True, done=done)
+        return s.end(p, g, dict(hide=H), dict(hide=(), col=j, lit={(i, j): RE if back else OR, (k, j): OR if back else RE}), draw == 1, t, hm(t), st=tt(g, col=j, hide=H, lit={(k if back else i, j): OR}))
     def dmiss(s, g, done=0): return s.miss(g, 1, done)
     def wmiss(s, g, done=0): return s.miss(g, 2, done)
     # ---- what each kind needs
@@ -113,15 +114,20 @@ class B_:
             return s.g(f, five)
         def f(g): i, k_ = r.choice([(0, 1), (1, 2)]); j = r.randrange(3); a, b = g['t'][i][j], g['t'][k_][j]; back = calc and r.random() < .4; return ('m', i, k_, j, back) if (over(a, b) if calc else a // 60 == b // 60 and a % 60) else 0
         return s.g(f, five)
-    def do(s, k, done=0): return getattr(s, {'arr': 'arr_', 'next': 'next_'}.get(k, k))(s.pick(k), done=done)
+    def do(s, k, done=0):
+        if k == 'miss1':          # like the chart: the start is known
+            g = s.pick('miss')
+            while g['x'][4]: g = s.pick('miss')
+            return s.miss(g, done=done)
+        return getattr(s, {'arr': 'arr_', 'next': 'next_'}.get(k, k))(s.pick(k), done=done)
     def chart(s, k):
         B = '#111'; g = s.pick(k); x = g['x']; big = lambda *R: eqp(R, 130, 30)
         if k == 'arr':
-            i, j = x[1:3]; t = hm(g['t'][i][j]); n = s.N(g, j); c = g['S'][i]; return chart('Read a timetable', f'Find the time {n} gets to {s.P(g, i)}.', [(f'Find the {g["bus"].lower()}', f'Find {{y:{n}}} at the top. Go down.', tt(g, col=j)), ('Find the stop', f'Find {{y:{c}}} at the side. Go across.', tt(g, col=j, row=i)), ('Read the time', f'They meet at {{r:{t}}}. {{g:✓}}', tt(g, col=j, row=i, lit={(i, j): RE}))], f'Stay in the {n} column. Do not read the time of another {g["bus"].lower()}.', f'“{n} gets to {s.P(g, i)} at {t}.”')
+            i, j = x[1:3]; t = hm(g['t'][i][j]); n = s.N(g, j); c = g['S'][i]; return chart('Read a schedule', f'Find the time {n} gets to {s.P(g, i)}.', [('Look at the top', f'Find {{y:{n}}}. Go down.', tt(g, col=j)), ('Look at the side', f'Find {{y:{c}}}. Go across.', tt(g, col=j, row=i)), ('Read the time', f'They meet at {{r:{t}}}. {{g:✓}}', tt(g, col=j, row=i, lit={(i, j): RE}))], f'Stay in the {n} column. Do not read the time of another {g["bus"].lower()}.', f'“{n} gets to {s.P(g, i)} at {t}.”')
         if k == 'next':
             i, j, now, q = x[1:5]; t = g['t'][i][j]; e = g['t'][q][j]; b = g['bus'].lower(); return chart(f'Take the next {b}', f'Sara is at {s.P(g, i)} at {hm(now)} and takes the next {b}. Find the time it gets to {s.P(g, q)}.', [('Find the stop', f'Look at the {{y:{g["S"][i]}}} row only.', tt(g, row=i)), ('Find the first time after', f'It is {hm(now)}. The next {b} is at {{o:{hm(t)}}}.', tt(g, row=i, lit={(i, j): OR})), ('Go down', f'Stay on {s.N(g, j)}. It gets to {s.P(g, q)} at {{r:{hm(e)}}}. {{g:✓}}', tt(g, col=j, lit={(i, j): OR, (q, j): RE}))], f'Find a time after {hm(now)}. The {hm(g["t"][i][j - 1])} {b} left already.', f'“The next {b} is at {hm(t)}. It gets there at {hm(e)}.”')
         if k == 'late':
-            i, j, by, q = x[1:5]; b = g['bus'].lower(); e, t = g['t'][i][j], g['t'][q][j]; return chart(f'Find the latest {b}', f'Omar must be at {s.P(g, i)} by {hm(by)}. Find the time of the latest {b} from {s.P(g, q)}.', [('Go to the last stop', f'Look at the {{y:{g["S"][i]}}} row. Omar must be there by {hm(by)}.', tt(g, row=i)), ('Find the last good time', f'{{o:{hm(e)}}} is before {hm(by)}. {{r:{hm(g["t"][i][j + 1])}}} is too late.', tt(g, row=i, lit={(i, j): OR, (i, j + 1): RE})), (f'Go up the same {b}', f'{s.N(g, j)} leaves {s.P(g, q)} at {{b:{hm(t)}}}. {{g:✓}}', tt(g, col=j, lit={(i, j): OR, (q, j): BL}))], f'Do not use the {hm(g["t"][i][j + 1])} {b}. It gets there after {hm(by)}.', f'“The latest {b} is at {hm(t)}.”')
+            i, j, by, q = x[1:5]; b = g['bus'].lower(); e, t = g['t'][i][j], g['t'][q][j]; return chart(f'Find the latest {b}', f'Omar must be at {s.P(g, i)} by {hm(by)}. Find the time of the latest {b} from {s.P(g, q)}.', [('Find the stop', f'Look at the {{y:{g["S"][i]}}} row. Omar must be there by {hm(by)}.', tt(g, row=i)), ('Find the last good time', f'{{o:{hm(e)}}} is before {hm(by)}. {{r:{hm(g["t"][i][j + 1])}}} is too late.', tt(g, row=i, lit={(i, j): OR, (i, j + 1): RE})), ('Go up', f'Stay on {s.N(g, j)}. It leaves {s.P(g, q)} at {{b:{hm(t)}}}. {{g:✓}}', tt(g, col=j, lit={(i, j): OR, (q, j): BL}))], f'Do not use the {hm(g["t"][i][j + 1])} {b}. It gets there after {hm(by)}.', f'“The latest {b} is at {hm(t)}.”')
         if k == 'long':
             i, q, j = x[1:4]; a, b = g['t'][i][j], g['t'][q][j]; n = s.N(g, j); how, J = s.steps(a, b); h = -(-a // 60) * 60
             c1 = ('Read 2 times', f'{n} leaves at {{o:{hm(a)}}}. It gets there at {{b:{hm(b)}}}.', tt(g, col=j, lit={(i, j): OR, (q, j): BL}))
@@ -131,9 +137,15 @@ class B_:
         while g['x'][4]: g = s.pick(k)
         i, q, j = g['x'][1:4]; a, b = g['t'][i][j], g['t'][q][j]; n = s.N(g, j); h = -(-a // 60) * 60; d = b - a
         return chart('Find the missing time', f'{n} leaves {s.P(g, i)} at {hm(a)}. The trip takes {d} minutes. Find the time it gets to {s.P(g, q)}.', [('Read the start', f'{n} leaves {s.P(g, i)} at {{o:{hm(a)}}}.', tt(g, col=j, hide={(q, j)}, lit={(i, j): OR})), ('Add to the o’clock', f'Add {{o:{h - a}}} minutes. It is {hm(h)}. Then {d} − {h - a} = {{b:{b - h}}} minutes are left.', svg(104, line(a, b, 0, 1))), ('Add the rest', f'{hm(h)} and {{b:{b - h}}} minutes is {{r:{hm(b)}}}. {{g:✓}}', tt(g, col=j, lit={(i, j): OR, (q, j): RE}))], f'After {h // 60 - 1:02d}:59 comes {hm(h)}. There is no {a // 60:02d}:{a % 60 + d}.', f'“{d} minutes after {hm(a)} is {hm(b)}.”')
+    def ends(s, T):
+        E = [s.do(s.ex[0], 2), s.do(s.ex[1])]
+        for t, (_, ch, F_, _) in zip(T, s.kinds):          # both problems to finish are the kind on the chart
+            for i, k in enumerate((F_[0], 'dlong' if F_[1] == 'dlong' else F_[0])):
+                if F_[i] != k or ch == 'miss': t['finish'][i] = s.do(k + '1' if ch == 'miss' else k, 1 - i)
+        ticked(T); return E
     def lesson(s, slug, info):
         s.start(slug); T = [dict(name=nm, chart=s.chart(ch), finish=[s.do(F_[0], 1), s.do(F_[1])], own=[s.do(k) for k in O]) for nm, ch, F_, O in s.kinds]
-        return dict(grade='4', cls='g4', std=info['ccss'].replace(', ', ' · '), title=info['title'], types=T, exit=[s.do(s.ex[0], 2), s.do(s.ex[1])])
-LIST = {'g4-read-and-interpret-timetables': B_([('Read a timetable', 'arr', ('arr', 'darr'), ('arr', 'arr', 'darr', 'darr')), ('Take the next bus', 'next', ('next', 'dnext'), ('next', 'next', 'dnext', 'dnext')), ('Find how long it takes', 'long', ('long', 'wmiss'), ('long', 'long', 'wmiss', 'wmiss'))], ('long', 'dnext')),
+        return dict(grade='4', cls='g4', std=info['ccss'].replace(', ', ' · '), title=info['title'], types=T, exit=s.ends(T))
+LIST = {'g4-read-and-interpret-timetables': B_([('Read a schedule', 'arr', ('arr', 'darr'), ('arr', 'arr', 'darr', 'darr')), ('Take the next bus', 'next', ('next', 'dnext'), ('next', 'next', 'dnext', 'dnext')), ('Find how long it takes', 'long', ('long', 'wmiss'), ('long', 'long', 'wmiss', 'wmiss'))], ('long', 'dnext')),
         'g4-calculate-with-timetables': B_([('Find how long it takes', 'long', ('long', 'dlong'), ('long', 'long', 'dlong', 'dlong')), ('Find the missing time', 'miss', ('miss', 'dmiss'), ('miss', 'miss', 'dmiss', 'dmiss')), ('Find the latest bus', 'late', ('late', 'dlate'), ('late', 'late', 'dlate', 'dlate'))], ('long', 'dmiss'), five=False)}
 def lessons(): I = index(); return {k: v.lesson(k, I[k]) for k, v in LIST.items()}
