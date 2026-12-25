@@ -658,6 +658,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
   // the name of the screen a round shows now, for its pens: each problem, set, chain step and answer page has its own ink
   let penRound = 0; const penRounds = new WeakMap();
   function penKey() {
+    if (window.AwsajNFWritten && window.AwsajNFWritten.on()) return window.AwsajNFWritten.key();
     const r = G || M; if (!r) return '';
     const big = bigOn() && BIGX && BIGX.o === r && r.last != null ? '.big' + r.last : '', one = !G && M.mode === 'page' && M.view === 'one' ? '.pg' + M.i : '';   // Big in the middle: each problem is its own screen
     if (!penRounds.has(r)) penRounds.set(r, ++penRound);
@@ -697,7 +698,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
       return Promise.all(picks.map(p => loadV(p.g))).then(render);
     });
   }
-  function close() { if (AWAY) away(false); stopPlay(); if (root) { root.style.display = 'none'; root.innerHTML = ''; } setBtns(false); }
+  function close() { if (AWAY) away(false); stopPlay(); if (window.AwsajNFWritten) window.AwsajNFWritten.reset(); if (root) { root.style.display = 'none'; root.innerHTML = ''; } setBtns(false); }
   const isOpen = () => root && root.style.display === 'flex';
 
   function nav() {
@@ -740,6 +741,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
       <div class="printbox"><div class="gh">${I('printer')} Print</div>
       <button class="big w" style="margin-top:0" data-tab="print" data-psub="sheets">${I('file')}<span><b>Practice sheets</b><small>${esc(title())} · 7 kinds of page, with answer keys</small></span></button>
       <button class="big w" data-act="markopen">${I('check')}<span><b>Mark a sheet with the class</b><small>Type the sheet’s code · answers on the board</small></span></button>
+      ${METHG() ? `<button class="big w" data-tab="print" data-psub="written">${I('plus')}<span><b>Written methods</b><small>3 column problems a week · board or paper · no timer</small></span></button>` : ''}
       ${recQuick()}
       ${GID && cache[GID].v && !HOME ? `<button class="big w" data-act="flupage">${I('file')}<span><b>Fluency page and answer card</b><small>${GNAME(GID)} · Level ${lessonLevel} · ${/^(PK|K)$/.test(GID) ? 12 : 40} facts on paper</small></span></button>` : ''}</div>
       <div class="card" style="display:flex;gap:12px;align-items:center">${TILE(44)}<div class="sub" style="color:#1C2733"><b>Nothing about students is saved.</b> Scores stay on the recording paper. Only your settings are kept on this device.</div></div></div>`;
@@ -1146,8 +1148,20 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
   /* --- Print: recording paper */
   const RECS = [['10x4', 10, 4], ['10x5', 10, 5], ['15x3', 15, 3], ['20x2', 20, 2], ['30x1', 30, 1]];
   let psub = 'sheets', pcode = 1000 + Math.floor(Math.random() * 8990);
-  const psubTabs = () => `<div class="tabs" style="margin-bottom:12px"><button class="tb${psub === 'sheets' ? ' on' : ''}" data-psub="sheets">Practice sheets</button><button class="tb${psub === 'rec' ? ' on' : ''}" data-psub="rec">Recording paper</button><button class="tb${psub === 'mine' ? ' on' : ''}" data-psub="mine">${I('folder')} My sheets</button></div>`;
+  const psubTabs = () => `<div class="tabs" style="margin-bottom:12px"><button class="tb${psub === 'sheets' ? ' on' : ''}" data-psub="sheets">Practice sheets</button><button class="tb${psub === 'rec' ? ' on' : ''}" data-psub="rec">Recording paper</button>${METHG() ? `<button class="tb${psub === 'written' ? ' on' : ''}" data-psub="written">Written methods</button>` : ''}<button class="tb${psub === 'mine' ? ' on' : ''}" data-psub="mine">${I('folder')} My sheets</button></div>`;
+  /* Written methods (nfwritten.js, Tim 25 Dec): three column problems a week for Grades 3 to 5, on the board and on paper */
+  const METHG = () => ['G3', 'G4', 'G5'].includes(GID);
+  let wmWait = false;
+  const wmCtx = () => ({ I, TILE, esc, GID, gname: GNAME(GID), root, dir: new URL(DIR || './', location.href).href, tabs: psubTabs(), render, openDoc, keys: f => { keyFn = f; },
+    full: on => { if (on) { root.classList.add('full'); root.style.top = fullTop(); } else { keyFn = null; stopToPanel(); } } });
+  function writtenView() {
+    if (window.AwsajNFWritten) return window.AwsajNFWritten.view(wmCtx());
+    if (!wmWait) { wmWait = true; const sc = document.createElement('script'); sc.src = DIR + 'nfwritten.js'; sc.onload = render; sc.onerror = () => { wmWait = false; sc.remove(); }; document.body.appendChild(sc); }
+    return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div></div>`;
+  }
   function printView() {
+    if (psub === 'written' && !METHG()) psub = 'sheets';
+    if (psub === 'written') return writtenView();
     if (psub === 'sheets') return sheetsView();
     if (psub === 'mine') return mineView();
     if (!window.AwsajNFTemplates && !npWait) NPload(render);
@@ -2275,11 +2289,12 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const a = d.act;
     if (a === 'close') return close();
     if (a && (a === 'today' || a.slice(0, 2) === 'rd') && rdAct(a, d) !== false) return;
+    if (a && a.slice(0, 3) === 'wm-') return window.AwsajNFWritten.act(a, d, wmCtx());
     if (a === 'rtog') return addPick({ g: d.g, k: d.k, id: d.k === 'L' ? +d.id : d.id });
     // Feedback (Tim 18 Dec: feedback on every new panel): the player's own Feedback box, named after the screen open now
     if (a === 'fb') { const P = window.AwsajPlayer, m = document.getElementById('fbm'); if (!P || !P.feedback) return;
       if (G && !G.end && !G.paused) togglePause();   // the clock stops while the teacher writes
-      const part = 'Number Fluency · ' + (M ? 'Mark a sheet' : G ? 'Playing' : ({ mix: 'This lesson’s mix', run: 'Run a drill', pick: 'Practice a skill', print: SET.pnod ? 'Print · Number of the Day' : 'Print' })[tab] || tab);
+      const part = 'Number Fluency · ' + (M ? 'Mark a sheet' : G ? 'Playing' : ({ mix: 'This lesson’s mix', run: 'Run a drill', pick: 'Practice a skill', print: psub === 'written' ? 'Written methods' : SET.pnod ? 'Print · Number of the Day' : 'Print' })[tab] || tab);
       if (m) m.style.zIndex = '100000'; P.feedback({ part }); return; }
     if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
     if (a === 'mix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; tab = 'mix'; return render(); }
@@ -2463,7 +2478,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     return { I, TILE, esc, factHTML, D, lv: levelOf(D, cur || lessonLevel), cur, lessonLevel, GID, gname: GNAME(GID), drill: drillOf(), DRILLS, line: drillLine(),
       picks: picks.length, title: title(), lesson: L.title || '', count: SET.count, sec: SET.sec, skillOf: id => skillOf(D, id), topic: topicHTML(D, cur || lessonLevel) };
   }
-  window.AwsajNF = { open, close, home, act, isOpen, state, away, isAway: () => AWAY, tab: () => tab, inRound: () => !!(G && root && root.classList.contains('full')), facts: (ps, n) => facts(ps || picks, n || 10), loadV,
+  window.AwsajNF = { open, close, home, act, isOpen, state, away, isAway: () => AWAY, tab: () => tab, inRound: () => !!((G || (window.AwsajNFWritten && window.AwsajNFWritten.on())) && root && root.classList.contains('full')), facts: (ps, n) => facts(ps || picks, n || 10), loadV,
     code: (type, ps, opt, seed) => { const k = SET.psec; SET.psec = 'skill'; try { return encCode(type, ps, opt, seed); } finally { SET.psec = k; } },   // the sheet code of an assigned sheet (lessons/student/fluency.js), for Mark with the class
     factHTML, plain, notesSVG, fracSVG, gPic, prints, printSet, print: k => shPrint(drillOf(), k) };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
