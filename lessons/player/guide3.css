@@ -356,3 +356,33 @@ html.aplus[data-theme=dark] #apSupport .g3supsec .g3secn{color:color-mix(in srgb
 #apSupport .g3suph{align-items:center}#apSupport .g3supfb{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:0 12px;border-radius:17px;border:1.5px solid currentColor;background:transparent;color:#1F4E8C;font:600 13px Lexend,sans-serif;cursor:pointer;opacity:.85;flex:none}
 #apSupport .g3suph .g3supfb{margin-left:auto}#apSupport .g3sup-lab+.g3supfb{margin-left:0}#apSupport .g3supfb:hover,#apSupport .g3supfb:focus-visible{opacity:1}
 html.aplus[data-theme=dark] #apSupport .g3supfb{color:#9cc3ff}@media print{#apSupport .g3supfb{display:none}}
+
+/* A+: Must say | Full guide (Tim, 25 Dec): the short view (Say, Ask, Look for, one common mistake) or everything */
+#guide .g3view{display:flex;align-items:center;gap:8px;margin:2px 0 10px}
+#guide .g3vseg{flex:1;min-width:0;display:flex;border:2px solid #1A1614;border-radius:9px;overflow:hidden;background:#fff}
+#guide .g3vseg button{flex:1;min-width:0;min-height:52px;padding:0 6px;border:0;background:transparent;color:#1A1614;font:700 16px/1.1 Lexend,sans-serif;cursor:pointer}
+#guide .g3vseg button + button{border-left:2px solid #1A1614}
+#guide .g3vseg button[aria-pressed=true]{background:#1A1614;color:#fff}
+#guide .g3vseg button:not([aria-pressed=true]):hover{background:#F6EEDC}
+#guide .g3vseg button:focus-visible{outline:3px solid #F2B705;outline-offset:-4px}
+#guide .g3view .g3fb{flex:none;margin:0}
+#guide:not(.g3mustv) :is(.g3must,.g3view .g3fb){display:none}
+#guide.g3mustv #guideBody > :not(.g3view,.g3must),#guide.g3mustv > :is(.gbest-top,.g3own:not(.g3view,.g3must)){display:none!important}
+#guide .g3must .g3l{margin:0 0 10px;padding:8px 12px;background:#fff;border:2px solid var(--mc);border-left-width:2px;border-radius:12px}
+#guide .g3must .g3k{display:block;float:none;width:auto;margin:0 0 3px;padding:0;background:none;color:var(--mc);font:800 13px/1.2 Lexend,sans-serif;letter-spacing:.05em;text-transform:uppercase}
+#guide .g3must .g3l:has(.g3lab) .g3k{display:inline-block}
+#guide .g3must .g3lab{margin:0 0 0 8px}
+html.ly44.ly-both #guide .g3view{display:none}      /* Slides + PDF has its own "Open the full Guide" button */
+#guide .g3must .g3l p{margin:0;font:600 19px/1.38 Lexend,sans-serif;color:#14243a}
+#guide .g3must .g3l p + p{margin-top:5px}
+#guide .g3must .g3i{color:var(--mc);font-weight:800;margin-right:7px}
+#guide .g3must .g3mfix b{color:var(--mc)}
+#guide .g3m-say{--mc:#1F5FA8}#guide .g3m-ask{--mc:#2E7D32}#guide .g3m-ok{--mc:#8A5A00}#guide .g3m-no{--mc:#B3261E}
+html[data-look=dark] #guide .g3vseg{background:var(--lk-box);border-color:var(--lk-edge)}
+html[data-look=dark] #guide .g3vseg button{color:var(--lk-text);border-color:var(--lk-edge)}
+html[data-look=dark] #guide .g3vseg button[aria-pressed=true]{background:#F6C96A;color:#1A1614}
+html[data-look=dark] #guide .g3vseg button:not([aria-pressed=true]):hover{background:#433A34}
+html[data-look=dark] #guide .g3must .g3l{background:var(--lk-box)}
+html[data-look=dark] #guide .g3must .g3l p{color:var(--lk-text)}
+html[data-look=dark] #guide .g3m-say{--mc:#8FB8F0}html[data-look=dark] #guide .g3m-ask{--mc:#8FD694}html[data-look=dark] #guide .g3m-ok{--mc:#FFC46B}html[data-look=dark] #guide .g3m-no{--mc:#FF9C93}
+html[data-look=dark] #guide .g3must .g3lab{color:#8FB8F0}

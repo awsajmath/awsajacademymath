@@ -25,7 +25,7 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
       const p = await start(); await p.run();
       for (const n of [1, 2, 3, 4]) { await p.step(n); await p.waitForTimeout(300); ok((await p.names()).join() === 'Recording paper,Mixed,By section,Single skill', 'step ' + n + ' shows the four sheets: ' + await p.names());
         const f = await p.evaluate(() => { const r = document.getElementById('nfRoot').shadowRoot, s = r.querySelector('.rdside').getBoundingClientRect(); return [...r.querySelectorAll('.sh > .b')].every(e => { const q = e.getBoundingClientRect(); return q.bottom <= s.bottom && q.right <= s.right; }); }); ok(f, 'step ' + n + ': every Print button in view'); }
-      await p.q('[data-act=rdnext]').click(); await p.waitForTimeout(300); ok(await p.q('.sh').count() === 4 && await p.q('.rdstart').isVisible(), 'Ready: the sheets and Start');
+      await p.step(3); await p.q('[data-act=rdsec][data-v="7"]').click(); await p.step(4); await p.q('[data-act=rdnext]').click(); await p.waitForTimeout(300); ok(await p.q('.sh').count() === 4 && await p.q('.rdstart').isVisible(), 'Ready: the sheets and Start');
       ok(/recording paper/i.test((await p.sheets(0))[0].t), 'Recording paper prints');
       const m = await p.sheets(1); ok(m.length === 2 && !m[0].key && m[1].key, 'Mixed: a page and its key');
       const s = await p.sheets(2); ok(/Sections/.test(s[0].t), 'By section prints'); const e = await p.sheets(3); ok(e.length === 8 && e.filter(x => x.key).length === 4, 'Single skill: a page and a key for each of 4 skills ' + e.length);
@@ -54,7 +54,7 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
       await s.context().close();
     },
     async () => {   // paused in a round; K
-      const p = await start(); await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(400); await p.evaluate(() => window.AwsajNF.act({ act: 'play', who: 'class' })); await p.waitForSelector('#nfRoot .bigf'); const f = await p.q('.bigf').innerText();
+      const p = await start(); await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(400); await p.evaluate(() => window.AwsajNF.act({ act: 'play', who: 'class' })); await p.locator('#nfRoot [data-act=asksec][data-v="7"]').click(); await p.waitForSelector('#nfRoot .bigf'); const f = await p.q('.bigf').innerText();
       await p.q('button.left').click(); await p.q('[data-act=adjsh]').click(); await p.q('.shover iframe[srcdoc]').first().waitFor({ state: 'attached' }); ok(await p.q('.shover .sh').count() === 4, 'Sheets on the pause bar'); ok((await p.sheets(1)).length === 2, 'they print while the round waits');
       ok(await p.q('.adj').count() === 1, 'still paused after a print'); await p.q('[data-act=adjsh]').click(); ok(await p.q('.shover').count() === 0, 'Sheets again closes them'); await p.q('.adj .go').click(); ok(await p.q('.adj').count() === 0 && await p.q('.bigf').innerText() === f, 'the round goes on with the same problem'); await p.context().close();
       const k = await start({}, 'k-1-less'); await k.run(); await k.step(2); ok(await k.q('.sh').count() >= 2, 'Kindergarten: ' + await k.names()); ok((await k.sheets((await k.names()).length - 1)).length >= 1, 'a Kindergarten sheet prints'); await k.context().close();

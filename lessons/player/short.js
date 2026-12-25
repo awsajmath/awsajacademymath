@@ -261,7 +261,7 @@
     compute();
     const on = S.on && KEEP.size > 1;
     if (!on) left = -1;
-    P.skip(on ? (i => !KEEP.has(i)) : null, on ? outside : null);
+    if (!(window.AwsajCatch && window.AwsajCatch.on)) P.skip(on ? (i => !KEEP.has(i)) : null, on ? outside : null);   // catchup.js: its own order
     document.documentElement.classList.toggle('short-on', on);
     if (on && jump !== false && P.nav.mode() === 'slides' && !KEEP.has(P.nav.cur())) P.nav.go(Math.min(...KEEP));
     chip();
