@@ -103,6 +103,7 @@ class Equal:
     def pic(s, col=False, ans=False, H=150):
         o = 1 if s.k else 0; C = ([CS[0]] if s.k else []) + [WY if ans else CS[1]] * s.n; L = ([D(s.k)] if s.k else []) + [D(s.x) if ans else 'a'] * s.n
         return fan(s.P, L, s.base, H, C if col else None, full=s.W == 360, sq=[0] if s.k == 90 else ())
+    def whole(s): return fan(s.P, ([D(s.k)] if s.k else []) + ['a'] * s.n, s.base, 150, None, full=s.W == 360, sq=[0] if s.k == 90 else (), whole=D(s.W), wc=RE)
     def empty(s): return fan([1, s.W - 2, 1] if s.W == 180 else [1, 358], None, s.base, 150, light=[1, 2, 3][:2] if s.W == 180 else [1, 2])
     def prob(s, draw=False, done=0):
         w = {180: 'on a straight line', 360: 'around a point'}[s.W]; n = s.n
@@ -114,7 +115,7 @@ class Equal:
         tools = tools if not s.k else [share(s.r, n), dict(k='column', op='÷', a=s.r, b=n, layout='short')]
         cv = ([f'Fold a paper angle of {D(s.r)}.', f'Fold it in {n} equal parts.', 'Measure 1 part.'], ['Mark the whole.'] + ([f'Color {D(s.k)}.'] if s.k else []) + [f'Share {D(s.r)} in {n} equal parts.'])
         text = t if not s.k else f'{s.r} ÷ {n} ='
-        return mk(q, how, f'a = {D(s.x)}', D(s.x), tools, (f'The {n} angles are equal. / I share {D(s.r)}.', f'Angle a is [{D(s.x)}].'), cv, s.empty() if draw else s.pic(), s.pic(True, True), (s.pic(), under(s.pic(True, True, 125), f'{{y:{s.r} ÷ {n} = {s.x}}}')), text, done, True)
+        return mk(q, how, f'a = {D(s.x)}', D(s.x), tools, (f'The {n} angles are equal. / I share {D(s.r)}.', f'Angle a is [{D(s.x)}].'), cv, s.empty() if draw else s.pic(), s.pic(True, True), (s.pic(), under(s.pic(True, True, 125), f'{{y:{s.r} ÷ {n} = {s.x}}}')), text, done, True, did=s.whole())
     def chart(s, name):
         n = s.n; w = 'on a straight line' if s.W == 180 else 'around a point'
         full = fan(s.P, None, s.base, 140, [('#FBE1DE', '#FBE1DE')] * len(s.P), whole=D(s.W), full=s.W == 360, light=range(1, len(s.P)) if s.W == 180 else range(1, 9), big=150 if s.W == 180 else 58)

@@ -26,7 +26,7 @@ class Cross:
         k, f = s.k, s.f; a = s.pic(['a', 'b', 'a', '']); key = s.pic([D(k), D(f), D(k), ''], [CS[0], WY, CS[0], None]); sh = f'a = {D(k)}, b = {D(f)}'
         q = f'2 straight lines cross. 2 opposite angles add to {D(2 * k)}. Each one is\u00a0a. Draw the lines. Find a. Find the angle next to it,\u00a0b.' if draw else f'The 2 angles marked a add to {D(2 * k)}. Find a and b.'
         return prob(q, [f'Share by 2: a = {2 * k} ÷ 2 = [[{D(k)}]]', f'Go next to it: b = 180 − {k} = [[{D(f)}]]', f'Write both: [[w|{sh}]]'], sh, [dict(k='angle', deg=k), share(2 * k, 2)], ('The 2 angles a are equal. / b is next to a.', f'[{sh}].'),
-            ([f'Fold a paper angle of {D(2 * k)} in half.', 'Each half is a.', f'Put a on a straight line. The rest is b.'], ['Color the 2 equal angles.', f'Share {D(2 * k)} in 2 parts.', 'Take 1 part away from 180.']), s.empty() if draw else a, key, f'180 − {k} = {f}', f'The 2 angles marked a add to {D(2 * k)}. Find a and b.', done, a, sh)
+            ([f'Fold a paper angle of {D(2 * k)} in half.', 'Each half is a.', f'Put a on a straight line. The rest is b.'], ['Color the 2 equal angles.', f'Share {D(2 * k)} in 2 parts.', 'Take 1 part away from 180.']), s.empty() if draw else a, key, f'180 − {k} = {f}', f'The 2 angles marked a add to {D(2 * k)}. Find a and b.', done, a, sh, s.pic(['a', 'b', 'a', ''], [CS[0], None, CS[0], None]))
 def vertical(slug, r):
     seen = set()
     def new(n='a', lo=34, hi=147):
@@ -125,7 +125,7 @@ class Out:
         how = [f'Use the line: {n1} = 180 − {o} = [[{D(B)}]]' if line else f'Look across: {n1} = [[{D(B)}]]', f'Use the triangle: {A} + {B} = [[{A + B}]]', f'Take it away: {n2} = 180 − {A + B} = [[{D(C)}]]']
         tools = [bar(180, [A, B, '?']), dict(k='angle', deg=C)] if line else [dict(k='angle', deg=o), dict(k='turns', job='lines', ask='find', deg=o, rot=20, name='a')]
         art0 = (lambda R: None) if False else base(more=.3)
-        return prob(q, how, sh, tools, ((f'{n1} and {D(o)} make a straight line.' if line else f'{n1} is across from {D(o)}.') + ' / Then I use the triangle.', f'[{sh}].'), (['Draw the triangle on card. Cut it out.', f'Put a ruler on the line at {n1}.', 'Tear off the corners to check.'], [f'Color the angle outside: {D(o)}.', f'Write {n1} in the triangle.', 'Add the 2 angles. Take away from 180.']), art0 if draw else s.pic(), s.pic(True, True), f'{A} + {B} + {C} = 180', f'A triangle has angles of {D(A)} and {D(B)}. Find the 3rd angle.' if line else f'{D(A)} ba{D(o)}. Find {n1}. Then find {n2}.', done, s.pic(), sh)
+        return prob(q, how, sh, tools, ((f'{n1} and {D(o)} make a straight line.' if line else f'{n1} is across from {D(o)}.') + ' / Then I use the triangle.', f'[{sh}].'), (['Draw the triangle on card. Cut it out.', f'Put a ruler on the line at {n1}.', 'Tear off the corners to check.'], [f'Color the angle outside: {D(o)}.', f'Write {n1} in the triangle.', 'Add the 2 angles. Take away from 180.']), art0 if draw else s.pic(), s.pic(True, True), f'{A} + {B} + {C} = 180', f'A triangle has angles of {D(A)} and {D(B)}. Find the 3rd angle.' if line else f'{D(A)} ba{D(o)}. Find {n1}. Then find {n2}.', done, s.pic(), sh, s.pic(True))
 def missing(slug, r):
     seen = set()
     def new(way, A=None, draw=False):
@@ -166,7 +166,7 @@ class Iso:
             how = [f'Use the line: a = 180 − {o} = [[{D(b)}]]', f'Find its twin: {b} + {b} = [[{2 * b}]]', f'Take it away: b = 180 − {2 * b} = [[{D(t)}]]. So [[w|{sh}]]']; tools = [dict(k='angle', deg=b), bar(180, [b, b, '?'])]; eq = f'{b} + {b} + {t} = 180'; w = f'Angles in a triangle. Both base angles are {D(b)}. Find the top angle.'; say = 'The line gives a. / Both base angles are a.'; ans = sh
         cv = (['Fold a paper triangle in half.', 'The 2 base angles match. They are equal.', 'Tear off the corners. They make 180°.'], ['Mark the 2 equal sides.', 'Color the 2 equal angles.', 'Use 180 for all 3 angles.']); a0 = base(more=.3) if s.give == 'out' else base()
         if draw and s.give == 'out': a0 = svg(150, f'<g transform="translate(220 0) scale(-1 1)">{inner(a0)}</g>')
-        return prob(q, how, sh, tools, (say, f'[{ans}].'), cv, a0 if draw else s.pic(), s.pic(True, True), eq, w, done, s.pic(), ans, s.pic(True) if s.give == 'top' else '')
+        return prob(q, how, sh, tools, (say, f'[{ans}].'), cv, a0 if draw else s.pic(), s.pic(True, True), eq, w, done, s.pic(), ans, s.pic(True, step=int(s.give == 'base')))
 def special(slug, r):
     B = [b for b in range(36, 77) if b not in (45, 60, 70, 65, 72) and abs(180 - 3 * b) > 3]; r.shuffle(B); T0 = [0, 0, 180, 0, 20]
     N = lambda g, draw=False: Iso(B.pop(), g, 0 if draw or g == 'out' else r.choice(T0))
@@ -178,15 +178,23 @@ def special(slug, r):
     return [f('top', c1, 'The top angle is known'), f('base', c2, 'A base angle is known'), f('out', c3, 'An angle outside')], [N('top').prob(), N('base', True).prob(True)]
 
 # ------------------------------------------------------------------ quadrilaterals and polygons
+def diag(j):
+    """the lines from corner j that cut a shape into triangles"""
+    return lambda Q: (''.join(ln(Q[j], Q[(j + i) % len(Q)], RE, 1.8, '6 4') for i in range(2, len(Q) - 1)), [])
+def halo(a):
+    """the numbers on top of the cutting lines, with white behind them"""
+    L = re.findall(r'<path[^>]*stroke-dasharray[^>]*/>', a)
+    for l in L: a = a.replace(l, '')
+    return a.replace('<text ', ''.join(L) + '<text ', 1).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="6" stroke-linejoin="round" ')
 class Poly:
     """a shape with its true angles; ask = the corner to find; tot = what the angles add to"""
     def __init__(s, A, P, ask, nm): s.A, s.P, s.ask, s.nm = A, P, ask, nm; s.n = len(A); s.tot = (s.n - 2) * 180; s.ks = [a for i, a in enumerate(A) if i != ask]; s.x = A[ask]
-    def pic(s, col=False, ans=False, H=150, known=True):
+    def pic(s, col=False, ans=False, H=150, known=True, cut=False):
         L, C, j = [], [], 0
         for i, a in enumerate(s.A):
             if i == s.ask: L.append(D(a) if ans else s.nm); C.append(WY)
             else: L.append(D(a) if a != 90 or s.n > 4 else ''); C.append(CS[j % 4]); j += 1
-        return shape(s.P, L, H, C if col else None, sq=[i for i, a in enumerate(s.A) if a == 90 and i != s.ask and s.n < 5], z=14 if s.n < 6 else 13)
+        a = shape(s.P, L, H, C if col else None, sq=[i for i, a in enumerate(s.A) if a == 90 and i != s.ask and s.n < 5], z=14 if s.n < 6 else 13, extra=diag(s.ask) if cut else None); return halo(a) if cut else a
     def sketch(s):
         """the shape on squares, cut into triangles, with its angles"""
         from qb_lines import gt
@@ -202,7 +210,7 @@ class Poly:
         tools = [bar(s.tot, s.ks + ['?']), dict(k='angle', deg=360)] if s.n == 4 else [bar(s.tot, [k, '?']), col('−', s.tot, k)]
         if draw and sk: tools = [bar(s.tot, s.ks + ['?']), s.sketch()]
         w = f'The whole angle is {D(s.tot)}. Known: {", ".join(map(D, s.ks))}. Find angle {n}.' if s.n == 4 or draw else f'{s.tot} − {k} ='
-        return prob(q, how, D(x), tools, (f'All {s.n} angles add to {s.tot}. / I take away the known angles.', f'Angle {n} is [{D(x)}].'), ([f'Cut out a paper {W}.', 'Tear off the corners.', 'Put them around a point.' if s.n == 4 else f'Cut it into {s.n - 2} triangles. Each one is 180°.'], ['Color the known angles.', 'Add them.', f'Take away from {s.tot}.']), ('' if sk else base()) if draw else s.pic(), s.pic(True, True), f'{s.tot} − {k} = {x}', w, done, s.pic(), f'{n} = {D(x)}')
+        return prob(q, how, D(x), tools, (f'All {s.n} angles add to {s.tot}. / I take away the known angles.', f'Angle {n} is [{D(x)}].'), ([f'Cut out a paper {W}.', 'Tear off the corners.', 'Put them around a point.' if s.n == 4 else f'Cut it into {s.n - 2} triangles. Each one is 180°.'], ['Color the known angles.', 'Add them.', f'Take away from {s.tot}.']), ('' if sk else base()) if draw else s.pic(), s.pic(True, True), f'{s.tot} − {k} = {x}', w, done, s.pic(), f'{n} = {D(x)}', s.pic(cut=True) if sk else '')
 def makepoly(r, n, rt=0, step=1, lo=58, hi=125):
     seen = set()
     def go(nm='a', draw=False):
@@ -225,7 +233,7 @@ def para(k, d, flip, draw=False, done=0, H=150, stage=9):
     def pic(col=False, ans=0, H=150): return shape(turnP(P, d), [D(k), 'a' if ans < 1 else D(f), 'b' if ans < 2 else D(k), ''], H, [CS[0], CS[1] if ans < 2 else WY, None if ans < 2 else WY, None] if col else None, ticks=None)
     if stage < 3: return pic(True, stage, H)
     sh = f'a = {D(f)}, b = {D(k)}'; q = f'A parallelogram has an angle of {D(k)}. Draw it. Find the angle next to it,\u00a0a. Find the opposite angle,\u00a0b.' if draw else 'This is a parallelogram. Find a and b.'
-    return prob(q, [f'Go next to it: a = 180 − {k} = [[{D(f)}]]', f'Go opposite: b = [[{D(k)}]]', f'Write both: [[w|{sh}]]'], sh, [bar(180, [k, '?']), col('−', 180, k)], ('Angles next to each other add to 180. / Opposite angles are equal.', f'[{sh}].'), (['Cut out 2 of the same paper parallelogram.', 'Turn one a half turn. It fits on the other.', 'So opposite angles are equal.'], [f'Color {D(k)}.', 'Color the opposite angle the same.', 'The angles next to it: take away from 180.']), base() if draw else pic(), pic(True, 2), f'{k} + {f} = 180', f'180 − {k} =', done, pic(), sh)
+    return prob(q, [f'Go next to it: a = 180 − {k} = [[{D(f)}]]', f'Go opposite: b = [[{D(k)}]]', f'Write both: [[w|{sh}]]'], sh, [bar(180, [k, '?']), col('−', 180, k)], ('Angles next to each other add to 180. / Opposite angles are equal.', f'[{sh}].'), (['Cut out 2 of the same paper parallelogram.', 'Turn one a half turn. It fits on the other.', 'So opposite angles are equal.'], [f'Color {D(k)}.', 'Color the opposite angle the same.', 'The angles next to it: take away from 180.']), base() if draw else pic(), pic(True, 2), f'{k} + {f} = 180', f'180 − {k} =', done, pic(), sh, pic(True))
 def quads(slug, r):
     g, q = makepoly(r, 4), makepoly(r, 4, 2); q1 = makepoly(r, 4, 1)
     P4 = by_angles([80, 95, 115, 70], [100, 78]); e = Poly([80, 95, 115, 70], P4, 2, 'a'); er = Poly([90, 90, 65, 115], [(0, 0), (100, 0), (100, 90), (0, 90 - 100 / math.tan(math.radians(65)) * 1)], 3, 'a')
@@ -270,7 +278,7 @@ def polyone(r, n, draw=False, done=0):
     T = (n - 2) * 180; x = T // n; W = NAMES[n]; P = reg(n); a = shape(P, ['x'] + [''] * (n - 1), 150) if n < 11 else shape(P, None, 150); key = shape(P, [D(x)] + [''] * (n - 1), 150, [WY] + [None] * (n - 1), z=14)
     f = lambda R: (''.join(dotv((x_ * R, -y * R), 3) for x_, y in P), (lambda b: (b.add(*[(x_ * R, -y * R) for x_, y in P]), b)[1])(Box())); dots = svg(150, fit(f, 220, 150))
     q = f'Join the dots. Make a regular polygon with {n} sides. Find the size of 1 angle.' if draw else f'This is a regular {W}. Find angle x.'
-    return prob(q, [f'Find the sum: {n - 2} × 180 = [[{D(commas(T))}]]', f'Look at the angles: [[{n}]] equal angles', f'Share the sum: {commas(T)} ÷ {n} = [[{D(x)}]]'], D(x), [share(T, n), col('÷', T, n)], (f'The {n} angles are equal. / I share {commas(T)} by {n}.', f'1 angle is [{D(x)}].'), (['Make the polygon with equal straws.', 'Cut it into triangles from 1 corner.', f'Share the sum by {n}.'], ['Count the sides.', 'Count the triangles.', f'Find the sum. Share it by {n}.']), dots if draw else a, key, f'{commas(T)} ÷ {n} = {x}', f'{commas(T)} ÷ {n} =', done, a if not draw else dots, f'x = {D(x)}' if not draw else D(x))
+    return prob(q, [f'Find the sum: {n - 2} × 180 = [[{D(commas(T))}]]', f'Look at the angles: [[{n}]] equal angles', f'Share the sum: {commas(T)} ÷ {n} = [[{D(x)}]]'], D(x), [share(T, n), col('÷', T, n)], (f'The {n} angles are equal. / I share {commas(T)} by {n}.', f'1 angle is [{D(x)}].'), (['Make the polygon with equal straws.', 'Cut it into triangles from 1 corner.', f'Share the sum by {n}.'], ['Count the sides.', 'Count the triangles.', f'Find the sum. Share it by {n}.']), dots if draw else a, key, f'{commas(T)} ÷ {n} = {x}', f'{commas(T)} ÷ {n} =', done, a if not draw else dots, f'x = {D(x)}' if not draw else D(x), shape(P, ['x'] + [''] * (n - 1), 150, extra=diag(1)) if n < 11 else '')
 def polygons(slug, r):
     c6 = reg(6); g5, g6 = makepoly(r, 5, 0, 5, 80, 140), makepoly(r, 6, 0, 5, 95, 150); E = Poly([110, 95, 120, 100, 115], by_angles([110, 95, 120, 100, 115], [100, 80, 84]), 2, 'a')
     c1 = chart('The sum of the angles', 'a {b:hexagon}: {b:6 sides}', [('Cut into triangles', 'Start at 1 corner. Draw a line to every other corner.', cutpic(c6, 140)), ('Count the triangles', 'There are 2 {r:fewer} triangles than sides. {b:6} − 2 = {o:4}.', boxed(['{b:6} sides − 2', '= {o:4} triangles'], 140, 24)), ('Times 180', 'Each triangle has 180°. {o:4} × 180 = {y:720°} {g:✓}', boxed(['{o:4} × 180', '{y:= 720°}'], 140, 28))], 'Draw every line from the <b>same</b> corner. The lines must not cross.', '“6 sides, 4 triangles. 4 times 180 is 720.”')
