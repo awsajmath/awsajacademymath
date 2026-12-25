@@ -274,7 +274,6 @@
   "grade G4: g3-identify-angles, g4-classify-angles, g4-measure-angles-up-to-180, g4-understand-and-use-degrees": "Types of angles; measure in degrees",
   "grade G4: g3-identify-angles, g4-measure-angles-up-to-180, g4-perimeter-of-rectangles, g4-understand-and-use-degrees": "Measure angles; perimeter of rectangles",
   "grade G4: g3-multiply-a-2-digit-number-by-a-1-digit-number, g3-multiply-a-3-digit-number-by-a-1-digit-number, g4-multiply-a-2-digit-number-by-a-2-digit-number, g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model, g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number": "Multiply by 1-digit and 2-digit numbers",
-  "grade G4: g3-multiply-a-2-digit-number-by-a-1-digit-number, g3-multiply-a-3-digit-number-by-a-1-digit-number, g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number": "Multiply by a 1-digit number",
   "grade G4: g3-multiply-a-2-digit-number-by-a-1-digit-number, g4-divide-with-an-area-model": "Divide with an area model; multiply 2-digit numbers",
   "grade G4: g3-order-decimals": "Order decimals",
   "grade G4: g3-subtract-two-fractions": "Subtract fractions",
@@ -300,7 +299,6 @@
   "grade G4: g4-add-tenths-and-hundredths-rename-tenths-as-hundredths, g4-multiply-a-unit-fraction-by-an-integer": "Multiply a unit fraction; add tenths and hundredths",
   "grade G4: g4-add-tenths-and-hundredths-rename-tenths-as-hundredths, g4-subtract-from-a-mixed-number, g4-subtract-from-a-mixed-number-breaking-the-whole, g4-subtract-two-mixed-numbers": "Subtract mixed numbers; add tenths and hundredths",
   "grade G4: g4-add-two-mixed-numbers, g4-subtract-two-mixed-numbers": "Add and subtract mixed numbers",
-  "grade G4: g4-add-whole-numbers-with-more-than-four-digits": "Add large numbers",
   "grade G4: g4-add-whole-numbers-with-more-than-four-digits, g4-mental-strategies": "Mental math; add large numbers",
   "grade G4: g4-add-whole-numbers-with-more-than-four-digits, g4-mental-strategies, g4-subtract-whole-numbers-with-more-than-four-digits": "Mental math; add and subtract large numbers",
   "grade G4: g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle": "Add angles to find a missing angle",
@@ -357,7 +355,6 @@
   "grade G4: g4-lengths-and-angles-in-shapes, g4-lines-of-symmetry": "Lines of symmetry; lengths and angles in shapes",
   "grade G4: g4-lines-of-symmetry": "Lines of symmetry",
   "grade G4: g4-lines-of-symmetry, g4-regular-and-irregular-polygons, g4-sort-shapes-by-lines-and-angles": "Polygons, sorting shapes and symmetry",
-  "grade G4: g4-multi-step-addition-and-subtraction-problems, g4-subtract-whole-numbers-with-more-than-four-digits": "Subtract large numbers; multi-step problems",
   "grade G4: g4-multi-step-word-problems-divide-and-interpret-the-remainder": "Multi-step problems with remainders",
   "grade G4: g4-multiples-of-10-100-and-1000, g4-multiplicative-comparison-times-as-many, g4-prime-numbers, g4-solve-problems-with-multiplication": "Primes and multiples; times as many",
   "grade G4: g4-multiplicative-comparison-times-as-many, g4-solve-problems-with-multiplication, g4-solve-problems-with-multiplication-and-division": "Multiply and divide problems; times as many",
@@ -789,6 +786,9 @@
   "pathway PK: pk-find-1-2-and-3, pk-find-4-and-5, pk-represent-1-2-and-3": "Numbers 1 to 5",
   "pathway PK: pk-find-6-7-and-8, pk-represent-0-to-5, pk-subitise-0-to-5": "Numbers 0 to 8",
   "pathway PK: pk-find-9-and-10, pk-represent-6-7-and-8, pk-represent-9-and-10": "Numbers 6 to 10",
-  "pathway PK: pk-sort-objects-to-a-type": "Sort objects"
+  "pathway PK: pk-sort-objects-to-a-type": "Sort objects",
+  "grade G4: g4-add-whole-numbers-with-more-than-four-digits, g4-multi-step-addition-and-subtraction-problems, g4-subtract-whole-numbers-with-more-than-four-digits": "Add and subtract large numbers; multi-step problems",
+  "grade G4: g3-multiply-a-2-digit-number-by-a-1-digit-number": "Multiply 2-digit by 1-digit numbers",
+  "grade G4: g3-multiply-a-3-digit-number-by-a-1-digit-number, g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number": "Multiply 3-digit and 4-digit by 1-digit numbers"
  }
 }

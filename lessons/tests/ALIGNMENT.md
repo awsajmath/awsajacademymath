@@ -11,7 +11,7 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 | G1 | 7 | 42 | 296 | 106 (35%) | 0 |
 | G2 | 10 | 60 | 334 | 154 (46%) | 0 |
 | G3 | 11 | 66 | 414 | 101 (24%) | 0 |
-| G4 | 13 | 74 | 487 | 146 (29%) | 0 |
+| G4 | 13 | 74 | 487 | 142 (29%) | 0 |
 | G5 | 13 | 70 | 392 | 87 (22%) | 0 |
 
 No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.MD.4 Time, G1.G.3 Position and Direction, G1.MD.3 Mass, Capacity and Temperature, G1.OA.2 Multiplication and Division, G2.OA.2 Multiplication and Division B, G3.MD.3 Money, G4.MD.4 Volume, G5.MD.3 Statistics.
@@ -2867,7 +2867,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 8 questions; thin; gate 0 FAIL, 2 W
 |---|---|---|---|---|---|---|
 | Standard pacing | 15 | 8 | 8 / 8 | 14 of 16 | W04 | 0 FAIL, 9 WARN |
 | Priority pacing | 15 | 8 | 8 / 8 | 14 of 16 | W05 | 0 FAIL, 9 WARN |
-| Essential pacing | 9 | 8 | 8 / 8 | 10 of 16 | W06 | 0 FAIL, 7 WARN |
+| Essential pacing | 9 | 8 | 8 / 8 | 10 of 16 | W04 | 0 FAIL, 7 WARN |
 
 ### Standard pacing
 
@@ -2921,7 +2921,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 8 questions; thin; gate 0 FAIL, 2 W
 | Compare and order numbers to 1,000,000 | `G4_Compare_and_order_numbers_to_1000000` | W03 | 4.NBT.A.2 | 5 (4.NBT.A.2; Exit ticket 2; numbers changed) | 5 (Exit ticket 2) |
 | Round to the nearest 10, 100 or 1,000 | `G4_Round_to_nearest_10_100_or_1000` | W03 | 4.NBT.A.3 | 6 (4.NBT.A.3; You Do 2; numbers changed) | 6 (You Do 2) |
 | Round within 1,000,000 | `G4_Round_within_1000000` | W03 | 4.NBT.A.3 | 7 (4.NBT.A.3; Exit ticket 2; numbers changed) | 7 (Exit ticket 2) |
-| Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30) | `G4_Multiply_divide_multiples_of_10_basic_facts` | W06 | 4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6 | 8 (4.NBT.A.1, 4.NBT.B.5; You Do 1; as in the lesson, no number to change) | 8 (Exit ticket 1) |
+| Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30) | `G4_Multiply_divide_multiples_of_10_basic_facts` | W04 | 4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6 | 8 (4.NBT.A.1, 4.NBT.B.5; You Do 1; as in the lesson, no number to change) | 8 (Exit ticket 1) |
 
 ## G4.NBT.2 Addition and Subtraction
 
@@ -2934,8 +2934,8 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 2 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 7 | 7 | 7 / 7 | 8 of 14 | W07 | 0 FAIL, 7 WARN |
-| Priority pacing | 7 | 7 | 7 / 7 | 8 of 14 | W07 | 0 FAIL, 7 WARN |
+| Standard pacing | 7 | 7 | 7 / 7 | 6 of 14 | W07 | 0 FAIL, 9 WARN |
+| Priority pacing | 7 | 7 | 7 / 7 | 6 of 14 | W07 | 0 FAIL, 9 WARN |
 | Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W07 | 0 FAIL, 13 WARN |
 
 ### Standard pacing
@@ -2945,7 +2945,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 2 WARN.
 | Mental strategies | `G4_Mental_strategies` | W05 | 4.NBT.B.4, 3.NBT.A.2 | 1 (4.NBT.B.4; You Do 1; numbers changed) | 1 (You Do 1) |
 | Add whole numbers with more than four digits | `G4_Add_whole_numbers_more_than_four_digits` | W05 | 4.NBT.B.4 | 2 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Subtract whole numbers with more than four digits | `G4_Subtract_whole_numbers_more_than_four_digits` | W06 | 4.NBT.B.4 | 3 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Round to check answers | `G4_Round_to_check_answers` | W06 | 4.NBT.A.3, 4.NBT.B.4 | 4 (4.NBT.A.3, 4.NBT.B.4; You Do 5; numbers changed) | 4 (You Do 5) |
+| Round to check answers | `G4_Round_to_check_answers` | W06 | 4.NBT.A.3, 4.NBT.B.4 | 4 (4.NBT.A.3, 4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Inverse operations (addition and subtraction) | `G4_Inverse_operations_add_sub` | W06 | 4.NBT.B.4 | 5 (4.NBT.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
 | Multi-step addition and subtraction problems | `G4_Multi_step_addition_and_subtraction_problems` | W06 | 4.NBT.B.4, 4.OA.A.3 | 6 (4.NBT.B.4, 4.OA.A.3; You Do 3; as in the lesson, no number to change) | 6 (You Do 1) |
 | Compare calculations | `G4_Compare_calculations` | W07 | 4.NBT.B.4 | 7 (4.NBT.B.4; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
@@ -2957,7 +2957,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 2 WARN.
 | Mental strategies | `G4_Mental_strategies` | W06 | 4.NBT.B.4, 3.NBT.A.2 | 1 (4.NBT.B.4; You Do 1; numbers changed) | 1 (You Do 1) |
 | Add whole numbers with more than four digits | `G4_Add_whole_numbers_more_than_four_digits` | W06 | 4.NBT.B.4 | 2 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Subtract whole numbers with more than four digits | `G4_Subtract_whole_numbers_more_than_four_digits` | W06 | 4.NBT.B.4 | 3 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Round to check answers | `G4_Round_to_check_answers` | W07 | 4.NBT.A.3, 4.NBT.B.4 | 4 (4.NBT.A.3, 4.NBT.B.4; You Do 5; numbers changed) | 4 (You Do 5) |
+| Round to check answers | `G4_Round_to_check_answers` | W07 | 4.NBT.A.3, 4.NBT.B.4 | 4 (4.NBT.A.3, 4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Inverse operations (addition and subtraction) | `G4_Inverse_operations_add_sub` | W07 | 4.NBT.B.4 | 5 (4.NBT.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
 | Multi-step addition and subtraction problems | `G4_Multi_step_addition_and_subtraction_problems` | W07 | 4.NBT.B.4, 4.OA.A.3 | 6 (4.NBT.B.4, 4.OA.A.3; You Do 3; as in the lesson, no number to change) | 6 (You Do 1) |
 | Compare calculations | `G4_Compare_calculations` | W07 | 4.NBT.B.4 | 7 (4.NBT.B.4; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
@@ -2966,7 +2966,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 2 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add whole numbers with more than four digits | `G4_Add_whole_numbers_more_than_four_digits` | W04 | 4.NBT.B.4 | 1 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change); 2 (4.NBT.B.4; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 4) |
+| Add whole numbers with more than four digits | `G4_Add_whole_numbers_more_than_four_digits` | W05 | 4.NBT.B.4 | 1 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change); 2 (4.NBT.B.4; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 4) |
 | Subtract whole numbers with more than four digits | `G4_Subtract_whole_numbers_more_than_four_digits` | W05 | 4.NBT.B.4 | 3 (4.NBT.B.4; Exit ticket 1; as in the lesson, no number to change); 4 (4.NBT.B.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
 | Multi-step addition and subtraction problems | `G4_Multi_step_addition_and_subtraction_problems` | W05 | 4.NBT.B.4, 4.OA.A.3 | 5 (4.NBT.B.4, 4.OA.A.3; You Do 3; as in the lesson, no number to change); 6 (4.NBT.B.4, 4.OA.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 8); 6 (Exit ticket 2) |
 

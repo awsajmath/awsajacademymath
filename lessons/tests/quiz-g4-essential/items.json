@@ -848,60 +848,59 @@
      "week": 4,
      "unit_week": 4,
      "block": "Number & Operations in Base Ten",
-     "subtitle": "Addition and subtraction",
+     "subtitle": "Multiplication and division · Counting and place value",
      "paper": "quiz-g4-essential/w04.pdf",
      "key": "quiz-g4-essential/w04-key.pdf",
      "html": "quiz-g4-essential/w04.html",
      "key_html": "quiz-g4-essential/w04-key.html",
      "pages": 1,
-     "minutes": 4,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-add-whole-numbers-with-more-than-four-digits",
-       "id": "G4_Add_whole_numbers_more_than_four_digits",
-       "title": "Add whole numbers with more than four digits"
+       "slug": "g4-multiply-by-10-100-and-1000",
+       "id": "G4_Multiply_by_10_100_and_1000",
+       "title": "Multiply by 10, 100 and 1,000"
+      },
+      {
+       "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+       "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+       "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g4-essential W04",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W04",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-essential W04",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W04 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-essential W04 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -910,44 +909,47 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NBT.B.4"
+        "4.NBT.A.1"
        ],
-       "prompt": "Add. Is there an exchange?",
-       "form_prompt": "Add. Is there an exchange?",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 8 × 10 = (a) ___ 8 × 100 = (b) ___ 8 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "57,785",
+       "answer": "80; 800; 8,000",
        "accept": [
-        "57,785",
-        "57785"
+        "80; 800; 8,000",
+        "80; 800; 8000",
+        "80, 800, 8,000"
        ],
-       "paper_answer": "57,785",
-       "answer_full": "57,785",
+       "paper_answer": "80, 800 and 8,000",
+       "answer_full": "80, 800 and 8,000",
        "points": 1,
-       "help": "Add. Is there an exchange?",
-       "read_aloud": "Add. Is there an exchange?",
+       "help": "Complete. What is 8 times 10? What is 8 times 100?",
+       "read_aloud": "Complete. What is 8 times 10? What is 8 times 100?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "8 × 10 = ___ 8 × 100 = ___ 8 × 1,000 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w04.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Add_whole_numbers_more_than_four_digits",
-        "title": "Add whole numbers with more than four digits",
-        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
-        "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+        "id": "G4_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
+        "slug": "g4-multiply-by-10-100-and-1000",
         "week": "W04",
         "problem": "You Do 2",
-        "helper": "colpic"
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "8",
+        "70": "80",
+        "700": "800",
+        "7000": "8000"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -956,6 +958,53 @@
       {
        "id": "quiz-g4-essential-w04-2",
        "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 5,400 ÷ 90.",
+       "form_prompt": "Find 5,400 ÷ 90. 54 ÷ 9 = (a) ___ 540 tens ÷ 9 tens = (b) ___ 5,400 ÷ 90 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 60; 60",
+       "accept": [
+        "6; 60; 60",
+        "6, 60, 60"
+       ],
+       "paper_answer": "60",
+       "answer_full": "6; 60; 60",
+       "points": 1,
+       "help": "Find 5,400 ÷ 90. What is 54 divided by 9? What is 5,400 divided by 90?",
+       "read_aloud": "Find 5,400 ÷ 90. What is 54 divided by 9? What is 5,400 divided by 90?",
+       "model_boxes": false,
+       "answer_line": "54 ÷ 9 = ___ 540 tens ÷ 9 tens = ___ 5,400 ÷ 90 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+        "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+        "week": "W04",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w04-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 2,
@@ -987,7 +1036,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-essential/w04.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G4_Numbers_to_1000000",
@@ -1007,8 +1056,8 @@
        }
       },
       {
-       "id": "quiz-g4-essential-w04-3",
-       "n": 3,
+       "id": "quiz-g4-essential-w04-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -1060,7 +1109,7 @@
        }
       }
      ],
-     "topic": "Add large numbers"
+     "topic": "Multiply by 10, 100 and 1,000; multiples of 10"
     },
     "w05": {
      "name": "Week 5 quiz",
@@ -1072,12 +1121,17 @@
      "key": "quiz-g4-essential/w05-key.pdf",
      "html": "quiz-g4-essential/w05.html",
      "key_html": "quiz-g4-essential/w05-key.html",
-     "pages": 1,
-     "minutes": 6,
+     "pages": 2,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+       "id": "G4_Add_whole_numbers_more_than_four_digits",
+       "title": "Add whole numbers with more than four digits"
+      },
       {
        "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
@@ -1091,25 +1145,25 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g4-essential W05",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W05",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-essential W05 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W05 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1131,13 +1185,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g4-essential W05 4",
+        "where": "quiz-g4-essential W05 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W05 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1148,27 +1208,21 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Subtract. Is there an exchange?",
-       "form_prompt": "Subtract. 46,832 − 19,024 = (a) ___ Is there an exchange, Yes or No? (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Add. Use the columns.",
+       "form_prompt": "Add. Use the columns.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "27,808; Yes",
+       "answer": "36,813",
        "accept": [
-        "27,808; Yes",
-        "27,808; yes",
-        "27808; Yes",
-        "27808; yes",
-        "27,808, Yes",
-        "27,808, yes",
-        "27808, Yes",
-        "27808, yes"
+        "36,813",
+        "36813"
        ],
-       "paper_answer": "27,808. Yes, there is an exchange (in the ones and in the thousands).",
-       "answer_full": "27,808. Yes, there is an exchange (in the ones and in the thousands).",
+       "paper_answer": "36,813",
+       "answer_full": "36,813",
        "points": 1,
-       "help": "Subtract. Is there an exchange?",
-       "read_aloud": "Subtract. Is there an exchange?",
+       "help": "Add. Use the columns.",
+       "read_aloud": "Add. Use the columns.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1179,16 +1233,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
-        "title": "Subtract whole numbers with more than four digits",
-        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
-        "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+        "id": "G4_Add_whole_numbers_more_than_four_digits",
+        "title": "Add whole numbers with more than four digits",
+        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
+        "slug": "g4-add-whole-numbers-with-more-than-four-digits",
         "week": "W05",
-        "problem": "You Do 2",
-        "helper": "S"
+        "problem": "Exit ticket 1",
+        "helper": "colpic"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1198,6 +1252,55 @@
       {
        "id": "quiz-g4-essential-w05-2",
        "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34,148",
+       "accept": [
+        "34,148",
+        "34148"
+       ],
+       "paper_answer": "34,148",
+       "answer_full": "34,148",
+       "points": 1,
+       "help": "Subtract. Use the columns.",
+       "read_aloud": "Subtract. Use the columns.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w05.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "S"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w05-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1226,7 +1329,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-essential/w05.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
@@ -1246,61 +1349,64 @@
        }
       },
       {
-       "id": "quiz-g4-essential-w05-3",
-       "n": 3,
+       "id": "quiz-g4-essential-w05-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 4,
         "gap": 1,
-        "lesson": "G4_Add_whole_numbers_more_than_four_digits"
+        "lesson": "G4_Multiply_by_10_100_and_1000"
        },
        "ccss": [
-        "4.NBT.B.4"
+        "4.NBT.A.1"
        ],
-       "prompt": "Add. Is there an exchange?",
-       "form_prompt": "Add. Is there an exchange?",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 57 × 10 = (a) ___ 57 × 100 = (b) ___ 57 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "57,785",
+       "answer": "570; 5,700; 57,000",
        "accept": [
-        "57,785",
-        "57785"
+        "570; 5,700; 57,000",
+        "570; 5700; 57000",
+        "570, 5,700, 57,000"
        ],
-       "paper_answer": "57,785",
-       "answer_full": "57,785",
+       "paper_answer": "570, 5,700 and 57,000",
+       "answer_full": "570, 5,700 and 57,000",
        "points": 1,
-       "help": "Add. Is there an exchange?",
-       "read_aloud": "Add. Is there an exchange?",
+       "help": "Complete. What is 57 times 10? What is 57 times 100?",
+       "read_aloud": "Complete. What is 57 times 10? What is 57 times 100?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "57 × 10 = ___ 57 × 100 = ___ 57 × 1,000 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w05.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Add_whole_numbers_more_than_four_digits",
-        "title": "Add whole numbers with more than four digits",
-        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
-        "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+        "id": "G4_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
+        "slug": "g4-multiply-by-10-100-and-1000",
         "week": "W04",
-        "problem": "You Do 2",
-        "helper": "colpic"
+        "problem": "You Do 4",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "47": "57",
+        "470": "570",
+        "4700": "5700",
+        "47000": "57000"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-g4-essential-w05-4",
-       "n": 4,
+       "id": "quiz-g4-essential-w05-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -1349,33 +1455,28 @@
        }
       }
      ],
-     "topic": "Subtract large numbers; multi-step problems"
+     "topic": "Add and subtract large numbers; multi-step problems"
     },
     "w06": {
      "name": "Week 6 quiz",
      "week": 6,
      "unit_week": 6,
      "block": "Number & Operations in Base Ten",
-     "subtitle": "Multiplication and division · Counting and place value",
+     "subtitle": "Multiplication and division",
      "paper": "quiz-g4-essential/w06.pdf",
      "key": "quiz-g4-essential/w06-key.pdf",
      "html": "quiz-g4-essential/w06.html",
      "key_html": "quiz-g4-essential/w06-key.html",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 1,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-multiply-by-10-100-and-1000",
-       "id": "G4_Multiply_by_10_100_and_1000",
-       "title": "Multiply by 10, 100 and 1,000"
-      },
-      {
-       "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
-       "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
-       "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)"
+       "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+       "id": "G3_Multiply_2digit_by_1digit",
+       "title": "Multiply a 2-digit number by a 1-digit number"
       }
      ],
      "gate": {
@@ -1385,18 +1486,24 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W06",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W06",
         "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-essential W06",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g4-essential W06 2",
+        "where": "quiz-g4-essential W06 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -1405,16 +1512,10 @@
         "where": "quiz-g4-essential W06 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W06 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1423,26 +1524,82 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 3 × 27. Complete the column method.",
+       "form_prompt": "Find 3 × 27. Complete the column method. 3 × 27 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "81",
+       "accept": [
+        "81"
+       ],
+       "paper_answer": "21, 60, 81",
+       "answer_full": "21, 60, 81",
+       "points": 1,
+       "help": "Find 3 × 27. Complete the column method.",
+       "read_aloud": "Find 3 × 27. Complete the column method.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w06.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Multiply_2digit_by_1digit",
+        "title": "Multiply a 2-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "EXP"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w06-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 2,
+        "lesson": "G4_Multiply_by_10_100_and_1000"
+       },
+       "ccss": [
         "4.NBT.A.1"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 8 × 10 = (a) ___ 8 × 100 = (b) ___ 8 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "80; 800; 8,000",
-       "accept": [
-        "80; 800; 8,000",
-        "80; 800; 8000",
-        "80, 800, 8,000"
+       "prompt": "Circle all that equal 7,500.",
+       "form_prompt": "Circle all that equal 7,500.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "75 × 100",
+        "750 × 10",
+        "75 × 10",
+        "75 × 1,000"
        ],
-       "paper_answer": "80, 800 and 8,000",
-       "answer_full": "80, 800 and 8,000",
+       "answer": "75 × 100; 750 × 10",
+       "accept": [
+        "75 × 100",
+        "750 × 10"
+       ],
+       "paper_answer": "75 × 100 and 750 × 10",
+       "answer_full": "75 × 100 and 750 × 10",
        "points": 1,
-       "help": "Complete. What is 8 times 10? What is 8 times 100?",
-       "read_aloud": "Complete. What is 8 times 10? What is 8 times 100?",
+       "help": "Circle all that equal 7,500. Is it 75 × 100, 750 × 10, 75 × 10 or 75 × 1,000?",
+       "read_aloud": "Circle all that equal 7,500. Is it 75 × 100, 750 × 10, 75 × 10 or 75 × 1,000?",
        "model_boxes": false,
-       "answer_line": "8 × 10 = ___ 8 × 100 = ___ 8 × 1,000 = ___",
+       "answer_line": "75 × 100 750 × 10 75 × 10 75 × 1,000",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1452,126 +1609,26 @@
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g4-multiply-by-10-100-and-1000/",
         "slug": "g4-multiply-by-10-100-and-1000",
-        "week": "W06",
-        "problem": "You Do 2",
+        "week": "W04",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "7": "8",
-        "70": "80",
-        "700": "800",
-        "7000": "8000"
+        "65": "75",
+        "650": "750",
+        "6500": "7500"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-essential-w06-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.A.1",
-        "4.NBT.B.5"
-       ],
-       "prompt": "Find 80 ÷ 4.",
-       "form_prompt": "Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 2; 20",
-       "accept": [
-        "2; 2; 20",
-        "2, 2, 20"
-       ],
-       "paper_answer": "20",
-       "answer_full": "2; 2 tens; 20",
-       "points": 1,
-       "help": "Find 80 ÷ 4. What is 8 divided by 4? What is 80 divided by 4?",
-       "read_aloud": "Find 80 ÷ 4. What is 8 divided by 4? What is 80 divided by 4?",
-       "model_boxes": false,
-       "answer_line": "8 ÷ 4 = ___ 8 tens ÷ 4 = ___ tens 80 ÷ 4 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
-        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
-        "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
-        "week": "W06",
-        "problem": "You Do 4",
-        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
+       "multi": true
       },
       {
        "id": "quiz-g4-essential-w06-3",
        "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 4,
-        "gap": 2,
-        "lesson": "G4_Add_whole_numbers_more_than_four_digits"
-       },
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "prompt": "Add. Is there an exchange?",
-       "form_prompt": "Add. Is there an exchange?",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "57,785",
-       "accept": [
-        "57,785",
-        "57785"
-       ],
-       "paper_answer": "57,785",
-       "answer_full": "57,785",
-       "points": 1,
-       "help": "Add. Is there an exchange?",
-       "read_aloud": "Add. Is there an exchange?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w06.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G4_Add_whole_numbers_more_than_four_digits",
-        "title": "Add whole numbers with more than four digits",
-        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
-        "slug": "g4-add-whole-numbers-with-more-than-four-digits",
-        "week": "W04",
-        "problem": "You Do 2",
-        "helper": "colpic"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-essential-w06-4",
-       "n": 4,
        "section": "review",
        "review_of": {
         "week": 2,
@@ -1620,7 +1677,7 @@
        }
       }
      ],
-     "topic": "Multiply by 10, 100 and 1,000; multiples of 10"
+     "topic": "Multiply 2-digit by 1-digit numbers"
     },
     "w07": {
      "name": "Week 7 quiz",
@@ -1632,17 +1689,12 @@
      "key": "quiz-g4-essential/w07-key.pdf",
      "html": "quiz-g4-essential/w07.html",
      "key_html": "quiz-g4-essential/w07-key.html",
-     "pages": 2,
-     "minutes": 8,
+     "pages": 1,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
-      {
-       "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
-       "id": "G3_Multiply_2digit_by_1digit",
-       "title": "Multiply a 2-digit number by a 1-digit number"
-      },
       {
        "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
        "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
@@ -1656,13 +1708,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g4-essential W07",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W07",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -1678,78 +1736,30 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g4-essential W07 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W07 3",
+        "where": "quiz-g4-essential W07 2",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g4-essential W07 5",
+        "where": "quiz-g4-essential W07 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W07 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g4-essential-w07-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.B.5"
-       ],
-       "prompt": "Find 3 × 27. Complete the column method.",
-       "form_prompt": "Find 3 × 27. Complete the column method. 3 × 27 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "81",
-       "accept": [
-        "81"
-       ],
-       "paper_answer": "21, 60, 81",
-       "answer_full": "21, 60, 81",
-       "points": 1,
-       "help": "Find 3 × 27. Complete the column method.",
-       "read_aloud": "Find 3 × 27. Complete the column method.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w07.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G3_Multiply_2digit_by_1digit",
-        "title": "Multiply a 2-digit number by a 1-digit number",
-        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
-        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
-        "week": "W07",
-        "problem": "You Do 2",
-        "helper": "EXP"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-essential-w07-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1776,7 +1786,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-essential/w07.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
@@ -1796,8 +1806,8 @@
        }
       },
       {
-       "id": "quiz-g4-essential-w07-3",
-       "n": 3,
+       "id": "quiz-g4-essential-w07-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1825,7 +1835,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-essential/w07.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
@@ -1845,64 +1855,60 @@
        }
       },
       {
-       "id": "quiz-g4-essential-w07-4",
-       "n": 4,
+       "id": "quiz-g4-essential-w07-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 6,
         "gap": 1,
-        "lesson": "G4_Multiply_by_10_100_and_1000"
+        "lesson": "G3_Multiply_2digit_by_1digit"
        },
        "ccss": [
-        "4.NBT.A.1"
+        "4.NBT.B.5"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 57 × 10 = (a) ___ 57 × 100 = (b) ___ 57 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Find 45 × 9 in columns.",
+       "form_prompt": "Find 45 × 9 in columns.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "570; 5,700; 57,000",
+       "answer": "405",
        "accept": [
-        "570; 5,700; 57,000",
-        "570; 5700; 57000",
-        "570, 5,700, 57,000"
+        "405"
        ],
-       "paper_answer": "570, 5,700 and 57,000",
-       "answer_full": "570, 5,700 and 57,000",
+       "paper_answer": "405",
+       "answer_full": "405 (45 ones = 4 tens 5 ones; 36 + 4 = 40 tens)",
        "points": 1,
-       "help": "Complete. What is 57 times 10? What is 57 times 100?",
-       "read_aloud": "Complete. What is 57 times 10? What is 57 times 100?",
+       "help": "Find 45 × 9 in columns.",
+       "read_aloud": "Find 45 × 9 in columns.",
        "model_boxes": false,
-       "answer_line": "57 × 10 = ___ 57 × 100 = ___ 57 × 1,000 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w07.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G4_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "slug": "g4-multiply-by-10-100-and-1000",
+        "id": "G3_Multiply_2digit_by_1digit",
+        "title": "Multiply a 2-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
         "week": "W06",
-        "problem": "You Do 4",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "SHORT"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "47": "57",
-        "470": "570",
-        "4700": "5700",
-        "47000": "57000"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-g4-essential-w07-5",
-       "n": 5,
+       "id": "quiz-g4-essential-w07-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 3,
@@ -1952,7 +1958,7 @@
        }
       }
      ],
-     "topic": "Multiply by a 1-digit number"
+     "topic": "Multiply 3-digit and 4-digit by 1-digit numbers"
     },
     "w08": {
      "name": "Week 8 quiz",
@@ -2011,7 +2017,7 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g4-essential W08 4",
+        "where": "quiz-g4-essential W08 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -2121,33 +2127,78 @@
        "review_of": {
         "week": 6,
         "gap": 2,
+        "lesson": "G3_Multiply_2digit_by_1digit"
+       },
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "204",
+       "accept": [
+        "204"
+       ],
+       "paper_answer": "204",
+       "answer_full": "204 (24 + 180)",
+       "points": 1,
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
+       "model_boxes": false,
+       "answer_line": "34 × 6 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Multiply_2digit_by_1digit",
+        "title": "Multiply a 2-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w08-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 4,
         "lesson": "G4_Multiply_by_10_100_and_1000"
        },
        "ccss": [
         "4.NBT.A.1"
        ],
-       "prompt": "Circle all that equal 7,500.",
-       "form_prompt": "Circle all that equal 7,500.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "75 × 100",
-        "750 × 10",
-        "75 × 10",
-        "75 × 1,000"
-       ],
-       "answer": "75 × 100; 750 × 10",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 5 × 10 = (a) ___ 5 × 100 = (b) ___ 5 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 500; 5,000",
        "accept": [
-        "75 × 100",
-        "750 × 10"
+        "50; 500; 5,000",
+        "50; 500; 5000",
+        "50, 500, 5,000"
        ],
-       "paper_answer": "75 × 100 and 750 × 10",
-       "answer_full": "75 × 100 and 750 × 10",
+       "paper_answer": "50, 500 and 5,000",
+       "answer_full": "50, 500 and 5,000",
        "points": 1,
-       "help": "Circle all that equal 7,500. Is it 75 × 100, 750 × 10, 75 × 10 or 75 × 1,000?",
-       "read_aloud": "Circle all that equal 7,500. Is it 75 × 100, 750 × 10, 75 × 10 or 75 × 1,000?",
+       "help": "Complete. What is 5 times 10? What is 5 times 100?",
+       "read_aloud": "Complete. What is 5 times 10? What is 5 times 100?",
        "model_boxes": false,
-       "answer_line": "75 × 100 750 × 10 75 × 10 75 × 1,000",
+       "answer_line": "5 × 10 = ___ 5 × 100 = ___ 5 × 1,000 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -2157,71 +2208,18 @@
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g4-multiply-by-10-100-and-1000/",
         "slug": "g4-multiply-by-10-100-and-1000",
-        "week": "W06",
-        "problem": "You Do 6",
+        "week": "W04",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "65": "75",
-        "650": "750",
-        "6500": "7500"
+        "7": "5",
+        "70": "50",
+        "700": "500",
+        "7000": "5000"
        },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
-      },
-      {
-       "id": "quiz-g4-essential-w08-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 4,
-        "gap": 4,
-        "lesson": "G4_Add_whole_numbers_more_than_four_digits"
-       },
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "prompt": "Add. Is there an exchange?",
-       "form_prompt": "Add. Is there an exchange?",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "57,785",
-       "accept": [
-        "57,785",
-        "57785"
-       ],
-       "paper_answer": "57,785",
-       "answer_full": "57,785",
-       "points": 1,
-       "help": "Add. Is there an exchange?",
-       "read_aloud": "Add. Is there an exchange?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w08.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G4_Add_whole_numbers_more_than_four_digits",
-        "title": "Add whole numbers with more than four digits",
-        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
-        "slug": "g4-add-whole-numbers-with-more-than-four-digits",
-        "week": "W04",
-        "problem": "You Do 2",
-        "helper": "colpic"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2527,29 +2525,28 @@
        "review_of": {
         "week": 5,
         "gap": 4,
-        "lesson": "G4_Multi_step_addition_and_subtraction_problems"
+        "lesson": "G4_Subtract_whole_numbers_more_than_four_digits"
        },
        "ccss": [
-        "4.NBT.B.4",
-        "4.OA.A.3"
+        "4.NBT.B.4"
        ],
-       "prompt": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.",
-       "form_prompt": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "82; 41",
+       "answer": "35,211",
        "accept": [
-        "82; 41",
-        "82, 41"
+        "35,211",
+        "35211"
        ],
-       "paper_answer": "41 pages left",
-       "answer_full": "82 pages read. 41 pages left.",
+       "paper_answer": "35,211",
+       "answer_full": "35,211",
        "points": 1,
-       "help": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.",
-       "read_aloud": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.",
+       "help": "Subtract. Use the columns.",
+       "read_aloud": "Subtract. Use the columns.",
        "model_boxes": false,
-       "answer_line": "Pages read = ___ Pages left = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2558,13 +2555,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G4_Multi_step_addition_and_subtraction_problems",
-        "title": "Multi-step addition and subtraction problems",
-        "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
-        "slug": "g4-multi-step-addition-and-subtraction-problems",
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
         "week": "W05",
         "problem": "You Do 1",
-        "helper": "bars"
+        "helper": "S"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -2601,7 +2598,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -2632,10 +2629,16 @@
         "where": "quiz-g4-essential W10 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W10 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2748,50 +2751,43 @@
        "review_of": {
         "week": 6,
         "gap": 4,
-        "lesson": "G4_Multiply_by_10_100_and_1000"
+        "lesson": "G3_Multiply_2digit_by_1digit"
        },
        "ccss": [
-        "4.NBT.A.1"
+        "4.NBT.B.5"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 5 × 10 = (a) ___ 5 × 100 = (b) ___ 5 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50; 500; 5,000",
+       "answer": "260",
        "accept": [
-        "50; 500; 5,000",
-        "50; 500; 5000",
-        "50, 500, 5,000"
+        "260"
        ],
-       "paper_answer": "50, 500 and 5,000",
-       "answer_full": "50, 500 and 5,000",
+       "paper_answer": "260",
+       "answer_full": "260",
        "points": 1,
-       "help": "Complete. What is 5 times 10? What is 5 times 100?",
-       "read_aloud": "Complete. What is 5 times 10? What is 5 times 100?",
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
        "model_boxes": false,
-       "answer_line": "5 × 10 = ___ 5 × 100 = ___ 5 × 1,000 = ___",
+       "answer_line": "52 × 5 =",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "slug": "g4-multiply-by-10-100-and-1000",
+        "id": "G3_Multiply_2digit_by_1digit",
+        "title": "Multiply a 2-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
         "week": "W06",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": ""
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "7": "5",
-        "70": "50",
-        "700": "500",
-        "7000": "5000"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2829,7 +2825,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -2866,10 +2862,16 @@
         "where": "quiz-g4-essential W11 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W11 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2880,22 +2882,35 @@
        "ccss": [
         "4.NF.A.1"
        ],
-       "prompt": "Use the bars. Complete.",
-       "form_prompt": "Use the bars. Complete. 1/4 = ___ /16",
-       "form": "as on paper",
+       "prompt": "Complete. Show the × arrows.",
+       "form_prompt": "Complete. Show the × arrows. Top arrow: × (a) ___ Bottom arrow: × (b) ___ 1/4 = (c) ___ /12 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "3; 3; 3",
        "accept": [
-        "4",
-        "4/16",
-        "1/4 = 4/16"
+        "3; 3; 3",
+        "3, 3, 3",
+        "3; 3; 3/12",
+        "3, 3, 3/12",
+        "3; × 3; 3",
+        "3, × 3, 3",
+        "3; × 3; 3/12",
+        "3, × 3, 3/12",
+        "× 3; 3; 3",
+        "× 3, 3, 3",
+        "× 3; 3; 3/12",
+        "× 3, 3, 3/12",
+        "× 3; × 3; 3",
+        "× 3, × 3, 3",
+        "× 3; × 3; 3/12",
+        "× 3, × 3, 3/12"
        ],
-       "paper_answer": "1/4 = 4/16",
-       "answer_full": "1/4 = 4/16",
+       "paper_answer": "× 3: 1/4 = 3/12",
+       "answer_full": "× 3: 1/4 = 3/12",
        "points": 1,
-       "help": "Use the bars. Complete.",
-       "read_aloud": "Use the bars. Complete.",
+       "help": "Complete. Show the × arrows.",
+       "read_aloud": "Complete. Show the × arrows.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2911,8 +2926,8 @@
         "url": "/lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
         "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
         "week": "W11",
-        "problem": "You Do 1",
-        "helper": "col"
+        "problem": "Exit ticket 1",
+        "helper": "arrows"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3029,25 +3044,26 @@
        "review_of": {
         "week": 7,
         "gap": 4,
-        "lesson": "G3_Multiply_2digit_by_1digit"
+        "lesson": "G4_Multiply_up_to_4digit_by_1digit"
        },
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 45 × 9 in columns.",
-       "form_prompt": "Find 45 × 9 in columns.",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "405",
+       "answer": "9,378",
        "accept": [
-        "405"
+        "9,378",
+        "9378"
        ],
-       "paper_answer": "405",
-       "answer_full": "405 (45 ones = 4 tens 5 ones; 36 + 4 = 40 tens)",
+       "paper_answer": "9,378",
+       "answer_full": "9,378",
        "points": 1,
-       "help": "Find 45 × 9 in columns.",
-       "read_aloud": "Find 45 × 9 in columns.",
+       "help": "Multiply.",
+       "read_aloud": "Multiply.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3058,16 +3074,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G3_Multiply_2digit_by_1digit",
-        "title": "Multiply a 2-digit number by a 1-digit number",
-        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
-        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+        "id": "G4_Multiply_up_to_4digit_by_1digit",
+        "title": "Multiply up to a 4-digit number by a 1-digit number",
+        "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
+        "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
         "week": "W07",
-        "problem": "You Do 5",
-        "helper": "SHORT"
+        "problem": "You Do 1",
+        "helper": "shortmult"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

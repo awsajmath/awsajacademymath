@@ -6,15 +6,15 @@
   "questions": 3902,
   "week": 2703,
   "as_is": 3018,
-  "same_question": 687,
-  "new_problem": 3127,
+  "same_question": 689,
+  "new_problem": 3130,
   "gate_fail": 0,
-  "gate_warn": 4616,
+  "gate_warn": 4619,
   "layout_fail": 1,
-  "layout_warn": 1334,
+  "layout_warn": 1336,
   "review": 1199,
   "numbers": 884,
-  "same_problem": 88
+  "same_problem": 83
  },
  "quizzes": [
   {
@@ -19476,8 +19476,8 @@
    "strand": null,
    "week": 4,
    "title": "Week 4 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Add large numbers",
+   "subtitle": "Multiplication and division · Counting and place value",
+   "topic": "Multiply by 10, 100 and 1,000; multiples of 10",
    "files": {
     "paper": "lessons/tests/quiz-g4-essential/w04.pdf",
     "key": "lessons/tests/quiz-g4-essential/w04-key.pdf"
@@ -19488,19 +19488,21 @@
     "items": "lessons/tests/quiz-g4-essential/items.json"
    },
    "path": "versions.essential.forms.w04.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g4-add-whole-numbers-with-more-than-four-digits"
+    "g4-multiply-by-10-100-and-1000",
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
    ],
    "ccss": [
+    "4.NBT.A.1",
     "4.NBT.A.2",
-    "4.NBT.B.4"
+    "4.NBT.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -19512,7 +19514,7 @@
    "week": 5,
    "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Subtract large numbers; multi-step problems",
+   "topic": "Add and subtract large numbers; multi-step problems",
    "files": {
     "paper": "lessons/tests/quiz-g4-essential/w05.pdf",
     "key": "lessons/tests/quiz-g4-essential/w05-key.pdf"
@@ -19523,13 +19525,15 @@
     "items": "lessons/tests/quiz-g4-essential/items.json"
    },
    "path": "versions.essential.forms.w05.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
+    "g4-add-whole-numbers-with-more-than-four-digits",
     "g4-subtract-whole-numbers-with-more-than-four-digits",
     "g4-multi-step-addition-and-subtraction-problems"
    ],
    "ccss": [
+    "4.NBT.A.1",
     "4.NBT.A.2",
     "4.NBT.B.4",
     "4.OA.A.3"
@@ -19537,7 +19541,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -19548,8 +19552,8 @@
    "strand": null,
    "week": 6,
    "title": "Week 6 quiz",
-   "subtitle": "Multiplication and division · Counting and place value",
-   "topic": "Multiply by 10, 100 and 1,000; multiples of 10",
+   "subtitle": "Multiplication and division",
+   "topic": "Multiply 2-digit by 1-digit numbers",
    "files": {
     "paper": "lessons/tests/quiz-g4-essential/w06.pdf",
     "key": "lessons/tests/quiz-g4-essential/w06-key.pdf"
@@ -19560,16 +19564,14 @@
     "items": "lessons/tests/quiz-g4-essential/items.json"
    },
    "path": "versions.essential.forms.w06.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g4-multiply-by-10-100-and-1000",
-    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
    ],
    "ccss": [
     "4.NBT.A.1",
     "4.NBT.A.2",
-    "4.NBT.B.4",
     "4.NBT.B.5"
    ],
    "merged_weeks": [],
@@ -19587,7 +19589,7 @@
    "week": 7,
    "title": "Week 7 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Multiply by a 1-digit number",
+   "topic": "Multiply 3-digit and 4-digit by 1-digit numbers",
    "files": {
     "paper": "lessons/tests/quiz-g4-essential/w07.pdf",
     "key": "lessons/tests/quiz-g4-essential/w07-key.pdf"
@@ -19598,22 +19600,20 @@
     "items": "lessons/tests/quiz-g4-essential/items.json"
    },
    "path": "versions.essential.forms.w07.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
     "g3-multiply-a-3-digit-number-by-a-1-digit-number",
     "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
    ],
    "ccss": [
-    "4.NBT.A.1",
     "4.NBT.A.3",
     "4.NBT.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -19644,7 +19644,6 @@
    ],
    "ccss": [
     "4.NBT.A.1",
-    "4.NBT.B.4",
     "4.NBT.B.5"
    ],
    "merged_weeks": [],
@@ -19718,14 +19717,13 @@
     "g4-divide-a-4-digit-number-by-a-1-digit-number"
    ],
    "ccss": [
-    "4.NBT.A.1",
     "4.NBT.B.5",
     "4.NBT.B.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -19762,7 +19760,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
