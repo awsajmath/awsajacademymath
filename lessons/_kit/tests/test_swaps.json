@@ -7917,6 +7917,90 @@
 "how": "as in the lesson, no number to change",
 "numbers_changed": {}
 }
+},
+"g3md-int-charts-a": {
+"student": "<div data-q=\"youdo-6\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.MD.B.3</span><span class=\"num\">7</span><span class=\"prompt\">1 circle = 2 children. How many children?</span></div><div class=\"vis\"><svg data-wp=\"7\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 554 168\" width=\"554\" height=\"168\" style=\"max-height:none !important;max-width:none !important;width:436.061px;height:132.235px;margin-left:auto !important;margin-right:auto !important;min-height:24.3mm\"><rect x=\"4\" y=\"6\" width=\"546\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"170\" y1=\"6\" x2=\"170\" y2=\"86\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85.0\" y=\"58.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Swim</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"286.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"358.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"430.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"156.0\" y=\"138.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">Key:</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"126.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"138.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">= 2 children</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u sw\"><span class=\"box dstrip\" data-an=\"8\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span> children</span></p></div>",
+"key": "<div data-q=\"youdo-6\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.MD.B.3</span><span class=\"num\">7</span><span class=\"prompt\">1 circle = 2 children. How many children?</span></div><div class=\"vis\"><svg data-wp=\"7\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 554 168\" width=\"554\" height=\"168\" style=\"max-height:none !important;max-width:none !important;width:436.061px;height:132.235px;margin-left:auto !important;margin-right:auto !important;min-height:24.3mm\"><rect x=\"4\" y=\"6\" width=\"546\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"170\" y1=\"6\" x2=\"170\" y2=\"86\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85.0\" y=\"58.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Swim</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"286.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"358.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"430.0\" cy=\"46.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"156.0\" y=\"138.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">Key:</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"126.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"138.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">= 2 children</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u sw\"><span class=\"box dstrip\" data-an=\"8\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">8</span></span></span> children</span></p></div>",
+"item": {
+"id": "G3_MD_5-standard-pre-1",
+"n": 1,
+"ccss": [
+"3.MD.B.3"
+],
+"review": false,
+"ccss_label": "3.MD.B.3",
+"prompt": "1 circle = 2 children. How many children?",
+"form_prompt": "1 circle = 2 children. How many children? ___ children",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "8",
+"accept": [
+"8"
+],
+"paper_answer": "8",
+"answer_full": "8",
+"points": 1,
+"help": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "___ children",
+"scoring": "auto",
+"picture": true,
+"image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-1.png",
+"source_lesson": {
+"id": "G3_Interpret_charts",
+"title": "Interpret charts",
+"url": "/lessons/g3-interpret-charts/",
+"week": "W29",
+"problem": "Exit ticket 1",
+"helper": "picgraph"
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {}
+}
+},
+"g3md-int-charts-b": {
+"student": "<div data-q=\"youdo-0\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.MD.B.3</span><span class=\"num\">1</span><span class=\"prompt\">How many children chose apples?</span></div><div class=\"vis\"><svg data-wp=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 554 328\" width=\"554\" height=\"328\" style=\"max-height:none !important;max-width:none !important;width:310.929px;height:184.088px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:30.0mm\"><rect x=\"4\" y=\"6\" width=\"546\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"170\" y1=\"6\" x2=\"170\" y2=\"86\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85.0\" y=\"58.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Apples</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"46.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"286.0\" cy=\"46.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"358.0\" cy=\"46.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"430.0\" cy=\"46.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4\" y=\"86\" width=\"546\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"170\" y1=\"86\" x2=\"170\" y2=\"166\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85.0\" y=\"138.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Pears</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"126.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"286.0\" cy=\"126.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4\" y=\"166\" width=\"546\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"170\" y1=\"166\" x2=\"170\" y2=\"246\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85.0\" y=\"218.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Dates</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"206.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"286.0\" cy=\"206.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"358.0\" cy=\"206.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"156.0\" y=\"298.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">Key:</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"286.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"298.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">= 2 children</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u sw\"><span class=\"box dstrip\" data-an=\"8\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span> children</span></p><div class=\"gapb\" style=\"height:28.165px\"></div></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.MD.B.3</span><span class=\"num\">1</span><span class=\"prompt\">How many children chose apples?</span></div><div class=\"vis\"><svg data-wp=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 554 328\" width=\"554\" height=\"328\" style=\"max-height:none !important;max-width:none !important;width:310.929px;height:184.088px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:30.0mm\"><rect x=\"4\" y=\"6\" width=\"546\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"170\" y1=\"6\" x2=\"170\" y2=\"86\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85.0\" y=\"58.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Apples</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"46.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"286.0\" cy=\"46.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"358.0\" cy=\"46.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"430.0\" cy=\"46.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4\" y=\"86\" width=\"546\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"170\" y1=\"86\" x2=\"170\" y2=\"166\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85.0\" y=\"138.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Pears</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"126.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"286.0\" cy=\"126.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"4\" y=\"166\" width=\"546\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"170\" y1=\"166\" x2=\"170\" y2=\"246\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85.0\" y=\"218.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Dates</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"206.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"286.0\" cy=\"206.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"358.0\" cy=\"206.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"156.0\" y=\"298.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">Key:</text><circle data-cell=\"0\" cx=\"214.0\" cy=\"286.0\" r=\"30\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"298.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">= 2 children</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u sw\"><span class=\"box dstrip\" data-an=\"8\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">8</span></span></span> children</span></p><div class=\"gapb\" style=\"height:28.165px\"></div></div>",
+"item": {
+"id": "G3_MD_5-standard-post-1",
+"n": 1,
+"ccss": [
+"3.MD.B.3"
+],
+"review": false,
+"ccss_label": "3.MD.B.3",
+"prompt": "How many children chose apples?",
+"form_prompt": "How many children chose apples? ___ children",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "8",
+"accept": [
+"8"
+],
+"paper_answer": "8",
+"answer_full": "8",
+"points": 1,
+"help": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "___ children",
+"scoring": "auto",
+"picture": true,
+"image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-1.png",
+"source_lesson": {
+"id": "G3_Interpret_charts",
+"title": "Interpret charts",
+"url": "/lessons/g3-interpret-charts/",
+"week": "W29",
+"problem": "You Do 1",
+"helper": "picgraph"
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {}
+}
 }
 },
 "places": [
@@ -10270,94 +10354,6 @@
 "E"
 ],
 "old": "04-035"
-},
-{
-"dir": "quiz-k-essential",
-"form": "w12",
-"n": "1",
-"was": "a8619cda75aa",
-"q": "07-030",
-"fit": [
-0.7,
-1
-],
-"kfit": [
-0.7,
-1
-],
-"week": "W11",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "05-010"
-},
-{
-"dir": "quiz-k-essential",
-"form": "w13",
-"n": "4",
-"was": "b86d8e514d83",
-"q": "07-021",
-"fit": [
-1,
-1
-],
-"kfit": [
-1,
-1
-],
-"week": "W11",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "05-013"
-},
-{
-"dir": "quiz-k-essential",
-"form": "w14",
-"n": "3",
-"was": "a8619cda75aa",
-"q": "05-118",
-"fit": [
-2.4,
-1
-],
-"kfit": [
-2.4,
-1
-],
-"week": "W13",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "05-010"
-},
-{
-"dir": "quiz-k-essential",
-"form": "w16",
-"n": "4",
-"was": "b86d8e514d83",
-"q": "07-037",
-"fit": [
-0.8,
-1
-],
-"kfit": [
-0.7,
-1
-],
-"week": "W08",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "05-013"
 },
 {
 "dir": "quiz-k-essential",
@@ -17156,6 +17152,271 @@
 1
 ],
 "week": "W17",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "domain-g3-md",
+"form": "pre",
+"n": "16",
+"was": "84661b4790c6",
+"q": "g3md-int-charts-a",
+"fit": [
+0.6,
+1
+],
+"kfit": [
+0.6,
+1
+],
+"week": "W29",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "Polygons, taught on Standard in W31, after the test",
+"refit": true
+},
+{
+"dir": "domain-g3-md",
+"form": "post",
+"n": "16",
+"was": "84661b4790c6",
+"q": "g3md-int-charts-b",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W29",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "Polygons, taught on Standard in W31, after the test"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w07",
+"n": "2",
+"was": "0e2c07cc0236",
+"q": "05-124",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W07",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w11",
+"n": "5",
+"was": "037df0b9114f",
+"q": "04-111",
+"fit": [
+0.6,
+1
+],
+"kfit": [
+0.6,
+1
+],
+"week": "W11",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w12",
+"n": "2",
+"was": "fa77f5296835",
+"q": "07-034",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W12",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w16",
+"n": "3",
+"was": "18987721489f",
+"q": "04-086",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W16",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w18",
+"n": "3",
+"was": "0602874eaafa",
+"q": "04-084",
+"fit": [
+0.62,
+1
+],
+"kfit": [
+0.62,
+1
+],
+"week": "W18",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-g3-essential",
+"form": "w17",
+"n": "1",
+"was": "486f0c012ef6",
+"q": "NW-S6",
+"fit": [
+0.5,
+1
+],
+"kfit": [
+0.5,
+1
+],
+"week": "W17",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-g4-essential",
+"form": "w04",
+"n": "2",
+"was": "866d1e490fdf",
+"q": "24-023",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W04",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-g4-essential",
+"form": "w28",
+"n": "2",
+"was": "65ed743ca4d4",
+"q": "23-017",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W28",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w13",
+"n": "4",
+"was": "a8619cda75aa",
+"q": "07-021",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w14",
+"n": "3",
+"was": "b86d8e514d83",
+"q": "07-037",
+"fit": [
+0.8,
+1
+],
+"kfit": [
+0.8,
+1
+],
+"week": "W14",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "quiz-k-essential",
+"form": "w16",
+"n": "5",
+"was": "fa77f5296835",
+"q": "07-021",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W16",
 "pacings": [
 "E"
 ],

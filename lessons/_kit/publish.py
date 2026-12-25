@@ -17,6 +17,8 @@ lessons/_kit/build_calendar.js (Node + Playwright): --write runs it when the pac
 while home/calendar.js was made from another calendar.
 home/xp_index.json (the lessons with Extra Practice) is made from the lesson folders by lessons/_kit/build_xp_index.py:
 --write refreshes it and --check fails while it is stale.
+home/search_index.json (the search box) is made from the lessons, the calendar, the word bank and the tools by
+lessons/_kit/build_search.py, in the same way.
 Jekyll also skips every path part that starts with "_" or "." by itself: a RUNTIME folder whose name starts with "_"
 must be added to INCLUDE (e.g. "lessons/_pp" if a pilot folder ever goes live)."""
 import fnmatch, json, os, posixpath, re, shutil, struct, subprocess, sys, zlib
@@ -302,6 +304,8 @@ def write():
     print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
     import build_xp_index
     print(f'wrote {build_xp_index.OUT}' if build_xp_index.write() else f'{build_xp_index.OUT} already up to date')
+    import build_search
+    print(f'wrote {build_search.OUT}' if build_search.write() else f'{build_search.OUT} already up to date')
 
 
 def check():
@@ -345,6 +349,10 @@ def check():
     import build_xp_index
     r = build_xp_index.fresh()
     print(f"{build_xp_index.OUT}: {'up to date' if r else 'OUT OF DATE (lessons gained or lost Extra Practice): run publish.py --write (or lessons/_kit/build_xp_index.py) and commit'}")
+    ok &= r
+    import build_search
+    r = build_search.fresh()
+    print(f"{build_search.OUT}: {'up to date' if r else 'OUT OF DATE (lessons, the calendar, key words, tools or fluency skills changed): run publish.py --write (or lessons/_kit/build_search.py) and commit'}")
     ok &= r
     return ok
 

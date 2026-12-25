@@ -308,7 +308,7 @@
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
     const k = st.ask && st.k && st.k === st.data.plan.M - 1 ? st.k - 1 : st.k;   // the last step asks over the picture of the step before
-    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.fold, st.pre.hold || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own) return;
+    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.keep || [], st.pre.fold, st.pre.hold || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own) return;
     const all = own.always === 'all';   // 'all': the type draws every written step itself, so the slide's own picture (a table to fill in) steps aside as in See it
     if (!all && cardPicShown(st.box)) return;
     // own.always: the type's picture follows the written steps (counters with their counts), so it takes the place of the card's still one
@@ -411,7 +411,7 @@
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know'); box.classList.toggle('cpa-gaps', st.pre.type === 'gaps-g4-g5');   // its own pictures for the whole problem: no Part 1 / Part 2 tabs
     box.classList.remove('cpa-nopic', 'cpa-ownpic'); markQ(box, '');
-    if (!P0 && !st.pre.fold.length) { if (st.pre.hold) { keepPic(st);
+    if (!P0 && !st.pre.fold.length && !(st.short && st.pre.keep.length)) { if (st.pre.hold) { keepPic(st);
         const wn = k === M - 1 && !st.ask && st.view !== 'all' && box.querySelector('.ps-big .ps-note .ps-w'); if (wn && !wn.querySelector('.cpa-why')) wn.insertAdjacentHTML('beforeend', whyH(st)); }   // no Know it here (exit tickets): the reason comes with the answer
       fillLast(st); return; }
     keepPic(st); fillLast(st);

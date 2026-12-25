@@ -24,7 +24,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('FAIL', m); 
 
 // one browser page with the site served from the repo and a mock tracker. mock.fb: 'ok' | 'missing' (404 like today)
 async function open(b, mock, vp) {
-  const p = await b.newPage({ viewport: vp || { width: 1366, height: 768 } }); if (process.env.APLUS === '1') await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
+  const p = await b.newPage({ viewport: vp || { width: 1366, height: 768 } }); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); if (process.env.APLUS === '1') await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
   if (AP) { const c0 = p.click.bind(p); p.click = (sel, o) => c0(APMAP[sel] || sel, o); }   // A+: the same buttons in the new bar
   const rec = { posts: [], gets: [], errs: [] };
   p.on('pageerror', e => rec.errs.push('pageerror: ' + e.message));

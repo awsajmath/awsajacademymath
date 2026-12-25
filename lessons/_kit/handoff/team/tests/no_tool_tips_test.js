@@ -16,7 +16,7 @@ const tips = p => p.evaluate(() => [...document.querySelectorAll('.wy-coach, .wy
 (async () => {
   const b = await chromium.launch();
   const errs = [];
-  const open = async u => { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); p.on('pageerror', e => errs.push(u + ': ' + e.message)); await p.goto(B + '/' + u); await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && window.AwsajTK, null, { timeout: 30000 }); await p.waitForTimeout(1500); return p; };
+  const open = async u => { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); p.on('pageerror', e => errs.push(u + ': ' + e.message)); await p.goto(B + '/' + u); await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && window.AwsajTK, null, { timeout: 30000 }); await p.waitForTimeout(1500); return p; };
   const IX = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/index.json'), 'utf8')).lessons;
   const byId = {}; IX.forEach(l => { byId[l.id] = l; });
   const sample = [];

@@ -338,6 +338,7 @@
   }
   function block3Inner(f) {
     const sl = slidesHref(f[1]), ks = slidesHref(f[2]), AS = window.AwsajAssign, at = AS && AS.testOf(f[1]), as = at && AS.on(at);   // Assign: lessons/student/assign.js
+    // The guided strand assessment (lessons/tests/guided/) has no button: Tim uses the paper (25 Dec). The page is kept.
     return `<span class="ab3-blk${as ? ' ab3-4' : ''}">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
       `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}${as ? `<button type="button" class="ab3-p ab3-assign" data-assign-test="${esc(at)}" title="Assign: send it to Seesaw or Google Classroom"><small>Send</small><b>Assign</b></button>` : ''}</span>` +
       `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +

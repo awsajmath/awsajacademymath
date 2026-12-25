@@ -1978,7 +1978,8 @@ def build_test(uid, tr, form, its, by, tw, untested, fc, report, part1=None, _re
     cap, design = PAGE_CAP[g] + extra, DESIGN_PAGES[g] + extra
     rep, krep, doc, kdoc = RT.print_pair(sh, kh, cap, pdf, kpdf, fc, design)
     npdf = os.path.join(d, f'{f}-key-notes.pdf')
-    ndoc = RT.render_notes(notes_html(uid, tr, form, its, by, tw, untested, part1), npdf, fc)
+    import key_actions as KA                       # the "Recommended action" table (Tim, 25 Dec)
+    ndoc = RT.render_notes(KA.add(notes_html(uid, tr, form, its, by, tw, untested, part1), form), npdf, fc)
     RT.merge_pdfs([kpdf, npdf], os.path.join(d, f'{f}-key.pdf'))
     os.replace(os.path.join(d, f'{f}-key-answers.html'), os.path.join(d, f'{f}-key.html'))
     RT.append_notes_to_html(os.path.join(d, f'{f}-key.html'), ndoc)

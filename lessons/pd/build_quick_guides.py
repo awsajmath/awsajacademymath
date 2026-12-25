@@ -68,7 +68,7 @@ G.append(('b', 'Quick guide b - The two pathways and decision points', '🛤️'
 <tr><td><b>Grade 1</b></td><td>PK, cannot access the curriculum (start at KG)</td></tr>
 <tr><td><b>KG</b></td><td>PK, cannot access the curriculum</td></tr>
 <tr><td><b>PK4</b></td><td>Your judgment, with the grade band teacher leaders</td></tr></table>
-<p style="margin:2px 0 0;font-size:8.8pt">Secure at = the highest grade passed; Start at = the next grade. 1 or 2 grades behind means the Grade level stream, with support from the Start at grade.</p></div>
+<p style="margin:2px 0 0;font-size:8.8pt">Start at = the first of 2 missed grades in a row; Secure at = the grade before it. 1 or 2 grades behind means the Grade level stream, with support from the Start at grade.</p></div>
 <h2>5. Three ways to run the class</h2>
 <table><tr><td class="ic">🏫</td><td class="k">Whole class</td><td>Grade level: nobody recommended for Intervention.</td></tr>
 <tr><td class="ic">🔀</td><td class="k">Mixed</td><td>Groups by stream. The teacher and an instructional assistant may each take a group (Group view, quick guide e).</td></tr>
@@ -81,9 +81,9 @@ G.append(('c', 'Quick guide c - Assessments', '📝', 'Assessments: what, when, 
 <div class="cols">
 <h2>1. The strand test</h2>
 <ul><li>One for each strand (7 of the 8 strands so far: Operations and Algebra has none yet). Give it at the <b>start of each unit</b>, in both pathways; the Assessments tab says which strand test goes with which unit.</li>
-<li>Starts at PK for everyone and goes up to the student's grade. 3 questions per grade; pass a grade with 2 of 3. It stops after a grade that is not passed. About 12 minutes.</li>
+<li>Starts at PK for everyone and goes up to the student's grade. 3 questions per grade; pass a grade with 2 of 3. After a missed grade (0 or 1 right), try the next one; stop after 2 missed grades in a row. About 12 minutes.</li>
 <li><b>Form A</b> and <b>Form B</b> take turns, unit to unit, so a student does not see the same questions twice in a row.</li>
-<li>Secure at = the highest grade passed. Start at = the next grade.</li></ul>
+<li>Start at = the first of the 2 missed grades. Secure at = the grade before it.</li></ul>
 <h2>2. The lesson test</h2>
 <ul><li>A test for every unit, PK to Grade 5, on the unit's core steps, at the level taught.</li>
 <li>A version for each pacing (Standard, Priority, Essential), covering only the lessons that pacing taught.</li>
@@ -102,7 +102,7 @@ G.append(('c', 'Quick guide c - Assessments', '📝', 'Assessments: what, when, 
 <li>Each question has a read-aloud help line and its picture.</li>
 <li>Three ways, one Form: the student answers online; or the student writes on paper and you enter it; or you read aloud and enter it.</li>
 <li>No student sign-in: students type their school ID.</li></ul>
-<div class="tips"><b>Reading a result.</b> SAMPLE Student C, Grade 5: PK 3/3, KG 3/3, Grade 1 2/3, Grade 2 1/3 (stop). Secure at Grade 1, Start at Grade 2: 3 grades behind, so the test recommends the Intervention stream from Grade 2. You decide, with the grade band teacher leaders.</div>
+<div class="tips"><b>Reading a result.</b> SAMPLE Student C, Grade 5: PK 3/3, KG 3/3, Grade 1 2/3, Grade 2 1/3, Grade 3 0/3 (stop). Secure at Grade 1, Start at Grade 2: 3 grades behind, so the test recommends the Intervention stream from Grade 2. You decide, with the grade band teacher leaders.</div>
 </div>"""))
 
 G.append(('a', 'Quick guide a - Navigating a lesson on the board', '🖥️', 'Navigating a lesson on the board',

@@ -1,0 +1,28 @@
+/* The Catch-up lesson (catchup.js). Slides: "Problem 2 of 4" and the number in the blue circle, drawn over the slide's own words. */
+html.cu-on #stage section.cu-s .bar>span:first-of-type{font-size:0!important}
+html.cu-on #stage section.cu-s .bar>span:first-of-type::before{content:var(--cu);font-size:44px;white-space:nowrap}
+html.cu-on #stage section.cu-n1 .badge{font-size:0!important}
+html.cu-on #stage section.cu-n1 .badge::after{content:var(--cun);font-size:var(--cuf,26px)}
+/* the lesson parts row */
+#partbar .pb-cu{font:600 12px/1.1 Archivo,Lexend,sans-serif;color:#3B322A;white-space:nowrap}
+#partbar .pb-full{display:inline-flex;align-items:center;text-decoration:none}
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar .pb-grp.g-cu .pb-part.here{padding-bottom:0!important}
+/* Did the group pass? */
+#cuEnd{position:fixed;inset:0;z-index:2400;display:flex;padding:14px;box-sizing:border-box;background:rgba(26,22,20,.55);font-family:Archivo,Lexend,sans-serif;color:#1A1614;overflow:auto}
+#cuEnd[hidden]{display:none}
+#cuEnd .cu-in{position:relative;margin:auto;width:100%;max-width:760px;box-sizing:border-box;background:#FBF7EF;border:3px solid #1A1614;border-radius:14px;box-shadow:7px 7px 0 #1A1614;padding:22px 26px 20px}
+#cuEnd .cu-k{margin:0 100px 6px 0;font:700 14px/1.3 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#4B2F9E}
+#cuEnd h2{margin:0 0 6px;font:800 42px/1.05 Archivo,Lexend,sans-serif;letter-spacing:-.02em;color:#1A1614}
+#cuEnd .cu-rl{margin:0 0 16px;font-size:19px;line-height:1.4}
+#cuEnd .cu-x{position:absolute;top:14px;right:14px;min-height:44px;padding:0 14px;border:2px solid #1A1614;border-radius:8px;background:#fff;color:#1A1614;font:700 16px Archivo,Lexend,sans-serif;cursor:pointer}
+#cuEnd .cu-gs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}#cuEnd .cu-gs button{min-height:44px;padding:0 16px;border:2px solid #1A1614;border-radius:22px;background:#fff;color:#1A1614;font:700 16px Archivo,Lexend,sans-serif;cursor:pointer}#cuEnd .cu-gs [aria-checked=true]{background:#1A1614;color:#F6C96A}
+#cuEnd .cu-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#cuEnd .cu-m{min-height:84px;border:4px solid var(--c);border-radius:12px;background:#fff;color:var(--c);font:800 30px Archivo,Lexend,sans-serif;cursor:pointer}
+#cuEnd .y{--c:#1E6B2E}#cuEnd .n{--c:#9A3412}
+#cuEnd .cu-m[aria-pressed=true]{background:var(--c);color:#fff}#cuEnd .cu-m[aria-pressed=true]::before{content:"\2713\00a0"}
+#cuEnd .cu-big{display:block;margin:16px 0 0;padding:14px 20px;border:3px solid #1A1614;border-radius:12px;background:#F6C96A;color:#1A1614;box-shadow:5px 5px 0 #1A1614;text-decoration:none;font-weight:800;font-size:26px;line-height:1.2}#cuEnd .cu-big small{display:block;font-size:16px;font-weight:600}
+#cuEnd .cu-end{margin:16px 0 0;font-size:20px}
+#cuEnd .cu-back{display:flex;align-items:center;justify-content:center;margin:16px 0 0;min-height:52px;border:3px solid #1A1614;border-radius:10px;background:#fff;color:#1A1614;font-weight:800;font-size:18px;text-decoration:none}
+#cuEnd .cu-nt{margin:14px 0 0;font-size:15px;color:#3B322A}
+#cuEnd :is(a,button):focus-visible{outline:3px solid #1F4E8C;outline-offset:3px}
+@media (max-width:560px){#cuEnd h2{font-size:32px}#cuEnd .cu-m{font-size:24px;min-height:70px}#cuEnd .cu-in{padding:18px 16px}}
