@@ -15,17 +15,17 @@
    "say": "Do the 4 warm-up boxes on page 1.",
    "ask": "How many stars?",
    "look_for": {
-    "right": "1: 8 · 2: the circle (in the middle) · 3: 7 · 4: 60",
+    "right": "1: 8 · 2: the circle (in the middle) · 3: 3 · 4: 60",
     "mistake": "Counts a star twice."
    }
   },
   {
    "n": 3,
    "say": "Let's check the warm-up boxes.",
-   "ask": "How many in all?",
+   "ask": "What comes after 4 when we count back?",
    "look_for": {
-    "right": "1: 8 · 2: the circle (in the middle) · 3: 7 · 4: 60",
-    "mistake": "Box 3: writes 3: takes away, not adds."
+    "right": "1: 8 · 2: the circle (in the middle) · 3: 3 · 4: 60",
+    "mistake": "Box 3: writes 5: counts up, not back."
    }
   },
   {

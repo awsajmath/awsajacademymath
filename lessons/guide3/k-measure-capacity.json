@@ -1,8 +1,8 @@
 {"slug": "k-measure-capacity",
  "slides": [
   {"n": 1, "say": "Today we will count how many cups fill a container.", "ask": "What will we learn today?", "look_for": {"right": "I can count how many cups fill a container.", "mistake": "Counts cups that are not full."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 6 · 2: 3 · 3: 20 · 4: 8", "mistake": "Counts an apple twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 6 · 2: 3 · 3: 20 · 4: 8", "mistake": "Writes 10 or 110: not sure 20 comes after 19."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 6 · 2: 3 · 3: 20 · 4: 10", "mistake": "Counts an apple twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 6 · 2: 3 · 3: 20 · 4: 10", "mistake": "Writes 10 or 110: not sure 20 comes after 19."}},
   {"n": 4, "say": "Today we count how many cups fill a container.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to compare the water in 2 glasses.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Is the glass full?", "look_for": {"right": "5: Yes · 6: 5 · 7: the bucket", "mistake": "Circles No: thinks full means spilling over the top."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which holds more: the bucket or the cup?", "look_for": {"right": "5: Yes · 6: 5 · 7: the bucket", "mistake": "Circles the cup: mixes up holds more and holds less."}},

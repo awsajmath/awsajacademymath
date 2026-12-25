@@ -1,8 +1,8 @@
 {"slug": "g3-subtract-two-4-digit-numbers-one-exchange",
  "slides": [
   {"n": 1, "say": "Today we subtract two 3-digit numbers with one exchange.", "ask": "When do we exchange?", "look_for": {"right": "When the top digit is too small to subtract.", "mistake": "Takes the smaller digit from the bigger one."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 9 × 6?", "look_for": {"right": "1: 54 · 2: QR 2 and 60 dh · 3: 6 sixths · 4: 923", "mistake": "Writes 823 for 648 + 275: forgets the new hundred."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Which fraction is equal to 1?", "look_for": {"right": "1: 54 · 2: QR 2 and 60 dh · 3: 6 sixths · 4: 923", "mistake": "Picks 1 sixth: sees the 1."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 92 − 45?", "look_for": {"right": "1: 47 · 2: QR 2 and 60 dh · 3: 500 · 4: 923", "mistake": "Writes 823 for 648 + 275: forgets the new hundred."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Is 462 closer to 400 or 500?", "look_for": {"right": "1: 47 · 2: QR 2 and 60 dh · 3: 500 · 4: 923", "mistake": "Rounds 462 to 460: rounds to the nearest 10, not 100."}},
   {"n": 4, "say": "Look at our path: today we subtract two 3-digit numbers with one exchange.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add two 3-digit numbers with more than one exchange.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 57 − 28?", "look_for": {"right": "5: 29 · 6: 10 · 7: 10", "mistake": "Writes 31 for problem 5: takes 7 from 8."}},
   {"n": 6, "say": "Let's check what we know.", "ask": "How many ones make 1 ten?", "look_for": {"right": "5: 29 · 6: 10 · 7: 10", "mistake": "Writes 100 for problem 7: mixes up ones and tens."}},

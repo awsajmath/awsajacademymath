@@ -1,8 +1,8 @@
 {
  "slug": "k-compare-lengths-and-heights",
  "lines": {
+  "1d42199c6a": "Smaller: 1 less than 3 first, then 1 less than 9. Say the number before.",
   "81ee32e26b": "Smaller: count 5 balls first, then all 9. Say the last number again.",
-  "5a1e12ba59": "Prerequisite first: 1 more than 3, then 1 more than 4. Then 3 and 2.",
   "b7b9be04be": "Smaller: towers of 3 and 1 first. Ask, which is taller? Then 8 and 5.",
   "a11277007b": "Choice of 2: show only the square and the circle. Ask, which has 4 sides?",
   "f9363d9d50": "Act it out: build towers of 1 and 7 cubes. Ask, which goes high up? Then 3 and 7.",

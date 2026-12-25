@@ -1,8 +1,8 @@
 {"slug": "g2-use-am-and-pm",
  "slides": [
   {"n": 1, "say": "Today we use a.m. and p.m. to tell the time of day.", "ask": "Is the morning a.m. or p.m.?", "look_for": {"right": "The morning is a.m., before 12 noon.", "mistake": "Says p.m.: mixes up a.m. and p.m."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 5 × 3?", "look_for": {"right": "1: 15 · 2: 12 · 3: 83 · 4: 4:35", "mistake": "Writes 713 for 46 + 37: does not make a ten."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time does the clock show?", "look_for": {"right": "1: 15 · 2: 12 · 3: 83 · 4: 4:35", "mistake": "Writes 7:20 for box 4: mixes up the hands."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 68 − 23?", "look_for": {"right": "1: 45 · 2: 12 · 3: 83 · 4: 4:35", "mistake": "Writes 713 for 46 + 37: does not make a ten."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time does the clock show?", "look_for": {"right": "1: 45 · 2: 12 · 3: 83 · 4: 4:35", "mistake": "Writes 7:20 for box 4: mixes up the hands."}},
   {"n": 4, "say": "Today we use a.m. and p.m. to tell the time of day.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read and write the time on a digital clock.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many hours are in 1 day?", "look_for": {"right": "5: 3:10 · 6: 24 · 7: eat breakfast", "mistake": "Writes 12 for 6: counts one turn of the hand."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What do you do in the morning?", "look_for": {"right": "5: 3:10 · 6: 24 · 7: eat breakfast", "mistake": "Writes 2:10 for 5: reads the hour hand wrong."}},

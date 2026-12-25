@@ -1,8 +1,8 @@
 {"slug": "k-sort-into-categories-count-each-group-and-find-the-total",
  "slides": [
   {"n": 1, "say": "Today we will sort things into groups.", "ask": "What will we learn today?", "look_for": {"right": "Sort things into groups, count each group and find the total.", "mistake": "Counts an object twice."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 3 + 2?", "look_for": {"right": "1: 5 · 2: 18 · 3: 12 · 4: 16", "mistake": "1: writes 1: takes away instead of adding."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What comes after 13 when we count back?", "look_for": {"right": "1: 5 · 2: 18 · 3: 12 · 4: 16", "mistake": "3: writes 14: counts up, not back."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many birds are there?", "look_for": {"right": "1: 6 · 2: 18 · 3: 12 · 4: 16", "mistake": "Counts one of the birds twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What comes after 13 when we count back?", "look_for": {"right": "1: 6 · 2: 18 · 3: 12 · 4: 16", "mistake": "3: writes 14: counts up, not back."}},
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to sort things by one rule and say our rule.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "How many bears?", "look_for": {"right": "5: 6 · 6: the car · 7: 5", "mistake": "Counts a bear twice."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many in all?", "look_for": {"right": "5: 6 · 6: the car · 7: 5", "mistake": "C: writes 3: counts only one group of balls."}},

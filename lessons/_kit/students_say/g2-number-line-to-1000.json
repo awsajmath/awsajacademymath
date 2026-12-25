@@ -1,9 +1,9 @@
 {
  "slug": "g2-number-line-to-1000",
  "scripts": {
-  "d0f9ac47e1": "4 × 5 is / *4 equal groups* of 5. | 5, 10, 15, [20]. / 4 × 5 = [20].",
+  "d61875d141": "Count in 5s: / *5 more* each time. | 5, 10, 15, [20].",
+  "7cb22f37cd": "17 is 10 and 7. / I take away *to 10* first. / 8 is 7 and 1. | 17 − 7 = 10. / 10 − 1 = [9]. / So 17 − 8 = [9].",
   "1e079a007f": "*Double* is 2 groups / of the same number. | 7 + 7 = [14]. / Double 7 is [14].",
-  "f87bb7be55": "3 rows of 4 / is *3 equal groups* of 4. | 4, 8, [12]. / 3 × 4 = [12].",
   "d1a06ebb8e": "I add the *ones*, / then the *tens*. | 4 + 5 = [9]. / 6 + 2 = [8]. / 64 + 25 = [89].",
   "12e8d50d0b": "Each *interval* is 10. / I count in 10s. | The arrow points to [70].",
   "10a4804b81": "Each step adds / *1 hundred*. | 200, 300, [400].",

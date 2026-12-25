@@ -1,9 +1,9 @@
 {
  "slug": "k-understand-10",
  "lines": {
-  "2e1a6cb5c2": "Smaller: 2 + 1 first, then 4 + 1. Say 1 more is the next number.",
+  "1d42199c6a": "Smaller: 1 less than 3 first, then 1 less than 9. Say the number before.",
+  "27d60cc236": "Smaller: count 4 balls first, then 8. Touch and say one number for each.",
   "f7c0d89fb4": "Smaller: compare 2 and 5 first. Then 6 and 9.",
-  "f4c6eeaf3b": "Smaller: 3 take away 1 first, then 6 take away 2.",
   "91260aaeea": "Choice of 2: show only the rectangle and a triangle. Ask, which has 4 sides?",
   "03bf1808e2": "Smaller: see 3 dots first, then 5. Say it without counting.",
   "3b900b95b9": "Prerequisite first: say the top row is 5. Then count on 6, 7, 8.",

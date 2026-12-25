@@ -75,19 +75,20 @@
   "answer": "5 cm is longer than 5 mm."
  },
  "warm-2": {
-  "goal": "We find: 4 × 3 = ?",
+  "goal": "We find: 15 − 8 = ?",
   "steps": [
-   "Count in 3s, 4 times: 3, 6, 9, 12.",
-   "That is 4 jumps.",
-   "So 4 × 3 = 12."
+   "Start at 15.",
+   "Jump back 5 to 10. 8 is 5 and 3.",
+   "10 − 3 = 7.",
+   "So 15 − 8 = 7."
   ],
-  "why": "4 jumps of 3 land on 12.",
+  "why": "We jumped back to 10 first. Check: 7 + 8 = 15.",
   "say": [
-   "Count in 3s, 4 times.",
-   "3, 6, 9, 12.",
-   "4 × 3 = 12."
+   "Jump back 5 to 10.",
+   "3 more back is 7.",
+   "15 − 8 = 7."
   ],
-  "answer": "4 × 3 = 12."
+  "answer": "15 − 8 = 7."
  },
  "exit-0": {
   "goal": "We find: how long the straw is in cm and mm.",

@@ -1,8 +1,8 @@
 {"slug": "k-understand-14-15-and-16",
  "slides": [
   {"n": 1, "say": "Today we will make 14, 15 and 16.", "ask": "What will we learn today?", "look_for": {"right": "I can show 14, 15 and 16 as a ten and ones.", "mistake": "Writes 41 for 14."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 3 + 2?", "look_for": {"right": "1: 5 · 2: 40 · 3: 4 · 4: 4", "mistake": "Writes 1: takes away instead of adding."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is 7 − 3?", "look_for": {"right": "1: 5 · 2: 40 · 3: 4 · 4: 4", "mistake": "Writes 10: adds instead of taking away."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 9 · 2: 40 · 3: 6 · 4: 7", "mistake": "Counts one of the apples twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What comes before 7?", "look_for": {"right": "1: 9 · 2: 40 · 3: 6 · 4: 7", "mistake": "Writes 8: gives the number after 7."}},
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "Show 11, 12 and 13 as 1 ten and some ones.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "What number is 1 ten and 3 ones?", "look_for": {"right": "5: 13 · 6: 10 · 7: 2", "mistake": "Writes 31: writes the ones first."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many single cubes?", "look_for": {"right": "5: 13 · 6: 10 · 7: 2", "mistake": "Writes 12: counts the ten too."}},

@@ -16,19 +16,18 @@
   "answer": "The missing number is 15."
  },
  "warm-1": {
-  "goal": "We find: 5 + 5 = ?",
+  "goal": "We find: 1 more than 19.",
   "steps": [
-   "Count the red counters: 5.",
-   "Keep counting the blue: 6, 7, 8, 9, 10.",
-   "So 5 + 5 = 10."
+   "Start at 19.",
+   "Count on 1: 19, 20.",
+   "So 1 more than 19 is 20."
   ],
-  "why": "5 + 5 is a double. 5 and 5 more make 10.",
+  "why": "20 comes just after 19.",
   "say": [
-   "5 and 5 is a double.",
-   "I count them all.",
-   "5 + 5 = 10."
+   "1 more: 19 + 1.",
+   "1 more than 19 is 20."
   ],
-  "answer": "5 + 5 = 10."
+  "answer": "1 more than 19 is 20."
  },
  "warm-3": {
   "goal": "We find: the greater number, 15 or 51.",

@@ -1,7 +1,7 @@
 {
  "slug": "g2-days-and-hours",
  "scripts": {
-  "437a64f7db": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 5 × 4 = [20].",
+  "c17cb3a5a0": "Ones, then *tens*. | 5 − 1 = [4] ones. / 6 − 2 = [4] tens. / 65 − 21 = [44].",
   "2fbb040336": "The long hand / counts in *5s*. | 5, 10, 15, 20, [25]. / It is [4:25].",
   "ba0bbe6168": "*Ones with ones*, / tens with tens. / [11] ones is 1 ten, 1 one. | 3 + 8 = [11]. / 60 + 20 = [80]. / 63 + 28 = [91].",
   "1b2625ef90": "Long things / in *meters*. / Short things in centimeters. | A door is about 2 [m] tall.",

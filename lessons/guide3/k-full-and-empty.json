@@ -1,8 +1,8 @@
 {"slug": "k-full-and-empty",
  "slides": [
   {"n": 1, "say": "Today we will find which container holds more.", "ask": "What will we learn today?", "look_for": {"right": "I can say which container holds more.", "mistake": "Says full for nearly full."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 4 + 1?", "look_for": {"right": "1: 5 · 2: 4 · 3: 18 · 4: bucket", "mistake": "Writes 4 for 1: forgets to add the 1."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What do 10 and 8 make?", "look_for": {"right": "1: 5 · 2: 4 · 3: 18 · 4: bucket", "mistake": "Writes 81 for 3: writes the 8 first."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many stars are there?", "look_for": {"right": "1: 7 · 2: 4 · 3: 18 · 4: bucket", "mistake": "Counts one of the stars twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What do 10 and 8 make?", "look_for": {"right": "1: 7 · 2: 4 · 3: 18 · 4: bucket", "mistake": "Writes 81 for 3: writes the 8 first."}},
   {"n": 4, "say": "Today we say which container holds more.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure mass in cubes.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which container is the biggest?", "look_for": {"right": "5: C · 6: A · 7: B", "mistake": "Circles B for A: thinks the tall glass is biggest."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which glass is empty?", "look_for": {"right": "5: C · 6: A · 7: B", "mistake": "Circles A for C: mixes up full and empty."}},

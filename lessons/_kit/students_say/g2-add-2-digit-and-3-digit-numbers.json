@@ -1,8 +1,8 @@
 {
  "slug": "g2-add-2-digit-and-3-digit-numbers",
  "scripts": {
+  "95bcf9e53c": "Double 8 is 16. / *Subtract undoes add*. | 8 + 8 = 16, / so 16 − 8 = [8].",
   "e38bb2ce89": "Adding *tens* is like / adding ones. | 4 tens + 5 tens / = [9] tens. / 40 + 50 = [90].",
-  "e877ff1937": "*Multiply* is equal groups. / 5 groups of 4. | 5 × 4 = [20].",
   "d13d478793": "I compare the *greatest place* first. / The hundreds are the same. | 7 tens is [greater] / than 6 tens. / So 476 [>] 467.",
   "1318f5ef04": "Half means / 2 *equal parts*. | Half of 18 / is [9].",
   "ed54a427b9": "*The digit's place* / gives its value. / The 5 is in the tens. | 5 tens / is [50].",

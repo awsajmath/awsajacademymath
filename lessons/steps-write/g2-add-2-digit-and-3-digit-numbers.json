@@ -47,19 +47,20 @@
   "answer": "The 5 is worth 50."
  },
  "warm-1": {
-  "goal": "We find: 5 × 4 = ?",
+  "goal": "We find: 16 − 8 = ?",
   "steps": [
-   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
-   "That is 5 jumps.",
-   "So 5 × 4 = 20."
+   "Start at 16.",
+   "Jump back 6 to 10. 8 is 6 and 2.",
+   "10 − 2 = 8.",
+   "So 16 − 8 = 8."
   ],
-  "why": "5 jumps of 4 land on 20.",
+  "why": "We jumped back to 10 first. Check: 8 + 8 = 16.",
   "say": [
-   "Count in 4s, 5 times.",
-   "4, 8, 12, 16, 20.",
-   "5 × 4 = 20."
+   "Jump back 6 to 10.",
+   "2 more back is 8.",
+   "16 − 8 = 8."
   ],
-  "answer": "5 × 4 = 20."
+  "answer": "16 − 8 = 8."
  },
  "wedo-4": {
   "goal": "We find: how many dates the shop has now.",

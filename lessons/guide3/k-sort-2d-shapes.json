@@ -1,8 +1,8 @@
 {"slug": "k-sort-2d-shapes",
  "slides": [
   {"n": 1, "say": "Today we will sort 2D shapes into groups.", "ask": "What will we learn today?", "look_for": {"right": "I can sort 2D shapes into groups and say my rule.", "mistake": "Puts one shape in 2 groups."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 5 − 1?", "look_for": {"right": "1: 4 · 2: the bottom line · 3: 30 · 4: 47", "mistake": "Writes 6: adds 1, not takes away."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 4 · 2: the bottom line · 3: 30 · 4: 47", "mistake": "Writes 210 after 29: writes 2, then 10."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many stars are there?", "look_for": {"right": "1: 8 · 2: the bottom line · 3: 30 · 4: 47", "mistake": "Counts one of the stars twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 8 · 2: the bottom line · 3: 30 · 4: 47", "mistake": "Writes 210 after 29: writes 2, then 10."}},
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count the vertices of a 2D shape.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which one is the triangle?", "look_for": {"right": "5: the triangle (middle) · 6: 4 · 7: Yes", "mistake": "Circles the square: does not count the sides."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Is it still a square?", "look_for": {"right": "5: the triangle (middle) · 6: 4 · 7: Yes", "mistake": "Says No for C: calls the turned square a diamond."}},

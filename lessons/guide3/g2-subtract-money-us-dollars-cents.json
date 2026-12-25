@@ -1,8 +1,8 @@
 {"slug": "g2-subtract-money-us-dollars-cents",
  "slides": [
   {"n": 1, "say": "Today we subtract money in riyals and dirhams.", "ask": "What is QR 5 − QR 2?", "look_for": {"right": "QR 3", "mistake": "Says QR 7: adds, not subtracts."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 100 − 35?", "look_for": {"right": "1: 60 · 2: QR 2 and 60 dh · 3: 65 · 4: 30", "mistake": "Writes 75: takes 3 tens to get 70, then adds the 5."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 6 × 5?", "look_for": {"right": "1: 60 · 2: QR 2 and 60 dh · 3: 65 · 4: 30", "mistake": "Writing 11: adding."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 100 − 35?", "look_for": {"right": "1: 60 · 2: QR 2 and 60 dh · 3: 65 · 4: 83", "mistake": "Writes 75: takes 3 tens to get 70, then adds the 5."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 45 + 38?", "look_for": {"right": "1: 60 · 2: QR 2 and 60 dh · 3: 65 · 4: 83", "mistake": "Writes 73 for 45 + 38: forgets the new ten."}},
   {"n": 4, "say": "Look at our path: today we subtract amounts of money in riyals and dirhams.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add amounts of money in riyals and dirhams.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 100 − 40?", "look_for": {"right": "5: 60 · 6: 100 dh · 7: QR 4", "mistake": "Writes 140 for 5: adds 40, not takes it away."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many dirhams make 1 riyal?", "look_for": {"right": "5: 60 · 6: 100 dh · 7: QR 4", "mistake": "Writes 10 for 6: thinks 10 dirhams make 1 riyal."}},

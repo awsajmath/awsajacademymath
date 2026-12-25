@@ -276,19 +276,20 @@
   "answer": "The number is 305."
  },
  "warm-1": {
-  "goal": "We find: 3 × 5 = ?",
+  "goal": "We find: 8 + 7 = ?",
   "steps": [
-   "Count in 5s, 3 times: 5, 10, 15.",
-   "That is 3 jumps.",
-   "So 3 × 5 = 15."
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
   ],
-  "why": "3 jumps of 5 land on 15.",
+  "why": "We made 10 first. 10 and 5 make 15.",
   "say": [
-   "Count in 5s, 3 times.",
-   "5, 10, 15.",
-   "3 × 5 = 15."
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
   ],
-  "answer": "3 × 5 = 15."
+  "answer": "8 + 7 = 15."
  },
  "ido-0": {
   "goal": "We find: the greater number, A or B.",

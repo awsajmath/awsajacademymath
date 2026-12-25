@@ -1,10 +1,10 @@
 {
  "slug": "k-compare-mass",
  "lines": {
-  "b1217023de": "Prerequisite first: 1 more than 3, then 1 more than 4. Then 3 and 2.",
+  "30c4db8a10": "Smaller: 10, 20 and the next first. Then 10, 20, 30 and the next.",
+  "346a46f29e": "Smaller: count 4 dots first, then all 8. Say the last number again.",
   "fe274b926e": "Choice of 2: show only the triangle and a circle. Ask, which has 3 sides?",
   "5b8e571f00": "Prerequisite first: 10 and 1 is 11, 10 and 2 is 12. Then 10 and 6.",
-  "b6800338d5": "Smaller: towers of 3 and 2 first. Match them and count the extra. Then 8 and 5.",
   "1bbe8d9a15": "Smaller: count 3 cubes first, then all 6. Say the last number again.",
   "3c448a8065": "Prerequisite first: build towers of 5 and 8. Ask, which is taller? Then the numbers.",
   "1545516a66": "Act it out: hold a book in one hand and a pencil in the other. Ask, which pulls down?",

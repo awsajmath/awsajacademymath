@@ -1,10 +1,10 @@
 {
  "slug": "k-heavier-and-lighter",
  "lines": {
-  "d032b37fc7": "Smaller: 1 + 1 first, then 2 + 2.",
+  "0269d2f0de": "Pattern first: 1 more than 9 is 10. Then 1 more than 19.",
+  "c9cddc28e0": "Smaller: count back from 5 first: 5, 4, 3, 2. Then from 20.",
+  "729029ba96": "Smaller: count a tower of 3 first, then 6. Say the last number.",
   "f40456db34": "Pattern first: 18, 19, 20, then 28, 29, 30. Then 48, 49, ?",
-  "0662940148": "Smaller: 3 take away 1 first, then 6 take away 1. Say the number before.",
-  "cde692a5df": "Smaller: towers of 3 and 2 first, 1 extra. Then 7 and 4.",
   "b32581e42e": "Act it out: student pretends to lift a melon, then a paper clip. Ask, which was hard?",
   "bdbb656db6": "Smaller: 3 red and 2 blue first. Match, then ask, which has extra?",
   "c516736192": "Act it out: student pretends to lift a pencil, then a book. Ask, which was easy?",

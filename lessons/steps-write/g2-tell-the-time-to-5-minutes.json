@@ -30,32 +30,37 @@
   "answer": "The total is 85 dh."
  },
  "warm-0": {
-  "goal": "We find: 8 × 5 = ?",
+  "goal": "We find: 17 − 9 = ?",
   "steps": [
-   "Count in 5s, 8 times: 5, 10, 15, 20, 25, 30, 35, 40.",
-   "That is 8 jumps.",
-   "So 8 × 5 = 40."
+   "Start at 17.",
+   "Jump back 7 to 10. 9 is 7 and 2.",
+   "10 − 2 = 8.",
+   "So 17 − 9 = 8."
   ],
-  "why": "8 jumps of 5 land on 40.",
+  "why": "We jumped back to 10 first. Check: 8 + 9 = 17.",
   "say": [
-   "Count in 5s, 8 times.",
-   "8 × 5 = 40."
+   "Jump back 7 to 10.",
+   "2 more back is 8.",
+   "17 − 9 = 8."
   ],
-  "answer": "8 × 5 = 40."
+  "answer": "17 − 9 = 8."
  },
  "warm-3": {
-  "goal": "We find: 18 ÷ 2 = ?",
+  "goal": "We find: 60 − 24.",
   "steps": [
-   "Count up in 2s to 18: 2, 4, 6, 8, 10, 12, 14, 16, 18.",
-   "Count the jumps: 9.",
-   "So 18 ÷ 2 = 9."
+   "Write 60 over 24, ones under ones. Ones: 0 is less than 4.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 4 = 6.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 60 − 24 = 36."
   ],
-  "why": "9 × 2 = 18.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "How many 2s in 18?",
-   "18 ÷ 2 = 9."
+   "Not enough ones: exchange.",
+   "Ones: 10 − 4 = 6.",
+   "Tens: 5 − 2 = 3.",
+   "60 − 24 = 36."
   ],
-  "answer": "18 ÷ 2 = 9."
+  "answer": "60 − 24 = 36."
  },
  "pre-1": {
   "goal": "We find: 7 × 5 = ?",

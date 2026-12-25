@@ -1,8 +1,8 @@
 {"slug": "k-compare-capacity",
  "slides": [
   {"n": 1, "say": "Today we will compare capacity.", "ask": "What will we learn today?", "look_for": {"right": "I can find which container holds more.", "mistake": "Picks the taller one."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many dots are there?", "look_for": {"right": "1: 8 · 2: 7 · 3: melon · 4: 16", "mistake": "1: says 9: counts a dot twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is heavier?", "look_for": {"right": "1: 8 · 2: 7 · 3: melon · 4: 16", "mistake": "3: circles the cube: thinks the side that goes up is heavier."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many dots are there?", "look_for": {"right": "1: 8 · 2: 40 · 3: melon · 4: 16", "mistake": "1: says 9: counts a dot twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is heavier?", "look_for": {"right": "1: 8 · 2: 40 · 3: melon · 4: 16", "mistake": "3: circles the cube: thinks the side that goes up is heavier."}},
   {"n": 4, "say": "Today we find which container holds more.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count how many cups fill a container.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which glass is full?", "look_for": {"right": "5: A · 6: 3 · 7: 5", "mistake": "A: circles B: does not look at the water."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "5 or 3: which is greater?", "look_for": {"right": "5: A · 6: 3 · 7: 5", "mistake": "C: circles 3: thinks 3 is more than 5."}},

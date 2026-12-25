@@ -1,8 +1,8 @@
 {"slug": "g2-measure-in-centimetres-and-millimetres",
  "slides": [
   {"n": 1, "say": "Today we measure a length in centimeters and millimeters.", "ask": "How many mm are in 1 cm?", "look_for": {"right": "10 mm", "mistake": "Says 1 mm: thinks a cm and a mm are the same size."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 46 + 7?", "look_for": {"right": "1: 53 · 2: 42 dirhams · 3: 12 · 4: 30", "mistake": "Writes 413 for 46 + 7: writes 13 ones without making a new ten."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many minutes are in half an hour?", "look_for": {"right": "1: 53 · 2: 42 dirhams · 3: 12 · 4: 30", "mistake": "Writes 50 for box 4: halves 100, not 60 minutes."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 46 + 7?", "look_for": {"right": "1: 53 · 2: 42 dirhams · 3: 7 · 4: 30", "mistake": "Writes 413 for 46 + 7: writes 13 ones without making a new ten."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many minutes are in half an hour?", "look_for": {"right": "1: 53 · 2: 42 dirhams · 3: 7 · 4: 30", "mistake": "Writes 50 for box 4: halves 100, not 60 minutes."}},
   {"n": 4, "say": "Look at our path: today we measure a length in centimeters and millimeters.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure and draw lines in millimeters.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How long is the pencil?", "look_for": {"right": "5: 4 cm · 6: 10 mm · 7: 5 cm", "mistake": "Reading 5: the last number on the ruler."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "Which is longer, 5 cm or 5 mm?", "look_for": {"right": "5: 4 cm · 6: 10 mm · 7: 5 cm", "mistake": "Says they are the same: looks only at the 5s, not the units."}},

@@ -1,8 +1,8 @@
 {"slug": "k-sort-3-d-shapes",
  "slides": [
   {"n": 1, "say": "Today we will sort 3-D shapes into groups.", "ask": "What will we learn today?", "look_for": {"right": "I can sort 3-D shapes and say my rule.", "mistake": "Sorts by color, not by shape."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What number is missing?", "look_for": {"right": "1: 15 · 2: 10 · 3: B · 4: 51", "mistake": "Box 1: writes 11, counts in 1s, not 5s."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the cube: A, B or C?", "look_for": {"right": "1: 15 · 2: 10 · 3: B · 4: 51", "mistake": "Box 4: circles 15, looks at the 5, not the tens."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What number is missing?", "look_for": {"right": "1: 15 · 2: 20 · 3: B · 4: 51", "mistake": "Box 1: writes 11, counts in 1s, not 5s."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the cube: A, B or C?", "look_for": {"right": "1: 15 · 2: 20 · 3: B · 4: 51", "mistake": "Box 4: circles 15, looks at the 5, not the tens."}},
   {"n": 4, "say": "Today we sort 3-D shapes and say our rule.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to name 3D shapes.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which is the sphere: A or B?", "look_for": {"right": "5: B · 6: A · 7: B", "mistake": "A: circles the cylinder, mixes up the names."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which one rolls: A or B?", "look_for": {"right": "5: B · 6: A · 7: B", "mistake": "C: circles the cube, does not see it has flat faces."}},

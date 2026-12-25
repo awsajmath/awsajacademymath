@@ -1,8 +1,8 @@
 {"slug": "g2-add-up-to-four-two-digit-numbers",
  "slides": [
   {"n": 1, "say": "Today we add up to four 2-digit numbers: tens, then ones.", "ask": "What do we add first?", "look_for": {"right": "The tens, then the ones.", "mistake": "Adding the tens digits and forgetting they are tens."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 5 × 2?", "look_for": {"right": "1: 10 · 2: 60 · 3: a third · 4: m", "mistake": "Writing 7 for 5 × 2: adding."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Is a bus 12 cm or 12 m long?", "look_for": {"right": "1: 10 · 2: 60 · 3: a third · 4: m", "mistake": "Circling cm for the bus."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 8 + 5?", "look_for": {"right": "1: 13 · 2: 60 · 3: a third · 4: m", "mistake": "Writes 12 for 8 + 5: counts the 8 again."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Is a bus 12 cm or 12 m long?", "look_for": {"right": "1: 13 · 2: 60 · 3: a third · 4: m", "mistake": "Circling cm for the bus."}},
   {"n": 4, "say": "Look at our path: today we add up to four 2-digit numbers.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to choose to add or subtract and pick a quick way.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 40 + 30 + 20?", "look_for": {"right": "5: 3 · 6: 90 · 7: 2 tens 3 ones", "mistake": "Writes 9: adds 4 + 3 + 2 and forgets they are tens."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many tens and ones are there?", "look_for": {"right": "5: 3 · 6: 90 · 7: 2 tens 3 ones", "mistake": "Writing 3 tens 2 ones: swapping them."}},

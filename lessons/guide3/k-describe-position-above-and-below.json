@@ -1,8 +1,8 @@
 {"slug": "k-describe-position-above-and-below",
  "slides": [
   {"n": 1, "say": "Today we will use the words above and below.", "ask": "What will we learn today?", "look_for": {"right": "I can say if a thing is above or below another thing.", "mistake": "Mixes up above and below."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many dots are there?", "look_for": {"right": "1: 8 · 2: 10 · 3: 12 · 4: 7", "mistake": "Counts a dot twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is the number?", "look_for": {"right": "1: 8 · 2: 10 · 3: 12 · 4: 7", "mistake": "Box 3: writes 21: swaps the tens and ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many dots are there?", "look_for": {"right": "1: 8 · 2: 39 · 3: 12 · 4: 15", "mistake": "Counts a dot twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is the number?", "look_for": {"right": "1: 8 · 2: 39 · 3: 12 · 4: 15", "mistake": "Box 3: writes 21: swaps the tens and ones."}},
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to move a car forward or backward.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which balloon is higher?", "look_for": {"right": "5: the red balloon · 6: under · 7: left", "mistake": "A: circles the blue: thinks lower is higher."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Is the circle left or right?", "look_for": {"right": "5: the red balloon · 6: under · 7: left", "mistake": "C: says right: mixes up left and right."}},

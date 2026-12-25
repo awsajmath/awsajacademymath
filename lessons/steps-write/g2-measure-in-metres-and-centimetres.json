@@ -28,19 +28,20 @@
   "answer": "1 m is longer than 1 cm."
  },
  "warm-2": {
-  "goal": "We find: 3 rows of 5. 3 × 5 = ?",
+  "goal": "We find: 36 + 25 = .",
   "steps": [
-   "Count the rows: 3. There are 5 in each row.",
-   "Count in 5s, row by row: 5, 10, 15.",
-   "So 3 × 5 = 15."
+   "Write 36 over 25, ones under ones.",
+   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten: 1 one left.",
+   "Tens: 3 + 2 + the exchanged 1 = 6.",
+   "So 36 + 25 = 61."
   ],
-  "why": "3 rows of 5 make 15.",
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
   "say": [
-   "3 rows of 5.",
-   "5, 10, 15.",
-   "3 × 5 = 15."
+   "Ones under ones.",
+   "Ones: 11. Exchange 10.",
+   "36 + 25 = 61."
   ],
-  "answer": "3 × 5 = 15."
+  "answer": "36 + 25 = 61."
  },
  "warm-0": {
   "goal": "We decide: which time the clock shows.",

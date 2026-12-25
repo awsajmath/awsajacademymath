@@ -1,8 +1,8 @@
 {"slug": "k-describe-turns",
  "slides": [
   {"n": 1, "say": "Today we will name turns.", "ask": "What will we learn today?", "look_for": {"right": "Say if a turn is a quarter, half, three-quarter or full turn.", "mistake": "Says a full turn is “no turn”."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 9 · 2: the top ribbon · 3: 14 · 4: 2", "mistake": "Counts an apple twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is 1 ten and 4 ones?", "look_for": {"right": "1: 9 · 2: the top ribbon · 3: 14 · 4: 2", "mistake": "Writes 41 for 3: writes the ones first."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 9 · 2: the top ribbon · 3: 14 · 4: 15", "mistake": "Counts an apple twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is 1 ten and 4 ones?", "look_for": {"right": "1: 9 · 2: the top ribbon · 3: 14 · 4: 15", "mistake": "Writes 41 for 3: writes the ones first."}},
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find which container holds more.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which shape is cut into 2 equal parts?", "look_for": {"right": "5: A · 6: B · 7: up", "mistake": "Circles B for A: the parts are not equal."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Does the arrow point up or down?", "look_for": {"right": "5: A · 6: B · 7: up", "mistake": "Says down for C: looks at the tail, not the tip."}},

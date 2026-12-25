@@ -1,8 +1,8 @@
 {"slug": "g2-add-money-us-dollars-cents",
  "slides": [
   {"n": 1, "say": "Today we add money in riyals and dirhams.", "ask": "How many dirhams make 1 riyal?", "look_for": {"right": "100 dirhams make QR 1.", "mistake": "Saying 10 dirhams make 1 riyal."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "Which is greater, 384 or 348?", "look_for": {"right": "1: 90 · 2: > · 3: 60 dh · 4: 40", "mistake": "Writes <: compares the ones, 4 and 8, first."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How much money is 25 dh, 25 dh and 10 dh?", "look_for": {"right": "1: 90 · 2: > · 3: 60 dh · 4: 40", "mistake": "Writing 3: counting the coins."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "Which is greater, 384 or 348?", "look_for": {"right": "1: 90 · 2: > · 3: 60 dh · 4: 31", "mistake": "Writes <: compares the ones, 4 and 8, first."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How much money is 25 dh, 25 dh and 10 dh?", "look_for": {"right": "1: 90 · 2: > · 3: 60 dh · 4: 31", "mistake": "Writing 3: counting the coins."}},
   {"n": 4, "say": "Look at our path: today we add amounts of money in riyals and dirhams.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to change riyals and dirhams into dirhams, and back.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 50 dh + 30 dh?", "look_for": {"right": "5: 85 dh · 6: 80 dh · 7: QR 7", "mistake": "Writing 3 for the coins: counting them, not their value."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is QR 4 + QR 3?", "look_for": {"right": "5: 85 dh · 6: 80 dh · 7: QR 7", "mistake": "Writes QR 43: puts the 4 and the 3 side by side."}},

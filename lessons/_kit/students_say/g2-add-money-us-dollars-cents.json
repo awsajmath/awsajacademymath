@@ -1,10 +1,10 @@
 {
  "slug": "g2-add-money-us-dollars-cents",
  "scripts": {
+  "a720ca8860": "I subtract *ones from ones*, / tens from tens. | 4 − 3 = [1]. / 5 − 2 = [3]. / 54 − 23 = [31].",
   "2f1aa32863": "I add *tens* like ones. / 6 + 3 = [9]. | 6 tens + 3 tens / = [9] tens. / 60 + 30 = [90].",
   "776f55affa": "I compare the *greatest place* first. / The hundreds are the same. | 8 tens is [greater] / than 4 tens. / So 384 [>] 348.",
   "e66eba3a72": "I count the *value* / of each coin. / I start with the greatest. | 25, [50], [60]. / The total is [60] dh.",
-  "f081018892": "*Multiply* is equal groups. / 4 groups of 10. | 10, 20, 30, [40]. / 4 × 10 = [40].",
   "d19932a3e1": "I start with the *greatest* coin / and count on. | 50, [75], [85]. / The total is [85] dh.",
   "80cfd108ba": "I add *tens* like ones. / 5 + 3 = [8]. | 50 dh + 30 dh / = [80] dh.",
   "e5cbff9f96": "I *count on* from 4. / 5, 6, 7. | QR 4 + QR 3 / = QR [7].",

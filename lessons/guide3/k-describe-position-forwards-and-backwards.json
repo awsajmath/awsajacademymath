@@ -1,8 +1,8 @@
 {"slug": "k-describe-position-forwards-and-backwards",
  "slides": [
   {"n": 1, "say": "Today we will move forward and backward.", "ask": "What will we learn today?", "look_for": {"right": "I can move a car forward or backward.", "mistake": "Says forward is always to the right."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many dots are there?", "look_for": {"right": "1: 7 · 2: the top ribbon · 3: 13 · 4: 4", "mistake": "1: says 8: counts a dot twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is 1 ten and 3 ones?", "look_for": {"right": "1: 7 · 2: the top ribbon · 3: 13 · 4: 4", "mistake": "3: writes 31: puts the ones first."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many dots are there?", "look_for": {"right": "1: 7 · 2: the top ribbon · 3: 13 · 4: 60", "mistake": "1: says 8: counts a dot twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is 1 ten and 3 ones?", "look_for": {"right": "1: 7 · 2: the top ribbon · 3: 13 · 4: 60", "mistake": "3: writes 31: puts the ones first."}},
   {"n": 4, "say": "Today we move a car forward or backward.", "ask": "What did we learn last lesson?", "look_for": {"right": "Say if a shape is to the left or to the right.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Is the circle left or right?", "look_for": {"right": "5: left · 6: 6 · 7: →", "mistake": "A: circles right: mixes up left and right."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which way does the car face?", "look_for": {"right": "5: left · 6: 6 · 7: →", "mistake": "C: circles ←: looks at the back of the car."}},

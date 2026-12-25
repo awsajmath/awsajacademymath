@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes on page 1.",
    "ask": "How many stars are there?",
    "look_for": {
-    "right": "1: 7 · 2: the triangle · 3: the book · 4: 3",
+    "right": "1: 7 · 2: the triangle · 3: the book · 4: 18",
     "mistake": "Counts a star twice."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Let's check the warm-up boxes.",
    "ask": "Which is heavier: the cup or the book?",
    "look_for": {
-    "right": "1: 7 · 2: the triangle · 3: the book · 4: 3",
+    "right": "1: 7 · 2: the triangle · 3: the book · 4: 18",
     "mistake": "Circles the side that is up."
    }
   },

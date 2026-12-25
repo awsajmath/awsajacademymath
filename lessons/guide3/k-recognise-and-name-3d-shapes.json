@@ -1,8 +1,8 @@
 {"slug": "k-recognise-and-name-3d-shapes",
  "slides": [
   {"n": 1, "say": "Today we name 3D shapes like a sphere and cube.", "ask": "What will we learn today?", "look_for": {"right": "I can name 3D shapes: sphere, cube, rectangular prism, cylinder, cone and pyramid.", "mistake": "Calls a rectangular prism a cube."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 3 + 2?", "look_for": {"right": "1: 5 · 2: the star · 3: B · 4: 3", "mistake": "1: writes 1: takes away instead of adding."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which glass is full: A, B or C?", "look_for": {"right": "1: 5 · 2: the star · 3: B · 4: 3", "mistake": "3: circles A: does not see which glass is full."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 9 · 2: the star · 3: B · 4: 18", "mistake": "Counts one of the counters twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which glass is full: A, B or C?", "look_for": {"right": "1: 9 · 2: the star · 3: B · 4: 18", "mistake": "3: circles A: does not see which glass is full."}},
   {"n": 4, "say": "Look at our path: today we name 3D shapes.", "ask": "What did we learn last lesson?", "look_for": {"right": "Say if a thing is above or below another thing.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which is the circle: A, B or C?", "look_for": {"right": "5: B · 6: B (the cube) · 7: B (the sphere)", "mistake": "A: circles A, the square: mixes up circle and square."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which shape rolls: A or B?", "look_for": {"right": "5: B · 6: B (the cube) · 7: B (the sphere)", "mistake": "C: circles the cube: thinks all solid shapes roll."}},

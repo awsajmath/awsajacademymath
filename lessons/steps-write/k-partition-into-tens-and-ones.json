@@ -1,18 +1,30 @@
 {
  "warm-3": {
-  "goal": "We find: 4 + 3 = ?",
+  "goal": "We find: 1 less than 16.",
   "steps": [
-   "Count the red counters: 4.",
-   "Keep counting the blue: 5, 6, 7.",
-   "So 4 + 3 = 7."
+   "Find 16.",
+   "1 less is the number just before.",
+   "Go back 1 from 16.",
+   "So 1 less than 16 is 15. Write 15."
   ],
-  "why": "4 and 3 more make 7.",
+  "why": "When we count back, each number is 1 less.",
   "say": [
-   "4 and 3 more.",
-   "I count them all.",
-   "4 + 3 = 7."
+   "Start at 16.",
+   "Go back 1.",
+   "1 less than 16 is 15."
   ],
-  "answer": "4 + 3 = 7."
+  "answer": "1 less than 16 is 15.",
+  "pic": {
+   "fp": "1ki8hpt",
+   "see": [
+    ["Point to 16. Say it.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M74,4 h70 v62 h-70 Z", "b"]]}],
+    ["1 less is 1 jump back.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}],
+    ["Look at 16: 1 ten and 6 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["b10", 0, 1, 6]]}]],
+    ["Take 1 one away. How many now?", [{"k": "own", "h": 110, "marks": [["t", 39, 35, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 6, {"x": [0, 0, 1]}]]}]],
+    ["So write the number just before 16.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}]
+   ]
+  },
+  "fill": ["15"]
  },
  "warm-0": {
   "goal": "We find: how many apples?",
@@ -415,20 +427,29 @@
   "fill": ["34"]
  },
  "warm-2": {
-  "goal": "We decide: is it a quarter turn or a half turn.",
+  "goal": "We find: the number the arrow is on.",
   "steps": [
-   "Start at the gray arrow.",
-   "Follow the blue arrow to the red arrow.",
-   "Count the quarters it goes around: 1.",
-   "So it is a quarter turn."
+   "Start at 10.",
+   "Each jump is 1 more.",
+   "Count on: 11, 12, 13, 14, 15 ...",
+   "So the arrow is on 16. Write 16."
   ],
-  "why": "A quarter turn goes 1 fourth of the way around; a half turn goes 2 quarters.",
+  "why": "Each mark on the line is 1 more.",
   "say": [
-   "Count the quarters.",
-   "It goes around 1 quarter.",
-   "It is a quarter turn."
+   "Start at 10.",
+   "Each jump is 1 more.",
+   "The arrow is on 16."
   ],
-  "answer": "Quarter turn."
+  "answer": "The arrow is on 16.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Point to 10. This is the start.", {"k": "own", "marks": [["ring", 4, 74, 36, 30]]}],
+    ["Jump to the arrow. Each jump is 1 more.", {"k": "own", "marks": [["ring", 4, 74, 36, 30], ["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["path", "M150,46 Q169,14 188,46", "b"], ["path", "M192,46 Q211,14 230,46", "b"], ["path", "M234,46 Q253,14 272,46", "b"], ["fill", 258, 74, 32, 30, "w"], ["t", 274, 88, "?", "b", 30]]}],
+    ["So count on from 10. Write the number.", {"k": "own", "marks": [["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["path", "M150,46 Q169,14 188,46", "b"], ["path", "M192,46 Q211,14 230,46", "b"], ["path", "M234,46 Q253,14 272,46", "b"], ["fill", 258, 74, 32, 30, "w"], ["t", 274, 88, "?", "b", 30]]}]
+   ]
+  },
+  "fill": ["16"]
  },
  "warm-1": {
   "goal": "We find: the number that comes after 19.",

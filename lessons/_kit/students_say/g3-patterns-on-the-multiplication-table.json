@@ -1,9 +1,9 @@
 {
  "slug": "g3-patterns-on-the-multiplication-table",
  "scripts": {
+  "0be2c4bb92": "367 is between / 360 and 370. / 7 ones [rounds up]. | 367 rounds to [370].",
   "b9ce423e3b": "7 groups of *0* / is nothing. | 7 × 0 = [0].",
   "bb63858fb2": "3 *groups* of 6. / I count in 6s. | 6, 12, [18]. / 3 × 6 = [18].",
-  "e48ad11f03": "[1] of [4] *equal parts* / is shaded. | It is [1 fourth].",
   "28b44aa8c2": "4 *more* than 12: / I count on 4. | 13, 14, 15, [16]. / 4 more than 12 is [16].",
   "e3a14179f7": "*Even* numbers end in / 0, 2, 4, 6 or 8. | 14 ends in 4. / 14 is [even].",
   "a1bc633be4": "3 *groups* of 5. | 5, 10, [15]. / 3 × 5 = [15].",

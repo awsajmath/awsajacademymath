@@ -1,8 +1,8 @@
 {"slug": "k-measure-mass",
  "slides": [
   {"n": 1, "say": "Today we will measure mass.", "ask": "What will we learn today?", "look_for": {"right": "I can measure mass with cubes on a balance scale.", "mistake": "Reads a tilted scale as the mass."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 7 · 2: 19 · 3: melon · 4: 7", "mistake": "Counts one twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is heavier: the melon or the clip?", "look_for": {"right": "1: 7 · 2: 19 · 3: melon · 4: 7", "mistake": "Circles the clip: mixes up heavier and lighter."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 7 · 2: 19 · 3: melon · 4: 15", "mistake": "Counts one twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is heavier: the melon or the clip?", "look_for": {"right": "1: 7 · 2: 19 · 3: melon · 4: 15", "mistake": "Circles the clip: mixes up heavier and lighter."}},
   {"n": 4, "say": "Today we measure mass with cubes on a balance scale.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use a balance scale.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which is heavier: the book or the pencil?", "look_for": {"right": "5: the book · 6: Yes · 7: 6", "mistake": "Circles the pencil: thinks long means heavy."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many cubes are there?", "look_for": {"right": "5: the book · 6: Yes · 7: 6", "mistake": "Counts a cube twice."}},

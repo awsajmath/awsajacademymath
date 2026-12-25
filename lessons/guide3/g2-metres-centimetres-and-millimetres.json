@@ -1,8 +1,8 @@
 {"slug": "g2-metres-centimetres-and-millimetres",
  "slides": [
   {"n": 1, "say": "Today we choose mm, cm or m, and compare lengths.", "ask": "Which unit is the smallest: mm, cm or m?", "look_for": {"right": "mm", "mistake": "Says cm: does not know the tiny marks on a ruler are mm."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 16 − 9?", "look_for": {"right": "1: 7 · 2: 60 dirhams · 3: 17 · 4: 35", "mistake": "Writing 25: adding."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 5 × 7?", "look_for": {"right": "1: 7 · 2: 60 dirhams · 3: 17 · 4: 35", "mistake": "Writing 12: adding 5 + 7."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 16 − 9?", "look_for": {"right": "1: 7 · 2: 60 dirhams · 3: 17 · 4: 44", "mistake": "Writing 25: adding."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 65 − 21?", "look_for": {"right": "1: 7 · 2: 60 dirhams · 3: 17 · 4: 44", "mistake": "Writes 86 for 65 − 21: adds."}},
   {"n": 4, "say": "Look at our path: today we choose mm, cm or m, and compare lengths.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure a length in centimeters and millimeters.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many cm are in 1 m?", "look_for": {"right": "5: 10 mm · 6: 100 cm · 7: 1 m", "mistake": "Writes 10 for 6: mixes up 1 m = 100 cm with 1 cm = 10 mm."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "Which is longer, 1 m or 1 mm?", "look_for": {"right": "5: 10 mm · 6: 100 cm · 7: 1 m", "mistake": "Circles 1 mm: sees the same number 1 and guesses."}},

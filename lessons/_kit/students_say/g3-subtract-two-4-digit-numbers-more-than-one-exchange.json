@@ -1,10 +1,10 @@
 {
  "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
  "scripts": {
-  "cc879b0756": "× 4 is *double*, / then double again. | Double 8 is [16]. / Double 16 is [32]. / 8 × 4 = [32].",
+  "7d7d293fe0": "7 ones is 5 or more, / so I [round up]. | 47 is between 40 and 50. / 47 rounds to [50].",
+  "fdc7eb9b3d": "I take away 28 / in *parts*. | 72 − 20 = [52]. / [52] − 2 = [50]. / [50] − 6 = [44].",
   "9dff7011b1": "The digit's *place* / gives its value. | The 4 is in the [tens]. / It is worth [40].",
   "f277620927": "14 ones: / I *exchange* 10 ones for 1 ten. | 5 + 3 + 1 = [9]. / 58 + 36 = [94].",
-  "fcc5c6f341": "*Perimeter* is the distance / all the way around. | 4 sides of 5 cm. / 5, 10, 15, [20]. / The perimeter is [20] cm.",
   "2bf521dc17": "2 − 8? Not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 3 − 1 = [2]. / 42 − 18 = [24].",
   "beaf2a02b8": "An *exchange* / keeps the value. | 1 hundred = [10] tens.",
   "88dcebc062": "I start with the [ones], / so I know if I exchange. | I circle [ones].",

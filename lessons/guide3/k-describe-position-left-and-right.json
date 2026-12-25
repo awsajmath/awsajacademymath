@@ -1,8 +1,8 @@
 {"slug": "k-describe-position-left-and-right",
  "slides": [
   {"n": 1, "say": "Today we will use the words left and right.", "ask": "What will we learn today?", "look_for": {"right": "Say if a shape is to the left or to the right.", "mistake": "Swaps left and right."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 2 + 2?", "look_for": {"right": "1: 4 · 2: 3 · 3: 15 · 4: 6", "mistake": "Box 1: writes 22, puts the 2s side by side."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is 1 ten and 5 ones?", "look_for": {"right": "1: 4 · 2: 3 · 3: 15 · 4: 6", "mistake": "Box 3: writes 51, swaps the tens and ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many balls are there?", "look_for": {"right": "1: 9 · 2: 3 · 3: 15 · 4: 30", "mistake": "Counts one of the balls twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is 1 ten and 5 ones?", "look_for": {"right": "1: 9 · 2: 3 · 3: 15 · 4: 30", "mistake": "Box 3: writes 51, swaps the tens and ones."}},
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "Say if a turn is a quarter, half, three-quarter or full turn.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which shape is the square?", "look_for": {"right": "5: the square · 6: 5 · 7: 4", "mistake": "Circles the circle: does not look for 4 straight sides."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many cars?", "look_for": {"right": "5: the square · 6: 5 · 7: 4", "mistake": "C: writes 5, counts a car twice."}},

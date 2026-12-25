@@ -1,8 +1,8 @@
 {"slug": "k-understand-10",
  "slides": [
   {"n": 1, "say": "Today we will make 10.", "ask": "What will we learn today?", "look_for": {"right": "I can show 10 on a ten frame.", "mistake": "Counts a nearly full frame as 10."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 4 + 1?", "look_for": {"right": "1: 5 · 2: 9 · 3: 4 · 4: the rectangle (in the middle)", "mistake": "Writes 41: puts the 4 and 1 side by side."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is 6 − 2?", "look_for": {"right": "1: 5 · 2: 9 · 3: 4 · 4: the rectangle (in the middle)", "mistake": "Writes 8: adds instead of taking away."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many balls are there?", "look_for": {"right": "1: 8 · 2: 9 · 3: 8 · 4: the rectangle (in the middle)", "mistake": "Counts one of the balls twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is 1 less than 9?", "look_for": {"right": "1: 8 · 2: 9 · 3: 8 · 4: the rectangle (in the middle)", "mistake": "Writes 10: adds 1, not takes 1 away."}},
   {"n": 4, "say": "Today we show 10 on a ten frame.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count up to 10 objects.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "How many dots?", "look_for": {"right": "5: 5 · 6: 8 · 7: 9", "mistake": "Counts from 1 every time."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many stars are there?", "look_for": {"right": "5: 5 · 6: 8 · 7: 9", "mistake": "Counts one star twice."}},

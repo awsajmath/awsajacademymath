@@ -1,8 +1,8 @@
 {"slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
  "slides": [
   {"n": 1, "say": "Today we add and subtract on a number line with tens and ones.", "ask": "Which way do we jump to add?", "look_for": {"right": "Forward, to bigger numbers.", "mistake": "Jumping backward to add."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 6 × 2?", "look_for": {"right": "1: 12 · 2: 9 o’clock · 3: 2 of the 4 parts · 4: 16", "mistake": "Writing 8 for 6 × 2: adding."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 4 groups of 4?", "look_for": {"right": "1: 12 · 2: 9 o’clock · 3: 2 of the 4 parts · 4: 16", "mistake": "Coloring only 1 part for 1 half."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 9 + 7?", "look_for": {"right": "1: 16 · 2: 9 o’clock · 3: 2 of the 4 parts · 4: 55", "mistake": "Writes 15 for 9 + 7: counts the 9 again."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 10 more than 45?", "look_for": {"right": "1: 16 · 2: 9 o’clock · 3: 2 of the 4 parts · 4: 55", "mistake": "Coloring only 1 part for 1 half."}},
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find halfway and estimate where numbers go on a number line to 1,000.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 44 + 10?", "look_for": {"right": "5: 54 · 6: 23 · 7: 38", "mistake": "Writing 45 for 44 + 10: adding 1."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 20 + 3?", "look_for": {"right": "5: 54 · 6: 23 · 7: 38", "mistake": "6: writes 203: puts 20 and 3 side by side."}},

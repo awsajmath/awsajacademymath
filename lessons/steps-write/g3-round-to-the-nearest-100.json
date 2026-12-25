@@ -329,33 +329,34 @@
   "seePics": [-1, -1, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "pts": [[40, "40", "r"]], "jumps": [[40, 0, "?"], [40, 100, "?"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "40 rounds to [?]"]]}]
  },
  "warm-2": {
-  "goal": "We find: the fraction that is shaded.",
+  "goal": "We find: 300 + 40 + 2 = ?",
   "steps": [
-   "Count all the equal parts: 10. That is the denominator.",
-   "Count the shaded parts: 7. That is the numerator.",
-   "So 7/10 is shaded: 7 tenths."
+   "300 is 3 hundreds. 40 is 4 tens. 2 is 2 ones.",
+   "Read the digits from the left.",
+   "So 300 + 40 + 2 = 342."
   ],
-  "why": "7 of the 10 equal parts are shaded, so it is 7 tenths.",
+  "why": "Each part is one column's value. Together they make 342.",
   "say": [
-   "10 equal parts: the denominator.",
-   "7 shaded: the numerator.",
-   "It is 7 tenths."
+   "Each part in its column.",
+   "300 + 40 + 2 = 342."
   ],
-  "answer": "7/10 is shaded, which is 7 tenths."
+  "answer": "300 + 40 + 2 = 342."
  },
  "warm-0": {
-  "goal": "We find: 36 ÷ 4 = ?",
+  "goal": "We find: 47 + 35 = ?",
   "steps": [
-   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
-   "Count the jumps: 9.",
-   "So 36 ÷ 4 = 9."
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 7 + 5 = 12.",
+   "Add them: 70 + 12 = 82.",
+   "So 47 + 35 = 82."
   ],
-  "why": "9 × 4 = 36.",
+  "why": "12 ones is 1 ten and 2 ones, so 8 tens and 2 ones.",
   "say": [
-   "How many 4s in 36?",
-   "36 ÷ 4 = 9."
+   "40 + 30 = 70.",
+   "7 + 5 = 12.",
+   "70 + 12 = 82."
   ],
-  "answer": "36 ÷ 4 = 9."
+  "answer": "47 + 35 = 82."
  },
  "warm-3": {
   "goal": "We find: how much longer the desk is than the mat.",

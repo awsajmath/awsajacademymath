@@ -1,9 +1,9 @@
 {
  "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
  "lines": {
+  "be562f72c7": "Give the fact: 3 × 9 = 27 is written. Student says 27 ÷ 3.",
   "42e6c89360": "Give the first step: 40 + 30 = 70 is written. Student adds the ones, then 70 + 14.",
   "652afba96e": "Smaller: 3 hundreds and 4 tens first (340). Then add 2 ones.",
-  "517e5f59d5": "Prerequisite first: 1 apple + 2 apples = 3 apples. Then 1 fifth + 2 fifths.",
   "f840e74d59": "Smaller: 50 dh and 25 dh first. Then count on the 10s.",
   "dddd647c57": "Smaller: 24 = 20 + 4 first. Then 84.",
   "55ecfe7a4c": "Prerequisite first: 8 ÷ 4 = 2. Then say 8 tens ÷ 4.",

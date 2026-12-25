@@ -1,10 +1,10 @@
 {
  "slug": "k-count-by-making-groups-of-tens",
  "scripts": {
+  "f39e503c21": "Each number / is *1 more*. | 15, 16, 17, [18].",
   "7f00901ed5": "The last number / tells *how many*. | There are [7] stars.",
   "a4c29ea553": "A triangle has / *3 sides*. | I circle / [the triangle].",
   "ea4ccdc5d5": "The *heavier* side / goes down. | The [book] / is heavier.",
-  "5686886bcd": "*Take away* makes it less. | 5 take away 2 / is [3].",
   "8e3e8af70a": "A full ten frame / is [10]. | There are [10].",
   "4c8a92be6e": "In *10s*, / each number is 10 more. | 10, 20, 30, [40].",
   "64956369a1": "10 ones make / *1 ten*. | The loop has [10]. / That is 1 ten.",

@@ -1,8 +1,8 @@
 {"slug": "k-compose-shapes-from-smaller-shapes",
  "slides": [
   {"n": 1, "say": "Today we will join small shapes.", "ask": "What will we learn today?", "look_for": {"right": "I can join small shapes to make a larger shape.", "mistake": "Puts pieces on top of each other, not side by side."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 5 − 1?", "look_for": {"right": "1: 4 · 2: 14 · 3: the top line · 4: 19", "mistake": "1: writes 6: adds 1 instead of taking 1 away."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the shorter line?", "look_for": {"right": "1: 4 · 2: 14 · 3: the top line · 4: 19", "mistake": "Circles the longer line."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What comes after 8 when we count back?", "look_for": {"right": "1: 7 · 2: 14 · 3: the top line · 4: 19", "mistake": "Writes 9: counts up, not back."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the shorter line?", "look_for": {"right": "1: 7 · 2: 14 · 3: the top line · 4: 19", "mistake": "Circles the longer line."}},
   {"n": 4, "say": "Today we join small shapes to make a larger shape.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to build shapes with sticks and clay, and draw shapes.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which one is the triangle?", "look_for": {"right": "5: the triangle (2nd shape) · 6: 4 · 7: the 2 triangles", "mistake": "A: circles the square: does not count the 3 sides."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which 2 shapes are the same?", "look_for": {"right": "5: the triangle (2nd shape) · 6: 4 · 7: the 2 triangles", "mistake": "C: circles only 1 triangle: needs 2 shapes the same."}},

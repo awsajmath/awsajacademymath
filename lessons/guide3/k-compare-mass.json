@@ -1,8 +1,8 @@
 {"slug": "k-compare-mass",
  "slides": [
   {"n": 1, "say": "Today we will measure mass in cubes.", "ask": "What will we learn today?", "look_for": {"right": "I can measure mass in cubes.", "mistake": "Picks the bigger-looking object."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 3 + 2?", "look_for": {"right": "1: 5 · 2: the triangle (in the middle) · 3: 16 · 4: 3", "mistake": "Writes 1 for 3 + 2: takes away, not adds."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What do 10 and 6 make?", "look_for": {"right": "1: 5 · 2: the triangle (in the middle) · 3: 16 · 4: 3", "mistake": "Writes 106 for 10 and 6: writes 10, then 6."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many dots are there?", "look_for": {"right": "1: 8 · 2: the triangle (in the middle) · 3: 16 · 4: 40", "mistake": "Counts one of the dots twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What do 10 and 6 make?", "look_for": {"right": "1: 8 · 2: the triangle (in the middle) · 3: 16 · 4: 40", "mistake": "Writes 106 for 10 and 6: writes 10, then 6."}},
   {"n": 4, "say": "Look at our path: today we measure mass in cubes.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to sort things by one rule and say our rule.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "How many cubes?", "look_for": {"right": "5: 6 · 6: 8 · 7: book", "mistake": "Writes 5 (missed a cube)."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which is heavier?", "look_for": {"right": "5: 6 · 6: 8 · 7: book", "mistake": "Circles the pencil: picks the side that went up."}},
