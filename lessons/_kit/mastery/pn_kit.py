@@ -5,7 +5,7 @@ import random
 from qg_kit import *
 from qg_count import *
 from qg_shape import ty_ as ty
-from pa_count import pk, choose
+from pa_count import pk, choose, begun
 from qg_count import count as count_
 
 IC.update(
@@ -152,7 +152,7 @@ def frame_(n, t='F', a=0, done=0, q=''):
     """draw n counters on a five frame, a ten frame or 2 ten frames; a = so many are there"""
     F_ = dict(f='five frame', F='ten frame', G='2 ten frames')[t]; e = svg(130, g_(0, 4, disp((t, a)))); b = svg(130, g_(0, 4, disp((t, n), m=n))); d = n - a
     how = [f'There are [[{a}]].', f'Count on: [[{", ".join(map(str, range(a + 1, n + 1)))}]]', f'I draw [[{d}]] more.'] if a else (['Fill the top row: [[5]]', f'Draw [[{n - 5}]] more below.'] if n > 5 and t == 'F' else [f'Draw 1 in each box.', f'Stop at [[{n}]].'])
-    if not a: return dr(q or f'Draw {pl(n, "counter")}.', e, b, n, 'counter', how, ('I fill the top row. That is 5. / Then I go on.' if n > 5 else 'I draw 1 counter in each box.', f'I have [{n}] counters.'), done=done)
+    if not a: return begun(dr(q or f'Draw {pl(n, "counter")}.', e, b, n, 'counter', how, ('I fill the top row. That is 5. / Then I go on.' if n > 5 else 'I draw 1 counter in each box.', f'I have [{n}] counters.'), done=done), svg(130, g_(0, 4, disp((t, 5 if n > 5 else 1), m=5))), done)
     return dr(q or f'Draw more counters. Make {n}.', e, b, n, 'counter', how, (f'I start at {a}. / I count on to {n}.', f'I draw [{d}] more.'), [dict(k='partwhole', whole=n, parts=[a, '?']), dict(k='numberline', **{'from': a}, to=n, step=1, jumps=[[a, n, f'+{d}']])], done, f'{d} more. Now there are {n}.', (f'{a} + ___ = {n}', str(d), f'I draw {d} more.'), str(d))
 def color(k, c, n, done=0, q='', z=0):
     """color c of n things"""
@@ -206,7 +206,14 @@ def chOne(k, n, d, go=''):
 def onedots(n, d, done=0):
     """a plate with n dots; draw 1 more or 1 less on the empty plate"""
     a_ = n + d; mo = 'more' if d > 0 else 'fewer'; f = lambda c: svg(130, g_(0, 10, disp(('p', n), 106, 106)) + g_(114, 10, disp(('p', a_ if c else 0), 106, 106, a_))); T = '+' if d > 0 else '−'
-    return mk(f'Draw 1 {mo} dot.' if d > 0 else 'Draw 1 dot less than this.', [f'I see [[{n}]] ' + ('dot.' if n == 1 else 'dots.'), f'1 {"more" if d > 0 else "less"}: draw [[{a_}]].'], pl(a_, 'dot'), [dict(k='numberline', **{'from': 0}, to=6 if n < 6 else 10, step=1, jumps=[[n, a_, f'{T}1']]), dict(k='partwhole', whole='?', parts=[n, 1], answer=a_) if d > 0 else dict(k='partwhole', whole=n, parts=[1, '?'], answer=a_)], (f'I see {n}.', f'1 {"more" if d > 0 else "less"} is [{a_}].'), CV(a_, 'dots'), (f(0), f(1)), f(0), f(1), str(a_), sum_=(f'{n} {T} 1 = ?', str(a_), f'I draw {a_}.'), done=done)
+    return mk(f'Draw 1 {mo} dot.' if d > 0 else 'Draw 1 less than this.', [f'I see [[{n}]] ' + ('dot.' if n == 1 else 'dots.'), f'1 {"more" if d > 0 else "less"}: draw [[{a_}]].'], pl(a_, 'dot'), [dict(k='numberline', **{'from': 0}, to=6 if n < 6 else 10, step=1, jumps=[[n, a_, f'{T}1']]), dict(k='partwhole', whole='?', parts=[n, 1], answer=a_) if d > 0 else dict(k='partwhole', whole=n, parts=[1, '?'], answer=a_)], (f'I see {n}.', f'1 {"more" if d > 0 else "less"} is [{a_}].'), CV(a_, 'dots'), (f(0), f(1)), f(0), f(1), str(a_), sum_=(f'{n} {T} 1 = ?', str(a_), f'I draw {a_}.'), done=done)
+def chDots(n, d):
+    """the chart for onedots: the same number on the empty plate, and 1 more; or cross out 1 and draw the others"""
+    a_ = n + d; X = lambda c: (lambda x, y: f'<path d="M{x - 13:.1f} {y - 13:.1f}l26 26m0 -26l-26 26" stroke="{RE}" stroke-width="5" stroke-linecap="round"/>')(53 + PT[n][-1][0] * 51 * .82, 53 + PT[n][-1][1] * 51 * .82) if c else ''
+    f = lambda m, c=0, o=0: svg(126, g_(0, 10, disp(('p', n), 106, 106, n) + X(c)) + g_(114, 10, (new_ if m > n else str)(disp(('p', m), 106, 106, m))))
+    new_ = lambda s: f'{LO}"'.join(s.rsplit(f'{LB}"', 1))      # the new dot is orange
+    if d > 0: return chart('Draw 1 more', f'Draw 1 more than {n}.', [('Look', f'I see {{b:{n}}}.', f(0)), ('Draw the same', f'Draw {{b:{n}}} too.', f(n)), ('Draw 1 more', f'Now I have {{y:{a_}}}.', f(a_))], '1 more is the <b>next</b> number.', f'“1 more than {n} is {a_}.”')
+    return chart('Draw 1 less', f'Draw 1 less than {n}.', [('Look', f'I see {{b:{n}}}.', f(0)), ('Cross out 1', '{r:1} goes away.', f(0, 1)), ('Draw the others', f'I draw {{y:{a_}}}.', f(a_, 1))], 'Do not draw the one you <b>crossed out</b>.', f'“1 less than {n} is {a_}.”')
 def oneof(n, d, G, done=0):
     """here are n: which card has 1 more or 1 less?"""
     a_ = n + d; j = G.index(a_); mo = 'more' if d > 0 else 'less'
@@ -237,5 +244,5 @@ def chTrack(L, x, title='', nums=None):
     return chart(title or ('What comes next?' if last else 'Find the missing number'), f'{", ".join(str(v) if v != x else "?" for v in L)}', [('Point', f'Say {{b:{", ".join(map(str, L[:i]))}}}.', g(path(L, x, 0, L[i - 1]))), ('Go 1 more', f'After {x - 1} is {{o:{x}}}.', g(path(L, x, 1) + hop)), ('Circle', f'It is {{y:{x}}}.', g(choose(nums or [x - 1, x, x + 1], x, 58)))], 'Go only <b>1</b> more. Do not skip.', f'“{x - 1}, {x}. {x} comes after {x - 1}.”')
 def draw1(k, n, done=0):
     p = drawn(k, n, done)
-    return p if n > 1 else {**p, 'prompt': f'Draw 1 {k}.', 'ans': f'1 {k}', 'say': (f'I draw 1 {k}. / Then I stop.', f'I drew [1] {k}.')}
+    return begun(p, things([k], rows([k] * n, 0, 122, y0=4, x0=4, W=212), z=34, col={0: LB}, num={0: 1}, pre=FR()), done) if n > 1 else {**p, 'prompt': f'Draw 1 {k}.', 'ans': f'1 {k}', 'say': (f'I draw 1 {k}. / Then I stop.', f'I drew [1] {k}.')}
 def lessons(): return {}

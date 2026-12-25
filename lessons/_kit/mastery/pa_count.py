@@ -1,12 +1,13 @@
 """Mastery Practice for Pre-K. 2 kinds of problems in a lesson, each front and back: a picture chart and 1 "Finish it" in front,
 2 big "On your own" on the back (one plain picture, one where the child draws, colors or circles). The teacher reads the words."""
 import random
+from pa_steps import follow, begun
 from qg_kit import *
 from qg_count import *
 from qg_shape import ty_ as ty
 
 def pk(slug, types, ex):
-    l = lesson(slug.replace('pk-', 'pk-'), types, ex); ktalk(types); ktalk(ex); l.update(grade='PK', cls='gk pk'); return l
+    l = lesson(slug, types, ex); follow(slug, types); ktalk(types); ktalk(ex); l.update(grade='PK', cls='gk pk'); return l
 def choose(nums, hit=None, y=150, x0=110):
     """the numbers to pick from; hit = the one with a ring"""
     o = ''
@@ -25,7 +26,7 @@ def chPick(k, n, nums, r):
     return chart(f'Count the {W}', f'How many {W}?', [('Touch', 'Say {r:1}.', f(1)), ('Count', f'{{r:{one2(n)}}}', f(n)), ('Circle', f'The last number is {{y:{n}}}.', svg(130, choose(nums, n, 65)))], 'Touch each one <b>1 time</b>.', f'“There are {n} {W}.”')
 def chOut(k, c, n):
     W = pls(k); sp = rows([k] * n, 0, 112, y0=6, x0=6, W=208); f = lambda m, h=0: things([k] * n, sp, z=33, col={i: YE for i in range(m)}, num={i: i + 1 for i in range(m)}, post=hoop(sp, c) if h else '')
-    return chart(f'Find {c}', f'Circle {c} {W}.', [('Touch', 'Say {r:1}.', f(1)), ('Count. Stop!', f'{{r:{one2(c)}}}', f(c)), ('Circle', f'Circle the {{y:{c}}}.', f(c, 1))], f'Do not count them all. <b>Stop</b> at {c}.', f'“Stop. I have {c}.”')
+    return chart(f'Find {c}', f'Circle {c} {W}.', [('Touch', 'Say {r:1}.', f(1)), (f'Stop at {c}', f'{{r:{one2(c)}}}', f(c)), ('Circle', f'Circle the {{y:{c}}}.', f(c, 1))], f'Do not count them all. <b>Stop</b> at {c}.', f'“Stop. I have {c}.”')
 def lessons():
     O = {}; s = 'pk-find-6-7-and-8'; r = random.Random(s); N = [6, 7, 8]
     O[s] = pk(s, [ty('Count and circle the number', chPick('apple', 7, N, r), [pickn('star', 6, N, r, 1)], [pickn('fish', 8, N, r), drawn('ball', 7)]),
