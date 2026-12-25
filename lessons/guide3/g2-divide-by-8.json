@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we divide by 8: share into 8 groups or make groups of 8.", "ask": "What is 16 ÷ 8?", "look_for": {"right": "2", "mistake": "Writing 8: the size of the group."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 20 ÷ 5?", "look_for": {"right": "1: 40 · 2: 4 · 3: 4 · 4: 92", "mistake": "Writes 5 for box 2: copies the 5, not counting how many 5s make 20."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 65 + 27?", "look_for": {"right": "1: 40 · 2: 4 · 3: 4 · 4: 92", "mistake": "Writing 812: writing 12 ones in full."}},
-  {"n": 4, "say": "Last lesson we learned to divide by 4, and today we divide by 8.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to divide by 4.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Last lesson we learned to count in 8s, and today we divide by 8.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count in 8s.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 3 × 8?", "look_for": {"right": "5: 24 · 6: 3 · 7: 16", "mistake": "Writing 11 for 3 × 8: adding."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 8 + 8?", "look_for": {"right": "5: 24 · 6: 3 · 7: 16", "mistake": "Writes 15 for 7: counts on from 8 and says 8 again."}},
   {"n": 7, "say": "Share into 8 groups, or make groups of 8.", "ask": "What multiplication fact helps with 16 ÷ 8?", "look_for": {"right": "2 × 8 = 16", "mistake": "Writing 8 for 16 ÷ 8."}},

@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we read a picture graph to find how many more and in all.", "ask": "What does the key tell us?", "look_for": {"right": "What 1 symbol shows. Here 1 symbol is 1.", "mistake": "Counts the rows instead of the symbols."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 3 + 5 + 7?", "look_for": {"right": "1: 9 · 2: book · 3: 43 · 4: 15", "mistake": "Box 1: writes 10: says 15 as the first number when counting back."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 4 tens and 3 ones?", "look_for": {"right": "1: 9 · 2: book · 3: 43 · 4: 15", "mistake": "Box 3: writes 34, swapping the digits."}},
-  {"n": 4, "say": "Last lesson we learned to draw a picture graph, and today we read a picture graph.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to draw a picture graph.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Look at our path: today we read a picture graph.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to draw a picture graph.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "Which is bigger, 9 or 6?", "look_for": {"right": "5: 7 · 6: 9 · 7: 3", "mistake": "A: counts a circle twice and writes 8."}},
   {"n": 6, "say": "Check off each answer that matches.", "ask": "What is 9 − 6?", "look_for": {"right": "5: 7 · 6: 9 · 7: 3", "mistake": "C: writes 15, adding."}},
   {"n": 7, "say": "Read the key, then count the symbols in a row.", "ask": "Which sandwich has the longest row?", "look_for": {"right": "Cheese. The longest row is the most.", "mistake": "Picks chicken: mixes up the most and the fewest."}},

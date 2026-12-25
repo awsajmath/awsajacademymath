@@ -38569,5 +38569,177 @@ null
 ],
 "why": "99 groups of 21 is 1 group of 21 less than 100 groups."
 }
+},
+"d212fc2ca6d7": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Tenths on a number line</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Write the number at the arrow.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 680 176\" width=\"680\" height=\"176\"><line x1=\"12\" y1=\"110\" x2=\"668\" y2=\"110\" stroke=\"#222\" stroke-width=\"3.4\"></line><polygon points=\"676,110 662,102 662,118\" fill=\"#222\"></polygon><polygon points=\"4,110 18,102 18,118\" fill=\"#222\"></polygon><line x1=\"34.0\" y1=\"96\" x2=\"34.0\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><text x=\"34.0\" y=\"162.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"95.2\" y1=\"96\" x2=\"95.2\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><line x1=\"156.4\" y1=\"96\" x2=\"156.4\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><line x1=\"217.6\" y1=\"96\" x2=\"217.6\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><line x1=\"278.8\" y1=\"96\" x2=\"278.8\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><line x1=\"340.0\" y1=\"96\" x2=\"340.0\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><text x=\"340.0\" y=\"162.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0.5</text><line x1=\"401.2\" y1=\"96\" x2=\"401.2\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><line x1=\"462.4\" y1=\"96\" x2=\"462.4\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><line x1=\"523.6\" y1=\"96\" x2=\"523.6\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><line x1=\"584.8\" y1=\"96\" x2=\"584.8\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><line x1=\"646.0\" y1=\"96\" x2=\"646.0\" y2=\"124\" stroke=\"#222\" stroke-width=\"2.6\"></line><text x=\"646.0\" y=\"162.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"401.2\" y1=\"56\" x2=\"401.2\" y2=\"98\" stroke=\"#d62828\" stroke-width=\"4\"></line><polygon points=\"401.2,104 392.2,88 410.2,88\" fill=\"#d62828\"></polygon></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"0.6\"><span class=\"jd\"><span class=\"kd ans\">0.6</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 0.6</div></section>",
+"card": "<h4>Teaching point</h4><p>Each interval is 0.1. The arrow is 1 interval after 0.5: 0.6.</p><h4>How to do it</h4><ol><li>0 to 1 has 10 equal intervals. Each is 0.1.</li><li>Start at 0.5. Count on: 0.6.</li></ol><h4>ELL access</h4><p>Students say: “I find *0.5*, / then count on in tenths. | [0.6]. / The arrow is at [0.6].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a paper number line from 0 to 1. Fold it into 10 equal parts.</li><li>Put a counter where the arrow points.</li><li>Start at 0.5. Count on in tenths to the counter.</li></ol><h5>Visual</h5><ol><li>10 equal intervals: each is 0.1.</li><li>Start at 0.5. Count on 0.1 at a time to the arrow.</li></ol><h5>Teacher words</h5><p>“10 equal intervals make 1 whole, so each interval is 1 tenth. We count on in tenths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;}, {&quot;k&quot;: &quot;zoomline&quot;}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 10, &quot;shaded&quot;: 6}]\"></div>",
+"l": "g3-tenths-on-a-number-line",
+"q": "youdo-1",
+"write": {
+"answer": "The number at the arrow is 0.6.",
+"goal": "We find: the number at the arrow.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"t",
+64.6,
+84,
+"1",
+"b",
+30
+],
+[
+"t",
+125.80000000000001,
+84,
+"2",
+"b",
+30
+],
+[
+"t",
+187.0,
+84,
+"3",
+"b",
+30
+],
+[
+"t",
+248.20000000000002,
+84,
+"4",
+"b",
+30
+],
+[
+"t",
+309.40000000000003,
+84,
+"5",
+"b",
+30
+],
+[
+"t",
+370.6,
+84,
+"6",
+"b",
+30
+],
+[
+"t",
+431.80000000000007,
+84,
+"7",
+"b",
+30
+],
+[
+"t",
+493.00000000000006,
+84,
+"8",
+"b",
+30
+],
+[
+"t",
+554.2,
+84,
+"9",
+"b",
+30
+],
+[
+"t",
+615.4000000000001,
+84,
+"10",
+"b",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"line",
+34.0,
+110,
+95.2,
+110,
+"r"
+],
+[
+"t",
+95.2,
+146,
+"0.1",
+"r",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M342.0 98 q28.6 -36 57 0",
+"g"
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M342.0 98 q28.6 -36 57 0",
+"g"
+],
+[
+"t",
+401.20000000000005,
+144,
+"0.6",
+"r",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"t",
+401.20000000000005,
+146,
+"0.6",
+"r",
+30
+]
+]
+}
+],
+"say": [
+"Each interval is 0.1.",
+"I start at 0.5.",
+"The arrow is at 0.6."
+],
+"steps": [
+"Count the intervals from 0 to 1. || There are 10.",
+"1 whole is 10 tenths. Each interval is 1 tenth: 0.1.",
+"Start at 0.5. Count the intervals to the arrow. || There is 1.",
+"Add 1 tenth: 0.5 + 0.1 = 0.6.",
+"So the number at the arrow is 0.6."
+],
+"why": "10 equal intervals make 1 whole, so each interval is 1 tenth. We count on in tenths."
+}
 }
 }

@@ -6233,19 +6233,19 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-classify-angles",
-       "id": "G4_Classify_angles",
-       "title": "Classify angles"
+       "slug": "g4-points-lines-line-segments-and-rays",
+       "id": "G4_Points_lines_line_segments_and_rays",
+       "title": "Points, lines, line segments and rays"
       },
       {
-       "slug": "g4-draw-lines-and-angles-accurately",
-       "id": "G4_Draw_lines_and_angles_accurately",
-       "title": "Draw lines and angles accurately"
+       "slug": "g3-understand-angles-as-turns",
+       "id": "G3_Understand_angles_as_turns",
+       "title": "Understand angles as turns"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -6262,6 +6262,12 @@
        {
         "level": "WARN",
         "where": "quiz-g4-priority W21 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W21 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -6290,41 +6296,39 @@
        "ccss": [
         "4.G.A.1"
        ],
-       "prompt": "Which angle is obtuse? Circle the answer.",
-       "form_prompt": "Which angle is obtuse? Circle the answer.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "190°",
-        "90°",
-        "85°",
-        "105°"
-       ],
-       "answer": "105°",
+       "prompt": "Draw a line through J and K.",
+       "form_prompt": "Draw a line through J and K. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "105°"
+        "1"
        ],
-       "paper_answer": "105°",
-       "answer_full": "105°",
+       "paper_answer": "A line through J and K with an arrow at each end",
+       "answer_full": "A line through J and K with an arrow at each end",
        "points": 1,
-       "help": "Which angle is obtuse? Circle the answer. Is it 190°, 90°, 85° or 105°?",
-       "read_aloud": "Which angle is obtuse? Circle the answer. Is it 190°, 90°, 85° or 105°?",
+       "help": "Draw a line through J and K.",
+       "read_aloud": "Draw a line through J and K.",
        "model_boxes": false,
-       "answer_line": "190° 90° 85° 105°",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Classify_angles",
-        "title": "Classify angles",
-        "url": "/lessons/g4-classify-angles/",
-        "slug": "g4-classify-angles",
-        "week": "W21",
-        "problem": "You Do 6",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g4-priority/w21.html",
+        "cell": "youdo-0"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G4_Points_lines_line_segments_and_rays",
+        "title": "Points, lines, line segments and rays",
+        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
+        "slug": "g4-points-lines-line-segments-and-rays",
+        "week": "W21",
+        "problem": "You Do 5",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -6338,46 +6342,46 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.G.A.1",
-        "4.MD.C.6"
+        "4.MD.C.5"
        ],
-       "prompt": "You draw a 120° angle. Is it acute or obtuse? Circle one.",
-       "form_prompt": "You draw a 120° angle. Is it acute or obtuse? Circle one.",
+       "prompt": "I face north. I make a half turn. Which way do I face now?",
+       "form_prompt": "I face north. I make a half turn. Which way do I face now? I face ___.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "acute",
-        "obtuse"
-       ],
-       "answer": "obtuse",
+       "kind": "text",
+       "choices": [],
+       "answer": "south",
        "accept": [
-        "obtuse"
+        "south",
+        "South",
+        "S",
+        "s"
        ],
-       "paper_answer": "obtuse",
-       "answer_full": "obtuse (120° is bigger than 90°)",
+       "paper_answer": "south",
+       "answer_full": "south",
        "points": 1,
-       "help": "You draw a 120° angle. Is it acute or obtuse? Circle one. Is it acute or obtuse?",
-       "read_aloud": "You draw a 120° angle. Is it acute or obtuse? Circle one. Is it acute or obtuse?",
+       "help": "I face north. I make a half turn. Which way do I face now?",
+       "read_aloud": "I face north. I make a half turn. Which way do I face now?",
        "model_boxes": false,
-       "answer_line": "acute obtuse",
+       "answer_line": "I face ___ .",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g4-priority/w21.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
-        "id": "G4_Draw_lines_and_angles_accurately",
-        "title": "Draw lines and angles accurately",
-        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "slug": "g4-draw-lines-and-angles-accurately",
+        "id": "G3_Understand_angles_as_turns",
+        "title": "Understand angles as turns",
+        "url": "/lessons/g3-understand-angles-as-turns/",
+        "slug": "g3-understand-angles-as-turns",
         "week": "W21",
         "problem": "Exit ticket 2",
-        "helper": ""
+        "helper": "compass4"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "110": "120"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6494,7 +6498,7 @@
        }
       }
      ],
-     "topic": "Types of angles; draw lines and angles"
+     "topic": "Lines and rays; angles as turns"
     },
     "w22": {
      "name": "Week 1 quiz",
@@ -6506,45 +6510,37 @@
      "key": "quiz-g4-priority/w22-key.pdf",
      "html": "quiz-g4-priority/w22.html",
      "key_html": "quiz-g4-priority/w22-key.html",
-     "pages": 1,
-     "minutes": 6,
+     "pages": 2,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-points-lines-line-segments-and-rays",
-       "id": "G4_Points_lines_line_segments_and_rays",
-       "title": "Points, lines, line segments and rays"
+       "slug": "g3-identify-angles",
+       "id": "G3_Identify_angles",
+       "title": "Identify angles"
       },
       {
-       "slug": "g2-parallel-and-perpendicular",
-       "id": "G2_Parallel_and_perpendicular",
-       "title": "Parallel and perpendicular"
+       "slug": "g4-classify-angles",
+       "id": "G4_Classify_angles",
+       "title": "Classify angles"
+      },
+      {
+       "slug": "g4-understand-and-use-degrees",
+       "id": "G4_Understand_and_use_degrees",
+       "title": "Understand and use degrees"
+      },
+      {
+       "slug": "g4-measure-angles-up-to-180",
+       "id": "G4_Measure_angles_up_to_180",
+       "title": "Measure angles up to 180°"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 3,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W22",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W22",
-        "rule": "count",
-        "msg": "4 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W22 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
        {
         "level": "WARN",
         "where": "quiz-g4-priority W22 2",
@@ -6556,10 +6552,16 @@
         "where": "quiz-g4-priority W22 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W22 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -6570,8 +6572,8 @@
        "ccss": [
         "4.G.A.1"
        ],
-       "prompt": "Draw a line through J and K.",
-       "form_prompt": "Draw a line through J and K. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw 4 acute angles.",
+       "form_prompt": "Draw 4 acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -6579,11 +6581,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A line through J and K with an arrow at each end",
-       "answer_full": "A line through J and K with an arrow at each end",
+       "paper_answer": "4 angles less than a right angle",
+       "answer_full": "4 angles less than a right angle",
        "points": 1,
-       "help": "Draw a line through J and K.",
-       "read_aloud": "Draw a line through J and K.",
+       "help": "Draw 4 acute angles.",
+       "read_aloud": "Draw 4 acute angles.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6594,17 +6596,19 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G4_Points_lines_line_segments_and_rays",
-        "title": "Points, lines, line segments and rays",
-        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "slug": "g4-points-lines-line-segments-and-rays",
+        "id": "G3_Identify_angles",
+        "title": "Identify angles",
+        "url": "/lessons/g3-identify-angles/",
+        "slug": "g3-identify-angles",
         "week": "W22",
-        "problem": "You Do 5",
-        "helper": "dotpaper"
+        "problem": "You Do 4",
+        "helper": "draw_space"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "2": "4"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6618,39 +6622,41 @@
        "ccss": [
         "4.G.A.1"
        ],
-       "prompt": "Circle the parallel lines.",
-       "form_prompt": "Circle the parallel lines. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Which angle is obtuse? Circle the answer.",
+       "form_prompt": "Which angle is obtuse? Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "190°",
+        "90°",
+        "85°",
+        "105°"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "answer": "105°",
+       "accept": [
+        "105°"
+       ],
+       "paper_answer": "105°",
+       "answer_full": "105°",
        "points": 1,
-       "help": "Circle the parallel lines.",
-       "read_aloud": "Circle the parallel lines.",
+       "help": "Which angle is obtuse? Circle the answer. Is it 190°, 90°, 85° or 105°?",
+       "read_aloud": "Which angle is obtuse? Circle the answer. Is it 190°, 90°, 85° or 105°?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "190° 90° 85° 105°",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w22.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Parallel_and_perpendicular",
-        "title": "Parallel and perpendicular",
-        "url": "/lessons/g2-parallel-and-perpendicular/",
-        "slug": "g2-parallel-and-perpendicular",
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "slug": "g4-classify-angles",
         "week": "W22",
-        "problem": "You Do 1",
-        "helper": "lettered"
+        "problem": "You Do 6",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -6661,6 +6667,105 @@
       {
        "id": "quiz-g4-priority-w22-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Ali faces east. Ali turns 180°. Which way does Ali face now?",
+       "form_prompt": "Ali faces east. Ali turns 180°. Which way does Ali face now? Ali faces ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "west",
+       "accept": [
+        "west"
+       ],
+       "paper_answer": "west",
+       "answer_full": "west",
+       "points": 1,
+       "help": "Ali faces east. Ali turns 180°. Which way does Ali face now?",
+       "read_aloud": "Ali faces east. Ali turns 180°. Which way does Ali face now?",
+       "model_boxes": false,
+       "answer_line": "Ali faces ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-priority/w22.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "slug": "g4-understand-and-use-degrees",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": "compass4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w22-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "form_prompt": "Measure the angle. The angle is ___ °.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "accept": [
+        "50"
+       ],
+       "paper_answer": "50°",
+       "answer_full": "50°",
+       "points": 1,
+       "help": "Measure the angle.",
+       "read_aloud": "Measure the angle.",
+       "model_boxes": false,
+       "answer_line": "The angle is ___ °.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-priority/w22.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "slug": "g4-measure-angles-up-to-180",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "P"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "60": "50"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w22-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 20,
@@ -6715,8 +6820,8 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w22-4",
-       "n": 4,
+       "id": "quiz-g4-priority-w22-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 18,
@@ -6747,7 +6852,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w22.html",
-        "cell": "youdo-3"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G3_Tenths_on_a_number_line",
@@ -6769,7 +6874,7 @@
        }
       }
      ],
-     "topic": "Lines and rays; parallel and perpendicular"
+     "topic": "Types of angles; measure in degrees"
     },
     "w23": {
      "name": "Week 2 quiz",
@@ -6782,11 +6887,21 @@
      "html": "quiz-g4-priority/w23.html",
      "key_html": "quiz-g4-priority/w23-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g4-draw-lines-and-angles-accurately",
+       "id": "G4_Draw_lines_and_angles_accurately",
+       "title": "Draw lines and angles accurately"
+      },
+      {
+       "slug": "g2-parallel-and-perpendicular",
+       "id": "G2_Parallel_and_perpendicular",
+       "title": "Parallel and perpendicular"
+      },
       {
        "slug": "g4-regular-and-irregular-polygons",
        "id": "G4_Regular_and_irregular_polygons",
@@ -6796,29 +6911,12 @@
        "slug": "g4-sort-shapes-by-lines-and-angles",
        "id": "G4_Sort_shapes_by_lines_and_angles",
        "title": "Sort shapes by lines and angles"
-      },
-      {
-       "slug": "g4-lines-of-symmetry",
-       "id": "G4_Lines_of_symmetry",
-       "title": "Lines of symmetry"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 4,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W23",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W23 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
        {
         "level": "WARN",
         "where": "quiz-g4-priority W23 2",
@@ -6839,18 +6937,117 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g4-priority W23 5",
+        "where": "quiz-g4-priority W23 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g4-priority-w23-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "You draw a 120° angle. Is it acute or obtuse? Circle one.",
+       "form_prompt": "You draw a 120° angle. Is it acute or obtuse? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "acute",
+        "obtuse"
+       ],
+       "answer": "obtuse",
+       "accept": [
+        "obtuse"
+       ],
+       "paper_answer": "obtuse",
+       "answer_full": "obtuse (120° is bigger than 90°)",
+       "points": 1,
+       "help": "You draw a 120° angle. Is it acute or obtuse? Circle one. Is it acute or obtuse?",
+       "read_aloud": "You draw a 120° angle. Is it acute or obtuse? Circle one. Is it acute or obtuse?",
+       "model_boxes": false,
+       "answer_line": "acute obtuse",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "slug": "g4-draw-lines-and-angles-accurately",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "110": "120"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w23-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the parallel lines.",
+       "form_prompt": "Circle the parallel lines. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Circle the parallel lines.",
+       "read_aloud": "Circle the parallel lines.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-priority/w23.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Parallel_and_perpendicular",
+        "title": "Parallel and perpendicular",
+        "url": "/lessons/g2-parallel-and-perpendicular/",
+        "slug": "g2-parallel-and-perpendicular",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "lettered"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w23-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6895,137 +7092,30 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w23-2",
-       "n": 2,
+       "id": "quiz-g4-priority-w23-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
         "4.G.A.2"
        ],
-       "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
-       "form_prompt": "Which shape has parallel sides and no right angles? Write the letter.",
-       "form": "as on paper",
+       "prompt": "Check this rectangle. Write the numbers.",
+       "form_prompt": "Check this rectangle. Write the numbers. Pairs of parallel sides: (a) ___ Right angles: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "B",
+       "answer": "2; 4",
        "accept": [
-        "B",
-        "b"
+        "2; 4",
+        "2, 4"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "4",
+       "answer_full": "2; 4",
        "points": 1,
-       "help": "Which shape has parallel sides and no right angles? Write the letter. What number is missing in box?",
-       "read_aloud": "Which shape has parallel sides and no right angles? Write the letter. What number is missing in box?",
+       "help": "Check this rectangle. Write the numbers.",
+       "read_aloud": "Check this rectangle. Write the numbers.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w23.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G4_Sort_shapes_by_lines_and_angles",
-        "title": "Sort shapes by lines and angles",
-        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
-        "slug": "g4-sort-shapes-by-lines-and-angles",
-        "week": "W23",
-        "problem": "Exit ticket 1",
-        "helper": "shapes"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-priority-w23-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.G.A.3"
-       ],
-       "prompt": "How many lines of symmetry does this pentagon have? Circle one.",
-       "form_prompt": "How many lines of symmetry does this pentagon have? Circle one.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 1",
-        "b) 2",
-        "c) 4",
-        "d) 5"
-       ],
-       "answer": "d) 5",
-       "accept": [
-        "d) 5",
-        "d",
-        "5"
-       ],
-       "paper_answer": "d) 5",
-       "answer_full": "d) 5",
-       "points": 1,
-       "help": "How many lines of symmetry does this pentagon have? Circle one. Is it a) 1, b) 2, c) 4 or d) 5?",
-       "read_aloud": "How many lines of symmetry does this pentagon have? Circle one. Is it a) 1, b) 2, c) 4 or d) 5?",
-       "model_boxes": false,
-       "answer_line": "a) 1 b) 2 c) 4 d) 5",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w23.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "slug": "g4-lines-of-symmetry",
-        "week": "W23",
-        "problem": "You Do 5",
-        "helper": "sshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-priority-w23-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 22,
-        "gap": 1,
-        "lesson": "G4_Points_lines_line_segments_and_rays"
-       },
-       "ccss": [
-        "4.G.A.1"
-       ],
-       "prompt": "Count the line segments.",
-       "form_prompt": "Count the line segments.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6 line segments",
-       "answer_full": "6 line segments",
-       "points": 1,
-       "help": "Count the line segments. What number is missing in box?",
-       "read_aloud": "Count the line segments. What number is missing in box?",
-       "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Pairs of parallel sides: ___ Right angles: ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7034,13 +7124,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Points_lines_line_segments_and_rays",
-        "title": "Points, lines, line segments and rays",
-        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "slug": "g4-points-lines-line-segments-and-rays",
-        "week": "W22",
-        "problem": "You Do 6",
-        "helper": "Name"
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "slug": "g4-sort-shapes-by-lines-and-angles",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7053,6 +7143,60 @@
       {
        "id": "quiz-g4-priority-w23-5",
        "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 22,
+        "gap": 1,
+        "lesson": "G3_Identify_angles"
+       },
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Draw 3 acute angles.",
+       "form_prompt": "Draw 3 acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 angles less than a right angle",
+       "answer_full": "3 angles less than a right angle",
+       "points": 1,
+       "help": "Draw 3 acute angles.",
+       "read_aloud": "Draw 3 acute angles.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-priority/w23.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Identify_angles",
+        "title": "Identify angles",
+        "url": "/lessons/g3-identify-angles/",
+        "slug": "g3-identify-angles",
+        "week": "W22",
+        "problem": "You Do 4",
+        "helper": "draw_space"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w23-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 19,
@@ -7100,7 +7244,7 @@
        }
       }
      ],
-     "topic": "Polygons, sorting shapes and symmetry"
+     "topic": "Draw angles; parallel and perpendicular; polygons"
     },
     "w24": {
      "name": "Week 3 quiz",
@@ -7119,9 +7263,9 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-lengths-and-angles-in-shapes",
-       "id": "G4_Lengths_and_angles_in_shapes",
-       "title": "Lengths and angles in shapes"
+       "slug": "g4-lines-of-symmetry",
+       "id": "G4_Lines_of_symmetry",
+       "title": "Lines of symmetry"
       }
      ],
      "gate": {
@@ -7175,31 +7319,31 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.G.A.2",
-        "4.MD.C.7"
+        "4.G.A.3"
        ],
-       "prompt": "Circle the size of angle a.",
-       "form_prompt": "Circle the size of angle a.",
+       "prompt": "How many lines of symmetry does this pentagon have? Circle one.",
+       "form_prompt": "How many lines of symmetry does this pentagon have? Circle one.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 45°",
-        "b) 90°",
-        "c) 180°"
+        "a) 1",
+        "b) 2",
+        "c) 4",
+        "d) 5"
        ],
-       "answer": "a) 45°",
+       "answer": "d) 5",
        "accept": [
-        "a) 45°",
-        "a",
-        "45°"
+        "d) 5",
+        "d",
+        "5"
        ],
-       "paper_answer": "a) 45°",
-       "answer_full": "a) 45°",
+       "paper_answer": "d) 5",
+       "answer_full": "d) 5",
        "points": 1,
-       "help": "Circle the size of angle a. Is it a) 45°, b) 90° or c) 180°?",
-       "read_aloud": "Circle the size of angle a. Is it a) 45°, b) 90° or c) 180°?",
+       "help": "How many lines of symmetry does this pentagon have? Circle one. Is it a) 1, b) 2, c) 4 or d) 5?",
+       "read_aloud": "How many lines of symmetry does this pentagon have? Circle one. Is it a) 1, b) 2, c) 4 or d) 5?",
        "model_boxes": false,
-       "answer_line": "a) 45° b) 90° c) 180°",
+       "answer_line": "a) 1 b) 2 c) 4 d) 5",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7208,13 +7352,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "slug": "g4-lengths-and-angles-in-shapes",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "slug": "g4-lines-of-symmetry",
         "week": "W24",
-        "problem": "You Do 3",
-        "helper": "Name"
+        "problem": "You Do 5",
+        "helper": "sshape"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7231,42 +7375,41 @@
        "review_of": {
         "week": 22,
         "gap": 2,
-        "lesson": "G4_Points_lines_line_segments_and_rays"
+        "lesson": "G4_Understand_and_use_degrees"
        },
        "ccss": [
-        "4.G.A.1"
+        "4.MD.C.5",
+        "4.MD.C.6"
        ],
-       "prompt": "Draw a line through J and K.",
-       "form_prompt": "Draw a line through J and K. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write the degrees.",
+       "form_prompt": "Write the degrees. A quarter turn = (a) ___ ° A half turn = (b) ___ ° Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "90; 180",
        "accept": [
-        "1"
+        "90; 180",
+        "90, 180"
        ],
-       "paper_answer": "A line through J and K with an arrow at each end",
-       "answer_full": "A line through J and K with an arrow at each end",
+       "paper_answer": "180°",
+       "answer_full": "90°; 180°",
        "points": 1,
-       "help": "Draw a line through J and K.",
-       "read_aloud": "Draw a line through J and K.",
+       "help": "Write the degrees.",
+       "read_aloud": "Write the degrees.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A quarter turn = ___ ° A half turn = ___ °",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w24.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Points_lines_line_segments_and_rays",
-        "title": "Points, lines, line segments and rays",
-        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "slug": "g4-points-lines-line-segments-and-rays",
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "slug": "g4-understand-and-use-degrees",
         "week": "W22",
-        "problem": "You Do 5",
-        "helper": "dotpaper"
+        "problem": "You Do 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7334,38 +7477,38 @@
        }
       }
      ],
-     "topic": "Lengths and angles in shapes"
+     "topic": "Lines of symmetry"
     },
     "w25": {
      "name": "Week 4 quiz",
      "week": 25,
      "unit_week": 4,
      "block": "Geometry",
-     "subtitle": "Measurement",
+     "subtitle": "Geometry · Measurement",
      "paper": "quiz-g4-priority/w25.pdf",
      "key": "quiz-g4-priority/w25-key.pdf",
      "html": "quiz-g4-priority/w25.html",
      "key_html": "quiz-g4-priority/w25-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
+       "slug": "g4-lengths-and-angles-in-shapes",
+       "id": "G4_Lengths_and_angles_in_shapes",
+       "title": "Lengths and angles in shapes"
+      },
+      {
        "slug": "g3-write-money-using-decimals",
        "id": "G3_Write_money_using_decimals",
        "title": "Write money using decimals"
-      },
-      {
-       "slug": "g3-understand-angles-as-turns",
-       "id": "G3_Understand_angles_as_turns",
-       "title": "Understand angles as turns"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -7396,15 +7539,76 @@
         "where": "quiz-g4-priority W25 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W25 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
        "id": "quiz-g4-priority-w25-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.G.A.2",
+        "4.MD.C.7"
+       ],
+       "prompt": "Circle the size of angle a.",
+       "form_prompt": "Circle the size of angle a.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 45°",
+        "b) 90°",
+        "c) 180°"
+       ],
+       "answer": "a) 45°",
+       "accept": [
+        "a) 45°",
+        "a",
+        "45°"
+       ],
+       "paper_answer": "a) 45°",
+       "answer_full": "a) 45°",
+       "points": 1,
+       "help": "Circle the size of angle a. Is it a) 45°, b) 90° or c) 180°?",
+       "read_aloud": "Circle the size of angle a. Is it a) 45°, b) 90° or c) 180°?",
+       "model_boxes": false,
+       "answer_line": "a) 45° b) 90° c) 180°",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-priority/w25.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "slug": "g4-lengths-and-angles-in-shapes",
+        "week": "W25",
+        "problem": "You Do 3",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-priority-w25-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -7433,7 +7637,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w25.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G3_Write_money_using_decimals",
@@ -7453,86 +7657,39 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w25-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.MD.C.5"
-       ],
-       "prompt": "I face north. I make a half turn. Which way do I face now?",
-       "form_prompt": "I face north. I make a half turn. Which way do I face now? I face ___.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "south",
-       "accept": [
-        "south",
-        "South",
-        "S",
-        "s"
-       ],
-       "paper_answer": "south",
-       "answer_full": "south",
-       "points": 1,
-       "help": "I face north. I make a half turn. Which way do I face now?",
-       "read_aloud": "I face north. I make a half turn. Which way do I face now?",
-       "model_boxes": false,
-       "answer_line": "I face ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w25.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G3_Understand_angles_as_turns",
-        "title": "Understand angles as turns",
-        "url": "/lessons/g3-understand-angles-as-turns/",
-        "slug": "g3-understand-angles-as-turns",
-        "week": "W25",
-        "problem": "Exit ticket 2",
-        "helper": "compass4"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g4-priority-w25-3",
        "n": 3,
        "section": "review",
        "review_of": {
         "week": 24,
         "gap": 1,
-        "lesson": "G4_Lengths_and_angles_in_shapes"
+        "lesson": "G4_Lines_of_symmetry"
        },
        "ccss": [
-        "4.G.A.2",
-        "4.MD.C.7"
+        "4.G.A.3"
        ],
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 4",
+       "prompt": "Circle all the shapes with more than 1 line of symmetry.",
+       "form_prompt": "Circle all the shapes with more than 1 line of symmetry.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": "B; D",
        "accept": [
-        "4; 4",
-        "4, 4"
+        "B",
+        "D"
        ],
-       "paper_answer": "4",
-       "answer_full": "4; 4",
+       "paper_answer": "B and D",
+       "answer_full": "B and D",
        "points": 1,
-       "help": "Find the missing lengths a and b.",
-       "read_aloud": "Find the missing lengths a and b.",
+       "help": "Circle all the shapes with more than 1 line of symmetry. Is it A, B, C or D?",
+       "read_aloud": "Circle all the shapes with more than 1 line of symmetry. Is it A, B, C or D?",
        "model_boxes": false,
-       "answer_line": "a = ___ cm b = ___ cm",
+       "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7541,13 +7698,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "slug": "g4-lengths-and-angles-in-shapes",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "slug": "g4-lines-of-symmetry",
         "week": "W24",
-        "problem": "You Do 4",
-        "helper": "lshape"
+        "problem": "You Do 6",
+        "helper": "shapes_row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7555,7 +7712,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g4-priority-w25-4",
@@ -7564,14 +7722,13 @@
        "review_of": {
         "week": 21,
         "gap": 4,
-        "lesson": "G4_Draw_lines_and_angles_accurately"
+        "lesson": "G3_Understand_angles_as_turns"
        },
        "ccss": [
-        "4.G.A.1",
-        "4.MD.C.6"
+        "4.MD.C.5"
        ],
-       "prompt": "Draw a 175° angle. The vertex is the red dot.",
-       "form_prompt": "Draw a 175° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the size of the turn.",
+       "form_prompt": "Circle the size of the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -7579,13 +7736,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "An obtuse angle of 175°",
-       "answer_full": "An obtuse angle of 175°",
+       "paper_answer": "half turn",
+       "answer_full": "half turn",
        "points": 1,
-       "help": "Draw a 175° angle. The vertex is the red dot.",
-       "read_aloud": "Draw a 175° angle. The vertex is the red dot.",
+       "help": "Circle the size of the turn.",
+       "read_aloud": "Circle the size of the turn.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "quarter half three-quarter",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7594,57 +7751,45 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Draw_lines_and_angles_accurately",
-        "title": "Draw lines and angles accurately",
-        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "slug": "g4-draw-lines-and-angles-accurately",
+        "id": "G3_Understand_angles_as_turns",
+        "title": "Understand angles as turns",
+        "url": "/lessons/g3-understand-angles-as-turns/",
+        "slug": "g3-understand-angles-as-turns",
         "week": "W21",
-        "problem": "You Do 5",
-        "helper": "SL"
+        "problem": "You Do 1",
+        "helper": "turn"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "145": "175"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       }
      ],
-     "topic": "Money as decimals; angles as turns"
+     "topic": "Lengths and angles in shapes; money as decimals"
     },
     "w26": {
      "name": "Week 1 quiz",
      "week": 26,
      "unit_week": 1,
      "block": "Measurement & Data",
-     "subtitle": "Geometry",
+     "subtitle": "Geometry · Measurement",
      "paper": "quiz-g4-priority/w26.pdf",
      "key": "quiz-g4-priority/w26-key.pdf",
      "html": "quiz-g4-priority/w26.html",
      "key_html": "quiz-g4-priority/w26-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g3-identify-angles",
-       "id": "G3_Identify_angles",
-       "title": "Identify angles"
-      },
-      {
-       "slug": "g4-understand-and-use-degrees",
-       "id": "G4_Understand_and_use_degrees",
-       "title": "Understand and use degrees"
-      },
-      {
-       "slug": "g4-measure-angles-up-to-180",
-       "id": "G4_Measure_angles_up_to_180",
-       "title": "Measure angles up to 180°"
+       "slug": "g4-calculate-angles-around-a-point",
+       "id": "G4_Calculate_angles_around_a_point",
+       "title": "Calculate angles around a point"
       },
       {
        "slug": "g4-perimeter-of-rectangles",
@@ -7654,8 +7799,26 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W26",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W26",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W26 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
        {
         "level": "WARN",
         "where": "quiz-g4-priority W26 2",
@@ -7664,19 +7827,13 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g4-priority W26 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g4-priority W26 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W26 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-priority W26 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -7691,24 +7848,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.G.A.1"
+        "4.MD.C.7"
        ],
-       "prompt": "Draw 4 acute angles.",
-       "form_prompt": "Draw 4 acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Find angle a.",
+       "form_prompt": "Find angle a. a = ___ °",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "300",
        "accept": [
-        "1"
+        "300"
        ],
-       "paper_answer": "4 angles less than a right angle",
-       "answer_full": "4 angles less than a right angle",
+       "paper_answer": "300",
+       "answer_full": "300",
        "points": 1,
-       "help": "Draw 4 acute angles.",
-       "read_aloud": "Draw 4 acute angles.",
+       "help": "Find angle a.",
+       "read_aloud": "Find angle a.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a = ___ °",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7717,64 +7874,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G3_Identify_angles",
-        "title": "Identify angles",
-        "url": "/lessons/g3-identify-angles/",
-        "slug": "g3-identify-angles",
+        "id": "G4_Calculate_angles_around_a_point",
+        "title": "Calculate angles around a point",
+        "url": "/lessons/g4-calculate-angles-around-a-point/",
+        "slug": "g4-calculate-angles-around-a-point",
         "week": "W26",
-        "problem": "You Do 4",
-        "helper": "draw_space"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2": "4"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-priority-w26-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "prompt": "Ali faces east. Ali turns 180°. Which way does Ali face now?",
-       "form_prompt": "Ali faces east. Ali turns 180°. Which way does Ali face now? Ali faces ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "west",
-       "accept": [
-        "west"
-       ],
-       "paper_answer": "west",
-       "answer_full": "west",
-       "points": 1,
-       "help": "Ali faces east. Ali turns 180°. Which way does Ali face now?",
-       "read_aloud": "Ali faces east. Ali turns 180°. Which way does Ali face now?",
-       "model_boxes": false,
-       "answer_line": "Ali faces ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w26.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G4_Understand_and_use_degrees",
-        "title": "Understand and use degrees",
-        "url": "/lessons/g4-understand-and-use-degrees/",
-        "slug": "g4-understand-and-use-degrees",
-        "week": "W26",
-        "problem": "You Do 3",
-        "helper": "compass4"
+        "problem": "You Do 1",
+        "helper": "around"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7785,58 +7891,8 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w26-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.MD.C.6"
-       ],
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. The angle is ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "50",
-       "accept": [
-        "50"
-       ],
-       "paper_answer": "50°",
-       "answer_full": "50°",
-       "points": 1,
-       "help": "Measure the angle.",
-       "read_aloud": "Measure the angle.",
-       "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w26.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "slug": "g4-measure-angles-up-to-180",
-        "week": "W26",
-        "problem": "You Do 1",
-        "helper": "P"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "60": "50"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-priority-w26-4",
-       "n": 4,
+       "id": "quiz-g4-priority-w26-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -7888,49 +7944,55 @@
        "multi": true
       },
       {
-       "id": "quiz-g4-priority-w26-5",
-       "n": 5,
+       "id": "quiz-g4-priority-w26-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 24,
         "gap": 2,
-        "lesson": "G4_Lengths_and_angles_in_shapes"
+        "lesson": "G4_Lines_of_symmetry"
        },
        "ccss": [
-        "4.G.A.2",
-        "4.MD.C.7"
+        "4.G.A.3"
        ],
-       "prompt": "The shape is made of 3 equilateral triangles. Find angle a.",
-       "form_prompt": "The shape is made of 3 equilateral triangles. Find angle a. a = ___ °",
+       "prompt": "How many lines of symmetry does this pentagon have? Circle one.",
+       "form_prompt": "How many lines of symmetry does this pentagon have? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "120",
-       "accept": [
-        "120"
+       "kind": "choice",
+       "choices": [
+        "a) 1",
+        "b) 2",
+        "c) 4",
+        "d) 5"
        ],
-       "paper_answer": "120",
-       "answer_full": "120",
+       "answer": "d) 5",
+       "accept": [
+        "d) 5",
+        "d",
+        "5"
+       ],
+       "paper_answer": "d) 5",
+       "answer_full": "d) 5",
        "points": 1,
-       "help": "The shape is made of 3 equilateral triangles. Find angle a.",
-       "read_aloud": "The shape is made of 3 equilateral triangles. Find angle a.",
+       "help": "How many lines of symmetry does this pentagon have? Circle one. Is it a) 1, b) 2, c) 4 or d) 5?",
+       "read_aloud": "How many lines of symmetry does this pentagon have? Circle one. Is it a) 1, b) 2, c) 4 or d) 5?",
        "model_boxes": false,
-       "answer_line": "a = ___ °",
+       "answer_line": "a) 1 b) 2 c) 4 d) 5",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w26.html",
-        "cell": "youdo-4"
+        "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "slug": "g4-lengths-and-angles-in-shapes",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "slug": "g4-lines-of-symmetry",
         "week": "W24",
         "problem": "You Do 5",
-        "helper": "trap3"
+        "helper": "sshape"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7941,48 +8003,49 @@
        }
       },
       {
-       "id": "quiz-g4-priority-w26-6",
-       "n": 6,
+       "id": "quiz-g4-priority-w26-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 22,
         "gap": 4,
-        "lesson": "G4_Points_lines_line_segments_and_rays"
+        "lesson": "G4_Understand_and_use_degrees"
        },
        "ccss": [
-        "4.G.A.1"
+        "4.MD.C.5",
+        "4.MD.C.6"
        ],
-       "prompt": "Draw a line through J and K.",
-       "form_prompt": "Draw a line through J and K. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Sara faces north. Sara turns clockwise to face west. How many degrees does Sara turn?",
+       "form_prompt": "Sara faces north. Sara turns clockwise to face west. How many degrees does Sara turn? Sara turns ___ °.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "270",
        "accept": [
-        "1"
+        "270"
        ],
-       "paper_answer": "A line through J and K with an arrow at each end",
-       "answer_full": "A line through J and K with an arrow at each end",
+       "paper_answer": "270°",
+       "answer_full": "270°",
        "points": 1,
-       "help": "Draw a line through J and K.",
-       "read_aloud": "Draw a line through J and K.",
+       "help": "Sara faces north. Sara turns clockwise to face west. How many degrees does Sara turn?",
+       "read_aloud": "Sara faces north. Sara turns clockwise to face west. How many degrees does Sara turn?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Sara turns ___ °.",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-priority/w26.html",
-        "cell": "youdo-5"
+        "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Points_lines_line_segments_and_rays",
-        "title": "Points, lines, line segments and rays",
-        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "slug": "g4-points-lines-line-segments-and-rays",
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "slug": "g4-understand-and-use-degrees",
         "week": "W22",
-        "problem": "You Do 5",
-        "helper": "dotpaper"
+        "problem": "Exit ticket 2",
+        "helper": "compass4"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7993,20 +8056,20 @@
        }
       }
      ],
-     "topic": "Measure angles; perimeter of rectangles"
+     "topic": "Angles around a point; perimeter of rectangles"
     },
     "w27": {
      "name": "Week 2 quiz",
      "week": 27,
      "unit_week": 2,
      "block": "Measurement & Data",
-     "subtitle": "Measurement · Geometry",
+     "subtitle": "Measurement",
      "paper": "quiz-g4-priority/w27.pdf",
      "key": "quiz-g4-priority/w27-key.pdf",
      "html": "quiz-g4-priority/w27.html",
      "key_html": "quiz-g4-priority/w27-key.html",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 1,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -8015,28 +8078,29 @@
        "slug": "g4-area-of-rectangles",
        "id": "G4_Area_of_rectangles",
        "title": "Area of rectangles"
-      },
-      {
-       "slug": "g4-calculate-angles-around-a-point",
-       "id": "G4_Calculate_angles_around_a_point",
-       "title": "Calculate angles around a point"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g4-priority W27",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W27",
         "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-priority W27",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -8052,13 +8116,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g4-priority W27 4",
+        "where": "quiz-g4-priority W27 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -8115,27 +8179,31 @@
       {
        "id": "quiz-g4-priority-w27-2",
        "n": 2,
-       "section": "week",
-       "review_of": null,
+       "section": "review",
+       "review_of": {
+        "week": 26,
+        "gap": 1,
+        "lesson": "G4_Calculate_angles_around_a_point"
+       },
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find angle x.",
-       "form_prompt": "Find angle x. x = ___ °",
+       "prompt": "Find angle b.",
+       "form_prompt": "Find angle b. b = ___ °",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "180",
+       "answer": "190",
        "accept": [
-        "180"
+        "190"
        ],
-       "paper_answer": "180",
-       "answer_full": "180",
+       "paper_answer": "190",
+       "answer_full": "190",
        "points": 1,
-       "help": "Find angle x.",
-       "read_aloud": "Find angle x.",
+       "help": "Find angle b.",
+       "read_aloud": "Find angle b.",
        "model_boxes": false,
-       "answer_line": "x = ___ °",
+       "answer_line": "b = ___ °",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8148,8 +8216,8 @@
         "title": "Calculate angles around a point",
         "url": "/lessons/g4-calculate-angles-around-a-point/",
         "slug": "g4-calculate-angles-around-a-point",
-        "week": "W27",
-        "problem": "Exit ticket 1",
+        "week": "W26",
+        "problem": "You Do 2",
         "helper": "around"
        },
        "how": "as in the lesson, no number to change",
@@ -8165,27 +8233,28 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 26,
-        "gap": 1,
-        "lesson": "G3_Identify_angles"
+        "week": 23,
+        "gap": 4,
+        "lesson": "G4_Sort_shapes_by_lines_and_angles"
        },
        "ccss": [
-        "4.G.A.1"
+        "4.G.A.2"
        ],
-       "prompt": "Draw 3 acute angles.",
-       "form_prompt": "Draw 3 acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Which shape has no parallel sides? Write the letter.",
+       "form_prompt": "Which shape has no parallel sides? Write the letter.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "B",
        "accept": [
-        "1"
+        "B",
+        "b"
        ],
-       "paper_answer": "3 angles less than a right angle",
-       "answer_full": "3 angles less than a right angle",
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Draw 3 acute angles.",
-       "read_aloud": "Draw 3 acute angles.",
+       "help": "Which shape has no parallel sides? Write the letter. What number is missing in box?",
+       "read_aloud": "Which shape has no parallel sides? Write the letter. What number is missing in box?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -8196,73 +8265,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G3_Identify_angles",
-        "title": "Identify angles",
-        "url": "/lessons/g3-identify-angles/",
-        "slug": "g3-identify-angles",
-        "week": "W26",
-        "problem": "You Do 4",
-        "helper": "draw_space"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2": "3"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-priority-w27-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 23,
-        "gap": 4,
-        "lesson": "G4_Lines_of_symmetry"
-       },
-       "ccss": [
-        "4.G.A.3"
-       ],
-       "prompt": "Circle all the shapes with more than 1 line of symmetry.",
-       "form_prompt": "Circle all the shapes with more than 1 line of symmetry.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-       ],
-       "answer": "B; D",
-       "accept": [
-        "B",
-        "D"
-       ],
-       "paper_answer": "B and D",
-       "answer_full": "B and D",
-       "points": 1,
-       "help": "Circle all the shapes with more than 1 line of symmetry. Is it A, B, C or D?",
-       "read_aloud": "Circle all the shapes with more than 1 line of symmetry. Is it A, B, C or D?",
-       "model_boxes": false,
-       "answer_line": "A B C D",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-priority/w27.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "slug": "g4-lines-of-symmetry",
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "slug": "g4-sort-shapes-by-lines-and-angles",
         "week": "W23",
-        "problem": "You Do 6",
-        "helper": "shapes_row"
+        "problem": "You Do 3",
+        "helper": "shapes"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8270,11 +8279,10 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       }
      ],
-     "topic": "Area of rectangles; angles around a point"
+     "topic": "Area of rectangles"
     },
     "w28": {
      "name": "Week 3 quiz",
@@ -8300,7 +8308,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -8328,6 +8336,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g4-priority W28 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g4-priority W28 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -8346,14 +8360,13 @@
         "4.MD.A.2"
        ],
        "prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take.",
-       "form_prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. What time does this bus leave the Sports Club? The bus at ___",
+       "form_prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. The bus at ___",
        "form": "as on paper",
        "kind": "time",
        "choices": [],
        "answer": "07:12",
        "accept": [
-        "07:12",
-        "7:12"
+        "07:12"
        ],
        "paper_answer": "07:12",
        "answer_full": "07:12 (it arrives at 07:35)",
@@ -8393,27 +8406,27 @@
        "review_of": {
         "week": 26,
         "gap": 2,
-        "lesson": "G4_Measure_angles_up_to_180"
+        "lesson": "G4_Calculate_angles_around_a_point"
        },
        "ccss": [
-        "4.MD.C.6"
+        "4.MD.C.7"
        ],
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. The angle is ___ °.",
+       "prompt": "Find angle c.",
+       "form_prompt": "Find angle c. c = ___ °",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "10",
+       "answer": "90",
        "accept": [
-        "10"
+        "90"
        ],
-       "paper_answer": "10°",
-       "answer_full": "10°",
+       "paper_answer": "90",
+       "answer_full": "90",
        "points": 1,
-       "help": "Measure the angle.",
-       "read_aloud": "Measure the angle.",
+       "help": "Find angle c.",
+       "read_aloud": "Find angle c.",
        "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
+       "answer_line": "c = ___ °",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8422,19 +8435,17 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "slug": "g4-measure-angles-up-to-180",
+        "id": "G4_Calculate_angles_around_a_point",
+        "title": "Calculate angles around a point",
+        "url": "/lessons/g4-calculate-angles-around-a-point/",
+        "slug": "g4-calculate-angles-around-a-point",
         "week": "W26",
-        "problem": "You Do 2",
-        "helper": "P"
+        "problem": "You Do 3",
+        "helper": "around"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "30": "10"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8447,28 +8458,33 @@
        "review_of": {
         "week": 24,
         "gap": 4,
-        "lesson": "G4_Lengths_and_angles_in_shapes"
+        "lesson": "G4_Lines_of_symmetry"
        },
        "ccss": [
-        "4.MD.A.3"
+        "4.G.A.3"
        ],
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 4",
+       "prompt": "Circle all the shapes with more than 1 line of symmetry.",
+       "form_prompt": "Circle all the shapes with more than 1 line of symmetry.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": "B; D",
        "accept": [
-        "5; 4",
-        "5, 4"
+        "B",
+        "D"
        ],
-       "paper_answer": "4",
-       "answer_full": "5; 4",
+       "paper_answer": "B and D",
+       "answer_full": "B and D",
        "points": 1,
-       "help": "Find the missing lengths a and b.",
-       "read_aloud": "Find the missing lengths a and b.",
+       "help": "Circle all the shapes with more than 1 line of symmetry. Is it A, B, C or D?",
+       "read_aloud": "Circle all the shapes with more than 1 line of symmetry. Is it A, B, C or D?",
        "model_boxes": false,
-       "answer_line": "a = ___ cm b = ___ cm",
+       "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8477,13 +8493,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "slug": "g4-lengths-and-angles-in-shapes",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "slug": "g4-lines-of-symmetry",
         "week": "W24",
-        "problem": "Exit ticket 2",
-        "helper": "lshape"
+        "problem": "You Do 6",
+        "helper": "shapes_row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8491,7 +8507,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ],
      "topic": "Read schedules"
@@ -8542,8 +8559,8 @@
        {
         "level": "WARN",
         "where": "quiz-g4-priority W29 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -8576,22 +8593,22 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "form_prompt": "Find the whole angle. 30 + 30 + 30 = ___",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 30 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "90",
+       "answer": "60",
        "accept": [
-        "90"
+        "60"
        ],
-       "paper_answer": "30° + 30° + 30° = 90°",
-       "answer_full": "30° + 30° + 30° = 90°",
+       "paper_answer": "60°",
+       "answer_full": "60°",
        "points": 1,
-       "help": "Find the whole angle. What is 30 plus 30 plus 30?",
-       "read_aloud": "Find the whole angle. What is 30 plus 30 plus 30?",
+       "help": "Find the missing angle. What is 90 minus 30?",
+       "read_aloud": "Find the missing angle. What is 90 minus 30?",
        "model_boxes": false,
-       "answer_line": "30 + 30 + 30 = ___",
+       "answer_line": "90 − 30 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8605,12 +8622,15 @@
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
         "week": "W29",
-        "problem": "You Do 6",
+        "problem": "You Do 2",
         "helper": "A"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "40": "30",
+        "50": "60"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8726,27 +8746,30 @@
        "review_of": {
         "week": 25,
         "gap": 4,
-        "lesson": "G3_Understand_angles_as_turns"
+        "lesson": "G3_Write_money_using_decimals"
        },
        "ccss": [
-        "4.MD.C.5"
+        "4.MD.A.2",
+        "4.NF.C.6"
        ],
-       "prompt": "Circle the size of the turn.",
-       "form_prompt": "Circle the size of the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "The square is QR 1. Each small square is 1 dh. Write the shaded amount.",
+       "form_prompt": "The square is QR 1. Each small square is 1 dh. Write the shaded amount. QR ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "0.76",
        "accept": [
-        "1"
+        "0.76",
+        ".76",
+        "QR 0.76"
        ],
-       "paper_answer": "half turn",
-       "answer_full": "half turn",
+       "paper_answer": "QR 0.76",
+       "answer_full": "QR 0.76",
        "points": 1,
-       "help": "Circle the size of the turn.",
-       "read_aloud": "Circle the size of the turn.",
+       "help": "The square is QR 1. Each small square is 1 dh. Write the shaded amount.",
+       "read_aloud": "The square is QR 1. Each small square is 1 dh. Write the shaded amount.",
        "model_boxes": false,
-       "answer_line": "quarter half three-quarter",
+       "answer_line": "QR ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8755,13 +8778,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G3_Understand_angles_as_turns",
-        "title": "Understand angles as turns",
-        "url": "/lessons/g3-understand-angles-as-turns/",
-        "slug": "g3-understand-angles-as-turns",
+        "id": "G3_Write_money_using_decimals",
+        "title": "Write money using decimals",
+        "url": "/lessons/g3-write-money-using-decimals/",
+        "slug": "g3-write-money-using-decimals",
         "week": "W25",
-        "problem": "You Do 1",
-        "helper": "turn"
+        "problem": "You Do 3",
+        "helper": "hsq"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8808,7 +8831,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -8837,6 +8860,12 @@
        {
         "level": "WARN",
         "where": "quiz-g4-priority W30 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-priority W30 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -8890,7 +8919,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8906,22 +8935,22 @@
         "4.MD.A.1"
        ],
        "prompt": "Convert.",
-       "form_prompt": "Convert. 12 m = ___ mm",
-       "form": "as on paper",
+       "form_prompt": "Convert. 47 m = ___ mm",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "12,000",
+       "answer": "47,000",
        "accept": [
-        "12,000",
-        "12000"
+        "47,000",
+        "47000"
        ],
-       "paper_answer": "12,000 mm",
-       "answer_full": "12,000 mm",
+       "paper_answer": "47,000",
+       "answer_full": "47,000",
        "points": 1,
        "help": "Convert.",
        "read_aloud": "Convert.",
        "model_boxes": false,
-       "answer_line": "12 m = ___ mm",
+       "answer_line": "47 m = ___ mm",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -8932,7 +8961,7 @@
         "url": "/lessons/g4-millimetres-and-millilitres/",
         "slug": "g4-millimetres-and-millilitres",
         "week": "W30",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -9047,13 +9076,13 @@
        "review_of": {
         "week": 26,
         "gap": 4,
-        "lesson": "G4_Measure_angles_up_to_180"
+        "lesson": "G4_Calculate_angles_around_a_point"
        },
        "ccss": [
-        "4.MD.C.6"
+        "4.MD.C.7"
        ],
-       "prompt": "Measure the angle to the nearest 5°.",
-       "form_prompt": "Measure the angle to the nearest 5°. The angle is ___ °.",
+       "prompt": "Find angle w.",
+       "form_prompt": "Find angle w. w = ___ °",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -9061,13 +9090,13 @@
        "accept": [
         "145"
        ],
-       "paper_answer": "145°",
-       "answer_full": "145°",
+       "paper_answer": "145",
+       "answer_full": "145 (145 + 70 = 215; 360 − 215 = 145)",
        "points": 1,
-       "help": "Measure the angle to the nearest 5°.",
-       "read_aloud": "Measure the angle to the nearest 5°.",
+       "help": "Find angle w.",
+       "read_aloud": "Find angle w.",
        "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
+       "answer_line": "w = ___ °",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -9076,19 +9105,17 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "slug": "g4-measure-angles-up-to-180",
+        "id": "G4_Calculate_angles_around_a_point",
+        "title": "Calculate angles around a point",
+        "url": "/lessons/g4-calculate-angles-around-a-point/",
+        "slug": "g4-calculate-angles-around-a-point",
         "week": "W26",
         "problem": "You Do 4",
-        "helper": "P"
+        "helper": "around"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "135": "145"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -9176,7 +9203,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 4
      },
      "items": [
       {
@@ -9187,29 +9214,22 @@
        "ccss": [
         "4.MD.A.1"
        ],
-       "prompt": "What is the best estimate for a school day? Circle.",
-       "form_prompt": "What is the best estimate for a school day? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 6 seconds",
-        "b) 6 minutes",
-        "c) 6 hours",
-        "d) 6 weeks"
-       ],
-       "answer": "c) 6 hours",
+       "prompt": "Convert 6 weeks to days.",
+       "form_prompt": "Convert 6 weeks to days. 6 weeks = ___ days",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "42",
        "accept": [
-        "c) 6 hours",
-        "c",
-        "6 hours"
+        "42"
        ],
-       "paper_answer": "c) 6 hours",
-       "answer_full": "c) 6 hours",
+       "paper_answer": "42",
+       "answer_full": "42",
        "points": 1,
-       "help": "What is the best estimate for a school day? Circle. Is it a) 6 seconds, b) 6 minutes, c) 6 hours or d) 6 weeks?",
-       "read_aloud": "What is the best estimate for a school day? Circle. Is it a) 6 seconds, b) 6 minutes, c) 6 hours or d) 6 weeks?",
+       "help": "Convert 6 weeks to days.",
+       "read_aloud": "Convert 6 weeks to days.",
        "model_boxes": false,
-       "answer_line": "a) 6 seconds b) 6 minutes c) 6 hours d) 6 weeks",
+       "answer_line": "6 weeks = ___ days",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -9220,11 +9240,11 @@
         "url": "/lessons/g4-convert-units-of-time/",
         "slug": "g4-convert-units-of-time",
         "week": "W31",
-        "problem": "You Do 6",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -9386,33 +9406,22 @@
        "ccss": [
         "4.MD.A.1"
        ],
-       "prompt": "Order from shortest to longest.",
-       "form_prompt": "Order from shortest to longest. 2 m · 150 cm · 1,800 mm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "150 cm; 1,800 mm; 2 m",
+       "answer": "1",
        "accept": [
-        "150 cm; 1,800 mm; 2 m",
-        "150 cm, 1,800 mm, 2 m",
-        "150 cm; 1800 mm; 2 m",
-        "150 cm, 1800 mm, 2 m",
-        "150; 1,800; 2",
-        "150, 1,800, 2",
-        "150; 1800; 2",
-        "150, 1800, 2",
-        "150cm; 1800mm; 2m",
-        "150cm, 1800mm, 2m",
-        "150cm; 1,800mm; 2m",
-        "150cm, 1,800mm, 2m"
+        "1"
        ],
-       "paper_answer": "150 cm, 1,800 mm, 2 m",
-       "answer_full": "150 cm, 1,800 mm, 2 m",
+       "paper_answer": "True, False, True",
+       "answer_full": "True, False, True",
        "points": 1,
-       "help": "Order from shortest to longest. What numbers are missing in the number sentence?",
-       "read_aloud": "Order from shortest to longest. What numbers are missing in the number sentence?",
+       "help": "Circle True or False.",
+       "read_aloud": "Circle True or False.",
        "model_boxes": false,
-       "answer_line": "2 m · 150 cm · 1,800 mm ___ , ___ , ___",
+       "answer_line": "1 m = 1,000 mm True False 50 cm = 5 m True False 2 km = 2,000 m True False",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -9423,7 +9432,7 @@
         "url": "/lessons/g4-convert-units-of-length/",
         "slug": "g4-convert-units-of-length",
         "week": "W30",
-        "problem": "You Do 6",
+        "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -9441,27 +9450,30 @@
        "review_of": {
         "week": 27,
         "gap": 4,
-        "lesson": "G4_Calculate_angles_around_a_point"
+        "lesson": "G4_Area_of_rectangles"
        },
        "ccss": [
-        "4.MD.C.7"
+        "4.MD.A.3"
        ],
-       "prompt": "Find angle x.",
-       "form_prompt": "Find angle x. x = ___ °",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "150",
+       "answer": "9; 4; 36; 36",
        "accept": [
-        "150"
+        "9; 4; 36; 36",
+        "9, 4, 36, 36",
+        "4; 9; 36; 36",
+        "4, 9, 36, 36"
        ],
-       "paper_answer": "150",
-       "answer_full": "150",
+       "paper_answer": "36 square m",
+       "answer_full": "9 × 4 = 36. 36 square m.",
        "points": 1,
-       "help": "Find angle x.",
-       "read_aloud": "Find angle x.",
+       "help": "Find the area of the rectangle. What numbers are missing in the number sentence?",
+       "read_aloud": "Find the area of the rectangle. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "x = ___ °",
+       "answer_line": "___ × ___ = ___ Area = ___ square m",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -9470,13 +9482,13 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G4_Calculate_angles_around_a_point",
-        "title": "Calculate angles around a point",
-        "url": "/lessons/g4-calculate-angles-around-a-point/",
-        "slug": "g4-calculate-angles-around-a-point",
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "slug": "g4-area-of-rectangles",
         "week": "W27",
-        "problem": "Exit ticket 2",
-        "helper": "around"
+        "problem": "You Do 4",
+        "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -11707,26 +11719,5 @@
   }
  },
  "pacing": "priority",
- "left_out": [
-  {
-   "lesson": "g4-partition-numbers-to-1000000",
-   "week": 3,
-   "why": "no lesson def or not published"
-  },
-  {
-   "lesson": "g4-read-and-interpret-timetables",
-   "week": 28,
-   "why": "no lesson def or not published"
-  },
-  {
-   "lesson": "g4-convert-between-metric-and-imperial-units",
-   "week": 31,
-   "why": "no lesson def or not published"
-  },
-  {
-   "lesson": "g4-calculate-with-timetables",
-   "week": 32,
-   "why": "no lesson def or not published"
-  }
- ]
+ "left_out": []
 }

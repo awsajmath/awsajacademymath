@@ -2932,7 +2932,9 @@
        "G1_Count_objects_to_100_by_making_10s",
        "G1_Recognise_tens_and_ones",
        "G1_Use_a_place_value_chart",
+       "G1_Partition_numbers_to_100",
        "G1_Write_numbers_to_100_in_words",
+       "G1_Flexibly_partition_numbers_to_100",
        "G1_Write_numbers_to_100_in_expanded_form",
        "G1_10s_on_the_number_line_to_100",
        "G1_10s_and_1s_on_the_number_line_to_100",
@@ -2966,7 +2968,9 @@
        "G1_Count_objects_to_100_by_making_10s",
        "G1_Recognise_tens_and_ones",
        "G1_Use_a_place_value_chart",
+       "G1_Partition_numbers_to_100",
        "G1_Write_numbers_to_100_in_words",
+       "G1_Flexibly_partition_numbers_to_100",
        "G1_Write_numbers_to_100_in_expanded_form",
        "G1_10s_on_the_number_line_to_100",
        "G1_10s_and_1s_on_the_number_line_to_100",
@@ -4490,16 +4494,19 @@
       "G2"
      ],
      "skills": [
+      "Multiply by 10",
       "Multiply and divide by 6",
       "6 times-table and division facts"
      ],
-     "items": 6,
-     "thin": false
+     "items": 8,
+     "thin": true
     },
     "versions": {
      "standard": {
       "test_week": "W10",
       "lessons": [
+       "G3_Multiply_by_10",
+       "G3_Related_facts_multiplication_and_division",
        "G3_Multiples_of_3",
        "G3_Multiply_and_divide_by_6",
        "G3_6_times_table_and_division_facts",
@@ -4515,7 +4522,7 @@
         "paper": "g3-multiplication-and-division-a/standard-pre.pdf",
         "key": "g3-multiplication-and-division-a/standard-pre-key.pdf",
         "items": 8,
-        "pages": 5
+        "pages": 6
        },
        "post": {
         "paper": "g3-multiplication-and-division-a/standard-post.pdf",
@@ -4528,6 +4535,8 @@
      "priority": {
       "test_week": "W10",
       "lessons": [
+       "G3_Multiply_by_10",
+       "G3_Related_facts_multiplication_and_division",
        "G3_Multiples_of_3",
        "G3_Multiply_and_divide_by_6",
        "G3_6_times_table_and_division_facts",
@@ -4542,7 +4551,7 @@
         "paper": "g3-multiplication-and-division-a/priority-pre.pdf",
         "key": "g3-multiplication-and-division-a/priority-pre-key.pdf",
         "items": 8,
-        "pages": 5
+        "pages": 6
        },
        "post": {
         "paper": "g3-multiplication-and-division-a/priority-post.pdf",
@@ -4555,6 +4564,8 @@
      "essential": {
       "test_week": "W10",
       "lessons": [
+       "G3_Multiply_by_10",
+       "G3_Related_facts_multiplication_and_division",
        "G3_Multiples_of_3",
        "G3_Multiply_and_divide_by_6",
        "G3_6_times_table_and_division_facts",
@@ -4567,13 +4578,13 @@
        "pre": {
         "paper": "g3-multiplication-and-division-a/essential-pre.pdf",
         "key": "g3-multiplication-and-division-a/essential-pre-key.pdf",
-        "items": 7,
-        "pages": 4
+        "items": 8,
+        "pages": 6
        },
        "post": {
         "paper": "g3-multiplication-and-division-a/essential-post.pdf",
         "key": "g3-multiplication-and-division-a/essential-post-key.pdf",
-        "items": 7,
+        "items": 8,
         "pages": 2
        }
       }
@@ -4593,20 +4604,17 @@
       "G2"
      ],
      "skills": [
-      "Multiply by 10",
       "Multiply by 1 and 0",
       "One-step multiplication and division word problems",
       "Factor pairs"
      ],
-     "items": 10,
+     "items": 8,
      "thin": true
     },
     "versions": {
      "standard": {
       "test_week": "W13",
       "lessons": [
-       "G3_Multiply_by_10",
-       "G3_Related_facts_multiplication_and_division",
        "G3_Multiply_by_1_and_0",
        "G3_Divide_a_number_by_1_and_itself",
        "G3_One_step_multiplication_and_division_word_problems",
@@ -4634,8 +4642,6 @@
      "priority": {
       "test_week": "W13",
       "lessons": [
-       "G3_Multiply_by_10",
-       "G3_Related_facts_multiplication_and_division",
        "G3_Factor_pairs",
        "G3_One_step_multiplication_and_division_word_problems",
        "G3_Correspondence_problems",
@@ -4645,22 +4651,20 @@
        "pre": {
         "paper": "g3-multiplication-and-division-b/priority-pre.pdf",
         "key": "g3-multiplication-and-division-b/priority-pre-key.pdf",
-        "items": 6,
-        "pages": 6
+        "items": 8,
+        "pages": 5
        },
        "post": {
         "paper": "g3-multiplication-and-division-b/priority-post.pdf",
         "key": "g3-multiplication-and-division-b/priority-post-key.pdf",
-        "items": 6,
-        "pages": 2
+        "items": 8,
+        "pages": 3
        }
       }
      },
      "essential": {
       "test_week": "W13",
       "lessons": [
-       "G3_Multiply_by_10",
-       "G3_Related_facts_multiplication_and_division",
        "G3_One_step_multiplication_and_division_word_problems",
        "G3_Factor_pairs",
        "G3_Divide_2digit_by_1digit_1"
@@ -4669,13 +4673,13 @@
        "pre": {
         "paper": "g3-multiplication-and-division-b/essential-pre.pdf",
         "key": "g3-multiplication-and-division-b/essential-pre-key.pdf",
-        "items": 5,
+        "items": 6,
         "pages": 5
        },
        "post": {
         "paper": "g3-multiplication-and-division-b/essential-post.pdf",
         "key": "g3-multiplication-and-division-b/essential-post-key.pdf",
-        "items": 5,
+        "items": 6,
         "pages": 2
        }
       }
@@ -7868,11 +7872,6 @@
     "why": "no lessons of its own on the calendar"
    },
    {
-    "unit": "G1.G.3",
-    "name": "Position and Direction",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
     "unit": "G1.MD.3",
     "name": "Mass, Capacity and Temperature",
     "why": "no lessons of its own on the calendar"
@@ -7895,11 +7894,6 @@
    {
     "unit": "G4.MD.4",
     "name": "Volume",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.MD.3",
-    "name": "Statistics",
     "why": "no lessons of its own on the calendar"
    }
   ]

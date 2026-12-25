@@ -7842,6 +7842,81 @@
 },
 "how": "numbers changed"
 }
+},
+"17-090-4": {
+"student": "<div data-q=\"youdo-8\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.A.4</span><span class=\"num\">9</span><span class=\"prompt\">Find the missing number.</span></div><p class=\"ans big\" style=\"font-size:11.50mm\"><span class=\"u nu\">4 × <span class=\"box dstrip\" data-an=\"5\" data-nd=\"1\" style=\"height:11.64mm;width:11.64mm;--dsq:11.64mm\"><span class=\"dc\"></span></span> = 20</span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-8\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.A.4</span><span class=\"num\">9</span><span class=\"prompt\">Find the missing number.</span></div><p class=\"ans big\" style=\"font-size:11.50mm\"><span class=\"u nu\">4 × <span class=\"box dstrip\" data-an=\"5\" data-nd=\"1\" style=\"height:11.64mm;width:11.64mm;--dsq:11.64mm\"><span class=\"dc\"><span class=\"kd\">5</span></span></span> = 20</span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"ccss": [
+"3.OA.A.4"
+],
+"prompt": "Find the missing number.",
+"form_prompt": "Find the missing number. 4 × ___ = 20",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "5",
+"accept": [
+"5"
+],
+"paper_answer": "5",
+"answer_full": "5",
+"help": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 20\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 20\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "4 × ___ = 20",
+"scoring": "auto",
+"picture": false,
+"source_lesson": {
+"id": "G3_Factor_pairs",
+"title": "Factor pairs",
+"url": "/lessons/g3-factor-pairs/",
+"week": "W11",
+"problem": "You Do 3",
+"helper": "",
+"slug": "g3-factor-pairs"
+},
+"how": "numbers changed",
+"numbers_changed": {}
+}
+},
+"16-041-d": {
+"student": "<div data-q=\"youdo-2\" class=\"cell rvc youdo full\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.C.7 · 3.OA.A.3</span><span class=\"num\">3</span><span class=\"prompt\">Divide by 10.</span></div><p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u nu\">30 ÷ 10 = <span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-2\" class=\"cell rvc youdo full\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.C.7 · 3.OA.A.3</span><span class=\"num\">3</span><span class=\"prompt\">Divide by 10.</span></div><p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u nu\">30 ÷ 10 = <span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">3</span></span></span></span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"ccss": [
+"3.OA.C.7",
+"3.OA.A.3"
+],
+"prompt": "Divide by 10.",
+"form_prompt": "30 ÷ 10 = ___",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "3",
+"accept": [
+"3"
+],
+"paper_answer": "3",
+"answer_full": "3",
+"help": "Divide by 10. What is 30 divided by 10?",
+"read_aloud": "Divide by 10. What is 30 divided by 10?",
+"model_boxes": false,
+"answer_line": "30 ÷ 10 = ___",
+"scoring": "auto",
+"picture": false,
+"source_lesson": {
+"id": "G3_Divide_by_10",
+"title": "Divide by 10",
+"url": "/lessons/g3-divide-by-10/",
+"slug": "g3-divide-by-10",
+"week": "W07",
+"problem": "You Do 1",
+"helper": ""
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {}
+}
 }
 },
 "places": [
@@ -9903,7 +9978,7 @@
 "form": "w07",
 "n": "2",
 "was": "33b68da2f7d7",
-"q": "16-041",
+"q": "16-041-d",
 "fit": [
 1,
 1
@@ -13753,7 +13828,7 @@
 "old": "19-086"
 },
 {
-"dir": "g3-multiplication-and-division-b",
+"dir": "g3-multiplication-and-division-a",
 "form": "essential-post",
 "n": "1",
 "was": "29f70d334799",
@@ -13775,7 +13850,7 @@
 "old": "18-046"
 },
 {
-"dir": "g3-multiplication-and-division-b",
+"dir": "g3-multiplication-and-division-a",
 "form": "essential-pre",
 "n": "1",
 "was": "177a1b9f882b",
@@ -13819,7 +13894,7 @@
 "old": "19-004"
 },
 {
-"dir": "g3-multiplication-and-division-b",
+"dir": "g3-multiplication-and-division-a",
 "form": "priority-post",
 "n": "1",
 "was": "29f70d334799",
@@ -13832,7 +13907,7 @@
 1.45,
 1
 ],
-"week": "W03",
+"week": "W06",
 "pacings": [
 "S",
 "P",
@@ -13841,7 +13916,7 @@
 "old": "18-046"
 },
 {
-"dir": "g3-multiplication-and-division-b",
+"dir": "g3-multiplication-and-division-a",
 "form": "priority-pre",
 "n": "1",
 "was": "177a1b9f882b",
@@ -13854,7 +13929,7 @@
 1,
 1
 ],
-"week": "W03",
+"week": "W06",
 "pacings": [
 "S",
 "P",
@@ -13885,7 +13960,7 @@
 "old": "19-004"
 },
 {
-"dir": "g3-multiplication-and-division-b",
+"dir": "g3-multiplication-and-division-a",
 "form": "standard-post",
 "n": "1",
 "was": "29f70d334799",
@@ -13898,7 +13973,7 @@
 1.45,
 1
 ],
-"week": "W04",
+"week": "W07",
 "pacings": [
 "S",
 "P",
@@ -13907,7 +13982,7 @@
 "old": "18-046"
 },
 {
-"dir": "g3-multiplication-and-division-b",
+"dir": "g3-multiplication-and-division-a",
 "form": "standard-pre",
 "n": "1",
 "was": "177a1b9f882b",
@@ -13920,7 +13995,7 @@
 1,
 1
 ],
-"week": "W04",
+"week": "W07",
 "pacings": [
 "S",
 "P",
@@ -16803,6 +16878,248 @@
 ],
 "week": "W22",
 "old": "G2_Interpret_bar_charts"
+},
+{
+"dir": "quiz-g1-standard",
+"form": "w06",
+"n": "5",
+"was": "c23a92376086",
+"q": "07-113",
+"fit": [
+1.1,
+1
+],
+"kfit": [
+1.1,
+1
+],
+"week": "W03",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "quiz-g1-essential",
+"form": "w05",
+"n": "3",
+"was": "c23a92376086",
+"q": "07-113",
+"fit": [
+1.1,
+1
+],
+"kfit": [
+1.1,
+1
+],
+"week": "W03",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "quiz-g1-essential",
+"form": "w06",
+"n": "5",
+"was": "c23a92376086",
+"q": "07-113",
+"fit": [
+1.1,
+1
+],
+"kfit": [
+1.1,
+1
+],
+"week": "W03",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "quiz-g1-essential",
+"form": "w02",
+"n": "3",
+"was": "9da4b78e6160",
+"q": "11-068",
+"fit": [
+1.1,
+1
+],
+"kfit": [
+1.1,
+1
+],
+"week": "W02",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "quiz-g3-standard",
+"form": "w07",
+"n": "1",
+"was": "3e1db1e0c296",
+"q": "18-043",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W07",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "quiz-g3-priority",
+"form": "w06",
+"n": "2",
+"was": "3e1db1e0c296",
+"q": "18-043",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W06",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "quiz-g4-standard",
+"form": "w31",
+"n": "3",
+"was": "d9bd315ee959",
+"q": "21-091",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W31",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "quiz-g4-priority",
+"form": "w31",
+"n": "3",
+"was": "d9bd315ee959",
+"q": "21-091",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W31",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "quiz-g4-priority",
+"form": "w30",
+"n": "1",
+"was": "65ed743ca4d4",
+"q": "23-017",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W30",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "g3-multiplication-and-division-b",
+"form": "essential-post",
+"n": "4",
+"was": "93721dbffdbe",
+"q": "17-090-4",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W13",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
+},
+{
+"dir": "g3-multiplication-and-division-b",
+"form": "priority-post",
+"n": "2",
+"was": "93721dbffdbe",
+"q": "17-090-4",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W11",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "unit order, 25 Dec"
 }
 ]
 }
