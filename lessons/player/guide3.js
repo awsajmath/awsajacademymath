@@ -262,7 +262,8 @@
      awsajPlayer:stepsLink = "off" when unlinked); unlinked, each moves on its own and "Back to the step on screen" brings
      the panel back to it. With the steps closed, the panel's dots step through the problem's lines only. */
   const LINK_K = 'awsajPlayer:stepsLink';
-  const linked = () => LS.get(LINK_K, 'on') !== 'off';
+  // the short view has no step arrows, so it always goes with the steps on screen
+  const linked = () => isMust() || LS.get(LINK_K, 'on') !== 'off';
   const SG = { q: null, info: null, k: -1, stage: -1, live: null, cache: {} };   // live: the step on screen (Make it, See it, Write it, Know it)
   const ICN = { link: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
     unlink: '<path d="m18.84 12.25 1.72-1.71h-.02a5.004 5.004 0 0 0-.12-7.07 5.006 5.006 0 0 0-6.95 0l-1.72 1.71"/><path d="m5.17 11.75-1.71 1.71a5.004 5.004 0 0 0 .12 7.07 5.006 5.006 0 0 0 6.95 0l1.71-1.71"/><line x1="8" x2="8" y1="2" y2="5"/><line x1="2" x2="5" y1="8" y2="8"/><line x1="16" x2="16" y1="19" y2="22"/><line x1="19" x2="22" y1="16" y2="16"/>',
@@ -761,6 +762,63 @@
     if (!n) SUP.insertAdjacentHTML('beforeend', '<p class="g3sup-none">This problem has no supports yet.</p>');
     supBadge(n);
   }
+  /* ---------- A+: Must say | Full guide (Tim, 25 Dec; mockup /mnt/project-files/site-audit-25dec/mockups/09-guide-must-say.png)
+     Must say (the first view for every teacher): Say, Ask, Look for and one common mistake, about 60 words at most, so it
+     fits with no scrolling. Full guide: everything as before (nothing is taken out). The choice is remembered on this
+     device: localStorage awsajPlayer:guideView = "full"; missing = Must say. Slides + PDF (Both) keeps its own small Guide. */
+  const VIEW_K = 'awsajPlayer:guideView', MUST_MAX = 60;
+  const isMust = () => !!supHost() && LS.get(VIEW_K, '') !== 'full';
+  function setView(v) {
+    LS.set(VIEW_K, v === 'full' ? 'full' : null);
+    if (isMust() && (SG.stage >= 0 || SG.live)) SG.k = SG.stage;           // back to the short view: on the step on screen
+    lastWhere = ''; render();
+  }
+  const count = t => (String(t || '').match(/[^\s·]+/g) || []).filter(w => /[\p{L}\p{N}]/u.test(w)).length;
+  // whole sentences only, as many as fit in n words (always the first one)
+  function firstOf(t, n) {
+    const S = String(t || '').split(/(?<=[.!?])\s+(?=[A-Z0-9“"(])/); let o = S[0] || '';
+    for (let i = 1; i < S.length && count(o + ' ' + S[i]) <= n; i++) o += ' ' + S[i];
+    return o;
+  }
+  // the note's words for the slide's mistake: "Writing 4 (counted bottles)" goes with "Writes 4 L, counting the bottles" (half
+  // of its numbers and words or more); a different mistake is left out, so the words always answer the mistake above them
+  const VERB = /^(writ|say|circl|pick|draw|put|giv|the|and|for|they|not|too)$/;
+  const stems = t => new Set((String(t || '').toLowerCase().replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:[./]\d+)?|[a-z]{3,}/g) || [])
+    .map(w => /\d/.test(w) ? w : w.replace(/(ing|ed|es|s|e)$/, '')).filter(w => !VERB.test(w)));
+  const fits = (mis, no) => { if (sameMis(mis, no)) return true; const A = [...stems(mis)], B = stems(no); return A.length > 0 && A.filter(w => B.has(w)).length * 2 >= A.length; };
+  // the short view's lines: the same Say, Ask and Look for as the full guide; the mistake with what to say to it
+  function mustLines(L, h) {
+    const W = noteParts(h.host).watch.filter(w => w.mis), M = { say: L.say, ask: L.ask, ok: L.ok, no: L.no, fix: '' };
+    const w = M.no ? W.find(x => x.say && fits(x.mis, M.no)) : L.step ? null : W[0];
+    if (w) { if (!M.no) M.no = tidy(w.mis); M.fix = unq(tidy(w.say)); }
+    const sl = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null;
+    const total = () => ['say', 'ask', 'ok', 'no', 'fix'].reduce((n, k) => n + count(M[k]), 0);
+    // too long to read while teaching: the later sentences wait in Full guide, the longest line first
+    for (const n of [20, 14, 9, 1]) for (const k of ['say', 'fix', 'no', 'ask', 'ok']) if (total() > MUST_MAX && count(M[k]) > n && !(k === 'ok' && / · /.test(M[k]))) M[k] = firstOf(M[k], n);   // (a list of answers stays whole)
+    // an answers slide with long answers: they are on the slide
+    if (total() > MUST_MAX && sl && answersSlide(sl)) M.ok = 'The answers are on this slide. Tap Show answer.';
+    M.words = total(); return M;
+  }
+  function mustCard(L, h, lab) {
+    const M = mustLines(L, h), d = document.createElement('div'); d.className = 'g3own g3must'; d.dataset.words = M.words;
+    let first = true; const box = (c, name, body) => { const t = `<div class="g3l g3m-${c}"><span class="g3k">${name}</span>${first ? lab : ''}${body}</div>`; first = false; return t; };
+    d.innerHTML = (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
+      (M.say ? box('say', 'Say', `<p>“${frHtml(sayDec(M.say))}”</p>`) : '') +
+      (M.ask ? box('ask', 'Ask', `<p>“${frHtml(M.ask)}”</p>`) : '') +
+      (M.ok ? box('ok', 'Look for', `<p><span class="g3i" aria-label="right">✓</span>${frHtml(M.ok)}</p>`) : '') +
+      (M.no ? box('no', 'Common mistake', `<p><span class="g3i" aria-label="mistake">✗</span>${frHtml(M.no)}</p>` + (M.fix ? `<p class="g3mfix"><b>Say:</b> “${frHtml(sayDec(M.fix))}”</p>` : '')) : '');
+    return d;
+  }
+  document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#lyFullG')) LS.set(VIEW_K, 'full'); }, true);   // "Open the full Guide" (Slides + PDF): on Full guide
+  function viewBar(fb) {
+    const d = document.createElement('div'), m = isMust(); d.className = 'g3own g3view';
+    d.innerHTML = '<div class="g3vseg" role="group" aria-label="How much of the Guide to show">' +
+      [['must', 'Must say', m], ['full', 'Full guide', !m]].map(([v, n, on]) => `<button type="button" data-view="${v}" aria-pressed="${on}">${n}</button>`).join('') + '</div>';
+    d.querySelectorAll('[data-view]').forEach(b => b.onclick = e => { e.stopPropagation(); const v = b.dataset.view; if ((v === 'must') === isMust()) return;
+      setView(v); const nb = document.querySelector(`#guide .g3view [data-view="${v}"]`); if (nb) nb.focus({ preventScroll: true }); });
+    if (fb) { const c = fb.cloneNode(true); c.onclick = fb.onclick; d.appendChild(c); }        // Feedback stays in reach in the short view
+    return d;
+  }
   let lastWhere = '';
   const shapeTries = new WeakMap();
   // The card is built again on every step, and the panel is short for a moment: without this it jumps up (Tim, 24 Dec).
@@ -786,7 +844,7 @@
     document.querySelectorAll('#guide .g3own').forEach(x => x.remove());
     gb.querySelectorAll(':scope > .g3').forEach(x => x.remove());
     document.querySelectorAll('#guide .g3x').forEach(x => x.classList.remove('g3x'));
-    gb.classList.remove('g3on', 'g3fold'); guide.classList.remove('g3act');
+    gb.classList.remove('g3on', 'g3fold'); guide.classList.remove('g3act', 'g3mustv');
     const h = target(gb);
     // nav.js has not shaped this note into its teacher script yet (it runs on its own observer): let it, then come back,
     // so the sections get the shaped parts (a few tries, then the plain blocks are used)
@@ -859,6 +917,9 @@
     // the Tell students line that is the SAY already shows once (put back on the next render)
     C.say = C.say.map(it => { const els = it.els.filter(e => { const x = e.querySelector && e.querySelector('.tws-tell'), hide = x && norm2(txt(x)).replace(/^tell students /, '') === norm2(L.say);
       if (hide) mv(e, document.createElement('div')); return !hide; }); return els.length ? Object.assign({}, it, { els }) : null; }).filter(Boolean);
+    if (AP) {        // the short view beside the full one: the class on #guide shows one or the other
+      gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab)); guide.classList.toggle('g3mustv', isMust());
+    }
     if (AP) { teachFill(card, C, best, top, bestUp, matH, L); supFill(SUP, C, best, label); finish(gb, card, top, guide, SUP, fk); return; }
     // the Guide part: Your groups, then each section switched on
     const up = document.createElement('div'); up.className = 'g3own g3up';
@@ -942,7 +1003,7 @@
   document.addEventListener('click', e => {
     if (groupPick && !e.target.closest('.g3gpick, .g3chg')) { groupPick = false; sched(); } });
   window.AwsajGuide3 = { sched, render, lines: made => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h, made) : null; }, handReady: () => handDone,
-    SECS: SECS.map(s => s.slice()), SHOW_K, show: showOn, setShow, up: isUp, pins: () => SECS.map(s => s[0]).filter(showOn),
+    SECS: SECS.map(s => s.slice()), SHOW_K, VIEW_K, view: () => isMust() ? 'must' : 'full', setView, show: showOn, setShow, up: isUp, pins: () => SECS.map(s => s[0]).filter(showOn),
     groups, setGroups, npOn, setNp, cvOn, setCv, hand: () => HAND,
     more: () => { render(); },                    // More help is always open (kept for older callers)
     steps: () => ({ q: SG.q, k: SG.k + 1, stage: SG.stage + 1, linked: linked(), total: SG.info ? SG.info.total : 0 }), stepGo: k => panelGo(k - 1), setLinked, LINK_K };

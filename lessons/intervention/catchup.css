@@ -1,0 +1,32 @@
+/* The Catch-up path view of a strand page (catchup.js). Shown when the page's view is "catch"; the chart is hidden then. */
+.pwl:not([data-view="catch"]) .cu{display:none}
+.pwl[data-view="catch"] .pw-ladder>:is(.pc-bar,.pc-one:not(.pw-start,.pw-end)),.pwl[data-view="catch"] .pw-map{display:none}
+.cu{--cu-ink:#1A1614;color:var(--cu-ink);font-family:Archivo,"Helvetica Neue",Arial,sans-serif;margin:0 6px 26px 0}
+.cu-rule{background:#E9E3F7;border:3px solid #6B4FBB;border-radius:6px;padding:12px 18px;margin:0 0 14px;font-size:19px;line-height:1.45;display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between}
+.cu-rule p{margin:0}.cu-rule p>i{font-style:normal;font-weight:800;color:#6B4FBB;margin:0 9px}.cu-rule .y{color:#1E6B2E}.cu-rule .n{color:#9A3412}
+.cu-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin:0 0 6px;font-size:17px}
+.cu-bar label,.cu-who{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.cu-bar select{font:700 17px Archivo,Arial,sans-serif;min-height:48px;padding:0 12px;border:3px solid var(--cu-ink);border-radius:6px;background:#fff;color:var(--cu-ink);max-width:260px}
+.cu-pg{display:inline-flex;align-items:center;gap:8px;margin-left:auto}.cu-pb{display:block;width:170px;height:14px;border:2px solid var(--cu-ink);border-radius:8px;background:#fff;overflow:hidden}.cu-pb i{display:block;height:100%;background:#2E7D32}
+.cu-all{color:#1E6B2E}
+.cu-sec h3{display:flex;align-items:center;gap:10px;margin:18px 0 10px;font:800 22px/1.1 Archivo,Arial,sans-serif}.cu-sec h3 i{width:18px;height:18px;border-radius:5px;border:2px solid var(--cu-ink)}.cu-sec h3 small{font:600 16px Archivo,Arial,sans-serif;color:#3B322A}
+.cu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;align-items:start}
+.cu-c{border:2px solid #D6CDBD;border-radius:10px;background:#fff;padding:8px 14px 8px 10px;min-width:0}
+.cu-c.here{border:4px solid #E0A21B;background:#FFFBF0;box-shadow:4px 4px 0 #1A1614}
+.cu-c.done{background:#F3F8F1;border-color:#A9CB9A}
+.cu-row{display:flex;align-items:center;gap:12px;min-height:50px}
+.cu-g{flex:none;min-width:44px;height:38px;padding:0 5px;box-sizing:border-box;border-radius:8px;display:grid;place-items:center;font:800 17px/1 Archivo,Arial,sans-serif}
+.cu-n{flex:1;min-width:0;color:inherit;font-weight:700;font-size:18px;line-height:1.25;text-decoration:none;padding:6px 0}.cu-n:hover{text-decoration:underline;text-underline-offset:3px}
+.cu-ok{display:inline-flex;align-items:center;gap:5px;color:#1E6B2E;font-weight:800;font-size:17px;white-space:nowrap}.cu-not{color:#9A3412;font-weight:800;white-space:nowrap}.cu-later{color:#6B6158;font-weight:600;white-space:nowrap}
+.cu-act{display:flex;gap:8px;flex:none}
+.cu-go,.cu-b,.cu-t{display:inline-flex;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:0 16px;border:3px solid var(--cu-ink);border-radius:8px;background:#fff;color:var(--cu-ink);font:800 17px/1 Archivo,Arial,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer}
+.cu-go{background:var(--cu-ink);color:#fff;padding:0 22px}.cu-go:hover{background:#3B322A}.cu-b:hover,.cu-t:hover{background:#FFF1C9}
+.cu-t.y{border-color:#1E6B2E;color:#1E6B2E}.cu-t.n{border-color:#9A3412;color:#9A3412}
+.cu-t.q{border:0;background:transparent;padding:0 6px;font-weight:600;font-size:15px;text-decoration:underline;color:#3B322A}
+.cu-ask,.cu-ny{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:8px 0 4px;padding-top:10px;border-top:2px solid #EADFC4;font-size:16px;font-weight:600}
+.cu-ny b{color:#9A3412}
+.cu-below{margin:22px 0 0;border:2px solid #D6CDBD;border-radius:10px;padding:0 14px;background:var(--bg,#FBF7EF)}.cu-below>summary{min-height:52px;display:flex;align-items:center;font-weight:700;font-size:17px;cursor:pointer}.cu-below>summary::before{content:"\25B8";margin-right:9px}.cu-below[open]>summary::before{content:"\25BE"}.cu-below[open]{padding-bottom:14px}
+.cu-note{margin:20px 0 0;font-size:16px;line-height:1.5;color:#3B322A}
+.cu :is(a,button,select,summary):focus-visible{outline:3px solid #1F4E8C;outline-offset:2px}
+@media (max-width:1100px){.cu-list{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.cu-row{flex-wrap:wrap;gap:8px 10px}.cu-n{flex-basis:60%}.cu-act{flex:1 1 100%}.cu-act>*{flex:1}.cu-pg{margin-left:0}.cu-rule{font-size:17px}.pwl .pw-views{flex-wrap:wrap}}

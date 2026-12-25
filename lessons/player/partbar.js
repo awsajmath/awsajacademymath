@@ -148,7 +148,8 @@
     const H = window.AwsajHwCheck, hwOnly = !!(H && H.on), c = cur(), parts = plan().filter(p => !hwOnly || p.hw);      // hwcheck.js: yesterday's homework, its frame shows the homework only
     const SH = window.AwsajShort, short = !hwOnly && !!(SH && SH.on());
     let h = `<div class="pb-track" role="navigation" aria-label="Lesson parts">`;
-    if (hwOnly) h += H.button() + parts.map(p => partHtml(p, c, 0, true)).join('');
+    if (window.AwsajCatch && window.AwsajCatch.on && window.AwsajCatch.bar) h += window.AwsajCatch.bar();   // the Catch-up lesson (catchup.js)
+    else if (hwOnly) h += H.button() + parts.map(p => partHtml(p, c, 0, true)).join('');
     else {
       // Whole class = every slide; 2 groups, 3 groups = the Group lesson
       const n = short ? SH.groups() : 1, gb = (k, w, t) => `<button type="button" class="pb-gb${n === k ? ' on' : ''}" data-groups="${k}" aria-pressed="${n === k}" title="${t}">${w}</button>`;

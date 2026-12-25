@@ -38,6 +38,8 @@ button{cursor:pointer}
 .tb:focus-visible,.logo:focus-visible{outline:3px solid #1F4E8C;outline-offset:3px}
 .tb .z{width:24px;height:24px;border-radius:6px;background:var(--ink);display:inline-flex;align-items:center;justify-content:center}.tb .z svg{width:15px;height:15px;fill:var(--gold);stroke:var(--gold)}
 .sp{flex:1}
+/* the search box needs room: the name steps aside, then the bar takes a second row */
+@media (max-width:1500px){#nfTop .logo span{display:none}}@media (max-width:1120px){#nfTop{flex-wrap:wrap}}
 .wrap{max-width:1400px;margin:0 auto;padding:22px 20px 60px}
 /* poster */
 .poster{display:grid;grid-template-columns:1.35fr 1fr;border:3px solid var(--ink);border-radius:14px;overflow:hidden;box-shadow:6px 6px 0 var(--ink)}
@@ -130,15 +132,16 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
 </head>
 <body>
 <header id="nfTop">
-  <a class="logo" href="index.html" data-route=""><i>E</i>Elementary Math</a>
+  <a class="logo" href="index.html" data-route="" aria-label="Elementary Math: home"><i>E</i><span>Elementary Math</span></a>
   <a class="tb" href="index.html" data-route='{"p":"track"}'>My Teaching</a>
   <a class="tb" href="index.html" data-route='{"p":"assess"}'>Assessments</a>
   <a class="tb on" href="number-fluency.html" aria-current="page"><span class="z"><svg viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span>Number Fluency</a>
-  <span class="sp"></span>
+  <span class="sp" id="ssSlot"></span><!-- the search box (Tim, 25 Dec: on every page) -->
   <span id="lkSlot"></span>
   <a class="tb" href="index.html" data-route="">Back to the website</a>
 </header>
 <script>window.AwsajLooks && AwsajLooks.seg(document.getElementById('lkSlot'));</script>
+<script src="home/search.js"></script><script>window.AwsajSearch && AwsajSearch.mount(document.getElementById('ssSlot'));</script>
 <main class="wrap" id="app"><p>Loading Number Fluency…</p></main>
 <dialog id="howDlg"><div class="dh"><span class="num">?</span> How Number Fluency works</div><div class="dc"><ol>
   <li>Pick the class’s grade and level at the top. It is kept on this device only.</li>
@@ -339,6 +342,12 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   document.addEventListener('submit', function (e) { if (e.target.id !== 'markF') return; e.preventDefault(); var c = document.getElementById('markC').value.trim(); panel('mark', c ? { act: 'markcode', v: c } : { act: 'markopen' }); });
   // after a drill or print the panel closes back to this page: keep the page in step with the choices made there
   setInterval(function () { if (NF && !NF.isOpen() && document.body.dataset.wasOpen) { delete document.body.dataset.wasOpen; draw(); } else if (NF && NF.isOpen()) document.body.dataset.wasOpen = '1'; }, 500);
+  // ?skill=G3-c-... (the search box): Practice a skill opens with just that skill picked; the page's own grade and level stay
+  function skillLink() {
+    var id = new URLSearchParams(location.search).get('skill'), g = id && id.split('-')[0]; if (!id || GR.indexOf(g) < 0) return;
+    try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) { }
+    NF.loadV(g).then(function () { return NF.open('pick'); }).then(function () { NF.act({ act: 'only', g: g, id: id }); });
+  }
   function load() {
     return Promise.all([IDX ? Promise.resolve(IDX) : fetch('lessons/player/fluency/index.json').then(function (r) { return r.json(); }).then(function (d) { IDX = d; }), NF.loadV(S.g).then(function (d) { DATA[S.g] = d; })])
       .then(function () { var G = activeG(), sv = G && savedOf(G.id); if (!G && active) { active = ''; lsPut(AKEY, ''); } if (G && !NOTE && sv && sv.g !== G.g) NOTE = { id: G.id, last: sv, now: suggest(G) }; setGL(S.g, S.l); draw(); })
@@ -350,9 +359,9 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
      Whole class is never the first pick; a teacher who wants it taps it, and the page remembers the last group used. */
   (function first() {
     var G = active ? null : teachGroups().filter(function (x) { return !x.whole; })[0];
-    if (!G) return load();
+    if (!G) return load().then(skillLink);
     (IDX ? Promise.resolve() : fetch('lessons/player/fluency/index.json').then(function (r) { return r.json(); }).then(function (d) { IDX = d; }))
-      .then(function () { return pickGroup(G.id); }).catch(load);
+      .then(function () { return pickGroup(G.id); }).catch(load).then(skillLink);
   })();
 })();
 </script>

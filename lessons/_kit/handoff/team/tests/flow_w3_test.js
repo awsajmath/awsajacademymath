@@ -63,7 +63,7 @@ const nf = (p, js) => p.evaluate(new Function('const h = document.getElementById
   await p.reload(); await p.waitForTimeout(4500);
   const s2 = await slideI(p);
   await p.click('#flSw [data-sw=nf]'); await p.waitForTimeout(1500);
-  await nf(p, 'r.querySelector(".fdgo[data-act=today]").click()'); await p.waitForTimeout(4200);
+  await nf(p, 'r.querySelector(".fdgo[data-act=today]").click()'); await p.locator('#nfRoot [data-act=asksec][data-v="5"]').click(); await p.waitForTimeout(4200);
   ok(await nf(p, 'return r.querySelector(".nf").classList.contains("full")'), 'the round plays');
   const top = await p.evaluate(() => { const h = document.getElementById('nfRoot').shadowRoot.querySelector('.nf').getBoundingClientRect().top, a = document.querySelector('#aphdr').getBoundingClientRect().bottom; return [Math.round(h), Math.round(a)]; });
   ok(Math.abs(top[0] - top[1]) <= 2, 'the round sits under the top bar, so the switch stays in view (' + top + ')');
