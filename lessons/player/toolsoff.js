@@ -47,7 +47,6 @@ window.AwsajToolsOff = {
 "g5-powers-of-10": {"1j6lnuz":[0,1]},
 "g5-read-and-write-numbers-to-10000000": {"jrr16d":[0,2]},
 "g5-reason-from-known-facts": {"1uh26yn":[1,2]},
-"g5-reasoning-tasks": {"lfajr3":[0,1]},
 "g5-short-division": {"1qjeyua":[0,1,2]},
 "g5-solve-multi-step-problems": {"1ws0e4w":[0]},
 "g5-volume-of-composite-solids": {"caxomq":[1]},

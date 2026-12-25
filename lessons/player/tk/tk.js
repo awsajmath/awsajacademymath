@@ -987,7 +987,18 @@
   function storyEnd(ctx, p) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || !ctx.loaded || !probEl()) return '';
     const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
-    return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : '';
+    return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : verdictEnd(ctx, p);
+  }
+  // "Is Ali right?", "True or False?": the tool shows the sum, and the slide wants the word. The word comes from the answer key, never
+  // from the tool's own sum, and only when the tool has shown every sum of the key ("So the answer is No.")
+  function verdictEnd(ctx, p) {
+    if (ctx.parts && ctx.partI < ctx.parts.length - 1) return '';
+    const work = probWork(), K = work.replace(/\([^()]*\)/g, ' '), m = K.match(/^\W*(Yes|No|True|False)\b/); if (!m || (K.match(/\b(?:Yes|No|True|False)\b/g) || []).length !== 1) return '';
+    const want = /^(Yes|True)$/.test(m[1]), said = planText({ steps: p.steps.slice(-1) }).replace(/\bWhy\?.*$/, '');
+    if ((want ? /\b(?:yes|true|right|correct)\b(?<!\bnot \w+)/i : /\b(?:no|not|false|wrong|incorrect)\b/i).test(said)) return '';
+    if (want && /\b(?:not|isn.t) (?:right|true|correct)\b|\bis (?:false|wrong)\b/i.test(said)) return '';      // the tool's own words say the opposite: a person looks at it (the tool check lists it)
+    const N = numsIn((ctx.parts || []).map(o => o.p ? planText(o.p) : '').join(' ') + ' ' + planText(p)), rest = K.slice(m.index + m[0].length), sums = [...rest.matchAll(new RegExp('=\\s*(?:QR\\s*)?(' + PN + ')', 'g'))].map(x => parseNum(x[1])), need = sums.length ? sums : numsIn(rest);
+    const has = v => N.some(k => near(k, v)); return need.length && (need.every(has) || sums.length && has(sums[sums.length - 1])) ? `So the answer is ${m[1]}.` : '';
   }
   function partsOf(ctx, own) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
@@ -1085,7 +1096,7 @@
     if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why; so does a Mastery story's ("The answer is
     // Hamad.", "0.6 = 6/10.") when the tool's own plan does not say the answer, or not who or what
-    const fin = ctx.dplan && (ctx.part ? ctx.part.fin : storyEnd(ctx, ctx.dplan));
+    const fin = ctx.dplan && (ctx.part ? ctx.part.fin || verdictEnd(ctx, ctx.dplan) : storyEnd(ctx, ctx.dplan));
     if (fin) {
       const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
       p.steps[k] = Object.create(z, { say: { get: () => put(z.say), enumerable: true } });      // the fraction tools' words are made when they are read
