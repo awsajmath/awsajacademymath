@@ -1,0 +1,8688 @@
+{
+"g1-10-more-10-less": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-10s-and-1s-on-the-number-line-to-100": {
+"y": {
+"q": "youdo-14",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g1-10s-on-the-number-line-to-100": {
+"y": {
+"q": "youdo-14",
+"mode": "add"
+},
+"e": {
+"q": "youdo-15",
+"mode": "add"
+}
+},
+"g1-add-across-a-10": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g1-add-and-subtract-10s": {
+"y": {
+"q": "youdo-3",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"g1-add-and-subtract-1s": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-add-by-making-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-add-equal-groups": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-add-three-1-digit-numbers": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-add-to-the-next-10": {
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-add-two-2-digit-numbers-across-a-10": {
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-add-two-2-digit-numbers-not-across-a-10": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-block-diagrams": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-bonds-to-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-bonds-to-100-tens": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-calculate-with-money": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g1-choose-notes-and-coins": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-compare-amounts-of-money": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-compare-lengths-and-heights": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-compare-lengths-with-a-string": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-compare-mass": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-compare-number-sentences": {
+"y": {
+"q": "youdo-8",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "swap"
+}
+},
+"g1-compare-numbers": {
+"y": {
+"q": "youdo-14",
+"mode": "add"
+}
+},
+"g1-compare-objects": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g1-compare-volume-and-capacity": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-compose-and-recompose-shapes": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-count-edges-on-3d-shapes": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-count-faces-on-3d-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-count-in-2s-5s-and-10s": {
+"y": {
+"q": "youdo-13",
+"mode": "add"
+},
+"e": {
+"q": "youdo-14",
+"mode": "add"
+}
+},
+"g1-count-in-3s": {
+"y": {
+"q": "youdo-14",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g1-count-in-fractions-up-to-a-whole": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-count-money-notes-and-coins-us-dollars-cents": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-count-money-pence-us-dollars-cents": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-count-money-pounds-and-pence": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-count-money-pounds-notes-and-coins-us-dollars-cents": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-count-objects-to-100-by-making-10s": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-count-on-to-120": {
+"y": {
+"q": "youdo-13",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-count-sides-on-2d-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g1-count-vertices-on-2d-shapes": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-count-vertices-on-3d-shapes": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-describe-movement": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-describe-movement-and-turns": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-describe-turns": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-divide-by-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-divide-by-2": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-divide-by-5": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-doubling-and-halving": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-draw-2d-shapes": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-draw-pictograms-1-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-draw-pictograms-2-5-and-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-equal-and-unequal-parts": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-estimate-numbers-on-a-number-line": {
+"y": {
+"q": "youdo-14",
+"mode": "add"
+}
+},
+"g1-fact-families-addition-and-subtraction-bonds-within-20": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-find-a-half": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-find-a-quarter": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-find-a-third": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-find-change-us-dollars-cents": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-find-the-whole": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-find-three-quarters": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-flexibly-partition-numbers-to-100": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-four-operations-with-lengths-and-heights": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-four-operations-with-mass": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-four-operations-with-volume-and-capacity": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-hours-in-a-day": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-interpret-pictograms-1-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-interpret-pictograms-2-5-and-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-introduce-the-multiplication-symbol": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g1-introduction-to-parts-and-whole": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-language-of-position": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-lines-of-symmetry-on-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g1-make-a-pound": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-make-equal-groups": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-make-equal-groups-grouping": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-make-equal-groups-sharing": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-make-patterns-with-2d-and-3d-shapes": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-make-tally-charts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-make-the-same-amount-us-dollars-cents": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g1-measure-in-centimetres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g1-measure-in-grams": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-measure-in-kilograms": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-measure-in-litres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-measure-in-metres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-measure-in-millilitres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-minutes-in-an-hour": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-missing-number-problems": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"g1-mixed-addition-and-subtraction": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-non-unit-fractions": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-numbers-to-20": {
+"y": {
+"q": "youdo-14",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g1-o-clock-and-half-past": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-odd-and-even-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-order-lengths-and-heights": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-order-objects-and-numbers": {
+"y": {
+"q": "youdo-14",
+"mode": "add"
+}
+},
+"g1-partition-numbers-to-100": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+}
+},
+"g1-quarter-past-and-quarter-to": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-recognise-2d-and-3d-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-recognise-a-half": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-recognise-a-quarter": {
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-recognise-a-third": {
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-recognise-equal-groups": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g1-recognise-tens-and-ones": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-recognise-the-equivalence-of-a-half-and-two-quarters": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-recognise-three-quarters": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-related-facts": {
+"y": {
+"q": "youdo-5",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-shape-patterns-with-turns": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-solve-one-step-word-problems-within-20-using-bar-models": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-sort-2d-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g1-sort-3d-shapes": {
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"g1-subtract-across-10": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-subtract-from-a-10": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"g1-subtract-two-2-digit-numbers-across-a-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-subtract-two-2-digit-numbers-not-across-a-10": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-tables": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-tell-the-time-to-5-minutes": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-tell-time-past-the-hour": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-tell-time-to-the-hour": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-temperature": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-the-10-times-table": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-the-2-times-table": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-the-5-and-10-times-tables": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-the-5-times-table": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-two-step-problems-us-dollars-cents": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-unit-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g1-use-a-place-value-chart": {
+"y": {
+"q": "youdo-13",
+"mode": "add"
+},
+"e": {
+"q": "youdo-14",
+"mode": "add"
+}
+},
+"g1-use-arrays": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g1-use-lines-of-symmetry-to-complete-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g1-write-numbers-to-100-in-expanded-form": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g1-write-numbers-to-100-in-words": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-10s-across-a-100": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-1s-across-a-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-add-2-digit-and-3-digit-numbers": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-and-subtract-100s": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-and-subtract-10s": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-and-subtract-1s": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-add-and-subtract-capacity-and-volume": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-and-subtract-mass": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-lengths": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-money-us-dollars-cents": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-add-two-numbers-across-a-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-two-numbers-across-a-100": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-two-numbers-no-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-add-up-to-four-two-digit-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-apply-number-bonds-within-10": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-calculate-perimeter": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-collect-and-represent-data": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-compare-and-order-non-unit-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-compare-and-order-unit-fractions": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-compare-angles": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-compare-capacity-and-volume": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-compare-lengths": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-compare-mass": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-compare-numbers-to-1000": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-compare-units-inches-feet-yards-and-centimetres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-complements-to-100": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-convert-pounds-and-pence-us-dollars-cents": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-count-in-50s": {
+"y": {
+"q": "youdo-13",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g2-count-in-fractions-on-a-number-line": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-days-and-hours": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-divide-by-3": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-divide-by-4": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-divide-by-8": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-doubling-and-halving": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-draw-bar-charts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-draw-pictograms": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-draw-polygons": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-equivalent-capacities-and-volumes-litres-and-millilitres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g2-equivalent-fractions-as-bar-models": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-equivalent-fractions-on-a-number-line": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-equivalent-lengths-centimetres-and-millimetres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-equivalent-lengths-metres-and-centimetres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-equivalent-masses-kilograms-and-grams": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-estimate-answers": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"g2-estimate-on-a-number-line-to-1000": {
+"y": {
+"q": "youdo-13",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g2-find-1-10-or-100-more-or-less": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-find-change-us-dollars-cents": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-flexible-partitioning-of-numbers-to-1000": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-fractions-and-scales": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-fractions-on-a-number-line": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-horizontal-and-vertical": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-hours-and-minutes-use-durations": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g2-hours-and-minutes-use-start-and-end-times": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-how-many-ways": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-hundreds": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g2-hundreds-tens-and-ones": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g2-interpret-bar-charts": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-interpret-pictograms": {
+"y": {
+"q": "youdo-3",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-5",
+"mode": "add"
+}
+},
+"g2-inverse-operations": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"g2-link-multiplication-and-division": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-make-3d-shapes": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-make-connections": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-make-decisions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-measure-and-draw-accurately": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-measure-and-estimate-in-inches-and-feet": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g2-measure-capacity-and-volume-in-litres-and-millilitres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g2-measure-capacity-and-volume-in-millilitres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-measure-in-centimetres-and-millimetres": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-measure-in-metres-and-centimetres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-measure-in-millimetres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-measure-mass-in-grams": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-measure-mass-in-kilograms-and-grams": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-measure-perimeter": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-metres-centimetres-and-millimetres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-minutes-and-seconds": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-multiples-of-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-multiples-of-2": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g2-multiples-of-5-and-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-multiplication-equal-groups": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange": {
+"y": {
+"q": "youdo-5",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-multiply-by-3": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-multiply-by-4": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-multiply-by-8": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-non-unit-fractions-of-a-set-of-objects": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g2-number-line-to-100": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-number-line-to-1000": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-odd-and-even-numbers": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-order-numbers-to-1000": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-parallel-and-perpendicular": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-partition-a-rectangle-into-rows-and-columns-of-squares": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-partition-numbers-to-100": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g2-partition-numbers-to-1000": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-partition-the-whole": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-pounds-and-pence-us-dollars-cents": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form": {
+"y": {
+"q": "youdo-15",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "swap"
+}
+},
+"g2-read-time-on-a-digital-clock": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g2-reasoning-about-multiplication": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-reasoning-with-fractions-of-an-amount": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-recognise-and-describe-2d-shapes": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-recognise-and-describe-3d-shapes": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-record-the-measurement-data-in-a-table": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-related-calculations": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-represent-numbers-to-100": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-represent-numbers-to-1000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-right-angles": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-roman-numerals-to-12": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-scaling": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-sharing-and-grouping": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-show-measurement-data-on-a-line-plot": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-solve-longer-by-problems-using-bar-models": {
+"y": {
+"q": "youdo-5",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-solve-one-step-word-problems-using-bar-models": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g2-solve-problems-with-time": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-solve-shorter-by-problems-using-bar-models": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-solve-two-step-word-problems-identifying-both-operations": {
+"y": {
+"q": "youdo-4",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"g2-spot-the-pattern": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-subtract-10s-across-a-100": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-subtract-1s-across-a-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-subtract-a-2-digit-number-from-a-3-digit-number": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-subtract-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-subtract-lengths": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g2-subtract-money-us-dollars-cents": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-subtract-two-numbers-across-a-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-subtract-two-numbers-across-a-100": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-subtract-two-numbers-no-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-subtract-within-20-think-of-the-add-fact": {
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-tell-the-time-to-5-minutes": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-tell-the-time-to-the-minute": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g2-the-2-4-and-8-times-tables": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-the-3-times-table": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-the-4-times-table": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g2-the-8-times-table": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-turns-and-angles": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-two-way-tables": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-understand-the-denominators-of-unit-fractions": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-understand-the-numerators-of-non-unit-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-understand-the-whole": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-unit-fractions-of-a-set-of-objects": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-units-of-time": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g2-use-am-and-pm": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-use-arrays": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g2-use-scales": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g2-what-is-perimeter": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g2-years-months-and-days": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-11-times-table-and-division-facts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-12-times-table-and-division-facts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-6-times-table-and-division-facts": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-7-times-table-and-division-facts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-9-times-table-and-division-facts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-add-and-subtract-1s-10s-100s-and-1000s": {
+"y": {
+"q": "youdo-5",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-add-fractions-and-mixed-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-add-two-4-digit-numbers-more-than-one-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-add-two-4-digit-numbers-one-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-add-two-or-more-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-add-up-to-two-4-digit-numbers-no-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-area-as-multiplication": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-build-a-line-plot-from-inch-measurements": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-calculate-the-perimeter-of-rectilinear-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-calculate-with-money-us-dollars-cents": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-checking-strategies": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-compare-amounts-of-money": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-compare-and-order-angles": {
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-compare-and-order-mixed-numbers": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-compare-and-order-non-unit-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-compare-areas": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-compare-numbers-to-10000": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-comparison-sum-and-difference": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-complete-a-symmetric-figure": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-convert-between-analogue-and-digital-times": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-convert-between-pounds-and-pence": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-convert-from-the-24-hour-clock": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-convert-improper-fractions-to-mixed-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-convert-mixed-numbers-to-improper-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-convert-to-the-24-hour-clock": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g3-correspondence-problems": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g3-count-beyond-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-count-squares": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-describe-position-using-coordinates": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-describe-translation-on-a-grid": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-distributive-and-additive-area": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-divide-a-1-digit-number-by-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-divide-a-1-or-2-digit-number-by-100": {
+"y": {
+"q": "youdo-5",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-divide-a-2-digit-number-by-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-divide-a-2-digit-number-by-a-1-digit-number-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-divide-a-2-digit-number-by-a-1-digit-number-2": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-divide-a-3-digit-number-by-a-1-digit-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-divide-a-number-by-1-and-itself": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-divide-by-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-divide-by-100": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-draw-2-d-shapes-on-a-grid": {
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-draw-line-graphs": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-draw-scaled-picture-and-bar-graphs": {
+"y": {
+"q": "youdo-5",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-efficient-multiplication": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-efficient-subtraction": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-equivalent-fraction-families": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-equivalent-fractions-on-a-number-line": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-equivalent-lengths-kilometres-and-metres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-estimate-answers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-estimate-on-a-number-line-to-10000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-estimate-with-money-us-dollars-cents": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-factor-pairs": {
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-find-1-10-100-1000-more-or-less": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-find-missing-lengths-in-rectilinear-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-find-the-rule-in-an-input-output-table": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g3-flexible-partitioning-of-numbers-to-10000": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-flexibly-partition-decimals": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-fractions-on-a-number-line": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-halves-and-quarters-as-decimals": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-hours-minutes-and-seconds": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-hundredths-as-decimals": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-hundredths-as-fractions": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-hundredths-on-a-place-value-chart": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-identify-angles": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-informal-written-methods-for-multiplication": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-interpret-charts": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g3-interpret-line-graphs": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-lines-of-symmetry": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-make-a-whole-with-hundredths": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-make-a-whole-with-tenths": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-make-shapes": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-measure-in-kilometres-and-metres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-measure-to-the-half-and-quarter-inch": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-multiples-of-3": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-multiply-a-2-digit-number-by-a-1-digit-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-multiply-a-3-digit-number-by-a-1-digit-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-multiply-and-divide-by-6": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-multiply-and-divide-by-7": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-multiply-and-divide-by-9": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-multiply-by-1-and-0": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-13",
+"mode": "add"
+}
+},
+"g3-multiply-by-10": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-multiply-by-100": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-multiply-three-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-number-line-to-1000": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-number-line-to-10000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-number-lines-with-mixed-numbers": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-one-step-multiplication-and-division-word-problems": {
+"y": {
+"q": "youdo-8",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "swap"
+}
+},
+"g3-order-decimals": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-order-numbers-to-10000": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-partition-a-mixed-number": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-partition-decimals": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-partition-numbers-to-1000": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+}
+},
+"g3-partition-numbers-to-10000": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-partition-shapes-into-equal-areas": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-patterns-on-the-multiplication-table": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-perimeter-of-a-rectangle": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-perimeter-of-polygons": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-perimeter-of-rectilinear-shapes": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-perimeter-of-regular-polygons": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-perimeter-on-a-grid": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-polygons": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-pounds-tens-ones-and-pence-us-dollars-cents": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-properties-of-multiplication-commutative-identity-and-distributive": {
+"y": {
+"q": "youdo-8",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "swap"
+}
+},
+"g3-quadrilaterals": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-related-facts-multiplication-and-division": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-represent-numbers-to-1000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g3-represent-numbers-to-10000": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-roman-numerals": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-round-to-the-nearest-10": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-12",
+"mode": "add"
+}
+},
+"g3-round-to-the-nearest-10-100-or-1000": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+}
+},
+"g3-round-to-the-nearest-100": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g3-round-to-the-nearest-1000": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-round-to-the-nearest-whole-number": {
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-solve-problems-with-money-us-dollars-cents": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-subtract-from-mixed-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-subtract-from-whole-amounts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-subtract-two-4-digit-numbers-more-than-one-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-subtract-two-4-digit-numbers-no-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g3-subtract-two-4-digit-numbers-one-exchange": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-subtract-two-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-tenths-as-decimals": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-tenths-as-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-tenths-on-a-number-line": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-tenths-on-a-place-value-chart": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-the-3-6-and-9-times-tables": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-thousands": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"g3-translate-on-a-grid": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-two-step-word-problems-with-the-four-operations": {
+"y": {
+"q": "youdo-4",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"g3-understand-angles-as-turns": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-understand-improper-fractions": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-understand-the-numerators-of-non-unit-fractions": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-understand-the-whole": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-use-factor-pairs": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g3-what-is-area": {
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g3-write-money-using-decimals": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g3-years-months-weeks-and-days": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-10-100-1000-10000-100000-more-or-less": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g4-3d-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-add-and-subtract-decimals-across-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-add-and-subtract-fractions-with-the-same-denominator": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-add-decimals-with-different-numbers-of-decimal-places": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-add-decimals-with-the-same-number-of-decimal-places": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-add-fractions-with-total-greater-than-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-add-fractions-within-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-add-tenths-and-hundredths-rename-tenths-as-hundredths": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-add-to-a-mixed-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-add-two-mixed-numbers": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-add-whole-numbers-with-more-than-four-digits": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "swap"
+}
+},
+"g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-area-of-compound-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g4-area-of-rectangles": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-calculate-a-fraction-of-a-quantity": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-calculate-angles-around-a-point": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-calculate-angles-on-a-straight-line": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-calculate-with-timetables": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-classify-angles": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-common-factors": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-common-multiples": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-compare-and-order-fractions-greater-than-1": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-compare-and-order-negative-numbers": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-compare-and-order-numbers-to-100000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-compare-and-order-numbers-to-1000000": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g4-compare-calculations": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-compare-fractions-less-than-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-complements-to-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-convert-between-metric-and-imperial-units": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-convert-improper-fractions-to-mixed-numbers": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-convert-mixed-numbers-to-improper-fractions": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-convert-units-of-length": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-convert-units-of-time": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-count-through-zero-in-1s": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-count-through-zero-in-multiples": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-cube-numbers": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-cubic-centimetres": {
+"e": {
+"q": "youdo-10",
+"mode": "swap"
+}
+},
+"g4-customary-capacity-cups-pints-quarts-and-gallons": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g4-decimal-sequences": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-decimals-up-to-2-decimal-places": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-divide-a-4-digit-number-by-a-1-digit-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-divide-by-10-100-and-1000": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-divide-with-an-area-model": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-divide-with-remainders": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g4-draw-line-graphs": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-draw-lines-and-angles-accurately": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-efficient-division": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g4-efficient-strategies-for-adding-and-subtracting-decimals": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-equivalent-fractions-and-decimals": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-equivalent-fractions-and-decimals-hundredths": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-equivalent-fractions-and-decimals-tenths": {
+"y": {
+"q": "youdo-5",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"g4-equivalent-fractions-decimals-and-percentages": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-estimate-angles": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-estimate-area": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-estimate-capacity": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-estimate-volume": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-extend-growing-shape-patterns": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-find-emergent-features-e-g-units-digit-cycle": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-find-fractions-equivalent-to-a-non-unit-fraction": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-find-fractions-equivalent-to-a-unit-fraction": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-find-missing-numbers": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-find-the-difference": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-find-the-whole": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-follow-a-given-rule-to-extend-a-number-pattern": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-13",
+"mode": "add"
+}
+},
+"g4-fraction-of-an-amount": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-inverse-operations-addition-and-subtraction": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-kilograms-and-kilometres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-lengths-and-angles-in-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-line-plots-with-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-lines-of-symmetry": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-measure-angles-up-to-180": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-measurement-word-problems-distance-time-mass-money-and-capacity": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-mental-strategies": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-millimetres-and-millilitres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-multi-step-addition-and-subtraction-problems": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-multi-step-word-problems-divide-and-interpret-the-remainder": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiples-of-10-100-and-1000": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiplicative-comparison-times-as-many": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiply-a-2-digit-number-by-a-2-digit-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiply-a-3-digit-number-by-a-2-digit-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-multiply-a-4-digit-number-by-a-2-digit-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-multiply-a-mixed-number-by-an-integer": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiply-a-non-unit-fraction-by-an-integer": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiply-a-unit-fraction-by-an-integer": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiply-and-divide-decimals-missing-values": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiply-by-10-100-and-1000": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-number-line-to-1000000": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-numbers-to-10000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g4-numbers-to-100000": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g4-numbers-to-1000000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g4-order-and-compare-any-decimals-with-up-to-3-decimal-places": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-order-and-compare-decimals-same-number-of-decimal-places": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-partition-numbers-to-1000000": {
+"y": {
+"q": "youdo-14",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g4-percentages-as-decimals": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-percentages-as-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-perimeter-of-polygons": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-perimeter-of-rectangles": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-perimeter-of-rectilinear-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-place-value-10-times-and-one-tenth-of-a-digit-s-value": {
+"y": {
+"q": "youdo-13",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "swap"
+}
+},
+"g4-points-lines-line-segments-and-rays": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-powers-of-10": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g4-prime-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-read-and-interpret-line-graphs": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-read-and-interpret-tables": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-read-and-interpret-timetables": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-read-and-plot-coordinates": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g4-read-and-write-numbers-to-1000000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g4-recognise-equivalent-fractions": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-reflection-in-horizontal-and-vertical-lines": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-roman-numerals-to-1000": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-round-to-1-decimal-place": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g4-round-to-check-answers": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-round-to-the-nearest-10-100-or-1000": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-round-to-the-nearest-whole-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-13",
+"mode": "add"
+}
+},
+"g4-round-within-100000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g4-round-within-1000000": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g4-short-division": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-solve-problems-with-multiplication": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-solve-problems-with-multiplication-and-division": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-sort-shapes-by-lines-and-angles": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-square-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-subtract-decimals-with-different-numbers-of-decimal-places": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-subtract-decimals-with-the-same-number-of-decimal-places": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-subtract-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-subtract-from-a-mixed-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-subtract-from-a-mixed-number-breaking-the-whole": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-subtract-two-mixed-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-subtract-whole-numbers-with-more-than-four-digits": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-thousandths-as-decimals": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-thousandths-as-fractions": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-thousandths-on-a-place-value-chart": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-translation": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-translation-with-coordinates": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-13",
+"mode": "add"
+}
+},
+"g4-two-way-tables": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g4-understand-and-use-degrees": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-understand-negative-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g4-understand-percentages": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g4-use-fractions-as-operators": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g4-use-known-facts-to-add-and-subtract-decimals-within-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-1-step-function-machines": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-2-step-function-machines": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-add-and-subtract-any-two-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-add-and-subtract-decimals": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g5-add-and-subtract-integers": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-add-and-subtract-simple-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-add-mixed-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-add-or-multiply": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-angles-in-a-triangle": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-angles-in-a-triangle-missing-angles": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-angles-in-a-triangle-special-cases": {
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-angles-in-polygons": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-angles-in-quadrilaterals": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-area-and-perimeter": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-area-of-a-parallelogram": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-area-of-a-right-angled-triangle": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-area-of-a-triangle-counting-squares": {
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-area-of-any-triangle": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-calculate-angles": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-calculate-with-metric-measures": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-circles": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-classify-two-dimensional-figures-in-a-hierarchy": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g5-common-factors": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-common-multiples": {
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-compare-and-order-any-integers": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-compare-and-order-denominator": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g5-compare-and-order-numerator": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left": {
+"y": {
+"q": "youdo-8",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g5-consolidation-of-arithmetic": {
+"y": {
+"q": "youdo-8",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "swap"
+}
+},
+"g5-convert-customary-units-of-length-inches-feet-yards-miles": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-convert-customary-units-of-weight-and-capacity": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g5-convert-metric-measures": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"g5-decimal-and-fraction-equivalents": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-divide-a-fraction-by-an-integer": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-divide-a-whole-number-by-a-unit-fraction": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "swap"
+}
+},
+"g5-divide-any-fraction-by-an-integer": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-divide-by-10-100-and-1000": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-divide-by-a-2-digit-number-with-an-area-model": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-divide-by-a-decimal": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-divide-decimals-by-integers": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-division-using-factors": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-draw-pie-charts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-draw-shapes-accurately": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-dual-bar-charts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-end-of-year-investigation-projects": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-equivalent-fractions-and-simplifying": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-equivalent-fractions-decimals-and-percentages": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-equivalent-fractions-on-a-number-line": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-evaluate-expressions-with-parentheses-brackets-and-braces": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-factors": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-find-a-percent-of-a-number-with-a-percent-bar": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-find-pairs-of-values": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-find-the-area-of-a-rectangle-with-fractional-side-lengths": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-form-equations": {
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g5-form-expressions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-form-ordered-pairs-from-corresponding-terms": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-formulae": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g5-fraction-line-plots": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-fraction-of-an-amount": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-fraction-of-an-amount-find-the-whole": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-fractions-as-division": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-fractions-to-percentages": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-generate-two-sequences-using-two-different-rules": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-imperial-measures": {
+"y": {
+"q": "youdo-8",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "swap"
+}
+},
+"g5-introduction-to-long-division": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g5-introduction-to-the-ratio-symbol": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-line-graphs": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-long-division-with-remainders": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g5-measure-and-classify-angles": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-mental-calculations-and-estimation": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-metric-measures": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-miles-and-kilometres": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-mixed-questions-with-fractions": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-multi-step-problems": {
+"y": {
+"q": "youdo-8",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "swap"
+}
+},
+"g5-multiplication-as-scaling": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-multiply-and-divide-decimals-in-context": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"g5-multiply-by-10-100-and-1000": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-multiply-decimals-by-decimals": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"g5-multiply-decimals-by-integers": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-multiply-fractions-by-fractions": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-multiply-fractions-by-integers": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-negative-numbers": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-nets-of-3d-shapes": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-number-line-to-10000000": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-numbers-to-1000000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g5-numbers-to-10000000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g5-order-fractions-decimals-and-percentages": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-order-of-operations": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-percentage-of-an-amount-multi-step": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-percentage-of-an-amount-one-step": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-percentages-missing-values": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-pie-charts-with-percentages": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-place-value-integers-and-decimals": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-2",
+"mode": "swap"
+}
+},
+"g5-place-value-within-1": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-powers-of-10": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-primes-to-100": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-problem-solving-across-strands": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g5-proportion-problems": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g5-ratio-and-fractions": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-ratio-problems": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"g5-read-and-interpret-pie-charts": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-read-and-plot-points-in-four-quadrants": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form": {
+"y": {
+"q": "youdo-8",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g5-read-and-write-numbers-to-10000000": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g5-reason-from-known-facts": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-reasoning-tasks": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-recipes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-reflections": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-round-any-integer": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g5-round-decimals": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-rules-of-divisibility": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-scale-drawing": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-short-division": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"g5-similar-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-solve-1-step-equations": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-12",
+"mode": "swap"
+}
+},
+"g5-solve-2-step-equations": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-solve-multi-step-problems": {
+"y": {
+"q": "youdo-8",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "swap"
+}
+},
+"g5-solve-one-step-equations-with-a-bar-model": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-solve-problems-with-coordinates": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-solve-problems-with-division": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-solve-problems-with-multiplication": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-solve-problems-with-two-unknowns": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-solve-ratio-problems-with-a-ratio-table": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-square-and-cube-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"g5-substitution": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-10",
+"mode": "swap"
+}
+},
+"g5-subtract-mixed-numbers": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-the-first-quadrant": {
+"y": {
+"q": "youdo-7",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"g5-the-mean": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-translations": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-understand-percentages": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g5-use-ratio-language": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-use-scale-factors": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"g5-vertically-opposite-angles": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-volume-counting-cubes": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"g5-volume-of-a-cuboid": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"g5-volume-of-composite-solids": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words": {
+"y": {
+"q": "youdo-6",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"k-1-less": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-1-more": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "swap"
+}
+},
+"k-1-more-1-less": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-1-more-and-1-less": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"k-20-30-40-and-50": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-add-and-subtract-within-5-written-vertically-column-form": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-add-by-counting-on-within-20": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-add-equal-groups": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-add-ones-using-number-bonds": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-add-or-subtract-1-or-2": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-addition-add-more": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-addition-add-together": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"k-addition-problems": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-before-and-after": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-compare-any-two-numbers": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"k-compare-capacity": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-compare-groups-by-matching": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-compare-lengths-and-heights": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"k-compare-mass": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-compare-numbers": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"k-compare-numbers-to-20": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"k-compare-numbers-with-the-same-number-of-tens": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"k-compare-volume": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"k-compose-shapes-from-smaller-shapes": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-count-backwards-within-10": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-count-by-making-groups-of-tens": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"k-count-from-20-to-50": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"k-count-from-50-to-100": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-count-in-10s": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-count-in-2s": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-count-in-5s": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-count-in-coins": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"k-count-objects": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"k-count-objects-from-a-larger-group": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-count-on-from-any-number": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"k-count-within-20": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"k-days-of-the-week": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-describe-position-above-and-below": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-describe-position-forwards-and-backwards": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-describe-position-left-and-right": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-describe-turns": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-doubles": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"k-equal-parts": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"k-estimate-on-a-number-line-to-20": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"k-estimate-on-a-number-line-to-50": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-fact-families-addition-facts": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"k-fact-families-the-eight-facts": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-fewer-more-same": {
+"y": {
+"q": "youdo-12",
+"mode": "add"
+}
+},
+"k-find-a-half-of-a-quantity": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-find-a-part": {
+"y": {
+"q": "youdo-3",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-5",
+"mode": "add"
+}
+},
+"k-find-a-quarter-of-a-quantity": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-find-a-quarter-of-an-object-or-a-shape": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+}
+},
+"k-find-and-make-number-bonds-to-20": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-full-and-empty": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-groups-of-tens-and-ones": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"k-heavier-and-lighter": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-hours-minutes-and-seconds": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-introduce-parts-and-wholes": {
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-less-than-greater-than-equal-to": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"k-make-arrays": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"k-make-doubles": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-make-equal-groups-grouping": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-make-equal-groups-sharing": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-measure-capacity": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-measure-length-in-centimetres": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-measure-length-using-objects": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-measure-mass": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-missing-number-problems": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"k-months-of-the-year": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-near-doubles": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-number-bonds-to-10": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-number-bonds-within-10": {
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"k-order-numbers-to-20": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-order-objects-and-numbers": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-ordinal-numbers": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-part-whole-model": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"k-partition-into-tens-and-ones": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-patterns-with-2d-and-3d-shapes": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"k-recognise-a-half-of-a-quantity": {
+"y": {
+"q": "youdo-8",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-recognise-a-half-of-an-object-or-a-shape": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-recognise-a-quarter-of-a-quantity": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-recognise-a-quarter-of-an-object-or-a-shape": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-recognise-and-name-2d-shapes": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"k-recognise-and-name-3d-shapes": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-recognise-coins": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"k-recognise-equal-groups": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-recognise-notes-us-dollars-cents": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-10",
+"mode": "add"
+}
+},
+"k-recognise-numbers-as-words": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-12",
+"mode": "add"
+}
+},
+"k-related-facts": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"k-represent-objects": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-sort-2d-shapes": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"k-sort-3-d-shapes": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-sort-3d-shapes": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"k-sort-into-categories-count-each-group-and-find-the-total": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-11",
+"mode": "add"
+}
+},
+"k-sort-objects": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"k-subtract-ones-using-number-bonds": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-subtraction-counting-back": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-subtraction-find-a-part": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-subtraction-finding-the-difference": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-subtraction-on-a-number-line": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-subtraction-take-away-cross-out-how-many-left": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"k-subtraction-take-away-how-many-left": {
+"y": {
+"q": "youdo-10",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-systematic-number-bonds-within-10": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"k-tell-the-time-to-the-half-hour": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-tell-the-time-to-the-hour": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-tens-to-100": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "swap"
+}
+},
+"k-the-number-line": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-the-number-line-to-100": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-the-number-line-to-20": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-the-number-line-to-50": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+}
+},
+"k-understand-10": {
+"y": {
+"q": "youdo-13",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-understand-11-12-and-13": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-understand-14-15-and-16": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-understand-17-18-and-19": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-understand-20": {
+"y": {
+"q": "youdo-11",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-unitising": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"k-use-a-number-line-to-20": {
+"y": {
+"q": "youdo-13",
+"mode": "add"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"k-write-number-sentences": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"pk-1-less": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-1-more": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-3-d-shapes-in-the-environment": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-add-more": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-bonds-to-10-2-parts": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-bonds-to-10-3-parts": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-build-numbers-beyond-10-10-13": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-build-numbers-beyond-10-14-20": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-combine-2-groups": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-combine-shapes-with-4-sides": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-compare-amounts": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-compare-capacity": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-compare-capacity-spring": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-compare-circles-and-triangles": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-compare-height": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-compare-length": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-compare-mass": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-compare-mass-spring": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-compare-numbers-to-10": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-compare-size": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-compose-shapes": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-composition": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-composition-of-1-5": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"pk-composition-of-4-and-5": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-composition-of-6-7-and-8": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-composition-to-10": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-conceptual-subitising": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-conceptual-subitising-to-10": {
+"e": {
+"q": "youdo-5",
+"mode": "add"
+}
+},
+"pk-conceptual-subitising-to-5": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"pk-continue-patterns-beyond-10-10-13": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"pk-continue-patterns-beyond-10-14-20": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-copy-2-d-shape-pictures": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "add"
+}
+},
+"pk-copy-and-continue-patterns": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-copy-and-continue-simple-patterns": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-create-own-maps-and-plans-from-story-situations": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-create-own-maps-from-familiar-places": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-create-sorting-rules": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"pk-decompose-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-deepen-understanding": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-describe-position": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-describe-positions": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-double-to-8-find-a-double": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-double-to-8-make-a-double": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"pk-doubles-to-10-find-a-double": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-doubles-to-10-make-a-double": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-even-and-odd-sharing": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-explain-shape-arrangements": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-explore-capacity": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "add"
+}
+},
+"pk-explore-even-and-odd": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-7",
+"mode": "add"
+}
+},
+"pk-explore-grouping": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-explore-height": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-explore-length": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-explore-mapping": {
+"y": {
+"q": "youdo-3",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"pk-explore-own-pattern-rules": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-explore-sharing": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-explore-simple-patterns": {
+"y": {
+"q": "youdo-9",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-explore-sorting-techniques": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"pk-find-0-to-5": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-find-1-2-and-3": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-find-2-d-shapes-within-3-d-shapes": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-find-2-d-shapes-within-3-d-shapes-summer": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-find-4-and-5": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"pk-find-6-7-and-8": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"pk-find-9-and-10": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"pk-find-a-balance": {
+"y": {
+"q": "youdo-3",
+"mode": "swap"
+},
+"e": {
+"q": "youdo-8",
+"mode": "swap"
+}
+},
+"pk-give-instructions-to-build": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-grouping": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-how-many-did-i-add": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-how-many-did-i-take-away": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-identify-a-set": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"pk-identify-and-name-circles-and-triangles": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-identify-and-name-shapes-with-4-sides": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-identify-more-complex-patterns": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "add"
+}
+},
+"pk-identify-units-of-repeating-patterns": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-introduce-zero": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"pk-make-arrangements-of-10": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-make-pairs-odd-and-even": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"pk-manipulate-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-match-objects": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"pk-match-pictures-and-objects": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"pk-my-day-and-night": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-order-and-sequence-time": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-patterns-and-relationships": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-patterns-in-the-environment": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-play-with-and-build-doubles": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-recognise-and-name-3-d-shapes": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-replicate-and-build-scenes-and-constructions": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-represent-0-to-5": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"pk-represent-1-2-and-3": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-represent-4-and-5": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-represent-6-7-and-8": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-represent-9-and-10": {
+"y": {
+"q": "youdo-7",
+"mode": "add"
+},
+"e": {
+"q": "youdo-6",
+"mode": "swap"
+}
+},
+"pk-represent-maps-with-models": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-rotate-shapes": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-select-shapes-for-a-purpose": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-shapes-in-the-environment": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-sharing": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-sort-objects-to-a-type": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+}
+},
+"pk-subitise-0-to-5": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+}
+},
+"pk-subitise-1-2-and-3": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-subitise-4-and-5": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-take-away": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+},
+"pk-talk-about-time": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+}
+},
+"pk-use-3-d-shapes-for-tasks": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+}
+},
+"pk-verbal-counting-beyond-20": {
+"y": {
+"q": "youdo-5",
+"mode": "add"
+},
+"e": {
+"q": "youdo-4",
+"mode": "swap"
+}
+},
+"pk-verbal-counting-patterns": {
+"y": {
+"q": "youdo-6",
+"mode": "add"
+},
+"e": {
+"q": "youdo-5",
+"mode": "swap"
+}
+},
+"pk-visualise-from-different-positions": {
+"y": {
+"q": "youdo-4",
+"mode": "add"
+},
+"e": {
+"q": "youdo-3",
+"mode": "swap"
+}
+}
+}

@@ -1406,7 +1406,7 @@
    "p": "Make QR 7. Use notes and coins. Find 2 ways.",
    "lines": [
     "{QR 5, QR 1, 50 dh, 50 dh} = QR 7",
-    "{QR 5, 50 dh, 50 dh, 50 dh, 50 dh} = QR 7"
+    "{QR 5, 4 coins of 50 dh} = QR 7"
    ],
    "words": true,
    "open": "Add the notes first. Every 100 dh in coins is QR 1. The total is QR 7, with 1 or more notes and 1 or more coins.",

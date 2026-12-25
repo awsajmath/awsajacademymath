@@ -1600,14 +1600,14 @@
     ]
    },
    "open": "Each group has 3 things. All the things in a group match the circled rule, and the 2 groups are different.",
-   "also": "Like 3 red dots and 3 blue dots: color.",
+   "also": "Like 3 red dots and 3 yellow dots: color.",
    "say": "Pick a rule. Draw 3 things that match.",
    "ask": "What is the same in group 1?",
    "mistake": "The things in 1 group do not match.",
    "steps": [
     "Pick a rule: color.",
     "Draw 3 red dots in group 1.",
-    "Draw 3 blue dots in group 2.",
+    "Draw 3 yellow dots in group 2.",
     "So the groups are sorted by color."
    ],
    "why": "A rule tells which group each thing goes in."

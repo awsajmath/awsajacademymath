@@ -76,12 +76,12 @@ def cut(l, most=27):
     k = min(P, key=lambda k: max(width(l[:k]), width(l[k:]))); return [l[:k].rstrip(' ·'), l[k:].strip()]
 
 
-def cuts(L, most=27):
+def cuts(L, most=27, whole=False):
     """the lines of a problem, each cut where it is too wide. Lines that are the same but for their answers are cut at the same place"""
     P = [cut(l, most) for l in L]; T = [re.sub(r'\{[^{}]*\}', '{}', l) for l in L]
     if len(L) < 2 or len(set(T)) > 1 or len({(len(p), re.sub(r'\{[^{}]*\}', '{}', p[0])) for p in P}) == 1: return P
-    if any(len(p) == 1 for p in P): return [[l] for l in L]
-    n = len(re.sub(r'\{[^{}]*\}', '{}', P[0][0])); out = []
+    if whole and any(len(p) == 1 for p in P): return [[l] for l in L]                          # on paper they get a little smaller instead
+    n = len(re.sub(r'\{[^{}]*\}', '{}', next(p for p in P if len(p) > 1)[0])); out = []
     for l in L:
         k = next(k for k in range(1, len(l) + 1) if l[:k].count('{') == l[:k].count('}') and len(re.sub(r'\{[^{}]*\}', '{}', l[:k])) == n); out.append([l[:k].rstrip(' ·'), l[k:].strip(' ·')])
     return out
@@ -107,7 +107,7 @@ def slide_body(d, svg):
 
 
 def print_lines(d, grade='', half=False):
-    L = d.get('lines') or []; C = cuts(L, (26 if half else 32) if grade in YOUNG else 36)
+    L = d.get('lines') or []; C = cuts(L, (26 if half else 32) if grade in YOUNG else 36, True)
     P = [re.split(r' · ', l) if grade in YOUNG and width(l) > 30 and ' · ' in l and not choices(l) else c for l, c in zip(L, C)]
     return sum(P, []) if sum(map(len, P)) <= (4 if grade in YOUNG and not any('/' in l for l in L) else 3) else L
 
