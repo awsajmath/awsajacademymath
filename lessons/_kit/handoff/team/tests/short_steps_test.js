@@ -29,6 +29,7 @@ const CASES = [['g2-tell-the-time-to-the-minute', 'wedo-0', 7], ['g2-interpret-p
       ok(s.stage !== 'see', `${L} ${s.at}: no See it step`); ok(s.over <= 1, `${L} ${s.at}: every card in view (${s.over})`); ok(s.pic, `${L} ${s.at}: a picture`); ok(s.guide, `${L} ${s.at}: the Guide is not covered`);
       ok(s.know ? s.cards === s.of - 1 : s.cards === s.at, `${L} ${s.at}: the earlier cards stay (${s.cards} of ${s.at})`); if (s.ask) ok(/\?/.test(s.now), `${L} ${s.at}: the question first`);
       { const f = await p.evaluate(() => Math.min(...[...document.querySelectorAll('.ps-short .ps-card *, .ps-short .ps-know *, .ps-short .ps-stepnav *')].filter(e => e.getClientRects().length && !e.closest('svg, .ps-big') && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())).map(e => parseFloat(getComputedStyle(e).fontSize)))); ok(f >= 13.9, `${L} ${s.at}: no words under 14 px (${f})`); }
+      { const h = await p.evaluate(() => Math.max(...[...document.querySelectorAll('.ps-short .ps-stepnav button')].map(e => e.getBoundingClientRect().height))); ok(h <= 70, `${L} ${s.at}: no button higher than 70 px (${Math.round(h)})`); }
       ok(s.at >= prev, `${L}: forward`); prev = s.at; await p.evaluate(() => AwsajSteps.next()); n++; await wait(200); s = await look(p);
     }
     ok(!s.open && n <= max, `${L}: Done closes after ${n} clicks (at most ${max})`);
