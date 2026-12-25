@@ -58,17 +58,17 @@ async function lesson(b, l) {
   await p.evaluate(() => { location.hash = 'sheet'; }); await p.reload(); await p.waitForFunction(() => [...document.querySelectorAll('.spage .plabel')].some(x => /Mastery Practice/.test(x.textContent)), null, { timeout: 40000 }).then(yes, () => no(l, 'no Mastery Practice pages in the PDF view'));
   const v = await p.evaluate(() => ({ n: [...document.querySelectorAll('.spage .plabel')].filter(x => /Mastery Practice/.test(x.textContent)).length, q: new Set((AwsajPlayer.sheetMap || []).filter(m => /^mastery-/.test(m.q)).map(m => m.q)).size }));
   v.n === M.types.length * 2 + 1 + (SK.length ? 1 : 0) && v.q === P.length ? yes() : no(l, 'PDF view: ' + JSON.stringify(v));
-  // there: the Mastery part in the top bar opens on the skill page; Next goes through its problems, then every chart and problem in order,
+  // there: the Mastery part in the top bar opens on the first chart; Next goes through every chart and problem in order, the skill page, then the exit ticket,
   // each with its own teacher note; Show answer writes the answer in the problem
   const gaps = await p.evaluate(async M => {
     const sl = ms => new Promise(r => setTimeout(r, ms)), q = () => (AwsajPlayer.nav.sheetQ() || {}).q, bad = [];
     const part = [...document.querySelectorAll('#partbar .pb-name')].find(x => /Mastery|On my own/.test(x.textContent)); if (!part) return ['no Mastery part in the top bar'];
     part.click(); await sl(500); let n = 0, k = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).length; const s1 = (M.skill || []).flatMap(t => t.own.map(() => 'mastery-' + (++k)));
-    const want = s1.concat(M.types.flatMap((t, i) => ['mchart-' + (i + 1)].concat(t.finish.concat(t.own).map(() => 'mastery-' + (++n))))).concat(M.exit.map(() => 'mastery-' + (++n)));
+    const want = M.types.flatMap((t, i) => ['mchart-' + (i + 1)].concat(t.finish.concat(t.own).map(() => 'mastery-' + (++n)))).concat(s1, M.exit.map(() => 'mastery-' + (++n)));
     for (let i = 0; i < want.length; i++) {
       if (q() !== want[i]) { bad.push(`stop ${i + 1} is ${q()}, not ${want[i]}`); break; }
       if (!LESSON.guideProblems[want[i]]) bad.push(want[i] + ': no teacher note');
-      if (i === 0 || want[i] === 'mastery-1' || want[i] === 'mastery-3') { AwsajPlayer.answer.toggle();
+      if (want[i] === s1[0] || want[i] === 'mastery-1' || want[i] === 'mastery-3') { AwsajPlayer.answer.toggle();
         const find = () => [...document.querySelectorAll('#sheet iframe.hframe')].map(f => f.contentDocument.querySelector(`[data-q="${want[i]}"] .mg-note, [data-q="${want[i]}"] [data-mg-rev]`)).find(Boolean); let c; for (let t = 0; t < 50 && !(c = find()); t++) await sl(100); // a busy computer can need more than half a second
         if (!c) bad.push(want[i] + ': Show answer writes nothing'); AwsajPlayer.answer.toggle(); }
       [...document.querySelectorAll('button')].find(x => x.offsetWidth && x.innerText.trim() === 'Next').click(); await sl(150);

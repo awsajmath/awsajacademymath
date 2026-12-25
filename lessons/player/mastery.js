@@ -5,7 +5,8 @@
      in a lesson: it adds the slides at the end of the lesson and each problem's teacher note (its tools, Steps, supports),
        so the player, the Steps window and the Guide treat them like the lesson's other problems (keys mastery-1 ...);
      lessons/mastery/?l=<slug> (its paper; &key = the answer key) uses AwsajMastery.pages.
-   The skill page (Tim, 25 Dec) comes first: just the problems of every type on one page, minimal help (M.skill, _kit/mastery/skill.py).
+   The skill page (Tim, 25 Dec) comes after the last type and before the exit ticket: explanation page, practice page, then just the
+   problems of every type on one page, minimal help (M.skill, _kit/mastery/skill.py).
    Every problem is numbered 1, 2, 3 ... through all the types, the same number on the slide and on the paper. */
 (function () {
   'use strict';
@@ -27,7 +28,7 @@
   M.types.forEach(t => t.finish.concat(t.own).forEach(p => { p.n = ++n; p.id = 'mastery-' + n; }));
   M.exit.forEach((p, i) => { p.n = i + 1; p.id = 'mastery-' + (++n); });
   // the skill page: its numbers start at 1 again; its keys go on after the exit ticket's, so the other problems keep theirs
-  const SKILL = M.skill || [], SKILL_FIRST = true;      // SKILL_FIRST: before the charts (false = after the exit ticket)
+  const SKILL = M.skill || [];
   { let k = 0; SKILL.forEach(t => t.own.forEach(p => { p.n = ++k; p.id = 'mastery-' + (++n); })); }
   const ALL = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit, ...SKILL.map(t => t.own)), byId = id => ALL.find(x => x.id === id);
 
@@ -54,18 +55,17 @@
     const N = total * 2 + 1, out = [];
     const page = (k, body, x) => out.push(`<div class="page msp ${esc(M.cls)}${key ? ' iskey' : ''}">${key ? '<div class="ms-kt">TEACHER ANSWER KEY</div>' : ''}<div class="ms-pn">${k}</div>${key || x ? '<div style="height:8mm;flex:none"></div>' : NAME}` +
       (x ? '' : `<div class="ms-tt">${esc(M.title)}<small>${GN}${std ? ' · ' + esc(std) : ''}</small></div>`) + `${body}<div class="ms-ft">Mastery Practice · ${esc(M.title)} · ${std ? 'Standard ' + esc(std) + ' · ' : ''}page ${k} of ${N}<div class="ms-cr">© 2027 Cultivating the Digital</div></div></div>`);
-    if (SKILL.length && SKILL_FIRST) out.push(skillPage(key));
     M.types.forEach((t, i) => {
       page(2 * i + 1, bar('Mastery Practice', `Type ${i + 1} of ${total}, ${PK ? 'front: look at the chart, then finish it. The teacher reads the words.' : 'front: read the chart, then finish it.'}`) + `<div data-q="mchart-${i + 1}">${t.chart}</div>` + '<div class="ms-sh">Finish it<small>Some steps are done. Do the next step. Check it off ✓</small></div>' +
         `<div class="ms-pg">${t.finish.map(p => cell(p, key, true) + work(p, key)).join('')}</div>`);
       page(2 * i + 2, bar('Mastery Practice', `Type ${i + 1} of ${total}, back: on your own.${PK ? ' The teacher reads the words.' : ''}`) + '<div class="ms-sh">On your own<small>Use the same steps. Show your work.</small></div>' +
         `<div class="ms-pg own">${t.own.map(p => cell(p, key)).join('')}</div>`);
     });
+    if (SKILL.length) out.push(skillPage(key));
     // the exit ticket: 2 to a page (one, on the key); only the first copy carries the problem keys
     const slip = b => `<div class="ms-half">${key ? '' : NAME}${bar('Mastery exit ticket', esc(M.title) + '. On your own.', true)}<div class="ms-pg">${M.exit.map(p => { const c = cell(p, key); return b ? c.replace(/ data-q="[^"]*"/, '') : c; }).join('')}</div>` +
       (key ? '' : '<div class="ms-self"><span><i></i>I can do this.</span><span><i></i>I need more practice.</span></div>') + '</div>';
     page(N, slip(false) + (key ? '<div style="flex:1 1 0"></div>' : `<div class="ms-cut">✂ cut here: 2 tickets on 1 page</div>${slip(true)}`), true);
-    if (SKILL.length && !SKILL_FIRST) out.push(skillPage(key));
     return out;
   }
   // the skill page: name, title, then each type's problems in rows. A sum to write in columns (kind col) stands in columns.
@@ -113,8 +113,6 @@
       : `<section data-sec="You Do" data-ms="finish" data-msq="${p.id}">${h}<div class="ms ms-two"><div class="ms-l"><b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${steps(p)}</div><div class="wk"><small>Work here</small>${p.pic || p.art || ''}</div></div>${ans(p)}</section>`,
       say(p), g, intro(p));
   }
-  const skillSlides = () => SKILL.forEach(t => t.own.forEach(p => problem(p, 'Skill page: ' + t.name, t, false, true)));
-  if (SKILL_FIRST) skillSlides();
   M.types.forEach((t, i) => {
     const k = `Type ${i + 1} of ${total}: ${t.name}`, h3 = [...t.chart.matchAll(/<h4><i>\d<\/i>(.*?)<\/h4>/g)].map(m => m[1]);
     const cg = `<h4>Introduce</h4><p>We read the chart first.</p><h4>Teaching point</h4><p>${esc(t.name)}: the same steps work for every problem of this type.</p><h4>How to do it</h4>${li(h3.map(x => x + ': read the words, then point to the colors in the picture.'))}<h4>Tell students</h4><p>“Point to step 1, step 2, step 3. The colors show how.”</p>`;
@@ -126,14 +124,14 @@
     t.finish.forEach(p => problem(p, k + ' · Finish it', t));
     t.own.forEach(p => problem(p, k + ' · On your own', t));
   });
+  SKILL.forEach(t => t.own.forEach(p => problem(p, 'Skill page: ' + t.name, t, false, true)));
   M.exit.forEach(p => problem(p, 'On your own', null, true));
-  if (!SKILL_FIRST) skillSlides();
   stage.insertAdjacentHTML('beforeend', html.join(''));
   // lessons/<slug>/#mastery opens the lesson on its Mastery part (player.js reads the slide from the address)
   const MSHEET = /^#mastery\b.*sheet/.test(location.hash);
   if (/^#mastery\b/.test(location.hash)) history.replaceState(history.state, '', (/sheet/.test(location.hash) ? '#sheet&' : '#') + 'slide=' + ([...document.querySelectorAll('#stage section')].findIndex(x => x.dataset.ms) + 1));
   // lessons/<slug>/#mastery&sheet (lessons/mastery/ sends teachers here): the paper view, at the first Mastery page
-  if (MSHEET) { const t0 = Date.now(), iv = setInterval(() => { const P = window.AwsajPlayer, m = P && P.sheetMap && P.nav && P.sheetMap.find(x => x.q === (SKILL.length && SKILL_FIRST ? SKILL[0].own[0].id : 'mchart-1'));
+  if (MSHEET) { const t0 = Date.now(), iv = setInterval(() => { const P = window.AwsajPlayer, m = P && P.sheetMap && P.nav && P.sheetMap.find(x => x.q === 'mchart-1');
     if (m) { clearInterval(iv); setTimeout(() => P.nav.sheet(m), 400); } else if (Date.now() - t0 > 40000) clearInterval(iv); }, 200); }
   // the chart fills its slide: as big as its width and height allow, set when the slide first shows
   if (window.ResizeObserver) {
