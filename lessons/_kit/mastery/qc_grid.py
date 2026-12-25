@@ -300,9 +300,9 @@ def tright(s, done=0, draw=False, ok=False):
         v = p[0] + dx - sg(dx), p[1] + dy - sg(dy) if abs(dy) > 1 else p[1] + dy
         if v[0] == p[0] : v = (v[0], q[1])
         return mk(f'{w} moves A {W}. {w} stops in the wrong place. Draw B in the right place.', [f'Go [[{sq(dx)} {lr(dx)}]]', f'Go [[{sq(dy)} {ud(dy)}]]', f'[[B]] is {W} from A'], f'B is {W} from A.', t, (f'I start at A. / I go {W}.', f'B is [{W}] from A.'), tcv(dx, dy), g.svg(g.dot(p, a) + g.dot(v, '✗')), g.svg(g.move(p, dx, dy) + g.dot(p, a) + g.dot(v, '', '#999') + g.dot(q, b, GR)), W, done)
-    X, why = ((dx + sg(dx), dy + sg(dy)), f'{w} counted the start point too.') if e else ((-dx, -dy), f'{w} went from B to A.')
+    X, why = ((dx + sg(dx), dy + sg(dy)), f'{w} counted the start point.') if e else ((-dx, -dy), f'{w} went from B to A.')
     if ok: X, why = (dx, dy), 'The squares and the ways match.'
-    return mk(f'{w} says: “A to B is {way(*X)}.” Is {w} right?', [f'Count it yourself: [[{abs(dx)} {lr(dx)}, {abs(dy)} {ud(dy)}]]', f'Compare: the same? [[{"Yes" if ok else "No"}]]', f'Say why: [[w|{why}]]'], f'{"Yes" if ok else "No"}. A to B is {W}. {why}', t, say, tcv(dx, dy), g.svg(D), key, W, done, st=g.svg(g.move(p, dx, dy) + D))
+    return mk(f'{w} says: “A to B is {way(*X)}.” Is {w} right?', [f'Count it yourself: [[{abs(dx)} {lr(dx)}, {abs(dy)} {ud(dy)}]]', f'Compare: the same? [[{"Yes" if ok else "No"}]]', f'Say why: [[w|{why}]]'], f'{"Yes" if ok else "No"}. It is {W}. {why}', t, say, tcv(dx, dy), g.svg(D), key, W, done, st=g.svg(g.move(p, dx, dy) + D))
 tright.pair = True
 def chTright(s):
     g = s.cg(); p, q = (1, 2), (4, 4); b = g.dot(p, 'A') + g.dot(q, 'B')

@@ -1,6 +1,7 @@
 """Mastery Practice: name and sort 3D (and 2D) shapes, Kindergarten and Grade 1 (5 lessons). Drawings: qc_solid.py.
 Young students circle, color, match and sort the 3D shapes; they draw the flat ones. Yellow = the shapes we choose."""
 from qc_base import *
+import re
 from qc_solid import solid, flat
 
 FL = ('circle', 'triangle', 'square', 'rectangle', 'pentagon', 'hexagon')
@@ -32,6 +33,10 @@ def show(L, hi=(), size=None, wide=False, letters=True, white=False, box=None, n
         if i in no: o += f'<path d="M{x - z * .45:.1f} {y - z * .45:.1f}L{x + z * .45:.1f} {y + z * .45:.1f}M{x + z * .45:.1f} {y - z * .45:.1f}L{x - z * .45:.1f} {y + z * .45:.1f}" stroke="{RE}" stroke-width="4"/>'
         if letters and len(L) > 1: o += tx(x + z * .5 + 17, y + 7, 'ABCDEF'[i], 19) if side else tx(x, y + z * .5 + 17, 'ABCDEF'[i], 18)
     return svg(H, o)
+
+def low(p, d=14):
+    """room over a picture with a box, so that the box does not touch the words Work here"""
+    return re.sub(r'viewBox="0 0 (\S+) (\d+)"', lambda m: f'viewBox="0 {-d} {m[1]} {int(m[2]) + d}"', p, count=1)
 
 class Kd(Base):
     def __init__(s, slug):
@@ -86,7 +91,7 @@ class Kd(Base):
         else:
             a, b, w1, w2 = s.nx('op', ((ROLL, ('cube', 'cuboid', 'pyramid'), 'a curved surface', 'only flat faces'), (('cube', 'cuboid', 'pyramid'), ROLL, 'only flat faces', 'a curved surface')) + (() if s.K else (('circle', 'square', 'triangle', 'pentagon'), SOL, '2D', '3D'),)[:0]); g = s.r.sample(a, 3); u = s.r.choice(b); L, yes, o = s.put([u], g); size = None; bx = [w2, w1]; g3, g1 = w1, w2; why = f'The others have {w1}.'; T0 = f'3 shapes have {w1}.'
         l = 'ABCD'[min(yes)]; an = f'{l}, the {s.n(u)}. {why}'
-        return s.pr('Color the odd one out.' if draw else 'Which shape is the odd one out?', [f'Find 3 that go together: {g3}', f'Look at the other one: [[{g1}]]', f'Say it: [[{l}]] is the odd one out'], an, show(L, (), size, white=draw), show(L, yes, size), l, [s.tl(L, yes, bx, why, f'The odd one out is [{l}].', ['The odd one out:', l], ask='3 shapes go together. Which one does not?')], (T0, f'The odd one out is [{l}].'), (['Put the shapes in a row.', 'Find 3 that go together.', 'Take the other one out.'], ['Look at each shape.', 'Find 3 that are the same in some way.', 'Mark the other one.']), done, st=show(L, (), size, box={j: BL for j in range(4) if j not in yes}))
+        return s.pr('Color the odd one out.' if draw else 'Which shape is the odd one out?', [f'Find 3 that go together: {g3}', f'Look at the other one: [[{g1}]]', f'Say it: [[{l}]] is the odd one out'], an, show(L, (), size, white=draw), show(L, yes, size), l, [s.tl(L, yes, bx, why, f'The odd one out is [{l}].', ['The odd one out:', l], ask='3 shapes go together. Which one does not?')], (T0, f'The odd one out is [{l}].'), (['Put the shapes in a row.', 'Find 3 that go together.', 'Take the other one out.'], ['Look at each shape.', 'Find 3 that are the same in some way.', 'Mark the other one.']), done, st=low(show(L, (), size, box={j: BL for j in range(4) if j not in yes})))
     def chOdd(s):
         if s.slug == 'k-sort-3-d-shapes': L = ['cone', 'cone', 'cube', 'cone']; a, b = '3 shapes are {b:cones}.', 'C is a {o:cube}. It is not a cone.'; bad = 'A big cone and a small cone are both <b>cones</b>.'; sy = '“3 are cones. The cube is the odd one out.”'; sz = [1, .7, 1, .85]
         else: L = ['sphere', 'cone', 'cube', 'cylinder']; a, b = 'A, B and D have a {b:curved surface}.', 'C has {o:only flat faces}.'; bad = 'Do not look at size. Look at the <b>faces</b>.'; sy = '“3 shapes are curved. The cube is the odd one out.”'; sz = None
@@ -137,7 +142,7 @@ class Kd(Base):
             return s.pr('1 shape is in the wrong group. Cross it out. Write its letter.', ['Check each shape.', f'The wrong one is [[{l}]]', f'{l} goes in: [[{nm(L[j][1])}]]'], f'{l}, the {k}. It goes in: {nm(L[j][1])}.', pic, key, l, [so([[s.n(kk), c, f'{"ABCDE"[q]} is {A(s.n(kk))}'] for q, (kk, c) in enumerate(L[j:j + 1])], [a, b], f'Look at each shape. Check the shape {l}.', f'[{l}] is in the wrong group.', f'It goes in the group: {nm(L[j][1])}.', f'<b>{l}</b> is in the wrong group.', ['The wrong one:', l], [l])], ('I check each shape. / I read the names of the groups.', f'[{l}] is in the wrong group.'), (['Make the 2 hoops.', 'Check 1 shape at a time.', 'Move the wrong one.'], ['Read the names.', 'Check 1 shape at a time.', 'Cross out the wrong one.']), done)
         L = [(k, 0) for k in s.r.sample(X, 2)] + [(k, 1) for k in s.r.sample(Y, 3)]; W3 = {'cf': 'curved or flat', '3': 'triangle face or not', '6': '6 faces or not'}; o = s.r.choice([v for q, v in W3.items() if q != x and s.differs(L, q)] or ['by color']); T_ = W3[x]; op = [T_, o]; s.r.shuffle(op); f = {'cf': ('a curved surface', 'only flat faces'), '3': ('a triangle face', 'no triangle face'), '6': ('6 faces', 'more or less than 6 faces')}[x]
         c = lambda hi: s.box2(L, None, below=op, hi=hi)
-        return s.pr('Find the sorting rule. Circle it.', [f'Look at group 1: [[w|{f[0]}]]', f'Look at group 2: [[w|{f[1]}]]', f'Say the rule: [[w|{T_}]]'], T_, c(None), c(op.index(T_)), T_, [s.tl([k for k, _ in L], {0, 1}, ['first group', 'other group'], 'The rule must fit every shape.', f'The rule is [{T_}].', ['The rule:', T_], (f'They have {f[0]}', f'They have {f[1]}'), 'What is the same in each group?')], ('I look at 1 group. / What is the same?', f'The rule is [{T_}].'), (['Pick up the first group.', 'Feel the faces.', 'Say what is the same.'], ['Look at 1 group.', 'What do they all have?', 'Check the other group.']), done)
+        return s.pr('Find the sorting rule. Circle it.', [f'Look at group 1: [[w|{f[0]}]]', f'Look at group 2: [[w|{f[1]}]]', f'Say the rule: [[w|{T_}]]'], T_, low(c(None)), c(op.index(T_)), T_, [s.tl([k for k, _ in L], {0, 1}, ['first group', 'other group'], 'The rule must fit every shape.', f'The rule is [{T_}].', ['The rule:', T_], (f'They have {f[0]}', f'They have {f[1]}'), 'What is the same in each group?')], ('I look at 1 group. / What is the same?', f'The rule is [{T_}].'), (['Pick up the first group.', 'Feel the faces.', 'Say what is the same.'], ['Look at 1 group.', 'What do they all have?', 'Check the other group.']), done)
     def differs(s, L, q): X = s.RULES[q][0][1]; return any((k in X) != (b == 0) for k, b in L)
     def box2(s, L, G=None, cross=None, below=None, hi=None):
         o = ''
