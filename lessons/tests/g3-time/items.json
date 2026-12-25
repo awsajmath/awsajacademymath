@@ -1283,15 +1283,6 @@
       "3.MD.A.1"
      ],
      "tested": true
-    },
-    {
-     "id": "G3_Convert_to_the_24_hour_clock",
-     "title": "Convert to the 24 hour clock",
-     "week": "W27",
-     "codes": [
-      "3.MD.A.1"
-     ],
-     "tested": true
     }
    ],
    "gate": {
@@ -1366,7 +1357,7 @@
      "paper": "g3-time/essential-pre.pdf",
      "key": "g3-time/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 7,
+     "minutes": 5,
      "items": [
       {
        "id": "G3_MD_4-essential-pre-1",
@@ -1567,97 +1558,17 @@
        "numbers_changed": {
         "8": "6"
        }
-      },
-      {
-       "id": "G3_MD_4-essential-pre-6",
-       "n": 6,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write 8:10 a.m. on the 24-hour clock.",
-       "form_prompt": "Write 8:10 a.m. on the 24-hour clock.",
-       "form": "as on paper",
-       "kind": "time",
-       "choices": [],
-       "answer": "08:10",
-       "accept": [
-        "08:10"
-       ],
-       "paper_answer": "08:10",
-       "answer_full": "08:10",
-       "points": 1,
-       "help": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "8"
-       }
-      },
-      {
-       "id": "G3_MD_4-essential-pre-7",
-       "n": 7,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write 7:30 a.m. on the 24-hour clock.",
-       "form_prompt": "Write 7:30 a.m. on the 24-hour clock.",
-       "form": "as on paper",
-       "kind": "time",
-       "choices": [],
-       "answer": "07:30",
-       "accept": [
-        "07:30"
-       ],
-       "paper_answer": "07:30",
-       "answer_full": "07:30",
-       "points": 1,
-       "help": "Say: \"Write 7:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 7:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
-        "problem": "You Do 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "9": "7"
-       }
       }
      ],
      "part1_items": 4,
-     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 11"
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 9"
     },
     "post": {
      "name": "Version B",
      "paper": "g3-time/essential-post.pdf",
      "key": "g3-time/essential-post-key.pdf",
      "pages": 2,
-     "minutes": 7,
+     "minutes": 5,
      "items": [
       {
        "id": "G3_MD_4-essential-post-1",
@@ -1867,86 +1778,6 @@
        "how": "numbers changed",
        "numbers_changed": {
         "8": "7"
-       }
-      },
-      {
-       "id": "G3_MD_4-essential-post-6",
-       "n": 6,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write 7:10 a.m. on the 24-hour clock.",
-       "form_prompt": "Write 7:10 a.m. on the 24-hour clock.",
-       "form": "as on paper",
-       "kind": "time",
-       "choices": [],
-       "answer": "07:10",
-       "accept": [
-        "07:10"
-       ],
-       "paper_answer": "07:10",
-       "answer_full": "07:10",
-       "points": 1,
-       "help": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "7"
-       }
-      },
-      {
-       "id": "G3_MD_4-essential-post-7",
-       "n": 7,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write 8:30 a.m. on the 24-hour clock.",
-       "form_prompt": "Write 8:30 a.m. on the 24-hour clock.",
-       "form": "as on paper",
-       "kind": "time",
-       "choices": [],
-       "answer": "08:30",
-       "accept": [
-        "08:30"
-       ],
-       "paper_answer": "08:30",
-       "answer_full": "08:30",
-       "points": 1,
-       "help": "Say: \"Write 8:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 8:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
-        "problem": "You Do 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "9": "8"
        }
       }
      ]

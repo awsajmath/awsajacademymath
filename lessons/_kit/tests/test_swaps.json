@@ -9799,28 +9799,6 @@
 },
 {
 "dir": "quiz-g3-essential",
-"form": "w03",
-"n": "1",
-"was": "32909f127ac6",
-"q": "18-042",
-"fit": [
-1,
-1
-],
-"kfit": [
-1,
-1
-],
-"week": "W02",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "19-005"
-},
-{
-"dir": "quiz-g3-essential",
 "form": "w12",
 "n": "2",
 "was": "ea1a679f9c50",
@@ -13841,7 +13819,7 @@
 1.45,
 1
 ],
-"week": "W02",
+"week": "W06",
 "pacings": [
 "S",
 "P",
@@ -13854,16 +13832,16 @@
 "form": "essential-pre",
 "n": "1",
 "was": "177a1b9f882b",
-"q": "20-080",
+"q": "18-043",
 "fit": [
-1.25,
+1,
 1
 ],
 "kfit": [
-1.25,
+1,
 1
 ],
-"week": "W02",
+"week": "W06",
 "pacings": [
 "S",
 "P",
@@ -17120,6 +17098,68 @@
 "E"
 ],
 "old": "unit order, 25 Dec"
+},
+{
+"dir": "quiz-g3-essential",
+"form": "w06",
+"n": "2",
+"was": "3e1db1e0c296",
+"q": "18-043",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W06",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "g3-fractions",
+"form": "essential-post",
+"n": "1",
+"was": "486f0c012ef6",
+"q": "NW-S6",
+"fit": [
+0.5,
+1
+],
+"kfit": [
+0.5,
+1
+],
+"week": "W17",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
+},
+{
+"dir": "g3-fractions",
+"form": "essential-post",
+"n": "2",
+"was": "62d76c9cdf1e",
+"q": "NW-W3",
+"fit": [
+0.7,
+1
+],
+"kfit": [
+0.7,
+1
+],
+"week": "W17",
+"pacings": [
+"E"
+],
+"old": "must-teach list, 25 Dec"
 }
 ]
 }

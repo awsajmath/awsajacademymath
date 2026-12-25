@@ -4,10 +4,10 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 
 ## Totals
 
-- **816 quizzes, 3897 questions** (2696 on the week's lessons, 1201 review).
-- Numbers changed: 878; the lesson problem as printed (no number to change): 3019.
-- Problem source: 3132 use a lesson problem no other assessment uses; 80 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 685 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4631 WARN. Layout (check_test_layout.py): 1 FAIL, 1326 WARN.
+- **817 quizzes, 3905 questions** (2701 on the week's lessons, 1204 review).
+- Numbers changed: 882; the lesson problem as printed (no number to change): 3023.
+- Problem source: 3138 use a lesson problem no other assessment uses; 83 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 684 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4632 WARN. Layout (check_test_layout.py): 1 FAIL, 1325 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
@@ -17,7 +17,7 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 | K | 29 quizzes, 142 q | 27 quizzes, 126 q | 27 quizzes, 109 q |
 | G1 | 20 quizzes, 101 q | 24 quizzes, 106 q | 22 quizzes, 87 q |
 | G2 | 30 quizzes, 144 q | 33 quizzes, 138 q | 29 quizzes, 114 q |
-| G3 | 30 quizzes, 156 q | 32 quizzes, 134 q | 30 quizzes, 117 q |
+| G3 | 30 quizzes, 156 q | 32 quizzes, 134 q | 31 quizzes, 125 q |
 | G4 | 36 quizzes, 192 q | 38 quizzes, 168 q | 38 quizzes, 147 q |
 | G5 | 30 quizzes, 147 q | 32 quizzes, 136 q | 25 quizzes, 106 q |
 
@@ -82,7 +82,6 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 ## Lessons and steps left out
 
 - `quiz-g2-priority`: g2-partition-numbers-to-100 (no lesson def or not published); g2-partition-numbers-to-1000 (no lesson def or not published); g2-flexible-partitioning-of-numbers-to-1000 (no lesson def or not published)
-- `quiz-g3-essential`: g3-calculate-with-money-us-dollars-cents (no lesson def or not published)
 - `quiz-g4-essential`: g4-partition-numbers-to-1000000 (no lesson def or not published); g4-read-and-interpret-timetables (no lesson def or not published)
 - `quiz-path-counting-place-value-pk`: optional steps not used: 29
 - `quiz-path-counting-place-value-k`: k-count-backwards-within-10 (no problem that makes a quiz item); k-the-number-line (no problem that makes a quiz item)

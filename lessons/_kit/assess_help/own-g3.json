@@ -61967,5 +61967,1476 @@
 ],
 "why": "For each one of the 6 shirts, there are 5 caps."
 }
+},
+"8eb147f1d213": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Convert between analogue and digital times</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write the digital time.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 200 200\" width=\"236\" height=\"236\" role=\"img\" aria-label=\"clock showing 5:40\" class=\"aclock\"><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"94\" fill=\"white\" stroke=\"#222\" stroke-width=\"5\"></circle><line x1=\"100.00\" y1=\"10.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"10.49\" x2=\"108.88\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"11.97\" x2=\"117.67\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"14.40\" x2=\"126.27\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"17.78\" x2=\"134.57\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"22.06\" x2=\"140.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"27.19\" x2=\"149.96\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"33.12\" x2=\"156.88\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"39.78\" x2=\"163.17\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"47.10\" x2=\"168.77\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"55.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"63.39\" x2=\"177.65\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"72.19\" x2=\"180.84\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"81.29\" x2=\"183.14\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"90.59\" x2=\"184.53\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"190.00\" y1=\"100.00\" x2=\"180.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"109.41\" x2=\"184.53\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"118.71\" x2=\"183.14\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"127.81\" x2=\"180.84\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"136.61\" x2=\"177.65\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"145.00\" x2=\"169.28\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"152.90\" x2=\"168.77\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"160.22\" x2=\"163.17\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"166.88\" x2=\"156.88\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"172.81\" x2=\"149.96\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"177.94\" x2=\"140.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"182.22\" x2=\"134.57\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"185.60\" x2=\"126.27\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"188.03\" x2=\"117.67\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"189.51\" x2=\"108.88\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100.00\" y1=\"190.00\" x2=\"100.00\" y2=\"180.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"189.51\" x2=\"91.12\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"188.03\" x2=\"82.33\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"185.60\" x2=\"73.73\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"182.22\" x2=\"65.43\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"177.94\" x2=\"60.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"172.81\" x2=\"50.04\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"166.88\" x2=\"43.12\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"160.22\" x2=\"36.83\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"152.90\" x2=\"31.23\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"145.00\" x2=\"30.72\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"136.61\" x2=\"22.35\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"127.81\" x2=\"19.16\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"118.71\" x2=\"16.86\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"109.41\" x2=\"15.47\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.00\" y1=\"100.00\" x2=\"20.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"90.59\" x2=\"15.47\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"81.29\" x2=\"16.86\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"72.19\" x2=\"19.16\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"63.39\" x2=\"22.35\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"55.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"47.10\" x2=\"31.23\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"39.78\" x2=\"36.83\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"33.12\" x2=\"43.12\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"27.19\" x2=\"50.04\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"22.06\" x2=\"60.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"17.78\" x2=\"65.43\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"14.40\" x2=\"73.73\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"11.97\" x2=\"82.33\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"10.49\" x2=\"91.12\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"46.31\" y2=\"131.00\" stroke=\"#D32F2F\" stroke-width=\"5.5\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"106.95\" y2=\"139.39\" stroke=\"#1565C0\" stroke-width=\"11\" stroke-linecap=\"round\"></line><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"6.5\" fill=\"#222\"></circle><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">1</text><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">1</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">2</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">2</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">3</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">3</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">4</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">4</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">5</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">5</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">6</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">6</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">7</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">7</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">8</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">8</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">9</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">9</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">10</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">10</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">11</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">11</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">12</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">12</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"5:40\"><span class=\"jd\"><span class=\"kd ans\">5:40</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5:40</div></section>",
+"card": "<h4>Teaching point</h4><p>The long hand shows 40 minutes. The short hand has gone past 5. It is 5:40.</p><h4>How to do it</h4><ol><li>Count in 5s to the long hand: 40.</li><li>The short hand is past 5. The hour is 5.</li><li>Write 5:40.</li></ol><h4>ELL access</h4><p>Students say: “The long hand / counts *minutes* in 5s. | The short hand / is past 5. / It is [5:40].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a geared clock to match the clock on the page.</li><li>Turn the long hand back to 12.</li><li>Turn it on. Count in 5s past each number.</li><li>Point to the number the short hand has gone past.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 60.</li><li>Jump in 5s to the long hand.</li><li>Read the minutes past.</li></ol><h5>Teacher words</h5><p>“From one number to the next is 5 minutes. It is 5:40.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;5:40&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 40, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 40}], &quot;label&quot;: &quot;Minutes past the hour&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 5, &quot;ask&quot;: [8], &quot;answer&quot;: 40}]\"></div>",
+"l": "g3-convert-between-analogue-and-digital-times",
+"q": "youdo-0",
+"write": {
+"answer": "The time is 5:40.",
+"goal": "We find: what time the clock shows.",
+"keep": [
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"ring",
+120.0,
+144.2,
+26,
+26
+],
+[
+"ring",
+87.0,
+153.0,
+26,
+26
+]
+]
+},
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 : ?"
+]
+}
+],
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"5:40"
+]
+}
+]
+],
+"say": [
+"Count in 5s to the long hand.",
+"The short hand is past 5.",
+"It is 5:40."
+],
+"steps": [
+"Start at 12. Count in 5s to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+"The short hand is between 5 and 6. || It has gone past 5. The hour is 5.",
+"Write the hour, then :, then the minutes with 2 digits.",
+"So the time is 5:40."
+],
+"why": "The long hand shows 40 minutes, and the short hand has gone past 5."
+}
+},
+"a1ac666392d5": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Convert between analogue and digital times</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write the digital time.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 200 200\" width=\"236\" height=\"236\" role=\"img\" aria-label=\"clock showing 4:40\" class=\"aclock\"><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"94\" fill=\"white\" stroke=\"#222\" stroke-width=\"5\"></circle><line x1=\"100.00\" y1=\"10.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"10.49\" x2=\"108.88\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"11.97\" x2=\"117.67\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"14.40\" x2=\"126.27\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"17.78\" x2=\"134.57\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"22.06\" x2=\"140.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"27.19\" x2=\"149.96\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"33.12\" x2=\"156.88\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"39.78\" x2=\"163.17\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"47.10\" x2=\"168.77\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"55.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"63.39\" x2=\"177.65\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"72.19\" x2=\"180.84\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"81.29\" x2=\"183.14\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"90.59\" x2=\"184.53\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"190.00\" y1=\"100.00\" x2=\"180.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"109.41\" x2=\"184.53\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"118.71\" x2=\"183.14\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"127.81\" x2=\"180.84\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"136.61\" x2=\"177.65\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"145.00\" x2=\"169.28\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"152.90\" x2=\"168.77\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"160.22\" x2=\"163.17\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"166.88\" x2=\"156.88\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"172.81\" x2=\"149.96\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"177.94\" x2=\"140.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"182.22\" x2=\"134.57\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"185.60\" x2=\"126.27\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"188.03\" x2=\"117.67\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"189.51\" x2=\"108.88\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100.00\" y1=\"190.00\" x2=\"100.00\" y2=\"180.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"189.51\" x2=\"91.12\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"188.03\" x2=\"82.33\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"185.60\" x2=\"73.73\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"182.22\" x2=\"65.43\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"177.94\" x2=\"60.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"172.81\" x2=\"50.04\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"166.88\" x2=\"43.12\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"160.22\" x2=\"36.83\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"152.90\" x2=\"31.23\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"145.00\" x2=\"30.72\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"136.61\" x2=\"22.35\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"127.81\" x2=\"19.16\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"118.71\" x2=\"16.86\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"109.41\" x2=\"15.47\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.00\" y1=\"100.00\" x2=\"20.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"90.59\" x2=\"15.47\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"81.29\" x2=\"16.86\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"72.19\" x2=\"19.16\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"63.39\" x2=\"22.35\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"55.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"47.10\" x2=\"31.23\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"39.78\" x2=\"36.83\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"33.12\" x2=\"43.12\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"27.19\" x2=\"50.04\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"22.06\" x2=\"60.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"17.78\" x2=\"65.43\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"14.40\" x2=\"73.73\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"11.97\" x2=\"82.33\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"10.49\" x2=\"91.12\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"46.31\" y2=\"131.00\" stroke=\"#D32F2F\" stroke-width=\"5.5\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"125.71\" y2=\"130.64\" stroke=\"#1565C0\" stroke-width=\"11\" stroke-linecap=\"round\"></line><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"6.5\" fill=\"#222\"></circle><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">1</text><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">1</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">2</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">2</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">3</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">3</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">4</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">4</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">5</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">5</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">6</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">6</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">7</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">7</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">8</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">8</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">9</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">9</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">10</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">10</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">11</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">11</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">12</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">12</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"4:40\"><span class=\"jd\"><span class=\"kd ans\">4:40</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 4:40</div></section>",
+"card": "<h4>Teaching point</h4><p>The long hand shows 40 minutes. The short hand has gone past 4. It is 4:40.</p><h4>How to do it</h4><ol><li>Count in 5s to the long hand: 40.</li><li>The short hand is past 4. The hour is 4.</li><li>Write 4:40.</li></ol><h4>ELL access</h4><p>Students say: “The long hand / counts *minutes* in 5s. | The short hand / is past 4. / It is [4:40].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a geared clock to match the clock on the page.</li><li>Turn the long hand back to 12.</li><li>Turn it on. Count in 5s past each number.</li><li>Point to the number the short hand has gone past.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 60.</li><li>Jump in 5s to the long hand.</li><li>Read the minutes past.</li></ol><h5>Teacher words</h5><p>“From one number to the next is 5 minutes. It is 4:40.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;4:40&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 40, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 40}], &quot;label&quot;: &quot;Minutes past the hour&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 5, &quot;ask&quot;: [8], &quot;answer&quot;: 40}]\"></div>",
+"l": "g3-convert-between-analogue-and-digital-times",
+"q": "youdo-0",
+"write": {
+"answer": "The time is 4:40.",
+"goal": "We find: what time the clock shows.",
+"keep": [
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"ring",
+144.2,
+120.0,
+26,
+26
+],
+[
+"ring",
+120.0,
+144.2,
+26,
+26
+]
+]
+},
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"4 : ?"
+]
+}
+],
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"4:40"
+]
+}
+]
+],
+"say": [
+"Count in 5s to the long hand.",
+"The short hand is past 4.",
+"It is 4:40."
+],
+"steps": [
+"Start at 12. Count in 5s to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+"The short hand is between 4 and 5. || It has gone past 4. The hour is 4.",
+"Write the hour, then :, then the minutes with 2 digits.",
+"So the time is 4:40."
+],
+"why": "The long hand shows 40 minutes, and the short hand has gone past 4."
+}
+},
+"1a06c07c529e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Convert between analogue and digital times</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ It is morning. Write the digital time.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 200 200\" width=\"236\" height=\"236\" role=\"img\" aria-label=\"clock showing 7:45\" class=\"aclock\"><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"94\" fill=\"white\" stroke=\"#222\" stroke-width=\"5\"></circle><line x1=\"100.00\" y1=\"10.00\" x2=\"100.00\" y2=\"20.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"10.49\" x2=\"108.88\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"11.97\" x2=\"117.67\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"14.40\" x2=\"126.27\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"17.78\" x2=\"134.57\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"22.06\" x2=\"140.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"27.19\" x2=\"149.96\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"33.12\" x2=\"156.88\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"39.78\" x2=\"163.17\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"47.10\" x2=\"168.77\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"55.00\" x2=\"169.28\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"63.39\" x2=\"177.65\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"72.19\" x2=\"180.84\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"81.29\" x2=\"183.14\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"90.59\" x2=\"184.53\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"190.00\" y1=\"100.00\" x2=\"180.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"189.51\" y1=\"109.41\" x2=\"184.53\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"188.03\" y1=\"118.71\" x2=\"183.14\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"185.60\" y1=\"127.81\" x2=\"180.84\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"182.22\" y1=\"136.61\" x2=\"177.65\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"177.94\" y1=\"145.00\" x2=\"169.28\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"172.81\" y1=\"152.90\" x2=\"168.77\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"166.88\" y1=\"160.22\" x2=\"163.17\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"160.22\" y1=\"166.88\" x2=\"156.88\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"152.90\" y1=\"172.81\" x2=\"149.96\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"145.00\" y1=\"177.94\" x2=\"140.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"136.61\" y1=\"182.22\" x2=\"134.57\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"127.81\" y1=\"185.60\" x2=\"126.27\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"118.71\" y1=\"188.03\" x2=\"117.67\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"109.41\" y1=\"189.51\" x2=\"108.88\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100.00\" y1=\"190.00\" x2=\"100.00\" y2=\"180.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"189.51\" x2=\"91.12\" y2=\"184.53\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"188.03\" x2=\"82.33\" y2=\"183.14\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"185.60\" x2=\"73.73\" y2=\"180.84\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"182.22\" x2=\"65.43\" y2=\"177.65\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"177.94\" x2=\"60.00\" y2=\"169.28\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"172.81\" x2=\"50.04\" y2=\"168.77\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"166.88\" x2=\"43.12\" y2=\"163.17\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"160.22\" x2=\"36.83\" y2=\"156.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"152.90\" x2=\"31.23\" y2=\"149.96\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"145.00\" x2=\"30.72\" y2=\"140.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"136.61\" x2=\"22.35\" y2=\"134.57\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"127.81\" x2=\"19.16\" y2=\"126.27\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"118.71\" x2=\"16.86\" y2=\"117.67\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"109.41\" x2=\"15.47\" y2=\"108.88\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"10.00\" y1=\"100.00\" x2=\"20.00\" y2=\"100.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"10.49\" y1=\"90.59\" x2=\"15.47\" y2=\"91.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"11.97\" y1=\"81.29\" x2=\"16.86\" y2=\"82.33\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"14.40\" y1=\"72.19\" x2=\"19.16\" y2=\"73.73\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"17.78\" y1=\"63.39\" x2=\"22.35\" y2=\"65.43\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"22.06\" y1=\"55.00\" x2=\"30.72\" y2=\"60.00\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"27.19\" y1=\"47.10\" x2=\"31.23\" y2=\"50.04\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"33.12\" y1=\"39.78\" x2=\"36.83\" y2=\"43.12\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"39.78\" y1=\"33.12\" x2=\"43.12\" y2=\"36.83\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"47.10\" y1=\"27.19\" x2=\"50.04\" y2=\"31.23\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"55.00\" y1=\"22.06\" x2=\"60.00\" y2=\"30.72\" stroke=\"#222\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line><line x1=\"63.39\" y1=\"17.78\" x2=\"65.43\" y2=\"22.35\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"72.19\" y1=\"14.40\" x2=\"73.73\" y2=\"19.16\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"81.29\" y1=\"11.97\" x2=\"82.33\" y2=\"16.86\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"90.59\" y1=\"10.49\" x2=\"91.12\" y2=\"15.47\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"38.00\" y2=\"100.00\" stroke=\"#D32F2F\" stroke-width=\"5.5\" stroke-linecap=\"round\"></line><line x1=\"100\" y1=\"100\" x2=\"68.27\" y2=\"124.35\" stroke=\"#1565C0\" stroke-width=\"11\" stroke-linecap=\"round\"></line><circle data-cell=\"0\" cx=\"100\" cy=\"100\" r=\"6.5\" fill=\"#222\"></circle><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">1</text><text x=\"133.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">1</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">2</text><text x=\"157.16\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">2</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">3</text><text x=\"166.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">3</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">4</text><text x=\"157.16\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">4</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">5</text><text x=\"133.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">5</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">6</text><text x=\"100.00\" y=\"166.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">6</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">7</text><text x=\"67.00\" y=\"157.16\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">7</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">8</text><text x=\"42.84\" y=\"133.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">8</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">9</text><text x=\"34.00\" y=\"100.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">9</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">10</text><text x=\"42.84\" y=\"67.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">10</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">11</text><text x=\"67.00\" y=\"42.84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">11</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\" stroke=\"white\" stroke-width=\"5\" stroke-linejoin=\"round\">12</text><text x=\"100.00\" y=\"34.00\" text-anchor=\"middle\" dominant-baseline=\"central\" font-family=\"Andika, Lexend, Arial, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#222\">12</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"7:45\"><span class=\"jd\"><span class=\"kd ans\">7:45</span></span></span> a.m.</div><div class=\"answer\" hidden=\"\">Answer: 7:45 a.m.</div></section>",
+"card": "<h4>Teaching point</h4><p>The long hand shows 45 minutes. The short hand has gone past 7. It is 7:45 a.m.</p><h4>How to do it</h4><ol><li>Count in 5s to the long hand: 45.</li><li>The short hand is past 7. The hour is 7.</li><li>Write 7:45 a.m.</li></ol><h4>ELL access</h4><p>Students say: “The long hand / counts *minutes* in 5s. | The short hand / is past 7. / It is [7:45 a.m.]”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Set a geared clock to match the clock on the page.</li><li>Turn the long hand back to 12.</li><li>Turn it on. Count in 5s past each number.</li><li>Point to the number the short hand has gone past.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 60.</li><li>Jump in 5s to the long hand.</li><li>Read the minutes past.</li></ol><h5>Teacher words</h5><p>“From one number to the next is 5 minutes. It is 7:45 a.m.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:45&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 45, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 45}], &quot;label&quot;: &quot;Minutes past the hour&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 5, &quot;ask&quot;: [9], &quot;answer&quot;: 45}]\"></div>",
+"l": "g3-convert-between-analogue-and-digital-times",
+"q": "youdo-1",
+"write": {
+"answer": "The time is 7:45 a.m.",
+"goal": "We find: what time the clock shows.",
+"keep": [
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"o",
+20
+],
+[
+"t",
+-7.0,
+100.0,
+"45",
+"r",
+24
+]
+]
+},
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"k": "own",
+"marks": [
+[
+"ring",
+54.0,
+144.2,
+26,
+26
+],
+[
+"ring",
+29.8,
+120.0,
+26,
+26
+]
+]
+},
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"o",
+20
+],
+[
+"t",
+-7.0,
+100.0,
+"45",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7 : ?"
+]
+}
+],
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"o",
+20
+],
+[
+"t",
+-7.0,
+100.0,
+"45",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7:45 ?"
+]
+}
+],
+[
+{
+"crop": [
+-24,
+-18,
+248,
+236
+],
+"h": 250,
+"k": "own",
+"marks": [
+[
+"t",
+153.5,
+7.3,
+"5",
+"o",
+20
+],
+[
+"t",
+192.7,
+46.5,
+"10",
+"o",
+20
+],
+[
+"t",
+207.0,
+100.0,
+"15",
+"o",
+20
+],
+[
+"t",
+192.7,
+153.5,
+"20",
+"o",
+20
+],
+[
+"t",
+153.5,
+192.7,
+"25",
+"o",
+20
+],
+[
+"t",
+100.0,
+207.0,
+"30",
+"o",
+20
+],
+[
+"t",
+46.5,
+192.7,
+"35",
+"o",
+20
+],
+[
+"t",
+7.3,
+153.5,
+"40",
+"o",
+20
+],
+[
+"t",
+-7.0,
+100.0,
+"45",
+"r",
+24
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"7:45 a.m."
+]
+}
+]
+],
+"say": [
+"Count in 5s to the long hand.",
+"The short hand is past 7.",
+"It is 7:45 a.m."
+],
+"steps": [
+"Start at 12. Count in 5s to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+"The short hand is between 7 and 8. || It has gone past 7. The hour is 7.",
+"Write the hour, then :, then the minutes with 2 digits.",
+"It is morning, so write a.m.",
+"So the time is 7:45 a.m."
+],
+"why": "The long hand shows 45 minutes, and the short hand has gone past 7."
+}
+},
+"fd3705fe2093": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Make equal groups – sharing</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★★ Circle all the pictures that show 12 shared equally into 3 groups.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 1012.0 170.0\" width=\"1012.0\" height=\"170.0\"><g transform=\"translate(4.0,26.0)\"><circle cx=\"50.0\" cy=\"50.0\" r=\"44.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"37.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"63.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"37.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"63.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"156.0\" cy=\"50.0\" r=\"44.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"143.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"169.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"143.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"169.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"262.0\" cy=\"50.0\" r=\"44.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"249.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"275.0\" cy=\"37.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"249.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"275.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle></g><text x=\"160.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">A</text><g transform=\"translate(356.0,56.0)\"><rect x=\"6.0\" y=\"4\" width=\"70.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"></rect><text x=\"41.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text><rect x=\"76.0\" y=\"4\" width=\"70.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"></rect><text x=\"111.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text><rect x=\"146.0\" y=\"4\" width=\"70.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"></rect><text x=\"181.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text></g><text x=\"467.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">B</text><g transform=\"translate(618.0,0.0)\"><circle cx=\"63.0\" cy=\"63.0\" r=\"57.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"37.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"63.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"89.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"50.0\" cy=\"76.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"76.0\" cy=\"76.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"195.0\" cy=\"63.0\" r=\"57.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"169.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"195.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"221.0\" cy=\"50.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"195.0\" cy=\"76.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"327.0\" cy=\"63.0\" r=\"57.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"></circle><circle cx=\"301.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"327.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle><circle cx=\"353.0\" cy=\"63.0\" r=\"9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\" data-cell=\"0\"></circle></g><text x=\"813.0\" y=\"164.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">C</text></svg></div><div class=\"frame\"><span class=\"spick\">A</span>  <span class=\"spick\">B</span>  <span class=\"spick\">C</span></div><div class=\"answer\" hidden=\"\">Answer: A and B</div></section>",
+"card": "<h4>Teaching point</h4><p>★★ A and B have 4, 4, 4. C is not equal.</p><h4>How to do it</h4><ol><li>Check A: 4, 4, 4.</li><li>Check B: 4, 4, 4.</li><li>Check C: 5, 4, 3.</li><li>Circle A and B.</li></ol><h4>ELL access</h4><p>Students say: “*Equal groups* have / the same number in each. | A is [4, 4, 4]. / B is [4, 4, 4]. / I circle [A] and [B].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build A with counters on 3 plates.</li><li>Build C with counters on 3 plates.</li><li>Count the counters on each plate.</li></ol><h5>Visual</h5><ol><li>Write the number on each plate under A and C.</li><li>Point to the numbers in bar B.</li><li>Look for 3 groups that are the same.</li></ol><h5>Teacher words</h5><p>“Shared equally means every group has the same: A and B.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 4, &quot;item&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 12, &quot;groups&quot;: 3, &quot;mode&quot;: &quot;share&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 4, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 12}]\"></div>",
+"l": "g1-make-equal-groups-sharing",
+"q": "youdo-4",
+"write": {
+"answer": "A and B.",
+"goal": "We decide: which pictures show 12 shared equally into 3 groups?",
+"pic": {
+"make": [
+[
+"Take 12 counters and 3 plates.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+12,
+"r"
+]
+],
+{
+"per": 13
+}
+],
+[
+"grp",
+3,
+0,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Share the counters. Put 1 on each plate.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+9,
+"r"
+]
+],
+{
+"per": 11
+}
+],
+[
+"grp",
+3,
+1,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Put 1 more on each plate. Keep going until no counters are left.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+6,
+"r"
+]
+],
+{
+"per": 11
+}
+],
+[
+"grp",
+3,
+2,
+{
+"k": "ring"
+}
+]
+]
+}
+],
+[
+"Count your counters on each plate. Which pictures look like yours?",
+{
+"k": "own"
+}
+]
+],
+"see": [
+[
+"Look at A, B and C. Each picture has 3 groups. We want equal groups.",
+{
+"k": "own"
+}
+],
+[
+"Look at A. Count the counters on each plate.",
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"t",
+54,
+-20,
+"?",
+"r",
+36
+],
+[
+"t",
+160,
+-20,
+"?",
+"r",
+36
+],
+[
+"t",
+266,
+-20,
+"?",
+"r",
+36
+]
+]
+}
+],
+[
+"A has 4, 4 and 4.",
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"t",
+54,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+160,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+266,
+-20,
+"4",
+"b",
+36
+]
+]
+}
+],
+[
+"Look at B. Read the number in each part.",
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"path",
+"M356 50H578V134H356Z",
+"r"
+],
+[
+"t",
+54,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+160,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+266,
+-20,
+"4",
+"b",
+36
+]
+]
+}
+],
+[
+"Look at C. Count the counters on each plate.",
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"t",
+54,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+160,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+266,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+681,
+-46,
+"?",
+"r",
+36
+],
+[
+"t",
+813,
+-46,
+"?",
+"r",
+36
+],
+[
+"t",
+945,
+-46,
+"?",
+"r",
+36
+]
+]
+}
+],
+[
+"So check each picture. Circle all that have equal groups.",
+[
+{
+"crop": [
+-6,
+-90,
+1024,
+268
+],
+"k": "own",
+"marks": [
+[
+"t",
+54,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+160,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+266,
+-20,
+"4",
+"b",
+36
+],
+[
+"t",
+681,
+-46,
+"?",
+"r",
+36
+],
+[
+"t",
+813,
+-46,
+"?",
+"r",
+36
+],
+[
+"t",
+945,
+-46,
+"?",
+"r",
+36
+]
+]
+},
+{
+"items": [
+"A",
+"B",
+"C"
+],
+"k": "cards"
+}
+]
+]
+]
+},
+"say": [
+"A: 4, 4, 4.",
+"B: 4, 4, 4.",
+"C is not equal.",
+"Circle A and B."
+],
+"steps": [
+"A: 4, 4, 4. The groups are equal. Yes.",
+"B: 4, 4, 4. The groups are equal. Yes.",
+"C: 5, 4, 3. The groups are not equal. No.",
+"So circle A and B."
+],
+"why": "Shared equally means each group has the same number.",
+"fill": [
+"5",
+"4",
+"3"
+]
+}
+},
+"e28e14559719": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Compare and order unit fractions</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">★★ Circle the greater fraction.</div><div class=\"frame\"><span class=\"spick\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span>  <span class=\"spick\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 1/3</div></section>",
+"card": "<h4>Teaching point</h4><p>The wholes are the same size. Thirds are bigger parts than fourths, so 1/3 is greater than 1/4.</p><h4>How to do it</h4><ol><li>Count the parts in each whole: 4 and 3.</li><li>Fewer parts make bigger parts. 1 third is bigger.</li><li>Circle 1/3.</li></ol><h4>ELL access</h4><p>Students say: “Thirds are [bigger parts] / than fourths. | 1 third is [greater] / than 1 fourth.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 2 paper strips the same length.</li><li>Fold one into 4 equal parts and one into 3.</li><li>Shade 1 part of each.</li><li>Compare the 2 shaded parts side by side.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars the same length.</li><li>Split one into 4 parts and one into 3 parts.</li><li>Shade 1 part of each.</li><li>Compare the shaded parts.</li></ol><h5>Teacher words</h5><p>“Same whole. 4 parts are smaller than 3 parts.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: &quot;1/4&quot;, &quot;b&quot;: &quot;1/3&quot;}]\"></div>",
+"l": "g2-compare-and-order-unit-fractions",
+"q": "youdo-3",
+"write": {
+"answer": "1/3 is the greater fraction.",
+"goal": "We find: which is greater, 1/4 or 1/3.",
+"keep": [
+{
+"items": [
+[
+1,
+4,
+"1/4",
+"b"
+],
+[
+1,
+3,
+"1/3",
+"o"
+]
+],
+"k": "frac"
+},
+{
+"items": [
+[
+1,
+4,
+"1/4",
+"b"
+],
+[
+1,
+3,
+"1/3",
+"o"
+]
+],
+"k": "frac"
+},
+{
+"items": [
+[
+1,
+4,
+"1/4",
+"b"
+],
+[
+1,
+3,
+"1/3",
+"o"
+]
+],
+"k": "frac"
+},
+{
+"items": [
+[
+1,
+4,
+"1/4",
+"b"
+],
+[
+1,
+3,
+"1/3",
+"o"
+]
+],
+"k": "frac",
+"ring": [
+1
+]
+}
+],
+"say": [
+"Thirds are bigger parts.",
+"Fewer parts, bigger parts.",
+"1/3 is greater than 1/4."
+],
+"steps": [
+"The wholes are the same size. One has 4 parts, one has 3.",
+"1 part is shaded in each: 1 fourth and 1 third.",
+"Which part is bigger? || Thirds are bigger than fourths.",
+"So circle 1/3. It is greater than 1/4."
+],
+"why": "More parts in the same whole make each part smaller."
+}
 }
 }
