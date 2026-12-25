@@ -1198,7 +1198,7 @@
   if (!window.AwsajHomework && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src;
     if (me && window.LESSON && /\/lessons\/(?:pk|k|g[1-5])-[^/]+\/(?:index\.html)?$/.test(location.pathname) && document.querySelector('#stage section[data-sec="Title"]'))
-      ['../paper/clock.js', 'homework.js', '../paper/paper.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+      ['../paper/clock.js', 'classgrade.js', 'homework.js', '../paper/paper.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
   }
   // more tools (tools2.js: fingers, dice, dot cards, ruler, pattern blocks, ...): loaded right here, before player.js reads the tool list
   if (!window.AwsajTools2 && document.readyState === 'loading') {

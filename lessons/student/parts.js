@@ -16,6 +16,8 @@
     ['exit', 'Exit ticket', '#4A4F5A', /^exit-/], ['extra', 'Extra Practice', '#C0392B', /./], ['mastery', 'Mastery Practice', '#14325C', /./], ['hw', 'Homework', '#1E6B2E', /./]];
   const LESSON = /^(pk|k|g[1-5])-[a-z0-9-]+$/, TEST = /^[a-z0-9-]+\/(?!.*key$)[A-Za-z0-9-]+$/;
   const once = {}, script = src => once[src] || (once[src] = new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => { delete once[src]; no(new Error('Could not load ' + src)); }; document.head.append(s); }));
+  // the grade that teaches the lesson (a calendar can borrow it from another grade's folder): its daily facts and homework
+  const grades = script(ROOT + 'lessons/player/classgrade.js').catch(() => 0), cg = s => (window.AwsajClassGrade && (window.AWSAJ_BORROWED || {})[s] ? '&cg=' + window.AwsajClassGrade(s) : '');
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const canvas = (w, h) => { const c = document.createElement('canvas'); c.width = Math.round(w); c.height = Math.round(h); return c; };
 
@@ -130,6 +132,7 @@
     } else {
       const S = req.l, want = PARTS.filter(p => (req.p || []).includes(p[0]));
       if (!LESSON.test(S || '') || !want.length) throw new Error('This link is not complete. Ask your teacher for a new one.');
+      await grades;
       const L = ROOT + 'lessons/', of = p => ({ key: p[0], name: p[1], color: p[2] });
       const h = await fetch(L + S + '/sheet.html').then(r => r.text()); title = titleOf(h);
       const sh = want.filter(p => /^(warm|ido|youdo|exit)$/.test(p[0])), has = k => want.find(p => p[0] === k);
@@ -139,7 +142,7 @@
       const one = (k, url, pdf) => { const p = has(k); if (p) { const o = of(p); jobs.push(cards(url, pdf, () => o)); } };
       one('extra', L + S + '/extra.html', L + S + '/extra.pdf');
       one('mastery', L + 'mastery/?l=' + S);
-      one('hw', L + 'paper/?src=' + encodeURIComponent('lessons/papers/' + S + '/homework-core.json') + '&print=sheet.html&seen=0');
+      one('hw', L + 'paper/?src=' + encodeURIComponent('lessons/papers/' + S + '/homework-core.json') + '&print=sheet.html&seen=0' + cg(S));
       (await Promise.all(jobs)).forEach(a => items.push(...a));
     }
     items.forEach((it, i) => { it.id = it.part.key + ':' + (it.q || it.pg) + ':' + i; it.draw = s => drawCard(it, s); });
@@ -193,6 +196,6 @@
     const b = new Blob(bits, { type: 'application/pdf' }); b.pages = jpgs.length; return b;
   }
   const save = (blob, name) => { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name.replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); };
-  const link = o => HERE + (o.f ? '?f=' + o.f + '&x=' + o.x + '&n=' + o.n + (o.d > 1 ? '&d=' + o.d : '') : o.t ? '?t=' + o.t : '?l=' + o.l + '&p=' + PARTS.map(p => p[0]).filter(k => o.p.includes(k)).join(','));
+  const link = o => HERE + (o.f ? '?f=' + o.f + '&x=' + o.x + '&n=' + o.n + (o.d > 1 ? '&d=' + o.d : '') : o.t ? '?t=' + o.t : '?l=' + o.l + '&p=' + PARTS.map(p => p[0]).filter(k => o.p.includes(k)).join(',') + (o.p.includes('fluency') || o.p.includes('hw') ? cg(o.l) : ''));
   window.AwsajParts = { PARTS, load, pdf, save, link, nf, titleOf };
 })();

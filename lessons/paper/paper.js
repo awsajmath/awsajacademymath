@@ -381,10 +381,18 @@
   // every form in a file: [{id, name, version, paper, key, items:[{...item, section}]}]
   // a domain assessment's list says domain-pre.pdf; its files are pre.pdf and post.pdf
   const domPdf = p => String(p || '').replace(/(^|\/)domain-(pre|post)(-key)?\.pdf$/, '$1$2$3.pdf');
+  // a warm-up or homework of a lesson the class's calendar borrows from another grade's folder: the class's grade, so its
+  // quick facts and its name are the class's (../player/classgrade.js)
+  function classGrade(p) {
+    const s = (String(p.lesson || '').match(/lessons\/([a-z0-9-]+)/) || [])[1], own = String(p.grade || '').toUpperCase();
+    if (!s || !window.AwsajClassGrade || !/warm|home/i.test(p.kind || p.title || '')) return p;
+    const g = window.AwsajClassGrade(s);
+    return !/^(PK|K|G[1-5])$/.test(g) || g === own ? p : Object.assign({}, p, { grade: g, fluency: null, fluency_week: 0 });
+  }
   function forms(d) {
     const out = [];
     if (d.format === 'awsaj-paper/1' || (d.paper && typeof d.paper === 'object' && !d.forms && (d.items || d.sections))) {
-      const p = d.paper || {}, items = [];
+      const p = classGrade(d.paper || {}), items = [];
       (d.sections || [{ items: d.items || [] }]).forEach(s => (s.items || []).forEach(it => items.push(Object.assign({}, it, { _sec: s.title || '', _col: s.color || '', _extra: !!s.extra }))));
       out.push({ id: '', name: p.title || '', paper: p.pdf || '', key: p.key_pdf || '', items, generic: p });
       return out;
