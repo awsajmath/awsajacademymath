@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-subtract-within-20-think-of-the-add-fact",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g2-subtract-within-20-think-of-the-add-fact/exit.json"
+   }
+  }
+ ]
+}

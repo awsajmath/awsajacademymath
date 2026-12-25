@@ -1,0 +1,31 @@
+{
+ "slug": "g1-find-the-missing-number-within-20",
+ "scripts": {
+  "e947b89c3d": "10 and some ones / make a *teen number*. | 10 + 4 = [14].",
+  "613c97c4c9": "A full ten frame / is *10*. / Count on from 10. | 10 and 6 more / is [16].",
+  "8145bbe720": "Compare the *tens* first. / 4 tens is less / than 7 tens. | 47 [<] 74.",
+  "7d290e688f": "I can add / in *any order*. / I make 10 first. | 5 + 5 = [10]. / 10 + 3 = [13].",
+  "7e9c81e62b": "The whole is 8. / One part is 5. / I find the *missing part*. | 5 and [3] / make 8.",
+  "c4ee84fc6a": "8 needs 2 / to *make 10*. / 6 is 2 and 4. | 8 + 2 = 10. / 10 + 4 = [14].",
+  "9f83b26878": "= means / *the same as*. | 4 + 5 = [9]. / 9 = 4 + 5 is [true].",
+  "595b1000ca": "Part missing: *count on*. / Whole missing: *add*. | 8 and [5] make 13. / The missing number is [5].",
+  "7fc31f73fe": "The whole is 11. / A *part* is missing, / so I count on. | 8 and [3] make 11. / 8 + [3] = 11.",
+  "143c13aa6f": "The whole is 12. / A *part* is missing, / so I count on. | 7 and [5] make 12. / 12 − [5] = 7.",
+  "02ff2819d6": "The parts are 4 and 9. / The *whole* is missing, / so I add. | 9 + 4 = [13]. / [13] − 4 = 9.",
+  "76c76ecd91": "The whole is 14. / A *part* is missing, / so I count on. | 9 and [5] make 14. / 9 + [5] = 14.",
+  "4df56aeb62": "The whole is 13. / A *part* is missing, / so I count on. | 6 and [7] make 13. / [7] + 6 = 13.",
+  "2920bf3c71": "The whole is 15. / A *part* is missing, / so I count on. | 8 and [7] make 15. / 15 − [7] = 8.",
+  "bf66a8062b": "The parts are 5 and 6. / The *whole* is missing, / so I add. | 6 + 5 = [11]. / [11] − 5 = 6.",
+  "ad16b2fc24": "The whole is 10. / A *part* is missing, / so I count on. | 7 and [3] make 10. / 7 + [3] = 10.",
+  "a0c27af989": "The whole is 11. / A *part* is missing, / so I count on. | 9 and [2] make 11. / 11 − [2] = 9.",
+  "fb7aebf9fe": "The parts are 3 and 5. / The *whole* is missing, / so I add. | 5 + 3 = [8]. / 5 = [8] − 3.",
+  "7f1ff54ca3": "12 is the *whole*. / Many parts / make 12. | One way: / [5] and [7] make 12.",
+  "40960474fc": "The whole is 12. / A *part* is missing, / so I count on. | 9 and [3] make 12. / 9 + [3] = 12.",
+  "21db19a057": "The whole is 16. / A *part* is missing, / so I count on. | 10 and [6] make 16. / 10 + [6] = 16.",
+  "fe685744e1": "The whole is 17. / A *part* is missing, / so I count on. | 9 and [8] make 17. / [8] + 9 = 17.",
+  "cab53e8d8b": "The parts are 7 and 8. / The *whole* is missing, / so I add. | 8 + 7 = [15]. / [15] − 7 = 8.",
+  "feaea464a5": "14 is the *whole*. / A part is / less than the whole. | 6 and [8] make 14. / Rami is [not right].",
+  "28bd1b4073": "14 is the *whole*. / Many parts / make 14. | One way: / 14 − [5] = [9].",
+  "0cfcbdda5c": "The parts are 6 and 10. / The *whole* is missing, / so I add. | 10 + 6 = [16]. / [16] − 6 = 10."
+ }
+}

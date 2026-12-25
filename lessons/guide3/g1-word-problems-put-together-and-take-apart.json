@@ -1,0 +1,239 @@
+{
+ "slug": "g1-word-problems-put-together-and-take-apart",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve stories about 2 parts and the whole.",
+   "ask": "What do 2 parts make?",
+   "look_for": {
+    "right": "The whole.",
+    "mistake": "Says a part: mixes up the 2 words."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "What is 7 + 3?",
+   "look_for": {
+    "right": "1: 10 · 2: 48 · 3: 12 · 4: 14",
+    "mistake": "Box 2: writes 84, putting the ones first."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "What is double 6?",
+   "look_for": {
+    "right": "1: 10 · 2: 48 · 3: 12 · 4: 14",
+    "mistake": "Box 4: writes 10 and forgets the 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: the star shows today’s lesson.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "Find all of them, or one part, in a story with 2 parts.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about parts.",
+   "ask": "What goes with 4 to make 7?",
+   "look_for": {
+    "right": "5: 3 · 6: 13 · 7: 7",
+    "mistake": "5: writes 11, adding."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Check off each answer that matches.",
+   "ask": "What is 12 − 5?",
+   "look_for": {
+    "right": "5: 3 · 6: 13 · 7: 7",
+    "mistake": "7: writes 17, adding."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The rest means all the others.",
+   "ask": "Which number is the whole?",
+   "look_for": {
+    "right": "9 is the whole.",
+    "mistake": "Says 4, the first number."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The whole is missing, so add.",
+   "ask": "What is 8 + 6?",
+   "look_for": {
+    "right": "6 + 8 = 14 flowers",
+    "mistake": "Writes 2, taking away."
+   }
+  },
+  {
+   "n": 9,
+   "say": "13 is the whole, so find the missing part.",
+   "ask": "What goes with 5 to make 13?",
+   "look_for": {
+    "right": "5 + ? = 13 · ? = 8 boys",
+    "mistake": "Writes 18, adding."
+   }
+  },
+  {
+   "n": 10,
+   "say": "There is more than one right answer here.",
+   "ask": "What is one part you could pick?",
+   "look_for": {
+    "right": "Parts that make 10, like 3 and 7",
+    "mistake": "Writes 2 parts that do not make 10."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The whole is missing, so add.",
+   "ask": "What is 9 + 3?",
+   "look_for": {
+    "right": "9 + 3 = 12 shells",
+    "mistake": "Writes 6, taking away."
+   }
+  },
+  {
+   "n": 12,
+   "say": "16 is the whole, so find the missing part.",
+   "ask": "What goes with 7 to make 16?",
+   "look_for": {
+    "right": "7 + ? = 16 · ? = 9 green cups",
+    "mistake": "Writes 23, adding."
+   }
+  },
+  {
+   "n": 13,
+   "say": "There is more than one right answer here.",
+   "ask": "What is one part you could pick?",
+   "look_for": {
+    "right": "Parts that make 8, like 2 and 6",
+    "mistake": "Writes 2 parts that do not make 8."
+   }
+  },
+  {
+   "n": 14,
+   "say": "15 is the whole, so find the missing part.",
+   "ask": "What goes with 6 to make 15?",
+   "look_for": {
+    "right": "? + 6 = 15 · ? = 9 red pens",
+    "mistake": "Writes 21, adding."
+   }
+  },
+  {
+   "n": 15,
+   "say": "The whole is missing, so add.",
+   "ask": "What is 7 + 4?",
+   "look_for": {
+    "right": "7 + 4 = 11 apples",
+    "mistake": "Writes 3, taking away."
+   }
+  },
+  {
+   "n": 16,
+   "say": "17 is the whole, so find the missing part.",
+   "ask": "What goes with 9 to make 17?",
+   "look_for": {
+    "right": "9 + ? = 17 · ? = 8 sheep",
+    "mistake": "Writes 26, adding."
+   }
+  },
+  {
+   "n": 17,
+   "say": "There is more than one right answer here.",
+   "ask": "What is one part you could pick?",
+   "look_for": {
+    "right": "Parts that make 11, like 5 and 6",
+    "mistake": "Writes 2 parts that do not make 11."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Was the missing number the whole or a part?",
+   "look_for": {
+    "right": "1: 7 + 4 = 11 apples · 2: 9 + ? = 17 · ? = 8 sheep · 3: More than one answer. One way: 5 + 6 = 11.",
+    "mistake": "Adds every number in the story."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The whole is missing, so add.",
+   "ask": "What is 8 + 7?",
+   "look_for": {
+    "right": "8 + 7 = 15 things",
+    "mistake": "Writes 1, taking away."
+   }
+  },
+  {
+   "n": 20,
+   "say": "12 is the whole, so find the missing part.",
+   "ask": "What goes with 3 to make 12?",
+   "look_for": {
+    "right": "3 + ? = 12 · ? = 9 small balls",
+    "mistake": "Writes 15, adding."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The whole is missing, so add.",
+   "ask": "What is 9 + 9?",
+   "look_for": {
+    "right": "9 + 9 = 18 things",
+    "mistake": "Writes 0, taking away."
+   }
+  },
+  {
+   "n": 22,
+   "say": "14 is the whole, so find the missing part.",
+   "ask": "What goes with 8 to make 14?",
+   "look_for": {
+    "right": "? + 8 = 14 · ? = 6 red fish",
+    "mistake": "Writes 22, adding."
+   }
+  },
+  {
+   "n": 23,
+   "say": "15 is the whole, so find the missing part.",
+   "ask": "What goes with 6 to make 15?",
+   "look_for": {
+    "right": "6 + ? = 15 · ? = 9 books",
+    "mistake": "Writes 21, adding."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Hamad added the 2 numbers, so let's check.",
+   "ask": "Can a part be more than the whole?",
+   "look_for": {
+    "right": "False · 5 + 9 = 14",
+    "mistake": "Agrees with Hamad: adds every number in the story."
+   }
+  },
+  {
+   "n": 25,
+   "say": "There is more than one right answer here.",
+   "ask": "What is one part you could pick?",
+   "look_for": {
+    "right": "Parts that make 13, like 4 and 9",
+    "mistake": "Writes 2 parts that do not make 13."
+   }
+  },
+  {
+   "n": 26,
+   "say": "12 is the whole, so find the missing part.",
+   "ask": "What goes with 5 to make 12?",
+   "look_for": {
+    "right": "5 + ? = 12 · ? = 7 black chairs",
+    "mistake": "Writes 17, adding."
+   }
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "slug": "g2-subtract-within-20-think-of-the-add-fact",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use add facts to help us subtract.",
+   "ask": "In a subtract fact, is the first number the whole?",
+   "look_for": {
+    "right": "Yes, it is the whole.",
+    "mistake": "Says no: thinks it is a part."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "What is 6 + 4?",
+   "look_for": {
+    "right": "1: 10 · 2: 70 · 3: 83 · 4: <",
+    "mistake": "Box 2: writes 61, counting in 1s after 60."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "How many tens does 83 have?",
+   "look_for": {
+    "right": "1: 10 · 2: 70 · 3: 83 · 4: <",
+    "mistake": "Box 4: writes >, looking at the ones first."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we use an add fact to subtract.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We will learn to use an add fact to subtract.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me the facts that help today.",
+   "ask": "What goes with 7 to make 10?",
+   "look_for": {
+    "right": "5: 3 · 6: 12 · 7: 15",
+    "mistake": "5: writes 17, adding."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Check off each answer that matches.",
+   "ask": "What is 8 + 4?",
+   "look_for": {
+    "right": "5: 3 · 6: 12 · 7: 15",
+    "mistake": "7: circles 9, a part."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Say the add fact first, then the subtract fact.",
+   "ask": "What goes with 9 to make 12?",
+   "look_for": {
+    "right": "3, because 9 + 3 = 12.",
+    "mistake": "Writes 21, adding 12 and 9."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Think of the add fact with 8.",
+   "ask": "What goes with 8 to make 13?",
+   "look_for": {
+    "right": "8 + 5 = 13 · 13 − 8 = 5",
+    "mistake": "Writes 6 or 4: loses count."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Think of the add fact with 9.",
+   "ask": "What goes with 9 to make 11?",
+   "look_for": {
+    "right": "9 + 2 = 11 · 11 − 9 = 2",
+    "mistake": "Writes 3 or 1: loses count."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Think of the add fact with 7.",
+   "ask": "What goes with 7 to make 16?",
+   "look_for": {
+    "right": "7 + 9 = 16 · 16 − 7 = 9",
+    "mistake": "Writes 10 or 8: loses count."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Think of the add fact with 5.",
+   "ask": "What goes with 5 to make 12?",
+   "look_for": {
+    "right": "5 + 7 = 12 · 12 − 5 = 7",
+    "mistake": "Writes 8 or 6: loses count."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Think of the add fact with 9.",
+   "ask": "What goes with 9 to make 15?",
+   "look_for": {
+    "right": "9 + 6 = 15 · 15 − 9 = 6",
+    "mistake": "Writes 7 or 5: loses count."
+   }
+  },
+  {
+   "n": 13,
+   "say": "14 is the whole in this problem.",
+   "ask": "Which fact has 14 as the whole?",
+   "look_for": {
+    "right": "6 + 8 = 14 · 14 − 6 = 8",
+    "mistake": "Circles 14 + 6 = 20: uses 14 as a part."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check the add fact first.",
+   "ask": "What is 9 + 8?",
+   "look_for": {
+    "right": "True · 17 − 9 = 8",
+    "mistake": "Does not check 9 + 8."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Think of the add fact with 6.",
+   "ask": "What goes with 6 to make 11?",
+   "look_for": {
+    "right": "6 + 5 = 11 · 11 − 6 = 5",
+    "mistake": "Writes 6 or 4: loses count."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Think of the add fact with 4.",
+   "ask": "What goes with 4 to make 13?",
+   "look_for": {
+    "right": "13 − 4 = 9",
+    "mistake": "Writes 10 or 8: loses count."
+   }
+  },
+  {
+   "n": 17,
+   "say": "There is more than one right answer here.",
+   "ask": "What is one add fact with 6?",
+   "look_for": {
+    "right": "Facts like 14 − 8 = 6 and 10 − 4 = 6",
+    "mistake": "Writes a fact where 6 is not the answer."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Which add fact helped you?",
+   "look_for": {
+    "right": "1: 6 + 5 = 11 · 11 − 6 = 5 · 2: 13 − 4 = 9 · 3: More than one answer. One way: 14 − 8 = 6 and 10 − 4 = 6.",
+    "mistake": "Counts back and loses count."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Think of the add fact with 9.",
+   "ask": "What goes with 9 to make 13?",
+   "look_for": {
+    "right": "9 + 4 = 13 · 13 − 9 = 4",
+    "mistake": "Writes 5 or 3: loses count."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Think of the add fact with 9.",
+   "ask": "What goes with 9 to make 12?",
+   "look_for": {
+    "right": "9 + 3 = 12 · 12 − 9 = 3",
+    "mistake": "Writes 4 or 2: loses count."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Think of the add fact with 7.",
+   "ask": "What goes with 7 to make 14?",
+   "look_for": {
+    "right": "7 + 7 = 14 · 14 − 7 = 7",
+    "mistake": "Writes 8 or 6: loses count."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Think of the add fact with 8.",
+   "ask": "What goes with 8 to make 17?",
+   "look_for": {
+    "right": "17 − 8 = 9",
+    "mistake": "Writes 10 or 8: loses count."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Think of the add fact with 8.",
+   "ask": "What goes with 8 to make 15?",
+   "look_for": {
+    "right": "15 − 8 = 7",
+    "mistake": "Writes 8 or 6: loses count."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Check the add fact first.",
+   "ask": "What is 7 + 6?",
+   "look_for": {
+    "right": "False · 12 − 7 = 5",
+    "mistake": "Does not check 7 + 6."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Start both facts with the whole.",
+   "ask": "Which number is the whole?",
+   "look_for": {
+    "right": "14 − 9 = 5 · 14 − 5 = 9",
+    "mistake": "Writes 9 − 5 = 4: does not start with the whole."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Think of the add fact with 8.",
+   "ask": "What goes with 8 to make 16?",
+   "look_for": {
+    "right": "8 + 8 = 16 · 16 − 8 = 8",
+    "mistake": "Writes 9 or 7: loses count."
+   }
+  }
+ ]
+}

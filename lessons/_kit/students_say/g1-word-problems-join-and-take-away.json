@@ -1,0 +1,31 @@
+{
+ "slug": "g1-word-problems-join-and-take-away",
+ "scripts": {
+  "00e7726de0": "10 and some ones / make a *teen number*. | 10 + 5 = [15].",
+  "037c2f100e": "*Tens* first, / then ones. / 3 tens is 30. | 3 tens and 6 ones / is [36].",
+  "2f8e167d10": "Compare the *tens* first. / 5 tens is less / than 8 tens. | 58 [<] 85.",
+  "77fa99d92d": "I can add / in *any order*. / I make 10 first. | 6 + 4 = [10]. / 10 + 2 = [12].",
+  "db8eb7e6dc": "The whole is 9. / One part is 6. / I find the *missing part*. | 6 and [3] / make 9.",
+  "10498910c5": "7 needs 3 / to *make 10*. / 5 is 3 and 2. | 7 + 3 = 10. / 10 + 2 = [12].",
+  "e13ced185b": "Take away 3 / to *get to 10*. / 5 is 3 and 2. | 13 − 3 = 10. / 10 − 2 = [8].",
+  "de7b1e528b": "Whole missing: *add*. / Part missing: *count on*. | 7 and [4] make 11. / A [part] was missing.",
+  "ac0a907c74": "The whole is 12. / A *part* is missing, / so I count on. | 7 + [5] = 12. / Noor found [5] shells.",
+  "5e01f3997d": "The whole is 13. / A *part* is missing, / so I count on. | 13 − [6] = 7. / Adam ate [6] grapes.",
+  "1fe92fec0c": "The whole is 14. / A *part* is missing, / so I count on. | [9] + 5 = 14. / [9] birds were / in the tree at first.",
+  "a4803a99fd": "The parts are 8 and 6. / The *whole* is missing, / so I add. | 8 + 6 = [14]. / There are [14] children / in the pool now.",
+  "251e4a7a57": "The parts are 4 and 7. / The *whole* is missing, / so I add. | 7 + 4 = [11]. / Maryam had [11] balloons at first.",
+  "9ef2ce95c8": "The whole is 17. / A *part* is missing, / so I count on. | 9 + [8] = 17. / [8] cars came.",
+  "f6b0871d80": "The whole is 16. / A *part* is missing, / so I subtract. | 16 − 7 = [9]. / [9] cupcakes are left.",
+  "244486af57": "The parts are 6 and 5. / The *whole* is missing, / so I add. | 6 + 5 = [11]. / There are [11] ducks / on the pond now.",
+  "f6c1eb7422": "The whole is 12. / A *part* is missing, / so I count on. | 9 + [3] = 12. / Ali got [3] stickers.",
+  "ef75e3d974": "11 is the *whole*. / Many parts / make 11. | One way: / [4] and [7] make 11.",
+  "2d919ab5c3": "The whole is 13. / A *part* is missing, / so I count on. | 6 + [7] = 13. / Lina got [7] beads.",
+  "189266cc9f": "The whole is 14. / A *part* is missing, / so I subtract. | 14 − 6 = [8]. / Dana has [8] pencils left.",
+  "33aee54cb5": "The parts are 8 and 5. / The *whole* is missing, / so I add. | 8 + 5 = [13]. / [13] children were / on the bus at first.",
+  "5b26f900ba": "The whole is 15. / A *part* is missing, / so I count on. | [8] + 7 = 15. / [8] fish were / in the tank at first.",
+  "efa94e5238": "The whole is 17. / A *part* is missing, / so I count on. | 17 − [8] = 9. / [8] apples fell.",
+  "42ea76adbd": "13 is the *whole*. / A part is / less than the whole. | 8 and [5] make 13. / Sara is [not right].",
+  "3f89011596": "13 is the *whole*. / Many parts / make 13. | One way: / [5] and [8] make 13.",
+  "3dea1cf111": "The parts are 3 and 9. / The *whole* is missing, / so I add. | 9 + 3 = [12]. / There were [12] cups at first."
+ }
+}

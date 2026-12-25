@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-word-problems-put-together-and-take-apart",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g1-word-problems-put-together-and-take-apart/exit.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4452 @@
+{
+ "warm-0": {
+  "goal": "We find: 10 + 4 = ?",
+  "steps": [
+   "Start at 10.",
+   "Count on 4: 11, 12, 13, 14.",
+   "So 10 + 4 = 14."
+  ],
+  "why": "10 and 4 ones make 14.",
+  "say": [
+   "10 and 4 make 14.",
+   "10 + 4 = 14."
+  ],
+  "answer": "10 + 4 = 14."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The first ten frame is full: 10.",
+   "Count on: 11, 12, 13, 14, 15, 16.",
+   "So there are 16 counters."
+  ],
+  "why": "10 and 6 more make 16.",
+  "say": [
+   "The full frame is 10.",
+   "10 and 6 is 16."
+  ],
+  "answer": "There are 16 counters."
+ },
+ "warm-2": {
+  "goal": "We decide: <, > or = for 47 and 74.",
+  "steps": [
+   "47 has 4 tens. 74 has 7 tens.",
+   "4 tens is less than 7 tens.",
+   "So 47 < 74."
+  ],
+  "why": "The number with fewer tens is less.",
+  "say": [
+   "Compare the tens first.",
+   "47 is less than 74."
+  ],
+  "answer": "47 < 74."
+ },
+ "warm-3": {
+  "goal": "We find: 5 + 3 + 5 = ?",
+  "steps": [
+   "Make 10 first: 5 + 5 = 10.",
+   "Count on 3: 11, 12, 13.",
+   "So 5 + 3 + 5 = 13."
+  ],
+  "why": "We can add in any order. 5 and 5 make 10.",
+  "say": [
+   "5 + 5 = 10.",
+   "10 and 3 is 13."
+  ],
+  "answer": "5 + 3 + 5 = 13."
+ },
+ "pre-0": {
+  "goal": "We find: the missing part of 8.",
+  "steps": [
+   "The whole is 8. One part is 5.",
+   "Start at 5. Count on to 8.",
+   "So the missing part is 3. 5 + 3 = 8."
+  ],
+  "why": "5 and 3 make 8.",
+  "say": [
+   "5 and 3 make 8.",
+   "The missing part is 3."
+  ],
+  "answer": "5 + 3 = 8. The missing part is 3."
+ },
+ "pre-1": {
+  "goal": "We find: 8 + 6 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 6 is 2 and 4.",
+   "10 and 4 more is 14.",
+   "So 8 + 6 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "8 and 2 make 10.",
+   "6 is 2 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "8 + 6 = 14."
+ },
+ "pre-2": {
+  "goal": "We decide: is 9 = 4 + 5 true or false?",
+  "steps": [
+   "= means the same as.",
+   "4 + 5 is 9. Both sides are 9.",
+   "So 9 = 4 + 5 is true. Circle True."
+  ],
+  "why": "Both sides are the same amount. The total can come first.",
+  "say": [
+   "= means the same as.",
+   "4 + 5 = 9.",
+   "It is true."
+  ],
+  "answer": "True. 4 + 5 is 9.",
+  "pic": {
+   "fp": "1xm7axb",
+   "first": true,
+   "see": [
+    [
+     "Look at the = sign. It means the same as.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bal",
+        "9",
+        "4 + 5",
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 4 and 5 together. Is it the same as 9?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "b"
+         ],
+         [
+          5,
+          "5",
+          "y"
+         ]
+        ],
+        "top": "9"
+       }
+      ]
+     }
+    ]
+   ],
+   "w": [
+    0,
+    1,
+    1
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the missing number in 8 + ? = 11.",
+  "steps": [
+   "The whole is 11. One part is 8.",
+   "The ? is the other part.",
+   "Start at 8. Jump to 11, 1 at a time. Count the jumps.",
+   "So 8 + 3 = 11."
+  ],
+  "why": "8 and 3 make 11, so the missing part is 3.",
+  "say": [
+   "The whole is 11.",
+   "8 and 3 make 11.",
+   "The missing number is 3."
+  ],
+  "answer": "8 + 3 = 11. The missing number is 3.",
+  "pic": {
+   "fp": "xzqj9d",
+   "first": true,
+   "make": [
+    [
+     "Put 8 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          8,
+          "b"
+         ]
+        ],
+        {
+         "lab": "8"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 11 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          8,
+          "b"
+         ],
+         [
+          3,
+          "y"
+         ]
+        ],
+        {
+         "lab": "11 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 11. One part is 8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          3,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "11"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 8 and what make 11?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "b"
+         ],
+         [
+          3,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "11"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 8. Jump to 11, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ]
+      ],
+      "ring": [
+       8,
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         3,
+         "3",
+         "y"
+        ]
+       ],
+       "top": "11"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 3 = 11"
+     ]
+    }
+   ]
+  ]
+ },
+ "ido-1": {
+  "goal": "We find: the missing number in 12 − ? = 7.",
+  "steps": [
+   "The whole is 12. One part is 7.",
+   "The ? is the other part.",
+   "Start at 7. Jump to 12, 1 at a time. Count the jumps.",
+   "So 12 − 5 = 7."
+  ],
+  "why": "7 and 5 make 12, so the missing part is 5.",
+  "say": [
+   "The whole is 12.",
+   "7 and 5 make 12.",
+   "The missing number is 5."
+  ],
+  "answer": "12 − 5 = 7. The missing number is 5.",
+  "pic": {
+   "fp": "xzqdep",
+   "first": true,
+   "make": [
+    [
+     "Put 7 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          7,
+          "b"
+         ]
+        ],
+        {
+         "lab": "7"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 12 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          7,
+          "b"
+         ],
+         [
+          5,
+          "y"
+         ]
+        ],
+        {
+         "lab": "12 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 12. One part is 7.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "?",
+          "b"
+         ],
+         [
+          7,
+          "7",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 7 and what make 12?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "?",
+          "b"
+         ],
+         [
+          7,
+          "7",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 7. Jump to 12, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         5,
+         "5",
+         "b"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "12 − 5 = 7"
+     ]
+    }
+   ]
+  ]
+ },
+ "ido-2": {
+  "goal": "We find: the missing number in ? − 4 = 9.",
+  "steps": [
+   "The parts are 4 and 9. The ? is the whole.",
+   "Add the parts: 9 + 4.",
+   "Start at 9. Count on 4.",
+   "So 13 − 4 = 9."
+  ],
+  "why": "The whole is missing. We add the 2 parts. Check: 13 − 9 = 4.",
+  "say": [
+   "The parts are 4 and 9.",
+   "9 + 4 = 13.",
+   "The missing number is 13."
+  ],
+  "answer": "13 − 4 = 9. The missing number is 13.",
+  "pic": {
+   "fp": "7hjpr9",
+   "first": true,
+   "make": [
+    [
+     "Put 4 blue counters in a row.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          4,
+          "b"
+         ]
+        ],
+        {
+         "lab": "4"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 9 yellow counters next to them. These are the 2 parts.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           4,
+           "b"
+          ]
+         ],
+         {
+          "lab": "4"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           9,
+           "y"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Push the 2 parts together. How many counters in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          4,
+          "b"
+         ],
+         [
+          9,
+          "y"
+         ]
+        ],
+        {
+         "lab": "?"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The parts are 4 and 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "b"
+         ],
+         [
+          9,
+          "9",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is on the whole. Do we add or take away?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "b"
+         ],
+         [
+          9,
+          "9",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Add the parts. 9 + 4 = ?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           9,
+           "9",
+           "y"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 + 4 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 9. Count on 4. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        "1"
+       ],
+       [
+        10,
+        11,
+        "2"
+       ],
+       [
+        11,
+        12,
+        "3"
+       ],
+       [
+        12,
+        13,
+        "4"
+       ]
+      ],
+      "ring": [
+       9
+      ],
+      "ask": [
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   2,
+   3,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         4,
+         "4",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 − 4 = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-0": {
+  "goal": "We find: the missing number in 9 + ? = 14.",
+  "steps": [
+   "The whole is 14. One part is 9.",
+   "The ? is the other part.",
+   "Start at 9. Jump to 14, 1 at a time. Count the jumps.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "9 and 5 make 14, so the missing part is 5.",
+  "say": [
+   "The whole is 14.",
+   "9 and 5 make 14.",
+   "The missing number is 5."
+  ],
+  "answer": "9 + 5 = 14. The missing number is 5.",
+  "pic": {
+   "fp": "69p7vl",
+   "first": true,
+   "make": [
+    [
+     "Put 9 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ]
+        ],
+        {
+         "lab": "9"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 14 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ],
+         [
+          5,
+          "y"
+         ]
+        ],
+        {
+         "lab": "14 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 14. One part is 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 9 and what make 14?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 9. Jump to 14, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 15,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       14
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ],
+       "top": "14"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 5 = 14"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing number in ? + 6 = 13.",
+  "steps": [
+   "The whole is 13. One part is 6.",
+   "The ? is the other part.",
+   "Start at 6. Jump to 13, 1 at a time. Count the jumps.",
+   "So 7 + 6 = 13."
+  ],
+  "why": "6 and 7 make 13, so the missing part is 7.",
+  "say": [
+   "The whole is 13.",
+   "6 and 7 make 13.",
+   "The missing number is 7."
+  ],
+  "answer": "7 + 6 = 13. The missing number is 7.",
+  "pic": {
+   "fp": "xzqhkx",
+   "first": true,
+   "make": [
+    [
+     "Put 6 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "b"
+         ]
+        ],
+        {
+         "lab": "6"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 13 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "b"
+         ],
+         [
+          7,
+          "y"
+         ]
+        ],
+        {
+         "lab": "13 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 13. One part is 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "?",
+          "b"
+         ],
+         [
+          6,
+          "6",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 6 and what make 13?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "?",
+          "b"
+         ],
+         [
+          6,
+          "6",
+          "y"
+         ]
+        ],
+        "top": "13"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 6. Jump to 13, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 14,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ]
+      ],
+      "ring": [
+       6,
+       13
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "b"
+        ],
+        [
+         6,
+         "6",
+         "y"
+        ]
+       ],
+       "top": "13"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 6 = 13"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the missing number in 15 − ? = 8.",
+  "steps": [
+   "The whole is 15. One part is 8.",
+   "The ? is the other part.",
+   "Start at 8. Jump to 15, 1 at a time. Count the jumps.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "8 and 7 make 15, so the missing part is 7.",
+  "say": [
+   "The whole is 15.",
+   "8 and 7 make 15.",
+   "The missing number is 7."
+  ],
+  "answer": "15 − 7 = 8. The missing number is 7.",
+  "pic": {
+   "fp": "xzqdhh",
+   "first": true,
+   "make": [
+    [
+     "Put 8 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          8,
+          "b"
+         ]
+        ],
+        {
+         "lab": "8"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 15 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          8,
+          "b"
+         ],
+         [
+          7,
+          "y"
+         ]
+        ],
+        {
+         "lab": "15 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 15. One part is 8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "?",
+          "b"
+         ],
+         [
+          8,
+          "8",
+          "y"
+         ]
+        ],
+        "top": "15"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 8 and what make 15?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "?",
+          "b"
+         ],
+         [
+          8,
+          "8",
+          "y"
+         ]
+        ],
+        "top": "15"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 8. Jump to 15, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 16,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ]
+      ],
+      "ring": [
+       8,
+       15
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "b"
+        ],
+        [
+         8,
+         "8",
+         "y"
+        ]
+       ],
+       "top": "15"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "15 − 7 = 8"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the missing number in ? − 5 = 6.",
+  "steps": [
+   "The parts are 5 and 6. The ? is the whole.",
+   "Add the parts: 6 + 5.",
+   "Start at 6. Count on 5.",
+   "So 11 − 5 = 6."
+  ],
+  "why": "The whole is missing. We add the 2 parts. Check: 11 − 6 = 5.",
+  "say": [
+   "The parts are 5 and 6.",
+   "6 + 5 = 11.",
+   "The missing number is 11."
+  ],
+  "answer": "11 − 5 = 6. The missing number is 11.",
+  "pic": {
+   "fp": "7hjps3",
+   "first": true,
+   "make": [
+    [
+     "Put 5 blue counters in a row.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          5,
+          "b"
+         ]
+        ],
+        {
+         "lab": "5"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 6 yellow counters next to them. These are the 2 parts.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           5,
+           "b"
+          ]
+         ],
+         {
+          "lab": "5"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Push the 2 parts together. How many counters in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          5,
+          "b"
+         ],
+         [
+          6,
+          "y"
+         ]
+        ],
+        {
+         "lab": "?"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The parts are 5 and 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5",
+          "b"
+         ],
+         [
+          6,
+          "6",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is on the whole. Do we add or take away?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5",
+          "b"
+         ],
+         [
+          6,
+          "6",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Add the parts. 6 + 5 = ?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "5",
+           "b"
+          ],
+          [
+           6,
+           "6",
+           "y"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 + 5 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 6. Count on 5. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        6,
+        7,
+        "1"
+       ],
+       [
+        7,
+        8,
+        "2"
+       ],
+       [
+        8,
+        9,
+        "3"
+       ],
+       [
+        9,
+        10,
+        "4"
+       ],
+       [
+        10,
+        11,
+        "5"
+       ]
+      ],
+      "ring": [
+       6
+      ],
+      "ask": [
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   2,
+   3,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         5,
+         "5",
+         "b"
+        ],
+        [
+         6,
+         "6",
+         "y"
+        ]
+       ],
+       "top": "11"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 5 = 6"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the missing number in 7 + ? = 10.",
+  "steps": [
+   "The whole is 10. One part is 7.",
+   "The ? is the other part.",
+   "Start at 7. Jump to 10, 1 at a time. Count the jumps.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10, so the missing part is 3.",
+  "say": [
+   "The whole is 10.",
+   "7 and 3 make 10.",
+   "The missing number is 3."
+  ],
+  "answer": "7 + 3 = 10. The missing number is 3.",
+  "pic": {
+   "fp": "xzqif3",
+   "first": true,
+   "make": [
+    [
+     "Put 7 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          7,
+          "b"
+         ]
+        ],
+        {
+         "lab": "7"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 10 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          7,
+          "b"
+         ],
+         [
+          3,
+          "y"
+         ]
+        ],
+        {
+         "lab": "10 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 10. One part is 7.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "b"
+         ],
+         [
+          3,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "10"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 7 and what make 10?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "b"
+         ],
+         [
+          3,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "10"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 7. Jump to 10, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 6,
+      "hi": 11,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       10
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "b"
+        ],
+        [
+         3,
+         "3",
+         "y"
+        ]
+       ],
+       "top": "10"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 + 3 = 10"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the missing number in 11 − ? = 9.",
+  "steps": [
+   "The whole is 11. One part is 9.",
+   "The ? is the other part.",
+   "Start at 9. Jump to 11, 1 at a time. Count the jumps.",
+   "So 11 − 2 = 9."
+  ],
+  "why": "9 and 2 make 11, so the missing part is 2.",
+  "say": [
+   "The whole is 11.",
+   "9 and 2 make 11.",
+   "The missing number is 2."
+  ],
+  "answer": "11 − 2 = 9. The missing number is 2.",
+  "pic": {
+   "fp": "xzqddu",
+   "first": true,
+   "make": [
+    [
+     "Put 9 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ]
+        ],
+        {
+         "lab": "9"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 11 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ],
+         [
+          2,
+          "y"
+         ]
+        ],
+        {
+         "lab": "11 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           2,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 11. One part is 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "?",
+          "b"
+         ],
+         [
+          9,
+          "9",
+          "y"
+         ]
+        ],
+        "top": "11"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 9 and what make 11?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "?",
+          "b"
+         ],
+         [
+          9,
+          "9",
+          "y"
+         ]
+        ],
+        "top": "11"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 9. Jump to 11, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 12,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       11
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         2,
+         "2",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "y"
+        ]
+       ],
+       "top": "11"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "11 − 2 = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number in 5 = ? − 3.",
+  "steps": [
+   "The parts are 3 and 5. The ? is the whole.",
+   "Add the parts: 5 + 3.",
+   "Start at 5. Count on 3.",
+   "So 5 = 8 − 3."
+  ],
+  "why": "The whole is missing. We add the 2 parts. Check: 8 − 5 = 3.",
+  "say": [
+   "The parts are 3 and 5.",
+   "5 + 3 = 8.",
+   "The missing number is 8."
+  ],
+  "answer": "5 = 8 − 3. The missing number is 8.",
+  "pic": {
+   "fp": "7hjps0",
+   "first": true,
+   "make": [
+    [
+     "Put 3 blue counters in a row.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          3,
+          "b"
+         ]
+        ],
+        {
+         "lab": "3"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 5 yellow counters next to them. These are the 2 parts.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           3,
+           "b"
+          ]
+         ],
+         {
+          "lab": "3"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "lab": "5"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Push the 2 parts together. How many counters in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          3,
+          "b"
+         ],
+         [
+          5,
+          "y"
+         ]
+        ],
+        {
+         "lab": "?"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The parts are 3 and 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "3",
+          "b"
+         ],
+         [
+          5,
+          "5",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is on the whole. Do we add or take away?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "3",
+          "b"
+         ],
+         [
+          5,
+          "5",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Add the parts. 5 + 3 = ?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           3,
+           "3",
+           "b"
+          ],
+          [
+           5,
+           "5",
+           "y"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 + 3 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 5. Count on 3. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 9,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        5,
+        6,
+        "1"
+       ],
+       [
+        6,
+        7,
+        "2"
+       ],
+       [
+        7,
+        8,
+        "3"
+       ]
+      ],
+      "ring": [
+       5
+      ],
+      "ask": [
+       8
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   2,
+   3,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         3,
+         "3",
+         "b"
+        ],
+        [
+         5,
+         "5",
+         "y"
+        ]
+       ],
+       "top": "8"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 = 8 − 3"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 2 numbers that make 12.",
+  "steps": [
+   "The whole is 12.",
+   "Pick a number for the first part.",
+   "Count on from that number to 12. That is the other part.",
+   "So one way is 5 + 7 = 12. There are more ways."
+  ],
+  "why": "Many pairs of parts make 12.",
+  "say": [
+   "The whole is 12.",
+   "5 and 7 make 12.",
+   "There is more than one way."
+  ],
+  "answer": "One way: 5 + 7 = 12. Other ways: 10 + 2, 9 + 3, 8 + 4, 6 + 6.",
+  "pic": {
+   "fp": "fasp2p",
+   "first": true,
+   "make": [
+    [
+     "Put out 12 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          12,
+          "b"
+         ]
+        ],
+        {
+         "lab": "12"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Break them into 2 parts. You choose where.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           5,
+           "b"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           7,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count each part. Can you break them in a new place?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           8,
+           "b"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           4,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "12 is the whole. The 2 parts are missing.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "?",
+          "b"
+         ],
+         [
+          6,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "Pick 1 part. We pick 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "5 and what make 12? Count the jumps.",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ]
+      ],
+      "ring": [
+       5,
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         5,
+         "5",
+         "b"
+        ],
+        [
+         7,
+         "7",
+         "y"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 7 = 12"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-4": {
+  "goal": "We find: the missing number in 10 + ? = 16.",
+  "steps": [
+   "The whole is 16. One part is 10.",
+   "The ? is the other part.",
+   "Start at 10. Jump to 16, 1 at a time. Count the jumps.",
+   "So 10 + 6 = 16."
+  ],
+  "why": "10 and 6 make 16, so the missing part is 6.",
+  "say": [
+   "The whole is 16.",
+   "10 and 6 make 16.",
+   "The missing number is 6."
+  ],
+  "answer": "10 + 6 = 16. The missing number is 6.",
+  "pic": {
+   "fp": "1kahf3u",
+   "first": true,
+   "make": [
+    [
+     "Put 10 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          10,
+          "b"
+         ]
+        ],
+        {
+         "lab": "10"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 16 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          10,
+          "b"
+         ],
+         [
+          6,
+          "y"
+         ]
+        ],
+        {
+         "lab": "16 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           10,
+           "b"
+          ]
+         ],
+         {
+          "lab": "10"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           6,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 16. One part is 10.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          10,
+          "10",
+          "b"
+         ],
+         [
+          6,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "16"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 10 and what make 16?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          10,
+          "10",
+          "b"
+         ],
+         [
+          6,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "16"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 10. Jump to 16, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 17,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ]
+      ],
+      "ring": [
+       10,
+       16
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         10,
+         "10",
+         "b"
+        ],
+        [
+         6,
+         "6",
+         "y"
+        ]
+       ],
+       "top": "16"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 6 = 16"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-5": {
+  "goal": "We find: the missing number in ? + 9 = 17.",
+  "steps": [
+   "The whole is 17. One part is 9.",
+   "The ? is the other part.",
+   "Start at 9. Jump to 17, 1 at a time. Count the jumps.",
+   "So 8 + 9 = 17."
+  ],
+  "why": "9 and 8 make 17, so the missing part is 8.",
+  "say": [
+   "The whole is 17.",
+   "9 and 8 make 17.",
+   "The missing number is 8."
+  ],
+  "answer": "8 + 9 = 17. The missing number is 8.",
+  "pic": {
+   "fp": "xzqk3s",
+   "first": true,
+   "make": [
+    [
+     "Put 9 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ]
+        ],
+        {
+         "lab": "9"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 17 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ],
+         [
+          8,
+          "y"
+         ]
+        ],
+        {
+         "lab": "17 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 17. One part is 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "?",
+          "b"
+         ],
+         [
+          9,
+          "9",
+          "y"
+         ]
+        ],
+        "top": "17"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 9 and what make 17?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "?",
+          "b"
+         ],
+         [
+          9,
+          "9",
+          "y"
+         ]
+        ],
+        "top": "17"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 9. Jump to 17, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 18,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ],
+       [
+        14,
+        15,
+        ""
+       ],
+       [
+        15,
+        16,
+        ""
+       ],
+       [
+        16,
+        17,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       17
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         8,
+         "8",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "y"
+        ]
+       ],
+       "top": "17"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 + 9 = 17"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-6": {
+  "goal": "We find: the missing number in ? − 7 = 8.",
+  "steps": [
+   "The parts are 7 and 8. The ? is the whole.",
+   "Add the parts: 8 + 7.",
+   "Start at 8. Count on 7.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "The whole is missing. We add the 2 parts. Check: 15 − 8 = 7.",
+  "say": [
+   "The parts are 7 and 8.",
+   "8 + 7 = 15.",
+   "The missing number is 15."
+  ],
+  "answer": "15 − 7 = 8. The missing number is 15.",
+  "pic": {
+   "fp": "7hjptz",
+   "first": true,
+   "make": [
+    [
+     "Put 7 blue counters in a row.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          7,
+          "b"
+         ]
+        ],
+        {
+         "lab": "7"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 8 yellow counters next to them. These are the 2 parts.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           7,
+           "b"
+          ]
+         ],
+         {
+          "lab": "7"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "8"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Push the 2 parts together. How many counters in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          7,
+          "b"
+         ],
+         [
+          8,
+          "y"
+         ]
+        ],
+        {
+         "lab": "?"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The parts are 7 and 8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "b"
+         ],
+         [
+          8,
+          "8",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is on the whole. Do we add or take away?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7",
+          "b"
+         ],
+         [
+          8,
+          "8",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Add the parts. 8 + 7 = ?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "7",
+           "b"
+          ],
+          [
+           8,
+           "8",
+           "y"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + 7 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 8. Count on 7. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 7,
+      "hi": 16,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        8,
+        9,
+        "1"
+       ],
+       [
+        9,
+        10,
+        "2"
+       ],
+       [
+        10,
+        11,
+        "3"
+       ],
+       [
+        11,
+        12,
+        "4"
+       ],
+       [
+        12,
+        13,
+        "5"
+       ],
+       [
+        13,
+        14,
+        "6"
+       ],
+       [
+        14,
+        15,
+        "7"
+       ]
+      ],
+      "ring": [
+       8
+      ],
+      "ask": [
+       15
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   2,
+   3,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7,
+         "7",
+         "b"
+        ],
+        [
+         8,
+         "8",
+         "y"
+        ]
+       ],
+       "top": "15"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "15 − 7 = 8"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Rami right?",
+  "steps": [
+   "The whole is 14. One part is 6.",
+   "20 is more than the whole. A part cannot be more than the whole.",
+   "Start at 6. Count on to 14.",
+   "So Rami is not right. 6 + 8 = 14. The missing number is 8."
+  ],
+  "why": "Rami added the 2 numbers. The ? is a part, so it is less than 14.",
+  "say": [
+   "14 is the whole.",
+   "6 and 8 make 14.",
+   "Rami is not right."
+  ],
+  "answer": "No. 6 + 8 = 14. The missing number is 8.",
+  "pic": {
+   "fp": "lo9dih",
+   "first": true,
+   "make": [
+    [
+     "Put 6 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "b"
+         ]
+        ],
+        {
+         "lab": "6"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 14 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "b"
+         ],
+         [
+          8,
+          "y"
+         ]
+        ],
+        {
+         "lab": "14 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Rami writes 20. Look at the bar. The whole is 14.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          8,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is a part. Can a part be more than the whole?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          8,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 6. Jump to 14, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 5,
+      "hi": 15,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ]
+      ],
+      "ring": [
+       6,
+       14
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         8,
+         "8",
+         "y"
+        ]
+       ],
+       "top": "14"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 8 = 14"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 numbers that fit 14 − ? = ?.",
+  "steps": [
+   "The whole is 14.",
+   "Pick how many go away.",
+   "The rest are left. The 2 parts make 14.",
+   "So one way is 14 − 5 = 9. There are more ways."
+  ],
+  "why": "The 2 parts always make 14.",
+  "say": [
+   "The whole is 14.",
+   "5 and 9 make 14.",
+   "14 − 5 = 9."
+  ],
+  "answer": "One way: 14 − 5 = 9. Other ways: 14 − 4 = 10, 14 − 6 = 8, 14 − 7 = 7.",
+  "pic": {
+   "fp": "fasp2r",
+   "first": true,
+   "make": [
+    [
+     "Put out 14 counters. This is the whole.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          14,
+          "b"
+         ]
+        ],
+        {
+         "lab": "14"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Move some away. You choose how many.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           5,
+           "b"
+          ]
+         ],
+         {
+          "lab": "go away: ?"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           9,
+           "y"
+          ]
+         ],
+         {
+          "lab": "left: ?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count each part. Can you find a new way?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "go away: ?"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           8,
+           "y"
+          ]
+         ],
+         {
+          "lab": "left: ?"
+         }
+        ],
+        {
+         "gap": 50
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "14 is the whole. The 2 parts are missing.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "?",
+          "b"
+         ],
+         [
+          7,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ],
+    [
+     "Pick how many go away. We pick 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5",
+          "b"
+         ],
+         [
+          9,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "14"
+       }
+      ]
+     }
+    ],
+    [
+     "5 and what make 14? Count the jumps.",
+     {
+      "k": "line",
+      "lo": 4,
+      "hi": 15,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ],
+       [
+        12,
+        13,
+        ""
+       ],
+       [
+        13,
+        14,
+        ""
+       ]
+      ],
+      "ring": [
+       5,
+       14
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         5,
+         "5",
+         "b"
+        ],
+        [
+         9,
+         "9",
+         "y"
+        ]
+       ],
+       "top": "14"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "14 − 5 = 9"
+     ]
+    }
+   ]
+  ]
+ },
+ "exit-0": {
+  "goal": "We find: the missing number in 9 + ? = 12.",
+  "steps": [
+   "The whole is 12. One part is 9.",
+   "The ? is the other part.",
+   "Start at 9. Jump to 12, 1 at a time. Count the jumps.",
+   "So 9 + 3 = 12."
+  ],
+  "why": "9 and 3 make 12, so the missing part is 3.",
+  "say": [
+   "The whole is 12.",
+   "9 and 3 make 12.",
+   "The missing number is 3."
+  ],
+  "answer": "9 + 3 = 12. The missing number is 3.",
+  "pic": {
+   "fp": "xzqk3n",
+   "first": true,
+   "make": [
+    [
+     "Put 9 blue counters in a row. This is the part we know.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ]
+        ],
+        {
+         "lab": "9"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put yellow counters next to them until there are 12 in all.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          9,
+          "b"
+         ],
+         [
+          3,
+          "y"
+         ]
+        ],
+        {
+         "lab": "12 in all"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many yellow counters did we put?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           9,
+           "b"
+          ]
+         ],
+         {
+          "lab": "9"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "lab": "?"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The whole is 12. One part is 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          3,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is the other part. 9 and what make 12?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          9,
+          "9",
+          "b"
+         ],
+         [
+          3,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 9. Jump to 12, 1 at a time. How many jumps?",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 13,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ]
+      ],
+      "ring": [
+       9,
+       12
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         9,
+         "9",
+         "b"
+        ],
+        [
+         3,
+         "3",
+         "y"
+        ]
+       ],
+       "top": "12"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + 3 = 12"
+     ]
+    }
+   ]
+  ]
+ },
+ "exit-1": {
+  "goal": "We find: the missing number in ? − 6 = 10.",
+  "steps": [
+   "The parts are 6 and 10. The ? is the whole.",
+   "Add the parts: 10 + 6.",
+   "Start at 10. Count on 6.",
+   "So 16 − 6 = 10."
+  ],
+  "why": "The whole is missing. We add the 2 parts. Check: 16 − 10 = 6.",
+  "say": [
+   "The parts are 6 and 10.",
+   "10 + 6 = 16.",
+   "The missing number is 16."
+  ],
+  "answer": "16 − 6 = 10. The missing number is 16.",
+  "pic": {
+   "fp": "xzqhku",
+   "first": true,
+   "make": [
+    [
+     "Put 6 blue counters in a row.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "b"
+         ]
+        ],
+        {
+         "lab": "6"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 10 yellow counters next to them. These are the 2 parts.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "cu",
+         [
+          [
+           6,
+           "b"
+          ]
+         ],
+         {
+          "lab": "6"
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           10,
+           "y"
+          ]
+         ],
+         {
+          "lab": "10"
+         }
+        ],
+        {
+         "gap": 40
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Push the 2 parts together. How many counters in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          6,
+          "b"
+         ],
+         [
+          10,
+          "y"
+         ]
+        ],
+        {
+         "lab": "?"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. The parts are 6 and 10.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          10,
+          "10",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "The ? is on the whole. Do we add or take away?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "b"
+         ],
+         [
+          10,
+          "10",
+          "y"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Add the parts. 10 + 6 = ?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6",
+           "b"
+          ],
+          [
+           10,
+           "10",
+           "y"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + 6 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "Start at 10. Count on 6. Where do we stop?",
+     {
+      "k": "line",
+      "lo": 9,
+      "hi": 17,
+      "step": 1,
+      "lab": 1,
+      "jumps": [
+       [
+        10,
+        11,
+        "1"
+       ],
+       [
+        11,
+        12,
+        "2"
+       ],
+       [
+        12,
+        13,
+        "3"
+       ],
+       [
+        13,
+        14,
+        "4"
+       ],
+       [
+        14,
+        15,
+        "5"
+       ],
+       [
+        15,
+        16,
+        "6"
+       ]
+      ],
+      "ring": [
+       10
+      ],
+      "ask": [
+       16
+      ]
+     }
+    ]
+   ]
+  },
+  "keep": [
+   0,
+   2,
+   3,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         10,
+         "10",
+         "y"
+        ]
+       ],
+       "top": "16"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "16 − 6 = 10"
+     ]
+    }
+   ]
+  ]
+ }
+}

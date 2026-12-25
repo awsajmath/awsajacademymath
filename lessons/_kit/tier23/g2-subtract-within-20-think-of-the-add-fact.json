@@ -1,0 +1,31 @@
+{
+ "slug": "g2-subtract-within-20-think-of-the-add-fact",
+ "lines": {
+  "55b81f13e6": "Prerequisite first: 5 and 5 make 10. Then 6 and 4.",
+  "789ea869e6": "Smaller: count 10, 20, 30 first. Then start at 40.",
+  "33ce1fece5": "Smaller: 1 ten and 3 ones first. Then 8 tens and 3 ones.",
+  "97dfcf0382": "Smaller: compare 2 and 9 first. Then compare 2 tens and 9 tens.",
+  "36ccb10df3": "Smaller: whole 5, one part 4 first. Then whole 10, one part 7.",
+  "e526356041": "Give the split: 4 is 2 and 2 is written. Student does 8 + 2, then 10 + 2.",
+  "5b1eff017e": "Smaller: a bar with 3 on top and parts 2 and 1 first. Then 15.",
+  "0103dd1b43": "Smaller: 5 cubes first, 3 red and 2 yellow. Say 3 + 2 = 5, then 5 − 3 = 2.",
+  "2723495da5": "Smaller: 5 − 3 first: 3 and what make 5? Then 13 − 8.",
+  "c31d7fd76d": "Smaller: 5 − 3 first: 3 and what make 5? Then 11 − 9.",
+  "c4009a2bf8": "Smaller: 5 − 3 first: 3 and what make 5? Then 16 − 7.",
+  "296300203e": "Smaller: 6 − 3 first: 3 and what make 6? Then 12 − 5.",
+  "be09241a52": "Smaller: 5 − 3 first: 3 and what make 5? Then 15 − 9.",
+  "fb5bb58764": "Smaller: 5 − 2 first. Which helps, 2 + 3 = 5 or 5 + 2 = 7?",
+  "4f587b351b": "Fewer: find 9 + 8 only. Ask, is it 17?",
+  "778fa9862c": "Smaller: 5 − 3 first: 3 and what make 5? Then 11 − 6.",
+  "8114355f6e": "Smaller: 5 − 3 first: 3 and what make 5? Then 13 − 4.",
+  "f576efb755": "Give the first step: 8 + 6 = 14 is written. Student writes the subtract fact. Then student picks a part.",
+  "344bce99c0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "63891ba574": "Smaller: 5 − 3 first: 3 and what make 5? Then 12 − 9.",
+  "111fba2a7c": "Prerequisite first: double 7 is 14. Then 14 − 7.",
+  "6b0e929fe5": "Smaller: 5 − 3 first: 3 and what make 5? Then 17 − 8.",
+  "6c0c574e19": "Smaller: 5 − 3 first: 3 and what make 5? Then 15 − 8.",
+  "4eac4b086f": "Fewer: find 7 + 6 only. Ask, is it 12?",
+  "ee41d2385d": "Smaller: 3 + 2 = 5 first. Write 5 − 3 and 5 − 2. Then 14.",
+  "333851b3ac": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}
