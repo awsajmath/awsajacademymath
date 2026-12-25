@@ -294,7 +294,7 @@
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "SL"
        },
@@ -373,7 +373,7 @@
         "id": "G4_Sort_shapes_by_lines_and_angles",
         "title": "Sort shapes by lines and angles",
         "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "shapes"
        },
@@ -412,7 +412,7 @@
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
         "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -453,7 +453,7 @@
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
         "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W26",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "clock_turn"
        },
@@ -491,7 +491,7 @@
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
         "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W26",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "P"
        },
@@ -569,7 +569,7 @@
         "id": "G4_Calculate_angles_on_a_straight_line",
         "title": "Calculate angles on a straight line",
         "url": "/lessons/g4-calculate-angles-on-a-straight-line/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 4",
         "helper": "sline"
        },
@@ -660,7 +660,7 @@
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "SL"
        },
@@ -739,7 +739,7 @@
         "id": "G4_Sort_shapes_by_lines_and_angles",
         "title": "Sort shapes by lines and angles",
         "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 1 (post)",
         "helper": "shapes"
        },
@@ -778,7 +778,7 @@
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
         "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -819,7 +819,7 @@
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
         "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W26",
+        "week": "W23",
         "problem": "You Do 5",
         "helper": "clock_turn"
        },
@@ -857,7 +857,7 @@
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
         "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W26",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "P"
        },
@@ -935,7 +935,7 @@
         "id": "G4_Calculate_angles_on_a_straight_line",
         "title": "Calculate angles on a straight line",
         "url": "/lessons/g4-calculate-angles-on-a-straight-line/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 4",
         "helper": "sline"
        },
@@ -1157,7 +1157,7 @@
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "W"
        },
@@ -1196,7 +1196,7 @@
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W21",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "SL"
        },
@@ -1241,7 +1241,7 @@
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "lettered"
        },
@@ -1357,7 +1357,7 @@
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
         "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -1398,7 +1398,7 @@
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
         "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "clock_turn"
        },
@@ -1436,7 +1436,7 @@
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
         "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W26",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "P"
        },
@@ -1476,7 +1476,7 @@
         "id": "G4_Calculate_angles_around_a_point",
         "title": "Calculate angles around a point",
         "url": "/lessons/g4-calculate-angles-around-a-point/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "around"
        },
@@ -1525,7 +1525,7 @@
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "W"
        },
@@ -1564,7 +1564,7 @@
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W21",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "SL"
        },
@@ -1604,7 +1604,7 @@
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "dotpaper"
        },
@@ -1720,7 +1720,7 @@
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
         "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -1761,7 +1761,7 @@
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
         "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "clock_turn"
        },
@@ -1799,7 +1799,7 @@
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
         "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W26",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "P"
        },
@@ -1839,7 +1839,7 @@
         "id": "G4_Calculate_angles_around_a_point",
         "title": "Calculate angles around a point",
         "url": "/lessons/g4-calculate-angles-around-a-point/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "around"
        },

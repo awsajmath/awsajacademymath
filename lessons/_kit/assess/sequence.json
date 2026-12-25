@@ -6250,20 +6250,19 @@
 "event": "Unit pre-assessment \u00b7 Addition and Subtraction"
 },
 {
-"slug": "g1-bonds-to-100-tens",
-"name": "Bonds to 100 (tens)",
+"slug": "g1-bonds-to-10",
+"name": "Bonds to 10",
 "ccss": [
-"1.NBT.B.2",
-"1.NBT.C.4",
+"1.OA.C.6",
 "K.OA.A.4"
 ],
 "review": false
 },
 {
-"slug": "g1-add-across-a-10",
-"name": "Add across a 10",
+"slug": "g1-add-by-making-10",
+"name": "Add by making 10",
 "ccss": [
-"1.NBT.C.4",
+"1.OA.B.3",
 "1.OA.C.6"
 ],
 "review": false
@@ -6278,6 +6277,15 @@
 "event": "Unit pre-assessment \u00b7 Addition and Subtraction"
 },
 {
+"slug": "g1-bonds-to-10",
+"name": "Bonds to 10",
+"ccss": [
+"1.OA.C.6",
+"K.OA.A.4"
+],
+"review": false
+},
+{
 "slug": "g1-bonds-to-100-tens",
 "name": "Bonds to 100 (tens)",
 "ccss": [
@@ -6288,28 +6296,20 @@
 "review": false
 },
 {
+"slug": "g1-add-by-making-10",
+"name": "Add by making 10",
+"ccss": [
+"1.OA.B.3",
+"1.OA.C.6"
+],
+"review": false
+},
+{
 "slug": "g1-add-to-the-next-10",
 "name": "Add to the next 10",
 "ccss": [
 "1.NBT.C.4",
 "1.OA.C.6"
-],
-"review": false
-},
-{
-"slug": "g1-add-across-a-10",
-"name": "Add across a 10",
-"ccss": [
-"1.NBT.C.4",
-"1.OA.C.6"
-],
-"review": false
-},
-{
-"slug": "g1-10-more-10-less",
-"name": "10 more, 10 less",
-"ccss": [
-"1.NBT.C.5"
 ],
 "review": false
 }
@@ -6319,12 +6319,30 @@
 "event": "Unit pre-assessment \u00b7 Addition and Subtraction"
 },
 {
+"slug": "g1-bonds-to-10",
+"name": "Bonds to 10",
+"ccss": [
+"1.OA.C.6",
+"K.OA.A.4"
+],
+"review": false
+},
+{
 "slug": "g1-bonds-to-100-tens",
 "name": "Bonds to 100 (tens)",
 "ccss": [
 "1.NBT.B.2",
 "1.NBT.C.4",
 "K.OA.A.4"
+],
+"review": false
+},
+{
+"slug": "g1-add-by-making-10",
+"name": "Add by making 10",
+"ccss": [
+"1.OA.B.3",
+"1.OA.C.6"
 ],
 "review": false
 },
@@ -6336,6 +6354,18 @@
 "1.OA.C.6"
 ],
 "review": false
+}
+],
+"essential": [
+{
+"slug": "g1-bonds-to-100-tens",
+"name": "Bonds to 100 (tens)",
+"ccss": [
+"1.NBT.B.2",
+"1.NBT.C.4",
+"K.OA.A.4"
+],
+"review": false
 },
 {
 "slug": "g1-add-across-a-10",
@@ -6345,9 +6375,7 @@
 "1.OA.C.6"
 ],
 "review": false
-}
-],
-"essential": [
+},
 {
 "slug": "g1-10-more-10-less",
 "name": "10 more, 10 less",
@@ -6372,6 +6400,23 @@
 "block": "2",
 "standard": [
 {
+"slug": "g1-add-across-a-10",
+"name": "Add across a 10",
+"ccss": [
+"1.NBT.C.4",
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "g1-10-more-10-less",
+"name": "10 more, 10 less",
+"ccss": [
+"1.NBT.C.5"
+],
+"review": false
+},
+{
 "slug": "g1-add-and-subtract-10s",
 "name": "Add and subtract 10s",
 "ccss": [
@@ -6379,15 +6424,6 @@
 "1.NBT.C.6"
 ],
 "review": false
-},
-{
-"slug": "g1-count-objects-to-100-by-making-10s",
-"name": "Count objects to 100 by making 10s",
-"ccss": [
-"1.NBT.A.1",
-"1.NBT.B.2"
-],
-"review": true
 },
 {
 "slug": "g1-numbers-to-20",
@@ -6399,6 +6435,15 @@
 }
 ],
 "priority": [
+{
+"slug": "g1-add-across-a-10",
+"name": "Add across a 10",
+"ccss": [
+"1.NBT.C.4",
+"1.OA.C.6"
+],
+"review": false
+},
 {
 "slug": "g1-10-more-10-less",
 "name": "10 more, 10 less",
@@ -7407,7 +7452,7 @@
 "1.OA.C.6",
 "K.OA.A.4"
 ],
-"review": false
+"review": true
 }
 ],
 "priority": [
@@ -7424,7 +7469,7 @@
 "1.OA.C.6",
 "K.OA.A.4"
 ],
-"review": false
+"review": true
 },
 {
 "event": "Domain exam \u00b7 Measurement & Data"
@@ -7537,7 +7582,7 @@
 "1.OA.C.6",
 "K.OA.A.4"
 ],
-"review": false
+"review": true
 }
 ]
 },
@@ -7570,7 +7615,7 @@
 "1.OA.B.3",
 "1.OA.C.6"
 ],
-"review": false
+"review": true
 }
 ],
 "priority": [
@@ -7599,7 +7644,7 @@
 "1.OA.B.3",
 "1.OA.C.6"
 ],
-"review": false
+"review": true
 }
 ],
 "essential": [
@@ -7688,7 +7733,7 @@
 "1.OA.B.3",
 "1.OA.C.6"
 ],
-"review": false
+"review": true
 },
 {
 "slug": "g1-subtract-across-10",
@@ -12105,24 +12150,6 @@
 ],
 "priority": [
 {
-"slug": "g3-multiply-by-10",
-"name": "Multiply by 10",
-"ccss": [
-"3.NBT.A.3",
-"4.NBT.A.1"
-],
-"review": false
-},
-{
-"slug": "g3-related-facts-multiplication-and-division",
-"name": "Related facts - multiplication and division",
-"ccss": [
-"3.NBT.A.3",
-"3.OA.B.6"
-],
-"review": false
-},
-{
 "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
 "name": "Solve addition and subtraction word problems within 1,000 using bar models",
 "ccss": [
@@ -12171,24 +12198,6 @@
 "4.MD.A.2"
 ],
 "review": false
-},
-{
-"slug": "g3-multiply-by-10",
-"name": "Multiply by 10",
-"ccss": [
-"3.NBT.A.3",
-"4.NBT.A.1"
-],
-"review": false
-},
-{
-"slug": "g3-related-facts-multiplication-and-division",
-"name": "Related facts - multiplication and division",
-"ccss": [
-"3.NBT.A.3",
-"3.OA.B.6"
-],
-"review": false
 }
 ],
 "priority": [
@@ -12200,6 +12209,14 @@
 "name": "Multiplication - equal groups",
 "ccss": [
 "2.OA.C.4",
+"3.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-introduce-the-multiplication-symbol",
+"name": "Introduce the multiplication symbol",
+"ccss": [
 "3.OA.A.1"
 ],
 "review": false
@@ -12246,14 +12263,6 @@
 }
 ],
 "priority": [
-{
-"slug": "g1-introduce-the-multiplication-symbol",
-"name": "Introduce the multiplication symbol",
-"ccss": [
-"3.OA.A.1"
-],
-"review": false
-},
 {
 "slug": "g1-make-equal-groups-grouping",
 "name": "Make equal groups \u2013 grouping",
@@ -12345,16 +12354,17 @@
 "review": false
 },
 {
-"slug": "g1-divide-by-5",
-"name": "Divide by 5",
+"slug": "g3-multiply-by-10",
+"name": "Multiply by 10",
 "ccss": [
-"3.OA.C.7"
+"3.NBT.A.3",
+"4.NBT.A.1"
 ],
 "review": false
 },
 {
-"slug": "g2-the-8-times-table",
-"name": "The 8 times-table",
+"slug": "g1-divide-by-5",
+"name": "Divide by 5",
 "ccss": [
 "3.OA.C.7"
 ],
@@ -12389,6 +12399,15 @@
 "block": "1",
 "standard": [
 {
+"slug": "g3-multiply-by-10",
+"name": "Multiply by 10",
+"ccss": [
+"3.NBT.A.3",
+"4.NBT.A.1"
+],
+"review": false
+},
+{
 "slug": "g1-divide-by-5",
 "name": "Divide by 5",
 "ccss": [
@@ -12399,6 +12418,42 @@
 {
 "slug": "g3-divide-by-10",
 "name": "Divide by 10",
+"ccss": [
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-related-facts-multiplication-and-division",
+"name": "Related facts - multiplication and division",
+"ccss": [
+"3.NBT.A.3",
+"3.OA.B.6"
+],
+"review": false
+},
+{
+"slug": "g2-the-4-times-table",
+"name": "The 4 times-table",
+"ccss": [
+"3.OA.C.7"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g3-related-facts-multiplication-and-division",
+"name": "Related facts - multiplication and division",
+"ccss": [
+"3.NBT.A.3",
+"3.OA.B.6"
+],
+"review": false
+},
+{
+"slug": "g2-the-4-times-table",
+"name": "The 4 times-table",
 "ccss": [
 "3.OA.C.7"
 ],
@@ -12418,42 +12473,6 @@
 "ccss": [
 "3.OA.B.5",
 "3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-the-4-times-table",
-"name": "The 4 times-table",
-"ccss": [
-"3.OA.C.7"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "g2-the-2-4-and-8-times-tables",
-"name": "The 2, 4 and 8 times-tables",
-"ccss": [
-"3.OA.B.5",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-the-4-times-table",
-"name": "The 4 times-table",
-"ccss": [
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g3-multiples-of-3",
-"name": "Multiples of 3",
-"ccss": [
-"3.OA.C.7",
-"4.OA.B.4"
 ],
 "review": false
 }
@@ -12499,9 +12518,26 @@
 "review": false
 },
 {
+"slug": "g2-the-8-times-table",
+"name": "The 8 times-table",
+"ccss": [
+"3.OA.C.7"
+],
+"review": false
+},
+{
 "slug": "g2-divide-by-8",
 "name": "Divide by 8",
 "ccss": [
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g2-the-2-4-and-8-times-tables",
+"name": "The 2, 4 and 8 times-tables",
+"ccss": [
+"3.OA.B.5",
 "3.OA.C.7"
 ],
 "review": false
@@ -12514,25 +12550,18 @@
 "4.OA.B.4"
 ],
 "review": false
-},
-{
-"slug": "g2-the-3-times-table",
-"name": "The 3 times table",
-"ccss": [
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-divide-by-3",
-"name": "Divide by 3",
-"ccss": [
-"3.OA.C.7"
-],
-"review": false
 }
 ],
 "priority": [
+{
+"slug": "g3-multiples-of-3",
+"name": "Multiples of 3",
+"ccss": [
+"3.OA.C.7",
+"4.OA.B.4"
+],
+"review": false
+},
 {
 "slug": "g2-the-3-times-table",
 "name": "The 3 times table",
@@ -12555,15 +12584,6 @@
 "name": "6 times-table and division facts",
 "ccss": [
 "3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g3-multiply-and-divide-by-9",
-"name": "Multiply and divide by 9",
-"ccss": [
-"3.OA.B.5",
 "3.OA.C.7"
 ],
 "review": false
@@ -12603,6 +12623,22 @@
 "block": "1",
 "standard": [
 {
+"slug": "g2-the-3-times-table",
+"name": "The 3 times table",
+"ccss": [
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g2-divide-by-3",
+"name": "Divide by 3",
+"ccss": [
+"3.OA.C.7"
+],
+"review": false
+},
+{
 "slug": "g3-multiply-and-divide-by-6",
 "name": "Multiply and divide by 6",
 "ccss": [
@@ -12628,28 +12664,19 @@
 "3.OA.C.7"
 ],
 "review": false
-},
-{
-"slug": "g3-9-times-table-and-division-facts",
-"name": "9 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g3-the-3-6-and-9-times-tables",
-"name": "The 3, 6 and 9 times-tables",
-"ccss": [
-"3.OA.C.7",
-"3.OA.D.9"
-],
-"review": false
 }
 ],
 "priority": [
 {
+"slug": "g3-multiply-and-divide-by-9",
+"name": "Multiply and divide by 9",
+"ccss": [
+"3.OA.B.5",
+"3.OA.C.7"
+],
+"review": false
+},
+{
 "slug": "g3-9-times-table-and-division-facts",
 "name": "9 times-table and division facts",
 "ccss": [
@@ -12664,15 +12691,6 @@
 "ccss": [
 "3.OA.C.7",
 "3.OA.D.9"
-],
-"review": false
-},
-{
-"slug": "g3-multiply-and-divide-by-7",
-"name": "Multiply and divide by 7",
-"ccss": [
-"3.OA.B.5",
-"3.OA.C.7"
 ],
 "review": false
 }
@@ -12703,6 +12721,24 @@
 "block": "1",
 "standard": [
 {
+"slug": "g3-9-times-table-and-division-facts",
+"name": "9 times-table and division facts",
+"ccss": [
+"3.OA.B.6",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-the-3-6-and-9-times-tables",
+"name": "The 3, 6 and 9 times-tables",
+"ccss": [
+"3.OA.C.7",
+"3.OA.D.9"
+],
+"review": false
+},
+{
 "slug": "g3-multiply-and-divide-by-7",
 "name": "Multiply and divide by 7",
 "ccss": [
@@ -12730,6 +12766,15 @@
 }
 ],
 "priority": [
+{
+"slug": "g3-multiply-and-divide-by-7",
+"name": "Multiply and divide by 7",
+"ccss": [
+"3.OA.B.5",
+"3.OA.C.7"
+],
+"review": false
+},
 {
 "slug": "g3-7-times-table-and-division-facts",
 "name": "7 times-table and division facts",
@@ -16962,27 +17007,29 @@
 ],
 "priority": [
 {
-"slug": "g4-classify-angles",
-"name": "Classify angles",
+"event": "Domain exam \u00b7 Number & Operations: Fractions"
+},
+{
+"event": "Strand placement assessment \u00b7 Geometry"
+},
+{
+"event": "Unit pre-assessment \u00b7 Shape"
+},
+{
+"slug": "g4-points-lines-line-segments-and-rays",
+"name": "Points, lines, line segments and rays",
 "ccss": [
 "4.G.A.1"
 ],
 "review": false
 },
 {
-"slug": "g4-draw-lines-and-angles-accurately",
-"name": "Draw lines and angles accurately",
+"slug": "g3-understand-angles-as-turns",
+"name": "Understand angles as turns",
 "ccss": [
-"4.G.A.1",
-"4.MD.C.6"
+"4.MD.C.5"
 ],
 "review": false
-},
-{
-"event": "Domain exam \u00b7 Number & Operations: Fractions"
-},
-{
-"event": "Strand placement assessment \u00b7 Geometry"
 }
 ],
 "essential": [
@@ -17021,6 +17068,42 @@
 "review": false
 },
 {
+"slug": "g3-understand-angles-as-turns",
+"name": "Understand angles as turns",
+"ccss": [
+"4.MD.C.5"
+],
+"review": false
+},
+{
+"slug": "g3-identify-angles",
+"name": "Identify angles",
+"ccss": [
+"3.G.A.1",
+"4.MD.C.5"
+],
+"review": false
+},
+{
+"slug": "g4-classify-angles",
+"name": "Classify angles",
+"ccss": [
+"4.G.A.1"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g3-identify-angles",
+"name": "Identify angles",
+"ccss": [
+"3.G.A.1",
+"4.MD.C.5"
+],
+"review": false
+},
+{
 "slug": "g4-classify-angles",
 "name": "Classify angles",
 "ccss": [
@@ -17029,42 +17112,18 @@
 "review": false
 },
 {
-"slug": "g4-draw-lines-and-angles-accurately",
-"name": "Draw lines and angles accurately",
+"slug": "g4-understand-and-use-degrees",
+"name": "Understand and use degrees",
 "ccss": [
-"4.G.A.1",
 "4.MD.C.6"
 ],
 "review": false
 },
 {
-"slug": "g2-parallel-and-perpendicular",
-"name": "Parallel and perpendicular",
+"slug": "g4-measure-angles-up-to-180",
+"name": "Measure angles up to 180\u00b0",
 "ccss": [
-"2.G.A.1",
-"4.G.A.1"
-],
-"review": false
-}
-],
-"priority": [
-{
-"event": "Unit pre-assessment \u00b7 Shape"
-},
-{
-"slug": "g4-points-lines-line-segments-and-rays",
-"name": "Points, lines, line segments and rays",
-"ccss": [
-"4.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g2-parallel-and-perpendicular",
-"name": "Parallel and perpendicular",
-"ccss": [
-"2.G.A.1",
-"4.G.A.1"
+"4.MD.C.6"
 ],
 "review": false
 }
@@ -17088,29 +17147,20 @@
 "block": "4",
 "standard": [
 {
-"slug": "g4-regular-and-irregular-polygons",
-"name": "Regular and irregular polygons",
+"slug": "g4-understand-and-use-degrees",
+"name": "Understand and use degrees",
 "ccss": [
-"4.G.A.2",
-"5.G.B.3"
+"4.MD.C.6"
 ],
 "review": false
 },
 {
-"slug": "g4-sort-shapes-by-lines-and-angles",
-"name": "Sort shapes by lines and angles",
+"slug": "g4-measure-angles-up-to-180",
+"name": "Measure angles up to 180\u00b0",
 "ccss": [
-"4.G.A.2"
+"4.MD.C.6"
 ],
 "review": false
-},
-{
-"slug": "g4-classify-angles",
-"name": "Classify angles",
-"ccss": [
-"4.G.A.1"
-],
-"review": true
 },
 {
 "slug": "g4-draw-lines-and-angles-accurately",
@@ -17119,27 +17169,47 @@
 "4.G.A.1",
 "4.MD.C.6"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g4-lines-of-symmetry",
-"name": "Lines of symmetry",
+"slug": "g2-parallel-and-perpendicular",
+"name": "Parallel and perpendicular",
 "ccss": [
-"4.G.A.3"
+"2.G.A.1",
+"4.G.A.1"
 ],
 "review": false
 },
 {
-"slug": "g4-lines-of-symmetry",
-"name": "Lines of symmetry",
+"slug": "g4-regular-and-irregular-polygons",
+"name": "Regular and irregular polygons",
 "ccss": [
-"4.G.A.3"
+"4.G.A.2",
+"5.G.B.3"
 ],
 "review": false
 }
 ],
 "priority": [
 {
+"slug": "g4-draw-lines-and-angles-accurately",
+"name": "Draw lines and angles accurately",
+"ccss": [
+"4.G.A.1",
+"4.MD.C.6"
+],
+"review": false
+},
+{
+"slug": "g2-parallel-and-perpendicular",
+"name": "Parallel and perpendicular",
+"ccss": [
+"2.G.A.1",
+"4.G.A.1"
+],
+"review": false
+},
+{
 "slug": "g4-regular-and-irregular-polygons",
 "name": "Regular and irregular polygons",
 "ccss": [
@@ -17155,31 +17225,6 @@
 "4.G.A.2"
 ],
 "review": false
-},
-{
-"slug": "g4-lines-of-symmetry",
-"name": "Lines of symmetry",
-"ccss": [
-"4.G.A.3"
-],
-"review": false
-},
-{
-"slug": "g4-classify-angles",
-"name": "Classify angles",
-"ccss": [
-"4.G.A.1"
-],
-"review": true
-},
-{
-"slug": "g4-draw-lines-and-angles-accurately",
-"name": "Draw lines and angles accurately",
-"ccss": [
-"4.G.A.1",
-"4.MD.C.6"
-],
-"review": true
 }
 ],
 "essential": [
@@ -17225,22 +17270,20 @@
 "block": "4",
 "standard": [
 {
-"slug": "g4-lengths-and-angles-in-shapes",
-"name": "Lengths and angles in shapes",
+"slug": "g4-sort-shapes-by-lines-and-angles",
+"name": "Sort shapes by lines and angles",
 "ccss": [
-"4.G.A.2",
-"4.MD.C.7"
+"4.G.A.2"
 ],
 "review": false
 }
 ],
 "priority": [
 {
-"slug": "g4-lengths-and-angles-in-shapes",
-"name": "Lengths and angles in shapes",
+"slug": "g4-lines-of-symmetry",
+"name": "Lines of symmetry",
 "ccss": [
-"4.G.A.2",
-"4.MD.C.7"
+"4.G.A.3"
 ],
 "review": false
 }
@@ -17261,31 +17304,51 @@
 "block": "4",
 "standard": [
 {
+"slug": "g4-lines-of-symmetry",
+"name": "Lines of symmetry",
+"ccss": [
+"4.G.A.3"
+],
+"review": false
+},
+{
+"slug": "g4-lines-of-symmetry",
+"name": "Lines of symmetry",
+"ccss": [
+"4.G.A.3"
+],
+"review": false
+},
+{
+"slug": "g4-lengths-and-angles-in-shapes",
+"name": "Lengths and angles in shapes",
+"ccss": [
+"4.G.A.2",
+"4.MD.C.7"
+],
+"review": false
+},
+{
 "event": "Domain exam \u00b7 Geometry"
-},
-{
-"slug": "g3-write-money-using-decimals",
-"name": "Write money using decimals",
-"ccss": [
-"4.MD.A.2",
-"4.NF.C.6"
-],
-"review": false
-},
-{
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"slug": "g3-understand-angles-as-turns",
-"name": "Understand angles as turns",
-"ccss": [
-"4.MD.C.5"
-],
-"review": false
 }
 ],
 "priority": [
 {
+"slug": "g4-lengths-and-angles-in-shapes",
+"name": "Lengths and angles in shapes",
+"ccss": [
+"4.G.A.2",
+"4.MD.C.7"
+],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Geometry"
+},
+{
+"event": "Strand placement assessment \u00b7 Geometry"
+},
+{
 "slug": "g3-write-money-using-decimals",
 "name": "Write money using decimals",
 "ccss": [
@@ -17293,20 +17356,6 @@
 "4.NF.C.6"
 ],
 "review": false
-},
-{
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"slug": "g3-understand-angles-as-turns",
-"name": "Understand angles as turns",
-"ccss": [
-"4.MD.C.5"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Geometry"
 }
 ],
 "essential": [
@@ -17332,27 +17381,14 @@
 "block": "5",
 "standard": [
 {
-"slug": "g3-identify-angles",
-"name": "Identify angles",
-"ccss": [
-"3.G.A.1",
-"4.MD.C.5"
-],
-"review": false
+"event": "Strand placement assessment \u00b7 Geometry"
 },
 {
-"slug": "g4-understand-and-use-degrees",
-"name": "Understand and use degrees",
+"slug": "g3-write-money-using-decimals",
+"name": "Write money using decimals",
 "ccss": [
-"4.MD.C.6"
-],
-"review": false
-},
-{
-"slug": "g4-measure-angles-up-to-180",
-"name": "Measure angles up to 180\u00b0",
-"ccss": [
-"4.MD.C.6"
+"4.MD.A.2",
+"4.NF.C.6"
 ],
 "review": false
 },
@@ -17371,31 +17407,22 @@
 "4.MD.C.7"
 ],
 "review": false
+},
+{
+"slug": "g4-calculate-angles-on-a-straight-line",
+"name": "Calculate angles on a straight line",
+"ccss": [
+"4.MD.C.7"
+],
+"review": false
 }
 ],
 "priority": [
 {
-"slug": "g3-identify-angles",
-"name": "Identify angles",
+"slug": "g4-calculate-angles-around-a-point",
+"name": "Calculate angles around a point",
 "ccss": [
-"3.G.A.1",
-"4.MD.C.5"
-],
-"review": false
-},
-{
-"slug": "g4-understand-and-use-degrees",
-"name": "Understand and use degrees",
-"ccss": [
-"4.MD.C.6"
-],
-"review": false
-},
-{
-"slug": "g4-measure-angles-up-to-180",
-"name": "Measure angles up to 180\u00b0",
-"ccss": [
-"4.MD.C.6"
+"4.MD.C.7"
 ],
 "review": false
 },
@@ -17451,14 +17478,6 @@
 "block": "5",
 "standard": [
 {
-"slug": "g4-calculate-angles-on-a-straight-line",
-"name": "Calculate angles on a straight line",
-"ccss": [
-"4.MD.C.7"
-],
-"review": false
-},
-{
 "event": "Unit post-assessment \u00b7 Shape"
 },
 {
@@ -17472,14 +17491,6 @@
 "ccss": [
 "4.MD.A.3",
 "3.MD.C.7"
-],
-"review": false
-},
-{
-"slug": "g4-calculate-angles-around-a-point",
-"name": "Calculate angles around a point",
-"ccss": [
-"4.MD.C.7"
 ],
 "review": false
 }

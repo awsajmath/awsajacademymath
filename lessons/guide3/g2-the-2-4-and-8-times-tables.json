@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we double to link the 2, 4 and 8 times-tables.", "ask": "If 3 × 2 = 6, what is 3 × 4?", "look_for": {"right": "12, because double 6 is 12.", "mistake": "Adds 2 instead of doubling: writes 8."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 3 × 5?", "look_for": {"right": "1: 15 · 2: 3 · 3: 4 · 4: 65 dh", "mistake": "Writes 8 for 3 × 5: adds."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many right angles does a square have?", "look_for": {"right": "1: 15 · 2: 3 · 3: 4 · 4: 65 dh", "mistake": "Writes 4 dh for box 4: counts the coins."}},
-  {"n": 4, "say": "Today we use doubling to link the 2, 4 and 8 times-tables.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count in 8s.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Today we use doubling to link the 2, 4 and 8 times-tables.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to divide by 8.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 6 + 6?", "look_for": {"right": "5: 10 · 6: 12 · 7: 12", "mistake": "Writes 7 for 5 × 2: adds."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 3 × 4?", "look_for": {"right": "5: 10 · 6: 12 · 7: 12", "mistake": "Writes 7 for 3 × 4: adds."}},
   {"n": 7, "say": "The 4s are double the 2s, and the 8s are double the 4s.", "ask": "If 5 × 4 = 20, what is 5 × 8?", "look_for": {"right": "40, because double 20 is 40.", "mistake": "Writes 28: adds 8 to 20, not doubles."}},

@@ -74452,5 +74452,161 @@
 ],
 "why": "The whole is missing. We add the parts. Check: 15 − 9 = 6."
 }
+},
+"fa66c70f6503": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>10s on the number line to 100</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write the number the arrow points to.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 700 144\" width=\"700\" height=\"144\"><line x1=\"18.0\" y1=\"88\" x2=\"682.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"97.2\" y1=\"75\" x2=\"97.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"160.4\" y1=\"75\" x2=\"160.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"223.6\" y1=\"75\" x2=\"223.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"286.8\" y1=\"75\" x2=\"286.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"350.0\" y1=\"75\" x2=\"350.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"413.2\" y1=\"75\" x2=\"413.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"476.4\" y1=\"75\" x2=\"476.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"539.6\" y1=\"75\" x2=\"539.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"602.8\" y1=\"75\" x2=\"602.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"666.0\" y1=\"75\" x2=\"666.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><text x=\"34.0\" y=\"131\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"666.0\" y=\"131\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">100</text><line x1=\"413.2\" y1=\"12\" x2=\"413.2\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"></line><polygon points=\"405.2,66 421.2,66 413.2,80\" fill=\"#e07b00\"></polygon></svg></div><div class=\"frame\">The arrow is pointing to <span class=\"jbox\" data-an=\"60\"><span class=\"jd\"><span class=\"kd ans\">60</span></span></span>.</div><div class=\"answer\" hidden=\"\">Answer: 60</div></section>",
+"card": "<h4>Teaching point</h4><p>Each interval is worth 10, so 6 jumps from 0 reach 60.</p><h4>How to do it</h4><ol><li>Start at 0.</li><li>Count in 10s to the arrow: 10, 20, 30, 40, 50, 60.</li><li>Write 60.</li></ol><h4>ELL access</h4><p>Students say: “Each *interval* is worth 10. / I count on from 0. | The arrow / is pointing to [60].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Lay 10 rods in a row: 1 rod for each interval from 0 to 100.</li><li>Touch each rod and count in 10s from 0.</li><li>Stop at the rod that ends at the arrow. Say the number.</li></ol><h5>Visual</h5><ol><li>Point to 0 and 100 at the ends of the line.</li><li>Draw a jump of 10 over each interval up to the arrow.</li><li>Count the jumps in 10s from 0.</li></ol><h5>Teacher words</h5><p>“Each interval is worth 10. 6 jumps of 10 from 0 is 60.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 100], &quot;marks&quot;: [{&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 60}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;from&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 0}]\"></div>",
+"l": "g1-10s-on-the-number-line-to-100",
+"q": "exit-0",
+"write": {
+"answer": "The arrow is pointing to 60.",
+"goal": "We find: the number the arrow points to.",
+"keep": [
+{
+"k": "own"
+},
+{
+"hi": 100,
+"jumps": [
+[
+0,
+10,
+"+10"
+],
+[
+10,
+20,
+"+10"
+]
+],
+"k": "line",
+"lab": [
+0,
+100
+],
+"lo": 0,
+"pts": [
+[
+0,
+"start",
+"r"
+],
+[
+60,
+"?"
+]
+],
+"step": 10
+},
+{
+"ask": [
+60
+],
+"hi": 100,
+"jumps": [
+[
+0,
+10,
+"1"
+],
+[
+10,
+20,
+"2"
+],
+[
+20,
+30,
+"3"
+],
+[
+30,
+40,
+"4"
+],
+[
+40,
+50,
+"5"
+],
+[
+50,
+60,
+"6"
+]
+],
+"k": "line",
+"lab": [
+0,
+100
+],
+"lo": 0,
+"step": 10
+},
+{
+"hi": 100,
+"jumps": [
+[
+0,
+10,
+"+10"
+],
+[
+10,
+20,
+"+10"
+],
+[
+20,
+30,
+"+10"
+],
+[
+30,
+40,
+"+10"
+],
+[
+40,
+50,
+"+10"
+],
+[
+50,
+60,
+"+10"
+]
+],
+"k": "line",
+"lab": [
+0,
+10,
+20,
+30,
+40,
+50,
+60,
+100
+],
+"lo": 0,
+"ring": [
+60
+],
+"step": 10
+}
+],
+"say": [
+"Each interval is 10.",
+"Start at 0. Count on.",
+"The arrow is pointing to 60."
+],
+"steps": [
+"From 0 to 100 there are 10 intervals. Each interval is 10.",
+"Start at 0. Count on in 10s: 10, 20, ...",
+"Stop at the arrow. || That is 6 jumps.",
+"So the arrow is pointing to 60."
+],
+"why": "6 jumps of 10 from 0 land on 60."
+}
 }
 }

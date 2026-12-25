@@ -33,7 +33,7 @@
    "say": "Look at our path: today we name angles as acute, right, obtuse or reflex.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to draw and name points, lines, line segments and rays.",
+    "right": "We learned to name an angle as acute, right or obtuse.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
