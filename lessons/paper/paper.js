@@ -949,6 +949,15 @@
       going_over: 'Go over each problem with Show answer, one step at a time. Students check their own box.',
       next: ['A problem most students missed: reteach it with its lesson (If stuck) before today\'s lesson.'],
       stuck: 'Say or show the first step. Reteach with its lesson if it is still hard.' },
+    // a unit's challenge task (lessons/challenge/, made by lessons/_kit/challenge/build.py): one slide that fills the board,
+    // no title slide and no question bar (its picture has both)
+    challenge: { name: 'challenge task', col: '#6A4C93', full: true,
+      launch: ['Say: "This is a challenge. It has more than 1 right answer. Find a way. Then find a new way."'],
+      routine: ['Read the task aloud. Look at the first answer together.', 'Students work alone or in pairs. Early finishers can come back to it for several days.', 'Ask: "Can you find a different way? How do you know it is right?"'],
+      access: 'Point, say, build or draw. The adult may write what the student says.',
+      going_over: 'Students share 1 way each. The answer guide has the answers.',
+      next: ['Try Go further.'],
+      stuck: 'Say: "Look at the first answer. Change 1 thing."' },
     homework: { name: 'homework', col: '#6A4C93' },
     review: { name: 'review lesson sheet', col: '#2E7D32' },
     // the lesson's Exit ticket as its own short paper (Tim, 4 Dec): half page, key, can feed a Form
@@ -991,7 +1000,7 @@
     // No writing access: point or say, always adult-checked (no key on the board, so nothing gives an answer away)
     const nw = o.nowrite || {}, mode = nw.mode === 'say' || (!nw.mode && o.answer_line && !o.choices.length) ? 'say' : 'point';
     const np = { mode, prompt: nw.prompt || (mode === 'say' ? 'Say your answer.' : o.choices.length ? 'Point to your answer.' : 'Point to the picture, or say your answer.'),
-      correct_when: isKey || o.known ? 'The student points to, says or writes: ' + String(o.known || o.paper_answer || o.answer || '') : 'The student points to or says an answer. Write down what they show; mark it with the key later.' };
+      correct_when: isKey || o.known ? 'The student points to, says or writes: ' + String(o.known || o.paper_answer || o.answer || '') : K.full ? 'The student finds a new way and tells how they know it is right. The answer guide has the answers.' : 'The student points to or says an answer. Write down what they show; mark it with the key later.' };
     if (mode === 'say' && o.answer_line) np.frame = o.answer_line;
     h += `<div class="gnopencil" data-np="${esc(JSON.stringify(np))}"></div>`;
     return h + '</div>';
@@ -1087,18 +1096,17 @@
     const multi = new Set(items.map(o => o.sec)).size > 1;
     // an optional extra page (section "extra": true; Tim, 6 Dec): its questions come last, counted on their own
     const xtra = F.items.map(it => !!it._extra), nMain = xtra.filter(x => !x).length, nX = items.length - nMain;
-    const label = (o, i) => embed ? embed.name + ' ' + o.n : (xtra[i] ? 'Extra page · ' : '') + (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
+    const label = (o, i) => embed ? embed.name + ' ' + o.n : (xtra[i] ? 'Extra page · ' : '') + (multi && o.sec ? o.sec + ' · ' : '') + (K.full ? 'Challenge' : 'Question ' + o.n);
     const stage = [], notes = [], GS = [], GI = [], GP = {}, WR = {}, AS = {};
     const grade = A.grade || (d.grades && (d.grades.length === 1 || help) ? d.grades[d.grades.length - 1] : '');   // a strand assessment covers many grades: with help on, the page's is the highest (each question's pictures use its own: L.paper.asks)
     // title slide
-    stage.push(`<section data-sec="Title"><div class="titlebox long" style="background:${col}">${esc(A.title)}</div>` +
+    if (!K.full) stage.push(`<section data-sec="Title"><div class="titlebox long" style="background:${col}">${esc(A.title)}</div>` +
       `<div class="ican">${esc(nMain + ' questions' + (A.minutes ? ' · about ' + A.minutes + ' minutes' : '') + (nX ? ` · extra page (optional): ${nX} more` : ''))}</div>` +
       `<div class="pp-view ${isKey ? 'pp-vkey' : ''}">${isKey ? 'Key: for the teacher' : 'Student view: no answers'}</div>` +
       `<div class="meta">${esc([gname(grade), A.sub].filter(Boolean).join(' · '))}</div>${fluencyBar(flu)}</section>`);
-    const launch = `<h4>Introduce</h4><p>${esc('This ' + K.name + ' has ' + nMain + ' questions.' + (nX ? ` An optional extra page has ${nX} more, for students who finish (it has its own key).` : ''))}</p><h4>Teacher words</h4>${ul(T.launch)}<h4>The routine</h4>${ul(T.routine)}` +
+    const launch = `<h4>Introduce</h4><p>${esc(K.full ? 'One task with more than 1 right answer.' : 'This ' + K.name + ' has ' + nMain + ' questions.' + (nX ? ` An optional extra page has ${nX} more, for students who finish (it has its own key).` : ''))}</p><h4>Teacher words</h4>${ul(T.launch)}<h4>The routine</h4>${ul(T.routine)}` +
       `<h4>No writing access</h4><p>${esc(T.access)}</p>` + (isKey ? `<h4>Going over the answers</h4><p>${esc(T.going_over)}</p><h4>What to do next</h4>${ul(T.next)}` : '');
-    notes.push(list(T.launch).concat(list(T.routine)).map(esc).join('<br>'));
-    GS.push(''); GI.push('');
+    if (!K.full) { notes.push(list(T.launch).concat(list(T.routine)).map(esc).join('<br>')); GS.push(''); GI.push(''); }
     items.forEach((o, i) => {
       // the paper's own number (a strand paper numbers on across its grade sections)
       const pc = cells && cells[i];
@@ -1107,7 +1115,7 @@
       // a cut-out loads from GitHub (RAW_BASE); on a copy where it is not on main yet, the site's own file
       const cs = cutSrc(o.image), img = o.image ? `<img src="${esc(cs)}"${cs !== site(o.image) ? ` data-raw="${esc(cs)}" data-local="${esc(site(o.image))}" onerror="if(this.dataset.local){this.src=this.dataset.local;this.removeAttribute('data-local')}"` : ''} alt="${esc('Question ' + o.n + ': ' + o.prompt)}">` : '';
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
-      stage.push(`<section data-sec="${embed ? embed.name : 'Question'}" data-q="${k}" data-id="${esc(o.id)}"${embed ? ` data-part="${esc(o.sec || '')}"` : ''} class="pp-q${isKey ? ' pp-haskey' : ''}${ask && help && help[o.id] ? ' pp-wait' : ''}"><div class="bar" style="background:${embed ? embed.color : c}"><span>${esc(embed ? embed.name : lab)}</span><small>${esc(embed ? lessonOf(A).title : xtra[i] ? `${A.title} · extra page (optional) · ${i - nMain + 1} of ${nX}` : `${A.title} · ${i + 1} of ${nMain}`)}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
+      stage.push(`<section data-sec="${embed ? embed.name : 'Question'}" data-q="${k}" data-id="${esc(o.id)}"${embed ? ` data-part="${esc(o.sec || '')}"` : ''} class="pp-q${K.full ? ' pp-full' : ''}${isKey ? ' pp-haskey' : ''}${ask && help && help[o.id] ? ' pp-wait' : ''}"><div class="bar" style="background:${embed ? embed.color : c}"><span>${esc(embed ? embed.name : lab)}</span><small>${esc(embed ? lessonOf(A).title : xtra[i] ? `${A.title} · extra page (optional) · ${i - nMain + 1} of ${nX}` : `${A.title} · ${i + 1} of ${nMain}`)}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         // in the lesson: its number as on the lesson's own slides (.badge, which every reader of a slide's words leaves out)
         `${embed ? `<b class="badge pb">${esc(o.n)}</b>` : ''}<div class="pp-body">${embed ? vis.replace(/<span class="pp-n">[^<]*<\/span>/, '') : vis}${isKey ? keyBlock(o) : wuAnswer(A, F.items[i], !!embed)}</div></section>`);
       if (embed) o.known = paperProb(F.items[i], {}).pans;     // the lesson's guide names the answer to look for

@@ -54,6 +54,7 @@
 .pc-le{min-width:0}.pc-le:focus{outline:none}
 .pc-uh{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;padding:22px 20px 14px;background:#fff;border-bottom:2px solid var(--pk)}.pc-uh>b{font-size:31px;font-weight:900;letter-spacing:-.03em;line-height:1}.pc-uh>span{font-size:16px;color:var(--p2);min-width:0}
 .pc-uh em{margin-left:auto;font:800 14.5px Archivo,sans-serif;background:var(--pk);color:var(--pg);padding:7px 12px;border-radius:8px;white-space:nowrap}.pc-uh .pc-ck+em{margin-left:0}.pc-uh .pc-ck{margin-left:auto}
+.pc-chal{margin-left:auto;min-height:44px;padding:8px 16px;border:2px solid var(--pk);border-radius:9px;background:#6A4C93;color:#fff;font:800 15.5px Archivo,sans-serif;white-space:nowrap;cursor:pointer}.pc-chal:hover{background:#5A3E80}.pc-chal:focus-visible{outline:3px solid #1F5FA8;outline-offset:2px}.pc-uh .pc-chal+.pc-ck,.pc-uh .pc-chal+em,.pc-uh .pc-chal+.pc-chal{margin-left:0}
 .pc-uh.s>b{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:24px;letter-spacing:0}.pc-uh.s>span{flex:1 1 300px;line-height:1.35}.pc-uh.s small{display:block;font-size:14px;margin-top:4px}
 .pc-note{margin:0;padding:10px 18px;font-size:15px;line-height:1.4;color:var(--p2);background:#FBF7EF;border-bottom:1px solid var(--pl)}
 /* ---- one lesson, one line */
